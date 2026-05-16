@@ -1,0 +1,104 @@
+# AGENTS.md
+
+## Purpose
+
+- Keep repo-loaded agent instructions short, stable, and enforceable.
+- Use this file for hard repo rules only.
+- Put procedural workflows in skills, runtime automation in hooks, and external system access in MCP/plugins.
+- Read root `AGENTS.md` at the repo root for cross-project governance rules.
+- Don't Do Evil. Never Do Evil.
+
+## Operating Model
+
+| Layer | Location | Use It For | Do Not Put Here |
+| --- | --- | --- | --- |
+| Rules | `AGENTS.md` | Stable repo policy, safety constraints, required guardrails | Long step-by-step playbooks, external integration setup |
+| Hooks | `.codex/hooks.json`, `.githooks/pre-commit` | Automated reminders and enforced validation entrypoints | Product rules that need human judgment |
+| Skills | `.agents/skills/` | Repeatable workflows that require repo-specific procedure | Global policy, generic shell preferences |
+| MCP / Plugins | `plugins/nebulaforge-integrations/`, `.agents/plugins/marketplace.json` | External system access and integration metadata | Repo policy or authoring standards |
+
+## Quick Start
+
+1. `docs/README.md` — Documentation index
+2. `lib/feature-flags.ts` — Feature flag system and defaults
+3. `lib/projects.ts` — Upcoming projects data
+4. `types/database.ts` — Database schema types
+
+## Repository Map
+
+- `app/` Next.js App Router pages and API routes
+- `components/` shared UI components (layout, theme, home, admin)
+- `lib/` shared logic: feature flags, projects, supabase clients, utils
+- `scripts/` agent support and build scripts
+- `supabase/` database migrations and config
+- `types/` TypeScript type definitions
+
+## Hard Rules
+
+### Search And Shell
+
+- Use `rg` first and by default for repo search.
+- Scope searches and avoid heavy folders: `node_modules`, `.next`, `.qodo`, `.idea`.
+- Never use `Get-ChildItem -Recurse | Select-String` for repo content search.
+
+### Change Safety
+
+- Do not remove or overwrite user changes in a dirty worktree unless explicitly asked.
+- Avoid editing generated output or `.next/`.
+- Keep new features behind feature flags, controllable from the admin dashboard.
+- All growth ideas and projects must be feature-flag gated.
+
+### Product, UX, And Content
+
+- Keep UI responsive and mobile-first; validate at `320px` minimum.
+- Use the Nebula Forge color palette (royal-green, royal-blue, purple, royal-orange, auburn) as primary brand colors.
+- The company website presents Nebula Forge Digital Studio and its product portfolio.
+- QuestHunt is the flagship product; link to it prominently.
+
+### Security And Privacy
+
+- Do not log or expose secrets from `.env`, `.env.local`, or other environment files.
+- Admin access is restricted to `/admin` routes protected by Supabase Auth + role check.
+- No public signup/login — admin accounts are provisioned via Supabase dashboard only.
+- Rate limiting is enforced via middleware on `/api/*` and `/admin/*` routes.
+- All forms include honeypot anti-spam fields.
+
+### Feature Flags
+
+- Feature flags are defined in `lib/feature-flags.ts`.
+- UI and API enforcement must be kept in sync.
+- All projects on the upcoming page must be individually feature-flag gated.
+- Use `isFeatureEnabled()` for all flag checks.
+
+### Supabase
+
+- Migrations live in `supabase/`.
+- Every new table must enable RLS with explicit policies.
+- Admin client uses `SUPABASE_SERVICE_ROLE_KEY`.
+- Profiles table must have a `role` column for admin authorization.
+
+## Project Architecture
+
+- **Framework**: Next.js 16 (App Router) + React 19
+- **Styling**: Tailwind CSS v4 with Nebula Forge design tokens
+- **Database**: Supabase (PostgreSQL)
+- **Caching**: Upstash Redis (optional, with in-memory fallback)
+- **Hosting**: Vercel
+- **Analytics**: Vercel Analytics + Speed Insights
+- **Package Manager**: pnpm
+
+## Admin Auth Design
+
+The admin login flow is intentionally hidden from public navigation:
+1. No login/signup button exists anywhere on the public site
+2. The login page is only accessible by navigating directly to `/admin/login`
+3. Middleware checks all `/admin/*` routes for valid Supabase session + admin role
+4. Unauthenticated users are redirected to `/admin/login`
+5. Non-admin users are signed out and redirected
+6. Admin accounts are created only via Supabase dashboard
+
+## Skills To Use
+
+- `feature-flag-management`: toggle and configure feature flags
+- `project-management`: manage upcoming projects and their visibility
+- `cms-management`: update page content via admin dashboard
