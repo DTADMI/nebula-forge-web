@@ -1,0 +1,14 @@
+{
+  "plugins": {
+    "supabase": {
+      "type": "mcp",
+      "description": "Supabase database and auth management",
+      "config": "plugins/nebulaforge-integrations/supabase.json"
+    },
+    "github": {
+      "type": "mcp",
+      "description": "GitHub repository management and CI/CD",
+      "config": "plugins/nebulaforge-integrations/github.json"
+    }
+  }
+}

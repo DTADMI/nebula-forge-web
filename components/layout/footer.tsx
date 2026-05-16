@@ -1,7 +1,13 @@
 import Link from "next/link";
 import { Sparkles } from "lucide-react";
 
-const FOOTER_LINKS = {
+interface FooterLink {
+  label: string;
+  href: string;
+  external?: boolean;
+}
+
+const FOOTER_LINKS: Record<string, FooterLink[]> = {
   Company: [
     { label: "About", href: "/about" },
     { label: "Contact", href: "/contact" },

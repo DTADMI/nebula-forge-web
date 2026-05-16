@@ -30,7 +30,6 @@ function checkRateLimit(request: NextRequest): boolean {
   return true;
 }
 
-// Periodic cleanup of rate limit store
 setInterval(() => {
   const now = Date.now();
   for (const [key, entry] of rateLimitStore) {
@@ -40,10 +39,14 @@ setInterval(() => {
   }
 }, 60_000);
 
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+interface ProfileRow {
+  role: string | null;
+}
+
 export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
-  // Rate limiting
   if (pathname.startsWith("/api/") || pathname.startsWith("/admin")) {
     if (!checkRateLimit(request)) {
       return new NextResponse("Too Many Requests", {
@@ -56,12 +59,10 @@ export async function middleware(request: NextRequest) {
     }
   }
 
-  // Admin protection
   if (pathname.startsWith("/admin")) {
     const response = NextResponse.next();
-    const { supabase, user } = await updateSession(request, response);
+    const { user } = await updateSession(request, response);
 
-    // Allow /admin/login without auth
     if (pathname === "/admin/login") {
       if (user) {
         return NextResponse.redirect(new URL("/admin", request.url));
@@ -69,14 +70,12 @@ export async function middleware(request: NextRequest) {
       return response;
     }
 
-    // Require auth for all other /admin/* routes
     if (!user) {
       const loginUrl = new URL("/admin/login", request.url);
       loginUrl.searchParams.set("redirect", pathname);
       return NextResponse.redirect(loginUrl);
     }
 
-    // Verify admin role
     try {
       const adminClient = createAdminClient();
       const { data: profile, error } = await adminClient
@@ -85,23 +84,24 @@ export async function middleware(request: NextRequest) {
         .eq("id", user.id)
         .single();
 
-      if (error || !profile || profile.role !== "admin") {
-        const response = NextResponse.redirect(new URL("/admin/login", request.url));
-        response.cookies.delete("sb-access-token");
-        response.cookies.delete("sb-refresh-token");
-        return response;
+      const typedProfile = profile as ProfileRow | null;
+
+      if (error || !typedProfile || typedProfile.role !== "admin") {
+        const resp = NextResponse.redirect(new URL("/admin/login", request.url));
+        resp.cookies.delete("sb-access-token");
+        resp.cookies.delete("sb-refresh-token");
+        return resp;
       }
     } catch {
-      const response = NextResponse.redirect(new URL("/admin/login", request.url));
-      response.cookies.delete("sb-access-token");
-      response.cookies.delete("sb-refresh-token");
-      return response;
+      const resp = NextResponse.redirect(new URL("/admin/login", request.url));
+      resp.cookies.delete("sb-access-token");
+      resp.cookies.delete("sb-refresh-token");
+      return resp;
     }
 
     return response;
   }
 
-  // No-op for public routes
   return NextResponse.next();
 }
 

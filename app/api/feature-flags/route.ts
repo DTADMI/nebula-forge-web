@@ -11,11 +11,11 @@ export async function GET() {
       .select("*")
       .order("category", { ascending: true });
 
-    if (error) {
+    if (error || !data || data.length === 0) {
       return NextResponse.json({ flags: DEFAULT_FEATURE_FLAGS });
     }
 
-    return NextResponse.json({ flags: data.length > 0 ? data : DEFAULT_FEATURE_FLAGS });
+    return NextResponse.json({ flags: data });
   } catch {
     return NextResponse.json({ flags: DEFAULT_FEATURE_FLAGS });
   }
@@ -33,13 +33,10 @@ export async function POST(request: Request) {
     }
 
     const supabase = createAdminClient();
-    const { error } = await supabase
-      .from("feature_flags")
-      .upsert({
-        id: flagId,
-        enabled,
-        updated_at: new Date().toISOString(),
-      });
+    const { error } = await supabase.from("feature_flags").upsert(
+      { id: flagId, enabled, updated_at: new Date().toISOString() },
+      { onConflict: "id" }
+    );
 
     if (error) {
       return NextResponse.json({ error: error.message }, { status: 500 });

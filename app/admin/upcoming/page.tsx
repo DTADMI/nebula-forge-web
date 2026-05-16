@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { UPCOMING_PROJECTS_DEFAULTS, type UpcomingProject } from "@/lib/projects";
-import { getFeatureFlags, isFeatureEnabled, type FeatureFlag } from "@/lib/feature-flags";
+import { getFeatureFlags, isFeatureEnabled } from "@/lib/feature-flags";
 import { Rocket, ToggleLeft, ToggleRight, Wrench, Lightbulb, Globe, Loader2 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -15,14 +15,11 @@ const STATUS_OPTIONS = [
 
 export default function AdminUpcomingPage() {
   const [projects, setProjects] = useState<UpcomingProject[]>([]);
-  const [flags, setFlags] = useState<Record<string, FeatureFlag>>({});
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState<string | null>(null);
-  const [editingProject, setEditingProject] = useState<UpcomingProject | null>(null);
 
   useEffect(() => {
     Promise.all([getFeatureFlags()]).then(([f]) => {
-      setFlags(f);
       setProjects(
         UPCOMING_PROJECTS_DEFAULTS.map((p) => ({
           ...p,
@@ -51,13 +48,6 @@ export default function AdminUpcomingPage() {
           p.id === project.id ? { ...p, isActive: newActive } : p
         )
       );
-      setFlags((prev) => ({
-        ...prev,
-        [project.featureFlagId]: {
-          ...prev[project.featureFlagId],
-          enabled: newActive,
-        },
-      }));
     } catch {
       // noop
     } finally {

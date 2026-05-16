@@ -1,0 +1,23 @@
+import { NextResponse } from "next/server";
+import { createAdminClient } from "@/lib/supabase/admin";
+
+export async function POST(request: Request) {
+  try {
+    const body = await request.json();
+    const supabase = createAdminClient();
+
+    for (const [key, value] of Object.entries(body)) {
+      await supabase.from("site_settings").upsert(
+        { key, value: JSON.stringify(value), updated_at: new Date().toISOString() },
+        { onConflict: "key" }
+      );
+    }
+
+    return NextResponse.json({ success: true });
+  } catch (e) {
+    return NextResponse.json(
+      { error: e instanceof Error ? e.message : "Unknown error" },
+      { status: 500 }
+    );
+  }
+}

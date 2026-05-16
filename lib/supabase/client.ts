@@ -1,7 +1,6 @@
 import { createClient as createSupabaseClient } from "@supabase/supabase-js";
-import type { Database } from "@/types/database";
 
-let browserClient: ReturnType<typeof createSupabaseClient<Database>> | null = null;
+let browserClient: ReturnType<typeof createSupabaseClient> | null = null;
 
 export function createBrowserClient() {
   if (browserClient) return browserClient;
@@ -13,7 +12,7 @@ export function createBrowserClient() {
     throw new Error("Missing NEXT_PUBLIC_SUPABASE_URL or NEXT_PUBLIC_SUPABASE_ANON_KEY");
   }
 
-  browserClient = createSupabaseClient<Database>(supabaseUrl, supabaseAnonKey);
+  browserClient = createSupabaseClient(supabaseUrl, supabaseAnonKey);
   return browserClient;
 }
 

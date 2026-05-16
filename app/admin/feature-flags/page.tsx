@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { getFeatureFlags, DEFAULT_FEATURE_FLAGS, type FeatureFlag } from "@/lib/feature-flags";
+import { getFeatureFlags, type FeatureFlag } from "@/lib/feature-flags";
 import { Flag, ToggleLeft, ToggleRight, Loader2 } from "lucide-react";
 import { cn } from "@/lib/utils";
 

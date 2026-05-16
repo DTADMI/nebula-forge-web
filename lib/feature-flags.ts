@@ -1,12 +1,5 @@
 import { createAdminClient } from "@/lib/supabase/admin";
 
-const REDIS_TIMEOUT_MS = 2000;
-const REDIS_FAILURE_COOLDOWN_MS = 30_000;
-const REDIS_DISABLED = process.env.FEATURE_FLAGS_DISABLE_REDIS === "1";
-
-let redisUnavailableUntil = 0;
-
-// Feature flag types
 export type FeatureFlagType = "boolean" | "percentage" | "user_list";
 
 export interface FeatureFlag {
@@ -21,13 +14,37 @@ export interface FeatureFlag {
   category: "core" | "project" | "admin" | "experimental";
 }
 
-function normalizeFlagId(value: string) {
-  return value.trim().toLowerCase().replace(/\\s+/g, "_");
+interface FeatureFlagRow {
+  id?: string;
+  name: string;
+  description?: string | null;
+  type?: string;
+  enabled?: boolean;
+  value?: unknown;
+  category?: string | null;
+  created_at?: string;
+  updated_at?: string;
 }
 
-// Default feature flags
+export function normalizeFlagId(value: string) {
+  return value.trim().toLowerCase().replace(/\s+/g, "_");
+}
+
+function rowToFlag(row: FeatureFlagRow): FeatureFlag {
+  return {
+    id: normalizeFlagId(row.id || row.name),
+    name: row.name,
+    description: row.description || "",
+    type: (row.type as FeatureFlagType) || "boolean",
+    enabled: row.enabled ?? true,
+    value: (row.value as boolean | number | string[]) ?? true,
+    createdAt: row.created_at || new Date().toISOString(),
+    updatedAt: row.updated_at || new Date().toISOString(),
+    category: (row.category as FeatureFlag["category"]) || "core",
+  };
+}
+
 export const DEFAULT_FEATURE_FLAGS: Omit<FeatureFlag, "createdAt" | "updatedAt">[] = [
-  // Core features
   {
     id: "home_page",
     name: "Home Page",
@@ -100,8 +117,6 @@ export const DEFAULT_FEATURE_FLAGS: Omit<FeatureFlag, "createdAt" | "updatedAt">
     value: true,
     category: "core",
   },
-
-  // Project feature flags
   {
     id: "project_questhunt",
     name: "QuestHunt Project",
@@ -156,8 +171,6 @@ export const DEFAULT_FEATURE_FLAGS: Omit<FeatureFlag, "createdAt" | "updatedAt">
     value: false,
     category: "project",
   },
-
-  // Admin features
   {
     id: "admin_dashboard",
     name: "Admin Dashboard",
@@ -203,8 +216,6 @@ export const DEFAULT_FEATURE_FLAGS: Omit<FeatureFlag, "createdAt" | "updatedAt">
     value: true,
     category: "admin",
   },
-
-  // Experimental
   {
     id: "newsletter_signup",
     name: "Newsletter Signup",
@@ -225,7 +236,6 @@ export const DEFAULT_FEATURE_FLAGS: Omit<FeatureFlag, "createdAt" | "updatedAt">
   },
 ];
 
-// In-memory cache fallback
 const memoryFlags: Record<string, FeatureFlag> = {};
 
 function getFlagsFromMemory(): Record<string, FeatureFlag> {
@@ -256,18 +266,8 @@ export async function getFeatureFlags(): Promise<Record<string, FeatureFlag>> {
 
     const flags: Record<string, FeatureFlag> = {};
     for (const row of data) {
-      const normalizedId = normalizeFlagId(row.id || row.name);
-      flags[normalizedId] = {
-        id: normalizedId,
-        name: row.name,
-        description: row.description || "",
-        type: row.type || "boolean",
-        enabled: row.enabled ?? true,
-        value: row.value ?? true,
-        createdAt: row.created_at || new Date().toISOString(),
-        updatedAt: row.updated_at || new Date().toISOString(),
-        category: row.category || "core",
-      };
+      const flag = rowToFlag(row as FeatureFlagRow);
+      flags[flag.id] = flag;
     }
 
     return Object.keys(flags).length > 0 ? flags : getFlagsFromMemory();

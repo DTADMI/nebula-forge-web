@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Sparkles, Globe, Code, Palette, Shield, Zap } from "lucide-react";
+import { ArrowRight, Sparkles, Globe, Palette, Shield, Zap } from "lucide-react";
 
 const PRODUCTS = [
   {

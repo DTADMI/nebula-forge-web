@@ -5,6 +5,10 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { createBrowserClient } from "@/lib/supabase/client";
 import { Shield, Loader2 } from "lucide-react";
 
+interface ProfileRow {
+  role: string | null;
+}
+
 export default function AdminLoginForm() {
   const router = useRouter();
   const searchParams = useSearchParams();
@@ -40,14 +44,15 @@ export default function AdminLoginForm() {
         return;
       }
 
-      // Verify admin role
       const { data: profile, error: profileError } = await supabase
         .from("profiles")
         .select("role")
         .eq("id", data.user.id)
         .single();
 
-      if (profileError || !profile || profile.role !== "admin") {
+      const typedProfile = profile as ProfileRow | null;
+
+      if (profileError || !typedProfile || typedProfile.role !== "admin") {
         await supabase.auth.signOut();
         setError("Access denied. Administrator privileges required.");
         setLoading(false);

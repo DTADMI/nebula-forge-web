@@ -1,20 +1,46 @@
 "use client";
 
 import { useState } from "react";
-import { Settings, Save, Loader2 } from "lucide-react";
+import { Settings, Save, Loader2, CheckCircle, AlertCircle } from "lucide-react";
 
 export default function AdminSettingsPage() {
   const [saving, setSaving] = useState(false);
   const [saved, setSaved] = useState(false);
+  const [error, setError] = useState("");
+  const [form, setForm] = useState({
+    siteName: "Nebula Forge Digital Studio",
+    contactEmail: "contact@nebulaforge.com",
+    language: "English",
+    rateLimit: "30",
+    sessionTimeout: "24",
+  });
+
+  function updateField(field: string, value: string) {
+    setForm((prev) => ({ ...prev, [field]: value }));
+  }
 
   async function handleSave(e: React.FormEvent) {
     e.preventDefault();
     setSaving(true);
-    // Simulate save
-    await new Promise((r) => setTimeout(r, 500));
-    setSaving(false);
-    setSaved(true);
-    setTimeout(() => setSaved(false), 2000);
+    setError("");
+    setSaved(false);
+
+    try {
+      const res = await fetch("/api/settings", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(form),
+      });
+
+      if (!res.ok) throw new Error("Failed to save settings");
+
+      setSaved(true);
+      setTimeout(() => setSaved(false), 3000);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Save failed");
+    } finally {
+      setSaving(false);
+    }
   }
 
   return (
@@ -37,7 +63,8 @@ export default function AdminSettingsPage() {
               <label className="block text-sm font-medium mb-1.5">Site Name</label>
               <input
                 type="text"
-                defaultValue="Nebula Forge Digital Studio"
+                value={form.siteName}
+                onChange={(e) => updateField("siteName", e.target.value)}
                 className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
               />
             </div>
@@ -45,13 +72,18 @@ export default function AdminSettingsPage() {
               <label className="block text-sm font-medium mb-1.5">Contact Email</label>
               <input
                 type="email"
-                defaultValue="contact@nebulaforge.com"
+                value={form.contactEmail}
+                onChange={(e) => updateField("contactEmail", e.target.value)}
                 className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
               />
             </div>
             <div>
               <label className="block text-sm font-medium mb-1.5">Default Language</label>
-              <select className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring">
+              <select
+                value={form.language}
+                onChange={(e) => updateField("language", e.target.value)}
+                className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
+              >
                 <option>English</option>
                 <option>Français</option>
               </select>
@@ -66,7 +98,10 @@ export default function AdminSettingsPage() {
               <label className="block text-sm font-medium mb-1.5">Rate Limit (requests/min)</label>
               <input
                 type="number"
-                defaultValue={30}
+                value={form.rateLimit}
+                onChange={(e) => updateField("rateLimit", e.target.value)}
+                min="1"
+                max="1000"
                 className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
               />
             </div>
@@ -74,12 +109,22 @@ export default function AdminSettingsPage() {
               <label className="block text-sm font-medium mb-1.5">Session Timeout (hours)</label>
               <input
                 type="number"
-                defaultValue={24}
+                value={form.sessionTimeout}
+                onChange={(e) => updateField("sessionTimeout", e.target.value)}
+                min="1"
+                max="168"
                 className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
               />
             </div>
           </div>
         </div>
+
+        {error && (
+          <div className="rounded-lg border border-destructive/30 bg-destructive/10 px-4 py-3 text-sm text-destructive flex items-center gap-2">
+            <AlertCircle className="h-4 w-4 shrink-0" />
+            {error}
+          </div>
+        )}
 
         <div className="flex items-center gap-4">
           <button
@@ -88,9 +133,14 @@ export default function AdminSettingsPage() {
             className="inline-flex items-center gap-2 rounded-lg bg-primary px-6 py-2.5 text-sm font-medium text-primary-foreground hover:bg-primary/90 disabled:opacity-50 transition-colors"
           >
             {saving ? <Loader2 className="h-4 w-4 animate-spin" /> : <Save className="h-4 w-4" />}
-            {saving ? "Saving..." : saved ? "Saved!" : "Save Settings"}
+            {saving ? "Saving..." : "Save Settings"}
           </button>
-          {saved && <span className="text-sm text-emerald">Settings updated successfully.</span>}
+          {saved && (
+            <span className="text-sm text-emerald flex items-center gap-1">
+              <CheckCircle className="h-4 w-4" />
+              Settings updated successfully.
+            </span>
+          )}
         </div>
       </form>
     </div>

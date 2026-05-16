@@ -1,9 +1,8 @@
 import { createServerClient } from "@supabase/ssr";
 import type { NextRequest, NextResponse } from "next/server";
-import type { Database } from "@/types/database";
 
 export async function updateSession(request: NextRequest, response: NextResponse) {
-  const supabase = createServerClient<Database>(
+  const supabase = createServerClient(
     process.env.SUPABASE_URL!,
     process.env.SUPABASE_ANON_KEY!,
     {

@@ -6,24 +6,30 @@ import { useState } from "react";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { cn } from "@/lib/utils";
 import { Menu, X, Sparkles } from "lucide-react";
+import { useFeatureFlags } from "@/lib/use-feature-flags";
 
-const NAV_LINKS = [
+const NAV_LINKS_ALL = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
   { href: "/upcoming", label: "Projects" },
   { href: "/partners", label: "Partners" },
   { href: "/blog", label: "Blog" },
+  { href: "/careers", label: "Careers", flag: "careers_page" },
   { href: "/contact", label: "Contact" },
 ];
 
 export default function Navbar() {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
+  const { check, loading } = useFeatureFlags();
 
-  // Hide navbar on admin pages
   if (pathname.startsWith("/admin")) {
     return null;
   }
+
+  const navLinks = NAV_LINKS_ALL.filter(
+    (link) => !link.flag || loading || check(link.flag)
+  );
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
@@ -36,7 +42,7 @@ export default function Navbar() {
         </Link>
 
         <nav className="hidden md:flex items-center gap-6">
-          {NAV_LINKS.map((link) => (
+          {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
@@ -68,6 +74,7 @@ export default function Navbar() {
           className="md:hidden p-2 text-muted-foreground"
           onClick={() => setMobileOpen(!mobileOpen)}
           aria-label="Toggle navigation"
+          aria-expanded={mobileOpen}
         >
           {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
@@ -76,7 +83,7 @@ export default function Navbar() {
       {mobileOpen && (
         <nav className="md:hidden border-t border-border bg-background">
           <div className="container mx-auto px-4 py-4 space-y-3">
-            {NAV_LINKS.map((link) => (
+            {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
