@@ -1,0 +1,23 @@
+{
+  "name": "nebulaforge-integrations",
+  "version": "0.1.0",
+  "description": "Nebula Forge repo-local MCP bundle for GitHub and Vercel.",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Nebula Forge Integrations",
+    "shortDescription": "GitHub and Vercel MCP bundle.",
+    "longDescription": "Repo-local plugin metadata for the GitHub and Vercel MCP servers used during Nebula Forge work.",
+    "developerName": "Nebula Forge Engineering",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Integrations"
+    ],
+    "defaultPrompt": [
+      "Inspect the Nebula Forge GitHub work items.",
+      "Inspect the Nebula Forge Vercel project deployment status.",
+      "Use both Nebula Forge MCP targets for context."
+    ],
+    "brandColor": "#047857"
+  }
+}

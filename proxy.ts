@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { updateSession } from "@/lib/supabase/middleware";
+import { updateSession } from "@/lib/supabase/proxy";
 import { createAdminClient } from "@/lib/supabase/admin";
 
 const RATE_LIMIT_WINDOW = 60;
@@ -44,7 +44,7 @@ interface ProfileRow {
   role: string | null;
 }
 
-export async function middleware(request: NextRequest) {
+export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
   if (pathname.startsWith("/api/") || pathname.startsWith("/admin")) {
