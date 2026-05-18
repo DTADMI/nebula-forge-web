@@ -1,0 +1,52 @@
+project_id = "nebulaforgeweb-local"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "storage", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+shadow_port = 54320
+major_version = 17
+
+[studio]
+port = 54323
+open_in_browser = false
+
+[auth]
+enabled = true
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["http://localhost:3000/*", "http://127.0.0.1:3000/*"]
+jwt_expiry = 3600
+enable_signup = false
+
+[auth.email]
+enable_signup = false
+double_confirm_changes = false
+enable_confirmations = false
+
+[auth.sessions]
+timebox = "2h"
+inactivity_timeout = "14d"
+
+[storage]
+enabled = true
+file_size_limit = "50MiB"
+
+[realtime]
+enabled = false
+
+[analytics]
+enabled = false
+
+[functions]
+enabled = false
+
+[hook]
+enabled = false
+
+[inbucket]
+enabled = false
