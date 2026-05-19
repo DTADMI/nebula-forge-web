@@ -1,7 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import { useForm } from "react-hook-form";
+import { zodResolver } from "@hookform/resolvers/zod";
+import { useMutation } from "@tanstack/react-query";
 import { Loader2, CheckCircle, AlertCircle } from "lucide-react";
+import { partnerFormSchema, type PartnerFormData } from "@/lib/validators";
 
 const PARTNER_TYPES = [
   "Tourism Board",
@@ -17,41 +20,34 @@ const PARTNER_TYPES = [
 ];
 
 export function PartnerForm() {
-  const [loading, setLoading] = useState(false);
-  const [success, setSuccess] = useState(false);
-  const [error, setError] = useState("");
+  const {
+    register,
+    handleSubmit,
+    reset,
+    formState: { errors },
+  } = useForm<PartnerFormData>({
+    resolver: zodResolver(partnerFormSchema),
+  });
 
-  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    setLoading(true);
-    setError("");
-    setSuccess(false);
-
-    const formData = new FormData(e.currentTarget);
-    const body = Object.fromEntries(formData.entries());
-
-    try {
+  const mutation = useMutation({
+    mutationFn: async (data: PartnerFormData) => {
       const res = await fetch("/api/partners", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(body),
+        body: JSON.stringify(data),
       });
-
       if (!res.ok) {
-        const data = await res.json();
-        throw new Error(data.error || "Failed to submit inquiry");
+        const body = await res.json();
+        throw new Error(body.error || "Failed to submit inquiry");
       }
+      return res.json();
+    },
+    onSuccess: () => {
+      reset();
+    },
+  });
 
-      setSuccess(true);
-      e.currentTarget.reset();
-    } catch (err) {
-      setError(err instanceof Error ? err.message : "Something went wrong");
-    } finally {
-      setLoading(false);
-    }
-  }
-
-  if (success) {
+  if (mutation.isSuccess) {
     return (
       <div className="rounded-xl border border-border bg-card p-8 text-center">
         <CheckCircle className="mx-auto h-12 w-12 text-emerald mb-4" />
@@ -64,25 +60,29 @@ export function PartnerForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-6">
+    <form onSubmit={handleSubmit((data) => mutation.mutate(data))} className="space-y-6">
       <div className="grid gap-6 sm:grid-cols-2">
         <div>
           <label className="block text-sm font-medium mb-1.5">First Name</label>
           <input
             type="text"
-            name="firstName"
-            required
+            {...register("firstName")}
             className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
           />
+          {errors.firstName && (
+            <p className="mt-1 text-xs text-destructive">{errors.firstName.message}</p>
+          )}
         </div>
         <div>
           <label className="block text-sm font-medium mb-1.5">Last Name</label>
           <input
             type="text"
-            name="lastName"
-            required
+            {...register("lastName")}
             className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
           />
+          {errors.lastName && (
+            <p className="mt-1 text-xs text-destructive">{errors.lastName.message}</p>
+          )}
         </div>
       </div>
       <div className="grid gap-6 sm:grid-cols-2">
@@ -90,27 +90,30 @@ export function PartnerForm() {
           <label className="block text-sm font-medium mb-1.5">Email</label>
           <input
             type="email"
-            name="email"
-            required
+            {...register("email")}
             className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
           />
+          {errors.email && (
+            <p className="mt-1 text-xs text-destructive">{errors.email.message}</p>
+          )}
         </div>
         <div>
           <label className="block text-sm font-medium mb-1.5">Company / Organization</label>
           <input
             type="text"
-            name="company"
-            required
+            {...register("company")}
             className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
           />
+          {errors.company && (
+            <p className="mt-1 text-xs text-destructive">{errors.company.message}</p>
+          )}
         </div>
       </div>
       <div className="grid gap-6 sm:grid-cols-2">
         <div>
           <label className="block text-sm font-medium mb-1.5">Partner Type</label>
           <select
-            name="partnerType"
-            required
+            {...register("partnerType")}
             className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
           >
             <option value="">Select type...</option>
@@ -120,12 +123,15 @@ export function PartnerForm() {
               </option>
             ))}
           </select>
+          {errors.partnerType && (
+            <p className="mt-1 text-xs text-destructive">{errors.partnerType.message}</p>
+          )}
         </div>
         <div>
           <label className="block text-sm font-medium mb-1.5">Location</label>
           <input
             type="text"
-            name="location"
+            {...register("location")}
             className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
           />
         </div>
@@ -133,29 +139,29 @@ export function PartnerForm() {
       <div>
         <label className="block text-sm font-medium mb-1.5">Tell us about your interest</label>
         <textarea
-          name="message"
           rows={4}
+          {...register("message")}
           className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring resize-y"
         />
       </div>
       <div className="hidden" aria-hidden="true">
-        <input type="text" name="website" tabIndex={-1} autoComplete="off" />
+        <input type="text" {...register("website")} tabIndex={-1} autoComplete="off" />
       </div>
 
-      {error && (
+      {mutation.isError && (
         <div className="rounded-lg border border-destructive/30 bg-destructive/10 px-4 py-3 text-sm text-destructive flex items-center gap-2">
           <AlertCircle className="h-4 w-4 shrink-0" />
-          {error}
+          {mutation.error instanceof Error ? mutation.error.message : "Something went wrong"}
         </div>
       )}
 
       <button
         type="submit"
-        disabled={loading}
+        disabled={mutation.isPending}
         className="rounded-lg bg-primary px-6 py-3 text-sm font-medium text-primary-foreground hover:bg-primary/90 disabled:opacity-50 transition-colors inline-flex items-center gap-2"
       >
-        {loading && <Loader2 className="h-4 w-4 animate-spin" />}
-        {loading ? "Submitting..." : "Submit Inquiry"}
+        {mutation.isPending && <Loader2 className="h-4 w-4 animate-spin" />}
+        {mutation.isPending ? "Submitting..." : "Submit Inquiry"}
       </button>
     </form>
   );

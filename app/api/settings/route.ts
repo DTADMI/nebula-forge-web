@@ -7,8 +7,9 @@ export async function POST(request: Request) {
     const supabase = createAdminClient();
 
     for (const [key, value] of Object.entries(body)) {
+      const serializedValue = typeof value === "string" ? value : JSON.stringify(value);
       await supabase.from("site_settings").upsert(
-        { key, value: JSON.stringify(value), updated_at: new Date().toISOString() },
+        { key, value: serializedValue, updated_at: new Date().toISOString() },
         { onConflict: "key" }
       );
     }

@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import { UPCOMING_PROJECTS_DEFAULTS, type UpcomingProject } from "@/lib/projects";
 import { getFeatureFlags, isFeatureEnabled } from "@/lib/feature-flags";
-import { Rocket, ToggleLeft, ToggleRight, Wrench, Lightbulb, Globe, Loader2 } from "lucide-react";
+import { Rocket, ToggleLeft, ToggleRight, Wrench, Lightbulb, Globe, Loader2, AlertCircle } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const STATUS_OPTIONS = [
@@ -17,39 +17,54 @@ export default function AdminUpcomingPage() {
   const [projects, setProjects] = useState<UpcomingProject[]>([]);
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    Promise.all([getFeatureFlags()]).then(([f]) => {
-      setProjects(
-        UPCOMING_PROJECTS_DEFAULTS.map((p) => ({
-          ...p,
-          createdAt: new Date().toISOString(),
-          updatedAt: new Date().toISOString(),
-          isActive: isFeatureEnabled(f, p.featureFlagId),
-        }))
-      );
-      setLoading(false);
-    });
+    getFeatureFlags()
+      .then((flags) => {
+        setProjects(
+          UPCOMING_PROJECTS_DEFAULTS.map((p) => ({
+            ...p,
+            createdAt: new Date().toISOString(),
+            updatedAt: new Date().toISOString(),
+            isActive: isFeatureEnabled(flags, p.featureFlagId),
+          }))
+        );
+        setError(null);
+      })
+      .catch((err) => {
+        setError(err instanceof Error ? err.message : "Failed to load flags");
+      })
+      .finally(() => setLoading(false));
   }, []);
 
   async function toggleProject(project: UpcomingProject) {
     setSaving(project.id);
     const newActive = !project.isActive;
 
+    setProjects((prev) =>
+      prev.map((p) =>
+        p.id === project.id ? { ...p, isActive: newActive } : p
+      )
+    );
+
     try {
-      await fetch("/api/feature-flags", {
+      const res = await fetch("/api/feature-flags", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ flagId: project.featureFlagId, enabled: newActive }),
       });
 
+      if (!res.ok) {
+        throw new Error("Failed to update flag");
+      }
+    } catch {
+      setError("Failed to toggle project. Please try again.");
       setProjects((prev) =>
         prev.map((p) =>
-          p.id === project.id ? { ...p, isActive: newActive } : p
+          p.id === project.id ? { ...p, isActive: !newActive } : p
         )
       );
-    } catch {
-      // noop
     } finally {
       setSaving(null);
     }
@@ -71,6 +86,13 @@ export default function AdminUpcomingPage() {
           Manage which projects appear on the public Upcoming Projects page. Toggle feature flags to show or hide individual projects.
         </p>
       </div>
+
+      {error && (
+        <div className="mb-6 rounded-lg border border-destructive/30 bg-destructive/10 px-4 py-3 text-sm text-destructive flex items-center gap-2">
+          <AlertCircle className="h-4 w-4 shrink-0" />
+          {error}
+        </div>
+      )}
 
       <div className="space-y-4">
         {projects.map((project) => {

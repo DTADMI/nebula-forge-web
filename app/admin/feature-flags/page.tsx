@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { getFeatureFlags, type FeatureFlag } from "@/lib/feature-flags";
 import { Flag, ToggleLeft, ToggleRight, Loader2 } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -9,6 +9,11 @@ export default function FeatureFlagsPage() {
   const [flags, setFlags] = useState<Record<string, FeatureFlag>>({});
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState<string | null>(null);
+  const flagsRef = useRef(flags);
+
+  useEffect(() => {
+    flagsRef.current = flags;
+  }, [flags]);
 
   useEffect(() => {
     getFeatureFlags().then(setFlags).finally(() => setLoading(false));
@@ -16,21 +21,24 @@ export default function FeatureFlagsPage() {
 
   async function toggleFlag(flagId: string, enabled: boolean) {
     setSaving(flagId);
+    const prevFlags = flagsRef.current;
     const newFlags = {
-      ...flags,
-      [flagId]: { ...flags[flagId], enabled, updatedAt: new Date().toISOString() },
+      ...prevFlags,
+      [flagId]: { ...prevFlags[flagId], enabled, updatedAt: new Date().toISOString() },
     };
     setFlags(newFlags);
 
     try {
-      await fetch("/api/feature-flags", {
+      const res = await fetch("/api/feature-flags", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ flagId, enabled }),
       });
+      if (!res.ok) {
+        throw new Error("Failed to update flag");
+      }
     } catch {
-      // Revert on error
-      setFlags(flags);
+      setFlags(prevFlags);
     } finally {
       setSaving(null);
     }

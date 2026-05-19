@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { getFeatureFlags, DEFAULT_FEATURE_FLAGS } from "@/lib/feature-flags";
-import { Flag, Users, Rocket, FileText } from "lucide-react";
+import Link from "next/link";
+import { getFeatureFlags } from "@/lib/feature-flags";
+import { Flag, Users, Rocket, FileText, Settings as SettingsIcon } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Admin Dashboard",
@@ -9,20 +10,20 @@ export const metadata: Metadata = {
 
 export default async function AdminDashboardPage() {
   const flags = await getFeatureFlags();
-  const flagCount = Object.keys(flags).length;
-  const enabledCount = Object.values(flags).filter((f) => f.enabled).length;
-  const defaultProjectCount = DEFAULT_FEATURE_FLAGS.filter(
-    (f) => f.category === "project"
-  ).length;
+  const flagEntries = Object.values(flags);
+  const flagCount = flagEntries.length;
+  const enabledCount = flagEntries.filter((f) => f.enabled).length;
+  const projectCount = flagEntries.filter((f) => f.category === "project").length;
+  const projectEnabled = flagEntries.filter((f) => f.category === "project" && f.enabled).length;
 
   const STATS = [
     { label: "Feature Flags", value: flagCount, sub: `${enabledCount} enabled`, icon: Flag },
-    { label: "Projects Tracked", value: defaultProjectCount, sub: "portfolio", icon: Rocket },
-    { label: "Content Pages", value: 6, sub: "active", icon: FileText },
-    { label: "Admin Users", value: 1, sub: "configured", icon: Users },
+    { label: "Projects Tracked", value: projectCount, sub: `${projectEnabled} active`, icon: Rocket },
+    { label: "Content Pages", value: 6, sub: "managed", icon: FileText },
+    { label: "Flag Categories", value: 4, sub: "core / project / admin / experimental", icon: Users },
   ];
 
-  const categorizedFlags = DEFAULT_FEATURE_FLAGS.reduce(
+  const categorizedFlags = flagEntries.reduce(
     (acc, f) => {
       const cat = f.category;
       if (!acc[cat]) acc[cat] = { total: 0, enabled: 0 };
@@ -81,7 +82,7 @@ export default async function AdminDashboardPage() {
 
       {/* Quick Actions */}
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        <a
+        <Link
           href="/admin/feature-flags"
           className="rounded-xl border border-border bg-card p-6 hover:border-primary/30 transition-all"
         >
@@ -90,8 +91,8 @@ export default async function AdminDashboardPage() {
           <p className="text-sm text-muted-foreground mt-1">
             Toggle features and projects on/off.
           </p>
-        </a>
-        <a
+        </Link>
+        <Link
           href="/admin/upcoming"
           className="rounded-xl border border-border bg-card p-6 hover:border-primary/30 transition-all"
         >
@@ -100,17 +101,17 @@ export default async function AdminDashboardPage() {
           <p className="text-sm text-muted-foreground mt-1">
             Manage project listings and visibility.
           </p>
-        </a>
-        <a
+        </Link>
+        <Link
           href="/admin/settings"
           className="rounded-xl border border-border bg-card p-6 hover:border-primary/30 transition-all"
         >
-          <Rocket className="h-5 w-5 text-primary mb-2" />
+          <SettingsIcon className="h-5 w-5 text-primary mb-2" />
           <h3 className="font-semibold">Site Settings</h3>
           <p className="text-sm text-muted-foreground mt-1">
             Configure site-wide parameters.
           </p>
-        </a>
+        </Link>
       </div>
     </div>
   );

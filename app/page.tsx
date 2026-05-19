@@ -1,49 +1,50 @@
 import Link from "next/link";
 import { ArrowRight, Sparkles, Globe, Palette, Shield, Zap } from "lucide-react";
+import { getFeatureFlags, isFeatureEnabled } from "@/lib/feature-flags";
 
 const PRODUCTS = [
   {
     name: "QuestHunt",
     description: "Geocaching transformed into a gamified adventure platform with virtual, physical, and hybrid quests.",
     href: "https://questhunt.app",
-    color: "royal-green",
     status: "Live",
     icon: Globe,
+    flagId: "project_questhunt",
   },
   {
     name: "StoryForge",
     description: "Interactive narrative authoring platform with branching stories and collaborative editing.",
-    color: "royal-blue",
     status: "In Development",
     icon: Palette,
+    flagId: "project_storyforge",
   },
   {
     name: "LibraKeeper",
     description: "Financial management and bookkeeping for small businesses and freelancers.",
-    color: "purple",
     status: "Planning",
     icon: Shield,
+    flagId: "project_librakeeper",
   },
   {
     name: "VelvetGalaxy",
     description: "Social network and marketplace for artists, creators, and collectors.",
-    color: "royal-orange",
     status: "Planning",
     icon: Sparkles,
+    flagId: "project_velvetgalaxy",
   },
   {
     name: "GameHub",
     description: "WebGPU-powered gaming platform with casual and competitive browser games.",
-    color: "indigo",
     status: "In Development",
     icon: Zap,
+    flagId: "project_gamehub",
   },
   {
     name: "AscentLegacy",
     description: "Worldbuilding platform exploring African civilizations and cultural heritage.",
-    color: "auburn",
     status: "Planning",
     icon: Globe,
+    flagId: "project_ascentlegacy",
   },
 ];
 
@@ -70,7 +71,13 @@ const VALUES = [
   },
 ];
 
-export default function HomePage() {
+export default async function HomePage() {
+  const flags = await getFeatureFlags();
+
+  const visibleProducts = PRODUCTS.filter(
+    (p) => !p.flagId || isFeatureEnabled(flags, p.flagId)
+  );
+
   return (
     <div className="flex flex-col">
       {/* Hero */}
@@ -107,46 +114,48 @@ export default function HomePage() {
       </section>
 
       {/* Products */}
-      <section className="py-20">
-        <div className="container mx-auto max-w-7xl px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold tracking-tight">Our Portfolio</h2>
-            <p className="mt-3 text-muted-foreground max-w-2xl mx-auto">
-              A diverse suite of applications spanning gaming, content creation, finance, and social platforms.
-            </p>
-          </div>
+      {visibleProducts.length > 0 && (
+        <section className="py-20">
+          <div className="container mx-auto max-w-7xl px-4">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl font-bold tracking-tight">Our Portfolio</h2>
+              <p className="mt-3 text-muted-foreground max-w-2xl mx-auto">
+                A diverse suite of applications spanning gaming, content creation, finance, and social platforms.
+              </p>
+            </div>
 
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {PRODUCTS.map((product) => (
-              <div
-                key={product.name}
-                className="group rounded-xl border border-border bg-card p-6 transition-all hover:shadow-lg hover:border-primary/30"
-              >
-                <div className="flex items-start justify-between">
-                  <div className={`rounded-lg bg-${product.color}/10 p-2`}>
-                    <product.icon className={`h-5 w-5 text-${product.color}`} />
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {visibleProducts.map((product) => (
+                <div
+                  key={product.name}
+                  className="group rounded-xl border border-border bg-card p-6 transition-all hover:shadow-lg hover:border-primary/30"
+                >
+                  <div className="flex items-start justify-between">
+                    <div className="rounded-lg bg-primary/10 p-2">
+                      <product.icon className="h-5 w-5 text-primary" />
+                    </div>
+                    <span className="rounded-full bg-muted px-2.5 py-0.5 text-xs font-medium text-muted-foreground">
+                      {product.status}
+                    </span>
                   </div>
-                  <span className="rounded-full bg-muted px-2.5 py-0.5 text-xs font-medium text-muted-foreground">
-                    {product.status}
-                  </span>
+                  <h3 className="mt-4 font-semibold">{product.name}</h3>
+                  <p className="mt-2 text-sm text-muted-foreground">{product.description}</p>
+                  {product.href && (
+                    <Link
+                      href={product.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline"
+                    >
+                      Visit {product.name} <ArrowRight className="h-3 w-3" />
+                    </Link>
+                  )}
                 </div>
-                <h3 className="mt-4 font-semibold">{product.name}</h3>
-                <p className="mt-2 text-sm text-muted-foreground">{product.description}</p>
-                {product.href && (
-                  <Link
-                    href={product.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline"
-                  >
-                    Visit {product.name} <ArrowRight className="h-3 w-3" />
-                  </Link>
-                )}
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       {/* Values */}
       <section className="border-t border-border bg-muted/30 py-20">
