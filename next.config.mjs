@@ -2,16 +2,19 @@
 const nextConfig = {
   images: {
     remotePatterns: [
-      { protocol: "https", hostname: "**" },
+      { protocol: "https", hostname: "*.supabase.co" },
+      { protocol: "https", hostname: "*.supabase.io" },
+      { protocol: "https", hostname: "*.supabase.in" },
+      { protocol: "https", hostname: "*.vercel.app" },
+      { protocol: "https", hostname: "*.nebulaforge.com" },
+      { protocol: "https", hostname: "questhunt.app" },
+      { protocol: "https", hostname: "images.unsplash.com" },
     ],
     unoptimized: process.env.NEXT_PUBLIC_UNOPTIMIZED_IMAGES === "1",
   },
   experimental: {
     optimizePackageImports: [
       "lucide-react",
-      "@radix-ui/react-icons",
-      "framer-motion",
-      "date-fns",
     ],
     staleTimes: {
       dynamic: 30,

@@ -12,12 +12,18 @@ export async function GET() {
       .order("category", { ascending: true });
 
     if (error || !data || data.length === 0) {
-      return NextResponse.json({ flags: DEFAULT_FEATURE_FLAGS });
+      return NextResponse.json({ flags: DEFAULT_FEATURE_FLAGS }, {
+        headers: { "Cache-Control": "public, s-maxage=5, stale-while-revalidate=10" },
+      });
     }
 
-    return NextResponse.json({ flags: data });
+    return NextResponse.json({ flags: data }, {
+      headers: { "Cache-Control": "public, s-maxage=10, stale-while-revalidate=30" },
+    });
   } catch {
-    return NextResponse.json({ flags: DEFAULT_FEATURE_FLAGS });
+    return NextResponse.json({ flags: DEFAULT_FEATURE_FLAGS }, {
+      headers: { "Cache-Control": "public, s-maxage=5, stale-while-revalidate=10" },
+    });
   }
 }
 
@@ -42,7 +48,9 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: error.message }, { status: 500 });
     }
 
-    return NextResponse.json({ success: true });
+    return NextResponse.json({ success: true }, {
+      headers: { "Cache-Control": "no-store" },
+    });
   } catch (e) {
     return NextResponse.json(
       { error: e instanceof Error ? e.message : "Unknown error" },

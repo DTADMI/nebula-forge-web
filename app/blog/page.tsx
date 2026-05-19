@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: "Blog",
@@ -27,22 +30,24 @@ export default function BlogPage() {
 
       <div className="grid gap-8">
         {POSTS.map((post) => (
-          <article key={post.slug} className="rounded-xl border border-border bg-card p-6 transition-all hover:shadow-lg">
-            <div className="flex items-center gap-3 text-sm text-muted-foreground mb-2">
-              <span className="rounded-full bg-primary/10 px-2.5 py-0.5 text-xs font-medium text-primary">
-                {post.category}
-              </span>
-              <time dateTime={post.date}>
-                {new Date(post.date).toLocaleDateString("en-CA", {
-                  year: "numeric",
-                  month: "long",
-                  day: "numeric",
-                })}
-              </time>
-            </div>
-            <h2 className="text-xl font-semibold">{post.title}</h2>
-            <p className="mt-2 text-muted-foreground">{post.excerpt}</p>
-          </article>
+          <Link key={post.slug} href={`/blog/${post.slug}`}>
+            <article className="rounded-xl border border-border bg-card p-6 transition-all hover:shadow-lg hover:border-primary/30">
+              <div className="flex items-center gap-3 text-sm text-muted-foreground mb-2">
+                <span className="rounded-full bg-primary/10 px-2.5 py-0.5 text-xs font-medium text-primary">
+                  {post.category}
+                </span>
+                <time dateTime={post.date}>
+                  {new Date(post.date).toLocaleDateString("en-CA", {
+                    year: "numeric",
+                    month: "long",
+                    day: "numeric",
+                  })}
+                </time>
+              </div>
+              <h2 className="text-xl font-semibold group-hover:text-primary transition-colors">{post.title}</h2>
+              <p className="mt-2 text-muted-foreground">{post.excerpt}</p>
+            </article>
+          </Link>
         ))}
       </div>
     </div>

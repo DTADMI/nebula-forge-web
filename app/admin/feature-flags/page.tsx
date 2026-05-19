@@ -5,6 +5,14 @@ import { getFeatureFlags, type FeatureFlag } from "@/lib/feature-flags";
 import { Flag, ToggleLeft, ToggleRight, Loader2 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
+const categories = ["core", "project", "admin", "experimental"] as const;
+const categoryLabels: Record<string, string> = {
+  core: "Core Features",
+  project: "Projects",
+  admin: "Admin Tools",
+  experimental: "Experimental",
+};
+
 export default function FeatureFlagsPage() {
   const [flags, setFlags] = useState<Record<string, FeatureFlag>>({});
   const [loading, setLoading] = useState(true);
@@ -43,14 +51,6 @@ export default function FeatureFlagsPage() {
       setSaving(null);
     }
   }
-
-  const categories = ["core", "project", "admin", "experimental"] as const;
-  const categoryLabels: Record<string, string> = {
-    core: "Core Features",
-    project: "Projects",
-    admin: "Admin Tools",
-    experimental: "Experimental",
-  };
 
   if (loading) {
     return (

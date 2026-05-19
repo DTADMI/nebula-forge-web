@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Settings, Save, Loader2, CheckCircle, AlertCircle } from "lucide-react";
 
 export default function AdminSettingsPage() {
@@ -19,6 +19,13 @@ export default function AdminSettingsPage() {
     setForm((prev) => ({ ...prev, [field]: value }));
   }
 
+  // Clear saved indicator after timeout
+  useEffect(() => {
+    if (!saved) return;
+    const timer = setTimeout(() => setSaved(false), 3000);
+    return () => clearTimeout(timer);
+  }, [saved]);
+
   async function handleSave(e: React.FormEvent) {
     e.preventDefault();
     setSaving(true);
@@ -35,7 +42,6 @@ export default function AdminSettingsPage() {
       if (!res.ok) throw new Error("Failed to save settings");
 
       setSaved(true);
-      setTimeout(() => setSaved(false), 3000);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Save failed");
     } finally {

@@ -2,6 +2,8 @@ import Link from "next/link";
 import { ArrowRight, Sparkles, Globe, Palette, Shield, Zap } from "lucide-react";
 import { getFeatureFlags, isFeatureEnabled } from "@/lib/feature-flags";
 
+export const revalidate = 60;
+
 const PRODUCTS = [
   {
     name: "QuestHunt",

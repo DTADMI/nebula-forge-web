@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Mail, Shield, Handshake } from "lucide-react";
 import { ContactForm } from "@/components/contact-form";
 
+export const revalidate = 3600;
+
 export const metadata: Metadata = {
   title: "Contact",
   description: "Get in touch with Nebula Forge Digital Studio — support, partnerships, and general inquiries.",

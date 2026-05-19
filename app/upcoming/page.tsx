@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
-import { UPCOMING_PROJECTS_DEFAULTS } from "@/lib/projects";
 import { getFeatureFlags, isFeatureEnabled } from "@/lib/feature-flags";
+import { UPCOMING_PROJECTS_DEFAULTS } from "@/lib/projects";
 import { Rocket, Wrench, Lightbulb, Globe } from "lucide-react";
+
+export const revalidate = 300;
 
 export const metadata: Metadata = {
   title: "Upcoming Projects",

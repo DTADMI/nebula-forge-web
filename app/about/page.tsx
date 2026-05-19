@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { MapPin, Globe, Heart, Users, ArrowRight } from "lucide-react";
 
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: "About",
   description: "About Nebula Forge Digital Studio — our story, values, and team based in Montreal, QC.",

@@ -3,7 +3,7 @@ import { createServerClient } from "@supabase/ssr";
 import { checkRateLimit, getClientIP, RATE_LIMITS } from "@/lib/rate-limit";
 import type { RateLimitConfig } from "@/lib/rate-limit";
 
-export async function middleware(request: NextRequest) {
+export default async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
   // Rate limit API routes
@@ -91,8 +91,11 @@ export async function middleware(request: NextRequest) {
 
     if (!profile || profile.role !== "admin") {
       const response = NextResponse.redirect(loginUrl);
-      response.cookies.delete("sb-access-token");
-      response.cookies.delete("sb-refresh-token");
+      request.cookies.getAll().forEach((c) => {
+        if (c.name.startsWith("sb-")) {
+          response.cookies.delete(c.name);
+        }
+      });
       return response;
     }
   }

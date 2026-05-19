@@ -3,6 +3,8 @@ import Link from "next/link";
 import { ArrowLeft, Calendar } from "lucide-react";
 import { notFound } from "next/navigation";
 
+export const revalidate = 3600;
+
 interface BlogPost {
   title: string;
   excerpt: string;

@@ -1,5 +1,7 @@
 import type { MetadataRoute } from "next";
 
+const BUILD_DATE = new Date("2026-05-01");
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = process.env.NEXT_PUBLIC_APP_URL || "https://nebulaforge.com";
 
@@ -17,7 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return routes.map((route) => ({
     url: `${baseUrl}${route.url}`,
-    lastModified: new Date(),
+    lastModified: BUILD_DATE,
     changeFrequency: route.changeFrequency,
     priority: route.priority,
   }));

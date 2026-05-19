@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { PartnerForm } from "@/components/partner-form";
 import { Users, TrendingUp, Zap, Globe } from "lucide-react";
 
+export const revalidate = 3600;
+
 export const metadata: Metadata = {
   title: "Partners",
   description: "Partner with Nebula Forge Digital Studio — sponsorship, integration, and collaboration opportunities.",

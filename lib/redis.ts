@@ -421,7 +421,15 @@ function createRedisClient(): RedisClient {
   return new MemoryRedis() as unknown as RedisClient;
 }
 
-const rawClient = createRedisClient();
+let _rawClient: RedisClient | null = null;
+
+function getRawClient(): RedisClient {
+  if (_rawClient) return _rawClient;
+  _rawClient = createRedisClient();
+  return _rawClient;
+}
+
+const rawClient = getRawClient();
 
 // Prefix-wrapping proxy
 const redis = new Proxy(rawClient, {

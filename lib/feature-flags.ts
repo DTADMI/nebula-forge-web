@@ -255,6 +255,8 @@ export const DEFAULT_FEATURE_FLAGS: Omit<FeatureFlag, "createdAt" | "updatedAt">
 ];
 
 const memoryFlags: Record<string, FeatureFlag> = {};
+let lastFetch = 0;
+const CACHE_TTL = 30_000; // 30 seconds
 
 function getFlagsFromMemory(): Record<string, FeatureFlag> {
   if (Object.keys(memoryFlags).length > 0) return memoryFlags;
@@ -271,6 +273,11 @@ function getFlagsFromMemory(): Record<string, FeatureFlag> {
 }
 
 export async function getFeatureFlags(): Promise<Record<string, FeatureFlag>> {
+  // Return cached flags if within TTL
+  if (Object.keys(memoryFlags).length > 0 && Date.now() - lastFetch < CACHE_TTL) {
+    return memoryFlags;
+  }
+
   try {
     const supabase = createAdminClient();
     const { data, error } = await supabase
@@ -279,6 +286,7 @@ export async function getFeatureFlags(): Promise<Record<string, FeatureFlag>> {
       .order("category", { ascending: true });
 
     if (error || !data || data.length === 0) {
+      lastFetch = Date.now();
       return getFlagsFromMemory();
     }
 
@@ -288,10 +296,20 @@ export async function getFeatureFlags(): Promise<Record<string, FeatureFlag>> {
       flags[flag.id] = flag;
     }
 
-    return Object.keys(flags).length > 0 ? flags : getFlagsFromMemory();
+    const resolved = Object.keys(flags).length > 0 ? flags : getFlagsFromMemory();
+    lastFetch = Date.now();
+    return resolved;
   } catch {
+    lastFetch = Date.now();
     return getFlagsFromMemory();
   }
+}
+
+export function invalidateFeatureFlagsCache() {
+  for (const key of Object.keys(memoryFlags)) {
+    delete memoryFlags[key];
+  }
+  lastFetch = 0;
 }
 
 export function isFeatureEnabled(

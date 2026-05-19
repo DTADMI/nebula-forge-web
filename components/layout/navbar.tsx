@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState, useMemo } from "react";
+import { useState, useMemo, useCallback } from "react";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { cn } from "@/lib/utils";
 import { Menu, X, Sparkles } from "lucide-react";
@@ -15,6 +15,9 @@ export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const { check, loading } = useFeatureFlags();
   const { t } = useTranslation();
+
+  const handleToggle = useCallback(() => setMobileOpen((prev) => !prev), []);
+  const handleClose = useCallback(() => setMobileOpen(false), []);
 
   const NAV_LINKS_ALL = useMemo(
     () => [
@@ -29,13 +32,16 @@ export default function Navbar() {
     [t]
   );
 
+  const navLinks = useMemo(() => {
+    if (pathname.startsWith("/admin")) return [];
+    return NAV_LINKS_ALL.filter(
+      (link) => !link.flag || loading || check(link.flag)
+    );
+  }, [NAV_LINKS_ALL, check, loading, pathname]);
+
   if (pathname.startsWith("/admin")) {
     return null;
   }
-
-  const navLinks = NAV_LINKS_ALL.filter(
-    (link) => !link.flag || loading || check(link.flag)
-  );
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
@@ -79,7 +85,7 @@ export default function Navbar() {
 
         <button
           className="md:hidden p-2 text-muted-foreground"
-          onClick={() => setMobileOpen(!mobileOpen)}
+          onClick={handleToggle}
           aria-label="Toggle navigation"
           aria-expanded={mobileOpen}
         >
@@ -94,7 +100,7 @@ export default function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                onClick={() => setMobileOpen(false)}
+                onClick={handleClose}
                 className={cn(
                   "block py-2 text-sm font-medium transition-colors hover:text-primary",
                   pathname === link.href

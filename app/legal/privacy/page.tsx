@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description: "Privacy policy for Nebula Forge Digital Studio — how we collect, use, and protect your data.",

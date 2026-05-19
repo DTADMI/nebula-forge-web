@@ -88,7 +88,8 @@ export function I18nProvider({
     document.documentElement.lang = locale;
     document.documentElement.dir = isRTL(locale) ? "rtl" : "ltr";
     try {
-      document.cookie = `${COOKIE_NAME}=${locale}; path=/; max-age=${COOKIE_MAX_AGE}; samesite=lax`;
+      const isSecure = window.location.protocol === "https:";
+      document.cookie = `${COOKIE_NAME}=${locale}; path=/; max-age=${COOKIE_MAX_AGE}; samesite=lax${isSecure ? "; secure" : ""}`;
     } catch {
       // Silent
     }
@@ -99,8 +100,8 @@ export function I18nProvider({
       setLocaleState(newLocale);
       loadTranslations(newLocale);
       try {
-        localStorage.setItem(COOKIE_NAME, newLocale);
-        document.cookie = `${COOKIE_NAME}=${newLocale}; path=/; max-age=${COOKIE_MAX_AGE}; samesite=lax`;
+        const isSecure = typeof window !== "undefined" && window.location.protocol === "https:";
+        document.cookie = `${COOKIE_NAME}=${newLocale}; path=/; max-age=${COOKIE_MAX_AGE}; samesite=lax${isSecure ? "; secure" : ""}`;
       } catch {
         // Silent
       }
