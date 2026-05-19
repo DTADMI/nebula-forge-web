@@ -1,0 +1,155 @@
+"use client";
+
+import React, { createContext, useContext, useState, useEffect, useCallback } from "react";
+import type { LocaleCode } from "./config";
+import { defaultLocale, isRTL, getSupportedLanguage, COOKIE_NAME, COOKIE_MAX_AGE } from "./config";
+import type { Translations } from "./translations/types";
+import enTranslations from "./translations/en";
+import frTranslations from "./translations/fr";
+
+const isBrowser = typeof window !== "undefined";
+
+const translationsMap: Record<LocaleCode, Translations> = {
+  en: enTranslations,
+  fr: frTranslations,
+};
+
+interface I18nContextType {
+  locale: LocaleCode;
+  setLocale: (locale: LocaleCode) => void;
+  t: (key: string, params?: Record<string, string | number>) => string;
+  isLoading: boolean;
+  direction: "ltr" | "rtl";
+}
+
+const I18nContext = createContext<I18nContextType | null>(null);
+
+function getNestedValue(obj: Record<string, unknown>, path: string): string {
+  const keys = path.split(".");
+  let current: unknown = obj;
+  for (const key of keys) {
+    if (current === null || current === undefined) return path;
+    if (typeof current === "object") {
+      current = (current as Record<string, unknown>)[key];
+    } else {
+      return path;
+    }
+  }
+  return typeof current === "string" ? current : path;
+}
+
+function interpolate(value: string, params?: Record<string, string | number>): string {
+  if (!params) return value;
+  return value.replace(/\{(\w+)\}/g, (_, key) => {
+    return params[key] !== undefined ? String(params[key]) : `{${key}}`;
+  });
+}
+
+function resolveInitialLocale(initialLocale?: LocaleCode): LocaleCode {
+  if (!isBrowser) return initialLocale ?? defaultLocale;
+  try {
+    const stored = localStorage.getItem(COOKIE_NAME) as LocaleCode | null;
+    if (stored && translationsMap[stored]) return stored;
+  } catch {
+    // Silent
+  }
+  if (navigator.languages) {
+    for (const lang of navigator.languages) {
+      const supported = getSupportedLanguage(lang);
+      if (supported) return supported.code;
+      const base = lang.split("-")[0];
+      const baseLocale = getSupportedLanguage(base);
+      if (baseLocale) return baseLocale.code;
+    }
+  }
+  return initialLocale ?? defaultLocale;
+}
+
+export function I18nProvider({
+  children,
+  initialLocale,
+}: {
+  children: React.ReactNode;
+  initialLocale?: LocaleCode;
+}) {
+  const [locale, setLocaleState] = useState<LocaleCode>(resolveInitialLocale(initialLocale));
+
+  const [translations, setTranslations] = useState<Translations>(() =>
+    translationsMap[resolveInitialLocale(initialLocale)] ?? enTranslations
+  );
+
+  const loadTranslations = useCallback((localeCode: LocaleCode) => {
+    setTranslations(translationsMap[localeCode] ?? enTranslations);
+  }, []);
+
+  // Sync locale to DOM and storage
+  useEffect(() => {
+    if (!isBrowser) return;
+    document.documentElement.lang = locale;
+    document.documentElement.dir = isRTL(locale) ? "rtl" : "ltr";
+    try {
+      document.cookie = `${COOKIE_NAME}=${locale}; path=/; max-age=${COOKIE_MAX_AGE}; samesite=lax`;
+    } catch {
+      // Silent
+    }
+  }, [locale]);
+
+  const setLocale = useCallback(
+    (newLocale: LocaleCode) => {
+      setLocaleState(newLocale);
+      loadTranslations(newLocale);
+      try {
+        localStorage.setItem(COOKIE_NAME, newLocale);
+        document.cookie = `${COOKIE_NAME}=${newLocale}; path=/; max-age=${COOKIE_MAX_AGE}; samesite=lax`;
+      } catch {
+        // Silent
+      }
+      document.documentElement.lang = newLocale;
+      document.documentElement.dir = isRTL(newLocale) ? "rtl" : "ltr";
+    },
+    [loadTranslations]
+  );
+
+  const t = useCallback(
+    (key: string, params?: Record<string, string | number>): string => {
+      const raw = getNestedValue(translations, key);
+      return interpolate(raw, params);
+    },
+    [translations]
+  );
+
+  return (
+    <I18nContext.Provider
+      value={{
+        locale,
+        setLocale,
+        t,
+        isLoading: false,
+        direction: isRTL(locale) ? "rtl" : "ltr",
+      }}
+    >
+      {children}
+    </I18nContext.Provider>
+  );
+}
+
+export function useI18n() {
+  const ctx = useContext(I18nContext);
+  if (!ctx) {
+    throw new Error("useI18n must be used within an I18nProvider");
+  }
+  return ctx;
+}
+
+export function useTranslation() {
+  const i18n = useI18n();
+  return {
+    t: i18n.t,
+    locale: i18n.locale,
+    setLocale: i18n.setLocale,
+  };
+}
+
+export { SUPPORTED_LOCALES, defaultLocale, isRTL } from "./config";
+export type { LocaleCode } from "./config";
+export type { Translations } from "./translations/types";

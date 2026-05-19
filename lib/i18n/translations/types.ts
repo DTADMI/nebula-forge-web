@@ -1,0 +1,191 @@
+export interface CommonTranslations {
+  appName: string;
+  tagline: string;
+  studioName: string;
+  studioDescription: string;
+  buttons: {
+    submit: string;
+    cancel: string;
+    send: string;
+    sending: string;
+    learnMore: string;
+    getInTouch: string;
+    partnerWithUs: string;
+    aboutUs: string;
+    ourProjects: string;
+    joinOurTeam: string;
+    viewProject: string;
+    back: string;
+    close: string;
+  };
+  status: {
+    live: string;
+    inDevelopment: string;
+    planning: string;
+    beta: string;
+    launched: string;
+  };
+  labels: {
+    name: string;
+    email: string;
+    subject: string;
+    message: string;
+    firstName: string;
+    lastName: string;
+    company: string;
+    partnerType: string;
+    location: string;
+    required: string;
+  };
+  forms: {
+    contactSuccessTitle: string;
+    contactSuccessMessage: string;
+    partnerSuccessTitle: string;
+    partnerSuccessMessage: string;
+    errorDefault: string;
+  };
+}
+
+export interface NavTranslations {
+  home: string;
+  about: string;
+  products: string;
+  partners: string;
+  contact: string;
+  careers: string;
+  blog: string;
+  upcoming: string;
+  legal: string;
+  privacy: string;
+  terms: string;
+  cookies: string;
+  admin: string;
+}
+
+export interface HomeTranslations {
+  hero: {
+    studioName: string;
+    subtitle: string;
+    description: string;
+    ctaAbout: string;
+    ctaProjects: string;
+  };
+  portfolio: {
+    title: string;
+    subtitle: string;
+    visitProject: string;
+  };
+  values: {
+    title: string;
+    subtitle: string;
+    innovationTitle: string;
+    innovationDesc: string;
+    qualityTitle: string;
+    qualityDesc: string;
+    ethicsTitle: string;
+    ethicsDesc: string;
+    montrealTitle: string;
+    montrealDesc: string;
+  };
+  cta: {
+    title: string;
+    subtitle: string;
+    contactButton: string;
+    partnerButton: string;
+  };
+}
+
+export interface PartnersTranslations {
+  title: string;
+  subtitle: string;
+  benefitsTitle: string;
+  benefitAudiences: string;
+  benefitAudiencesDesc: string;
+  benefitVisibility: string;
+  benefitVisibilityDesc: string;
+  benefitTechnology: string;
+  benefitTechnologyDesc: string;
+  benefitData: string;
+  benefitDataDesc: string;
+  howItWorksTitle: string;
+  step1Title: string;
+  step1Desc: string;
+  step2Title: string;
+  step2Desc: string;
+  step3Title: string;
+  step3Desc: string;
+  formTitle: string;
+}
+
+export interface ContactTranslations {
+  title: string;
+  subtitle: string;
+  generalTitle: string;
+  generalDesc: string;
+  partnersTitle: string;
+  partnersDesc: string;
+  supportTitle: string;
+  supportDesc: string;
+  formTitle: string;
+}
+
+export interface AboutTranslations {
+  title: string;
+  subtitle: string;
+  storyTitle: string;
+  story1: string;
+  story2: string;
+  story3: string;
+  valuesTitle: string;
+  valueInnovation: string;
+  valueInnovationDesc: string;
+  valueQuality: string;
+  valueQualityDesc: string;
+  valueCommunity: string;
+  valueCommunityDesc: string;
+  valueGlobal: string;
+  valueGlobalDesc: string;
+  teamTitle: string;
+  teamFounderName: string;
+  teamFounderRole: string;
+  teamFounderBio: string;
+  locationTitle: string;
+  locationAddress: string;
+  ctaTitle: string;
+  ctaSubtitle: string;
+  ctaContact: string;
+  ctaCareers: string;
+}
+
+export interface FooterTranslations {
+  about: string;
+  products: string;
+  contact: string;
+  careers: string;
+  legal: string;
+  privacy: string;
+  terms: string;
+  cookies: string;
+  copyright: string;
+}
+
+export interface ErrorTranslations {
+  notFoundTitle: string;
+  notFoundMessage: string;
+  notFoundBackHome: string;
+  errorTitle: string;
+  errorMessage: string;
+  errorRetry: string;
+}
+
+export interface Translations {
+  common: CommonTranslations;
+  nav: NavTranslations;
+  home: HomeTranslations;
+  partners: PartnersTranslations;
+  contact: ContactTranslations;
+  about: AboutTranslations;
+  footer: FooterTranslations;
+  errors: ErrorTranslations;
+  [key: string]: unknown;
+}

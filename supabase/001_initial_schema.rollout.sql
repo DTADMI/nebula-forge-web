@@ -194,7 +194,9 @@ INSERT INTO public.feature_flags (id, name, description, type, enabled, value, c
   ('admin_analytics', 'Admin Analytics', 'Analytics dashboard', 'boolean', false, 'true', 'admin'),
   ('admin_settings', 'Admin Settings', 'Site settings', 'boolean', true, 'true', 'admin'),
   ('newsletter_signup', 'Newsletter Signup', 'Newsletter panel', 'boolean', false, 'true', 'experimental'),
-  ('sponsors_page', 'Sponsors Page', 'Sponsors page', 'boolean', false, 'true', 'experimental')
+  ('sponsors_page', 'Sponsors Page', 'Sponsors page', 'boolean', false, 'true', 'experimental'),
+  ('i18n_french', 'French Language Support', 'French translations and locale switcher', 'boolean', true, 'true', 'core'),
+  ('i18n_extended_locales', 'Extended Locale Support', 'Additional languages beyond EN/FR', 'boolean', false, 'true', 'experimental')
 ON CONFLICT (id) DO NOTHING;
 
 COMMIT;

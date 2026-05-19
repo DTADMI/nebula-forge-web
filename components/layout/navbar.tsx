@@ -2,26 +2,32 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useState, useMemo } from "react";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { cn } from "@/lib/utils";
 import { Menu, X, Sparkles } from "lucide-react";
 import { useFeatureFlags } from "@/lib/use-feature-flags";
-
-const NAV_LINKS_ALL = [
-  { href: "/", label: "Home" },
-  { href: "/about", label: "About" },
-  { href: "/upcoming", label: "Projects" },
-  { href: "/partners", label: "Partners" },
-  { href: "/blog", label: "Blog" },
-  { href: "/careers", label: "Careers", flag: "careers_page" },
-  { href: "/contact", label: "Contact" },
-];
+import { useTranslation } from "@/lib/i18n/provider";
+import { LanguageSwitcher } from "@/components/language-switcher";
 
 export default function Navbar() {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
   const { check, loading } = useFeatureFlags();
+  const { t } = useTranslation();
+
+  const NAV_LINKS_ALL = useMemo(
+    () => [
+      { href: "/", label: t("nav.home") },
+      { href: "/about", label: t("nav.about") },
+      { href: "/upcoming", label: t("nav.products") },
+      { href: "/partners", label: t("nav.partners") },
+      { href: "/blog", label: t("nav.blog") },
+      { href: "/careers", label: t("nav.careers"), flag: "careers_page" },
+      { href: "/contact", label: t("nav.contact") },
+    ],
+    [t]
+  );
 
   if (pathname.startsWith("/admin")) {
     return null;
@@ -59,6 +65,7 @@ export default function Navbar() {
         </nav>
 
         <div className="hidden md:flex items-center gap-4">
+          <LanguageSwitcher />
           <ThemeToggle />
           <Link
             href="https://questhunt.app"
@@ -98,7 +105,8 @@ export default function Navbar() {
                 {link.label}
               </Link>
             ))}
-            <div className="pt-3 border-t border-border flex items-center justify-between">
+            <div className="pt-3 border-t border-border flex flex-wrap items-center justify-between gap-2">
+              <LanguageSwitcher />
               <ThemeToggle />
               <Link
                 href="https://questhunt.app"

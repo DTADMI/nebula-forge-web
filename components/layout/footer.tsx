@@ -1,32 +1,36 @@
+"use client";
+
 import Link from "next/link";
 import { Sparkles } from "lucide-react";
-
-interface FooterLink {
-  label: string;
-  href: string;
-  external?: boolean;
-}
-
-const FOOTER_LINKS: Record<string, FooterLink[]> = {
-  Company: [
-    { label: "About", href: "/about" },
-    { label: "Contact", href: "/contact" },
-    { label: "Careers", href: "/careers" },
-    { label: "Partners", href: "/partners" },
-  ],
-  Projects: [
-    { label: "QuestHunt", href: "https://questhunt.app", external: true },
-    { label: "Upcoming", href: "/upcoming" },
-    { label: "Blog", href: "/blog" },
-  ],
-  Legal: [
-    { label: "Terms", href: "/legal/terms" },
-    { label: "Privacy", href: "/legal/privacy" },
-    { label: "Cookies", href: "/legal/cookies" },
-  ],
-};
+import { useTranslation } from "@/lib/i18n/provider";
+import { useMemo } from "react";
 
 export default function Footer() {
+  const { t } = useTranslation();
+  const year = new Date().getFullYear();
+
+  const FOOTER_LINKS = useMemo(
+    () => ({
+      [t("footer.products")]: [
+        { label: "QuestHunt", href: "https://questhunt.app", external: true },
+        { label: t("nav.upcoming"), href: "/upcoming" },
+        { label: t("nav.blog"), href: "/blog" },
+      ],
+      [t("footer.about")]: [
+        { label: t("nav.about"), href: "/about" },
+        { label: t("nav.contact"), href: "/contact" },
+        { label: t("nav.careers"), href: "/careers" },
+        { label: t("nav.partners"), href: "/partners" },
+      ],
+      [t("footer.legal")]: [
+        { label: t("nav.terms"), href: "/legal/terms" },
+        { label: t("nav.privacy"), href: "/legal/privacy" },
+        { label: t("nav.cookies"), href: "/legal/cookies" },
+      ],
+    }),
+    [t]
+  );
+
   return (
     <footer className="border-t border-border bg-card">
       <div className="container mx-auto max-w-7xl px-4 py-12">
@@ -39,7 +43,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="mt-3 text-sm text-muted-foreground">
-              Digital Studio building immersive experiences across gaming, social platforms, finance, and creative tools.
+              {t("common.studioDescription")}
             </p>
             <p className="mt-2 text-xs text-muted-foreground">
               1825 Sainte-Rose Street, Montreal, QC H2K 4M1
@@ -68,7 +72,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-10 border-t border-border pt-6 text-center text-sm text-muted-foreground">
-          &copy; {new Date().getFullYear()} Nebula Forge Digital Studio. All rights reserved.
+          {t("footer.copyright", { year })}
         </div>
       </div>
     </footer>
