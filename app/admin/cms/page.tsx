@@ -10,15 +10,6 @@ interface CMSPage {
   updated_at: string;
 }
 
-const FALLBACK_PAGES = [
-  { slug: "about", title: "About Page" },
-  { slug: "contact", title: "Contact Page" },
-  { slug: "home", title: "Home Page" },
-  { slug: "partners", title: "Partners Page" },
-  { slug: "careers", title: "Careers Page" },
-  { slug: "blog", title: "Blog Page" },
-];
-
 export default async function AdminCMSPage() {
   let pages: CMSPage[] = [];
 
@@ -39,21 +30,14 @@ export default async function AdminCMSPage() {
   const displayPages =
     pages.length > 0
       ? pages
-      : FALLBACK_PAGES.map((p) => ({
-          id: p.slug,
-          slug: p.slug,
-          title: p.title,
-          locale: "en",
-          published: true,
-          updated_at: new Date().toISOString().split("T")[0],
-        }));
+      : [];
 
   return (
     <div>
       <div className="mb-8">
         <h1 className="text-3xl font-bold tracking-tight">Content Management</h1>
         <p className="mt-2 text-muted-foreground">
-          Manage page content across the site. {pages.length === 0 ? "Using hardcoded fallback — connect the database for live content." : `Showing ${pages.length} pages from the database.`}
+          Manage page content across the site.       {pages.length === 0 ? "No CMS pages found — connect the database or seed content." : `Showing ${pages.length} pages from the database.`}
         </p>
       </div>
 
@@ -62,7 +46,16 @@ export default async function AdminCMSPage() {
           <h2 className="font-semibold">Pages</h2>
         </div>
         <div className="divide-y divide-border">
-          {displayPages.map((page) => (
+          {displayPages.length === 0 ? (
+            <div className="px-6 py-12 text-center">
+              <FileText className="mx-auto h-10 w-10 text-muted-foreground mb-4" />
+              <h3 className="text-lg font-semibold">No Pages Configured</h3>
+              <p className="mt-2 text-sm text-muted-foreground">
+                No CMS pages found in the database. Add pages via the Supabase dashboard.
+              </p>
+            </div>
+          ) : (
+            displayPages.map((page) => (
             <div
               key={page.id}
               className="flex items-center justify-between px-6 py-4 hover:bg-muted/30 transition-colors"
@@ -95,8 +88,9 @@ export default async function AdminCMSPage() {
                   {page.published ? "Published" : "Draft"}
                 </span>
               </div>
-            </div>
-          ))}
+              </div>
+            ))
+          )}
         </div>
       </div>
     </div>

@@ -1,14 +1,9 @@
-import type { Metadata } from "next";
 import Link from "next/link";
+import { Calendar } from "lucide-react";
 
 export const revalidate = 3600;
 
-export const metadata: Metadata = {
-  title: "Blog",
-  description: "News, updates, and insights from Nebula Forge Digital Studio.",
-};
-
-const POSTS = [
+const FALLBACK_POSTS = [
   {
     title: "Welcome to Nebula Forge",
     excerpt: "Introducing our digital studio and the vision behind our multi-project portfolio.",
@@ -19,6 +14,9 @@ const POSTS = [
 ];
 
 export default function BlogPage() {
+  // Blog listing is static for now; dynamic DB fetch can be added later
+  const posts = FALLBACK_POSTS;
+
   return (
     <div className="container mx-auto max-w-4xl px-4 py-16">
       <div className="text-center mb-12">
@@ -29,7 +27,7 @@ export default function BlogPage() {
       </div>
 
       <div className="grid gap-8">
-        {POSTS.map((post) => (
+        {posts.map((post) => (
           <Link key={post.slug} href={`/blog/${post.slug}`}>
             <article className="rounded-xl border border-border bg-card p-6 transition-all hover:shadow-lg hover:border-primary/30">
               <div className="flex items-center gap-3 text-sm text-muted-foreground mb-2">
@@ -44,12 +42,20 @@ export default function BlogPage() {
                   })}
                 </time>
               </div>
-              <h2 className="text-xl font-semibold group-hover:text-primary transition-colors">{post.title}</h2>
+              <h2 className="text-xl font-semibold">{post.title}</h2>
               <p className="mt-2 text-muted-foreground">{post.excerpt}</p>
             </article>
           </Link>
         ))}
       </div>
+
+      {posts.length === 0 && (
+        <div className="text-center py-16">
+          <Calendar className="mx-auto h-10 w-10 text-muted-foreground mb-4" />
+          <h2 className="text-xl font-semibold">No posts yet</h2>
+          <p className="mt-2 text-muted-foreground">Check back soon for updates.</p>
+        </div>
+      )}
     </div>
   );
 }

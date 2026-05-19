@@ -14,6 +14,8 @@ import {
   BarChart3,
   LogOut,
   Sparkles,
+  Mail,
+  Handshake,
 } from "lucide-react";
 
 const ADMIN_LINKS = [
@@ -21,6 +23,8 @@ const ADMIN_LINKS = [
   { href: "/admin/feature-flags", label: "Feature Flags", icon: Flag },
   { href: "/admin/upcoming", label: "Upcoming Projects", icon: Rocket },
   { href: "/admin/cms", label: "Content", icon: FileText },
+  { href: "/admin/inquiries/contact", label: "Contact Inquiries", icon: Mail },
+  { href: "/admin/inquiries/partners", label: "Partner Inquiries", icon: Handshake },
   { href: "/admin/settings", label: "Settings", icon: Settings },
   { href: "/admin/analytics", label: "Analytics", icon: BarChart3 },
 ];
@@ -31,8 +35,13 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
   const isLoginPage = pathname === "/admin/login";
 
   async function handleSignOut() {
-    const supabase = createBrowserClient();
-    await supabase.auth.signOut();
+    await createBrowserClient().auth.signOut();
+    document.cookie.split(";").forEach((cookie) => {
+      const name = cookie.trim().split("=")[0];
+      if (name.startsWith("sb-")) {
+        document.cookie = `${name}=; path=/; max-age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT`;
+      }
+    });
     router.push("/admin/login");
     router.refresh();
   }

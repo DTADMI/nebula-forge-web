@@ -1,11 +1,23 @@
 #!/bin/sh
-# Pre-commit hook for Nebula Forge Web
-# Ensures lint and build pass before commit
-
 set -e
 
-echo "🔍 Running pre-commit checks..."
+echo "■ Nebula Forge Web — Pre-Commit Checks"
+
+echo ""
+echo "→ Lint check..."
 pnpm lint
+
+echo ""
+echo "→ TypeScript check..."
 pnpm typecheck
+
+echo ""
+echo "→ Unit tests..."
+pnpm test
+
+echo ""
+echo "→ Production build..."
 pnpm build
-echo "✅ Pre-commit checks passed"
+
+echo ""
+echo "✓ All pre-commit checks passed"

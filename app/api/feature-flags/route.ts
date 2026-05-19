@@ -38,6 +38,13 @@ export async function POST(request: Request) {
       );
     }
 
+    if (!DEFAULT_FEATURE_FLAGS.some((f) => f.id === flagId)) {
+      return NextResponse.json(
+        { error: "Unknown feature flag" },
+        { status: 400 }
+      );
+    }
+
     const supabase = createAdminClient();
     const { error } = await supabase.from("feature_flags").upsert(
       { id: flagId, enabled, updated_at: new Date().toISOString() },
@@ -54,7 +61,7 @@ export async function POST(request: Request) {
   } catch (e) {
     return NextResponse.json(
       { error: e instanceof Error ? e.message : "Unknown error" },
-      { status: 500 }
+      { status: 500, headers: { "Cache-Control": "no-store" } }
     );
   }
 }
