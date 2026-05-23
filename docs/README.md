@@ -66,6 +66,14 @@ All features are gated behind feature flags in `lib/feature-flags.ts`. Toggle th
 | `/api/settings` | Authenticated Supabase session + `profiles.role = admin` | Enforced |
 | `POST /api/feature-flags` | Authenticated Supabase session + `profiles.role = admin` | Enforced |
 
+### Admin Provisioning
+
+| Step | Action |
+|---|---|
+| 1 | Create the auth user in the Supabase dashboard under Authentication |
+| 2 | Run `select public.provision_admin_profile(p_email := 'admin@example.com');` in Supabase SQL editor, or pass `p_user_id` directly |
+| 3 | The function upserts `public.profiles` with `role = 'admin'`; new auth users also get a default `profiles` row automatically via trigger |
+
 ### Security
 
 - CSP headers via `next.config.mjs`

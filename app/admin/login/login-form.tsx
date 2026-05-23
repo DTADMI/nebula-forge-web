@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import { Loader2, Shield } from "lucide-react";
+import { Eye, EyeOff, Loader2, Shield } from "lucide-react";
 import { createBrowserClient } from "@/lib/supabase/client";
 
 interface ProfileRow {
@@ -22,6 +22,7 @@ export default function AdminLoginForm({ disabled = false }: { disabled?: boolea
   const initialReason = searchParams.get("reason");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
   const hint = useMemo(
@@ -41,7 +42,7 @@ export default function AdminLoginForm({ disabled = false }: { disabled?: boolea
     try {
       const supabase = createBrowserClient();
       const { data, error: signInError } = await supabase.auth.signInWithPassword({
-        email,
+        email: email.trim(),
         password,
       });
 
@@ -75,43 +76,55 @@ export default function AdminLoginForm({ disabled = false }: { disabled?: boolea
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-5">
+    <form onSubmit={handleSubmit} className="space-y-6">
       {hint ? (
-        <div className="rounded-xl border border-border bg-muted/40 px-4 py-3 text-sm text-muted-foreground">
+        <div className="rounded-2xl border border-border bg-muted/40 px-4 py-3 text-sm text-muted-foreground">
           {hint}
         </div>
       ) : null}
 
-      <label className="block space-y-2 text-sm">
-        <span className="font-medium">Email</span>
-        <input
-          type="email"
-          value={email}
-          onChange={(event) => setEmail(event.target.value)}
-          disabled={disabled || loading}
-          required
-          autoComplete="email"
-          className="h-11 w-full rounded-xl border border-input bg-background px-4 text-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/20 disabled:cursor-not-allowed disabled:opacity-60"
-          placeholder="admin@example.com"
-        />
-      </label>
+      <div className="space-y-4">
+        <label className="block space-y-2 text-sm">
+          <span className="font-medium text-foreground">Email</span>
+          <input
+            type="email"
+            value={email}
+            onChange={(event) => setEmail(event.target.value)}
+            disabled={disabled || loading}
+            required
+            autoComplete="email"
+            placeholder="admin@example.com"
+            className="h-12 w-full rounded-2xl border border-input bg-background px-4 text-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/20 disabled:cursor-not-allowed disabled:opacity-60"
+          />
+        </label>
 
-      <label className="block space-y-2 text-sm">
-        <span className="font-medium">Password</span>
-        <input
-          type="password"
-          value={password}
-          onChange={(event) => setPassword(event.target.value)}
-          disabled={disabled || loading}
-          required
-          autoComplete="current-password"
-          className="h-11 w-full rounded-xl border border-input bg-background px-4 text-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/20 disabled:cursor-not-allowed disabled:opacity-60"
-          placeholder="Enter your password"
-        />
-      </label>
+        <label className="block space-y-2 text-sm">
+          <span className="font-medium text-foreground">Password</span>
+          <div className="relative">
+            <input
+              type={showPassword ? "text" : "password"}
+              value={password}
+              onChange={(event) => setPassword(event.target.value)}
+              disabled={disabled || loading}
+              required
+              autoComplete="current-password"
+              placeholder="Enter your password"
+              className="h-12 w-full rounded-2xl border border-input bg-background px-4 pr-12 text-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/20 disabled:cursor-not-allowed disabled:opacity-60"
+            />
+            <button
+              type="button"
+              onClick={() => setShowPassword((current) => !current)}
+              className="absolute right-3 top-1/2 inline-flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-lg text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+              aria-label={showPassword ? "Hide password" : "Show password"}
+            >
+              {showPassword ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
+            </button>
+          </div>
+        </label>
+      </div>
 
       {error ? (
-        <div className="rounded-xl border border-destructive/30 bg-destructive/10 px-4 py-3 text-sm text-destructive">
+        <div className="rounded-2xl border border-destructive/30 bg-destructive/10 px-4 py-3 text-sm text-destructive">
           {error}
         </div>
       ) : null}
@@ -119,11 +132,16 @@ export default function AdminLoginForm({ disabled = false }: { disabled?: boolea
       <button
         type="submit"
         disabled={disabled || loading}
-        className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-xl bg-primary px-4 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 disabled:cursor-not-allowed disabled:opacity-60"
+        className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-royal-green via-royal-blue to-purple px-4 text-sm font-medium text-white shadow-lg shadow-royal-blue/15 transition hover:brightness-105 disabled:cursor-not-allowed disabled:opacity-60"
       >
         {loading ? <Loader2 className="h-4 w-4 animate-spin" /> : <Shield className="h-4 w-4" />}
-        {loading ? "Signing in..." : "Sign in"}
+        {loading ? "Signing in..." : "Sign in to admin"}
       </button>
+
+      <div className="rounded-2xl border border-border bg-muted/20 px-4 py-3 text-xs leading-6 text-muted-foreground">
+        Accounts are created outside the public site. Use the Supabase dashboard and the admin
+        provisioning function to establish administrator access.
+      </div>
     </form>
   );
 }

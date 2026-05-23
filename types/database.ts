@@ -250,7 +250,16 @@ export interface Database {
       }
     }
     Views: {}
-    Functions: {}
+    Functions: {
+      provision_admin_profile: {
+        Args: {
+          p_user_id?: string | null
+          p_email?: string | null
+          p_display_name?: string | null
+        }
+        Returns: Database["public"]["Tables"]["profiles"]["Row"]
+      }
+    }
     Enums: {}
   }
 }
