@@ -60,6 +60,7 @@ export interface NavTranslations {
   terms: string;
   cookies: string;
   admin: string;
+  menu: string;
 }
 
 export interface HomeTranslations {
@@ -74,6 +75,12 @@ export interface HomeTranslations {
     title: string;
     subtitle: string;
     visitProject: string;
+    questhuntDesc: string;
+    gamehubDesc: string;
+    storyforgeDesc: string;
+    librakeeperDesc: string;
+    velvetgalaxyDesc: string;
+    ascentlegacyDesc: string;
   };
   values: {
     title: string;

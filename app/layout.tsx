@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import { ThemeProvider } from "@/components/theme-provider";
 import Navbar from "@/components/layout/navbar";
@@ -14,8 +14,10 @@ const inter = Inter({
   variable: "--font-inter",
 });
 
+const appUrl = (process.env.NEXT_PUBLIC_APP_URL || "https://nebulaforge.com").replace(/\/+$/, "");
+
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL || "https://nebulaforge.com"),
+  metadataBase: new URL(appUrl),
   title: {
     default: "Nebula Forge Digital Studio",
     template: "%s | Nebula Forge",
@@ -31,23 +33,62 @@ export const metadata: Metadata = {
     "Montreal",
   ],
   authors: [{ name: "Nebula Forge Digital Studio" }],
+  creator: "Nebula Forge Digital Studio",
   robots: {
     index: true,
     follow: true,
   },
+  alternates: {
+    canonical: "/",
+    languages: {
+      "en-CA": "/",
+      "fr-CA": "/",
+      "x-default": "/",
+    },
+  },
   openGraph: {
     type: "website",
+    locale: "en_CA",
+    alternateLocale: "fr_CA",
     siteName: "Nebula Forge Digital Studio",
     title: "Nebula Forge Digital Studio",
     description:
       "Building immersive digital experiences across gaming, social platforms, finance, and creative tools.",
+    images: [
+      {
+        url: "/images/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Nebula Forge Digital Studio",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Nebula Forge Digital Studio",
     description:
       "Building immersive digital experiences across gaming, social platforms, finance, and creative tools.",
+    images: ["/images/og-image.png"],
   },
+  icons: {
+    icon: "/favicon.svg",
+    apple: "/apple-touch-icon.png",
+  },
+  manifest: "/manifest.webmanifest",
+  formatDetection: {
+    telephone: false,
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#fafbfc" },
+    { media: "(prefers-color-scheme: dark)", color: "#0f172a" },
+  ],
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 5,
+  userScalable: true,
 };
 
 export default function RootLayout({
@@ -58,10 +99,13 @@ export default function RootLayout({
   return (
     <html lang="en" className={inter.variable} suppressHydrationWarning>
       <body className="min-h-screen bg-background font-sans antialiased">
-        <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:rounded-lg focus:bg-primary focus:px-4 focus:py-2 focus:text-sm focus:text-primary-foreground">
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:rounded-lg focus:bg-primary focus:px-4 focus:py-2 focus:text-sm focus:text-primary-foreground focus:ring-2 focus:ring-royal-blue/40 focus:ring-offset-2"
+        >
           Skip to content
         </a>
-        <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
+        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false} disableTransitionOnChange storageKey="nebulaforge-theme">
           <I18nProvider>
             <QueryProvider>
               <div className="relative flex min-h-screen flex-col">

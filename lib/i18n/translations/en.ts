@@ -66,6 +66,7 @@ const en: Translations = {
     terms: "Terms",
     cookies: "Cookies",
     admin: "Admin",
+    menu: "Menu",
   },
 
   home: {
@@ -82,6 +83,18 @@ const en: Translations = {
       subtitle:
         "A diverse suite of applications spanning gaming, content creation, finance, and social platforms.",
       visitProject: "Visit",
+      questhuntDesc:
+        "Geocaching transformed into a gamified adventure platform with virtual, physical, and hybrid quests.",
+      gamehubDesc:
+        "WebGPU-powered gaming platform with casual and competitive browser games.",
+      storyforgeDesc:
+        "Interactive narrative authoring platform with branching stories and collaborative editing.",
+      librakeeperDesc:
+        "Financial management and bookkeeping for small businesses and freelancers.",
+      velvetgalaxyDesc:
+        "Social network and marketplace for artists, creators, and collectors.",
+      ascentlegacyDesc:
+        "Worldbuilding platform exploring African civilizations and cultural heritage.",
     },
     values: {
       title: "How We Build",

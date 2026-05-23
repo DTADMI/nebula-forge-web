@@ -1,11 +1,12 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { useState, useMemo, useCallback } from "react";
+import { useState, useEffect, useRef, useMemo, useCallback } from "react";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { cn } from "@/lib/utils";
-import { Menu, X, Sparkles } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { useFeatureFlags } from "@/lib/use-feature-flags";
 import { useTranslation } from "@/lib/i18n/provider";
 import { LanguageSwitcher } from "@/components/language-switcher";
@@ -13,11 +14,42 @@ import { LanguageSwitcher } from "@/components/language-switcher";
 export default function Navbar() {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
+  const menuRef = useRef<HTMLDivElement | null>(null);
+  const toggleButtonRef = useRef<HTMLButtonElement | null>(null);
   const { check, loading } = useFeatureFlags();
   const { t } = useTranslation();
 
   const handleToggle = useCallback(() => setMobileOpen((prev) => !prev), []);
   const handleClose = useCallback(() => setMobileOpen(false), []);
+
+  // Close on Escape key
+  useEffect(() => {
+    if (!mobileOpen) return;
+    const handleKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setMobileOpen(false);
+      }
+    };
+    document.addEventListener("keydown", handleKey);
+    return () => document.removeEventListener("keydown", handleKey);
+  }, [mobileOpen]);
+
+  // Close on outside click
+  useEffect(() => {
+    if (!mobileOpen) return;
+    const handleClick = (event: MouseEvent) => {
+      if (
+        menuRef.current &&
+        !menuRef.current.contains(event.target as Node) &&
+        toggleButtonRef.current &&
+        !toggleButtonRef.current.contains(event.target as Node)
+      ) {
+        setMobileOpen(false);
+      }
+    };
+    document.addEventListener("mousedown", handleClick);
+    return () => document.removeEventListener("mousedown", handleClick);
+  }, [mobileOpen]);
 
   const NAV_LINKS_ALL = useMemo(
     () => [
@@ -44,25 +76,39 @@ export default function Navbar() {
   }
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container mx-auto flex h-16 max-w-7xl items-center justify-between px-4">
-        <Link href="/" className="flex items-center gap-2 font-semibold text-lg">
-          <Sparkles className="h-5 w-5 text-royal-green" />
-          <span className="bg-gradient-to-r from-royal-green via-royal-blue to-purple bg-clip-text text-transparent">
-            Nebula Forge
-          </span>
+    <header className="fixed top-0 left-0 right-0 z-50 w-full border-b border-border/40 bg-background/80 backdrop-blur-md supports-[backdrop-filter]:bg-background/60">
+      <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-2 sm:px-3 md:px-4 gap-2 md:gap-3">
+        <Link href="/" className="flex items-center gap-2 group min-w-0 shrink-0">
+          <div className="relative w-10 h-10 sm:w-11 sm:h-11 group-hover:scale-105 transition-transform">
+            <Image
+              src="/images/NebulaForge_logo.png"
+              alt="Nebula Forge Logo"
+              width={44}
+              height={44}
+              className="object-contain"
+              priority
+            />
+          </div>
+          <div className="hidden sm:flex flex-col min-w-0">
+            <span className="font-bold text-lg leading-none bg-gradient-to-r from-royal-green via-royal-blue to-purple bg-clip-text text-transparent">
+              Nebula Forge
+            </span>
+            <span className="truncate text-[10px] text-muted-foreground tracking-wider uppercase hidden lg:block">
+              Digital Studio
+            </span>
+          </div>
         </Link>
 
-        <nav className="hidden md:flex items-center gap-6">
+        <nav className="hidden md:flex items-center gap-1 lg:gap-4">
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
               className={cn(
-                "text-sm font-medium transition-colors hover:text-primary",
+                "text-sm font-medium transition-colors rounded-md px-2 lg:px-3 py-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 focus-visible:ring-offset-2",
                 pathname === link.href
-                  ? "text-primary"
-                  : "text-muted-foreground"
+                  ? "text-primary bg-primary/10"
+                  : "text-muted-foreground hover:text-foreground hover:bg-accent"
               )}
             >
               {link.label}
@@ -70,62 +116,81 @@ export default function Navbar() {
           ))}
         </nav>
 
-        <div className="hidden md:flex items-center gap-4">
+        <div className="hidden md:flex items-center gap-2 lg:gap-4 shrink-0">
           <LanguageSwitcher />
           <ThemeToggle />
           <Link
             href="https://questhunt.app"
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-lg bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:bg-primary/90 transition-colors"
+            className="rounded-lg bg-primary px-3 lg:px-4 py-2 text-sm font-medium text-primary-foreground hover:bg-primary/90 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 focus-visible:ring-offset-2 whitespace-nowrap"
           >
+            <span className="hidden lg:inline">Try </span>
             QuestHunt
           </Link>
         </div>
 
         <button
-          className="md:hidden p-2 text-muted-foreground"
+          ref={toggleButtonRef}
+          className="md:hidden p-2 text-muted-foreground hover:text-foreground rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 focus-visible:ring-offset-2 shrink-0"
           onClick={handleToggle}
           aria-label="Toggle navigation"
           aria-expanded={mobileOpen}
         >
           {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
-      </div>
+      </nav>
 
-      {mobileOpen && (
-        <nav className="md:hidden border-t border-border bg-background">
-          <div className="container mx-auto px-4 py-4 space-y-3">
-            {navLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                onClick={handleClose}
-                className={cn(
-                  "block py-2 text-sm font-medium transition-colors hover:text-primary",
-                  pathname === link.href
-                    ? "text-primary"
-                    : "text-muted-foreground"
-                )}
-              >
-                {link.label}
-              </Link>
-            ))}
-            <div className="pt-3 border-t border-border flex flex-wrap items-center justify-between gap-2">
-              <LanguageSwitcher />
-              <ThemeToggle />
-              <Link
-                href="https://questhunt.app"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-lg bg-primary px-4 py-2 text-sm font-medium text-primary-foreground"
-              >
-                QuestHunt
-              </Link>
-            </div>
+      <div
+        ref={menuRef}
+        className={cn(
+          "md:hidden overflow-hidden transition-all duration-300 bg-background border-b border-border",
+          mobileOpen ? "max-h-[85vh]" : "max-h-0"
+        )}
+      >
+        <div className="container mx-auto px-4 py-4 flex flex-col gap-4 max-h-[calc(85vh-1rem)] overflow-y-auto">
+          <div className="flex items-center justify-between border-b border-border pb-3">
+            <span className="text-sm font-semibold text-foreground">{t("nav.menu")}</span>
+            <button
+              onClick={handleClose}
+              className="p-1 rounded-lg hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 focus-visible:ring-offset-2"
+              aria-label="Close menu"
+            >
+              <X className="h-5 w-5" />
+            </button>
           </div>
-        </nav>
-      )}
+          {navLinks.map((link) => (
+            <Link
+              key={link.href}
+              href={link.href}
+              className={cn(
+                "text-muted-foreground hover:text-foreground transition-colors font-medium py-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 rounded",
+                pathname === link.href && "text-primary"
+              )}
+              onClick={handleClose}
+            >
+              {link.label}
+            </Link>
+          ))}
+
+          <div className="py-2">
+            <LanguageSwitcher />
+          </div>
+
+          <div className="flex flex-col gap-2 pt-2 border-t border-border">
+            <ThemeToggle />
+            <Link
+              href="https://questhunt.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={handleClose}
+              className="rounded-lg bg-primary px-4 py-2.5 text-sm font-medium text-primary-foreground text-center hover:bg-primary/90 transition-colors"
+            >
+              Try QuestHunt
+            </Link>
+          </div>
+        </div>
+      </div>
     </header>
   );
 }

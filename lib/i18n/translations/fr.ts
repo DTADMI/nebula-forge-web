@@ -66,6 +66,7 @@ const fr: Translations = {
     terms: "Conditions",
     cookies: "Témoins",
     admin: "Admin",
+    menu: "Menu",
   },
 
   home: {
@@ -82,6 +83,18 @@ const fr: Translations = {
       subtitle:
         "Une gamme diversifiée d'applications couvrant les jeux, la création de contenu, la finance et les plateformes sociales.",
       visitProject: "Visiter",
+      questhuntDesc:
+        "Le géocaching transformé en une plateforme d'aventure ludique avec des quêtes virtuelles, physiques et hybrides.",
+      gamehubDesc:
+        "Plateforme de jeux propulsée par WebGPU avec des jeux de navigateur occasionnels et compétitifs.",
+      storyforgeDesc:
+        "Plateforme de création narrative interactive avec des histoires à embranchements et édition collaborative.",
+      librakeeperDesc:
+        "Gestion financière et tenue de livres pour les petites entreprises et les pigistes.",
+      velvetgalaxyDesc:
+        "Réseau social et marché pour les artistes, créateurs et collectionneurs.",
+      ascentlegacyDesc:
+        "Plateforme de construction de mondes explorant les civilisations africaines et le patrimoine culturel.",
     },
     values: {
       title: "Notre méthode",
