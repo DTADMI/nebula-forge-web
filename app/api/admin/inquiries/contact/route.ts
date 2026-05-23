@@ -1,7 +1,13 @@
-import { NextResponse } from "next/server";
+import { NextResponse, type NextRequest } from "next/server";
+import { requireAdminApi, withAdminApiResponse } from "@/lib/auth/admin";
 import { createAdminClient } from "@/lib/supabase/admin";
 
-export async function GET() {
+export async function GET(request: NextRequest) {
+  const auth = await requireAdminApi(request);
+  if (!auth.user) {
+    return auth.response;
+  }
+
   try {
     const supabase = createAdminClient();
     const { data, error } = await supabase
@@ -10,24 +16,38 @@ export async function GET() {
       .order("created_at", { ascending: false });
 
     if (error) {
-      return NextResponse.json({ error: error.message }, { status: 500 });
+      return withAdminApiResponse(
+        auth.response,
+        NextResponse.json({ error: error.message }, { status: 500 })
+      );
     }
 
-    return NextResponse.json({ inquiries: data ?? [] });
-  } catch (e) {
-    return NextResponse.json(
-      { error: e instanceof Error ? e.message : "Unknown error" },
-      { status: 500 }
+    return withAdminApiResponse(auth.response, NextResponse.json({ inquiries: data ?? [] }));
+  } catch (error) {
+    return withAdminApiResponse(
+      auth.response,
+      NextResponse.json(
+        { error: error instanceof Error ? error.message : "Unknown error" },
+        { status: 500 }
+      )
     );
   }
 }
 
-export async function PATCH(request: Request) {
+export async function PATCH(request: NextRequest) {
+  const auth = await requireAdminApi(request);
+  if (!auth.user) {
+    return auth.response;
+  }
+
   try {
     const { id, status } = await request.json();
 
     if (!id || !status) {
-      return NextResponse.json({ error: "id and status are required" }, { status: 400 });
+      return withAdminApiResponse(
+        auth.response,
+        NextResponse.json({ error: "id and status are required" }, { status: 400 })
+      );
     }
 
     const supabase = createAdminClient();
@@ -37,14 +57,20 @@ export async function PATCH(request: Request) {
       .eq("id", id);
 
     if (error) {
-      return NextResponse.json({ error: error.message }, { status: 500 });
+      return withAdminApiResponse(
+        auth.response,
+        NextResponse.json({ error: error.message }, { status: 500 })
+      );
     }
 
-    return NextResponse.json({ success: true });
-  } catch (e) {
-    return NextResponse.json(
-      { error: e instanceof Error ? e.message : "Unknown error" },
-      { status: 500 }
+    return withAdminApiResponse(auth.response, NextResponse.json({ success: true, id, status }));
+  } catch (error) {
+    return withAdminApiResponse(
+      auth.response,
+      NextResponse.json(
+        { error: error instanceof Error ? error.message : "Unknown error" },
+        { status: 500 }
+      )
     );
   }
 }

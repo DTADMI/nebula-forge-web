@@ -17,9 +17,7 @@ export default function UpcomingPage() {
   const { check } = useFeatureFlags();
   const { t } = useTranslation();
 
-  const projects = UPCOMING_PROJECTS_DEFAULTS.filter(
-    (p) => p.isActive && check(p.featureFlagId)
-  );
+  const projects = UPCOMING_PROJECTS_DEFAULTS.filter((project) => check(project.featureFlagId));
 
   return (
     <div className="container mx-auto max-w-6xl px-4 py-16">

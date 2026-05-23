@@ -1,46 +1,52 @@
 "use client";
 
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
+import { Loader2, Shield } from "lucide-react";
 import { createBrowserClient } from "@/lib/supabase/client";
-import { Shield, Loader2 } from "lucide-react";
 
 interface ProfileRow {
   role: string | null;
 }
 
-export default function AdminLoginForm() {
+const reasonMessages: Record<string, string> = {
+  forbidden: "Access denied. Administrator privileges are required.",
+  "auth-unavailable": "Authentication is unavailable in this environment.",
+  "rate-limited": "Too many attempts. Wait a moment before trying again.",
+};
+
+export default function AdminLoginForm({ disabled = false }: { disabled?: boolean }) {
   const router = useRouter();
   const searchParams = useSearchParams();
+  const redirect = searchParams.get("redirect") || "/admin";
+  const initialReason = searchParams.get("reason");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
+  const hint = useMemo(
+    () => (initialReason ? reasonMessages[initialReason] ?? "" : ""),
+    [initialReason]
+  );
 
-  const redirect = searchParams.get("redirect") || "/admin";
+  async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (disabled) {
+      return;
+    }
 
-  async function handleSubmit(e: React.FormEvent) {
-    e.preventDefault();
     setError("");
     setLoading(true);
 
     try {
       const supabase = createBrowserClient();
-
       const { data, error: signInError } = await supabase.auth.signInWithPassword({
         email,
         password,
       });
 
-      if (signInError) {
-        setError("Invalid credentials. Access restricted to authorized administrators.");
-        setLoading(false);
-        return;
-      }
-
-      if (!data.user) {
-        setError("Authentication failed.");
-        setLoading(false);
+      if (signInError || !data.user) {
+        setError("Invalid credentials. Access is restricted to authorized administrators.");
         return;
       }
 
@@ -51,18 +57,18 @@ export default function AdminLoginForm() {
         .single();
 
       const typedProfile = profile as ProfileRow | null;
-
-      if (profileError || !typedProfile || typedProfile.role !== "admin") {
+      if (profileError || typedProfile?.role !== "admin") {
         await supabase.auth.signOut();
-        setError("Access denied. Administrator privileges required.");
-        setLoading(false);
+        setError("Access denied. Administrator privileges are required.");
         return;
       }
 
       router.push(redirect);
       router.refresh();
-    } catch {
-      setError("An unexpected error occurred. Please try again.");
+    } catch (submitError) {
+      setError(
+        submitError instanceof Error ? submitError.message : "An unexpected error occurred."
+      );
     } finally {
       setLoading(false);
     }
@@ -70,55 +76,53 @@ export default function AdminLoginForm() {
 
   return (
     <form onSubmit={handleSubmit} className="space-y-5">
-      <div>
-        <label htmlFor="email" className="block text-sm font-medium mb-1.5">
-          Email
-        </label>
+      {hint ? (
+        <div className="rounded-xl border border-border bg-muted/40 px-4 py-3 text-sm text-muted-foreground">
+          {hint}
+        </div>
+      ) : null}
+
+      <label className="block space-y-2 text-sm">
+        <span className="font-medium">Email</span>
         <input
           type="email"
-          id="email"
           value={email}
-          onChange={(e) => setEmail(e.target.value)}
+          onChange={(event) => setEmail(event.target.value)}
+          disabled={disabled || loading}
           required
-          placeholder="admin@example.com"
-          className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
           autoComplete="email"
+          className="h-11 w-full rounded-xl border border-input bg-background px-4 text-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/20 disabled:cursor-not-allowed disabled:opacity-60"
+          placeholder="admin@example.com"
         />
-      </div>
+      </label>
 
-      <div>
-        <label htmlFor="password" className="block text-sm font-medium mb-1.5">
-          Password
-        </label>
+      <label className="block space-y-2 text-sm">
+        <span className="font-medium">Password</span>
         <input
           type="password"
-          id="password"
           value={password}
-          onChange={(e) => setPassword(e.target.value)}
+          onChange={(event) => setPassword(event.target.value)}
+          disabled={disabled || loading}
           required
-          placeholder="Enter your password"
-          className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
           autoComplete="current-password"
+          className="h-11 w-full rounded-xl border border-input bg-background px-4 text-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/20 disabled:cursor-not-allowed disabled:opacity-60"
+          placeholder="Enter your password"
         />
-      </div>
+      </label>
 
-      {error && (
-        <div className="rounded-lg border border-destructive/30 bg-destructive/10 px-4 py-3 text-sm text-destructive">
+      {error ? (
+        <div className="rounded-xl border border-destructive/30 bg-destructive/10 px-4 py-3 text-sm text-destructive">
           {error}
         </div>
-      )}
+      ) : null}
 
       <button
         type="submit"
-        disabled={loading}
-        className="w-full rounded-lg bg-primary px-4 py-2.5 text-sm font-medium text-primary-foreground hover:bg-primary/90 disabled:opacity-50 transition-colors inline-flex items-center justify-center gap-2"
+        disabled={disabled || loading}
+        className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-xl bg-primary px-4 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 disabled:cursor-not-allowed disabled:opacity-60"
       >
-        {loading ? (
-          <Loader2 className="h-4 w-4 animate-spin" />
-        ) : (
-          <Shield className="h-4 w-4" />
-        )}
-        {loading ? "Signing in..." : "Sign In"}
+        {loading ? <Loader2 className="h-4 w-4 animate-spin" /> : <Shield className="h-4 w-4" />}
+        {loading ? "Signing in..." : "Sign in"}
       </button>
     </form>
   );

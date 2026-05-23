@@ -1,18 +1,29 @@
-import { createClient as createSupabaseClient } from "@supabase/supabase-js";
+"use client";
 
-let browserClient: ReturnType<typeof createSupabaseClient> | null = null;
+import { createBrowserClient as createSupabaseBrowserClient } from "@supabase/ssr";
+import type { Database } from "@/types/database";
 
-export function createBrowserClient() {
-  if (browserClient) return browserClient;
+let browserClient: ReturnType<typeof createSupabaseBrowserClient<Database>> | null = null;
 
-  const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
-  const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+function getSupabaseBrowserConfig() {
+  const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL ?? process.env.SUPABASE_URL;
+  const supabaseAnonKey =
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? process.env.SUPABASE_ANON_KEY;
 
   if (!supabaseUrl || !supabaseAnonKey) {
-    throw new Error("Missing NEXT_PUBLIC_SUPABASE_URL or NEXT_PUBLIC_SUPABASE_ANON_KEY");
+    throw new Error("Missing Supabase browser auth configuration.");
   }
 
-  browserClient = createSupabaseClient(supabaseUrl, supabaseAnonKey);
+  return { supabaseUrl, supabaseAnonKey };
+}
+
+export function createBrowserClient() {
+  if (browserClient) {
+    return browserClient;
+  }
+
+  const { supabaseUrl, supabaseAnonKey } = getSupabaseBrowserConfig();
+  browserClient = createSupabaseBrowserClient<Database>(supabaseUrl, supabaseAnonKey);
   return browserClient;
 }
 
