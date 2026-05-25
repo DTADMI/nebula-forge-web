@@ -40,6 +40,7 @@
 - Use `rg` first and by default for repo search.
 - Scope searches and avoid heavy folders: `node_modules`, `.next`, `.qodo`, `.idea`.
 - Never use `Get-ChildItem -Recurse | Select-String` for repo content search.
+- Use `pnpm`/`pnpx` rather than `npm`/`npx` for all package management and script execution.
 
 ### Change Safety
 
