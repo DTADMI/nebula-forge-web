@@ -12,7 +12,7 @@ export const SUPPORTED_LOCALES: Locale[] = [
   { code: "fr", name: "French", nativeName: "Français", direction: "ltr" },
 ];
 
-export const defaultLocale: LocaleCode = "en";
+export const defaultLocale: LocaleCode = "fr";
 
 export function getLanguage(code: string): Locale | undefined {
   return SUPPORTED_LOCALES.find((l) => l.code === code);

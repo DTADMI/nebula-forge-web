@@ -83,10 +83,10 @@ export default function Navbar() {
             <Image
               src="/images/NebulaForge_logo.png"
               alt="Nebula Forge Logo"
-              width={44}
-              height={44}
+              fill
               className="object-contain"
               priority
+              sizes="44px"
             />
           </div>
           <div className="hidden sm:flex flex-col min-w-0">

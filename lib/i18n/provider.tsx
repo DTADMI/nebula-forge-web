@@ -45,8 +45,8 @@ function interpolate(value: string, params?: Record<string, string | number>): s
   });
 }
 
-function resolveInitialLocale(initialLocale?: LocaleCode): LocaleCode {
-  if (!isBrowser) return initialLocale ?? defaultLocale;
+function resolveClientLocale(fallback: LocaleCode): LocaleCode {
+  if (!isBrowser) return fallback;
   try {
     const stored = localStorage.getItem(COOKIE_NAME) as LocaleCode | null;
     if (stored && translationsMap[stored]) return stored;
@@ -62,27 +62,47 @@ function resolveInitialLocale(initialLocale?: LocaleCode): LocaleCode {
       if (baseLocale) return baseLocale.code;
     }
   }
-  return initialLocale ?? defaultLocale;
+  return fallback;
 }
 
 export function I18nProvider({
   children,
   initialLocale,
+  initialTranslations,
 }: {
   children: React.ReactNode;
   initialLocale?: LocaleCode;
+  initialTranslations?: Translations;
 }) {
-  const [locale, setLocaleState] = useState<LocaleCode>(resolveInitialLocale(initialLocale));
-
-  const [translations, setTranslations] = useState<Translations>(() =>
-    translationsMap[resolveInitialLocale(initialLocale)] ?? enTranslations
+  const [locale, setLocaleState] = useState<LocaleCode>(initialLocale ?? defaultLocale);
+  const [translations, setTranslations] = useState<Translations>(
+    initialTranslations ?? enTranslations
   );
 
   const loadTranslations = useCallback((localeCode: LocaleCode) => {
     setTranslations(translationsMap[localeCode] ?? enTranslations);
   }, []);
 
-  // Sync locale to DOM and storage
+  // Re-resolve locale on client after hydration to pick up localStorage/browser preference
+  useEffect(() => {
+    if (!isBrowser) return;
+    const resolved = resolveClientLocale(initialLocale ?? defaultLocale);
+    if (resolved !== locale) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      setLocaleState(resolved);
+      loadTranslations(resolved);
+    }
+    document.documentElement.lang = resolved;
+    document.documentElement.dir = isRTL(resolved) ? "rtl" : "ltr";
+    try {
+      const isSecure = window.location.protocol === "https:";
+      document.cookie = `${COOKIE_NAME}=${resolved}; path=/; max-age=${COOKIE_MAX_AGE}; samesite=lax${isSecure ? "; secure" : ""}`;
+    } catch {
+      // Silent
+    }
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Sync locale to DOM and storage on change
   useEffect(() => {
     if (!isBrowser) return;
     document.documentElement.lang = locale;

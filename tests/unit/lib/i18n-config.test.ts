@@ -8,8 +8,8 @@ describe("i18n config", () => {
     expect(codes).toContain("fr");
   });
 
-  it("default locale is en", () => {
-    expect(defaultLocale).toBe("en");
+  it("default locale is fr", () => {
+    expect(defaultLocale).toBe("fr");
   });
 
   it("getLanguage returns correct locale", () => {

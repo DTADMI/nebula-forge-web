@@ -3,10 +3,7 @@ import { Inter } from "next/font/google";
 import { ThemeProvider } from "@/components/theme-provider";
 import Navbar from "@/components/layout/navbar";
 import Footer from "@/components/layout/footer";
-import { Analytics } from "@vercel/analytics/react";
-import { SpeedInsights } from "@vercel/speed-insights/next";
-import { I18nProvider } from "@/lib/i18n/provider";
-import { QueryProvider } from "@/lib/query-provider";
+import I18nServerProvider from "@/lib/i18n/server-provider";
 import "./globals.css";
 
 const inter = Inter({
@@ -106,18 +103,14 @@ export default function RootLayout({
           Skip to content
         </a>
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false} disableTransitionOnChange storageKey="nebulaforge-theme">
-          <I18nProvider>
-            <QueryProvider>
-              <div className="relative flex min-h-screen flex-col">
-                <Navbar />
-                <main id="main-content" className="flex-1">{children}</main>
-                <Footer />
-              </div>
-            </QueryProvider>
-          </I18nProvider>
+          <I18nServerProvider>
+            <div className="relative flex min-h-screen flex-col">
+              <Navbar />
+              <main id="main-content" className="flex-1">{children}</main>
+              <Footer />
+            </div>
+          </I18nServerProvider>
         </ThemeProvider>
-        <Analytics />
-        <SpeedInsights />
       </body>
     </html>
   );
