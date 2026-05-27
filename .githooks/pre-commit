@@ -16,6 +16,10 @@ echo "→ Unit tests..."
 pnpm test
 
 echo ""
+echo "→ Supabase security guardrails..."
+pnpm check:supabase-security
+
+echo ""
 echo "→ Production build..."
 pnpm build
 

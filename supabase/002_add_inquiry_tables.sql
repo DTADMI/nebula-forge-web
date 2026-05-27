@@ -19,7 +19,7 @@ ALTER TABLE public.contact_inquiries ENABLE ROW LEVEL SECURITY;
 CREATE POLICY "Admin full access for contact inquiries"
   ON public.contact_inquiries
   FOR ALL
-  USING (auth.role() = 'authenticated');
+  USING (public.is_admin());
 
 -- Partner Inquiries table
 CREATE TABLE IF NOT EXISTS public.partner_inquiries (
@@ -42,7 +42,7 @@ ALTER TABLE public.partner_inquiries ENABLE ROW LEVEL SECURITY;
 CREATE POLICY "Admin full access for partner inquiries"
   ON public.partner_inquiries
   FOR ALL
-  USING (auth.role() = 'authenticated');
+  USING (public.is_admin());
 
 -- Triggers for updated_at
 CREATE TRIGGER update_contact_inquiries_updated_at

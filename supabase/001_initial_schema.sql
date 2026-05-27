@@ -27,7 +27,7 @@ CREATE POLICY "Public read access for feature flags"
 CREATE POLICY "Admin full access for feature flags"
   ON public.feature_flags
   FOR ALL
-  USING (auth.role() = 'authenticated');
+  USING (public.is_admin());
 
 -- Profiles table
 CREATE TABLE IF NOT EXISTS public.profiles (
@@ -49,7 +49,7 @@ CREATE POLICY "Users can view own profile"
 CREATE POLICY "Admin full access for profiles"
   ON public.profiles
   FOR ALL
-  USING (auth.role() = 'authenticated');
+  USING (public.is_admin());
 
 -- CMS Pages table
 CREATE TABLE IF NOT EXISTS public.cms_pages (
@@ -75,7 +75,7 @@ CREATE POLICY "Public read published pages"
 CREATE POLICY "Admin full access for cms_pages"
   ON public.cms_pages
   FOR ALL
-  USING (auth.role() = 'authenticated');
+  USING (public.is_admin());
 
 -- CMS Blog Posts table
 CREATE TABLE IF NOT EXISTS public.cms_blog_posts (
@@ -102,7 +102,7 @@ CREATE POLICY "Public read published blog posts"
 CREATE POLICY "Admin full access for blog posts"
   ON public.cms_blog_posts
   FOR ALL
-  USING (auth.role() = 'authenticated');
+  USING (public.is_admin());
 
 -- Upcoming Projects table
 CREATE TABLE IF NOT EXISTS public.upcoming_projects (
@@ -132,7 +132,7 @@ CREATE POLICY "Public read active upcoming projects"
 CREATE POLICY "Admin full access for upcoming projects"
   ON public.upcoming_projects
   FOR ALL
-  USING (auth.role() = 'authenticated');
+  USING (public.is_admin());
 
 -- Site Settings table
 CREATE TABLE IF NOT EXISTS public.site_settings (
@@ -146,6 +146,17 @@ CREATE TABLE IF NOT EXISTS public.site_settings (
 
 ALTER TABLE public.site_settings ENABLE ROW LEVEL SECURITY;
 
+-- Helper function for admin-only policies
+CREATE OR REPLACE FUNCTION public.is_admin()
+RETURNS BOOLEAN AS $$
+BEGIN
+  RETURN EXISTS (
+    SELECT 1 FROM public.profiles
+    WHERE id = auth.uid() AND role = 'admin'
+  );
+END;
+$$ LANGUAGE plpgsql SECURITY DEFINER SET search_path = '';
+
 CREATE POLICY "Public read site settings"
   ON public.site_settings
   FOR SELECT
@@ -154,7 +165,7 @@ CREATE POLICY "Public read site settings"
 CREATE POLICY "Admin full access for site settings"
   ON public.site_settings
   FOR ALL
-  USING (auth.role() = 'authenticated');
+  USING (public.is_admin());
 
 -- Auto-update updated_at trigger
 CREATE OR REPLACE FUNCTION public.update_updated_at_column()
