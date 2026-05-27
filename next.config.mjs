@@ -18,14 +18,15 @@ const nextConfig = {
     },
   },
   async headers() {
+    const isDev = process.env.NODE_ENV !== "production";
     const csp = [
       "default-src 'self'",
-      "script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob:",
+      `script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob: https://vercel.live https://*.vercel-scripts.com https://pagead2.googlesyndication.com${isDev ? " 'unsafe-eval'" : ""}`,
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
       "font-src 'self' https://fonts.gstatic.com https://fonts.googleapis.com data: blob:",
-      "img-src 'self' data: blob: https:",
-      "connect-src 'self' blob:",
-      "frame-src 'self'",
+      "img-src 'self' data: blob: https: https://pagead2.googlesyndication.com",
+      "connect-src 'self' blob: https://vitals.vercel-insights.com https://*.vercel-insights.com https://pagead2.googlesyndication.com",
+      "frame-src 'self' https://vercel.live",
       "worker-src 'self' blob:",
       "object-src 'none'",
       "base-uri 'self'",

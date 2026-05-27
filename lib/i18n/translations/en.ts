@@ -65,7 +65,6 @@ const en: Translations = {
     privacy: "Privacy",
     terms: "Terms",
     cookies: "Cookies",
-    admin: "Admin",
     menu: "Menu",
   },
 

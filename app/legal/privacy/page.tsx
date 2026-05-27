@@ -78,9 +78,9 @@ export default function PrivacyPage() {
 
         <h2>Contact</h2>
         <p>
-          For privacy-related inquiries, contact our Data Protection Officer at{" "}
-          <a href="mailto:privacy@nebulaforge.com" className="text-primary hover:underline">
-            privacy@nebulaforge.com
+          For privacy-related inquiries,{" "}
+          <a href="mailto:nebula.forge.digital.studio@gmail.com?subject=Privacy%20Inquiry" className="text-primary hover:underline">
+            contact our Data Protection Officer via email
           </a>
           .
         </p>

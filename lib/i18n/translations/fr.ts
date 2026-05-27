@@ -65,7 +65,6 @@ const fr: Translations = {
     privacy: "Confidentialité",
     terms: "Conditions",
     cookies: "Témoins",
-    admin: "Admin",
     menu: "Menu",
   },
 

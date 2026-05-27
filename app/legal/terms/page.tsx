@@ -67,9 +67,9 @@ export default function TermsPage() {
 
         <h2>8. Contact</h2>
         <p>
-          For questions about these Terms, contact us at{" "}
-          <a href="mailto:contact@nebulaforge.com" className="text-primary hover:underline">
-            contact@nebulaforge.com
+          For questions about these Terms,{" "}
+          <a href="mailto:nebula.forge.digital.studio@gmail.com?subject=Terms%20of%20Service" className="text-primary hover:underline">
+            contact us via email
           </a>
           .
         </p>

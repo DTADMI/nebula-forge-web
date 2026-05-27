@@ -15,9 +15,9 @@ describe("projects", () => {
     }
   });
 
-  it("has QuestHunt as first project", () => {
-    expect(UPCOMING_PROJECTS_DEFAULTS[0].id).toBe("questhunt");
-    expect(UPCOMING_PROJECTS_DEFAULTS[0].status).toBe("launched");
+  it("has StoryForge as first project", () => {
+    expect(UPCOMING_PROJECTS_DEFAULTS[0].id).toBe("storyforge");
+    expect(UPCOMING_PROJECTS_DEFAULTS[0].status).toBe("development");
   });
 
   it("all projects have required fields", () => {

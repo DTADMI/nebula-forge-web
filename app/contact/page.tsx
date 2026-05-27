@@ -7,10 +7,11 @@ import { useTranslation } from "@/lib/i18n/provider";
 export default function ContactPage() {
   const { t } = useTranslation();
 
+  const CONTACT_EMAIL = "nebula.forge.digital.studio@gmail.com";
   const CONTACT_CARDS = [
-    { title: t("contact.generalTitle"), email: "contact@nebulaforge.com", desc: t("contact.generalDesc"), icon: Mail },
-    { title: t("contact.partnersTitle"), email: "partners@nebulaforge.com", desc: t("contact.partnersDesc"), icon: Handshake },
-    { title: t("contact.supportTitle"), email: "support@nebulaforge.com", desc: t("contact.supportDesc"), icon: Shield },
+    { title: t("contact.generalTitle"), subject: "General%20Inquiry", desc: t("contact.generalDesc"), icon: Mail },
+    { title: t("contact.partnersTitle"), subject: "Partnership", desc: t("contact.partnersDesc"), icon: Handshake },
+    { title: t("contact.supportTitle"), subject: "Support", desc: t("contact.supportDesc"), icon: Shield },
   ];
 
   return (
@@ -27,10 +28,10 @@ export default function ContactPage() {
             <h3 className="font-semibold">{card.title}</h3>
             <p className="mt-2 text-sm text-muted-foreground">{card.desc}</p>
             <a
-              href={`mailto:${card.email}`}
-              className="mt-4 inline-block text-sm font-medium text-primary hover:underline"
+              href={`mailto:${CONTACT_EMAIL}?subject=${card.subject}`}
+              className="mt-4 inline-block rounded-lg bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:bg-primary/90 transition-colors"
             >
-              {card.email}
+              {t("common.buttons.send")}
             </a>
           </div>
         ))}

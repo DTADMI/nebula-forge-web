@@ -18,21 +18,6 @@ export interface UpcomingProject {
 
 export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "updatedAt">[] = [
   {
-    id: "questhunt",
-    name: "QuestHunt",
-    slug: "questhunt",
-    description: "Transforms traditional geocaching into an engaging, social, and gamified experience through a sophisticated three-tier quest type system supporting virtual, physical, and hybrid experiences.",
-    longDescription: "QuestHunt is our flagship product, transforming geocaching into a gamified adventure platform. Players explore Montreal through interactive quests, solving puzzles at real-world locations. Available on web and mobile.",
-    status: "launched",
-    category: "Gaming & Exploration",
-    features: ["Virtual Quests", "Physical Geocaching", "Puzzle Waypoints", "Leaderboards", "Subscription Tiers", "GPS Verification"],
-    technologies: ["Next.js", "Supabase", "Expo", "MapLibre", "Stripe"],
-    links: [{ label: "Visit QuestHunt", url: "https://questhunt.app" }],
-    featureFlagId: "project_questhunt",
-    isActive: true,
-    sortOrder: 1,
-  },
-  {
     id: "storyforge",
     name: "StoryForge",
     slug: "storyforge",
@@ -44,7 +29,7 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     technologies: ["Next.js", "Supabase", "Prisma", "TipTap"],
     featureFlagId: "project_storyforge",
     isActive: false,
-    sortOrder: 2,
+    sortOrder: 1,
   },
   {
     id: "librakeeper",
@@ -58,7 +43,7 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     technologies: ["Next.js", "Prisma", "Supabase", "PostgreSQL"],
     featureFlagId: "project_librakeeper",
     isActive: false,
-    sortOrder: 3,
+    sortOrder: 2,
   },
   {
     id: "velvetgalaxy",
@@ -72,7 +57,7 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     technologies: ["Next.js", "Supabase", "Tailwind CSS"],
     featureFlagId: "project_velvetgalaxy",
     isActive: false,
-    sortOrder: 4,
+    sortOrder: 3,
   },
   {
     id: "ascentlegacy",
@@ -86,7 +71,7 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     technologies: ["Next.js", "WebGPU", "Supabase"],
     featureFlagId: "project_ascentlegacy",
     isActive: false,
-    sortOrder: 5,
+    sortOrder: 4,
   },
   {
     id: "gamehub",
@@ -100,7 +85,7 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     technologies: ["Next.js", "WebGPU", "Turborepo", "Supabase"],
     featureFlagId: "project_gamehub",
     isActive: false,
-    sortOrder: 6,
+    sortOrder: 5,
   },
 ];
 

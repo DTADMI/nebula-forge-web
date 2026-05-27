@@ -59,7 +59,6 @@ export interface NavTranslations {
   privacy: string;
   terms: string;
   cookies: string;
-  admin: string;
   menu: string;
 }
 

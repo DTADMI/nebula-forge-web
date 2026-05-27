@@ -91,11 +91,11 @@ export default function Footer() {
             <ul className="space-y-2">
               <li>
                 <a
-                  href="mailto:contact@nebulaforge.com"
-                  className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors"
+                  href="mailto:nebula.forge.digital.studio@gmail.com"
+                  className="inline-flex items-center gap-2 text-sm font-medium text-primary hover:text-primary/80 transition-colors"
                 >
                   <Mail className="w-4 h-4 shrink-0" />
-                  contact@nebulaforge.com
+                  {t("common.buttons.getInTouch")}
                 </a>
               </li>
               <li className="flex items-start gap-2 text-sm text-muted-foreground">

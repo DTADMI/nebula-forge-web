@@ -68,9 +68,9 @@ export default function CookiesPage() {
 
         <h2>Contact</h2>
         <p>
-          For questions about our Cookie Policy, contact{" "}
-          <a href="mailto:privacy@nebulaforge.com" className="text-primary hover:underline">
-            privacy@nebulaforge.com
+          For questions about our Cookie Policy,{" "}
+          <a href="mailto:nebula.forge.digital.studio@gmail.com?subject=Cookie%20Policy" className="text-primary hover:underline">
+            contact us via email
           </a>
           .
         </p>

@@ -64,16 +64,21 @@ export default function Navbar() {
     [t]
   );
 
+  const LINK_COLORS: Record<string, string> = {
+    "/": "hover:text-royal-green",
+    "/about": "hover:text-royal-blue",
+    "/upcoming": "hover:text-purple",
+    "/partners": "hover:text-royal-orange",
+    "/blog": "hover:text-royal-blue",
+    "/careers": "hover:text-royal-green",
+    "/contact": "hover:text-royal-orange",
+  };
+
   const navLinks = useMemo(() => {
-    if (pathname.startsWith("/admin")) return [];
     return NAV_LINKS_ALL.filter(
       (link) => !link.flag || loading || check(link.flag)
     );
-  }, [NAV_LINKS_ALL, check, loading, pathname]);
-
-  if (pathname.startsWith("/admin")) {
-    return null;
-  }
+  }, [NAV_LINKS_ALL, check, loading]);
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 w-full border-b border-border/40 bg-background/80 backdrop-blur-md supports-[backdrop-filter]:bg-background/60">
@@ -108,7 +113,7 @@ export default function Navbar() {
                 "text-sm font-medium transition-colors rounded-md px-2 lg:px-3 py-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 focus-visible:ring-offset-2",
                 pathname === link.href
                   ? "text-primary bg-primary/10"
-                  : "text-muted-foreground hover:text-foreground hover:bg-accent"
+                  : `text-muted-foreground ${LINK_COLORS[link.href] || "hover:text-foreground"} hover:bg-accent`
               )}
             >
               {link.label}
@@ -164,7 +169,7 @@ export default function Navbar() {
               key={link.href}
               href={link.href}
               className={cn(
-                "text-muted-foreground hover:text-foreground transition-colors font-medium py-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 rounded",
+                `text-muted-foreground ${LINK_COLORS[link.href] || "hover:text-foreground"} transition-colors font-medium py-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 rounded`,
                 pathname === link.href && "text-primary"
               )}
               onClick={handleClose}
