@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, Calendar } from "lucide-react";
 import { notFound } from "next/navigation";
-import { createAdminClient } from "@/lib/supabase/admin";
 import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import rehypeSanitize from "rehype-sanitize";
@@ -47,29 +46,7 @@ Follow our journey as we bring these projects to life.`,
 };
 
 async function getPost(slug: string): Promise<BlogPost | null> {
-  try {
-    const supabase = createAdminClient();
-    const { data, error } = await supabase
-      .from("cms_blog_posts")
-      .select("id, title, excerpt, content, category, published_at, slug")
-      .eq("slug", slug)
-      .eq("published", true)
-      .single();
-
-    if (error || !data) return FALLBACK_POSTS[slug] ?? null;
-
-    return {
-      id: data.id,
-      title: data.title,
-      excerpt: data.excerpt,
-      content: data.content,
-      category: data.category,
-      date: data.published_at || new Date().toISOString(),
-      slug: data.slug,
-    };
-  } catch {
-    return FALLBACK_POSTS[slug] ?? null;
-  }
+  return FALLBACK_POSTS[slug] ?? null;
 }
 
 export async function generateMetadata({

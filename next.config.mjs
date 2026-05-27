@@ -2,10 +2,6 @@
 const nextConfig = {
   images: {
     remotePatterns: [
-      { protocol: "https", hostname: "*.supabase.co" },
-      { protocol: "https", hostname: "*.supabase.io" },
-      { protocol: "https", hostname: "*.supabase.in" },
-      { protocol: "https", hostname: "*.vercel.app" },
       { protocol: "https", hostname: "*.nebulaforge.com" },
       { protocol: "https", hostname: "questhunt.app" },
       { protocol: "https", hostname: "images.unsplash.com" },
@@ -24,12 +20,12 @@ const nextConfig = {
   async headers() {
     const csp = [
       "default-src 'self'",
-      "script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob: https://vercel.live https://*.vercel-scripts.com",
+      "script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob:",
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
       "font-src 'self' https://fonts.gstatic.com https://fonts.googleapis.com data: blob:",
       "img-src 'self' data: blob: https:",
-      "connect-src 'self' blob: https://*.supabase.co https://*.supabase.io https://*.upstash.io https://vitals.vercel-insights.com https://*.vercel-insights.com",
-      "frame-src 'self' https://vercel.live",
+      "connect-src 'self' blob:",
+      "frame-src 'self'",
       "worker-src 'self' blob:",
       "object-src 'none'",
       "base-uri 'self'",

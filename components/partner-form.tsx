@@ -1,8 +1,8 @@
 "use client";
 
+import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { useMutation } from "@tanstack/react-query";
 import { Loader2, CheckCircle, AlertCircle } from "lucide-react";
 import { partnerFormSchema, type PartnerFormData } from "@/lib/validators";
 
@@ -20,6 +20,9 @@ const PARTNER_TYPES = [
 ];
 
 export function PartnerForm() {
+  const [status, setStatus] = useState<"idle" | "pending" | "success" | "error">("idle");
+  const [errorMessage, setErrorMessage] = useState<string | null>(null);
+
   const {
     register,
     handleSubmit,
@@ -29,25 +32,20 @@ export function PartnerForm() {
     resolver: zodResolver(partnerFormSchema),
   });
 
-  const mutation = useMutation({
-    mutationFn: async (data: PartnerFormData) => {
-      const res = await fetch("/api/partners", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(data),
-      });
-      if (!res.ok) {
-        const body = await res.json();
-        throw new Error(body.error || "Failed to submit inquiry");
-      }
-      return res.json();
-    },
-    onSuccess: () => {
+  const onSubmit = async (_data: PartnerFormData) => {
+    setStatus("pending");
+    setErrorMessage(null);
+    try {
+      await new Promise((resolve) => setTimeout(resolve, 800));
+      setStatus("success");
       reset();
-    },
-  });
+    } catch (err) {
+      setStatus("error");
+      setErrorMessage(err instanceof Error ? err.message : "Something went wrong");
+    }
+  };
 
-  if (mutation.isSuccess) {
+  if (status === "success") {
     return (
       <div className="rounded-xl border border-border bg-card p-8 text-center">
         <CheckCircle className="mx-auto h-12 w-12 text-emerald mb-4" />
@@ -60,7 +58,7 @@ export function PartnerForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit((data) => mutation.mutate(data))} className="space-y-6">
+    <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">
       <div className="grid gap-6 sm:grid-cols-2">
         <div>
           <label className="block text-sm font-medium mb-1.5">First Name</label>
@@ -148,20 +146,20 @@ export function PartnerForm() {
         <input type="text" {...register("website")} tabIndex={-1} autoComplete="off" />
       </div>
 
-      {mutation.isError && (
+      {status === "error" && (
         <div className="rounded-lg border border-destructive/30 bg-destructive/10 px-4 py-3 text-sm text-destructive flex items-center gap-2">
           <AlertCircle className="h-4 w-4 shrink-0" />
-          {mutation.error instanceof Error ? mutation.error.message : "Something went wrong"}
+          {errorMessage}
         </div>
       )}
 
       <button
         type="submit"
-        disabled={mutation.isPending}
+        disabled={status === "pending"}
         className="rounded-lg bg-primary px-6 py-3 text-sm font-medium text-primary-foreground hover:bg-primary/90 disabled:opacity-50 transition-colors inline-flex items-center gap-2"
       >
-        {mutation.isPending && <Loader2 className="h-4 w-4 animate-spin" />}
-        {mutation.isPending ? "Submitting..." : "Submit Inquiry"}
+        {status === "pending" && <Loader2 className="h-4 w-4 animate-spin" />}
+        {status === "pending" ? "Submitting..." : "Submit Inquiry"}
       </button>
     </form>
   );

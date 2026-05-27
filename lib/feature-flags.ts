@@ -1,6 +1,4 @@
-import { createAdminClient } from "@/lib/supabase/admin";
-
-export type FeatureFlagType = "boolean" | "percentage" | "user_list";
+export type FeatureFlagType = "boolean";
 
 export interface FeatureFlag {
   id: string;
@@ -8,40 +6,10 @@ export interface FeatureFlag {
   description: string;
   type: FeatureFlagType;
   enabled: boolean;
-  value: boolean | number | string[];
+  value: boolean;
   createdAt: string;
   updatedAt: string;
-  category: "core" | "project" | "admin" | "experimental";
-}
-
-interface FeatureFlagRow {
-  id?: string;
-  name: string;
-  description?: string | null;
-  type?: string;
-  enabled?: boolean;
-  value?: unknown;
-  category?: string | null;
-  created_at?: string;
-  updated_at?: string;
-}
-
-export function normalizeFlagId(value: string) {
-  return value.trim().toLowerCase().replace(/\s+/g, "_");
-}
-
-function rowToFlag(row: FeatureFlagRow): FeatureFlag {
-  return {
-    id: normalizeFlagId(row.id || row.name),
-    name: row.name,
-    description: row.description || "",
-    type: (row.type as FeatureFlagType) || "boolean",
-    enabled: row.enabled ?? true,
-    value: (row.value as boolean | number | string[]) ?? true,
-    createdAt: row.created_at || new Date().toISOString(),
-    updatedAt: row.updated_at || new Date().toISOString(),
-    category: (row.category as FeatureFlag["category"]) || "core",
-  };
+  category: "core" | "project" | "experimental";
 }
 
 export const DEFAULT_FEATURE_FLAGS: Omit<FeatureFlag, "createdAt" | "updatedAt">[] = [
@@ -172,51 +140,6 @@ export const DEFAULT_FEATURE_FLAGS: Omit<FeatureFlag, "createdAt" | "updatedAt">
     category: "project",
   },
   {
-    id: "admin_dashboard",
-    name: "Admin Dashboard",
-    description: "Administrative control panel",
-    type: "boolean",
-    enabled: true,
-    value: true,
-    category: "admin",
-  },
-  {
-    id: "admin_feature_flags",
-    name: "Admin Feature Flags Management",
-    description: "Manage feature flags from admin dashboard",
-    type: "boolean",
-    enabled: true,
-    value: true,
-    category: "admin",
-  },
-  {
-    id: "admin_cms",
-    name: "Admin CMS",
-    description: "Content management system for page content",
-    type: "boolean",
-    enabled: true,
-    value: true,
-    category: "admin",
-  },
-  {
-    id: "admin_analytics",
-    name: "Admin Analytics",
-    description: "Usage and engagement analytics dashboard",
-    type: "boolean",
-    enabled: false,
-    value: false,
-    category: "admin",
-  },
-  {
-    id: "admin_settings",
-    name: "Admin Settings",
-    description: "Admin settings panel for site configuration",
-    type: "boolean",
-    enabled: true,
-    value: true,
-    category: "admin",
-  },
-  {
     id: "i18n_french",
     name: "French Language Support",
     description: "Enable French language translations and locale switcher",
@@ -255,8 +178,6 @@ export const DEFAULT_FEATURE_FLAGS: Omit<FeatureFlag, "createdAt" | "updatedAt">
 ];
 
 const memoryFlags: Record<string, FeatureFlag> = {};
-let lastFetch = 0;
-const CACHE_TTL = 30_000; // 30 seconds
 
 function getFlagsFromMemory(): Record<string, FeatureFlag> {
   if (Object.keys(memoryFlags).length > 0) return memoryFlags;
@@ -273,50 +194,14 @@ function getFlagsFromMemory(): Record<string, FeatureFlag> {
 }
 
 export async function getFeatureFlags(): Promise<Record<string, FeatureFlag>> {
-  // Return cached flags if within TTL
-  if (Object.keys(memoryFlags).length > 0 && Date.now() - lastFetch < CACHE_TTL) {
-    return memoryFlags;
-  }
-
-  try {
-    const supabase = createAdminClient();
-    const { data, error } = await supabase
-      .from("feature_flags")
-      .select("*")
-      .order("category", { ascending: true });
-
-    if (error || !data || data.length === 0) {
-      lastFetch = Date.now();
-      return getFlagsFromMemory();
-    }
-
-    const flags: Record<string, FeatureFlag> = {};
-    for (const row of data) {
-      const flag = rowToFlag(row as FeatureFlagRow);
-      flags[flag.id] = flag;
-    }
-
-    const resolved = Object.keys(flags).length > 0 ? flags : getFlagsFromMemory();
-    lastFetch = Date.now();
-    return resolved;
-  } catch {
-    lastFetch = Date.now();
-    return getFlagsFromMemory();
-  }
-}
-
-export function invalidateFeatureFlagsCache() {
-  for (const key of Object.keys(memoryFlags)) {
-    delete memoryFlags[key];
-  }
-  lastFetch = 0;
+  return getFlagsFromMemory();
 }
 
 export function isFeatureEnabled(
   flags: Record<string, FeatureFlag>,
   flagId: string
 ): boolean {
-  const normalizedId = normalizeFlagId(flagId);
+  const normalizedId = flagId.trim().toLowerCase().replace(/\s+/g, "_");
   const flag = flags[normalizedId];
   if (!flag) return false;
   if (!flag.enabled) return false;
@@ -324,13 +209,12 @@ export function isFeatureEnabled(
   return true;
 }
 
-const ALIASES: Record<string, string> = {
-  hiring_portal: "careers_page",
-  partners: "partners_page",
-  blog: "blog_page",
-};
-
 export function resolveFlagId(flagId: string): string {
-  const normalized = normalizeFlagId(flagId);
-  return ALIASES[normalized] || normalized;
+  const normalized = flagId.trim().toLowerCase().replace(/\s+/g, "_");
+  const aliases: Record<string, string> = {
+    hiring_portal: "careers_page",
+    partners: "partners_page",
+    blog: "blog_page",
+  };
+  return aliases[normalized] || normalized;
 }

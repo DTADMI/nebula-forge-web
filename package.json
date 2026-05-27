@@ -18,17 +18,7 @@
     "test:e2e": "playwright test",
     "test:e2e:ui": "playwright test --ui",
     "test:all": "pnpm lint && pnpm typecheck && pnpm test && pnpm test:e2e",
-    "docker:up": "docker compose -f docker-compose.local.yml up -d",
-    "docker:down": "docker compose -f docker-compose.local.yml down",
-    "docker:stop": "docker compose -f docker-compose.local.yml stop",
-    "docker:logs": "docker compose -f docker-compose.local.yml logs -f",
-    "supabase:start": "supabase start",
-    "supabase:stop": "supabase stop",
-    "supabase:status": "supabase status",
-    "dev:local": "pnpm docker:up && pnpm supabase:start && pnpm dev",
-    "check:supabase-security": "node scripts/check-supabase-security.mjs",
-    "check": "pnpm lint && pnpm typecheck && pnpm test && pnpm check:supabase-security",
-    "db:types": "supabase gen types typescript --local > types/database.ts 2>/dev/null; echo 'Types generated or supabase CLI not available'"
+    "check": "pnpm lint && pnpm typecheck && pnpm test && pnpm build"
   },
   "prettier": {
     "semi": true,
@@ -40,14 +30,8 @@
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
-    "@supabase/ssr": "^0.10.3",
-    "@supabase/supabase-js": "^2.105.4",
     "@tailwindcss/forms": "^0.5.11",
     "@tailwindcss/typography": "^0.5.19",
-    "@tanstack/react-query": "^5.100.11",
-    "@upstash/redis": "^1.38.0",
-    "@vercel/analytics": "^2.0.1",
-    "@vercel/speed-insights": "^2.0.0",
     "clsx": "^2.1.1",
     "lucide-react": "^0.562.0",
     "next": "^16.2.6",

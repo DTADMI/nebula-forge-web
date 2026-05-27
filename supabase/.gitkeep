@@ -1,5 +1,0 @@
-# Supabase type generation
-# Requires supabase CLI: https://supabase.com/docs/guides/cli
-# Run: pnpm db:types
-# Or manually:
-# supabase gen types typescript --project-ref <ref> > types/database.ts
