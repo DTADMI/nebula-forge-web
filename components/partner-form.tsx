@@ -5,6 +5,7 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { Loader2, CheckCircle, AlertCircle } from "lucide-react";
 import { partnerFormSchema, type PartnerFormData } from "@/lib/validators";
+import { submitPartner } from "@/app/actions/submit-partner";
 
 const PARTNER_TYPES = [
   "Tourism Board",
@@ -32,16 +33,30 @@ export function PartnerForm() {
     resolver: zodResolver(partnerFormSchema),
   });
 
-  const onSubmit = async (_data: PartnerFormData) => {
+  const onSubmit = async (data: PartnerFormData) => {
     setStatus("pending");
     setErrorMessage(null);
     try {
-      await new Promise((resolve) => setTimeout(resolve, 800));
+      const formData = new FormData();
+      formData.append("firstName", data.firstName);
+      formData.append("lastName", data.lastName);
+      formData.append("email", data.email);
+      formData.append("company", data.company);
+      formData.append("partnerType", data.partnerType);
+      formData.append("location", data.location ?? "");
+      formData.append("message", data.message ?? "");
+      formData.append("website", data.website ?? "");
+      const result = await submitPartner(formData);
+      if (!result.success) {
+        setStatus("error");
+        setErrorMessage(result.message);
+        return;
+      }
       setStatus("success");
       reset();
-    } catch (err) {
+    } catch {
       setStatus("error");
-      setErrorMessage(err instanceof Error ? err.message : "Something went wrong");
+      setErrorMessage("Something went wrong");
     }
   };
 

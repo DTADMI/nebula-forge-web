@@ -5,6 +5,7 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { Loader2, CheckCircle, AlertCircle } from "lucide-react";
 import { contactFormSchema, type ContactFormData } from "@/lib/validators";
+import { submitContact } from "@/app/actions/submit-contact";
 
 export function ContactForm() {
   const [status, setStatus] = useState<"idle" | "pending" | "success" | "error">("idle");
@@ -19,16 +20,27 @@ export function ContactForm() {
     resolver: zodResolver(contactFormSchema),
   });
 
-  const onSubmit = async (_data: ContactFormData) => {
+  const onSubmit = async (data: ContactFormData) => {
     setStatus("pending");
     setErrorMessage(null);
     try {
-      await new Promise((resolve) => setTimeout(resolve, 800));
+      const formData = new FormData();
+      formData.append("name", data.name);
+      formData.append("email", data.email);
+      formData.append("subject", data.subject);
+      formData.append("message", data.message);
+      formData.append("website", data.website ?? "");
+      const result = await submitContact(formData);
+      if (!result.success) {
+        setStatus("error");
+        setErrorMessage(result.message);
+        return;
+      }
       setStatus("success");
       reset();
-    } catch (err) {
+    } catch {
       setStatus("error");
-      setErrorMessage(err instanceof Error ? err.message : "Something went wrong");
+      setErrorMessage("Something went wrong");
     }
   };
 
