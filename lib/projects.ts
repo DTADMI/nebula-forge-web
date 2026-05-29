@@ -93,7 +93,7 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     slug: "gamehub",
     description: "WebGPU-powered gaming platform with 18 browser games, leaderboards, point-and-click narratives, and 3D puzzle adventures.",
     longDescription: "GameHub is a gaming platform offering 18 browser games including arcade classics, board games, 3D puzzle adventures, and point-and-click narratives. Features leaderboards, achievements, save/load, and i18n support.",
-    status: "launched",
+    status: "development",
     category: "Gaming & Technology",
     features: ["18 Games", "3D Puzzles", "Leaderboards", "Point-and-Click", "I18n EN/FR"],
     technologies: ["Next.js", "Three.js", "Supabase", "Canvas 2D"],
