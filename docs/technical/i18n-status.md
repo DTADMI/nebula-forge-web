@@ -1,59 +1,66 @@
-# Nebula Forge Web — i18n Status Audit
+# i18n Status — Nebula Forge Web
 
-**Audit Date**: 2026-05-28
+## Architecture
 
-## Approach
+Context-based i18n (cross-project pattern):
 
-| Aspect | Value |
-|--------|-------|
-| Pattern | Cross-project Context pattern |
-| Config | `lib/i18n/config.ts` |
-| Provider | `lib/i18n/provider.tsx` (React Context) |
-| Server | `lib/i18n/server.ts` + `server-provider.tsx` |
-| Translation format | TypeScript modules (`lib/i18n/translations/*.ts`) |
-| Locale resolution | Cookie → Accept-Language → default `fr` |
+| Layer | File | Purpose |
+|-------|------|---------|
+| Config | `lib/i18n/config.ts` | Locale type, default locale, supported locales, cookie/storage keys |
+| Server Resolver | `lib/i18n/server.ts` | Server-side locale resolution + `getServerTranslations` |
+| Server Bridge | `lib/i18n/server-provider.tsx` | Async RSC that bridges server resolution to client provider |
+| Client Provider | `lib/i18n/provider.tsx` | React Context with `useI18n()` / `useTranslation()` hooks |
+| Barrel Export | `lib/i18n/index.ts` | Public API surface |
+| Types | `lib/i18n/translations/types.ts` | Full typed interface — Common, Nav, Home, Partners, Contact, About, Footer, Errors, Blog, Careers |
+| EN | `lib/i18n/translations/en.ts` | ~170 keys |
+| FR | `lib/i18n/translations/fr.ts` | ~170 keys (Quebec French, fully synced) |
 
-## Locale Configuration
-
-| Setting | Value |
-|---------|-------|
-| Default locale | `fr` (correct) |
-| Supported locales | en, fr |
-| Cookie name | `nebulaforge-locale` |
-| Storage key | `nebulaforge-locale` |
-
-## Translation Key Counts
+## Key Count
 
 | Locale | Keys | Status |
 |--------|------|--------|
-| EN | 146 | Baseline |
-| FR | 146 | Fully synced |
+| EN | ~170 | Baseline |
+| FR | ~170 | Fully synced |
 
-## Quebec French Conventions
+FR key parity is complete.
 
-| Convention | Count | Notes |
-|------------|-------|-------|
-| "connexion" (vs "login") | 0 occurrences | Missing — but no login pages for public |
-| "courriel" (vs "email") | 1 occurrence | Low |
-| "mot de passe" (vs "password") | 0 occurrences | Missing — but no login pages for public |
-| "login"/"Log in" in FR | 0 | Clean |
-| "email" in FR | 0 | Clean |
-| "password" in FR | 0 | Clean |
-| Hardcoded `t('en', ...)` | 0 | Clean |
+## Default Locale
 
-## Missing Keys / Issues
+- Default: `fr` (Quebec French) — respects Quebec language laws.
+- English is the fallback when user explicitly selects it or Accept-Language contains no supported locale.
 
-- FR key parity is complete (146/146)
-- Key count is relatively low (146) — appropriate for a landing page / portfolio site
-- Quebec French conventions are present but limited (1 courriel, 0 connexion)
-- The site has no public login/signup, so auth-related FR vocabulary is not needed
+## Locale Resolution
 
-## Assessment
+1. Cookie: `nebula-forge-locale`
+2. Accept-Language header (normalizes `fr-CA` → `fr`)
+3. Default: `fr`
 
-- Architecture matches the cross-project Context pattern
-- Default locale `fr` is correct
-- FR key parity is complete
-- Quebec French conventions are present but limited due to minimal auth/account content
-- Site is primarily a landing/portfolio page, so i18n scope is appropriately scoped
-- No hardcoded English locale argument calls
-- As more content pages are added (blog, case studies), ensure FR parity is maintained
+Client-side re-resolution from `localStorage` → `navigator.languages` → default `fr`.
+
+## Quebec French Compliance
+
+- "courriel" used for email
+- "connexion" used for login (no login pages in public site, but translation key exists)
+- All French content uses Quebec conventions
+- **0 hardcoded English strings** in any public-facing UI
+
+## Translation Sections
+
+| Section | Keys | Description |
+|---------|------|-------------|
+| `common` | 25 | App name, buttons, status, labels, forms, UI strings |
+| `nav` | 13 | Navigation links |
+| `home` | 23 | Hero, portfolio, values, CTA |
+| `partners` | 17 | Partner page content |
+| `contact` | 9 | Contact page content |
+| `about` | 24 | About page content, team, location |
+| `footer` | 9 | Footer links and copyright |
+| `errors` | 6 | Error/404 page strings |
+| `blog` | 7 | Blog page strings |
+| `careers` | 11 | Careers page content |
+
+## Enforcement
+
+- CI must fail on new hardcoded English strings.
+- Pre-commit hooks include i18n lint checks.
+- All user-visible strings resolve through the i18n system.

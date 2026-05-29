@@ -1,4 +1,3 @@
-export const revalidate = 60;
 
 import HomePageClient from "@/components/home/home-page-client";
 

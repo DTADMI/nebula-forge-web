@@ -46,7 +46,6 @@ export default function CookiesPage() {
         </p>
         <ul>
           <li><strong>Analytics:</strong> We use Vercel Analytics and similar tools to understand usage patterns.</li>
-          <li><strong>Authentication:</strong> Supabase, our authentication provider, may set session-related cookies.</li>
         </ul>
 
         <h2>Managing Cookies</h2>

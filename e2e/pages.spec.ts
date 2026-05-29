@@ -23,11 +23,6 @@ test("404 page renders", async ({ page }) => {
   await expect(page.locator("h1")).toContainText("404");
 });
 
-test("admin login redirects", async ({ page }) => {
-  await page.goto("/admin");
-  await expect(page).toHaveURL(/\/admin\/login/);
-});
-
 test("legal pages load", async ({ page }) => {
   await page.goto("/legal/terms");
   await expect(page.locator("h1")).toContainText("Terms");

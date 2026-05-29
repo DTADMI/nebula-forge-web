@@ -183,7 +183,7 @@ const fr: Translations = {
     story2:
       "Basés à Montréal, nous puisons dans la riche culture bilingue de la ville, son écosystème technologique dynamique et son bassin de talents créatifs. Notre produit phare, QuestHunt, est déjà en ligne et transforme la façon dont les gens explorent les villes à travers des aventures ludiques.",
     story3:
-      "Nous croyons en une construction responsable — chaque produit est livré avec une architecture axée sur la confidentialité, l'accessibilité par défaut et un support bilingue dès le premier jour. Notre pile technologique utilise des frameworks modernes comme Next.js, Supabase et WebGPU.",
+      "Nous croyons en une construction responsable — chaque produit est livré avec une architecture axée sur la confidentialité, l'accessibilité par défaut et un support bilingue dès le premier jour. Notre pile technologique utilise des frameworks modernes comme Next.js et WebGPU.",
     valuesTitle: "Nos valeurs",
     valueInnovation: "Innovation",
     valueInnovationDesc:
@@ -254,7 +254,7 @@ const fr: Translations = {
     reason1:
       "Travaillez sur des projets diversifiés et intéressants dans les jeux, la fintech, le social et les outils créatifs",
     reason2: "Culture axée sur le télétravail avec des racines montréalaises",
-    reason3: "Pile technologique moderne : Next.js, Supabase, WebGPU, intégration IA",
+    reason3: "Pile technologique moderne : Next.js, WebGPU, intégration IA",
     reason4: "Environnement bilingue (EN/FR)",
     reason5: "Créez des produits utilisés par de vraies personnes dès le premier jour",
   },

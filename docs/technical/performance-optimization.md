@@ -2,25 +2,21 @@
 
 ## SSR Strategy
 
+NFW is a fully static site. No database, no server-side rendering for content pages. The only dynamic pages are blog routes (for i18n locale detection via `getServerTranslations`).
+
 | Page | Strategy | Notes |
 |------|----------|-------|
-| `/` (Home) | Client | Client component, feature-flag filtered |
+| `/` (Home) | Client | Static data, feature-flag filtered |
 | `/about` | Client | Static content via i18n |
 | `/contact` | Client | Form with server action (Resend email) |
 | `/partners` | Client | Form with server action (Resend email) |
-| `/careers` | `force-static` | Fully pre-rendered, static content via i18n |
-| `/upcoming` | Client | Static data from `lib/data.ts` |
+| `/careers` | `force-static` | Fully pre-rendered, i18n |
+| `/upcoming` | Client | Static data from `lib/projects.ts` |
 | `/blog` | Dynamic | i18n via `getServerTranslations` (locale detection) |
 | `/blog/[slug]` | Dynamic + SSG | `generateStaticParams` for known slugs |
-| `/legal/*` | `force-static` | Fully pre-rendered static pages |
+| `/legal/*` | `force-static` | Fully pre-rendered legal text |
 
-## Caching Layers
-
-### ISR (Incremental Static Regeneration)
-
-This is a fully static site. No ISR `revalidate` exports — pages are either `force-static` (pre-rendered at build) or dynamic (server-rendered for i18n locale detection). Content changes require a redeploy via git push → Vercel.
-
-### Static Params Generation
+## Static Params Generation
 
 `app/blog/[slug]/page.tsx` exports `generateStaticParams` from `lib/data.ts` to pre-build all known blog post routes at build time.
 
@@ -32,11 +28,11 @@ This is a fully static site. No ISR `revalidate` exports — pages are either `f
 ## CSP & Security Headers
 
 - CSP restricts scripts, styles, fonts, images, connect-src to known domains
-- HSTS with preload, X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-Policy all set
-- No database — zero API attack surface
+- HSTS with preload, X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-Policy
+- **No database — zero API attack surface beyond Resend email sending**
 
 ## Cost Optimization
 
-- **No infrastructure costs**: Zero database, zero third-party services beyond Resend (email) and Vercel (hosting)
-- **Static build**: Most pages are pre-rendered at build time, no runtime database queries
-- **Vercel preview builds**: Consider adding `ignoreCommand` to skip builds for docs-only changes
+- **Zero infrastructure costs**: No database, no third-party services beyond Resend (email) and Vercel (hosting)
+- **Static build**: Most pages pre-rendered at build time; blog pages rendered on-demand with CDN caching
+- **Preview builds**: Consider adding `ignoreCommand` in `vercel.json` to skip builds for docs-only and metadata-only changes

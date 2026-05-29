@@ -174,7 +174,7 @@ const en: Translations = {
     story2:
       "Based in Montreal, we draw from the city's rich bilingual culture, vibrant tech ecosystem, and deep pool of creative talent. Our flagship product, QuestHunt, is already live and transforming how people explore cities through gamified adventures.",
     story3:
-      "We believe in building responsibly — every product ships with privacy-first architecture, accessibility as a default, and bilingual support from day one. Our tech stack leverages modern frameworks like Next.js, Supabase, and WebGPU.",
+      "We believe in building responsibly — every product ships with privacy-first architecture, accessibility as a default, and bilingual support from day one. Our tech stack leverages modern frameworks like Next.js and WebGPU.",
     valuesTitle: "Our Values",
     valueInnovation: "Innovation",
     valueInnovationDesc:
@@ -242,7 +242,7 @@ const en: Translations = {
     whyTitle: "Why Nebula Forge?",
     reason1: "Work on diverse, interesting projects across gaming, fintech, social, and creative tools",
     reason2: "Remote-first culture with Montreal roots",
-    reason3: "Modern tech stack: Next.js, Supabase, WebGPU, AI integration",
+    reason3: "Modern tech stack: Next.js, WebGPU, AI integration",
     reason4: "Bilingual environment (EN/FR)",
     reason5: "Build products used by real people from day one",
   },
