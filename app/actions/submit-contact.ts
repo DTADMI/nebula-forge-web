@@ -2,6 +2,7 @@
 
 import { headers } from "next/headers";
 import { contactFormSchema } from "@/lib/validators";
+import { sendContactEmail } from "@/lib/email";
 
 const rateLimitMap = new Map<string, { count: number; resetAt: number }>();
 
@@ -47,10 +48,17 @@ export async function submitContact(formData: FormData) {
     return { success: true, message: "Message sent!" };
   }
 
-  console.log(
-    "[Contact Form]",
-    JSON.stringify({ name: result.data.name, email: result.data.email, subject: result.data.subject, message: result.data.message }, null, 2)
-  );
+  try {
+    await sendContactEmail({
+      name: result.data.name,
+      email: result.data.email,
+      subject: result.data.subject,
+      message: result.data.message,
+    });
+  } catch (error) {
+    console.error("[Contact Form] Email send failed:", error);
+    return { success: false, message: "Failed to send message. Please try again later or email us directly." };
+  }
 
   return { success: true, message: "Message sent!" };
 }

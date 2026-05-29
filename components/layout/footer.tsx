@@ -51,7 +51,6 @@ export default function Footer() {
     <footer className="border-t border-border bg-card">
       <div className="container mx-auto max-w-7xl px-4 py-12 sm:py-16">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 lg:gap-12">
-          {/* Brand Column */}
           <div className="sm:col-span-2 lg:col-span-2">
             <Link href="/" className="flex items-center gap-3 mb-4">
               <div className="relative w-12 h-12">
@@ -71,14 +70,13 @@ export default function Footer() {
             </Link>
             <p className="text-sm text-muted-foreground mb-4">{t("common.studioDescription")}</p>
 
-            {/* Social Links */}
             <div className="flex gap-3 mb-6">
               {SOCIAL_LINKS.map((social, index) => (
                 <a
                   key={index}
                   href={social.href}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="w-10 h-10 rounded-lg bg-secondary flex items-center justify-center text-muted-foreground hover:text-foreground hover:bg-primary/10 transition-colors"
                   aria-label={social.label}
                 >
@@ -87,7 +85,6 @@ export default function Footer() {
               ))}
             </div>
 
-            {/* Contact */}
             <ul className="space-y-2">
               <li>
                 <a
@@ -100,12 +97,11 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-2 text-sm text-muted-foreground">
                 <MapPin className="w-4 h-4 shrink-0 mt-0.5" />
-                1825 Sainte-Rose Street, Montreal, QC H2K 4M1
+                {t("about.locationAddress")}
               </li>
             </ul>
           </div>
 
-          {/* Link Columns */}
           {Object.entries(FOOTER_LINKS).map(([heading, links]) => (
             <div key={heading}>
               <h3 className="text-sm font-semibold mb-4">{heading}</h3>
@@ -127,13 +123,12 @@ export default function Footer() {
           ))}
         </div>
 
-        {/* Bottom Bar */}
         <div className="mt-12 pt-8 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-sm text-muted-foreground">{t("footer.copyright", { year })}</p>
           <div className="flex flex-wrap items-center justify-center gap-2 text-sm text-muted-foreground text-center">
-            <span>Made with</span>
+            <span>{t("common.madeWith")}</span>
             <span className="text-royal-orange">{"\u2764"}</span>
-            <span>in Montreal</span>
+            <span>{t("common.inMontreal")}</span>
           </div>
         </div>
       </div>

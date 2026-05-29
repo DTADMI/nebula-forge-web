@@ -49,7 +49,16 @@ const fr: Translations = {
       partnerSuccessMessage:
         "Merci de votre intérêt pour un partenariat avec Nebula Forge. Nous examinerons votre demande et vous répondrons dans un délai de 5 jours ouvrables.",
       errorDefault: "Une erreur est survenue. Veuillez réessayer.",
+      selectType: "Sélectionner le type...",
     },
+    loading: "Chargement...",
+    madeWith: "Fait avec",
+    inMontreal: "à Montréal",
+    tryQuestHunt: "Essayer QuestHunt",
+    digitalStudio: "Studio numérique",
+    toggleNavigation: "Basculer la navigation",
+    closeMenu: "Fermer le menu",
+    skipToContent: "Aller au contenu",
   },
 
   nav: {
@@ -76,6 +85,7 @@ const fr: Translations = {
         "Créer des expériences numériques immersives dans les jeux, les plateformes sociales, la finance et les outils créatifs. Un portfolio de commercialisation multi-projets basé à Montréal.",
       ctaAbout: "À propos",
       ctaProjects: "Nos projets",
+      scrollExplore: "Défiler pour explorer",
     },
     portfolio: {
       title: "Notre portfolio",
@@ -94,6 +104,8 @@ const fr: Translations = {
         "Réseau social et marché pour les artistes, créateurs et collectionneurs.",
       ascentlegacyDesc:
         "Plateforme de construction de mondes explorant les civilisations africaines et le patrimoine culturel.",
+      glyphweaverDesc:
+        "Plateforme de création de glyphes magiques par le dessin, inspirée des traditions d'atelier magique.",
     },
     values: {
       title: "Notre méthode",
@@ -208,7 +220,7 @@ const fr: Translations = {
     privacy: "Politique de confidentialité",
     terms: "Conditions d'utilisation",
     cookies: "Politique de témoins",
-    copyright: "© {year} Nebula Forge Digital Studio. Tous droits réservés.",
+    copyright: "\u00a9 {year} Nebula Forge Digital Studio. Tous droits réservés.",
   },
 
   errors: {
@@ -218,6 +230,33 @@ const fr: Translations = {
     errorTitle: "Quelque chose s'est mal passé",
     errorMessage: "Une erreur inattendue est survenue. Veuillez réessayer.",
     errorRetry: "Réessayer",
+  },
+
+  blog: {
+    title: "Blogue",
+    subtitle: "Nouvelles, mises à jour et aperçus de l'équipe Nebula Forge.",
+    backToBlog: "Retour au blogue",
+    allPosts: "Tous les articles",
+    noPosts: "Aucun article pour le moment",
+    noPostsMessage: "Revenez bientôt pour des mises à jour.",
+    postNotFound: "Article introuvable",
+  },
+
+  careers: {
+    title: "Carrières",
+    subtitle:
+      "Nous ne recrutons pas activement en ce moment, mais nous sommes toujours ravis de connecter avec des personnes talentueuses.",
+    hiringPaused: "Recrutement suspendu",
+    hiringPausedMessage:
+      "Notre portail carrières est actuellement en pause. Revenez plus tard pour de nouvelles opportunités, ou contactez-nous directement pour exprimer votre intérêt.",
+    contactInstead: "Nous contacter plutôt",
+    whyTitle: "Pourquoi Nebula Forge ?",
+    reason1:
+      "Travaillez sur des projets diversifiés et intéressants dans les jeux, la fintech, le social et les outils créatifs",
+    reason2: "Culture axée sur le télétravail avec des racines montréalaises",
+    reason3: "Pile technologique moderne : Next.js, Supabase, WebGPU, intégration IA",
+    reason4: "Environnement bilingue (EN/FR)",
+    reason5: "Créez des produits utilisés par de vraies personnes dès le premier jour",
   },
 };
 

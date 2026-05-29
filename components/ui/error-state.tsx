@@ -1,59 +1,50 @@
-import { AlertCircle, RefreshCw } from "lucide-react";
-import { cn } from "@/lib/utils";
+"use client";
+
+import { AlertTriangle } from "lucide-react";
+import { useTranslation } from "@/lib/i18n/provider";
 
 interface ErrorStateProps {
   title?: string;
   message?: string;
   onRetry?: () => void;
-  className?: string;
 }
 
-export function ErrorState({
-  title = "Something went wrong",
-  message = "An unexpected error occurred. Please try again.",
-  onRetry,
-  className,
-}: ErrorStateProps) {
+export function ErrorState({ title, message, onRetry }: ErrorStateProps) {
+  const { t } = useTranslation();
+
   return (
-    <div
-      className={cn(
-        "rounded-xl border border-destructive/30 bg-destructive/10 p-8 text-center",
-        className
-      )}
-    >
-      <AlertCircle className="mx-auto h-10 w-10 text-destructive mb-4" />
-      <h3 className="text-lg font-semibold">{title}</h3>
-      <p className="mt-2 text-sm text-muted-foreground max-w-md mx-auto">{message}</p>
+    <div className="flex flex-col items-center justify-center py-16 text-center">
+      <AlertTriangle className="h-10 w-10 text-destructive mb-4" />
+      <h2 className="text-lg font-semibold">{title ?? t("errors.errorTitle")}</h2>
+      <p className="mt-2 text-sm text-muted-foreground max-w-md">
+        {message ?? t("errors.errorMessage")}
+      </p>
       {onRetry && (
         <button
-          type="button"
           onClick={onRetry}
-          className="mt-4 inline-flex items-center gap-2 rounded-lg border border-border px-4 py-2 text-sm font-medium hover:bg-accent transition-colors"
+          className="mt-6 rounded-lg bg-primary px-6 py-2.5 text-sm font-medium text-primary-foreground hover:bg-primary/90 transition-colors"
         >
-          <RefreshCw className="h-4 w-4" />
-          Try Again
+          {t("errors.errorRetry")}
         </button>
       )}
     </div>
   );
 }
 
-export function EmptyState({
-  title,
-  message,
-  icon: Icon,
-  className,
-}: {
+interface EmptyStateProps {
+  icon?: React.ReactNode;
   title: string;
-  message: string;
-  icon?: React.ComponentType<{ className?: string }>;
-  className?: string;
-}) {
+  message?: string;
+  action?: React.ReactNode;
+}
+
+export function EmptyState({ icon, title, message, action }: EmptyStateProps) {
   return (
-    <div className={cn("rounded-xl border border-border bg-card p-8 text-center", className)}>
-      {Icon && <Icon className="mx-auto h-10 w-10 text-muted-foreground mb-4" />}
-      <h3 className="text-lg font-semibold">{title}</h3>
-      <p className="mt-2 text-sm text-muted-foreground">{message}</p>
+    <div className="flex flex-col items-center justify-center py-16 text-center">
+      {icon && <div className="mb-4">{icon}</div>}
+      <h2 className="text-lg font-semibold">{title}</h2>
+      {message && <p className="mt-2 text-sm text-muted-foreground max-w-md">{message}</p>}
+      {action && <div className="mt-6">{action}</div>}
     </div>
   );
 }

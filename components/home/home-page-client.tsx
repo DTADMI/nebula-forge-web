@@ -42,6 +42,14 @@ const PRODUCTS = [
     technologies: ["Next.js", "Prisma", "Supabase", "PostgreSQL"],
   },
   {
+    name: "Glyph Weaver",
+    descriptionKey: "home.portfolio.glyphweaverDesc",
+    status: "development",
+    icon: Sparkles,
+    flagId: "project_glyphweaver",
+    technologies: ["Next.js", "Canvas 2D", "TypeScript"],
+  },
+  {
     name: "VelvetGalaxy",
     descriptionKey: "home.portfolio.velvetgalaxyDesc",
     status: "planning",
@@ -60,26 +68,10 @@ const PRODUCTS = [
 ];
 
 const VALUES = [
-  {
-    titleKey: "home.values.innovationTitle",
-    descKey: "home.values.innovationDesc",
-    icon: Zap,
-  },
-  {
-    titleKey: "home.values.qualityTitle",
-    descKey: "home.values.qualityDesc",
-    icon: Palette,
-  },
-  {
-    titleKey: "home.values.ethicsTitle",
-    descKey: "home.values.ethicsDesc",
-    icon: Shield,
-  },
-  {
-    titleKey: "home.values.montrealTitle",
-    descKey: "home.values.montrealDesc",
-    icon: Globe,
-  },
+  { titleKey: "home.values.innovationTitle", descKey: "home.values.innovationDesc", icon: Zap },
+  { titleKey: "home.values.qualityTitle", descKey: "home.values.qualityDesc", icon: Palette },
+  { titleKey: "home.values.ethicsTitle", descKey: "home.values.ethicsDesc", icon: Shield },
+  { titleKey: "home.values.montrealTitle", descKey: "home.values.montrealDesc", icon: Globe },
 ];
 
 export default function HomePageClient() {
@@ -95,9 +87,7 @@ export default function HomePageClient() {
 
   return (
     <div className="flex flex-col">
-      {/* Hero */}
       <section className="nf-aurora-panel relative w-full py-20 sm:py-24 md:py-32 min-h-[90vh] flex items-center overflow-hidden">
-        {/* Decorative blobs */}
         <div className="pointer-events-none absolute inset-0">
           <div className="absolute top-1/4 left-1/4 w-48 sm:w-72 h-48 sm:h-72 bg-royal-blue/15 rounded-full blur-3xl" />
           <div className="absolute bottom-1/4 right-1/4 w-64 sm:w-96 h-64 sm:h-96 bg-purple/10 rounded-full blur-3xl" />
@@ -144,14 +134,13 @@ export default function HomePageClient() {
             </Link>
           </div>
 
-          {/* Scroll indicator */}
           <div className="absolute bottom-4 sm:bottom-6 left-1/2 -translate-x-1/2 hidden sm:block">
             <a
               href="#portfolio"
               className="group inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 py-2 text-xs font-medium text-white/70 backdrop-blur transition-colors hover:text-white"
-              aria-label="Scroll to portfolio"
+              aria-label={t("home.hero.scrollExplore")}
             >
-              <span>Scroll to explore</span>
+              <span>{t("home.hero.scrollExplore")}</span>
               <svg
                 className="h-3.5 w-3.5 animate-bounce"
                 fill="none"
@@ -173,7 +162,6 @@ export default function HomePageClient() {
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 sm:h-20 bg-gradient-to-b from-transparent to-background/80" />
       </section>
 
-      {/* Products */}
       {visibleProducts.length > 0 && (
         <section id="portfolio" className="py-16 sm:py-20 md:py-24">
           <div className="container mx-auto max-w-7xl px-4">
@@ -230,7 +218,6 @@ export default function HomePageClient() {
         </section>
       )}
 
-      {/* Values */}
       <section className="border-t border-border bg-muted/30 py-16 sm:py-20 md:py-24">
         <div className="container mx-auto max-w-7xl px-4">
           <div className="text-center mb-10 sm:mb-12 md:mb-16">
@@ -256,7 +243,6 @@ export default function HomePageClient() {
         </div>
       </section>
 
-      {/* CTA */}
       <section className="py-16 sm:py-20 md:py-24 relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-br from-royal-green via-royal-blue to-purple" />
         <div className="absolute inset-0 opacity-20 mix-blend-screen">

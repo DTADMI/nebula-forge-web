@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import Link from "next/link";
+import { useTranslation } from "@/lib/i18n/provider";
 
 export default function AboutError({
   error,
@@ -16,10 +17,12 @@ export default function AboutError({
     }
   }, [error]);
 
+  const { t } = useTranslation();
+
   return (
     <div className="container mx-auto max-w-md px-4 py-32 text-center">
-      <h1 className="text-4xl font-bold tracking-tight">Something Went Wrong</h1>
-      <p className="mt-4 text-muted-foreground">An unexpected error occurred on this page.</p>
+      <h1 className="text-4xl font-bold tracking-tight">{t("errors.errorTitle")}</h1>
+      <p className="mt-4 text-muted-foreground">{t("errors.errorMessage")}</p>
       {error.digest && (
         <p className="mt-2 text-xs text-muted-foreground">ID: {error.digest}</p>
       )}
@@ -29,13 +32,13 @@ export default function AboutError({
           onClick={reset}
           className="inline-flex items-center gap-2 rounded-lg bg-primary px-6 py-3 text-sm font-medium text-primary-foreground hover:bg-primary/90 transition-colors"
         >
-          Try Again
+          {t("errors.errorRetry")}
         </button>
         <Link
           href="/"
           className="inline-flex items-center gap-2 rounded-lg border border-border px-6 py-3 text-sm font-medium hover:bg-accent transition-colors"
         >
-          Back to Home
+          {t("errors.notFoundBackHome")}
         </Link>
       </div>
     </div>

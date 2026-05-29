@@ -4,7 +4,7 @@ import Link from "next/link";
 import { ArrowRight, Rocket, Wrench, Lightbulb, Globe as GlobeIcon } from "lucide-react";
 import { useTranslation } from "@/lib/i18n/provider";
 import { useFeatureFlags } from "@/lib/use-feature-flags";
-import { UPCOMING_PROJECTS_DEFAULTS } from "@/lib/projects";
+import { getDefaultProjects } from "@/lib/data";
 
 const STATUS_ICONS: Record<string, React.ComponentType<{ className?: string }>> = {
   planning: Lightbulb,
@@ -17,7 +17,7 @@ export default function UpcomingPage() {
   const { check } = useFeatureFlags();
   const { t } = useTranslation();
 
-  const projects = UPCOMING_PROJECTS_DEFAULTS.filter((project) => check(project.featureFlagId));
+  const projects = getDefaultProjects().filter((project) => check(project.featureFlagId));
 
   return (
     <div className="container mx-auto max-w-6xl px-4 py-16">

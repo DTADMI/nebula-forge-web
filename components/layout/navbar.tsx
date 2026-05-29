@@ -22,7 +22,6 @@ export default function Navbar() {
   const handleToggle = useCallback(() => setMobileOpen((prev) => !prev), []);
   const handleClose = useCallback(() => setMobileOpen(false), []);
 
-  // Close on Escape key
   useEffect(() => {
     if (!mobileOpen) return;
     const handleKey = (event: KeyboardEvent) => {
@@ -34,7 +33,6 @@ export default function Navbar() {
     return () => document.removeEventListener("keydown", handleKey);
   }, [mobileOpen]);
 
-  // Close on outside click
   useEffect(() => {
     if (!mobileOpen) return;
     const handleClick = (event: MouseEvent) => {
@@ -99,7 +97,7 @@ export default function Navbar() {
               Nebula Forge
             </span>
             <span className="truncate text-[10px] text-muted-foreground tracking-wider uppercase hidden lg:block">
-              Digital Studio
+              {t("common.digitalStudio")}
             </span>
           </div>
         </Link>
@@ -130,8 +128,8 @@ export default function Navbar() {
             rel="noopener noreferrer"
             className="rounded-lg bg-primary px-3 lg:px-4 py-2 text-sm font-medium text-primary-foreground hover:bg-primary/90 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 focus-visible:ring-offset-2 whitespace-nowrap"
           >
-            <span className="hidden lg:inline">Try </span>
-            QuestHunt
+            <span className="hidden lg:inline">{t("common.tryQuestHunt")}</span>
+            <span className="lg:hidden">{t("common.tryQuestHunt")}</span>
           </Link>
         </div>
 
@@ -139,7 +137,7 @@ export default function Navbar() {
           ref={toggleButtonRef}
           className="md:hidden p-2 text-muted-foreground hover:text-foreground rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 focus-visible:ring-offset-2 shrink-0"
           onClick={handleToggle}
-          aria-label="Toggle navigation"
+          aria-label={t("common.toggleNavigation")}
           aria-expanded={mobileOpen}
         >
           {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
@@ -159,7 +157,7 @@ export default function Navbar() {
             <button
               onClick={handleClose}
               className="p-1 rounded-lg hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 focus-visible:ring-offset-2"
-              aria-label="Close menu"
+              aria-label={t("common.closeMenu")}
             >
               <X className="h-5 w-5" />
             </button>
@@ -191,7 +189,7 @@ export default function Navbar() {
               onClick={handleClose}
               className="rounded-lg bg-primary px-4 py-2.5 text-sm font-medium text-primary-foreground text-center hover:bg-primary/90 transition-colors"
             >
-              Try QuestHunt
+              {t("common.tryQuestHunt")}
             </Link>
           </div>
         </div>

@@ -6,10 +6,12 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { Loader2, CheckCircle, AlertCircle } from "lucide-react";
 import { contactFormSchema, type ContactFormData } from "@/lib/validators";
 import { submitContact } from "@/app/actions/submit-contact";
+import { useTranslation } from "@/lib/i18n/provider";
 
 export function ContactForm() {
   const [status, setStatus] = useState<"idle" | "pending" | "success" | "error">("idle");
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  const { t } = useTranslation();
 
   const {
     register,
@@ -40,7 +42,7 @@ export function ContactForm() {
       reset();
     } catch {
       setStatus("error");
-      setErrorMessage("Something went wrong");
+      setErrorMessage(t("common.forms.errorDefault"));
     }
   };
 
@@ -48,9 +50,9 @@ export function ContactForm() {
     return (
       <div className="rounded-xl border border-border bg-card p-8 text-center">
         <CheckCircle className="mx-auto h-12 w-12 text-emerald mb-4" />
-        <h3 className="text-lg font-semibold">Message Sent!</h3>
+        <h3 className="text-lg font-semibold">{t("common.forms.contactSuccessTitle")}</h3>
         <p className="mt-2 text-sm text-muted-foreground">
-          Thank you for reaching out. We&apos;ll get back to you within 2 business days.
+          {t("common.forms.contactSuccessMessage")}
         </p>
       </div>
     );
@@ -61,7 +63,7 @@ export function ContactForm() {
       <div className="grid gap-6 sm:grid-cols-2">
         <div>
           <label htmlFor="name" className="block text-sm font-medium mb-1.5">
-            Name
+            {t("common.labels.name")}
           </label>
           <input
             type="text"
@@ -75,7 +77,7 @@ export function ContactForm() {
         </div>
         <div>
           <label htmlFor="email" className="block text-sm font-medium mb-1.5">
-            Email
+            {t("common.labels.email")}
           </label>
           <input
             type="email"
@@ -90,7 +92,7 @@ export function ContactForm() {
       </div>
       <div>
         <label htmlFor="subject" className="block text-sm font-medium mb-1.5">
-          Subject
+          {t("common.labels.subject")}
         </label>
         <input
           type="text"
@@ -104,7 +106,7 @@ export function ContactForm() {
       </div>
       <div>
         <label htmlFor="message" className="block text-sm font-medium mb-1.5">
-          Message
+          {t("common.labels.message")}
         </label>
         <textarea
           id="message"
@@ -133,7 +135,7 @@ export function ContactForm() {
         className="rounded-lg bg-primary px-6 py-3 text-sm font-medium text-primary-foreground hover:bg-primary/90 disabled:opacity-50 transition-colors inline-flex items-center gap-2"
       >
         {status === "pending" && <Loader2 className="h-4 w-4 animate-spin" />}
-        {status === "pending" ? "Sending..." : "Send Message"}
+        {status === "pending" ? t("common.buttons.sending") : t("common.buttons.send")}
       </button>
     </form>
   );

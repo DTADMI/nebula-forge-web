@@ -5,49 +5,8 @@ import { notFound } from "next/navigation";
 import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import rehypeSanitize from "rehype-sanitize";
-
-export const revalidate = 3600;
-
-interface BlogPost {
-  id: string;
-  title: string;
-  excerpt: string | null;
-  content: string | null;
-  category: string | null;
-  date: string;
-  slug: string;
-}
-
-const FALLBACK_POSTS: Record<string, BlogPost> = {
-  "welcome-to-nebula-forge": {
-    id: "welcome",
-    title: "Welcome to Nebula Forge",
-    excerpt: "Introducing our digital studio and the vision behind our multi-project portfolio.",
-    date: "2026-05-01",
-    category: "Announcements",
-    slug: "welcome-to-nebula-forge",
-    content: `Nebula Forge Digital Studio is proud to announce its launch. We are building a portfolio of innovative digital products across gaming, social platforms, finance, and creative tools.
-
-Our flagship product, **QuestHunt**, is already live — transforming how people explore cities through gamified adventures. Behind it, a pipeline of exciting projects is taking shape.
-
-## What We're Building
-
-- **QuestHunt**: Gamified geocaching with virtual, physical, and hybrid quests
-- **StoryForge**: Interactive narrative authoring platform
-- **LibraKeeper**: Financial management for small businesses
-- **VelvetGalaxy**: Social marketplace for artists and creators
-- **GameHub**: WebGPU-powered gaming platform
-- **AscentLegacy**: Worldbuilding exploring African civilizations
-
-> "Building immersive digital experiences across gaming, social platforms, finance, and creative tools."
-
-Follow our journey as we bring these projects to life.`,
-  },
-};
-
-async function getPost(slug: string): Promise<BlogPost | null> {
-  return FALLBACK_POSTS[slug] ?? null;
-}
+import { getBlogPost, getBlogPosts } from "@/lib/data";
+import { getServerTranslations } from "@/lib/i18n/server";
 
 export async function generateMetadata({
   params,
@@ -55,13 +14,20 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const post = await getPost(slug);
-  if (!post) return { title: "Post Not Found" };
+  const [{ t }, post] = await Promise.all([
+    getServerTranslations(),
+    Promise.resolve(getBlogPost(slug)),
+  ]);
+  if (!post) return { title: t("blog.postNotFound") };
 
   return {
     title: post.title,
     description: post.excerpt ?? undefined,
   };
+}
+
+export async function generateStaticParams() {
+  return getBlogPosts().map((post) => ({ slug: post.slug }));
 }
 
 export default async function BlogPostPage({
@@ -70,7 +36,10 @@ export default async function BlogPostPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const post = await getPost(slug);
+  const [{ t, locale }, post] = await Promise.all([
+    getServerTranslations(),
+    Promise.resolve(getBlogPost(slug)),
+  ]);
 
   if (!post) {
     notFound();
@@ -83,7 +52,7 @@ export default async function BlogPostPage({
         className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-primary mb-8"
       >
         <ArrowLeft className="h-3 w-3" />
-        Back to Blog
+        {t("blog.backToBlog")}
       </Link>
 
       <article>
@@ -93,7 +62,7 @@ export default async function BlogPostPage({
           </span>
           <span className="inline-flex items-center gap-1">
             <Calendar className="h-3 w-3" />
-            {new Date(post.date).toLocaleDateString("en-CA", {
+            {new Date(post.date).toLocaleDateString(locale === "fr" ? "fr-CA" : "en-CA", {
               year: "numeric",
               month: "long",
               day: "numeric",
@@ -118,7 +87,7 @@ export default async function BlogPostPage({
           className="inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline"
         >
           <ArrowLeft className="h-3 w-3" />
-          All Posts
+          {t("blog.allPosts")}
         </Link>
       </div>
     </div>

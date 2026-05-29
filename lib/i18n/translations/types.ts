@@ -43,7 +43,16 @@ export interface CommonTranslations {
     partnerSuccessTitle: string;
     partnerSuccessMessage: string;
     errorDefault: string;
+    selectType: string;
   };
+  loading: string;
+  madeWith: string;
+  inMontreal: string;
+  tryQuestHunt: string;
+  digitalStudio: string;
+  toggleNavigation: string;
+  closeMenu: string;
+  skipToContent: string;
 }
 
 export interface NavTranslations {
@@ -69,6 +78,7 @@ export interface HomeTranslations {
     description: string;
     ctaAbout: string;
     ctaProjects: string;
+    scrollExplore: string;
   };
   portfolio: {
     title: string;
@@ -80,6 +90,7 @@ export interface HomeTranslations {
     librakeeperDesc: string;
     velvetgalaxyDesc: string;
     ascentlegacyDesc: string;
+    glyphweaverDesc: string;
   };
   values: {
     title: string;
@@ -184,6 +195,30 @@ export interface ErrorTranslations {
   errorRetry: string;
 }
 
+export interface BlogTranslations {
+  title: string;
+  subtitle: string;
+  backToBlog: string;
+  allPosts: string;
+  noPosts: string;
+  noPostsMessage: string;
+  postNotFound: string;
+}
+
+export interface CareersTranslations {
+  title: string;
+  subtitle: string;
+  hiringPaused: string;
+  hiringPausedMessage: string;
+  contactInstead: string;
+  whyTitle: string;
+  reason1: string;
+  reason2: string;
+  reason3: string;
+  reason4: string;
+  reason5: string;
+}
+
 export interface Translations {
   common: CommonTranslations;
   nav: NavTranslations;
@@ -193,5 +228,7 @@ export interface Translations {
   about: AboutTranslations;
   footer: FooterTranslations;
   errors: ErrorTranslations;
+  blog: BlogTranslations;
+  careers: CareersTranslations;
   [key: string]: unknown;
 }

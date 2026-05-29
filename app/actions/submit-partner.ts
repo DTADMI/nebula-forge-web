@@ -2,6 +2,7 @@
 
 import { headers } from "next/headers";
 import { partnerFormSchema } from "@/lib/validators";
+import { sendPartnerEmail } from "@/lib/email";
 
 const rateLimitMap = new Map<string, { count: number; resetAt: number }>();
 
@@ -50,10 +51,20 @@ export async function submitPartner(formData: FormData) {
     return { success: true, message: "Inquiry submitted!" };
   }
 
-  console.log(
-    "[Partner Form]",
-    JSON.stringify({ firstName: result.data.firstName, lastName: result.data.lastName, email: result.data.email, company: result.data.company, partnerType: result.data.partnerType, location: result.data.location, message: result.data.message }, null, 2)
-  );
+  try {
+    await sendPartnerEmail({
+      firstName: result.data.firstName,
+      lastName: result.data.lastName,
+      email: result.data.email,
+      company: result.data.company,
+      partnerType: result.data.partnerType,
+      location: result.data.location,
+      message: result.data.message,
+    });
+  } catch (error) {
+    console.error("[Partner Form] Email send failed:", error);
+    return { success: false, message: "Failed to submit inquiry. Please try again later or email us directly." };
+  }
 
   return { success: true, message: "Inquiry submitted!" };
 }

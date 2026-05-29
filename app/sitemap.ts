@@ -1,9 +1,9 @@
 import type { MetadataRoute } from "next";
-
-const BUILD_DATE = new Date("2026-05-01");
+import { getBlogPosts } from "@/lib/data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = process.env.NEXT_PUBLIC_APP_URL || "https://nebulaforge.com";
+  const buildDate = new Date();
 
   const routes = [
     { url: "", changeFrequency: "weekly" as const, priority: 1 },
@@ -12,15 +12,25 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: "/upcoming", changeFrequency: "weekly" as const, priority: 0.7 },
     { url: "/partners", changeFrequency: "monthly" as const, priority: 0.7 },
     { url: "/blog", changeFrequency: "weekly" as const, priority: 0.7 },
+    { url: "/careers", changeFrequency: "monthly" as const, priority: 0.6 },
     { url: "/legal/terms", changeFrequency: "yearly" as const, priority: 0.3 },
     { url: "/legal/privacy", changeFrequency: "yearly" as const, priority: 0.3 },
     { url: "/legal/cookies", changeFrequency: "yearly" as const, priority: 0.2 },
   ];
 
-  return routes.map((route) => ({
+  const staticRoutes = routes.map((route) => ({
     url: `${baseUrl}${route.url}`,
-    lastModified: BUILD_DATE,
+    lastModified: buildDate,
     changeFrequency: route.changeFrequency,
     priority: route.priority,
   }));
+
+  const blogPosts = getBlogPosts().map((post) => ({
+    url: `${baseUrl}/blog/${post.slug}`,
+    lastModified: new Date(post.date),
+    changeFrequency: "monthly" as const,
+    priority: 0.5,
+  }));
+
+  return [...staticRoutes, ...blogPosts];
 }
