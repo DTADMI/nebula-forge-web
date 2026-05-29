@@ -122,6 +122,15 @@ export const DEFAULT_FEATURE_FLAGS: Omit<FeatureFlag, "createdAt" | "updatedAt">
     category: "project",
   },
   {
+    id: "project_glyphweaver",
+    name: "Glyph Weaver Project",
+    description: "Display Glyph Weaver as an upcoming project",
+    type: "boolean",
+    enabled: true,
+    value: true,
+    category: "project",
+  },
+  {
     id: "project_ascentlegacy",
     name: "AscentLegacy Project",
     description: "Display AscentLegacy as an upcoming project",
