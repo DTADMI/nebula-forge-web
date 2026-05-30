@@ -1,4 +1,4 @@
 {
   "framework": "nextjs",
-  "ignoreCommand": "npx turbo-ignore --fallback 'HEAD^' 2>/dev/null || node -e \"var e=require('child_process').execSync('git diff --name-only HEAD HEAD^').toString().split(/\\r?\\n/).filter(Boolean);var d=e.every(function(f){return f.match(/^(docs\\/|\\.md$|README|CHANGELOG)/)});process.exit(d?0:1)\""
+  "ignoreCommand": "git diff --quiet HEAD HEAD^ -- . ':(exclude).github' ':(exclude).githooks' ':(exclude)docs' ':(exclude)*.md' && exit 1 || exit 0"
 }
