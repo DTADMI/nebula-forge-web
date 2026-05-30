@@ -63,6 +63,7 @@ export interface NavTranslations {
   contact: string;
   careers: string;
   blog: string;
+  sponsors: string;
   upcoming: string;
   legal: string;
   privacy: string;
@@ -219,6 +220,43 @@ export interface CareersTranslations {
   reason5: string;
 }
 
+export interface NewsletterTranslations {
+  title: string;
+  subtitle: string;
+  placeholder: string;
+  button: string;
+  success: string;
+}
+
+export interface SponsorsTranslations {
+  title: string;
+  subtitle: string;
+  whyTitle: string;
+  benefit1Title: string;
+  benefit1Desc: string;
+  benefit2Title: string;
+  benefit2Desc: string;
+  benefit3Title: string;
+  benefit3Desc: string;
+  benefit4Title: string;
+  benefit4Desc: string;
+  tiersTitle: string;
+  tierLabel: {
+    platinum: string;
+    gold: string;
+    silver: string;
+    partner: string;
+  };
+  tierDesc: {
+    platinum: string;
+    gold: string;
+    silver: string;
+    partner: string;
+  };
+  ctaTitle: string;
+  ctaSubtitle: string;
+}
+
 export interface Translations {
   common: CommonTranslations;
   nav: NavTranslations;
@@ -230,5 +268,7 @@ export interface Translations {
   errors: ErrorTranslations;
   blog: BlogTranslations;
   careers: CareersTranslations;
+  newsletter: NewsletterTranslations;
+  sponsors: SponsorsTranslations;
   [key: string]: unknown;
 }

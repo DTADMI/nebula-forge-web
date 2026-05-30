@@ -30,6 +30,7 @@ export default function Footer() {
         { label: t("nav.contact"), href: "/contact" },
         { label: t("nav.careers"), href: "/careers" },
         { label: t("nav.partners"), href: "/partners" },
+        { label: t("nav.sponsors"), href: "/sponsors" },
       ],
       [t("footer.legal")]: [
         { label: t("nav.terms"), href: "/legal/terms" },

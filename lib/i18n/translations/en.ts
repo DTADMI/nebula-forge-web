@@ -69,6 +69,7 @@ const en: Translations = {
     contact: "Contact",
     careers: "Careers",
     blog: "Blog",
+    sponsors: "Sponsors",
     upcoming: "Upcoming",
     legal: "Legal",
     privacy: "Privacy",
@@ -245,6 +246,43 @@ const en: Translations = {
     reason3: "Modern tech stack: Next.js, WebGPU, AI integration",
     reason4: "Bilingual environment (EN/FR)",
     reason5: "Build products used by real people from day one",
+  },
+
+  newsletter: {
+    title: "Stay in the Loop",
+    subtitle: "Get product updates, launch announcements, and studio news delivered to your inbox.",
+    placeholder: "your@email.com",
+    button: "Subscribe",
+    success: "Thanks for subscribing! We'll keep you updated.",
+  },
+
+  sponsors: {
+    title: "Sponsors & Partners",
+    subtitle: "Organizations that support and collaborate with Nebula Forge Digital Studio.",
+    whyTitle: "Why Sponsor Nebula Forge?",
+    benefit1Title: "Reach Engaged Audiences",
+    benefit1Desc: "Connect with a growing community of gamers, creators, and tech enthusiasts across our product ecosystem.",
+    benefit2Title: "Brand Visibility",
+    benefit2Desc: "Get your brand in front of our users through integrated placements and co-marketing opportunities.",
+    benefit3Title: "Technology Access",
+    benefit3Desc: "Leverage our platform infrastructure and technical expertise for joint initiatives.",
+    benefit4Title: "Impact & Innovation",
+    benefit4Desc: "Support the development of innovative digital products that push creative and technical boundaries.",
+    tiersTitle: "Sponsorship Tiers",
+    tierLabel: {
+      platinum: "Platinum",
+      gold: "Gold",
+      silver: "Silver",
+      partner: "Community Partner",
+    },
+    tierDesc: {
+      platinum: "Premium placement across all products, dedicated co-marketing, and priority collaboration.",
+      gold: "Featured placement in key products and shared promotional campaigns.",
+      silver: "Listing on our sponsors page and social media recognition.",
+      partner: "Mutual support and cross-promotion with aligned organizations.",
+    },
+    ctaTitle: "Interested in Sponsoring?",
+    ctaSubtitle: "Reach out to discuss sponsorship opportunities and custom partnership packages.",
   },
 };
 

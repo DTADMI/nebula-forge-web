@@ -56,10 +56,10 @@ function resolveClientLocale(fallback: LocaleCode): LocaleCode {
   if (navigator.languages) {
     for (const lang of navigator.languages) {
       const supported = getSupportedLanguage(lang);
-      if (supported) return supported.code;
+      if (supported) return supported.code as LocaleCode;
       const base = lang.split("-")[0];
       const baseLocale = getSupportedLanguage(base);
-      if (baseLocale) return baseLocale.code;
+      if (baseLocale) return baseLocale.code as LocaleCode;
     }
   }
   return fallback;

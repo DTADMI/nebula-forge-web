@@ -6,6 +6,7 @@ import { ArrowRight, Sparkles, Globe, Palette, Shield, Zap } from "lucide-react"
 import { useTranslation } from "@/lib/i18n/provider";
 import { useFeatureFlags } from "@/lib/use-feature-flags";
 import { isFeatureEnabled } from "@/lib/feature-flags";
+import { NewsletterForm } from "@/components/newsletter-form";
 
 const PRODUCTS = [
   {
@@ -77,6 +78,8 @@ const VALUES = [
 export default function HomePageClient() {
   const { t } = useTranslation();
   const { flags } = useFeatureFlags();
+
+  const showNewsletter = flags && isFeatureEnabled(flags, "newsletter_signup");
 
   const visibleProducts = PRODUCTS.filter(
     (p) => {
@@ -242,6 +245,24 @@ export default function HomePageClient() {
           </div>
         </div>
       </section>
+
+      {showNewsletter && (
+        <section className="border-t border-border py-16 sm:py-20">
+          <div className="container mx-auto max-w-7xl px-4">
+            <div className="max-w-2xl mx-auto text-center">
+              <h2 className="text-2xl sm:text-3xl font-bold tracking-tight">
+                {t("newsletter.title")}
+              </h2>
+              <p className="mt-3 text-muted-foreground">
+                {t("newsletter.subtitle")}
+              </p>
+              <div className="mt-6">
+                <NewsletterForm />
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
 
       <section className="py-16 sm:py-20 md:py-24 relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-br from-royal-green via-royal-blue to-purple" />

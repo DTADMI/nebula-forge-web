@@ -57,6 +57,7 @@ export default function Navbar() {
       { href: "/partners", label: t("nav.partners") },
       { href: "/blog", label: t("nav.blog") },
       { href: "/careers", label: t("nav.careers"), flag: "careers_page" },
+      { href: "/sponsors", label: t("nav.sponsors"), flag: "sponsors_page" },
       { href: "/contact", label: t("nav.contact") },
     ],
     [t]

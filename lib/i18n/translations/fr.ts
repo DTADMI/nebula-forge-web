@@ -69,6 +69,7 @@ const fr: Translations = {
     contact: "Contact",
     careers: "Carrières",
     blog: "Blogue",
+    sponsors: "Commanditaires",
     upcoming: "À venir",
     legal: "Légal",
     privacy: "Confidentialité",
@@ -257,6 +258,43 @@ const fr: Translations = {
     reason3: "Pile technologique moderne : Next.js, WebGPU, intégration IA",
     reason4: "Environnement bilingue (EN/FR)",
     reason5: "Créez des produits utilisés par de vraies personnes dès le premier jour",
+  },
+
+  newsletter: {
+    title: "Restez informé",
+    subtitle: "Recevez les mises à jour de produits, les annonces de lancement et les nouvelles du studio dans votre boîte de réception.",
+    placeholder: "votre@courriel.com",
+    button: "S'abonner",
+    success: "Merci de vous être abonné ! Nous vous tiendrons au courant.",
+  },
+
+  sponsors: {
+    title: "Commanditaires et partenaires",
+    subtitle: "Organisations qui soutiennent et collaborent avec Nebula Forge Digital Studio.",
+    whyTitle: "Pourquoi commanditer Nebula Forge ?",
+    benefit1Title: "Atteindre des publics engagés",
+    benefit1Desc: "Connectez-vous avec une communauté croissante de joueurs, de créateurs et de passionnés de technologie dans notre écosystème de produits.",
+    benefit2Title: "Visibilité de marque",
+    benefit2Desc: "Présentez votre marque à nos utilisateurs grâce à des placements intégrés et des opportunités de co-marketing.",
+    benefit3Title: "Accès technologique",
+    benefit3Desc: "Tirez parti de notre infrastructure de plateforme et de notre expertise technique pour des initiatives conjointes.",
+    benefit4Title: "Impact et innovation",
+    benefit4Desc: "Soutenez le développement de produits numériques innovants qui repoussent les limites créatives et techniques.",
+    tiersTitle: "Niveaux de commandite",
+    tierLabel: {
+      platinum: "Platine",
+      gold: "Or",
+      silver: "Argent",
+      partner: "Partenaire communautaire",
+    },
+    tierDesc: {
+      platinum: "Placement premium dans tous les produits, co-marketing dédié et collaboration prioritaire.",
+      gold: "Placement en vedette dans les produits clés et campagnes promotionnelles partagées.",
+      silver: "Inscription sur notre page de commanditaires et reconnaissance sur les médias sociaux.",
+      partner: "Soutien mutuel et promotion croisée avec des organisations alignées.",
+    },
+    ctaTitle: "Intéressé par une commandite ?",
+    ctaSubtitle: "Contactez-nous pour discuter des opportunités de commandite et des forfaits de partenariat personnalisés.",
   },
 };
 

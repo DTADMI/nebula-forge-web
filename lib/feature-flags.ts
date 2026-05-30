@@ -210,7 +210,7 @@ export function isFeatureEnabled(
   flags: Record<string, FeatureFlag>,
   flagId: string
 ): boolean {
-  const normalizedId = flagId.trim().toLowerCase().replace(/\s+/g, "_");
+  const normalizedId = resolveFlagId(flagId);
   const flag = flags[normalizedId];
   if (!flag) return false;
   if (!flag.enabled) return false;

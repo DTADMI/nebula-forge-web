@@ -2,14 +2,28 @@
 
 import { useI18n } from "@/lib/i18n/provider";
 import type { LocaleCode } from "@/lib/i18n/config";
-import { SUPPORTED_LOCALES } from "@/lib/i18n/config";
+import { getExtendedLocales } from "@/lib/i18n/config";
+import { useFeatureFlags } from "@/lib/use-feature-flags";
 
 export function LanguageSwitcher() {
   const { locale, setLocale } = useI18n();
+  const { check, loading } = useFeatureFlags();
+
+  const includeExtended = !loading && check("i18n_extended_locales");
+  const availableLocales = getExtendedLocales(includeExtended);
+
+  const visibleLocales = loading
+    ? availableLocales
+    : availableLocales.filter((l) => {
+        if (l.code === "fr") return check("i18n_french");
+        return true;
+      });
+
+  if (visibleLocales.length <= 1) return null;
 
   return (
     <div className="flex items-center gap-1 text-sm">
-      {SUPPORTED_LOCALES.map((l) => (
+      {visibleLocales.map((l) => (
         <button
           key={l.code}
           type="button"
