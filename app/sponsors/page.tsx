@@ -1,7 +1,9 @@
 "use client";
 
+import Link from "next/link";
 import { Building2, Globe, TrendingUp, Shield } from "lucide-react";
 import { useTranslation } from "@/lib/i18n/provider";
+import { useFeatureFlags } from "@/lib/use-feature-flags";
 
 const SPONSOR_TIERS = [
   { tier: "platinum", icon: Globe, color: "text-sky-400" },
@@ -12,6 +14,22 @@ const SPONSOR_TIERS = [
 
 export default function SponsorsPage() {
   const { t } = useTranslation();
+  const { check, loading } = useFeatureFlags();
+
+  if (!loading && !check("sponsors_page")) {
+    return (
+      <div className="container mx-auto max-w-md px-4 py-32 text-center">
+        <h1 className="text-4xl font-bold tracking-tight">{t("errors.notFoundTitle")}</h1>
+        <p className="mt-4 text-muted-foreground">{t("errors.notFoundMessage")}</p>
+        <Link
+          href="/"
+          className="mt-8 inline-flex items-center gap-2 rounded-lg bg-primary px-6 py-3 text-sm font-medium text-primary-foreground hover:bg-primary/90 transition-colors"
+        >
+          {t("errors.notFoundBackHome")}
+        </Link>
+      </div>
+    );
+  }
 
   return (
     <div className="container mx-auto max-w-4xl px-4 py-16">

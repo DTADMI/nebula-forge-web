@@ -149,15 +149,6 @@ export const DEFAULT_FEATURE_FLAGS: Omit<FeatureFlag, "createdAt" | "updatedAt">
     category: "project",
   },
   {
-    id: "i18n_french",
-    name: "French Language Support",
-    description: "Enable French language translations and locale switcher",
-    type: "boolean",
-    enabled: true,
-    value: true,
-    category: "core",
-  },
-  {
     id: "i18n_extended_locales",
     name: "Extended Locale Support",
     description: "Enable additional language support beyond EN/FR",

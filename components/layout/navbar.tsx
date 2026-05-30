@@ -70,6 +70,7 @@ export default function Navbar() {
     "/partners": "hover:text-royal-orange",
     "/blog": "hover:text-royal-blue",
     "/careers": "hover:text-royal-green",
+    "/sponsors": "hover:text-purple",
     "/contact": "hover:text-royal-orange",
   };
 

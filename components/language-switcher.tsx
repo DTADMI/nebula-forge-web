@@ -10,14 +10,7 @@ export function LanguageSwitcher() {
   const { check, loading } = useFeatureFlags();
 
   const includeExtended = !loading && check("i18n_extended_locales");
-  const availableLocales = getExtendedLocales(includeExtended);
-
-  const visibleLocales = loading
-    ? availableLocales
-    : availableLocales.filter((l) => {
-        if (l.code === "fr") return check("i18n_french");
-        return true;
-      });
+  const visibleLocales = getExtendedLocales(includeExtended);
 
   if (visibleLocales.length <= 1) return null;
 
