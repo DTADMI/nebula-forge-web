@@ -53,6 +53,7 @@ export interface CommonTranslations {
   toggleNavigation: string;
   closeMenu: string;
   skipToContent: string;
+  toggleTheme: string;
 }
 
 export interface NavTranslations {
@@ -92,6 +93,9 @@ export interface HomeTranslations {
     velvetgalaxyDesc: string;
     ascentlegacyDesc: string;
     glyphweaverDesc: string;
+    questhuntmobileDesc: string;
+    collectometalDesc: string;
+    claimcompassDesc: string;
   };
   values: {
     title: string;
@@ -257,6 +261,64 @@ export interface SponsorsTranslations {
   ctaSubtitle: string;
 }
 
+export interface LegalTranslations {
+  lastUpdated: string;
+  terms: {
+    title: string;
+    description: string;
+    heading1: string;
+    content1: string;
+    heading2: string;
+    content2: string;
+    heading3: string;
+    content3: string;
+    heading4: string;
+    content4: string;
+    heading5: string;
+    content5: string;
+    heading6: string;
+    content6: string;
+    heading7: string;
+    content7: string;
+    heading8: string;
+    content8: string;
+  };
+  privacy: {
+    title: string;
+    description: string;
+    heading1: string;
+    content1: string;
+    heading2: string;
+    content2: string;
+    heading3: string;
+    content3: string;
+    heading4: string;
+    content4: string;
+    heading5: string;
+    content5: string;
+    heading6: string;
+    content6: string;
+    heading7: string;
+    content7: string;
+  };
+  cookies: {
+    title: string;
+    description: string;
+    heading1: string;
+    content1: string;
+    heading2: string;
+    content2: string;
+    heading3: string;
+    content3: string;
+    heading4: string;
+    content4: string;
+    heading5: string;
+    content5: string;
+    heading6: string;
+    content6: string;
+  };
+}
+
 export interface Translations {
   common: CommonTranslations;
   nav: NavTranslations;
@@ -270,5 +332,6 @@ export interface Translations {
   careers: CareersTranslations;
   newsletter: NewsletterTranslations;
   sponsors: SponsorsTranslations;
+  legal: LegalTranslations;
   [key: string]: unknown;
 }

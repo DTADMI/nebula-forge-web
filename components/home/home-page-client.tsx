@@ -66,6 +66,30 @@ const PRODUCTS = [
     flagId: "project_ascentlegacy",
     technologies: ["Next.js", "WebGPU", "Supabase"],
   },
+  {
+    name: "QuestHunt Mobile",
+    descriptionKey: "home.portfolio.questhuntmobileDesc",
+    status: "development",
+    icon: Zap,
+    flagId: "project_questhuntmobile",
+    technologies: ["Expo", "React Native", "Supabase", "MapLibre", "TypeScript"],
+  },
+  {
+    name: "Collectometal",
+    descriptionKey: "home.portfolio.collectometalDesc",
+    status: "planning",
+    icon: Palette,
+    flagId: "project_collectometal",
+    technologies: ["Next.js", "Supabase", "Discogs API", "Tailwind CSS"],
+  },
+  {
+    name: "ClaimCompass",
+    descriptionKey: "home.portfolio.claimcompassDesc",
+    status: "planning",
+    icon: Shield,
+    flagId: "project_claimcompass",
+    technologies: ["Next.js", "Supabase", "TypeScript", "PostgreSQL"],
+  },
 ];
 
 const VALUES = [

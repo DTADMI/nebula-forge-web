@@ -59,6 +59,7 @@ const fr: Translations = {
     toggleNavigation: "Basculer la navigation",
     closeMenu: "Fermer le menu",
     skipToContent: "Aller au contenu",
+    toggleTheme: "Changer le thème",
   },
 
   nav: {
@@ -107,6 +108,12 @@ const fr: Translations = {
         "Plateforme de construction de mondes explorant les civilisations africaines et le patrimoine culturel.",
       glyphweaverDesc:
         "Plateforme de création de glyphes magiques par le dessin, inspirée des traditions d'atelier magique.",
+      questhuntmobileDesc:
+        "Compagnon mobile natif iOS et Android pour QuestHunt avec GPS, mode hors ligne et notifications push.",
+      collectometalDesc:
+        "Collectionneur de musique metal — cataloguez vinyles, CD, cassettes et collections numériques avec intégration Discogs.",
+      claimcompassDesc:
+        "Outil de suivi des recours collectifs aidant les consommateurs à trouver, suivre et déposer des réclamations.",
     },
     values: {
       title: "Notre méthode",
@@ -295,6 +302,64 @@ const fr: Translations = {
     },
     ctaTitle: "Intéressé par une commandite ?",
     ctaSubtitle: "Contactez-nous pour discuter des opportunités de commandite et des forfaits de partenariat personnalisés.",
+  },
+
+  legal: {
+    lastUpdated: "Dernière mise à jour : mai 2026",
+    terms: {
+      title: "Conditions d'utilisation",
+      description: "Conditions d'utilisation des sites Web et applications de Nebula Forge Digital Studio.",
+      heading1: "1. Acceptation des conditions",
+      content1: "En accédant ou en utilisant un site Web, une application ou un service exploité par Nebula Forge Digital Studio (« Nebula Forge », « nous », « notre »), vous acceptez d'être lié par les présentes conditions d'utilisation. Si vous n'êtes pas d'accord, veuillez ne pas utiliser nos services.",
+      heading2: "2. Description des services",
+      content2: "Nebula Forge exploite un portefeuille de produits numériques incluant notamment QuestHunt, StoryForge, LibraKeeper, VelvetGalaxy, GameHub, AscentLegacy, Glyph Weaver, Collectometal et ClaimCompass. Chaque produit peut avoir ses propres conditions supplémentaires.",
+      heading3: "3. Propriété intellectuelle",
+      content3: "Tout le contenu, les marques de commerce, les marques de service, les noms commerciaux, les logos et la propriété intellectuelle affichés sur nos sites Web et applications sont la propriété de Nebula Forge ou de leurs propriétaires respectifs. Vous ne pouvez pas utiliser, reproduire ou distribuer le contenu sans autorisation écrite préalable.",
+      heading4: "4. Comptes d'utilisateur",
+      content4: "Certains services nécessitent la création d'un compte. Vous êtes responsable de maintenir la confidentialité de vos identifiants et de toutes les activités sous votre compte. Vous devez fournir des informations exactes et complètes lors de la création d'un compte.",
+      heading5: "5. Utilisation acceptable",
+      content5: "Vous acceptez de ne pas utiliser nos services pour : (a) enfreindre les lois ou règlements applicables ; (b) porter atteinte aux droits d'autrui ; (c) distribuer des logiciels malveillants ; (d) tenter d'accéder sans autorisation à nos systèmes ; (e) interférer avec le bon fonctionnement de nos services.",
+      heading6: "6. Limitation de responsabilité",
+      content6: "Nebula Forge fournit ses services « tels quels » sans aucune garantie. Dans toute la mesure permise par la loi, nous ne pourrons être tenus responsables des dommages indirects, accessoires, spéciaux ou consécutifs découlant de votre utilisation de nos services.",
+      heading7: "7. Modifications des conditions",
+      content7: "Nous nous réservons le droit de modifier ces conditions à tout moment. Les modifications prennent effet dès leur publication. L'utilisation continue de nos services après les modifications constitue l'acceptation des conditions modifiées.",
+      heading8: "8. Contact",
+      content8: "Pour toute question concernant ces conditions, contactez-nous par courriel.",
+    },
+    privacy: {
+      title: "Politique de confidentialité",
+      description: "Politique de confidentialité de Nebula Forge Digital Studio — comment nous collectons, utilisons et protégeons vos données.",
+      heading1: "Notre engagement",
+      content1: "Nebula Forge Digital Studio (« Nebula Forge », « nous », « notre ») s'engage à protéger votre vie privée. Cette politique explique comment nous collectons, utilisons et protégeons vos renseignements personnels dans notre portefeuille de produits et services.",
+      heading2: "Informations que nous collectons",
+      content2: "Nous collectons les informations que vous fournissez (inscription de compte, données de profil, communications, soumissions de formulaires) et les informations collectées automatiquement (type de navigateur, informations sur l'appareil, adresse IP, habitudes d'utilisation, témoins).",
+      heading3: "Comment nous utilisons vos informations",
+      content3: "Nous utilisons vos informations pour fournir et maintenir nos services, améliorer l'expérience utilisateur, communiquer au sujet de votre compte, répondre aux demandes et assurer la sécurité et prévenir la fraude.",
+      heading4: "Partage des données",
+      content4: "Nous ne vendons pas vos renseignements personnels. Nous pouvons partager des données avec des fournisseurs de services de confiance qui nous aident à exploiter notre plateforme, sous réserve d'obligations strictes de confidentialité.",
+      heading5: "Vos droits",
+      content5: "Selon votre juridiction, vous pouvez avoir le droit d'accéder à vos données personnelles, de corriger les données inexactes, de supprimer vos données, de restreindre ou de vous opposer au traitement et de demander la portabilité des données.",
+      heading6: "Conservation des données",
+      content6: "Nous conservons les renseignements personnels aussi longtemps que nécessaire aux fins décrites dans cette politique ou tel que requis par la loi.",
+      heading7: "Contact",
+      content7: "Pour toute question relative à la confidentialité, contactez notre responsable de la protection des données par courriel.",
+    },
+    cookies: {
+      title: "Politique de témoins",
+      description: "Politique de témoins de Nebula Forge Digital Studio — comment nous utilisons les témoins et technologies similaires.",
+      heading1: "Qu'est-ce qu'un témoin",
+      content1: "Les témoins sont de petits fichiers texte placés sur votre appareil lorsque vous visitez un site Web. Ils aident les sites Web à mémoriser vos préférences, à comprendre comment vous interagissez avec le site et à fournir des fonctionnalités essentielles.",
+      heading2: "Comment nous utilisons les témoins",
+      content2: "Nous utilisons des témoins essentiels pour les fonctionnalités de base (authentification, sécurité, gestion de session), des témoins de performance pour comprendre les interactions des visiteurs et améliorer le site, et des témoins de fonctionnalité pour mémoriser vos préférences (langue, thème).",
+      heading3: "Témoins tiers",
+      content3: "Certains de nos services peuvent utiliser des services tiers qui définissent leurs propres témoins, notamment Vercel Analytics pour comprendre les habitudes d'utilisation.",
+      heading4: "Gestion des témoins",
+      content4: "La plupart des navigateurs Web vous permettent de contrôler les témoins via leurs paramètres. Vous pouvez afficher les témoins stockés, supprimer des témoins individuels ou tous les témoins, bloquer les témoins de sites spécifiques ou bloquer tous les témoins (cela peut perturber les fonctionnalités essentielles).",
+      heading5: "Mises à jour",
+      content5: "Nous pouvons mettre à jour cette politique de témoins de temps à autre. Les modifications seront publiées sur cette page avec une date de révision mise à jour.",
+      heading6: "Contact",
+      content6: "Pour toute question concernant notre politique de témoins, contactez-nous par courriel.",
+    },
   },
 };
 

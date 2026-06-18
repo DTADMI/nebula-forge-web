@@ -2,8 +2,8 @@ import { describe, it, expect } from "vitest";
 import { getDefaultUpcomingProjects, UPCOMING_PROJECTS_DEFAULTS } from "@/lib/projects";
 
 describe("projects", () => {
-  it("has default projects", () => {
-    expect(UPCOMING_PROJECTS_DEFAULTS.length).toBeGreaterThan(0);
+  it("has 9 default projects", () => {
+    expect(UPCOMING_PROJECTS_DEFAULTS.length).toBe(9);
   });
 
   it("getDefaultUpcomingProjects adds timestamps", () => {

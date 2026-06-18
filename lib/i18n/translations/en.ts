@@ -59,6 +59,7 @@ const en: Translations = {
     toggleNavigation: "Toggle navigation",
     closeMenu: "Close menu",
     skipToContent: "Skip to content",
+    toggleTheme: "Toggle theme",
   },
 
   nav: {
@@ -107,6 +108,12 @@ const en: Translations = {
         "Worldbuilding platform exploring African civilizations and cultural heritage.",
       glyphweaverDesc:
         "Drawing-based spell glyph crafting platform inspired by magical atelier traditions.",
+      questhuntmobileDesc:
+        "Native iOS and Android companion for QuestHunt with GPS, offline mode, and push notifications.",
+      collectometalDesc:
+        "Metal music collection tracker — catalog vinyl, CD, cassette, and digital collections with Discogs integration.",
+      claimcompassDesc:
+        "Class action lawsuit tracker helping consumers find, track, and file settlement claims.",
     },
     values: {
       title: "How We Build",
@@ -283,6 +290,64 @@ const en: Translations = {
     },
     ctaTitle: "Interested in Sponsoring?",
     ctaSubtitle: "Reach out to discuss sponsorship opportunities and custom partnership packages.",
+  },
+
+  legal: {
+    lastUpdated: "Last updated: May 2026",
+    terms: {
+      title: "Terms of Service",
+      description: "Terms of service for Nebula Forge Digital Studio websites and applications.",
+      heading1: "1. Acceptance of Terms",
+      content1: "By accessing or using any website, application, or service operated by Nebula Forge Digital Studio (\"Nebula Forge\", \"we\", \"us\", or \"our\"), you agree to be bound by these Terms of Service. If you do not agree, do not use our services.",
+      heading2: "2. Description of Services",
+      content2: "Nebula Forge operates a portfolio of digital products including but not limited to QuestHunt, StoryForge, LibraKeeper, VelvetGalaxy, GameHub, AscentLegacy, Glyph Weaver, Collectometal, and ClaimCompass. Each product may have its own additional terms and conditions.",
+      heading3: "3. Intellectual Property",
+      content3: "All content, trademarks, service marks, trade names, logos, and intellectual property displayed on our websites and applications are the property of Nebula Forge or their respective owners. You may not use, reproduce, or distribute any content without prior written permission.",
+      heading4: "4. User Accounts",
+      content4: "Some services require account creation. You are responsible for maintaining the confidentiality of your account credentials and for all activities under your account. You must provide accurate and complete information when creating an account.",
+      heading5: "5. Acceptable Use",
+      content5: "You agree not to use our services to: (a) Violate any applicable laws or regulations; (b) Infringe on the rights of others; (c) Distribute malware or harmful code; (d) Attempt unauthorized access to our systems; (e) Interfere with the proper functioning of our services.",
+      heading6: "6. Limitation of Liability",
+      content6: "Nebula Forge provides services \"as is\" without warranties of any kind. To the fullest extent permitted by law, we shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of our services.",
+      heading7: "7. Changes to Terms",
+      content7: "We reserve the right to modify these terms at any time. Changes take effect upon posting. Continued use of our services after changes constitutes acceptance of the modified terms.",
+      heading8: "8. Contact",
+      content8: "For questions about these Terms, contact us via email.",
+    },
+    privacy: {
+      title: "Privacy Policy",
+      description: "Privacy policy for Nebula Forge Digital Studio — how we collect, use, and protect your data.",
+      heading1: "Our Commitment",
+      content1: "Nebula Forge Digital Studio (\"Nebula Forge\", \"we\", \"us\", \"our\") is committed to protecting your privacy. This policy explains how we collect, use, and safeguard your personal information across our portfolio of products and services.",
+      heading2: "Information We Collect",
+      content2: "We collect information you provide (account registration, profile data, communications, form submissions) and information collected automatically (browser type, device info, IP address, usage patterns, cookies).",
+      heading3: "How We Use Your Information",
+      content3: "We use your information to provide and maintain our services, improve user experience, communicate about your account, respond to inquiries, and ensure security and prevent fraud.",
+      heading4: "Data Sharing",
+      content4: "We do not sell your personal information. We may share data with trusted service providers who assist us in operating our platform, subject to strict confidentiality obligations.",
+      heading5: "Your Rights",
+      content5: "Depending on your jurisdiction, you may have rights to: access your personal data, correct inaccurate data, delete your data, restrict or object to processing, and request data portability.",
+      heading6: "Data Retention",
+      content6: "We retain personal information only as long as necessary for the purposes described in this policy or as required by law.",
+      heading7: "Contact",
+      content7: "For privacy-related inquiries, contact our Data Protection Officer via email.",
+    },
+    cookies: {
+      title: "Cookie Policy",
+      description: "Cookie policy for Nebula Forge Digital Studio — how we use cookies and similar technologies.",
+      heading1: "What Are Cookies",
+      content1: "Cookies are small text files placed on your device when you visit a website. They help websites remember your preferences, understand how you interact with the site, and provide essential functionality.",
+      heading2: "How We Use Cookies",
+      content2: "We use essential cookies for core functionality (authentication, security, session management), performance cookies to understand visitor interactions and improve the site, and functionality cookies to remember your preferences (language, theme).",
+      heading3: "Third-Party Cookies",
+      content3: "Some of our services may use third-party services that set their own cookies, including Vercel Analytics for understanding usage patterns.",
+      heading4: "Managing Cookies",
+      content4: "Most web browsers allow you to control cookies through their settings. You can view stored cookies, delete individual or all cookies, block cookies from specific sites, or block all cookies (this may break essential functionality).",
+      heading5: "Updates",
+      content5: "We may update this Cookie Policy from time to time. Changes will be posted on this page with an updated revision date.",
+      heading6: "Contact",
+      content6: "For questions about our Cookie Policy, contact us via email.",
+    },
   },
 };
 
