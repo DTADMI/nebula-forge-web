@@ -2,7 +2,7 @@
 
 > Landing page and product portfolio site for Nebula Forge Digital Studio.
 
-**Last Updated**: May 29, 2026
+**Last Updated**: June 18, 2026
 
 ---
 
@@ -52,7 +52,7 @@ nebula-forge-web/
 
 ### Pages
 
-- [x] Landing page (home, portfolio showcase with 7 products)
+- [x] Landing page (home, portfolio showcase with 10 products)
 - [x] Projects page (upcoming products grid from `lib/projects.ts`)
 - [x] About page (i18n)
 - [x] Contact page (Resend email notification, i18n)
@@ -60,7 +60,8 @@ nebula-forge-web/
 - [x] Partners page (Resend email notification, i18n)
 - [x] Blog listing (i18n, locale-aware date formatting)
 - [x] Blog detail (i18n, react-markdown, `generateStaticParams`)
-- [x] Legal pages (terms, privacy, cookies — `force-static`)
+- [x] Legal pages (terms, privacy, cookies — i18n, `force-static`)
+- [x] Sponsors page (i18n, tier system, feature-flag gated)
 - [x] 404 / error pages (i18n on all segment error boundaries)
 - [x] Loading spinners (i18n on all segment loading states)
 
@@ -82,9 +83,8 @@ nebula-forge-web/
 
 ## Planned
 
-- 🔜 Email newsletter integration
 - 🔜 Vercel V0 theme builder integration
-- 🔜 Sponsors page
+- 🔜 Newsletter Resend integration (form component ready, needs email action)
 
 ---
 
@@ -99,15 +99,20 @@ nebula-forge-web/
 - Feature flags: 19 total, 17 active, 2 experimental disabled
 
 ### Features
-- Public landing page with portfolio showcase (7 products including Glyph Weaver)
-- Contact/partner forms → Resend email to nebula.forge.digital.studio@gmail.com
-- Responsive mobile-first layout (320px+)
-- Dynamic SEO metadata, PWA support
-- Segment-level error boundaries and loading states (all i18n)
-- Dynamic HTML lang attribute based on locale
-- Sitemap with blog post URLs and /careers
-- robots.txt disallows crawler access to non-existent paths
+- [x] Public landing page with portfolio showcase (10 products including Glyph Weaver, QuestHunt Mobile, Collectometal, ClaimCompass)
+- [x] Contact/partner forms → Resend email to nebula.forge.digital.studio@gmail.com
+- [x] Responsive mobile-first layout (320px+)
+- [x] Dynamic SEO metadata, PWA support
+- [x] Segment-level error boundaries and loading states (all i18n)
+- [x] Dynamic HTML lang attribute based on locale
+- [x] Sitemap with blog post URLs and /careers
+- [x] robots.txt disallows crawler access to non-existent paths
+- [x] Sponsors page with tiers (platinum, gold, silver, community partner)
+- [x] Newsletter signup component on home page (Resend-ready mock)
+- [x] Legal pages fully i18n'd (terms, privacy, cookies — EN/FR)
+- [x] Feature flags documentation (`docs/technical/feature-flags-testing.md`)
+- [x] Three new projects added: QuestHunt Mobile, Collectometal, ClaimCompass
 
 ### Flags
-- 17 of 19 feature flags active
-- 2 experimental disabled: `newsletter_signup`, `sponsors_page`
+- 21 of 21 feature flags active
+- 0 experimental disabled

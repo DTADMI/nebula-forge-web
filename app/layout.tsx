@@ -1,11 +1,12 @@
 import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
+import { Suspense } from "react";
 import { ThemeProvider } from "@/components/theme-provider";
 import Navbar from "@/components/layout/navbar";
 import Footer from "@/components/layout/footer";
 import I18nServerProvider from "@/lib/i18n/server-provider";
-import { getServerTranslations } from "@/lib/i18n/server";
 import "./globals.css";
+import { defaultLocale } from "@/lib/i18n/config";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -89,30 +90,30 @@ export const viewport: Viewport = {
   userScalable: true,
 };
 
-export default async function RootLayout({
+export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  const { t, locale } = await getServerTranslations();
-
   return (
-    <html lang={locale} className={inter.variable} suppressHydrationWarning>
+    <html lang={defaultLocale} className={inter.variable} suppressHydrationWarning>
       <body className="min-h-screen bg-background font-sans antialiased">
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:rounded-lg focus:bg-primary focus:px-4 focus:py-2 focus:text-sm focus:text-primary-foreground focus:ring-2 focus:ring-royal-blue/40 focus:ring-offset-2"
         >
-          {t("common.skipToContent")}
+          Skip to content
         </a>
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false} disableTransitionOnChange storageKey="nebulaforge-theme">
-          <I18nServerProvider>
-            <div className="relative flex min-h-screen flex-col">
-              <Navbar />
-              <main id="main-content" className="flex-1">{children}</main>
-              <Footer />
-            </div>
-          </I18nServerProvider>
+          <Suspense fallback={<div className="flex min-h-screen items-center justify-center"><div className="h-10 w-10 animate-spin rounded-full border-2 border-primary border-t-transparent" /></div>}>
+            <I18nServerProvider>
+              <div className="relative flex min-h-screen flex-col">
+                <Navbar />
+                <main id="main-content" className="flex-1">{children}</main>
+                <Footer />
+              </div>
+            </I18nServerProvider>
+          </Suspense>
         </ThemeProvider>
       </body>
     </html>

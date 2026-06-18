@@ -8,6 +8,7 @@ const nextConfig = {
   turbopack: {
     root: __dirname,
   },
+  cacheComponents: true,
   images: {
     remotePatterns: [
       { protocol: "https", hostname: "*.nebulaforge.com" },

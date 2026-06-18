@@ -3,8 +3,6 @@ import Link from "next/link";
 import { AlertCircle } from "lucide-react";
 import { getServerTranslations } from "@/lib/i18n/server";
 
-export const dynamic = "force-static";
-
 export const metadata: Metadata = {
   title: "Careers",
   description: "Join Nebula Forge Digital Studio — explore current job opportunities and apply.",

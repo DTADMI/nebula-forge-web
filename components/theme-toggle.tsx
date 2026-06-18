@@ -23,7 +23,7 @@ export function ThemeToggle() {
     <button
       onClick={toggleTheme}
       className="rounded-lg p-2 text-muted-foreground hover:bg-accent hover:text-accent-foreground transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 focus-visible:ring-offset-2"
-      aria-label={t("common.toggleNavigation")}
+      aria-label={t("common.toggleTheme")}
       suppressHydrationWarning
     >
       {mounted && resolvedTheme === "dark" ? (
