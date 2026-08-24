@@ -41,9 +41,10 @@ export default function UpcomingPage() {
           {projects.map((project) => {
             const StatusIcon = STATUS_ICONS[project.status] || Lightbulb;
             return (
-              <div
+              <Link
                 key={project.id}
-                className="group rounded-xl border border-border bg-card p-6 transition-all hover:shadow-lg hover:border-primary/30"
+                href={`/projects/${project.slug}`}
+                className="group rounded-xl border border-border bg-card p-6 transition-all hover:shadow-lg hover:border-primary/30 block"
               >
                 <div className="flex items-start justify-between mb-3">
                   <div className="rounded-lg bg-primary/10 p-2">
@@ -76,19 +77,16 @@ export default function UpcomingPage() {
                 {project.links && project.links.length > 0 && (
                   <div className="mt-4">
                     {project.links.map((link) => (
-                      <Link
+                      <span
                         key={link.label}
-                        href={link.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
                         className="inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline"
                       >
                         {link.label} <ArrowRight className="h-3 w-3" />
-                      </Link>
+                      </span>
                     ))}
                   </div>
                 )}
-              </div>
+              </Link>
             );
           })}
         </div>

@@ -261,6 +261,23 @@ export interface SponsorsTranslations {
   ctaSubtitle: string;
 }
 
+export interface ProjectDetailTranslations {
+  backToPortfolio: string;
+  status: string;
+  category: string;
+  features: string;
+  technologies: string;
+  liveDemo: string;
+  notFound: string;
+  notFoundDesc: string;
+  statusLabel: {
+    planning: string;
+    development: string;
+    beta: string;
+    launched: string;
+  };
+}
+
 export interface LegalTranslations {
   lastUpdated: string;
   terms: {
@@ -332,6 +349,7 @@ export interface Translations {
   careers: CareersTranslations;
   newsletter: NewsletterTranslations;
   sponsors: SponsorsTranslations;
+  projectDetail: ProjectDetailTranslations;
   legal: LegalTranslations;
   [key: string]: unknown;
 }

@@ -76,8 +76,11 @@ nebula-forge-web/
 
 ## In Progress
 
-- 🟡 Portfolio project detail pages with live demo links
 - 🟡 Product case study pages with metrics
+
+## Completed
+
+- ✅ Portfolio project detail pages (`app/projects/[slug]/page.tsx`) with `generateStaticParams`, `revalidate=3600`, EN/FR i18n (`projectDetail.*` keys), status/category/features/technologies display, and navigation from `/upcoming` cards
 
 ---
 

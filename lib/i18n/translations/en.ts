@@ -292,6 +292,23 @@ const en: Translations = {
     ctaSubtitle: "Reach out to discuss sponsorship opportunities and custom partnership packages.",
   },
 
+  projectDetail: {
+    backToPortfolio: "Back to Portfolio",
+    status: "Status",
+    category: "Category",
+    features: "Key Features",
+    technologies: "Technologies",
+    liveDemo: "Live Demo",
+    notFound: "Project not found",
+    notFoundDesc: "The project you're looking for doesn't exist or has been moved.",
+    statusLabel: {
+      planning: "Planning",
+      development: "In Development",
+      beta: "Beta",
+      launched: "Launched",
+    },
+  },
+
   legal: {
     lastUpdated: "Last updated: May 2026",
     terms: {

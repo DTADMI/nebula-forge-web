@@ -304,6 +304,23 @@ const fr: Translations = {
     ctaSubtitle: "Contactez-nous pour discuter des opportunités de commandite et des forfaits de partenariat personnalisés.",
   },
 
+  projectDetail: {
+    backToPortfolio: "Retour au portfolio",
+    status: "Statut",
+    category: "Catégorie",
+    features: "Fonctionnalités clés",
+    technologies: "Technologies",
+    liveDemo: "Démo en direct",
+    notFound: "Projet introuvable",
+    notFoundDesc: "Le projet que vous recherchez n'existe pas ou a été déplacé.",
+    statusLabel: {
+      planning: "En planification",
+      development: "En développement",
+      beta: "Bêta",
+      launched: "Lancé",
+    },
+  },
+
   legal: {
     lastUpdated: "Dernière mise à jour : mai 2026",
     terms: {

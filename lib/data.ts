@@ -58,3 +58,13 @@ export function getBlogPosts(): BlogPost[] {
 export function getBlogPost(slug: string): BlogPost | null {
   return BLOG_POSTS_BY_SLUG[slug] ?? null;
 }
+
+export function getProject(slug: string): UpcomingProject | null {
+  const raw = UPCOMING_PROJECTS_DEFAULTS.find((p) => p.slug === slug);
+  if (!raw) return null;
+  return { ...raw, createdAt: "", updatedAt: "" };
+}
+
+export function getProjectSlugs(): string[] {
+  return UPCOMING_PROJECTS_DEFAULTS.map((p) => p.slug);
+}
