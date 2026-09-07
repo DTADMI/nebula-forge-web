@@ -1,0 +1,478 @@
+"use client";
+
+import { useState, useMemo, useCallback } from "react";
+import {
+  type SimParams,
+  type SimOutput,
+  type ScenarioName,
+  type WealthTaxBracket,
+  type IncomeTaxBracket,
+  type CitizenProfile,
+  DEFAULT_PARAMS,
+  SCENARIOS,
+  CITIZEN_PROFILES,
+  simulate,
+} from "@/lib/simulator/engine";
+import { useI18n } from "@/lib/i18n";
+
+// ──────────────────────────────────────────
+// HELPERS
+// ──────────────────────────────────────────
+
+const fmtB = (n: number) => (n >= 1000 ? `${(n / 1000).toFixed(1)}B` : `${n.toFixed(1)}G`);
+const fmtPct = (n: number) => `${n.toFixed(1)}%`;
+const fmtMoney = (n: number) =>
+  n >= 1_000_000 ? `${(n / 1_000_000).toFixed(1)}M` : n >= 1000 ? `${(n / 1000).toFixed(0)}k` : `${n}`;
+
+function Kpi({ label, value, delta, color = "blue" }: { label: string; value: string; delta?: string; color?: string }) {
+  const c: Record<string, string> = {
+    blue: "bg-blue-900/40 border-blue-500/30", green: "bg-green-900/40 border-green-500/30",
+    red: "bg-red-900/40 border-red-500/30", yellow: "bg-yellow-900/40 border-yellow-500/30",
+    purple: "bg-purple-900/40 border-purple-500/30", teal: "bg-teal-900/40 border-teal-500/30",
+    pink: "bg-pink-900/40 border-pink-500/30",
+  };
+  return (
+    <div className={`rounded-lg border p-3 ${c[color] ?? c.blue}`}>
+      <p className="text-xs text-gray-400 mb-0.5">{label}</p>
+      <p className="text-xl font-bold tabular-nums">{value}</p>
+      {delta && <p className="text-xs mt-0.5 text-gray-400">{delta}</p>}
+    </div>
+  );
+}
+
+function Slider({ label, value, min, max, step, unit = "", onChange, hint }: {
+  label: string; value: number; min: number; max: number; step: number; unit?: string; onChange: (v: number) => void; hint?: string;
+}) {
+  return (
+    <div className="space-y-1">
+      <div className="flex items-center justify-between text-sm">
+        <label className="text-gray-300 font-medium">{label}</label>
+        <span className="tabular-nums text-gray-400 font-mono text-xs">{value}{unit}</span>
+      </div>
+      <input type="range" min={min} max={max} step={step} value={value}
+        onChange={(e) => onChange(Number(e.target.value))}
+        className="w-full h-1.5 bg-gray-700 rounded-full appearance-none cursor-pointer accent-blue-500
+          [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:h-4 [&::-webkit-slider-thumb]:w-4
+          [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-blue-400" />
+      {hint && <p className="text-xs text-gray-500">{hint}</p>}
+    </div>
+  );
+}
+
+function Toggle({ label, value, onChange, hint }: { label: string; value: boolean; onChange: (v: boolean) => void; hint?: string }) {
+  return (
+    <div className="flex items-start justify-between py-1.5 gap-3">
+      <div className="flex-1 min-w-0">
+        <p className="text-sm text-gray-300">{label}</p>
+        {hint && <p className="text-xs text-gray-500">{hint}</p>}
+      </div>
+      <button
+        onClick={() => onChange(!value)}
+        className={`relative inline-flex h-5 w-10 shrink-0 items-center rounded-full transition-colors ${value ? "bg-green-600" : "bg-gray-600"}`}
+        role="switch"
+        aria-checked={value}
+        aria-label={label}
+      >
+        <span className={`inline-block h-3.5 w-3.5 transform rounded-full bg-white transition-transform ${value ? "translate-x-5" : "translate-x-0.5"}`} />
+      </button>
+    </div>
+  );
+}
+
+// ──────────────────────────────────────────
+// GRAPHIQUE – BARRES
+// ──────────────────────────────────────────
+
+function WealthBarChart({ deciles }: { deciles: SimOutput["deciles"] }) {
+  const maxShare = Math.max(...deciles.map((d) => d.wealthShare));
+  const h = 140; const barW = 24; const gap = 16; const w = deciles.length * (barW + gap);
+  return (
+    <svg viewBox={`0 0 ${w} ${h + 30}`} className="w-full max-w-lg mx-auto" aria-label="Distribution de la richesse par décile" role="img">
+      <title>Distribution de la richesse par décile</title>
+      <line x1={0} y1={18} x2={w} y2={18} stroke="#4b5563" strokeDasharray="4 2" strokeWidth={1} />
+      <text x={2} y={16} fill="#6b7280" fontSize={8}>10%</text>
+      {deciles.map((d, i) => {
+        const barH = Math.max(2, (d.wealthShare / maxShare) * h);
+        return (
+          <g key={i}>
+            <rect x={i * (barW + gap)} y={h - barH + 18} width={barW} height={barH} rx={2}
+              fill={d.decile >= 9 ? "#ef4444" : d.decile >= 7 ? "#f59e0b" : d.decile >= 5 ? "#eab308" : "#22c55e"} opacity={0.85}>
+              <title>{d.label}: {d.wealthShare.toFixed(1)}%</title>
+            </rect>
+            <text x={i * (barW + gap) + barW / 2} y={h + 30} textAnchor="middle" fill="#9ca3af" fontSize={9}>{d.decile}</text>
+            <text x={i * (barW + gap) + barW / 2} y={h - barH + 12} textAnchor="middle" fill="#e5e7eb" fontSize={8}>{d.wealthShare.toFixed(1)}%</text>
+          </g>
+        );
+      })}
+    </svg>
+  );
+}
+
+// ──────────────────────────────────────────
+// GINI – BARRES
+// ──────────────────────────────────────────
+
+function GiniChart({ before, after }: { before: number; after: number }) {
+  return (
+    <div className="flex items-end justify-center gap-8 h-36" role="img" aria-label={`Gini avant: ${before.toFixed(3)}, après: ${after.toFixed(3)}`}>
+      <div className="text-center">
+        <div className="w-14 bg-red-600/70 rounded-t-md mx-auto transition-all" style={{ height: `${Math.min(100, before * 180)}px` }} />
+        <p className="text-xs text-gray-400 mt-1">Avant</p>
+        <p className="text-lg font-bold text-red-400">{before.toFixed(3)}</p>
+      </div>
+      <div className="text-center">
+        <div className="w-14 bg-green-600/70 rounded-t-md mx-auto transition-all" style={{ height: `${Math.min(100, after * 180)}px` }} />
+        <p className="text-xs text-gray-400 mt-1">Après</p>
+        <p className="text-lg font-bold text-green-400">{after.toFixed(3)}</p>
+      </div>
+    </div>
+  );
+}
+
+// ──────────────────────────────────────────
+// ÉDITEUR DE PALIERS (type-safe split)
+// ──────────────────────────────────────────
+
+function WealthBracketEditor({ brackets, onChange }: { brackets: WealthTaxBracket[]; onChange: (b: WealthTaxBracket[]) => void }) {
+  const add = () => {
+    const last = brackets[brackets.length - 1];
+    const n = last.threshold === Infinity ? 20_000_000 : last.threshold * 2;
+    onChange([...brackets.slice(0, -1), { threshold: n === Infinity ? 20_000_000 : n, rate: last.rate + 0.5 }, { threshold: Infinity, rate: last.rate + 1 }]);
+  };
+  const rm = (i: number) => { if (brackets.length > 2) onChange(brackets.filter((_, j) => j !== i)); };
+  return (
+    <div className="space-y-1">
+      {brackets.map((b, i) => (
+        <div key={i} className="flex items-center gap-2 text-xs">
+          <span className="text-gray-500 w-4 text-right font-mono">{i + 1}</span>
+          <span className="text-gray-400 w-24 text-right font-mono">{b.threshold === Infinity ? "∞" : `${fmtMoney(b.threshold)}$`}</span>
+          <span className="text-yellow-400 w-12 text-right font-mono">{b.rate}%</span>
+          <input type="range" min={0} max={5} step={0.1} value={b.rate}
+            onChange={(e) => { const nb = [...brackets]; nb[i] = { ...nb[i], rate: Number(e.target.value) }; onChange(nb); }}
+            className="flex-1 h-1 accent-yellow-400" />
+          {b.threshold !== Infinity && brackets.length > 2 && (
+            <button onClick={() => rm(i)} className="text-red-400 hover:text-red-300 text-lg leading-none">&times;</button>
+          )}
+        </div>
+      ))}
+      <button onClick={add} className="text-xs text-blue-400 hover:text-blue-300 mt-1">+ Ajouter un palier</button>
+    </div>
+  );
+}
+
+function IncomeBracketEditor({ brackets, onChange }: { brackets: IncomeTaxBracket[]; onChange: (b: IncomeTaxBracket[]) => void }) {
+  const add = () => {
+    const last = brackets[brackets.length - 1];
+    const n = last.threshold === Infinity ? 350_000 : last.threshold + 100_000;
+    onChange([...brackets.slice(0, -1), { threshold: n, federalRate: last.federalRate + 3, quebecRate: last.quebecRate + 2 }, { threshold: Infinity, federalRate: last.federalRate + 5, quebecRate: last.quebecRate + 3 }]);
+  };
+  const rm = (i: number) => { if (brackets.length > 2) onChange(brackets.filter((_, j) => j !== i)); };
+  return (
+    <div className="space-y-1">
+      {brackets.map((b, i) => (
+        <div key={i} className="flex items-center gap-1 text-xs">
+          <span className="text-gray-500 w-4 text-right font-mono">{i + 1}</span>
+          <span className="text-gray-400 w-20 text-right font-mono">{b.threshold === Infinity ? "∞" : `${fmtMoney(b.threshold)}$`}</span>
+          <span className="text-blue-400 w-10 text-right font-mono">F:{b.federalRate}%</span>
+          <span className="text-cyan-400 w-10 text-right font-mono">Q:{b.quebecRate}%</span>
+          {b.threshold !== Infinity && brackets.length > 2 && (
+            <button onClick={() => rm(i)} className="text-red-400 hover:text-red-300 text-lg leading-none">&times;</button>
+          )}
+        </div>
+      ))}
+      <button onClick={add} className="text-xs text-blue-400 hover:text-blue-300 mt-1">+ Ajouter un palier</button>
+    </div>
+  );
+}
+
+// ──────────────────────────────────────────
+// COMPOSANT PRINCIPAL
+// ──────────────────────────────────────────
+
+export default function SimulatorClient() {
+  const { t } = useI18n();
+
+  const [params, setParams] = useState<SimParams>({ ...DEFAULT_PARAMS });
+  const [activeScenario, setActiveScenario] = useState<ScenarioName>("actuel");
+  const [mode, setMode] = useState<"overview" | "advanced">("overview");
+  const [customProfile, setCustomProfile] = useState<CitizenProfile>({ ...CITIZEN_PROFILES.find((p) => p.id === "custom")! });
+
+  const output: SimOutput = useMemo(() => simulate(params), [params]);
+  const baseline: SimOutput = useMemo(() => simulate(DEFAULT_PARAMS), []);
+
+  const applyScenario = useCallback((name: ScenarioName) => {
+    const s = SCENARIOS.find((sc) => sc.name === name);
+    if (!s) return;
+    setActiveScenario(name);
+    setParams({ ...DEFAULT_PARAMS, ...s.params } as SimParams);
+  }, []);
+
+  const updateParam = useCallback(<K extends keyof SimParams>(key: K, val: SimParams[K]) => {
+    setActiveScenario("actuel");
+    setParams((p) => ({ ...p, [key]: val }));
+  }, []);
+
+  const giniDelta = output.giniAfter - baseline.giniAfter;
+  const budgetColor = output.budgetBalance >= 0 ? "green" : "red";
+  const povertyDelta = output.povertyRate - baseline.povertyRate;
+  const cr = output.citizenResult;
+
+  // ── RENDU ────────────────────────────────────────
+
+  return (
+    <div className="space-y-8">
+      {/* ── SCÉNARIOS ── */}
+      <section>
+        <h2 className="text-sm font-semibold text-gray-400 uppercase tracking-wide mb-3">
+          {t("simulator.scenarios")}
+        </h2>
+        <div className="flex flex-wrap gap-2">
+          {SCENARIOS.map((s) => (
+            <button key={s.name} onClick={() => applyScenario(s.name)}
+              className={`px-3 py-1.5 rounded-full text-xs font-medium transition-colors ${
+                activeScenario === s.name ? "bg-blue-600 text-white" : "bg-gray-800 text-gray-300 hover:bg-gray-700 border border-gray-700"
+              }`}
+              title={s.description}
+            >{s.label}</button>
+          ))}
+        </div>
+        <p className="text-xs text-gray-500 mt-2 italic max-w-2xl">
+          {SCENARIOS.find((s) => s.name === activeScenario)?.description}
+        </p>
+      </section>
+
+      {/* ── TOGGLE SIMPLE / EXPERT ── */}
+      <div className="flex gap-2 border-b border-gray-800 pb-2">
+        <button onClick={() => setMode("overview")}
+          className={`px-4 py-1.5 text-sm font-medium rounded-t-lg transition-colors ${mode === "overview" ? "bg-gray-800 text-white" : "text-gray-400 hover:text-gray-200"}`}>
+          {t("simulator.overview")}
+        </button>
+        <button onClick={() => setMode("advanced")}
+          className={`px-4 py-1.5 text-sm font-medium rounded-t-lg transition-colors ${mode === "advanced" ? "bg-gray-800 text-white" : "text-gray-400 hover:text-gray-200"}`}>
+          {t("simulator.advanced")}
+        </button>
+      </div>
+
+      {/* ═══════════════════════ MODE SIMPLE ═══════════════════════ */}
+      {mode === "overview" && (
+        <div className="space-y-8">
+          {/* KPIs */}
+          <section>
+            <h2 className="text-sm font-semibold text-gray-400 uppercase tracking-wide mb-3">{t("simulator.kpis")}</h2>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
+              <Kpi label={t("simulator.giniAfter")} value={output.giniAfter.toFixed(3)} delta={`${giniDelta >= 0 ? "+" : ""}${giniDelta.toFixed(3)} ${t("simulator.vsActual")}`} color={giniDelta < 0 ? "green" : "red"} />
+              <Kpi label={t("simulator.top1")} value={fmtPct(output.top1PctWealth)} delta={`${t("simulator.actual")}: ${fmtPct(baseline.top1PctWealth)}`} color="red" />
+              <Kpi label={t("simulator.taxRevenue")} value={fmtB(output.totalTaxRevenue)} delta={`${t("simulator.vsActual")} ${fmtB(baseline.totalTaxRevenue)}`} color="blue" />
+              <Kpi label={t("simulator.budgetBalance")} value={fmtB(output.budgetBalance)} delta={output.budgetBalance >= 0 ? t("simulator.surplus") : t("simulator.deficit")} color={budgetColor} />
+              <Kpi label={t("simulator.povertyRate")} value={fmtPct(output.povertyRate)} delta={`${povertyDelta >= 0 ? "+" : ""}${povertyDelta.toFixed(1)} ${t("simulator.pts")}`} color={povertyDelta <= 0 ? "green" : "red"} />
+              <Kpi label={t("simulator.socialSpending")} value={fmtB(output.socialSpending)} color="purple" />
+              <Kpi label={t("simulator.ubiCost")} value={fmtB(output.ubiCost)} delta={params.ubiAmount > 0 ? `${params.ubiAmount}$/mois` : t("simulator.ubiInactive")} color="teal" />
+              <Kpi label={t("simulator.medianPurchasing")} value={`${fmtMoney(output.medianPurchasingPower)}$`} color="yellow" />
+              <Kpi label={t("simulator.gdpGrowth")} value={fmtPct(output.gdpGrowthEstimate)} delta={t("simulator.dynamicEstimate")} color="blue" />
+              <Kpi label={t("simulator.nationalizations")} value={fmtB(output.nationalizationRevenue)} delta={params.nationalizeHydroQuebec || params.nationalizeBigFiveBanks ? "Hydro+Banques" : t("simulator.none")} color="pink" />
+              <Kpi label={t("simulator.loopholesRecovered")} value={fmtB(output.loopholeRevenue)} color="green" />
+              <Kpi label={t("simulator.capitalFlight")} value={fmtB(output.capitalFlightLoss)} delta={params.capitalControls ? t("simulator.capitalCtrlActive") : t("simulator.capitalCtrlInactive")} color={params.capitalControls ? "green" : "red"} />
+            </div>
+          </section>
+
+          {/* Graphiques */}
+          <section className="grid lg:grid-cols-2 gap-6">
+            <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4">
+              <h3 className="text-sm font-semibold text-gray-300 mb-4">{t("simulator.distribution")}</h3>
+              <WealthBarChart deciles={output.deciles} />
+            </div>
+            <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4">
+              <h3 className="text-sm font-semibold text-gray-300 mb-4">{t("simulator.gini")}</h3>
+              <GiniChart before={output.giniBefore} after={output.giniAfter} />
+              <p className="text-xs text-center text-gray-500 mt-4">{t("simulator.giniCaption")}</p>
+            </div>
+          </section>
+
+          {/* Tableau déciles + Profil côte à côte */}
+          <section className="grid lg:grid-cols-3 gap-6">
+            {/* Tableau déciles */}
+            <div className="lg:col-span-2 overflow-x-auto bg-gray-900/50 rounded-xl border border-gray-800 p-4">
+              <h3 className="text-sm font-semibold text-gray-300 mb-3">{t("simulator.decilesTable")}</h3>
+              <table className="w-full text-xs border-collapse">
+                <thead>
+                  <tr className="bg-gray-800/50 text-gray-400">
+                    <th className="text-left p-2">Décile</th>
+                    <th className="text-right p-2">% Richesse</th>
+                    <th className="text-right p-2">Richesse moy.</th>
+                    <th className="text-right p-2">Revenu moy.</th>
+                    <th className="text-right p-2">Taux eff.</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {output.deciles.map((d) => (
+                    <tr key={d.decile} className="border-b border-gray-800 hover:bg-gray-800/30">
+                      <td className={`p-2 font-medium ${d.decile >= 9 ? "text-red-400" : d.decile <= 2 ? "text-green-400" : "text-gray-300"}`}>{d.label}</td>
+                      <td className="text-right p-2 tabular-nums">{d.wealthShare.toFixed(1)}%</td>
+                      <td className="text-right p-2 tabular-nums">{fmtMoney(d.avgWealth)}$</td>
+                      <td className="text-right p-2 tabular-nums">{fmtMoney(d.avgIncome)}$</td>
+                      <td className="text-right p-2 tabular-nums">{d.taxBurdenPct}%</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+
+            {/* Profil citoyen simplifié */}
+            <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4 space-y-3">
+              <h3 className="text-sm font-semibold text-gray-300 mb-2">{t("simulator.citizenProfile")}</h3>
+              <div className="flex flex-wrap gap-1">
+                {CITIZEN_PROFILES.filter((p) => p.id !== "custom").map((p) => (
+                  <button key={p.id} onClick={() => updateParam("citizenProfileId", p.id)}
+                    className={`px-2 py-1 rounded text-xs transition-colors ${params.citizenProfileId === p.id ? "bg-blue-900/60 border border-blue-500/40 text-white" : "bg-gray-800/50 text-gray-400 hover:bg-gray-800 border border-transparent"}`}>
+                    {p.label}
+                  </button>
+                ))}
+              </div>
+              <p className="text-xs text-gray-500 italic mt-2">{cr.profile.description}</p>
+              <div className="mt-2 space-y-1 text-xs text-gray-400">
+                <p>Revenu brut : <span className="text-white font-mono">{fmtMoney(cr.profile.income)}$</span></p>
+                <p>Patrimoine : <span className="text-white font-mono">{fmtMoney(cr.profile.netWorth)}$</span></p>
+              </div>
+              <div className="mt-3 space-y-2 border-t border-gray-800 pt-3">
+                <h4 className="text-xs font-semibold text-gray-400 uppercase tracking-wide">{t("simulator.citizenResult")}</h4>
+                <Kpi label="Impôt revenu" value={`${fmtMoney(cr.incomeTax)}$`} delta={`${cr.effectiveTaxRate}% taux effectif`} color="blue" />
+                <Kpi label="Impôt fortune" value={cr.wealthTax > 0 ? `${fmtMoney(cr.wealthTax)}$` : "0$"} color="yellow" />
+                <Kpi label="UBI reçu" value={cr.ubiReceived > 0 ? `+${fmtMoney(cr.ubiReceived)}$` : t("simulator.ubiInactive")} color={cr.ubiReceived > 0 ? "green" : "red"} />
+                <Kpi label="Revenu NET" value={`${fmtMoney(cr.netDisposable)}$`} color="teal" />
+                {params.inheritanceTaxRate > 0 && <Kpi label="Succession estimée" value={`${fmtMoney(cr.inheritanceTaxLiability)}$`} color="purple" />}
+              </div>
+              {/* Rent control savings */}
+              {output.rentControlSavings > 0 && (
+                <p className="text-xs text-green-400 mt-2">
+                  💰 Économie locataire : <strong>{output.rentControlSavings}$/an</strong>
+                  {output.socialHousingUnits > 0 && <> · <strong>{output.socialHousingUnits.toLocaleString()}</strong> logements sociaux</>}
+                </p>
+              )}
+            </div>
+          </section>
+        </div>
+      )}
+
+      {/* ═══════════════════════ MODE EXPERT ═══════════════════════ */}
+      {mode === "advanced" && (
+        <div className="space-y-6">
+          <div className="grid lg:grid-cols-2 gap-6">
+            {/* Gauche — Paliers + Curseurs sociaux */}
+            <div className="space-y-6">
+              {/* Paliers revenu */}
+              <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4">
+                <h3 className="text-sm font-semibold text-blue-300 mb-3">{t("simulator.incomeTaxBrackets")}</h3>
+                <IncomeBracketEditor brackets={params.incomeTaxBrackets} onChange={(b) => updateParam("incomeTaxBrackets", b)} />
+              </div>
+              {/* Paliers fortune */}
+              <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4">
+                <h3 className="text-sm font-semibold text-yellow-300 mb-3">{t("simulator.wealthTaxBrackets")}</h3>
+                <WealthBracketEditor brackets={params.wealthTaxBrackets} onChange={(b) => updateParam("wealthTaxBrackets", b)} />
+              </div>
+              {/* Social */}
+              <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4 space-y-3">
+                <h3 className="text-sm font-semibold text-green-300 mb-3">{t("simulator.socialRedistribution")}</h3>
+                <Slider label={t("simulator.ubiCost")} value={params.ubiAmount} min={0} max={3000} step={50} unit="$/mois" onChange={(v) => updateParam("ubiAmount", v)} />
+                <Slider label={t("simulator.medianPurchasing")} value={params.minimumWage} min={10} max={30} step={0.25} unit="$/h" onChange={(v) => updateParam("minimumWage", v)} />
+                <Slider label={t("simulator.socialSpending")} value={params.socialSpendingPct} min={20} max={85} step={1} unit="%" onChange={(v) => updateParam("socialSpendingPct", v)} />
+                <Slider label={t("simulator.capitalFlight")} value={params.resourceRoyaltyRate} min={0} max={75} step={1} unit="%" onChange={(v) => updateParam("resourceRoyaltyRate", v)} />
+                <Slider label={t("simulator.dynamicEstimate")} value={params.corporateTaxRate} min={10} max={50} step={0.5} unit="%" onChange={(v) => updateParam("corporateTaxRate", v)} />
+                <Slider label={t("simulator.dynamicEstimate")} value={params.capitalGainsInclusionRate} min={0} max={100} step={5} unit="%" onChange={(v) => updateParam("capitalGainsInclusionRate", v)} />
+              </div>
+            </div>
+
+            {/* Droite — Toggles */}
+            <div className="space-y-4">
+              {/* Dynamique */}
+              <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4 space-y-2">
+                <h3 className="text-sm font-semibold text-teal-300 mb-2">{t("simulator.dynamicModel")}</h3>
+                <Toggle label={t("simulator.toggleDynamic")} value={params.dynamicModel} onChange={(v) => updateParam("dynamicModel", v)} hint={t("simulator.toggleDynamicHint")} />
+                {params.dynamicModel && (
+                  <div className="pl-4 border-l border-gray-700 space-y-2 mt-2">
+                    <Slider label={t("simulator.lafferElasticity")} value={params.lafferElasticity} min={0} max={1} step={0.05} onChange={(v) => updateParam("lafferElasticity", v)} />
+                    <Slider label={t("simulator.capitalFlightElasticity")} value={params.capitalFlightElasticity} min={0} max={1} step={0.05} onChange={(v) => updateParam("capitalFlightElasticity", v)} />
+                  </div>
+                )}
+              </div>
+              {/* Contrôle capitaux */}
+              <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4 space-y-2">
+                <h3 className="text-sm font-semibold text-orange-300 mb-2">{t("simulator.capitalControls")}</h3>
+                <Toggle label={t("simulator.toggleCapitalControls")} value={params.capitalControls} onChange={(v) => updateParam("capitalControls", v)} hint={t("simulator.toggleCapitalControlsHint")} />
+              </div>
+              {/* Nationalisations */}
+              <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4 space-y-2">
+                <h3 className="text-sm font-semibold text-pink-300 mb-2">{t("simulator.nationalizationsSection")}</h3>
+                <Toggle label={t("simulator.nationalizeHQ")} value={params.nationalizeHydroQuebec} onChange={(v) => updateParam("nationalizeHydroQuebec", v)} hint={t("simulator.nationalizeHQHint")} />
+                {params.nationalizeHydroQuebec && (
+                  <Slider label={t("simulator.dividendCaptured")} value={params.hydroQuebecDividendPct} min={50} max={100} step={5} unit="%" onChange={(v) => updateParam("hydroQuebecDividendPct", v)} />
+                )}
+                <Toggle label={t("simulator.nationalizeBanks")} value={params.nationalizeBigFiveBanks} onChange={(v) => updateParam("nationalizeBigFiveBanks", v)} hint={t("simulator.nationalizeBanksHint")} />
+                {params.nationalizeBigFiveBanks && (
+                  <Slider label={t("simulator.capitalizationSeized")} value={params.bankNationalizationShare} min={10} max={100} step={5} unit="%" onChange={(v) => updateParam("bankNationalizationShare", v)} />
+                )}
+              </div>
+              {/* Loopholes */}
+              <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4 space-y-1.5">
+                <h3 className="text-sm font-semibold text-red-300 mb-2">{t("simulator.loopholesSection")}</h3>
+                <Toggle label={t("simulator.closeTrusts")} value={params.closeTrustLoophole} onChange={(v) => updateParam("closeTrustLoophole", v)} hint={t("simulator.closeTrustsHint")} />
+                <Toggle label={t("simulator.beneficialRegistry")} value={params.beneficialOwnershipRegistry} onChange={(v) => updateParam("beneficialOwnershipRegistry", v)} hint={t("simulator.beneficialRegistryHint")} />
+                <Toggle label={t("simulator.closeOffshore")} value={params.closeOffshoreLoophole} onChange={(v) => updateParam("closeOffshoreLoophole", v)} hint={t("simulator.closeOffshoreHint")} />
+                <Toggle label={t("simulator.taxArtCollections")} value={params.closeArtCollectiblesLoophole} onChange={(v) => updateParam("closeArtCollectiblesLoophole", v)} hint={t("simulator.taxArtCollectionsHint")} />
+                <Toggle label={t("simulator.exemptPrimaryResidence")} value={params.primaryResidenceTaxExemption} onChange={(v) => updateParam("primaryResidenceTaxExemption", v)} hint={t("simulator.exemptPrimaryResidenceHint")} />
+                <Slider label={t("simulator.inheritanceTax")} value={params.inheritanceTaxRate} min={0} max={50} step={1} unit="%" onChange={(v) => updateParam("inheritanceTaxRate", v)} hint={t("simulator.inheritanceTaxHint")} />
+                <Slider label={t("simulator.exitTax")} value={params.exitTaxRate} min={0} max={40} step={1} unit="%" onChange={(v) => updateParam("exitTaxRate", v)} hint={t("simulator.exitTaxHint")} />
+              </div>
+              {/* Contrôle des loyers */}
+              <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4 space-y-2">
+                <h3 className="text-sm font-semibold text-indigo-300 mb-2">{t("simulator.rentControlSection")}</h3>
+                <Toggle label={t("simulator.toggleRentControl")} value={params.rentControl} onChange={(v) => updateParam("rentControl", v)} hint={t("simulator.toggleRentControlHint")} />
+                {params.rentControl && (
+                  <div className="pl-4 border-l border-gray-700 space-y-2 mt-2">
+                    <Slider label={t("simulator.rentCap")} value={params.rentControlCapPct} min={0.5} max={5} step={0.25} unit="%" onChange={(v) => updateParam("rentControlCapPct", v)} hint={t("simulator.rentCapHint")} />
+                    <Toggle label={t("simulator.vacancyDecontrol")} value={params.vacancyDecontrol} onChange={(v) => updateParam("vacancyDecontrol", v)} hint={t("simulator.vacancyDecontrolHint")} />
+                    <Toggle label={t("simulator.rentRegistry")} value={params.rentRegistry} onChange={(v) => updateParam("rentRegistry", v)} hint={t("simulator.rentRegistryHint")} />
+                    <Toggle label={t("simulator.expropriateAirbnb")} value={params.expropriateAirbnbConversion} onChange={(v) => updateParam("expropriateAirbnbConversion", v)} hint={t("simulator.expropriateAirbnbHint")} />
+                  </div>
+                )}
+                {output.rentControlSavings > 0 && (
+                  <p className="text-xs text-green-400 mt-2">
+                    💰 Économie moyenne/ménage locataire : <strong>{output.rentControlSavings}$/an</strong>
+                    {output.socialHousingUnits > 0 && <> · <strong>{output.socialHousingUnits.toLocaleString()}</strong> logements sociaux créés</>}
+                  </p>
+                )}
+              </div>
+              {/* Profil custom (version expert) */}
+              <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4 space-y-3">
+                <h3 className="text-sm font-semibold text-gray-300 mb-2">{t("simulator.customizeProfile")}</h3>
+                <div className="grid grid-cols-2 gap-2">
+                  <Slider label="Revenu brut" value={customProfile.income} min={0} max={2_000_000} step={1000} unit="$" onChange={(v) => setCustomProfile((p) => ({ ...p, income: v }))} />
+                  <Slider label="Patrimoine net" value={customProfile.netWorth} min={0} max={50_000_000} step={5000} unit="$" onChange={(v) => setCustomProfile((p) => ({ ...p, netWorth: v }))} />
+                  <Slider label="Âge" value={customProfile.age} min={18} max={100} step={1} onChange={(v) => setCustomProfile((p) => ({ ...p, age: v }))} />
+                  <Slider label="Pers. à charge" value={customProfile.dependents} min={0} max={8} step={1} onChange={(v) => setCustomProfile((p) => ({ ...p, dependents: v }))} />
+                  <Slider label="Résidence" value={customProfile.primaryResidence} min={0} max={10_000_000} step={10000} unit="$" onChange={(v) => setCustomProfile((p) => ({ ...p, primaryResidence: v }))} />
+                  <Slider label="REER/CELI" value={customProfile.rrspTfsa} min={0} max={2_000_000} step={5000} unit="$" onChange={(v) => setCustomProfile((p) => ({ ...p, rrspTfsa: v }))} />
+                  <Slider label="% Offshore" value={customProfile.offshorePct} min={0} max={100} step={1} unit="%" onChange={(v) => setCustomProfile((p) => ({ ...p, offshorePct: v }))} />
+                </div>
+                <p className="text-xs text-gray-500 italic">{t("simulator.customNote")}</p>
+                <button onClick={() => {
+                  const idx = CITIZEN_PROFILES.findIndex((p) => p.id === "custom");
+                  if (idx >= 0) CITIZEN_PROFILES[idx] = customProfile;
+                  updateParam("citizenProfileId", "custom");
+                }}
+                className="w-full py-2 bg-blue-600 hover:bg-blue-500 text-white text-sm rounded-lg font-medium transition-colors">
+                  {t("simulator.applyProfile")}
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* ── FOOTER MÉTHODOLOGIE ── */}
+      <footer className="text-xs text-gray-500 space-y-1 border-t border-gray-800 pt-4">
+        <p><strong>{t("simulator.sourcesLabel")}</strong> : {t("simulator.sourcesText")}</p>
+        <p><strong>{t("simulator.methodologyLabel")}</strong> : {t("simulator.methodologyText")}</p>
+      </footer>
+    </div>
+  );
+}

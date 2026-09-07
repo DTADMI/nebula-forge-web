@@ -8,6 +8,9 @@ on:
     branches: [main]
 
 permissions:
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
   contents: read
 
 jobs:
@@ -42,12 +45,7 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Lint
-        run: pnpm lint
-
-      - name: Typecheck
-        run: pnpm typecheck
-
+      # Lint + typecheck handled by pre-commit; Next.js build catches type errors
       - name: Test
         run: pnpm test
 

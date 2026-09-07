@@ -278,6 +278,100 @@ export interface ProjectDetailTranslations {
   };
 }
 
+export interface SimulatorTranslations {
+  title: string;
+  subtitle: string;
+  badge: string;
+  scenarios: string;
+  overview: string;
+  advanced: string;
+  kpis: string;
+  distribution: string;
+  gini: string;
+  giniCaption: string;
+  decilesTable: string;
+  citizenProfile: string;
+  citizenResult: string;
+  customizeProfile: string;
+  applyProfile: string;
+  giniAfter: string;
+  top1: string;
+  taxRevenue: string;
+  budgetBalance: string;
+  surplus: string;
+  deficit: string;
+  povertyRate: string;
+  socialSpending: string;
+  ubiCost: string;
+  ubiInactive: string;
+  ubiPerMonth: string;
+  medianPurchasing: string;
+  nationalizations: string;
+  none: string;
+  loopholesRecovered: string;
+  gdpGrowth: string;
+  capitalFlight: string;
+  capitalCtrlActive: string;
+  capitalCtrlInactive: string;
+  incomeTaxBrackets: string;
+  wealthTaxBrackets: string;
+  indirectTaxes: string;
+  socialRedistribution: string;
+  dynamicModel: string;
+  toggleDynamic: string;
+  toggleDynamicHint: string;
+  lafferElasticity: string;
+  capitalFlightElasticity: string;
+  capitalControls: string;
+  toggleCapitalControls: string;
+  toggleCapitalControlsHint: string;
+  nationalizationsSection: string;
+  nationalizeHQ: string;
+  nationalizeHQHint: string;
+  dividendCaptured: string;
+  nationalizeBanks: string;
+  nationalizeBanksHint: string;
+  capitalizationSeized: string;
+  loopholesSection: string;
+  closeTrusts: string;
+  closeTrustsHint: string;
+  beneficialRegistry: string;
+  beneficialRegistryHint: string;
+  closeOffshore: string;
+  closeOffshoreHint: string;
+  taxArtCollections: string;
+  taxArtCollectionsHint: string;
+  exemptPrimaryResidence: string;
+  exemptPrimaryResidenceHint: string;
+  inheritanceTax: string;
+  inheritanceTaxHint: string;
+  exitTax: string;
+  exitTaxHint: string;
+  rentControlSection: string;
+  toggleRentControl: string;
+  toggleRentControlHint: string;
+  rentCap: string;
+  rentCapHint: string;
+  vacancyDecontrol: string;
+  vacancyDecontrolHint: string;
+  rentRegistry: string;
+  rentRegistryHint: string;
+  expropriateAirbnb: string;
+  expropriateAirbnbHint: string;
+  rentSavings: string;
+  rentSocialHousing: string;
+  vsActual: string;
+  actual: string;
+  pts: string;
+  addBracket: string;
+  customNote: string;
+  dynamicEstimate: string;
+  sourcesLabel: string;
+  sourcesText: string;
+  methodologyLabel: string;
+  methodologyText: string;
+}
+
 export interface LegalTranslations {
   lastUpdated: string;
   terms: {
@@ -350,6 +444,7 @@ export interface Translations {
   newsletter: NewsletterTranslations;
   sponsors: SponsorsTranslations;
   projectDetail: ProjectDetailTranslations;
+  simulator: SimulatorTranslations;
   legal: LegalTranslations;
   [key: string]: unknown;
 }
