@@ -49,6 +49,9 @@ import NationalizationPanel from "@/components/simulator/nationalization-panel";
 import ImmigrationPanel, { DEFAULT_IMMIGRATION } from "@/components/simulator/immigration-panel";
 import WorkerExploitationPanel, { DEFAULT_WORKER_EXPLOITATION } from "@/components/simulator/worker-panel";
 import AgriculturePanel, { DEFAULT_AGRICULTURE } from "@/components/simulator/agriculture-panel";
+import EcologyPanel, { DEFAULT_ECOLOGY } from "@/components/simulator/ecology-panel";
+import DigitalSovereigntyPanel, { DEFAULT_DIGITAL } from "@/components/simulator/digital-sovereignty-panel";
+import InterprovincialPanel, { DEFAULT_INTERPROVINCIAL } from "@/components/simulator/interprovincial-panel";
 
 function Kpi({ label, value, delta, color = "blue", tooltipId: termId }: {
   label: string; value: string; delta?: string; color?: string; tooltipId?: string;
@@ -233,6 +236,9 @@ export default function SimulatorClient() {
   const [immigrationParams, setImmigrationParams] = useState(() => ({ ...DEFAULT_IMMIGRATION }));
   const [workerParams, setWorkerParams] = useState(() => ({ ...DEFAULT_WORKER_EXPLOITATION }));
   const [agricultureParams, setAgricultureParams] = useState(() => ({ ...DEFAULT_AGRICULTURE }));
+  const [ecologyParams, setEcologyParams] = useState(() => ({ ...DEFAULT_ECOLOGY }));
+  const [digitalParams, setDigitalParams] = useState(() => ({ ...DEFAULT_DIGITAL }));
+  const [interprovParams, setInterprovParams] = useState(() => ({ ...DEFAULT_INTERPROVINCIAL }));
   const [spectrumValue, setSpectrumValue] = useState<number>(() => {
     const s = SCENARIOS.find((sc) => sc.name === readLS<ScenarioName>(LS_KEY_SCENARIO, "actuel"));
     return s?.spectrumValue ?? 20;
@@ -632,6 +638,24 @@ export default function SimulatorClient() {
           <AgriculturePanel
             params={agricultureParams}
             onChange={setAgricultureParams}
+          />
+
+          {/* ── ÉCOLOGIE ── */}
+          <EcologyPanel
+            params={ecologyParams}
+            onChange={setEcologyParams}
+          />
+
+          {/* ── SOUVERAINETÉ NUMÉRIQUE ── */}
+          <DigitalSovereigntyPanel
+            params={digitalParams}
+            onChange={setDigitalParams}
+          />
+
+          {/* ── INTERPROVINCIAL ── */}
+          <InterprovincialPanel
+            params={interprovParams}
+            onChange={setInterprovParams}
           />
         </div>
       )}
