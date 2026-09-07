@@ -342,7 +342,6 @@ export default function SimulatorClient() {
         {/* Dimensions du spectre */}
         <div className="grid grid-cols-3 sm:grid-cols-6 gap-1.5">
           {SPECTRUM_DIMENSIONS.map((dim) => {
-            const val = Math.round((spectrumValue / 100) * 100);
             const intensity = Math.min(1, spectrumValue / 100 + 0.3);
             return (
               <div key={dim.id} className="text-center text-[10px] text-gray-500">
