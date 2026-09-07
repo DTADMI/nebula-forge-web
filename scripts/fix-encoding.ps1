@@ -1,4 +1,4 @@
-param(
+﻿param(
   [Parameter(Mandatory = $true, Position = 0)]
   [string]$Action,
   [Parameter(Position = 1)]
@@ -19,7 +19,7 @@ param(
   Action 'check'      - Scan for encoding issues (alias: check-encoding.ps1)
   Action 'fix-placeholders' - Replace {E} {GR} etc. with actual accented chars
   Action 'fix-mojibake'     - Attempt to repair corrupted accented characters
-  Action 'fix-lineendings'  - Normalize line endings (CRLF→LF for SQL/MD)
+  Action 'fix-lineendings'  - Normalize line endings (CRLFâ†’LF for SQL/MD)
   Action 'fix-bom'          - Strip UTF-8 BOM from files
   Action 'docker-pipe'      - Write SQL and pipe safely to Docker psql
   Action 'all'              - Run all fixes
@@ -35,18 +35,18 @@ param(
 
 # ---- Configuration ----
 $accentPlaceholders = @{
-  '{E}'  = [char]0x00E9  # é
-  '{GR}' = [char]0x00E8  # è
-  '{C}'  = [char]0x00EA  # ê
-  '{A}'  = [char]0x00E0  # à
-  '{U}'  = [char]0x00F9  # ù
-  '{O}'  = [char]0x00F4  # ô
-  '{I}'  = [char]0x00EE  # î
-  '{Cc}' = [char]0x00E7  # ç
-  '{OE}' = [char]0x0153  # œ
-  '{EU}' = [char]0x00EB  # ë
-  '{AA}' = [char]0x00E2  # â
-  '{UI}' = [char]0x00FB  # û
+  '{E}'  = [char]0x00E9  # Ã©
+  '{GR}' = [char]0x00E8  # Ã¨
+  '{C}'  = [char]0x00EA  # Ãª
+  '{A}'  = [char]0x00E0  # Ã 
+  '{U}'  = [char]0x00F9  # Ã¹
+  '{O}'  = [char]0x00F4  # Ã´
+  '{I}'  = [char]0x00EE  # Ã®
+  '{Cc}' = [char]0x00E7  # Ã§
+  '{OE}' = [char]0x0153  # Å“
+  '{EU}' = [char]0x00EB  # Ã«
+  '{AA}' = [char]0x00E2  # Ã¢
+  '{UI}' = [char]0x00FB  # Ã»
 }
 
 # ---- Helper Functions ----
@@ -144,7 +144,7 @@ function Action-FixMojibake {
   $files = Get-TargetFiles -Path $Path
   $modifiedCount = 0
 
-  # Known corruption patterns observed from PowerShell→psql pipeline
+  # Known corruption patterns observed from PowerShellâ†’psql pipeline
   $repairs = @(
     # French e-acute corruption patterns
     @{Pattern = 'Ac'; Replacement = [char]0x00E9}

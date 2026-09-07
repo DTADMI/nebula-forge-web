@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo, useCallback } from "react";
+import { useState, useMemo, useCallback, useEffect } from "react";
 import {
   type SimParams,
   type SimOutput,
@@ -19,10 +19,28 @@ import { useI18n } from "@/lib/i18n";
 // HELPERS
 // ──────────────────────────────────────────
 
+const LS_KEY_PARAMS = "simulator-params";
+const LS_KEY_MODE = "simulator-mode";
+const LS_KEY_SCENARIO = "simulator-scenario";
+const LS_KEY_PROFILE = "simulator-custom-profile";
+
 const fmtB = (n: number) => (n >= 1000 ? `${(n / 1000).toFixed(1)}B` : `${n.toFixed(1)}G`);
 const fmtPct = (n: number) => `${n.toFixed(1)}%`;
 const fmtMoney = (n: number) =>
   n >= 1_000_000 ? `${(n / 1_000_000).toFixed(1)}M` : n >= 1000 ? `${(n / 1000).toFixed(0)}k` : `${n}`;
+
+function readLS<T>(key: string, fallback: T): T {
+  if (typeof window === "undefined") return fallback;
+  try {
+    const raw = localStorage.getItem(key);
+    return raw ? (JSON.parse(raw) as T) : fallback;
+  } catch { return fallback; }
+}
+
+function writeLS(key: string, val: unknown) {
+  if (typeof window === "undefined") return;
+  try { localStorage.setItem(key, JSON.stringify(val)); } catch { /* quota exceeded, silently ignore */ }
+}
 
 function Kpi({ label, value, delta, color = "blue" }: { label: string; value: string; delta?: string; color?: string }) {
   const c: Record<string, string> = {
@@ -130,7 +148,7 @@ function GiniChart({ before, after }: { before: number; after: number }) {
 }
 
 // ──────────────────────────────────────────
-// ÉDITEUR DE PALIERS (type-safe split)
+// ÉDITEUR DE PALIERS
 // ──────────────────────────────────────────
 
 function WealthBracketEditor({ brackets, onChange }: { brackets: WealthTaxBracket[]; onChange: (b: WealthTaxBracket[]) => void }) {
@@ -192,10 +210,16 @@ function IncomeBracketEditor({ brackets, onChange }: { brackets: IncomeTaxBracke
 export default function SimulatorClient() {
   const { t } = useI18n();
 
-  const [params, setParams] = useState<SimParams>({ ...DEFAULT_PARAMS });
-  const [activeScenario, setActiveScenario] = useState<ScenarioName>("actuel");
-  const [mode, setMode] = useState<"overview" | "advanced">("overview");
-  const [customProfile, setCustomProfile] = useState<CitizenProfile>({ ...CITIZEN_PROFILES.find((p) => p.id === "custom")! });
+  const [params, setParams] = useState<SimParams>(() => readLS<SimParams>(LS_KEY_PARAMS, { ...DEFAULT_PARAMS }));
+  const [activeScenario, setActiveScenario] = useState<ScenarioName>(() => readLS<ScenarioName>(LS_KEY_SCENARIO, "actuel"));
+  const [mode, setMode] = useState<"overview" | "advanced">(() => readLS<"overview" | "advanced">(LS_KEY_MODE, "overview"));
+  const [customProfile, setCustomProfile] = useState<CitizenProfile>(() => readLS<CitizenProfile>(LS_KEY_PROFILE, { ...CITIZEN_PROFILES.find((p) => p.id === "custom")! }));
+
+  // Persist state to localStorage on change
+  useEffect(() => { writeLS(LS_KEY_PARAMS, params); }, [params]);
+  useEffect(() => { writeLS(LS_KEY_SCENARIO, activeScenario); }, [activeScenario]);
+  useEffect(() => { writeLS(LS_KEY_MODE, mode); }, [mode]);
+  useEffect(() => { writeLS(LS_KEY_PROFILE, customProfile); }, [customProfile]);
 
   const output: SimOutput = useMemo(() => simulate(params), [params]);
   const baseline: SimOutput = useMemo(() => simulate(DEFAULT_PARAMS), []);
@@ -212,6 +236,19 @@ export default function SimulatorClient() {
     setParams((p) => ({ ...p, [key]: val }));
   }, []);
 
+  const resetToDefaults = useCallback(() => {
+    setParams({ ...DEFAULT_PARAMS });
+    setActiveScenario("actuel");
+    setMode("overview");
+    setCustomProfile({ ...CITIZEN_PROFILES.find((p) => p.id === "custom")! });
+    if (typeof window !== "undefined") {
+      localStorage.removeItem(LS_KEY_PARAMS);
+      localStorage.removeItem(LS_KEY_SCENARIO);
+      localStorage.removeItem(LS_KEY_MODE);
+      localStorage.removeItem(LS_KEY_PROFILE);
+    }
+  }, []);
+
   const giniDelta = output.giniAfter - baseline.giniAfter;
   const budgetColor = output.budgetBalance >= 0 ? "green" : "red";
   const povertyDelta = output.povertyRate - baseline.povertyRate;
@@ -222,11 +259,9 @@ export default function SimulatorClient() {
   return (
     <div className="space-y-8">
       {/* ── SCÉNARIOS ── */}
-      <section>
-        <h2 className="text-sm font-semibold text-gray-400 uppercase tracking-wide mb-3">
-          {t("simulator.scenarios")}
-        </h2>
-        <div className="flex flex-wrap gap-2">
+      <section className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <h2 className="text-sm font-semibold text-gray-400 uppercase tracking-wide sr-only">{t("simulator.scenarios")}</h2>
           {SCENARIOS.map((s) => (
             <button key={s.name} onClick={() => applyScenario(s.name)}
               className={`px-3 py-1.5 rounded-full text-xs font-medium transition-colors ${
@@ -236,10 +271,15 @@ export default function SimulatorClient() {
             >{s.label}</button>
           ))}
         </div>
-        <p className="text-xs text-gray-500 mt-2 italic max-w-2xl">
-          {SCENARIOS.find((s) => s.name === activeScenario)?.description}
-        </p>
+        <button onClick={resetToDefaults}
+          className="px-3 py-1.5 rounded-full text-xs font-medium bg-gray-800 text-gray-400 hover:text-gray-200 border border-gray-700 transition-colors"
+          title="Réinitialiser tous les paramètres">
+          ↺ Réinitialiser
+        </button>
       </section>
+      <p className="text-xs text-gray-500 italic max-w-2xl -mt-6">
+        {SCENARIOS.find((s) => s.name === activeScenario)?.description}
+      </p>
 
       {/* ── TOGGLE SIMPLE / EXPERT ── */}
       <div className="flex gap-2 border-b border-gray-800 pb-2">
@@ -256,7 +296,6 @@ export default function SimulatorClient() {
       {/* ═══════════════════════ MODE SIMPLE ═══════════════════════ */}
       {mode === "overview" && (
         <div className="space-y-8">
-          {/* KPIs */}
           <section>
             <h2 className="text-sm font-semibold text-gray-400 uppercase tracking-wide mb-3">{t("simulator.kpis")}</h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
@@ -290,7 +329,6 @@ export default function SimulatorClient() {
 
           {/* Tableau déciles + Profil côte à côte */}
           <section className="grid lg:grid-cols-3 gap-6">
-            {/* Tableau déciles */}
             <div className="lg:col-span-2 overflow-x-auto bg-gray-900/50 rounded-xl border border-gray-800 p-4">
               <h3 className="text-sm font-semibold text-gray-300 mb-3">{t("simulator.decilesTable")}</h3>
               <table className="w-full text-xs border-collapse">
@@ -341,7 +379,6 @@ export default function SimulatorClient() {
                 <Kpi label="Revenu NET" value={`${fmtMoney(cr.netDisposable)}$`} color="teal" />
                 {params.inheritanceTaxRate > 0 && <Kpi label="Succession estimée" value={`${fmtMoney(cr.inheritanceTaxLiability)}$`} color="purple" />}
               </div>
-              {/* Rent control savings */}
               {output.rentControlSavings > 0 && (
                 <p className="text-xs text-green-400 mt-2">
                   💰 Économie locataire : <strong>{output.rentControlSavings}$/an</strong>
@@ -359,31 +396,27 @@ export default function SimulatorClient() {
           <div className="grid lg:grid-cols-2 gap-6">
             {/* Gauche — Paliers + Curseurs sociaux */}
             <div className="space-y-6">
-              {/* Paliers revenu */}
               <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4">
                 <h3 className="text-sm font-semibold text-blue-300 mb-3">{t("simulator.incomeTaxBrackets")}</h3>
                 <IncomeBracketEditor brackets={params.incomeTaxBrackets} onChange={(b) => updateParam("incomeTaxBrackets", b)} />
               </div>
-              {/* Paliers fortune */}
               <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4">
                 <h3 className="text-sm font-semibold text-yellow-300 mb-3">{t("simulator.wealthTaxBrackets")}</h3>
                 <WealthBracketEditor brackets={params.wealthTaxBrackets} onChange={(b) => updateParam("wealthTaxBrackets", b)} />
               </div>
-              {/* Social */}
               <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4 space-y-3">
                 <h3 className="text-sm font-semibold text-green-300 mb-3">{t("simulator.socialRedistribution")}</h3>
-                <Slider label={t("simulator.ubiCost")} value={params.ubiAmount} min={0} max={3000} step={50} unit="$/mois" onChange={(v) => updateParam("ubiAmount", v)} />
-                <Slider label={t("simulator.medianPurchasing")} value={params.minimumWage} min={10} max={30} step={0.25} unit="$/h" onChange={(v) => updateParam("minimumWage", v)} />
-                <Slider label={t("simulator.socialSpending")} value={params.socialSpendingPct} min={20} max={85} step={1} unit="%" onChange={(v) => updateParam("socialSpendingPct", v)} />
-                <Slider label={t("simulator.capitalFlight")} value={params.resourceRoyaltyRate} min={0} max={75} step={1} unit="%" onChange={(v) => updateParam("resourceRoyaltyRate", v)} />
-                <Slider label={t("simulator.dynamicEstimate")} value={params.corporateTaxRate} min={10} max={50} step={0.5} unit="%" onChange={(v) => updateParam("corporateTaxRate", v)} />
-                <Slider label={t("simulator.dynamicEstimate")} value={params.capitalGainsInclusionRate} min={0} max={100} step={5} unit="%" onChange={(v) => updateParam("capitalGainsInclusionRate", v)} />
+                <Slider label="Dividende citoyen (UBI)" value={params.ubiAmount} min={0} max={3000} step={50} unit="$/mois" onChange={(v) => updateParam("ubiAmount", v)} />
+                <Slider label="Salaire minimum" value={params.minimumWage} min={10} max={30} step={0.25} unit="$/h" onChange={(v) => updateParam("minimumWage", v)} />
+                <Slider label="Dépenses sociales" value={params.socialSpendingPct} min={20} max={85} step={1} unit="% budget" onChange={(v) => updateParam("socialSpendingPct", v)} />
+                <Slider label="Redevances ressources" value={params.resourceRoyaltyRate} min={0} max={75} step={1} unit="%" onChange={(v) => updateParam("resourceRoyaltyRate", v)} />
+                <Slider label="Taux corporatif" value={params.corporateTaxRate} min={10} max={50} step={0.5} unit="%" onChange={(v) => updateParam("corporateTaxRate", v)} />
+                <Slider label="Inclusion gains capital" value={params.capitalGainsInclusionRate} min={0} max={100} step={5} unit="%" onChange={(v) => updateParam("capitalGainsInclusionRate", v)} />
               </div>
             </div>
 
             {/* Droite — Toggles */}
             <div className="space-y-4">
-              {/* Dynamique */}
               <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4 space-y-2">
                 <h3 className="text-sm font-semibold text-teal-300 mb-2">{t("simulator.dynamicModel")}</h3>
                 <Toggle label={t("simulator.toggleDynamic")} value={params.dynamicModel} onChange={(v) => updateParam("dynamicModel", v)} hint={t("simulator.toggleDynamicHint")} />
@@ -394,12 +427,10 @@ export default function SimulatorClient() {
                   </div>
                 )}
               </div>
-              {/* Contrôle capitaux */}
               <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4 space-y-2">
                 <h3 className="text-sm font-semibold text-orange-300 mb-2">{t("simulator.capitalControls")}</h3>
                 <Toggle label={t("simulator.toggleCapitalControls")} value={params.capitalControls} onChange={(v) => updateParam("capitalControls", v)} hint={t("simulator.toggleCapitalControlsHint")} />
               </div>
-              {/* Nationalisations */}
               <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4 space-y-2">
                 <h3 className="text-sm font-semibold text-pink-300 mb-2">{t("simulator.nationalizationsSection")}</h3>
                 <Toggle label={t("simulator.nationalizeHQ")} value={params.nationalizeHydroQuebec} onChange={(v) => updateParam("nationalizeHydroQuebec", v)} hint={t("simulator.nationalizeHQHint")} />
@@ -411,7 +442,6 @@ export default function SimulatorClient() {
                   <Slider label={t("simulator.capitalizationSeized")} value={params.bankNationalizationShare} min={10} max={100} step={5} unit="%" onChange={(v) => updateParam("bankNationalizationShare", v)} />
                 )}
               </div>
-              {/* Loopholes */}
               <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4 space-y-1.5">
                 <h3 className="text-sm font-semibold text-red-300 mb-2">{t("simulator.loopholesSection")}</h3>
                 <Toggle label={t("simulator.closeTrusts")} value={params.closeTrustLoophole} onChange={(v) => updateParam("closeTrustLoophole", v)} hint={t("simulator.closeTrustsHint")} />
@@ -422,7 +452,6 @@ export default function SimulatorClient() {
                 <Slider label={t("simulator.inheritanceTax")} value={params.inheritanceTaxRate} min={0} max={50} step={1} unit="%" onChange={(v) => updateParam("inheritanceTaxRate", v)} hint={t("simulator.inheritanceTaxHint")} />
                 <Slider label={t("simulator.exitTax")} value={params.exitTaxRate} min={0} max={40} step={1} unit="%" onChange={(v) => updateParam("exitTaxRate", v)} hint={t("simulator.exitTaxHint")} />
               </div>
-              {/* Contrôle des loyers */}
               <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4 space-y-2">
                 <h3 className="text-sm font-semibold text-indigo-300 mb-2">{t("simulator.rentControlSection")}</h3>
                 <Toggle label={t("simulator.toggleRentControl")} value={params.rentControl} onChange={(v) => updateParam("rentControl", v)} hint={t("simulator.toggleRentControlHint")} />
@@ -441,7 +470,6 @@ export default function SimulatorClient() {
                   </p>
                 )}
               </div>
-              {/* Profil custom (version expert) */}
               <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4 space-y-3">
                 <h3 className="text-sm font-semibold text-gray-300 mb-2">{t("simulator.customizeProfile")}</h3>
                 <div className="grid grid-cols-2 gap-2">

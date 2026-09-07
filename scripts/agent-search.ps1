@@ -1,4 +1,4 @@
-# Nebula Forge Web - Agent Search Script
+﻿# Nebula Forge Web - Agent Search Script
 # Usage: .\scripts\agent-search.ps1 -Pattern "search term" [-Path "app\"]
 param(
   [Parameter(Mandatory=$true)]
