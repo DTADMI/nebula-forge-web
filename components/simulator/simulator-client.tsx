@@ -46,6 +46,9 @@ function writeLS(key: string, val: unknown) {
 
 import GlossaryTooltip from "@/components/ui/glossary-tooltip";
 import NationalizationPanel from "@/components/simulator/nationalization-panel";
+import ImmigrationPanel, { DEFAULT_IMMIGRATION } from "@/components/simulator/immigration-panel";
+import WorkerExploitationPanel, { DEFAULT_WORKER_EXPLOITATION } from "@/components/simulator/worker-panel";
+import AgriculturePanel, { DEFAULT_AGRICULTURE } from "@/components/simulator/agriculture-panel";
 
 function Kpi({ label, value, delta, color = "blue", tooltipId: termId }: {
   label: string; value: string; delta?: string; color?: string; tooltipId?: string;
@@ -227,6 +230,9 @@ export default function SimulatorClient() {
     const p = readLS<SimParams>(LS_KEY_PARAMS, { ...DEFAULT_PARAMS });
     return p.nationalizationServices ?? {};
   });
+  const [immigrationParams, setImmigrationParams] = useState(() => ({ ...DEFAULT_IMMIGRATION }));
+  const [workerParams, setWorkerParams] = useState(() => ({ ...DEFAULT_WORKER_EXPLOITATION }));
+  const [agricultureParams, setAgricultureParams] = useState(() => ({ ...DEFAULT_AGRICULTURE }));
   const [spectrumValue, setSpectrumValue] = useState<number>(() => {
     const s = SCENARIOS.find((sc) => sc.name === readLS<ScenarioName>(LS_KEY_SCENARIO, "actuel"));
     return s?.spectrumValue ?? 20;
@@ -608,6 +614,24 @@ export default function SimulatorClient() {
           <NationalizationPanel
             activeServices={nationalizationServices}
             onChange={setNationalizationServices}
+          />
+
+          {/* ── IMMIGRATION ── */}
+          <ImmigrationPanel
+            params={immigrationParams}
+            onChange={setImmigrationParams}
+          />
+
+          {/* ── EXPLOITATION TRAVAILLEURS ── */}
+          <WorkerExploitationPanel
+            params={workerParams}
+            onChange={setWorkerParams}
+          />
+
+          {/* ── AGRICULTURE ── */}
+          <AgriculturePanel
+            params={agricultureParams}
+            onChange={setAgricultureParams}
           />
         </div>
       )}

@@ -402,6 +402,108 @@ export interface SimulatorTranslations {
   natCatResources: string;
   natCatTechnology: string;
   natMethodology: string;
+
+  // ── Immigration Panel ──
+  immigrationPanel: string;
+  immigrationSubtitle: string;
+  immGDP: string;
+  immTaxRev: string;
+  immDependency: string;
+  immParams: string;
+  immMyths: string;
+  immTargets: string;
+  immPR: string;
+  immTFW: string;
+  immStudents: string;
+  immTFWReform: string;
+  immAbolishTied: string;
+  immAbolishTiedHint: string;
+  immOpenPermits: string;
+  immOpenPermitsHint: string;
+  immPathPR: string;
+  immPathPRHint: string;
+  immIntegration: string;
+  immCredentials: string;
+  immCredentialsHint: string;
+  immAntiDiscrim: string;
+  immAntiDiscrimHint: string;
+  immMythLabel: string;
+  immRealityLabel: string;
+  immEvidenceLabel: string;
+
+  // ── Worker Exploitation Panel ──
+  workerPanel: string;
+  workerSubtitle: string;
+  workerTheft: string;
+  workerProtected: string;
+  workerScore: string;
+  workerReforms: string;
+  workerStats: string;
+  workerTFWP: string;
+  workerOpenPermits: string;
+  workerOpenPermitsHint: string;
+  workerPathCitizen: string;
+  workerPathCitizenHint: string;
+  workerRecruitBan: string;
+  workerRecruitBanHint: string;
+  workerInspections: string;
+  workerInspectionsHint: string;
+  workerPrecarious: string;
+  workerGig: string;
+  workerGigHint: string;
+  workerAgency: string;
+  workerAgencyHint: string;
+  workerInterns: string;
+  workerInternsHint: string;
+  workerProtections: string;
+  workerSickDays: string;
+  workerSickDaysHint: string;
+  workerPortable: string;
+  workerPortableHint: string;
+  workerLivingWage: string;
+  workerLivingWageHint: string;
+  workerAntiTheft: string;
+  workerAntiTheftHint: string;
+  workerPayTransp: string;
+  workerPayTranspHint: string;
+  workerMaxWeek: string;
+
+  // ── Agriculture Panel ──
+  agriPanel: string;
+  agriInactive: string;
+  agriActiveCount: string;
+  agriSelfSuff: string;
+  agriCO2: string;
+  agriJobs: string;
+  agriIncome: string;
+  agriBiodiv: string;
+  agriPrice: string;
+  agriReforms: string;
+  agriStats: string;
+  agriAgroecology: string;
+  agriTransition: string;
+  agriTransitionHint: string;
+  agriSubsidy: string;
+  agriPesticides: string;
+  agriPesticidesHint: string;
+  agriOrganic: string;
+  agriOrganicHint: string;
+  agriLocalFood: string;
+  agriInfra: string;
+  agriInfraHint: string;
+  agriFarmSchool: string;
+  agriFarmSchoolHint: string;
+  agriPublicProc: string;
+  agriPublicProcHint: string;
+  agriLand: string;
+  agriFarmland: string;
+  agriFarmlandHint: string;
+  agriCoopConv: string;
+  agriCoopConvHint: string;
+  agriNewFarmers: string;
+  agriNewFarmersHint: string;
+  agriSpecTax: string;
+  agriSpecTaxHint: string;
 }
 
 export interface GlossaryUITranslations {
