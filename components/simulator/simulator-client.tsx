@@ -55,6 +55,8 @@ import InterprovincialPanel, { DEFAULT_INTERPROVINCIAL } from "@/components/simu
 import CrimeAndPrecarityPanel, { DEFAULT_CRIME_PRECARITY } from "@/components/simulator/crime-precarity-panel";
 import LinguisticDiversityPanel from "@/components/simulator/linguistic-diversity-panel";
 import { DEFAULT_LINGUISTIC } from "@/lib/simulator/linguistic-diversity";
+import MediaDemocracyPanel from "@/components/simulator/media-democracy-panel";
+import { DEFAULT_MEDIA_DEMOCRACY } from "@/lib/simulator/media-democracy";
 import type { CrimeAndPrecarityParams } from "@/lib/simulator/crime-precarity";
 import type { LinguisticDiversityParams } from "@/lib/simulator/linguistic-diversity";
 
@@ -246,6 +248,7 @@ export default function SimulatorClient() {
   const [interprovParams, setInterprovParams] = useState(() => ({ ...DEFAULT_INTERPROVINCIAL }));
   const [crimeParams, setCrimeParams] = useState<CrimeAndPrecarityParams>(() => ({ ...DEFAULT_CRIME_PRECARITY }));
   const [linguisticParams, setLinguisticParams] = useState<LinguisticDiversityParams>(() => ({ ...DEFAULT_LINGUISTIC }));
+  const [mediaParams, setMediaParams] = useState(() => ({ ...DEFAULT_MEDIA_DEMOCRACY }));
   const [spectrumValue, setSpectrumValue] = useState<number>(() => {
     const s = SCENARIOS.find((sc) => sc.name === readLS<ScenarioName>(LS_KEY_SCENARIO, "actuel"));
     return s?.spectrumValue ?? 20;
@@ -675,6 +678,12 @@ export default function SimulatorClient() {
           <LinguisticDiversityPanel
             params={linguisticParams}
             onChange={setLinguisticParams}
+          />
+
+          {/* ── MÉDIAS & DÉMOCRATIE ── */}
+          <MediaDemocracyPanel
+            params={mediaParams}
+            onChange={setMediaParams}
           />
         </div>
       )}

@@ -680,6 +680,44 @@ export interface SimulatorTranslations {
   lingWelcomeHint: string;
   lingDiscrimBan: string;
   lingDiscrimBanHint: string;
+
+  // ── Media Democracy Panel ──
+  mediaPanel: string;
+  mediaInactive: string;
+  mediaActive: string;
+  mediaTrust: string;
+  mediaJournalists: string;
+  mediaScore: string;
+  mediaReforms: string;
+  mediaMythsTab: string;
+  mediaPublic: string;
+  mediaCbcFund: string;
+  mediaCbcFundHint: string;
+  mediaIndependence: string;
+  mediaIndependenceHint: string;
+  mediaLocalFund: string;
+  mediaLocalFundHint: string;
+  mediaAntiConc: string;
+  mediaCap: string;
+  mediaCapHint: string;
+  mediaCrossBan: string;
+  mediaCrossBanHint: string;
+  mediaAntitrust: string;
+  mediaAntitrustHint: string;
+  mediaCoops: string;
+  mediaCoopSupport: string;
+  mediaCoopSupportHint: string;
+  mediaTaxCredit: string;
+  mediaTaxCreditHint: string;
+  mediaNonprofit: string;
+  mediaNonprofitHint: string;
+  mediaLiteracy: string;
+  mediaCurriculum: string;
+  mediaCurriculumHint: string;
+  mediaFactCheck: string;
+  mediaFactCheckHint: string;
+  mediaPlatformTransp: string;
+  mediaPlatformTranspHint: string;
 }
 
 export interface GlossaryUITranslations {

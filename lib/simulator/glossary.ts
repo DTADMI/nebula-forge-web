@@ -25,7 +25,8 @@ export type GlossaryCategory =
   | "immigration"
   | "labor"
   | "technology"
-  | "interprovincial";
+  | "interprovincial"
+  | "media";
 
 export interface GlossaryTerm {
   id: string;
@@ -986,6 +987,80 @@ export const GLOSSARY: GlossaryTerm[] = [
     seeAlso: ["linguistic-imperialism", "linguistic-rights", "colonialism"],
     sources: ["CVR 2015 — rapport final", "StatCan — 2021 : première baisse des locuteurs de langues autochtones", "Kohanga Reo — modèle maori"],
   },
+
+  // ═══════════════════ MÉDIAS, JOURNALISME & DÉMOCRATIE ═══════════════════
+  {
+    id: "news-desert",
+    term: "Désert médiatique (News Desert)",
+    shortDef: "Communauté qui n'a plus aucun média local pour couvrir ses institutions, ses élections et sa vie civique.",
+    fullDef: "Un désert médiatique (news desert) est une communauté — ville, village, comté — qui ne dispose d'aucun journal local, station de radio ou média en ligne qui couvre ses affaires locales. Au Canada, plus de 300 communautés sont des déserts médiatiques (CCPA 2025). Depuis 2008, 470 journaux ont fermé et 15 000 journalistes ont perdu leur emploi. Les déserts médiatiques créent de la corruption : sans journaliste pour surveiller le conseil municipal, les élus sont moins redevables.",
+    category: "media",
+    seeAlso: ["media-concentration", "media-literacy", "public-broadcasting"],
+    sources: ["CCPA — News Deprivation in Canadian Communities (2025)", "LSE — As Newspapers Close, Local Corruption Thrives (2024)"],
+  },
+  {
+    id: "media-concentration",
+    term: "Concentration médiatique",
+    shortDef: "Contrôle d'une part disproportionnée du marché des médias par un petit nombre d'entreprises, réduisant la diversité des voix.",
+    fullDef: "La concentration médiatique désigne la propriété de multiples médias par un petit nombre d'entreprises. Au Canada : Postmedia contrôle 50%+ des quotidiens, Bell Média domine la télévision privée, Rogers contrôle le câble, Quebecor domine le marché francophone. Cette concentration réduit la diversité des voix journalistiques, homogénéise le contenu (contenu 'Postmedia' identique dans tous les journaux), et crée des conflits d'intérêts entre journalisme et intérêts commerciaux des propriétaires.",
+    category: "media",
+    seeAlso: ["news-desert", "cross-media-ownership", "antitrust"],
+    sources: ["GMICP — Media and Internet Concentration in Canada 1984-2022"],
+  },
+  {
+    id: "public-broadcasting",
+    term: "Média public (Radio-Canada/CBC)",
+    shortDef: "Diffuseur public financé par l'État mais indépendant éditorialement, avec un mandat de service public d'information.",
+    fullDef: "Un diffuseur public (public broadcaster) est un média financé par des fonds publics mais protégé de l'ingérence gouvernementale par une loi garantissant son indépendance éditoriale. Radio-Canada/CBC reçoit ~1,2 G$/an (l'un des financements publics les plus bas de l'OCDE par habitant — 33$/habitant vs 120$ pour la BBC). Contrairement aux médias privés, un diffuseur public n'a pas d'actionnaires à satisfaire et peut investir dans le journalisme d'enquête, la couverture régionale et les contenus culturels non rentables.",
+    category: "media",
+    seeAlso: ["news-desert", "media-concentration"],
+    sources: ["BBC — Royal Charter", "OCDE — Financement des médias publics"],
+  },
+  {
+    id: "cross-media-ownership",
+    term: "Propriété croisée des médias",
+    shortDef: "Lorsqu'une même entreprise possède des journaux, des chaînes télé, des stations radio et des fournisseurs internet dans le même marché.",
+    fullDef: "La propriété croisée (cross-media ownership) se produit quand une entreprise contrôle plusieurs types de médias dans une même région : journaux, télévision, radio, Internet. Au Canada, Bell possède à la fois CTV (télé), des stations de radio, et est un fournisseur Internet. Quebecor possède TVA, le Journal de Montréal, Videotron (Internet). Cela crée un conflit d'intérêts structurel : un fournisseur Internet a intérêt à affaiblir la neutralité du net, et ses journaux ne couvriront pas cette question de façon critique.",
+    category: "media",
+    seeAlso: ["media-concentration", "news-desert", "net-neutrality"],
+    sources: ["GMICP — Media and Internet Concentration in Canada"],
+  },
+  {
+    id: "media-literacy",
+    term: "Éducation aux médias (Media Literacy)",
+    shortDef: "Compétences pour évaluer de façon critique les sources d'information, identifier la désinformation et comprendre comment les médias fonctionnent.",
+    fullDef: "L'éducation aux médias (media literacy) est l'ensemble des compétences qui permettent de : (1) identifier la source et la fiabilité d'une information, (2) distinguer fait, opinion et publicité déguisée, (3) comprendre les biais médiatiques et algorithmiques, (4) vérifier les faits. La Finlande (pays #1 en résistance à la désinformation) l'enseigne dès le primaire. Au Canada, ce n'est pas obligatoire dans la plupart des provinces.",
+    category: "media",
+    seeAlso: ["news-desert", "misinformation"],
+    sources: ["Finlande — Media Literacy Curriculum (K-12)", "UNESCO — Media and Information Literacy"],
+  },
+  {
+    id: "misinformation",
+    term: "Désinformation / Mésinformation",
+    shortDef: "Information fausse ou trompeuse, qu'elle soit diffusée intentionnellement (désinformation) ou non (mésinformation).",
+    fullDef: "La mésinformation est une information fausse partagée sans intention de nuire (ex: un article daté republié sans vérification). La désinformation est une information fausse créée et diffusée intentionnellement pour tromper (ex: propagande, théories du complot). 80% des Canadiens voient de l'information suspecte au moins mensuellement (StatCan 2025). 55% pensent que les journalistes trompent délibérément (Edelman 2024).",
+    category: "media",
+    seeAlso: ["media-literacy", "news-desert", "public-broadcasting"],
+    sources: ["StatCan — Shifting Perceptions of Misinformation (2025)", "Edelman Trust Barometer Canada (2024)"],
+  },
+  {
+    id: "journalism-cooperative",
+    term: "Coopérative journalistique",
+    shortDef: "Média détenu et gouverné démocratiquement par ses journalistes et/ou lecteurs, plutôt que par des actionnaires externes.",
+    fullDef: "Une coopérative journalistique est un média dont la propriété est collective : soit par les journalistes eux-mêmes (coop de travail), soit par les lecteurs (coop de consommation), soit les deux (coop de solidarité). Exemples : CN2i (Coopérative nationale de l'information indépendante — 6 quotidiens au Québec), The Rover (Montréal, investigation), Mediapart (France, 220 000 abonnés). Ce modèle libère le journalisme de la pression des actionnaires et des conflits d'intérêts publicitaires.",
+    category: "media",
+    seeAlso: ["worker-cooperative", "media-concentration", "news-desert"],
+    sources: ["CN2i — Coopérative nationale de l'information", "Mediapart — modèle économique (2018)"],
+  },
+  {
+    id: "gafam-revenue",
+    term: "Aspiration des revenus publicitaires (GAFAM)",
+    shortDef: "Google et Meta captent 80%+ des revenus publicitaires numériques, privant les médias locaux des ressources qui finançaient le journalisme.",
+    fullDef: "Google et Meta (Facebook) contrôlent environ 80% des revenus publicitaires numériques au Canada (~12,4 G$/an). Ils utilisent le contenu journalistique gratuitement sur leurs plateformes tout en aspirant les revenus publicitaires qui finançaient historiquement les salles de rédaction. L'Australie (News Media Bargaining Code 2021) a forcé Google et Meta à négocier des compensations. Au Canada, la Loi C-18 a poussé Google à contribuer 100 M$/an, mais Meta a bloqué les nouvelles au Canada plutôt que de payer.",
+    category: "media",
+    seeAlso: ["media-concentration", "news-desert"],
+    sources: ["Loi C-18 — Online News Act", "Australie — News Media Bargaining Code (2021)"],
+  },
 ];
 
 // Export as a Map for O(1) lookups by tooltip
@@ -1003,4 +1078,5 @@ export const GLOSSARY_BY_CATEGORY: Record<GlossaryCategory, GlossaryTerm[]> = {
   labor: GLOSSARY.filter((t) => t.category === "labor"),
   technology: GLOSSARY.filter((t) => t.category === "technology"),
   interprovincial: GLOSSARY.filter((t) => t.category === "interprovincial"),
+  media: GLOSSARY.filter((t) => t.category === "media"),
 };

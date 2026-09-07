@@ -8,7 +8,7 @@ import Link from "next/link";
 const CAT_EMOJIS: Record<GlossaryCategory, string> = {
   economics: "📈", taxation: "💰", inequality: "⚖️", communism: "🌹",
   publicServices: "🏥", ecology: "🌿", immigration: "🌍", labor: "🔧",
-  technology: "💻", interprovincial: "🏛️",
+  technology: "💻", interprovincial: "🏛️", media: "📰",
 };
 
 export default function GlossaryPage() {
@@ -80,6 +80,7 @@ export default function GlossaryPage() {
               labor: "border-orange-500/40 bg-orange-900/20",
               technology: "border-cyan-500/40 bg-cyan-900/20",
               interprovincial: "border-indigo-500/40 bg-indigo-900/20",
+              media: "border-teal-500/40 bg-teal-900/20",
             };
             return (
               <div key={cat} className={`rounded-lg border ${colorClasses[cat] || "border-gray-700 bg-gray-900/30"} overflow-hidden`}>
