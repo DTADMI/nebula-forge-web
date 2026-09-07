@@ -2,6 +2,7 @@
 
 import { type ReactNode, useState, useRef, useEffect, useCallback } from "react";
 import { GLOSSARY_MAP, type GlossaryTerm } from "@/lib/simulator/glossary";
+import { useI18n } from "@/lib/i18n";
 import Link from "next/link";
 
 /**
@@ -23,6 +24,7 @@ interface GlossaryTooltipProps {
 }
 
 export default function GlossaryTooltip({ term, children, side = "top" }: GlossaryTooltipProps) {
+  const { t } = useI18n();
   const entry: GlossaryTerm | undefined = GLOSSARY_MAP.get(term);
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLSpanElement>(null);
@@ -94,7 +96,7 @@ export default function GlossaryTooltip({ term, children, side = "top" }: Glossa
             className="inline-block mt-2 text-xs text-blue-400 hover:text-blue-300 transition-colors"
             onClick={(e) => e.stopPropagation()}
           >
-            En savoir plus →
+            {t("glossary.learnMore")}
           </Link>
         </div>
       )}

@@ -42,7 +42,11 @@ function writeLS(key: string, val: unknown) {
   try { localStorage.setItem(key, JSON.stringify(val)); } catch { /* quota exceeded, silently ignore */ }
 }
 
-function Kpi({ label, value, delta, color = "blue" }: { label: string; value: string; delta?: string; color?: string }) {
+import GlossaryTooltip from "@/components/ui/glossary-tooltip";
+
+function Kpi({ label, value, delta, color = "blue", tooltipId: termId }: {
+  label: string; value: string; delta?: string; color?: string; tooltipId?: string;
+}) {
   const c: Record<string, string> = {
     blue: "bg-blue-900/40 border-blue-500/30", green: "bg-green-900/40 border-green-500/30",
     red: "bg-red-900/40 border-red-500/30", yellow: "bg-yellow-900/40 border-yellow-500/30",
@@ -51,20 +55,24 @@ function Kpi({ label, value, delta, color = "blue" }: { label: string; value: st
   };
   return (
     <div className={`rounded-lg border p-3 ${c[color] ?? c.blue}`}>
-      <p className="text-xs text-gray-400 mb-0.5">{label}</p>
+      <p className="text-xs text-gray-400 mb-0.5">
+        {termId ? <GlossaryTooltip term={termId}>{label}</GlossaryTooltip> : label}
+      </p>
       <p className="text-xl font-bold tabular-nums">{value}</p>
       {delta && <p className="text-xs mt-0.5 text-gray-400">{delta}</p>}
     </div>
   );
 }
 
-function Slider({ label, value, min, max, step, unit = "", onChange, hint }: {
-  label: string; value: number; min: number; max: number; step: number; unit?: string; onChange: (v: number) => void; hint?: string;
+function Slider({ label, value, min, max, step, unit = "", onChange, hint, tooltipId: termId }: {
+  label: string; value: number; min: number; max: number; step: number; unit?: string; onChange: (v: number) => void; hint?: string; tooltipId?: string;
 }) {
   return (
     <div className="space-y-1">
       <div className="flex items-center justify-between text-sm">
-        <label className="text-gray-300 font-medium">{label}</label>
+        <label className="text-gray-300 font-medium">
+          {termId ? <GlossaryTooltip term={termId}>{label}</GlossaryTooltip> : label}
+        </label>
         <span className="tabular-nums text-gray-400 font-mono text-xs">{value}{unit}</span>
       </div>
       <input type="range" min={min} max={max} step={step} value={value}
@@ -299,18 +307,18 @@ export default function SimulatorClient() {
           <section>
             <h2 className="text-sm font-semibold text-gray-400 uppercase tracking-wide mb-3">{t("simulator.kpis")}</h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
-              <Kpi label={t("simulator.giniAfter")} value={output.giniAfter.toFixed(3)} delta={`${giniDelta >= 0 ? "+" : ""}${giniDelta.toFixed(3)} ${t("simulator.vsActual")}`} color={giniDelta < 0 ? "green" : "red"} />
-              <Kpi label={t("simulator.top1")} value={fmtPct(output.top1PctWealth)} delta={`${t("simulator.actual")}: ${fmtPct(baseline.top1PctWealth)}`} color="red" />
-              <Kpi label={t("simulator.taxRevenue")} value={fmtB(output.totalTaxRevenue)} delta={`${t("simulator.vsActual")} ${fmtB(baseline.totalTaxRevenue)}`} color="blue" />
-              <Kpi label={t("simulator.budgetBalance")} value={fmtB(output.budgetBalance)} delta={output.budgetBalance >= 0 ? t("simulator.surplus") : t("simulator.deficit")} color={budgetColor} />
-              <Kpi label={t("simulator.povertyRate")} value={fmtPct(output.povertyRate)} delta={`${povertyDelta >= 0 ? "+" : ""}${povertyDelta.toFixed(1)} ${t("simulator.pts")}`} color={povertyDelta <= 0 ? "green" : "red"} />
-              <Kpi label={t("simulator.socialSpending")} value={fmtB(output.socialSpending)} color="purple" />
-              <Kpi label={t("simulator.ubiCost")} value={fmtB(output.ubiCost)} delta={params.ubiAmount > 0 ? `${params.ubiAmount}$/mois` : t("simulator.ubiInactive")} color="teal" />
-              <Kpi label={t("simulator.medianPurchasing")} value={`${fmtMoney(output.medianPurchasingPower)}$`} color="yellow" />
-              <Kpi label={t("simulator.gdpGrowth")} value={fmtPct(output.gdpGrowthEstimate)} delta={t("simulator.dynamicEstimate")} color="blue" />
-              <Kpi label={t("simulator.nationalizations")} value={fmtB(output.nationalizationRevenue)} delta={params.nationalizeHydroQuebec || params.nationalizeBigFiveBanks ? "Hydro+Banques" : t("simulator.none")} color="pink" />
-              <Kpi label={t("simulator.loopholesRecovered")} value={fmtB(output.loopholeRevenue)} color="green" />
-              <Kpi label={t("simulator.capitalFlight")} value={fmtB(output.capitalFlightLoss)} delta={params.capitalControls ? t("simulator.capitalCtrlActive") : t("simulator.capitalCtrlInactive")} color={params.capitalControls ? "green" : "red"} />
+              <Kpi label={t("simulator.giniAfter")} value={output.giniAfter.toFixed(3)} delta={`${giniDelta >= 0 ? "+" : ""}${giniDelta.toFixed(3)} ${t("simulator.vsActual")}`} color={giniDelta < 0 ? "green" : "red"} tooltipId="gini" />
+              <Kpi label={t("simulator.top1")} value={fmtPct(output.top1PctWealth)} delta={`${t("simulator.actual")}: ${fmtPct(baseline.top1PctWealth)}`} color="red" tooltipId="top-one-pct" />
+              <Kpi label={t("simulator.taxRevenue")} value={fmtB(output.totalTaxRevenue)} delta={`${t("simulator.vsActual")} ${fmtB(baseline.totalTaxRevenue)}`} color="blue" tooltipId="effective-rate" />
+              <Kpi label={t("simulator.budgetBalance")} value={fmtB(output.budgetBalance)} delta={output.budgetBalance >= 0 ? t("simulator.surplus") : t("simulator.deficit")} color={budgetColor} tooltipId="fiscal-federalism" />
+              <Kpi label={t("simulator.povertyRate")} value={fmtPct(output.povertyRate)} delta={`${povertyDelta >= 0 ? "+" : ""}${povertyDelta.toFixed(1)} ${t("simulator.pts")}`} color={povertyDelta <= 0 ? "green" : "red"} tooltipId="poverty-rate" />
+              <Kpi label={t("simulator.socialSpending")} value={fmtB(output.socialSpending)} color="purple" tooltipId="social-spending" />
+              <Kpi label={t("simulator.ubiCost")} value={fmtB(output.ubiCost)} delta={params.ubiAmount > 0 ? `${params.ubiAmount}$/mois` : t("simulator.ubiInactive")} color="teal" tooltipId="ubi" />
+              <Kpi label={t("simulator.medianPurchasing")} value={`${fmtMoney(output.medianPurchasingPower)}$`} color="yellow" tooltipId="purchasing-power" />
+              <Kpi label={t("simulator.gdpGrowth")} value={fmtPct(output.gdpGrowthEstimate)} delta={t("simulator.dynamicEstimate")} color="blue" tooltipId="gdp" />
+              <Kpi label={t("simulator.nationalizations")} value={fmtB(output.nationalizationRevenue)} delta={params.nationalizeHydroQuebec || params.nationalizeBigFiveBanks ? "Hydro+Banques" : t("simulator.none")} color="pink" tooltipId="nationalization" />
+              <Kpi label={t("simulator.loopholesRecovered")} value={fmtB(output.loopholeRevenue)} color="green" tooltipId="tax-haven" />
+              <Kpi label={t("simulator.capitalFlight")} value={fmtB(output.capitalFlightLoss)} delta={params.capitalControls ? t("simulator.capitalCtrlActive") : t("simulator.capitalCtrlInactive")} color={params.capitalControls ? "green" : "red"} tooltipId="capital-flight" />
             </div>
           </section>
 
@@ -321,7 +329,7 @@ export default function SimulatorClient() {
               <WealthBarChart deciles={output.deciles} />
             </div>
             <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4">
-              <h3 className="text-sm font-semibold text-gray-300 mb-4">{t("simulator.gini")}</h3>
+              <h3 className="text-sm font-semibold text-gray-300 mb-4"><GlossaryTooltip term="gini">{t("simulator.gini")}</GlossaryTooltip></h3>
               <GiniChart before={output.giniBefore} after={output.giniAfter} />
               <p className="text-xs text-center text-gray-500 mt-4">{t("simulator.giniCaption")}</p>
             </div>
@@ -334,11 +342,11 @@ export default function SimulatorClient() {
               <table className="w-full text-xs border-collapse">
                 <thead>
                   <tr className="bg-gray-800/50 text-gray-400">
-                    <th className="text-left p-2">Décile</th>
-                    <th className="text-right p-2">% Richesse</th>
+                    <th className="text-left p-2"><GlossaryTooltip term="decile">Décile</GlossaryTooltip></th>
+                    <th className="text-right p-2"><GlossaryTooltip term="wealth-concentration">% Richesse</GlossaryTooltip></th>
                     <th className="text-right p-2">Richesse moy.</th>
                     <th className="text-right p-2">Revenu moy.</th>
-                    <th className="text-right p-2">Taux eff.</th>
+                    <th className="text-right p-2"><GlossaryTooltip term="effective-rate">Taux eff.</GlossaryTooltip></th>
                   </tr>
                 </thead>
                 <tbody>

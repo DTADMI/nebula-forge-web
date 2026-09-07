@@ -296,22 +296,34 @@ export interface SimulatorTranslations {
   customizeProfile: string;
   applyProfile: string;
   giniAfter: string;
+  giniAfterTooltip: string;
   top1: string;
+  top1Tooltip: string;
   taxRevenue: string;
+  taxRevenueTooltip: string;
   budgetBalance: string;
+  budgetBalanceTooltip: string;
   surplus: string;
   deficit: string;
   povertyRate: string;
+  povertyRateTooltip: string;
   socialSpending: string;
+  socialSpendingTooltip: string;
   ubiCost: string;
+  ubiCostTooltip: string;
   ubiInactive: string;
   ubiPerMonth: string;
   medianPurchasing: string;
+  medianPurchasingTooltip: string;
   nationalizations: string;
+  nationalizationsTooltip: string;
   none: string;
   loopholesRecovered: string;
+  loopholesRecoveredTooltip: string;
   gdpGrowth: string;
+  gdpGrowthTooltip: string;
   capitalFlight: string;
+  capitalFlightTooltip: string;
   capitalCtrlActive: string;
   capitalCtrlInactive: string;
   incomeTaxBrackets: string;
@@ -371,6 +383,21 @@ export interface SimulatorTranslations {
   sourcesText: string;
   methodologyLabel: string;
   methodologyText: string;
+}
+
+export interface GlossaryUITranslations {
+  title: string;
+  subtitle: string;
+  searchPlaceholder: string;
+  expandAll: string;
+  collapseAll: string;
+  resultsFor: string;
+  backToSimulator: string;
+  learnMore: string;
+  footerCount1: string;
+  footerCount2: string;
+  footerSources: string;
+  categories: Record<string, string>;
 }
 
 export interface LegalTranslations {
@@ -446,6 +473,7 @@ export interface Translations {
   sponsors: SponsorsTranslations;
   projectDetail: ProjectDetailTranslations;
   simulator: SimulatorTranslations;
+  glossary: GlossaryUITranslations;
   legal: LegalTranslations;
   [key: string]: unknown;
 }
