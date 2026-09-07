@@ -95,8 +95,18 @@ export interface MediaDemocracyOutput {
   mediaTrustIndex: number;                // % confiance dans les médias (actuel 39%)
   democraticAccountabilityScore: number;  // 0-100 score responsabilité démocratique
 
+  // --- Contexte (données de référence) ---
+  context: MediaContext;
+
   // --- Mythes ---
   myths: MediaMyth[];
+}
+
+export interface MediaContext {
+  closedNewspapers: number;
+  gafamAdRevenue: number;
+  journalistsLaidOff: number;
+  postmediaOwnershipShare: number;
 }
 
 // ═══════════════════════════════════════════════════════════════
@@ -155,13 +165,13 @@ export const DEFAULT_MEDIA_DEMOCRACY: MediaDemocracyParams = {
 // ═══════════════════════════════════════════════════════════════
 
 const CBC_CURRENT_BUDGET = 1.2;            // G$
-const CANADA_NEWS_DESERTS = 300;           // communautés sans média local
-const CANADA_MEDIA_TRUST = 39;             // % confiance actuelle
-const CANADA_CLOSED_NEWSPAPERS = 470;      // journaux fermés depuis 2008
-const CANADA_GAFAM_AD_REVENUE = 12.4;      // G$ revenus pub numériques GAFAM au Canada
-const CANADA_JOURNALISTS_LAID_OFF = 15_000;// journalistes perdus depuis 2008
-const CANADA_NEWSPAPER_OWNERSHIP = 0.5;     // 50% des quotidiens = Postmedia
-const MEDIA_DIVERSITY_CURRENT = 30;         // score diversité propriété actuel
+export const CANADA_NEWS_DESERTS = 300;    // communautés sans média local
+export const CANADA_MEDIA_TRUST = 39;      // % confiance actuelle
+export const CANADA_CLOSED_NEWSPAPERS = 470; // journaux fermés depuis 2008
+export const CANADA_GAFAM_AD_REVENUE = 12.4; // G$ revenus pub numériques GAFAM au Canada
+export const CANADA_JOURNALISTS_LAID_OFF = 15_000; // journalistes perdus depuis 2008
+export const CANADA_NEWSPAPER_OWNERSHIP = 0.5; // 50% des quotidiens = Postmedia
+export const MEDIA_DIVERSITY_CURRENT = 30;  // score diversité propriété actuel
 
 // ═══════════════════════════════════════════════════════════════
 // MOTEUR
@@ -271,6 +281,12 @@ export function simulateMediaDemocracy(p: MediaDemocracyParams): MediaDemocracyO
     misinformationReduction,
     mediaTrustIndex,
     democraticAccountabilityScore,
+    context: {
+      closedNewspapers: CANADA_CLOSED_NEWSPAPERS,
+      gafamAdRevenue: CANADA_GAFAM_AD_REVENUE,
+      journalistsLaidOff: CANADA_JOURNALISTS_LAID_OFF,
+      postmediaOwnershipShare: CANADA_NEWSPAPER_OWNERSHIP,
+    },
     myths: MEDIA_MYTHS,
   };
 }

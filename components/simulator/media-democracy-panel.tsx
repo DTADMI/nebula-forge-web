@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { simulateMediaDemocracy, MEDIA_MYTHS, DEFAULT_MEDIA_DEMOCRACY } from "@/lib/simulator/media-democracy";
+import { simulateMediaDemocracy, MEDIA_MYTHS } from "@/lib/simulator/media-democracy";
 import type { MediaDemocracyParams } from "@/lib/simulator/media-democracy";
 import { useI18n } from "@/lib/i18n";
 
