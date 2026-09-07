@@ -71,6 +71,7 @@ const fr: Translations = {
     careers: "Carrières",
     blog: "Blogue",
     sponsors: "Commanditaires",
+    simulator: "Simulateur",
     upcoming: "À venir",
     legal: "Légal",
     privacy: "Confidentialité",

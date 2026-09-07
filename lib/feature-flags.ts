@@ -202,6 +202,15 @@ export const DEFAULT_FEATURE_FLAGS: Omit<FeatureFlag, "createdAt" | "updatedAt">
     value: true,
     category: "experimental",
   },
+  {
+    id: "simulator_page",
+    name: "Economic Redistribution Simulator",
+    description: "Interactive wealth redistribution simulator for Quebec/Canada",
+    type: "boolean",
+    enabled: true,
+    value: true,
+    category: "experimental",
+  },
 ];
 
 const memoryFlags: Record<string, FeatureFlag> = {};

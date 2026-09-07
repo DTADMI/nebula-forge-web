@@ -65,6 +65,7 @@ export interface NavTranslations {
   careers: string;
   blog: string;
   sponsors: string;
+  simulator: string;
   upcoming: string;
   legal: string;
   privacy: string;
