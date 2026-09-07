@@ -12,6 +12,8 @@ import {
   SCENARIOS,
   CITIZEN_PROFILES,
   simulate,
+  applySpectrum,
+  SPECTRUM_DIMENSIONS,
 } from "@/lib/simulator/engine";
 import { useI18n } from "@/lib/i18n";
 
@@ -220,6 +222,10 @@ export default function SimulatorClient() {
 
   const [params, setParams] = useState<SimParams>(() => readLS<SimParams>(LS_KEY_PARAMS, { ...DEFAULT_PARAMS }));
   const [activeScenario, setActiveScenario] = useState<ScenarioName>(() => readLS<ScenarioName>(LS_KEY_SCENARIO, "actuel"));
+  const [spectrumValue, setSpectrumValue] = useState<number>(() => {
+    const s = SCENARIOS.find((sc) => sc.name === readLS<ScenarioName>(LS_KEY_SCENARIO, "actuel"));
+    return s?.spectrumValue ?? 20;
+  });
   const [mode, setMode] = useState<"overview" | "advanced">(() => readLS<"overview" | "advanced">(LS_KEY_MODE, "overview"));
   const [customProfile, setCustomProfile] = useState<CitizenProfile>(() => readLS<CitizenProfile>(LS_KEY_PROFILE, { ...CITIZEN_PROFILES.find((p) => p.id === "custom")! }));
 
@@ -236,7 +242,15 @@ export default function SimulatorClient() {
     const s = SCENARIOS.find((sc) => sc.name === name);
     if (!s) return;
     setActiveScenario(name);
-    setParams({ ...DEFAULT_PARAMS, ...s.params } as SimParams);
+    setSpectrumValue(s.spectrumValue);
+    setParams({ ...DEFAULT_PARAMS, ...s.params, communismSpectrum: s.spectrumValue } as SimParams);
+  }, []);
+
+  const applySpectrumSlider = useCallback((val: number) => {
+    const spectrumParams = applySpectrum(val);
+    setActiveScenario("actuel");
+    setSpectrumValue(val);
+    setParams({ ...DEFAULT_PARAMS, ...spectrumParams, communismSpectrum: val } as SimParams);
   }, []);
 
   const updateParam = useCallback(<K extends keyof SimParams>(key: K, val: SimParams[K]) => {
@@ -247,6 +261,7 @@ export default function SimulatorClient() {
   const resetToDefaults = useCallback(() => {
     setParams({ ...DEFAULT_PARAMS });
     setActiveScenario("actuel");
+    setSpectrumValue(20);
     setMode("overview");
     setCustomProfile({ ...CITIZEN_PROFILES.find((p) => p.id === "custom")! });
     if (typeof window !== "undefined") {
@@ -262,32 +277,110 @@ export default function SimulatorClient() {
   const povertyDelta = output.povertyRate - baseline.povertyRate;
   const cr = output.citizenResult;
 
+  // ── Couleurs du spectre ──
+  const spectrumGradient = `linear-gradient(to right, #dc2626 ${Math.max(0, spectrumValue - 10)}%, #f59e0b ${spectrumValue}%, #22c55e ${Math.min(100, spectrumValue + 10)}%)`;
+  const spectrumLabel = spectrumValue <= 20 ? "Ultra-capitaliste" : spectrumValue <= 40 ? "Libéral" : spectrumValue <= 60 ? "Social-démocrate" : spectrumValue <= 80 ? "Socialiste" : "Communiste";
+
   // ── RENDU ────────────────────────────────────────
 
   return (
     <div className="space-y-8">
-      {/* ── SCÉNARIOS ── */}
+      {/* ── SPECTRE COMMUNISME ── */}
+      <section className="bg-gray-900/50 rounded-xl border border-gray-800 p-4 md:p-6 space-y-4">
+        <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2">
+          <div>
+            <h2 className="text-sm font-semibold text-gray-300 flex items-center gap-2">
+              <GlossaryTooltip term="communism">Spectre économique</GlossaryTooltip>
+            </h2>
+            <p className="text-xs text-gray-500 mt-0.5">
+              Positionnez le curseur pour explorer les modèles économiques — du capitalisme pur au communisme intégral.
+            </p>
+          </div>
+          <span className="text-sm font-bold tabular-nums" style={{ color: spectrumValue <= 40 ? "#f87171" : spectrumValue <= 60 ? "#fbbf24" : "#4ade80" }}>
+            {spectrumValue}% · {spectrumLabel}
+          </span>
+        </div>
+
+        {/* Slider spectre */}
+        <div className="relative">
+          <input
+            type="range"
+            min={0} max={100} step={1}
+            value={spectrumValue}
+            onChange={(e) => applySpectrumSlider(Number(e.target.value))}
+            className="w-full h-3 rounded-full appearance-none cursor-pointer"
+            style={{
+              background: spectrumGradient,
+              accentColor: spectrumValue <= 40 ? "#ef4444" : spectrumValue <= 60 ? "#eab308" : "#22c55e",
+            }}
+            aria-label="Spectre économique — 0 = ultra-capitaliste, 100 = communisme intégral"
+          />
+
+          {/* Marqueurs de scénarios */}
+          <div className="relative h-8 mt-1">
+            {SCENARIOS.map((s) => (
+              <button
+                key={s.name}
+                onClick={() => applyScenario(s.name)}
+                className={`absolute -translate-x-1/2 text-[10px] font-medium transition-all ${
+                  activeScenario === s.name
+                    ? "text-white"
+                    : "text-gray-500 hover:text-gray-300"
+                }`}
+                style={{ left: `${s.spectrumValue}%` }}
+                title={s.description}
+              >
+                <div className={`w-1.5 h-1.5 rounded-full mx-auto mb-0.5 ${
+                  activeScenario === s.name ? "bg-white" : "bg-gray-600"
+                }`} />
+                {s.label}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {/* Dimensions du spectre */}
+        <div className="grid grid-cols-3 sm:grid-cols-6 gap-1.5">
+          {SPECTRUM_DIMENSIONS.map((dim) => {
+            const val = Math.round((spectrumValue / 100) * 100);
+            const intensity = Math.min(1, spectrumValue / 100 + 0.3);
+            return (
+              <div key={dim.id} className="text-center text-[10px] text-gray-500">
+                <span className="text-xs">{dim.icon}</span>
+                <div className="h-1 bg-gray-800 rounded-full mt-0.5 overflow-hidden">
+                  <div className="h-full bg-blue-500/60 rounded-full transition-all" style={{ width: `${Math.round(intensity * 100)}%` }} />
+                </div>
+                <span className="block mt-0.5 truncate">{dim.label}</span>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+
+      {/* ── SCÉNARIOS (bookmarks uniquement, plus subtils) ── */}
       <section className="flex flex-wrap items-center justify-between gap-2">
-        <div className="flex flex-wrap items-center gap-2">
-          <h2 className="text-sm font-semibold text-gray-400 uppercase tracking-wide sr-only">{t("simulator.scenarios")}</h2>
+        <div className="flex flex-wrap items-center gap-1.5">
+          <span className="text-[10px] text-gray-500 uppercase tracking-wider mr-1">Préréglages :</span>
           {SCENARIOS.map((s) => (
             <button key={s.name} onClick={() => applyScenario(s.name)}
-              className={`px-3 py-1.5 rounded-full text-xs font-medium transition-colors ${
-                activeScenario === s.name ? "bg-blue-600 text-white" : "bg-gray-800 text-gray-300 hover:bg-gray-700 border border-gray-700"
+              className={`px-2 py-1 rounded-full text-[11px] font-medium transition-colors ${
+                activeScenario === s.name ? "bg-blue-600 text-white" : "bg-gray-800/50 text-gray-400 hover:text-gray-200 border border-gray-700/50"
               }`}
               title={s.description}
             >{s.label}</button>
           ))}
         </div>
         <button onClick={resetToDefaults}
-          className="px-3 py-1.5 rounded-full text-xs font-medium bg-gray-800 text-gray-400 hover:text-gray-200 border border-gray-700 transition-colors"
+          className="px-2.5 py-1 rounded-full text-[11px] font-medium bg-gray-800/50 text-gray-400 hover:text-gray-200 border border-gray-700/50 transition-colors"
           title="Réinitialiser tous les paramètres">
           ↺ Réinitialiser
         </button>
       </section>
-      <p className="text-xs text-gray-500 italic max-w-2xl -mt-6">
-        {SCENARIOS.find((s) => s.name === activeScenario)?.description}
-      </p>
+      {activeScenario !== "actuel" && (
+        <p className="text-xs text-gray-500 italic max-w-2xl -mt-6">
+          {SCENARIOS.find((s) => s.name === activeScenario)?.description}
+        </p>
+      )}
 
       {/* ── TOGGLE SIMPLE / EXPERT ── */}
       <div className="flex gap-2 border-b border-gray-800 pb-2">

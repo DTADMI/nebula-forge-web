@@ -400,6 +400,15 @@ export const GLOSSARY: GlossaryTerm[] = [
     sources: ["UCL Institute for Global Prosperity — Universal Basic Services", "Social Europe — UBS: Road to a Just Transition"],
   },
   {
+    id: "communism",
+    term: "Communisme / Socialisme",
+    shortDef: "Spectre de modèles économiques allant du capitalisme pur au communisme intégral, passant par le socialisme de marché, la social-démocratie et la planification démocratique.",
+    fullDef: "Le communisme et le socialisme forment un spectre de systèmes économiques caractérisés par différents degrés de propriété collective des moyens de production, de planification économique et de redistribution des richesses. Ce spectre va du capitalisme régulé (modèle nordique) au communisme intégral (propriété collective totale, abolition de la propriété privée des moyens de production), en passant par la social-démocratie (économie de marché avec fort État-providence), le socialisme de marché (coopératives et propriété sociale avec mécanismes de marché) et la planification démocratique (décisions économiques prises démocratiquement).",
+    category: "communism",
+    seeAlso: ["market-socialism", "democratic-planning", "participatory-economics", "worker-cooperative", "nationalization"],
+    sources: ["Marx & Engels — Le Manifeste du Parti Communiste (1848)", "John Roemer — A Future for Socialism (1994)", "Robin Hahnel — Democratic Economic Planning (2021)"],
+  },
+  {
     id: "degrowth",
     term: "Décroissance",
     shortDef: "Courant de pensée prônant une réduction planifiée et démocratique de la production matérielle pour respecter les limites écologiques.",

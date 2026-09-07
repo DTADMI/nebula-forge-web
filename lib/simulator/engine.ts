@@ -103,6 +103,8 @@ export interface SimParams {
   expropriateAirbnbConversion: boolean; // saisie des logements Airbnb → logement social
   // --- Profil citoyen individuel ---
   citizenProfileId: string;
+  // --- Spectre communisme (meta-contrôleur 0-100) ---
+  communismSpectrum: number;
 }
 
 export interface DecileData {
@@ -363,6 +365,7 @@ export const DEFAULT_PARAMS: SimParams = {
   rentRegistry: false,
   expropriateAirbnbConversion: false,
   citizenProfileId: "couple-kids",
+  communismSpectrum: 0,
 };
 
 // ═══════════════════════════════════════════════════════════════
@@ -660,7 +663,182 @@ export function simulate(p: SimParams): SimOutput {
 }
 
 // ═══════════════════════════════════════════════════════════════
-// SCÉNARIOS
+// SPECTRE COMMUNISME — Meta-contrôleur 0-100
+// ═══════════════════════════════════════════════════════════════
+
+/**
+ * Six dimensions du spectre économique, chacune pilotée par le slider
+ * communismSpectrum (0-100). Chaque dimension peut aussi être ajustée
+ * individuellement après avoir choisi une position sur le spectre.
+ */
+export const SPECTRUM_DIMENSIONS = [
+  { id: "fiscalProgressivity",   label: "Progressivité fiscale",         icon: "📊" },
+  { id: "collectiveOwnership",   label: "Propriété collective",          icon: "🏭" },
+  { id: "socialProtection",      label: "Protection sociale",            icon: "🛡️" },
+  { id: "capitalControls",       label: "Contrôle des capitaux",         icon: "🚧" },
+  { id: "loopholeClosure",       label: "Fermeture des échappatoires",   icon: "🔒" },
+  { id: "ecologicalPlanning",    label: "Planification écologique",      icon: "🌿" },
+] as const;
+
+export type SpectrumDimensionId = typeof SPECTRUM_DIMENSIONS[number]["id"];
+
+/**
+ * Calcule la valeur d'une dimension individuelle du spectre.
+ * Chaque dimension a ses propres courbes (linéaire, accélérée, seuil).
+ */
+export function getDimensionValue(dimension: SpectrumDimensionId, t: number): number {
+  // t est normalisé 0-1, résultat normalisé 0-1
+  const ease = (x: number) => x * x * (3 - 2 * x); // smoothstep
+  const late = (x: number) => x < 0.5 ? 0 : (x - 0.5) * 2; // démarre après 50%
+  const early = (x: number) => x < 0.3 ? x / 0.3 : 1; // atteint 100% à 30%
+
+  switch (dimension) {
+    case "fiscalProgressivity":
+      return ease(t);
+    case "collectiveOwnership":
+      return late(t); // les nationalisations démarrent plus tard sur le spectre
+    case "socialProtection":
+      return early(t); // la protection sociale monte vite
+    case "capitalControls":
+      return t < 0.3 ? 0 : ease((t - 0.3) / 0.7);
+    case "loopholeClosure":
+      return ease(t);
+    case "ecologicalPlanning":
+      return t < 0.2 ? t / 0.2 * 0.5 : 0.5 + (t - 0.2) / 0.8 * 0.5;
+    default:
+      return t;
+  }
+}
+
+/** Lissage quadratique pour transitions */
+function lerp(a: number, b: number, t: number): number {
+  return a + (b - a) * clamp(t, 0, 1);
+}
+
+/**
+ * Applique le spectre communisme pour dériver les paramètres du simulateur.
+ *
+ * @param spectrum - Position sur le spectre (0 = ultra-capitaliste, 100 = communisme intégral)
+ * @returns Partial<SimParams> — les paramètres dérivés du spectre
+ */
+export function applySpectrum(spectrum: number): Partial<SimParams> {
+  const t = clamp(spectrum, 0, 100) / 100;
+  const fp = getDimensionValue("fiscalProgressivity", t);
+  const co = getDimensionValue("collectiveOwnership", t);
+  const sp = getDimensionValue("socialProtection", t);
+  const cc = getDimensionValue("capitalControls", t);
+  const lc = getDimensionValue("loopholeClosure", t);
+  const ep = getDimensionValue("ecologicalPlanning", t);
+
+  // ── Progressivité fiscale ──
+  const maxFed = lerp(12, 55, fp);
+  const maxQc = lerp(8, 40, fp);
+  const incomeTaxBrackets: IncomeTaxBracket[] = [
+    { threshold: lerp(60_000, 50_000, fp),  federalRate: lerp(10, 18, fp),  quebecRate: lerp(8, 16, fp) },
+    { threshold: lerp(120_000, 100_000, fp), federalRate: lerp(14, 28, fp),  quebecRate: lerp(10, 24, fp) },
+    { threshold: lerp(200_000, 170_000, fp), federalRate: lerp(18, 38, fp),  quebecRate: lerp(12, 30, fp) },
+    { threshold: lerp(300_000, 250_000, fp), federalRate: lerp(22, 46, fp),  quebecRate: lerp(14, 35, fp) },
+    { threshold: Infinity,                   federalRate: lerp(12, maxFed, fp), quebecRate: lerp(8, maxQc, fp) },
+  ];
+
+  // ── Impôt sur la fortune ──
+  const wtTopRate = lerp(0, 5.0, fp);
+  const wealthTaxBrackets: WealthTaxBracket[] = wtTopRate < 0.1
+    ? [{ threshold: Infinity, rate: 0 }]
+    : [
+        { threshold: 1_000_000, rate: 0 },
+        { threshold: 5_000_000, rate: lerp(0, 0.5, fp) },
+        { threshold: 10_000_000, rate: lerp(0, 1.5, fp) },
+        { threshold: 50_000_000, rate: lerp(0, 3.0, fp) },
+        { threshold: Infinity, rate: Math.round(wtTopRate * 10) / 10 },
+      ];
+
+  // ── Impôt corporatif ──
+  const corporateTaxRate = Math.round(lerp(15, 45, fp));
+
+  // ── Gains en capital ──
+  const capitalGainsInclusionRate = Math.round(lerp(25, 100, fp));
+
+  // ── TVQ/TPS ──
+  const salesTaxRate = Math.round(lerp(10, 18, fp) * 10) / 10;
+
+  // ── UBI ──
+  const ubiAmount = Math.round(lerp(0, 2500, sp) / 50) * 50;
+
+  // ── Salaire minimum ──
+  const minimumWage = Math.round(lerp(10, 26, sp) * 100) / 100;
+
+  // ── Dépenses sociales ──
+  const socialSpendingPct = Math.round(lerp(25, 80, sp));
+  const healthcarePct = Math.round(lerp(15, 40, sp));
+  const educationPct = Math.round(lerp(5, 25, sp));
+  const housingPct = Math.round(lerp(0, 30, sp));
+  const greenTransitionPct = Math.round(lerp(0, 25, ep));
+
+  // ── Redevances ressources ──
+  const resourceRoyaltyRate = Math.round(lerp(0, 75, ep + co * 0.3));
+
+  // ── Propriété collective — nationalisations ──
+  const nationalizeHydroQuebec = co > 0.4;
+  const hydroQuebecDividendPct = nationalizeHydroQuebec ? Math.round(lerp(50, 100, (co - 0.4) / 0.6)) : 0;
+  const nationalizeBigFiveBanks = co > 0.55;
+  const bankNationalizationShare = nationalizeBigFiveBanks ? Math.round(lerp(10, 100, (co - 0.55) / 0.45)) : 0;
+
+  // ── Contrôle des capitaux ──
+  const capitalControls = cc > 0.5;
+
+  // ── Fermeture des échappatoires ──
+  const closeTrustLoophole = lc > 0.3;
+  const closeOffshoreLoophole = lc > 0.25;
+  const closeArtCollectiblesLoophole = lc > 0.5;
+  const beneficialOwnershipRegistry = lc > 0.35;
+  const inheritanceTaxRate = Math.round(lerp(0, 35, lc));
+  const exitTaxRate = Math.round(lerp(0, 30, lc));
+  const primaryResidenceTaxExemption = lc < 0.8; // exemption retirée aux niveaux très élevés
+
+  // ── Contrôle des loyers ──
+  const rentControl = sp > 0.35;
+  const rentControlCapPct = Math.round(lerp(5, 1, sp) * 10) / 10;
+  const vacancyDecontrol = sp < 0.6;
+  const rentRegistry = sp > 0.4;
+  const expropriateAirbnbConversion = sp > 0.65;
+
+  return {
+    incomeTaxBrackets,
+    wealthTaxBrackets,
+    corporateTaxRate,
+    capitalGainsInclusionRate,
+    salesTaxRate,
+    ubiAmount,
+    minimumWage,
+    socialSpendingPct,
+    healthcarePct,
+    educationPct,
+    housingPct,
+    greenTransitionPct,
+    resourceRoyaltyRate,
+    capitalControls,
+    nationalizeHydroQuebec,
+    hydroQuebecDividendPct,
+    nationalizeBigFiveBanks,
+    bankNationalizationShare,
+    closeTrustLoophole,
+    closeOffshoreLoophole,
+    closeArtCollectiblesLoophole,
+    primaryResidenceTaxExemption,
+    inheritanceTaxRate,
+    exitTaxRate,
+    beneficialOwnershipRegistry,
+    rentControl,
+    rentControlCapPct,
+    vacancyDecontrol,
+    rentRegistry,
+    expropriateAirbnbConversion,
+  };
+}
+
+// ═══════════════════════════════════════════════════════════════
+// SCÉNARIOS PRÉDÉFINIS — Bookmarks sur le spectre
 // ═══════════════════════════════════════════════════════════════
 
 export type ScenarioName = "actuel" | "socialDemocrate" | "communiste" | "ultraCapitaliste" | "norvege" | "nationalisationsFortes";
@@ -669,187 +847,51 @@ export interface Scenario {
   name: ScenarioName;
   label: string;
   description: string;
+  spectrumValue: number;  // position sur le spectre 0-100
   params: Partial<SimParams>;
 }
 
 export const SCENARIOS: Scenario[] = [
   {
+    name: "ultraCapitaliste",
+    label: "Ultra-capitaliste",
+    description: "Flat tax, aucun impôt fortune, corporatif 15%, dépenses sociales minimales, zéro contrôle.",
+    spectrumValue: 0,
+    params: applySpectrum(0),
+  },
+  {
     name: "actuel",
     label: "Actuel (Canada/Québec 2026)",
-    description: "Paramètres fiscaux réels. Aucun impôt sur la fortune. Taux marginal combiné max 58,75%.",
+    description: "Paramètres fiscaux réels. Taux marginal combiné max 58,75%. Aucun impôt sur la fortune.",
+    spectrumValue: 20,
     params: { ...DEFAULT_PARAMS },
   },
   {
     name: "socialDemocrate",
-    label: "Social-démocrate (nordique)",
-    description: "Modèle norvégien/danois : impôt fortune 0,5-1,1%, UBI 500$/mois, corporatif 30%, contrôle capitaux partiel.",
-    params: {
-      ...DEFAULT_PARAMS,
-      wealthTaxBrackets: [
-        { threshold: 2_000_000, rate: 0 },
-        { threshold: 20_000_000, rate: 1.0 },
-        { threshold: Infinity, rate: 1.1 },
-      ],
-      corporateTaxRate: 30,
-      capitalGainsInclusionRate: 80,
-      ubiAmount: 500,
-      minimumWage: 20,
-      socialSpendingPct: 65,
-      housingPct: 15,
-      greenTransitionPct: 10,
-      resourceRoyaltyRate: 25,
-      capitalControls: true,
-      closeOffshoreLoophole: true,
-      closeTrustLoophole: true,
-      rentControl: true,
-      rentControlCapPct: 2,
-      vacancyDecontrol: true,
-      rentRegistry: true,
-    },
+    label: "Social-démocrate",
+    description: "Modèle nordique : impôt fortune modéré, UBI 500$/mois, corporatif 30%, contrôle capitaux partiel.",
+    spectrumValue: 60,
+    params: applySpectrum(60),
   },
   {
     name: "norvege",
-    label: "Norvège (modèle pétrolier)",
-    description: "Fonds souverain pétrolier + impôt fortune 1-1,1% + redevances 78% + dividende citoyen implicite.",
-    params: {
-      ...DEFAULT_PARAMS,
-      wealthTaxBrackets: [
-        { threshold: 1_900_000, rate: 0 },
-        { threshold: 15_000_000, rate: 1.0 },
-        { threshold: Infinity, rate: 1.1 },
-      ],
-      corporateTaxRate: 28,
-      capitalGainsInclusionRate: 80,
-      ubiAmount: 800,
-      minimumWage: 22,
-      socialSpendingPct: 70,
-      resourceRoyaltyRate: 78,
-      capitalControls: true,
-      closeOffshoreLoophole: true,
-      closeTrustLoophole: true,
-      inheritanceTaxRate: 15,
-      beneficialOwnershipRegistry: true,
-      rentControl: true,
-      rentControlCapPct: 2,
-      vacancyDecontrol: false,
-      rentRegistry: true,
-    },
-  },
-  {
-    name: "communiste",
-    label: "Socialiste (redistribution forte)",
-    description: "Fortune tax 0,5-3%, UBI 2000$/mois, salaire min 25$/h, nationalisations, contrôle capitaux, tous les loopholes fermés.",
-    params: {
-      ...DEFAULT_PARAMS,
-      incomeTaxBrackets: [
-        { threshold: 54_345, federalRate: 18, quebecRate: 16 },
-        { threshold: 108_680, federalRate: 26, quebecRate: 22 },
-        { threshold: 181_440, federalRate: 35, quebecRate: 28 },
-        { threshold: 258_482, federalRate: 45, quebecRate: 35 },
-        { threshold: Infinity, federalRate: 50, quebecRate: 38 },
-      ],
-      wealthTaxBrackets: [
-        { threshold: 1_000_000, rate: 0 },
-        { threshold: 5_000_000, rate: 0.5 },
-        { threshold: 10_000_000, rate: 1.0 },
-        { threshold: 50_000_000, rate: 2.0 },
-        { threshold: Infinity, rate: 3.0 },
-      ],
-      corporateTaxRate: 40,
-      capitalGainsInclusionRate: 100,
-      ubiAmount: 2000,
-      minimumWage: 25,
-      socialSpendingPct: 75,
-      housingPct: 25,
-      greenTransitionPct: 20,
-      resourceRoyaltyRate: 50,
-      capitalControls: true,
-      nationalizeHydroQuebec: true,
-      hydroQuebecDividendPct: 100,
-      nationalizeBigFiveBanks: true,
-      bankNationalizationShare: 100,
-      closeTrustLoophole: true,
-      closeOffshoreLoophole: true,
-      closeArtCollectiblesLoophole: true,
-      primaryResidenceTaxExemption: true,
-      inheritanceTaxRate: 25,
-      exitTaxRate: 20,
-      beneficialOwnershipRegistry: true,
-      rentControl: true,
-      rentControlCapPct: 1.5,
-      vacancyDecontrol: false,
-      rentRegistry: true,
-      expropriateAirbnbConversion: true,
-    },
+    label: "Norvège (pétrolier)",
+    description: "Fonds souverain + impôt fortune 1-1,1% + redevances 78% + dividende citoyen implicite.",
+    spectrumValue: 55,
+    params: applySpectrum(55),
   },
   {
     name: "nationalisationsFortes",
-    label: "Nationalisations + Loopholes",
-    description: "Nationalise Hydro-Québec + 50% banques + ferme TOUS les loopholes + impôt fortune modéré. Sans UBI.",
-    params: {
-      ...DEFAULT_PARAMS,
-      wealthTaxBrackets: [
-        { threshold: 2_000_000, rate: 0 },
-        { threshold: 5_000_000, rate: 0.5 },
-        { threshold: 10_000_000, rate: 1.0 },
-        { threshold: 50_000_000, rate: 1.5 },
-        { threshold: Infinity, rate: 2.0 },
-      ],
-      corporateTaxRate: 32,
-      capitalGainsInclusionRate: 85,
-      ubiAmount: 0,
-      minimumWage: 20,
-      socialSpendingPct: 65,
-      resourceRoyaltyRate: 30,
-      capitalControls: true,
-      nationalizeHydroQuebec: true,
-      hydroQuebecDividendPct: 100,
-      nationalizeBigFiveBanks: true,
-      bankNationalizationShare: 50,
-      closeTrustLoophole: true,
-      closeOffshoreLoophole: true,
-      closeArtCollectiblesLoophole: true,
-      primaryResidenceTaxExemption: true,
-      inheritanceTaxRate: 15,
-      exitTaxRate: 10,
-      beneficialOwnershipRegistry: true,
-      rentControl: true,
-      rentControlCapPct: 2,
-      vacancyDecontrol: false,
-      rentRegistry: true,
-      expropriateAirbnbConversion: true,
-    },
+    label: "Nationalisations fortes",
+    description: "Nationalise Hydro-Québec + 50% banques + ferme tous les loopholes. Sans UBI.",
+    spectrumValue: 75,
+    params: applySpectrum(75),
   },
   {
-    name: "ultraCapitaliste",
-    label: "Ultra-capitaliste (flat tax)",
-    description: "Flat tax 12/8%, aucun impôt fortune, corporatif 15%, salaire min 10$/h, dépenses sociales réduites, redevances 0%.",
-    params: {
-      ...DEFAULT_PARAMS,
-      incomeTaxBrackets: [
-        { threshold: Infinity, federalRate: 12, quebecRate: 8 },
-      ],
-      wealthTaxBrackets: [{ threshold: Infinity, rate: 0 }],
-      corporateTaxRate: 15,
-      capitalGainsInclusionRate: 25,
-      salesTaxRate: 10,
-      ubiAmount: 0,
-      minimumWage: 10,
-      socialSpendingPct: 25,
-      healthcarePct: 15,
-      educationPct: 10,
-      housingPct: 0,
-      greenTransitionPct: 0,
-      resourceRoyaltyRate: 0,
-      capitalControls: false,
-      nationalizeHydroQuebec: false,
-      nationalizeBigFiveBanks: false,
-      closeTrustLoophole: false,
-      closeOffshoreLoophole: false,
-      closeArtCollectiblesLoophole: false,
-      inheritanceTaxRate: 0,
-      exitTaxRate: 0,
-      beneficialOwnershipRegistry: false,
-    },
+    name: "communiste",
+    label: "Socialiste intégral",
+    description: "Fortune tax 5%, UBI 2500$/mois, salaire min 26$/h, nationalisations totales, tous les loopholes fermés.",
+    spectrumValue: 100,
+    params: applySpectrum(100),
   },
 ];
