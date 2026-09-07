@@ -52,6 +52,11 @@ import AgriculturePanel, { DEFAULT_AGRICULTURE } from "@/components/simulator/ag
 import EcologyPanel, { DEFAULT_ECOLOGY } from "@/components/simulator/ecology-panel";
 import DigitalSovereigntyPanel, { DEFAULT_DIGITAL } from "@/components/simulator/digital-sovereignty-panel";
 import InterprovincialPanel, { DEFAULT_INTERPROVINCIAL } from "@/components/simulator/interprovincial-panel";
+import CrimeAndPrecarityPanel, { DEFAULT_CRIME_PRECARITY } from "@/components/simulator/crime-precarity-panel";
+import LinguisticDiversityPanel from "@/components/simulator/linguistic-diversity-panel";
+import { DEFAULT_LINGUISTIC } from "@/lib/simulator/linguistic-diversity";
+import type { CrimeAndPrecarityParams } from "@/lib/simulator/crime-precarity";
+import type { LinguisticDiversityParams } from "@/lib/simulator/linguistic-diversity";
 
 function Kpi({ label, value, delta, color = "blue", tooltipId: termId }: {
   label: string; value: string; delta?: string; color?: string; tooltipId?: string;
@@ -239,6 +244,8 @@ export default function SimulatorClient() {
   const [ecologyParams, setEcologyParams] = useState(() => ({ ...DEFAULT_ECOLOGY }));
   const [digitalParams, setDigitalParams] = useState(() => ({ ...DEFAULT_DIGITAL }));
   const [interprovParams, setInterprovParams] = useState(() => ({ ...DEFAULT_INTERPROVINCIAL }));
+  const [crimeParams, setCrimeParams] = useState<CrimeAndPrecarityParams>(() => ({ ...DEFAULT_CRIME_PRECARITY }));
+  const [linguisticParams, setLinguisticParams] = useState<LinguisticDiversityParams>(() => ({ ...DEFAULT_LINGUISTIC }));
   const [spectrumValue, setSpectrumValue] = useState<number>(() => {
     const s = SCENARIOS.find((sc) => sc.name === readLS<ScenarioName>(LS_KEY_SCENARIO, "actuel"));
     return s?.spectrumValue ?? 20;
@@ -656,6 +663,18 @@ export default function SimulatorClient() {
           <InterprovincialPanel
             params={interprovParams}
             onChange={setInterprovParams}
+          />
+
+          {/* ── CRIME & PRÉCARITÉ ── */}
+          <CrimeAndPrecarityPanel
+            params={crimeParams}
+            onChange={setCrimeParams}
+          />
+
+          {/* ── DIVERSITÉ LINGUISTIQUE ── */}
+          <LinguisticDiversityPanel
+            params={linguisticParams}
+            onChange={setLinguisticParams}
           />
         </div>
       )}

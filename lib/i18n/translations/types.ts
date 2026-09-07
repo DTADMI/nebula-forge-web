@@ -616,6 +616,70 @@ export interface SimulatorTranslations {
   interprovProcureHint: string;
   interprovInfraBank: string;
   interprovInfraBankHint: string;
+
+  // ── Crime & Precarity Panel ──
+  crimePanel: string;
+  crimeInactive: string;
+  crimeActiveCount: string;
+  crimeBudget: string;
+  crimeIncarcRed: string;
+  crimeScore: string;
+  crimeReforms: string;
+  crimeMythsTab: string;
+  crimeAlternatives: string;
+  crimeRedirect: string;
+  crimeRedirectHint: string;
+  crimeCrisis: string;
+  crimeCrisisHint: string;
+  crimeRestorative: string;
+  crimeRestorativeHint: string;
+  crimeDecrim: string;
+  crimeDrugs: string;
+  crimeDrugsHint: string;
+  crimeSexWork: string;
+  crimeSexWorkHint: string;
+  crimePrevention: string;
+  crimeHousingFirst: string;
+  crimeHousingFirstHint: string;
+  crimeYouthCenter: string;
+  crimeYouthCenterHint: string;
+  crimePrisonAlt: string;
+  crimePrisonAltHint: string;
+  crimeMythLabel: string;
+  crimeRealityLabel: string;
+
+  // ── Linguistic Diversity Panel ──
+  lingPanel: string;
+  lingInactive: string;
+  lingActive: string;
+  lingCohesion: string;
+  lingNewcomer: string;
+  lingIndigenous: string;
+  lingReforms: string;
+  lingMyths: string;
+  lingFrench: string;
+  lingFrancisation: string;
+  lingFrancisationHint: string;
+  lingWorkplace: string;
+  lingWorkplaceHint: string;
+  lingFrenchCulture: string;
+  lingFrenchCultureHint: string;
+  lingIndigenousLang: string;
+  lingImmersion: string;
+  lingImmersionHint: string;
+  lingOfficial: string;
+  lingOfficialHint: string;
+  lingIndigMedia: string;
+  lingIndigMediaHint: string;
+  lingDecolonize: string;
+  lingAntiRacism: string;
+  lingAntiRacismHint: string;
+  lingColonialHist: string;
+  lingColonialHistHint: string;
+  lingWelcome: string;
+  lingWelcomeHint: string;
+  lingDiscrimBan: string;
+  lingDiscrimBanHint: string;
 }
 
 export interface GlossaryUITranslations {
