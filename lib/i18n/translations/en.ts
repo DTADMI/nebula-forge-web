@@ -345,6 +345,26 @@ const en: Translations = {
     sourcesText: "Statistics Canada (Q1 2026), PBO (2025), Revenu Quebec (2026), CRA (2026), Quebec Budget 2025-2026, Hydro-Quebec 2025 Annual Report, Norwegian Tax Administration (2026), PwC Worldwide Tax Summaries, CRA Tax Gap Report (2026).",
     methodologyLabel: "Methodology",
     methodologyText: "Static + dynamic model (Laffer, capital flight). Does not capture second-order effects (migration, detailed endogenous growth, international trade). Inspired by The Extraction: Capitalism Simulator, Thomas Blanchet's wealth tax simulator, and Gabriel Zucman/Emmanuel Saez's Tax Simulator (Berkeley).",
+
+    // ── Nationalization Panel ──
+    nationalizationPanel: "Public Services Nationalization",
+    natActiveCount: "{count} services selected",
+    natInactive: "No services selected — expand to explore",
+    natTotalRevenue: "Annual Revenue",
+    natInvestment: "Acquisition Cost",
+    natJobs: "Jobs Created",
+    natCO2: "CO2 Reduced",
+    natSocialImpact: "Social Impact",
+    natServiceShare: "State ownership %",
+    natCurrentShare: "Currently",
+    natRevenue: "Revenue",
+    natSavings: "Savings",
+    natSocialROI: "Social ROI",
+    natCatInfrastructure: "Infrastructure",
+    natCatSocial: "Social Services",
+    natCatResources: "Natural Resources",
+    natCatTechnology: "Technology",
+    natMethodology: "Acquisition cost: ~8× annual private revenue. Revenue: 15% of nationalized revenue captured. Savings: proportional to degree of public ownership. Investment: acquisition cost amortized over 20 years.",
   },
 
   careers: {

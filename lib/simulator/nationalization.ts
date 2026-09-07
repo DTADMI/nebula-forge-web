@@ -387,6 +387,7 @@ export function computeNationalizationRevenue(p: NationalizationParams): {
   jobs: number;
   co2: number;
   socialScore: number;
+  total: number;
 } {
   const out = simulateNationalizations(p);
   return {
@@ -396,5 +397,6 @@ export function computeNationalizationRevenue(p: NationalizationParams): {
     jobs: out.jobCreation,
     co2: out.co2Reduction,
     socialScore: out.socialImpactScore,
+    total: out.totalRevenue + out.totalSavings,
   };
 }

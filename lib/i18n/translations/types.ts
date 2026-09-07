@@ -383,6 +383,25 @@ export interface SimulatorTranslations {
   sourcesText: string;
   methodologyLabel: string;
   methodologyText: string;
+  // Nationalization Panel
+  nationalizationPanel: string;
+  natActiveCount: string;
+  natInactive: string;
+  natTotalRevenue: string;
+  natInvestment: string;
+  natJobs: string;
+  natCO2: string;
+  natSocialImpact: string;
+  natServiceShare: string;
+  natCurrentShare: string;
+  natRevenue: string;
+  natSavings: string;
+  natSocialROI: string;
+  natCatInfrastructure: string;
+  natCatSocial: string;
+  natCatResources: string;
+  natCatTechnology: string;
+  natMethodology: string;
 }
 
 export interface GlossaryUITranslations {

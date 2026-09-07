@@ -355,6 +355,26 @@ const fr: Translations = {
     sourcesText: "Statistique Canada (T1 2026), DPB (2025), Revenu Québec (2026), ARC (2026), Budget du Québec 2025-2026, Hydro-Québec Rapport annuel 2025, Norwegian Tax Administration (2026), PwC Worldwide Tax Summaries, CRA Tax Gap Report (2026).",
     methodologyLabel: "Méthodologie",
     methodologyText: "Modèle statique + dynamique (Laffer, fuite des capitaux). Ne capture pas les effets de second ordre (migration, croissance endogène détaillée, commerce international). Inspiré de The Extraction: Capitalism Simulator, du simulateur de Thomas Blanchet (impôt sur la fortune) et de Gabriel Zucman/Emmanuel Saez (Tax Simulator, Berkeley).",
+
+    // ── Panneau Nationalisations ──
+    nationalizationPanel: "Nationalisation des services publics",
+    natActiveCount: "{count} services sélectionnés",
+    natInactive: "Aucun service sélectionné — déplier pour explorer",
+    natTotalRevenue: "Revenu annuel",
+    natInvestment: "Coût d'acquisition",
+    natJobs: "Emplois créés",
+    natCO2: "CO2 réduit",
+    natSocialImpact: "Impact social",
+    natServiceShare: "% Propriété publique",
+    natCurrentShare: "Actuellement",
+    natRevenue: "Revenu",
+    natSavings: "Économies",
+    natSocialROI: "ROI social",
+    natCatInfrastructure: "Infrastructure",
+    natCatSocial: "Services sociaux",
+    natCatResources: "Ressources naturelles",
+    natCatTechnology: "Technologie",
+    natMethodology: "Coût d'acquisition : ~8× les revenus annuels privés. Revenu : 15% du revenu privé nationalisé capté. Économies : proportionnelles au degré de propriété publique. Investissement : amorti sur 20 ans.",
   },
 
   careers: {

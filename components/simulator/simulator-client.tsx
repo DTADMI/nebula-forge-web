@@ -45,6 +45,7 @@ function writeLS(key: string, val: unknown) {
 }
 
 import GlossaryTooltip from "@/components/ui/glossary-tooltip";
+import NationalizationPanel from "@/components/simulator/nationalization-panel";
 
 function Kpi({ label, value, delta, color = "blue", tooltipId: termId }: {
   label: string; value: string; delta?: string; color?: string; tooltipId?: string;
@@ -222,6 +223,10 @@ export default function SimulatorClient() {
 
   const [params, setParams] = useState<SimParams>(() => readLS<SimParams>(LS_KEY_PARAMS, { ...DEFAULT_PARAMS }));
   const [activeScenario, setActiveScenario] = useState<ScenarioName>(() => readLS<ScenarioName>(LS_KEY_SCENARIO, "actuel"));
+  const [nationalizationServices, setNationalizationServices] = useState<Record<string, number>>(() => {
+    const p = readLS<SimParams>(LS_KEY_PARAMS, { ...DEFAULT_PARAMS });
+    return p.nationalizationServices ?? {};
+  });
   const [spectrumValue, setSpectrumValue] = useState<number>(() => {
     const s = SCENARIOS.find((sc) => sc.name === readLS<ScenarioName>(LS_KEY_SCENARIO, "actuel"));
     return s?.spectrumValue ?? 20;
@@ -235,7 +240,12 @@ export default function SimulatorClient() {
   useEffect(() => { writeLS(LS_KEY_MODE, mode); }, [mode]);
   useEffect(() => { writeLS(LS_KEY_PROFILE, customProfile); }, [customProfile]);
 
-  const output: SimOutput = useMemo(() => simulate(params), [params]);
+  const effectiveParams = useMemo(() => ({
+    ...params,
+    nationalizationServices,
+  }), [params, nationalizationServices]);
+
+  const output: SimOutput = useMemo(() => simulate(effectiveParams), [effectiveParams]);
   const baseline: SimOutput = useMemo(() => simulate(DEFAULT_PARAMS), []);
 
   const applyScenario = useCallback((name: ScenarioName) => {
@@ -593,6 +603,12 @@ export default function SimulatorClient() {
               </div>
             </div>
           </div>
+
+          {/* ── PANEL NATIONALISATIONS ÉTENDU ── */}
+          <NationalizationPanel
+            activeServices={nationalizationServices}
+            onChange={setNationalizationServices}
+          />
         </div>
       )}
 

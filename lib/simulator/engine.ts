@@ -26,6 +26,8 @@
 // TYPES
 // ═══════════════════════════════════════════════════════════════
 
+import { computeNationalizationRevenue as computeExtendedNatRevenue } from "./nationalization";
+
 export interface WealthTaxBracket {
   threshold: number; // $ seuil de richesse nette
   rate: number;      // % taux annuel sur la tranche
@@ -105,6 +107,8 @@ export interface SimParams {
   citizenProfileId: string;
   // --- Spectre communisme (meta-contrôleur 0-100) ---
   communismSpectrum: number;
+  // --- Nationalisation étendue (13 services publics) ---
+  nationalizationServices: Record<string, number>;
 }
 
 export interface DecileData {
@@ -366,6 +370,7 @@ export const DEFAULT_PARAMS: SimParams = {
   expropriateAirbnbConversion: false,
   citizenProfileId: "couple-kids",
   communismSpectrum: 0,
+  nationalizationServices: {},
 };
 
 // ═══════════════════════════════════════════════════════════════
@@ -424,7 +429,7 @@ function computeUBICost(ubiAmount: number): number {
   return (ubiAmount * 12 * QUEBEC_POPULATION * 0.78) / 1e9;
 }
 
-/** Revenus de nationalisation */
+/** Revenus de nationalisation (legacy Hydro/Banques + module services étendu) */
 function computeNationalizationRevenue(p: SimParams): number {
   let rev = 0;
   // Hydro-Québec (contribue ~4.4G$ au gouv, dividende ~2.2G$)
@@ -435,6 +440,26 @@ function computeNationalizationRevenue(p: SimParams): number {
   if (p.nationalizeBigFiveBanks) {
     const annualProfitShare = 1200 * 0.045 * (p.bankNationalizationShare / 100); // ~4.5% rendement annuel
     rev += annualProfitShare;
+  }
+  // Nationalisations étendues (13 services publics) via le nouveau module
+  if (p.nationalizationServices && Object.keys(p.nationalizationServices).length > 0) {
+    const map = p.nationalizationServices;
+    const natParams = {
+      nationalizeRailways: (map.railways ?? 0) > 0, railwaysShare: map.railways ?? 100,
+      nationalizeTransit: (map.transit ?? 0) > 0, transitShare: map.transit ?? 100,
+      nationalizeHospitals: (map.hospitals ?? 0) > 0, hospitalShare: map.hospitals ?? 100,
+      nationalizeHousing: (map["housing-construction"] ?? 0) > 0, housingConstructionShare: map["housing-construction"] ?? 100,
+      socialHousingExpansion: (map["social-housing"] ?? 0) > 8, socialHousingTarget: map["social-housing"] ?? 8,
+      nationalizeImmigrationServices: (map.immigration ?? 0) > 0, immigrationIntegrationShare: map.immigration ?? 100,
+      nationalizeWater: (map.water ?? 0) > 0, waterShare: map.water ?? 100,
+      nationalizeEnergy: (map.energy ?? 0) > 0, energyShare: map.energy ?? 100,
+      nationalizeFarming: (map.farming ?? 0) > 0, farmingShare: map.farming ?? 50,
+      nationalizeFoodDistribution: (map["food-distribution"] ?? 0) > 0, foodDistributionShare: map["food-distribution"] ?? 60,
+      nationalizePharma: (map.pharma ?? 0) > 0, pharmaShare: map.pharma ?? 100,
+      nationalizeDigital: (map["digital-infra"] ?? 0) > 0, digitalInfraShare: map["digital-infra"] ?? 80,
+      nationalizeAi: (map["ai-public"] ?? 0) > 0, aiPublicShare: map["ai-public"] ?? 60,
+    };
+    rev += computeExtendedNatRevenue(natParams).total;
   }
   return rev;
 }
