@@ -17,6 +17,27 @@ Le simulateur est directement inspiré de la vidéo **« The Extraction: Capital
 
 Notre simulateur transpose cette logique aux **données réelles du Canada et du Québec (2025-2026)**.
 
+### Version 4 (juillet 2026)
+
+La version 4 constitue une refonte majeure transformant le simulateur en **laboratoire de politiques publiques interactif** avec 10 modules spécialisés au-delà du moteur fiscal central :
+
+| Module | Fichier | Description |
+| --- | --- | --- |
+| Spectre communisme | `engine.ts` (applySpectrum) | Curseur 0-100 pilotant 6 dimensions économiques |
+| Nationalisations | `nationalization.ts` | 13 services publics avec toggles + sliders 0-100% |
+| Coopératives | `cooperatives.ts` | 10 types de coopératives + 8 projets pro-sociaux |
+| Immigration | `immigration.ts` | 6 mythes débunkés + simulateur démographique |
+| Travail | `worker-exploitation.ts` | PTET, travail précaire, gig economy, protections |
+| Agriculture | `agriculture.ts` | Souveraineté alimentaire, agroécologie, foncier |
+| Écologie | `ecology.ts` | Transition verte, énergie, bâtiments, mobilité, eau |
+| Souveraineté numérique | `digital-sovereignty.ts` | Cloud souverain, logiciels libres, IA publique |
+| Interprovincial | `interprovincial.ts` | Barrières commerciales, corridor énergétique |
+| Crime & précarité | `crime-precarity.ts` | Alternatives à la police, décriminalisation |
+| Diversité linguistique | `linguistic-diversity.ts` | Francisation, langues autochtones, décolonisation |
+| Médias & démocratie | `media-democracy.ts` | Déserts médiatiques, concentration, coopératives |
+
+Un **glossaire de 80+ termes** sourcés est intégré via `<GlossaryTooltip>` sur tous les KPIs et contrôles. L'interface est entièrement bilingue EN/FR avec 11 catégories de glossaire.
+
 ---
 
 ## 2. Données de base (situation actuelle)

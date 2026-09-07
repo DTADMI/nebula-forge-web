@@ -3,34 +3,55 @@ import { Suspense } from "react";
 import SimulatorClient from "@/components/simulator/simulator-client";
 
 export const metadata: Metadata = {
-  title: "Simulateur de redistribution économique — Québec/Canada",
+  title: "Simulateur de redistribution économique v4 — Québec/Canada",
   description:
-    "Simulateur interactif explorant la redistribution des richesses au Québec et au Canada. Ajustez les taux d'imposition, l'impôt sur la fortune, le dividende citoyen (UBI) et visualisez l'impact sur les inégalités, la pauvreté et les finances publiques.",
+    "Laboratoire de politiques publiques interactif. Spectre économique 0-100, 13 services publics nationalisables, immigration, exploitation des travailleurs, agriculture, écologie, souveraineté numérique, médias, justice réparatrice. 80+ termes de glossaire sourcés.",
   openGraph: {
-    title: "Simulateur de redistribution économique — Québec/Canada",
+    title: "Simulateur de redistribution économique v4 — Québec/Canada",
     description:
-      "Simulez différents scénarios de redistribution des richesses. Modèle basé sur les données réelles de Statistique Canada, du DPB et de Revenu Québec (2025-2026).",
+      "10 modules interactifs pour explorer les politiques économiques : fiscalité, nationalisations, immigration, écologie, souveraineté numérique, justice, et plus. Données réelles 2025-2026.",
     type: "article",
   },
 };
 
 export default function SimulatorPage() {
+  const modules = [
+    { icon: "🌐", label: "Spectre économique", desc: "0-100 · 6 dimensions" },
+    { icon: "🏛️", label: "Nationalisations", desc: "13 services publics" },
+    { icon: "🌍", label: "Immigration", desc: "6 mythes débunkés" },
+    { icon: "🤝", label: "Travail", desc: "Esclavage moderne & précarité" },
+    { icon: "🌾", label: "Agriculture", desc: "Souveraineté alimentaire" },
+    { icon: "🌿", label: "Écologie", desc: "Transition verte" },
+    { icon: "💻", label: "Numérique", desc: "Souveraineté technologique" },
+    { icon: "🤝", label: "Interprovincial", desc: "200 G$/an déblocables" },
+    { icon: "⚖️", label: "Justice", desc: "Alternatives à la police" },
+    { icon: "📰", label: "Médias", desc: "Journalisme & démocratie" },
+  ];
+
   return (
     <div className="container mx-auto max-w-5xl px-4 py-12 md:py-20">
       {/* En-tête */}
       <header className="mb-10 text-center">
-        <div className="inline-flex items-center gap-2 rounded-full bg-blue-900/40 border border-blue-500/30 px-3 py-1 text-xs font-medium text-blue-300 mb-4">
-          Outil interactif
+        <div className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-blue-900/60 to-purple-900/60 border border-blue-500/30 px-3 py-1 text-xs font-medium text-blue-300 mb-4">
+          🔬 Laboratoire de politiques publiques · v4
         </div>
-        <h1 className="text-3xl md:text-4xl font-bold tracking-tight">
+        <h1 className="text-3xl md:text-4xl font-bold tracking-tight bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
           Simulateur de redistribution économique
         </h1>
         <p className="mt-3 text-base text-gray-400 max-w-2xl mx-auto">
-          Explorez différents scénarios de redistribution des richesses au Québec et au Canada.
-          Inspiré de <em>The Extraction: Capitalism Simulator</em>, ce modèle utilise les données
-          réelles de <strong>Statistique Canada</strong> (Q1 2026), du <strong>DPB</strong> (2025)
+          10 modules interactifs pour explorer les politiques économiques. Inspiré de <em>The Extraction: Capitalism Simulator</em>.
+          Données réelles de <strong>Statistique Canada</strong> (Q1 2026), du <strong>DPB</strong> (2025)
           et de <strong>Revenu Québec</strong> (2026).
         </p>
+        {/* Module badges */}
+        <div className="mt-5 flex flex-wrap justify-center gap-1.5">
+          {modules.map((m) => (
+            <span key={m.label} className="inline-flex items-center gap-1 rounded-full bg-gray-800/60 border border-gray-700/50 px-2 py-0.5 text-[10px] text-gray-400" title={m.desc}>
+              <span>{m.icon}</span>
+              <span>{m.label}</span>
+            </span>
+          ))}
+        </div>
       </header>
 
       {/* Simulateur (client component) */}

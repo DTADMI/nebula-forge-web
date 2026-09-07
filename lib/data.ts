@@ -95,6 +95,122 @@ Ajustez les paramètres, comparez les scénarios, et faites-vous votre propre id
 
 **Sources** : Statistique Canada (Comptes du bilan national, T1 2026) · DPB/PBO (Estimation du sommet de la distribution, 2025) · Revenu Québec (Barèmes 2026) · Budget du Québec 2025-2026 · *The Extraction: Capitalism Simulator* (postcapitalistrobots.com) · Thomas Blanchet (Long Run Wealth Tax Simulator) · Gabriel Zucman & Emmanuel Saez (Tax Simulator, Berkeley)`,
   },
+  {
+    id: "simulator-v4",
+    title: "Simulateur v4 : 10 modules, 60+ termes de glossaire, un spectre économique complet",
+    excerpt: "Le simulateur de redistribution passe en v4. Spectre communisme 0-100, 13 services publics nationalisables, immigration, exploitation des travailleurs, agriculture, écologie, souveraineté numérique, médias, justice réparatrice, et plus.",
+    date: "2026-07-22",
+    category: "Économie",
+    slug: "simulateur-v4-redistribution-quebec-canada",
+    content: `Notre simulateur de redistribution économique passe en **version 4** — une refonte majeure qui transforme un outil fiscal en un véritable **laboratoire de politiques publiques interactif**.
+
+## 🧭 Un spectre économique plutôt que des scénarios binaires
+
+Fini les 6 scénarios prédéfinis. Le simulateur propose désormais un **curseur continu de 0 à 100** — de l'ultra-capitalisme (flat tax, zéro impôt fortune) au socialisme intégral (UBI 2500$/mois, nationalisations totales).
+
+Chaque position active **6 dimensions indépendantes** :
+
+| Dimension | Effet |
+|---|---|
+| 📊 Progressivité fiscale | Flat tax 12% → barème progressif 55% |
+| 🏭 Propriété collective | 100% privé → nationalisations |
+| 🛡️ Protection sociale | UBI 0$ → 2 500$/mois |
+| 🚧 Contrôle des capitaux | Libre circulation → contrôles stricts |
+| 🔒 Fermeture des échappatoires | Toutes ouvertes → toutes fermées |
+| 🌿 Planification écologique | Marché → planification |
+
+6 positions **bookmark** (Norvège, Social-démocrate, Nationalisations fortes…) sont disponibles en préréglages.
+
+## 🏛️ 13 services publics nationalisables
+
+Le module de nationalisation permet d'activer **13 services publics** — chacun avec un curseur de **degré de propriété publique** (0-100%).
+
+| Catégorie | Services |
+|---|---|
+| 🏗️ Infrastructure | Chemins de fer, transport en commun, réseau électrique |
+| 🏥 Services sociaux | Hôpitaux, construction de logements, logement social, industrie pharmaceutique |
+| 🌿 Ressources | Agriculture, distribution alimentaire, gestion de l'eau |
+| 💻 Technologie | Data centers souverains, IA publique |
+
+Chaque service affiche en temps réel : **revenus captés, économies réalisées, coût d'acquisition, score de ROI social**.
+
+## 🌍 Immigration : 6 mythes débunkés
+
+Le module immigration confronte les idées reçues avec les données :
+
+> ❌ « Les immigrants volent nos jobs » → ✅ Ils comblent des pénuries ET créent des emplois (StatCan 2025)
+> ❌ « Les immigrants sont un fardeau fiscal » → ✅ Contribution fiscale nette positive (~12 000$/an/immigrant)
+> ❌ « Les immigrants surchargent la santé » → ✅ Dépenses de santé 40% inférieures (plus jeunes, meilleure santé)
+
+Ajustez les cibles d'immigration, activez les réformes du Programme des travailleurs étrangers temporaires, et voyez l'impact sur le ratio de dépendance.
+
+## 🤝 Exploitation des travailleurs & esclavage moderne
+
+Le Canada est visé par un rapport de l'ONU (2024) sur l'**esclavage moderne** dans le PTET — 350 000 travailleurs avec **permis liés** à un seul employeur. Le simulateur permet de :
+
+- Abolir les permis liés (-70% exploitation)
+- Requalifier 1,7M de gig workers en employés
+- Appliquer le salaire décent (23$/h vs 16,10$/h)
+- Réduire la semaine de travail (jusqu'à 25h = 4 jours)
+- Activer les congés maladie universels (58% des bas salaires n'en ont AUCUN)
+
+## 🌾 Agriculture & souveraineté alimentaire
+
+Le Canada importe **50% de sa nourriture**. 3 chaînes d'épicerie contrôlent **63% du marché**. La dette agricole moyenne est de **1,5 M$/ferme**.
+
+Le simulateur propose : agroécologie, circuits courts, fiducies foncières agricoles, conversion coopérative, programme d'accès à la terre pour jeunes agriculteurs, taxe sur la spéculation foncière.
+
+## 🌿 Écologie & transition verte
+
+Le Canada est sur une trajectoire de **-34% d'émissions d'ici 2030** — la cible est de **-40 à -45%**. Le simulateur permet d'activer :
+
+- Expansion Hydro-Québec + éolien
+- Rénovation massive des bâtiments (18% des émissions)
+- Transports en commun gratuits (modèle Dunkerque : +85% achalandage)
+- Réseau cyclable 4 saisons
+- Protection constitutionnelle de l'eau (modèle Uruguay)
+- Économie circulaire
+
+## 💻 Souveraineté numérique
+
+Le Canada dépend à **85% du cloud américain** (AWS, Azure, GCP). Le simulateur modélise : data centers souverains, logiciels libres dans l'administration (économies : 1,5 G$/an de licences), fondation IA publique, internet municipal public.
+
+## 🤝 Partenariats interprovinciaux
+
+Les barrières au commerce interprovincial coûtent **~200 G$/an** à l'économie. 88% des PME veulent leur élimination. Le simulateur couvre : reconnaissance mutuelle, corridor énergétique est-ouest, mobilité de la main-d'œuvre, achats groupés de médicaments.
+
+## ⚖️ Crime, précarité & alternatives à la police
+
+4 mythes débunkés : lien immigration-crime (inexistant), guerre aux drogues (échec après 50 ans), plus de police = plus de sécurité (non démontré), criminalité = choix individuel (c'est structurel : pauvreté, itinérance, santé mentale).
+
+Réformes simulables : équipes civiles d'intervention de crise (modèle CAHOOTS), décriminalisation des drogues (Portugal : overdoses ÷ 4), décriminalisation du travail du sexe (modèle néo-zélandais), Housing First garanti, justice réparatrice.
+
+## 🗣️ Diversité linguistique & décolonisation
+
+Déconstruction du mythe « de souche » (construction raciste du 19e siècle). Personne n'est « illégal » — surtout sur des terres volées. Protection du français par facilitation (pas punition — modèle japonais de cours gratuits). 70+ langues autochtones menacées : revitalisation par écoles d'immersion (modèle maori/hawaïen).
+
+## 📰 Médias, journalisme & démocratie
+
+300+ communautés canadiennes sont des **déserts médiatiques**. Depuis 2008 : 470 journaux fermés, 15 000 journalistes perdus. Postmedia contrôle 50% des quotidiens. Seulement **39%** des Canadiens font confiance aux médias.
+
+Solutions : financement CBC 1,2G$ → 2G$, fonds journalisme local taxé sur les GAFAM (modèle australien), plafond de propriété 15%, coopératives journalistiques (modèle CN2i), éducation aux médias obligatoire (modèle Finlande — #1 en résistance à la désinformation).
+
+## 📚 Un glossaire de 80+ termes sourcés
+
+Chaque concept économique, philosophique et politique du simulateur est documenté dans un **glossaire intégré** (onglet Glossaire). Tooltips sur tous les KPIs, sliders et contrôles — desktop (hover) et mobile (tap).
+
+## 🎯 Essayez le simulateur
+
+👉 **[Accéder au simulateur](/simulator)**
+
+👉 **[Consulter le glossaire](/glossaire)**
+
+Ajustez les paramètres, explorez les modules, comparez les scénarios. Les données sont là, les sources sont citées, les biais sont documentés.
+
+---
+
+**Sources** : Statistique Canada (2025-2026) · DPB/PBO · Revenu Québec · ARC · Amnesty International (PTET, 2025) · UN Special Rapporteur (2024) · CCPA · CFIB (2025) · LSE (2024) · Digital News Report Canada (2025) · Edelman Trust Barometer (2024) · Portugal drug policy (EMCDDA) · NZ Prostitution Reform Act (2003) · TRC/CVR (2015) · StatCan Indigenous Languages (2021) · GMICP Media Concentration (2022)`,
+  },
 ];
 
 const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(
