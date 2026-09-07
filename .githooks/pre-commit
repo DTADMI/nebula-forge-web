@@ -45,6 +45,15 @@ run_check() {
   fi
 }
 
+# ── 0. Workflow YAML validation (fast gate) ──
+echo ""
+echo "  [workflow-validation] Running…"
+if node scripts/validate-workflows.mjs 2>&1; then
+  ok "workflow-validation"
+else
+  fail "workflow-validation"
+fi
+
 # ── 1. Lint ──────────────────────────────────
 run_check "lint" "pnpm lint --cache"
 
