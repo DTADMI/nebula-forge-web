@@ -2,8 +2,8 @@ import { describe, it, expect } from "vitest";
 import { getDefaultUpcomingProjects, UPCOMING_PROJECTS_DEFAULTS } from "@/lib/projects";
 
 describe("projects", () => {
-  it("has 9 default projects", () => {
-    expect(UPCOMING_PROJECTS_DEFAULTS.length).toBe(9);
+  it("has 15 default projects", () => {
+    expect(UPCOMING_PROJECTS_DEFAULTS.length).toBe(15);
   });
 
   it("getDefaultUpcomingProjects adds timestamps", () => {
@@ -15,9 +15,14 @@ describe("projects", () => {
     }
   });
 
-  it("has StoryForge as first project", () => {
-    expect(UPCOMING_PROJECTS_DEFAULTS[0].id).toBe("storyforge");
-    expect(UPCOMING_PROJECTS_DEFAULTS[0].status).toBe("development");
+  it("has QuestHunt as first project", () => {
+    expect(UPCOMING_PROJECTS_DEFAULTS[0].id).toBe("questhunt");
+    expect(UPCOMING_PROJECTS_DEFAULTS[0].status).toBe("alpha-live");
+  });
+
+  it("has Pi Studio as second project", () => {
+    expect(UPCOMING_PROJECTS_DEFAULTS[1].id).toBe("pi-studio");
+    expect(UPCOMING_PROJECTS_DEFAULTS[1].status).toBe("active-development");
   });
 
   it("all projects have required fields", () => {
@@ -27,6 +32,36 @@ describe("projects", () => {
       expect(project.slug).toBeTruthy();
       expect(project.featureFlagId).toBeTruthy();
       expect(project.technologies.length).toBeGreaterThan(0);
+      expect(project.status).toBeTruthy();
+    }
+  });
+
+  it("scaffolded-local projects are marked correctly", () => {
+    const localTools = UPCOMING_PROJECTS_DEFAULTS.filter(
+      (p) => p.status === "scaffolded-local"
+    );
+    expect(localTools.length).toBeGreaterThanOrEqual(3);
+    for (const tool of localTools) {
+      expect(tool.isActive).toBe(false);
+      expect(tool.description).toContain("personal");
+    }
+  });
+
+  it("active-development projects have isActive true", () => {
+    const active = UPCOMING_PROJECTS_DEFAULTS.filter(
+      (p) => p.status === "active-development" || p.status === "alpha-live"
+    );
+    expect(active.length).toBeGreaterThanOrEqual(4);
+    for (const project of active) {
+      expect(project.isActive).toBe(true);
+    }
+  });
+
+  it("project slugs are valid ASCII paths", () => {
+    for (const project of UPCOMING_PROJECTS_DEFAULTS) {
+      expect(project.slug).toBeTruthy();
+      // Slug must be lowercase ASCII with hyphens only
+      expect(project.slug).toMatch(/^[a-z0-9-]+$/);
     }
   });
 });

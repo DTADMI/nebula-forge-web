@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, Sparkles, Globe, Palette, Shield, Zap } from "lucide-react";
+import { ArrowRight, Sparkles, Globe, Palette, Shield, Zap, Terminal } from "lucide-react";
 import { useTranslation } from "@/lib/i18n/provider";
 import { useFeatureFlags } from "@/lib/use-feature-flags";
 import { isFeatureEnabled } from "@/lib/feature-flags";
@@ -13,23 +13,47 @@ const PRODUCTS = [
     name: "QuestHunt",
     descriptionKey: "home.portfolio.questhuntDesc",
     href: "https://questhunt.app",
-    status: "launched",
+    status: "alpha-live",
     icon: Globe,
     flagId: "project_questhunt",
     technologies: ["Next.js", "Expo", "Supabase", "MapLibre", "Stripe"],
   },
   {
+    name: "Pi Studio",
+    descriptionKey: "home.portfolio.pistudioDesc",
+    status: "active-development",
+    icon: Terminal,
+    flagId: "project_pi-studio",
+    technologies: ["Rust", "Tauri", "TypeScript", "React", "Node.js"],
+  },
+  {
     name: "GameHub",
     descriptionKey: "home.portfolio.gamehubDesc",
-    status: "development",
+    status: "pending-completion",
     icon: Zap,
     flagId: "project_gamehub",
-    technologies: ["Next.js", "WebGPU", "Turborepo", "Supabase"],
+    technologies: ["Next.js", "WebGPU", "Three.js", "Supabase"],
+  },
+  {
+    name: "VidNexus Desktop",
+    descriptionKey: "home.portfolio.vidnexusDesc",
+    status: "active-development",
+    icon: Sparkles,
+    flagId: "project_vidnexusdesktop",
+    technologies: ["Electron", "React", "TypeScript", "yt-dlp", "ffmpeg"],
+  },
+  {
+    name: "CaptionForge",
+    descriptionKey: "home.portfolio.captionforgeDesc",
+    status: "active-development",
+    icon: Sparkles,
+    flagId: "project_captionforge",
+    technologies: ["Whisper", "Vosk", "Python", "ffmpeg", "Electron"],
   },
   {
     name: "StoryForge",
     descriptionKey: "home.portfolio.storyforgeDesc",
-    status: "development",
+    status: "pending-completion",
     icon: Palette,
     flagId: "project_storyforge",
     technologies: ["Next.js", "Supabase", "Prisma", "TipTap"],
@@ -37,39 +61,39 @@ const PRODUCTS = [
   {
     name: "LibraKeeper",
     descriptionKey: "home.portfolio.librakeeperDesc",
-    status: "planning",
+    status: "pending-completion",
     icon: Shield,
     flagId: "project_librakeeper",
     technologies: ["Next.js", "Prisma", "Supabase", "PostgreSQL"],
   },
   {
-    name: "Glyph Weaver",
-    descriptionKey: "home.portfolio.glyphweaverDesc",
-    status: "development",
-    icon: Sparkles,
-    flagId: "project_glyphweaver",
-    technologies: ["Next.js", "Canvas 2D", "TypeScript"],
-  },
-  {
     name: "VelvetGalaxy",
     descriptionKey: "home.portfolio.velvetgalaxyDesc",
-    status: "planning",
+    status: "pending-completion",
     icon: Sparkles,
     flagId: "project_velvetgalaxy",
-    technologies: ["Next.js", "Supabase", "Tailwind CSS"],
+    technologies: ["Next.js", "Supabase", "Prisma", "Stripe Connect"],
+  },
+  {
+    name: "Glyph Weaver",
+    descriptionKey: "home.portfolio.glyphweaverDesc",
+    status: "early-stage",
+    icon: Sparkles,
+    flagId: "project_glyphweaver",
+    technologies: ["Next.js", "Canvas 2D", "WebGL", "TypeScript"],
   },
   {
     name: "AscentLegacy",
     descriptionKey: "home.portfolio.ascentlegacyDesc",
-    status: "planning",
+    status: "early-stage",
     icon: Globe,
     flagId: "project_ascentlegacy",
-    technologies: ["Next.js", "WebGPU", "Supabase"],
+    technologies: ["Next.js", "Prisma", "Supabase", "PostgreSQL"],
   },
   {
     name: "QuestHunt Mobile",
     descriptionKey: "home.portfolio.questhuntmobileDesc",
-    status: "development",
+    status: "deployment-blocked",
     icon: Zap,
     flagId: "project_questhuntmobile",
     technologies: ["Expo", "React Native", "Supabase", "MapLibre", "TypeScript"],
@@ -77,18 +101,10 @@ const PRODUCTS = [
   {
     name: "Collectometal",
     descriptionKey: "home.portfolio.collectometalDesc",
-    status: "planning",
+    status: "early-stage",
     icon: Palette,
     flagId: "project_collectometal",
     technologies: ["Next.js", "Supabase", "Discogs API", "Tailwind CSS"],
-  },
-  {
-    name: "ClaimCompass",
-    descriptionKey: "home.portfolio.claimcompassDesc",
-    status: "planning",
-    icon: Shield,
-    flagId: "project_claimcompass",
-    technologies: ["Next.js", "Supabase", "TypeScript", "PostgreSQL"],
   },
 ];
 

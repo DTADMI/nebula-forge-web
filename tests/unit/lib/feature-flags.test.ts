@@ -7,8 +7,8 @@ import {
 } from "@/lib/feature-flags";
 
 describe("feature flags", () => {
-  it("has 22 default flags", () => {
-    expect(DEFAULT_FEATURE_FLAGS.length).toBe(22);
+  it("has 27 default flags", () => {
+    expect(DEFAULT_FEATURE_FLAGS.length).toBe(27);
   });
 
   it("has required core flags", () => {

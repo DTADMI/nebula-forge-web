@@ -57,6 +57,9 @@ import LinguisticDiversityPanel from "@/components/simulator/linguistic-diversit
 import { DEFAULT_LINGUISTIC } from "@/lib/simulator/linguistic-diversity";
 import MediaDemocracyPanel from "@/components/simulator/media-democracy-panel";
 import { DEFAULT_MEDIA_DEMOCRACY } from "@/lib/simulator/media-democracy";
+import OrganizedCrimePanel from "@/components/simulator/organized-crime-panel";
+import { DEFAULT_ORGANIZED_CRIME } from "@/lib/simulator/organized-crime";
+import type { OrganizedCrimeParams } from "@/lib/simulator/organized-crime";
 import type { CrimeAndPrecarityParams } from "@/lib/simulator/crime-precarity";
 import type { LinguisticDiversityParams } from "@/lib/simulator/linguistic-diversity";
 
@@ -249,6 +252,7 @@ export default function SimulatorClient() {
   const [crimeParams, setCrimeParams] = useState<CrimeAndPrecarityParams>(() => ({ ...DEFAULT_CRIME_PRECARITY }));
   const [linguisticParams, setLinguisticParams] = useState<LinguisticDiversityParams>(() => ({ ...DEFAULT_LINGUISTIC }));
   const [mediaParams, setMediaParams] = useState(() => ({ ...DEFAULT_MEDIA_DEMOCRACY }));
+  const [organizedCrimeParams, setOrganizedCrimeParams] = useState<OrganizedCrimeParams>(() => ({ ...DEFAULT_ORGANIZED_CRIME }));
   const [spectrumValue, setSpectrumValue] = useState<number>(() => {
     const s = SCENARIOS.find((sc) => sc.name === readLS<ScenarioName>(LS_KEY_SCENARIO, "actuel"));
     return s?.spectrumValue ?? 20;
@@ -684,6 +688,10 @@ export default function SimulatorClient() {
           <MediaDemocracyPanel
             params={mediaParams}
             onChange={setMediaParams}
+          />
+          <OrganizedCrimePanel
+            params={organizedCrimeParams}
+            onChange={setOrganizedCrimeParams}
           />
         </div>
       )}

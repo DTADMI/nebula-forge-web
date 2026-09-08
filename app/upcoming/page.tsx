@@ -1,17 +1,43 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, Rocket, Wrench, Lightbulb, Globe as GlobeIcon } from "lucide-react";
+import { ArrowRight, Rocket, Lightbulb, BookOpen, Lock, Hammer, Cpu, Terminal } from "lucide-react";
 import { useTranslation } from "@/lib/i18n/provider";
 import { useFeatureFlags } from "@/lib/use-feature-flags";
 import { getDefaultProjects } from "@/lib/data";
 
 const STATUS_ICONS: Record<string, React.ComponentType<{ className?: string }>> = {
   planning: Lightbulb,
-  development: Wrench,
-  beta: GlobeIcon,
-  launched: Rocket,
+  "alpha-live": Rocket,
+  "active-development": Terminal,
+  "pending-completion": Hammer,
+  "early-stage": Lightbulb,
+  "deployment-blocked": Lock,
+  "scaffolded-local": Cpu,
+  reference: BookOpen,
 };
+
+const STATUS_COLORS: Record<string, string> = {
+  "alpha-live": "bg-green-900/40 text-green-300 border-green-500/40",
+  "active-development": "bg-blue-900/40 text-blue-300 border-blue-500/40",
+  "pending-completion": "bg-yellow-900/40 text-yellow-300 border-yellow-500/40",
+  "early-stage": "bg-purple-900/40 text-purple-300 border-purple-500/40",
+  "deployment-blocked": "bg-red-900/40 text-red-300 border-red-500/40",
+  "scaffolded-local": "bg-gray-800/40 text-gray-400 border-gray-600/40",
+  reference: "bg-gray-800/40 text-gray-400 border-gray-600/40",
+};
+
+function getStatusKey(status: string): string {
+  const map: Record<string, string> = {
+    "alpha-live": "alphaLive",
+    "active-development": "activeDevelopment",
+    "pending-completion": "pendingCompletion",
+    "early-stage": "earlyStage",
+    "deployment-blocked": "deploymentBlocked",
+    "scaffolded-local": "scaffoldedLocal",
+  };
+  return map[status] || status;
+}
 
 export default function UpcomingPage() {
   const { check } = useFeatureFlags();
@@ -40,6 +66,8 @@ export default function UpcomingPage() {
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {projects.map((project) => {
             const StatusIcon = STATUS_ICONS[project.status] || Lightbulb;
+            const statusColor = STATUS_COLORS[project.status] || "bg-gray-800/40 text-gray-400 border-gray-600/40";
+            const statusLabel = t(`common.status.${getStatusKey(project.status)}` as never) as string || project.status;
             return (
               <Link
                 key={project.id}
@@ -50,14 +78,8 @@ export default function UpcomingPage() {
                   <div className="rounded-lg bg-primary/10 p-2">
                     <StatusIcon className="h-5 w-5 text-primary" />
                   </div>
-                  <span className="rounded-full bg-muted px-2.5 py-0.5 text-xs font-medium text-muted-foreground capitalize">
-                    {project.status === "launched"
-                      ? t("common.status.launched")
-                      : project.status === "development"
-                        ? t("common.status.inDevelopment")
-                        : project.status === "beta"
-                          ? t("common.status.beta")
-                          : t("common.status.planning")}
+                  <span className={`rounded-full border px-2.5 py-0.5 text-xs font-medium ${statusColor}`}>
+                    {statusLabel}
                   </span>
                 </div>
                 <h3 className="font-semibold">{project.name}</h3>

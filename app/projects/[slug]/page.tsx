@@ -21,8 +21,18 @@ export default async function ProjectDetailPage({ params }: Props) {
     notFound();
   }
 
-  const statusLabel =
-    (t(`projectDetail.statusLabel.${project.status}`) as string) || project.status;
+  const statusLabel = t(`common.status.${project.status}` as never) as string || project.status;
+
+  const STATUS_COLORS: Record<string, string> = {
+    "alpha-live": "bg-green-100 text-green-800 dark:bg-green-900/40 dark:text-green-300",
+    "active-development": "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+    "pending-completion": "bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300",
+    "early-stage": "bg-purple-100 text-purple-800 dark:bg-purple-900/40 dark:text-purple-300",
+    "deployment-blocked": "bg-red-100 text-red-800 dark:bg-red-900/40 dark:text-red-300",
+    "scaffolded-local": "bg-gray-100 text-gray-600 dark:bg-gray-800/40 dark:text-gray-400",
+    reference: "bg-gray-100 text-gray-600 dark:bg-gray-800/40 dark:text-gray-400",
+  };
+  const statusColor = STATUS_COLORS[project.status] || "bg-gray-100 text-gray-800 dark:bg-gray-800 dark:text-gray-300";
 
   return (
     <div className="container mx-auto max-w-4xl px-4 py-16">
@@ -37,15 +47,7 @@ export default async function ProjectDetailPage({ params }: Props) {
       <header className="mb-10">
         <div className="flex flex-wrap items-center gap-3 mb-4">
           <span
-            className={`px-3 py-1 rounded-full text-xs font-semibold ${
-              project.status === "launched"
-                ? "bg-green-100 text-green-800 dark:bg-green-900/40 dark:text-green-300"
-                : project.status === "beta"
-                ? "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300"
-                : project.status === "development"
-                ? "bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300"
-                : "bg-gray-100 text-gray-800 dark:bg-gray-800 dark:text-gray-300"
-            }`}
+            className={`px-3 py-1 rounded-full text-xs font-semibold ${statusColor}`}
           >
             {statusLabel}
           </span>
