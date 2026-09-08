@@ -20,6 +20,13 @@ import {
   PROGRESSIVE_WEALTH_STRATEGIES,
   WEALTH_TAX_COUNTRY_MODELS,
 } from "@/lib/simulator/wealth-tax-myths";
+import {
+  simulateDepoliticization,
+  DEFAULT_DEPOLITICIZATION,
+  DEPOLITICIZATION_STATS,
+  DEPOLITICIZATION_MYTHS,
+  DEPOLITICIZATION_TECHNIQUES,
+} from "@/lib/simulator/depoliticization";
 
 // ── Nationalisations ──
 import {
@@ -653,5 +660,86 @@ describe("Wealth Tax Myths", () => {
       expect(c.rate).toBeTruthy();
       expect(c.since).toBeTruthy();
     }
+  });
+});
+
+// ═══════════════════════════════════════════════════════════════
+// Dépolitisation & Démocratie
+// ═══════════════════════════════════════════════════════════════
+
+describe("Depoliticization & Democracy", () => {
+  it("should have 6 myths debunked", () => {
+    expect(DEPOLITICIZATION_MYTHS.length).toBeGreaterThanOrEqual(6);
+    for (const m of DEPOLITICIZATION_MYTHS) {
+      expect(m.myth).toBeTruthy();
+      expect(m.reality).toBeTruthy();
+      expect(m.source).toBeTruthy();
+    }
+  });
+
+  it("should have 6 depoliticization techniques documented", () => {
+    expect(DEPOLITICIZATION_TECHNIQUES.length).toBeGreaterThanOrEqual(6);
+    for (const t of DEPOLITICIZATION_TECHNIQUES) {
+      expect(t.technique).toBeTruthy();
+      expect(t.description).toBeTruthy();
+      expect(t.counterStrategy).toBeTruthy();
+    }
+  });
+
+  it("should have baseline stats with reasonable values", () => {
+    expect(DEPOLITICIZATION_STATS.registeredCharities).toBeGreaterThan(50_000);
+    expect(DEPOLITICIZATION_STATS.charityTaxExpenditure).toBeGreaterThan(2);
+    expect(DEPOLITICIZATION_STATS.charityTaxExpenditureToTop1).toBeGreaterThan(20);
+    expect(DEPOLITICIZATION_STATS.govtDirectAidEfficiency).toBeGreaterThan(85);
+    expect(DEPOLITICIZATION_STATS.foodBankGrowth5yr).toBeGreaterThan(50);
+  });
+
+  it("should return high depoliticization score with defaults", () => {
+    const result = simulateDepoliticization({ ...DEFAULT_DEPOLITICIZATION });
+    expect(result.depoliticizationScore).toBeGreaterThan(50);
+    expect(result.politicalEngagementIndex).toBeLessThan(70);
+  });
+
+  it("should reduce depoliticization when reforms are enabled", () => {
+    const base = simulateDepoliticization({ ...DEFAULT_DEPOLITICIZATION });
+    const reformed = simulateDepoliticization({
+      ...DEFAULT_DEPOLITICIZATION,
+      removeNPOAdvocacyLimits: true,
+      politicalEngagementEducation: true,
+      banCorporatePoliticalDonations: true,
+      guaranteeFoodSecurity: true,
+      replaceCharityDeductionWithCredit: true,
+      taxPhilanthropyFoundations: true,
+    });
+    expect(reformed.depoliticizationScore).toBeLessThan(base.depoliticizationScore);
+    expect(reformed.politicalEngagementIndex).toBeGreaterThan(base.politicalEngagementIndex);
+    expect(reformed.publicRevenueGained).toBeGreaterThan(0);
+  });
+
+  it("should generate public revenue from tax reforms", () => {
+    const result = simulateDepoliticization({
+      ...DEFAULT_DEPOLITICIZATION,
+      replaceCharityDeductionWithCredit: true,
+      capCharityDeductionTotal: true,
+      taxPhilanthropyFoundations: true,
+    });
+    expect(result.publicRevenueGained).toBeGreaterThan(1);
+  });
+
+  it("should redirect subsidies to public services", () => {
+    const result = simulateDepoliticization({
+      ...DEFAULT_DEPOLITICIZATION,
+      replaceCharityDeductionWithCredit: true,
+      redirectCharitySubsidyToPublic: true,
+      publicServiceReinvestmentRate: 75,
+    });
+    expect(result.redirectToPublicServices).toBeGreaterThan(0);
+  });
+
+  it("should reduce food bank dependency with food security guarantee", () => {
+    const base = simulateDepoliticization({ ...DEFAULT_DEPOLITICIZATION });
+    const food = simulateDepoliticization({ ...DEFAULT_DEPOLITICIZATION, guaranteeFoodSecurity: true });
+    expect(food.foodBankDependency).toBeLessThan(base.foodBankDependency);
+    expect(food.familiesFedDirectly).toBeGreaterThan(0);
   });
 });

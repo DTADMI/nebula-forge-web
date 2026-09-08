@@ -1089,6 +1089,72 @@ export const GLOSSARY: GlossaryTerm[] = [
     sources: ["Loi C-18 — Online News Act", "Australie — News Media Bargaining Code (2021)"],
   },
 
+
+  // ═══════════════════ DÉPOLITISATION ═══════════════════
+  {
+    id: "depoliticization",
+    term: "Dépolitisation",
+    shortDef: "Processus par lequel des enjeux politiques sont présentés comme des questions techniques ou individuelles, neutralisant la contestation démocratique.",
+    fullDef: "La dépolitisation est une stratégie de contrôle social qui consiste à retirer du débat démocratique les questions qui devraient y être centrales : qui possède quoi, qui décide pour qui, comment sont réparties les ressources. Les mécanismes incluent : le cadrage individualisant (la pauvreté = échec personnel), le discours TINA (There Is No Alternative), la technocratisation (transformer des choix politiques en questions techniques), et la philanthropie (présenter la charité comme solution aux problèmes créés par le capitalisme).",
+    category: "economics",
+    seeAlso: ["trickle-down", "capitalism", "media-concentration"],
+    sources: ["Palgrave Communications — Exclusion of the People in Neoliberalism", "Giridharadas — Winners Take All"],
+  },
+  {
+    id: "philanthrocapitalism",
+    term: "Philanthrocapitalisme",
+    shortDef: "Application des méthodes du capitalisme au secteur philanthropique. Les milliardaires décident des priorités sociales sans mandat démocratique.",
+    fullDef: "Le philanthrocapitalisme, terme popularisé par Matthew Bishop (2008), désigne l'application de logiques de marché au secteur caritatif : venture philanthropy, impact investing, social bonds. Ses critiques (Giridharadas, McGoey, Reich) soulignent que : (1) les milliardaires utilisent la philanthropie pour légitimer leur richesse tout en bloquant les réformes fiscales, (2) les fondations contournent la démocratie — Bill Gates a plus d'influence sur la santé mondiale que l'OMS, (3) les dons en actions évitent totalement l'impôt sur le gain en capital, faisant de la philanthropie un abri fiscal massif.",
+    category: "economics",
+    seeAlso: ["depoliticization", "tax-haven", "inequality"],
+    sources: ["Giridharadas — Winners Take All (2018)", "McGoey — No Such Thing as a Free Gift (2015)", "Reich — Just Giving (2018)"],
+  },
+  {
+    id: "charity-industrial-complex",
+    term: "Complexe caritatif-industriel",
+    shortDef: "Système où la charité institutionnalisée remplace les services publics, créant une dépendance structurelle qui bénéficie aux élites économiques et politiques.",
+    fullDef: "Le complexe caritatif-industriel désigne l'écosystème d'organismes caritatifs, fondations, banques alimentaires et OBNL qui forment un filet social parallèle — sous-financé, non-démocratique, et structurellement dépendant des inégalités qu'il prétend combattre. Caractéristiques : (1) les CEO gagnent 150 000$+ par an, (2) 26% en moyenne part en frais admin/collecte, (3) le secteur dépend de la pauvreté pour exister — éliminer la pauvreté éliminerait leurs emplois, (4) les corporations siègent aux CA et bloquent les réformes structurelles.",
+    category: "economics",
+    seeAlso: ["depoliticization", "philanthrocapitalism", "food-banks"],
+    sources: ["SAGE — Corporate Domination of Food Banks (2022)", "Riches — Food Banks and the Welfare Crisis (2002)"],
+  },
+  {
+    id: "food-banks",
+    term: "Banques alimentaires — institutionnalisation",
+    shortDef: "Créées comme solution temporaire en 1981, les banques alimentaires sont devenues des institutions permanentes qui normalisent la pauvreté et déresponsabilisent l'État.",
+    fullDef: "Les banques alimentaires canadiennes existent depuis 1981. En 2024, elles enregistrent 2 millions de visites par mois (+82% depuis 2019). Elles sont devenues des piliers institutionnalisés de l'économie néolibérale : (1) elles permettent aux gouvernements de ne pas agir sur les causes structurelles, (2) 62% ont des sponsors corporatifs majeurs qui font du branding sur la pauvreté, (3) elles créent une main-d'œuvre bénévole qui masque l'absence de services publics. La sécurité alimentaire est un DROIT — pas une faveur caritative.",
+    category: "publicServices",
+    seeAlso: ["depoliticization", "charity-industrial-complex", "poverty-line"],
+    sources: ["Banques alimentaires Canada — Bilan-Faim 2024", "Riches — Food Banks and the Welfare Crisis (2002)"],
+  },
+  {
+    id: "tina",
+    term: "TINA (There Is No Alternative)",
+    shortDef: "Slogan de Margaret Thatcher (années 1980) devenu le pilier discursif du néolibéralisme : présenter le capitalisme de marché comme la seule option possible.",
+    fullDef: "TINA (There Is No Alternative) est le cadre discursif le plus puissant du néolibéralisme. Popularisé par Margaret Thatcher, il affirme que le capitalisme de marché, la dérégulation, l'austérité et la privatisation sont des fatalités naturelles — pas des choix politiques. Ce discours rend la contestation littéralement impensable : pourquoi débattre de ce qui est inévitable ? Or, des alternatives existent et fonctionnent : pays nordiques, coopératives (Mondragon), planification démocratique, budgets participatifs. TINA est un MENSONGE politique, pas une vérité économique.",
+    category: "economics",
+    seeAlso: ["depoliticization", "capitalism", "market-socialism"],
+    sources: ["Palgrave Communications — Exclusion of the People (2017)", "Fisher — Capitalist Realism (2009)"],
+  },
+  {
+    id: "individual-responsibility",
+    term: "Cadrage par responsabilité individuelle",
+    shortDef: "Technique de dépolitisation qui présente les problèmes systémiques (pauvreté, chômage) comme des échecs personnels de volonté ou de mérite.",
+    fullDef: "Le cadrage par responsabilité individuelle est la technique de dépolitisation la plus répandue. 73% des reportages médiatiques sur la pauvreté utilisent ce cadrage contre 12% qui mentionnent des causes structurelles. Ce cadrage stigmatise les personnes pauvres, rend la pauvreté moralement méritée, et bloque toute politique redistributive.",
+    category: "economics",
+    seeAlso: ["depoliticization", "tina", "meritocracy"],
+    sources: ["SAGE — Media Framing of Poverty (2023)", "Ryan — The Myth of Meritocracy (2020)"],
+  },
+  {
+    id: "meritocracy",
+    term: "Mythe de la méritocratie",
+    shortDef: "Croyance selon laquelle la réussite dépend uniquement du mérite individuel, ignorant les déterminismes sociaux, l'héritage et les privilèges systémiques.",
+    fullDef: "La méritocratie est un mythe fondateur du capitalisme : 'Si tu travailles fort, tu vas réussir.' En réalité, 60% des milliardaires ont hérité leur fortune (Piketty, 2022). Le code postal de naissance détermine plus la réussite scolaire que le QI. La méritocratie est un outil de LÉGITIMATION des inégalités : si les riches 'méritent' leur richesse, personne n'a le droit de la contester.",
+    category: "economics",
+    seeAlso: ["individual-responsibility", "inheritance-inequality", "depoliticization"],
+    sources: ["Piketty — Capital et idéologie (2019)", "Sandel — The Tyranny of Merit (2020)"],
+  },
+
   // ═══════════════════ FONDEMENTS THÉORIQUES ═══════════════════
   {
     id: "labor-theory-of-value",

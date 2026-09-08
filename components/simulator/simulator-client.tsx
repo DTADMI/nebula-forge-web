@@ -68,6 +68,9 @@ import type { OrganizedCrimeParams } from "@/lib/simulator/organized-crime";
 import type { CrimeAndPrecarityParams } from "@/lib/simulator/crime-precarity";
 import type { LinguisticDiversityParams } from "@/lib/simulator/linguistic-diversity";
 import WealthTaxMythsPanel from "@/components/simulator/wealth-tax-myths-panel";
+import DepoliticizationPanel from "@/components/simulator/depoliticization-panel";
+import { DEFAULT_DEPOLITICIZATION } from "@/lib/simulator/depoliticization";
+import type { DepoliticizationParams } from "@/lib/simulator/depoliticization";
 
 function Kpi({ label, value, delta, color = "blue", tooltipId: termId }: {
   label: string; value: string; delta?: string; color?: string; tooltipId?: string;
@@ -355,6 +358,7 @@ export default function SimulatorClient() {
   const [mediaParams, setMediaParams] = useState(() => ({ ...DEFAULT_MEDIA_DEMOCRACY }));
   const [organizedCrimeParams, setOrganizedCrimeParams] = useState<OrganizedCrimeParams>(() => ({ ...DEFAULT_ORGANIZED_CRIME }));
   const [inheritanceParams, setInheritanceParams] = useState<InheritanceParams>(() => ({ ...DEFAULT_INHERITANCE_PARAMS }));
+  const [depolParams, setDepolParams] = useState<DepoliticizationParams>(() => ({ ...DEFAULT_DEPOLITICIZATION }));
   const [spectrumValue, setSpectrumValue] = useState<number>(() => {
     const s = SCENARIOS.find((sc) => sc.name === readLS<ScenarioName>(LS_KEY_SCENARIO, "actuel"));
     return s?.spectrumValue ?? 20;
@@ -433,6 +437,7 @@ export default function SimulatorClient() {
     setMediaParams({ ...DEFAULT_MEDIA_DEMOCRACY });
     setOrganizedCrimeParams({ ...DEFAULT_ORGANIZED_CRIME });
     setInheritanceParams({ ...DEFAULT_INHERITANCE_PARAMS });
+    setDepolParams({ ...DEFAULT_DEPOLITICIZATION });
     if (typeof window !== "undefined") {
       localStorage.removeItem(LS_KEY_PARAMS);
       localStorage.removeItem(LS_KEY_SCENARIO);
@@ -863,6 +868,10 @@ export default function SimulatorClient() {
             onChange={setInheritanceParams}
           />
           <WealthTaxMythsPanel />
+          <DepoliticizationPanel
+            params={depolParams}
+            onChange={setDepolParams}
+          />
         </div>
       )}
 
