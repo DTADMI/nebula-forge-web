@@ -13,6 +13,7 @@ import {
   CITIZEN_PROFILES,
   simulate,
   applySpectrum,
+  getDimensionValue,
   SPECTRUM_DIMENSIONS,
 } from "@/lib/simulator/engine";
 import { useI18n } from "@/lib/i18n";
@@ -30,6 +31,7 @@ const fmtB = (n: number) => (n >= 1000 ? `${(n / 1000).toFixed(1)}B` : `${n.toFi
 const fmtPct = (n: number) => `${n.toFixed(1)}%`;
 const fmtMoney = (n: number) =>
   n >= 1_000_000 ? `${(n / 1_000_000).toFixed(1)}M` : n >= 1000 ? `${(n / 1000).toFixed(0)}k` : `${n}`;
+const clamp = (v: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, v));
 
 function readLS<T>(key: string, fallback: T): T {
   if (typeof window === "undefined") return fallback;
@@ -170,7 +172,8 @@ function WealthBarChart({ deciles }: { deciles: SimOutput["deciles"] }) {
   const maxShare = Math.max(...deciles.map((d) => d.wealthShare));
   const h = 140; const barW = 24; const gap = 16; const w = deciles.length * (barW + gap);
   return (
-    <svg viewBox={`0 0 ${w} ${h + 30}`} className="w-full max-w-lg mx-auto" aria-label="Distribution de la richesse par décile" role="img">
+    <div className="overflow-x-auto -mx-2 px-2">
+    <svg viewBox={`0 0 ${w} ${h + 30}`} className="w-full max-w-lg mx-auto min-w-[360px]" aria-label="Distribution de la richesse par décile" role="img">
       <title>Distribution de la richesse par décile</title>
       <line x1={0} y1={18} x2={w} y2={18} stroke="#4b5563" strokeDasharray="4 2" strokeWidth={1} />
       <text x={2} y={16} fill="#6b7280" fontSize={8}>10%</text>
@@ -188,6 +191,7 @@ function WealthBarChart({ deciles }: { deciles: SimOutput["deciles"] }) {
         );
       })}
     </svg>
+    </div>
   );
 }
 
@@ -325,6 +329,15 @@ export default function SimulatorClient() {
     setActiveScenario("actuel");
     setSpectrumValue(val);
     setParams({ ...DEFAULT_PARAMS, ...spectrumParams, communismSpectrum: val } as SimParams);
+    // Bidirectional: also set nationalization services based on spectrum's collectiveOwnership dimension
+    const co = getDimensionValue("collectiveOwnership", val / 100);
+    const newSvc: Record<string, number> = {};
+    if (co > 0.15) newSvc.energy = Math.round(co * 100);
+    if (co > 0.25) newSvc.railways = Math.round((co - 0.15) * 120);
+    if (co > 0.30) newSvc.water = Math.round((co - 0.20) * 130);
+    if (co > 0.35) newSvc.transit = Math.round((co - 0.25) * 130);
+    if (co > 0.40) newSvc.hospitals = Math.round((co - 0.30) * 150);
+    setNationalizationServices(newSvc);
   }, []);
 
   const updateParam = useCallback(<K extends keyof SimParams>(key: K, val: SimParams[K]) => {
@@ -541,17 +554,18 @@ export default function SimulatorClient() {
                 ))}
               </div>
               <p className="text-xs text-gray-500 italic mt-2">{cr.profile.description}</p>
-              <div className="mt-2 space-y-1 text-xs text-gray-400">
+                <p className="text-xs text-gray-500 mt-2">{t("simulator.profilePreview").replace("{income}", fmtMoney(cr.profile.income)).replace("{wealth}", fmtMoney(cr.profile.netWorth))}</p>
+                <div className="mt-2 space-y-1 text-xs text-gray-400">
                 <p>Revenu brut : <span className="text-white font-mono">{fmtMoney(cr.profile.income)}$</span></p>
                 <p>Patrimoine : <span className="text-white font-mono">{fmtMoney(cr.profile.netWorth)}$</span></p>
               </div>
               <div className="mt-3 space-y-2 border-t border-gray-800 pt-3">
                 <h4 className="text-xs font-semibold text-gray-400 uppercase tracking-wide">{t("simulator.citizenResult")}</h4>
-                <Kpi label="Impôt revenu" value={`${fmtMoney(cr.incomeTax)}$`} delta={`${cr.effectiveTaxRate}% taux effectif`} color="blue" />
-                <Kpi label="Impôt fortune" value={cr.wealthTax > 0 ? `${fmtMoney(cr.wealthTax)}$` : "0$"} color="yellow" />
-                <Kpi label="UBI reçu" value={cr.ubiReceived > 0 ? `+${fmtMoney(cr.ubiReceived)}$` : t("simulator.ubiInactive")} color={cr.ubiReceived > 0 ? "green" : "red"} />
-                <Kpi label="Revenu NET" value={`${fmtMoney(cr.netDisposable)}$`} color="teal" />
-                {params.inheritanceTaxRate > 0 && <Kpi label="Succession estimée" value={`${fmtMoney(cr.inheritanceTaxLiability)}$`} color="purple" />}
+                <Kpi label={t("simulator.profileIncomeTax")} value={`${fmtMoney(cr.incomeTax)}$`} delta={`${cr.effectiveTaxRate}% ${t("simulator.profileEffectiveRate")}`} color="blue" tooltipId="effective-rate" />
+                <Kpi label={t("simulator.profileWealthTax")} value={cr.wealthTax > 0 ? `${fmtMoney(cr.wealthTax)}$` : "0$"} color="yellow" tooltipId="wealth-tax" />
+                <Kpi label={t("simulator.profileUBI")} value={cr.ubiReceived > 0 ? `+${fmtMoney(cr.ubiReceived)}$` : t("simulator.ubiInactive")} color={cr.ubiReceived > 0 ? "green" : "red"} tooltipId="ubi" />
+                <Kpi label={t("simulator.profileNet")} value={`${fmtMoney(cr.netDisposable)}$`} color="teal" tooltipId="purchasing-power" />
+                {params.inheritanceTaxRate > 0 && <Kpi label={t("simulator.profileInheritance")} value={`${fmtMoney(cr.inheritanceTaxLiability)}$`} color="purple" tooltipId="inheritance-tax" />}
               </div>
               {output.rentControlSavings > 0 && (
                 <p className="text-xs text-green-400 mt-2">
@@ -645,15 +659,18 @@ export default function SimulatorClient() {
                 )}
               </div>
               <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4 space-y-3">
-                <h3 className="text-sm font-semibold text-gray-300 mb-2">{t("simulator.customizeProfile")}</h3>
+                <div className="flex items-center gap-2 mb-1">
+                  <GlossaryTooltip term="decile"><h3 className="text-sm font-semibold text-gray-300">{t("simulator.customizeProfile")}</h3></GlossaryTooltip>
+                  <span className="text-[10px] text-gray-500">— {t("simulator.customizeProfileHint")}</span>
+                </div>
                 <div className="grid grid-cols-2 gap-2">
-                  <Slider label="Revenu brut" value={customProfile.income} min={0} max={2_000_000} step={1000} unit="$" onChange={(v) => setCustomProfile((p) => ({ ...p, income: v }))} />
-                  <Slider label="Patrimoine net" value={customProfile.netWorth} min={0} max={50_000_000} step={5000} unit="$" onChange={(v) => setCustomProfile((p) => ({ ...p, netWorth: v }))} />
-                  <Slider label="Âge" value={customProfile.age} min={18} max={100} step={1} onChange={(v) => setCustomProfile((p) => ({ ...p, age: v }))} />
-                  <Slider label="Pers. à charge" value={customProfile.dependents} min={0} max={8} step={1} onChange={(v) => setCustomProfile((p) => ({ ...p, dependents: v }))} />
-                  <Slider label="Résidence" value={customProfile.primaryResidence} min={0} max={10_000_000} step={10000} unit="$" onChange={(v) => setCustomProfile((p) => ({ ...p, primaryResidence: v }))} />
-                  <Slider label="REER/CELI" value={customProfile.rrspTfsa} min={0} max={2_000_000} step={5000} unit="$" onChange={(v) => setCustomProfile((p) => ({ ...p, rrspTfsa: v }))} />
-                  <Slider label="% Offshore" value={customProfile.offshorePct} min={0} max={100} step={1} unit="%" onChange={(v) => setCustomProfile((p) => ({ ...p, offshorePct: v }))} />
+                  <Slider label={t("simulator.profileIncome")} value={customProfile.income} min={0} max={2_000_000} step={1000} unit="$" onChange={(v) => setCustomProfile((p) => ({ ...p, income: v }))} tooltipId="gross-income" />
+                  <Slider label={t("simulator.profileNetWorth")} value={customProfile.netWorth} min={0} max={50_000_000} step={5000} unit="$" onChange={(v) => setCustomProfile((p) => ({ ...p, netWorth: v }))} tooltipId="wealth-concentration" />
+                  <Slider label={t("simulator.profileAge")} value={customProfile.age} min={18} max={100} step={1} onChange={(v) => setCustomProfile((p) => ({ ...p, age: v }))} />
+                  <Slider label={t("simulator.profileDeps")} value={customProfile.dependents} min={0} max={8} step={1} onChange={(v) => setCustomProfile((p) => ({ ...p, dependents: v }))} />
+                  <Slider label={t("simulator.profileResidence")} value={customProfile.primaryResidence} min={0} max={10_000_000} step={10000} unit="$" onChange={(v) => setCustomProfile((p) => ({ ...p, primaryResidence: v }))} />
+                  <Slider label={t("simulator.profileRRSP")} value={customProfile.rrspTfsa} min={0} max={2_000_000} step={5000} unit="$" onChange={(v) => setCustomProfile((p) => ({ ...p, rrspTfsa: v }))} />
+                  <Slider label={t("simulator.profileOffshore")} value={customProfile.offshorePct} min={0} max={100} step={1} unit="%" onChange={(v) => setCustomProfile((p) => ({ ...p, offshorePct: v }))} tooltipId="tax-haven" />
                 </div>
                 <p className="text-xs text-gray-500 italic">{t("simulator.customNote")}</p>
                 <button onClick={() => {
@@ -664,6 +681,7 @@ export default function SimulatorClient() {
                 className="w-full py-2 bg-blue-600 hover:bg-blue-500 text-white text-sm rounded-lg font-medium transition-colors">
                   {t("simulator.applyProfile")}
                 </button>
+                <p className="text-[10px] text-gray-600 text-center -mt-1">{t("simulator.applyProfileHint")}</p>
               </div>
             </div>
           </div>
@@ -671,7 +689,17 @@ export default function SimulatorClient() {
           {/* ── PANEL NATIONALISATIONS ÉTENDU ── */}
           <NationalizationPanel
             activeServices={nationalizationServices}
-            onChange={setNationalizationServices}
+            onChange={(svc) => {
+              setNationalizationServices(svc);
+              // Bidirectional binding: estimate spectrum from nationalization intensity
+              const activeCount = Object.values(svc).filter((v) => v > 0).length;
+              if (activeCount > 0) {
+                const avgShare = Object.values(svc).reduce((a, b) => a + b, 0) / Math.max(1, Object.keys(svc).length);
+                const estSpectrum = Math.round(35 + (avgShare / 100) * 50 + activeCount * 3);
+                setSpectrumValue(clamp(estSpectrum, 20, 90));
+                setActiveScenario("actuel");
+              }
+            }}
           />
 
           {/* ── IMMIGRATION ── */}
