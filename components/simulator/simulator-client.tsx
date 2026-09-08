@@ -203,17 +203,17 @@ function WealthBarChart({ deciles }: { deciles: SimOutput["deciles"] }) {
 // GINI – BARRES
 // ──────────────────────────────────────────
 
-function GiniChart({ before, after }: { before: number; after: number }) {
+function GiniChart({ before, after, t }: { before: number; after: number; t: (k: string) => string }) {
   return (
     <div className="flex items-end justify-center gap-8 h-36" role="img" aria-label={`Gini avant: ${before.toFixed(3)}, après: ${after.toFixed(3)}`}>
       <div className="text-center">
         <div className="w-14 bg-red-600/70 rounded-t-md mx-auto transition-all" style={{ height: `${Math.min(100, before * 180)}px` }} />
-        <p className="text-xs text-gray-400 mt-1">Avant</p>
+        <p className="text-xs text-gray-400 mt-1">{t("simulator.before")}</p>
         <p className="text-lg font-bold text-red-400">{before.toFixed(3)}</p>
       </div>
       <div className="text-center">
         <div className="w-14 bg-green-600/70 rounded-t-md mx-auto transition-all" style={{ height: `${Math.min(100, after * 180)}px` }} />
-        <p className="text-xs text-gray-400 mt-1">Après</p>
+        <p className="text-xs text-gray-400 mt-1">{t("simulator.after")}</p>
         <p className="text-lg font-bold text-green-400">{after.toFixed(3)}</p>
       </div>
     </div>
@@ -448,7 +448,7 @@ export default function SimulatorClient() {
 
   // ── Couleurs du spectre ──
   const spectrumGradient = `linear-gradient(to right, #dc2626 ${Math.max(0, spectrumValue - 10)}%, #f59e0b ${spectrumValue}%, #22c55e ${Math.min(100, spectrumValue + 10)}%)`;
-  const spectrumLabel = spectrumValue <= 20 ? "Ultra-capitaliste" : spectrumValue <= 40 ? "Libéral" : spectrumValue <= 60 ? "Social-démocrate" : spectrumValue <= 80 ? "Socialiste" : "Communiste";
+  const spectrumLabel = spectrumValue <= 20 ? t("simulator.spectrumUltraCapitalist") : spectrumValue <= 40 ? t("simulator.spectrumLiberal") : spectrumValue <= 60 ? t("simulator.spectrumSocialDemocrat") : spectrumValue <= 80 ? t("simulator.spectrumSocialist") : t("simulator.spectrumCommunist");
 
   // ── RENDU ────────────────────────────────────────
 
@@ -459,10 +459,10 @@ export default function SimulatorClient() {
         <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2">
           <div>
             <h2 className="text-sm font-semibold text-gray-300 flex items-center gap-2">
-              <GlossaryTooltip term="communism">Spectre économique</GlossaryTooltip>
+              <GlossaryTooltip term="communism">{t("simulator.spectrumTitle")}</GlossaryTooltip>
             </h2>
             <p className="text-xs text-gray-500 mt-0.5">
-              Positionnez le curseur pour explorer les modèles économiques — du capitalisme pur au communisme intégral.
+              {t("simulator.spectrumHint")}
             </p>
           </div>
           <span className="text-sm font-bold tabular-nums" style={{ color: spectrumValue <= 40 ? "#f87171" : spectrumValue <= 60 ? "#fbbf24" : "#4ade80" }}>
@@ -531,7 +531,7 @@ export default function SimulatorClient() {
       {/* ── SCÉNARIOS (bookmarks uniquement, plus subtils) ── */}
       <section className="flex flex-wrap items-center justify-between gap-2">
         <div className="flex flex-wrap items-center gap-1.5">
-          <span className="text-[10px] text-gray-500 uppercase tracking-wider mr-1">Préréglages :</span>
+          <span className="text-[10px] text-gray-500 uppercase tracking-wider mr-1">{t("simulator.presets")}</span>
           {SCENARIOS.map((s) => (
             <button key={s.name} onClick={() => applyScenario(s.name)}
               className={`px-2 py-1 rounded-full text-[11px] font-medium transition-colors ${
@@ -543,8 +543,8 @@ export default function SimulatorClient() {
         </div>
         <button onClick={resetToDefaults}
           className="px-2.5 py-1 rounded-full text-[11px] font-medium bg-gray-800/50 text-gray-400 hover:text-gray-200 border border-gray-700/50 transition-colors"
-          title="Réinitialiser tous les paramètres">
-          ↺ Réinitialiser
+          title={t("simulator.resetTitle")}>
+          ↺ {t("simulator.reset")}
         </button>
       </section>
       {activeScenario !== "actuel" && (
@@ -598,7 +598,7 @@ export default function SimulatorClient() {
             </div>
             <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4">
               <h3 className="text-sm font-semibold text-gray-300 mb-4"><GlossaryTooltip term="gini">{t("simulator.gini")}</GlossaryTooltip></h3>
-              <GiniChart before={output.giniBefore} after={output.giniAfter} />
+              <GiniChart before={output.giniBefore} after={output.giniAfter} t={t} />
               <p className="text-xs text-center text-gray-500 mt-4">{t("simulator.giniCaption")}</p>
             </div>
           </section>

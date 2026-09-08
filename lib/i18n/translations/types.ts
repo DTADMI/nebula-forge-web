@@ -775,6 +775,18 @@ export interface SimulatorTranslations {
   giniDelta: string;
   unitLegend: string;
   spectrumNote: string;
+  presets: string;
+  before: string;
+  after: string;
+  reset: string;
+  resetTitle: string;
+  spectrumTitle: string;
+  spectrumHint: string;
+  spectrumUltraCapitalist: string;
+  spectrumLiberal: string;
+  spectrumSocialDemocrat: string;
+  spectrumSocialist: string;
+  spectrumCommunist: string;
   wtmPanel: string;
   wtmSubtitle: string;
   wtmMyths: string;
