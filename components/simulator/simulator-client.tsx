@@ -67,6 +67,7 @@ import { DEFAULT_ORGANIZED_CRIME } from "@/lib/simulator/organized-crime";
 import type { OrganizedCrimeParams } from "@/lib/simulator/organized-crime";
 import type { CrimeAndPrecarityParams } from "@/lib/simulator/crime-precarity";
 import type { LinguisticDiversityParams } from "@/lib/simulator/linguistic-diversity";
+import WealthTaxMythsPanel from "@/components/simulator/wealth-tax-myths-panel";
 
 function Kpi({ label, value, delta, color = "blue", tooltipId: termId }: {
   label: string; value: string; delta?: string; color?: string; tooltipId?: string;
@@ -281,15 +282,15 @@ function IncomeBracketEditor({ brackets, onChange }: { brackets: IncomeTaxBracke
 
 function ComparisonTable({ output, baseline, t }: { output: SimOutput; baseline: SimOutput; t: (k: string) => string }) {
   const rows = [
-    { label: t("simulator.giniAfter"), sim: output.giniAfter.toFixed(3), base: baseline.giniAfter.toFixed(3), lower: true },
-    { label: t("simulator.top1"), sim: output.top1PctWealth.toFixed(1) + "%", base: baseline.top1PctWealth.toFixed(1) + "%", lower: true },
-    { label: t("simulator.taxRevenue"), sim: fmtB(output.totalTaxRevenue) + "$", base: fmtB(baseline.totalTaxRevenue) + "$", lower: false },
-    { label: t("simulator.budgetBalance"), sim: fmtB(output.budgetBalance) + "$", base: fmtB(baseline.budgetBalance) + "$", lower: false },
-    { label: t("simulator.povertyRate"), sim: output.povertyRate.toFixed(1) + "%", base: baseline.povertyRate.toFixed(1) + "%", lower: true },
-    { label: t("simulator.ubiCost"), sim: fmtB(output.ubiCost) + "$", base: fmtB(baseline.ubiCost) + "$", lower: false },
-    { label: t("simulator.capitalFlight"), sim: fmtB(output.capitalFlightLoss) + "$", base: fmtB(baseline.capitalFlightLoss) + "$", lower: true },
-    { label: t("simulator.socialSpending"), sim: fmtB(output.socialSpending) + "$", base: fmtB(baseline.socialSpending) + "$", lower: false },
-    { label: t("simulator.giniDelta"), sim: (output.giniAfter - baseline.giniAfter).toFixed(3), base: "\u2014", lower: true },
+    { label: t("simulator.giniAfter"), sim: output.giniAfter.toFixed(3), base: baseline.giniAfter.toFixed(3), lower: true, tooltip: "gini" },
+    { label: t("simulator.top1"), sim: output.top1PctWealth.toFixed(1) + "%", base: baseline.top1PctWealth.toFixed(1) + "%", lower: true, tooltip: "top-one-pct" },
+    { label: t("simulator.taxRevenue"), sim: fmtB(output.totalTaxRevenue) + "$", base: fmtB(baseline.totalTaxRevenue) + "$", lower: false, tooltip: "tax-revenue" },
+    { label: t("simulator.budgetBalance"), sim: fmtB(output.budgetBalance) + "$", base: fmtB(baseline.budgetBalance) + "$", lower: false, tooltip: "budget-balance" },
+    { label: t("simulator.povertyRate"), sim: output.povertyRate.toFixed(1) + "%", base: baseline.povertyRate.toFixed(1) + "%", lower: true, tooltip: "poverty-rate" },
+    { label: t("simulator.ubiCost"), sim: fmtB(output.ubiCost) + "$", base: fmtB(baseline.ubiCost) + "$", lower: false, tooltip: "ubi" },
+    { label: t("simulator.capitalFlight"), sim: fmtB(output.capitalFlightLoss) + "$", base: fmtB(baseline.capitalFlightLoss) + "$", lower: true, tooltip: "capital-flight" },
+    { label: t("simulator.socialSpending"), sim: fmtB(output.socialSpending) + "$", base: fmtB(baseline.socialSpending) + "$", lower: false, tooltip: "social-spending" },
+    { label: t("simulator.giniDelta"), sim: (output.giniAfter - baseline.giniAfter).toFixed(3), base: "\u2014", lower: true, tooltip: "gini" },
   ];
   return (
     <div className="overflow-x-auto">
@@ -312,7 +313,9 @@ function ComparisonTable({ output, baseline, t }: { output: SimOutput; baseline:
             const isZero = Math.abs(deltaNum) < 0.01;
             return (
               <tr key={i} className="border-b border-gray-800/50 hover:bg-gray-800/20">
-                <td className="py-1.5 text-gray-400">{r.label}</td>
+                <td className="py-1.5 text-gray-400">
+                  {r.tooltip ? <GlossaryTooltip term={r.tooltip}>{r.label}</GlossaryTooltip> : r.label}
+                </td>
                 <td className="py-1.5 text-right text-white font-mono">{r.sim}</td>
                 <td className="py-1.5 text-right text-gray-500 font-mono">{r.base}</td>
                 <td className={`py-1.5 text-right font-mono ${delta === "\u2014" || isZero ? "text-gray-500" : improvement ? "text-green-400" : "text-red-400"}`}>
@@ -859,6 +862,7 @@ export default function SimulatorClient() {
             params={inheritanceParams}
             onChange={setInheritanceParams}
           />
+          <WealthTaxMythsPanel />
         </div>
       )}
 
@@ -884,6 +888,9 @@ export default function SimulatorClient() {
             <strong>{t("simulator.unitLegend")}</strong>
           </GlossaryTooltip>
           : G$ = milliard de dollars · B$ = billion (milliard de milliards) · k$ = millier · Mt = mégatonne · Δ = variation
+        </p>
+        <p className="text-[10px] text-gray-600 mt-1">
+          {t("simulator.spectrumNote")}
         </p>
       </footer>
     </div>
