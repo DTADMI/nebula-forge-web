@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { simulateWorkerExploitation, EXPLOITATION_STATS, type WorkerExploitationOutput, DEFAULT_WORKER_EXPLOITATION } from "@/lib/simulator/worker-exploitation";
 import { useI18n } from "@/lib/i18n";
+import GlossaryTooltip from "@/components/ui/glossary-tooltip";
 
 const fmtB = (n: number) => (n >= 1000 ? `${(n / 1000).toFixed(1)}B` : `${n.toFixed(1)}G`);
 const fmtK = (n: number) => `${n.toFixed(0)}k`;
@@ -49,7 +50,7 @@ export default function WorkerExploitationPanel({ params, onChange }: WorkerPane
         <div className="flex items-center gap-2">
           <span className="text-lg">🤝</span>
           <div>
-            <h3 className="text-sm font-semibold text-gray-300">{t("simulator.workerPanel")}</h3>
+            <h3 className="text-sm font-semibold text-gray-300"><GlossaryTooltip term="labor-exploitation">{t("simulator.workerPanel")}</GlossaryTooltip></h3>
             <p className="text-xs text-gray-500">{t("simulator.workerSubtitle")}</p>
           </div>
         </div>
@@ -59,7 +60,7 @@ export default function WorkerExploitationPanel({ params, onChange }: WorkerPane
       {expanded && (
         <div className="px-4 pb-4 space-y-4">
           {/* Impact summary */}
-          <div className="grid grid-cols-3 gap-2">
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
             <div className="bg-red-900/30 rounded-lg p-2 text-center">
               <p className="text-[10px] text-gray-400">{t("simulator.workerTheft")}</p>
               <p className="text-sm font-bold text-green-300">{fmtB(output.wageTheftEliminated)}</p>

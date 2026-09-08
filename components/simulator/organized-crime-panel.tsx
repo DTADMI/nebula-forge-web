@@ -7,6 +7,7 @@ import {
 } from "@/lib/simulator/organized-crime";
 import type { OrganizedCrimeParams, StrategyPhase } from "@/lib/simulator/organized-crime";
 import { useI18n } from "@/lib/i18n";
+import GlossaryTooltip from "@/components/ui/glossary-tooltip";
 
 const fmtPct = (n: number) => `${n.toFixed(0)}%`;
 const fmtG = (n: number) => `+${n.toFixed(1)}G$`;
@@ -112,7 +113,7 @@ export default function OrganizedCrimePanel({ params, onChange }: OrganizedCrime
           <span className="text-lg">🏴</span>
           <div>
             <h3 className="text-sm font-semibold text-gray-300">
-              {t("simulator.orgCrimePanel")}
+              <GlossaryTooltip term="organized-crime">{t("simulator.orgCrimePanel")}</GlossaryTooltip>
             </h3>
             <p className="text-xs text-gray-500">
               {anyPhaseActive

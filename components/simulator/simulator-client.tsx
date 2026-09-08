@@ -276,6 +276,59 @@ function IncomeBracketEditor({ brackets, onChange }: { brackets: IncomeTaxBracke
 }
 
 // ──────────────────────────────────────────
+// TABLEAU DE COMPARAISON — Sim vs Baseline
+// ──────────────────────────────────────────
+
+function ComparisonTable({ output, baseline, t }: { output: SimOutput; baseline: SimOutput; t: (k: string) => string }) {
+  const rows = [
+    { label: t("simulator.giniAfter"), sim: output.giniAfter.toFixed(3), base: baseline.giniAfter.toFixed(3), lower: true },
+    { label: t("simulator.top1"), sim: output.top1PctWealth.toFixed(1) + "%", base: baseline.top1PctWealth.toFixed(1) + "%", lower: true },
+    { label: t("simulator.taxRevenue"), sim: fmtB(output.totalTaxRevenue) + "$", base: fmtB(baseline.totalTaxRevenue) + "$", lower: false },
+    { label: t("simulator.budgetBalance"), sim: fmtB(output.budgetBalance) + "$", base: fmtB(baseline.budgetBalance) + "$", lower: false },
+    { label: t("simulator.povertyRate"), sim: output.povertyRate.toFixed(1) + "%", base: baseline.povertyRate.toFixed(1) + "%", lower: true },
+    { label: t("simulator.ubiCost"), sim: fmtB(output.ubiCost) + "$", base: fmtB(baseline.ubiCost) + "$", lower: false },
+    { label: t("simulator.capitalFlight"), sim: fmtB(output.capitalFlightLoss) + "$", base: fmtB(baseline.capitalFlightLoss) + "$", lower: true },
+    { label: t("simulator.socialSpending"), sim: fmtB(output.socialSpending) + "$", base: fmtB(baseline.socialSpending) + "$", lower: false },
+    { label: t("simulator.giniDelta"), sim: (output.giniAfter - baseline.giniAfter).toFixed(3), base: "\u2014", lower: true },
+  ];
+  return (
+    <div className="overflow-x-auto">
+      <table className="w-full text-xs">
+        <thead>
+          <tr className="border-b border-gray-700 text-gray-400">
+            <th className="text-left py-2 font-medium">{t("simulator.compareMetric")}</th>
+            <th className="text-right py-2 font-medium">{t("simulator.compareSim")}</th>
+            <th className="text-right py-2 font-medium">{t("simulator.compareBaseline")}</th>
+            <th className="text-right py-2 font-medium">\u0394</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r, i) => {
+            const simN = parseFloat(r.sim);
+            const baseN = parseFloat(r.base);
+            const delta = isNaN(simN) || isNaN(baseN) ? "\u2014" : (simN - baseN).toFixed(1);
+            const deltaNum = typeof delta === "string" && delta !== "\u2014" ? parseFloat(delta) : 0;
+            const improvement = r.lower ? (deltaNum < 0) : (deltaNum > 0);
+            const isZero = Math.abs(deltaNum) < 0.01;
+            return (
+              <tr key={i} className="border-b border-gray-800/50 hover:bg-gray-800/20">
+                <td className="py-1.5 text-gray-400">{r.label}</td>
+                <td className="py-1.5 text-right text-white font-mono">{r.sim}</td>
+                <td className="py-1.5 text-right text-gray-500 font-mono">{r.base}</td>
+                <td className={`py-1.5 text-right font-mono ${delta === "\u2014" || isZero ? "text-gray-500" : improvement ? "text-green-400" : "text-red-400"}`}>
+                  {delta === "\u2014" ? "\u2014" : isZero ? "=" + delta : improvement ? "\u2193" + delta : "\u2191" + delta.replace("-", "")}
+                </td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+      <p className="text-[10px] text-gray-600 mt-2 italic">{t("simulator.compareNote")}</p>
+    </div>
+  );
+}
+
+// ──────────────────────────────────────────
 // COMPOSANT PRINCIPAL
 // ──────────────────────────────────────────
 
@@ -303,7 +356,7 @@ export default function SimulatorClient() {
     const s = SCENARIOS.find((sc) => sc.name === readLS<ScenarioName>(LS_KEY_SCENARIO, "actuel"));
     return s?.spectrumValue ?? 20;
   });
-  const [mode, setMode] = useState<"overview" | "advanced">(() => readLS<"overview" | "advanced">(LS_KEY_MODE, "overview"));
+  const [mode, setMode] = useState<"overview" | "advanced" | "compare">(() => readLS<"overview" | "advanced" | "compare">(LS_KEY_MODE, "overview"));
   const [customProfile, setCustomProfile] = useState<CitizenProfile>(() => readLS<CitizenProfile>(LS_KEY_PROFILE, { ...CITIZEN_PROFILES.find((p) => p.id === "custom")! }));
 
   // Persist state to localStorage on change
@@ -482,6 +535,10 @@ export default function SimulatorClient() {
         <button onClick={() => setMode("advanced")}
           className={`px-4 py-1.5 text-sm font-medium rounded-t-lg transition-colors ${mode === "advanced" ? "bg-gray-800 text-white" : "text-gray-400 hover:text-gray-200"}`}>
           {t("simulator.advanced")}
+        </button>
+        <button onClick={() => setMode("compare")}
+          className={`px-4 py-1.5 text-sm font-medium rounded-t-lg transition-colors ${mode === "compare" ? "bg-gray-800 text-white" : "text-gray-400 hover:text-gray-200"}`}>
+          📊 {t("simulator.compare")}
         </button>
       </div>
 
@@ -768,6 +825,19 @@ export default function SimulatorClient() {
             params={inheritanceParams}
             onChange={setInheritanceParams}
           />
+        </div>
+      )}
+
+      {/* ═══════════════════════ MODE COMPARAISON ═══════════════════════ */}
+      {mode === "compare" && (
+        <div className="space-y-4">
+          <div className="bg-gray-900/50 rounded-xl border border-gray-800 overflow-hidden">
+            <div className="h-0.5 bg-gradient-to-r from-cyan-500 to-purple-500" />
+            <div className="p-4">
+              <h2 className="text-sm font-semibold text-gray-300 mb-4">{t("simulator.compareTitle")}</h2>
+              <ComparisonTable output={output} baseline={baseline} t={t} />
+            </div>
+          </div>
         </div>
       )}
 

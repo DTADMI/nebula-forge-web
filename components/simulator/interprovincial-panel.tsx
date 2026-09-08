@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { simulateInterprovincial, type InterprovincialOutput, DEFAULT_INTERPROVINCIAL } from "@/lib/simulator/interprovincial";
 import { useI18n } from "@/lib/i18n";
+import GlossaryTooltip from "@/components/ui/glossary-tooltip";
 
 const fmtB = (n: number) => (n >= 1000 ? `${(n / 1000).toFixed(1)}B` : `${n.toFixed(1)}G`);
 const fmtK = (n: number) => `${n.toFixed(0)}k`;
@@ -52,7 +53,7 @@ export default function InterprovincialPanel({ params, onChange }: Interprovinci
         <div className="flex items-center gap-2">
           <span className="text-lg">🤝</span>
           <div>
-            <h3 className="text-sm font-semibold text-gray-300">{t("simulator.interprovPanel")}</h3>
+            <h3 className="text-sm font-semibold text-gray-300"><GlossaryTooltip term="interprovincial-trade">{t("simulator.interprovPanel")}</GlossaryTooltip></h3>
             <p className="text-xs text-gray-500">
               {activeCount > 0 ? t("simulator.interprovActiveCount").replace("{count}", String(activeCount)) : t("simulator.interprovInactive")}
             </p>
@@ -64,7 +65,7 @@ export default function InterprovincialPanel({ params, onChange }: Interprovinci
       {expanded && (
         <div className="px-4 pb-4 space-y-4">
           {activeCount > 0 && (
-            <div className="grid grid-cols-3 gap-2">
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
               <div className="bg-green-900/30 rounded-lg p-2 text-center">
                 <p className="text-[10px] text-gray-400">{t("simulator.interprovGDP")}</p>
                 <p className="text-sm font-bold text-green-300">+{fmtB(output.gdpBoost)}</p>

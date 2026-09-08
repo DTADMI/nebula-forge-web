@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { simulateCrimeAndPrecarity, CRIME_MYTHS } from "@/lib/simulator/crime-precarity";
 import type { CrimeAndPrecarityParams } from "@/lib/simulator/crime-precarity";
 import { useI18n } from "@/lib/i18n";
+import GlossaryTooltip from "@/components/ui/glossary-tooltip";
 
 const fmtK = (n: number) => `${n.toFixed(0)}k`;
 const fmtPct = (n: number) => `${n.toFixed(1)}%`;
@@ -59,7 +60,7 @@ export default function CrimeAndPrecarityPanel({ params, onChange }: CrimePanelP
         <div className="flex items-center gap-2">
           <span className="text-lg">⚖️</span>
           <div>
-            <h3 className="text-sm font-semibold text-gray-300">{t("simulator.crimePanel")}</h3>
+            <h3 className="text-sm font-semibold text-gray-300"><GlossaryTooltip term="restorative-justice">{t("simulator.crimePanel")}</GlossaryTooltip></h3>
             <p className="text-xs text-gray-500">
               {activeCount > 0 ? t("simulator.crimeActiveCount").replace("{count}", String(activeCount)) : t("simulator.crimeInactive")}
             </p>
@@ -70,7 +71,7 @@ export default function CrimeAndPrecarityPanel({ params, onChange }: CrimePanelP
       {expanded && (
         <div className="px-4 pb-4 space-y-4">
           {activeCount > 0 && (
-            <div className="grid grid-cols-3 gap-2">
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
               <div className="bg-green-900/30 rounded-lg p-2 text-center"><p className="text-[10px] text-gray-400">{t("simulator.crimeBudget")}</p><p className="text-sm font-bold text-green-300">{output.policeBudgetFreed} G$</p></div>
               <div className="bg-blue-900/30 rounded-lg p-2 text-center"><p className="text-[10px] text-gray-400">{t("simulator.crimeIncarcRed")}</p><p className="text-sm font-bold text-blue-300">{fmtK(output.incarcerationReduction)}</p></div>
               <div className="bg-purple-900/30 rounded-lg p-2 text-center"><p className="text-[10px] text-gray-400">{t("simulator.crimeScore")}</p><p className="text-sm font-bold text-purple-300">{fmtPct(output.justiceReformScore)}</p></div>

@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { simulateMediaDemocracy, MEDIA_MYTHS } from "@/lib/simulator/media-democracy";
 import type { MediaDemocracyParams } from "@/lib/simulator/media-democracy";
 import { useI18n } from "@/lib/i18n";
+import GlossaryTooltip from "@/components/ui/glossary-tooltip";
 
 const fmtK = (n: number) => `${n.toFixed(0)}k`;
 const fmtPct = (n: number) => `${n.toFixed(1)}%`;
@@ -37,13 +38,13 @@ export default function MediaDemocracyPanel({ params, onChange }: MediaDemocracy
   return (
     <div className="bg-gray-900/50 rounded-xl border border-gray-800 overflow-hidden max-w-full">
       <button onClick={() => setExpanded(!expanded)} className="w-full p-4 flex items-center justify-between hover:bg-gray-800/30 transition-colors text-left">
-        <div className="flex items-center gap-2"><span className="text-lg">📰</span><div><h3 className="text-sm font-semibold text-gray-300">{t("simulator.mediaPanel")}</h3><p className="text-xs text-gray-500">{activeCount > 0 ? t("simulator.mediaActive").replace("{count}", String(activeCount)) : t("simulator.mediaInactive")}</p></div></div>
+        <div className="flex items-center gap-2"><span className="text-lg">📰</span><div><h3 className="text-sm font-semibold text-gray-300"><GlossaryTooltip term="media-concentration">{t("simulator.mediaPanel")}</GlossaryTooltip></h3><p className="text-xs text-gray-500">{activeCount > 0 ? t("simulator.mediaActive").replace("{count}", String(activeCount)) : t("simulator.mediaInactive")}</p></div></div>
         <span className={`text-gray-500 transition-transform ${expanded ? "rotate-90" : ""}`}>▶</span>
       </button>
       {expanded && (
         <div className="px-4 pb-4 space-y-4">
           {activeCount > 0 && (
-            <div className="grid grid-cols-3 gap-2">
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
               <div className="bg-green-900/30 rounded-lg p-2 text-center"><p className="text-[10px] text-gray-400">{t("simulator.mediaTrust")}</p><p className="text-sm font-bold text-green-300">{fmtPct(output.mediaTrustIndex)}</p></div>
               <div className="bg-blue-900/30 rounded-lg p-2 text-center"><p className="text-[10px] text-gray-400">{t("simulator.mediaJournalists")}</p><p className="text-sm font-bold text-blue-300">{fmtK(output.journalistsFunded)}</p></div>
               <div className="bg-purple-900/30 rounded-lg p-2 text-center"><p className="text-[10px] text-gray-400">{t("simulator.mediaScore")}</p><p className="text-sm font-bold text-purple-300">{fmtPct(output.democraticAccountabilityScore)}</p></div>

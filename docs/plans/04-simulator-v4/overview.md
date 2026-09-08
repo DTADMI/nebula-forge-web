@@ -2,8 +2,8 @@
 
 **Owner:** Darker <NF>
 **Created:** 2026-07-21
-**Updated:** 2026-07-21
-**Status:** in-progress — Phase 01 active
+**Updated:** 2026-07-24
+**Status:** complete — All 17 phases delivered + 2 bonus phases
 
 ## Scope
 
@@ -75,22 +75,30 @@
 
 ## Phases (17 total)
 
-| # | Phase | Files | Est. |
-|---|-------|-------|------|
-| 01 | Glossary system + <GlossaryTooltip> component | 3-4 | Medium |
-| 02 | Glossary i18n keys EN+FR (~90 terms) | 2 | Large |
-| 03 | Tooltips on all existing KPI cards, sliders, graphs | 1-2 | Medium |
-| 04 | Communism spectrum sliders + new engine parameters | 2-3 | Large |
-| 05 | Nationalized public services engine module (13 services) | 3-4 | Large |
-| 06 | Public services UI (toggles, sliders, impact visualization) | 2-3 | Large |
-| 07 | Immigration debunking module (engine + UI) | 2-3 | Large |
-| 08 | Worker exploitation & modern slavery module (engine + UI) | 2-3 | Large |
-| 09 | Agriculture & food sovereignty module (engine + UI) | 2-3 | Large |
-| 10 | Ecology & green transition module (energy, water, ethical AI) | 2-3 | Large |
-| 11 | Digital sovereignty & tech independence module | 2-3 | Large |
-| 12 | Interprovincial partnerships module | 2-3 | Large |
-| 13 | Visual upgrades: colors, gradients, graphs | 2-3 | Medium |
-| 14 | IHM/accessibility/compliance audit + fixes | 2-3 | Large |
-| 15 | Blog post update with all new features | 1-2 | Small |
-| 16 | Tests for all new modules | 3-4 | Large |
-| 17 | Final polish, lint, typecheck, build, deploy | 0 (validation) | Medium |
+| # | Phase | Files | Est. | Status |
+|---|-------|-------|------|--------|
+| 01 | Glossary system + &lt;GlossaryTooltip&gt; component | 3-4 | Medium | ✅ Complete |
+| 02 | Glossary i18n keys EN+FR (~100 terms) | 2 | Large | ✅ Complete |
+| 03 | Tooltips on all existing KPI cards, sliders, graphs | 1-2 | Medium | ✅ Complete |
+| 04 | Communism spectrum sliders + new engine parameters | 2-3 | Large | ✅ Complete |
+| 05 | Nationalized public services engine module (13 services) | 3-4 | Large | ✅ Complete |
+| 06 | Public services UI (toggles, sliders, impact visualization) | 2-3 | Large | ✅ Complete |
+| 07 | Immigration debunking module (engine + UI) | 2-3 | Large | ✅ Complete |
+| 08 | Worker exploitation & modern slavery module (engine + UI) | 2-3 | Large | ✅ Complete |
+| 09 | Agriculture & food sovereignty module (engine + UI) | 2-3 | Large | ✅ Complete |
+| 10 | Ecology & green transition module (energy, water, ethical AI) | 2-3 | Large | ✅ Complete |
+| 11 | Digital sovereignty & tech independence module | 2-3 | Large | ✅ Complete |
+| 12 | Interprovincial partnerships module | 2-3 | Large | ✅ Complete |
+| 13 | Visual upgrades: colors, gradients, graphs | 2-3 | Medium | ✅ Complete |
+| 14 | IHM/accessibility/compliance audit + fixes | 2-3 | Large | ✅ Complete |
+| 15 | Blog post update with all new features | 1-2 | Small | ✅ Complete |
+| 16 | Tests for all new modules | 3-4 | Large | ✅ Complete (128 tests) |
+| 17 | Final polish, lint, typecheck, build, deploy | 0 (validation) | Medium | ✅ Complete |
+| 18 | Crime & precarity + Linguistic diversity | 4-5 | Large | ✅ Complete (bonus) |
+| 19 | Media concentration & democracy | 2-3 | Large | ✅ Complete (bonus) |
+| 20 | Organized crime module (4-phase, risk model) | 4-5 | Large | ✅ Complete (bonus) |
+| 21 | Restorative justice + prison cost savings | 2-3 | Medium | ✅ Complete (bonus) |
+| 22 | Inheritance/succession tax simulation | 2-3 | Medium | ✅ Complete (bonus) |
+| 23 | Spectrum↔nationalizations bidirectional binding | 1 | Small | ✅ Complete (bonus) |
+| 24 | Effects comparison panel (sim vs baseline) | 1 | Small | ✅ Complete (bonus) |
+| 25 | Mobile-responsive audit + gradient headers | 2 | Medium | ✅ Complete (bonus) |

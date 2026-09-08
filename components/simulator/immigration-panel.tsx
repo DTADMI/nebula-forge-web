@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { simulateImmigration, IMMIGRATION_MYTHS, type ImmigrationOutput, DEFAULT_IMMIGRATION } from "@/lib/simulator/immigration";
 import { useI18n } from "@/lib/i18n";
+import GlossaryTooltip from "@/components/ui/glossary-tooltip";
 
 const fmtB = (n: number) => (n >= 1000 ? `${(n / 1000).toFixed(1)}B` : `${n.toFixed(1)}G`);
 
@@ -47,7 +48,7 @@ export default function ImmigrationPanel({ params, onChange }: ImmigrationPanelP
         <div className="flex items-center gap-2">
           <span className="text-lg">🌍</span>
           <div>
-            <h3 className="text-sm font-semibold text-gray-300">{t("simulator.immigrationPanel")}</h3>
+            <h3 className="text-sm font-semibold text-gray-300"><GlossaryTooltip term="immigration-economic">{t("simulator.immigrationPanel")}</GlossaryTooltip></h3>
             <p className="text-xs text-gray-500">{t("simulator.immigrationSubtitle")}</p>
           </div>
         </div>
@@ -57,7 +58,7 @@ export default function ImmigrationPanel({ params, onChange }: ImmigrationPanelP
       {expanded && (
         <div className="px-4 pb-4 space-y-4">
           {/* Impact summary */}
-          <div className="grid grid-cols-3 gap-2">
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
             <div className="bg-green-900/30 rounded-lg p-2 text-center">
               <p className="text-[10px] text-gray-400">{t("simulator.immGDP")}</p>
               <p className="text-sm font-bold text-green-300">{fmtB(output.gdpContribution)}</p>

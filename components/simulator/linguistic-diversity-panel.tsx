@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { simulateLinguisticDiversity, IDENTITY_MYTHS } from "@/lib/simulator/linguistic-diversity";
 import type { LinguisticDiversityParams } from "@/lib/simulator/linguistic-diversity";
 import { useI18n } from "@/lib/i18n";
+import GlossaryTooltip from "@/components/ui/glossary-tooltip";
 
 const fmtPct = (n: number) => `${n.toFixed(1)}%`;
 
@@ -48,7 +49,7 @@ export default function LinguisticDiversityPanel({ params, onChange }: Linguisti
         <div className="flex items-center gap-2">
           <span className="text-lg">🗣️</span>
           <div>
-            <h3 className="text-sm font-semibold text-gray-300">{t("simulator.lingPanel")}</h3>
+            <h3 className="text-sm font-semibold text-gray-300"><GlossaryTooltip term="linguistic-diversity">{t("simulator.lingPanel")}</GlossaryTooltip></h3>
             <p className="text-xs text-gray-500">
               {activeCount > 0 ? t("simulator.lingActive").replace("{count}", String(activeCount)) : t("simulator.lingInactive")}
             </p>
@@ -59,7 +60,7 @@ export default function LinguisticDiversityPanel({ params, onChange }: Linguisti
       {expanded && (
         <div className="px-4 pb-4 space-y-4">
           {activeCount > 0 && (
-            <div className="grid grid-cols-3 gap-2">
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
               <div className="bg-green-900/30 rounded-lg p-2 text-center"><p className="text-[10px] text-gray-400">{t("simulator.lingCohesion")}</p><p className="text-sm font-bold text-green-300">{fmtPct(output.socialCohesionScore)}</p></div>
               <div className="bg-blue-900/30 rounded-lg p-2 text-center"><p className="text-[10px] text-gray-400">{t("simulator.lingNewcomer")}</p><p className="text-sm font-bold text-blue-300">{fmtPct(output.newcomerIntegrationScore)}</p></div>
               <div className="bg-purple-900/30 rounded-lg p-2 text-center"><p className="text-[10px] text-gray-400">{t("simulator.lingIndigenous")}</p><p className="text-sm font-bold text-purple-300">{fmtPct(output.indigenousReconciliationScore)}</p></div>

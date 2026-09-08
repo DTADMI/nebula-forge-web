@@ -766,6 +766,13 @@ export interface SimulatorTranslations {
   orgCrimeMythsTab: string;
   showMyths: string;
   hideMyths: string;
+  compare: string;
+  compareTitle: string;
+  compareMetric: string;
+  compareSim: string;
+  compareBaseline: string;
+  compareNote: string;
+  giniDelta: string;
   orgCrimeRisks: string;
   orgCrimeTruces: string;
   orgCrimeTrucesHint: string;
