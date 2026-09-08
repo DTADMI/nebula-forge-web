@@ -764,6 +764,8 @@ export interface SimulatorTranslations {
   orgCrimeFarRight: string;
   orgCrimeStrategies: string;
   orgCrimeMythsTab: string;
+  showMyths: string;
+  hideMyths: string;
   orgCrimeRisks: string;
   orgCrimeTruces: string;
   orgCrimeTrucesHint: string;
@@ -833,6 +835,42 @@ export interface SimulatorTranslations {
   orgCrimeRiskCorruption: string;
   orgCrimeFailureProb: string;
   orgCrimeFailureNote: string;
+  inheritancePanel: string;
+  inhTotalWealth: string;
+  inhAnnualTransfer: string;
+  inhOECDTax: string;
+  inhTaxableEstates: string;
+  inhTaxRate: string;
+  inhTaxRateHint: string;
+  inhExemption: string;
+  inhExemptionHint: string;
+  inhProgressive: string;
+  inhProgressiveHint: string;
+  inhLoopholes: string;
+  inhGiftTax: string;
+  inhGiftTaxHint: string;
+  inhGiftExclusion: string;
+  inhTrustClosure: string;
+  inhTrustClosureHint: string;
+  inhOffshorePenalty: string;
+  inhOffshorePenaltyHint: string;
+  inhProtections: string;
+  inhFamilyBiz: string;
+  inhFamilyBizHint: string;
+  inhPrimaryRes: string;
+  inhPrimaryResHint: string;
+  inhCharity: string;
+  inhCharityHint: string;
+  inhOutputs: string;
+  inhRevenue: string;
+  inhEstatesTaxed: string;
+  inhExemptCoverage: string;
+  inhEffectiveRate: string;
+  inhWealthConcentration: string;
+  inhOffshoreLeak: string;
+  inhGiftRev: string;
+  inhTrustRev: string;
+  inhCharityInc: string;
 }
 
 export interface GlossaryUITranslations {

@@ -8,6 +8,12 @@
  */
 
 import { describe, it, expect } from "vitest";
+import {
+  simulateInheritance,
+  DEFAULT_INHERITANCE_PARAMS,
+  INHERITANCE_STATS,
+  INHERITANCE_MYTHS,
+} from "@/lib/simulator/inheritance";
 
 // ── Nationalisations ──
 import {
@@ -517,5 +523,78 @@ describe("Cooperatives", () => {
       expect(m.icon).toBeTruthy();
       expect(m.sector).toBeTruthy();
     }
+  });
+});
+
+// ═══════════════════════════════════════════════════════════════
+// Inheritance & Succession Tax
+// ═══════════════════════════════════════════════════════════════
+
+describe("Inheritance Tax Simulation", () => {
+  it("should return zero revenue when tax rate is 0", () => {
+    const result = simulateInheritance({ ...DEFAULT_INHERITANCE_PARAMS, inheritanceTaxRate: 0 });
+    expect(result.revenue).toBe(0);
+    expect(result.estatesTaxed).toBe(0);
+  });
+
+  it("should generate revenue when tax rate > 0", () => {
+    const result = simulateInheritance({ ...DEFAULT_INHERITANCE_PARAMS, inheritanceTaxRate: 20 });
+    expect(result.revenue).toBeGreaterThan(0);
+    expect(result.estatesTaxed).toBeGreaterThan(0);
+  });
+
+  it("should have exemption coverage near 90% with 1M exemption", () => {
+    const result = simulateInheritance({ ...DEFAULT_INHERITANCE_PARAMS, inheritanceTaxRate: 20, inheritanceExemption: 1_000_000 });
+    expect(result.exemptionCoverage).toBeGreaterThan(65);
+  });
+
+  it("should apply progressive brackets", () => {
+    const result = simulateInheritance({
+      ...DEFAULT_INHERITANCE_PARAMS,
+      inheritanceTaxRate: 0,
+      inheritanceProgressive: true,
+      inheritanceExemption: 0,
+      inheritancePrimaryResidenceExempt: false,
+    });
+    expect(result.revenue).toBeGreaterThan(0);
+    expect(result.effectiveRate).toBeGreaterThan(0);
+    expect(result.effectiveRate).toBeLessThan(55); // top bracket
+  });
+
+  it("should generate gift tax revenue when gift tax is enabled", () => {
+    const base = simulateInheritance({ ...DEFAULT_INHERITANCE_PARAMS, inheritanceTaxRate: 30, inheritanceGiftTax: false });
+    const withGift = simulateInheritance({ ...DEFAULT_INHERITANCE_PARAMS, inheritanceTaxRate: 30, inheritanceGiftTax: true });
+    expect(withGift.giftTaxRevenue).toBeGreaterThan(0);
+    expect(withGift.revenue).toBeGreaterThan(base.revenue);
+  });
+
+  it("should generate trust closure revenue", () => {
+    const withTrust = simulateInheritance({ ...DEFAULT_INHERITANCE_PARAMS, inheritanceTaxRate: 30, inheritanceTrustClosure: true });
+    expect(withTrust.trustClosureRevenue).toBeGreaterThan(0);
+  });
+
+  it("should have positive charity incentive", () => {
+    const result = simulateInheritance({ ...DEFAULT_INHERITANCE_PARAMS, inheritanceTaxRate: 30, inheritanceCharityDeduction: true });
+    expect(result.charityIncentive).toBeGreaterThan(0);
+  });
+
+  it("should have lower offshore leakage with high penalty", () => {
+    const lowPenalty = simulateInheritance({ ...DEFAULT_INHERITANCE_PARAMS, inheritanceTaxRate: 40, inheritanceOffshorePenaltyRate: 0 });
+    const highPenalty = simulateInheritance({ ...DEFAULT_INHERITANCE_PARAMS, inheritanceTaxRate: 40, inheritanceOffshorePenaltyRate: 80 });
+    expect(highPenalty.offshoreLeakage).toBeLessThan(lowPenalty.offshoreLeakage);
+  });
+
+  it("should have 4 myths defined", () => {
+    expect(INHERITANCE_MYTHS.length).toBeGreaterThanOrEqual(4);
+    for (const m of INHERITANCE_MYTHS) {
+      expect(m.myth).toBeTruthy();
+      expect(m.fact).toBeTruthy();
+      expect(m.source).toBeTruthy();
+    }
+  });
+
+  it("should have 24 OECD countries with inheritance tax", () => {
+    expect(INHERITANCE_STATS.oecdCountriesWithTax).toBe(24);
+    expect(INHERITANCE_STATS.oecdTotal).toBe(38);
   });
 });

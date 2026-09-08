@@ -12,7 +12,7 @@ function ToggleRow({ label, value, onChange, hint }: {
   return (
     <div className="flex items-start justify-between py-1.5 gap-2">
       <div className="flex-1 min-w-0">
-        <p className="text-xs text-gray-300">{label}</p>
+        <p className="text-xs text-gray-300 min-w-0 break-words">{label}</p>
         {hint && <p className="text-[10px] text-gray-500">{hint}</p>}
       </div>
       <button
@@ -39,7 +39,7 @@ export default function ImmigrationPanel({ params, onChange }: ImmigrationPanelP
   const output: ImmigrationOutput = useMemo(() => simulateImmigration(params), [params]);
 
   return (
-    <div className="bg-gray-900/50 rounded-xl border border-gray-800 overflow-hidden">
+    <div className="bg-gray-900/50 rounded-xl border border-gray-800 overflow-hidden max-w-full">
       <button
         onClick={() => setExpanded(!expanded)}
         className="w-full p-4 flex items-center justify-between hover:bg-gray-800/30 transition-colors text-left"

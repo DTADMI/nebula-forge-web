@@ -11,7 +11,7 @@ const fmtPct = (n: number) => `${n.toFixed(1)}%`;
 function ToggleRow({ label, value, onChange, hint }: { label: string; value: boolean; onChange: (v: boolean) => void; hint?: string }) {
   return (
     <div className="flex items-start justify-between py-1.5 gap-2">
-      <div className="flex-1 min-w-0"><p className="text-xs text-gray-300">{label}</p>{hint && <p className="text-[10px] text-gray-500">{hint}</p>}</div>
+      <div className="flex-1 min-w-0"><p className="text-xs text-gray-300 min-w-0 break-words">{label}</p>{hint && <p className="text-[10px] text-gray-500">{hint}</p>}</div>
       <button onClick={() => onChange(!value)} className={`relative inline-flex h-4 w-8 shrink-0 items-center rounded-full transition-colors ${value ? "bg-green-600" : "bg-gray-600"}`} role="switch" aria-checked={value} aria-label={label}>
         <span className={`inline-block h-3 w-3 transform rounded-full bg-white transition-transform ${value ? "translate-x-3.5" : "translate-x-0.5"}`} />
       </button>
@@ -35,7 +35,7 @@ export default function MediaDemocracyPanel({ params, onChange }: MediaDemocracy
   ].filter(Boolean).length;
 
   return (
-    <div className="bg-gray-900/50 rounded-xl border border-gray-800 overflow-hidden">
+    <div className="bg-gray-900/50 rounded-xl border border-gray-800 overflow-hidden max-w-full">
       <button onClick={() => setExpanded(!expanded)} className="w-full p-4 flex items-center justify-between hover:bg-gray-800/30 transition-colors text-left">
         <div className="flex items-center gap-2"><span className="text-lg">📰</span><div><h3 className="text-sm font-semibold text-gray-300">{t("simulator.mediaPanel")}</h3><p className="text-xs text-gray-500">{activeCount > 0 ? t("simulator.mediaActive").replace("{count}", String(activeCount)) : t("simulator.mediaInactive")}</p></div></div>
         <span className={`text-gray-500 transition-transform ${expanded ? "rotate-90" : ""}`}>▶</span>

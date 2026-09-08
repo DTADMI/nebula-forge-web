@@ -179,7 +179,7 @@ export default function NationalizationPanel({ activeServices, onChange }: Natio
   const activeCount = Object.keys(activeServices).length;
 
   return (
-    <div className="bg-gray-900/50 rounded-xl border border-gray-800 overflow-hidden">
+    <div className="bg-gray-900/50 rounded-xl border border-gray-800 overflow-hidden max-w-full">
       {/* Header with toggle */}
       <button
         onClick={() => setExpanded(!expanded)}

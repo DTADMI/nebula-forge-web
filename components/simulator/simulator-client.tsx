@@ -55,6 +55,9 @@ import EcologyPanel, { DEFAULT_ECOLOGY } from "@/components/simulator/ecology-pa
 import DigitalSovereigntyPanel, { DEFAULT_DIGITAL } from "@/components/simulator/digital-sovereignty-panel";
 import InterprovincialPanel, { DEFAULT_INTERPROVINCIAL } from "@/components/simulator/interprovincial-panel";
 import CrimeAndPrecarityPanel, { DEFAULT_CRIME_PRECARITY } from "@/components/simulator/crime-precarity-panel";
+import InheritancePanel from "@/components/simulator/inheritance-panel";
+import { DEFAULT_INHERITANCE_PARAMS } from "@/lib/simulator/inheritance";
+import type { InheritanceParams } from "@/lib/simulator/inheritance";
 import LinguisticDiversityPanel from "@/components/simulator/linguistic-diversity-panel";
 import { DEFAULT_LINGUISTIC } from "@/lib/simulator/linguistic-diversity";
 import MediaDemocracyPanel from "@/components/simulator/media-democracy-panel";
@@ -295,6 +298,7 @@ export default function SimulatorClient() {
   const [linguisticParams, setLinguisticParams] = useState<LinguisticDiversityParams>(() => ({ ...DEFAULT_LINGUISTIC }));
   const [mediaParams, setMediaParams] = useState(() => ({ ...DEFAULT_MEDIA_DEMOCRACY }));
   const [organizedCrimeParams, setOrganizedCrimeParams] = useState<OrganizedCrimeParams>(() => ({ ...DEFAULT_ORGANIZED_CRIME }));
+  const [inheritanceParams, setInheritanceParams] = useState<InheritanceParams>(() => ({ ...DEFAULT_INHERITANCE_PARAMS }));
   const [spectrumValue, setSpectrumValue] = useState<number>(() => {
     const s = SCENARIOS.find((sc) => sc.name === readLS<ScenarioName>(LS_KEY_SCENARIO, "actuel"));
     return s?.spectrumValue ?? 20;
@@ -310,8 +314,9 @@ export default function SimulatorClient() {
 
   const effectiveParams = useMemo(() => ({
     ...params,
+    inheritanceTaxRate: inheritanceParams.inheritanceTaxRate,
     nationalizationServices,
-  }), [params, nationalizationServices]);
+  }), [params, nationalizationServices, inheritanceParams.inheritanceTaxRate]);
 
   const output: SimOutput = useMemo(() => simulate(effectiveParams), [effectiveParams]);
   const baseline: SimOutput = useMemo(() => simulate(DEFAULT_PARAMS), []);
@@ -758,6 +763,10 @@ export default function SimulatorClient() {
           <OrganizedCrimePanel
             params={organizedCrimeParams}
             onChange={setOrganizedCrimeParams}
+          />
+          <InheritancePanel
+            params={inheritanceParams}
+            onChange={setInheritanceParams}
           />
         </div>
       )}

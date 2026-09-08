@@ -35,8 +35,10 @@ La version 4 constitue une refonte majeure transformant le simulateur en **labor
 | Crime & précarité | `crime-precarity.ts` | Alternatives à la police, décriminalisation |
 | Diversité linguistique | `linguistic-diversity.ts` | Francisation, langues autochtones, décolonisation |
 | Médias & démocratie | `media-democracy.ts` | Déserts médiatiques, concentration, coopératives |
+| Crime organisé | `organized-crime.ts` | Stratégie 4 phases, gangs, cartels, extrême droite |
+| Succession & héritage | `inheritance.ts` | Impôt successoral progressif, fiducies, donations |
 
-Un **glossaire de 80+ termes** sourcés est intégré via `<GlossaryTooltip>` sur tous les KPIs et contrôles. L'interface est entièrement bilingue EN/FR avec 11 catégories de glossaire.
+Un **glossaire de 100+ termes** sourcés est intégré via `<GlossaryTooltip>` sur tous les KPIs et contrôles. L'interface est entièrement bilingue EN/FR avec 11 catégories de glossaire.
 
 ---
 
