@@ -122,8 +122,6 @@ const en: Translations = {
         "Metal music collection tracker — catalog vinyl, CD, cassette, and digital collections with Discogs integration.",
       pistudioDesc:
         "Agent coding desktop experience — terminal-based AI coding assistant with skills and extensions.",
-      vidnexusDesc:
-        "Cross-platform video and media downloader — YouTube, Vimeo, TikTok, and more.",
       captionforgeDesc:
         "AI subtitle generator using local Whisper + Vosk — fully offline, privacy-respecting.",
     },

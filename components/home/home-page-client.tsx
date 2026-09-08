@@ -35,14 +35,6 @@ const PRODUCTS = [
     technologies: ["Next.js", "WebGPU", "Three.js", "Supabase"],
   },
   {
-    name: "VidNexus Desktop",
-    descriptionKey: "home.portfolio.vidnexusDesc",
-    status: "active-development",
-    icon: Sparkles,
-    flagId: "project_vidnexusdesktop",
-    technologies: ["Electron", "React", "TypeScript", "yt-dlp", "ffmpeg"],
-  },
-  {
     name: "CaptionForge",
     descriptionKey: "home.portfolio.captionforgeDesc",
     status: "active-development",

@@ -104,7 +104,6 @@ export interface HomeTranslations {
     questhuntmobileDesc: string;
     collectometalDesc: string;
     pistudioDesc: string;
-    vidnexusDesc: string;
     captionforgeDesc: string;
   };
   values: {

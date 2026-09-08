@@ -2,8 +2,8 @@ import { describe, it, expect } from "vitest";
 import { getDefaultUpcomingProjects, UPCOMING_PROJECTS_DEFAULTS } from "@/lib/projects";
 
 describe("projects", () => {
-  it("has 15 default projects", () => {
-    expect(UPCOMING_PROJECTS_DEFAULTS.length).toBe(15);
+  it("has 12 projects", () => {
+    expect(UPCOMING_PROJECTS_DEFAULTS.length).toBe(12);
   });
 
   it("getDefaultUpcomingProjects adds timestamps", () => {
@@ -40,7 +40,7 @@ describe("projects", () => {
     const localTools = UPCOMING_PROJECTS_DEFAULTS.filter(
       (p) => p.status === "scaffolded-local"
     );
-    expect(localTools.length).toBeGreaterThanOrEqual(3);
+    expect(localTools.length).toBeGreaterThanOrEqual(1);
     for (const tool of localTools) {
       expect(tool.isActive).toBe(false);
       expect(tool.description).toContain("personal");
@@ -51,7 +51,7 @@ describe("projects", () => {
     const active = UPCOMING_PROJECTS_DEFAULTS.filter(
       (p) => p.status === "active-development" || p.status === "alpha-live"
     );
-    expect(active.length).toBeGreaterThanOrEqual(4);
+    expect(active.length).toBeGreaterThanOrEqual(3);
     for (const project of active) {
       expect(project.isActive).toBe(true);
     }

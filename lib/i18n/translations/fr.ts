@@ -122,8 +122,6 @@ const fr: Translations = {
         "Collectionneur de musique metal — cataloguez vinyles, CD, cassettes et collections numériques avec intégration Discogs.",
       pistudioDesc:
         "Expérience de codage agent sur terminal — assistant IA avec compétences, extensions et mémoire de session.",
-      vidnexusDesc:
-        "Téléchargeur vidéo et média multiplateforme — YouTube, Vimeo, TikTok et plus.",
       captionforgeDesc:
         "Générateur de sous-titres IA avec Whisper + Vosk local — 100% hors ligne, respectueux de la vie privée.",
     },

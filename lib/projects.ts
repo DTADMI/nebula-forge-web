@@ -95,28 +95,6 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     sortOrder: 3,
   },
   {
-    id: "vidnexusdesktop",
-    name: "VidNexus Desktop",
-    slug: "vidnexus-desktop",
-    description:
-      "Cross-platform video and media downloader — YouTube, Vimeo, TikTok, SoundCloud. Desktop app with format selection and batch downloads.",
-    longDescription:
-      "VidNexus Desktop is a cross-platform video and media downloader supporting YouTube, Vimeo, TikTok, SoundCloud, and more. Features format selection, quality options, subtitle extraction, batch downloads, and a clean desktop UI. Built with Electron and React.",
-    status: "active-development",
-    category: "Media & Tools",
-    features: [
-      "Multi-Platform Support",
-      "Format & Quality Selection",
-      "Subtitle Extraction",
-      "Batch Downloads",
-      "Cross-Platform (Win/Mac/Linux)",
-    ],
-    technologies: ["Electron", "React", "TypeScript", "yt-dlp", "ffmpeg"],
-    featureFlagId: "project_vidnexusdesktop",
-    isActive: true,
-    sortOrder: 4,
-  },
-  {
     id: "captionforge",
     name: "CaptionForge",
     slug: "captionforge",
@@ -294,22 +272,6 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     sortOrder: 12,
   },
   {
-    id: "capitalcompass",
-    name: "CapitalCompass",
-    slug: "capitalcompass",
-    description:
-      "Personal AI investment portfolio tracker — scaffolded local tool, personal use. Not a public product.",
-    longDescription:
-      "CapitalCompass is a personal AI-assisted investment portfolio tracker. Scaffolded June 2026 as a local-only personal-use tool — not intended as a public product or commercial service. Tracks holdings, analyzes performance, and experiments with AI-driven insights.",
-    status: "scaffolded-local",
-    category: "Personal Tools",
-    features: ["Portfolio Tracking", "Performance Analysis", "AI Insights (experimental)"],
-    technologies: ["Next.js", "TypeScript", "SQLite"],
-    featureFlagId: "project_capitalcompass",
-    isActive: false,
-    sortOrder: 13,
-  },
-  {
     id: "chordweaver",
     name: "Chord Weaver",
     slug: "chordweaver",
@@ -324,22 +286,6 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     featureFlagId: "project_chordweaver",
     isActive: false,
     sortOrder: 14,
-  },
-  {
-    id: "fiscalcompass",
-    name: "FiscalCompass",
-    slug: "fiscalcompass",
-    description:
-      "Personal financial planning assistant — scaffolded local tool, personal use. Not a public product.",
-    longDescription:
-      "FiscalCompass is a personal financial planning assistant for budget tracking, goal setting, and expense management. Scaffolded June 2026 as a local-only personal-use tool — not intended as a public product or commercial service.",
-    status: "scaffolded-local",
-    category: "Personal Tools",
-    features: ["Budget Tracking", "Goal Planning", "Expense Management"],
-    technologies: ["Next.js", "TypeScript", "SQLite"],
-    featureFlagId: "project_fiscalcompass",
-    isActive: false,
-    sortOrder: 15,
   },
 ];
 

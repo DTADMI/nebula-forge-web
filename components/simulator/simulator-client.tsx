@@ -86,13 +86,51 @@ function Kpi({ label, value, delta, color = "blue", tooltipId: termId }: {
 function Slider({ label, value, min, max, step, unit = "", onChange, hint, tooltipId: termId }: {
   label: string; value: number; min: number; max: number; step: number; unit?: string; onChange: (v: number) => void; hint?: string; tooltipId?: string;
 }) {
+  const [editing, setEditing] = useState(false);
+  const [editVal, setEditVal] = useState("");
+  const clamp = (v: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, v));
+  const fmtVal = (v: number) => {
+    if (v >= 1_000_000) return (v / 1_000_000).toFixed(1) + "M";
+    if (v >= 1000) return (v / 1000).toFixed(0) + "k";
+    if (step >= 1) return v.toFixed(0);
+    if (step >= 0.1) return v.toFixed(1);
+    return v.toFixed(2);
+  };
+  const startEdit = () => { setEditVal(String(value)); setEditing(true); };
+  const commitEdit = () => {
+    const parsed = parseFloat(editVal);
+    if (!isNaN(parsed)) { onChange(clamp(parsed, min, max)); }
+    setEditing(false);
+  };
+
   return (
     <div className="space-y-1">
       <div className="flex items-center justify-between text-sm">
         <label className="text-gray-300 font-medium">
           {termId ? <GlossaryTooltip term={termId}>{label}</GlossaryTooltip> : label}
         </label>
-        <span className="tabular-nums text-gray-400 font-mono text-xs">{value}{unit}</span>
+        <button
+          onClick={editing ? commitEdit : startEdit}
+          className="tabular-nums text-gray-400 font-mono text-xs hover:text-white transition-colors cursor-pointer border-b border-dotted border-gray-600 hover:border-gray-400"
+          title="Cliquer pour saisir une valeur précise"
+        >
+          {editing ? (
+            <input
+              type="number"
+              value={editVal}
+              onChange={(e) => setEditVal(e.target.value)}
+              onBlur={commitEdit}
+              onKeyDown={(e) => { if (e.key === "Enter") commitEdit(); if (e.key === "Escape") setEditing(false); }}
+              className="w-20 bg-gray-800 border border-gray-600 rounded px-1 py-0 text-xs text-right font-mono"
+              autoFocus
+              min={min}
+              max={max}
+              step={step}
+            />
+          ) : (
+            <>{fmtVal(value)}{unit}</>
+          )}
+        </button>
       </div>
       <input type="range" min={min} max={max} step={step} value={value}
         onChange={(e) => onChange(Number(e.target.value))}
@@ -191,7 +229,7 @@ function WealthBracketEditor({ brackets, onChange }: { brackets: WealthTaxBracke
         <div key={i} className="flex items-center gap-2 text-xs">
           <span className="text-gray-500 w-4 text-right font-mono">{i + 1}</span>
           <span className="text-gray-400 w-24 text-right font-mono">{b.threshold === Infinity ? "∞" : `${fmtMoney(b.threshold)}$`}</span>
-          <span className="text-yellow-400 w-12 text-right font-mono">{b.rate}%</span>
+          <span className="text-yellow-400 w-12 text-right font-mono">{b.rate.toFixed(1)}%</span>
           <input type="range" min={0} max={5} step={0.1} value={b.rate}
             onChange={(e) => { const nb = [...brackets]; nb[i] = { ...nb[i], rate: Number(e.target.value) }; onChange(nb); }}
             className="flex-1 h-1 accent-yellow-400" />
