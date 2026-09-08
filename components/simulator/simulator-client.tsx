@@ -387,14 +387,21 @@ export default function SimulatorClient() {
     setActiveScenario("actuel");
     setSpectrumValue(val);
     setParams({ ...DEFAULT_PARAMS, ...spectrumParams, communismSpectrum: val } as SimParams);
-    // Bidirectional: also set nationalization services based on spectrum's collectiveOwnership dimension
+    // Bidirectional: set nationalization services based on spectrum
     const co = getDimensionValue("collectiveOwnership", val / 100);
     const newSvc: Record<string, number> = {};
-    if (co > 0.15) newSvc.energy = Math.round(co * 100);
-    if (co > 0.25) newSvc.railways = Math.round((co - 0.15) * 120);
-    if (co > 0.30) newSvc.water = Math.round((co - 0.20) * 130);
-    if (co > 0.35) newSvc.transit = Math.round((co - 0.25) * 130);
-    if (co > 0.40) newSvc.hospitals = Math.round((co - 0.30) * 150);
+    // Hydro-Québec already nationalized at 100% — always include at current level
+    newSvc.energy = 100;
+    if (co > 0.15) newSvc.energy = 100;
+    if (co > 0.20) newSvc.water = Math.max(50, Math.round((co - 0.15) * 130));
+    if (co > 0.25) newSvc.railways = Math.round((co - 0.20) * 130);
+    if (co > 0.30) newSvc.transit = Math.round((co - 0.25) * 130);
+    if (co > 0.35) newSvc.hospitals = Math.round((co - 0.30) * 150);
+    if (co > 0.40) newSvc.pharma = Math.round((co - 0.35) * 150);
+    if (co > 0.45) newSvc["digital-infra"] = Math.round((co - 0.40) * 160);
+    if (co > 0.50) newSvc["housing-construction"] = Math.round((co - 0.45) * 160);
+    if (co > 0.55) newSvc["food-distribution"] = Math.round((co - 0.50) * 160);
+    if (co > 0.60) newSvc["ai-public"] = Math.round((co - 0.55) * 160);
     setNationalizationServices(newSvc);
   }, []);
 
@@ -409,6 +416,20 @@ export default function SimulatorClient() {
     setSpectrumValue(20);
     setMode("overview");
     setCustomProfile({ ...CITIZEN_PROFILES.find((p) => p.id === "custom")! });
+    // Reset nationalization: only Hydro-Québec stays (already public)
+    setNationalizationServices({ energy: 100 });
+    // Reset all sub-panel states
+    setImmigrationParams({ ...DEFAULT_IMMIGRATION });
+    setWorkerParams({ ...DEFAULT_WORKER_EXPLOITATION });
+    setAgricultureParams({ ...DEFAULT_AGRICULTURE });
+    setEcologyParams({ ...DEFAULT_ECOLOGY });
+    setDigitalParams({ ...DEFAULT_DIGITAL });
+    setInterprovParams({ ...DEFAULT_INTERPROVINCIAL });
+    setCrimeParams({ ...DEFAULT_CRIME_PRECARITY });
+    setLinguisticParams({ ...DEFAULT_LINGUISTIC });
+    setMediaParams({ ...DEFAULT_MEDIA_DEMOCRACY });
+    setOrganizedCrimeParams({ ...DEFAULT_ORGANIZED_CRIME });
+    setInheritanceParams({ ...DEFAULT_INHERITANCE_PARAMS });
     if (typeof window !== "undefined") {
       localStorage.removeItem(LS_KEY_PARAMS);
       localStorage.removeItem(LS_KEY_SCENARIO);
@@ -462,25 +483,28 @@ export default function SimulatorClient() {
           />
 
           {/* Marqueurs de scénarios */}
-          <div className="relative h-8 mt-1">
-            {SCENARIOS.map((s) => (
+          <div className="relative h-14 sm:h-8 mt-1">
+            {SCENARIOS.map((s) => {
+              // Alternate between top and bottom row on mobile to avoid overlap
+              const isTop = s.spectrumValue <= 50;
+              return (
               <button
                 key={s.name}
                 onClick={() => applyScenario(s.name)}
-                className={`absolute -translate-x-1/2 text-[10px] font-medium transition-all ${
+                className={`absolute -translate-x-1/2 text-[9px] sm:text-[10px] font-medium transition-all whitespace-nowrap ${
                   activeScenario === s.name
                     ? "text-white"
                     : "text-gray-500 hover:text-gray-300"
                 }`}
-                style={{ left: `${s.spectrumValue}%` }}
+                style={{ left: `${s.spectrumValue}%`, top: isTop ? 0 : 18 }}
                 title={s.description}
               >
-                <div className={`w-1.5 h-1.5 rounded-full mx-auto mb-0.5 ${
+                <div className={`w-1 h-1 sm:w-1.5 sm:h-1.5 rounded-full mx-auto mb-0.5 ${
                   activeScenario === s.name ? "bg-white" : "bg-gray-600"
                 }`} />
                 {s.label}
               </button>
-            ))}
+            )})}
           </div>
         </div>
 
@@ -722,8 +746,7 @@ export default function SimulatorClient() {
               </div>
               <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4 space-y-3">
                 <div className="flex items-center gap-2 mb-1">
-                  <GlossaryTooltip term="decile"><h3 className="text-sm font-semibold text-gray-300">{t("simulator.customizeProfile")}</h3></GlossaryTooltip>
-                  <span className="text-[10px] text-gray-500">— {t("simulator.customizeProfileHint")}</span>
+                  <GlossaryTooltip term="decile"><h3 className="text-sm font-semibold text-gray-300" title={t("simulator.customizeProfileHint")}>{t("simulator.customizeProfile")}</h3></GlossaryTooltip>
                 </div>
                 <div className="grid grid-cols-2 gap-2">
                   <Slider label={t("simulator.profileIncome")} value={customProfile.income} min={0} max={2_000_000} step={1000} unit="$" onChange={(v) => setCustomProfile((p) => ({ ...p, income: v }))} tooltipId="gross-income" />
@@ -739,11 +762,16 @@ export default function SimulatorClient() {
                   const idx = CITIZEN_PROFILES.findIndex((p) => p.id === "custom");
                   if (idx >= 0) CITIZEN_PROFILES[idx] = customProfile;
                   updateParam("citizenProfileId", "custom");
+                  // Auto-scroll to citizen result section
+                  setTimeout(() => {
+                    const el = document.getElementById("citizen-result-section");
+                    if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+                  }, 50);
                 }}
                 className="w-full py-2 bg-blue-600 hover:bg-blue-500 text-white text-sm rounded-lg font-medium transition-colors">
                   {t("simulator.applyProfile")}
                 </button>
-                <p className="text-[10px] text-gray-600 text-center -mt-1">{t("simulator.applyProfileHint")}</p>
+                
               </div>
             </div>
           </div>
@@ -753,12 +781,18 @@ export default function SimulatorClient() {
             activeServices={nationalizationServices}
             onChange={(svc) => {
               setNationalizationServices(svc);
-              // Bidirectional binding: estimate spectrum from nationalization intensity
-              const activeCount = Object.values(svc).filter((v) => v > 0).length;
+              // Bidirectional: estimate spectrum from nationalization intensity
+              const entries = Object.entries(svc).filter(([, v]) => v > 0);
+              const activeCount = entries.length;
               if (activeCount > 0) {
-                const avgShare = Object.values(svc).reduce((a, b) => a + b, 0) / Math.max(1, Object.keys(svc).length);
-                const estSpectrum = Math.round(35 + (avgShare / 100) * 50 + activeCount * 3);
-                setSpectrumValue(clamp(estSpectrum, 20, 90));
+                const avgShare = entries.reduce((a, [, v]) => a + v, 0) / activeCount;
+                // More realistic mapping: each service with high share adds more
+                // Reference: 6 services at 80%+ = ~70 spectrum, 10 services at 80%+ = ~85
+                const estSpectrum = Math.round(25 + (avgShare / 100) * 45 + activeCount * 3.5);
+                setSpectrumValue(clamp(estSpectrum, 15, 95));
+                setActiveScenario("actuel");
+              } else {
+                setSpectrumValue(20);
                 setActiveScenario("actuel");
               }
             }}
@@ -845,6 +879,12 @@ export default function SimulatorClient() {
       <footer className="text-xs text-gray-500 space-y-1 border-t border-gray-800 pt-4">
         <p><strong>{t("simulator.sourcesLabel")}</strong> : {t("simulator.sourcesText")}</p>
         <p><strong>{t("simulator.methodologyLabel")}</strong> : {t("simulator.methodologyText")}</p>
+        <p className="text-gray-600">
+          <GlossaryTooltip term="gdp-critique">
+            <strong>{t("simulator.unitLegend")}</strong>
+          </GlossaryTooltip>
+          : G$ = milliard de dollars · B$ = billion (milliard de milliards) · k$ = millier · Mt = mégatonne · Δ = variation
+        </p>
       </footer>
     </div>
   );

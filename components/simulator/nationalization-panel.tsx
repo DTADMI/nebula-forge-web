@@ -75,7 +75,9 @@ function ServiceToggle({ svc, active, share, onToggle, onShareChange }: {
               </p>
             </div>
             <div className="bg-gray-800/50 rounded px-2 py-1 text-center">
-              <p className="text-[10px] text-gray-400">{t("simulator.natSocialROI")}</p>
+              <p className="text-[10px] text-gray-400">
+                <GlossaryTooltip term="social-roi">{t("simulator.natSocialROI")}</GlossaryTooltip>
+              </p>
               <p className="text-xs font-bold text-purple-400 tabular-nums">
                 {"★".repeat(Math.round(svc.socialROI))}
               </p>
@@ -223,7 +225,9 @@ export default function NationalizationPanel({ activeServices, onChange }: Natio
                 <p className="text-sm font-bold text-teal-300 tabular-nums">{output.co2Reduction} Mt</p>
               </div>
               <div className="bg-purple-900/30 rounded-lg p-2 text-center hidden md:block">
-                <p className="text-[10px] text-gray-400">{t("simulator.natSocialImpact")}</p>
+                <p className="text-[10px] text-gray-400">
+                  <GlossaryTooltip term="social-roi">{t("simulator.natSocialImpact")}</GlossaryTooltip>
+                </p>
                 <p className="text-sm font-bold text-purple-300 tabular-nums">{fmtPct(output.socialImpactScore)}</p>
               </div>
             </div>

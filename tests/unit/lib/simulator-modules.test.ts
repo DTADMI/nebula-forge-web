@@ -14,6 +14,12 @@ import {
   INHERITANCE_STATS,
   INHERITANCE_MYTHS,
 } from "@/lib/simulator/inheritance";
+import {
+  WEALTH_TAX_MYTHS,
+  IN_KIND_TAX_PAYMENT,
+  PROGRESSIVE_WEALTH_STRATEGIES,
+  WEALTH_TAX_COUNTRY_MODELS,
+} from "@/lib/simulator/wealth-tax-myths";
 
 // ── Nationalisations ──
 import {
@@ -596,5 +602,56 @@ describe("Inheritance Tax Simulation", () => {
   it("should have 24 OECD countries with inheritance tax", () => {
     expect(INHERITANCE_STATS.oecdCountriesWithTax).toBe(24);
     expect(INHERITANCE_STATS.oecdTotal).toBe(38);
+  });
+});
+
+// ═══════════════════════════════════════════════════════════════
+// Wealth Tax Myths & In-Kind Payment
+// ═══════════════════════════════════════════════════════════════
+
+describe("Wealth Tax Myths", () => {
+  it("should have 5 myths debunked", () => {
+    expect(WEALTH_TAX_MYTHS.length).toBeGreaterThanOrEqual(5);
+    for (const m of WEALTH_TAX_MYTHS) {
+      expect(m.myth).toBeTruthy();
+      expect(m.reality).toBeTruthy();
+      expect(m.evidence).toBeTruthy();
+      expect(m.source).toBeTruthy();
+    }
+  });
+
+  it("should cover key themes: exemption, avoidance, double-taxation, innovation, valuation", () => {
+    const themes = WEALTH_TAX_MYTHS.map((m) => m.myth + " " + m.reality).join(" ").toLowerCase();
+    expect(themes).toContain("seuil");
+    expect(themes).toContain("étranger");
+    expect(themes).toContain("double");
+    expect(themes).toContain("innovation");
+    expect(themes).toContain("évaluer");
+  });
+
+  it("in-kind payment should document 5 regressive aspects", () => {
+    expect(IN_KIND_TAX_PAYMENT.regressive_nature.length).toBeGreaterThanOrEqual(5);
+  });
+
+  it("in-kind payment should have alternatives listed", () => {
+    expect(IN_KIND_TAX_PAYMENT.alternatives.length).toBeGreaterThanOrEqual(3);
+  });
+
+  it("should have 6 progressive wealth reduction strategies", () => {
+    expect(PROGRESSIVE_WEALTH_STRATEGIES.length).toBeGreaterThanOrEqual(6);
+    for (const s of PROGRESSIVE_WEALTH_STRATEGIES) {
+      expect(s.strategy).toBeTruthy();
+      expect(s.description).toBeTruthy();
+      expect(s.evidence).toBeTruthy();
+    }
+  });
+
+  it("should have 5 country models", () => {
+    expect(WEALTH_TAX_COUNTRY_MODELS.length).toBeGreaterThanOrEqual(5);
+    for (const c of WEALTH_TAX_COUNTRY_MODELS) {
+      expect(c.country).toBeTruthy();
+      expect(c.rate).toBeTruthy();
+      expect(c.since).toBeTruthy();
+    }
   });
 });

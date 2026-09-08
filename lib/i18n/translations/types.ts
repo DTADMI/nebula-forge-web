@@ -773,6 +773,7 @@ export interface SimulatorTranslations {
   compareBaseline: string;
   compareNote: string;
   giniDelta: string;
+  unitLegend: string;
   orgCrimeRisks: string;
   orgCrimeTruces: string;
   orgCrimeTrucesHint: string;

@@ -358,9 +358,13 @@ export function simulateNationalizations(p: NationalizationParams): Nationalizat
     ((map.railways ?? 0) / 100 * 5) +      // fret ferroviaire vs camion
     ((map.farming ?? 0) / 100 * 3)         // agroécologie
   );
+  // Impact social = moyenne pondérée du ROI social des services activés,
+  // normalisée 0-100 (5 = 100%). Évite le plafonnement à 100% dès 2-3 services.
   const socialImpactScore = clamp(
     Math.round(
-      SERVICES.reduce((sum, svc) => sum + ((map[svc.id] ?? 0) / 100) * svc.socialROI * 10, 0)
+      (SERVICES.reduce((sum, svc) => sum + ((map[svc.id] ?? 0) / 100) * svc.socialROI, 0)
+        / Math.max(1, SERVICES.filter((svc) => (map[svc.id] ?? 0) > 0).length))
+        * 20 // socialROI max = 5 → 5*20 = 100
     ),
     0, 100
   );

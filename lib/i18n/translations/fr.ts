@@ -747,6 +747,7 @@ const fr: Translations = {
     compareBaseline: "Référence",
     compareNote: "↓ = meilleur (plus bas = mieux pour Gini, pauvreté)   ↑ = augmentation (mieux pour revenus, UBI, dépenses)",
     giniDelta: "Gini Δ",
+    unitLegend: "Légende des unités",
     orgCrimeRisks: "Risques",
     orgCrimeTruces: "Trêves négociées (modèle Cure Violence)",
     orgCrimeTrucesHint: "Cessez-le-feu entre gangs médiés par la communauté. Documenté : -40% d'homicides.",

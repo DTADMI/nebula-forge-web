@@ -365,6 +365,15 @@ export const GLOSSARY: GlossaryTerm[] = [
     sources: ["World Inequality Lab — Public vs Private Ownership (2025)", "Enderwick — Nationalisation Challenges (2025)"],
   },
   {
+    id: "social-roi",
+    term: "Retour social (ROI social)",
+    shortDef: "Mesure du bénéfice collectif par dollar investi — santé, éducation, sécurité, cohésion — au-delà du seul rendement financier.",
+    fullDef: "Le retour social sur investissement (ROI social) mesure la valeur collective créée par une dépense publique ou une nationalisation : meilleure santé, réduction de la pauvreté, cohésion sociale, sécurité, environnement. Contrairement au ROI financier (profit), il comptabilise les externalités positives. Par exemple, chaque dollar investi en logement social rapporte 2-3$ en coûts évités (santé, police, prisons). L'échelle de 1 à 5 étoiles du simulateur résume ce multiplicateur : 1★ = faible retour social, 5★ = retour social maximal (santé, éducation, logement).",
+    category: "economics",
+    seeAlso: ["nationalization", "public-ownership", "poverty-line"],
+    sources: ["Washington State Institute for Public Policy — Benefit-Cost Analysis", "OCDE — Social Impact Measurement"],
+  },
+  {
     id: "public-ownership",
     term: "Propriété publique",
     shortDef: "Détention d'actifs, d'infrastructures ou d'entreprises par l'État ou des collectivités publiques, au nom de la collectivité.",

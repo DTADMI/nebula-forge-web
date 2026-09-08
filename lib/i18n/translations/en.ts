@@ -737,6 +737,7 @@ const en: Translations = {
     compareBaseline: "Baseline",
     compareNote: "↓ = better (lower is better for Gini, poverty, etc.)   ↑ = increase (better for revenue, UBI, spending)",
     giniDelta: "Gini Δ",
+    unitLegend: "Unit legend",
     orgCrimeRisks: "Risks",
     orgCrimeTruces: "Negotiated truces (Cure Violence model)",
     orgCrimeTrucesHint: "Community-mediated ceasefires between gangs. Documented: -40% homicides in targeted zones.",

@@ -51,15 +51,10 @@ export default function Navbar() {
 
   const NAV_LINKS_ALL = useMemo(
     () => [
-      { href: "/", label: t("nav.home") },
-      { href: "/about", label: t("nav.about") },
-      { href: "/upcoming", label: t("nav.products") },
-      { href: "/partners", label: t("nav.partners") },
-      { href: "/blog", label: t("nav.blog") },
-      { href: "/simulator", label: t("nav.simulator"), flag: "simulator_page" },
-      { href: "/careers", label: t("nav.careers"), flag: "careers_page" },
-      { href: "/sponsors", label: t("nav.sponsors"), flag: "sponsors_page" },
-      { href: "/contact", label: t("nav.contact") },
+      { href: "/", label: t("nav.home"), icon: "🏠" },
+      { href: "/upcoming", label: t("nav.products"), icon: "🚀" },
+      { href: "/blog", label: t("nav.blog"), icon: "📝" },
+      { href: "/simulator", label: t("nav.simulator"), flag: "simulator_page", icon: "📊" },
     ],
     [t]
   );
@@ -106,34 +101,35 @@ export default function Navbar() {
           </div>
         </Link>
 
-        <nav className="hidden md:flex items-center gap-1 lg:gap-4">
+        <nav className="hidden md:flex items-center gap-1 lg:gap-3">
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
               className={cn(
-                "text-sm font-medium transition-colors rounded-md px-2 lg:px-3 py-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 focus-visible:ring-offset-2",
+                "text-sm font-medium transition-colors rounded-md px-2 lg:px-3 py-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 focus-visible:ring-offset-2 flex items-center gap-1.5",
                 pathname === link.href
                   ? "text-primary bg-primary/10"
                   : `text-muted-foreground ${LINK_COLORS[link.href] || "hover:text-foreground"} hover:bg-accent`
               )}
             >
-              {link.label}
+              <span className="hidden lg:inline">{link.icon}&nbsp;</span>
+              <span>{link.label}</span>
             </Link>
           ))}
         </nav>
 
-        <div className="hidden md:flex items-center gap-2 lg:gap-4 shrink-0">
+        <div className="hidden md:flex items-center gap-1.5 lg:gap-3 shrink-0">
           <LanguageSwitcher />
           <ThemeToggle />
           <Link
             href="https://questhunt.app"
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-lg bg-primary px-3 lg:px-4 py-2 text-sm font-medium text-primary-foreground hover:bg-primary/90 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 focus-visible:ring-offset-2 whitespace-nowrap"
+            className="rounded-lg bg-primary px-2.5 lg:px-4 py-2 text-xs lg:text-sm font-medium text-primary-foreground hover:bg-primary/90 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 focus-visible:ring-offset-2 whitespace-nowrap"
           >
+            <span className="lg:hidden">🎮</span>
             <span className="hidden lg:inline">{t("common.tryQuestHunt")}</span>
-            <span className="lg:hidden">{t("common.tryQuestHunt")}</span>
           </Link>
         </div>
 
