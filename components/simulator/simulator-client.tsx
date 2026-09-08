@@ -71,6 +71,18 @@ import WealthTaxMythsPanel from "@/components/simulator/wealth-tax-myths-panel";
 import DepoliticizationPanel from "@/components/simulator/depoliticization-panel";
 import { DEFAULT_DEPOLITICIZATION } from "@/lib/simulator/depoliticization";
 import type { DepoliticizationParams } from "@/lib/simulator/depoliticization";
+import { CsguPanel } from "@/components/simulator/csgu-panel";
+import { DEFAULT_CSGU } from "@/lib/simulator/csgu";
+import type { CsguParams } from "@/lib/simulator/csgu";
+import { IrpPanel } from "@/components/simulator/irp-panel";
+import { DEFAULT_IRP } from "@/lib/simulator/irp";
+import type { IrpParams } from "@/lib/simulator/irp";
+import { IurPanel } from "@/components/simulator/iur-panel";
+import { DEFAULT_IUR } from "@/lib/simulator/iur";
+import type { IurParams } from "@/lib/simulator/iur";
+import { JobGuaranteePanel } from "@/components/simulator/job-guarantee-panel";
+import { DEFAULT_JG } from "@/lib/simulator/job-guarantee";
+import type { JobGuaranteeParams } from "@/lib/simulator/job-guarantee";
 
 function Kpi({ label, value, delta, color = "blue", tooltipId: termId }: {
   label: string; value: string; delta?: string; color?: string; tooltipId?: string;
@@ -359,6 +371,10 @@ export default function SimulatorClient() {
   const [organizedCrimeParams, setOrganizedCrimeParams] = useState<OrganizedCrimeParams>(() => ({ ...DEFAULT_ORGANIZED_CRIME }));
   const [inheritanceParams, setInheritanceParams] = useState<InheritanceParams>(() => ({ ...DEFAULT_INHERITANCE_PARAMS }));
   const [depolParams, setDepolParams] = useState<DepoliticizationParams>(() => ({ ...DEFAULT_DEPOLITICIZATION }));
+  const [csguParams, setCsguParams] = useState<CsguParams>(() => ({ ...DEFAULT_CSGU }));
+  const [irpParams, setIrpParams] = useState<IrpParams>(() => ({ ...DEFAULT_IRP }));
+  const [iurParams, setIurParams] = useState<IurParams>(() => ({ ...DEFAULT_IUR }));
+  const [jgParams, setJgParams] = useState<JobGuaranteeParams>(() => ({ ...DEFAULT_JG }));
   const [spectrumValue, setSpectrumValue] = useState<number>(() => {
     const s = SCENARIOS.find((sc) => sc.name === readLS<ScenarioName>(LS_KEY_SCENARIO, "actuel"));
     return s?.spectrumValue ?? 20;
@@ -871,6 +887,29 @@ export default function SimulatorClient() {
           <DepoliticizationPanel
             params={depolParams}
             onChange={setDepolParams}
+          />
+          {/* ── CSGU ── */}
+          <CsguPanel
+            params={csguParams}
+            onChange={setCsguParams}
+          />
+
+          {/* ── IRP ── */}
+          <IrpPanel
+            params={irpParams}
+            onChange={setIrpParams}
+          />
+
+          {/* ── IUR ── */}
+          <IurPanel
+            params={iurParams}
+            onChange={setIurParams}
+          />
+
+          {/* ── JOB GUARANTEE ── */}
+          <JobGuaranteePanel
+            params={jgParams}
+            onChange={setJgParams}
           />
         </div>
       )}

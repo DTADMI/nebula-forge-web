@@ -829,6 +829,14 @@ export interface SimulatorTranslations {
   depolAdvocacyProtected: string;
   depolExamples: string;
   depolCounterStrategy: string;
+  csguPanel: string;
+  csguSubtitle: string;
+  irpPanel: string;
+  irpSubtitle: string;
+  iurPanel: string;
+  iurSubtitle: string;
+  jgPanel: string;
+  jgSubtitle: string;
   reset: string;
   resetTitle: string;
   spectrumTitle: string;
