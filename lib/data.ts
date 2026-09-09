@@ -495,7 +495,7 @@ Et les droits ne se quémandent pas dans une banque alimentaire avec un logo de 
 
 Le parc de tentes de la rue Notre-Dame a atteint **près de 100 tentes** en 2026 — un record. Et on nous répète que la solution est simple : « il suffit de construire plus ».
 
-**La réalité est plus complexe.** Ce texte examine **huit mythes** qui paralysent le débat sur le logement, en les confrontant aux données empiriques et aux exemples internationaux.
+**La réalité est plus complexe.** Ce texte examine **neuf mythes** qui paralysent le débat sur le logement, en les confrontant aux données empiriques et aux exemples internationaux.
 
 ---
 
@@ -647,6 +647,99 @@ Ce mythe est le plus instrumentalisé politiquement — et le plus trompeur dans
 
 ---
 
+## Mythe 9 : « Être propriétaire ou locataire, ça revient au même — un loyer ou une hypothèque, c'est pareil »
+
+### Ce qu'on nous dit
+
+> « Je n'ai jamais aspiré à la propriété. Payer un loyer ou payer une hypothèque, dans les deux cas tu paies pour te loger. Je préfère la liberté de la location. »
+
+### La réalité
+
+Cette confusion n'est pas une erreur individuelle. **C'est un symptôme de la manière dont le capitalisme a naturalisé le chemin (l'endettement hypothécaire) au point de cacher la destination (la propriété de son propre toit).** La personne qui tient ce discours confond trois choses distinctes : le besoin de se loger, le mode d'accès au logement, et la propriété du logement.
+
+**1. La différence fondamentale entre loyer et hypothèque : l'équité**
+
+Chaque dollar de loyer est **perdu à jamais**. Chaque dollar de remboursement de capital hypothécaire est **de l'épargne forcée** — il construit votre avoir propre (équité). Même si les mensualités sont identiques :
+
+| | Loyer de 2 000 $/mois | Hypothèque de 2 000 $/mois (1 200 $ intérêt + 800 $ capital) |
+|---|---|---|
+| Après 1 an | 0 $ d'avoir | 9 600 $ d'avoir |
+| Après 10 ans | 0 $ d'avoir | 96 000 $ d'avoir + prise de valeur probable |
+| Après 25 ans | 0 $ d'avoir | Logement payé — valeur nette de 400 000 $ à 800 000 $ (marché de Montréal) |
+
+La réponse classique : « Oui, mais je peux *investir la différence* entre le loyer et ce que coûterait une hypothèque ! »
+
+**Ce raisonnement est mathématiquement vrai dans un tableur. Il est sociologiquement faux dans la vraie vie.**
+
+**2. Le mythe du « je vais investir la différence »**
+
+L'étude de Bernstein et Koudijs (NBER/CFPB, 2021), *The Mortgage Piggy Bank*, démontre que **pour chaque dollar de capital hypothécaire remboursé, la valeur nette des ménages augmente de près d'un dollar.** Pourquoi ? Parce que les gens **ne réduisent pas leur consommation pour investir la différence** — le remboursement hypothécaire est la SEULE épargne qu'ils maintiennent de façon disciplinée sur 25 ans.
+
+L'hypothèque est ce qu'on appelle un **dispositif d'épargne forcée** (*forced savings mechanism*). Comme les cotisations au RRQ : on ne les « choisit » pas, et c'est précisément pour ça qu'elles fonctionnent. L'humain moyen n'est pas un investisseur rationnel optimisant son portefeuille sur 30 ans — c'est une personne qui, si l'argent reste dans son compte, le dépense.
+
+L'analyse de PWL Capital (2025) sur la période 2005-2024 montre que « louer + investir la différence » peut effectivement produire une valeur nette comparable à l'achat — **mais seulement si l'investisseur maintient une discipline parfaite pendant 20-33 ans, ne retire jamais l'argent pour une urgence, et obtient des rendements de marché constants.** En pratique, moins de 5 % des locataires épargnent et investissent la différence de façon systématique (source : RBC Economics, 2024).
+
+> **Le problème n'est pas que « louer + investir » soit mathématiquement faux. Le problème est que la mathématique décrit un être humain qui n'existe pas.**
+
+**3. Les données : l'écart de richesse propriétaires vs locataires**
+
+Selon l'Enquête sur la sécurité financière de Statistique Canada (2023) :
+- **Valeur nette médiane des propriétaires : ~1 380 000 $**
+- **Valeur nette médiane des locataires : ~274 000 $**
+- **Écart : 5 fois**
+
+Et cet écart n'est pas seulement dû au revenu (les propriétaires gagnent en moyenne 114 000 $/an vs 60 000 $/an pour les locataires — mais cet écart de revenu ne représente qu'un facteur de 1,9×, alors que l'écart de richesse est de 5×). Le logement *crée* de la richesse au-delà du simple revenu, via :
+- L'épargne forcée du capital hypothécaire
+- L'appréciation du bien (exonérée d'impôt sur la résidence principale)
+- L'effet de levier (vous gagnez la prise de valeur sur la totalité de la maison, pas seulement sur votre mise de fonds)
+
+Chez les jeunes ménages (moins de 35 ans), les propriétaires ont une valeur nette **10 fois supérieure** à celle des locataires du même âge. À l'approche de la retraite (55-64 ans), l'écart atteint **30 fois** — parce que 25 ans d'accumulation d'équité ont fait leur œuvre pendant que le locataire a payé 25 ans de loyer sans rien accumuler.
+
+L'IRIS (2024), dans son analyse *Les inégalités entre locataires et propriétaires vont-elles s'accroître ?*, conclut que la crise actuelle du logement **aggrave mécaniquement cet écart** : ceux qui ne peuvent pas accéder à la propriété aujourd'hui seront encore plus pauvres demain, non pas à cause de mauvais choix individuels, mais à cause d'un système qui a fait de la propriété le principal mécanisme de constitution de patrimoine — tout en en fermant l'accès.
+
+**4. La confusion chemin/objectif : l'hypothèque bancaire n'est pas la seule forme de propriété**
+
+C'est ici que l'analyse devient politique — et c'est probablement la source de la confusion de cette personne qui « n'aspire pas à la propriété ».
+
+Le capitalisme a réussi une opération idéologique remarquable : **faire croire que propriété = hypothèque bancaire.** Comme si la seule façon d'être propriétaire de son logement était de s'endetter pendant 25 ans auprès d'une banque privée. Cette équation implicite pousse certaines personnes à rejeter la propriété *parce qu'elles rejettent la servitude bancaire* — sans réaliser qu'elles rejettent du même coup la sécurité d'occupation, l'autonomie, et l'accumulation de patrimoine.
+
+**Ce n'est pas la propriété qu'elles rejettent. C'est l'hypothèque. Et l'hypothèque n'est qu'UN chemin parmi d'autres :**
+
+- **La coopérative d'habitation :** vous êtes collectivement propriétaire avec les autres résident·e·s. Pas de banque, pas de mise de fonds individuelle de 50 000 $. Loyer basé sur le coût réel. 1 300 coopératives existent déjà au Québec.
+- **La fiducie foncière communautaire (Community Land Trust) :** la communauté possède le terrain, vous possédez le bâtiment (ou les deux sont possédés collectivement). Le prix de revente est plafonné pour rester abordable à perpétuité. Modèle utilisé avec succès à Boston, Burlington, Londres, Bruxelles. Montréal en a créé une première en 2021 (Fiducie foncière de la Communauté Milton-Parc).
+- **L'autoconstruction et les coopératives de construction :** vous construisez vous-même, sans promoteur privé, sans marge de profit de 15-20 %. Réduit le coût de 30-50 %. Possible collectivement (habitats groupés, cohousing).
+- **Le bail emphytéotique (99 ans) :** vous êtes propriétaire du bâtiment, la Ville ou une fiducie reste propriétaire du terrain. Vous ne payez pas le prix du terrain — seulement celui du bâtiment. Vienne et Singapour utilisent ce modèle à grande échelle.
+- **L'héritage, la donation, la succession familiale :** posséder sans passer par une banque. Ce n'est pas « de la chance » — c'est le fonctionnement normal de toute société où le logement n'est pas une marchandise.
+
+> **Refuser la propriété parce qu'on refuse les banques, c'est comme refuser de manger parce qu'on refuse les supermarchés. La solution n'est pas de renoncer au repas — c'est de changer de fournisseur.**
+
+**5. « La liberté » de la location : une liberté de précarité**
+
+L'argument « je préfère la liberté de pouvoir déménager n'importe quand » mérite d'être examiné :
+- **Être propriétaire n'empêche pas de déménager.** On vend, on loue son bien, on le met en gestion. La « liberté » du locataire est un argument pour les personnes qui *peuvent* déménager — c'est-à-dire celles qui ont les moyens de payer un nouveau dépôt, les frais de déménagement, et un loyer potentiellement plus élevé.
+- **Le locataire n'est pas « libre » — il est à la merci du propriétaire.** Rénoviction. Reprise de logement. Hausse de loyer entre deux locataires (non régulée au Québec). Vente de l'immeuble à un nouveau propriétaire qui veut « optimiser » les loyers. Un propriétaire-occupant ne subit RIEN de tout cela.
+- **La liberté, c'est de contrôler son propre toit.** Ne pas avoir à demander la permission pour peindre un mur, avoir un animal, accueillir un·e proche, adapter le logement à un handicap, faire du bruit après 22h sans crainte d'expulsion.
+
+**6. Ce que ça révèle sur l'idéologie capitaliste**
+
+Qu'une personne en vienne à dire sincèrement « je ne vois pas la différence entre payer un loyer et payer une hypothèque » est un **triomphe de la naturalisation capitaliste.**
+
+Le capitalisme a réussi à :
+1. Faire de la propriété privée à crédit bancaire le SEUL modèle de propriété envisageable
+2. Rendre ce modéle tellement répulsif (endettement à vie, stress financier, dépendance aux taux d'intérét) que des gens préférent renoncer à la propriété elle-même
+3. Pendant ce temps, cette renonciation les maintient dans un systéme où leur loyer enrichit un propriétaire-investisseur — transfert net de richesse du locataire pauvre vers le propriétaire riche
+
+**Le piège est parfait :** si tu acceptes l'hypothèque, tu enrichis la banque (intérêts). Si tu refuses l'hypothèque et restes locataire, tu enrichis le propriétaire (loyer). **Dans les deux cas, tu ne possèdes rien à la fin — sauf que dans le premier, il te reste la maison.**
+
+La sortie de ce piège n'est ni « tous propriétaires avec hypothèque » ni « tous locataires libres ». Elle est :
+- **Propriété collective sans endettement bancaire** (coopératives)
+- **Propriété du sol par la collectivité, propriété du bâti par l'habitant** (fiducie foncière, bail emphytéotique)
+- **Logement municipal universel** (modèle viennois : tu es locataire de la Ville, pas d'un propriétaire privé. Et la Ville ne va pas te rénovicter pour maximiser le rendement.)
+
+> **Le débat « propriété privée vs location » est un faux débat fabriqué par le capitalisme pour cacher la seule question qui compte : qui possède le SOL, et dans quel but ? Si le sol appartient à la collectivité et que le bâti appartient à l'habitant (ou à la collectivité), la question hypothèque/disparait d'elle-même.**
+
+---
+
 ## Les causes structurelles de la crise
 
 ### 1. La financiarisation du logement
@@ -767,6 +860,18 @@ Le problème n'est pas technique. Il n'est pas économique. **Il est politique.*
 26. Future Skills Centre / Centre des Compétences futures (2025). « Do Immigrants Cause Higher Housing Prices? Myths and Realities about Immigration, Housing, and the Labour Market »
 27. The Breach (2024). « Migrants are building Canada's homes while getting blamed for housing policy failures »
 28. ISSofBC (2024). « Is immigration really driving Canada's housing affordability crisis? »
+
+### Propriété vs location — données et épargne forcée
+29. Statistique Canada (2023). « Enquête sur la sécurité financière — Actifs, dettes et valeur nette des familles canadiennes ». Octobre 2024.
+30. Bernstein, A. & Koudijs, P. (2021). « The Mortgage Piggy Bank: The Long-Run Costs and Benefits of Amortization ». *NBER Working Paper No. 28574* / *CFPB Office of Research Working Paper*. DOI: 10.3386/w28574
+31. PWL Capital (2025). « Renting vs. Owning a Home in Canada, 2005-2024 ». Rapport d'analyse.
+32. RBC Economics (2024). « Proof Point: Canadian Renters Face Higher Hurdles to Accumulating Wealth than Homeowners ». Décembre 2024.
+33. IRIS (2024). « Les inégalités entre locataires et propriétaires vont-elles s'accroître ? ». Blogue IRIS.
+34. Le Devoir (2024). « Disparité marquée entre la richesse des propriétaires et celle des locataires ». 29 octobre 2024.
+35. CMHC / SCHL (2023). « Does Owning a Home Build More Wealth? An Analysis of Homeownership and Wealth Accumulation ». Rapport de recherche.
+36. Shelterforce (2024). « Why Combining Community Land Trusts and Limited Equity Co-ops Benefits Residents ».
+37. Lincoln Institute of Land Policy (2014). « Shared Equity Homeownership: Community Land Trusts and Limited Equity Cooperatives ». Ehlenz, M.
+38. Fiducie foncière de la Communauté Milton-Parc (2021). Montréal — Première fiducie foncière communautaire au Québec.
 
 ---
 
