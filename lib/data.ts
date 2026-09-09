@@ -495,7 +495,7 @@ Et les droits ne se quémandent pas dans une banque alimentaire avec un logo de 
 
 Le parc de tentes de la rue Notre-Dame a atteint **près de 100 tentes** en 2026 — un record. Et on nous répète que la solution est simple : « il suffit de construire plus ».
 
-**La réalité est plus complexe.** Ce texte examine **sept mythes** qui paralysent le débat sur le logement, en les confrontant aux données empiriques et aux exemples internationaux.
+**La réalité est plus complexe.** Ce texte examine **huit mythes** qui paralysent le débat sur le logement, en les confrontant aux données empiriques et aux exemples internationaux.
 
 ---
 
@@ -619,6 +619,31 @@ Ce mythe est le **verrou idéologique** qui empêche toute discussion sérieuse.
 
 > **Tous les modèles réussis partagent un point commun : le logement est un bien social, pas un actif financier. Le système politique est secondaire. La volonté d'extraire le logement du marché spéculatif est primaire.**
 
+---
+
+## Mythe 8 : « L'immigration est la cause de la crise du logement »
+
+### Ce qu'on nous dit
+
+> « On fait rentrer 500 000 personnes par an et on n'a pas assez de logements. Le calcul est simple. Fermez les frontières et les loyers vont baisser. »
+
+### La réalité
+
+Ce mythe est le plus instrumentalisé politiquement — et le plus trompeur dans sa simplicité apparente.
+
+**1. La corrélation n'est pas une causalité.** En 2023, la population canadienne a augmenté de 3,2 % (la plus forte hausse depuis 1957), portée par ~805 000 résidents non permanents et ~472 000 résidents permanents (Statistique Canada). Dans le même temps, les loyers ont grimpé. Mais cette coïncidence temporelle masque la cause réelle : **la construction de logements est structurellement déficiente depuis 30 ans, bien avant l'accélération migratoire récente.**
+
+**2. La SCHL estime le déficit à 3,5 millions d'unités** d'ici 2030 pour rétablir l'abordabilité. Il faudrait **doubler** le rythme de construction annuel (de ~240 000 à 430 000-480 000), et ce **indépendamment des niveaux d'immigration**. Même si le Canada fermait ses frontières demain, la pénurie accumulée depuis 1993 continuerait de faire pression sur les prix.
+
+**3. Les immigrants construisent les logements.** Le secteur de la construction au Canada dépend massivement de la main-d'œuvre immigrante : environ **25 % des travailleurs de la construction** sont immigrants, et ce pourcentage grimpe à **40-50 % dans les grands centres urbains** (Statistique Canada, 2024). Sans immigration, la capacité de construire les logements nécessaires s'effondrerait — aggravant la crise au lieu de la résoudre.
+
+**4. L'effet net à long terme est neutre ou positif.** Le Bureau du Directeur parlementaire du budget (DPB, 2025) conclut que l'immigration augmente la demande de logements à court terme (décalage offre-demande), mais qu'à long terme, l'apport de main-d'œuvre dans la construction et l'élargissement de l'assiette fiscale permettent de financer davantage de logements sociaux et d'infrastructures.
+
+**5. Le cadrage « immigration = crise » est une diversion.** Le rapport *Do Immigrants Cause Higher Housing Prices?* (Future Skills Centre, 2025) identifie les vrais déterminants : financiarisation, zonage restrictif, retrait de l'État fédéral depuis 1993, et spéculation — les mêmes causes que nous détaillons ci-dessous. Blâmer l'immigration permet d'éviter de parler de ces politiques.
+
+**6. Les immigrants sont disproportionnément vulnérables à la crise.** Loin d'en être la cause, les nouveaux arrivants sont parmi les plus touchés : taux de propriété plus bas, loyers moyens plus élevés (car concentrés dans les grands centres), discrimination sur le marché locatif, surpeuplement des logements. L'ironie est cruelle : on les accuse de causer la crise pendant qu'ils en sont les premières victimes.
+
+> **Couper l'immigration sans construire de logements, c'est comme blâmer les passagers pour la pénurie de canots de sauvetage. Le bateau a été construit sans eux — et ils sont les premiers à bord à construire les canots.**
 
 ---
 
@@ -735,9 +760,17 @@ Le problème n'est pas technique. Il n'est pas économique. **Il est politique.*
 21. The Economist (2024). « Global Liveability Index 2024 »
 22. Policy Options / IRPP (2026). « Itinérance : réponse municipale nécessaire mais insuffisante »
 
+### Immigration et logement
+23. Statistique Canada (2024). « Estimations démographiques annuelles : Canada, provinces et territoires 2023-2024 »
+24. IRCC (2024). « Immigration and Housing Prices Across Municipalities in Canada ». Rapport de recherche.
+25. DPB / Bureau du Directeur parlementaire du budget (2025). « Modèle de projection du nombre de ménages et de la demande de logements »
+26. Future Skills Centre / Centre des Compétences futures (2025). « Do Immigrants Cause Higher Housing Prices? Myths and Realities about Immigration, Housing, and the Labour Market »
+27. The Breach (2024). « Migrants are building Canada's homes while getting blamed for housing policy failures »
+28. ISSofBC (2024). « Is immigration really driving Canada's housing affordability crisis? »
+
 ---
 
-*Dernière mise à jour : 3 septembre 2026. Document vivant — signalez-nous des études, données ou exemples pertinents, en particulier sur les modèles vietnamien, chinois et cubain dont les données en français/anglais sont moins accessibles.*
+*Dernière mise à jour : 3 septembre 2026. Document vivant — signalez-nous des études, données ou exemples pertinents, en particulier sur les modèles vietnamien, chinois et cubain dont les données en français/anglais sont moins accessibles.*. Document vivant — signalez-nous des études, données ou exemples pertinents, en particulier sur les modèles vietnamien, chinois et cubain dont les données en français/anglais sont moins accessibles.*
 `,
   },
 ];
