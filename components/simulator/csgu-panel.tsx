@@ -1,15 +1,14 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
-import { simulateCsgu, CSGU_STATS, CSGU_MYTHS, CSGU_FRAMEWORK, SALAIRE_A_VIE } from "@/lib/simulator/csgu";
+import { simulateCsgu } from "@/lib/simulator/csgu";
 import type { CsguParams } from "@/lib/simulator/csgu";
 import { useI18n } from "@/lib/i18n";
-import GlossaryTooltip from "@/components/ui/glossary-tooltip";
 
 const F = (n: number): string => n >= 1000 ? (n/1000).toFixed(1)+"G$" : n.toFixed(1)+"M$";
 const P = (n: number): string => n.toFixed(1)+"%";
 
-export function CsguPanel({ params, onChange }: { params: CsguParams; onChange: (p: CsguParams) => void }) {
+export function CsguPanel({ params }: { params: CsguParams; onChange: (p: CsguParams) => void }) {
   const { t } = useI18n();
   const [expanded, setExpanded] = useState(false);
   const o = useMemo(() => simulateCsgu(params), [params]);

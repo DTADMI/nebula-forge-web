@@ -10,7 +10,7 @@ function KpiBox({ label, value, color }: { label: string; value: string; color: 
   return <div className={`bg-gray-800/40 rounded-lg border ${m[color]||"border-gray-700/50"} px-2 py-1.5 text-center`}><p className="text-[10px] text-gray-500">{label}</p><p className={`text-xs font-mono font-semibold ${mt[color]||"text-gray-300"}`}>{value}</p></div>;
 }
 
-export function JobGuaranteePanelRender({ params, onChange }: { params: JobGuaranteeParams; onChange: (p: JobGuaranteeParams) => void }) {
+export function JobGuaranteePanelRender({ params }: { params: JobGuaranteeParams; onChange: (p: JobGuaranteeParams) => void }) {
   const { t } = useI18n();
   const [expanded, setExpanded] = useState(false);
   const o = useMemo(() => simulateJobGuarantee(params), [params]);

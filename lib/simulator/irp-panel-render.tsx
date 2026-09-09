@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import { simulateIrp, IRP_STATS, type IrpParams } from "@/lib/simulator/irp";
 import { useI18n } from "@/lib/i18n";
 
-export function IrpPanelRender({ params, onChange }: { params: IrpParams; onChange: (p: IrpParams) => void }) {
+export function IrpPanelRender({ params }: { params: IrpParams; onChange: (p: IrpParams) => void }) {
   const { t } = useI18n();
   const [expanded, setExpanded] = useState(false);
   const o = useMemo(() => simulateIrp(params), [params]);
