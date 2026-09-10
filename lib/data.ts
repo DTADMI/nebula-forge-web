@@ -1345,6 +1345,768 @@ The problem is not technical. It is not economic. **It is political.**
 
     `,
   },
+  {
+    id: "sante-capitalisme",
+    title: "À qui profite la maladie ? Comment le capitalisme casse la santé — et comment on la répare",
+    excerpt: "28,6 semaines d'attente. 23 746 morts sur les listes. 428 676 Québécois·es parti·e·s des urgences sans soins. Le système de santé n'est pas brisé parce qu'il est public — il est brisé parce qu'on l'a affamé pour le privatiser.",
+    date: "2026-09-04",
+    category: "Santé",
+    slug: "capitalisme-sante-systeme-medical",
+    content: `
+En 1962, les médecins de la Saskatchewan ont fait la grève.
+
+Leur revendication ? Ne pas être payés par l'État.
+
+Ils manifestaient *contre* le premier système d'assurance-maladie universel en Amérique du Nord, lancé le 1er juillet 1962 par le gouvernement CCF de Tommy Douglas — un pasteur baptiste socialiste qui allait être élu « plus grand Canadien de l'histoire » 42 ans plus tard. Les docteurs brandissaient des pancartes : « La médecine socialiste, c'est la fin de la liberté. »
+
+**60 ans plus tard**, le Canada dépense **30 % de moins par habitant** que les États-Unis pour des résultats de santé **meilleurs sur presque tous les indicateurs**. L'espérance de vie canadienne dépasse l'américaine de **3,5 ans**. La mortalité évitable est **40 % plus basse**. Et personne — personne — ne fait faillite parce qu'il a eu un cancer.
+
+Pourtant, le système est en crise. Et les mêmes voix qui criaient au « socialisme » en 1962 crient aujourd'hui à la « privatisation nécessaire ».
+
+**Ce texte n'est pas un éloge du statu quo.** Le système de santé canadien est cassé — 28,6 semaines d'attente médiane, 23 746 patients morts sur des listes d'attente en 2024-2025, 428 676 Québécois·es parti·e·s des urgences sans avoir vu un médecin. Mais la question n'est pas « public ou privé » — c'est **« à qui profite la maladie ? »**
+
+---
+
+> **Si votre maison brûle et que les pompiers mettent 28 semaines à arriver, le problème n'est pas que les pompiers sont publics. Le problème, c'est qu'on a coupé leur budget pendant 30 ans.**
+
+
+---
+
+## Comment on en est arrivé là : brève histoire d'un sabotage
+
+**1962. Saskatchewan.** Tommy Douglas, un premier ministre provincial socialiste, lance le premier régime public d'assurance-maladie en Amérique du Nord. Les médecins déclenchent une grève de 23 jours. Ils perdent. Le modèle est adopté par le fédéral en 1968, puis par toutes les provinces.
+
+Le Canada venait d'inventer un truc que même les Américains rêveraient d'avoir : **tu vas chez le médecin, tu montres ta carte soleil, tu reçois des soins. Zéro facture. Zéro faillite.**
+
+**1990s. Le virage du déficit.** Les gouvernements fédéral et provinciaux commencent à réduire les transferts en santé. Fermetures de lits d'hôpitaux. Gel des admissions en médecine. Coupes dans les soins à domicile. Le mantra : « faire plus avec moins ». **Spoiler : on ne peut pas faire plus avec moins. On fait moins avec moins.**
+
+**2020. COVID-19.** Le système, déjà exsangue après 30 ans de coupes, prend le choc de plein fouet. Les infirmières quittent en masse (burnout, salaires gelés, conditions de travail intenables). Les listes d'attente explosent. Et comme par hasard, les mêmes qui ont voté les coupes depuis 30 ans se mettent à dire : « Vous voyez ? Le public ne fonctionne pas. Il faut privatiser. »
+
+**C'est l'équivalent de crever les pneus d'une ambulance, puis de dire que le problème, c'est que les ambulances sont lentes.** C'est une stratégie qui a un nom : **starve the beast** — affamer la bête publique, puis pointer du doigt son cadavre en disant « vous voyez, l'État ne marche pas ».
+
+> **Le système de santé canadien n'est pas en crise parce qu'il est public. Il est en crise parce qu'on a passé 30 ans à le sous-financer pour « prouver » qu'il fallait le privatiser.**
+
+
+---
+
+## Le diagnostic : 6 chiffres qui font mal
+
+Avant de débunker les mythes, regardons l'ampleur du carnage :
+
+| Indicateur | Donnée | Source |
+|---|---|---|
+| Attente médiane (référence → traitement) | **28,6 semaines** — 208 % de plus qu'en 1993 (9,3 semaines) | Institut Fraser 2025 |
+| Patients morts sur liste d'attente | **23 746** en 2024-2025 (chiffre *incomplet*) | SecondStreet.org |
+| Québécois·es parti·e·s des urgences sans soins | **428 676** (11,6 % des visites) en 2024 | CBC / Radio-Canada |
+| Écart d'espérance de vie Montréal (riches vs pauvres) | **10 ans** entre quartiers | Santé publique Montréal |
+| Médecins québécois passés au privé | **Nombre record** en 2024 | Montreal Gazette |
+| Coût admin santé aux États-Unis vs Canada | **34,2 % vs 17 %** des dépenses | Annals of Internal Medicine |
+
+**28,6 semaines.** C'est plus de six mois. Si vous vous blessez aujourd'hui, vous verrez un spécialiste à peu près en même temps que vous terminerez votre prochain binge-watch de *Breaking Bad* — deux fois. Pendant ce temps, votre état s'aggrave, votre douleur chronique devient une invalidité, votre anxiété devient une dépression.
+
+**23 746 morts.** C'est l'équivalent de la population entière de Saint-Eustache qui disparaît chaque année, assise dans un salon à attendre un appel qui n'est jamais venu. Et ce chiffre est *sous-estimé* : il exclut l'Alberta, une partie du Manitoba, et les régions qui n'ont pas suivi leurs listes d'attente.
+
+**10 ans d'écart d'espérance de vie.** À Montréal, un homme né dans un quartier riche de Westmount vivra en moyenne 10 ans de plus qu'un homme né dans un quartier pauvre de Montréal-Nord. **Dix ans.** Ce n'est pas un problème de génétique. C'est un problème de code postal.
+
+---
+
+## Mythe 1 : « Le privé, c'est plus efficace »
+
+### Ce qu'on nous dit
+> « L'État est bureaucratique et inefficace. Le marché privé optimise, innove, et réduit les coûts. Confions la santé au privé et les listes d'attente vont fondre. »
+
+### La réalité
+
+C'est le mythe fondateur. Et il est **démontable en un seul chiffre : 34,2 % contre 17 %.**
+
+Aux États-Unis — le système de santé le plus privé du monde développé — **34,2 % des dépenses de santé partent en administration** : facturation, marketing, refus de remboursement, paperasse d'assurance, primes de PDG. Au Canada, avec son système à payeur unique, ce taux est de **17 %** (Annals of Internal Medicine, 2020).
+
+**Concrètement :** pour chaque dollar dépensé en santé aux États-Unis, 34 cents partent en bureaucratie privée. Le système de santé américain emploie plus de gens pour **refuser des soins** que pour **en donner**.
+
+Et le résultat ? Les États-Unis dépensent **2,5 fois plus par habitant** que la moyenne de l'OCDE (12 555 $ vs ~5 000 $), pour une espérance de vie de **78,4 ans** — **2,7 ans SOUS la moyenne de l'OCDE** (OECD Health at a Glance 2025). La mortalité évitable est de 217 pour 100 000 aux États-Unis contre 145 en moyenne OCDE.
+
+> **Le « marché » de la santé est le seul marché au monde où plus on dépense, moins on obtient. C'est un Death Star : coût faramineux, résultats décevants, et une bureaucratie massive pour justifier son existence.**
+
+C'est *Star Wars* à l'envers : le privé construit l'Étoile de la Mort (coût astronomique, résultats catastrophiques), pendant que les petits vaisseaux publics font le travail avec des miettes.
+
+
+---
+
+## Mythe 2 : « Laisser les riches aller au privé libère des places dans le public »
+
+### Ce qu'on nous dit
+> « Si les gens qui en ont les moyens vont se faire soigner au privé, ça désengorge le public. Tout le monde est gagnant. »
+
+### La réalité
+
+Ce mythe est l'un des plus dangereux parce qu'il sonne *presque* raisonnable. Il est aussi **empiriquement faux**.
+
+L'introduction d'un système privé parallèle **ne réduit pas les délais d'attente dans le système public**. Elle les **allonge**. Pourquoi ? Parce que le privé ne crée pas de nouveaux médecins par magie — il **aspire les mêmes médecins, infirmières et anesthésistes** du système public, qui était déjà en pénurie (CMA, 2024 ; PMC, 2006).
+
+**Le privé n'ajoute pas des ressources au système. Il se branche en parasite sur le bassin de main-d'œuvre du public.**
+
+Résultat documenté au Québec : des médecins passent au privé, facturent 200 $ la visite (non-couverte par la RAMQ), et pendant ce temps-là, leurs anciens patients du public attendent *encore plus longtemps* parce qu'il y a *encore moins de médecins* disponibles. En 2024, un nombre record de médecins québécois ont abandonné le public pour le privé (Montreal Gazette, 2024).
+
+Ironie suprême : la proposition du gouvernement du Québec de transférer les patients qui attendent depuis >1 an vers des cliniques privées à but lucratif a été accompagnée de l'aveu explicite que **cela coûterait PLUS cher aux contribuables** (Montreal Gazette, 2024). On privatise les profits, on socialise les coûts — le beurre, l'argent du beurre, et la crémière.
+
+> **Le privé en santé, c'est comme un canot de sauvetage qui vient « aider » un navire en détresse en embarquant d'abord les premiers ministres et les PDG, puis en recrutant les marins du navire public pour ramer.**
+
+---
+
+## Mythe 3 : « On n'a pas les moyens d'un système entièrement public »
+
+### Ce qu'on nous dit
+> « Le système public est un gouffre budgétaire. Regardez le déficit — on n'a tout simplement pas l'argent pour financer la santé publique correctement. »
+
+### La réalité
+
+**Le Canada dépense moins pour sa santé que presque tous les pays comparables.** En 2023, les dépenses totales de santé représentaient **12,2 % du PIB** — en dessous de la France (12,4 %), de l'Allemagne (12,9 %), des Pays-Bas (11,2 %)... et très loin des États-Unis (17,3 %). (OCDE, 2024)
+
+Et si on parle du Québec spécifiquement : le budget santé 2024-2025 est de **~60 G*, soit environ **38 % du budget provincial**. C'est beaucoup ? Oui. Mais c'est aussi le prix d'une population en santé.
+
+La question n'est pas « a-t-on les moyens ? » — c'est **« où va l'argent ? »** Actuellement, une part croissante va aux agences de placement privées qui louent des infirmières à l'hôpital public à 200 $ l'heure (3-4× le salaire normal), aux cliniques privées qui facturent la RAMQ pour des chirurgies simples, et aux firmes de consultants (McKinsey, Deloitte) payées pour « optimiser » le système. **On privatise la prestation tout en gardant le financement public — la pire combinaison possible.**
+
+Et si vous pensez que c'est déjà le pire, attendez de voir Taïwan. L'île de 23 millions d'habitants gère un système de santé à payeur unique (National Health Insurance) depuis 1995, avec **moins de 7 % du PIB**. Résultat : couverture universelle, carte à puce unique qui contient tout le dossier médical, et une **satisfaction publique de 85 %** (Commonwealth Fund, 2024).
+
+> **Quand Taïwan peut couvrir tout le monde pour 7 % du PIB, la question n'est pas « a-t-on les moyens du public ? » — c'est « combien d'intermédiaires parasites on tolère avant de dire stop ? »**
+
+
+---
+
+## Mythe 4 : « Les listes d'attente sont inévitables — tous les systèmes publics en ont »
+
+### Ce qu'on nous dit
+> « Les listes d'attente, c'est le prix à payer pour un système universel. Même le NHS au Royaume-Uni a des listes d'attente monstres. On ne peut pas tout avoir. »
+
+### La réalité
+
+Les listes d'attente ne sont pas une loi de la nature. Ce sont le **résultat direct de décisions budgétaires**.
+
+Regardons les données du *Commonwealth Fund Mirror Mirror 2024* — le classement le plus respecté des systèmes de santé :
+
+| Rang | Pays | Accès aux soins | Résultats |
+|---|---|---|---|
+| 1 | Australie | Excellent | Excellent |
+| 2 | Pays-Bas | Excellent | Excellent |
+| 3 | Royaume-Uni | Bon | Bon (mixte) |
+| ... | ... | ... | ... |
+| 10 | États-Unis | Dernier | Dernier |
+
+Le Canada, qui n'apparaît pas dans le top 3, souffre spécifiquement d'un **sous-financement chronique des soins primaires et de la prévention** — pas d'un excès de public.
+
+L'Australie a un système mixte public-privé — mais avec une **couverture universelle obligatoire**. Les Pays-Bas ont un système d'assurance privée obligatoire — mais **strictement régulé et sans but lucratif**. Le Royaume-Uni a un NHS 100 % public qui, malgré 15 ans de coupes conservatrices, reste dans le top 3 mondial.
+
+**Le point commun des systèmes performants n'est pas la propriété privée ou publique. C'est l'absence d'obstacles financiers aux soins et un investissement soutenu dans la prévention.**
+
+Et pour ceux qui pointent les listes d'attente du NHS : oui, elles sont longues. Mais elles ne le sont pas devenues par hasard. Elles ont explosé **après 2010**, quand le gouvernement Cameron a imposé l'austérité la plus sévère depuis la guerre. Les coupes cumulées du NHS sont estimées à **40 milliards de livres** entre 2010 et 2024.
+
+> **Les listes d'attente ne sont pas le symptôme d'un échec de la médecine publique. Elles sont le symptôme d'un succès de l'austérité.**
+
+
+---
+
+## Mythe 5 : « La pénurie de médecins est une fatalité démographique »
+
+### Ce qu'on nous dit
+> « Les baby-boomers prennent leur retraite, il n'y a simplement pas assez de médecins. Ce n'est la faute de personne. »
+
+### La réalité
+
+Ce mythe a un nom, un chiffre, et un pays qui l'a inventé : **le numerus clausus français.**
+
+*(Petite note : l'expression que vous cherchez est bien « numerus clausus », du latin « nombre fermé ». C'est le système qui a plafonné le nombre de places en première année de médecine en France pendant plus de 50 ans.)*
+
+**Instauré en 1971**, le numerus clausus limitait le nombre d'étudiants admis en médecine — officiellement pour « contrôler les dépenses », officieusement pour préserver le statut et les revenus de la profession. Résultat : la France a formé **trop peu de médecins pendant 50 ans**, créant des « déserts médicaux » où des millions de personnes n'ont aucun médecin de famille à moins de 30 minutes de route.
+
+La France compte aujourd'hui **241 255 médecins** (357,9 pour 100 000 habitants) — un chiffre correct en moyenne, mais avec des inégalités territoriales criantes. Le numerus clausus n'a été remplacé par le « numerus apertus » qu'en 2019... et n'est **complètement démantelé que depuis juin 2025** (Loi Neuder).
+
+**50 ans de retard.** Une génération entière de médecins qui n'ont jamais existé.
+
+Au Québec, le même mécanisme existe : les quotas d'admission en médecine sont fixés par le gouvernement, et ils ont été **gelés ou réduits** pendant des décennies. Le nombre de places en médecine familiale n'a pas suivi la croissance démographique. Et pendant ce temps, on nous dit que « c'est la démographie ».
+
+**La démographie, c'est un facteur. Mais un plafond administratif volontaire sur la formation des médecins, ce n'est pas de la démographie — c'est de la politique.**
+
+> **On ne peut pas se plaindre de la pénurie d'eau tout en fermant volontairement les robinets depuis 50 ans. Le numerus clausus, c'est le robinet fermé qu'on accuse ensuite de ne pas couler.**
+
+
+---
+
+## Mythe 6 : « Le système de santé le plus cher doit être le meilleur »
+
+### Ce qu'on nous dit
+> « Les États-Unis ont la meilleure médecine du monde — c'est pour ça qu'elle coûte cher. Les gens viennent du monde entier se faire soigner là-bas. »
+
+### La réalité
+
+Ah oui, le « tourisme médical » comme argument. Puisqu'on parle de tourisme : **les Américains vont se faire soigner à Cuba.** Oui, Cuba.
+
+Cuba dépense **558 $ par habitant** en santé — soit **1/15e du budget américain** — et obtient des résultats comparables ou supérieurs sur les indicateurs de santé de base (espérance de vie, mortalité infantile, couverture vaccinale). Pas à cause d'une technologie supérieure — parce que le système cubain investit massivement dans **les soins primaires et la prévention**, avec un médecin de famille par quartier qui *connaît* ses patients.
+
+Et les vrais touristes médicaux ? Ils ne vont pas aux États-Unis pour le système. Ils vont à la Mayo Clinic, à Cleveland, à Johns Hopkins — **des îlots d'excellence dans un océan de médiocrité administrative.** Le touriste médical saoudien qui paie 500 000 $ pour une chirurgie cardiaque ne compense pas les 500 000 Américains qui font faillite chaque année à cause de factures médicales.
+
+Le coût américain est gonflé par :
+- L'administration (34,2 % comme on l'a vu)
+- Les intermédiaires : assureurs, PBMs (Pharmacy Benefit Managers) qui négocient les prix des médicaments au nom des assureurs mais se servent au passage — la FTC les a poursuivis en septembre 2024 pour avoir *artificiellement gonflé le prix de l'insuline* pour maximiser leurs profits
+- Le marketing pharmaceutique : les laboratoires américains dépensent plus en publicité qu'en R&D
+- Les prix : l'insuline qui coûte 10 $ à produire se vend 300 $ aux États-Unis. Même médicament. Même usine. Ailleurs, elle est plafonnée.
+
+> **Le système de santé américain n'est pas cher parce qu'il est bon. Il est cher parce qu'il y a une armée de parasites entre vous et votre médecin, et chacun prend sa commission. C'est la bureaucratie privée la plus coûteuse de l'histoire humaine.**
+
+---
+
+## Mythe 7 : « La santé publique = socialisme = échec garanti. On l'a essayé, ça ne marche nulle part. »
+
+### Ce qu'on nous dit
+> « La médecine socialiste, c'est la bureaucratie, les pénuries, les listes d'attente. Tous les pays qui ont essayé ont échoué. Le capitalisme a sorti des millions de gens de la pauvreté. Confions-lui la santé. »
+
+### La réalité
+
+Ce mythe est le verrou idéologique ultime. C'est celui qui fait qu'on peut regarder un système qui fonctionne et dire « c'est un échec », et regarder un système qui échoue et dire « c'est un succès ». Démontons-le en 5 points :
+
+**1. La « médecine socialiste » a sauvé des millions de vies.** Le NHS britannique, crée en 1948 par un gouvernement travailliste, a réduit la mortalité infantile de 50 % en 10 ans. L'assurance-maladie canadienne a éliminé la faillite médicale. Le système cubain a les mêmes résultats que les États-Unis pour 1/15e du coût.
+
+**2. Le capitalisme n'a pas « sorti des millions de gens de la pauvreté » — la redistribution et la régulation l'ont fait.** L'État-providence d'après-guerre (sécurité sociale, santé publique, éducation gratuite) est ce qui a sorti les classes populaires occidentales de la misère — et c'était explicitement un compromis entre capitalisme et socialisme inspiré par la peur que la classe ouvrière ne vote communiste.
+
+**3. Le problème n'est pas « santé publique vs santé privée » — c'est « santé comme droit vs santé comme marchandise ».** L'Australie, les Pays-Bas, l'Allemagne, Taïwan, le Japon — tous ces pays ont des systèmes hybrides qui fonctionnent. Leur point commun n'est pas le mode de propriété. C'est l'universalité de la couverture et l'absence d'obstacles financiers.
+
+**4. La souffrance est profitable.** Dans *Fullmetal Alchemist*, l'antagoniste Father crée un cercle de transmutation géant pour siphonner des millions d'âmes — parce que la souffrance humaine est le carburant de son ascension. L'industrie de la santé privée fonctionne sur le même principe : plus les gens sont malades longtemps, plus ils génèrent de profits. La prévention est un mauvais investissement pour un actionnaire. Une maladie chronique bien gérée, c'est une rente à vie.
+
+**5. Le « marché » ne peut pas résoudre un problème où le consommateur n'a pas le choix.** Vous ne « magasinez » pas un chirurgien cardiaque quand vous avez une crise cardiaque. Vous ne comparez pas les prix des chimiothérapies sur Amazon. Le concept même de « consommateur de soins » est absurde — le patient n'est pas un client, c'est une personne qui a besoin d'aide, immédiatement, sans conditions.
+
+> **Le socialisme en santé n'est pas une utopie. C'est le nom qu'on donne à l'idée que tu ne devrais pas avoir à faire un GoFundMe pour payer ta chimio. Et le fait que cette phrase soit politique est un arrêt de mort pour des milliers de personnes chaque année.**
+
+
+---
+
+## Les causes structurelles : pourquoi le système craque
+
+### 1. Le sous-financement organisé
+
+Le Canada dépense **moins que la moyenne OCDE** pour la santé en pourcentage du PIB (12,2 % vs 12,9 %) — mais la vraie anomalie est la **répartition** : on finance bien les hôpitaux et les médecins spécialistes, mais **très mal** les soins primaires, la prévention, la santé mentale et le soutien à domicile. C'est le modèle « sauver les gens après qu'ils tombent, ne jamais les rattraper avant ».
+
+### 2. La financiarisation des soins
+
+Depuis les années 1990, des chaînes de cliniques privées, des fonds d'investissement et des REITs de santé entrent dans le système de santé canadien comme dans un marché. Des cliniques de chirurgie privées facturent la RAMQ tout en versant des dividendes à des actionnaires. Des agences de placement louent des infirmières à **200 $/heure** à l'hôpital public — alors que le même hôpital les paie 45 $/heure en interne. La différence ? Elle sort du système public et va aux actionnaires de l'agence.
+
+### 3. Le numerus clausus et le plafonnement de la formation
+
+Comme expliqué, la France a plafonné la formation médicale pendant 50 ans, et le Québec l'a imité sous d'autres formes. On a formé « juste assez » de médecins pour créer une pénurie permanente, devenue un argument pour privatiser.
+
+### 4. La dépendance au privé dans la chaîne d'approvisionnement
+
+Médicaments, équipements, logiciels, agences de placement : le système public dépend de fournisseurs privés qui fixent leurs prix. Quand un seul fabricant contrôle un médicament essentiel, il peut fixer le prix qu'il veut. Le Canada est le seul pays du G7 **sans organisme public d'approvisionnement pharmaceutique à grande échelle** — les prix sont négociés par province, ce qui affaiblit tout le monde.
+
+### 5. L'inégalité comme maladie
+
+Le gradient de santé à Montréal est brutal : **10 ans d'écart d'espérance de vie** entre quartiers riches et pauvres. Ce n'est pas la génétique — c'est le logement insalubre, la pollution industrielle, le stress chronique de la précarité, l'accès moindre à la nourriture saine. **Le système de santé ne peut pas réparer ce que le marché immobilier et le marché du travail brisent.**
+
+---
+
+## Le programme pour Montréal : 7 propositions concrètes
+
+### 1. Plan de recrutement et de formation massif (anti-numerus clausus)
+
+**Objectif :** doubler les places en médecine de famille et en soins infirmiers sur 10 ans.
+
+- Augmenter les admissions en médecine de 3 000 à **6 000 places/an** au Québec d'ici 2035
+- Créer des **bourses d'engagement** : scolarité gratuite en échange de 5 ans de service dans un CLSC ou une région
+- Programme de reconnaissance accélérée pour les médecins immigrés (les « super-numérus » — ironie de l'histoire, on a déjà l'oeil)
+- Obligation de service public : tout nouveau médecin doit exercer **5 ans dans le public** avant de pouvoir s'établir au privé (recommandation du Collège des médecins du Québec)
+
+### 2. Suppression des intermédiaires parasites
+
+**Objectif :** éliminer les primes de profit dans la chaîne de soins.
+
+- **Interdire** les agences de placement privées à but lucratif pour les infirmières — embaucher directement à **60 $/heure** au lieu de 200 $/heure
+- Créer une **centrale d'approvisionnement public** pour les médicaments, avec la France, l'Allemagne et le Benelux (achat en commun = prix 40-60 % plus bas)
+- **Interdire** la publicité pharmaceutique directe au consommateur (comme en France et dans l'Union européenne)
+
+### 3. Redéploiement massif vers le primaire et la prévention
+
+**Objectif :** sortir le système du mode « pompier » vers le mode « dentiste ».
+
+- **1 000 nouveaux médecins de famille** affectés à des « CLSC renforcés » avec travailleurs sociaux, nutritionnistes, psychologues
+- **Infirmières praticiennes spécialisées** autonomes dans chaque quartier (modèle du programme des « infirmières cliniciennes » de l'Ontario, étendu)
+- **Cliniques de dépistage mobiles** pour les quartiers défavorisés (dépistage du diabète, du cancer du col, de la tension artérielle)
+- **Équipes mixtes** : 1 médecin + 3 infirmières + 1 nutritionniste + 1 travailleur social + 1 pharmacien par 5 000 habitants
+
+### 4. Assurance médicaments publique universelle (régime unique)
+
+**Objectif :** un régime d'assurance-médicaments public, à payeur unique, pour tous.
+
+- Fusionner les régimes publics et les assurances privées en **un seul régime public**
+- **Rembourser 100 %** des médicaments essentiels (liste de l'OMS)
+- Négocier les prix en **monopsone** : le Canada, avec ses 40 millions d'habitants, peut obtenir les mêmes prix que la France ou l'Australie s'il négocie en bloc
+- Le coût est estimé à **~15 G$/an** — financé par les cotisations existantes + taxes sur les profits des grandes pharmaceutiques
+
+### 5. Soins à domicile et longue durée gratuits
+
+**Objectif :** sortir les personnes âgées du modèle « hébergement privé à 4 000 $/mois ».
+
+- **10 000 places** de soins à domicile publics d'ici 2030
+- **CHSLD publics** : plafonner le coût pour les résidents à **20 % du revenu**
+- Programme de « maison intergénérationnelle » subventionnée pour le maintien à domicile
+
+### 6. Démocratisation de la gouvernance
+
+**Objectif :** que les patients et les soignants décident, pas les consultants.
+
+- **Conseils d'administration d'hôpitaux** avec des sièges élus pour les patients, les syndicats, les comités de usagers
+- **Budgets participatifs** dans les CIUSSS (min. 10 % du budget discrétionnaire)
+- **Publication obligatoire** de tous les contrats avec le privé (agences, consultants, cliniques) sur un portail ouvert
+
+### 7. Santé comme droit constitutionnel
+
+**Objectif :** inscrire la santé dans la Charte, pour protéger contre les privatisations futures.
+
+- **Amender la Loi canadienne sur la santé** pour clarifier l'interdiction de la facturation parallèle, avec sanctions automatiques (réduction des transferts) en cas de violation
+- **Charte québécoise** : ajouter le droit à la santé à la Charte des droits et libertés de la personne
+- Créer un **Commissaire à la santé** indépendant avec pouvoir d'enquête et de sanction
+
+
+---
+
+## Le lien avec nos simulateurs
+
+La crise de la santé n'est pas un accident isolé. Elle est connectée à tous les mécanismes de redistribution que notre [simulateur économique Québec/Canada](/simulator) modélise :
+
+| Domaine | Simulateur | Lien avec la santé |
+|---|---|---|
+| Fiscalité | **Impôt sur la fortune** | Taxer la fortune > 2 M$ finance la prévention et les soins primaires |
+| Entreprises | **IRP** (Impôt de Répartition) | Taxer la part capital décourage l'extraction de profits des cliniques privées |
+| Revenu | **IUR** (Impôt Unique sur le Revenu) | Financer l'assurance-médicaments publique sans impôt sur le travail |
+| Revenu | **CSGU** (Cotisation Sociale Universelle) | Un salaire à vie libère les gens de la peur de perdre leur job en cas de maladie |
+| Emploi | **Garantie d'Emploi** | Employer les « bras cassés » du système : prévention, accompagnement |
+| Foncier | **Nationalisation partielle** | Hôpitaux publics construits sur des terrains publics = pas de loyer spéculatif |
+| Démocratie | **Dépolitisation** | Réduire le lobbying des pharmaceutiques et des cliniques privées |
+| Logement | *(futur module)* | Le logement insalubre cause les 10 ans d'écart d'espérance de vie |
+
+**Un futur module « Simulateur de Santé »** est en préparation. Il modélisera l'impact de :
+- La scolarité gratuite en médecine vs le numerus clausus
+- L'assurance-médicaments publique vs le modèle hybride actuel
+- Le redéploiement vers la prévention vs les soins curatifs
+- La nationalisation des soins à domicile vs les CHSLD privés
+
+Avec des curseurs pour visualiser l'effet sur les listes d'attente, les décès évitables, et le coût par habitant.
+
+---
+
+## Conclusion
+
+En 1962, les médecins de la Saskatchewan ont fait la grève contre l'assurance-maladie publique. Ils ont perdu, et le Canada en est sorti meilleur. Aujourd'hui, le même combat se rejoue entre ceux qui veulent soigner et ceux qui veulent profiter.
+
+**La santé n'est pas un marché.** Ce n'est pas un produit, ce n'est pas un service, ce n'est pas une marchandise. C'est un droit. Et comme tout droit, il se conquiert par le rapport de force politique, pas par la bonne volonté des actionnaires.
+
+Le système canadien ne fait pas faillite parce qu'il est public. Il fait faillite parce qu'on l'a affamé pour le privatiser. **Et la solution n'est pas de privatiser davantage — c'est de financer, de former, de prévenir, et de démocratiser.**
+
+La santé publique est un échec ? Non. Elle est une promesse qu'on a cessé de tenir.
+
+La question n'est pas « combien coûte la santé publique ? » — c'est **« combien coûte la maladie au profit privé ? »**
+
+> **« Nous nous réveillons chaque matin avec la conviction que tout ce qui est nécessaire pour que la santé devienne un droit, c'est que nous décidions collectivement qu'elle l'est. »**
+> — *Adapté de Tommy Douglas, le père de l'assurance-maladie canadienne*
+
+---
+
+## Sources et références
+
+### Données canadiennes et québécoises
+1. Fraser Institute (2025). « Waiting Your Turn: Wait Times for Health Care in Canada, 2025 »
+2. SecondStreet.org (2025). « 23,746 Patients Died on Waitlists in Past Year » (données d'accès à l'information)
+3. ICIS / CIHI (2025). « Wait Times for Priority Procedures in Canada »
+4. CBC / Radio-Canada (2024). « Quebecers went to the ER and left without care in 2024 »
+5. Montreal Gazette (2024). « Quebec doctors are abandoning the public system in record numbers »
+6. Santé publique Montréal (2024). Rapport sur les inégalités sociales de santé
+7. Fondation du Grand Montréal (2024). « Iniquités territoriales »
+
+### France et numerus clausus
+8. Vie-Publique (2025). « Loi Neuder sur les études de médecine »
+9. DREES (2025). « Démographie des professions de santé en France »
+
+### Comparaisons internationales
+10. OECD (2025). « Health at a Glance 2025 »
+11. Commonwealth Fund (2024). « Mirror, Mirror 2024: A Portrait of the Failing U.S. Health System »
+12. Commonwealth Fund (2024). « Taiwan: International Health Care System Profiles »
+13. Annals of Internal Medicine (2020). « Health Care Administrative Costs in the US and Canada », Himmelstein et al.
+
+### Privatisation et preuves
+14. Canadian Medical Association (2024). « Public and private health care in Canada »
+15. PMC / CMAJ (2006). « A parallel private-pay system will worsen access to publicly funded surgery »
+16. Ontario Health Coalition. « Eroding Public Medicare: For-Profit MRI/CT Clinics across Canada »
+17. Globe and Mail (2025). « Alberta Bill 11: public-private health care model breaches Canada Health Act »
+
+### Pharmaceutiques et financiarisation
+18. Federal Trade Commission (2024). « FTC sues prescription drug middlemen for artificially inflating insulin prices »
+19. Annals of Internal Medicine (2013). « Hospital Administrative Costs in Eight Nations », Health Affairs
+20. Hardman & Co (2024). « 2024 Pharma Statistics »
+21. Fierce Pharma (2024). « Top 20 Pharma Companies 2024 Revenue »
+
+### Histoire
+22. The Canadian Encyclopedia. « Saskatchewan Doctors' Strike (1962) »
+23. Parks Canada (2025). « Government recognizes the Saskatchewan Doctors' Strike of 1962 »
+
+### Cadres conceptuels
+24. The Lancet (2023). « Commercial Determinants of Health »
+25. BMJ Global Health (2023). « Capitalogenic Disease »
+26. Social Science & Medicine (2020). « Global capitalism as a societal determinant of health »
+
+---
+
+*Dernière mise à jour : 4 septembre 2026. Document vivant — signalez-nous des données, études ou exemples pertinents.*
+
+    `,    contentEn: `
+In 1962, Saskatchewan doctors went on strike.
+
+Their demand? Not to be paid by the State.
+
+They were protesting *against* the first universal health insurance system in North America, launched July 1, 1962, by Tommy Douglas's CCF government — a Baptist socialist preacher who would be voted "Greatest Canadian" 42 years later. The doctors waved signs: "Socialist medicine means the end of freedom."
+
+**60 years later**, Canada spends **30% less per capita** than the United States for **better health outcomes on almost every indicator**. Canadian life expectancy exceeds America's by **3.5 years**. Avoidable mortality is **40% lower**. And nobody — nobody — goes bankrupt because they got cancer.
+
+Yet the system is in crisis. And the same voices that cried "socialism" in 1962 now cry "necessary privatization."
+
+**This is not a defense of the status quo.** Canada's health system is broken — 28.6 weeks median wait, 23,746 patients dead on waiting lists in 2024-2025, 428,676 Quebecers who left emergency rooms without seeing a doctor. But the question is not "public or private" — it's **"who profits from illness?"**
+
+---
+
+> **If your house is on fire and the firefighters take 28 weeks to arrive, the problem isn't that the firefighters are public. The problem is that we cut their budget for 30 years.**
+
+
+---
+
+## How We Got Here: A Brief History of Sabotage
+
+**1962. Saskatchewan.** Tommy Douglas, a socialist provincial premier, launches the first public health insurance system in North America. Doctors launch a 23-day strike. They lose. The model is adopted federally in 1968, then by every province.
+
+Canada had just invented something even Americans would dream of: **you go to the doctor, show your health card, receive care. Zero bills. Zero bankruptcy.**
+
+**1990s. The deficit pivot.** Federal and provincial governments begin cutting health transfers. Hospital bed closures. Freezes on medical school admissions. Cuts to home care. The mantra: "do more with less." **Spoiler: you can't do more with less. You do less with less.**
+
+**2020. COVID-19.** The system, already exsanguinated after 30 years of cuts, takes the shock head-on. Nurses leave en masse (burnout, frozen wages, untenable conditions). Waitlists explode. And conveniently, the same people who voted for 30 years of cuts start saying: "See? The public system doesn't work. We must privatize."
+
+**This is the equivalent of slashing an ambulance's tires, then claiming the problem is that ambulances are slow.** It's a strategy with a name: **starve the beast** — starve the public beast, then point at its corpse saying "see, the State doesn't work."
+
+> **Canada's health system isn't in crisis because it's public. It's in crisis because we spent 30 years underfunding it to "prove" it needed privatizing.**
+
+
+---
+
+## The Diagnosis: 6 Numbers That Hurt
+
+Before debunking the myths, let's look at the scale of the damage:
+
+| Indicator | Data | Source |
+|---|---|---|
+| Median wait (referral → treatment) | **28.6 weeks** — 208% more than 1993 (9.3 weeks) | Fraser Institute 2025 |
+| Patients dead on waiting lists | **23,746** in 2024-2025 (*incomplete* figure) | SecondStreet.org |
+| Quebecers leaving ER without care | **428,676** (11.6% of visits) in 2024 | CBC / Radio-Canada |
+| Montreal life expectancy gap (rich vs poor) | **10 years** between neighborhoods | Montreal Public Health |
+| Quebec doctors moving to private practice | **Record numbers** in 2024 | Montreal Gazette |
+| US vs Canada admin costs | **34.2% vs 17%** of spending | Annals of Internal Medicine |
+
+**28.6 weeks.** That's over six months. If you get injured today, you'll see a specialist at roughly the same time you finish your next binge-watch of *Breaking Bad* — twice. Meanwhile, your condition worsens, your chronic pain becomes a disability, your anxiety becomes depression.
+
+**23,746 deaths.** That's the entire population of a mid-sized town vanishing each year, sitting in a living room waiting for a call that never comes. And this figure is *underestimated*: it excludes Alberta, part of Manitoba, and regions that don't track their waitlists.
+
+**10-year life expectancy gap.** In Montreal, a man born in wealthy Westmount will live on average 10 years longer than a man born in poor Montreal-Nord. **Ten years.** This isn't genetics. It's a postal code problem.
+
+---
+
+## Myth 1: "The Private Sector Is More Efficient"
+
+### What They Say
+> "The State is bureaucratic and inefficient. The private market optimizes, innovates, and cuts costs. Hand healthcare to the private sector and waitlists will melt."
+
+### The Reality
+
+This is the founding myth. And it's **debunkable with a single number: 34.2% versus 17%.**
+
+In the United States — the most privatized healthcare system in the developed world — **34.2% of health spending goes to administration**: billing, marketing, claim denials, insurance paperwork, CEO bonuses. In Canada, with its single-payer system, that rate is **17%** (Annals of Internal Medicine, 2020).
+
+**Concretely:** for every dollar spent on healthcare in the US, 34 cents go to private bureaucracy. The American healthcare system employs more people to **deny care** than to **provide it**.
+
+And the result? The US spends **2.5 times more per capita** than the OECD average (2,555 vs ~,000), for a life expectancy of **78.4 years** — **2.7 years BELOW the OECD average** (OECD Health at a Glance 2025). Avoidable mortality is 217 per 100,000 in the US versus 145 OECD average.
+
+> **The healthcare "market" is the only market in the world where the more you spend, the less you get. It's a Death Star: astronomical cost, disappointing results, and a massive bureaucracy to justify its existence.**
+
+It's *Star Wars* in reverse: the private sector builds the Death Star (astronomical cost, catastrophic results), while the small public ships do the work on scraps.
+
+
+---
+
+## Myth 2: "Letting the Rich Go Private Frees Up Space in the Public System"
+
+### What They Say
+> "If people who can afford it go private, it decongests the public system. Everyone wins."
+
+### The Reality
+
+This myth is one of the most dangerous because it sounds *almost* reasonable. It is also **empirically false**.
+
+Introducing a parallel private system **does not reduce wait times in the public system**. It **lengthens** them. Why? Because the private sector doesn't magically create new doctors — it **siphons the same doctors, nurses, and anesthesiologists** from the public system, which was already short-staffed (CMA, 2024; PMC, 2006).
+
+**The private sector doesn't add resources to the system. It plugs in as a parasite on the public system's labor pool.**
+
+Documented outcome in Quebec: doctors move to private practice, charge 00 per visit (not covered by RAMQ), and meanwhile their former public patients wait *even longer* because there are *even fewer doctors* available. In 2024, a record number of Quebec doctors abandoned the public system for private practice (Montreal Gazette, 2024).
+
+Supreme irony: the Quebec government's proposal to shift patients waiting >1 year to for-profit private clinics came with the explicit admission that **it would cost taxpayers MORE** (Montreal Gazette, 2024). Privatize the profits, socialize the costs — the butter, the butter's money, and the butter-maker's daughter.
+
+> **Private healthcare is like a lifeboat that comes to "help" a sinking ship by taking on the captains and CEOs first, then recruiting the public ship's sailors to row.**
+
+
+---
+
+## Myth 3: "We Can't Afford a Fully Public System"
+
+### What They Say
+> "The public system is a money pit. Look at the deficit — we simply don't have the money to properly fund public healthcare."
+
+### The Reality
+
+**Canada spends less on healthcare than almost every comparable country.** In 2023, total health spending was **12.2% of GDP** — below France (12.4%), Germany (12.9%), the Netherlands (11.2%)... and far below the US (17.3%). (OECD, 2024)
+
+And Quebec specifically: the 2024-2025 health budget is **~0B**, about **38% of the provincial budget**. Is that a lot? Yes. But it's also the price of a healthy population.
+
+The question isn't "can we afford it?" — it's **"where does the money go?"** Currently, a growing share goes to private staffing agencies renting nurses to public hospitals at **00/hour** (3-4x the normal wage), to private clinics billing RAMQ for simple surgeries, and to consulting firms (McKinsey, Deloitte) paid to "optimize" the system. **We privatize delivery while keeping public funding — the worst possible combination.**
+
+And if you think that's already the worst, wait until you see Taiwan. The 23-million-person island has run a single-payer system (National Health Insurance) since 1995, with **less than 7% of GDP**. Result: universal coverage, a single smart card containing the entire medical record, and **85% public satisfaction** (Commonwealth Fund, 2024).
+
+> **When Taiwan can cover everyone for 7% of GDP, the question isn't "can we afford public healthcare?" — it's "how many parasitic middlemen do we tolerate before saying stop?"**
+
+
+---
+
+## Myth 4: "Waitlists Are Inevitable — All Public Systems Have Them"
+
+### What They Say
+> "Waitlists are the price of universal healthcare. Even the UK's NHS has monstrous waitlists. You can't have everything."
+
+### The Reality
+
+Waitlists are not a law of nature. They are the **direct result of budget decisions.**
+
+The Commonwealth Fund Mirror Mirror 2024 — the most respected health system ranking:
+
+| Rank | Country | Access | Outcomes |
+|---|---|---|---|
+| 1 | Australia | Excellent | Excellent |
+| 2 | Netherlands | Excellent | Excellent |
+| 3 | United Kingdom | Good | Good (mixed) |
+| 10 | United States | Last | Last |
+
+Canada, which doesn't appear in the top 3, suffers specifically from **chronic underfunding of primary care and prevention** — not from excess public provision.
+
+Australia has a mixed public-private system — but with **mandatory universal coverage**. The Netherlands has mandatory private insurance — but **strictly regulated and non-profit**. The UK has a 100% public NHS that, despite 15 years of Conservative cuts, remains in the world's top 3.
+
+**The common thread of high-performing systems isn't public or private ownership. It's the absence of financial barriers to care and sustained investment in prevention.**
+
+And for those pointing to NHS waitlists: yes, they're long. But they didn't become long by accident. They exploded **after 2010**, when the Cameron government imposed the severest austerity since the war. Cumulative NHS cuts are estimated at **40 billion pounds** between 2010 and 2024.
+
+> **Waitlists aren't a symptom of public medicine failing. They're a symptom of austerity succeeding.**
+
+
+---
+
+## Myth 5: "The Doctor Shortage Is a Demographic Inevitability"
+
+### What They Say
+> "Baby boomers are retiring, there just aren't enough doctors. Nobody's fault."
+
+### The Reality
+
+This myth has a name, a number, and a country that invented it: **France's numerus clausus.**
+
+**Introduced in 1971**, the numerus clausus capped the number of medical students — officially to "control spending," unofficially to protect the profession's status and income. Result: France trained **too few doctors for 50 years**, creating "medical deserts" where millions of people have no family doctor within a 30-minute drive.
+
+France today has **241,255 doctors** (357.9 per 100,000 inhabitants) — a decent average, but with screaming territorial inequalities. The numerus clausus was only replaced by the "numerus apertus" in 2019... and is only **fully dismantled as of June 2025** (Loi Neuder).
+
+**50 years of delay.** An entire generation of doctors that never existed.
+
+In Quebec, the same mechanism exists: medical school admission quotas set by the government, **frozen or reduced for decades**. Family medicine slots didn't follow population growth. And meanwhile, we're told "it's demographics."
+
+**Demographics are a factor. But a voluntary administrative ceiling on doctor training — that's not demographics. That's politics.**
+
+> **You can't complain about water shortages while deliberately keeping the taps turned off for 50 years. The numerus clausus is the tap we closed, then blamed for not running.**
+
+---
+
+## Myth 6: "The Most Expensive System Must Be the Best"
+
+### What They Say
+> "The US has the best medicine in the world — that's why it costs so much. People come from all over the world for care there."
+
+### The Reality
+
+Ah yes, "medical tourism" as an argument. Speaking of tourism: **Americans go to Cuba for healthcare.** Yes, Cuba.
+
+Cuba spends **58 per capita** on health — **1/15th of the US budget** — and achieves comparable or better results on basic health indicators (life expectancy, infant mortality, vaccination coverage). Not because of superior technology — because the Cuban system invests massively in **primary care and prevention**, with one family doctor per neighborhood who *knows* their patients.
+
+And the real medical tourists? They don't go to the US for the *system*. They go to Mayo Clinic, Cleveland, Johns Hopkins — **islands of excellence in an ocean of administrative mediocrity.** The Saudi medical tourist paying 00,000 for cardiac surgery doesn't offset the 500,000 Americans who go bankrupt each year from medical bills.
+
+US costs are inflated by:
+- Administration (34.2% as we saw)
+- Middlemen: insurers, PBMs (Pharmacy Benefit Managers) negotiating drug prices for insurers while taking a cut — the FTC sued them in September 2024 for *artificially inflating insulin prices* to maximize their profits
+- Pharma marketing: US labs spend more on advertising than R&D
+- Pricing: insulin that costs 0 to produce sells for 00 in the US. Same drug. Same factory. Elsewhere, it's capped.
+
+> **The US healthcare system isn't expensive because it's good. It's expensive because there's an army of parasites between you and your doctor, and each one takes a commission. It's the most expensive private bureaucracy in human history.**
+
+---
+
+## Myth 7: "Public Healthcare = Socialism = Guaranteed Failure. We Tried It, It Doesn't Work Anywhere."
+
+### What They Say
+> "Socialist medicine means bureaucracy, shortages, waitlists. Every country that tried it failed. Capitalism lifted millions out of poverty. Let it handle healthcare."
+
+### The Reality
+
+This myth is the ultimate ideological lock. It's what allows people to look at a system that works and say "it's a failure," and look at a system that fails and say "it's a success." Let's dismantle it in 5 points:
+
+**1. "Socialist medicine" has saved millions of lives.** The British NHS, created in 1948 by a Labour government, cut infant mortality by 50% in 10 years. Canadian medicare eliminated medical bankruptcy. Cuba's system matches US outcomes at 1/15th the cost.
+
+**2. Capitalism didn't "lift millions out of poverty" — redistribution and regulation did.** The post-war welfare state (social security, public health, free education) is what lifted Western working classes out of misery — and it was explicitly a capitalist-socialist compromise inspired by the fear that workers would vote communist.
+
+**3. The problem isn't "public vs private healthcare" — it's "healthcare as a right vs healthcare as a commodity."** Australia, the Netherlands, Germany, Taiwan, Japan — all have hybrid systems that work. Their common thread isn't ownership type. It's universality of coverage and absence of financial barriers.
+
+**4. Suffering is profitable.** In *Fullmetal Alchemist*, the antagonist Father creates a giant transmutation circle to siphon millions of souls — because human suffering is the fuel for his ascension. The private healthcare industry works on the same principle: the longer people are sick, the more profit they generate. Prevention is a bad investment for a shareholder. A well-managed chronic disease is a lifetime annuity.
+
+**5. The "market" cannot solve a problem where the consumer has no choice.** You don't "shop" for a cardiac surgeon when you're having a heart attack. You don't compare chemotherapy prices on Amazon. The very concept of a "healthcare consumer" is absurd — the patient is not a customer, they're a person who needs help, immediately, unconditionally.
+
+> **Socialism in healthcare is not a utopia. It's the name we give to the idea that you shouldn't have to start a GoFundMe to pay for chemo. And the fact that this sentence is political is a death sentence for thousands of people every year.**
+
+
+---
+
+## Structural Causes: Why the System Is Cracking
+
+### 1. Organized Underfunding
+Canada spends less than the OECD average on healthcare as a percentage of GDP (12.2% vs 12.9%) — but the real anomaly is *distribution*: hospitals and specialists are well-funded, but primary care, prevention, mental health, and home support are starved. It's the "rescue people after they fall, never catch them before" model.
+
+### 2. The Financialization of Care
+Since the 1990s, private clinic chains, investment funds, and healthcare REITs have entered Canada's health system like a market. Private surgical clinics bill RAMQ while paying dividends to shareholders. Staffing agencies rent nurses to public hospitals at 00/hour — while the same hospital pays them 5/hour in-house. The difference? It leaves the public system and goes to shareholders.
+
+### 3. The Numerus Clausus and Training Caps
+As explained, France capped medical training for 50 years, and Quebec imitated it in other forms. We trained "just enough" doctors to create permanent scarcity — which became an argument for privatizing.
+
+### 4. Dependency on Private Supply Chains
+Drugs, equipment, software, staffing agencies: the public system depends on private suppliers who set their own prices. When a single manufacturer controls an essential drug, it sets whatever price it wants. Canada is the only G7 country without a large-scale public pharmaceutical procurement agency — prices are negotiated province by province, weakening everyone.
+
+### 5. Inequality as Illness
+Montreal's health gradient is brutal: a 10-year life expectancy gap between rich and poor neighborhoods. This isn't genetics — it's substandard housing, industrial pollution, chronic precarity stress, reduced access to healthy food. The healthcare system cannot fix what the housing market and labor market break.
+
+---
+
+## 7 Proposals for Montreal
+
+### 1. Massive Recruitment and Training Plan (Anti-Numerus Clausus)
+Double family medicine and nursing slots in 10 years. Medical admissions from 3,000 to 6,000/year by 2035. Free tuition in exchange for 5 years public service. 5-year public service obligation before private practice (Quebec College of Physicians' own recommendation).
+
+### 2. Eliminate Parasitic Intermediaries
+Ban for-profit private staffing agencies — hire directly at 0/hour instead of 00/hour. Create a public drug procurement agency (bulk purchasing = 40-60% lower prices). Ban direct-to-consumer pharma advertising.
+
+### 3. Massive Redeployment to Primary Care and Prevention
+1,000 new family physicians assigned to reinforced CLSCs with social workers, nutritionists, psychologists. Autonomous nurse practitioners in every neighborhood. Mobile screening clinics for disadvantaged districts. Mixed teams: 1 doctor + 3 nurses + 1 nutritionist + 1 social worker + 1 pharmacist per 5,000 residents.
+
+### 4. Universal Public Pharmacare (Single-Payer)
+Merge public and private plans into one single-payer public drug plan. 100% coverage for essential medications. Negotiate prices as a monopsony — 40 million Canadians can get the same prices as France or Australia. Estimated cost: ~5B/year — funded by existing contributions + taxes on large pharma profits.
+
+### 5. Free Home Care and Long-Term Care
+10,000 public home care slots by 2030. Cap long-term care costs at 20% of resident income. Subsidized intergenerational housing for aging in place.
+
+### 6. Democratic Governance
+Hospital boards with elected seats for patients, unions, and user committees. Participatory budgets in health districts (min. 10% of discretionary spending). Mandatory publication of all private contracts (consultants, clinics, agencies) on an open portal.
+
+### 7. Health as a Constitutional Right
+Amend the Canada Health Act to clarify prohibition on dual billing with automatic penalties. Add health rights to Quebec's Charter of Human Rights. Create an independent Health Commissioner with investigative and sanction powers.
+
+
+---
+
+## Link With Our Simulators
+
+The health crisis isn't an isolated accident. It's connected to every redistribution mechanism our [Quebec/Canada Economic Simulator](/simulator) models:
+
+| Domain | Simulator | Link to Health |
+|---|---|---|
+| Taxation | **Wealth Tax** | Taxing wealth > M funds prevention and primary care |
+| Enterprise | **IRP** (Distribution Tax) | Taxing capital share discourages profit extraction from clinics |
+| Income | **IUR** (Unified Income Tax) | Fund pharmacare without income tax on labor |
+| Income | **CSGU** (Universal Social Contribution) | Lifetime wage frees people from fear of job loss when sick |
+| Employment | **Job Guarantee** | Employ people in prevention and community health |
+| Land | **Partial Nationalization** | Public hospitals on public land = no speculative rent |
+| Democracy | **Depoliticization** | Reduce pharma and clinic lobbying power |
+| Housing | *(Future module)* | Substandard housing causes the 10-year life expectancy gap |
+
+**Coming soon:** a dedicated **Health Simulator** module modeling the impact of free medical school, universal pharmacare, prevention redeployment, and home care nationalization — with sliders for waitlist reduction, avoidable deaths, and per capita cost.
+
+---
+
+## Conclusion
+
+In 1962, Saskatchewan doctors went on strike against public health insurance. They lost, and Canada came out better. Today, the same battle is being replayed between those who want to heal and those who want to profit.
+
+**Healthcare is not a market.** It's not a product, not a service, not a commodity. It's a right. And like any right, it's won through political struggle, not shareholder goodwill.
+
+Canada's system isn't failing because it's public. It's failing because we starved it to privatize it. **And the solution isn't more privatization — it's funding, training, preventing, and democratizing.**
+
+Public healthcare is a failure? No. It's a promise we stopped keeping.
+
+The question isn't "how much does public healthcare cost?" — it's **"how much does private-profit illness cost?"**
+
+> **"We wake up every morning convinced that everything necessary for health to become a right is that we collectively decide it is."**
+> — *Adapted from Tommy Douglas, the father of Canadian medicare*
+
+---
+
+## Sources and References
+
+### Canadian and Quebec Data
+1. Fraser Institute (2025). "Waiting Your Turn: Wait Times for Health Care in Canada, 2025"
+2. SecondStreet.org (2025). "23,746 Patients Died on Waitlists in Past Year" (FOI data)
+3. CIHI (2025). "Wait Times for Priority Procedures in Canada"
+4. CBC / Radio-Canada (2024). "Quebecers Went to the ER and Left Without Care in 2024"
+5. Montreal Gazette (2024). "Quebec Doctors Are Abandoning the Public System in Record Numbers"
+6. Montreal Public Health (2024). Report on Social Inequalities in Health
+7. Foundation of Greater Montreal (2024). "Territorial Inequities"
+
+### France and the Numerus Clausus
+8. Vie-Publique (2025). "Loi Neuder sur les études de médecine"
+9. DREES (2025). "Demography of Health Professions in France"
+
+### International Comparisons
+10. OECD (2025). "Health at a Glance 2025"
+11. Commonwealth Fund (2024). "Mirror, Mirror 2024"
+12. Commonwealth Fund (2024). "Taiwan: International Health Care System Profiles"
+13. Himmelstein et al. (2020). "Health Care Administrative Costs in the US and Canada." Annals of Internal Medicine
+
+### Privatization Evidence
+14. Canadian Medical Association (2024). "Public and Private Health Care in Canada"
+15. PMC / CMAJ (2006). "A Parallel Private-Pay System Will Worsen Access to Publicly Funded Surgery"
+16. Ontario Health Coalition. "Eroding Public Medicare: For-Profit Clinics Across Canada"
+17. Globe and Mail (2025). "Alberta Bill 11 Breaches Canada Health Act"
+
+### Pharmaceuticals and Financialization
+18. FTC (2024). "FTC Sues Prescription Drug Middlemen for Artificially Inflating Insulin Prices"
+19. Himmelstein et al. (2013). "Hospital Administrative Costs in Eight Nations." Health Affairs
+20. Hardman & Co (2024). "2024 Pharma Statistics"
+21. Fierce Pharma (2024). "Top 20 Pharma Companies 2024 Revenue"
+
+### History
+22. The Canadian Encyclopedia. "Saskatchewan Doctors' Strike (1962)"
+23. Parks Canada (2025). "Government Recognizes the 1962 Saskatchewan Doctors' Strike"
+
+### Conceptual Frameworks
+24. The Lancet (2023). "Commercial Determinants of Health"
+25. BMJ Global Health (2023). "Capitalogenic Disease"
+26. Social Science & Medicine (2020). "Global Capitalism as a Societal Determinant of Health"
+
+---
+
+*Last updated: September 4, 2026. Living document — please send us relevant data, studies, or examples.*
+
+    `,
+
+  },
 ];
 
 const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(

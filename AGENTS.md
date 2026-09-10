@@ -36,6 +36,21 @@
 
 ## Hard Rules
 
+
+### Blog Content Style (NF-BLOG-001)
+
+All blog posts in lib/data.ts must follow the blog writing style defined in .agents/skills/blog-writing-style/SKILL.md. This is a hard rule, not a suggestion.
+
+- Every blog post MUST open with a hook (quote, statistic, or vivid image) in the first 3 sentences.
+- Where applicable, posts MUST use the myth-busting format: Ce qu on nous dit / La realite.
+- Every claim of fact MUST be backed by at least one source in the Sources section.
+- Every post MUST connect its topic to at least one existing or planned simulator module.
+- Every post MUST end with a punchy conclusion — never trail off weakly.
+- Every post MUST have both FR (primary) and EN versions using content and contentEn fields.
+- Paragraphs: 2-4 sentences max. Bold key phrases. Use blockquotes for emphasis.
+- Pop culture references and analogies are encouraged but must illuminate, not distract.
+- No info-dumping. Numbers tell a story, not a spreadsheet.
+
 ### Search And Shell
 
 - Use `rg` first and by default for repo search.
