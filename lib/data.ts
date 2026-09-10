@@ -1578,6 +1578,35 @@ Ce mythe est le verrou idéologique ultime. C'est celui qui fait qu'on peut rega
 
 ---
 
+---
+
+## Mythe 8 : « L'immigration surcharge le système de santé »
+
+### Ce qu'on nous dit
+> « Avec tous ces immigrants qui arrivent, les hôpitaux sont débordés. Ils viennent ici pour profiter de notre système gratuit. On ne peut pas accueillir toute la misère du monde, surtout quand nos propres citoyens n'arrivent pas à voir un médecin. »
+
+### La réalité
+
+Ce mythe est le crossover parfait entre xénophobie et privatisation — deux peurs instrumentalisées pour une seule conclusion : fermer les frontières et ouvrir le marché. Il est **triplement faux**.
+
+**1. Les immigrants ne « profitent » pas du système — ils y accèdent à peine.**
+
+Les migrants sans statut, les demandeurs d'asile, les travailleurs temporaires et leurs familles sont **largement exclus** de l'assurance-maladie canadienne. Chaque province gère son propre régime, et les critères d'éligibilité sont un labyrinthe : période d'attente de 3 mois pour les résidents permanents, couverture partielle ou inexistante pour les demandeurs d'asile, exclusion totale pour les personnes sans statut.
+
+Résultat documenté (BMC Health Services Research, 2023) : les immigrants non assurés **évitent les soins jusqu'à l'urgence vitale**. Ils se présentent aux urgences au stade avancé de maladies qui auraient été traitables en prévention — diabète gangrené, cancers métastatiques, infections septiques. **Ce n'est pas de l'abus. C'est de l'exclusion meurtrière.**
+
+**2. La peur de la déportation tue.**
+
+Même quand des soins sont théoriquement accessibles, la peur du contrôle de statut, de la détention, ou de l'expulsion **empêche les immigrants d'entrer dans un hôpital**. Les politiques locales « inclusives » (comme l'accès sans égard au statut à Toronto ou Vancouver) échouent en pratique parce que la peur persiste (International Health Trends and Perspectives, 2023).
+
+Imaginez : vous avez une douleur thoracique. Vous savez qu'aller à l'hôpital pourrait vous faire expulser. Vous attendez. **Cette attente tue.** Et le mythe dit que « ces gens profitent du système ».
+
+**3. Les immigrants sont le personnel soignant.**
+
+Environ **25 % des travailleurs de la santé au Canada** sont nés à l'étranger — infirmières, préposé·e·s aux bénéficiaires, aides-soignant·e·s, médecins formés à l'étranger (Statistique Canada, 2021). Sans eux, le système s'effondrerait *demain*. Ils nettoient les lits, changent les bassines, tiennent la main des mourants dans les CHSLD — et on les accuse de « surcharger » le système.
+
+> **Le mythe de l'immigrant qui « profite » du système de santé est une inversion complète de la réalité : les immigrants font tourner le système qu'on les accuse de surcharger, pendant qu'on les exclut des soins qu'ils prodiguent aux autres.**
+
 ## Les causes structurelles : pourquoi le système craque
 
 ### 1. Le sous-financement organisé
@@ -1601,6 +1630,122 @@ Médicaments, équipements, logiciels, agences de placement : le système public
 Le gradient de santé à Montréal est brutal : **10 ans d'écart d'espérance de vie** entre quartiers riches et pauvres. Ce n'est pas la génétique — c'est le logement insalubre, la pollution industrielle, le stress chronique de la précarité, l'accès moindre à la nourriture saine. **Le système de santé ne peut pas réparer ce que le marché immobilier et le marché du travail brisent.**
 
 ---
+
+---
+
+## Comment le capitalisme fabrique la maladie — puis vend le remède
+
+C'est le mécanisme central, celui qui explique tout le reste. Le capitalisme en santé fonctionne sur un modèle économique qui serait considéré comme criminel dans n'importe quelle autre industrie : **créer la dépendance, en extraire la rente, et appeler ça de l'innovation.**
+
+Décortiquons les cinq boucles.
+
+---
+
+### Boucle 1 : Court terme — « Manger ou se soigner »
+
+Le niveau le plus immédiat. Le plus brutal. Et le plus largement documenté.
+
+Au Canada, près de **1 personne sur 4** (22 %) a déclaré en 2024 avoir fractionné des pilules, sauté des doses ou abandonné une ordonnance **pour des raisons de coût** (sondage Léger pour la Fondation des maladies du cœur, 2024). Une pilule pour le cœur fractionnée, c'est un AVC évitable. Un antibiotique pas fini, c'est une résistance bactérienne. Une ordonnance jamais remplie, c'est une mort en différé.
+
+Aux États-Unis, l'absurdité atteint des proportions dystopiques : **100 millions d'Américains** ont une dette médicale — **220 milliards de dollars** au total. 14 millions doivent plus de 1 000 $. 3 millions doivent plus de 10 000 $ (KFF, 2024).
+
+Les factures médicales restent la **première cause de faillite personnelle** aux États-Unis. Et pour celles et ceux qui ne font pas faillite, la solution, c'est le **GoFundMe** — plus de 200 000 campagnes de financement médical par an. Des gens qui mendient leur chimio sur Internet.
+
+> **Imaginez une société où votre survie dépend de votre capacité à écrire un texte assez déchirant pour convaincre des inconnus de vous envoyer 5 $. Ce n'est pas une dystopie. C'est les États-Unis en 2026.**
+
+Et le Canada ne suit pas très loin derrière : environ **20 % des Canadiens** n'ont pas de couverture adéquate pour leurs médicaments sur ordonnance. On ne fait pas (encore) faillite à cause d'une chirurgie — mais on saute des doses d'insuline. Ce qui revient au même, juste plus lentement.
+
+---
+
+### Boucle 2 : Moyen terme — Éviter les soins, aggraver la maladie
+
+Si aller chez le médecin coûte 200 $, on y va pas. Si l'arrêt de travail pour un rendez-vous coûte une demi-journée de salaire, on y va pas. Si la liste d'attente est de 28 semaines, on abandonne.
+
+Les conséquences à moyen terme sont **exponentielles** :
+
+- Une dent cariée qu'on ne fait pas soigner → infection → abcès → septicémie → décès. **Des gens meurent de caries dentaires** en Amérique du Nord en 2026.
+- Une tension artérielle non diagnostiquée → AVC à 55 ans → invalidité permanente → perte d'emploi → perte de logement.
+- Un cancer dépisté tard parce qu'on n'avait pas de médecin de famille → métastases → chimiothérapie lourde → survie à 5 ans divisée par 3.
+
+**Chaque dollar non dépensé en prévention coûte 10 dollars en soins curatifs.** Et le système capitaliste adore ça — parce que les soins curatifs, c'est là que les marges sont les plus élevées. La prévention, c'est gratuit. La chirurgie cardiaque, c'est 50 000 $.
+
+> **Le système n'est pas inefficace. Il est parfaitement optimisé — pour extraire le maximum de profit de chaque maladie non prévenue.**
+
+---
+
+### Boucle 3 : Long terme — La santé liée à l'emploi, ou l'art de vous tenir par le portefeuille
+
+C'est peut-être l'absurdité la plus normalisée du capitalisme : **votre accès aux soins dépend de votre employeur.**
+
+Aux États-Unis, **~55 % de la population** est couverte par une assurance liée à l'emploi. Vous perdez votre job, vous perdez votre assurance. Vous avez un cancer et votre employeur vous vire ? Vous perdez votre couverture. Au milieu du traitement.
+
+Le Canada n'a pas ce problème pour les soins de base (merci Tommy Douglas), mais il l'a **pour les médicaments, les soins dentaires, la physiothérapie, la santé mentale**. Votre assurance collective couvre vos antidépresseurs ? Changez d'emploi et vous avez 90 jours de carence. Pendant ce temps, le sevrage brutal d'antidépresseurs peut provoquer des idées suicidaires.
+
+**La santé liée à l'emploi, c'est un dispositif de contrôle social.** Vous ne pouvez pas quitter un emploi toxique parce que votre enfant asthmatique a besoin de sa pompe. Vous ne pouvez pas lancer votre entreprise parce que vous avez besoin de l'assurance médicaments. Vous ne pouvez pas prendre votre retraite parce que vos couronnes dentaires coûtent 5 000 $.
+
+> **C'est le capitalisme dans sa forme la plus pure : je te donne de quoi survivre, et en échange, tu fais ce que je dis. Le féodalisme avait les chaînes. Le capitalisme a l'assurance collective.**
+
+---
+
+### Boucle 4 : Fabriquer le problème, breveter la solution, maximiser la rente
+
+Voici comment le secteur privé « innove » en santé :
+
+**Étape 1 : Créer le problème.** L'industrie alimentaire (sucre, aliments transformés, marketing ciblé vers les enfants) fabrique une épidémie d'obésité et de diabète de type 2. Aux États-Unis, **42 % des adultes** sont obèses. Pas par manque de volonté — parce que le sirop de maïs est subventionné et moins cher que les légumes frais.
+
+**Étape 2 : Vendre la solution à prix d'or.** Novo Nordisk et Eli Lilly vendent l'Ozempic et le Wegovy — des médicaments anti-obésité — pour **900 $ à 1 400 $ par mois**. Coût de production estimé : **5 $ par mois** (étude BMJ, 2024). Marge : plusieurs milliers de pourcents.
+
+**Étape 3 : Breveter pour empêcher la concurrence.** Les brevets pharmaceutiques durent 20 ans. Pendant ce temps, personne ne peut fabriquer de générique. Le médicament qui coûte 5 $ à produire est vendu 100× ou 200× son prix. Quand le brevet expire, on modifie une molécule inerte et on rebrevète pour 20 ans.
+
+**Étape 4 : Acheter les régulateurs.** Aux États-Unis, l'industrie pharmaceutique dépense **~300 millions $ par an** en lobbying fédéral — plus que n'importe quel autre secteur (OpenSecrets, 2024). Le résultat : Medicare n'a pas le droit de négocier les prix des médicaments (jusqu'à la réforme limitée de 2022). L'insuline, inventée en 1921 par des chercheurs canadiens qui ont cédé le brevet pour 1 $ pour que tout le monde y ait accès, se vend aujourd'hui 300 $ le flacon.
+
+**Étape 5 : Quand les gens meurent quand même, les blâmer.** « C'est un problème de compliance du patient. » « Les gens ne prennent pas leurs médicaments. » « L'obésité est un choix de vie. »
+
+> **Ce n'est pas de l'innovation. C'est un business model où le produit, c'est la souffrance, et le client, c'est un otage.**
+
+---
+
+### Boucle 5 : Privatiser la prestation en gardant le financement public
+
+C'est la stratégie la plus insidieuse parce qu'elle est invisible : l'État continue de payer, mais des entreprises privées encaissent. Résultat : **les coûts augmentent, la qualité baisse, et les profits sortent du système.**
+
+Exemples concrets :
+
+- **Agences de placement d'infirmières** : une infirmière gagne 45 $/h à l'hôpital public. L'agence privée facture 200 $/h à ce même hôpital. L'infirmière touche 60 $/h via l'agence. L'agence empoche 140 $/h. L'hôpital, qui ne peut pas refuser (pénurie), paie 4× le prix normal.
+- **Partenariats public-privé (PPP) pour les hôpitaux** : des consortiums privés construisent et entretiennent des hôpitaux publics avec des contrats de 30 ans. Résultat documenté au Québec (CHUM, CHU Sainte-Justine) : **dépassements de coûts de 50-100 %**, paiements annuels qui gonflent les budgets d'exploitation pendant des décennies.
+- **Cliniques privées de chirurgie** : elles prennent les chirurgies simples et rentables (cataractes, genoux, hanches) et laissent les cas complexes et non-rentables au public.
+
+> **On appelle ça un « partenariat ». C'est un parasitisme. Le public assume le risque, le privé prend le profit, et quand ça casse, c'est la faute du public.**
+
+
+---
+
+### Le cercle vicieux : la mort comme produit dérivé
+
+Si on file la métaphore : le capitalisme de la santé, c'est un **train fantôme**. On vous fait peur (crise cardiaque potentielle), on vous vend des billets pour chaque wagon (consultation, test, ordonnance, chirurgie, médicament à vie), et à la sortie, vous êtes soit guéri (mauvais client), soit malade chronique (client fidèle), soit mort (plus client du tout — mais d'autres attendent dans la file).
+
+Le « sweet spot » — le point idéal — c'est la **maladie chronique stable**. Un diabète bien géré, une hypertension contrôlée, une dépression maintenue à flot. Assez malade pour consommer des soins toute sa vie, mais pas assez pour mourir et arrêter de payer. Chaque patient chronique, c'est un **abonnement mensuel** de 500 $ à 2 000 $ de médicaments, pour toujours.
+
+> **Dans un système capitaliste, votre guérison complète est une perte de revenu. Votre mort prématurée est une perte de client. Votre maladie chronique stable, c'est le produit parfait.**
+
+Et ce système se défend tout seul. L'industrie du tabac a caché les dangers de la cigarette pendant 40 ans. L'industrie du sucre a financé des études pour blâmer le gras. Les opioïdes (OxyContin, Purdue Pharma) ont créé une épidémie de dépendance en mentant aux médecins — **500 000 morts aux États-Unis en 20 ans**. Et à chaque fois, la même entreprise ou sa descendante vend le traitement de la maladie qu'elle a créée.
+
+> **Ce n'est pas un bug. C'est le business model.**
+
+---
+
+## Les conséquences à court, moyen et long terme — synthèse
+
+| Horizon | Mécanisme | Conséquence |
+|---|---|---|
+| **Court terme** (0-2 ans) | Rationnement par le prix : choisir entre payer son loyer et remplir son ordonnance | Pilules fractionnées, doses sautées, AVC et crises cardiaques évitables |
+| **Court terme** | Frein à consulter : 200 $ la visite au privé, 28 semaines d'attente au public | Maladies détectées trop tard, passage aux urgences en état critique |
+| **Moyen terme** (2-10 ans) | Aggravation par retard : pas de médecin de famille, pas de dépistage | Cancers métastatiques, maladies chroniques non gérées, invalidités permanentes évitables |
+| **Moyen terme** | Dette médicale et faillite personnelle | Perte de logement, divorce, dépression, suicide. La maladie rend pauvre, la pauvreté rend malade. |
+| **Long terme** (10-30 ans) | Santé liée à l'emploi : rester dans un job toxique pour les assurances | Stress chronique, épuisement, maladies professionnelles — nouvelle source de profits |
+| **Long terme** | Sous-investissement en prévention : rentabilité des soins curatifs vs préventifs | La population entière est plus malade, l'espérance de vie en bonne santé recule |
+| **Structurel** | Lobbying pharmaceutique et capture réglementaire | Les lois protègent les brevets, pas les patients. Les prix ne baissent jamais. |
+| **Structurel** | Fabriquer le problème → breveter la solution → blâmer la victime | L'industrie alimentaire crée l'obésité, la pharma vend l'Ozempic, le gouvernement dit « mangez mieux » |
 
 ## Le programme pour Montréal : 7 propositions concrètes
 
@@ -1977,6 +2122,37 @@ This myth is the ultimate ideological lock. It's what allows people to look at a
 
 ---
 
+
+
+---
+
+## Myth 8: "Immigration Is Overloading the Healthcare System"
+
+### What They Say
+> "With all these immigrants coming in, hospitals are overwhelmed. They come here to take advantage of our free healthcare. We can't take in all the world's misery when our own citizens can't even see a doctor."
+
+### The Reality
+
+This myth is the perfect crossover between xenophobia and privatization — two fears weaponized toward one conclusion: close borders and open markets. It's **triply false.**
+
+**1. Immigrants aren't "taking advantage" — they can barely access care.**
+
+Migrants without status, asylum seekers, temporary foreign workers, and their families are **largely excluded** from Canadian medicare. Each province runs its own plan, and eligibility criteria are a labyrinth: 3-month waiting period for permanent residents, partial or nonexistent coverage for asylum seekers, total exclusion for non-status individuals.
+
+Documented outcome (BMC Health Services Research, 2023): uninsured immigrants **avoid care until it's a life-threatening emergency.** They show up at the ER with advanced-stage diseases that would have been treatable with prevention — gangrenous diabetes, metastatic cancers, septic infections. **This isn't abuse. This is lethal exclusion.**
+
+**2. Fear of deportation kills.**
+
+Even when care is theoretically accessible, fear of status checks, detention, or removal **prevents immigrants from entering a hospital.** Local "inclusive" policies (like access regardless of status in Toronto or Vancouver) fail in practice because the fear persists (International Health Trends and Perspectives, 2023).
+
+Imagine: you have chest pain. You know going to the hospital could get you deported. You wait. **That wait kills.** And the myth says these people are "taking advantage."
+
+**3. Immigrants are the healthcare workforce.**
+
+Approximately **25% of healthcare workers in Canada** are foreign-born — nurses, personal support workers, orderlies, internationally trained physicians (Statistics Canada, 2021). Without them, the system would collapse *tomorrow*. They clean the beds, change the bedpans, hold dying hands in long-term care — and they're accused of "overloading" the system.
+
+> **The myth of the immigrant "taking advantage" of healthcare is a complete inversion of reality: immigrants keep the system running while being excluded from the very care they provide to others.**
+
 ## Structural Causes: Why the System Is Cracking
 
 ### 1. Organized Underfunding
@@ -1995,6 +2171,140 @@ Drugs, equipment, software, staffing agencies: the public system depends on priv
 Montreal's health gradient is brutal: a 10-year life expectancy gap between rich and poor neighborhoods. This isn't genetics — it's substandard housing, industrial pollution, chronic precarity stress, reduced access to healthy food. The healthcare system cannot fix what the housing market and labor market break.
 
 ---
+
+---
+
+## How Capitalism Manufactures Sickness — Then Sells the Cure
+
+This is the central mechanism, the one that explains everything else. Capitalist healthcare runs on a business model that would be considered criminal in any other industry: **create dependency, extract the rent, and call it innovation.**
+
+Let's dissect the five loops.
+
+---
+
+### Loop 1: Short Term — "Eat or Get Treated"
+
+The most immediate level. The most brutal. And the most widely documented.
+
+In Canada, nearly **1 in 4 people** (22%) reported in 2024 splitting pills, skipping doses, or abandoning a prescription **due to cost** (Léger poll for the Heart and Stroke Foundation, 2024). A split heart pill is a preventable stroke. An unfinished antibiotic is bacterial resistance. A prescription never filled is a death deferred.
+
+In the United States, the absurdity reaches dystopian proportions: **100 million Americans** carry medical debt — **20 billion** in total. 14 million owe more than ,000. 3 million owe more than 0,000 (KFF, 2024).
+
+Medical bills remain the **leading cause of personal bankruptcy** in the US. And for those who don't go bankrupt, the solution is **GoFundMe** — over 200,000 medical crowdfunding campaigns per year. People begging for chemo on the internet.
+
+> **Imagine a society where your survival depends on your ability to write a sob story compelling enough to convince strangers to send you . This isn't dystopia. It's America in 2026.**
+
+And Canada isn't far behind: about **20% of Canadians** lack adequate coverage for prescription drugs. We don't (yet) go bankrupt from surgery — but we skip insulin doses. Which amounts to the same thing, just slower.
+
+---
+
+### Loop 2: Medium Term — Avoiding Care, Worsening Disease
+
+If a doctor's visit costs 00, you don't go. If taking unpaid time off for an appointment costs half a day's wages, you don't go. If the waitlist is 28 weeks, you give up.
+
+Medium-term consequences are **exponential**:
+
+- An untreated cavity → infection → abscess → sepsis → death. **People die from tooth decay** in North America in 2026.
+- Undiagnosed hypertension → stroke at 55 → permanent disability → job loss → homelessness.
+- A cancer detected late because you had no family doctor → metastasis → harsh chemotherapy → 5-year survival cut by a third.
+
+**Every dollar not spent on prevention costs 10 dollars in curative care.** And the capitalist system loves this — because curative care is where the margins are. Prevention is free. Heart surgery is 0,000.
+
+> **The system isn't inefficient. It's perfectly optimized — to extract maximum profit from every unprevented disease.**
+
+
+---
+
+### Loop 3: Long Term — Healthcare Tied to Employment, or How to Own Someone
+
+This might be capitalism's most normalized absurdity: **your access to care depends on your employer.**
+
+In the US, **~55% of the population** is covered by employer-linked health insurance. You lose your job, you lose your coverage. You have cancer and your employer fires you? You lose your coverage. Mid-treatment.
+
+Canada doesn't have this problem for basic care (thank you, Tommy Douglas), but it does **for medications, dental, physiotherapy, mental health.** Your workplace plan covers your antidepressants? Change jobs and you face a 90-day waiting period. Meanwhile, abrupt antidepressant withdrawal can cause suicidal ideation.
+
+**Healthcare tied to employment is a mechanism of social control.** You can't quit a toxic job because your asthmatic child needs their inhaler. You can't start your own business because you need the drug plan. You can't retire because your dental crowns cost ,000.
+
+> **This is capitalism in its purest form: I give you what you need to survive, and in exchange, you do what I say. Feudalism had chains. Capitalism has group health insurance.**
+
+---
+
+### Loop 4: Manufacture the Problem, Patent the Solution, Extract the Rent
+
+Here's how the private sector "innovates" in healthcare:
+
+**Step 1: Create the problem.** The food industry (sugar, processed foods, child-targeted marketing) manufactures an obesity and type 2 diabetes epidemic. In the US, **42% of adults** are obese. Not from lack of willpower — because corn syrup is subsidized and cheaper than fresh vegetables.
+
+**Step 2: Sell the solution at extortionate prices.** Novo Nordisk and Eli Lilly sell Ozempic and Wegovy for **00 to ,400 per month.** Estimated production cost: ** per month** (BMJ study, 2024). Markup: several thousand percent.
+
+**Step 3: Patent to block competition.** Pharmaceutical patents last 20 years. During that time, no generics. The drug that costs  to produce is sold at 100x-200x. When the patent expires? Tweak an inert molecule and re-patent for another 20 years.
+
+**Step 4: Buy the regulators.** In the US, the pharmaceutical industry spends **~00 million/year** on federal lobbying — more than any other sector (OpenSecrets, 2024). Result: Medicare couldn't negotiate drug prices (until the limited 2022 reform). Insulin, invented in 1921 by Canadian researchers who sold the patent for  so everyone could afford it, now sells for 00 a vial.
+
+**Step 5: When people die anyway, blame them.** "It's a patient compliance issue." "People don't take their meds." "Obesity is a lifestyle choice."
+
+> **This isn't innovation. It's a business model where the product is suffering and the customer is a hostage.**
+
+---
+
+### Loop 5: Privatize Delivery While Keeping Public Funding
+
+This is the most insidious strategy because it's invisible: the State keeps paying, but private companies keep cashing. Result: **costs rise, quality falls, and profits exit the system.**
+
+Concrete examples:
+
+- **Nurse staffing agencies:** a nurse earns 5/hr at the public hospital. The private agency bills 00/hr to that same hospital. The nurse gets 0/hr through the agency. The agency pockets 40/hr. The hospital, unable to refuse (shortage), pays 4x the normal price.
+- **Public-Private Partnerships (P3s) for hospitals:** private consortiums build and maintain public hospitals under 30-year contracts. Documented outcome in Quebec (CHUM, CHU Sainte-Justine): **cost overruns of 50-100%**, annual payments inflating operating budgets for decades.
+- **Private surgical clinics:** they take the simple, profitable procedures (cataracts, knees, hips) and leave complex, unprofitable cases to the public system.
+
+> **They call it a "partnership." It's parasitism. The public bears the risk, the private takes the profit, and when it breaks, it's the public's fault.**
+
+
+---
+
+### The Vicious Circle: Death as a Byproduct
+
+Capitalist healthcare is a **ghost train**. They scare you (potential heart attack), they sell you tickets for every car (consultation, tests, prescription, surgery, lifelong medication), and at the exit, you're either cured (bad customer), chronically ill (loyal customer), or dead (no longer a customer — but others are waiting in line).
+
+The "sweet spot" is **stable chronic illness.** Well-managed diabetes, controlled hypertension, depression kept afloat. Sick enough to consume care for life, but not sick enough to die and stop paying. Each chronic patient is a **monthly subscription** of 00 to ,000 in medications, forever.
+
+> **In a capitalist system, your complete recovery is lost revenue. Your premature death is a lost customer. Your stable chronic illness is the perfect product.**
+
+And this system defends itself. The tobacco industry hid the dangers of cigarettes for 40 years. The sugar industry funded studies to blame fat. Opioids (OxyContin, Purdue Pharma) created an addiction epidemic by lying to doctors — **500,000 deaths in the US over 20 years.** And each time, the same company or its descendant sells the treatment for the disease it created.
+
+> **This isn't a bug. It's the business model.**
+
+---
+
+## Short, Medium, and Long-Term Consequences — Summary
+
+| Horizon | Mechanism | Consequence |
+|---|---|---|
+| **Short term** (0-2 years) | Rationing by price: choosing between rent and prescriptions | Split pills, skipped doses, preventable strokes and heart attacks |
+| **Short term** | Barriers to consulting: 00 private visits, 28-week public waits | Late-detected diseases, arriving at ER in critical condition |
+| **Medium term** (2-10 years) | Worsening from delay: no family doctor, no screening | Metastatic cancers, unmanaged chronic disease, avoidable permanent disability |
+| **Medium term** | Medical debt and personal bankruptcy | Housing loss, divorce, depression, suicide. Illness breeds poverty, poverty breeds illness. |
+| **Long term** (10-30 years) | Healthcare tied to employment: staying in toxic jobs for benefits | Chronic stress, burnout, occupational disease — a new profit source |
+| **Long term** | Chronic underinvestment in prevention | The entire population is sicker; healthy life expectancy declines |
+| **Structural** | Pharma lobbying and regulatory capture | Laws protect patents, not patients. Prices never fall. |
+| **Structural** | Manufacture problem → patent solution → blame victim | Food industry creates obesity, pharma sells Ozempic, government says "eat better" |
+
+---
+
+## New Simulator Connections
+
+These mechanisms map directly onto our existing simulators:
+
+| Mechanism | Simulator Module | What It Would Model |
+|---|---|---|
+| Rationing by price | **CSGU** (universal income) | A lifetime wage removes the eat-or-treat choice |
+| Healthcare tied to employment | **Job Guarantee** | Universal employment decouples care from any single employer |
+| Pharma profit extraction | **IRP** (capital share tax) | Taxing capital share of pharma profits funds pharmacare |
+| P3 parasitism | **Nationalization** | Public delivery of health services, no private margin |
+| Lobbying corruption | **Depoliticization** | Reducing pharma lobbying unlocks price negotiation |
+| Inequality as illness | **Housing module** (future) | Substandard housing causes the 10-year life expectancy gap |
+
+**The new Health Simulator module** will let users model the effect of these policies — from free medical school to universal pharmacare — with sliders for waitlists, avoidable deaths, and per-capita cost.
 
 ## 7 Proposals for Montreal
 
