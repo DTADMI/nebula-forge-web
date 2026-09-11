@@ -40,3 +40,7 @@ next-env.d.ts
 
 .vercel
 .eslintcache
+
+# scratch/test generators
+**/*_test.*
+**/_test.*

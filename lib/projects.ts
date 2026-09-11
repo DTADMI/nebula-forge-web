@@ -53,9 +53,9 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "Pi Studio",
     slug: "pi-studio",
     description:
-      "Agent coding desktop experience — terminal-based AI coding assistant with skills, hooks, and extensible SDK. Active development.",
+      "Agent coding desktop experience — terminal-based AI coding assistant with skills, hooks, and extensible SDK. Local-only, potentially open-source in the future.",
     longDescription:
-      "Pi Studio is an agent desktop experience built around a terminal-based AI coding assistant. Features skills, hooks, extensions, MCP integration, session memory, and a plugin marketplace. Designed for developers who want AI-augmented workflows with full local control. Built with Rust (Tauri), TypeScript, and React.",
+      "Pi Studio is a local-first agent desktop experience built around a terminal-based AI coding assistant. Features skills, hooks, extensions, MCP integration, session memory, and a plugin marketplace. Designed for developers who want AI-augmented workflows with full local control — no cloud, no telemetry. May be released as open-source in the future. Built with Rust (Tauri), TypeScript, and React.",
     status: "active-development",
     category: "Developer Tools",
     features: [
@@ -99,7 +99,7 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "CaptionForge",
     slug: "captionforge",
     description:
-      "AI subtitle generator using local Whisper + Vosk — fully offline, privacy-respecting. Generate, translate, and burn subtitles into video.",
+      "AI subtitle generator using local Whisper + Vosk — fully offline, privacy-respecting, local-only personal tool. Generate, translate, and burn subtitles into video.",
     longDescription:
       "CaptionForge is a privacy-first AI subtitle generator running fully offline on your machine. Uses OpenAI Whisper and Vosk for speech recognition, supports 100+ languages, subtitle translation, and hard-burning subtitles into video files. No cloud — your media never leaves your computer.",
     status: "active-development",
@@ -286,6 +286,136 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     featureFlagId: "project_chordweaver",
     isActive: false,
     sortOrder: 14,
+  },
+  {
+    id: "claimcompass",
+    name: "Claim Compass",
+    slug: "claimcompass",
+    description:
+      "Class action lawsuit tracker — local-only desktop tool for monitoring and managing class action claims. Personal use only.",
+    longDescription:
+      "Claim Compass is a local-only desktop tool for tracking class action lawsuits and managing claims. Monitors settlement deadlines, claim forms, compensation eligibility, and documentation — all stored locally. Not a public product or commercial service.",
+    status: "scaffolded-local",
+    category: "Personal Tools",
+    features: [
+      "Claim Tracking",
+      "Deadline Monitoring",
+      "Document Management",
+      "Local-First Storage",
+    ],
+    technologies: ["Next.js", "TypeScript", "SQLite"],
+    featureFlagId: "project_claimcompass",
+    isActive: false,
+    sortOrder: 15,
+  },
+  {
+    id: "capitalcompass",
+    name: "Capital Compass",
+    slug: "capitalcompass",
+    description:
+      "Personal AI investment portfolio tracker — local-only tool for monitoring investments and analyzing performance. Not a public product.",
+    longDescription:
+      "Capital Compass is a local-only personal investment portfolio tracker with AI-powered analysis. Tracks stocks, ETFs, crypto, and other assets with performance metrics and portfolio visualization — all stored locally. Not intended as a public product or commercial service.",
+    status: "scaffolded-local",
+    category: "Personal Tools",
+    features: [
+      "Portfolio Tracking",
+      "AI Performance Analysis",
+      "Multi-Asset Support",
+      "Local-First Privacy",
+    ],
+    technologies: ["Next.js", "TypeScript", "SQLite", "AI/LLM"],
+    featureFlagId: "project_capitalcompass",
+    isActive: false,
+    sortOrder: 16,
+  },
+  {
+    id: "fiscalcompass",
+    name: "Fiscal Compass",
+    slug: "fiscalcompass",
+    description:
+      "Personal financial planning assistant — local-only budgeting, forecasting, and financial health tracking. Not a public product.",
+    longDescription:
+      "Fiscal Compass is a local-only personal financial planning tool. Budgeting, expense tracking, financial forecasting, and savings goal planning — all data stored locally. Not intended as a public product or commercial service.",
+    status: "scaffolded-local",
+    category: "Personal Tools",
+    features: [
+      "Budgeting & Forecasting",
+      "Expense Tracking",
+      "Savings Goal Planning",
+      "Local-First Privacy",
+    ],
+    technologies: ["Next.js", "TypeScript", "SQLite"],
+    featureFlagId: "project_fiscalcompass",
+    isActive: false,
+    sortOrder: 17,
+  },
+  {
+    id: "vidnexus-desktop",
+    name: "VidNexus Desktop",
+    slug: "vidnexus-desktop",
+    description:
+      "Cross-platform video/media downloader — local-only desktop tool. Supports YouTube, Vimeo, and other platforms.",
+    longDescription:
+      "VidNexus Desktop is a local-only cross-platform video and media downloader. Supports downloading from YouTube, Vimeo, and other media platforms with format conversion, playlist support, and batch downloading — all local, no cloud.",
+    status: "active-development",
+    category: "Media & Tools",
+    features: [
+      "Multi-Platform Downloads",
+      "Format Conversion",
+      "Playlist Support",
+      "Batch Downloading",
+      "Local-First",
+    ],
+    technologies: ["Tauri", "Rust", "TypeScript", "yt-dlp", "ffmpeg"],
+    featureFlagId: "project_vidnexus",
+    isActive: true,
+    sortOrder: 18,
+  },
+  {
+    id: "ducat",
+    name: "Ducat",
+    slug: "ducat",
+    description:
+      "Desktop invoice tracker — local-only tool for automatic categorization, price evolution analysis, and quality/price recommendations.",
+    longDescription:
+      "Ducat is a local-first desktop invoice tracker with automatic categorization, price evolution analysis, and quality/price recommendations. Single-user, no auth, no cloud — all data stored in local SQLite. Built with Tauri + React. Personal use tool.",
+    status: "active-development",
+    category: "Personal Tools",
+    features: [
+      "Invoice Tracking",
+      "Automatic Categorization",
+      "Price Evolution Analysis",
+      "Quality/Price Recommendations",
+      "Local SQLite Storage",
+      "EN/FR Bilingual",
+    ],
+    technologies: ["Tauri 2", "Rust", "React 19", "TypeScript", "SQLite"],
+    featureFlagId: "project_ducat",
+    isActive: true,
+    sortOrder: 19,
+  },
+  {
+    id: "voxforge",
+    name: "VoxForge",
+    slug: "voxforge",
+    description:
+      "Universal text-to-speech platform — desktop, web, and browser extension. Reads text from any source using pluggable TTS backends. Personal use.",
+    longDescription:
+      "VoxForge is a universal text-to-speech platform available as desktop (Tauri), web (Next.js), and browser extension. Reads text from any source — URLs, PDFs, EPUBs, Kindle, DOCX, TXT, clipboard — using pluggable TTS backends (Edge TTS, Piper, OpenAI, ElevenLabs). Includes free content discovery. Personal use only.",
+    status: "active-development",
+    category: "AI & Media",
+    features: [
+      "Multi-Source Text Extraction",
+      "Pluggable TTS Backends",
+      "Desktop + Web + Extension",
+      "Free Content Discovery",
+      "Offline Mode (Piper)",
+    ],
+    technologies: ["Tauri 2", "Rust", "Next.js 16", "React 19", "TypeScript"],
+    featureFlagId: "project_voxforge",
+    isActive: true,
+    sortOrder: 20,
   },
 ];
 
