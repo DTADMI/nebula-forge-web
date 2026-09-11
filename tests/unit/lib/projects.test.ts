@@ -2,8 +2,9 @@ import { describe, it, expect } from "vitest";
 import { getDefaultUpcomingProjects, UPCOMING_PROJECTS_DEFAULTS } from "@/lib/projects";
 
 describe("projects", () => {
-  it("has 12 projects", () => {
-    expect(UPCOMING_PROJECTS_DEFAULTS.length).toBe(12);
+  it("has 12+ projects", () => {
+    // Use a lower bound, not an exact count: the portfolio grows over time.
+    expect(UPCOMING_PROJECTS_DEFAULTS.length).toBeGreaterThanOrEqual(12);
   });
 
   it("getDefaultUpcomingProjects adds timestamps", () => {
@@ -43,7 +44,8 @@ describe("projects", () => {
     expect(localTools.length).toBeGreaterThanOrEqual(1);
     for (const tool of localTools) {
       expect(tool.isActive).toBe(false);
-      expect(tool.description).toContain("personal");
+      // Local/personal tools describe themselves as "local" or "personal".
+      expect(tool.description.toLowerCase()).toMatch(/local|personal/);
     }
   });
 
