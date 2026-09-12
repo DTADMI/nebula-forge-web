@@ -350,8 +350,19 @@ function ComparisonTable({ output, baseline, t }: { output: SimOutput; baseline:
 // COMPOSANT PRINCIPAL
 // ──────────────────────────────────────────
 
+
+// -- SIMULATOR TAB GROUPING --
+const SIMULATOR_TABS = [
+  { key: "all",       label: { fr: "Tous", en: "All" } },
+  { key: "fiscal",    label: { fr: "Fiscalité", en: "Taxation" } },
+  { key: "services",  label: { fr: "Services publics", en: "Public Services" } },
+  { key: "social",    label: { fr: "Justice sociale", en: "Social Justice" } },
+  { key: "territory", label: { fr: "Territoire", en: "Territory" } },
+  { key: "culture",   label: { fr: "Culture", en: "Culture" } },
+] as const;
+
 export default function SimulatorClient() {
-  const { t } = useI18n();
+  const { t, locale } = useI18n();
 
   const [params, setParams] = useState<SimParams>(() => readLS<SimParams>(LS_KEY_PARAMS, { ...DEFAULT_PARAMS }));
   const [activeScenario, setActiveScenario] = useState<ScenarioName>(() => readLS<ScenarioName>(LS_KEY_SCENARIO, "actuel"));
@@ -380,6 +391,7 @@ export default function SimulatorClient() {
     return s?.spectrumValue ?? 20;
   });
   const [mode, setMode] = useState<"overview" | "advanced" | "compare">(() => readLS<"overview" | "advanced" | "compare">(LS_KEY_MODE, "overview"));
+  const [activeTab, setActiveTab] = useState("all");
   const [customProfile, setCustomProfile] = useState<CitizenProfile>(() => readLS<CitizenProfile>(LS_KEY_PROFILE, { ...CITIZEN_PROFILES.find((p) => p.id === "custom")! }));
 
   // Persist state to localStorage on change
@@ -689,7 +701,26 @@ export default function SimulatorClient() {
       )}
 
       {/* ═══════════════════════ MODE EXPERT ═══════════════════════ */}
-      {mode === "advanced" && (
+      
+          {/* -- TAB BAR -- */}
+          <nav className="flex flex-wrap gap-1.5 mt-3" role="tablist" aria-label={t("simulator.filterModules")}>
+            {SIMULATOR_TABS.map((tab) => (
+              <button
+                key={tab.key}
+                role="tab"
+                aria-selected={activeTab === tab.key}
+                onClick={() => setActiveTab(tab.key)}
+                className={`rounded-full px-3 py-1.5 text-xs font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 ${
+                  activeTab === tab.key
+                    ? "bg-royal-blue text-white"
+                    : "bg-gray-800/80 text-gray-400 hover:text-gray-200 hover:bg-gray-700"
+                }`}
+              >
+                {locale === "fr" ? tab.label.fr : tab.label.en}
+              </button>
+            ))}
+          </nav>
+{mode === "advanced" && (
         <div className="space-y-6">
           <div className="grid lg:grid-cols-2 gap-6">
             {/* Gauche — Paliers + Curseurs sociaux */}
