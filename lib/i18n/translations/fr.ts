@@ -965,6 +965,7 @@ const fr: Translations = {
     placeholder: "votre@courriel.com",
     button: "S'abonner",
     success: "Merci de vous être abonné ! Nous vous tiendrons au courant.",
+    error: "Une erreur est survenue. Veuillez réessayer.",
   },
 
   sponsors: {

@@ -953,6 +953,7 @@ const en: Translations = {
     placeholder: "your@email.com",
     button: "Subscribe",
     success: "Thanks for subscribing! We'll keep you updated.",
+    error: "Something went wrong. Please try again.",
   },
 
   sponsors: {

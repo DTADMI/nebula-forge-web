@@ -23,6 +23,13 @@ export const partnerFormSchema = z.object({
 
 export type PartnerFormData = z.infer<typeof partnerFormSchema>;
 
+export const newsletterFormSchema = z.object({
+  email: z.string().email("Valid email is required").max(200),
+  website: z.string().max(0).optional(), // honeypot
+});
+
+export type NewsletterFormData = z.infer<typeof newsletterFormSchema>;
+
 export function formatZodErrors(error: z.ZodError): Record<string, string> {
   const errors: Record<string, string> = {};
   for (const issue of error.issues) {

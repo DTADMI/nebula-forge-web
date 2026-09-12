@@ -160,3 +160,59 @@ Sent via Nebula Forge partner form — nebulaforge.com
     throw error;
   }
 }
+
+/**
+ * Subscribe an address to the studio newsletter.
+ *
+ * Adds the contact to the Resend segment named by `RESEND_SEGMENT_ID` when that
+ * variable is configured, then always notifies the studio so no signup is lost
+ * when no segment is set up yet.
+ */
+export async function subscribeToNewsletter(email: string) {
+  const resend = getResend();
+  const segmentId = process.env.RESEND_SEGMENT_ID;
+
+  if (segmentId) {
+    const { error } = await resend.contacts.create({
+      email,
+      unsubscribed: false,
+      segments: [{ id: segmentId }],
+    });
+    // Re-subscribing an existing contact is not a failure for the subscriber.
+    const alreadyExists = error ? /exist/i.test(error.message) || error.statusCode === 409 : false;
+    if (error && !alreadyExists) {
+      console.error("[Newsletter] Failed to add contact:", error);
+      throw new Error(error.message);
+    }
+  }
+
+  const { error } = await resend.emails.send({
+    from: `Nebula Forge Newsletter <${FROM_EMAIL}>`,
+    to: [TO_EMAIL],
+    replyTo: email,
+    subject: "[Newsletter] New subscriber",
+    html: `<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"></head>
+<body style="font-family: system-ui, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px;">
+  <div style="background: linear-gradient(135deg, #0d9488, #2563eb, #7c3aed); padding: 24px; border-radius: 12px 12px 0 0;">
+    <h1 style="color: white; margin: 0; font-size: 20px;">Nebula Forge — Nouvel abonné</h1>
+    <p style="color: rgba(255,255,255,0.8); margin: 8px 0 0;">Newsletter signup</p>
+  </div>
+  <div style="border: 1px solid #e5e7eb; border-top: none; border-radius: 0 0 12px 12px; padding: 24px;">
+    <p style="font-size: 14px; color: #374151;">New newsletter subscriber:</p>
+    <p style="font-size: 16px; font-weight: 600;"><a href="mailto:${email}" style="color: #2563eb;">${email}</a></p>
+  </div>
+  <div style="text-align: center; padding: 16px; font-size: 12px; color: #9ca3af;">
+    Sent via Nebula Forge newsletter form &bull; nebulaforge.com
+  </div>
+</body>
+</html>`,
+    text: `New newsletter subscriber: ${email}\n\n---\nSent via Nebula Forge newsletter form - nebulaforge.com\n`,
+  });
+
+  if (error) {
+    console.error("[Newsletter] Failed to send notification:", error);
+    throw error;
+  }
+}

@@ -239,6 +239,7 @@ export interface NewsletterTranslations {
   placeholder: string;
   button: string;
   success: string;
+  error: string;
 }
 
 export interface SponsorsTranslations {
