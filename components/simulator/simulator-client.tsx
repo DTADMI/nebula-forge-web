@@ -831,7 +831,8 @@ export default function SimulatorClient() {
             </div>
           </div>
 
-          {/* ── PANEL NATIONALISATIONS ÉTENDU ── */}
+          {(activeTab === "all" || activeTab === "nationalization") && (<>
+{/* ── PANEL NATIONALISATIONS ÉTENDU ── */}
           <NationalizationPanel
             activeServices={nationalizationServices}
             onChange={(svc) => {
@@ -853,96 +854,131 @@ export default function SimulatorClient() {
             }}
           />
 
-          {/* ── IMMIGRATION ── */}
+          
+</>)}{(activeTab === "all" || activeTab === "immigration") && (<>
+{/* ── IMMIGRATION ── */}
           <ImmigrationPanel
             params={immigrationParams}
             onChange={setImmigrationParams}
           />
 
-          {/* ── EXPLOITATION TRAVAILLEURS ── */}
+          
+</>)}{(activeTab === "all" || activeTab === "worker") && (<>
+{/* ── EXPLOITATION TRAVAILLEURS ── */}
           <WorkerExploitationPanel
             params={workerParams}
             onChange={setWorkerParams}
           />
 
-          {/* ── AGRICULTURE ── */}
+          
+</>)}{(activeTab === "all" || activeTab === "agriculture") && (<>
+{/* ── AGRICULTURE ── */}
           <AgriculturePanel
             params={agricultureParams}
             onChange={setAgricultureParams}
           />
 
-          {/* ── ÉCOLOGIE ── */}
+          
+</>)}{(activeTab === "all" || activeTab === "ecology") && (<>
+{/* ── ÉCOLOGIE ── */}
           <EcologyPanel
             params={ecologyParams}
             onChange={setEcologyParams}
           />
 
-          {/* ── SOUVERAINETÉ NUMÉRIQUE ── */}
+          
+</>)}{(activeTab === "all" || activeTab === "digital") && (<>
+{/* ── SOUVERAINETÉ NUMÉRIQUE ── */}
           <DigitalSovereigntyPanel
             params={digitalParams}
             onChange={setDigitalParams}
           />
 
-          {/* ── INTERPROVINCIAL ── */}
+          
+</>)}{(activeTab === "all" || activeTab === "interprovincial") && (<>
+{/* ── INTERPROVINCIAL ── */}
           <InterprovincialPanel
             params={interprovParams}
             onChange={setInterprovParams}
           />
 
-          {/* ── CRIME & PRÉCARITÉ ── */}
+          
+</>)}{(activeTab === "all" || activeTab === "crimeprecarity") && (<>
+{/* ── CRIME & PRÉCARITÉ ── */}
           <CrimeAndPrecarityPanel
             params={crimeParams}
             onChange={setCrimeParams}
           />
 
-          {/* ── DIVERSITÉ LINGUISTIQUE ── */}
+          
+</>)}{(activeTab === "all" || activeTab === "linguistic") && (<>
+{/* ── DIVERSITÉ LINGUISTIQUE ── */}
           <LinguisticDiversityPanel
             params={linguisticParams}
             onChange={setLinguisticParams}
           />
 
-          {/* ── MÉDIAS & DÉMOCRATIE ── */}
+          
+</>)}{(activeTab === "all" || activeTab === "mediademocracy") && (<>
+{/* ── MÉDIAS & DÉMOCRATIE ── */}
           <MediaDemocracyPanel
             params={mediaParams}
             onChange={setMediaParams}
           />
+</>)}{(activeTab === "all" || activeTab === "organizedcrime") && (<>
+
           <OrganizedCrimePanel
             params={organizedCrimeParams}
             onChange={setOrganizedCrimeParams}
           />
+</>)}{(activeTab === "all" || activeTab === "inheritance") && (<>
+
           <InheritancePanel
             params={inheritanceParams}
             onChange={setInheritanceParams}
           />
+</>)}{(activeTab === "all" || activeTab === "wealthtaxmyths") && (<>
+
           <WealthTaxMythsPanel />
+</>)}{(activeTab === "all" || activeTab === "depoliticization") && (<>
+
           <DepoliticizationPanel
             params={depolParams}
             onChange={setDepolParams}
           />
-          {/* ── CSGU ── */}
+          
+</>)}{(activeTab === "all" || activeTab === "csgu") && (<>
+{/* ── CSGU ── */}
           <CsguPanel
             params={csguParams}
             onChange={setCsguParams}
           />
 
-          {/* ── IRP ── */}
+          
+</>)}{(activeTab === "all" || activeTab === "irp") && (<>
+{/* ── IRP ── */}
           <IrpPanel
             params={irpParams}
             onChange={setIrpParams}
           />
 
-          {/* ── IUR ── */}
+          
+</>)}{(activeTab === "all" || activeTab === "iur") && (<>
+{/* ── IUR ── */}
           <IurPanel
             params={iurParams}
             onChange={setIurParams}
           />
 
-          {/* ── JOB GUARANTEE ── */}
+          
+</>)}{(activeTab === "all" || activeTab === "jobguarantee") && (<>
+{/* ── JOB GUARANTEE ── */}
           <JobGuaranteePanel
             params={jgParams}
             onChange={setJgParams}
           />
-        </div>
+        
+</>)}</div>
       )}
 
       {/* ═══════════════════════ MODE COMPARAISON ═══════════════════════ */}
