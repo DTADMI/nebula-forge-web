@@ -232,9 +232,9 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "Glyph Weaver",
     slug: "glyphweaver",
     description:
-      "Drawing-based spell glyph crafting — draw magical seals that compile into animated spell effects. Early stage.",
+      "Drawing-based spell glyph crafting — draw magical seals that compile into animated spell effects. Public WIP.",
     longDescription:
-      "Glyph Weaver is a spell glyph crafting platform where users draw magical seals (rings, sigils, marks) on a canvas that compile into animated spell effects with particle systems. Inspired by atelier magical traditions — combines freehand drawing with interactive visual effects. Early-stage prototyping.",
+      "Glyph Weaver is a spell glyph crafting platform where users draw magical seals (rings, sigils, marks) on a canvas that compile into animated spell effects with particle systems. Inspired by atelier magical traditions — combines freehand drawing with interactive visual effects. Public work-in-progress.",
     status: "early-stage",
     category: "Creative Tools",
     features: [
@@ -276,11 +276,11 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "Chord Weaver",
     slug: "chordweaver",
     description:
-      "Bidirectional chord/song/audio converter — scaffolded local tool, personal use. Not a public product.",
+      "Bidirectional chord/song/audio converter — public work-in-progress.",
     longDescription:
-      "Chord Weaver is a bidirectional music tool that converts between chord progressions, song structures, and audio formats. Scaffolded June 2026 as a local-only personal-use tool — not intended as a public product or commercial service.",
-    status: "scaffolded-local",
-    category: "Personal Tools",
+      "Chord Weaver is a bidirectional music tool that converts between chord progressions, song structures, and audio formats. Public work-in-progress project.",
+    status: "early-stage",
+    category: "Creative Tools",
     features: ["Chord Detection", "Song-to-Audio Conversion", "Progression Analysis"],
     technologies: ["Next.js", "TypeScript", "Web Audio API"],
     featureFlagId: "project_chordweaver",

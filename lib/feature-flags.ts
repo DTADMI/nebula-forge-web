@@ -187,7 +187,7 @@ export const DEFAULT_FEATURE_FLAGS: Omit<FeatureFlag, "createdAt" | "updatedAt">
   {
     id: "project_chordweaver",
     name: "Chord Weaver Project",
-    description: "Display Chord Weaver as a scaffolded local tool",
+    description: "Display Chord Weaver as a public work-in-progress project",
     type: "boolean",
     enabled: true,
     value: true,
