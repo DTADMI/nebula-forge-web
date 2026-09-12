@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import { useState, useEffect, useRef, useMemo, useCallback } from "react";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { cn } from "@/lib/utils";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Home, Rocket, Globe, BarChart3 } from "lucide-react";
 import { useFeatureFlags } from "@/lib/use-feature-flags";
 import { useTranslation } from "@/lib/i18n/provider";
 import { LanguageSwitcher } from "@/components/language-switcher";
@@ -51,10 +51,10 @@ export default function Navbar() {
 
   const NAV_LINKS_ALL = useMemo(
     () => [
-      { href: "/", label: t("nav.home"), icon: "🏠" },
-      { href: "/upcoming", label: t("nav.products"), icon: "🚀" },
-      { href: "/blog", label: t("nav.blog"), icon: "📝" },
-      { href: "/simulator", label: t("nav.simulator"), flag: "simulator_page", icon: "📊" },
+      { href: "/", label: t("nav.home"), icon: Home },
+      { href: "/upcoming", label: t("nav.products"), icon: Rocket },
+      { href: "/blog", label: t("nav.blog"), icon: Globe },
+      { href: "/simulator", label: t("nav.simulator"), flag: "simulator_page", icon: BarChart3 },
     ],
     [t]
   );
@@ -113,7 +113,7 @@ export default function Navbar() {
                   : `text-muted-foreground ${LINK_COLORS[link.href] || "hover:text-foreground"} hover:bg-accent`
               )}
             >
-              <span className="hidden lg:inline">{link.icon}&nbsp;</span>
+              <link.icon className="h-4 w-4 hidden lg:inline-block" aria-hidden="true" />
               <span>{link.label}</span>
             </Link>
           ))}
@@ -128,7 +128,7 @@ export default function Navbar() {
             rel="noopener noreferrer"
             className="rounded-lg bg-primary px-2.5 lg:px-4 py-2 text-xs lg:text-sm font-medium text-primary-foreground hover:bg-primary/90 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 focus-visible:ring-offset-2 whitespace-nowrap"
           >
-            <span className="lg:hidden">🎮</span>
+            <span className="lg:hidden"><BarChart3 className="h-4 w-4" /></span>
             <span className="hidden lg:inline">{t("common.tryQuestHunt")}</span>
           </Link>
         </div>
