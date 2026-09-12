@@ -6681,6 +6681,174 @@ Both can be true at the same time. That's exactly the problem.
 
 **Sources** : CUNY Chronicle / Ground Floor (2026) · Nonprofit Quarterly (2026) · Urban Affairs Review, Los Angeles Mutual Aid (2026) · Beeck Center, Georgetown (COVID-19 Mutual Aid) · Truthout (2025) · Food Banks Canada, HungerCount (2024) · Moisson Montréal (2025) · CBPP - Government Efficiency vs Charity · *Winners Take All*, Anand Giridharadas (2018)`,
   },
+  {
+    id: "exposition-budget-neologisme-familier",
+    title: "Le dollar d'exposition : quand inventer un terme et quand en emprunter un",
+    titleEn: "The Dollar of Exposition: When to Invent a Term and When to Borrow One",
+    excerpt: "Chaque oeuvre a un budget limite d'attention et de croyance. Un terme familier est reconnu mais porte un bagage ; un terme neuf est original mais coute a expliquer. Comment depenser ce budget sans bruler l'oeuvre.",
+    excerptEn: "Every work has a limited budget of attention and belief. A familiar term is recognized but carries baggage; a new term is original but costs explanation. How to spend that budget without burning the work.",
+    date: "2026-09-14",
+    category: "Création & Méthode",
+    slug: "dollar-exposition-neologisme-terme-familier",
+    content: `Vous avez déjà abandonné un livre parce qu'à la page trois, l'auteur vous expliquait que les « Djenouma » sont des « Zbalou » qui « kerplunkent » quand la « Nzéné » les « morvoûte » ?
+
+Moi aussi.
+
+Et pourtant, le néologisme est une des choses les plus puissantes qu'un créateur puisse faire. Le problème n'est pas d'inventer des mots. Le problème est de **dépenser sans compter**.
+
+## Le même dilemme en UX et en fantasy
+
+Que vous nommiez un bouton d'interface ou une créature fantastique, vous faites face au même choix :
+
+- **Réutiliser une forme connue** - reconnue et interprétée de façon standard, mais avec le risque d'embarquer des significations que vous ne voulez pas.
+- **En forger une nouvelle** - originale, mais qu'il faut expliquer et faire adopter.
+
+C'est le dilemme exact que décrivent les ergonomes (l'heuristique « reconnaissance plutôt que rappel » de Jakob Nielsen) et les théoriciens de la science-fiction (le « novum » de Darko Suvin). Ce n'est pas un débat d'édition de fantasy : c'est une loi de la charge cognitive.
+
+## Le dollar d'exposition
+
+Imaginez un budget symbolique. Chaque chose inconnue que vous introduisez **dépense un dollar** de l'attention et de la croyance de votre public.
+
+Vous ne pouvez pas dépenser zéro : expliquer l'inconnu est inévitable. Le danger, c'est de **brûler** le budget dans des choses superflues, puis de devoir **emprunter** au moment où le concept central a besoin de tout l'espace disponible.
+
+### Ce que le dépassement donne, concrètement
+
+- **En littérature** : une œuvre qui lit comme une page Wikipédia. Le lecteur mémorise, mais il ne ressent plus rien.
+- **En jeu** : un mur de tutoriels qui tue le fun. Le joueur apprend, mais il ne joue plus.
+
+## La charge cognitive est réelle - et minuscule
+
+La recherche de Nelson Cowan sur la mémoire de travail estime que nous ne tenons confortablement qu'environ **quatre « morceaux » nouveaux** à la fois. Chaque nom, règle, relation ou terme inventé est un retrait de ce petit compte.
+
+La fantasy dépense ce budget plus vite que tout autre genre. C'est pourquoi une ouverture magnifiquement écrite peut perdre un lecteur qui aurait continué : le coût d'entrée était trop élevé, trop tôt.
+
+## Le mythe : « Un terme familier, c'est gratuit »
+
+### Ce qu'on nous dit
+
+> « Utilise les mots que tout le monde connaît. Dragon, maître, mana. Comme ça, personne n'est perdu. »
+
+### La réalité
+
+Le familier n'est pas gratuit : il embarque un **bagage**. Le mot « dragon » transporte mille ans d'eurofantasy - des signifiés (trésor, feu, héroïsme médiéval) qui peuvent contredire exactement ce que vous voulez dire.
+
+C'est le piège du « mana » : en l'empruntant, vous importez toute une théorie implicite de la magie (une ressource qu'on dépense) - même si votre magie est une relation, pas une ressource.
+
+Le familier a un coût invisible. Le neuf a un coût visible. La question n'est pas « lequel est gratuit » mais « lequel coûte le moins cher pour CE concept, dans CETTE œuvre ».
+
+## Le budget de croyance : pourquoi Portal a mis des ressorts aux mollets de Chell
+
+L'essai de Mata Haggis-Burridge sur le « budget de croyance » remplace la vieille « suspension volontaire d'incrédulité » de Coleridge par une métaphore plus utile : le public **prête** sa croyance, en quantité limitée, et chaque élément invraisemblable en **brûle** une part.
+
+L'exemple canonique est le jeu *Portal* : tout le monde accepte le pistolet à portails et l'IA psychopathe qui promet du gâteau. Mais les testeurs butaient sur les **jambes de Chell**, qui ne se brisaient pas en tombant de vingt mètres. Deux **ressorts aux mollets** ont suffi.
+
+Ce n'était pas grand-chose. C'était juste **assez** pour ramener le problème sous le budget.
+
+## Comment dépenser avec parcimonie
+
+1. **Un novum central, pas cent néologismes périphériques.** Dépensez le gros sur le concept qui porte l'œuvre. Pour la météo, la cuisine, les vêtements - empruntez le familier.
+2. **Un néologisme doit se définir par contexte**, pas par glossaire. Si un terme exige une note de bas de page, il est mal placé ou mal conçu.
+3. **Le biais de sélection du public est un actif.** Une œuvre de SF dure ou de fantasy néologique peut supposer un public venu pour la nouveauté. Ne diluez pas l'œuvre pour un public qui ne la choisirait pas.
+4. **Le compromis qui gagne souvent** : un terme familier avec un léger décalage de sens. Coût minimal, précision gagnée.
+5. **Cohérence thèse/lexique.** Un monde qui critique l'eurofantasy ne réutilise pas « dragon » pour ses entités natives - il forge un néologisme, et le coût de ce néologisme est le prix de la cohérence.
+
+## Le cas « dragon » → « Djenouma »
+
+Chez Nebula Forge, on a eu ce débat précisément, sur le mot « dragon » dans un monde d'afrofantasy. Le concept (une entité spirituelle partiellement incarnée, qui évite et se venge) n'avait rien d'un dragon - seul le mot l'était, et il traînait tout le bagage eurofantasy derrière lui.
+
+On l'a renommé **« Djenouma »** (de « djen » = forme, « ouma » = souffle). Coût : un néologisme à faire adopter. Gain : la cohérence avec la thèse du monde, et le retrait d'un bagage indésirable.
+
+C'est le dollar d'exposition, dépensé au bon endroit.
+
+## Le point final
+
+> Le budget d'exposition n'interdit pas d'inventer. Il interdit d'inventer n'importe où.
+
+Dépensez-le sur l'idée qui rend votre œuvre unique - et empruntez le reste. C'est exactement ainsi qu'on crée de nouveaux standards, sans brûler ceux qui voudraient les découvrir.
+
+---
+
+**Sources** : Darko Suvin, *Metamorphoses of Science Fiction* (1979) · Jakob Nielsen, heuristique « Recognition rather than Recall » (NN/g) · Nelson Cowan, recherche sur les limites de la mémoire de travail · Mata Haggis-Burridge, « The suspension of disbelief versus the budget of believability » · Mythcreants, « How to Teach World Terms Without Confusing Readers » · *Portal* (Valve), exemple du ressort aux mollets`,
+    contentEn: `Have you ever abandoned a book because, on page three, the author was already explaining that the "Djenouma" are "Zbalou" that "kerplunk" when the "Nzene" "morvoutes" them?
+
+Me too.
+
+And yet the neologism is one of the most powerful things a creator can do. The problem is not inventing words. The problem is **spending without counting**.
+
+## The same dilemma in UX and fantasy
+
+Whether you are naming a button in an interface or a fantasy creature, you face the same choice:
+
+- **Reuse a familiar form** - recognized and interpreted in a standard way, but with the risk of carrying meanings you do not want.
+- **Forge a new one** - original, but it has to be explained and adopted.
+
+This is the exact dilemma described by ergonomists (Jakob Nielsen's "recognition rather than recall" heuristic) and science-fiction theorists (Darko Suvin's "novum"). It is not a fantasy-editing debate: it is a law of cognitive load.
+
+## The dollar of exposition
+
+Imagine a symbolic budget. Every unknown thing you introduce **spends a dollar** of your audience's attention and belief.
+
+You cannot spend zero: explaining the unknown is inevitable. The danger is **burning** the budget on trivia, then having to **borrow** at the moment the core concept needs all the room there is.
+
+### What overspending looks like, concretely
+
+- **In literature**: a work that reads like a Wikipedia page. The reader memorizes, but no longer feels anything.
+- **In games**: a wall of tutorials that kills the fun. The player learns, but no longer plays.
+
+## Cognitive load is real - and tiny
+
+Nelson Cowan's research on working memory estimates we can comfortably hold only about **four new "chunks"** at once. Every name, rule, relationship, or invented term is a withdrawal from that small account.
+
+Fantasy spends this budget faster than any other genre. That is why a beautifully written opening can lose a reader who would have continued: the entry cost was too high, too early.
+
+## The myth: "A familiar term is free"
+
+### What they tell us
+
+> "Use words everyone knows. Dragon, master, mana. That way nobody gets lost."
+
+### The reality
+
+The familiar is not free: it carries **baggage**. The word "dragon" hauls a thousand years of euro-fantasy - meanings (treasure, fire, medieval heroism) that may contradict exactly what you mean.
+
+That is the "mana" trap: by borrowing it, you import an entire implicit theory of magic (a resource you spend) - even when your magic is a relationship, not a resource.
+
+The familiar has an invisible cost. The new has a visible cost. The question is not "which is free" but "which costs less for THIS concept, in THIS work."
+
+## The budget of belief: why Portal put springs on Chell's calves
+
+Mata Haggis-Burridge's essay on the "budget of believability" replaces Coleridge's old "willing suspension of disbelief" with a more useful metaphor: the audience **loans** its belief, in limited quantity, and every unbelievable element **burns** a share of it.
+
+The canonical example is the game *Portal*: everyone accepts the portal gun and the psychopathic AI promising cake. But testers got stuck on **Chell's legs**, which did not break after falling twenty meters. Two **springs on the calves** were enough.
+
+It was not much. It was just **enough** to bring the problem back under budget.
+
+## How to spend with parsimony
+
+1. **One central novum, not a hundred peripheral neologisms.** Spend the bulk on the concept that carries the work. For weather, food, clothing - borrow the familiar.
+2. **A neologism must define itself by context**, not by a glossary. If a term needs a footnote, it is badly placed or badly designed.
+3. **The audience's selection bias is an asset.** Hard SF or neologistic fantasy can assume an audience that came for novelty. Do not dilute the work for an audience that would not choose it anyway.
+4. **The compromise that often wins**: a familiar term with a slight shift of meaning. Minimal cost, gained precision.
+5. **Thesis/lexicon coherence.** A world that criticizes euro-fantasy does not reuse "dragon" for its native entities - it forges a neologism, and the cost of that neologism is the price of coherence.
+
+## The "dragon" to "Djenouma" case
+
+At Nebula Forge, we had this exact debate, over the word "dragon" in an afrofantasy world. The concept (a partially incarnated spirit entity that avoids and retaliates) was nothing like a dragon - only the word was, dragging the whole euro-fantasy baggage behind it.
+
+We renamed it **"Djenouma"** (from "djen" = form, "ouma" = breath). Cost: one neologism to adopt. Gain: coherence with the world's thesis, and the removal of unwanted baggage.
+
+That is the dollar of exposition, spent in the right place.
+
+## The bottom line
+
+> The exposition budget does not forbid inventing. It forbids inventing just anywhere.
+
+Spend it on the idea that makes your work unique - and borrow the rest. That is exactly how new standards are created, without burning the people who would discover them.
+
+---
+
+**Sources** : Darko Suvin, *Metamorphoses of Science Fiction* (1979) · Jakob Nielsen, "Recognition rather than Recall" heuristic (NN/g) · Nelson Cowan, research on working memory limits · Mata Haggis-Burridge, "The suspension of disbelief versus the budget of believability" · Mythcreants, "How to Teach World Terms Without Confusing Readers" · *Portal* (Valve), the calf-spring example`,
+  },
 ];
 
 const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(
