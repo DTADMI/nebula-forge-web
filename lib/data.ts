@@ -6849,6 +6849,266 @@ Spend it on the idea that makes your work unique - and borrow the rest. That is 
 
 **Sources** : Darko Suvin, *Metamorphoses of Science Fiction* (1979) · Jakob Nielsen, "Recognition rather than Recall" heuristic (NN/g) · Nelson Cowan, research on working memory limits · Mata Haggis-Burridge, "The suspension of disbelief versus the budget of believability" · Mythcreants, "How to Teach World Terms Without Confusing Readers" · *Portal* (Valve), the calf-spring example`,
   },
+  {
+    id: "syndicalisme-histoire-mythes-strategies-gauche",
+    title: "Le syndicalisme : pourquoi il compte, ce qu'on lui reproche, ce que la gauche peut en faire",
+    titleEn: "Unionism: Why It Matters, What It Gets Blamed For, and What the Left Can Do With It",
+    excerpt: "Les syndicats font monter les salaires, compriment les inégalités et font vivre la démocratie au travail. Ils ont aussi exclu, bureaucratisé, et été brisés. Voici les faits, les mythes démontés, les limites assumées, et des stratégies concrètes de la gauche - du Québec aux soviets, de Mondragón à l'Afrique du Sud.",
+    excerptEn: "Unions raise wages, compress inequality and keep democracy alive at work. They have also excluded, ossified, and been broken. Here are the evidence, the debunked myths, the honest limits, and concrete left strategies - from Quebec to the soviets, from Mondragon to South Africa.",
+    date: "2026-09-12",
+    category: "Travail & Démocratie",
+    slug: "syndicalisme-histoire-mythes-strategies-gauche",
+    content: `Les syndicats sont la plus grande institution démocratique dont personne ne parle. Ils ont arraché la fin du travail des enfants, la journée de huit heures, la santé et la sécurité au travail, les congés payés. Ils ont aussi exclu les travailleurs noirs, les femmes et les immigrants, défendu des privilèges de métier, et été brisés par la loi, la violence et la mondialisation. Les deux sont vrais.
+
+Ce texte est une analyse engagée. Il assume un point de vue, celui de la gauche socialiste. Mais il ne demande pas qu'on le croie sur parole : chaque affirmation est sourcée, chaque limite est nommée, chaque mythe est confronté aux données.
+
+## 1. Ce que les syndicats changent (les faits)
+
+### Les salaires
+
+Le syndicalisme augmente les salaires de ses membres, et il tire vers le haut les salaires des non-membres. Deux mécanismes sont documentés : l'effet de menace (les employeurs non syndiqués paient davantage pour décourager la syndicalisation) et l'effet de négociation (le salaire syndiqué devient une option de rechange crédible). Farber, Herbst, Kuziemko et Naidu (Quarterly Journal of Economics, 2021) reconstruisent un siècle de données américaines : la syndicalisation a été un facteur majeur de compression salariale, et son déclin explique une part importante de la hausse des inégalités depuis les années 1970.
+
+### Les inégalités
+
+Ce n'est pas un argument militant, c'est une conclusion du Fonds monétaire international : l'affaiblissement des institutions du marché du travail, dont la densité syndicale, est associé à une hausse de la part du revenu captée par le top 10 % (Jaumotte et Osorio Buitron, FMI, 2015). Aux États-Unis, la courbe de la syndicalisation et celle de la part du top 10 % se répondent en miroir depuis des décennies.
+
+### La sécurité au travail
+
+Les résultats sont plus mélangés qu'on le prétend. Des études sur la construction en Ontario et dans dix pays européens trouvent moins d'accidents là où les travailleurs sont syndiqués. Une étude par régression discontinue publiée dans ILR Review (2022) ne trouve pas d'effet détectable sur les taux d'accidents. Conclusion honnête : le syndicat ne produit pas mécaniquement la sécurité, il produit la capacité de se plaindre sans peur. Cela compte surtout là où les inspections sont faibles.
+
+### L'entreprise
+
+Le mythe le plus répandu, « les syndicats tuent les entreprises », est empiriquement faible. Les travaux du NBER (Working Paper 10598) et une note de l'EPI (Briefing Paper 230) ne trouvent pas d'effet causal sur les fermetures d'entreprises. Sur la productivité, les résultats varient selon les secteurs : dans la manufacture et la construction, plusieurs études trouvent des établissements syndiqués plus productifs que leurs comparables (NBER Working Paper 1249).
+
+### La démocratie
+
+L'effet le mieux documenté est peut-être politique : là où les gens ont une voix au travail, ils votent davantage, s'engagent davantage et résistent mieux à l'autoritarisme. Les dictatures le savent. Pinochet, au Chili (1973-1990), a brisé les syndicats en même temps qu'il privatisait. Franco a fait de même en Espagne. Les régimes autoritaires ne craignent pas les syndicats par hasard.
+
+## 2. Une brève histoire mondiale
+
+Les syndicats ne naissent pas en 1800. Les guildes médiévales organisaient déjà les métiers, la protection mutuelle et le salaire (Webb et Webb, 1894). Mais le syndicalisme moderne naît de la révolution industrielle, quand des paysans deviennent des salariés sans droits.
+
+- 1869 : le Colored National Labor Union est fondé à Washington par 214 délégués, parce que les syndicats blancs refusaient les travailleurs noirs. L'exclusion est dans l'histoire du mouvement, et la réponse aussi.
+- 1871 : la Commune de Paris, 72 jours de gouvernement ouvrier municipal, devient un modèle fondateur des conseils ouvriers (Ross, 2015).
+- 1886 : le 1er mai, grève pour la journée de huit heures ; le 4 mai, Haymarket, à Chicago. En 1889, le 1er mai devient la Journée internationale des travailleurs.
+- 1905-1921 : les soviets en Russie, conseils d'usine, de soldats et de paysans, portent l'idée que la classe ouvrière s'organise elle-même (Anweiler, 1974).
+- 1905-1920 : le syndicalisme révolutionnaire (IWW aux États-Unis, CGT en France, FORA en Argentine) mise sur l'action directe et la grève générale (Dubofsky, 1969).
+- 1919 : création de l'Organisation internationale du travail, au traité de Versailles.
+- 1949 : la grève de l'amiante à Asbestos, au Québec. Environ 5 000 mineurs contre les compagnies et le gouvernement Duplessis. Elle transforme le Québec.
+- 1972 : le Front commun (CSN, FTQ, CEQ) déclenche une grève générale qui force un régime de négociation au Québec.
+- 1980 : Solidarność, en Pologne, premier syndicat indépendant du bloc soviétique.
+- 1985 : COSATU en Afrique du Sud. Un syndicalisme de mouvement social qui participe à la fin de l'apartheid.
+- 1987 : la Grande Lutte des travailleurs en Corée du Sud, environ 1,3 million de personnes, et la naissance d'un syndicalisme démocratique.
+
+## 3. Les mythes, démontés un par un
+
+### Mythe 1 : « Les syndicats nuisent à l'économie »
+
+Pas d'effet causal démontré sur les fermetures d'entreprises (NBER WP 10598 ; EPI BP 230). Dans plusieurs secteurs, la productivité syndiquée est égale ou supérieure.
+
+### Mythe 2 : « Les syndicats ne servent que leurs membres »
+
+L'effet de débordement sur les salaires non syndiqués est réel, même s'il est modeste et sensible aux variables de contrôle (UBC, 2021 ; NBER WP 28375). Au niveau national, la syndicalisation comprime les inégalités, ce qui bénéficie à tout le monde.
+
+### Mythe 3 : « Les syndicats sont corrompus »
+
+La corruption existe : des dirigeants ont détourné des fonds. Mais la réponse est la démocratie interne, pas l'affaiblissement. Et la fraude patronale, elle, se chiffre en ordres de grandeur supérieurs.
+
+### Mythe 4 : « Le droit au travail protège la liberté »
+
+Les lois dites right-to-work réduisent la syndicalisation et, avec elle, les salaires moyens (NBER Digest, 2022). Elles ne libèrent pas le travailleur, elles réduisent son pouvoir de négociation.
+
+### Mythe 5 : « Les syndicats sont un monopole »
+
+C'est l'employeur qui est en position dominante sur un marché local du travail (monopsone). Le syndicat est un contre-pouvoir, pas un cartel.
+
+### Mythe 6 : « Les syndicats créent chômage et inflation »
+
+Les pays nordiques, parmi les plus syndiqués du monde (densité de 60 à 70 %), sont aussi parmi les plus égalitaires et les plus compétitifs. Le lien n'est pas mécanique.
+
+### Mythe 7 : « Le syndicalisme est dépassé »
+
+2023-2025 : le UAW gagne à l'usine Volkswagen du Tennessee avec 73 % des voix ; plus de 125 élections syndicales sont gagnées chez Starbucks en 2025. Le mouvement n'est pas mort, il change de terrain.
+
+## 4. Les difficultés et les limites (les vraies)
+
+Un texte qui ne nomme pas les échecs n'est pas crédible.
+
+- L'exclusion. Les syndicats de métier ont exclu les Noirs, les femmes et les immigrants. Le Colored National Labor Union naît en 1869 précisément parce que les syndicats blancs refusaient.
+- La bureaucratisation. Le business unionism remplace l'émancipation par la négociation d'avantages.
+- La cooptation par l'État. En URSS, les syndicats deviennent une « courroie de transmission » du Parti (Deutscher, 1950), des instruments de discipline et non une voix ouvrière.
+- La répression. Chili, Espagne, Royaume-Uni sous Thatcher, Taft-Hartley aux États-Unis.
+- La structure. La mondialisation, les chaînes de valeur et la financiarisation déplacent la production là où les syndicats sont faibles.
+- La limite intrinsèque. Un syndicat négocie un contrat dans le capitalisme. Il peut redistribuer ; il ne renverse pas.
+
+## 5. Stratégies et plans d'action de la gauche
+
+### A. À l'entreprise
+
+Organiser, gagner l'élection, obtenir une convention collective. Mais l'élection ne suffit pas : chez Amazon et Starbucks, des centaines de victoires n'ont pas encore produit de contrat.
+
+### B. Au secteur
+
+La négociation sectorielle et l'extension des conventions. Les pays à forte couverture conventionnelle ont des structures salariales plus compressées. Fixer un salaire minimum par branche est plus durable que la syndicalisation entreprise par entreprise (NBER WP 28695 ; MIT/NBER, 2024).
+
+### C. Aux institutions
+
+- La codétermination allemande, avec des sièges au conseil de surveillance. Les preuves causales restent rares, mais les effets positifs sur la voix des travailleurs sont documentés (EPI).
+- Les systèmes de type Ghent : au Danemark, en Suède et en Finlande, ce sont les syndicats qui administrent l'assurance-chômage. D'où des densités de 60 à 70 % (Conseil nordique des ministres, 2025).
+- La certification automatique et un droit de grève garanti, comme au Québec.
+
+### D. Coopératives et autogestion
+
+- Mondragón, au Pays basque : entre 1983 et 2019, l'emploi y a progressé 3,4 fois plus vite que la moyenne espagnole, avec plus de 70 000 travailleurs et des mécanismes internes de repli en période de crise.
+- Les empresas recuperadas en Argentine : depuis la crise de 2001, des centaines d'usines ont été reprises et autogérées par leurs travailleurs.
+
+### E. Le mouvement social
+
+COSATU en Afrique du Sud et la Corée de 1987 montrent qu'un syndicalisme qui dépasse la seule négociation peut ébranler, voire renverser, un régime.
+
+### F. Les nouveaux secteurs
+
+Plateformes, logistique, soins à domicile : organiser là où le droit du travail ne va pas encore.
+
+### G. Éviter le piège de la courroie de transmission
+
+Un syndicat subordonné à un parti ou à l'État cesse d'être un syndicat. L'autonomie ouvrière est la condition, pas l'ornement.
+
+## 6. Conclusion
+
+Les syndicats ne sont ni des anges ni des monstres. Ce sont des institutions de pouvoir. Tout dépend de qui les contrôle et de ce qu'on en fait.
+
+La gauche perd quand elle les traite comme une courroie de transmission. Elle gagne quand elle les laisse être ce qu'ils sont : le lieu où des gens qui n'ont rien d'autre en commun que leur travail découvrent qu'ils ont un intérêt commun.
+
+---
+
+**Sources** : Farber, Herbst, Kuziemko et Naidu, « Unions and Inequality over the Twentieth Century », Quarterly Journal of Economics, 2021 (DOI 10.1093/qje/qjab012) · Jaumotte et Osorio Buitron, « Inequality and Labor Market Institutions », FMI, 2015 (DOI 10.5089/9781513577258.006) · NBER Working Papers 10598, 1249, 28375, 28695 · EPI, Briefing Paper 230 et « Codetermination and power in the workplace » · ILR Review, « Labor Unions and Workplace Safety », 2022 · BMJ Occupational and Environmental Medicine, « Unionisation and injury risk in construction », 2021 · Conseil nordique des ministres, « Changes in Union Density in the Nordic Countries », 2025 · MIT/NBER, « Collective Bargaining, Unions, and the Wage Structure », 2024 · Deutscher, Soviet Trade Unions: Their Place in Soviet Labour Policy, Royal Institute of International Affairs, 1950 · Anweiler, The Soviets, Pantheon, 1974 · Ross, Communal Luxury, Verso, 2015 · Dubofsky, We Shall Be All, Quadrangle, 1969 · Webb et Webb, The History of Trade Unionism, Longmans, 1894 · OIT, Histoire de l'OIT · Archives nationales des États-Unis, « African Americans and the American Labor Movement », Prologue, 1997 · The Canadian Encyclopedia, « Asbestos Strike » et « Common Front Strikes » · South African History Online, « COSATU » · ILO Research Repository, « Labour unions in the Republic of Korea » · BBC News, scrutin syndical chez Volkswagen (Tennessee), 2024 · NLRB Edge, victoires syndicales chez Starbucks, 2025 · Statistique Canada, « The state of unions in Canada », 2025 · NBER Digest, « Impacts of Right-to-Work Laws », 2022 · EPI, « The corporate and legal erosion of private-sector unions » · Mondragón Corporation, rapport annuel 2025 et Journal of Labor and Society, 2023 · Isaac et Franke, Local Democracy and Development: The Kerala People's Campaign for Decentralized Planning, Rowman & Littlefield, 2002,`,
+    contentEn: `Unions are the largest democratic institution nobody talks about. They won the end of child labour, the eight-hour day, workplace health and safety, paid holidays. They also excluded Black workers, women and immigrants, defended craft privileges, and were broken by law, violence and globalisation. Both things are true.
+
+This is a committed analysis. It takes a side, that of the socialist left. But it does not ask to be taken on faith: every claim is sourced, every limit is named, every myth is confronted with data.
+
+## 1. What unions change (the evidence)
+
+### Wages
+
+Unions raise their members' wages, and they pull non-members' wages up too. Two mechanisms are documented: the threat effect (non-union employers pay more to deter organising) and the bargaining effect (a union job becomes a credible outside option). Farber, Herbst, Kuziemko and Naidu (Quarterly Journal of Economics, 2021) reconstruct a century of US data: unionisation was a major force compressing wages, and its decline explains a large share of rising inequality since the 1970s.
+
+### Inequality
+
+This is not an activist talking point, it is an IMF finding: weaker labour market institutions, including union density, are associated with a larger share of income going to the top 10 percent (Jaumotte and Osorio Buitron, IMF, 2015). In the United States, the unionisation curve and the top-10-percent income share have moved as mirror images for decades.
+
+### Workplace safety
+
+The results are more mixed than partisans admit. Studies of construction in Ontario and across ten European countries find fewer accidents where workers are unionised. A regression-discontinuity study in ILR Review (2022) finds no detectable effect on accident rates. The honest conclusion: a union does not mechanically produce safety, it produces the ability to complain without fear. That matters most where inspections are weak.
+
+### The firm
+
+The most common myth, that unions kill businesses, is empirically weak. NBER Working Paper 10598 and an EPI briefing paper (230) find no causal effect on firm closures. On productivity, results vary by sector: in manufacturing and construction, several studies find unionised establishments more productive than comparable ones (NBER Working Paper 1249).
+
+### Democracy
+
+Perhaps the best-documented effect is political: where people have a voice at work, they vote more, engage more, and resist authoritarianism better. Dictators know this. Pinochet in Chile (1973-1990) broke the unions as he privatised. Franco did the same in Spain. Authoritarian regimes do not fear unions by accident.
+
+## 2. A short world history
+
+Unions were not born in 1800. Medieval guilds already organised trades, mutual protection and wages (Webb and Webb, 1894). But modern unionism is born of the Industrial Revolution, when peasants became wage-earners without rights.
+
+- 1869: the Colored National Labor Union is founded in Washington by 214 delegates, because white unions refused Black workers. Exclusion runs through the movement's history, and so does the answer to it.
+- 1871: the Paris Commune, 72 days of municipal workers' government, becomes a founding model for workers' councils (Ross, 2015).
+- 1886: on May 1, a strike for the eight-hour day; on May 4, Haymarket, in Chicago. In 1889, May Day becomes International Workers' Day.
+- 1905-1921: the soviets in Russia, councils of workers, soldiers and peasants, carry the idea that the working class organises itself (Anweiler, 1974).
+- 1905-1920: revolutionary syndicalism (the IWW in the US, the CGT in France, the FORA in Argentina) bets on direct action and the general strike (Dubofsky, 1969).
+- 1919: the International Labour Organization is created under the Treaty of Versailles.
+- 1949: the Asbestos strike in Quebec. Some 5,000 miners against the companies and the Duplessis government. It transforms Quebec.
+- 1972: the Common Front (CSN, FTQ, CEQ) triggers a general strike that forces a collective bargaining regime in Quebec.
+- 1980: Solidarnosc in Poland, the first independent union in the Soviet bloc.
+- 1985: COSATU in South Africa. Social movement unionism that helps end apartheid.
+- 1987: the Great Workers' Struggle in South Korea, some 1.3 million people, and the birth of democratic unionism.
+
+## 3. The myths, taken apart one by one
+
+### Myth 1: unions hurt the economy
+
+No demonstrated causal effect on firm closures (NBER WP 10598; EPI BP 230). In several sectors, unionised productivity is equal or higher.
+
+### Myth 2: unions only serve their members
+
+The spillover onto non-union wages is real, if modest and sensitive to controls (UBC, 2021; NBER WP 28375). Nationally, unionisation compresses inequality, which benefits everyone.
+
+### Myth 3: unions are corrupt
+
+Corruption exists: some officials have embezzled. But the answer is internal democracy, not weakening. And corporate fraud costs orders of magnitude more.
+
+### Myth 4: right-to-work laws protect freedom
+
+These laws reduce unionisation and, with it, average wages (NBER Digest, 2022). They do not free the worker; they shrink the worker's bargaining power.
+
+### Myth 5: unions are a monopoly
+
+It is the employer who holds the dominant position in a local labour market (monopsony). A union is a counter-power, not a cartel.
+
+### Myth 6: unions cause unemployment and inflation
+
+The Nordic countries, among the most unionised in the world (60 to 70 percent density), are also among the most equal and most competitive. The link is not mechanical.
+
+### Myth 7: unionism is obsolete
+
+2023-2025: the UAW wins at the Volkswagen plant in Tennessee with 73 percent of the vote; more than 125 union elections are won at Starbucks in 2025. The movement is not dead, it is changing terrain.
+
+## 4. The difficulties and the real limits
+
+A text that does not name the failures is not credible.
+
+- Exclusion. Craft unions excluded Black workers, women and immigrants. The Colored National Labor Union exists in 1869 precisely because white unions refused.
+- Bureaucratisation. Business unionism replaces emancipation with the negotiation of benefits.
+- Co-optation by the state. In the USSR, unions became a transmission belt for the Party (Deutscher, 1950), instruments of discipline rather than a workers' voice.
+- Repression. Chile, Spain, Thatcher's Britain, Taft-Hartley in the United States.
+- Structure. Globalisation, value chains and financialisation move production where unions are weak.
+- An intrinsic limit. A union negotiates a contract inside capitalism. It can redistribute; it does not overthrow.
+
+## 5. Left strategies and action plans
+
+### A. At the workplace
+
+Organise, win the election, get a collective agreement. But the election is not enough: at Amazon and Starbucks, hundreds of wins have not yet produced a contract.
+
+### B. At the sector level
+
+Sectoral bargaining and the extension of agreements. Countries with high bargaining coverage have more compressed wage structures. Fixing a branch-level wage floor is more durable than firm-by-firm organising (NBER WP 28695; MIT/NBER, 2024).
+
+### C. At the institutional level
+
+- German codetermination, with seats on the supervisory board. Causal evidence remains scarce, but positive effects on workers' voice are documented (EPI).
+- Ghent-style systems: in Denmark, Sweden and Finland, unions administer unemployment insurance, which is why density sits at 60 to 70 percent (Nordic Council of Ministers, 2025).
+- Automatic certification and a guaranteed right to strike, as in Quebec.
+
+### D. Cooperatives and self-management
+
+- Mondragon, in the Basque Country: between 1983 and 2019, employment there grew 3.4 times faster than the Spanish average, with more than 70,000 workers and internal mechanisms to absorb crises.
+- Argentina's empresas recuperadas: since the 2001 crisis, hundreds of factories have been taken over and self-managed by their workers.
+
+### E. Social movements
+
+COSATU in South Africa and Korea in 1987 show that unionism which goes beyond bargaining alone can shake, or even topple, a regime.
+
+### F. New sectors
+
+Platforms, logistics, home care: organise where labour law has not arrived yet.
+
+### G. Avoid the transmission-belt trap
+
+A union subordinate to a party or a state stops being a union. Workers' autonomy is the condition, not the ornament.
+
+## 6. Conclusion
+
+Unions are neither angels nor monsters. They are institutions of power. Everything depends on who controls them and what is done with them.
+
+The left loses when it treats them as a transmission belt. It wins when it lets them be what they are: the place where people who share nothing but their work discover that they share an interest.
+
+---
+
+**Sources**: Farber, Herbst, Kuziemko and Naidu, Unions and Inequality over the Twentieth Century, Quarterly Journal of Economics, 2021 (DOI 10.1093/qje/qjab012) · Jaumotte and Osorio Buitron, Inequality and Labor Market Institutions, IMF, 2015 (DOI 10.5089/9781513577258.006) · NBER Working Papers 10598, 1249, 28375, 28695 · EPI, Briefing Paper 230 and Codetermination and power in the workplace · ILR Review, Labor Unions and Workplace Safety, 2022 · BMJ Occupational and Environmental Medicine, Unionisation and injury risk in construction, 2021 · Nordic Council of Ministers, Changes in Union Density in the Nordic Countries, 2025 · MIT/NBER, Collective Bargaining, Unions, and the Wage Structure, 2024 · Deutscher, Soviet Trade Unions: Their Place in Soviet Labour Policy, Royal Institute of International Affairs, 1950 · Anweiler, The Soviets, Pantheon, 1974 · Ross, Communal Luxury, Verso, 2015 · Dubofsky, We Shall Be All, Quadrangle, 1969 · Webb and Webb, The History of Trade Unionism, Longmans, 1894 · ILO, History of the ILO · US National Archives, African Americans and the American Labor Movement, Prologue, 1997 · The Canadian Encyclopedia, Asbestos Strike and Common Front Strikes · South African History Online, COSATU · ILO Research Repository, Labour unions in the Republic of Korea · BBC News, Volkswagen Tennessee union vote, 2024 · NLRB Edge, Starbucks union election wins, 2025 · Statistics Canada, The state of unions in Canada, 2025 · NBER Digest, Impacts of Right-to-Work Laws, 2022 · EPI, The corporate and legal erosion of private-sector unions · Mondragon Corporation, 2025 annual report and Journal of Labor and Society, 2023 · Isaac and Franke, Local Democracy and Development: The Kerala People's Campaign for Decentralized Planning, Rowman and Littlefield, 2002,`,
+  },
 ];
 
 const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(
