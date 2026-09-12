@@ -249,16 +249,16 @@ function WealthBracketEditor({ brackets, onChange }: { brackets: WealthTaxBracke
   return (
     <div className="space-y-1">
       {brackets.map((b, i) => (
-        <div key={i} className="flex items-center gap-2 text-xs">
-          <span className="text-gray-500 w-4 text-right font-mono">{i + 1}</span>
-          <span className="text-gray-400 w-24 text-right font-mono">{b.threshold === Infinity ? "∞" : `${fmtMoney(b.threshold)}$`}</span>
-          <span className="text-yellow-400 w-12 text-right font-mono">{b.rate.toFixed(1)}%</span>
+        <div key={i} className="grid grid-cols-[2rem_1fr_1fr_2fr_1.5rem] items-center gap-2 text-xs py-0.5">
+          <span className="text-gray-500 text-right font-mono">{i + 1}</span>
+          <span className="text-gray-400 text-right font-mono truncate">{b.threshold === Infinity ? "+Inf" : `${fmtMoney(b.threshold)}$`}</span>
+          <span className="text-yellow-400 text-right font-mono">{b.rate.toFixed(1)}%</span>
           <input type="range" min={0} max={5} step={0.1} value={b.rate}
             onChange={(e) => { const nb = [...brackets]; nb[i] = { ...nb[i], rate: Number(e.target.value) }; onChange(nb); }}
-            className="flex-1 h-1 accent-yellow-400" />
-          {b.threshold !== Infinity && brackets.length > 2 && (
-            <button onClick={() => rm(i)} className="text-red-400 hover:text-red-300 text-lg leading-none">&times;</button>
-          )}
+            className="w-full h-1 accent-yellow-400" />
+          {b.threshold !== Infinity && brackets.length > 2 ? (
+            <button onClick={() => rm(i)} className="text-red-400 hover:text-red-300 text-lg leading-none text-center" aria-label="Supprimer">&times;</button>
+          ) : <span />}
         </div>
       ))}
       <button onClick={add} className="text-xs text-blue-400 hover:text-blue-300 mt-1">+ Ajouter un palier</button>
@@ -276,14 +276,14 @@ function IncomeBracketEditor({ brackets, onChange }: { brackets: IncomeTaxBracke
   return (
     <div className="space-y-1">
       {brackets.map((b, i) => (
-        <div key={i} className="flex items-center gap-1 text-xs">
-          <span className="text-gray-500 w-4 text-right font-mono">{i + 1}</span>
-          <span className="text-gray-400 w-20 text-right font-mono">{b.threshold === Infinity ? "∞" : `${fmtMoney(b.threshold)}$`}</span>
-          <span className="text-blue-400 w-10 text-right font-mono">F:{b.federalRate}%</span>
-          <span className="text-cyan-400 w-10 text-right font-mono">Q:{b.quebecRate}%</span>
-          {b.threshold !== Infinity && brackets.length > 2 && (
-            <button onClick={() => rm(i)} className="text-red-400 hover:text-red-300 text-lg leading-none">&times;</button>
-          )}
+        <div key={i} className="grid grid-cols-[2rem_1fr_1fr_1fr_1.5rem] items-center gap-1 text-xs py-0.5">
+          <span className="text-gray-500 text-right font-mono">{i + 1}</span>
+          <span className="text-gray-400 text-right font-mono truncate">{b.threshold === Infinity ? "+Inf" : `${fmtMoney(b.threshold)}$`}</span>
+          <span className="text-blue-400 text-right font-mono">F {b.federalRate}%</span>
+          <span className="text-cyan-400 text-right font-mono">Q {b.quebecRate}%</span>
+          {b.threshold !== Infinity && brackets.length > 2 ? (
+            <button onClick={() => rm(i)} className="text-red-400 hover:text-red-300 text-lg leading-none text-center" aria-label="Supprimer">&times;</button>
+          ) : <span />}
         </div>
       ))}
       <button onClick={add} className="text-xs text-blue-400 hover:text-blue-300 mt-1">+ Ajouter un palier</button>
