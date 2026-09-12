@@ -196,7 +196,7 @@ export async function subscribeToNewsletter(email: string) {
 <head><meta charset="utf-8"></head>
 <body style="font-family: system-ui, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px;">
   <div style="background: linear-gradient(135deg, #0d9488, #2563eb, #7c3aed); padding: 24px; border-radius: 12px 12px 0 0;">
-    <h1 style="color: white; margin: 0; font-size: 20px;">Nebula Forge — Nouvel abonné</h1>
+    <h1 style="color: white; margin: 0; font-size: 20px;">Nebula Forge - Nouvel abonné</h1>
     <p style="color: rgba(255,255,255,0.8); margin: 8px 0 0;">Newsletter signup</p>
   </div>
   <div style="border: 1px solid #e5e7eb; border-top: none; border-radius: 0 0 12px 12px; padding: 24px;">
