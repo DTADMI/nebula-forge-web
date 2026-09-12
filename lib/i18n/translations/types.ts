@@ -965,6 +965,7 @@ export interface SimulatorTranslations {
   inhGiftRev: string;
   inhTrustRev: string;
   inhCharityInc: string;
+  filterModules: string;
 }
 
 export interface GlossaryUITranslations {

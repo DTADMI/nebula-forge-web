@@ -929,6 +929,7 @@ const en: Translations = {
     inhGiftRev: "Gift tax revenue",
     inhTrustRev: "Trust closure revenue",
     inhCharityInc: "Charity incentivized",
+    filterModules: "Filter modules by objective",
   },
 
   careers: {
