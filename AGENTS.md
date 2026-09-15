@@ -41,11 +41,13 @@
 
 All blog posts in lib/data.ts must follow the blog writing style defined in .agents/skills/blog-writing-style/SKILL.md. This is a hard rule, not a suggestion.
 
+The blog is **truthful and objective, but explicitly not neutral.** It is, among other things, a project of rehabilitating the historical truth about communism and of building the premises of a radical-left political program. Never add editorial disclaimers claiming neutrality or impartiality to blog posts; if a post contains one, remove or correct it. Facts must be accurate and sourced, but the articles take a side - and say so.
+
 - Every blog post MUST open with a hook (quote, statistic, or vivid image) in the first 3 sentences.
 - Where applicable, posts MUST use the myth-busting format: Ce qu on nous dit / La realite.
 - Every claim of fact MUST be backed by at least one source in the Sources section.
 - Every post MUST connect its topic to at least one existing or planned simulator module.
-- Every post MUST end with a punchy conclusion — never trail off weakly.
+- Every post MUST end with a punchy conclusion ï¿½ never trail off weakly.
 - Every post MUST have both FR (primary) and EN versions using content and contentEn fields.
 - Paragraphs: 2-4 sentences max. Bold key phrases. Use blockquotes for emphasis.
 - Pop culture references and analogies are encouraged but must illuminate, not distract.

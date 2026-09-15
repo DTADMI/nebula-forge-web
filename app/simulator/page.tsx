@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
+import Link from "next/link";
 import SimulatorClient from "@/components/simulator/simulator-client";
 
 export const metadata: Metadata = {
@@ -53,6 +54,16 @@ export default function SimulatorPage() {
           ))}
         </div>
       </header>
+
+      {/* Liens vers les simulateurs électoraux */}
+      <div className="flex flex-wrap justify-center gap-2 text-xs mb-10 -mt-4">
+        <Link href="/simulateur-electoral" className="px-3 py-1.5 rounded-full bg-gray-800/50 border border-gray-700/50 text-gray-400 hover:text-gray-200 transition-colors">
+          🗳️ Simulateur électoral provincial (Québec 2026)
+        </Link>
+        <Link href="/simulateur-municipal" className="px-3 py-1.5 rounded-full bg-gray-800/50 border border-gray-700/50 text-gray-400 hover:text-gray-200 transition-colors">
+          🏙️ Simulateur électoral municipal (Montréal 2021)
+        </Link>
+      </div>
 
       {/* Simulateur (client component) */}
       <Suspense

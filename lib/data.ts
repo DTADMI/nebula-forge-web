@@ -7109,6 +7109,218 @@ The left loses when it treats them as a transmission belt. It wins when it lets 
 
 **Sources**: Farber, Herbst, Kuziemko and Naidu, Unions and Inequality over the Twentieth Century, Quarterly Journal of Economics, 2021 (DOI 10.1093/qje/qjab012) · Jaumotte and Osorio Buitron, Inequality and Labor Market Institutions, IMF, 2015 (DOI 10.5089/9781513577258.006) · NBER Working Papers 10598, 1249, 28375, 28695 · EPI, Briefing Paper 230 and Codetermination and power in the workplace · ILR Review, Labor Unions and Workplace Safety, 2022 · BMJ Occupational and Environmental Medicine, Unionisation and injury risk in construction, 2021 · Nordic Council of Ministers, Changes in Union Density in the Nordic Countries, 2025 · MIT/NBER, Collective Bargaining, Unions, and the Wage Structure, 2024 · Deutscher, Soviet Trade Unions: Their Place in Soviet Labour Policy, Royal Institute of International Affairs, 1950 · Anweiler, The Soviets, Pantheon, 1974 · Ross, Communal Luxury, Verso, 2015 · Dubofsky, We Shall Be All, Quadrangle, 1969 · Webb and Webb, The History of Trade Unionism, Longmans, 1894 · ILO, History of the ILO · US National Archives, African Americans and the American Labor Movement, Prologue, 1997 · The Canadian Encyclopedia, Asbestos Strike and Common Front Strikes · South African History Online, COSATU · ILO Research Repository, Labour unions in the Republic of Korea · BBC News, Volkswagen Tennessee union vote, 2024 · NLRB Edge, Starbucks union election wins, 2025 · Statistics Canada, The state of unions in Canada, 2025 · NBER Digest, Impacts of Right-to-Work Laws, 2022 · EPI, The corporate and legal erosion of private-sector unions · Mondragon Corporation, 2025 annual report and Journal of Labor and Society, 2023 · Isaac and Franke, Local Democracy and Development: The Kerala People's Campaign for Decentralized Planning, Rowman and Littlefield, 2002,`,
   },
+  {
+    id: "elections-provinciales-2026",
+    title: "Élections 2026 : ce que les programmes de la CAQ, du PLQ, du PQ, de QS et du PCQ feraient à votre portefeuille - et à votre vie",
+    titleEn: "Election 2026: what the CAQ, PLQ, PQ, QS and PCQ platforms would do to your wallet - and your life",
+    excerpt: "Le 5 octobre 2026, le Québec vote. Cinq partis, cinq visions, et une question qui vous concerne directement : laquelle changera votre loyer, vos impôts, votre accès à un médecin et votre facture d'épicerie ?",
+    excerptEn: "On October 5, 2026, Quebec votes. Five parties, five visions, and one question that concerns you directly: which one will change your rent, your taxes, your access to a doctor, and your grocery bill?",
+    date: "2026-09-15",
+    category: "Economie politique",
+    slug: "elections-provinciales-2026-programmes-partis-impacts",
+    content: `Le loyer moyen à Montréal a doublé en une décennie. Les listes d'attente en santé dépassent les 28 semaines. Et le 5 octobre 2026, vous aurez à choisir entre cinq programmes qui prétendent tous régler ces problèmes - mais pas du tout de la même manière.
+
+Ce texte est une analyse engagée. Elle assume un point de vue, celui de la gauche. Mais elle ne demande pas qu'on la croie sur parole : chaque chiffre de programme est sourcé, et notre simulateur vous permet de tester chaque promesse sur votre propre situation.
+
+## 1. Le décor : cinq partis, cinq paris
+
+La campagne a démarré le 27 août 2026 pour un scrutin le 5 octobre. Les cinq formations présentent des cadres financiers très différents :
+
+- **CAQ (Christine Fréchette)** : 9,7 G$ de promesses, financées par des baisses d'impôt ciblées (détaxations) et un retour à l'équilibre en 2029-2030. La continuité du gouvernement sortant.
+- **PLQ (Charles Milliard)** : 11,9 G$ de promesses, un cadre dit « prudent », et l'objectif spectaculaire de 100 000 logements par année.
+- **PQ (Paul St-Pierre Plamondon)** : un « grand ménage » bureaucratique de 1,6 G$/an, un plan d'accès à la propriété, et une réduction des seuils d'immigration.
+- **QS (Ruba Ghazal)** : le plafonnement des loyers, 25 000 à 50 000 logements sociaux, et un retour à l'équilibre « sans austérité ».
+- **PCQ (Éric Duhaime)** : 52,6 G$ de promesses financées par 60,3 G$ de compressions, dont une exemption de base doublée.
+
+## 2. Ce que ça change concrètement pour vous
+
+### L'impôt sur le revenu : le grand écart
+
+Le **PCQ** veut doubler le montant personnel de base, de 18 952 $ à 35 242 $. Traduction : chaque adulte qui gagne plus de ~35 000 $ économiserait ~2 280 $ par année d'impôt provincial. C'est la promesse la plus lisible de la campagne - et la plus coûteuse, puisque les compressions de 60 G$ doivent la financer quelque part.
+
+La **CAQ** et le **PLQ** promettent des baisses plus modestes et ciblées sur la classe moyenne (quelques centaines de dollars par ménage). Le **PQ** et **QS** misent moins sur la baisse d'impôt que sur les services et le logement - QS taxerait même le patrimoine au-dessus de 1 M$.
+
+### Le logement : contrôler ou construire ?
+
+C'est la vraie ligne de fracture. **QS** veut plafonner les hausses de loyer dès ses 100 premiers jours - un locataire à 1 200 $/mois économiserait environ 500 $ par année de hausse évitée. **Projet de société contre projet de marché** : le PLQ, la CAQ et le PCQ parient plutôt sur l'offre (construire massivement, déréglementer). Le **PQ** ajoute une aide directe aux premiers acheteurs.
+
+C'est la différence entre « on protège ceux qui louent aujourd'hui » et « on construit pour ceux qui achèteront demain ».
+
+### La santé : public, privé, ou les deux ?
+
+Le **PCQ** ouvre grand la porte au privé - moins d'attente pour qui peut payer, au risque d'un système à deux vitesses. **QS** universalise l'assurance-médicaments et les soins dentaires publics. La **CAQ** et le **PLQ** naviguent entre les deux, avec des guichets d'accès et du privé ciblé pour désengorger.
+
+### Le quotidien : garderies, transport, énergie
+
+- **Garderies** : la CAQ maintient le 10 $/jour, qui économise ~900 $/an par enfant de moins de 5 ans par rapport au privé.
+- **Transport** : le PCQ baisse les taxes sur l'essence (une aubaine pour les ménages à voiture, rien pour les autres).
+- **Énergie** : la CAQ plafonne les tarifs d'Hydro-Québec ; le PCQ veut verser un dividende Hydro aux Québécois·es.
+
+## 3. Notre simulateur : à vous de jouer
+
+Plutôt que de vous dire pour qui voter, nous avons construit un simulateur où **vous entrez votre situation réelle** - revenu, loyer ou hypothèque, enfants, voitures, région - et où chaque parti affiche l'impact estimé sur votre budget annuel.
+
+👉 **[Essayer le simulateur électoral provincial](/simulateur-electoral)**
+
+Bougez les curseurs et regardez : à 40 000 $ de revenu en location, QS vous avantage sur le loyer ; à 150 000 $ avec deux voitures, le PCQ vous avantage sur l'impôt. Le simulateur ne cache pas l'incertitude : chaque mesure affiche sa fourchette et son niveau de confiance.
+
+## 4. Ce que les dollars ne disent pas
+
+Un programme n'est pas qu'un chiffre sur un chèque. Le plafonnement des loyers de QS ne se mesure pas seulement en dollars économisés, mais en stress évité. La réduction de l'immigration du PQ touche le marché du travail autant que le logement. L'ouverture au privé du PCQ change la nature même du système de santé, au-delà de votre portefeuille.
+
+> Les chiffres sont un début, pas une fin. Voter, c'est choisir le monde qu'on veut construire - pas seulement la facture qu'on veut payer.
+
+---
+
+**Sources** : Le Devoir (Comparateur des programmes 2026) · La Presse (Cadres financiers CAQ, PLQ, PCQ) · Parti Québécois (Plan d'accès à la propriété) · Le Devoir (QS, plafonnement des loyers) · Le Devoir (PCQ, baisse d'impôt « historique »).`,
+    contentEn: `The average rent in Montreal has doubled in a decade. Health-care wait lists exceed 28 weeks. And on October 5, 2026, you will choose between five platforms that all claim to fix these problems - but in very different ways.
+
+This is an engaged analysis. It takes a side, that of the left. But it does not ask to be taken on faith: every platform figure is sourced, and our simulator lets you test each promise against your own situation.
+
+## 1. The landscape: five parties, five bets
+
+The campaign kicked off on August 27, 2026 for an October 5 vote. The five parties have very different financial frameworks:
+
+- **CAQ (Christine Frechette)**: $9.7B in promises, funded by targeted tax cuts and a return to balance in 2029-2030. Continuity of the outgoing government.
+- **PLQ (Charles Milliard)**: $11.9B in promises, a self-described prudent framework, and the spectacular target of 100,000 homes per year.
+- **PQ (Paul St-Pierre Plamondon)**: a $1.6B/year bureaucratic cleanup, a home-ownership plan, and lower immigration thresholds.
+- **QS (Ruba Ghazal)**: rent caps, 25,000 to 50,000 social housing units, and a return to balance without austerity.
+- **PCQ (Eric Duhaime)**: $52.6B in promises funded by $60.3B in cuts, including a doubled basic personal exemption.
+
+## 2. What it changes concretely for you
+
+### Income tax: the big gap
+
+The **PCQ** wants to double the basic personal amount, from $18,952 to $35,242. Translation: every adult earning over ~$35,000 would save about $2,280 a year in provincial tax. It is the most legible promise of the campaign - and the most expensive, since the $60B in cuts must pay for it somewhere.
+
+The **CAQ** and **PLQ** promise more modest, middle-class-targeted cuts (a few hundred dollars per household). The **PQ** and **QS** bet less on tax cuts than on services and housing - QS would even tax wealth above $1M.
+
+### Housing: control or build?
+
+This is the real fault line. **QS** wants to cap rent increases within its first 100 days - a renter at $1,200/month would save about $500 a year in avoided increases. Society project versus market project: the PLQ, CAQ and PCQ instead bet on supply (build massively, deregulate). The **PQ** adds direct help for first-time buyers.
+
+It is the difference between we protect those who rent today and we build for those who will buy tomorrow.
+
+### Health: public, private, or both?
+
+The **PCQ** opens the door wide to the private sector - less waiting for those who can pay, at the risk of a two-tier system. **QS** makes drug insurance and dental care fully public. The **CAQ** and **PLQ** navigate between the two, with access counters and targeted private care to cut wait lists.
+
+### Daily life: childcare, transport, energy
+
+- **Childcare**: the CAQ keeps the $10/day fee, which saves about $900/year per child under 5 versus private care.
+- **Transport**: the PCQ cuts gas taxes (a boon for car-owning households, nothing for the rest).
+- **Energy**: the CAQ caps Hydro-Quebec rates; the PCQ wants to pay a Hydro dividend to Quebecers.
+
+## 3. Our simulator: your move
+
+Rather than tell you who to vote for, we built a simulator where **you enter your real situation** - income, rent or mortgage, children, cars, region - and each party shows the estimated impact on your annual budget.
+
+👉 **[Try the provincial election simulator](/simulateur-electoral)**
+
+Move the sliders and watch: at $40,000 income renting, QS helps you on rent; at $150,000 with two cars, the PCQ helps you on tax. The simulator does not hide uncertainty: each measure shows its range and confidence level.
+
+## 4. What dollars do not say
+
+A platform is not just a number on a cheque. QS's rent caps are not only about dollars saved, but about stress avoided. The PQ's immigration cuts hit the labour market as much as housing. The PCQ's opening to the private sector changes the very nature of the health system, beyond your wallet.
+
+> Numbers are a beginning, not an end. Voting is choosing the world we want to build - not just the bill we want to pay.
+
+---
+
+**Sources**: Le Devoir (2026 platform comparator) · La Presse (CAQ, PLQ, PCQ financial frameworks) · Parti Quebecois (home-ownership plan) · Le Devoir (QS, rent caps) · Le Devoir (PCQ, historic tax cut).`,
+  },
+  {
+    id: "elections-municipales-montreal-2021",
+    title: "Montréal 2021 : Plante, Coderre, Holness - trois programmes, trois Montréal",
+    titleEn: "Montreal 2021: Plante, Coderre, Holness - three platforms, three Montreals",
+    excerpt: "Au scrutin municipal du 7 novembre 2021, trois visions s'affrontaient pour Montréal : la ville de 15 minutes de Projet Montréal, le pragmatisme d'Ensemble Montréal, et le bilinguisme de Mouvement Montréal. Que proposait chaque programme pour votre quartier et votre facture de taxes ?",
+    excerptEn: "At the November 7, 2021 municipal vote, three visions clashed for Montreal: Projet Montreal's 15-minute city, Ensemble Montreal's pragmatism, and Mouvement Montreal's bilingualism. What did each platform propose for your neighbourhood and your tax bill?",
+    date: "2026-09-16",
+    category: "Urbanisme & Societe",
+    slug: "elections-municipales-montreal-2021-programmes",
+    content: `Les élections municipales sont celles qui touchent le plus votre quotidien - la neige déblayée, le bus qui passe, le parc au coin de la rue, la taxe foncière - et pourtant, ce sont celles dont on parle le moins. Replongeons dans le scrutin du 7 novembre 2021, où trois programmes dessinaient trois Montréal différents.
+
+Ce texte est une analyse engagée, qui assume un point de vue de gauche. Mais chaque engagement est sourcé, et notre simulateur vous permet de rejouer ce scrutin avec votre propre situation.
+
+## 1. Trois visions, trois Montréal
+
+- **Projet Montréal (Valérie Plante)** : la continuité de la mairesse sortante - 60 000 logements abordables, la ville de 15 minutes, le Réseau Express Vélo (REV), et des hausses de taxes limitées à l'inflation.
+- **Ensemble Montréal (Denis Coderre)** : le retour du « pragmatisme » - 50 000 logements dont 10 000 abordables, l'achèvement des chantiers, la lutte contre la violence armée, et une « Silicon Valley verte » dans l'Est.
+- **Mouvement Montréal (Balarama Holness)** : la rupture symbolique - Montréal officiellement bilingue, la réaffectation du budget policier vers la prévention, et une ville multiculturelle.
+
+## 2. Ce que ça changeait pour vous
+
+### La taxe foncière : le nerf de la guerre
+
+C'est la ligne directe entre la mairie et votre portefeuille. **Projet Montréal** promettait de limiter les hausses à l'inflation ; **Ensemble Montréal** misait sur la prudence budgétaire. Pour un propriétaire, l'écart se chiffre en dizaines de dollars par année - modeste, mais symbolique.
+
+### Le logement : 60 000 contre 50 000
+
+Les deux grands partis se battaient sur les chiffres : 60 000 logements abordables (Plante) contre 50 000 dont 10 000 abordables (Coderre). Derrière la comptabilité, une vraie différence : Projet Montréal insistait sur l'**abordabilité** (logement vraiment moins cher), Ensemble Montréal sur le **volume** (construire vite, dont du marché).
+
+### La mobilité : vélo contre voiture
+
+C'est peut-être la ligne de fracture la plus visible au quotidien. **Projet Montréal** poussait le REV et le transport collectif - un gain pour les ménages sans voiture. **Ensemble Montréal** promettait d'achever les chantiers et de favoriser le covoiturage et les parcs-o-bus - un gain pour les automobilistes. Deux philosophies, deux clientèles.
+
+### La sécurité et la langue
+
+**Ensemble Montréal** faisait de la violence armée sa priorité, avec un volet policier renforcé. **Mouvement Montréal** proposait l'inverse : réduire le budget du SPVM pour financer la prévention et les services communautaires. Et il était le seul à vouloir un **statut bilingue officiel** pour Montréal, soumis à référendum.
+
+## 3. Notre simulateur : rejouez 2021
+
+Nous avons construit un simulateur où vous entrez votre situation (revenu, propriétaire ou locataire, voitures, quartier) et où chaque programme municipal de 2021 affiche son impact estimé.
+
+👉 **[Rejouer le simulateur municipal](/simulateur-municipal)**
+
+La leçon du municipal est humble : la plupart des impacts sont **qualitatifs** - la qualité d'un quartier, le sentiment de sécurité, la langue de votre ville. Un budget municipal ne change pas votre fiche d'impôt fédérale, mais il change la rue où vous marchez chaque matin.
+
+> La mairie ne décide pas de votre salaire. Elle décide de la ville que vous traversez pour aller le gagner.
+
+---
+
+**Sources** : Projet Montréal (Plateforme électorale 2021) · La Presse (250 engagements de Plante) · La Presse (Coderre, 50 000 logements) · Journal Métro (programme de Coderre) · Mouvement Montréal (annonce du bilinguisme) · CBC (engagements de Holness).`,
+    contentEn: `Municipal elections are the ones that touch your daily life the most - the cleared snow, the passing bus, the park around the corner, the property tax - and yet they are the ones we talk about least. Let us revisit the November 7, 2021 vote, when three platforms sketched three different Montreals.
+
+This is an engaged analysis, taking a left point of view. But every commitment is sourced, and our simulator lets you replay this vote with your own situation.
+
+## 1. Three visions, three Montreals
+
+- **Projet Montreal (Valerie Plante)**: continuity of the outgoing mayor - 60,000 affordable homes, the 15-minute city, the Express Bike Network (REV), and tax hikes capped at inflation.
+- **Ensemble Montreal (Denis Coderre)**: the return of pragmatism - 50,000 homes including 10,000 affordable, finishing the projects, fighting gun violence, and a green Silicon Valley in the East.
+- **Mouvement Montreal (Balarama Holness)**: the symbolic break - an officially bilingual Montreal, reallocating the police budget toward prevention, and a multicultural city.
+
+## 2. What it changed for you
+
+### Property tax: the crux
+
+It is the direct line between city hall and your wallet. **Projet Montreal** promised to cap increases at inflation; **Ensemble Montreal** bet on fiscal prudence. For an owner, the gap amounts to tens of dollars a year - modest, but symbolic.
+
+### Housing: 60,000 versus 50,000
+
+The two big parties fought over numbers: 60,000 affordable homes (Plante) versus 50,000 including 10,000 affordable (Coderre). Behind the accounting, a real difference: Projet Montreal insisted on **affordability** (genuinely cheaper housing), Ensemble Montreal on **volume** (build fast, including market units).
+
+### Mobility: bike versus car
+
+This may be the most visible daily fault line. **Projet Montreal** pushed the REV and public transit - a gain for car-free households. **Ensemble Montreal** promised to finish projects and encourage carpooling and park-and-ride lots - a gain for drivers. Two philosophies, two constituencies.
+
+### Safety and language
+
+**Ensemble Montreal** made gun violence its priority, with a stronger police component. **Mouvement Montreal** proposed the opposite: cut the SPVM budget to fund prevention and community services. And it was alone in wanting an **official bilingual status** for Montreal, put to a referendum.
+
+## 3. Our simulator: replay 2021
+
+We built a simulator where you enter your situation (income, owner or renter, cars, neighbourhood) and each 2021 municipal platform shows its estimated impact.
+
+👉 **[Replay the municipal simulator](/simulateur-municipal)**
+
+The lesson of the municipal level is humble: most impacts are **qualitative** - the quality of a neighbourhood, the feeling of safety, the language of your city. A municipal budget does not change your federal tax return, but it changes the street you walk down every morning.
+
+> City hall does not decide your salary. It decides the city you cross to go earn it.
+
+---
+
+**Sources**: Projet Montreal (2021 electoral platform) · La Presse (Plante's 250 commitments) · La Presse (Coderre, 50,000 homes) · Journal Metro (Coderre's platform) · Mouvement Montreal (bilingualism announcement) · CBC (Holness's commitments).`,
+  },
 ];
 
 const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(
