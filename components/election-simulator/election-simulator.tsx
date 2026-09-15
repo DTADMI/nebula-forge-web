@@ -6,12 +6,14 @@ import type { ElectionScenario, UserProfile, ImpactEstimate } from "@/lib/simula
 import { computeAllParties, fmtMoney } from "@/lib/simulator/elections/engine";
 import { PROVINCIAL_2026 } from "@/lib/simulator/elections/provincial-2026";
 import { MUNICIPAL_2021 } from "@/lib/simulator/elections/municipal-2021";
+import { MUNICIPAL_2025 } from "@/lib/simulator/elections/municipal-2025";
 import { FEDERAL_2025 } from "@/lib/simulator/elections/federal-2025";
 import { useI18n } from "@/lib/i18n";
 
 const SCENARIOS: Record<string, ElectionScenario> = {
   "provincial-2026": PROVINCIAL_2026,
   "municipal-2021": MUNICIPAL_2021,
+  "municipal-2025": MUNICIPAL_2025,
   "federal-2025": FEDERAL_2025,
 };
 
@@ -163,17 +165,22 @@ export default function ElectionSimulator({ scenarioId }: { scenarioId: string }
       <div className="flex flex-wrap justify-center gap-2 text-xs">
         {scenarioId !== "federal-2025" && (
           <Link href="/simulateur-federal" className="px-3 py-1.5 rounded-full bg-gray-800/50 border border-gray-700/50 text-gray-400 hover:text-gray-200 transition-colors">
-            🍁 {fr ? "Simulateur fédéral (Canada 2025)" : "Federal simulator (Canada 2025)"}
+            🍁 {fr ? "Fédéral (Canada 2025)" : "Federal (Canada 2025)"}
           </Link>
         )}
         {scenarioId !== "provincial-2026" && (
           <Link href="/simulateur-electoral" className="px-3 py-1.5 rounded-full bg-gray-800/50 border border-gray-700/50 text-gray-400 hover:text-gray-200 transition-colors">
-            🗳️ {fr ? "Simulateur provincial (Québec 2026)" : "Provincial simulator (Quebec 2026)"}
+            🗳️ {fr ? "Provincial (Québec 2026)" : "Provincial (Quebec 2026)"}
+          </Link>
+        )}
+        {scenarioId !== "municipal-2025" && (
+          <Link href="/simulateur-municipal-2025" className="px-3 py-1.5 rounded-full bg-gray-800/50 border border-gray-700/50 text-gray-400 hover:text-gray-200 transition-colors">
+            🏙️ {fr ? "Municipal (Montréal 2025)" : "Municipal (Montreal 2025)"}
           </Link>
         )}
         {scenarioId !== "municipal-2021" && (
           <Link href="/simulateur-municipal" className="px-3 py-1.5 rounded-full bg-gray-800/50 border border-gray-700/50 text-gray-400 hover:text-gray-200 transition-colors">
-            🏙️ {fr ? "Simulateur municipal (Montréal 2021)" : "Municipal simulator (Montreal 2021)"}
+            🏛️ {fr ? "Municipal (Montréal 2021)" : "Municipal (Montreal 2021)"}
           </Link>
         )}
         <Link href="/simulator" className="px-3 py-1.5 rounded-full bg-gray-800/50 border border-gray-700/50 text-gray-400 hover:text-gray-200 transition-colors">

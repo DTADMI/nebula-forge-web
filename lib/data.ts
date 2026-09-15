@@ -7433,6 +7433,106 @@ A platform is not just an account balance. Alto's high-speed rail is not only me
 
 **Sources**: Radio-Canada (voter guide, 2025 platforms) · Le Devoir (Liberal and NDP platforms) · Conservative Party (Plan for Change) · Les Affaires (Bloc financial framework) · Bloc Quebecois (2025 platform).`,
   },
+  {
+    id: "elections-municipales-montreal-2025",
+    title: "Montréal 2025 : la chute de Projet Montréal et ce que Soraya Martinez Ferrada promet de changer",
+    titleEn: "Montreal 2025: the fall of Projet Montreal and what Soraya Martinez Ferrada promises to change",
+    excerpt: "Le 2 novembre 2025, Soraya Martinez Ferrada (Ensemble Montréal) mettait fin à huit ans de Projet Montréal avec environ 43 % des voix. Logement, itinérance, propreté, transport : ce que les cinq programmes promettaient à votre quartier.",
+    excerptEn: "On November 2, 2025, Soraya Martinez Ferrada (Ensemble Montreal) ended eight years of Projet Montreal with about 43% of the vote. Housing, homelessness, cleanliness, transport: what the five platforms promised your neighbourhood.",
+    date: "2026-09-18",
+    category: "Urbanisme & Societe",
+    slug: "elections-municipales-montreal-2025-programmes",
+    content: `Valérie Plante ne se représentait pas. Son parti, Projet Montréal, porté par Luc Rabouin, s'est effondré. Le 2 novembre 2025, Montréal a basculé : l'ex-ministre fédérale Soraya Martinez Ferrada, cheffe d'Ensemble Montréal, a remporté la mairie avec environ 43 % des voix. C'est la fin d'une époque - et le début d'une autre.
+
+Ce texte est une analyse engagée, qui assume un point de vue de gauche. Mais chaque engagement est sourcé, et notre simulateur vous permet de rejouer ce scrutin avec votre propre situation.
+
+## 1. Le décor : cinq partis, deux crises jumelles
+
+Le sondage Léger de la campagne était clair : les deux enjeux qui préoccupaient le plus les Montréalais étaient le **logement** (n° 1) et l'**itinérance** (n° 2), devant la taxation, la circulation, le transport collectif et la criminalité. Cinq formations y répondaient de cinq façons :
+
+- **Ensemble Montréal (Soraya Martinez Ferrada)** : six chantiers - logement, itinérance, sécurité, propreté, mobilité, gestion rigoureuse.
+- **Projet Montréal (Luc Rabouin)** : une plateforme centrée sur le logement, avec l'objectif de sortir tout le monde de la rue d'ici 2030.
+- **Transition Montréal (Craig Sauvé)** : l'aile écosocialiste - un constructeur public, des tramways et la prévention.
+- **Action Montréal (Gilbert Thibodeau)** : routes, propreté et gestion « comme Elon Musk ».
+- **Futur Montréal (Jean-François Kacou)** : des autobus toutes les 15 minutes et le logement pour les sans-abri.
+
+## 2. Ce que ça changeait pour vous
+
+### Le logement : trois stratégies
+
+**Ensemble Montréal** proposait un Fonds pour l'abordabilité - un partenariat Ville-privé-OBNL utilisant le foncier municipal. **Projet Montréal** misait sur 500 logements modulaires, 500 transitoires et un Fonds de garantie de 100 M$. **Transition Montréal** voulait créer « Bâtir Montréal », un constructeur public municipal. Trois façons d'augmenter l'offre - du marché au hors marché.
+
+### L'itinérance : la priorité de la gagnante
+
+C'est le marqueur de la campagne de Soraya Martinez Ferrada : « régler l'itinérance », avec un groupe d'intervention tactique, des tableaux de bord publics et le démantèlement des campements en quatre ans. Projet Montréal répondait en doublant le financement des organismes communautaires. Un même objectif, deux philosophies : intervention ou accompagnement.
+
+### Les taxes foncières : la facture directe
+
+**Projet Montréal** promettait de limiter les hausses de taxes résidentielles entre 2 % et 3 % par an - une prévisibilité chiffrable pour les propriétaires. **Ensemble Montréal** et **Action Montréal** promettaient la rigueur et l'allègement fiscal. Pour un propriétaire, l'écart se compte en quelques centaines de dollars par an.
+
+### Le transport : métro, tramways, autobus et nids-de-poule
+
+**Transition Montréal** rêvait grand : prolongements de métro, tramways et une taxe kilométrique pour financer le tout. **Projet Montréal** proposait une tarification sociale du transport collectif pour les ménages à faible revenu. **Futur Montréal** promettait des autobus toutes les 15 minutes. **Action Montréal** voulait d'abord réparer les routes et éliminer les nids-de-poule. Chaque parti parlait à une clientèle différente.
+
+## 3. Notre simulateur : rejouez le 2 novembre 2025
+
+Nous avons construit un simulateur où vous entrez votre situation (revenu, propriétaire ou locataire, voitures, quartier) et où chaque programme municipal de 2025 affiche son impact estimé.
+
+👉 **[Rejouer le simulateur municipal 2025](/simulateur-municipal-2025)**
+
+Comme toujours au municipal, la plupart des impacts sont **qualitatifs** : la propreté de votre rue, le sentiment de sécurité, la fiabilité du bus du matin. Un budget municipal ne change pas votre fiche d'impôt fédérale - mais il change la ville que vous habitez.
+
+> La mairie ne décide pas de votre salaire. Elle décide si la rue où vous marchez est propre, si le bus arrive à l'heure, et si votre loyer reste payable.
+
+---
+
+**Sources** : La Presse (Soraya Martinez Ferrada élue, 2 nov. 2025) · Ensemble Montréal (plateforme 2025) · Projet Montréal (plateforme centrée sur le logement) · La Presse (taxes 2-3 % de Projet Montréal) · Transition Montréal (plan logement) · Action Montréal (Gilbert Thibodeau) · CityNews (plateforme de Futur Montréal).`,
+    contentEn: `Valerie Plante did not run again. Her party, Projet Montreal, led by Luc Rabouin, collapsed. On November 2, 2025, Montreal flipped: former federal minister Soraya Martinez Ferrada, leader of Ensemble Montreal, won the mayoralty with about 43% of the vote. It is the end of an era - and the start of another.
+
+This is an engaged analysis, taking a left point of view. But every commitment is sourced, and our simulator lets you replay this vote with your own situation.
+
+## 1. The landscape: five parties, two twin crises
+
+The campaign's Leger poll was clear: the two issues that worried Montrealers most were **housing** (#1) and **homelessness** (#2), ahead of taxation, traffic, transit and crime. Five parties answered in five ways:
+
+- **Ensemble Montreal (Soraya Martinez Ferrada)**: six work sites - housing, homelessness, safety, cleanliness, mobility, rigorous management.
+- **Projet Montreal (Luc Rabouin)**: a housing-centred platform, aiming to get everyone off the street by 2030.
+- **Transition Montreal (Craig Sauve)**: the eco-socialist wing - a public builder, tramways and prevention.
+- **Action Montreal (Gilbert Thibodeau)**: roads, cleanliness and Elon Musk-style management.
+- **Futur Montreal (Jean-Francois Kacou)**: buses every 15 minutes and housing for the homeless.
+
+## 2. What it changed for you
+
+### Housing: three strategies
+
+**Ensemble Montreal** proposed an Affordability Fund - a city-private-nonprofit partnership using municipal land. **Projet Montreal** bet on 500 modular units, 500 transitional ones and a $100M guarantee fund. **Transition Montreal** wanted to create Bâtir Montreal, a municipal public builder. Three ways to grow supply - from market to off-market.
+
+### Homelessness: the winner's priority
+
+It was the marker of Soraya Martinez Ferrada's campaign: fix homelessness, with a tactical intervention group, public dashboards and dismantling encampments in four years. Projet Montreal answered by doubling community-organization funding. One goal, two philosophies: intervention or accompaniment.
+
+### Property taxes: the direct bill
+
+**Projet Montreal** promised to cap residential tax hikes between 2% and 3% a year - quantifiable predictability for owners. **Ensemble Montreal** and **Action Montreal** promised rigour and tax relief. For an owner, the gap amounts to a few hundred dollars a year.
+
+### Transport: metro, tramways, buses and potholes
+
+**Transition Montreal** dreamed big: metro extensions, tramways and a kilometre tax to fund it all. **Projet Montreal** proposed social transit pricing for low-income households. **Futur Montreal** promised buses every 15 minutes. **Action Montreal** wanted first to fix roads and eliminate potholes. Each party spoke to a different constituency.
+
+## 3. Our simulator: replay November 2, 2025
+
+We built a simulator where you enter your situation (income, owner or renter, cars, neighbourhood) and each 2025 municipal platform shows its estimated impact.
+
+👉 **[Replay the 2025 municipal simulator](/simulateur-municipal-2025)**
+
+As always at the municipal level, most impacts are **qualitative**: the cleanliness of your street, the feeling of safety, the reliability of the morning bus. A municipal budget does not change your federal tax return - but it changes the city you live in.
+
+> City hall does not decide your salary. It decides whether the street you walk is clean, whether the bus arrives on time, and whether your rent stays payable.
+
+---
+
+**Sources**: La Presse (Soraya Martinez Ferrada elected, Nov. 2, 2025) · Ensemble Montreal (2025 platform) · Projet Montreal (housing-centred platform) · La Presse (Projet Montreal's 2-3% tax cap) · Transition Montreal (housing plan) · Action Montreal (Gilbert Thibodeau) · CityNews (Futur Montreal platform).`,
+  },
 ];
 
 const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(
