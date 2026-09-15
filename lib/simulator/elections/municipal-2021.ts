@@ -88,6 +88,7 @@ export const MUNICIPAL_2021: ElectionScenario = {
         },
         {
           id: "rev-transit",
+          glossary: "public-transit",
           category: "transport",
           label: { fr: "Réseau Express Vélo (REV) et transport collectif", en: "Express Bike Network (REV) and transit" },
           description: {
@@ -104,6 +105,7 @@ export const MUNICIPAL_2021: ElectionScenario = {
         },
         {
           id: "spvm-funding",
+          glossary: "alternatives-to-police",
           category: "securite",
           label: { fr: "Maintien du financement du SPVM", en: "Maintain SPVM police funding" },
           description: {
@@ -163,6 +165,7 @@ export const MUNICIPAL_2021: ElectionScenario = {
         },
         {
           id: "mobility",
+          glossary: "public-transit",
           category: "transport",
           label: { fr: "Achever les chantiers + parcs-o-bus", en: "Finish projects + park-and-ride" },
           description: {
@@ -179,6 +182,7 @@ export const MUNICIPAL_2021: ElectionScenario = {
         },
         {
           id: "security",
+          glossary: "alternatives-to-police",
           category: "securite",
           label: { fr: "Lutte contre la violence armée", en: "Fight against gun violence" },
           description: {
@@ -244,6 +248,7 @@ export const MUNICIPAL_2021: ElectionScenario = {
       measures: [
         {
           id: "police-cut",
+          glossary: "alternatives-to-police",
           category: "securite",
           label: { fr: "Réaffectation du budget policier", en: "Reallocation of the police budget" },
           description: {

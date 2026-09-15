@@ -1219,6 +1219,24 @@ export const GLOSSARY: GlossaryTerm[] = [
     seeAlso: ["restorative-justice", "alternatives-to-police", "housing-first", "drug-decriminalization"],
     sources: ["Service correctionnel Canada — Rapport annuel 2024", "Washington State Institute for Public Policy — Benefit-Cost Analysis"],
   },
+  {
+    id: "public-transit",
+    term: "Transport collectif",
+    shortDef: "Bus, métros, tramways et trains financés comme un service public - pas comme une entreprise qui doit faire du profit.",
+    fullDef: "Le transport collectif est un droit et un bien commun, pas une marchandise. L'idée qu'il doit « s'autofinancer » est un mythe : aucune route n'est rentable, et pourtant personne n'exige que les autoroutes fassent des profits. Les exemples le prouvent : le métro de Moscou (1935) a été construit comme un « palais du peuple » aux tarifs quasi symboliques ; Vienne offre un abonnement annuel à 365 € (1 €/jour) qui a fait bondir la fréquentation ; le Luxembourg et Tallinn ont rendu les transports gratuits pour les résidents ; le BRT de Curitiba (Brésil) a été inventé par le maire urbaniste Jaime Lerner dans une logique de planification publique. La solution communiste : gratuité ou tarification sociale, propriété publique, et planification des lignes selon les besoins des quartiers, pas selon la rentabilité.",
+    category: "publicServices",
+    seeAlso: ["universal-basic-services", "commons", "urban-sprawl", "energy-corridor"],
+    sources: ["Métro de Moscou (1935)", "Vienne - Wiener Linien (365 €/an)", "Luxembourg - gratuité des transports (2020)", "Tallinn - transport gratuit pour résidents (2013)", "Jaime Lerner - Curitiba BRT"],
+  },
+  {
+    id: "urban-sprawl",
+    term: "Étalement urbain (expansion)",
+    shortDef: "L'expansion des banlieues dépendantes de l'automobile, coûteuse en infrastructures et destructrice des terres agricoles.",
+    fullDef: "L'étalement urbain est présenté comme un signe de prospérité - « la ville grandit, donc elle va bien ». C'est un mythe : l'étalement est massivement subventionné (autoroutes, aqueducs, égouts, écoles étirés sur des kilomètres) et il détruit les terres agricoles tout en forçant la dépendance à la voiture. Chaque kilomètre de banlieue coûte plus cher en services qu'il ne rapporte en taxes. Les alternatives existent : les super-îlots de Barcelone (superilles) qui rendent les rues aux piétons, les logements sociaux denses et mixtes de Vienne (Gemeindebau), les microraïons soviétiques (quartiers avec services à distance de marche), et la ville de 15 minutes. La solution communiste : densifier autour du transport collectif, bâtir du logement social dans les quartiers centraux, protéger les terres agricoles et planifier la ville pour les gens, pas pour les automobiles.",
+    category: "ecology",
+    seeAlso: ["public-transit", "social-housing", "land-reform", "green-new-deal"],
+    sources: ["Barcelone - superilles", "Vienne - Gemeindebau", "Microraïons soviétiques", "C40 - ville de 15 minutes"],
+  },
 ];
 
 // Export as a Map for O(1) lookups by tooltip

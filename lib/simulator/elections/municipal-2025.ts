@@ -90,6 +90,7 @@ export const MUNICIPAL_2025: ElectionScenario = {
         },
         {
           id: "security",
+          glossary: "alternatives-to-police",
           category: "securite",
           label: { fr: "Renforcer le sentiment de sécurité", en: "Strengthen the feeling of safety" },
           description: {
@@ -203,6 +204,7 @@ export const MUNICIPAL_2025: ElectionScenario = {
         },
         {
           id: "transit-social-fare",
+          glossary: "public-transit",
           category: "transport",
           label: { fr: "Tarification sociale du transport collectif", en: "Social transit pricing" },
           description: {
@@ -282,6 +284,7 @@ export const MUNICIPAL_2025: ElectionScenario = {
         },
         {
           id: "transit-expansion",
+          glossary: "public-transit",
           category: "transport",
           label: { fr: "Métro, tramways et projet structurant de l'Est", en: "Metro, tramways and the East structural project" },
           description: {
@@ -299,6 +302,7 @@ export const MUNICIPAL_2025: ElectionScenario = {
         },
         {
           id: "security-prevention",
+          glossary: "alternatives-to-police",
           category: "securite",
           label: { fr: "Sécurité recentrée sur la prévention", en: "Prevention-focused safety" },
           description: {
@@ -345,6 +349,7 @@ export const MUNICIPAL_2025: ElectionScenario = {
       measures: [
         {
           id: "roads",
+          glossary: "urban-sprawl",
           category: "transport",
           label: { fr: "Réparer les routes et les nids-de-poule", en: "Fix roads and potholes" },
           description: {
@@ -429,6 +434,7 @@ export const MUNICIPAL_2025: ElectionScenario = {
       measures: [
         {
           id: "bus-15min",
+          glossary: "public-transit",
           category: "transport",
           label: { fr: "Autobus toutes les 15 minutes", en: "Buses every 15 minutes" },
           description: {

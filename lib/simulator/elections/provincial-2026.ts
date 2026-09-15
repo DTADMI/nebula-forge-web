@@ -320,6 +320,7 @@ export const PROVINCIAL_2026: ElectionScenario = {
         },
         {
           id: "immigration-cut",
+          glossary: "migration-surplus",
           category: "logement",
           label: { fr: "Réduction des seuils d'immigration", en: "Lower immigration thresholds" },
           description: {
@@ -392,6 +393,7 @@ export const PROVINCIAL_2026: ElectionScenario = {
       measures: [
         {
           id: "rent-control",
+          glossary: "rent-control",
           category: "logement",
           label: { fr: "Contrôle des loyers", en: "Rent control" },
           description: {
@@ -459,6 +461,7 @@ export const PROVINCIAL_2026: ElectionScenario = {
         },
         {
           id: "wealth-tax",
+          glossary: "wealth-tax",
           category: "impots",
           label: { fr: "Impôt sur la fortune (> 1 M$)", en: "Wealth tax (over $1M)" },
           description: {

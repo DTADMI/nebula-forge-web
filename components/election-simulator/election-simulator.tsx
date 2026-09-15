@@ -9,12 +9,32 @@ import { MUNICIPAL_2021 } from "@/lib/simulator/elections/municipal-2021";
 import { MUNICIPAL_2025 } from "@/lib/simulator/elections/municipal-2025";
 import { FEDERAL_2025 } from "@/lib/simulator/elections/federal-2025";
 import { useI18n } from "@/lib/i18n";
+import GlossaryTooltip from "@/components/ui/glossary-tooltip";
 
 const SCENARIOS: Record<string, ElectionScenario> = {
   "provincial-2026": PROVINCIAL_2026,
   "municipal-2021": MUNICIPAL_2021,
   "municipal-2025": MUNICIPAL_2025,
   "federal-2025": FEDERAL_2025,
+};
+
+/** Terme du glossaire lié à chaque catégorie (tooltip de définition + lien vers la page glossaire). */
+const CATEGORY_GLOSSARY: Record<string, string> = {
+  impots: "purchasing-power",
+  logement: "social-housing",
+  sante: "single-payer",
+  famille: "universal-basic-services",
+  transport: "public-transit",
+  energie: "just-transition",
+  environnement: "green-new-deal",
+  economie: "social-roi",
+  langue: "linguistic-rights",
+  "taxes-foncieres": "purchasing-power",
+  itinerance: "housing-first",
+  securite: "alternatives-to-police",
+  proprete: "commons",
+  urbanisme: "urban-sprawl",
+  aines: "social-roi",
 };
 
 const DEFAULT_PROFILE: UserProfile = {
@@ -146,7 +166,10 @@ export default function ElectionSimulator({ scenarioId }: { scenarioId: string }
 
   const catLabel = (id: string) => {
     const c = scenario.categories.find((x) => x.id === id);
-    return c ? `${c.icon} ${label(c.label)}` : id;
+    if (!c) return id;
+    const text = `${c.icon} ${label(c.label)}`;
+    const term = CATEGORY_GLOSSARY[id];
+    return term ? <GlossaryTooltip term={term}>{text}</GlossaryTooltip> : text;
   };
 
   return (
@@ -286,7 +309,15 @@ export default function ElectionSimulator({ scenarioId }: { scenarioId: string }
                 <div className="flex items-start justify-between gap-3">
                   <div className="min-w-0">
                     <p className="text-sm font-semibold text-gray-200 flex items-center gap-2 flex-wrap">
-                      <span>{label(measure.label)}</span>
+                      <span>
+                      {measure.glossary || CATEGORY_GLOSSARY[measure.category] ? (
+                        <GlossaryTooltip term={measure.glossary ?? CATEGORY_GLOSSARY[measure.category]}>
+                          {label(measure.label)}
+                        </GlossaryTooltip>
+                      ) : (
+                        label(measure.label)
+                      )}
+                    </span>
                       <ConfidenceBadge confidence={impact.confidence} locale={locale} />
                     </p>
                     <p className="text-xs text-gray-500 mt-0.5">{catLabel(measure.category)}</p>

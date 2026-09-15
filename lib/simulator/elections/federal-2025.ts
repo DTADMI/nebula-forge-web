@@ -136,6 +136,7 @@ export const FEDERAL_2025: ElectionScenario = {
         },
         {
           id: "high-speed-rail",
+          glossary: "public-transit",
           category: "transport",
           label: { fr: "Train à grande vitesse (Alto) et transport collectif", en: "High-speed rail (Alto) and transit" },
           description: {
@@ -168,6 +169,20 @@ export const FEDERAL_2025: ElectionScenario = {
               en: "Retrofit grants (insulation, heat pumps). Roughly $200-500/year in energy savings.",
             }, "low", 150, 500);
           },
+        },
+        {
+          id: "digital-sovereignty",
+          category: "economie",
+          glossary: "digital-sovereignty",
+          label: { fr: "Souveraineté numérique et IA", en: "Digital sovereignty and AI" },
+          description: {
+            fr: "Investir dans l'intelligence artificielle et les infrastructures numériques souveraines pour ne pas dépendre des géants américains.",
+            en: "Invest in artificial intelligence and sovereign digital infrastructure to avoid dependence on American giants.",
+          },
+          impact: () => qualitative({
+            fr: "Vise l'emploi technologique et l'indépendance numérique. Pas de gain direct en dollars à court terme.",
+            en: "Targets tech jobs and digital independence. No direct short-term dollar gain.",
+          }),
         },
       ],
     },
@@ -224,6 +239,7 @@ export const FEDERAL_2025: ElectionScenario = {
         },
         {
           id: "axe-the-tax",
+          glossary: "fossil-fuel-phaseout",
           category: "environnement",
           label: { fr: "« Axe the tax » (tarification carbone)", en: "\"Axe the tax\" (carbon pricing)" },
           description: {
@@ -303,6 +319,7 @@ export const FEDERAL_2025: ElectionScenario = {
       measures: [
         {
           id: "pharmacare-dental-mental",
+          glossary: "single-payer",
           category: "sante",
           label: { fr: "Médicaments, dentaire et santé mentale couverts", en: "Medicines, dental and mental health covered" },
           description: {
@@ -320,6 +337,7 @@ export const FEDERAL_2025: ElectionScenario = {
         },
         {
           id: "wealth-tax",
+          glossary: "wealth-tax",
           category: "impots",
           label: { fr: "Impôt sur la fortune des ultrariches", en: "Wealth tax on the ultra-rich" },
           description: {
@@ -400,6 +418,20 @@ export const FEDERAL_2025: ElectionScenario = {
             }, "low", 500, 1500);
           },
         },
+        {
+          id: "worker-rights",
+          category: "economie",
+          glossary: "workplace-democracy",
+          label: { fr: "Droits des travailleurs et syndicats", en: "Workers' rights and unions" },
+          description: {
+            fr: "Renforcer les protections des travailleurs : loi anti-briseurs de grève, salaire minimum, droit de se syndiquer.",
+            en: "Strengthen worker protections: anti-scab legislation, minimum wage, the right to unionize.",
+          },
+          impact: () => qualitative({
+            fr: "Protections accrues au travail. Pas de gain direct en dollars, sauf pour les travailleurs précaires.",
+            en: "Stronger workplace protections. No direct dollar gain, except for precarious workers.",
+          }),
+        },
       ],
     },
 
@@ -454,6 +486,7 @@ export const FEDERAL_2025: ElectionScenario = {
         },
         {
           id: "supply-management",
+          glossary: "food-sovereignty",
           category: "economie",
           label: { fr: "Défense de la gestion de l'offre", en: "Defend supply management" },
           description: {
@@ -467,6 +500,7 @@ export const FEDERAL_2025: ElectionScenario = {
         },
         {
           id: "immigration-quebec",
+          glossary: "migration-surplus",
           category: "economie",
           label: { fr: "Pleins pouvoirs du Québec en immigration", en: "Full Quebec powers on immigration" },
           description: {
@@ -513,6 +547,7 @@ export const FEDERAL_2025: ElectionScenario = {
       measures: [
         {
           id: "guaranteed-income",
+          glossary: "ubi",
           category: "economie",
           label: { fr: "Revenu minimum garanti", en: "Guaranteed livable income" },
           description: {
@@ -532,6 +567,7 @@ export const FEDERAL_2025: ElectionScenario = {
         },
         {
           id: "climate-emergency",
+          glossary: "green-new-deal",
           category: "environnement",
           label: { fr: "Action climatique d'urgence", en: "Climate emergency action" },
           description: {

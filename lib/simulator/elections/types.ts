@@ -60,6 +60,8 @@ export interface PartyMeasure {
   id: string;
   /** Catégorie (id d'ElectionCategory). */
   category: string;
+  /** Terme du glossaire à lier (id de GlossaryTerm). Sert au tooltip de définition et au lien vers la page glossaire. */
+  glossary?: string;
   label: LocaleText;
   description: LocaleText;
   impact: ImpactFn;

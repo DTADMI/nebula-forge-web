@@ -7162,6 +7162,8 @@ Plutôt que de vous dire pour qui voter, nous avons construit un simulateur où 
 
 👉 **[Essayer le simulateur électoral provincial](/simulateur-electoral)**
 
+🧠 Chaque concept clé (contrôle des loyers, logement social, alternatives à la police, transport collectif, etc.) est défini - signification, histoire, mythes débunkés et exemples de solutions socialistes à travers le monde - dans notre [glossaire](/glossaire).
+
 Bougez les curseurs et regardez : à 40 000 $ de revenu en location, QS vous avantage sur le loyer ; à 150 000 $ avec deux voitures, le PCQ vous avantage sur l'impôt. Le simulateur ne cache pas l'incertitude : chaque mesure affiche sa fourchette et son niveau de confiance.
 
 ## 4. Ce que les dollars ne disent pas
@@ -7216,6 +7218,8 @@ The **PCQ** opens the door wide to the private sector - less waiting for those w
 Rather than tell you who to vote for, we built a simulator where **you enter your real situation** - income, rent or mortgage, children, cars, region - and each party shows the estimated impact on your annual budget.
 
 👉 **[Try the provincial election simulator](/simulateur-electoral)**
+
+🧠 Every key concept (rent control, social housing, alternatives to police, public transit, etc.) is defined - meaning, history, debunked myths and examples of socialist solutions worldwide - in our [glossary](/glossaire).
 
 Move the sliders and watch: at $40,000 income renting, QS helps you on rent; at $150,000 with two cars, the PCQ helps you on tax. The simulator does not hide uncertainty: each measure shows its range and confidence level.
 
@@ -7272,6 +7276,8 @@ Nous avons construit un simulateur où vous entrez votre situation (revenu, prop
 
 👉 **[Rejouer le simulateur municipal](/simulateur-municipal)**
 
+🧠 Chaque concept clé (contrôle des loyers, logement social, alternatives à la police, transport collectif, etc.) est défini - signification, histoire, mythes débunkés et exemples de solutions socialistes - dans notre [glossaire](/glossaire).
+
 La leçon du municipal est humble : la plupart des impacts sont **qualitatifs** - la qualité d'un quartier, le sentiment de sécurité, la langue de votre ville. Un budget municipal ne change pas votre fiche d'impôt fédérale, mais il change la rue où vous marchez chaque matin.
 
 > La mairie ne décide pas de votre salaire. Elle décide de la ville que vous traversez pour aller le gagner.
@@ -7312,6 +7318,8 @@ This may be the most visible daily fault line. **Projet Montreal** pushed the RE
 We built a simulator where you enter your situation (income, owner or renter, cars, neighbourhood) and each 2021 municipal platform shows its estimated impact.
 
 👉 **[Replay the municipal simulator](/simulateur-municipal)**
+
+🧠 Every key concept (rent control, social housing, alternatives to police, public transit, etc.) is defined - meaning, history, debunked myths and examples of socialist solutions worldwide - in our [glossary](/glossaire).
 
 The lesson of the municipal level is humble: most impacts are **qualitative** - the quality of a neighbourhood, the feeling of safety, the language of your city. A municipal budget does not change your federal tax return, but it changes the street you walk down every morning.
 
@@ -7370,6 +7378,8 @@ Nous avons construit un simulateur où vous entrez votre situation réelle (reve
 
 👉 **[Essayer le simulateur électoral fédéral](/simulateur-federal)**
 
+🧠 Chaque concept clé (contrôle des loyers, logement social, alternatives à la police, transport collectif, etc.) est défini - signification, histoire, mythes débunkés et exemples de solutions socialistes - dans notre [glossaire](/glossaire).
+
 Bougez les curseurs : à 45 000 $ en location, le NPD vous avantage sur le dentaire et la santé mentale ; à 130 000 $ propriétaire, le PLC et le PCC vous avantagent sur l'impôt ; à 70 ans, le Bloc vous avantage sur la Sécurité de la vieillesse.
 
 ## 4. Ce que les dollars ne disent pas
@@ -7420,6 +7430,8 @@ This is where the platforms diverge most. The **NDP** expanded pharmacare, denta
 We built a simulator where you enter your real situation (income, housing, children, cars, region) and each party shows the estimated impact on your annual budget and public services.
 
 👉 **[Try the federal election simulator](/simulateur-federal)**
+
+🧠 Every key concept (rent control, social housing, alternatives to police, public transit, etc.) is defined - meaning, history, debunked myths and examples of socialist solutions worldwide - in our [glossary](/glossaire).
 
 Move the sliders: at $45,000 renting, the NDP helps you on dental and mental health; at $130,000 owning, the LPC and CPC help you on tax; at 70, the Bloc helps you on Old Age Security.
 
@@ -7480,6 +7492,8 @@ Nous avons construit un simulateur où vous entrez votre situation (revenu, prop
 
 👉 **[Rejouer le simulateur municipal 2025](/simulateur-municipal-2025)**
 
+🧠 Chaque concept clé (contrôle des loyers, logement social, alternatives à la police, transport collectif, etc.) est défini - signification, histoire, mythes débunkés et exemples de solutions socialistes - dans notre [glossaire](/glossaire).
+
 Comme toujours au municipal, la plupart des impacts sont **qualitatifs** : la propreté de votre rue, le sentiment de sécurité, la fiabilité du bus du matin. Un budget municipal ne change pas votre fiche d'impôt fédérale - mais il change la ville que vous habitez.
 
 > La mairie ne décide pas de votre salaire. Elle décide si la rue où vous marchez est propre, si le bus arrive à l'heure, et si votre loyer reste payable.
@@ -7524,6 +7538,8 @@ It was the marker of Soraya Martinez Ferrada's campaign: fix homelessness, with 
 We built a simulator where you enter your situation (income, owner or renter, cars, neighbourhood) and each 2025 municipal platform shows its estimated impact.
 
 👉 **[Replay the 2025 municipal simulator](/simulateur-municipal-2025)**
+
+🧠 Every key concept (rent control, social housing, alternatives to police, public transit, etc.) is defined - meaning, history, debunked myths and examples of socialist solutions worldwide - in our [glossary](/glossaire).
 
 As always at the municipal level, most impacts are **qualitative**: the cleanliness of your street, the feeling of safety, the reliability of the morning bus. A municipal budget does not change your federal tax return - but it changes the city you live in.
 
