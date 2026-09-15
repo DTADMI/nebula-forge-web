@@ -7321,6 +7321,118 @@ The lesson of the municipal level is humble: most impacts are **qualitative** - 
 
 **Sources**: Projet Montreal (2021 electoral platform) · La Presse (Plante's 250 commitments) · La Presse (Coderre, 50,000 homes) · Journal Metro (Coderre's platform) · Mouvement Montreal (bilingualism announcement) · CBC (Holness's commitments).`,
   },
+  {
+    id: "elections-federales-2025",
+    title: "Fédérales 2025 : ce que Carney, Poilievre, Singh, Blanchet et May voulaient faire à votre portefeuille - et à vos services publics",
+    titleEn: "Federal 2025: what Carney, Poilievre, Singh, Blanchet and May wanted to do to your wallet - and your public services",
+    excerpt: "Le 28 avril 2025, le Canada votait en pleine guerre commerciale. Cinq plateformes, cinq visions de l'État - et des impacts très différents sur vos impôts, votre logement, vos transports en commun, votre énergie et vos services publics.",
+    excerptEn: "On April 28, 2025, Canada voted in the middle of a trade war. Five platforms, five visions of the state - and very different impacts on your taxes, your housing, your transit, your energy and your public services.",
+    date: "2026-09-17",
+    category: "Economie politique",
+    slug: "elections-federales-2025-programmes-partis-impacts",
+    content: `Le 28 avril 2025, pendant que les tarifs de Trump menaçaient des milliers d'emplois, le Canada votait. Résultat : un gouvernement libéral minoritaire de Mark Carney. Mais au-delà du résultat, ce sont les programmes qui nous intéressent ici - et ce qu'ils auraient changé à votre vie quotidienne.
+
+Ce texte est une analyse engagée, qui assume un point de vue de gauche. Mais chaque chiffre est sourcé, et notre simulateur vous permet de tester chaque promesse sur votre propre situation.
+
+## 1. Le décor : voter en pleine guerre commerciale
+
+La campagne de 2025 s'est jouée sur fond de tarifs américains. Cinq formations présentaient cinq rapports à l'État :
+
+- **PLC (Mark Carney)** : baisser la première tranche d'impôt de 15 % à 14 %, supprimer la TPS sur une première maison, et un train à grande vitesse Toronto-Québec.
+- **PCC (Pierre Poilievre)** : baisser la TPS de 5 % à 4 %, retirer la TPS sur le neuf, 2,3 millions de logements, et « axe the tax ».
+- **NPD (Jagmeet Singh)** : élargir médicaments, dentaire et santé mentale, taxer les ultrariches, réduire les factures de cellulaire.
+- **Bloc Québécois (Blanchet)** : plus de transferts en santé pour le Québec, hausse de la Sécurité de la vieillesse, pleins pouvoirs en immigration.
+- **Parti vert** : revenu minimum garanti et urgence climatique.
+
+## 2. Ce que ça changeait concrètement pour vous
+
+### Les impôts : trois façons de baisser
+
+Le **PLC** abaissait la première tranche de 15 % à 14 % - environ 200 à 570 $ par adulte. Le **PCC** baissait la TPS d'un point (350-550 $/ménage) et l'impôt sur le revenu. Le **NPD**, lui, préférait taxer le patrimoine des ultrariches plutôt que de baisser les impôts de tous.
+
+### Le logement : TPS sur le neuf, mais pour qui ?
+
+Le **PCC** et le **PLC** se battaient sur la TPS sur le logement neuf - une économie potentielle de dizaines de milliers de dollars à l'achat, mais qui ne profite qu'aux futurs acheteurs, pas aux locataires d'aujourd'hui. Le **NPD** misait plutôt sur le logement abordable.
+
+### Les services publics : la vraie différence
+
+C'est là que les programmes divergent le plus. Le **NPD** élargissait l'assurance-médicaments, le dentaire et la santé mentale (500-900 $/ménage). Le **Bloc** réclamait des transferts en santé inconditionnels pour le Québec et une hausse de la Sécurité de la vieillesse (600-900 $/an pour les 65-74 ans). Le **PCC** promettait de réduire le déficit de 70 % par des compressions.
+
+### Transports et énergie : bus, trains et électricité
+
+- **Transports en commun** : le **PLC** proposait le train à grande vitesse Alto (Toronto-Québec) et plus de financement pour les bus et trains de banlieue. Le **NPD** investissait dans les bus et le transport collectif.
+- **Énergie** : le **PLC** subventionnait la rénovation énergétique des maisons. Le **PCC** misait sur les pipelines et l'exploitation des ressources.
+- **Nuance québécoise** : le Québec n'est PAS sous la taxe fédérale sur le carbone (il a sa propre bourse du carbone). Le « axe the tax » de Poilievre a donc un effet direct limité ici.
+
+## 3. Notre simulateur : à vous de jouer
+
+Nous avons construit un simulateur où vous entrez votre situation réelle (revenu, logement, enfants, voitures, région) et où chaque parti affiche l'impact estimé sur votre budget annuel et vos services publics.
+
+👉 **[Essayer le simulateur électoral fédéral](/simulateur-federal)**
+
+Bougez les curseurs : à 45 000 $ en location, le NPD vous avantage sur le dentaire et la santé mentale ; à 130 000 $ propriétaire, le PLC et le PCC vous avantagent sur l'impôt ; à 70 ans, le Bloc vous avantage sur la Sécurité de la vieillesse.
+
+## 4. Ce que les dollars ne disent pas
+
+Un programme n'est pas qu'un solde de compte. Le train à grande vitesse d'Alto ne se mesure pas seulement en temps gagné, mais en communautés reliées. Les transferts en santé du Bloc ne se mesurent pas en dollars sur votre chèque, mais en listes d'attente. Et une taxe sur les ultrariches finance des services dont tout le monde profite - même ceux qui ne la paient pas.
+
+> Voter, c'est choisir quel État vous voulez - pas seulement quelle facture vous payez.
+
+---
+
+**Sources** : Radio-Canada (Guide de l'électeur, plateformes 2025) · Le Devoir (plateformes libérale et néo-démocrate) · Parti conservateur (Plan pour le changement) · Les Affaires (cadre financier du Bloc) · Bloc Québécois (plateforme 2025).`,
+    contentEn: `On April 28, 2025, while Trump's tariffs threatened thousands of jobs, Canada voted. Result: a Liberal minority government under Mark Carney. But beyond the result, what interests us here are the platforms - and what they would have changed in your daily life.
+
+This is an engaged analysis, taking a left point of view. But every figure is sourced, and our simulator lets you test each promise against your own situation.
+
+## 1. The landscape: voting in the middle of a trade war
+
+The 2025 campaign unfolded against a backdrop of American tariffs. Five parties presented five relationships to the state:
+
+- **LPC (Mark Carney)**: cut the first tax bracket from 15% to 14%, remove GST on a first home, and a Toronto-Quebec high-speed rail.
+- **CPC (Pierre Poilievre)**: cut the GST from 5% to 4%, remove GST on new builds, 2.3 million homes, and axe the tax.
+- **NDP (Jagmeet Singh)**: expand medicines, dental and mental health, tax the ultra-rich, cut cell phone bills.
+- **Bloc Quebecois (Blanchet)**: more health transfers for Quebec, a higher Old Age Security, full immigration powers.
+- **Green Party**: guaranteed livable income and climate emergency.
+
+## 2. What it changed concretely for you
+
+### Taxes: three ways to cut
+
+The **LPC** lowered the first bracket from 15% to 14% - about $200 to $570 per adult. The **CPC** cut the GST by one point ($350-550/household) and income tax. The **NDP** instead preferred taxing ultra-rich wealth over cutting everyone's taxes.
+
+### Housing: GST on new builds, but for whom?
+
+The **CPC** and **LPC** fought over GST on new housing - a potential saving of tens of thousands at purchase, but one that only helps future buyers, not today's renters. The **NDP** bet instead on affordable housing.
+
+### Public services: the real difference
+
+This is where the platforms diverge most. The **NDP** expanded pharmacare, dental and mental health ($500-900/household). The **Bloc** demanded unconditional health transfers for Quebec and a higher Old Age Security ($600-900/year for those 65-74). The **CPC** promised to cut the deficit by 70% through spending cuts.
+
+### Transport and energy: buses, trains and electricity
+
+- **Public transit**: the **LPC** proposed the Alto high-speed rail (Toronto-Quebec) and more funding for buses and commuter trains. The **NDP** invested in buses and transit.
+- **Energy**: the **LPC** subsidized home energy retrofits. The **CPC** bet on pipelines and resource development.
+- **Quebec nuance**: Quebec is NOT under the federal carbon tax (it has its own carbon market). So Poilievre's axe the tax has limited direct effect here.
+
+## 3. Our simulator: your move
+
+We built a simulator where you enter your real situation (income, housing, children, cars, region) and each party shows the estimated impact on your annual budget and public services.
+
+👉 **[Try the federal election simulator](/simulateur-federal)**
+
+Move the sliders: at $45,000 renting, the NDP helps you on dental and mental health; at $130,000 owning, the LPC and CPC help you on tax; at 70, the Bloc helps you on Old Age Security.
+
+## 4. What dollars do not say
+
+A platform is not just an account balance. Alto's high-speed rail is not only measured in time saved, but in connected communities. The Bloc's health transfers are not measured in dollars on your cheque, but in wait lists. And a tax on the ultra-rich funds services everyone benefits from - even those who don't pay it.
+
+> Voting is choosing what state you want - not just what bill you pay.
+
+---
+
+**Sources**: Radio-Canada (voter guide, 2025 platforms) · Le Devoir (Liberal and NDP platforms) · Conservative Party (Plan for Change) · Les Affaires (Bloc financial framework) · Bloc Quebecois (2025 platform).`,
+  },
 ];
 
 const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(

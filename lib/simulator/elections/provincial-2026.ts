@@ -161,6 +161,19 @@ export const PROVINCIAL_2026: ElectionScenario = {
             en: "Private access may cut wait times for those who can pay, but may also introduce user fees.",
           }),
         },
+        {
+          id: "transit",
+          category: "transport",
+          label: { fr: "Transport collectif (REM, métro, trains de banlieue)", en: "Public transit (REM, metro, commuter trains)" },
+          description: {
+            fr: "Poursuite du financement du REM, du métro de Montréal et des trains de banlieue.",
+            en: "Continue funding the REM, the Montreal metro and commuter trains.",
+          },
+          impact: () => qualitative({
+            fr: "Maintien des projets de transport en cours. Bénéfice diffus pour les usagers des bus, métros et trains, pas de gain direct en dollars.",
+            en: "Maintains ongoing transit projects. Diffuse benefit for bus, metro and train riders, no direct dollar gain.",
+          }),
+        },
       ],
     },
 
@@ -344,6 +357,19 @@ export const PROVINCIAL_2026: ElectionScenario = {
             en: "Few new carbon taxes for households. Diffuse benefits, no direct quantifiable gain.",
           }),
         },
+        {
+          id: "transit",
+          category: "transport",
+          label: { fr: "Transport collectif régional (bus, trains)", en: "Regional public transit (buses, trains)" },
+          description: {
+            fr: "Améliorer le transport collectif régional dans le cadre du plan environnement « non punitif ».",
+            en: "Improve regional public transit as part of the non-punitive environmental plan.",
+          },
+          impact: () => qualitative({
+            fr: "Soutien au transport collectif régional (bus, trains). Bénéfice diffus, pas de gain direct chiffrable.",
+            en: "Support for regional transit (buses, trains). Diffuse benefit, no direct quantifiable gain.",
+          }),
+        },
       ],
     },
 
@@ -419,8 +445,8 @@ export const PROVINCIAL_2026: ElectionScenario = {
           category: "environnement",
           label: { fr: "Pacte vert (rénovation et transport collectif)", en: "Green New Deal (retrofits and transit)" },
           description: {
-            fr: "Rénovation écoénergétique des logements et investissement massif dans le transport collectif.",
-            en: "Energy-efficiency retrofits and massive investment in public transit.",
+            fr: "Rénovation écoénergétique des logements, investissement massif dans les bus, le métro, le REM et les trains de banlieue.",
+            en: "Energy-efficiency retrofits and massive investment in buses, the metro, the REM and commuter trains.",
           },
           impact: (p) => {
             const retrofit = p.housingStatus === "owner" ? 350 : 150;
