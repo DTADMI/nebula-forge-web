@@ -8256,6 +8256,227 @@ We do not claim to hold revealed truth. Marxism has a history crossed by debates
 
 **Sources**: Marx and Engels (The Communist Manifesto, 1848; The German Ideology, 1845-46) · Marx (Capital, 1867; Theses on Feuerbach, 1845) · Lenin (Imperialism, the Highest Stage of Capitalism, 1916) · Fanon (Black Skin, White Masks, 1952; The Wretched of the Earth, 1961) · Cesaire (Discourse on Colonialism, 1950) · Quijano (Coloniality of Power, 1992) · Federici (Caliban and the Witch, 2004) · Cabral (Unity and Struggle) · Sankara (Speeches).`,
   },
+
+  {
+    id: "pauperisation-services-publics",
+    title: "Comment on tue un service public : la stratégie du délabrement programmé",
+    titleEn: "How to kill a public service: the strategy of deliberate decay",
+    excerpt: "7,6 millions de personnes sur les listes d'attente du NHS. Un million de Québécois·es sans médecin de famille. Ce n'est pas un accident : c'est la stratégie « affamer la bête », appliquée depuis 50 ans pour privatiser ce qui nous appartient. Voici la machine, les mythes, et comment la démonter.",
+    excerptEn: "7.6 million people on NHS waiting lists. One million Quebecers without a family doctor. It is not an accident: it is the 'starve the beast' strategy, applied for 50 years to privatize what belongs to us. Here is the machine, the myths, and how to dismantle it.",
+    date: "2026-09-20",
+    category: "Économie politique",
+    slug: "pauperisation-services-publics-delabrement-programme-neoliberalisme",
+    content: `Le Royaume-Uni comptait **7,6 millions de personnes** sur les listes d'attente de son service de santé public en 2025. Le Québec, lui, a près d'**un million de personnes** sans médecin de famille. Et pendant ce temps, on nous répète que « le public est inefficace » et que « le privé ferait mieux ».
+
+Ce n'est pas un accident. C'est une **stratégie**, théorisée, financée et appliquée méthodiquement depuis cinquante ans. Elle a même un nom : **« affamer la bête »** (*starve the beast*).
+
+Ce texte décortique la machine : comment on appauvrit délibérément un service public pour le rendre insupportable, puis comment on le vend au privé en disant « vous voyez bien que ça ne marchait pas ». Et comment on la casse.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « L'État est inefficace par nature »
+
+**Ce qu'on nous dit** : les bureaucraties publiques sont paresseuses, lourdes, sans incitation à bien faire. Seul le marché, avec sa concurrence, peut produire l'efficacité.
+
+**La réalité** : cette idée n'est pas un constat, c'est une **théorie politique** - la *théorie des choix publics* (James Buchanan, prix Nobel 1986). Elle postule que les fonctionnaires sont des égoïstes qui maximisent leur budget. Mais les données racontent une autre histoire : l'administration publique est, selon plusieurs études, **au moins aussi productive** que le privé, et souvent moins chère une fois qu'on compte les profits et les frais de gestion (voir Medicare ci-dessous).
+
+### Mythe 2 : « Le privé est moins cher et plus efficace »
+
+**Ce qu'on nous dit** : privatiser, c'est économiser.
+
+**La réalité** : Medicare (public, États-Unis) fonctionne avec **~2 % de frais administratifs**, contre **12 à 17 %** pour les assureurs privés. La privatisation de l'eau en Angleterre a fait grimper les factures de **~40 % en termes réels** depuis 1989, tout en laissant fuir jusqu'à **24 % de l'eau** dans les canalisations - et en versant des dividendes aux actionnaires pendant qu'on n'investissait pas dans le réseau.
+
+### Mythe 3 : « On n'a pas le choix » (TINA)
+
+**Ce qu'on nous dit** : *There is no alternative*. Il faut couper, privatiser, « assainir ».
+
+**La réalité** : Margaret Thatcher a fait de ce slogan la devise du néolibéralisme. Mais c'est faux à chaque niveau. L'alternative existe partout : des centaines de villes ont **remunicipalisé** leur eau (Paris 2009, Naples 2011, plus de 100 villes européennes). La Finlande a l'un des meilleurs systèmes scolaires du monde **sans** compétition de marché. Le Kerala (Inde) a décentralisé la planification de ses services publics vers des assemblées populaires.
+
+### Mythe 4 : « Les fonctionnaires sont des privilégiés à rééduquer »
+
+**Ce qu'on nous dit** : il faut « moderniser » la fonction publique, la rendre « performante », la soumettre aux « indicateurs » et à la « concurrence ».
+
+**La réalité** : ce discours est le cheval de Troie du *New Public Management*. On ne « modernise » pas : on **rééduque** les fonctionnaires à penser comme des entrepreneurs, on atomise le service en agences, et on remplace la mission (soigner, enseigner) par des tableaux de bord. C'est ce que des chercheurs appellent la **« privatisation des subjectivités »** : on change les gens de l'intérieur pour qu'ils intériorisent la logique du marché.
+
+## La machine en six étapes
+
+La paupérisation n'est pas un plan secret. Elle est même documentée. Elle suit six étapes, répétées de la Bolivie à la Grande-Bretagne :
+
+1. **Sous-financer** : on coupe les budgets (« affamer la bête »), en disant que c'est temporaire ou vertueux.
+2. **Dégrader** : files d'attente, locaux qui se détériorent, personnel épuisé.
+3. **Dévaloriser** : on paie mal, on surcharge, on méprise (« privilégiés », « paresseux »).
+4. **Décrédibiliser** : « vous voyez, le public ne marche pas » - en oubliant qu'on vient de l'affamer.
+5. **Privatiser** : on vend ou on sous-traite au privé, souvent à des proches.
+6. **Verrouiller** : contrats de 30 ans, clauses de compensation, tribunaux d'arbitrage privés (ISDS) qui interdisent de revenir en arrière.
+
+Chaque étape a son vocabulaire : « rigueur », « modernisation », « efficience », « partenariat public-privé ». Aucun ne dit « privatisation ». C'est voulu.
+
+## D'où ça vient : une courte histoire
+
+- **1945-1975** : l'âge d'or keynésien. Les services publics se construisent : le NHS britannique (1948), l'assurance-maladie canadienne, la sécurité sociale française. L'État est l'outil de la redistribution.
+- **1973** : le **Chili** devient le premier laboratoire. Après le coup d'État de Pinochet, les « Chicago Boys » (formés par Milton Friedman) privatisent les retraites, la santé, l'éducation et même l'eau. Le choc est imposé par la force.
+- **1979-1981** : Thatcher (Royaume-Uni) et Reagan (États-Unis) importent la recette dans le Nord. Thatcher vend British Telecom, British Gas, British Airways, l'eau, l'électricité, les chemins de fer. Reagan lance « affamer la bête ».
+- **1980-2000** : le **FMI et la Banque mondiale** imposent l'ajustement structurel au Sud : en échange de prêts, on exige la privatisation de l'eau, de l'électricité, de l'éducation. La « guerre de l'eau » de Cochabamba (Bolivie, 2000) est la révolte contre Bechtel, qui avait privatisé... la pluie.
+- **2008-aujourd'hui** : la crise financière devient le prétexte de l'austérité. On renfloue les banques, puis on coupe les services publics. Le Québec et le Canada suivent : « réingénierie de l'État », coupes en santé et en éducation.
+
+## Les chiffres qui font mal
+
+- **7,6 millions** sur liste d'attente au NHS (2025).
+- **~1 million** de Québécois·es sans médecin de famille.
+- **jusqu'à 24 %** de l'eau perdue en fuites dans le réseau privatisé anglais (contre ~7 % dans le réseau public néerlandais).
+- **12 à 17 %** de frais administratifs des assureurs privés américains, contre **~2 %** pour Medicare public.
+- **~40 %** de hausse réelle des factures d'eau anglaises depuis la privatisation (1989).
+
+Ces chiffres ne sont pas des accidents de gestion. Ils sont le **produit voulu** de l'étape 2.
+
+## Ce qu'on peut faire : la résistance existe déjà
+
+La bonne nouvelle, c'est que partout où des gens ont repris le contrôle, ça marche :
+
+- **La guerre de l'eau de Cochabamba (2000)** : les habitant·es ont chassé Bechtel et repris leur eau en gestion communautaire.
+- **La remunicipalisation** : Paris (2009) et Naples (2011) ont repris leur eau au privé. En Allemagne, des dizaines de villes ont racheté leurs réseaux d'électricité dans les années 2010. L'Italie a voté à **~95 %** contre la privatisation de l'eau en 2011.
+- **Le Kerala (Inde)** : la *People's Plan Campaign* (1996) a décentralisé la planification de ~40 % du budget vers des assemblées de quartier.
+- **Mondragon (Espagne)** : 80 000 travailleur·euse·s propriétaires dans un réseau de coopératives qui gère sa propre éducation et sa propre banque.
+- **La Finlande** : un système scolaire public, sans sélection précoce ni compétition de marché, classé parmi les meilleurs du monde pendant des décennies.
+- **Le budget participatif de Porto Alegre (Brésil)** : les habitant·es décident directement de l'allocation des investissements municipaux depuis 1989.
+
+## La stratégie communiste : pas « réparer l'État », le transformer
+
+La question n'est pas seulement « comment sauver les services publics ». C'est la question posée par le livre *L'État et la révolution citoyenne* (Institut La Boétie, 2026) et par un siècle et demi de marxisme : **quel État pour la révolution ?**
+
+Un programme matérialiste et communiste répond problème par problème :
+
+**1. Contre le sous-financement → la dé-marchandisation.** Sortir la santé, l'éducation, l'eau, l'énergie, le logement et les transports de la logique du profit. Ce ne sont pas des marchandises : ce sont des droits. Concrètement : nationalisation sous contrôle démocratique (pas étatique-bureaucratique), budgets indexés sur les besoins, pas sur les surplus.
+
+**2. Contre la privatisation des subjectivités → la réappropriation des missions.** Refuser le *New Public Management*. Les soignant·es, les enseignant·es, les travailleur·euse·s des services publics doivent définir leurs propres objectifs, pas des indicateurs de rentabilité. Autogestion des équipes, élection des directions, fin de la « gestion par la performance ».
+
+**3. Contre le verrouillage → la clause de retour.** Interdire les contrats de 30 ans et les tribunaux d'arbitrage privés (ISDS). Toute privatisation doit être réversible, et les services essentiels doivent être interdits de marchandisation (comme le propose le mouvement européen pour le droit à l'eau).
+
+**4. Contre la dépossession démocratique → la planification démocratique.** À la manière du Kerala et de Porto Alegre, transférer la décision sur les budgets publics vers des assemblées populaires. Le module « nationalisation » et « budget participatif » de notre simulateur permet d'explorer précisément cela.
+
+**5. Contre la propagande → la contre-hégémonie.** Gramsci l'a compris : on ne gagne pas l'État par un coup, mais par une « guerre de position » - en construisant des institutions alternatives (cliniques communautaires, coopératives, médias populaires, écoles populaires) qui démontrent qu'une autre organisation est possible, ici et maintenant.
+
+**6. Contre le « on n'a pas les moyens » → la réappropriation des richesses.** L'argent existe : il est dans les 24 % de la richesse détenus par le top 1 %, dans les paradis fiscaux, dans les profits privatisés. Un impôt sur la fortune, une taxe sur les transactions financières et la fin de l'évasion fiscale financent les services publics sans « austérité ».
+
+La leçon de l'histoire est claire : **les services publics ne meurent pas de vieillesse. Ils sont assassinés.** Et ce qui est assassiné peut être ressuscité - par celles et ceux qui les utilisent, les font vivre et les reprennent en main.
+
+## Essayez-le dans le simulateur
+
+Notre simulateur modélise la plupart de ces leviers : nationalisation des services publics, salaire à vie (CSGU), impôt sur la fortune (IRP), budget participatif, justice réparatrice. Activez le mode expert et explorez ce que donnerait une économie où l'eau, la santé et l'éducation cessent d'être des marchandises.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> On ne répare pas un service public qu'on continue d'affamer. On le reprend.
+
+---
+
+**Sources** : Bartlett, *Starve the Beast* (Independent Review, 2007) · The Guardian, *The $40tn cost of Republicans' false promises* (2026) · Hood, *A Public Management for All Seasons?* (1991) · Dawson & Dargie, *What is neoliberal about new public management?* · Ball, *New Public Management and Education* (SAGE) · *Agencification of the British civil service* (Public Administration, Wiley) · *Privatizing subjectivities* (RBPae) · Giroux / Apple / Foucault, *curriculum néolibéral* · Wikipedia, *There is no alternative* · Remunicipalisation de l'eau : Paris (2009), Naples (2011), Espagne, Argentine (IWA, Frontiers) · *Right2Water* (EPSU) · Cochabamba, guerre de l'eau (2000) · Kerala, *People's Plan Campaign* (Isaac & Franke) · Mondragon Corporation · Piketty, *Le Capital au XXIe siècle* · Institut La Boétie, *L'État et la révolution citoyenne* (2026) · Marx, *Critique du programme de Gotha* · Gramsci, *Cahiers de prison* · Poulantzas, *L'État, le pouvoir, le socialisme*. `,
+    contentEn: `The United Kingdom had **7.6 million people** on its public health service waiting lists in 2025. Quebec has roughly **one million people** without a family doctor. And all the while, we are told that "the public sector is inefficient" and "the private sector would do better".
+
+This is not an accident. It is a **strategy** - theorized, funded, and applied methodically for fifty years. It even has a name: **"starve the beast"**.
+
+This piece dissects the machine: how you deliberately impoverish a public service to make it unbearable, then sell it off saying "you see, it wasn't working". And how you break it.
+
+## What they tell us / The reality
+
+### Myth 1: "The State is inefficient by nature"
+
+**What they tell us**: public bureaucracies are lazy, heavy, with no incentive to do well. Only the market, with its competition, can produce efficiency.
+
+**The reality**: this idea is not a finding - it is a **political theory** called *public choice theory* (James Buchanan, 1986 Nobel). It assumes civil servants are selfish budget-maximizers. But the data tell another story: the public administration is, according to several studies, **at least as productive** as the private sector, and often cheaper once you count profits and overhead (see Medicare below).
+
+### Myth 2: "Private is cheaper and more efficient"
+
+**What they tell us**: privatizing means saving.
+
+**The reality**: Medicare (public, US) runs with **~2% administrative costs**, versus **12 to 17%** for private insurers. The privatization of England's water has raised bills by **~40% in real terms** since 1989, while leaking up to **24% of the water** through the pipes - and paying dividends to shareholders instead of investing in the network.
+
+### Myth 3: "There is no alternative" (TINA)
+
+**What they tell us**: *There is no alternative*. We must cut, privatize, "clean up".
+
+**The reality**: Margaret Thatcher made this slogan the motto of neoliberalism. But it is false at every level. The alternative exists everywhere: hundreds of cities have **remunicipalized** their water (Paris 2009, Naples 2011, over 100 European cities). Finland has one of the world's best school systems **without** market competition. Kerala (India) decentralized its public-service planning to popular assemblies.
+
+### Myth 4: "Civil servants are a privileged caste to re-educate"
+
+**What they tell us**: we must "modernize" the civil service, make it "perform", submit it to "indicators" and "competition".
+
+**The reality**: this discourse is the Trojan horse of *New Public Management*. It is not "modernization": it **re-educates** civil servants to think like entrepreneurs, atomizes the service into agencies, and replaces the mission (healing, teaching) with dashboards. Researchers call it the **"privatization of subjectivities"**: changing people from within so they internalize market logic.
+
+## The machine in six steps
+
+Pauperization is not a secret plan. It is even documented. It follows six steps, repeated from Bolivia to Britain:
+
+1. **Underfund**: cut budgets ("starve the beast"), saying it is temporary or virtuous.
+2. **Degrade**: queues, crumbling buildings, exhausted staff.
+3. **Devalue**: underpay, overload, despise ("privileged", "lazy").
+4. **Discredit**: "you see, the public sector doesn't work" - forgetting you just starved it.
+5. **Privatize**: sell off or subcontract to private, often to friends.
+6. **Lock in**: 30-year contracts, compensation clauses, private arbitration tribunals (ISDS) that forbid going back.
+
+Each step has its own vocabulary: "rigour", "modernization", "efficiency", "public-private partnership". None says "privatization". That is deliberate.
+
+## Where it comes from: a short history
+
+- **1945-1975**: the Keynesian golden age. Public services are built: the British NHS (1948), Canadian medicare, French social security. The State is the tool of redistribution.
+- **1973**: **Chile** becomes the first laboratory. After Pinochet's coup, the "Chicago Boys" (trained by Milton Friedman) privatize pensions, health, education, even water. The shock is imposed by force.
+- **1979-1981**: Thatcher (UK) and Reagan (US) import the recipe to the North. Thatcher sells British Telecom, British Gas, British Airways, water, electricity, the railways. Reagan launches "starve the beast".
+- **1980-2000**: the **IMF and World Bank** impose structural adjustment on the South: in exchange for loans, they demand the privatization of water, electricity, education. The "water war" of Cochabamba (Bolivia, 2000) is the revolt against Bechtel, which had privatized... the rain.
+- **2008-today**: the financial crisis becomes the pretext for austerity. Banks are bailed out, then public services are cut. Quebec and Canada follow: "re-engineering the State", cuts to health and education.
+
+## The numbers that hurt
+
+- **7.6 million** on NHS waiting lists (2025).
+- **~1 million** Quebecers without a family doctor.
+- **up to 24%** of water lost to leaks in England's privatized network (vs ~7% in the Dutch public network).
+- **12 to 17%** administrative costs of US private insurers, versus **~2%** for public Medicare.
+- **~40%** real increase in English water bills since privatization (1989).
+
+These numbers are not management accidents. They are the **intended product** of step 2.
+
+## What we can do: resistance already exists
+
+The good news is that wherever people took back control, it works:
+
+- **The Cochabamba water war (2000)**: residents expelled Bechtel and took their water back under community management.
+- **Remunicipalization**: Paris (2009) and Naples (2011) took their water back from private hands. In Germany, dozens of cities bought back their electricity grids in the 2010s. Italy voted **~95%** against water privatization in 2011.
+- **Kerala (India)**: the *People's Plan Campaign* (1996) decentralized the planning of ~40% of the budget to neighbourhood assemblies.
+- **Mondragon (Spain)**: 80 000 worker-owners in a network of cooperatives running their own education and their own bank.
+- **Finland**: a public school system, without early selection or market competition, ranked among the world's best for decades.
+- **Participatory budgeting in Porto Alegre (Brazil)**: residents directly decide municipal investment since 1989.
+
+## The communist strategy: not "repair the State", transform it
+
+The question is not only "how to save public services". It is the question posed by *L'État et la révolution citoyenne* (Institut La Boétie, 2026) and by a century and a half of Marxism: **which State for the revolution?**
+
+A materialist communist program answers problem by problem:
+
+**1. Against underfunding -> decommodification.** Take health, education, water, energy, housing, and transport out of the profit logic. They are not commodities: they are rights. Concretely: nationalization under democratic control (not state-bureaucratic), budgets indexed to needs, not surpluses.
+
+**2. Against the privatization of subjectivities -> reappropriation of missions.** Reject *New Public Management*. Caregivers, teachers, public-service workers must define their own objectives, not profitability indicators. Self-management of teams, election of directors, an end to "performance management".
+
+**3. Against lock-in -> the clawback clause.** Ban 30-year contracts and private arbitration tribunals (ISDS). Every privatization must be reversible, and essential services must be banned from commodification (as the European right-to-water movement proposes).
+
+**4. Against democratic dispossession -> democratic planning.** Like Kerala and Porto Alegre, transfer decision-making over public budgets to popular assemblies. The "nationalization" and "participatory budget" modules of our simulator let you explore exactly this.
+
+**5. Against propaganda -> counter-hegemony.** Gramsci understood it: you don't win the State with a single blow, but through a "war of position" - by building alternative institutions (community clinics, cooperatives, popular media, popular schools) that demonstrate another organization is possible, here and now.
+
+**6. Against "we can't afford it" -> reappropriation of wealth.** The money exists: it is in the 24% of wealth held by the top 1%, in tax havens, in privatized profits. A wealth tax, a financial-transactions tax, and an end to tax evasion fund public services without "austerity".
+
+The lesson of history is clear: **public services do not die of old age. They are killed.** And what is killed can be revived - by those who use them, keep them alive, and take them back into their own hands.
+
+## Try it in the simulator
+
+Our simulator models most of these levers: nationalization of public services, a lifetime wage (CSGU), a wealth tax (IRP), participatory budgeting, restorative justice. Enable expert mode and explore what an economy would look like where water, health, and education stop being commodities.
+
+👉 **[Open the simulator](/simulator)**
+
+> You don't repair a public service you keep starving. You take it back.
+
+---
+
+**Sources**: Bartlett, *Starve the Beast* (Independent Review, 2007) · The Guardian, *The $40tn cost of Republicans' false promises* (2026) · Hood, *A Public Management for All Seasons?* (1991) · Dawson & Dargie, *What is neoliberal about new public management?* · Ball, *New Public Management and Education* (SAGE) · *Agencification of the British civil service* (Public Administration, Wiley) · *Privatizing subjectivities* (RBPae) · Giroux / Apple / Foucault, *neoliberal curriculum* · Wikipedia, *There is no alternative* · Water remunicipalization: Paris (2009), Naples (2011), Spain, Argentina (IWA, Frontiers) · *Right2Water* (EPSU) · Cochabamba Water War (2000) · Kerala, *People's Plan Campaign* (Isaac & Franke) · Mondragon Corporation · Piketty, *Capital in the Twenty-First Century* · Institut La Boétie, *L'État et la révolution citoyenne* (2026) · Marx, *Critique of the Gotha Programme* · Gramsci, *Prison Notebooks* · Poulantzas, *State, Power, Socialism*. `,
+  },
 ];
 
 const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(
