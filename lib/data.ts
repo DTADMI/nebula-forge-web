@@ -17,12 +17,32 @@ export interface BlogPost {
 const BLOG_POSTS: BlogPost[] = [
   {
     id: "welcome",
-    title: "Welcome to Nebula Forge",
-    excerpt: "Introducing our digital studio and the vision behind our multi-project portfolio.",
+    title: "Bienvenue chez Nebula Forge",
+    titleEn: "Welcome to Nebula Forge",
+    excerpt: "Nous présentons notre studio de création numérique et la vision de notre portfolio multi-projets.",
+    excerptEn: "Introducing our digital studio and the vision behind our multi-project portfolio.",
     date: "2026-05-01",
     category: "Announcements",
     slug: "welcome-to-nebula-forge",
-    content: `Every product we build starts with the same question: what would the world look like if software were designed for joy, discovery, and community - not for addiction, FOMO, and extraction?
+    content: `Chaque produit que nous bâtissons commence par la même question : à quoi ressemblerait le monde si les logiciels étaient conçus pour la joie, la découverte et la communauté - et non pour l'addiction, le FOMO et l'extraction ?
+
+C'est cette question qui est à l'origine de **Nebula Forge Digital Studio**. Nous bâtissons une gamme de produits numériques dans les jeux, les plateformes sociales, la finance et les outils créatifs.
+
+Notre produit phare, **QuestHunt**, est déjà en ligne — il transforme la façon dont les gens explorent les villes à travers des aventures ludiques. Derrière lui, toute une série de projets passionnants prend forme.
+
+## Ce que nous bâtissons
+
+- **QuestHunt** : Géocaching ludique avec des quêtes virtuelles, physiques et hybrides
+- **StoryForge** : Plateforme d'écriture de récits interactifs
+- **LibraKeeper** : Gestion financière pour petites entreprises
+- **VelvetGalaxy** : Marché social pour artistes et créateur·rice·s
+- **GameHub** : Plateforme de jeux propulsée par WebGPU
+- **AscentLegacy** : Construction de mondes explorant les civilisations africaines
+
+> « Bâtir des expériences numériques immersives dans les jeux, les plateformes sociales, la finance et les outils créatifs. »
+
+Suivez notre parcours tandis que nous donnons vie à ces projets.`,
+    contentEn: `Every product we build starts with the same question: what would the world look like if software were designed for joy, discovery, and community - not for addiction, FOMO, and extraction?
 
 That question is why **Nebula Forge Digital Studio** exists. We are building a portfolio of digital products across gaming, social platforms, finance, and creative tools.
 
@@ -37,14 +57,16 @@ Our flagship product, **QuestHunt**, is already live — transforming how people
 - **GameHub**: WebGPU-powered gaming platform
 - **AscentLegacy**: Worldbuilding exploring African civilizations
 
-> "Building immersive digital expériences across gaming, social platforms, finance, and creative tools."
+> "Building immersive digital experiences across gaming, social platforms, finance, and creative tools."
 
 Follow our journey as we bring these projects to life.`,
   },
   {
     id: "simulateur-redistribution",
     title: "Combien coûte l'inégalité ? Un simulateur de redistribution Québec/Canada",
+    titleEn: "How much does inequality cost? A Quebec/Canada redistribution simulator",
     excerpt: "Le top 1% détient 24% de la richesse au Canada. Et si on changeait les règles fiscales ? Explorez notre simulateur interactif basé sur les données réelles de 2026.",
+    excerptEn: "The top 1% holds 24% of Canada's wealth. What if we changed the tax rules? Explore our interactive simulator built on real 2026 data.",
     date: "2026-08-26",
     category: "Économie",
     slug: "simulateur-redistribution-quebec-canada-2026",
@@ -99,11 +121,66 @@ Ajustez les paramètres, comparez les scénarios, et faites-vous votre propre id
 ---
 
 **Sources** : Statistique Canada (Comptes du bilan national, T1 2026) · DPB/PBO (Estimation du sommet de la distribution, 2025) · Revenu Québec (Barèmes 2026) · Budget du Québec 2025-2026 · *The Extraction: Capitalism Simulator* (postcapitalistrobots.com) · Thomas Blanchet (Long Run Wealth Tax Simulator) · Gabriel Zucman & Emmanuel Saez (Tax Simulator, Berkeley)`,
+
+    contentEn: `Canada is one of the richest countries in the world. Yet the **top 1%** (~169 000 families holding at least 7.8 M$ of wealth) owns **24% of total wealth**. The bottom 40% share **3%**. And the gap keeps widening.
+
+Inspired by *The Extraction: Capitalism Simulator* (postcapitalistrobots.com), which models a closed market economy and shows how "extractivist" capitalism mechanically produces extreme wealth concentration (a Gini of 0.96 in 50 years, with 34% social exclusion), we built an **interactive redistribution simulator adapted to real Quebec and Canada data (2025-2026)**.
+
+## Why this simulator?
+
+We believe tax decisions should be **driven by data, not dogma**. Too often, the debate pits "tax cuts = growth" against "tax hikes = social justice" without either side showing its numbers. Our simulator lets you:
+
+- **Visualize** the current wealth distribution by decile
+- **Adjust** tax rates (income, wealth, corporate, capital gains, TVQ/GST)
+- **Activate** a citizen dividend (UBI)
+- **Modify** the minimum wage and natural-resource royalties
+- **Observe** the real-time impact on the Gini coefficient, poverty rate, median purchasing power, and budget balance
+
+## A few findings from the model
+
+### 1. The wealth tax is the most powerful lever
+
+A **1%/year tax on wealth over 2 M$** (Scandinavian model) lowers the Gini from ~0.45 to ~0.35 and funds significant social spending **without a deficit**. This is not opinion: Norway, Denmark, and Switzerland apply it successfully.
+
+### 2. UBI is not "utopian" - it is quantifiable
+
+A citizen dividend of **500$/month** for all Quebec adults costs about **~42 G$/year**. That is ~32% of Quebec's budget. Affordable with a moderate wealth tax + a corporate-rate hike.
+
+### 3. The minimum wage has a direct but limited effect
+
+Raising the minimum wage from 16.10$ to 20$/h lifts about 1.5 percentage points of the population out of poverty. Important, but insufficient without complementary redistribution.
+
+### 4. "Trickle-down" does not trickle down
+
+The ultra-capitalist scenario (15% flat tax, no wealth tax, 15% corporate rate, reduced minimum wage) produces a Gini of ~0.52, cuts tax revenue by ~60%, and raises the poverty rate by 3 points - all with a massive budget deficit.
+
+## Model limits
+
+This is a **static model**. It does not account for:
+
+- Tax migration effects (the ultra-rich who move away)
+- International tax evasion
+- Dynamic effects on economic growth
+- Complex interactions between taxation and behavior
+
+These limits are real. But they cut both ways: the "pro-growth" models that predict economic collapse from tax hikes systematically ignore the stimulating effect of redistribution on domestic demand.
+
+## Try the simulator
+
+👉 **[Open the simulator](/simulator)**
+
+Adjust the parameters, compare scenarios, and form your own view. The data is there.
+
+---
+
+**Sources**: Statistics Canada (National Balance Sheet Accounts, Q1 2026) · PBO/DPB (Top distribution estimate, 2025) · Revenu Quebec (2026 brackets) · Quebec Budget 2025-2026 · *The Extraction: Capitalism Simulator* (postcapitalistrobots.com) · Thomas Blanchet (Long Run Wealth Tax Simulator) · Gabriel Zucman & Emmanuel Saez (Tax Simulator, Berkeley)`,
   },
   {
     id: "simulator-v4",
     title: "Simulateur v4 : 10 modules, 60+ termes de glossaire, un spectre économique complet",
+    titleEn: "Simulator v4: 10 modules, 60+ glossary terms, a complete economic spectrum",
     excerpt: "Le simulateur de redistribution passe en v4. Spectre communisme 0-100, 13 services publics nationalisables, immigration, exploitation des travailleurs, agriculture, écologie, souveraineté numérique, médias, justice réparatrice, et plus.",
+    excerptEn: "The redistribution simulator moves to v4. A 0-100 communism spectrum, 13 nationalizable public services, immigration, worker exploitation, agriculture, ecology, digital sovereignty, media, restorative justice, and more.",
     date: "2026-07-22",
     category: "Économie",
     slug: "simulateur-v4-redistribution-quebec-canada",
@@ -215,11 +292,122 @@ Ajustez les paramètres, explorez les modules, comparez les scénarios. Les donn
 ---
 
 **Sources** : Statistique Canada (2025-2026) · DPB/PBO · Revenu Québec · ARC · Amnesty International (PTET, 2025) · UN Special Rapporteur (2024) · CCPA · CFIB (2025) · LSE (2024) · Digital News Report Canada (2025) · Edelman Trust Barometer (2024) · Portugal drug policy (EMCDDA) · NZ Prostitution Reform Act (2003) · TRC/CVR (2015) · StatCan Indigenous Languages (2021) · GMICP Media Concentration (2022)`,
+
+    contentEn: `Our economic redistribution simulator moves to **version 4** - a major overhaul that turns a tax tool into a true **interactive public-policy laboratory**.
+
+## 🧭 An economic spectrum instead of binary scenarios
+
+No more 6 predefined scenarios. The simulator now offers a **continuous 0-to-100 slider** - from ultra-capitalism (flat tax, zero wealth tax) to integral socialism (UBI 2500$/month, full nationalizations).
+
+Each position activates **6 independent dimensions**:
+
+| Dimension | Effect |
+|---|---|
+| 📊 Tax progressivity | Flat tax 12% → progressive brackets up to 55% |
+| 🏭 Collective ownership | 100% private → nationalizations |
+| 🛡️ Social protection | UBI 0$ → 2 500$/month |
+| 🚧 Capital controls | Free flow → strict controls |
+| 🔒 Loophole closure | All open → all closed |
+| 🌿 Ecological planning | Market → planning |
+
+6 **bookmark** presets (Norway, Social democrat, Strong nationalizations...) are available.
+
+## 🏛️ 13 nationalizable public services
+
+The nationalization module lets you activate **13 public services** - each with a **degree of public ownership** slider (0-100%).
+
+| Category | Services |
+|---|---|
+| 🏗️ Infrastructure | Railways, public transit, power grid |
+| 🏥 Social services | Hospitals, housing construction, social housing, pharmaceutical industry |
+| 🌿 Resources | Agriculture, food distribution, water management |
+| 💻 Technology | Sovereign data centers, public AI |
+
+Each service displays in real time: **captured revenue, savings realized, acquisition cost, social-ROI score**.
+
+## 🌍 Immigration: 6 myths debunked
+
+The immigration module confronts received ideas with data:
+
+> ❌ "Immigrants steal our jobs" → ✅ They fill shortages AND create jobs (StatCan 2025)
+> ❌ "Immigrants are a fiscal burden" → ✅ Positive net fiscal contribution (~12 000$/year/immigrant)
+> ❌ "Immigrants overload health care" → ✅ Health spending 40% lower (younger, healthier)
+
+Adjust immigration targets, activate Temporary Foreign Worker Program reforms, and see the impact on the dependency ratio.
+
+## 🤝 Worker exploitation & modern slavery
+
+Canada is flagged by a UN report (2024) on **modern slavery** in the TFWP - 350 000 workers with **employer-tied permits**. The simulator lets you:
+
+- Abolish tied permits (-70% exploitation)
+- Reclassify 1.7M gig workers as employees
+- Apply the living wage (23$/h vs 16.10$/h)
+- Shorten the work week (to 25h = 4 days)
+- Activate universal sick leave (58% of low-wage workers have NONE)
+
+## 🌾 Agriculture & food sovereignty
+
+Canada imports **50% of its food**. 3 grocery chains control **63% of the market**. Average farm debt is **1.5 M$/farm**.
+
+The simulator offers: agroecology, short supply chains, farmland trusts, cooperative conversion, a land-access program for young farmers, and a land-speculation tax.
+
+## 🌿 Ecology & green transition
+
+Canada is on track for **-34% emissions by 2030** - the target is **-40 to -45%**. The simulator lets you activate:
+
+- Hydro-Quebec expansion + wind
+- Mass building retrofit (18% of emissions)
+- Free public transit (Dunkirk model: +85% ridership)
+- 4-season cycling network
+- Constitutional water protection (Uruguay model)
+- Circular economy
+
+## 💻 Digital sovereignty
+
+Canada depends on **85% US cloud** (AWS, Azure, GCP). The simulator models: sovereign data centers, free software in government (savings: 1.5 G$/year in licenses), a public AI foundation, municipal public internet.
+
+## 🤝 Interprovincial partnerships
+
+Interprovincial trade barriers cost the economy **~200 G$/year**. 88% of SMEs want them gone. The simulator covers: mutual recognition, an east-west energy corridor, labor mobility, group drug purchasing.
+
+## ⚖️ Crime, precarity & alternatives to policing
+
+4 myths debunked: the immigration-crime link (nonexistent), the war on drugs (failure after 50 years), more police = more safety (unproven), crime = individual choice (it is structural: poverty, homelessness, mental health).
+
+Simulable reforms: civilian crisis-response teams (CAHOOTS model), drug decriminalization (Portugal: overdoses ÷ 4), decriminalization of sex work (NZ model), guaranteed Housing First, restorative justice.
+
+## 🗣️ Linguistic diversity & decolonization
+
+Deconstructing the "old stock" myth (a racist 19th-century construct). No one is "illegal" - especially not on stolen land. Protecting French through facilitation (not punishment - the Japanese model of free courses). 70+ threatened Indigenous languages: revitalization through immersion schools (Maori/Hawaiian model).
+
+## 📰 Media, journalism & democracy
+
+300+ Canadian communities are **media deserts**. Since 2008: 470 newspapers closed, 15 000 journalists lost. Postmedia controls 50% of dailies. Only **39%** of Canadians trust the media.
+
+Solutions: CBC funding 1.2G$ → 2G$, a local-journalism fund taxed on GAFAM (Australian model), a 15% ownership cap, journalistic cooperatives (CN2i model), mandatory media literacy (Finland model - #1 in disinformation resistance).
+
+## 📚 A glossary of 80+ sourced terms
+
+Every economic, philosophical, and political concept in the simulator is documented in an **integrated glossary** (Glossary tab). Tooltips on all KPIs, sliders, and controls - desktop (hover) and mobile (tap).
+
+## 🎯 Try the simulator
+
+👉 **[Open the simulator](/simulator)**
+
+👉 **[Browse the glossary](/glossaire)**
+
+Adjust the parameters, explore the modules, compare the scenarios. The data is there, the sources are cited, the biases are documented.
+
+---
+
+**Sources**: Statistics Canada (2025-2026) · PBO/DPB · Revenu Quebec · CRA · Amnesty International (TFWP, 2025) · UN Special Rapporteur (2024) · CCPA · CFIB (2025) · LSE (2024) · Digital News Report Canada (2025) · Edelman Trust Barometer (2024) · Portugal drug policy (EMCDDA) · NZ Prostitution Reform Act (2003) · TRC/CVR (2015) · StatCan Indigenous Languages (2021) · GMICP Media Concentration (2022)`,
   },
   {
     id: "justice-reparatrice",
     title: "Justice réparatrice, prisons et alternatives : quand chaque dollar de prison coûte 5x plus cher que la prévention",
+    titleEn: "Restorative justice, prisons, and alternatives: when every prison dollar costs 5x more than prevention",
     excerpt: "40 000 détenus au Canada coûtent 5 G$/an. La justice réparatrice coûte 3x moins cher que le tribunal et réduit la récidive de 30%. Et si on redirigeait une partie du budget carcéral vers le logement, la santé mentale et la prévention — ce qui marche VRAIMENT ?",
+    excerptEn: "40 000 prisoners in Canada cost 5 G$/year. Restorative justice costs 3x less than court and cuts reoffending by 30%. What if we redirected part of the carceral budget toward housing, mental health, and prevention - what actually WORKS?",
     date: "2026-07-23",
     category: "Justice & Société",
     slug: "justice-reparatrice-prisons-alternatives-couts-prevention",
@@ -295,7 +483,7 @@ La justice réparatrice est PLUS exigeante que la prison — elle force le déli
 
 ### « On ne peut pas faire ça pour les crimes violents. »
 
-La justice réparatrice ne REMPLACE pas l'incarcération pour les crimes violents graves — elle la COMPLÈTE. La sécurité publique prime. Mais même en prison, des programmes de dialogue victime-délinquant existent (Sycamore Tree, UK). Les victimes qui y participent rapportent une réduction significative de leur peur et de leur colère.
+La justice réparatrice ne Remplace pas l'incarcération pour les crimes violents graves — elle la COMPLÈTE. La sécurité publique prime. Mais même en prison, des programmes de dialogue victime-délinquant existent (Sycamore Tree, UK). Les victimes qui y participent rapportent une réduction significative de leur peur et de leur colère.
 
 ### « Ça coûte trop cher. »
 
@@ -325,11 +513,118 @@ Notre simulateur de redistribution intègre désormais un module **Crime & Préc
 ---
 
 **Sources** : Service correctionnel Canada (2024) · Jerry Lee Program (Sherman & Strang, 12 RCTs, 2015) · Washington State Institute for Public Policy · Portugal EMCDDA · CAHOOTS White Bird Clinic · TRC/CVR Canada (2015) · Housing First (Tsemberis, 2010) · Circulos de Paz São Paulo · Libera Terra Italy · UNODC · Statistique Canada`,
+
+    contentEn: `Canada holds roughly **40 000 people** in its federal and provincial prisons. Annual cost: **~5 billion dollars** (125 000$ per prisoner per year). Reoffending rate within 2 years of release: **~40%**. Prison is the State's most expensive and least effective institution - and yet we keep building more.
+
+## The real cost of prisons
+
+| Line item | Annual cost (Canada) |
+|---|---|
+| Federal prisons (~14 000 prisoners) | 2.7 G$ |
+| Provincial prisons (~26 000 prisoners) | 2.3 G$ |
+| Cost per prisoner | 125 000$/year |
+| Indigenous overrepresentation | 32% of federal prisoners (5% of population) |
+| Black overrepresentation | 9% of federal prisoners (4% of population) |
+
+To put 125 000$ in perspective, it is **more than a year of Harvard tuition** (79 000$). It could fund:
+
+- **3 full-time social workers** (40 000$/year each)
+- **1 social housing unit built and maintained** (90 000$ capital + 35 000$ operating)
+- **5 youth in an intensive prevention program** (25 000$/year each)
+- **1 EXIT program** to pull 3 people out of a gang
+
+## Restorative justice: what the science says
+
+The Jerry Lee program (Australia + UK, 1995-2004) is the most rigorous evaluation ever conducted of restorative justice:
+
+- **12 randomized controlled trials** (RCT) - the scientific gold standard
+- **2 231 offenders, 1 179 victims**
+- **Result**: significant reduction in reoffending, 80%+ victim satisfaction
+- **Cost**: 3x cheaper than a conventional trial
+
+The mechanism is simple: instead of asking "what punishment for the accused?", restorative justice asks "how do we repair the harm done to the victim and the community?" It is not leniency - it is MORE demanding than prison. The offender must face their victim, admit responsibility, and draft a concrete repair plan.
+
+### Other models that work
+
+**Indigenous sentencing circles (Canada)**: First Nations, Metis, and Inuit communities have practised forms of community justice for millennia. Section 718.2(e) of the Criminal Code (1996) recognizes this approach. Result: reoffending rates significantly lower than carceral sentences.
+
+**CAHOOTS (Eugene, Oregon, since 1989)**: Mobile nurse + social worker teams respond to mental-health, homelessness, and intoxication crises. 20% of 911 calls diverted. In 33 years: **zero serious injuries, zero violence complaints**. Annual cost: 2.1 M$ vs 60 M$+ for the police equivalent.
+
+**Peace circles (Brazil, Sao Paulo favelas)**: Weekly conflict-resolution circles in schools. Result: 40-60% reduction in violent incidents.
+
+**Housing First (US, Canada, Finland)**: Permanent housing with no precondition (sobriety, treatment). 85% housing retention after 2 years. 70% reduction in police interactions. TOTAL cost (housing + services): ~22 000$/year per person. Cost of leaving a person on the street (emergencies, police, shelters, prisons): ~55 000$/year.
+
+## Budget redirection: the math
+
+Canada spends about **15 G$/year** on the penal system (police + courts + prisons + probation). If we redirected just **20% of that budget (3 G$/year)** toward:
+
+| Program | Budget/year | Estimated impact |
+|---|---|---|
+| Social housing (Housing First) | 1.0 G$ | -30% survival crime, -50% chronic homelessness |
+| Civilian crisis teams (CAHOOTS × 50 cities) | 0.3 G$ | -15% mental-health incarcerations |
+| Restorative justice (national expansion) | 0.2 G$ | -20% reoffending, -10% prison population |
+| EXIT gangs/far-right programs | 0.15 G$ | -25% active members over 5 years |
+| Youth prevention + full-time schools | 1.0 G$ | -40% gang recruitment over 10 years |
+| Community mental health | 0.35 G$ | -20% police-mental-health interactions |
+
+After 10 years, the prison system would hold **30-50% fewer people**, freeing further funds in a virtuous circle.
+
+## Portugal: proof by example
+
+In 2001, Portugal **decriminalized possession of ALL drugs** and redirected enforcement budgets toward treatment and harm reduction. 20 years later:
+
+- Fatal overdoses: **÷ 4** (3 per million vs 70+ per million in the US)
+- New HIV cases among users: **÷ 10**
+- Problematic use: **down**, especially among youth
+- Drug-related prison population: **÷ 6**
+
+None of the catastrophe scenarios predicted by opponents materialized. Portugal did not become a "narco-state". Young people did not start using more.
+
+## The objections (and why they don't hold)
+
+### "It's leniency. Criminals must be punished."
+
+Restorative justice is MORE demanding than prison - it forces the offender to face their victim, admit responsibility, and CONCRETELY repair. Prison is passive: you sit in a cell and wait.
+
+### "You can't do this for violent crimes."
+
+Restorative justice does not REPLACE incarceration for serious violent crimes - it COMPLETES it. Public safety comes first. But even in prison, victim-offender dialogue programs exist (Sycamore Tree, UK). Victims who participate report a significant reduction in fear and anger.
+
+### "It costs too much."
+
+False. Every dollar invested in prevention returns 2-25$ in avoided costs (Washington State Institute for Public Policy, analysis of hundreds of programs). The question is not the cost - it is WHAT we spend on.
+
+### "People won't feel safe."
+
+The feeling of safety is legitimate. But REAL safety does not come from more prisons - it comes from communities where people have a roof, an income, mental-health services, and alternatives to crime. Medellin (Colombia) went from 380 homicides/100k to 20/100k by investing in libraries, schools, and transit - not prisons.
+
+## What the simulator lets you explore
+
+Our redistribution simulator now includes a **Crime & Precarity** module (expert mode) that models:
+
+- ✅ **Restorative justice circles**: toggle and watch the impact on reoffending and prison population
+- ✅ **Civilian crisis teams (CAHOOTS)**: redirect non-criminal calls to health professionals
+- ✅ **Housing First**: guaranteed housing without conditions - survival-crime reduction
+- ✅ **Drug decriminalization**: the Portuguese model - impact on the black market and arrests
+- ✅ **Restorative vs punitive justice**: compare costs and outcomes
+- ✅ **Alternatives to incarceration**: community sentences, community service, healing circles
+
+## 🔗 Explore
+
+👉 **[Open the simulator](/simulator)** - enable expert mode, "Crime & Precarity" section
+
+👉 **[Read the full restorative-justice documentation](/docs)**
+
+---
+
+**Sources**: Correctional Service Canada (2024) · Jerry Lee Program (Sherman & Strang, 12 RCTs, 2015) · Washington State Institute for Public Policy · Portugal EMCDDA · CAHOOTS White Bird Clinic · TRC/CVR Canada (2015) · Housing First (Tsemberis, 2010) · Circulos de Paz Sao Paulo · Libera Terra Italy · UNODC · Statistics Canada`,
   },
   {
     id: "charite-depolitisation-democratie",
     title: "La charité contre la démocratie : comment le complexe caritatif-industriel dépolitise, appauvrit et détruit les services publics",
+    titleEn: "Charity against democracy: how the charitable-industrial complex depoliticizes, impoverishes, and destroys public services",
     excerpt: "Les banques alimentaires existent depuis 44 ans. Elles n'ont jamais disparu — elles ont crû de 82% depuis 2019. La charité n'est pas une solution à la pauvreté : c'est le MÉCANISME qui permet à l'État de se désengager. Voici comment philanthropie, fondations et ONG détruisent la démocratie — et ce qu'on peut faire.",
+    excerptEn: "Food banks have existed for 44 years. They never disappeared - they grew 82% since 2019. Charity is not a solution to poverty: it is the MECHANISM that lets the State disengage. Here is how philanthropy, foundations, and NGOs destroy democracy - and what we can do about it.",
     date: "2026-07-25",
     category: "Démocratie & Société",
     slug: "charite-depolitisation-democratie-services-publics",
@@ -480,13 +775,163 @@ Et les droits ne se quémandent pas dans une banque alimentaire avec un logo de 
 ---
 
 **Sources** : Banques alimentaires Canada — Bilan-Faim (2024) · ARC — Charities Directorate · Carleton University PARG note 2024-41 · Institute for Policy Studies — True Cost of Billionaire Philanthropy · Giridharadas — Winners Take All (2018) · McGoey — No Such Thing as a Free Gift (2015) · Reich — Just Giving (2018) · Riches — Food Banks and the Welfare Crisis (2002) · SAGE — Corporate Domination of Food Banks (2022) · Palgrave Communications — Exclusion of the People (2017) · Fisher — Capitalist Realism (2009) · CBPP — Government Efficiency (2024) · Digital News Report Canada (2025)`,
+
+    contentEn: `We have a problem with charity.
+
+Not with the volunteers who give their time. Not with the people who give 20$/month to a cause they care about.
+
+The problem is **systemic**.
+
+The problem is that charity - as an INSTITUTION - has become the main tool for depoliticizing inequality in our societies. It lets governments disengage. It lets billionaires brand themselves as benefactors. It lets corporations do branding on the poverty they help create.
+
+And it makes us - citizens - believe that poverty is a matter of GENEROSITY rather than JUSTICE.
+
+## The charitable-industrial complex: 302 G$ a year
+
+The Canadian charitable sector is:
+
+- **86 000 registered** charities
+- **302 G$** in annual revenue
+- **17.5 G$** in tax-declared donations
+- **4.2 G$** in tax expenditures (federal and provincial governments forgo 4.2 G$ of revenue to subsidize charitable donations)
+- **26%** average administrative and fundraising costs
+- **155 000$** average salary for a nonprofit CEO (the top 100 earn 350 000$+)
+
+This is not an "amateur" or "community" sector. It is an INDUSTRY. An industry that structurally depends on poverty existing in order to function.
+
+And an industry with an objective interest in poverty never being ELIMINATED.
+
+## Food banks: 44 years of "temporary solution"
+
+The first food banks in Canada opened in 1981. They were presented as a **temporary solution** to a passing crisis.
+
+44 years later:
+
+- **2 million** visits per month (2024)
+- **+82%** since 2019
+- **18.4%** of Canadian households in food insecurity (2023, vs 12.7% in 2019)
+- **62%** of food banks have major corporate sponsors
+
+Food banks are NOT a temporary solution. They have become **permanent institutions** that:
+
+1. **Normalize poverty**: we get used to seeing lineups to eat, as if this were normal in a G7 country
+2. **Absolve the State**: why invest in social assistance if "the community takes care of it"?
+3. **Enable corporate branding on misery**: Loblaws, Walmart, Metro - the very companies that pay poverty wages - stamp their logo on cans given to the people they keep poor
+4. **Employ 200 000$ CEOs** to manage scarcity - not to eliminate it
+
+As researcher Graham Riches writes: "Food banks have become the pillars of a privatized, under-funded, and non-democratic social safety net."
+
+## Billionaire philanthropy: a tax shelter, not generosity
+
+The big foundations - Gates (50 G$), Rockefeller, Weston, Thomson - are presented as models of generosity.
+
+In reality, billionaire philanthropy is:
+
+### 1. A massive tax shelter
+
+When a billionaire donates shares to their foundation, they trigger **NO capital gains**. The tax they would have paid on selling those shares is permanently erased. The public subsidizes this "gift" at 53% (top marginal rate).
+
+The Institute for Policy Studies calculated that for every dollar given by an American billionaire, **74 cents** come from taxpayers - in foregone taxes.
+
+### 2. Political power without democratic mandate
+
+Bill Gates has more influence over global health than the World Health Organization. His foundation sits on the boards of the WHO, GAVI (vaccines), and the Financial Times. Nobody elected Bill Gates. Nobody can remove him. But he decides which diseases are global priorities and which are ignored.
+
+That is the definition of a democratic deficit.
+
+### 3. A tool for legitimizing inequality
+
+Philanthropy lets the ultra-rich present themselves as benefactors while keeping intact the system that produces the inequalities they claim to fight. Jeff Bezos gives 10 G$ for climate - but Amazon emits 71 million tonnes of CO2 a year. The Gates Foundation funds vaccines - but Microsoft has avoided billions in taxes through optimization.
+
+As Anand Giridharadas writes in *Winners Take All*: "The global elites have understood that it is easier to repair the damage of capitalism with philanthropy than to change capitalism itself."
+
+## How charity destroys democracy: 6 depoliticization techniques
+
+### 1. Individualizing systemic problems
+
+73% of media coverage on poverty uses an "individual responsibility" frame: bad life choices, laziness, lack of financial education. Only 12% mention STRUCTURAL causes: wage inequality, inheritance, systemic discrimination, austerity policies.
+
+Result: poverty is perceived as a moral fault, not a political failure.
+
+### 2. TINA (There Is No Alternative)
+
+"We have no choice." "That's how the world works." "We can't fight the market."
+
+This discourse - popularized by Margaret Thatcher - makes any contestation of capitalism literally unthinkable. If capitalism is a natural fatality (like gravity), why debate it?
+
+Except capitalism is a political CHOICE. Alternatives exist and work: Nordic countries, cooperatives (Mondragon, 80 000 worker-owners), democratic planning, participatory budgeting.
+
+### 3. Philanthropy as a safety valve
+
+Billionaires create problems (inequality, poverty, pollution) with their business model, then present themselves as the heroes who solve them with philanthropy. It is the firefighter-arsonist.
+
+### 4. NGOs as State subcontractors
+
+The State outsources its social responsibilities to under-funded NGOs. These organizations become dependent on government grants and self-censor for fear of losing funding. Result: the community sector can no longer criticize the government that funds it.
+
+### 5. Media concentration
+
+Postmedia (US) controls 90% of Canadian dailies. Bell Media, Quebecor - all controlled by billionaires. These owners will never publish investigations on tax evasion or wealth concentration: these subjects directly threaten their class interests.
+
+### 6. Technocratic language
+
+"Cleaning up public finances." "Modernizing the State." "Streamlining spending." A whole vocabulary that masks conservative political choices under a veneer of technical neutrality. The economy is presented as a hard science, not an ideological battlefield.
+
+## Charity costs more than the State - and does worse
+
+A little-known but well-documented fact:
+
+- **Government direct-aid programs** (Old Age Security, Family Allowances, CERB): **90-94%** of funds reach recipients directly
+- **Charities**: **68-74%** reach recipients after administrative and fundraising costs (26% average)
+
+Charity costs MORE per dollar of aid received than direct government transfers. And unlike the State, charity has no accountability to citizens: you cannot "vote" to change the Gates Foundation's mission.
+
+## What we can do: 8 concrete reforms
+
+Our simulator now models these reforms:
+
+### Charitable sector
+1. **Cap administrative costs at 15%** (currently 26% average)
+2. **Mandatory transparency**: CEO salaries, contracts over 100k$, board composition
+3. **Ban corporate board members** from nonprofits (62% of food banks have corporate sponsors)
+
+### Taxation
+4. **Replace the donation deduction with a uniform tax credit**: a deduction gives a 53% subsidy to the richest, 15% to the poorest. A uniform credit treats all donations equally
+5. **Tax philanthropic foundations** like businesses (95 G$ of tax-free assets in Canada)
+6. **Redirect the 4.2 G$/year of tax expenditures** toward direct public services (health, housing, education)
+
+### Democracy
+7. **Mandatory civic and media education** (Finnish model - #1 worldwide in disinformation resistance)
+8. **Ban corporate donations to political parties**: corporations are not citizens
+
+## Charity is a patch. Justice is a right.
+
+This is not about being "against charity". It is about recognizing that in a rich society like Canada (7th GDP per capita worldwide), people should not depend on the goodwill of others to eat.
+
+Food is not a favor. Housing is not a reward. Health care is not a privilege.
+
+These are RIGHTS.
+
+And rights are not begged for in a food bank with a Loblaws logo on the door. They are demanded - and guaranteed by public policy, not by fundraising campaigns.
+
+## 🔗 Explore
+
+👉 **[Open the simulator](/simulator)** - enable expert mode, "Depoliticization & Democracy" section
+
+👉 **[Browse the glossary](/glossaire)** - 120+ documented and sourced terms
+
+---
+
+**Sources**: Food Banks Canada - HungerCount (2024) · CRA - Charities Directorate · Carleton University PARG note 2024-41 · Institute for Policy Studies - True Cost of Billionaire Philanthropy · Giridharadas - Winners Take All (2018) · McGoey - No Such Thing as a Free Gift (2015) · Reich - Just Giving (2018) · Riches - Food Banks and the Welfare Crisis (2002) · SAGE - Corporate Domination of Food Banks (2022) · Palgrave Communications - Exclusion of the People (2017) · Fisher - Capitalist Realism (2009) · CBPP - Government Efficiency (2024) · Digital News Report Canada (2025)`,
   },
 
 
   {
     id: "mythes-logement-abordable",
     title: "Pourquoi la crise du logement n'est pas une fatalité — Mythes, données et solutions pour Montréal",
+    titleEn: "Why the housing crisis is not inevitable — Myths, data, and solutions for Montreal",
     excerpt: "25 000 logements vacants à Montréal, 70% de hausse des loyers en 10 ans. Démontons les mythes qui paralysent le débat sur le logement.",
+    excerptEn: "25 000 vacant homes in Montreal, rents up 70% in 10 years. Let us dismantle the myths that paralyze the housing debate.",
     date: "2026-09-03",
     category: "Économie",
     slug: "mythes-logement-abordable-montreal",
@@ -723,7 +1168,7 @@ Le capitalisme a réussi une opération idéologique remarquable : **faire croir
 L'argument « je préfère la liberté de pouvoir déménager n'importe quand » mérite d'être examiné :
 - **Être propriétaire n'empêche pas de déménager.** On vend, on loue son bien, on le met en gestion. La « liberté » du locataire est un argument pour les personnes qui *peuvent* déménager — c'est-à-dire celles qui ont les moyens de payer un nouveau dépôt, les frais de déménagement, et un loyer potentiellement plus élevé.
 - **Le locataire n'est pas « libre » — il est à la merci du propriétaire.** Rénoviction. Reprise de logement. Hausse de loyer entre deux locataires (non régulée au Québec). Vente de l'immeuble à un nouveau propriétaire qui veut « optimiser » les loyers. Un propriétaire-occupant ne subit RIEN de tout cela.
-- **La liberté, c'est de contrôler son propre toit.** Ne pas avoir à demander la permission pour peindre un mur, avoir un animal, accueillir un·e proche, adapter le logement à un handicap, faire du bruit après 22h sans crainte d'expulsion.
+- **La liberté, c'est de contrôler son propre toit.** Ne pas avoir à demander la permission pour peindre un mûr, avoir un animal, accueillir un·e proche, adapter le logement à un handicap, faire du bruit après 22h sans crainte d'expulsion.
 
 **6. Les vrais coûts de la propriété — et pourquoi ils ne changent pas la conclusion**
 
@@ -779,7 +1224,7 @@ La sortie de ce piège n'est ni « tous propriétaires avec hypothèque » ni «
 - **Propriété du sol par la collectivité, propriété du bâti par l'habitant** (fiducie foncière, bail emphytéotique)
 - **Logement municipal universel** (modèle viennois : tu es locataire de la Ville, pas d'un propriétaire privé. Et la Ville ne va pas te rénovicter pour maximiser le rendement.)
 
-> **Le débat « propriété privée vs location » est un faux débat fabriqué par le capitalisme pour cacher la seule question qui compte : qui possède le SOL, et dans quel but ? Si le sol appartient à la collectivité et que le bâti appartient à l'habitant (ou à la collectivité), la question hypothèque/disparait d'elle-même.**
+> **Le débat « propriété privée vs location » est un faux débat fabriqué par le capitalisme pour cacher la seule question qui compte : qui possède le SOL, et dans quel but ? Si le sol appartient à la collectivité et que le bâti appartient à l'habitant (ou à la collectivité), la question hypothèque/disparaît d'elle-même.**
 
 ---
 
@@ -1350,7 +1795,9 @@ The problem is not technical. It is not economic. **It is political.**
   {
     id: "sante-capitalisme",
     title: "À qui profite la maladie ? Comment le capitalisme casse la santé — et comment on la répare",
+    titleEn: "Who profits from illness? How capitalism breaks health care — and how we repair it",
     excerpt: "28,6 semaines d'attente. 23 746 morts sur les listes. 428 676 Québécois·es parti·e·s des urgences sans soins. Le système de santé n'est pas brisé parce qu'il est public — il est brisé parce qu'on l'a affamé pour le privatiser.",
+    excerptEn: "28.6 weeks of waiting. 23 746 deaths on the lists. 428 676 Quebecers left emergency rooms without care. The health system is not broken because it is public — it is broken because it was starved to be privatized.",
     date: "2026-09-04",
     category: "Santé",
     slug: "capitalisme-sante-systeme-medical",
@@ -2423,7 +2870,9 @@ The question isn't "how much does public healthcare cost?" — it's **"how much 
   {
     id: "repartition-taches-sante",
     title: "Qui a le droit de soigner ? Monopoles professionnels, répartition des tâches, et comment le système se sabote",
+    titleEn: "Who has the right to heal? Professional monopolies, task distribution, and how the system sabotages itself",
     excerpt: "Un médecin passe 30 à 40 % de son temps sur des tâches qu'une IPS ou un pharmacien pourrait faire. 320 000 infirmières bridées. 95 % des soins dentaires privatisés. Pendant ce temps, Bagdad avait des hôpitaux publics gratuits il y a 1 200 ans.",
+    excerptEn: "A doctor spends 30 to 40% of their time on tasks a nurse practitioner or pharmacist could do. 320 000 nurses held back. 95% of dental care privatized. Meanwhile, Baghdad had free public hospitals 1 200 years ago.",
     date: "2026-09-05",
     category: "Santé",
     slug: "repartition-taches-monopoles-professionnels-sante",
@@ -3300,7 +3749,9 @@ Quebec has a caregiver shortage? No. It has an abundance of underused caregivers
   {
     id: "dark-patterns-democratie",
     title: "Comment les dark patterns détruisent la démocratie - et pourquoi nous avons une Directive Première",
+    titleEn: "How dark patterns destroy democracy - and why we have a Prime Directive",
     excerpt: "88,2% des bannières cookies violent le RGPD. Amazon gagne 2,3 G$ par an d'abonnements non-désirés. Les dark patterns ne sont pas un bug - ils sont le moteur du capitalisme numérique.",
+    excerptEn: "88.2% of cookie banners violate the GDPR. Amazon earns 2.3 B$ a year from unwanted subscriptions. Dark patterns are not a bug - they are the engine of digital capitalism.",
     date: "2026-09-10",
     category: "Design & Société",
     slug: "dark-patterns-democratie-directive-premiere",
@@ -3918,7 +4369,9 @@ Change the economic model. Everything else is a band-aid on a hemorrhage.
   {
     id: "semiologie-hud-attention",
     title: "Pourquoi un pictogramme au bon endroit est un acte politique",
+    titleEn: "Why a well-placed pictogram is a political act",
     excerpt: "Chaque pixel d'une interface est une décision politique. Comment le capitalisme exploite la surcharge informationnelle et pourquoi nous avons des règles de sémiologie HUD.",
+    excerptEn: "Every pixel of an interface is a political decision. How capitalism exploits information overload, and why we have rules of HUD semiology.",
     date: "2026-09-10",
     category: "Design & Société",
     slug: "semiologie-hud-attention-economie",
@@ -3937,7 +4390,7 @@ Change the economic model. Everything else is a band-aid on a hemorrhage.
 
 **Chaque pixel d'une interface est une décision politique.** Où placer une information, comment la représenter, ce qu'on cache et ce qu'on montre — ces choix déterminent qui comprend, qui réussit, qui abandonne.
 
-Chez QuestHunt, nous avons des règles de sémiologie HUD (documentées dans \`hud-semiology-and-iconography.md\` et \`visual-noise-reduction.md\`) qui régissent :
+Chez QuestHunt, nous avons des règles de sémiologie HUD (documentées dans \`hud-semiology-and-iconography.md\` et \`visual-noise-réduction.md\`) qui régissent :
 
 - **Position > Icône** : un joueur mémorise un emplacement plus vite qu'un pictogramme. Bouger un indicateur entre deux pages, c'est le rendre invisible.
 - **Un concept, un endroit** : chaque métrique apparaît une seule fois à l'écran.
@@ -4238,7 +4691,9 @@ A pictogram in the right place, that doesn't move, that says exactly what it mus
   {
     id: "design-pro-social-anti-extraction",
     title: "Construire pour la joie, pas pour la rétention - Design pro-social vs optimisation de l'engagement",
+    titleEn: "Building for joy, not retention - Pro-social design vs. engagement optimization",
     excerpt: "La rétention mesure l'addiction, pas la qualité. Pourquoi nous avons banni les streaks, les notifications FOMO et les dark patterns de rétention pour nos jeux.",
+    excerptEn: "Retention measures addiction, not quality. Why we banned streaks, FOMO notifications, and retention dark patterns from our games.",
     date: "2026-09-10",
     category: "Design & Société",
     slug: "design-pro-social-anti-extraction-retention",
@@ -4254,7 +4709,7 @@ A pictogram in the right place, that doesn't move, that says exactly what it mus
 
 La retention mesure l'addiction, pas la qualité. Un casino a une excellente retention. Une cigarette aussi.
 
-Chez QuestHunt, nous avons conçu un système pro-social complet (15 stratégies) qui repose sur l'oppose de la retention. Nos regles ne sont pas des caprices ethiques - ce sont des remparts structurels contre l'extraction.
+Chez QuestHunt, nous avons conçu un système pro-social complet (15 stratégies) qui repose sur l'oppose de la retention. Nos règles ne sont pas des caprices ethiques - ce sont des remparts structurels contre l'extraction.
 
 ---
 
@@ -4300,19 +4755,19 @@ La personnalisation algorithmique existe pour maximiser le temps passe, pas pour
 
 ### Couche 1 - Connexion sociale et amitie
 
-Cook et al. (Project Horseshoe 2016, Polaris 2022) ont demontre que la proximite physique est le predicteur le plus fort de la formation d'amities. QH implemente : Neighborhood Crews (groupes de quartier, max 50), Buddy System (couplage spontane pour une quete, double opt-in), Gratitude Blips (micro-remerciements via Scout, max 3/jour).
+Cook et al. (Project Horseshoe 2016, Polaris 2022) ont démontre que la proximite physique est le predicteur le plus fort de la formation d'amities. QH implemente : Neighborhood Crews (groupes de quartier, max 50), Buddy System (couplage spontane pour une quete, double opt-in), Gratitude Blips (micro-remerciements via Scout, max 3/jour).
 
 ### Couche 2 - Jeu cooperatif et interdependance
 
-Kaufman & Flanagan (Tiltfactor Lab) ont demontre que l'approche Embedded Design - ou les valeurs sont tissees dans les mecaniques, jamais enoncees - est plus efficace que les messages explicites. QH implemente : puzzles asymetriques, Relay Race 2.0 avec ceremonie sociale, Community Mosaics saisonnieres.
+Kaufman & Flanagan (Tiltfactor Lab) ont démontre que l'approche Embedded Design - ou les valeurs sont tissees dans les mecaniques, jamais enoncees - est plus efficace que les messages explicites. QH implemente : puzzles asymetriques, Relay Race 2.0 avec ceremonie sociale, Community Mosaics saisonnieres.
 
 ### Couche 3 - Decouverte de la ville et attachement au lieu
 
-Scannell & Gifford (2010) sur le Place Attachment : l'attachement se developpe par des expériences positives repetees. QH implemente : Hidden History Layers (micro-histoires de lieux ordinaires), Street Portals (mini-événements sporadiques), Local Legend Badges.
+Scannell & Gifford (2010) sur le Place Attachment : l'attachement se développe par des expériences positives repetees. QH implemente : Hidden History Layers (micro-histoires de lieux ordinaires), Street Portals (mini-événements sporadiques), Local Legend Badges.
 
 ### Couche 4 - Intendance civique sans la morale
 
-Niantic (Pokemon GO) a demontre que les joueurs participent a des actions civiques quand c'est presente comme du jeu. QH implemente : Micro-Stewardship Actions, Neighborhood Bloom (jardin virtuel de quartier), Gratitude Wall, Community Wish Lanterns.
+Niantic (Pokemon GO) a démontre que les joueurs participent a des actions civiques quand c'est présente comme du jeu. QH implemente : Micro-Stewardship Actions, Neighborhood Bloom (jardin virtuel de quartier), Gratitude Wall, Community Wish Lanterns.
 
 ---
 
@@ -4361,7 +4816,7 @@ Le module CSGU (salaire a vie) est la cle : si chaque citoyen a un salaire a vie
 
 Le design pro-social n'est pas un nice-to-have ethique. C'est la seule réponse structurelle coherente a un système qui a fait de l'addiction son modele d'affaires. La Joy-First Rule, le Scout Principle, le Sinusoidal Principle sont des remparts contre l'extraction, rendus possibles par une independance économique que le VC ne permet pas.
 
-> Quand ton modele d'affaires te force a rendre ton produit plus addictif, tu n'as pas un problème de design. Tu as un problème de modele d'affaires. Et ce problème ne se resout pas avec un designer plus ethique - il se resout en changeant qui possede l'entreprise.
+> Quand ton modele d'affaires te force a rendre ton produit plus addictif, tu n'as pas un problème de design. Tu as un problème de modele d'affaires. Et ce problème ne se résout pas avec un designer plus ethique - il se résout en changeant qui possède l'entreprise.
 
 ## Sources
 1. Cook, D. et al. (2016). Game Design Patterns for Building Friendships. Project Horseshoe.
@@ -4370,7 +4825,7 @@ Le design pro-social n'est pas un nice-to-have ethique. C'est la seule réponse 
 4. Niantic Labs (2019-2024). Social Impact Reports.
 5. Scannell, L. & Gifford, R. (2010). Defining Place Attachment. J. Environmental Psychology.
 6. Deci & Ryan (2000). Self-Determination Theory. American Psychologist.
-7. Dunbar, R. (1992). Neocortex Size and Group Size. J. Human Evolution.
+7. Dunbar, R. (1992). Neocortex Size and Group Size. J. Human Évolution.
 8. QuestHunt Pro-Social Design Strategy + Final Report (2026).
 9. Platform Cooperativism Consortium. platform.coop
 `,
@@ -4479,7 +4934,9 @@ Sources: Cook et al. 2016, 2022; Kaufman & Flanagan 2015; Niantic 2019-2024; Sca
   {
     id: "economie-jeu-somme-nulle",
     title: "L'économie est un jeu à somme nulle - et le capitalisme vous ment",
+    titleEn: "The economy is a zero-sum game - and capitalism is lying to you",
     excerpt: "Le 1% canadien détient 24% de la richesse. La croissance profite au capital, pas au travail. 6 mythes débunkés sur l'économie et ses transferts cachés.",
+    excerptEn: "The Canadian 1% holds 24% of the wealth. Growth benefits capital, not labor. 6 myths debunked about the economy and its hidden transfers.",
     date: "2026-09-10",
     category: "Économie politique",
     slug: "economie-jeu-somme-nulle-capitalisme",
@@ -4560,14 +5017,14 @@ Une méta-analyse de 22 pays à haut revenu (Wiley, 2023) confirme : le découpl
 
 ## Mythe 3 : La croissance économique profite a tous - c'est mathematique
 
-Depuis les annees 1990, la productivite du travail a augmente dans presque tous les pays de l'OCDE - mais la remuneration mediane est restee plate. Ou est passe le gain ? (OCDE, 2023) :
+Depuis les annees 1990, la productivité du travail a augmente dans presque tous les pays de l'OCDE - mais la remuneration mediane est restee plate. Ou est passe le gain ? (OCDE, 2023) :
 
 - 60% : profits du capital (actionnaires, dividendes, rachats d'actions)
 - 25% : top 1% des salaries (PDG, dirigeants)
 - 10% : top 10%
 - 5% : les 90% restants
 
-> La croissance, c'est comme un gateau qui grossit. Mais quand le gateau passe de 100 a 200, les 10% du haut prennent 95% des nouvelles parts. Ta part du gateau total a DIMINUE. C'est ça, le jeu a somme positive du capitalisme.
+> La croissance, c'est comme un gâteau qui grossit. Mais quand le gâteau passe de 100 a 200, les 10% du haut prennent 95% des nouvelles parts. Ta part du gâteau total a DIMINUE. C'est ça, le jeu a somme positive du capitalisme.
 
 ## Mythe 4 : L'immobilier montrealais, c'est l'offre et la demande
 
@@ -4584,14 +5041,14 @@ La théorie des jeux distingue : somme nulle (poker), somme positive (commerce v
 | Transfert | Qui perd | Qui gagne | Mecanisme |
 |---|---|---|---|
 | Loyer > inflation | Locataires | Proprietaires | Monopole local + financiarisation |
-| Decouplage salaires-productivite | Travailleurs | Actionnaires | Baisse du rapport de force syndical |
+| Decouplage salaires-productivité | Travailleurs | Actionnaires | Baisse du rapport de force syndical |
 | r > g (Piketty) | 90% du bas | Top 1-10% | Rendement du capital > croissance |
 | Privatisation de services | Usagers | Actionnaires | Transfert d'actifs publics sous-evalues |
 | Speculation immobiliere | Locataires, primo-accedants | Proprietaires multiples | Hausse des prix > hausse des revenus |
 
 Chacun de ces transferts est un jeu a somme nulle. Tous sont legaux, encourages, et structurellement integres au capitalisme.
 
-> Le capitalisme cree DE la valeur (somme positive) ET la transfere du bas vers le haut (somme nulle). Le problème n'est pas la création - c'est le transfert.
+> Le capitalisme cree DE la valeur (somme positive) ET la transfère du bas vers le haut (somme nulle). Le problème n'est pas la création - c'est le transfert.
 
 ## Mythe 6 : Le capital cree de la richesse, c'est pour ça que les capitalistes meritent leur rendement
 
@@ -4613,7 +5070,7 @@ Cinq mecanismes :
 
 4. **Individualisation de la responsabilite** : si t'es pauvre, c'est ta faute. Cache que quand r > g, le capital te bat a plate couture.
 
-5. **Confusion PIB / bien-être** : le PIB augmente quand une foret est rasee, un hopital prive remplace un public, ou une maree noire genere des contrats de nettoyage.
+5. **Confusion PIB / bien-être** : le PIB augmente quand une forêt est rasee, un hôpital prive remplace un public, ou une maree noire genere des contrats de nettoyage.
 
 ---
 
@@ -4634,9 +5091,9 @@ Le simulateur de Nebula Forge modelise directement ces transferts. Le module Wea
 
 L'économie capitaliste n'est pas un jeu a somme positive. C'est un jeu mixte ou le transfert du bas vers le haut est systematique, structurel, et cache par cinq mecanismes de dissimulation.
 
-La solution n'est pas de mieux reguler le transfert. C'est de changer le système économique qui le rend obligatoire. Et ce système a un nom : le capitalisme.
+La solution n'est pas de mieux réguler le transfert. C'est de changer le système économique qui le rend obligatoire. Et ce système a un nom : le capitalisme.
 
-> Le fait que 24% de la richesse canadienne appartienne a 1% de la population n'est pas un accident. C'est le résultat mathematique d'un système ou posseder rapporte plus que travailler. Et tant que r > g, aucune réforme ne changera cette arithmetique.
+> Le fait que 24% de la richesse canadienne appartienne a 1% de la population n'est pas un accident. C'est le résultat mathematique d'un système ou posséder rapporte plus que travailler. Et tant que r > g, aucune réforme ne changera cette arithmetique.
 
 ## Sources
 1. PBO Canada (2025). High-net-worth Family Database.
@@ -4708,7 +5165,9 @@ Sources: PBO 2025; StatCan 2024-2025; Hope & Limberg 2022; OECD 2023; Ostry et a
   {
     id: "ville-vivable-design-urbain",
     title: "Ce qui rend une ville vivable - et comment le capitalisme détruit tout ça",
+    titleEn: "What makes a city livable - and how capitalism destroys all of it",
     excerpt: "Une ville où un enfant de 7 ans peut se déplacer seul à vélo est une ville juste. 7 mythes sur l'urbanisme débunkés.",
+    excerptEn: "A city where a 7-year-old can bike alone is a just city. 7 urbanism myths debunked.",
     date: "2026-09-10",
     category: "Urbanisme & Société",
     slug: "ville-vivable-design-urbain-capitalisme",
@@ -4720,15 +5179,15 @@ Sources: PBO 2025; StatCan 2024-2025; Hope & Limberg 2022; OECD 2023; Ostry et a
 Imaginez atterrir dans une ville inconnue avec un enfant de 7 ans. Pouvez-vous: rejoindre votre hebergement en transport en commun, trouver de quoi manger localement, laisser l'enfant jouer dehors sans danger, vous deplacer a velo ou a pied, trouver un parc gratuit ou vous asseoir sans consommer? Si oui - ville bien concue. Ce test mesure la qualité de la civilisation, pas le potentiel touristique.
 
 ## Ce qu'on nous dit
-Les villes evoluent naturellement. Le marche s'equilibre. Le design urbain, c'est une question de gout, pas de politique.
+Les villes évoluent naturellement. Le marche s'équilibre. Le design urbain, c'est une question de gout, pas de politique.
 
 ## La réalité
 Chaque metre carre est un choix politique. Chaque rue donnee aux voitures est retiree aux humains. Chaque parc privatise est un espace commun vole.
 
 ## Mythe 1 : Les voitures, c'est la liberté
-Meta-analyse globale (J. Transport Geography, 2024): violence (1,35M morts/an - première cause de deces 5-29 ans), santé (4,2M morts/an pollution air), injustice sociale (non-conducteurs perdent acces a la ville), environnement (15% GES mondiaux). Cout total au Royaume-Uni: 1,6% du PIB (UCL, 2022).
+Meta-analyse globale (J. Transport Geography, 2024): violence (1,35M morts/an - première cause de deces 5-29 ans), santé (4,2M morts/an pollution air), injustice sociale (non-conducteurs perdent acces a la ville), environnement (15% GES mondiaux). Coût total au Royaume-Uni: 1,6% du PIB (UCL, 2022).
 
-Appleyard & Lintell (San Francisco, 1972): trois rues identiques sauf trafic. Rue faible trafic (2000/jour): 3,0 amis par resident. Rue trafic eleve (16000): 0,9 amis. Trois fois plus de trafic = trois fois moins d'amis.
+Appleyard & Lintell (San Francisco, 1972): trois rues identiques sauf trafic. Rue faible trafic (2000/jour): 3,0 amis par resident. Rue trafic élève (16000): 0,9 amis. Trois fois plus de trafic = trois fois moins d'amis.
 
 Nature (2024): les autoroutes urbaines sont des barrieres aux liens sociaux dans les 50 plus grandes villes américaines.
 
@@ -4759,7 +5218,7 @@ Une ville sans bancs gratuits, sans places ou s'asseoir sans consommer, sans bib
 Atouts: densite de quartier, ruelles vertes, culture velo (BIXI, REV), pietonnisation. Ecarts massifs: Plateau n'est pas Montreal-Nord. Forces d'extraction (REITs, speculation, lobbying auto) travaillent constamment contre.
 
 ## Simulateur
-Modules existants: Nationalisation (transports, logement), CSGU (logement social accessible), Job Guarantee (infrastructures publiques), IRP (taxer speculation), Dépolitisation (reduire lobbying).
+Modules existants: Nationalisation (transports, logement), CSGU (logement social accessible), Job Guarantee (infrastructures publiques), IRP (taxer speculation), Dépolitisation (réduire lobbying).
 
 Futur module Urbanisme: taux de pietonnisation, ratio voitures/habitants, espaces verts/quartier, accessibilite transport, score 15-minute city. Chaque curseur modifie santé publique, cohesion sociale, emissions, inégalités spatiales.
 
@@ -4854,7 +5313,9 @@ Sources: Appleyard & Lintell 1972; Hillman PSI; Moreno 2016; McGill 2024; The Wa
   {
     id: "tarte-allegorie-accaparement-redistribution",
     title: "La tarte - Une allégorie sur l'accaparement, la redistribution, et la question qui déchire la gauche depuis 150 ans",
+    titleEn: "The pie - An allegory on hoarding, redistribution, and the question tearing the left apart for 150 years",
     excerpt: "Quelqu'un coupe la file, vole le comptoir et redistribue les tartes. Tu refuses par principe. Tout le monde accepte. Était-ce du communisme?",
+    excerptEn: "Someone cuts the line, steals the counter, and redistributes the pies. You refuse on principle. Everyone accepts. Was that communism?",
     date: "2026-09-10",
     category: "Philosophie politique",
     slug: "tarte-allegorie-accaparement-redistribution",
@@ -4866,11 +5327,11 @@ Sources: Appleyard & Lintell 1972; Hillman PSI; Moreno 2016; McGill 2024; The Wa
 
 Tout le monde fait la queue pour acheter des patisseries.
 
-Une personne coupe devant, passe derriere le comptoir et commande tout un tas de parts de tarte.
+Une personne coupe devant, passe derrière le comptoir et commande tout un tas de parts de tarte.
 
 Tu t'enerve et commences a l'engueuler.
 
-Iel ressort de derriere le comptoir et te propose une part de tarte.
+Iel ressort de derrière le comptoir et te propose une part de tarte.
 
 Tu lui reponds que tu n'es pas a vendre, que ta conscience ne s'achete pas.
 
@@ -4890,21 +5351,21 @@ Tu commences a te demander si tu ne devrais pas laisser tomber et juste la mange
 
 ---
 
-## Analyse : qui represente quoi
+## Analyse : qui représente quoi
 
 **La file d'attente.** C'est l'ordre etabli, le merite, la patience. Travaille dur, attends ton tour. Le mythe meritocratique : si tu es patient et travailleur, ta part viendra.
 
-**La personne qui coupe la file.** C'est le capitaliste. Pas celui qui a herite ou qui a travaille plus fort. Celui qui a contourne les regles. Le self-made man qui a en réalité commence avec un avantage indecent (un héritage, un réseau, un monopole, une loi ecrite pour lui). Il ne fait pas la queue. Il passe derriere le comptoir - il accede directement aux moyens de production.
+**La personne qui coupe la file.** C'est le capitaliste. Pas celui qui a hérite ou qui a travaille plus fort. Celui qui a contourne les règles. Le self-made man qui a en réalité commence avec un avantage indecent (un héritage, un réseau, un monopole, une loi ecrite pour lui). Il ne fait pas la queue. Il passe derrière le comptoir - il accede directement aux moyens de production.
 
-**Le comptoir.** C'est la propriété des moyens de production. Celui qui est derriere le comptoir controle les tartes. La file n'a acces qu'a ce qu'on veut bien leur vendre, au prix du marche. Le comptoir, c'est l'usine, la plateforme, le capital.
+**Le comptoir.** C'est la propriété des moyens de production. Celui qui est derrière le comptoir contrôle les tartes. La file n'a acces qu'a ce qu'on veut bien leur vendre, au prix du marche. Le comptoir, c'est l'usine, la plateforme, le capital.
 
-**Les tartes.** C'est la richesse produite collectivement. Ces tartes, quelqu'un les a faites. Des boulangers ont travaille. Mais celui qui les possede n'est pas celui qui les a produites. C'est celui qui est derriere le comptoir.
+**Les tartes.** C'est la richesse produite collectivement. Ces tartes, quelqu'un les a faites. Des boulangers ont travaille. Mais celui qui les possède n'est pas celui qui les a produites. C'est celui qui est derrière le comptoir.
 
 **La distribution gratuite.** C'est la redistribution. Le capitaliste accapareur devient soudainement redistributeur. Il vole le comptoir, prend toutes les tartes, puis les distribue a tout le monde. C'est le welfare state, la social-démocratie, le New Deal. Prendre aux riches (après qu'ils aient tout pris) pour donner aux pauvres.
 
 **Toi, le narrateur.** Tu es le revolutionnaire, le militant, le socialiste de principe. Tu refuses la tarte parce qu'elle est le produit du vol. Ta conscience ne s'achete pas. Tu preferes rester dans la queue, depite, affame, mais pur.
 
-**Les autres qui acceptent.** Ce sont les masses. Ils voient la tarte, ils ont faim, ils la prennent. Ils ne se demandent pas d'ou elle vient. Ou ils se le demandent mais la faim est plus forte. Ou ils se disent que refuser la tarte ne changera rien - la personne derriere le comptoir la distribuera de toute facon.
+**Les autres qui acceptent.** Ce sont les masses. Ils voient la tarte, ils ont faim, ils la prennent. Ils ne se demandent pas d'ou elle vient. Ou ils se le demandent mais la faim est plus forte. Ou ils se disent que refuser la tarte ne changera rien - la personne derrière le comptoir la distribuera de toute façon.
 
 **L'ami(e) qui te propose.** C'est la pression sociale, la normalisation. Tout le monde le fait. Pourquoi pas toi? Tu te marginalises. Tu te prives pour rien.
 
@@ -4920,7 +5381,7 @@ C'est la question qui divise la gauche depuis 1848 : reformisme ou révolution? 
 
 ### 2. Refuser par principe : noblesse ou sterilite?
 
-Le narrateur refuse la tarte. Il garde sa conscience propre. Mais a-t-il ameliore quoi que ce soit? La tarte a été distribuee sans lui. Son refus n'a empeche ni le vol ni la redistribution. Il est rentre chez lui affame et seul.
+Le narrateur refuse la tarte. Il garde sa conscience propre. Mais a-t-il ameliore quoi que ce soit? La tarte a été distribuee sans lui. Son refus n'a empêche ni le vol ni la redistribution. Il est rentre chez lui affame et seul.
 
 La purete morale est-elle une position politique efficace? Ou est-elle un luxe que seuls ceux qui peuvent se permettre d'avoir faim peuvent se payer?
 
@@ -4954,9 +5415,9 @@ L'allegorie est juste sur la question morale. Mais sur la question politique, il
 
 ## Connexions au simulateur
 
-La question de l'allegorie est exactement ce que le simulateur Nebula Forge essaie de resoudre : comment passer d'un système ou un individu accapare le comptoir a un système ou le comptoir appartient a tout le monde - sans passer par la case ou un individu vole le comptoir puis distribue?
+La question de l'allegorie est exactement ce que le simulateur Nebula Forge essaie de résoudre : comment passer d'un système ou un individu accapare le comptoir a un système ou le comptoir appartient a tout le monde - sans passer par la case ou un individu vole le comptoir puis distribue?
 
-Les modules CSGU (salaire a vie), Nationalisation, Cooperative, Job Guarantee et IRP sont autant de réponses a cette question. Chacun est une facon differente de reprendre le comptoir collectivement.
+Les modules CSGU (salaire a vie), Nationalisation, Cooperative, Job Guarantee et IRP sont autant de réponses a cette question. Chacun est une façon differente de reprendre le comptoir collectivement.
 
 ---
 
@@ -4966,9 +5427,13 @@ L'allegorie de la tarte n'a pas de réponse unique. C'est pour ça qu'elle est p
 
 Elle nous oblige a nous demander si nous preferons la purete morale ou l'efficacite materielle. Si nous acceptons de manger le fruit d'un arbre empoisonne. Si nous croyons qu'on peut arriver au socialisme sans passer par des compromis qui ressemblent a s'y meprendre au capitalisme.
 
-Personnellement, je pense que la réponse est dans ce que l'allegorie ne montre pas : le moment ou la file d'attente s'organise. Le moment ou ceux qui font la queue se regardent, se reconnaissent, et decident ensemble de passer derriere le comptoir - pas un seul individu, mais tous.
+Personnellement, je pense que la réponse est dans ce que l'allegorie ne montre pas : le moment ou la file d'attente s'organise. Le moment ou ceux qui font la queue se regardent, se reconnaissent, et décident ensemble de passer derrière le comptoir - pas un seul individu, mais tous.
 
-> La tarte n'est pas le problème. Le comptoir est le problème. Et la question n'est pas de savoir s'il faut accepter la tarte. La question est : qui possede le comptoir?
+> La tarte n'est pas le problème. Le comptoir est le problème. Et la question n'est pas de savoir s'il faut accepter la tarte. La question est : qui possède le comptoir?
+
+---
+
+**Pour aller plus loin** : Karl Marx, *Critique du programme de Gotha* (1875) · Rosa Luxemburg, *Réforme ou révolution ?* (1899) · Thomas Piketty, *Le Capital au XXIe siècle* (Seuil, 2013).
 `,
     contentEn: `# The Pie - An Allegory on Seizing, Redistributing, and the Question That Has Divided the Left for 150 Years
 
@@ -5050,12 +5515,18 @@ It forces us to ask: do we prefer moral purity or material effectiveness? Do we 
 I believe the answer lies in what the allegory doesn't show: the moment the queue organizes itself. The moment those waiting look at each other, recognize each other, and decide together to go behind the counter - not one individual, but all of them.
 
 > The pie isn't the problem. The counter is. And the question isn't whether to accept the pie. It's: who owns the counter?
+
+---
+
+**For further reading**: Karl Marx, *Critique of the Gotha Programme* (1875) · Rosa Luxemburg, *Reform or Revolution?* (1899) · Thomas Piketty, *Capital in the Twenty-First Century* (Harvard, 2014).
 `,
   },
   {
     id: "tunnel-accumulation-force-exploitation-legale",
     title: "De l'accumulation par la force à l'exploitation légale - Le tunnel de pillage et de contrôle",
+    titleEn: "From accumulation by force to legal exploitation - The tunnel of looting and control",
     excerpt: "Des guildes médiévales au FMI, des compagnies coloniales aux REITs, du Nobel aux ordres professionnels : 800 ans de pillage rendu légal.",
+    excerptEn: "From medieval guilds to the IMF, from colonial companies to REITs, from the Nobel to professional orders: 800 years of looting made legal.",
     date: "2026-09-10",
     category: "Économie politique",
     slug: "tunnel-accumulation-force-exploitation-legale",
@@ -5070,17 +5541,17 @@ Le même mecanisme a chaque étape : transformer laccumulation par la force en e
 
 ## Le mecanisme en 5 étapes
 
-| Étape | Periode | Méthode | Institution-cles |
+| Étape | Période | Méthode | Institution-cles |
 |---|---|---|---|
 | 1. Monopole legal | 1200-1800 | Privileges exclusifs negociables avec lEtat | Guildes medievales |
 | 2. Accumulation par la force | 1500-1950 | Colonisation, esclavage, guerre | Compagnies coloniales, armees imperiales |
-| 3. Controle financier | 1945-present | Dette, monnaie, ajustement structurel | FMI, Banque Mondiale, dollar, SWIFT |
-| 4. Prestige culturel | 1900-present | Consecration, canon, legitimite | Nobel, Oscars, Goncourt, prix litteraires |
-| 5. Capture reglementaire | 1800-present | Licensing, ordres, standards | Ordres professionnels, guildes modernes |
+| 3. Contrôle financier | 1945-présent | Dette, monnaie, ajustement structurel | FMI, Banque Mondiale, dollar, SWIFT |
+| 4. Prestige culturel | 1900-présent | Consecration, canon, légitimité | Nobel, Oscars, Goncourt, prix litteraires |
+| 5. Capture reglementaire | 1800-présent | Licensing, ordres, standards | Ordres professionnels, guildes modernes |
 
 ## Étape 1 : Les guildes medievales (1200-1800)
 
-Les guildes sont l'ancetre direct de toutes les institutions de gatekeeping. Ogilvie (JEP, 2014; Oxford Encyclopedia, 2020) a demontre que les guildes n'étaient PAS des institutions de qualité ou de protection du public. Elles étaient des monopoles legaux negocies avec les elites politiques pour capturer des rentes. Chaque guilde possedait un monopole legal sur une activite économique. Les non-membres étaient exclus par la loi.
+Les guildes sont l'ancetre direct de toutes les institutions de gatekeeping. Ogilvie (JEP, 2014; Oxford Encyclopedia, 2020) a démontre que les guildes n'étaient PAS des institutions de qualité ou de protection du public. Elles étaient des monopoles legaux negocies avec les elites politiques pour capturer des rentes. Chaque guilde possedait un monopole legal sur une activite économique. Les non-membres étaient exclus par la loi.
 
 White Rose (2021) confirme le parallele avec les ordres professionnels modernes : occupational licensing is one of the most powerful mechanisms in achieving closure. Même discours que les guildes medievales - protection du public, standards de qualité - pour justifier des monopoles qui limitent l'acces et augmentent les prix.
 
@@ -5088,36 +5559,36 @@ White Rose (2021) confirme le parallele avec les ordres professionnels modernes 
 
 Les compagnies coloniales (Compagnie des Indes Orientales, Compagnie de la Baie d'Hudson) étaient des entites privees dotees de pouvoirs souverains : armee, justice, territoire. Elles accumulaient par la force : ressources, terres, main-d'oeuvre.
 
-Leur héritage est direct : les REITs qui possedent des milliers de logements a Montreal, les fonds de pension qui speculent sur l'immobilier, les multinationales minieres qui operent en Afrique - tous descendent en ligne directe des compagnies coloniales.
+Leur héritage est direct : les REITs qui possèdent des milliers de logements a Montreal, les fonds de pension qui speculent sur l'immobilier, les multinationales minieres qui opèrent en Afrique - tous descendent en ligne directe des compagnies coloniales.
 
-## Étape 3 : Le controle financier (1945-present)
+## Étape 3 : Le contrôle financier (1945-présent)
 
 Après les independances des annees 1960, les anciennes colonies se sont retrouvees politiquement souveraines mais economiquement dependantes. Le FMI, cree en 1944, est devenu l'instrument de cette dependance.
 
-Michael Hudson (2024) : les Etats-Unis sont le seul pays avec un droit de veto au FMI. Les programmes d'ajustement structurel imposent : privatisation des services publics, ouverture des marches, reduction des depenses sociales. En echange de prets qui servent principalement a rembourser des dettes anterieures. Des pays officiellement independants dont les politiques économiques sont dictees par Washington. Colonialisme financier.
+Michael Hudson (2024) : les Etats-Unis sont le seul pays avec un droit de veto au FMI. Les programmes d'ajustement structurel imposent : privatisation des services publics, ouverture des marches, réduction des depenses sociales. En echange de prêts qui servent principalement a rembourser des dettes anterieures. Des pays officiellement independants dont les politiques économiques sont dictees par Washington. Colonialisme financier.
 
-SWIFT (Society for Worldwide Interbank Financial Telecommunication) est le système de messagerie bancaire internationale. Base en Belgique, de facto sous controle américain. Intellectual Finance (2024) : SWIFT as a Sword. Exclure un pays de SWIFT le coupe du système financier mondial en quelques heures - pas de missiles, pas de soldats, mais un siege économique.
+SWIFT (Society for Worldwide Interbank Financial Telecommunication) est le système de messagerie bancaire internationale. Base en Belgique, de facto sous contrôle américain. Intellectual Finance (2024) : SWIFT as a Sword. Exclure un pays de SWIFT le coupe du système financier mondial en quelques heures - pas de missiles, pas de soldats, mais un siege économique.
 
-Le dollar represente 60% des reserves mondiales. SOAS (2026) : limperialisme contemporain repose sur le couple capital productif internationalise + capital financier mondialise articule par le dollar comme monnaie mondialle.
+Le dollar représente 60% des reserves mondiales. SOAS (2026) : limperialisme contemporain repose sur le couple capital productif internationalise + capital financier mondialise articule par le dollar comme monnaie mondialle.
 
-## Étape 4 : Le prestige culturel (1900-present)
+## Étape 4 : Le prestige culturel (1900-présent)
 
-Le Nobel de litterature : Poetics (2023) demontre la scalar mediation - faire paraitre universel ce qui est occidentale. L'Academie suedoise a recompense 120 laureats : 95 europeens ou nord-américains, 25 du reste du monde. Mediation between Linguistic Hegemony (2022) : le Nobel est une incarnation de lhegemonie occidentale.
+Le Nobel de litterature : Poetics (2023) démontre la scalar mediation - faire paraître universel ce qui est occidentale. L'Academie suedoise a recompense 120 laureats : 95 europeens ou nord-américains, 25 du reste du monde. Mediation between Linguistic Hegemony (2022) : le Nobel est une incarnation de lhegemonie occidentale.
 
-Les Oscars : Cinematic Imperialism (2024). #OscarsSoWhite. Domination américaine et europeene. Les films non-occidentaux relegues a la categorie International Feature - un ghetto dore.
+Les Oscars : Cinematic Imperialism (2024). #OscarsSoWhite. Domination américaine et europeene. Les films non-occidentaux relegues a la catégorie International Feature - un ghetto dore.
 
-Le Goncourt et les prix litteraires francaise fonctionnent pareil : consecration parisienne de ce qui merite detre lu, exclusion de ce qui nentre pas dans le canon.
+Le Goncourt et les prix litteraires française fonctionnent pareil : consecration parisienne de ce qui merite detre lu, exclusion de ce qui nentre pas dans le canon.
 
-## Étape 5 : La capture reglementaire (1800-present)
+## Étape 5 : La capture reglementaire (1800-présent)
 
-Les ordres professionnels modernes (médecins, avocats, ingenieurs, architectes, comptables) sont les guildes d'aujourdhui. Même discours, même mecanisme. Le College des médecins protege les médecins contre la concurrence. Le Barreau defend le monopole de la representation legale. L'Ordre des ingenieurs garantit que seuls ceux qui ont paye le droit dentree peuvent construire des ponts. Ce n'est pas un proces d'intention - c'est le résultat structurel d'institutions dont la fonction originelle est la même que celle des guildes medievales : transformer un privilege en droit, un monopole en standard, une extraction en ethique.
+Les ordres professionnels modernes (médecins, avocats, ingenieurs, architectes, comptables) sont les guildes d'aujourdhui. Même discours, même mecanisme. Le College des médecins protège les médecins contre la concurrence. Le Barreau defend le monopole de la représentation legale. L'Ordre des ingenieurs garantit que seuls ceux qui ont paye le droit dentree peuvent construire des ponts. Ce n'est pas un proces d'intention - c'est le résultat structurel d'institutions dont la fonction originelle est la même que celle des guildes medievales : transformer un privilege en droit, un monopole en standard, une extraction en ethique.
 
 
 ## Cas detude : Haiti et le poids de la dette
 
 Haiti declare son independance en 1804 - première republique noire, issue d'une révolution d'esclaves. La France exige 150 millions de francs-or de reparations pour la perte de ses esclaves. Haiti paiera jusqu'en 1947.
 
-Le FMI a ensuite impose des programmes d'ajustement structurel : privatisation des entreprises publiques, ouverture du marche du riz aux importations américaines subventionnees (detruisant l'agriculture locale), reduction des depenses sociales. Résultat : Haiti est aujourd'hui le pays le plus pauvre de l'hemisphere occidental. Lindependance politique suivie d'une recolonisation financiere.
+Le FMI a ensuite impose des programmes d'ajustement structurel : privatisation des entreprises publiques, ouverture du marche du riz aux importations américaines subventionnees (detruisant l'agriculture locale), réduction des depenses sociales. Résultat : Haiti est aujourd'hui le pays le plus pauvre de l'hemisphere occidental. Lindependance politique suivie d'une recolonisation financiere.
 
 Ce schema s'est reproduit : Ghana (Nkrumah 1966), Chili (Allende 1973), Bresil, Argentine, Indonesie, Congo. Chaque fois : gouvernement elu tente des réformes independantes, FMI impose conditions impossibles, coup dEtat retablit l'ordre neocolonial.
 
@@ -5125,11 +5596,11 @@ Ce schema s'est reproduit : Ghana (Nkrumah 1966), Chili (Allende 1973), Bresil, 
 
 | Module | Contre quel mecanisme |
 |---|---|
-| Nationalisation | Retirer industries et services du controle financier étranger |
+| Nationalisation | Retirer industries et services du contrôle financier étranger |
 | CSGU | Salaire a vie rend les travailleurs independants des ajustements structurels |
 | Job Guarantee | LEtat employeur plutot que le marche dicte par Washington |
-| IRP | Taxer le capital plutot que dependre des prets du FMI |
-| Dépolitisation | Reduire linfluence des institutions de consecration et de capture |
+| IRP | Taxer le capital plutot que dependre des prêts du FMI |
+| Dépolitisation | Réduire linfluence des institutions de consecration et de capture |
 | Cooperatives | Remplacer guildes et ordres par des cooperatives de travailleurs |
 
 ## Ce que la gauche devrait faire
@@ -5145,11 +5616,11 @@ Ce schema s'est reproduit : Ghana (Nkrumah 1966), Chili (Allende 1973), Bresil, 
 
 Le capitalisme n'est pas passe de la violence a la legalite. Il a appris a rendre la violence legale. Les guildes, les compagnies coloniales, le FMI, les Oscars, les ordres professionnels - même mecanisme a travers les siecles : transformer le pillage en droit, le monopole en standard, la domination en prestige.
 
-La réponse n'est pas de réformer ces institutions. Une guilde réformée reste une guilde. Un FMI réforme reste un instrument de controle américain. Un Nobel réforme reste un outil de consecration occidentale.
+La réponse n'est pas de réformer ces institutions. Une guilde réformée reste une guilde. Un FMI réforme reste un instrument de contrôle américain. Un Nobel réforme reste un outil de consecration occidentale.
 
 La réponse est de construire des alternatives démocratiques, non-hierarchiques, qui servent le public plutot que de le capturer.
 
-> Le problème nest pas que le capitalisme soit violent. Le problem est quil a appris a faire passer la violence pour de la civilisation. La première étape pour le combatre est de reconnaitre chaque institution de pouvoir pour ce quelle est vraiment : une guilde medievale avec un compte Instagram.
+> Le problème nest pas que le capitalisme soit violent. Le problem est quil a appris a faire passer la violence pour de la civilisation. La première étape pour le combatre est de reconnaître chaque institution de pouvoir pour ce quelle est vraiment : une guilde medievale avec un compte Instagram.
 
 Sources : Ogilvie 2014, 2020; White Rose 2021; Michael Hudson 2024; SOAS WP 272; Poetics 2023; Cinematic Imperialism 2024; Cambridge RIS 2025; Intellectual Finance 2024.
 `,
@@ -5222,7 +5693,9 @@ Sources: Ogilvie 2014, 2020; White Rose 2021; Michael Hudson 2024; SOAS WP 272; 
   {
     id: "annihilation-nuance-capitalisme",
     title: "Pourquoi le capitalisme a besoin que vous pensiez en noir ou blanc",
+    titleEn: "Why capitalism needs you to think in black and white",
     excerpt: "64% des Américains pensent que les réseaux sociaux sont négatifs. La polarisation n'est pas naturelle - elle est fabriquée. Comment le capitalisme détruit la pensée dialectique.",
+    excerptEn: "64% of Americans think social media is negative. Polarization is not natural - it is manufactured. How capitalism destroys dialectical thinking.",
     date: "2026-09-10",
     category: "Société",
     slug: "annihilation-nuance-capitalisme-pensee-binaire",
@@ -5233,7 +5706,7 @@ Sources: Ogilvie 2014, 2020; White Rose 2021; Michael Hudson 2024; SOAS WP 272; 
 ## Hook
 64% des Américains pensent que les medias sociaux ont un effet négatif sur leur pays (Pew, 2024). La polarisation politique a atteint des niveaux qui menacent les institutions démocratiques. Et une étude de Nature Communications Psychology (2025) vient de confirmer ce que beaucoup soupconnaient : la polarisation est correlee aux distorsions cognitives - les mêmes mecanismes psychologiques que la depression et l'anxiete.
 
-Pensée binaire, absolutiste, noir ou blanc. Tu es avec nous ou contre nous. Tout problème complexe est reduit a deux options. Toute nuance est une trahison.
+Pensée binaire, absolutiste, noir ou blanc. Tu es avec nous ou contre nous. Tout problème complexe est réduit a deux options. Toute nuance est une trahison.
 
 Qui profite de cette destruction de la pensée dialectique? Le capitalisme. Parce qu'une population qui pense en noir ou blanc est une population qui ne peut pas imaginer une alternative systemique.
 
@@ -5261,19 +5734,19 @@ Herman & Chomsky (Manufacturing Consent, 1988) ont formalise le modele de propag
 
 ## Mythe 5 : La nuance, c'est du centrisme mou
 
-La pensée dialectique n'est pas le compromis. C'est la capacite a tenir deux vérités contradictoires simultanement. IADR White Paper : la pensée dialectique reconnait la contradiction comme inherente a la réalité sociale - elle ne cherche pas a la resoudre en synthese forcee. Le capitalisme combat cette pensée parce qu'elle est la condition nécessaire pour imaginer un autre système.
+La pensée dialectique n'est pas le compromis. C'est la capacite a tenir deux vérités contradictoires simultanement. IADR White Paper : la pensée dialectique reconnaît la contradiction comme inherente a la réalité sociale - elle ne cherche pas a la résoudre en synthese forcee. Le capitalisme combat cette pensée parce qu'elle est la condition nécessaire pour imaginer un autre système.
 
 ## Mecanismes de destruction
 
 1. Algorithmes emotionnels : amplifient le contenu activant (colere > tristesse > joie > nuance)
-2. Fausse symetrie : tout sujet est presente avec deux cotes egaux, même quand l'un est factuellement faux
+2. Fausse symetrie : tout sujet est présente avec deux cotes egaux, même quand l'un est factuellement faux
 3. Individualisation : tout problème systemique est reformule comme defaut individuel
-4. Acceleration : le flux constant empeche la reflexion. Pas le temps de nuancer - le prochain outrage arrive.
+4. Acceleration : le flux constant empêche la reflexion. Pas le temps de nuancer - le prochain outrage arrive.
 
 ## Comment la gauche doit repondre
 
-1. Enseigner la dialectique des lecole : Finlande integre la litteratie mediatique. Aller plus loin : dialectique comme matiere scolaire.
-2. Plateformes publiques sans algorithme de retention : algorithme transparent, regle par l'intérêt public.
+1. Enseigner la dialectique des lecole : Finlande integre la litteratie mediatique. Aller plus loin : dialectique comme matière scolaire.
+2. Plateformes publiques sans algorithme de retention : algorithme transparent, règle par l'intérêt public.
 3. Rehabiliter la contradiction : les medias de gauche doivent montrer les desaccords internes comme une force, pas une faiblesse.
 4. Slow media : subventionner le journalisme long, nuance, investigatif.
 
@@ -5912,9 +6385,9 @@ Le capitalisme n'est pas la nature. C'est une parenthèse. Et la parenthèse peu
 
 1. Mani, Mullainathan, Shafir & Zhao (2013). *Poverty Impedes Cognitive Function*. Science, 341(6149), 976-980. doi:10.1126/science.1238041
 2. Mullainathan & Shafir (2013). *Scarcity: Why Having Too Little Means So Much*. Times Books. ISBN: 978-0805092646
-3. Shah, Mullainathan & Shafir (2012). *Some Consequences of Having Too Little*. Science, 338(6107), 682-685. doi:10.1126/science.1222426
-4. Kropotkine, Pierre (1902). *L'Entraide : un facteur d'évolution*. Traduction française, Hachette. Édition originale anglaise : *Mutual Aid: A Factor of Evolution*, Heinemann.
-5. Dugatkin, Lee Alan (2011). *The Prince of Evolution: Peter Kropotkin's Adventures in Science and Politics*. Scientific American.
+3. Shah, Mullainathan & Shafir (2012). *Some Conséquences of Having Too Little*. Science, 338(6107), 682-685. doi:10.1126/science.1222426
+4. Kropotkine, Pierre (1902). *L'Entraide : un facteur d'évolution*. Traduction française, Hachette. Édition originale anglaise : *Mutual Aid: A Factor of Évolution*, Heinemann.
+5. Dugatkin, Lee Alan (2011). *The Prince of Évolution: Peter Kropotkin's Adventures in Science and Politics*. Scientific American.
 6. Eisenberg & Nelson (2002). *Public vs. Proprietary Science: A Fruitful Tension?* Daedalus, 131(2), 89-101.
 7. Heller & Eisenberg (1998). *Can Patents Deter Innovation? The Anticommons in Biomedical Research*. Science, 280(5364), 698-701. doi:10.1126/science.280.5364.698
 8. Editorial (2022). *Scarcity, Régulation, and the Abundance Society*. Frontiers in Research Metrics and Analytics, 7. doi:10.3389/frma.2022.1104460
@@ -6687,7 +7160,7 @@ Both can be true at the same time. That's exactly the problem.
     id: "exposition-budget-neologisme-familier",
     title: "Le dollar d'exposition : quand inventer un terme et quand en emprunter un",
     titleEn: "The Dollar of Exposition: When to Invent a Term and When to Borrow One",
-    excerpt: "Chaque oeuvre a un budget limite d'attention et de croyance. Un terme familier est reconnu mais porte un bagage ; un terme neuf est original mais coute a expliquer. Comment depenser ce budget sans bruler l'oeuvre.",
+    excerpt: "Chaque œuvre a un budget limité d'attention et de croyance. Un terme familier est reconnu mais porte un bagage ; un terme neuf est original mais coûte à expliquer. Comment dépenser ce budget sans brûler l'œuvre.",
     excerptEn: "Every work has a limited budget of attention and belief. A familiar term is recognized but carries baggage; a new term is original but costs explanation. How to spend that budget without burning the work.",
     date: "2026-09-14",
     category: "Création & Méthode",
@@ -6716,7 +7189,7 @@ Vous ne pouvez pas dépenser zéro : expliquer l'inconnu est inévitable. Le dan
 ### Ce que le dépassement donne, concrètement
 
 - **En littérature** : une œuvre qui lit comme une page Wikipédia. Le lecteur mémorise, mais il ne ressent plus rien.
-- **En jeu** : un mur de tutoriels qui tue le fun. Le joueur apprend, mais il ne joue plus.
+- **En jeu** : un mûr de tutoriels qui tue le fun. Le joueur apprend, mais il ne joue plus.
 
 ## La charge cognitive est réelle - et minuscule
 
