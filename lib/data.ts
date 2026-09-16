@@ -8722,6 +8722,203 @@ Our simulator models the nationalization of natural resources (water, energy, la
 
 **Sources**: Marx, *Capital*, vol. I, ch. 26-27 (primitive accumulation and enclosure) · Polanyi, *The Great Transformation* (1944) · Harvey, *The New Imperialism* (2003, accumulation by dispossession) · Federici, *Caliban and the Witch* (2004) · Ostrom, *Governing the Commons* (1990, Nobel 2009) · Jaffee, *A More Perfect Commodity* (bottled water) · Euronews, *Danone accused of drying up water tables in Volvic* (2023) · The Guardian, *The fight to stop Nestle from taking America's water* · Murdock, *De Beers cartel* (US v. De Beers, 1948) · General Mining Law of 1872 (govinfo.gov) · *The Indians Must Yield: Homestead Act and the displacement of Native peoples* (GHI) · Outer Space Treaty (1967) · Artemis Accords (NASA, 2020) · US Space Act (2015) · Newell & Paterson, *Climate Capitalism* · *Climate rent: a Marxist critique of the EU ETS* (2024) · Whanganui River / Te Awa Tupua (NZ, 2017) · Constitution of Ecuador (2008, rights of nature) · Cochabamba Water War (2000) · Via Campesina (seed sovereignty). `,
   },
+
+  {
+    id: "amour-prix-marche-neoliberalisme",
+    title: "L'amour au prix du marché : comment le néolibéralisme transforme nos relations intimes en échanges économiques",
+    titleEn: "Love at market price: how neoliberalism turns our intimate relationships into economic exchanges",
+    excerpt: "Sur Tinder, un profil se jauge en une fraction de seconde et se remplace comme un forfait. « Qu'est-ce que tu ramènes à la table ? » : la question résume comment le néolibéralisme a colonisé l'intime, transformé l'autre en consommable remplaçable, et fait de nous des « entrepreneurs de soi » en quête perpétuelle de valeur. Voici la machine, et les sociétés qui aiment autrement.",
+    excerptEn: "On Tinder, a profile is judged in a fraction of a second and replaced like a phone plan. 'What do you bring to the table?': the question sums up how neoliberalism colonized the intimate, turned the other into a replaceable consumable, and us into 'entrepreneurs of the self' in a perpetual quest for value. Here is the machine, and the societies that love differently.",
+    date: "2026-09-22",
+    category: "Démocratie & Société",
+    slug: "amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques",
+    content: `Sur Tinder, un profil se jauge en une fraction de seconde, se « swipe » à gauche ou à droite, et se remplace comme un forfait mobile. Aux États-Unis, c'est désormais par une application que se forment près de **40 % des couples hétérosexuels** - et la question qui revient partout, dans les podcasts comme dans les dîners, est la même : « Qu'est-ce que tu ramènes à la table ? »
+
+Cette question n'a rien d'anodin. Elle est le symptôme exact de ce que la sociologue Eva Illouz appelle le **capitalisme émotionnel** : la colonisation de nos affects, de notre estime et de nos amours par la logique du marché. Cette note explique comment le néolibéralisme s'est immiscé dans l'intime - et ce que des sociétés organisées autrement nous apprennent sur la possibilité d'aimer hors du marché.
+
+## Le marché s'installe dans la chambre à coucher
+
+Le néolibéralisme n'est pas qu'une politique économique. C'est, comme l'a montré Wendy Brown, une **rationalité** qui « refaçonne tout et tout le monde à l'image de l'homo oeconomicus ». Son effet le plus insidieux n'est pas dans nos portefeuilles : il est dans la manière dont nous nous percevons nous-mêmes et les autres.
+
+Michel Foucault l'avait vu dès 1979 : le néolibéralisme ne produit pas des travailleurs, il produit des **« entrepreneurs de soi »**. Chacun·e devient une petite entreprise, avec un « capital humain » à faire fructifier, une « valeur » à maximiser, un « rendement » à optimiser. Et cette logique ne s'arrête pas à la porte de l'usine ou du bureau. Elle suit le·la salarié·e jusque dans sa vie amoureuse.
+
+Trois mécanismes font le pont entre le marché et l'intime :
+
+**1. La métaphore de l'échange.** On parle d'un·e partenaire comme d'un « investissement », d'une relation qui doit avoir un « retour », d'une personne qui « apporte » ou « n'apporte pas » de la valeur. Le vocabulaire comptable a remplacé le vocabulaire du soin.
+
+**2. Le marché du dating.** Les applications transforment la rencontre en marché : des profils comme des produits, un algorithme comme place boursière, un « swipe » comme ordre d'achat. Les chercheurs parlent de « marchandisation entrepreneuriale de l'amour » : chacun·e devient son propre produit, en concurrence avec des milliers d'autres.
+
+**3. Le soi remplaçable.** Le précariat, c'est aussi le sentiment d'être viré·e du jour au lendemain. Richard Sennett l'a documenté : le capitalisme flexible produit un « soi flexible », incapable de s'engager dans le long terme. Zygmunt Bauman l'a résumé d'une formule : l'**amour liquide**. Si tout est remplaçable - l'emploi, le logement, le forfait - pourquoi pas la personne qui partage votre lit ?
+
+## La peur de ne pas « en faire assez »
+
+C'est ici que le néolibéralisme rencontre le patriarcat, et l'aggrave.
+
+Le patriarcat a toujours poussé les femmes et les hommes à mesurer leur « valeur » - la jeunesse et la beauté pour les unes, le statut et la capacité à « subvenir » pour les autres. Mais le néolibéralisme ajoute une couche supplémentaire : le sentiment d'être **perpétuellement remplaçable**, et donc l'obligation d'**en faire toujours plus**, sur des critères que personne ne définit jamais clairement.
+
+Car - et c'est le point - **personne ne naît avec le mode d'emploi.** Les sociétés traditionnelles fournissaient des rôles, des rites, des évidences : on savait ce qu'« être un bon mari », « une bonne épouse », « une bonne fille » voulait dire, parce que la communauté le disait. Le néolibéralisme a dissous ces cadres (c'est une partie de sa promesse de liberté), mais il n'a rien mis à la place - sauf le marché.
+
+Et le marché, lui, ne donne pas de mode d'emploi. Il donne de l'**anxiété**, puis il vend la solution : des « coachs en séduction », des « experts » de la « valeur », des gourous qui prétendent avoir décodé « les règles du jeu ». Ceux-là se convainquent d'avoir compris, et tentent d'imposer aux autres des règles - « un homme doit gagner X », « une femme doit se préserver » - qui ne sont rien d'autre que la logique du marché déguisée en sagesse. Ils donnent un sens à leur propre angoisse en la transformant en système, et en l'exportant.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « L'amour a toujours été un marché »
+
+**Ce qu'on nous dit** : les relations ont toujours été des échanges intéressés (dot, mariages arrangés). Rien de nouveau.
+
+**La réalité** : la dot et le mariage arrangé relevaient de la **parenté** et du **collectif** - deux familles qui s'allient, une communauté qui régule. Le marché du dating, lui, atomise : c'est **l'individu seul**, face à un algorithme, qui doit se « vendre ». L'anthropologue David Graeber distingue l'« économie humaine » (qui réorganise les relations entre personnes) de l'« économie de marché » (qui alloue des marchandises). Le drame, c'est d'avoir fait basculer l'amour de la première dans la seconde.
+
+### Mythe 2 : « L'égoïsme rationnel, c'est la nature humaine »
+
+**Ce qu'on nous dit** : l'homo oeconomicus - calculateur, maximisateur - est la vérité de l'être humain.
+
+**La réalité** : l'homo oeconomicus est une **construction historique récente**, pas une vérité anthropologique. Graeber rappelle que nous pratiquons tous les jours un « communisme ordinaire » : tenir la porte, aider un·e inconnu·e, partager sans compter. C'est la base de toute vie sociale. Le marché ne révèle pas notre nature - il l'**éduque** à l'échange.
+
+### Mythe 3 : « Plus de choix, c'est mieux »
+
+**Ce qu'on nous dit** : les applications élargissent le choix, donc améliorent nos chances.
+
+**La réalité** : la recherche sur le dating en ligne montre que le « marché » produit de l'**incertitude**, pas de la liberté. Le swipe infini fabrique la sensation que quelqu'un de « mieux » attend au prochain coup - et donc que la personne présente est toujours **remplaçable**. C'est l'économie de l'attention, appliquée aux corps.
+
+### Mythe 4 : « Il faut savoir ce qu'on vaut, et ne pas se brader »
+
+**Ce qu'on nous dit** : connaître sa « valeur », « ne pas s'installer », « monter en gamme ».
+
+**La réalité** : ce discours est la **marchandisation de soi** intériorisée. Il réduit la personne à un produit à « positionner » sur un marché. Or, une relation n'est pas un placement : c'est une entité qui se **construit**, après avoir été **choisie** pour de bonnes raisons - éthiques, morales, culturelles - et pas parce que l'autre « ramène de la valeur ».
+
+## Des sociétés qui aiment autrement
+
+Le néolibéralisme se présente comme une fatalité. L'anthropologie dit le contraire. Voici trois contre-exemples.
+
+**Les Mosuo de Chine (les « Na »).** Aux abords du lac Lugu, une société matrilinéaire vit sans mariage : les « mariages ambulants » (*zouhun*). Les femmes choisissent librement leurs amant·es, sans contrat, sans obligation, sans que le statut ou l'argent n'entre en jeu. Les hommes ne « courtisent » pas avec leurs ressources ; les femmes n'attendent pas d'engagement économique. Pourquoi ça marche ? Parce que la **survie économique ne passe pas par le couple** : la maison est matrilinéaire, dirigée par la grand-mère, et les enfants sont élevés par la famille maternelle. La relation amoureuse est libre précisément parce qu'elle n'est pas une transaction économique.
+
+**Les économies du don.** Marcel Mauss l'a montré en 1925 : dans beaucoup de sociétés, l'échange n'est pas un marché, c'est un **cycle de dons et de contre-dons** qui tisse des liens. Graeber en tire la leçon : les « économies humaines » existent pour **réorganiser les relations entre personnes**, pas pour allouer des marchandises. Là où nous disons « qu'est-ce que tu ramènes à la table ? », d'autres sociétés demandent « qu'est-ce que nous nous devons l'un·e à l'autre ? ».
+
+**Le modèle nordique.** Les sociétés les plus « dé-marchandisées » (où la santé, l'éducation, le logement ne dépendent pas du marché) sont aussi celles où le couple est le moins une nécessité économique. Quand on peut vivre dignement sans s'accrocher à un·e partenaire pour sa survie, on choisit l'autre pour ce qu'iel est, pas pour ce qu'iel « apporte ». C'est la leçon politique de Gøsta Esping-Andersen sur la « dé-marchandisation » : plus on sort la vie du marché, plus l'amour redevient libre.
+
+Le point commun des trois exemples : **la place et l'importance qu'on donne aux individus ne dépendent pas de leur « métier » ou de leur « valeur » marchande.** Chez les Mosuo, on est une fille, une sœur, une mère - des identités **relationnelles**, pas des postes. Dans les économies du don, on existe par ce qu'on **donne**, pas par ce qu'on **vaut**. Chez nous, la première question d'un dîner est « tu fais quoi dans la vie ? » - c'est-à-dire : « quelle est ta valeur marchande ? ».
+
+## La stratégie communiste : désenclaver l'amour du marché
+
+Un programme matérialiste répond, là encore, point par point :
+
+**1. Contre la marchandisation du soi → la dé-marchandisation de la vie.** Un salaire à vie (ce que notre simulateur appelle le CSGU) découple la survie de la valeur marchande. Quand personne n'a besoin de « ramener de la valeur » pour manger, se loger ou se soigner, l'amour cesse d'être une stratégie de survie. C'est la condition matérielle de la liberté affective.
+
+**2. Contre la peur d'être remplaçable → la sécurité.** La précarité affective est la doublure de la précarité économique. Garantir le logement, le revenu et le soin, c'est garantir qu'on peut s'engager sans terreur. Sennett l'a montré : sans « long terme », il n'y a pas de lien durable.
+
+**3. Contre le marché du dating → des lieux de rencontre non marchands.** Reprendre la ville : bibliothèques, fêtes de quartier, coopératives, lieux associatifs, clubs sportifs populaires. Là où la rencontre est gratuite et collective, l'algorithme n'a pas prise.
+
+**4. Contre les « règles du jeu » → la contre-hégémonie des affects.** Dénoncer les gourous de la « valeur » pour ce qu'ils sont : des vendeurs d'anxiété. Et proposer une autre grammaire : le soin, la réciprocité, la construction commune - le « communisme ordinaire » de Graeber comme horizon.
+
+**5. Contre l'homo oeconomicus → une éthique relationnelle.** Réhabiliter l'idée qu'une relation est une **entité vivante** qui se travaille et se construit, choisie pour de bonnes raisons - pas un produit qu'on évalue, qu'on garde tant qu'il « rapporte », et qu'on jette quand il « défaille ». C'est le sens d'une politique qui met le care, et non le profit, au centre.
+
+L'enjeu n'est pas de « mieux aimer » individuellement. C'est de comprendre que la manière dont nous aimons est **déterminée par la manière dont nous produisons et échangeons**. Tant que la survie passera par le marché, le marché colonisera nos cœurs. Le dé-marchandiser, c'est libérer l'amour.
+
+## Explorez dans le simulateur
+
+Le module CSGU (salaire à vie) de notre simulateur modélise précisément ce découplage : une économie où personne ne dépend de sa « valeur marchande » pour vivre. Activez-le et observez ce que devient une société où l'on choisit l'autre pour ce qu'iel est.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> On ne se brade pas sur un marché. On se choisit, et on se construit.
+
+---
+
+**Sources** : Illouz, *Cold Intimacies: The Making of Emotional Capitalism* (2007) · Illouz, *Why Love Hurts* (2012) · Illouz, *The End of Love: A Sociology of Negative Relations* (2019) · Brown, *Undoing the Demos* (2015) · Foucault, *Naissance de la biopolitique* (1979, « entrepreneurs d'eux-mêmes ») · Sennett, *The Corrosion of Character* (1998) · Bauman, *Liquid Love* (2003) · Mauss, *Essai sur le don* (1925) · Graeber, *On the Moral Grounds of Economic Relations* et *Debt* (2011, « communisme ordinaire ») · Rosenfeld, Thomas & Hausen, *Disintermediating your friends* (2019, rencontres en ligne) · Bandinelli & Gandini, *Dating Apps: The Uncertainty of Marketised Love* (SAGE) · David & Cambre, *Screened Intimacies: Tinder and the Swipe Logic* (SAGE) · *Bye bye romance, welcome reputation* (2023) · Mosuo / « mariages ambulants » (BBC Travel, Irish Times, Frontiers in Psychology) · Esping-Andersen, *The Three Worlds of Welfare Capitalism* (1990, dé-marchandisation) · Hochschild, *The Managed Heart* (1983) · Fraser, *Contradictions of Capital and Care* (2016). `,
+    contentEn: `On Tinder, a profile is judged in a fraction of a second, swiped left or right, and replaced like a phone plan. In the United States, nearly **40% of heterosexual couples** now meet through an app - and the question that keeps coming back, in podcasts and at dinners alike, is the same: "What do you bring to the table?"
+
+That question is far from innocent. It is the exact symptom of what sociologist Eva Illouz calls **emotional capitalism**: the colonization of our affects, our self-esteem, and our loves by the logic of the market. This note explains how neoliberalism crept into the intimate - and what societies organized differently teach us about the possibility of loving outside the market.
+
+## The market moves into the bedroom
+
+Neoliberalism is not just an economic policy. It is, as Wendy Brown showed, a **rationality** that "remakes everything and everyone in the image of homo oeconomicus". Its most insidious effect is not in our wallets: it is in how we perceive ourselves and others.
+
+Michel Foucault saw it as early as 1979: neoliberalism does not produce workers, it produces **"entrepreneurs of the self"**. Each of us becomes a small business, with "human capital" to grow, a "value" to maximize, a "return" to optimize. And this logic does not stop at the factory gate or the office door. It follows the worker into their love life.
+
+Three mechanisms bridge the market and the intimate:
+
+**1. The metaphor of exchange.** We speak of a partner as an "investment", of a relationship that must yield a "return", of a person who "brings" or "doesn't bring" value. Accounting vocabulary has replaced the vocabulary of care.
+
+**2. The dating market.** Apps turn meeting into a market: profiles as products, an algorithm as a stock exchange, a "swipe" as a buy order. Researchers speak of the "entrepreneurial marketization of love": each of us becomes our own product, competing with thousands of others.
+
+**3. The replaceable self.** Precarity is also the feeling of being fired overnight. Richard Sennett documented it: flexible capitalism produces a "flexible self", unable to commit to the long term. Zygmunt Bauman summed it up in one phrase: **liquid love**. If everything is replaceable - the job, the flat, the phone plan - why not the person sharing your bed?
+
+## The fear of never doing "enough"
+
+This is where neoliberalism meets patriarchy, and makes it worse.
+
+Patriarchy has always pushed women and men to measure their "value" - youth and beauty for some, status and the ability to "provide" for others. But neoliberalism adds another layer: the feeling of being **perpetually replaceable**, and thus the obligation to **always do more**, on criteria that no one ever clearly defines.
+
+Because - and this is the point - **no one is born with the instruction manual.** Traditional societies provided roles, rites, certainties: you knew what "being a good husband", "a good wife", "a good daughter" meant, because the community said so. Neoliberalism dissolved these frames (that was part of its promise of freedom), but it put nothing in their place - except the market.
+
+And the market gives no instruction manual. It gives **anxiety**, then sells the solution: "dating coaches", "value" experts, gurus who claim to have decoded "the rules of the game". They convince themselves they have understood, and try to impose rules on others - "a man must earn X", "a woman must preserve herself" - which are nothing but market logic dressed up as wisdom. They give meaning to their own anguish by turning it into a system, and exporting it.
+
+## What they tell us / The reality
+
+### Myth 1: "Love has always been a market"
+
+**What they tell us**: relationships have always been self-interested exchanges (dowries, arranged marriages). Nothing new.
+
+**The reality**: dowry and arranged marriage belonged to **kinship** and the **collective** - two families allying, a community regulating. The dating market atomizes: it is the **individual alone**, facing an algorithm, who must "sell" themselves. Anthropologist David Graeber distinguishes the "human economy" (which reorganizes relations between people) from the "market economy" (which allocates commodities). The tragedy is having pushed love from the first into the second.
+
+### Myth 2: "Rational selfishness is human nature"
+
+**What they tell us**: homo oeconomicus - calculating, maximizing - is the truth of the human being.
+
+**The reality**: homo oeconomicus is a **recent historical construct**, not an anthropological truth. Graeber reminds us that we practise "everyday communism" daily: holding doors, helping a stranger, sharing without counting. It is the baseline of all social life. The market does not reveal our nature - it **educates** us into exchange.
+
+### Myth 3: "More choice is better"
+
+**What they tell us**: apps widen choice, so they improve our chances.
+
+**The reality**: research on online dating shows the "market" produces **uncertainty**, not freedom. Infinite swiping manufactures the feeling that someone "better" awaits on the next swipe - and thus that the present person is always **replaceable**. It is the attention economy, applied to bodies.
+
+### Myth 4: "You must know your worth, and not sell yourself short"
+
+**What they tell us**: know your "value", "don't settle", "trade up".
+
+**The reality**: this discourse is **self-commodification**, internalized. It reduces the person to a product to be "positioned" on a market. But a relationship is not an investment: it is an entity that is **built**, after being **chosen** for good reasons - ethical, moral, cultural - and not because the other "brings value".
+
+## Societies that love differently
+
+Neoliberalism presents itself as a fatality. Anthropology says otherwise. Three counter-examples.
+
+**The Mosuo of China (the "Na").** On the shores of Lugu Lake, a matrilineal society lives without marriage: "walking marriages" (*zouhun*). Women freely choose their lovers, without contract, without obligation, without status or money entering the picture. Men do not "court" with their resources; women expect no economic commitment. Why does it work? Because **economic survival does not run through the couple**: the household is matrilineal, headed by the grandmother, and children are raised by the maternal family. The love relationship is free precisely because it is not an economic transaction.
+
+**Gift economies.** Marcel Mauss showed in 1925: in many societies, exchange is not a market, it is a **cycle of gifts and counter-gifts** that weaves bonds. Graeber draws the lesson: "human economies" exist to **reorganize relations between people**, not to allocate commodities. Where we say "what do you bring to the table?", other societies ask "what do we owe one another?".
+
+**The Nordic model.** The most "decommodified" societies (where health, education, housing do not depend on the market) are also those where the couple is least an economic necessity. When you can live with dignity without clinging to a partner for survival, you choose the other for who they are, not for what they "bring". This is Gosta Esping-Andersen's political lesson on "decommodification": the more we take life out of the market, the freer love becomes.
+
+The common thread of the three examples: **the place and importance given to individuals does not depend on their "trade" or their market "value".** Among the Mosuo, you are a daughter, a sister, a mother - **relational** identities, not job titles. In gift economies, you exist by what you **give**, not by what you are **worth**. Among us, the first question at a dinner is "what do you do?" - that is: "what is your market value?".
+
+## The communist strategy: disentangle love from the market
+
+A materialist program answers, point by point:
+
+**1. Against the commodification of the self -> decommodification of life.** A lifetime wage (what our simulator calls the CSGU) decouples survival from market value. When no one needs to "bring value" to eat, to be housed, or to be cared for, love ceases to be a survival strategy. It is the material condition of emotional freedom.
+
+**2. Against the fear of being replaceable -> security.** Emotional precarity is the lining of economic precarity. Guaranteeing housing, income, and care means guaranteeing that one can commit without terror. Sennett showed it: without the "long term", there is no durable bond.
+
+**3. Against the dating market -> non-market meeting places.** Take back the city: libraries, neighbourhood parties, cooperatives, community spaces, popular sports clubs. Where meeting is free and collective, the algorithm has no grip.
+
+**4. Against the "rules of the game" -> the counter-hegemony of affects.** Denounce the "value" gurus for what they are: anxiety merchants. And propose another grammar: care, reciprocity, common construction - Graeber's "everyday communism" as horizon.
+
+**5. Against homo oeconomicus -> a relational ethics.** Rehabilitate the idea that a relationship is a **living entity** that is worked on and built, chosen for good reasons - not a product to be evaluated, kept while it "pays", and discarded when it "fails". This is the meaning of a politics that puts care, not profit, at the centre.
+
+The stakes are not to "love better" individually. It is to understand that the way we love is **determined by the way we produce and exchange**. As long as survival runs through the market, the market will colonize our hearts. To decommodify it is to set love free.
+
+## Explore in the simulator
+
+The CSGU (lifetime wage) module of our simulator models precisely this decoupling: an economy where no one depends on their "market value" to live. Activate it and see what a society becomes where you choose the other for who they are.
+
+👉 **[Open the simulator](/simulator)**
+
+> You don't sell yourself short on a market. You choose each other, and you build.
+
+---
+
+**Sources**: Illouz, *Cold Intimacies: The Making of Emotional Capitalism* (2007) · Illouz, *Why Love Hurts* (2012) · Illouz, *The End of Love: A Sociology of Negative Relations* (2019) · Brown, *Undoing the Demos* (2015) · Foucault, *The Birth of Biopolitics* (1979, "entrepreneurs of themselves") · Sennett, *The Corrosion of Character* (1998) · Bauman, *Liquid Love* (2003) · Mauss, *The Gift* (1925) · Graeber, *On the Moral Grounds of Economic Relations* and *Debt* (2011, "everyday communism") · Rosenfeld, Thomas & Hausen, *Disintermediating your friends* (2019, online dating) · Bandinelli & Gandini, *Dating Apps: The Uncertainty of Marketised Love* (SAGE) · David & Cambre, *Screened Intimacies: Tinder and the Swipe Logic* (SAGE) · *Bye bye romance, welcome reputation* (2023) · Mosuo / "walking marriages" (BBC Travel, Irish Times, Frontiers in Psychology) · Esping-Andersen, *The Three Worlds of Welfare Capitalism* (1990, decommodification) · Hochschild, *The Managed Heart* (1983) · Fraser, *Contradictions of Capital and Care* (2016). `,
+  },
 ];
 
 const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(
