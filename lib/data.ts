@@ -7625,6 +7625,8 @@ Frantz Fanon, médecin psychiatre martiniquais devenu penseur de la révolution 
 
 Ensemble, ils forment une boussole : analyser chaque problème - logement, santé, écologie, travail - à la fois comme un rapport de classe ET comme un rapport colonial, et proposer des solutions qui s'attaquent aux deux.
 
+De ces quatre mots découle directement l'**anti-fascisme**. Le fascisme n'est pas un accident de l'histoire : c'est la réaction violente du capital en crise et de la colonialité contre tout mouvement d'émancipation - la mobilisation de la peur, du racisme et de la violence pour défendre l'ordre établi. On ne peut être marxiste, anti-impérialiste et décolonial sans être, logiquement, anti-fasciste. C'est pourquoi nous le nommons explicitement, même s'il n'est pas un cinquième pilier.
+
 ## 7. Ce que cela prône
 
 Cette position prône concrètement :
@@ -7654,6 +7656,7 @@ Comment ? Par la **praxis** : la théorie et l'action se corrigent mutuellement.
 - **Police et prisons** : la justice réparatrice et les alternatives à la police.
 - **Immigration** : personne n'est illégal ; les frontières trient la main-d'œuvre au profit des employeurs.
 - **Guerre et impérialisme** : contre les guerres impériales, solidarité avec la Palestine et les peuples occupés.
+- **Fascisme et extrême droite** : l'anti-fascisme comme conséquence logique - des Brigades internationales (Espagne, 1936-1939) à la Résistance, jusqu'aux luttes contemporaines contre la montée de l'extrême droite.
 - **Nations autochtones** : la souveraineté, la terre, la restitution.
 - **Agriculture** : la souveraineté alimentaire et l'agroécologie, contre l'agro-industrie.
 
@@ -7733,6 +7736,8 @@ To be decolonial is to refuse to believe that decolonization ended in 1960 with 
 
 Together they form a compass: analyse every problem - housing, health, ecology, work - both as a class relation AND as a colonial relation, and propose solutions that attack both.
 
+Anti-fascism follows directly from these four words. Fascism is not an accident of history: it is the violent reaction of capital in crisis and of coloniality against any movement of emancipation - the mobilization of fear, racism and violence to defend the established order. One cannot be Marxist, anti-imperialist and decolonial without being, logically, anti-fascist. This is why we name it explicitly, even though it is not a fifth pillar.
+
 ## 7. What it advocates
 
 This position concretely advocates:
@@ -7762,6 +7767,7 @@ How? Through **praxis**: theory and action correct each other. We analyse, we ac
 - **Police and prisons**: restorative justice and alternatives to police.
 - **Immigration**: no one is illegal; borders sort labour for the benefit of employers.
 - **War and imperialism**: against imperial wars, solidarity with Palestine and occupied peoples.
+- **Fascism and the far right**: anti-fascism as a logical consequence - from the International Brigades (Spain, 1936-1939) to the Resistance, to today's struggles against the rise of the far right.
 - **Indigenous nations**: sovereignty, land, restitution.
 - **Agriculture**: food sovereignty and agroecology, against agro-industry.
 
