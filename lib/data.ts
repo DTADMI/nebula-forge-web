@@ -9996,6 +9996,169 @@ The "health" module and "nationalization of services", in our simulator, model a
 
 **Sources**: *Does Private Equity Investment in Healthcare Benefit Patients? Evidence from Nursing Homes* (SSRN, +11% mortality) · CBS News, *As investors pour in, for-profit nursing homes leave some seniors in need* · KFF Health News / NPR, *Real Estate Investors Profit From Long-Term Care While Residents Languish* · *Bodies in the Beds: REITs, Private Equity, and Nursing Homes* (Georgia State Law Review) · Buurtzorg (The Conversation, Springer, buurtzorg.com) · *Intergenerational Housing: The Case of Humanitas Netherlands* (J. of Housing for the Elderly) · Hochschild, *Global Woman* (2002, care chains) · Fraser, *Contradictions of Capital and Care* (2016). `,
   },
+
+  {
+    id: "avant-capitalisme-archeologie-du-possible-economie-morale",
+    title: "Et avant le capitalisme ? L'archéologie du possible",
+    titleEn: "And before capitalism? An archaeology of the possible",
+    excerpt: "Y avait-il des sans-abri avant le capitalisme ? Comment gérait-on les incendies, les famines, les dettes, la santé, l'accueil des étrangers ? Poser ces questions, honnêtement, c'est prouver que notre économie n'est pas une fatalité. Voici la méthode, ses garde-fous, et ses réponses.",
+    excerptEn: "Were there homeless people before capitalism? How did societies handle fires, famines, debts, health, the welcoming of strangers? Asking these questions honestly proves our economy is not a fatality. Here is the method, its guardrails, and its answers.",
+    date: "2026-09-28",
+    category: "Philosophie politique",
+    slug: "avant-capitalisme-archeologie-du-possible-economie-morale",
+    content: `« Il est plus facile d'imaginer la fin du monde que la fin du capitalisme », écrivait Mark Fisher. Cette phrase, notre blog la combat note après note. Mais il nous manquait un outil. En voici un : une **archéologie du possible** - l'examen honnête de ce que les sociétés d'avant le capitalisme savaient faire, pour nous rappeler que notre arrangement économique n'est ni naturel, ni éternel, ni le seul possible.
+
+Cette note explicite une méthode que nous utilisons déjà, en filigrane, dans nos textes sur [le soin](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin), [l'amitié](/blog/amitie-relation-democratique-neoliberalisme) ou [les communs](/blog/enclosure-communs-vol-revente-legislation). Elle la nomme, en pose les garde-fous, et l'applique systématiquement.
+
+## La méthode, et ses deux pièges
+
+Le raisonnement part d'une image : un groupement humain des premiers temps - pas « primitif », mais **initial** - un village de taille petite ou moyenne, où chacun connaît ses voisins et compte sur elleux pour survivre : accoucher, bâtir une maison, éteindre un incendie.
+
+Cette image est utile, mais elle tend deux pièges, et il faut les nommer pour les éviter :
+
+1. **Le sophisme naturaliste** : « ce qui a existé est donc bon ». Faux. Une pratique ancienne n'est pas justifiée par son ancienneté. L'esclavage, la guerre et l'oppression des femmes sont très anciens - ils n'en sont pas moins injustes.
+2. **La nostalgie** (« c'était mieux avant ») : faux également. Ces sociétés n'étaient pas des paradis. Elles avaient leurs hiérarchies, leurs violences, leurs exclusions, leurs vendettas.
+
+Alors, à quoi sert l'image ? À une seule chose, mais essentielle : **défataliser le présent.** Si ces sociétés organisaient différemment la dette, la terre, le soin, la santé, l'accueil des étrangers - alors nos arrangements actuels ne « coulent pas de source ». Ils ont été **inventés**, souvent **imposés**, et peuvent donc être **défaits**. L'analogie n'est pas une recette à copier. C'est une preuve de contingence - un levier pour imaginer autre chose.
+
+## L'intuition juste : la confiance comme première monnaie
+
+Au cœur de l'analogie, il y a une intuition, et elle est **correcte** : dans un petit groupe où chacun dépend des autres, la **confiance** est la ressource la plus précieuse - et elle ne s'achète pas.
+
+L'anthropologie le confirme. Marcel Mauss l'a montré en 1925 : dans les sociétés sans État ni marché, l'échange n'est pas un commerce, c'est un **cycle de dons et de contre-dons** qui tisse des liens. David Graeber en a tiré le concept d'« économies humaines » : des économies dont le but est de **réorganiser les relations entre personnes**, pas d'allouer des marchandises. Et Elinor Ostrom (Nobel 2009) a documenté des milliers de communs gérés durablement pendant des siècles par la **réputation** et la **réciprocité** - sans propriété privée ni État.
+
+La confiance, là-dedans, se construit par ce que les biologistes appellent des « signaux coûteux » : des gestes qui coûtent quelque chose (du temps, du travail, des dons) et qui signalent donc un engagement sincère. Les traditions, les rites, les fêtes communes - tout cela n'est pas « décoratif » : c'est de la **technologie de la confiance**. Là où nous achetons la sécurité avec de l'argent, ces sociétés la fabriquaient avec du lien.
+
+## Le questionnaire : comment faisaient-ils ?
+
+Appliquons la méthode, honnêtement, question par question.
+
+**Les étrangers et les sans-abri.** Dans la Grèce antique, l'hospitalité (*xenia*) était une **obligation sacrée** : Zeus Xenios protégeait les étrangers, et « tous les étrangers et mendiants sont de Zeus ». L'hôte offrait nourriture, abri et protection - sans contrepartie immédiate. Le même réflexe existe dans le droit de l'hospitalité arabe, le droit coutumier anglais, ou l'accueil du voyageur chez les Inuits. Y avait-il des « sans-abri » ? Des marginaux, des exilés, des bannis - oui, toujours. Mais le **sans-abrisme de masse**, structural, permanent, est une invention moderne : il naît de l'enclosure, qui a expulsé les paysans de leurs terres, puis de l'urbanisation capitaliste. Hier, un étranger de passage était **hébergé**. Aujourd'hui, il est **abandonné**.
+
+**La santé et l'hôpital.** Les premiers vrais hôpitaux du monde furent les **bimaristans** du monde musulman (Bagdad, Damas, Le Caire, 8e-13e siècle) : des établissements **gratuits**, avec des médecins salariés et des écoles de médecine. En Europe, le soin des malades relevait des **hospices monastiques** et des Hôtels-Dieu - de la charité religieuse, c'est-à-dire une obligation communautaire. Dans les villages, la santé était l'affaire des **sages-femmes** et des guérisseuses, porteuses d'un savoir féminin collectif - jusqu'à ce que la chasse aux « sorcières » (Silvia Federici l'a montré) les persécute et transfère le savoir médical aux médecins masculins. La santé a donc été, des siècles durant, une **obligation morale et communautaire** - avant d'être une marchandise.
+
+**Les incendies et les accidents.** Éteindre le feu de la maison du voisin était une **obligation** : les « chaînes de seaux », la corvée d'assistance, les mutuelles d'entraide. Les sociétés de secours mutuels (18e-19e siècle) - l'ancêtre de la sécurité sociale - assuraient leurs membres contre la maladie, l'accident, le décès, par la **cotisation solidaire**, pas par le profit.
+
+**Les sécheresses et les famines.** E. P. Thompson a montré que les émeutes de la faim du 18e siècle n'étaient pas des explosions irrationnelles, mais l'application d'une **« économie morale »** : la conviction partagée que, en temps de disette, la communauté - et les riches - avaient l'**obligation** de nourrir les pauvres à un prix juste. James Scott a trouvé la même « éthique de subsistance » chez les paysans d'Asie du Sud-Est : le droit de ne pas mourir de faim prime sur le droit de propriété. Les greniers communs, les redistributions rituelles, les interdits de spéculer sur les grains - autant de garde-fous contre la famine, que le marché a depuis **détruits**.
+
+**Les prêts et les usuriers.** Pendant des millénaires, la dette a été encadrée par une idée simple : on ne prête pas pour s'enrichir sur la misère. Les taux d'intérêt étaient plafonnés, l'usure était interdite ou moralement condamnée, et - surtout - des **jubilés** annulaient périodiquement les dettes : la *shmita* hébraïque (remise des dettes tous les 7 ans), le jubilé (tous les 50 ans), les amnisties royales de Mésopotamie documentées par Michael Hudson et Graeber. L'idée qu'une dette est sacrée, imprescriptible et éternelle est une invention **moderne** - et récente.
+
+**Le soin des enfants, des aînés, et les funérailles.** Nous l'avons déjà raconté dans nos notes sur [la parentalité](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin) et [le grand âge](/blog/grand-age-marchandisation-soin-aines-neoliberalisme) : le soin était porté par la **communauté** - les tantes, les grands-mères, les voisines - avant d'être replié sur la famille, puis vendu. Les funérailles, elles, étaient des rites **collectifs** : la veillée, le deuil partagé, la communauté qui enterre les siens.
+
+**La terre et l'héritage.** La terre n'était pas une marchandise : c'était un **commun**, détenu collectivement (champs ouverts, pâturages communs, forêts communales). On en avait l'**usufruit**, pas la propriété. L'enclosure - la clôture des communs, à partir du 15e siècle - a transformé ce droit d'usage en propriété privée, et expulsé des millions de paysans. (Voir notre note sur [l'enclosure des communs](/blog/enclosure-communs-vol-revente-legislation).)
+
+**Les routes et les travaux.** Les grands travaux - routes, ponts, digues - étaient accomplis par la **corvée** : une obligation collective de travail, alternant avec des corvées royales (souvent tyranniques, il faut le dire). Mais l'idée que les infrastructures appartiennent à tous et se construisent en commun est, elle, très ancienne.
+
+## Ce qu'il ne faut PAS idéaliser
+
+Soyons honnêtes jusqu'au bout. Ces sociétés n'étaient pas meilleures. Elles étaient souvent **patriarcales, hiérarchiques, violentes, xénophobes** malgré l'hospitalité, esclavagistes, et leurs solidarités s'arrêtaient souvent aux frontières du clan. L'économie morale protégeait les « nôtres » - pas toujours les étrangers, pas toujours les femmes, jamais les esclaves.
+
+Le but de l'archéologie du possible n'est **pas** de revenir en arrière. C'est de briser l'illusion que le présent est une fatalité. Si la dette a pu être annulée, si la terre a pu être un commun, si le soin a pu être une obligation collective, si la santé a pu être gratuite - alors **rien de ce que le capitalisme présente comme « naturel » ne l'est.** Tout cela est un choix, et un choix peut être défait, et refait autrement.
+
+## La stratégie : reprendre les formes communales, sans leurs hiérarchies
+
+Un programme communiste n'est pas une « nostalgie du village ». C'est la reprise de ces **formes communales** - l'entraide, l'économie morale, le commun, la remise de dette, le soin collectif - **débarrassées de leurs hiérarchies**. Autrement dit :
+
+**1. La remise de dette** - des jubilés modernes (annulation des dettes étudiantes, médicales, de logement), comme le réclament les mouvements pour la justice de la dette.
+
+**2. Le commun** - sortir l'eau, la terre, le logement, la santé de la propriété privée, et les rendre à une gestion collective et démocratique.
+
+**3. L'économie morale** - rétablir le **droit à la subsistance** : un revenu inconditionnel (salaire à vie), un logement garanti, une santé gratuite - des droits, pas des marchandises.
+
+**4. La confiance comme infrastructure** - reconstruire des lieux de lien (tiers-lieux, fêtes, entraide) où la confiance se tisse, contre la solitude marchande.
+
+**5. Le soin communautaire** - re-socialiser le soin des enfants, des aînés et des malades (voir nos notes sur le soin et sur la [santé](/blog/capitalisme-sante-systeme-medical)).
+
+La leçon n'est pas « le passé était mieux ». C'est : **« le présent est un accident. D'autres mondes ont existé. Donc un autre monde est possible. »** Et c'est exactement ce qu'il faut se rappeler, quand imaginer la fin du capitalisme semble plus difficile que d'imaginer la fin du monde.
+
+## Explorez dans le simulateur
+
+Notre simulateur modélise précisément ces « formes communales » : revenu inconditionnel (CSGU), nationalisation des communs, remise de dette, budget participatif. Activez-les et observez ce que devient une société qui renoue avec l'économie morale - sans ses hiérarchies.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> On ne rêve pas du passé. On s'en sert pour prouver que le présent n'est pas une prison.
+
+---
+
+**Sources** : Fisher, *Capitalist Realism* (2009) · Mauss, *Essai sur le don* (1925) · Graeber, *Debt: The First 5000 Years* (2011) et *On the Moral Grounds of Economic Relations* (« économies humaines », « communisme ordinaire ») · Ostrom, *Governing the Commons* (1990, Nobel 2009) · Thompson, *The Moral Economy of the English Crowd* (Past & Present, 1971) · Scott, *The Moral Economy of the Peasant* (1976) · Hudson, *... and forgive them their debts* (jubilés, shmita) · *The law of hospitality* (HAU, 2012) · *Xenia* (hospitalité grecque, « tous les étrangers sont de Zeus ») · Federici, *Caliban et la sorcière* (2004, chasse aux guérisseuses) · *Bimaristan* (hôpitaux islamiques, 8e-13e siècle) · Foucault, *Naissance de la clinique* (1963) · Polanyi, *La Grande Transformation* (1944). `,
+    contentEn: `"It is easier to imagine the end of the world than the end of capitalism", wrote Mark Fisher. Our blog fights this sentence, note after note. But we were missing a tool. Here is one: an **archaeology of the possible** - an honest examination of what pre-capitalist societies knew how to do, to remind us that our economic arrangement is neither natural, nor eternal, nor the only possible one.
+
+This note makes explicit a method we already use, in filigree, in our pieces on [care](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin), [friendship](/blog/amitie-relation-democratique-neoliberalisme), and [the commons](/blog/enclosure-communs-vol-revente-legislation). It names it, sets its guardrails, and applies it systematically.
+
+## The method, and its two traps
+
+The reasoning starts from an image: a human grouping of the earliest times - not "primitive", but **initial** - a village, small or medium, where everyone knows their neighbours and relies on them to survive: giving birth, building a house, putting out a fire.
+
+This image is useful, but it sets two traps, and we must name them to avoid them:
+
+1. **The naturalistic fallacy**: "what existed is therefore good". False. An ancient practice is not justified by its age. Slavery, war, and the oppression of women are very old - they are no less unjust.
+2. **Nostalgia** ("it was better before"): also false. These societies were not paradises. They had their hierarchies, their violences, their exclusions, their vendettas.
+
+So what is the image for? One thing only, but essential: **defatalizing the present.** If these societies organized debt, land, care, health, and the welcoming of strangers differently - then our current arrangements do not "flow from nature". They were **invented**, often **imposed**, and can therefore be **undone**. The analogy is not a recipe to copy. It is a proof of contingency - a lever for imagining something else.
+
+## The right intuition: trust as the first currency
+
+At the heart of the analogy lies an intuition, and it is **correct**: in a small group where everyone depends on others, **trust** is the most precious resource - and it cannot be bought.
+
+Anthropology confirms it. Marcel Mauss showed in 1925: in societies without State or market, exchange is not commerce, it is a **cycle of gifts and counter-gifts** that weaves bonds. David Graeber drew from it the concept of "human economies": economies whose purpose is to **reorganize relations between people**, not to allocate commodities. And Elinor Ostrom (Nobel 2009) documented thousands of commons sustainably managed for centuries through **reputation** and **reciprocity** - without private property or State.
+
+Trust, there, is built through what biologists call "costly signals": gestures that cost something (time, work, gifts) and therefore signal sincere commitment. Traditions, rites, common festivals - none of this is "decorative": it is **trust technology**. Where we buy security with money, these societies manufactured it with bonds.
+
+## The questionnaire: how did they do it?
+
+Let us apply the method, honestly, question by question.
+
+**Strangers and the homeless.** In ancient Greece, hospitality (*xenia*) was a **sacred obligation**: Zeus Xenios protected strangers, and "all strangers and beggars are from Zeus". The host offered food, shelter, and protection - with no immediate return. The same reflex exists in Arab hospitality law, in early English customary law, or in the welcoming of the traveller among the Inuit. Were there "homeless"? Marginal people, exiles, outcasts - yes, always. But **mass homelessness**, structural, permanent, is a modern invention: it is born of enclosure, which expelled peasants from their land, then of capitalist urbanization. Yesterday, a passing stranger was **hosted**. Today, they are **abandoned**.
+
+**Health and the hospital.** The first true hospitals in the world were the **bimaristans** of the Muslim world (Baghdad, Damascus, Cairo, 8th-13th century): **free** institutions, with salaried physicians and medical schools. In Europe, care of the sick belonged to **monastic hospices** and the Hôtels-Dieu - religious charity, that is, a communal obligation. In villages, health was the affair of **midwives** and women healers, bearers of a collective feminine knowledge - until the witch hunts (Silvia Federici showed it) persecuted them and transferred medical knowledge to male physicians. Health was therefore, for centuries, a **moral and communal obligation** - before being a commodity.
+
+**Fires and accidents.** Putting out the neighbour's house fire was an **obligation**: bucket brigades, the corvée of assistance, mutual-aid societies. The friendly societies (18th-19th century) - the ancestor of social security - insured their members against sickness, accident, and death through **solidarity contributions**, not profit.
+
+**Droughts and famines.** E. P. Thompson showed that the 18th-century food riots were not irrational outbursts, but the application of a **"moral economy"**: the shared conviction that, in times of scarcity, the community - and the rich - had an **obligation** to feed the poor at a fair price. James Scott found the same "subsistence ethic" among Southeast Asian peasants: the right not to starve trumps the right to property. Communal granaries, ritual redistributions, bans on grain speculation - so many safeguards against famine, which the market has since **destroyed**.
+
+**Loans and usurers.** For millennia, debt was framed by a simple idea: one does not lend to grow rich on misery. Interest rates were capped, usury was banned or morally condemned, and - above all - **jubilees** periodically cancelled debts: the Hebrew *shmita* (debt remission every 7 years), the jubilee (every 50), the royal amnesties of Mesopotamia documented by Michael Hudson and Graeber. The idea that a debt is sacred, imprescriptible, and eternal is a **modern** - and recent - invention.
+
+**Care of children, elders, and funerals.** We already told this in our notes on [parenthood](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin) and [old age](/blog/grand-age-marchandisation-soin-aines-neoliberalisme): care was carried by the **community** - aunts, grandmothers, neighbours - before being folded onto the family, then sold. Funerals were **collective** rites: the wake, shared mourning, the community burying its own.
+
+**Land and inheritance.** Land was not a commodity: it was a **common**, held collectively (open fields, common pastures, communal forests). One had **usufruct**, not property. Enclosure - the fencing of the commons, from the 15th century - turned this use-right into private property, and expelled millions of peasants. (See our note on [the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation).)
+
+**Roads and works.** Great works - roads, bridges, dikes - were accomplished through the **corvée**: a collective labour obligation, alternating with royal corvées (often tyrannical, it must be said). But the idea that infrastructures belong to all and are built in common is very old.
+
+## What we must NOT idealize
+
+Let us be honest to the end. These societies were not better. They were often **patriarchal, hierarchical, violent, xenophobic** despite hospitality, slave-holding, and their solidarities often stopped at the clan's borders. The moral economy protected "ours" - not always strangers, not always women, never slaves.
+
+The point of the archaeology of the possible is **not** to go back. It is to break the illusion that the present is a fatality. If debt could be cancelled, if land could be a common, if care could be a collective obligation, if health could be free - then **nothing capitalism presents as "natural" is.** All of it is a choice, and a choice can be undone, and remade differently.
+
+## The strategy: reclaim communal forms, without their hierarchies
+
+A communist program is not a "nostalgia for the village". It is the reclaiming of these **communal forms** - mutual aid, moral economy, the common, debt remission, collective care - **stripped of their hierarchies**. That is:
+
+**1. Debt remission** - modern jubilees (cancellation of student, medical, housing debt), as the movements for debt justice demand.
+
+**2. The common** - take water, land, housing, health out of private property, and return them to collective, democratic management.
+
+**3. The moral economy** - restore the **right to subsistence**: an unconditional income (lifetime wage), guaranteed housing, free health care - rights, not commodities.
+
+**4. Trust as infrastructure** - rebuild places of bond (third places, festivals, mutual aid) where trust is woven, against market loneliness.
+
+**5. Communal care** - re-socialize the care of children, elders, and the sick (see our notes on care and on [health](/blog/capitalisme-sante-systeme-medical)).
+
+The lesson is not "the past was better". It is: **"the present is an accident. Other worlds have existed. Therefore another world is possible."** And that is exactly what we must remember, when imagining the end of capitalism seems harder than imagining the end of the world.
+
+## Explore in the simulator
+
+Our simulator models precisely these "communal forms": unconditional income (CSGU), nationalization of the commons, debt remission, participatory budgeting. Activate them and see what a society becomes that reconnects with the moral economy - without its hierarchies.
+
+👉 **[Open the simulator](/simulator)**
+
+> We don't dream of the past. We use it to prove the present is not a prison.
+
+---
+
+**Sources**: Fisher, *Capitalist Realism* (2009) · Mauss, *The Gift* (1925) · Graeber, *Debt: The First 5000 Years* (2011) and *On the Moral Grounds of Economic Relations* ("human economies", "everyday communism") · Ostrom, *Governing the Commons* (1990, Nobel 2009) · Thompson, *The Moral Economy of the English Crowd* (Past & Present, 1971) · Scott, *The Moral Economy of the Peasant* (1976) · Hudson, *... and forgive them their debts* (jubilees, shmita) · *The law of hospitality* (HAU, 2012) · *Xenia* (Greek hospitality, "all strangers are from Zeus") · Federici, *Caliban and the Witch* (2004, the persecution of healers) · *Bimaristan* (Islamic hospitals, 8th-13th century) · Foucault, *The Birth of the Clinic* (1963) · Polanyi, *The Great Transformation* (1944). `,
+  },
 ];
 
 const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(
