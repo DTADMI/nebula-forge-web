@@ -41,7 +41,7 @@
 
 All blog posts in lib/data.ts must follow the blog writing style defined in .agents/skills/blog-writing-style/SKILL.md. This is a hard rule, not a suggestion.
 
-The blog is **truthful and objective, but explicitly not neutral.** It is, among other things, a project of rehabilitating the historical truth about communism and of building the premises of a radical-left political program. Never add editorial disclaimers claiming neutrality or impartiality to blog posts; if a post contains one, remove or correct it. Facts must be accurate and sourced, but the articles take a side - and say so.
+The blog is **truthful and objective, but explicitly not neutral.** It is, among other things, a project of rehabilitating the historical truth about communism and of building the premises of a political program. Its declared epistemology is **Marxist, materialist, anti-imperialist and decolonial**. Never add editorial disclaimers claiming neutrality or impartiality to blog posts; if a post contains one, remove or correct it. Facts must be accurate and sourced, but the articles take a side - and say so.
 
 - Every blog post MUST open with a hook (quote, statistic, or vivid image) in the first 3 sentences.
 - Where applicable, posts MUST use the myth-busting format: Ce qu on nous dit / La realite.
