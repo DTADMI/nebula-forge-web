@@ -1,0 +1,113 @@
+# Plan d'agrégation des notes de blog en livre
+
+**Propriétaire** : Nebula Forge / darke.000 · **Dernière mise à jour** : 2026-09-29
+
+Ce document ordonne les notes du blog Nebula Forge Web en une structure de livre, pour une agrégation future. L'ordre n'est pas chronologique : il est **thématique et argumentatif**, pour qu'un lecteur ou une lectrice puisse suivre le raisonnement d'ensemble, de la critique du capitalisme jusqu'aux stratégies de sortie.
+
+Les notes sont identifiées par leur `slug`. Seules les notes **éditoriales et analytiques** sont intégrées au corps du livre ; les notes de **conjoncture** (élections) et **d'annonce** sont placées en annexe ou exclues.
+
+---
+
+## Introduction - Poser le cadre
+
+| # | Note (slug) | Rôle |
+|---|---|---|
+| 0 | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | La boussole : notre posture (véridique, objectif, pas neutre) |
+| 1 | `avant-capitalisme-archeologie-du-possible-economie-morale` | La méthode : défataliser le présent |
+
+## Partie I - La machine capitaliste
+
+Comment le capitalisme fonctionne : ses mécanismes fondamentaux.
+
+| # | Note (slug) | Mécanisme |
+|---|---|---|
+| 2 | `economie-jeu-somme-nulle-capitalisme` | Le jeu à somme nulle caché |
+| 3 | `mythe-raretescarcity-penurie-artificielle-capitalisme` | La pénurie fabriquée |
+| 4 | `tunnel-accumulation-force-exploitation-legale` | De la force à la légalité |
+| 5 | `enclosure-communs-vol-revente-legislation` | La clôture des communs (voler, revendre, légiférer) |
+| 6 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | « Affamer la bête » |
+| 7 | `charite-depolitisation-democratie-services-publics` | La charité contre la démocratie |
+| 8 | `entraide-defaillance-systemique-benevoles-etat` | Le bénévolat qui masque le retrait de l'État |
+| 9 | `fausses-solutions-verdissage-capitalisme-vert` | Les fausses bonnes idées (verdissage) |
+
+## Partie II - Le formatage des esprits
+
+L'idéologie : comment le capitalisme fabrique les subjectivités.
+
+| # | Note (slug) | Angle |
+|---|---|---|
+| 10 | `annihilation-nuance-capitalisme-pensee-binaire` | La pensée en noir ou blanc |
+| 11 | `piliers-irrationalite-humaine-magie-dualisme-simplification` | Les trois piliers de l'irrationalité |
+| 12 | `dark-patterns-democratie-directive-premiere` | Les dark patterns |
+| 13 | `semiologie-hud-attention-economie` | La sémiologie et l'attention |
+| 14 | `design-pro-social-anti-extraction-retention` | Le design pro-social contre la rétention |
+| 15 | `ecole-machine-neoliberalisme-formatage-enfance` | L'école-machine |
+
+## Partie III - Le soin, la santé, la vie
+
+De la naissance à la mort : la marchandisation du soin.
+
+| # | Note (slug) | Angle |
+|---|---|---|
+| 16 | `capitalisme-sante-systeme-medical` | La santé sous le capitalisme |
+| 17 | `repartition-taches-monopoles-professionnels-sante` | Les monopoles du soin |
+| 18 | `parentalite-enfance-neoliberalisme-marchandisation-soin` | L'enfance et la parentalité |
+| 19 | `grand-age-marchandisation-soin-aines-neoliberalisme` | Le grand âge |
+
+## Partie IV - L'intime et les relations
+
+La colonisation de l'intime par le marché, et les résistances.
+
+| # | Note (slug) | Angle |
+|---|---|---|
+| 20 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | Le capitalisme émotionnel |
+| 21 | `non-monogamie-ethique-polyamour-anarchie-relationnelle` | La non-monogamie éthique |
+| 22 | `amitie-relation-democratique-neoliberalisme` | L'amitié, relation la plus démocratique |
+
+## Partie V - Le travail, le logement, la ville
+
+Les conditions matérielles de la vie.
+
+| # | Note (slug) | Angle |
+|---|---|---|
+| 23 | `enfer-restauration-exploitation-capitalisme-travailleurs` | L'exploitation au travail |
+| 24 | `syndicalisme-histoire-mythes-strategies-gauche` | Le syndicalisme |
+| 25 | `mythes-logement-abordable-montreal` | Le logement |
+| 26 | `ville-vivable-design-urbain-capitalisme` | La ville |
+
+## Partie VI - La justice et la redistribution
+
+Vers la sortie : justice et partage.
+
+| # | Note (slug) | Angle |
+|---|---|---|
+| 27 | `justice-reparatrice-prisons-alternatives-couts-prevention` | La justice réparatrice |
+| 28 | `tarte-allegorie-accaparement-redistribution` | L'allégorie de la redistribution |
+
+## Partie VII - L'outil : le simulateur
+
+La démonstration par l'expérience.
+
+| # | Note (slug) | Rôle |
+|---|---|---|
+| 29 | `simulateur-redistribution-quebec-canada-2026` | Le simulateur de redistribution |
+| 30 | `simulateur-v4-redistribution-quebec-canada` | Le simulateur v4 |
+
+## Annexes
+
+- **Dossiers électoraux** (conjoncture, à regrouper en un chapitre « dossiers ») : `elections-provinciales-2026-programmes-partis-impacts`, `elections-municipales-montreal-2021-programmes`, `elections-federales-2025-programmes-partis-impacts`, `elections-municipales-montreal-2025-programmes`.
+- **Méthode d'écriture** : `dollar-exposition-neologisme-terme-familier`.
+- **Annonce de lancement** (exclue du livre) : `welcome-to-nebula-forge`.
+
+---
+
+## Note sur l'ordre
+
+L'ordre suit une logique argumentative en entonnoir :
+
+1. **Cadrer** (Introduction) : dire d'où l'on parle et comment l'on pense.
+2. **Démonter** (Parties I et II) : la machine économique et idéologique.
+3. **Incarnar** (Parties III, IV, V) : les effets sur la vie - le soin, l'intime, le travail.
+4. **Proposer** (Parties VI et VII) : les issues - la justice, la redistribution, l'outil.
+
+Chaque partie est autonome, et les notes se croisent par des liens internes. L'ordre ici proposé peut être recomposé en sous-livres (ex. un volume « l'intime », un volume « la machine »).

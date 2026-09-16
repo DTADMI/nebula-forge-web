@@ -6245,7 +6245,7 @@ En 1998, Michael Heller et Rebecca Eisenberg publiaient dans *Science* un articl
 
 Heller et Eisenberg montraient que la prolifération des brevets dans la recherche biomédicale créait une sous-utilisation des ressources — l'inverse de la tragédie des communs. Les brevets, conçus pour encourager l'innovation, la bloquaient.
 
-*Georgetown Law* (2024) a documenté comment la propriété intellectuelle, conçue comme un mécanisme de démocratisation du savoir, est devenue un mécanisme d'enclosure — transformant des biens communs en propriétés privées, créant de la rareté artificielle là où l'abondance régnait.
+*Georgetown Law* (2024) a documenté comment la propriété intellectuelle, conçue comme un mécanisme de démocratisation du savoir, est devenue un mécanisme de clôture des communs — transformant des biens communs en propriétés privées, créant de la rareté artificielle là où l'abondance régnait.
 
 *Monthly Review* (2023) a analysé l'économie politique de la propriété intellectuelle : les brevets pharmaceutiques permettent de vendre des médicaments 100 à 1000 fois leur coût de production, tuant des millions de personnes qui ne peuvent pas se les payer — non pas parce que le médicament est rare, mais parce que la rareté est légalement imposée.
 
@@ -8503,7 +8503,7 @@ Karl Marx appelait la première étape l'**« accumulation primitive »** : le m
 
 Un commun, c'est une ressource ou un bien géré collectivement par une communauté : l'eau, l'air, la terre, les pâturages, les forêts, les minerais, le ciel, le génome. Personne n'en est « propriétaire » - et c'est précisément ce qui fait d'eux des cibles.
 
-L'appropriation prend toutes les formes : l'**enclosure** anglaise (clôturer les terres communes au nom de la « productivité »), la conquête (l'or des Amériques), la loi (le Homestead Act de 1862 qui distribue gratuitement les terres autochtones), ou la technologie (pomper l'eau d'une nappe avant que quiconque ne puisse s'y opposer).
+L'appropriation prend toutes les formes : la **clôture des communs** anglaise (clôturer les terres communes au nom de la « productivité »), la conquête (l'or des Amériques), la loi (le Homestead Act de 1862 qui distribue gratuitement les terres autochtones), ou la technologie (pomper l'eau d'une nappe avant que quiconque ne puisse s'y opposer).
 
 ### Étape 2 - Revendre
 
@@ -8553,7 +8553,7 @@ Même le génome n'échappe pas à la recette : des entreprises brevettent des s
 
 **Ce qu'on nous dit** : un bien commun sera forcément surexploité, donc il faut le privatiser pour le protéger (l'article de Garrett Hardin, 1968).
 
-**La réalité** : Hardin décrivait un « pâturage ouvert » qui n'a jamais existé. La lauréate du Nobel **Elinor Ostrom** (2009) a documenté des milliers de communs gérés durablement par leurs communautés pendant des siècles. C'est l'**enclosure** qui détruit les communs, pas leur usage collectif.
+**La réalité** : Hardin décrivait un « pâturage ouvert » qui n'a jamais existé. La lauréate du Nobel **Elinor Ostrom** (2009) a documenté des milliers de communs gérés durablement par leurs communautés pendant des siècles. C'est la **clôture des communs** qui détruit les communs, pas leur usage collectif.
 
 ### Mythe 3 : « C'est de l'histoire ancienne »
 
@@ -8585,7 +8585,7 @@ Un programme matérialiste répond à la recette, étape par étape :
 
 **2. Contre la revente → la gestion collective.** Là où Ostrom a montré que les communautés gèrent mieux que le marché ou l'État, transférer la gestion des ressources aux assemblées populaires et aux communautés locales.
 
-**3. Contre la légifération → la réparation et l'abrogation.** Abroger les lois d'enclosure (le Mining Law de 1872), restituer les terres volées aux Premières Nations, refuser les accords Artemis, et faire primer les droits de la nature sur les traités d'investissement.
+**3. Contre la légifération → la réparation et l'abrogation.** Abroger les lois de clôture des communs (le Mining Law de 1872), restituer les terres volées aux Premières Nations, refuser les accords Artemis, et faire primer les droits de la nature sur les traités d'investissement.
 
 **4. Contre la privatisation du vivant → l'interdiction des brevets sur le vivant.** Les semences, les gènes, les connaissances traditionnelles sont des communs, pas des inventions brevetables.
 
@@ -8603,7 +8603,7 @@ Notre simulateur modélise la nationalisation des ressources naturelles (eau, é
 
 ---
 
-**Sources** : Marx, *Le Capital*, vol. I, ch. 26-27 (l'accumulation primitive et l'enclosure) · Polanyi, *La Grande Transformation* (1944) · Harvey, *Le Nouvel Impérialisme* (2003, accumulation par dépossession) · Federici, *Caliban et la sorcière* (2004) · Ostrom, *Governing the Commons* (1990, Nobel 2009) · Jaffee, *A More Perfect Commodity* (bottled water) · Euronews, *Danone accused of drying up water tables in Volvic* (2023) · The Guardian, *The fight to stop Nestlé from taking America's water* · Murdock, *De Beers cartel* (US v. De Beers, 1948) · General Mining Law of 1872 (govinfo.gov) · *The Indians Must Yield: Homestead Act and the displacement of Native peoples* (GHI) · Outer Space Treaty (1967) · Artemis Accords (NASA, 2020) · US Space Act (2015) · Newell & Paterson, *Climate Capitalism* · *Climate rent: a Marxist critique of the EU ETS* (2024) · Whanganui River / Te Awa Tupua (NZ, 2017) · Constitution de l'Équateur (2008, droits de la nature) · Cochabamba, guerre de l'eau (2000) · Via Campesina (souveraineté semencière). `,
+**Sources** : Marx, *Le Capital*, vol. I, ch. 26-27 (l'accumulation primitive et la clôture des communs) · Polanyi, *La Grande Transformation* (1944) · Harvey, *Le Nouvel Impérialisme* (2003, accumulation par dépossession) · Federici, *Caliban et la sorcière* (2004) · Ostrom, *Governing the Commons* (1990, Nobel 2009) · Jaffee, *A More Perfect Commodity* (bottled water) · Euronews, *Danone accused of drying up water tables in Volvic* (2023) · The Guardian, *The fight to stop Nestlé from taking America's water* · Murdock, *De Beers cartel* (US v. De Beers, 1948) · General Mining Law of 1872 (govinfo.gov) · *The Indians Must Yield: Homestead Act and the displacement of Native peoples* (GHI) · Outer Space Treaty (1967) · Artemis Accords (NASA, 2020) · US Space Act (2015) · Newell & Paterson, *Climate Capitalism* · *Climate rent: a Marxist critique of the EU ETS* (2024) · Whanganui River / Te Awa Tupua (NZ, 2017) · Constitution de l'Équateur (2008, droits de la nature) · Cochabamba, guerre de l'eau (2000) · Via Campesina (souveraineté semencière). `,
     contentEn: `Nestle (now BlueTriton in North America) pumped California's and Michigan's water for **almost nothing** for decades, bottled it, and sold it back for hundreds of times the price of tap water. Since **1872**, a US law has allowed anyone to buy public land containing gold for **less than $5 an acre**. And the Moon, declared "the common heritage of mankind" in 1967, is now being carved into concessions by accords signed in 2020.
 
 These are not three different stories. They are **one single recipe**, repeated for five centuries, on every continent and into space:
@@ -10033,7 +10033,7 @@ La confiance, là-dedans, se construit par ce que les biologistes appellent des 
 
 Appliquons la méthode, honnêtement, question par question.
 
-**Les étrangers et les sans-abri.** Dans la Grèce antique, l'hospitalité (*xenia*) était une **obligation sacrée** : Zeus Xenios protégeait les étrangers, et « tous les étrangers et mendiants sont de Zeus ». L'hôte offrait nourriture, abri et protection - sans contrepartie immédiate. Le même réflexe existe dans le droit de l'hospitalité arabe, le droit coutumier anglais, ou l'accueil du voyageur chez les Inuits. Y avait-il des « sans-abri » ? Des marginaux, des exilés, des bannis - oui, toujours. Mais le **sans-abrisme de masse**, structural, permanent, est une invention moderne : il naît de l'enclosure, qui a expulsé les paysans de leurs terres, puis de l'urbanisation capitaliste. Hier, un étranger de passage était **hébergé**. Aujourd'hui, il est **abandonné**.
+**Les étrangers et les sans-abri.** Dans la Grèce antique, l'hospitalité (*xenia*) était une **obligation sacrée** : Zeus Xenios protégeait les étrangers, et « tous les étrangers et mendiants sont de Zeus ». L'hôte offrait nourriture, abri et protection - sans contrepartie immédiate. Le même réflexe existe dans le droit de l'hospitalité arabe, le droit coutumier anglais, ou l'accueil du voyageur chez les Inuits. Y avait-il des « sans-abri » ? Des marginaux, des exilés, des bannis - oui, toujours. Mais le **sans-abrisme de masse**, structural, permanent, est une invention moderne : il naît de la clôture des communs, qui a expulsé les paysans de leurs terres, puis de l'urbanisation capitaliste. Hier, un étranger de passage était **hébergé**. Aujourd'hui, il est **abandonné**.
 
 **La santé et l'hôpital.** Les premiers vrais hôpitaux du monde furent les **bimaristans** du monde musulman (Bagdad, Damas, Le Caire, 8e-13e siècle) : des établissements **gratuits**, avec des médecins salariés et des écoles de médecine. En Europe, le soin des malades relevait des **hospices monastiques** et des Hôtels-Dieu - de la charité religieuse, c'est-à-dire une obligation communautaire. Dans les villages, la santé était l'affaire des **sages-femmes** et des guérisseuses, porteuses d'un savoir féminin collectif - jusqu'à ce que la chasse aux « sorcières » (Silvia Federici l'a montré) les persécute et transfère le savoir médical aux médecins masculins. La santé a donc été, des siècles durant, une **obligation morale et communautaire** - avant d'être une marchandise.
 
@@ -10045,7 +10045,7 @@ Appliquons la méthode, honnêtement, question par question.
 
 **Le soin des enfants, des aînés, et les funérailles.** Nous l'avons déjà raconté dans nos notes sur [la parentalité](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin) et [le grand âge](/blog/grand-age-marchandisation-soin-aines-neoliberalisme) : le soin était porté par la **communauté** - les tantes, les grands-mères, les voisines - avant d'être replié sur la famille, puis vendu. Les funérailles, elles, étaient des rites **collectifs** : la veillée, le deuil partagé, la communauté qui enterre les siens.
 
-**La terre et l'héritage.** La terre n'était pas une marchandise : c'était un **commun**, détenu collectivement (champs ouverts, pâturages communs, forêts communales). On en avait l'**usufruit**, pas la propriété. L'enclosure - la clôture des communs, à partir du 15e siècle - a transformé ce droit d'usage en propriété privée, et expulsé des millions de paysans. (Voir notre note sur [l'enclosure des communs](/blog/enclosure-communs-vol-revente-legislation).)
+**La terre et l'héritage.** La terre n'était pas une marchandise : c'était un **commun**, détenu collectivement (champs ouverts, pâturages communs, forêts communales). On en avait l'**usufruit**, pas la propriété. La clôture des communs (les « enclosures » anglaises), à partir du 15e siècle, a transformé ce droit d'usage en propriété privée, et expulsé des millions de paysans. (Voir notre note sur [la clôture des communs](/blog/enclosure-communs-vol-revente-legislation).)
 
 **Les routes et les travaux.** Les grands travaux - routes, ponts, digues - étaient accomplis par la **corvée** : une obligation collective de travail, alternant avec des corvées royales (souvent tyranniques, il faut le dire). Mais l'idée que les infrastructures appartiennent à tous et se construisent en commun est, elle, très ancienne.
 
@@ -10158,6 +10158,211 @@ Our simulator models precisely these "communal forms": unconditional income (CSG
 ---
 
 **Sources**: Fisher, *Capitalist Realism* (2009) · Mauss, *The Gift* (1925) · Graeber, *Debt: The First 5000 Years* (2011) and *On the Moral Grounds of Economic Relations* ("human economies", "everyday communism") · Ostrom, *Governing the Commons* (1990, Nobel 2009) · Thompson, *The Moral Economy of the English Crowd* (Past & Present, 1971) · Scott, *The Moral Economy of the Peasant* (1976) · Hudson, *... and forgive them their debts* (jubilees, shmita) · *The law of hospitality* (HAU, 2012) · *Xenia* (Greek hospitality, "all strangers are from Zeus") · Federici, *Caliban and the Witch* (2004, the persecution of healers) · *Bimaristan* (Islamic hospitals, 8th-13th century) · Foucault, *The Birth of the Clinic* (1963) · Polanyi, *The Great Transformation* (1944). `,
+  },
+
+  {
+    id: "fausses-solutions-verdissage-capitalisme-vert",
+    title: "Les fausses bonnes idées : méga-bassines, crédits carbone, et le verdissage du capitalisme",
+    titleEn: "False good ideas: mega-basins, carbon credits, and the greenwashing of capitalism",
+    excerpt: "À Sainte-Soline, on se bat contre des méga-bassines qui « accaparent » l'eau. Nature conclut que les crédits carbone « échouent à aider le climat », surestimés d'un facteur 5 à 10. Et les crédits biodiversité ? « Ne vous laissez pas berner. » Voici le schéma commun des fausses solutions qui verdissent le problème au lieu de le résoudre.",
+    excerptEn: "At Sainte-Soline, people fight mega-basins that 'grab' water. Nature concludes carbon credits are 'failing to help the climate', overstated by 5 to 10 times. And biodiversity credits? 'Don't be fooled.' Here is the common pattern of false solutions that greenwash the problem instead of solving it.",
+    date: "2026-09-29",
+    category: "Économie politique",
+    slug: "fausses-solutions-verdissage-capitalisme-vert",
+    content: `À Sainte-Soline, en mars 2023, des milliers de personnes se sont battues contre une « réserve de substitution » - un immense bassin d'eau à ciel ouvert, pompeusement appelé « méga-bassine ». La revue scientifique *Nature* a publié, en 2025, un verdict sans appel sur les crédits carbone : « **ils échouent à aider le climat** », leurs impacts étant surestimés d'un facteur **5 à 10**. Et sur les crédits biodiversité, les groupes environnementaux préviennent : « ne vous laissez pas berner ».
+
+Ces trois affaires relèvent d'une même famille : les **fausses solutions**. Des mécanismes qui, vus de loin, semblent de bonnes idées - économiser l'eau, compenser le carbone, financer la nature - mais qui, en réalité, **préservent le problème** tout en le verdissant. Cette note décortique la machine, en complément de nos notes sur [les communs](/blog/enclosure-communs-vol-revente-legislation) et [l'eau](/blog/enclosure-communs-vol-revente-legislation).
+
+## Le schéma commun : la « solution » qui garde le problème
+
+Toutes les fausses solutions suivent le même patron, en quatre temps :
+
+1. **Ne pas toucher à la cause.** On ne remet pas en cause l'extraction, l'agriculture intensive, la consommation d'énergie fossile. On l'accepte comme donnée.
+2. **Verdir l'apparence.** On habille cette continuité d'un vocabulaire écologique : « substitution », « compensation », « transition », « nature-positive ».
+3. **Marchandiser la nature.** On transforme l'eau, l'air, la biodiversité en actifs échangeables - des « crédits », des « réserves », des « quotas ».
+4. **Enrichir les mêmes.** Les bénéfices reviennent aux agro-industriels, aux fonds financiers et aux intermédiaires qui ont créé le problème.
+
+C'est ce que Karl Polanyi appelait les « **marchandises fictives** » : des choses qui n'ont pas été produites pour être vendues (la terre, l'eau, l'air, la vie), et que l'on traite pourtant comme des marchandises. La fausse solution est la forme la plus aboutie de cette fiction : elle prétend **réparer** la nature en la **vendant**.
+
+## Les méga-bassines : privatiser l'eau en la « stockant »
+
+Les méga-bassines sont des réservoirs géants (jusqu'à plusieurs centaines de milliers de mètres cubes), creusés pour capter l'eau des nappes en hiver et la restituer, l'été, à l'irrigation agricole. Leurs promoteurs les présentent comme une « assurance-récolte » face à la sécheresse, et comme un outil de « transition ».
+
+Mais regardons de plus près. L'eau ainsi « stockée » est **pompée dans la nappe phréatique** - un bien commun - au profit d'une **minorité d'agriculteurs**, souvent en agriculture intensive (maïs irrigué, cultures d'exportation). Les opposant·es ne s'y trompent pas : ils dénoncent un « **accaparement de l'eau** ». Car le bassin ne « crée » pas d'eau : il la **prélève** avant les autres usagers, et la **réserve** à quelques-uns.
+
+Le piège est exactement celui des fausses solutions : la méga-bassine ne réduit **pas** la consommation d'eau. Elle la **sécurise pour l'agro-industrie**, en la privatisant. Et pendant que quelques agriculteurs « assurent leur récolte », les nappes baissent, les rivières s'assèchent, et les autres usagers - les communes, les écosystèmes, les générations futures - subissent la pénurie. C'est la tragédie des communs, mais **inversée** : on privatise le commun pour le « protéger ».
+
+## Les crédits carbone : compenser, c'est-à-dire continuer
+
+Le principe du crédit carbone est séduisant : un pollueur achète des « crédits » correspondant à des réductions d'émissions réalisées ailleurs (planter des arbres, protéger une forêt), et « compense » ainsi sa propre pollution. Vertueux, en apparence.
+
+La réalité, documentée par *Nature* (2025) et des dizaines d'études, est accablante :
+
+- Les crédits **surestiment massivement** leur impact - d'un facteur 5 à 10, selon les revues systématiques.
+- Beaucoup de projets « compensent » des émissions qui auraient été évitées **de toute façon** (le problème d'« additionnalité »).
+- Planter un arbre aujourd'hui ne compense pas brûler du pétrole aujourd'hui : le carbone fossile met des milliers d'années à être réabsorbé.
+- Et surtout : compenser, c'est **acheter le droit de continuer**. Le pollueur ne réduit rien - il paie pour ne pas changer.
+
+La critique marxiste va plus loin : les marchés carbone transforment l'atmosphère en **rente**. On ne réduit pas les émissions en les marchandisant ; on crée une nouvelle classe de rentiers du ciel, qui gagnent de l'argent sur la crise qu'ils ont causée.
+
+## Les crédits biodiversité : réduire la vie à un actif
+
+Le même raisonnement est en train d'être appliqué à la biodiversité. Après le carbone, on crée des « crédits biodiversité » : des certificats censés mesurer des « gains » de nature (restaurer un habitat, protéger une espèce), vendus aux entreprises pour qu'elles se déclarent « nature-positive ».
+
+Les écologistes préviennent : « ne vous laissez pas berner ». Car la biodiversité n'est **pas réductible à un actif échangeable**. Des millions d'espèces, des relations complexes, des écosystèmes entiers - on ne peut pas les découper en « crédits » sans les détruire conceptuellement, puis réellement. Et comme pour le carbone, le bilan est désastreux : la « compensation biodiversité » existe depuis 40 ans, avec un « très mauvais bilan » et des violations documentées des droits humains et des droits des peuples autochtones.
+
+La logique est la même partout : on **marchandise la nature** pour financer... sa destruction.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « C'est mieux que rien »
+
+**Ce qu'on nous dit** : ces mécanismes sont imparfaits, mais ils valent mieux que l'inaction.
+
+**La réalité** : c'est pire que rien. Un crédit carbone surestimé d'un facteur 5 à 10 ne « réduit » rien - il **légitime** la poursuite des émissions, en donnant bonne conscience. La fausse solution n'est pas un pas en avant : c'est un **verrou** qui retarde la vraie transition.
+
+### Mythe 2 : « Le marché peut sauver la nature »
+
+**Ce qu'on nous dit** : en donnant un prix à la nature, on la protège.
+
+**La réalité** : donner un prix à la nature, c'est la transformer en marchandise - et une marchandise se **vend**, se **découpe**, se **spécule**. On ne protège pas un bien commun en le privatisant : on le livre au marché. C'est la leçon de notre note sur [la clôture des communs](/blog/enclosure-communs-vol-revente-legislation).
+
+### Mythe 3 : « Les méga-bassines économisent l'eau »
+
+**Ce qu'on nous dit** : stocker l'eau de pluie, c'est éviter le gaspillage.
+
+**La réalité** : une méga-bassine ne « crée » pas d'eau et n'en économise pas. Elle **prélève** l'eau de la nappe et la **réserve** à une minorité d'agro-industriels, aux dépens des autres usagers. L'eau stockée n'est pas « sauvée » : elle est **accaparée**.
+
+## Ce que les vraies solutions exigent
+
+Les vraies solutions ont un point commun : elles **s'attaquent à la cause**, pas au symptôme.
+
+- **Contre l'accaparement de l'eau** : l'eau comme **bien commun**, géré démocratiquement par les communautés, et une agriculture **agroécologique** qui n'a pas besoin d'irriguer à outrance.
+- **Contre les crédits carbone** : des **réductions réelles et immédiates** des émissions (sortie des fossiles), pas des compensations. Le GIEC est clair : il faut couper vite et fort, pas « compenser ».
+- **Contre les crédits biodiversité** : la **protection directe** des écosystèmes (aires protégées, droits de la nature, souveraineté territoriale des peuples autochtones), pas leur financiarisation.
+
+## La stratégie communiste : sortir la nature du marché
+
+**1. Démarchandiser la nature.** L'eau, l'air, la terre, la biodiversité ne sont pas des actifs. Ce sont des **communs**, gérés par les communautés qui en dépendent - pas par des fonds financiers.
+
+**2. Refuser les « solutions » qui monétisent la crise.** Pas de crédits carbone, pas de crédits biodiversité, pas de méga-bassines. La crise écologique ne se « compense » pas : elle se **résout**, en s'attaquant aux causes.
+
+**3. S'attaquer aux causes.** L'agro-industrie, les énergies fossiles, l'extractivisme. Pas leur « verdissage ».
+
+**4. Planifier démocratiquement.** La transition écologique ne se confie pas au marché : elle se **planifie** - par les travailleur·euse·s, les communautés et les citoyen·ne·s, pas par les pollueurs.
+
+**5. Reconnaître les droits de la nature.** Comme l'Équateur (2008) et le fleuve Whanganui (2017) : la nature a des droits, et ces droits priment sur les intérêts financiers.
+
+La leçon est simple : **quand la « solution » préserve le problème, ce n'est pas une solution - c'est une excuse.** Et le capitalisme, lui, excelle à transformer ses propres dégâts en marchandises à revendre. Le reconnaître, c'est le premier pas pour s'en libérer.
+
+## Explorez dans le simulateur
+
+Notre simulateur modélise la nationalisation des ressources naturelles, la planification écologique et la sortie des fossiles. Activez ces leviers et observez ce que devient une transition qui s'attaque aux causes, pas aux symptômes.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> On ne compense pas la destruction d'un monde. On l'empêche.
+
+---
+
+**Sources** : *Carbon credits are failing to help with climate change - here's why* (Nature, 2025) · *Are Carbon Offsets Fixable?* (Annual Review of Environment and Resources, surestimation 5-10×) · *Sainte-Soline : la mégabassine continue d'empoisonner la vie locale* (Le Monde, 2026) · *Méga-bassines : « accaparement » de l'eau ou « accélérateur » de transition ?* (L'Info Durable) · France Inter, *Cinq questions sur les méga-bassines* (2022) · *Biodiversity credits: an outdated and misguided solution* (Debates Indígenas, 2026) · *Selling Nature: The EU's Role in Creating Markets for Biodiversity* (Rosa-Luxemburg-Stiftung, 2026) · *Commodifying nature's complexity* (IDOS, 2026) · Polanyi, *La Grande Transformation* (1944, « marchandises fictives ») · *Climate rent: a Marxist critique of the EU ETS* (2024) · Newell & Paterson, *Climate Capitalism* (2010). `,
+    contentEn: `At Sainte-Soline, in March 2023, thousands of people fought against a "substitution reserve" - a giant open-air water basin, grandly called a "mega-basin". The scientific journal *Nature* published, in 2025, a verdict without appeal on carbon credits: "**they are failing to help with climate change**", their impacts being overstated by a factor of **5 to 10**. And on biodiversity credits, environmental groups warn: "don't be fooled".
+
+These three affairs belong to one family: **false solutions**. Mechanisms that, seen from afar, look like good ideas - saving water, offsetting carbon, financing nature - but that, in reality, **preserve the problem** while greenwashing it. This note dissects the machine, complementing our notes on [the commons](/blog/enclosure-communs-vol-revente-legislation).
+
+## The common pattern: the "solution" that keeps the problem
+
+All false solutions follow the same pattern, in four steps:
+
+1. **Don't touch the cause.** Extraction, industrial agriculture, fossil-fuel consumption are not questioned. They are accepted as given.
+2. **Greenwash the appearance.** This continuity is dressed in ecological vocabulary: "substitution", "offsetting", "transition", "nature-positive".
+3. **Commodify nature.** Water, air, biodiversity are turned into tradable assets - "credits", "reserves", "quotas".
+4. **Enrich the same.** The profits go to the agro-industrialists, the financial funds, and the intermediaries who created the problem.
+
+This is what Karl Polanyi called "**fictitious commodities**": things that were not produced to be sold (land, water, air, life), yet are treated as commodities. The false solution is the most accomplished form of this fiction: it claims to **repair** nature by **selling** it.
+
+## Mega-basins: privatizing water by "storing" it
+
+Mega-basins are giant reservoirs (up to several hundred thousand cubic metres), dug to capture groundwater in winter and return it, in summer, to agricultural irrigation. Their promoters present them as "harvest insurance" against drought, and as a tool of "transition".
+
+But look closer. The "stored" water is **pumped from the aquifer** - a common good - for the benefit of a **minority of farmers**, often in industrial agriculture (irrigated maize, export crops). Opponents are not mistaken: they denounce a "**water grab**". Because the basin does not "create" water: it **withdraws** it before other users, and **reserves** it for a few.
+
+The trap is exactly that of false solutions: the mega-basin does **not** reduce water consumption. It **secures it for agro-industry**, by privatizing it. And while a few farmers "insure their harvest", the aquifers fall, the rivers dry up, and the other users - municipalities, ecosystems, future generations - suffer scarcity. It is the tragedy of the commons, but **reversed**: one privatizes the common to "protect" it.
+
+## Carbon credits: offsetting, that is, continuing
+
+The principle of the carbon credit is seductive: a polluter buys "credits" corresponding to emission reductions made elsewhere (planting trees, protecting a forest), and thus "offsets" their own pollution. Virtuous, in appearance.
+
+The reality, documented by *Nature* (2025) and dozens of studies, is damning:
+
+- Credits **massively overstate** their impact - by a factor of 5 to 10, according to systematic reviews.
+- Many projects "offset" emissions that would have been avoided **anyway** (the "additionality" problem).
+- Planting a tree today does not offset burning oil today: fossil carbon takes thousands of years to be reabsorbed.
+- And above all: offsetting means **buying the right to continue**. The polluter reduces nothing - they pay not to change.
+
+The Marxist critique goes further: carbon markets turn the atmosphere into **rent**. You don't reduce emissions by commodifying them; you create a new class of rentiers of the sky, earning money from the crisis they caused.
+
+## Biodiversity credits: reducing life to an asset
+
+The same reasoning is now being applied to biodiversity. After carbon, "biodiversity credits" are created: certificates supposed to measure "gains" of nature (restoring a habitat, protecting a species), sold to companies so they can declare themselves "nature-positive".
+
+Ecologists warn: "don't be fooled". Because biodiversity is **not reducible to a tradable asset**. Millions of species, complex relationships, whole ecosystems - one cannot cut them into "credits" without destroying them conceptually, then actually. And as with carbon, the record is disastrous: "biodiversity offsetting" has existed for 40 years, with a "very poor track record" and documented violations of human rights and Indigenous peoples' rights.
+
+The logic is the same everywhere: one **commodifies nature** to finance... its destruction.
+
+## What they tell us / The reality
+
+### Myth 1: "It's better than nothing"
+
+**What they tell us**: these mechanisms are imperfect, but better than inaction.
+
+**The reality**: it is worse than nothing. A carbon credit overstated by a factor of 5 to 10 "reduces" nothing - it **legitimizes** the continuation of emissions, with a clear conscience. The false solution is not a step forward: it is a **lock** that delays the real transition.
+
+### Myth 2: "The market can save nature"
+
+**What they tell us**: by pricing nature, we protect it.
+
+**The reality**: pricing nature means turning it into a commodity - and a commodity is **sold**, **cut up**, **speculated on**. One does not protect a common good by privatizing it: one hands it to the market. This is the lesson of our note on [the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation).
+
+### Myth 3: "Mega-basins save water"
+
+**What they tell us**: storing rainwater avoids waste.
+
+**The reality**: a mega-basin does not "create" water and does not save any. It **withdraws** water from the aquifer and **reserves** it for a minority of agro-industrialists, at the expense of other users. Stored water is not "saved": it is **grabbed**.
+
+## What real solutions demand
+
+Real solutions have one thing in common: they **attack the cause**, not the symptom.
+
+- **Against water grabbing**: water as a **common good**, managed democratically by communities, and an **agroecological** agriculture that does not need to over-irrigate.
+- **Against carbon credits**: **real and immediate** emission reductions (a fossil-fuel phase-out), not offsets. The IPCC is clear: cut fast and hard, don't "offset".
+- **Against biodiversity credits**: **direct protection** of ecosystems (protected areas, rights of nature, Indigenous territorial sovereignty), not their financialization.
+
+## The communist strategy: take nature out of the market
+
+**1. Decommodify nature.** Water, air, land, biodiversity are not assets. They are **commons**, managed by the communities that depend on them - not by financial funds.
+
+**2. Refuse "solutions" that monetize the crisis.** No carbon credits, no biodiversity credits, no mega-basins. The ecological crisis is not "offset": it is **resolved**, by attacking the causes.
+
+**3. Attack the causes.** Agro-industry, fossil fuels, extractivism. Not their "greenwashing".
+
+**4. Plan democratically.** The ecological transition is not entrusted to the market: it is **planned** - by workers, communities, and citizens, not by polluters.
+
+**5. Recognize the rights of nature.** Like Ecuador (2008) and the Whanganui River (2017): nature has rights, and these rights prevail over financial interests.
+
+The lesson is simple: **when the "solution" preserves the problem, it is not a solution - it is an excuse.** And capitalism excels at turning its own damage into commodities to resell. Recognizing this is the first step to freeing ourselves from it.
+
+## Explore in the simulator
+
+Our simulator models the nationalization of natural resources, ecological planning, and the fossil-fuel phase-out. Activate these levers and see what a transition becomes that attacks causes, not symptoms.
+
+👉 **[Open the simulator](/simulator)**
+
+> You don't offset the destruction of a world. You prevent it.
+
+---
+
+**Sources**: *Carbon credits are failing to help with climate change - here's why* (Nature, 2025) · *Are Carbon Offsets Fixable?* (Annual Review of Environment and Resources, 5-10x overstatement) · *Sainte-Soline: the mega-basin keeps poisoning local life* (Le Monde, 2026) · *Mega-basins: water "grabbing" or transition "accelerator"?* (L'Info Durable) · France Inter, *Five questions on mega-basins* (2022) · *Biodiversity credits: an outdated and misguided solution* (Debates Indígenas, 2026) · *Selling Nature: The EU's Role in Creating Markets for Biodiversity* (Rosa-Luxemburg-Stiftung, 2026) · *Commodifying nature's complexity* (IDOS, 2026) · Polanyi, *The Great Transformation* (1944, "fictitious commodities") · *Climate rent: a Marxist critique of the EU ETS* (2024) · Newell & Paterson, *Climate Capitalism* (2010). `,
   },
 ];
 
