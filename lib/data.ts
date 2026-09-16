@@ -9383,6 +9383,619 @@ The CSGU (lifetime wage) module and the reduced working week, in our simulator, 
 
 **Sources**: Holt-Lunstad et al., *Social Relationships and Mortality Risk: A Meta-analytic Review* (PLoS Medicine, 2010, 148 studies, 308,849 people) · Waldinger & Schulz, *The Good Life* (Harvard Study of Adult Development, since 1938) · *Our Epidemic of Loneliness and Isolation* (US Surgeon General, 2023) · *The American Friendship Project* (PLoS One, 2024) · Cox, *The State of American Friendship* (Survey Center on American Life, 2021) · Brake, *Minimizing Marriage* (2012, "amatonormativity") · Oldenburg, *The Great Good Place* (1989, "third places") · Aristotle, *Nicomachean Ethics* ("friendship holds cities together") · Graeber, *Debt* (2011, "everyday communism") · Engels, *The Origin of the Family, Private Property and the State* (1884) · *Men Have No Friends and Women Bear the Burden* (Harper's Bazaar) · Putnam, *Bowling Alone* (2000) · Pahl, *On Friendship* (2000) · Derrida, *Politics of Friendship* (1994). `,
   },
+
+  {
+    id: "parentalite-enfance-neoliberalisme-marchandisation-soin",
+    title: "Faire des enfants, ne pas les voir : la parentalité à l'heure du néolibéralisme",
+    titleEn: "Having children, not seeing them: parenthood in the age of neoliberalism",
+    excerpt: "Les États-Unis sont le seul pays riche sans congé parental payé : les mères reprennent le travail à 7,2 semaines, les pères à 3 jours. Derrière la crise du soin, il y a la marchandisation de la reproduction sociale - des nourrices aux « chaînes mondiales du soin ». Voici comment le néolibéralisme a transformé l'enfance en marchandise.",
+    excerptEn: "The US is the only rich country without paid parental leave: mothers return to work at 7.2 weeks, fathers at 3 days. Behind the crisis of care lies the commodification of social reproduction - from nannies to the 'global care chains'. Here is how neoliberalism turned childhood into a commodity.",
+    date: "2026-09-25",
+    category: "Démocratie & Société",
+    slug: "parentalite-enfance-neoliberalisme-marchandisation-soin",
+    content: `Les États-Unis sont le **seul pays riche au monde sans congé parental payé fédéral**. En moyenne, une mère américaine reprend le travail **7,2 semaines** après l'accouchement - et un père, **3 jours**. Dans les années 1950, un père diplômé du secondaire pouvait faire vivre à lui seul une famille entière ; aujourd'hui, seuls **31 %** des couples avec enfants ont un père qui travaille et une mère au foyer.
+
+Derrière ces chiffres, il y a ce que la philosophe Nancy Fraser appelle la **crise du soin** : le capitalisme dépend d'un travail de reproduction - élever les enfants, soigner, entretenir les liens - qu'il ne paie pas, et qu'il détruit méthodiquement. Cette note raconte comment, sous le néolibéralisme, on en est venu à **faire des enfants qu'on ne voit presque plus**.
+
+## Ce que le capitalisme ne paie pas : la reproduction sociale
+
+Toute économie repose sur un travail invisible : mettre au monde des enfants, les nourrir, les éduquer, les rassurer, les soigner quand ils sont malades. Marx l'appelait la reproduction de la force de travail. Les féministes l'appellent la **reproduction sociale**. Sans lui, aucun travailleur·euse n'existerait, aucune économie ne tiendrait une semaine.
+
+Or, ce travail est structurellement **invisible et non payé**. Fraser le dit crûment : le capitalisme « vit gratuitement » du soin, tout en sapant les conditions qui le rendent possible. Il exige des travailleur·euse·s toujours plus disponibles, puis s'étonne que personne n'ait plus le temps d'élever les enfants.
+
+La conséquence est ce qu'on appelle la « pauvreté en temps » : les parents - surtout les mères - sont pris en étau entre un travail salarié qui exige tout, et des enfants qui exigent tout. Arlie Hochschild a nommé ce piège le « second quart de travail » : après la journée de bureau, commence la journée de soin, non payée, non comptée, infinie.
+
+## D'où venait le soin : communauté, puis famille, puis services payants
+
+Il faut comprendre la trajectoire. Historiquement, le soin des enfants a été porté par trois instances, qui se sont remplacées en cascade - et chaque remplacement a été une **perte** :
+
+1. **La communauté** : autrefois, élever un enfant était l'affaire du village, du clan, du voisinage. Les tantes, les grands-mères, les voisines - tout un réseau collectif et gratuit.
+2. **La famille nucléaire** : avec l'industrialisation, la famille s'est repliée sur elle-même (le couple + les enfants). Déjà un pas vers l'isolement : le soin repose désormais sur une ou deux personnes, presque toujours la mère.
+3. **Les services payants** : sous le néolibéralisme, même la famille n'a plus le temps. Alors on **achète** le soin - nourrice, garderie, nounou. Le soin, de don communautaire, est devenu une **marchandise**.
+
+Et cette marchandisation a un visage : celui des **« chaînes mondiales du soin »**. Hochschild a documenté l'histoire de Vicky Diaz, enseignante diplômée aux Philippines, devenue nounou à Beverly Hills pour **400 $ par semaine** - et qui paie, à son tour, **40 $ par semaine** à une employée de maison restée au pays pour s'occuper de **ses propres enfants**. Le soin est délocalisé, comme une usine : la mère riche achète le soin de la mère pauvre, qui achète le soin d'une femme plus pauvre encore. Au bout de la chaîne, il y a toujours une enfant qu'on ne voit plus.
+
+## La division genrée : le congé parental qui n'existe pas
+
+Le néolibéralisme n'a pas créé le patriarcat. Mais il l'a **verrouillé**.
+
+Partout, le congé parental est divisé de façon genrée : long pour les mères, court (ou inexistant) pour les pères. Le résultat est une prophétie autoréalisatrice : puisque la mère s'arrête plus longtemps, elle « coûte » plus cher à l'employeur, elle « perd » en carrière, elle gagne moins - et il devient « rationnel » qu'elle reste à la maison. Les études le confirment : l'écart de partage du travail domestique n'existe **pas avant** la naissance, et se **creuse après** - les mères font plus de deux heures de travail en plus par jour.
+
+Le congé paternel, quand il est réel et obligatoire (comme dans les pays nordiques), change tout : il égalise le partage, et il fait baisser le coût genré de la parentalité. Le néolibéralisme, en le refusant, entretient l'inégalité.
+
+## L'école comme garderie géante
+
+Il y a un aveu qui traîne dans les plaintes des parents : « l'école est fermée, je ne peux pas **aller travailler** ». L'école n'est plus seulement un lieu d'apprentissage - elle est devenue la **garderie nationale**, l'institution qui garde les enfants pendant que les parents produisent.
+
+Ce n'est pas un hasard : c'est exactement la fonction historique de l'école de masse (nous y reviendrons dans notre note sur [le système éducatif](/blog/ecole-machine-neoliberalisme-formatage-enfance)). Les congés scolaires, les vacances, les journées pédagogiques deviennent des **problèmes logistiques** pour les parents, plutôt que des moments partagés. Et l'enfant, lui, passe l'essentiel de son enfance dans une institution, puis à l'écran - pendant que ses parents travaillent.
+
+## L'enfant-marchandise
+
+Et parce que l'enfant est de moins en moins vu, il est de plus en plus **acheté**.
+
+La sociologue Juliet Schor a montré dans *Born to Buy* comment l'enfance est devenue un marché : publicités jusque dans les salles de classe, marketing viral entre enfants, « placement de produit » dans les dessins animés. L'enfant est traité comme un consommateur dès le berceau - et, faute de temps partagé, on compense par des **objets**. Le cadeau remplace la présence. La consommation remplace le soin.
+
+Le résultat est une enfance à la fois **marchandisée** (on lui vend tout) et **abandonnée** (on ne la voit plus). L'enfant a plus de jouets que jamais, et moins de présence que jamais.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « C'est le choix des parents de travailler autant »
+
+**Ce qu'on nous dit** : chacun·e est libre d'organiser son temps ; si les parents travaillent, c'est leur choix.
+
+**La réalité** : Skocpol l'a chiffré : dans les années 1950, un seul salaire de père suffisait. Aujourd'hui, il faut souvent **deux salaires** pour survivre. Le « choix » de travailler n'en est pas un - c'est une contrainte matérielle, imposée par la stagnation des salaires et la hausse du coût de la vie.
+
+### Mythe 2 : « Élever des enfants, c'est l'affaire privée de chaque famille »
+
+**Ce qu'on nous dit** : la parentalité est une affaire individuelle ; l'État n'a pas à s'en mêler.
+
+**La réalité** : toute la société dépend de la reproduction sociale - c'est-à-dire des enfants. La prétendue « neutralité » de l'État est en réalité un **subventionnement du marché** : il socialise les coûts (l'école), mais privatise le soin (la garde), au profit des employeurs qui récupèrent des travailleur·euse·s disponibles.
+
+### Mythe 3 : « Les femmes sont naturellement plus douées pour le soin »
+
+**Ce qu'on nous dit** : les mères « savent » s'occuper des enfants ; c'est biologique.
+
+**La réalité** : le « talent maternel » est une construction sociale, pas une nature. Les études montrent que l'écart de soin n'existe pas avant la naissance et se creuse après - c'est la preuve qu'il est **produit** par l'organisation du congé et du travail, pas par la biologie. Les pères nordiques, avec un congé obligatoire, s'occupent autant des enfants que les mères.
+
+## Ce qu'on peut faire : le soin comme bien commun
+
+Partout où le soin a été re-socialisé, ça marche :
+
+- **Les congés parentaux nordiques** : la Suède, la Norvège, l'Islande offrent des mois de congé **partagés et obligatoires** pour les deux parents. Résultat : partage plus égal, natalité maintenue, et enfants vus par leurs deux parents.
+- **Les crèches publiques et gratuites** : en France (malgré les coupes) et dans les pays nordiques, la garde collective est un **droit**, pas une marchandise - et un lieu où l'enfant est socialisé, pas stocké.
+- **Le « Buurtzorg » du soin d'enfants** : l'idée néerlandaise d'équipes autonomes, sans hiérarchie, pourrait s'appliquer à la petite enfance - des équipes de quartier qui élèvent les enfants ensemble, comme autrefois.
+- **La « famille choisie » et l'entraide** : des réseaux de parents qui mutualisent la garde, les repas, les trajets - recréant, par le bas, la communauté de soin que le marché a détruite.
+
+## La stratégie communiste : re-socialiser le soin
+
+Un programme matérialiste répond, mécanisme par mécanisme :
+
+**1. Contre la pauvreté en temps → réduire le temps de travail.** La semaine de 32 heures, le salaire à vie (CSGU) : libérer le temps non marchand que le soin exige. On ne peut pas élever des enfants quand on est épuisé·e.
+
+**2. Contre la division genrée → le congé parental partagé et obligatoire.** Des mois de congé pour **les deux** parents, non transférables - comme en Islande. C'est la condition matérielle de l'égalité.
+
+**3. Contre la marchandisation du soin → des services publics et gratuits.** Crèches, garderies, écoles, soins : des **droits**, pas des marchandises. Le soin doit être sorti du marché.
+
+**4. Contre les chaînes mondiales du soin → la régularisation et la dignité des travailleuse·s du care.** Les nounous, les aides-soignantes, les travailleuses migrantes du soin méritent des droits, pas l'exploitation en cascade.
+
+**5. Contre l'enfant-marchandise → interdire la publicité aux enfants.** Comme le réclame depuis des décennies le mouvement contre la publicité ciblant les mineurs : l'enfance ne doit pas être un marché.
+
+La leçon est simple : **on ne « concilie » pas travail et famille en achetant du soin. On les concilie en réorganisant la société pour que le soin redevienne ce qu'il a toujours été - un bien commun, porté par tout le monde, et non une marchandise achetée par ceux qui en ont les moyens.**
+
+## Explorez dans le simulateur
+
+Le module CSGU (salaire à vie), la réduction du temps de travail, et la nationalisation des services publics, dans notre simulateur, modélisent une économie où le soin cesse d'être une marchandise. Activez-les et observez ce que devient une société qui a du temps pour ses enfants.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> Le soin n'est pas une dépense. C'est le socle de tout le reste - et on ne le voit qu'une fois qu'on l'a perdu.
+
+---
+
+**Sources** : Fraser, *Contradictions of Capital and Care* (New Left Review, 2016) · Hochschild, *The Second Shift* (1989) et *The Time Bind* (1997) · Hochschild, *Global Woman: Nannies, Maids and Sex Workers in the New Economy* (2002, « chaînes mondiales du soin ») · Parreñas, *Servants of Globalization* (2001, « the nanny chain ») · Schor, *Born to Buy: The Commercialized Child* (2004) · Skocpol (cité dans *The Daddy Double-Bind*, Columbia Journal of Gender and Law) · *The Landscape of Parental Leave-Taking in the United States* (Timpe et al.) · *The Production of Inequality: The Gender Division of Labor Across the Transition to Parenthood* (PMC) · *Divergent Trends in US Maternity and Paternity Leave* (AJPH) · Esping-Andersen, *The Three Worlds of Welfare Capitalism* (1990). `,
+    contentEn: `The United States is the **only rich country in the world without federal paid parental leave**. On average, an American mother returns to work **7.2 weeks** after giving birth - and a father, **3 days**. In the 1950s, a high-school-educated father could support a whole family alone; today, only **31%** of couples with children have a working father and a stay-at-home mother.
+
+Behind these figures lies what philosopher Nancy Fraser calls the **crisis of care**: capitalism depends on reproductive labour - raising children, caring, sustaining bonds - which it does not pay for, and which it methodically destroys. This note tells how, under neoliberalism, we came to **have children we barely see**.
+
+## What capitalism doesn't pay for: social reproduction
+
+Every economy rests on invisible work: bringing children into the world, feeding them, educating them, reassuring them, caring for them when they are sick. Marx called it the reproduction of labour power. Feminists call it **social reproduction**. Without it, no worker would exist, no economy would last a week.
+
+Yet this work is structurally **invisible and unpaid**. Fraser puts it bluntly: capitalism "lives for free" off care, while undermining the conditions that make it possible. It demands ever-more-available workers, then wonders why no one has time to raise children.
+
+The consequence is "time poverty": parents - especially mothers - are caught between a salaried job that demands everything, and children who demand everything. Arlie Hochschild named this trap the "second shift": after the office day comes the care day, unpaid, uncounted, endless.
+
+## Where care used to come from: community, then family, then paid services
+
+We must understand the trajectory. Historically, childcare was carried by three instances, replacing each other in cascade - and each replacement was a **loss**:
+
+1. **The community**: once, raising a child was the affair of the village, the clan, the neighbourhood. Aunts, grandmothers, neighbours - a whole collective, free network.
+2. **The nuclear family**: with industrialization, the family retreated onto itself (the couple + children). Already a step toward isolation: care now rests on one or two people, almost always the mother.
+3. **Paid services**: under neoliberalism, even the family no longer has time. So care is **bought** - nanny, daycare, au pair. Care, from a communal gift, became a **commodity**.
+
+And this commodification has a face: that of the **"global care chains"**. Hochschild documented the story of Vicky Diaz, a college-educated teacher in the Philippines, who became a nanny in Beverly Hills for **$400 a week** - and who pays, in turn, **$40 a week** to a domestic worker back home to care for **her own children**. Care is outsourced, like a factory: the rich mother buys the poor mother's care, who buys the care of an even poorer woman. At the end of the chain, there is always a child no one sees.
+
+## The gendered division: the parental leave that doesn't exist
+
+Neoliberalism did not create patriarchy. But it **locked it in**.
+
+Everywhere, parental leave is divided by gender: long for mothers, short (or nonexistent) for fathers. The result is a self-fulfilling prophecy: since the mother stops longer, she "costs" more to the employer, she "loses" career, she earns less - and it becomes "rational" for her to stay home. Studies confirm it: the gender gap in domestic work does **not exist before** birth, and **widens after** - mothers do more than two extra hours of work a day.
+
+Paternity leave, when real and compulsory (as in the Nordic countries), changes everything: it equalizes the sharing, and lowers the gendered cost of parenthood. Neoliberalism, by refusing it, maintains inequality.
+
+## School as a giant daycare
+
+There is a confession lurking in parents' complaints: "school is closed, I can't **go to work**". School is no longer just a place of learning - it has become the **national daycare**, the institution that keeps children while parents produce.
+
+This is no accident: it is precisely the historical function of mass schooling (we return to this in our note on [the education system](/blog/ecole-machine-neoliberalisme-formatage-enfance)). School holidays, vacations, pedagogical days become **logistical problems** for parents, rather than shared moments. And the child spends the bulk of their childhood in an institution, then on a screen - while their parents work.
+
+## The child-commodity
+
+And because the child is seen less and less, they are **bought** more and more.
+
+Sociologist Juliet Schor showed in *Born to Buy* how childhood became a market: ads even in classrooms, viral marketing between children, "product placement" in cartoons. The child is treated as a consumer from the cradle - and, lacking shared time, we compensate with **objects**. The gift replaces presence. Consumption replaces care.
+
+The result is a childhood at once **commodified** (everything is sold to it) and **abandoned** (we no longer see it). The child has more toys than ever, and less presence than ever.
+
+## What they tell us / The reality
+
+### Myth 1: "It's parents' choice to work so much"
+
+**What they tell us**: everyone is free to organize their time; if parents work, it's their choice.
+
+**The reality**: Skocpol quantified it: in the 1950s, one father's wage sufficed. Today, **two wages** are often needed to survive. The "choice" to work is not a choice - it is a material constraint, imposed by wage stagnation and the rising cost of living.
+
+### Myth 2: "Raising children is each family's private business"
+
+**What they tell us**: parenthood is an individual affair; the State should stay out.
+
+**The reality**: the whole society depends on social reproduction - that is, on children. The State's alleged "neutrality" is in reality a **subsidy to the market**: it socializes the costs (school), but privatizes care (daycare), for the benefit of employers who get available workers.
+
+### Myth 3: "Women are naturally better at care"
+
+**What they tell us**: mothers "know" how to look after children; it's biological.
+
+**The reality**: "maternal talent" is a social construct, not nature. Studies show the care gap does not exist before birth and widens after - proof that it is **produced** by the organization of leave and work, not by biology. Nordic fathers, with compulsory leave, care for children as much as mothers.
+
+## What we can do: care as a common good
+
+Wherever care was re-socialized, it works:
+
+- **Nordic parental leave**: Sweden, Norway, Iceland offer months of **shared and compulsory** leave for both parents. Result: more equal sharing, maintained birth rates, and children seen by both parents.
+- **Public, free daycare**: in France (despite cuts) and the Nordic countries, collective care is a **right**, not a commodity - and a place where the child is socialized, not stored.
+- **A "Buurtzorg" for childcare**: the Dutch idea of autonomous teams, without hierarchy, could apply to early childhood - neighbourhood teams raising children together, as before.
+- **"Chosen family" and mutual aid**: networks of parents pooling care, meals, trips - recreating, from below, the community of care the market destroyed.
+
+## The communist strategy: re-socialize care
+
+A materialist program answers, mechanism by mechanism:
+
+**1. Against time poverty -> reduce working time.** The 32-hour week, a lifetime wage (CSGU): free the non-market time care demands. You can't raise children when you are exhausted.
+
+**2. Against the gendered division -> shared, compulsory parental leave.** Months of leave for **both** parents, non-transferable - as in Iceland. It is the material condition of equality.
+
+**3. Against the commodification of care -> free public services.** Daycare, schools, care: **rights**, not commodities. Care must be taken out of the market.
+
+**4. Against the global care chains -> dignity and rights for care workers.** Nannies, care aides, migrant care workers deserve rights, not cascading exploitation.
+
+**5. Against the child-commodity -> ban advertising to children.** As the movement against advertising to minors has demanded for decades: childhood must not be a market.
+
+The lesson is simple: **you don't "reconcile" work and family by buying care. You reconcile them by reorganizing society so care becomes what it always was - a common good, carried by everyone, not a commodity bought by those who can afford it.**
+
+## Explore in the simulator
+
+The CSGU (lifetime wage) module, the reduction of working time, and the nationalization of public services, in our simulator, model an economy where care ceases to be a commodity. Activate them and see what a society becomes that has time for its children.
+
+👉 **[Open the simulator](/simulator)**
+
+> Care is not an expense. It is the foundation of everything else - and we only see it once we've lost it.
+
+---
+
+**Sources**: Fraser, *Contradictions of Capital and Care* (New Left Review, 2016) · Hochschild, *The Second Shift* (1989) and *The Time Bind* (1997) · Hochschild, *Global Woman: Nannies, Maids and Sex Workers in the New Economy* (2002, "global care chains") · Parreñas, *Servants of Globalization* (2001, "the nanny chain") · Schor, *Born to Buy: The Commercialized Child* (2004) · Skocpol (cited in *The Daddy Double-Bind*, Columbia Journal of Gender and Law) · *The Landscape of Parental Leave-Taking in the United States* (Timpe et al.) · *The Production of Inequality: The Gender Division of Labor Across the Transition to Parenthood* (PMC) · *Divergent Trends in US Maternity and Paternity Leave* (AJPH) · Esping-Andersen, *The Three Worlds of Welfare Capitalism* (1990). `,
+  },
+
+  {
+    id: "ecole-machine-neoliberalisme-formatage-enfance",
+    title: "L'école-machine : comment on formate les enfants (et on leur vole l'enfance)",
+    titleEn: "The school-machine: how children are formatted (and robbed of their childhood)",
+    excerpt: "« Nos écoles sont des usines, où les produits bruts (les enfants) sont façonnés » - écrivait déjà Cubberley en 1900. Du curriculum caché à la disparition de l'enfance, en passant par le mythe des vacances agraires, voici comment l'école formate les enfants pour le salariat - et comment la libérer.",
+    excerptEn: "'Our schools are factories, where the raw products (children) are shaped' - wrote Cubberley in 1900. From the hidden curriculum to the disappearance of childhood, via the agrarian-vacation myth, here is how school formats children for wage labour - and how to free it.",
+    date: "2026-09-26",
+    category: "Démocratie & Société",
+    slug: "ecole-machine-neoliberalisme-formatage-enfance",
+    content: `Au début du 20e siècle, un grand réformateur de l'éducation américaine, Ellwood Cubberley, écrivait sans détour : « Nos écoles sont, en un sens, des **usines**, où les produits bruts (les enfants) doivent être façonnés en produits répondant aux exigences de la vie. » Un siècle plus tard, la métaphore est devenue la réalité - et l'enfant, une pièce sur une chaîne de montage.
+
+Cette note est la suite de notre texte sur [la parentalité sous le néolibéralisme](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin). Si l'on a des enfants qu'on ne voit plus, c'est en partie parce qu'une institution - l'école - s'en occupe à notre place, et les **formate**. Voici comment, et ce que ça leur coûte.
+
+## L'école est née d'une usine, pas d'un rêve
+
+L'école de masse, telle que nous la connaissons, n'a pas été inventée pour épanouir les enfants. Elle a été inventée pour **produire des travailleurs**.
+
+Son modèle, c'est l'usine de la révolution industrielle : des salles alignées comme des ateliers, des cloches qui sonnent comme des pointeuses, des élèves rangés par âge comme des lots de marchandises, des tâches standardisées, un rythme imposé. Frederick Taylor, le père du « management scientifique », a été appliqué aux salles de classe : découper le savoir en opérations, chronométrer, uniformiser, contrôler. Le but n'était pas la connaissance, c'était la **docilité**.
+
+Ce que l'école enseigne en premier, ce n'est pas la lecture ni le calcul. C'est ce que le sociologue Philip Jackson a appelé, en 1968, le **curriculum caché** :
+
+- **L'obéissance** : rester assis·e, lever la main, attendre son tour, ne pas parler sans permission.
+- **La ponctualité** : arriver à l'heure, respecter la cloche, intérioriser le temps découpé.
+- **La compétition** : notes, classements, « bons » et « mauvais » élèves - apprendre à se mesurer aux autres.
+- **La résignation** : accepter l'ennui, l'autorité arbitraire, le sens absent - « parce que c'est comme ça ».
+
+Autrement dit : l'école n'apprend pas seulement des choses. Elle apprend aux enfants à **être des salarié·e·s** - ponctuels, obéissants, compétitifs, résignés. C'est son curriculum caché, et c'est le plus important de tous.
+
+## Le formatage : priver les enfants de leur enfance
+
+Le théoricien Neil Postman l'a montré dans *La Disparition de l'enfance* (1982) : l'enfance, comme âge distinct, n'a pas toujours existé. Elle est une **invention historique** - née avec l'imprimerie, qui a créé un monde de savoir réservé aux adultes lisant. L'enfance, c'était ce temps où l'on est protégé de la dureté du monde adulte.
+
+Or, ce temps est aujourd'hui **rétréci des deux côtés**. D'un côté, l'école soumet l'enfant dès le plus jeune âge à la logique de l'usine et du rendement (devoirs dès la maternelle, évaluations standardisées, « socles de compétences »). De l'autre, les écrans l'exposent, sans filtre, à tout le monde adulte - publicité, violence, performance. Postman concluait : l'enfance est en train de **disparaître**.
+
+Le résultat est un paradoxe cruel : l'enfant est à la fois **surchargé** (on lui demande d'être performant, de « réussir », de se préparer au marché) et **abandonné** (on ne lui laisse ni le temps libre, ni le jeu, ni l'ennui qui font une enfance). Le jeu, justement - gratuit, non productif, sans but - est le premier ennemi du formatage. On le remplace par des « activités structurées » et des « objectifs pédagogiques ».
+
+## Le parallèle avec l'emploi : une vie entière d'école
+
+La boucle est bouclée, et elle est sinistre. L'école prépare au salariat, et le salariat ressemble à l'école.
+
+| L'école | L'emploi |
+|---|---|
+| Cloche qui sonne | Pointeuse qui badge |
+| Notes, classements | Évaluations, primes, promotions |
+| Obéir au·à la prof | Obéir au·à la supérieur·e |
+| Ennui, sens absent | Aliénation, sens absent |
+| Compétition entre élèves | Compétition entre collègues |
+| Attendre la sonnerie | Attendre la retraite |
+
+Michel Foucault l'avait vu : l'école, la caserne, l'hôpital, la prison et l'usine sont les **institutions disciplinaires** d'une même société - elles fabriquent des corps dociles. L'école n'est pas une anomalie dans le système ; elle en est le **tronc commun**, le moment où l'on apprend à être gouverné·e.
+
+Et le néolibéralisme n'a fait qu'accentuer la machine : sous couvert de « responsabilisation » et de « reddition de comptes », il a installé la **standardisation des tests**, la mise en concurrence des établissements, la « gestion par la performance » des enseignants. L'école n'est plus une usine de corps dociles : c'est une **entreprise** qui forme du « capital humain ».
+
+## Le mythe des vacances (et sa vraie histoire)
+
+Il y a un détail révélateur : les vacances scolaires. On répète partout que les « grandes vacances » d'été viendraient de l'époque où les enfants devaient aider aux champs.
+
+**C'est faux.** Les historiens l'ont démonté : au début du 19e siècle, les écoles rurales tenaient des sessions **l'été** (les routes étaient impraticables en hiver), et les écoles urbaines, elles, fermaient l'été parce que les villes étaient **insalubres** - chaleur, épidémies, absence d'aération. Les longues vacances d'été sont une invention **urbaine**, pas agricole. Le mythe agraire est une légende confortable.
+
+Pourquoi ce détail compte ? Parce qu'il révèle quelque chose de plus profond : le calendrier scolaire n'a jamais été pensé pour les enfants. Il a été pensé pour les adultes - leur santé, leur travail, leurs besoins. Et aujourd'hui, le débat sur les vacances est un débat **entre adultes** : comment garder les enfants pour que les parents puissent produire. L'enfant, lui, n'est jamais consulté.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « L'école est le grand ascenseur social »
+
+**Ce qu'on nous dit** : l'école donne à chacun·e sa chance, indépendamment de l'origine.
+
+**La réalité** : l'école de masse **reproduit** les inégalités plus qu'elle ne les corrige. Les enfants de milieux favorisés arrivent avec un « capital culturel » (vocabulaire, aisance, codes) que l'école valorise et récompense - et qu'elle présente comme du « talent ». Pierre Bourdieu l'a montré : l'école transforme les privilèges de naissance en « mérite ».
+
+### Mythe 2 : « Il faut préparer les enfants au marché du travail »
+
+**Ce qu'on nous dit** : l'école doit former au « capital humain », aux « compétences », à l'« employabilité ».
+
+**La réalité** : c'est là la **vraie** fonction de l'école - et c'est précisément le problème. Former au marché, c'est formater à la docilité, à la compétition et à la résignation. Une école qui prépare « au marché » prépare à l'exploitation.
+
+### Mythe 3 : « Les enfants ont besoin de structure et de discipline »
+
+**Ce qu'on nous dit** : sans cadre strict, sans notes, sans autorité, les enfants « ne font rien ».
+
+**La réalité** : les pédagogies alternatives (Freinet, Montessori, les écoles démocratiques, la Finlande sans notes ni sélection précoce) montrent l'inverse : des enfants **libres** apprennent plus, et mieux. La « structure » est souvent le nom poli de la contrainte.
+
+## L'école autrement : ça existe
+
+- **La Finlande** : pas de sélection précoce, pas de compétition, pas de standardisation à outrance, des enseignant·es autonomes et respecté·es. Résultat : parmi les meilleurs systèmes au monde.
+- **Les pédagogies Freinet et Montessori** : l'enfant acteur de son apprentissage, la coopération plutôt que la compétition.
+- **Les écoles démocratiques** (Summerhill, Sudbury) : les enfants décident collectivement des règles et des programmes - une autogestion scolaire.
+- **Paulo Freire** et la « pédagogie des opprimé·es » : contre le « modèle bancaire » (où l'élève est un récipient qu'on remplit), une éducation qui **émancipe** et qui conscientise.
+
+## La stratégie communiste : désenclaver l'enfance du marché
+
+**1. Contre le formatage → désenclaver l'école du marché.** Une école qui ne forme pas au « capital humain », mais à la **curiosité**, à la **coopération**, à la **pensée critique**. Pas d'évaluation standardisée, pas de mise en concurrence, pas de « performance ».
+
+**2. Contre la disparition de l'enfance → restituer le temps libre.** Le jeu, l'ennui, la flânerie sont des droits de l'enfant, pas des pertes de temps. Réduire les devoirs, allonger les récréations, libérer les après-midis.
+
+**3. Contre la docilité → l'autogestion.** Des écoles où les enfants décident, avec les adultes, des règles et des contenus. La démocratie s'apprend en la pratiquant, pas en la subissant.
+
+**4. Contre la reproduction des inégalités → l'égalité réelle des conditions.** Une école gratuite, mixte, sans filières précoces, qui compense les inégalités de naissance au lieu de les « méritocratiser ».
+
+**5. Contre le parallèle école-emploi → briser la chaîne.** Réduire le temps de travail des adultes (pour qu'ils aient du temps pour les enfants), et cesser de faire de l'école l'antichambre du salariat. Une société communiste n'a pas besoin d'usines à docilité : elle a besoin d'êtres libres.
+
+L'école n'est pas neutre. C'est le lieu où une société décide ce qu'elle veut faire de ses enfants : des **marchandises formatées** pour le marché, ou des **êtres libres** capables de le transformer. Le choix est politique - et il se joue dès la maternelle.
+
+## Explorez dans le simulateur
+
+Le module « éducation » et la réduction du temps de travail, dans notre simulateur, modélisent une société qui libère l'enfance de la logique du marché. Activez-les et observez.
+
+👉 **[Accéder au simulateur](/simulateur)** (mode expert)
+
+> On ne prépare pas les enfants au monde. On leur apprend à le changer.
+
+---
+
+**Sources** : Cubberley (cité dans Larry Cuban, *Schools as Factories*, NEPC) · Jackson, *Life in Classrooms* (1968, « curriculum caché ») · Postman, *The Disappearance of Childhood* (1982) · Illich, *Deschooling Society* (1971) · Freire, *Pedagogy of the Oppressed* (1968, « modèle bancaire ») · Foucault, *Surveiller et punir* (1975, institutions disciplinaires) · Bourdieu & Passeron, *Les Héritiers* (1964) · *A Scoping Review on the Hidden Curriculum in Education* · *From neoliberal policy to neoliberal pedagogy* (J. of Pedagogy) · *Agrarian roots? Debunking the myth of summer vacation* (PBS) · Zimmerman, *How schools got long summer breaks* (LA Times) · Gatto, *Dumbing Us Down* (1992). `,
+    contentEn: `In the early 20th century, a great American education reformer, Ellwood Cubberley, wrote without euphemism: "Our schools are, in a sense, **factories**, in which the raw products (children) are to be shaped and fashioned into products to meet the various demands of life." A century later, the metaphor has become reality - and the child, a part on an assembly line.
+
+This note continues our piece on [parenthood under neoliberalism](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin). If we have children we barely see, it is partly because an institution - school - takes care of them in our place, and **formats** them. Here is how, and what it costs them.
+
+## School was born of a factory, not a dream
+
+Mass schooling, as we know it, was not invented to make children flourish. It was invented to **produce workers**.
+
+Its model is the factory of the industrial revolution: rooms lined up like workshops, bells ringing like time clocks, pupils sorted by age like batches of goods, standardized tasks, an imposed rhythm. Frederick Taylor, the father of "scientific management", was applied to classrooms: carve knowledge into operations, time it, standardize it, control it. The goal was not knowledge, it was **docility**.
+
+What school teaches first is not reading or arithmetic. It is what sociologist Philip Jackson called, in 1968, the **hidden curriculum**:
+
+- **Obedience**: stay seated, raise your hand, wait your turn, don't speak without permission.
+- **Punctuality**: arrive on time, obey the bell, internalize divided time.
+- **Competition**: grades, rankings, "good" and "bad" pupils - learning to measure yourself against others.
+- **Resignation**: accept boredom, arbitrary authority, absent meaning - "because that's how it is".
+
+In other words: school does not only teach things. It teaches children to **be employees** - punctual, obedient, competitive, resigned. That is its hidden curriculum, and it is the most important one of all.
+
+## Formatting: robbing children of their childhood
+
+Theorist Neil Postman showed in *The Disappearance of Childhood* (1982): childhood, as a distinct age, has not always existed. It is a **historical invention** - born with the printing press, which created a world of knowledge reserved for reading adults. Childhood was that time when one is protected from the harshness of the adult world.
+
+But that time is now **shrunk from both sides**. On one side, school subjects the child from the earliest age to factory and productivity logic (homework from kindergarten, standardized assessments, "competency frameworks"). On the other, screens expose them, unfiltered, to the whole adult world - advertising, violence, performance. Postman concluded: childhood is **disappearing**.
+
+The result is a cruel paradox: the child is at once **overloaded** (asked to perform, to "succeed", to prepare for the market) and **abandoned** (denied the free time, the play, the boredom that make a childhood). Play - free, unproductive, purposeless - is the first enemy of formatting. It is replaced by "structured activities" and "pedagogical objectives".
+
+## The parallel with employment: a lifetime of school
+
+The loop is closed, and it is grim. School prepares for wage labour, and wage labour resembles school.
+
+| School | Employment |
+|---|---|
+| The bell rings | The time clock stamps |
+| Grades, rankings | Evaluations, bonuses, promotions |
+| Obey the teacher | Obey the superior |
+| Boredom, absent meaning | Alienation, absent meaning |
+| Competition between pupils | Competition between colleagues |
+| Wait for the bell | Wait for retirement |
+
+Michel Foucault saw it: school, the barracks, the hospital, the prison, and the factory are the **disciplinary institutions** of one society - they manufacture docile bodies. School is not an anomaly in the system; it is its **common trunk**, the moment when one learns to be governed.
+
+And neoliberalism only intensified the machine: under cover of "accountability" and "performance", it installed **standardized testing**, the competition between schools, the "performance management" of teachers. School is no longer a factory of docile bodies: it is a **business** training "human capital".
+
+## The vacation myth (and its real story)
+
+There is a revealing detail: school vacations. Everyone repeats that the long summer break comes from the era when children had to help in the fields.
+
+**That is false.** Historians have dismantled it: in the early 19th century, rural schools held sessions in the **summer** (roads were impassable in winter), while urban schools closed in summer because cities were **unhealthy** - heat, epidemics, no ventilation. The long summer break is an **urban** invention, not an agricultural one. The agrarian myth is a comfortable legend.
+
+Why does this detail matter? Because it reveals something deeper: the school calendar was never designed for children. It was designed for adults - their health, their work, their needs. And today, the debate over vacations is a debate **between adults**: how to keep the children so parents can produce. The child is never consulted.
+
+## What they tell us / The reality
+
+### Myth 1: "School is the great social elevator"
+
+**What they tell us**: school gives everyone a chance, regardless of origin.
+
+**The reality**: mass schooling **reproduces** inequality more than it corrects it. Children from privileged backgrounds arrive with "cultural capital" (vocabulary, ease, codes) that school values and rewards - and presents as "talent". Pierre Bourdieu showed it: school turns birth privileges into "merit".
+
+### Myth 2: "We must prepare children for the labour market"
+
+**What they tell us**: school must train "human capital", "skills", "employability".
+
+**The reality**: that is the **real** function of school - and precisely the problem. Training for the market means formatting for docility, competition, and resignation. A school that prepares "for the market" prepares for exploitation.
+
+### Myth 3: "Children need structure and discipline"
+
+**What they tell us**: without a strict frame, without grades, without authority, children "do nothing".
+
+**The reality**: alternative pedagogies (Freinet, Montessori, democratic schools, Finland without grades or early selection) show the opposite: **free** children learn more, and better. "Structure" is often the polite name for constraint.
+
+## A different school: it exists
+
+- **Finland**: no early selection, no competition, no over-standardization, autonomous and respected teachers. Result: among the best systems in the world.
+- **Freinet and Montessori pedagogies**: the child as actor of their learning, cooperation rather than competition.
+- **Democratic schools** (Summerhill, Sudbury): children collectively decide the rules and programs - school self-management.
+- **Paulo Freire** and the "pedagogy of the oppressed": against the "banking model" (where the pupil is a container to be filled), an education that **emancipates** and raises consciousness.
+
+## The communist strategy: disentangle childhood from the market
+
+**1. Against formatting -> disentangle school from the market.** A school that does not train "human capital", but **curiosity**, **cooperation**, **critical thinking**. No standardized assessment, no competition, no "performance".
+
+**2. Against the disappearance of childhood -> restore free time.** Play, boredom, wandering are children's rights, not wastes of time. Reduce homework, lengthen recess, free the afternoons.
+
+**3. Against docility -> self-management.** Schools where children decide, with adults, the rules and contents. Democracy is learned by practising it, not by enduring it.
+
+**4. Against the reproduction of inequality -> real equality of conditions.** A free, mixed school, without early tracking, that compensates for birth inequalities instead of "meritocratizing" them.
+
+**5. Against the school-employment parallel -> break the chain.** Reduce adults' working time (so they have time for children), and stop making school the antechamber of wage labour. A communist society has no need for docility factories: it needs free beings.
+
+School is not neutral. It is where a society decides what it wants to do with its children: **formatted commodities** for the market, or **free beings** capable of transforming it. The choice is political - and it begins in kindergarten.
+
+## Explore in the simulator
+
+The "education" module and the reduction of working time, in our simulator, model a society that frees childhood from market logic. Activate them and observe.
+
+👉 **[Open the simulator](/simulator)** (expert mode)
+
+> You don't prepare children for the world. You teach them to change it.
+
+---
+
+**Sources**: Cubberley (cited in Larry Cuban, *Schools as Factories*, NEPC) · Jackson, *Life in Classrooms* (1968, "hidden curriculum") · Postman, *The Disappearance of Childhood* (1982) · Illich, *Deschooling Society* (1971) · Freire, *Pedagogy of the Oppressed* (1968, "banking model") · Foucault, *Discipline and Punish* (1975, disciplinary institutions) · Bourdieu & Passeron, *The Inheritors* (1964) · *A Scoping Review on the Hidden Curriculum in Education* · *From neoliberal policy to neoliberal pedagogy* (J. of Pedagogy) · *Agrarian roots? Debunking the myth of summer vacation* (PBS) · Zimmerman, *How schools got long summer breaks* (LA Times) · Gatto, *Dumbing Us Down* (1992). `,
+  },
+
+  {
+    id: "grand-age-marchandisation-soin-aines-neoliberalisme",
+    title: "Le grand âge à l'encan : la marchandisation du soin des aîné·es",
+    titleEn: "Old age for sale: the commodification of eldercare",
+    excerpt: "70 % des maisons de retraite américaines sont à but lucratif - et quand le capital-investissement les rachète, la mortalité des résident·es augmente de 11 %. C'est le pendant, à la fin de la vie, de la marchandisation de l'enfance. Voici la machine, et comment la démonter.",
+    excerptEn: "70% of US nursing homes are for-profit - and when private equity buys them, residents' mortality rises by 11%. It is the counterpart, at the end of life, of the commodification of childhood. Here is the machine, and how to dismantle it.",
+    date: "2026-09-27",
+    category: "Démocratie & Société",
+    slug: "grand-age-marchandisation-soin-aines-neoliberalisme",
+    content: `Aux États-Unis, plus de **70 % des maisons de retraite** sont désormais gérées dans un but lucratif. Et une étude sur les données Medicare a trouvé un résultat glaçant : quand un **fonds de capital-investissement** rachète une maison de retraite, la **mortalité des résident·es augmente de 11 %**. Pendant ce temps, des fonds immobiliers (les REIT) encaissent des loyers - jusqu'à **plus d'un million de dollars par an** pour un seul établissement en déficit - tandis que les résident·es « languissent ».
+
+C'est le pendant exact, à l'autre bout de la vie, de ce que nous avons décrit pour l'enfance dans notre note sur [la parentalité](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin). Le soin des aîné·es subit la même trajectoire : communauté → famille → marchandise. Voici comment, et comment le reprendre.
+
+## La même histoire qu'au début de la vie
+
+Relisons la trajectoire. Pour les enfants comme pour les aîné·es, le soin a suivi trois étapes :
+
+1. **La communauté** : autrefois, les personnes âgées vivaient parmi les leurs, soignées par le clan, le village, la famille élargie - pas reléguées dans des institutions.
+2. **La famille** : avec l'industrialisation et la nucléarisation de la famille, le soin des aîné·es est retombé sur quelques proches - presque toujours des **femmes**, dans le fameux « rôle de la fille ».
+3. **Les services payants** : sous le néolibéralisme, les familles n'ont plus le temps (ni souvent les moyens). Alors on **achète** le soin - maison de retraite, EHPAD, aide à domicile. Et comme pour les enfants, le soin est devenu une marchandise.
+
+La différence, c'est que pour les aîné·es, la marchandisation est **plus brutale encore** : il n'y a pas de « maternelle publique » pour le grand âge. Là où la petite enfance a (au moins en partie) des services publics, le grand âge a été **livré au marché**.
+
+## Le capital-investissement entre dans la chambre
+
+La preuve que cette marchandisation tue : l'entrée du capital-investissement et des REIT dans les maisons de retraite.
+
+Les REIT (Real Estate Investment Trusts) sont des fonds immobiliers qui rachètent les **murs** des maisons de retraite, puis les louent à des exploitants - en exigeant un taux d'occupation minimal (parfois 80 %), en choisissant eux-mêmes la société de gestion, et en encaissant des loyers pendant que l'établissement « tourne à perte ». Les résident·es deviennent, littéralement, des **loyers vivants**. Un journaliste a résumé la logique : « des corps dans les lits » monétisés comme des actifs immobiliers.
+
+Et les études confirment le pire : la propriété par le capital-investissement entraîne une **baisse du personnel soignant**, une **baisse du respect des normes**, et une **hausse de la mortalité**. Le profit, ici, ne se fait pas « malgré » la mauvaise qualité des soins - il se fait **par** elle. Moins de soignant·es = moins de coûts = plus de profit.
+
+## Ce que la pandémie a révélé
+
+La pandémie de COVID-19 a été le révélateur brutal de cette logique. Les maisons de retraite - en particulier les établissements à but lucratif, sous-staffés et sous-financés - ont été des **foyers de mort**. Des milliers de résident·es sont décédé·es, souvent seuls, souvent sans que les familles puissent les voir. La « protection » invoquée était en réalité l'**abandon** : on a fermé les portes, et on a laissé mourir.
+
+Ce n'était pas un accident de gestion. C'était la **forme achevée** d'un système qui traite les aîné·es comme un coût à minimiser. Quand le soin est une marchandise, les vies qui « rapportent moins » sont les premières sacrifiées.
+
+## La « génération sandwich » et les chaînes du soin
+
+Au milieu de cette crise, il y a les femmes - encore elles - de la **« génération sandwich »** : celles qui doivent, en même temps, s'occuper de leurs enfants **et** de leurs parents vieillissants. Entre deux, elles travaillent. Le néolibéralisme a créé un étau : les enfants en bas, les aîné·es en haut, et au milieu, une femme épuisée.
+
+Et là encore, la chaîne se mondialise : comme pour les nourrices, des travailleuses migrantes - souvent philippines, indiennes, ou d'Europe de l'Est - sont recrutées pour soigner les aîné·es des pays riches, en laissant **leurs propres parents** au pays, soignés à leur tour par d'autres, plus pauvres encore. C'est la « chaîne mondiale du soin » de Hochschild, appliquée à la fin de la vie.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « Les maisons de retraite protègent les aîné·es »
+
+**Ce qu'on nous dit** : en institution, les personnes âgées sont « en sécurité », « bien soignées », « surveillées ».
+
+**La réalité** : pour les établissements à but lucratif, la sécurité des résident·es est une **variable d'ajustement**. Sous-effectif chronique, négligences documentées, et une mortalité qui augmente avec la financiarisation. La « protection » est souvent le nom du profit.
+
+### Mythe 2 : « Les familles ne veulent plus s'occuper de leurs aîné·es »
+
+**Ce qu'on nous dit** : on « place » ses parents parce qu'on n'a plus le cœur, plus le temps, plus l'envie.
+
+**La réalité** : les familles n'ont pas « perdu le cœur » - elles ont **perdu le temps**. Sans congé de soignant, sans services publics, sans réduction du temps de travail, s'occuper d'un parent dépendant est devenu matériellement impossible pour la plupart. On ne « choisit » pas l'EHPAD : on y est acculé·e.
+
+### Mythe 3 : « Vieillir, ça coûte trop cher à la société »
+
+**Ce qu'on nous dit** : le « fardeau » du vieillissement justifie l'austérité et le recours au privé.
+
+**La réalité** : le coût du grand âge est un **choix politique**, pas une fatalité démographique. Des modèles comme Buurtzorg aux Pays-Bas montrent qu'un soin de **meilleure qualité** peut coûter **moins cher** - à condition d'enlever la couche du profit et de la bureaucratie. Ce qui « coûte cher », ce n'est pas le soin : c'est le profit.
+
+## Ce qu'on peut faire : des aîné·es qui ne sont pas une marchandise
+
+- **Buurtzorg (Pays-Bas)** : des équipes autonomes d'infirmières, sans hiérarchie ni managers, qui soignent à domicile. Résultat : **plus de satisfaction** (des patient·es et des soignant·es), **moins de coûts**, et des soignant·es qui restent. La preuve qu'un soin humain est plus efficace - et moins cher - qu'un soin industrialisé.
+- **Humanitas (Pays-Bas)** : un habitat **intergénérationnel** où des étudiant·es logent gratuitement dans une maison de retraite, en échange de **30 heures par mois** passées avec les résident·es. Le soin redevient une relation, pas un service.
+- **L'habitat partagé et le cohabitat seniors** : des groupes qui mutualisent logement, repas et entraide - recréant la communauté de soin que le marché a dissoute.
+- **Les « maisons de retraite » autogérées** : des collectifs d'aîné·es qui organisent eux-mêmes leur lieu de vie, sans promoteur ni fonds de pension.
+
+## La stratégie communiste : re-socialiser le grand âge
+
+**1. Contre la financiarisation → interdire le profit dans le soin.** Le capital-investissement, les REIT et les fonds de pension n'ont rien à faire dans les maisons de retraite. Le soin est un droit, pas un actif immobilier.
+
+**2. Contre l'abandon → des services publics et gratuits.** Comme pour la petite enfance : des établissements et des soins à domicile **publics**, gratuits, suffisants, dotés en personnel. Le grand âge doit être un service public, pas un marché.
+
+**3. Contre l'isolement → l'intergénérationnel et le communautaire.** Généraliser le modèle Humanitas : des lieux de vie mêlant les générations, où le soin est une relation réciproque, pas un service payé.
+
+**4. Contre la « génération sandwich » → le congé de soignant et la réduction du temps de travail.** Un congé payé pour soigner ses proches, pour les femmes comme pour les hommes - et une semaine plus courte pour que le soin ne soit plus une course.
+
+**5. Contre la délocalisation du soin → la dignité des travailleuses du care.** Régulariser, payer dignement, et reconnaître le travail de soin - ici et dans les pays d'origine.
+
+La leçon est la même qu'au début de la vie : **une société se juge à la façon dont elle traite celles et ceux qui ne « produisent » plus.** Tant que le grand âge sera un marché, les aîné·es seront des coûts à minimiser. Le re-socialiser, c'est reconnaître que le soin - du berceau à la tombe - est la première des richesses.
+
+## Explorez dans le simulateur
+
+Le module « santé » et « nationalisation des services », dans notre simulateur, modélisent un système de soin public, gratuit et doté en personnel - pour tous les âges. Activez-les et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> On ne « coûte » pas cher parce qu'on vieillit. On est sacrifié parce qu'on ne rapporte plus.
+
+---
+
+**Sources** : *Does Private Equity Investment in Healthcare Benefit Patients? Evidence from Nursing Homes* (SSRN, mortalité +11 %) · CBS News, *As investors pour in, for-profit nursing homes leave some seniors in need* · KFF Health News / NPR, *Real Estate Investors Profit From Long-Term Care While Residents Languish* · *Bodies in the Beds: REITs, Private Equity, and Nursing Homes* (Georgia State Law Review) · Buurtzorg (The Conversation, Springer, buurtzorg.com) · *Intergenerational Housing: The Case of Humanitas Netherlands* (J. of Housing for the Elderly) · Hochschild, *Global Woman* (2002, chaînes du soin) · Fraser, *Contradictions of Capital and Care* (2016). `,
+    contentEn: `In the United States, over **70% of nursing homes** are now run for profit. And a study on Medicare data found a chilling result: when a **private-equity fund** buys a nursing home, residents' **mortality rises by 11%**. Meanwhile, real-estate funds (REITs) collect rent - up to **over a million dollars a year** for a single deficit-running facility - while residents "languish".
+
+This is the exact counterpart, at the other end of life, of what we described for childhood in our note on [parenthood](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin). Eldercare follows the same trajectory: community → family → commodity. Here is how, and how to take it back.
+
+## The same story as at the beginning of life
+
+Let us re-read the trajectory. For children as for elders, care has followed three stages:
+
+1. **The community**: once, elderly people lived among their own, cared for by the clan, the village, the extended family - not relegated to institutions.
+2. **The family**: with industrialization and the nuclearization of the family, eldercare fell on a few relatives - almost always **women**, in the famous "daughter's role".
+3. **Paid services**: under neoliberalism, families no longer have the time (nor often the means). So care is **bought** - nursing home, assisted living, home care. And as for children, care became a commodity.
+
+The difference is that for elders, commodification is **even more brutal**: there is no "public preschool" for old age. Where early childhood has (at least partly) public services, old age has been **handed to the market**.
+
+## Private equity enters the bedroom
+
+Proof that this commodification kills: the entry of private equity and REITs into nursing homes.
+
+REITs (Real Estate Investment Trusts) are property funds that buy the **walls** of nursing homes, then rent them to operators - demanding a minimum occupancy rate (sometimes 80%), choosing the management company themselves, and collecting rent while the facility "runs at a loss". Residents become, literally, **living rent**. A journalist summed up the logic: "bodies in the beds" monetized as real-estate assets.
+
+And studies confirm the worst: private-equity ownership leads to **fewer nursing staff**, **lower compliance with care standards**, and **higher mortality**. Profit here is not made "despite" poor care quality - it is made **through** it. Fewer caregivers = fewer costs = more profit.
+
+## What the pandemic revealed
+
+The COVID-19 pandemic was the brutal reveal of this logic. Nursing homes - especially for-profit, understaffed, underfunded ones - were **hotbeds of death**. Thousands of residents died, often alone, often without families able to see them. The "protection" invoked was in reality **abandonment**: doors were closed, and people were left to die.
+
+This was not a management accident. It was the **finished form** of a system that treats elders as a cost to minimize. When care is a commodity, the lives that "yield less" are the first sacrificed.
+
+## The "sandwich generation" and the care chains
+
+In the middle of this crisis, there are the women - again - of the **"sandwich generation"**: those who must, at the same time, care for their children **and** their ageing parents. In between, they work. Neoliberalism created a vice: children below, elders above, and in the middle, an exhausted woman.
+
+And here too, the chain goes global: as with nannies, migrant care workers - often Filipina, Indian, or Eastern European - are recruited to care for the elders of rich countries, leaving **their own parents** behind, cared for in turn by others, poorer still. It is Hochschild's "global care chain", applied to the end of life.
+
+## What they tell us / The reality
+
+### Myth 1: "Nursing homes protect elders"
+
+**What they tell us**: in institutions, the elderly are "safe", "well cared for", "watched over".
+
+**The reality**: for for-profit facilities, residents' safety is an **adjustment variable**. Chronic understaffing, documented neglect, and mortality that rises with financialization. "Protection" is often the name of profit.
+
+### Myth 2: "Families no longer want to care for their elders"
+
+**What they tell us**: people "place" their parents because they no longer have the heart, the time, the will.
+
+**The reality**: families have not "lost heart" - they have **lost time**. Without caregiver leave, without public services, without reduced working time, caring for a dependent parent has become materially impossible for most. One does not "choose" the nursing home: one is pushed into it.
+
+### Myth 3: "Ageing costs society too much"
+
+**What they tell us**: the "burden" of ageing justifies austerity and the turn to the private sector.
+
+**The reality**: the cost of old age is a **political choice**, not a demographic fatality. Models like Buurtzorg in the Netherlands show that **better-quality** care can cost **less** - provided you remove the layer of profit and bureaucracy. What "costs" is not care: it is profit.
+
+## What we can do: elders who are not a commodity
+
+- **Buurtzorg (Netherlands)**: autonomous teams of nurses, without hierarchy or managers, caring at home. Result: **more satisfaction** (patients and caregivers), **lower costs**, and caregivers who stay. Proof that humane care is more effective - and cheaper - than industrialized care.
+- **Humanitas (Netherlands)**: **intergenerational** housing where students live rent-free in a nursing home, in exchange for **30 hours a month** spent with residents. Care becomes a relationship again, not a service.
+- **Shared housing and senior co-housing**: groups pooling housing, meals, and mutual aid - recreating the community of care the market dissolved.
+- **Self-managed "nursing homes"**: collectives of elders organizing their own living place, without developers or pension funds.
+
+## The communist strategy: re-socialize old age
+
+**1. Against financialization -> ban profit in care.** Private equity, REITs, and pension funds have no business in nursing homes. Care is a right, not a real-estate asset.
+
+**2. Against abandonment -> free public services.** As for early childhood: **public**, free, sufficient, well-staffed facilities and home care. Old age must be a public service, not a market.
+
+**3. Against isolation -> the intergenerational and the communal.** Generalize the Humanitas model: places of life mixing generations, where care is a reciprocal relationship, not a paid service.
+
+**4. Against the "sandwich generation" -> caregiver leave and reduced working time.** Paid leave to care for one's relatives, for women as for men - and a shorter week so care is no longer a race.
+
+**5. Against the offshoring of care -> dignity for care workers.** Regularize, pay decently, and recognize care work - here and in countries of origin.
+
+The lesson is the same as at the beginning of life: **a society is judged by how it treats those who no longer "produce".** As long as old age is a market, elders will be costs to minimize. To re-socialize it is to recognize that care - from cradle to grave - is the first of all riches.
+
+## Explore in the simulator
+
+The "health" module and "nationalization of services", in our simulator, model a public, free, well-staffed care system - for all ages. Activate them and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> You don't "cost" more because you age. You are sacrificed because you no longer yield.
+
+---
+
+**Sources**: *Does Private Equity Investment in Healthcare Benefit Patients? Evidence from Nursing Homes* (SSRN, +11% mortality) · CBS News, *As investors pour in, for-profit nursing homes leave some seniors in need* · KFF Health News / NPR, *Real Estate Investors Profit From Long-Term Care While Residents Languish* · *Bodies in the Beds: REITs, Private Equity, and Nursing Homes* (Georgia State Law Review) · Buurtzorg (The Conversation, Springer, buurtzorg.com) · *Intergenerational Housing: The Case of Humanitas Netherlands* (J. of Housing for the Elderly) · Hochschild, *Global Woman* (2002, care chains) · Fraser, *Contradictions of Capital and Care* (2016). `,
+  },
 ];
 
 const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(
