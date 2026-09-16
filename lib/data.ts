@@ -8503,7 +8503,7 @@ Karl Marx appelait la première étape l'**« accumulation primitive »** : le m
 
 Un commun, c'est une ressource ou un bien géré collectivement par une communauté : l'eau, l'air, la terre, les pâturages, les forêts, les minerais, le ciel, le génome. Personne n'en est « propriétaire » - et c'est précisément ce qui fait d'eux des cibles.
 
-L'appropriation prend toutes les formes : la **clôture des communs** anglaise (clôturer les terres communes au nom de la « productivité »), la conquête (l'or des Amériques), la loi (le Homestead Act de 1862 qui distribue gratuitement les terres autochtones), ou la technologie (pomper l'eau d'une nappe avant que quiconque ne puisse s'y opposer).
+L'appropriation prend toutes les formes : la **clôture des communs** anglaise (l'*enclosure*, comme la nomment les historiens, c'est-à-dire clôturer les terres communes au nom de la « productivité »), la conquête (l'or des Amériques), la loi (le Homestead Act de 1862 qui distribue gratuitement les terres autochtones), ou la technologie (pomper l'eau d'une nappe avant que quiconque ne puisse s'y opposer).
 
 ### Étape 2 - Revendre
 

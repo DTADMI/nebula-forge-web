@@ -111,3 +111,21 @@ L'ordre suit une logique argumentative en entonnoir :
 4. **Proposer** (Parties VI et VII) : les issues - la justice, la redistribution, l'outil.
 
 Chaque partie est autonome, et les notes se croisent par des liens internes. L'ordre ici proposé peut être recomposé en sous-livres (ex. un volume « l'intime », un volume « la machine »).
+
+---
+
+## Titres recommandés
+
+Trois propositions, de la plus « programmatique » à la plus « évocatrice » :
+
+| Titre | Sous-titre | Pourquoi |
+|---|---|---|
+| **Le capital n'aura pas nos cœurs** | Critique du capitalisme et stratégies de sortie | Capte le fil du livre (la colonisation de l'intime + la résistance) ; « capital » fait écho à « capitale » (Montréal) ; militant mais accessible ; renverse le fatalisme |
+| **Défaire le capitalisme** | Ce qu'il nous fait, et comment s'en sortir | Direct, programmatique ; nomme le geste du livre (défataliser, défaire ce qui a été fait) |
+| **La fin du monde, ou la fin du capitalisme ?** | Et autres questions qu'on n'ose pas poser | L'inversion de Fisher ; provocateur, accroche immédiatement ; pose la thèse centrale dès le titre |
+
+**Recommandation principale** : *Le capital n'aura pas nos cœurs*, qui réunit le diagnostic (l'intime marchandisé) et l'issue (la résistance), tout en portant l'ancrage montréalais en filigrane.
+
+## Chapitres à écrire (gaps)
+
+Le livre contient les **stratégies** (chaque note se clôt sur une section « stratégie communiste ») et des exemples montréalais ponctuels (logement, urbanisme, élections, simulateur Québec/Canada). En revanche, il ne contient **pas encore** de synthèse programmatique consolidée : un chapitre « **Un programme pour Montréal** » qui assemblerait, en une plateforme cohérente, l'ensemble des stratégies dispersées (logement, transports, services publics, souveraineté alimentaire, soin, démocratie) pour en faire un programme politique centré sur Montréal/Québec, à l'image du projet énoncé dans la note de position éditoriale. C'est le chapitre de clôture naturel du livre - à rédiger.
