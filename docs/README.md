@@ -66,6 +66,16 @@ The economic redistribution simulator (`/simulator`) lets users explore wealth r
 - **Blog post**: `/blog/simulateur-redistribution-quebec-canada-2026`
 - **Documentation**: `docs/simulator-analysis.md`
 
+### Blog & Content Strategy
+
+The NFW blog publishes editorial notes (economy, politics, health, housing, democracy) written with a **truthful and objective but explicitly not neutral** stance (Marxist, materialist, anti-imperialist, decolonial). Blog content lives in `lib/data.ts`.
+
+| Document | Purpose |
+|---|---|
+| `docs/technical/blog-communication-strategies.md` | Evidence-based communication patterns (10 patterns, cognitive psychology / neurobiology, with DOIs) |
+| `.agents/skills/blog-writing-style/SKILL.md` | Operational skill for writing/revising/auditing blog posts |
+| `AGENTS.md` (NF-BLOG-001/002) | Hard rules: every post uses >=1 pattern, hook, sources, FR+EN, no neutral-both-sides |
+
 ### Deployment
 
 ```bash

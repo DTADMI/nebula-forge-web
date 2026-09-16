@@ -44,14 +44,23 @@ All blog posts in lib/data.ts must follow the blog writing style defined in .age
 The blog is **truthful and objective, but explicitly not neutral.** It is, among other things, a project of rehabilitating the historical truth about communism and of building the premises of a political program. Its declared epistemology is **Marxist, materialist, anti-imperialist and decolonial**. Never add editorial disclaimers claiming neutrality or impartiality to blog posts; if a post contains one, remove or correct it. Facts must be accurate and sourced, but the articles take a side - and say so.
 
 - Every blog post MUST open with a hook (quote, statistic, or vivid image) in the first 3 sentences.
-- Where applicable, posts MUST use the myth-busting format: Ce qu on nous dit / La realite.
+- Where applicable, posts MUST use the myth-busting format: Ce qu'on nous dit / La realite.
 - Every claim of fact MUST be backed by at least one source in the Sources section.
 - Every post MUST connect its topic to at least one existing or planned simulator module.
-- Every post MUST end with a punchy conclusion � never trail off weakly.
+- Every post MUST end with a punchy conclusion - never trail off weakly.
 - Every post MUST have both FR (primary) and EN versions using content and contentEn fields.
 - Paragraphs: 2-4 sentences max. Bold key phrases. Use blockquotes for emphasis.
 - Pop culture references and analogies are encouraged but must illuminate, not distract.
 - No info-dumping. Numbers tell a story, not a spreadsheet.
+
+### Blog Communication Patterns (NF-BLOG-002)
+
+Every blog post MUST embody **at least one** of the ten evidence-based communication patterns documented in `docs/technical/blog-communication-strategies.md` (section 3) and implemented in the `blog-writing-style` skill. The patterns are grounded in peer-reviewed cognitive psychology, neurobiology, and science communication.
+
+- The ten patterns: (1) information-gap hook, (2) myth-busting, (3) analogical bridge, (4) narrative transportation, (5) humanized numbers, (6) problem-agitate-solution, (7) local anchoring, (8) primacy-recency sandwich, (9) "why this matters to you" framing, (10) demanding simplicity.
+- Every post MUST pass the ethical test: does the technique make the reader **more** lucid, or less? Clickbait, manufactured FOMO, fear-mongering, and deception are forbidden regardless of effectiveness.
+- Anti-patterns are forbidden: seductive off-topic details, untranslated jargon, walls of raw numbers, misleading analogies, false neutrality, weak conclusions.
+- The canonical evidence base (with DOIs) is `docs/technical/blog-communication-strategies.md`. The skill `.agents/skills/blog-writing-style/SKILL.md` is its operational companion.
 
 ### Search And Shell
 

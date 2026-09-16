@@ -22,7 +22,9 @@ const BLOG_POSTS: BlogPost[] = [
     date: "2026-05-01",
     category: "Announcements",
     slug: "welcome-to-nebula-forge",
-    content: `Nebula Forge Digital Studio is proud to announce its launch. We are building a portfolio of innovative digital products across gaming, social platforms, finance, and creative tools.
+    content: `Every product we build starts with the same question: what would the world look like if software were designed for joy, discovery, and community - not for addiction, FOMO, and extraction?
+
+That question is why **Nebula Forge Digital Studio** exists. We are building a portfolio of digital products across gaming, social platforms, finance, and creative tools.
 
 Our flagship product, **QuestHunt**, is already live — transforming how people explore cities through gamified adventures. Behind it, a pipeline of exciting projects is taking shape.
 
@@ -35,7 +37,7 @@ Our flagship product, **QuestHunt**, is already live — transforming how people
 - **GameHub**: WebGPU-powered gaming platform
 - **AscentLegacy**: Worldbuilding exploring African civilizations
 
-> "Building immersive digital experiences across gaming, social platforms, finance, and creative tools."
+> "Building immersive digital expériences across gaming, social platforms, finance, and creative tools."
 
 Follow our journey as we bring these projects to life.`,
   },
@@ -869,7 +871,7 @@ Le problème n'est pas technique. Il n'est pas économique. **Il est politique.*
 
 ### Contrôle des loyers
 6. DIW Berlin (2024). « Rent control effects: an almost complete review of the literature »
-7. Monràs, J. & García-Montalvo, J. (2024). « Second-Generation Rent Controls in Catalonia ». *UCLA Anderson*
+7. Monràs, J. & García-Montalvo, J. (2024). « Second-Génération Rent Controls in Catalonia ». *UCLA Anderson*
 
 ### Modèles internationaux
 8. The Guardian (2024). « How Vienna became the world's most livable city »
@@ -1881,7 +1883,7 @@ La question n'est pas « combien coûte la santé publique ? » — c'est **« c
 17. Globe and Mail (2025). « Alberta Bill 11: public-private health care model breaches Canada Health Act »
 
 ### Pharmaceutiques et financiarisation
-18. Federal Trade Commission (2024). « FTC sues prescription drug middlemen for artificially inflating insulin prices »
+18. Fédéral Trade Commission (2024). « FTC sues prescription drug middlemen for artificially inflating insulin prices »
 19. Annals of Internal Medicine (2013). « Hospital Administrative Costs in Eight Nations », Health Affairs
 20. Hardman & Co (2024). « 2024 Pharma Statistics »
 21. Fierce Pharma (2024). « Top 20 Pharma Companies 2024 Revenue »
@@ -3297,10 +3299,10 @@ Quebec has a caregiver shortage? No. It has an abundance of underused caregivers
 
   {
     id: "dark-patterns-democratie",
-    title: "Comment les dark patterns detruisent la democratie - et pourquoi nous avons une Directive Premiere",
-    excerpt: "88,2% des bannieres cookies violent le RGPD. Amazon gagne 2,3 G$ par an d'abonnements non-desires. Les dark patterns ne sont pas un bug - ils sont le moteur du capitalisme numerique.",
+    title: "Comment les dark patterns détruisent la démocratie - et pourquoi nous avons une Directive Première",
+    excerpt: "88,2% des bannières cookies violent le RGPD. Amazon gagne 2,3 G$ par an d'abonnements non-désirés. Les dark patterns ne sont pas un bug - ils sont le moteur du capitalisme numérique.",
     date: "2026-09-10",
-    category: "Design & Societe",
+    category: "Design & Société",
     slug: "dark-patterns-democratie-directive-premiere",
     content: `# Comment les dark patterns détruisent la démocratie — et pourquoi nous avons une Directive Première
 
@@ -3481,7 +3483,7 @@ Le principe fondamental de la démocratie libérale est que les citoyens font de
 
 ### 3. Régression fiscale cognitive
 
-L'étude de Lund University sur « Digital Distraction, Attention Regulation, and Inequality » (2024) démontre que **la capacité à résister aux dark patterns est inégalement répartie selon le capital économique et éducatif.** Les dark patterns sont un impôt régressif sur l'attention — les plus vulnérables paient le plus.
+L'étude de Lund University sur « Digital Distraction, Attention Régulation, and Inequality » (2024) démontre que **la capacité à résister aux dark patterns est inégalement répartie selon le capital économique et éducatif.** Les dark patterns sont un impôt régressif sur l'attention — les plus vulnérables paient le plus.
 
 ### 4. Normalisation de la tromperie
 
@@ -3916,9 +3918,9 @@ Change the economic model. Everything else is a band-aid on a hemorrhage.
   {
     id: "semiologie-hud-attention",
     title: "Pourquoi un pictogramme au bon endroit est un acte politique",
-    excerpt: "Chaque pixel d une interface est une decision politique. Comment le capitalisme exploite la surcharge informationnelle et pourquoi nous avons des regles de semiologie HUD.",
+    excerpt: "Chaque pixel d'une interface est une décision politique. Comment le capitalisme exploite la surcharge informationnelle et pourquoi nous avons des règles de sémiologie HUD.",
     date: "2026-09-10",
-    category: "Design & Societe",
+    category: "Design & Société",
     slug: "semiologie-hud-attention-economie",
     content: `# Pourquoi un pictogramme au bon endroit est un acte politique — Sémiologie HUD et économie de l'attention
 
@@ -4037,7 +4039,7 @@ Résultat : une « course aux armements attentionnelle » où chaque interface d
 
 ### 3. L'inégalité face à la distraction
 
-L'étude « Digital Distraction, Attention Regulation, and Inequality » (Philosophy & Technology, 2024) démontre que **la capacité à résister à la distraction numérique est inégalement répartie.**
+L'étude « Digital Distraction, Attention Régulation, and Inequality » (Philosophy & Technology, 2024) démontre que **la capacité à résister à la distraction numérique est inégalement répartie.**
 
 Les personnes avec plus de capital économique et éducatif ont plus de ressources pour :
 - Acheter des outils de blocage de pub / distraction
@@ -4235,24 +4237,24 @@ A pictogram in the right place, that doesn't move, that says exactly what it mus
   },
   {
     id: "design-pro-social-anti-extraction",
-    title: "Construire pour la joie, pas pour la retention - Design pro-social vs optimisation de l engagement",
-    excerpt: "La retention mesure l addiction, pas la qualite. Pourquoi nous avons banni les streaks, les notifications FOMO et les dark patterns de retention pour nos jeux.",
+    title: "Construire pour la joie, pas pour la rétention - Design pro-social vs optimisation de l'engagement",
+    excerpt: "La rétention mesure l'addiction, pas la qualité. Pourquoi nous avons banni les streaks, les notifications FOMO et les dark patterns de rétention pour nos jeux.",
     date: "2026-09-10",
-    category: "Design & Societe",
+    category: "Design & Société",
     slug: "design-pro-social-anti-extraction-retention",
-    content: `# Construire pour la joie, pas pour la retenion - Design pro-social vs optimisation de l'engagement
+    content: `# Construire pour la joie, pas pour la rétention - Design pro-social vs optimisation de l'engagement
 
-> Nebula Forge Digital Studio - 10 septembre 2026 - Design & Societe
+> Nebula Forge Digital Studio - 10 septembre 2026 - Design & Société
 
 ## Ce qu'on nous dit
 
-> Un bon produit, c'est un produit engageant. Si les gens passent du temps dessus, c'est qu'ils l'aiment. La retention est le meilleur indicateur de qualite.
+> Un bon produit, c'est un produit engageant. Si les gens passent du temps dessus, c'est qu'ils l'aiment. La retention est le meilleur indicateur de qualité.
 
-## La realite
+## La réalité
 
-La retention mesure l'addiction, pas la qualite. Un casino a une excellente retention. Une cigarette aussi.
+La retention mesure l'addiction, pas la qualité. Un casino a une excellente retention. Une cigarette aussi.
 
-Chez QuestHunt, nous avons concu un systeme pro-social complet (15 strategies) qui repose sur l'oppose de la retention. Nos regles ne sont pas des caprices ethiques - ce sont des remparts structurels contre l'extraction.
+Chez QuestHunt, nous avons conçu un système pro-social complet (15 stratégies) qui repose sur l'oppose de la retention. Nos regles ne sont pas des caprices ethiques - ce sont des remparts structurels contre l'extraction.
 
 ---
 
@@ -4260,7 +4262,7 @@ Chez QuestHunt, nous avons concu un systeme pro-social complet (15 strategies) q
 
 ### 1. La Joy-First Rule
 
-Chaque mecanique doit repondre a cette question : un joueur qui s'en fout d'etre une bonne personne aimerait-il quand meme ca ? Si non : preaching, a jeter. Le joueur ne doit pas se sentir vertueux - il doit se sentir joyeux.
+Chaque mecanique doit repondre a cette question : un joueur qui s'en fout d'être une bonne personne aimerait-il quand même ça ? Si non : preaching, a jeter. Le joueur ne doit pas se sentir vertueux - il doit se sentir joyeux.
 
 ### 2. Le Scout Principle
 
@@ -4268,13 +4270,13 @@ Scout l'ecureuil ne dit jamais quoi faire. Scout montre, recompense, invite, cel
 
 ### 3. Le Sinusoidal Principle
 
-Les fonctionnalites pro-sociales ne sont jamais actives en permanence. Elles apparaissent par vagues sporadiques et se retirent automatiquement. Si c'est toujours la, ca devient une corvee. Si c'est toujours la, l'absence devient un jugement. La rarete est une alliee du design pro-social. La permanence est une alliee de l'extraction.
+Les fonctionnalites pro-sociales ne sont jamais actives en permanence. Elles apparaissent par vagues sporadiques et se retirent automatiquement. Si c'est toujours la, ça devient une corvee. Si c'est toujours la, l'absence devient un jugement. La rareté est une alliee du design pro-social. La permanence est une alliee de l'extraction.
 
 ---
 
 ## Comment l'optimisation de l'engagement detruit le design
 
-Le modele d'affaires dominant du numerique - maximiser le temps passe pour maximiser les revenus publicitaires - produit :
+Le modele d'affaires dominant du numérique - maximiser le temps passe pour maximiser les revenus publicitaires - produit :
 
 ### L'inversion des objectifs
 
@@ -4284,9 +4286,9 @@ Ce que l'utilisateur veut : se deconnecter. Ce que l'interface fait : lui donner
 
 ### La gamification toxique
 
-Les streaks, les badges quotidiens, les recompenses de connexion - ces mecaniques sont concues pour creer une obligation artificielle de revenir.
+Les streaks, les badges quotidiens, les recompenses de connexion - ces mecaniques sont concues pour créer une obligation artificielle de revenir.
 
-La difference entre une mecanique de jeu saine et une mecanique d'addiction : est-ce que le joueur revient parce qu'il en a envie, ou parce qu'il a peur de perdre quelque chose ?
+La différence entre une mecanique de jeu saine et une mecanique d'addiction : est-ce que le joueur revient parce qu'il en a envie, ou parce qu'il a peur de perdre quelque chose ?
 
 ### La personnalisation extractive
 
@@ -4306,7 +4308,7 @@ Kaufman & Flanagan (Tiltfactor Lab) ont demontre que l'approche Embedded Design 
 
 ### Couche 3 - Decouverte de la ville et attachement au lieu
 
-Scannell & Gifford (2010) sur le Place Attachment : l'attachement se developpe par des experiences positives repetees. QH implemente : Hidden History Layers (micro-histoires de lieux ordinaires), Street Portals (mini-evenements sporadiques), Local Legend Badges.
+Scannell & Gifford (2010) sur le Place Attachment : l'attachement se developpe par des expériences positives repetees. QH implemente : Hidden History Layers (micro-histoires de lieux ordinaires), Street Portals (mini-événements sporadiques), Local Legend Badges.
 
 ### Couche 4 - Intendance civique sans la morale
 
@@ -4319,8 +4321,8 @@ Niantic (Pokemon GO) a demontre que les joueurs participent a des actions civiqu
 
 | Anti-pattern | Pourquoi toxique | Ce qu'on fait |
 |---|---|---|
-| Leaderboard de bons citoyens | Transforme la gentillesse en competition | Resultats collectifs seulement |
-| Streaks quotidiens | Cree une obligation, pas une envie | Evenements saisonniers, sporadiques |
+| Leaderboard de bons citoyens | Transforme la gentillesse en competition | Résultats collectifs seulement |
+| Streaks quotidiens | Cree une obligation, pas une envie | Événements saisonniers, sporadiques |
 | Notifications de FOMO | Tes amis jouent sans toi | Scout annonce des opportunites, jamais des absences |
 | Recompenses monetisees | Transforme chaque interaction en transaction | Badges, stickers, jardins - tout esthetique, rien n'est monnayable |
 
@@ -4332,7 +4334,7 @@ Niantic (Pokemon GO) a demontre que les joueurs participent a des actions civiqu
 |---|---|---|
 | Financement | VC exige 10x en 7 ans | Autofinancement, pas de pression actionnariale |
 | Objectif | Maximiser revenu/utilisateur | Maximiser joie/utilisateur |
-| Metrique | DAU, retention, LTV, ARPU | Quetes completes, connexions sociales, decouvertes |
+| Métrique | DAU, retention, LTV, ARPU | Quetes completes, connexions sociales, decouvertes |
 | Design de la sortie | La plus difficile possible | Un clic, sans culpabilite |
 
 > Tu ne peux pas construire pour la joie quand ton salaire depend de la retention. Le design pro-social n'est pas un choix ethique individuel - c'est un choix structurel qui n'est possible que dans une structure non-extractive.
@@ -4341,25 +4343,25 @@ Niantic (Pokemon GO) a demontre que les joueurs participent a des actions civiqu
 
 ## Connexions au simulateur
 
-Le module CSGU (salaire a vie) est la cle : si chaque citoyen a un salaire a vie, les jeux et applis n'ont plus besoin d'etre monetisables. Des studios de jeu publics finances comme des theatres. Des designers et artistes employes par l'Etat pour creer des experiences joyeuses - pas des machines a retention. L'IRP taxe le capital extractif pour financer la creation numerique non-extractive.
+Le module CSGU (salaire a vie) est la cle : si chaque citoyen a un salaire a vie, les jeux et applis n'ont plus besoin d'être monetisables. Des studios de jeu publics finances comme des theatres. Des designers et artistes employes par l'État pour créer des expériences joyeuses - pas des machines a retention. L'IRP taxe le capital extractif pour financer la création numérique non-extractive.
 
 ---
 
 ## Ce que la gauche devrait faire
 
-1. Financer des studios de creation numerique publique - comme on finance des theatres, des bibliotheques, des orchestres.
-2. Creer un label "Design Non-Extractif" - certification publique que l'interface ne manipule pas.
-3. Interdire les metriques de retention comme objectif de design dans les services publics numeriques.
-4. Former des designers du bien commun dans des ecoles publiques gratuites.
+1. Financer des studios de création numérique publique - comme on finance des theatres, des bibliotheques, des orchestres.
+2. Créer un label "Design Non-Extractif" - certification publique que l'interface ne manipule pas.
+3. Interdire les métriques de retention comme objectif de design dans les services publics numériques.
+4. Former des designers du bien commun dans des écoles publiques gratuites.
 5. Soutenir les plateformes cooperatives (Platform Cooperativism Consortium) comme alternatives aux GAFAM.
 
 ---
 
 ## Conclusion
 
-Le design pro-social n'est pas un nice-to-have ethique. C'est la seule reponse structurelle coherente a un systeme qui a fait de l'addiction son modele d'affaires. La Joy-First Rule, le Scout Principle, le Sinusoidal Principle sont des remparts contre l'extraction, rendus possibles par une independance economique que le VC ne permet pas.
+Le design pro-social n'est pas un nice-to-have ethique. C'est la seule réponse structurelle coherente a un système qui a fait de l'addiction son modele d'affaires. La Joy-First Rule, le Scout Principle, le Sinusoidal Principle sont des remparts contre l'extraction, rendus possibles par une independance économique que le VC ne permet pas.
 
-> Quand ton modele d'affaires te force a rendre ton produit plus addictif, tu n'as pas un probleme de design. Tu as un probleme de modele d'affaires. Et ce probleme ne se resout pas avec un designer plus ethique - il se resout en changeant qui possede l'entreprise.
+> Quand ton modele d'affaires te force a rendre ton produit plus addictif, tu n'as pas un problème de design. Tu as un problème de modele d'affaires. Et ce problème ne se resout pas avec un designer plus ethique - il se resout en changeant qui possede l'entreprise.
 
 ## Sources
 1. Cook, D. et al. (2016). Game Design Patterns for Building Friendships. Project Horseshoe.
@@ -4476,10 +4478,10 @@ Sources: Cook et al. 2016, 2022; Kaufman & Flanagan 2015; Niantic 2019-2024; Sca
   },
   {
     id: "economie-jeu-somme-nulle",
-    title: "L economie est un jeu a somme nulle - et le capitalisme vous ment",
-    excerpt: "Le 1% canadien detient 24% de la richesse. La croissance profite au capital, pas au travail. 6 mythes debunkes sur l economie et ses transferts caches.",
+    title: "L'économie est un jeu à somme nulle - et le capitalisme vous ment",
+    excerpt: "Le 1% canadien détient 24% de la richesse. La croissance profite au capital, pas au travail. 6 mythes débunkés sur l'économie et ses transferts cachés.",
     date: "2026-09-10",
-    category: "Economie politique",
+    category: "Économie politique",
     slug: "economie-jeu-somme-nulle-capitalisme",
     content: `# L'économie est un jeu à somme nulle — et le capitalisme vous ment à ce sujet
 
@@ -4492,19 +4494,19 @@ Sources: Cook et al. 2016, 2022; Kaufman & Flanagan 2015; Niantic 2019-2024; Sca
 
 En 2025, le 1 % le plus riche du Canada détenait **24 % de toute la richesse du pays.** Le top 10 % en détenait **53 %.** Le top 20 % : **69 %.** (PBO, 2025)
 
-Pendant ce temps, l'écart de revenu a atteint un **record historique** de 47,1 points de pourcentage — le plus élevé depuis qu«on mesure cette donnée. (StatCan, 2024)
+Pendant ce temps, l'écart de revenu a atteint un **record historique** de 47,1 points de pourcentage — le plus élevé depuis qu'on mesure cette donnée. (StatCan, 2024)
 
-L«année 2025 a empiré la situation : l'écart a continué de se creuser parce que les gains boursiers ont profité aux plus riches, tandis que les salaires des plus pauvres stagnaient. (StatCan, T1 2025)
+L'année 2025 a empiré la situation : l'écart a continué de se creuser parce que les gains boursiers ont profité aux plus riches, tandis que les salaires des plus pauvres stagnaient. (StatCan, T1 2025)
 
-Et pourtant, on vous répéte depuis 40 ans que « l'économie est un jeu à somme positive » — que la richesse des uns ne vient PAS de l«appauvrissement des autres. Que la croissance profite à tout le monde. Que quand les riches s«enrichissent, tout le monde en bénéficie.
+Et pourtant, on vous répéte depuis 40 ans que « l'économie est un jeu à somme positive » — que la richesse des uns ne vient PAS de l'appauvrissement des autres. Que la croissance profite à tout le monde. Que quand les riches s'enrichissent, tout le monde en bénéficie.
 
-**Cet article va démontrer que c«est faux — et que le mensonge est délibéré.**
+**Cet article va démontrer que c'est faux — et que le mensonge est délibéré.**
 
 ---
 
-## Ce qu«on nous dit
+## Ce qu'on nous dit
 
-> « L'économie de marché n«est pas un jeu à somme nulle. Quand quelqu«un crée de la valeur, tout le monde en profite. La richesse se crée, elle ne se transfère pas. C«est pour ça que le capitalisme est meilleur que le socialisme — tout le monde peut gagner. »
+> « L'économie de marché n'est pas un jeu à somme nulle. Quand quelqu'un crée de la valeur, tout le monde en profite. La richesse se crée, elle ne se transfère pas. C'est pour ça que le capitalisme est meilleur que le socialisme — tout le monde peut gagner. »
 
 ## La réalité
 
@@ -4514,49 +4516,49 @@ Et pourtant, on vous répéte depuis 40 ans que « l'économie est un jeu à som
 
 ## Mythe 1 : « La marée montante soulève tous les bateaux »
 
-### L«origine du mythe
+### L'origine du mythe
 
-L«expression vient d«un discours de John F. Kennedy en 1963. Dans les années 1950-1960, elle décrivait une réalité partielle : dans les pays industrialisés, tous les groupes de revenu progressaient effectivement — ceux du bas plus rapidement que ceux du haut.
+L'expression vient d'un discours de John F. Kennedy en 1963. Dans les années 1950-1960, elle décrivait une réalité partielle : dans les pays industrialisés, tous les groupes de revenu progressaient effectivement — ceux du bas plus rapidement que ceux du haut.
 
-Mais cette dynamique n«était PAS due au marché. Elle était due à :
-- Des taux d«imposition marginaux de 70-90 % sur les plus hauts revenus (États-Unis, 1945-1963)
-- Des syndicats couvrant 30-35 % de la main-d«oeuvre
-- Une croissance économique de 4-5 % par an (reconstruction d«après-guerre)
+Mais cette dynamique n'était PAS due au marché. Elle était due à :
+- Des taux d'imposition marginaux de 70-90 % sur les plus hauts revenus (États-Unis, 1945-1963)
+- Des syndicats couvrant 30-35 % de la main-d'oeuvre
+- Une croissance économique de 4-5 % par an (reconstruction d'après-guerre)
 
-Dès que ces conditions ont été démantelées (baisses d«imp{oo}ts Reagan/Thatcher, affaiblissement des syndicats, ralentissement de la croissance) — la marée a continué de monter, mais **seulement pour les yachts.**
+Dès que ces conditions ont été démantelées (baisses d'imp{oo}ts Reagan/Thatcher, affaiblissement des syndicats, ralentissement de la croissance) — la marée a continué de monter, mais **seulement pour les yachts.**
 
 ### Les données
 
-L«étude décisive de Hope & Limberg (LSE, 2022) a analysé 50 ans de baisses d«imp{oo}ts pour les riches dans 18 pays de l«OCDE. Conclusion :
+L'étude décisive de Hope & Limberg (LSE, 2022) a analysé 50 ans de baisses d'imp{oo}ts pour les riches dans 18 pays de l'OCDE. Conclusion :
 
-- **Les baisses d«imp{oo}ts pour les riches augmentent les inégalités** — à court et moyen terme
-- **Elles n«ont AUCUN effet significatif sur la croissance économique ou l«emploi**
+- **Les baisses d'imp{oo}ts pour les riches augmentent les inégalités** — à court et moyen terme
+- **Elles n'ont AUCUN effet significatif sur la croissance économique ou l'emploi**
 - Le seul effet mesurable : les riches deviennent plus riches
 
-L«étude de l«OCDE (2023) sur le découplage salaires-productivité confirme : depuis 20 ans, **la productivité augmente, mais les salaires médians stagnent.** Le gain de productivité ne « ruisselle » pas vers les travailleurs. Il est capté par le capital.
+L'étude de l'OCDE (2023) sur le découplage salaires-productivité confirme : depuis 20 ans, **la productivité augmente, mais les salaires médians stagnent.** Le gain de productivité ne « ruisselle » pas vers les travailleurs. Il est capté par le capital.
 
-> **La marée montante ne soulève pas tous les bateaux. Elle noie les canots et remplit les yachts. Et le gouvernement coupe les canots de sauvetage pour financer des réductions d«imp{oo}ts pour les yachts.**
+> **La marée montante ne soulève pas tous les bateaux. Elle noie les canots et remplit les yachts. Et le gouvernement coupe les canots de sauvetage pour financer des réductions d'imp{oo}ts pour les yachts.**
 
 ---
 
-## Mythe 2 : « L«inégalité est nécessaire pour stimuler l«innovation et la croissance »
+## Mythe 2 : « L'inégalité est nécessaire pour stimuler l'innovation et la croissance »
 
 ### Les données
 
 Le FMI — pas exactement un repaire de marxistes — a publié une étude (Ostry, Berg & Tsangarides, 2014) qui conclut :
 
 - **Une inégalité nette plus faible est corrélée à une croissance plus rapide et plus durable**
-- **La redistribution n«a pas d«effet négatif significatif sur la croissance** — sauf à des niveaux extrémes (qu«aucun pays n«atteint)
+- **La redistribution n'a pas d'effet négatif significatif sur la croissance** — sauf à des niveaux extrêmes (qu'aucun pays n'atteint)
 - Un pays qui réduit son inégalité de 1 point de Gini augmente la durée de ses périodes de croissance de **50 %**
 
 Une méta-analyse de 22 pays à haut revenu (Wiley, 2023) confirme : le découplage entre salaires et productivité est causé par **la baisse de la part du travail dans le revenu national** — pas par la technologie, pas par la mondialisation. Par le rapport de force capital-travail.
 
-> **L«inégalité ne stimule pas l«innovation. Elle stimule l«instabilité sociale, la baisse de la demande agrégée, et la montée de l«extréme droite. L«innovation, elle, vient des investissements publics en recherche et éducation — pas des yachts.**
+> **L'inégalité ne stimule pas l'innovation. Elle stimule l'instabilité sociale, la baisse de la demande agrégée, et la montée de l'extrême droite. L'innovation, elle, vient des investissements publics en recherche et éducation — pas des yachts.**
 
 ---
 
 
-## Mythe 3 : La croissance economique profite a tous - c'est mathematique
+## Mythe 3 : La croissance économique profite a tous - c'est mathematique
 
 Depuis les annees 1990, la productivite du travail a augmente dans presque tous les pays de l'OCDE - mais la remuneration mediane est restee plate. Ou est passe le gain ? (OCDE, 2023) :
 
@@ -4565,11 +4567,11 @@ Depuis les annees 1990, la productivite du travail a augmente dans presque tous 
 - 10% : top 10%
 - 5% : les 90% restants
 
-> La croissance, c'est comme un gateau qui grossit. Mais quand le gateau passe de 100 a 200, les 10% du haut prennent 95% des nouvelles parts. Ta part du gateau total a DIMINUE. C'est ca, le jeu a somme positive du capitalisme.
+> La croissance, c'est comme un gateau qui grossit. Mais quand le gateau passe de 100 a 200, les 10% du haut prennent 95% des nouvelles parts. Ta part du gateau total a DIMINUE. C'est ça, le jeu a somme positive du capitalisme.
 
 ## Mythe 4 : L'immobilier montrealais, c'est l'offre et la demande
 
-L'etude Vivre en Ville x Leger (2024) : 48,2% des menages de Ville-Marie consacrent plus de 30% de leurs revenus au logement. 30,3% y consacrent plus de 50%. Loyer moyen a Ville-Marie : 1 367$ contre 984$ pour l'ile.
+L'étude Vivre en Ville x Leger (2024) : 48,2% des menages de Ville-Marie consacrent plus de 30% de leurs revenus au logement. 30,3% y consacrent plus de 50%. Loyer moyen a Ville-Marie : 1 367$ contre 984$ pour l'ile.
 
 La financiarisation du logement (Journal of Planning, 2024) : les grands proprietaires institutionnels (REITs, fonds de pension, private equity) ont systematiquement augmente les loyers au-dessus de l'inflation a Montreal.
 
@@ -4577,7 +4579,7 @@ La financiarisation du logement (Journal of Planning, 2024) : les grands proprie
 
 ## Mythe 5 : Penser a somme nulle, c'est une mentalite de perdant
 
-La theorie des jeux distingue : somme nulle (poker), somme positive (commerce volontaire sans asymetrie de pouvoir), somme negative (guerre). L'economie reelle est un mixte - mais le capitalisme excelle dans les transferts purs :
+La théorie des jeux distingue : somme nulle (poker), somme positive (commerce volontaire sans asymetrie de pouvoir), somme négative (guerre). L'économie reelle est un mixte - mais le capitalisme excelle dans les transferts purs :
 
 | Transfert | Qui perd | Qui gagne | Mecanisme |
 |---|---|---|---|
@@ -4589,13 +4591,13 @@ La theorie des jeux distingue : somme nulle (poker), somme positive (commerce vo
 
 Chacun de ces transferts est un jeu a somme nulle. Tous sont legaux, encourages, et structurellement integres au capitalisme.
 
-> Le capitalisme cree DE la valeur (somme positive) ET la transfere du bas vers le haut (somme nulle). Le probleme n'est pas la creation - c'est le transfert.
+> Le capitalisme cree DE la valeur (somme positive) ET la transfere du bas vers le haut (somme nulle). Le problème n'est pas la création - c'est le transfert.
 
-## Mythe 6 : Le capital cree de la richesse, c'est pour ca que les capitalistes meritent leur rendement
+## Mythe 6 : Le capital cree de la richesse, c'est pour ça que les capitalistes meritent leur rendement
 
-La contribution centrale de Piketty (2014) : r = rendement du capital, g = croissance de l'economie. Quand r > g (cas historique dans toutes les economies capitalistes matures sauf 1914-1973), la richesse heritee croit plus vite que la richesse produite par le travail. La concentration est inevitable.
+La contribution centrale de Piketty (2014) : r = rendement du capital, g = croissance de l'économie. Quand r > g (cas historique dans toutes les économies capitalistes matures sauf 1914-1973), la richesse heritee croit plus vite que la richesse produite par le travail. La concentration est inevitable.
 
-> Si tu gagnes 100 de salaire et ton voisin 100 de dividendes sur un heritage de 2000 place a 5%, dans 30 ans : toi, tu auras gagne 3000 (si ton salaire suit l'inflation). Lui, sans jamais travailler, aura 8600. Et ses enfants 23000. Et les tiens 3000. C'est ca, r > g. Ce n'est pas du merite. C'est de l'arithmetique.
+> Si tu gagnes 100 de salaire et ton voisin 100 de dividendes sur un héritage de 2000 place a 5%, dans 30 ans : toi, tu auras gagne 3000 (si ton salaire suit l'inflation). Lui, sans jamais travailler, aura 8600. Et ses enfants 23000. Et les tiens 3000. C'est ça, r > g. Ce n'est pas du merite. C'est de l'arithmetique.
 
 ---
 
@@ -4603,7 +4605,7 @@ La contribution centrale de Piketty (2014) : r = rendement du capital, g = crois
 
 Cinq mecanismes :
 
-1. **Cadrage creation de valeur** : chaque fois qu'un milliardaire s'enrichit, les medias titrent a cree X milliards de valeur. Non. Il a CAPTE X milliards de valeur.
+1. **Cadrage création de valeur** : chaque fois qu'un milliardaire s'enrichit, les medias titrent a cree X milliards de valeur. Non. Il a CAPTE X milliards de valeur.
 
 2. **Dilution temporelle** : un transfert sur 30 ans (stagnation des salaires pendant que les profits explosent) est invisible a l'echelle humaine.
 
@@ -4611,7 +4613,7 @@ Cinq mecanismes :
 
 4. **Individualisation de la responsabilite** : si t'es pauvre, c'est ta faute. Cache que quand r > g, le capital te bat a plate couture.
 
-5. **Confusion PIB / bien-etre** : le PIB augmente quand une foret est rasee, un hopital prive remplace un public, ou une maree noire genere des contrats de nettoyage.
+5. **Confusion PIB / bien-être** : le PIB augmente quand une foret est rasee, un hopital prive remplace un public, ou une maree noire genere des contrats de nettoyage.
 
 ---
 
@@ -4630,11 +4632,11 @@ Le simulateur de Nebula Forge modelise directement ces transferts. Le module Wea
 
 ## Conclusion
 
-L'economie capitaliste n'est pas un jeu a somme positive. C'est un jeu mixte ou le transfert du bas vers le haut est systematique, structurel, et cache par cinq mecanismes de dissimulation.
+L'économie capitaliste n'est pas un jeu a somme positive. C'est un jeu mixte ou le transfert du bas vers le haut est systematique, structurel, et cache par cinq mecanismes de dissimulation.
 
-La solution n'est pas de mieux reguler le transfert. C'est de changer le systeme economique qui le rend obligatoire. Et ce systeme a un nom : le capitalisme.
+La solution n'est pas de mieux reguler le transfert. C'est de changer le système économique qui le rend obligatoire. Et ce système a un nom : le capitalisme.
 
-> Le fait que 24% de la richesse canadienne appartienne a 1% de la population n'est pas un accident. C'est le resultat mathematique d'un systeme ou posseder rapporte plus que travailler. Et tant que r > g, aucune reforme ne changera cette arithmetique.
+> Le fait que 24% de la richesse canadienne appartienne a 1% de la population n'est pas un accident. C'est le résultat mathematique d'un système ou posseder rapporte plus que travailler. Et tant que r > g, aucune réforme ne changera cette arithmetique.
 
 ## Sources
 1. PBO Canada (2025). High-net-worth Family Database.
@@ -4643,7 +4645,7 @@ La solution n'est pas de mieux reguler le transfert. C'est de changer le systeme
 4. OCDE (2023). Decoupling of Wages from Productivity.
 5. Ostry, Berg & Tsangarides (FMI, 2014). Redistribution, Inequality, and Growth.
 6. Piketty, T. (2014). Capital in the Twenty-First Century.
-7. Vivre en Ville x Leger (2024). Etude sur le marche locatif residentiel.
+7. Vivre en Ville x Leger (2024). Étude sur le marche locatif residentiel.
 8. Journal of Planning (2024). High Rises and Housing Stress.
 9. Canadian Tax Observatory (2026). Canada's K-shaped Economy.
 10. INRS (2018). La nouvelle geographie sociale de Montreal.
@@ -4705,49 +4707,49 @@ Sources: PBO 2025; StatCan 2024-2025; Hope & Limberg 2022; OECD 2023; Ostry et a
   },
   {
     id: "ville-vivable-design-urbain",
-    title: "Ce qui rend une ville vivable - et comment le capitalisme detruit tout ca",
-    excerpt: "Une ville ou un enfant de 7 ans peut se deplacer seul a velo est une ville juste. 7 mythes sur l urbanisme debunkes.",
+    title: "Ce qui rend une ville vivable - et comment le capitalisme détruit tout ça",
+    excerpt: "Une ville où un enfant de 7 ans peut se déplacer seul à vélo est une ville juste. 7 mythes sur l'urbanisme débunkés.",
     date: "2026-09-10",
-    category: "Urbanisme & Societe",
+    category: "Urbanisme & Société",
     slug: "ville-vivable-design-urbain-capitalisme",
-    content: `# Ce qui rend une ville vivable - et comment le capitalisme detruit tout ca
+    content: `# Ce qui rend une ville vivable - et comment le capitalisme détruit tout ça
 
-> Nebula Forge Digital Studio - 10 septembre 2026 - Urbanisme & Societe
+> Nebula Forge Digital Studio - 10 septembre 2026 - Urbanisme & Société
 
 ## Le test du visiteur
-Imaginez atterrir dans une ville inconnue avec un enfant de 7 ans. Pouvez-vous: rejoindre votre hebergement en transport en commun, trouver de quoi manger localement, laisser l'enfant jouer dehors sans danger, vous deplacer a velo ou a pied, trouver un parc gratuit ou vous asseoir sans consommer? Si oui - ville bien concue. Ce test mesure la qualite de la civilisation, pas le potentiel touristique.
+Imaginez atterrir dans une ville inconnue avec un enfant de 7 ans. Pouvez-vous: rejoindre votre hebergement en transport en commun, trouver de quoi manger localement, laisser l'enfant jouer dehors sans danger, vous deplacer a velo ou a pied, trouver un parc gratuit ou vous asseoir sans consommer? Si oui - ville bien concue. Ce test mesure la qualité de la civilisation, pas le potentiel touristique.
 
 ## Ce qu'on nous dit
 Les villes evoluent naturellement. Le marche s'equilibre. Le design urbain, c'est une question de gout, pas de politique.
 
-## La realite
+## La réalité
 Chaque metre carre est un choix politique. Chaque rue donnee aux voitures est retiree aux humains. Chaque parc privatise est un espace commun vole.
 
-## Mythe 1 : Les voitures, c'est la liberte
-Meta-analyse globale (J. Transport Geography, 2024): violence (1,35M morts/an - premiere cause de deces 5-29 ans), sante (4,2M morts/an pollution air), injustice sociale (non-conducteurs perdent acces a la ville), environnement (15% GES mondiaux). Cout total au Royaume-Uni: 1,6% du PIB (UCL, 2022).
+## Mythe 1 : Les voitures, c'est la liberté
+Meta-analyse globale (J. Transport Geography, 2024): violence (1,35M morts/an - première cause de deces 5-29 ans), santé (4,2M morts/an pollution air), injustice sociale (non-conducteurs perdent acces a la ville), environnement (15% GES mondiaux). Cout total au Royaume-Uni: 1,6% du PIB (UCL, 2022).
 
 Appleyard & Lintell (San Francisco, 1972): trois rues identiques sauf trafic. Rue faible trafic (2000/jour): 3,0 amis par resident. Rue trafic eleve (16000): 0,9 amis. Trois fois plus de trafic = trois fois moins d'amis.
 
-Nature (2024): les autoroutes urbaines sont des barrieres aux liens sociaux dans les 50 plus grandes villes americaines.
+Nature (2024): les autoroutes urbaines sont des barrieres aux liens sociaux dans les 50 plus grandes villes américaines.
 
-Mobilite des enfants (Hillman, PSI): 80% des 7-8 ans allaient seuls a l'ecole en 1971. 9% en 1990. ~5% aujourd'hui. Pas la faute des parents - la faute des rues remplies de machines de deux tonnes.
+Mobilite des enfants (Hillman, PSI): 80% des 7-8 ans allaient seuls a l'école en 1971. 9% en 1990. ~5% aujourd'hui. Pas la faute des parents - la faute des rues remplies de machines de deux tonnes.
 
 ## Mythe 2 : La ville des 15 minutes, un complot?
 Carlos Moreno (2016): services essentiels en 15 minutes a pied ou velo. Revue de 113 publications (2025): -25-40% deplacements auto, +30-50% transport actif, -15-25% CO2. McGill (2024): Montreal parmi les mieux positionnees en Amerique du Nord.
 
 ## Mythe 3 : Les pistes cyclables tuent le commerce
-Montreal a pietonnise 2 km du Mont-Royal en 2020. Commercants ont proteste. Resultat (The Walrus, 2024): achalandage en hausse. Pietons consomment plus. Reseau cyclable double en 10 ans. BIXI: 5000 velos en 2009, 10000+ aujourd'hui. REV: +25-55% achalandage cycliste (Sustainability, 2024).
+Montreal a pietonnise 2 km du Mont-Royal en 2020. Commercants ont proteste. Résultat (The Walrus, 2024): achalandage en hausse. Pietons consomment plus. Réseau cyclable double en 10 ans. BIXI: 5000 velos en 2009, 10000+ aujourd'hui. REV: +25-55% achalandage cycliste (Sustainability, 2024).
 
 Barcelone superblocs: -58% trafic, +30% activite physique, -25% NO2, +50% interactions sociales. (Barcelona Public Health, 2021-2025)
 
 ## Mythe 4 : Les enfants ne jouent plus dehors - faute aux parents?
-Non. Aux Pays-Bas, les enfants ont une liberte de mouvement bien superieure. Les rues sont concues pour eux. Delft a restaure leur droit de se deplacer seuls (Strong Towns, 2021).
+Non. Aux Pays-Bas, les enfants ont une liberté de mouvement bien superieure. Les rues sont concues pour eux. Delft a restaure leur droit de se deplacer seuls (Strong Towns, 2021).
 
 ## Mythe 5 : Un parc, c'est un luxe
-Villes du Sud global: 70% moins de refroidissement par espaces verts (Nature Comms, 2024). Quartiers pauvres systematiquement plus chauds et moins verts. Thermal justice = justice raciale et economique (Nature Climate Change, 2026).
+Villes du Sud global: 70% moins de refroidissement par espaces verts (Nature Comms, 2024). Quartiers pauvres systematiquement plus chauds et moins verts. Thermal justice = justice raciale et économique (Nature Climate Change, 2026).
 
 ## Mythe 6 : Le transport en commun, pour les pauvres
-4 urbains sur 10 sans acces convenable au transport (UITP, 2026). Inegalites de transport = predicteur d'inegalite economique.
+4 urbains sur 10 sans acces convenable au transport (UITP, 2026). Inégalités de transport = predicteur d'inégalité économique.
 
 ## Mythe 7 : La communaute se cree toute seule
 Oldenburg (1989): tiers-lieux. Quartiers avec plus de tiers-lieux = plus de cohesion sociale, plus d'interactions, moins de solitude. Mais les tiers-lieux ferment (PMC, 2019). Privatisation et gentrification tuent les lieux de rencontre.
@@ -4757,15 +4759,15 @@ Une ville sans bancs gratuits, sans places ou s'asseoir sans consommer, sans bib
 Atouts: densite de quartier, ruelles vertes, culture velo (BIXI, REV), pietonnisation. Ecarts massifs: Plateau n'est pas Montreal-Nord. Forces d'extraction (REITs, speculation, lobbying auto) travaillent constamment contre.
 
 ## Simulateur
-Modules existants: Nationalisation (transports, logement), CSGU (logement social accessible), Job Guarantee (infrastructures publiques), IRP (taxer speculation), Depolitisation (reduire lobbying).
+Modules existants: Nationalisation (transports, logement), CSGU (logement social accessible), Job Guarantee (infrastructures publiques), IRP (taxer speculation), Dépolitisation (reduire lobbying).
 
-Futur module Urbanisme: taux de pietonnisation, ratio voitures/habitants, espaces verts/quartier, accessibilite transport, score 15-minute city. Chaque curseur modifie sante publique, cohesion sociale, emissions, inegalites spatiales.
+Futur module Urbanisme: taux de pietonnisation, ratio voitures/habitants, espaces verts/quartier, accessibilite transport, score 15-minute city. Chaque curseur modifie santé publique, cohesion sociale, emissions, inégalités spatiales.
 
 ## Ce que la gauche devrait faire pour Montreal
 1. Pietonnisation massive: 50% rues residentielles en zones 10 km/h sans transit d'ici 2035.
-2. Reseau cyclable integral: piste protegee sur chaque rue.
+2. Réseau cyclable integral: piste protegee sur chaque rue.
 3. Gratuite transports en commun: finances par taxe sur speculation immobiliere.
-4. Ecole de quartier: chaque enfant marche jusqu'a son ecole.
+4. École de quartier: chaque enfant marche jusqu'a son école.
 5. Plan canopee: 40% couvert vegetal par quartier d'ici 2040.
 6. Banc public tous les 100 metres: droit d'exister sans consommer.
 7. Tiers-lieux municipaux: bibliotheques-cafes, jardins communautaires par quartier.
@@ -4851,12 +4853,12 @@ Sources: Appleyard & Lintell 1972; Hillman PSI; Moreno 2016; McGill 2024; The Wa
 
   {
     id: "tarte-allegorie-accaparement-redistribution",
-    title: "La tarte - Une allegorie sur laccaparement, la redistribution, et la question qui dechire la gauche depuis 150 ans",
-    excerpt: "Quelquun coupe la file, vole le comptoir et redistribue les tartes. Tu refuses par principe. Tout le monde accepte. Etait-ce du communisme?",
+    title: "La tarte - Une allégorie sur l'accaparement, la redistribution, et la question qui déchire la gauche depuis 150 ans",
+    excerpt: "Quelqu'un coupe la file, vole le comptoir et redistribue les tartes. Tu refuses par principe. Tout le monde accepte. Était-ce du communisme?",
     date: "2026-09-10",
     category: "Philosophie politique",
     slug: "tarte-allegorie-accaparement-redistribution",
-    content: `# La tarte - Une allegorie sur l'accaparement, la redistribution, et la question qui dechire la gauche
+    content: `# La tarte - Une allégorie sur l'accaparement, la redistribution, et la question qui déchire la gauche
 
 > Nebula Forge Digital Studio - 10 septembre 2026 - Philosophie politique
 
@@ -4884,7 +4886,7 @@ Tu vois autour de toi plein d'autres personnes la bouche et les mains pleines.
 
 Tu commences a te demander si tu ne devrais pas laisser tomber et juste la manger, la tarte.
 
-Etait-ce une forme de communisme?
+Était-ce une forme de communisme?
 
 ---
 
@@ -4892,13 +4894,13 @@ Etait-ce une forme de communisme?
 
 **La file d'attente.** C'est l'ordre etabli, le merite, la patience. Travaille dur, attends ton tour. Le mythe meritocratique : si tu es patient et travailleur, ta part viendra.
 
-**La personne qui coupe la file.** C'est le capitaliste. Pas celui qui a herite ou qui a travaille plus fort. Celui qui a contourne les regles. Le self-made man qui a en realite commence avec un avantage indecent (un heritage, un reseau, un monopole, une loi ecrite pour lui). Il ne fait pas la queue. Il passe derriere le comptoir - il accede directement aux moyens de production.
+**La personne qui coupe la file.** C'est le capitaliste. Pas celui qui a herite ou qui a travaille plus fort. Celui qui a contourne les regles. Le self-made man qui a en réalité commence avec un avantage indecent (un héritage, un réseau, un monopole, une loi ecrite pour lui). Il ne fait pas la queue. Il passe derriere le comptoir - il accede directement aux moyens de production.
 
-**Le comptoir.** C'est la propriete des moyens de production. Celui qui est derriere le comptoir controle les tartes. La file n'a acces qu'a ce qu'on veut bien leur vendre, au prix du marche. Le comptoir, c'est l'usine, la plateforme, le capital.
+**Le comptoir.** C'est la propriété des moyens de production. Celui qui est derriere le comptoir controle les tartes. La file n'a acces qu'a ce qu'on veut bien leur vendre, au prix du marche. Le comptoir, c'est l'usine, la plateforme, le capital.
 
 **Les tartes.** C'est la richesse produite collectivement. Ces tartes, quelqu'un les a faites. Des boulangers ont travaille. Mais celui qui les possede n'est pas celui qui les a produites. C'est celui qui est derriere le comptoir.
 
-**La distribution gratuite.** C'est la redistribution. Le capitaliste accapareur devient soudainement redistributeur. Il vole le comptoir, prend toutes les tartes, puis les distribue a tout le monde. C'est le welfare state, la social-democratie, le New Deal. Prendre aux riches (apres qu'ils aient tout pris) pour donner aux pauvres.
+**La distribution gratuite.** C'est la redistribution. Le capitaliste accapareur devient soudainement redistributeur. Il vole le comptoir, prend toutes les tartes, puis les distribue a tout le monde. C'est le welfare state, la social-démocratie, le New Deal. Prendre aux riches (après qu'ils aient tout pris) pour donner aux pauvres.
 
 **Toi, le narrateur.** Tu es le revolutionnaire, le militant, le socialiste de principe. Tu refuses la tarte parce qu'elle est le produit du vol. Ta conscience ne s'achete pas. Tu preferes rester dans la queue, depite, affame, mais pur.
 
@@ -4912,37 +4914,37 @@ Etait-ce une forme de communisme?
 
 ### 1. La fin justifie-t-elle les moyens?
 
-La redistribution est bonne. Mais elle a ete initiee par un vol. Peut-on accepter le fruit d'un arbre empoisonne? Si on accepte la tarte, ne legitimise-t-on pas le vol initial?
+La redistribution est bonne. Mais elle a été initiee par un vol. Peut-on accepter le fruit d'un arbre empoisonne? Si on accepte la tarte, ne legitimise-t-on pas le vol initial?
 
-C'est la question qui divise la gauche depuis 1848 : reformisme ou revolution? Ameliorer le capitalisme (redistribution, welfare) ou l'abolir?
+C'est la question qui divise la gauche depuis 1848 : reformisme ou révolution? Ameliorer le capitalisme (redistribution, welfare) ou l'abolir?
 
 ### 2. Refuser par principe : noblesse ou sterilite?
 
-Le narrateur refuse la tarte. Il garde sa conscience propre. Mais a-t-il ameliore quoi que ce soit? La tarte a ete distribuee sans lui. Son refus n'a empeche ni le vol ni la redistribution. Il est rentre chez lui affame et seul.
+Le narrateur refuse la tarte. Il garde sa conscience propre. Mais a-t-il ameliore quoi que ce soit? La tarte a été distribuee sans lui. Son refus n'a empeche ni le vol ni la redistribution. Il est rentre chez lui affame et seul.
 
 La purete morale est-elle une position politique efficace? Ou est-elle un luxe que seuls ceux qui peuvent se permettre d'avoir faim peuvent se payer?
 
 ### 3. Si tout le monde accepte, la position de principe devient-elle objectivement contre-productive?
 
-Si 99% des gens acceptent la tarte, le 1% qui refuse ne change pas le systeme. Il se prive juste de tarte. A partir de quel seuil le refus individuel devient-il un mouvement collectif capable de changer les choses?
+Si 99% des gens acceptent la tarte, le 1% qui refuse ne change pas le système. Il se prive juste de tarte. A partir de quel seuil le refus individuel devient-il un mouvement collectif capable de changer les choses?
 
-### 4. Le communisme est-il un systeme ou un resultat?
+### 4. Le communisme est-il un système ou un résultat?
 
-La question finale : etait-ce du communisme? Si tout le monde a sa part de tarte, gratuitement, sans file d'attente - le resultat ressemble au communisme. Mais le processus (vol du comptoir par un individu) n'a rien de communiste.
+La question finale : était-ce du communisme? Si tout le monde a sa part de tarte, gratuitement, sans file d'attente - le résultat ressemble au communisme. Mais le processus (vol du comptoir par un individu) n'a rien de communiste.
 
-Le communisme est-il defini par la propriete collective des moyens de production (le comptoir appartient a tous) ou par le resultat (tout le monde a sa part)? C'est la difference entre le communisme et la social-democratie.
+Le communisme est-il defini par la propriété collective des moyens de production (le comptoir appartient a tous) ou par le résultat (tout le monde a sa part)? C'est la différence entre le communisme et la social-démocratie.
 
 ### 5. Peut-on construire le socialisme avec des materiaux capitalistes?
 
-La tarte redistribuee a ete produite dans des conditions capitalistes (travail salarie, profit, exploitation). Manger cette tarte, c'est accepter que la transition vers le socialisme se fera avec des materiaux imparfaits, herites du capitalisme.
+La tarte redistribuee a été produite dans des conditions capitalistes (travail salarie, profit, exploitation). Manger cette tarte, c'est accepter que la transition vers le socialisme se fera avec des materiaux imparfaits, herites du capitalisme.
 
-Mais refuser la tarte, c'est attendre une purete revolutionnaire qui ne viendra peut-etre jamais - pendant que tout le monde mange.
+Mais refuser la tarte, c'est attendre une purete revolutionnaire qui ne viendra peut-être jamais - pendant que tout le monde mange.
 
 ---
 
 ## Ce que l'allegorie ne dit pas
 
-L'allegorie a une limite importante : la personne qui a vole le comptoir distribue VOLONTAIREMENT les tartes. Dans la realite, les capitalistes ne distribuent rien volontairement. La redistribution (welfare, services publics, securite sociale) leur est arraches par les luttes sociales, les syndicats, les greves, les revolutions.
+L'allegorie a une limite importante : la personne qui a vole le comptoir distribue VOLONTAIREMENT les tartes. Dans la réalité, les capitalistes ne distribuent rien volontairement. La redistribution (welfare, services publics, sécurité sociale) leur est arraches par les luttes sociales, les syndicats, les grèves, les révolutions.
 
 La tarte n'est pas offerte. Elle est conquise.
 
@@ -4952,21 +4954,21 @@ L'allegorie est juste sur la question morale. Mais sur la question politique, il
 
 ## Connexions au simulateur
 
-La question de l'allegorie est exactement ce que le simulateur Nebula Forge essaie de resoudre : comment passer d'un systeme ou un individu accapare le comptoir a un systeme ou le comptoir appartient a tout le monde - sans passer par la case ou un individu vole le comptoir puis distribue?
+La question de l'allegorie est exactement ce que le simulateur Nebula Forge essaie de resoudre : comment passer d'un système ou un individu accapare le comptoir a un système ou le comptoir appartient a tout le monde - sans passer par la case ou un individu vole le comptoir puis distribue?
 
-Les modules CSGU (salaire a vie), Nationalisation, Cooperative, Job Guarantee et IRP sont autant de reponses a cette question. Chacun est une facon differente de reprendre le comptoir collectivement.
+Les modules CSGU (salaire a vie), Nationalisation, Cooperative, Job Guarantee et IRP sont autant de réponses a cette question. Chacun est une facon differente de reprendre le comptoir collectivement.
 
 ---
 
 ## Conclusion
 
-L'allegorie de la tarte n'a pas de reponse unique. C'est pour ca qu'elle est puissante.
+L'allegorie de la tarte n'a pas de réponse unique. C'est pour ça qu'elle est puissante.
 
 Elle nous oblige a nous demander si nous preferons la purete morale ou l'efficacite materielle. Si nous acceptons de manger le fruit d'un arbre empoisonne. Si nous croyons qu'on peut arriver au socialisme sans passer par des compromis qui ressemblent a s'y meprendre au capitalisme.
 
-Personnellement, je pense que la reponse est dans ce que l'allegorie ne montre pas : le moment ou la file d'attente s'organise. Le moment ou ceux qui font la queue se regardent, se reconnaissent, et decident ensemble de passer derriere le comptoir - pas un seul individu, mais tous.
+Personnellement, je pense que la réponse est dans ce que l'allegorie ne montre pas : le moment ou la file d'attente s'organise. Le moment ou ceux qui font la queue se regardent, se reconnaissent, et decident ensemble de passer derriere le comptoir - pas un seul individu, mais tous.
 
-> La tarte n'est pas le probleme. Le comptoir est le probleme. Et la question n'est pas de savoir s'il faut accepter la tarte. La question est : qui possede le comptoir?
+> La tarte n'est pas le problème. Le comptoir est le problème. Et la question n'est pas de savoir s'il faut accepter la tarte. La question est : qui possede le comptoir?
 `,
     contentEn: `# The Pie - An Allegory on Seizing, Redistributing, and the Question That Has Divided the Left for 150 Years
 
@@ -5052,23 +5054,23 @@ I believe the answer lies in what the allegory doesn't show: the moment the queu
   },
   {
     id: "tunnel-accumulation-force-exploitation-legale",
-    title: "De laccumulation par la force a lexploitation legale - Le tunnel de pillage et de controle",
-    excerpt: "Des guildes medievales au FMI, des compagnies coloniales aux REITs, du Nobel aux ordres professionnels : 800 ans de pillage rendu legal.",
+    title: "De l'accumulation par la force à l'exploitation légale - Le tunnel de pillage et de contrôle",
+    excerpt: "Des guildes médiévales au FMI, des compagnies coloniales aux REITs, du Nobel aux ordres professionnels : 800 ans de pillage rendu légal.",
     date: "2026-09-10",
-    category: "Economie politique",
+    category: "Économie politique",
     slug: "tunnel-accumulation-force-exploitation-legale",
-    content: `# De laccumulation par la force a lexploitation legale - Le tunnel de pillage et de controle
+    content: `# De l'accumulation par la force à l'exploitation légale - Le tunnel de pillage et de contrôle
 
-> Nebula Forge Digital Studio - 10 septembre 2026 - Economie politique & Histoire
+> Nebula Forge Digital Studio - 10 septembre 2026 - Économie politique & Histoire
 
 ## Hook
-En 2025, les Etats-Unis ont le droit de veto au FMI. Le dollar est la monnaie de 60% des reserves mondiales. SWIFT peut couper un pays du systeme financier mondial en quelques heures. Les Oscars consacrent quasi-exclusivement des films americains et europeens. Ce n'est pas un hasard. C'est le resultat d'un tunnel de 800 ans qui va des guildes medievales au FMI, des compagnies coloniales aux REITs de Montreal.
+En 2025, les Etats-Unis ont le droit de veto au FMI. Le dollar est la monnaie de 60% des reserves mondiales. SWIFT peut couper un pays du système financier mondial en quelques heures. Les Oscars consacrent quasi-exclusivement des films américains et europeens. Ce n'est pas un hasard. C'est le résultat d'un tunnel de 800 ans qui va des guildes medievales au FMI, des compagnies coloniales aux REITs de Montreal.
 
-Le meme mecanisme a chaque etape : transformer laccumulation par la force en exploitation legale. Rendre le pillage respectable.
+Le même mecanisme a chaque étape : transformer laccumulation par la force en exploitation legale. Rendre le pillage respectable.
 
-## Le mecanisme en 5 etapes
+## Le mecanisme en 5 étapes
 
-| Etape | Periode | Methode | Institution-cles |
+| Étape | Periode | Méthode | Institution-cles |
 |---|---|---|---|
 | 1. Monopole legal | 1200-1800 | Privileges exclusifs negociables avec lEtat | Guildes medievales |
 | 2. Accumulation par la force | 1500-1950 | Colonisation, esclavage, guerre | Compagnies coloniales, armees imperiales |
@@ -5076,64 +5078,64 @@ Le meme mecanisme a chaque etape : transformer laccumulation par la force en exp
 | 4. Prestige culturel | 1900-present | Consecration, canon, legitimite | Nobel, Oscars, Goncourt, prix litteraires |
 | 5. Capture reglementaire | 1800-present | Licensing, ordres, standards | Ordres professionnels, guildes modernes |
 
-## Etape 1 : Les guildes medievales (1200-1800)
+## Étape 1 : Les guildes medievales (1200-1800)
 
-Les guildes sont l'ancetre direct de toutes les institutions de gatekeeping. Ogilvie (JEP, 2014; Oxford Encyclopedia, 2020) a demontre que les guildes n'etaient PAS des institutions de qualite ou de protection du public. Elles etaient des monopoles legaux negocies avec les elites politiques pour capturer des rentes. Chaque guilde possedait un monopole legal sur une activite economique. Les non-membres etaient exclus par la loi.
+Les guildes sont l'ancetre direct de toutes les institutions de gatekeeping. Ogilvie (JEP, 2014; Oxford Encyclopedia, 2020) a demontre que les guildes n'étaient PAS des institutions de qualité ou de protection du public. Elles étaient des monopoles legaux negocies avec les elites politiques pour capturer des rentes. Chaque guilde possedait un monopole legal sur une activite économique. Les non-membres étaient exclus par la loi.
 
-White Rose (2021) confirme le parallele avec les ordres professionnels modernes : occupational licensing is one of the most powerful mechanisms in achieving closure. Meme discours que les guildes medievales - protection du public, standards de qualite - pour justifier des monopoles qui limitent l'acces et augmentent les prix.
+White Rose (2021) confirme le parallele avec les ordres professionnels modernes : occupational licensing is one of the most powerful mechanisms in achieving closure. Même discours que les guildes medievales - protection du public, standards de qualité - pour justifier des monopoles qui limitent l'acces et augmentent les prix.
 
-## Etape 2 : Laccumulation par la force (1500-1950)
+## Étape 2 : Laccumulation par la force (1500-1950)
 
-Les compagnies coloniales (Compagnie des Indes Orientales, Compagnie de la Baie d'Hudson) etaient des entites privees dotees de pouvoirs souverains : armee, justice, territoire. Elles accumulaient par la force : ressources, terres, main-d'oeuvre.
+Les compagnies coloniales (Compagnie des Indes Orientales, Compagnie de la Baie d'Hudson) étaient des entites privees dotees de pouvoirs souverains : armee, justice, territoire. Elles accumulaient par la force : ressources, terres, main-d'oeuvre.
 
-Leur heritage est direct : les REITs qui possedent des milliers de logements a Montreal, les fonds de pension qui speculent sur l'immobilier, les multinationales minieres qui operent en Afrique - tous descendent en ligne directe des compagnies coloniales.
+Leur héritage est direct : les REITs qui possedent des milliers de logements a Montreal, les fonds de pension qui speculent sur l'immobilier, les multinationales minieres qui operent en Afrique - tous descendent en ligne directe des compagnies coloniales.
 
-## Etape 3 : Le controle financier (1945-present)
+## Étape 3 : Le controle financier (1945-present)
 
-Apres les independances des annees 1960, les anciennes colonies se sont retrouvees politiquement souveraines mais economiquement dependantes. Le FMI, cree en 1944, est devenu l'instrument de cette dependance.
+Après les independances des annees 1960, les anciennes colonies se sont retrouvees politiquement souveraines mais economiquement dependantes. Le FMI, cree en 1944, est devenu l'instrument de cette dependance.
 
-Michael Hudson (2024) : les Etats-Unis sont le seul pays avec un droit de veto au FMI. Les programmes d'ajustement structurel imposent : privatisation des services publics, ouverture des marches, reduction des depenses sociales. En echange de prets qui servent principalement a rembourser des dettes anterieures. Des pays officiellement independants dont les politiques economiques sont dictees par Washington. Colonialisme financier.
+Michael Hudson (2024) : les Etats-Unis sont le seul pays avec un droit de veto au FMI. Les programmes d'ajustement structurel imposent : privatisation des services publics, ouverture des marches, reduction des depenses sociales. En echange de prets qui servent principalement a rembourser des dettes anterieures. Des pays officiellement independants dont les politiques économiques sont dictees par Washington. Colonialisme financier.
 
-SWIFT (Society for Worldwide Interbank Financial Telecommunication) est le systeme de messagerie bancaire internationale. Base en Belgique, de facto sous controle americain. Intellectual Finance (2024) : SWIFT as a Sword. Exclure un pays de SWIFT le coupe du systeme financier mondial en quelques heures - pas de missiles, pas de soldats, mais un siege economique.
+SWIFT (Society for Worldwide Interbank Financial Telecommunication) est le système de messagerie bancaire internationale. Base en Belgique, de facto sous controle américain. Intellectual Finance (2024) : SWIFT as a Sword. Exclure un pays de SWIFT le coupe du système financier mondial en quelques heures - pas de missiles, pas de soldats, mais un siege économique.
 
 Le dollar represente 60% des reserves mondiales. SOAS (2026) : limperialisme contemporain repose sur le couple capital productif internationalise + capital financier mondialise articule par le dollar comme monnaie mondialle.
 
-## Etape 4 : Le prestige culturel (1900-present)
+## Étape 4 : Le prestige culturel (1900-present)
 
-Le Nobel de litterature : Poetics (2023) demontre la scalar mediation - faire paraitre universel ce qui est occidentale. L'Academie suedoise a recompense 120 laureats : 95 europeens ou nord-americains, 25 du reste du monde. Mediation between Linguistic Hegemony (2022) : le Nobel est une incarnation de lhegemonie occidentale.
+Le Nobel de litterature : Poetics (2023) demontre la scalar mediation - faire paraitre universel ce qui est occidentale. L'Academie suedoise a recompense 120 laureats : 95 europeens ou nord-américains, 25 du reste du monde. Mediation between Linguistic Hegemony (2022) : le Nobel est une incarnation de lhegemonie occidentale.
 
-Les Oscars : Cinematic Imperialism (2024). #OscarsSoWhite. Domination americaine et europeene. Les films non-occidentaux relegues a la categorie International Feature - un ghetto dore.
+Les Oscars : Cinematic Imperialism (2024). #OscarsSoWhite. Domination américaine et europeene. Les films non-occidentaux relegues a la categorie International Feature - un ghetto dore.
 
 Le Goncourt et les prix litteraires francaise fonctionnent pareil : consecration parisienne de ce qui merite detre lu, exclusion de ce qui nentre pas dans le canon.
 
-## Etape 5 : La capture reglementaire (1800-present)
+## Étape 5 : La capture reglementaire (1800-present)
 
-Les ordres professionnels modernes (medecins, avocats, ingenieurs, architectes, comptables) sont les guildes d'aujourdhui. Meme discours, meme mecanisme. Le College des medecins protege les medecins contre la concurrence. Le Barreau defend le monopole de la representation legale. L'Ordre des ingenieurs garantit que seuls ceux qui ont paye le droit dentree peuvent construire des ponts. Ce n'est pas un proces d'intention - c'est le resultat structurel d'institutions dont la fonction originelle est la meme que celle des guildes medievales : transformer un privilege en droit, un monopole en standard, une extraction en ethique.
+Les ordres professionnels modernes (médecins, avocats, ingenieurs, architectes, comptables) sont les guildes d'aujourdhui. Même discours, même mecanisme. Le College des médecins protege les médecins contre la concurrence. Le Barreau defend le monopole de la representation legale. L'Ordre des ingenieurs garantit que seuls ceux qui ont paye le droit dentree peuvent construire des ponts. Ce n'est pas un proces d'intention - c'est le résultat structurel d'institutions dont la fonction originelle est la même que celle des guildes medievales : transformer un privilege en droit, un monopole en standard, une extraction en ethique.
 
 
 ## Cas detude : Haiti et le poids de la dette
 
-Haiti declare son independance en 1804 - premiere republique noire, issue d'une revolution d'esclaves. La France exige 150 millions de francs-or de reparations pour la perte de ses esclaves. Haiti paiera jusqu'en 1947.
+Haiti declare son independance en 1804 - première republique noire, issue d'une révolution d'esclaves. La France exige 150 millions de francs-or de reparations pour la perte de ses esclaves. Haiti paiera jusqu'en 1947.
 
-Le FMI a ensuite impose des programmes d'ajustement structurel : privatisation des entreprises publiques, ouverture du marche du riz aux importations americaines subventionnees (detruisant l'agriculture locale), reduction des depenses sociales. Resultat : Haiti est aujourd'hui le pays le plus pauvre de l'hemisphere occidental. Lindependance politique suivie d'une recolonisation financiere.
+Le FMI a ensuite impose des programmes d'ajustement structurel : privatisation des entreprises publiques, ouverture du marche du riz aux importations américaines subventionnees (detruisant l'agriculture locale), reduction des depenses sociales. Résultat : Haiti est aujourd'hui le pays le plus pauvre de l'hemisphere occidental. Lindependance politique suivie d'une recolonisation financiere.
 
-Ce schema s'est reproduit : Ghana (Nkrumah 1966), Chili (Allende 1973), Bresil, Argentine, Indonesie, Congo. Chaque fois : gouvernement elu tente des reformes independantes, FMI impose conditions impossibles, coup dEtat retablit l'ordre neocolonial.
+Ce schema s'est reproduit : Ghana (Nkrumah 1966), Chili (Allende 1973), Bresil, Argentine, Indonesie, Congo. Chaque fois : gouvernement elu tente des réformes independantes, FMI impose conditions impossibles, coup dEtat retablit l'ordre neocolonial.
 
 ## Connexions au simulateur
 
 | Module | Contre quel mecanisme |
 |---|---|
-| Nationalisation | Retirer industries et services du controle financier etranger |
+| Nationalisation | Retirer industries et services du controle financier étranger |
 | CSGU | Salaire a vie rend les travailleurs independants des ajustements structurels |
 | Job Guarantee | LEtat employeur plutot que le marche dicte par Washington |
 | IRP | Taxer le capital plutot que dependre des prets du FMI |
-| Depolitisation | Reduire linfluence des institutions de consecration et de capture |
+| Dépolitisation | Reduire linfluence des institutions de consecration et de capture |
 | Cooperatives | Remplacer guildes et ordres par des cooperatives de travailleurs |
 
 ## Ce que la gauche devrait faire
 
-1. Sortir du FMI : creer des institutions financieres regionales independantes (Banque du Sud).
-2. Creer un systeme de paiement alternatif a SWIFT : deja en cours avec les BRICS, a democratiser.
+1. Sortir du FMI : créer des institutions financieres regionales independantes (Banque du Sud).
+2. Créer un système de paiement alternatif a SWIFT : déjà en cours avec les BRICS, a democratiser.
 3. Demanteler les ordres professionnels : remplacer par des certifications publiques de competence sans monopole d'exercice.
 4. Desacraliser les institutions de prestige : financer des prix alternatifs, communautaires, non-occidentalo-centres.
 5. Annuler les dettes odieuses : doctrine Sack (1927) - une dette contractee contre linteret de la population nest pas transferee.
@@ -5141,13 +5143,13 @@ Ce schema s'est reproduit : Ghana (Nkrumah 1966), Chili (Allende 1973), Bresil, 
 
 ## Conclusion
 
-Le capitalisme n'est pas passe de la violence a la legalite. Il a appris a rendre la violence legale. Les guildes, les compagnies coloniales, le FMI, les Oscars, les ordres professionnels - meme mecanisme a travers les siecles : transformer le pillage en droit, le monopole en standard, la domination en prestige.
+Le capitalisme n'est pas passe de la violence a la legalite. Il a appris a rendre la violence legale. Les guildes, les compagnies coloniales, le FMI, les Oscars, les ordres professionnels - même mecanisme a travers les siecles : transformer le pillage en droit, le monopole en standard, la domination en prestige.
 
-La reponse n'est pas de reformer ces institutions. Une guilde reformee reste une guilde. Un FMI reforme reste un instrument de controle americain. Un Nobel reforme reste un outil de consecration occidentale.
+La réponse n'est pas de réformer ces institutions. Une guilde réformée reste une guilde. Un FMI réforme reste un instrument de controle américain. Un Nobel réforme reste un outil de consecration occidentale.
 
-La reponse est de construire des alternatives democratiques, non-hierarchiques, qui servent le public plutot que de le capturer.
+La réponse est de construire des alternatives démocratiques, non-hierarchiques, qui servent le public plutot que de le capturer.
 
-> Le probleme nest pas que le capitalisme soit violent. Le problem est quil a appris a faire passer la violence pour de la civilisation. La premiere etape pour le combatre est de reconnaitre chaque institution de pouvoir pour ce quelle est vraiment : une guilde medievale avec un compte Instagram.
+> Le problème nest pas que le capitalisme soit violent. Le problem est quil a appris a faire passer la violence pour de la civilisation. La première étape pour le combatre est de reconnaitre chaque institution de pouvoir pour ce quelle est vraiment : une guilde medievale avec un compte Instagram.
 
 Sources : Ogilvie 2014, 2020; White Rose 2021; Michael Hudson 2024; SOAS WP 272; Poetics 2023; Cinematic Imperialism 2024; Cambridge RIS 2025; Intellectual Finance 2024.
 `,
@@ -5220,58 +5222,58 @@ Sources: Ogilvie 2014, 2020; White Rose 2021; Michael Hudson 2024; SOAS WP 272; 
   {
     id: "annihilation-nuance-capitalisme",
     title: "Pourquoi le capitalisme a besoin que vous pensiez en noir ou blanc",
-    excerpt: "64% des Americains pensent que les reseaux sociaux sont negatifs. La polarisation nest pas naturelle - elle est fabriquee. Comment le capitalisme detruit la pensee dialectique.",
+    excerpt: "64% des Américains pensent que les réseaux sociaux sont négatifs. La polarisation n'est pas naturelle - elle est fabriquée. Comment le capitalisme détruit la pensée dialectique.",
     date: "2026-09-10",
-    category: "Societe",
+    category: "Société",
     slug: "annihilation-nuance-capitalisme-pensee-binaire",
     content: `# Pourquoi le capitalisme a besoin que vous pensiez en noir ou blanc - Lannihilation progressive de la nuance
 
-> Nebula Forge Digital Studio - 10 septembre 2026 - Societe & Psychologie politique
+> Nebula Forge Digital Studio - 10 septembre 2026 - Société & Psychologie politique
 
 ## Hook
-64% des Americains pensent que les medias sociaux ont un effet negatif sur leur pays (Pew, 2024). La polarisation politique a atteint des niveaux qui menacent les institutions democratiques. Et une etude de Nature Communications Psychology (2025) vient de confirmer ce que beaucoup soupconnaient : la polarisation est correlee aux distorsions cognitives - les memes mecanismes psychologiques que la depression et l'anxiete.
+64% des Américains pensent que les medias sociaux ont un effet négatif sur leur pays (Pew, 2024). La polarisation politique a atteint des niveaux qui menacent les institutions démocratiques. Et une étude de Nature Communications Psychology (2025) vient de confirmer ce que beaucoup soupconnaient : la polarisation est correlee aux distorsions cognitives - les mêmes mecanismes psychologiques que la depression et l'anxiete.
 
-Pensee binaire, absolutiste, noir ou blanc. Tu es avec nous ou contre nous. Tout probleme complexe est reduit a deux options. Toute nuance est une trahison.
+Pensée binaire, absolutiste, noir ou blanc. Tu es avec nous ou contre nous. Tout problème complexe est reduit a deux options. Toute nuance est une trahison.
 
-Qui profite de cette destruction de la pensee dialectique? Le capitalisme. Parce qu'une population qui pense en noir ou blanc est une population qui ne peut pas imaginer une alternative systemique.
+Qui profite de cette destruction de la pensée dialectique? Le capitalisme. Parce qu'une population qui pense en noir ou blanc est une population qui ne peut pas imaginer une alternative systemique.
 
 ## Mythe 1 : La polarisation, c'est naturel
 
-Nature Communications Psychology (2025) : les distorsions cognitives (pensee binaire, absolutiste, noir ou blanc) sont les MEMES que celles associees a la depression. Mais l'etude de Stanford (Science, 2025) montre que le reranking algorithmique peut AUGMENTER ET DIMINUER la polarisation. Ce n'est pas une fatalite humaine. C'est un choix de design.
+Nature Communications Psychology (2025) : les distorsions cognitives (pensée binaire, absolutiste, noir ou blanc) sont les Mêmes que celles associees a la depression. Mais l'étude de Stanford (Science, 2025) montre que le reranking algorithmique peut AUGMENTER ET DIMINUER la polarisation. Ce n'est pas une fatalite humaine. C'est un choix de design.
 
 > La polarisation n'est pas un bug de la nature humaine. C'est un feature du capitalisme de surveillance.
 
 ## Mythe 2 : Les algorithmes montrent juste ce que les gens veulent voir
 
-Faux. Les algorithmes maximisent l'engagement. Et l'engagement est maximise par le contenu emotionnellement activant : colere, peur, outrage. Une video qui explique le mecanisme d'action d'un vaccin fera 10x moins de vues qu'une video qui dit que Big Pharma vous cache la verite. L'algorithme ne reflete pas vos preferences. Il exploite vos vul nerabilites.
+Faux. Les algorithmes maximisent l'engagement. Et l'engagement est maximise par le contenu emotionnellement activant : colere, peur, outrage. Une video qui explique le mecanisme d'action d'un vaccin fera 10x moins de vues qu'une video qui dit que Big Pharma vous cache la vérité. L'algorithme ne reflete pas vos preferences. Il exploite vos vul nerabilites.
 
 ## Mythe 3 : Le concept de privilege est un outil clair et utile
 
-Le concept de privilege (Peggy McIntosh, 1989) identifiait des avantages structurels non-merites. Mais sa transformation en outil de culpabilisation individuelle est un cas d'ecole de recuperation capitaliste. American Political Thought (2022) : le privilege discourse non seulement ne subvertit pas les inegalites raciales - il aide a les maintenir en individualisant un probleme structurel.
+Le concept de privilege (Peggy McIntosh, 1989) identifiait des avantages structurels non-merites. Mais sa transformation en outil de culpabilisation individuelle est un cas d'école de recuperation capitaliste. American Political Thought (2022) : le privilege discourse non seulement ne subvertit pas les inégalités raciales - il aide a les maintenir en individualisant un problème structurel.
 
-Le capitalisme adore le privilege discourse. Pourquoi? Parce que tant qu'on se dispute pour savoir qui a le plus de privilege, on ne se demande pas POURQUOI le systeme produit ces inegalites.
+Le capitalisme adore le privilege discourse. Pourquoi? Parce que tant qu'on se dispute pour savoir qui a le plus de privilege, on ne se demande pas POURQUOI le système produit ces inégalités.
 
-> Le privilege, comme concept, aurait du etre un levier d'action collective. Le capitalisme en a fait un outil de culpabilite individuelle et de division. C'est son talent principal.
+> Le privilege, comme concept, aurait du être un levier d'action collective. Le capitalisme en a fait un outil de culpabilite individuelle et de division. C'est son talent principal.
 
-## Mythe 4 : Toutes les victimes recoivent la meme attention mediatique
+## Mythe 4 : Toutes les victimes recoivent la même attention mediatique
 
 Herman & Chomsky (Manufacturing Consent, 1988) ont formalise le modele de propagande : les victimes des Etats ennemis sont worthy victims (couverture intense), les victimes des Etats allies sont unworthy victims (silence). Missing White Woman Syndrome confirme empiriquement ce modele (Northwestern Law, 2016; MDPI, 2024). Les femmes autochtones disparues sont quasi-invisibles mediatiquement.
 
 ## Mythe 5 : La nuance, c'est du centrisme mou
 
-La pensee dialectique n'est pas le compromis. C'est la capacite a tenir deux verites contradictoires simultanement. IADR White Paper : la pensee dialectique reconnait la contradiction comme inherente a la realite sociale - elle ne cherche pas a la resoudre en synthese forcee. Le capitalisme combat cette pensee parce qu'elle est la condition necessaire pour imaginer un autre systeme.
+La pensée dialectique n'est pas le compromis. C'est la capacite a tenir deux vérités contradictoires simultanement. IADR White Paper : la pensée dialectique reconnait la contradiction comme inherente a la réalité sociale - elle ne cherche pas a la resoudre en synthese forcee. Le capitalisme combat cette pensée parce qu'elle est la condition nécessaire pour imaginer un autre système.
 
 ## Mecanismes de destruction
 
 1. Algorithmes emotionnels : amplifient le contenu activant (colere > tristesse > joie > nuance)
-2. Fausse symetrie : tout sujet est presente avec deux cotes egaux, meme quand l'un est factuellement faux
-3. Individualisation : tout probleme systemique est reformule comme defaut individuel
+2. Fausse symetrie : tout sujet est presente avec deux cotes egaux, même quand l'un est factuellement faux
+3. Individualisation : tout problème systemique est reformule comme defaut individuel
 4. Acceleration : le flux constant empeche la reflexion. Pas le temps de nuancer - le prochain outrage arrive.
 
 ## Comment la gauche doit repondre
 
 1. Enseigner la dialectique des lecole : Finlande integre la litteratie mediatique. Aller plus loin : dialectique comme matiere scolaire.
-2. Plateformes publiques sans algorithme de retention : algorithme transparent, regle par l'interet public.
+2. Plateformes publiques sans algorithme de retention : algorithme transparent, regle par l'intérêt public.
 3. Rehabiliter la contradiction : les medias de gauche doivent montrer les desaccords internes comme une force, pas une faiblesse.
 4. Slow media : subventionner le journalisme long, nuance, investigatif.
 
@@ -5279,18 +5281,18 @@ La pensee dialectique n'est pas le compromis. C'est la capacite a tenir deux ver
 
 | Module | Contre quel mecanisme |
 |---|---|
-| Medias/Democratie | Algorithme de retention -> information publique |
-| Depolitisation | Lobbying des plateformes qui defendent leurs algorithmes |
+| Medias/Démocratie | Algorithme de retention -> information publique |
+| Dépolitisation | Lobbying des plateformes qui defendent leurs algorithmes |
 | Nationalisation | Plateformes publiques sans extraction attentionnelle |
 | CSGU | Journalistes et chercheurs avec salaire a vie, independants du clic |
 
 ## Conclusion
 
-La pensee binaire est le carburant du capitalisme de surveillance. Sans elle, les algorithmes ne peuvent pas maximiser l'engagement. Sans elle, les populations pourraient identifier les causes structurelles plutot que les boucs emissaires. Sans elle, le capitalisme serait contraint de se defendre sur le fond - et il perdrait.
+La pensée binaire est le carburant du capitalisme de surveillance. Sans elle, les algorithmes ne peuvent pas maximiser l'engagement. Sans elle, les populations pourraient identifier les causes structurelles plutot que les boucs emissaires. Sans elle, le capitalisme serait contraint de se defendre sur le fond - et il perdrait.
 
-La nuance n'est pas un luxe intellectuel. C'est une arme politique. Et le capitalisme le sait - c'est pour ca qu'il la detruit.
+La nuance n'est pas un luxe intellectuel. C'est une arme politique. Et le capitalisme le sait - c'est pour ça qu'il la detruit.
 
-> Dans un monde complexe, la pensee binaire n'est pas une opinion - c'est une reddition. Et le premier pas pour reprendre le pouvoir est de rehabiliter le droit de dire : c'est complique.
+> Dans un monde complexe, la pensée binaire n'est pas une opinion - c'est une reddition. Et le premier pas pour reprendre le pouvoir est de rehabiliter le droit de dire : c'est complique.
 
 Sources : Nature Comms Psych 2025; Stanford Science 2025; Pew 2024; McIntosh 1989; American Political Thought 2022; Herman & Chomsky 1988; Northwestern Law 2016; MDPI 2024; IADR White Paper.
 `,
@@ -5513,13 +5515,13 @@ La réponse n'est pas de devenir parfaitement rationnel — c'est impossible, et
 ## Sources
 
 1. SAGE Open (2014). *The Belief in Magic in the Age of Science*. doi:10.1177/2158244014521433
-2. Lindeman & Svedholm (2012). *What's in a Term? Paranormal, Superstitious, Magical and Supernatural Beliefs*. Review of General Psychology. doi:10.1037/a0027158
+2. Lindeman & Svedholm (2012). *What's in a Term? Paranormal, Superstitious, Magical and Supernatural Beliefs*. Review of Général Psychology. doi:10.1037/a0027158
 3. JSSR (2023). *Magic, Religion, and Science: Secularization Trends and Continued Coexistence*. doi:10.1111/jssr.12813
 4. Forstmann & Burgmer (2015). *Adults Are Intuitive Mind-Body Dualists*. PubMed. doi:10.1037/xge0000043
 5. Forstmann & Burgmer (2023). *The Illusion of the Mind-Body Divide Is Attenuated in Males*. Nature Scientific Reports. doi:10.1038/s41598-023-33079-1
 6. Berent (2023). *How to Tell a Dualist?* Cognitive Science. doi:10.1111/cogs.13380
 7. Johnson et al. (2024). *Inside Ockham's Razor: A Mechanism Driving Preferences for Simpler Explanations*. Cognitive Psychology. doi:10.3758/s13421-024-01604-w
-8. Williams et al. (2025). *People Who Endorse Implausible Conspiracy Theories Prefer Complexity to Simplicity*. OSF Preprints.
+8. Williams et al. (2025). *People Who Endorse Implausible Conspiracy Théories Prefer Complexity to Simplicity*. OSF Preprints.
 9. *Maximally Intuitive, Minimally Evidenced: Universal Cognitive Biases as the Basis for Supernatural Beliefs*. doi:10.31234/osf.io/aubem`,
     contentEn: `# The Three Pillars of Human Irrationality — Magic, Dualism, and the Simplification Trap
 
@@ -5786,7 +5788,7 @@ Les licences professionnelles, les quotas, les *numerus clausus* — ces mécani
 
 Une étude publiée dans le *Journal of Macromarketing* (2025) a identifié et documenté la **rareté synthétique** : des entreprises qui créent de fausses pénuries pour augmenter la demande. La rareté « authentique » (rupture de stock involontaire) est distinguée de la rareté « synthétique » (pénurie fabriquée délibérément). L'étude montre que les consommateurs ressentent de la trahison face à la rareté synthétique — mais que les entreprises continuent de l'utiliser parce qu'elle fonctionne.
 
-*Manufacturing & Service Operations Management* (2022) a documenté les pénuries artificielles dans les chaînes d'approvisionnement agricoles : des intermédiaires qui stockent des denrées essentielles pour créer des hausses de prix, même quand l'offre est abondante.
+*Manufacturing & Service Opérations Management* (2022) a documenté les pénuries artificielles dans les chaînes d'approvisionnement agricoles : des intermédiaires qui stockent des denrées essentielles pour créer des hausses de prix, même quand l'offre est abondante.
 
 > La rareté artificielle n'est pas une théorie du complot. C'est une pratique d'affaires documentée par la recherche académique.
 
@@ -5802,7 +5804,7 @@ Mullainathan et Shafir ont publié en 2013 dans *Science* une étude majeure —
 
 3. La rareté réduit le **contrôle exécutif** : la capacité de planifier, de résister aux impulsions, de prendre des décisions rationnelles.
 
-Une méta-revue publiée dans *Theory and Decision* (2021) a confirmé ces mécanismes mais a nuancé : la rareté induit bien un *focus* attentionnel (positif à court terme) et une *négligence* (négatif à long terme), mais la causalité pauvreté → décisions sous-optimales est bidirectionnelle — les mauvaises décisions renforcent la pauvreté qui renforce les mauvaises décisions.
+Une méta-revue publiée dans *Theory and Décision* (2021) a confirmé ces mécanismes mais a nuancé : la rareté induit bien un *focus* attentionnel (positif à court terme) et une *négligence* (négatif à long terme), mais la causalité pauvreté → décisions sous-optimales est bidirectionnelle — les mauvaises décisions renforcent la pauvreté qui renforce les mauvaises décisions.
 
 L'étude de Mani et al. (2013) sur les agriculteurs indiens est particulièrement éloquente : les mêmes personnes, avant la récolte (pauvreté) et après la récolte (relative aisance), montrent des performances cognitives significativement différentes. Avant la récolte : QI plus bas, pires décisions. Après la récolte : QI normal, bonnes décisions. Ce n'est pas la personne qui est déficiente. C'est la rareté qui dégrade ses capacités.
 
@@ -5915,14 +5917,14 @@ Le capitalisme n'est pas la nature. C'est une parenthèse. Et la parenthèse peu
 5. Dugatkin, Lee Alan (2011). *The Prince of Evolution: Peter Kropotkin's Adventures in Science and Politics*. Scientific American.
 6. Eisenberg & Nelson (2002). *Public vs. Proprietary Science: A Fruitful Tension?* Daedalus, 131(2), 89-101.
 7. Heller & Eisenberg (1998). *Can Patents Deter Innovation? The Anticommons in Biomedical Research*. Science, 280(5364), 698-701. doi:10.1126/science.280.5364.698
-8. Editorial (2022). *Scarcity, Regulation, and the Abundance Society*. Frontiers in Research Metrics and Analytics, 7. doi:10.3389/frma.2022.1104460
-9. De Vries & Visser (2021). *Poverty and Economic Decision Making: A Review of Scarcity Theory*. Theory and Decision, 92, 5-37. doi:10.1007/s11238-021-09802-7
+8. Editorial (2022). *Scarcity, Régulation, and the Abundance Society*. Frontiers in Research Metrics and Analytics, 7. doi:10.3389/frma.2022.1104460
+9. De Vries & Visser (2021). *Poverty and Economic Décision Making: A Review of Scarcity Theory*. Theory and Décision, 92, 5-37. doi:10.1007/s11238-021-09802-7
 10. Vox (2024). *What Is Post-Scarcity, Explained*. Vox Media.
 11. NIESR (2024). *Exploring Post-Scarcity*. National Institute of Economic and Social Research.
 12. Georgetown Law (2024). *Intellectual Property: From Democratizing Knowledge to Enclosing It*. Denny Center for Democratic Capitalism.
 13. Monthly Review (2023). *The Political Economy of Intellectual Property*.
 14. Simonson & Rosen (2014). *Synthetic Scarcity and Its Discontent*. Journal of Macromarketing (2025 online first). doi:10.1177/14413582261438249
-15. Levi, Singh & Gupta (2022). *Artificial Shortage in Agricultural Supply Chains*. Manufacturing & Service Operations Management, 24(2), 746-765.`,
+15. Levi, Singh & Gupta (2022). *Artificial Shortage in Agricultural Supply Chains*. Manufacturing & Service Opérations Management, 24(2), 746-765.`,
     contentEn: `# The Scarcity Myth — How Capitalism Manufactures Shortages to Justify Inequality
 
 > Nebula Forge Digital Studio · Political Economy & Society
@@ -6196,7 +6198,7 @@ Cette culture toxique est documentée par la recherche. Une étude publiée dans
 
 *Work, Employment and Society* (2023) a développé une typologie des réponses des travailleurs à la violence au travail : éviter, résister, endurer. Ce que les chercheurs ont trouvé est glaçant : **la plupart des travailleurs endurent stratégiquement** — ils acceptent la violence comme prix à payer pour avancer dans leur carrière.
 
-Les stagiaires sont particulièrement vulnérables. Une étude dans *Journal of Hospitality & Tourism Education* (2021) a analysé 2 256 rapports de 210 stagiaires en cuisine. Résultat : **la violence verbale et la mauvaise gestion sont les incidents les plus fréquents**. Les étudiants apprennent que la violence est normale avant même d'entrer dans l'industrie.
+Les stagiaires sont particulièrement vulnérables. Une étude dans *Journal of Hospitality & Tourism Éducation* (2021) a analysé 2 256 rapports de 210 stagiaires en cuisine. Résultat : **la violence verbale et la mauvaise gestion sont les incidents les plus fréquents**. Les étudiants apprennent que la violence est normale avant même d'entrer dans l'industrie.
 
 > La cuisine n'est pas un sport d'élite. C'est un système d'exploitation où la violence est normalisée, enseignée, et utilisée comme outil de contrôle.
 
@@ -6317,7 +6319,7 @@ La question n'est pas : « Est-ce que la restauration peut être différente ? �
 2. Mathisen, Einarsen & Mykletun (2008). *The Occurrences and Correlates of Bullying and Harassment in the Restaurant Sector*. Scandinavian Journal of Psychology.
 3. Giousmpasoglou, Marinakou & Cooper (2024). *Abusive Supervision in Commercial Kitchens*. International Journal of Hospitality Management. doi:10.1016/j.ijhm.2024.103789
 4. Wilson & McKechnie (2023). *Avoiding, Resisting and Enduring: A New Typology of Worker Responses to Workplace Violence*. Work, Employment and Society. doi:10.1177/09500170231159845
-5. Lin & Chen (2021). *Kitchen Violence and Harassment: Perspectives from Student Interns*. Journal of Hospitality & Tourism Education. doi:10.1080/10963758.2020.1868311
+5. Lin & Chen (2021). *Kitchen Violence and Harassment: Perspectives from Student Interns*. Journal of Hospitality & Tourism Éducation. doi:10.1080/10963758.2020.1868311
 6. Lynn & Sturman (2010). *Tipping and Its Alternatives*. Cornell Hospitality Quarterly.
 7. Lynn et al. (2008). *Consumer Racial Discrimination in Tipping*. Cornell Hospitality Quarterly.
 8. Bhattacharya (2023). *The Indian Coffee House Workers Movement, 1936-1977*. International Labor and Working-Class History, Cambridge University Press. doi:10.1017/S0147547923000165
@@ -7116,7 +7118,7 @@ The left loses when it treats them as a transmission belt. It wins when it lets 
     excerpt: "Le 5 octobre 2026, le Québec vote. Cinq partis, cinq visions, et une question qui vous concerne directement : laquelle changera votre loyer, vos impôts, votre accès à un médecin et votre facture d'épicerie ?",
     excerptEn: "On October 5, 2026, Quebec votes. Five parties, five visions, and one question that concerns you directly: which one will change your rent, your taxes, your access to a doctor, and your grocery bill?",
     date: "2026-09-15",
-    category: "Economie politique",
+    category: "Économie politique",
     slug: "elections-provinciales-2026-programmes-partis-impacts",
     content: `Le loyer moyen à Montréal a doublé en une décennie. Les listes d'attente en santé dépassent les 28 semaines. Et le 5 octobre 2026, vous aurez à choisir entre cinq programmes qui prétendent tous régler ces problèmes - mais pas du tout de la même manière.
 
@@ -7240,7 +7242,7 @@ A platform is not just a number on a cheque. QS's rent caps are not only about d
     excerpt: "Au scrutin municipal du 7 novembre 2021, trois visions s'affrontaient pour Montréal : la ville de 15 minutes de Projet Montréal, le pragmatisme d'Ensemble Montréal, et le bilinguisme de Mouvement Montréal. Que proposait chaque programme pour votre quartier et votre facture de taxes ?",
     excerptEn: "At the November 7, 2021 municipal vote, three visions clashed for Montreal: Projet Montreal's 15-minute city, Ensemble Montreal's pragmatism, and Mouvement Montreal's bilingualism. What did each platform propose for your neighbourhood and your tax bill?",
     date: "2026-09-16",
-    category: "Urbanisme & Societe",
+    category: "Urbanisme & Société",
     slug: "elections-municipales-montreal-2021-programmes",
     content: `Les élections municipales sont celles qui touchent le plus votre quotidien - la neige déblayée, le bus qui passe, le parc au coin de la rue, la taxe foncière - et pourtant, ce sont celles dont on parle le moins. Replongeons dans le scrutin du 7 novembre 2021, où trois programmes dessinaient trois Montréal différents.
 
@@ -7336,7 +7338,7 @@ The lesson of the municipal level is humble: most impacts are **qualitative** - 
     excerpt: "Le 28 avril 2025, le Canada votait en pleine guerre commerciale. Cinq plateformes, cinq visions de l'État - et des impacts très différents sur vos impôts, votre logement, vos transports en commun, votre énergie et vos services publics.",
     excerptEn: "On April 28, 2025, Canada voted in the middle of a trade war. Five platforms, five visions of the state - and very different impacts on your taxes, your housing, your transit, your energy and your public services.",
     date: "2026-09-17",
-    category: "Economie politique",
+    category: "Économie politique",
     slug: "elections-federales-2025-programmes-partis-impacts",
     content: `Le 28 avril 2025, pendant que les tarifs de Trump menaçaient des milliers d'emplois, le Canada votait. Résultat : un gouvernement libéral minoritaire de Mark Carney. Mais au-delà du résultat, ce sont les programmes qui nous intéressent ici - et ce qu'ils auraient changé à votre vie quotidienne.
 
@@ -7376,7 +7378,7 @@ C'est là que les programmes divergent le plus. Le **NPD** élargissait l'assura
 
 Nous avons construit un simulateur où vous entrez votre situation réelle (revenu, logement, enfants, voitures, région) et où chaque parti affiche l'impact estimé sur votre budget annuel et vos services publics.
 
-👉 **[Essayer le simulateur électoral fédéral](/simulateur-federal)**
+👉 **[Essayer le simulateur électoral fédéral](/simulateur-fédéral)**
 
 🧠 Chaque concept clé (contrôle des loyers, logement social, alternatives à la police, transport collectif, etc.) est défini - signification, histoire, mythes débunkés et exemples de solutions socialistes - dans notre [glossaire](/glossaire).
 
@@ -7452,7 +7454,7 @@ A platform is not just an account balance. Alto's high-speed rail is not only me
     excerpt: "Le 2 novembre 2025, Soraya Martinez Ferrada (Ensemble Montréal) mettait fin à huit ans de Projet Montréal avec environ 43 % des voix. Logement, itinérance, propreté, transport : ce que les cinq programmes promettaient à votre quartier.",
     excerptEn: "On November 2, 2025, Soraya Martinez Ferrada (Ensemble Montreal) ended eight years of Projet Montreal with about 43% of the vote. Housing, homelessness, cleanliness, transport: what the five platforms promised your neighbourhood.",
     date: "2026-09-18",
-    category: "Urbanisme & Societe",
+    category: "Urbanisme & Société",
     slug: "elections-municipales-montreal-2025-programmes",
     content: `Valérie Plante ne se représentait pas. Son parti, Projet Montréal, porté par Luc Rabouin, s'est effondré. Le 2 novembre 2025, Montréal a basculé : l'ex-ministre fédérale Soraya Martinez Ferrada, cheffe d'Ensemble Montréal, a remporté la mairie avec environ 43 % des voix. C'est la fin d'une époque - et le début d'une autre.
 

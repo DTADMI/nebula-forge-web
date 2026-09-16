@@ -1,0 +1,92 @@
+---
+name: blog-writing-style
+description: Write and revise Nebula Forge blog posts (NFW + QH) using evidence-based communication patterns grounded in cognitive psychology, neurobiology, and science communication. Use when writing, revising, translating, or auditing any blog post or long-form article so it captivates, explains complex topics, and is memorable - without manipulating.
+---
+
+# blog-writing-style
+
+## Purpose
+
+Produce blog notes that **captivate, explain, and are remembered** - backed by the science of communication, not intuition. This skill operationalizes `nebula-forge-web/docs/technical/blog-communication-strategies.md` (read it first for the full evidence base and sources). It applies to NFW blog posts (editorial, Marxist/anti-imperialist/decolonial, in `nebula-forge-web/lib/data.ts`) and QH blog posts (product/community, in `quest-hunt-web/lib/blog/posts.ts`).
+
+## The Prime Constraint: captivate without manipulating
+
+Our studio's Prime Directive is **"Don't Do Evil. Never Do Evil."** Our blog actively denounces *dark patterns*. So every technique here must pass one test:
+
+> **Does this make the reader more lucid, or less?**
+
+Curiosity, narrative, concrete examples, and framing that increase understanding are legitimate. Clickbait, manufactured FOMO, fear-mongering, and cherry-picking are forbidden - regardless of how effective they are. Captivation built on genuine relevance and curiosity, never on deception.
+
+## Editorial stance (NFW only)
+
+NFW posts are **truthful and objective about the facts, and explicitly partisan about the politics.** Not neutral, and not pretending to be. Epistemology: **Marxist, materialist, anti-imperialist, decolonial** (anti-fascism follows directly). "Not neutral" does NOT license fabrication, cherry-picking, or straw-manning - the position is defended with evidence, not despite it. Remove any disclaimer claiming the blog is "neutral" or "balanced between both sides". QH posts are product/community content and do not carry this stance.
+
+## The 10 patterns
+
+**Every blog post MUST use at least one of these patterns** (rule NF-BLOG-002). Most good posts combine 2-3. Full recipes in the strategy doc, section 3.
+
+| # | Patron | Science | La recette en une phrase |
+|---|---|---|---|
+| 1 | **Accroche par écart d'information** | Loewenstein (1994), Gruber (2014) | Ouvrir par une question/statistique qui rend visible un vide de connaissance à combler |
+| 2 | **Débunk réfutatif** (Ce qu'on nous dit / La réalité) | littérature refutation-texts | Nommer l'idée fausse, puis la corriger par les données, mythe par mythe |
+| 3 | **Pont analogique** (concret → abstrait) | Gentner (1983), Thibodeau (2011) | Une image familière dont la structure relationnelle éclaire exactement l'idée abstraite |
+| 4 | **Récit transportant** (personnage + arc) | Green & Brock (2000), Braddock & Dillard (2016) | Une personne, un arc situation→obstacle→transformation, combiné aux données |
+| 5 | **Chiffre humanisé** (données à échelle humaine) | Paivio (1986), Freling (2020) | Chaque nombre reçoit un traducteur concret : "X fois plus que", durée ressentie, "sur 100" |
+| 6 | **Problème → Agitation → Solution (PAS)** | Kahneman & Tversky (1979) | Problème réel, pourquoi il fait mal/va empirer, puis une alternative chiffrable |
+| 7 | **Ancrage local** (et vous, ici, maintenant) | Trope & Liberman (2010) | Relier l'exemple global à Montréal/Québec/"votre portefeuille" |
+| 8 | **Sandwich mémoriel** (primauté-récence) | Murdock (1962) | Idées clés au début ET à la fin, milieu découpé en blocs courts titrés |
+| 9 | **Cadrage "pourquoi ça vous concerne"** | NIH, Petty & Cacioppo (1986) | Répondre dès l'ouverture à "pourquoi moi je devrais lire ça" |
+| 10 | **Simplicité exigeante** (langage clair) | Sweller (1988), Harp & Mayer (1998) | Phrases courtes, zéro jargon sans définition, zéro digression, chunking |
+
+## Anti-patterns (never do these)
+
+- **Détail séduisant hors sujet** : une anecdote/pro référence pop-culture amusante mais non pertinente **réduit** la mémorisation du message central (Harp & Mayer 1998). La référence doit éclairer, sinon on la coupe.
+- **Jargon non traduit** : tout terme technique se définit immédiatement, sinon le lecteur décroche.
+- **Mur de chiffres** : jamais de tableau de 30 nombres bruts ; 3 chiffres humanisés valent mieux.
+- **Analogie trompeuse** : vérifier que la métaphore mène à la BONNE conclusion (Thibodeau & Boroditsky 2011).
+- **Fausse neutralité** : présenter "les deux côtés" à égalité quand un seul est étayé est une position déguisée.
+- **Conclusion molle** : la fin est un des 2 moments les plus retenus ; jamais de platitude.
+- **Clickbait rageur** : provoquer peur/colère sans tenir la promesse du titre = dark pattern, interdit.
+
+## Implementation checklist
+
+When writing or revising a blog post, verify ALL of:
+
+- [ ] Uses **at least one** of the 10 patterns (ideally 2-3; pattern 10 is transversal).
+- [ ] Opens with a hook (pattern 1/4/7/9) in the first 3 sentences - never dry exposition.
+- [ ] Every statistic is contextualized/humanized (pattern 5).
+- [ ] Every technical term defined at first use (pattern 10).
+- [ ] Every factual claim has a source in a Sources section.
+- [ ] Ends with a punch (quote, call, vision) - never a weak trail-off (pattern 8).
+- [ ] Connects the topic to at least one simulator module (NFW).
+- [ ] FR and EN versions both exist and follow the same patterns (NF-BLOG-001).
+- [ ] Montreal/Quebec local connection is explicit where relevant (pattern 7).
+- [ ] No seductive/off-topic details remain (anti-pattern 1).
+- [ ] Paragraphs 2-4 sentences; bold key phrases; blockquotes for emphasis.
+- [ ] Ethical line respected: the text makes the reader MORE lucid, not less.
+- [ ] For NFW: truthful and objective, explicitly positioned - no false-neutrality disclaimers.
+
+## Pop culture, analogies, and humor
+
+- Film/anime/games are fine as **illuminating** references: *Matrix*, *Star Wars* (Death Star), *Dune* (spice = oil), *Fullmetal Alchemist* (equivalent exchange).
+- Everyday analogies: "c'est comme blâmer les passagers pour la pénurie de canots de sauvetage".
+- Humor: dark sarcasm about the absurdity of the system; **never punch down**.
+- Rule: the joke must illuminate, not distract. If a reference needs explanation, skip it.
+
+## EN/FR parity
+
+- The English version is a **parallel text**, not a literal translation. Same rules, same patterns; jokes adapted (not translated), data presented differently if needed.
+- Default locale is `fr` (Quebec French). EN is the explicit fallback, not the default. Quebec conventions: courriel, connexion, etc.
+
+## Files affected
+
+- `nebula-forge-web/lib/data.ts` - NFW blog content
+- `quest-hunt-web/lib/blog/posts.ts` - QH blog content
+- `nebula-forge-web/docs/technical/blog-communication-strategies.md` - full evidence base (canonical reference)
+- This skill (root + project copies)
+
+## Reference
+
+- `nebula-forge-web/docs/technical/blog-communication-strategies.md` - the full scientific evidence base with DOIs
+- Root AGENTS.md, sections NF-CI-002 (editorial stance) and documentation standards
+- `nebula-forge-web/AGENTS.md` sections NF-BLOG-001 / NF-BLOG-002
