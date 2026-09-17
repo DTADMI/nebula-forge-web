@@ -15013,6 +15013,207 @@ The "agriculture" module of our simulator models agroecology, short circuits, fa
 
 **Sources**: La Via Campesina, *Food Sovereignty: A Manifesto* (1996, definition) and *Agroecology* · MAPAQ, *2025-2035 Biofood Policy - Nourrir nos ambitions* · IRÉC, *Quebec food autonomy and biofood policy* · *Cuba: Food Sovereignty and Urban Agriculture* (SAGE, 2024) and *A Cuban Success Story: Urban Agriculture* (SAGE) · *The organopónicos of Havana* · *Interprovincial barriers (~$200B/yr, 88% SMEs)* (CFIB) · *3 chains = 63% of the market, 50% imported, $1.5M/farm debt* (StatCan) · *CSA* (community-supported agriculture) · *Farmland trusts* · Mondragon (cooperatives). `,
   },
+
+  {
+    id: "business-bien-etre-developpement-personnel-gourous",
+    title: "Les vendeurs d'huile de serpent : le business du bien-être et du développement personnel",
+    titleEn: "The snake-oil sellers: the wellness and self-help business",
+    excerpt: "6 800 milliards de dollars de « bien-être », et 90 % des produits de Goop sans aucune preuve scientifique. Des élixirs du 19e siècle aux coachs de vie, le business du faux espoir prospère sur des besoins réels (sens, santé, lien) que le capitalisme refuse de satisfaire. Voici les causes, les mythes, et la sortie.",
+    excerptEn: "$6.8 trillion of 'wellness', and 90% of Goop's products with no scientific evidence. From 19th-century elixirs to life coaches, the false-hope business thrives on real needs (meaning, health, connection) that capitalism refuses to satisfy. Here are the causes, the myths, and the exit.",
+    date: "2026-10-29",
+    category: "Économie politique",
+    slug: "business-bien-etre-developpement-personnel-gourous",
+    content: `L'économie mondiale du « bien-être » pèse **6 800 milliards de dollars** - et elle vise les **9 800 milliards** d'ici 2029. La marque Goop de Gwyneth Paltrow vend des œufs de jade à insérer dans le vagin pour « équilibrer les énergies » ; un médecin a passé en revue ses **161 produits** : **90 %** ne sont soutenus par aucune science. Et ce n'est pas nouveau : c'est la version contemporaine du **vendeur d'huile de serpent**. Cette note traite du business du bien-être et du développement personnel - et des causes profondes qui le laissent prospérer. Elle prolonge [notre note sur les trois piliers de l'irrationalité](/blog/piliers-irrationalite-humaine-magie-dualisme-simplification) et [notre note sur la dépression](/blog/sante-mentale-sens-capitalisme).
+
+## Une vieille histoire : l'huile de serpent et le rapport Flexner
+
+Le « vendeur d'huile de serpent » n'est pas une métaphore. Au 19e siècle, les États-Unis regorgeaient de **« patent medicines »** - des « élixirs, gouttes, poudres et pilules » aux vertus mirifiques, souvent inertes, parfois toxiques, vendus à grand renfort de publicité. C'était l'un des premiers grands marchés de la publicité moderne : on vendait de l'**espoir en bouteille**.
+
+En 1910, le **rapport Flexner** a frappé : Abraham Flexner a exposé l'état désastreux de l'éducation médicale américaine, dénoncé les écoles de charlatans, et posé les bases de la médecine moderne - la médecine fondée sur la **preuve**, contre la médecine fondée sur le **vœu pieux**. Mais la fraude sanitaire, comme le note un historien, est une « **plante vivace** » : elle ne meurt jamais, elle **mue**. L'huile de serpent d'hier, c'est l'œuf de jade d'aujourd'hui.
+
+## Les formes modernes : wellness et développement personnel
+
+Le business du faux espoir a aujourd'hui deux visages :
+
+**1. Le wellness (le « bien-être »).** Cristaux qui « guérissent », « manifestation » (penser très fort pour attirer l'argent), régimes « détox » sans base scientifique, thérapies quantiques, « soins énergétiques ». Le best-seller *Le Secret* (2006) a vendu la « **loi de l'attraction** » - l'idée que la pensée positive attire littéralement ce qu'on désire. C'est de la **pseudoscience** : aucune étude ne soutient ces prétentions. Mais elle vend.
+
+**2. Le développement personnel (le « self-help »).** Coachs de vie, « club des 5 heures du matin », « état d'esprit » (*mindset*), « trouve ta passion », « sois la meilleure version de toi-même ». Là encore : un **discours** séduisant, et un **marché** prospère - des livres, des séminaires, des formations, des « certifications » de coach, qui promettent de vous révéler à vous-même.
+
+## Les causes profondes : pourquoi on laisse faire
+
+Pourquoi ces vendeurs d'espoir prospèrent-ils ? Les causes sont **structurelles**, pas individuelles.
+
+**1. Le capitalisme crée des besoins qu'il ne peut pas combler - puis vend des faux remèdes.** Le besoin de **sens**, de **lien**, de **santé**, d'**espoir** est réel et légitime. Mais le capitalisme, qui atomise (solitude), précarise (peur) et épuise (burn-out), ne fournit **rien** de tout cela - au contraire. Alors, le **marché** remplit le vide : on vous vend du sens (le développement personnel), de la santé (le wellness), de l'espoir (la manifestation). C'est le « **complexe wellness-industriel** » : la marchandisation de nos besoins les plus profonds.
+
+**2. L'échec de l'école.** L'école, nous l'avons montré, ne forme pas à la **pensée critique**, à la **culture scientifique**, à la **lecture des médias** (voir [notre note sur l'école-machine](/blog/ecole-machine-neoliberalisme-formatage-enfance)). Résultat : la plupart d'entre nous ne savons pas distinguer une **étude** d'une **anecdote**, une **preuve** d'une **prétention**. Le terrain est prêt pour les charlatans.
+
+**3. L'échec de la santé publique.** Quand les soins sont chers, rares, ou inexistants, les gens se tournent vers ce qui reste : les remèdes miracles. Le wellness prospère **là où le système de santé échoue**. (Voir [notre note sur la santé](/blog/capitalisme-sante-systeme-medical).)
+
+**4. L'idéologie de l'« entrepreneur de soi ».** Le néolibéralisme nous a appris que nous sommes des **entreprises de nous-mêmes** (Foucault, Brown) : à optimiser, à « améliorer », à « performer ». Le développement personnel est l'**idéologie** de cet entrepreneur de soi - et il **rejette la faute sur l'individu** : si tu échoues, si tu es malade, si tu es pauvre, c'est que tu n'as pas assez « pensé positif ». C'est le « **blâme de la victime** », déguisé en sagesse.
+
+**5. La « conspiritualité » : le wellness rencontre l'extrême droite.** Naomi Klein, dans *Doppelganger* (2023), a documenté la convergence la plus inquiétante : pendant le COVID, des **coachs de vie, chiropracteurs, guérisseurs ayurvédiques** se sont mis à relayer des contenus **QAnon**, des théories du « grand remplacement », des diatribes antivax. C'est le « **monde miroir** » : le wellness, qui prétendait s'occuper du corps, a glissé vers le complot. La raison est structurelle : le wellness et le complot partagent la même **méfiance envers la science et les institutions**, le même culte du **soi** contre le **collectif**.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « Le wellness est une médecine alternative, chacun est libre de choisir »
+
+**Ce qu'on nous dit** : c'est un choix personnel, un complément à la médecine.
+
+**La réalité** : vendre des **faux remèdes** à des malades n'est pas un « choix libre », c'est une **exploitation** de la détresse. Et le « choix » n'est pas libre quand la vraie médecine est inaccessible (chère, lointaine). Le wellness n'est pas une alternative : c'est souvent un **substitut frauduleux**. (Goop : 90 % de produits non soutenus par la science.)
+
+### Mythe 2 : « La pensée positive attire ce qu'on veut » (la loi de l'attraction)
+
+**Ce qu'on nous dit** : pense positif, et l'univers te donnera.
+
+**La réalité** : c'est de la **pseudoscience pure** - aucune étude, aucun mécanisme, aucune preuve. Et c'est **cruel** : si la maladie, la pauvreté ou le malheur te frappent, c'est ta faute - tu n'as pas assez « vibré » positif. Barbara Ehrenreich, dans *Smile or Die*, a montré comment cette idéologie, née du capitalisme américain, **blâme la victime** et **désarme la révolte**. (Voir [notre note sur le cynisme](/blog/cynisme-intelligence-pose-dialogue).)
+
+### Mythe 3 : « Le développement personnel te libère »
+
+**Ce qu'on nous dit** : le self-help t'émancipe, il te rend maître de ta vie.
+
+**La réalité** : le développement personnel est l'**idéologie de l'entrepreneur de soi**. Il ne libère pas : il **individualise** les problèmes systémiques. Ton burn-out n'est pas une question de « mindset » : c'est une question de **système**. Le self-help te dit « change-toi » ; la politique dit « changeons le monde ». Le premier désarme ; le second libère.
+
+### Mythe 4 : « Les gourous sont des entrepreneurs, chacun peut réussir »
+
+**Ce qu'on nous dit** : les vendeurs de formations sont des « success stories ».
+
+**La réalité** : le business des gourous est souvent une **pyramide** : les « coachs » gagnent en vendant des formations à d'autres coachs, qui vendent à d'autres... Ce n'est pas de l'entrepreneuriat : c'est de l'**exploitation en cascade**. Et ce qu'ils vendent, c'est de l'**espoir** - à des gens précaires et vulnérables.
+
+## Ce qui a marché, à travers le monde et les âges
+
+**Le rapport Flexner (1910).** La preuve qu'on peut **exposer** et **réformer** la charlatanerie : en dénonçant les écoles de charlatans, Flexner a posé les bases de la médecine fondée sur la preuve. L'exposition est une arme.
+
+**La régulation (FDA, FTC, protection des consommateur·rice·s).** Les agences de régulation ont, par à-coups, fait reculer la fraude sanitaire - en interdisant les allégations mensongères, en encadrant la publicité. La leçon : la **loi** peut et doit protéger contre les charlatans.
+
+**Le scepticisme scientifique.** Carl Sagan, dans *The Demon-Haunted World* (1995), a légué un « **kit de détection des balivernes** » : une boîte à outils pour reconnaître la pseudoscience - la charge de la preuve, la méfiance envers les anecdotes, le rasoir d'Occam. Le scepticisme est une **compétence civique**, et elle s'enseigne.
+
+**La critique féministe du wellness.** Les féministes ont montré que le wellness est aussi un **contrôle des corps** - en particulier des corps des femmes (l'esthétique « clean girl », la pression à la « pureté », les régimes). Le dénoncer, c'est libérer.
+
+**La critique de la conspiritualité.** Naomi Klein, et le collectif « Conspirituality », ont **cartographié** la convergence du wellness et de l'extrême droite. La nommer, c'est déjà la combattre.
+
+## La stratégie : reprendre le besoin de sens au marché
+
+**1. L'éducation à la pensée critique.** Enseigner le **scepticisme scientifique**, la lecture des médias, la distinction preuve/prétention - dès l'école. C'est la première défense contre les charlatans (Sagan, le « kit de détection des balivernes »).
+
+**2. La régulation du business du bien-être.** Interdire les allégations de santé non prouvées, encadrer le développement personnel, poursuivre les fraudes - comme on a commencé à le faire contre les patent medicines. La loi contre les charlatans.
+
+**3. La santé publique et universelle.** Quand les vrais soins sont gratuits et accessibles, les faux remèdes perdent leur marché. Le wellness prospère sur l'échec du système de santé : soigner ce dernier, c'est assécher le premier.
+
+**4. Reconstruire le sens et le lien - collectivement.** Le besoin de sens, de lien, d'espoir est **réel et légitime**. Il ne faut pas le combattre : il faut le **satisfaire** - par la solidarité, la communauté, l'action collective. Le « communisme ordinaire » (l'entraide quotidienne) contre le guru (voir [notre note sur la nature humaine](/blog/mythe-nature-humaine-egoisme-cooperation-altruisme)).
+
+**5. Contre l'« entrepreneur de soi » → la dé-marchandisation de soi.** Refuser l'optimisation permanente, le « self-improvement » infini. On n'est pas une entreprise : on est un être humain, en lien avec d'autres.
+
+**6. Contre la conspiritualité → la science comme bien commun.** Défendre la science **publique**, accessible, contre la méfiance qui nourrit le complot - et contre la privatisation qui la discrédite.
+
+La leçon est simple : **les vendeurs d'huile de serpent ne prospèrent pas parce que les gens sont crédules. Ils prospèrent parce que le système crée des besoins (sens, santé, espoir) qu'il refuse de satisfaire - puis vend des contrefaçons.** La réponse n'est pas de mépriser celles et ceux qui achètent : c'est de **satisfaire les besoins réels** - par la santé publique, l'éducation, et la solidarité. Là où il y a un vrai sens collectif, le faux espoir n'a plus de marché.
+
+## Explorez dans le simulateur
+
+Le module « santé » et le salaire à vie (CSGU), dans notre simulateur, modélisent une société qui satisfait les besoins réels - et assèche le marché des faux remèdes. Activez-les et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> On ne combat pas les charlatans en méprisant leurs victimes. On les combat en satisfaisant les besoins qu'ils exploitent.
+
+---
+
+**Sources** : Global Wellness Institute, *The Global Wellness Economy* (6 800 G$, 2025 ; 9 800 G$ en 2029) · Gunter, *I reviewed all 161 of Goop's wellness products* (90 % sans preuve) · *Flexner Report* (1910) · *Health Fraud: A Hardy Perennial* (J. of Policy History) · *Patent medicine* (l'huile de serpent) · Ehrenreich, *Smile or Die* (2009, la critique de la pensée positive) · Sagan, *The Demon-Haunted World* (1995, le « baloney detection kit ») · Klein, *Doppelganger* (2023, la conspiritualité et le « monde miroir ») · *Conspirituality* (Remski, Walker, Beres) · *The Secret* (2006, la « loi de l'attraction ») · Foucault/Brown, l'« entrepreneur de soi » · *La critique féministe du wellness*. `,
+    contentEn: `The global "wellness" economy weighs **$6.8 trillion** - and aims for **$9.8 trillion** by 2029. Gwyneth Paltrow's Goop sells jade eggs to insert into the vagina to "balance energies"; a doctor reviewed its **161 products**: **90%** are unsupported by any science. And this is not new: it is the contemporary version of the **snake-oil salesman**. This note addresses the wellness and self-help business - and the deep causes that let it thrive. It extends [our note on the three pillars of irrationality](/blog/piliers-irrationalite-humaine-magie-dualisme-simplification) and [our note on depression](/blog/sante-mentale-sens-capitalisme).
+
+## An old story: snake oil and the Flexner Report
+
+The "snake-oil salesman" is not a metaphor. In the 19th century, the United States teemed with **"patent medicines"** - "elixirs, drops, powders, and pills" of miraculous virtue, often inert, sometimes toxic, sold through heavy advertising. It was one of the first great markets of modern advertising: they sold **hope in a bottle**.
+
+In 1910, the **Flexner Report** struck: Abraham Flexner exposed the disastrous state of American medical education, denounced the quack schools, and laid the foundations of modern medicine - medicine based on **evidence**, against medicine based on **wishful thinking**. But health fraud, as one historian notes, is a "**hardy perennial**": it never dies, it **mutates**. Yesterday's snake oil is today's jade egg.
+
+## The modern forms: wellness and self-help
+
+The business of false hope now has two faces:
+
+**1. Wellness.** Crystals that "heal", "manifestation" (thinking hard to attract money), "detox" diets without scientific basis, quantum therapies, "energy healing". The bestseller *The Secret* (2006) sold the "**law of attraction**" - the idea that positive thinking literally attracts what one desires. It is **pseudoscience**: no study supports these claims. But it sells.
+
+**2. Self-help (personal development).** Life coaches, the "5 AM club", "mindset", "find your passion", "be the best version of yourself". Again: a seductive **discourse**, and a thriving **market** - books, seminars, trainings, coach "certifications", promising to reveal you to yourself.
+
+## The deep causes: why we let it happen
+
+Why do these sellers of hope thrive? The causes are **structural**, not individual.
+
+**1. Capitalism creates needs it cannot fill - then sells fake remedies.** The need for **meaning**, **connection**, **health**, **hope** is real and legitimate. But capitalism, which atomizes (loneliness), precarizes (fear), and exhausts (burnout), provides **none** of it - on the contrary. So the **market** fills the void: meaning is sold to you (self-help), health (wellness), hope (manifestation). This is the "**wellness-industrial complex**": the commodification of our deepest needs.
+
+**2. The failure of school.** School, as we showed, does not train **critical thinking**, **scientific literacy**, or **media literacy** (see [our note on the school-machine](/blog/ecole-machine-neoliberalisme-formatage-enfance)). Result: most of us cannot tell a **study** from an **anecdote**, a **proof** from a **claim**. The ground is ready for charlatans.
+
+**3. The failure of public health.** When care is expensive, scarce, or nonexistent, people turn to what remains: miracle cures. Wellness thrives **where the health system fails**. (See [our note on health](/blog/capitalisme-sante-systeme-medical).)
+
+**4. The ideology of the "entrepreneur of the self".** Neoliberalism taught us we are **businesses of ourselves** (Foucault, Brown): to optimize, to "improve", to "perform". Self-help is the **ideology** of this entrepreneur of the self - and it **blames the individual**: if you fail, if you are sick, if you are poor, it is because you did not "think positive" enough. This is "**victim-blaming**", disguised as wisdom.
+
+**5. "Conspirituality": wellness meets the far right.** Naomi Klein, in *Doppelganger* (2023), documented the most worrying convergence: during COVID, **life coaches, chiropractors, ayurvedic healers** began relaying **QAnon** content, "great replacement" theories, anti-vax tirades. This is the "**mirror world**": wellness, which claimed to care for the body, slid toward conspiracy. The reason is structural: wellness and conspiracy share the same **distrust of science and institutions**, the same cult of the **self** against the **collective**.
+
+## What they tell us / The reality
+
+### Myth 1: "Wellness is alternative medicine, everyone is free to choose"
+
+**What they tell us**: it is a personal choice, a complement to medicine.
+
+**The reality**: selling **false cures** to the sick is not a "free choice", it is **exploitation** of distress. And the "choice" is not free when real medicine is inaccessible (expensive, distant). Wellness is not an alternative: it is often a **fraudulent substitute**. (Goop: 90% of products unsupported by science.)
+
+### Myth 2: "Positive thinking attracts what you want" (the law of attraction)
+
+**What they tell us**: think positive, and the universe will give you.
+
+**The reality**: it is **pure pseudoscience** - no study, no mechanism, no evidence. And it is **cruel**: if illness, poverty, or misfortune strikes you, it is your fault - you did not "vibrate" positive enough. Barbara Ehrenreich, in *Smile or Die*, showed how this ideology, born of American capitalism, **blames the victim** and **disarms revolt**. (See [our note on cynicism](/blog/cynisme-intelligence-pose-dialogue).)
+
+### Myth 3: "Self-help sets you free"
+
+**What they tell us**: self-help emancipates, makes you master of your life.
+
+**The reality**: self-help is the **ideology of the entrepreneur of the self**. It does not free: it **individualizes** systemic problems. Your burnout is not a "mindset" question: it is a **system** question. Self-help tells you "change yourself"; politics says "let's change the world". The first disarms; the second frees.
+
+### Myth 4: "Gurus are entrepreneurs, anyone can succeed"
+
+**What they tell us**: the sellers of trainings are "success stories".
+
+**The reality**: the guru business is often a **pyramid**: "coaches" earn by selling trainings to other coaches, who sell to others... It is not entrepreneurship: it is **cascading exploitation**. And what they sell is **hope** - to precarious, vulnerable people.
+
+## What worked, across the world and the ages
+
+**The Flexner Report (1910).** Proof that one can **expose** and **reform** quackery: by denouncing the quack schools, Flexner laid the foundations of evidence-based medicine. Exposure is a weapon.
+
+**Regulation (FDA, FTC, consumer protection).** Regulatory agencies have, in fits and starts, pushed back health fraud - banning false claims, framing advertising. The lesson: the **law** can and must protect against charlatans.
+
+**Scientific skepticism.** Carl Sagan, in *The Demon-Haunted World* (1995), bequeathed a "**baloney detection kit**": a toolbox for recognizing pseudoscience - the burden of proof, distrust of anecdotes, Occam's razor. Skepticism is a **civic skill**, and it can be taught.
+
+**The feminist critique of wellness.** Feminists showed that wellness is also a **control of bodies** - especially women's bodies (the "clean girl" aesthetic, the pressure to "purity", diets). Denouncing it is freeing.
+
+**The critique of conspirituality.** Naomi Klein, and the "Conspirituality" collective, have **mapped** the convergence of wellness and the far right. Naming it is already fighting it.
+
+## The strategy: take the need for meaning back from the market
+
+**1. Education in critical thinking.** Teach **scientific skepticism**, media literacy, the proof/claim distinction - from school. It is the first defence against charlatans (Sagan's "baloney detection kit").
+
+**2. Regulating the wellness business.** Ban unproven health claims, frame self-help, prosecute fraud - as was begun against patent medicines. The law against charlatans.
+
+**3. Public, universal health care.** When real care is free and accessible, fake cures lose their market. Wellness thrives on the failure of the health system: healing the latter dries up the former.
+
+**4. Rebuild meaning and connection - collectively.** The need for meaning, connection, hope is **real and legitimate**. It must not be fought: it must be **satisfied** - through solidarity, community, collective action. "Everyday communism" (daily mutual aid) against the guru (see [our note on human nature](/blog/mythe-nature-humaine-egoisme-cooperation-altruisme)).
+
+**5. Against the "entrepreneur of the self" -> the de-commodification of the self.** Refuse permanent optimization, the infinite "self-improvement". One is not a business: one is a human being, in relation with others.
+
+**6. Against conspirituality -> science as a common good.** Defend **public**, accessible science, against the distrust that feeds conspiracy - and against the privatization that discredits it.
+
+The lesson is simple: **snake-oil sellers do not thrive because people are gullible. They thrive because the system creates needs (meaning, health, hope) it refuses to satisfy - then sells counterfeits.** The answer is not to scorn those who buy: it is to **satisfy the real needs** - through public health, education, and solidarity. Where there is a real collective meaning, false hope has no market.
+
+## Explore in the simulator
+
+The "health" module and the lifetime wage (CSGU), in our simulator, model a society that satisfies real needs - and dries up the market of false cures. Activate them and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> You don't fight charlatans by scorning their victims. You fight them by satisfying the needs they exploit.
+
+---
+
+**Sources**: Global Wellness Institute, *The Global Wellness Economy* ($6.8T, 2025; $9.8T by 2029) · Gunter, *I reviewed all 161 of Goop's wellness products* (90% unsupported) · *Flexner Report* (1910) · *Health Fraud: A Hardy Perennial* (J. of Policy History) · *Patent medicine* (snake oil) · Ehrenreich, *Smile or Die* (2009, the critique of positive thinking) · Sagan, *The Demon-Haunted World* (1995, the "baloney detection kit") · Klein, *Doppelganger* (2023, conspirituality and the "mirror world") · *Conspirituality* (Remski, Walker, Beres) · *The Secret* (2006, the "law of attraction") · Foucault/Brown, the "entrepreneur of the self" · *The feminist critique of wellness*. `,
+  },
 ];
 
 const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(
