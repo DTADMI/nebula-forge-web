@@ -83,6 +83,9 @@ import type { IurParams } from "@/lib/simulator/iur";
 import { JobGuaranteePanel } from "@/components/simulator/job-guarantee-panel";
 import { DEFAULT_JG } from "@/lib/simulator/job-guarantee";
 import type { JobGuaranteeParams } from "@/lib/simulator/job-guarantee";
+import HousingPanel from "@/components/simulator/housing-panel";
+import { DEFAULT_HOUSING } from "@/lib/simulator/housing";
+import type { HousingParams } from "@/lib/simulator/housing";
 
 function Kpi({ label, value, delta, color = "blue", tooltipId: termId }: {
   label: string; value: string; delta?: string; color?: string; tooltipId?: string;
@@ -386,6 +389,7 @@ export default function SimulatorClient() {
   const [irpParams, setIrpParams] = useState<IrpParams>(() => ({ ...DEFAULT_IRP }));
   const [iurParams, setIurParams] = useState<IurParams>(() => ({ ...DEFAULT_IUR }));
   const [jgParams, setJgParams] = useState<JobGuaranteeParams>(() => ({ ...DEFAULT_JG }));
+  const [housingParams, setHousingParams] = useState<HousingParams>(() => ({ ...DEFAULT_HOUSING }));
   const [spectrumValue, setSpectrumValue] = useState<number>(() => {
     const s = SCENARIOS.find((sc) => sc.name === readLS<ScenarioName>(LS_KEY_SCENARIO, "actuel"));
     return s?.spectrumValue ?? 20;
@@ -466,6 +470,7 @@ export default function SimulatorClient() {
     setOrganizedCrimeParams({ ...DEFAULT_ORGANIZED_CRIME });
     setInheritanceParams({ ...DEFAULT_INHERITANCE_PARAMS });
     setDepolParams({ ...DEFAULT_DEPOLITICIZATION });
+    setHousingParams({ ...DEFAULT_HOUSING });
     if (typeof window !== "undefined") {
       localStorage.removeItem(LS_KEY_PARAMS);
       localStorage.removeItem(LS_KEY_SCENARIO);
@@ -978,6 +983,12 @@ export default function SimulatorClient() {
             onChange={setJgParams}
           />
         
+</>)}{(activeTab === "all" || activeTab === "housing") && (<>
+{/* ── LOGEMENT ── */}
+          <HousingPanel
+            params={housingParams}
+            onChange={setHousingParams}
+          />
 </>)}</div>
       )}
 

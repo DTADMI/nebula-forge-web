@@ -987,6 +987,40 @@ export interface SimulatorTranslations {
   inhGiftRev: string;
   inhTrustRev: string;
   inhCharityInc: string;
+
+  // ── Housing Panel ──
+  housingPanel: string;
+  housingActive: string;
+  housingInactive: string;
+  housingRevenue: string;
+  housingUnits: string;
+  housingSocial: string;
+  housingAfford: string;
+  housingOwners: string;
+  housingJobs: string;
+  housingReforms: string;
+  housingStats: string;
+  housingDrain: string;
+  housingOwn: string;
+  housingBuild: string;
+  housingVacancy: string;
+  housingVacancyHint: string;
+  housingMultiTax: string;
+  housingMultiTaxHint: string;
+  housingRefPrices: string;
+  housingRefPricesHint: string;
+  housingBuyout: string;
+  housingBuyoutHint: string;
+  housingLandBank: string;
+  housingLandBankHint: string;
+  housingRequisition: string;
+  housingRequisitionHint: string;
+  housingPreemption: string;
+  housingPreemptionHint: string;
+  housingReno: string;
+  housingRenoHint: string;
+  housingBTP: string;
+  housingBTPHint: string;
   filterModules: string;
 }
 

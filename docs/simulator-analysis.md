@@ -37,6 +37,7 @@ La version 4 constitue une refonte majeure transformant le simulateur en **labor
 | Médias & démocratie | `media-democracy.ts` | Déserts médiatiques, concentration, coopératives |
 | Crime organisé | `organized-crime.ts` | Stratégie 4 phases, gangs, cartels, extrême droite |
 | Succession & héritage | `inheritance.ts` | Impôt successoral progressif, fiducies, donations |
+| Logement | `housing.ts` | Fin de la rente locative, droit d'achat des locataires, foncier public, rénovation et BTP publics, préemption, prix de référence |
 
 Un **glossaire de 100+ termes** sourcés est intégré via `<GlossaryTooltip>` sur tous les KPIs et contrôles. L'interface est entièrement bilingue EN/FR avec 11 catégories de glossaire.
 

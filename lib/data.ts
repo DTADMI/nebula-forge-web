@@ -16427,6 +16427,330 @@ The "nationalization" and "housing" modules of our simulator model public owners
 
 **Sources**: Henry George, *Progress and Poverty* (1879, land rent) · *Community Land Trust* (progress.org) · *Economic Development and the Distribution of Land Rents in Singapore* (1996) · *Myths and Realities of Public Land Leasing* (Lincoln Institute of Land Policy) · *Land value capture in Hong Kong and Singapore* · *Wohnfonds Wien* (land bank) · *Green Social Housing: Lessons from Vienna* (2025).`,
   },
+  {
+    id: "zonage-pietonnisation",
+    title: "La ville qu'on nous confisque : zonage, béton et marchabilité",
+    titleEn: "The city they took from us: zoning, concrete and walkability",
+    excerpt: "Les superblocs de Barcelone ont rendu 70 % de l'espace routier aux piétons. Le zonage, lui, a servi pendant un siècle à séparer les riches des autres. Comment reprendre la ville ?",
+    excerptEn: "Barcelona's superblocks gave 70% of road space back to pedestrians. Zoning, meanwhile, spent a century separating the rich from everyone else. How do we take the city back?",
+    date: "2026-09-17",
+    category: "Économie politique",
+    slug: "zonage-pietonnisation-ville-marchable",
+    content: `À Barcelone, les « superblocs » ont rendu **70 % de l'espace auparavant réservé aux voitures** aux piétons et aux cyclistes. À l'inverse, le zonage a passé un siècle à **séparer physiquement les riches des pauvres**, à pousser les travailleureuses toujours plus loin, et à bétonner des zones où l'on ne peut même pas marcher. La ville n'est pas neutre : elle est un **champ de bataille** (voir [notre note sur Lefebvre et Harvey](/blog/ville-champ-de-bataille-lefebvre-harvey)). Cette note explique comment le reprendre.
+
+## Le zonage : une arme d'exclusion
+
+Le zonage paraît technique et ennuyeux. C'est exactement pour cela qu'il est si efficace. Derrière les cartes de « zones résidentielles », « zones industrielles » et « usages permis », il y a une machine à **trier les gens par classe et par origine**.
+
+Aux États-Unis, le **zonage unifamilial** - qui interdit tout autre chose qu'une maison individuelle sur de vastes pans de ville - est né en partie pour **exclure**. L'historien Richard Rothstein, dans *The Color of Law* (2017), documente comment le zonage, les clauses raciales et le redlining ont servi à **séparer les Noir·e·s du reste de la population**, un héritage qui structure encore les villes américaines aujourd'hui.
+
+Le mécanisme est simple : en imposant de **grands terrains minimums**, des **parkings minimums** et l'interdiction du multi-logement, on fait monter les prix. Les riches s'isolent dans des **enclaves** (gated communities, zones de « cession »), et les autres sont repoussés en périphérie - dépendants de la voiture, donc du pétrole, donc du travail qui paie pour se déplacer.
+
+## La piétonnisation : rendre la rue au peuple
+
+La bonne nouvelle, c'est que l'inverse existe et fonctionne. La **piétonnisation** consiste à **retirer les voitures** d'une rue ou d'un quartier, et à rendre l'espace aux gens qui y vivent.
+
+**Les superblocs de Barcelone.** Depuis 2016, la ville réorganise des pâtés de maisons en « superilles » : la circulation de transit est reportée sur le pourtour, et l'intérieur devient piéton, vert et calme. L'Agence de santé publique de Barcelone et l'OMS ont documenté les effets : **moins de pollution de l'air, moins de bruit, plus d'espace vert**, et des quartiers où l'on se rencontre. Les piétons et cyclistes y gagnent environ **70 % de l'espace** autrefois traversé par le trafic.
+
+**Pontevedra, la ville sans voitures.** En Espagne, Pontevedra a banni la voiture de son centre historique dans les années 2000. Résultat documenté : les émissions de CO2 ont chuté, le centre a retrouvé ses commerces, et la ville est devenue une référence mondiale de la **ville marchable**.
+
+**Paris et la ville du quart d'heure.** Paris a piétonnisé les berges de Seine et lancé l'idée de la « ville du quart d'heure » : que chacun·e puisse accéder à l'essentiel (école, soin, travail, loisir) en **moins de 15 minutes à pied ou à vélo**. Ce n'est pas une lubie d'urbaniste : c'est la **fin de la dépendance forcée à la voiture**.
+
+## Les zones industrielles et les enclaves de riches
+
+Deux autres pièces du même puzzle méritent d'être nommées.
+
+**Les zones industrielles impraticables à pied.** Nos villes sont découpées en zones monofonctionnelles : ici on dort, là on travaille, ailleurs on achète. Résultat : des **zones industrielles et commerciales** où l'on ne peut **rien faire à pied** - pas de trottoir, pas d'arbre, pas de transport - et où l'on est **obligé·e de prendre la voiture** pour le moindre déplacement. C'est un **impôt caché sur les travailleureuses**, qui paient en temps, en essence et en santé.
+
+**Les zones de cession des riches.** À l'autre bout, les **quartiers fermés** et les enclaves huppées se sont « cédés » à eux-mêmes : services privatisés, sécurité privée, rues privatisées. La richesse s'y **retranche** et cesse de financer le commun - pendant que les quartiers populaires se dégradent. Le piétonnage inverse cette logique : il **déprivatise la rue** et la rend à tout le monde.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « La voiture, c'est la liberté »
+
+**Ce qu'on nous dit** : sans voiture, on est prisonnier·e.
+
+**La réalité** : la **dépendance à la voiture** est la prison. Quand tout est construit pour l'automobile (voir [notre note sur la dictature automobile](/blog/dictature-automobile-routes-transports-lobbys)), ne pas en avoir une devient un handicap. La liberté, c'est de pouvoir **choisir** : marcher, pédaler, prendre le tram. C'est exactement ce que la piétonnisation rend possible.
+
+### Mythe 2 : « Piétonniser tue les commerces »
+
+**Ce qu'on nous dit** : sans voitures, plus de clients.
+
+**La réalité** : l'inverse est documenté. Les piétons et cyclistes **dépensent plus et reviennent plus souvent** que les automobilistes, qui ne font que passer. À Pontevedra comme à Barcelone, les commerces du centre ont **prospéré** après la piétonnisation.
+
+### Mythe 3 : « Le zonage, c'est neutre et technique »
+
+**Ce qu'on nous dit** : le zonage organise rationnellement l'espace.
+
+**La réalité** : le zonage est **politique**. Il a servi à exclure, à séparer et à enrichir les propriétaires. Le « droit de propriété » sur l'usage du sol est en réalité un **pouvoir de nuisance** sur tout le monde. Le remettre en cause, c'est reprendre la main sur notre espace de vie.
+
+## La stratégie : une ville pour toustes
+
+**1. Le piétonnage généralisé.** Piétonniser les centres, les abords d'écoles, les quartiers denses. Commencer petit (une rue, une place) et étendre.
+
+**2. Les superblocs.** Réorganiser la ville en superblocs : trafic sur le pourtour, intérieur apaisé et vert, comme à Barcelone.
+
+**3. Abolir le zonage d'exclusion.** Supprimer le zonage unifamilial, les parkings minimums et les terrains minimums. Autoriser la **mixité** (logement, commerce, travail) partout.
+
+**4. Réparer les zones monofonctionnelles.** Réintroduire trottoirs, arbres, transport et logement dans les zones industrielles et commerciales, pour en faire des quartiers **marchables**.
+
+**5. Démanteler les enclaves de riches.** Ouvrir les rues privatisées, taxer les gated communities, et faire financer le commun par celles et ceux qui s'en étaient retranchés.
+
+La ville est un **commun**. Elle a été confisquée par la voiture, le zonage et la spéculation. La reprendre, c'est la rendre **marchable, mixte et vivante** - pour celles et ceux qui y vivent, pas pour celles et ceux qui en tirent profit.
+
+## Explorez dans le simulateur
+
+Le module « logement » et les leviers territoriaux de notre simulateur modélisent la fin de la rente et la reconquête de la ville. Activez-les et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> Une ville qui se marche est une ville qui se vit.
+
+---
+
+**Sources** : Richard Rothstein, *The Color of Law* (2017, zonage et ségrégation raciale) · *Salut als Carrers - Health in the streets* (Agència de Salut Pública de Barcelona, rapport superblocs) · *Environmental and health effects of the Barcelona superblocks* (BMC Public Health, 2025) · OMS, *Barcelona: Using urban design to improve urban health* · *Pontevedra, ville sans voitures* (études de cas européennes) · Carlos Moreno, *La ville du quart d'heure* · Henri Lefebvre, *Le droit à la ville* (1968) · David Harvey, *Rebel Cities* (2012).`,
+    contentEn: `In Barcelona, the "superblocks" gave **70% of the space once reserved for cars** back to pedestrians and cyclists. Zoning, by contrast, spent a century **physically separating the rich from the poor**, pushing workers ever further out, and paving zones where you cannot even walk. The city is not neutral: it is a **battlefield** (see [our note on Lefebvre and Harvey](/blog/ville-champ-de-bataille-lefebvre-harvey)). This note explains how to take it back.
+
+## Zoning: a weapon of exclusion
+
+Zoning looks technical and boring. That is exactly why it is so effective. Behind the maps of "residential zones", "industrial zones" and "permitted uses" lies a machine for **sorting people by class and origin**.
+
+In the United States, **single-family zoning** - which forbids anything but a detached house over vast swaths of the city - was born partly to **exclude**. Historian Richard Rothstein, in *The Color of Law* (2017), documents how zoning, racial covenants and redlining were used to **separate Black people from the rest of the population**, a legacy that still structures American cities today.
+
+The mechanism is simple: by imposing **large minimum lots**, **minimum parking** and a ban on multi-unit housing, prices are pushed up. The rich isolate themselves in **enclaves** (gated communities, "cession" zones), and everyone else is pushed to the periphery - dependent on the car, therefore on oil, therefore on the job that pays for the commute.
+
+## Pedestrianization: giving the street back to the people
+
+The good news is that the reverse exists and works. **Pedestrianization** means **removing cars** from a street or neighbourhood, and giving the space back to the people who live there.
+
+**Barcelona's superblocks.** Since 2016, the city has reorganized blocks into "superilles": through-traffic is pushed to the perimeter, and the interior becomes pedestrian, green and calm. Barcelona's public health agency and the WHO have documented the effects: **less air pollution, less noise, more green space**, and neighbourhoods where people meet. Pedestrians and cyclists gain about **70% of the space** once crossed by traffic.
+
+**Pontevedra, the car-free city.** In Spain, Pontevedra banned cars from its historic centre in the 2000s. The documented result: CO2 emissions fell, the centre recovered its shops, and the city became a global reference for the **walkable city**.
+
+**Paris and the 15-minute city.** Paris pedestrianized the Seine riverbanks and launched the idea of the "15-minute city": everyone should be able to reach the essentials (school, care, work, leisure) in **under 15 minutes on foot or by bike**. It is not an urbanist's fancy: it is the **end of forced car dependence**.
+
+## Industrial zones and the enclaves of the rich
+
+Two more pieces of the same puzzle deserve naming.
+
+**Industrial zones you cannot walk through.** Our cities are carved into single-function zones: here we sleep, there we work, elsewhere we shop. The result: **industrial and commercial zones** where you can do **nothing on foot** - no sidewalk, no tree, no transit - and where you are **forced to drive** for the smallest trip. It is a **hidden tax on workers**, paid in time, fuel and health.
+
+**The cession zones of the rich.** At the other end, **gated communities** and affluent enclaves have "ceded" themselves to themselves: privatized services, private security, privatized streets. Wealth **withdraws** there and stops funding the common - while working-class neighbourhoods decay. Pedestrianization reverses this logic: it **de-privatizes the street** and returns it to everyone.
+
+## What they tell us / The reality
+
+### Myth 1: "The car is freedom"
+
+**What they tell us**: without a car, you are trapped.
+
+**The reality**: **car dependence** is the prison. When everything is built for the automobile (see [our note on the automobile dictatorship](/blog/dictature-automobile-routes-transports-lobbys)), not having one becomes a handicap. Freedom is being able to **choose**: walk, cycle, take the tram. That is exactly what pedestrianization makes possible.
+
+### Myth 2: "Pedestrianization kills shops"
+
+**What they tell us**: without cars, no customers.
+
+**The reality**: the opposite is documented. Pedestrians and cyclists **spend more and return more often** than drivers, who only pass through. In Pontevedra as in Barcelona, the centre's shops **thrived** after pedestrianization.
+
+### Myth 3: "Zoning is neutral and technical"
+
+**What they tell us**: zoning rationally organizes space.
+
+**The reality**: zoning is **political**. It has served to exclude, to separate and to enrich landowners. The "property right" over land use is in fact a **power of nuisance** over everyone. Challenging it is taking back control of our living space.
+
+## The strategy: a city for everyone
+
+**1. Generalized pedestrianization.** Pedestrianize centres, school surroundings and dense neighbourhoods. Start small (one street, one square) and extend.
+
+**2. Superblocks.** Reorganize the city into superblocks: traffic on the perimeter, a calm and green interior, as in Barcelona.
+
+**3. Abolish exclusionary zoning.** Abolish single-family zoning, parking minimums and minimum lot sizes. Allow **mixed use** (housing, shops, work) everywhere.
+
+**4. Repair single-function zones.** Reintroduce sidewalks, trees, transit and housing into industrial and commercial zones, turning them into **walkable** neighbourhoods.
+
+**5. Dismantle the enclaves of the rich.** Open privatized streets, tax gated communities, and make those who withdrew from the common fund it.
+
+The city is a **common**. It was confiscated by the car, by zoning and by speculation. Taking it back means making it **walkable, mixed and alive** - for those who live there, not for those who profit from it.
+
+## Explore in the simulator
+
+The "housing" module and the territorial levers of our simulator model the end of the rent and the reconquest of the city. Activate them and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> A city you can walk is a city you can live.
+
+---
+
+**Sources**: Richard Rothstein, *The Color of Law* (2017, zoning and racial segregation) · *Salut als Carrers - Health in the streets* (Barcelona Public Health Agency, superblocks report) · *Environmental and health effects of the Barcelona superblocks* (BMC Public Health, 2025) · WHO, *Barcelona: Using urban design to improve urban health* · *Pontevedra, the car-free city* (European case studies) · Carlos Moreno, *The 15-minute city* · Henri Lefebvre, *The Right to the City* (1968) · David Harvey, *Rebel Cities* (2012).`,
+  },
+  {
+    id: "fin-rente-locative",
+    title: "Vivre de la misère des autres : en finir avec la rente locative",
+    titleEn: "Living off other people's misery: ending the rental rent",
+    excerpt: "À Vienne, 60 % des habitants vivent dans un logement social ou subventionné et les locataires peuvent acheter. À Singapour, 90 % des gens sont propriétaires. La rente locative n'est pas une fatalité.",
+    excerptEn: "In Vienna, 60% of residents live in social or subsidized housing, and tenants can buy. In Singapore, 90% of people own their home. The rental rent is not inevitable.",
+    date: "2026-09-17",
+    category: "Économie politique",
+    slug: "fin-rente-locative-acces-propriete",
+    content: `Il est « complètement immoral de pouvoir vivre de la misère des autres ». Pourtant, c'est exactement ce que fait la **rente locative** : prélever chaque mois, sur le salaire de quelqu'un qui travaille, un revenu pour quelqu'un qui **ne produit rien** - juste parce qu'il « possède » un logement qu'un autre habite. Cette note détaille, chiffres à l'appui, comment en sortir progressivement. Elle complète [notre note sur la banque du logement](/blog/banque-publique-logement-social-financement) et [notre note sur la nationalisation du sol](/blog/nationalisation-sol-terre-publique).
+
+## Le scandale : la rente
+
+La **rente**, c'est un revenu **sans travail**. Le propriétaire qui loue ne produit pas le logement : il le **détient**. Son « revenu » vient du fait qu'un autre a besoin d'un toit. Marx appelait cela l'**exploitation** - et la location en est la forme la plus quotidienne, la plus intime.
+
+Les chiffres le disent. À Montréal, la **valeur des terrains et des loyers a explosé** pendant que les salaires stagnaient : les loyers ont grimpé d'environ **70 % en 10 ans**. Pendant ce temps, des **milliers de logements restent vides** (voir [notre note sur les mythes du logement](/blog/mythes-logement-abordable-montreal)). La crise du logement n'est pas un manque de toits : c'est un **trop-plein de rente**.
+
+## Les modèles : la propriété pour toutes et tous
+
+**Singapour : 90 % de propriétaires.** L'État possède **90 % du sol** et construit, via le Housing and Development Board (HDB), les **trois quarts du parc**. Les logements sont vendus en **bail de 99 ans**, financés par l'épargne du Fonds central de prévoyance (CPF). Résultat : un **taux de propriété de ~90 %**, l'un des plus élevés des économies de marché. La leçon : quand le sol est public, la propriété du logement devient accessible à toustes.
+
+**Vienne : 60 % en logement social, et l'achat possible.** À Vienne, environ **60 % des habitants** vivent dans un logement construit ou rénové avec subvention publique, et **~40 %** dans du logement social à accès permanent. Et surtout : il existe des dispositifs de **location-accession** (rent-to-purchase) - des locataires de logements sociaux ou coopératifs qui peuvent **acheter** leur logement au fil du temps.
+
+**Les coopératives suédoises (HSB).** En Suède, les coopératives d'habitation comme HSB (fondée en 1923, **~344 000 logements**) permettent aux membres d'**acheter** un droit d'occupation sans spéculer : le prix est encadré par la coopérative. C'est la **propriété sans la spéculation**.
+
+## Les leviers, en détail
+
+**1. La taxe progressive sur les logements multiples.** Taxer lourdement le **2e logement**, plus encore le **3e et au-delà**, en exonérant la **résidence principale**. Le propriétaire-bailleur qui détient 5, 10, 50 logements verrait la rente **fondre** à mesure qu'il accumule. La Colombie-Britannique l'a fait : la *Speculation and Vacancy Tax* (2018) a rapporté l'essentiel de ses revenus des **propriétaires non résidents**, pendant que **99 % des résident·e·s** en restaient exempté·e·s.
+
+**2. Le droit d'achat des locataires (rent-to-own).** Convertir une **part du loyer en épargne-logement** : après quelques années, le locataire devient **propriétaire**. C'est le modèle viennois de la location-accession, et celui des coopératives. Le loyer cesse d'être un **puits sans fond** pour devenir un **investissement dans sa propre vie**.
+
+**3. Un service public du foncier.** Créer une **banque foncière publique** (comme le Wohnfonds de Vienne) qui achète les terrains, les sort de la spéculation et les cède en bail ou en propriété encadrée. Voir [notre note sur la nationalisation du sol](/blog/nationalisation-sol-terre-publique).
+
+**4. La réquisition des logements vacants.** Les logements vides de longue durée peuvent être **réquisitionnés** et réaffectés au parc public. La taxe sur les logements vacants de Vancouver (3 % de la valeur, depuis 2017) a fait **baisser de 58 %** le nombre de logements vides entre 2017 et 2023. Taxer le vide, c'est le **forcer à se remplir**.
+
+**5. Un service public de rénovation.** Rénover le parc (isolation thermique et sonore, voir [notre note sur les passoires thermiques](/blog/logement-insalubre-passoires-thermiques-precarite)) en **régie publique**, en y intégrant les **travailleureuses du bâtiment** elles-mêmes. Chaque milliard investi en rénovation crée des **milliers d'emplois** et réduit le CO2 - et la précarité énergétique.
+
+**6. Un BTP public et coopératif.** Sortir la construction du marché spéculatif : des **collectifs de travailleureuses autogérés** (comme la coopérative basque **Mondragon**) qui construisent du logement social et abordable, sans actionnaire à engraisser.
+
+**7. La préemption publique et les prix de référence.** Quand un bien locatif est mis en vente, la collectivité a un **droit de préemption** (elle achète en priorité). Et des **prix de référence plafonnés**, fixés publiquement, empêchent la surenchère spéculative.
+
+**8. Un parc public qui vise la propriété.** Construire massivement du **logement public et social**, avec pour vocation que les locataires puissent, **au bout d'un certain temps, posséder leur logement** - comme à Singapour ou à Vienne.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « La propriété privée locative, c'est l'épargne des petits »
+
+**Ce qu'on nous dit** : les bailleurs sont de petits épargnants.
+
+**La réalité** : la majorité des logements locatifs est détenue par une **minorité de multi-propriétaires**. Taxer le 2e et le 3e logement épargne la résidence principale - c'est **l'inverse** d'une attaque contre les petits.
+
+### Mythe 2 : « Sans rente, plus personne ne construira »
+
+**Ce qu'on nous dit** : si on ne peut plus louer, le logement ne se construit plus.
+
+**La réalité** : Singapour, Vienne et les coopératives suédoises construisent **sans rente spéculative** - et logent mieux, plus largement et moins cher que les marchés locatifs dérégulés. On construit **pour habiter**, pas pour extraire.
+
+### Mythe 3 : « C'est trop cher pour l'État »
+
+**Ce qu'on nous dit** : le logement public coûte une fortune.
+
+**La réalité** : la banque foncière, la taxe sur les logements multiples et la taxe sur les vacants **renflouent les caisses** de l'État. Et chaque logement public évite des dépenses de crise (hébergement d'urgence, santé, police) qui coûtent bien plus cher. C'est un **investissement rentable**, pas un coût.
+
+### Mythe 4 : « On ne peut pas revenir en arrière »
+
+**Ce qu'on nous dit** : le système est installé dans les esprits.
+
+**La réalité** : la transition est **progressive**. On commence par taxer les logements multiples et les vacants, par créer une banque foncière et un service de rénovation. Puis on étend le droit d'achat et la préemption. Personne n'est spolié : on **tarit la rente**, on ne confisque pas le logement.
+
+## La stratégie, chiffrée
+
+Prenons le Québec en ordre de grandeur. Une **taxe sur les logements vacants** (~25 000 unités à Montréal) et une **taxe progressive sur les logements multiples** (~500 000 logements secondaires) peuvent rapporter **plusieurs milliards par an**, à réinvestir dans le logement public. Un **service public de rénovation** doté de quelques milliards crée des **dizaines de milliers d'emplois**. Une **banque foncière** et un **BTP public** accélèrent la construction sociale. Le tout est **auto-financé** par la rente qu'on tarit - exactement le circuit vertueux de [notre note sur la banque du logement](/blog/banque-publique-logement-social-financement).
+
+Ces ordres de grandeur sont des **~ approximations pédagogiques** : la mécanique, elle, est éprouvée.
+
+La conclusion est simple : **le logement est un droit, pas un placement.** Tant qu'on laisse des gens vivre du fait que d'autres ont besoin d'un toit, on entretient la misère. La fin de la rente locative, c'est la **propriété pour toustes** - pas la propriété de quelques-uns sur le toit des autres.
+
+## Explorez dans le simulateur
+
+Le module « logement » de notre simulateur modélise chacun de ces leviers : taxe sur les vacants, taxe progressive, droit d'achat, banque foncière, réquisition, préemption, prix de référence, rénovation et BTP publics. Activez-les et regardez les loyers baisser.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> Le logement est un droit. La rente, elle, est un vol.
+
+---
+
+**Sources** : Ville de Vancouver, *Empty Homes Tax* (3 % de la valeur imposable, baisse de 58 % des logements vacants 2017-2023) · Gouvernement de la Colombie-Britannique, *Speculation and Vacancy Tax* (99 % des résident·e·s exempté·e·s) · *Housing Policies in Singapore* (ADB Institute, taux de propriété ~90 %, HDB) · *Growth with Equity: Land Value Capture in Singapore* (Phang, 90 % du sol public) · *Social housing in Vienna* (socialhousing.wien) et IBA Wien (~60 % en logement subventionné, ~40 % social) · *How Vienna implements 5 pillars of housing* (ACASH, location-accession) · HSB (coopératives suédoises) · Mondragon (BTP coopératif) · Karl Marx, *Le Capital* (la rente) · Henry George, *Progrès et pauvreté* (1879).`,
+    contentEn: `It is "completely immoral to be able to live off other people's misery." Yet that is exactly what the **rental rent** does: every month it takes, from the wages of someone who works, an income for someone who **produces nothing** - just because they "own" a home someone else lives in. This note details, with figures, how to get out of it gradually. It completes [our note on the housing bank](/blog/banque-publique-logement-social-financement) and [our note on land nationalization](/blog/nationalisation-sol-terre-publique).
+
+## The scandal: rent
+
+**Rent** is income **without work**. The landlord who rents out does not produce the home: they **hold** it. Their "income" comes from the fact that someone else needs a roof. Marx called this **exploitation** - and renting is its most daily, most intimate form.
+
+The numbers say it. In Montreal, **land and rent values exploded** while wages stagnated: rents rose by roughly **70% in 10 years**. Meanwhile, **thousands of homes sit empty** (see [our note on the housing myths](/blog/mythes-logement-abordable-montreal)). The housing crisis is not a lack of roofs: it is an **excess of rent**.
+
+## The models: ownership for everyone
+
+**Singapore: 90% homeowners.** The State owns **90% of the land** and builds, through the Housing and Development Board (HDB), **three quarters of the stock**. Homes are sold on **99-year leases**, financed by Central Provident Fund (CPF) savings. The result: a **~90% homeownership rate**, among the highest of market economies. The lesson: when land is public, home ownership becomes accessible to everyone.
+
+**Vienna: 60% in social housing, and buying is possible.** In Vienna, about **60% of residents** live in housing built or renovated with public subsidy, and **~40%** in permanently restricted social housing. And crucially: there are **rent-to-purchase** schemes - tenants of social or cooperative housing who can **buy** their home over time.
+
+**Swedish cooperatives (HSB).** In Sweden, housing cooperatives like HSB (founded 1923, **~344,000 homes**) let members **buy** an occupancy right without speculating: the price is capped by the cooperative. It is **ownership without speculation**.
+
+## The levers, in detail
+
+**1. A progressive tax on multiple homes.** Heavily tax the **2nd home**, more the **3rd and beyond**, while exempting the **primary residence**. The landlord who holds 5, 10, 50 homes would see the rent **melt** as they accumulate. British Columbia did it: the *Speculation and Vacancy Tax* (2018) raised most of its revenue from **non-resident owners**, while **99% of residents** remained exempt.
+
+**2. Tenant buyout right (rent-to-own).** Convert **part of the rent into housing savings**: after a few years, the tenant becomes an **owner**. It is the Viennese rent-to-purchase model, and that of the cooperatives. Rent stops being a **bottomless pit** and becomes an **investment in one's own life**.
+
+**3. A public land service.** Create a **public land bank** (like Vienna's Wohnfonds) that buys land, takes it out of speculation and leases it or transfers it under capped ownership. See [our note on land nationalization](/blog/nationalisation-sol-terre-publique).
+
+**4. Requisition of vacant homes.** Long-term empty homes can be **requisitioned** and returned to the public stock. Vancouver's Empty Homes Tax (3% of value, since 2017) **cut the number of empty homes by 58%** between 2017 and 2023. Taxing emptiness **forces it to fill up**.
+
+**5. A public renovation service.** Renovate the stock (thermal and sound insulation, see [our note on heat-leaking homes](/blog/logement-insalubre-passoires-thermiques-precarite)) **in public hands**, including the **construction workers** themselves. Every billion invested in renovation creates **thousands of jobs** and cuts CO2 - and energy poverty.
+
+**6. A public and cooperative construction sector.** Take construction out of the speculative market: **self-managed workers' collectives** (like the Basque cooperative **Mondragon**) that build social and affordable housing, with no shareholder to feed.
+
+**7. Public preemption and reference prices.** When a rental property goes up for sale, the community has a **right of preemption** (it buys first). And **capped reference prices**, set publicly, block speculative bidding.
+
+**8. A public stock that aims at ownership.** Massively build **public and social housing**, with the goal that tenants can, **after a certain time, own their home** - as in Singapore or Vienna.
+
+## What they tell us / The reality
+
+### Myth 1: "Rental property is small savers' nest egg"
+
+**What they tell us**: landlords are small savers.
+
+**The reality**: most rental housing is held by a **minority of multi-owners**. Taxing the 2nd and 3rd home spares the primary residence - it is the **opposite** of an attack on the small.
+
+### Myth 2: "Without rent, no one will build"
+
+**What they tell us**: if you cannot rent out, housing stops being built.
+
+**The reality**: Singapore, Vienna and the Swedish cooperatives build **without speculative rent** - and house better, more widely and more cheaply than deregulated rental markets. We build **to live**, not to extract.
+
+### Myth 3: "It is too expensive for the State"
+
+**What they tell us**: public housing costs a fortune.
+
+**The reality**: the land bank, the multi-home tax and the vacancy tax **refill the State's coffers**. And every public home avoids crisis spending (emergency shelter, health, police) that costs far more. It is a **profitable investment**, not a cost.
+
+### Myth 4: "We cannot go back"
+
+**What they tell us**: the system is entrenched in people's minds.
+
+**The reality**: the transition is **gradual**. Start by taxing multiple and vacant homes, by creating a land bank and a renovation service. Then extend the buyout right and preemption. No one is despoiled: we **dry up the rent**, we do not confiscate the home.
+
+## The strategy, with figures
+
+Take Quebec as an order of magnitude. A **vacant homes tax** (~25,000 units in Montreal) and a **progressive multi-home tax** (~500,000 secondary homes) can raise **several billion a year**, to reinvest in public housing. A **public renovation service** funded with a few billion creates **tens of thousands of jobs**. A **land bank** and a **public construction sector** accelerate social construction. The whole is **self-funded** by the rent we dry up - exactly the virtuous circuit of [our note on the housing bank](/blog/banque-publique-logement-social-financement).
+
+These orders of magnitude are **~ pedagogical approximations**: the mechanism itself is proven.
+
+The conclusion is simple: **housing is a right, not an investment.** As long as we let people live off the fact that others need a roof, we sustain misery. The end of the rental rent is **ownership for everyone** - not the ownership of a few over everyone else's roof.
+
+## Explore in the simulator
+
+The "housing" module of our simulator models each of these levers: vacancy tax, progressive tax, buyout right, land bank, requisition, preemption, reference prices, public renovation and construction. Activate them and watch rents fall.
+
+👉 **[Open the simulator](/simulator)**
+
+> Housing is a right. Rent is a theft.
+
+---
+
+**Sources**: City of Vancouver, *Empty Homes Tax* (3% of taxable value, 58% drop in vacant homes 2017-2023) · Government of British Columbia, *Speculation and Vacancy Tax* (99% of residents exempt) · *Housing Policies in Singapore* (ADB Institute, ~90% homeownership, HDB) · *Growth with Equity: Land Value Capture in Singapore* (Phang, 90% public land) · *Social housing in Vienna* (socialhousing.wien) and IBA Wien (~60% subsidized, ~40% social) · *How Vienna implements 5 pillars of housing* (ACASH, rent-to-purchase) · HSB (Swedish cooperatives) · Mondragon (cooperative construction) · Karl Marx, *Capital* (rent) · Henry George, *Progress and Poverty* (1879).`,
+  },
 ];
 
 const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(
