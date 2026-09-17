@@ -15282,6 +15282,14 @@ Appliqué, ce principe fait tomber les trois exclusions :
 
 - **Les prisonnier·ère·s sont soumis aux lois** → la privation de vote ne « punit » pas le crime, elle **affaiblit la légitimité** de la démocratie en créant une classe d'adultes gouvernés sans voix. C'est une peine **supplémentaire**, au-delà de la peine prononcée - et elle frappe massivement les populations racisées.
 
+## Et si voter était obligatoire ?
+
+Il y a un levier qu'on oublie souvent : rendre le vote **obligatoire**. En Australie (depuis 1924), en Belgique, au Brésil et dans une vingtaine de pays, voter est un devoir civique, sanctionné par une amende modeste.
+
+Le résultat est spectaculaire : la participation y dépasse **90 %**, contre ~54 % aux États-Unis et ~62 % au Canada. Et ce n'est pas qu'un chiffre : **quand le vote est facultatif, les riches votent plus que les pauvres, les vieux plus que les jeunes, les Blancs plus que les racisés.** Le vote facultatif biaise la démocratie en faveur des dominants. Le politologue Arend Lijphart l'a montré : le vote obligatoire est la mesure la plus efficace pour **réduire ce biais de classe**.
+
+L'objection classique - « on ne peut pas forcer les gens » - est faible : on peut toujours voter **blanc**, et une étude (Australie/Belgique) montre que les électeurs « contraints » ne votent pas moins « juste ». La liberté n'est pas de s'abstenir ; c'est d'avoir **tou·te·s** voix au chapitre.
+
 ## Ce qu'on nous dit / La réalité
 
 ### Mythe 1 : « Les enfants sont trop immatures pour voter »
@@ -15302,6 +15310,12 @@ Appliqué, ce principe fait tomber les trois exclusions :
 
 **La réalité** : c'est l'argument qui a servi **contre chaque extension** du suffrage - contre les femmes, contre les Noirs, contre les pauvres. À chaque fois, il était faux : la démocratie ne se « dilue » pas en s'élargissant, elle se **renforce**. Le vote n'est pas une ressource rare à préserver ; c'est un **droit** à étendre.
 
+### Mythe 4 : « Le vote obligatoire est une atteinte à la liberté »
+
+**Ce qu'on nous dit** : forcer les gens à voter, c'est du totalitarisme.
+
+**La réalité** : on peut toujours voter blanc. La vraie atteinte à la liberté, c'est que les pauvres, les jeunes et les racisés **votent moins** - et que la démocratie penche vers les dominants. Le vote obligatoire, c'est la **pleine participation** : la liberté de toutes et tous, pas seulement de celles et ceux qui ont le temps et les moyens.
+
 ## La stratégie : la démocratie du plus grand nombre
 
 **1. Le suffrage universel, vraiment.** Toute personne **soumise aux lois** vote - sans condition d'âge, de nationalité, ni de casier. Le principe de l'assujettissement, appliqué intégralement.
@@ -15313,6 +15327,8 @@ Appliqué, ce principe fait tomber les trois exclusions :
 **4. Le vote des prisonnier·ère·s.** Abolir la privation des droits civiques : la prison punit le crime, elle ne doit pas supprimer la citoyenneté.
 
 **5. La démocratie, pas seulement électorale.** Le vote est nécessaire, pas suffisant. Il doit s'articuler aux **conventions citoyennes, au RIC, au budget participatif** (voir [notre note sur la démocratie directe](/blog/democratie-directe-deliberative-conventions-citoyennes-ric)) - et à la **démocratie économique** (le pouvoir dans l'entreprise, pas seulement aux urnes).
+
+**6. Le vote obligatoire.** Rendre le vote obligatoire (avec l'option de voter blanc) pour garantir la pleine participation - et casser le biais de classe qui fait voter les riches plus que les pauvres.
 
 La leçon est simple : **la démocratie n'est pas un club réservé aux adultes nationaux sans casier. C'est le pouvoir de toutes celles et ceux qui sont gouverné·e·s.** Chaque élargissement du vote - aux femmes, aux Noirs, aux pauvres, aux jeunes - a été arraché par la lutte, et a rendu le monde plus juste. Le prochain élargissement est devant nous. Il s'appelle : **tout le monde.**
 
@@ -15355,6 +15371,14 @@ Applied, this principle dissolves the three exclusions:
 
 - **Prisoners are subject to laws** -> disenfranchisement does not "punish" the crime, it **weakens democracy's legitimacy** by creating a class of governed adults without a voice. It is an **additional** sentence, beyond the one pronounced - and it strikes racialized populations hardest.
 
+## What if voting were compulsory?
+
+There is a lever we often forget: making voting **compulsory**. In Australia (since 1924), Belgium, Brazil, and some twenty countries, voting is a civic duty, sanctioned by a modest fine.
+
+The result is striking: turnout exceeds **90%**, against ~54% in the United States and ~62% in Canada. And it is not just a number: **when voting is optional, the rich vote more than the poor, the old more than the young, whites more than racialized people.** Optional voting biases democracy in favour of the dominant. Political scientist Arend Lijphart showed it: compulsory voting is the most effective measure to **reduce this class bias**.
+
+The classic objection - "you can't force people" - is weak: one can always vote **blank**, and a study (Australia/Belgium) shows "reluctant" voters do not vote less "accurately". Freedom is not abstaining; it is having **everyone** a voice.
+
 ## What they tell us / The reality
 
 ### Myth 1: "Children are too immature to vote"
@@ -15375,6 +15399,12 @@ Applied, this principle dissolves the three exclusions:
 
 **The reality**: this is the argument used **against every extension** of suffrage - against women, against Black people, against the poor. Each time it was false: democracy does not "dilute" by widening, it **strengthens**. The vote is not a scarce resource to preserve; it is a **right** to extend.
 
+### Myth 4: "Compulsory voting is an attack on freedom"
+
+**What they tell us**: forcing people to vote is totalitarianism.
+
+**The reality**: one can always vote blank. The real attack on freedom is that the poor, the young, and the racialized **vote less** - and democracy tilts toward the dominant. Compulsory voting is **full participation**: the freedom of everyone, not just of those with the time and means.
+
 ## The strategy: the democracy of the greatest number
 
 **1. Universal suffrage, really.** Everyone **subject to the laws** votes - without condition of age, nationality, or record. The all-subjected principle, applied fully.
@@ -15386,6 +15416,8 @@ Applied, this principle dissolves the three exclusions:
 **4. Prisoner voting.** Abolish disenfranchisement: prison punishes the crime, it must not suppress citizenship.
 
 **5. Democracy, not only electoral.** The vote is necessary, not sufficient. It must combine with **citizens' assemblies, the RIC, participatory budgeting** (see [our note on direct democracy](/blog/democratie-directe-deliberative-conventions-citoyennes-ric)) - and with **economic democracy** (power in the enterprise, not just at the ballot box).
+
+**6. Compulsory voting.** Make voting compulsory (with a blank-vote option) to guarantee full participation - and break the class bias that makes the rich vote more than the poor.
 
 The lesson is simple: **democracy is not a club reserved for adult nationals without a record. It is the power of all those who are governed.** Every extension of the vote - to women, Black people, the poor, the young - was won by struggle, and made the world more just. The next extension is before us. It is called: **everyone.**
 
@@ -15400,6 +15432,185 @@ The "democracy" module of our simulator models the expansion of the right to vot
 ---
 
 **Sources**: Dahl, *After the Revolution?* (1970, the "boundary problem") · Goodin, *Enfranchising All Affected Interests* (2007) · Demeny, *Pronatalist Policies in Low-Fertility Countries* (1986, proxy voting) · Hayduk, *Democracy for All* and *Voters in a Foreign Land: Alien Suffrage in the US, 1704-1926* · *Felon Disenfranchisement and Democratic Legitimacy* (Social Theory and Practice, 2017) · *The Boundary Problem in Democratic Theory* (Res Publica, 2023) · *Voting age 16* (Austria 2007, Scotland 2014, Latin America) · NYC Intro 1867-A (2021, noncitizen municipal voting) · UNICEF, *Should children vote?* `,
+  },
+
+  {
+    id: "adultisme-enfantisme-oppression-enfants-droits",
+    title: "L'adultisme : l'oppression des enfants qu'on ne nomme jamais",
+    titleEn: "Adultism: the oppression of children we never name",
+    excerpt: "On nomme le racisme, le sexisme, l'homophobie. Mais l'oppression du groupe le plus nombreux - et dont nous avons toutes et tous fait partie - n'a presque pas de nom. Young-Bruehl l'appelle le « childism » : un préjugé contre les enfants, comparable au racisme et au sexisme. Voici ses causes, ses mythes, et la libération qui s'impose.",
+    excerptEn: "We name racism, sexism, homophobia. But the oppression of the largest group - and the one all of us once belonged to - has almost no name. Young-Bruehl calls it 'childism': a prejudice against children, comparable to racism and sexism. Here are its causes, its myths, and the liberation it demands.",
+    date: "2026-10-31",
+    category: "Démocratie & Société",
+    slug: "adultisme-enfantisme-oppression-enfants-droits",
+    content: `Nous avons des mots pour nommer le racisme, le sexisme, l'homophobie. Mais l'oppression du groupe humain le plus nombreux - et le seul dont nous avons **toutes et tous** fait partie - n'a presque pas de nom dans le langage courant. La psychanalyste Elisabeth Young-Bruehl l'a baptisée, en 2011, du nom de **« childism »** (l'« enfantisme ») : un préjugé contre les enfants, comparable au racisme, au sexisme et à l'homophobie. Et le pouvoir que les adultes exercent sur les enfants a, lui aussi, un nom : l'**adultisme**.
+
+Cette note traite de cette oppression qu'on ne nomme jamais. Elle prolonge nos notes sur [la parentalité](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin), [l'école-machine](/blog/ecole-machine-neoliberalisme-formatage-enfance), [les violences](/blog/violence-feminicides-excision-enfants-hommes-fatalite) et [le droit de vote](/blog/droit-de-vote-suffrage-immigration-vote-naissance).
+
+## L'adultisme : un pouvoir sans nom
+
+L'**adultisme**, c'est l'ensemble des pouvoirs que les adultes détiennent **sur** les enfants : décider de leur vie, de leur corps, de leur éducation, de leur temps - sans qu'iels aient voix au chapitre. C'est la seule forme de domination que presque personne ne conteste, parce qu'elle est **naturalisée** : « ce sont des enfants », dit-on, comme si cela justifiait tout.
+
+L'**enfantisme** (childism), c'est le **préjugé** qui sous-tend ce pouvoir : la croyance que les enfants sont **inférieurs** - moins intelligents, moins compétents, moins dignes - simplement parce qu'iels sont jeunes. Young-Bruehl a montré que ce préjugé sert, comme tous les préjugés, trois buts :
+
+1. **L'élimination** : négliger, abandonner, ou ne pas protéger - jusqu'à l'infanticide et à la mortalité évitable.
+2. **L'exploitation sexuelle** : traiter l'enfant comme un objet de satisfaction.
+3. **L'effacement de l'identité** : considérer l'enfant comme une « page blanche », une **propriété** de ses parents, un « futur adulte » - jamais une **personne présente**, avec ses droits et sa voix.
+
+## Une oppression structurelle, pas une anecdote
+
+L'adultisme n'est pas un « détail ». C'est une structure, qui traverse tout :
+
+- **Le corps** : l'enfant ne décide pas de son corps. La « violence éducative » - la fessée, la gifle, l'humiliation - est légale et banalisée (voir [notre note sur les violences](/blog/violence-feminicides-excision-enfants-hommes-fatalite)). La circoncision et la mutilation sont imposées sans consentement.
+- **L'école** : l'enfant y est **contraint**, formaté, noté, privé de jeu (voir [notre note sur l'école-machine](/blog/ecole-machine-neoliberalisme-formatage-enfance)).
+- **La politique** : l'enfant n'a **aucun droit de vote**, alors qu'iel subira le plus longtemps les décisions d'aujourd'hui (voir [notre note sur le droit de vote](/blog/droit-de-vote-suffrage-immigration-vote-naissance)).
+- **L'économie** : l'enfant est un **consommateur** à exploiter (voir [notre note sur la parentalité](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin)) et un « capital humain » à rentabiliser.
+
+Et comme toute oppression, elle est **invisible pour les dominant·e·s** : les adultes ne la voient pas, parce qu'iels en sont les bénéficiaires.
+
+## D'où ça vient : une histoire
+
+L'enfance comme **âge distinct**, protégé, est une invention récente (Neil Postman l'a montré). Pendant des siècles, l'enfant était une **propriété**, une main-d'œuvre, une monnaie d'échange. Ellen Key a rêvé, en 1900, d'un « **siècle de l'enfant** » - un siècle où l'enfant serait enfin reconnu. La **Convention internationale des droits de l'enfant** (1989) est le traité le plus ratifié au monde - et pourtant, les droits qu'elle proclame restent largement **décoratifs** : l'enfant a le droit d'être « protégé », mais pas celui de **décider**.
+
+La protection sans participation, c'est le paternalisme : on protège l'enfant **comme un objet**, pas comme une personne. C'est l'adultisme, en habit de bienveillance.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « Les enfants sont immatures, ils ne peuvent pas décider »
+
+**Ce qu'on nous dit** : un enfant est trop jeune pour avoir voix au chapitre.
+
+**La réalité** : la « maturité » est un **continuum**, pas un précipice - et on ne la développe qu'en **l'exerçant**. Les enfants sont capables de bien plus qu'on ne croit, quand on leur en donne les moyens. Et même immatures, iels ont **des intérêts** - qu'on leur nie en ne les écoutant pas. (Voir [notre note sur le droit de vote](/blog/droit-de-vote-suffrage-immigration-vote-naissance).)
+
+### Mythe 2 : « C'est pour leur bien »
+
+**Ce qu'on nous dit** : tout ce qu'on impose aux enfants, c'est pour les protéger.
+
+**La réalité** : « pour ton bien » est la formule de **toutes les dominations** - on l'a dite des femmes, des colonisés, des esclaves. La vraie question n'est pas « est-ce pour leur bien ? » mais « **qui décide ce qui est leur bien ?** ». Tant que ce sont les adultes seuls, l'enfant reste un objet, même bien intentionné.
+
+### Mythe 3 : « Les enfants ne sont pas opprimés, ils sont aimés »
+
+**Ce qu'on nous dit** : les enfants sont choyés, protégés, aimés - ce n'est pas une oppression.
+
+**La réalité** : l'amour n'exclut pas l'oppression. On peut aimer quelqu'un et lui nier **toute autonomie**. Young-Bruehl est claire : le childism est un préjugé **comparable** au racisme et au sexisme - il légitime un continuum d'actes, de la négligence à l'abus. L'amour individuel ne change rien à la **structure** de domination.
+
+### Mythe 4 : « C'est comme ça depuis toujours, c'est la nature des choses »
+
+**Ce qu'on nous dit** : les adultes ont toujours commandé aux enfants.
+
+**La réalité** : chaque domination s'est présentée comme « naturelle » et « éternelle » - la domination masculine, la domination raciale. L'enfance **protégée** est récente ; l'enfance **libre** est à inventer. « Toujours » n'a jamais été un argument.
+
+## La stratégie : le siècle de l'enfant, enfin
+
+**1. Des droits réels, pas seulement de la protection.** Les droits de l'enfant doivent inclure le droit de **décider**, de **participer**, d'être **écouté** - pas seulement d'être « protégé ».
+
+**2. Le vote dès la naissance.** Donner une voix politique aux enfants (le *Demeny voting*, ou l'âge du vote à 16 ans) pour que leurs intérêts pèsent (voir [notre note sur le droit de vote](/blog/droit-de-vote-suffrage-immigration-vote-naissance)).
+
+**3. L'abolition de la « violence éducative ».** Interdire la fessée, la gifle, l'humiliation - et le **respect du corps** de l'enfant, sans exception (voir [notre note sur les violences](/blog/violence-feminicides-excision-enfants-hommes-fatalite)).
+
+**4. Une école libérée.** Contre l'école-usine : l'autogestion, le jeu, la coopération (voir [notre note sur l'école-machine](/blog/ecole-machine-neoliberalisme-formatage-enfance)).
+
+**5. L'autonomie de l'enfant.** Reconnaître l'enfant comme **personne présente**, avec ses droits, ses choix, sa voix - pas comme une « page blanche » ou un « futur adulte ».
+
+**6. Nommer l'adultisme.** Comme pour le racisme et le sexisme, le premier pas est de **nommer**. Tant que l'oppression des enfants n'a pas de nom dans le langage courant, elle reste invisible - et donc incontestée.
+
+La leçon est simple : **les enfants sont la seule minorité dont chacun·e d'entre nous a fait partie, et la seule que nous opprimons en oubliant que nous l'avons été.** Leur libération n'est pas un « supplément d'âme » de la lutte : c'en est le **cœur**. Une société qui nie la voix de ses enfants est une société qui a appris, dès le berceau, qu'on peut dominer sans raison - et qui le reproduira partout.
+
+## Explorez dans le simulateur
+
+Le module « éducation » et le vote dès la naissance, dans notre simulateur, modélisent une société qui écoute ses enfants. Activez-les et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> On n'est pas une page blanche. On est une personne - dès le premier souffle.
+
+---
+
+**Sources** : Young-Bruehl, *Childism: Confronting Prejudice Against Children* (2011) · Flasher, *Adultism* (1978) · Ellen Key, *Le Siècle de l'enfant* (1900) · Convention internationale des droits de l'enfant (ONU, 1989, traité le plus ratifié) · Postman, *La Disparition de l'enfance* (1982) · UNICEF, *Should children vote?* · Demeny, *Pronatalist Policies* (1986, le vote par procuration) · Firestone, *The Dialectic of Sex* (1970, la libération des enfants). `,
+    contentEn: `We have words for racism, sexism, homophobia. But the oppression of the largest human group - and the only one **all of us** once belonged to - has almost no name in everyday language. Psychoanalyst Elisabeth Young-Bruehl named it in 2011: **"childism"** - a prejudice against children, comparable to racism, sexism, and homophobia. And the power adults hold over children has a name too: **adultism**.
+
+This note addresses this oppression we never name. It extends our notes on [parenthood](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin), [the school-machine](/blog/ecole-machine-neoliberalisme-formatage-enfance), [violence](/blog/violence-feminicides-excision-enfants-hommes-fatalite), and [the right to vote](/blog/droit-de-vote-suffrage-immigration-vote-naissance).
+
+## Adultism: a power without a name
+
+**Adultism** is the set of powers adults hold **over** children: deciding their life, their body, their education, their time - without them having any say. It is the only form of domination almost no one contests, because it is **naturalized**: "they're children", we say, as if that justified everything.
+
+**Childism** is the **prejudice** underlying this power: the belief that children are **inferior** - less intelligent, less competent, less worthy - simply because they are young. Young-Bruehl showed this prejudice serves, like all prejudices, three purposes:
+
+1. **Elimination**: neglecting, abandoning, or failing to protect - up to infanticide and avoidable mortality.
+2. **Sexual exploitation**: treating the child as an object of gratification.
+3. **Erasure of identity**: treating the child as a "blank slate", a **property** of their parents, a "future adult" - never a **present person**, with their rights and their voice.
+
+## A structural oppression, not an anecdote
+
+Adultism is not a "detail". It is a structure, running through everything:
+
+- **The body**: the child does not decide about their body. "Educational violence" - spanking, slapping, humiliation - is legal and trivialized (see [our note on violence](/blog/violence-feminicides-excision-enfants-hommes-fatalite)). Circumcision and mutilation are imposed without consent.
+- **School**: the child is **constrained**, formatted, graded, deprived of play (see [our note on the school-machine](/blog/ecole-machine-neoliberalisme-formatage-enfance)).
+- **Politics**: the child has **no vote**, even though they will bear today's decisions the longest (see [our note on the right to vote](/blog/droit-de-vote-suffrage-immigration-vote-naissance)).
+- **The economy**: the child is a **consumer** to exploit (see [our note on parenthood](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin)) and "human capital" to profit from.
+
+And like every oppression, it is **invisible to the dominant**: adults do not see it, because they are its beneficiaries.
+
+## Where it comes from: a history
+
+Childhood as a **distinct, protected** age is a recent invention (Neil Postman showed it). For centuries, the child was **property**, labour, currency. Ellen Key dreamed, in 1900, of a "**century of the child**" - a century when the child would finally be recognized. The **UN Convention on the Rights of the Child** (1989) is the most ratified treaty in the world - and yet the rights it proclaims remain largely **decorative**: the child has the right to be "protected", but not the right to **decide**.
+
+Protection without participation is paternalism: the child is protected **like an object**, not like a person. That is adultism, in benevolent clothing.
+
+## What they tell us / The reality
+
+### Myth 1: "Children are immature, they can't decide"
+
+**What they tell us**: a child is too young to have a say.
+
+**The reality**: "maturity" is a **continuum**, not a cliff - and one develops it only by **exercising** it. Children are capable of far more than we believe, when given the means. And even immature, they have **interests** - denied when we don't listen. (See [our note on the right to vote](/blog/droit-de-vote-suffrage-immigration-vote-naissance).)
+
+### Myth 2: "It's for their own good"
+
+**What they tell us**: everything imposed on children is to protect them.
+
+**The reality**: "for your own good" is the formula of **every domination** - said of women, the colonized, the enslaved. The real question is not "is it for their good?" but "**who decides what is their good?**". As long as adults alone decide, the child remains an object, even a well-intentioned one.
+
+### Myth 3: "Children are not oppressed, they are loved"
+
+**What they tell us**: children are cherished, protected, loved - that is not oppression.
+
+**The reality**: love does not exclude oppression. One can love someone and deny them **all autonomy**. Young-Bruehl is clear: childism is a prejudice **comparable** to racism and sexism - it legitimizes a continuum of acts, from neglect to abuse. Individual love changes nothing about the **structure** of domination.
+
+### Myth 4: "It has always been this way, it is the nature of things"
+
+**What they tell us**: adults have always commanded children.
+
+**The reality**: every domination presented itself as "natural" and "eternal" - male domination, racial domination. **Protected** childhood is recent; **free** childhood is to be invented. "Always" has never been an argument.
+
+## The strategy: the century of the child, at last
+
+**1. Real rights, not just protection.** Children's rights must include the right to **decide**, to **participate**, to be **heard** - not only to be "protected".
+
+**2. Voting from birth.** Give children a political voice (Demeny voting, or a voting age of 16) so their interests weigh (see [our note on the right to vote](/blog/droit-de-vote-suffrage-immigration-vote-naissance)).
+
+**3. The abolition of "educational violence".** Ban spanking, slapping, humiliation - and respect the child's **body**, without exception (see [our note on violence](/blog/violence-feminicides-excision-enfants-hommes-fatalite)).
+
+**4. A liberated school.** Against the factory-school: self-management, play, cooperation (see [our note on the school-machine](/blog/ecole-machine-neoliberalisme-formatage-enfance)).
+
+**5. The child's autonomy.** Recognize the child as a **present person**, with their rights, their choices, their voice - not a "blank slate" or a "future adult".
+
+**6. Name adultism.** As with racism and sexism, the first step is to **name it**. As long as the oppression of children has no name in everyday language, it remains invisible - and therefore uncontested.
+
+The lesson is simple: **children are the only minority every one of us once belonged to, and the only one we oppress while forgetting we were it.** Their liberation is not an "extra" of the struggle: it is its **heart**. A society that denies its children's voice is a society that learned, from the cradle, that one can dominate without reason - and that will reproduce it everywhere.
+
+## Explore in the simulator
+
+The "education" module and voting from birth, in our simulator, model a society that listens to its children. Activate them and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> You are not a blank slate. You are a person - from your very first breath.
+
+---
+
+**Sources**: Young-Bruehl, *Childism: Confronting Prejudice Against Children* (2011) · Flasher, *Adultism* (1978) · Ellen Key, *The Century of the Child* (1900) · UN Convention on the Rights of the Child (1989, the most ratified treaty) · Postman, *The Disappearance of Childhood* (1982) · UNICEF, *Should children vote?* · Demeny, *Pronatalist Policies* (1986, proxy voting) · Firestone, *The Dialectic of Sex* (1970, the liberation of children). `,
   },
 ];
 
