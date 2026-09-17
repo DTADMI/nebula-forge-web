@@ -10364,6 +10364,494 @@ Our simulator models the nationalization of natural resources, ecological planni
 
 **Sources**: *Carbon credits are failing to help with climate change - here's why* (Nature, 2025) · *Are Carbon Offsets Fixable?* (Annual Review of Environment and Resources, 5-10x overstatement) · *Sainte-Soline: the mega-basin keeps poisoning local life* (Le Monde, 2026) · *Mega-basins: water "grabbing" or transition "accelerator"?* (L'Info Durable) · France Inter, *Five questions on mega-basins* (2022) · *Biodiversity credits: an outdated and misguided solution* (Debates Indígenas, 2026) · *Selling Nature: The EU's Role in Creating Markets for Biodiversity* (Rosa-Luxemburg-Stiftung, 2026) · *Commodifying nature's complexity* (IDOS, 2026) · Polanyi, *The Great Transformation* (1944, "fictitious commodities") · *Climate rent: a Marxist critique of the EU ETS* (2024) · Newell & Paterson, *Climate Capitalism* (2010). `,
   },
+
+  {
+    id: "democratie-directe-deliberative-conventions-citoyennes-ric",
+    title: "Rendre le pouvoir au peuple : conventions citoyennes, RIC, et référendums révocatoires",
+    titleEn: "Giving power back to the people: citizens' assemblies, RIC, and recall referendums",
+    excerpt: "En Irlande, 99 citoyen·ne·s tiré·e·s au sort ont tranché la question de l'avortement - et gagné. En France, 150 ont rédigé 149 propositions climat. Tirage au sort, RIC, référendum révocatoire, budget participatif : voici la boîte à outils pour reprendre le pouvoir, les mythes qui la combattent, et ses succès d'Athènes à Porto Alegre.",
+    excerptEn: "In Ireland, 99 randomly selected citizens settled the abortion question - and won. In France, 150 drafted 149 climate proposals. Sortition, RIC, recall referendum, participatory budgeting: here is the toolbox for taking power back, the myths fighting it, and its successes from Athens to Porto Alegre.",
+    date: "2026-09-30",
+    category: "Démocratie & Société",
+    slug: "democratie-directe-deliberative-conventions-citoyennes-ric",
+    content: `En 2018, l'Irlande - pays où l'avortement était interdit par la Constitution - a tranché l'une des questions les plus explosives de son histoire. Qui a tranché ? **99 citoyen·ne·s tiré·e·s au sort**, réuni·e·s en « Assemblée citoyenne », qui ont délibéré des mois, recommandé l'abrogation, et ouvert la voie à un référendum remporté à **66 %**. En France, en 2019, **150 citoyen·ne·s tiré·e·s au sort** ont rédigé, en neuf mois, 149 propositions pour le climat - des mesures que le Parlement n'osait pas toucher.
+
+Ce n'est pas une utopie : c'est la **démocratie délibérative**, et elle fonctionne. Cette note en dresse l'inventaire : les mécanismes, les problèmes qu'ils résolvent, les mythes qui les combattent, et leurs succès réels à travers le monde et les âges.
+
+## Le problème : une démocratie qui ne gouverne plus
+
+Notre démocratie représentative souffre de quatre maux, documentés partout :
+
+1. **Le déficit démocratique** : entre deux élections, les citoyen·ne·s n'ont **aucun pouvoir**. On élit, puis on subit - pendant quatre ou cinq ans.
+2. **La capture par les élites** : les élu·e·s professionnel·le·s sont entouré·e·s de lobbyistes, financé·e·s par des intérêts privés, et socialement éloigné·e·s des gens qu'iels représentent.
+3. **Le court-termisme** : l'horizon électoral pousse à remettre les décisions difficiles (climat, retraites) à plus tard - ou à ne jamais les prendre.
+4. **L'irresponsabilité** : une fois élu·e, on ne peut être **révoqué·e** qu'aux prochaines élections, quoi qu'on fasse.
+
+Contre ces quatre maux, il existe quatre familles d'outils. Elles ne sont pas neuves : certaines ont deux mille cinq cents ans.
+
+## La boîte à outils
+
+### 1. Les conventions et assemblées citoyennes (tirage au sort)
+
+Le principe : **tirer au sort** un échantillon de citoyen·ne·s (représentatif de la population), leur donner le temps, l'information et les expert·e·s, et leur confier une question à trancher. C'est la **délibération** : des gens ordinaires, qui deviennent compétents parce qu'ils en ont les moyens - le temps, l'information, la confrontation des points de vue.
+
+Le tirage au sort n'est pas une invention moderne : c'est le cœur de la **démocratie athénienne**, où le conseil des Cinq-Cents (la *Boulè*) et les tribunaux étaient tirés au sort, pour que nul ne puisse « acheter » le pouvoir. « Gouverner et être gouverné à tour de rôle », disait Aristote - c'est la définition même de la démocratie.
+
+### 2. Le référendum d'initiative citoyenne (RIC)
+
+Le principe : des citoyen·ne·s, en rassemblant des signatures, peuvent **proposer une loi**, **abroger une loi**, ou **convoquer un référendum** - sans passer par le Parlement. C'est la **Suisse** qui l'a porté le plus loin : l'initiative populaire y permet, avec 100 000 signatures, de soumettre n'importe quelle question au vote. C'est aussi ce que réclame le mouvement français du **RIC** (né des gilets jaunes), et ce qu'incarne, de façon dévoyée, la **Californie** (initiatives et référendums d'État).
+
+### 3. Le référendum révocatoire (recall)
+
+Le principe : les citoyen·ne·s peuvent **révoquer un·e élu·e** avant la fin de son mandat, s'iels ne respectent pas leurs engagements. La Californie l'a utilisé en 2003 (le gouverneur Davis révoqué) et tenté en 2021 (Newsom). C'est l'héritier direct de l'**ostracisme athénien** : les citoyens votaient pour exiler pour dix ans quiconque menaçait la démocratie - le « rappel » originel.
+
+### 4. Le budget participatif
+
+Le principe : les citoyen·ne·s décident **directement** de l'allocation d'une partie du budget public. Né à **Porto Alegre** (Brésil) en 1989, sous le Parti des travailleurs, il a depuis essaimé dans **plus de 2 700 gouvernements** dans le monde - dont Paris, New York et Montréal. À Porto Alegre, il a littéralement changé la ville : l'eau potable, l'assainissement et les écoles ont d'abord atteint les **quartiers pauvres**, parce que c'étaient eux qui décidaient.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « Les citoyens sont trop ignorants pour décider »
+
+**Ce qu'on nous dit** : le climat, l'avortement, la fiscalité - c'est trop compliqué pour « monsieur et madame tout le monde ».
+
+**La réalité** : l'ignorance n'est pas un trait des citoyens, c'est un produit du **manque de temps et d'information**. Le chercheur James Fishkin l'a prouvé avec ses « sondages délibératifs » : quand on donne aux gens le temps, l'information et la discussion, leurs jugements **changent et s'approfondissent**. L'assemblée irlandaise, composée d'une infirmière, d'un agriculteur, d'une retraitée, a produit sur l'avortement un travail plus nuancé que la plupart des parlements. La compétence n'est pas une qualité des élu·e·s : c'est une **ressource qu'on donne ou qu'on refuse**.
+
+### Mythe 2 : « La démocratie directe, c'est la tyrannie de la majorité (ou le populisme) »
+
+**Ce qu'on nous dit** : regardez le Brexit - le référendum mène au désastre et à la démagogie.
+
+**La réalité** : le Brexit n'a pas échoué parce que le peuple a décidé. Il a échoué parce qu'on a posé une **question binaire et mensongère**, sans délibération, financée par des milliardaires, sur un sujet dont les conséquences n'étaient pas expliquées. La leçon n'est pas « pas de référendum » : c'est **« pas de référendum sans délibération »**. C'est exactement ce que corrigent les conventions citoyennes : on délibère **avant** de voter, on informe **avant** de trancher. La Suisse, qui pratique le référendum depuis plus d'un siècle, montre qu'avec des règles claires, la démocratie directe est un outil de **stabilité**, pas de chaos.
+
+### Mythe 3 : « C'est impraticable et trop coûteux »
+
+**Ce qu'on nous dit** : tirer 150 citoyens au sort, les réunir des mois - c'est un luxe de pays riche.
+
+**La réalité** : une convention citoyenne coûte **quelques millions d'euros** - une fraction du budget de n'importe quel ministère. Le tirage au sort est, au contraire, le mécanisme le plus **égalitaire** qui soit : il coûte moins cher qu'une élection, et il ne peut être acheté. Et le budget participatif de Porto Alegre a montré qu'on peut le faire à l'échelle d'une ville entière, pendant des années.
+
+### Mythe 4 : « Ça ne change rien, le pouvoir reste aux élus »
+
+**Ce qu'on nous dit** : la Convention pour le climat française a été « enterrée » par Macron, preuve que ça ne sert à rien.
+
+**La réalité** : c'est la vraie leçon, et elle est **cruelle mais juste** : une assemblée citoyenne **consultative** (sans pouvoir contraignant) peut être ignorée - et la France en est la preuve. L'Irlande, elle, a **lié** son assemblée à un référendum contraignant - et ça a changé la loi. La conclusion n'est pas « ça ne sert à rien » : c'est **« il faut que ce soit contraignant »**. Un mécanisme démocratique sans pouvoir réel est une façade ; avec un pouvoir réel, il est une révolution.
+
+## Ce que ces outils résolvent, concrètement
+
+| Mal de la démocratie | Outil qui le soigne |
+|---|---|
+| Déficit démocratique (aucun pouvoir entre deux élections) | RIC, référendum, budget participatif |
+| Capture par les élites | Tirage au sort (on ne « capture » pas un citoyen tiré au sort), conventions citoyennes |
+| Court-termisme (élus qui remettent à plus tard) | Conventions citoyennes (qui tranchent les questions « impossibles » : climat, avortement) |
+| Irresponsabilité (élus irrévocables) | Référendum révocatoire (recall) |
+
+Et surtout, ces outils font une chose que la démocratie représentative ne fait plus : ils **rendent le pouvoir ordinaire**. Un·e citoyen·ne tiré·e au sort qui délibère, vote, et voit sa décision appliquée, n'est plus un·e « administré·e » : c'est un·e **acteur·rice**. C'est la différence entre la démocratie comme **spectacle** (on vote tous les quatre ans) et la démocratie comme **pratique** (on décide, sans cesse, ensemble).
+
+## La stratégie communiste : la démocratie des égaux
+
+Pour un programme matérialiste, ces outils ne sont pas des gadgets réformistes : ce sont des **leviers de désappropriation du pouvoir**.
+
+**1. Le tirage au sort pour briser la classe politique.** Sortir du monopole des élu·e·s professionnel·le·s : des assemblées tirées au sort, **contraignantes** (pas consultatives), sur les grandes questions (climat, fiscalité, constitution).
+
+**2. Le RIC pour reprendre l'initiative législative.** Pouvoir proposer et abroger des lois par pétition - en le **protégeant de l'argent** (interdiction du financement des campagnes par les intérêts privés, plafonds, transparence).
+
+**3. Le référendum révocatoire pour l'obligation de rendre des comptes.** Que les élu·e·s puissent être révoqué·e·s - comme tout·e travailleur·euse qui ne fait pas son travail.
+
+**4. Le budget participatif généralisé.** Que les citoyen·ne·s décident directement des investissements publics - à Porto Alegre, c'est ce qui a fait sortir les quartiers pauvres de l'abandon.
+
+**5. La démocratie au travail.** Etendre la démocratie là où elle est le plus absente : dans l'entreprise, l'hôpital, l'école. La démocratie politique sans démocratie économique est une coquille vide.
+
+La leçon d'Athènes à Porto Alegre est la même : **la démocratie n'est pas un événement qui se produit tous les quatre ans. C'est une capacité qu'on exerce, ou qu'on perd.** Le néolibéralisme nous a confisqué cette capacité en la réduisant à un bulletin de vote. La reprendre - par le tirage au sort, l'initiative, le référendum, le budget participatif - c'est reprendre le pouvoir, concrètement, ici et maintenant.
+
+## Explorez dans le simulateur
+
+Le module « démocratie » de notre simulateur modélise le budget participatif et la planification démocratique : ce que devient une ville dont les habitant·e·s décident directement. Activez-le et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> On n'a pas fini de voter quand on a déposé son bulletin. On a fini de voter quand on a rendu le pouvoir.
+
+---
+
+**Sources** : Irish Citizens' Assembly (2016-2018, 8e amendement → référendum 2018 à 66 %) · *Convention Citoyenne pour le Climat* (France, 2019-2020, 150 citoyen·ne·s, 149 propositions) · Fishkin, *When the People Speak* (sondages délibératifs) · *Citizen Legislators: Citizens on Top and Experts on Tap* (Perspectives on Politics) · *Beyond the ballot box: coupling citizens' assemblies and parliaments in Ireland and France* (Parliamentary Affairs) · Athènes (Boulè tirée au sort, ostracisme) · Suisse (initiative populaire, 100 000 signatures) · Californie (initiative, référendum, recall : Art. II de la Constitution) · Porto Alegre, *Orçamento Participativo* (1989+, 2 700+ gouvernements) · Islande, constitution participative (2011) · *Référendum d'initiative citoyenne (France)* (Wikipedia) · Habermas, *Droit et démocratie* (1992). `,
+    contentEn: `In 2018, Ireland - a country where abortion was banned by the Constitution - settled one of the most explosive questions in its history. Who settled it? **99 randomly selected citizens**, gathered in a "Citizens' Assembly", who deliberated for months, recommended repeal, and opened the way to a referendum won with **66%**. In France, in 2019, **150 randomly selected citizens** drafted, in nine months, 149 climate proposals - measures Parliament dared not touch.
+
+This is not utopia: it is **deliberative democracy**, and it works. This note inventories it: the mechanisms, the problems they solve, the myths fighting them, and their real successes across the world and the ages.
+
+## The problem: a democracy that no longer governs
+
+Our representative democracy suffers from four documented ills:
+
+1. **The democratic deficit**: between two elections, citizens have **no power**. We elect, then we endure - for four or five years.
+2. **Capture by elites**: professional politicians are surrounded by lobbyists, funded by private interests, and socially distant from the people they represent.
+3. **Short-termism**: the electoral horizon pushes difficult decisions (climate, pensions) to later - or never.
+4. **Irresponsibility**: once elected, one can only be **removed** at the next election, whatever one does.
+
+Against these four ills, there are four families of tools. They are not new: some are 2,500 years old.
+
+## The toolbox
+
+### 1. Citizens' conventions and assemblies (sortition)
+
+The principle: **randomly select** a sample of citizens (representative of the population), give them time, information, and experts, and entrust them with a question to settle. This is **deliberation**: ordinary people becoming competent because they are given the means - time, information, the confrontation of viewpoints.
+
+Sortition is not a modern invention: it is the heart of **Athenian democracy**, where the Council of Five Hundred (the *Boule*) and the courts were drawn by lot, so no one could "buy" power. "Rule and be ruled in turn", said Aristotle - that is the very definition of democracy.
+
+### 2. The citizens' initiative referendum (RIC)
+
+The principle: citizens, by gathering signatures, can **propose a law**, **repeal a law**, or **call a referendum** - without going through Parliament. **Switzerland** carried it furthest: the popular initiative allows, with 100,000 signatures, submitting any question to a vote. This is also what the French **RIC** movement (born of the yellow vests) demands, and what, in a distorted form, **California** embodies (state initiatives and referendums).
+
+### 3. The recall referendum
+
+The principle: citizens can **revoke an elected official** before the end of their term, if they fail to keep their promises. California used it in 2003 (Governor Davis recalled) and attempted it in 2021 (Newsom). It is the direct heir of Athenian **ostracism**: citizens voted to exile for ten years anyone who threatened democracy - the original "recall".
+
+### 4. Participatory budgeting
+
+The principle: citizens decide **directly** on the allocation of part of the public budget. Born in **Porto Alegre** (Brazil) in 1989, under the Workers' Party, it has since spread to **more than 2,700 governments** worldwide - including Paris, New York, and Montreal. In Porto Alegre, it literally changed the city: drinking water, sanitation, and schools first reached the **poor neighbourhoods**, because they were the ones deciding.
+
+## What they tell us / The reality
+
+### Myth 1: "Citizens are too ignorant to decide"
+
+**What they tell us**: climate, abortion, taxation - too complicated for "ordinary people".
+
+**The reality**: ignorance is not a trait of citizens, it is a product of **lack of time and information**. Researcher James Fishkin proved it with his "deliberative polls": when you give people time, information, and discussion, their judgments **change and deepen**. The Irish assembly, made up of a nurse, a farmer, a retiree, produced work on abortion more nuanced than most parliaments. Competence is not a quality of the elected: it is a **resource one gives or refuses**.
+
+### Myth 2: "Direct democracy is the tyranny of the majority (or populism)"
+
+**What they tell us**: look at Brexit - referendums lead to disaster and demagogy.
+
+**The reality**: Brexit did not fail because the people decided. It failed because a **binary and mendacious question** was asked, without deliberation, funded by billionaires, on a subject whose consequences were not explained. The lesson is not "no referendum": it is **"no referendum without deliberation"**. This is exactly what citizens' assemblies correct: one deliberates **before** voting, informs **before** settling. Switzerland, which has practised the referendum for over a century, shows that with clear rules, direct democracy is a tool of **stability**, not chaos.
+
+### Myth 3: "It is impractical and too expensive"
+
+**What they tell us**: drawing 150 citizens by lot, gathering them for months - a rich-country luxury.
+
+**The reality**: a citizens' convention costs **a few million euros** - a fraction of any ministry's budget. Sortition is, on the contrary, the most **egalitarian** mechanism there is: it costs less than an election, and it cannot be bought. And Porto Alegre's participatory budgeting showed it can be done at the scale of a whole city, for years.
+
+### Myth 4: "It changes nothing, power stays with the elected"
+
+**What they tell us**: the French Climate Convention was "buried" by Macron, proof it is useless.
+
+**The reality**: that is the real lesson, and it is **cruel but fair**: a **consultative** citizens' assembly (without binding power) can be ignored - and France is the proof. Ireland, by contrast, **linked** its assembly to a binding referendum - and it changed the law. The conclusion is not "it is useless": it is **"it must be binding"**. A democratic mechanism without real power is a facade; with real power, it is a revolution.
+
+## What these tools concretely solve
+
+| Ill of democracy | Tool that heals it |
+|---|---|
+| Democratic deficit (no power between elections) | RIC, referendum, participatory budgeting |
+| Capture by elites | Sortition (you can't "capture" a randomly drawn citizen), citizens' conventions |
+| Short-termism (elected who postpone) | Citizens' conventions (settling the "impossible" questions: climate, abortion) |
+| Irresponsibility (unremovable elected) | Recall referendum |
+
+And above all, these tools do something representative democracy no longer does: they **make power ordinary**. A randomly drawn citizen who deliberates, votes, and sees their decision applied, is no longer an "administered subject": they are an **actor**. It is the difference between democracy as **spectacle** (we vote every four years) and democracy as **practice** (we decide, constantly, together).
+
+## The communist strategy: the democracy of equals
+
+For a materialist program, these tools are not reformist gadgets: they are **levers for de-appropriating power**.
+
+**1. Sortition to break the political class.** Exit the monopoly of professional elected officials: assemblies drawn by lot, **binding** (not consultative), on the great questions (climate, taxation, constitution).
+
+**2. The RIC to reclaim legislative initiative.** The power to propose and repeal laws by petition - while **protecting it from money** (banning private-interest campaign funding, caps, transparency).
+
+**3. The recall referendum for accountability.** Elected officials revocable - like any worker who fails to do their job.
+
+**4. Generalized participatory budgeting.** Citizens deciding directly on public investment - in Porto Alegre, that is what pulled poor neighbourhoods out of neglect.
+
+**5. Democracy at work.** Extend democracy where it is most absent: in the enterprise, the hospital, the school. Political democracy without economic democracy is an empty shell.
+
+The lesson from Athens to Porto Alegre is the same: **democracy is not an event that happens every four years. It is a capacity one exercises, or loses.** Neoliberalism confiscated this capacity by reducing it to a ballot. Taking it back - through sortition, initiative, referendum, participatory budgeting - is taking power back, concretely, here and now.
+
+## Explore in the simulator
+
+The "democracy" module of our simulator models participatory budgeting and democratic planning: what a city becomes whose inhabitants decide directly. Activate it and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> You haven't finished voting when you drop your ballot. You've finished voting when you've given power back.
+
+---
+
+**Sources**: Irish Citizens' Assembly (2016-2018, Eighth Amendment → 2018 referendum at 66%) · *Citizens' Convention for Climate* (France, 2019-2020, 150 citizens, 149 proposals) · Fishkin, *When the People Speak* (deliberative polls) · *Citizen Legislators: Citizens on Top and Experts on Tap* (Perspectives on Politics) · *Beyond the ballot box: coupling citizens' assemblies and parliaments in Ireland and France* (Parliamentary Affairs) · Athens (Boule by lot, ostracism) · Switzerland (popular initiative, 100,000 signatures) · California (initiative, referendum, recall: Constitution Art. II) · Porto Alegre, *Orçamento Participativo* (1989+, 2,700+ governments) · Iceland, participatory constitution (2011) · *Citizens' initiative referendum (France)* (Wikipedia) · Habermas, *Between Facts and Norms* (1992). `,
+  },
+
+  {
+    id: "programme-montreal-politique-socialisme-municipal",
+    title: "Un programme pour Montréal : reprendre la ville au marché, service par service",
+    titleEn: "A program for Montreal: taking the city back from the market, service by service",
+    excerpt: "Onze piliers, un seul principe : dé-marchandiser et démocratiser. Logement, transports, services publics, santé, soin, éducation, alimentation, écologie, travail, démocratie, justice - voici le programme politique que ce blog, note après note, s'est employé à bâtir. Concret, finançable, et assemblé.",
+    excerptEn: "Eleven pillars, one principle: decommodify and democratize. Housing, transit, public services, health, care, education, food, ecology, work, democracy, justice - here is the political program this blog has been building, note after note. Concrete, fundable, and assembled.",
+    date: "2026-10-01",
+    category: "Philosophie politique",
+    slug: "programme-montreal-politique-socialisme-municipal",
+    content: `Depuis le début, ce blog annonce son projet : non pas seulement critiquer le capitalisme, mais **« bâtir les prémisses d'un programme politique »** - un programme que des organisations, et surtout Montréal, pourraient reprendre. Cette note est cette prémisses : non plus des diagnostics séparés, mais **un programme, assemblé**.
+
+Chaque mesure ci-dessous est concrète, finançable, et déjà détaillée dans une note dédiée (lien vers chaque note). Le principe qui les unit tient en deux mots : **dé-marchandiser** et **démocratiser**. Sortir la vie du marché, et remettre le pouvoir aux gens.
+
+## 1. Le logement : un droit, pas un placement
+
+**Le problème** : 25 000 logements vacants à Montréal, des loyers en hausse de 70 % en dix ans, des évictions et des spéculateurs. (Voir [la note logement](/blog/mythes-logement-abordable-montreal).)
+
+**Le programme** :
+- **Plafonner les loyers** et interdire les hausses entre locataires.
+- **Taxer lourdement les logements vacants** pour les remettre sur le marché.
+- **Exproprier les spéculateurs** (fonds immobiliers, REIT) et transférer leurs immeubles à des **fiducies foncières communautaires** - la propriété collective, pas le profit.
+- **Construire massivement du logement social et coopératif**, à l'échelle de la ville, hors du marché.
+- **Interdire les évictions** sans relogement équivalent.
+
+## 2. Les transports : la ville pour les gens, pas pour les autos
+
+**Le problème** : la dépendance à l'auto, les bouchons, et un réseau de transport en commun sous-financé - voire privatisé (le REM). (Voir [la note ville vivable](/blog/ville-vivable-design-urbain-capitalisme).)
+
+**Le programme** :
+- **Transports en commun gratuits** (le modèle de Dunkerque : +85 % d'achalandage).
+- **Municipaliser et développer** le réseau (métro, tramways, bus), en sortant du modèle PPP.
+- **Réseau cyclable quatre saisons** et piétonnisation des artères.
+- **Contre l'étalement** : densifier autour des transports, pas autour des autoroutes.
+
+## 3. Les services publics : les reprendre, pas les privatiser
+
+**Le problème** : on affame les services publics pour les vendre - la stratégie « affamer la bête ». (Voir [la note sur le délabrement programmé](/blog/pauperisation-services-publics-delabrement-programme-neoliberalisme).)
+
+**Le programme** :
+- **Dé-privatiser** : reprendre en régie publique ce qui a été vendu ou sous-traité (eau, déneigement, collecte, énergie).
+- **Interdire les PPP** et les contrats de 30 ans.
+- **Budget indexé sur les besoins**, pas sur les surplus.
+- **Fonction publique revalorisée**, sortie de la « gestion par la performance ».
+
+## 4. La santé et le soin : du berceau à la tombe, un droit
+
+**Le problème** : un système affamé, des listes d'attente, et un soin (enfance, aînés) marchandisé. (Voir [la note santé](/blog/capitalisme-sante-systeme-medical), [la parentalité](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin) et [le grand âge](/blog/grand-age-marchandisation-soin-aines-neoliberalisme).)
+
+**Le programme** :
+- **Embauche massive** dans la santé et le soin, sortie de la pénurie organisée.
+- **Crèches publiques et gratuites**, et un **congé parental partagé et obligatoire** pour les deux parents.
+- **Maisons de retraite publiques**, et interdiction du profit dans le soin des aîné·es.
+- **Soin à domicile autogéré** (le modèle néerlandais Buurtzorg).
+
+## 5. L'éducation : libérer l'école du marché
+
+**Le problème** : une école-usine qui formate les enfants pour le salariat. (Voir [la note école-machine](/blog/ecole-machine-neoliberalisme-formatage-enfance).)
+
+**Le programme** :
+- **Fin de la compétition et des notes standardisées** ; pédagogies coopératives (Freinet, Montessori).
+- **Temps libre et jeu** restitués aux enfants.
+- **Autogestion scolaire** : les élèves décident, avec les adultes.
+- **École gratuite, mixte, sans filières précoces**, qui compense les inégalités de naissance.
+
+## 6. La souveraineté alimentaire : manger n'est pas un monopole
+
+**Le problème** : trois chaînes d'épicerie contrôlent 63 % du marché, et le Canada importe la moitié de sa nourriture. (Voir [le simulateur v4](/blog/simulateur-v4-redistribution-quebec-canada).)
+
+**Le programme** :
+- **Marchés publics et épiceries coopératives** de quartier.
+- **Agriculture urbaine** et fiducies foncières agricoles (terres sorties de la spéculation).
+- **Circuits courts** : relier les producteur·rice·s locaux aux cantines publiques (écoles, hôpitaux).
+- **Contre l'accaparement de l'eau** par l'agro-industrie (pas de méga-bassines - voir [la note fausses solutions](/blog/fausses-solutions-verdissage-capitalisme-vert)).
+
+## 7. L'écologie : planifier, pas compenser
+
+**Le problème** : le capitalisme vend de fausses solutions (crédits carbone) au lieu de s'attaquer aux causes. (Voir [la note fausses solutions](/blog/fausses-solutions-verdissage-capitalisme-vert).)
+
+**Le programme** :
+- **Sortie réelle des fossiles** : rénovation massive des bâtiments, énergie 100 % publique (Hydro-Québec élargi), transports décarbonés.
+- **Zéro crédit carbone, zéro compensation** : on réduit, on ne compense pas.
+- **Reconnaître les droits de la nature** (modèle équatorien), et le fleuve comme personne juridique.
+
+## 8. Le travail et le revenu : la sécurité pour toutes et tous
+
+**Le problème** : la précarité, la peur d'être viré·e du jour au lendemain, et des salaires qui ne suivent pas. (Voir [la note syndicalisme](/blog/syndicalisme-histoire-mythes-strategies-gauche) et [l'enfer de la restauration](/blog/enfer-restauration-exploitation-capitalisme-travailleurs).)
+
+**Le programme** :
+- **Salaire à vie (CSGU)** : un revenu inconditionnel qui découple la survie de l'emploi.
+- **Salaire décent** pour toutes et tous (23 $/h, puis plus).
+- **Soutien aux coopératives** (modèle Mondragon) et à l'autogestion.
+- **Réduction du temps de travail** (32 h) - pour avoir le temps de vivre, d'aimer, de s'organiser.
+
+## 9. La démocratie : rendre le pouvoir aux gens
+
+**Le problème** : une démocratie réduite à un bulletin de vote tous les quatre ans. (Voir [la note démocratie directe](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).)
+
+**Le programme** :
+- **Budget participatif** généralisé : les habitant·e·s décident des investissements.
+- **Conventions citoyennes tirées au sort, contraignantes**, sur les grandes questions.
+- **Référendum d'initiative citoyenne (RIC)** et **référendum révocatoire**.
+- **Démocratie au travail** : les travailleur·euse·s décident dans leurs entreprises.
+
+## 10. La justice : réparer, pas punir
+
+**Le problème** : un système carcéral coûteux et inefficace, et une police qui gère des crises sociales. (Voir [la note justice réparatrice](/blog/justice-reparatrice-prisons-alternatives-couts-prevention).)
+
+**Le programme** :
+- **Justice réparatrice** au lieu de la prison (moins chère, moins de récidive).
+- **Équipes civiles de crise** (modèle CAHOOTS) pour la santé mentale et l'itinérance.
+- **Décriminalisation** des drogues et du travail du sexe.
+- **Housing First** : le logement d'abord, la répression jamais.
+
+## 11. Le financement : l'argent existe, il est ailleurs
+
+**Le problème** : « on n'a pas les moyens » - alors que le top 1 % détient 24 % de la richesse. (Voir [la note inégalités](/blog/simulateur-redistribution-quebec-canada-2026).)
+
+**Le programme** :
+- **Impôt sur la fortune** (IRP) et **taxe sur les transactions financières**.
+- **Fin de l'évasion fiscale** et des paradis fiscaux.
+- **Réappropriation des richesses privatisées** (voir [la note sur les communs](/blog/enclosure-communs-vol-revente-legislation)).
+- **Remise de dettes** (étudiantes, médicales, de logement) - le jubilé moderne.
+
+## Ce qui unit tout cela
+
+Ces onze piliers ne sont pas onze réformes isolées. Ils forment **un seul système**, qui tient en deux principes :
+
+1. **Dé-marchandiser** : le logement, la santé, l'éducation, le soin, l'alimentation, l'énergie et la terre ne sont pas des marchandises - ce sont des droits, gérés collectivement.
+2. **Démocratiser** : ces droits ne sont pas administrés par une bureaucratie, mais **décidés** par celles et ceux qui les vivent - les habitant·e·s, les travailleur·euse·s, les usager·ère·s.
+
+C'est ce que les notes de ce blog, prises une à une, démontrent chacune à leur façon. Assemblé, c'est un **programme** : la ville reprise au marché, service par service, et rendue à celles et ceux qui y vivent.
+
+## Explorez dans le simulateur
+
+Notre simulateur modélise la plupart de ces leviers : salaire à vie, impôt sur la fortune, nationalisations, budget participatif, justice réparatrice. Activez-les et voyez Montréal - ou n'importe quelle ville - gouvernée par ce programme.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> On ne demande pas la permission de reprendre la ville. On la reprend - service par service, quartier par quartier.
+
+---
+
+**Ce programme synthétise les notes du blog** : logement, ville, services publics, santé, soin, éducation, alimentation, écologie, travail, démocratie, justice, financement. Chaque mesure renvoie à sa note détaillée (liens ci-dessus). La posture reste la même : véridique et objective sur les faits, explicitement marxiste, matérialiste, anti-impérialiste et décoloniale. `,
+    contentEn: `From the start, this blog has announced its project: not only to critique capitalism, but to **"build the premises of a political program"** - a program that organizations, and especially Montreal, could take up. This note is those premises: no longer separate diagnoses, but **a program, assembled**.
+
+Every measure below is concrete, fundable, and already detailed in a dedicated note (link to each note). The principle uniting them fits in two words: **decommodify** and **democratize**. Take life out of the market, and give power back to the people.
+
+## 1. Housing: a right, not an investment
+
+**The problem**: 25,000 vacant homes in Montreal, rents up 70% in ten years, evictions, and speculators. (See [the housing note](/blog/mythes-logement-abordable-montreal).)
+
+**The program**:
+- **Cap rents** and ban increases between tenants.
+- **Heavily tax vacant homes** to return them to the market.
+- **Expropriate speculators** (property funds, REITs) and transfer their buildings to **community land trusts** - collective property, not profit.
+- **Build social and cooperative housing massively**, at the scale of the city, outside the market.
+- **Ban evictions** without equivalent rehousing.
+
+## 2. Transit: the city for people, not cars
+
+**The problem**: car dependence, congestion, and an underfunded - even privatized - transit network (the REM). (See [the livable-city note](/blog/ville-vivable-design-urbain-capitalisme).)
+
+**The program**:
+- **Free public transit** (the Dunkirk model: +85% ridership).
+- **Municipalize and develop** the network (metro, trams, buses), exiting the PPP model.
+- **Four-season cycling network** and pedestrianization of arteries.
+- **Against sprawl**: densify around transit, not around highways.
+
+## 3. Public services: take them back, don't privatize them
+
+**The problem**: public services are starved to be sold - the "starve the beast" strategy. (See [the deliberate-decay note](/blog/pauperisation-services-publics-delabrement-programme-neoliberalisme).)
+
+**The program**:
+- **De-privatize**: take back under public control what was sold or subcontracted (water, snow removal, collection, energy).
+- **Ban PPPs** and 30-year contracts.
+- **Budget indexed to needs**, not surpluses.
+- **A valued civil service**, out of "performance management".
+
+## 4. Health and care: from cradle to grave, a right
+
+**The problem**: a starved system, waiting lists, and commodified care (childhood, elders). (See [the health note](/blog/capitalisme-sante-systeme-medical), [parenthood](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin) and [old age](/blog/grand-age-marchandisation-soin-aines-neoliberalisme).)
+
+**The program**:
+- **Massive hiring** in health and care, exiting organized scarcity.
+- **Free public daycare**, and **shared, compulsory parental leave** for both parents.
+- **Public nursing homes**, and a ban on profit in eldercare.
+- **Self-managed home care** (the Dutch Buurtzorg model).
+
+## 5. Education: free school from the market
+
+**The problem**: a factory-school that formats children for wage labour. (See [the school-machine note](/blog/ecole-machine-neoliberalisme-formatage-enfance).)
+
+**The program**:
+- **An end to competition and standardized grades**; cooperative pedagogies (Freinet, Montessori).
+- **Free time and play** restored to children.
+- **School self-management**: pupils decide, with adults.
+- **A free, mixed school, without early tracking**, that compensates for birth inequalities.
+
+## 6. Food sovereignty: eating is not a monopoly
+
+**The problem**: three grocery chains control 63% of the market, and Canada imports half its food. (See [simulator v4](/blog/simulateur-v4-redistribution-quebec-canada).)
+
+**The program**:
+- **Public markets and neighbourhood cooperative groceries**.
+- **Urban agriculture** and farmland trusts (land out of speculation).
+- **Short supply chains**: link local producers to public canteens (schools, hospitals).
+- **Against water grabbing by agro-industry** (no mega-basins - see [the false-solutions note](/blog/fausses-solutions-verdissage-capitalisme-vert)).
+
+## 7. Ecology: plan, don't offset
+
+**The problem**: capitalism sells false solutions (carbon credits) instead of attacking causes. (See [the false-solutions note](/blog/fausses-solutions-verdissage-capitalisme-vert).)
+
+**The program**:
+- **A real fossil-fuel phase-out**: massive building retrofit, 100% public energy (expanded Hydro-Quebec), decarbonized transit.
+- **Zero carbon credits, zero offsetting**: we reduce, we don't offset.
+- **Recognize the rights of nature** (the Ecuadorian model), and the river as a legal person.
+
+## 8. Work and income: security for everyone
+
+**The problem**: precarity, the fear of being fired overnight, wages that don't keep up. (See [the union note](/blog/syndicalisme-histoire-mythes-strategies-gauche) and [the restaurant note](/blog/enfer-restauration-exploitation-capitalisme-travailleurs).)
+
+**The program**:
+- **A lifetime wage (CSGU)**: an unconditional income decoupling survival from employment.
+- **A living wage for all** (23$/h, then more).
+- **Support for cooperatives** (the Mondragon model) and self-management.
+- **Reduced working time** (32h) - to have time to live, to love, to organize.
+
+## 9. Democracy: give power back to the people
+
+**The problem**: a democracy reduced to a ballot every four years. (See [the direct-democracy note](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).)
+
+**The program**:
+- **Generalized participatory budgeting**: inhabitants decide on investment.
+- **Binding citizens' conventions drawn by lot**, on the great questions.
+- **Citizens' initiative referendum (RIC)** and **recall referendum**.
+- **Democracy at work**: workers decide in their enterprises.
+
+## 10. Justice: repair, don't punish
+
+**The problem**: a costly, ineffective carceral system, and a police managing social crises. (See [the restorative-justice note](/blog/justice-reparatrice-prisons-alternatives-couts-prevention).)
+
+**The program**:
+- **Restorative justice** instead of prison (cheaper, less recidivism).
+- **Civilian crisis teams** (the CAHOOTS model) for mental health and homelessness.
+- **Decriminalization** of drugs and sex work.
+- **Housing First**: housing first, repression never.
+
+## 11. Funding: the money exists, it's elsewhere
+
+**The problem**: "we can't afford it" - while the top 1% holds 24% of the wealth. (See [the inequality note](/blog/simulateur-redistribution-quebec-canada-2026).)
+
+**The program**:
+- **A wealth tax (IRP)** and a **financial-transactions tax**.
+- **An end to tax evasion** and tax havens.
+- **Reappropriation of privatized wealth** (see [the commons note](/blog/enclosure-communs-vol-revente-legislation)).
+- **Debt remission** (student, medical, housing) - the modern jubilee.
+
+## What unites all of this
+
+These eleven pillars are not eleven isolated reforms. They form **one system**, which fits in two principles:
+
+1. **Decommodify**: housing, health, education, care, food, energy, and land are not commodities - they are rights, managed collectively.
+2. **Democratize**: these rights are not administered by a bureaucracy, but **decided** by those who live them - inhabitants, workers, users.
+
+This is what the notes of this blog, taken one by one, each demonstrate in their own way. Assembled, it is a **program**: the city taken back from the market, service by service, and returned to those who live in it.
+
+## Explore in the simulator
+
+Our simulator models most of these levers: lifetime wage, wealth tax, nationalizations, participatory budgeting, restorative justice. Activate them and see Montreal - or any city - governed by this program.
+
+👉 **[Open the simulator](/simulator)**
+
+> You don't ask permission to take back the city. You take it back - service by service, neighbourhood by neighbourhood.
+
+---
+
+**This program synthesizes the blog's notes**: housing, city, public services, health, care, education, food, ecology, work, democracy, justice, funding. Each measure points to its detailed note (links above). The stance remains the same: truthful and objective on the facts, explicitly Marxist, materialist, anti-imperialist, and decolonial. `,
+  },
 ];
 
 const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(

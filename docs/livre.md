@@ -75,14 +75,15 @@ Les conditions matérielles de la vie.
 | 25 | `mythes-logement-abordable-montreal` | Le logement |
 | 26 | `ville-vivable-design-urbain-capitalisme` | La ville |
 
-## Partie VI - La justice et la redistribution
+## Partie VI - La justice, la démocratie et la redistribution
 
-Vers la sortie : justice et partage.
+Vers la sortie : justice, partage et pouvoir.
 
 | # | Note (slug) | Angle |
 |---|---|---|
 | 27 | `justice-reparatrice-prisons-alternatives-couts-prevention` | La justice réparatrice |
 | 28 | `tarte-allegorie-accaparement-redistribution` | L'allégorie de la redistribution |
+| 29 | `democratie-directe-deliberative-conventions-citoyennes-ric` | La démocratie directe et délibérative |
 
 ## Partie VII - L'outil : le simulateur
 
@@ -90,8 +91,16 @@ La démonstration par l'expérience.
 
 | # | Note (slug) | Rôle |
 |---|---|---|
-| 29 | `simulateur-redistribution-quebec-canada-2026` | Le simulateur de redistribution |
-| 30 | `simulateur-v4-redistribution-quebec-canada` | Le simulateur v4 |
+| 30 | `simulateur-redistribution-quebec-canada-2026` | Le simulateur de redistribution |
+| 31 | `simulateur-v4-redistribution-quebec-canada` | Le simulateur v4 |
+
+## Partie VIII - Le programme (clôture)
+
+La synthèse : tout ce qui précède, assemblé.
+
+| # | Note (slug) | Rôle |
+|---|---|---|
+| 32 | `programme-montreal-politique-socialisme-municipal` | Un programme pour Montréal : onze piliers, dé-marchandiser et démocratiser |
 
 ## Annexes
 
@@ -128,4 +137,6 @@ Trois propositions, de la plus « programmatique » à la plus « évocatrice »
 
 ## Chapitres à écrire (gaps)
 
-Le livre contient les **stratégies** (chaque note se clôt sur une section « stratégie communiste ») et des exemples montréalais ponctuels (logement, urbanisme, élections, simulateur Québec/Canada). En revanche, il ne contient **pas encore** de synthèse programmatique consolidée : un chapitre « **Un programme pour Montréal** » qui assemblerait, en une plateforme cohérente, l'ensemble des stratégies dispersées (logement, transports, services publics, souveraineté alimentaire, soin, démocratie) pour en faire un programme politique centré sur Montréal/Québec, à l'image du projet énoncé dans la note de position éditoriale. C'est le chapitre de clôture naturel du livre - à rédiger.
+Le livre contient désormais les **stratégies** (chaque note se clôt sur une section « stratégie communiste ») et la **synthèse programmatique** (« Un programme pour Montréal », Partie VIII). Les gaps restants sont ponctuels :
+- Les notes **électorales** (annexe) pourraient être fondues en un chapitre « dossiers » actualisé.
+- La note « Le dollar d'exposition » (méthode d'écriture) reste en annexe.
