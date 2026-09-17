@@ -15612,6 +15612,141 @@ The "education" module and voting from birth, in our simulator, model a society 
 
 **Sources**: Young-Bruehl, *Childism: Confronting Prejudice Against Children* (2011) · Flasher, *Adultism* (1978) · Ellen Key, *The Century of the Child* (1900) · UN Convention on the Rights of the Child (1989, the most ratified treaty) · Postman, *The Disappearance of Childhood* (1982) · UNICEF, *Should children vote?* · Demeny, *Pronatalist Policies* (1986, proxy voting) · Firestone, *The Dialectic of Sex* (1970, the liberation of children). `,
   },
+
+  {
+    id: "bataille-non-votants-gauche-campagne-terrain",
+    title: "La gauche doit aller vers les gens : la bataille des non-votants",
+    titleEn: "The left must go to the people: the battle of the non-voters",
+    excerpt: "Le plus grand « parti » de chaque élection, ce sont les abstentionnistes : les jeunes, les pauvres, les locataires, les racisés. Or, un socialiste a gagné New York en frappant à un million de portes. Voici pourquoi on ne courtise que les électeurs, pourquoi c'est une impasse, et comment la gauche peut gagner en allant vers les gens.",
+    excerptEn: "The biggest 'party' of every election is the abstainers: the young, the poor, renters, racialized people. Yet a socialist won New York by knocking on a million doors. Here is why we only court voters, why it is a dead end, and how the left can win by going to the people.",
+    date: "2026-11-01",
+    category: "Démocratie & Société",
+    slug: "bataille-non-votants-gauche-campagne-terrain",
+    content: `Dans presque toutes les élections, le plus grand « parti » n'est pas celui qui gagne : ce sont les **abstentionnistes**. Aux États-Unis, une personne sur trois qui pouvait voter ne vote pas - et ces non-votants sont massivement les **jeunes, les pauvres, les locataires, les racisés, les immigrés**. Or, en 2025, un socialiste a gagné New York en frappant à **un million de portes**. Cette note pose le problème, ses causes et ses conséquences, et dit à la gauche une chose simple : **il faut aller vers les gens.** Elle complète [notre note sur le droit de vote](/blog/droit-de-vote-suffrage-immigration-vote-naissance) et [notre note sur le vote obligatoire](/blog/droit-de-vote-suffrage-immigration-vote-naissance).
+
+## Le problème : on ne courtise que celles et ceux qui votent déjà
+
+Les partis modernes ne cherchent presque plus à **convaincre** : ils cherchent à **mobiliser** leurs électeurs déjà acquis. Les consultants, armés de données, ciblent les « électeurs probables » - celles et ceux qui votent déjà - et **ignorent les abstentionnistes**, jugés trop coûteux à convaincre.
+
+C'est rationnel, à court terme. Mais c'est une **trahison de la démocratie**, et une **impasse stratégique** :
+
+- **Qui vote ?** Les données (400 millions de bulletins analysés, PLOS One) sont écrasantes : votent surtout les **45-64 ans**, les **diplômé·e·s**, les **propriétaires**, les **riches**, les **Blancs** - le fameux profil « WEIRD » (occidental, éduqué, industrialisé, riche, démocratique). Les jeunes, les pauvres, les locataires, les racisé·e·s, les immigré·e·s votent **beaucoup moins**.
+- **Conséquence** : les politiques servent celles et ceux qui votent. On construit des politiques pour les retraité·e·s propriétaires, pas pour les jeunes locataires. Et le cercle vicieux se referme : les non-votants, ignorés, se sentent encore plus exclus - et votent encore moins.
+
+Laisser gagner le statu quo, c'est **laisser gagner les dominants** - et la gauche, en courant après les « électeurs probables », court après le centre, s'éloigne de sa base, et **perd**.
+
+## La preuve scientifique : la conversation profonde marche, le reste ne sert à rien
+
+Il y a une découverte récente, et elle est décisive. Une méta-analyse de **49 expériences de terrain** (Kalla & Broockman, 2018) a montré que le **contact de campagne classique** - publicités, appels robotisés, brefs coups de porte - a un effet **quasi nul** en élection générale. Traduction : l'argent dépensé en pubs et en sondages ne convainc personne.
+
+Mais il y a une exception, et elle change tout : le **deep canvassing** (« porte-à-porte profond »). Broockman & Kalla ont montré qu'une **conversation longue, empathique et sans jugement** - où l'on écoute la personne, où l'on échange des récits, sans la sermonner - **change durablement les opinions** (sur l'immigration, sur les préjugés), pendant des mois. La différence entre le contact superficiel (effet zéro) et la conversation profonde (effet durable) est la **clé** de tout.
+
+Autrement dit : **ce n'est pas « frapper aux portes » qui marche. C'est écouter, vraiment, et parler d'égal à égal.** La gauche a, depuis toujours, cette arme - et elle l'a abandonnée pour des sondages.
+
+## Ce que fait la gauche qui gagne
+
+**Zohran Mamdani, New York.** En 2025, ce socialiste du DSA (Socialistes démocrates d'Amérique) a battu l'establishment démocrate (Andrew Cuomo) à la primaire de New York. Comment ? **Un million de portes frappées, 104 000 bénévoles**, une campagne « joyeuse » centrée sur la crise du logement, et une règle posée dès le début : « le terrain est la colonne vertébrale de la campagne ». Sa campagne n'a pas seulement gagné une élection : elle a **construit des capacités** - des milliers de nouveaux militant·e·s, des compétences, des réseaux de quartier - qui resteront, victoire ou défaite.
+
+**La France insoumise.** Mélenchon et LFI ont bâti leurs succès sur le **porte-à-porte** et les « caravanes populaires » : aller dans les quartiers populaires, les zones rurales, les marchés - là où les abstentionnistes vivent - et y **parler**, pas y distribuer des tracts. La « campagne populaire » n'est pas un slogan : c'est une méthode.
+
+**Bernie Sanders, AOC, le PT brésilien.** Même leçon partout : les victoires de la gauche viennent de la **mobilisation des abstentionnistes** - les millions de personnes que la politique officielle ignore - par un travail de terrain **soutenu**, pas par la publicité.
+
+## Les stratégies : aller vers les gens, concrètement
+
+**1. Le deep canvassing, pas la pub.** Des conversations longues, empathiques, sans jugement - au porte-à-porte, au téléphone, sur les marchés. C'est la seule forme de contact dont la science démontre l'effet. (Voir plus haut.)
+
+**2. Cibler les non-votants, pas les « électeurs probables ».** Aller chercher les jeunes, les pauvres, les locataires, les racisé·e·s, les immigré·e·s - celles et ceux que personne ne courtise, et qui sont pourtant la **majorité**. C'est là que se gagnent les élections - et que se reconstruit la démocratie.
+
+**3. Aller où sont les gens, pas où sont les pubs.** Les marchés, les cages d'escalier, les salles d'attente, les arrêts de bus, les usines, les fêtes de quartier. La politique ne se fait pas dans les studios : elle se fait **sur le terrain**.
+
+**4. Une présence permanente, pas seulement électorale.** La gauche ne doit pas apparaître trois semaines avant le scrutin et disparaître après. Le travail de terrain est **continu** : on organise les quartiers, on écoute, on aide - et l'on gagne la confiance, qui se convertit en votes.
+
+**5. Organiser, pas seulement convaincre.** La campagne doit **construire** : des comités de quartier, des militant·e·s, des compétences, des réseaux - comme Mamdani. Une campagne qui ne construit rien ne laisse rien derrière elle.
+
+**6. Écouter d'abord, parler ensuite.** Le deep canvassing commence par l'écoute : quelles sont les vraies douleurs des gens ? Le loyer, la santé, le travail. On ne convainc pas en sermonner ; on convainc en **reconnaître**.
+
+**7. La colère et l'espoir, pas la résignation.** Aux non-votants, la gauche doit dire la vérité : « vous n'êtes pas apathiques, vous êtes **abandonné·e·s**. » Et offrir, non pas un candidat, mais un **mouvement**.
+
+## L'exhortation
+
+La gauche a une tentation mortelle : croire qu'elle gagnera en lissant son message, en courtisant le centre, en imitant la droite, en dépensant en publicité. C'est faux, et la science le dit. **Ce qui gagne, c'est le terrain. Ce qui gagne, c'est d'aller vers les gens, de les écouter, de leur parler d'égal à égal, et de les organiser.**
+
+Les abstentionnistes ne sont pas « apathiques » : iels attendent qu'on vienne enfin leur parler, au lieu de les sonder. La gauche qui les ignore perd. La gauche qui va vers elleux gagne - et, surtout, **reconstruit la démocratie** là où elle est le plus malade : chez celles et ceux qui n'y croient plus.
+
+## Explorez dans le simulateur
+
+Notre simulateur électoral modélise l'impact de la **mobilisation des non-votants** sur le résultat. Activez ce levier et observez ce que change une gauche qui va vers les gens.
+
+👉 **[Accéder au simulateur](/simulateur-electoral)**
+
+> On ne gagne pas une élection en sondant les convaincus. On la gagne en allant parler aux abandonné·e·s.
+
+---
+
+**Sources** : *How DSA Built Zohran Mamdani's Electoral Machine* (The Nation) · AP, *How Zohran Mamdani's 'joyous' ground game toppled Cuomo* (1 million de portes, 104 000 bénévoles) · Broockman & Kalla, *Durably reducing transphobia / exclusionary attitudes* (2016, 2019) · Kalla & Broockman, *The Minimal Persuasive Effects of Campaign Contact* (APSR, 2018, 49 expériences) · People's Action, *Deep Canvass Political Persuasion Experiment* (2020) · PLOS One, *400 million voting records* (disparités de participation) · Pew, *Voter turnout 2020-2024* · Knight Foundation, *The Untold Story of American Non-Voters* · LFI, *caravanes populaires et porte-à-porte*. `,
+    contentEn: `In almost every election, the biggest "party" is not the one that wins: it is the **abstainers**. In the United States, one in three people who could vote does not vote - and these non-voters are overwhelmingly the **young, the poor, renters, racialized people, immigrants**. Yet in 2025, a socialist won New York by knocking on **one million doors**. This note poses the problem, its causes and consequences, and tells the left one simple thing: **you must go to the people.** It completes [our note on the right to vote](/blog/droit-de-vote-suffrage-immigration-vote-naissance).
+
+## The problem: we only court those who already vote
+
+Modern parties almost no longer try to **persuade**: they try to **mobilize** their already-won voters. Consultants, armed with data, target "likely voters" - those who already vote - and **ignore abstainers**, deemed too costly to convince.
+
+It is rational, in the short term. But it is a **betrayal of democracy**, and a **strategic dead end**:
+
+- **Who votes?** The data (400 million ballots analyzed, PLOS One) are crushing: the ones who vote are mostly the **45-64 year-olds**, the **college-educated**, **homeowners**, the **rich**, **whites** - the famous "WEIRD" profile. The young, the poor, renters, racialized people, immigrants vote **far less**.
+- **Consequence**: policies serve those who vote. We build policies for retired homeowners, not for young renters. And the vicious circle closes: ignored non-voters feel even more excluded - and vote even less.
+
+Letting the status quo win means **letting the dominant win** - and the left, chasing "likely voters", chases the centre, drifts from its base, and **loses**.
+
+## The scientific proof: deep conversation works, the rest does nothing
+
+There is a recent discovery, and it is decisive. A meta-analysis of **49 field experiments** (Kalla & Broockman, 2018) showed that **classic campaign contact** - ads, robocalls, brief door knocks - has a **near-zero effect** in general elections. Translation: money spent on ads and polls convinces no one.
+
+But there is an exception, and it changes everything: **deep canvassing**. Broockman & Kalla showed that a **long, empathetic, non-judgmental conversation** - where you listen, exchange stories, without lecturing - **durably changes opinions** (on immigration, on prejudice), for months. The difference between shallow contact (zero effect) and deep conversation (durable effect) is the **key** to everything.
+
+In other words: **it is not "knocking on doors" that works. It is listening, truly, and speaking as equals.** The left has always had this weapon - and abandoned it for polls.
+
+## What the winning left does
+
+**Zohran Mamdani, New York.** In 2025, this socialist of the DSA (Democratic Socialists of America) beat the Democratic establishment (Andrew Cuomo) in New York's primary. How? **One million doors knocked, 104,000 volunteers**, a "joyous" campaign centered on the housing crisis, and a rule set from the start: "the ground game is the backbone of the campaign." His campaign did not only win an election: it **built capacity** - thousands of new activists, skills, neighbourhood networks - that will remain, win or lose.
+
+**La France insoumise.** Mélenchon and LFI built their successes on **door-to-door** and the "popular caravans": going into working-class neighbourhoods, rural areas, markets - where abstainers live - and **talking** there, not handing out flyers. The "popular campaign" is not a slogan: it is a method.
+
+**Bernie Sanders, AOC, Brazil's PT.** The same lesson everywhere: the left's victories come from **mobilizing abstainers** - the millions official politics ignores - through **sustained** field work, not advertising.
+
+## The strategies: going to the people, concretely
+
+**1. Deep canvassing, not ads.** Long, empathetic, non-judgmental conversations - door-to-door, on the phone, at markets. It is the only form of contact whose effect science demonstrates. (See above.)
+
+**2. Target non-voters, not "likely voters".** Go get the young, the poor, renters, racialized people, immigrants - those no one courts, who are yet the **majority**. That is where elections are won - and where democracy is rebuilt.
+
+**3. Go where people are, not where ads are.** Markets, stairwells, waiting rooms, bus stops, factories, neighbourhood parties. Politics is not made in studios: it is made **on the ground**.
+
+**4. A permanent presence, not only electoral.** The left must not appear three weeks before the vote and vanish after. Field work is **continuous**: you organize neighbourhoods, you listen, you help - and you win the trust that converts into votes.
+
+**5. Organize, not just convince.** The campaign must **build**: neighbourhood committees, activists, skills, networks - like Mamdani. A campaign that builds nothing leaves nothing behind.
+
+**6. Listen first, speak after.** Deep canvassing begins with listening: what are people's real pains? Rent, health, work. One does not convince by lecturing; one convinces by **recognizing**.
+
+**7. Anger and hope, not resignation.** To non-voters, the left must tell the truth: "you are not apathetic, you are **abandoned**." And offer, not a candidate, but a **movement**.
+
+## The exhortation
+
+The left has a mortal temptation: to believe it will win by smoothing its message, courting the centre, imitating the right, spending on advertising. It is false, and science says so. **What wins is the ground. What wins is going to people, listening to them, speaking to them as equals, and organizing them.**
+
+Abstainers are not "apathetic": they are waiting for someone to finally come talk to them, instead of polling them. The left that ignores them loses. The left that goes to them wins - and, above all, **rebuilds democracy** where it is sickest: among those who no longer believe in it.
+
+## Explore in the simulator
+
+Our electoral simulator models the impact of **mobilizing non-voters** on the result. Activate this lever and see what a left that goes to the people changes.
+
+👉 **[Open the simulator](/simulateur-electoral)**
+
+> You don't win an election by polling the convinced. You win it by going to talk to the abandoned.
+
+---
+
+**Sources**: *How DSA Built Zohran Mamdani's Electoral Machine* (The Nation) · AP, *How Zohran Mamdani's 'joyous' ground game toppled Cuomo* (1 million doors, 104,000 volunteers) · Broockman & Kalla, *Durably reducing transphobia / exclusionary attitudes* (2016, 2019) · Kalla & Broockman, *The Minimal Persuasive Effects of Campaign Contact* (APSR, 2018, 49 experiments) · People's Action, *Deep Canvass Political Persuasion Experiment* (2020) · PLOS One, *400 million voting records* (turnout disparities) · Pew, *Voter turnout 2020-2024* · Knight Foundation, *The Untold Story of American Non-Voters* · LFI, *popular caravans and door-to-door*. `,
+  },
 ];
 
 const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(
