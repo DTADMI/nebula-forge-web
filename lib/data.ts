@@ -10613,7 +10613,7 @@ The "democracy" module of our simulator models participatory budgeting and democ
 
 Chaque mesure ci-dessous est concrète, finançable, et déjà détaillée dans une note dédiée (lien vers chaque note). Le principe qui les unit tient en deux mots : **dé-marchandiser** et **démocratiser**. Sortir la vie du marché, et remettre le pouvoir aux gens.
 
-## 1. Le logement : un droit, pas un placement
+## 🏠 1. Le logement : un droit, pas un placement
 
 **Le problème** : 25 000 logements vacants à Montréal, des loyers en hausse de 70 % en dix ans, des évictions et des spéculateurs. (Voir [la note logement](/blog/mythes-logement-abordable-montreal).)
 
@@ -10624,7 +10624,7 @@ Chaque mesure ci-dessous est concrète, finançable, et déjà détaillée dans 
 - **Construire massivement du logement social et coopératif**, à l'échelle de la ville, hors du marché.
 - **Interdire les évictions** sans relogement équivalent.
 
-## 2. Les transports : la ville pour les gens, pas pour les autos
+## 🚌 2. Les transports : la ville pour les gens, pas pour les autos
 
 **Le problème** : la dépendance à l'auto, les bouchons, et un réseau de transport en commun sous-financé - voire privatisé (le REM). (Voir [la note ville vivable](/blog/ville-vivable-design-urbain-capitalisme).)
 
@@ -10634,7 +10634,7 @@ Chaque mesure ci-dessous est concrète, finançable, et déjà détaillée dans 
 - **Réseau cyclable quatre saisons** et piétonnisation des artères.
 - **Contre l'étalement** : densifier autour des transports, pas autour des autoroutes.
 
-## 3. Les services publics : les reprendre, pas les privatiser
+## 🏛️ 3. Les services publics : les reprendre, pas les privatiser
 
 **Le problème** : on affame les services publics pour les vendre - la stratégie « affamer la bête ». (Voir [la note sur le délabrement programmé](/blog/pauperisation-services-publics-delabrement-programme-neoliberalisme).)
 
@@ -10644,7 +10644,7 @@ Chaque mesure ci-dessous est concrète, finançable, et déjà détaillée dans 
 - **Budget indexé sur les besoins**, pas sur les surplus.
 - **Fonction publique revalorisée**, sortie de la « gestion par la performance ».
 
-## 4. La santé et le soin : du berceau à la tombe, un droit
+## 🏥 4. La santé et le soin : du berceau à la tombe, un droit
 
 **Le problème** : un système affamé, des listes d'attente, et un soin (enfance, aînés) marchandisé. (Voir [la note santé](/blog/capitalisme-sante-systeme-medical), [la parentalité](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin) et [le grand âge](/blog/grand-age-marchandisation-soin-aines-neoliberalisme).)
 
@@ -10654,7 +10654,7 @@ Chaque mesure ci-dessous est concrète, finançable, et déjà détaillée dans 
 - **Maisons de retraite publiques**, et interdiction du profit dans le soin des aîné·es.
 - **Soin à domicile autogéré** (le modèle néerlandais Buurtzorg).
 
-## 5. L'éducation : libérer l'école du marché
+## 🎓 5. L'éducation : libérer l'école du marché
 
 **Le problème** : une école-usine qui formate les enfants pour le salariat. (Voir [la note école-machine](/blog/ecole-machine-neoliberalisme-formatage-enfance).)
 
@@ -10664,7 +10664,7 @@ Chaque mesure ci-dessous est concrète, finançable, et déjà détaillée dans 
 - **Autogestion scolaire** : les élèves décident, avec les adultes.
 - **École gratuite, mixte, sans filières précoces**, qui compense les inégalités de naissance.
 
-## 6. La souveraineté alimentaire : manger n'est pas un monopole
+## 🌾 6. La souveraineté alimentaire : manger n'est pas un monopole
 
 **Le problème** : trois chaînes d'épicerie contrôlent 63 % du marché, et le Canada importe la moitié de sa nourriture. (Voir [le simulateur v4](/blog/simulateur-v4-redistribution-quebec-canada).)
 
@@ -10674,7 +10674,7 @@ Chaque mesure ci-dessous est concrète, finançable, et déjà détaillée dans 
 - **Circuits courts** : relier les producteur·rice·s locaux aux cantines publiques (écoles, hôpitaux).
 - **Contre l'accaparement de l'eau** par l'agro-industrie (pas de méga-bassines - voir [la note fausses solutions](/blog/fausses-solutions-verdissage-capitalisme-vert)).
 
-## 7. L'écologie : planifier, pas compenser
+## 🌿 7. L'écologie : planifier, pas compenser
 
 **Le problème** : le capitalisme vend de fausses solutions (crédits carbone) au lieu de s'attaquer aux causes. (Voir [la note fausses solutions](/blog/fausses-solutions-verdissage-capitalisme-vert).)
 
@@ -10683,7 +10683,7 @@ Chaque mesure ci-dessous est concrète, finançable, et déjà détaillée dans 
 - **Zéro crédit carbone, zéro compensation** : on réduit, on ne compense pas.
 - **Reconnaître les droits de la nature** (modèle équatorien), et le fleuve comme personne juridique.
 
-## 8. Le travail et le revenu : la sécurité pour toutes et tous
+## 🛠️ 8. Le travail et le revenu : la sécurité pour toutes et tous
 
 **Le problème** : la précarité, la peur d'être viré·e du jour au lendemain, et des salaires qui ne suivent pas. (Voir [la note syndicalisme](/blog/syndicalisme-histoire-mythes-strategies-gauche) et [l'enfer de la restauration](/blog/enfer-restauration-exploitation-capitalisme-travailleurs).)
 
@@ -10693,7 +10693,7 @@ Chaque mesure ci-dessous est concrète, finançable, et déjà détaillée dans 
 - **Soutien aux coopératives** (modèle Mondragon) et à l'autogestion.
 - **Réduction du temps de travail** (32 h) - pour avoir le temps de vivre, d'aimer, de s'organiser.
 
-## 9. La démocratie : rendre le pouvoir aux gens
+## 🗳️ 9. La démocratie : rendre le pouvoir aux gens
 
 **Le problème** : une démocratie réduite à un bulletin de vote tous les quatre ans. (Voir [la note démocratie directe](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).)
 
@@ -10703,7 +10703,7 @@ Chaque mesure ci-dessous est concrète, finançable, et déjà détaillée dans 
 - **Référendum d'initiative citoyenne (RIC)** et **référendum révocatoire**.
 - **Démocratie au travail** : les travailleur·euse·s décident dans leurs entreprises.
 
-## 10. La justice : réparer, pas punir
+## ⚖️ 10. La justice : réparer, pas punir
 
 **Le problème** : un système carcéral coûteux et inefficace, et une police qui gère des crises sociales. (Voir [la note justice réparatrice](/blog/justice-reparatrice-prisons-alternatives-couts-prevention).)
 
@@ -10713,7 +10713,7 @@ Chaque mesure ci-dessous est concrète, finançable, et déjà détaillée dans 
 - **Décriminalisation** des drogues et du travail du sexe.
 - **Housing First** : le logement d'abord, la répression jamais.
 
-## 11. Le financement : l'argent existe, il est ailleurs
+## 💰 11. Le financement : l'argent existe, il est ailleurs
 
 **Le problème** : « on n'a pas les moyens » - alors que le top 1 % détient 24 % de la richesse. (Voir [la note inégalités](/blog/simulateur-redistribution-quebec-canada-2026).)
 
@@ -10749,7 +10749,7 @@ Notre simulateur modélise la plupart de ces leviers : salaire à vie, impôt su
 
 Every measure below is concrete, fundable, and already detailed in a dedicated note (link to each note). The principle uniting them fits in two words: **decommodify** and **democratize**. Take life out of the market, and give power back to the people.
 
-## 1. Housing: a right, not an investment
+## 🏠 1. Housing: a right, not an investment
 
 **The problem**: 25,000 vacant homes in Montreal, rents up 70% in ten years, evictions, and speculators. (See [the housing note](/blog/mythes-logement-abordable-montreal).)
 
@@ -10760,7 +10760,7 @@ Every measure below is concrete, fundable, and already detailed in a dedicated n
 - **Build social and cooperative housing massively**, at the scale of the city, outside the market.
 - **Ban evictions** without equivalent rehousing.
 
-## 2. Transit: the city for people, not cars
+## 🚌 2. Transit: the city for people, not cars
 
 **The problem**: car dependence, congestion, and an underfunded - even privatized - transit network (the REM). (See [the livable-city note](/blog/ville-vivable-design-urbain-capitalisme).)
 
@@ -10770,7 +10770,7 @@ Every measure below is concrete, fundable, and already detailed in a dedicated n
 - **Four-season cycling network** and pedestrianization of arteries.
 - **Against sprawl**: densify around transit, not around highways.
 
-## 3. Public services: take them back, don't privatize them
+## 🏛️ 3. Public services: take them back, don't privatize them
 
 **The problem**: public services are starved to be sold - the "starve the beast" strategy. (See [the deliberate-decay note](/blog/pauperisation-services-publics-delabrement-programme-neoliberalisme).)
 
@@ -10780,7 +10780,7 @@ Every measure below is concrete, fundable, and already detailed in a dedicated n
 - **Budget indexed to needs**, not surpluses.
 - **A valued civil service**, out of "performance management".
 
-## 4. Health and care: from cradle to grave, a right
+## 🏥 4. Health and care: from cradle to grave, a right
 
 **The problem**: a starved system, waiting lists, and commodified care (childhood, elders). (See [the health note](/blog/capitalisme-sante-systeme-medical), [parenthood](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin) and [old age](/blog/grand-age-marchandisation-soin-aines-neoliberalisme).)
 
@@ -10790,7 +10790,7 @@ Every measure below is concrete, fundable, and already detailed in a dedicated n
 - **Public nursing homes**, and a ban on profit in eldercare.
 - **Self-managed home care** (the Dutch Buurtzorg model).
 
-## 5. Education: free school from the market
+## 🎓 5. Education: free school from the market
 
 **The problem**: a factory-school that formats children for wage labour. (See [the school-machine note](/blog/ecole-machine-neoliberalisme-formatage-enfance).)
 
@@ -10800,7 +10800,7 @@ Every measure below is concrete, fundable, and already detailed in a dedicated n
 - **School self-management**: pupils decide, with adults.
 - **A free, mixed school, without early tracking**, that compensates for birth inequalities.
 
-## 6. Food sovereignty: eating is not a monopoly
+## 🌾 6. Food sovereignty: eating is not a monopoly
 
 **The problem**: three grocery chains control 63% of the market, and Canada imports half its food. (See [simulator v4](/blog/simulateur-v4-redistribution-quebec-canada).)
 
@@ -10810,7 +10810,7 @@ Every measure below is concrete, fundable, and already detailed in a dedicated n
 - **Short supply chains**: link local producers to public canteens (schools, hospitals).
 - **Against water grabbing by agro-industry** (no mega-basins - see [the false-solutions note](/blog/fausses-solutions-verdissage-capitalisme-vert)).
 
-## 7. Ecology: plan, don't offset
+## 🌿 7. Ecology: plan, don't offset
 
 **The problem**: capitalism sells false solutions (carbon credits) instead of attacking causes. (See [the false-solutions note](/blog/fausses-solutions-verdissage-capitalisme-vert).)
 
@@ -10819,7 +10819,7 @@ Every measure below is concrete, fundable, and already detailed in a dedicated n
 - **Zero carbon credits, zero offsetting**: we reduce, we don't offset.
 - **Recognize the rights of nature** (the Ecuadorian model), and the river as a legal person.
 
-## 8. Work and income: security for everyone
+## 🛠️ 8. Work and income: security for everyone
 
 **The problem**: precarity, the fear of being fired overnight, wages that don't keep up. (See [the union note](/blog/syndicalisme-histoire-mythes-strategies-gauche) and [the restaurant note](/blog/enfer-restauration-exploitation-capitalisme-travailleurs).)
 
@@ -10829,7 +10829,7 @@ Every measure below is concrete, fundable, and already detailed in a dedicated n
 - **Support for cooperatives** (the Mondragon model) and self-management.
 - **Reduced working time** (32h) - to have time to live, to love, to organize.
 
-## 9. Democracy: give power back to the people
+## 🗳️ 9. Democracy: give power back to the people
 
 **The problem**: a democracy reduced to a ballot every four years. (See [the direct-democracy note](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).)
 
@@ -10839,7 +10839,7 @@ Every measure below is concrete, fundable, and already detailed in a dedicated n
 - **Citizens' initiative referendum (RIC)** and **recall referendum**.
 - **Democracy at work**: workers decide in their enterprises.
 
-## 10. Justice: repair, don't punish
+## ⚖️ 10. Justice: repair, don't punish
 
 **The problem**: a costly, ineffective carceral system, and a police managing social crises. (See [the restorative-justice note](/blog/justice-reparatrice-prisons-alternatives-couts-prevention).)
 
@@ -10849,7 +10849,7 @@ Every measure below is concrete, fundable, and already detailed in a dedicated n
 - **Decriminalization** of drugs and sex work.
 - **Housing First**: housing first, repression never.
 
-## 11. Funding: the money exists, it's elsewhere
+## 💰 11. Funding: the money exists, it's elsewhere
 
 **The problem**: "we can't afford it" - while the top 1% holds 24% of the wealth. (See [the inequality note](/blog/simulateur-redistribution-quebec-canada-2026).)
 

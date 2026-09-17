@@ -28,6 +28,11 @@ pnpm-debug.log*
 # vercel
 .vercel
 
+# test artifacts
+playwright-report/
+test-results/
+coverage/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

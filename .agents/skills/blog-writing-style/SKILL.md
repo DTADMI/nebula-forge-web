@@ -129,6 +129,14 @@ The complete operational rules and the research sources are in `nebula-forge-web
 - Humor: dark sarcasm about the absurdity of the system; **never punch down**.
 - Rule: the joke must illuminate, not distract. If a reference needs explanation, skip it.
 
+## Emojis (with parsimony, context-aware)
+
+Emojis improve scannability and warmth - but ONLY where appropriate:
+
+- **Appropriate**: structural/informative notes (a program, a glossary, a list of measures), myth-busting markers (✅ / ❌), CTA links (👉), one marker per section or list item in lighter articles.
+- **Inappropriate**: serious or violent topics (femicides, violence, genocide, colonialism, fascism) - no emojis there, they would trivialize the subject.
+- **Parsimony**: at most one emoji per heading or list-item group; never as decoration only; never a wall of emojis.
+
 ## EN/FR parity
 
 - The English version is a **parallel text**, not a literal translation. Same rules, same patterns; jokes adapted (not translated), data presented differently if needed.
