@@ -248,6 +248,20 @@ const en: Translations = {
     noPosts: "No posts yet",
     noPostsMessage: "Check back soon for updates.",
     postNotFound: "Post Not Found",
+    filterByCategory: "Filter by category",
+    previous: "Previous",
+    next: "Next",
+    pageOf: "Page {page} of {total}",
+    pageSize: "Items per page",
+    showAll: "All",
+    categories: {
+      all: "All",
+      economy: "Economy",
+      society: "Society",
+      design: "Design",
+      health: "Health",
+      philosophy: "Philosophy",
+    },
   },
 
   simulator: {

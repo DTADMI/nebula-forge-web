@@ -217,6 +217,20 @@ export interface BlogTranslations {
   noPosts: string;
   noPostsMessage: string;
   postNotFound: string;
+  filterByCategory: string;
+  previous: string;
+  next: string;
+  pageOf: string;
+  pageSize: string;
+  showAll: string;
+  categories: {
+    all: string;
+    economy: string;
+    society: string;
+    design: string;
+    health: string;
+    philosophy: string;
+  };
 }
 
 export interface CareersTranslations {

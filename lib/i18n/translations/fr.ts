@@ -258,6 +258,20 @@ const fr: Translations = {
     noPosts: "Aucun article pour le moment",
     noPostsMessage: "Revenez bientôt pour des mises à jour.",
     postNotFound: "Article introuvable",
+    filterByCategory: "Filtrer par catégorie",
+    previous: "Précédent",
+    next: "Suivant",
+    pageOf: "Page {page} sur {total}",
+    pageSize: "Articles par page",
+    showAll: "Tous",
+    categories: {
+      all: "Tous",
+      economy: "Économie",
+      society: "Société",
+      design: "Design",
+      health: "Santé",
+      philosophy: "Philosophie",
+    },
   },
 
   simulator: {
