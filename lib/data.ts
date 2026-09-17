@@ -15244,6 +15244,163 @@ The "health" module and the lifetime wage (CSGU), in our simulator, model a soci
 
 **Sources**: Global Wellness Institute, *The Global Wellness Economy* ($6.8T, 2025; $9.8T by 2029) · Gunter, *I reviewed all 161 of Goop's wellness products* (90% unsupported) · *Flexner Report* (1910) · *Health Fraud: A Hardy Perennial* (J. of Policy History) · *Patent medicine* (snake oil) · Ehrenreich, *Smile or Die* (2009, the critique of positive thinking) · Sagan, *The Demon-Haunted World* (1995, the "baloney detection kit") · Klein, *Doppelganger* (2023, conspirituality and the "mirror world") · *Conspirituality* (Remski, Walker, Beres) · *The Secret* (2006, the "law of attraction") · Foucault/Brown, the "entrepreneur of the self" · *The feminist critique of wellness*. `,
   },
+
+  {
+    id: "droit-de-vote-suffrage-immigration-vote-naissance",
+    title: "Qui a le droit de voter ? Suffrage, immigration, et le vote dès la naissance",
+    titleEn: "Who gets to vote? Suffrage, immigration, and voting from birth",
+    excerpt: "Qui est « le peuple » qui vote ? Chaque extension du suffrage - aux pauvres, aux femmes, aux Noirs - a été jugée « absurde » avant de devenir évidente. Le vote dès la naissance (Demeny), le vote des immigrés, le vote des prisonniers : voici le principe radical qui dissout toutes les exclusions, et l'histoire qui le prouve.",
+    excerptEn: "Who is 'the people' who vote? Every extension of suffrage - to the poor, to women, to Black people - was called 'absurd' before becoming obvious. Voting from birth (Demeny), immigrant voting, prisoner voting: here is the radical principle that dissolves all exclusions, and the history that proves it.",
+    date: "2026-10-30",
+    category: "Démocratie & Société",
+    slug: "droit-de-vote-suffrage-immigration-vote-naissance",
+    content: `Il y a une question que la démocratie n'aime pas se poser : **qui est « le peuple » qui vote ?** Les politistes l'appellent le « problème des frontières de la démocratie » (*boundary problem*), et Robert Dahl, le grand théoricien de la démocratie, avouait dès 1970 que c'était « un problème presque totalement négligé par tous les plus grands philosophes politiques ». Pourtant, tout en découle : à qui l'on donne le droit de vote, et à qui on le refuse. Cette note l'explore, en complément de [notre note sur la démocratie directe](/blog/democratie-directe-deliberative-conventions-citoyennes-ric) et [notre note sur la nationalité](/blog/nationalite-citoyennete-naturalisation-frontieres).
+
+## L'histoire du suffrage : chaque extension a été jugée « absurde »
+
+Avant d'être « évident », chaque élargissement du droit de vote a été combattu comme une folie. On a dit que voter exigeait de la **propriété** (sinon les pauvres « voteraient la spoliation »). Puis qu'il fallait être **blanc**. Puis **homme**. Puis **adulte**. À chaque fois, les dominants ont prédit le chaos - et à chaque fois, la démocratie en est sortie plus forte.
+
+L'histoire du suffrage est une histoire de **luttes sociales** : c'est la lutte qui a arraché le vote aux femmes, aux Noirs, aux pauvres, aux jeunes de 18 ans. La leçon est simple : **il n'y a aucune frontière « naturelle » du droit de vote. Il n'y a que des frontières politiques, imposées - et donc réversibles.**
+
+## Qui est exclu aujourd'hui ?
+
+Trois exclusions majeures subsistent, et chacune mérite d'être interrogée :
+
+1. **L'âge.** On vote à 18 ans (parfois 16). Les enfants et adolescent·e·s n'ont **aucune voix** - alors qu'iels sont soumis aux lois, à l'école, aux décisions sur le climat qui pèseront sur toute leur vie.
+2. **La citoyenneté.** Des millions d'immigrant·e·s paient des impôts, travaillent, élèvent leurs enfants ici - et ne peuvent **pas voter**, parce qu'iels n'ont pas la nationalité.
+3. **La prison.** Aux États-Unis, des millions de personnes condamnées sont **privées de vote** - parfois à vie - par la « privation des droits civiques des criminels » (*felon disenfranchisement*).
+
+## Le principe qui change tout : « qui est gouverné doit avoir voix »
+
+Derrière ces trois exclusions, il y a un même principe, et il est radical : **toute personne soumise aux lois d'une communauté devrait avoir voix sur ces lois.** Les philosophes l'appellent le principe de « **l'assujettissement** » (*all-subjected principle*) ou des « **intérêts affectés** » (*all affected interests*). Sa formulation la plus ancienne est aussi la plus claire : « **pas de taxation sans représentation** ».
+
+Appliqué, ce principe fait tomber les trois exclusions :
+
+- **Les enfants sont soumis aux lois** → ils devraient avoir une voix. Le **vote dès la naissance** (*Demeny voting*, du démographe Paul Demeny, 1986) propose que les parents votent par **procuration** pour leurs enfants jusqu'à leur majorité. C'est la réponse au vieillissement des sociétés (les retraité·e·s pèsent lourd, les enfants, rien), et à la question du **climat** (ceux qui subiront les décisions d'aujourd'hui n'ont aucun vote). Une version plus modeste : abaisser l'âge du vote à **16 ans**, comme l'Autriche, l'Écosse ou plusieurs pays d'Amérique latine.
+
+- **Les immigrant·e·s sont soumis aux lois** → ils devraient voter. Et l'histoire montre que c'est loin d'être une utopie : aux États-Unis, les non-citoyens **ont voté légalement de 1704 jusqu'aux années 1920**, dans la plupart des États, avant que la xénophobie ne les en prive. Aujourd'hui, des dizaines de villes américaines (Maryland, Vermont, Californie, Washington DC) et des pays européens leur rendent le droit de vote **local**. (Voir [notre note sur la nationalité](/blog/nationalite-citoyennete-naturalisation-frontieres).)
+
+- **Les prisonnier·ère·s sont soumis aux lois** → la privation de vote ne « punit » pas le crime, elle **affaiblit la légitimité** de la démocratie en créant une classe d'adultes gouvernés sans voix. C'est une peine **supplémentaire**, au-delà de la peine prononcée - et elle frappe massivement les populations racisées.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « Les enfants sont trop immatures pour voter »
+
+**Ce qu'on nous dit** : un enfant ne comprend rien à la politique.
+
+**La réalité** : la « maturité » n'est pas un précipice - elle est un **continuum**. Et le vote par procuration (Demeny) résout la question : les parents votent pour l'enfant jusqu'à ce qu'iel puisse voter iel-même. Surtout, ce mythe ignore l'essentiel : **les enfants sont les premiers concernés** par les décisions de long terme (climat, dette, éducation), et ils n'ont aucune voix. C'est le mythe de la maturité qui sert à exclure, pas une réalité.
+
+### Mythe 2 : « Voter, c'est un privilège des citoyens »
+
+**Ce qu'on nous dit** : seuls les nationaux devraient voter.
+
+**La réalité** : l'histoire dit l'inverse - les non-citoyens ont voté **pendant des siècles**, et le principe « pas de taxation sans représentation » est au cœur de la démocratie moderne. Quelqu'un qui paie des impôts et vit sous les lois **a le droit** de voter sur ces lois. La nationalité est une fiction (voir [notre note](/blog/nationalite-citoyennete-naturalisation-frontieres)) ; l'assujettissement est un fait.
+
+### Mythe 3 : « Élargir le vote, c'est le diluer »
+
+**Ce qu'on nous dit** : plus on donne le vote, moins il vaut.
+
+**La réalité** : c'est l'argument qui a servi **contre chaque extension** du suffrage - contre les femmes, contre les Noirs, contre les pauvres. À chaque fois, il était faux : la démocratie ne se « dilue » pas en s'élargissant, elle se **renforce**. Le vote n'est pas une ressource rare à préserver ; c'est un **droit** à étendre.
+
+## La stratégie : la démocratie du plus grand nombre
+
+**1. Le suffrage universel, vraiment.** Toute personne **soumise aux lois** vote - sans condition d'âge, de nationalité, ni de casier. Le principe de l'assujettissement, appliqué intégralement.
+
+**2. Le vote dès la naissance.** Le *Demeny voting* (vote par procuration des parents) pour donner une voix aux générations futures - ou, à défaut, l'âge du vote à 16 ans.
+
+**3. Le vote des immigrant·e·s.** Rendre le droit de vote (au moins local) à toutes les personnes résidentes, quelle que soit leur nationalité. « Pas de taxation sans représentation. »
+
+**4. Le vote des prisonnier·ère·s.** Abolir la privation des droits civiques : la prison punit le crime, elle ne doit pas supprimer la citoyenneté.
+
+**5. La démocratie, pas seulement électorale.** Le vote est nécessaire, pas suffisant. Il doit s'articuler aux **conventions citoyennes, au RIC, au budget participatif** (voir [notre note sur la démocratie directe](/blog/democratie-directe-deliberative-conventions-citoyennes-ric)) - et à la **démocratie économique** (le pouvoir dans l'entreprise, pas seulement aux urnes).
+
+La leçon est simple : **la démocratie n'est pas un club réservé aux adultes nationaux sans casier. C'est le pouvoir de toutes celles et ceux qui sont gouverné·e·s.** Chaque élargissement du vote - aux femmes, aux Noirs, aux pauvres, aux jeunes - a été arraché par la lutte, et a rendu le monde plus juste. Le prochain élargissement est devant nous. Il s'appelle : **tout le monde.**
+
+## Explorez dans le simulateur
+
+Le module « démocratie » de notre simulateur modélise l'élargissement du droit de vote et ses effets. Activez-le et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> On ne demande pas la permission de voter. On prend le pouvoir d'être gouverné·e.
+
+---
+
+**Sources** : Dahl, *After the Revolution?* (1970, le « boundary problem ») · Goodin, *Enfranchising All Affected Interests* (2007) · Demeny, *Pronatalist Policies in Low-Fertility Countries* (1986, le vote par procuration) · Hayduk, *Democracy for All* et *Voters in a Foreign Land: Alien Suffrage in the US, 1704-1926* · *Felon Disenfranchisement and Democratic Legitimacy* (Social Theory and Practice, 2017) · *The Boundary Problem in Democratic Theory* (Res Publica, 2023) · *Voting age 16* (Autriche 2007, Écosse 2014, Amérique latine) · NYC Intro 1867-A (2021, vote municipal des non-citoyens) · UNICEF, *Should children vote?* `,
+    contentEn: `There is a question democracy does not like to ask: **who is "the people" who vote?** Political scientists call it the "boundary problem" of democracy, and Robert Dahl, the great theorist of democracy, admitted as early as 1970 that it was "a problem almost totally neglected by all the greatest political philosophers". Yet everything follows from it: who is given the right to vote, and who is refused it. This note explores it, completing [our note on direct democracy](/blog/democratie-directe-deliberative-conventions-citoyennes-ric) and [our note on nationality](/blog/nationalite-citoyennete-naturalisation-frontieres).
+
+## The history of suffrage: every extension was called "absurd"
+
+Before being "obvious", every extension of the right to vote was fought as folly. It was said that voting required **property** (otherwise the poor would "vote spoliation"). Then that one had to be **white**. Then **male**. Then **adult**. Each time, the powerful predicted chaos - and each time, democracy came out stronger.
+
+The history of suffrage is a history of **social struggles**: it was struggle that won the vote for women, Black people, the poor, 18-year-olds. The lesson is simple: **there is no "natural" boundary to the right to vote. There are only political boundaries, imposed - and therefore reversible.**
+
+## Who is excluded today?
+
+Three major exclusions remain, and each deserves questioning:
+
+1. **Age.** One votes at 18 (sometimes 16). Children and teenagers have **no voice** - even though they are subject to laws, to school, to climate decisions that will weigh on their whole lives.
+2. **Citizenship.** Millions of immigrants pay taxes, work, raise their children here - and **cannot vote**, because they lack nationality.
+3. **Prison.** In the United States, millions of convicted people are **stripped of the vote** - sometimes for life - through "felon disenfranchisement".
+
+## The principle that changes everything: "who is governed must have a voice"
+
+Behind these three exclusions lies one principle, and it is radical: **everyone subject to a community's laws should have a voice over those laws.** Philosophers call it the "**all-subjected principle**" or "**all affected interests**". Its oldest formulation is also its clearest: "**no taxation without representation**".
+
+Applied, this principle dissolves the three exclusions:
+
+- **Children are subject to laws** -> they should have a voice. **Voting from birth** (*Demeny voting*, after demographer Paul Demeny, 1986) proposes that parents vote by **proxy** for their children until majority. It answers aging societies (retirees weigh heavily, children weigh nothing) and the **climate** question (those who will bear today's decisions have no vote). A more modest version: lowering the voting age to **16**, as Austria, Scotland, and several Latin American countries do.
+
+- **Immigrants are subject to laws** -> they should vote. And history shows it is far from utopia: in the United States, noncitizens **voted legally from 1704 until the 1920s**, in most states, before nativism stripped them. Today, dozens of American cities (Maryland, Vermont, California, Washington DC) and European countries restore their **local** voting rights. (See [our note on nationality](/blog/nationalite-citoyennete-naturalisation-frontieres).)
+
+- **Prisoners are subject to laws** -> disenfranchisement does not "punish" the crime, it **weakens democracy's legitimacy** by creating a class of governed adults without a voice. It is an **additional** sentence, beyond the one pronounced - and it strikes racialized populations hardest.
+
+## What they tell us / The reality
+
+### Myth 1: "Children are too immature to vote"
+
+**What they tell us**: a child understands nothing about politics.
+
+**The reality**: "maturity" is not a cliff - it is a **continuum**. And proxy voting (Demeny) solves the question: parents vote for the child until they can vote themselves. Above all, this myth misses the essential: **children are the first concerned** by long-term decisions (climate, debt, education), and they have no voice. The maturity myth serves exclusion, not reality.
+
+### Myth 2: "Voting is a privilege of citizens"
+
+**What they tell us**: only nationals should vote.
+
+**The reality**: history says the opposite - noncitizens voted **for centuries**, and "no taxation without representation" is at the heart of modern democracy. Someone who pays taxes and lives under the laws **has the right** to vote on those laws. Nationality is a fiction (see [our note](/blog/nationalite-citoyennete-naturalisation-frontieres)); subjection is a fact.
+
+### Myth 3: "Expanding the vote dilutes it"
+
+**What they tell us**: the more people vote, the less it is worth.
+
+**The reality**: this is the argument used **against every extension** of suffrage - against women, against Black people, against the poor. Each time it was false: democracy does not "dilute" by widening, it **strengthens**. The vote is not a scarce resource to preserve; it is a **right** to extend.
+
+## The strategy: the democracy of the greatest number
+
+**1. Universal suffrage, really.** Everyone **subject to the laws** votes - without condition of age, nationality, or record. The all-subjected principle, applied fully.
+
+**2. Voting from birth.** *Demeny voting* (parental proxy) to give future generations a voice - or, failing that, a voting age of 16.
+
+**3. Immigrant voting.** Restore the right to vote (at least locally) to all residents, whatever their nationality. "No taxation without representation."
+
+**4. Prisoner voting.** Abolish disenfranchisement: prison punishes the crime, it must not suppress citizenship.
+
+**5. Democracy, not only electoral.** The vote is necessary, not sufficient. It must combine with **citizens' assemblies, the RIC, participatory budgeting** (see [our note on direct democracy](/blog/democratie-directe-deliberative-conventions-citoyennes-ric)) - and with **economic democracy** (power in the enterprise, not just at the ballot box).
+
+The lesson is simple: **democracy is not a club reserved for adult nationals without a record. It is the power of all those who are governed.** Every extension of the vote - to women, Black people, the poor, the young - was won by struggle, and made the world more just. The next extension is before us. It is called: **everyone.**
+
+## Explore in the simulator
+
+The "democracy" module of our simulator models the expansion of the right to vote and its effects. Activate it and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> You don't ask permission to vote. You take the power of being governed.
+
+---
+
+**Sources**: Dahl, *After the Revolution?* (1970, the "boundary problem") · Goodin, *Enfranchising All Affected Interests* (2007) · Demeny, *Pronatalist Policies in Low-Fertility Countries* (1986, proxy voting) · Hayduk, *Democracy for All* and *Voters in a Foreign Land: Alien Suffrage in the US, 1704-1926* · *Felon Disenfranchisement and Democratic Legitimacy* (Social Theory and Practice, 2017) · *The Boundary Problem in Democratic Theory* (Res Publica, 2023) · *Voting age 16* (Austria 2007, Scotland 2014, Latin America) · NYC Intro 1867-A (2021, noncitizen municipal voting) · UNICEF, *Should children vote?* `,
+  },
 ];
 
 const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(
