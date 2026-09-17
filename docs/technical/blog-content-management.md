@@ -95,6 +95,7 @@ dons ponctuels.
   Tant que le compte n'est pas créé, `/soutien` affiche une note « en cours de
   création » et renvoie vers le contact.
 - **Module** : `lib/support.ts` (`getLiberapayDonateUrl`, `getLiberapayProfileUrl`).
+- **Guide de création du compte** : voir `docs/technical/liberapay-account-setup.md`.
 
 ## 4. Phase 2 (implémentée) : outil d'authoring local-first
 
