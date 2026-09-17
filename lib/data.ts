@@ -1303,7 +1303,7 @@ Le problème n'est pas technique. Il n'est pas économique. **Il est politique.*
 
 ---
 
-## Sources et références
+**Sources** :
 
 ### Données montréalaises
 1. Schué, R. (2025). « Près de 25 000 logements vacants à Montréal ». *Radio-Canada*
@@ -1728,7 +1728,7 @@ The problem is not technical. It is not economic. **It is political.**
 
 ---
 
-## Sources and References
+**Sources** :
 
 ### Montreal Data
 1. Schué, R. (2025). "Nearly 25,000 Vacant Units in Montreal." *Radio-Canada*
@@ -2302,7 +2302,7 @@ La question n'est pas « combien coûte la santé publique ? » — c'est **« c
 
 ---
 
-## Sources et références
+**Sources** :
 
 ### Données canadiennes et québécoises
 1. Fraser Institute (2025). « Waiting Your Turn: Wait Times for Health Care in Canada, 2025 »
@@ -2817,7 +2817,7 @@ The question isn't "how much does public healthcare cost?" — it's **"how much 
 
 ---
 
-## Sources and References
+**Sources** :
 
 ### Canadian and Quebec Data
 1. Fraser Institute (2025). "Waiting Your Turn: Wait Times for Health Care in Canada, 2025"
@@ -3261,7 +3261,7 @@ Le problème n'est pas de former plus de médecins. C'est de **libérer les 320 
 
 ---
 
-## Sources et références
+**Sources** :
 
 ### Répartition des tâches et champs de pratique
 1. Springer (2024). « Effects of task-shifting from PCPs to nurses ». Human Resources for Health
@@ -3618,7 +3618,7 @@ Quebec's healthcare system has a caregiver shortage? No. It has an abundance of 
 
 ---
 
-## Sources and References
+**Sources** :
 
 ### Task Distribution
 1. Springer (2024). Effects of task-shifting from PCPs to nurses. Human Resources for Health
@@ -3718,7 +3718,7 @@ Quebec has a caregiver shortage? No. It has an abundance of underused caregivers
 
 ---
 
-## Sources and References
+**Sources** :
 
 ### Task Distribution
 1. Springer (2024). Effects of task-shifting from PCPs to nurses. Human Resources for Health
@@ -4035,7 +4035,7 @@ Changer le modèle économique. Tout le reste est du sparadrap sur une hémorrag
 
 ---
 
-## Sources et Références
+**Sources** : et Références
 
 1. Brignull, H. (2010). *Dark Patterns: Deception vs. Honesty in UI Design.* darkpatterns.org
 2. Gray, C. et al. (2024). *An Ontology of Dark Patterns.* CHI '24. DOI: 10.1145/3613904.3642435
@@ -4338,7 +4338,7 @@ Change the economic model. Everything else is a band-aid on a hemorrhage.
 
 ---
 
-## Sources and References
+**Sources** :
 
 1. Brignull, H. (2010). *Dark Patterns: Deception vs. Honesty in UI Design.* darkpatterns.org
 2. Gray, C. et al. (2024). *An Ontology of Dark Patterns.* CHI '24. DOI: 10.1145/3613904.3642435
@@ -4578,7 +4578,7 @@ Dans un système socialiste, ils seraient dictés par **la minimisation de l'eff
 
 ---
 
-## Sources
+**Sources** :
 
 1. Nature Human Behaviour (2024). *Protect Our Environment from Information Overload.* DOI: 10.1038/s41562-024-01833-8
 2. Frontiers in Psychology (2023). *Dealing with Information Overload: A Comprehensive Review.* PMC 10322198
@@ -4677,7 +4677,7 @@ The semiology of an interface is never neutral. Under capitalism, choices are di
 
 A pictogram in the right place, that doesn't move, that says exactly what it must without lying - that's a small political miracle. And that's why we document it, codify it, and defend it.
 
-## Sources
+**Sources** :
 1. Nature Human Behaviour (2024). Protect Our Environment from Information Overload.
 2. Frontiers in Psychology (2023). Dealing with Information Overload.
 3. Big Data & Society (2024). From Attention Economy to Cognitive Lock-ins.
@@ -4818,7 +4818,7 @@ Le design pro-social n'est pas un nice-to-have ethique. C'est la seule réponse 
 
 > Quand ton modele d'affaires te force a rendre ton produit plus addictif, tu n'as pas un problème de design. Tu as un problème de modele d'affaires. Et ce problème ne se résout pas avec un designer plus ethique - il se résout en changeant qui possède l'entreprise.
 
-## Sources
+**Sources** :
 1. Cook, D. et al. (2016). Game Design Patterns for Building Friendships. Project Horseshoe.
 2. Cook, D. et al. (2022). Kind Games. Polaris Game Design Retreat.
 3. Kaufman, G. & Flanagan, M. (2015). Embedded Design for Prosocial Causes. Cyberpsychology.
@@ -4928,7 +4928,7 @@ Pro-social design isn't an ethical nice-to-have. It's the only coherent structur
 
 > When your business model forces you to make your product more addictive, you don't have a design problem. You have a business model problem. And it won't be solved by a more ethical designer - it's solved by changing who owns the company.
 
-Sources: Cook et al. 2016, 2022; Kaufman & Flanagan 2015; Niantic 2019-2024; Scannell & Gifford 2010; Deci & Ryan 2000; Dunbar 1992; QuestHunt Pro-Social docs 2026; Platform Cooperativism Consortium.
+**Sources** : Cook et al. 2016, 2022; Kaufman & Flanagan 2015; Niantic 2019-2024; Scannell & Gifford 2010; Deci & Ryan 2000; Dunbar 1992; QuestHunt Pro-Social docs 2026; Platform Cooperativism Consortium.
 `,
   },
   {
@@ -5095,7 +5095,7 @@ La solution n'est pas de mieux réguler le transfert. C'est de changer le systè
 
 > Le fait que 24% de la richesse canadienne appartienne a 1% de la population n'est pas un accident. C'est le résultat mathematique d'un système ou posséder rapporte plus que travailler. Et tant que r > g, aucune réforme ne changera cette arithmetique.
 
-## Sources
+**Sources** :
 1. PBO Canada (2025). High-net-worth Family Database.
 2. StatCan (2024, 2025). Distributions of Household Economic Accounts.
 3. Hope & Limberg (LSE, 2022). Tax cuts for the wealthy only benefit the rich.
@@ -5159,7 +5159,7 @@ Capitalism isn't a positive-sum game. It's a mixed game where upward wealth tran
 
 > That 24% of Canadian wealth belongs to 1% of the population isn't an accident. It's the mathematical result of a system where owning pays more than working. And as long as r > g, no reform will change that arithmetic.
 
-Sources: PBO 2025; StatCan 2024-2025; Hope & Limberg 2022; OECD 2023; Ostry et al. 2014; Piketty 2014; Vivre en Ville x Leger 2024; INRS 2018; Canadian Tax Observatory 2026.
+**Sources** : PBO 2025; StatCan 2024-2025; Hope & Limberg 2022; OECD 2023; Ostry et al. 2014; Piketty 2014; Vivre en Ville x Leger 2024; INRS 2018; Canadian Tax Observatory 2026.
 `,
   },
   {
@@ -5234,7 +5234,7 @@ Futur module Urbanisme: taux de pietonnisation, ratio voitures/habitants, espace
 ## Conclusion
 Les meilleures villes ne sont pas celles aux plus hauts gratte-ciels. Ce sont celles ou un enfant de 7 ans peut traverser la rue sans danger, s'asseoir sur un banc gratuit, et explorer son quartier a velo seul. Ca, c'est la civilisation.
 
-Sources: Appleyard & Lintell 1972; Hillman PSI; Moreno 2016; McGill 2024; The Walrus 2024; Barcelona Public Health 2021-2025; Nature Comms 2024; Nature Climate Change 2026; Oldenburg 1989; UCL 2021; UITP 2026; J. Transport Geography 2024; Nature 2024; Sustainability 2024.
+**Sources** : Appleyard & Lintell 1972; Hillman PSI; Moreno 2016; McGill 2024; The Walrus 2024; Barcelona Public Health 2021-2025; Nature Comms 2024; Nature Climate Change 2026; Oldenburg 1989; UCL 2021; UITP 2026; J. Transport Geography 2024; Nature 2024; Sustainability 2024.
 `,
     contentEn: `# What Makes a City Livable - And How Capitalism Destroys It
 
@@ -5306,7 +5306,7 @@ A future Urbanism module will model: pedestrianization rate, car-to-resident rat
 ## Conclusion
 The best cities aren't those with the tallest towers or widest highways. They're the ones where a 7-year-old can cross the street safely, sit on a bench for free, and explore their neighborhood by bike alone. That's civilization.
 
-Sources: Appleyard & Lintell 1972; Hillman PSI; Moreno 2016; McGill 2024; The Walrus 2024; Barcelona Public Health 2021-2025; Nature Comms 2024; Nature Climate Change 2026; Oldenburg 1989; UCL 2021; UITP 2026; J. Transport Geography 2024; Nature 2024.
+**Sources** : Appleyard & Lintell 1972; Hillman PSI; Moreno 2016; McGill 2024; The Walrus 2024; Barcelona Public Health 2021-2025; Nature Comms 2024; Nature Climate Change 2026; Oldenburg 1989; UCL 2021; UITP 2026; J. Transport Geography 2024; Nature 2024.
 `,
   },
 
@@ -5622,7 +5622,7 @@ La réponse est de construire des alternatives démocratiques, non-hierarchiques
 
 > Le problème nest pas que le capitalisme soit violent. Le problem est quil a appris a faire passer la violence pour de la civilisation. La première étape pour le combatre est de reconnaître chaque institution de pouvoir pour ce quelle est vraiment : une guilde medievale avec un compte Instagram.
 
-Sources : Ogilvie 2014, 2020; White Rose 2021; Michael Hudson 2024; SOAS WP 272; Poetics 2023; Cinematic Imperialism 2024; Cambridge RIS 2025; Intellectual Finance 2024.
+**Sources** : Ogilvie 2014, 2020; White Rose 2021; Michael Hudson 2024; SOAS WP 272; Poetics 2023; Cinematic Imperialism 2024; Cambridge RIS 2025; Intellectual Finance 2024.
 `,
     contentEn: `# From Accumulation by Force to Legal Exploitation - The Tunnel of Plunder and Control
 
@@ -5687,7 +5687,7 @@ The answer isn't to reform these institutions. A reformed guild is still a guild
 
 > The problem isn't that capitalism is violent. The problem is it learned to pass violence off as civilization. The first step to fighting it is recognizing every power institution for what it really is: a medieval guild with an Instagram account.
 
-Sources: Ogilvie 2014, 2020; White Rose 2021; Michael Hudson 2024; SOAS WP 272; Poetics 2023; Cinematic Imperialism 2024; Cambridge RIS 2025; Intellectual Finance 2024.
+**Sources** : Ogilvie 2014, 2020; White Rose 2021; Michael Hudson 2024; SOAS WP 272; Poetics 2023; Cinematic Imperialism 2024; Cambridge RIS 2025; Intellectual Finance 2024.
 `,
   },
   {
@@ -5767,7 +5767,7 @@ La nuance n'est pas un luxe intellectuel. C'est une arme politique. Et le capita
 
 > Dans un monde complexe, la pensée binaire n'est pas une opinion - c'est une reddition. Et le premier pas pour reprendre le pouvoir est de rehabiliter le droit de dire : c'est complique.
 
-Sources : Nature Comms Psych 2025; Stanford Science 2025; Pew 2024; McIntosh 1989; American Political Thought 2022; Herman & Chomsky 1988; Northwestern Law 2016; MDPI 2024; IADR White Paper.
+**Sources** : Nature Comms Psych 2025; Stanford Science 2025; Pew 2024; McIntosh 1989; American Political Thought 2022; Herman & Chomsky 1988; Northwestern Law 2016; MDPI 2024; IADR White Paper.
 `,
     contentEn: `# Why Capitalism Needs You to Think in Black and White - The Progressive Annihilation of Nuance
 
@@ -5815,7 +5815,7 @@ Binary thinking is surveillance capitalism's fuel. Without it, algorithms can't 
 
 > In a complex world, binary thinking isn't an opinion - it's a surrender. The first step to taking power back is reclaiming the right to say: it's complicated.
 
-Sources: Nature Comms Psych 2025; Stanford Science 2025; Pew 2024; McIntosh 1989; American Political Thought 2022; Herman & Chomsky 1988; Northwestern Law 2016.
+**Sources** : Nature Comms Psych 2025; Stanford Science 2025; Pew 2024; McIntosh 1989; American Political Thought 2022; Herman & Chomsky 1988; Northwestern Law 2016.
 `,
   },
   {
@@ -5985,7 +5985,7 @@ La réponse n'est pas de devenir parfaitement rationnel — c'est impossible, et
 
 ---
 
-## Sources
+**Sources** :
 
 1. SAGE Open (2014). *The Belief in Magic in the Age of Science*. doi:10.1177/2158244014521433
 2. Lindeman & Svedholm (2012). *What's in a Term? Paranormal, Superstitious, Magical and Supernatural Beliefs*. Review of Général Psychology. doi:10.1037/a0027158
@@ -6154,7 +6154,7 @@ The answer isn't to become perfectly rational — that's impossible, and believi
 
 ---
 
-## Sources
+**Sources** :
 
 1. SAGE Open (2014). *The Belief in Magic in the Age of Science*. doi:10.1177/2158244014521433
 2. Lindeman & Svedholm (2012). *What's in a Term? Paranormal, Superstitious, Magical and Supernatural Beliefs*. Review of General Psychology. doi:10.1037/a0027158
@@ -6381,7 +6381,7 @@ Le capitalisme n'est pas la nature. C'est une parenthèse. Et la parenthèse peu
 
 ---
 
-## Sources
+**Sources** :
 
 1. Mani, Mullainathan, Shafir & Zhao (2013). *Poverty Impedes Cognitive Function*. Science, 341(6149), 976-980. doi:10.1126/science.1238041
 2. Mullainathan & Shafir (2013). *Scarcity: Why Having Too Little Means So Much*. Times Books. ISBN: 978-0805092646
@@ -6604,7 +6604,7 @@ Capitalism isn't nature. It's a parenthesis. And the parenthesis can be closed.
 
 ---
 
-## Sources
+**Sources** :
 
 1. Mani, Mullainathan, Shafir & Zhao (2013). *Poverty Impedes Cognitive Function*. Science, 341(6149), 976-980. doi:10.1126/science.1238041
 2. Mullainathan & Shafir (2013). *Scarcity: Why Having Too Little Means So Much*. Times Books. ISBN: 978-0805092646
@@ -6786,7 +6786,7 @@ La question n'est pas : « Est-ce que la restauration peut être différente ? �
 
 ---
 
-## Sources
+**Sources** :
 
 1. Melour & Booher-Jennings (2021). *The Normalization of Violence in Commercial Kitchens Through Food Media*. Journal of Interpersonal Violence. doi:10.1177/08862605211005138
 2. Mathisen, Einarsen & Mykletun (2008). *The Occurrences and Correlates of Bullying and Harassment in the Restaurant Sector*. Scandinavian Journal of Psychology.
@@ -6961,7 +6961,7 @@ The question isn't: "Can the restaurant industry be different?" The question is:
 
 ---
 
-## Sources
+**Sources** :
 
 1. Melour & Booher-Jennings (2021). *The Normalization of Violence in Commercial Kitchens Through Food Media*. Journal of Interpersonal Violence. doi:10.1177/08862605211005138
 2. Mathisen, Einarsen & Mykletun (2008). *The Occurrences and Correlates of Bullying and Harassment in the Restaurant Sector*. Scandinavian Journal of Psychology.
@@ -13972,6 +13972,427 @@ The "ecology" and "nationalization" modules of our simulator model mass renovati
 ---
 
 **Sources**: ONPE, *energy poverty* (millions of households) · *Thermal sieves* (DPE F/G, France) · *Excess winter mortality and cold housing* (public health) · *Buildings: ~40% of energy, ~1/3 of emissions* (IPCC/ADEME) · WHO, *housing and health* (mould, respiratory illness) · *Noise and neighbourhood conflicts* (studies) · *Thermal renovation* (18% of emissions, climate).`,
+  },
+
+  {
+    id: "chiffrage-programme-financement-montreal",
+    title: "Où est l'argent ? Le chiffrage du programme",
+    titleEn: "Where is the money? Costing the program",
+    excerpt: "« On n'a pas les moyens » est le mensonge préféré du capital. Voici le chiffrage : chaque mesure du programme a un coût, et chaque coût a une source. L'argent existe - il est ailleurs, et on peut le reprendre.",
+    excerptEn: "'We can't afford it' is capital's favourite lie. Here is the costing: every measure of the program has a cost, and every cost has a source. The money exists - it is elsewhere, and it can be taken back.",
+    date: "2026-10-23",
+    category: "Économie politique",
+    slug: "chiffrage-programme-financement-montreal",
+    content: `À chaque mesure de [notre programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal), on répond : « on n'a pas les moyens ». Cette note répond, chiffres à l'appui. Elle est le **chiffrage** du programme - et la preuve que l'argent existe. Les chiffres sont approximatifs (ordre de grandeur), tirés de notre simulateur et des sources publiques.
+
+## Les coûts
+
+| Mesure | Ordre de grandeur |
+|---|---|
+| Salaire à vie (CSGU), ~500 $/mois pour tou·te·s les adultes du Québec | **~42 G$/an** (~32 % du budget du Québec) |
+| Logement social massif + rénovation thermique | ~15-20 G$/an sur 10 ans |
+| Transports en commun gratuits + développement | ~5-8 G$/an |
+| Santé et soin (embauche massive, crèches, aînés) | ~10-15 G$/an |
+| Éducation, justice réparatrice, démocratie | ~5 G$/an |
+
+Total : **~80-90 G$/an** - l'équivalent d'une fraction des richesses captées par le haut.
+
+## Les sources de financement
+
+**1. L'impôt sur la fortune (IRP).** Le top 1 % détient **24 % de la richesse** au Canada. Un impôt de **1 %/an sur la fortune au-delà de 2 M$** (modèle scandinave) rapporte des dizaines de milliards, et réduit les inégalités en même temps qu'il finance le programme. (Voir [le simulateur](/blog/simulateur-redistribution-quebec-canada-2026).)
+
+**2. La fin de l'évasion fiscale.** Les paradis fiscaux coûtent au Canada des **dizaines de milliards** par an en impôts non perçus. Les fermer, c'est récupérer l'argent déjà dû.
+
+**3. La taxe sur les transactions financières.** Une taxe Tobin, même minime (0,1 %), sur les millions de transactions spéculatives quotidiennes, rapporte des milliards - en taxant la spéculation, pas le travail.
+
+**4. La réaffectation des budgets.** Le Canada dépense **~15 G$/an** dans le système pénal (et des milliards de plus dans l'armée). La justice réparatrice, les alternatives à la prison et la réduction du budget militaire libèrent des fonds massifs. (Voir [la justice réparatrice](/blog/justice-reparatrice-prisons-alternatives-couts-prevention) et [l'impérialisme](/blog/imperialisme-guerre-pillage-domination).)
+
+**5. La nationalisation des profits privatisés.** L'eau, l'énergie, les transports, le logement : sortis du marché, ils cessent de verser des dividendes aux actionnaires et financent le commun.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « On n'a pas les moyens »
+
+**Ce qu'on nous dit** : le programme est irréaliste, trop cher.
+
+**La réalité** : l'argent **existe** - il est dans les 24 % du top 1 %, dans les paradis fiscaux, dans les budgets militaire et carcéral. « On n'a pas les moyens » veut dire : « on préfère le laisser aux riches et aux banques ». (Voir [la finance](/blog/finance-dette-monnaie-systeme-financier).)
+
+### Mythe 2 : « Taxer les riches les fera fuir »
+
+**Ce qu'on nous dit** : l'impôt sur la fortune provoque l'exode des capitaux.
+
+**La réalité** : les études sur les impôts sur la fortune réels (Scandinavie, France) montrent que l'exode est **surestimé**, et que le contrôle des capitaux + la transparence le limitent. Et la « fuite » n'est pas une fatalité : c'est un choix politique (on peut l'interdire). (Voir [notre note sur les communs](/blog/enclosure-communs-vol-revente-legislation).)
+
+### Mythe 3 : « Le programme va ruiner l'économie »
+
+**Ce qu'on nous dit** : redistribuer tue la croissance.
+
+**La réalité** : la redistribution **stimule** la demande (les pauvres dépensent, les riches thésaurisent). Les pays les plus égalitaires (nordiques) sont aussi parmi les plus prospères. La « ruine » n'est pas dans la redistribution : elle est dans la concentration. (Voir [les inégalités](/blog/simulateur-redistribution-quebec-canada-2026).)
+
+## Le point : la question n'est pas le coût, c'est la répartition
+
+Il n'y a pas de « manque d'argent ». Il y a une **capture** : des milliards détournés vers les riches, les banques, les guerres et les prisons. Le chiffrage du programme n'est pas une liste de dépenses : c'est une **liste de réappropriations**. Chaque milliard repris au capital est un milliard rendu aux gens.
+
+C'est la leçon de tout ce blog : **la pauvreté n'est pas une fatalité, c'est un vol.** Le chiffrage le prouve - chiffres à l'appui.
+
+## Explorez dans le simulateur
+
+Notre simulateur modélise précisément ces leviers : impôt sur la fortune (IRP), salaire à vie (CSGU), nationalisations, taxe sur les transactions. Ajustez-les et voyez le budget s'équilibrer - et la pauvreté reculer.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> L'argent n'est pas le problème. C'est à qui il appartient.
+
+---
+
+**Sources** : ce chiffrage s'appuie sur notre simulateur (données Statistique Canada, PBO, Revenu Québec) · Piketty, *Le Capital au XXIe siècle* (2013) · Saez & Zucman, *Le Triomphe de l'injustice* (2019) · *Coût du système pénal* (~15 G$/an) · *Évasion fiscale au Canada* (PBO) · Tobin, *taxe sur les transactions* (1972).`,
+    contentEn: `To every measure of [our program for Montreal](/blog/programme-montreal-politique-socialisme-municipal), the answer is: "we can't afford it". This note answers, with figures. It is the **costing** of the program - and the proof that the money exists. Figures are approximate (order of magnitude), from our simulator and public sources.
+
+## The costs
+
+| Measure | Order of magnitude |
+|---|---|
+| Lifetime wage (CSGU), ~$500/month for all Quebec adults | **~$42B/year** (~32% of Quebec's budget) |
+| Mass social housing + thermal renovation | ~$15-20B/year over 10 years |
+| Free public transit + development | ~$5-8B/year |
+| Health and care (massive hiring, daycare, elders) | ~$10-15B/year |
+| Education, restorative justice, democracy | ~$5B/year |
+
+Total: **~$80-90B/year** - the equivalent of a fraction of the wealth captured at the top.
+
+## The sources of funding
+
+**1. The wealth tax (IRP).** The top 1% holds **24% of the wealth** in Canada. A tax of **1%/year on wealth over $2M** (Scandinavian model) raises tens of billions, reducing inequality while funding the program. (See [the simulator](/blog/simulateur-redistribution-quebec-canada-2026).)
+
+**2. The end of tax evasion.** Tax havens cost Canada **tens of billions** a year in uncollected taxes. Closing them recovers the money already owed.
+
+**3. The financial-transactions tax.** A Tobin tax, even minimal (0.1%), on the millions of daily speculative transactions, raises billions - taxing speculation, not labour.
+
+**4. Budget reallocation.** Canada spends **~$15B/year** on the penal system (and billions more on the military). Restorative justice, alternatives to prison, and reduced military spending free massive funds. (See [restorative justice](/blog/justice-reparatrice-prisons-alternatives-couts-prevention) and [imperialism](/blog/imperialisme-guerre-pillage-domination).)
+
+**5. Nationalizing privatized profits.** Water, energy, transit, housing: out of the market, they stop paying dividends to shareholders and fund the common.
+
+## What they tell us / The reality
+
+### Myth 1: "We can't afford it"
+
+**What they tell us**: the program is unrealistic, too expensive.
+
+**The reality**: the money **exists** - it is in the top 1%'s 24%, in tax havens, in military and carceral budgets. "We can't afford it" means: "we prefer to leave it to the rich and the banks". (See [finance](/blog/finance-dette-monnaie-systeme-financier).)
+
+### Myth 2: "Taxing the rich will make them flee"
+
+**What they tell us**: a wealth tax causes capital flight.
+
+**The reality**: studies of real wealth taxes (Scandinavia, France) show flight is **overstated**, and capital controls + transparency limit it. And "flight" is not a fatality: it is a political choice (it can be banned). (See [our note on the commons](/blog/enclosure-communs-vol-revente-legislation).)
+
+### Myth 3: "The program will ruin the economy"
+
+**What they tell us**: redistributing kills growth.
+
+**The reality**: redistribution **stimulates** demand (the poor spend, the rich hoard). The most egalitarian countries (Nordic) are also among the most prosperous. "Ruin" is not in redistribution: it is in concentration. (See [inequality](/blog/simulateur-redistribution-quebec-canada-2026).)
+
+## The point: the question is not cost, it is distribution
+
+There is no "lack of money". There is a **capture**: billions diverted to the rich, the banks, the wars, and the prisons. The program's costing is not a list of expenses: it is a **list of reappropriations**. Every billion taken back from capital is a billion returned to the people.
+
+This is the lesson of this whole blog: **poverty is not a fatality, it is a theft.** The costing proves it - figures in hand.
+
+## Explore in the simulator
+
+Our simulator models precisely these levers: wealth tax (IRP), lifetime wage (CSGU), nationalizations, transactions tax. Adjust them and watch the budget balance - and poverty recede.
+
+👉 **[Open the simulator](/simulator)**
+
+> Money is not the problem. It is who it belongs to.
+
+---
+
+**Sources**: this costing relies on our simulator (Statistics Canada, PBO, Revenu Quebec data) · Piketty, *Capital in the Twenty-First Century* (2013) · Saez & Zucman, *The Triumph of Injustice* (2019) · *Cost of the penal system* (~$15B/yr) · *Tax evasion in Canada* (PBO) · Tobin, *transactions tax* (1972).`,
+  },
+
+  {
+    id: "nationalite-citoyennete-naturalisation-frontieres",
+    title: "La nationalité n'est pas une nature : citoyenneté, naturalisation, et la fin des frontières",
+    titleEn: "Nationality is not nature: citizenship, naturalization, and the end of borders",
+    excerpt: "Naître ici ou là-bas décide de tout : où tu peux vivre, travailler, être soigné. La nationalité est une fiction juridique qui trie les humains en « citoyens » et « étrangers ». Voici ce qu'elle est, ses mythes, et l'idée de l'abolir.",
+    excerptEn: "Being born here or there decides everything: where you can live, work, be cared for. Nationality is a legal fiction sorting humans into 'citizens' and 'foreigners'. Here is what it is, its myths, and the idea of abolishing it.",
+    date: "2026-10-24",
+    category: "Démocratie & Société",
+    slug: "nationalite-citoyennete-naturalisation-frontieres",
+    content: `Où tu es né·e décide de tout : où tu peux vivre, travailler, te soigner, voter, exister légalement. Cette ligne invisible s'appelle la **nationalité**. On nous la présente comme une évidence naturelle - « je suis Français », « je suis Canadienne », comme on dirait « je suis grand » ou « j'ai les yeux bruns ». C'est faux : la nationalité est une **fiction juridique**, inventée, imposée, et qui **trie** les humains. Cette note complète [notre note sur les frontières](/blog/immigration-frontieres-xenophobie).
+
+## La nationalité : une invention récente et violente
+
+La nationalité - l'appartenance légale à un État - n'a rien de naturel. Elle est une **invention de l'État moderne**, née avec la bureaucratie, les passeports et les frontières. Avant elle, on appartenait à une **communauté**, une ville, un clan, une religion - des appartenances **multiples et mouvantes**, pas une carte d'identité.
+
+La nationalité a une fonction précise : **trier**. Elle sépare les « citoyens » (qui ont des droits) des « étrangers » (qui en ont moins, ou aucun). Elle transforme le hasard de la naissance en **destin** : naître du bon côté de la frontière, c'est gagner à la loterie de la vie ; naître du mauvais côté, c'est en être exclu.
+
+## La naturalisation : la porte étroite
+
+La **naturalisation** - le processus par lequel un·e étranger·ère devient citoyen·ne - est présentée comme une « ouverture ». En réalité, c'est une **porte étroite** : des années d'attente, des milliers d'euros de frais, des conditions de revenu, de langue, de « bonne conduite ». On ne « devient » pas citoyen : on **achète** le droit d'exister, au prix d'une loyauté démontrée.
+
+Et pour celles et ceux qui échouent, ou qui ne peuvent pas, il reste l'**apatridie** : des millions de personnes **sans nationalité**, privées de tout droit, de toute existence légale - des fantômes administratifs. (Voir [notre note sur les frontières](/blog/immigration-frontieres-xenophobie).)
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « La nationalité est naturelle, on est né français ou canadien »
+
+**Ce qu'on nous dit** : c'est une identité, une essence.
+
+**La réalité** : la nationalité est une **construction juridique récente**, pas une essence. Elle change avec les frontières (des peuples entiers ont changé de nationalité sans bouger), et elle est **imposée** - on ne la choisit pas à la naissance.
+
+### Mythe 2 : « La nationalité garantit l'égalité entre citoyens »
+
+**Ce qu'on nous dit** : au moins, entre citoyens, on est égaux.
+
+**La réalité** : la citoyenneté n'abolit pas les inégalités de **classe**, de **race**, de **genre** - elle les **masque** derrière une appartenance commune. Et elle sert surtout à **exclure** les étrangers de droits que le capital, lui, franchit librement (les capitaux n'ont pas de frontières ; les travailleur·euse·s, si).
+
+### Mythe 3 : « Sans nationalité, ce serait le chaos »
+
+**Ce qu'on nous dit** : il faut bien des frontières et des papiers pour s'organiser.
+
+**La réalité** : les humains se sont organisés **sans** nationalité pendant des millénaires - par des communautés, des villes, des réseaux. La nationalité n'est pas la condition de l'organisation : c'est un **outil de contrôle**. La liberté de circulation et la citoyenneté universelle sont des alternatives **viables** (et déjà esquissées par le droit d'asile, le droit international).
+
+## La stratégie : abolir la nationalité, libérer la mobilité
+
+**1. La citoyenneté pour toutes et tous.** La régularisation universelle : des papiers pour toutes et tous, sans condition. La fin de l'apatridie.
+
+**2. La liberté de circulation.** Le droit de se déplacer et de s'installer comme un **droit humain**, pas comme un privilège de naissance.
+
+**3. S'attaquer aux causes.** Les gens fuient la guerre, la pauvreté, le climat - produits par l'impérialisme. Abolir les frontières passe par la **fin de l'impérialisme** (voir [notre note](/blog/imperialisme-guerre-pillage-domination)).
+
+**4. Déconstruire le « citoyen/étranger ».** La division entre « nous » (les citoyens) et « eux » (les étrangers) est une **arme** du capital pour diviser les exploité·e·s. La solidarité internationale des travailleur·euse·s la défait.
+
+**5. L'appartenance comme choix, pas comme destin.** Des appartenances **multiples et choisies** (à une ville, une communauté, un projet), au lieu d'une nationalité unique et imposée.
+
+La leçon est simple : **on ne « naît » pas français, on est assigné français.** La nationalité est une cage administrative qui trie les humains au profit des États et du capital. L'abolir, c'est libérer la mobilité - et reconnaître que notre seule vraie appartenance, c'est l'humanité.
+
+## Explorez dans le simulateur
+
+Le module « immigration » de notre simulateur modélise l'ouverture des frontières et ses impacts. Activez-le et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> On ne naît pas d'une nationalité. On y est assigné.
+
+---
+
+**Sources** : Anderson, *Imagined Communities* (1983, la nation comme construction) · Arendt, *Les Origines du totalitarisme* (1951, l'apatridie) · *Le passeport et l'histoire de la nationalité* (Torpey, *The Invention of the Passport*, 2000) · *La naturalisation* (conditions, frais) · HCR, *Les apatrides* (millions) · Sharma, *Home Rule* (2020) · Balibar, *Nous, citoyens d'Europe ?* (2001).`,
+    contentEn: `Where you were born decides everything: where you can live, work, be cared for, vote, legally exist. This invisible line is called **nationality**. We are told it is a natural obviousness - "I am French", "I am Canadian", as one would say "I am tall" or "I have brown eyes". False: nationality is a **legal fiction**, invented, imposed, and one that **sorts** humans. This note completes [our note on borders](/blog/immigration-frontieres-xenophobie).
+
+## Nationality: a recent and violent invention
+
+Nationality - legal belonging to a State - is in no way natural. It is an **invention of the modern State**, born with bureaucracy, passports, and borders. Before it, one belonged to a **community**, a city, a clan, a religion - **multiple and shifting** belongings, not an identity card.
+
+Nationality has a precise function: **sorting**. It separates "citizens" (who have rights) from "foreigners" (who have fewer, or none). It turns the accident of birth into **destiny**: being born on the right side of the border is winning the lottery of life; being born on the wrong side is being excluded from it.
+
+## Naturalization: the narrow gate
+
+**Naturalization** - the process by which a foreigner becomes a citizen - is presented as an "opening". In reality, it is a **narrow gate**: years of waiting, thousands in fees, income, language, and "good conduct" conditions. One does not "become" a citizen: one **buys** the right to exist, at the price of demonstrated loyalty.
+
+And for those who fail, or cannot, there remains **statelessness**: millions of people **without nationality**, deprived of every right, of any legal existence - administrative ghosts. (See [our note on borders](/blog/immigration-frontieres-xenophobie).)
+
+## What they tell us / The reality
+
+### Myth 1: "Nationality is natural, one is born French or Canadian"
+
+**What they tell us**: it is an identity, an essence.
+
+**The reality**: nationality is a **recent legal construct**, not an essence. It changes with borders (whole peoples changed nationality without moving), and it is **imposed** - one does not choose it at birth.
+
+### Myth 2: "Nationality guarantees equality between citizens"
+
+**What they tell us**: at least, between citizens, we are equal.
+
+**The reality**: citizenship does not abolish **class, race, gender** inequalities - it **masks** them behind a common belonging. And it serves above all to **exclude** foreigners from rights that capital freely crosses (capital has no borders; workers do).
+
+### Myth 3: "Without nationality, it would be chaos"
+
+**What they tell us**: we need borders and papers to organize.
+
+**The reality**: humans organized **without** nationality for millennia - through communities, cities, networks. Nationality is not the condition of organization: it is a **tool of control**. Freedom of movement and universal citizenship are **viable** alternatives (already sketched by the right of asylum, international law).
+
+## The strategy: abolish nationality, free mobility
+
+**1. Citizenship for all.** Universal regularization: papers for all, without condition. The end of statelessness.
+
+**2. Freedom of movement.** The right to move and settle as a **human right**, not a birth privilege.
+
+**3. Attack the causes.** People flee war, poverty, climate - products of imperialism. Abolishing borders means **ending imperialism** (see [our note](/blog/imperialisme-guerre-pillage-domination)).
+
+**4. Deconstruct "citizen/foreigner".** The division between "us" (citizens) and "them" (foreigners) is a **weapon** of capital to divide the exploited. International workers' solidarity undoes it.
+
+**5. Belonging as choice, not destiny.** **Multiple and chosen** belongings (to a city, a community, a project), instead of a single, imposed nationality.
+
+The lesson is simple: **one is not "born" French, one is assigned French.** Nationality is an administrative cage sorting humans for the benefit of States and capital. Abolishing it is freeing mobility - and recognizing that our only true belonging is humanity.
+
+## Explore in the simulator
+
+The "immigration" module of our simulator models open borders and their impacts. Activate it and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> One is not born of a nationality. One is assigned to it.
+
+---
+
+**Sources**: Anderson, *Imagined Communities* (1983, the nation as construct) · Arendt, *The Origins of Totalitarianism* (1951, statelessness) · *The passport and the history of nationality* (Torpey, *The Invention of the Passport*, 2000) · *Naturalization* (conditions, fees) · UNHCR, *Stateless persons* (millions) · Sharma, *Home Rule* (2020) · Balibar, *We, the People of Europe?* (2001).`,
+  },
+
+  {
+    id: "cynisme-intelligence-pose-dialogue",
+    title: "Le cynisme n'est pas l'intelligence : démonter la pose du « tout est pourri »",
+    titleEn: "Cynicism is not intelligence: dismantling the 'everything is rotten' pose",
+    excerpt: "« Tout est pourri, et le dire prouve que je suis lucide. » Cette pose est la maladie de notre époque : elle paralyse, empoisonne le dialogue, et se fait passer pour de l'intelligence. Voici ses origines, ses conséquences, et l'alternative : le pessimisme de l'intellect, l'optimisme de la volonté.",
+    excerptEn: "'Everything is rotten, and saying so proves I am lucid.' This pose is the illness of our time: it paralyzes, poisons dialogue, and passes itself off as intelligence. Here are its origins, its consequences, and the alternative: pessimism of the intellect, optimism of the will.",
+    date: "2026-10-25",
+    category: "Démocratie & Société",
+    slug: "cynisme-intelligence-pose-dialogue",
+    content: `Il y a une pose qui tue le dialogue avant qu'il ne commence : le **cynisme**. « De toute façon, tout est pourri. » « Les politiciens sont tous corrompus. » « Rien ne changera jamais. » Et surtout : « **le dire, c'est être intelligent.** » Cette confusion - entre cynisme et intelligence - est l'une des plus efficaces fabriques de résignation. Cette note la démonte, en complément de [notre note sur la fabrique du consentement](/blog/fabrication-consentement-propagande-medias) et [le réalisme capitaliste](/blog/art-culture-imagination-lutte).
+
+## La pose : le cynisme comme preuve de lucidité
+
+Le cynisme se présente comme de l'**intelligence** : voir le pire, c'est être « lucide » ; espérer, c'est être « naïf ». Cette pose a un pouvoir immense : elle **désarme** quiconque ose proposer autre chose. « Ton idéal est beau, mais sois réaliste. »
+
+Or, le cynisme n'est pas de la lucidité. C'est de la **résignation déguisée**. La lucidité voit les problèmes **et** les possibilités ; le cynisme ne voit que les problèmes, et conclut à l'impuissance. Ce n'est pas voir plus clair : c'est **voir moins**, en se croyant supérieur.
+
+## Les origines : d'où vient la pose ?
+
+Le cynisme n'est pas né de rien. Il a des **origines** :
+
+- **Le réalisme capitaliste** (Fisher) : la conviction martelée qu'« il n'y a pas d'alternative ». Si le monde est « comme ça », alors tout espoir est naïf, et le cynisme est la seule posture « adulte ».
+- **La « realpolitik »** : le culte du « réalisme » qui confond cruauté et lucidité, et méprise l'idéal comme une faiblesse.
+- **La protection.** Le cynisme est aussi un **bouclier** : ne rien espérer, c'est ne jamais être déçu. On se protège de la déception en renonçant à l'espoir.
+
+Mais cette protection a un prix : elle **paralyse**. Le cynique ne se bat pas - il commente.
+
+## Les conséquences : un dialogue empoisonné
+
+Le cynisme n'est pas une posture privée. Il a des **conséquences collectives** :
+
+- **Il paralyse l'action.** « À quoi bon ? » est la phrase qui tue avant d'agir. Le cynisme est la meilleure arme du statu quo : il fait le travail de la résignation.
+- **Il empoisonne le dialogue.** Le cynique ne discute pas : il **raille**. Il ne propose rien : il **démolit**. La conversation devient un concours de désillusion, où l'on mesure qui est le plus « lucide » - c'est-à-dire le plus désespéré.
+- **Il isole.** Le cynisme présente la solidarité comme une naïveté, l'engagement comme une illusion. Il rend honteux d'espérer - et coupe les gens de leur propre capacité d'agir.
+- **Il protège le système.** Pendant qu'on se convainc que « rien ne changera », ceux qui profitent du système continuent, tranquilles.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « Le cynisme, c'est l'intelligence »
+
+**Ce qu'on nous dit** : voir le pire, c'est être lucide.
+
+**La réalité** : la lucidité voit le pire **et** le possible. Le cynisme ne voit que le pire, et conclut à l'impuissance. C'est une **vision partielle** qui se fait passer pour une vision supérieure. L'intelligence, c'est la **complexité** ; le cynisme, c'est la **paresse** du « tout est pourri ».
+
+### Mythe 2 : « L'espoir est naïf »
+
+**Ce qu'on nous dit** : espérer, c'est être un·e enfant.
+
+**La réalité** : l'espoir n'est pas la naïveté - c'est une **décision**, fondée sur des preuves (les gens se sont toujours révoltés, les choses ont toujours changé). Le cynisme, lui, est la naïveté de croire que « rien ne changera jamais » - alors que tout a toujours changé.
+
+### Mythe 3 : « Être critique, c'est être négatif »
+
+**Ce qu'on nous dit** : la critique, c'est dire ce qui ne va pas.
+
+**La réalité** : la vraie critique est **constructive** - elle dit ce qui ne va pas **et** ce qu'on peut faire. La négativité pure, sans proposition, n'est pas de la critique : c'est de la **résignation**. Gramsci l'a résumé : « **pessimisme de l'intellect, optimisme de la volonté** » - voir les choses telles qu'elles sont, et agir quand même.
+
+## La stratégie : le pessimisme de l'intellect, l'optimisme de la volonté
+
+**1. Distinguer lucidité et cynisme.** La lucidité nomme les problèmes **pour les résoudre** ; le cynisme les nomme **pour s'en laver**. La première arme est de faire la différence.
+
+**2. Refuser la pose.** Quand quelqu'un raille, répondre par une **proposition**. Le cynisme se nourrit de la résignation ; il meurt de l'action.
+
+**3. L'espoir fondé sur la preuve.** L'espoir n'est pas un sentiment : c'est une **analyse**. Les gens se sont toujours organisés, les systèmes sont toujours tombés. L'espoir est **rationnel**.
+
+**4. L'action, pas le commentaire.** Le cynique commente ; l'engagé·e agit. Et l'action, même petite, est la seule réponse au « à quoi bon ? ».
+
+**5. La solidarité contre la dérision.** Le cynisme isole ; la solidarité relie. Se retrouver, s'organiser, agir ensemble - c'est la fin du cynisme.
+
+La leçon est simple : **le cynisme n'est pas une intelligence, c'est une capitulation.** Et la capitulation, elle, profite à celles et ceux qui veulent que rien ne change. L'espoir n'est pas naïf : c'est le premier acte de résistance.
+
+## Explorez dans le simulateur
+
+Notre simulateur est, en lui-même, une réponse au cynisme : des alternatives **chiffrées et modélisées**, pas des rêves. Explorez-les, et voyez que « autre chose » n'est pas un slogan - c'est une possibilité.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> Le cynisme est la paresse de l'intelligence. L'espoir est son courage.
+
+---
+
+**Sources** : Gramsci, *Cahiers de prison* (« pessimisme de l'intellect, optimisme de la volonté ») · Fisher, *Capitalist Realism* (2009) · Solnit, *L'Espoir à l'état brut* (2016) · Freire, *Pédagogie de l'espoir* (1992) · *Le cynisme antique et moderne* (Sloterdijk, *Critique de la raison cynique*, 1983) · Zinn, *L'Impossible Neutralité* (1994).`,
+    contentEn: `There is a pose that kills dialogue before it begins: **cynicism**. "Anyway, everything is rotten." "Politicians are all corrupt." "Nothing will ever change." And above all: "**saying it is being intelligent.**" This confusion - between cynicism and intelligence - is one of the most effective factories of resignation. This note dismantles it, completing [our note on manufacturing consent](/blog/fabrication-consentement-propagande-medias) and [capitalist realism](/blog/art-culture-imagination-lutte).
+
+## The pose: cynicism as proof of lucidity
+
+Cynicism presents itself as **intelligence**: seeing the worst is being "lucid"; hoping is being "naive". This pose has immense power: it **disarms** anyone who dares propose something else. "Your ideal is beautiful, but be realistic."
+
+Yet cynicism is not lucidity. It is **resignation in disguise**. Lucidity sees the problems **and** the possibilities; cynicism sees only the problems, and concludes powerlessness. It is not seeing more clearly: it is **seeing less**, while believing itself superior.
+
+## The origins: where does the pose come from?
+
+Cynicism was not born of nothing. It has **origins**:
+
+- **Capitalist realism** (Fisher): the hammered conviction that "there is no alternative". If the world is "like that", then all hope is naive, and cynicism is the only "adult" posture.
+- **"Realpolitik"**: the cult of "realism" that confuses cruelty with lucidity, and scorns the ideal as a weakness.
+- **Protection.** Cynicism is also a **shield**: hoping for nothing means never being disappointed. One protects oneself from disappointment by renouncing hope.
+
+But this protection has a price: it **paralyzes**. The cynic does not fight - they comment.
+
+## The consequences: a poisoned dialogue
+
+Cynicism is not a private posture. It has **collective consequences**:
+
+- **It paralyzes action.** "What's the point?" is the sentence that kills before acting. Cynicism is the best weapon of the status quo: it does resignation's work.
+- **It poisons dialogue.** The cynic does not discuss: they **mock**. They propose nothing: they **demolish**. Conversation becomes a contest of disillusion, measuring who is more "lucid" - that is, more desperate.
+- **It isolates.** Cynicism presents solidarity as naivety, commitment as illusion. It makes hoping shameful - and cuts people off from their own capacity to act.
+- **It protects the system.** While we convince ourselves "nothing will change", those who profit from the system continue, undisturbed.
+
+## What they tell us / The reality
+
+### Myth 1: "Cynicism is intelligence"
+
+**What they tell us**: seeing the worst is being lucid.
+
+**The reality**: lucidity sees the worst **and** the possible. Cynicism sees only the worst, and concludes powerlessness. It is a **partial vision** passing itself off as a superior one. Intelligence is **complexity**; cynicism is the **laziness** of "everything is rotten".
+
+### Myth 2: "Hope is naive"
+
+**What they tell us**: hoping is being a child.
+
+**The reality**: hope is not naivety - it is a **decision**, grounded in evidence (people have always revolted, things have always changed). Cynicism is the naivety of believing "nothing will ever change" - when everything has always changed.
+
+### Myth 3: "Being critical is being negative"
+
+**What they tell us**: critique is saying what's wrong.
+
+**The reality**: real critique is **constructive** - it says what's wrong **and** what can be done. Pure negativity, without proposal, is not critique: it is **resignation**. Gramsci summed it up: "**pessimism of the intellect, optimism of the will**" - seeing things as they are, and acting anyway.
+
+## The strategy: pessimism of the intellect, optimism of the will
+
+**1. Distinguish lucidity from cynicism.** Lucidity names problems **to solve them**; cynicism names them **to wash its hands of them**. The first weapon is making the difference.
+
+**2. Refuse the pose.** When someone mocks, answer with a **proposal**. Cynicism feeds on resignation; it dies of action.
+
+**3. Hope grounded in proof.** Hope is not a feeling: it is an **analysis**. People have always organized, systems have always fallen. Hope is **rational**.
+
+**4. Action, not commentary.** The cynic comments; the engaged act. And action, even small, is the only answer to "what's the point?".
+
+**5. Solidarity against derision.** Cynicism isolates; solidarity connects. Finding each other, organizing, acting together - that is the end of cynicism.
+
+The lesson is simple: **cynicism is not an intelligence, it is a capitulation.** And capitulation benefits those who want nothing to change. Hope is not naive: it is the first act of resistance.
+
+## Explore in the simulator
+
+Our simulator is, in itself, an answer to cynicism: **costed and modelled** alternatives, not dreams. Explore them, and see that "something else" is not a slogan - it is a possibility.
+
+👉 **[Open the simulator](/simulator)**
+
+> Cynicism is the laziness of intelligence. Hope is its courage.
+
+---
+
+**Sources**: Gramsci, *Prison Notebooks* ("pessimism of the intellect, optimism of the will") · Fisher, *Capitalist Realism* (2009) · Solnit, *Hope in the Dark* (2016) · Freire, *Pedagogy of Hope* (1992) · *Ancient and modern cynicism* (Sloterdijk, *Critique of Cynical Reason*, 1983) · Zinn, *The Impossible Neutrality* (1994).`,
   },
 ];
 
