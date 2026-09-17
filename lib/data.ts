@@ -15667,6 +15667,18 @@ Autrement dit : **ce n'est pas « frapper aux portes » qui marche. C'est écout
 
 **7. La colère et l'espoir, pas la résignation.** Aux non-votants, la gauche doit dire la vérité : « vous n'êtes pas apathiques, vous êtes **abandonné·e·s**. » Et offrir, non pas un candidat, mais un **mouvement**.
 
+## La méthode : la campagne comme organisation
+
+Aller vers les gens, ce n'est pas distribuer des tracts. C'est une **méthode**, et elle a un nom : l'**organisation**. Trois outils, éprouvés :
+
+**1. Le récit public (Marshall Ganz).** Le sociologue et organisateur Marshall Ganz - artisan de la campagne Obama 2008 - a formalisé la technique du « récit public » : trois histoires, enchaînées. Le **récit de soi** (pourquoi je me bats), le **récit de nous** (nos valeurs partagées), le **récit de maintenant** (l'urgence d'agir). On ne convainc pas avec des arguments : on convainc avec un récit qui relie.
+
+**2. Le « canvass d'écoute ».** Le deep canvassing a une technique précise : on **écoute d'abord**, sans juger. Des questions ouvertes (« qu'est-ce qui est dur, ici, en ce moment ? »), des récits échangés, jamais de sermon. C'est le contraire du démarchage : on ne vend pas, on **rencontre**. (Voir [notre note sur la nature humaine](/blog/mythe-nature-humaine-egoisme-cooperation-altruisme) : la conversation profonde change les esprits.)
+
+**3. L'organisation relationnelle, pas le marketing de masse.** Jane McAlevey, organisatrice syndicale, distingue l'**organisation** (construire des leaders, des comités, du pouvoir durable) de la **mobilisation** (rassembler une foule un jour, sans lendemain). La gauche qui gagne **organise** : des rencontres de maison, des conversations en tête-à-tête, des comités de quartier - du pouvoir qui **reste**, pas des meetings qui s'évaporent.
+
+C'est cette méthode que Mamdani, LFI et les autres ont appliquée. Ce n'est pas de la magie : c'est de l'**organisation**. Et ça s'apprend.
+
 ## L'exhortation
 
 La gauche a une tentation mortelle : croire qu'elle gagnera en lissant son message, en courtisant le centre, en imitant la droite, en dépensant en publicité. C'est faux, et la science le dit. **Ce qui gagne, c'est le terrain. Ce qui gagne, c'est d'aller vers les gens, de les écouter, de leur parler d'égal à égal, et de les organiser.**
@@ -15729,6 +15741,18 @@ In other words: **it is not "knocking on doors" that works. It is listening, tru
 
 **7. Anger and hope, not resignation.** To non-voters, the left must tell the truth: "you are not apathetic, you are **abandoned**." And offer, not a candidate, but a **movement**.
 
+## The method: the campaign as organization
+
+Going to the people is not handing out flyers. It is a **method**, and it has a name: **organizing**. Three proven tools:
+
+**1. Public narrative (Marshall Ganz).** Sociologist and organizer Marshall Ganz - architect of the Obama 2008 campaign - formalized the "public narrative" technique: three linked stories. The **story of self** (why I fight), the **story of us** (our shared values), the **story of now** (the urgency to act). You don't convince with arguments: you convince with a narrative that connects.
+
+**2. The "listening canvass".** Deep canvassing has a precise technique: **listen first**, without judging. Open questions ("what is hard here, right now?"), exchanged stories, never a lecture. It is the opposite of door-to-door selling: you don't sell, you **meet**. (See [our note on human nature](/blog/mythe-nature-humaine-egoisme-cooperation-altruisme): deep conversation changes minds.)
+
+**3. Relational organizing, not mass marketing.** Jane McAlevey, union organizer, distinguishes **organizing** (building leaders, committees, durable power) from **mobilizing** (gathering a crowd one day, with no tomorrow). The left that wins **organizes**: house meetings, one-on-one conversations, neighbourhood committees - power that **stays**, not rallies that evaporate.
+
+This is the method Mamdani, LFI, and others applied. It is not magic: it is **organizing**. And it can be learned.
+
 ## The exhortation
 
 The left has a mortal temptation: to believe it will win by smoothing its message, courting the centre, imitating the right, spending on advertising. It is false, and science says so. **What wins is the ground. What wins is going to people, listening to them, speaking to them as equals, and organizing them.**
@@ -15746,6 +15770,191 @@ Our electoral simulator models the impact of **mobilizing non-voters** on the re
 ---
 
 **Sources**: *How DSA Built Zohran Mamdani's Electoral Machine* (The Nation) · AP, *How Zohran Mamdani's 'joyous' ground game toppled Cuomo* (1 million doors, 104,000 volunteers) · Broockman & Kalla, *Durably reducing transphobia / exclusionary attitudes* (2016, 2019) · Kalla & Broockman, *The Minimal Persuasive Effects of Campaign Contact* (APSR, 2018, 49 experiments) · People's Action, *Deep Canvass Political Persuasion Experiment* (2020) · PLOS One, *400 million voting records* (turnout disparities) · Pew, *Voter turnout 2020-2024* · Knight Foundation, *The Untold Story of American Non-Voters* · LFI, *popular caravans and door-to-door*. `,
+  },
+
+  {
+    id: "armee-de-reserve-capital-chomage-precarite",
+    title: "L'armée de réserve du capital : pourquoi le chômage n'est pas un accident",
+    titleEn: "Capital's reserve army: why unemployment is not an accident",
+    excerpt: "En 2021, 4,4 millions d'Américain·e·s ont démissionné en un mois - parce que la pandémie avait, un instant, vidé l'armée de réserve, et que les travailleur·euse·s ont retrouvé du pouvoir. Voici le concept marxiste le plus important qu'on ne nomme jamais : le chômage n'est pas un accident, c'est le carburant du capital. Et on peut l'abolir.",
+    excerptEn: "In 2021, 4.4 million Americans quit in a month - because the pandemic had, for an instant, emptied the reserve army, and workers regained power. Here is the most important Marxist concept never named: unemployment is not an accident, it is capital's fuel. And it can be abolished.",
+    date: "2026-11-02",
+    category: "Économie politique",
+    slug: "armee-de-reserve-capital-chomage-precarite",
+    content: `En 2021, aux États-Unis, **4,4 millions de personnes** ont démissionné en un seul mois - un record en vingt ans. Pourquoi ? Parce que la pandémie avait, un bref instant, **réduit l'armée de réserve** - et que les travailleur·euse·s, soudain plus rares, ont retrouvé du pouvoir : iels ont pu exiger, démissionner, se faire respecter. C'est la preuve, en acte, du concept le plus important que vous n'avez peut-être jamais entendu nommer : **l'armée industrielle de réserve**. Cette note l'explique, en complément de [notre note sur la classe](/blog/classe-ouvriere-precariat-analyse), [l'aliénation](/blog/alienation-travail-sens-marx) et [la technologie](/blog/technologie-ia-surveillance-capitalisme).
+
+## Le concept : Marx, *Le Capital*, chapitre 25
+
+Marx l'a théorisé en 1867 : le capitalisme **a besoin** d'une masse de travailleur·euse·s de réserve - des chômeur·euse·s, des précaires, des sous-employé·e·s - prêts à accepter n'importe quoi pour survivre. Cette « **armée industrielle de réserve** » (ou « surpopulation relative ») se décline en plusieurs formes :
+
+- **Flottante** : les travailleur·euse·s licencié·e·s puis réembauché·e·s, au gré des cycles.
+- **Latente** : les paysan·ne·s et travailleur·euse·s des campagnes, prêts à affluer vers la ville.
+- **Stagnante** : le sous-emploi chronique, les petits boulots irréguliers.
+- **Le paupérisme** : celles et ceux qui sont hors du marché du travail, survivant d'assistance.
+
+À quoi sert cette armée ? À une chose, décisive : **maintenir les salaires bas et discipliner les travailleur·euse·s.** Tant qu'il y a une file d'attente de gens prêts à accepter moins, celles et ceux qui travaillent n'ont **aucun pouvoir** de négociation. La menace du remplacement - par le chômeur, le précaire, le migrant, la machine - est le **fouet** qui tient les salarié·e·s en respect.
+
+## Les formes contemporaines : l'armée de réserve n'a pas disparu, elle a changé de visage
+
+- **Le précariat** : les gig workers, les intérimaires, les CDD enchaînés, les auto-entrepreneur·euse·s - des millions de personnes **sans sécurité**, disponibles à la demande. (Voir [notre note sur la classe](/blog/classe-ouvriere-precariat-analyse).)
+- **La sous-traitance et l'ubérisation** : on remplace le salarié protégé par le « partenaire » précaire, payé à la tâche, sans droits.
+- **La main-d'œuvre migrante** : l'armée de réserve **mondialisée** - des travailleur·euse·s immigré·e·s, souvent sans statut, qu'on peut exploiter et menacer d'expulsion. (Voir [notre note sur l'immigration](/blog/immigration-frontieres-xenophobie).)
+- **L'automatisation** : la réserve la plus redoutable - la **machine**, qui ne se syndique pas, ne tombe pas malade, ne réclame rien. (Voir [notre note sur la technologie](/blog/technologie-ia-surveillance-capitalisme).)
+
+## Comment le système a géré les crises récentes
+
+**La COVID (2020-2021).** La pandémie a d'abord **licencié** en masse - grossissant l'armée de réserve. Puis, fait révélateur, elle a **révélé** qui étaient les « essentiels » : les soignant·e·s, les livreur·euse·s, les caissier·ère·s - précisément les plus précaires, les moins payé·e·s, qu'on a sacrifié·e·s au nom du « travail essentiel » sans leur donner les droits correspondants. (Une infirmière sur cinq a quitté le métier aux États-Unis.)
+
+Mais ensuite, un phénomène inattendu a tout démontré : la **Grande Démission**. Quand la main-d'œuvre s'est faite rare (la réserve ayant fondu), les travailleur·euse·s ont **retrouvé du pouvoir** - et ont démissionné en masse, exigeant de meilleurs salaires et le respect. Les raisons citées (Pew) : bas salaires, aucune possibilité d'avancement, sentiment d'être méprisé·e. **C'est l'armée de réserve, en négatif : quand elle se vide, les salaires montent ; quand elle se remplit, ils retombent.**
+
+**L'IA (2023-...).** Goldman Sachs estime que **300 millions d'emplois** dans le monde sont exposés à l'automatisation par l'IA - environ deux emplois sur trois sont touchés à des degrés divers. La réponse du système est prévisible : on parle de « reconversion », de « montée en compétences » - c'est-à-dire qu'on renvoie la responsabilité **sur l'individu** (« forme-toi »), pendant que l'armée de réserve **grossit**. L'IA n'est pas une « libération » : c'est, pour l'instant, un **élargissement massif de l'armée de réserve**.
+
+## Les répercussions, domaine par domaine
+
+- **Travail et salaires** : la stagnation des salaires depuis des décennies, malgré la croissance - parce que la réserve pèse. La « course vers le bas ».
+- **Santé** : le sacrifice des « essentiels » pendant la COVID, le stress, l'épuisement. La précarité rend malade.
+- **Logement** : la précarité de l'emploi se traduit en insécurité du logement - impossible de se loger dignement quand on ne sait pas si l'on aura un revenu demain. (Voir [notre note sur le logement](/blog/mythes-logement-abordable-montreal).)
+- **Santé mentale** : l'angoisse d'être **remplaçable**, de ne jamais « en faire assez », la peur du lendemain. (Voir [notre note sur la dépression](/blog/sante-mentale-sens-capitalisme) et [l'aliénation](/blog/alienation-travail-sens-marx).)
+- **Politique** : le précariat, épuisé et méprisé, se détourne de la politique - et l'abstention fait gagner le statu quo. (Voir [notre note sur les non-votants](/blog/bataille-non-votants-gauche-campagne-terrain).)
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « Le chômage est un accident, un dysfonctionnement »
+
+**Ce qu'on nous dit** : le chômage est un « problème » à régler.
+
+**La réalité** : le chômage n'est pas un accident - c'est une **nécessité structurelle**. Le capital a besoin d'une réserve de main-d'œuvre pour maintenir les salaires bas. Le « plein-emploi » est une menace pour lui, pas un objectif.
+
+### Mythe 2 : « La croissance crée le plein-emploi »
+
+**Ce qu'on nous dit** : quand l'économie va bien, tout le monde travaille.
+
+**La réalité** : même en pleine croissance, il reste une armée de réserve - c'est précisément ce qui permet la croissance **sans** hausse des salaires. La croissance enrichit le capital, pas le travail. (Voir [notre note sur la finance](/blog/finance-dette-monnaie-systeme-financier).)
+
+### Mythe 3 : « L'IA va libérer le travail »
+
+**Ce qu'on nous dit** : l'automatisation libérera du temps pour tous.
+
+**La réalité** : les gains de productivité vont au **capital**, pas au travail. L'IA, sans redistribution, grossit l'armée de réserve - et la machine devient le plus puissant levier de **disciplinarisation** jamais inventé. (Voir [notre note sur la technologie](/blog/technologie-ia-surveillance-capitalisme).)
+
+### Mythe 4 : « Le plein-emploi est possible sans sortir du capitalisme »
+
+**Ce qu'on nous dit** : avec de bonnes politiques, on peut atteindre le plein-emploi.
+
+**La réalité** : le plein-emploi **détruirait** le pouvoir du capital sur le travail. Le capitalisme le combat donc, par tous les moyens - chômage, précarité, immigration docile, automatisation. Le plein-emploi n'est possible qu'en **abolissant** l'armée de réserve - c'est-à-dire en sortant du marché du travail lui-même.
+
+## La stratégie : abolir l'armée de réserve
+
+**1. Le salaire à vie (CSGU).** La clé : **découpler la survie de l'emploi**. Si personne ne peut être réduit à accepter n'importe quoi pour manger, l'armée de réserve perd son pouvoir. Le salaire à vie est l'**abolition** de l'armée de réserve - la fin du chantage à la précarité.
+
+**2. La garantie d'emploi.** Un emploi public garanti pour toutes et tous, à salaire décent - pour qu'il n'y ait **plus de réserve** de gens désespérés.
+
+**3. La réduction du temps de travail.** Partager le travail : la semaine de 32 heures, contre le chômage et le surmenage - pour que la machine travaille pour nous, pas contre nous.
+
+**4. La dé-marchandisation.** Sortir le logement, la santé, l'éducation du marché - pour que la survie ne dépende plus du marché du travail. (Voir [notre programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal).)
+
+**5. La sécurité pour les migrant·e·s.** Régulariser, donner des droits égaux - pour que la main-d'œuvre migrante ne soit plus une armée de réserve exploitable.
+
+La leçon est simple : **le chômage n'est pas un échec du capitalisme - c'est son carburant.** Tant qu'il y aura une armée de réserve prête à accepter moins, les salaires resteront bas et le pouvoir restera au capital. L'abolir - par le salaire à vie, la garantie d'emploi, la réduction du temps de travail - c'est désarmer le capital, et rendre au travail son pouvoir.
+
+## Explorez dans le simulateur
+
+Le module CSGU (salaire à vie) et la garantie d'emploi, dans notre simulateur, modélisent l'abolition de l'armée de réserve. Activez-les et observez ce que change la fin du chantage à la précarité.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> Le chômage n'est pas un accident. C'est l'arme du capital. La désarmer, c'est la première des libérations.
+
+---
+
+**Sources** : Marx, *Le Capital*, livre I, ch. 25 (« l'armée industrielle de réserve ») · Pew, *The Great Resignation* (2022, 4,4 M de démissions/mois, les raisons) · BLS, *Monthly Labor Review* (la Grande Démission) · The Atlantic, *Why Health-Care Workers Are Quitting* (1/5 a quitté) · Goldman Sachs, *AI and the Global Workforce* (300 M d'emplois exposés) · Standing, *Le Précariat* (2011) · WEF, *Future of Jobs*. `,
+    contentEn: `In 2021, in the United States, **4.4 million people** quit their jobs in a single month - a twenty-year record. Why? Because the pandemic had, for a brief moment, **shrunk the reserve army** - and workers, suddenly scarcer, regained power: they could demand, quit, be respected. It is the proof, in action, of the most important concept you may have never heard named: **the industrial reserve army**. This note explains it, completing [our note on class](/blog/classe-ouvriere-precariat-analyse), [alienation](/blog/alienation-travail-sens-marx), and [technology](/blog/technologie-ia-surveillance-capitalisme).
+
+## The concept: Marx, *Capital*, chapter 25
+
+Marx theorized it in 1867: capitalism **needs** a mass of reserve workers - the unemployed, the precarious, the underemployed - ready to accept anything to survive. This "**industrial reserve army**" (or "relative surplus population") takes several forms:
+
+- **Floating**: workers laid off then rehired, with the cycles.
+- **Latent**: rural workers ready to flood into the city.
+- **Stagnant**: chronic underemployment, irregular odd jobs.
+- **Pauperism**: those outside the labour market, surviving on relief.
+
+What is this army for? One decisive thing: **keeping wages low and disciplining workers.** As long as there is a queue of people ready to accept less, those who work have **no power** to bargain. The threat of replacement - by the unemployed, the precarious, the migrant, the machine - is the **whip** keeping wage-earners in line.
+
+## Contemporary forms: the reserve army did not disappear, it changed face
+
+- **The precariat**: gig workers, temps, chained short contracts, the self-employed - millions **without security**, available on demand. (See [our note on class](/blog/classe-ouvriere-precariat-analyse).)
+- **Subcontracting and uberization**: the protected employee is replaced by the precarious "partner", paid by the task, without rights.
+- **Migrant labour**: the **globalized** reserve army - immigrant workers, often without status, who can be exploited and threatened with deportation. (See [our note on immigration](/blog/immigration-frontieres-xenophobie).)
+- **Automation**: the most formidable reserve - the **machine**, which does not unionize, does not get sick, demands nothing. (See [our note on technology](/blog/technologie-ia-surveillance-capitalisme).)
+
+## How the system managed the recent crises
+
+**COVID (2020-2021).** The pandemic first **laid off** en masse - swelling the reserve army. Then, revealingly, it **exposed** who the "essential" were: caregivers, delivery workers, cashiers - precisely the most precarious, the least paid, sacrificed in the name of "essential work" without the corresponding rights. (One in five nurses left the profession in the United States.)
+
+But then an unexpected phenomenon proved everything: the **Great Resignation**. When labour became scarce (the reserve having shrunk), workers **regained power** - and quit en masse, demanding better pay and respect. The reasons cited (Pew): low pay, no advancement, feeling disrespected. **It is the reserve army, in negative: when it empties, wages rise; when it refills, they fall.**
+
+**AI (2023-...).** Goldman Sachs estimates **300 million jobs** worldwide are exposed to automation by AI - about two in three jobs are affected to varying degrees. The system's response is predictable: talk of "reskilling", "upskilling" - that is, pushing responsibility **onto the individual** ("train yourself"), while the reserve army **swells**. AI is not "liberation": it is, for now, a **massive expansion of the reserve army**.
+
+## The repercussions, domain by domain
+
+- **Work and wages**: decades of wage stagnation despite growth - because the reserve weighs. The "race to the bottom".
+- **Health**: the sacrifice of the "essential" during COVID, the stress, the exhaustion. Precarity makes you sick.
+- **Housing**: job precarity translates into housing insecurity - impossible to be decently housed when you don't know if you'll have income tomorrow. (See [our note on housing](/blog/mythes-logement-abordable-montreal).)
+- **Mental health**: the anxiety of being **replaceable**, of never "doing enough", the fear of tomorrow. (See [our note on depression](/blog/sante-mentale-sens-capitalisme) and [alienation](/blog/alienation-travail-sens-marx).)
+- **Politics**: the precariat, exhausted and despised, turns away from politics - and abstention lets the status quo win. (See [our note on non-voters](/blog/bataille-non-votants-gauche-campagne-terrain).)
+
+## What they tell us / The reality
+
+### Myth 1: "Unemployment is an accident, a malfunction"
+
+**What they tell us**: unemployment is a "problem" to fix.
+
+**The reality**: unemployment is not an accident - it is a **structural necessity**. Capital needs a reserve of labour to keep wages low. "Full employment" is a threat to it, not a goal.
+
+### Myth 2: "Growth creates full employment"
+
+**What they tell us**: when the economy is good, everyone works.
+
+**The reality**: even in full growth, a reserve army remains - that is precisely what allows growth **without** wage rises. Growth enriches capital, not labour. (See [our note on finance](/blog/finance-dette-monnaie-systeme-financier).)
+
+### Myth 3: "AI will free labour"
+
+**What they tell us**: automation will free time for all.
+
+**The reality**: productivity gains go to **capital**, not labour. AI, without redistribution, swells the reserve army - and the machine becomes the most powerful lever of **disciplining** ever invented. (See [our note on technology](/blog/technologie-ia-surveillance-capitalisme).)
+
+### Myth 4: "Full employment is possible without exiting capitalism"
+
+**What they tell us**: with good policies, full employment is reachable.
+
+**The reality**: full employment would **destroy** capital's power over labour. Capitalism therefore fights it, by every means - unemployment, precarity, docile immigration, automation. Full employment is only possible by **abolishing** the reserve army - that is, by exiting the labour market itself.
+
+## The strategy: abolish the reserve army
+
+**1. The lifetime wage (CSGU).** The key: **decouple survival from employment**. If no one can be reduced to accepting anything to eat, the reserve army loses its power. The lifetime wage is the **abolition** of the reserve army - the end of precarity blackmail.
+
+**2. A job guarantee.** A public job guaranteed for all, at a decent wage - so there is **no reserve** of desperate people.
+
+**3. Reduced working time.** Share the work: the 32-hour week, against unemployment and overwork - so the machine works for us, not against us.
+
+**4. Decommodification.** Take housing, health, education out of the market - so survival no longer depends on the labour market. (See [our Montreal program](/blog/programme-montreal-politique-socialisme-municipal).)
+
+**5. Security for migrants.** Regularize, give equal rights - so migrant labour is no longer an exploitable reserve army.
+
+The lesson is simple: **unemployment is not a failure of capitalism - it is its fuel.** As long as there is a reserve army ready to accept less, wages will stay low and power will stay with capital. Abolishing it - through the lifetime wage, the job guarantee, reduced working time - is disarming capital, and giving labour back its power.
+
+## Explore in the simulator
+
+The CSGU (lifetime wage) module and the job guarantee, in our simulator, model the abolition of the reserve army. Activate them and see what the end of precarity blackmail changes.
+
+👉 **[Open the simulator](/simulator)**
+
+> Unemployment is not an accident. It is capital's weapon. Disarming it is the first of liberations.
+
+---
+
+**Sources**: Marx, *Capital*, vol. I, ch. 25 ("the industrial reserve army") · Pew, *The Great Resignation* (2022, 4.4M quits/month, the reasons) · BLS, *Monthly Labor Review* (the Great Resignation) · The Atlantic, *Why Health-Care Workers Are Quitting* (1 in 5 left) · Goldman Sachs, *AI and the Global Workforce* (300M jobs exposed) · Standing, *The Precariat* (2011) · WEF, *Future of Jobs*. `,
   },
 ];
 
