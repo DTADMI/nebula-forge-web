@@ -1017,17 +1017,4 @@ export const BLOG_POSTS: BlogPost[] = [
     content: "[HOOK À ÉCRIRE] - chiffre choc ou citation d'ouverture.\n\n## Le principe\n\nLe **salaire à vie** (Bernard Friot) part d'un constat : notre **sécurité sociale** est déjà un salaire déconnecté de l'emploi (maladie, retraite, famille). Il s'agit de le **généraliser** : un revenu continu, attaché à la **personne** et à sa **qualification**, pas à un poste.\n\n## À développer\n\n- **Bernard Friot et l'« déjà-là »** : la cotisation sociale comme salaire socialisé.\n- **Différence avec le revenu de base inconditionnel (RBI)** : qualification vs citoyenneté, cotisation vs impôt.\n- **Contre-arguments** : coût, « assistanat », inflation salariale - et réponses.\n- **Exemples** : la Sécurité sociale française (1945), les caisses de salaire (Bâtiment), la cotisation comme propriété d'usage.\n\n## Ce qu'on nous dit / La réalité\n\n(À compléter : 2-3 mythes + débunkage.)\n\n## La stratégie\n\n(À compléter : étapes concrètes pour Montréal.)\n\n**Sources** : (À compléter - Friot, *Puissance du salariat* ; *Émanciper le travail* ; etc.)",
     contentEn: "[HOOK TO WRITE] - striking figure or opening quote.\n\n## The principle\n\nThe **lifetime wage** (Bernard Friot) starts from an observation: our **social security** is already a wage decoupled from employment (sickness, pension, family). The idea is to **generalize** it: a continuous income, attached to the **person** and their **qualification**, not to a job.\n\n## To develop\n\n- **Bernard Friot and the \"already-there\"**: the social contribution as a socialized wage.\n- **Difference from Universal Basic Income (UBI)**: qualification vs citizenship, contribution vs tax.\n- **Counter-arguments**: cost, \"handouts\", wage inflation - and responses.\n- **Examples**: French Social Security (1945), wage funds (construction), contribution as use-ownership.\n\n## What they tell us / The reality\n\n(To complete: 2-3 myths + debunking.)\n\n## The strategy\n\n(To complete: concrete steps for Montreal.)\n\n**Sources**: (To complete - Friot, *Puissance du salariat*; *Émanciper le travail*; etc.)",
   },
-  {
-    id: "note-test-outil-authoring",
-    title: "Note de test (outil d authoring)",
-    titleEn: "Authoring tool test note",
-    excerpt: "Test",
-    excerptEn: "Test",
-    category: "�conomie politique",
-    date: "2026-09-17",
-    status: "draft",
-    slug: "note-test-outil-authoring",
-    content: "## Test\n\nCeci est une note de **test**.\n\n**Sources** : test.",
-    contentEn: "## Test\n\nThis is a **test** note.\n\n**Sources** : test.",
-  },
 ];
