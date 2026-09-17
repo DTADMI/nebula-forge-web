@@ -62,6 +62,16 @@ Every blog post MUST embody **at least one** of the ten evidence-based communica
 - Anti-patterns are forbidden: seductive off-topic details, untranslated jargon, walls of raw numbers, misleading analogies, false neutrality, weak conclusions.
 - The canonical evidence base (with DOIs) is `docs/technical/blog-communication-strategies.md`. The skill `.agents/skills/blog-writing-style/SKILL.md` is its operational companion.
 
+### Blog Research Rigor (NF-BLOG-003)
+
+Every blog note MUST be grounded in **fresh, sourced research that goes beyond the examples named by the requester**. The requester's examples are a starting point, never the ceiling.
+
+- Every note MUST perform at least one **web research pass** before drafting, and MUST cite real, verifiable sources in the `Sources` footer.
+- Every **statistic, figure, and factual claim** MUST be **fact-checked** against a source. Where a figure is an order of magnitude rather than an exact datum, it MUST be marked with `~` (e.g. `~42 G$/an`).
+- The author MUST actively seek **counter-examples, comparative cases, and historical precedents beyond** the requester's examples (e.g. if a requester cites Kyoto, also research Catalonia, Wales, the Māori language nests, the Dutch waterschappen, etc.).
+- The research pass MUST be **broad**: multiple angles, multiple sources, multiple regions and eras - not a single example.
+- No note is complete without this research pass. The procedure is in the `blog-writing-style` skill (section "Research requirements").
+
 ### Search And Shell
 
 - Use `rg` first and by default for repo search.

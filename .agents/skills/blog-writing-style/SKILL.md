@@ -21,6 +21,17 @@ Curiosity, narrative, concrete examples, and framing that increase understanding
 
 NFW posts are **truthful and objective about the facts, and explicitly partisan about the politics.** Not neutral, and not pretending to be. Epistemology: **Marxist, materialist, anti-imperialist, decolonial** (anti-fascism follows directly). "Not neutral" does NOT license fabrication, cherry-picking, or straw-manning - the position is defended with evidence, not despite it. Remove any disclaimer claiming the blog is "neutral" or "balanced between both sides". QH posts are product/community content and do not carry this stance.
 
+## Research requirements (NF-BLOG-003)
+
+Every note MUST be grounded in **fresh, sourced research that goes beyond the requester's examples**. The requester's examples are a starting point, never the ceiling.
+
+- **Research pass before drafting**: at least one web research pass per note (multiple queries, multiple angles), before writing.
+- **Go beyond the requester's examples**: if they cite Kyoto, also research Catalonia, Wales, the Māori language nests, the Dutch waterschappen, etc. Always seek counter-examples, comparative cases, historical precedents.
+- **Fact-check every figure**: every statistic and factual claim MUST be checked against a source. Mark order-of-magnitude figures with `~` (e.g. `~42 G$/an`).
+- **Broad, not thin**: multiple sources, multiple regions, multiple eras. A single example is insufficient.
+- **Cite in the Sources footer**: every note ends with a `**Sources** :` footer listing the real, verifiable references.
+- A note is **not complete** without this pass. This is a hard rule (NF-BLOG-003), not a suggestion.
+
 ## The 10 patterns
 
 **Every blog post MUST use at least one of these patterns** (rule NF-BLOG-002). Most good posts combine 2-3. Full recipes in the strategy doc, section 3.

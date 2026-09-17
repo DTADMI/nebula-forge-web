@@ -14645,6 +14645,374 @@ The "linguistic diversity" module of our simulator models a policy of welcome (t
 
 **Sources**: Blanchet, *Discriminations : combattre la glottophobie* (2016) and *La glottophobie* (The Conversation, 2023) · *IFOP poll 2020* (1 in 2 French "with an accent") · Weinreich ("a language is a dialect with an army and a navy") · Grégoire, *Report on the necessity of annihilating the patois* (1794) · Ordinance of Villers-Cotterêts (1539) · Académie française (1635) · Charter of the French Language (Bill 101, 1977) · Bill 96 (2022, OQLF) · *Hangeul* (Sejong, 1443) and Japanese colonization · *Anglophone crisis in Cameroon* · *Linguistic immersion in Catalonia* (Act 7/1983, evaluations since 1990, PISA 2009 +7) · *Cymraeg 2050: A million Welsh speakers* (Welsh Government, 2017) and *Welsh Language and Education Act 2025* · *Te Kōhanga Reo* (Māori language nests, 1982) and te reo revitalization · *Ikastola* (Basque immersion schools) · *Kyoto Multilingual Living Consultation Service* (25 languages, kpic.or.jp) · *Kyoto City International Foundation* (administrative interpretation) · *Second-generation immigrants' linguistic integration* (sociolinguistic studies). `,
   },
+
+  {
+    id: "eco-regions-bassins-versants-divisions-territoriales",
+    title: "Des frontières qui ne suivent pas les rivières : éco-régions, bassins versants, et la découpe illogique du territoire",
+    titleEn: "Borders that don't follow rivers: eco-regions, watersheds, and the illogical carving of territory",
+    excerpt: "Le Colorado est partagé entre sept États sur la base de mesures de 1922... fausses. Un fleuve, une forêt, un climat ne connaissent pas nos frontières : les découper entre des juridictions, c'est produire l'irresponsabilité écologique. Voici l'alternative - les éco-régions, des waterschappen néerlandais au Nil antique.",
+    excerptEn: "The Colorado is shared among seven states on the basis of 1922 measurements... that were wrong. A river, a forest, a climate know no borders: carving them among jurisdictions produces ecological irresponsibility. Here is the alternative - eco-regions, from Dutch waterschappen to the ancient Nile.",
+    date: "2026-10-27",
+    category: "Démocratie & Société",
+    slug: "eco-regions-bassins-versants-divisions-territoriales",
+    content: `Le fleuve Colorado alimente **40 millions de personnes**, sept États américains et le Mexique. Mais son partage repose sur un accord signé en **1922** - le « Law of the River » - fondé sur des **mesures de débit fausses**, qui ont sur-alloué l'eau. Un siècle plus tard, sept États n'arrivent **pas à s'entendre**, et l'État fédéral doit imposer des coupes. La cause profonde ? Le fleuve est **découpé** entre des frontières politiques qui n'ont **aucun rapport** avec sa réalité. Cette note traite de la **découpe illogique du territoire**, et de l'alternative : les **éco-régions** et les **bassins versants**.
+
+## Le problème : des frontières qui ne suivent pas les rivières
+
+Nos frontières - États, régions, communes - ont été tracées par des **guerres, des traités coloniaux, des hasards historiques**. Rares sont celles qui suivent les **rivières, les bassins versants, les écosystèmes**. Résultat : un même fleuve, une même forêt, une même nappe phréatique sont **découpés** entre des dizaines de juridictions qui ne se coordonnent pas.
+
+C'est ce que l'on peut appeler la **découpe illogique**. Et elle a une conséquence précise : la **déresponsabilisation**. Quand un fleuve est partagé entre sept États, personne n'est responsable du fleuve **entier**. Chacun prélève, pollue, gère « sa » portion - et le système, lui, meurt. La fragmentation administrative produit l'**irresponsabilité écologique**.
+
+## Le niveau « atomique » de gestion : des miettes sans vue d'ensemble
+
+À cette découpe s'ajoute le **niveau atomique** de gestion : des milliers de communes, de comtés, d'arrondissements, chacun avec son petit périmètre. Or, une **inondation** ne s'arrête pas à la frontière d'une commune. Une **pollution** remonte tout le bassin versant. Une **sécheresse** frappe tout un écosystème. Gérer un fleuve commune par commune, c'est gérer un corps organe par organe, sans jamais regarder le corps.
+
+Le résultat est écologique et politique : des **miettes de responsabilité** sans **vue d'ensemble** - et des crises (inondations, sécheresses, pollutions) que personne ne peut traiter à la bonne échelle.
+
+## L'éco-région et le biorégionalisme : gouverner à l'échelle du vivant
+
+Face à cela, il existe une alternative, pensée depuis les années 1970 : le **biorégionalisme**. Ses inventeurs, Peter Berg et Raymond Dasmann, ont défini la **biorégion** comme « un terrain géographique **et** un terrain de conscience » - une unité d'**écosystème et de culture**, plutôt qu'une unité administrative. Le principe : **gérer les questions écologiques à l'échelle où elles se manifestent** - celle du **bassin versant**, de l'écosystème, de l'éco-région.
+
+Les **éco-régions** (les unités écologiques que la science décrit, comme celles du WWF) ne coïncident presque jamais avec les frontières politiques. Gouverner **par** éco-région, c'est donc réorganiser la décision autour des réalités du vivant - pas autour des hasards de l'histoire.
+
+## Des exemples, à travers le monde et les âges
+
+**L'Égypte ancienne et le Nil.** Toute la civilisation égyptienne était organisée autour du **Nil** : l'inondation annuelle, mesurée par le **nilomètre**, rythmait l'agriculture et l'impôt. La gestion de l'eau était **centralisée à l'échelle du bassin** - parce que c'est la seule échelle où elle a un sens. (Karl Wittfogel y a vu, à tort ou à raison, l'origine du « despotisme hydraulique » ; ce qui nous intéresse ici, c'est l'intuition : le fleuve exige une gouvernance à son échelle.)
+
+**Les waterschappen néerlandais.** Les **Pays-Bas**, eux, ont construit la plus ancienne institution démocratique encore active : les **waterschappen** (conseils des eaux), nés au **13e siècle**, organisés **par bassin et par polder**, pas par frontière administrative. L'OCDE les a qualifiés de « **référence mondiale** » (2014). La preuve qu'une gouvernance **par l'eau** - démocratique, décentralisée, à la bonne échelle - fonctionne depuis des siècles.
+
+**Le Colorado.** L'exemple inverse : le « Law of the River » de 1922, fondé sur des mesures fausses, a **sur-alloué** le fleuve. Sept États + le Mexique, chacun défendant « sa » part, et un fleuve qui s'épuise. La découpe politique a produit la crise.
+
+**Le Nil et le GERD.** Les traités **coloniaux** (1929, 1959) ont donné à l'Égypte une « hégémonie » sur les eaux du Nil, en excluant l'Éthiopie - d'où le conflit actuel autour du barrage de la Renaissance (GERD). Encore la découpe coloniale, qui produit le conflit.
+
+**La Mésopotamie, le Tigre et l'Euphrate** : la plus ancienne civilisation de l'irrigation, là encore organisée autour des fleuves - partagés aujourd'hui entre Turquie, Syrie et Irak, au prix de tensions permanentes.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « Les frontières sont naturelles, elles ont toujours été là »
+
+**Ce qu'on nous dit** : les frontières reflètent des réalités historiques et culturelles.
+
+**La réalité** : la plupart des frontières sont des **lignes arbitraires** - souvent des **lignes droites tracées sur une carte** (l'Afrique coloniale en est pleine), qui coupent des peuples, des langues, des écosystèmes. Elles ne sont pas « naturelles » : elles sont **imposées**. (Voir [notre note sur la nationalité](/blog/nationalite-citoyennete-naturalisation-frontieres).)
+
+### Mythe 2 : « L'État central est le seul niveau pertinent de gestion »
+
+**Ce qu'on nous dit** : il faut un État fort pour gérer les grands enjeux.
+
+**La réalité** : ni le niveau atomique (la commune) ni le niveau central (l'État-nation) ne sont à la **bonne échelle** pour les questions écologiques. La bonne échelle, c'est celle du **bassin versant** et de l'**éco-région** - ni en haut, ni en bas, mais **là où le problème se pose**. C'est le principe de **subsidiarité écologique**.
+
+### Mythe 3 : « Les éco-régions, c'est de l'utopie »
+
+**Ce qu'on nous dit** : réorganiser la gouvernance par écosystème, c'est irréaliste.
+
+**La réalité** : ça existe déjà. Les **waterschappen** néerlandais gouvernent par bassin depuis le 13e siècle. Les **organismes de bassin** (river basin organizations) se multiplient dans le monde. La gouvernance par le vivant n'est pas une utopie : c'est une **pratique ancienne**, qu'il faut seulement généraliser.
+
+## La stratégie : gouverner à l'échelle du vivant
+
+**1. L'éco-région et le bassin versant comme unités de décision.** Réorganiser la gestion de l'eau, des forêts, des sols, du climat **par bassin et par éco-région**, pas par frontière politique.
+
+**2. Des institutions de bassin démocratiques.** Comme les waterschappen : des assemblées élues **à l'échelle du bassin**, où l'on décide de l'eau, des inondations, des pollutions - ensemble, à la bonne échelle.
+
+**3. Contre la découpe illogique → la coopération transfrontalière.** Là où les fleuves traversent des frontières (Colorado, Nil, Mékong), des traités **justes et écologiques**, fondés sur la réalité du bassin, pas sur des accords coloniaux périmés.
+
+**4. La dé-marchandisation de l'eau.** L'eau comme **commun**, gérée par les communautés du bassin (voir [notre note sur les communs](/blog/enclosure-communs-vol-revente-legislation)), pas comme une marchandise à s'arracher entre États.
+
+**5. La déresponsabilisation → la responsabilité écologique.** Une institution **responsable de l'écosystème entier** (pas d'une portion), comptable devant les populations qui en dépendent. La fin de l'irresponsabilité par fragmentation.
+
+La leçon est simple : **le vivant ne connaît pas nos frontières.** Un fleuve, une forêt, un climat se moquent des lignes que nous traçons. Tant que nous gouvernerons par frontières politiques, nous gérerons le vivant **en morceaux** - et le vivant se vengera par des crises. Gouverner à l'échelle de l'éco-région, c'est enfin **regarder le corps entier** - et en être responsable.
+
+## Explorez dans le simulateur
+
+Le module « écologie » de notre simulateur modélise la gestion de l'eau comme commun, à l'échelle du bassin. Activez-le et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> Le fleuve ne s'arrête pas à la frontière. Notre responsabilité non plus.
+
+---
+
+**Sources** : Berg & Dasmann, *Reinhabiting California* (1977, la biorégion) · *Bioregionalism: Science or Sensibility?* (Environmental Ethics) · *Ecology and Society*, *The institutional design of a bioregional approach: 11 river basin organizations* (2017) · *Colorado River* (Law of the River 1922, sur-allocation, Reuters/CRS) · *Nile Waters Treaties et GERD* (traités coloniaux 1929/1959) · *Dutch water authorities* (waterschappen, 13e siècle, « référence mondiale » OCDE 2014) · *Nine Centuries of Waterboards in the Netherlands* · Wittfogel, *Le Despotisme oriental* (1957, l'hypothèse hydraulique) · *Le nilomètre et l'irrigation égyptienne antique* · WWF, *écorégions*. `,
+    contentEn: `The Colorado River feeds **40 million people**, seven US states, and Mexico. But its sharing rests on an agreement signed in **1922** - the "Law of the River" - based on **false flow measurements**, which over-allocated the water. A century later, seven states cannot **agree**, and the federal government must impose cuts. The root cause? The river is **carved up** among political borders that have **no relation** to its reality. This note addresses the **illogical carving of territory**, and the alternative: **eco-regions** and **watersheds**.
+
+## The problem: borders that don't follow rivers
+
+Our borders - states, regions, municipalities - were drawn by **wars, colonial treaties, historical accidents**. Few follow **rivers, watersheds, ecosystems**. The result: a single river, a single forest, a single aquifer are **carved up** among dozens of jurisdictions that do not coordinate.
+
+This is the **illogical carving**. And it has a precise consequence: **de-responsibilization**. When a river is shared among seven states, no one is responsible for the **whole** river. Each draws, pollutes, manages "their" portion - and the system dies. Administrative fragmentation produces **ecological irresponsibility**.
+
+## The "atomic" level of management: crumbs without overview
+
+To this carving is added the **atomic level** of management: thousands of municipalities, counties, districts, each with its small perimeter. But a **flood** does not stop at a municipal border. A **pollution** travels up the whole watershed. A **drought** strikes a whole ecosystem. Managing a river municipality by municipality is managing a body organ by organ, without ever looking at the body.
+
+The result is ecological and political: **crumbs of responsibility** without **overview** - and crises (floods, droughts, pollution) that no one can address at the right scale.
+
+## The eco-region and bioregionalism: governing at the scale of the living
+
+Facing this, there is an alternative, thought since the 1970s: **bioregionalism**. Its inventors, Peter Berg and Raymond Dasmann, defined the **bioregion** as "a geographical terrain **and** a terrain of consciousness" - a unit of **ecosystem and culture**, rather than an administrative unit. The principle: **manage ecological questions at the scale where they manifest** - that of the **watershed**, the ecosystem, the eco-region.
+
+**Eco-regions** (the ecological units science describes, like the WWF's) almost never coincide with political borders. Governing **by** eco-region is therefore reorganizing decision around the realities of the living - not around the accidents of history.
+
+## Examples, across the world and the ages
+
+**Ancient Egypt and the Nile.** The whole Egyptian civilization was organized around the **Nile**: the annual flood, measured by the **nilometer**, set the rhythm of agriculture and taxation. Water management was **centralized at the scale of the basin** - because that is the only scale where it makes sense. (Karl Wittfogel saw in it, rightly or wrongly, the origin of "hydraulic despotism"; what interests us here is the intuition: the river demands governance at its scale.)
+
+**The Dutch waterschappen.** The **Netherlands** built the oldest still-active democratic institution: the **waterschappen** (water boards), born in the **13th century**, organized **by basin and polder**, not by administrative border. The OECD called them a "**global reference**" (2014). Proof that **water-based** governance - democratic, decentralized, at the right scale - has worked for centuries.
+
+**The Colorado.** The opposite example: the 1922 "Law of the River", based on false measurements, **over-allocated** the river. Seven states + Mexico, each defending "their" share, and a river running dry. Political carving produced the crisis.
+
+**The Nile and the GERD.** **Colonial** treaties (1929, 1959) gave Egypt "hegemony" over the Nile's waters, excluding Ethiopia - hence the current conflict over the Grand Ethiopian Renaissance Dam (GERD). Again the colonial carving, producing conflict.
+
+**Mesopotamia, the Tigris and the Euphrates**: the oldest irrigation civilization, again organized around the rivers - shared today among Turkey, Syria, and Iraq, at the cost of permanent tensions.
+
+## What they tell us / The reality
+
+### Myth 1: "Borders are natural, they have always been there"
+
+**What they tell us**: borders reflect historical and cultural realities.
+
+**The reality**: most borders are **arbitrary lines** - often **straight lines drawn on a map** (colonial Africa is full of them), cutting peoples, languages, ecosystems. They are not "natural": they are **imposed**. (See [our note on nationality](/blog/nationalite-citoyennete-naturalisation-frontieres).)
+
+### Myth 2: "The central State is the only relevant level of management"
+
+**What they tell us**: a strong State is needed to manage big issues.
+
+**The reality**: neither the atomic level (the municipality) nor the central level (the nation-state) is at the **right scale** for ecological questions. The right scale is that of the **watershed** and the **eco-region** - neither up nor down, but **where the problem arises**. This is the principle of **ecological subsidiarity**.
+
+### Myth 3: "Eco-regions are utopian"
+
+**What they tell us**: reorganizing governance by ecosystem is unrealistic.
+
+**The reality**: it already exists. The Dutch **waterschappen** have governed by basin since the 13th century. **River basin organizations** are multiplying worldwide. Governance by the living is not a utopia: it is an **ancient practice**, to be merely generalized.
+
+## The strategy: govern at the scale of the living
+
+**1. The eco-region and the watershed as decision units.** Reorganize the management of water, forests, soils, climate **by basin and eco-region**, not by political border.
+
+**2. Democratic basin institutions.** Like the waterschappen: assemblies elected **at the scale of the basin**, where water, floods, and pollution are decided - together, at the right scale.
+
+**3. Against illogical carving -> cross-border cooperation.** Where rivers cross borders (Colorado, Nile, Mekong), **just and ecological** treaties, based on the reality of the basin, not on outdated colonial agreements.
+
+**4. De-commodifying water.** Water as a **common**, managed by the basin's communities (see [our note on the commons](/blog/enclosure-communs-vol-revente-legislation)), not as a commodity to fight over between States.
+
+**5. De-responsibilization -> ecological responsibility.** An institution **responsible for the whole ecosystem** (not a portion), accountable to the populations that depend on it. The end of irresponsibility by fragmentation.
+
+The lesson is simple: **the living knows no borders.** A river, a forest, a climate ignore the lines we draw. As long as we govern by political borders, we will manage the living **in pieces** - and the living will take revenge through crises. Governing at the scale of the eco-region is finally **looking at the whole body** - and being responsible for it.
+
+## Explore in the simulator
+
+The "ecology" module of our simulator models water management as a common, at the scale of the basin. Activate it and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> The river does not stop at the border. Neither does our responsibility.
+
+---
+
+**Sources**: Berg & Dasmann, *Reinhabiting California* (1977, the bioregion) · *Bioregionalism: Science or Sensibility?* (Environmental Ethics) · *Ecology and Society*, *The institutional design of a bioregional approach: 11 river basin organizations* (2017) · *Colorado River* (Law of the River 1922, over-allocation, Reuters/CRS) · *Nile Waters Treaties and GERD* (colonial treaties 1929/1959) · *Dutch water authorities* (waterschappen, 13th century, "global reference" OECD 2014) · *Nine Centuries of Waterboards in the Netherlands* · Wittfogel, *Oriental Despotism* (1957, the hydraulic hypothesis) · *The nilometer and ancient Egyptian irrigation* · WWF, *ecoregions*. `,
+  },
+
+  {
+    id: "autonomie-alimentaire-souverainete-agriculture",
+    title: "Nourrir le peuple, pas les actionnaires : l'autonomie alimentaire et la souveraineté",
+    titleEn: "Feeding the people, not the shareholders: food autonomy and sovereignty",
+    excerpt: "Le Canada importe la moitié de sa nourriture, et trois chaînes contrôlent 63 % du marché. L'autonomie alimentaire n'est pas l'autarcie : c'est l'agroécologie, les circuits courts, les terres aux paysan·ne·s, et les partenariats interprovinciaux. De Cuba au Québec, voici comment on reprend la première des souverainetés.",
+    excerptEn: "Canada imports half its food, and three chains control 63% of the market. Food autonomy is not autarky: it is agroecology, short circuits, land to the peasants, and interprovincial partnerships. From Cuba to Quebec, here is how we take back the first of sovereignties.",
+    date: "2026-10-28",
+    category: "Économie politique",
+    slug: "autonomie-alimentaire-souverainete-agriculture",
+    content: `Le Canada importe près de la **moitié de sa nourriture**. Trois chaînes d'épicerie contrôlent **63 % du marché**. Et la dette agricole moyenne atteint **1,5 M$ par ferme**. Pendant la pandémie, on a découvert la fragilité de cette chaîne : un monde où l'on mange grâce à des bateaux, des camions et des chaînes logistiques qu'on ne contrôle pas. Cette note traite de l'**autonomie alimentaire** - comment la créer, la gérer, la maintenir. Elle prolonge [notre programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal) et [notre note sur les communs](/blog/enclosure-communs-vol-revente-legislation).
+
+## La souveraineté alimentaire, pas seulement la « sécurité »
+
+Il faut d'abord distinguer deux concepts qu'on confond :
+
+- La **sécurité alimentaire** : avoir assez à manger, peu importe d'où ça vient. Un pays peut être « en sécurité » tout en important tout - et donc en étant **dépendant**.
+- La **souveraineté alimentaire** : le **droit des peuples** à une nourriture saine, culturellement appropriée, produite par des méthodes écologiquement durables - **et le droit de définir leur propre système alimentaire**. C'est la définition lancée en 1996 par **La Via Campesina**, le mouvement paysan mondial (200 millions de membres).
+
+La différence est politique : la sécurité, c'est être nourri ; la souveraineté, c'est **décider** comment on se nourrit. L'autonomie alimentaire, c'est la souveraineté, appliquée à un territoire.
+
+## Le problème : un système alimentaire mondialisé et fragile
+
+Le système actuel est bâti sur trois piliers qui le rendent **fragile** :
+
+1. **La dépendance** : importer la moitié de sa nourriture, c'est dépendre des bateaux, du pétrole, des chaînes logistiques - et des pays qui les contrôlent. Une guerre, une pandémie, un blocus, et l'on ne mange plus.
+2. **La concentration** : trois chaînes contrôlent 63 % du marché. Leur intérêt n'est pas de nourrir : c'est de **maximiser le profit**, au détriment des producteur·rice·s (payé·e·s au rabais) et des consommateur·rice·s (surfacturé·e·s).
+3. **L'agriculture industrielle** : monocultures, pesticides, engrais de synthèse, dette massive (1,5 M$/ferme). Elle épuise les sols, le climat et les paysan·ne·s - et elle dépend du pétrole.
+
+L'autonomie alimentaire, c'est la **sortie** de ces trois piliers.
+
+## Comment créer, gérer et maintenir l'autonomie
+
+**1. L'agroécologie.** Le socle : produire **avec** la nature, pas contre elle - rotations, polycultures, fertilité naturelle, sans pesticides ni engrais de synthèse. C'est ce que défend La Via Campesina comme « pierre angulaire » de la souveraineté alimentaire : une agriculture **vivante**, pas industrielle.
+
+**2. Les circuits courts.** Relier directement producteur·rice·s et consommateur·rice·s : les **AMAP** (Associations pour le maintien d'une agriculture paysanne), les marchés publics, les épiceries coopératives. Le circuit court supprime l'intermédiaire (les trois chaînes) et **repaie** le travail paysan.
+
+**3. L'agriculture urbaine.** Les jardins collectifs, les fermes urbaines, les toits cultivés : nourrir les villes **depuis** les villes, et recréer le lien entre l'assiette et la terre. Cuba en a fait la démonstration la plus frappante (voir plus bas).
+
+**4. Les fiducies foncières agricoles.** La terre agricole est **spéculée** (elle part en lotissements et en placements). Les fiducies foncières la **sortent du marché**, et la louent à long terme à des paysan·ne·s - pour que la terre reste **à celles et ceux qui la cultivent**.
+
+**5. La souveraineté semencière.** Les semences sont **brevetées** par des multinationales (voir [notre note sur les communs](/blog/enclosure-communs-vol-revente-legislation)). La souveraineté alimentaire exige le droit de **ressemer librement**, sans dépendre des semences industrielles.
+
+**6. La conversion coopérative.** Les coopératives agricoles (modèle **Mondragon**, ou les coopératives laitières québécoises) : les producteur·rice·s **propriétaires** de leur outil, décidant ensemble - pas des salarié·e·s d'un agro-industriel.
+
+## Le cas local : le Québec et les partenariats interprovinciaux
+
+Le Québec a une longue ambition d'autonomie : de l'« autosuffisance » de Jean Garon (1977) à la **Politique bioalimentaire 2025-2035** (« Nourrir nos ambitions »). Mais il reste **dépendant** : une grande part de ce qu'on mange vient d'ailleurs.
+
+Et c'est ici que les **partenariats interprovinciaux** entrent en jeu. Les **barrières au commerce interprovincial** coûtent **~200 G$/an** à l'économie canadienne - et **88 % des PME** veulent leur élimination. Ces barrières empêchent précisément ce qui pourrait fonder l'autonomie : que le Québec achète le **blé des Prairies**, que les Maritimes achètent le **lait et les fromages du Québec**, que l'on mutualise les **achats** et les **transformations**.
+
+L'autonomie alimentaire n'est pas l'**autarcie** (se replier sur soi). C'est la **coopération** : un réseau de territoires qui se nourrissent **ensemble**, à l'échelle du bassin, de la province, de la fédération - plutôt que de dépendre des chaînes mondiales. L'élimination des barrières interprovinciales, et la construction d'une **solidarité alimentaire entre provinces**, sont une pièce maîtresse de cette autonomie.
+
+## L'exemple qui a tout changé : Cuba
+
+Le cas le plus frappant est **Cuba**. En 1990, l'effondrement de l'URSS coupe brutalement l'île de ses importations de pétrole, d'engrais et de nourriture. Face à la famine annoncée, Cuba invente, par nécessité, la plus grande transition agroécologique du monde : redistribution des terres, diversification, **agriculture urbaine** (les *organopónicos*, jardins urbains qui nourrissent La Havane), agriculture **biologique** sans pétrole.
+
+Le résultat est documenté : Cuba a **nourri sa population** sans engrais ni pesticides de synthèse, et est devenu, selon les chercheurs, « l'un des mouvements d'agriculture urbaine les plus vivants au monde ». La leçon : l'autonomie alimentaire est **possible**, même dans des conditions extrêmes - à condition de la **choisir**.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « L'agriculture industrielle est la seule façon de nourrir le monde »
+
+**Ce qu'on nous dit** : sans engrais, pesticides et monocultures, on ne nourrirait pas 8 milliards de personnes.
+
+**La réalité** : l'agroécologie **nourrit** - et souvent mieux, par hectare, que l'industrie (qui gaspille, épuise et exporte). Cuba, La Via Campesina, et des milliers d'études le montrent : on peut nourrir le monde **sans** le détruire.
+
+### Mythe 2 : « L'autonomie, c'est l'autarcie et le repli »
+
+**Ce qu'on nous dit** : se nourrir soi-même, c'est du protectionnisme, du repli nationaliste.
+
+**La réalité** : l'autonomie n'est pas l'autarcie - c'est la **coopération** à la bonne échelle (le bassin, la province, la fédération). Cuba n'était pas « autarcique » : elle a **réorganisé** sa production. L'autonomie, c'est choisir ses **dépendances**, pas les subir.
+
+### Mythe 3 : « C'est trop cher, on n'a pas les moyens »
+
+**Ce qu'on nous dit** : relocaliser l'agriculture coûte trop cher.
+
+**La réalité** : le système actuel **coûte** cher - en subventions aux agro-industriels, en santé (malbouffe), en climat (transport, engrais), en dette paysanne. L'autonomie est un **investissement** qui rapporte : des terres vivantes, des paysan·ne·s payé·e·s, des gens nourris. (Voir [notre note sur le chiffrage](/blog/chiffrage-programme-financement-montreal).)
+
+## La stratégie : la souveraineté alimentaire, ici et maintenant
+
+**1. L'agroécologie comme norme.** Sortir de l'agriculture industrielle : rotations, polycultures, fertilité naturelle, sans pesticides de synthèse.
+
+**2. Les terres aux paysan·ne·s.** Fiducies foncières agricoles, fin de la spéculation foncière, accès à la terre pour les jeunes (la « relève »).
+
+**3. Les circuits courts et les coopératives.** AMAP, marchés publics, épiceries coopératives, conversion coopérative : reprendre la distribution aux trois chaînes.
+
+**4. La souveraineté semencière.** Le droit de ressemer, contre les brevets sur le vivant.
+
+**5. Les partenariats interprovinciaux.** Éliminer les barrières (~200 G$/an), mutualiser les achats et les transformations, construire la solidarité alimentaire entre provinces.
+
+**6. L'agriculture urbaine.** Nourrir les villes depuis les villes, et recréer le lien à la terre.
+
+La leçon est simple : **manger ne devrait pas dépendre des bateaux, des chaînes logistiques et des actionnaires.** Se nourrir est la première des libertés - et la reprendre, c'est la première des souverainetés.
+
+## Explorez dans le simulateur
+
+Le module « agriculture » de notre simulateur modélise l'agroécologie, les circuits courts, les fiducies foncières et la conversion coopérative. Activez-les et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> On ne nourrit pas un peuple avec des actionnaires. On le nourrit avec des paysan·ne·s.
+
+---
+
+**Sources** : La Via Campesina, *Food Sovereignty: A Manifesto* (1996, définition) et *Agroecology* · MAPAQ, *Politique bioalimentaire 2025-2035 - Nourrir nos ambitions* · IRÉC, *Autonomie alimentaire et politique bioalimentaire du Québec* · *Cuba : Food Sovereignty and Urban Agriculture* (SAGE, 2024) et *A Cuban Success Story: Urban Agriculture* (SAGE) · *Les organopónicos de La Havane* · *Barrières interprovinciales (~200 G$/an, 88 % PME)* (CFIB) · *3 chaînes = 63 % du marché, 50 % importé, dette 1,5 M$/ferme* (StatCan) · *AMAP* (Associations pour le maintien d'une agriculture paysanne) · *Fiducies foncières agricoles* · Mondragon (coopératives). `,
+    contentEn: `Canada imports nearly **half of its food**. Three grocery chains control **63% of the market**. And average farm debt reaches **$1.5M per farm**. During the pandemic, we discovered the fragility of this chain: a world where we eat thanks to ships, trucks, and logistics chains we do not control. This note addresses **food autonomy** - how to create it, manage it, maintain it. It extends [our Montreal program](/blog/programme-montreal-politique-socialisme-municipal) and [our note on the commons](/blog/enclosure-communs-vol-revente-legislation).
+
+## Food sovereignty, not just "security"
+
+We must first distinguish two concepts often confused:
+
+- **Food security**: having enough to eat, wherever it comes from. A country can be "secure" while importing everything - and thus being **dependent**.
+- **Food sovereignty**: the **right of peoples** to healthy, culturally appropriate food produced through ecologically sound and sustainable methods - **and the right to define their own food systems**. This is the definition launched in 1996 by **La Via Campesina**, the global peasant movement (200 million members).
+
+The difference is political: security is being fed; sovereignty is **deciding** how we feed ourselves. Food autonomy is sovereignty, applied to a territory.
+
+## The problem: a globalized, fragile food system
+
+The current system is built on three pillars that make it **fragile**:
+
+1. **Dependency**: importing half of one's food is depending on ships, oil, logistics chains - and the countries that control them. A war, a pandemic, a blockade, and we no longer eat.
+2. **Concentration**: three chains control 63% of the market. Their interest is not to feed: it is to **maximize profit**, at the expense of producers (underpaid) and consumers (overcharged).
+3. **Industrial agriculture**: monocultures, pesticides, synthetic fertilizers, massive debt ($1.5M/farm). It exhausts the soil, the climate, and the peasants - and it depends on oil.
+
+Food autonomy is the **exit** from these three pillars.
+
+## How to create, manage, and maintain autonomy
+
+**1. Agroecology.** The foundation: producing **with** nature, not against it - rotations, polycultures, natural fertility, without synthetic pesticides or fertilizers. This is what La Via Campesina defends as the "cornerstone" of food sovereignty: a **living** agriculture, not an industrial one.
+
+**2. Short circuits.** Directly linking producers and consumers: **CSAs** (community-supported agriculture), public markets, cooperative groceries. The short circuit removes the intermediary (the three chains) and **repays** peasant labour.
+
+**3. Urban agriculture.** Collective gardens, urban farms, cultivated rooftops: feeding cities **from** cities, and recreating the link between plate and land. Cuba gave the most striking demonstration (see below).
+
+**4. Farmland trusts.** Agricultural land is **speculated on** (it goes to subdivisions and investments). Land trusts take it **out of the market**, renting it long-term to peasants - so the land stays with **those who farm it**.
+
+**5. Seed sovereignty.** Seeds are **patented** by multinationals (see [our note on the commons](/blog/enclosure-communs-vol-revente-legislation)). Food sovereignty requires the right to **resow freely**, without depending on industrial seeds.
+
+**6. Cooperative conversion.** Agricultural cooperatives (the **Mondragon** model, or Quebec dairy cooperatives): producers **owning** their tool, deciding together - not employees of an agro-industrialist.
+
+## The local case: Quebec and interprovincial partnerships
+
+Quebec has a long ambition of autonomy: from Jean Garon's "self-sufficiency" (1977) to the **2025-2035 Biofood Policy** ("Nourrir nos ambitions"). But it remains **dependent**: a large part of what we eat comes from elsewhere.
+
+And this is where **interprovincial partnerships** come in. **Interprovincial trade barriers** cost the Canadian economy **~$200B/year** - and **88% of SMEs** want them eliminated. These barriers prevent precisely what could found autonomy: Quebec buying **Prairie wheat**, the Maritimes buying **Quebec milk and cheese**, pooling **purchases** and **processing**.
+
+Food autonomy is not **autarky** (withdrawing into oneself). It is **cooperation**: a network of territories feeding themselves **together**, at the scale of the basin, the province, the federation - rather than depending on global chains. Eliminating interprovincial barriers, and building **food solidarity between provinces**, is a cornerstone of this autonomy.
+
+## The example that changed everything: Cuba
+
+The most striking case is **Cuba**. In 1990, the collapse of the USSR abruptly cut the island off from its imports of oil, fertilizers, and food. Facing announced famine, Cuba invented, by necessity, the world's largest agroecological transition: land redistribution, diversification, **urban agriculture** (the *organopónicos*, urban gardens feeding Havana), **organic** agriculture without oil.
+
+The result is documented: Cuba **fed its population** without synthetic fertilizers or pesticides, and became, according to researchers, "one of the most vibrant urban agricultural movements in the world". The lesson: food autonomy is **possible**, even in extreme conditions - provided one **chooses** it.
+
+## What they tell us / The reality
+
+### Myth 1: "Industrial agriculture is the only way to feed the world"
+
+**What they tell us**: without fertilizers, pesticides, and monocultures, we couldn't feed 8 billion people.
+
+**The reality**: agroecology **feeds** - and often better, per hectare, than industry (which wastes, exhausts, and exports). Cuba, La Via Campesina, and thousands of studies show it: we can feed the world **without** destroying it.
+
+### Myth 2: "Autonomy is autarky and withdrawal"
+
+**What they tell us**: feeding oneself is protectionism, nationalist withdrawal.
+
+**The reality**: autonomy is not autarky - it is **cooperation** at the right scale (the basin, the province, the federation). Cuba was not "autarkic": it **reorganized** its production. Autonomy is choosing one's **dependencies**, not enduring them.
+
+### Myth 3: "It's too expensive, we can't afford it"
+
+**What they tell us**: relocalizing agriculture costs too much.
+
+**The reality**: the current system **costs** - in subsidies to agro-industrialists, in health (junk food), in climate (transport, fertilizers), in peasant debt. Autonomy is an **investment** that pays: living land, paid peasants, fed people. (See [our note on costing](/blog/chiffrage-programme-financement-montreal).)
+
+## The strategy: food sovereignty, here and now
+
+**1. Agroecology as the norm.** Exit industrial agriculture: rotations, polycultures, natural fertility, without synthetic pesticides.
+
+**2. Land to the peasants.** Farmland trusts, an end to land speculation, access to land for the young (the "relève").
+
+**3. Short circuits and cooperatives.** CSAs, public markets, cooperative groceries, cooperative conversion: take distribution back from the three chains.
+
+**4. Seed sovereignty.** The right to resow, against patents on life.
+
+**5. Interprovincial partnerships.** Eliminate barriers (~$200B/year), pool purchases and processing, build food solidarity between provinces.
+
+**6. Urban agriculture.** Feed cities from cities, and recreate the link to the land.
+
+The lesson is simple: **eating should not depend on ships, logistics chains, and shareholders.** Feeding oneself is the first of freedoms - and taking it back is the first of sovereignties.
+
+## Explore in the simulator
+
+The "agriculture" module of our simulator models agroecology, short circuits, farmland trusts, and cooperative conversion. Activate them and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> You don't feed a people with shareholders. You feed it with peasants.
+
+---
+
+**Sources**: La Via Campesina, *Food Sovereignty: A Manifesto* (1996, definition) and *Agroecology* · MAPAQ, *2025-2035 Biofood Policy - Nourrir nos ambitions* · IRÉC, *Quebec food autonomy and biofood policy* · *Cuba: Food Sovereignty and Urban Agriculture* (SAGE, 2024) and *A Cuban Success Story: Urban Agriculture* (SAGE) · *The organopónicos of Havana* · *Interprovincial barriers (~$200B/yr, 88% SMEs)* (CFIB) · *3 chains = 63% of the market, 50% imported, $1.5M/farm debt* (StatCan) · *CSA* (community-supported agriculture) · *Farmland trusts* · Mondragon (cooperatives). `,
+  },
 ];
 
 const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(
