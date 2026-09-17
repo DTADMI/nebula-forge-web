@@ -127,19 +127,19 @@ Chaque partie est autonome, et les notes se croisent par des liens internes. L'o
 
 ## Découpage en volumes (recommandé)
 
-Le livre (45+ notes) gagne à être découpé en **trois volumes**, chacun autonome, engageant, et porteur de solutions d'emblée :
+Le livre (54 notes) gagne à être découpé en **trois volumes**, chacun autonome, engageant, et porteur de solutions d'emblée. Les titres forment un **triptyque verbal** : trois infinitifs qui racontent l'arc entier de la lutte - *prendre* → *vivre* → *reprendre*. Le jeu de mots est dans la boucle : « **prendre** » se referme en « **reprendre** » (ce qui a été pris est repris), avec « vivre » au milieu.
 
 | Volume | Titre | Sous-titre | Contenu (parties) | Mouvement |
 |---|---|---|---|---|
-| **I** | *La machine* | Comment le capital nous vole, nous formate et nous divise | Introduction + I (machine/domination) + II (formatage) | Le diagnostic |
-| **II** | *Nos vies* | Soin, amour, amitié, travail : ce que le marché nous prend | III (soin) + IV (intime) + V (travail/ville) | Les effets sur nos vies |
-| **III** | *La sortie* | Justice, démocratie, programme : reprendre le pouvoir | VI (justice/démocratie) + VII (outil) + VIII (programme) | La stratégie |
+| **I** | *Prendre* | Comment le capital nous dépossède | Introduction + I (machine/domination) + II (formatage) | Le diagnostic |
+| **II** | *Vivre* | Soin, amour, amitié, travail : ce que le marché nous fait | III (soin) + IV (intime) + V (travail/ville) | Les effets sur nos vies |
+| **III** | *Reprendre* | Justice, démocratie, programme : reprendre le pouvoir | VI (justice/démocratie) + VII (outil) + VIII (programme) | La stratégie |
 
 **Pourquoi trois volumes, et comment chacun reste engageant et porteur de solutions :**
-- Un volume unique de 45+ chapitres est **illisible** et dilue l'argument.
+- Un volume unique de 54 chapitres est **illisible** et dilue l'argument.
 - **Les stratégies sont filées dans tout le livre** : chaque note se clôt sur une section « stratégie communiste ». Ainsi, aucun volume n'est un pur diagnostic - chacun, dès ses premières notes, esquisse des pistes de solution et donne envie de lire la suite.
-- Chaque volume est **autonome** (on peut lire « Nos vies » sans « La machine »), et chacun **appelle le suivant** : le diagnostic de « La machine » rend « Nos vies » plus sensible ; « Nos vies » rend « La sortie » plus urgente.
-- Les notes à venir (impérialisme, fascisme, genre, fabrication du consentement, et les compléments) s'insèrent dans le volume I (machine/domination) ou II (intime), selon leur thème.
+- Chaque volume est **autonome** (on peut lire « Vivre » sans « Prendre »), et chacun **appelle le suivant** : le diagnostic de « Prendre » rend « Vivre » plus sensible ; « Vivre » rend « Reprendre » plus urgente.
+- **Variantes de titres** (si l'on préfère le substantif) : *La machine / Nos vies / La sortie*.
 - Les notes à venir (impérialisme, fascisme, féminisme - voir `docs/plan-recommandations.md`) s'inséreront dans le volume I (« La machine ») ou un volume « La domination » à prévoir.
 
 ---

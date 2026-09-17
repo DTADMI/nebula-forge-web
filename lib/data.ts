@@ -11858,6 +11858,1295 @@ The "media" module of our simulator models public, independent, non-market media
 
 **Sources**: Herman & Chomsky, *Manufacturing Consent* (1988, the 5-filter propaganda model) · Chomsky, *Media and Democracy* · *Digital News Report Canada* (2025, Postmedia/Bell/Quebecor concentration) · Postman, *Amusing Ourselves to Death* (1985) · Lippmann, *Public Opinion* (1922, the "manufacture of consent") · Entman, *Framing* (1993) · Finland, media education (disinformation resistance). `,
   },
+
+  {
+    id: "violence-feminicides-excision-enfants-hommes-fatalite",
+    title: "La violence n'est pas une fatalité : féminicides, mutilations, violences faites aux enfants et aux hommes",
+    titleEn: "Violence is not inevitable: femicides, mutilations, violence against children and men",
+    excerpt: "50 000 féminicides par an, une toutes les dix minutes. 230 millions d'excisions. Et pourtant, on sait que tout cela est évitable. Voici les causes (patriarcat, capitalisme, racisme), les intersections, et les solutions qui prouvent que la violence n'est pas une fatalité.",
+    excerptEn: "50,000 femicides a year, one every ten minutes. 230 million excisions. And yet, we know all of it is preventable. Here are the causes (patriarchy, capitalism, racism), the intersections, and the solutions proving violence is not a fatality.",
+    date: "2026-10-08",
+    category: "Démocratie & Société",
+    slug: "violence-feminicides-excision-enfants-hommes-fatalite",
+    content: `En 2024, près de **50 000 femmes et filles** ont été tuées par leur partenaire ou un membre de leur famille - soit **une toutes les dix minutes**. Plus de **230 millions** de femmes et de filles vivent aujourd'hui avec les conséquences d'une **mutilation génitale**. Et pourtant, on sait que **toutes** ces violences sont évitables. Ce n'est pas une fatalité : c'est un système - et un système se défait.
+
+Cette note complète notre texte sur [la propagande de la division](/blog/genre-division-propagande-patriarcat-feminisme-solidarite). Elle aborde, avec la sensibilité que le sujet exige, les violences faites aux femmes, aux enfants, aux hommes - leurs causes, leurs intersections, et surtout : **les solutions**, qui prouvent que tout n'est pas perdu.
+
+## Les féminicides : le danger est à la maison
+
+Le féminicide - le meurtre d'une femme **parce que** femme, presque toujours par un partenaire ou un ex - est la pointe extrême d'un continuum de violence. **60 %** des femmes assassinées dans le monde le sont par un **proche**. Le danger n'est pas l'inconnu dans la rue : il est **dans le foyer**, dans la main de celui qui prétendait aimer.
+
+Derrière chaque féminicide, il y a une logique : la **possession**. Le féminicide est l'aboutissement d'un système qui considère la femme comme une **propriété** - qu'on ne quitte pas, qu'on contrôle, et qu'on détruit plutôt que de la laisser partir. C'est le patriarcat, dans sa forme la plus nue.
+
+Et ce n'est pas une fatalité biologique : c'est une **construction**, apprise et transmise. La bonne nouvelle, c'est que ce qui se construit se **déconstruit**.
+
+## Les violences faites aux enfants : la violence qu'on enseigne
+
+Un adulte sur quatre, dans le monde, déclare avoir subi des violences physiques dans son enfance. Et cette violence commence souvent très tôt, sous le nom trompeur de « correction » ou d'« éducation ».
+
+La « violence éducative ordinaire » - la fessée, la gifle, l'humiliation - est le premier maillon de la chaîne. On enseigne à l'enfant que la violence est un mode de communication, que la force a raison, que l'humiliation est normale. C'est ainsi que la violence se **transmet de génération en génération**. La France l'a interdit en 2019 ; plus de 60 pays l'ont fait. C'est la preuve qu'on peut choisir de **briser le cycle**.
+
+## Les mutilations : excisions, circoncisions, scarifications
+
+Il faut en parler avec une précision respectueuse. La **mutilation génitale féminine** (l'excision, l'infibulation) touche plus de **230 millions** de femmes et de filles, dans une trentaine de pays d'Afrique, du Moyen-Orient et d'Asie. Elle est pratiquée, non par cruauté, mais parce que des familles croient - souvent à tort - qu'elle est **nécessaire** : pour la « pureté », le mariage, l'honneur de la famille.
+
+Et c'est ici qu'un débunkage s'impose : **l'excision n'est exigée par aucune religion**. Ni le Coran, ni la Bible ne la prescrivent. Elle est une pratique **pré-islamique, culturelle**, antérieure aux religions, qui a survécu en s'y accrochant. Le comprendre change tout : ce n'est pas une « exigence divine » qu'on ne pourrait pas contester - c'est une **norme sociale**, et les normes sociales se transforment.
+
+La **circoncision** masculine, pratiquée sans consentement sur des nourrissons, relève de la même logique de **modification non consentie du corps** - même si ses conséquences sont sans commune mesure avec l'excision. Et les **scarifications** rituelles, marques d'appartenance ou de passage, posent la même question : **le droit de chacun·e sur son propre corps**.
+
+## Les violences faites aux hommes : l'autre face, trop souvent tue
+
+Il faut le dire aussi, avec la même honnêteté : les hommes sont, eux aussi, victimes de violence - et massivement. Aux États-Unis, le taux d'homicide des hommes est **3,5 fois** celui des femmes. La majorité des victimes d'homicide sont des **hommes** - tués surtout par d'autres hommes, souvent des inconnus ou des connaissances.
+
+Mais ce fait est **occulté**, et pour une raison idéologique : reconnaître que les hommes sont aussi des victimes briserait le mythe qui les présente comme des prédateurs par nature. La violence n'est pas « masculine » : elle est **sociale**. Elle frappe différemment - les femmes dans l'intime, les hommes dans la rue, les deux par la pauvreté - mais elle frappe tout le monde, et elle a les mêmes racines.
+
+## Les intersections : racisme, capitalisme, patriarcat, religion
+
+La violence n'est pas une, et ses causes s'entrelacent :
+
+- **Le patriarcat** est la racine : la femme comme propriété, la domination comme norme, la violence comme outil de contrôle.
+- **Le capitalisme** l'aggrave : la **pauvreté**, la précarité et le stress sont des facteurs majeurs de violence - et les femmes pauvres, dépendantes économiquement, ne peuvent pas partir.
+- **Le racisme** l'embrase : les femmes noires, autochtones et racisées sont **surreprésentées** parmi les victimes - parce qu'elles cumulent la domination de genre et la domination raciale, et que leurs vies comptent moins.
+- **La religion** est souvent **instrumentalisée** pour justifier des pratiques (l'excision, le contrôle des femmes) qui lui sont en réalité antérieures et étrangères - comme nous l'avons vu, l'excision n'est exigée par aucun texte sacré.
+
+Comprendre ces intersections, c'est comprendre qu'on ne peut pas lutter contre la violence **sans** lutter contre le patriarcat, le capitalisme et le racisme - ensemble.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « La violence est dans la nature humaine »
+
+**Ce qu'on nous dit** : les hommes sont violents par nature, c'est biologique, on n'y peut rien.
+
+**La réalité** : la violence est **apprise**, pas innée. On l'enseigne (la « violence éducative »), on la modélise, on la transmet. Et ce qui s'apprend se **désapprend**. (Voir [notre note sur la nature humaine](/blog/mythe-nature-humaine-egoisme-cooperation-altruisme).)
+
+### Mythe 2 : « L'excision est une exigence religieuse, on ne peut pas y toucher »
+
+**Ce qu'on nous dit** : c'est la religion, il faut respecter.
+
+**La réalité** : **aucune religion ne prescrit l'excision.** C'est une pratique culturelle pré-islamique, que la religion n'a jamais exigée. La respecter, ce n'est pas respecter une religion : c'est **respecter une norme sociale** - et les normes sociales se transforment, comme l'ont montré les centaines de communautés qui ont abandonné l'excision en une génération.
+
+### Mythe 3 : « Les hommes sont les prédateurs, les femmes les victimes »
+
+**Ce qu'on nous dit** : la violence a un sexe.
+
+**La réalité** : la violence a des **contextes**, pas un sexe. Les femmes sont tuées dans l'intime, les hommes dans la rue ; les deux sont victimes, différemment. Le mythe du « mâle prédateur » cache que les hommes sont aussi des victimes - et il enferme tout le monde dans des rôles.
+
+## Les solutions : la violence n'est pas une fatalité
+
+Et voici la bonne nouvelle, la vraie : **on sait comment réduire la violence.** Les preuves existent :
+
+**1. L'éducation, pas la répression.** Enseigner le consentement, l'égalité, la résolution non-violente des conflits, dès l'école. Là où c'est fait, la violence recule.
+
+**2. L'indépendance matérielle.** La première condition pour qu'une femme puisse **partir**, c'est de pouvoir **survivre sans lui** : un salaire à vie (CSGU), un logement garanti, des refuges financés. La dépendance économique est le premier verrou.
+
+**3. La justice réparatrice, pas la prison.** La prison punit, elle ne guérit pas - et elle ne réduit pas la récidive. La justice réparatrice, elle, fait baisser la récidive et répare (voir [notre note](/blog/justice-reparatrice-prisons-alternatives-couts-prevention)).
+
+**4. Briser le cycle de la transmission.** Interdire la « violence éducative », soutenir les parents, protéger les enfants. C'est ainsi qu'on coupe la chaîne.
+
+**5. Déconstruire la masculinité toxique.** Des hommes qui apprennent l'émotion, la vulnérabilité, le respect - pas la domination. La violence des hommes n'est pas leur nature : c'est leur **conditionnement**, et il se défait.
+
+**6. Le soutien communautaire, pas l'isolement.** La violence prospère dans l'isolement et la honte. Les réseaux d'entraide, les maisons des femmes, les groupes de parole - c'est là que la guérison commence.
+
+La violence n'est pas une fatalité biologique. C'est un **système** - patriarcal, capitaliste, raciste - qui la produit, l'enseigne et la transmet. Et un système, on peut le **défaire**. Les 50 000 féminicides, les 230 millions d'excisions, les enfants battus, les hommes tués : ce n'est pas « la nature ». C'est un choix de société - et un autre choix est possible.
+
+## Explorez dans le simulateur
+
+Le module CSGU (salaire à vie), le logement garanti et la justice réparatrice, dans notre simulateur, modélisent les conditions matérielles qui brisent la dépendance - et donc la violence. Activez-les et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> On ne « supporte » pas la violence. On la défait - ensemble, à la racine.
+
+---
+
+**Sources** : UNODC / ONU Femmes, *Féminicides en 2024* (~50 000/an, 60 % par un proche, une toutes les 10 minutes) · OMS, *Mutilations génitales féminines* (>230 millions, 30 pays, non prescrite par les religions) · UNFPA, *Harmful norms* (l'excision comme norme sociale, pas religieuse) · BJS, *Homicide Victimization* (taux masculin 3,5× le féminin) · OMS, *Violence contre les enfants* (1 adulte sur 4) · *Féminicide : les causes* (la possession, le contrôle) · Federici, *Caliban et la sorcière* (2004) · Delphy, *L'ennemi principal* (1970) · hooks, *La volonté de changer* (2004, les hommes et le patriarcat). `,
+    contentEn: `In 2024, nearly **50,000 women and girls** were killed by their partner or a family member - **one every ten minutes**. More than **230 million** women and girls live today with the consequences of **genital mutilation**. And yet, we know that **all** this violence is preventable. It is not a fatality: it is a system - and a system can be undone.
+
+This note completes our piece on [the propaganda of division](/blog/genre-division-propagande-patriarcat-feminisme-solidarite). It addresses, with the sensitivity the subject requires, violence against women, children, and men - its causes, its intersections, and above all: **the solutions**, which prove that all is not lost.
+
+## Femicides: the danger is at home
+
+Femicide - the killing of a woman **because** she is a woman, almost always by a partner or ex - is the extreme tip of a continuum of violence. **60%** of murdered women are killed by a **close one**. The danger is not the stranger in the street: it is **in the home**, in the hand of the one who claimed to love.
+
+Behind every femicide lies a logic: **possession**. Femicide is the culmination of a system that treats women as **property** - that one does not leave, that one controls, and that one destroys rather than lets go. It is patriarchy, in its barest form.
+
+And it is not a biological fatality: it is a **construction**, learned and transmitted. The good news is that what is constructed can be **deconstructed**.
+
+## Violence against children: the violence we teach
+
+One adult in four, worldwide, reports having suffered physical violence in childhood. And this violence often begins very early, under the misleading name of "correction" or "discipline".
+
+"Ordinary educational violence" - spanking, slapping, humiliation - is the first link in the chain. We teach the child that violence is a mode of communication, that force is right, that humiliation is normal. This is how violence is **transmitted from generation to generation**. France banned it in 2019; more than 60 countries have done so. That is proof that we can choose to **break the cycle**.
+
+## Mutilations: excisions, circumcisions, scarifications
+
+We must speak of this with respectful precision. **Female genital mutilation** (excision, infibulation) affects more than **230 million** women and girls, in some thirty countries of Africa, the Middle East, and Asia. It is practised, not out of cruelty, but because families believe - often wrongly - that it is **necessary**: for "purity", for marriage, for family honour.
+
+And here a debunk is required: **excision is required by no religion.** Neither the Quran nor the Bible prescribes it. It is a **pre-Islamic, cultural** practice, predating the religions, which survived by attaching itself to them. Understanding this changes everything: it is not a "divine requirement" one cannot contest - it is a **social norm**, and social norms change.
+
+Male **circumcision**, practised without consent on infants, follows the same logic of **non-consensual body modification** - even if its consequences are in no way comparable to excision. And ritual **scarifications**, marks of belonging or passage, raise the same question: **each person's right to their own body**.
+
+## Violence against men: the other face, too often silenced
+
+It must be said too, with the same honesty: men are also victims of violence - and massively so. In the United States, the male homicide rate is **3.5 times** the female rate. The majority of homicide victims are **men** - killed mostly by other men, often strangers or acquaintances.
+
+But this fact is **obscured**, for an ideological reason: recognizing that men are also victims would break the myth that presents them as predators by nature. Violence is not "masculine": it is **social**. It strikes differently - women in the intimate, men in the street, both through poverty - but it strikes everyone, and it has the same roots.
+
+## The intersections: racism, capitalism, patriarchy, religion
+
+Violence is not one, and its causes intertwine:
+
+- **Patriarchy** is the root: woman as property, domination as norm, violence as a tool of control.
+- **Capitalism** worsens it: **poverty**, precarity, and stress are major factors of violence - and poor, economically dependent women cannot leave.
+- **Racism** inflames it: Black, Indigenous, and racialized women are **overrepresented** among victims - because they accumulate gender and racial domination, and their lives count less.
+- **Religion** is often **instrumentalized** to justify practices (excision, the control of women) that are in reality anterior and foreign to it - as we saw, excision is required by no sacred text.
+
+Understanding these intersections is understanding that one cannot fight violence **without** fighting patriarchy, capitalism, and racism - together.
+
+## What they tell us / The reality
+
+### Myth 1: "Violence is in human nature"
+
+**What they tell us**: men are violent by nature, it is biological, nothing can be done.
+
+**The reality**: violence is **learned**, not innate. It is taught ("educational violence"), modelled, transmitted. And what is learned can be **unlearned**. (See [our note on human nature](/blog/mythe-nature-humaine-egoisme-cooperation-altruisme).)
+
+### Myth 2: "Excision is a religious requirement, we can't touch it"
+
+**What they tell us**: it is religion, we must respect it.
+
+**The reality**: **no religion prescribes excision.** It is a pre-Islamic cultural practice that religion never required. Respecting it is not respecting a religion: it is **respecting a social norm** - and social norms change, as shown by the hundreds of communities that abandoned excision in one generation.
+
+### Myth 3: "Men are the predators, women the victims"
+
+**What they tell us**: violence has a sex.
+
+**The reality**: violence has **contexts**, not a sex. Women are killed in the intimate, men in the street; both are victims, differently. The "male predator" myth hides that men are also victims - and it locks everyone into roles.
+
+## The solutions: violence is not a fatality
+
+And here is the good news, the real one: **we know how to reduce violence.** The evidence exists:
+
+**1. Education, not repression.** Teach consent, equality, non-violent conflict resolution, from school. Where this is done, violence recedes.
+
+**2. Material independence.** The first condition for a woman to **leave** is being able to **survive without him**: a lifetime wage (CSGU), guaranteed housing, funded shelters. Economic dependence is the first lock.
+
+**3. Restorative justice, not prison.** Prison punishes, it does not heal - and it does not reduce recidivism. Restorative justice lowers recidivism and repairs (see [our note](/blog/justice-reparatrice-prisons-alternatives-couts-prevention)).
+
+**4. Break the cycle of transmission.** Ban "educational violence", support parents, protect children. That is how the chain is cut.
+
+**5. Deconstruct toxic masculinity.** Men who learn emotion, vulnerability, respect - not domination. Men's violence is not their nature: it is their **conditioning**, and it can be undone.
+
+**6. Community support, not isolation.** Violence thrives in isolation and shame. Mutual-aid networks, women's shelters, support groups - that is where healing begins.
+
+Violence is not a biological fatality. It is a **system** - patriarchal, capitalist, racist - that produces it, teaches it, and transmits it. And a system can be **undone**. The 50,000 femicides, the 230 million excisions, the beaten children, the killed men: this is not "nature". It is a societal choice - and another choice is possible.
+
+## Explore in the simulator
+
+The CSGU (lifetime wage) module, guaranteed housing, and restorative justice, in our simulator, model the material conditions that break dependence - and therefore violence. Activate them and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> We do not "endure" violence. We undo it - together, at the root.
+
+---
+
+**Sources**: UNODC / UN Women, *Femicides in 2024* (~50,000/yr, 60% by a close one, one every 10 minutes) · WHO, *Female genital mutilation* (>230 million, 30 countries, not prescribed by religions) · UNFPA, *Harmful norms* (excision as social norm, not religious) · BJS, *Homicide Victimization* (male rate 3.5× female) · WHO, *Violence against children* (1 adult in 4) · *Femicide: the causes* (possession, control) · Federici, *Caliban and the Witch* (2004) · Delphy, *The Main Enemy* (1970) · hooks, *The Will to Change* (2004, men and patriarchy). `,
+  },
+
+  {
+    id: "climat-ecosocialisme-transition",
+    title: "Le climat n'attendra pas le profit : pour un écosocialisme",
+    titleEn: "The climate won't wait for profit: for ecosocialism",
+    excerpt: "La planète se réchauffe, les profits montent, et le marché prétend nous sauver par des crédits carbone. Faux. Face au green growth et au mythe de la décroissance imposée, voici l'écosocialisme : planifier démocratiquement la sortie des fossiles, dé-marchandiser la nature.",
+    excerptEn: "The planet warms, profits rise, and the market claims it will save us with carbon credits. False. Against green growth and imposed degrowth, here is ecosocialism: democratically planning the fossil-fuel phase-out, decommodifying nature.",
+    date: "2026-10-09",
+    category: "Philosophie politique",
+    slug: "climat-ecosocialisme-transition",
+    content: `La crise climatique est la plus grande démonstration jamais faite de l'échec du marché. Le GIEC est clair : il faut couper les émissions **vite et fort**. Et pourtant, les émissions continuent d'augmenter - parce que le capital, lui, ne voit dans le climat qu'une chose : une nouvelle **occasion de profit** (les crédits carbone, les « solutions » vertes, que nous avons démontées dans [notre note sur les fausses solutions](/blog/fausses-solutions-verdissage-capitalisme-vert)).
+
+Face à cela, deux fausses routes, et une vraie. Cette note trace la vraie.
+
+## Le faux débat : croissance verte contre décroissance
+
+On nous propose deux options, toutes deux piégées :
+
+- **La « croissance verte »** : continuer à produire et consommer toujours plus, mais « proprement ». C'est le pari des crédits carbone, de la « technologie qui sauvera tout ». Problème : la croissance infinie dans un monde fini est une contradiction, et la « compensation » ne compense rien.
+- **La « décroissance »** : réduire la production, souvent au nom de la « sobriété ». Problème : imposée par le haut, sans planification démocratique, la décroissance frappe d'abord **les plus pauvres** - pas les pollueurs.
+
+L'écosocialisme refuse ce faux débat. Sa réponse tient en un mot : **planifier**.
+
+## Ce qu'est l'écosocialisme
+
+L'écosocialisme part d'un constat simple : la crise climatique n'est pas un accident de consommation individuelle, c'est le **produit d'un système** - le capitalisme - qui doit croître ou mourir, et qui ne s'arrêtera jamais de lui-même.
+
+Sa solution n'est donc ni « consommer mieux », ni « consommer moins par culpabilité ». C'est **démocratiser la production** : décider collectivement **quoi produire, comment, et pour qui** - selon les besoins humains et les limites planétaires, pas selon le profit.
+
+Concrètement :
+- **Sortir des fossiles, planifié** : fermer les puits et les centrales selon un calendrier décidé démocratiquement, en reconvertissant les travailleur·euse·s (pas en les jetant).
+- **Énergie 100 % publique** : Hydro-Québec élargi, éolien et solaire publics, gratuité des transports décarbonés.
+- **Rénover massivement** les bâtiments (18 % des émissions), en créant des emplois publics.
+- **Dé-marchandiser la nature** : l'eau, la terre, la forêt comme **communs**, pas comme actifs (voir [notre note](/blog/enclosure-communs-vol-revente-legislation)).
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « Le marché va nous sauver par l'innovation »
+
+**Ce qu'on nous dit** : la technologie et les marchés (crédits carbone, voitures électriques) régleront tout.
+
+**La réalité** : trente ans de marché ont fait **monter** les émissions, pas baisser. Le marché ne réduit pas : il **compense** - et la compensation ne compense rien (facteur 5 à 10 de surestimation). (Voir [notre note](/blog/fausses-solutions-verdissage-capitalisme-vert).)
+
+### Mythe 2 : « C'est la faute des individus, il faut changer nos habitudes »
+
+**Ce qu'on nous dit** : triez, éteignez, culpabilisez.
+
+**La réalité** : 100 entreprises produisent 70 % des émissions. La « responsabilité individuelle » est une **diversion** : elle reporte la faute sur nous, pendant que les pollueurs continuent. La question n'est pas « quel sac réutilisable ? » mais « **qui décide de la production ?** ».
+
+### Mythe 3 : « La décroissance, c'est le retour à la bougie »
+
+**Ce qu'on nous dit** : sortir du capitalisme, c'est renoncer au confort.
+
+**La réalité** : l'écosocialisme ne renonce pas au confort - il le **démocratise**. On ne manque pas de ressources : on manque de **répartition**. Une planification démocratique peut garantir à toutes et tous le confort décent (chauffage, mobilité, santé) sans détruire la planète - en cessant de produire le superflu (armes, SUV, obsolescence programmée).
+
+## La stratégie écosocialiste
+
+**1. Planifier démocratiquement la production.** Des assemblées citoyennes et de travailleur·euse·s décident quoi produire et comment - contre la dictature du profit.
+
+**2. Sortie des fossiles, planifiée et juste.** Fermer les fossiles selon un calendrier, en reconvertissant les emplois (pas de « transition » qui abandonne les travailleur·euse·s).
+
+**3. Énergie et transports publics et gratuits.** Hydro-Québec élargi, transports en commun gratuits, rénovation massive.
+
+**4. Dé-marchandiser la nature.** L'eau, la terre, la forêt, la biodiversité comme communs, gérés par les communautés.
+
+**5. Justice climatique Nord-Sud.** Les pays riches ont émis l'essentiel du carbone : ils doivent payer la réparation, annuler les dettes, et financer la transition du Sud.
+
+La planète n'a pas le temps d'attendre que le profit se décide. La seule réponse à la hauteur, c'est la **planification démocratique** - la fin du marché sur ce qui nous fait vivre.
+
+## Explorez dans le simulateur
+
+Le module « écologie » de notre simulateur modélise la planification écologique et la sortie des fossiles. Activez-le et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> On ne sauve pas le climat avec le profit. On le sauve en le retirant du marché.
+
+---
+
+**Sources** : GIEC, *6e rapport* (couper vite et fort) · *Carbon credits are failing* (Nature, 2025) · Saito, *Moins ! La décroissance est une philosophie* (2023, écosocialisme) · Löwy, *Écosocialisme* (2011) · Malm, *L'Anthropocène contre l'histoire* (2017) · *100 entreprises = 70 % des émissions* (Carbon Majors) · Klein, *Tout peut changer* (2014).`,
+    contentEn: `The climate crisis is the greatest demonstration ever made of the market's failure. The IPCC is clear: emissions must be cut **fast and hard**. And yet emissions keep rising - because capital sees in climate only one thing: a new **profit opportunity** (carbon credits, green "solutions", which we dismantled in [our note on false solutions](/blog/fausses-solutions-verdissage-capitalisme-vert)).
+
+Facing this, two false roads, and one true one. This note traces the true one.
+
+## The false debate: green growth versus degrowth
+
+We are offered two options, both trapped:
+
+- **"Green growth"**: keep producing and consuming ever more, but "cleanly". This is the bet of carbon credits, of the "technology that will save everything". Problem: infinite growth in a finite world is a contradiction, and "offsetting" offsets nothing.
+- **"Degrowth"**: reduce production, often in the name of "sobriety". Problem: imposed from above, without democratic planning, degrowth hits **the poorest** first - not the polluters.
+
+Ecosocialism refuses this false debate. Its answer fits in one word: **plan**.
+
+## What ecosocialism is
+
+Ecosocialism starts from a simple observation: the climate crisis is not an accident of individual consumption, it is the **product of a system** - capitalism - that must grow or die, and that will never stop itself.
+
+Its solution is therefore neither "consume better" nor "consume less out of guilt". It is **democratizing production**: collectively deciding **what to produce, how, and for whom** - according to human needs and planetary limits, not profit.
+
+Concretely:
+- **A planned fossil-fuel phase-out**: close wells and plants according to a democratically decided timetable, retraining workers (not throwing them away).
+- **100% public energy**: expanded Hydro-Quebec, public wind and solar, free decarbonized transit.
+- **Mass retrofit** of buildings (18% of emissions), creating public jobs.
+- **Decommodify nature**: water, land, forest as **commons**, not assets (see [our note](/blog/enclosure-communs-vol-revente-legislation)).
+
+## What they tell us / The reality
+
+### Myth 1: "The market will save us through innovation"
+
+**What they tell us**: technology and markets (carbon credits, electric cars) will fix everything.
+
+**The reality**: thirty years of market have **raised** emissions, not lowered them. The market does not reduce: it **offsets** - and offsetting offsets nothing (factor 5 to 10 overstatement). (See [our note](/blog/fausses-solutions-verdissage-capitalisme-vert).)
+
+### Myth 2: "It's individuals' fault, we must change our habits"
+
+**What they tell us**: sort, switch off, feel guilty.
+
+**The reality**: 100 companies produce 70% of emissions. "Individual responsibility" is a **diversion**: it shifts the blame onto us while the polluters continue. The question is not "which reusable bag?" but "**who decides production?**".
+
+### Myth 3: "Degrowth is going back to candles"
+
+**What they tell us**: exiting capitalism means giving up comfort.
+
+**The reality**: ecosocialism does not give up comfort - it **democratizes** it. We do not lack resources: we lack **distribution**. Democratic planning can guarantee everyone decent comfort (heating, mobility, health) without destroying the planet - by ceasing to produce the superfluous (weapons, SUVs, planned obsolescence).
+
+## The ecosocialist strategy
+
+**1. Democratically plan production.** Citizens' and workers' assemblies decide what to produce and how - against the dictatorship of profit.
+
+**2. A planned, just fossil-fuel phase-out.** Close fossils on a timetable, retraining jobs (no "transition" that abandons workers).
+
+**3. Public, free energy and transit.** Expanded Hydro-Quebec, free public transit, mass retrofit.
+
+**4. Decommodify nature.** Water, land, forest, biodiversity as commons, managed by communities.
+
+**5. North-South climate justice.** Rich countries emitted most of the carbon: they must pay reparation, cancel debts, and fund the South's transition.
+
+The planet has no time to wait for profit to decide. The only adequate answer is **democratic planning** - the end of the market over what keeps us alive.
+
+## Explore in the simulator
+
+The "ecology" module of our simulator models ecological planning and the fossil-fuel phase-out. Activate it and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> You don't save the climate with profit. You save it by taking it out of the market.
+
+---
+
+**Sources**: IPCC, *6th report* (cut fast and hard) · *Carbon credits are failing* (Nature, 2025) · Saito, *Slow Down* (2023, ecosocialism) · Löwy, *Ecosocialism* (2011) · Malm, *Fossil Capital* (2016) · *100 companies = 70% of emissions* (Carbon Majors) · Klein, *This Changes Everything* (2014).`,
+  },
+
+  {
+    id: "finance-dette-monnaie-systeme-financier",
+    title: "La finance contre la société : dette, monnaie, et qui paie vraiment",
+    titleEn: "Finance against society: debt, money, and who really pays",
+    excerpt: "On nous dit que la dette est sacrée, que la finance crée de la richesse, qu'on « n'a pas les moyens ». Faux. La finance est un système d'extraction, et la dette une arme. Voici comment ça marche, et comment le reprendre en main.",
+    excerptEn: "We are told debt is sacred, that finance creates wealth, that 'we can't afford it'. False. Finance is a system of extraction, and debt a weapon. Here is how it works, and how to take it back.",
+    date: "2026-10-10",
+    category: "Économie politique",
+    slug: "finance-dette-monnaie-systeme-financier",
+    content: `En 2008, les banques ont failli faire s'effondrer le monde. On les a **renflouées** - des milliers de milliards - puis on a imposé l'**austérité** aux peuples, au nom de la « dette ». C'est le résumé parfait du système : les profits privés, les pertes socialisées, et la dette comme fouet.
+
+Cette note décortique la machine financière - celle qui fait qu'on « n'a pas les moyens » de se soigner, mais qu'on trouve toujours des milliards pour les banques et les guerres.
+
+## La dette : une arme, pas une fatalité
+
+On nous répète que la dette est **sacrée**, qu'il faut la rembourser, « sinon c'est la faillite ». C'est un mythe, et il est récent. Pendant des millénaires, les sociétés pratiquaient la **remise de dette** : la *shmita* hébraïque (remise tous les 7 ans), le jubilé (tous les 50), les amnisties royales de Mésopotamie. (Nous l'avons raconté dans [notre archéologie du possible](/blog/avant-capitalisme-archeologie-du-possible-economie-morale).)
+
+La dette « sacrée et éternelle » est une invention moderne, qui sert une seule chose : **transférer** la richesse des débiteurs vers les créanciers. La dette du Sud global, la dette étudiante, la dette médicale : autant de façons de **ligoter** les gens et les peuples.
+
+## La finance ne crée pas de richesse : elle l'extrait
+
+La « finance » se présente comme le cœur de l'économie moderne. En réalité, elle ne produit presque **rien** : elle **parasite**. La spéculation, les produits dérivés, la « financiarisation » de tout (le logement, la santé, l'eau) ne créent pas de valeur - elles en **capturent** une part croissante, au détriment de la production réelle et du travail.
+
+Le résultat est mesurable : la part de la richesse qui va au capital financier (dividendes, intérêts, loyers) n'a cessé de croître, pendant que les salaires stagnent. C'est ce que Piketty a documenté : quand le rendement du capital dépasse la croissance, la richesse se **concentre** - mécaniquement.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « La dette est sacrée, il faut rembourser »
+
+**Ce qu'on nous dit** : une dette se rembourse, c'est la morale.
+
+**La réalité** : la remise de dette a existé pendant des millénaires - et les créanciers, eux, ne « remboursent » jamais rien (on les renfloue). La « sacralité » de la dette est une **arme** des créanciers contre les débiteurs, pas une loi de la nature.
+
+### Mythe 2 : « La finance crée la richesse »
+
+**Ce qu'on nous dit** : les marchés financiers financent l'économie réelle.
+
+**La réalité** : la finance moderne finance surtout **elle-même** (la spéculation). La part qui va à l'investissement productif est minoritaire. La finance n'est pas la circulation du sang : c'est un **parasite** sur la circulation.
+
+### Mythe 3 : « On n'a pas les moyens » (pour le social, toujours des moyens pour les banques)
+
+**Ce qu'on nous dit** : les services publics coûtent trop cher.
+
+**La réalité** : on a trouvé des milliers de milliards pour renflouer les banques et financer les guerres. L'argent **existe** - il est simplement **capté** par la finance. « On n'a pas les moyens » veut dire : « on préfère le donner aux créanciers ».
+
+## La stratégie : reprendre la monnaie et la dette
+
+**1. Le jubilé.** Annuler les dettes (étudiantes, médicales, du Sud global, de logement). La remise de dette est la plus vieille politique sociale de l'humanité - la restaurer, c'est libérer des millions de vies.
+
+**2. La monnaie comme commun.** La monnaie n'est pas neutre : elle est créée par les banques privées, pour leur profit. La rendre **publique** (création monétaire par un organe démocratique, au service des besoins) change tout.
+
+**3. Contrôler les capitaux.** Taxer les transactions financières (la taxe Tobin), interdire les paradis fiscaux, contrôler les mouvements de capitaux. Le capital ne doit pas fuir : il doit **financer le commun**.
+
+**4. Démanteler la finance spéculative.** Interdire les produits dérivés toxiques, la titrisation, la spéculation sur le logement, la nourriture, la santé. La finance doit servir l'économie réelle - ou disparaître.
+
+**5. Réappropriation.** L'impôt sur la fortune (IRP), la fin de l'évasion fiscale : reprendre ce qui a été capté. (Voir [notre note sur les inégalités](/blog/simulateur-redistribution-quebec-canada-2026).)
+
+La leçon est simple : **il n'y a pas de « manque d'argent ». Il y a une répartition.** Et cette répartition, aujourd'hui, va aux créanciers et aux spéculateurs. La reprendre, c'est la première des réformes.
+
+## Explorez dans le simulateur
+
+Notre simulateur modélise l'impôt sur la fortune (IRP), la taxe sur les transactions et le salaire à vie (CSGU). Activez-les et observez ce que devient une économie qui cesse de payer le parasite.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> L'argent n'est pas rare. Il est capté.
+
+---
+
+**Sources** : Graeber, *Debt: The First 5000 Years* (2011, la remise de dette) · Hudson, *... and forgive them their debts* · Piketty, *Le Capital au XXIe siècle* (2013) · *Crise de 2008* (renflouement des banques) · Minsky, *Stabilizing an Unstable Economy* (1986) · Tobin, *taxe sur les transactions* (1972) · Lapavitsas, *Profiting Without Producing* (2013, financiarisation).`,
+    contentEn: `In 2008, the banks nearly collapsed the world. They were **bailed out** - trillions - then **austerity** was imposed on the peoples, in the name of "debt". That is the perfect summary of the system: private profits, socialized losses, and debt as a whip.
+
+This note dissects the financial machine - the one that means we "can't afford" to heal, but always finds billions for banks and wars.
+
+## Debt: a weapon, not a fatality
+
+We are told debt is **sacred**, that it must be repaid, "or it's bankruptcy". It is a myth, and it is recent. For millennia, societies practised **debt remission**: the Hebrew *shmita* (remission every 7 years), the jubilee (every 50), the royal amnesties of Mesopotamia. (We told this in [our archaeology of the possible](/blog/avant-capitalisme-archeologie-du-possible-economie-morale).)
+
+The "sacred and eternal" debt is a modern invention, serving one thing: **transferring** wealth from debtors to creditors. The Global South's debt, student debt, medical debt: so many ways of **binding** people and peoples.
+
+## Finance does not create wealth: it extracts it
+
+"Finance" presents itself as the heart of the modern economy. In reality, it produces almost **nothing**: it **parasitizes**. Speculation, derivatives, the "financialization" of everything (housing, health, water) do not create value - they **capture** a growing share of it, to the detriment of real production and labour.
+
+The result is measurable: the share of wealth going to financial capital (dividends, interest, rent) has grown steadily, while wages stagnate. This is what Piketty documented: when the return on capital exceeds growth, wealth **concentrates** - mechanically.
+
+## What they tell us / The reality
+
+### Myth 1: "Debt is sacred, it must be repaid"
+
+**What they tell us**: a debt is repaid, that is morality.
+
+**The reality**: debt remission existed for millennia - and creditors never "repay" anything (they are bailed out). The "sacredness" of debt is a **weapon** of creditors against debtors, not a law of nature.
+
+### Myth 2: "Finance creates wealth"
+
+**What they tell us**: financial markets fund the real economy.
+
+**The reality**: modern finance mostly funds **itself** (speculation). The share going to productive investment is a minority. Finance is not the circulation of blood: it is a **parasite** on the circulation.
+
+### Myth 3: "We can't afford it" (for social spending, always means for banks)
+
+**What they tell us**: public services cost too much.
+
+**The reality**: trillions were found to bail out banks and fund wars. The money **exists** - it is simply **captured** by finance. "We can't afford it" means: "we prefer to give it to creditors".
+
+## The strategy: take back money and debt
+
+**1. The jubilee.** Cancel debts (student, medical, Global South, housing). Debt remission is humanity's oldest social policy - restoring it frees millions of lives.
+
+**2. Money as a common.** Money is not neutral: it is created by private banks, for their profit. Making it **public** (monetary creation by a democratic body, serving needs) changes everything.
+
+**3. Control capital.** Tax financial transactions (the Tobin tax), ban tax havens, control capital movements. Capital must not flee: it must **fund the common**.
+
+**4. Dismantle speculative finance.** Ban toxic derivatives, securitization, speculation on housing, food, health. Finance must serve the real economy - or disappear.
+
+**5. Reappropriation.** The wealth tax (IRP), an end to tax evasion: take back what was captured. (See [our note on inequality](/blog/simulateur-redistribution-quebec-canada-2026).)
+
+The lesson is simple: **there is no "lack of money". There is a distribution.** And this distribution, today, goes to creditors and speculators. Taking it back is the first of reforms.
+
+## Explore in the simulator
+
+Our simulator models the wealth tax (IRP), the transactions tax, and the lifetime wage (CSGU). Activate them and see what an economy becomes that stops paying the parasite.
+
+👉 **[Open the simulator](/simulator)**
+
+> Money is not scarce. It is captured.
+
+---
+
+**Sources**: Graeber, *Debt: The First 5000 Years* (2011, debt remission) · Hudson, *... and forgive them their debts* · Piketty, *Capital in the Twenty-First Century* (2013) · *2008 crisis* (bank bailouts) · Minsky, *Stabilizing an Unstable Economy* (1986) · Tobin, *transactions tax* (1972) · Lapavitsas, *Profiting Without Producing* (2013, financialization).`,
+  },
+
+  {
+    id: "classe-ouvriere-precariat-analyse",
+    title: "La classe n'a pas disparu : elle a changé de visage",
+    titleEn: "The class has not disappeared: it changed face",
+    excerpt: "On nous dit que la classe ouvrière est morte, que nous sommes tous « classe moyenne », que la réussite est une affaire de mérite. Faux. La classe existe, elle s'est précarisée, et la nommer, c'est déjà la réarmer.",
+    excerptEn: "We are told the working class is dead, that we are all 'middle class', that success is a matter of merit. False. The class exists, it has been precarized, and naming it is already re-arming it.",
+    date: "2026-10-11",
+    category: "Économie politique",
+    slug: "classe-ouvriere-precariat-analyse",
+    content: `Il y a une chose qu'on n'entend presque plus dans le débat public : le mot **« classe »**. On parle de « classe moyenne », de « mérite », de « chance ». Mais pas de classe ouvrière, pas d'exploitation. C'est étrange, pour un blog marxiste, de devoir le rappeler : **la classe existe, et elle est le moteur de l'histoire.**
+
+Cette note la nomme, la décrit telle qu'elle est devenue, et explique pourquoi la nommer est le premier pas pour la réarmer.
+
+## La classe n'a pas disparu : elle s'est précarisée
+
+On nous dit que l'usine a fermé, que la classe ouvrière « classique » est morte, remplacée par une « classe moyenne » prospère. C'est un **mythe statistique**.
+
+La réalité : la classe ouvrière n'a pas disparu - elle s'est **transformée** et **précarisée**. Aux travailleur·euse·s d'usine en CDI se sont ajouté·e·s (et souvent substitué·e·s) les **gig workers**, les livreurs à vélo, les intérimaires, les auto-entrepreneur·euse·s, les travailleur·euse·s des plateformes - des millions de personnes **sans sécurité**, payées à la tâche, « libres » d'être exploitées. C'est ce qu'on appelle le **précariat**.
+
+La classe ne s'est pas évaporée dans la « classe moyenne » : elle s'est **fragmentée**, pour mieux être désarmée.
+
+## La méritocratie : le mythe qui divise
+
+Le grand mythe de la « classe moyenne » repose sur un autre mythe : la **méritocratie**. « Si tu travailles dur, tu réussiras ; si tu échoues, c'est ta faute. » Ce mythe fait croire à chacun·e qu'iel est une exception en devenir - un·e futur·e patron·ne - et non un·e exploité·e.
+
+La réalité : la mobilité sociale est en réalité **très faible**. Les enfants de riches restent riches, les enfants de pauvres restent pauvres (Bourdieu l'a montré : l'école transforme les privilèges de naissance en « mérite »). La méritocratie n'est pas une promesse : c'est une **justification** de l'inégalité - et une **division** (les « méritants » contre les « assistés »).
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « La classe ouvrière a disparu »
+
+**Ce qu'on nous dit** : il n'y a plus d'usines, plus de prolétariat.
+
+**La réalité** : le prolétariat a **changé de forme** (gig, plateformes, services), pas disparu. La majorité de la population vit de la **vente de sa force de travail** - c'est la définition même de la classe ouvrière, élargie.
+
+### Mythe 2 : « Nous sommes tous la classe moyenne »
+
+**Ce qu'on nous dit** : tout le monde est « moyen », il n'y a plus de classes.
+
+**La réalité** : le **top 1 %** détient 24 % de la richesse ; les 40 % du bas, 3 %. La « classe moyenne » est une fiction qui masque une **polarisation** massive. (Voir [notre note sur les inégalités](/blog/simulateur-redistribution-quebec-canada-2026).)
+
+### Mythe 3 : « C'est une question de mérite »
+
+**Ce qu'on nous dit** : chacun a ce qu'il mérite.
+
+**La réalité** : la naissance détermine presque tout. La méritocratie est un **conte** que les gagnants se racontent, et que les perdants intériorisent. (Voir [notre note sur l'école](/blog/ecole-machine-neoliberalisme-formatage-enfance).)
+
+## La stratégie : réarmer la classe
+
+**1. Nommer.** Dire « classe », « exploitation », « capital ». Le vocabulaire de classe est la première arme : celui qui nomme la domination la rend visible - et donc contestable.
+
+**2. Organiser le précariat.** Les gig workers, les livreurs, les intérimaires : les syndiquer, les relier, leur donner la sécurité (salaire décent, statut, protection).
+
+**3. La solidarité contre la fragmentation.** Le capital divise (CDI contre précaires, « méritants » contre « assistés », hommes contre femmes). La classe se réarme par la **solidarité** : un·e seul·e ne pèse rien, organisé·e·s, nous pesons tout.
+
+**4. Le salaire à vie (CSGU).** Découpler la survie de l'emploi : la fin du chantage à la précarité. C'est la condition matérielle de la dignité.
+
+**5. L'autogestion.** Les travailleur·euse·s, pas les patron·ne·s, doivent décider de la production (voir [notre note sur le syndicalisme](/blog/syndicalisme-histoire-mythes-strategies-gauche)).
+
+La classe n'est pas morte. Elle est **désarmée** - fragmentée, précarisée, culpabilisée. La réarmer, c'est la tâche première d'un mouvement qui se veut communiste.
+
+## Explorez dans le simulateur
+
+Le module CSGU (salaire à vie) et le salaire décent, dans notre simulateur, modélisent la fin de la précarité. Activez-les et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> On n'échappe pas à sa classe. On l'organise.
+
+---
+
+**Sources** : Marx & Engels, *Manifeste du parti communiste* (1848) · Standing, *Le Précariat* (2011) · Bourdieu, *La Distinction* (1979) et *Les Héritiers* (1964) · Piketty, *Le Capital au XXIe siècle* (2013) · Wright, *Class Counts* (1997) · Thompson, *La Formation de la classe ouvrière anglaise* (1963).`,
+    contentEn: `There is one thing we almost never hear in public debate anymore: the word **"class"**. We speak of "middle class", of "merit", of "luck". But not of the working class, not of exploitation. It is strange, for a Marxist blog, to have to recall it: **class exists, and it is the motor of history.**
+
+This note names it, describes it as it has become, and explains why naming it is the first step to re-arming it.
+
+## The class has not disappeared: it has been precarized
+
+We are told the factory closed, that the "classic" working class is dead, replaced by a prosperous "middle class". This is a **statistical myth**.
+
+The reality: the working class has not disappeared - it has been **transformed** and **precarized**. To the permanent factory workers have been added (and often substituted) the **gig workers**, the delivery cyclists, the temps, the self-employed, the platform workers - millions of people **without security**, paid by the task, "free" to be exploited. This is what is called the **precariat**.
+
+The class did not evaporate into the "middle class": it was **fragmented**, the better to be disarmed.
+
+## Meritocracy: the myth that divides
+
+The great myth of the "middle class" rests on another myth: **meritocracy**. "If you work hard, you will succeed; if you fail, it is your fault." This myth makes each of us believe we are a future exception - a future boss - not an exploited person.
+
+The reality: social mobility is in fact **very low**. Rich children stay rich, poor children stay poor (Bourdieu showed it: school turns birth privileges into "merit"). Meritocracy is not a promise: it is a **justification** of inequality - and a **division** (the "deserving" against the "welfare cheats").
+
+## What they tell us / The reality
+
+### Myth 1: "The working class has disappeared"
+
+**What they tell us**: there are no more factories, no more proletariat.
+
+**The reality**: the proletariat **changed form** (gig, platforms, services), not disappeared. The majority of the population lives from the **sale of its labour power** - the very definition of the working class, broadened.
+
+### Myth 2: "We are all middle class"
+
+**What they tell us**: everyone is "average", there are no more classes.
+
+**The reality**: the **top 1%** holds 24% of the wealth; the bottom 40%, 3%. The "middle class" is a fiction masking massive **polarization**. (See [our note on inequality](/blog/simulateur-redistribution-quebec-canada-2026).)
+
+### Myth 3: "It's a matter of merit"
+
+**What they tell us**: everyone has what they deserve.
+
+**The reality**: birth determines almost everything. Meritocracy is a **fairy tale** the winners tell themselves, and the losers internalize. (See [our note on school](/blog/ecole-machine-neoliberalisme-formatage-enfance).)
+
+## The strategy: re-arm the class
+
+**1. Name it.** Say "class", "exploitation", "capital". The class vocabulary is the first weapon: whoever names domination makes it visible - and therefore contestable.
+
+**2. Organize the precariat.** The gig workers, the deliverers, the temps: unionize them, connect them, give them security (living wage, status, protection).
+
+**3. Solidarity against fragmentation.** Capital divides (permanent vs precarious, "deserving" vs "welfare cheats", men vs women). The class re-arms through **solidarity**: alone one weighs nothing, organized, we weigh everything.
+
+**4. The lifetime wage (CSGU).** Decouple survival from employment: the end of the precarity blackmail. It is the material condition of dignity.
+
+**5. Self-management.** The workers, not the bosses, must decide production (see [our note on unions](/blog/syndicalisme-histoire-mythes-strategies-gauche)).
+
+The class is not dead. It is **disarmed** - fragmented, precarized, guilt-ridden. Re-arming it is the first task of a movement that calls itself communist.
+
+## Explore in the simulator
+
+The CSGU (lifetime wage) module and the living wage, in our simulator, model the end of precarity. Activate them and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> You don't escape your class. You organize it.
+
+---
+
+**Sources**: Marx & Engels, *The Communist Manifesto* (1848) · Standing, *The Precariat* (2011) · Bourdieu, *Distinction* (1979) and *The Inheritors* (1964) · Piketty, *Capital in the Twenty-First Century* (2013) · Wright, *Class Counts* (1997) · Thompson, *The Making of the English Working Class* (1963).`,
+  },
+
+  {
+    id: "technologie-ia-surveillance-capitalisme",
+    title: "Le capitalisme de surveillance : IA, données, et la fin du privé",
+    titleEn: "Surveillance capitalism: AI, data, and the end of privacy",
+    excerpt: "Nos données sont extraites comme du pétrole, l'IA nous remplace et nous surveille, et on nous dit que c'est le « progrès ». Voici le capitalisme de surveillance (Zuboff), ce qu'il nous fait, et comment le reprendre en main.",
+    excerptEn: "Our data is extracted like oil, AI replaces and watches us, and we are told it is 'progress'. Here is surveillance capitalism (Zuboff), what it does to us, and how to take it back.",
+    date: "2026-10-12",
+    category: "Démocratie & Société",
+    slug: "technologie-ia-surveillance-capitalisme",
+    content: `Chaque clic, chaque recherche, chaque pas géolocalisé est **enregistré, vendu, monétisé**. Les géants du numérique - Google, Meta, Amazon - ont bâti des empires sur une matière première : **nous**. La sociologue Shoshana Zuboff a nommé ce système : le **capitalisme de surveillance**.
+
+Cette note décortique la machine, et ce qu'elle fait à nos vies, à nos esprits, à nos emplois.
+
+## Le capitalisme de surveillance
+
+Zuboff le résume ainsi : le capitalisme de surveillance **« revendique l'expérience humaine comme matière première gratuite »**. Nos comportements, prédits et façonnés, sont vendus à des annonceurs. Ce n'est pas un « échange » (nos données contre des services) : c'est une **extraction unilatérale**, sans consentement réel.
+
+Et ce n'est pas qu'une affaire de « vie privée ». C'est une affaire de **pouvoir** : celui qui prédit vos comportements peut les **façonner** - vos achats, vos votes, vos désirs. La surveillance n'est pas un effet secondaire du numérique : c'est son **modèle économique**.
+
+## L'IA : le travail qui disparaît, la surveillance qui s'étend
+
+L'« intelligence artificielle » est le nouveau visage de cette machine. Elle fait deux choses :
+
+**1. Elle remplace le travail.** On nous vend l'IA comme un « progrès » qui libérera les humains des tâches pénibles. En réalité, elle est surtout déployée pour **remplacer les travailleur·euse·s** et baisser les salaires - sans jamais partager les gains de productivité. (C'est le même mouvement que l'automatisation depuis toujours : les gains au capital, les pertes au travail.)
+
+**2. Elle surveille.** Reconnaissance faciale, scoring social, prédiction policière : l'IA est l'outil d'une **surveillance de masse**, vendue aux États et aux entreprises.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « C'est un échange équitable : tes données contre des services gratuits »
+
+**Ce qu'on nous dit** : tu donnes tes données, tu reçois Gmail ou Facebook, c'est juste.
+
+**La réalité** : ce n'est pas un échange, c'est une **extraction**. La valeur de vos données dépasse de très loin le « service » reçu - et vous n'avez aucun contrôle. C'est comme dire qu'un fermier « échange » sa terre contre le droit de la cultiver pour un autre.
+
+### Mythe 2 : « L'IA va nous libérer du travail »
+
+**Ce qu'on nous dit** : l'automatisation libérera du temps pour tous.
+
+**La réalité** : les gains de productivité vont au **capital**, pas au travail. L'automatisation, sans redistribution, c'est du **chômage** et des salaires en baisse, pas du temps libre. La promesse n'est tenue que si l'on **partage** les gains (salaire à vie, réduction du temps de travail).
+
+### Mythe 3 : « La technologie est neutre, c'est l'usage qui compte »
+
+**Ce qu'on nous dit** : l'outil n'est ni bon ni mauvais.
+
+**La réalité** : la technologie est **conçue** par et pour des intérêts. Le capitalisme de surveillance n'est pas un « mauvais usage » d'un outil neutre : c'est un **modèle économique** entier, construit sur l'extraction. La question n'est pas l'usage, c'est la **propriété**.
+
+## La stratégie : reprendre le numérique
+
+**1. Interdire l'extraction.** Règlementer drastiquement la collecte de données : pas de surveillance sans consentement réel, pas de vente de données. La vie privée est un droit, pas une marchandise.
+
+**2. Démocratiser la technologie.** Des plateformes **publiques et coopératives**, gouvernées par les usager·ère·s (logiciels libres, réseaux décentralisés), pas par les actionnaires.
+
+**3. Partager les gains de l'automatisation.** Réduire le temps de travail, garantir un salaire à vie (CSGU) : que la machine travaille pour nous, pas contre nous.
+
+**4. Interdire la surveillance de masse.** Reconnaissance faciale, scoring social : moratoire et interdiction. La surveillance est un outil de contrôle, pas de sécurité.
+
+**5. Souveraineté numérique.** Sortir de la dépendance aux géants américains (85 % du cloud) : data centers publics, logiciels libres dans l'administration. (Voir [notre note sur le simulateur v4](/blog/simulateur-v4-redistribution-quebec-canada).)
+
+La leçon est simple : **le numérique n'est pas « à côté » du capitalisme - il en est la pointe avancée.** Le reprendre, c'est reprendre la matière première de nos vies.
+
+## Explorez dans le simulateur
+
+Le module « souveraineté numérique » de notre simulateur modélise des data centers publics et des logiciels libres. Activez-le et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> Tes données ne sont pas le prix à payer. Elles sont le butin à reprendre.
+
+---
+
+**Sources** : Zuboff, *L'Âge du capitalisme de surveillance* (2019) · Srnicek, *Capitalisme de plateforme* (2016) · Eubanks, *Automating Inequality* (2018) · Noble, *Algorithms of Oppression* (2018) · *85 % du cloud américain* (souveraineté numérique) · Pasquale, *The Black Box Society* (2015).`,
+    contentEn: `Every click, every search, every geolocated step is **recorded, sold, monetized**. The digital giants - Google, Meta, Amazon - built empires on one raw material: **us**. Sociologist Shoshana Zuboff named this system: **surveillance capitalism**.
+
+This note dissects the machine, and what it does to our lives, our minds, our jobs.
+
+## Surveillance capitalism
+
+Zuboff sums it up: surveillance capitalism **"claims human experience as free raw material"**. Our behaviours, predicted and shaped, are sold to advertisers. It is not an "exchange" (our data for services): it is **unilateral extraction**, without real consent.
+
+And it is not just a matter of "privacy". It is a matter of **power**: whoever predicts your behaviour can **shape** it - your purchases, your votes, your desires. Surveillance is not a side effect of the digital: it is its **business model**.
+
+## AI: work disappearing, surveillance expanding
+
+"Artificial intelligence" is the new face of this machine. It does two things:
+
+**1. It replaces labour.** AI is sold to us as "progress" that will free humans from painful tasks. In reality, it is mostly deployed to **replace workers** and lower wages - without ever sharing the productivity gains. (It is the same movement as automation forever: gains to capital, losses to labour.)
+
+**2. It surveils.** Facial recognition, social scoring, predictive policing: AI is the tool of **mass surveillance**, sold to States and corporations.
+
+## What they tell us / The reality
+
+### Myth 1: "It's a fair exchange: your data for free services"
+
+**What they tell us**: you give your data, you get Gmail or Facebook, it's fair.
+
+**The reality**: it is not an exchange, it is **extraction**. The value of your data far exceeds the "service" received - and you have no control. It is like saying a farmer "exchanges" their land for the right to farm it for another.
+
+### Myth 2: "AI will free us from work"
+
+**What they tell us**: automation will free time for all.
+
+**The reality**: productivity gains go to **capital**, not labour. Automation without redistribution is **unemployment** and falling wages, not free time. The promise is only kept if gains are **shared** (lifetime wage, reduced working time).
+
+### Myth 3: "Technology is neutral, it's the use that matters"
+
+**What they tell us**: the tool is neither good nor bad.
+
+**The reality**: technology is **designed** by and for interests. Surveillance capitalism is not a "bad use" of a neutral tool: it is an entire **business model**, built on extraction. The question is not use, it is **ownership**.
+
+## The strategy: take back the digital
+
+**1. Ban extraction.** Drastically regulate data collection: no surveillance without real consent, no data selling. Privacy is a right, not a commodity.
+
+**2. Democratize technology.** **Public and cooperative** platforms, governed by users (free software, decentralized networks), not shareholders.
+
+**3. Share the gains of automation.** Reduce working time, guarantee a lifetime wage (CSGU): let the machine work for us, not against us.
+
+**4. Ban mass surveillance.** Facial recognition, social scoring: moratorium and ban. Surveillance is a tool of control, not security.
+
+**5. Digital sovereignty.** Exit dependence on American giants (85% of the cloud): public data centers, free software in government. (See [our note on simulator v4](/blog/simulateur-v4-redistribution-quebec-canada).)
+
+The lesson is simple: **the digital is not "beside" capitalism - it is its spearhead.** Taking it back is taking back the raw material of our lives.
+
+## Explore in the simulator
+
+The "digital sovereignty" module of our simulator models public data centers and free software. Activate it and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> Your data is not the price to pay. It is the loot to take back.
+
+---
+
+**Sources**: Zuboff, *The Age of Surveillance Capitalism* (2019) · Srnicek, *Platform Capitalism* (2016) · Eubanks, *Automating Inequality* (2018) · Noble, *Algorithms of Oppression* (2018) · *85% US cloud* (digital sovereignty) · Pasquale, *The Black Box Society* (2015).`,
+  },
+
+  {
+    id: "sante-mentale-sens-capitalisme",
+    title: "La dépression est politique : santé mentale et perte de sens",
+    titleEn: "Depression is political: mental health and the loss of meaning",
+    excerpt: "Épuisement, dépression, burn-out, suicide : on nous dit que c'est un problème individuel, une chimie du cerveau. Faux, en grande partie. La détresse est le symptôme d'un monde qui broie. Voici ses causes sociales, et les solutions collectives.",
+    excerptEn: "Exhaustion, depression, burnout, suicide: we are told it is an individual problem, brain chemistry. Largely false. Distress is the symptom of a world that grinds. Here are its social causes, and the collective solutions.",
+    date: "2026-10-13",
+    category: "Démocratie & Société",
+    slug: "sante-mentale-sens-capitalisme",
+    content: `L'Organisation mondiale de la santé prévoit que la **dépression** sera la première cause de maladie dans le monde. Le burn-out explose. Et on nous dit que c'est une affaire de **cerveau**, de « chimie », de faiblesse individuelle - à soigner par des pilules et des thérapies individuelles.
+
+Cette note dit autre chose : la détresse psychique est, en grande partie, un **symptôme social**. Et un symptôme se soigne à la racine.
+
+## La détresse n'est pas qu'individuelle
+
+Il ne s'agit pas de nier la souffrance individuelle, ni la biologie. Mais il faut dire ce que la « santé mentale » dominante tait : la détresse a des **causes sociales** massives.
+
+Le **précariat** (la peur d'être viré·e du jour au lendemain), la **solitude** (nous l'avons documentée dans [notre note sur l'amitié](/blog/amitie-relation-democratique-neoliberalisme)), la **pauvreté**, l'**isolement**, le **sens absent** (à quoi bon produire, consommer, recommencer ?) : autant de causes de détresse que ni la pilule ni la thérapie individuelle ne soignent. Le psychiatre et militant Mark Fisher l'a dit crûment : la dépression est une **maladie politique**.
+
+## La perte de sens
+
+Le capitalisme a produit une chose inédite : une abondance matérielle accompagnée d'un **vide de sens**. On nous dit de « trouver notre passion », de « nous réaliser », de « performer » - mais le travail, la consommation, la compétition ne donnent pas de sens. Ils donnent de l'**épuisement**.
+
+Fisher a nommé ce mal : le « **réalisme capitaliste** » - la conviction qu'il n'y a pas d'alternative, qui rend la dépression à la fois **omniprésente** et **impensable comme problème politique**. Si le monde est « comme ça », alors la détresse est une affaire individuelle - et chacun·e est seul·e avec elle.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « La dépression, c'est une chimie du cerveau »
+
+**Ce qu'on nous dit** : c'est un déséquilibre chimique, une maladie comme une autre.
+
+**La réalité** : la « théorie du déséquilibre chimique » est largement **réfutée** - et les antidépresseurs, utiles pour certain·e·s, ne traitent pas les **causes**. La détresse est, pour une part massive, **sociale** : précarité, solitude, sens absent.
+
+### Mythe 2 : « C'est une faiblesse individuelle »
+
+**Ce qu'on nous dit** : si tu es épuisé·e, c'est que tu n'es pas assez fort·e.
+
+**La réalité** : c'est le monde qui est **pathogène**, pas les gens. Le burn-out n'est pas une faiblesse : c'est la réaction **saine** d'un être à un système inhumain. Le problème n'est pas la personne qui craque - c'est ce qui la fait craquer.
+
+### Mythe 3 : « Il suffit de consulter et de se soigner »
+
+**Ce qu'on nous dit** : la solution, c'est la thérapie et les médicaments.
+
+**La réalité** : la thérapie individuelle peut aider, mais elle ne peut pas soigner la **précarité**, la **solitude**, le **manque de sens**. Soigner des individus sans changer le monde, c'est vider l'océan à la petite cuillère.
+
+## La stratégie : soigner la société
+
+**1. S'attaquer aux causes.** Le salaire à vie (CSGU), le logement garanti, la réduction du temps de travail : les conditions matérielles qui font baisser la détresse.
+
+**2. Contre la solitude → le lien.** Reconstruire les lieux de rencontre, les communautés, l'entraide (voir [notre note sur l'amitié](/blog/amitie-relation-democratique-neoliberalisme)).
+
+**3. Contre la perte de sens → le sens collectif.** Un monde où l'on produit pour les besoins, où l'on décide ensemble, où le travail a un sens - pas pour le profit, mais pour la vie.
+
+**4. Des soins accessibles et non marchands.** La santé mentale comme service public, gratuit, avec des soignant·e·s en nombre - pas un marché lucratif.
+
+**5. Briser le tabou.** Parler de la détresse comme d'un **problème collectif**, pas d'une honte individuelle. La honte isole ; la parole collective libère.
+
+La leçon est simple : **on ne soigne pas une société malade en soignant des individus. On la soigne en changeant ce qui la rend malade.** La détresse n'est pas une fatalité - c'est un signal. L'écouter, c'est commencer à réparer.
+
+## Explorez dans le simulateur
+
+Le module CSGU (salaire à vie), la réduction du temps de travail et les soins publics, dans notre simulateur, modélisent une société qui soigne ses causes. Activez-les et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> La détresse n'est pas une faiblesse. C'est un signal d'alarme collectif.
+
+---
+
+**Sources** : Fisher, *Capitalist Realism* (2009) et *La hantise de quitter sa peau* (dépression politique) · OMS, *La dépression, première cause de maladie* (prévisions) · Hari, *Chasing the Scream* / *Lost Connections* (2018, les causes sociales) · Ehrenberg, *La Fatigue d'être soi* (1998) · Canguilhem, *Le Normal et le pathologique* (1943) · Dejours, *Souffrance en France* (1998).`,
+    contentEn: `The World Health Organization predicts **depression** will be the leading cause of illness worldwide. Burnout is exploding. And we are told it is a matter of **brain**, of "chemistry", of individual weakness - to be treated with pills and individual therapy.
+
+This note says otherwise: psychic distress is, in large part, a **social symptom**. And a symptom is treated at the root.
+
+## Distress is not only individual
+
+This is not to deny individual suffering, nor biology. But we must say what dominant "mental health" silences: distress has massive **social causes**.
+
+**Precarity** (the fear of being fired overnight), **loneliness** (documented in [our note on friendship](/blog/amitie-relation-democratique-neoliberalisme)), **poverty**, **isolation**, **absent meaning** (why produce, consume, repeat?): so many causes of distress that neither the pill nor individual therapy heals. The psychiatrist and activist Mark Fisher said it bluntly: depression is a **political illness**.
+
+## The loss of meaning
+
+Capitalism produced something unprecedented: material abundance accompanied by a **void of meaning**. We are told to "find our passion", to "fulfil ourselves", to "perform" - but work, consumption, competition give no meaning. They give **exhaustion**.
+
+Fisher named this ill: "**capitalist realism**" - the conviction that there is no alternative, which makes depression at once **omnipresent** and **unthinkable as a political problem**. If the world is "like that", then distress is an individual matter - and each is alone with it.
+
+## What they tell us / The reality
+
+### Myth 1: "Depression is brain chemistry"
+
+**What they tell us**: it is a chemical imbalance, an illness like any other.
+
+**The reality**: the "chemical imbalance" theory is largely **refuted** - and antidepressants, useful for some, do not treat the **causes**. Distress is, to a massive degree, **social**: precarity, loneliness, absent meaning.
+
+### Myth 2: "It is individual weakness"
+
+**What they tell us**: if you are exhausted, you are not strong enough.
+
+**The reality**: it is the world that is **pathogenic**, not people. Burnout is not weakness: it is the **healthy** reaction of a being to an inhuman system. The problem is not the person who cracks - it is what makes them crack.
+
+### Myth 3: "Just consult and get treated"
+
+**What they tell us**: the solution is therapy and medication.
+
+**The reality**: individual therapy can help, but it cannot heal **precarity**, **loneliness**, **lack of meaning**. Healing individuals without changing the world is emptying the ocean with a teaspoon.
+
+## The strategy: heal society
+
+**1. Attack the causes.** The lifetime wage (CSGU), guaranteed housing, reduced working time: the material conditions that lower distress.
+
+**2. Against loneliness -> connection.** Rebuild meeting places, communities, mutual aid (see [our note on friendship](/blog/amitie-relation-democratique-neoliberalisme)).
+
+**3. Against the loss of meaning -> collective meaning.** A world where we produce for needs, where we decide together, where work has meaning - not for profit, but for life.
+
+**4. Accessible, non-market care.** Mental health as a free public service, with enough caregivers - not a lucrative market.
+
+**5. Break the taboo.** Speak of distress as a **collective problem**, not an individual shame. Shame isolates; collective speech frees.
+
+The lesson is simple: **one does not heal a sick society by healing individuals. One heals it by changing what makes it sick.** Distress is not a fatality - it is a signal. Listening to it is the beginning of repair.
+
+## Explore in the simulator
+
+The CSGU (lifetime wage) module, reduced working time, and public care, in our simulator, model a society that heals its causes. Activate them and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> Distress is not a weakness. It is a collective alarm.
+
+---
+
+**Sources**: Fisher, *Capitalist Realism* (2009) and *Ghosts of My Life* (political depression) · WHO, *Depression, leading cause of illness* (projections) · Hari, *Lost Connections* (2018, social causes) · Ehrenberg, *The Weariness of the Self* (1998) · Canguilhem, *The Normal and the Pathological* (1943) · Dejours, *Suffering in France* (1998).`,
+  },
+
+  {
+    id: "immigration-frontieres-xenophobie",
+    title: "Personne n'est illégal : frontières, migration et xénophobie",
+    titleEn: "No one is illegal: borders, migration, and xenophobia",
+    excerpt: "On nous dit que les migrant·e·s « volent nos emplois », « coûtent cher », « menacent notre sécurité ». Faux, démonté par toutes les données. La migration n'est pas le problème : ce sont les frontières et la pauvreté. Voici les faits, et la solidarité.",
+    excerptEn: "We are told migrants 'steal our jobs', 'cost money', 'threaten our safety'. False, dismantled by all the data. Migration is not the problem: borders and poverty are. Here are the facts, and the solidarity.",
+    date: "2026-10-14",
+    category: "Démocratie & Société",
+    slug: "immigration-frontieres-xenophobie",
+    content: `On nous dit que les migrant·e·s « volent nos emplois », « coûtent cher », « menacent notre sécurité ». Ces trois affirmations sont **fausses**, démontées par les données - et pourtant, elles servent de carburant à la xénophobie partout. Cette note rétablit les faits, en complément de nos notes sur [l'impérialisme](/blog/imperialisme-guerre-pillage-domination) et [le colonialisme](/blog/colonialisme-peuplement-terres-volees-land-back-decolonisation).
+
+## Les mythes, démontés
+
+**« Ils volent nos emplois. »** Faux. Les études montrent que l'immigration **crée** des emplois (les migrant·e·s consomment, créent des entreprises, comblent des pénuries) et a un impact globalement **positif ou neutre** sur les salaires. (Statistique Canada, 2025.)
+
+**« Ils coûtent cher. »** Faux. Les migrant·e·s ont une **contribution fiscale nette positive** (~12 000 $/an par personne) : iels paient plus d'impôts qu'iels ne reçoivent de services.
+
+**« Ils menacent notre sécurité. »** Faux. **Aucun lien** n'existe entre immigration et criminalité. Le lien, c'est la **pauvreté** - pas l'origine. (C'est exactement le même type de mensonge que le mythe démonté dans [notre note sur la nature humaine](/blog/mythe-nature-humaine-egoisme-cooperation-altruisme).)
+
+## Pourquoi ces mythes persistent
+
+Ces mythes ne persistent pas parce qu'ils sont vrais. Ils persistent parce qu'ils sont **utiles**.
+
+La xénophobie est la **diversion parfaite** : pendant qu'on désigne le·la migrant·e comme bouc émissaire, on ne regarde pas qui appauvrit réellement - le capital, les propriétaires, les spéculateurs. C'est le même mécanisme que [le fascisme](/blog/fascisme-extreme-droite-histoire-resistance) : la colère légitime contre l'exploitation est **redirigée** vers la mauvaise cible.
+
+Et les frontières, elles, ne « protègent » pas : elles **tuent**. Des milliers de personnes meurent chaque année en Méditerranée, dans le désert, aux frontières - parce qu'on a transformé le droit de se déplacer en crime.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « Les migrant·e·s prennent nos emplois »
+
+**Ce qu'on nous dit** : ils nous volent le travail.
+
+**La réalité** : l'immigration **crée** des emplois et a un impact positif ou neutre sur les salaires. Le chômage n'est pas causé par les migrant·e·s : il est causé par les **politiques** (austérité, délocalisations, automatisation).
+
+### Mythe 2 : « La criminalité est liée à l'immigration »
+
+**Ce qu'on nous dit** : les migrant·e·s sont plus criminels.
+
+**La réalité** : **aucun lien** n'existe. Le vrai lien, c'est la **pauvreté**. Ce mythe raciste est démonté par des décennies de criminologie - et pourtant, on le martèle (voir [notre note sur la fabrique du consentement](/blog/fabrication-consentement-propagande-medias)).
+
+### Mythe 3 : « On ne peut pas accueillir tout le monde »
+
+**Ce qu'on nous dit** : c'est matériellement impossible.
+
+**La réalité** : les pays riches ont les **moyens** - ils choisissent de ne pas les employer. La « crise migratoire » est une **crise de répartition**, pas de ressources. Et la migration est, en grande partie, **produite** par l'impérialisme et les guerres que ces mêmes pays mènent.
+
+## La stratégie : l'abolition des frontières
+
+**1. La liberté de circulation.** Le droit de se déplacer est un droit humain. Les frontières ne protègent pas : elles enferment et tuent.
+
+**2. S'attaquer aux causes de la migration.** Les guerres, le pillage, la dette, le climat : tant que l'impérialisme détruira des pays, des gens fuiront. L'abolition des frontières passe par la **fin de l'impérialisme**.
+
+**3. La solidarité contre la xénophobie.** Défendre les migrant·e·s, sans condition - comme on défend toute personne opprimée. L'anti-racisme est un engagement, pas une posture.
+
+**4. Démanteler le mythe.** Dire, documenter, prouver que la migration n'est pas une menace - c'est un **enrichissement**, et une conséquence des crimes du capital.
+
+**5. La régularisation et la dignité.** Papiers pour toutes et tous, droits égaux, fin de l'exploitation des travailleur·euse·s sans statut.
+
+La leçon est simple : **personne n'est « illégal ».** Les frontières, elles, le sont - des murs érigés pour diviser les exploité·e·s et protéger les exploiteurs. Les abolir, c'est abolir une des plus vieilles armes du capital.
+
+## Explorez dans le simulateur
+
+Le module « immigration » de notre simulateur modélise l'ouverture des frontières et ses impacts réels. Activez-le et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> Personne n'est illégal. Les murs, eux, sont des crimes.
+
+---
+
+**Sources** : Statistique Canada (2025, contribution fiscale nette positive) · *Immigration et criminalité : aucun lien* (criminologie) · *Immigration et emploi : impact positif ou neutre* (études) · Frontex / OIM (morts en Méditerranée) · Anderson, *No Borders* · Sharma, *Home Rule* (2020).`,
+    contentEn: `We are told migrants "steal our jobs", "cost money", "threaten our safety". These three claims are **false**, dismantled by the data - and yet they fuel xenophobia everywhere. This note restores the facts, completing our notes on [imperialism](/blog/imperialisme-guerre-pillage-domination) and [settler colonialism](/blog/colonialisme-peuplement-terres-volees-land-back-decolonisation).
+
+## The myths, dismantled
+
+**"They steal our jobs."** False. Studies show immigration **creates** jobs (migrants consume, start businesses, fill shortages) and has an overall **positive or neutral** impact on wages. (Statistics Canada, 2025.)
+
+**"They cost money."** False. Migrants have a **positive net fiscal contribution** (~$12,000/year per person): they pay more in taxes than they receive in services.
+
+**"They threaten our safety."** False. **No link** exists between immigration and crime. The link is **poverty** - not origin. (It is exactly the same kind of lie as the myth dismantled in [our note on human nature](/blog/mythe-nature-humaine-egoisme-cooperation-altruisme).)
+
+## Why these myths persist
+
+These myths persist not because they are true. They persist because they are **useful**.
+
+Xenophobia is the **perfect diversion**: while the migrant is designated as scapegoat, we don't look at who really impoverishes - capital, landlords, speculators. It is the same mechanism as [fascism](/blog/fascisme-extreme-droite-histoire-resistance): legitimate anger against exploitation is **redirected** toward the wrong target.
+
+And borders do not "protect": they **kill**. Thousands die every year in the Mediterranean, in the desert, at the borders - because we turned the right to move into a crime.
+
+## What they tell us / The reality
+
+### Myth 1: "Migrants take our jobs"
+
+**What they tell us**: they steal our work.
+
+**The reality**: immigration **creates** jobs and has a positive or neutral impact on wages. Unemployment is not caused by migrants: it is caused by **policies** (austerity, offshoring, automation).
+
+### Myth 2: "Crime is linked to immigration"
+
+**What they tell us**: migrants are more criminal.
+
+**The reality**: **no link** exists. The real link is **poverty**. This racist myth is dismantled by decades of criminology - and yet it is hammered (see [our note on manufacturing consent](/blog/fabrication-consentement-propagande-medias)).
+
+### Myth 3: "We can't welcome everyone"
+
+**What they tell us**: it is materially impossible.
+
+**The reality**: rich countries have the **means** - they choose not to use them. The "migration crisis" is a **distribution crisis**, not a resource one. And migration is, in large part, **produced** by the imperialism and wars these very countries wage.
+
+## The strategy: the abolition of borders
+
+**1. Freedom of movement.** The right to move is a human right. Borders do not protect: they confine and kill.
+
+**2. Attack the causes of migration.** Wars, plunder, debt, climate: as long as imperialism destroys countries, people will flee. Abolishing borders means **ending imperialism**.
+
+**3. Solidarity against xenophobia.** Defend migrants, unconditionally - as one defends any oppressed person. Anti-racism is a commitment, not a posture.
+
+**4. Dismantle the myth.** Say, document, prove that migration is not a threat - it is an **enrichment**, and a consequence of capital's crimes.
+
+**5. Regularization and dignity.** Papers for all, equal rights, an end to the exploitation of status-less workers.
+
+The lesson is simple: **no one is "illegal".** Borders are - walls erected to divide the exploited and protect the exploiters. Abolishing them is abolishing one of capital's oldest weapons.
+
+## Explore in the simulator
+
+The "immigration" module of our simulator models open borders and their real impacts. Activate it and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> No one is illegal. Walls are crimes.
+
+---
+
+**Sources**: Statistics Canada (2025, positive net fiscal contribution) · *Immigration and crime: no link* (criminology) · *Immigration and employment: positive or neutral impact* (studies) · Frontex / IOM (Mediterranean deaths) · Anderson, *No Borders* · Sharma, *Home Rule* (2020).`,
+  },
+
+  {
+    id: "art-culture-imagination-lutte",
+    title: "L'imagination au pouvoir : l'art contre le réalisme capitaliste",
+    titleEn: "Imagination in power: art against capitalist realism",
+    excerpt: "On nous dit que l'art est un luxe, un divertissement, un marché. Faux. L'art et l'imagination sont un champ de bataille : le capitalisme les marchandise, mais ils sont l'arme pour imaginer - et donc construire - un autre monde.",
+    excerptEn: "We are told art is a luxury, entertainment, a market. False. Art and imagination are a battlefield: capitalism commodifies them, but they are the weapon to imagine - and therefore build - another world.",
+    date: "2026-10-15",
+    category: "Démocratie & Société",
+    slug: "art-culture-imagination-lutte",
+    content: `Mark Fisher l'a écrit : « il est plus facile d'imaginer la fin du monde que la fin du capitalisme ». Cette phrase n'est pas une métaphore : c'est un **diagnostic**. Le capitalisme a colonisé non seulement nos vies, mais notre **imagination**. Et c'est là, précisément, que l'art devient un champ de bataille.
+
+Cette note dit pourquoi l'art, la culture et l'imagination ne sont pas des « à-côtés » - mais la **première ligne** de la lutte.
+
+## L'imagination confisquée
+
+Le capitalisme ne contrôle pas seulement la production. Il contrôle le **récit**. Les films, les séries, les jeux, la publicité : partout, on nous raconte que le monde est « comme ça » - compétitif, égoïste, sans alternative. C'est le **réalisme capitaliste** : la colonisation de l'imaginaire, qui rend toute autre organisation du monde **impensable**.
+
+Et l'art, lui, est **marchandisé** : réduit à un produit, à un « contenu », à un investissement. L'artiste devient un·e « entrepreneur·euse de soi », l'œuvre un « actif ». On ne crée plus pour dire le monde - on produit pour le marché.
+
+## L'art comme arme
+
+Mais l'art est aussi, depuis toujours, une **arme de résistance**. Les chansons qui réveillent, les romans qui font voir autrement, les images qui rendent visible l'invisible : l'art a ce pouvoir que n'a pas le discours - il **touche**, il **bouleverse**, il **ouvre des possibles**.
+
+C'est pourquoi les révolutions ont toujours été aussi des **révolutions culturelles** : on ne change pas le monde sans changer la façon dont on le voit, le sent, l'imagine. L'art n'est pas la cerise sur le gâteau de la lutte - c'est le **moteur** de l'imagination politique.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « L'art est un luxe, un divertissement »
+
+**Ce qu'on nous dit** : l'art, c'est pour se détendre ; la politique, c'est sérieux.
+
+**La réalité** : l'art est le lieu où se forge l'**imaginaire** - et l'imaginaire précède le réel. On ne construit pas ce qu'on ne peut pas imaginer. L'art n'est pas un luxe : c'est une **condition** de la transformation.
+
+### Mythe 2 : « L'art doit être rentable pour exister »
+
+**Ce qu'on nous dit** : si ça ne se vend pas, ça ne vaut rien.
+
+**La réalité** : la valeur marchande n'est pas la valeur. L'art le plus décisif est souvent le plus **gratuit** - celui qui ne rapporte rien au marché et tout à l'humanité. Le marché ne mesure pas l'art : il le **trahit**.
+
+### Mythe 3 : « La culture de masse est neutre »
+
+**Ce qu'on nous dit** : les films et les séries sont du simple divertissement.
+
+**La réalité** : la culture de masse est le **véhicule** du réalisme capitaliste. Chaque récit qui ne montre qu'un seul monde possible est une **propagande** - même (surtout) quand il se croit apolitique. (Voir [notre note sur la fabrique du consentement](/blog/fabrication-consentement-propagande-medias).)
+
+## La stratégie : libérer l'imagination
+
+**1. L'art pour tous, pas pour le marché.** Financer les artistes par le salaire à vie (CSGU), libérer la création de la tyrannie de la rentabilité. Un artiste qui n'a pas à vendre peut créer pour dire le monde.
+
+**2. Des lieux de création populaires.** Bibliothèques, maisons de la culture, ateliers ouverts : des espaces où l'on crée ensemble, gratuitement, sans but marchand.
+
+**3. Une culture qui ouvre des possibles.** Des récits qui montrent d'autres mondes - pas des dystopies, mais des **utopies concrètes**. Contre le réalisme capitaliste, une **imagination radicale**.
+
+**4. Démocratiser la production culturelle.** Contre les monopoles (Disney, Netflix, les majors) : des médias et des œuvres **coopératifs**, produits par et pour les gens.
+
+**5. Reconnaître l'art comme bien commun.** L'art n'appartient à personne et profite à tous. Le sortir du marché, c'est le rendre à l'humanité.
+
+La leçon de Fisher est un programme : **si l'on veut changer le monde, il faut d'abord le ré-imaginer.** Et c'est exactement ce que fait l'art libre - il prouve, en le montrant, qu'un autre monde est possible.
+
+## Explorez dans le simulateur
+
+Le module CSGU (salaire à vie) de notre simulateur finance les artistes hors du marché. Activez-le et observez ce que devient une société qui libère l'imagination.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> On ne construit pas un monde qu'on ne peut pas imaginer. L'art est le premier chantier.
+
+---
+
+**Sources** : Fisher, *Capitalist Realism* (2009) · Benjamin, *L'Œuvre d'art à l'ère de sa reproductibilité technique* (1935) · Rancière, *Le Partage du sensible* (2000) · Debord, *La Société du spectacle* (1967) · Gramsci (hégémonie culturelle) · Jameson, *L'Inconscient politique* (1981).`,
+    contentEn: `Mark Fisher wrote it: "it is easier to imagine the end of the world than the end of capitalism". This sentence is not a metaphor: it is a **diagnosis**. Capitalism has colonized not only our lives, but our **imagination**. And it is there, precisely, that art becomes a battlefield.
+
+This note says why art, culture, and imagination are not "side-note" - but the **front line** of the struggle.
+
+## The confiscated imagination
+
+Capitalism does not only control production. It controls the **narrative**. Films, series, games, advertising: everywhere, we are told the world is "like that" - competitive, selfish, without alternative. This is **capitalist realism**: the colonization of the imaginary, making any other organization of the world **unthinkable**.
+
+And art is **commodified**: reduced to a product, a "content", an investment. The artist becomes a "self-entrepreneur", the work an "asset". We no longer create to say the world - we produce for the market.
+
+## Art as a weapon
+
+But art has always been a **weapon of resistance**. The songs that awaken, the novels that make us see otherwise, the images that make the invisible visible: art has a power discourse does not - it **touches**, it **shakes**, it **opens possibilities**.
+
+That is why revolutions have always been also **cultural revolutions**: one does not change the world without changing how we see, feel, and imagine it. Art is not the cherry on the cake of the struggle - it is the **motor** of political imagination.
+
+## What they tell us / The reality
+
+### Myth 1: "Art is a luxury, entertainment"
+
+**What they tell us**: art is for relaxing; politics is serious.
+
+**The reality**: art is where the **imaginary** is forged - and the imaginary precedes the real. We do not build what we cannot imagine. Art is not a luxury: it is a **condition** of transformation.
+
+### Myth 2: "Art must be profitable to exist"
+
+**What they tell us**: if it doesn't sell, it's worth nothing.
+
+**The reality**: market value is not value. The most decisive art is often the most **free** - that which yields nothing to the market and everything to humanity. The market does not measure art: it **betrays** it.
+
+### Myth 3: "Mass culture is neutral"
+
+**What they tell us**: films and series are mere entertainment.
+
+**The reality**: mass culture is the **vehicle** of capitalist realism. Every narrative showing only one possible world is **propaganda** - even (especially) when it believes itself apolitical. (See [our note on manufacturing consent](/blog/fabrication-consentement-propagande-medias).)
+
+## The strategy: free the imagination
+
+**1. Art for all, not for the market.** Fund artists through the lifetime wage (CSGU), free creation from the tyranny of profitability. An artist who does not have to sell can create to say the world.
+
+**2. Popular creation spaces.** Libraries, cultural centres, open workshops: spaces where we create together, freely, without market purpose.
+
+**3. A culture that opens possibilities.** Narratives showing other worlds - not dystopias, but **concrete utopias**. Against capitalist realism, a **radical imagination**.
+
+**4. Democratize cultural production.** Against the monopolies (Disney, Netflix, the majors): **cooperative** media and works, produced by and for the people.
+
+**5. Recognize art as a common good.** Art belongs to no one and benefits everyone. Taking it out of the market is returning it to humanity.
+
+Fisher's lesson is a program: **if we want to change the world, we must first re-imagine it.** And that is exactly what free art does - it proves, by showing it, that another world is possible.
+
+## Explore in the simulator
+
+The CSGU (lifetime wage) module of our simulator funds artists outside the market. Activate it and see what a society becomes that frees the imagination.
+
+👉 **[Open the simulator](/simulator)**
+
+> You don't build a world you can't imagine. Art is the first construction site.
+
+---
+
+**Sources**: Fisher, *Capitalist Realism* (2009) · Benjamin, *The Work of Art in the Age of Mechanical Reproduction* (1935) · Rancière, *The Politics of Aesthetics* (2000) · Debord, *The Society of the Spectacle* (1967) · Gramsci (cultural hegemony) · Jameson, *The Political Unconscious* (1981).`,
+  },
+
+  {
+    id: "handicap-validisme-capitalisme",
+    title: "Le corps productif : validisme, handicap et capitalisme",
+    titleEn: "The productive body: ableism, disability, and capitalism",
+    excerpt: "Le capitalisme juge les corps à leur productivité : les personnes handicapées sont écartées, invisibilisées, traitées comme un « coût ». Voici le validisme, ce qu'il nous dit du système, et la société qui accueille tous les corps.",
+    excerptEn: "Capitalism judges bodies by their productivity: disabled people are excluded, invisibilized, treated as a 'cost'. Here is ableism, what it says about the system, and the society that welcomes all bodies.",
+    date: "2026-10-16",
+    category: "Démocratie & Société",
+    slug: "handicap-validisme-capitalisme",
+    content: `Il y a une norme invisible qui gouverne nos vies : la norme du **corps productif**. Le corps sain, valide, performant, qui travaille vite et sans arrêt. Toutes celles et ceux qui s'en écartent - les personnes handicapées, malades, âgées - sont traité·e·s comme une **anomalie**, un « coût », un problème à gérer.
+
+Cette note nomme ce système : le **validisme**. Et elle montre ce qu'il révèle du capitalisme.
+
+## Le validisme : la norme du corps productif
+
+Le validisme, c'est l'idée que le corps « valide » est la norme, et que le corps « handicapé » est une **déviation**. Cette idée n'est pas naturelle : elle est **produite** par un système qui mesure les êtres à leur **productivité**.
+
+Le capitalisme a besoin de corps qui produisent vite, sans s'arrêter, sans coûter. Le corps handicapé - qui demande du temps, du soin, de l'aménagement - est donc un **« coût »** à minimiser. On le cache, on l'exclut, on le rend invisible. L'inaccessibilité (des transports, des bâtiments, du travail) n'est pas un oubli : c'est un **choix**, qui dit « tu n'as pas ta place ici ».
+
+## Ce que le validisme révèle
+
+Le validisme nous dit une vérité crue sur le capitalisme : **il ne reconnaît de valeur qu'à ce qui produit.** Une personne n'est « utile » que si elle travaille, que si elle « rapporte ». Toutes les vies qui ne « produisent » pas - les personnes handicapées, les aîné·e·s, les malades, les enfants - sont traitées comme des **charges**.
+
+C'est la même logique que nous avons dénoncée dans [notre note sur le grand âge](/blog/grand-age-marchandisation-soin-aines-neoliberalisme) : le « fardeau » n'est pas la personne, c'est un système qui ne reconnaît que la productivité. Et c'est la même logique qui frappe les femmes (le soin gratuit), les personnes racisées (le travail sous-payé), les précaires : **le corps comme outil, et rien d'autre.**
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « Le handicap est une tragédie individuelle »
+
+**Ce qu'on nous dit** : c'est malheureux, mais c'est la vie.
+
+**La réalité** : la « tragédie » n'est pas le handicap - c'est la **société inadaptée**. Une personne en fauteuil n'est pas « handicapée » par ses jambes : elle l'est par les escaliers, les préjugés, l'exclusion. Le handicap est **socialement produit**.
+
+### Mythe 2 : « Les personnes handicapées coûtent cher »
+
+**Ce qu'on nous dit** : c'est un fardeau pour la société.
+
+**La réalité** : ce qui coûte cher, ce n'est pas le soin et l'accessibilité - c'est l'**exclusion**. Une société accessible profite à **tout le monde** (les rampes servent aux poussettes, aux livreurs, aux aîné·e·s). Et aucune vie n'a de « prix ».
+
+### Mythe 3 : « C'est une question de charité »
+
+**Ce qu'on nous dit** : il faut aider les « pauvres handicapés », par pitié.
+
+**La réalité** : ce n'est pas de la charité, c'est un **droit**. L'accessibilité, le soin, la dignité ne se quémandent pas : ils s'exigent. La « charité » est une manière de ne pas reconnaître le droit. (Voir [notre note sur la charité](/blog/charite-depolitisation-democratie-services-publics).)
+
+## La stratégie : une société pour tous les corps
+
+**1. L'accessibilité universelle.** Concevoir la ville, les transports, le travail **accessibles à tous les corps** - par défaut, pas en option. Une société accessible est une société pour tout le monde.
+
+**2. Le salaire à vie (CSGU).** Découpler la survie de la productivité : personne ne doit dépendre de sa capacité à « produire » pour vivre dignement.
+
+**3. Des soins publics et gratuits.** La santé, le soin, l'accompagnement comme **droits** - pas comme marchandises.
+
+**4. La voix des premier·ère·s concerné·e·s.** « Rien sur nous sans nous » : les politiques du handicap doivent être décidées **par** les personnes handicapées, pas « pour » elles.
+
+**5. Déconstruire la norme du corps productif.** Reconnaître que la valeur d'une vie ne se mesure pas à sa productivité. C'est le sens profond de la dé-marchandisation : une société qui accueille **tous** les corps, parce qu'elle ne les juge plus à l'aune du profit.
+
+La leçon est simple : **une société se juge à la manière dont elle traite celles et ceux qui ne « produisent » pas.** Le validisme est la pointe du capitalisme ; le défaire, c'est défaire le capitalisme lui-même - et bâtir une société où chaque corps a sa place.
+
+## Explorez dans le simulateur
+
+Le module CSGU (salaire à vie) et les soins publics, dans notre simulateur, modélisent une société qui ne juge plus les corps à leur productivité. Activez-les et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> Aucune vie ne se mesure à sa productivité.
+
+---
+
+**Sources** : Oliver, *The Politics of Disablement* (1990, le modèle social du handicap) · Garland-Thomson, *Extraordinary Bodies* (1997) · Finkelstein, *Attitudes and Disabled People* (1980) · *Rien sur nous sans nous* (mouvement des personnes handicapées) · McRuer, *Crip Theory* (2006) · Morris, *Pride Against Prejudice* (1991).`,
+    contentEn: `There is an invisible norm governing our lives: the norm of the **productive body**. The healthy, able, performing body, which works fast and without stopping. All those who deviate from it - disabled, sick, elderly people - are treated as an **anomaly**, a "cost", a problem to manage.
+
+This note names this system: **ableism**. And it shows what it reveals about capitalism.
+
+## Ableism: the norm of the productive body
+
+Ableism is the idea that the "able" body is the norm, and the "disabled" body a **deviation**. This idea is not natural: it is **produced** by a system that measures beings by their **productivity**.
+
+Capitalism needs bodies that produce fast, without stopping, without costing. The disabled body - which demands time, care, adaptation - is therefore a **"cost"** to minimize. It is hidden, excluded, made invisible. Inaccessibility (of transit, buildings, work) is not an oversight: it is a **choice**, saying "you have no place here".
+
+## What ableism reveals
+
+Ableism tells us a raw truth about capitalism: **it only recognizes value in what produces.** A person is "useful" only if they work, only if they "yield". All lives that do not "produce" - disabled people, elders, the sick, children - are treated as **burdens**.
+
+It is the same logic we denounced in [our note on old age](/blog/grand-age-marchandisation-soin-aines-neoliberalisme): the "burden" is not the person, it is a system that only recognizes productivity. And it is the same logic striking women (free care), racialized people (underpaid work), the precarious: **the body as tool, and nothing else.**
+
+## What they tell us / The reality
+
+### Myth 1: "Disability is an individual tragedy"
+
+**What they tell us**: it is unfortunate, but that is life.
+
+**The reality**: the "tragedy" is not disability - it is the **unadapted society**. A wheelchair user is not "disabled" by their legs: they are by stairs, prejudice, exclusion. Disability is **socially produced**.
+
+### Myth 2: "Disabled people are expensive"
+
+**What they tell us**: they are a burden on society.
+
+**The reality**: what is expensive is not care and accessibility - it is **exclusion**. An accessible society benefits **everyone** (ramps serve strollers, delivery workers, elders). And no life has a "price".
+
+### Myth 3: "It's a question of charity"
+
+**What they tell us**: we must help the "poor disabled", out of pity.
+
+**The reality**: it is not charity, it is a **right**. Accessibility, care, dignity are not begged for: they are demanded. "Charity" is a way of not recognizing the right. (See [our note on charity](/blog/charite-depolitisation-democratie-services-publics).)
+
+## The strategy: a society for all bodies
+
+**1. Universal accessibility.** Design the city, transit, work **accessible to all bodies** - by default, not as an option. An accessible society is a society for everyone.
+
+**2. The lifetime wage (CSGU).** Decouple survival from productivity: no one should depend on their ability to "produce" to live with dignity.
+
+**3. Free public care.** Health, care, support as **rights** - not commodities.
+
+**4. The voice of those concerned.** "Nothing about us without us": disability policies must be decided **by** disabled people, not "for" them.
+
+**5. Deconstruct the norm of the productive body.** Recognize that the value of a life is not measured by its productivity. This is the deep meaning of decommodification: a society that welcomes **all** bodies, because it no longer judges them by profit.
+
+The lesson is simple: **a society is judged by how it treats those who do not "produce".** Ableism is the tip of capitalism; undoing it is undoing capitalism itself - and building a society where every body has its place.
+
+## Explore in the simulator
+
+The CSGU (lifetime wage) module and public care, in our simulator, model a society that no longer judges bodies by productivity. Activate them and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> No life is measured by its productivity.
+
+---
+
+**Sources**: Oliver, *The Politics of Disablement* (1990, the social model of disability) · Garland-Thomson, *Extraordinary Bodies* (1997) · Finkelstein, *Attitudes and Disabled People* (1980) · *Nothing about us without us* (disability movement) · McRuer, *Crip Theory* (2006) · Morris, *Pride Against Prejudice* (1991).`,
+  },
 ];
 
 const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(

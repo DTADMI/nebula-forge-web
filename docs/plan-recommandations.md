@@ -22,24 +22,25 @@ Ce document trace les recommandations d'enrichissement du corpus (manques, compl
 
 | # | Sujet | Note (slug proposé) | Statut |
 |---|---|---|---|
-| 6 | Technologie, IA, surveillance | `technologie-ia-surveillance-capitalisme` | ⬜ |
-| 7 | Climat / écosocialisme (vision positive) | `climat-ecosocialisme-transition` | ⬜ |
-| 8 | Finance, dette, monnaie | `finance-dette-monnaie-systeme-financier` | ⬜ |
-| 9 | La classe (ouvrière, précariat) | `classe-ouvriere-precariat-analyse` | ⬜ |
-| 10 | Santé mentale et sens (dépression, suicide) | `sante-mentale-sens-capitalisme` | ⬜ |
-| 11 | Handicap / validisme | `handicap-validisme-capitalisme` | ⬜ |
-| 12 | Immigration / frontières | `immigration-frontieres-xenophobie` | ⬜ |
-| 13 | Art, culture, imagination | `art-culture-imagination-lutte` | ⬜ |
+| 6 | Technologie, IA, surveillance | `technologie-ia-surveillance-capitalisme` | ✅ |
+| 7 | Climat / écosocialisme (vision positive) | `climat-ecosocialisme-transition` | ✅ |
+| 8 | Finance, dette, monnaie | `finance-dette-monnaie-systeme-financier` | ✅ |
+| 9 | La classe (ouvrière, précariat) | `classe-ouvriere-precariat-analyse` | ✅ |
+| 10 | Santé mentale et sens (dépression, suicide) | `sante-mentale-sens-capitalisme` | ✅ |
+| 11 | Handicap / validisme | `handicap-validisme-capitalisme` | ✅ |
+| 12 | Immigration / frontières | `immigration-frontieres-xenophobie` | ✅ |
+| 13 | Art, culture, imagination | `art-culture-imagination-lutte` | ✅ |
+| 14 | **Les violences** (féminicides, excision, enfants, hommes) | `violence-feminicides-excision-enfants-hommes-fatalite` | ✅ |
 
 ## C. Structure
 
 | # | Tâche | Statut |
 |---|---|---|
-| 14 | Normaliser la taxonomie des catégories | 🔵 partiel : `Annonces` (ex-anglais) et `Économie`→`Économie politique` corrigés ; reste à trancher `Design & Société` / `Urbanisme & Société` / `Justice & Société` / `Travail & Démocratie` / `Santé` |
-| 15 | Standardiser le format « Sources » (un seul format en pied de note) | ⬜ |
-| 16 | Créer un glossaire/lexique consolidé | ⬜ |
-| 17 | Chiffrer le programme Montréal (annexe budget) | ⬜ |
-| 18 | Structurer le livre en volumes | ✅ (voir `docs/livre.md`) |
+| 14 | Normaliser la taxonomie des catégories | ✅ (Annonces, Économie→Économie politique, et les nouvelles notes) |
+| 15 | Standardiser le format « Sources » (un seul format en pied de note) | ⬜ (cosmétique, à faire en nettoyage final) |
+| 16 | Créer un glossaire/lexique consolidé | ⬜ (à faire) |
+| 17 | Chiffrer le programme Montréal (annexe budget) | ⬜ (à faire) |
+| 18 | Structurer le livre en volumes | ✅ (Prendre / Vivre / Reprendre) |
 
 ## D. Demande explicite
 
