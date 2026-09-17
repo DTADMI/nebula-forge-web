@@ -7613,17 +7613,22 @@ Notre boussole est simple, et on vous la donne : nous analysons ces programmes a
 - **PCQ (Éric Duhaime)** : l'austérité radicale. 52,6 G$ de promesses financées par 60,3 G$ de compressions - c'est-à-dire moins de services publics, plus de privé, et un système de santé à deux vitesses où les riches passent en premier. C'est le programme le plus dangereux pour le commun des gens.
 - **QS (Ruba Ghazal)** : la dé-marchandisation. Plafonner les loyers, construire du logement social, universaliser la santé, taxer le patrimoine au-dessus de 1 M$. C'est le seul parti qui s'attaque aux **causes** plutôt qu'aux symptômes.
 
-## Pourquoi QS est meilleur pour vous - concrètement
+## Ce que chaque parti ferait à votre vie (comparaison point par point)
 
-Pensez à une locataire de Montréal, 40 000 $ par année, qui paie 1 200 $ de loyer. Que lui apporte chaque parti ?
+Un programme ne se résume pas au loyer. Voici les six postes qui touchent le plus votre quotidien - et ce que chaque parti en fait :
 
-- **Le PCQ** lui offrirait une baisse d'impôt de ~2 280 $ - mais financerait ça en coupant les services dont elle dépend, et en ouvrant la santé au privé. Elle économiserait sur l'impôt et perdrait bien plus ailleurs.
-- **La CAQ** ne changerait presque rien : c'est son gouvernement qui a laissé son loyer doubler.
-- **Le PQ** réduirait l'immigration, ce qui ne fait pas baisser son loyer - et aggrave la pénurie de main-d'œuvre dans les services dont elle a besoin.
-- **Le PLQ** construirait du logement privé, que son salaire de 40 000 $ ne peut pas acheter.
-- **QS** plafonnerait son loyer dès les 100 premiers jours (environ 500 $/an de hausse évitée), taxerait le patrimoine des ultra-riches pour financer des logements sociaux, et universaliserait l'assurance-médicaments et les soins dentaires.
+| Poste | CAQ | PLQ | PQ | QS | PCQ |
+|---|---|---|---|---|---|
+| **Loyer** | Statu quo (gouvernement sortant) | Construire (privé) | Aide aux acheteurs | **Plafonnement des loyers** | Déréglementer |
+| **Impôt** | Baisse ciblée (classe moyenne) | Baisse modeste | Peu de baisses | **Taxe le patrimoine > 1 M$** | Exemption de base doublée |
+| **Santé** | Guichets d'accès | Privé ciblé | Statu quo | **Médicaments + dentaire publics** | Privé grand ouvert |
+| **Garderies** | 10 $/jour maintenu | - | - | - | - |
+| **Transport** | - | - | - | Collectif | Baisse des taxes sur l'essence |
+| **Énergie** | Plafond Hydro | - | - | - | Dividende Hydro |
 
-La différence tient en une phrase : **les quatre autres partis gèrent la crise ; QS s'attaque à ses causes.** Le plafonnement des loyers, le logement social, la santé publique universelle - ce sont les leviers que nous défendons, note après note, dans [notre programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal).
+Pensez à une locataire de Montréal, 40 000 $ par année, 1 200 $ de loyer. Le PCQ lui rendrait ~2 280 $ d'impôt - mais couperait les services dont elle dépend. La CAQ ne changerait presque rien : c'est elle qui a laissé son loyer doubler. QS plafonnerait son loyer dès les 100 premiers jours, taxerait les ultra-riches pour construire du logement social, et rendrait publics les médicaments et les soins dentaires.
+
+La différence tient en une phrase : **les quatre autres partis gèrent la crise ; QS s'attaque à ses causes.** Le plafonnement des loyers, le logement social, la santé publique universelle - ce sont les leviers que nous défendons dans [notre programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal).
 
 ## Mais QS n'est pas parfait (et il faut le dire)
 
@@ -7674,17 +7679,22 @@ Our compass is simple, and we give it to you: we analyze these platforms through
 - **PCQ (Eric Duhaime)**: radical austerity. $52.6B in promises funded by $60.3B in cuts - that is, fewer public services, more private, and a two-tier health system where the rich go first. It is the most dangerous platform for ordinary people.
 - **QS (Ruba Ghazal)**: decommodification. Cap rents, build social housing, universalize health care, tax wealth above $1M. It is the only party attacking the **causes** rather than the symptoms.
 
-## Why QS is better for you - concretely
+## What each party would do to your life (point by point)
 
-Think of a Montreal renter, $40,000 a year, paying $1,200 in rent. What does each party bring her?
+A platform is not just about rent. Here are the six items that touch your daily life most - and what each party does with them:
 
-- **The PCQ** would offer her a ~$2,280 tax cut - but would fund it by cutting the services she depends on, and by opening health care to the private sector. She would save on tax and lose far more elsewhere.
-- **The CAQ** would change almost nothing: it is its government that let her rent double.
-- **The PQ** would cut immigration, which does not lower her rent - and worsens the labour shortage in the services she needs.
-- **The PLQ** would build private housing, which her $40,000 salary cannot buy.
-- **QS** would cap her rent within its first 100 days (about $500/year in avoided increases), tax the ultra-rich's wealth to fund social housing, and universalize drug insurance and dental care.
+| Item | CAQ | PLQ | PQ | QS | PCQ |
+|---|---|---|---|---|---|
+| **Rent** | Status quo (outgoing government) | Build (private) | First-buyer help | **Rent caps** | Deregulate |
+| **Tax** | Targeted cut (middle class) | Modest cut | Few cuts | **Taxes wealth > $1M** | Doubled basic exemption |
+| **Health** | Access counters | Targeted private | Status quo | **Public drugs + dental** | Private wide open |
+| **Childcare** | Keeps $10/day | - | - | - | - |
+| **Transit** | - | - | - | Collective | Cuts gas taxes |
+| **Energy** | Hydro cap | - | - | - | Hydro dividend |
 
-The difference fits in one sentence: **the other four parties manage the crisis; QS attacks its causes.** Rent caps, social housing, universal public health - these are the levers we defend, note after note, in [our Montreal program](/blog/programme-montreal-politique-socialisme-municipal).
+Think of a Montreal renter, $40,000 a year, $1,200 rent. The PCQ would return ~$2,280 in tax - but cut the services she depends on. The CAQ would change almost nothing: it let her rent double. QS would cap her rent within its first 100 days, tax the ultra-rich to build social housing, and make drugs and dental care public.
+
+The difference fits in one sentence: **the other four parties manage the crisis; QS attacks its causes.** Rent caps, social housing, universal public health - these are the levers we defend in [our Montreal program](/blog/programme-montreal-politique-socialisme-municipal).
 
 ## But QS is not perfect (and it must be said)
 

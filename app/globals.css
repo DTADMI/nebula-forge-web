@@ -250,6 +250,21 @@
     margin-inline: auto;
   }
 
+  .blog-prose a {
+    color: var(--primary);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+    text-decoration-color: color-mix(in srgb, var(--primary) 45%, transparent);
+    transition: color 0.15s ease, text-decoration-color 0.15s ease;
+  }
+
+  .blog-prose a:hover,
+  .blog-prose a:focus-visible {
+    color: color-mix(in srgb, var(--primary) 70%, #ffffff);
+    text-decoration-color: var(--primary);
+  }
+
   .blog-prose p,
   .blog-prose li {
     line-height: 1.65;

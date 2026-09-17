@@ -94,6 +94,8 @@ When writing or revising a blog post, verify ALL of:
 - [ ] Uses ABT + curiosity gap + a concrete person + one strong analogy.
 - [ ] Invites verification (simulator/sources) instead of demanding faith.
 - [ ] Sources are diverse: multiple outlets + primary sources (party platforms, PBO, institutes), never a single centrist media.
+- [ ] Comparisons (parties, programs, options) use a table or short list - never a wall of dense prose.
+- [ ] When revising an existing note, NO substantive information is dropped (preserve point-by-point comparisons, figures, and sources); improving clarity must not delete content.
 
 ## Reading architecture (NFW)
 
