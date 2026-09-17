@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Heart, ShieldCheck, Globe, Mail } from "lucide-react";
 import { useTranslation } from "@/lib/i18n/provider";
 import { getLiberapayDonateUrl } from "@/lib/support";
+import { LiberapayButton } from "@/components/support/liberapay-button";
 
 function renderRich(text: string) {
   return text
@@ -46,15 +47,7 @@ export default function SupportPage() {
 
         {donateUrl ? (
           <>
-            <a
-              href={donateUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-lg bg-royal-orange px-6 py-3 text-base font-semibold text-white transition-colors hover:bg-royal-orange/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-orange/40 focus-visible:ring-offset-2"
-            >
-              <Heart className="h-5 w-5" aria-hidden="true" />
-              {t("support.donateButton")}
-            </a>
+            <LiberapayButton size="lg" fallback={false} />
             <p className="mt-4 text-xs text-muted-foreground">{t("support.donateNote")}</p>
           </>
         ) : (
