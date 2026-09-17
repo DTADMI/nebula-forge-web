@@ -260,3 +260,48 @@ Quand un article est écrit ou révisé, vérifier :
 - ISO 24495-3:2026. *Plain language - Part 3: Science writing*. Organisation internationale de normalisation.
 - Acfas. *Guide pratique de vulgarisation scientifique*. acfas.ca
 - DigiObs. *Vulgarisation scientifique : expliquer sans trahir*. digiobs.com
+
+## 4. Architecture visuelle de lecture
+
+Un article bien argumenté peut rester illisible si sa page présente un long bloc uniforme. La structure visuelle doit réduire l'effort de repérage, laisser le lecteur régler la taille du texte et rendre les relations entre les idées visibles. Elle ne remplace pas l'argument : elle donne à l'argument une forme que la mémoire de travail peut suivre.
+
+### 4.1 Patron choisi pour NFW
+
+Les articles NFW suivent maintenant une architecture adaptative :
+
+1. **En-tête éditorial** : catégorie, date, titre, extrait et temps de lecture. L'extrait explique l'enjeu avant la première section.
+2. **Carte de lecture** : un sommaire apparaît lorsque le texte contient des sections. Il permet de comprendre l'organisation avant de commencer et de revenir à une section précise.
+3. **Colonne de texte mesurée** : le corps reste proche de 66 caractères par ligne sur grand écran. La colonne extérieure peut accueillir le sommaire latéral des analyses longues.
+4. **Hiérarchie Markdown visible** : les niveaux `##` et `###` deviennent des repères visuels et des ancres accessibles. Les tableaux défilent horizontalement sur petit écran au lieu de déformer la page.
+5. **Blocs de preuve** : les citations, listes et tableaux sont espacés et différenciés. Une image n'est ajoutée que si elle apporte une preuve, une comparaison ou une orientation ; une image décorative ne doit pas interrompre le raisonnement.
+
+### 4.2 Choisir le format selon le billet
+
+| Profil | Déclencheur | Architecture recommandée |
+|---|---|---|
+| Note courte | moins de 1 800 mots et peu de sections | Une colonne, extrait bref, sections espacées, conclusion visible. |
+| Analyse structurée | plusieurs sections ou tableau de données | Carte de lecture, sous-titres explicites, chiffres humanisés, tableau défilant. |
+| Analyse longue | au moins 1 800 mots ou 6 sections | Carte de lecture, sommaire latéral fixe sur grand écran, sections autonomes, rappels intermédiaires et conclusion forte. |
+| Comparaison ou débunk | plusieurs positions, mythes ou options | Un bloc par idée : affirmation, preuve, conséquence. Les tableaux servent aux comparaisons courtes, pas aux murs de chiffres. |
+| Simulateur ou méthode | article orienté vers un outil | Résultat attendu en ouverture, limites du modèle avant l'appel à l'action, puis lien vers le simulateur. |
+
+Ces seuils sont des aides de mise en page, pas des règles éditoriales mécaniques. Le rédacteur peut choisir un format différent si la logique du texte le justifie.
+
+### 4.3 Règles typographiques
+
+- Utiliser une taille de corps confortable, des unités relatives et un interligne sans unité fixe, autour de `1.5` à `1.65`.
+- Garder les lignes autour de 45 à 75 caractères quand c'est possible ; ne jamais dépasser volontairement 80 caractères dans une présentation destinée à la lecture.
+- Aligner le texte à gauche. Ne pas justifier les paragraphes.
+- Séparer les paragraphes par un espace supérieur à l'espace entre les lignes, afin que la limite entre deux idées soit visible.
+- Garder les titres courts, informatifs et hiérarchisés. Un titre doit annoncer une idée, pas seulement un thème.
+- Ne pas utiliser la couleur seule pour signaler une différence. Les catégories, tableaux et citations doivent aussi avoir une structure textuelle ou sémantique.
+- Préserver le redimensionnement jusqu'à 200 %, le retour à la ligne et la navigation clavier.
+
+### 4.4 Recherche externe et limites
+
+La mise en page s'appuie sur des recommandations de lisibilité et d'accessibilité, pas sur une promesse de « format le plus performant » valable pour tous les publics. Les études de lecture web ne justifient pas de masquer le contenu, d'ajouter des animations permanentes ou de fabriquer une urgence.
+
+- W3C, *Understanding Success Criterion 1.4.8: Visual Presentation*, WCAG 2.2, https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html : largeur de 80 caractères maximum, texte non justifié, interligne d'au moins 1,5 et espacement des paragraphes accru.
+- web.dev, *Typography*, https://web.dev/learn/design/typography : unités relatives, `clamp()` redimensionnable, ligne autour de 66 caractères et `line-height` sans unité.
+- Nielsen Norman Group, Jakob Nielsen, *Legibility, Readability, and Comprehension: Making Users Read Your Words*, 2015, mis à jour 2022, https://www.nngroup.com/articles/legibility-readability-comprehension/ : distinction entre visibilité, facilité de lecture et compréhension ; taille confortable, contraste et typographie simple.
+- ISO, *ISO 24495-3:2026 Plain language - Part 3: Science writing* : rédaction scientifique en langage clair, à appliquer avec les règles de vérification factuelle et de position éditoriale de NFW.

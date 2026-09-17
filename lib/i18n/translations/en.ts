@@ -254,6 +254,12 @@ const en: Translations = {
     pageOf: "Page {page} of {total}",
     pageSize: "Items per page",
     showAll: "All",
+    articleDetails: "Article details",
+    readingTime: "{minutes} min read",
+    articleFormat: "Structured article",
+    longForm: "Long-form analysis",
+    tableOfContents: "In this article",
+    inThisArticle: "On this page",
     categories: {
       all: "All",
       economy: "Economy",

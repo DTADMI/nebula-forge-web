@@ -1,0 +1,83 @@
+# Architecture de lecture des articles NFW
+
+**Propriétaire** : Nebula Forge Digital Studio  
+**Dernière mise à jour** : 2026-09-17
+
+## Objectif
+
+Cette documentation explique comment une note du blogue passe d'un texte dense à une page que l'on peut parcourir, comprendre et relire. Elle s'adresse à toute personne qui rédige ou modifie un article, même sans expérience en design web.
+
+Une page lisible répond rapidement à quatre questions :
+
+1. De quoi parle le texte ?
+2. Pourquoi cela me concerne-t-il ?
+3. Comment les idées sont-elles organisées ?
+4. Où puis-je vérifier un chiffre ou reprendre ma lecture ?
+
+## Le format livré par le site
+
+La page d'article construit automatiquement plusieurs repères à partir de `lib/data.ts` :
+
+- le titre et l'extrait sont regroupés dans un en-tête calme ;
+- le temps de lecture est calculé à partir d'une vitesse moyenne de 220 mots par minute ;
+- les titres Markdown de niveau `##` et `###` alimentent un sommaire ;
+- les articles d'au moins 1 800 mots ou 6 sections reçoivent un sommaire latéral sur grand écran ;
+- la colonne de lecture est limitée à environ 66 caractères par ligne ;
+- les tableaux disposent d'une zone de défilement horizontale sur petit écran ;
+- les citations, listes et titres ont des espacements propres pour éviter l'effet de mur de texte ;
+- les images Markdown sont chargées avec un texte alternatif et ne sont pas ajoutées automatiquement.
+
+Le temps de lecture est une estimation. Il aide à décider si l'on commence maintenant ; il ne mesure ni la difficulté du sujet ni la valeur de l'article.
+
+## Comment préparer un article
+
+Commencer par un paragraphe d'ouverture qui donne une raison concrète de continuer. Après l'ouverture, placer des titres qui annoncent une idée complète, par exemple `## Ce que la mesure change pour un ménage`, plutôt que `## Données`.
+
+Un paragraphe doit généralement porter une seule idée et compter deux à quatre phrases. Quand un passage dépasse quelques paragraphes, le découper avec un titre, une liste, une citation ou un tableau court. Chaque nombre important doit être accompagné de son unité, de sa période, de sa population et de sa source.
+
+Pour une comparaison, choisir le bon outil :
+
+| Besoin | Format conseillé |
+|---|---|
+| Montrer une idée centrale | Paragraphe court avec une phrase mise en évidence |
+| Faire entendre une source | Citation Markdown avec attribution |
+| Comparer quelques options | Tableau de 3 à 6 colonnes, lisible sur mobile |
+| Décrire une suite d'étapes | Liste numérotée |
+| Expliquer un concept | Exemple concret, puis définition précise |
+| Montrer une tendance | Graphe ou image avec titre, source, unités et texte alternatif |
+
+Un graphe doit répondre à une question précise. Il doit afficher la période, l'unité, la source et les limites de la mesure. Un graphe sans source ou sans explication ajoute du décor mais peu de compréhension.
+
+## Choisir une architecture
+
+Une note courte peut rester en une colonne. Une analyse avec plusieurs sections doit offrir un sommaire. Une analyse longue doit donner des sections autonomes, rappeler le fil directeur au milieu et conclure avec une conséquence claire. Un débunk doit répéter une unité stable : affirmation, réalité documentée, conséquence.
+
+Le sommaire n'est pas une décoration. Il permet au lecteur de mesurer la longueur, de sauter à une question précise et de revenir au texte sans perdre sa place. Sur mobile, il reste au-dessus du texte ; sur grand écran, les longues analyses disposent aussi d'une version latérale.
+
+## Typographie et accessibilité
+
+Le texte est aligné à gauche, jamais justifié. Une ligne trop longue rend le passage à la ligne suivante difficile ; une ligne trop courte crée un rythme haché. Le site vise environ 66 caractères par ligne et reste sous la limite de 80 caractères recommandée par WCAG 2.2 pour les blocs de texte.
+
+L'interligne doit rester entre 1,5 et 1,65 pour le corps du texte. Les paragraphes doivent être séparés par un espace suffisamment grand pour que leur frontière soit perceptible. Les tailles utilisent des unités relatives ou fluides afin que le lecteur puisse agrandir le texte jusqu'à 200 %.
+
+Les tableaux ne doivent pas être compressés jusqu'à devenir illisibles. Sur un petit écran, le tableau conserve sa largeur utile et devient défilable horizontalement. Les couleurs ne sont jamais l'unique moyen de distinguer deux données : les en-têtes et les libellés restent présents.
+
+## Vérification avant publication
+
+- Le titre tient-il sa promesse sans clickbait ?
+- L'ouverture explique-t-elle l'enjeu dans les trois premières phrases ?
+- Les titres permettent-ils de parcourir le texte sans lire chaque ligne ?
+- Chaque terme spécialisé est-il défini lors de sa première apparition ?
+- Les chiffres ont-ils une source, une date, une unité et une mise en contexte ?
+- Les tableaux sont-ils courts et compréhensibles sur 320 px ?
+- Les images ont-elles un texte alternatif et une fonction réelle ?
+- Le texte est-il aligné à gauche, assez grand et suffisamment espacé ?
+- La version française et la version anglaise suivent-elles la même logique ?
+- La conclusion rappelle-t-elle l'idée principale et la conséquence politique ou pratique ?
+
+## Sources de recherche
+
+- W3C, *Understanding Success Criterion 1.4.8: Visual Presentation*, WCAG 2.2, https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html.
+- web.dev, *Typography*, https://web.dev/learn/design/typography.
+- Nielsen Norman Group, Jakob Nielsen, *Legibility, Readability, and Comprehension: Making Users Read Your Words*, 2015, mis à jour 2022, https://www.nngroup.com/articles/legibility-readability-comprehension/.
+- Nebula Forge, `docs/technical/blog-communication-strategies.md`, patrons de communication et sources scientifiques.

@@ -77,6 +77,12 @@ When writing or revising a blog post, verify ALL of:
 - [ ] Ethical line respected: the text makes the reader MORE lucid, not less.
 - [ ] For NFW: truthful and objective, explicitly positioned - no false-neutrality disclaimers.
 
+## Reading architecture (NFW)
+
+Writing quality includes the page shape. Choose the layout from `nebula-forge-web/docs/technical/blog-reading-architecture.md`: short notes use one measured column; structured analyses expose a section map; long analyses add a persistent desktop outline. Keep body lines near 66 characters, use 1.5-1.65 unitless line-height, left-align text, and separate paragraphs clearly. Use headings that announce ideas, short comparison tables, sourced charts with alt text, and blockquotes only when they add evidence or emphasis. Never add images, graphs, animations, or visual noise merely to break up a page.
+
+The NFW article renderer derives reading time, heading anchors, a table of contents, long-form treatment, responsive table overflow, and image loading from the Markdown. Authors still need to write the headings, sources, alt text, and explanatory captions correctly.
+
 ## Pop culture, analogies, and humor
 
 - Film/anime/games are fine as **illuminating** references: *Matrix*, *Star Wars* (Death Star), *Dune* (spice = oil), *Fullmetal Alchemist* (equivalent exchange).

@@ -60,6 +60,7 @@ Every blog post MUST embody **at least one** of the ten evidence-based communica
 - The ten patterns: (1) information-gap hook, (2) myth-busting, (3) analogical bridge, (4) narrative transportation, (5) humanized numbers, (6) problem-agitate-solution, (7) local anchoring, (8) primacy-recency sandwich, (9) "why this matters to you" framing, (10) demanding simplicity.
 - Every post MUST pass the ethical test: does the technique make the reader **more** lucid, or less? Clickbait, manufactured FOMO, fear-mongering, and deception are forbidden regardless of effectiveness.
 - Anti-patterns are forbidden: seductive off-topic details, untranslated jargon, walls of raw numbers, misleading analogies, false neutrality, weak conclusions.
+- The page architecture is part of the writing contract: follow `docs/technical/blog-reading-architecture.md`. Use explicit `##`/`###` headings, keep the reading column measured, and choose short, structured, long-form, comparison, or simulator format according to the article's length and purpose.
 - The canonical evidence base (with DOIs) is `docs/technical/blog-communication-strategies.md`. The skill `.agents/skills/blog-writing-style/SKILL.md` is its operational companion.
 
 ### Blog Research Rigor (NF-BLOG-003)

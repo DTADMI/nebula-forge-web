@@ -73,6 +73,7 @@ The NFW blog publishes editorial notes (economy, politics, health, housing, demo
 | Document | Purpose |
 |---|---|
 | `docs/technical/blog-communication-strategies.md` | Evidence-based communication patterns (10 patterns, cognitive psychology / neurobiology, with DOIs) |
+| `docs/technical/blog-reading-architecture.md` | Novice-friendly visual structure, typography, responsive reading formats, and publication checklist |
 | `.agents/skills/blog-writing-style/SKILL.md` | Operational skill for writing/revising/auditing blog posts |
 | `AGENTS.md` (NF-BLOG-001/002) | Hard rules: every post uses >=1 pattern, hook, sources, FR+EN, no neutral-both-sides |
 

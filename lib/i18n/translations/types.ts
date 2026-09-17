@@ -223,6 +223,12 @@ export interface BlogTranslations {
   pageOf: string;
   pageSize: string;
   showAll: string;
+  articleDetails: string;
+  readingTime: string;
+  articleFormat: string;
+  longForm: string;
+  tableOfContents: string;
+  inThisArticle: string;
   categories: {
     all: string;
     economy: string;
