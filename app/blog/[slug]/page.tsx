@@ -7,6 +7,7 @@ import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import rehypeSanitize from "rehype-sanitize";
 import { getBlogPost, getBlogPosts } from "@/lib/data";
+import { categoryBadgeColor } from "@/lib/blog-category-colors";
 import { getServerTranslations } from "@/lib/i18n/server";
 
 interface BlogPostPageProps {
@@ -135,7 +136,7 @@ export default async function BlogPostPage({ params, searchParams }: BlogPostPag
       <article className={isLongForm ? "blog-layout blog-layout-long" : "blog-layout"}>
         <header className="mx-auto max-w-4xl">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-muted-foreground mb-4">
-          <span className="rounded-full bg-primary/10 px-2.5 py-0.5 text-xs font-medium text-primary">
+          <span className={`rounded-full px-2.5 py-0.5 text-xs font-medium ${categoryBadgeColor(post.category ?? "")}`}>
             {post.category}
           </span>
           <span className="inline-flex items-center gap-1">

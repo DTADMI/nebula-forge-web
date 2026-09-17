@@ -251,18 +251,18 @@
   }
 
   .blog-prose a {
-    color: var(--primary);
+    color: var(--royal-blue);
     text-decoration: underline;
     text-underline-offset: 2px;
     text-decoration-thickness: 1px;
-    text-decoration-color: color-mix(in srgb, var(--primary) 45%, transparent);
+    text-decoration-color: color-mix(in srgb, var(--royal-blue) 45%, transparent);
     transition: color 0.15s ease, text-decoration-color 0.15s ease;
   }
 
   .blog-prose a:hover,
   .blog-prose a:focus-visible {
-    color: color-mix(in srgb, var(--primary) 70%, #ffffff);
-    text-decoration-color: var(--primary);
+    color: color-mix(in srgb, var(--royal-blue) 70%, #ffffff);
+    text-decoration-color: var(--royal-blue);
   }
 
   .blog-prose p,

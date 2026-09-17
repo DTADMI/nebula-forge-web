@@ -4,6 +4,7 @@ import { useState, useMemo, useRef, useEffect } from "react";
 import Link from "next/link";
 import { Calendar, ChevronLeft, ChevronRight } from "lucide-react";
 import { getBlogPosts } from "@/lib/data";
+import { norm, TAB_COLORS, categoryBadgeColor } from "@/lib/blog-category-colors";
 import { useTranslation } from "@/lib/i18n/provider";
 
 const PAGE_SIZES = [6, 12, 24];
@@ -16,19 +17,6 @@ const CATEGORY_TABS = [
   { key: "health", i18nKey: "blog.categories.health", match: ["sante"] },
   { key: "philosophy", i18nKey: "blog.categories.philosophy", match: ["philosophie politique"] },
 ];
-
-// Strip accents + lowercase for accent-insensitive category matching
-const norm = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
-
-// Distinct colors per category (active + hover), per NF-UX-008
-const TAB_COLORS: Record<string, { active: string; hover: string }> = {
-  all: { active: "bg-primary text-primary-foreground", hover: "hover:bg-primary/10 hover:text-primary" },
-  economy: { active: "bg-royal-green text-white", hover: "hover:bg-royal-green/10 hover:text-royal-green" },
-  society: { active: "bg-royal-blue text-white", hover: "hover:bg-royal-blue/10 hover:text-royal-blue" },
-  design: { active: "bg-purple text-white", hover: "hover:bg-purple/10 hover:text-purple" },
-  health: { active: "bg-royal-orange text-white", hover: "hover:bg-royal-orange/10 hover:text-royal-orange" },
-  philosophy: { active: "bg-auburn text-white", hover: "hover:bg-auburn/10 hover:text-auburn" },
-};
 
 export default function BlogPage() {
   const { t, locale } = useTranslation();
@@ -114,7 +102,7 @@ export default function BlogPage() {
           <Link key={post.slug} href={`/blog/${post.slug}${post.contentEn ? "?lang=" + locale : ""}`}>
             <article className="rounded-xl border border-border bg-card p-5 md:p-6 transition-all hover:shadow-lg hover:border-primary/30">
               <div className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground mb-2">
-                <span className="rounded-full bg-primary/10 px-2.5 py-0.5 text-xs font-medium text-primary">
+                <span className={`rounded-full px-2.5 py-0.5 text-xs font-medium ${categoryBadgeColor(post.category ?? "")}`}>
                   {post.category}
                 </span>
                 <time dateTime={post.date}>
