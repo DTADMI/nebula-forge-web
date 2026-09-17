@@ -11210,6 +11210,654 @@ Our simulator models the nationalization of resources and the restitution of lan
 
 **Sources**: Wolfe, *Settler Colonialism and the Transformation of Anthropology* (1999, "a structure, not an event") · Truth and Reconciliation Commission of Canada, *Final Report* (2015, "cultural genocide", residential schools, ~150,000 children) · National Inquiry into Missing and Murdered Indigenous Women and Girls (2019) · Coulthard, *Red Skin, White Masks* (2014, politics of recognition) · Fanon, *The Wretched of the Earth* (1961) · Tuck & Yang, *Decolonization is not a metaphor* (2012) · Simpson, *Dancing on Our Turtle's Back* (2011) · Oka Crisis (1990) · Wet'suwet'en resistance (2020) · Indian Act (1876) · Royal Proclamation (1763). `,
   },
+
+  {
+    id: "genre-division-propagande-patriarcat-feminisme-solidarite",
+    title: "La guerre des sexes n'aura pas lieu : démonter la propagande de la division",
+    titleEn: "The war of the sexes will not take place: dismantling the propaganda of division",
+    excerpt: "75 % des violences contre les femmes sont commises par une personne connue - mais on nous apprend à craindre l'inconnu dans la rue. Le mythe des « deux espèces » divise les femmes et les hommes pour mieux les exploiter, et blesse tout le monde. Voici les causes, les conséquences, et la solidarité qui s'y oppose.",
+    excerptEn: "75% of violence against women is committed by a known person - yet we are taught to fear the stranger in the street. The 'two species' myth divides women and men to better exploit them, and hurts everyone. Here are the causes, the consequences, and the solidarity that opposes it.",
+    date: "2026-10-04",
+    category: "Démocratie & Société",
+    slug: "genre-division-propagande-patriarcat-feminisme-solidarite",
+    content: `Une femme sur trois subira des violences physiques ou sexuelles dans sa vie. Mais l'agresseur n'est presque jamais celui qu'on nous apprend à craindre : dans **75 % des cas**, c'est une personne **qu'elle connaît** - et dans près de **3 cas sur 10**, son **propre partenaire**. L'inconnu dans la rue, lui, est statistiquement **marginal**. La peur est réelle, légitime, et mérite d'être écoutée. Mais elle est aussi **systématiquement mal dirigée** - vers l'étranger, loin de la maison. Et cette déviation n'est pas un hasard : c'est une **propagande**, et elle a un but.
+
+Cette note, sensible et documentée, prolonge nos textes sur [l'intime](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques), [l'amitié](/blog/amitie-relation-democratique-neoliberalisme) et [la non-monogamie](/blog/non-monogamie-ethique-polyamour-anarchie-relationnelle). Elle démonte la machine qui nous divise en « deux espèces » - et ce que cette division fait aux femmes, aux hommes, et à toutes celles et ceux qui sortent de la binarité.
+
+## Le mythe des deux espèces
+
+Partout, on nous raconte que les hommes et les femmes sont **profondément différents** - « les hommes viennent de Mars, les femmes de Vénus ». Deux natures, deux psychologies, deux espèces presque.
+
+La science dit le contraire. La psychologue **Janet Hyde** a passé en revue **46 méta-analyses** (2005) et en a tiré une conclusion nette : sur **la plupart** des traits psychologiques, les hommes et les femmes sont **semblables**. Les différences, quand elles existent, sont petites, contextuelles, et souvent **fabriquées** par l'éducation et les attentes sociales. L'« hypothèse des similitudes de genre » a démonté le mythe des deux espèces - mais le mythe, lui, continue de dominer les médias, les films, les manuels, et nos représentations mentales profondes.
+
+Pourquoi ce mythe est-il si tenace ? Parce qu'il est **utile**. Deux espèces qui se méfient l'une de l'autre ne se **solidarisent** pas. C'est la division la plus rentable qui soit.
+
+## La propagande de la peur : le « danger » qu'on nous apprend à craindre
+
+Il y a une chose que les données criminelles montrent de façon écrasante, et que les discours dominants taisent : **la violence contre les femmes est, avant tout, une violence de l'intime.**
+
+- **75 %** des violences commises contre des femmes par un agresseur unique le sont par **une personne connue**.
+- **29 %** par un **partenaire intime**.
+- Une femme a **6 fois plus de risques** d'être violentée par son conjoint que par un inconnu.
+- L'OMS confirme : **1 femme sur 3** subira des violences, et l'écrasante majorité **dans le foyer**.
+
+Et pourtant, on apprend aux femmes à craindre **l'inconnu dans la rue**, la chambre d'hôtel, le parking vide. Les chercheuses féministes appellent cela le « **paradoxe de la peur** » : la peur des femmes est **réelle**, mais elle est **sexualisée** et **déplacée vers l'espace public**, vers « l'étranger dangereux » - pendant que les discours institutionnels restent **muets** sur le danger du foyer. Comme le dit un titre de recherche canadien : « **les criminels sont à l'intérieur de nos maisons** ».
+
+Ce déplacement n'est pas innocent. Il produit trois effets :
+
+1. Il **isole** les femmes (on se barricade, on s'interdit la rue, on réduit sa vie) - sans jamais s'attaquer à la vraie source du danger.
+2. Il **vend de la sécurité** : serrures, alarmes, applications, self-défense, policiers - un marché entier bâti sur la peur.
+3. Il **détourne** la colère légitime vers la mauvaise cible, et laisse intactes les structures (le foyer, la famille, la dépendance économique) qui produisent la violence.
+
+## Ce que cette propagande a fait aux hommes
+
+Et il faut le dire avec la même honnêteté : cette propagande a aussi **blessé les hommes**.
+
+En racontant que « l'homme » est un prédateur en puissance, un danger par nature, elle a produit une génération d'hommes **démonisés, isolés, et enfermés dans la honte**. On leur a appris qu'ils étaient « dangereux » - et beaucoup l'ont intériorisé. Résultat, documenté par la presse : **les hommes n'ont pas d'amis**, n'expriment pas d'émotion, ne demandent pas d'aide, et portent seuls une solitude que personne ne nomme (nous l'avons raconté dans [notre note sur l'amitié](/blog/amitie-relation-democratique-neoliberalisme)).
+
+Le mythe des deux espèces ne libère personne : il **enferme les femmes dans la peur et les hommes dans la honte**. Et il interdit précisément la chose qui guérirait les deux : la **solidarité** entre celles et ceux que le capital divise.
+
+## Et celles et ceux qui sortent de la binarité ?
+
+À cette machine de division s'ajoute une violence de plus : le refus de celles et ceux qui **sortent de la binarité**. Les personnes trans, non binaires, intersexes subissent une double peine : on les accuse de « nier la nature » - alors que c'est précisément la binarité elle-même qui est une construction, pas une nature. La panique dite du « genre » est le prolongement logique du mythe des deux espèces : si l'on est convaincu que « homme » et « femme » sont deux essences figées, alors quiconque les traverse est une menace.
+
+La réalité, encore une fois, est plus simple et plus belle : le genre est une **construction sociale et historique**, variée selon les cultures et les âges (les sociétés à « troisième genre » existent depuis des siècles). La diversité des corps et des identités n'est pas une anomalie : c'est la norme de l'espèce.
+
+## Les causes : pourquoi cette division est rentable
+
+Pourquoi ce système de division persiste-t-il, malgré toutes les démonstrations ?
+
+**1. Le patriarcat et le capitalisme se renforcent.** Le capitalisme a besoin de la **famille nucléaire** (unité de consommation, de soin gratuit, de reproduction de la main-d'œuvre), et le patriarcat est son organisation. Diviser les hommes et les femmes, c'est verrouiller cette organisation.
+
+**2. La peur est un marché.** Serrures, alarmes, applications, polices, prisons : la « sécurité » est une industrie. La peur de l'étranger vend ; la vérité (le danger est au foyer) ne vend rien.
+
+**3. La division empêche la solidarité.** Deux sexes qui se craignent ne s'organisent pas ensemble contre l'exploitation. La « guerre des sexes » est la diversion parfaite : pendant qu'on se déchire, le capital gagne.
+
+**4. La répression est une fausse solution.** On répond à la violence par plus de police, plus de prisons - alors que la violence intime se règle par le **logement** (pouvoir partir), le **revenu** (ne pas dépendre économiquement), et le **soutien** (ne pas être isolée). La prison punit, elle ne prévient pas.
+
+## Les solutions : une solidarité contre la division
+
+Un programme matérialiste répond, cause par cause :
+
+**1. Contre le mythe des deux espèces → déconstruire l'essentialisme.** Enseigner les similitudes (Hyde), l'histoire du genre, la diversité des identités. La binarité est une construction, pas une prison.
+
+**2. Contre la peur mal dirigée → dire la vérité sur la violence.** Le danger est dans l'intime, pas dans la rue. Les campagnes, l'éducation et les médias doivent le dire - et cesser de vendre la peur de l'étranger.
+
+**3. Contre les causes réelles → l'indépendance matérielle.** Un salaire à vie (CSGU), un logement garanti, des refuges financés : la condition pour qu'une femme puisse **partir**, c'est de pouvoir **survivre sans lui**. La dépendance économique est le premier verrou de la violence intime.
+
+**4. Contre la honte des hommes → réhabiliter la vulnérabilité.** Détricoter la masculinité toxique qui isole et rend violent. Des hommes qui savent demander de l'aide sont des hommes moins seuls - et moins dangereux.
+
+**5. Contre la répression → abolir la fausse solution carcérale.** Remplacer la police et la prison par la prévention, le soin et la justice réparatrice (voir [notre note](/blog/justice-reparatrice-prisons-alternatives-couts-prevention)).
+
+**6. Contre la division → la solidarité.** Femmes, hommes, et personnes de tous genres : le combat n'est pas entre nous. Il est contre un système qui nous divise pour mieux nous exploiter. La première victoire, c'est de refuser de se considérer comme deux espèces.
+
+La leçon est simple et elle est belle : **on ne nous a pas divisé·e·s parce que nous sommes différent·e·s. On nous a rendu·e·s différent·e·s pour nous diviser.** La peur, la honte, la binarité - ce sont des barrières posées entre nous. Les lever, ensemble, c'est le premier acte de libération.
+
+## Explorez dans le simulateur
+
+Le module CSGU (salaire à vie) et le logement garanti, dans notre simulateur, modélisent l'indépendance matérielle qui brise la dépendance - la première cause de la violence intime. Activez-les et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> On ne se libère pas les un·e·s des autres. On se libère ensemble.
+
+---
+
+**Sources** : Hyde, *The Gender Similarities Hypothesis* (American Psychologist, 2005, 46 méta-analyses) · *Violence against Women: Estimates from the Redesigned Survey* (BJS, ~75 % connu, 29 % intime, 6×) · OMS, *Estimations mondiales de la violence contre les femmes* (1 femme sur 3) · *Stranger Danger: Explaining Women's Fear of Crime* (Western Criminology Review) · *Fear, Gender, and Victimization* (« sex-fear paradox ») · *« Criminals are inside of our homes » : intimate partner violence and fear of crime* (Canada) · Federici, *Caliban et la sorcière* (2004) · Delphy, *L'ennemi principal* (1970) · Wittig, *La pensée straight* (1992). `,
+    contentEn: `One in three women will experience physical or sexual violence in her lifetime. But the aggressor is almost never the one we are taught to fear: in **75% of cases**, it is a person **she knows** - and in nearly **3 cases in 10**, her **own partner**. The stranger in the street is statistically **marginal**. The fear is real, legitimate, and deserves to be heard. But it is also **systematically misdirected** - toward the stranger, away from home. And this misdirection is no accident: it is **propaganda**, and it has a purpose.
+
+This note, sensitive and sourced, extends our pieces on [intimacy](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques), [friendship](/blog/amitie-relation-democratique-neoliberalisme) and [non-monogamy](/blog/non-monogamie-ethique-polyamour-anarchie-relationnelle). It dismantles the machine that divides us into "two species" - and what this division does to women, to men, and to all those outside the binary.
+
+## The myth of two species
+
+Everywhere, we are told that men and women are **profoundly different** - "men are from Mars, women from Venus". Two natures, two psychologies, almost two species.
+
+Science says the opposite. Psychologist **Janet Hyde** reviewed **46 meta-analyses** (2005) and drew a clear conclusion: on **most** psychological traits, men and women are **similar**. The differences, when they exist, are small, contextual, and often **manufactured** by upbringing and social expectations. The "gender similarities hypothesis" dismantled the myth of two species - but the myth continues to dominate media, films, textbooks, and our deepest mental representations.
+
+Why is this myth so tenacious? Because it is **useful**. Two species that distrust each other do not **stand in solidarity**. It is the most profitable division there is.
+
+## The propaganda of fear: the "danger" we are taught to fear
+
+There is one thing criminal data shows overwhelmingly, and that dominant discourses silence: **violence against women is, above all, intimate violence.**
+
+- **75%** of violence against women by a lone offender is committed by a **known person**.
+- **29%** by an **intimate partner**.
+- A woman is **6 times more likely** to be assaulted by her partner than by a stranger.
+- The WHO confirms: **1 in 3 women** will experience violence, the overwhelming majority **in the home**.
+
+And yet, women are taught to fear the **stranger in the street**, the hotel room, the empty parking lot. Feminist scholars call this the "**fear paradox**": women's fear is **real**, but it is **sexualized** and **displaced toward public space**, toward the "dangerous stranger" - while institutional discourses remain **silent** about the danger of the home. As a Canadian research title puts it: "**the criminals are inside our homes**".
+
+This displacement is not innocent. It produces three effects:
+
+1. It **isolates** women (we barricade ourselves, forbid ourselves the street, shrink our lives) - without ever attacking the real source of danger.
+2. It **sells security**: locks, alarms, apps, self-defense, police - a whole market built on fear.
+3. It **diverts** legitimate anger toward the wrong target, leaving intact the structures (the home, the family, economic dependence) that produce violence.
+
+## What this propaganda did to men
+
+And it must be said with the same honesty: this propaganda also **wounded men**.
+
+By telling that "man" is a predator-in-waiting, a danger by nature, it produced a generation of men **demonized, isolated, and locked in shame**. They were taught they were "dangerous" - and many internalized it. The documented result: **men have no friends**, express no emotion, ask for no help, and carry alone a loneliness no one names (we told this in [our note on friendship](/blog/amitie-relation-democratique-neoliberalisme)).
+
+The myth of two species frees no one: it **locks women into fear and men into shame**. And it forbids precisely the thing that would heal both: **solidarity** between those whom capital divides.
+
+## And those outside the binary?
+
+To this machine of division is added one more violence: the refusal of those who **fall outside the binary**. Trans, non-binary, and intersex people suffer a double penalty: they are accused of "denying nature" - when it is precisely the binary itself that is a construction, not nature. The so-called "gender" panic is the logical extension of the myth of two species: if one is convinced that "man" and "woman" are two fixed essences, then anyone who crosses them is a threat.
+
+The reality, again, is simpler and more beautiful: gender is a **social and historical construction**, varied across cultures and ages (societies with "third genders" have existed for centuries). The diversity of bodies and identities is not an anomaly: it is the norm of the species.
+
+## The causes: why this division is profitable
+
+Why does this system of division persist, despite all the demonstrations?
+
+**1. Patriarchy and capitalism reinforce each other.** Capitalism needs the **nuclear family** (a unit of consumption, free care, labour reproduction), and patriarchy is its organization. Dividing men and women locks in this organization.
+
+**2. Fear is a market.** Locks, alarms, apps, police, prisons: "security" is an industry. Fear of the stranger sells; the truth (danger is in the home) sells nothing.
+
+**3. Division prevents solidarity.** Two sexes that fear each other do not organize together against exploitation. The "war of the sexes" is the perfect diversion: while we tear each other apart, capital wins.
+
+**4. Repression is a false solution.** Violence is answered with more police, more prisons - when intimate violence is resolved by **housing** (being able to leave), **income** (not depending economically), and **support** (not being isolated). Prison punishes, it does not prevent.
+
+## The solutions: solidarity against division
+
+A materialist program answers, cause by cause:
+
+**1. Against the myth of two species -> deconstruct essentialism.** Teach the similarities (Hyde), the history of gender, the diversity of identities. The binary is a construction, not a prison.
+
+**2. Against misdirected fear -> tell the truth about violence.** The danger is in the intimate, not in the street. Campaigns, education, and media must say it - and stop selling the fear of the stranger.
+
+**3. Against the real causes -> material independence.** A lifetime wage (CSGU), guaranteed housing, funded shelters: the condition for a woman to **leave** is being able to **survive without him**. Economic dependence is the first lock of intimate violence.
+
+**4. Against men's shame -> rehabilitate vulnerability.** Unravel the toxic masculinity that isolates and makes violent. Men who can ask for help are less lonely - and less dangerous.
+
+**5. Against repression -> abolish the false carceral solution.** Replace police and prison with prevention, care, and restorative justice (see [our note](/blog/justice-reparatrice-prisons-alternatives-couts-prevention)).
+
+**6. Against division -> solidarity.** Women, men, and people of all genders: the struggle is not between us. It is against a system that divides us to better exploit us. The first victory is refusing to consider ourselves two species.
+
+The lesson is simple and it is beautiful: **we were not divided because we are different. We were made different in order to be divided.** Fear, shame, the binary - these are barriers placed between us. Lifting them, together, is the first act of liberation.
+
+## Explore in the simulator
+
+The CSGU (lifetime wage) module and guaranteed housing, in our simulator, model the material independence that breaks dependence - the first cause of intimate violence. Activate them and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> We do not free ourselves from each other. We free ourselves together.
+
+---
+
+**Sources**: Hyde, *The Gender Similarities Hypothesis* (American Psychologist, 2005, 46 meta-analyses) · *Violence against Women: Estimates from the Redesigned Survey* (BJS, ~75% known, 29% intimate, 6×) · WHO, *Global estimates of violence against women* (1 in 3) · *Stranger Danger: Explaining Women's Fear of Crime* (Western Criminology Review) · *Fear, Gender, and Victimization* ("sex-fear paradox") · *"Criminals are inside our homes": intimate partner violence and fear of crime* (Canada) · Federici, *Caliban and the Witch* (2004) · Delphy, *The Main Enemy* (1970) · Wittig, *The Straight Mind* (1992). `,
+  },
+
+  {
+    id: "imperialisme-guerre-pillage-domination",
+    title: "L'impérialisme n'est pas mort : guerre, pillage et domination",
+    titleEn: "Imperialism is not dead: war, plunder, and domination",
+    excerpt: "900 milliards par an pour l'armée américaine, des bases dans 80 pays, des dizaines de gouvernements renversés depuis 1945. L'impérialisme n'a pas disparu avec les colonies : il a changé de forme. Voici ses masques (guerre, coups d'État, sanctions, dette) et la stratégie pour le défaire.",
+    excerptEn: "$900 billion a year for the US military, bases in 80 countries, dozens of governments overthrown since 1945. Imperialism did not disappear with the colonies: it changed form. Here are its masks (war, coups, sanctions, debt) and the strategy to undo it.",
+    date: "2026-10-05",
+    category: "Philosophie politique",
+    slug: "imperialisme-guerre-pillage-domination",
+    content: `Les États-Unis dépensent environ **900 milliards de dollars par an** pour leur armée - plus que les dix pays suivants réunis. Ils possèdent des bases militaires dans plus de **80 pays**. Et depuis 1945, ils ont renversé, envahi ou bombardé des dizaines de gouvernements, du Chili à l'Irak, du Vietnam à la Libye. Ce n'est pas de la « défense » : c'est de l'**impérialisme**.
+
+Ce blog se dit **anti-impérialiste**. Cette note explique ce que ça veut dire, d'où vient l'impérialisme, et pourquoi il n'est pas « mort » avec les colonies - il a juste changé de forme.
+
+## Ce qu'est l'impérialisme
+
+Lénine l'a défini en 1916 dans *L'Impérialisme, stade suprême du capitalisme* : quand le capitalisme arrive à maturité, il ne se contente plus de produire - il doit **s'étendre**. Le capital concentré, devenu « capital financier », cherche partout de nouveaux marchés, de nouvelles matières premières, de nouvelles terres à exploiter. Et il le fait par la **force** : guerres, invasions, coups d'État, sanctions.
+
+David Harvey, un siècle plus tard, a donné un nom au mécanisme : l'**« accumulation par dépossession »**. Le capital ne crée pas seulement de la richesse - il **en prend**. La privatisation, la dette, les guerres, la spéculation : autant de façons de déposséder des peuples de leurs terres, de leurs ressources, de leurs vies. (Voir [notre note sur la clôture des communs](/blog/enclosure-communs-vol-revente-legislation).)
+
+## Les formes de l'impérialisme moderne
+
+L'impérialisme n'a pas disparu avec la décolonisation. Il a changé de costume :
+
+**1. La guerre et le « complexe militaro-industriel ».** Eisenhower l'a nommé en 1961, en quittant la présidence : une alliance entre l'armée, l'industrie de l'armement et le Congrès, dont l'intérêt est la **guerre permanente**. Un État qui dépense 900 milliards pour son armée a besoin d'ennemis - réels ou fabriqués.
+
+**2. Les coups d'État et les ingérences.** Iran 1953, Guatemala 1954, Chili 1973, et bien d'autres : quand un gouvernement menace les intérêts du capital (en nationalisant, en redistribuant), il est renversé - souvent avec l'aide des services secrets occidentaux.
+
+**3. Les sanctions économiques.** Elles tuent sans bombes : au Venezuela, en Iran, à Cuba, à Gaza - des populations entières privées de médicaments, de nourriture, de vie, pour punir leurs gouvernements. La sanction est une arme de guerre, déguisée en « pression diplomatique ».
+
+**4. La dette.** Le Sud global est endetté auprès du FMI et des créanciers privés, et la dette sert de levier : en échange de prêts, on impose l'austérité, la privatisation, l'ouverture des marchés. (Voir [notre note sur la charité et la dette](/blog/charite-depolitisation-democratie-services-publics).)
+
+**5. Le génocide en cours.** La Palestine est aujourd'hui le cas le plus visible : un peuple colonisé, assiégé, bombardé - et soutenu par les puissances occidentales qui fournissent les armes. L'impérialisme n'est pas une abstraction : c'est une politique qui tue, ici et maintenant.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « C'est pour défendre la démocratie et les droits humains »
+
+**Ce qu'on nous dit** : les interventions occidentales apportent la liberté et la démocratie.
+
+**La réalité** : l'histoire montre l'inverse - des démocraties renversées (Chili 1973, Iran 1953), des dictateurs installés et soutenus, des millions de morts. Le prétexte « humanitaire » sert à habiller la prédation. La guerre contre la Libye (2011) a détruit un pays, pas « apporté la démocratie ».
+
+### Mythe 2 : « La guerre est nécessaire pour l'économie »
+
+**Ce qu'on nous dit** : l'industrie de l'armement crée des emplois, la guerre stimule l'économie.
+
+**La réalité** : l'armement est un **gaspillage** massif. 900 milliards par an, c'est autant qui n'est pas investi dans la santé, l'éducation, le logement. La « prospérité » militaire est une destruction déguisée en croissance : on produit des armes au lieu de produire du bien-être.
+
+### Mythe 3 : « C'est de la géopolitique, trop compliqué pour nous »
+
+**Ce qu'on nous dit** : l'impérialisme, c'est l'affaire des États, des diplomates, des experts.
+
+**La réalité** : l'impérialisme est **notre** affaire. Il est financé par nos impôts, mené en notre nom, et il appauvrit et tue partout - y compris chez nous (l'austérité « justifiée » par les dépenses militaires). Le comprendre, c'est le premier pas pour le refuser.
+
+## La stratégie anti-impérialiste
+
+**1. Dénoncer et désinvestir.** Sortir de l'OTAN, fermer les bases, réduire les dépenses militaires - et réinvestir dans le soin, le logement, la santé.
+
+**2. Soutenir la souveraineté des peuples.** Contre les coups d'État et les sanctions : le droit des peuples à disposer d'eux-mêmes, sans ingérence.
+
+**3. Annuler la dette du Sud global.** La dette est une arme ; l'annulation est une libération. (Le jubilé, encore une fois.)
+
+**4. La solidarité internationale des travailleur·euse·s.** L'impérialisme divise les peuples (nous contre eux) ; la solidarité les unit. Aucune guerre n'est « juste » quand elle sert le capital.
+
+**5. Comprendre que l'ennemi est un système, pas un peuple.** L'impérialisme n'est pas « les Américains » ou « l'Occident » : c'est le capitalisme, qui a besoin de s'étendre pour survivre. Le combattre, c'est combattre le capital - partout, y compris chez soi.
+
+L'impérialisme n'est pas une politique étrangère parmi d'autres. C'est le **visage extérieur** du même système qui, à l'intérieur, affame les services publics, privatise les communs et divise les gens. Le défaire, c'est défaire le capitalisme lui-même.
+
+## Explorez dans le simulateur
+
+Notre simulateur modélise la réaffectation du budget militaire vers le soin, l'éducation et le logement. Activez ce levier et observez ce que devient une société qui cesse de financer la guerre.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> Il n'y a pas de « guerre juste » sous le capitalisme. Il n'y a que des peuples sacrifiés au profit.
+
+---
+
+**Sources** : Lénine, *L'Impérialisme, stade suprême du capitalisme* (1916) · Harvey, *Le Nouvel Impérialisme* (2003, accumulation par dépossession) · Eisenhower, discours d'adieu (1961, « complexe militaro-industriel ») · SIPRI, *Military Expenditure Database* (~900 G$/an, 80+ pays) · Fanon, *Les Damnés de la terre* (1961) · Klein, *La Stratégie du choc* (2007, coups d'État et chocs) · Chomsky, *L'Impérialisme* · Robespierre / Jaurès, contre la guerre. `,
+    contentEn: `The United States spends roughly **900 billion dollars a year** on its military - more than the next ten countries combined. It has military bases in more than **80 countries**. And since 1945, it has overthrown, invaded, or bombed dozens of governments, from Chile to Iraq, from Vietnam to Libya. This is not "defence": it is **imperialism**.
+
+This blog calls itself **anti-imperialist**. This note explains what that means, where imperialism comes from, and why it is not "dead" with the colonies - it has simply changed form.
+
+## What imperialism is
+
+Lenin defined it in 1916 in *Imperialism, the Highest Stage of Capitalism*: when capitalism reaches maturity, it is no longer content to produce - it must **expand**. Concentrated capital, now "finance capital", seeks everywhere new markets, new raw materials, new lands to exploit. And it does so by **force**: wars, invasions, coups, sanctions.
+
+David Harvey, a century later, gave the mechanism a name: **"accumulation by dispossession"**. Capital does not only create wealth - it **takes** it. Privatization, debt, wars, speculation: so many ways of dispossessing peoples of their lands, their resources, their lives. (See [our note on the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation).)
+
+## The forms of modern imperialism
+
+Imperialism did not disappear with decolonization. It changed costume:
+
+**1. War and the "military-industrial complex".** Eisenhower named it in 1961, leaving the presidency: an alliance between the army, the arms industry, and Congress, whose interest is **permanent war**. A State that spends 900 billion on its military needs enemies - real or fabricated.
+
+**2. Coups and interference.** Iran 1953, Guatemala 1954, Chile 1973, and many more: when a government threatens the interests of capital (by nationalizing, by redistributing), it is overthrown - often with the help of Western secret services.
+
+**3. Economic sanctions.** They kill without bombs: in Venezuela, Iran, Cuba, Gaza - entire populations deprived of medicine, food, life, to punish their governments. Sanctions are a weapon of war, disguised as "diplomatic pressure".
+
+**4. Debt.** The Global South is indebted to the IMF and private creditors, and debt serves as a lever: in exchange for loans, austerity, privatization, and market-opening are imposed. (See [our note on charity and debt](/blog/charite-depolitisation-democratie-services-publics).)
+
+**5. The ongoing genocide.** Palestine is today the most visible case: a colonized people, besieged, bombed - and supported by the Western powers that supply the weapons. Imperialism is not an abstraction: it is a policy that kills, here and now.
+
+## What they tell us / The reality
+
+### Myth 1: "It's to defend democracy and human rights"
+
+**What they tell us**: Western interventions bring freedom and democracy.
+
+**The reality**: history shows the opposite - democracies overthrown (Chile 1973, Iran 1953), dictators installed and supported, millions dead. The "humanitarian" pretext dresses up predation. The war on Libya (2011) destroyed a country, not "brought democracy".
+
+### Myth 2: "War is necessary for the economy"
+
+**What they tell us**: the arms industry creates jobs, war stimulates the economy.
+
+**The reality**: armament is a massive **waste**. 900 billion a year is as much not invested in health, education, housing. Military "prosperity" is destruction disguised as growth: we produce weapons instead of producing well-being.
+
+### Myth 3: "It's geopolitics, too complicated for us"
+
+**What they tell us**: imperialism is the affair of States, diplomats, experts.
+
+**The reality**: imperialism is **our** affair. It is funded by our taxes, waged in our name, and it impoverishes and kills everywhere - including here (the austerity "justified" by military spending). Understanding it is the first step to refusing it.
+
+## The anti-imperialist strategy
+
+**1. Denounce and divest.** Exit NATO, close the bases, cut military spending - and reinvest in care, housing, health.
+
+**2. Support the sovereignty of peoples.** Against coups and sanctions: the right of peoples to self-determination, without interference.
+
+**3. Cancel the Global South's debt.** Debt is a weapon; cancellation is liberation. (The jubilee, again.)
+
+**4. International workers' solidarity.** Imperialism divides peoples (us against them); solidarity unites them. No war is "just" when it serves capital.
+
+**5. Understand that the enemy is a system, not a people.** Imperialism is not "the Americans" or "the West": it is capitalism, which needs to expand to survive. Fighting it means fighting capital - everywhere, including at home.
+
+Imperialism is not one foreign policy among others. It is the **external face** of the same system that, internally, starves public services, privatizes the commons, and divides people. To undo it is to undo capitalism itself.
+
+## Explore in the simulator
+
+Our simulator models the reallocation of the military budget toward care, education, and housing. Activate this lever and see what a society becomes that stops funding war.
+
+👉 **[Open the simulator](/simulator)**
+
+> There is no "just war" under capitalism. There are only peoples sacrificed to profit.
+
+---
+
+**Sources**: Lenin, *Imperialism, the Highest Stage of Capitalism* (1916) · Harvey, *The New Imperialism* (2003, accumulation by dispossession) · Eisenhower, farewell address (1961, "military-industrial complex") · SIPRI, *Military Expenditure Database* (~$900B/yr, 80+ countries) · Fanon, *The Wretched of the Earth* (1961) · Klein, *The Shock Doctrine* (2007, coups and shocks) · Chomsky, on imperialism. `,
+  },
+
+  {
+    id: "fascisme-extreme-droite-histoire-resistance",
+    title: "Le fascisme : ce que c'est, comment il monte, comment le combattre",
+    titleEn: "Fascism: what it is, how it rises, how to fight it",
+    excerpt: "Le fascisme n'est pas une relique des années 1930 : c'est la réponse du capital quand la gauche monte. Eco a dressé ses traits, l'histoire a montré sa recette en cinq temps. Voici ce que c'est, les mythes qui le masquent, et la stratégie pour le combattre.",
+    excerptEn: "Fascism is not a relic of the 1930s: it is capital's response when the left rises. Eco drew up its traits, history showed its five-step recipe. Here is what it is, the myths masking it, and the strategy to fight it.",
+    date: "2026-10-06",
+    category: "Philosophie politique",
+    slug: "fascisme-extreme-droite-histoire-resistance",
+    content: `Quand on pense « fascisme », on pense aux années 1930 : Mussolini, Hitler, les chemises noires, les camps. On se dit que c'était « une époque ». Mais le fascisme n'est pas une relique : c'est une **réponse**, toujours disponible, du capital face à une gauche qui monte. Et il revient - sous de nouveaux habits, avec les mêmes mécanismes.
+
+Cette note répond à l'engagement de notre [position éditoriale](/blog/position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial), qui tient l'anti-fascisme pour une conséquence directe de notre analyse. Elle dit ce qu'est le fascisme, comment il monte, et comment on le combat.
+
+## Ce qu'est le fascisme
+
+Le fascisme n'est pas une simple « dictature ». C'est une forme précise de contre-révolution. Le marxisme l'a compris tôt : quand le capital se sent menacé - par les grèves, les révoltes, la montée des gauches - il n'hésite pas à **abandonner la démocratie** pour sauver le profit. Le fascisme, c'est le capitalisme qui **jette le masque** : il remplace le débat par la force, la classe par la « race », la solidarité par la haine.
+
+L'écrivain Umberto Eco, qui a grandi sous Mussolini, a dressé la liste des traits du « fascisme éternel » (*Ur-Fascism*, 1995). Quatorze caractéristiques, dont voici les plus décisives : le **culte de la tradition** (« c'était mieux avant »), le **rejet de la modernité** et de la pensée critique, le **machisme** (le mépris des femmes et de la faiblesse), la **peur de la différence** (l'étranger, le « déviant »), l'**obsession du complot** (« on nous envahit », « on nous remplace »), et surtout : la conviction que **« le peuple » est trahi par les élites**, et qu'il faut un **chef** pour le sauver.
+
+Ajoutez-y un ingrédient décisif : le fascisme **désigne toujours un ennemi**. L'immigrant, le Juif, le musulman, la personne trans, le « woke » - peu importe. Ce qui compte, c'est la haine qui soude.
+
+## Comment il monte : la recette en cinq temps
+
+Le fascisme ne « surgit » pas. Il monte, selon une recette éprouvée :
+
+1. **La crise.** Une crise économique (ou fabriquée) qui déstabilise : chômage, inflation, austérité. Les gens ont peur, et la peur cherche un coupable.
+2. **Le bouc émissaire.** On désigne l'ennemi : « c'est la faute des immigrés », « des élites », « des minorités ». La colère légitime (contre l'exploitation) est **redirigée** vers une cible fausse.
+3. **La peur de l'autre.** On exagère la menace, on invente des « invasions », des « remplacements ». La peur soude plus vite que l'espoir.
+4. **Le mépris de la démocratie.** « Le parlement est corrompu », « les élections ne servent à rien ». On prépare le terrain pour l'homme fort.
+5. **La prise du pouvoir.** Une fois au pouvoir, on détruit les contre-pouvoirs (justice, presse, syndicats), et on instaure la dictature - souvent par des moyens « légaux ».
+
+Ce n'est pas de la science-fiction : c'est l'histoire, d'Italie en 1922, d'Allemagne en 1933, et c'est la trajectoire des extrêmes droites aujourd'hui - de Trump à Bolsonaro, de Modi à Milei.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « Le fascisme est mort en 1945 »
+
+**Ce qu'on nous dit** : on a vaincu le fascisme, c'est du passé.
+
+**La réalité** : le fascisme est une **tendance permanente** du capitalisme en crise, pas un événement daté. Il renaît chaque fois que la gauche monte et que le capital panique. Les années 1930 ne sont pas une parenthèse : c'est un **mode d'emploi**.
+
+### Mythe 2 : « C'est la colère légitime du peuple contre les élites »
+
+**Ce qu'on nous dit** : les électeurs d'extrême droite sont des gens en colère, légitimement, contre un système qui les abandonne.
+
+**La réalité** : la colère est **réelle et légitime** - mais le fascisme la **trahit**. Il prend la colère contre l'exploitation et la redirige contre le bouc émissaire. Le fascisme ne combat pas les élites : il les **sert**, en détournant la colère du peuple loin de ses vrais exploiteurs.
+
+### Mythe 3 : « Les deux extrêmes se valent » (l'extrême gauche = l'extrême droite)
+
+**Ce qu'on nous dit** : il y a des « extrêmes » des deux côtés, aussi dangereux l'un que l'autre.
+
+**La réalité** : c'est une **fausse équivalence** qui profite au fascisme. L'extrême droite prône l'exclusion, la haine, l'écrasement des minorités. La gauche radicale prône l'égalité, la solidarité, la fin de l'exploitation. Les confondre, c'est laver le fascisme et criminaliser la résistance.
+
+### Mythe 4 : « Le fascisme, c'est la violence de la rue ; nous, on est respectables »
+
+**Ce qu'on nous dit** : l'extrême droite « institutionnelle » est différente des néo-nazis violents.
+
+**La réalité** : c'est une **division du travail**. Les partis d'extrême droite « respectables » préparent le terrain idéologique (la haine normalisée), et les groupes violents exécutent (l'intimidation, la terreur). Ils sont deux bras du même corps.
+
+## La stratégie anti-fasciste
+
+**1. Nommer.** Appeler le fascisme par son nom, refuser les euphémismes (« populisme », « droite nationale »). Nommer, c'est déjà combattre.
+
+**2. S'attaquer aux causes.** Le fascisme prospère sur la crise, la peur, l'abandon. Le logement, le salaire, le soin, la sécurité : priver le fascisme de son terreau, c'est le priver de sa force.
+
+**3. Ne jamais abandonner le bouc émissaire.** Défendre les immigré·es, les minorités, les personnes trans, les musulman·es - toujours, sans condition. L'anti-fascisme est un **engagement**, pas une posture.
+
+**4. L'unité de la gauche.** Le fascisme gagne quand la gauche se divise. L'unité des forces populaires - sur la base de l'égalité et de la solidarité - est la seule réponse.
+
+**5. Le front large, pas la violence stérile.** L'anti-fascisme n'est pas la violence pour la violence : c'est la **mobilisation massive** - syndicats, associations, quartiers, médias populaires - qui rend le fascisme minoritaire.
+
+La leçon de l'histoire est limpide : **le fascisme ne se combat pas quand il est au pouvoir. Il se combat quand il monte.** Et il se combat d'abord en s'attaquant aux causes - la crise, la peur, l'exploitation - qui lui donnent ses soldats. L'anti-fascisme, c'est l'anti-capitalisme, commencé à temps.
+
+## Explorez dans le simulateur
+
+Notre simulateur modélise la redistribution qui prive le fascisme de son terreau : salaire à vie, logement garanti, services publics. Activez ces leviers et observez ce que devient une société qui n'a plus peur.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> On ne bat pas le fascisme en le singeant. On le bat en lui retirant sa peur.
+
+---
+
+**Sources** : Eco, *Ur-Fascism* (1995, 14 traits du « fascisme éternel ») · Lénine, *L'Impérialisme* et les analyses du fascisme comme réaction du capital · Gramsci, *Cahiers de prison* (hégémonie) · Trotsky, *La Lutte contre le fascisme* · Guérin, *Fascisme et grand capital* (1936) · Paxton, *Le Fascisme en action* (2004) · Mason, *Clear Bright Future* (2019, l'extrême droite contemporaine) · Stanley, *Comment fonctionne le fascisme* (2018). `,
+    contentEn: `When we think of "fascism", we think of the 1930s: Mussolini, Hitler, the blackshirts, the camps. We tell ourselves it was "an era". But fascism is not a relic: it is a **response**, always available, of capital facing a rising left. And it is coming back - in new clothes, with the same mechanisms.
+
+This note answers the commitment of our [editorial position](/blog/position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial), which holds anti-fascism as a direct consequence of our analysis. It says what fascism is, how it rises, and how we fight it.
+
+## What fascism is
+
+Fascism is not just a "dictatorship". It is a precise form of counter-revolution. Marxism understood it early: when capital feels threatened - by strikes, revolts, the rise of the left - it does not hesitate to **abandon democracy** to save profit. Fascism is capitalism **dropping the mask**: it replaces debate with force, class with "race", solidarity with hatred.
+
+The writer Umberto Eco, who grew up under Mussolini, drew up the list of the traits of "eternal fascism" (*Ur-Fascism*, 1995). Fourteen characteristics, of which the most decisive are: the **cult of tradition** ("it was better before"), the **rejection of modernity** and critical thought, **machismo** (contempt for women and weakness), **fear of difference** (the foreigner, the "deviant"), the **obsession with conspiracy** ("we are being invaded", "we are being replaced"), and above all: the conviction that **"the people" are betrayed by the elites**, and that a **leader** is needed to save them.
+
+Add one decisive ingredient: fascism **always designates an enemy**. The immigrant, the Jew, the Muslim, the trans person, the "woke" - whatever. What matters is the hatred that binds.
+
+## How it rises: the recipe in five steps
+
+Fascism does not "emerge". It rises, according to a proven recipe:
+
+1. **The crisis.** An economic crisis (or a fabricated one) that destabilizes: unemployment, inflation, austerity. People are afraid, and fear seeks a culprit.
+2. **The scapegoat.** An enemy is designated: "it's the fault of immigrants", "of the elites", "of minorities". Legitimate anger (against exploitation) is **redirected** toward a false target.
+3. **Fear of the other.** The threat is exaggerated, "invasions" and "replacements" are invented. Fear binds faster than hope.
+4. **Contempt for democracy.** "Parliament is corrupt", "elections are useless". The ground is prepared for the strongman.
+5. **The seizure of power.** Once in power, the counter-powers (justice, press, unions) are destroyed, and dictatorship is installed - often by "legal" means.
+
+This is not science fiction: it is history, from Italy in 1922, Germany in 1933, and it is the trajectory of today's far right - from Trump to Bolsonaro, from Modi to Milei.
+
+## What they tell us / The reality
+
+### Myth 1: "Fascism died in 1945"
+
+**What they tell us**: we defeated fascism, it is the past.
+
+**The reality**: fascism is a **permanent tendency** of capitalism in crisis, not a dated event. It is reborn each time the left rises and capital panics. The 1930s are not a parenthesis: they are a **manual**.
+
+### Myth 2: "It's the people's legitimate anger against the elites"
+
+**What they tell us**: far-right voters are angry people, legitimately, against a system that abandons them.
+
+**The reality**: the anger is **real and legitimate** - but fascism **betrays** it. It takes the anger against exploitation and redirects it against the scapegoat. Fascism does not fight the elites: it **serves** them, diverting the people's anger away from their real exploiters.
+
+### Myth 3: "Both extremes are the same" (far left = far right)
+
+**What they tell us**: there are "extremes" on both sides, equally dangerous.
+
+**The reality**: it is a **false equivalence** that benefits fascism. The far right preaches exclusion, hatred, the crushing of minorities. The radical left preaches equality, solidarity, an end to exploitation. Confusing them whitewashes fascism and criminalizes resistance.
+
+### Myth 4: "Fascism is street violence; we are respectable"
+
+**What they tell us**: the "institutional" far right is different from violent neo-Nazis.
+
+**The reality**: it is a **division of labour**. "Respectable" far-right parties prepare the ideological ground (normalized hatred), and violent groups execute (intimidation, terror). They are two arms of the same body.
+
+## The anti-fascist strategy
+
+**1. Name it.** Call fascism by its name, refuse the euphemisms ("populism", "national right"). Naming is already fighting.
+
+**2. Attack the causes.** Fascism thrives on crisis, fear, abandonment. Housing, wages, care, security: depriving fascism of its soil is depriving it of its strength.
+
+**3. Never abandon the scapegoat.** Defend immigrants, minorities, trans people, Muslims - always, unconditionally. Anti-fascism is a **commitment**, not a posture.
+
+**4. Unity of the left.** Fascism wins when the left divides. The unity of popular forces - on the basis of equality and solidarity - is the only answer.
+
+**5. The broad front, not sterile violence.** Anti-fascism is not violence for its own sake: it is **mass mobilization** - unions, associations, neighbourhoods, popular media - that makes fascism a minority.
+
+The lesson of history is clear: **fascism is not fought when it is in power. It is fought when it rises.** And it is fought first by attacking the causes - the crisis, the fear, the exploitation - that give it its soldiers. Anti-fascism is anti-capitalism, begun in time.
+
+## Explore in the simulator
+
+Our simulator models the redistribution that deprives fascism of its soil: lifetime wage, guaranteed housing, public services. Activate these levers and see what a society becomes that is no longer afraid.
+
+👉 **[Open the simulator](/simulator)**
+
+> You don't beat fascism by aping it. You beat it by taking away its fear.
+
+---
+
+**Sources**: Eco, *Ur-Fascism* (1995, 14 traits of "eternal fascism") · Lenin, on fascism as capital's reaction · Gramsci, *Prison Notebooks* (hegemony) · Trotsky, *The Struggle Against Fascism* · Guérin, *Fascism and Big Business* (1936) · Paxton, *The Anatomy of Fascism* (2004) · Mason, *Clear Bright Future* (2019, the contemporary far right) · Stanley, *How Fascism Works* (2018). `,
+  },
+
+  {
+    id: "fabrication-consentement-propagande-medias",
+    title: "La fabrique du consentement : comment on nous fait avaler l'inacceptable",
+    titleEn: "Manufacturing consent: how we are made to swallow the unacceptable",
+    excerpt: "On ne gouverne pas que par la force : on gouverne par la propagande - invisible, d'autant plus efficace. Herman & Chomsky ont décrit ses cinq filtres. Voici la machine qui fabrique le consentement aux guerres, à l'austérité et à la peur - et comment la démonter.",
+    excerptEn: "We are not governed only by force: we are governed by propaganda - invisible, all the more effective. Herman & Chomsky described its five filters. Here is the machine that manufactures consent to wars, austerity, and fear - and how to dismantle it.",
+    date: "2026-10-07",
+    category: "Démocratie & Société",
+    slug: "fabrication-consentement-propagande-medias",
+    content: `En 1988, deux chercheurs, Edward Herman et Noam Chomsky, ont publié un livre au titre brutal : *La Fabrication du consentement*. Leur thèse : dans une société « démocratique », on ne gouverne pas par la force - on gouverne par la **propagande**. Et la propagande, contrairement aux dictatures qui l'affichent, fonctionne d'autant mieux qu'elle est **invisible**.
+
+Cette note est le socle de tout ce blog. Car débunker des mythes - sur la nature humaine, sur la criminalité, sur l'économie - c'est d'abord comprendre **comment ces mythes sont fabriqués**. Voici la machine, ses filtres, et comment s'en libérer.
+
+## Le modèle de propagande : cinq filtres
+
+Herman et Chomsky ont montré que les médias, même « libres », produisent un **consentement** à l'ordre établi, à travers **cinq filtres** :
+
+**1. La propriété.** Les grands médias appartiennent à une poignée de milliardaires et de conglomérats (au Canada, Postmedia contrôle la majorité des quotidiens). Leurs intérêts - fiscaux, politiques, de classe - ne sont jamais attaqués.
+
+**2. La publicité.** Les médias vivent de la pub, pas des lecteur·rice·s. Ils ne mordront pas la main qui les nourrit : on ne critique pas les annonceurs (banques, grandes surfaces, énergies fossiles).
+
+**3. Les sources.** Les journalistes dépendent des « sources officielles » - gouvernements, entreprises, experts accrédités - qui fournissent l'information déjà **cadrée**. On interroge le ministère, pas le manifestant.
+
+**4. La « mitraille » (flak).** Quand un média sort du cadre, il subit des **représailles** : campagnes de dénigrement, menaces de boycott publicitaire, procès, « c'est biaisé ». La flak discipline.
+
+**5. L'ennemi commun.** Un « ennemi » à haïr (le communisme hier, le « terrorisme », l'« islam », la « Chine » aujourd'hui) unifie et empêche la nuance. La peur de l'ennemi soude le consentement.
+
+Le résultat : une information qui n'est pas « fausse », mais **sélective** et **cadrée**. On ne ment pas forcément - on **choisit** ce qu'on montre, et comment.
+
+## Ce que ça produit : le consentement à l'inacceptable
+
+La fabrication du consentement a des effets concrets, mesurables :
+
+- **Les guerres.** Chaque guerre occidentale a été « vendue » par une campagne de propagande : les « armes de destruction massive » en Irak (qui n'existaient pas), le « bébé sorti de la couveuse » au Koweït (fabriqué). On fabrique le consentement à la guerre, puis on la mène.
+- **L'austérité.** « Il n'y a pas d'alternative », « on n'a pas les moyens » : des décennies de cadrage ont rendu l'austérité « évidente », alors qu'elle est un choix politique.
+- **La peur de l'autre.** Le mythe du lien entre immigration et criminalité (démonté : le lien, c'est la pauvreté, pas l'origine) est martelé pour justifier la répression et la division.
+- **La haine de soi et de l'autre.** Les mythes sur la nature humaine, sur les sexes, sur les « assistés » - autant de fabriques de consentement à la cruauté.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « Les médias sont libres et neutres »
+
+**Ce qu'on nous dit** : la presse indépendante garantit la diversité des points de vue.
+
+**La réalité** : les médias appartiennent à des milliardaires, vivent de la publicité, et dépendent des sources officielles. La « neutralité » est un cadrage, pas une absence de biais. Le spectre du débat est borné : entre le centre-droit et l'extrême droite, jamais à gauche.
+
+### Mythe 2 : « La propagande, c'est dans les dictatures »
+
+**Ce qu'on nous dit** : nous, on a la liberté de la presse ; la propagande, c'est Poutine ou Kim Jong-un.
+
+**La réalité** : la propagande des démocraties est plus subtile - et plus efficace - parce qu'elle se présente comme « information libre ». Chomsky le dit : le système fonctionne **d'autant mieux qu'il se croit libre**.
+
+### Mythe 3 : « Les gens sont trop crédules ; c'est leur faute »
+
+**Ce qu'on nous dit** : si les gens croient des bêtises, c'est qu'ils ne réfléchissent pas.
+
+**La réalité** : ce n'est pas de la crédulité, c'est de la **saturation**. On bombarde, on répète, on cadre - et on n'a ni le temps, ni l'énergie, ni l'accès à l'information alternative. La manipulation n'est pas une faute individuelle : c'est une **industrie**.
+
+## La stratégie : reprendre le récit
+
+**1. Identifier les filtres.** Savoir qui possède, qui finance, qui fournit l'information - et ce qui est absent. La première compétence critique est de **remarquer les silences**.
+
+**2. Démocratiser les médias.** Contre la concentration : des médias publics financés et indépendants, des médias coopératifs et populaires, la fin du monopole des milliardaires.
+
+**3. La contre-information.** Créer, partager, soutenir des médias alternatifs - comme ce blog - qui disent ce que les filtres taisent.
+
+**4. L'éducation aux médias.** Apprendre, dès l'école, à lire un article, à repérer un cadrage, à distinguer un fait d'une opinion. (Le modèle finlandais, premier au monde en résistance à la désinformation.)
+
+**5. La mobilisation, pas la résignation.** Le consentement se fabrique dans l'isolement ; il se défait dans l'organisation. Discuter, débattre, s'organiser - c'est la seule vraie réponse.
+
+La leçon est simple : **ce qu'on nous présente comme « l'évidence » est souvent une fabrication.** Et une fabrication, une fois identifiée, perd son pouvoir. Démonter la machine du consentement, c'est reprendre la capacité de penser - et d'agir.
+
+## Explorez dans le simulateur
+
+Le module « médias » de notre simulateur modélise des médias publics, indépendants et non marchands - contre la concentration et la propagande. Activez-le et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> On ne pense pas librement dans une cage. On pense librement en brisant les barreaux du cadrage.
+
+---
+
+**Sources** : Herman & Chomsky, *Manufacturing Consent* (1988, le modèle de propagande à 5 filtres) · Chomsky, *Les médias et la démocratie* · *Digital News Report Canada* (2025, concentration Postmedia/Bell/Quebecor) · Postman, *Se distraire à en mourir* (1985) · Lippmann, *Public Opinion* (1922, la « fabrication du consentement ») · Entman, *Framing* (1993) · Finlande, éducation aux médias (résistance à la désinformation). `,
+    contentEn: `In 1988, two researchers, Edward Herman and Noam Chomsky, published a book with a brutal title: *Manufacturing Consent*. Their thesis: in a "democratic" society, one does not govern by force - one governs by **propaganda**. And propaganda, unlike the dictatorships that display it, works all the better for being **invisible**.
+
+This note is the foundation of this whole blog. Because debunking myths - about human nature, about crime, about the economy - is first understanding **how these myths are manufactured**. Here is the machine, its filters, and how to free ourselves from it.
+
+## The propaganda model: five filters
+
+Herman and Chomsky showed that the media, even "free", produce a **consent** to the established order, through **five filters**:
+
+**1. Ownership.** The big media belong to a handful of billionaires and conglomerates (in Canada, Postmedia controls most dailies). Their interests - fiscal, political, class - are never attacked.
+
+**2. Advertising.** Media live off advertising, not readers. They won't bite the hand that feeds them: advertisers (banks, supermarkets, fossil fuels) are not criticized.
+
+**3. Sourcing.** Journalists depend on "official sources" - governments, corporations, accredited experts - who provide already-**framed** information. One interviews the ministry, not the protester.
+
+**4. Flak.** When a media steps out of line, it faces **reprisals**: smear campaigns, advertising boycotts, lawsuits, "it's biased". Flak disciplines.
+
+**5. The common enemy.** An "enemy" to hate (communism yesterday, "terrorism", "Islam", "China" today) unifies and prevents nuance. Fear of the enemy welds consent.
+
+The result: information that is not "false", but **selective** and **framed**. One does not necessarily lie - one **chooses** what to show, and how.
+
+## What it produces: consent to the unacceptable
+
+The manufacture of consent has concrete, measurable effects:
+
+- **Wars.** Every Western war was "sold" by a propaganda campaign: the "weapons of mass destruction" in Iraq (which did not exist), the "baby out of the incubator" in Kuwait (fabricated). Consent to war is manufactured, then the war is waged.
+- **Austerity.** "There is no alternative", "we can't afford it": decades of framing have made austerity "obvious", when it is a political choice.
+- **Fear of the other.** The myth of the immigration-crime link (dismantled: the link is poverty, not origin) is hammered to justify repression and division.
+- **Hatred of self and other.** The myths about human nature, about the sexes, about "welfare cheats" - so many factories of consent to cruelty.
+
+## What they tell us / The reality
+
+### Myth 1: "The media are free and neutral"
+
+**What they tell us**: the independent press guarantees diversity of viewpoints.
+
+**The reality**: the media belong to billionaires, live off advertising, and depend on official sources. "Neutrality" is a framing, not an absence of bias. The spectrum of debate is bounded: between centre-right and far right, never to the left.
+
+### Myth 2: "Propaganda is for dictatorships"
+
+**What they tell us**: we have press freedom; propaganda is Putin or Kim Jong-un.
+
+**The reality**: the propaganda of democracies is subtler - and more effective - because it presents itself as "free information". Chomsky says it: the system works **all the better for believing itself free**.
+
+### Myth 3: "People are too gullible; it's their fault"
+
+**What they tell us**: if people believe nonsense, it's because they don't think.
+
+**The reality**: it is not gullibility, it is **saturation**. One is bombarded, repeated, framed - and has neither the time, the energy, nor the access to alternative information. Manipulation is not an individual fault: it is an **industry**.
+
+## The strategy: take back the narrative
+
+**1. Identify the filters.** Know who owns, who funds, who supplies the information - and what is absent. The first critical skill is to **notice the silences**.
+
+**2. Democratize the media.** Against concentration: funded, independent public media, cooperative and popular media, an end to the billionaires' monopoly.
+
+**3. Counter-information.** Create, share, support alternative media - like this blog - that say what the filters silence.
+
+**4. Media education.** Learn, from school, to read an article, to spot a framing, to distinguish a fact from an opinion. (The Finnish model, first in the world in disinformation resistance.)
+
+**5. Mobilization, not resignation.** Consent is manufactured in isolation; it is undone in organization. Discuss, debate, organize - that is the only real answer.
+
+The lesson is simple: **what is presented to us as "obvious" is often manufactured.** And a manufacture, once identified, loses its power. Dismantling the consent machine is taking back the capacity to think - and to act.
+
+## Explore in the simulator
+
+The "media" module of our simulator models public, independent, non-market media - against concentration and propaganda. Activate it and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> One does not think freely in a cage. One thinks freely by breaking the bars of framing.
+
+---
+
+**Sources**: Herman & Chomsky, *Manufacturing Consent* (1988, the 5-filter propaganda model) · Chomsky, *Media and Democracy* · *Digital News Report Canada* (2025, Postmedia/Bell/Quebecor concentration) · Postman, *Amusing Ourselves to Death* (1985) · Lippmann, *Public Opinion* (1922, the "manufacture of consent") · Entman, *Framing* (1993) · Finland, media education (disinformation resistance). `,
+  },
 ];
 
 const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(

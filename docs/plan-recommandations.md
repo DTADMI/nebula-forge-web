@@ -13,10 +13,10 @@ Ce document trace les recommandations d'enrichissement du corpus (manques, compl
 | # | Sujet | Note (slug proposé) | Statut |
 |---|---|---|---|
 | 1 | Colonialisme de peuplement / Land Back | `colonialisme-peuplement-terres-volees-land-back-decolonisation` | ✅ |
-| 2 | Impérialisme et guerre | `imperialisme-guerre-militarisme` | ⬜ |
-| 3 | Fascisme / extrême droite | `fascisme-extreme-droite-histoire-resistance` | ⬜ |
-| 4 | Féminisme matérialiste + libération queer | `patriarcat-feminisme-materialiste-liberation-queer` | ⬜ |
-| 5 | Fabrication du consentement (propagande/médias) | `fabrication-consentement-propagande-medias` | ⬜ |
+| 2 | Impérialisme et guerre | `imperialisme-guerre-pillage-domination` | ✅ |
+| 3 | Fascisme / extrême droite | `fascisme-extreme-droite-histoire-resistance` | ✅ |
+| 4 | Genre, patriarcat, division + libération queer | `genre-division-propagande-patriarcat-feminisme-solidarite` | ✅ |
+| 5 | Fabrication du consentement (propagande/médias) | `fabrication-consentement-propagande-medias` | ✅ |
 
 ## B. Compléments
 

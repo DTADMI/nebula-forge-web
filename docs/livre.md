@@ -127,18 +127,19 @@ Chaque partie est autonome, et les notes se croisent par des liens internes. L'o
 
 ## Découpage en volumes (recommandé)
 
-Le livre (40+ notes) gagne à être découpé en **trois volumes**, chacun autonome et cohérent :
+Le livre (45+ notes) gagne à être découpé en **trois volumes**, chacun autonome, engageant, et porteur de solutions d'emblée :
 
-| Volume | Titre | Contenu (parties) | Mouvement |
-|---|---|---|---|
-| **I** | *La machine* | Introduction + Partie I (machine) + Partie II (formatage) | Le diagnostic : comment ça marche et comment ça nous formate |
-| **II** | *La vie* | Partie III (soin) + IV (intime) + V (travail/ville) | Les effets : ce que ça fait à nos vies |
-| **III** | *La sortie* | Partie VI (justice/démocratie) + VII (outil) + VIII (programme) | La stratégie : justice, pouvoir, programme |
+| Volume | Titre | Sous-titre | Contenu (parties) | Mouvement |
+|---|---|---|---|---|
+| **I** | *La machine* | Comment le capital nous vole, nous formate et nous divise | Introduction + I (machine/domination) + II (formatage) | Le diagnostic |
+| **II** | *Nos vies* | Soin, amour, amitié, travail : ce que le marché nous prend | III (soin) + IV (intime) + V (travail/ville) | Les effets sur nos vies |
+| **III** | *La sortie* | Justice, démocratie, programme : reprendre le pouvoir | VI (justice/démocratie) + VII (outil) + VIII (programme) | La stratégie |
 
-Pourquoi trois volumes plutôt qu'un seul bloc :
-- Un volume unique de 40+ chapitres est **illisible** et dilue l'argument.
-- Trois volumes permettent des **lectures autonomes** (on peut lire « La vie » sans « La machine »).
-- Le mouvement en entonnoir (cadrer → démonter → incarner → proposer) devient une **progression éditoriale** claire.
+**Pourquoi trois volumes, et comment chacun reste engageant et porteur de solutions :**
+- Un volume unique de 45+ chapitres est **illisible** et dilue l'argument.
+- **Les stratégies sont filées dans tout le livre** : chaque note se clôt sur une section « stratégie communiste ». Ainsi, aucun volume n'est un pur diagnostic - chacun, dès ses premières notes, esquisse des pistes de solution et donne envie de lire la suite.
+- Chaque volume est **autonome** (on peut lire « Nos vies » sans « La machine »), et chacun **appelle le suivant** : le diagnostic de « La machine » rend « Nos vies » plus sensible ; « Nos vies » rend « La sortie » plus urgente.
+- Les notes à venir (impérialisme, fascisme, genre, fabrication du consentement, et les compléments) s'insèrent dans le volume I (machine/domination) ou II (intime), selon leur thème.
 - Les notes à venir (impérialisme, fascisme, féminisme - voir `docs/plan-recommandations.md`) s'inséreront dans le volume I (« La machine ») ou un volume « La domination » à prévoir.
 
 ---
