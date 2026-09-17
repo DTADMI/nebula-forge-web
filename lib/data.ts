@@ -16135,6 +16135,298 @@ The "nationalization" and "housing" modules of our simulator model public financ
 
 **Sources**: Caisse des Dépôts et Consignations, *Savings Fund Report* (2025, Livret A, loans up to 80 years, 70% of social-housing financing) · Housing Europe, *Optimal Use of Private Finance for Social Housing* (France) · *Wohnfonds Wien* (Vienna's land bank) · *Green Social Housing: Lessons from Vienna* (2025) · *Public Banking in California: Learning from the Bank of North Dakota* (Michigan) · La Presse, *Société d'habitation du Québec: public loans for affordable housing* (2025) · FRAPRU, *Prendre les bons moyens* (pre-budget brief 2026-2027) · *Le financement du logement social en France* (Variances). `,
   },
+
+  {
+    id: "de-marchandiser-services-imposes-etat",
+    title: "Ne pas payer pour obéir : dé-marchandiser les services que l'État impose",
+    titleEn: "Not paying to obey: decommodifying the services the State imposes",
+    excerpt: "Pourquoi faut-il payer un notaire privé pour un acte obligatoire ? Un comptable pour déclarer des impôts que l'État connaît déjà ? Un « marchand agréé » pour un passeport ou une visite médicale ? Voici le principe : on ne devrait jamais payer un intermédiaire pour obéir à l'État.",
+    excerptEn: "Why must you pay a private notary for a mandatory act? An accountant to file taxes the State already knows? An 'accredited merchant' for a passport or a medical visit? Here is the principle: you should never pay an intermediary to obey the State.",
+    date: "2026-11-04",
+    category: "Économie politique",
+    slug: "de-marchandiser-services-imposes-etat",
+    content: `Il y a une injustice silencieuse, et elle est partout : **on nous fait payer pour obéir.** Payer un notaire privé pour un acte que la loi rend obligatoire. Payer un comptable pour déclarer des impôts que l'État connaît déjà. Payer un « marchand agréé » pour un passeport, une visite médicale, une traduction certifiée - des obligations imposées par l'État, confiées à des intermédiaires privés qui en tirent profit. Cette note pose un principe simple, en complément de [notre note sur les communs](/blog/enclosure-communs-vol-revente-legislation) : **une activité imposée par l'État ne devrait jamais être une marchandise.**
+
+## Le principe : ce que l'État impose, l'État le fournit
+
+La règle est limpide, et on peut la formuler en une phrase : **quand l'État oblige quelqu'un à faire quelque chose, il ne peut pas, en même temps, faire payer cette obligation.** Sinon, l'impôt devient double : on paie l'impôt, et l'on paie en plus pour pouvoir le payer.
+
+Quand l'État impose la déclaration d'impôt, il doit la **rendre gratuite et simple** - pas la déléguer à un marché de comptables et de logiciels. Quand il impose un acte notarié, il doit fournir un **notaire public**, pas un monopole privé. Quand il impose une visite médicale aux immigré·e·s, il doit la fournir - pas la confier à des « marchands agréés » qui ouvrent la porte à la corruption.
+
+## Les exemples
+
+**Les impôts : l'arnaque des logiciels et comptables.** Aux États-Unis, des millions de gens paient chaque année un logiciel ou un comptable pour déclarer leurs impôts - alors que l'État détient **déjà** toutes les données (l'employeur, la banque, tout est déclaré). La solution existe depuis des décennies : la **déclaration pré-remplie** - l'État vous envoie votre déclaration déjà remplie, vous n'avez qu'à valider. C'est ce que font la plupart des pays riches. Mais aux États-Unis, l'entreprise Intuit (TurboTax) a dépensé **103 millions de dollars** en lobbying depuis 2003 pour empêcher la gratuité - et a obtenu la fermeture du service gratuit de l'IRS (Direct File) en 2025. Traduction : **une entreprise a acheté le droit de vous faire payer pour obéir.**
+
+**Le notariat : un monopole privé sur une mission publique.** En France comme au Québec, le notaire est un « officier public » - il exerce une **mission de service public**, mais dans le cadre d'une **profession privée** à monopole. Certains actes (immobilier, mariage, succession) sont **obligatoirement** notariés - et le tarif, bien que réglementé, reste élevé. Le « notariat social » propose l'inverse : faire des notaires des **fonctionnaires**, ou créer un **service notarial public** - pour que l'acte obligatoire soit un service, pas un marché.
+
+**Passeports, visites médicales, traductions certifiées.** C'est là que la marchandisation est la plus cynique - et la plus corruptrice. L'État impose (souvent aux immigré·e·s) des démarches - une visite médicale, une traduction assermentée, un « visa » via une agence - puis il **accrédite** des intermédiaires privés pour les accomplir. Ce marché captif (« l'État impose, les marchands agréés encaissent ») est un **nid à corruption** : des agences qui surfacturent, exigent des pots-de-vin, exploitent la détresse administrative.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « Le marché est plus efficace que l'État »
+
+**Ce qu'on nous dit** : le privé fait mieux et moins cher.
+
+**La réalité** : la déclaration pré-remplie est **plus simple et gratuite** - c'est le marché (Intuit) qui l'empêche. L'« efficacité » du privé, ici, est un **argument de lobbyiste**, pas un fait : le privé ajoute un coût (son profit) à une chose que l'État sait déjà faire.
+
+### Mythe 2 : « C'est du protectionnisme, il faut libéraliser »
+
+**Ce qu'on nous dit** : dé-marchandiser, c'est du corporatisme.
+
+**La réalité** : c'est le **contraire**. Le notariat actuel est un **monopole privé** (numerus clausus, charges vendues au prix fort) - c'est lui le corporatisme. Dé-marchandiser, c'est **supprimer le monopole privé** et le remplacer par un service public, ouvert à tous.
+
+### Mythe 3 : « Ça coûterait trop cher à l'État »
+
+**Ce qu'on nous dit** : fournir ces services gratuitement, c'est ruineux.
+
+**La réalité** : l'État possède **déjà** les données et l'infrastructure. Le coût réel, c'est celui que les citoyens paient **en plus** - aux notaires, aux comptables, aux « marchands agréés ». Dé-marchandiser, c'est **supprimer une taxe privée** déguisée en service.
+
+## La stratégie : le droit de ne pas payer pour obéir
+
+**1. La déclaration pré-remplie.** L'État remplit votre déclaration d'impôt (il a les données), vous validez. Gratuit, simple, et fini le marché des comptables et des logiciels.
+
+**2. Le notariat public.** Des notaires **fonctionnaires**, ou un service notarial public - pour que l'acte obligatoire soit un service public, comme la justice devrait l'être. (Voir [notre note sur la justice](/blog/justice-reparatrice-prisons-alternatives-couts-prevention).)
+
+**3. Zéro « marchand agréé » pour les obligations.** Passeports, visites médicales, traductions certifiées : l'État les **fournit directement**, gratuitement ou au coût. Plus d'intermédiaire payant, plus de corruption.
+
+**4. Le principe général.** Une loi simple : **« toute activité rendue obligatoire par l'État est fournie par l'État, gratuitement ou au coût, jamais déléguée à un marché lucratif. »** C'est la fin de la « taxe privée » sur l'obéissance.
+
+**5. La transparence.** Publier les coûts réels de ces services, pour que chacun·e voie ce que le marché lui prend en plus.
+
+La leçon est simple : **l'obéissance à la loi ne devrait jamais être une source de profit.** Quand l'État vous oblige, il vous doit le service - pas un intermédiaire qui vous facture. Dé-marchandiser ces services, c'est supprimer une des plus sournoises des « taxes privées ».
+
+## Explorez dans le simulateur
+
+Le module « services publics » de notre simulateur modélise la gratuité des services imposés. Activez-le et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> Obéir ne devrait jamais avoir un prix.
+
+---
+
+**Sources** : ProPublica, *How the Maker of TurboTax Fought Free, Simple Tax Filing* · OpenSecrets, *Intuit and H&R Block set lobbying records* (103 M$ depuis 2003, Direct File fermé) · OCDE, *Pre-populated Personal Tax Returns* · Loi sur le notariat (Québec) et Code de déontologie des notaires · Autorité de la concurrence, *Avis 25-A-09* (2025, professions réglementées) · *Les notaires et la réforme du statut des professions du droit* (Persée).`,
+    contentEn: `There is a silent injustice, and it is everywhere: **we are made to pay to obey.** Paying a private notary for an act the law makes mandatory. Paying an accountant to file taxes the State already knows. Paying an "accredited merchant" for a passport, a medical visit, a certified translation - obligations imposed by the State, entrusted to private intermediaries who profit from them. This note poses a simple principle, completing [our note on the commons](/blog/enclosure-communs-vol-revente-legislation): **an activity imposed by the State should never be a commodity.**
+
+## The principle: what the State imposes, the State provides
+
+The rule is clear, and it fits in one sentence: **when the State obliges someone to do something, it cannot at the same time charge for that obligation.** Otherwise, the tax becomes double: you pay the tax, and you pay on top for the right to pay it.
+
+When the State imposes a tax return, it must make it **free and simple** - not delegate it to a market of accountants and software. When it imposes a notarized act, it must provide a **public notary**, not a private monopoly. When it imposes a medical visit on immigrants, it must provide it - not entrust it to "accredited merchants" that open the door to corruption.
+
+## The examples
+
+**Taxes: the software and accountant scam.** In the United States, millions pay every year for software or an accountant to file their taxes - while the State **already** holds all the data (the employer, the bank, everything is reported). The solution has existed for decades: the **pre-filled return** - the State sends you your return already filled, you just validate. Most rich countries do this. But in the US, Intuit (TurboTax) spent **$103 million** on lobbying since 2003 to prevent free filing - and got the IRS's free service (Direct File) shut down in 2025. Translation: **a company bought the right to make you pay to obey.**
+
+**The notariat: a private monopoly over a public mission.** In France as in Quebec, the notary is a "public officer" - exercising a **public-service mission**, but within a **private profession** with a monopoly. Some acts (real estate, marriage, succession) are **mandatorily** notarized - and the fee, though regulated, remains high. The "social notariat" proposes the opposite: make notaries **civil servants**, or create a **public notarial service** - so the mandatory act is a service, not a market.
+
+**Passports, medical visits, certified translations.** This is where commodification is most cynical - and most corrupting. The State imposes (often on immigrants) procedures - a medical visit, a sworn translation, a "visa" via an agency - then it **accredits** private intermediaries to perform them. This captive market ("the State imposes, accredited merchants cash in") is a **breeding ground for corruption**: agencies that overcharge, demand bribes, exploit administrative distress.
+
+## What they tell us / The reality
+
+### Myth 1: "The market is more efficient than the State"
+
+**What they tell us**: the private sector does it better and cheaper.
+
+**The reality**: the pre-filled return is **simpler and free** - it is the market (Intuit) that blocks it. The private sector's "efficiency" here is a **lobbyist's argument**, not a fact: the private sector adds a cost (its profit) to something the State already knows how to do.
+
+### Myth 2: "It's protectionism, we must liberalize"
+
+**What they tell us**: decommodifying is corporatism.
+
+**The reality**: it is the **opposite**. The current notariat is a **private monopoly** (numerus clausus, offices sold at high prices) - that is the corporatism. Decommodifying is **removing the private monopoly** and replacing it with a public service, open to all.
+
+### Myth 3: "It would cost the State too much"
+
+**What they tell us**: providing these services free is ruinous.
+
+**The reality**: the State **already** holds the data and the infrastructure. The real cost is what citizens pay **on top** - to notaries, accountants, "accredited merchants". Decommodifying is **removing a private tax** disguised as a service.
+
+## The strategy: the right not to pay to obey
+
+**1. The pre-filled return.** The State fills your tax return (it has the data), you validate. Free, simple, and the end of the accountant-and-software market.
+
+**2. The public notariat.** Civil-servant notaries, or a public notarial service - so the mandatory act is a public service, as justice should be. (See [our note on justice](/blog/justice-reparatrice-prisons-alternatives-couts-prevention).)
+
+**3. Zero "accredited merchant" for obligations.** Passports, medical visits, certified translations: the State **provides them directly**, free or at cost. No more paying intermediary, no more corruption.
+
+**4. The general principle.** A simple law: **"any activity made mandatory by the State is provided by the State, free or at cost, never delegated to a lucrative market."** It is the end of the "private tax" on obedience.
+
+**5. Transparency.** Publish the real costs of these services, so everyone sees what the market takes from them on top.
+
+The lesson is simple: **obedience to the law should never be a source of profit.** When the State obliges you, it owes you the service - not an intermediary that bills you. Decommodifying these services is removing one of the most insidious "private taxes".
+
+## Explore in the simulator
+
+The "public services" module of our simulator models free state-imposed services. Activate it and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> Obeying should never have a price.
+
+---
+
+**Sources**: ProPublica, *How the Maker of TurboTax Fought Free, Simple Tax Filing* · OpenSecrets, *Intuit and H&R Block set lobbying records* ($103M since 2003, Direct File shut) · OECD, *Pre-populated Personal Tax Returns* · Loi sur le notariat (Quebec) and notarial deontology code · Competition Authority, *Opinion 25-A-09* (2025, regulated professions) · *Les notaires et la réforme du statut des professions du droit* (Persée).`,
+  },
+
+  {
+    id: "nationalisation-sol-terre-publique",
+    title: "La terre reste publique : la nationalisation du sol, et ce qu'elle changerait",
+    titleEn: "The land stays public: land nationalization, and what it would change",
+    excerpt: "À Singapour, l'État possède 90 % du sol, et le loue. Le bâtiment peut être à vous ; la terre, elle, appartient à tous. Voici la nationalisation du sol - la séparation de la terre et du bâtiment - ses causes, ses modèles (CLT, bail, Henry George), et ce qu'elle changerait pour le logement.",
+    excerptEn: "In Singapore, the State owns 90% of the land, and leases it. The building can be yours; the land belongs to everyone. Here is land nationalization - the separation of land and building - its causes, its models (CLT, leasehold, Henry George), and what it would change for housing.",
+    date: "2026-11-05",
+    category: "Économie politique",
+    slug: "nationalisation-sol-terre-publique",
+    content: `À Singapour, l'État possède **90 % du sol** - et le loue pour 99 ans. À Vienne, une banque foncière publique achète les terrains pour les sortir de la spéculation. Et partout dans le monde, des **fiducies foncières communautaires** (Community Land Trust) séparent la **terre** (collective) du **bâtiment** (privé). C'est le principe de la **nationalisation du sol** : la terre reste à tous, même si la maison est à vous. Cette note l'explique, en complément de [notre note sur les communs](/blog/enclosure-communs-vol-revente-legislation) et [notre note sur la banque du logement](/blog/banque-publique-logement-social-financement).
+
+## Le principe : séparer la terre du bâtiment
+
+L'idée est simple, et elle est ancienne : **la terre n'appartient à personne, ou elle appartient à tous.** Ce qui est à vous, c'est le **bâtiment** - la maison que vous avez construite, ou achetée. Mais le **sol** sur lequel elle est posée est un **commun** : il n'a pas été « produit » par quiconque, et sa valeur ne vient pas de son propriétaire, mais de la **communauté** (la localisation, les infrastructures, les services, le voisinage).
+
+Le philosophe Henry George l'a formulé en 1879 dans *Progrès et pauvreté* : la **valeur du sol** est une « rente » créée par la collectivité - elle devrait donc **revenir à la collectivité**, pas à un propriétaire qui n'a rien fait pour la créer. C'est le fondement de la nationalisation du sol.
+
+## Les modèles, à travers le monde
+
+**La fiducie foncière communautaire (CLT).** Une organisation **sans but lucratif** (ou publique) possède la **terre**, et la **loue** à long terme (99 ans) aux résident·e·s, qui possèdent leur **bâtiment**. En séparant la terre du bâtiment, la fiducie **sort la terre du marché** : le prix du sol ne peut plus spéculer, et quand la valeur monte (grâce à la collectivité), c'est la collectivité qui la capte - pas un spéculateur. Ce modèle, né du mouvement des droits civiques américains, essaime dans le monde.
+
+**Singapour et Hong Kong.** L'État y possède l'essentiel du sol et le **loue** (bail emphytéotique). La « rente foncière » ainsi captée a **financé** le développement, le logement public (HDB à Singapour), les infrastructures. La leçon : la propriété publique du sol n'a pas freiné la prospérité - elle l'a **fondée**.
+
+**Vienne (Wohnfonds).** La banque foncière publique achète les terrains **avant** la spéculation, les contrôle, et les cède en bail - pour que la ville garde la main sur son sol (voir [notre note sur la banque du logement](/blog/banque-publique-logement-social-financement)).
+
+## Ce que ça changerait pour le logement
+
+- **La fin de la spéculation foncière.** Si le sol ne s'achète pas, il ne se spécule pas. La hausse des prix du foncier - le moteur de la crise du logement - s'arrête.
+- **Le logement redevient abordable.** Le prix d'une maison, c'est le coût du **bâtiment**, pas la rente du **sol**. Sans la rente, le logement coûte ce qu'il coûte à construire.
+- **La collectivité capte la valeur.** Quand un quartier s'améliore (grâce aux investissements publics), c'est la **collectivité** qui en profite - pas les propriétaires du sol. C'est le principe de la « capture de la valeur foncière ».
+- **Le droit au logement, enfin.** Quand la terre est commune, le logement cesse d'être un placement pour devenir un **droit**.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « Le droit de propriété est sacré »
+
+**Ce qu'on nous dit** : nationaliser le sol, c'est confisquer.
+
+**La réalité** : la nationalisation du sol ne touche **pas** au bâtiment - vous gardez votre maison. Elle ne confisque que la **rente du sol**, c'est-à-dire une valeur que vous n'avez **pas créée** (elle vient de la collectivité). Et la transition peut être **progressive** : achat à l'amiable, pas expropriation brutale.
+
+### Mythe 2 : « Ça va tuer l'investissement et la construction »
+
+**Ce qu'on nous dit** : sans propriété du sol, plus personne ne construira.
+
+**La réalité** : Singapour et Hong Kong - où l'État possède le sol - sont parmi les économies les plus dynamiques du monde. On peut **construire et posséder** le bâtiment sans posséder le sol. C'est le modèle du **bail**, vieux comme le droit.
+
+### Mythe 3 : « C'est trop radical, irréaliste »
+
+**Ce qu'on nous dit** : nationaliser le sol, c'est une révolution.
+
+**La réalité** : les **fiducies foncières communautaires** sont un outil **incremental et éprouvé**, déjà présent dans des centaines de villes. On peut commencer petit : une fiducie foncière municipale, une banque foncière (comme Vienne), et l'étendre progressivement. La révolution, c'est le marché actuel qui la rend nécessaire.
+
+### Mythe 4 : « C'est injuste pour ceux qui ont acheté »
+
+**Ce qu'on nous dit** : ceux qui ont payé leur terrain seraient spoliés.
+
+**La réalité** : la transition peut se faire par **rachat** (compensation), pas par confiscation. Et l'injustice actuelle est inverse : le propriétaire d'un terrain s'enrichit de la **rente créée par la collectivité**, sans rien faire. Rendre cette rente à la collectivité, c'est **rétablir** la justice, pas la rompre.
+
+## La stratégie : rendre le sol au peuple
+
+**1. La fiducie foncière communautaire.** Créer (ou soutenir) des fiducies qui achètent la terre et la **sortent du marché**, en la louant à long terme. (Le modèle CLT.)
+
+**2. La banque foncière publique.** Un fonds public qui **achète les terrains** avant la spéculation, comme le Wohnfonds de Vienne (voir [notre note sur la banque du logement](/blog/banque-publique-logement-social-financement)).
+
+**3. Le bail, généralisé.** Pour tout nouveau logement social ou abordable : la terre reste publique, le bâtiment est privé, par un **bail de 99 ans**.
+
+**4. La taxe sur la valeur foncière.** En attendant la nationalisation complète, taxer lourdement la **valeur du sol** (pas le bâtiment) - pour capter la rente et décourager la spéculation. (L'impôt georgiste.)
+
+**5. La transition progressive.** Rachat à l'amiable, pas expropriation brutale. La terre revient au peuple **au fil du temps**, sans spolier.
+
+La leçon est simple : **la terre n'a pas été créée par personne, et sa valeur est créée par tous. Elle devrait donc appartenir à tous.** La nationalisation du sol n'est pas une utopie : c'est ce que Singapour, Hong Kong, Vienne et des centaines de fiducies foncières font déjà. La généraliser, c'est s'attaquer à la **racine** de la crise du logement - la spéculation sur un bien qui, par nature, est commun.
+
+## Explorez dans le simulateur
+
+Le module « nationalisation » et « logement » de notre simulateur modélise la propriété publique du sol. Activez-les et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> La terre n'est à personne. Elle est à toutes et tous.
+
+---
+
+**Sources** : Henry George, *Progrès et pauvreté* (1879, la rente foncière) · *Community Land Trust* (progress.org) · *Economic Development and the Distribution of Land Rents in Singapore* (1996) · *Myths and Realities of Public Land Leasing* (Lincoln Institute of Land Policy) · *Land value capture in Hong Kong and Singapore* · *Wohnfonds Wien* (banque foncière) · *Green Social Housing: Lessons from Vienna* (2025).`,
+    contentEn: `In Singapore, the State owns **90% of the land** - and leases it for 99 years. In Vienna, a public land bank buys land to take it out of speculation. And around the world, **community land trusts** (CLTs) separate the **land** (collective) from the **building** (private). This is the principle of **land nationalization**: the land stays everyone's, even if the house is yours. This note explains it, completing [our note on the commons](/blog/enclosure-communs-vol-revente-legislation) and [our note on the housing bank](/blog/banque-publique-logement-social-financement).
+
+## The principle: separate the land from the building
+
+The idea is simple, and it is old: **land belongs to no one, or it belongs to everyone.** What is yours is the **building** - the house you built or bought. But the **soil** it sits on is a **common**: it was not "produced" by anyone, and its value comes not from its owner, but from the **community** (location, infrastructure, services, the neighbourhood).
+
+Philosopher Henry George formulated it in 1879 in *Progress and Poverty*: the **value of land** is a "rent" created by the collectivity - it should therefore **return to the collectivity**, not to an owner who did nothing to create it. That is the foundation of land nationalization.
+
+## The models, worldwide
+
+**The community land trust (CLT).** A **non-profit** (or public) organization owns the **land**, and **leases** it long-term (99 years) to residents, who own their **building**. By separating land from building, the trust **takes the land out of the market**: the price of soil can no longer speculate, and when value rises (thanks to the community), the community captures it - not a speculator. This model, born of the American civil-rights movement, is spreading worldwide.
+
+**Singapore and Hong Kong.** The State owns most of the land and **leases** it (emphyteutic lease). The "land rent" thus captured **funded** development, public housing (the HDB in Singapore), infrastructure. The lesson: public land ownership did not hinder prosperity - it **founded** it.
+
+**Vienna (Wohnfonds).** The public land bank buys land **before** speculation, controls it, and leases it - so the city keeps control of its soil (see [our note on the housing bank](/blog/banque-publique-logement-social-financement)).
+
+## What it would change for housing
+
+- **The end of land speculation.** If soil cannot be bought, it cannot be speculated. The rise of land prices - the engine of the housing crisis - stops.
+- **Housing becomes affordable again.** The price of a house is the cost of the **building**, not the rent of the **soil**. Without the rent, housing costs what it costs to build.
+- **The community captures the value.** When a neighbourhood improves (thanks to public investment), it is the **community** that benefits - not the landowners. This is the principle of "land value capture".
+- **The right to housing, at last.** When land is common, housing ceases to be an investment and becomes a **right**.
+
+## What they tell us / The reality
+
+### Myth 1: "Property rights are sacred"
+
+**What they tell us**: nationalizing land is confiscation.
+
+**The reality**: land nationalization does **not** touch the building - you keep your house. It only confiscates the **land rent**, that is, a value you did **not create** (it comes from the community). And the transition can be **gradual**: amicable purchase, not brutal expropriation.
+
+### Myth 2: "It will kill investment and construction"
+
+**What they tell us**: without land ownership, no one will build.
+
+**The reality**: Singapore and Hong Kong - where the State owns the land - are among the world's most dynamic economies. One can **build and own** the building without owning the soil. It is the **leasehold** model, as old as law itself.
+
+### Myth 3: "It's too radical, unrealistic"
+
+**What they tell us**: nationalizing land is a revolution.
+
+**The reality**: **community land trusts** are an **incremental, proven** tool, already present in hundreds of cities. One can start small: a municipal land trust, a land bank (like Vienna), and extend gradually. The revolution is what the current market makes necessary.
+
+### Myth 4: "It's unfair to those who bought"
+
+**What they tell us**: those who paid for their land would be despoiled.
+
+**The reality**: the transition can be done by **buyback** (compensation), not confiscation. And the current injustice is the reverse: the landowner grows rich from the **rent created by the community**, doing nothing. Returning this rent to the community **restores** justice, not breaks it.
+
+## The strategy: give the land back to the people
+
+**1. The community land trust.** Create (or support) trusts that buy land and **take it out of the market**, leasing it long-term. (The CLT model.)
+
+**2. The public land bank.** A public fund that **buys land** before speculation, like Vienna's Wohnfonds (see [our note on the housing bank](/blog/banque-publique-logement-social-financement)).
+
+**3. Generalized leasehold.** For every new social or affordable home: the land stays public, the building is private, through a **99-year lease**.
+
+**4. The land value tax.** While waiting for full nationalization, heavily tax the **value of the land** (not the building) - to capture the rent and discourage speculation. (The Georgist tax.)
+
+**5. Gradual transition.** Amicable buyback, not brutal expropriation. The land returns to the people **over time**, without despoiling anyone.
+
+The lesson is simple: **land was created by no one, and its value is created by all. It should therefore belong to all.** Land nationalization is not a utopia: it is what Singapore, Hong Kong, Vienna, and hundreds of land trusts already do. Generalizing it is attacking the **root** of the housing crisis - speculation on a good that is, by nature, common.
+
+## Explore in the simulator
+
+The "nationalization" and "housing" modules of our simulator model public ownership of land. Activate them and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> Land belongs to no one. It belongs to everyone.
+
+---
+
+**Sources**: Henry George, *Progress and Poverty* (1879, land rent) · *Community Land Trust* (progress.org) · *Economic Development and the Distribution of Land Rents in Singapore* (1996) · *Myths and Realities of Public Land Leasing* (Lincoln Institute of Land Policy) · *Land value capture in Hong Kong and Singapore* · *Wohnfonds Wien* (land bank) · *Green Social Housing: Lessons from Vienna* (2025).`,
+  },
 ];
 
 const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(
