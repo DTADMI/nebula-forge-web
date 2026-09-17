@@ -1,0 +1,62 @@
+---
+id: elections-municipales-montreal-2021
+order: 24
+title: "Montréal 2021 : Plante, Coderre, Holness - trois programmes, trois Montréal"
+titleEn: "Montreal 2021: Plante, Coderre, Holness - three platforms, three Montreals"
+excerpt: "Au scrutin municipal du 7 novembre 2021, trois visions s'affrontaient
+  pour Montréal : la ville de 15 minutes de Projet Montréal, le pragmatisme
+  d'Ensemble Montréal, et le bilinguisme de Mouvement Montréal. Que proposait
+  chaque programme pour votre quartier et votre facture de taxes ?"
+excerptEn: "At the November 7, 2021 municipal vote, three visions clashed for
+  Montreal: Projet Montreal's 15-minute city, Ensemble Montreal's pragmatism,
+  and Mouvement Montreal's bilingualism. What did each platform propose for your
+  neighbourhood and your tax bill?"
+category: Urbanisme & Société
+date: 2026-09-16
+status: published
+slug: elections-municipales-montreal-2021-programmes
+---
+
+Les élections municipales sont celles qui touchent le plus votre quotidien - la neige déblayée, le bus qui passe, le parc au coin de la rue, la taxe foncière - et pourtant, ce sont celles dont on parle le moins. Replongeons dans le scrutin du 7 novembre 2021, où trois programmes dessinaient trois Montréal différents.
+
+Ce texte est une analyse engagée, qui assume un point de vue de gauche. Mais chaque engagement est sourcé, et notre simulateur vous permet de rejouer ce scrutin avec votre propre situation.
+
+## 1. Trois visions, trois Montréal
+
+- **Projet Montréal (Valérie Plante)** : la continuité de la mairesse sortante - 60 000 logements abordables, la ville de 15 minutes, le Réseau Express Vélo (REV), et des hausses de taxes limitées à l'inflation.
+- **Ensemble Montréal (Denis Coderre)** : le retour du « pragmatisme » - 50 000 logements dont 10 000 abordables, l'achèvement des chantiers, la lutte contre la violence armée, et une « Silicon Valley verte » dans l'Est.
+- **Mouvement Montréal (Balarama Holness)** : la rupture symbolique - Montréal officiellement bilingue, la réaffectation du budget policier vers la prévention, et une ville multiculturelle.
+
+## 2. Ce que ça changeait pour vous
+
+### La taxe foncière : le nerf de la guerre
+
+C'est la ligne directe entre la mairie et votre portefeuille. **Projet Montréal** promettait de limiter les hausses à l'inflation ; **Ensemble Montréal** misait sur la prudence budgétaire. Pour un propriétaire, l'écart se chiffre en dizaines de dollars par année - modeste, mais symbolique.
+
+### Le logement : 60 000 contre 50 000
+
+Les deux grands partis se battaient sur les chiffres : 60 000 logements abordables (Plante) contre 50 000 dont 10 000 abordables (Coderre). Derrière la comptabilité, une vraie différence : Projet Montréal insistait sur l'**abordabilité** (logement vraiment moins cher), Ensemble Montréal sur le **volume** (construire vite, dont du marché).
+
+### La mobilité : vélo contre voiture
+
+C'est peut-être la ligne de fracture la plus visible au quotidien. **Projet Montréal** poussait le REV et le transport collectif - un gain pour les ménages sans voiture. **Ensemble Montréal** promettait d'achever les chantiers et de favoriser le covoiturage et les parcs-o-bus - un gain pour les automobilistes. Deux philosophies, deux clientèles.
+
+### La sécurité et la langue
+
+**Ensemble Montréal** faisait de la violence armée sa priorité, avec un volet policier renforcé. **Mouvement Montréal** proposait l'inverse : réduire le budget du SPVM pour financer la prévention et les services communautaires. Et il était le seul à vouloir un **statut bilingue officiel** pour Montréal, soumis à référendum.
+
+## 3. Notre simulateur : rejouez 2021
+
+Nous avons construit un simulateur où vous entrez votre situation (revenu, propriétaire ou locataire, voitures, quartier) et où chaque programme municipal de 2021 affiche son impact estimé.
+
+👉 **[Rejouer le simulateur municipal](/simulateur-municipal)**
+
+🧠 Chaque concept clé (contrôle des loyers, logement social, alternatives à la police, transport collectif, etc.) est défini - signification, histoire, mythes débunkés et exemples de solutions socialistes - dans notre [glossaire](/glossaire).
+
+La leçon du municipal est humble : la plupart des impacts sont **qualitatifs** - la qualité d'un quartier, le sentiment de sécurité, la langue de votre ville. Un budget municipal ne change pas votre fiche d'impôt fédérale, mais il change la rue où vous marchez chaque matin.
+
+> La mairie ne décide pas de votre salaire. Elle décide de la ville que vous traversez pour aller le gagner.
+
+---
+
+**Sources** : Projet Montréal (Plateforme électorale 2021) · La Presse (250 engagements de Plante) · La Presse (Coderre, 50 000 logements) · Journal Métro (programme de Coderre) · Mouvement Montréal (annonce du bilinguisme) · CBC (engagements de Holness).

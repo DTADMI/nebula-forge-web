@@ -228,6 +228,8 @@ const en: Translations = {
     privacy: "Privacy Policy",
     terms: "Terms of Service",
     cookies: "Cookie Policy",
+    support: "Support us",
+    supportHint: "Help fund independent, ad-free content.",
     copyright: "\u00a9 {year} Nebula Forge Digital Studio. All rights reserved.",
   },
 

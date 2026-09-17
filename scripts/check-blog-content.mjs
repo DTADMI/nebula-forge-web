@@ -1,81 +1,22 @@
 #!/usr/bin/env node
+// Blog content guard - validates the source of truth (content/blog/*.md).
+// Runs before lint, typecheck, tests and build (see .githooks/pre-commit).
 
 import fs from "node:fs";
 import path from "node:path";
+import { parse } from "yaml";
+import { generateBlogPostsTs } from "./build-blog-data.mjs";
 
-const dataPath = path.resolve("lib/data.ts");
-const source = fs.readFileSync(dataPath, "utf8");
-const start = source.indexOf("const BLOG_POSTS: BlogPost[] = [");
-const end = source.indexOf("const BLOG_POSTS_BY_SLUG", start);
+const CONTENT_DIR = path.resolve("content/blog");
 
-if (start < 0 || end < 0) {
-  console.error("Blog content guard: BLOG_POSTS range was not found.");
-  process.exit(1);
-}
-
-function collectObjects(input) {
-  const objects = [];
-  let depth = 0;
-  let objectStart = -1;
-  let inTemplate = false;
-  let inString = false;
-  let escaped = false;
-
-  for (let i = start; i < end; i += 1) {
-    const char = input[i];
-    if (inTemplate) {
-      if (escaped) escaped = false;
-      else if (char === "\\") escaped = true;
-      else if (char === "`") inTemplate = false;
-      continue;
-    }
-    if (inString) {
-      if (escaped) escaped = false;
-      else if (char === "\\") escaped = true;
-      else if (char === inString) inString = false;
-      continue;
-    }
-    if (char === "`" ) {
-      inTemplate = true;
-      continue;
-    }
-    if (char === "\"" || char === "'") {
-      inString = char;
-      continue;
-    }
-    if (char === "{") {
-      if (depth === 0) objectStart = i;
-      depth += 1;
-    } else if (char === "}") {
-      depth -= 1;
-      if (depth === 0 && objectStart >= 0) {
-        objects.push(input.slice(objectStart, i + 1));
-        objectStart = -1;
-      }
-    }
-  }
-  return objects;
-}
-
-function readProperty(object, property) {
-  const marker = `${property}:`;
-  const markerIndex = object.indexOf(marker);
-  if (markerIndex < 0) return "";
-  const templateStart = object.indexOf("`", markerIndex + marker.length);
-  if (templateStart < 0) return "";
-  let escaped = false;
-  for (let i = templateStart + 1; i < object.length; i += 1) {
-    const char = object[i];
-    if (escaped) escaped = false;
-    else if (char === "\\") escaped = true;
-    else if (char === "`") return object.slice(templateStart + 1, i);
-  }
-  return "";
-}
-
-function readQuotedProperty(object, property) {
-  const match = object.match(new RegExp(`${property}:\\s*["']([^"']*)["']`));
-  return match?.[1] ?? "";
+function parseFrontmatter(text) {
+  if (!text.startsWith("---")) return { frontmatter: {}, body: text };
+  const end = text.indexOf("\n---", 3);
+  if (end < 0) return { frontmatter: {}, body: text };
+  const fmText = text.slice(3, end).trim();
+  const body = text.slice(end + 4).replace(/^\n/, "");
+  const frontmatter = fmText ? parse(fmText) : {};
+  return { frontmatter, body };
 }
 
 function wordCount(text) {
@@ -103,25 +44,39 @@ function sourceFooter(text) {
   return match?.[1]?.trim() ?? "";
 }
 
+const files = fs
+  .readdirSync(CONTENT_DIR)
+  .filter((f) => f.endsWith(".md") && !f.endsWith(".en.md"))
+  .sort();
+
 const failures = [];
 const formats = new Map();
-const objects = collectObjects(source);
+let checked = 0;
 
-for (const [index, object] of objects.entries()) {
-  const id = readQuotedProperty(object, "id") || `entry-${index + 1}`;
-  const slug = readQuotedProperty(object, "slug");
-  const title = readQuotedProperty(object, "title");
-  const content = readProperty(object, "content");
-  const contentEn = readProperty(object, "contentEn");
+for (const file of files) {
+  const base = file.replace(/\.md$/, "");
+  const frRaw = fs.readFileSync(path.join(CONTENT_DIR, file), "utf8");
+  const enPath = path.join(CONTENT_DIR, `${base}.en.md`);
+  const enRaw = fs.existsSync(enPath) ? fs.readFileSync(enPath, "utf8") : "";
+
+  const { frontmatter, body } = parseFrontmatter(frRaw);
+  const { body: enBody } = parseFrontmatter(enRaw);
+
+  const id = frontmatter.id ?? base;
+  const slug = frontmatter.slug ?? base;
+  const title = frontmatter.title ?? "";
+  const content = body;
+  const contentEn = enBody;
   const words = wordCount(content);
   const headings = headingCount(content);
   const comparison = /\b(?:comparaison?|élections?|elections?|partis?|programmes?|platforms?)\b/mu.test(`${slug} ${title}`.toLowerCase());
   const simulator = /simulateur|simulator/mu.test(`${slug} ${title}`.toLowerCase());
   const format = simulator ? "simulator" : comparison && hasTable(content) ? "comparison" : words >= 1800 || headings >= 6 ? "long-form" : headings >= 2 ? "structured" : "brief";
   formats.set(format, (formats.get(format) ?? 0) + 1);
+  checked += 1;
 
   if (!content.trim()) failures.push(`${id}: missing French content`);
-  if (!contentEn.trim()) failures.push(`${id}: missing English content`);
+  if (!contentEn.trim()) failures.push(`${id}: missing English content (${base}.en.md)`);
   if (!/\*\*Sources\*\*/iu.test(content)) failures.push(`${id}: missing French Sources footer`);
   if (!/\*\*Sources\*\*/iu.test(contentEn)) failures.push(`${id}: missing English Sources footer`);
   if (sourceFooter(content).length < 40) failures.push(`${id}: French Sources footer is too short to identify evidence`);
@@ -133,8 +88,20 @@ for (const [index, object] of objects.entries()) {
   if (/^\s*\|/mu.test(content) && !hasTable(content)) failures.push(`${id}: table-like content has no valid Markdown header separator`);
 }
 
-console.log(`Blog content guard: ${objects.length} entries checked.`);
+console.log(`Blog content guard: ${checked} entries checked.`);
 console.log(`Format routing: ${[...formats.entries()].map(([format, count]) => `${format}=${count}`).join(", ")}`);
+
+// Verify the committed generated file is in sync with the markdown source.
+const { output: expected, failures: genFailures } = generateBlogPostsTs();
+const generatedPath = path.resolve("lib/blog-posts.generated.ts");
+const committed = fs.existsSync(generatedPath) ? fs.readFileSync(generatedPath, "utf8") : "";
+if (genFailures.length > 0) {
+  for (const failure of genFailures) failures.push(`generation: ${failure}`);
+}
+if (committed !== expected) {
+  failures.push("lib/blog-posts.generated.ts is out of sync with content/blog/*.md - run: pnpm build:blog");
+}
+
 if (failures.length > 0) {
   console.error(`Blog content guard failed with ${failures.length} issue(s):`);
   for (const failure of failures) console.error(`- ${failure}`);

@@ -197,6 +197,8 @@ export interface FooterTranslations {
   privacy: string;
   terms: string;
   cookies: string;
+  support: string;
+  supportHint: string;
   copyright: string;
 }
 

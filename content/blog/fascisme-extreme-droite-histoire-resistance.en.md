@@ -1,0 +1,75 @@
+When we think of "fascism", we think of the 1930s: Mussolini, Hitler, the blackshirts, the camps. We tell ourselves it was "an era". But fascism is not a relic: it is a **response**, always available, of capital facing a rising left. And it is coming back - in new clothes, with the same mechanisms.
+
+This note answers the commitment of our [editorial position](/blog/position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial), which holds anti-fascism as a direct consequence of our analysis. It says what fascism is, how it rises, and how we fight it.
+
+## What fascism is
+
+Fascism is not just a "dictatorship". It is a precise form of counter-revolution. Marxism understood it early: when capital feels threatened - by strikes, revolts, the rise of the left - it does not hesitate to **abandon democracy** to save profit. Fascism is capitalism **dropping the mask**: it replaces debate with force, class with "race", solidarity with hatred.
+
+The writer Umberto Eco, who grew up under Mussolini, drew up the list of the traits of "eternal fascism" (*Ur-Fascism*, 1995). Fourteen characteristics, of which the most decisive are: the **cult of tradition** ("it was better before"), the **rejection of modernity** and critical thought, **machismo** (contempt for women and weakness), **fear of difference** (the foreigner, the "deviant"), the **obsession with conspiracy** ("we are being invaded", "we are being replaced"), and above all: the conviction that **"the people" are betrayed by the elites**, and that a **leader** is needed to save them.
+
+Add one decisive ingredient: fascism **always designates an enemy**. The immigrant, the Jew, the Muslim, the trans person, the "woke" - whatever. What matters is the hatred that binds.
+
+## How it rises: the recipe in five steps
+
+Fascism does not "emerge". It rises, according to a proven recipe:
+
+1. **The crisis.** An economic crisis (or a fabricated one) that destabilizes: unemployment, inflation, austerity. People are afraid, and fear seeks a culprit.
+2. **The scapegoat.** An enemy is designated: "it's the fault of immigrants", "of the elites", "of minorities". Legitimate anger (against exploitation) is **redirected** toward a false target.
+3. **Fear of the other.** The threat is exaggerated, "invasions" and "replacements" are invented. Fear binds faster than hope.
+4. **Contempt for democracy.** "Parliament is corrupt", "elections are useless". The ground is prepared for the strongman.
+5. **The seizure of power.** Once in power, the counter-powers (justice, press, unions) are destroyed, and dictatorship is installed - often by "legal" means.
+
+This is not science fiction: it is history, from Italy in 1922, Germany in 1933, and it is the trajectory of today's far right - from Trump to Bolsonaro, from Modi to Milei.
+
+## What they tell us / The reality
+
+### Myth 1: "Fascism died in 1945"
+
+**What they tell us**: we defeated fascism, it is the past.
+
+**The reality**: fascism is a **permanent tendency** of capitalism in crisis, not a dated event. It is reborn each time the left rises and capital panics. The 1930s are not a parenthesis: they are a **manual**.
+
+### Myth 2: "It's the people's legitimate anger against the elites"
+
+**What they tell us**: far-right voters are angry people, legitimately, against a system that abandons them.
+
+**The reality**: the anger is **real and legitimate** - but fascism **betrays** it. It takes the anger against exploitation and redirects it against the scapegoat. Fascism does not fight the elites: it **serves** them, diverting the people's anger away from their real exploiters.
+
+### Myth 3: "Both extremes are the same" (far left = far right)
+
+**What they tell us**: there are "extremes" on both sides, equally dangerous.
+
+**The reality**: it is a **false equivalence** that benefits fascism. The far right preaches exclusion, hatred, the crushing of minorities. The radical left preaches equality, solidarity, an end to exploitation. Confusing them whitewashes fascism and criminalizes resistance.
+
+### Myth 4: "Fascism is street violence; we are respectable"
+
+**What they tell us**: the "institutional" far right is different from violent neo-Nazis.
+
+**The reality**: it is a **division of labour**. "Respectable" far-right parties prepare the ideological ground (normalized hatred), and violent groups execute (intimidation, terror). They are two arms of the same body.
+
+## The anti-fascist strategy
+
+**1. Name it.** Call fascism by its name, refuse the euphemisms ("populism", "national right"). Naming is already fighting.
+
+**2. Attack the causes.** Fascism thrives on crisis, fear, abandonment. Housing, wages, care, security: depriving fascism of its soil is depriving it of its strength.
+
+**3. Never abandon the scapegoat.** Defend immigrants, minorities, trans people, Muslims - always, unconditionally. Anti-fascism is a **commitment**, not a posture.
+
+**4. Unity of the left.** Fascism wins when the left divides. The unity of popular forces - on the basis of equality and solidarity - is the only answer.
+
+**5. The broad front, not sterile violence.** Anti-fascism is not violence for its own sake: it is **mass mobilization** - unions, associations, neighbourhoods, popular media - that makes fascism a minority.
+
+The lesson of history is clear: **fascism is not fought when it is in power. It is fought when it rises.** And it is fought first by attacking the causes - the crisis, the fear, the exploitation - that give it its soldiers. Anti-fascism is anti-capitalism, begun in time.
+
+## Explore in the simulator
+
+Our simulator models the redistribution that deprives fascism of its soil: lifetime wage, guaranteed housing, public services. Activate these levers and see what a society becomes that is no longer afraid.
+
+👉 **[Open the simulator](/simulator)**
+
+> You don't beat fascism by aping it. You beat it by taking away its fear.
+
+---
+
+**Sources**: Eco, *Ur-Fascism* (1995, 14 traits of "eternal fascism") · Lenin, on fascism as capital's reaction · Gramsci, *Prison Notebooks* (hegemony) · Trotsky, *The Struggle Against Fascism* · Guérin, *Fascism and Big Business* (1936) · Paxton, *The Anatomy of Fascism* (2004) · Mason, *Clear Bright Future* (2019, the contemporary far right) · Stanley, *How Fascism Works* (2018).

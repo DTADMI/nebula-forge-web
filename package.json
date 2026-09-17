@@ -22,9 +22,10 @@
     "test:e2e": "playwright test",
     "test:e2e:ui": "playwright test --ui",
     "check:blog": "node scripts/check-blog-content.mjs",
+    "build:blog": "node scripts/build-blog-data.mjs",
     "test:all": "pnpm lint && pnpm typecheck && pnpm test && pnpm test:e2e",
-    "check": "pnpm check:blog && pnpm lint && pnpm typecheck && pnpm test && pnpm build",
-    "run-all-checks": "pnpm check:blog && pnpm lint && pnpm typecheck && pnpm test && pnpm build"
+    "check": "pnpm build:blog && pnpm check:blog && pnpm lint && pnpm typecheck && pnpm test && pnpm build",
+    "run-all-checks": "pnpm build:blog && pnpm check:blog && pnpm lint && pnpm typecheck && pnpm test && pnpm build"
   },
   "prettier": {
     "semi": true,
