@@ -103,6 +103,14 @@ Writing quality includes the page shape. Choose the layout from `nebula-forge-we
 
 The NFW article renderer derives reading time, heading anchors, a table of contents, long-form treatment, responsive table overflow, and image loading from the Markdown. Authors still need to write the headings, sources, alt text, and explanatory captions correctly.
 
+### Spacing contract
+
+- Keep one idea per paragraph; do not insert extra blank Markdown lines to create visual spacing.
+- Use `##` for a new major idea and `###` for a subsection. A heading must introduce the paragraph that follows it, never stand alone at the bottom of a column.
+- The renderer owns spacing: body `1rem` on narrow screens / `1.0625rem` on larger screens, line-height `1.68-1.7`, paragraph separation `1.25rem`, `h2` spacing `3.25rem / 1rem`, and `h3` spacing `2.25rem / 0.75rem` before/after.
+- Do not solve a dense page by adding images, bolding every sentence, or shrinking the font. Split the idea, add a meaningful heading, list, quote, or table.
+- The desktop reading grid must use flexible tracks so the sidebar and the measured reading column fit within the viewport. Validate at 320 px and at a desktop width with browser tests.
+
 ## Evidence, tables, graphs, and illustrations
 
 Separate three layers in every note: **evidence** (what a source establishes), **interpretation** (the inference drawn from it), and **editorial position** (the political conclusion). Do not present a heuristic such as ABT, a narrative device, or a cognitive theory as a universal law. Social, psychological, and anthropological findings are situated and probabilistic; name the population, context, date, uncertainty, and limits when they matter.

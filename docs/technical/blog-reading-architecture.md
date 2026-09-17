@@ -70,9 +70,23 @@ Le sommaire n'est pas une décoration. Il permet au lecteur de mesurer la longue
 
 Le texte est aligné à gauche, jamais justifié. Une ligne trop longue rend le passage à la ligne suivante difficile ; une ligne trop courte crée un rythme haché. Le site vise environ 66 caractères par ligne et reste sous la limite de 80 caractères recommandée par WCAG 2.2 pour les blocs de texte.
 
-L'interligne doit rester entre 1,5 et 1,65 pour le corps du texte. Les paragraphes doivent être séparés par un espace suffisamment grand pour que leur frontière soit perceptible. Les tailles utilisent des unités relatives ou fluides afin que le lecteur puisse agrandir le texte jusqu'à 200 %.
+Le corps du texte utilise une taille de `1rem` sur petit écran et `1.0625rem` au-delà, avec un interligne de `1.68` à `1.7`. Chaque paragraphe porte une seule idée et reçoit `1.25rem` de séparation ; il ne faut pas ajouter des lignes vides artificielles dans le Markdown pour simuler cet espace. Les titres annoncent une idée, restent solidaires du paragraphe qui suit et reçoivent `3.25rem` avant / `1rem` après pour un `h2`, puis `2.25rem` avant / `0.75rem` après pour un `h3`.
+
+Ces valeurs sont des repères de lecture, pas une décoration : elles créent une hiérarchie visible sans transformer chaque phrase en bloc isolé. Le format court conserve ces valeurs ; le format structuré et le long format utilisent la même densité afin que le lecteur ne doive pas réapprendre la page. Les tailles utilisent des unités relatives ou fluides afin que le lecteur puisse agrandir le texte jusqu'à 200 %.
 
 Les tableaux ne doivent pas être compressés jusqu'à devenir illisibles. Sur un petit écran, le tableau conserve sa largeur utile et devient défilable horizontalement. Les couleurs ne sont jamais l'unique moyen de distinguer deux données : les en-têtes et les libellés restent présents.
+
+### Contrat visuel par format
+
+| Format | Quand l'utiliser | Structure minimale | Densité et repères |
+|---|---|---|---|
+| `brief` | Une idée, moins de 1 200 mots et peu de sections | Ouverture, 1 à 2 blocs, conclusion | Une colonne, pas de sommaire latéral, paragraphes courts |
+| `structured` | Analyse intermédiaire avec au moins 2 sections | Ouverture, `##` explicites, conclusion | Sommaire au-dessus du texte, une idée par paragraphe |
+| `comparison` | Options ou programmes comparés | Critères, tableau court ou listes, interprétation | Tableau défilable dans sa propre zone, conclusion après les données |
+| `long-form` | Au moins 1 800 mots ou 6 sections | Fil directeur, sections autonomes, rappels, conclusion | Sommaire supérieur et latéral, mêmes marges de texte |
+| `simulator` | Article qui explique un outil interactif | Problème, méthode, limites, lecture des résultats | L'explication précède l'outil ; aucune donnée importante ne repose sur l'interface seule |
+
+Le routage est calculé dans `lib/blog-reading.ts`. La grille de bureau réserve une colonne latérale seulement dans les formats longs ou comparatifs et réduit toujours la colonne de lecture pour tenir dans le conteneur disponible. Une règle CSS ne doit jamais additionner une largeur fixe de `66ch` à une colonne latérale fixe sans `minmax(0, 1fr)`.
 
 ## Vérification avant publication
 
