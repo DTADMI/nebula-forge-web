@@ -22,7 +22,7 @@ const BLOG_POSTS: BlogPost[] = [
     excerpt: "Nous présentons notre studio de création numérique et la vision de notre portfolio multi-projets.",
     excerptEn: "Introducing our digital studio and the vision behind our multi-project portfolio.",
     date: "2026-05-01",
-    category: "Announcements",
+    category: "Annonces",
     slug: "welcome-to-nebula-forge",
     content: `Chaque produit que nous bâtissons commence par la même question : à quoi ressemblerait le monde si les logiciels étaient conçus pour la joie, la découverte et la communauté - et non pour l'addiction, le FOMO et l'extraction ?
 
@@ -68,7 +68,7 @@ Follow our journey as we bring these projects to life.`,
     excerpt: "Le top 1% détient 24% de la richesse au Canada. Et si on changeait les règles fiscales ? Explorez notre simulateur interactif basé sur les données réelles de 2026.",
     excerptEn: "The top 1% holds 24% of Canada's wealth. What if we changed the tax rules? Explore our interactive simulator built on real 2026 data.",
     date: "2026-08-26",
-    category: "Économie",
+    category: "Économie politique",
     slug: "simulateur-redistribution-quebec-canada-2026",
     content: `Le Canada est l'un des pays les plus riches du monde. Pourtant, le **top 1%** (~169 000 familles détenant au moins 7,8 M$ de richesse) possède **24% de la richesse totale**. Les 40% les moins nantis se partagent **3%**. Et l'écart se creuse.
 
@@ -182,7 +182,7 @@ Adjust the parameters, compare scenarios, and form your own view. The data is th
     excerpt: "Le simulateur de redistribution passe en v4. Spectre communisme 0-100, 13 services publics nationalisables, immigration, exploitation des travailleurs, agriculture, écologie, souveraineté numérique, médias, justice réparatrice, et plus.",
     excerptEn: "The redistribution simulator moves to v4. A 0-100 communism spectrum, 13 nationalizable public services, immigration, worker exploitation, agriculture, ecology, digital sovereignty, media, restorative justice, and more.",
     date: "2026-07-22",
-    category: "Économie",
+    category: "Économie politique",
     slug: "simulateur-v4-redistribution-quebec-canada",
     content: `Notre simulateur de redistribution économique passe en **version 4** — une refonte majeure qui transforme un outil fiscal en un véritable **laboratoire de politiques publiques interactif**.
 
@@ -933,7 +933,7 @@ And rights are not begged for in a food bank with a Loblaws logo on the door. Th
     excerpt: "25 000 logements vacants à Montréal, 70% de hausse des loyers en 10 ans. Démontons les mythes qui paralysent le débat sur le logement.",
     excerptEn: "25 000 vacant homes in Montreal, rents up 70% in 10 years. Let us dismantle the myths that paralyze the housing debate.",
     date: "2026-09-03",
-    category: "Économie",
+    category: "Économie politique",
     slug: "mythes-logement-abordable-montreal",
     content: `> « Le logement est un droit humain, pas une marchandise. » — Leilani Farha, Rapporteuse spéciale de l'ONU
 
@@ -10851,6 +10851,364 @@ Our simulator models most of these levers: lifetime wage, wealth tax, nationaliz
 ---
 
 **This program synthesizes the blog's notes**: housing, city, public services, health, care, education, food, ecology, work, democracy, justice, funding. Each measure points to its detailed note (links above). The stance remains the same: truthful and objective on the facts, explicitly Marxist, materialist, anti-imperialist, and decolonial. `,
+  },
+
+  {
+    id: "mythe-nature-humaine-egoisme-cooperation-altruisme",
+    title: "L'homme est un loup pour l'homme ? Démonter le mythe de la nature humaine égoïste",
+    titleEn: "Is man a wolf to man? Dismantling the myth of selfish human nature",
+    excerpt: "Six garçons naufragés ont survécu 15 mois en coopérant - l'inverse de Sa Majesté des mouches. Kropotkine, De Waal, Solnit, Graeber & Wengrow : la science a démonté le mythe de l'humain égoïste. Voici pourquoi ce mythe est une arme politique, et comment la désarmer.",
+    excerptEn: "Six shipwrecked boys survived 15 months by cooperating - the opposite of Lord of the Flies. Kropotkin, De Waal, Solnit, Graeber & Wengrow: science has dismantled the myth of selfish human nature. Here is why this myth is a political weapon, and how to disarm it.",
+    date: "2026-10-02",
+    category: "Philosophie politique",
+    slug: "mythe-nature-humaine-egoisme-cooperation-altruisme",
+    content: `En 1965, six garçons tongiens font naufrage et échouent sur une île déserte du Pacifique. Ils y survivront **quinze mois**. Loin du chaos décrit par *Sa Majesté des mouches* de William Golding - où des enfants abandonnés sombrent dans la sauvagerie - ces six garçons ont **coopéré** : ils ont cultivé, monté des tours de garde, soigné un camarade à la jambe cassée, et survécu **ensemble**. L'histoire vraie dit l'inverse de la fiction.
+
+Ce n'est pas une anecdote. C'est la preuve, parmi des centaines, que le mythe le plus utile au capitalisme - « l'homme est un loup pour l'homme » - est **faux**. Cette note le démonte, pièce par pièce. Elle prolonge notre [archéologie du possible](/blog/avant-capitalisme-archeologie-du-possible-economie-morale) : la nature humaine n'est pas ce qu'on vous a dit.
+
+## Le mythe : l'égoïsme comme nature
+
+Depuis Hobbes (« l'homme est un loup pour l'homme »), une idée domine l'Occident : l'être humain serait, au fond, **égoïste, calculateur et compétitif**. La civilisation ne serait qu'un mince **vernis** posé sur une bête ; retirez l'ordre, et vous retrouvez la guerre de tous contre tous. Cette idée a un nom, chez les biologistes : la « **théorie du vernis** ».
+
+Elle s'est déclinée en mille formes : le darwinisme social (la « lutte pour la vie » transposée à la société), le « gène égoïste » de Richard Dawkins (tout n'est que compétition génétique), la « tragédie des communs » de Garrett Hardin (l'humain détruirait forcément ce qui est partagé). Et elle a une fonction politique précise : **si l'humain est égoïste par nature, alors le marché - la compétition, l'accumulation, la privatisation - est l'ordre naturel, et toute tentative de coopération ou de partage est une utopie contre nature.**
+
+C'est exactement pour cela qu'il faut la démonter. Car elle est fausse - et la science le sait depuis longtemps.
+
+## La contre-preuve : la coopération est aussi naturelle que la compétition
+
+Dès 1902, le géographe et anarchiste russe **Pierre Kropotkine** publie *L'Entraide, un facteur de l'évolution*. Son argument : dans la nature, la survie ne favorise pas seulement la compétition, mais aussi - et surtout - l'**entraide**. Les espèces qui coopèrent (les meutes, les colonies, les sociétés) prospèrent ; celles qui ne font que se battre disparaissent. Kropotkine ne niait pas la compétition : il montrait qu'elle n'est **qu'une moitié** de l'histoire, et pas la plus décisive.
+
+Un siècle plus tard, le primatologue **Frans de Waal** a pulvérisé la « théorie du vernis ». Ses travaux sur les bonobos et les grands singes montrent que l'**empathie n'est pas un vernis culturel** : elle est biologique, inscrite dans notre lignée animale. Les singes se consolent, se réconcilient, s'entraident. La morale, disait déjà Darwin, est le prolongement naturel des « instincts sociaux » - pas une mince couche qui les masque.
+
+Et les crises le confirment. La sociologue **Rebecca Solnit** a documenté ce qui se passe lors des catastrophes : les gens ne sombrent pas dans le chaos, ils **s'organisent**. Ouragan Katrina, 11 septembre, incendies - partout, on observe ce que Solnit appelle un « paradis construit en enfer » : une explosion d'**altruisme** et de solidarité spontanée. La panique égoïste, elle, est le mythe - pas la coopération.
+
+## La vraie leçon : l'humain est flexible, pas fixé
+
+Ici, il faut être précis, et honnête. Il ne s'agit pas de remplacer un mythe par son contraire - « l'humain est égoïste » par « l'humain est un ange ». Ce serait aussi faux.
+
+L'anthropologue **David Graeber** et l'archéologue **David Wengrow**, dans *Au commencement était...* (2021), ont montré que la question elle-même est **mal posée**. Demander « l'humain est-il bon ou mauvais ? », disent-ils, a autant de sens que de demander « l'humain est-il fondamentalement gros ou mince ? ». Les chasseurs-cueilleurs de la préhistoire n'étaient ni les « brutes » de Hobbes, ni les « bons sauvages » de Rousseau : ils étaient **divers**, changeant de forme d'organisation selon les saisons, les lieux et les choix politiques - parfois égalitaires, parfois hiérarchiques, parfois les deux, tour à tour.
+
+La vraie leçon est donc plus profonde : **il n'y a pas de nature humaine fixe.** Il y a une **plasticité** - une capacité à coopérer OU à compéter, à partager OU à accaparer, selon les **institutions** qui nous entourent. L'humain est l'animal qui se construit lui-même par ses arrangements sociaux. C'est précisément ce qui fait de l'organisation politique une question **décisive** : ce n'est pas la nature qui décide si nous coopérons - c'est la société que nous bâtissons.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « L'homme est un loup pour l'homme »
+
+**Ce qu'on nous dit** : sans État fort, ce serait la guerre de tous contre tous (Hobbes).
+
+**La réalité** : la coopération est au moins aussi fondamentale que la compétition. Kropotkine, De Waal, et l'éthologie moderne le confirment : l'entraide est un **facteur d'évolution**, pas une exception. Les six garçons de l'île, sans État ni police, ont coopéré pendant quinze mois.
+
+### Mythe 2 : « La civilisation est un vernis sur la bête »
+
+**Ce qu'on nous dit** : retirez l'ordre social, et la sauvagerie ressort.
+
+**La réalité** : la « théorie du vernis » est réfutée. L'empathie et la morale sont **biologiques** - continues avec la socialité des autres animaux (Darwin, De Waal). Le vernis, c'est plutôt la **compétition imposée** par des institutions qui la fabriquent.
+
+### Mythe 3 : « Le gène égoïste » (tout n'est que compétition)
+
+**Ce qu'on nous dit** : la sélection naturelle récompense l'égoïsme.
+
+**La réalité** : la sélection récompense **aussi** la coopération - le soin parental, les alliances, la réciprocité. Dawkins lui-même a précisé que « égoïste » était une métaphore, pas une description de l'humain. La coopération est une stratégie évolutive victorieuse.
+
+### Mythe 4 : « La tragédie des communs » (l'humain détruit ce qui est partagé)
+
+**Ce qu'on nous dit** : un bien commun sera forcément surexploité.
+
+**La réalité** : Elinor Ostrom (Nobel 2009) a documenté des **milliers** de communs gérés durablement par la coopération pendant des siècles. Hardin décrivait un « pâturage ouvert » qui n'a jamais existé. (Voir [notre note sur les communs](/blog/enclosure-communs-vol-revente-legislation).)
+
+## Pourquoi ce mythe est politique
+
+Le mythe de l'égoïsme naturel n'est pas une erreur innocente. C'est une **arme idéologique**.
+
+Si l'humain est égoïste, alors la compétition, l'accumulation et la privatisation sont « naturelles » - et la coopération, le partage, le commun sont des « utopies ». Si l'humain est coopératif, alors c'est l'inverse : c'est le marché, qui force la compétition, qui est l'aberration - et la coopération, la norme dont on nous a éloigné·e·s.
+
+C'est exactement pourquoi ce mythe est martelé partout : dans les manuels d'économie (l'*homo oeconomicus*), dans les fictions (*Sa Majesté des mouches*), dans les discours politiques (« on ne change pas la nature humaine »). Il sert à rendre l'ordre existant **incontestable**. Le démonter, c'est rouvrir la possibilité.
+
+## La stratégie : bâtir des institutions qui font coopérer
+
+Puisque l'humain est **plastique**, la question n'est pas « quelle est notre nature ? » mais « **quelles institutions voulons-nous ?** ».
+
+**1. Contre l'égoïsme institué → la coopération instituée.** Des institutions qui récompensent l'entraide (mutuelles, coopératives, communs), pas la compétition (marché, classements, concurrence).
+
+**2. Contre la peur fabriquée → la sécurité.** La coopération fleurit quand on n'a pas peur de manquer. Le salaire à vie (CSGU), le logement garanti, les soins universels : les conditions matérielles de la solidarité.
+
+**3. Contre la « tragédie des communs » → les communs réels.** Là où Ostrom a montré que ça marche, rendre la gestion des ressources aux communautés.
+
+**4. Contre la propagande du mythe → la contre-hégémonie.** Dire, documenter, prouver que la coopération est naturelle - c'est ce que fait cette note, et c'est un acte politique.
+
+**5. Contre le fatalisme → l'espoir fondé sur la preuve.** Bregman a raison sur un point : un monde meilleur n'est pas « contre la nature humaine ». Il est **avec** elle. C'est le monde actuel qui la contredit.
+
+La leçon est simple : **« l'homme est un loup pour l'homme » n'est pas une vérité scientifique - c'est une excuse.** Les humains coopèrent depuis des centaines de milliers d'années. Ce qui est contre nature, ce n'est pas l'entraide. C'est un système qui force la compétition et l'appelle « nature humaine ».
+
+## Explorez dans le simulateur
+
+Le module CSGU (salaire à vie), la nationalisation et le budget participatif, dans notre simulateur, modélisent une société qui fait le pari de la coopération. Activez-les et observez ce que devient une humanité qu'on cesse de forcer à se battre.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> On ne « change » pas la nature humaine. On choisit les institutions qui la révèlent.
+
+---
+
+**Sources** : Bregman, *Humankind: A Hopeful History* (2020) et *Utopia for Realists* (2017) · Bregman, *The real Lord of the Flies* (The Guardian, 2020) · Graeber & Wengrow, *Au commencement était...* (The Dawn of Everything, 2021) · Kropotkine, *L'Entraide, un facteur de l'évolution* (1902) · De Waal, *Primates et philosophes* (Tanner Lectures, 2005) · Solnit, *A Paradise Built in Hell* (2009, altruisme de catastrophe) · Ostrom, *Governing the Commons* (1990) · Hardin, *The Tragedy of the Commons* (1968) · Dawkins, *Le Gène égoïste* (1976) · Hobbes, *Léviathan* (1651) · Rousseau, *Discours sur l'origine de l'inégalité* (1755). `,
+    contentEn: `In 1965, six Tongan boys were shipwrecked and stranded on a deserted Pacific island. They survived there **fifteen months**. Far from the chaos described by William Golding's *Lord of the Flies* - where abandoned children sink into savagery - these six boys **cooperated**: they farmed, set up guard duty, nursed a companion with a broken leg, and survived **together**. The true story says the opposite of the fiction.
+
+This is not an anecdote. It is proof, among hundreds, that the myth most useful to capitalism - "man is a wolf to man" - is **false**. This note dismantles it, piece by piece. It extends our [archaeology of the possible](/blog/avant-capitalisme-archeologie-du-possible-economie-morale): human nature is not what you were told.
+
+## The myth: selfishness as nature
+
+Since Hobbes ("man is a wolf to man"), one idea has dominated the West: the human being is, at bottom, **selfish, calculating, and competitive**. Civilization would be a thin **veneer** over a beast; remove order, and you get the war of all against all. This idea has a name among biologists: the "**veneer theory**".
+
+It has taken a thousand forms: social Darwinism (the "struggle for life" transposed to society), Richard Dawkins' "selfish gene" (all is genetic competition), Garrett Hardin's "tragedy of the commons" (humans would inevitably destroy what is shared). And it has a precise political function: **if humans are selfish by nature, then the market - competition, accumulation, privatization - is the natural order, and any attempt at cooperation or sharing is a utopia against nature.**
+
+That is exactly why it must be dismantled. Because it is false - and science has known it for a long time.
+
+## The counter-evidence: cooperation is as natural as competition
+
+As early as 1902, the Russian geographer and anarchist **Peter Kropotkin** published *Mutual Aid: A Factor of Evolution*. His argument: in nature, survival does not only favour competition, but also - and above all - **mutual aid**. Species that cooperate (packs, colonies, societies) thrive; those that only fight disappear. Kropotkin did not deny competition: he showed it is only **half** of the story, and not the most decisive half.
+
+A century later, primatologist **Frans de Waal** pulverized the "veneer theory". His work on bonobos and great apes shows that **empathy is not a cultural veneer**: it is biological, inscribed in our animal lineage. Apes console each other, reconcile, help each other. Morality, Darwin already said, is the natural extension of the "social instincts" - not a thin layer masking them.
+
+And crises confirm it. Sociologist **Rebecca Solnit** documented what happens during disasters: people do not sink into chaos, they **organize**. Hurricane Katrina, September 11, fires - everywhere, one observes what Solnit calls a "paradise built in hell": an explosion of **altruism** and spontaneous solidarity. Selfish panic is the myth - not cooperation.
+
+## The real lesson: humans are flexible, not fixed
+
+Here we must be precise, and honest. The point is not to replace one myth with its opposite - "humans are selfish" with "humans are angels". That would be just as false.
+
+Anthropologist **David Graeber** and archaeologist **David Wengrow**, in *The Dawn of Everything* (2021), showed that the question itself is **badly posed**. Asking "are humans good or evil?", they say, makes as much sense as asking "are humans fundamentally fat or thin?". Prehistoric hunter-gatherers were neither Hobbes' "brutes" nor Rousseau's "noble savages": they were **diverse**, changing forms of organization with the seasons, the places, and their political choices - sometimes egalitarian, sometimes hierarchical, sometimes both, in turn.
+
+The real lesson is therefore deeper: **there is no fixed human nature.** There is a **plasticity** - a capacity to cooperate OR compete, to share OR hoard, depending on the **institutions** around us. Humans are the animal that builds itself through its social arrangements. That is precisely what makes political organization a **decisive** question: nature does not decide whether we cooperate - the society we build does.
+
+## What they tell us / The reality
+
+### Myth 1: "Man is a wolf to man"
+
+**What they tell us**: without a strong State, it would be the war of all against all (Hobbes).
+
+**The reality**: cooperation is at least as fundamental as competition. Kropotkin, De Waal, and modern ethology confirm it: mutual aid is a **factor of evolution**, not an exception. The six boys on the island, without State or police, cooperated for fifteen months.
+
+### Myth 2: "Civilization is a veneer over the beast"
+
+**What they tell us**: remove social order, and savagery resurfaces.
+
+**The reality**: the "veneer theory" is refuted. Empathy and morality are **biological** - continuous with the sociality of other animals (Darwin, De Waal). The veneer is rather the **imposed competition** of institutions that manufacture it.
+
+### Myth 3: "The selfish gene" (everything is competition)
+
+**What they tell us**: natural selection rewards selfishness.
+
+**The reality**: selection **also** rewards cooperation - parental care, alliances, reciprocity. Dawkins himself clarified that "selfish" was a metaphor, not a description of humans. Cooperation is a winning evolutionary strategy.
+
+### Myth 4: "The tragedy of the commons" (humans destroy what is shared)
+
+**What they tell us**: a common good will inevitably be overexploited.
+
+**The reality**: Elinor Ostrom (Nobel 2009) documented **thousands** of commons sustainably managed through cooperation for centuries. Hardin described an "open pasture" that never existed. (See [our note on the commons](/blog/enclosure-communs-vol-revente-legislation).)
+
+## Why this myth is political
+
+The myth of natural selfishness is not an innocent error. It is an **ideological weapon**.
+
+If humans are selfish, then competition, accumulation, and privatization are "natural" - and cooperation, sharing, the common are "utopias". If humans are cooperative, then the reverse is true: it is the market, which forces competition, that is the aberration - and cooperation, the norm from which we have been alienated.
+
+That is exactly why this myth is hammered everywhere: in economics textbooks (the *homo oeconomicus*), in fiction (*Lord of the Flies*), in political discourse ("you can't change human nature"). It serves to make the existing order **uncontestable**. Dismantling it reopens possibility.
+
+## The strategy: build institutions that make people cooperate
+
+Since humans are **plastic**, the question is not "what is our nature?" but "**what institutions do we want?**".
+
+**1. Against instituted selfishness -> instituted cooperation.** Institutions that reward mutual aid (mutuals, cooperatives, commons), not competition (market, rankings, rivalry).
+
+**2. Against manufactured fear -> security.** Cooperation flourishes when one is not afraid of lacking. A lifetime wage (CSGU), guaranteed housing, universal care: the material conditions of solidarity.
+
+**3. Against the "tragedy of the commons" -> real commons.** Where Ostrom showed it works, return resource management to communities.
+
+**4. Against the myth's propaganda -> counter-hegemony.** Say, document, prove that cooperation is natural - that is what this note does, and it is a political act.
+
+**5. Against fatalism -> hope grounded in proof.** Bregman is right on one point: a better world is not "against human nature". It is **with** it. It is the current world that contradicts it.
+
+The lesson is simple: **"man is a wolf to man" is not a scientific truth - it is an excuse.** Humans have cooperated for hundreds of thousands of years. What is against nature is not mutual aid. It is a system that forces competition and calls it "human nature".
+
+## Explore in the simulator
+
+The CSGU (lifetime wage) module, nationalization, and participatory budgeting, in our simulator, model a society that bets on cooperation. Activate them and see what a humanity becomes that is no longer forced to fight.
+
+👉 **[Open the simulator](/simulator)**
+
+> You don't "change" human nature. You choose the institutions that reveal it.
+
+---
+
+**Sources**: Bregman, *Humankind: A Hopeful History* (2020) and *Utopia for Realists* (2017) · Bregman, *The real Lord of the Flies* (The Guardian, 2020) · Graeber & Wengrow, *The Dawn of Everything* (2021) · Kropotkin, *Mutual Aid: A Factor of Evolution* (1902) · De Waal, *Primates and Philosophers* (Tanner Lectures, 2005) · Solnit, *A Paradise Built in Hell* (2009, disaster altruism) · Ostrom, *Governing the Commons* (1990) · Hardin, *The Tragedy of the Commons* (1968) · Dawkins, *The Selfish Gene* (1976) · Hobbes, *Leviathan* (1651) · Rousseau, *Discourse on the Origin of Inequality* (1755). `,
+  },
+
+  {
+    id: "colonialisme-peuplement-terres-volees-land-back-decolonisation",
+    title: "La colonie qu'on ne voit pas : colonialisme de peuplement, terres volées, et le combat pour le « Land Back »",
+    titleEn: "The colony we don't see: settler colonialism, stolen land, and the fight for 'Land Back'",
+    excerpt: "Montréal est bâtie sur le territoire non cédé des Kanien'kehá:ka. Pensionnats, Rafle des années 1960, femmes disparues : le Canada est une colonie de peuplement, et le vol de la terre n'est « pas un événement, mais une structure ». Voici les mythes à démonter, et le combat du « Land Back ».",
+    excerptEn: "Montreal is built on the unceded territory of the Kanien'kehá:ka. Residential schools, the Sixties Scoop, missing women: Canada is a settler colony, and the theft of land is 'not an event, but a structure'. Here are the myths to dismantle, and the 'Land Back' struggle.",
+    date: "2026-10-03",
+    category: "Philosophie politique",
+    slug: "colonialisme-peuplement-terres-volees-land-back-decolonisation",
+    content: `Ce blog se dit **décolonial**. Mais qu'est-ce que ça veut dire, concrètement, ici - au Québec, au Canada, sur des terres qui n'ont jamais été cédées ? Montréal est bâtie sur le territoire non cédé des **Kanien'kehá:ka (Mohawk)**. Le Canada n'est pas un pays « fondé » par des pionniers : c'est une **colonie de peuplement**, édifiée sur le vol de la terre et l'élimination de ses habitant·e·s originel·le·s. Cette note - la première d'une série sur la domination - nomme cette réalité, démonte ses mythes, et expose le combat pour la terre et la souveraineté.
+
+Elle prolonge notre note sur [la clôture des communs](/blog/enclosure-communs-vol-revente-legislation) : le colonialisme de peuplement est la forme la plus aboutie de l'« accumulation par dépossession ».
+
+## Ce qu'est le colonialisme de peuplement
+
+Il faut distinguer. Le colonialisme **classique** exploite un territoire et sa main-d'œuvre (l'Inde britannique, le Congo belge). Le colonialisme de **peuplement** est différent, et plus radical : il ne veut pas exploiter le territoire, il veut **le remplacer**. Son but n'est pas d'extraire, mais de **s'installer** - et donc de **faire disparaître** celles et ceux qui y étaient.
+
+L'anthropologue Patrick Wolfe l'a résumé en une phrase devenue célèbre : l'invasion coloniale de peuplement n'est « **pas un événement, mais une structure** ». Ce n'est pas un moment du passé : c'est un système qui dure, tant que la terre est occupée et que les peuples originels sont dépossédés.
+
+Au Canada, cette structure a un nom et des outils : la **Proclamation royale de 1763** (qui reconnaissait des droits aux Premières Nations, souvent violés), la **Loi sur les Indiens** (1876, qui a mis les peuples autochtones sous tutelle), les **traités** (souvent arrachés ou non respectés), et surtout - l'arme la plus brutale - les **pensionnats**.
+
+## Les pensionnats : l'élimination par l'éducation
+
+De 1831 à 1996, environ **150 000 enfants autochtones** ont été arraché·e·s à leurs familles et enfermé·e·s dans des pensionnats dirigés par les Églises et financés par l'État. Le but, énoncé ouvertement, était de « **tuer l'Indien dans l'enfant** » : interdire les langues, détruire les cultures, couper les liens. Des milliers d'enfants y sont mort·e·s - de maladie, de mauvais traitements, de négligence. La Commission de vérité et réconciliation (2015) a employé un mot précis : **génocide culturel**.
+
+Après les pensionnats, la **Rafle des années 1960** : des dizaines de milliers d'enfants autochtones enlevé·e·s et adopté·e·s par des familles non autochtones. Puis les **femmes et filles autochtones assassinées ou disparues** (une enquête nationale, 2019, a qualifié la situation de génocide). Le colonialisme de peuplement ne s'est jamais arrêté : il a changé de méthode.
+
+## Les résistances : Oka, Wet'suwet'en, et le « Land Back »
+
+Mais l'histoire n'est pas qu'une dépossession. Elle est aussi une **résistance continue**.
+
+- **La crise d'Oka (1990)** : les Kanien'kehá:ka de Kanehsatà:ke se sont opposé·e·s à l'extension d'un terrain de golf sur leurs terres et un cimetière ancestral. Le siège de 78 jours a révélé au monde que la « paix » coloniale n'était qu'un silence imposé.
+- **Wet'suwet'en (2020)** : les chef·fe·s héréditaires wet'suwet'en ont bloqué un gazoduc (Coastal GasLink) traversant leur territoire non cédé. Le mouvement a fait écho au monde entier, et a réaffirmé un principe : **les terres n'ont pas été cédées**.
+- **Le « Land Back »** : un mouvement qui ne demande pas des excuses, mais la **restitution de la terre** - et, avec elle, la souveraineté, l'autonomie, la possibilité de vivre selon ses propres lois. « Land Back » n'est pas une métaphore : c'est un programme.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « C'était des terres vides » (terra nullius)
+
+**Ce qu'on nous dit** : les colons ont trouvé un continent « inhabité », « sauvage », « à civiliser ».
+
+**La réalité** : les Amériques étaient **densément peuplées**, par des centaines de nations aux cultures, langues et systèmes politiques propres - dont la Confédération haudenosaunee (iroquoise), qui a inspiré les penseurs de la démocratie moderne. La doctrine de la « terra nullius » (terre sans maître) était une **fiction juridique** inventée pour justifier le vol.
+
+### Mythe 2 : « C'est du passé, il faut passer à autre chose »
+
+**Ce qu'on nous dit** : le colonialisme, c'est l'histoire ancienne ; aujourd'hui, il y a la « réconciliation ».
+
+**La réalité** : le colonialisme de peuplement est une **structure**, pas un événement. Tant que la terre est occupée, les ressources extraites, et les peuples dépossédés, il dure. La « réconciliation » sans restitution de la terre est un mot, pas une décolonisation.
+
+### Mythe 3 : « Les Autochtones sont bien traités, ils ont des droits »
+
+**Ce qu'on nous dit** : le Canada reconnaît des droits, finance des programmes, s'excuse.
+
+**La réalité** : les peuples autochtones subissent toujours les pires indicateurs - eau potable non potable dans des dizaines de communautés, surreprésentation carcérale et dans la protection de l'enfance, espérance de vie plus courte. La reconnaissance **symbolique** (des excuses, des statues) sans reconnaissance **matérielle** (la terre, les ressources, l'autonomie) est ce que le philosophe déné Glen Coulthard appelle le piège de la « politique de la reconnaissance » : on vous reconnaît pour mieux vous nier.
+
+### Mythe 4 : « La décolonisation, c'est une métaphore »
+
+**Ce qu'on nous dit** : « décoloniser » les esprits, les savoirs, les institutions - une question d'idées.
+
+**La réalité** : les chercheuses Eve Tuck et K. Wayne Yang l'ont écrit sèchement : « **la décolonisation n'est pas une métaphore** ». Décoloniser, ce n'est pas « repenser ses biais ». C'est **rendre la terre**. C'est matériel, ou ce n'est rien. Tout le reste - la reconnaissance, la sensibilisation - peut devenir une manière de **ne pas** rendre la terre.
+
+## Ce que le communisme doit en faire
+
+Un programme **matérialiste et décolonial** ne peut pas traiter la question autochtone comme un « dossier » parmi d'autres. C'est la question **fondatrice** : on ne peut pas construire une société juste sur une terre volée.
+
+**1. La terre d'abord.** Soutenir le « Land Back » : la restitution des territoires, la reconnaissance des **traités** (et leur respect réel), la fin de l'extraction sur les terres non cédées.
+
+**2. La souveraineté, pas la reconnaissance.** Coulthard a raison : ce que demandent les peuples autochtones, ce n'est pas d'être « reconnus » par l'État colonial - c'est l'**autodétermination**. Le communisme doit être l'allié de cette souveraineté, pas son tuteur.
+
+**3. L'eau, la terre, les ressources : des droits, pas des concessions.** Les projets d'extraction (gazoducs, mines, barrages) qui violent les territoires autochtones doivent s'arrêter - pas « consulter » puis continuer.
+
+**4. La vérité, et la réparation.** Les pensionnats, la Rafle, les femmes disparues : la vérité doit être dite, et la réparation doit être **matérielle** - pas symbolique.
+
+**5. Décoloniser l'organisation elle-même.** Un mouvement qui se dit décolonial doit être dirigé **avec** les peuples autochtones, pas « pour » eux. La solidarité, pas le paternalisme.
+
+La leçon est brutale et nécessaire : **il n'y a pas de « nous » collectif au Canada qui ne repose pas sur un vol.** Le reconnaître, ce n'est pas se flageller - c'est commencer à réparer. Et la première réparation, c'est la terre.
+
+## Explorez dans le simulateur
+
+Notre simulateur modélise la nationalisation des ressources et la restitution des terres : ce que devient une économie qui rend aux peuples autochtones ce qui leur a été pris. Activez ces leviers et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> On ne « réconcilie » pas avec des excuses. On réconcilie en rendant la terre.
+
+---
+
+**Sources** : Wolfe, *Settler Colonialism and the Transformation of Anthropology* (1999, « une structure, pas un événement ») · Commission de vérité et réconciliation du Canada, *Rapport final* (2015, « génocide culturel », pensionnats, ~150 000 enfants) · Enquête nationale sur les femmes et filles autochtones disparues et assassinées (2019) · Coulthard, *Peau rouge, masques blancs* (2014, politique de la reconnaissance) · Fanon, *Les Damnés de la terre* (1961) · Tuck & Yang, *Decolonization is not a metaphor* (2012) · Simpson, *Danser sur le dos de notre tortue* (2011) · Crise d'Oka (1990) · Résistance Wet'suwet'en (2020) · Loi sur les Indiens (1876) · Proclamation royale (1763). `,
+    contentEn: `This blog calls itself **decolonial**. But what does that mean, concretely, here - in Quebec, in Canada, on land that was never ceded? Montreal is built on the unceded territory of the **Kanien'kehá:ka (Mohawk)**. Canada is not a country "founded" by pioneers: it is a **settler colony**, built on the theft of land and the elimination of its original inhabitants. This note - the first in a series on domination - names this reality, dismantles its myths, and lays out the struggle for land and sovereignty.
+
+It extends our note on [the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation): settler colonialism is the most accomplished form of "accumulation by dispossession".
+
+## What settler colonialism is
+
+We must distinguish. **Classic** colonialism exploits a territory and its labour (British India, Belgian Congo). **Settler** colonialism is different, and more radical: it does not want to exploit the territory, it wants to **replace it**. Its goal is not to extract, but to **settle** - and therefore to **erase** those who were there.
+
+Anthropologist Patrick Wolfe summed it up in a famous phrase: settler colonial invasion is "**not an event, but a structure**". It is not a moment of the past: it is a system that lasts, as long as the land is occupied and the original peoples are dispossessed.
+
+In Canada, this structure has a name and tools: the **Royal Proclamation of 1763** (which recognized First Nations rights, often violated), the **Indian Act** (1876, placing Indigenous peoples under guardianship), the **treaties** (often extorted or unhonoured), and above all - the most brutal weapon - the **residential schools**.
+
+## The residential schools: elimination through education
+
+From 1831 to 1996, roughly **150,000 Indigenous children** were taken from their families and confined in residential schools run by the Churches and funded by the State. The goal, stated openly, was to "**kill the Indian in the child**": ban the languages, destroy the cultures, cut the bonds. Thousands of children died there - of disease, mistreatment, neglect. The Truth and Reconciliation Commission (2015) used a precise word: **cultural genocide**.
+
+After the residential schools, the **Sixties Scoop**: tens of thousands of Indigenous children taken and adopted by non-Indigenous families. Then the **Missing and Murdered Indigenous Women and Girls** (a national inquiry, 2019, called the situation a genocide). Settler colonialism never stopped: it changed methods.
+
+## The resistances: Oka, Wet'suwet'en, and "Land Back"
+
+But the story is not only dispossession. It is also **continuous resistance**.
+
+- **The Oka Crisis (1990)**: the Kanien'kehá:ka of Kanehsatà:ke opposed the extension of a golf course onto their land and an ancestral cemetery. The 78-day siege revealed to the world that the colonial "peace" was only an imposed silence.
+- **Wet'suwet'en (2020)**: the Wet'suwet'en hereditary chiefs blocked a pipeline (Coastal GasLink) crossing their unceded territory. The movement echoed worldwide, and reaffirmed a principle: **the land was not ceded**.
+- **"Land Back"**: a movement that does not ask for apologies, but for the **return of the land** - and, with it, sovereignty, autonomy, the possibility of living under one's own laws. "Land Back" is not a metaphor: it is a program.
+
+## What they tell us / The reality
+
+### Myth 1: "It was empty land" (terra nullius)
+
+**What they tell us**: the settlers found an "uninhabited", "wild" continent, to be "civilized".
+
+**The reality**: the Americas were **densely populated**, by hundreds of nations with their own cultures, languages, and political systems - including the Haudenosaunee (Iroquois) Confederacy, which inspired the thinkers of modern democracy. The "terra nullius" doctrine (land without a master) was a **legal fiction** invented to justify theft.
+
+### Myth 2: "It's the past, move on"
+
+**What they tell us**: colonialism is ancient history; today, there is "reconciliation".
+
+**The reality**: settler colonialism is a **structure**, not an event. As long as the land is occupied, the resources extracted, and the peoples dispossessed, it lasts. "Reconciliation" without the return of land is a word, not decolonization.
+
+### Myth 3: "Indigenous people are well treated, they have rights"
+
+**What they tell us**: Canada recognizes rights, funds programs, apologizes.
+
+**The reality**: Indigenous peoples still suffer the worst indicators - undrinkable water in dozens of communities, overrepresentation in prisons and child protection, shorter life expectancy. **Symbolic** recognition (apologies, statues) without **material** recognition (the land, the resources, autonomy) is what Dene philosopher Glen Coulthard calls the trap of the "politics of recognition": you are recognized in order to be better denied.
+
+### Myth 4: "Decolonization is a metaphor"
+
+**What they tell us**: "decolonizing" minds, knowledge, institutions - a question of ideas.
+
+**The reality**: scholars Eve Tuck and K. Wayne Yang wrote it bluntly: "**decolonization is not a metaphor**". To decolonize is not to "rethink one's biases". It is to **give back the land**. It is material, or it is nothing. All the rest - recognition, awareness - can become a way of **not** giving back the land.
+
+## What communism must do about it
+
+A **materialist and decolonial** program cannot treat the Indigenous question as one "file" among others. It is the **founding** question: one cannot build a just society on stolen land.
+
+**1. Land first.** Support "Land Back": the restitution of territories, the recognition of **treaties** (and their real respect), an end to extraction on unceded land.
+
+**2. Sovereignty, not recognition.** Coulthard is right: what Indigenous peoples demand is not to be "recognized" by the colonial State - it is **self-determination**. Communism must be the ally of this sovereignty, not its guardian.
+
+**3. Water, land, resources: rights, not concessions.** Extraction projects (pipelines, mines, dams) that violate Indigenous territories must stop - not "consult" then continue.
+
+**4. Truth, and reparation.** The residential schools, the Sixties Scoop, the missing women: the truth must be told, and reparation must be **material** - not symbolic.
+
+**5. Decolonize the organization itself.** A movement that calls itself decolonial must be led **with** Indigenous peoples, not "for" them. Solidarity, not paternalism.
+
+The lesson is brutal and necessary: **there is no collective "we" in Canada that does not rest on a theft.** Recognizing this is not self-flagellation - it is the beginning of reparation. And the first reparation is the land.
+
+## Explore in the simulator
+
+Our simulator models the nationalization of resources and the restitution of land: what an economy becomes that returns to Indigenous peoples what was taken from them. Activate these levers and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> You don't "reconcile" with apologies. You reconcile by giving back the land.
+
+---
+
+**Sources**: Wolfe, *Settler Colonialism and the Transformation of Anthropology* (1999, "a structure, not an event") · Truth and Reconciliation Commission of Canada, *Final Report* (2015, "cultural genocide", residential schools, ~150,000 children) · National Inquiry into Missing and Murdered Indigenous Women and Girls (2019) · Coulthard, *Red Skin, White Masks* (2014, politics of recognition) · Fanon, *The Wretched of the Earth* (1961) · Tuck & Yang, *Decolonization is not a metaphor* (2012) · Simpson, *Dancing on Our Turtle's Back* (2011) · Oka Crisis (1990) · Wet'suwet'en resistance (2020) · Indian Act (1876) · Royal Proclamation (1763). `,
   },
 ];
 

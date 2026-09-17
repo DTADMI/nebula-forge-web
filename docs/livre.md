@@ -14,6 +14,7 @@ Les notes sont identifiées par leur `slug`. Seules les notes **éditoriales et 
 |---|---|---|
 | 0 | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | La boussole : notre posture (véridique, objectif, pas neutre) |
 | 1 | `avant-capitalisme-archeologie-du-possible-economie-morale` | La méthode : défataliser le présent |
+| 2 | `mythe-nature-humaine-egoisme-cooperation-altruisme` | Les fondations : démonter le mythe de la nature égoïste |
 
 ## Partie I - La machine capitaliste
 
@@ -29,6 +30,7 @@ Comment le capitalisme fonctionne : ses mécanismes fondamentaux.
 | 7 | `charite-depolitisation-democratie-services-publics` | La charité contre la démocratie |
 | 8 | `entraide-defaillance-systemique-benevoles-etat` | Le bénévolat qui masque le retrait de l'État |
 | 9 | `fausses-solutions-verdissage-capitalisme-vert` | Les fausses bonnes idées (verdissage) |
+| 10 | `colonialisme-peuplement-terres-volees-land-back-decolonisation` | Le colonialisme de peuplement et le « Land Back » |
 
 ## Partie II - Le formatage des esprits
 
@@ -120,6 +122,24 @@ L'ordre suit une logique argumentative en entonnoir :
 4. **Proposer** (Parties VI et VII) : les issues - la justice, la redistribution, l'outil.
 
 Chaque partie est autonome, et les notes se croisent par des liens internes. L'ordre ici proposé peut être recomposé en sous-livres (ex. un volume « l'intime », un volume « la machine »).
+
+---
+
+## Découpage en volumes (recommandé)
+
+Le livre (40+ notes) gagne à être découpé en **trois volumes**, chacun autonome et cohérent :
+
+| Volume | Titre | Contenu (parties) | Mouvement |
+|---|---|---|---|
+| **I** | *La machine* | Introduction + Partie I (machine) + Partie II (formatage) | Le diagnostic : comment ça marche et comment ça nous formate |
+| **II** | *La vie* | Partie III (soin) + IV (intime) + V (travail/ville) | Les effets : ce que ça fait à nos vies |
+| **III** | *La sortie* | Partie VI (justice/démocratie) + VII (outil) + VIII (programme) | La stratégie : justice, pouvoir, programme |
+
+Pourquoi trois volumes plutôt qu'un seul bloc :
+- Un volume unique de 40+ chapitres est **illisible** et dilue l'argument.
+- Trois volumes permettent des **lectures autonomes** (on peut lire « La vie » sans « La machine »).
+- Le mouvement en entonnoir (cadrer → démonter → incarner → proposer) devient une **progression éditoriale** claire.
+- Les notes à venir (impérialisme, fascisme, féminisme - voir `docs/plan-recommandations.md`) s'inséreront dans le volume I (« La machine ») ou un volume « La domination » à prévoir.
 
 ---
 
