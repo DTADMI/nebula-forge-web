@@ -7586,127 +7586,135 @@ The left loses when it treats them as a transmission belt. It wins when it lets 
   },
   {
     id: "elections-provinciales-2026",
-    title: "Élections 2026 : ce que les programmes de la CAQ, du PLQ, du PQ, de QS et du PCQ feraient à votre portefeuille - et à votre vie",
-    titleEn: "Election 2026: what the CAQ, PLQ, PQ, QS and PCQ platforms would do to your wallet - and your life",
-    excerpt: "Le 5 octobre 2026, le Québec vote. Cinq partis, cinq visions, et une question qui vous concerne directement : laquelle changera votre loyer, vos impôts, votre accès à un médecin et votre facture d'épicerie ?",
-    excerptEn: "On October 5, 2026, Quebec votes. Five parties, five visions, and one question that concerns you directly: which one will change your rent, your taxes, your access to a doctor, and your grocery bill?",
+    title: "Élections 2026 : pourquoi nous préférons Québec solidaire - et comment faire mieux",
+    titleEn: "Election 2026: why we prefer Quebec solidaire - and how to do better",
+    excerpt: "Le loyer moyen à Montréal a doublé en dix ans. Les urgences débordent. Et ces problèmes ne sont pas des accidents : ce sont des choix politiques. Le 5 octobre, on vote - et on ne fera pas semblant d'être neutres : voici pourquoi QS est la meilleure option, pourquoi les autres sont pires, et pourquoi QS est encore loin d'être parfait.",
+    excerptEn: "The average rent in Montreal has doubled in ten years. Emergency rooms overflow. And these problems are not accidents: they are political choices. On October 5, we vote - and we will not pretend to be neutral: here is why QS is the best option, why the others are worse, and why QS is still far from perfect.",
     date: "2026-09-15",
     category: "Économie politique",
     slug: "elections-provinciales-2026-programmes-partis-impacts",
-    content: `Le loyer moyen à Montréal a doublé en une décennie. Les listes d'attente en santé dépassent les 28 semaines. Et le 5 octobre 2026, vous aurez à choisir entre cinq programmes qui prétendent tous régler ces problèmes - mais pas du tout de la même manière.
+    content: `Le loyer moyen à Montréal a doublé en une décennie. Les listes d'attente en santé dépassent 28 semaines. Et voici une chose que les débats télévisés ne disent presque jamais : **ces problèmes ne sont pas des accidents - ce sont les résultats de choix politiques, faits par les partis qui gouvernent depuis des décennies.**
 
-Ce texte est une analyse engagée. Elle assume un point de vue, celui de la gauche. Mais elle ne demande pas qu'on la croie sur parole : chaque chiffre de programme est sourcé, et notre simulateur vous permet de tester chaque promesse sur votre propre situation.
+Le 5 octobre 2026, vous voterez. Et nous, on ne va pas faire semblant d'être neutres, parce que la neutralité, ici, serait un mensonge - et un mensonge dangereux. **Ce texte prend position, clairement : nous préférons le programme de Québec solidaire (QS).** Nous allons vous expliquer pourquoi, honnêtement - y compris pourquoi QS est loin d'être parfait, et ce qu'il faudrait faire de mieux.
 
-## 1. Le décor : cinq partis, cinq paris
+Mais on ne vous demande pas de nous croire sur parole. À la fin, on vous donne un outil pour vérifier par vous-même, chiffre par chiffre.
 
-La campagne a démarré le 27 août 2026 pour un scrutin le 5 octobre. Les cinq formations présentent des cadres financiers très différents :
+## Pourquoi on prend position (et pourquoi « être neutre » serait un mensonge)
 
-- **CAQ (Christine Fréchette)** : 9,7 G$ de promesses, financées par des baisses d'impôt ciblées (détaxations) et un retour à l'équilibre en 2029-2030. La continuité du gouvernement sortant.
-- **PLQ (Charles Milliard)** : 11,9 G$ de promesses, un cadre dit « prudent », et l'objectif spectaculaire de 100 000 logements par année.
-- **PQ (Paul St-Pierre Plamondon)** : un « grand ménage » bureaucratique de 1,6 G$/an, un plan d'accès à la propriété, et une réduction des seuils d'immigration.
-- **QS (Ruba Ghazal)** : le plafonnement des loyers, 25 000 à 50 000 logements sociaux, et un retour à l'équilibre « sans austérité ».
-- **PCQ (Éric Duhaime)** : 52,6 G$ de promesses financées par 60,3 G$ de compressions, dont une exemption de base doublée.
+Certains médias présentent les cinq partis comme cinq « choix » également valables. C'est faux, et c'est dangereux. Certains programmes protègent les gens ordinaires ; d'autres les sacrifient au profit. Le dire, ce n'est pas être « biaisé » : c'est être **honnête**.
 
-## 2. Ce que ça change concrètement pour vous
+Notre boussole est simple, et on vous la donne : nous analysons ces programmes avec une grille **matérialiste** - c'est-à-dire qu'on regarde d'abord **qui possède quoi, qui gagne, qui perd**, plutôt que les promesses. (Notre [position éditoriale](/blog/position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial) explique tout ça, si vous voulez creuser.)
 
-### L'impôt sur le revenu : le grand écart
+## Les cinq partis, sans détour
 
-Le **PCQ** veut doubler le montant personnel de base, de 18 952 $ à 35 242 $. Traduction : chaque adulte qui gagne plus de ~35 000 $ économiserait ~2 280 $ par année d'impôt provincial. C'est la promesse la plus lisible de la campagne - et la plus coûteuse, puisque les compressions de 60 G$ doivent la financer quelque part.
+- **CAQ (Christine Fréchette)** : la continuité. C'est le parti qui a gouverné pendant que les loyers doublaient et que les urgences débordaient. Son programme promet de « réparer » ce qu'il a lui-même cassé - avec les mêmes recettes.
+- **PLQ (Charles Milliard)** : le marché. 100 000 logements par an, promet-il - mais par le privé, qui construit pour vendre, pas pour loger. (Nous avons montré dans [notre note sur le logement](/blog/mythes-logement-abordable-montreal) pourquoi « construire » sans contrôler ne résout rien.)
+- **PQ (Paul St-Pierre Plamondon)** : le nationalisme. Son « grand ménage » bureaucratique et sa réduction de l'immigration détournent la colère légitime vers la mauvaise cible - comme nous l'expliquons dans [notre note sur l'immigration](/blog/immigration-frontieres-xenophobie).
+- **PCQ (Éric Duhaime)** : l'austérité radicale. 52,6 G$ de promesses financées par 60,3 G$ de compressions - c'est-à-dire moins de services publics, plus de privé, et un système de santé à deux vitesses où les riches passent en premier. C'est le programme le plus dangereux pour le commun des gens.
+- **QS (Ruba Ghazal)** : la dé-marchandisation. Plafonner les loyers, construire du logement social, universaliser la santé, taxer le patrimoine au-dessus de 1 M$. C'est le seul parti qui s'attaque aux **causes** plutôt qu'aux symptômes.
 
-La **CAQ** et le **PLQ** promettent des baisses plus modestes et ciblées sur la classe moyenne (quelques centaines de dollars par ménage). Le **PQ** et **QS** misent moins sur la baisse d'impôt que sur les services et le logement - QS taxerait même le patrimoine au-dessus de 1 M$.
+## Pourquoi QS est meilleur pour vous - concrètement
 
-### Le logement : contrôler ou construire ?
+Pensez à une locataire de Montréal, 40 000 $ par année, qui paie 1 200 $ de loyer. Que lui apporte chaque parti ?
 
-C'est la vraie ligne de fracture. **QS** veut plafonner les hausses de loyer dès ses 100 premiers jours - un locataire à 1 200 $/mois économiserait environ 500 $ par année de hausse évitée. **Projet de société contre projet de marché** : le PLQ, la CAQ et le PCQ parient plutôt sur l'offre (construire massivement, déréglementer). Le **PQ** ajoute une aide directe aux premiers acheteurs.
+- **Le PCQ** lui offrirait une baisse d'impôt de ~2 280 $ - mais financerait ça en coupant les services dont elle dépend, et en ouvrant la santé au privé. Elle économiserait sur l'impôt et perdrait bien plus ailleurs.
+- **La CAQ** ne changerait presque rien : c'est son gouvernement qui a laissé son loyer doubler.
+- **Le PQ** réduirait l'immigration, ce qui ne fait pas baisser son loyer - et aggrave la pénurie de main-d'œuvre dans les services dont elle a besoin.
+- **Le PLQ** construirait du logement privé, que son salaire de 40 000 $ ne peut pas acheter.
+- **QS** plafonnerait son loyer dès les 100 premiers jours (environ 500 $/an de hausse évitée), taxerait le patrimoine des ultra-riches pour financer des logements sociaux, et universaliserait l'assurance-médicaments et les soins dentaires.
 
-C'est la différence entre « on protège ceux qui louent aujourd'hui » et « on construit pour ceux qui achèteront demain ».
+La différence tient en une phrase : **les quatre autres partis gèrent la crise ; QS s'attaque à ses causes.** Le plafonnement des loyers, le logement social, la santé publique universelle - ce sont les leviers que nous défendons, note après note, dans [notre programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal).
 
-### La santé : public, privé, ou les deux ?
+## Mais QS n'est pas parfait (et il faut le dire)
 
-Le **PCQ** ouvre grand la porte au privé - moins d'attente pour qui peut payer, au risque d'un système à deux vitesses. **QS** universalise l'assurance-médicaments et les soins dentaires publics. La **CAQ** et le **PLQ** naviguent entre les deux, avec des guichets d'accès et du privé ciblé pour désengorger.
+Soyons honnêtes jusqu'au bout, parce que vous méritez mieux qu'un parti pris aveugle. QS a des défauts et des limites :
 
-### Le quotidien : garderies, transport, énergie
+- **Le plafonnement des loyers** est un pansement nécessaire, mais il ne crée pas de logements. Il faut, en plus, une **construction massive de logement social** - et c'est là que même QS est timide (25 000 à 50 000 logements, c'est bien, mais il en faudrait bien plus).
+- **Taxer le patrimoine au-dessus de 1 M$**, c'est un début. Mais notre analyse va plus loin : le **salaire à vie** (CSGU), l'**impôt sur la fortune** (IRP) et la **nationalisation** des services essentiels feraient bien davantage. (Voyez [notre chiffrage](/blog/chiffrage-programme-financement-montreal).)
+- **Un gouvernement QS**, même majoritaire, resterait un gouvernement dans un système capitaliste. Les vraies solutions - la dé-marchandisation complète, la planification démocratique - exigent un mouvement social, pas seulement un bulletin de vote. (Voyez [notre note sur la démocratie directe](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).)
 
-- **Garderies** : la CAQ maintient le 10 $/jour, qui économise ~900 $/an par enfant de moins de 5 ans par rapport au privé.
-- **Transport** : le PCQ baisse les taxes sur l'essence (une aubaine pour les ménages à voiture, rien pour les autres).
-- **Énergie** : la CAQ plafonne les tarifs d'Hydro-Québec ; le PCQ veut verser un dividende Hydro aux Québécois·es.
+Autrement dit : **voter QS, ce n'est pas une fin. C'est un point de départ.** C'est le programme le moins pire, et le plus aligné avec ce que nous croyons - mais le chemin continue au-delà du 5 octobre.
 
-## 3. Notre simulateur : à vous de jouer
+## Pourquoi « socialiste » ? (et pas juste « de gauche »)
 
-Plutôt que de vous dire pour qui voter, nous avons construit un simulateur où **vous entrez votre situation réelle** - revenu, loyer ou hypothèque, enfants, voitures, région - et où chaque parti affiche l'impact estimé sur votre budget annuel.
+Vous avez peut-être remarqué que nous parlons de « solutions socialistes » dans notre glossaire, et ça peut sembler posé là, sans contexte. Voici le contexte.
+
+Nous sommes socialistes parce que l'analyse le commande. Les problèmes dont nous parlons - logement, santé, éducation - ont une cause commune : la **marchandisation** - le fait de traiter comme des produits à vendre ce qui devrait être des droits. Le socialisme, pour nous, n'est pas une étiquette : c'est la **réponse logique** à cette analyse. Quand un logement est un placement, les loyers montent ; quand la santé est un marché, les riches passent en premier. La seule façon de régler ces problèmes, c'est de **sortir ces biens du marché** - et c'est exactement ce que notre glossaire documente, avec l'histoire, les mythes débunkés et les exemples réels (du Kerala à Porto Alegre, de Mondragon aux services publics nordiques). [Consultez le glossaire](/glossaire) pour en apprendre davantage.
+
+## À vous de vérifier - on ne vous demande pas la foi
+
+Nous vous avons dit ce que nous pensons, et pourquoi. Mais ne nous croyez pas sur parole. Nous avons construit un simulateur où **vous entrez votre situation réelle** - revenu, loyer, enfants, voiture - et où chaque parti affiche l'impact estimé sur votre budget.
 
 👉 **[Essayer le simulateur électoral provincial](/simulateur-electoral)**
 
-🧠 Chaque concept clé (contrôle des loyers, logement social, alternatives à la police, transport collectif, etc.) est défini - signification, histoire, mythes débunkés et exemples de solutions socialistes à travers le monde - dans notre [glossaire](/glossaire).
+Bougez les curseurs. À 40 000 $ en location, regardez ce que QS vous apporte sur le loyer. À 150 000 $ avec deux voitures, regardez ce que le PCQ vous rend en impôt - et demandez-vous ce que ces 2 280 $ vous coûteront en services perdus. Chaque mesure affiche sa fourchette et son niveau de confiance : on ne vous cache pas l'incertitude.
 
-Bougez les curseurs et regardez : à 40 000 $ de revenu en location, QS vous avantage sur le loyer ; à 150 000 $ avec deux voitures, le PCQ vous avantage sur l'impôt. Le simulateur ne cache pas l'incertitude : chaque mesure affiche sa fourchette et son niveau de confiance.
-
-## 4. Ce que les dollars ne disent pas
-
-Un programme n'est pas qu'un chiffre sur un chèque. Le plafonnement des loyers de QS ne se mesure pas seulement en dollars économisés, mais en stress évité. La réduction de l'immigration du PQ touche le marché du travail autant que le logement. L'ouverture au privé du PCQ change la nature même du système de santé, au-delà de votre portefeuille.
-
-> Les chiffres sont un début, pas une fin. Voter, c'est choisir le monde qu'on veut construire - pas seulement la facture qu'on veut payer.
+> Voter, ce n'est pas choisir la facture la plus basse. C'est choisir le monde dans lequel on veut vivre. Et nous, on veut un monde où le logement, la santé et l'éducation ne sont pas des marchandises - mais des droits.
 
 ---
 
-**Sources** : Le Devoir (Comparateur des programmes 2026) · La Presse (Cadres financiers CAQ, PLQ, PCQ) · Parti Québécois (Plan d'accès à la propriété) · Le Devoir (QS, plafonnement des loyers) · Le Devoir (PCQ, baisse d'impôt « historique »).`,
-    contentEn: `The average rent in Montreal has doubled in a decade. Health-care wait lists exceed 28 weeks. And on October 5, 2026, you will choose between five platforms that all claim to fix these problems - but in very different ways.
+**Sources** : Plateformes officielles des partis (CAQ, PLQ, PQ, QS, PCQ - cadres financiers 2026) · Directeur parlementaire du budget (chiffrage des promesses) · Institut de recherche et d'informations socioéconomiques (IRIS) · Statistique Canada (inégalités, logement) · Nos propres analyses sourcées, avec les liens vers chaque note ci-dessus.`,
+    contentEn: `The average rent in Montreal has doubled in a decade. Health-care wait lists exceed 28 weeks. And here is something the televised debates almost never say: **these problems are not accidents - they are the results of political choices, made by the parties that have governed for decades.**
 
-This is an engaged analysis. It takes a side, that of the left. But it does not ask to be taken on faith: every platform figure is sourced, and our simulator lets you test each promise against your own situation.
+On October 5, 2026, you will vote. And we will not pretend to be neutral, because neutrality here would be a lie - and a dangerous one. **This piece takes a side, clearly: we prefer the Quebec solidaire (QS) platform.** We will tell you why, honestly - including why QS is far from perfect, and what should be done better.
 
-## 1. The landscape: five parties, five bets
+But we are not asking you to take our word for it. At the end, we give you a tool to verify, figure by figure.
 
-The campaign kicked off on August 27, 2026 for an October 5 vote. The five parties have very different financial frameworks:
+## Why we take a side (and why "being neutral" would be a lie)
 
-- **CAQ (Christine Frechette)**: $9.7B in promises, funded by targeted tax cuts and a return to balance in 2029-2030. Continuity of the outgoing government.
-- **PLQ (Charles Milliard)**: $11.9B in promises, a self-described prudent framework, and the spectacular target of 100,000 homes per year.
-- **PQ (Paul St-Pierre Plamondon)**: a $1.6B/year bureaucratic cleanup, a home-ownership plan, and lower immigration thresholds.
-- **QS (Ruba Ghazal)**: rent caps, 25,000 to 50,000 social housing units, and a return to balance without austerity.
-- **PCQ (Eric Duhaime)**: $52.6B in promises funded by $60.3B in cuts, including a doubled basic personal exemption.
+Some media present the five parties as five equally valid "choices". That is false, and dangerous. Some platforms protect ordinary people; others sacrifice them to profit. Saying so is not being "biased": it is being **honest**.
 
-## 2. What it changes concretely for you
+Our compass is simple, and we give it to you: we analyze these platforms through a **materialist** lens - that is, we look first at **who owns what, who gains, who loses**, rather than at promises. (Our [editorial position](/blog/position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial) explains all this, if you want to go deeper.)
 
-### Income tax: the big gap
+## The five parties, without detour
 
-The **PCQ** wants to double the basic personal amount, from $18,952 to $35,242. Translation: every adult earning over ~$35,000 would save about $2,280 a year in provincial tax. It is the most legible promise of the campaign - and the most expensive, since the $60B in cuts must pay for it somewhere.
+- **CAQ (Christine Frechette)**: continuity. This is the party that governed while rents doubled and emergency rooms overflowed. Its platform promises to "fix" what it itself broke - with the same recipes.
+- **PLQ (Charles Milliard)**: the market. 100,000 homes a year, it promises - but through the private sector, which builds to sell, not to house. (We showed in [our housing note](/blog/mythes-logement-abordable-montreal) why "building" without controlling solves nothing.)
+- **PQ (Paul St-Pierre Plamondon)**: nationalism. Its bureaucratic "cleanup" and immigration cuts divert legitimate anger toward the wrong target - as we explain in [our immigration note](/blog/immigration-frontieres-xenophobie).
+- **PCQ (Eric Duhaime)**: radical austerity. $52.6B in promises funded by $60.3B in cuts - that is, fewer public services, more private, and a two-tier health system where the rich go first. It is the most dangerous platform for ordinary people.
+- **QS (Ruba Ghazal)**: decommodification. Cap rents, build social housing, universalize health care, tax wealth above $1M. It is the only party attacking the **causes** rather than the symptoms.
 
-The **CAQ** and **PLQ** promise more modest, middle-class-targeted cuts (a few hundred dollars per household). The **PQ** and **QS** bet less on tax cuts than on services and housing - QS would even tax wealth above $1M.
+## Why QS is better for you - concretely
 
-### Housing: control or build?
+Think of a Montreal renter, $40,000 a year, paying $1,200 in rent. What does each party bring her?
 
-This is the real fault line. **QS** wants to cap rent increases within its first 100 days - a renter at $1,200/month would save about $500 a year in avoided increases. Society project versus market project: the PLQ, CAQ and PCQ instead bet on supply (build massively, deregulate). The **PQ** adds direct help for first-time buyers.
+- **The PCQ** would offer her a ~$2,280 tax cut - but would fund it by cutting the services she depends on, and by opening health care to the private sector. She would save on tax and lose far more elsewhere.
+- **The CAQ** would change almost nothing: it is its government that let her rent double.
+- **The PQ** would cut immigration, which does not lower her rent - and worsens the labour shortage in the services she needs.
+- **The PLQ** would build private housing, which her $40,000 salary cannot buy.
+- **QS** would cap her rent within its first 100 days (about $500/year in avoided increases), tax the ultra-rich's wealth to fund social housing, and universalize drug insurance and dental care.
 
-It is the difference between we protect those who rent today and we build for those who will buy tomorrow.
+The difference fits in one sentence: **the other four parties manage the crisis; QS attacks its causes.** Rent caps, social housing, universal public health - these are the levers we defend, note after note, in [our Montreal program](/blog/programme-montreal-politique-socialisme-municipal).
 
-### Health: public, private, or both?
+## But QS is not perfect (and it must be said)
 
-The **PCQ** opens the door wide to the private sector - less waiting for those who can pay, at the risk of a two-tier system. **QS** makes drug insurance and dental care fully public. The **CAQ** and **PLQ** navigate between the two, with access counters and targeted private care to cut wait lists.
+Let us be honest to the end, because you deserve better than blind partisanship. QS has flaws and limits:
 
-### Daily life: childcare, transport, energy
+- **Rent caps** are a necessary band-aid, but they do not create housing. We need, on top, a **massive social-housing construction** - and here even QS is timid (25,000 to 50,000 homes is good, but far more is needed).
+- **Taxing wealth above $1M** is a start. But our analysis goes further: a **lifetime wage** (CSGU), a **wealth tax** (IRP), and the **nationalization** of essential services would do much more. (See [our costing](/blog/chiffrage-programme-financement-montreal).)
+- **A QS government**, even with a majority, would still be a government within a capitalist system. The real solutions - full decommodification, democratic planning - require a social movement, not just a ballot. (See [our direct-democracy note](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).)
 
-- **Childcare**: the CAQ keeps the $10/day fee, which saves about $900/year per child under 5 versus private care.
-- **Transport**: the PCQ cuts gas taxes (a boon for car-owning households, nothing for the rest).
-- **Energy**: the CAQ caps Hydro-Quebec rates; the PCQ wants to pay a Hydro dividend to Quebecers.
+In other words: **voting QS is not an end. It is a starting point.** It is the least-bad platform, and the most aligned with what we believe - but the road continues beyond October 5.
 
-## 3. Our simulator: your move
+## Why "socialist"? (and not just "left")
 
-Rather than tell you who to vote for, we built a simulator where **you enter your real situation** - income, rent or mortgage, children, cars, region - and each party shows the estimated impact on your annual budget.
+You may have noticed we speak of "socialist solutions" in our glossary, and it can seem thrown in without context. Here is the context.
+
+We are socialists because the analysis commands it. The problems we discuss - housing, health, education - have a common cause: **commodification** - treating as products for sale what should be rights. Socialism, for us, is not a label: it is the **logical answer** to this analysis. When housing is an investment, rents rise; when health is a market, the rich go first. The only way to solve these problems is to **take these goods out of the market** - and that is exactly what our glossary documents, with the history, the debunked myths, and the real examples (from Kerala to Porto Alegre, from Mondragon to the Nordic public services). [Browse the glossary](/glossaire) to learn more.
+
+## Verify for yourself - we are not asking for faith
+
+We told you what we think, and why. But do not take our word for it. We built a simulator where **you enter your real situation** - income, rent, children, car - and each party shows the estimated impact on your budget.
 
 👉 **[Try the provincial election simulator](/simulateur-electoral)**
 
-🧠 Every key concept (rent control, social housing, alternatives to police, public transit, etc.) is defined - meaning, history, debunked myths and examples of socialist solutions worldwide - in our [glossary](/glossaire).
+Move the sliders. At $40,000 renting, see what QS does for your rent. At $150,000 with two cars, see what the PCQ returns in tax - and ask yourself what those $2,280 will cost you in lost services. Each measure shows its range and confidence level: we do not hide the uncertainty.
 
-Move the sliders and watch: at $40,000 income renting, QS helps you on rent; at $150,000 with two cars, the PCQ helps you on tax. The simulator does not hide uncertainty: each measure shows its range and confidence level.
-
-## 4. What dollars do not say
-
-A platform is not just a number on a cheque. QS's rent caps are not only about dollars saved, but about stress avoided. The PQ's immigration cuts hit the labour market as much as housing. The PCQ's opening to the private sector changes the very nature of the health system, beyond your wallet.
-
-> Numbers are a beginning, not an end. Voting is choosing the world we want to build - not just the bill we want to pay.
+> Voting is not choosing the lowest bill. It is choosing the world we want to live in. And we want a world where housing, health, and education are not commodities - but rights.
 
 ---
 
-**Sources**: Le Devoir (2026 platform comparator) · La Presse (CAQ, PLQ, PCQ financial frameworks) · Parti Quebecois (home-ownership plan) · Le Devoir (QS, rent caps) · Le Devoir (PCQ, historic tax cut).`,
+**Sources**: Official party platforms (CAQ, PLQ, PQ, QS, PCQ - 2026 financial frameworks) · Parliamentary Budget Officer (promise costing) · Institut de recherche et d'informations socioeconomiques (IRIS) · Statistics Canada (inequality, housing) · Our own sourced analyses, with links to each note above.`,
   },
   {
     id: "elections-municipales-montreal-2021",

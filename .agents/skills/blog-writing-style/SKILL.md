@@ -21,6 +21,8 @@ Curiosity, narrative, concrete examples, and framing that increase understanding
 
 NFW posts are **truthful and objective about the facts, and explicitly partisan about the politics.** Not neutral, and not pretending to be. Epistemology: **Marxist, materialist, anti-imperialist, decolonial** (anti-fascism follows directly). "Not neutral" does NOT license fabrication, cherry-picking, or straw-manning - the position is defended with evidence, not despite it. Remove any disclaimer claiming the blog is "neutral" or "balanced between both sides". QH posts are product/community content and do not carry this stance.
 
+**In practice (election and political notes especially)**: never present competing options as equally valid when they are not. State the preferred option plainly and explain why, explain why the alternatives are worse, and be explicit about the preferred option's own limits. Some positions are dangerous, and pretending otherwise "for balance" is a lie - and it abandons readers who don't read between the lines. Invite the reader to verify (simulator, sources) rather than demanding faith. Be honest and humble, never moralizing or condescending. Contextualize every label (e.g. "socialist", "decommodification") so it never appears as a dangling word without its reasoning.
+
 ## Research requirements (NF-BLOG-003)
 
 Every note MUST be grounded in **fresh, sourced research that goes beyond the requester's examples**. The requester's examples are a starting point, never the ceiling.
@@ -59,6 +61,17 @@ Every note MUST be grounded in **fresh, sourced research that goes beyond the re
 - **Conclusion molle** : la fin est un des 2 moments les plus retenus ; jamais de platitude.
 - **Clickbait rageur** : provoquer peur/colère sans tenir la promesse du titre = dark pattern, interdit.
 
+## Engagement techniques
+
+Beyond the 10 patterns, make the note **worth reading** (more than a newspaper):
+
+- **ABT narrative (And, But, Therefore)**: a setup ("And"), a complication ("But"), a resolution ("Therefore"). Gives every section a mini-arc.
+- **Curiosity gap / open loop**: open a question early and answer it later; make the reader *want* to keep reading.
+- **A concrete person**: ground abstraction in one specific human (a renter at 40k$ paying 1 200$, a nurse, a gig worker) and trace what each choice does to them.
+- **Analogy as bridge**: link the abstract to the familiar (one strong analogy per post).
+- **Humility, not talking down**: write as if to an intelligent peer who disagrees; argue, never lecture. Anticipate and answer the strongest objection.
+- **Take a position out loud, then invite verification**: state the conclusion, then give the reader the tools to check it (simulator, sources). Persuasion through evidence, not authority.
+
 ## Implementation checklist
 
 When writing or revising a blog post, verify ALL of:
@@ -76,6 +89,11 @@ When writing or revising a blog post, verify ALL of:
 - [ ] Paragraphs 2-4 sentences; bold key phrases; blockquotes for emphasis.
 - [ ] Ethical line respected: the text makes the reader MORE lucid, not less.
 - [ ] For NFW: truthful and objective, explicitly positioned - no false-neutrality disclaimers.
+- [ ] Takes a clear position: names the preferred option and why, names why alternatives are worse, names the preferred option's own limits (no false balance).
+- [ ] Contextualizes every label ("socialist", "decommodification") - never a dangling term without its reasoning.
+- [ ] Uses ABT + curiosity gap + a concrete person + one strong analogy.
+- [ ] Invites verification (simulator/sources) instead of demanding faith.
+- [ ] Sources are diverse: multiple outlets + primary sources (party platforms, PBO, institutes), never a single centrist media.
 
 ## Reading architecture (NFW)
 
