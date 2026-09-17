@@ -15956,6 +15956,185 @@ The CSGU (lifetime wage) module and the job guarantee, in our simulator, model t
 
 **Sources**: Marx, *Capital*, vol. I, ch. 25 ("the industrial reserve army") · Pew, *The Great Resignation* (2022, 4.4M quits/month, the reasons) · BLS, *Monthly Labor Review* (the Great Resignation) · The Atlantic, *Why Health-Care Workers Are Quitting* (1 in 5 left) · Goldman Sachs, *AI and the Global Workforce* (300M jobs exposed) · Standing, *The Precariat* (2011) · WEF, *Future of Jobs*. `,
   },
+
+  {
+    id: "banque-publique-logement-social-financement",
+    title: "La banque publique du logement : financer le droit au logement, pas le profit",
+    titleEn: "The public housing bank: financing the right to housing, not profit",
+    excerpt: "En France, 83 % de la population détient un Livret A - et ce compte finance à lui seul 70 % du logement social, via une institution publique créée en 1816. Voici ce qu'est une banque publique du logement, ce qu'elle résout, les modèles (CDC, Vienne, Dakota du Nord), et comment la mettre en place à Montréal - avec les pièges et comment les vaincre.",
+    excerptEn: "In France, 83% of the population holds a Livret A - and that account alone funds 70% of social housing, through a public institution created in 1816. Here is what a public housing bank is, what it solves, the models (CDC, Vienna, North Dakota), and how to implement it in Montreal - with the pitfalls and how to overcome them.",
+    date: "2026-11-03",
+    category: "Économie politique",
+    slug: "banque-publique-logement-social-financement",
+    content: `En France, **83 % de la population** détient un Livret A - ce petit compte d'épargne que tout le monde a. Et ce Livret A finance, à lui seul, **plus de 70 % du logement social** du pays, via une institution publique créée en **1816** : la Caisse des Dépôts. Voilà, en une phrase, ce qu'est une **banque publique du logement**. Cette note l'explique, en complément de [notre note sur le logement](/blog/mythes-logement-abordable-montreal) et [notre note sur la finance](/blog/finance-dette-monnaie-systeme-financier).
+
+## Le problème : le logement social n'a pas de financement
+
+Le logement social est un **angle mort du marché**. Les banques privées n'aiment pas le financer : il ne rapporte pas assez (loyers plafonnés), et il rapporte trop lentement (il faut des décennies pour rembourser). Résultat : le logement social est **sous-financé**, et la crise du logement s'éternise, pendant que le marché construit pour vendre, pas pour loger.
+
+La solution est connue depuis deux siècles : **sortir le financement du logement du marché**, en le confiant à une **banque publique** - une institution qui collecte l'épargne des gens et la **transforme** en prêts longs et à bas taux pour le logement social.
+
+## Le modèle : la France, la Caisse des Dépôts et le Livret A
+
+C'est le modèle de référence, et il est d'une simplicité géniale :
+
+1. **L'épargne** : chaque Français·e peut ouvrir un **Livret A** - un compte d'épargne garanti par l'État, défiscalisé, simple.
+2. **La collecte** : la **Caisse des Dépôts et Consignations** (CDC), institution publique créée en 1816, centralise cette épargne.
+3. **La transformation** : la CDC transforme cette épargne en **prêts à très long terme** - jusqu'à **80 ans** - à des taux très bas.
+4. **Le financement** : ces prêts financent **plus de 70 %** des nouveaux logements sociaux français (~15 milliards d'euros par an).
+
+Le génie du système : **ce n'est pas l'impôt qui finance le logement social - c'est l'épargne des gens, qui revient aux gens.** Un circuit fermé, vertueux, où l'argent du peuple finance le logement du peuple. Et l'épargnant·e, lui, a un placement sûr.
+
+## D'autres modèles, à travers le monde
+
+**Vienne (Autriche).** La capitale autrichienne construit du logement social depuis **1923** - le fameux *Gemeindebau*. Deux piliers : le logement **municipal** (propriété de la ville) et les **associations d'habitation à but lucratif limité** (fortement régulées, subventionnées, obligées de servir l'intérêt commun). Et surtout, un outil décisif : le **Wohnfonds Wien**, une **banque foncière publique** qui achète des terrains, les contrôle, et les sort de la spéculation - pour que la ville garde la main sur son sol. Résultat : plus de la moitié des Viennois·e·s vivent dans un logement social ou abordable, et Vienne est régulièrement classée parmi les villes les plus « vivables » du monde.
+
+**La Bank of North Dakota (États-Unis).** La seule banque **publique** du pays, créée en 1919, plus de cent ans d'existence. Elle démontre, dans le pays le plus capitaliste du monde, qu'une banque publique peut financer le logement, les petites entreprises et les communautés - sans être une « utopie bureaucratique ».
+
+**Singapour, la Finlande, le Danemark.** Même leçon partout : quand l'État (ou la collectivité) **finance** et **contrôle** le logement, le logement cesse d'être une marchandise et devient un droit.
+
+## Le Québec s'y met : la SHQ, prêteur public depuis 2025
+
+Le Québec est en train de franchir le pas. Depuis **juin 2025**, la **Société d'habitation du Québec (SHQ)** agit comme **prêteur public** pour le logement abordable - des prêts publics, combinés à des subventions, pour financer les projets. C'est un premier pas, poussé par des décennies de mobilisation du **FRAPRU** (le Front d'action populaire en réaménagement urbain, 150 organismes, depuis 1978), qui réclame précisément une « **Banque du logement** » publique.
+
+Mais le pas est encore timide : ce qu'il faut, c'est une **vraie banque publique du logement**, dotée d'un **fonds d'épargne** (un « Livret logement » québécois), et d'une **banque foncière** pour acheter les terrains avant la spéculation - sur le modèle français et viennois.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « C'est trop cher, l'État n'a pas les moyens »
+
+**Ce qu'on nous dit** : une banque publique, ça coûte des milliards aux contribuables.
+
+**La réalité** : le modèle français est **auto-financé** - ce n'est pas l'impôt, c'est l'**épargne** des gens qui finance le logement, dans un circuit fermé. La banque publique ne « coûte » pas : elle **canalise** l'argent existant vers l'intérêt général, au lieu de le laisser spéculer.
+
+### Mythe 2 : « L'État ne doit pas faire de la banque »
+
+**Ce qu'on nous dit** : la banque, c'est le métier du privé.
+
+**La réalité** : la Caisse des Dépôts (1816), la Bank of North Dakota (1919), les Sparkassen allemandes, les banques publiques nordiques - toutes existent, toutes fonctionnent, depuis des décennies ou des siècles. L'État fait déjà de la banque ; la question est **pour qui**.
+
+### Mythe 3 : « C'est inefficace et bureaucratique »
+
+**Ce qu'on nous dit** : une banque d'État sera lourde, lente, corrompue.
+
+**La réalité** : la CDC finance 70 % du logement social français depuis des décennies, sans scandale majeur - tandis que les banques privées ont fait s'effondrer le monde en 2008. L'« inefficacité » n'est pas une question de public ou de privé : c'est une question de **gouvernance**.
+
+### Mythe 4 : « Ça va être capté par les intérêts privés »
+
+**Ce qu'on nous dit** : une banque publique sera détournée au profit de quelques-uns.
+
+**La réalité** : c'est le **vrai** risque - et il se traite par la **gouvernance**. Une banque publique du logement doit être **démocratique** : dirigée avec les locataires, les organismes de logement social, les élu·e·s, sous contrôle citoyen - pas par des financiers. C'est le contre-argument décisif, et il se résout par la **démocratie**, pas par le renoncement.
+
+## La stratégie : une banque du logement pour Montréal
+
+**1. Un « Livret logement » québécois.** Un compte d'épargne garanti, défiscalisé, simple - dont les fonds sont **fléchés** vers le logement social. L'épargne du peuple finance le logement du peuple. (Le modèle Livret A.)
+
+**2. Une banque publique du logement.** Une institution qui transforme cette épargne en **prêts longs** (40-80 ans) et à **bas taux** pour les coopératives, les organismes de logement social, les fiducies foncières.
+
+**3. Une banque foncière.** Un fonds public qui **achète les terrains** avant la spéculation, les sort du marché, et les loue à long terme - pour que la ville garde le contrôle de son sol. (Le modèle Wohnfonds Wien.)
+
+**4. La gouvernance démocratique.** Des locataires, des organismes, des élu·e·s et des citoyen·ne·s au conseil d'administration - pour que l'argent serve l'intérêt général, pas des intérêts particuliers.
+
+**5. L'articulation avec le reste.** La banque du logement n'est pas une fin : elle s'articule au **plafonnement des loyers**, au **logement social massif**, aux **fiducies foncières** et au **salaire à vie** - les leviers de notre [programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal).
+
+La leçon est simple : **le logement social ne se financera jamais par le marché, parce que le marché ne finance pas ce qui ne rapporte pas.** Il faut donc une banque qui ne cherche pas le profit, mais le **droit au logement**. C'est ce que la France, Vienne et le Québec (timidement) ont commencé à faire. Le généraliser, c'est rendre au peuple ce qui lui appartient : son épargne, et son toit.
+
+## Explorez dans le simulateur
+
+Le module « nationalisation » et « logement » de notre simulateur modélise le financement public du logement social. Activez-les et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> L'argent du peuple doit loger le peuple. Pas spéculer sur son dos.
+
+---
+
+**Sources** : Caisse des Dépôts et Consignations, *Rapport du fonds d'épargne* (2025, Livret A, prêts jusqu'à 80 ans, 70 % du financement du logement social) · Housing Europe, *Optimal Use of Private Finance for Social Housing* (France) · *Wohnfonds Wien* (banque foncière de Vienne) · *Green Social Housing: Lessons from Vienna* (2025) · *Public Banking in California: Learning from the Bank of North Dakota* (Michigan) · La Presse, *Société d'habitation du Québec : des prêts publics pour le logement abordable* (2025) · FRAPRU, *Prendre les bons moyens pour s'attaquer à la crise du logement cher* (mémoire prébudgétaire 2026-2027) · *Le financement du logement social en France* (Variances). `,
+    contentEn: `In France, **83% of the population** holds a Livret A - that small savings account everyone has. And that Livret A alone funds **over 70% of the country's social housing**, through a public institution created in **1816**: the Caisse des Dépôts. There, in one sentence, is what a **public housing bank** is. This note explains it, completing [our note on housing](/blog/mythes-logement-abordable-montreal) and [our note on finance](/blog/finance-dette-monnaie-systeme-financier).
+
+## The problem: social housing has no financing
+
+Social housing is a **blind spot of the market**. Private banks don't like financing it: it doesn't yield enough (capped rents), and it yields too slowly (decades to repay). Result: social housing is **underfunded**, and the housing crisis drags on, while the market builds to sell, not to house.
+
+The solution has been known for two centuries: **take housing financing out of the market**, entrusting it to a **public bank** - an institution that collects people's savings and **transforms** them into long, low-interest loans for social housing.
+
+## The model: France, the Caisse des Dépôts and the Livret A
+
+It is the reference model, and it is brilliantly simple:
+
+1. **Savings**: every French person can open a **Livret A** - a state-guaranteed, tax-free, simple savings account.
+2. **Collection**: the **Caisse des Dépôts et Consignations** (CDC), a public institution created in 1816, centralizes this savings.
+3. **Transformation**: the CDC turns this savings into **very long-term loans** - up to **80 years** - at very low rates.
+4. **Financing**: these loans fund **over 70%** of new French social housing (~15 billion euros a year).
+
+The genius: **it is not taxes that fund social housing - it is people's savings, returned to the people.** A closed, virtuous circuit, where the people's money houses the people. And the saver gets a safe investment.
+
+## Other models, worldwide
+
+**Vienna (Austria).** The Austrian capital has built social housing since **1923** - the famous *Gemeindebau*. Two pillars: **municipal** housing (owned by the city) and **limited-profit housing associations** (heavily regulated, subsidized, obliged to serve the common good). And above all, a decisive tool: the **Wohnfonds Wien**, a **public land bank** that buys land, controls it, and takes it out of speculation - so the city keeps control of its soil. Result: over half of Viennese live in social or affordable housing, and Vienna is regularly ranked among the world's most "livable" cities.
+
+**The Bank of North Dakota (United States).** The only **public** bank in the country, created in 1919, over a century old. It demonstrates, in the most capitalist country on earth, that a public bank can finance housing, small businesses, and communities - without being a "bureaucratic utopia".
+
+**Singapore, Finland, Denmark.** The same lesson everywhere: when the State (or the community) **finances** and **controls** housing, housing ceases to be a commodity and becomes a right.
+
+## Quebec is moving: the SHQ, public lender since 2025
+
+Quebec is taking the step. Since **June 2025**, the **Société d'habitation du Québec (SHQ)** acts as a **public lender** for affordable housing - public loans, combined with subsidies, to finance projects. It is a first step, pushed by decades of mobilization by the **FRAPRU** (the Front d'action populaire en réaménagement urbain, 150 organizations, since 1978), which demands precisely a public "**housing bank**".
+
+But the step is still timid: what is needed is a **real public housing bank**, endowed with a **savings fund** (a Quebec "Livret logement"), and a **land bank** to buy land before speculation - on the French and Viennese model.
+
+## What they tell us / The reality
+
+### Myth 1: "It's too expensive, the State can't afford it"
+
+**What they tell us**: a public bank costs billions in taxpayer money.
+
+**The reality**: the French model is **self-financed** - it is not taxes, it is people's **savings** that fund housing, in a closed circuit. The public bank does not "cost": it **channels** existing money toward the common good, instead of letting it speculate.
+
+### Myth 2: "The State shouldn't do banking"
+
+**What they tell us**: banking is the private sector's job.
+
+**The reality**: the Caisse des Dépôts (1816), the Bank of North Dakota (1919), the German Sparkassen, the Nordic public banks - all exist, all work, for decades or centuries. The State already does banking; the question is **for whom**.
+
+### Myth 3: "It's inefficient and bureaucratic"
+
+**What they tell us**: a state bank will be heavy, slow, corrupt.
+
+**The reality**: the CDC has financed 70% of French social housing for decades, without major scandal - while private banks nearly collapsed the world in 2008. "Inefficiency" is not a question of public or private: it is a question of **governance**.
+
+### Myth 4: "It will be captured by private interests"
+
+**What they tell us**: a public bank will be diverted to a few's profit.
+
+**The reality**: this is the **real** risk - and it is handled through **governance**. A public housing bank must be **democratic**: run with tenants, social-housing organizations, elected officials, under citizen control - not by financiers. It is the decisive counter-argument, and it is resolved by **democracy**, not by renunciation.
+
+## The strategy: a housing bank for Montreal
+
+**1. A Quebec "Livret logement".** A guaranteed, tax-free, simple savings account - whose funds are **earmarked** for social housing. The people's savings house the people. (The Livret A model.)
+
+**2. A public housing bank.** An institution that turns this savings into **long loans** (40-80 years) at **low rates** for cooperatives, social-housing organizations, land trusts.
+
+**3. A land bank.** A public fund that **buys land** before speculation, takes it out of the market, and rents it long-term - so the city keeps control of its soil. (The Wohnfonds Wien model.)
+
+**4. Democratic governance.** Tenants, organizations, elected officials, and citizens on the board - so the money serves the common good, not particular interests.
+
+**5. Articulation with the rest.** The housing bank is not an end: it combines with **rent caps**, **massive social housing**, **land trusts**, and the **lifetime wage** - the levers of our [Montreal program](/blog/programme-montreal-politique-socialisme-municipal).
+
+The lesson is simple: **social housing will never be financed by the market, because the market does not finance what does not yield.** We therefore need a bank that seeks not profit, but the **right to housing**. That is what France, Vienna, and Quebec (timidly) have begun to do. Generalizing it is giving the people back what is theirs: their savings, and their roof.
+
+## Explore in the simulator
+
+The "nationalization" and "housing" modules of our simulator model public financing of social housing. Activate them and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> The people's money must house the people. Not speculate on their backs.
+
+---
+
+**Sources**: Caisse des Dépôts et Consignations, *Savings Fund Report* (2025, Livret A, loans up to 80 years, 70% of social-housing financing) · Housing Europe, *Optimal Use of Private Finance for Social Housing* (France) · *Wohnfonds Wien* (Vienna's land bank) · *Green Social Housing: Lessons from Vienna* (2025) · *Public Banking in California: Learning from the Bank of North Dakota* (Michigan) · La Presse, *Société d'habitation du Québec: public loans for affordable housing* (2025) · FRAPRU, *Prendre les bons moyens* (pre-budget brief 2026-2027) · *Le financement du logement social en France* (Variances). `,
+  },
 ];
 
 const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(
