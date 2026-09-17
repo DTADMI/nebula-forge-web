@@ -1040,6 +1040,23 @@ const en: Translations = {
     ctaSubtitle: "Reach out to discuss sponsorship opportunities and custom partnership packages.",
   },
 
+  support: {
+    title: "Support Nebula Forge",
+    subtitle: "Independent content, free of ads and trackers. Your support makes it possible.",
+    whyTitle: "Why support us?",
+    whyIndependence: "**Independence**: we depend on no advertiser, no investor, no platform. Our positions are not for sale.",
+    whyNoAds: "**No ads, no surveillance**: this site does not track you. No ad cookies, no data resale.",
+    whyProject: "**An explicit political project**: rehabilitating the historical truth about communism, and building the premises of a program for Montreal and the world. This work takes time and research.",
+    donateTitle: "Donate",
+    donateDesc: "Liberapay donations are recurring (weekly, monthly or yearly) and you can stop at any time. Liberapay is a non-profit, free-software platform that charges no fee: 100% of your donation goes to the project.",
+    donateButton: "Donate on Liberapay",
+    donateNote: "Liberapay charges no fee - 100% goes to the project.",
+    noAccountNote: "The donation account is being set up. In the meantime, write to us to show your support.",
+    contactAlternative: "Contact us",
+    articleCta: "Did this note enlighten you? Our work is independent, free of ads and trackers. Support it.",
+    articleCtaButton: "Support Nebula Forge",
+  },
+
   projectDetail: {
     backToPortfolio: "Back to Portfolio",
     status: "Status",

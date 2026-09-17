@@ -202,6 +202,23 @@ export interface FooterTranslations {
   copyright: string;
 }
 
+export interface SupportTranslations {
+  title: string;
+  subtitle: string;
+  whyTitle: string;
+  whyIndependence: string;
+  whyNoAds: string;
+  whyProject: string;
+  donateTitle: string;
+  donateDesc: string;
+  donateButton: string;
+  donateNote: string;
+  noAccountNote: string;
+  contactAlternative: string;
+  articleCta: string;
+  articleCtaButton: string;
+}
+
 export interface ErrorTranslations {
   notFoundTitle: string;
   notFoundMessage: string;
@@ -1112,6 +1129,7 @@ export interface Translations {
   careers: CareersTranslations;
   newsletter: NewsletterTranslations;
   sponsors: SponsorsTranslations;
+  support: SupportTranslations;
   projectDetail: ProjectDetailTranslations;
   simulator: SimulatorTranslations;
   glossary: GlossaryUITranslations;

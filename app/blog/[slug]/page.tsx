@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { isValidElement, type ReactNode } from "react";
-import { ArrowLeft, BookOpen, Calendar, Clock3, Globe, List } from "lucide-react";
+import { ArrowLeft, BookOpen, Calendar, Clock3, Globe, Heart, List } from "lucide-react";
 import { notFound } from "next/navigation";
 import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
@@ -157,6 +157,17 @@ export default async function BlogPostPage({ params, searchParams }: BlogPostPag
           </div>
         )}
       </article>
+
+      <div className="mx-auto max-w-4xl mt-12 rounded-2xl border border-border bg-card p-6 text-center">
+        <p className="text-muted-foreground">{t("support.articleCta")}</p>
+        <Link
+          href="/soutien"
+          className="mt-4 inline-flex items-center gap-2 rounded-lg bg-royal-orange px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-royal-orange/90"
+        >
+          <Heart className="h-4 w-4" aria-hidden="true" />
+          {t("support.articleCtaButton")}
+        </Link>
+      </div>
 
       <div className="mt-12 pt-8 border-t border-border">
         <Link

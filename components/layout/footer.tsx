@@ -5,7 +5,6 @@ import Image from "next/image";
 import { Instagram, Github, Youtube, Mail, MapPin, Heart } from "lucide-react";
 import { useTranslation } from "@/lib/i18n/provider";
 import { useMemo } from "react";
-import { SUPPORT_URL } from "@/lib/support";
 
 function MastodonIcon({ className }: { className?: string }) {
   return (
@@ -72,15 +71,13 @@ export default function Footer() {
             </Link>
             <p className="text-sm text-muted-foreground mb-4">{t("common.studioDescription")}</p>
 
-            <a
-              href={SUPPORT_URL || "/contact"}
-              target={SUPPORT_URL ? "_blank" : undefined}
-              rel={SUPPORT_URL ? "noopener noreferrer" : undefined}
+            <Link
+              href="/soutien"
               className="inline-flex items-center gap-2 rounded-lg bg-royal-orange/90 hover:bg-royal-orange text-white px-4 py-2.5 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-orange/40 focus-visible:ring-offset-2 mb-4"
             >
               <Heart className="w-4 h-4" aria-hidden="true" />
               {t("footer.support")}
-            </a>
+            </Link>
             <p className="text-xs text-muted-foreground mb-6">{t("footer.supportHint")}</p>
 
             <div className="flex gap-3 mb-6">

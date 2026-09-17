@@ -1052,6 +1052,23 @@ const fr: Translations = {
     ctaSubtitle: "Contactez-nous pour discuter des opportunités de commandite et des forfaits de partenariat personnalisés.",
   },
 
+  support: {
+    title: "Soutenir Nebula Forge",
+    subtitle: "Un contenu indépendant, sans publicité ni pisteurs. Votre soutien le rend possible.",
+    whyTitle: "Pourquoi nous soutenir ?",
+    whyIndependence: "**Indépendance** : nous ne dépendons d'aucun annonceur, d'aucun investisseur, d'aucune plateforme. Nos positions ne sont pas à vendre.",
+    whyNoAds: "**Sans publicité ni surveillance** : ce site ne vous traque pas. Pas de cookies publicitaires, pas de revente de données.",
+    whyProject: "**Un projet politique assumé** : réhabiliter la vérité historique sur le communisme, et construire les prémisses d'un programme pour Montréal et le monde. Ce travail exige du temps et des recherches.",
+    donateTitle: "Faire un don",
+    donateDesc: "Les dons via Liberapay sont récurrents (hebdomadaires, mensuels ou annuels) et vous pouvez les arrêter à tout moment. Liberapay est un logiciel libre à but non lucratif qui ne prélève aucune commission : 100 % de votre don va au projet.",
+    donateButton: "Faire un don sur Liberapay",
+    donateNote: "Liberapay ne prélève aucune commission - 100 % va au projet.",
+    noAccountNote: "Le compte de dons est en cours de création. En attendant, écrivez-nous pour manifester votre soutien.",
+    contactAlternative: "Nous contacter",
+    articleCta: "Cette note vous a éclairé ? Notre travail est indépendant, sans publicité ni pisteurs. Soutenez-le.",
+    articleCtaButton: "Soutenir Nebula Forge",
+  },
+
   projectDetail: {
     backToPortfolio: "Retour au portfolio",
     status: "Statut",

@@ -81,15 +81,20 @@ un verrou fournisseur, contraire au « Don't Do Evil ».
   discussion décentralisée (réponses Mastodon affichées/linkées) est la piste
   si l'engagement conversationnel devient souhaité - sans DB ni login sur NFW.
 
-## 3. Soutien financier volontaire
+## 3. Soutien financier volontaire (Liberapay)
 
-Un bouton « Nous soutenir / Support us » est ajouté dans le pied de page. Il
-pointe vers `NEXT_PUBLIC_SUPPORT_URL` (voir `.env.example`) et retombe sur
-`/contact` si la variable n'est pas définie.
+**Décision : Liberapay** (dons récurrents, logiciel libre AGPL, à but non
+lucratif, 0 % de commission). Ko-fi est reporté à une phase ultérieure pour les
+dons ponctuels.
 
-Valeurs à privilégier pour le choix de plateforme (cohérentes avec l'éthique du
-studio) : **Liberapay** (logiciel libre, sans commission sur les dons
-récurrents), **Open Collective**, **Ko-fi**, ou un **lien de paiement Stripe**.
+- **Page dédiée** : `/soutien` (titre, « pourquoi nous soutenir », bouton de don).
+- **Bouton pied de page** : pointe vers `/soutien`.
+- **Appel en fin d'article** : chaque note de blog se termine par un encart
+  « Soutenir Nebula Forge » pointant vers `/soutien`.
+- **Configuration** : `NEXT_PUBLIC_LIBERAPAY_USERNAME` (voir `.env.example`).
+  Tant que le compte n'est pas créé, `/soutien` affiche une note « en cours de
+  création » et renvoie vers le contact.
+- **Module** : `lib/support.ts` (`getLiberapayDonateUrl`, `getLiberapayProfileUrl`).
 
 ## 4. Phase 2 (implémentée) : outil d'authoring local-first
 

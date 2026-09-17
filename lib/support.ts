@@ -1,8 +1,23 @@
-// Voluntary financial support (donation) link.
+// Voluntary financial support via Liberapay.
 //
-// Set NEXT_PUBLIC_SUPPORT_URL in .env to your donation page
-// (Liberapay, Ko-fi, Open Collective, GitHub Sponsors, Stripe Payment Link...).
-// When unset, the "Support us" button falls back to the contact page.
+// Liberapay (https://liberapay.com) is a non-profit, free-software (AGPL)
+// donation platform for recurring contributions. It charges no fee on
+// donations: 100% of what a supporter gives goes to the project.
 //
-// This is a public link (no secret), inlined at build time for the static site.
-export const SUPPORT_URL: string = process.env.NEXT_PUBLIC_SUPPORT_URL ?? "";
+// Configuration:
+//   NEXT_PUBLIC_LIBERAPAY_USERNAME=<your-liberapay-username>
+//
+// Until the account is created and the variable is set, the support page
+// (/soutien) shows a "coming soon" note instead of a donate button.
+
+export const LIBERAPAY_USERNAME: string = process.env.NEXT_PUBLIC_LIBERAPAY_USERNAME ?? "";
+
+/** URL of the Liberapay donate page, or "" when the account is not configured. */
+export function getLiberapayDonateUrl(): string {
+  return LIBERAPAY_USERNAME ? `https://liberapay.com/${LIBERAPAY_USERNAME}/donate` : "";
+}
+
+/** URL of the Liberapay public profile, or "" when the account is not configured. */
+export function getLiberapayProfileUrl(): string {
+  return LIBERAPAY_USERNAME ? `https://liberapay.com/${LIBERAPAY_USERNAME}/` : "";
+}

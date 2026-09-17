@@ -45,6 +45,7 @@ Feature flags are defined in `lib/feature-flags.ts`. Flags control visibility of
 | `/` | Home | Static data, feature flags |
 | `/about` | Static | i18n translations |
 | `/contact` | Form | Resend email |
+| `/soutien` | Static | `lib/support.ts` + i18n (Liberapay donation) |
 | `/careers` | Static (`force-static`) | i18n translations |
 | `/partners` | Form | Resend email |
 | `/upcoming` | Static | `lib/projects.ts` + feature flags |
