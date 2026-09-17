@@ -260,6 +260,7 @@ const en: Translations = {
     longForm: "Long-form analysis",
     tableOfContents: "In this article",
     inThisArticle: "On this page",
+    dataTable: "Article data table",
     categories: {
       all: "All",
       economy: "Economy",

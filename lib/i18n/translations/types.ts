@@ -229,6 +229,7 @@ export interface BlogTranslations {
   longForm: string;
   tableOfContents: string;
   inThisArticle: string;
+  dataTable: string;
   categories: {
     all: string;
     economy: string;

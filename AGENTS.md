@@ -61,6 +61,8 @@ Every blog post MUST embody **at least one** of the ten evidence-based communica
 - Every post MUST pass the ethical test: does the technique make the reader **more** lucid, or less? Clickbait, manufactured FOMO, fear-mongering, and deception are forbidden regardless of effectiveness.
 - Anti-patterns are forbidden: seductive off-topic details, untranslated jargon, walls of raw numbers, misleading analogies, false neutrality, weak conclusions.
 - The page architecture is part of the writing contract: follow `docs/technical/blog-reading-architecture.md`. Use explicit `##`/`###` headings, keep the reading column measured, and choose short, structured, long-form, comparison, or simulator format according to the article's length and purpose.
+- Tables are only for small comparisons and must have semantic headers, an accessible name, units, a period, and a source. Graphs and illustrations must have a precise purpose, source, caption, text alternative, and nearby explanation; do not use 3D effects, truncated axes, or color alone to persuade.
+- `pnpm check:blog` is a blocking content guard. It checks bilingual content, Sources footers, structural headings, comparison structures, table syntax, image alternatives, and the derived format routing. It must run before lint, typecheck, tests, and build.
 - The canonical evidence base (with DOIs) is `docs/technical/blog-communication-strategies.md`. The skill `.agents/skills/blog-writing-style/SKILL.md` is its operational companion.
 
 ### Blog Research Rigor (NF-BLOG-003)

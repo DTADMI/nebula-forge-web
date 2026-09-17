@@ -48,6 +48,18 @@ Pour une comparaison, choisir le bon outil :
 
 Un graphe doit répondre à une question précise. Il doit afficher la période, l'unité, la source et les limites de la mesure. Un graphe sans source ou sans explication ajoute du décor mais peu de compréhension.
 
+### Tableaux de données
+
+Un tableau sert à comparer ou retrouver des valeurs. Il ne sert pas à mettre en page des paragraphes. La première ligne doit contenir des en-têtes explicites ; la page ajoute un nom accessible au tableau et les lecteurs d'écran reçoivent des cellules `th` identifiées comme en-têtes de colonne. Garder un tableau de comparaison à quelques colonnes et lignes utiles. Si la comparaison devient trop large, réduire le nombre de dimensions ou proposer plusieurs tableaux thématiques.
+
+Sur mobile, un tableau large reste défilable horizontalement dans sa propre zone. Le texte autour doit expliquer ce que le lecteur doit remarquer : le lecteur ne devrait pas avoir à deviner la conclusion en parcourant des chiffres. Les unités, la période, la population étudiée, les valeurs manquantes et la source apparaissent dans le texte ou dans une légende immédiatement associée.
+
+### Graphes, images et illustrations
+
+Une illustration doit remplir une fonction précise : montrer une tendance, expliquer une relation, situer un lieu, ou rendre un mécanisme compréhensible. Les graphes ne doivent pas utiliser de perspective 3D, d'axe tronqué ou de couleur seule pour dramatiser une différence. Afficher les unités, la période, les catégories et la source ; signaler les estimations, marges d'erreur et changements de définition.
+
+Une image informative reçoit un texte alternatif qui décrit l'information utile. Un graphe ou diagramme complexe demande deux niveaux de description : une phrase courte dans le texte alternatif et une description longue dans la légende ou le paragraphe voisin, avec les tendances et valeurs nécessaires. Une image décorative reçoit un texte alternatif vide et ne doit pas porter un argument. Les images de personnes ou de communautés doivent être contextualisées, créditées et choisies avec respect ; elles ne doivent pas réduire des groupes à leur souffrance.
+
 ## Choisir une architecture
 
 Une note courte peut rester en une colonne. Une analyse avec plusieurs sections doit offrir un sommaire. Une analyse longue doit donner des sections autonomes, rappeler le fil directeur au milieu et conclure avec une conséquence claire. Un débunk doit répéter une unité stable : affirmation, réalité documentée, conséquence.
@@ -71,6 +83,8 @@ Les tableaux ne doivent pas être compressés jusqu'à devenir illisibles. Sur u
 - Les chiffres ont-ils une source, une date, une unité et une mise en contexte ?
 - Les tableaux sont-ils courts et compréhensibles sur 320 px ?
 - Les images ont-elles un texte alternatif et une fonction réelle ?
+- Les graphes indiquent-ils axes, unités, période, source et incertitude ?
+- Les tableaux ont-ils des en-têtes sémantiques, une légende accessible et une seule question de comparaison ?
 - Le texte est-il aligné à gauche, assez grand et suffisamment espacé ?
 - La version française et la version anglaise suivent-elles la même logique ?
 - La conclusion rappelle-t-elle l'idée principale et la conséquence politique ou pratique ?
@@ -78,6 +92,9 @@ Les tableaux ne doivent pas être compressés jusqu'à devenir illisibles. Sur u
 ## Sources de recherche
 
 - W3C, *Understanding Success Criterion 1.4.8: Visual Presentation*, WCAG 2.2, https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html.
+- W3C, *Tables Tutorial*, https://www.w3.org/WAI/tutorials/tables/.
+- W3C, *Complex Images*, https://www.w3.org/WAI/tutorials/images/complex/.
+- W3C, *Understanding Success Criterion 1.1.1: Non-text Content*, WCAG 2.2, https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html.
 - web.dev, *Typography*, https://web.dev/learn/design/typography.
 - Nielsen Norman Group, Jakob Nielsen, *Legibility, Readability, and Comprehension: Making Users Read Your Words*, 2015, mis à jour 2022, https://www.nngroup.com/articles/legibility-readability-comprehension/.
 - Nebula Forge, `docs/technical/blog-communication-strategies.md`, patrons de communication et sources scientifiques.

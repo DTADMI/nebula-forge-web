@@ -41,7 +41,11 @@ Notre produit phare, **QuestHunt**, est déjà en ligne — il transforme la fa�
 
 > « Bâtir des expériences numériques immersives dans les jeux, les plateformes sociales, la finance et les outils créatifs. »
 
-Suivez notre parcours tandis que nous donnons vie à ces projets.`,
+Suivez notre parcours tandis que nous donnons vie à ces projets.
+
+---
+
+**Sources** : pages publiques et fiches de projet Nebula Forge Digital Studio dans ce dépôt (consultées le 17 septembre 2026).`,
     contentEn: `Every product we build starts with the same question: what would the world look like if software were designed for joy, discovery, and community - not for addiction, FOMO, and extraction?
 
 That question is why **Nebula Forge Digital Studio** exists. We are building a portfolio of digital products across gaming, social platforms, finance, and creative tools.
@@ -59,7 +63,11 @@ Our flagship product, **QuestHunt**, is already live — transforming how people
 
 > "Building immersive digital experiences across gaming, social platforms, finance, and creative tools."
 
-Follow our journey as we bring these projects to life.`,
+Follow our journey as we bring these projects to life.
+
+---
+
+**Sources**: Nebula Forge Digital Studio public project pages and project records in this repository (consulted September 17, 2026).`,
   },
   {
     id: "simulateur-redistribution",
@@ -5433,7 +5441,7 @@ Personnellement, je pense que la réponse est dans ce que l'allegorie ne montre 
 
 ---
 
-**Pour aller plus loin** : Karl Marx, *Critique du programme de Gotha* (1875) · Rosa Luxemburg, *Réforme ou révolution ?* (1899) · Thomas Piketty, *Le Capital au XXIe siècle* (Seuil, 2013).
+**Sources** : Karl Marx, *Critique du programme de Gotha* (1875) · Rosa Luxemburg, *Réforme ou révolution ?* (1899) · Thomas Piketty, *Le Capital au XXIe siècle* (Seuil, 2013).
 `,
     contentEn: `# The Pie - An Allegory on Seizing, Redistributing, and the Question That Has Divided the Left for 150 Years
 
@@ -5518,7 +5526,7 @@ I believe the answer lies in what the allegory doesn't show: the moment the queu
 
 ---
 
-**For further reading**: Karl Marx, *Critique of the Gotha Programme* (1875) · Rosa Luxemburg, *Reform or Revolution?* (1899) · Thomas Piketty, *Capital in the Twenty-First Century* (Harvard, 2014).
+**Sources**: Karl Marx, *Critique of the Gotha Programme* (1875) · Rosa Luxemburg, *Reform or Revolution?* (1899) · Thomas Piketty, *Capital in the Twenty-First Century* (Harvard, 2014).
 `,
   },
   {
@@ -10734,7 +10742,9 @@ Notre simulateur modélise la plupart de ces leviers : salaire à vie, impôt su
 
 ---
 
-**Ce programme synthétise les notes du blog** : logement, ville, services publics, santé, soin, éducation, alimentation, écologie, travail, démocratie, justice, financement. Chaque mesure renvoie à sa note détaillée (liens ci-dessus). La posture reste la même : véridique et objective sur les faits, explicitement marxiste, matérialiste, anti-impérialiste et décoloniale. `,
+**Ce programme synthétise les notes du blog** : logement, ville, services publics, santé, soin, éducation, alimentation, écologie, travail, démocratie, justice et financement. Chaque mesure renvoie à sa note détaillée (liens ci-dessus). La posture reste véridique et objective sur les faits, explicitement marxiste, matérialiste, anti-impérialiste et décoloniale.
+
+**Sources** : les sources primaires et études sont indiquées dans les notes détaillées liées à chaque mesure. `,
     contentEn: `From the start, this blog has announced its project: not only to critique capitalism, but to **"build the premises of a political program"** - a program that organizations, and especially Montreal, could take up. This note is those premises: no longer separate diagnoses, but **a program, assembled**.
 
 Every measure below is concrete, fundable, and already detailed in a dedicated note (link to each note). The principle uniting them fits in two words: **decommodify** and **democratize**. Take life out of the market, and give power back to the people.
@@ -10868,7 +10878,9 @@ Our simulator models most of these levers: lifetime wage, wealth tax, nationaliz
 
 ---
 
-**This program synthesizes the blog's notes**: housing, city, public services, health, care, education, food, ecology, work, democracy, justice, funding. Each measure points to its detailed note (links above). The stance remains the same: truthful and objective on the facts, explicitly Marxist, materialist, anti-imperialist, and decolonial. `,
+**This program synthesizes the blog's notes**: housing, the city, public services, health, care, education, food, ecology, work, democracy, justice, and funding. Each measure points to a detailed note whose primary sources and studies are listed there. The stance remains truthful and objective on the facts, explicitly Marxist, materialist, anti-imperialist, and decolonial.
+
+**Sources**: the primary sources and studies are listed in the detailed notes linked to each measure. `,
   },
 
   {

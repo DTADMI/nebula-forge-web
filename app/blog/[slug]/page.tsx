@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import type { ReactNode } from "react";
+import { isValidElement, type ReactNode } from "react";
 import { ArrowLeft, BookOpen, Calendar, Clock3, Globe, List } from "lucide-react";
 import { notFound } from "next/navigation";
 import Markdown from "react-markdown";
@@ -8,6 +8,7 @@ import remarkGfm from "remark-gfm";
 import rehypeSanitize from "rehype-sanitize";
 import { getBlogPost, getBlogPosts } from "@/lib/data";
 import { categoryBadgeColor } from "@/lib/blog-category-colors";
+import { getBlogReadingProfile, prepareBlogContent } from "@/lib/blog-reading";
 import { getServerTranslations } from "@/lib/i18n/server";
 
 interface BlogPostPageProps {
@@ -15,47 +16,11 @@ interface BlogPostPageProps {
   searchParams: Promise<{ lang?: string }>;
 }
 
-interface HeadingItem {
-  id: string;
-  level: 2 | 3;
-  label: string;
-}
-
 function plainText(value: ReactNode): string {
   if (typeof value === "string" || typeof value === "number") return String(value);
   if (Array.isArray(value)) return value.map(plainText).join("");
+  if (isValidElement<{ children?: ReactNode }>(value)) return plainText(value.props.children);
   return "";
-}
-
-function slugify(value: string): string {
-  return value
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-|-$/g, "") || "section";
-}
-
-function prepareContent(content: string, title: string): string {
-  const lines = content.split("\n");
-  const titleKey = slugify(title);
-  const firstHeading = lines.findIndex((line) => /^#\s+/.test(line.trim()));
-  if (firstHeading >= 0 && slugify(lines[firstHeading].trim().replace(/^#\s+/, "")) === titleKey) {
-    lines.splice(firstHeading, 1);
-    if (lines[firstHeading] === "") lines.splice(firstHeading, 1);
-  }
-  return lines.join("\n").trim();
-}
-
-function extractHeadings(content: string): HeadingItem[] {
-  const used = new Map<string, number>();
-  return [...content.matchAll(/^(##|###)\s+(.+)$/gm)].map((match) => {
-    const label = match[2].replace(/[*_`]/g, "").trim();
-    const base = slugify(label);
-    const count = used.get(base) ?? 0;
-    used.set(base, count + 1);
-    return { id: count === 0 ? base : `${base}-${count + 1}`, level: match[1].length as 2 | 3, label };
-  });
 }
 
 export async function generateMetadata({
@@ -95,18 +60,19 @@ export default async function BlogPostPage({ params, searchParams }: BlogPostPag
   const displayContent = useEn ? post.contentEn! : post.content;
   const displayTitle = useEn && post.titleEn ? post.titleEn : post.title;
   const displayExcerpt = useEn && post.excerptEn ? post.excerptEn : post.excerpt;
-  const content = prepareContent(displayContent ?? "", displayTitle);
-  const headings = extractHeadings(content);
-  const wordCount = content.trim().split(/\s+/).filter(Boolean).length;
-  const readingMinutes = Math.max(1, Math.ceil(wordCount / 220));
-  const isLongForm = wordCount >= 1800 || headings.length >= 6;
+  const content = prepareBlogContent(displayContent ?? "", displayTitle);
+  const profile = getBlogReadingProfile(post, content);
+  const { headings } = profile;
+  const isLongForm = profile.format === "long-form" || profile.format === "comparison";
   const headingIds = new Map<string, number>();
   const headingId = (children: ReactNode): string => {
     const label = plainText(children).trim();
-    const base = slugify(label);
-    const count = headingIds.get(base) ?? 0;
-    headingIds.set(base, count + 1);
-    return count === 0 ? base : `${base}-${count + 1}`;
+    const expected = headings.find((heading) => heading.label === label && !headingIds.has(heading.id));
+    if (expected) {
+      headingIds.set(expected.id, 1);
+      return expected.id;
+    }
+    return `section-${headingIds.size + 1}`;
   };
 
   // Build toggle URL
@@ -133,7 +99,11 @@ export default async function BlogPostPage({ params, searchParams }: BlogPostPag
         )}
       </div>
 
-      <article className={isLongForm ? "blog-layout blog-layout-long" : "blog-layout"}>
+      <article
+        className={`blog-layout blog-format-${profile.format} blog-audience-${profile.audience}${isLongForm ? " blog-layout-long" : ""}`}
+        data-blog-format={profile.format}
+        data-blog-audience={profile.audience}
+      >
         <header className="mx-auto max-w-4xl">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-muted-foreground mb-4">
           <span className={`rounded-full px-2.5 py-0.5 text-xs font-medium ${categoryBadgeColor(post.category ?? "")}`}>
@@ -152,7 +122,7 @@ export default async function BlogPostPage({ params, searchParams }: BlogPostPag
         <h1 className="text-balance text-4xl font-bold tracking-tight md:text-5xl">{displayTitle}</h1>
         {displayExcerpt && <p className="mt-6 max-w-3xl text-lg leading-8 text-muted-foreground md:text-xl">{displayExcerpt}</p>}
         <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 border-y border-border py-3 text-sm text-muted-foreground" aria-label={t("blog.articleDetails")}>
-          <span className="inline-flex items-center gap-1.5"><Clock3 className="h-4 w-4" aria-hidden />{t("blog.readingTime", { minutes: readingMinutes })}</span>
+          <span className="inline-flex items-center gap-1.5"><Clock3 className="h-4 w-4" aria-hidden />{t("blog.readingTime", { minutes: profile.readingMinutes })}</span>
           <span className="inline-flex items-center gap-1.5"><BookOpen className="h-4 w-4" aria-hidden />{t(isLongForm ? "blog.longForm" : "blog.articleFormat")}</span>
         </div>
         </header>
@@ -176,7 +146,8 @@ export default async function BlogPostPage({ params, searchParams }: BlogPostPag
               components={{
                 h2: ({ children, ...props }) => <h2 id={headingId(children)} {...props}>{children}</h2>,
                 h3: ({ children, ...props }) => <h3 id={headingId(children)} {...props}>{children}</h3>,
-                table: ({ children, ...props }) => <div className="blog-table-wrap"><table {...props}>{children}</table></div>,
+                table: ({ children, ...props }) => <div className="blog-table-wrap"><table aria-label={t("blog.dataTable")} {...props}><caption className="sr-only">{t("blog.dataTable")}</caption>{children}</table></div>,
+                th: ({ children, ...props }) => <th scope="col" {...props}>{children}</th>,
                 img: ({ alt, ...props }) => <img {...props} alt={alt ?? ""} loading="lazy" />,
               }}
             >

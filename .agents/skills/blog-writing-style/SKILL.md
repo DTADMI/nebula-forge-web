@@ -103,6 +103,16 @@ Writing quality includes the page shape. Choose the layout from `nebula-forge-we
 
 The NFW article renderer derives reading time, heading anchors, a table of contents, long-form treatment, responsive table overflow, and image loading from the Markdown. Authors still need to write the headings, sources, alt text, and explanatory captions correctly.
 
+## Evidence, tables, graphs, and illustrations
+
+Separate three layers in every note: **evidence** (what a source establishes), **interpretation** (the inference drawn from it), and **editorial position** (the political conclusion). Do not present a heuristic such as ABT, a narrative device, or a cognitive theory as a universal law. Social, psychological, and anthropological findings are situated and probabilistic; name the population, context, date, uncertainty, and limits when they matter.
+
+Use a table only for a small, explicit comparison. Give it column headers, a short accessible name, units, period, missing-value conventions, and a source. Keep prose out of cells when a list or separate subsection would be clearer. A wide table must remain scrollable on mobile and the surrounding prose must state the main finding.
+
+Use a graph or illustration only when it carries information that prose cannot carry as well. Include a precise caption, source, axes, units, period, uncertainty, and a nearby textual description of the trend. Avoid 3D effects, truncated axes, decorative gradients, and color-only distinctions. Complex visuals require a useful text alternative and a longer description. Images of people and communities need context and credit; never use suffering as decoration.
+
+The complete operational rules and the research sources are in `nebula-forge-web/docs/technical/blog-reading-architecture.md`.
+
 ## Pop culture, analogies, and humor
 
 - Film/anime/games are fine as **illuminating** references: *Matrix*, *Star Wars* (Death Star), *Dune* (spice = oil), *Fullmetal Alchemist* (equivalent exchange).

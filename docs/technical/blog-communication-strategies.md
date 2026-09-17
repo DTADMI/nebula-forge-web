@@ -305,3 +305,11 @@ La mise en page s'appuie sur des recommandations de lisibilité et d'accessibili
 - web.dev, *Typography*, https://web.dev/learn/design/typography : unités relatives, `clamp()` redimensionnable, ligne autour de 66 caractères et `line-height` sans unité.
 - Nielsen Norman Group, Jakob Nielsen, *Legibility, Readability, and Comprehension: Making Users Read Your Words*, 2015, mis à jour 2022, https://www.nngroup.com/articles/legibility-readability-comprehension/ : distinction entre visibilité, facilité de lecture et compréhension ; taille confortable, contraste et typographie simple.
 - ISO, *ISO 24495-3:2026 Plain language - Part 3: Science writing* : rédaction scientifique en langage clair, à appliquer avec les règles de vérification factuelle et de position éditoriale de NFW.
+
+## 5. Rigueur des sciences humaines et des techniques d'engagement
+
+Les techniques de narration rendent une idée plus facile à suivre, mais elles ne prouvent pas que l'idée est vraie. Chaque note sépare explicitement trois niveaux : ce que les sources établissent, l'interprétation de l'auteur et la position politique de NFW. Les résultats de psychologie, sociologie et anthropologie doivent être présentés avec leur population, leur contexte, leur période et leurs limites ; une étude située ne devient pas une loi universelle sur « l'humain ».
+
+Le patron ABT (And, But, Therefore), l'écart de curiosité, l'analogie et le récit sont des outils de composition. Ils peuvent améliorer l'orientation et l'intérêt, mais leur efficacité dépend du public, du sujet et de la qualité de l'argument. Ils ne doivent jamais servir à cacher une incertitude, à remplacer une source ou à créer une fausse urgence. La curiosité doit être refermée par une réponse réelle, et toute analogie doit indiquer où elle cesse de fonctionner.
+
+Une note captivante traite le lecteur comme un adulte capable de juger : elle nomme son point de vue, donne les éléments qui permettent de le vérifier, répond à l'objection la plus solide et reconnaît ce que ses données ne permettent pas de conclure. La ligne éditoriale engagée autorise la prise de position ; elle n'autorise ni la surinterprétation, ni la caricature des adversaires, ni l'effacement d'un fait défavorable.
