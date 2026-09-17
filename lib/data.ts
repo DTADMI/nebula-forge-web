@@ -13147,6 +13147,832 @@ The CSGU (lifetime wage) module and public care, in our simulator, model a socie
 
 **Sources**: Oliver, *The Politics of Disablement* (1990, the social model of disability) · Garland-Thomson, *Extraordinary Bodies* (1997) · Finkelstein, *Attitudes and Disabled People* (1980) · *Nothing about us without us* (disability movement) · McRuer, *Crip Theory* (2006) · Morris, *Pride Against Prejudice* (1991).`,
   },
+
+  {
+    id: "lexique-concepts-mots-lutte",
+    title: "Le lexique : les mots pour nommer le capitalisme (et le défaire)",
+    titleEn: "The lexicon: the words to name capitalism (and undo it)",
+    excerpt: "Dé-marchandisation, accumulation primitive, clôture des communs, capitalisme émotionnel, validisme, précariat... Les concepts clés du blog, chacun avec une définition courte et un lien vers sa note. Nommer, c'est déjà commencer à défaire.",
+    excerptEn: "Decommodification, primitive accumulation, enclosure of the commons, emotional capitalism, ableism, precariat... The blog's key concepts, each with a short definition and a link to its note. Naming is already the beginning of undoing.",
+    date: "2026-10-17",
+    category: "Philosophie politique",
+    slug: "lexique-concepts-mots-lutte",
+    content: `Ce blog emploie des mots précis, parce que nommer est le premier acte politique. Ce lexique regroupe les concepts clés, chacun avec une définition courte et un lien vers la note qui le développe. À garder sous la main.
+
+## Les mécanismes du capitalisme
+
+- **Accumulation primitive** : le moment originel où le capital s'est constitué par la **violence** - l'expulsion des paysans de leurs terres, l'esclavage, le pillage colonial - et non par « l'épargne » des entrepreneurs. Marx, *Le Capital*. Voir [l'archéologie du possible](/blog/avant-capitalisme-archeologie-du-possible-economie-morale).
+- **Accumulation par dépossession** : la version contemporaine, par David Harvey - le capital ne crée pas seulement de la richesse, il en **prend** (privatisation, dette, guerre). Voir [le tunnel de pillage](/blog/tunnel-accumulation-force-exploitation-legale).
+- **Clôture des communs** (*enclosure*) : la privatisation des biens communs (terres, eau, air, savoir), qui transforme un droit d'usage collectif en propriété privée. Voir [voler les communs](/blog/enclosure-communs-vol-revente-legislation).
+- **« Affamer la bête »** (*starve the beast*) : la stratégie de **sous-financement délibéré** des services publics, pour les rendre insupportables puis les privatiser. Voir [le délabrement programmé](/blog/pauperisation-services-publics-delabrement-programme-neoliberalisme).
+- **Financiarisation** : la domination du capital financier (spéculation, dette) sur l'économie réelle. Voir [la finance contre la société](/blog/finance-dette-monnaie-systeme-financier).
+
+## Les concepts politiques
+
+- **Dé-marchandisation** : sortir un bien ou un service de la logique du marché, pour en faire un **droit** (la santé, le logement, l'eau). Le fil rouge de tout le blog. Voir [le programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal).
+- **Économie morale** : la norme selon laquelle, en temps de crise, la communauté - et les riches - ont l'**obligation** de nourrir les pauvres. Le droit à la subsistance prime sur la propriété. Thompson, Scott. Voir [l'archéologie du possible](/blog/avant-capitalisme-archeologie-du-possible-economie-morale).
+- **Communisme ordinaire** : l'entraide quotidienne et sans calcul (« de chacun selon ses moyens, à chacun selon ses besoins ») que nous pratiquons tous·tes déjà - tenir la porte, aider, partager. Graeber. Voir [la nature humaine](/blog/mythe-nature-humaine-egoisme-cooperation-altruisme).
+- **Réalisme capitaliste** : la conviction qu'il n'y a pas d'alternative au capitalisme - « plus facile d'imaginer la fin du monde que la fin du capitalisme ». Fisher. Voir [l'art et l'imagination](/blog/art-culture-imagination-lutte).
+- **Hégémonie** : la domination qui passe par le **consentement** (les idées, la culture) plutôt que par la force seule. Gramsci. Voir [la fabrique du consentement](/blog/fabrication-consentement-propagande-medias).
+
+## Les concepts sur l'intime
+
+- **Capitalisme émotionnel** : la colonisation des affects et des relations par la logique du marché. Illouz. Voir [l'amour au prix du marché](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques).
+- **Amatonormativité** : l'hypothèse que tout le monde est « mieux » dans une relation amoureuse exclusive - qui dévalorise l'amitié et les autres liens. Brake. Voir [l'amitié](/blog/amitie-relation-democratique-neoliberalisme).
+- **Mononormativité** : la monogamie comme norme institutionnalisée, privilégiée par l'État. Schippers. Voir [la non-monogamie éthique](/blog/non-monogamie-ethique-polyamour-anarchie-relationnelle).
+- **Non-monogamie éthique (ENM)** : des relations non exclusives **consenties, communiquées, transparentes** - à distinguer de l'abus qui en usurpe le nom.
+
+## Les concepts sur le corps et la domination
+
+- **Validisme** : la norme du « corps productif », qui exclut les personnes handicapées. Voir [le corps productif](/blog/handicap-validisme-capitalisme).
+- **Précariat** : la classe des travailleur·euse·s précaires (gig, plateformes, intérim), sans sécurité. Voir [la classe](/blog/classe-ouvriere-precariat-analyse).
+- **TINA** (*There Is No Alternative*) : le slogan qui rend toute alternative « impensable ». Voir [la fabrique du consentement](/blog/fabrication-consentement-propagande-medias).
+- **Land Back** : le mouvement de **restitution des terres** aux peuples autochtones. Voir [la colonie qu'on ne voit pas](/blog/colonialisme-peuplement-terres-volees-land-back-decolonisation).
+- **Écosocialisme** : la planification **démocratique** de la production selon les besoins et les limites planétaires. Voir [le climat](/blog/climat-ecosocialisme-transition).
+
+## Les outils du programme
+
+- **Salaire à vie (CSGU)** : un revenu inconditionnel qui découple la survie de l'emploi - la condition matérielle de la liberté.
+- **Impôt sur la fortune (IRP)** : la taxation des très riches pour financer les services publics.
+- **Budget participatif** : les habitant·e·s décident directement d'une partie du budget. Voir [la démocratie directe](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).
+- **Justice réparatrice** : réparer le tort causé plutôt que punir. Voir [la justice](/blog/justice-reparatrice-prisons-alternatives-couts-prevention).
+
+Ce lexique est vivant : il s'enrichit à chaque note. Nommer, c'est déjà commencer à défaire.
+
+## Explorez dans le simulateur
+
+Le simulateur intègre un glossaire de 80+ termes, avec des infobulles sur chaque paramètre.
+
+👉 **[Accéder au simulateur](/simulator)** (onglet Glossaire)
+
+> On ne peut pas défaire ce qu'on ne sait pas nommer.
+
+---
+
+**Sources** : ce lexique synthétise les notes du blog ; chaque concept renvoie à sa note source (liens ci-dessus). Références principales : Marx, *Le Capital* ; Harvey ; Fisher, *Capitalist Realism* ; Graeber, *Debt* et *The Dawn of Everything* ; Illouz ; Brake ; Schippers ; Federici ; Gramsci. `,
+    contentEn: `This blog uses precise words, because naming is the first political act. This lexicon gathers the key concepts, each with a short definition and a link to the note that develops it. Keep it at hand.
+
+## The mechanisms of capitalism
+
+- **Primitive accumulation**: the originating moment when capital was constituted by **violence** - the expulsion of peasants from their land, slavery, colonial plunder - not by entrepreneurs' "savings". Marx, *Capital*. See [the archaeology of the possible](/blog/avant-capitalisme-archeologie-du-possible-economie-morale).
+- **Accumulation by dispossession**: the contemporary version, by David Harvey - capital does not only create wealth, it **takes** it (privatization, debt, war). See [the tunnel of plunder](/blog/tunnel-accumulation-force-exploitation-legale).
+- **Enclosure of the commons**: the privatization of common goods (land, water, air, knowledge), turning a collective use-right into private property. See [stealing the commons](/blog/enclosure-communs-vol-revente-legislation).
+- **"Starve the beast"**: the strategy of **deliberate underfunding** of public services, to make them unbearable then privatize them. See [deliberate decay](/blog/pauperisation-services-publics-delabrement-programme-neoliberalisme).
+- **Financialization**: the domination of financial capital (speculation, debt) over the real economy. See [finance against society](/blog/finance-dette-monnaie-systeme-financier).
+
+## The political concepts
+
+- **Decommodification**: taking a good or service out of market logic, to make it a **right** (health, housing, water). The through-line of the whole blog. See [the Montreal program](/blog/programme-montreal-politique-socialisme-municipal).
+- **Moral economy**: the norm that, in times of crisis, the community - and the rich - have an **obligation** to feed the poor. The right to subsistence trumps property. Thompson, Scott. See [the archaeology of the possible](/blog/avant-capitalisme-archeologie-du-possible-economie-morale).
+- **Everyday communism**: the daily, uncounted mutual aid ("from each according to ability, to each according to need") we all already practise - holding doors, helping, sharing. Graeber. See [human nature](/blog/mythe-nature-humaine-egoisme-cooperation-altruisme).
+- **Capitalist realism**: the conviction that there is no alternative to capitalism - "easier to imagine the end of the world than the end of capitalism". Fisher. See [art and imagination](/blog/art-culture-imagination-lutte).
+- **Hegemony**: domination through **consent** (ideas, culture) rather than force alone. Gramsci. See [manufacturing consent](/blog/fabrication-consentement-propagande-medias).
+
+## The concepts on intimacy
+
+- **Emotional capitalism**: the colonization of affects and relationships by market logic. Illouz. See [love at market price](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques).
+- **Amatonormativity**: the assumption that everyone is "better off" in an exclusive romantic relationship - which devalues friendship and other bonds. Brake. See [friendship](/blog/amitie-relation-democratique-neoliberalisme).
+- **Mononormativity**: monogamy as an institutionalized norm, privileged by the State. Schippers. See [ethical non-monogamy](/blog/non-monogamie-ethique-polyamour-anarchie-relationnelle).
+- **Ethical non-monogamy (ENM)**: non-exclusive relationships that are **consented, communicated, transparent** - to be distinguished from the abuse that usurps its name.
+
+## The concepts on the body and domination
+
+- **Ableism**: the norm of the "productive body", which excludes disabled people. See [the productive body](/blog/handicap-validisme-capitalisme).
+- **Precariat**: the class of precarious workers (gig, platforms, temp), without security. See [the class](/blog/classe-ouvriere-precariat-analyse).
+- **TINA** (*There Is No Alternative*): the slogan that makes any alternative "unthinkable". See [manufacturing consent](/blog/fabrication-consentement-propagande-medias).
+- **Land Back**: the movement for the **return of land** to Indigenous peoples. See [the colony we don't see](/blog/colonialisme-peuplement-terres-volees-land-back-decolonisation).
+- **Ecosocialism**: the **democratic** planning of production according to needs and planetary limits. See [the climate](/blog/climat-ecosocialisme-transition).
+
+## The tools of the program
+
+- **Lifetime wage (CSGU)**: an unconditional income decoupling survival from employment - the material condition of freedom.
+- **Wealth tax (IRP)**: taxing the very rich to fund public services.
+- **Participatory budgeting**: inhabitants directly decide part of the budget. See [direct democracy](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).
+- **Restorative justice**: repairing the harm rather than punishing. See [justice](/blog/justice-reparatrice-prisons-alternatives-couts-prevention).
+
+This lexicon is alive: it grows with each note. Naming is already the beginning of undoing.
+
+## Explore in the simulator
+
+The simulator integrates a glossary of 80+ terms, with tooltips on every parameter.
+
+👉 **[Open the simulator](/simulator)** (Glossary tab)
+
+> You can't undo what you can't name.
+
+---
+
+**Sources**: this lexicon synthesizes the blog's notes; each concept points to its source note (links above). Main references: Marx, *Capital*; Harvey; Fisher, *Capitalist Realism*; Graeber, *Debt* and *The Dawn of Everything*; Illouz; Brake; Schippers; Federici; Gramsci. `,
+  },
+
+  {
+    id: "alienation-travail-sens-marx",
+    title: "L'aliénation : pourquoi ton travail n'a pas de sens (et comment le reprendre)",
+    titleEn: "Alienation: why your work has no meaning (and how to take it back)",
+    excerpt: "Tu passes ta vie à produire ce que tu ne posséderas jamais, sous des ordres que tu ne choisis pas, dans la concurrence contre tes semblables. Marx appelait ça l'aliénation. Graeber a montré que la moitié des emplois ne servent à rien. Voici le diagnostic, et la sortie.",
+    excerptEn: "You spend your life producing what you will never own, under orders you don't choose, in competition against your fellow humans. Marx called it alienation. Graeber showed half of jobs are pointless. Here is the diagnosis, and the exit.",
+    date: "2026-10-18",
+    category: "Philosophie politique",
+    slug: "alienation-travail-sens-marx",
+    content: `En 1844, un jeune Marx de 26 ans écrit des manuscrits qui ne seront publiés qu'après sa mort. Il y pose un concept qui deviendra le cœur de sa critique : l'**aliénation**. Presque deux siècles plus tard, ce concept décrit mieux que jamais notre rapport au travail. Cette note l'explique, en complément de nos notes sur [la classe](/blog/classe-ouvriere-precariat-analyse) et [la dépression](/blog/sante-mentale-sens-capitalisme).
+
+## Les quatre aliénations de Marx
+
+Pour Marx, le travail devrait être l'**expression** de l'humain - la manière dont on transforme le monde et s'y réalise. Sous le capitalisme, il devient son **contraire** : une torture. Quatre aliénations :
+
+1. **Du produit** : le·a travailleur·euse fabrique ce qu'iel ne **possédera jamais**. La chaise qu'iel assemble, la voiture qu'iel monte, le code qu'iel écrit appartiennent à d'autres. Plus iel produit, plus iel s'appauvrit.
+
+2. **De l'acte** : le travail n'est pas une expression libre, c'est une **contrainte**. On ne travaille pas parce qu'on veut créer, mais parce qu'il faut survivre. Le travail « forcé » est, dit Marx, « la mortification de l'humain ».
+
+3. **De l'être générique** : l'humain est l'animal qui **crée librement**. Le réduire à une machine qui produit pour survivre, c'est le séparer de sa nature. On ne vit plus : on **fonctionne**.
+
+4. **Des autres** : le travail capitaliste met les humains en **concurrence**. Au lieu de coopérer pour créer ensemble, on se bat pour les miettes. L'aliénation, c'est aussi la solitude.
+
+## Les « bullshit jobs » : la moitié des emplois ne servent à rien
+
+En 2018, l'anthropologue **David Graeber** a donné à l'aliénation un visage contemporain : les **« bullshit jobs »** - ces emplois que **même ceux qui les occupent jugent inutiles**. Des armées de gestionnaires, de coordinateurs, de consultants, de « middle managers » dont le travail ne produit **rien** - ni bien, ni service utile.
+
+Graeber a montré l'absurdité : le capitalisme, qui se prétend le système de l'efficacité, **multiplie les emplois inutiles** (pendant qu'il sous-paye les emplois utiles - soignantes, éboueurs, enseignants). Pourquoi ? Parce que la valeur d'un emploi n'y est pas mesurée à son **utilité**, mais à sa capacité à générer du **profit** et du **contrôle**.
+
+Le résultat est une souffrance spécifique : non pas la fatigue de trop travailler, mais le **vide** de travailler pour rien. Graeber cite des milliers de témoignages : des gens payés à ne rien faire d'utile, qui se sentent **niés**.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « Le travail rend libre »
+
+**Ce qu'on nous dit** : c'est par le travail qu'on s'accomplit (le slogan nazi « Arbeit macht frei » est la version extrême de ce mythe).
+
+**La réalité** : le travail **salarié** ne rend pas libre - il **aliène**. Ce qui rend libre, c'est le travail **choisi**, **créatif**, **autonome** - c'est-à-dire exactement ce que le capitalisme supprime en le transformant en emploi.
+
+### Mythe 2 : « C'est la nature du travail : il faut bien gagner sa vie »
+
+**Ce qu'on nous dit** : le travail a toujours été une contrainte, c'est la vie.
+
+**La réalité** : la distinction entre « travail » (expression créative) et « emploi » (vente de son temps) est capitale. Le **travail** est aussi vieux que l'humanité et peut être une joie ; l'**emploi** - vendre son temps à un patron - est une invention récente et aliénante. (Voir [notre archéologie du possible](/blog/avant-capitalisme-archeologie-du-possible-economie-morale).)
+
+### Mythe 3 : « Les bullshit jobs, c'est une exagération »
+
+**Ce qu'on nous dit** : tout emploi a son utilité, sinon il n'existerait pas.
+
+**La réalité** : la logique du profit et du contrôle **crée** des emplois inutiles (les enquêtes de Graeber : ~40 % des travailleurs jugent leur emploi inutile). L'utilité n'est pas le critère : le profit l'est.
+
+## La stratégie : désaliéner le travail
+
+**1. L'autogestion.** Les travailleur·euse·s décident **de leur travail** : quoi produire, comment, à quel rythme. Contre l'ordre patronal, la **décision collective** (voir [notre note sur le syndicalisme](/blog/syndicalisme-histoire-mythes-strategies-gauche) et Mondragon).
+
+**2. Réduire le temps de travail.** Moins de temps vendu, plus de temps **à soi**. La semaine de 32 h, le salaire à vie (CSGU) : découpler la survie de l'emploi.
+
+**3. Supprimer les bullshit jobs.** Démocratiser l'économie pour produire selon les **besoins**, pas le profit - et les emplois inutiles s'évanouiront, pendant que les emplois utiles seront enfin **reconnus** (et payés).
+
+**4. Réhabiliter le travail créatif.** Le travail comme **expression**, pas comme survie. Une société qui produit pour les besoins libère le temps et l'énergie de créer - pour le plaisir de créer.
+
+**5. La coopération contre la concurrence.** Désaliéner le travail, c'est aussi réparer la 4e aliénation : transformer la concurrence en **solidarité** entre travailleur·euse·s.
+
+La leçon de Marx et de Graeber est la même : **le problème n'est pas le travail - c'est l'emploi.** Le travail peut être une joie ; l'emploi, lui, est une aliénation. Le libérer, c'est rendre au travail son sens - et aux humains leur humanité.
+
+## Explorez dans le simulateur
+
+Le module CSGU (salaire à vie), la réduction du temps de travail et l'autogestion, dans notre simulateur, modélisent la désaliénation. Activez-les et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> Le travail n'est pas le problème. C'est de ne pas en être maître.
+
+---
+
+**Sources** : Marx, *Manuscrits de 1844* (les quatre aliénations) · Graeber, *Bullshit Jobs* (2018, ~40 % d'emplois jugés inutiles) · Fromm, *La Société saine* (1955) · Gorz, *Métamorphoses du travail* (1988) · Lafargue, *Le Droit à la paresse* (1880) · Braverman, *Travail et capitalisme monopoliste* (1974).`,
+    contentEn: `In 1844, a 26-year-old Marx wrote manuscripts published only after his death. He laid down a concept that became the heart of his critique: **alienation**. Nearly two centuries later, this concept describes our relation to work better than ever. This note explains it, completing our notes on [class](/blog/classe-ouvriere-precariat-analyse) and [depression](/blog/sante-mentale-sens-capitalisme).
+
+## Marx's four alienations
+
+For Marx, work should be the **expression** of the human - how we transform the world and fulfil ourselves in it. Under capitalism, it becomes its **opposite**: a torture. Four alienations:
+
+1. **From the product**: the worker makes what they will **never own**. The chair they assemble, the car they build, the code they write belong to others. The more they produce, the poorer they become.
+
+2. **From the act**: work is not free expression, it is **constraint**. We work not because we want to create, but because we must survive. Forced labour is, says Marx, "the mortification of the human".
+
+3. **From species-being**: the human is the animal that **creates freely**. Reducing it to a machine that produces to survive separates it from its nature. We no longer live: we **function**.
+
+4. **From others**: capitalist work puts humans in **competition**. Instead of cooperating to create together, we fight over scraps. Alienation is also loneliness.
+
+## "Bullshit jobs": half of jobs are pointless
+
+In 2018, anthropologist **David Graeber** gave alienation a contemporary face: **"bullshit jobs"** - jobs that **even those who hold them judge useless**. Armies of managers, coordinators, consultants, "middle managers" whose work produces **nothing** - no good, no useful service.
+
+Graeber showed the absurdity: capitalism, which claims to be the system of efficiency, **multiplies useless jobs** (while underpaying useful ones - caregivers, garbage collectors, teachers). Why? Because the value of a job is not measured by its **usefulness**, but by its capacity to generate **profit** and **control**.
+
+The result is a specific suffering: not the fatigue of overwork, but the **void** of working for nothing. Graeber cites thousands of testimonies: people paid to do nothing useful, who feel **annulled**.
+
+## What they tell us / The reality
+
+### Myth 1: "Work sets you free"
+
+**What they tell us**: it is through work that we fulfil ourselves (the Nazi slogan "Arbeit macht frei" is the extreme version).
+
+**The reality**: **wage** labour does not free - it **alienates**. What frees is **chosen, creative, autonomous** work - exactly what capitalism suppresses by turning it into a job.
+
+### Myth 2: "It's the nature of work: you have to earn a living"
+
+**What they tell us**: work has always been a constraint, that's life.
+
+**The reality**: the distinction between "work" (creative expression) and "job" (selling one's time) is crucial. **Work** is as old as humanity and can be a joy; the **job** - selling your time to a boss - is a recent, alienating invention. (See [our archaeology of the possible](/blog/avant-capitalisme-archeologie-du-possible-economie-morale).)
+
+### Myth 3: "Bullshit jobs are an exaggeration"
+
+**What they tell us**: every job has its use, or it wouldn't exist.
+
+**The reality**: the logic of profit and control **creates** useless jobs (Graeber's surveys: ~40% of workers judge their job useless). Usefulness is not the criterion: profit is.
+
+## The strategy: de-alienate work
+
+**1. Self-management.** Workers decide **their work**: what to produce, how, at what pace. Against the boss's order, **collective decision** (see [our note on unions](/blog/syndicalisme-histoire-mythes-strategies-gauche) and Mondragon).
+
+**2. Reduce working time.** Less time sold, more time **for oneself**. The 32-hour week, the lifetime wage (CSGU): decouple survival from employment.
+
+**3. Abolish bullshit jobs.** Democratize the economy to produce according to **needs**, not profit - and useless jobs will vanish, while useful jobs will finally be **recognized** (and paid).
+
+**4. Rehabilitate creative work.** Work as **expression**, not survival. A society producing for needs frees the time and energy to create - for the pleasure of creating.
+
+**5. Cooperation against competition.** De-alienating work is also repairing the 4th alienation: turning competition into **solidarity** between workers.
+
+The lesson of Marx and Graeber is the same: **the problem is not work - it is the job.** Work can be a joy; the job is an alienation. Freeing it is giving work back its meaning - and humans their humanity.
+
+## Explore in the simulator
+
+The CSGU (lifetime wage) module, reduced working time, and self-management, in our simulator, model de-alienation. Activate them and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> Work is not the problem. Not being its master is.
+
+---
+
+**Sources**: Marx, *Economic and Philosophic Manuscripts of 1844* (the four alienations) · Graeber, *Bullshit Jobs* (2018, ~40% of jobs judged useless) · Fromm, *The Sane Society* (1955) · Gorz, *Critique of Economic Reason* (1988) · Lafargue, *The Right to Be Lazy* (1880) · Braverman, *Labor and Monopoly Capital* (1974).`,
+  },
+
+  {
+    id: "ville-champ-de-bataille-lefebvre-harvey",
+    title: "La ville est un champ de bataille : le droit à la ville contre la gentrification",
+    titleEn: "The city is a battlefield: the right to the city against gentrification",
+    excerpt: "On nous dit que la ville est un décor neutre, que la gentrification est le « progrès ». Faux. La ville est un produit du capital (Lefebvre, Harvey), et le droit à la ville est un droit à la FAIRE, pas à la subir. Voici la bataille, et comment la gagner.",
+    excerptEn: "We are told the city is a neutral setting, that gentrification is 'progress'. False. The city is a product of capital (Lefebvre, Harvey), and the right to the city is a right to MAKE it, not endure it. Here is the battle, and how to win it.",
+    date: "2026-10-19",
+    category: "Démocratie & Société",
+    slug: "ville-champ-de-bataille-lefebvre-harvey",
+    content: `En 1968, le philosophe Henri Lefebvre publie un livre au titre devenu slogan : *Le droit à la ville*. Sa thèse : la ville n'est pas un décor où se déroule la vie - c'est un **produit du capital**, façonné pour le profit, et le « droit à la ville » est le droit de **la faire**, pas de la subir. Cette note prolonge [notre note sur la ville vivable](/blog/ville-vivable-design-urbain-capitalisme), en allant à l'économie politique de l'espace.
+
+## La ville comme produit du capital
+
+Lefebvre, puis David Harvey, ont montré que l'**urbanisation est un processus capitaliste** : le capital **construit la ville** comme il construit des usines - pour absorber ses surplus, pour spéculer, pour contrôler.
+
+Harvey nomme le mécanisme : l'urbanisation absorbe le **capital excédentaire**. Quand le capital ne sait plus où investir (usines saturées, marchés saturés), il se jette dans la **pierre** - les gratte-ciel, les autoroutes, les lotissements. Chaque crise du capitalisme produit une frénésie de construction (et de destruction), où des quartiers entiers sont rasés et reconstruits pour le profit.
+
+La **gentrification** en est la forme la plus visible : le capital rachète un quartier populaire, en chasse les habitant·e·s (par les loyers, les évictions, la spéculation), et le revend aux riches. La « revitalisation » n'est pas un progrès : c'est une **expulsion**.
+
+## Le temps de transport volé
+
+À cette production de l'espace s'ajoute une aliénation quotidienne : le **trajet**. Le capital a séparé le lieu de travail du lieu de vie, et nous vend ce déplacement comme « normal ». Des heures par semaine - non payées, non comptées - englouties dans le métro-boulot-dodo, la voiture, les bouchons. Le temps de transport est du **temps de vie volé**, arraché au repos, à la famille, aux ami·e·s, à la lutte. (Nous l'avons mentionné dans [notre note sur l'amitié](/blog/amitie-relation-democratique-neoliberalisme).)
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « La ville est neutre, c'est juste là où on vit »
+
+**Ce qu'on nous dit** : la ville est un décor, un contenant.
+
+**La réalité** : la ville est **produite** par des rapports de pouvoir. Chaque rue, chaque immeuble, chaque zonage est une **décision politique** - qui sert quelqu'un, et desservit quelqu'un d'autre. La question n'est pas « comment aménager la ville ? » mais « **pour qui** ? ».
+
+### Mythe 2 : « La gentrification, c'est le progrès et la revitalisation »
+
+**Ce qu'on nous dit** : les quartiers « s'améliorent », c'est bien.
+
+**La réalité** : la gentrification est une **expulsion**. Les habitant·e·s qui ont fait vivre le quartier en sont chassé·e·s, et leurs commerces, leurs lieux, leurs vies sont remplacés par le profit. Le « progrès » est un euphémisme pour la **dépossession**.
+
+### Mythe 3 : « Le trajet, c'est le prix à payer pour travailler »
+
+**Ce qu'on nous dit** : habiter loin, c'est un choix.
+
+**La réalité** : c'est un choix **imposé** - par les prix du logement, qui repoussent les travailleur·euse·s loin des centres. Le trajet n'est pas un choix : c'est une **taxe sur les pauvres**, en temps et en argent.
+
+## La stratégie : le droit à la ville
+
+**1. La ville pour les habitant·e·s, pas pour le profit.** Contre la spéculation immobilière : plafonner les loyers, taxer les logements vacants, exproprier les spéculateurs (voir [notre note sur le logement](/blog/mythes-logement-abordable-montreal)).
+
+**2. Contre la gentrification → la propriété collective.** Les fiducies foncières communautaires, le logement social massif, la propriété coopérative : sortir le logement du marché.
+
+**3. Contre le temps de transport volé → la ville des proximités.** La « ville du quart d'heure » : tout (travail, école, soin, commerce) à 15 minutes, à pied ou à vélo. Réduire le trajet, c'est rendre le temps.
+
+**4. La gratuité des transports.** Métro, tram, vélo publics et gratuits : la mobilité comme droit, pas comme marchandise.
+
+**5. Le droit de faire la ville.** Budgets participatifs, assemblées de quartier, plans d'urbanisme décidés par les habitant·e·s - pas par les promoteurs. (Voir [notre note sur la démocratie directe](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).)
+
+La leçon de Lefebvre est un programme : **la ville n'est pas à subir, elle est à faire.** La reprendre - contre la spéculation, contre la gentrification, contre le temps volé - c'est reprendre un des lieux les plus décisifs de la lutte.
+
+## Explorez dans le simulateur
+
+Le module « urbanisme » et « nationalisation » de notre simulateur modélise la ville hors du marché. Activez-les et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> La ville n'est pas un décor. C'est une conquête.
+
+---
+
+**Sources** : Lefebvre, *Le droit à la ville* (1968) et *La production de l'espace* (1974) · Harvey, *Géographie de la domination* et *Le capitalisme contre le droit à la ville* (2008) · *La gentrification* (Smith, *The New Urban Frontier*, 1996) · Moreno, *La ville du quart d'heure* (2020) · *Le temps de transport* (études sur la mobilité) · Oldenburg, *The Great Good Place* (1989).`,
+    contentEn: `In 1968, philosopher Henri Lefebvre published a book whose title became a slogan: *The Right to the City*. His thesis: the city is not a setting where life unfolds - it is a **product of capital**, shaped for profit, and the "right to the city" is the right to **make it**, not endure it. This note extends [our note on the livable city](/blog/ville-vivable-design-urbain-capitalisme), going into the political economy of space.
+
+## The city as a product of capital
+
+Lefebvre, then David Harvey, showed that **urbanization is a capitalist process**: capital **builds the city** as it builds factories - to absorb its surpluses, to speculate, to control.
+
+Harvey names the mechanism: urbanization absorbs **surplus capital**. When capital no longer knows where to invest (saturated factories, saturated markets), it throws itself into **stone** - skyscrapers, highways, subdivisions. Every crisis of capitalism produces a frenzy of construction (and destruction), where whole neighbourhoods are razed and rebuilt for profit.
+
+**Gentrification** is its most visible form: capital buys up a working-class neighbourhood, drives out its inhabitants (through rents, evictions, speculation), and resells it to the rich. "Revitalization" is not progress: it is an **expulsion**.
+
+## Stolen commuting time
+
+To this production of space is added a daily alienation: the **commute**. Capital separated the workplace from the home, and sells us this displacement as "normal". Hours per week - unpaid, uncounted - swallowed in the metro-work-sleep grind, the car, the traffic jams. Commuting time is **stolen life time**, torn from rest, family, friends, struggle. (We mentioned it in [our note on friendship](/blog/amitie-relation-democratique-neoliberalisme).)
+
+## What they tell us / The reality
+
+### Myth 1: "The city is neutral, it's just where we live"
+
+**What they tell us**: the city is a setting, a container.
+
+**The reality**: the city is **produced** by power relations. Every street, every building, every zoning is a **political decision** - serving someone, disserving another. The question is not "how to plan the city?" but "**for whom?**".
+
+### Myth 2: "Gentrification is progress and revitalization"
+
+**What they tell us**: neighbourhoods "improve", that's good.
+
+**The reality**: gentrification is an **expulsion**. The inhabitants who made the neighbourhood live are driven out, and their shops, their places, their lives are replaced by profit. "Progress" is a euphemism for **dispossession**.
+
+### Myth 3: "The commute is the price of working"
+
+**What they tell us**: living far is a choice.
+
+**The reality**: it is an **imposed** choice - by housing prices, which push workers far from the centres. The commute is not a choice: it is a **tax on the poor**, in time and money.
+
+## The strategy: the right to the city
+
+**1. The city for inhabitants, not for profit.** Against real-estate speculation: cap rents, tax vacant homes, expropriate speculators (see [our note on housing](/blog/mythes-logement-abordable-montreal)).
+
+**2. Against gentrification -> collective ownership.** Community land trusts, massive social housing, cooperative property: take housing out of the market.
+
+**3. Against stolen commuting time -> the city of proximities.** The "15-minute city": everything (work, school, care, shops) within 15 minutes, on foot or by bike. Reducing the commute is giving back time.
+
+**4. Free transit.** Public, free metro, tram, bike: mobility as a right, not a commodity.
+
+**5. The right to make the city.** Participatory budgets, neighbourhood assemblies, urban plans decided by inhabitants - not developers. (See [our note on direct democracy](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).)
+
+Lefebvre's lesson is a program: **the city is not to be endured, it is to be made.** Taking it back - against speculation, against gentrification, against stolen time - is taking back one of the most decisive sites of the struggle.
+
+## Explore in the simulator
+
+The "urbanism" and "nationalization" modules of our simulator model the city outside the market. Activate them and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> The city is not a setting. It is a conquest.
+
+---
+
+**Sources**: Lefebvre, *The Right to the City* (1968) and *The Production of Space* (1974) · Harvey, *The Urban Experience* and *The Right to the City* (2008) · *Gentrification* (Smith, *The New Urban Frontier*, 1996) · Moreno, *The 15-Minute City* (2020) · *Commuting time* (mobility studies) · Oldenburg, *The Great Good Place* (1989).`,
+  },
+
+  {
+    id: "planification-democratique-decentralisee-participative",
+    title: "Planifier sans Staline ni marché : la planification démocratique",
+    titleEn: "Planning without Stalin or the market: democratic planning",
+    excerpt: "« Plan ou marché ? » est un faux débat : le marché est chaotique, et le « plan » soviétique était une dictature. Il existe une troisième voie : la planification démocratique, décentralisée et contextuelle. Voici ses mécanismes, de Cybersyn au parecon.",
+    excerptEn: "'Plan or market?' is a false debate: the market is chaotic, and the Soviet 'plan' was a dictatorship. There is a third way: democratic, decentralized, contextual planning. Here are its mechanisms, from Cybersyn to parecon.",
+    date: "2026-10-20",
+    category: "Économie politique",
+    slug: "planification-democratique-decentralisee-participative",
+    content: `On nous répète le même faux choix depuis un siècle : soit le **marché** (chaotique, inégalitaire, mais « libre »), soit le **plan** (soviétique, bureaucratique, autoritaire). Ce débat est une **prison**. Il existe une troisième voie, et elle est aussi vieille que le socialisme : la **planification démocratique**. Cette note en expose les mécanismes, en complément de [notre note sur la démocratie directe](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).
+
+## Le faux débat : marché contre plan
+
+Le « marché libre » n'est pas libre : il est la dictature du profit, qui alloue les ressources non selon les besoins mais selon la **solvabilité**. Le « plan » soviétique n'était pas démocratique : c'était la dictature d'une bureaucratie, qui planifiait **d'en haut** sans consulter personne.
+
+La planification démocratique refuse les deux. Son principe : **celles et ceux qui produisent et consomment décident ensemble** - de quoi produire, comment, pour qui. C'est la planification **par le bas**, décentralisée, participative et contextuelle.
+
+## Les mécanismes : ça existe, ça a été pensé, parfois essayé
+
+**1. La « coordination négociée » de Pat Devine.** L'économiste Pat Devine propose de remplacer le marché et le plan central par des **négociations** entre producteur·rice·s, consommateur·rice·s et communautés - sur la base de l'information partagée. Chaque décision économique se prend **là où elle s'applique**, par celles et ceux qu'elle concerne.
+
+**2. Le « parecon » (économie participative).** Michael Albert et Robin Hahnel ont formalisé une économie où les **conseils de travailleur·euse·s et de consommateur·rice·s** planifient la production par itérations, avec des « emplois équilibrés » (chacun·e partage le travail gratifiant et le travail pénible) et une rémunération selon l'effort et le sacrifice.
+
+**3. Cybersyn, le projet d'Allende.** Au Chili, en 1971-1973, le gouvernement de Salvador Allende a construit **Cybersyn** : un réseau de téléscripteurs reliant les usines à un centre, pour **coordonner** l'économie en temps réel - non pas pour la commander d'en haut, mais pour **informer** les travailleur·euse·s et permettre des décisions décentralisées. Le projet a été détruit par le coup d'État de Pinochet en 1973.
+
+**4. Les exemples réels.** Le **Kerala** (Inde) a décentralisé la planification vers des assemblées de quartier (voir [notre archéologie du possible](/blog/avant-capitalisme-archeologie-du-possible-economie-morale)). **Porto Alegre** a fait décider son budget aux habitant·e·s. Ce sont des fragments - mais des fragments **qui marchent**.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « La planification, c'est l'URSS, le goulag et la pénurie »
+
+**Ce qu'on nous dit** : planifier, c'est la dictature et les files d'attente.
+
+**La réalité** : l'URSS était une **dictature bureaucratique**, pas une planification démocratique. Confondre les deux, c'est comme dire « la démocratie, c'est la Corée du Nord » (qui s'appelle « démocratique »). La planification **par le bas** est le contraire du plan central : c'est la **démocratie appliquée à l'économie**.
+
+### Mythe 2 : « Le marché est le seul système qui fonctionne »
+
+**Ce qu'on nous dit** : le marché alloue efficacement, la preuve, il produit l'abondance.
+
+**La réalité** : le marché produit l'**abondance pour les riches et la pénurie pour les pauvres**, le gaspillage (obsolescence programmée, bullshit jobs), et la destruction écologique. L'« efficacité » du marché est l'efficacité du profit, pas des besoins.
+
+### Mythe 3 : « C'est trop complexe pour être planifié »
+
+**Ce qu'on nous dit** : l'économie est trop compliquée, seul le marché peut la coordonner.
+
+**La réalité** : l'économie de guerre (1940-45) a été **planifiée** - et a produit plus que jamais. Le « problème du calcul » (l'argument de Hayek) présuppose une information centralisée ; la planification **décentralisée** repose sur l'information **locale**, là où elle est. La technologie (Cybersyn) rend la coordination décentralisée plus faisable que jamais.
+
+## La stratégie : planifier démocratiquement
+
+**1. Les conseils de travailleur·euse·s et d'habitant·e·s.** La base de la planification : des assemblées où l'on décide de la production et de la consommation.
+
+**2. L'information partagée.** La transparence totale des données économiques (ce que Cybersyn tentait) : pour décider, il faut savoir. Pas de secrets de marché.
+
+**3. La négociation contextuelle.** Chaque décision se prend **au plus près** de celles et ceux qu'elle touche - pas au sommet.
+
+**4. Les emplois équilibrés.** Partager le travail gratifiant et le travail pénible (parecon) : la fin de la division entre ceux qui pensent et ceux qui exécutent.
+
+**5. Produire pour les besoins, pas le profit.** Le critère de la planification démocratique : les **besoins humains** et les **limites planétaires**, pas la rentabilité.
+
+La leçon est simple : **on ne choisit pas entre le chaos du marché et la dictature du plan. On choisit la démocratie - appliquée à l'économie.** C'est ce qu'on appelle, depuis toujours, le socialisme.
+
+## Explorez dans le simulateur
+
+Notre simulateur modélise la planification écologique, la nationalisation et le budget participatif - des fragments de planification démocratique. Activez-les et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> Le marché n'est pas le seul horizon. La démocratie économique est possible - et elle a déjà commencé.
+
+---
+
+**Sources** : Devine, *Democracy and Economic Planning* (1988, coordination négociée) · Albert & Hahnel, *The Political Economy of Participatory Economics* (1991, parecon) · Medina, *Cybersyn* (2011, le projet d'Allende) · Kerala, *People's Plan Campaign* (Isaac & Franke) · Porto Alegre, budget participatif · Hayek, *The Use of Knowledge in Society* (1945, le problème du calcul) · Cockshott & Cottrell, *Towards a New Socialism* (1993).`,
+    contentEn: `We are told the same false choice for a century: either the **market** (chaotic, unequal, but "free"), or the **plan** (Soviet, bureaucratic, authoritarian). This debate is a **prison**. There is a third way, and it is as old as socialism: **democratic planning**. This note lays out its mechanisms, completing [our note on direct democracy](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).
+
+## The false debate: market versus plan
+
+The "free market" is not free: it is the dictatorship of profit, allocating resources not by needs but by **solvency**. The Soviet "plan" was not democratic: it was the dictatorship of a bureaucracy, planning **from above** without consulting anyone.
+
+Democratic planning refuses both. Its principle: **those who produce and consume decide together** - what to produce, how, for whom. It is planning **from below**, decentralized, participatory, and contextual.
+
+## The mechanisms: it exists, it has been thought, sometimes tried
+
+**1. Pat Devine's "negotiated coordination".** Economist Pat Devine proposes replacing the market and the central plan with **negotiations** between producers, consumers, and communities - on the basis of shared information. Each economic decision is made **where it applies**, by those it concerns.
+
+**2. "Parecon" (participatory economics).** Michael Albert and Robin Hahnel formalized an economy where **workers' and consumers' councils** plan production through iterations, with "balanced jobs" (everyone shares rewarding and tedious work) and remuneration by effort and sacrifice.
+
+**3. Cybersyn, Allende's project.** In Chile, in 1971-1973, Salvador Allende's government built **Cybersyn**: a network of telex machines linking factories to a centre, to **coordinate** the economy in real time - not to command it from above, but to **inform** workers and enable decentralized decisions. The project was destroyed by Pinochet's coup in 1973.
+
+**4. Real examples.** **Kerala** (India) decentralized planning to neighbourhood assemblies (see [our archaeology of the possible](/blog/avant-capitalisme-archeologie-du-possible-economie-morale)). **Porto Alegre** had its budget decided by inhabitants. These are fragments - but fragments that **work**.
+
+## What they tell us / The reality
+
+### Myth 1: "Planning is the USSR, the gulag and shortages"
+
+**What they tell us**: planning is dictatorship and queues.
+
+**The reality**: the USSR was a **bureaucratic dictatorship**, not democratic planning. Confusing the two is like saying "democracy is North Korea" (which calls itself "democratic"). Planning **from below** is the opposite of the central plan: it is **democracy applied to the economy**.
+
+### Myth 2: "The market is the only system that works"
+
+**What they tell us**: the market allocates efficiently - proof, it produces abundance.
+
+**The reality**: the market produces **abundance for the rich and scarcity for the poor**, waste (planned obsolescence, bullshit jobs), and ecological destruction. The market's "efficiency" is the efficiency of profit, not of needs.
+
+### Myth 3: "It's too complex to be planned"
+
+**What they tell us**: the economy is too complicated, only the market can coordinate it.
+
+**The reality**: the war economy (1940-45) was **planned** - and produced more than ever. Hayek's "calculation problem" presupposes centralized information; **decentralized** planning rests on **local** information, where it is. Technology (Cybersyn) makes decentralized coordination more feasible than ever.
+
+## The strategy: plan democratically
+
+**1. Workers' and inhabitants' councils.** The basis of planning: assemblies where production and consumption are decided.
+
+**2. Shared information.** Total transparency of economic data (what Cybersyn attempted): to decide, one must know. No market secrets.
+
+**3. Contextual negotiation.** Each decision is made **as close as possible** to those it touches - not at the top.
+
+**4. Balanced jobs.** Share rewarding and tedious work (parecon): the end of the division between those who think and those who execute.
+
+**5. Produce for needs, not profit.** The criterion of democratic planning: **human needs** and **planetary limits**, not profitability.
+
+The lesson is simple: **one does not choose between the chaos of the market and the dictatorship of the plan. One chooses democracy - applied to the economy.** That is what has always been called socialism.
+
+## Explore in the simulator
+
+Our simulator models ecological planning, nationalization, and participatory budgeting - fragments of democratic planning. Activate them and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> The market is not the only horizon. Economic democracy is possible - and it has already begun.
+
+---
+
+**Sources**: Devine, *Democracy and Economic Planning* (1988, negotiated coordination) · Albert & Hahnel, *The Political Economy of Participatory Economics* (1991, parecon) · Medina, *Cybernetic Revolutionaries* (2011, Cybersyn) · Kerala, *People's Plan Campaign* (Isaac & Franke) · Porto Alegre, participatory budgeting · Hayek, *The Use of Knowledge in Society* (1945, the calculation problem) · Cockshott & Cottrell, *Towards a New Socialism* (1993).`,
+  },
+
+  {
+    id: "dictature-automobile-routes-transports-lobbys",
+    title: "La dictature de l'automobile : routes, lobbys, et la guerre contre les transports en commun",
+    titleEn: "The dictatorship of the automobile: roads, lobbies, and the war on public transit",
+    excerpt: "Ajouter des voies aggrave les bouchons. Les panneaux ne sauvent pas : c'est le DESIGN de la route qui force le respect. Et si nos villes sont dépendantes de l'auto, c'est parce que des lobbys ont détruit les tramways. Voici l'histoire, les mythes, et la sortie.",
+    excerptEn: "Adding lanes worsens congestion. Signs don't save lives: it's the DESIGN of the road that forces respect. And if our cities depend on cars, it's because lobbies destroyed the streetcars. Here is the history, the myths, and the exit.",
+    date: "2026-10-21",
+    category: "Démocratie & Société",
+    slug: "dictature-automobile-routes-transports-lobbys",
+    content: `En 2011, l'ingénieur néerlandais Hans Monderman a fait une démonstration devenue célèbre : il a retiré **tous les panneaux, feux et marquages** d'une intersection, l'a transformée en « espace partagé » - et la sécurité s'est **améliorée**. Pourquoi ? Parce que sans signalétique, les conducteurs ne se cachent plus derrière les règles : ils **regardent** les gens. Cette note raconte la guerre de l'automobile contre la ville - et comment la gagner. Elle prolonge [notre note sur la ville vivable](/blog/ville-vivable-design-urbain-capitalisme).
+
+## Le mythe des routes : plus de voies = moins de bouchons
+
+C'est le mythe fondateur de l'urbanisme automobile, et il est **faux** : ajouter des voies n'élimine pas les bouchons, il les **déplace** et les **aggrave**. C'est la « **demande induite** » (ou la « loi fondamentale de la congestion routière », documentée par les économistes Duranton et Turner) : chaque voie nouvelle attire de nouveaux automobilistes, jusqu'à ce que le bouchon revienne - plus large. La ville qui s'adapte à la voiture ne fait que créer plus de voitures.
+
+Et les **morts de la route** ? On les présente comme des « accidents », des fatalités. C'est faux : ce sont des **choix de conception**. Une route large, droite, sans obstacles **invite** à la vitesse - et la vitesse tue. Les panneaux « 30 km/h » ne changent rien : c'est la **forme** de la route qui dicte le comportement.
+
+## La sécurité par le design : forcer le respect, sans panneaux
+
+Monderman a résumé la philosophie en une formule : « **quand vous traitez les gens comme des idiots, ils se comportent comme des idiots.** » Sa réponse : concevoir la route pour qu'elle **force** la prudence, sans un seul panneau :
+
+- **Les rues « nues »** (*shared space*) : on supprime trottoirs, feux et marquages ; la rue devient un espace commun où autos, vélos et piétons **se négocient** - et tout le monde ralentit, par nécessité.
+- **La modération du trafic** : chicanes, plateaux, rétrécissements - la route **ralentit physiquement** les voitures.
+- **Le « road diet »** : on réduit le nombre de voies, et on donne l'espace aux bus, vélos et piétons.
+
+Résultat, partout où c'est essayé (Pays-Bas, Suède, Copenhague) : **moins de morts**, plus de vélos, plus de vie. La « Vision zéro » suédoise vise zéro mort sur la route - et approche du but, par la **conception**, pas la répression.
+
+## La guerre des lobbys contre les transports en commun
+
+Mais pourquoi nos villes sont-elles ainsi ? Réponse : ce n'est pas un choix des habitant·e·s, c'est l'œuvre des **lobbys**.
+
+Dans les années 1930-50, aux États-Unis, un holding nommé **National City Lines** - financé par **General Motors, Standard Oil et Firestone** - a racheté puis **démantelé les réseaux de tramways** d'une quarantaine de villes (Los Angeles, Baltimore, Salt Lake City...), pour les remplacer par des **bus** (que GM vendait). En 1949, un tribunal fédéral les a condamnés pour conspiration - à une amende **symbolique**. Le mal était fait : les villes américaines étaient devenues dépendantes de l'auto.
+
+Et ce n'était qu'un front. L'industrie automobile a **inventé le « jaywalking »** (traverser hors des clous) dans les années 1920, pour rejeter la faute des accidents sur les piétons - qui, jusque-là, avaient **priorité** sur la rue. Elle a financé le lobby routier, qui a fait raser des quartiers entiers pour des autoroutes (Robert Moses à New York). Elle a martelé le mythe « la voiture = la liberté ». L'automobile n'a pas « gagné » la ville : elle l'a **conquise**.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « Plus de routes = moins de bouchons »
+
+**Ce qu'on nous dit** : élargissons, ça fluidifiera.
+
+**La réalité** : la **demande induite** fait que toute voie nouvelle se remplit. On ne sort pas du bouchon en ajoutant du béton : on en sort en **réduisant la voiture** (transports en commun, vélo, ville dense).
+
+### Mythe 2 : « Les morts de la route sont des accidents inévitables »
+
+**Ce qu'on nous dit** : c'est la fatalité de la route.
+
+**La réalité** : ce sont des **choix de conception**. Là où l'on conçoit des rues lentes et partagées, les morts s'effondrent. La Suède, par la conception, approche zéro mort.
+
+### Mythe 3 : « Les panneaux et feux assurent la sécurité »
+
+**Ce qu'on nous dit** : plus de signalétique = plus de sécurité.
+
+**La réalité** : la surabondance de panneaux **déresponsabilise** les conducteurs, qui obéissent aux signes au lieu de regarder les gens. Les rues « nues » de Monderman montrent que le **design** - pas la signalétique - force la prudence.
+
+## La stratégie : reprendre la rue
+
+**1. La vitesse basse par le design.** Des rues conçues pour 30 km/h - physiquement, pas par panneau. La vitesse tue ; la forme ralentit.
+
+**2. La gratuité des transports en commun.** Métro, tram, bus, vélo : la mobilité comme droit public, pas comme marchandise. Là où c'est gratuit (Dunkerque, +85 % d'achalandage), on sort de l'auto.
+
+**3. Le démantèlement du lobby auto.** Retirer les subventions à l'auto, taxer les SUV, financer massivement le transport collectif - contre le lobby du pétrole et de l'automobile.
+
+**4. La ville des proximités.** Tout à 15 minutes, à pied ou à vélo : la meilleure façon de réduire la voiture est de la rendre **inutile**.
+
+**5. La rue comme commun.** La rue n'appartient pas aux voitures : elle appartient aux gens. Piétonnisation, pistes cyclables, espaces partagés - rendre la rue à celles et ceux qui y vivent.
+
+La leçon est simple : **la ville n'est pas naturellement dépendante de l'auto. Elle y a été forcée - par le profit.** La libérer, c'est libérer la rue, et rendre la ville aux gens.
+
+## Explorez dans le simulateur
+
+Le module « transports » de notre simulateur modélise la gratuité et la sortie de l'auto. Activez-le et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> La rue n'appartient pas aux voitures. Elle appartient à celles et ceux qui y marchent.
+
+---
+
+**Sources** : Monderman, *shared space* / rues nues · Duranton & Turner, *The Fundamental Law of Road Congestion* (2011, demande induite) · Norton, *Fighting Traffic* (2008, l'invention du « jaywalking ») · *National City Lines* (le démantèlement des tramways par GM/Standard Oil/Firestone, condamnation 1949) · Suède, *Vision Zéro* · Copenhague / Amsterdam / Paris (vélos et trams) · Bogotá, *TransMilenio* et *ciclovía* · Dunkerque, gratuité des bus (+85 %).`,
+    contentEn: `In 2011, Dutch engineer Hans Monderman gave a famous demonstration: he removed **all signs, lights, and markings** from an intersection, turned it into a "shared space" - and safety **improved**. Why? Because without signage, drivers no longer hide behind the rules: they **look** at people. This note tells the war of the automobile against the city - and how to win it. It extends [our note on the livable city](/blog/ville-vivable-design-urbain-capitalisme).
+
+## The road myth: more lanes = less congestion
+
+It is the founding myth of automobile urbanism, and it is **false**: adding lanes does not eliminate congestion, it **displaces** and **worsens** it. This is "**induced demand**" (or the "fundamental law of road congestion", documented by economists Duranton and Turner): each new lane attracts new drivers, until the jam returns - wider. The city that adapts to the car only creates more cars.
+
+And **road deaths**? They are presented as "accidents", fatalities. False: they are **design choices**. A wide, straight, obstacle-free road **invites** speed - and speed kills. "30 km/h" signs change nothing: it is the **shape** of the road that dictates behaviour.
+
+## Safety by design: force respect, without signs
+
+Monderman summed up the philosophy in one formula: "**when you treat people like idiots, they behave like idiots.**" His answer: design the road to **force** caution, without a single sign:
+
+- **"Naked" streets** (*shared space*): remove sidewalks, lights, and markings; the street becomes a common space where cars, bikes, and pedestrians **negotiate** - and everyone slows down, by necessity.
+- **Traffic calming**: chicanes, raised tables, narrowings - the road **physically slows** cars.
+- **Road diets**: reduce the number of lanes, and give the space to buses, bikes, and pedestrians.
+
+Result, wherever it is tried (Netherlands, Sweden, Copenhagen): **fewer deaths**, more bikes, more life. Sweden's "Vision Zero" aims for zero road deaths - and approaches it, through **design**, not repression.
+
+## The lobbies' war on public transit
+
+But why are our cities like this? Answer: it is not the inhabitants' choice, it is the work of **lobbies**.
+
+In the 1930s-50s, in the United States, a holding company called **National City Lines** - funded by **General Motors, Standard Oil, and Firestone** - bought up and then **dismantled the streetcar networks** of some forty cities (Los Angeles, Baltimore, Salt Lake City...), replacing them with **buses** (which GM sold). In 1949, a federal court convicted them of conspiracy - to a **symbolic** fine. The damage was done: American cities had become car-dependent.
+
+And that was only one front. The auto industry **invented "jaywalking"** (crossing outside the crosswalk) in the 1920s, to shift the blame for accidents onto pedestrians - who, until then, had **priority** on the street. It funded the road lobby, which razed whole neighbourhoods for highways (Robert Moses in New York). It hammered the myth "car = freedom". The automobile did not "win" the city: it **conquered** it.
+
+## What they tell us / The reality
+
+### Myth 1: "More roads = less congestion"
+
+**What they tell us**: let's widen, it will flow.
+
+**The reality**: **induced demand** means every new lane fills up. You don't exit the jam by adding concrete: you exit it by **reducing the car** (public transit, bikes, dense city).
+
+### Myth 2: "Road deaths are inevitable accidents"
+
+**What they tell us**: it is the fatality of the road.
+
+**The reality**: they are **design choices**. Where slow, shared streets are designed, deaths collapse. Sweden, through design, approaches zero deaths.
+
+### Myth 3: "Signs and lights ensure safety"
+
+**What they tell us**: more signage = more safety.
+
+**The reality**: the overabundance of signs **de-responsibilizes** drivers, who obey the signs instead of looking at people. Monderman's "naked" streets show that **design** - not signage - forces caution.
+
+## The strategy: take back the street
+
+**1. Low speed by design.** Streets designed for 30 km/h - physically, not by sign. Speed kills; shape slows.
+
+**2. Free public transit.** Metro, tram, bus, bike: mobility as a public right, not a commodity. Where it is free (Dunkirk, +85% ridership), we exit the car.
+
+**3. Dismantle the auto lobby.** Remove car subsidies, tax SUVs, massively fund collective transport - against the oil and auto lobby.
+
+**4. The city of proximities.** Everything within 15 minutes, on foot or by bike: the best way to reduce the car is to make it **useless**.
+
+**5. The street as a common.** The street does not belong to cars: it belongs to people. Pedestrianization, bike lanes, shared spaces - give the street back to those who live there.
+
+The lesson is simple: **the city is not naturally car-dependent. It was forced to be - by profit.** Freeing it is freeing the street, and giving the city back to the people.
+
+## Explore in the simulator
+
+The "transit" module of our simulator models free transit and the exit from the car. Activate it and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> The street does not belong to cars. It belongs to those who walk it.
+
+---
+
+**Sources**: Monderman, *shared space* / naked streets · Duranton & Turner, *The Fundamental Law of Road Congestion* (2011, induced demand) · Norton, *Fighting Traffic* (2008, the invention of "jaywalking") · *National City Lines* (the dismantling of streetcars by GM/Standard Oil/Firestone, 1949 conviction) · Sweden, *Vision Zero* · Copenhagen / Amsterdam / Paris (bikes and trams) · Bogotá, *TransMilenio* and *ciclovía* · Dunkirk, free buses (+85%).`,
+  },
+
+  {
+    id: "logement-insalubre-passoires-thermiques-precarite",
+    title: "Des murs qui rendent malades : passoires thermiques, isolation et précarité énergétique",
+    titleEn: "Walls that make you sick: thermal sieves, insulation, and energy poverty",
+    excerpt: "Des millions de logements mal isolés, froids l'hiver, bruyants toute l'année. Ce n'est pas un détail : c'est une question de santé, de vivre-ensemble et d'écologie. Voici le problème des passoires thermiques, et la solution (qui est aussi climatique).",
+    excerptEn: "Millions of poorly insulated homes, cold in winter, noisy all year. It is not a detail: it is a matter of health, of living together, and of ecology. Here is the problem of thermal sieves, and the solution (which is also climatic).",
+    date: "2026-10-22",
+    category: "Démocratie & Société",
+    slug: "logement-insalubre-passoires-thermiques-precarite",
+    content: `En France, des millions de personnes vivent dans des « **passoires thermiques** » - des logements si mal isolés qu'on y gèle l'hiver et qu'on y étouffe l'été. Des ménages qui doivent choisir entre se chauffer et se nourrir. Et ce n'est pas qu'une question de confort : c'est une question de **santé**, de **vivre-ensemble** et d'**écologie**. Cette note complète [notre note sur le logement](/blog/mythes-logement-abordable-montreal) et [le climat](/blog/climat-ecosocialisme-transition).
+
+## Les passoires thermiques : le froid, la moisissure, la maladie
+
+Un logement mal isolé, c'est d'abord un logement **froid** et **humide**. Et le froid et l'humidité tuent :
+
+- **Santé** : les logements froids et humides provoquent maladies respiratoires, asthme, infections, et aggravent les maladies chroniques. Chaque hiver, des **dizaines de milliers de morts** sont attribuées au froid dans le logement (les « surmortalités hivernales »).
+- **Précarité énergétique** : des millions de ménages doivent choisir entre **chauffer et manger**. La « précarité énergétique » touche des millions de foyers en Europe (~12 millions dans l'UE), et elle frappe d'abord les **plus pauvres** - qui louent les logements les moins isolés.
+- **Les moisissures** : l'humidité des murs mal isolés produit des moisissures, qui empoisonnent l'air intérieur et provoquent allergies et maladies pulmonaires.
+
+## L'isolation phonique : le vivre-ensemble en jeu
+
+L'isolation, ce n'est pas que thermique. C'est aussi **acoustique**. Et un logement mal isolé du son, c'est un logement où l'on **entend tout** : les voisins qui marchent, les disputes, la télévision.
+
+Les conséquences sont sociales : **conflits de voisinage**, **stress chronique**, **sommeil perturbé**, et un sentiment d'être **envahi** chez soi. Le bruit est une des premières causes de conflit entre voisins, et l'une des premières plaintes. Mal isoler les murs, c'est **isoler les gens** - ou les dresser les uns contre les autres.
+
+## L'écologie : le bâtiment, premier gaspilleur d'énergie
+
+Et l'écologie, enfin : le bâtiment est l'un des **premiers postes de consommation d'énergie** et d'**émissions** - environ 40 % de l'énergie et un tiers des émissions dans les pays riches. Une passoire thermique chauffe **la rue** plus que ses habitants : c'est de l'énergie **gaspillée**, des émissions **inutiles**, et des factures **explosives**.
+
+La rénovation thermique massive est donc **triplement gagnante** : elle soigne les gens (santé), elle apaise le vivre-ensemble (acoustique), et elle réduit les émissions (écologie). C'est ce que notre [note sur le climat](/blog/climat-ecosocialisme-transition) appelle la « rénovation massive des bâtiments (18 % des émissions) ».
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « Le marché garantit la qualité des logements »
+
+**Ce qu'on nous dit** : la concurrence force les propriétaires à bien isoler.
+
+**La réalité** : le marché **encourage** la médiocrité : isoler coûte cher, et le propriétaire ne paie pas la facture de chauffage (c'est le locataire). Le propriétaire n'a **aucun intérêt** à isoler - et le locataire n'a pas le droit de le faire. C'est la définition d'un **échec de marché**.
+
+### Mythe 2 : « C'est la faute des occupants qui gaspillent »
+
+**Ce qu'on nous dit** : baissez le chauffage, mettez un pull.
+
+**La réalité** : on ne « gaspille » pas quand les murs fuient la chaleur. La sobriété individuelle ne peut rien contre une **passoire** : il faut **rénover**. Reporter la faute sur les occupants, c'est exonérer les propriétaires et l'État.
+
+### Mythe 3 : « La rénovation coûte trop cher »
+
+**Ce qu'on nous dit** : on n'a pas les moyens de rénover.
+
+**La réalité** : la rénovation **rapporte** - en santé (moins d'hospitalisations), en factures (moins de précarité énergétique), en climat (moins d'émissions). C'est un **investissement**, pas une dépense. (Et l'argent existe : voir [notre note sur la finance](/blog/finance-dette-monnaie-systeme-financier).)
+
+## La stratégie : isoler, rénover, interdire
+
+**1. La rénovation massive et publique.** Un grand programme de rénovation thermique, financé par l'État, créant des emplois publics - la plus grande opération de santé publique et climatique possible.
+
+**2. Interdire les passoires.** Interdire la location des logements classés F et G (les pires), comme la loi française l'a engagé - et l'appliquer réellement.
+
+**3. La norme, pas la charité.** Des normes d'isolation thermique **et acoustique** obligatoires, pour toute construction et rénovation.
+
+**4. Le logement public, pas la spéculation.** Sortir le logement du marché (voir [notre note](/blog/mythes-logement-abordable-montreal)) : un logement public, bien isolé, est un **droit**, pas une marchandise à rentabiliser.
+
+**5. La précarité énergétique : zéro.** Le chauffage et l'électricité comme **biens essentiels**, fournis à toutes et tous - pas coupés pour factures impayées.
+
+La leçon est simple : **un mur mal isolé, c'est un mur qui rend malade, qui isole les gens et qui chauffe la planète.** Le rénover, c'est soigner trois maux d'un coup - et c'est exactement le genre de politique qu'une société décente devrait faire en premier.
+
+## Explorez dans le simulateur
+
+Le module « écologie » et « nationalisation » de notre simulateur modélise la rénovation massive et le logement public. Activez-les et observez.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> On ne « gaspille » pas dans une passoire. On y survit - mal.
+
+---
+
+**Sources** : ONPE, *précarité énergétique* (millions de ménages) · *Passoires thermiques* (DPE F/G, France) · *Surmortalité hivernale et logement froid* (santé publique) · *Le bâtiment : ~40 % de l'énergie, ~1/3 des émissions* (GIEC/ADEME) · OMS, *logement et santé* (moisissures, maladies respiratoires) · *Bruit et conflits de voisinage* (études) · *Rénovation thermique* (18 % des émissions, climat).`,
+    contentEn: `In France, millions of people live in "**thermal sieves**" - homes so poorly insulated that one freezes in winter and suffocates in summer. Households that must choose between heating and eating. And it is not just a matter of comfort: it is a matter of **health**, of **living together**, and of **ecology**. This note completes [our note on housing](/blog/mythes-logement-abordable-montreal) and [the climate](/blog/climat-ecosocialisme-transition).
+
+## Thermal sieves: cold, mould, illness
+
+A poorly insulated home is first a **cold** and **damp** home. And cold and damp kill:
+
+- **Health**: cold, damp homes cause respiratory illness, asthma, infections, and worsen chronic diseases. Every winter, **tens of thousands of deaths** are attributed to cold housing ("excess winter mortality").
+- **Energy poverty**: millions of households must choose between **heating and eating**. "Energy poverty" affects millions of homes in Europe (~12 million in the EU), and it strikes first the **poorest** - who rent the least insulated homes.
+- **Mould**: the damp of poorly insulated walls produces mould, poisoning indoor air and causing allergies and lung disease.
+
+## Acoustic insulation: living together at stake
+
+Insulation is not only thermal. It is also **acoustic**. And a poorly sound-insulated home is a home where one **hears everything**: the neighbours walking, the arguments, the television.
+
+The consequences are social: **neighbourhood conflicts**, **chronic stress**, **disturbed sleep**, and a feeling of being **invaded** at home. Noise is one of the first causes of conflict between neighbours, and one of the first complaints. Poorly insulating walls means **isolating people** - or setting them against each other.
+
+## Ecology: buildings, the first energy waster
+
+And ecology, finally: buildings are one of the **first energy and emission** posts - about 40% of energy and a third of emissions in rich countries. A thermal sieve heats **the street** more than its inhabitants: it is **wasted** energy, **useless** emissions, and **explosive** bills.
+
+Mass thermal renovation is therefore **triply winning**: it heals people (health), soothes living together (acoustics), and reduces emissions (ecology). This is what our [note on climate](/blog/climat-ecosocialisme-transition) calls the "mass retrofit of buildings (18% of emissions)".
+
+## What they tell us / The reality
+
+### Myth 1: "The market guarantees housing quality"
+
+**What they tell us**: competition forces landlords to insulate well.
+
+**The reality**: the market **encourages** mediocrity: insulating costs money, and the landlord does not pay the heating bill (the tenant does). The landlord has **no interest** in insulating - and the tenant has no right to do it. It is the definition of a **market failure**.
+
+### Myth 2: "It's the occupants' fault, they waste"
+
+**What they tell us**: lower the heat, put on a sweater.
+
+**The reality**: you don't "waste" when the walls leak heat. Individual sobriety can do nothing against a **sieve**: one must **renovate**. Blaming the occupants exonerates the landlords and the State.
+
+### Myth 3: "Renovation costs too much"
+
+**What they tell us**: we can't afford to renovate.
+
+**The reality**: renovation **pays** - in health (fewer hospitalizations), in bills (less energy poverty), in climate (fewer emissions). It is an **investment**, not an expense. (And the money exists: see [our note on finance](/blog/finance-dette-monnaie-systeme-financier).)
+
+## The strategy: insulate, renovate, ban
+
+**1. Mass, public renovation.** A great thermal-renovation program, funded by the State, creating public jobs - the greatest possible public-health and climate operation.
+
+**2. Ban the sieves.** Ban the renting of F- and G-rated homes (the worst), as French law began - and actually enforce it.
+
+**3. The norm, not charity.** Mandatory thermal **and acoustic** insulation standards, for all construction and renovation.
+
+**4. Public housing, not speculation.** Take housing out of the market (see [our note](/blog/mythes-logement-abordable-montreal)): well-insulated public housing is a **right**, not a commodity to monetize.
+
+**5. Zero energy poverty.** Heating and electricity as **essential goods**, provided to all - not cut off for unpaid bills.
+
+The lesson is simple: **a poorly insulated wall is a wall that makes people sick, isolates people, and heats the planet.** Renovating it heals three ills at once - and it is exactly the kind of policy a decent society should do first.
+
+## Explore in the simulator
+
+The "ecology" and "nationalization" modules of our simulator model mass renovation and public housing. Activate them and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> You don't "waste" in a sieve. You survive in it - badly.
+
+---
+
+**Sources**: ONPE, *energy poverty* (millions of households) · *Thermal sieves* (DPE F/G, France) · *Excess winter mortality and cold housing* (public health) · *Buildings: ~40% of energy, ~1/3 of emissions* (IPCC/ADEME) · WHO, *housing and health* (mould, respiratory illness) · *Noise and neighbourhood conflicts* (studies) · *Thermal renovation* (18% of emissions, climate).`,
+  },
 ];
 
 const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = Object.fromEntries(

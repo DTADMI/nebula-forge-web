@@ -125,21 +125,23 @@ Chaque partie est autonome, et les notes se croisent par des liens internes. L'o
 
 ---
 
-## Découpage en volumes (recommandé)
+## Titres des volumes (recommandés)
 
-Le livre (54 notes) gagne à être découpé en **trois volumes**, chacun autonome, engageant, et porteur de solutions d'emblée. Les titres forment un **triptyque verbal** : trois infinitifs qui racontent l'arc entier de la lutte - *prendre* → *vivre* → *reprendre*. Le jeu de mots est dans la boucle : « **prendre** » se referme en « **reprendre** » (ce qui a été pris est repris), avec « vivre » au milieu.
+Le motif commun est le mot **« prix »** - au cœur de tout le blog (*L'amour au prix du marché*, *Le grand âge à l'encan*) - décliné en trois temps, avec un **renversement final** : le premier affirme que « tout a un prix », le troisième affirme l'inverse (« ce qui n'a pas de prix »). C'est le paradoxe que le blog explore : le marché **met un prix sur tout** et ne peut **rien évaluer** de ce qui compte. (Écho au mot d'Oscar Wilde : « le cynique connaît le prix de tout et la valeur de rien ».)
 
-| Volume | Titre | Sous-titre | Contenu (parties) | Mouvement |
+| Volume | Titre (FR) | Équivalent (EN) | Sous-titre | Mouvement |
 |---|---|---|---|---|
-| **I** | *Prendre* | Comment le capital nous dépossède | Introduction + I (machine/domination) + II (formatage) | Le diagnostic |
-| **II** | *Vivre* | Soin, amour, amitié, travail : ce que le marché nous fait | III (soin) + IV (intime) + V (travail/ville) | Les effets sur nos vies |
-| **III** | *Reprendre* | Justice, démocratie, programme : reprendre le pouvoir | VI (justice/démocratie) + VII (outil) + VIII (programme) | La stratégie |
+| **I** | *Tout a un prix* | *Everything Has a Price* | Comment le capital met un prix sur tout, y compris sur nous | Le diagnostic |
+| **II** | *Le prix à payer* | *The Price We Pay* | Ce que ça nous coûte : nos vies, nos corps, nos cœurs | Les effets sur nos vies |
+| **III** | *Ce qui n'a pas de prix* | *What Has No Price* | Ce qui échappe au marché, et comment le reprendre | La stratégie |
 
-**Pourquoi trois volumes, et comment chacun reste engageant et porteur de solutions :**
-- Un volume unique de 54 chapitres est **illisible** et dilue l'argument.
-- **Les stratégies sont filées dans tout le livre** : chaque note se clôt sur une section « stratégie communiste ». Ainsi, aucun volume n'est un pur diagnostic - chacun, dès ses premières notes, esquisse des pistes de solution et donne envie de lire la suite.
-- Chaque volume est **autonome** (on peut lire « Vivre » sans « Prendre »), et chacun **appelle le suivant** : le diagnostic de « Prendre » rend « Vivre » plus sensible ; « Vivre » rend « Reprendre » plus urgente.
-- **Variantes de titres** (si l'on préfère le substantif) : *La machine / Nos vies / La sortie*.
+**Titre de la trilogie** : *Le prix de tout* (*The Price of Everything*) - l'écho à Wilde noue le tout.
+
+**Pourquoi ces titres :**
+- Ils sont **originaux et accrocheurs** (le paradoxe « prix de tout / valeur de rien » intrigue, à la manière d'*Utopia for Realists*), et **pas** « développement personnel ».
+- Le **lien de fond** est le mot « prix », qui traverse réellement tout le corpus (l'intime marchandisé, la dette, le coût de la vie).
+- Les équivalents anglais sont **percutants** et non littéraux (*Everything Has a Price / The Price We Pay / What Has No Price*).
+- **Variante** (si l'on préfère le substantif) : *La machine / Nos vies / La sortie*.
 - Les notes à venir (impérialisme, fascisme, féminisme - voir `docs/plan-recommandations.md`) s'inséreront dans le volume I (« La machine ») ou un volume « La domination » à prévoir.
 
 ---
