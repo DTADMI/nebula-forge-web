@@ -109,6 +109,7 @@ The NFW article renderer derives reading time, heading anchors, a table of conte
 - Use `##` for a new major idea and `###` for a subsection. A heading must introduce the paragraph that follows it, never stand alone at the bottom of a column.
 - The renderer owns spacing: body `1rem` on narrow screens / `1.0625rem` on larger screens, line-height `1.68-1.7`, paragraph separation `1.25rem`, `h2` spacing `3.25rem / 1rem`, and `h3` spacing `2.25rem / 0.75rem` before/after.
 - Do not solve a dense page by adding images, bolding every sentence, or shrinking the font. Split the idea, add a meaningful heading, list, quote, or table.
+- Use a Markdown list when the text names separate items or steps. The renderer restores visible bullets/numbers and adds space between items. Use an italic blockquote (`> *...*`) only for a meaningful, accurately attributed quotation, followed by context.
 - The desktop reading grid must use flexible tracks so the sidebar and the measured reading column fit within the viewport. Validate at 320 px and at a desktop width with browser tests.
 
 ## Evidence, tables, graphs, and illustrations
