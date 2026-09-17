@@ -52,6 +52,7 @@ const files = fs
 const failures = [];
 const formats = new Map();
 let checked = 0;
+let drafts = 0;
 
 for (const file of files) {
   const base = file.replace(/\.md$/, "");
@@ -67,6 +68,15 @@ for (const file of files) {
   const title = frontmatter.title ?? "";
   const content = body;
   const contentEn = enBody;
+  const isDraft = frontmatter.status === "draft";
+
+  if (isDraft) {
+    drafts += 1;
+    if (!content.trim()) failures.push(`${id}: missing French content (draft)`);
+    if (!contentEn.trim()) failures.push(`${id}: missing English content (draft)`);
+    continue;
+  }
+
   const words = wordCount(content);
   const headings = headingCount(content);
   const comparison = /\b(?:comparaison?|élections?|elections?|partis?|programmes?|platforms?)\b/mu.test(`${slug} ${title}`.toLowerCase());
@@ -88,7 +98,7 @@ for (const file of files) {
   if (/^\s*\|/mu.test(content) && !hasTable(content)) failures.push(`${id}: table-like content has no valid Markdown header separator`);
 }
 
-console.log(`Blog content guard: ${checked} entries checked.`);
+console.log(`Blog content guard: ${checked} entries checked${drafts ? `, ${drafts} draft(s) skipped` : ""}.`);
 console.log(`Format routing: ${[...formats.entries()].map(([format, count]) => `${format}=${count}`).join(", ")}`);
 
 // Verify the committed generated file is in sync with the markdown source.

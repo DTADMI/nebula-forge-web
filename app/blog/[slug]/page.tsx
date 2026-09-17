@@ -52,7 +52,7 @@ export default async function BlogPostPage({ params, searchParams }: BlogPostPag
     Promise.resolve(getBlogPost(slug)),
   ]);
 
-  if (!post) { notFound(); }
+  if (!post || post.status === "draft") { notFound(); }
 
   // Determine display language: URL param > site locale, default fr
   const displayLang: "fr" | "en" = lang === "en" ? "en" : lang === "fr" ? "fr" : locale === "en" ? "en" : "fr";

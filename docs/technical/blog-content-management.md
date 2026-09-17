@@ -16,7 +16,7 @@ commentaires) sans authentification.
 | 3 | Statut `draft` / `published` + filtre au build | 0 | ✅ Fait |
 | 4 | Fil RSS (alternative à la newsletter/commentaires) | 1 | ✅ Fait |
 | 5 | Bouton de soutien financier volontaire | 1 | ✅ Fait |
-| 6 | Outil d'authoring local-first (CMS desktop) | 2 | ⏳ Différé |
+| 6 | Outil d'authoring local-first (CMS desktop) | 2 | ✅ Fait (app web locale) |
 | 7 | Likes publics | - | ❌ Rejeté |
 | 8 | Commentaires sans authentification | - | ❌ Rejeté |
 | 9 | Discussion via le fédiverse (Mastodon) | 2 | ⏳ Différé |
@@ -91,19 +91,32 @@ Valeurs à privilégier pour le choix de plateforme (cohérentes avec l'éthique
 studio) : **Liberapay** (logiciel libre, sans commission sur les dons
 récurrents), **Open Collective**, **Ko-fi**, ou un **lien de paiement Stripe**.
 
-## 4. Phase 2 (différée) : outil d'authoring local-first
+## 4. Phase 2 (implémentée) : outil d'authoring local-first
 
-Une fois la Phase 0 en place, si la rédaction reste pénible, construire un
-outil d'authoring **local** (panneau dans pi-studio, ou app Tauri) qui :
+Un outil d'authoring **local** est implémenté comme une application web
+localhost-only (aucun build Tauri requis, aucune dépendance nouvelle) :
 
-1. liste les notes et édite le Markdown avec prévisualisation de l'architecture
-   de lecture réelle ;
-2. édite FR/EN côte à côte ;
-3. valide en direct (`check:blog` + routage de format) ;
-4. publie par `git commit` + `push` (déploiement Vercel).
+```bash
+pnpm author   # puis ouvrir http://127.0.0.1:8787
+```
 
-**Condition de déclenchement** : volume de rédaction élevé, ou besoin d'un
-éditeur non technique. Ne pas construire tant que la Phase 0 suffit.
+Fichier : `scripts/authoring-server.mjs`. Il offre :
+
+1. la **liste des notes** (badge published/draft, date, nombre de mots) ;
+2. l'**édition FR + EN côte à côte** avec un aperçu Markdown en direct ;
+3. la **création de notes** (frontmatter : titre, catégorie, date, statut, extrait) ;
+4. la **validation** (`build:blog` + `check:blog`) ;
+5. la **publication** par `git add` + `git commit` (push optionnel).
+
+Le serveur est lié à `127.0.0.1` uniquement (jamais exposé, jamais déployé).
+Il réutilise la dépendance `yaml` déjà présente. Le contenu reste dans
+`content/blog/*.md`, source de vérité.
+
+### Évolution future (optionnelle)
+
+Si un panneau intégré à **pi-studio** (agent desktop) devient souhaitable,
+ce serveur peut être réutilisé tel quel : la logique (`authoring-server.mjs`)
+se brancherait dans pi-studio sans changer le format de contenu.
 
 ## Références
 
