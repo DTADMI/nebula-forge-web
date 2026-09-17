@@ -14479,13 +14479,21 @@ Et surtout, cela détourne l'attention des **vraies causes** : la gravité cultu
 
 L'agressivité des méthodes (amendes de la loi 96, contrôles de l'OQLF, stigmatisation) est donc à la fois **injuste** et **inefficace** : elle frappe les plus précaires, et elle ne touche aucune des causes réelles.
 
-## Ce que fait le monde : faciliter, pas punir
+## Ce que fait le monde : sauver les langues par l'immersion, pas par la punition
 
-D'autres pays montrent une autre voie : **faciliter l'intégration plutôt que punir.**
+D'autres pays montrent une autre voie - et elle est décisive : **les langues qu'on sauve, on les sauve par l'attraction, pas par la contrainte.**
 
-**Le Japon** - pourtant réputé difficile pour les étranger·ère·s - a construit des **services d'interprétation téléphonique multilingue** : à Kyoto, la Fondation internationale de la ville et la préfecture offrent des consultations **gratuites** en **25 langues**, des interprètes administratifs, des lignes d'assistance. L'idée est simple : on ne force pas la personne à « parler la langue » sous peine de sanction ; on **l'accompagne** - et, chemin faisant, elle apprend.
+**La Catalogne et l'immersion linguistique.** Depuis la loi de normalisation de 1983, le catalan est la langue de l'école : tous les élèves, quelle que soit leur langue maternelle, sont **immergés** en catalan. Le résultat, évalué depuis 1990, est net : les élèves hispanophones et catalanophones finissent avec le **même niveau d'espagnol** (et de catalan à l'écrit), et la Catalogne dépasse la moyenne OCDE en lecture (PISA 2009 : +7 points, +12 au-dessus de l'Espagne). L'immersion a fait du catalan une langue **vivante** - sans punir personne.
 
-C'est la leçon : **on protège une langue en la rendant accueillante, pas en la rendant punitive.** Un français qui accueille, qui traduit, qui accompagne, est un français qui se transmet. Un français qui punit, qui stigmatise, qui exclut, est un français qui se referme - et qui pousse, précisément, vers l'anglais qu'il prétend combattre.
+**Le Pays de Galles et le « Cymraeg 2050 ».** Le gallois, en déclin depuis des siècles, a été ranimé par une **stratégie de revitalisation** : l'objectif d'un **million de locuteurs** d'ici 2050, l'éducation galloise pour chaque enfant, et - fait remarquable - un **consensus transpartisan**. On ne force pas le gallois : on le **transmet**, et il renaît.
+
+**Les « nids de langue » maoris (Te Kōhanga Reo).** En Nouvelle-Zélande, face à une langue au bord de l'extinction, les communautés maories ont créé, dès 1982, des **« nids de langue »** - des crèches où les enfants sont plongés dans le te reo maori, portés par les aîné·e·s. Ce modèle, né d'un mouvement populaire, a **sauvé la langue de l'extinction**, et il a essaimé dans le monde entier - on en retrouve l'inspiration chez les peuples autochtones partout. La langue se sauve par la **transmission intergénérationnelle**, pas par la contrainte.
+
+**Le Pays basque et les ikastola.** Le basque, interdit sous Franco, a été ranimé par les **ikastola** - des écoles d'immersion en basque, créées par les parents eux-mêmes. Aujourd'hui, un Basque sur quatre parle la langue. Là encore : l'**immersion volontaire**, pas la punition.
+
+**Et même le Japon** - pourtant réputé difficile pour les étranger·ère·s - a construit des **services d'interprétation téléphonique multilingue** : à Kyoto, des consultations **gratuites** en **25 langues**, des interprètes administratifs. L'idée est simple : on ne force pas la personne à « parler la langue » sous peine de sanction ; on **l'accompagne** - et, chemin faisant, elle apprend.
+
+La leçon est la même partout : **on protège une langue en la rendant vivante et accueillante, pas en la rendant punitive.** L'immersion, l'éducation, la transmission, l'accompagnement : voilà ce qui sauve les langues. Un français qui accueille, qui enseigne, qui traduit, est un français qui se transmet. Un français qui punit, qui stigmatise, qui exclut, est un français qui se referme - et qui pousse, précisément, vers l'anglais qu'il prétend combattre.
 
 ## La stratégie : la justice linguistique
 
@@ -14515,7 +14523,7 @@ Le module « diversité linguistique » de notre simulateur modélise une politi
 
 ---
 
-**Sources** : Blanchet, *Discriminations : combattre la glottophobie* (2016) et *La glottophobie* (The Conversation, 2023) · *Sondage IFOP 2020* (1 Français sur 2 « avec un accent ») · Weinreich (« une langue est un dialecte avec une armée et une marine ») · Grégoire, *Rapport sur la nécessité d'anéantir les patois* (1794) · Ordonnance de Villers-Cotterêts (1539) · Académie française (1635) · Charte de la langue française (loi 101, 1977) · Loi 96 (2022, OQLF) · *Hangeul* (Sejong, 1443) et la colonisation japonaise · *Crise anglophone au Cameroun* · *Kyoto Multilingual Living Consultation Service* (25 langues, kpic.or.jp) · *Kyoto City International Foundation* (interprétation administrative) · *L'intégration linguistique des immigrants de deuxième génération* (études sociolinguistiques). `,
+**Sources** : Blanchet, *Discriminations : combattre la glottophobie* (2016) et *La glottophobie* (The Conversation, 2023) · *Sondage IFOP 2020* (1 Français sur 2 « avec un accent ») · Weinreich (« une langue est un dialecte avec une armée et une marine ») · Grégoire, *Rapport sur la nécessité d'anéantir les patois* (1794) · Ordonnance de Villers-Cotterêts (1539) · Académie française (1635) · Charte de la langue française (loi 101, 1977) · Loi 96 (2022, OQLF) · *Hangeul* (Sejong, 1443) et la colonisation japonaise · *Crise anglophone au Cameroun* · *Immersion linguistique en Catalogne* (loi 7/1983, évaluations depuis 1990, PISA 2009 +7) · *Cymraeg 2050 : A million Welsh speakers* (gouvernement gallois, 2017) et *Welsh Language and Education Act 2025* · *Te Kōhanga Reo* (nids de langue maoris, 1982) et la revitalisation du te reo · *Ikastola* (écoles d'immersion basques) · *Kyoto Multilingual Living Consultation Service* (25 langues, kpic.or.jp) · *Kyoto City International Foundation* (interprétation administrative) · *L'intégration linguistique des immigrants de deuxième génération* (études sociolinguistiques). `,
     contentEn: `One in two French people believe they "speak with an accent". More than a quarter say they are regularly mocked or discriminated against for it. The word was coined in 2016 by sociolinguist Philippe Blanchet: **glottophobia** - discrimination based on how one speaks. It entered the dictionary in 2023. But behind this word lies a larger history: that of the **political manufacture of languages**, of their hierarchy, and of the war waged between accents. This note tells it, up to the - nuanced - case of Quebec.
 
 ## No language is "pure"
@@ -14591,13 +14599,21 @@ And above all, it diverts attention from the **real causes**: the cultural gravi
 
 The aggressiveness of the methods (fines, inspections, stigmatization) is therefore both **unjust** and **ineffective**: it strikes the most precarious, and it touches none of the real causes.
 
-## What the world does: facilitate, don't punish
+## What the world does: saving languages through immersion, not punishment
 
-Other countries show another way: **facilitate integration rather than punish.**
+Other countries show another way - and it is decisive: **the languages we save, we save through attraction, not constraint.**
 
-**Japan** - though reputed difficult for foreigners - has built **multilingual telephone interpretation services**: in Kyoto, the city's International Foundation and the prefecture offer **free** consultations in **25 languages**, administrative interpreters, helplines. The idea is simple: one does not force the person to "speak the language" under penalty; one **accompanies** them - and, along the way, they learn.
+**Catalonia and linguistic immersion.** Since the 1983 normalization law, Catalan is the language of school: all pupils, whatever their mother tongue, are **immersed** in Catalan. The result, evaluated since 1990, is clear: Spanish-speaking and Catalan-speaking pupils end with the **same level of Spanish** (and of written Catalan), and Catalonia exceeds the OECD average in reading (PISA 2009: +7 points, +12 above Spain). Immersion made Catalan a **living** language - without punishing anyone.
 
-This is the lesson: **one protects a language by making it welcoming, not by making it punitive.** A French that welcomes, translates, accompanies, is a French that transmits itself. A French that punishes, stigmatizes, excludes, is a French that closes in on itself - and that pushes, precisely, toward the English it claims to fight.
+**Wales and "Cymraeg 2050".** Welsh, in decline for centuries, was revived by a **revitalization strategy**: the target of **one million speakers** by 2050, Welsh education for every child, and - remarkably - **cross-party consensus**. Welsh is not forced: it is **transmitted**, and it is reborn.
+
+**The Māori "language nests" (Te Kōhanga Reo).** In New Zealand, facing a language on the brink of extinction, Māori communities created, from 1982, **"language nests"** - preschools where children are immersed in te reo Māori, carried by elders. This model, born of a popular movement, **saved the language from extinction**, and it has spread worldwide - one finds its inspiration among Indigenous peoples everywhere. A language is saved through **intergenerational transmission**, not constraint.
+
+**The Basque Country and the ikastola.** Basque, banned under Franco, was revived by the **ikastola** - Basque immersion schools, created by parents themselves. Today, one Basque in four speaks the language. Again: **voluntary immersion**, not punishment.
+
+**And even Japan** - though reputed difficult for foreigners - has built **multilingual telephone interpretation services**: in Kyoto, **free** consultations in **25 languages**, administrative interpreters. The idea is simple: one does not force the person to "speak the language" under penalty; one **accompanies** them - and, along the way, they learn.
+
+The lesson is the same everywhere: **one protects a language by making it living and welcoming, not by making it punitive.** Immersion, education, transmission, accompaniment: that is what saves languages. A French that welcomes, teaches, translates, is a French that transmits itself. A French that punishes, stigmatizes, excludes, is a French that closes in on itself - and that pushes, precisely, toward the English it claims to fight.
 
 ## The strategy: linguistic justice
 
@@ -14627,7 +14643,7 @@ The "linguistic diversity" module of our simulator models a policy of welcome (t
 
 ---
 
-**Sources**: Blanchet, *Discriminations : combattre la glottophobie* (2016) and *La glottophobie* (The Conversation, 2023) · *IFOP poll 2020* (1 in 2 French "with an accent") · Weinreich ("a language is a dialect with an army and a navy") · Grégoire, *Report on the necessity of annihilating the patois* (1794) · Ordinance of Villers-Cotterêts (1539) · Académie française (1635) · Charter of the French Language (Bill 101, 1977) · Bill 96 (2022, OQLF) · *Hangeul* (Sejong, 1443) and Japanese colonization · *Anglophone crisis in Cameroon* · *Kyoto Multilingual Living Consultation Service* (25 languages, kpic.or.jp) · *Kyoto City International Foundation* (administrative interpretation) · *Second-generation immigrants' linguistic integration* (sociolinguistic studies). `,
+**Sources**: Blanchet, *Discriminations : combattre la glottophobie* (2016) and *La glottophobie* (The Conversation, 2023) · *IFOP poll 2020* (1 in 2 French "with an accent") · Weinreich ("a language is a dialect with an army and a navy") · Grégoire, *Report on the necessity of annihilating the patois* (1794) · Ordinance of Villers-Cotterêts (1539) · Académie française (1635) · Charter of the French Language (Bill 101, 1977) · Bill 96 (2022, OQLF) · *Hangeul* (Sejong, 1443) and Japanese colonization · *Anglophone crisis in Cameroon* · *Linguistic immersion in Catalonia* (Act 7/1983, evaluations since 1990, PISA 2009 +7) · *Cymraeg 2050: A million Welsh speakers* (Welsh Government, 2017) and *Welsh Language and Education Act 2025* · *Te Kōhanga Reo* (Māori language nests, 1982) and te reo revitalization · *Ikastola* (Basque immersion schools) · *Kyoto Multilingual Living Consultation Service* (25 languages, kpic.or.jp) · *Kyoto City International Foundation* (administrative interpretation) · *Second-generation immigrants' linguistic integration* (sociolinguistic studies). `,
   },
 ];
 
