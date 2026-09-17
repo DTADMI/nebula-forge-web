@@ -9,6 +9,8 @@ test.describe("blog reading architecture", () => {
     await expect(page.locator("article[data-blog-format='comparison']")).toBeVisible();
     await expect(page.getByRole("navigation", { name: /Dans cet article|In this article/ })).toBeVisible();
     await expect(page.locator(".blog-table-wrap table")).toHaveAttribute("aria-label", /tableau|table/i);
+    const partyList = page.locator(".blog-prose ul").first().evaluate((list) => getComputedStyle(list).listStyleType);
+    expect(await partyList).toBe("disc");
   });
 
   test("keeps wide tables contained at 320px", async ({ page }) => {

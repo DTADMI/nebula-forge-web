@@ -48,6 +48,8 @@ Pour une comparaison, choisir le bon outil :
 
 Un graphe doit répondre à une question précise. Il doit afficher la période, l'unité, la source et les limites de la mesure. Un graphe sans source ou sans explication ajoute du décor mais peu de compréhension.
 
+Une citation mérite son propre bloc lorsqu'une voix, une formulation originale ou un témoignage apporte quelque chose que le résumé ne transmet pas. L'écrire en Markdown avec `>` et en italique, puis attribuer clairement l'auteur et la source quand elle est connue. Une citation ne doit pas servir à remplir un espace : elle doit être courte, fidèle, contextualisée et suivie d'une explication qui relie ses mots à l'argument.
+
 ### Tableaux de données
 
 Un tableau sert à comparer ou retrouver des valeurs. Il ne sert pas à mettre en page des paragraphes. La première ligne doit contenir des en-têtes explicites ; la page ajoute un nom accessible au tableau et les lecteurs d'écran reçoivent des cellules `th` identifiées comme en-têtes de colonne. Garder un tableau de comparaison à quelques colonnes et lignes utiles. Si la comparaison devient trop large, réduire le nombre de dimensions ou proposer plusieurs tableaux thématiques.

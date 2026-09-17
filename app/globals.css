@@ -293,6 +293,18 @@
     padding-inline-start: 1.5rem;
   }
 
+  .blog-prose ul {
+    list-style-type: disc;
+  }
+
+  .blog-prose ol {
+    list-style-type: decimal;
+  }
+
+  .blog-prose li + li {
+    margin-block-start: 0.75rem;
+  }
+
   .blog-prose h2,
   .blog-prose h3 {
     scroll-margin-top: 6rem;
@@ -328,6 +340,7 @@
     background: color-mix(in srgb, var(--primary) 9%, transparent);
     padding: 1rem 1.25rem;
     font-size: 1.05em;
+    font-style: italic;
   }
 
   .blog-prose pre,
