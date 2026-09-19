@@ -1,4 +1,4 @@
-# Nebula Forge Web — Action Plan
+# Nebula Forge Web - Action Plan
 
 > Landing page and product portfolio site for Nebula Forge Digital Studio.
 
@@ -19,7 +19,7 @@
 
 ## Objective
 
-Present the Nebula Forge Digital Studio brand, showcase the product portfolio (QuestHunt, Velvet Galaxy, StoryForge, etc.), and serve as the primary public-facing company website. Built with Next.js 16, Tailwind CSS v4, and i18n system. Fully static — no database, no admin, no CMS.
+Present the Nebula Forge Digital Studio brand, showcase the product portfolio (QuestHunt, Velvet Galaxy, StoryForge, etc.), and serve as the primary public-facing company website. Built with Next.js 16, Tailwind CSS v4, and i18n system. Fully static - no database, no admin, no CMS.
 
 ```
 nebula-forge-web/
@@ -41,7 +41,7 @@ nebula-forge-web/
 - [x] Next.js 16 App Router with TypeScript, Tailwind CSS v4
 - [x] i18n system (Context pattern, EN/FR, ~170 keys, full parity)
 - [x] Feature flags system (19 flags, `lib/feature-flags.ts`)
-- [x] Static-first architecture — no database, zero infrastructure costs
+- [x] Static-first architecture - no database, zero infrastructure costs
 - [x] Responsive mobile-first layout (320px+)
 - [x] Dynamic metadata for SEO
 - [x] PWA support and manifest
@@ -60,14 +60,14 @@ nebula-forge-web/
 - [x] Partners page (Resend email notification, i18n)
 - [x] Blog listing (i18n, locale-aware date formatting)
 - [x] Blog detail (i18n, react-markdown, `generateStaticParams`)
-- [x] Legal pages (terms, privacy, cookies — i18n, `force-static`)
+- [x] Legal pages (terms, privacy, cookies - i18n, `force-static`)
 - [x] Sponsors page (i18n, tier system, feature-flag gated)
 - [x] 404 / error pages (i18n on all segment error boundaries)
 - [x] Loading spinners (i18n on all segment loading states)
 
 ### Testing
 
-- [x] Vitest unit tests (components, i18n, feature flags — 35 tests)
+- [x] Vitest unit tests (components, i18n, feature flags - 35 tests)
 - [x] Playwright e2e tests (home, projects, blog)
 - [x] Pre-commit hooks (lint, typecheck, test, build)
 - [x] CI workflow (GitHub Actions)
@@ -112,7 +112,7 @@ nebula-forge-web/
 - [x] robots.txt disallows crawler access to non-existent paths
 - [x] Sponsors page with tiers (platinum, gold, silver, community partner)
 - [x] Newsletter signup component on home page (Resend-ready mock)
-- [x] Legal pages fully i18n'd (terms, privacy, cookies — EN/FR)
+- [x] Legal pages fully i18n'd (terms, privacy, cookies - EN/FR)
 - [x] Feature flags documentation (`docs/technical/feature-flags-testing.md`)
 - [x] Three new projects added: QuestHunt Mobile, Collectometal, ClaimCompass
 

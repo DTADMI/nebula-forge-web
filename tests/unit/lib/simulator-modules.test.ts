@@ -1,5 +1,5 @@
 /**
- * Tests unitaires — Modules du simulateur v4
+ * Tests unitaires - Modules du simulateur v4
  *
  * Couvre tous les moteurs de simulation modulaires :
  * nationalisations, immigration, travail, agriculture, écologie,

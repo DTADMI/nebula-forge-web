@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     template: "%s | Nebula Forge",
   },
   description:
-    "Nebula Forge Digital Studio — a multi-project commercialization portfolio building immersive digital experiences across gaming, social platforms, finance, and creative tools.",
+    "Nebula Forge Digital Studio - a multi-project commercialization portfolio building immersive digital experiences across gaming, social platforms, finance, and creative tools.",
   keywords: [
     "Nebula Forge",
     "digital studio",

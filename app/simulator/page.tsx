@@ -4,11 +4,11 @@ import Link from "next/link";
 import SimulatorClient from "@/components/simulator/simulator-client";
 
 export const metadata: Metadata = {
-  title: "Simulateur de redistribution économique v4 — Québec/Canada",
+  title: "Simulateur de redistribution économique v4 - Québec/Canada",
   description:
     "Laboratoire de politiques publiques interactif. Spectre économique 0-100, 13 services publics nationalisables, immigration, exploitation des travailleurs, agriculture, écologie, souveraineté numérique, médias, justice réparatrice. 80+ termes de glossaire sourcés.",
   openGraph: {
-    title: "Simulateur de redistribution économique v4 — Québec/Canada",
+    title: "Simulateur de redistribution économique v4 - Québec/Canada",
     description:
       "10 modules interactifs pour explorer les politiques économiques : fiscalité, nationalisations, immigration, écologie, souveraineté numérique, justice, et plus. Données réelles 2025-2026.",
     type: "article",

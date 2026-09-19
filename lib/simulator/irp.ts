@@ -1,5 +1,5 @@
 /**
- * Module: IRP — Impôt de Répartition (Replacement of production taxes)
+ * Module: IRP - Impôt de Répartition (Replacement of production taxes)
  *
  * The IRP replaces ALL production taxes (CVAE, CFE, and equivalents in Quebec:
  * taxe sur la masse salariale, cotisation au FSS pour certains seuils, etc.)
@@ -24,11 +24,11 @@
  *   - Quebec-only production taxes: ~18 G$ (CVAE équivalent + taxes spécifiques)
  *
  * References:
- *   - La Brèche — CSGU dossier, notes 02-06
- *   - INSEE — Comptes de la Nation, base 2020
- *   - DG Trésor — 67.3% travail / 32.7% capital (2023)
- *   - Statistique Québec — Comptes économiques (2024)
- *   - Ésane — taux de marge sectoriels
+ *   - La Brèche - CSGU dossier, notes 02-06
+ *   - INSEE - Comptes de la Nation, base 2020
+ *   - DG Trésor - 67.3% travail / 32.7% capital (2023)
+ *   - Statistique Québec - Comptes économiques (2024)
+ *   - Ésane - taux de marge sectoriels
  */
 
 export interface IrpParams {

@@ -1,6 +1,6 @@
 <!-- CLUSTER-C CANONICAL: NF-root rules. Project-specific delta below. -->
 > **Canonical rules/process**: `../../../docs/technical/performance-optimization.md` (NF root). This doc keeps project-specific values/catalog only.
-# Performance Optimization — Nebula Forge Web
+# Performance Optimization - Nebula Forge Web
 
 ## SSR Strategy
 
@@ -24,14 +24,14 @@ NFW is a fully static site. No database, no server-side rendering for content pa
 
 ## Bundle Optimization
 
-- `optimizePackageImports`: `lucide-react`, `date-fns` — tree-shake icon and date imports
+- `optimizePackageImports`: `lucide-react`, `date-fns` - tree-shake icon and date imports
 - `sharp` installed for production image optimization
 
 ## CSP & Security Headers
 
 - CSP restricts scripts, styles, fonts, images, connect-src to known domains
 - HSTS with preload, X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-Policy
-- **No database — zero API attack surface beyond Resend email sending**
+- **No database - zero API attack surface beyond Resend email sending**
 
 ## Cost Optimization
 

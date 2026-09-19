@@ -1,4 +1,4 @@
-# i18n Status — Nebula Forge Web
+# i18n Status - Nebula Forge Web
 
 ## Architecture
 
@@ -11,7 +11,7 @@ Context-based i18n (cross-project pattern):
 | Server Bridge | `lib/i18n/server-provider.tsx` | Async RSC that bridges server resolution to client provider |
 | Client Provider | `lib/i18n/provider.tsx` | React Context with `useI18n()` / `useTranslation()` hooks |
 | Barrel Export | `lib/i18n/index.ts` | Public API surface |
-| Types | `lib/i18n/translations/types.ts` | Full typed interface — Common, Nav, Home, Partners, Contact, About, Footer, Errors, Blog, Careers |
+| Types | `lib/i18n/translations/types.ts` | Full typed interface - Common, Nav, Home, Partners, Contact, About, Footer, Errors, Blog, Careers |
 | EN | `lib/i18n/translations/en.ts` | ~170 keys |
 | FR | `lib/i18n/translations/fr.ts` | ~170 keys (Quebec French, fully synced) |
 
@@ -26,7 +26,7 @@ FR key parity is complete.
 
 ## Default Locale
 
-- Default: `fr` (Quebec French) — respects Quebec language laws.
+- Default: `fr` (Quebec French) - respects Quebec language laws.
 - English is the fallback when user explicitly selects it or Accept-Language contains no supported locale.
 
 ## Locale Resolution

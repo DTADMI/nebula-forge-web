@@ -1,5 +1,5 @@
 /**
- * Module médias, journalisme & démocratie — Simulateur v4
+ * Module médias, journalisme & démocratie - Simulateur v4
  *
  * Problèmes :
  *   - Concentration médiatique extrême au Canada : Postmedia contrôle 50%+
@@ -19,11 +19,11 @@
  *   - Soutien aux médias autochtones et communautaires
  *
  * Sources :
- *   - GMICP — Media and Internet Concentration in Canada 1984-2022
- *   - CCPA — News Deprivation in Canadian Communities (2025)
- *   - LSE — As Newspapers Close, Local Corruption Thrives (2024)
+ *   - GMICP - Media and Internet Concentration in Canada 1984-2022
+ *   - CCPA - News Deprivation in Canadian Communities (2025)
+ *   - LSE - As Newspapers Close, Local Corruption Thrives (2024)
  *   - Digital News Report Canada (2025)
- *   - StatCan — Shifting Perceptions of Misinformation (2025)
+ *   - StatCan - Shifting Perceptions of Misinformation (2025)
  *   - Edelman Trust Barometer Canada (2024)
  *   - CN2i, The Rover, Pivot.quebec
  */
@@ -117,7 +117,7 @@ export const MEDIA_MYTHS: MediaMyth[] = [
   {
     id: "market-media",
     myth: "Le marché libre assure un journalisme de qualité. Si un journal ferme, c'est qu'il n'était pas viable.",
-    reality: "Le journalisme est un bien public, pas une marchandise. Le marché ne finance pas le journalisme d'enquête local — il maximise les profits via clickbait, divertissement et contenu agrégé. Les déserts médiatiques créent de la corruption.",
+    reality: "Le journalisme est un bien public, pas une marchandise. Le marché ne finance pas le journalisme d'enquête local - il maximise les profits via clickbait, divertissement et contenu agrégé. Les déserts médiatiques créent de la corruption.",
     evidence: "LSE 2024 : chaque fermeture de journal local augmente la corruption municipale. 300+ communautés canadiennes n'ont PLUS AUCUN média local (CCPA 2025).",
   },
   {

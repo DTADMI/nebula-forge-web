@@ -1,6 +1,6 @@
 <!-- CLUSTER-C CANONICAL: NF-root rules. Project-specific delta below. -->
 > **Canonical rules/process**: `../../../docs/technical/feature-flags-testing.md` (NF root). This doc keeps project-specific values/catalog only.
-# Feature Flags Testing — Nebula Forge Web
+# Feature Flags Testing - Nebula Forge Web
 
 > Testing guidelines and procedures for the feature flag system.
 
@@ -57,7 +57,7 @@ pnpm test:e2e -- e2e/pages.spec.ts
 1. **Verify flag gating on upcoming page**: All projects listed in `lib/projects.ts` must be individually gated behind their `project_*` flag.
 2. **Verify portfolio on home page**: Products in `components/home/home-page-client.tsx` must respect their `flagId` field.
 3. **Verify nav links**: Links with `flag` property must hide when flag is disabled.
-4. **Verify disabled features**: `newsletter_signup` and `sponsors_page` are disabled by default — the newsletter form should not appear on home page, and `/sponsors` should show a "not found" state.
+4. **Verify disabled features**: `newsletter_signup` and `sponsors_page` are disabled by default - the newsletter form should not appear on home page, and `/sponsors` should show a "not found" state.
 5. **Toggle test**: Set `enabled: true` on experimental flags in `lib/feature-flags.ts` to test the UI before enabling in production.
 
 ### Adding a New Flag

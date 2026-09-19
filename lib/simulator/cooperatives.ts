@@ -1,18 +1,18 @@
 /**
- * Module coopératives & projets pro-sociaux — Simulateur v4
+ * Module coopératives & projets pro-sociaux - Simulateur v4
  *
  * Documente les différents types de coopératives, leur impact économique
  * et social, et comment les projets pro-sociaux résolvent des problèmes
  * structurels du capitalisme.
  *
  * Sources :
- *   - Mondragon Corporation — études de cas (Oxford Said, Intangible Capital)
- *   - ICA — International Cooperative Alliance
+ *   - Mondragon Corporation - études de cas (Oxford Said, Intangible Capital)
+ *   - ICA - International Cooperative Alliance
  *   - Community Land Trust Network
- *   - Shelterforce — Solidarity Economy
- *   - FAO — Food sovereignty and cooperatives
- *   - CICOPA — Global Cooperative Movement
- *   - Chantier de l'économie sociale — Québec
+ *   - Shelterforce - Solidarity Economy
+ *   - FAO - Food sovereignty and cooperatives
+ *   - CICOPA - Global Cooperative Movement
+ *   - Chantier de l'économie sociale - Québec
  */
 
 // ═══════════════════════════════════════════════════════════════
@@ -112,7 +112,7 @@ export const COOPERATIVE_TYPES: CooperativeType[] = [
     problemSolved: "Exclusion financière, frais bancaires excessifs, investissements dans des industries nuisibles, spéculation.",
     howItWorks: "Les membres-déposants élisent le conseil d'administration. Les surplus financent des projets locaux, des bourses, du développement communautaire.",
     globalExamples: "Desjardins (7,5M membres, plus grand groupe coopératif financier au Canada), Crédit Mutuel (France), Rabobank (Pays-Bas)",
-    quebecExamples: "Desjardins — 200 caisses au Québec, Fondaction CSN, Fond FTQ (capital de développement solidaire)",
+    quebecExamples: "Desjardins - 200 caisses au Québec, Fondaction CSN, Fond FTQ (capital de développement solidaire)",
     economicImpact: "Frais bancaires 30-50% inférieurs. Ristournes annuelles aux membres. Investissement local : Desjardins a financé la majorité des PME québécoises.",
     workerCount: 350_000_000,
     scalability: 5,
@@ -168,7 +168,7 @@ export const COOPERATIVE_TYPES: CooperativeType[] = [
     problemSolved: "Extraction de données, précarisation des travailleurs de plateformes (uberisation), monopoles numériques, surveillance.",
     howItWorks: "Les utilisateurs et/ou travailleurs possèdent collectivement la plateforme. Les données sont gérées démocratiquement. Les profits sont partagés ou réinvestis.",
     globalExamples: "The Driver Cooperative (concurrent Uber à NYC), Up & Go (services à domicile), Resonate (streaming musical coopératif), Mastodon (réseau social fédéré)",
-    quebecExamples: "Eva (coopérative de covoiturage — projet pilote), Coopérative Web (développement web coopératif)",
+    quebecExamples: "Eva (coopérative de covoiturage - projet pilote), Coopérative Web (développement web coopératif)",
     economicImpact: "Revenus 15-25% supérieurs pour les travailleurs de plateformes. Données protégées. Résilience aux décisions unilatérales des géants tech.",
     workerCount: 1_000_000,
     scalability: 5,
@@ -190,7 +190,7 @@ export const COOPERATIVE_TYPES: CooperativeType[] = [
 ];
 
 // ═══════════════════════════════════════════════════════════════
-// PROJETS PRO-SOCIAUX — résolvent des problèmes du capitalisme
+// PROJETS PRO-SOCIAUX - résolvent des problèmes du capitalisme
 // ═══════════════════════════════════════════════════════════════
 
 export interface ProSocialProject {

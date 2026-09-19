@@ -27,7 +27,7 @@ export async function sendContactEmail(data: {
 </head>
 <body style="font-family: system-ui, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px;">
   <div style="background: linear-gradient(135deg, #0d9488, #2563eb, #7c3aed); padding: 24px; border-radius: 12px 12px 0 0;">
-    <h1 style="color: white; margin: 0; font-size: 20px;">Nebula Forge — Nouveau message</h1>
+    <h1 style="color: white; margin: 0; font-size: 20px;">Nebula Forge - Nouveau message</h1>
     <p style="color: rgba(255,255,255,0.8); margin: 8px 0 0;">Contact form submission</p>
   </div>
   <div style="border: 1px solid #e5e7eb; border-top: none; border-radius: 0 0 12px 12px; padding: 24px;">
@@ -64,7 +64,7 @@ Message:
 ${data.message}
 
 ---
-Sent via Nebula Forge contact form — nebulaforge.com
+Sent via Nebula Forge contact form - nebulaforge.com
 `;
 
   const { error } = await resend.emails.send({
@@ -100,7 +100,7 @@ export async function sendPartnerEmail(data: {
 </head>
 <body style="font-family: system-ui, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px;">
   <div style="background: linear-gradient(135deg, #0d9488, #2563eb, #7c3aed); padding: 24px; border-radius: 12px 12px 0 0;">
-    <h1 style="color: white; margin: 0; font-size: 20px;">Nebula Forge — Demande de partenariat</h1>
+    <h1 style="color: white; margin: 0; font-size: 20px;">Nebula Forge - Demande de partenariat</h1>
     <p style="color: rgba(255,255,255,0.8); margin: 8px 0 0;">Partner form submission</p>
   </div>
   <div style="border: 1px solid #e5e7eb; border-top: none; border-radius: 0 0 12px 12px; padding: 24px;">
@@ -143,14 +143,14 @@ Company: ${data.company}
 Partner Type: ${data.partnerType}${data.location ? `\nLocation: ${data.location}` : ""}${data.message ? `\n\nMessage:\n${data.message}` : ""}
 
 ---
-Sent via Nebula Forge partner form — nebulaforge.com
+Sent via Nebula Forge partner form - nebulaforge.com
 `;
 
   const { error } = await resend.emails.send({
     from: `Nebula Forge Partners <${FROM_EMAIL}>`,
     to: [TO_EMAIL],
     replyTo: data.email,
-    subject: `[Partner] ${data.company} — ${data.partnerType}`,
+    subject: `[Partner] ${data.company} - ${data.partnerType}`,
     html,
     text,
   });

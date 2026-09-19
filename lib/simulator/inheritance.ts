@@ -1,13 +1,13 @@
 // ──────────────────────────────────────────────
 // Module: Inheritance & succession tax simulation
-// Models fiscal impacts of inheritance reform —
+// Models fiscal impacts of inheritance reform -
 // progressive rates, exemptions, gift tax, trust fund closures
 // ──────────────────────────────────────────────
 
 export interface InheritanceParams {
   /** Flat or top marginal inheritance tax rate, 0-100% */
   inheritanceTaxRate: number;
-  /** Exemption threshold — wealth below this is tax-free */
+  /** Exemption threshold - wealth below this is tax-free */
   inheritanceExemption: number;
   /** Whether brackets are progressive (true) or flat (false) */
   inheritanceProgressive: boolean;
@@ -243,23 +243,23 @@ export function simulateInheritance(p: InheritanceParams): InheritanceOutput {
 // ── Inheritance policy myths (educational) ──
 export const INHERITANCE_MYTHS = [
   {
-    myth: "L'impôt successoral, c'est une double imposition — cet argent a déjà été imposé !",
-    fact: "Toute transaction est imposée sur de l'argent 'déjà imposé' : TVQ/TPS, taxes municipales, droits de mutation. L'héritage est un transfert de richesse comme un autre. De plus, 60% des grandes fortunes sont des gains en capital non réalisés — JAMAIS imposés — qui échappent à l'impôt grâce au 'step-up basis' au décès.",
-    source: "Piketty — Capital et idéologie (2019)",
+    myth: "L'impôt successoral, c'est une double imposition - cet argent a déjà été imposé !",
+    fact: "Toute transaction est imposée sur de l'argent 'déjà imposé' : TVQ/TPS, taxes municipales, droits de mutation. L'héritage est un transfert de richesse comme un autre. De plus, 60% des grandes fortunes sont des gains en capital non réalisés - JAMAIS imposés - qui échappent à l'impôt grâce au 'step-up basis' au décès.",
+    source: "Piketty - Capital et idéologie (2019)",
   },
   {
     myth: "Ça va tuer les entreprises familiales et les fermes !",
     fact: "Tous les pays avec impôt successoral ont des exemptions pour les entreprises familiales et les fermes (France : Pacte Dutreil, UK : Business Property Relief). Le simulateur inclut une exemption jusqu'à 10M$ pour les PME/fermes.",
-    source: "OCDE — Inheritance Taxation (2021)",
+    source: "OCDE - Inheritance Taxation (2021)",
   },
   {
     myth: "Les riches vont juste déplacer leur argent à l'étranger.",
     fact: "La résidence fiscale détermine l'imposition, pas la localisation des actifs. Les conventions fiscales permettent le recouvrement transfrontalier. Et si déplacer de l'argent était si facile, personne ne paierait d'impôt sur le revenu non plus.",
-    source: "Zucman — The Hidden Wealth of Nations (2015)",
+    source: "Zucman - The Hidden Wealth of Nations (2015)",
   },
   {
     myth: "Ça rapporte presque rien, c'est juste symbolique.",
-    fact: "Le Japon (55% taux marginal) collecte ~2% du PIB — l'équivalent de ~55 G$/an au Canada. Même un taux modeste de 20% au-dessus de 1M$ rapporterait 15-20 G$/an. C'est plus que les revenus totaux de la TPS/TVH fédérale.",
-    source: "OCDE — Revenue Statistics (2025)",
+    fact: "Le Japon (55% taux marginal) collecte ~2% du PIB - l'équivalent de ~55 G$/an au Canada. Même un taux modeste de 20% au-dessus de 1M$ rapporterait 15-20 G$/an. C'est plus que les revenus totaux de la TPS/TVH fédérale.",
+    source: "OCDE - Revenue Statistics (2025)",
   },
 ];

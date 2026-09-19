@@ -1,5 +1,5 @@
 /**
- * Module écologie & transition verte — Simulateur v4
+ * Module écologie & transition verte - Simulateur v4
  *
  * Problèmes :
  *   - Canada sur trajectoire -34% GES d'ici 2030 (cible : -40 à -45%)
@@ -17,11 +17,11 @@
  *
  * Sources :
  *   - Canada Climate Plan 2030 Progress Report (2025)
- *   - UNFCCC — Canada NDC 2035
- *   - MELCCFP — Inventaire québécois GES (2024)
+ *   - UNFCCC - Canada NDC 2035
+ *   - MELCCFP - Inventaire québécois GES (2024)
  *   - Green New Deal Without Growth (Mastini, Kallis, Hickel)
- *   - Uruguay — Water constitutional reform (2004)
- *   - Hydro-Québec — Plan stratégique 2026-2035
+ *   - Uruguay - Water constitutional reform (2004)
+ *   - Hydro-Québec - Plan stratégique 2026-2035
  */
 
 // ═══════════════════════════════════════════════════════════════
@@ -105,15 +105,15 @@ export interface EcologyOutput {
 
 export const ECOLOGY_STATS: EcologyStat[] = [
   { label: "Émissions GES Canada (2023)", value: "694 MtCO2e", source: "Canada Climate Plan 2025", icon: "🏭" },
-  { label: "Trajectoire 2030 actuelle", value: "-34%", source: "Progress Report 2025 — cible : -40 à -45%", icon: "📉" },
-  { label: "Énergie renouvelable (QC)", value: "82%", source: "Hydro-Québec — ~95% hydro, le reste éolien/biomasse", icon: "⚡" },
-  { label: "Bâtiments (% émissions QC)", value: "18%", source: "MELCCFP 2024 — chauffage au gaz/mazout", icon: "🏢" },
-  { label: "Transport (% émissions QC)", value: "43%", source: "MELCCFP 2024 — voitures personnelles, camions", icon: "🚗" },
-  { label: "Véhicules électriques (QC)", value: "22% ventes", source: "AVÉQ 2025 — objectif 100% ZEV en 2035", icon: "🔌" },
-  { label: "Précarité énergétique (QC)", value: "~800 000 ménages", source: "IRIS 2024 — >6% revenu consacré à l'énergie", icon: "🥶" },
-  { label: "Eau embouteillée QC / an", value: "~1,5 G litres", source: "Nestlé, BlueTriton — un bien commun privatisé", icon: "💧" },
-  { label: "Déchets solides QC / an", value: "6,2 Mt", source: "RECYC-QUÉBEC 2024 — 60% enfouis/incinérés", icon: "🗑️" },
-  { label: "Subventions combustibles fossiles Canada", value: "~6 G$/an", source: "OCDE 2024 — subventions directes + crédits d'impôt", icon: "🛢️" },
+  { label: "Trajectoire 2030 actuelle", value: "-34%", source: "Progress Report 2025 - cible : -40 à -45%", icon: "📉" },
+  { label: "Énergie renouvelable (QC)", value: "82%", source: "Hydro-Québec - ~95% hydro, le reste éolien/biomasse", icon: "⚡" },
+  { label: "Bâtiments (% émissions QC)", value: "18%", source: "MELCCFP 2024 - chauffage au gaz/mazout", icon: "🏢" },
+  { label: "Transport (% émissions QC)", value: "43%", source: "MELCCFP 2024 - voitures personnelles, camions", icon: "🚗" },
+  { label: "Véhicules électriques (QC)", value: "22% ventes", source: "AVÉQ 2025 - objectif 100% ZEV en 2035", icon: "🔌" },
+  { label: "Précarité énergétique (QC)", value: "~800 000 ménages", source: "IRIS 2024 - >6% revenu consacré à l'énergie", icon: "🥶" },
+  { label: "Eau embouteillée QC / an", value: "~1,5 G litres", source: "Nestlé, BlueTriton - un bien commun privatisé", icon: "💧" },
+  { label: "Déchets solides QC / an", value: "6,2 Mt", source: "RECYC-QUÉBEC 2024 - 60% enfouis/incinérés", icon: "🗑️" },
+  { label: "Subventions combustibles fossiles Canada", value: "~6 G$/an", source: "OCDE 2024 - subventions directes + crédits d'impôt", icon: "🛢️" },
 ];
 
 // ═══════════════════════════════════════════════════════════════

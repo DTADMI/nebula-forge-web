@@ -1,4 +1,4 @@
-# Nebula Forge — Cross-Project Responsive & Mobile-First Patterns
+# Nebula Forge - Cross-Project Responsive & Mobile-First Patterns
 
 > **Version**: 1.0.0 | **Date**: May 2026
 > **Source**: Extracted from QuestHunt Web implementation patterns, cross-project design rules, and all project AGENTS.md
@@ -83,7 +83,7 @@
 |---|------|--------|
 | 8.1 | Use `container mx-auto px-4` pattern consistently across all sections. | QH convention |
 | 8.2 | Max-width containers: `max-w-7xl` for wide pages, `max-w-4xl` for content pages, `max-w-5xl` for medium. | QH convention |
-| 8.3 | No fixed pixel widths on containers — always use `max-w-*` or `w-full`. | Cross-project rule 3.2 |
+| 8.3 | No fixed pixel widths on containers - always use `max-w-*` or `w-full`. | Cross-project rule 3.2 |
 | 8.4 | Tap targets: minimum 44x44px for primary interactions (implicit via `size="icon"` or `p-2` patterns). | Cross-project rule 11.8 |
 | 8.5 | Inputs: full-width on mobile, flex-row on desktop. | QH convention |
 

@@ -1,16 +1,16 @@
 /**
- * Module immigration — Simulateur v4
+ * Module immigration - Simulateur v4
  *
  * Débunk les mythes sur l'immigration (« ils volent nos jobs », « ça coûte cher »)
  * et montre la contribution économique positive de l'immigration.
  *
  * Sources :
- *   - Statistique Canada — Recensement 2021 : 23% de la pop. est immigrante
- *   - PBO — Impact des cibles d'immigration 2025-2027
- *   - Banque du Canada — Composition de l'immigration canadienne
- *   - IRCC — Immigration Outcomes (2025)
- *   - OCDE — Migration Policy Debates (2025)
- *   - MIFI — Plan d'immigration du Québec 2025
+ *   - Statistique Canada - Recensement 2021 : 23% de la pop. est immigrante
+ *   - PBO - Impact des cibles d'immigration 2025-2027
+ *   - Banque du Canada - Composition de l'immigration canadienne
+ *   - IRCC - Immigration Outcomes (2025)
+ *   - OCDE - Migration Policy Debates (2025)
+ *   - MIFI - Plan d'immigration du Québec 2025
  */
 
 // ═══════════════════════════════════════════════════════════════
@@ -55,7 +55,7 @@ export interface ImmigrationOutput {
 
   // --- Coûts évités ---
   healthcareBurdenMyth: number;        // G$ MYTHE du fardeau santé (les immigrants sont plus jeunes et en meilleure santé)
-  welfareMythDebunked: number;         // G$ — les immigrants reçoivent MOINS d'aide sociale que les natifs
+  welfareMythDebunked: number;         // G$ - les immigrants reçoivent MOINS d'aide sociale que les natifs
 
   // --- Réformes PTET ---
   exploitationReduction: number;       // % réduction des abus
@@ -85,7 +85,7 @@ export const IMMIGRATION_MYTHS: ImmigrationMyth[] = [
   },
   {
     id: "cost-money",
-    myth: "L'immigration coûte cher aux contribuables — les immigrants sont un fardeau fiscal.",
+    myth: "L'immigration coûte cher aux contribuables - les immigrants sont un fardeau fiscal.",
     reality: "Les immigrants sont une contribution fiscale NETTE positive. Ils arrivent jeunes (âge médian 29 ans vs 41 pour les natifs), travaillent, paient des impôts toute leur vie active.",
     evidence: "PBO 2025 : chaque immigrant permanent génère ~12 000$/an de recettes fiscales nettes. Les immigrants reçoivent MOINS d'aide sociale que les natifs (IRCC 2025).",
     icon: "💰",
@@ -189,10 +189,10 @@ export function simulateImmigration(p: ImmigrationParams): ImmigrationOutput {
   const stemWorkers = round(prK * 0.28 * 1000); // 28% des immigrants en STIM
 
   // --- MYTHE santé ---
-  const healthcareBurdenMyth = round((IMMIGRANT_POP * 4800 * 0.4) / 1000); // G$ — 40% moins cher
+  const healthcareBurdenMyth = round((IMMIGRANT_POP * 4800 * 0.4) / 1000); // G$ - 40% moins cher
 
   // --- MYTHE aide sociale ---
-  const welfareMythDebunked = round(2.8); // G$ — différence aide sociale immigrants vs natifs
+  const welfareMythDebunked = round(2.8); // G$ - différence aide sociale immigrants vs natifs
 
   // --- Réformes PTET ---
   const exploitationReduction = round(

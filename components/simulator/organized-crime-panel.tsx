@@ -228,7 +228,7 @@ export default function OrganizedCrimePanel({ params, onChange }: OrganizedCrime
                   <div className="flex items-center gap-1.5">
                     <span className="text-lg">⚡</span>
                     <h4 className="text-[11px] font-semibold text-red-400 uppercase tracking-wider">
-                      {t("simulator.orgCrimePhase1")} — {t("simulator.orgCrimeUrgency")} (0-2 {t("simulator.orgCrimeYears")})
+                      {t("simulator.orgCrimePhase1")} - {t("simulator.orgCrimeUrgency")} (0-2 {t("simulator.orgCrimeYears")})
                     </h4>
                   </div>
                   <div className="bg-gray-800/30 rounded-lg px-3 py-1.5">
@@ -275,7 +275,7 @@ export default function OrganizedCrimePanel({ params, onChange }: OrganizedCrime
                   <div className="flex items-center gap-1.5">
                     <span className="text-lg">🏗️</span>
                     <h4 className="text-[11px] font-semibold text-yellow-400 uppercase tracking-wider">
-                      {t("simulator.orgCrimePhase2")} — {t("simulator.orgCrimeStabilization")} (2-5 {t("simulator.orgCrimeYears")})
+                      {t("simulator.orgCrimePhase2")} - {t("simulator.orgCrimeStabilization")} (2-5 {t("simulator.orgCrimeYears")})
                     </h4>
                   </div>
                   <div className="bg-gray-800/30 rounded-lg px-3 py-1.5">
@@ -332,7 +332,7 @@ export default function OrganizedCrimePanel({ params, onChange }: OrganizedCrime
                   <div className="flex items-center gap-1.5">
                     <span className="text-lg">🌱</span>
                     <h4 className="text-[11px] font-semibold text-green-400 uppercase tracking-wider">
-                      {t("simulator.orgCrimePhase3")} — {t("simulator.orgCrimeTransformation")} (5-10 {t("simulator.orgCrimeYears")})
+                      {t("simulator.orgCrimePhase3")} - {t("simulator.orgCrimeTransformation")} (5-10 {t("simulator.orgCrimeYears")})
                     </h4>
                   </div>
                   <div className="bg-gray-800/30 rounded-lg px-3 py-1.5">
@@ -407,7 +407,7 @@ export default function OrganizedCrimePanel({ params, onChange }: OrganizedCrime
                   <div className="flex items-center gap-1.5">
                     <span className="text-lg">🏛️</span>
                     <h4 className="text-[11px] font-semibold text-blue-400 uppercase tracking-wider">
-                      {t("simulator.orgCrimePhase4")} — {t("simulator.orgCrimeConsolidation")} (10-20 {t("simulator.orgCrimeYears")})
+                      {t("simulator.orgCrimePhase4")} - {t("simulator.orgCrimeConsolidation")} (10-20 {t("simulator.orgCrimeYears")})
                     </h4>
                   </div>
                   <div className="bg-gray-800/30 rounded-lg px-3 py-1.5">

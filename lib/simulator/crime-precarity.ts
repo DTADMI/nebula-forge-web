@@ -1,5 +1,5 @@
 /**
- * Module crime & précarité — Simulateur v4
+ * Module crime & précarité - Simulateur v4
  *
  * Débunk le lien supposé immigration-criminalité.
  * Démontre que la délinquance est structurellement liée à la précarité,
@@ -88,7 +88,7 @@ export const CRIME_MYTHS: CrimeMyth[] = [
     id: "immigrant-crime",
     myth: "Les immigrants augmentent la criminalité.",
     reality: "Toutes les études majeures concluent que les immigrants (y compris sans-papiers) ne commettent PAS plus de crimes que les natifs, et sont souvent associés à des taux de criminalité PLUS BAS.",
-    evidence: "Reuters 2024 — méta-analyse. StatCan 2023 : taux d'incarcération immigrants = 1/3 des natifs. Le lien immigration-délinquance n'existe pas dans les données.",
+    evidence: "Reuters 2024 - méta-analyse. StatCan 2023 : taux d'incarcération immigrants = 1/3 des natifs. Le lien immigration-délinquance n'existe pas dans les données.",
   },
   {
     id: "poverty-crime",
@@ -106,7 +106,7 @@ export const CRIME_MYTHS: CrimeMyth[] = [
     id: "police-more",
     myth: "Plus de police = plus de sécurité.",
     reality: "Il n'y a pas de corrélation entre le nombre de policiers et la baisse de la criminalité. Les équipes civiles d'intervention obtiennent de meilleurs résultats en santé mentale.",
-    evidence: "NBER 2025 (Durham HEART) : équipes civiles réduisent crimes, arrestations ET temps de réponse. Budget police Canada ~15 G$/an — rediriger 10% financerait Housing First universel.",
+    evidence: "NBER 2025 (Durham HEART) : équipes civiles réduisent crimes, arrestations ET temps de réponse. Budget police Canada ~15 G$/an - rediriger 10% financerait Housing First universel.",
   },
 ];
 

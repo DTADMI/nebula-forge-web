@@ -29,9 +29,9 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "QuestHunt",
     slug: "questhunt",
     description:
-      "Gamified geocaching platform — virtual, physical, and hybrid quests. Explore cities through interactive adventures. Live in alpha.",
+      "Gamified geocaching platform - virtual, physical, and hybrid quests. Explore cities through interactive adventures. Live in alpha.",
     longDescription:
-      "QuestHunt transforms city exploration through gamified adventures. Players tackle virtual, physical, and hybrid quests — puzzles, GPS hunts, riddles, and cooperative challenges. Alpha live with active development: quest content, puzzle engine, mascot system, campaigns, and i18n (EN/FR). Built with Next.js 16, Supabase, Prisma, and WebGPU.",
+      "QuestHunt transforms city exploration through gamified adventures. Players tackle virtual, physical, and hybrid quests - puzzles, GPS hunts, riddles, and cooperative challenges. Alpha live with active development: quest content, puzzle engine, mascot system, campaigns, and i18n (EN/FR). Built with Next.js 16, Supabase, Prisma, and WebGPU.",
     status: "alpha-live",
     category: "Gaming & Geolocation",
     features: [
@@ -53,9 +53,9 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "Pi Studio",
     slug: "pi-studio",
     description:
-      "Agent coding desktop experience — terminal-based AI coding assistant with skills, hooks, and extensible SDK. Local-only, potentially open-source in the future.",
+      "Agent coding desktop experience - terminal-based AI coding assistant with skills, hooks, and extensible SDK. Local-only, potentially open-source in the future.",
     longDescription:
-      "Pi Studio is a local-first agent desktop experience built around a terminal-based AI coding assistant. Features skills, hooks, extensions, MCP integration, session memory, and a plugin marketplace. Designed for developers who want AI-augmented workflows with full local control — no cloud, no telemetry. May be released as open-source in the future. Built with Rust (Tauri), TypeScript, and React.",
+      "Pi Studio is a local-first agent desktop experience built around a terminal-based AI coding assistant. Features skills, hooks, extensions, MCP integration, session memory, and a plugin marketplace. Designed for developers who want AI-augmented workflows with full local control - no cloud, no telemetry. May be released as open-source in the future. Built with Rust (Tauri), TypeScript, and React.",
     status: "active-development",
     category: "Developer Tools",
     features: [
@@ -76,7 +76,7 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "GameHub",
     slug: "gamehub",
     description:
-      "WebGPU-powered gaming platform with 18 browser games — arcade, board games, 3D puzzles, point-and-click narratives, leaderboards.",
+      "WebGPU-powered gaming platform with 18 browser games - arcade, board games, 3D puzzles, point-and-click narratives, leaderboards.",
     longDescription:
       "GameHub is a WebGPU-powered gaming platform offering 18 browser games across genres: arcade classics, board games, 3D puzzle adventures, point-and-click narratives. Features global leaderboards, achievements, save/load, and full i18n (EN/FR). Built with Next.js, Three.js, and Supabase.",
     status: "pending-completion",
@@ -99,9 +99,9 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "CaptionForge",
     slug: "captionforge",
     description:
-      "AI subtitle generator using local Whisper + Vosk — fully offline, privacy-respecting, local-only personal tool. Generate, translate, and burn subtitles into video.",
+      "AI subtitle generator using local Whisper + Vosk - fully offline, privacy-respecting, local-only personal tool. Generate, translate, and burn subtitles into video.",
     longDescription:
-      "CaptionForge is a privacy-first AI subtitle generator running fully offline on your machine. Uses OpenAI Whisper and Vosk for speech recognition, supports 100+ languages, subtitle translation, and hard-burning subtitles into video files. No cloud — your media never leaves your computer.",
+      "CaptionForge is a privacy-first AI subtitle generator running fully offline on your machine. Uses OpenAI Whisper and Vosk for speech recognition, supports 100+ languages, subtitle translation, and hard-burning subtitles into video files. No cloud - your media never leaves your computer.",
     status: "active-development",
     category: "AI & Media",
     features: [
@@ -122,7 +122,7 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "StoryForge",
     slug: "storyforge",
     description:
-      "Interactive narrative authoring platform — branching stories, rich media, collaborative editing. Pending completion.",
+      "Interactive narrative authoring platform - branching stories, rich media, collaborative editing. Pending completion.",
     longDescription:
       "StoryForge empowers creators to build immersive interactive narratives with branching storylines, rich media integration, and collaborative editing tools. Designed for authors, game designers, and content studios publishing interactive fiction and narrative games.",
     status: "pending-completion",
@@ -144,9 +144,9 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "LibraKeeper",
     slug: "librakeeper",
     description:
-      "Financial management platform for small businesses and freelancers — multi-currency bookkeeping, invoicing, tax prep. Pending completion.",
+      "Financial management platform for small businesses and freelancers - multi-currency bookkeeping, invoicing, tax prep. Pending completion.",
     longDescription:
-      "LibraKeeper is a financial management platform for small businesses, freelancers, and independent workers. Multi-currency bookkeeping, invoice generation, expense tracking, and tax preparation assistance — designed for the self-employed economy.",
+      "LibraKeeper is a financial management platform for small businesses, freelancers, and independent workers. Multi-currency bookkeeping, invoice generation, expense tracking, and tax preparation assistance - designed for the self-employed economy.",
     status: "pending-completion",
     category: "Finance & Business",
     features: [
@@ -166,7 +166,7 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "VelvetGalaxy",
     slug: "velvetgalaxy",
     description:
-      "Social network and creative marketplace for artists, creators, and collectors — showcase, connect, and transact. Pending completion.",
+      "Social network and creative marketplace for artists, creators, and collectors - showcase, connect, and transact. Pending completion.",
     longDescription:
       "VelvetGalaxy is a social network and marketplace built for artists, creators, and collectors. Showcase creative work, connect with audiences, build a following, and transact on original art and digital creations. Integrated media management and social discovery.",
     status: "pending-completion",
@@ -188,9 +188,9 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "QuestHunt Mobile",
     slug: "questhunt-mobile",
     description:
-      "Native mobile companion for QuestHunt built with Expo — iOS and Android. Deployment blocked on app store enrollments.",
+      "Native mobile companion for QuestHunt built with Expo - iOS and Android. Deployment blocked on app store enrollments.",
     longDescription:
-      "QuestHunt Mobile is the native mobile companion for the QuestHunt platform, built with Expo (React Native). GPS integration, offline mode, push notifications, camera — bringing gamified geocaching adventures to iOS and Android. Deployment currently blocked pending App Store and Google Play enrollments.",
+      "QuestHunt Mobile is the native mobile companion for the QuestHunt platform, built with Expo (React Native). GPS integration, offline mode, push notifications, camera - bringing gamified geocaching adventures to iOS and Android. Deployment currently blocked pending App Store and Google Play enrollments.",
     status: "deployment-blocked",
     category: "Gaming & Mobile",
     features: [
@@ -210,9 +210,9 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "AscentLegacy",
     slug: "ascentlegacy",
     description:
-      "Genealogy, family tree, and worldbuilding platform exploring African civilizations — interactive narratives, cultural heritage. Early stage.",
+      "Genealogy, family tree, and worldbuilding platform exploring African civilizations - interactive narratives, cultural heritage. Early stage.",
     longDescription:
-      "AscentLegacy combines genealogy, family tree building, and worldbuilding to explore African civilizations, mythology, and cultural heritage through interactive digital experiences. Educational content, narrative tools, and cultural preservation — early-stage research and prototyping.",
+      "AscentLegacy combines genealogy, family tree building, and worldbuilding to explore African civilizations, mythology, and cultural heritage through interactive digital experiences. Educational content, narrative tools, and cultural preservation - early-stage research and prototyping.",
     status: "early-stage",
     category: "Education & Culture",
     features: [
@@ -232,9 +232,9 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "Glyph Weaver",
     slug: "glyphweaver",
     description:
-      "Drawing-based spell glyph crafting — draw magical seals that compile into animated spell effects. Public WIP.",
+      "Drawing-based spell glyph crafting - draw magical seals that compile into animated spell effects. Public WIP.",
     longDescription:
-      "Glyph Weaver is a spell glyph crafting platform where users draw magical seals (rings, sigils, marks) on a canvas that compile into animated spell effects with particle systems. Inspired by atelier magical traditions — combines freehand drawing with interactive visual effects. Public work-in-progress.",
+      "Glyph Weaver is a spell glyph crafting platform where users draw magical seals (rings, sigils, marks) on a canvas that compile into animated spell effects with particle systems. Inspired by atelier magical traditions - combines freehand drawing with interactive visual effects. Public work-in-progress.",
     status: "early-stage",
     category: "Creative Tools",
     features: [
@@ -254,7 +254,7 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "Collectometal",
     slug: "collectometal",
     description:
-      "Metal music collection tracker — catalog vinyl, CD, cassette, and digital with Discogs integration. Early stage.",
+      "Metal music collection tracker - catalog vinyl, CD, cassette, and digital with Discogs integration. Early stage.",
     longDescription:
       "Collectometal is a collection tracker for metal music enthusiasts. Catalog and organize vinyl, CD, cassette, and digital releases with rich metadata, album art, Discogs integration, wantlists, and collection statistics. Early-stage prototyping.",
     status: "early-stage",
@@ -276,7 +276,7 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "Chord Weaver",
     slug: "chordweaver",
     description:
-      "Bidirectional chord/song/audio converter — public work-in-progress.",
+      "Bidirectional chord/song/audio converter - public work-in-progress.",
     longDescription:
       "Chord Weaver is a bidirectional music tool that converts between chord progressions, song structures, and audio formats. Public work-in-progress project.",
     status: "early-stage",
@@ -292,9 +292,9 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "Claim Compass",
     slug: "claimcompass",
     description:
-      "Class action lawsuit tracker — local-only desktop tool for monitoring and managing class action claims. Personal use only.",
+      "Class action lawsuit tracker - local-only desktop tool for monitoring and managing class action claims. Personal use only.",
     longDescription:
-      "Claim Compass is a local-only desktop tool for tracking class action lawsuits and managing claims. Monitors settlement deadlines, claim forms, compensation eligibility, and documentation — all stored locally. Not a public product or commercial service.",
+      "Claim Compass is a local-only desktop tool for tracking class action lawsuits and managing claims. Monitors settlement deadlines, claim forms, compensation eligibility, and documentation - all stored locally. Not a public product or commercial service.",
     status: "scaffolded-local",
     category: "Personal Tools",
     features: [
@@ -313,9 +313,9 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "Capital Compass",
     slug: "capitalcompass",
     description:
-      "Personal AI investment portfolio tracker — local-only tool for monitoring investments and analyzing performance. Not a public product.",
+      "Personal AI investment portfolio tracker - local-only tool for monitoring investments and analyzing performance. Not a public product.",
     longDescription:
-      "Capital Compass is a local-only personal investment portfolio tracker with AI-powered analysis. Tracks stocks, ETFs, crypto, and other assets with performance metrics and portfolio visualization — all stored locally. Not intended as a public product or commercial service.",
+      "Capital Compass is a local-only personal investment portfolio tracker with AI-powered analysis. Tracks stocks, ETFs, crypto, and other assets with performance metrics and portfolio visualization - all stored locally. Not intended as a public product or commercial service.",
     status: "scaffolded-local",
     category: "Personal Tools",
     features: [
@@ -334,9 +334,9 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "Fiscal Compass",
     slug: "fiscalcompass",
     description:
-      "Personal financial planning assistant — local-only budgeting, forecasting, and financial health tracking. Not a public product.",
+      "Personal financial planning assistant - local-only budgeting, forecasting, and financial health tracking. Not a public product.",
     longDescription:
-      "Fiscal Compass is a local-only personal financial planning tool. Budgeting, expense tracking, financial forecasting, and savings goal planning — all data stored locally. Not intended as a public product or commercial service.",
+      "Fiscal Compass is a local-only personal financial planning tool. Budgeting, expense tracking, financial forecasting, and savings goal planning - all data stored locally. Not intended as a public product or commercial service.",
     status: "scaffolded-local",
     category: "Personal Tools",
     features: [
@@ -355,9 +355,9 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "VidNexus Desktop",
     slug: "vidnexus-desktop",
     description:
-      "Cross-platform video/media downloader — local-only desktop tool. Supports YouTube, Vimeo, and other platforms.",
+      "Cross-platform video/media downloader - local-only desktop tool. Supports YouTube, Vimeo, and other platforms.",
     longDescription:
-      "VidNexus Desktop is a local-only cross-platform video and media downloader. Supports downloading from YouTube, Vimeo, and other media platforms with format conversion, playlist support, and batch downloading — all local, no cloud.",
+      "VidNexus Desktop is a local-only cross-platform video and media downloader. Supports downloading from YouTube, Vimeo, and other media platforms with format conversion, playlist support, and batch downloading - all local, no cloud.",
     status: "active-development",
     category: "Media & Tools",
     features: [
@@ -377,9 +377,9 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "Ducat",
     slug: "ducat",
     description:
-      "Desktop invoice tracker — local-only tool for automatic categorization, price evolution analysis, and quality/price recommendations.",
+      "Desktop invoice tracker - local-only tool for automatic categorization, price evolution analysis, and quality/price recommendations.",
     longDescription:
-      "Ducat is a local-first desktop invoice tracker with automatic categorization, price evolution analysis, and quality/price recommendations. Single-user, no auth, no cloud — all data stored in local SQLite. Built with Tauri + React. Personal use tool.",
+      "Ducat is a local-first desktop invoice tracker with automatic categorization, price evolution analysis, and quality/price recommendations. Single-user, no auth, no cloud - all data stored in local SQLite. Built with Tauri + React. Personal use tool.",
     status: "active-development",
     category: "Personal Tools",
     features: [
@@ -400,9 +400,9 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "VoxForge",
     slug: "voxforge",
     description:
-      "Universal text-to-speech platform — desktop, web, and browser extension. Reads text from any source using pluggable TTS backends. Personal use.",
+      "Universal text-to-speech platform - desktop, web, and browser extension. Reads text from any source using pluggable TTS backends. Personal use.",
     longDescription:
-      "VoxForge is a universal text-to-speech platform available as desktop (Tauri), web (Next.js), and browser extension. Reads text from any source — URLs, PDFs, EPUBs, Kindle, DOCX, TXT, clipboard — using pluggable TTS backends (Edge TTS, Piper, OpenAI, ElevenLabs). Includes free content discovery. Personal use only.",
+      "VoxForge is a universal text-to-speech platform available as desktop (Tauri), web (Next.js), and browser extension. Reads text from any source - URLs, PDFs, EPUBs, Kindle, DOCX, TXT, clipboard - using pluggable TTS backends (Edge TTS, Piper, OpenAI, ElevenLabs). Includes free content discovery. Personal use only.",
     status: "active-development",
     category: "AI & Media",
     features: [

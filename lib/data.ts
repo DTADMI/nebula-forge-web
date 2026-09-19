@@ -24,7 +24,7 @@ const BLOG_POSTS: BlogPost[] = [
     slug: "welcome-to-nebula-forge",
     content: `Nebula Forge Digital Studio is proud to announce its launch. We are building a portfolio of innovative digital products across gaming, social platforms, finance, and creative tools.
 
-Our flagship product, **QuestHunt**, is already live — transforming how people explore cities through gamified adventures. Behind it, a pipeline of exciting projects is taking shape.
+Our flagship product, **QuestHunt**, is already live - transforming how people explore cities through gamified adventures. Behind it, a pipeline of exciting projects is taking shape.
 
 ## What We're Building
 
@@ -66,7 +66,7 @@ Nous croyons que les décisions fiscales devraient être **éclairées par des d
 
 Un impôt de **1%/an sur la fortune > 2 M$** (modèle scandinave) réduit le Gini de ~0.45 à ~0.35 et finance des dépenses sociales significatives **sans déficit**. Ce n'est pas une opinion : la Norvège, le Danemark et la Suisse l'appliquent avec succès.
 
-### 2. L'UBI n'est pas « utopique » — il est chiffrable
+### 2. L'UBI n'est pas « utopique » - il est chiffrable
 
 Un dividende citoyen de **500$/mois** pour tou·te·s les adultes québécois coûte environ **~42 G$/an**. C'est ~32% du budget du Québec. Finançable avec un impôt sur la fortune modéré + une hausse du taux corporatif.
 
@@ -76,7 +76,7 @@ Passer le salaire minimum de 16,10$ à 20$/h sort environ 1,5 point de pourcenta
 
 ### 4. Le « ruissellement » ne ruisselle pas
 
-Le scénario ultra-capitaliste (flat tax 15%, aucun impôt sur la fortune, corporatif à 15%, salaire minimum réduit) produit un Gini de ~0.52, réduit les recettes fiscales de ~60%, et augmente le taux de pauvreté de 3 points — le tout avec un déficit budgétaire massif.
+Le scénario ultra-capitaliste (flat tax 15%, aucun impôt sur la fortune, corporatif à 15%, salaire minimum réduit) produit un Gini de ~0.52, réduit les recettes fiscales de ~60%, et augmente le taux de pauvreté de 3 points - le tout avec un déficit budgétaire massif.
 
 ## Limites du modèle
 
@@ -105,11 +105,11 @@ Ajustez les paramètres, comparez les scénarios, et faites-vous votre propre id
     date: "2026-07-22",
     category: "Économie",
     slug: "simulateur-v4-redistribution-quebec-canada",
-    content: `Notre simulateur de redistribution économique passe en **version 4** — une refonte majeure qui transforme un outil fiscal en un véritable **laboratoire de politiques publiques interactif**.
+    content: `Notre simulateur de redistribution économique passe en **version 4** - une refonte majeure qui transforme un outil fiscal en un véritable **laboratoire de politiques publiques interactif**.
 
 ## 🧭 Un spectre économique plutôt que des scénarios binaires
 
-Fini les 6 scénarios prédéfinis. Le simulateur propose désormais un **curseur continu de 0 à 100** — de l'ultra-capitalisme (flat tax, zéro impôt fortune) au socialisme intégral (UBI 2500$/mois, nationalisations totales).
+Fini les 6 scénarios prédéfinis. Le simulateur propose désormais un **curseur continu de 0 à 100** - de l'ultra-capitalisme (flat tax, zéro impôt fortune) au socialisme intégral (UBI 2500$/mois, nationalisations totales).
 
 Chaque position active **6 dimensions indépendantes** :
 
@@ -126,7 +126,7 @@ Chaque position active **6 dimensions indépendantes** :
 
 ## 🏛️ 13 services publics nationalisables
 
-Le module de nationalisation permet d'activer **13 services publics** — chacun avec un curseur de **degré de propriété publique** (0-100%).
+Le module de nationalisation permet d'activer **13 services publics** - chacun avec un curseur de **degré de propriété publique** (0-100%).
 
 | Catégorie | Services |
 |---|---|
@@ -149,7 +149,7 @@ Ajustez les cibles d'immigration, activez les réformes du Programme des travail
 
 ## 🤝 Exploitation des travailleurs & esclavage moderne
 
-Le Canada est visé par un rapport de l'ONU (2024) sur l'**esclavage moderne** dans le PTET — 350 000 travailleurs avec **permis liés** à un seul employeur. Le simulateur permet de :
+Le Canada est visé par un rapport de l'ONU (2024) sur l'**esclavage moderne** dans le PTET - 350 000 travailleurs avec **permis liés** à un seul employeur. Le simulateur permet de :
 
 - Abolir les permis liés (-70% exploitation)
 - Requalifier 1,7M de gig workers en employés
@@ -165,7 +165,7 @@ Le simulateur propose : agroécologie, circuits courts, fiducies foncières agri
 
 ## 🌿 Écologie & transition verte
 
-Le Canada est sur une trajectoire de **-34% d'émissions d'ici 2030** — la cible est de **-40 à -45%**. Le simulateur permet d'activer :
+Le Canada est sur une trajectoire de **-34% d'émissions d'ici 2030** - la cible est de **-40 à -45%**. Le simulateur permet d'activer :
 
 - Expansion Hydro-Québec + éolien
 - Rénovation massive des bâtiments (18% des émissions)
@@ -190,17 +190,17 @@ Réformes simulables : équipes civiles d'intervention de crise (modèle CAHOOTS
 
 ## 🗣️ Diversité linguistique & décolonisation
 
-Déconstruction du mythe « de souche » (construction raciste du 19e siècle). Personne n'est « illégal » — surtout sur des terres volées. Protection du français par facilitation (pas punition — modèle japonais de cours gratuits). 70+ langues autochtones menacées : revitalisation par écoles d'immersion (modèle maori/hawaïen).
+Déconstruction du mythe « de souche » (construction raciste du 19e siècle). Personne n'est « illégal » - surtout sur des terres volées. Protection du français par facilitation (pas punition - modèle japonais de cours gratuits). 70+ langues autochtones menacées : revitalisation par écoles d'immersion (modèle maori/hawaïen).
 
 ## 📰 Médias, journalisme & démocratie
 
 300+ communautés canadiennes sont des **déserts médiatiques**. Depuis 2008 : 470 journaux fermés, 15 000 journalistes perdus. Postmedia contrôle 50% des quotidiens. Seulement **39%** des Canadiens font confiance aux médias.
 
-Solutions : financement CBC 1,2G$ → 2G$, fonds journalisme local taxé sur les GAFAM (modèle australien), plafond de propriété 15%, coopératives journalistiques (modèle CN2i), éducation aux médias obligatoire (modèle Finlande — #1 en résistance à la désinformation).
+Solutions : financement CBC 1,2G$ → 2G$, fonds journalisme local taxé sur les GAFAM (modèle australien), plafond de propriété 15%, coopératives journalistiques (modèle CN2i), éducation aux médias obligatoire (modèle Finlande - #1 en résistance à la désinformation).
 
 ## 📚 Un glossaire de 80+ termes sourcés
 
-Chaque concept économique, philosophique et politique du simulateur est documenté dans un **glossaire intégré** (onglet Glossaire). Tooltips sur tous les KPIs, sliders et contrôles — desktop (hover) et mobile (tap).
+Chaque concept économique, philosophique et politique du simulateur est documenté dans un **glossaire intégré** (onglet Glossaire). Tooltips sur tous les KPIs, sliders et contrôles - desktop (hover) et mobile (tap).
 
 ## 🎯 Essayez le simulateur
 
@@ -217,11 +217,11 @@ Ajustez les paramètres, explorez les modules, comparez les scénarios. Les donn
   {
     id: "justice-reparatrice",
     title: "Justice réparatrice, prisons et alternatives : quand chaque dollar de prison coûte 5x plus cher que la prévention",
-    excerpt: "40 000 détenus au Canada coûtent 5 G$/an. La justice réparatrice coûte 3x moins cher que le tribunal et réduit la récidive de 30%. Et si on redirigeait une partie du budget carcéral vers le logement, la santé mentale et la prévention — ce qui marche VRAIMENT ?",
+    excerpt: "40 000 détenus au Canada coûtent 5 G$/an. La justice réparatrice coûte 3x moins cher que le tribunal et réduit la récidive de 30%. Et si on redirigeait une partie du budget carcéral vers le logement, la santé mentale et la prévention - ce qui marche VRAIMENT ?",
     date: "2026-07-23",
     category: "Justice & Société",
     slug: "justice-reparatrice-prisons-alternatives-couts-prevention",
-    content: `Le Canada détient environ **40 000 personnes** dans ses prisons fédérales et provinciales. Coût annuel : **~5 milliards de dollars** (125 000$ par détenu·e par an). Taux de récidive dans les 2 ans suivant la libération : **~40%**. La prison est l'institution la plus chère et la moins efficace de l'État — et pourtant, on continue d'en construire.
+    content: `Le Canada détient environ **40 000 personnes** dans ses prisons fédérales et provinciales. Coût annuel : **~5 milliards de dollars** (125 000$ par détenu·e par an). Taux de récidive dans les 2 ans suivant la libération : **~40%**. La prison est l'institution la plus chère et la moins efficace de l'État - et pourtant, on continue d'en construire.
 
 ## Le coût réel des prisons
 
@@ -243,12 +243,12 @@ Pour mettre 125 000$ en perspective, cela représente **plus que les frais de sc
 
 Le programme Jerry Lee (Australie + Royaume-Uni, 1995-2004) est l'évaluation la plus rigoureuse jamais menée sur la justice réparatrice :
 
-- **12 essais randomisés contrôlés** (RCT) — le gold standard scientifique
+- **12 essais randomisés contrôlés** (RCT) - le gold standard scientifique
 - **2 231 délinquants, 1 179 victimes**
 - **Résultat** : réduction significative de la récidive, 80%+ de satisfaction des victimes
 - **Coût** : 3x moins cher qu'un procès classique
 
-Le mécanisme est simple : au lieu de demander « quelle punition pour l'accusé ? », la justice réparatrice demande « comment réparer le tort causé à la victime et à la communauté ? » Ce n'est pas du laxisme — c'est PLUS exigeant que la prison. Le délinquant doit faire face à sa victime, admettre sa responsabilité, et élaborer un plan concret de réparation.
+Le mécanisme est simple : au lieu de demander « quelle punition pour l'accusé ? », la justice réparatrice demande « comment réparer le tort causé à la victime et à la communauté ? » Ce n'est pas du laxisme - c'est PLUS exigeant que la prison. Le délinquant doit faire face à sa victime, admettre sa responsabilité, et élaborer un plan concret de réparation.
 
 ### D'autres modèles qui fonctionnent
 
@@ -289,19 +289,19 @@ Aucun des scénarios catastrophes prédits par les opposants ne s'est réalisé.
 
 ### « C'est du laxisme. Les criminels doivent être punis. »
 
-La justice réparatrice est PLUS exigeante que la prison — elle force le délinquant à faire face à sa victime, à admettre sa responsabilité, et à RÉPARER concrètement. La prison est passive : on s'assoit dans une cellule et on attend.
+La justice réparatrice est PLUS exigeante que la prison - elle force le délinquant à faire face à sa victime, à admettre sa responsabilité, et à RÉPARER concrètement. La prison est passive : on s'assoit dans une cellule et on attend.
 
 ### « On ne peut pas faire ça pour les crimes violents. »
 
-La justice réparatrice ne REMPLACE pas l'incarcération pour les crimes violents graves — elle la COMPLÈTE. La sécurité publique prime. Mais même en prison, des programmes de dialogue victime-délinquant existent (Sycamore Tree, UK). Les victimes qui y participent rapportent une réduction significative de leur peur et de leur colère.
+La justice réparatrice ne REMPLACE pas l'incarcération pour les crimes violents graves - elle la COMPLÈTE. La sécurité publique prime. Mais même en prison, des programmes de dialogue victime-délinquant existent (Sycamore Tree, UK). Les victimes qui y participent rapportent une réduction significative de leur peur et de leur colère.
 
 ### « Ça coûte trop cher. »
 
-Faux. Chaque dollar investi en prévention rapporte 2-25$ en coûts évités (Washington State Institute for Public Policy, analyse de centaines de programmes). La question n'est pas le coût — c'est sur QUOI on dépense.
+Faux. Chaque dollar investi en prévention rapporte 2-25$ en coûts évités (Washington State Institute for Public Policy, analyse de centaines de programmes). La question n'est pas le coût - c'est sur QUOI on dépense.
 
 ### « Les gens ne se sentiront pas en sécurité. »
 
-Le sentiment de sécurité est légitime. Mais la sécurité RÉELLE ne vient pas de plus de prisons — elle vient de communautés où les gens ont un toit, un revenu, des services de santé mentale, et des alternatives à la criminalité. Medellín (Colombie) est passée de 380 homicides/100k à 20/100k en investissant dans des bibliothèques, des écoles et des transports, pas dans des prisons.
+Le sentiment de sécurité est légitime. Mais la sécurité RÉELLE ne vient pas de plus de prisons - elle vient de communautés où les gens ont un toit, un revenu, des services de santé mentale, et des alternatives à la criminalité. Medellín (Colombie) est passée de 380 homicides/100k à 20/100k en investissant dans des bibliothèques, des écoles et des transports, pas dans des prisons.
 
 ## Ce que le simulateur permet d'explorer
 
@@ -309,14 +309,14 @@ Notre simulateur de redistribution intègre désormais un module **Crime & Préc
 
 - ✅ **Cercles de justice réparatrice** : activez/désactivez et voyez l'impact sur la récidive et la population carcérale
 - ✅ **Équipes civiles de crise (CAHOOTS)** : redirigez les appels non-criminels vers des professionnel·les de santé
-- ✅ **Housing First** : logement garanti sans condition — réduction de la criminalité de survie
-- ✅ **Décriminalisation des drogues** : modèle portugais — impact sur le marché noir et les arrestations
+- ✅ **Housing First** : logement garanti sans condition - réduction de la criminalité de survie
+- ✅ **Décriminalisation des drogues** : modèle portugais - impact sur le marché noir et les arrestations
 - ✅ **Justice réparatrice vs punitive** : comparez les coûts et les résultats
 - ✅ **Alternatives à l'incarcération** : peines communautaires, travaux d'intérêt général, cercles de guérison
 
 ## 🔗 Explorez
 
-👉 **[Accéder au simulateur](/simulator)** — activer le mode expert, section « Crime & Précarité »
+👉 **[Accéder au simulateur](/simulator)** - activer le mode expert, section « Crime & Précarité »
 
 👉 **[Consulter la documentation complète sur la justice réparatrice](/docs)**
 
@@ -327,7 +327,7 @@ Notre simulateur de redistribution intègre désormais un module **Crime & Préc
   {
     id: "charite-depolitisation-democratie",
     title: "La charité contre la démocratie : comment le complexe caritatif-industriel dépolitise, appauvrit et détruit les services publics",
-    excerpt: "Les banques alimentaires existent depuis 44 ans. Elles n'ont jamais disparu — elles ont crû de 82% depuis 2019. La charité n'est pas une solution à la pauvreté : c'est le MÉCANISME qui permet à l'État de se désengager. Voici comment philanthropie, fondations et ONG détruisent la démocratie — et ce qu'on peut faire.",
+    excerpt: "Les banques alimentaires existent depuis 44 ans. Elles n'ont jamais disparu - elles ont crû de 82% depuis 2019. La charité n'est pas une solution à la pauvreté : c'est le MÉCANISME qui permet à l'État de se désengager. Voici comment philanthropie, fondations et ONG détruisent la démocratie - et ce qu'on peut faire.",
     date: "2026-07-25",
     category: "Démocratie & Société",
     slug: "charite-depolitisation-democratie-services-publics",
@@ -337,9 +337,9 @@ Pas avec les bénévoles qui donnent leur temps. Pas avec les gens qui donnent 2
 
 Le problème est **systémique**.
 
-Le problème, c'est que la charité — en tant qu'INSTITUTION — est devenue le principal outil de dépolitisation des inégalités dans nos sociétés. Elle permet aux gouvernements de se désengager. Elle permet aux milliardaires de se donner une image de bienfaiteurs. Elle permet aux corporations de faire du branding sur la pauvreté qu'elles contribuent à créer.
+Le problème, c'est que la charité - en tant qu'INSTITUTION - est devenue le principal outil de dépolitisation des inégalités dans nos sociétés. Elle permet aux gouvernements de se désengager. Elle permet aux milliardaires de se donner une image de bienfaiteurs. Elle permet aux corporations de faire du branding sur la pauvreté qu'elles contribuent à créer.
 
-Et elle nous fait croire — à nous, citoyens — que la pauvreté est une question de GÉNÉROSITÉ plutôt qu'une question de JUSTICE.
+Et elle nous fait croire - à nous, citoyens - que la pauvreté est une question de GÉNÉROSITÉ plutôt qu'une question de JUSTICE.
 
 ## Le complexe caritatif-industriel : 302 G$ par année
 
@@ -371,14 +371,14 @@ Les banques alimentaires ne sont PAS une solution temporaire. Elles sont devenue
 
 1. **Normalisent la pauvreté** : on s'habitue à voir des files d'attente pour manger, comme si c'était normal dans un pays du G7
 2. **Déresponsabilisent l'État** : pourquoi investir dans l'aide sociale si « la communauté s'en occupe » ?
-3. **Permettent le branding corporatif sur la misère** : Loblaws, Walmart, Metro — les mêmes entreprises qui paient des salaires de pauvreté — apposent leur logo sur des boîtes de conserve données aux personnes qu'elles maintiennent dans la pauvreté
-4. **Emploient des CEO à 200 000$** pour gérer la pénurie — pas pour l'éliminer
+3. **Permettent le branding corporatif sur la misère** : Loblaws, Walmart, Metro - les mêmes entreprises qui paient des salaires de pauvreté - apposent leur logo sur des boîtes de conserve données aux personnes qu'elles maintiennent dans la pauvreté
+4. **Emploient des CEO à 200 000$** pour gérer la pénurie - pas pour l'éliminer
 
 Comme l'écrit le chercheur Graham Riches : « Les banques alimentaires sont devenues les piliers d'un filet de sécurité sociale privatisé, sous-financé, et non-démocratique. »
 
 ## La philanthropie des milliardaires : un abri fiscal, pas de la générosité
 
-Les grandes fondations — Gates (50 G$), Rockefeller, Weston, Thomson — sont présentées comme des modèles de générosité.
+Les grandes fondations - Gates (50 G$), Rockefeller, Weston, Thomson - sont présentées comme des modèles de générosité.
 
 En réalité, la philanthropie des milliardaires est :
 
@@ -386,7 +386,7 @@ En réalité, la philanthropie des milliardaires est :
 
 Quand un milliardaire donne des actions à sa fondation, il ne déclenche **AUCUN gain en capital**. L'impôt qu'il aurait dû payer sur la vente de ces actions est définitivement effacé. Le public subventionne ce « don » à hauteur de 53% (taux marginal supérieur).
 
-L'Institute for Policy Studies a calculé que pour chaque dollar donné par un milliardaire américain, **74 cents** proviennent des contribuables — en impôts non perçus.
+L'Institute for Policy Studies a calculé que pour chaque dollar donné par un milliardaire américain, **74 cents** proviennent des contribuables - en impôts non perçus.
 
 ### 2. Un pouvoir politique sans mandat démocratique
 
@@ -396,7 +396,7 @@ C'est la définition d'un déficit démocratique.
 
 ### 3. Un outil de légitimation des inégalités
 
-La philanthropie permet aux ultra-riches de se présenter comme des bienfaiteurs tout en maintenant intact le système qui produit les inégalités qu'ils prétendent combattre. Jeff Bezos donne 10 G$ pour le climat — mais Amazon émet 71 millions de tonnes de CO2 par an. La fondation Gates finance des vaccins — mais Microsoft a évité des milliards en impôts via l'optimisation fiscale.
+La philanthropie permet aux ultra-riches de se présenter comme des bienfaiteurs tout en maintenant intact le système qui produit les inégalités qu'ils prétendent combattre. Jeff Bezos donne 10 G$ pour le climat - mais Amazon émet 71 millions de tonnes de CO2 par an. La fondation Gates finance des vaccins - mais Microsoft a évité des milliards en impôts via l'optimisation fiscale.
 
 Comme l'écrit Anand Giridharadas dans *Winners Take All* : « Les élites mondiales ont compris qu'il est plus facile de réparer les dégâts du capitalisme avec de la philanthropie que de changer le capitalisme lui-même. »
 
@@ -412,7 +412,7 @@ Résultat : la pauvreté est perçue comme une faute morale, pas comme un échec
 
 « On n'a pas le choix. » « C'est comme ça que le monde fonctionne. » « On ne peut pas lutter contre le marché. »
 
-Ce discours — popularisé par Margaret Thatcher — rend toute contestation du capitalisme littéralement impensable. Si le capitalisme est une fatalité naturelle (comme la gravité), pourquoi en débattre ?
+Ce discours - popularisé par Margaret Thatcher - rend toute contestation du capitalisme littéralement impensable. Si le capitalisme est une fatalité naturelle (comme la gravité), pourquoi en débattre ?
 
 Sauf que le capitalisme est un CHOIX politique. Des alternatives existent et fonctionnent : pays nordiques, coopératives (Mondragon, 80 000 employés-propriétaires), planification démocratique, budgets participatifs.
 
@@ -426,13 +426,13 @@ L'État externalise ses responsabilités sociales vers des ONG/OBNL qu'il sous-f
 
 ### 5. La concentration des médias
 
-Postmedia (USA) contrôle 90% des quotidiens canadiens. Bell Media, Quebecor — tous contrôlés par des milliardaires. Ces propriétaires ne publieront jamais d'enquêtes sur l'évasion fiscale ou la concentration des richesses : ces sujets menacent directement leurs intérêts de classe.
+Postmedia (USA) contrôle 90% des quotidiens canadiens. Bell Media, Quebecor - tous contrôlés par des milliardaires. Ces propriétaires ne publieront jamais d'enquêtes sur l'évasion fiscale ou la concentration des richesses : ces sujets menacent directement leurs intérêts de classe.
 
 ### 6. Le langage technocratique
 
 « Assainissement des finances publiques. » « Modernisation de l'État. » « Rationalisation des dépenses. » Tout un vocabulaire qui masque des choix politiques conservateurs sous un vernis de neutralité technique. L'économie est présentée comme une science dure, pas comme un champ de bataille idéologique.
 
-## La charité coûte plus cher que l'État — et fait moins bien
+## La charité coûte plus cher que l'État - et fait moins bien
 
 C'est un fait peu connu mais bien documenté :
 
@@ -456,7 +456,7 @@ Notre simulateur permet désormais de modéliser ces réformes :
 6. **Rediriger les 4,2 G$/an de dépenses fiscales** vers les services publics directs (santé, logement, éducation)
 
 ### Démocratie
-7. **Éducation civique et médiatique obligatoire** (modèle finlandais — #1 mondial en résistance à la désinformation)
+7. **Éducation civique et médiatique obligatoire** (modèle finlandais - #1 mondial en résistance à la désinformation)
 8. **Interdire les dons corporatifs aux partis politiques** : les entreprises ne sont pas des citoyennes
 
 ## La charité est un patch. La justice est un droit.
@@ -467,36 +467,36 @@ La nourriture n'est pas une faveur. Le logement n'est pas une récompense. La sa
 
 Ce sont des DROITS.
 
-Et les droits ne se quémandent pas dans une banque alimentaire avec un logo de Loblaws sur la porte. Ils s'exigent — et se garantissent par des politiques publiques, pas par des campagnes de collecte de fonds.
+Et les droits ne se quémandent pas dans une banque alimentaire avec un logo de Loblaws sur la porte. Ils s'exigent - et se garantissent par des politiques publiques, pas par des campagnes de collecte de fonds.
 
 ## 🔗 Explorez
 
-👉 **[Accéder au simulateur](/simulator)** — activer le mode expert, section « Dépolitisation & Démocratie »
+👉 **[Accéder au simulateur](/simulator)** - activer le mode expert, section « Dépolitisation & Démocratie »
 
-👉 **[Consulter le glossaire](/glossaire)** — 120+ termes documentés et sourcés
+👉 **[Consulter le glossaire](/glossaire)** - 120+ termes documentés et sourcés
 
 ---
 
-**Sources** : Banques alimentaires Canada — Bilan-Faim (2024) · ARC — Charities Directorate · Carleton University PARG note 2024-41 · Institute for Policy Studies — True Cost of Billionaire Philanthropy · Giridharadas — Winners Take All (2018) · McGoey — No Such Thing as a Free Gift (2015) · Reich — Just Giving (2018) · Riches — Food Banks and the Welfare Crisis (2002) · SAGE — Corporate Domination of Food Banks (2022) · Palgrave Communications — Exclusion of the People (2017) · Fisher — Capitalist Realism (2009) · CBPP — Government Efficiency (2024) · Digital News Report Canada (2025)`,
+**Sources** : Banques alimentaires Canada - Bilan-Faim (2024) · ARC - Charities Directorate · Carleton University PARG note 2024-41 · Institute for Policy Studies - True Cost of Billionaire Philanthropy · Giridharadas - Winners Take All (2018) · McGoey - No Such Thing as a Free Gift (2015) · Reich - Just Giving (2018) · Riches - Food Banks and the Welfare Crisis (2002) · SAGE - Corporate Domination of Food Banks (2022) · Palgrave Communications - Exclusion of the People (2017) · Fisher - Capitalist Realism (2009) · CBPP - Government Efficiency (2024) · Digital News Report Canada (2025)`,
   },
 
 
   {
     id: "mythes-logement-abordable",
-    title: "Pourquoi la crise du logement n'est pas une fatalité — Mythes, données et solutions pour Montréal",
+    title: "Pourquoi la crise du logement n'est pas une fatalité - Mythes, données et solutions pour Montréal",
     excerpt: "25 000 logements vacants à Montréal, 70% de hausse des loyers en 10 ans. Démontons les mythes qui paralysent le débat sur le logement.",
     date: "2026-09-03",
     category: "Économie",
     slug: "mythes-logement-abordable-montreal",
-    content: `> « Le logement est un droit humain, pas une marchandise. » — Leilani Farha, Rapporteuse spéciale de l'ONU
+    content: `> « Le logement est un droit humain, pas une marchandise. » - Leilani Farha, Rapporteuse spéciale de l'ONU
 
 ---
 
 ## Le problème : une crise fabriquée
 
-À Montréal, le loyer moyen est passé de **617 $ en 2006 à 1 291 $ en 2025** — une hausse de **70 %** en deux décennies. Une augmentation de 6 % supplémentaires pourrait précipiter **30 000 personnes** dans l'insécurité financière. Pendant ce temps, près de **25 000 logements** restent vacants sur l'île de Montréal, selon les données d'Hydro-Québec analysées par Radio-Canada (Schué, 2025).
+À Montréal, le loyer moyen est passé de **617 $ en 2006 à 1 291 $ en 2025** - une hausse de **70 %** en deux décennies. Une augmentation de 6 % supplémentaires pourrait précipiter **30 000 personnes** dans l'insécurité financière. Pendant ce temps, près de **25 000 logements** restent vacants sur l'île de Montréal, selon les données d'Hydro-Québec analysées par Radio-Canada (Schué, 2025).
 
-Le parc de tentes de la rue Notre-Dame a atteint **près de 100 tentes** en 2026 — un record. Et on nous répète que la solution est simple : « il suffit de construire plus ».
+Le parc de tentes de la rue Notre-Dame a atteint **près de 100 tentes** en 2026 - un record. Et on nous répète que la solution est simple : « il suffit de construire plus ».
 
 **La réalité est plus complexe.** Ce texte examine **neuf mythes** qui paralysent le débat sur le logement, en les confrontant aux données empiriques et aux exemples internationaux.
 
@@ -508,7 +508,7 @@ Le parc de tentes de la rue Notre-Dame a atteint **près de 100 tentes** en 2026
 > « Le marché réglera le problème si on élimine le zonage et qu'on laisse construire. L'offre créera l'abordabilité par ruissellement. »
 
 ### La réalité
-Les études empiriques montrent un tableau **nuancé**. Oui, augmenter l'offre ralentit la croissance des loyers à l'échelle régionale (Been et al., 2019). Mais le « ruissellement » prend **des décennies** dans les marchés à haute pression, et les logements neufs de marché sont structurellement inabordables pour les ménages à faible revenu (Nestor & Anacker, 2024). À Montréal, le taux d'inoccupation a légèrement augmenté en 2025 — **sans effet sur l'abordabilité** pour les plus précaires.
+Les études empiriques montrent un tableau **nuancé**. Oui, augmenter l'offre ralentit la croissance des loyers à l'échelle régionale (Been et al., 2019). Mais le « ruissellement » prend **des décennies** dans les marchés à haute pression, et les logements neufs de marché sont structurellement inabordables pour les ménages à faible revenu (Nestor & Anacker, 2024). À Montréal, le taux d'inoccupation a légèrement augmenté en 2025 - **sans effet sur l'abordabilité** pour les plus précaires.
 
 > **La construction privée seule ne produit pas d'abordabilité. Elle produit du profit.**
 
@@ -526,15 +526,15 @@ Ce mythe confond **logement social résiduel** (modèle anglo-saxon) et **logeme
 
 **Vienne, Autriche :** 60 % de la population en logement municipal ou subventionné. Loyers à 20-25 % du revenu (contre 40-50 % à Montréal). Financement initial par une taxe de luxe (taxe Breitner). Les *Gemeindebauten* incluent bibliothèques, jardins d'enfants, espaces verts. 220 000 unités municipales.
 
-**Singapour :** 80 % de la population en logement public (HDB). Sous un gouvernement capitaliste et anticommuniste. La question n'est pas le système politique — c'est la décision politique de traiter le logement comme un droit.
+**Singapour :** 80 % de la population en logement public (HDB). Sous un gouvernement capitaliste et anticommuniste. La question n'est pas le système politique - c'est la décision politique de traiter le logement comme un droit.
 
-**Vietnam :** Plan de 1 million de logements sociaux (Décision 338/QD-TTg, 2023). L'État fournit le terrain, les entreprises publiques construisent. Résultat mitigé (seulement 10 % atteint en 2024) mais approche systémique. Le Vietnam consacre ~2 % du PIB au logement social — le Canada, moins de 0,1 %.
+**Vietnam :** Plan de 1 million de logements sociaux (Décision 338/QD-TTg, 2023). L'État fournit le terrain, les entreprises publiques construisent. Résultat mitigé (seulement 10 % atteint en 2024) mais approche systémique. Le Vietnam consacre ~2 % du PIB au logement social - le Canada, moins de 0,1 %.
 
 **Cuba :** Droit constitutionnel au logement (article 83). Problème : pénurie chronique de matériaux, détérioration. Depuis 2011, construction privée autorisée. Leçon : propriété étatique sans investissement = dégradation. Vienne fait mieux.
 
-**Chine :** 70 millions d'unités de logement social construites (2008-2023). Mais le système du *hukou* exclut les migrants ruraux. Leçon : construire massivement est possible — l'universalité d'accès est essentielle.
+**Chine :** 70 millions d'unités de logement social construites (2008-2023). Mais le système du *hukou* exclut les migrants ruraux. Leçon : construire massivement est possible - l'universalité d'accès est essentielle.
 
-**New York 2026 :** Programme *City of Yes for Housing Opportunity* — fin du zonage unifamilial, bonus de densité, légalisation des ADU. Objectif : 100 000 logements en 15 ans. Résultats préliminaires : +14 % de permis, 35 % abordables. Leçon : la réforme du zonage fonctionne dans un marché dense, mais doit protéger les plus vulnérables.
+**New York 2026 :** Programme *City of Yes for Housing Opportunity* - fin du zonage unifamilial, bonus de densité, légalisation des ADU. Objectif : 100 000 logements en 15 ans. Résultats préliminaires : +14 % de permis, 35 % abordables. Leçon : la réforme du zonage fonctionne dans un marché dense, mais doit protéger les plus vulnérables.
 
 **Montréal :** 1 300 coopératives d'habitation au Québec. *Bâtir son quartier* : 16 000 unités dans 479 projets. Sous-financé chroniquement depuis le retrait fédéral de 1993.
 
@@ -550,9 +550,9 @@ Ce mythe confond **logement social résiduel** (modèle anglo-saxon) et **logeme
 ### La réalité
 La recherche est **beaucoup plus nuancée** : à court terme, le contrôle réduit les loyers et augmente de ~20 % la rétention des locataires (DIW Berlin, 2024). À long terme, des contrôles *stricts* peuvent réduire l'offre de 15-32 % (Monràs & García-Montalvo, 2024, Catalogne).
 
-Mais la question clé est le **design** : le modèle québécois (TAL, clause F) protège les locataires existants sans décourager la construction neuve. Le vrai problème : l'absence de contrôle des loyers **entre deux locataires** — les propriétaires maximisent les hausses au changement de bail, créant un incitatif au *renoviction*.
+Mais la question clé est le **design** : le modèle québécois (TAL, clause F) protège les locataires existants sans décourager la construction neuve. Le vrai problème : l'absence de contrôle des loyers **entre deux locataires** - les propriétaires maximisent les hausses au changement de bail, créant un incitatif au *renoviction*.
 
-> **Ce n'est pas le contrôle des loyers qui réduit l'offre — c'est la financiarisation. Et il faut réguler les hausses inter-locataires.**
+> **Ce n'est pas le contrôle des loyers qui réduit l'offre - c'est la financiarisation. Et il faut réguler les hausses inter-locataires.**
 
 
 ---
@@ -563,9 +563,9 @@ Mais la question clé est le **design** : le modèle québécois (TAL, clause F)
 > « Les sans-abris sont dans la rue à cause de leurs problèmes personnels. »
 
 ### La réalité
-La première cause d'itinérance au Canada est **la perte de logement pour des raisons économiques** — pas la maladie mentale. Le modèle **Housing First** (logement inconditionnel d'abord, services ensuite) fait ses preuves.
+La première cause d'itinérance au Canada est **la perte de logement pour des raisons économiques** - pas la maladie mentale. Le modèle **Housing First** (logement inconditionnel d'abord, services ensuite) fait ses preuves.
 
-**Finlande, preuve de concept :** itinérance réduite de 70 % (2008-2022). Programmes PAAVO (2008-2011) et AUNE (2016-2019). Coût net neutre ou positif — chaque personne logée coûte moins cher en services d'urgence et justice (ROI 1:1,2 à 1:1,5). La Finlande est le **seul pays de l'UE où l'itinérance diminue**.
+**Finlande, preuve de concept :** itinérance réduite de 70 % (2008-2022). Programmes PAAVO (2008-2011) et AUNE (2016-2019). Coût net neutre ou positif - chaque personne logée coûte moins cher en services d'urgence et justice (ROI 1:1,2 à 1:1,5). La Finlande est le **seul pays de l'UE où l'itinérance diminue**.
 
 **Montréal :** protocoles de « zones de tolérance » adoptés, un progrès. Mais insuffisant sans investissement massif en logement permanent avec soutien.
 
@@ -591,7 +591,7 @@ Les études causales (Wachsmuth & St-Hilaire, McGill UPGO, 2026) montrent un imp
 > « Quelques propriétés d'investisseurs étrangers. Une goutte d'eau. »
 
 ### La réalité
-Radio-Canada (Schué, 2025) a identifié **près de 25 000 logements vacants** sur l'île de Montréal via les données Hydro-Québec — l'équivalent de plusieurs années de construction. Vancouver a généré 142 M$ avec sa taxe sur les logements vacants depuis 2017.
+Radio-Canada (Schué, 2025) a identifié **près de 25 000 logements vacants** sur l'île de Montréal via les données Hydro-Québec - l'équivalent de plusieurs années de construction. Vancouver a généré 142 M$ avec sa taxe sur les logements vacants depuis 2017.
 
 **Montréal :** registre obligatoire, taxe de 3 % (5 % non-résidents), revenus → logement social. La spéculation finance la solution.
 
@@ -603,7 +603,7 @@ Radio-Canada (Schué, 2025) a identifié **près de 25 000 logements vacants** s
 ## Mythe 7 : « Le socialisme/communisme ne peut pas résoudre la crise du logement »
 
 ### Ce qu'on nous dit
-> « Les politiques socialistes de logement ont toujours échoué. Les HLM soviétiques — des blocs gris sans âme. Le marché est le seul système qui fonctionne. »
+> « Les politiques socialistes de logement ont toujours échoué. Les HLM soviétiques - des blocs gris sans âme. Le marché est le seul système qui fonctionne. »
 
 ### La réalité
 Ce mythe est le **verrou idéologique** qui empêche toute discussion sérieuse.
@@ -612,13 +612,13 @@ Ce mythe est le **verrou idéologique** qui empêche toute discussion sérieuse.
 
 **2. Vienne : 100 ans de socialisme municipal réussi.** 65 000 logements construits en 15 ans (1919-1934) avec standards élevés : lumière naturelle, eau courante, espaces verts. Financement : taxe Breitner sur le luxe. Vienne est classée « ville la plus agréable à vivre » (The Economist, 2022-2024).
 
-**3. Singapour : 80 % en logement public sous un gouvernement capitaliste.** L'État possède 90 % du territoire. La question n'est pas le système politique — c'est la décision de traiter le logement comme un bien public.
+**3. Singapour : 80 % en logement public sous un gouvernement capitaliste.** L'État possède 90 % du territoire. La question n'est pas le système politique - c'est la décision de traiter le logement comme un bien public.
 
 **4. Le modèle coopératif québécois : propriété sociale dans une économie de marché.** 1 300 coopératives, loyer basé sur le coût réel, autogestion. Sort le logement de la spéculation sans nationalisation.
 
 **5. Vietnam, Chine, Cuba : leçons contrastées.** Vietnam (plan 1M de logements, mais lenteur bureaucratique). Chine (70M d'unités, mais ségrégation par le *hukou*). Cuba (droit constitutionnel, mais pénurie de matériaux). Leçon commune : l'universalité et l'investissement continu sont essentiels.
 
-**6. New York 2026 : la voie réformiste.** *City of Yes* — réforme du zonage, 100 000 logements visés. +14 % de permis en 2026. Fonctionne, mais doit protéger les plus vulnérables.
+**6. New York 2026 : la voie réformiste.** *City of Yes* - réforme du zonage, 100 000 logements visés. +14 % de permis en 2026. Fonctionne, mais doit protéger les plus vulnérables.
 
 > **Tous les modèles réussis partagent un point commun : le logement est un bien social, pas un actif financier. Le système politique est secondaire. La volonté d'extraire le logement du marché spéculatif est primaire.**
 
@@ -632,25 +632,25 @@ Ce mythe est le **verrou idéologique** qui empêche toute discussion sérieuse.
 
 ### La réalité
 
-Ce mythe est le plus instrumentalisé politiquement — et le plus trompeur dans sa simplicité apparente.
+Ce mythe est le plus instrumentalisé politiquement - et le plus trompeur dans sa simplicité apparente.
 
 **1. La corrélation n'est pas une causalité.** En 2023, la population canadienne a augmenté de 3,2 % (la plus forte hausse depuis 1957), portée par ~805 000 résidents non permanents et ~472 000 résidents permanents (Statistique Canada). Dans le même temps, les loyers ont grimpé. Mais cette coïncidence temporelle masque la cause réelle : **la construction de logements est structurellement déficiente depuis 30 ans, bien avant l'accélération migratoire récente.**
 
 **2. La SCHL estime le déficit à 3,5 millions d'unités** d'ici 2030 pour rétablir l'abordabilité. Il faudrait **doubler** le rythme de construction annuel (de ~240 000 à 430 000-480 000), et ce **indépendamment des niveaux d'immigration**. Même si le Canada fermait ses frontières demain, la pénurie accumulée depuis 1993 continuerait de faire pression sur les prix.
 
-**3. Les immigrants construisent les logements.** Le secteur de la construction au Canada dépend massivement de la main-d'œuvre immigrante : environ **25 % des travailleurs de la construction** sont immigrants, et ce pourcentage grimpe à **40-50 % dans les grands centres urbains** (Statistique Canada, 2024). Sans immigration, la capacité de construire les logements nécessaires s'effondrerait — aggravant la crise au lieu de la résoudre.
+**3. Les immigrants construisent les logements.** Le secteur de la construction au Canada dépend massivement de la main-d'œuvre immigrante : environ **25 % des travailleurs de la construction** sont immigrants, et ce pourcentage grimpe à **40-50 % dans les grands centres urbains** (Statistique Canada, 2024). Sans immigration, la capacité de construire les logements nécessaires s'effondrerait - aggravant la crise au lieu de la résoudre.
 
 **4. L'effet net à long terme est neutre ou positif.** Le Bureau du Directeur parlementaire du budget (DPB, 2025) conclut que l'immigration augmente la demande de logements à court terme (décalage offre-demande), mais qu'à long terme, l'apport de main-d'œuvre dans la construction et l'élargissement de l'assiette fiscale permettent de financer davantage de logements sociaux et d'infrastructures.
 
-**5. Le cadrage « immigration = crise » est une diversion.** Le rapport *Do Immigrants Cause Higher Housing Prices?* (Future Skills Centre, 2025) identifie les vrais déterminants : financiarisation, zonage restrictif, retrait de l'État fédéral depuis 1993, et spéculation — les mêmes causes que nous détaillons ci-dessous. Blâmer l'immigration permet d'éviter de parler de ces politiques.
+**5. Le cadrage « immigration = crise » est une diversion.** Le rapport *Do Immigrants Cause Higher Housing Prices?* (Future Skills Centre, 2025) identifie les vrais déterminants : financiarisation, zonage restrictif, retrait de l'État fédéral depuis 1993, et spéculation - les mêmes causes que nous détaillons ci-dessous. Blâmer l'immigration permet d'éviter de parler de ces politiques.
 
 **6. Les immigrants sont disproportionnément vulnérables à la crise.** Loin d'en être la cause, les nouveaux arrivants sont parmi les plus touchés : taux de propriété plus bas, loyers moyens plus élevés (car concentrés dans les grands centres), discrimination sur le marché locatif, surpeuplement des logements. L'ironie est cruelle : on les accuse de causer la crise pendant qu'ils en sont les premières victimes.
 
-> **Couper l'immigration sans construire de logements, c'est comme blâmer les passagers pour la pénurie de canots de sauvetage. Le bateau a été construit sans eux — et ils sont les premiers à bord à construire les canots.**
+> **Couper l'immigration sans construire de logements, c'est comme blâmer les passagers pour la pénurie de canots de sauvetage. Le bateau a été construit sans eux - et ils sont les premiers à bord à construire les canots.**
 
 ---
 
-## Mythe 9 : « Être propriétaire ou locataire, ça revient au même — un loyer ou une hypothèque, c'est pareil »
+## Mythe 9 : « Être propriétaire ou locataire, ça revient au même - un loyer ou une hypothèque, c'est pareil »
 
 ### Ce qu'on nous dit
 
@@ -662,13 +662,13 @@ Cette confusion n'est pas une erreur individuelle. **C'est un symptôme de la ma
 
 **1. La différence fondamentale entre loyer et hypothèque : l'équité**
 
-Chaque dollar de loyer est **perdu à jamais**. Chaque dollar de remboursement de capital hypothécaire est **de l'épargne forcée** — il construit votre avoir propre (équité). Même si les mensualités sont identiques :
+Chaque dollar de loyer est **perdu à jamais**. Chaque dollar de remboursement de capital hypothécaire est **de l'épargne forcée** - il construit votre avoir propre (équité). Même si les mensualités sont identiques :
 
 | | Loyer de 2 000 $/mois | Hypothèque de 2 000 $/mois (1 200 $ intérêt + 800 $ capital) |
 |---|---|---|
 | Après 1 an | 0 $ d'avoir | 9 600 $ d'avoir |
 | Après 10 ans | 0 $ d'avoir | 96 000 $ d'avoir + prise de valeur probable |
-| Après 25 ans | 0 $ d'avoir | Logement payé — valeur nette de 400 000 $ à 800 000 $ (marché de Montréal) |
+| Après 25 ans | 0 $ d'avoir | Logement payé - valeur nette de 400 000 $ à 800 000 $ (marché de Montréal) |
 
 La réponse classique : « Oui, mais je peux *investir la différence* entre le loyer et ce que coûterait une hypothèque ! »
 
@@ -676,11 +676,11 @@ La réponse classique : « Oui, mais je peux *investir la différence* entre le 
 
 **2. Le mythe du « je vais investir la différence »**
 
-L'étude de Bernstein et Koudijs (NBER/CFPB, 2021), *The Mortgage Piggy Bank*, démontre que **pour chaque dollar de capital hypothécaire remboursé, la valeur nette des ménages augmente de près d'un dollar.** Pourquoi ? Parce que les gens **ne réduisent pas leur consommation pour investir la différence** — le remboursement hypothécaire est la SEULE épargne qu'ils maintiennent de façon disciplinée sur 25 ans.
+L'étude de Bernstein et Koudijs (NBER/CFPB, 2021), *The Mortgage Piggy Bank*, démontre que **pour chaque dollar de capital hypothécaire remboursé, la valeur nette des ménages augmente de près d'un dollar.** Pourquoi ? Parce que les gens **ne réduisent pas leur consommation pour investir la différence** - le remboursement hypothécaire est la SEULE épargne qu'ils maintiennent de façon disciplinée sur 25 ans.
 
-L'hypothèque est ce qu'on appelle un **dispositif d'épargne forcée** (*forced savings mechanism*). Comme les cotisations au RRQ : on ne les « choisit » pas, et c'est précisément pour ça qu'elles fonctionnent. L'humain moyen n'est pas un investisseur rationnel optimisant son portefeuille sur 30 ans — c'est une personne qui, si l'argent reste dans son compte, le dépense.
+L'hypothèque est ce qu'on appelle un **dispositif d'épargne forcée** (*forced savings mechanism*). Comme les cotisations au RRQ : on ne les « choisit » pas, et c'est précisément pour ça qu'elles fonctionnent. L'humain moyen n'est pas un investisseur rationnel optimisant son portefeuille sur 30 ans - c'est une personne qui, si l'argent reste dans son compte, le dépense.
 
-L'analyse de PWL Capital (2025) sur la période 2005-2024 montre que « louer + investir la différence » peut effectivement produire une valeur nette comparable à l'achat — **mais seulement si l'investisseur maintient une discipline parfaite pendant 20-33 ans, ne retire jamais l'argent pour une urgence, et obtient des rendements de marché constants.** En pratique, moins de 5 % des locataires épargnent et investissent la différence de façon systématique (source : RBC Economics, 2024).
+L'analyse de PWL Capital (2025) sur la période 2005-2024 montre que « louer + investir la différence » peut effectivement produire une valeur nette comparable à l'achat - **mais seulement si l'investisseur maintient une discipline parfaite pendant 20-33 ans, ne retire jamais l'argent pour une urgence, et obtient des rendements de marché constants.** En pratique, moins de 5 % des locataires épargnent et investissent la différence de façon systématique (source : RBC Economics, 2024).
 
 > **Le problème n'est pas que « louer + investir » soit mathématiquement faux. Le problème est que la mathématique décrit un être humain qui n'existe pas.**
 
@@ -691,51 +691,51 @@ Selon l'Enquête sur la sécurité financière de Statistique Canada (2023) :
 - **Valeur nette médiane des locataires : ~274 000 $**
 - **Écart : 5 fois**
 
-Et cet écart n'est pas seulement dû au revenu (les propriétaires gagnent en moyenne 114 000 $/an vs 60 000 $/an pour les locataires — mais cet écart de revenu ne représente qu'un facteur de 1,9×, alors que l'écart de richesse est de 5×). Le logement *crée* de la richesse au-delà du simple revenu, via :
+Et cet écart n'est pas seulement dû au revenu (les propriétaires gagnent en moyenne 114 000 $/an vs 60 000 $/an pour les locataires - mais cet écart de revenu ne représente qu'un facteur de 1,9×, alors que l'écart de richesse est de 5×). Le logement *crée* de la richesse au-delà du simple revenu, via :
 - L'épargne forcée du capital hypothécaire
 - L'appréciation du bien (exonérée d'impôt sur la résidence principale)
 - L'effet de levier (vous gagnez la prise de valeur sur la totalité de la maison, pas seulement sur votre mise de fonds)
 
-Chez les jeunes ménages (moins de 35 ans), les propriétaires ont une valeur nette **10 fois supérieure** à celle des locataires du même âge. À l'approche de la retraite (55-64 ans), l'écart atteint **30 fois** — parce que 25 ans d'accumulation d'équité ont fait leur œuvre pendant que le locataire a payé 25 ans de loyer sans rien accumuler.
+Chez les jeunes ménages (moins de 35 ans), les propriétaires ont une valeur nette **10 fois supérieure** à celle des locataires du même âge. À l'approche de la retraite (55-64 ans), l'écart atteint **30 fois** - parce que 25 ans d'accumulation d'équité ont fait leur œuvre pendant que le locataire a payé 25 ans de loyer sans rien accumuler.
 
-L'IRIS (2024), dans son analyse *Les inégalités entre locataires et propriétaires vont-elles s'accroître ?*, conclut que la crise actuelle du logement **aggrave mécaniquement cet écart** : ceux qui ne peuvent pas accéder à la propriété aujourd'hui seront encore plus pauvres demain, non pas à cause de mauvais choix individuels, mais à cause d'un système qui a fait de la propriété le principal mécanisme de constitution de patrimoine — tout en en fermant l'accès.
+L'IRIS (2024), dans son analyse *Les inégalités entre locataires et propriétaires vont-elles s'accroître ?*, conclut que la crise actuelle du logement **aggrave mécaniquement cet écart** : ceux qui ne peuvent pas accéder à la propriété aujourd'hui seront encore plus pauvres demain, non pas à cause de mauvais choix individuels, mais à cause d'un système qui a fait de la propriété le principal mécanisme de constitution de patrimoine - tout en en fermant l'accès.
 
 **4. La confusion chemin/objectif : l'hypothèque bancaire n'est pas la seule forme de propriété**
 
-C'est ici que l'analyse devient politique — et c'est probablement la source de la confusion de cette personne qui « n'aspire pas à la propriété ».
+C'est ici que l'analyse devient politique - et c'est probablement la source de la confusion de cette personne qui « n'aspire pas à la propriété ».
 
-Le capitalisme a réussi une opération idéologique remarquable : **faire croire que propriété = hypothèque bancaire.** Comme si la seule façon d'être propriétaire de son logement était de s'endetter pendant 25 ans auprès d'une banque privée. Cette équation implicite pousse certaines personnes à rejeter la propriété *parce qu'elles rejettent la servitude bancaire* — sans réaliser qu'elles rejettent du même coup la sécurité d'occupation, l'autonomie, et l'accumulation de patrimoine.
+Le capitalisme a réussi une opération idéologique remarquable : **faire croire que propriété = hypothèque bancaire.** Comme si la seule façon d'être propriétaire de son logement était de s'endetter pendant 25 ans auprès d'une banque privée. Cette équation implicite pousse certaines personnes à rejeter la propriété *parce qu'elles rejettent la servitude bancaire* - sans réaliser qu'elles rejettent du même coup la sécurité d'occupation, l'autonomie, et l'accumulation de patrimoine.
 
 **Ce n'est pas la propriété qu'elles rejettent. C'est l'hypothèque. Et l'hypothèque n'est qu'UN chemin parmi d'autres :**
 
 - **La coopérative d'habitation :** vous êtes collectivement propriétaire avec les autres résident·e·s. Pas de banque, pas de mise de fonds individuelle de 50 000 $. Loyer basé sur le coût réel. 1 300 coopératives existent déjà au Québec.
 - **La fiducie foncière communautaire (Community Land Trust) :** la communauté possède le terrain, vous possédez le bâtiment (ou les deux sont possédés collectivement). Le prix de revente est plafonné pour rester abordable à perpétuité. Modèle utilisé avec succès à Boston, Burlington, Londres, Bruxelles. Montréal en a créé une première en 2021 (Fiducie foncière de la Communauté Milton-Parc).
 - **L'autoconstruction et les coopératives de construction :** vous construisez vous-même, sans promoteur privé, sans marge de profit de 15-20 %. Réduit le coût de 30-50 %. Possible collectivement (habitats groupés, cohousing).
-- **Le bail emphytéotique (99 ans) :** vous êtes propriétaire du bâtiment, la Ville ou une fiducie reste propriétaire du terrain. Vous ne payez pas le prix du terrain — seulement celui du bâtiment. Vienne et Singapour utilisent ce modèle à grande échelle.
-- **L'héritage, la donation, la succession familiale :** posséder sans passer par une banque. Ce n'est pas « de la chance » — c'est le fonctionnement normal de toute société où le logement n'est pas une marchandise.
+- **Le bail emphytéotique (99 ans) :** vous êtes propriétaire du bâtiment, la Ville ou une fiducie reste propriétaire du terrain. Vous ne payez pas le prix du terrain - seulement celui du bâtiment. Vienne et Singapour utilisent ce modèle à grande échelle.
+- **L'héritage, la donation, la succession familiale :** posséder sans passer par une banque. Ce n'est pas « de la chance » - c'est le fonctionnement normal de toute société où le logement n'est pas une marchandise.
 
-> **Refuser la propriété parce qu'on refuse les banques, c'est comme refuser de manger parce qu'on refuse les supermarchés. La solution n'est pas de renoncer au repas — c'est de changer de fournisseur.**
+> **Refuser la propriété parce qu'on refuse les banques, c'est comme refuser de manger parce qu'on refuse les supermarchés. La solution n'est pas de renoncer au repas - c'est de changer de fournisseur.**
 
 **5. « La liberté » de la location : une liberté de précarité**
 
 L'argument « je préfère la liberté de pouvoir déménager n'importe quand » mérite d'être examiné :
-- **Être propriétaire n'empêche pas de déménager.** On vend, on loue son bien, on le met en gestion. La « liberté » du locataire est un argument pour les personnes qui *peuvent* déménager — c'est-à-dire celles qui ont les moyens de payer un nouveau dépôt, les frais de déménagement, et un loyer potentiellement plus élevé.
-- **Le locataire n'est pas « libre » — il est à la merci du propriétaire.** Rénoviction. Reprise de logement. Hausse de loyer entre deux locataires (non régulée au Québec). Vente de l'immeuble à un nouveau propriétaire qui veut « optimiser » les loyers. Un propriétaire-occupant ne subit RIEN de tout cela.
+- **Être propriétaire n'empêche pas de déménager.** On vend, on loue son bien, on le met en gestion. La « liberté » du locataire est un argument pour les personnes qui *peuvent* déménager - c'est-à-dire celles qui ont les moyens de payer un nouveau dépôt, les frais de déménagement, et un loyer potentiellement plus élevé.
+- **Le locataire n'est pas « libre » - il est à la merci du propriétaire.** Rénoviction. Reprise de logement. Hausse de loyer entre deux locataires (non régulée au Québec). Vente de l'immeuble à un nouveau propriétaire qui veut « optimiser » les loyers. Un propriétaire-occupant ne subit RIEN de tout cela.
 - **La liberté, c'est de contrôler son propre toit.** Ne pas avoir à demander la permission pour peindre un mur, avoir un animal, accueillir un·e proche, adapter le logement à un handicap, faire du bruit après 22h sans crainte d'expulsion.
 
-**6. Les vrais coûts de la propriété — et pourquoi ils ne changent pas la conclusion**
+**6. Les vrais coûts de la propriété - et pourquoi ils ne changent pas la conclusion**
 
 Soyons honnêtes : être propriétaire coûte cher *au-delà* de l'hypothèque. Ces coûts sont réels. Mais les ignorer, comme les gonfler pour justifier la location, sont deux erreurs symétriques.
 
 | Coût | Montant typique (Montréal) | Contrepartie locative équivalente |
 |---|---|---|
 | Taxes municipales et scolaires | 3 000 $ - 6 000 $/an | Incluses dans le loyer (le propriétaire les refile) |
-| Entretien et réparations | ~1 % de la valeur/an (5 000 $ - 8 000 $) | Inclus dans le loyer — mais exécuté *quand le proprio veut* |
+| Entretien et réparations | ~1 % de la valeur/an (5 000 $ - 8 000 $) | Inclus dans le loyer - mais exécuté *quand le proprio veut* |
 | Assurance habitation | 800 $ - 1 500 $/an | Assurance locataire : 300 $ - 500 $/an (écart : ~700 $) |
 | Frais de condo (si applicable) | 200 $ - 600 $/mois | Inclus dans le loyer |
-| Taxe de bienvenue (droits de mutation) | ~1 % du prix d'achat (ponctuel) | Aucune — mais le proprio la paie à chaque transaction |
+| Taxe de bienvenue (droits de mutation) | ~1 % du prix d'achat (ponctuel) | Aucune - mais le proprio la paie à chaque transaction |
 | Notaire, inspection, déménagement | 3 000 $ - 5 000 $ (ponctuel) | Déménagement seulement (1 000 $ - 2 000 $) |
-| Intérêts hypothécaires (portion non-récupérable) | Variables selon taux — à 5 %, ~60 % de la mensualité les premières années | 100 % du loyer est non-récupérable |
+| Intérêts hypothécaires (portion non-récupérable) | Variables selon taux - à 5 %, ~60 % de la mensualité les premières années | 100 % du loyer est non-récupérable |
 | SCHL (si mise de fonds < 20 %) | 2,8 % - 4 % du prêt (ajouté au capital) | Aucune |
 
 **La comparaison honnête :**
@@ -750,16 +750,16 @@ Sur 25 ans, un propriétaire montréalais avec une maison de 500 000 $ paie envi
 Pendant ce temps, un locataire avec un loyer équivalent (2 000 $/mois, indexé 2 %/an) paie :
 - **~730 000 $** de loyer (INTÉGRALEMENT perdus)
 
-**Différence nette en faveur du propriétaire : 155 000 $ - 330 000 $.** Et ceci AVANT la prise de valeur du bien (historiquement 3-5 %/an à Montréal, soit potentiellement 500 000 $ - 1 000 000 $ de gain en capital — totalement exonéré d'impôt pour la résidence principale).
+**Différence nette en faveur du propriétaire : 155 000 $ - 330 000 $.** Et ceci AVANT la prise de valeur du bien (historiquement 3-5 %/an à Montréal, soit potentiellement 500 000 $ - 1 000 000 $ de gain en capital - totalement exonéré d'impôt pour la résidence principale).
 
-> **Même en comptant TOUS les coûts cachés, être propriétaire revient moins cher à long terme que louer — et en plus, il vous reste la maison.**
+> **Même en comptant TOUS les coûts cachés, être propriétaire revient moins cher à long terme que louer - et en plus, il vous reste la maison.**
 
 Et pour celles et ceux qui répondent « mais l'entretien, c'est du temps et du stress », la réponse est oui. C'est vrai. Mais :
-- En coopérative, l'entretien est collectif — on se le partage
+- En coopérative, l'entretien est collectif - on se le partage
 - En logement municipal (Vienne), c'est la Ville qui s'en occupe
-- Et pour un propriétaire solo, 5 000 $/an d'entretien, c'est 400 $/mois — largement compensé par le fait qu'après 25 ans, le loyer est à 0 $ alors que le locataire paie encore (et pour toujours)
+- Et pour un propriétaire solo, 5 000 $/an d'entretien, c'est 400 $/mois - largement compensé par le fait qu'après 25 ans, le loyer est à 0 $ alors que le locataire paie encore (et pour toujours)
 
-> **Les coûts de la propriété ne sont pas un argument contre la propriété. Ce sont un argument contre le modèle où chaque ménage doit gérer sa propriété seul, comme une petite entreprise de logement. La solution n'est pas « rester locataire d'un propriétaire privé » — c'est « mutualiser la propriété pour mutualiser les coûts » (coopératives, logement municipal).**
+> **Les coûts de la propriété ne sont pas un argument contre la propriété. Ce sont un argument contre le modèle où chaque ménage doit gérer sa propriété seul, comme une petite entreprise de logement. La solution n'est pas « rester locataire d'un propriétaire privé » - c'est « mutualiser la propriété pour mutualiser les coûts » (coopératives, logement municipal).**
 
 **7. Ce que ça révèle sur l'idéologie capitaliste**
 
@@ -768,9 +768,9 @@ Qu'une personne en vienne à dire sincèrement « je ne vois pas la différence 
 Le capitalisme a réussi à :
 1. Faire de la propriété privée à crédit bancaire le SEUL modèle de propriété envisageable
 2. Rendre ce modéle tellement répulsif (endettement à vie, stress financier, dépendance aux taux d'intérét) que des gens préférent renoncer à la propriété elle-même
-3. Pendant ce temps, cette renonciation les maintient dans un systéme où leur loyer enrichit un propriétaire-investisseur — transfert net de richesse du locataire pauvre vers le propriétaire riche
+3. Pendant ce temps, cette renonciation les maintient dans un systéme où leur loyer enrichit un propriétaire-investisseur - transfert net de richesse du locataire pauvre vers le propriétaire riche
 
-**Le piège est parfait :** si tu acceptes l'hypothèque, tu enrichis la banque (intérêts). Si tu refuses l'hypothèque et restes locataire, tu enrichis le propriétaire (loyer). **Dans les deux cas, tu ne possèdes rien à la fin — sauf que dans le premier, il te reste la maison.**
+**Le piège est parfait :** si tu acceptes l'hypothèque, tu enrichis la banque (intérêts). Si tu refuses l'hypothèque et restes locataire, tu enrichis le propriétaire (loyer). **Dans les deux cas, tu ne possèdes rien à la fin - sauf que dans le premier, il te reste la maison.**
 
 La sortie de ce piège n'est ni « tous propriétaires avec hypothèque » ni « tous locataires libres ». Elle est :
 - **Propriété collective sans endettement bancaire** (coopératives)
@@ -784,10 +784,10 @@ La sortie de ce piège n'est ni « tous propriétaires avec hypothèque » ni «
 ## Les causes structurelles de la crise
 
 ### 1. La financiarisation du logement
-Depuis 2008, les investisseurs institutionnels (REITs) traitent l'immobilier résidentiel comme une classe d'actif. Au Canada, les REITs détiennent 200 000+ unités locatives — actionnaires exigent 5-8 % de rendement. L'ONU (Farha, 2017) dénonce cette financiarisation comme une violation du droit au logement.
+Depuis 2008, les investisseurs institutionnels (REITs) traitent l'immobilier résidentiel comme une classe d'actif. Au Canada, les REITs détiennent 200 000+ unités locatives - actionnaires exigent 5-8 % de rendement. L'ONU (Farha, 2017) dénonce cette financiarisation comme une violation du droit au logement.
 
 ### 2. Le retrait de l'État fédéral
-Seul pays du G7 sans stratégie nationale continue. 1993 : fin du financement fédéral des nouveaux logements sociaux. Perte nette estimée : 100 000 unités. 2017 : Stratégie nationale (82 G$/10 ans) — mais la SCHL estimait le besoin à 300 G$.
+Seul pays du G7 sans stratégie nationale continue. 1993 : fin du financement fédéral des nouveaux logements sociaux. Perte nette estimée : 100 000 unités. 2017 : Stratégie nationale (82 G$/10 ans) - mais la SCHL estimait le besoin à 300 G$.
 
 ### 3. La spéculation foncière et la vacance
 Taux bas (2010-2022) → prix gonflés. Exemption du gain en capital sur résidence principale (~10 G$/an de subvention invisible). Aucune contrainte sur l'achat de multiples propriétés.
@@ -843,15 +843,15 @@ La crise du logement est connectée à tous les mécanismes de redistribution qu
 
 ## Conclusion
 
-La crise du logement à Montréal n'est pas une catastrophe naturelle ni une loi économique inévitable. **C'est le résultat de décisions politiques — et donc de rapports de force.**
+La crise du logement à Montréal n'est pas une catastrophe naturelle ni une loi économique inévitable. **C'est le résultat de décisions politiques - et donc de rapports de force.**
 
-Les mythes — « le marché va régler ça », « le logement social ne marche pas », « le contrôle des loyers est toujours contre-productif », « le socialisme en logement est une utopie » — servent à **naturaliser** ces décisions, à les faire passer pour des lois objectives.
+Les mythes - « le marché va régler ça », « le logement social ne marche pas », « le contrôle des loyers est toujours contre-productif », « le socialisme en logement est une utopie » - servent à **naturaliser** ces décisions, à les faire passer pour des lois objectives.
 
-Mais les données sont claires : **chaque ville qui a choisi de traiter le logement comme un droit a réussi.** Vienne. Helsinki. Singapour. Les coopératives québécoises. New York commence à bouger. Le Vietnam et la Chine montrent que la construction massive pilotée par l'État est techniquement possible — la question est *pour qui* et avec quelle inclusion.
+Mais les données sont claires : **chaque ville qui a choisi de traiter le logement comme un droit a réussi.** Vienne. Helsinki. Singapour. Les coopératives québécoises. New York commence à bouger. Le Vietnam et la Chine montrent que la construction massive pilotée par l'État est techniquement possible - la question est *pour qui* et avec quelle inclusion.
 
 Le problème n'est pas technique. Il n'est pas économique. **Il est politique.**
 
-> « Tout ce qui est nécessaire pour que le logement devienne un droit, c'est que nous décidions collectivement que ça l'est. Le reste, c'est de l'ingénierie — et de la volonté. »
+> « Tout ce qui est nécessaire pour que le logement devienne un droit, c'est que nous décidions collectivement que ça l'est. Le reste, c'est de l'ingénierie - et de la volonté. »
 
 
 ---
@@ -874,11 +874,11 @@ Le problème n'est pas technique. Il n'est pas économique. **Il est politique.*
 ### Modèles internationaux
 8. The Guardian (2024). « How Vienna became the world's most livable city »
 9. Ylikoski, T. et al. (2025). « Finland's Housing First policy ». *Social Policy & Administration*. DOI: 10.1111/spol.13161
-10. Centre for Liveable Cities, Singapore (2024). « Providing Homes for All — Insights from Singapore & Vienna »
+10. Centre for Liveable Cities, Singapore (2024). « Providing Homes for All - Insights from Singapore & Vienna »
 11. Policy Options / IRPP (2024). « Does Vienna have the answer to Canada's housing crisis? »
-12. Gouvernement du Vietnam (2023). Décision 338/QD-TTg — Plan de logements sociaux
-13. Constitution de Cuba (2019). Article 83 — Droit au logement
-14. NYC Department of City Planning (2024-2026). « City of Yes — Progress Report »
+12. Gouvernement du Vietnam (2023). Décision 338/QD-TTg - Plan de logements sociaux
+13. Constitution de Cuba (2019). Article 83 - Droit au logement
+14. NYC Department of City Planning (2024-2026). « City of Yes - Progress Report »
 
 ### Financiarisation et locations court terme
 15. The Conversation (2024). « La financiarisation du marché immobilier depuis 2008 »
@@ -887,7 +887,7 @@ Le problème n'est pas technique. Il n'est pas économique. **Il est politique.*
 
 ### Coopératives et logement québécois
 18. Bâtir son quartier (2025). « Réalisations ». batirsonquartier.com
-19. SCHL (2024). Communiqué — 900 logements à Montréal
+19. SCHL (2024). Communiqué - 900 logements à Montréal
 20. FRAPRU (2025). « Dossier noir sur le logement au Québec »
 
 ### Démocratie et gouvernance
@@ -902,8 +902,8 @@ Le problème n'est pas technique. Il n'est pas économique. **Il est politique.*
 27. The Breach (2024). « Migrants are building Canada's homes while getting blamed for housing policy failures »
 28. ISSofBC (2024). « Is immigration really driving Canada's housing affordability crisis? »
 
-### Propriété vs location — données et épargne forcée
-29. Statistique Canada (2023). « Enquête sur la sécurité financière — Actifs, dettes et valeur nette des familles canadiennes ». Octobre 2024.
+### Propriété vs location - données et épargne forcée
+29. Statistique Canada (2023). « Enquête sur la sécurité financière - Actifs, dettes et valeur nette des familles canadiennes ». Octobre 2024.
 30. Bernstein, A. & Koudijs, P. (2021). « The Mortgage Piggy Bank: The Long-Run Costs and Benefits of Amortization ». *NBER Working Paper No. 28574* / *CFPB Office of Research Working Paper*. DOI: 10.3386/w28574
 31. PWL Capital (2025). « Renting vs. Owning a Home in Canada, 2005-2024 ». Rapport d'analyse.
 32. RBC Economics (2024). « Proof Point: Canadian Renters Face Higher Hurdles to Accumulating Wealth than Homeowners ». Décembre 2024.
@@ -912,22 +912,22 @@ Le problème n'est pas technique. Il n'est pas économique. **Il est politique.*
 35. CMHC / SCHL (2023). « Does Owning a Home Build More Wealth? An Analysis of Homeownership and Wealth Accumulation ». Rapport de recherche.
 36. Shelterforce (2024). « Why Combining Community Land Trusts and Limited Equity Co-ops Benefits Residents ».
 37. Lincoln Institute of Land Policy (2014). « Shared Equity Homeownership: Community Land Trusts and Limited Equity Cooperatives ». Ehlenz, M.
-38. Fiducie foncière de la Communauté Milton-Parc (2021). Montréal — Première fiducie foncière communautaire au Québec.
+38. Fiducie foncière de la Communauté Milton-Parc (2021). Montréal - Première fiducie foncière communautaire au Québec.
 
 ---
 
-*Dernière mise à jour : 3 septembre 2026. Document vivant — signalez-nous des études, données ou exemples pertinents, en particulier sur les modèles vietnamien, chinois et cubain dont les données en français/anglais sont moins accessibles.*. Document vivant — signalez-nous des études, données ou exemples pertinents, en particulier sur les modèles vietnamien, chinois et cubain dont les données en français/anglais sont moins accessibles.*
+*Dernière mise à jour : 3 septembre 2026. Document vivant - signalez-nous des études, données ou exemples pertinents, en particulier sur les modèles vietnamien, chinois et cubain dont les données en français/anglais sont moins accessibles.*. Document vivant - signalez-nous des études, données ou exemples pertinents, en particulier sur les modèles vietnamien, chinois et cubain dont les données en français/anglais sont moins accessibles.*
 `,
     contentEn: `
-> « Housing is a human right, not a commodity. » — Leilani Farha, UN Special Rapporteur on the Right to Adequate Housing (2014–2020)
+> « Housing is a human right, not a commodity. » - Leilani Farha, UN Special Rapporteur on the Right to Adequate Housing (2014–2020)
 
 ---
 
 ## The Problem: A Manufactured Crisis
 
-In Montreal, the average rent rose from **$617 in 2006 to $1,291 in 2025** — a **70% increase** in two decades. A further 6% increase could push **30,000 people** into financial insecurity. Meanwhile, nearly **25,000 units** sit vacant on the island, according to Hydro-Québec data analyzed by Radio-Canada (Schué, 2025).
+In Montreal, the average rent rose from **$617 in 2006 to $1,291 in 2025** - a **70% increase** in two decades. A further 6% increase could push **30,000 people** into financial insecurity. Meanwhile, nearly **25,000 units** sit vacant on the island, according to Hydro-Québec data analyzed by Radio-Canada (Schué, 2025).
 
-The Notre-Dame Street tent encampment swelled to **nearly 100 tents** in 2026 — a record. And we keep hearing the same refrain: "just build more."
+The Notre-Dame Street tent encampment swelled to **nearly 100 tents** in 2026 - a record. And we keep hearing the same refrain: "just build more."
 
 **Reality is more complex.** This article examines **ten myths** that paralyze the housing debate, confronting them with empirical data and international examples.
 
@@ -940,7 +940,7 @@ The Notre-Dame Street tent encampment swelled to **nearly 100 tents** in 2026 �
 
 ### The Reality
 
-Empirical studies paint a **nuanced** picture. Yes, increasing housing supply slows rent growth regionally (Been et al., 2019). But filtering takes **decades** in high-pressure markets, and new market-rate units are structurally unaffordable for low-income households (Nestor & Anacker, 2024). In Montreal, the vacancy rate increased slightly in 2025 — **with no effect on affordability for the most vulnerable**. Why? Because new construction targets the "luxury" segment, where margins are highest.
+Empirical studies paint a **nuanced** picture. Yes, increasing housing supply slows rent growth regionally (Been et al., 2019). But filtering takes **decades** in high-pressure markets, and new market-rate units are structurally unaffordable for low-income households (Nestor & Anacker, 2024). In Montreal, the vacancy rate increased slightly in 2025 - **with no effect on affordability for the most vulnerable**. Why? Because new construction targets the "luxury" segment, where margins are highest.
 
 > **Private construction alone doesn't produce affordability. It produces profit.**
 
@@ -952,25 +952,25 @@ Empirical studies paint a **nuanced** picture. Yes, increasing housing supply sl
 ## Myth 2: "Social Housing Is Too Expensive and Never Works"
 
 ### What They Say
-> "Public housing projects are money pits. Look at the projects — they turned into ghettos."
+> "Public housing projects are money pits. Look at the projects - they turned into ghettos."
 
 ### The Reality
 
 This myth confuses **residual social housing** (Anglo-American model: public housing for the very poor only) with **universal social housing** (Viennese model: municipal housing for all social classes).
 
-**Vienna, Austria:** 60% of the population lives in municipally owned or subsidized housing. Renters spend about 20-25% of income on housing, versus 40-50% in Montreal. The system was initially funded by a luxury tax (the Breitner tax) on luxury properties, cars, horses, and servants — an explicitly redistributive model. The *Gemeindebauten* include integrated services: libraries, kindergartens, communal laundries, green spaces — they are communities, not "ghettos." The city owns 220,000 municipal units and vast land reserves that prevent speculation.
+**Vienna, Austria:** 60% of the population lives in municipally owned or subsidized housing. Renters spend about 20-25% of income on housing, versus 40-50% in Montreal. The system was initially funded by a luxury tax (the Breitner tax) on luxury properties, cars, horses, and servants - an explicitly redistributive model. The *Gemeindebauten* include integrated services: libraries, kindergartens, communal laundries, green spaces - they are communities, not "ghettos." The city owns 220,000 municipal units and vast land reserves that prevent speculation.
 
-**Singapore:** 80% of the population lives in public housing built by the Housing Development Board (HDB). The model has worked since the 1960s under a capitalist, anti-communist government. The question is not the political system — it's the political decision to treat housing as a right.
+**Singapore:** 80% of the population lives in public housing built by the Housing Development Board (HDB). The model has worked since the 1960s under a capitalist, anti-communist government. The question is not the political system - it's the political decision to treat housing as a right.
 
-**Vietnam:** National plan for 1 million social housing units (Decision 338/QD-TTg, 2023). The state provides land free of charge, public enterprises build. Mixed results (only ~10% achieved by 2024) but a systemic approach: social housing is integrated into national urban planning. Vietnam devotes ~2% of GDP to social housing — Canada, less than 0.1%.
+**Vietnam:** National plan for 1 million social housing units (Decision 338/QD-TTg, 2023). The state provides land free of charge, public enterprises build. Mixed results (only ~10% achieved by 2024) but a systemic approach: social housing is integrated into national urban planning. Vietnam devotes ~2% of GDP to social housing - Canada, less than 0.1%.
 
-**Cuba:** Constitutional right to housing (Article 83). Problem: chronic materials shortage, deterioration. Since 2011, private construction and sales are permitted — creating a *de facto* market. Lesson: state ownership without maintenance investment = decay. Vienna's model (municipal ownership + redistribution-funded maintenance) is superior.
+**Cuba:** Constitutional right to housing (Article 83). Problem: chronic materials shortage, deterioration. Since 2011, private construction and sales are permitted - creating a *de facto* market. Lesson: state ownership without maintenance investment = decay. Vienna's model (municipal ownership + redistribution-funded maintenance) is superior.
 
-**China:** 70 million social housing units built (2008-2023), a logistical feat. But the *hukou* (household registration) system excludes hundreds of millions of rural migrants from urban social housing. Lesson: mass construction is possible — universality of access is essential.
+**China:** 70 million social housing units built (2008-2023), a logistical feat. But the *hukou* (household registration) system excludes hundreds of millions of rural migrants from urban social housing. Lesson: mass construction is possible - universality of access is essential.
 
-**New York 2026:** The *City of Yes for Housing Opportunity* program — end of exclusive single-family zoning, density bonuses, legalization of ADUs. Goal: 100,000 new units in 15 years. Preliminary results: +14% building permits, 35% affordable. Lesson: zoning reform works in dense markets — but must protect the most vulnerable.
+**New York 2026:** The *City of Yes for Housing Opportunity* program - end of exclusive single-family zoning, density bonuses, legalization of ADUs. Goal: 100,000 new units in 15 years. Preliminary results: +14% building permits, 35% affordable. Lesson: zoning reform works in dense markets - but must protect the most vulnerable.
 
-**Montreal:** 1,300+ housing cooperatives in Quebec. *Bâtir son quartier* has coordinated over 16,000 community units across 479 projects. The cooperative model is a success — but it is chronically underfunded since the federal withdrawal of 1993.
+**Montreal:** 1,300+ housing cooperatives in Quebec. *Bâtir son quartier* has coordinated over 16,000 community units across 479 projects. The cooperative model is a success - but it is chronically underfunded since the federal withdrawal of 1993.
 
 > **Social housing is not a failure. It's a success we stopped funding.**
 
@@ -986,9 +986,9 @@ This myth confuses **residual social housing** (Anglo-American model: public hou
 
 The research is **far more nuanced** than neoclassical dogma: short-term, rent control reduces rents and increases tenant retention by ~20% (DIW Berlin, 2024). Long-term, *strict* controls can reduce rental supply by 15-32% (Monràs & García-Montalvo, 2024, Catalonia).
 
-But the key question is **design**: Quebec's current model (TAL rent fixation, Clause F for new buildings) protects existing tenants without discouraging new construction. The real problem in Montreal is the *absence* of rent control between tenancies (Clause F doesn't apply to the new lease) — landlords maximize increases when tenants change, creating a perverse incentive for renovictions.
+But the key question is **design**: Quebec's current model (TAL rent fixation, Clause F for new buildings) protects existing tenants without discouraging new construction. The real problem in Montreal is the *absence* of rent control between tenancies (Clause F doesn't apply to the new lease) - landlords maximize increases when tenants change, creating a perverse incentive for renovictions.
 
-> **It's not rent control that reduces supply — it's financialization. And inter-tenant rent hikes need regulation.**
+> **It's not rent control that reduces supply - it's financialization. And inter-tenant rent hikes need regulation.**
 
 ---
 
@@ -999,11 +999,11 @@ But the key question is **design**: Quebec's current model (TAL rent fixation, C
 
 ### The Reality
 
-The primary cause of homelessness in Canada is **loss of housing for economic reasons** — not mental illness. The **Housing First** model — unconditional housing first, then support services — has proven itself at scale.
+The primary cause of homelessness in Canada is **loss of housing for economic reasons** - not mental illness. The **Housing First** model - unconditional housing first, then support services - has proven itself at scale.
 
-**Finland, proof of concept:** Homelessness reduced by 70% (2008-2022). Programs PAAVO (2008-2011) and AUNE (2016-2019). Net cost: neutral or positive — each housed person costs the state less in emergency services and justice (ROI of 1:1.2 to 1:1.5). Finland is the **only EU country where homelessness is declining**.
+**Finland, proof of concept:** Homelessness reduced by 70% (2008-2022). Programs PAAVO (2008-2011) and AUNE (2016-2019). Net cost: neutral or positive - each housed person costs the state less in emergency services and justice (ROI of 1:1.2 to 1:1.5). Finland is the **only EU country where homelessness is declining**.
 
-**Montreal:** The City has adopted "tolerance zone" protocols with basic services — progress. But insufficient without massive investment in permanent supportive housing.
+**Montreal:** The City has adopted "tolerance zone" protocols with basic services - progress. But insufficient without massive investment in permanent supportive housing.
 
 > **Homelessness is a housing problem. The solution is housing.**
 
@@ -1030,7 +1030,7 @@ Causal studies (Wachsmuth & St-Hilaire, McGill UPGO, 2026) show measurable impac
 
 ### The Reality
 
-Radio-Canada (Schué, 2025) identified **nearly 25,000 vacant units** on the island of Montreal using Hydro-Québec consumption data — equivalent to several years of new construction. Vancouver has generated $142M with its Empty Homes Tax since 2017.
+Radio-Canada (Schué, 2025) identified **nearly 25,000 vacant units** on the island of Montreal using Hydro-Québec consumption data - equivalent to several years of new construction. Vancouver has generated $142M with its Empty Homes Tax since 2017.
 
 **Montreal:** mandatory registry, 3% tax on assessed value (5% for non-residents), revenues recycled into social housing. Speculation funds the solution.
 
@@ -1041,11 +1041,11 @@ Radio-Canada (Schué, 2025) identified **nearly 25,000 vacant units** on the isl
 ## Myth 7: "Socialism/Communism Can't Solve the Housing Crisis"
 
 ### What They Say
-> "Socialist housing policies have always failed. Look at Soviet housing blocks — gray, soulless concrete. The market is the only system that works."
+> "Socialist housing policies have always failed. Look at Soviet housing blocks - gray, soulless concrete. The market is the only system that works."
 
 ### The Reality
 
-This myth is the most important to dismantle — it serves as an ideological lock preventing any serious discussion of alternatives.
+This myth is the most important to dismantle - it serves as an ideological lock preventing any serious discussion of alternatives.
 
 **1. "Actually existing socialism" never prioritized universal social housing.** Soviet Khrushchevkas were an emergency response to 1945 (25 million homeless). Comparing them to Viennese *Gemeindebauten* funded by a luxury tax in peacetime is comparing an emergency solution to a deliberate societal project.
 
@@ -1068,23 +1068,23 @@ This myth is the most important to dismantle — it serves as an ideological loc
 
 ### The Reality
 
-This myth is the most politically instrumentalized — and the most deceptive in its apparent simplicity.
+This myth is the most politically instrumentalized - and the most deceptive in its apparent simplicity.
 
 **1. Correlation is not causation.** In 2023, Canada's population grew 3.2% (highest since 1957), driven by ~805,000 non-permanent residents and ~472,000 permanent residents (Statistics Canada). But the housing supply deficit has been accumulating for **30 years**, since the federal government stopped funding social housing in 1993.
 
 **2. CMHC estimates a 3.5-million-unit gap** by 2030 to restore affordability. Construction must nearly **double** (from ~240K to 430K-480K/year) **regardless of immigration levels**. Even with zero immigration tomorrow, the accumulated 30-year shortage would continue to pressure prices.
 
-**3. Immigrants build the housing.** About 25% of construction workers in Canada are immigrants, rising to 40-50% in major urban centers (Statistics Canada, 2024). Without immigration, the capacity to build the needed housing would collapse — worsening the crisis.
+**3. Immigrants build the housing.** About 25% of construction workers in Canada are immigrants, rising to 40-50% in major urban centers (Statistics Canada, 2024). Without immigration, the capacity to build the needed housing would collapse - worsening the crisis.
 
 **4. The net long-term effect is neutral or positive.** The Parliamentary Budget Officer (PBO, 2025) concludes that immigration increases short-term housing demand, but long-term, the labor contribution in construction and the expanded tax base allow more social housing and infrastructure funding.
 
-**5. "Immigration = crisis" framing is a diversion.** The *Do Immigrants Cause Higher Housing Prices?* report (Future Skills Centre, 2025) identifies the real determinants: financialization, restrictive zoning, federal withdrawal since 1993, and speculation — the same causes detailed below. Blaming immigration lets us avoid discussing these policies.
+**5. "Immigration = crisis" framing is a diversion.** The *Do Immigrants Cause Higher Housing Prices?* report (Future Skills Centre, 2025) identifies the real determinants: financialization, restrictive zoning, federal withdrawal since 1993, and speculation - the same causes detailed below. Blaming immigration lets us avoid discussing these policies.
 
-> **Cutting immigration without building housing is like blaming passengers for the lifeboat shortage. The boat was built without them — and they're the first ones aboard building the lifeboats.**
+> **Cutting immigration without building housing is like blaming passengers for the lifeboat shortage. The boat was built without them - and they're the first ones aboard building the lifeboats.**
 
 ---
 
-## Myth 9: "Renting or Owning — It's All the Same. A Rent Check or a Mortgage Check, What's the Difference?"
+## Myth 9: "Renting or Owning - It's All the Same. A Rent Check or a Mortgage Check, What's the Difference?"
 
 ### What They Say
 > "I've never aspired to homeownership. Whether you pay rent or pay a mortgage, either way you're paying to live somewhere. I prefer the freedom of renting."
@@ -1095,13 +1095,13 @@ This confusion is not an individual error. **It's a symptom of how capitalism ha
 
 **1. The Fundamental Difference Between Rent and Mortgage: Equity**
 
-Every dollar of rent is **lost forever**. Every dollar of mortgage principal repayment is **forced savings** — it builds your equity. Even if monthly payments are identical:
+Every dollar of rent is **lost forever**. Every dollar of mortgage principal repayment is **forced savings** - it builds your equity. Even if monthly payments are identical:
 
 | | Rent of $2,000/month | Mortgage of $2,000/month ($1,200 interest + $800 principal) |
 |---|---|---|
 | After 1 year | $0 equity | $9,600 equity |
 | After 10 years | $0 equity | $96,000 equity + likely appreciation |
-| After 25 years | $0 equity | Home paid off — net worth of $400K to $800K (Montreal market) |
+| After 25 years | $0 equity | Home paid off - net worth of $400K to $800K (Montreal market) |
 
 The classic response: "Yes, but I can *invest the difference* between rent and what a mortgage would cost!"
 
@@ -1109,11 +1109,11 @@ The classic response: "Yes, but I can *invest the difference* between rent and w
 
 **2. The "I'll Invest the Difference" Myth**
 
-Bernstein and Koudijs (NBER/CFPB, 2021), in *The Mortgage Piggy Bank*, demonstrate that **for every dollar of mortgage principal repaid, household net worth increases by nearly a dollar.** Why? Because people **do not reduce consumption to invest the difference** — mortgage repayment is the ONLY savings they maintain consistently over 25 years.
+Bernstein and Koudijs (NBER/CFPB, 2021), in *The Mortgage Piggy Bank*, demonstrate that **for every dollar of mortgage principal repaid, household net worth increases by nearly a dollar.** Why? Because people **do not reduce consumption to invest the difference** - mortgage repayment is the ONLY savings they maintain consistently over 25 years.
 
-The mortgage is what's called a **forced savings mechanism.** Like CPP/QPP contributions: we don't "choose" them, and that's precisely why they work. The average human is not a rational investor optimizing a portfolio over 30 years — it's a person who, if money stays in their account, spends it.
+The mortgage is what's called a **forced savings mechanism.** Like CPP/QPP contributions: we don't "choose" them, and that's precisely why they work. The average human is not a rational investor optimizing a portfolio over 30 years - it's a person who, if money stays in their account, spends it.
 
-PWL Capital (2025) analysis for 2005-2024 shows that "rent + invest the difference" can indeed produce comparable net worth to buying — **but only if the investor maintains perfect discipline for 20-33 years, never withdraws for an emergency, and achieves consistent market returns.** In practice, fewer than 5% of renters systematically save and invest the difference (RBC Economics, 2024).
+PWL Capital (2025) analysis for 2005-2024 shows that "rent + invest the difference" can indeed produce comparable net worth to buying - **but only if the investor maintains perfect discipline for 20-33 years, never withdraws for an emergency, and achieves consistent market returns.** In practice, fewer than 5% of renters systematically save and invest the difference (RBC Economics, 2024).
 
 > **The problem isn't that "rent + invest" is mathematically false. The problem is that the math describes a human being who doesn't exist.**
 
@@ -1124,49 +1124,49 @@ According to Statistics Canada's Survey of Financial Security (2023):
 - **Median net worth of renters: ~$274,000**
 - **Gap: 5 times**
 
-And this gap isn't just about income (owners earn ~$114K/year vs $60K/year for renters — a factor of 1.9x, while the wealth gap is 5x). Housing *creates* wealth beyond mere income, through mortgage principal as forced savings, tax-free capital gains on primary residence, and leverage (you capture appreciation on the full home value, not just your down payment).
+And this gap isn't just about income (owners earn ~$114K/year vs $60K/year for renters - a factor of 1.9x, while the wealth gap is 5x). Housing *creates* wealth beyond mere income, through mortgage principal as forced savings, tax-free capital gains on primary residence, and leverage (you capture appreciation on the full home value, not just your down payment).
 
-Among younger households (<35), owners have net worth **10 times higher** than same-age renters. Near retirement (55-64), the gap reaches **30 times** — because 25 years of equity accumulation have done their work while the renter paid 25 years of rent and accumulated nothing.
+Among younger households (<35), owners have net worth **10 times higher** than same-age renters. Near retirement (55-64), the gap reaches **30 times** - because 25 years of equity accumulation have done their work while the renter paid 25 years of rent and accumulated nothing.
 
-IRIS (2024), in its analysis *Will Inequalities Between Renters and Owners Grow?*, concludes that the current housing crisis **mechanically widens this gap**: those who cannot access homeownership today will be even poorer tomorrow — not because of bad individual choices, but because of a system that has made homeownership the primary wealth-building mechanism while simultaneously shutting off access to it.
+IRIS (2024), in its analysis *Will Inequalities Between Renters and Owners Grow?*, concludes that the current housing crisis **mechanically widens this gap**: those who cannot access homeownership today will be even poorer tomorrow - not because of bad individual choices, but because of a system that has made homeownership the primary wealth-building mechanism while simultaneously shutting off access to it.
 
 **4. The Path-Goal Confusion: A Bank Mortgage Isn't the Only Form of Ownership**
 
-This is where the analysis becomes political — and likely the source of confusion for someone who "doesn't aspire to homeownership."
+This is where the analysis becomes political - and likely the source of confusion for someone who "doesn't aspire to homeownership."
 
-Capitalism has performed a remarkable ideological operation: **making people believe that ownership = bank mortgage.** As if the only way to own one's home were to go into debt for 25 years to a private bank. This implicit equation pushes some people to reject homeownership *because they reject banking servitude* — without realizing they're simultaneously rejecting security of tenure, autonomy, and wealth accumulation.
+Capitalism has performed a remarkable ideological operation: **making people believe that ownership = bank mortgage.** As if the only way to own one's home were to go into debt for 25 years to a private bank. This implicit equation pushes some people to reject homeownership *because they reject banking servitude* - without realizing they're simultaneously rejecting security of tenure, autonomy, and wealth accumulation.
 
 **They're not rejecting ownership. They're rejecting the mortgage. And the mortgage is only ONE path among many:**
 
 - **Housing cooperatives:** you're collectively an owner with other residents. No bank, no individual $50,000 down payment. Rent based on real cost. 1,300 cooperatives already exist in Quebec.
 - **Community Land Trust (CLT):** the community owns the land, you own the building (or both are collectively owned). Resale price is capped to remain affordable in perpetuity. Successful model in Boston, Burlington, London, Brussels. Montreal created its first in 2021 (Milton-Parc Community Land Trust).
 - **Self-build and construction cooperatives:** you build yourself, without a private developer, without a 15-20% profit margin. Reduces cost by 30-50%. Possible collectively (cohousing, grouped housing).
-- **Emphyteutic lease (99-year):** you own the building, the City or a trust remains the landowner. You don't pay for the land — only the building. Vienna and Singapore use this model at scale.
-- **Inheritance, donation, family succession:** owning without going through a bank. This isn't "luck" — it's how housing works in any society where housing isn't a commodity.
+- **Emphyteutic lease (99-year):** you own the building, the City or a trust remains the landowner. You don't pay for the land - only the building. Vienna and Singapore use this model at scale.
+- **Inheritance, donation, family succession:** owning without going through a bank. This isn't "luck" - it's how housing works in any society where housing isn't a commodity.
 
-> **Refusing ownership because you refuse banks is like refusing to eat because you refuse supermarkets. The solution isn't to give up the meal — it's to change the supplier.**
+> **Refusing ownership because you refuse banks is like refusing to eat because you refuse supermarkets. The solution isn't to give up the meal - it's to change the supplier.**
 
 **5. The "Freedom" of Renting: The Freedom of Precarity**
 
 The "I prefer the freedom to move anytime" argument deserves scrutiny:
-- **Owning doesn't prevent moving.** You sell, rent out your property, hire a property manager. The renter's "freedom" is an argument for people who *can* move — those who can afford a new deposit, moving costs, and potentially higher rent.
-- **Renters are not "free" — they're at the landlord's mercy.** Renoviction. Repossession. Inter-tenant rent hikes (unregulated in Quebec). Sale of the building to a new owner who wants to "optimize" rents. An owner-occupant suffers NONE of this.
+- **Owning doesn't prevent moving.** You sell, rent out your property, hire a property manager. The renter's "freedom" is an argument for people who *can* move - those who can afford a new deposit, moving costs, and potentially higher rent.
+- **Renters are not "free" - they're at the landlord's mercy.** Renoviction. Repossession. Inter-tenant rent hikes (unregulated in Quebec). Sale of the building to a new owner who wants to "optimize" rents. An owner-occupant suffers NONE of this.
 - **Freedom is controlling your own roof.** Not having to ask permission to paint a wall, have a pet, welcome a loved one, adapt the home for a disability, make noise after 10pm without fear of eviction.
 
 
-**6. The Real Costs of Homeownership — and Why They Don't Change the Conclusion**
+**6. The Real Costs of Homeownership - and Why They Don't Change the Conclusion**
 
 Let's be honest: owning costs money *beyond* the mortgage. These costs are real. But ignoring them, like inflating them to justify renting, are two symmetrical errors.
 
 | Cost | Typical Amount (Montreal) | Equivalent Renter Burden |
 |---|---|---|
 | Municipal and school taxes | $3,000 - $6,000/year | Included in rent (landlord passes through) |
-| Maintenance and repairs | ~1% of value/year ($5K - $8K) | Included in rent — but done when landlord feels like it |
+| Maintenance and repairs | ~1% of value/year ($5K - $8K) | Included in rent - but done when landlord feels like it |
 | Home insurance | $800 - $1,500/year | Renter's: $300 - $500/year (gap: ~$700) |
 | Condo fees (if applicable) | $200 - $600/month | Included in rent |
-| Welcome tax (transfer duties) | ~1% of purchase price (one-time) | None — but landlord pays on every transaction |
+| Welcome tax (transfer duties) | ~1% of purchase price (one-time) | None - but landlord pays on every transaction |
 | Notary, inspection, moving | $3,000 - $5,000 (one-time) | Moving only ($1,000 - $2,000) |
-| Mortgage interest (non-recoverable) | Variable by rate — at 5%, ~60% of payment in early years | 100% of rent is non-recoverable |
+| Mortgage interest (non-recoverable) | Variable by rate - at 5%, ~60% of payment in early years | 100% of rent is non-recoverable |
 | CMHC insurance (if <20% down) | 2.8% - 4% of loan (added to principal) | None |
 
 **The Honest Comparison:**
@@ -1183,11 +1183,11 @@ Meanwhile, a renter with an equivalent unit ($2,000/month, 2%/year indexation) p
 
 **Net difference in favor of the owner: $155K - $330K.** BEFORE property appreciation (historically 3-5%/year in Montreal).
 
-> **Even counting ALL hidden costs, owning costs less long-term than renting — and you keep the house.**
+> **Even counting ALL hidden costs, owning costs less long-term than renting - and you keep the house.**
 
-For those responding "maintenance is time and stress": yes, it's true. But in a cooperative, maintenance is collective; in municipal housing (Vienna), the City handles it. For a solo owner, $5K/year in maintenance is $400/month — more than offset by rent dropping to $0 after 25 years while the renter pays forever.
+For those responding "maintenance is time and stress": yes, it's true. But in a cooperative, maintenance is collective; in municipal housing (Vienna), the City handles it. For a solo owner, $5K/year in maintenance is $400/month - more than offset by rent dropping to $0 after 25 years while the renter pays forever.
 
-> **Ownership costs are not an argument against ownership. They're an argument against the model where each household manages its property alone. The solution isn't "remain a tenant" — it's "pool property to pool costs."**
+> **Ownership costs are not an argument against ownership. They're an argument against the model where each household manages its property alone. The solution isn't "remain a tenant" - it's "pool property to pool costs."**
 
 **7. What This Reveals About Capitalist Ideology**
 
@@ -1198,12 +1198,12 @@ Capitalism has succeeded in:
 2. Making this model so repulsive (lifetime debt, financial stress, interest rate dependence) that people renounce ownership itself
 3. Meanwhile, this renunciation keeps them in a system where their rent enriches a landlord-investor
 
-**The trap is perfect:** accept the mortgage → enrich the bank (interest). Refuse the mortgage and stay renter → enrich the landlord (rent). **In both cases, you own nothing at the end — except in the first case, you're left with the house.**
+**The trap is perfect:** accept the mortgage → enrich the bank (interest). Refuse the mortgage and stay renter → enrich the landlord (rent). **In both cases, you own nothing at the end - except in the first case, you're left with the house.**
 
 The exit is neither "everyone a mortgaged owner" nor "everyone a free renter." It is:
 - **Collective ownership without bank debt** (cooperatives)
 - **Community-owned land, resident-owned building** (CLT, emphyteutic lease)
-- **Universal municipal housing** (Vienna model: City as landlord — the City won't renovict you for profit)
+- **Universal municipal housing** (Vienna model: City as landlord - the City won't renovict you for profit)
 
 > **The "private property vs. renting" debate is a false debate manufactured by capitalism to hide the only real question: who owns the LAND, and for what purpose?**
 
@@ -1212,10 +1212,10 @@ The exit is neither "everyone a mortgaged owner" nor "everyone a free renter." I
 ## The Structural Causes of the Crisis
 
 ### 1. The Financialization of Housing
-Since 2008, institutional investors (REITs) treat residential real estate as a financial asset class. Canadian REITs hold 200,000+ rental units — shareholders demand 5-8% annual returns. The UN (Farha, 2017) denounces this as a violation of the right to adequate housing.
+Since 2008, institutional investors (REITs) treat residential real estate as a financial asset class. Canadian REITs hold 200,000+ rental units - shareholders demand 5-8% annual returns. The UN (Farha, 2017) denounces this as a violation of the right to adequate housing.
 
 ### 2. The Federal Withdrawal
-Canada is the only G7 country without a continuous national housing strategy. 1993: federal government stops funding new social housing. 1993-2023: net loss of ~100,000 social units. 2017: National Housing Strategy ($82B/10 years) — but CMHC estimated the need at $300B.
+Canada is the only G7 country without a continuous national housing strategy. 1993: federal government stops funding new social housing. 1993-2023: net loss of ~100,000 social units. 2017: National Housing Strategy ($82B/10 years) - but CMHC estimated the need at $300B.
 
 ### 3. Land Speculation and Vacancy
 Low rates (2010-2022) → inflated prices. Capital gains exemption on primary residence (~$10B/year invisible subsidy). No constraints on multiple-property purchases.
@@ -1268,15 +1268,15 @@ Permanent council with reserved seats. Participatory budget (min. 20%). Collecti
 
 ## Conclusion
 
-Montreal's housing crisis is not a natural disaster. It is not an inevitable economic law. **It is the result of political decisions — and therefore of power relations.**
+Montreal's housing crisis is not a natural disaster. It is not an inevitable economic law. **It is the result of political decisions - and therefore of power relations.**
 
-The myths — "the market will fix it," "social housing doesn't work," "rent control is always counterproductive," "socialism in housing is a condemned utopia" — serve to **naturalize** these decisions, to make them pass for objective economic laws.
+The myths - "the market will fix it," "social housing doesn't work," "rent control is always counterproductive," "socialism in housing is a condemned utopia" - serve to **naturalize** these decisions, to make them pass for objective economic laws.
 
-But the data is clear: **every city that has chosen to treat housing as a right rather than a commodity has succeeded.** Vienna. Helsinki. Singapore. Quebec's cooperatives. New York is starting to move. Vietnam and China show that mass state-driven construction is technically possible — the question is *for whom* we build, andwith what inclusion.
+But the data is clear: **every city that has chosen to treat housing as a right rather than a commodity has succeeded.** Vienna. Helsinki. Singapore. Quebec's cooperatives. New York is starting to move. Vietnam and China show that mass state-driven construction is technically possible - the question is *for whom* we build, andwith what inclusion.
 
 The problem is not technical. It is not economic. **It is political.**
 
-> "All that is necessary for housing to become a right is that we collectively decide it is. The rest is engineering — and will."
+> "All that is necessary for housing to become a right is that we collectively decide it is. The rest is engineering - and will."
 
 
 ---
@@ -1299,11 +1299,11 @@ The problem is not technical. It is not economic. **It is political.**
 ### International Models
 8. The Guardian (2024). "How Vienna Became the World's Most Livable City"
 9. Ylikoski, T. et al. (2025). "Finland's Housing First Policy." *Social Policy & Administration*. DOI: 10.1111/spol.13161
-10. Centre for Liveable Cities, Singapore (2024). "Providing Homes for All — Insights from Singapore & Vienna"
+10. Centre for Liveable Cities, Singapore (2024). "Providing Homes for All - Insights from Singapore & Vienna"
 11. Policy Options / IRPP (2024). "Does Vienna Have the Answer to Canada's Housing Crisis?"
-12. Government of Vietnam (2023). Decision 338/QD-TTg — Social Housing Development Plan
-13. Constitution of Cuba (2019). Article 83 — Right to Housing
-14. NYC Department of City Planning (2024-2026). "City of Yes — Progress Report"
+12. Government of Vietnam (2023). Decision 338/QD-TTg - Social Housing Development Plan
+13. Constitution of Cuba (2019). Article 83 - Right to Housing
+14. NYC Department of City Planning (2024-2026). "City of Yes - Progress Report"
 
 ### Financialization and Short-Term Rentals
 15. The Conversation (2024). "The Financialization of Real Estate Since 2008"
@@ -1312,7 +1312,7 @@ The problem is not technical. It is not economic. **It is political.**
 
 ### Cooperatives and Quebec Social Housing
 18. Bâtir son quartier (2025). "Achievements." batirsonquartier.com
-19. CMHC (2024). Press Release — 900 Units in Montreal
+19. CMHC (2024). Press Release - 900 Units in Montreal
 20. FRAPRU (2025). "Black Paper on Housing in Quebec"
 
 ### Democracy and Governance
@@ -1327,8 +1327,8 @@ The problem is not technical. It is not economic. **It is political.**
 27. The Breach (2024). "Migrants Are Building Canada's Homes While Getting Blamed for Housing Policy Failures"
 28. ISSofBC (2024). "Is Immigration Really Driving Canada's Housing Affordability Crisis?"
 
-### Ownership vs. Renting — Data and Forced Savings
-29. Statistics Canada (2023). "Survey of Financial Security — Assets, Debts and Net Worth of Canadian Families." October 2024
+### Ownership vs. Renting - Data and Forced Savings
+29. Statistics Canada (2023). "Survey of Financial Security - Assets, Debts and Net Worth of Canadian Families." October 2024
 30. Bernstein, A. & Koudijs, P. (2021). "The Mortgage Piggy Bank." *NBER Working Paper No. 28574*. DOI: 10.3386/w28574
 31. PWL Capital (2025). "Renting vs. Owning a Home in Canada, 2005-2024." Analysis report
 32. RBC Economics (2024). "Proof Point: Canadian Renters Face Higher Hurdles to Accumulating Wealth than Homeowners"
@@ -1337,18 +1337,18 @@ The problem is not technical. It is not economic. **It is political.**
 35. CMHC (2023). "Does Owning a Home Build More Wealth?" Research report
 36. Shelterforce (2024). "Why Combining Community Land Trusts and Limited Equity Co-ops Benefits Residents"
 37. Lincoln Institute of Land Policy (2014). "Shared Equity Homeownership: CLTs and Limited Equity Cooperatives." Ehlenz, M.
-38. Milton-Parc Community Land Trust (2021). Montreal — First Community Land Trust in Quebec
+38. Milton-Parc Community Land Trust (2021). Montreal - First Community Land Trust in Quebec
 
 ---
 
-*Last updated: September 3, 2026. Living document — please send us relevant studies, data, or examples, particularly on the Vietnamese, Chinese, and Cuban models where data in English/French is less accessible.*
+*Last updated: September 3, 2026. Living document - please send us relevant studies, data, or examples, particularly on the Vietnamese, Chinese, and Cuban models where data in English/French is less accessible.*
 
     `,
   },
   {
     id: "sante-capitalisme",
-    title: "À qui profite la maladie ? Comment le capitalisme casse la santé — et comment on la répare",
-    excerpt: "28,6 semaines d'attente. 23 746 morts sur les listes. 428 676 Québécois·es parti·e·s des urgences sans soins. Le système de santé n'est pas brisé parce qu'il est public — il est brisé parce qu'on l'a affamé pour le privatiser.",
+    title: "À qui profite la maladie ? Comment le capitalisme casse la santé - et comment on la répare",
+    excerpt: "28,6 semaines d'attente. 23 746 morts sur les listes. 428 676 Québécois·es parti·e·s des urgences sans soins. Le système de santé n'est pas brisé parce qu'il est public - il est brisé parce qu'on l'a affamé pour le privatiser.",
     date: "2026-09-04",
     category: "Santé",
     slug: "capitalisme-sante-systeme-medical",
@@ -1357,13 +1357,13 @@ En 1962, les médecins de la Saskatchewan ont fait la grève.
 
 Leur revendication ? Ne pas être payés par l'État.
 
-Ils manifestaient *contre* le premier système d'assurance-maladie universel en Amérique du Nord, lancé le 1er juillet 1962 par le gouvernement CCF de Tommy Douglas — un pasteur baptiste socialiste qui allait être élu « plus grand Canadien de l'histoire » 42 ans plus tard. Les docteurs brandissaient des pancartes : « La médecine socialiste, c'est la fin de la liberté. »
+Ils manifestaient *contre* le premier système d'assurance-maladie universel en Amérique du Nord, lancé le 1er juillet 1962 par le gouvernement CCF de Tommy Douglas - un pasteur baptiste socialiste qui allait être élu « plus grand Canadien de l'histoire » 42 ans plus tard. Les docteurs brandissaient des pancartes : « La médecine socialiste, c'est la fin de la liberté. »
 
-**60 ans plus tard**, le Canada dépense **30 % de moins par habitant** que les États-Unis pour des résultats de santé **meilleurs sur presque tous les indicateurs**. L'espérance de vie canadienne dépasse l'américaine de **3,5 ans**. La mortalité évitable est **40 % plus basse**. Et personne — personne — ne fait faillite parce qu'il a eu un cancer.
+**60 ans plus tard**, le Canada dépense **30 % de moins par habitant** que les États-Unis pour des résultats de santé **meilleurs sur presque tous les indicateurs**. L'espérance de vie canadienne dépasse l'américaine de **3,5 ans**. La mortalité évitable est **40 % plus basse**. Et personne - personne - ne fait faillite parce qu'il a eu un cancer.
 
 Pourtant, le système est en crise. Et les mêmes voix qui criaient au « socialisme » en 1962 crient aujourd'hui à la « privatisation nécessaire ».
 
-**Ce texte n'est pas un éloge du statu quo.** Le système de santé canadien est cassé — 28,6 semaines d'attente médiane, 23 746 patients morts sur des listes d'attente en 2024-2025, 428 676 Québécois·es parti·e·s des urgences sans avoir vu un médecin. Mais la question n'est pas « public ou privé » — c'est **« à qui profite la maladie ? »**
+**Ce texte n'est pas un éloge du statu quo.** Le système de santé canadien est cassé - 28,6 semaines d'attente médiane, 23 746 patients morts sur des listes d'attente en 2024-2025, 428 676 Québécois·es parti·e·s des urgences sans avoir vu un médecin. Mais la question n'est pas « public ou privé » - c'est **« à qui profite la maladie ? »**
 
 ---
 
@@ -1382,7 +1382,7 @@ Le Canada venait d'inventer un truc que même les Américains rêveraient d'avoi
 
 **2020. COVID-19.** Le système, déjà exsangue après 30 ans de coupes, prend le choc de plein fouet. Les infirmières quittent en masse (burnout, salaires gelés, conditions de travail intenables). Les listes d'attente explosent. Et comme par hasard, les mêmes qui ont voté les coupes depuis 30 ans se mettent à dire : « Vous voyez ? Le public ne fonctionne pas. Il faut privatiser. »
 
-**C'est l'équivalent de crever les pneus d'une ambulance, puis de dire que le problème, c'est que les ambulances sont lentes.** C'est une stratégie qui a un nom : **starve the beast** — affamer la bête publique, puis pointer du doigt son cadavre en disant « vous voyez, l'État ne marche pas ».
+**C'est l'équivalent de crever les pneus d'une ambulance, puis de dire que le problème, c'est que les ambulances sont lentes.** C'est une stratégie qui a un nom : **starve the beast** - affamer la bête publique, puis pointer du doigt son cadavre en disant « vous voyez, l'État ne marche pas ».
 
 > **Le système de santé canadien n'est pas en crise parce qu'il est public. Il est en crise parce qu'on a passé 30 ans à le sous-financer pour « prouver » qu'il fallait le privatiser.**
 
@@ -1395,14 +1395,14 @@ Avant de débunker les mythes, regardons l'ampleur du carnage :
 
 | Indicateur | Donnée | Source |
 |---|---|---|
-| Attente médiane (référence → traitement) | **28,6 semaines** — 208 % de plus qu'en 1993 (9,3 semaines) | Institut Fraser 2025 |
+| Attente médiane (référence → traitement) | **28,6 semaines** - 208 % de plus qu'en 1993 (9,3 semaines) | Institut Fraser 2025 |
 | Patients morts sur liste d'attente | **23 746** en 2024-2025 (chiffre *incomplet*) | SecondStreet.org |
 | Québécois·es parti·e·s des urgences sans soins | **428 676** (11,6 % des visites) en 2024 | CBC / Radio-Canada |
 | Écart d'espérance de vie Montréal (riches vs pauvres) | **10 ans** entre quartiers | Santé publique Montréal |
 | Médecins québécois passés au privé | **Nombre record** en 2024 | Montreal Gazette |
 | Coût admin santé aux États-Unis vs Canada | **34,2 % vs 17 %** des dépenses | Annals of Internal Medicine |
 
-**28,6 semaines.** C'est plus de six mois. Si vous vous blessez aujourd'hui, vous verrez un spécialiste à peu près en même temps que vous terminerez votre prochain binge-watch de *Breaking Bad* — deux fois. Pendant ce temps, votre état s'aggrave, votre douleur chronique devient une invalidité, votre anxiété devient une dépression.
+**28,6 semaines.** C'est plus de six mois. Si vous vous blessez aujourd'hui, vous verrez un spécialiste à peu près en même temps que vous terminerez votre prochain binge-watch de *Breaking Bad* - deux fois. Pendant ce temps, votre état s'aggrave, votre douleur chronique devient une invalidité, votre anxiété devient une dépression.
 
 **23 746 morts.** C'est l'équivalent de la population entière de Saint-Eustache qui disparaît chaque année, assise dans un salon à attendre un appel qui n'est jamais venu. Et ce chiffre est *sous-estimé* : il exclut l'Alberta, une partie du Manitoba, et les régions qui n'ont pas suivi leurs listes d'attente.
 
@@ -1419,11 +1419,11 @@ Avant de débunker les mythes, regardons l'ampleur du carnage :
 
 C'est le mythe fondateur. Et il est **démontable en un seul chiffre : 34,2 % contre 17 %.**
 
-Aux États-Unis — le système de santé le plus privé du monde développé — **34,2 % des dépenses de santé partent en administration** : facturation, marketing, refus de remboursement, paperasse d'assurance, primes de PDG. Au Canada, avec son système à payeur unique, ce taux est de **17 %** (Annals of Internal Medicine, 2020).
+Aux États-Unis - le système de santé le plus privé du monde développé - **34,2 % des dépenses de santé partent en administration** : facturation, marketing, refus de remboursement, paperasse d'assurance, primes de PDG. Au Canada, avec son système à payeur unique, ce taux est de **17 %** (Annals of Internal Medicine, 2020).
 
 **Concrètement :** pour chaque dollar dépensé en santé aux États-Unis, 34 cents partent en bureaucratie privée. Le système de santé américain emploie plus de gens pour **refuser des soins** que pour **en donner**.
 
-Et le résultat ? Les États-Unis dépensent **2,5 fois plus par habitant** que la moyenne de l'OCDE (12 555 $ vs ~5 000 $), pour une espérance de vie de **78,4 ans** — **2,7 ans SOUS la moyenne de l'OCDE** (OECD Health at a Glance 2025). La mortalité évitable est de 217 pour 100 000 aux États-Unis contre 145 en moyenne OCDE.
+Et le résultat ? Les États-Unis dépensent **2,5 fois plus par habitant** que la moyenne de l'OCDE (12 555 $ vs ~5 000 $), pour une espérance de vie de **78,4 ans** - **2,7 ans SOUS la moyenne de l'OCDE** (OECD Health at a Glance 2025). La mortalité évitable est de 217 pour 100 000 aux États-Unis contre 145 en moyenne OCDE.
 
 > **Le « marché » de la santé est le seul marché au monde où plus on dépense, moins on obtient. C'est un Death Star : coût faramineux, résultats décevants, et une bureaucratie massive pour justifier son existence.**
 
@@ -1441,13 +1441,13 @@ C'est *Star Wars* à l'envers : le privé construit l'Étoile de la Mort (coût 
 
 Ce mythe est l'un des plus dangereux parce qu'il sonne *presque* raisonnable. Il est aussi **empiriquement faux**.
 
-L'introduction d'un système privé parallèle **ne réduit pas les délais d'attente dans le système public**. Elle les **allonge**. Pourquoi ? Parce que le privé ne crée pas de nouveaux médecins par magie — il **aspire les mêmes médecins, infirmières et anesthésistes** du système public, qui était déjà en pénurie (CMA, 2024 ; PMC, 2006).
+L'introduction d'un système privé parallèle **ne réduit pas les délais d'attente dans le système public**. Elle les **allonge**. Pourquoi ? Parce que le privé ne crée pas de nouveaux médecins par magie - il **aspire les mêmes médecins, infirmières et anesthésistes** du système public, qui était déjà en pénurie (CMA, 2024 ; PMC, 2006).
 
 **Le privé n'ajoute pas des ressources au système. Il se branche en parasite sur le bassin de main-d'œuvre du public.**
 
 Résultat documenté au Québec : des médecins passent au privé, facturent 200 $ la visite (non-couverte par la RAMQ), et pendant ce temps-là, leurs anciens patients du public attendent *encore plus longtemps* parce qu'il y a *encore moins de médecins* disponibles. En 2024, un nombre record de médecins québécois ont abandonné le public pour le privé (Montreal Gazette, 2024).
 
-Ironie suprême : la proposition du gouvernement du Québec de transférer les patients qui attendent depuis >1 an vers des cliniques privées à but lucratif a été accompagnée de l'aveu explicite que **cela coûterait PLUS cher aux contribuables** (Montreal Gazette, 2024). On privatise les profits, on socialise les coûts — le beurre, l'argent du beurre, et la crémière.
+Ironie suprême : la proposition du gouvernement du Québec de transférer les patients qui attendent depuis >1 an vers des cliniques privées à but lucratif a été accompagnée de l'aveu explicite que **cela coûterait PLUS cher aux contribuables** (Montreal Gazette, 2024). On privatise les profits, on socialise les coûts - le beurre, l'argent du beurre, et la crémière.
 
 > **Le privé en santé, c'est comme un canot de sauvetage qui vient « aider » un navire en détresse en embarquant d'abord les premiers ministres et les PDG, puis en recrutant les marins du navire public pour ramer.**
 
@@ -1456,24 +1456,24 @@ Ironie suprême : la proposition du gouvernement du Québec de transférer les p
 ## Mythe 3 : « On n'a pas les moyens d'un système entièrement public »
 
 ### Ce qu'on nous dit
-> « Le système public est un gouffre budgétaire. Regardez le déficit — on n'a tout simplement pas l'argent pour financer la santé publique correctement. »
+> « Le système public est un gouffre budgétaire. Regardez le déficit - on n'a tout simplement pas l'argent pour financer la santé publique correctement. »
 
 ### La réalité
 
-**Le Canada dépense moins pour sa santé que presque tous les pays comparables.** En 2023, les dépenses totales de santé représentaient **12,2 % du PIB** — en dessous de la France (12,4 %), de l'Allemagne (12,9 %), des Pays-Bas (11,2 %)... et très loin des États-Unis (17,3 %). (OCDE, 2024)
+**Le Canada dépense moins pour sa santé que presque tous les pays comparables.** En 2023, les dépenses totales de santé représentaient **12,2 % du PIB** - en dessous de la France (12,4 %), de l'Allemagne (12,9 %), des Pays-Bas (11,2 %)... et très loin des États-Unis (17,3 %). (OCDE, 2024)
 
 Et si on parle du Québec spécifiquement : le budget santé 2024-2025 est de **~60 G*, soit environ **38 % du budget provincial**. C'est beaucoup ? Oui. Mais c'est aussi le prix d'une population en santé.
 
-La question n'est pas « a-t-on les moyens ? » — c'est **« où va l'argent ? »** Actuellement, une part croissante va aux agences de placement privées qui louent des infirmières à l'hôpital public à 200 $ l'heure (3-4× le salaire normal), aux cliniques privées qui facturent la RAMQ pour des chirurgies simples, et aux firmes de consultants (McKinsey, Deloitte) payées pour « optimiser » le système. **On privatise la prestation tout en gardant le financement public — la pire combinaison possible.**
+La question n'est pas « a-t-on les moyens ? » - c'est **« où va l'argent ? »** Actuellement, une part croissante va aux agences de placement privées qui louent des infirmières à l'hôpital public à 200 $ l'heure (3-4× le salaire normal), aux cliniques privées qui facturent la RAMQ pour des chirurgies simples, et aux firmes de consultants (McKinsey, Deloitte) payées pour « optimiser » le système. **On privatise la prestation tout en gardant le financement public - la pire combinaison possible.**
 
 Et si vous pensez que c'est déjà le pire, attendez de voir Taïwan. L'île de 23 millions d'habitants gère un système de santé à payeur unique (National Health Insurance) depuis 1995, avec **moins de 7 % du PIB**. Résultat : couverture universelle, carte à puce unique qui contient tout le dossier médical, et une **satisfaction publique de 85 %** (Commonwealth Fund, 2024).
 
-> **Quand Taïwan peut couvrir tout le monde pour 7 % du PIB, la question n'est pas « a-t-on les moyens du public ? » — c'est « combien d'intermédiaires parasites on tolère avant de dire stop ? »**
+> **Quand Taïwan peut couvrir tout le monde pour 7 % du PIB, la question n'est pas « a-t-on les moyens du public ? » - c'est « combien d'intermédiaires parasites on tolère avant de dire stop ? »**
 
 
 ---
 
-## Mythe 4 : « Les listes d'attente sont inévitables — tous les systèmes publics en ont »
+## Mythe 4 : « Les listes d'attente sont inévitables - tous les systèmes publics en ont »
 
 ### Ce qu'on nous dit
 > « Les listes d'attente, c'est le prix à payer pour un système universel. Même le NHS au Royaume-Uni a des listes d'attente monstres. On ne peut pas tout avoir. »
@@ -1482,7 +1482,7 @@ Et si vous pensez que c'est déjà le pire, attendez de voir Taïwan. L'île de 
 
 Les listes d'attente ne sont pas une loi de la nature. Ce sont le **résultat direct de décisions budgétaires**.
 
-Regardons les données du *Commonwealth Fund Mirror Mirror 2024* — le classement le plus respecté des systèmes de santé :
+Regardons les données du *Commonwealth Fund Mirror Mirror 2024* - le classement le plus respecté des systèmes de santé :
 
 | Rang | Pays | Accès aux soins | Résultats |
 |---|---|---|---|
@@ -1492,9 +1492,9 @@ Regardons les données du *Commonwealth Fund Mirror Mirror 2024* — le classeme
 | ... | ... | ... | ... |
 | 10 | États-Unis | Dernier | Dernier |
 
-Le Canada, qui n'apparaît pas dans le top 3, souffre spécifiquement d'un **sous-financement chronique des soins primaires et de la prévention** — pas d'un excès de public.
+Le Canada, qui n'apparaît pas dans le top 3, souffre spécifiquement d'un **sous-financement chronique des soins primaires et de la prévention** - pas d'un excès de public.
 
-L'Australie a un système mixte public-privé — mais avec une **couverture universelle obligatoire**. Les Pays-Bas ont un système d'assurance privée obligatoire — mais **strictement régulé et sans but lucratif**. Le Royaume-Uni a un NHS 100 % public qui, malgré 15 ans de coupes conservatrices, reste dans le top 3 mondial.
+L'Australie a un système mixte public-privé - mais avec une **couverture universelle obligatoire**. Les Pays-Bas ont un système d'assurance privée obligatoire - mais **strictement régulé et sans but lucratif**. Le Royaume-Uni a un NHS 100 % public qui, malgré 15 ans de coupes conservatrices, reste dans le top 3 mondial.
 
 **Le point commun des systèmes performants n'est pas la propriété privée ou publique. C'est l'absence d'obstacles financiers aux soins et un investissement soutenu dans la prévention.**
 
@@ -1516,15 +1516,15 @@ Ce mythe a un nom, un chiffre, et un pays qui l'a inventé : **le numerus clausu
 
 *(Petite note : l'expression que vous cherchez est bien « numerus clausus », du latin « nombre fermé ». C'est le système qui a plafonné le nombre de places en première année de médecine en France pendant plus de 50 ans.)*
 
-**Instauré en 1971**, le numerus clausus limitait le nombre d'étudiants admis en médecine — officiellement pour « contrôler les dépenses », officieusement pour préserver le statut et les revenus de la profession. Résultat : la France a formé **trop peu de médecins pendant 50 ans**, créant des « déserts médicaux » où des millions de personnes n'ont aucun médecin de famille à moins de 30 minutes de route.
+**Instauré en 1971**, le numerus clausus limitait le nombre d'étudiants admis en médecine - officiellement pour « contrôler les dépenses », officieusement pour préserver le statut et les revenus de la profession. Résultat : la France a formé **trop peu de médecins pendant 50 ans**, créant des « déserts médicaux » où des millions de personnes n'ont aucun médecin de famille à moins de 30 minutes de route.
 
-La France compte aujourd'hui **241 255 médecins** (357,9 pour 100 000 habitants) — un chiffre correct en moyenne, mais avec des inégalités territoriales criantes. Le numerus clausus n'a été remplacé par le « numerus apertus » qu'en 2019... et n'est **complètement démantelé que depuis juin 2025** (Loi Neuder).
+La France compte aujourd'hui **241 255 médecins** (357,9 pour 100 000 habitants) - un chiffre correct en moyenne, mais avec des inégalités territoriales criantes. Le numerus clausus n'a été remplacé par le « numerus apertus » qu'en 2019... et n'est **complètement démantelé que depuis juin 2025** (Loi Neuder).
 
 **50 ans de retard.** Une génération entière de médecins qui n'ont jamais existé.
 
 Au Québec, le même mécanisme existe : les quotas d'admission en médecine sont fixés par le gouvernement, et ils ont été **gelés ou réduits** pendant des décennies. Le nombre de places en médecine familiale n'a pas suivi la croissance démographique. Et pendant ce temps, on nous dit que « c'est la démographie ».
 
-**La démographie, c'est un facteur. Mais un plafond administratif volontaire sur la formation des médecins, ce n'est pas de la démographie — c'est de la politique.**
+**La démographie, c'est un facteur. Mais un plafond administratif volontaire sur la formation des médecins, ce n'est pas de la démographie - c'est de la politique.**
 
 > **On ne peut pas se plaindre de la pénurie d'eau tout en fermant volontairement les robinets depuis 50 ans. Le numerus clausus, c'est le robinet fermé qu'on accuse ensuite de ne pas couler.**
 
@@ -1534,19 +1534,19 @@ Au Québec, le même mécanisme existe : les quotas d'admission en médecine son
 ## Mythe 6 : « Le système de santé le plus cher doit être le meilleur »
 
 ### Ce qu'on nous dit
-> « Les États-Unis ont la meilleure médecine du monde — c'est pour ça qu'elle coûte cher. Les gens viennent du monde entier se faire soigner là-bas. »
+> « Les États-Unis ont la meilleure médecine du monde - c'est pour ça qu'elle coûte cher. Les gens viennent du monde entier se faire soigner là-bas. »
 
 ### La réalité
 
 Ah oui, le « tourisme médical » comme argument. Puisqu'on parle de tourisme : **les Américains vont se faire soigner à Cuba.** Oui, Cuba.
 
-Cuba dépense **558 $ par habitant** en santé — soit **1/15e du budget américain** — et obtient des résultats comparables ou supérieurs sur les indicateurs de santé de base (espérance de vie, mortalité infantile, couverture vaccinale). Pas à cause d'une technologie supérieure — parce que le système cubain investit massivement dans **les soins primaires et la prévention**, avec un médecin de famille par quartier qui *connaît* ses patients.
+Cuba dépense **558 $ par habitant** en santé - soit **1/15e du budget américain** - et obtient des résultats comparables ou supérieurs sur les indicateurs de santé de base (espérance de vie, mortalité infantile, couverture vaccinale). Pas à cause d'une technologie supérieure - parce que le système cubain investit massivement dans **les soins primaires et la prévention**, avec un médecin de famille par quartier qui *connaît* ses patients.
 
-Et les vrais touristes médicaux ? Ils ne vont pas aux États-Unis pour le système. Ils vont à la Mayo Clinic, à Cleveland, à Johns Hopkins — **des îlots d'excellence dans un océan de médiocrité administrative.** Le touriste médical saoudien qui paie 500 000 $ pour une chirurgie cardiaque ne compense pas les 500 000 Américains qui font faillite chaque année à cause de factures médicales.
+Et les vrais touristes médicaux ? Ils ne vont pas aux États-Unis pour le système. Ils vont à la Mayo Clinic, à Cleveland, à Johns Hopkins - **des îlots d'excellence dans un océan de médiocrité administrative.** Le touriste médical saoudien qui paie 500 000 $ pour une chirurgie cardiaque ne compense pas les 500 000 Américains qui font faillite chaque année à cause de factures médicales.
 
 Le coût américain est gonflé par :
 - L'administration (34,2 % comme on l'a vu)
-- Les intermédiaires : assureurs, PBMs (Pharmacy Benefit Managers) qui négocient les prix des médicaments au nom des assureurs mais se servent au passage — la FTC les a poursuivis en septembre 2024 pour avoir *artificiellement gonflé le prix de l'insuline* pour maximiser leurs profits
+- Les intermédiaires : assureurs, PBMs (Pharmacy Benefit Managers) qui négocient les prix des médicaments au nom des assureurs mais se servent au passage - la FTC les a poursuivis en septembre 2024 pour avoir *artificiellement gonflé le prix de l'insuline* pour maximiser leurs profits
 - Le marketing pharmaceutique : les laboratoires américains dépensent plus en publicité qu'en R&D
 - Les prix : l'insuline qui coûte 10 $ à produire se vend 300 $ aux États-Unis. Même médicament. Même usine. Ailleurs, elle est plafonnée.
 
@@ -1565,13 +1565,13 @@ Ce mythe est le verrou idéologique ultime. C'est celui qui fait qu'on peut rega
 
 **1. La « médecine socialiste » a sauvé des millions de vies.** Le NHS britannique, crée en 1948 par un gouvernement travailliste, a réduit la mortalité infantile de 50 % en 10 ans. L'assurance-maladie canadienne a éliminé la faillite médicale. Le système cubain a les mêmes résultats que les États-Unis pour 1/15e du coût.
 
-**2. Le capitalisme n'a pas « sorti des millions de gens de la pauvreté » — la redistribution et la régulation l'ont fait.** L'État-providence d'après-guerre (sécurité sociale, santé publique, éducation gratuite) est ce qui a sorti les classes populaires occidentales de la misère — et c'était explicitement un compromis entre capitalisme et socialisme inspiré par la peur que la classe ouvrière ne vote communiste.
+**2. Le capitalisme n'a pas « sorti des millions de gens de la pauvreté » - la redistribution et la régulation l'ont fait.** L'État-providence d'après-guerre (sécurité sociale, santé publique, éducation gratuite) est ce qui a sorti les classes populaires occidentales de la misère - et c'était explicitement un compromis entre capitalisme et socialisme inspiré par la peur que la classe ouvrière ne vote communiste.
 
-**3. Le problème n'est pas « santé publique vs santé privée » — c'est « santé comme droit vs santé comme marchandise ».** L'Australie, les Pays-Bas, l'Allemagne, Taïwan, le Japon — tous ces pays ont des systèmes hybrides qui fonctionnent. Leur point commun n'est pas le mode de propriété. C'est l'universalité de la couverture et l'absence d'obstacles financiers.
+**3. Le problème n'est pas « santé publique vs santé privée » - c'est « santé comme droit vs santé comme marchandise ».** L'Australie, les Pays-Bas, l'Allemagne, Taïwan, le Japon - tous ces pays ont des systèmes hybrides qui fonctionnent. Leur point commun n'est pas le mode de propriété. C'est l'universalité de la couverture et l'absence d'obstacles financiers.
 
-**4. La souffrance est profitable.** Dans *Fullmetal Alchemist*, l'antagoniste Father crée un cercle de transmutation géant pour siphonner des millions d'âmes — parce que la souffrance humaine est le carburant de son ascension. L'industrie de la santé privée fonctionne sur le même principe : plus les gens sont malades longtemps, plus ils génèrent de profits. La prévention est un mauvais investissement pour un actionnaire. Une maladie chronique bien gérée, c'est une rente à vie.
+**4. La souffrance est profitable.** Dans *Fullmetal Alchemist*, l'antagoniste Father crée un cercle de transmutation géant pour siphonner des millions d'âmes - parce que la souffrance humaine est le carburant de son ascension. L'industrie de la santé privée fonctionne sur le même principe : plus les gens sont malades longtemps, plus ils génèrent de profits. La prévention est un mauvais investissement pour un actionnaire. Une maladie chronique bien gérée, c'est une rente à vie.
 
-**5. Le « marché » ne peut pas résoudre un problème où le consommateur n'a pas le choix.** Vous ne « magasinez » pas un chirurgien cardiaque quand vous avez une crise cardiaque. Vous ne comparez pas les prix des chimiothérapies sur Amazon. Le concept même de « consommateur de soins » est absurde — le patient n'est pas un client, c'est une personne qui a besoin d'aide, immédiatement, sans conditions.
+**5. Le « marché » ne peut pas résoudre un problème où le consommateur n'a pas le choix.** Vous ne « magasinez » pas un chirurgien cardiaque quand vous avez une crise cardiaque. Vous ne comparez pas les prix des chimiothérapies sur Amazon. Le concept même de « consommateur de soins » est absurde - le patient n'est pas un client, c'est une personne qui a besoin d'aide, immédiatement, sans conditions.
 
 > **Le socialisme en santé n'est pas une utopie. C'est le nom qu'on donne à l'idée que tu ne devrais pas avoir à faire un GoFundMe pour payer ta chimio. Et le fait que cette phrase soit politique est un arrêt de mort pour des milliers de personnes chaque année.**
 
@@ -1587,13 +1587,13 @@ Ce mythe est le verrou idéologique ultime. C'est celui qui fait qu'on peut rega
 
 ### La réalité
 
-Ce mythe est le crossover parfait entre xénophobie et privatisation — deux peurs instrumentalisées pour une seule conclusion : fermer les frontières et ouvrir le marché. Il est **triplement faux**.
+Ce mythe est le crossover parfait entre xénophobie et privatisation - deux peurs instrumentalisées pour une seule conclusion : fermer les frontières et ouvrir le marché. Il est **triplement faux**.
 
-**1. Les immigrants ne « profitent » pas du système — ils y accèdent à peine.**
+**1. Les immigrants ne « profitent » pas du système - ils y accèdent à peine.**
 
 Les migrants sans statut, les demandeurs d'asile, les travailleurs temporaires et leurs familles sont **largement exclus** de l'assurance-maladie canadienne. Chaque province gère son propre régime, et les critères d'éligibilité sont un labyrinthe : période d'attente de 3 mois pour les résidents permanents, couverture partielle ou inexistante pour les demandeurs d'asile, exclusion totale pour les personnes sans statut.
 
-Résultat documenté (BMC Health Services Research, 2023) : les immigrants non assurés **évitent les soins jusqu'à l'urgence vitale**. Ils se présentent aux urgences au stade avancé de maladies qui auraient été traitables en prévention — diabète gangrené, cancers métastatiques, infections septiques. **Ce n'est pas de l'abus. C'est de l'exclusion meurtrière.**
+Résultat documenté (BMC Health Services Research, 2023) : les immigrants non assurés **évitent les soins jusqu'à l'urgence vitale**. Ils se présentent aux urgences au stade avancé de maladies qui auraient été traitables en prévention - diabète gangrené, cancers métastatiques, infections septiques. **Ce n'est pas de l'abus. C'est de l'exclusion meurtrière.**
 
 **2. La peur de la déportation tue.**
 
@@ -1603,7 +1603,7 @@ Imaginez : vous avez une douleur thoracique. Vous savez qu'aller à l'hôpital p
 
 **3. Les immigrants sont le personnel soignant.**
 
-Environ **25 % des travailleurs de la santé au Canada** sont nés à l'étranger — infirmières, préposé·e·s aux bénéficiaires, aides-soignant·e·s, médecins formés à l'étranger (Statistique Canada, 2021). Sans eux, le système s'effondrerait *demain*. Ils nettoient les lits, changent les bassines, tiennent la main des mourants dans les CHSLD — et on les accuse de « surcharger » le système.
+Environ **25 % des travailleurs de la santé au Canada** sont nés à l'étranger - infirmières, préposé·e·s aux bénéficiaires, aides-soignant·e·s, médecins formés à l'étranger (Statistique Canada, 2021). Sans eux, le système s'effondrerait *demain*. Ils nettoient les lits, changent les bassines, tiennent la main des mourants dans les CHSLD - et on les accuse de « surcharger » le système.
 
 > **Le mythe de l'immigrant qui « profite » du système de santé est une inversion complète de la réalité : les immigrants font tourner le système qu'on les accuse de surcharger, pendant qu'on les exclut des soins qu'ils prodiguent aux autres.**
 
@@ -1611,11 +1611,11 @@ Environ **25 % des travailleurs de la santé au Canada** sont nés à l'étrange
 
 ### 1. Le sous-financement organisé
 
-Le Canada dépense **moins que la moyenne OCDE** pour la santé en pourcentage du PIB (12,2 % vs 12,9 %) — mais la vraie anomalie est la **répartition** : on finance bien les hôpitaux et les médecins spécialistes, mais **très mal** les soins primaires, la prévention, la santé mentale et le soutien à domicile. C'est le modèle « sauver les gens après qu'ils tombent, ne jamais les rattraper avant ».
+Le Canada dépense **moins que la moyenne OCDE** pour la santé en pourcentage du PIB (12,2 % vs 12,9 %) - mais la vraie anomalie est la **répartition** : on finance bien les hôpitaux et les médecins spécialistes, mais **très mal** les soins primaires, la prévention, la santé mentale et le soutien à domicile. C'est le modèle « sauver les gens après qu'ils tombent, ne jamais les rattraper avant ».
 
 ### 2. La financiarisation des soins
 
-Depuis les années 1990, des chaînes de cliniques privées, des fonds d'investissement et des REITs de santé entrent dans le système de santé canadien comme dans un marché. Des cliniques de chirurgie privées facturent la RAMQ tout en versant des dividendes à des actionnaires. Des agences de placement louent des infirmières à **200 $/heure** à l'hôpital public — alors que le même hôpital les paie 45 $/heure en interne. La différence ? Elle sort du système public et va aux actionnaires de l'agence.
+Depuis les années 1990, des chaînes de cliniques privées, des fonds d'investissement et des REITs de santé entrent dans le système de santé canadien comme dans un marché. Des cliniques de chirurgie privées facturent la RAMQ tout en versant des dividendes à des actionnaires. Des agences de placement louent des infirmières à **200 $/heure** à l'hôpital public - alors que le même hôpital les paie 45 $/heure en interne. La différence ? Elle sort du système public et va aux actionnaires de l'agence.
 
 ### 3. Le numerus clausus et le plafonnement de la formation
 
@@ -1623,17 +1623,17 @@ Comme expliqué, la France a plafonné la formation médicale pendant 50 ans, et
 
 ### 4. La dépendance au privé dans la chaîne d'approvisionnement
 
-Médicaments, équipements, logiciels, agences de placement : le système public dépend de fournisseurs privés qui fixent leurs prix. Quand un seul fabricant contrôle un médicament essentiel, il peut fixer le prix qu'il veut. Le Canada est le seul pays du G7 **sans organisme public d'approvisionnement pharmaceutique à grande échelle** — les prix sont négociés par province, ce qui affaiblit tout le monde.
+Médicaments, équipements, logiciels, agences de placement : le système public dépend de fournisseurs privés qui fixent leurs prix. Quand un seul fabricant contrôle un médicament essentiel, il peut fixer le prix qu'il veut. Le Canada est le seul pays du G7 **sans organisme public d'approvisionnement pharmaceutique à grande échelle** - les prix sont négociés par province, ce qui affaiblit tout le monde.
 
 ### 5. L'inégalité comme maladie
 
-Le gradient de santé à Montréal est brutal : **10 ans d'écart d'espérance de vie** entre quartiers riches et pauvres. Ce n'est pas la génétique — c'est le logement insalubre, la pollution industrielle, le stress chronique de la précarité, l'accès moindre à la nourriture saine. **Le système de santé ne peut pas réparer ce que le marché immobilier et le marché du travail brisent.**
+Le gradient de santé à Montréal est brutal : **10 ans d'écart d'espérance de vie** entre quartiers riches et pauvres. Ce n'est pas la génétique - c'est le logement insalubre, la pollution industrielle, le stress chronique de la précarité, l'accès moindre à la nourriture saine. **Le système de santé ne peut pas réparer ce que le marché immobilier et le marché du travail brisent.**
 
 ---
 
 ---
 
-## Comment le capitalisme fabrique la maladie — puis vend le remède
+## Comment le capitalisme fabrique la maladie - puis vend le remède
 
 C'est le mécanisme central, celui qui explique tout le reste. Le capitalisme en santé fonctionne sur un modèle économique qui serait considéré comme criminel dans n'importe quelle autre industrie : **créer la dépendance, en extraire la rente, et appeler ça de l'innovation.**
 
@@ -1641,23 +1641,23 @@ Décortiquons les cinq boucles.
 
 ---
 
-### Boucle 1 : Court terme — « Manger ou se soigner »
+### Boucle 1 : Court terme - « Manger ou se soigner »
 
 Le niveau le plus immédiat. Le plus brutal. Et le plus largement documenté.
 
 Au Canada, près de **1 personne sur 4** (22 %) a déclaré en 2024 avoir fractionné des pilules, sauté des doses ou abandonné une ordonnance **pour des raisons de coût** (sondage Léger pour la Fondation des maladies du cœur, 2024). Une pilule pour le cœur fractionnée, c'est un AVC évitable. Un antibiotique pas fini, c'est une résistance bactérienne. Une ordonnance jamais remplie, c'est une mort en différé.
 
-Aux États-Unis, l'absurdité atteint des proportions dystopiques : **100 millions d'Américains** ont une dette médicale — **220 milliards de dollars** au total. 14 millions doivent plus de 1 000 $. 3 millions doivent plus de 10 000 $ (KFF, 2024).
+Aux États-Unis, l'absurdité atteint des proportions dystopiques : **100 millions d'Américains** ont une dette médicale - **220 milliards de dollars** au total. 14 millions doivent plus de 1 000 $. 3 millions doivent plus de 10 000 $ (KFF, 2024).
 
-Les factures médicales restent la **première cause de faillite personnelle** aux États-Unis. Et pour celles et ceux qui ne font pas faillite, la solution, c'est le **GoFundMe** — plus de 200 000 campagnes de financement médical par an. Des gens qui mendient leur chimio sur Internet.
+Les factures médicales restent la **première cause de faillite personnelle** aux États-Unis. Et pour celles et ceux qui ne font pas faillite, la solution, c'est le **GoFundMe** - plus de 200 000 campagnes de financement médical par an. Des gens qui mendient leur chimio sur Internet.
 
 > **Imaginez une société où votre survie dépend de votre capacité à écrire un texte assez déchirant pour convaincre des inconnus de vous envoyer 5 $. Ce n'est pas une dystopie. C'est les États-Unis en 2026.**
 
-Et le Canada ne suit pas très loin derrière : environ **20 % des Canadiens** n'ont pas de couverture adéquate pour leurs médicaments sur ordonnance. On ne fait pas (encore) faillite à cause d'une chirurgie — mais on saute des doses d'insuline. Ce qui revient au même, juste plus lentement.
+Et le Canada ne suit pas très loin derrière : environ **20 % des Canadiens** n'ont pas de couverture adéquate pour leurs médicaments sur ordonnance. On ne fait pas (encore) faillite à cause d'une chirurgie - mais on saute des doses d'insuline. Ce qui revient au même, juste plus lentement.
 
 ---
 
-### Boucle 2 : Moyen terme — Éviter les soins, aggraver la maladie
+### Boucle 2 : Moyen terme - Éviter les soins, aggraver la maladie
 
 Si aller chez le médecin coûte 200 $, on y va pas. Si l'arrêt de travail pour un rendez-vous coûte une demi-journée de salaire, on y va pas. Si la liste d'attente est de 28 semaines, on abandonne.
 
@@ -1667,13 +1667,13 @@ Les conséquences à moyen terme sont **exponentielles** :
 - Une tension artérielle non diagnostiquée → AVC à 55 ans → invalidité permanente → perte d'emploi → perte de logement.
 - Un cancer dépisté tard parce qu'on n'avait pas de médecin de famille → métastases → chimiothérapie lourde → survie à 5 ans divisée par 3.
 
-**Chaque dollar non dépensé en prévention coûte 10 dollars en soins curatifs.** Et le système capitaliste adore ça — parce que les soins curatifs, c'est là que les marges sont les plus élevées. La prévention, c'est gratuit. La chirurgie cardiaque, c'est 50 000 $.
+**Chaque dollar non dépensé en prévention coûte 10 dollars en soins curatifs.** Et le système capitaliste adore ça - parce que les soins curatifs, c'est là que les marges sont les plus élevées. La prévention, c'est gratuit. La chirurgie cardiaque, c'est 50 000 $.
 
-> **Le système n'est pas inefficace. Il est parfaitement optimisé — pour extraire le maximum de profit de chaque maladie non prévenue.**
+> **Le système n'est pas inefficace. Il est parfaitement optimisé - pour extraire le maximum de profit de chaque maladie non prévenue.**
 
 ---
 
-### Boucle 3 : Long terme — La santé liée à l'emploi, ou l'art de vous tenir par le portefeuille
+### Boucle 3 : Long terme - La santé liée à l'emploi, ou l'art de vous tenir par le portefeuille
 
 C'est peut-être l'absurdité la plus normalisée du capitalisme : **votre accès aux soins dépend de votre employeur.**
 
@@ -1691,13 +1691,13 @@ Le Canada n'a pas ce problème pour les soins de base (merci Tommy Douglas), mai
 
 Voici comment le secteur privé « innove » en santé :
 
-**Étape 1 : Créer le problème.** L'industrie alimentaire (sucre, aliments transformés, marketing ciblé vers les enfants) fabrique une épidémie d'obésité et de diabète de type 2. Aux États-Unis, **42 % des adultes** sont obèses. Pas par manque de volonté — parce que le sirop de maïs est subventionné et moins cher que les légumes frais.
+**Étape 1 : Créer le problème.** L'industrie alimentaire (sucre, aliments transformés, marketing ciblé vers les enfants) fabrique une épidémie d'obésité et de diabète de type 2. Aux États-Unis, **42 % des adultes** sont obèses. Pas par manque de volonté - parce que le sirop de maïs est subventionné et moins cher que les légumes frais.
 
-**Étape 2 : Vendre la solution à prix d'or.** Novo Nordisk et Eli Lilly vendent l'Ozempic et le Wegovy — des médicaments anti-obésité — pour **900 $ à 1 400 $ par mois**. Coût de production estimé : **5 $ par mois** (étude BMJ, 2024). Marge : plusieurs milliers de pourcents.
+**Étape 2 : Vendre la solution à prix d'or.** Novo Nordisk et Eli Lilly vendent l'Ozempic et le Wegovy - des médicaments anti-obésité - pour **900 $ à 1 400 $ par mois**. Coût de production estimé : **5 $ par mois** (étude BMJ, 2024). Marge : plusieurs milliers de pourcents.
 
 **Étape 3 : Breveter pour empêcher la concurrence.** Les brevets pharmaceutiques durent 20 ans. Pendant ce temps, personne ne peut fabriquer de générique. Le médicament qui coûte 5 $ à produire est vendu 100× ou 200× son prix. Quand le brevet expire, on modifie une molécule inerte et on rebrevète pour 20 ans.
 
-**Étape 4 : Acheter les régulateurs.** Aux États-Unis, l'industrie pharmaceutique dépense **~300 millions $ par an** en lobbying fédéral — plus que n'importe quel autre secteur (OpenSecrets, 2024). Le résultat : Medicare n'a pas le droit de négocier les prix des médicaments (jusqu'à la réforme limitée de 2022). L'insuline, inventée en 1921 par des chercheurs canadiens qui ont cédé le brevet pour 1 $ pour que tout le monde y ait accès, se vend aujourd'hui 300 $ le flacon.
+**Étape 4 : Acheter les régulateurs.** Aux États-Unis, l'industrie pharmaceutique dépense **~300 millions $ par an** en lobbying fédéral - plus que n'importe quel autre secteur (OpenSecrets, 2024). Le résultat : Medicare n'a pas le droit de négocier les prix des médicaments (jusqu'à la réforme limitée de 2022). L'insuline, inventée en 1921 par des chercheurs canadiens qui ont cédé le brevet pour 1 $ pour que tout le monde y ait accès, se vend aujourd'hui 300 $ le flacon.
 
 **Étape 5 : Quand les gens meurent quand même, les blâmer.** « C'est un problème de compliance du patient. » « Les gens ne prennent pas leurs médicaments. » « L'obésité est un choix de vie. »
 
@@ -1722,19 +1722,19 @@ Exemples concrets :
 
 ### Le cercle vicieux : la mort comme produit dérivé
 
-Si on file la métaphore : le capitalisme de la santé, c'est un **train fantôme**. On vous fait peur (crise cardiaque potentielle), on vous vend des billets pour chaque wagon (consultation, test, ordonnance, chirurgie, médicament à vie), et à la sortie, vous êtes soit guéri (mauvais client), soit malade chronique (client fidèle), soit mort (plus client du tout — mais d'autres attendent dans la file).
+Si on file la métaphore : le capitalisme de la santé, c'est un **train fantôme**. On vous fait peur (crise cardiaque potentielle), on vous vend des billets pour chaque wagon (consultation, test, ordonnance, chirurgie, médicament à vie), et à la sortie, vous êtes soit guéri (mauvais client), soit malade chronique (client fidèle), soit mort (plus client du tout - mais d'autres attendent dans la file).
 
-Le « sweet spot » — le point idéal — c'est la **maladie chronique stable**. Un diabète bien géré, une hypertension contrôlée, une dépression maintenue à flot. Assez malade pour consommer des soins toute sa vie, mais pas assez pour mourir et arrêter de payer. Chaque patient chronique, c'est un **abonnement mensuel** de 500 $ à 2 000 $ de médicaments, pour toujours.
+Le « sweet spot » - le point idéal - c'est la **maladie chronique stable**. Un diabète bien géré, une hypertension contrôlée, une dépression maintenue à flot. Assez malade pour consommer des soins toute sa vie, mais pas assez pour mourir et arrêter de payer. Chaque patient chronique, c'est un **abonnement mensuel** de 500 $ à 2 000 $ de médicaments, pour toujours.
 
 > **Dans un système capitaliste, votre guérison complète est une perte de revenu. Votre mort prématurée est une perte de client. Votre maladie chronique stable, c'est le produit parfait.**
 
-Et ce système se défend tout seul. L'industrie du tabac a caché les dangers de la cigarette pendant 40 ans. L'industrie du sucre a financé des études pour blâmer le gras. Les opioïdes (OxyContin, Purdue Pharma) ont créé une épidémie de dépendance en mentant aux médecins — **500 000 morts aux États-Unis en 20 ans**. Et à chaque fois, la même entreprise ou sa descendante vend le traitement de la maladie qu'elle a créée.
+Et ce système se défend tout seul. L'industrie du tabac a caché les dangers de la cigarette pendant 40 ans. L'industrie du sucre a financé des études pour blâmer le gras. Les opioïdes (OxyContin, Purdue Pharma) ont créé une épidémie de dépendance en mentant aux médecins - **500 000 morts aux États-Unis en 20 ans**. Et à chaque fois, la même entreprise ou sa descendante vend le traitement de la maladie qu'elle a créée.
 
 > **Ce n'est pas un bug. C'est le business model.**
 
 ---
 
-## Les conséquences à court, moyen et long terme — synthèse
+## Les conséquences à court, moyen et long terme - synthèse
 
 | Horizon | Mécanisme | Conséquence |
 |---|---|---|
@@ -1742,7 +1742,7 @@ Et ce système se défend tout seul. L'industrie du tabac a caché les dangers d
 | **Court terme** | Frein à consulter : 200 $ la visite au privé, 28 semaines d'attente au public | Maladies détectées trop tard, passage aux urgences en état critique |
 | **Moyen terme** (2-10 ans) | Aggravation par retard : pas de médecin de famille, pas de dépistage | Cancers métastatiques, maladies chroniques non gérées, invalidités permanentes évitables |
 | **Moyen terme** | Dette médicale et faillite personnelle | Perte de logement, divorce, dépression, suicide. La maladie rend pauvre, la pauvreté rend malade. |
-| **Long terme** (10-30 ans) | Santé liée à l'emploi : rester dans un job toxique pour les assurances | Stress chronique, épuisement, maladies professionnelles — nouvelle source de profits |
+| **Long terme** (10-30 ans) | Santé liée à l'emploi : rester dans un job toxique pour les assurances | Stress chronique, épuisement, maladies professionnelles - nouvelle source de profits |
 | **Long terme** | Sous-investissement en prévention : rentabilité des soins curatifs vs préventifs | La population entière est plus malade, l'espérance de vie en bonne santé recule |
 | **Structurel** | Lobbying pharmaceutique et capture réglementaire | Les lois protègent les brevets, pas les patients. Les prix ne baissent jamais. |
 | **Structurel** | Fabriquer le problème → breveter la solution → blâmer la victime | L'industrie alimentaire crée l'obésité, la pharma vend l'Ozempic, le gouvernement dit « mangez mieux » |
@@ -1755,14 +1755,14 @@ Et ce système se défend tout seul. L'industrie du tabac a caché les dangers d
 
 - Augmenter les admissions en médecine de 3 000 à **6 000 places/an** au Québec d'ici 2035
 - Créer des **bourses d'engagement** : scolarité gratuite en échange de 5 ans de service dans un CLSC ou une région
-- Programme de reconnaissance accélérée pour les médecins immigrés (les « super-numérus » — ironie de l'histoire, on a déjà l'oeil)
+- Programme de reconnaissance accélérée pour les médecins immigrés (les « super-numérus » - ironie de l'histoire, on a déjà l'oeil)
 - Obligation de service public : tout nouveau médecin doit exercer **5 ans dans le public** avant de pouvoir s'établir au privé (recommandation du Collège des médecins du Québec)
 
 ### 2. Suppression des intermédiaires parasites
 
 **Objectif :** éliminer les primes de profit dans la chaîne de soins.
 
-- **Interdire** les agences de placement privées à but lucratif pour les infirmières — embaucher directement à **60 $/heure** au lieu de 200 $/heure
+- **Interdire** les agences de placement privées à but lucratif pour les infirmières - embaucher directement à **60 $/heure** au lieu de 200 $/heure
 - Créer une **centrale d'approvisionnement public** pour les médicaments, avec la France, l'Allemagne et le Benelux (achat en commun = prix 40-60 % plus bas)
 - **Interdire** la publicité pharmaceutique directe au consommateur (comme en France et dans l'Union européenne)
 
@@ -1782,7 +1782,7 @@ Et ce système se défend tout seul. L'industrie du tabac a caché les dangers d
 - Fusionner les régimes publics et les assurances privées en **un seul régime public**
 - **Rembourser 100 %** des médicaments essentiels (liste de l'OMS)
 - Négocier les prix en **monopsone** : le Canada, avec ses 40 millions d'habitants, peut obtenir les mêmes prix que la France ou l'Australie s'il négocie en bloc
-- Le coût est estimé à **~15 G$/an** — financé par les cotisations existantes + taxes sur les profits des grandes pharmaceutiques
+- Le coût est estimé à **~15 G$/an** - financé par les cotisations existantes + taxes sur les profits des grandes pharmaceutiques
 
 ### 5. Soins à domicile et longue durée gratuits
 
@@ -1842,14 +1842,14 @@ En 1962, les médecins de la Saskatchewan ont fait la grève contre l'assurance-
 
 **La santé n'est pas un marché.** Ce n'est pas un produit, ce n'est pas un service, ce n'est pas une marchandise. C'est un droit. Et comme tout droit, il se conquiert par le rapport de force politique, pas par la bonne volonté des actionnaires.
 
-Le système canadien ne fait pas faillite parce qu'il est public. Il fait faillite parce qu'on l'a affamé pour le privatiser. **Et la solution n'est pas de privatiser davantage — c'est de financer, de former, de prévenir, et de démocratiser.**
+Le système canadien ne fait pas faillite parce qu'il est public. Il fait faillite parce qu'on l'a affamé pour le privatiser. **Et la solution n'est pas de privatiser davantage - c'est de financer, de former, de prévenir, et de démocratiser.**
 
 La santé publique est un échec ? Non. Elle est une promesse qu'on a cessé de tenir.
 
-La question n'est pas « combien coûte la santé publique ? » — c'est **« combien coûte la maladie au profit privé ? »**
+La question n'est pas « combien coûte la santé publique ? » - c'est **« combien coûte la maladie au profit privé ? »**
 
 > **« Nous nous réveillons chaque matin avec la conviction que tout ce qui est nécessaire pour que la santé devienne un droit, c'est que nous décidions collectivement qu'elle l'est. »**
-> — *Adapté de Tommy Douglas, le père de l'assurance-maladie canadienne*
+> - *Adapté de Tommy Douglas, le père de l'assurance-maladie canadienne*
 
 ---
 
@@ -1897,20 +1897,20 @@ La question n'est pas « combien coûte la santé publique ? » — c'est **« c
 
 ---
 
-*Dernière mise à jour : 4 septembre 2026. Document vivant — signalez-nous des données, études ou exemples pertinents.*
+*Dernière mise à jour : 4 septembre 2026. Document vivant - signalez-nous des données, études ou exemples pertinents.*
 
     `,    contentEn: `
 In 1962, Saskatchewan doctors went on strike.
 
 Their demand? Not to be paid by the State.
 
-They were protesting *against* the first universal health insurance system in North America, launched July 1, 1962, by Tommy Douglas's CCF government — a Baptist socialist preacher who would be voted "Greatest Canadian" 42 years later. The doctors waved signs: "Socialist medicine means the end of freedom."
+They were protesting *against* the first universal health insurance system in North America, launched July 1, 1962, by Tommy Douglas's CCF government - a Baptist socialist preacher who would be voted "Greatest Canadian" 42 years later. The doctors waved signs: "Socialist medicine means the end of freedom."
 
-**60 years later**, Canada spends **30% less per capita** than the United States for **better health outcomes on almost every indicator**. Canadian life expectancy exceeds America's by **3.5 years**. Avoidable mortality is **40% lower**. And nobody — nobody — goes bankrupt because they got cancer.
+**60 years later**, Canada spends **30% less per capita** than the United States for **better health outcomes on almost every indicator**. Canadian life expectancy exceeds America's by **3.5 years**. Avoidable mortality is **40% lower**. And nobody - nobody - goes bankrupt because they got cancer.
 
 Yet the system is in crisis. And the same voices that cried "socialism" in 1962 now cry "necessary privatization."
 
-**This is not a defense of the status quo.** Canada's health system is broken — 28.6 weeks median wait, 23,746 patients dead on waiting lists in 2024-2025, 428,676 Quebecers who left emergency rooms without seeing a doctor. But the question is not "public or private" — it's **"who profits from illness?"**
+**This is not a defense of the status quo.** Canada's health system is broken - 28.6 weeks median wait, 23,746 patients dead on waiting lists in 2024-2025, 428,676 Quebecers who left emergency rooms without seeing a doctor. But the question is not "public or private" - it's **"who profits from illness?"**
 
 ---
 
@@ -1929,7 +1929,7 @@ Canada had just invented something even Americans would dream of: **you go to th
 
 **2020. COVID-19.** The system, already exsanguinated after 30 years of cuts, takes the shock head-on. Nurses leave en masse (burnout, frozen wages, untenable conditions). Waitlists explode. And conveniently, the same people who voted for 30 years of cuts start saying: "See? The public system doesn't work. We must privatize."
 
-**This is the equivalent of slashing an ambulance's tires, then claiming the problem is that ambulances are slow.** It's a strategy with a name: **starve the beast** — starve the public beast, then point at its corpse saying "see, the State doesn't work."
+**This is the equivalent of slashing an ambulance's tires, then claiming the problem is that ambulances are slow.** It's a strategy with a name: **starve the beast** - starve the public beast, then point at its corpse saying "see, the State doesn't work."
 
 > **Canada's health system isn't in crisis because it's public. It's in crisis because we spent 30 years underfunding it to "prove" it needed privatizing.**
 
@@ -1942,14 +1942,14 @@ Before debunking the myths, let's look at the scale of the damage:
 
 | Indicator | Data | Source |
 |---|---|---|
-| Median wait (referral → treatment) | **28.6 weeks** — 208% more than 1993 (9.3 weeks) | Fraser Institute 2025 |
+| Median wait (referral → treatment) | **28.6 weeks** - 208% more than 1993 (9.3 weeks) | Fraser Institute 2025 |
 | Patients dead on waiting lists | **23,746** in 2024-2025 (*incomplete* figure) | SecondStreet.org |
 | Quebecers leaving ER without care | **428,676** (11.6% of visits) in 2024 | CBC / Radio-Canada |
 | Montreal life expectancy gap (rich vs poor) | **10 years** between neighborhoods | Montreal Public Health |
 | Quebec doctors moving to private practice | **Record numbers** in 2024 | Montreal Gazette |
 | US vs Canada admin costs | **34.2% vs 17%** of spending | Annals of Internal Medicine |
 
-**28.6 weeks.** That's over six months. If you get injured today, you'll see a specialist at roughly the same time you finish your next binge-watch of *Breaking Bad* — twice. Meanwhile, your condition worsens, your chronic pain becomes a disability, your anxiety becomes depression.
+**28.6 weeks.** That's over six months. If you get injured today, you'll see a specialist at roughly the same time you finish your next binge-watch of *Breaking Bad* - twice. Meanwhile, your condition worsens, your chronic pain becomes a disability, your anxiety becomes depression.
 
 **23,746 deaths.** That's the entire population of a mid-sized town vanishing each year, sitting in a living room waiting for a call that never comes. And this figure is *underestimated*: it excludes Alberta, part of Manitoba, and regions that don't track their waitlists.
 
@@ -1966,11 +1966,11 @@ Before debunking the myths, let's look at the scale of the damage:
 
 This is the founding myth. And it's **debunkable with a single number: 34.2% versus 17%.**
 
-In the United States — the most privatized healthcare system in the developed world — **34.2% of health spending goes to administration**: billing, marketing, claim denials, insurance paperwork, CEO bonuses. In Canada, with its single-payer system, that rate is **17%** (Annals of Internal Medicine, 2020).
+In the United States - the most privatized healthcare system in the developed world - **34.2% of health spending goes to administration**: billing, marketing, claim denials, insurance paperwork, CEO bonuses. In Canada, with its single-payer system, that rate is **17%** (Annals of Internal Medicine, 2020).
 
 **Concretely:** for every dollar spent on healthcare in the US, 34 cents go to private bureaucracy. The American healthcare system employs more people to **deny care** than to **provide it**.
 
-And the result? The US spends **2.5 times more per capita** than the OECD average (2,555 vs ~,000), for a life expectancy of **78.4 years** — **2.7 years BELOW the OECD average** (OECD Health at a Glance 2025). Avoidable mortality is 217 per 100,000 in the US versus 145 OECD average.
+And the result? The US spends **2.5 times more per capita** than the OECD average (2,555 vs ~,000), for a life expectancy of **78.4 years** - **2.7 years BELOW the OECD average** (OECD Health at a Glance 2025). Avoidable mortality is 217 per 100,000 in the US versus 145 OECD average.
 
 > **The healthcare "market" is the only market in the world where the more you spend, the less you get. It's a Death Star: astronomical cost, disappointing results, and a massive bureaucracy to justify its existence.**
 
@@ -1988,13 +1988,13 @@ It's *Star Wars* in reverse: the private sector builds the Death Star (astronomi
 
 This myth is one of the most dangerous because it sounds *almost* reasonable. It is also **empirically false**.
 
-Introducing a parallel private system **does not reduce wait times in the public system**. It **lengthens** them. Why? Because the private sector doesn't magically create new doctors — it **siphons the same doctors, nurses, and anesthesiologists** from the public system, which was already short-staffed (CMA, 2024; PMC, 2006).
+Introducing a parallel private system **does not reduce wait times in the public system**. It **lengthens** them. Why? Because the private sector doesn't magically create new doctors - it **siphons the same doctors, nurses, and anesthesiologists** from the public system, which was already short-staffed (CMA, 2024; PMC, 2006).
 
 **The private sector doesn't add resources to the system. It plugs in as a parasite on the public system's labor pool.**
 
 Documented outcome in Quebec: doctors move to private practice, charge 00 per visit (not covered by RAMQ), and meanwhile their former public patients wait *even longer* because there are *even fewer doctors* available. In 2024, a record number of Quebec doctors abandoned the public system for private practice (Montreal Gazette, 2024).
 
-Supreme irony: the Quebec government's proposal to shift patients waiting >1 year to for-profit private clinics came with the explicit admission that **it would cost taxpayers MORE** (Montreal Gazette, 2024). Privatize the profits, socialize the costs — the butter, the butter's money, and the butter-maker's daughter.
+Supreme irony: the Quebec government's proposal to shift patients waiting >1 year to for-profit private clinics came with the explicit admission that **it would cost taxpayers MORE** (Montreal Gazette, 2024). Privatize the profits, socialize the costs - the butter, the butter's money, and the butter-maker's daughter.
 
 > **Private healthcare is like a lifeboat that comes to "help" a sinking ship by taking on the captains and CEOs first, then recruiting the public ship's sailors to row.**
 
@@ -2004,24 +2004,24 @@ Supreme irony: the Quebec government's proposal to shift patients waiting >1 yea
 ## Myth 3: "We Can't Afford a Fully Public System"
 
 ### What They Say
-> "The public system is a money pit. Look at the deficit — we simply don't have the money to properly fund public healthcare."
+> "The public system is a money pit. Look at the deficit - we simply don't have the money to properly fund public healthcare."
 
 ### The Reality
 
-**Canada spends less on healthcare than almost every comparable country.** In 2023, total health spending was **12.2% of GDP** — below France (12.4%), Germany (12.9%), the Netherlands (11.2%)... and far below the US (17.3%). (OECD, 2024)
+**Canada spends less on healthcare than almost every comparable country.** In 2023, total health spending was **12.2% of GDP** - below France (12.4%), Germany (12.9%), the Netherlands (11.2%)... and far below the US (17.3%). (OECD, 2024)
 
 And Quebec specifically: the 2024-2025 health budget is **~0B**, about **38% of the provincial budget**. Is that a lot? Yes. But it's also the price of a healthy population.
 
-The question isn't "can we afford it?" — it's **"where does the money go?"** Currently, a growing share goes to private staffing agencies renting nurses to public hospitals at **00/hour** (3-4x the normal wage), to private clinics billing RAMQ for simple surgeries, and to consulting firms (McKinsey, Deloitte) paid to "optimize" the system. **We privatize delivery while keeping public funding — the worst possible combination.**
+The question isn't "can we afford it?" - it's **"where does the money go?"** Currently, a growing share goes to private staffing agencies renting nurses to public hospitals at **00/hour** (3-4x the normal wage), to private clinics billing RAMQ for simple surgeries, and to consulting firms (McKinsey, Deloitte) paid to "optimize" the system. **We privatize delivery while keeping public funding - the worst possible combination.**
 
 And if you think that's already the worst, wait until you see Taiwan. The 23-million-person island has run a single-payer system (National Health Insurance) since 1995, with **less than 7% of GDP**. Result: universal coverage, a single smart card containing the entire medical record, and **85% public satisfaction** (Commonwealth Fund, 2024).
 
-> **When Taiwan can cover everyone for 7% of GDP, the question isn't "can we afford public healthcare?" — it's "how many parasitic middlemen do we tolerate before saying stop?"**
+> **When Taiwan can cover everyone for 7% of GDP, the question isn't "can we afford public healthcare?" - it's "how many parasitic middlemen do we tolerate before saying stop?"**
 
 
 ---
 
-## Myth 4: "Waitlists Are Inevitable — All Public Systems Have Them"
+## Myth 4: "Waitlists Are Inevitable - All Public Systems Have Them"
 
 ### What They Say
 > "Waitlists are the price of universal healthcare. Even the UK's NHS has monstrous waitlists. You can't have everything."
@@ -2030,7 +2030,7 @@ And if you think that's already the worst, wait until you see Taiwan. The 23-mil
 
 Waitlists are not a law of nature. They are the **direct result of budget decisions.**
 
-The Commonwealth Fund Mirror Mirror 2024 — the most respected health system ranking:
+The Commonwealth Fund Mirror Mirror 2024 - the most respected health system ranking:
 
 | Rank | Country | Access | Outcomes |
 |---|---|---|---|
@@ -2039,9 +2039,9 @@ The Commonwealth Fund Mirror Mirror 2024 — the most respected health system ra
 | 3 | United Kingdom | Good | Good (mixed) |
 | 10 | United States | Last | Last |
 
-Canada, which doesn't appear in the top 3, suffers specifically from **chronic underfunding of primary care and prevention** — not from excess public provision.
+Canada, which doesn't appear in the top 3, suffers specifically from **chronic underfunding of primary care and prevention** - not from excess public provision.
 
-Australia has a mixed public-private system — but with **mandatory universal coverage**. The Netherlands has mandatory private insurance — but **strictly regulated and non-profit**. The UK has a 100% public NHS that, despite 15 years of Conservative cuts, remains in the world's top 3.
+Australia has a mixed public-private system - but with **mandatory universal coverage**. The Netherlands has mandatory private insurance - but **strictly regulated and non-profit**. The UK has a 100% public NHS that, despite 15 years of Conservative cuts, remains in the world's top 3.
 
 **The common thread of high-performing systems isn't public or private ownership. It's the absence of financial barriers to care and sustained investment in prevention.**
 
@@ -2061,15 +2061,15 @@ And for those pointing to NHS waitlists: yes, they're long. But they didn't beco
 
 This myth has a name, a number, and a country that invented it: **France's numerus clausus.**
 
-**Introduced in 1971**, the numerus clausus capped the number of medical students — officially to "control spending," unofficially to protect the profession's status and income. Result: France trained **too few doctors for 50 years**, creating "medical deserts" where millions of people have no family doctor within a 30-minute drive.
+**Introduced in 1971**, the numerus clausus capped the number of medical students - officially to "control spending," unofficially to protect the profession's status and income. Result: France trained **too few doctors for 50 years**, creating "medical deserts" where millions of people have no family doctor within a 30-minute drive.
 
-France today has **241,255 doctors** (357.9 per 100,000 inhabitants) — a decent average, but with screaming territorial inequalities. The numerus clausus was only replaced by the "numerus apertus" in 2019... and is only **fully dismantled as of June 2025** (Loi Neuder).
+France today has **241,255 doctors** (357.9 per 100,000 inhabitants) - a decent average, but with screaming territorial inequalities. The numerus clausus was only replaced by the "numerus apertus" in 2019... and is only **fully dismantled as of June 2025** (Loi Neuder).
 
 **50 years of delay.** An entire generation of doctors that never existed.
 
 In Quebec, the same mechanism exists: medical school admission quotas set by the government, **frozen or reduced for decades**. Family medicine slots didn't follow population growth. And meanwhile, we're told "it's demographics."
 
-**Demographics are a factor. But a voluntary administrative ceiling on doctor training — that's not demographics. That's politics.**
+**Demographics are a factor. But a voluntary administrative ceiling on doctor training - that's not demographics. That's politics.**
 
 > **You can't complain about water shortages while deliberately keeping the taps turned off for 50 years. The numerus clausus is the tap we closed, then blamed for not running.**
 
@@ -2078,19 +2078,19 @@ In Quebec, the same mechanism exists: medical school admission quotas set by the
 ## Myth 6: "The Most Expensive System Must Be the Best"
 
 ### What They Say
-> "The US has the best medicine in the world — that's why it costs so much. People come from all over the world for care there."
+> "The US has the best medicine in the world - that's why it costs so much. People come from all over the world for care there."
 
 ### The Reality
 
 Ah yes, "medical tourism" as an argument. Speaking of tourism: **Americans go to Cuba for healthcare.** Yes, Cuba.
 
-Cuba spends **58 per capita** on health — **1/15th of the US budget** — and achieves comparable or better results on basic health indicators (life expectancy, infant mortality, vaccination coverage). Not because of superior technology — because the Cuban system invests massively in **primary care and prevention**, with one family doctor per neighborhood who *knows* their patients.
+Cuba spends **58 per capita** on health - **1/15th of the US budget** - and achieves comparable or better results on basic health indicators (life expectancy, infant mortality, vaccination coverage). Not because of superior technology - because the Cuban system invests massively in **primary care and prevention**, with one family doctor per neighborhood who *knows* their patients.
 
-And the real medical tourists? They don't go to the US for the *system*. They go to Mayo Clinic, Cleveland, Johns Hopkins — **islands of excellence in an ocean of administrative mediocrity.** The Saudi medical tourist paying 00,000 for cardiac surgery doesn't offset the 500,000 Americans who go bankrupt each year from medical bills.
+And the real medical tourists? They don't go to the US for the *system*. They go to Mayo Clinic, Cleveland, Johns Hopkins - **islands of excellence in an ocean of administrative mediocrity.** The Saudi medical tourist paying 00,000 for cardiac surgery doesn't offset the 500,000 Americans who go bankrupt each year from medical bills.
 
 US costs are inflated by:
 - Administration (34.2% as we saw)
-- Middlemen: insurers, PBMs (Pharmacy Benefit Managers) negotiating drug prices for insurers while taking a cut — the FTC sued them in September 2024 for *artificially inflating insulin prices* to maximize their profits
+- Middlemen: insurers, PBMs (Pharmacy Benefit Managers) negotiating drug prices for insurers while taking a cut - the FTC sued them in September 2024 for *artificially inflating insulin prices* to maximize their profits
 - Pharma marketing: US labs spend more on advertising than R&D
 - Pricing: insulin that costs 0 to produce sells for 00 in the US. Same drug. Same factory. Elsewhere, it's capped.
 
@@ -2109,13 +2109,13 @@ This myth is the ultimate ideological lock. It's what allows people to look at a
 
 **1. "Socialist medicine" has saved millions of lives.** The British NHS, created in 1948 by a Labour government, cut infant mortality by 50% in 10 years. Canadian medicare eliminated medical bankruptcy. Cuba's system matches US outcomes at 1/15th the cost.
 
-**2. Capitalism didn't "lift millions out of poverty" — redistribution and regulation did.** The post-war welfare state (social security, public health, free education) is what lifted Western working classes out of misery — and it was explicitly a capitalist-socialist compromise inspired by the fear that workers would vote communist.
+**2. Capitalism didn't "lift millions out of poverty" - redistribution and regulation did.** The post-war welfare state (social security, public health, free education) is what lifted Western working classes out of misery - and it was explicitly a capitalist-socialist compromise inspired by the fear that workers would vote communist.
 
-**3. The problem isn't "public vs private healthcare" — it's "healthcare as a right vs healthcare as a commodity."** Australia, the Netherlands, Germany, Taiwan, Japan — all have hybrid systems that work. Their common thread isn't ownership type. It's universality of coverage and absence of financial barriers.
+**3. The problem isn't "public vs private healthcare" - it's "healthcare as a right vs healthcare as a commodity."** Australia, the Netherlands, Germany, Taiwan, Japan - all have hybrid systems that work. Their common thread isn't ownership type. It's universality of coverage and absence of financial barriers.
 
-**4. Suffering is profitable.** In *Fullmetal Alchemist*, the antagonist Father creates a giant transmutation circle to siphon millions of souls — because human suffering is the fuel for his ascension. The private healthcare industry works on the same principle: the longer people are sick, the more profit they generate. Prevention is a bad investment for a shareholder. A well-managed chronic disease is a lifetime annuity.
+**4. Suffering is profitable.** In *Fullmetal Alchemist*, the antagonist Father creates a giant transmutation circle to siphon millions of souls - because human suffering is the fuel for his ascension. The private healthcare industry works on the same principle: the longer people are sick, the more profit they generate. Prevention is a bad investment for a shareholder. A well-managed chronic disease is a lifetime annuity.
 
-**5. The "market" cannot solve a problem where the consumer has no choice.** You don't "shop" for a cardiac surgeon when you're having a heart attack. You don't compare chemotherapy prices on Amazon. The very concept of a "healthcare consumer" is absurd — the patient is not a customer, they're a person who needs help, immediately, unconditionally.
+**5. The "market" cannot solve a problem where the consumer has no choice.** You don't "shop" for a cardiac surgeon when you're having a heart attack. You don't compare chemotherapy prices on Amazon. The very concept of a "healthcare consumer" is absurd - the patient is not a customer, they're a person who needs help, immediately, unconditionally.
 
 > **Socialism in healthcare is not a utopia. It's the name we give to the idea that you shouldn't have to start a GoFundMe to pay for chemo. And the fact that this sentence is political is a death sentence for thousands of people every year.**
 
@@ -2133,13 +2133,13 @@ This myth is the ultimate ideological lock. It's what allows people to look at a
 
 ### The Reality
 
-This myth is the perfect crossover between xenophobia and privatization — two fears weaponized toward one conclusion: close borders and open markets. It's **triply false.**
+This myth is the perfect crossover between xenophobia and privatization - two fears weaponized toward one conclusion: close borders and open markets. It's **triply false.**
 
-**1. Immigrants aren't "taking advantage" — they can barely access care.**
+**1. Immigrants aren't "taking advantage" - they can barely access care.**
 
 Migrants without status, asylum seekers, temporary foreign workers, and their families are **largely excluded** from Canadian medicare. Each province runs its own plan, and eligibility criteria are a labyrinth: 3-month waiting period for permanent residents, partial or nonexistent coverage for asylum seekers, total exclusion for non-status individuals.
 
-Documented outcome (BMC Health Services Research, 2023): uninsured immigrants **avoid care until it's a life-threatening emergency.** They show up at the ER with advanced-stage diseases that would have been treatable with prevention — gangrenous diabetes, metastatic cancers, septic infections. **This isn't abuse. This is lethal exclusion.**
+Documented outcome (BMC Health Services Research, 2023): uninsured immigrants **avoid care until it's a life-threatening emergency.** They show up at the ER with advanced-stage diseases that would have been treatable with prevention - gangrenous diabetes, metastatic cancers, septic infections. **This isn't abuse. This is lethal exclusion.**
 
 **2. Fear of deportation kills.**
 
@@ -2149,32 +2149,32 @@ Imagine: you have chest pain. You know going to the hospital could get you depor
 
 **3. Immigrants are the healthcare workforce.**
 
-Approximately **25% of healthcare workers in Canada** are foreign-born — nurses, personal support workers, orderlies, internationally trained physicians (Statistics Canada, 2021). Without them, the system would collapse *tomorrow*. They clean the beds, change the bedpans, hold dying hands in long-term care — and they're accused of "overloading" the system.
+Approximately **25% of healthcare workers in Canada** are foreign-born - nurses, personal support workers, orderlies, internationally trained physicians (Statistics Canada, 2021). Without them, the system would collapse *tomorrow*. They clean the beds, change the bedpans, hold dying hands in long-term care - and they're accused of "overloading" the system.
 
 > **The myth of the immigrant "taking advantage" of healthcare is a complete inversion of reality: immigrants keep the system running while being excluded from the very care they provide to others.**
 
 ## Structural Causes: Why the System Is Cracking
 
 ### 1. Organized Underfunding
-Canada spends less than the OECD average on healthcare as a percentage of GDP (12.2% vs 12.9%) — but the real anomaly is *distribution*: hospitals and specialists are well-funded, but primary care, prevention, mental health, and home support are starved. It's the "rescue people after they fall, never catch them before" model.
+Canada spends less than the OECD average on healthcare as a percentage of GDP (12.2% vs 12.9%) - but the real anomaly is *distribution*: hospitals and specialists are well-funded, but primary care, prevention, mental health, and home support are starved. It's the "rescue people after they fall, never catch them before" model.
 
 ### 2. The Financialization of Care
-Since the 1990s, private clinic chains, investment funds, and healthcare REITs have entered Canada's health system like a market. Private surgical clinics bill RAMQ while paying dividends to shareholders. Staffing agencies rent nurses to public hospitals at 00/hour — while the same hospital pays them 5/hour in-house. The difference? It leaves the public system and goes to shareholders.
+Since the 1990s, private clinic chains, investment funds, and healthcare REITs have entered Canada's health system like a market. Private surgical clinics bill RAMQ while paying dividends to shareholders. Staffing agencies rent nurses to public hospitals at 00/hour - while the same hospital pays them 5/hour in-house. The difference? It leaves the public system and goes to shareholders.
 
 ### 3. The Numerus Clausus and Training Caps
-As explained, France capped medical training for 50 years, and Quebec imitated it in other forms. We trained "just enough" doctors to create permanent scarcity — which became an argument for privatizing.
+As explained, France capped medical training for 50 years, and Quebec imitated it in other forms. We trained "just enough" doctors to create permanent scarcity - which became an argument for privatizing.
 
 ### 4. Dependency on Private Supply Chains
-Drugs, equipment, software, staffing agencies: the public system depends on private suppliers who set their own prices. When a single manufacturer controls an essential drug, it sets whatever price it wants. Canada is the only G7 country without a large-scale public pharmaceutical procurement agency — prices are negotiated province by province, weakening everyone.
+Drugs, equipment, software, staffing agencies: the public system depends on private suppliers who set their own prices. When a single manufacturer controls an essential drug, it sets whatever price it wants. Canada is the only G7 country without a large-scale public pharmaceutical procurement agency - prices are negotiated province by province, weakening everyone.
 
 ### 5. Inequality as Illness
-Montreal's health gradient is brutal: a 10-year life expectancy gap between rich and poor neighborhoods. This isn't genetics — it's substandard housing, industrial pollution, chronic precarity stress, reduced access to healthy food. The healthcare system cannot fix what the housing market and labor market break.
+Montreal's health gradient is brutal: a 10-year life expectancy gap between rich and poor neighborhoods. This isn't genetics - it's substandard housing, industrial pollution, chronic precarity stress, reduced access to healthy food. The healthcare system cannot fix what the housing market and labor market break.
 
 ---
 
 ---
 
-## How Capitalism Manufactures Sickness — Then Sells the Cure
+## How Capitalism Manufactures Sickness - Then Sells the Cure
 
 This is the central mechanism, the one that explains everything else. Capitalist healthcare runs on a business model that would be considered criminal in any other industry: **create dependency, extract the rent, and call it innovation.**
 
@@ -2182,23 +2182,23 @@ Let's dissect the five loops.
 
 ---
 
-### Loop 1: Short Term — "Eat or Get Treated"
+### Loop 1: Short Term - "Eat or Get Treated"
 
 The most immediate level. The most brutal. And the most widely documented.
 
 In Canada, nearly **1 in 4 people** (22%) reported in 2024 splitting pills, skipping doses, or abandoning a prescription **due to cost** (Léger poll for the Heart and Stroke Foundation, 2024). A split heart pill is a preventable stroke. An unfinished antibiotic is bacterial resistance. A prescription never filled is a death deferred.
 
-In the United States, the absurdity reaches dystopian proportions: **100 million Americans** carry medical debt — **20 billion** in total. 14 million owe more than ,000. 3 million owe more than 0,000 (KFF, 2024).
+In the United States, the absurdity reaches dystopian proportions: **100 million Americans** carry medical debt - **20 billion** in total. 14 million owe more than ,000. 3 million owe more than 0,000 (KFF, 2024).
 
-Medical bills remain the **leading cause of personal bankruptcy** in the US. And for those who don't go bankrupt, the solution is **GoFundMe** — over 200,000 medical crowdfunding campaigns per year. People begging for chemo on the internet.
+Medical bills remain the **leading cause of personal bankruptcy** in the US. And for those who don't go bankrupt, the solution is **GoFundMe** - over 200,000 medical crowdfunding campaigns per year. People begging for chemo on the internet.
 
 > **Imagine a society where your survival depends on your ability to write a sob story compelling enough to convince strangers to send you . This isn't dystopia. It's America in 2026.**
 
-And Canada isn't far behind: about **20% of Canadians** lack adequate coverage for prescription drugs. We don't (yet) go bankrupt from surgery — but we skip insulin doses. Which amounts to the same thing, just slower.
+And Canada isn't far behind: about **20% of Canadians** lack adequate coverage for prescription drugs. We don't (yet) go bankrupt from surgery - but we skip insulin doses. Which amounts to the same thing, just slower.
 
 ---
 
-### Loop 2: Medium Term — Avoiding Care, Worsening Disease
+### Loop 2: Medium Term - Avoiding Care, Worsening Disease
 
 If a doctor's visit costs 00, you don't go. If taking unpaid time off for an appointment costs half a day's wages, you don't go. If the waitlist is 28 weeks, you give up.
 
@@ -2208,14 +2208,14 @@ Medium-term consequences are **exponential**:
 - Undiagnosed hypertension → stroke at 55 → permanent disability → job loss → homelessness.
 - A cancer detected late because you had no family doctor → metastasis → harsh chemotherapy → 5-year survival cut by a third.
 
-**Every dollar not spent on prevention costs 10 dollars in curative care.** And the capitalist system loves this — because curative care is where the margins are. Prevention is free. Heart surgery is 0,000.
+**Every dollar not spent on prevention costs 10 dollars in curative care.** And the capitalist system loves this - because curative care is where the margins are. Prevention is free. Heart surgery is 0,000.
 
-> **The system isn't inefficient. It's perfectly optimized — to extract maximum profit from every unprevented disease.**
+> **The system isn't inefficient. It's perfectly optimized - to extract maximum profit from every unprevented disease.**
 
 
 ---
 
-### Loop 3: Long Term — Healthcare Tied to Employment, or How to Own Someone
+### Loop 3: Long Term - Healthcare Tied to Employment, or How to Own Someone
 
 This might be capitalism's most normalized absurdity: **your access to care depends on your employer.**
 
@@ -2233,13 +2233,13 @@ Canada doesn't have this problem for basic care (thank you, Tommy Douglas), but 
 
 Here's how the private sector "innovates" in healthcare:
 
-**Step 1: Create the problem.** The food industry (sugar, processed foods, child-targeted marketing) manufactures an obesity and type 2 diabetes epidemic. In the US, **42% of adults** are obese. Not from lack of willpower — because corn syrup is subsidized and cheaper than fresh vegetables.
+**Step 1: Create the problem.** The food industry (sugar, processed foods, child-targeted marketing) manufactures an obesity and type 2 diabetes epidemic. In the US, **42% of adults** are obese. Not from lack of willpower - because corn syrup is subsidized and cheaper than fresh vegetables.
 
 **Step 2: Sell the solution at extortionate prices.** Novo Nordisk and Eli Lilly sell Ozempic and Wegovy for **00 to ,400 per month.** Estimated production cost: ** per month** (BMJ study, 2024). Markup: several thousand percent.
 
 **Step 3: Patent to block competition.** Pharmaceutical patents last 20 years. During that time, no generics. The drug that costs  to produce is sold at 100x-200x. When the patent expires? Tweak an inert molecule and re-patent for another 20 years.
 
-**Step 4: Buy the regulators.** In the US, the pharmaceutical industry spends **~00 million/year** on federal lobbying — more than any other sector (OpenSecrets, 2024). Result: Medicare couldn't negotiate drug prices (until the limited 2022 reform). Insulin, invented in 1921 by Canadian researchers who sold the patent for  so everyone could afford it, now sells for 00 a vial.
+**Step 4: Buy the regulators.** In the US, the pharmaceutical industry spends **~00 million/year** on federal lobbying - more than any other sector (OpenSecrets, 2024). Result: Medicare couldn't negotiate drug prices (until the limited 2022 reform). Insulin, invented in 1921 by Canadian researchers who sold the patent for  so everyone could afford it, now sells for 00 a vial.
 
 **Step 5: When people die anyway, blame them.** "It's a patient compliance issue." "People don't take their meds." "Obesity is a lifestyle choice."
 
@@ -2264,19 +2264,19 @@ Concrete examples:
 
 ### The Vicious Circle: Death as a Byproduct
 
-Capitalist healthcare is a **ghost train**. They scare you (potential heart attack), they sell you tickets for every car (consultation, tests, prescription, surgery, lifelong medication), and at the exit, you're either cured (bad customer), chronically ill (loyal customer), or dead (no longer a customer — but others are waiting in line).
+Capitalist healthcare is a **ghost train**. They scare you (potential heart attack), they sell you tickets for every car (consultation, tests, prescription, surgery, lifelong medication), and at the exit, you're either cured (bad customer), chronically ill (loyal customer), or dead (no longer a customer - but others are waiting in line).
 
 The "sweet spot" is **stable chronic illness.** Well-managed diabetes, controlled hypertension, depression kept afloat. Sick enough to consume care for life, but not sick enough to die and stop paying. Each chronic patient is a **monthly subscription** of 00 to ,000 in medications, forever.
 
 > **In a capitalist system, your complete recovery is lost revenue. Your premature death is a lost customer. Your stable chronic illness is the perfect product.**
 
-And this system defends itself. The tobacco industry hid the dangers of cigarettes for 40 years. The sugar industry funded studies to blame fat. Opioids (OxyContin, Purdue Pharma) created an addiction epidemic by lying to doctors — **500,000 deaths in the US over 20 years.** And each time, the same company or its descendant sells the treatment for the disease it created.
+And this system defends itself. The tobacco industry hid the dangers of cigarettes for 40 years. The sugar industry funded studies to blame fat. Opioids (OxyContin, Purdue Pharma) created an addiction epidemic by lying to doctors - **500,000 deaths in the US over 20 years.** And each time, the same company or its descendant sells the treatment for the disease it created.
 
 > **This isn't a bug. It's the business model.**
 
 ---
 
-## Short, Medium, and Long-Term Consequences — Summary
+## Short, Medium, and Long-Term Consequences - Summary
 
 | Horizon | Mechanism | Consequence |
 |---|---|---|
@@ -2284,7 +2284,7 @@ And this system defends itself. The tobacco industry hid the dangers of cigarett
 | **Short term** | Barriers to consulting: 00 private visits, 28-week public waits | Late-detected diseases, arriving at ER in critical condition |
 | **Medium term** (2-10 years) | Worsening from delay: no family doctor, no screening | Metastatic cancers, unmanaged chronic disease, avoidable permanent disability |
 | **Medium term** | Medical debt and personal bankruptcy | Housing loss, divorce, depression, suicide. Illness breeds poverty, poverty breeds illness. |
-| **Long term** (10-30 years) | Healthcare tied to employment: staying in toxic jobs for benefits | Chronic stress, burnout, occupational disease — a new profit source |
+| **Long term** (10-30 years) | Healthcare tied to employment: staying in toxic jobs for benefits | Chronic stress, burnout, occupational disease - a new profit source |
 | **Long term** | Chronic underinvestment in prevention | The entire population is sicker; healthy life expectancy declines |
 | **Structural** | Pharma lobbying and regulatory capture | Laws protect patents, not patients. Prices never fall. |
 | **Structural** | Manufacture problem → patent solution → blame victim | Food industry creates obesity, pharma sells Ozempic, government says "eat better" |
@@ -2304,7 +2304,7 @@ These mechanisms map directly onto our existing simulators:
 | Lobbying corruption | **Depoliticization** | Reducing pharma lobbying unlocks price negotiation |
 | Inequality as illness | **Housing module** (future) | Substandard housing causes the 10-year life expectancy gap |
 
-**The new Health Simulator module** will let users model the effect of these policies — from free medical school to universal pharmacare — with sliders for waitlists, avoidable deaths, and per-capita cost.
+**The new Health Simulator module** will let users model the effect of these policies - from free medical school to universal pharmacare - with sliders for waitlists, avoidable deaths, and per-capita cost.
 
 ## 7 Proposals for Montreal
 
@@ -2312,13 +2312,13 @@ These mechanisms map directly onto our existing simulators:
 Double family medicine and nursing slots in 10 years. Medical admissions from 3,000 to 6,000/year by 2035. Free tuition in exchange for 5 years public service. 5-year public service obligation before private practice (Quebec College of Physicians' own recommendation).
 
 ### 2. Eliminate Parasitic Intermediaries
-Ban for-profit private staffing agencies — hire directly at 0/hour instead of 00/hour. Create a public drug procurement agency (bulk purchasing = 40-60% lower prices). Ban direct-to-consumer pharma advertising.
+Ban for-profit private staffing agencies - hire directly at 0/hour instead of 00/hour. Create a public drug procurement agency (bulk purchasing = 40-60% lower prices). Ban direct-to-consumer pharma advertising.
 
 ### 3. Massive Redeployment to Primary Care and Prevention
 1,000 new family physicians assigned to reinforced CLSCs with social workers, nutritionists, psychologists. Autonomous nurse practitioners in every neighborhood. Mobile screening clinics for disadvantaged districts. Mixed teams: 1 doctor + 3 nurses + 1 nutritionist + 1 social worker + 1 pharmacist per 5,000 residents.
 
 ### 4. Universal Public Pharmacare (Single-Payer)
-Merge public and private plans into one single-payer public drug plan. 100% coverage for essential medications. Negotiate prices as a monopsony — 40 million Canadians can get the same prices as France or Australia. Estimated cost: ~5B/year — funded by existing contributions + taxes on large pharma profits.
+Merge public and private plans into one single-payer public drug plan. 100% coverage for essential medications. Negotiate prices as a monopsony - 40 million Canadians can get the same prices as France or Australia. Estimated cost: ~5B/year - funded by existing contributions + taxes on large pharma profits.
 
 ### 5. Free Home Care and Long-Term Care
 10,000 public home care slots by 2030. Cap long-term care costs at 20% of resident income. Subsidized intergenerational housing for aging in place.
@@ -2347,7 +2347,7 @@ The health crisis isn't an isolated accident. It's connected to every redistribu
 | Democracy | **Depoliticization** | Reduce pharma and clinic lobbying power |
 | Housing | *(Future module)* | Substandard housing causes the 10-year life expectancy gap |
 
-**Coming soon:** a dedicated **Health Simulator** module modeling the impact of free medical school, universal pharmacare, prevention redeployment, and home care nationalization — with sliders for waitlist reduction, avoidable deaths, and per capita cost.
+**Coming soon:** a dedicated **Health Simulator** module modeling the impact of free medical school, universal pharmacare, prevention redeployment, and home care nationalization - with sliders for waitlist reduction, avoidable deaths, and per capita cost.
 
 ---
 
@@ -2357,14 +2357,14 @@ In 1962, Saskatchewan doctors went on strike against public health insurance. Th
 
 **Healthcare is not a market.** It's not a product, not a service, not a commodity. It's a right. And like any right, it's won through political struggle, not shareholder goodwill.
 
-Canada's system isn't failing because it's public. It's failing because we starved it to privatize it. **And the solution isn't more privatization — it's funding, training, preventing, and democratizing.**
+Canada's system isn't failing because it's public. It's failing because we starved it to privatize it. **And the solution isn't more privatization - it's funding, training, preventing, and democratizing.**
 
 Public healthcare is a failure? No. It's a promise we stopped keeping.
 
-The question isn't "how much does public healthcare cost?" — it's **"how much does private-profit illness cost?"**
+The question isn't "how much does public healthcare cost?" - it's **"how much does private-profit illness cost?"**
 
 > **"We wake up every morning convinced that everything necessary for health to become a right is that we collectively decide it is."**
-> — *Adapted from Tommy Douglas, the father of Canadian medicare*
+> - *Adapted from Tommy Douglas, the father of Canadian medicare*
 
 ---
 
@@ -2412,7 +2412,7 @@ The question isn't "how much does public healthcare cost?" — it's **"how much 
 
 ---
 
-*Last updated: September 4, 2026. Living document — please send us relevant data, studies, or examples.*
+*Last updated: September 4, 2026. Living document - please send us relevant data, studies, or examples.*
 
     `,
 
@@ -2433,7 +2433,7 @@ C'est, à peu de choses près, le système de santé québécois.
 
 Un médecin met **10 ans** à être formé. Une infirmière praticienne, **7 ans**. Un pharmacien, **6 ans**. Une infirmière clinicienne, **4 ans**. Un préposé aux bénéficiaires, **3 mois**. Tous ces gens savent faire des choses. Mais dans nos hôpitaux, une grande partie de leur savoir reste **légalement bloqué** derrière une signature qui coûte 10 ans à obtenir.
 
-Résultat : un médecin passe **30 à 40 % de son temps** sur des tâches qu'une infirmière praticienne, un pharmacien ou même un agent administratif pourrait faire aussi bien — souvent mieux, parce qu'ils ont été formés *spécifiquement* pour ça (Association médicale canadienne, 2023).
+Résultat : un médecin passe **30 à 40 % de son temps** sur des tâches qu'une infirmière praticienne, un pharmacien ou même un agent administratif pourrait faire aussi bien - souvent mieux, parce qu'ils ont été formés *spécifiquement* pour ça (Association médicale canadienne, 2023).
 
 **Ce n'est pas un problème de compétence. C'est un problème de pouvoir.**
 
@@ -2451,7 +2451,7 @@ Au 19e siècle, la médecine se professionnalise en Amérique du Nord. Les méde
 
 **C'est le modèle de la guilde médiévale transposé au 21e siècle :** un corps de métier fermé, avec ses propres règles d'entrée, ses propres normes, et un monopole légal sur un domaine. Sauf que dans le cas de la santé, ce monopole porte sur la vie des gens.
 
-Les autres professions (infirmières, pharmaciens, dentistes, sages-femmes, optométristes, physiothérapeutes) obtiennent progressivement leur propre reconnaissance — mais toujours **en dessous** et **sous la supervision** du corps médical. On leur concède des « actes délégués », pas des autonomies réelles.
+Les autres professions (infirmières, pharmaciens, dentistes, sages-femmes, optométristes, physiothérapeutes) obtiennent progressivement leur propre reconnaissance - mais toujours **en dessous** et **sous la supervision** du corps médical. On leur concède des « actes délégués », pas des autonomies réelles.
 
 > **Au Moyen Âge, les barbiers avaient le droit de saigner les malades. Today, un inhalothérapeute qui a 4 ans de formation spécialisée sur les voies respiratoires ne peut pas ajuster un ventilateur sans ordonnance médicale.**
 
@@ -2460,7 +2460,7 @@ Les autres professions (infirmières, pharmaciens, dentistes, sages-femmes, opto
 
 ## Voyage dans le temps : comment les grandes civilisations répartissaient les soins
 
-Avant de réformer, regardons comment les meilleurs systèmes de l'histoire ont résolu ce problème — car c'est un problème que **chaque civilisation a dû résoudre, et que plusieurs ont mieux résolu que nous.**
+Avant de réformer, regardons comment les meilleurs systèmes de l'histoire ont résolu ce problème - car c'est un problème que **chaque civilisation a dû résoudre, et que plusieurs ont mieux résolu que nous.**
 
 ### 1. L'Égypte ancienne (3000-500 av. J.-C.) : la spécialisation sans hiérarchie rigide
 
@@ -2468,21 +2468,21 @@ Les papyrus médicaux égyptiens (Ebers, Edwin Smith, ~1550 av. J.-C.) décriven
 
 ### 2. Rome et la santé publique (IIe av. - IIIe ap. J.-C.) : l'État qui investit dans les infrastructures
 
-Rome a compris un truc que nous réapprenons à peine : **la santé est une affaire publique**. Aqueducs, égouts, bains publics, contrôle des aliments — Rome a investi massivement dans ce qu'on appelle aujourd'hui la « prévention primaire ». Le *Collegium Medicorum* (débuts des guildes de médecins) n'a jamais limité l'accès aux soins pour le peuple. **Le résultat : une espérance de vie urbaine que l'Europe n'a retrouvée qu'au 19e siècle.**
+Rome a compris un truc que nous réapprenons à peine : **la santé est une affaire publique**. Aqueducs, égouts, bains publics, contrôle des aliments - Rome a investi massivement dans ce qu'on appelle aujourd'hui la « prévention primaire ». Le *Collegium Medicorum* (débuts des guildes de médecins) n'a jamais limité l'accès aux soins pour le peuple. **Le résultat : une espérance de vie urbaine que l'Europe n'a retrouvée qu'au 19e siècle.**
 
 ### 3. Les bimaristans islamiques (IXe-XIVe siècle) : l'hôpital public universel
 
-C'est peut-être l'exemple le plus inspirant de l'histoire. Les *bimaristans* (de « bimar » = malade, et « -stan » = lieu) étaient des **hôpitaux publics gratuits**, financés par des fondations de bienfaisance (*waqf*), ouverts à **tous — sans distinction de race, de religion, de genre ou de nationalité** (comme le décrit l'Encyclopaedia Iranica).
+C'est peut-être l'exemple le plus inspirant de l'histoire. Les *bimaristans* (de « bimar » = malade, et « -stan » = lieu) étaient des **hôpitaux publics gratuits**, financés par des fondations de bienfaisance (*waqf*), ouverts à **tous - sans distinction de race, de religion, de genre ou de nationalité** (comme le décrit l'Encyclopaedia Iranica).
 
-Le premier grand bimaristan, à Bagdad (fondé vers 805 par Harun al-Rashid), employait des **médecins spécialistes ET des praticiens de santé**, mais aussi des **pharmaciens** avec des boutiques intégrées, des **infirmiers**, et des **administrateurs-médecins**. C'est dans le monde islamique médiéval que **la pharmacie s'est séparée de la médecine** comme profession distincte — sans créer de hiérarchie paralysante.
+Le premier grand bimaristan, à Bagdad (fondé vers 805 par Harun al-Rashid), employait des **médecins spécialistes ET des praticiens de santé**, mais aussi des **pharmaciens** avec des boutiques intégrées, des **infirmiers**, et des **administrateurs-médecins**. C'est dans le monde islamique médiéval que **la pharmacie s'est séparée de la médecine** comme profession distincte - sans créer de hiérarchie paralysante.
 
 > **Il y a plus de 1 000 ans, Bagdad avait des hôpitaux publics gratuits, ouverts à tous, avec des pharmaciens intégrés et des services sociaux. Montréal en 2026 a 28 semaines d'attente. C'est pas une crise du « public », c'est une régression civilisationnelle.**
 
 ### 4. Les feldshers soviétiques (XIXe-XXe siècle) : résoudre une pénurie par délégation
 
-Quand la Russie tsariste — puis l'URSS — a fait face à une pénurie massive de médecins dans les zones rurales, elle a créé le **feldsher** : un praticien de santé « semi-professionnel » formé en 2-3 ans, capable de traiter les affections courantes, accoucher, et référer les cas graves. Un ancêtre direct des « physician assistants » modernes.
+Quand la Russie tsariste - puis l'URSS - a fait face à une pénurie massive de médecins dans les zones rurales, elle a créé le **feldsher** : un praticien de santé « semi-professionnel » formé en 2-3 ans, capable de traiter les affections courantes, accoucher, et référer les cas graves. Un ancêtre direct des « physician assistants » modernes.
 
-Résultat documenté par le NEJM (1968) et l'OMS : **des soins de base disponibles partout**, là où les médecins universitaires ne voulaient pas aller. Le feldsher n'était pas un « médecin au rabais » — c'était un praticien **formé pour répondre à un besoin précis**, avec un périmètre clair.
+Résultat documenté par le NEJM (1968) et l'OMS : **des soins de base disponibles partout**, là où les médecins universitaires ne voulaient pas aller. Le feldsher n'était pas un « médecin au rabais » - c'était un praticien **formé pour répondre à un besoin précis**, avec un périmètre clair.
 
 ### 5. Les « médecins aux pieds nus » chinois (1960s-1980s) : la santé pour 800 millions de ruraux
 
@@ -2496,9 +2496,9 @@ Le résultat (OMS, années 1970) : un bond spectaculaire de l'espérance de vie 
 
 Cuba est le seul pays du monde à avoir construit la répartition des tâches **autour de la relation** plutôt que de l'hôpital. Chaque **consultorio** (cabinet de quartier) accueille un **médecin de famille + une infirmière** qui vivent *dans le quartier* qu'ils desservent. Ils connaissent chaque famille, chaque asthmatique, chaque diabétique. Les polycliniques coordonnent 20-40 équipes.
 
-Résultat : **~33 000 médecins de famille pour 11 millions d'habitants** (1:2 500), plus de 6 % du PIB en santé, et des résultats de santé comparables aux États-Unis pour **1/15e du coût** — parce que les problèmes sont attrapés *avant* qu'ils ne deviennent des urgences hospitalières.
+Résultat : **~33 000 médecins de famille pour 11 millions d'habitants** (1:2 500), plus de 6 % du PIB en santé, et des résultats de santé comparables aux États-Unis pour **1/15e du coût** - parce que les problèmes sont attrapés *avant* qu'ils ne deviennent des urgences hospitalières.
 
-> **Cuba a misé sur le maillon le plus cheap du système — la prévention de proximité — et a gagné. Nous, on mise sur le maillon le plus cher — l'hôpital curatif — et on perd.**
+> **Cuba a misé sur le maillon le plus cheap du système - la prévention de proximité - et a gagné. Nous, on mise sur le maillon le plus cher - l'hôpital curatif - et on perd.**
 
 ---
 
@@ -2538,7 +2538,7 @@ Pour les pharmaciens : l'étude Rx OUTMAP au Nouveau-Brunswick a évalué des ph
 
 Au Royaume-Uni, le programme *Pharmacy First* (2024) permet aux pharmaciens de prescrire pour 7 affections courantes. L'évaluation préliminaire montre : **désengorgement des urgences, zéro incident de sécurité rapporté.**
 
-> **Le vrai danger pour la sécurité des patients, ce n'est pas l'infirmière qui ajuste une prescription — c'est le patient qui abandonne parce qu'il n'a pas pu voir un médecin en 28 semaines.**
+> **Le vrai danger pour la sécurité des patients, ce n'est pas l'infirmière qui ajuste une prescription - c'est le patient qui abandonne parce qu'il n'a pas pu voir un médecin en 28 semaines.**
 
 
 ---
@@ -2555,9 +2555,9 @@ La séparation hôpital-pharmacie coûte **des vies et des milliards.** Pourquoi
 - **Erreurs de médication au congé** : quand le patient quitte l'hôpital avec une ordonnance mal communiquée, le pharmacien communautaire est le dernier rempart. Mais sans accès au dossier hospitalier, il doit souvent **deviner**.
 - Le cas classique : un patient sort de l'hôpital avec 3 nouveaux médicaments, 2 arrêtés, 1 dose modifiée. Son pharmacien voit l'ancienne liste. Le patient prend mal sa dose. **Réhospitalisation évitable.**
 
-Une étude récente (BMJ Open, 2025) montre que la **réconciliation médicamenteuse dirigée par un pharmacien** à l'hôpital — c'est-à-dire un pharmacien intégré à l'équipe hospitalière qui vérifie tous les médicaments — réduit les erreurs de médication et génère des **économies nettes** (moins de réhospitalisations, moins d'effets indésirables).
+Une étude récente (BMJ Open, 2025) montre que la **réconciliation médicamenteuse dirigée par un pharmacien** à l'hôpital - c'est-à-dire un pharmacien intégré à l'équipe hospitalière qui vérifie tous les médicaments - réduit les erreurs de médication et génère des **économies nettes** (moins de réhospitalisations, moins d'effets indésirables).
 
-**Au Québec**, les pharmaciens hospitaliers existent mais leur pouvoir est limité : ils conseillent, ils ne prescrivent pas (sauf exceptions). La loi 41 (2015, en vigueur progressivement) élargit enfin leur rôle — prescriptions pour affections mineures, ajustements de doses, prolongation d'ordonnances — mais le changement est **trop lent et trop timide.**
+**Au Québec**, les pharmaciens hospitaliers existent mais leur pouvoir est limité : ils conseillent, ils ne prescrivent pas (sauf exceptions). La loi 41 (2015, en vigueur progressivement) élargit enfin leur rôle - prescriptions pour affections mineures, ajustements de doses, prolongation d'ordonnances - mais le changement est **trop lent et trop timide.**
 
 **Aux Pays-Bas**, chaque patient a un « pharmacien attitré » qui gère l'ensemble de son dossier médicamenteux, peu importe le prescripteur. Résultat : le taux d'erreurs médicamenteuses y est **parmi les plus bas d'Europe** (OCDE, 2024).
 
@@ -2565,18 +2565,18 @@ Une étude récente (BMJ Open, 2025) montre que la **réconciliation médicament
 
 ---
 
-## Mythe 3 : « Les soins dentaires, c'est du luxe — on peut les garder au privé »
+## Mythe 3 : « Les soins dentaires, c'est du luxe - on peut les garder au privé »
 
 ### Ce qu'on nous dit
 > « Le gouvernement n'a pas les moyens de payer les couronnes de tout le monde. Les dents, c'est pas la vie ou la mort. »
 
 ### La réalité
 
-**Environ 95 % des soins dentaires au Canada sont financés privément.** C'est le seul domaine de la santé entièrement livré au marché — et les résultats sont prévisibles.
+**Environ 95 % des soins dentaires au Canada sont financés privément.** C'est le seul domaine de la santé entièrement livré au marché - et les résultats sont prévisibles.
 
 Une carie non traitée → infection → abcès → septicémie → **décès**. Oui, des gens meurent de problèmes dentaires évitables en Amérique du Nord. Les urgences dentaires représentent **1 à 3 % de toutes les visites aux urgences** aux États-Unis, et la plupart auraient été évitées avec des soins préventifs.
 
-Et l'écart d'accès est violent : **37 % des Canadiens sans assurance privée** n'ont pas vu de dentiste en 2023, contre 17 % de ceux avec une couverture (Statistique Canada, 2024). Le régime canadien de soins dentaires (RCSD) lancé en 2024 couvre maintenant les enfants, les aînés et les personnes handicapées à faible revenu — un progrès. Mais il exclut encore une grande partie de la population.
+Et l'écart d'accès est violent : **37 % des Canadiens sans assurance privée** n'ont pas vu de dentiste en 2023, contre 17 % de ceux avec une couverture (Statistique Canada, 2024). Le régime canadien de soins dentaires (RCSD) lancé en 2024 couvre maintenant les enfants, les aînés et les personnes handicapées à faible revenu - un progrès. Mais il exclut encore une grande partie de la population.
 
 **La solution n'est pas de tout couvrir à 100 % demain.** C'est :
 1. Intégrer les **soins dentaires préventifs** (nettoyage, dépistage) dans le régime public
@@ -2587,18 +2587,18 @@ Et l'écart d'accès est violent : **37 % des Canadiens sans assurance privée**
 
 ---
 
-## Mythe 4 : « L'anesthésie, c'est trop risqué pour la déléguer — ça prend un médecin »
+## Mythe 4 : « L'anesthésie, c'est trop risqué pour la déléguer - ça prend un médecin »
 
 ### Ce qu'on nous dit
 > « L'anesthésie est le domaine le plus dangereux de la médecine. Un patient peut mourir en 30 secondes. Seuls les anesthésistes formés 13 ans peuvent gérer ça. »
 
 ### La réalité
 
-Aux États-Unis, les **Certified Registered Nurse Anesthetists (CRNA)** pratiquent l'anesthésie de façon autonome depuis plus de 150 ans. Ils administrent **plus de 50 millions d'anesthésies par an**, souvent sans supervision médicale directe — notamment dans les régions rurales où aucun anesthésiste n'est disponible. Les études comparatives (Cochrane, 2016) ne montrent **aucune différence de sécurité** entre les CRNA et les anesthésistes pour les interventions à risque standard.
+Aux États-Unis, les **Certified Registered Nurse Anesthetists (CRNA)** pratiquent l'anesthésie de façon autonome depuis plus de 150 ans. Ils administrent **plus de 50 millions d'anesthésies par an**, souvent sans supervision médicale directe - notamment dans les régions rurales où aucun anesthésiste n'est disponible. Les études comparatives (Cochrane, 2016) ne montrent **aucune différence de sécurité** entre les CRNA et les anesthésistes pour les interventions à risque standard.
 
 Au Royaume-Uni, les **Operating Department Practitioners (ODP)** assistent les anesthésistes et gèrent des aspects techniques de l'anesthésie. En Suède et aux Pays-Bas, les **infirmières anesthésistes** sont la norme depuis des décennies.
 
-Au Canada, la Société canadienne des anesthésiologistes (SCA) maintient que l'anesthésie est une **pratique médicale exclusive** — malgré la preuve internationale du contraire. Les infirmières anesthésistes n'existent tout simplement pas au Canada. **C'est un monopole pur et dur, pas une décision fondée sur les données.**
+Au Canada, la Société canadienne des anesthésiologistes (SCA) maintient que l'anesthésie est une **pratique médicale exclusive** - malgré la preuve internationale du contraire. Les infirmières anesthésistes n'existent tout simplement pas au Canada. **C'est un monopole pur et dur, pas une décision fondée sur les données.**
 
 Résultat : les hôpitaux ruraux au Canada ferment leurs blocs opératoires faute d'anesthésiste, alors qu'une infirmière anesthésiste formée pourrait tenir le bloc pour 80 % des interventions courantes.
 
@@ -2607,7 +2607,7 @@ Résultat : les hôpitaux ruraux au Canada ferment leurs blocs opératoires faut
 
 ---
 
-## Mythe 5 : « La hiérarchie médicale est naturelle — quelqu'un doit diriger »
+## Mythe 5 : « La hiérarchie médicale est naturelle - quelqu'un doit diriger »
 
 ### Ce qu'on nous dit
 > « Dans une équipe de soins, il faut bien un chef. Le médecin a la formation la plus longue. C'est logique que ce soit lui qui prenne les décisions finales. »
@@ -2618,44 +2618,44 @@ Ce qu'on appelle « hiérarchie naturelle » est en fait une **construction hist
 
 Le modèle **Buurtzorg aux Pays-Bas** est la preuve inverse : 10 000 infirmières en équipes autogérées, **sans cadres intermédiaires**, sans hiérarchie médicale. Résultat : satisfaction patient et employé **parmi les plus élevées d'Europe**, coûts **inférieurs** au modèle traditionnel. Parce que les infirmières décident *ensemble* de ce qui est le mieux pour chaque patient, sans attendre une signature.
 
-Les **équipes interprofessionnelles** québécoises (GMF) montrent aussi la voie : quand médecin, infirmière, pharmacien, nutritionniste et travailleur social travaillent en **co-responsabilité**, pas en subordination, les résultats s'améliorent (inscriptions accrues, visites programmées, accessibilité sans rendez-vous — Strumpf et al., 2017).
+Les **équipes interprofessionnelles** québécoises (GMF) montrent aussi la voie : quand médecin, infirmière, pharmacien, nutritionniste et travailleur social travaillent en **co-responsabilité**, pas en subordination, les résultats s'améliorent (inscriptions accrues, visites programmées, accessibilité sans rendez-vous - Strumpf et al., 2017).
 
-> **Un chef d'orchestre ne dirige pas parce qu'il joue de tous les instruments. Il dirige parce qu'il coordonne ceux qui les jouent. Le médecin devrait être un chef d'orchestre, pas un dictateur — et surtout pas un goulot d'étranglement.**
-
----
+> **Un chef d'orchestre ne dirige pas parce qu'il joue de tous les instruments. Il dirige parce qu'il coordonne ceux qui les jouent. Le médecin devrait être un chef d'orchestre, pas un dictateur - et surtout pas un goulot d'étranglement.**
 
 ---
 
-## Mythe 6 : « La médecine naturelle/alternative, c'est la liberté de choix — et ça ne fait de mal à personne »
+---
+
+## Mythe 6 : « La médecine naturelle/alternative, c'est la liberté de choix - et ça ne fait de mal à personne »
 
 ### Ce qu'on nous dit
 > « Si les gens préfèrent l'homéopathie, les huiles essentielles ou l'acupuncture à la médecine conventionnelle, c'est leur droit. La médecine officielle est vendue aux pharmas de toute façon. Au moins le naturel, c'est sans danger. »
 
 ### La réalité
 
-Ce mythe est **le plus triste** de la série. Pas parce qu'il est faux — il l'est — mais parce qu'il révèle que le capitalisme a réussi à **détruire la confiance dans la science** au point que des gens préfèrent de l'eau sucrée à un médicament qui marche.
+Ce mythe est **le plus triste** de la série. Pas parce qu'il est faux - il l'est - mais parce qu'il révèle que le capitalisme a réussi à **détruire la confiance dans la science** au point que des gens préfèrent de l'eau sucrée à un médicament qui marche.
 
 **Voici comment le capitalisme fabrique la méfiance envers la science :**
 
 1. **L'industrie pharmaceutique ment effectivement.** Purdue Pharma a menti sur l'OxyContin (500 000 morts). L'industrie du sucre a caché ses études. L'industrie du tabac a nié le cancer pendant 40 ans. Chaque scandale réel fabrique **10 000 sceptiques légitimes**.
 
-2. **La médecine conventionnelle devient inabordable.** Quand un flacon d'insuline coûte 300 $ et qu'un homéopathe coûte 80 $, le « choix » est forcé par le prix — pas par la conviction. C'est le capitalisme qui crée le problème (inabordabilité), puis le « marché des alternatives » qui vend la « solution » (moins chère, inefficace).
+2. **La médecine conventionnelle devient inabordable.** Quand un flacon d'insuline coûte 300 $ et qu'un homéopathe coûte 80 $, le « choix » est forcé par le prix - pas par la conviction. C'est le capitalisme qui crée le problème (inabordabilité), puis le « marché des alternatives » qui vend la « solution » (moins chère, inefficace).
 
 3. **Les réseaux sociaux amplifient le scepticisme.** L'algorithme de Facebook/YouTube/TikTok favorise le contenu controversé et émotionnel. Une vidéo qui dit « Big Pharma vous cache ce remède miracle » fera 10× plus de vues qu'une vidéo qui explique le mécanisme d'action d'un médicament. La science est chiante. Le complot est excitant.
 
-4. **Les communautés marginalisées sont les plus ciblées.** Les discriminations réelles dans le système de santé (personnes racisées, autochtones, trans) fabriquent une méfiance **légitime** — mais les charlatans la captent pour vendre leurs produits.
+4. **Les communautés marginalisées sont les plus ciblées.** Les discriminations réelles dans le système de santé (personnes racisées, autochtones, trans) fabriquent une méfiance **légitime** - mais les charlatans la captent pour vendre leurs produits.
 
-5. **L'industrie du bien-être (wellness) pèse 6 800 milliards de dollars** — plus que la pharmaceutique. Gwyneth Paltrow, Goop, les influenceurs Instagram : ils vendent des jus détox, des cristaux, des bracelets magnétiques à des prix délirants. **Le capitalisme a trouvé le produit parfait : un produit qui ne peut pas échouer, parce que si tu ne guéris pas, c'est que « tu n'y croyais pas assez ».**
+5. **L'industrie du bien-être (wellness) pèse 6 800 milliards de dollars** - plus que la pharmaceutique. Gwyneth Paltrow, Goop, les influenceurs Instagram : ils vendent des jus détox, des cristaux, des bracelets magnétiques à des prix délirants. **Le capitalisme a trouvé le produit parfait : un produit qui ne peut pas échouer, parce que si tu ne guéris pas, c'est que « tu n'y croyais pas assez ».**
 
 ### Les données
 
-La revue Cochrane (2024) sur l'homéopathie pour les infections respiratoires chez l'enfant conclut : **« Aucune preuve de bénéfice au-delà du placebo. »** L'évaluation du gouvernement australien (NHMRC, 2024) confirme : **environ 42 % des essais cliniques homéopathiques présentent un risque élevé de biais** — et quand on ne garde que les études rigoureuses, l'effet disparaît.
+La revue Cochrane (2024) sur l'homéopathie pour les infections respiratoires chez l'enfant conclut : **« Aucune preuve de bénéfice au-delà du placebo. »** L'évaluation du gouvernement australien (NHMRC, 2024) confirme : **environ 42 % des essais cliniques homéopathiques présentent un risque élevé de biais** - et quand on ne garde que les études rigoureuses, l'effet disparaît.
 
 La méta-analyse systématique de PMC (2023) sur toutes les méta-analyses homéopathiques conclut : **« aucune condition médicale pour laquelle il existe des preuves fiables que l'homéopathie est efficace. »**
 
 **Et le « au moins, c'est sans danger » ?** Faux. Les « remèdes naturels » interagissent avec les vrais médicaments, causent des hémorragies, des hépatites fulminantes (compléments à base de plantes), et surtout **retardent le traitement**. Un cancer traité à l'homéopathie pendant 6 mois avant d'aller voir un vrai oncologue, c'est un cancer qui était soignable et qui ne l'est plus. Steve Jobs lui-même a refusé la chirurgie pour son cancer du pancréas pendant 9 mois, préférant les traitements alternatifs. Résultat : il est mort d'un cancer qui avait un taux de survie de 95 % avec la chirurgie conventionnelle.
 
-> **L'homéopathie, c'est de l'eau dans laquelle on a dilué une molécule jusqu'à ce qu'il n'en reste plus une seule — puis on prétend que l'eau se « souvient » de la molécule. Si l'eau se souvenait de tout ce qu'on y a mis, une baignoire serait un cours d'histoire.**
+> **L'homéopathie, c'est de l'eau dans laquelle on a dilué une molécule jusqu'à ce qu'il n'en reste plus une seule - puis on prétend que l'eau se « souvient » de la molécule. Si l'eau se souvenait de tout ce qu'on y a mis, une baignoire serait un cours d'histoire.**
 
 ### Comment la gauche devrait répondre
 
@@ -2663,17 +2663,17 @@ La réponse de gauche à ce problème **n'est pas « croyez aveuglément en la s
 
 1. **Rendre la médecine conventionnelle GRATUITE et ACCESSIBLE.** Si personne ne choisit entre payer son loyer et payer ses médicaments, l'attrait des alternatives « pas chères » disparaît. La gratuité totale est le meilleur antidote au charlatanisme.
 
-2. **Réguler l'industrie du bien-être avec les mêmes standards que la pharmaceutique.** Aujourd'hui, un complément alimentaire peut être vendu sans preuve d'efficacité ni de sécurité. Exiger des preuves cliniques pour tout produit à allégation santé — comme on le fait pour les médicaments.
+2. **Réguler l'industrie du bien-être avec les mêmes standards que la pharmaceutique.** Aujourd'hui, un complément alimentaire peut être vendu sans preuve d'efficacité ni de sécurité. Exiger des preuves cliniques pour tout produit à allégation santé - comme on le fait pour les médicaments.
 
-3. **Interdire la publicité pour les « thérapies » non prouvées.** Si tu ne peux pas prouver que ton bracelet magnétique guérit l'arthrite, tu n'as pas le droit d'en faire la pub. Aujourd'hui, Goop peut dire n'importe quoi sur son site. La FTC américaine lui a juste infligé une amende de 145 000 $ — soit 0,05 % de son chiffre d'affaires annuel.
+3. **Interdire la publicité pour les « thérapies » non prouvées.** Si tu ne peux pas prouver que ton bracelet magnétique guérit l'arthrite, tu n'as pas le droit d'en faire la pub. Aujourd'hui, Goop peut dire n'importe quoi sur son site. La FTC américaine lui a juste infligé une amende de 145 000 $ - soit 0,05 % de son chiffre d'affaires annuel.
 
-4. **Investir dans l'éducation scientifique dès l'école primaire.** La littératie scientifique n'est pas un luxe — c'est un vaccin cognitif. Apprendre à lire une étude, à distinguer corrélation et causalité, à repérer un biais de sélection. Le modèle finlandais (n°1 mondial en résistance à la désinformation) intègre la littératie médiatique dès le primaire.
+4. **Investir dans l'éducation scientifique dès l'école primaire.** La littératie scientifique n'est pas un luxe - c'est un vaccin cognitif. Apprendre à lire une étude, à distinguer corrélation et causalité, à repérer un biais de sélection. Le modèle finlandais (n°1 mondial en résistance à la désinformation) intègre la littératie médiatique dès le primaire.
 
-5. **Démocratiser la recherche médicale.** Quand la recherche est financée par les pharmas, elle est perçue comme biaisée — et elle l'est souvent. Une recherche publique, transparente, avec des résultats publiés obligatoirement (y compris les résultats négatifs), reconstruit la confiance.
+5. **Démocratiser la recherche médicale.** Quand la recherche est financée par les pharmas, elle est perçue comme biaisée - et elle l'est souvent. Une recherche publique, transparente, avec des résultats publiés obligatoirement (y compris les résultats négatifs), reconstruit la confiance.
 
-6. **Intégrer les thérapies complémentaires validées dans le système public.** Pas l'homéopathie — l'acupuncture pour certaines douleurs chroniques (efficacité modérée mais documentée), la méditation pour l'anxiété, la physiothérapie préventive. Si le système public les offre gratuitement, il coupe l'herbe sous le pied du privé.
+6. **Intégrer les thérapies complémentaires validées dans le système public.** Pas l'homéopathie - l'acupuncture pour certaines douleurs chroniques (efficacité modérée mais documentée), la méditation pour l'anxiété, la physiothérapie préventive. Si le système public les offre gratuitement, il coupe l'herbe sous le pied du privé.
 
-> **La réponse au charlatanisme n'est pas « taisez-vous et croyez les docteurs ». C'est un système de santé gratuit, transparent, et démocratique — où personne n'a BESOIN de croire aux miracles parce que les soins qui marchent sont déjà disponibles sans condition.**
+> **La réponse au charlatanisme n'est pas « taisez-vous et croyez les docteurs ». C'est un système de santé gratuit, transparent, et démocratique - où personne n'a BESOIN de croire aux miracles parce que les soins qui marchent sont déjà disponibles sans condition.**
 
 ## La stratégie intégrée pour Montréal
 
@@ -2681,7 +2681,7 @@ Voici le plan complet, qui combine la répartition des tâches, l'intégration h
 
 ---
 
-### Volet 1 : Équipes de soins primaires élargies — modèle cubain adapté
+### Volet 1 : Équipes de soins primaires élargies - modèle cubain adapté
 
 **Inspiration :** Cuba (consultorios), Buurtzorg (autogestion), GMF québécois (interprofessionnel)
 
@@ -2712,7 +2712,7 @@ Voici le plan complet, qui combine la répartition des tâches, l'intégration h
 - Un pharmacien hospitalier **intégré à l'équipe de sortie** réconcilie tous les médicaments AVANT le départ
 - Le dossier est transmis **instantanément** au pharmacien communautaire via le DSQ (Dossier Santé Québec)
 - Le pharmacien communautaire fait un suivi téléphonique à J+3, J+15, J+30 pour les patients à risque
-- Chaque patient a un **pharmacien désigné** — comme aux Pays-Bas — responsable de l'ensemble de son dossier médicamenteux
+- Chaque patient a un **pharmacien désigné** - comme aux Pays-Bas - responsable de l'ensemble de son dossier médicamenteux
 
 **Bonification :** permettre aux pharmaciens de **prescrire pour toutes les affections listées « mineures »** (pas seulement les 7 actuelles au Québec, mais les 32 de l'Ontario, étendues) + **ajuster toute dose chronique** sans nouvelle ordonnance.
 
@@ -2720,7 +2720,7 @@ Voici le plan complet, qui combine la répartition des tâches, l'intégration h
 
 ### Volet 3 : Soins dentaires intégrés au public préventif
 
-- **Intégrer l'hygiéniste dentaire dans les USQ** — dépistage, nettoyage, éducation (coût : 50 000-70 000 $/an par hygiéniste)
+- **Intégrer l'hygiéniste dentaire dans les USQ** - dépistage, nettoyage, éducation (coût : 50 000-70 000 $/an par hygiéniste)
 - **Cliniques dentaires publiques** dans les CLSC avec dentistes et hygiénistes pour soins de base
 - **Équipes mobiles scolaires** visitant les écoles primaires 2× par an (dépistage + vernis fluoré)
 - **Dental therapists** formés (modèle Saskatchewan historique + Australie) pour les régions éloignées et les communautés autochtones
@@ -2732,14 +2732,14 @@ Voici le plan complet, qui combine la répartition des tâches, l'intégration h
 
 ### Volet 4 : Anesthésie par infirmières spécialisées
 
-- Créer un programme de **Certified Registered Nurse Anesthetist (CRNA) québécois** — formation de 2 ans post-bac en sciences infirmières
+- Créer un programme de **Certified Registered Nurse Anesthetist (CRNA) québécois** - formation de 2 ans post-bac en sciences infirmières
 - Autoriser la pratique autonome pour les chirurgies à risque standard (classe ASA I-II)
 - Supervision médicale obligatoire pour les cas complexes (ASA III-IV)
 - Déployer prioritairement dans les **régions sans anesthésiste** (Côte-Nord, Abitibi, Gaspésie), où des blocs opératoires sont fermés faute de personnel
 
 ---
 
-### Volet 5 : Professions sous-utilisées — déplafonnement
+### Volet 5 : Professions sous-utilisées - déplafonnement
 
 | Profession | Action | Impact |
 |---|---|---|
@@ -2751,7 +2751,7 @@ Voici le plan complet, qui combine la répartition des tâches, l'intégration h
 
 ---
 
-### Volet 6 : Gouvernance et formation — casser le monopole par en haut et par en bas
+### Volet 6 : Gouvernance et formation - casser le monopole par en haut et par en bas
 
 **Par en haut (gouvernance) :**
 - Réformer les **collèges professionnels** : séparer la fonction de « protection du public » (légitime) de la fonction de « défense du territoire professionnel » (illégitime et contre-productive). Créer un **Titre d'Acte Unifié** : si 3 professions peuvent démontrer une compétence équivalente pour un acte, l'acte est ouvert aux 3.
@@ -2800,7 +2800,7 @@ La répartition des tâches en santé n'est pas une question technique. C'est un
 
 L'histoire nous le montre : **chaque fois qu'une civilisation a élargi le cercle des soignants** (les barbiers-chirurgiens médiévaux, les feldshers soviétiques, les barefoot doctors chinois, les consultorios cubains, les infirmières anesthésistes américaines, les Buurtzorg néerlandais), elle a **gagné en couverture, en équité et en efficacité.**
 
-Et chaque fois qu'une profession a rétréci ce cercle pour protéger son turf, elle a **perdu en accès et en résultats** — même si ses membres individuels y ont gagné.
+Et chaque fois qu'une profession a rétréci ce cercle pour protéger son turf, elle a **perdu en accès et en résultats** - même si ses membres individuels y ont gagné.
 
 **Le système de santé québécois a une pénurie de soignants ? Non. Il a une abondance de soignants sous-utilisés et un monopole qui les empêche de travailler.**
 
@@ -2814,20 +2814,20 @@ Le problème n'est pas de former plus de médecins. C'est de **libérer les 320 
 
 ### Répartition des tâches et champs de pratique
 1. Springer (2024). « Effects of task-shifting from PCPs to nurses ». Human Resources for Health
-2. University of Toronto DLSPH (2026). « Expanded Scope: NPs, Pharmacists, Paramedics — Evidence Brief »
+2. University of Toronto DLSPH (2026). « Expanded Scope: NPs, Pharmacists, Paramedics - Evidence Brief »
 3. Strumpf, E. et al. (2017). « Impact of team-based primary care in Quebec (GMF) ». Journal of Health Economics
 4. Journal for Nurse Practitioners (2024). « NP-Pharmacist Collaboration in Telehealth »
 
 ### Pharmacie et hôpital
 5. PMC (2024). « Evaluation of Professional Pharmacy Activities under Advanced Agreements (EPAP) in Quebec »
-6. BMJ Open (2025). « Pharmacist-led medication reconciliation in CKD — Cost-Benefit »
+6. BMJ Open (2025). « Pharmacist-led medication reconciliation in CKD - Cost-Benefit »
 7. Frontiers in Pharmacology (2024). « Pragmatic trial: hospital pharmacist reconciliation »
 8. Community Pharmacy England (2024). « Pharmacy First service »
 9. John et al. (2025). « Pharmacist prescribing for minor ailments in Canada ». BMJ Open
 
 ### Soins dentaires et optométrie
 10. Canadian Dental Association (2023). « Bridging the Financial Gap: Dental Care Ecosystem »
-11. Statistique Canada (2024). « Enquête sur la santé dans les collectivités canadiennes — soins dentaires »
+11. Statistique Canada (2024). « Enquête sur la santé dans les collectivités canadiennes - soins dentaires »
 12. Canadian Association of Optometrists (2026). « National Strategy and Scope Expansion »
 
 ### Anesthésie
@@ -2852,7 +2852,7 @@ Le problème n'est pas de former plus de médecins. C'est de **libérer les 320 
 
 ---
 
-*Dernière mise à jour : 5 septembre 2026. Document vivant — signalez-nous des données, études ou exemples pertinents.*
+*Dernière mise à jour : 5 septembre 2026. Document vivant - signalez-nous des données, études ou exemples pertinents.*
 `,
     contentEn: `Imagine an airport where only the pilot can talk to the control tower.
 
@@ -2862,7 +2862,7 @@ That is, more or less, the Quebec healthcare system.
 
 A doctor takes 10 years to train. A nurse practitioner, 7 years. A pharmacist, 6 years. A clinical nurse, 4 years. A personal support worker, 3 months. All these people know how to do things. But in our hospitals, much of their knowledge remains legally blocked behind a signature that costs 10 years to obtain.
 
-Result: a doctor spends 30 to 40 percent of their time on tasks that a nurse practitioner, a pharmacist, or even an administrative assistant could do just as well — often better, because they were trained specifically for it (Canadian Medical Association, 2023).
+Result: a doctor spends 30 to 40 percent of their time on tasks that a nurse practitioner, a pharmacist, or even an administrative assistant could do just as well - often better, because they were trained specifically for it (Canadian Medical Association, 2023).
 
 **This is not a competence problem. This is a power problem.**
 
@@ -2880,7 +2880,7 @@ In the 19th century, medicine professionalized in North America. Doctors formed 
 
 **It's the medieval guild model transposed to the 21st century:** a closed trade body, with its own entry rules, its own norms, and a legal monopoly over a domain. Except in healthcare, this monopoly governs people's lives.
 
-Other professions (nurses, pharmacists, dentists, midwives, optometrists, physiotherapists) gradually obtained their own recognition — but always below and under medical supervision. They are granted "delegated acts," not real autonomy.
+Other professions (nurses, pharmacists, dentists, midwives, optometrists, physiotherapists) gradually obtained their own recognition - but always below and under medical supervision. They are granted "delegated acts," not real autonomy.
 
 > **In the Middle Ages, barbers had the right to bleed the sick. Today, a respiratory therapist with 4 years of specialized training in airway management cannot adjust a ventilator without a doctor's order.**
 
@@ -2889,7 +2889,7 @@ Other professions (nurses, pharmacists, dentists, midwives, optometrists, physio
 
 ## A Journey Through Time: How Great Civilizations Distributed Care
 
-Before reforming, let's look at how history's best systems solved this problem — because it's a problem every civilization has faced, and several have handled better than us.
+Before reforming, let's look at how history's best systems solved this problem - because it's a problem every civilization has faced, and several have handled better than us.
 
 ### 1. Ancient Egypt (3000-500 BCE): Specialization Without Rigid Hierarchy
 
@@ -2897,21 +2897,21 @@ Egyptian medical papyri (Ebers, Edwin Smith, ~1550 BCE) describe a system where 
 
 ### 2. Rome and Public Health (2nd BCE - 3rd CE): The State That Invested in Infrastructure
 
-Rome understood something we're barely relearning: health is a public matter. Aqueducts, sewers, public baths, food safety — Rome invested massively in what we now call "primary prevention." The Collegium Medicorum (early physician guilds) never restricted access to care for the people. The result: urban life expectancy not matched in Europe until the 19th century.
+Rome understood something we're barely relearning: health is a public matter. Aqueducts, sewers, public baths, food safety - Rome invested massively in what we now call "primary prevention." The Collegium Medicorum (early physician guilds) never restricted access to care for the people. The result: urban life expectancy not matched in Europe until the 19th century.
 
 ### 3. Islamic Bimaristans (9th-14th Century): The Universal Public Hospital
 
-Perhaps the most inspiring example in history. Bimaristans (from "bimar" = sick, "-stan" = place) were free public hospitals, funded by charitable trusts (waqf), open to everyone — regardless of race, religion, gender, or nationality (Encyclopaedia Iranica).
+Perhaps the most inspiring example in history. Bimaristans (from "bimar" = sick, "-stan" = place) were free public hospitals, funded by charitable trusts (waqf), open to everyone - regardless of race, religion, gender, or nationality (Encyclopaedia Iranica).
 
-The first major bimaristan in Baghdad (founded around 805 by Harun al-Rashid) employed specialist physicians AND health practitioners, but also pharmacists with integrated shops, nurses, and physician-administrators. It was in the medieval Islamic world that pharmacy separated from medicine as a distinct profession — without creating a paralyzing hierarchy.
+The first major bimaristan in Baghdad (founded around 805 by Harun al-Rashid) employed specialist physicians AND health practitioners, but also pharmacists with integrated shops, nurses, and physician-administrators. It was in the medieval Islamic world that pharmacy separated from medicine as a distinct profession - without creating a paralyzing hierarchy.
 
-> **Over 1,000 years ago, Baghdad had free public hospitals, open to all, with integrated pharmacists and social services. Montreal in 2026 has 28-week waitlists. This isn't a "public system" crisis — it's civilizational regression.**
+> **Over 1,000 years ago, Baghdad had free public hospitals, open to all, with integrated pharmacists and social services. Montreal in 2026 has 28-week waitlists. This isn't a "public system" crisis - it's civilizational regression.**
 
 ### 4. Soviet Feldshers (19th-20th Century): Solving Shortages Through Delegation
 
-When Tsarist Russia — then the USSR — faced a massive physician shortage in rural areas, it created the feldsher: a semi-professional health practitioner trained in 2-3 years, capable of treating common conditions, delivering babies, and referring serious cases. A direct ancestor of modern physician assistants.
+When Tsarist Russia - then the USSR - faced a massive physician shortage in rural areas, it created the feldsher: a semi-professional health practitioner trained in 2-3 years, capable of treating common conditions, delivering babies, and referring serious cases. A direct ancestor of modern physician assistants.
 
-Documented result (NEJM, 1968; WHO): basic care available everywhere, where university-trained doctors wouldn't go. The feldsher wasn't a "discount doctor" — they were a practitioner trained for a specific need, with a clear perimeter.
+Documented result (NEJM, 1968; WHO): basic care available everywhere, where university-trained doctors wouldn't go. The feldsher wasn't a "discount doctor" - they were a practitioner trained for a specific need, with a clear perimeter.
 
 ### 5. China's Barefoot Doctors (1960s-1980s): Healthcare for 800 Million Peasants
 
@@ -2925,9 +2925,9 @@ Result (WHO, 1970s): a spectacular jump in rural life expectancy, recognized glo
 
 Cuba is the only country in the world to have built task distribution around relationships rather than hospitals. Each consultorio (neighborhood clinic) houses a family doctor + nurse who live in the neighborhood they serve. They know every family, every asthmatic, every diabetic. Polyclinics coordinate 20-40 teams.
 
-Result: ~33,000 family doctors for 11 million people (1:2,500 ratio), over 6% of GDP on health, and health outcomes matching the US at 1/15th the cost — because problems are caught before they become emergencies.
+Result: ~33,000 family doctors for 11 million people (1:2,500 ratio), over 6% of GDP on health, and health outcomes matching the US at 1/15th the cost - because problems are caught before they become emergencies.
 
-> **Cuba bet on the cheapest link in the system — community prevention — and won. We bet on the most expensive link — curative hospitals — and lost.**
+> **Cuba bet on the cheapest link in the system - community prevention - and won. We bet on the most expensive link - curative hospitals - and lost.**
 
 
 ---
@@ -2968,14 +2968,14 @@ For pharmacists: New Brunswick's Rx OUTMAP study evaluated pharmacists prescribi
 
 In the UK, Pharmacy First (2024) lets pharmacists prescribe for 7 common ailments. Preliminary evaluation: decongestion of emergency departments, zero reported safety incidents.
 
-> **The real threat to patient safety isn't the nurse adjusting a prescription — it's the patient giving up because they couldn't see a doctor for 28 weeks.**
+> **The real threat to patient safety isn't the nurse adjusting a prescription - it's the patient giving up because they couldn't see a doctor for 28 weeks.**
 
 ---
 
-## Myth 2: "Pharmacy and Hospital Are Separate Silos — That's Normal"
+## Myth 2: "Pharmacy and Hospital Are Separate Silos - That's Normal"
 
 ### What They Say
-> "The hospital diagnoses and treats; the pharmacy dispenses. Each in its own box — simpler and safer."
+> "The hospital diagnoses and treats; the pharmacy dispenses. Each in its own box - simpler and safer."
 
 ### The Reality
 
@@ -2984,9 +2984,9 @@ The hospital-pharmacy split costs lives and billions. Why?
 - Medication errors at discharge: when a patient leaves hospital with a poorly communicated prescription, the community pharmacist is the last line of defense. But without hospital record access, they often have to guess.
 - The classic case: a patient leaves hospital with 3 new drugs, 2 stopped, 1 dose changed. Their pharmacist sees the old list. The patient takes the wrong dose. Avoidable rehospitalization.
 
-A recent study (BMJ Open, 2025) shows that pharmacist-led medication reconciliation in hospital — a pharmacist integrated into the hospital team verifying all medications — reduces medication errors and generates net savings (fewer rehospitalizations, fewer adverse effects).
+A recent study (BMJ Open, 2025) shows that pharmacist-led medication reconciliation in hospital - a pharmacist integrated into the hospital team verifying all medications - reduces medication errors and generates net savings (fewer rehospitalizations, fewer adverse effects).
 
-In Quebec, hospital pharmacists exist but their power is limited: they advise, they don't prescribe (with exceptions). Bill 41 (2015) is expanding their role — minor ailment prescribing, dose adjustment, prescription extension — but too slowly, too timidly.
+In Quebec, hospital pharmacists exist but their power is limited: they advise, they don't prescribe (with exceptions). Bill 41 (2015) is expanding their role - minor ailment prescribing, dose adjustment, prescription extension - but too slowly, too timidly.
 
 In the Netherlands, every patient has a designated pharmacist who manages their entire medication record, regardless of prescriber. Result: one of the lowest medication error rates in Europe (OECD, 2024).
 
@@ -2994,18 +2994,18 @@ In the Netherlands, every patient has a designated pharmacist who manages their 
 
 ---
 
-## Myth 3: "Dental Care Is a Luxury — Keep It Private"
+## Myth 3: "Dental Care Is a Luxury - Keep It Private"
 
 ### What They Say
 > "The government can't afford to pay for everyone's crowns. Teeth aren't life or death."
 
 ### The Reality
 
-About **95% of dental care in Canada is privately funded.** It's the only health domain fully delivered to the market — and the results are predictable.
+About **95% of dental care in Canada is privately funded.** It's the only health domain fully delivered to the market - and the results are predictable.
 
 An untreated cavity → infection → abscess → sepsis → death. Yes, people die from preventable dental problems in North America. Dental emergencies represent 1-3% of all US ER visits, most avoidable with preventive care.
 
-The access gap is brutal: **37% of Canadians without private insurance** didn't see a dentist in 2023, versus 17% of those with coverage (Statistics Canada, 2024). The Canadian Dental Care Plan (launched 2024) now covers children, seniors, and low-income disabled people — progress. But it still excludes much of the population.
+The access gap is brutal: **37% of Canadians without private insurance** didn't see a dentist in 2023, versus 17% of those with coverage (Statistics Canada, 2024). The Canadian Dental Care Plan (launched 2024) now covers children, seniors, and low-income disabled people - progress. But it still excludes much of the population.
 
 The solution isn't 100% coverage tomorrow. It's:
 1. Integrate preventive dental care (cleaning, screening) into the public plan
@@ -3016,18 +3016,18 @@ The solution isn't 100% coverage tomorrow. It's:
 
 ---
 
-## Myth 4: "Anesthesia Is Too Risky to Delegate — It Needs a Doctor"
+## Myth 4: "Anesthesia Is Too Risky to Delegate - It Needs a Doctor"
 
 ### What They Say
 > "Anesthesia is the most dangerous field in medicine. A patient can die in 30 seconds. Only anesthesiologists with 13 years of training can manage this."
 
 ### The Reality
 
-In the US, Certified Registered Nurse Anesthetists (CRNAs) have practiced autonomously for over 150 years. They deliver **50+ million anesthetics per year**, often without direct physician supervision — especially in rural areas where no anesthesiologist is available. Comparative studies (Cochrane, 2016) show no safety difference between CRNAs and anesthesiologists for standard-risk procedures.
+In the US, Certified Registered Nurse Anesthetists (CRNAs) have practiced autonomously for over 150 years. They deliver **50+ million anesthetics per year**, often without direct physician supervision - especially in rural areas where no anesthesiologist is available. Comparative studies (Cochrane, 2016) show no safety difference between CRNAs and anesthesiologists for standard-risk procedures.
 
 In the UK, Operating Department Practitioners (ODPs) assist anesthesiologists. In Sweden and the Netherlands, nurse anesthetists have been the norm for decades.
 
-In Canada, the Canadian Anesthesiologists' Society (CAS) maintains that anesthesia is exclusively a medical practice — despite international evidence to the contrary. Nurse anesthetists simply don't exist in Canada. This is pure monopoly, not a data-driven decision.
+In Canada, the Canadian Anesthesiologists' Society (CAS) maintains that anesthesia is exclusively a medical practice - despite international evidence to the contrary. Nurse anesthetists simply don't exist in Canada. This is pure monopoly, not a data-driven decision.
 
 Result: rural hospitals in Canada close operating rooms for lack of an anesthesiologist, when a trained nurse anesthetist could staff the OR for 80% of routine procedures.
 
@@ -3036,7 +3036,7 @@ Result: rural hospitals in Canada close operating rooms for lack of an anesthesi
 
 ---
 
-## Myth 5: "Medical Hierarchy Is Natural — Someone Must Lead"
+## Myth 5: "Medical Hierarchy Is Natural - Someone Must Lead"
 
 ### What They Say
 > "In a care team, someone has to be in charge. The doctor has the longest training. It's logical that they make the final decisions."
@@ -3047,42 +3047,42 @@ What we call "natural hierarchy" is actually a historical, corporatist construct
 
 The Buurtzorg model in the Netherlands is the counter-proof: 10,000 nurses in self-managing teams, with no middle management, no medical hierarchy. Result: patient and employee satisfaction among the highest in Europe, costs below the traditional model. Because nurses decide together what's best for each patient, without waiting for a signature.
 
-Quebec's interprofessional teams (GMFs) show the way too: when doctor, nurse, pharmacist, nutritionist, and social worker work in co-responsibility rather than subordination, outcomes improve (increased enrollment, scheduled visits, walk-in accessibility — Strumpf et al., 2017).
+Quebec's interprofessional teams (GMFs) show the way too: when doctor, nurse, pharmacist, nutritionist, and social worker work in co-responsibility rather than subordination, outcomes improve (increased enrollment, scheduled visits, walk-in accessibility - Strumpf et al., 2017).
 
-> **An orchestra conductor doesn't conduct because they play every instrument. They conduct because they coordinate those who do. The doctor should be a conductor, not a dictator — and above all, not a bottleneck.**
+> **An orchestra conductor doesn't conduct because they play every instrument. They conduct because they coordinate those who do. The doctor should be a conductor, not a dictator - and above all, not a bottleneck.**
 
 ---
 
-## Myth 6: "Alternative Medicine Is Freedom of Choice — and It Harms No One"
+## Myth 6: "Alternative Medicine Is Freedom of Choice - and It Harms No One"
 
 ### What They Say
 > "If people prefer homeopathy, essential oils, or acupuncture to conventional medicine, that's their right. Official medicine is bought by pharma anyway. At least natural means safe."
 
 ### The Reality
 
-This myth is **the saddest** of the series. Not because it's false — it is — but because it reveals that capitalism has succeeded in **destroying trust in science** to the point where people prefer sugar water to a medicine that works.
+This myth is **the saddest** of the series. Not because it's false - it is - but because it reveals that capitalism has succeeded in **destroying trust in science** to the point where people prefer sugar water to a medicine that works.
 
 **Here's how capitalism manufactures distrust of science:**
 
 1. **The pharmaceutical industry really does lie.** Purdue Pharma lied about OxyContin (500,000 deaths). The sugar industry hid its studies. The tobacco industry denied cancer for 40 years. Every real scandal creates 10,000 legitimate skeptics.
 
-2. **Conventional medicine becomes unaffordable.** When a vial of insulin costs $300 and a homeopath costs $80, the "choice" is forced by price — not conviction. Capitalism creates the problem (unaffordability), then the "alternative market" sells the "solution" (cheaper, ineffective).
+2. **Conventional medicine becomes unaffordable.** When a vial of insulin costs $300 and a homeopath costs $80, the "choice" is forced by price - not conviction. Capitalism creates the problem (unaffordability), then the "alternative market" sells the "solution" (cheaper, ineffective).
 
 3. **Social networks amplify skepticism.** Facebook/YouTube/TikTok algorithms favor controversial, emotional content. A video saying "Big Pharma is hiding this miracle cure" gets 10x more views than one explaining a drug's mechanism. Science is boring. Conspiracy is exciting.
 
-4. **Marginalized communities are targeted most.** Real discrimination in healthcare (racialized people, Indigenous, trans) creates **legitimate** distrust — but charlatans capture it to sell products.
+4. **Marginalized communities are targeted most.** Real discrimination in healthcare (racialized people, Indigenous, trans) creates **legitimate** distrust - but charlatans capture it to sell products.
 
-5. **The wellness industry is worth $6.8 trillion** — more than pharma. Gwyneth Paltrow, Goop, Instagram influencers sell detox juices, crystals, magnetic bracelets at absurd prices. **Capitalism found the perfect product: one that can't fail, because if you don't heal, it's because "you didn't believe enough."**
+5. **The wellness industry is worth $6.8 trillion** - more than pharma. Gwyneth Paltrow, Goop, Instagram influencers sell detox juices, crystals, magnetic bracelets at absurd prices. **Capitalism found the perfect product: one that can't fail, because if you don't heal, it's because "you didn't believe enough."**
 
 ### The Data
 
-The Cochrane review (2024) on homeopathy for childhood respiratory infections concludes: **"No evidence of benefit beyond placebo."** Australia's NHMRC evaluation (2024) confirms: **about 42% of homeopathic clinical trials have high risk of bias** — and when only rigorous studies remain, the effect vanishes.
+The Cochrane review (2024) on homeopathy for childhood respiratory infections concludes: **"No evidence of benefit beyond placebo."** Australia's NHMRC evaluation (2024) confirms: **about 42% of homeopathic clinical trials have high risk of bias** - and when only rigorous studies remain, the effect vanishes.
 
 The PMC systematic review (2023) of all homeopathy meta-analyses concludes: **"no medical condition for which there is reliable evidence that homeopathy is effective."**
 
 **And "at least it's safe"?** False. "Natural" remedies interact with real medications, cause bleeding, fulminant hepatitis (herbal supplements), and above all **delay treatment**. A cancer treated with homeopathy for 6 months before seeing a real oncologist is a cancer that was treatable and no longer is. Steve Jobs himself refused surgery for pancreatic cancer for 9 months, preferring alternative treatments. Result: he died of a cancer with a 95% survival rate under conventional surgery.
 
-> **Homeopathy is water in which a molecule has been diluted until not a single one remains — then claiming the water "remembers" the molecule. If water remembered everything put in it, a bathtub would be a history course.**
+> **Homeopathy is water in which a molecule has been diluted until not a single one remains - then claiming the water "remembers" the molecule. If water remembered everything put in it, a bathtub would be a history course.**
 
 ### How the Left Should Respond
 
@@ -3090,17 +3090,17 @@ The left's answer isn't "believe blindly in science." Science has been instrumen
 
 1. **Make conventional medicine FREE and ACCESSIBLE.** If nobody has to choose between rent and medications, the appeal of "cheap" alternatives disappears. Full free care is the best antidote to quackery.
 
-2. **Regulate the wellness industry to pharma standards.** Today, a supplement can be sold with no proof of efficacy or safety. Require clinical evidence for any health claim — as we do for drugs.
+2. **Regulate the wellness industry to pharma standards.** Today, a supplement can be sold with no proof of efficacy or safety. Require clinical evidence for any health claim - as we do for drugs.
 
-3. **Ban advertising for unproven "therapies."** If you can't prove your magnetic bracelet cures arthritis, you can't advertise it. Today, Goop can say anything. The US FTC fined it just $145,000 — 0.05% of annual revenue.
+3. **Ban advertising for unproven "therapies."** If you can't prove your magnetic bracelet cures arthritis, you can't advertise it. Today, Goop can say anything. The US FTC fined it just $145,000 - 0.05% of annual revenue.
 
-4. **Invest in science education from primary school.** Scientific literacy isn't a luxury — it's a cognitive vaccine. Learning to read a study, distinguish correlation from causation, spot selection bias. Finland (world #1 in disinformation resistance) integrates media literacy from primary school.
+4. **Invest in science education from primary school.** Scientific literacy isn't a luxury - it's a cognitive vaccine. Learning to read a study, distinguish correlation from causation, spot selection bias. Finland (world #1 in disinformation resistance) integrates media literacy from primary school.
 
-5. **Democratize medical research.** When research is pharma-funded, it's perceived as biased — and often is. Public, transparent research with mandatory publication (including negative results) rebuilds trust.
+5. **Democratize medical research.** When research is pharma-funded, it's perceived as biased - and often is. Public, transparent research with mandatory publication (including negative results) rebuilds trust.
 
-6. **Integrate validated complementary therapies into the public system.** Not homeopathy — acupuncture for certain chronic pain (moderate but documented efficacy), meditation for anxiety, preventive physiotherapy. If the public system offers them free, it cuts the ground from under private quacks.
+6. **Integrate validated complementary therapies into the public system.** Not homeopathy - acupuncture for certain chronic pain (moderate but documented efficacy), meditation for anxiety, preventive physiotherapy. If the public system offers them free, it cuts the ground from under private quacks.
 
-> **The answer to quackery isn't "shut up and trust the doctors." It's a free, transparent, democratic healthcare system — where nobody NEEDS to believe in miracles because the care that works is already available, unconditionally.**
+> **The answer to quackery isn't "shut up and trust the doctors." It's a free, transparent, democratic healthcare system - where nobody NEEDS to believe in miracles because the care that works is already available, unconditionally.**
 ---
 
 ## The Integrated Strategy for Montreal
@@ -3157,9 +3157,9 @@ The future Health Simulator will integrate a Task Distribution sub-module.
 
 Task distribution in healthcare is not a technical question. It's a political one: who gets to heal, and who keeps the monopoly.
 
-History shows us: every time a civilization widened the circle of healers — medieval barber-surgeons, Soviet feldshers, Chinese barefoot doctors, Cuban consultorios, American nurse anesthetists, Dutch Buurtzorg — it gained in coverage, equity, and efficiency.
+History shows us: every time a civilization widened the circle of healers - medieval barber-surgeons, Soviet feldshers, Chinese barefoot doctors, Cuban consultorios, American nurse anesthetists, Dutch Buurtzorg - it gained in coverage, equity, and efficiency.
 
-And every time a profession narrowed that circle to protect its turf, it lost in access and outcomes — even if its individual members gained.
+And every time a profession narrowed that circle to protect its turf, it lost in access and outcomes - even if its individual members gained.
 
 Quebec's healthcare system has a caregiver shortage? No. It has an abundance of underused caregivers and a monopoly preventing them from working.
 
@@ -3174,7 +3174,7 @@ Quebec's healthcare system has a caregiver shortage? No. It has an abundance of 
 2. Strumpf, E. et al. (2017). Impact of team-based primary care in Quebec (GMFs). J Health Economics
 
 ### Pharmacy and Hospital
-3. BMJ Open (2025). Pharmacist-led medication reconciliation — Cost-Benefit
+3. BMJ Open (2025). Pharmacist-led medication reconciliation - Cost-Benefit
 4. John et al. (2025). Pharmacist prescribing for minor ailments in Canada. BMJ Open
 
 ### Dental and Optometry
@@ -3206,7 +3206,7 @@ Quebec's healthcare system has a caregiver shortage? No. It has an abundance of 
 
 ## The Integrated Strategy for Montreal
 
-### Pillar 1: Expanded Primary Care Teams — Adapted Cuban Model
+### Pillar 1: Expanded Primary Care Teams - Adapted Cuban Model
 
 What we build: a Neighborhood Care Unit (NCU) per 5,000-7,000 residents (400 NCUs for Montreal). Composition: 1 Family Physician, 2 Nurse Practitioners, 2 Clinical Nurses, 1 Clinical Pharmacist, 1 Social Worker, 1 Nutritionist, 0.5 Physiotherapist, 1 Admin Assistant.
 
@@ -3214,7 +3214,7 @@ Why it works: 70-80 percent of a family doctor visits could be handled by an NP 
 
 ### Pillar 2: Hospital-Pharmacy-Community Integration
 
-A clinical pharmacist integrated into the discharge team reconciles all medications. The record is transmitted instantly to the community pharmacist via Quebec DSQ. Follow-up calls at day 3, 15, 30. Each patient has a designated pharmacist — as in the Netherlands. Allow pharmacists to prescribe for all minor ailments (Ontario 32, extended) and adjust any chronic dose.
+A clinical pharmacist integrated into the discharge team reconciles all medications. The record is transmitted instantly to the community pharmacist via Quebec DSQ. Follow-up calls at day 3, 15, 30. Each patient has a designated pharmacist - as in the Netherlands. Allow pharmacists to prescribe for all minor ailments (Ontario 32, extended) and adjust any chronic dose.
 
 ### Pillar 3: Preventive Dental Care in the Public System
 
@@ -3222,7 +3222,7 @@ Integrate dental hygienists into NCUs. Public dental clinics in CLSCs. Mobile sc
 
 ### Pillar 4: Nurse Anesthesia
 
-Create Quebec CRNA program — 2 years post-BSN. Autonomous practice for standard-risk surgery. Priority to regions without anesthesiologists.
+Create Quebec CRNA program - 2 years post-BSN. Autonomous practice for standard-risk surgery. Priority to regions without anesthesiologists.
 
 ### Pillar 5: De-Cap Underused Professions
 
@@ -3257,7 +3257,7 @@ The future Health Simulator will integrate a Task Distribution sub-module.
 
 Task distribution in healthcare is not a technical question. It is a political one: who gets to heal, and who keeps the monopoly.
 
-History shows us: every time a civilization widened the circle of healers — medieval barber-surgeons, Soviet feldshers, Chinese barefoot doctors, Cuban consultorios, American nurse anesthetists, Dutch Buurtzorg — it gained in coverage, equity, and efficiency.
+History shows us: every time a civilization widened the circle of healers - medieval barber-surgeons, Soviet feldshers, Chinese barefoot doctors, Cuban consultorios, American nurse anesthetists, Dutch Buurtzorg - it gained in coverage, equity, and efficiency.
 
 And every time a profession narrowed that circle to protect its turf, it lost in access and outcomes.
 
@@ -3273,7 +3273,7 @@ Quebec has a caregiver shortage? No. It has an abundance of underused caregivers
 1. Springer (2024). Effects of task-shifting from PCPs to nurses. Human Resources for Health
 2. Strumpf, E. et al. (2017). Impact of team-based primary care in Quebec. J Health Economics
 3. John et al. (2025). Pharmacist prescribing for minor ailments in Canada. BMJ Open
-4. BMJ Open (2025). Pharmacist-led medication reconciliation — Cost-Benefit
+4. BMJ Open (2025). Pharmacist-led medication reconciliation - Cost-Benefit
 5. Canadian Dental Association (2023). Bridging the Financial Gap
 6. Canadian Association of Optometrists (2026). Strategy and Scope Expansion
 7. Cochrane (2016). Physician vs nurse anaesthetists
@@ -3302,7 +3302,7 @@ Quebec has a caregiver shortage? No. It has an abundance of underused caregivers
     date: "2026-09-10",
     category: "Design & Societe",
     slug: "dark-patterns-democratie-directive-premiere",
-    content: `# Comment les dark patterns détruisent la démocratie — et pourquoi nous avons une Directive Première
+    content: `# Comment les dark patterns détruisent la démocratie - et pourquoi nous avons une Directive Première
 
 > **Propriétaire** : Nebula Forge Digital Studio · **Dernière mise à jour** : 10 septembre 2026
 > **Catégorie** : Design & Société · **Temps de lecture** : 28 minutes
@@ -3315,9 +3315,9 @@ Vous venez de rencontrer un **dark pattern**. Et ce n'est pas un accident de des
 
 Chez Nebula Forge, nous avons une règle qui s'appelle la **Directive Première**. Elle tient en une phrase :
 
-> **Don't Do Evil. Never Do Evil.** Aucun dark pattern. Aucune manipulation. Aucune tromperie. Aucun avantage injuste. Aucune mécanique d'exploitation. Construisez pour la joie, la découverte et la communauté — pas pour l'addiction, le FOMO, ou l'extraction.
+> **Don't Do Evil. Never Do Evil.** Aucun dark pattern. Aucune manipulation. Aucune tromperie. Aucun avantage injuste. Aucune mécanique d'exploitation. Construisez pour la joie, la découverte et la communauté - pas pour l'addiction, le FOMO, ou l'extraction.
 
-Cet article explique **pourquoi cette règle existe**, comment les dark patterns fonctionnent, et — plus important encore — **pourquoi le capitalisme en a BESOIN pour survivre dans le numérique**.
+Cet article explique **pourquoi cette règle existe**, comment les dark patterns fonctionnent, et - plus important encore - **pourquoi le capitalisme en a BESOIN pour survivre dans le numérique**.
 
 ---
 
@@ -3331,7 +3331,7 @@ Cet article explique **pourquoi cette règle existe**, comment les dark patterns
 
 ---
 
-## Mythe 1 : « Les dark patterns sont rares — c'est une minorité d'entreprises malveillantes »
+## Mythe 1 : « Les dark patterns sont rares - c'est une minorité d'entreprises malveillantes »
 
 ### Les données
 
@@ -3341,13 +3341,13 @@ Une étude de l'Université de Princeton (2020) a scanné 53 000 sites web : **1
 
 ---
 
-## Mythe 2 : « Les dark patterns, c'est juste une question de design — c'est pas si grave »
+## Mythe 2 : « Les dark patterns, c'est juste une question de design - c'est pas si grave »
 
-### La taxonomie des dark patterns (Brignull, 2010 — enrichie par Gray et al., CHI 2024)
+### La taxonomie des dark patterns (Brignull, 2010 - enrichie par Gray et al., CHI 2024)
 
 | Catégorie | Définition | Exemple concret | Coût sociétal |
 |---|---|---|---|
-| **Obstruction** | Rendre une action difficile pour décourager l'utilisateur | Se désabonner d'Amazon Prime — 6 pages, 4 boutons piégés | 2,30 G$ de revenus annuels provenant d'abonnements non-désirés (FTC, 2023) |
+| **Obstruction** | Rendre une action difficile pour décourager l'utilisateur | Se désabonner d'Amazon Prime - 6 pages, 4 boutons piégés | 2,30 G$ de revenus annuels provenant d'abonnements non-désirés (FTC, 2023) |
 | **Forced Action** | Forcer l'utilisateur à faire quelque chose pour accéder à ce qu'il veut | Création de compte obligatoire pour lire un article | Normalise l'acceptation forcée ; érode le consentement |
 | **Sneaking** | Cacher ou retarder l'information critique | Frais cachés ajoutés à la dernière étape du checkout (drip pricing) | 25 % de surcoût moyen sur les billets d'avion (CMA UK, 2023) |
 | **Interface Interference** | Manipuler la hiérarchie visuelle pour privilégier une option | Bouton « Accepter tout » en couleur vive, « Refuser » en gris invisible | 88,2 % des bannières cookies violent le RGPD |
@@ -3360,11 +3360,11 @@ Une étude de l'Université de Princeton (2020) a scanné 53 000 sites web : **1
 
 ### Les données
 
-L'étude de Luguri & Strahilevitz (Journal of Legal Analysis, 2021) a testé l'efficacité des dark patterns sur 3 586 participants. Résultat : les dark patterns **doublent le taux d'acceptation** des offres non-désirées — et ce, **indépendamment du niveau d'éducation**.
+L'étude de Luguri & Strahilevitz (Journal of Legal Analysis, 2021) a testé l'efficacité des dark patterns sur 3 586 participants. Résultat : les dark patterns **doublent le taux d'acceptation** des offres non-désirées - et ce, **indépendamment du niveau d'éducation**.
 
 Pire : les dark patterns affectent **davantage les personnes vulnérables**. L'étude de Cambridge University Press (2023) montre que les personnes à faible revenu, les personnes âgées, et les personnes moins éduquées sont **systématiquement plus susceptibles** d'être piégées par les dark patterns.
 
-> **Les dark patterns ne sont pas démocratiques. Ils exploitent les asymétries de pouvoir et de connaissance exactement comme un vendeur de tapis exploite un touriste perdu. Sauf qu'ici, le touriste, c'est tout le monde — et le vendeur a un doctorat en psychologie comportementale et 15 data scientists en support.**
+> **Les dark patterns ne sont pas démocratiques. Ils exploitent les asymétries de pouvoir et de connaissance exactement comme un vendeur de tapis exploite un touriste perdu. Sauf qu'ici, le touriste, c'est tout le monde - et le vendeur a un doctorat en psychologie comportementale et 15 data scientists en support.**
 
 ---
 
@@ -3372,7 +3372,7 @@ Pire : les dark patterns affectent **davantage les personnes vulnérables**. L'�
 
 ### Pourquoi les designers individuels ne peuvent pas gagner
 
-Un designer UX qui dit « je refuse de mettre ce dark pattern » dans une entreprise financée par le VC va simplement se faire remplacer. Le problème n'est pas individuel — il est **structurel**.
+Un designer UX qui dit « je refuse de mettre ce dark pattern » dans une entreprise financée par le VC va simplement se faire remplacer. Le problème n'est pas individuel - il est **structurel**.
 
 Le capital-investissement exige un retour de 10x en 7 ans. Une startup qui ne maximise pas la rétention, le taux de conversion, et la monétisation **meurt**. Les dark patterns sont la réponse rationnelle d'un acteur dans un marché qui punit l'éthique.
 
@@ -3380,7 +3380,7 @@ Le capital-investissement exige un retour de 10x en 7 ans. Une startup qui ne ma
 
 ---
 
-## Mythe 5 : « La régulation va résoudre le problème — on a le RGPD, on a le DSA »
+## Mythe 5 : « La régulation va résoudre le problème - on a le RGPD, on a le DSA »
 
 ### Les données
 
@@ -3390,9 +3390,9 @@ L'étude post-RGPD de Bielova et al. (2025) montre que **88,2 % des bannières c
 
 2. **Les dark patterns sont A/B testés plus vite que les régulateurs ne légifèrent.** Le temps qu'une autorité émette une directive sur un dark pattern spécifique, l'industrie en a créé trois nouveaux.
 
-3. **Les régulateurs n'ont pas les ressources.** La CNIL française a 300 employés pour surveiller l'intégralité des services numériques opérant en France. Meta a 86 000 employés. Ce n'est pas un combat — c'est David sans fronde.
+3. **Les régulateurs n'ont pas les ressources.** La CNIL française a 300 employés pour surveiller l'intégralité des services numériques opérant en France. Meta a 86 000 employés. Ce n'est pas un combat - c'est David sans fronde.
 
-Le rapport de l'Université de Cambridge (MCTD, 2023) issu du Nobel Prize Summit conclut : **la régulation actuelle est insuffisante par conception — elle traite les symptômes, pas la cause structurelle.**
+Le rapport de l'Université de Cambridge (MCTD, 2023) issu du Nobel Prize Summit conclut : **la régulation actuelle est insuffisante par conception - elle traite les symptômes, pas la cause structurelle.**
 
 ---
 
@@ -3403,13 +3403,13 @@ Le rapport de l'Université de Cambridge (MCTD, 2023) issu du Nobel Prize Summit
 Les dark patterns digitaux ont un ancêtre direct : **la publicité mensongère du 20e siècle.**
 
 - **Années 1930** : Les cigarettes Camel prétendent que « plus de docteurs fument Camel que n'importe quelle autre cigarette. » Slogan : inventé. Docteurs : comédiens payés.
-- **Années 1960** : Les céréales Sugar Smacks se renomment « Honey Smacks » — un changement cosmétique pour cacher qu'elles contiennent 56 % de sucre.
+- **Années 1960** : Les céréales Sugar Smacks se renomment « Honey Smacks » - un changement cosmétique pour cacher qu'elles contiennent 56 % de sucre.
 - **Années 1990** : Le concept de « shrinkflation » est documenté : même prix, moins de produit. Une forme de dark pattern physique.
 - **Années 2000** : Les contrats de téléphonie mobile avec frais cachés deviennent la norme.
 
 Les dark patterns ne sont pas une invention du web. Ils sont **l'aboutissement logique d'un siècle d'optimisation de l'extraction commerciale.**
 
-> **Le dark pattern n'est pas né avec le web. Le web a simplement permis de l'automatiser, de le personnaliser, de l'A/B tester en temps réel — et de l'appliquer non plus à 100 000 clients mais à 5 milliards.**
+> **Le dark pattern n'est pas né avec le web. Le web a simplement permis de l'automatiser, de le personnaliser, de l'A/B tester en temps réel - et de l'appliquer non plus à 100 000 clients mais à 5 milliards.**
 
 ---
 
@@ -3428,7 +3428,7 @@ Il existe un **troisième modèle**, documenté par le Platform Cooperativism Co
 | **Coopératif / Bien commun** | Travailleurs + utilisateurs | Fonds publics + cotisations + services optionnels | Maximiser valeur membres -> pro-social design |
 | **Service public numérique** | État / collectivité | Budget public | Maximiser accès universel -> design inclusif |
 
-L'alternative aux dark patterns n'est pas « tout payer ». C'est **un internet où les services essentiels sont financés comme des biens publics — parce qu'ils le sont.**
+L'alternative aux dark patterns n'est pas « tout payer ». C'est **un internet où les services essentiels sont financés comme des biens publics - parce qu'ils le sont.**
 
 > **On ne dit pas « c'est la pub ou payer l'entrée » pour les bibliothèques, les parcs ou les trottoirs. Pourquoi l'accepter pour l'information, la communication et le savoir ?**
 
@@ -3459,7 +3459,7 @@ C'est un combat entre un humain distrait et une machine optimisée. Le résultat
 
 ### 4. Le financement par le venture capital
 
-Le VC exige une croissance de 10x en 7 ans. Une croissance organique, éthique, respectueuse de l'utilisateur ne peut pas produire ce rendement. Les dark patterns ne sont pas un « bonus » — ils sont le **levier mathématique** qui transforme une croissance de 20 % en croissance de 200 %.
+Le VC exige une croissance de 10x en 7 ans. Une croissance organique, éthique, respectueuse de l'utilisateur ne peut pas produire ce rendement. Les dark patterns ne sont pas un « bonus » - ils sont le **levier mathématique** qui transforme une croissance de 20 % en croissance de 200 %.
 
 > **Le capital-investissement ne finance pas des produits. Il finance des machines d'extraction. Et une machine d'extraction qui refuse d'extraire n'est pas financée.**
 
@@ -3471,7 +3471,7 @@ Les dark patterns ne sont pas seulement un problème de consumérisme. Leurs con
 
 ### 1. Érosion de la confiance généralisée
 
-Quand chaque interaction numérique est une tentative de manipulation, la confiance dans les interfaces — et par extension dans les institutions qui les déploient — s'effondre.
+Quand chaque interaction numérique est une tentative de manipulation, la confiance dans les interfaces - et par extension dans les institutions qui les déploient - s'effondre.
 
 Une étude de Nature Human Behaviour (2024) montre que la surcharge informationnelle, dont les dark patterns sont un vecteur majeur, est corrélée à **une baisse de la confiance sociale généralisée** et à une augmentation de l'anxiété.
 
@@ -3481,15 +3481,15 @@ Le principe fondamental de la démocratie libérale est que les citoyens font de
 
 ### 3. Régression fiscale cognitive
 
-L'étude de Lund University sur « Digital Distraction, Attention Regulation, and Inequality » (2024) démontre que **la capacité à résister aux dark patterns est inégalement répartie selon le capital économique et éducatif.** Les dark patterns sont un impôt régressif sur l'attention — les plus vulnérables paient le plus.
+L'étude de Lund University sur « Digital Distraction, Attention Regulation, and Inequality » (2024) démontre que **la capacité à résister aux dark patterns est inégalement répartie selon le capital économique et éducatif.** Les dark patterns sont un impôt régressif sur l'attention - les plus vulnérables paient le plus.
 
 ### 4. Normalisation de la tromperie
 
-Quand les plus grandes entreprises du monde (Meta, Amazon, Google) utilisent des dark patterns à grande échelle sans conséquences, elles envoient un signal : **la tromperie est un outil d'affaires légitime.** Ce signal remonte toute la chaîne — des startups aux PME, des apps mobiles aux sites gouvernementaux.
+Quand les plus grandes entreprises du monde (Meta, Amazon, Google) utilisent des dark patterns à grande échelle sans conséquences, elles envoient un signal : **la tromperie est un outil d'affaires légitime.** Ce signal remonte toute la chaîne - des startups aux PME, des apps mobiles aux sites gouvernementaux.
 
 ### 5. Atrophie de la vigilance collective
 
-Si chaque interface essaie de vous tromper, la vigilance devient épuisante. Les utilisateurs développent une « fatigue du consentement » — ils cliquent « Accepter tout » non pas parce qu'ils consentent, mais parce qu'ils n'en peuvent plus. Cette fatigue les rend plus vulnérables aux manipulations futures. C'est un cercle vicieux.
+Si chaque interface essaie de vous tromper, la vigilance devient épuisante. Les utilisateurs développent une « fatigue du consentement » - ils cliquent « Accepter tout » non pas parce qu'ils consentent, mais parce qu'ils n'en peuvent plus. Cette fatigue les rend plus vulnérables aux manipulations futures. C'est un cercle vicieux.
 
 ---
 
@@ -3504,7 +3504,7 @@ Chez Nebula Forge, la Directive Première n'est pas une posture marketing. C'est
 | Incitation design | Maximiser l'engagement -> dark patterns | Respecter l'utilisateur -> pro-social design |
 | Conséquence d'un dark pattern | Plus de revenus, promotion | Perte de confiance, violation de la Directive Première |
 
-Nos règles de design (documentées dans les Règles IHM de QuestHunt — \`ihm-evaluation-report.md\`, \`pro-social-design-strategy.md\`, \`hud-semiology-and-iconography.md\`) sont la traduction opérationnelle de la Directive Première :
+Nos règles de design (documentées dans les Règles IHM de QuestHunt - \`ihm-evaluation-report.md\`, \`pro-social-design-strategy.md\`, \`hud-semiology-and-iconography.md\`) sont la traduction opérationnelle de la Directive Première :
 
 | Règle QH | Principe | Dark pattern évité |
 |---|---|---|
@@ -3527,12 +3527,12 @@ Le simulateur de redistribution économique de Nebula Forge Web vous permet de m
 
 | Module | Lien avec les dark patterns |
 |---|---|
-| **Nationalisation** | Une plateforme de services numériques publics (santé, éducation, services citoyens) nationalisée n'a aucune incitation aux dark patterns — aucun actionnaire, aucune pub, aucun VC |
+| **Nationalisation** | Une plateforme de services numériques publics (santé, éducation, services citoyens) nationalisée n'a aucune incitation aux dark patterns - aucun actionnaire, aucune pub, aucun VC |
 | **CSGU (Salaire à vie)** | Si les designers ont un salaire à vie, ils peuvent refuser un poste exigeant des dark patterns sans risquer la précarité. L'éthique n'est plus un risque économique. |
-| **Job Guarantee** | L'État employeur en dernier ressort embauche des designers pour des services publics numériques sans extraction — une armée de designers du bien commun |
+| **Job Guarantee** | L'État employeur en dernier ressort embauche des designers pour des services publics numériques sans extraction - une armée de designers du bien commun |
 | **IRP (Impôt de Répartition)** | Taxer le capital pour financer les communs numériques plutôt que dépendre de la pub pour financer les services |
 | **Dépolitisation** | Réduire le lobbying des GAFAM qui freine la régulation des dark patterns. La big tech a dépensé 113 M EUR en lobbying à Bruxelles en 2023 (Corporate Europe Observatory) |
-| **Médias / Démocratie** | Un internet sans dark patterns est un internet où l'information circule sans manipulation structurelle — condition nécessaire d'une démocratie fonctionnelle |
+| **Médias / Démocratie** | Un internet sans dark patterns est un internet où l'information circule sans manipulation structurelle - condition nécessaire d'une démocratie fonctionnelle |
 
 **Et dans le futur ?** Le module « Design & Numérique » du simulateur (planifié) permettra de modéliser directement : le nombre de dark patterns par secteur, le coût sociétal en confiance et en temps perdu, et l'impact d'un financement public des communs numériques sur la qualité des interfaces.
 
@@ -3544,25 +3544,25 @@ Une stratégie socialiste/communiste pour éliminer les dark patterns ne passe p
 
 ### 1. Nationaliser les plateformes d'infrastructure numérique essentielles
 
-Les services de recherche, de messagerie, de cloud, et de réseaux sociaux sont des biens publics — au même titre que les routes, l'électricité et l'eau. Leur nationalisation élimine la pression actionnariale qui produit les dark patterns.
+Les services de recherche, de messagerie, de cloud, et de réseaux sociaux sont des biens publics - au même titre que les routes, l'électricité et l'eau. Leur nationalisation élimine la pression actionnariale qui produit les dark patterns.
 
 **Précédent** : La BBC (service public) n'a pas de dark patterns. Wikipédia (bien commun) n'a pas de dark patterns. Signal (non-profit) n'a pas de dark patterns. Le modèle économique détermine l'interface.
 
 ### 2. Financer les communs numériques par l'impôt, pas par la pub
 
-Une taxe sur la publicité en ligne (modèle Fuchs, 2023 : 2 % du chiffre d'affaires publicitaire des GAFAM) financerait un « Service Public de l'Internet » — hébergement, messagerie, moteur de recherche, réseaux sociaux — sans pub, sans tracking, sans dark patterns.
+Une taxe sur la publicité en ligne (modèle Fuchs, 2023 : 2 % du chiffre d'affaires publicitaire des GAFAM) financerait un « Service Public de l'Internet » - hébergement, messagerie, moteur de recherche, réseaux sociaux - sans pub, sans tracking, sans dark patterns.
 
-### 3. Interdire les dark patterns dans le code — pas dans les guidelines
+### 3. Interdire les dark patterns dans le code - pas dans les guidelines
 
 La loi doit cibler les **architectes du choix**, pas seulement les entreprises. Tout design qui rend une option plus difficile que l'autre pour une raison commerciale doit être *illégal par défaut*. Charge à l'entreprise de prouver que son design est neutre.
 
 ### 4. Former une génération de designers du bien commun
 
-Des écoles publiques de design numérique orientées « services publics et communs » — où on enseigne la sémiologie, l'accessibilité, et l'éthique *avant* l'optimisation de la conversion. Financées par l'État, gratuites pour les étudiants.
+Des écoles publiques de design numérique orientées « services publics et communs » - où on enseigne la sémiologie, l'accessibilité, et l'éthique *avant* l'optimisation de la conversion. Financées par l'État, gratuites pour les étudiants.
 
 ### 5. Construire des plateformes coopératives
 
-Le Platform Cooperativism Consortium recense déjà des centaines d'alternatives : Coopify (livraison), Common Platform (réseau social), InterCooperative Network (infrastructure). Une stratégie de gauche doit financer et promouvoir ces alternatives — pas seulement critiquer les GAFAM.
+Le Platform Cooperativism Consortium recense déjà des centaines d'alternatives : Coopify (livraison), Common Platform (réseau social), InterCooperative Network (infrastructure). Une stratégie de gauche doit financer et promouvoir ces alternatives - pas seulement critiquer les GAFAM.
 
 ---
 
@@ -3570,15 +3570,15 @@ Le Platform Cooperativism Consortium recense déjà des centaines d'alternatives
 
 Les dark patterns ne sont pas une erreur de design. Ils ne sont pas un accident. Ils ne sont pas l'œuvre de quelques pommes pourries.
 
-**Les dark patterns sont l'aboutissement logique d'un système économique qui exige une extraction infinie d'une ressource finie — l'attention humaine.**
+**Les dark patterns sont l'aboutissement logique d'un système économique qui exige une extraction infinie d'une ressource finie - l'attention humaine.**
 
-La Directive Première de Nebula Forge — « Don't Do Evil » — n'est pas une posture morale. C'est une **décision de souveraineté structurelle** : nous refusons de laisser la pression du marché dicter la relation entre nos produits et nos utilisateurs.
+La Directive Première de Nebula Forge - « Don't Do Evil » - n'est pas une posture morale. C'est une **décision de souveraineté structurelle** : nous refusons de laisser la pression du marché dicter la relation entre nos produits et nos utilisateurs.
 
 Et la seule façon de tenir cette promesse à long terme, c'est de **changer le modèle économique qui rend les dark patterns obligatoires.** Pas de réguler le design. Pas de former des designers éthiques. Pas de faire confiance au marché.
 
 Changer le modèle économique. Tout le reste est du sparadrap sur une hémorragie.
 
-> **Tu ne peux pas demander à un designer d'être éthique dans un système qui punit l'éthique. Il faut changer le système — pas le designer. Et la Directive Première, c'est notre premier pas.**
+> **Tu ne peux pas demander à un designer d'être éthique dans un système qui punit l'éthique. Il faut changer le système - pas le designer. Et la Directive Première, c'est notre premier pas.**
 
 ---
 
@@ -3590,7 +3590,7 @@ Changer le modèle économique. Tout le reste est du sparadrap sur une hémorrag
 4. Luguri, J. & Strahilevitz, L. (2021). *Shining a Light on Dark Patterns.* Journal of Legal Analysis, 13(1). DOI: 10.1093/jla/laaa006
 5. Cambridge University Press (2023). *Dark Patterns and Consumer Vulnerability.* Behavioural Public Policy.
 6. Princeton University (2020). *Dark Patterns at Scale: Findings from a Crawl of 53K Shopping Websites.*
-7. MCTD, University of Cambridge (2023). *Deceptive Design Workshop Report — Nobel Prize Summit 2023.*
+7. MCTD, University of Cambridge (2023). *Deceptive Design Workshop Report - Nobel Prize Summit 2023.*
 8. *Digital Distraction, Attention Regulation, and Inequality* (2024). Philosophy & Technology. DOI: 10.1007/s13347-024-00698-z
 9. Nature Human Behaviour (2024). *Protect Our Environment from Information Overload.* DOI: 10.1038/s41562-024-01833-8
 10. Platform Cooperativism Consortium. https://platform.coop
@@ -3601,15 +3601,15 @@ Changer le modèle économique. Tout le reste est du sparadrap sur une hémorrag
 15. RadicalxChange. *The Plural Stack: Rebuilding Digital Foundations from Protocol Up.*
 16. S&D Group, European Parliament (2026). *A Progressive Roadmap for a Sovereign and Democratic European Digital Public Infrastructure.*
 17. CardLinx (2024). *Free Trial Conversion and Retention Report.*
-18. FTC (2023). *Amazon Prime Cancellation — Consumer Complaint Report.*
-19. CMA UK (2023). *Online Choice Architecture — Drip Pricing Investigation.*
+18. FTC (2023). *Amazon Prime Cancellation - Consumer Complaint Report.*
+19. CMA UK (2023). *Online Choice Architecture - Drip Pricing Investigation.*
 20. Corporate Europe Observatory (2023). *Big Tech Lobbying in the EU.*
 
 ---
 
 *Document évolutif. Envoyez-nous vos données, études, exemples pertinents.*
 `,
-    contentEn: `# How Dark Patterns Destroy Democracy — and Why We Have a Prime Directive
+    contentEn: `# How Dark Patterns Destroy Democracy - and Why We Have a Prime Directive
 
 > **Owner**: Nebula Forge Digital Studio · **Last Updated**: September 10, 2026
 > **Category**: Design & Society · **Reading time**: 28 minutes
@@ -3622,9 +3622,9 @@ You just met a **dark pattern**. And it wasn't a design accident. It's a deliber
 
 At Nebula Forge, we have a rule called the **Prime Directive**. It fits in one sentence:
 
-> **Don't Do Evil. Never Do Evil.** No dark patterns. No manipulation. No deception. No unfair advantage. No exploitative incentives. Build for joy, discovery, and community — not addiction, FOMO, or extraction.
+> **Don't Do Evil. Never Do Evil.** No dark patterns. No manipulation. No deception. No unfair advantage. No exploitative incentives. Build for joy, discovery, and community - not addiction, FOMO, or extraction.
 
-This article explains **why this rule exists**, how dark patterns work, and — more importantly — **why capitalism NEEDS them to survive in the digital space.**
+This article explains **why this rule exists**, how dark patterns work, and - more importantly - **why capitalism NEEDS them to survive in the digital space.**
 
 ---
 
@@ -3638,7 +3638,7 @@ This article explains **why this rule exists**, how dark patterns work, and — 
 
 ---
 
-## Myth 1: "Dark Patterns Are Rare — It's Just a Few Bad Actors"
+## Myth 1: "Dark Patterns Are Rare - It's Just a Few Bad Actors"
 
 ### The Data
 
@@ -3647,13 +3647,13 @@ A Princeton University study (2020) scanned 53,000 websites: **11% used at least
 > **This isn't the exception. It's the norm. It's the business model.**
 
 
-## Myth 2: "Dark Patterns Are Just a Design Issue — They're Not That Serious"
+## Myth 2: "Dark Patterns Are Just a Design Issue - They're Not That Serious"
 
-### The Dark Pattern Taxonomy (Brignull, 2010 — enriched by Gray et al., CHI 2024)
+### The Dark Pattern Taxonomy (Brignull, 2010 - enriched by Gray et al., CHI 2024)
 
 | Category | Definition | Concrete Example | Societal Cost |
 |---|---|---|---|
-| **Obstruction** | Making an action deliberately difficult | Unsubscribing from Amazon Prime — 6 pages, 4 deceptive buttons | $2.3B/year from unwanted subscriptions (FTC, 2023) |
+| **Obstruction** | Making an action deliberately difficult | Unsubscribing from Amazon Prime - 6 pages, 4 deceptive buttons | $2.3B/year from unwanted subscriptions (FTC, 2023) |
 | **Forced Action** | Forcing users to do something to access what they want | Mandatory account creation to read an article | Normalizes coerced acceptance; erodes consent |
 | **Sneaking** | Hiding or delaying critical information | Hidden fees added at the last checkout step (drip pricing) | 25% average surcharge on flight tickets (CMA UK, 2023) |
 | **Interface Interference** | Manipulating visual hierarchy to privilege one option | Bright "Accept All" button, grey invisible "Refuse" | 88.2% of cookie banners violate GDPR |
@@ -3666,11 +3666,11 @@ A Princeton University study (2020) scanned 53,000 websites: **11% used at least
 
 ### The Data
 
-Luguri & Strahilevitz (Journal of Legal Analysis, 2021) tested dark pattern effectiveness on 3,586 participants. Result: dark patterns **double the acceptance rate** of unwanted offers — **regardless of education level.**
+Luguri & Strahilevitz (Journal of Legal Analysis, 2021) tested dark pattern effectiveness on 3,586 participants. Result: dark patterns **double the acceptance rate** of unwanted offers - **regardless of education level.**
 
 Worse: dark patterns disproportionately affect vulnerable people. A Cambridge University Press study (2023) shows low-income individuals, the elderly, and less-educated people are **systematically more susceptible** to dark patterns.
 
-> **Dark patterns aren't democratic. They exploit power and knowledge asymmetries exactly like a carpet salesman exploits a lost tourist. Except here, the tourist is everyone — and the salesman has a PhD in behavioral psychology and 15 data scientists on staff.**
+> **Dark patterns aren't democratic. They exploit power and knowledge asymmetries exactly like a carpet salesman exploits a lost tourist. Except here, the tourist is everyone - and the salesman has a PhD in behavioral psychology and 15 data scientists on staff.**
 
 ---
 
@@ -3678,7 +3678,7 @@ Worse: dark patterns disproportionately affect vulnerable people. A Cambridge Un
 
 ### Why Individual Designers Can't Win
 
-A UX designer who says "I refuse to implement this dark pattern" at a VC-funded company will simply be replaced. The problem isn't individual — it's **structural.**
+A UX designer who says "I refuse to implement this dark pattern" at a VC-funded company will simply be replaced. The problem isn't individual - it's **structural.**
 
 Venture capital demands a 10x return in 7 years. A startup that doesn't maximize retention, conversion rate, and monetization **dies.** Dark patterns are the rational response of an actor in a market that punishes ethics.
 
@@ -3686,7 +3686,7 @@ Venture capital demands a 10x return in 7 years. A startup that doesn't maximize
 
 ---
 
-## Myth 5: "Regulation Will Fix This — We Have GDPR, We Have the DSA"
+## Myth 5: "Regulation Will Fix This - We Have GDPR, We Have the DSA"
 
 ### The Data
 
@@ -3696,7 +3696,7 @@ Bielova et al.'s post-GDPR study (2025) shows **88.2% of cookie banners still fa
 
 2. **Dark patterns are A/B tested faster than regulators legislate.** By the time an authority issues guidance on one dark pattern, the industry has created three new ones.
 
-3. **Regulators lack resources.** France's CNIL has 300 employees to monitor all digital services operating in France. Meta has 86,000 employees. This isn't a fight — it's David without a sling.
+3. **Regulators lack resources.** France's CNIL has 300 employees to monitor all digital services operating in France. Meta has 86,000 employees. This isn't a fight - it's David without a sling.
 
 ---
 
@@ -3707,13 +3707,13 @@ Bielova et al.'s post-GDPR study (2025) shows **88.2% of cookie banners still fa
 Digital dark patterns have a direct ancestor: **20th-century false advertising.**
 
 - **1930s**: Camel cigarettes claim "More doctors smoke Camels than any other cigarette." Slogan: invented. Doctors: paid actors.
-- **1960s**: Sugar Smacks cereal rebrands as "Honey Smacks" — a cosmetic change hiding 56% sugar content.
-- **1990s**: "Shrinkflation" documented — same price, less product. A physical dark pattern.
+- **1960s**: Sugar Smacks cereal rebrands as "Honey Smacks" - a cosmetic change hiding 56% sugar content.
+- **1990s**: "Shrinkflation" documented - same price, less product. A physical dark pattern.
 - **2000s**: Mobile phone contracts with hidden fees become standard.
 
 Dark patterns aren't a web invention. They're **the logical culmination of a century of optimizing commercial extraction.**
 
-> **The dark pattern wasn't born with the web. The web just let us automate it, personalize it, A/B test it in real time — and apply it not to 100,000 customers but to 5 billion.**
+> **The dark pattern wasn't born with the web. The web just let us automate it, personalize it, A/B test it in real time - and apply it not to 100,000 customers but to 5 billion.**
 
 ---
 
@@ -3732,7 +3732,7 @@ There is a **third model**, documented by the Platform Cooperativism Consortium 
 | **Cooperative / Commons** | Workers + users | Public funds + member dues + optional paid services | Maximize member value -> pro-social design |
 | **Public Digital Service** | State / community | Public budget (like a library) | Maximize universal access -> inclusive design |
 
-The alternative to dark patterns isn't "pay for everything." It's **an internet where essential services are funded as public goods — because that's what they are.**
+The alternative to dark patterns isn't "pay for everything." It's **an internet where essential services are funded as public goods - because that's what they are.**
 
 > **We don't say "it's ads or pay at the door" for libraries, parks, or sidewalks. Why accept it for information, communication, and knowledge?**
 
@@ -3762,7 +3762,7 @@ It's a fight between a distracted human and an optimized machine. The outcome is
 
 ### 4. Venture Capital Funding
 
-VC demands 10x growth in 7 years. Organic, ethical, user-respecting growth cannot produce that return. Dark patterns aren't a "bonus" — they're the **mathematical lever** that turns 20% growth into 200% growth.
+VC demands 10x growth in 7 years. Organic, ethical, user-respecting growth cannot produce that return. Dark patterns aren't a "bonus" - they're the **mathematical lever** that turns 20% growth into 200% growth.
 
 > **Venture capital doesn't fund products. It funds extraction machines. And an extraction machine that refuses to extract doesn't get funded.**
 
@@ -3774,7 +3774,7 @@ Dark patterns aren't just a consumerism problem. Their consequences run deep:
 
 ### 1. Erosion of Generalized Trust
 
-When every digital interaction is an attempted manipulation, trust in interfaces — and by extension in the institutions deploying them — collapses.
+When every digital interaction is an attempted manipulation, trust in interfaces - and by extension in the institutions deploying them - collapses.
 
 A Nature Human Behaviour study (2024) shows information overload, of which dark patterns are a major vector, correlates with **decreased generalized social trust** and increased anxiety.
 
@@ -3784,15 +3784,15 @@ The fundamental premise of liberal democracy is that citizens make informed choi
 
 ### 3. Cognitive Regressive Taxation
 
-The Lund University study on "Digital Distraction, Attention Regulation, and Inequality" (2024) demonstrates that **the ability to resist dark patterns is unequally distributed by economic and educational capital.** Dark patterns are a regressive tax on attention — the most vulnerable pay the most.
+The Lund University study on "Digital Distraction, Attention Regulation, and Inequality" (2024) demonstrates that **the ability to resist dark patterns is unequally distributed by economic and educational capital.** Dark patterns are a regressive tax on attention - the most vulnerable pay the most.
 
 ### 4. Normalization of Deception
 
-When the world's largest companies (Meta, Amazon, Google) use dark patterns at scale without consequences, they send a signal: **deception is a legitimate business tool.** This signal propagates throughout the entire chain — from startups to SMBs, from mobile apps to government sites.
+When the world's largest companies (Meta, Amazon, Google) use dark patterns at scale without consequences, they send a signal: **deception is a legitimate business tool.** This signal propagates throughout the entire chain - from startups to SMBs, from mobile apps to government sites.
 
 ### 5. Atrophy of Collective Vigilance
 
-If every interface tries to trick you, vigilance becomes exhausting. Users develop "consent fatigue" — they click "Accept All" not because they consent, but because they can't take it anymore. This fatigue makes them more vulnerable to future manipulations. A vicious circle.
+If every interface tries to trick you, vigilance becomes exhausting. Users develop "consent fatigue" - they click "Accept All" not because they consent, but because they can't take it anymore. This fatigue makes them more vulnerable to future manipulations. A vicious circle.
 
 ---
 
@@ -3830,12 +3830,12 @@ Our Economic Redistribution Simulator lets you model these transformations:
 
 | Module | Connection to Dark Patterns |
 |---|---|
-| **Nationalization** | A nationalized public digital services platform (health, education, civic services) has zero incentive for dark patterns — no shareholders, no ads, no VC |
+| **Nationalization** | A nationalized public digital services platform (health, education, civic services) has zero incentive for dark patterns - no shareholders, no ads, no VC |
 | **CSGU (Lifetime Wage)** | If designers have a lifetime wage, they can refuse jobs demanding dark patterns without risking precarity. Ethics is no longer an economic risk. |
-| **Job Guarantee** | The government as employer of last resort can hire designers to build public digital services — an army of designers for the common good |
+| **Job Guarantee** | The government as employer of last resort can hire designers to build public digital services - an army of designers for the common good |
 | **IRP (Distribution Tax)** | Tax capital to fund digital commons rather than depending on ads to fund services |
 | **Depoliticization** | Reduce Big Tech lobbying that blocks dark pattern regulation. Big Tech spent 113M EUR lobbying in Brussels in 2023 (Corporate Europe Observatory) |
-| **Media / Democracy** | An internet without dark patterns is one where information flows without structural manipulation — a necessary condition for functional democracy |
+| **Media / Democracy** | An internet without dark patterns is one where information flows without structural manipulation - a necessary condition for functional democracy |
 
 **And in the future?** The planned "Design & Digital" module of the simulator will let you directly model: dark pattern prevalence by sector, the societal cost in trust and lost time, and the impact of publicly funding digital commons on interface quality.
 
@@ -3847,25 +3847,25 @@ A socialist/communist strategy to eliminate dark patterns doesn't go through "mo
 
 ### 1. Nationalize Essential Digital Infrastructure Platforms
 
-Search, messaging, cloud, and social networking services are public goods — just like roads, electricity, and water. Their nationalization removes the shareholder pressure that produces dark patterns.
+Search, messaging, cloud, and social networking services are public goods - just like roads, electricity, and water. Their nationalization removes the shareholder pressure that produces dark patterns.
 
 **Precedent**: The BBC (public service) has no dark patterns. Wikipedia (commons) has no dark patterns. Signal (non-profit) has no dark patterns. The economic model determines the interface.
 
 ### 2. Fund Digital Commons Through Taxation, Not Advertising
 
-A tax on online advertising (Fuchs model, 2023: 2% of GAFAM advertising revenue) would fund a "Public Service Internet" — hosting, messaging, search engine, social networks — with no ads, no tracking, no dark patterns.
+A tax on online advertising (Fuchs model, 2023: 2% of GAFAM advertising revenue) would fund a "Public Service Internet" - hosting, messaging, search engine, social networks - with no ads, no tracking, no dark patterns.
 
-### 3. Ban Dark Patterns in Code — Not in Guidelines
+### 3. Ban Dark Patterns in Code - Not in Guidelines
 
 Laws must target **choice architects**, not just companies. Any design that makes one option harder than another for commercial reasons should be *illegal by default.* The company bears the burden of proof that its design is neutral.
 
 ### 4. Train a Generation of Common-Good Designers
 
-Public digital design schools oriented toward "public services and commons" — where semiology, accessibility, and ethics are taught *before* conversion optimization. State-funded, free for students.
+Public digital design schools oriented toward "public services and commons" - where semiology, accessibility, and ethics are taught *before* conversion optimization. State-funded, free for students.
 
 ### 5. Build Cooperative Platforms
 
-The Platform Cooperativism Consortium already catalogs hundreds of alternatives: Coopify (delivery), Common Platform (social network), InterCooperative Network (infrastructure). A left strategy must fund and promote these alternatives — not just criticize GAFAM.
+The Platform Cooperativism Consortium already catalogs hundreds of alternatives: Coopify (delivery), Common Platform (social network), InterCooperative Network (infrastructure). A left strategy must fund and promote these alternatives - not just criticize GAFAM.
 
 ---
 
@@ -3873,15 +3873,15 @@ The Platform Cooperativism Consortium already catalogs hundreds of alternatives:
 
 Dark patterns are not a design mistake. They are not an accident. They are not the work of a few bad apples.
 
-**Dark patterns are the logical culmination of an economic system that demands infinite extraction from a finite resource — human attention.**
+**Dark patterns are the logical culmination of an economic system that demands infinite extraction from a finite resource - human attention.**
 
-Nebula Forge's Prime Directive — "Don't Do Evil" — is not a moral posture. It is a **decision of structural sovereignty**: we refuse to let market pressure dictate the relationship between our products and our users.
+Nebula Forge's Prime Directive - "Don't Do Evil" - is not a moral posture. It is a **decision of structural sovereignty**: we refuse to let market pressure dictate the relationship between our products and our users.
 
 And the only way to keep this promise over the long term is to **change the economic model that makes dark patterns mandatory.** Not regulate design. Not train ethical designers. Not trust the market.
 
 Change the economic model. Everything else is a band-aid on a hemorrhage.
 
-> **You can't ask a designer to be ethical in a system that punishes ethics. You have to change the system — not the designer. And the Prime Directive is our first step.**
+> **You can't ask a designer to be ethical in a system that punishes ethics. You have to change the system - not the designer. And the Prime Directive is our first step.**
 
 ---
 
@@ -3893,7 +3893,7 @@ Change the economic model. Everything else is a band-aid on a hemorrhage.
 4. Luguri, J. & Strahilevitz, L. (2021). *Shining a Light on Dark Patterns.* J. Legal Analysis, 13(1).
 5. Cambridge University Press (2023). *Dark Patterns and Consumer Vulnerability.* Behavioural Public Policy.
 6. Princeton University (2020). *Dark Patterns at Scale: A Crawl of 53K Shopping Websites.*
-7. MCTD, University of Cambridge (2023). *Deceptive Design Workshop Report — Nobel Prize Summit 2023.*
+7. MCTD, University of Cambridge (2023). *Deceptive Design Workshop Report - Nobel Prize Summit 2023.*
 8. Lund University (2024). *Digital Distraction, Attention Regulation, and Inequality.* Philosophy & Technology.
 9. Nature Human Behaviour (2024). *Protect Our Environment from Information Overload.*
 10. Platform Cooperativism Consortium. https://platform.coop
@@ -3902,8 +3902,8 @@ Change the economic model. Everything else is a band-aid on a hemorrhage.
 13. RadicalxChange. *The Plural Stack: Rebuilding Digital Foundations from Protocol Up.*
 14. S&D Group, EU Parliament (2026). *A Progressive Roadmap for a Sovereign and Democratic EU DPI.*
 15. Corporate Europe Observatory (2023). *Big Tech Lobbying in the EU.*
-16. FTC (2023). *Amazon Prime Cancellation — Consumer Complaint Report.*
-17. CMA UK (2023). *Online Choice Architecture — Drip Pricing Investigation.*
+16. FTC (2023). *Amazon Prime Cancellation - Consumer Complaint Report.*
+17. CMA UK (2023). *Online Choice Architecture - Drip Pricing Investigation.*
 18. CardLinx (2024). *Free Trial Conversion and Retention Report.*
 19. Forum on Information & Democracy (2026). *Structural Reform of the Online Advertising Market.*
 
@@ -3920,7 +3920,7 @@ Change the economic model. Everything else is a band-aid on a hemorrhage.
     date: "2026-09-10",
     category: "Design & Societe",
     slug: "semiologie-hud-attention-economie",
-    content: `# Pourquoi un pictogramme au bon endroit est un acte politique — Sémiologie HUD et économie de l'attention
+    content: `# Pourquoi un pictogramme au bon endroit est un acte politique - Sémiologie HUD et économie de l'attention
 
 > **Propriétaire** : Nebula Forge Digital Studio · **Dernière mise à jour** : 10 septembre 2026
 > **Catégorie** : Design & Société · **Temps de lecture** : 18 minutes
@@ -3929,11 +3929,11 @@ Change the economic model. Everything else is a band-aid on a hemorrhage.
 
 ## Ce qu'on nous dit
 
-> « L'interface, c'est juste une question d'esthétique. On met un bouton, une icône, une couleur — tant que ça marche, c'est bon. L'important c'est ce que l'app fait, pas comment elle le montre. »
+> « L'interface, c'est juste une question d'esthétique. On met un bouton, une icône, une couleur - tant que ça marche, c'est bon. L'important c'est ce que l'app fait, pas comment elle le montre. »
 
 ## La réalité
 
-**Chaque pixel d'une interface est une décision politique.** Où placer une information, comment la représenter, ce qu'on cache et ce qu'on montre — ces choix déterminent qui comprend, qui réussit, qui abandonne.
+**Chaque pixel d'une interface est une décision politique.** Où placer une information, comment la représenter, ce qu'on cache et ce qu'on montre - ces choix déterminent qui comprend, qui réussit, qui abandonne.
 
 Chez QuestHunt, nous avons des règles de sémiologie HUD (documentées dans \`hud-semiology-and-iconography.md\` et \`visual-noise-reduction.md\`) qui régissent :
 
@@ -3953,7 +3953,7 @@ Cet article explique **pourquoi ces règles existent**, et comment l'économie d
 
 L'attention humaine est une ressource **finie**. Une méta-analyse (Frontiers in Psychology, 2023) sur la surcharge informationnelle conclut que l'exposition constante à trop d'informations cause : baisse de performance, anxiété, épuisement, et réduction de la satisfaction de vie.
 
-Nature Human Behaviour (2024) a appelé à reconnaître **l'espace informationnel comme faisant partie de notre environnement** — au même titre que l'air et l'eau — et à le protéger comme tel.
+Nature Human Behaviour (2024) a appelé à reconnaître **l'espace informationnel comme faisant partie de notre environnement** - au même titre que l'air et l'eau - et à le protéger comme tel.
 
 > **Tu n'es pas « distrait ». Tu es pollué. Et la pollution informationnelle est conçue, optimisée, et déployée contre toi par des entreprises qui gagnent de l'argent quand tu échoues à te concentrer.**
 
@@ -3963,7 +3963,7 @@ Nature Human Behaviour (2024) a appelé à reconnaître **l'espace informationne
 
 ### Le principe de Progressive Disclosure
 
-Nielsen Norman Group a documenté depuis 20 ans que **montrer toute l'information disponible réduit la compréhension.** Les utilisateurs ne lisent pas — ils scannent. Chaque élément superflu dilue l'attention disponible pour les éléments essentiels.
+Nielsen Norman Group a documenté depuis 20 ans que **montrer toute l'information disponible réduit la compréhension.** Les utilisateurs ne lisent pas - ils scannent. Chaque élément superflu dilue l'attention disponible pour les éléments essentiels.
 
 Chez QuestHunt, nous avons appliqué ce principe en **7 rounds de réduction de bruit visuel** :
 
@@ -3977,7 +3977,7 @@ Chez QuestHunt, nous avons appliqué ce principe en **7 rounds de réduction de 
 | R6 | Touch targets agrandis | Moins d'erreurs, moins de frustration |
 | R7 | Indicateurs « vies » (Shield tokens) | Supprime texte, réduit hauteur |
 
-> **Le minimalisme n'est pas une esthétique. C'est une économie de l'attention. Chaque élément enlevé rend l'utilisateur plus efficace — et moins fatigué.**
+> **Le minimalisme n'est pas une esthétique. C'est une économie de l'attention. Chaque élément enlevé rend l'utilisateur plus efficace - et moins fatigué.**
 
 ---
 
@@ -3985,13 +3985,13 @@ Chez QuestHunt, nous avons appliqué ce principe en **7 rounds de réduction de 
 
 ### La sémiologie des interfaces
 
-Les icônes ne sont pas « universelles » — elles sont **culturellement apprises.** Une loupe signifie « recherche » parce qu'on nous l'a enseigné, pas parce que c'est inné. Dans une culture sans loupes optiques, ce symbole ne veut rien dire.
+Les icônes ne sont pas « universelles » - elles sont **culturellement apprises.** Une loupe signifie « recherche » parce qu'on nous l'a enseigné, pas parce que c'est inné. Dans une culture sans loupes optiques, ce symbole ne veut rien dire.
 
 La règle QH « Position > Icône » est fondée sur la psychologie cognitive : **le cerveau humain mémorise les emplacements spatiaux plus vite et plus durablement que les symboles visuels.** C'est pourquoi :
 
-- Sur votre téléphone, vous trouvez une app par sa position — pas par son icône
-- Dans une voiture, vous trouvez le klaxon par position — pas en lisant un symbole
-- Dans QH, les indicateurs HUD sont **stables** — l'effort de localisation disparaît après la première utilisation
+- Sur votre téléphone, vous trouvez une app par sa position - pas par son icône
+- Dans une voiture, vous trouvez le klaxon par position - pas en lisant un symbole
+- Dans QH, les indicateurs HUD sont **stables** - l'effort de localisation disparaît après la première utilisation
 
 > **Bouger un indicateur entre deux pages, c'est voler l'attention de l'utilisateur pour qu'il réapprenne ce qu'il savait déjà.**
 
@@ -4008,11 +4008,11 @@ Dans le HUD QH :
 - **Ambre** = avertissement (énergie basse)
 - **Gris/désaturé** = indisponible (action impossible)
 
-Ces choix ne sont pas esthétiques. Ils sont **sémiotiques.** La couleur communique un état sans texte, en une fraction de seconde — le temps que le cerveau met à traiter une information visuelle pré-attentive (50-100ms).
+Ces choix ne sont pas esthétiques. Ils sont **sémiotiques.** La couleur communique un état sans texte, en une fraction de seconde - le temps que le cerveau met à traiter une information visuelle pré-attentive (50-100ms).
 
 Les animations suivent la même logique : un « shake » rouge signale une erreur sans lire « Réponse incorrecte ». Un « sparkle » vert signale un succès sans lire « Bravo ». Le joueur **sait** avant de **lire.**
 
-> **Dans un monde idéal, une interface ne devrait pas avoir besoin de texte. Les signes visuels — placement, couleur, forme, animation — devraient suffire. Le texte est l'exception, pas la règle.**
+> **Dans un monde idéal, une interface ne devrait pas avoir besoin de texte. Les signes visuels - placement, couleur, forme, animation - devraient suffire. Le texte est l'exception, pas la règle.**
 
 
 ---
@@ -4027,11 +4027,11 @@ Le modèle d'affaires de la publicité en ligne repose sur une équation simple 
 
 **Revenus = Temps passé sur la plateforme x Prix du marché publicitaire**
 
-Pour maximiser les revenus, il faut maximiser le temps passé. Et pour maximiser le temps passé, il faut **capturer l'attention** — par tous les moyens nécessaires.
+Pour maximiser les revenus, il faut maximiser le temps passé. Et pour maximiser le temps passé, il faut **capturer l'attention** - par tous les moyens nécessaires.
 
 ### 2. La course aux armements attentionnelle
 
-Chaque plateforme ajoute des notifications, des badges rouges, des sons, des vibrations, des résumés automatiques, des suggestions personnalisées — toutes conçues pour **interrompre l'utilisateur et le ramener sur la plateforme.**
+Chaque plateforme ajoute des notifications, des badges rouges, des sons, des vibrations, des résumés automatiques, des suggestions personnalisées - toutes conçues pour **interrompre l'utilisateur et le ramener sur la plateforme.**
 
 Résultat : une « course aux armements attentionnelle » où chaque interface devient plus agressive pour simplement **maintenir** sa part d'attention.
 
@@ -4048,9 +4048,9 @@ Les personnes avec plus de capital économique et éducatif ont plus de ressourc
 
 ### 4. Le « cognitive lock-in »
 
-L'article de 2024 décrit un phénomène plus dangereux que la simple distraction : le **cognitive lock-in** — un état où l'utilisateur n'est plus capable de quitter une plateforme parce que sa charge cognitive est trop élevée pour initier un changement.
+L'article de 2024 décrit un phénomène plus dangereux que la simple distraction : le **cognitive lock-in** - un état où l'utilisateur n'est plus capable de quitter une plateforme parce que sa charge cognitive est trop élevée pour initier un changement.
 
-> **L'objectif final de l'économie de l'attention n'est pas de te distraire. C'est de te verrouiller. Tu n'as plus l'énergie cognitive de partir — alors tu restes, tu scrolles, tu regardes une pub de plus. Et le cycle continue.**
+> **L'objectif final de l'économie de l'attention n'est pas de te distraire. C'est de te verrouiller. Tu n'as plus l'énergie cognitive de partir - alors tu restes, tu scrolles, tu regardes une pub de plus. Et le cycle continue.**
 
 ---
 
@@ -4080,11 +4080,11 @@ Chaque décision forcée (« Accepter les cookies ? », « Activer les notificat
 
 ### 2. Illettrisme fonctionnel induit
 
-Quand chaque interface ment (un bouton qui dit « Non merci » mais qui en fait dit « Oui mais plus tard »), les utilisateurs développent une méfiance généralisée envers le texte. Ils ne lisent plus — ils cliquent au hasard. Cette incapacité acquise à lire les interfaces se généralise à la lecture tout court.
+Quand chaque interface ment (un bouton qui dit « Non merci » mais qui en fait dit « Oui mais plus tard »), les utilisateurs développent une méfiance généralisée envers le texte. Ils ne lisent plus - ils cliquent au hasard. Cette incapacité acquise à lire les interfaces se généralise à la lecture tout court.
 
 ### 3. Inaccessibilité structurelle
 
-L'absence de \`aria-label\`, de focus visible, de contraste suffisant, de structure sémantique — ce n'est pas de la négligence. C'est le résultat direct d'un processus de design qui optimise pour l'utilisateur « moyen » (jeune, voyant, équipé d'un smartphone récent) et ignore délibérément les autres.
+L'absence de \`aria-label\`, de focus visible, de contraste suffisant, de structure sémantique - ce n'est pas de la négligence. C'est le résultat direct d'un processus de design qui optimise pour l'utilisateur « moyen » (jeune, voyant, équipé d'un smartphone récent) et ignore délibérément les autres.
 
 ---
 
@@ -4092,7 +4092,7 @@ L'absence de \`aria-label\`, de focus visible, de contraste suffisant, de struct
 
 | Module | Lien avec la sémiologie et l'attention |
 |---|---|
-| **Nationalisation** | Un service public numérique n'a pas besoin de « capturer l'attention » — il a besoin d'être fonctionnel. Son HUD peut être minimal parce qu'il n'a pas de pub à vendre. |
+| **Nationalisation** | Un service public numérique n'a pas besoin de « capturer l'attention » - il a besoin d'être fonctionnel. Son HUD peut être minimal parce qu'il n'a pas de pub à vendre. |
 | **CSGU** | Le salaire à vie permet aux designers de refuser les missions qui exigent des interfaces extractives. |
 | **Dépolitisation** | Les GAFAM dépensent des milliards en lobbying pour maintenir leur droit à manipuler l'attention. |
 | **Médias / Démocratie** | Une interface d'information publique sans algorithme de rétention = une démocratie qui fonctionne. |
@@ -4113,13 +4113,13 @@ L'absence de \`aria-label\`, de focus visible, de contraste suffisant, de struct
 
 ## Conclusion
 
-La sémiologie d'une interface n'est jamais neutre. Chaque choix — où placer un bouton, quelle couleur lui donner, comment indiquer un état — est un choix politique.
+La sémiologie d'une interface n'est jamais neutre. Chaque choix - où placer un bouton, quelle couleur lui donner, comment indiquer un état - est un choix politique.
 
-Dans un système capitaliste, ces choix sont dictés par **la maximisation de l'engagement** — ce qui produit des interfaces bruyantes, instables, extractives.
+Dans un système capitaliste, ces choix sont dictés par **la maximisation de l'engagement** - ce qui produit des interfaces bruyantes, instables, extractives.
 
-Dans un système socialiste, ils seraient dictés par **la minimisation de l'effort cognitif** — ce qui produit des interfaces calmes, stables, respectueuses.
+Dans un système socialiste, ils seraient dictés par **la minimisation de l'effort cognitif** - ce qui produit des interfaces calmes, stables, respectueuses.
 
-> **Un pictogramme au bon endroit, qui ne bouge pas, qui dit exactement ce qu'il doit dire sans mentir, sans distraire, sans piéger — c'est un petit miracle politique. Et c'est pour ça que nous le documentons, le codifions, et le défendons.**
+> **Un pictogramme au bon endroit, qui ne bouge pas, qui dit exactement ce qu'il doit dire sans mentir, sans distraire, sans piéger - c'est un petit miracle politique. Et c'est pour ça que nous le documentons, le codifions, et le défendons.**
 
 ---
 
@@ -4130,8 +4130,8 @@ Dans un système socialiste, ils seraient dictés par **la minimisation de l'eff
 3. Big Data & Society (2024). *From Attention Economy to Cognitive Lock-ins.* DOI: 10.1177/20539517241275878
 4. Philosophy & Technology (2024). *Digital Distraction, Attention Regulation, and Inequality.* DOI: 10.1007/s13347-024-00698-z
 5. Nielsen, J. *Progressive Disclosure.* Nielsen Norman Group.
-6. WCAG 2.2 — Success Criterion 2.5.8 Target Size (Minimum). W3C.
-7. Fagerholt & Lorentzon (2009). *Beyond the HUD — User Interfaces for Increased Player Immersion.* Chalmers University.
+6. WCAG 2.2 - Success Criterion 2.5.8 Target Size (Minimum). W3C.
+7. Fagerholt & Lorentzon (2009). *Beyond the HUD - User Interfaces for Increased Player Immersion.* Chalmers University.
 8. QuestHunt. *HUD Semiology & Iconography* + *Visual Noise Reduction* docs (2026).
 9. QuestHunt. *IHM Evaluation Report* (2026).
 10. RadicalxChange. *The Plural Stack: Rebuilding Digital Foundations from Protocol Up.*
@@ -4481,10 +4481,10 @@ Sources: Cook et al. 2016, 2022; Kaufman & Flanagan 2015; Niantic 2019-2024; Sca
     date: "2026-09-10",
     category: "Economie politique",
     slug: "economie-jeu-somme-nulle-capitalisme",
-    content: `# L'économie est un jeu à somme nulle — et le capitalisme vous ment à ce sujet
+    content: `# L'économie est un jeu à somme nulle - et le capitalisme vous ment à ce sujet
 
-> **Propriétaire** : Nebula Forge Digital Studio — **Dernière mise à jour** : 10 septembre 2026
-> **Catégorie** : Économie politique — **Temps de lecture** : 30 minutes
+> **Propriétaire** : Nebula Forge Digital Studio - **Dernière mise à jour** : 10 septembre 2026
+> **Catégorie** : Économie politique - **Temps de lecture** : 30 minutes
 
 ---
 
@@ -4492,23 +4492,23 @@ Sources: Cook et al. 2016, 2022; Kaufman & Flanagan 2015; Niantic 2019-2024; Sca
 
 En 2025, le 1 % le plus riche du Canada détenait **24 % de toute la richesse du pays.** Le top 10 % en détenait **53 %.** Le top 20 % : **69 %.** (PBO, 2025)
 
-Pendant ce temps, l'écart de revenu a atteint un **record historique** de 47,1 points de pourcentage — le plus élevé depuis qu«on mesure cette donnée. (StatCan, 2024)
+Pendant ce temps, l'écart de revenu a atteint un **record historique** de 47,1 points de pourcentage - le plus élevé depuis qu«on mesure cette donnée. (StatCan, 2024)
 
 L«année 2025 a empiré la situation : l'écart a continué de se creuser parce que les gains boursiers ont profité aux plus riches, tandis que les salaires des plus pauvres stagnaient. (StatCan, T1 2025)
 
-Et pourtant, on vous répéte depuis 40 ans que « l'économie est un jeu à somme positive » — que la richesse des uns ne vient PAS de l«appauvrissement des autres. Que la croissance profite à tout le monde. Que quand les riches s«enrichissent, tout le monde en bénéficie.
+Et pourtant, on vous répéte depuis 40 ans que « l'économie est un jeu à somme positive » - que la richesse des uns ne vient PAS de l«appauvrissement des autres. Que la croissance profite à tout le monde. Que quand les riches s«enrichissent, tout le monde en bénéficie.
 
-**Cet article va démontrer que c«est faux — et que le mensonge est délibéré.**
+**Cet article va démontrer que c«est faux - et que le mensonge est délibéré.**
 
 ---
 
 ## Ce qu«on nous dit
 
-> « L'économie de marché n«est pas un jeu à somme nulle. Quand quelqu«un crée de la valeur, tout le monde en profite. La richesse se crée, elle ne se transfère pas. C«est pour ça que le capitalisme est meilleur que le socialisme — tout le monde peut gagner. »
+> « L'économie de marché n«est pas un jeu à somme nulle. Quand quelqu«un crée de la valeur, tout le monde en profite. La richesse se crée, elle ne se transfère pas. C«est pour ça que le capitalisme est meilleur que le socialisme - tout le monde peut gagner. »
 
 ## La réalité
 
-**L'économie capitaliste est EXACTEMENT un jeu à somme nulle — mais le système est conçu pour cacher les perdants et célébrer les gagnants.**
+**L'économie capitaliste est EXACTEMENT un jeu à somme nulle - mais le système est conçu pour cacher les perdants et célébrer les gagnants.**
 
 ---
 
@@ -4516,20 +4516,20 @@ Et pourtant, on vous répéte depuis 40 ans que « l'économie est un jeu à som
 
 ### L«origine du mythe
 
-L«expression vient d«un discours de John F. Kennedy en 1963. Dans les années 1950-1960, elle décrivait une réalité partielle : dans les pays industrialisés, tous les groupes de revenu progressaient effectivement — ceux du bas plus rapidement que ceux du haut.
+L«expression vient d«un discours de John F. Kennedy en 1963. Dans les années 1950-1960, elle décrivait une réalité partielle : dans les pays industrialisés, tous les groupes de revenu progressaient effectivement - ceux du bas plus rapidement que ceux du haut.
 
 Mais cette dynamique n«était PAS due au marché. Elle était due à :
 - Des taux d«imposition marginaux de 70-90 % sur les plus hauts revenus (États-Unis, 1945-1963)
 - Des syndicats couvrant 30-35 % de la main-d«oeuvre
 - Une croissance économique de 4-5 % par an (reconstruction d«après-guerre)
 
-Dès que ces conditions ont été démantelées (baisses d«imp{oo}ts Reagan/Thatcher, affaiblissement des syndicats, ralentissement de la croissance) — la marée a continué de monter, mais **seulement pour les yachts.**
+Dès que ces conditions ont été démantelées (baisses d«imp{oo}ts Reagan/Thatcher, affaiblissement des syndicats, ralentissement de la croissance) - la marée a continué de monter, mais **seulement pour les yachts.**
 
 ### Les données
 
 L«étude décisive de Hope & Limberg (LSE, 2022) a analysé 50 ans de baisses d«imp{oo}ts pour les riches dans 18 pays de l«OCDE. Conclusion :
 
-- **Les baisses d«imp{oo}ts pour les riches augmentent les inégalités** — à court et moyen terme
+- **Les baisses d«imp{oo}ts pour les riches augmentent les inégalités** - à court et moyen terme
 - **Elles n«ont AUCUN effet significatif sur la croissance économique ou l«emploi**
 - Le seul effet mesurable : les riches deviennent plus riches
 
@@ -4543,15 +4543,15 @@ L«étude de l«OCDE (2023) sur le découplage salaires-productivité confirme :
 
 ### Les données
 
-Le FMI — pas exactement un repaire de marxistes — a publié une étude (Ostry, Berg & Tsangarides, 2014) qui conclut :
+Le FMI - pas exactement un repaire de marxistes - a publié une étude (Ostry, Berg & Tsangarides, 2014) qui conclut :
 
 - **Une inégalité nette plus faible est corrélée à une croissance plus rapide et plus durable**
-- **La redistribution n«a pas d«effet négatif significatif sur la croissance** — sauf à des niveaux extrémes (qu«aucun pays n«atteint)
+- **La redistribution n«a pas d«effet négatif significatif sur la croissance** - sauf à des niveaux extrémes (qu«aucun pays n«atteint)
 - Un pays qui réduit son inégalité de 1 point de Gini augmente la durée de ses périodes de croissance de **50 %**
 
-Une méta-analyse de 22 pays à haut revenu (Wiley, 2023) confirme : le découplage entre salaires et productivité est causé par **la baisse de la part du travail dans le revenu national** — pas par la technologie, pas par la mondialisation. Par le rapport de force capital-travail.
+Une méta-analyse de 22 pays à haut revenu (Wiley, 2023) confirme : le découplage entre salaires et productivité est causé par **la baisse de la part du travail dans le revenu national** - pas par la technologie, pas par la mondialisation. Par le rapport de force capital-travail.
 
-> **L«inégalité ne stimule pas l«innovation. Elle stimule l«instabilité sociale, la baisse de la demande agrégée, et la montée de l«extréme droite. L«innovation, elle, vient des investissements publics en recherche et éducation — pas des yachts.**
+> **L«inégalité ne stimule pas l«innovation. Elle stimule l«instabilité sociale, la baisse de la demande agrégée, et la montée de l«extréme droite. L«innovation, elle, vient des investissements publics en recherche et éducation - pas des yachts.**
 
 ---
 
@@ -5350,9 +5350,9 @@ Sources: Nature Comms Psych 2025; Stanford Science 2025; Pew 2024; McIntosh 1989
     titleEn: "The Three Pillars of Human Irrationality",
     date: "2026-09-10",
     category: "Philosophie politique",
-    excerpt: "Magie, dualisme, simplification : pourquoi notre cerveau est câblé pour l'irrationalité — et comment le capitalisme exploite ces trois piliers 24h/24.",
-    excerptEn: "Magic, dualism, simplification: why our brains are wired for irrationality — and how capitalism exploits all three pillars around the clock.",
-    content: `# Les trois piliers de l'irrationalité humaine — Magie, dualisme, simplification
+    excerpt: "Magie, dualisme, simplification : pourquoi notre cerveau est câblé pour l'irrationalité - et comment le capitalisme exploite ces trois piliers 24h/24.",
+    excerptEn: "Magic, dualism, simplification: why our brains are wired for irrationality - and how capitalism exploits all three pillars around the clock.",
+    content: `# Les trois piliers de l'irrationalité humaine - Magie, dualisme, simplification
 
 > Nebula Forge Digital Studio · Psychologie politique & Société
 
@@ -5360,7 +5360,7 @@ Sources: Nature Comms Psych 2025; Stanford Science 2025; Pew 2024; McIntosh 1989
 
 Pourquoi des gens intelligents croient-ils que des cristaux guérissent le cancer ? Pourquoi voyons-nous le monde en bien contre mal, gauche contre droite, nous contre eux ? Pourquoi préférons-nous une explication simple et fausse à une explication complexe et vraie ?
 
-La réponse tient en trois piliers cognitifs, documentés par des décennies de recherche. Ce ne sont pas des défauts moraux. Ce sont des **propriétés fondamentales de l'esprit humain** — et le capitalisme les exploite systématiquement.
+La réponse tient en trois piliers cognitifs, documentés par des décennies de recherche. Ce ne sont pas des défauts moraux. Ce sont des **propriétés fondamentales de l'esprit humain** - et le capitalisme les exploite systématiquement.
 
 ---
 
@@ -5370,29 +5370,29 @@ En 2014, une étude publiée dans *SAGE Open* affirmait : **la croyance en la ma
 
 Ce n'est pas un bug. C'est un **sous-produit de notre architecture cognitive**. La recherche en psychologie cognitive (Helsinki, 2021) montre que les croyances paranormales, superstitieuses, magiques et surnaturelles (PSMS) reposent sur quatre biais universels :
 
-1. **La détection d'agence** : voir une intention derrière un événement aléatoire. Un bruit dans la forêt ? Un prédateur, pas le vent. Survivre a favorisé l'hyper-détection — et aujourd'hui, on « détecte » des conspirations, des synchronicités, des signes.
+1. **La détection d'agence** : voir une intention derrière un événement aléatoire. Un bruit dans la forêt ? Un prédateur, pas le vent. Survivre a favorisé l'hyper-détection - et aujourd'hui, on « détecte » des conspirations, des synchronicités, des signes.
 
 2. **Le biais de confirmation** : chercher les preuves qui confirment ce qu'on croit déjà, ignorer ce qui contredit.
 
 3. **La pensée téléologique** : tout a une raison d'être, une finalité. « Pourquoi cette maladie m'arrive-t-elle à MOI ? » La réponse matérialiste (hasard + biologie) est insatisfaisante. La réponse magique (karma, leçon cosmique) est confortable.
 
-4. **Le biais de proportionnalité** : les grands événements doivent avoir de grandes causes. L'assassinat de JFK ne peut PAS être l'œuvre d'un homme seul avec un fusil. Il FAUT une conspiration massive — parce que l'effet est massif.
+4. **Le biais de proportionnalité** : les grands événements doivent avoir de grandes causes. L'assassinat de JFK ne peut PAS être l'œuvre d'un homme seul avec un fusil. Il FAUT une conspiration massive - parce que l'effet est massif.
 
-Une étude du *Journal for the Scientific Study of Religion* (2023) a examiné les moteurs évolutionnaires de la magie. Conclusion : **la magie, la religion et la science coexistent. La sécularisation ne fait pas disparaître la croyance magique — elle la déplace.**
+Une étude du *Journal for the Scientific Study of Religion* (2023) a examiné les moteurs évolutionnaires de la magie. Conclusion : **la magie, la religion et la science coexistent. La sécularisation ne fait pas disparaître la croyance magique - elle la déplace.**
 
 Les gens ne croient plus aux fées. Ils croient aux cristaux, à la loi d'attraction, aux synchronicités, aux thérapies quantiques, à la manifestation.
 
 Le capitalisme a transformé cette prédisposition en un marché de **6 800 milliards de dollars** (le *wellness industry* global). Des coachs vendent la « manifestation » à 5 000 $ le séminaire. Goop vend des œufs de jade à insérer dans le vagin pour « équilibrer les énergies ». Les crypto-monnaies sont de la magie financière : tu prononces les bons mots (blockchain, DeFi, Web3), tu fais le bon rituel (HODL), et la richesse apparaît.
 
-> Nous ne croyons pas à la magie parce que nous sommes stupides. Nous y croyons parce que notre cerveau est câblé pour voir des intentions partout — et que le capitalisme a construit une industrie planétaire pour vendre de la magie *rebrandée*.
+> Nous ne croyons pas à la magie parce que nous sommes stupides. Nous y croyons parce que notre cerveau est câblé pour voir des intentions partout - et que le capitalisme a construit une industrie planétaire pour vendre de la magie *rebrandée*.
 
 ---
 
-## Pilier 2 : Le dualisme — la loi naturelle imaginaire d'opposition
+## Pilier 2 : Le dualisme - la loi naturelle imaginaire d'opposition
 
 En 2015, une équipe de psychologues publiait dans *PubMed* une conclusion fracassante : **les adultes sont des dualistes intuitifs**. Nous séparons spontanément l'esprit du corps. Cette tendance émerge dès 3-4 ans et persiste même chez les matérialistes déclarés.
 
-Des études ultérieures (*Nature Scientific Reports*, 2023 ; *Cognitive Science*, 2023) ont précisé le mécanisme : le dualisme interagit avec l'essentialisme. Nous croyons que chaque chose a une « essence » — et que cette essence détermine si elle appartient à la catégorie A ou à la catégorie B.
+Des études ultérieures (*Nature Scientific Reports*, 2023 ; *Cognitive Science*, 2023) ont précisé le mécanisme : le dualisme interagit avec l'essentialisme. Nous croyons que chaque chose a une « essence » - et que cette essence détermine si elle appartient à la catégorie A ou à la catégorie B.
 
 Le dualisme cognitif déborde largement la question corps/esprit. Il produit la **pensée binaire** :
 - Bien / Mal
@@ -5404,7 +5404,7 @@ Le dualisme cognitif déborde largement la question corps/esprit. Il produit la 
 - Marché / État
 - Capitalisme / Communisme
 
-Nous croyons spontanément — pré-rationnellement — que chaque chose a son contraire, même quand la réalité est un **spectre, pas une dichotomie**.
+Nous croyons spontanément - pré-rationnellement - que chaque chose a son contraire, même quand la réalité est un **spectre, pas une dichotomie**.
 
 Comment le capitalisme exploite ce pilier :
 
@@ -5414,28 +5414,28 @@ Comment le capitalisme exploite ce pilier :
 4. **La gamification** : gagné/perdu, nous contre eux, classement compétitif. Le monde est un scoreboard.
 5. **Le discours de privilège** : privilégié/non-privilégié comme binaire, au lieu d'un spectre intersectionnel où chaque personne est simultanément avantagée sur certains axes et désavantagée sur d'autres.
 
-> Le dualisme est le pilier le plus dangereux parce qu'il est invisible. Nous ne réalisons même pas que nous pensons en oppositions. Le capitalisme n'a pas inventé la pensée binaire — mais il l'a industrialisée plus efficacement qu'aucun autre système.
+> Le dualisme est le pilier le plus dangereux parce qu'il est invisible. Nous ne réalisons même pas que nous pensons en oppositions. Le capitalisme n'a pas inventé la pensée binaire - mais il l'a industrialisée plus efficacement qu'aucun autre système.
 
 ---
 
 ## Pilier 3 : La simplification et le piège d'Occam
 
-Nous préférons les explications simples. Le rasoir d'Occam n'est pas qu'un principe philosophique — c'est un **mécanisme cognitif profond**, documenté expérimentalement (*Cognitive Psychology*, 2024). Nous valorisons l'efficacité cognitive : une explication qui résout le problème avec le minimum d'effort mental est perçue comme plus satisfaisante. C'est un mécanisme adaptatif — économiser l'énergie cognitive était crucial pour la survie.
+Nous préférons les explications simples. Le rasoir d'Occam n'est pas qu'un principe philosophique - c'est un **mécanisme cognitif profond**, documenté expérimentalement (*Cognitive Psychology*, 2024). Nous valorisons l'efficacité cognitive : une explication qui résout le problème avec le minimum d'effort mental est perçue comme plus satisfaisante. C'est un mécanisme adaptatif - économiser l'énergie cognitive était crucial pour la survie.
 
 Mais voici le piège, et il est fascinant.
 
-Une étude récente publiée sur OSF (2025) a découvert un résultat contre-intuitif majeur : **les personnes qui adhèrent aux théories du complot ne préfèrent PAS les explications simples. Elles préfèrent les explications COMPLEXES qui *overfittent* les données** — c'est-à-dire qui expliquent TROP, qui rendent compte de chaque détail, même ceux qui n'ont pas besoin d'explication.
+Une étude récente publiée sur OSF (2025) a découvert un résultat contre-intuitif majeur : **les personnes qui adhèrent aux théories du complot ne préfèrent PAS les explications simples. Elles préfèrent les explications COMPLEXES qui *overfittent* les données** - c'est-à-dire qui expliquent TROP, qui rendent compte de chaque détail, même ceux qui n'ont pas besoin d'explication.
 
-La différence cruciale : ce n'est pas la simplicité qu'elles cherchent. C'est la **CERTITUDE**. Une explication qui rend compte de TOUT — chaque événement, chaque anomalie, chaque coïncidence — élimine l'incertitude. Elle est fausse, mais confortable.
+La différence cruciale : ce n'est pas la simplicité qu'elles cherchent. C'est la **CERTITUDE**. Une explication qui rend compte de TOUT - chaque événement, chaque anomalie, chaque coïncidence - élimine l'incertitude. Elle est fausse, mais confortable.
 
 Le capitalisme exploite ce pilier de façon industrielle :
 - **Théories du complot comme produit** : clics, engagement, publicités. Un complot est un produit viral.
 - **Journalisme *clickbait*** : titres simplistes pour problèmes complexes.
-- **Slogans politiques** : « Make America Great Again » — 5 mots pour expliquer tous vos problèmes.
+- **Slogans politiques** : « Make America Great Again » - 5 mots pour expliquer tous vos problèmes.
 - **Solutions miracles** : cette pilule, ce régime, cette méthode, ce *hack*.
 - **Influenceurs** : des réponses simples et fausses à des questions complexes et vraies.
 
-> Le problème n'est pas que les gens préfèrent les explications simples. Le problème est que le capitalisme a industrialisé la production d'explications simples et fausses — parce qu'elles génèrent plus de clics, de vues et d'argent que les explications complexes et vraies.
+> Le problème n'est pas que les gens préfèrent les explications simples. Le problème est que le capitalisme a industrialisé la production d'explications simples et fausses - parce qu'elles génèrent plus de clics, de vues et d'argent que les explications complexes et vraies.
 
 ---
 
@@ -5466,19 +5466,19 @@ Si les gens comprenaient que :
 
 ...le capitalisme serait en danger existentiel. Son modèle d'affaires repose sur l'exploitation de nos failles cognitives.
 
-> L'irrationalité humaine n'est pas un bug — c'est un marché. Et le capitalisme est le meilleur vendeur que ce marché ait jamais eu.
+> L'irrationalité humaine n'est pas un bug - c'est un marché. Et le capitalisme est le meilleur vendeur que ce marché ait jamais eu.
 
 ---
 
 ## Ce que la gauche devrait faire
 
-1. **Enseigner les biais cognitifs à l'école.** Pas comme option — comme compétence civique fondamentale, au même titre que lire, écrire et compter. Un citoyen qui ne connaît pas ses propres biais est un citoyen manipulable.
+1. **Enseigner les biais cognitifs à l'école.** Pas comme option - comme compétence civique fondamentale, au même titre que lire, écrire et compter. Un citoyen qui ne connaît pas ses propres biais est un citoyen manipulable.
 
 2. **Créer des médias qui récompensent la complexité.** Subventionner le journalisme long, nuancé, qui refuse les fausses symétries et les explications simplistes. Un article qui prend 20 minutes à lire et qui ne contient pas de « méchant » clair.
 
 3. **Construire des plateformes dont l'algorithme optimise la compréhension, pas l'engagement.** Une plateforme publique sans pubs, sans *tracking*, sans maximisation du temps passé. Un algorithme dont le KPI est « a appris quelque chose » plutôt que « a scrollé 47 minutes ».
 
-4. **Réhabiliter le « nous » complexe.** La gauche doit montrer ses désaccords internes comme une force — la preuve qu'on peut penser en nuances *et quand même agir ensemble*. L'unité n'exige pas l'uniformité.
+4. **Réhabiliter le « nous » complexe.** La gauche doit montrer ses désaccords internes comme une force - la preuve qu'on peut penser en nuances *et quand même agir ensemble*. L'unité n'exige pas l'uniformité.
 
 5. **Utiliser les mêmes biais pour le bien.** Si les humains sont câblés pour la magie, racontons des histoires *magiques* sur la solidarité et l'entraide. Si les humains pensent en dualisme, créons un « nous » collectif (la classe, la communauté, l'espèce) contre un problème structurel (le capital, le dérèglement climatique). Si les humains veulent des explications simples, expliquons r > g en une phrase.
 
@@ -5488,13 +5488,13 @@ Si les gens comprenaient que :
 
 Le simulateur de redistribution de Nebula Forge est une réponse directe à ces trois piliers :
 
-- **Contre la magie** : il expose les MÉCANISMES. Pas de forces occultes — des curseurs, des taux, des équations visibles et modifiables. L'économie, c'est des choix politiques, pas des forces mystérieuses.
+- **Contre la magie** : il expose les MÉCANISMES. Pas de forces occultes - des curseurs, des taux, des équations visibles et modifiables. L'économie, c'est des choix politiques, pas des forces mystérieuses.
 
-- **Contre le dualisme** : le spectre économique 0-100 remplace la fausse dichotomie capitalisme/communisme par un gradient continu. Vous n'êtes pas « capitaliste » ou « socialiste » — vous êtes à 43 sur un spectre, avec des politiques spécifiques.
+- **Contre le dualisme** : le spectre économique 0-100 remplace la fausse dichotomie capitalisme/communisme par un gradient continu. Vous n'êtes pas « capitaliste » ou « socialiste » - vous êtes à 43 sur un spectre, avec des politiques spécifiques.
 
 - **Contre la simplification** : les 18 modules montrent que l'économie est un système complexe où tout interagit. Mais chaque module individuel est assez simple pour être compris, et les interconnexions sont visibles.
 
-> Le simulateur est un outil de **littératie cognitive appliquée à l'économie**. Il ne vous dit pas quoi penser. Il vous montre *comment* penser — et comment vous protéger de votre propre cerveau.
+> Le simulateur est un outil de **littératie cognitive appliquée à l'économie**. Il ne vous dit pas quoi penser. Il vous montre *comment* penser - et comment vous protéger de votre propre cerveau.
 
 ---
 
@@ -5502,9 +5502,9 @@ Le simulateur de redistribution de Nebula Forge est une réponse directe à ces 
 
 Les humains ne sont pas irrationnels par hasard. Nous sommes irrationnels de manière **prévisible, structurée, documentable**. Et cette irrationalité prévisible est la matière première la plus rentable du capitalisme de surveillance.
 
-La magie, le dualisme et la simplification ne sont pas des péchés — ce sont des propriétés émergentes de notre cerveau. Le problème n'est pas qu'ils existent. Le problème est que le capitalisme les exploite 24 heures sur 24, 7 jours sur 7, avec des algorithmes optimisés par des armées de docteurs en psychologie comportementale.
+La magie, le dualisme et la simplification ne sont pas des péchés - ce sont des propriétés émergentes de notre cerveau. Le problème n'est pas qu'ils existent. Le problème est que le capitalisme les exploite 24 heures sur 24, 7 jours sur 7, avec des algorithmes optimisés par des armées de docteurs en psychologie comportementale.
 
-La réponse n'est pas de devenir parfaitement rationnel — c'est impossible, et se croire rationnel est le plus grand des biais. La réponse est de **comprendre comment on nous manipule**, et de construire des institutions, des médias et des plateformes qui nous protègent de notre propre cerveau.
+La réponse n'est pas de devenir parfaitement rationnel - c'est impossible, et se croire rationnel est le plus grand des biais. La réponse est de **comprendre comment on nous manipule**, et de construire des institutions, des médias et des plateformes qui nous protègent de notre propre cerveau.
 
 > Un système économique qui dépend de l'irrationalité humaine pour survivre est un système qui a **peur de la vérité**. Et un système qui a peur de la vérité est un système qui peut être vaincu par elle.
 
@@ -5521,7 +5521,7 @@ La réponse n'est pas de devenir parfaitement rationnel — c'est impossible, et
 7. Johnson et al. (2024). *Inside Ockham's Razor: A Mechanism Driving Preferences for Simpler Explanations*. Cognitive Psychology. doi:10.3758/s13421-024-01604-w
 8. Williams et al. (2025). *People Who Endorse Implausible Conspiracy Theories Prefer Complexity to Simplicity*. OSF Preprints.
 9. *Maximally Intuitive, Minimally Evidenced: Universal Cognitive Biases as the Basis for Supernatural Beliefs*. doi:10.31234/osf.io/aubem`,
-    contentEn: `# The Three Pillars of Human Irrationality — Magic, Dualism, and the Simplification Trap
+    contentEn: `# The Three Pillars of Human Irrationality - Magic, Dualism, and the Simplification Trap
 
 > Nebula Forge Digital Studio · Political Psychology & Society
 
@@ -5529,7 +5529,7 @@ La réponse n'est pas de devenir parfaitement rationnel — c'est impossible, et
 
 Why do intelligent people believe crystals cure cancer? Why do we see the world in good vs. evil, left vs. right, us vs. them? Why do we prefer a simple, false explanation over a complex, true one?
 
-The answer lies in three cognitive pillars, documented by decades of research. These aren't moral failings. They're **fundamental properties of the human mind** — and capitalism exploits them systematically.
+The answer lies in three cognitive pillars, documented by decades of research. These aren't moral failings. They're **fundamental properties of the human mind** - and capitalism exploits them systematically.
 
 ---
 
@@ -5539,29 +5539,29 @@ In 2014, a study published in *SAGE Open* stated: **belief in magic is a fundame
 
 This isn't a bug. It's a **byproduct of our cognitive architecture**. Cognitive psychology research (Helsinki, 2021) shows that paranormal, superstitious, magical, and supernatural (PSMS) beliefs rest on four universal biases:
 
-1. **Agency detection**: seeing intent behind random events. A noise in the forest? A predator, not the wind. Survival favored hyper-detection — and today, we "detect" conspiracies, synchronicities, signs.
+1. **Agency detection**: seeing intent behind random events. A noise in the forest? A predator, not the wind. Survival favored hyper-detection - and today, we "detect" conspiracies, synchronicities, signs.
 
 2. **Confirmation bias**: seeking evidence that confirms what we already believe, ignoring what contradicts it.
 
 3. **Teleological thinking**: everything has a purpose, a reason for being. "Why is this disease happening to ME?" The materialist answer (chance + biology) is unsatisfying. The magical answer (karma, cosmic lesson) is comforting.
 
-4. **Proportionality bias**: big events must have big causes. JFK's assassination CAN'T be the work of one man with a rifle. There MUST be a massive conspiracy — because the effect is massive.
+4. **Proportionality bias**: big events must have big causes. JFK's assassination CAN'T be the work of one man with a rifle. There MUST be a massive conspiracy - because the effect is massive.
 
-A study in the *Journal for the Scientific Study of Religion* (2023) examined the evolutionary drivers of magic. Conclusion: **magic, religion, and science coexist. Secularization doesn't eliminate magical belief — it displaces it.**
+A study in the *Journal for the Scientific Study of Religion* (2023) examined the evolutionary drivers of magic. Conclusion: **magic, religion, and science coexist. Secularization doesn't eliminate magical belief - it displaces it.**
 
 People no longer believe in fairies. They believe in crystals, the law of attraction, synchronicities, quantum healing, manifestation.
 
 Capitalism has turned this predisposition into a **$6.8 trillion market** (the global wellness industry). Coaches sell "manifestation" at $5,000 per seminar. Goop sells jade eggs to insert into the vagina to "balance energies." Cryptocurrency is financial magic: you say the right words (blockchain, DeFi, Web3), perform the right ritual (HODL), and wealth appears.
 
-> We don't believe in magic because we're stupid. We believe in it because our brains are wired to see intentions everywhere — and capitalism has built a global industry to sell magic *rebranded*.
+> We don't believe in magic because we're stupid. We believe in it because our brains are wired to see intentions everywhere - and capitalism has built a global industry to sell magic *rebranded*.
 
 ---
 
-## Pillar 2: Dualism — The Imaginary Natural Law of Opposition
+## Pillar 2: Dualism - The Imaginary Natural Law of Opposition
 
 In 2015, a team of psychologists published a striking finding in *PubMed*: **adults are intuitive mind-body dualists**. We spontaneously separate mind from body. This tendency emerges at age 3-4 and persists even in self-declared materialists.
 
-Subsequent studies (*Nature Scientific Reports*, 2023; *Cognitive Science*, 2023) refined the mechanism: dualism interacts with essentialism. We believe everything has an "essence" — and that this essence determines whether it belongs to category A or category B.
+Subsequent studies (*Nature Scientific Reports*, 2023; *Cognitive Science*, 2023) refined the mechanism: dualism interacts with essentialism. We believe everything has an "essence" - and that this essence determines whether it belongs to category A or category B.
 
 Cognitive dualism extends far beyond mind/body questions. It produces **binary thinking**:
 - Good / Evil
@@ -5573,7 +5573,7 @@ Cognitive dualism extends far beyond mind/body questions. It produces **binary t
 - Market / State
 - Capitalism / Communism
 
-We spontaneously — pre-rationally — believe everything has an opposite, even when reality is a **spectrum, not a dichotomy**.
+We spontaneously - pre-rationally - believe everything has an opposite, even when reality is a **spectrum, not a dichotomy**.
 
 How capitalism exploits this pillar:
 
@@ -5583,28 +5583,28 @@ How capitalism exploits this pillar:
 4. **Gamification**: won/lost, us vs. them, competitive ranking. The world is a leaderboard.
 5. **Privilege discourse**: privileged/unprivileged as binary, instead of an intersectional spectrum where every person is simultaneously advantaged on some axes and disadvantaged on others.
 
-> Dualism is the most dangerous pillar because it's invisible. We don't even realize we think in oppositions. Capitalism didn't invent binary thinking — but it industrialized it more effectively than any system before it.
+> Dualism is the most dangerous pillar because it's invisible. We don't even realize we think in oppositions. Capitalism didn't invent binary thinking - but it industrialized it more effectively than any system before it.
 
 ---
 
 ## Pillar 3: Simplification and the Occam Trap
 
-We prefer simple explanations. Occam's razor isn't just a philosophical principle — it's a **deep cognitive mechanism**, experimentally documented (*Cognitive Psychology*, 2024). We value cognitive efficiency: an explanation that solves the problem with minimal mental effort is perceived as more satisfying. It's adaptive — conserving cognitive energy was crucial for survival.
+We prefer simple explanations. Occam's razor isn't just a philosophical principle - it's a **deep cognitive mechanism**, experimentally documented (*Cognitive Psychology*, 2024). We value cognitive efficiency: an explanation that solves the problem with minimal mental effort is perceived as more satisfying. It's adaptive - conserving cognitive energy was crucial for survival.
 
 But here's the trap, and it's fascinating.
 
-A recent study published on OSF (2025) discovered a major counterintuitive finding: **people who endorse conspiracy theories do NOT prefer simple explanations. They prefer COMPLEX explanations that *overfit* the data** — meaning they explain TOO MUCH, accounting for every detail, even those that don't need explanation.
+A recent study published on OSF (2025) discovered a major counterintuitive finding: **people who endorse conspiracy theories do NOT prefer simple explanations. They prefer COMPLEX explanations that *overfit* the data** - meaning they explain TOO MUCH, accounting for every detail, even those that don't need explanation.
 
-The crucial difference: it's not simplicity they're seeking. It's **CERTAINTY**. An explanation that accounts for EVERYTHING — every event, every anomaly, every coincidence — eliminates uncertainty. It's false, but comforting.
+The crucial difference: it's not simplicity they're seeking. It's **CERTAINTY**. An explanation that accounts for EVERYTHING - every event, every anomaly, every coincidence - eliminates uncertainty. It's false, but comforting.
 
 Capitalism exploits this pillar industrially:
 - **Conspiracy theories as product**: clicks, engagement, ads. A conspiracy is a viral product.
 - **Clickbait journalism**: simplistic headlines for complex problems.
-- **Political slogans**: "Make America Great Again" — 5 words to explain all your problems.
+- **Political slogans**: "Make America Great Again" - 5 words to explain all your problems.
 - **Miracle solutions**: this pill, this diet, this method, this *hack*.
 - **Influencers**: simple, false answers to complex, true questions.
 
-> The problem isn't that people prefer simple explanations. The problem is that capitalism has industrialized the production of simple, false explanations — because they generate more clicks, views, and money than complex, true ones.
+> The problem isn't that people prefer simple explanations. The problem is that capitalism has industrialized the production of simple, false explanations - because they generate more clicks, views, and money than complex, true ones.
 
 ---
 
@@ -5635,19 +5635,19 @@ If people understood that:
 
 ...capitalism would face an existential threat. Its business model depends on exploiting our cognitive vulnerabilities.
 
-> Human irrationality isn't a bug — it's a market. And capitalism is the best seller that market has ever had.
+> Human irrationality isn't a bug - it's a market. And capitalism is the best seller that market has ever had.
 
 ---
 
 ## What the Left Should Do
 
-1. **Teach cognitive biases in school.** Not as an elective — as a core civic competency, on par with reading, writing, and arithmetic. A citizen who doesn't know their own biases is a manipulable citizen.
+1. **Teach cognitive biases in school.** Not as an elective - as a core civic competency, on par with reading, writing, and arithmetic. A citizen who doesn't know their own biases is a manipulable citizen.
 
 2. **Create media that rewards complexity.** Subsidize long-form, nuanced journalism that refuses false symmetries and simplistic explanations. A 20-minute article with no clear "villain."
 
 3. **Build platforms whose algorithm optimizes understanding, not engagement.** A public platform without ads, tracking, or time-maximization. An algorithm whose KPI is "learned something" rather than "scrolled for 47 minutes."
 
-4. **Rehabilitate the complex "we."** The left should display its internal disagreements as a strength — proof that you can think in nuances *and still act together*. Unity doesn't require uniformity.
+4. **Rehabilitate the complex "we."** The left should display its internal disagreements as a strength - proof that you can think in nuances *and still act together*. Unity doesn't require uniformity.
 
 5. **Use the same biases for good.** If humans are wired for magic, let's tell *magical* stories about solidarity and mutual aid. If humans think in dualism, let's create a collective "us" (class, community, species) against a structural problem (capital, climate breakdown). If humans want simple explanations, let's explain r > g in one sentence.
 
@@ -5657,13 +5657,13 @@ If people understood that:
 
 The Nebula Forge redistribution simulator is a direct response to these three pillars:
 
-- **Against magic**: it exposes MECHANISMS. No hidden forces — sliders, rates, visible and adjustable equations. Economics is political choices, not mysterious forces.
+- **Against magic**: it exposes MECHANISMS. No hidden forces - sliders, rates, visible and adjustable equations. Economics is political choices, not mysterious forces.
 
-- **Against dualism**: the 0-100 economic spectrum replaces the false capitalism/communism dichotomy with a continuous gradient. You're not "capitalist" or "socialist" — you're at 43 on a spectrum, with specific policies.
+- **Against dualism**: the 0-100 economic spectrum replaces the false capitalism/communism dichotomy with a continuous gradient. You're not "capitalist" or "socialist" - you're at 43 on a spectrum, with specific policies.
 
 - **Against simplification**: the 18 modules show that the economy is a complex system where everything interacts. But each individual module is simple enough to understand, and the interconnections are visible.
 
-> The simulator is a tool for **cognitive literacy applied to economics**. It doesn't tell you what to think. It shows you *how* to think — and how to protect yourself from your own brain.
+> The simulator is a tool for **cognitive literacy applied to economics**. It doesn't tell you what to think. It shows you *how* to think - and how to protect yourself from your own brain.
 
 ---
 
@@ -5671,9 +5671,9 @@ The Nebula Forge redistribution simulator is a direct response to these three pi
 
 Humans aren't irrational by accident. We're irrational in **predictable, structured, documentable** ways. And this predictable irrationality is the most profitable raw material of surveillance capitalism.
 
-Magic, dualism, and simplification aren't sins — they're emergent properties of our brains. The problem isn't that they exist. The problem is that capitalism exploits them 24/7, with algorithms optimized by armies of behavioral psychology PhDs.
+Magic, dualism, and simplification aren't sins - they're emergent properties of our brains. The problem isn't that they exist. The problem is that capitalism exploits them 24/7, with algorithms optimized by armies of behavioral psychology PhDs.
 
-The answer isn't to become perfectly rational — that's impossible, and believing you're rational is the greatest bias of all. The answer is to **understand how we're being manipulated**, and to build institutions, media, and platforms that protect us from our own brains.
+The answer isn't to become perfectly rational - that's impossible, and believing you're rational is the greatest bias of all. The answer is to **understand how we're being manipulated**, and to build institutions, media, and platforms that protect us from our own brains.
 
 > An economic system that depends on human irrationality to survive is a system that's **afraid of the truth**. And a system that's afraid of the truth is a system that can be defeated by it.
 
@@ -5694,23 +5694,23 @@ The answer isn't to become perfectly rational — that's impossible, and believi
   {
     id: "mythe-raretescarcity-capitalisme",
     slug: "mythe-raretescarcity-penurie-artificielle-capitalisme",
-    title: "Le mythe de la rareté — Comment le capitalisme fabrique la pénurie",
-    titleEn: "The Scarcity Myth — How Capitalism Manufactures Shortages",
+    title: "Le mythe de la rareté - Comment le capitalisme fabrique la pénurie",
+    titleEn: "The Scarcity Myth - How Capitalism Manufactures Shortages",
     date: "2026-09-11",
     category: "Économie politique",
-    excerpt: "Y'en a pas assez pour tout le monde est le mensonge le plus rentable du capitalisme. La rareté n'est pas une loi naturelle — c'est fabriqué, entretenu et exploité. Kropotkine, Mullainathan-Shafir, et la tragédie des anticommuns.",
-    excerptEn: "There's not enough to go around is capitalism's most profitable lie. Scarcity isn't a natural law — it's manufactured, maintained, and exploited. Kropotkin, Mullainathan-Shafir, and the tragedy of the anticommons.",
-    content: `# Le mythe de la rareté — Comment le capitalisme fabrique la pénurie pour justifier l'inégalité
+    excerpt: "Y'en a pas assez pour tout le monde est le mensonge le plus rentable du capitalisme. La rareté n'est pas une loi naturelle - c'est fabriqué, entretenu et exploité. Kropotkine, Mullainathan-Shafir, et la tragédie des anticommuns.",
+    excerptEn: "There's not enough to go around is capitalism's most profitable lie. Scarcity isn't a natural law - it's manufactured, maintained, and exploited. Kropotkin, Mullainathan-Shafir, and the tragedy of the anticommons.",
+    content: `# Le mythe de la rareté - Comment le capitalisme fabrique la pénurie pour justifier l'inégalité
 
 > Nebula Forge Digital Studio · Économie politique & Société
 
 ## Hook
 
-On vous a dit que « y'en a pas assez pour tout le monde ». Que la rareté est une loi naturelle, immuable, aussi inévitable que la gravité. Que la concurrence est dans notre ADN. Que ceux qui parlent d'abondance et de partage sont des naïfs — au mieux, des idéalistes déconnectés ; au pire, des ennemis de la prospérité.
+On vous a dit que « y'en a pas assez pour tout le monde ». Que la rareté est une loi naturelle, immuable, aussi inévitable que la gravité. Que la concurrence est dans notre ADN. Que ceux qui parlent d'abondance et de partage sont des naïfs - au mieux, des idéalistes déconnectés ; au pire, des ennemis de la prospérité.
 
 **C'est l'un des mensonges les plus rentables du capitalisme.**
 
-Non seulement il est faux — le monde produit assez pour nourrir, loger, soigner et éduquer chaque être humain — mais il est activement **fabriqué**, entretenu et exploité par un système économique qui a besoin de la rareté pour fonctionner.
+Non seulement il est faux - le monde produit assez pour nourrir, loger, soigner et éduquer chaque être humain - mais il est activement **fabriqué**, entretenu et exploité par un système économique qui a besoin de la rareté pour fonctionner.
 
 > La rareté n'est pas une loi de la nature. C'est une arme politique. Et cette arme est pointée sur vous.
 
@@ -5724,23 +5724,23 @@ Mais un article publié dans *Frontiers in Research Metrics and Analytics* (2022
 
 Le Vox (2024) a documenté ce tournant : « À travers le XIXe et le début du XXe siècle, la rareté était largement comprise comme une condition temporaire que les nouvelles technologies et les travailleurs organisés allaient bientôt surmonter. Mais vers la fin du XXe siècle, un nouveau cadre économique a requalifié la rareté comme une caractéristique permanente de la condition humaine. »
 
-Le NIESR (2024) confirme : l'un des axiomes centraux de la pensée économique — désirs illimités, ressources limitées — est une hypothèse, pas une loi de la physique. Et cette hypothèse est de moins en moins défendable à mesure que la technologie avance.
+Le NIESR (2024) confirme : l'un des axiomes centraux de la pensée économique - désirs illimités, ressources limitées - est une hypothèse, pas une loi de la physique. Et cette hypothèse est de moins en moins défendable à mesure que la technologie avance.
 
 > Dire que la rareté est naturelle, c'est comme dire que la monarchie est naturelle. C'est une construction sociale présentée comme une loi de la nature pour empêcher de la remettre en question.
 
 ---
 
-## Mythe 2 : La concurrence est dans la nature humaine — l'entraide est une illusion
+## Mythe 2 : La concurrence est dans la nature humaine - l'entraide est une illusion
 
-Le darwinisme social — l'idée que la lutte pour la survie est le moteur de l'évolution et que la compétition est « naturelle » — a été utilisé pendant 150 ans pour justifier le capitalisme. Mais c'est une lecture frauduleuse de Darwin.
+Le darwinisme social - l'idée que la lutte pour la survie est le moteur de l'évolution et que la compétition est « naturelle » - a été utilisé pendant 150 ans pour justifier le capitalisme. Mais c'est une lecture frauduleuse de Darwin.
 
-En 1902, le naturaliste et philosophe anarchiste Pierre Kropotkine publiait *L'Entraide : un facteur d'évolution*. Il y documentait, avec une rigueur scientifique, que **la coopération — pas la compétition — est le facteur dominant de l'évolution**. Kropotkine s'appuyait sur les travaux du zoologiste russe Karl Kessler, qui avait déclaré en 1880 : « À côté de la loi de la lutte mutuelle, il y a dans la nature la loi de l'entraide, qui, pour le succès de la lutte pour la vie, et particulièrement pour l'évolution progressive des espèces, est bien plus importante. »
+En 1902, le naturaliste et philosophe anarchiste Pierre Kropotkine publiait *L'Entraide : un facteur d'évolution*. Il y documentait, avec une rigueur scientifique, que **la coopération - pas la compétition - est le facteur dominant de l'évolution**. Kropotkine s'appuyait sur les travaux du zoologiste russe Karl Kessler, qui avait déclaré en 1880 : « À côté de la loi de la lutte mutuelle, il y a dans la nature la loi de l'entraide, qui, pour le succès de la lutte pour la vie, et particulièrement pour l'évolution progressive des espèces, est bien plus importante. »
 
-Kropotkine a documenté l'entraide chez les fourmis, les abeilles, les oiseaux migrateurs, les loups, les castors, et dans les sociétés humaines — des communes médiévales aux villages paysans russes, des guildes artisanales aux communautés indigènes.
+Kropotkine a documenté l'entraide chez les fourmis, les abeilles, les oiseaux migrateurs, les loups, les castors, et dans les sociétés humaines - des communes médiévales aux villages paysans russes, des guildes artisanales aux communautés indigènes.
 
-*Scientific American* (2011) a consacré un article à l'héritage de Kropotkine, soulignant que la biologie moderne confirme largement ses observations : la coopération est un moteur évolutif au moins aussi puissant que la compétition. Les recherches contemporaines en biologie évolutive — de la symbiose (Lynn Margulis) aux comportements altruistes chez les primates (Frans de Waal) — confirment que l'entraide est omniprésente dans le monde vivant.
+*Scientific American* (2011) a consacré un article à l'héritage de Kropotkine, soulignant que la biologie moderne confirme largement ses observations : la coopération est un moteur évolutif au moins aussi puissant que la compétition. Les recherches contemporaines en biologie évolutive - de la symbiose (Lynn Margulis) aux comportements altruistes chez les primates (Frans de Waal) - confirment que l'entraide est omniprésente dans le monde vivant.
 
-> Le capitalisme n'est pas « naturel » parce que la compétition serait naturelle. La nature est un équilibre complexe de coopération et de compétition — et la coopération y est majoritaire. Le capitalisme a choisi d'exalter UN SEUL aspect de la nature, le plus violent, et de l'appeler « loi naturelle. »
+> Le capitalisme n'est pas « naturel » parce que la compétition serait naturelle. La nature est un équilibre complexe de coopération et de compétition - et la coopération y est majoritaire. Le capitalisme a choisi d'exalter UN SEUL aspect de la nature, le plus violent, et de l'appeler « loi naturelle. »
 
 ---
 
@@ -5748,31 +5748,31 @@ Kropotkine a documenté l'entraide chez les fourmis, les abeilles, les oiseaux m
 
 C'est le mythe le plus facile à réfuter. Les faits sont sans appel :
 
-1. **Nourriture** : la planète produit assez de nourriture pour nourrir **12 milliards de personnes** (FAO, 2023). Nous sommes 8 milliards. Pourtant, 735 millions de personnes souffrent de faim chronique — non pas à cause d'un manque de production, mais à cause de l'inégalité d'accès, du gaspillage (30 % de la production mondiale) et de la spéculation sur les matières premières agricoles.
+1. **Nourriture** : la planète produit assez de nourriture pour nourrir **12 milliards de personnes** (FAO, 2023). Nous sommes 8 milliards. Pourtant, 735 millions de personnes souffrent de faim chronique - non pas à cause d'un manque de production, mais à cause de l'inégalité d'accès, du gaspillage (30 % de la production mondiale) et de la spéculation sur les matières premières agricoles.
 
-2. **Logement** : il y a plus de logements vides que de sans-abris dans pratiquement tous les pays développés. Aux États-Unis, le ratio est d'environ **16 logements vides pour chaque personne sans-abri** (National Law Center on Homelessness & Poverty). Le problème n'est pas la construction — c'est la marchandisation du logement, la spéculation immobilière, et les logements vides détenus comme actifs financiers.
+2. **Logement** : il y a plus de logements vides que de sans-abris dans pratiquement tous les pays développés. Aux États-Unis, le ratio est d'environ **16 logements vides pour chaque personne sans-abri** (National Law Center on Homelessness & Poverty). Le problème n'est pas la construction - c'est la marchandisation du logement, la spéculation immobilière, et les logements vides détenus comme actifs financiers.
 
 3. **Eau potable** : la Terre contient assez d'eau douce pour toute l'humanité. Le problème, c'est la privatisation (Nestlé, Veolia, Suez), la pollution industrielle, et l'accaparement des sources par l'agriculture intensive et l'extraction minière.
 
-4. **Énergie** : le soleil bombarde la Terre de **10 000 fois la consommation énergétique mondiale** chaque jour. Le problème n'est pas la quantité d'énergie disponible — c'est l'infrastructure, les brevets, et la volonté politique.
+4. **Énergie** : le soleil bombarde la Terre de **10 000 fois la consommation énergétique mondiale** chaque jour. Le problème n'est pas la quantité d'énergie disponible - c'est l'infrastructure, les brevets, et la volonté politique.
 
 > La pénurie que vous vivez n'est pas une pénurie de ressources. C'est une pénurie de justice.
 
 ---
 
-## Mythe 4 : La rareté artificielle n'existe pas — le marché reflète la réalité
+## Mythe 4 : La rareté artificielle n'existe pas - le marché reflète la réalité
 
 La rareté artificielle est l'une des stratégies fondamentales du capitalisme. Elle prend plusieurs formes bien documentées :
 
 ### La rareté par la propriété intellectuelle
 
-En 1998, Michael Heller et Rebecca Eisenberg publiaient dans *Science* un article fondateur : « Can Patents Deter Innovation? The Anticommons in Biomedical Research ». Ils y décrivaient la **tragédie des anticommuns** — le phénomène où trop de droits de propriété sur une ressource empêchent son utilisation. Quand des milliers de brevets fragmentent un domaine de recherche, personne ne peut innover sans négocier avec des centaines de propriétaires.
+En 1998, Michael Heller et Rebecca Eisenberg publiaient dans *Science* un article fondateur : « Can Patents Deter Innovation? The Anticommons in Biomedical Research ». Ils y décrivaient la **tragédie des anticommuns** - le phénomène où trop de droits de propriété sur une ressource empêchent son utilisation. Quand des milliers de brevets fragmentent un domaine de recherche, personne ne peut innover sans négocier avec des centaines de propriétaires.
 
-Heller et Eisenberg montraient que la prolifération des brevets dans la recherche biomédicale créait une sous-utilisation des ressources — l'inverse de la tragédie des communs. Les brevets, conçus pour encourager l'innovation, la bloquaient.
+Heller et Eisenberg montraient que la prolifération des brevets dans la recherche biomédicale créait une sous-utilisation des ressources - l'inverse de la tragédie des communs. Les brevets, conçus pour encourager l'innovation, la bloquaient.
 
-*Georgetown Law* (2024) a documenté comment la propriété intellectuelle, conçue comme un mécanisme de démocratisation du savoir, est devenue un mécanisme d'enclosure — transformant des biens communs en propriétés privées, créant de la rareté artificielle là où l'abondance régnait.
+*Georgetown Law* (2024) a documenté comment la propriété intellectuelle, conçue comme un mécanisme de démocratisation du savoir, est devenue un mécanisme d'enclosure - transformant des biens communs en propriétés privées, créant de la rareté artificielle là où l'abondance régnait.
 
-*Monthly Review* (2023) a analysé l'économie politique de la propriété intellectuelle : les brevets pharmaceutiques permettent de vendre des médicaments 100 à 1000 fois leur coût de production, tuant des millions de personnes qui ne peuvent pas se les payer — non pas parce que le médicament est rare, mais parce que la rareté est légalement imposée.
+*Monthly Review* (2023) a analysé l'économie politique de la propriété intellectuelle : les brevets pharmaceutiques permettent de vendre des médicaments 100 à 1000 fois leur coût de production, tuant des millions de personnes qui ne peuvent pas se les payer - non pas parce que le médicament est rare, mais parce que la rareté est légalement imposée.
 
 ### La rareté par la marchandisation du foncier
 
@@ -5780,11 +5780,11 @@ La terre n'est pas rare. Elle est accaparée. La spéculation immobilière, le *
 
 ### La rareté par la capture réglementaire
 
-Les licences professionnelles, les quotas, les *numerus clausus* — ces mécanismes réglementaires limitent artificiellement l'offre de services (santé, droit, taxi) pour maintenir les prix élevés. C'est le cas du *numerus clausus* en médecine au Québec et en France, documenté dans notre billet sur la santé.
+Les licences professionnelles, les quotas, les *numerus clausus* - ces mécanismes réglementaires limitent artificiellement l'offre de services (santé, droit, taxi) pour maintenir les prix élevés. C'est le cas du *numerus clausus* en médecine au Québec et en France, documenté dans notre billet sur la santé.
 
 ### La rareté synthétique comme stratégie marketing
 
-Une étude publiée dans le *Journal of Macromarketing* (2025) a identifié et documenté la **rareté synthétique** : des entreprises qui créent de fausses pénuries pour augmenter la demande. La rareté « authentique » (rupture de stock involontaire) est distinguée de la rareté « synthétique » (pénurie fabriquée délibérément). L'étude montre que les consommateurs ressentent de la trahison face à la rareté synthétique — mais que les entreprises continuent de l'utiliser parce qu'elle fonctionne.
+Une étude publiée dans le *Journal of Macromarketing* (2025) a identifié et documenté la **rareté synthétique** : des entreprises qui créent de fausses pénuries pour augmenter la demande. La rareté « authentique » (rupture de stock involontaire) est distinguée de la rareté « synthétique » (pénurie fabriquée délibérément). L'étude montre que les consommateurs ressentent de la trahison face à la rareté synthétique - mais que les entreprises continuent de l'utiliser parce qu'elle fonctionne.
 
 *Manufacturing & Service Operations Management* (2022) a documenté les pénuries artificielles dans les chaînes d'approvisionnement agricoles : des intermédiaires qui stockent des denrées essentielles pour créer des hausses de prix, même quand l'offre est abondante.
 
@@ -5794,23 +5794,23 @@ Une étude publiée dans le *Journal of Macromarketing* (2025) a identifié et d
 
 ## Mythe 5 : La mentalité de rareté, c'est juste du réalisme
 
-Mullainathan et Shafir ont publié en 2013 dans *Science* une étude majeure — « Poverty Impedes Cognitive Function » — qui démontrait que **la rareté réduit la bande passante cognitive**. Leur livre *Scarcity: Why Having Too Little Means So Much* (2013) a documenté ce mécanisme en détail :
+Mullainathan et Shafir ont publié en 2013 dans *Science* une étude majeure - « Poverty Impedes Cognitive Function » - qui démontrait que **la rareté réduit la bande passante cognitive**. Leur livre *Scarcity: Why Having Too Little Means So Much* (2013) a documenté ce mécanisme en détail :
 
-1. La rareté (d'argent, de temps, de calories) **capture l'attention involontairement**. Un pauvre qui doit payer une réparation de voiture de 1 500 $ voit sa performance cognitive chuter de 13 points de QI — l'équivalent d'une nuit blanche.
+1. La rareté (d'argent, de temps, de calories) **capture l'attention involontairement**. Un pauvre qui doit payer une réparation de voiture de 1 500 $ voit sa performance cognitive chuter de 13 points de QI - l'équivalent d'une nuit blanche.
 
 2. La rareté produit du **tunnel cognitif** : on se concentre tellement sur le problème immédiat qu'on néglige tout le reste. Résultat : pires décisions à long terme, exactement celles qui renforcent la pauvreté.
 
 3. La rareté réduit le **contrôle exécutif** : la capacité de planifier, de résister aux impulsions, de prendre des décisions rationnelles.
 
-Une méta-revue publiée dans *Theory and Decision* (2021) a confirmé ces mécanismes mais a nuancé : la rareté induit bien un *focus* attentionnel (positif à court terme) et une *négligence* (négatif à long terme), mais la causalité pauvreté → décisions sous-optimales est bidirectionnelle — les mauvaises décisions renforcent la pauvreté qui renforce les mauvaises décisions.
+Une méta-revue publiée dans *Theory and Decision* (2021) a confirmé ces mécanismes mais a nuancé : la rareté induit bien un *focus* attentionnel (positif à court terme) et une *négligence* (négatif à long terme), mais la causalité pauvreté → décisions sous-optimales est bidirectionnelle - les mauvaises décisions renforcent la pauvreté qui renforce les mauvaises décisions.
 
 L'étude de Mani et al. (2013) sur les agriculteurs indiens est particulièrement éloquente : les mêmes personnes, avant la récolte (pauvreté) et après la récolte (relative aisance), montrent des performances cognitives significativement différentes. Avant la récolte : QI plus bas, pires décisions. Après la récolte : QI normal, bonnes décisions. Ce n'est pas la personne qui est déficiente. C'est la rareté qui dégrade ses capacités.
 
-> La « mentalité de rareté » n'est pas un défaut de caractère — c'est une conséquence neurologique de la pauvreté. Les riches ne sont pas plus rationnels. Ils sont juste moins soumis à la pression cognitive de la rareté.
+> La « mentalité de rareté » n'est pas un défaut de caractère - c'est une conséquence neurologique de la pauvreté. Les riches ne sont pas plus rationnels. Ils sont juste moins soumis à la pression cognitive de la rareté.
 
 ---
 
-## Mythe 6 : L'abondance est une utopie naïve — le vrai problème, c'est la surpopulation
+## Mythe 6 : L'abondance est une utopie naïve - le vrai problème, c'est la surpopulation
 
 C'est le mythe malthusien, recyclé depuis 1798. Thomas Malthus prédisait que la population croîtrait plus vite que la production alimentaire, condamnant l'humanité à la famine. Deux siècles plus tard, la population a été multipliée par 8, la production alimentaire par 20, et les famines sont causées par les guerres et les inégalités, pas par le manque de nourriture.
 
@@ -5818,13 +5818,13 @@ Aujourd'hui, le mythe malthusien est recyclé sous deux formes :
 
 ### La version écolo-réactionnaire
 
-« On est trop nombreux sur Terre » — cet argument est utilisé pour justifier des politiques anti-immigration, anti-natalistes, et anti-pauvres, tout en ignorant que **les 10 % les plus riches produisent 50 % des émissions de CO2**, tandis que les 50 % les plus pauvres en produisent 10 % (Oxfam, 2020). Le problème n'est pas le nombre d'humains. C'est la quantité consommée par une minorité.
+« On est trop nombreux sur Terre » - cet argument est utilisé pour justifier des politiques anti-immigration, anti-natalistes, et anti-pauvres, tout en ignorant que **les 10 % les plus riches produisent 50 % des émissions de CO2**, tandis que les 50 % les plus pauvres en produisent 10 % (Oxfam, 2020). Le problème n'est pas le nombre d'humains. C'est la quantité consommée par une minorité.
 
 ### La version tech-utopiste
 
-Elon Musk, Sam Altman et d'autres milliardaires de la tech promettent une « abondance pour tous » grâce à l'IA et aux robots. Mais sans redistribution, l'abondance produite par l'IA sera accaparée par ceux qui possèdent l'IA. *The Conversation* (2025) l'exprime clairement : les promesses d'abondance des milliardaires sont vides sans redistribution. Sans changement structurel, l'IA ne créera pas l'abondance — elle créera l'abondance pour eux et la pénurie pour vous.
+Elon Musk, Sam Altman et d'autres milliardaires de la tech promettent une « abondance pour tous » grâce à l'IA et aux robots. Mais sans redistribution, l'abondance produite par l'IA sera accaparée par ceux qui possèdent l'IA. *The Conversation* (2025) l'exprime clairement : les promesses d'abondance des milliardaires sont vides sans redistribution. Sans changement structurel, l'IA ne créera pas l'abondance - elle créera l'abondance pour eux et la pénurie pour vous.
 
-Le débat entre décroissance et *fully automated luxury communism* (FALC) est souvent présenté comme binaire — mais comme l'analyse *Green Left* (2025), ces deux courants partagent le même diagnostic (le capitalisme est le problème) et divergent sur les moyens. La synthèse émerge : une décroissance de la production inutile et destructrice, combinée à une abondance des biens essentiels (santé, éducation, logement, nourriture).
+Le débat entre décroissance et *fully automated luxury communism* (FALC) est souvent présenté comme binaire - mais comme l'analyse *Green Left* (2025), ces deux courants partagent le même diagnostic (le capitalisme est le problème) et divergent sur les moyens. La synthèse émerge : une décroissance de la production inutile et destructrice, combinée à une abondance des biens essentiels (santé, éducation, logement, nourriture).
 
 > L'abondance n'est pas naïve. Ce qui est naïf, c'est de croire qu'un système fondé sur la rareté artificielle va soudainement distribuer l'abondance équitablement parce que la technologie le permet.
 
@@ -5840,9 +5840,9 @@ Le débat entre décroissance et *fully automated luxury communism* (FALC) est s
 | 4. Spéculation financière | Paris sur les matières premières | Prix du blé qui flambe pendant que les silos sont pleins |
 | 5. Obsolescence programmée | Produits conçus pour ne pas durer | Ampoules, smartphones, électroménager |
 | 6. Rareté synthétique | Pénuries artificielles pour gonfler les prix | Éditions limitées, « stocks presque épuisés » |
-| 7. Monopoles de plateforme | Contrôle de l'accès à un marché entier | Amazon, Google, Uber — vous ne pouvez pas vendre sans passer par eux |
+| 7. Monopoles de plateforme | Contrôle de l'accès à un marché entier | Amazon, Google, Uber - vous ne pouvez pas vendre sans passer par eux |
 
-Chacun de ces mécanismes est légal, encouragé, et structurellement intégré au capitalisme. Aucun n'est une « défaillance du marché » — ce sont des **caractéristiques du marché**.
+Chacun de ces mécanismes est légal, encouragé, et structurellement intégré au capitalisme. Aucun n'est une « défaillance du marché » - ce sont des **caractéristiques du marché**.
 
 ---
 
@@ -5851,9 +5851,9 @@ Chacun de ces mécanismes est légal, encouragé, et structurellement intégré 
 Un système qui produit l'abondance tout en distribuant la pénurie a besoin d'une justification. Cette justification, c'est le mythe de la rareté.
 
 Si les gens comprenaient que :
-1. Il y a assez pour tout le monde — le problème, c'est la distribution, pas la production
+1. Il y a assez pour tout le monde - le problème, c'est la distribution, pas la production
 2. La pauvreté n'est pas un échec individuel mais une stratégie systémique
-3. La concurrence n'est pas la seule loi de la nature — l'entraide est au moins aussi puissante
+3. La concurrence n'est pas la seule loi de la nature - l'entraide est au moins aussi puissante
 4. Leur « mentalité de rareté » est une conséquence neurologique de la précarité, pas un trait de personnalité
 
 ...le capitalisme perdrait sa légitimité.
@@ -5870,9 +5870,9 @@ Si les gens comprenaient que :
 
 3. **Désaccaparer le foncier**. Taxer lourdement les logements vacants, les terrains non-bâtis en zone urbaine, et les résidences secondaires. Interdire l'achat de logements comme actifs financiers par des entités non-résidentes.
 
-4. **Enseigner la coopération, pas juste la compétition**. Kropotkine, Margulis, De Waal — la biologie de la coopération devrait être enseignée à l'école au même titre que Darwin.
+4. **Enseigner la coopération, pas juste la compétition**. Kropotkine, Margulis, De Waal - la biologie de la coopération devrait être enseignée à l'école au même titre que Darwin.
 
-5. **Créer une véritable assurance sociale**. Le mécanisme de Mullainathan-Shafir montre que la précarité détruit les capacités cognitives. La solution : éliminer la précarité — CSGU, salaire à vie, revenu inconditionnel.
+5. **Créer une véritable assurance sociale**. Le mécanisme de Mullainathan-Shafir montre que la précarité détruit les capacités cognitives. La solution : éliminer la précarité - CSGU, salaire à vie, revenu inconditionnel.
 
 ---
 
@@ -5880,27 +5880,27 @@ Si les gens comprenaient que :
 
 Le simulateur de Nebula Forge est une réponse directe au mythe de la rareté :
 
-- **Contre la rareté « naturelle »** : le simulateur montre comment les choix politiques — pas les « lois naturelles » — déterminent qui a accès à quoi. Nationalisez les services, augmentez l'IRP, réduisez les brevets... et soudainement, « la rareté » disparaît.
+- **Contre la rareté « naturelle »** : le simulateur montre comment les choix politiques - pas les « lois naturelles » - déterminent qui a accès à quoi. Nationalisez les services, augmentez l'IRP, réduisez les brevets... et soudainement, « la rareté » disparaît.
 
 - **Contre la rareté artificielle** : les modules « Nationalisations », « Agriculture », « Logement », « Santé » et « Souveraineté numérique » sont des outils pour visualiser et quantifier la fin de la rareté fabriquée.
 
-- **Pour l'abondance partagée** : le spectre 0-100 n'est pas un spectre de la rareté au capitalisme — c'est un spectre de la pénurie organisée à l'abondance partagée.
+- **Pour l'abondance partagée** : le spectre 0-100 n'est pas un spectre de la rareté au capitalisme - c'est un spectre de la pénurie organisée à l'abondance partagée.
 
-> Le simulateur n'est pas un outil pour gérer la rareté. C'est un outil pour démontrer que la rareté est un choix — et que l'abondance partagée en est un autre.
+> Le simulateur n'est pas un outil pour gérer la rareté. C'est un outil pour démontrer que la rareté est un choix - et que l'abondance partagée en est un autre.
 
 ---
 
 ## Conclusion
 
-On vous a menti. La rareté n'est pas une loi de la nature. C'est une construction sociale, économique et juridique — fabriquée, entretenue et exploitée par le capitalisme.
+On vous a menti. La rareté n'est pas une loi de la nature. C'est une construction sociale, économique et juridique - fabriquée, entretenue et exploitée par le capitalisme.
 
 La nourriture existe. Les logements existent. Les médicaments existent. L'énergie existe. L'eau existe. Ce qui n'existe pas, c'est la volonté politique de les distribuer.
 
 Mais le pire, c'est ce que le mythe de la rareté vous fait à VOUS. Il réduit votre bande passante cognitive. Il vous isole dans la compétition. Il vous persuade que l'entraide est naïve et que l'égoïsme est réaliste. Il transforme des voisins en concurrents et des semblables en menaces.
 
-> Le mythe de la rareté est l'arme la plus efficace du capitalisme parce qu'elle ne vous tue pas — elle vous convainc que vous méritez de mourir.
+> Le mythe de la rareté est l'arme la plus efficace du capitalisme parce qu'elle ne vous tue pas - elle vous convainc que vous méritez de mourir.
 
-La prochaine fois qu'on vous dit « y'en a pas assez pour tout le monde », demandez : « Pour QUI ? » Et la prochaine fois qu'on vous dit que la concurrence est dans la nature humaine, rappelez-vous que les loups chassent en meute, que les abeilles partagent leur miel, et que les humains ont survécu des centaines de milliers d'années grâce à l'entraide — pas à la compétition.
+La prochaine fois qu'on vous dit « y'en a pas assez pour tout le monde », demandez : « Pour QUI ? » Et la prochaine fois qu'on vous dit que la concurrence est dans la nature humaine, rappelez-vous que les loups chassent en meute, que les abeilles partagent leur miel, et que les humains ont survécu des centaines de milliers d'années grâce à l'entraide - pas à la compétition.
 
 Le capitalisme n'est pas la nature. C'est une parenthèse. Et la parenthèse peut se refermer.
 
@@ -5923,17 +5923,17 @@ Le capitalisme n'est pas la nature. C'est une parenthèse. Et la parenthèse peu
 13. Monthly Review (2023). *The Political Economy of Intellectual Property*.
 14. Simonson & Rosen (2014). *Synthetic Scarcity and Its Discontent*. Journal of Macromarketing (2025 online first). doi:10.1177/14413582261438249
 15. Levi, Singh & Gupta (2022). *Artificial Shortage in Agricultural Supply Chains*. Manufacturing & Service Operations Management, 24(2), 746-765.`,
-    contentEn: `# The Scarcity Myth — How Capitalism Manufactures Shortages to Justify Inequality
+    contentEn: `# The Scarcity Myth - How Capitalism Manufactures Shortages to Justify Inequality
 
 > Nebula Forge Digital Studio · Political Economy & Society
 
 ## Hook
 
-They told you "there's not enough to go around." That scarcity is a natural law, immutable, as inevitable as gravity. That competition is in our DNA. That people who talk about abundance and sharing are naive — at best, disconnected idealists; at worst, enemies of prosperity.
+They told you "there's not enough to go around." That scarcity is a natural law, immutable, as inevitable as gravity. That competition is in our DNA. That people who talk about abundance and sharing are naive - at best, disconnected idealists; at worst, enemies of prosperity.
 
 **This is one of capitalism's most profitable lies.**
 
-Not only is it false — the world produces enough to feed, house, heal, and educate every human being — but it is actively **manufactured**, maintained, and exploited by an economic system that needs scarcity to function.
+Not only is it false - the world produces enough to feed, house, heal, and educate every human being - but it is actively **manufactured**, maintained, and exploited by an economic system that needs scarcity to function.
 
 > Scarcity is not a law of nature. It is a political weapon. And that weapon is pointed at you.
 
@@ -5947,23 +5947,23 @@ But an article published in *Frontiers in Research Metrics and Analytics* (2022)
 
 Vox (2024) documented this shift: "Through the 19th and early 20th centuries, scarcity was widely understood as a temporary condition that new technologies and organized workers would soon overcome. But toward the end of the 20th century, a new economic framework recast scarcity as a permanent feature of the human condition."
 
-NIESR (2024) confirms: one of the central axioms of economic thought — unlimited wants, limited resources — is an assumption, not a law of physics. And this assumption is increasingly untenable as technology advances.
+NIESR (2024) confirms: one of the central axioms of economic thought - unlimited wants, limited resources - is an assumption, not a law of physics. And this assumption is increasingly untenable as technology advances.
 
 > Saying scarcity is natural is like saying monarchy is natural. It's a social construct presented as a law of nature to prevent it from being questioned.
 
 ---
 
-## Myth 2: Competition Is Human Nature — Mutual Aid Is an Illusion
+## Myth 2: Competition Is Human Nature - Mutual Aid Is an Illusion
 
-Social Darwinism — the idea that the struggle for survival drives evolution and that competition is "natural" — has been used for 150 years to justify capitalism. But it's a fraudulent reading of Darwin.
+Social Darwinism - the idea that the struggle for survival drives evolution and that competition is "natural" - has been used for 150 years to justify capitalism. But it's a fraudulent reading of Darwin.
 
-In 1902, the naturalist and anarchist philosopher Peter Kropotkin published *Mutual Aid: A Factor of Evolution*. In it, he documented with scientific rigor that **cooperation — not competition — is the dominant factor in evolution**. Kropotkin built on the work of Russian zoologist Karl Kessler, who declared in 1880: "Besides the law of mutual struggle, there is in nature the law of mutual aid, which, for the success of the struggle for life, and especially for the progressive evolution of species, is far more important."
+In 1902, the naturalist and anarchist philosopher Peter Kropotkin published *Mutual Aid: A Factor of Evolution*. In it, he documented with scientific rigor that **cooperation - not competition - is the dominant factor in evolution**. Kropotkin built on the work of Russian zoologist Karl Kessler, who declared in 1880: "Besides the law of mutual struggle, there is in nature the law of mutual aid, which, for the success of the struggle for life, and especially for the progressive evolution of species, is far more important."
 
-Kropotkin documented mutual aid among ants, bees, migratory birds, wolves, beavers, and in human societies — from medieval communes to Russian peasant villages, from craft guilds to indigenous communities.
+Kropotkin documented mutual aid among ants, bees, migratory birds, wolves, beavers, and in human societies - from medieval communes to Russian peasant villages, from craft guilds to indigenous communities.
 
-*Scientific American* (2011) dedicated an article to Kropotkin's legacy, noting that modern biology largely confirms his observations: cooperation is an evolutionary driver at least as powerful as competition. Contemporary research in evolutionary biology — from symbiosis (Lynn Margulis) to altruistic behaviors in primates (Frans de Waal) — confirms that mutual aid is ubiquitous in the living world.
+*Scientific American* (2011) dedicated an article to Kropotkin's legacy, noting that modern biology largely confirms his observations: cooperation is an evolutionary driver at least as powerful as competition. Contemporary research in evolutionary biology - from symbiosis (Lynn Margulis) to altruistic behaviors in primates (Frans de Waal) - confirms that mutual aid is ubiquitous in the living world.
 
-> Capitalism isn't "natural" because competition supposedly is. Nature is a complex balance of cooperation and competition — and cooperation dominates. Capitalism chose to exalt ONE aspect of nature, the most violent one, and call it "natural law."
+> Capitalism isn't "natural" because competition supposedly is. Nature is a complex balance of cooperation and competition - and cooperation dominates. Capitalism chose to exalt ONE aspect of nature, the most violent one, and call it "natural law."
 
 ---
 
@@ -5971,31 +5971,31 @@ Kropotkin documented mutual aid among ants, bees, migratory birds, wolves, beave
 
 This is the easiest myth to refute. The facts are unambiguous:
 
-1. **Food**: the planet produces enough food to feed **12 billion people** (FAO, 2023). We are 8 billion. Yet 735 million people suffer from chronic hunger — not because of production shortages, but because of unequal access, waste (30% of global production), and speculation on agricultural commodities.
+1. **Food**: the planet produces enough food to feed **12 billion people** (FAO, 2023). We are 8 billion. Yet 735 million people suffer from chronic hunger - not because of production shortages, but because of unequal access, waste (30% of global production), and speculation on agricultural commodities.
 
-2. **Housing**: there are more vacant homes than homeless people in virtually every developed country. In the United States, the ratio is approximately **16 empty housing units for every homeless person** (National Law Center on Homelessness & Poverty). The problem isn't construction — it's the commodification of housing, real estate speculation, and vacant units held as financial assets.
+2. **Housing**: there are more vacant homes than homeless people in virtually every developed country. In the United States, the ratio is approximately **16 empty housing units for every homeless person** (National Law Center on Homelessness & Poverty). The problem isn't construction - it's the commodification of housing, real estate speculation, and vacant units held as financial assets.
 
 3. **Clean water**: Earth contains enough freshwater for all of humanity. The problem is privatization (Nestlé, Veolia, Suez), industrial pollution, and the capture of water sources by intensive agriculture and mining.
 
-4. **Energy**: the sun bombards Earth with **10,000 times global energy consumption** every single day. The problem isn't the quantity of energy available — it's infrastructure, patents, and political will.
+4. **Energy**: the sun bombards Earth with **10,000 times global energy consumption** every single day. The problem isn't the quantity of energy available - it's infrastructure, patents, and political will.
 
 > The scarcity you experience isn't a scarcity of resources. It's a scarcity of justice.
 
 ---
 
-## Myth 4: Artificial Scarcity Doesn't Exist — The Market Reflects Reality
+## Myth 4: Artificial Scarcity Doesn't Exist - The Market Reflects Reality
 
 Artificial scarcity is one of capitalism's fundamental strategies. It takes several well-documented forms:
 
 ### Scarcity Through Intellectual Property
 
-In 1998, Michael Heller and Rebecca Eisenberg published a landmark article in *Science*: "Can Patents Deter Innovation? The Anticommons in Biomedical Research." They described the **tragedy of the anticommons** — the phenomenon where too many property rights over a resource prevent its use. When thousands of patents fragment a research field, no one can innovate without negotiating with hundreds of rights holders.
+In 1998, Michael Heller and Rebecca Eisenberg published a landmark article in *Science*: "Can Patents Deter Innovation? The Anticommons in Biomedical Research." They described the **tragedy of the anticommons** - the phenomenon where too many property rights over a resource prevent its use. When thousands of patents fragment a research field, no one can innovate without negotiating with hundreds of rights holders.
 
-Heller and Eisenberg showed that the proliferation of patents in biomedical research was creating underuse of resources — the inverse of the tragedy of the commons. Patents, designed to encourage innovation, were blocking it.
+Heller and Eisenberg showed that the proliferation of patents in biomedical research was creating underuse of resources - the inverse of the tragedy of the commons. Patents, designed to encourage innovation, were blocking it.
 
-*Georgetown Law* (2024) documented how intellectual property, originally conceived as a mechanism for democratizing knowledge, has become a mechanism of enclosure — transforming shared commons into private property, creating artificial scarcity where abundance once reigned.
+*Georgetown Law* (2024) documented how intellectual property, originally conceived as a mechanism for democratizing knowledge, has become a mechanism of enclosure - transforming shared commons into private property, creating artificial scarcity where abundance once reigned.
 
-*Monthly Review* (2023) analyzed the political economy of intellectual property: pharmaceutical patents allow medicines to be sold at 100 to 1,000 times their production cost, killing millions who cannot afford them — not because the medicine is scarce, but because scarcity is legally imposed.
+*Monthly Review* (2023) analyzed the political economy of intellectual property: pharmaceutical patents allow medicines to be sold at 100 to 1,000 times their production cost, killing millions who cannot afford them - not because the medicine is scarce, but because scarcity is legally imposed.
 
 ### Scarcity Through Land Commodification
 
@@ -6003,11 +6003,11 @@ Land isn't scarce. It's hoarded. Real estate speculation, land banking (buying l
 
 ### Scarcity Through Regulatory Capture
 
-Professional licensing, quotas, *numerus clausus* systems — these regulatory mechanisms artificially limit the supply of services (healthcare, law, taxis) to keep prices high. This is the case of the *numerus clausus* in medicine in Quebec and France, documented in our healthcare blog post.
+Professional licensing, quotas, *numerus clausus* systems - these regulatory mechanisms artificially limit the supply of services (healthcare, law, taxis) to keep prices high. This is the case of the *numerus clausus* in medicine in Quebec and France, documented in our healthcare blog post.
 
 ### Synthetic Scarcity as a Marketing Strategy
 
-A study published in the *Journal of Macromarketing* (2025) identified and documented **synthetic scarcity**: companies that create false shortages to increase demand. "Authentic" scarcity (involuntary stockout) is distinguished from "synthetic" scarcity (deliberately manufactured shortage). The study shows that consumers feel betrayal toward synthetic scarcity — but companies continue using it because it works.
+A study published in the *Journal of Macromarketing* (2025) identified and documented **synthetic scarcity**: companies that create false shortages to increase demand. "Authentic" scarcity (involuntary stockout) is distinguished from "synthetic" scarcity (deliberately manufactured shortage). The study shows that consumers feel betrayal toward synthetic scarcity - but companies continue using it because it works.
 
 *Manufacturing & Service Operations Management* (2022) documented artificial shortages in agricultural supply chains: intermediaries who stockpile essential goods to trigger price spikes, even when supply is abundant.
 
@@ -6017,23 +6017,23 @@ A study published in the *Journal of Macromarketing* (2025) identified and docum
 
 ## Myth 5: The Scarcity Mindset Is Just Realism
 
-Mullainathan and Shafir published a major study in *Science* in 2013 — "Poverty Impedes Cognitive Function" — demonstrating that **scarcity reduces cognitive bandwidth**. Their book *Scarcity: Why Having Too Little Means So Much* (2013) documented this mechanism in detail:
+Mullainathan and Shafir published a major study in *Science* in 2013 - "Poverty Impedes Cognitive Function" - demonstrating that **scarcity reduces cognitive bandwidth**. Their book *Scarcity: Why Having Too Little Means So Much* (2013) documented this mechanism in detail:
 
-1. Scarcity (of money, time, calories) **captures attention involuntarily**. A poor person facing a $1,500 car repair sees their cognitive performance drop by 13 IQ points — the equivalent of an all-nighter.
+1. Scarcity (of money, time, calories) **captures attention involuntarily**. A poor person facing a $1,500 car repair sees their cognitive performance drop by 13 IQ points - the equivalent of an all-nighter.
 
 2. Scarcity produces **cognitive tunneling**: you focus so intensely on the immediate problem that you neglect everything else. Result: worse long-term decisions, precisely the ones that reinforce poverty.
 
 3. Scarcity reduces **executive control**: the ability to plan, resist impulses, and make rational decisions.
 
-A meta-review published in *Theory and Decision* (2021) confirmed these mechanisms while adding nuance: scarcity does induce attentional *focus* (positive in the short term) and *neglect* (negative in the long term), but the poverty → suboptimal decisions causality is bidirectional — bad decisions reinforce poverty, which reinforces bad decisions.
+A meta-review published in *Theory and Decision* (2021) confirmed these mechanisms while adding nuance: scarcity does induce attentional *focus* (positive in the short term) and *neglect* (negative in the long term), but the poverty → suboptimal decisions causality is bidirectional - bad decisions reinforce poverty, which reinforces bad decisions.
 
 Mani et al.'s (2013) study on Indian farmers is particularly telling: the same people, before harvest (poverty) and after harvest (relative comfort), show significantly different cognitive performance. Before harvest: lower IQ, worse decisions. After harvest: normal IQ, good decisions. The person isn't deficient. Scarcity degrades their capabilities.
 
-> The "scarcity mindset" isn't a character flaw — it's a neurological consequence of poverty. The rich aren't more rational. They're just less subjected to scarcity's cognitive pressure.
+> The "scarcity mindset" isn't a character flaw - it's a neurological consequence of poverty. The rich aren't more rational. They're just less subjected to scarcity's cognitive pressure.
 
 ---
 
-## Myth 6: Abundance Is Naive Utopianism — The Real Problem Is Overpopulation
+## Myth 6: Abundance Is Naive Utopianism - The Real Problem Is Overpopulation
 
 This is the Malthusian myth, recycled since 1798. Thomas Malthus predicted that population would grow faster than food production, condemning humanity to famine. Two centuries later, population has multiplied by 8, food production by 20, and famines are caused by war and inequality, not food shortages.
 
@@ -6041,13 +6041,13 @@ Today, the Malthusian myth is recycled in two forms:
 
 ### The Eco-Reactionary Version
 
-"There are too many of us on Earth" — this argument is used to justify anti-immigration, anti-natalist, and anti-poor policies, while ignoring that **the richest 10% produce 50% of CO2 emissions**, while the poorest 50% produce 10% (Oxfam, 2020). The problem isn't the number of humans. It's the quantity consumed by a minority.
+"There are too many of us on Earth" - this argument is used to justify anti-immigration, anti-natalist, and anti-poor policies, while ignoring that **the richest 10% produce 50% of CO2 emissions**, while the poorest 50% produce 10% (Oxfam, 2020). The problem isn't the number of humans. It's the quantity consumed by a minority.
 
 ### The Tech-Utopian Version
 
-Elon Musk, Sam Altman, and other tech billionaires promise "abundance for all" through AI and robots. But without redistribution, AI-produced abundance will be captured by those who own the AI. *The Conversation* (2025) puts it clearly: billionaire promises of abundance are empty without redistribution. Without structural change, AI won't create abundance — it will create abundance for them and scarcity for you.
+Elon Musk, Sam Altman, and other tech billionaires promise "abundance for all" through AI and robots. But without redistribution, AI-produced abundance will be captured by those who own the AI. *The Conversation* (2025) puts it clearly: billionaire promises of abundance are empty without redistribution. Without structural change, AI won't create abundance - it will create abundance for them and scarcity for you.
 
-The debate between degrowth and fully automated luxury communism (FALC) is often presented as binary — but as *Green Left* (2025) analyzes, these two currents share the same diagnosis (capitalism is the problem) and diverge on means. The synthesis is emerging: degrowth of useless and destructive production, combined with abundance of essential goods (healthcare, education, housing, food).
+The debate between degrowth and fully automated luxury communism (FALC) is often presented as binary - but as *Green Left* (2025) analyzes, these two currents share the same diagnosis (capitalism is the problem) and diverge on means. The synthesis is emerging: degrowth of useless and destructive production, combined with abundance of essential goods (healthcare, education, housing, food).
 
 > Abundance isn't naive. What's naive is believing that a system built on artificial scarcity will suddenly distribute abundance fairly because technology makes it possible.
 
@@ -6063,9 +6063,9 @@ The debate between degrowth and fully automated luxury communism (FALC) is often
 | 4. Financial Speculation | Bets on commodity prices | Wheat prices soaring while silos are full |
 | 5. Planned Obsolescence | Products designed to fail | Lightbulbs, smartphones, appliances |
 | 6. Synthetic Scarcity | Artificial shortages to inflate prices | "Limited edition," "almost sold out" |
-| 7. Platform Monopolies | Control of access to an entire market | Amazon, Google, Uber — you can't sell without them |
+| 7. Platform Monopolies | Control of access to an entire market | Amazon, Google, Uber - you can't sell without them |
 
-Every one of these mechanisms is legal, encouraged, and structurally embedded in capitalism. None is a "market failure" — they are **market features**.
+Every one of these mechanisms is legal, encouraged, and structurally embedded in capitalism. None is a "market failure" - they are **market features**.
 
 ---
 
@@ -6074,9 +6074,9 @@ Every one of these mechanisms is legal, encouraged, and structurally embedded in
 A system that produces abundance while distributing scarcity needs a justification. That justification is the scarcity myth.
 
 If people understood that:
-1. There is enough for everyone — the problem is distribution, not production
+1. There is enough for everyone - the problem is distribution, not production
 2. Poverty isn't individual failure but systemic strategy
-3. Competition isn't the only law of nature — mutual aid is at least as powerful
+3. Competition isn't the only law of nature - mutual aid is at least as powerful
 4. Their "scarcity mindset" is a neurological consequence of precarity, not a personality trait
 
 ...capitalism would lose its legitimacy.
@@ -6093,9 +6093,9 @@ If people understood that:
 
 3. **De-hoard land.** Heavily tax vacant housing, undeveloped urban land, and second homes. Ban the purchase of housing as financial assets by non-resident entities.
 
-4. **Teach cooperation, not just competition.** Kropotkin, Margulis, De Waal — the biology of cooperation should be taught in schools alongside Darwin.
+4. **Teach cooperation, not just competition.** Kropotkin, Margulis, De Waal - the biology of cooperation should be taught in schools alongside Darwin.
 
-5. **Create genuine social insurance.** The Mullainathan-Shafir mechanism shows that precarity destroys cognitive abilities. The solution: eliminate precarity — UBI, lifetime wage, unconditional basic income.
+5. **Create genuine social insurance.** The Mullainathan-Shafir mechanism shows that precarity destroys cognitive abilities. The solution: eliminate precarity - UBI, lifetime wage, unconditional basic income.
 
 ---
 
@@ -6103,27 +6103,27 @@ If people understood that:
 
 The Nebula Forge simulator is a direct response to the scarcity myth:
 
-- **Against "natural" scarcity**: the simulator shows how political choices — not "natural laws" — determine who gets access to what. Nationalize services, increase capital taxation, reduce patents... and suddenly "scarcity" disappears.
+- **Against "natural" scarcity**: the simulator shows how political choices - not "natural laws" - determine who gets access to what. Nationalize services, increase capital taxation, reduce patents... and suddenly "scarcity" disappears.
 
 - **Against artificial scarcity**: the "Nationalizations," "Agriculture," "Housing," "Healthcare," and "Digital Sovereignty" modules are tools to visualize and quantify the end of manufactured scarcity.
 
-- **For shared abundance**: the 0-100 spectrum isn't a spectrum from scarcity to capitalism — it's a spectrum from organized deprivation to shared abundance.
+- **For shared abundance**: the 0-100 spectrum isn't a spectrum from scarcity to capitalism - it's a spectrum from organized deprivation to shared abundance.
 
-> The simulator isn't a tool for managing scarcity. It's a tool for demonstrating that scarcity is a choice — and that shared abundance is another one.
+> The simulator isn't a tool for managing scarcity. It's a tool for demonstrating that scarcity is a choice - and that shared abundance is another one.
 
 ---
 
 ## Conclusion
 
-You've been lied to. Scarcity isn't a law of nature. It's a social, economic, and legal construct — manufactured, maintained, and exploited by capitalism.
+You've been lied to. Scarcity isn't a law of nature. It's a social, economic, and legal construct - manufactured, maintained, and exploited by capitalism.
 
 Food exists. Housing exists. Medicine exists. Energy exists. Water exists. What doesn't exist is the political will to distribute them.
 
 But the worst part is what the scarcity myth does to YOU. It reduces your cognitive bandwidth. It isolates you in competition. It persuades you that mutual aid is naive and selfishness is realistic. It turns neighbors into competitors and fellow humans into threats.
 
-> The scarcity myth is capitalism's most effective weapon because it doesn't kill you — it convinces you that you deserve to die.
+> The scarcity myth is capitalism's most effective weapon because it doesn't kill you - it convinces you that you deserve to die.
 
-The next time someone tells you "there's not enough to go around," ask: "For WHOM?" And the next time someone tells you competition is human nature, remember that wolves hunt in packs, that bees share their honey, and that humans survived hundreds of thousands of years through mutual aid — not competition.
+The next time someone tells you "there's not enough to go around," ask: "For WHOM?" And the next time someone tells you competition is human nature, remember that wolves hunt in packs, that bees share their honey, and that humans survived hundreds of thousands of years through mutual aid - not competition.
 
 Capitalism isn't nature. It's a parenthesis. And the parenthesis can be closed.
 
@@ -6150,13 +6150,13 @@ Capitalism isn't nature. It's a parenthesis. And the parenthesis can be closed.
   {
     id: "restauration-capitalisme-exploitation",
     slug: "enfer-restauration-exploitation-capitalisme-travailleurs",
-    title: "L'enfer de la restauration — Comment le capitalisme exploite les travailleurs",
-    titleEn: "The Hell of Restaurants — How Capitalism Exploits Food, Workers, and Cultures",
+    title: "L'enfer de la restauration - Comment le capitalisme exploite les travailleurs",
+    titleEn: "The Hell of Restaurants - How Capitalism Exploits Food, Workers, and Cultures",
     date: "2026-09-12",
     category: "Économie politique",
     excerpt: "1 cuisinier sur 4 subit des violences physiques. Les pourboires servent à sous-payer les Noirs et les femmes. La syndicalisation est passée de 25 % à 1 %. Mais des coopératives gèrent 500 restaurants en Inde depuis 1958.",
     excerptEn: "1 in 4 cooks experiences physical violence. Tipping was designed to underpay Black workers and women. Unionization dropped from 25% to 1%. But cooperatives have been running 500 restaurants in India since 1958.",
-    content: `# L'enfer de la restauration — Comment le capitalisme exploite la nourriture, les travailleurs et les cultures
+    content: `# L'enfer de la restauration - Comment le capitalisme exploite la nourriture, les travailleurs et les cultures
 
 > Nebula Forge Digital Studio · Économie politique & Société
 
@@ -6164,7 +6164,7 @@ Capitalism isn't nature. It's a parenthesis. And the parenthesis can be closed.
 
 Vous avez probablement mangé dans un restaurant cette semaine. Vous avez peut-être commandé sur Uber Eats. Vous avez peut-être laissé un pourboire en pensant que ça allait directement au serveur.
 
-Vous ne savez probablement pas que 1 cuisinier sur 4 aux États-Unis subit de la violence physique au travail. Que les pourboires servent historiquement à sous-payer les travailleurs noirs et les femmes. Que le taux de syndicalisation dans la restauration est passé de ~25 % en 1940 à moins de 1 % aujourd'hui. Que des coopératives de travailleurs gèrent 500 restaurants en Inde depuis 1958 — et que personne ne vous en a jamais parlé.
+Vous ne savez probablement pas que 1 cuisinier sur 4 aux États-Unis subit de la violence physique au travail. Que les pourboires servent historiquement à sous-payer les travailleurs noirs et les femmes. Que le taux de syndicalisation dans la restauration est passé de ~25 % en 1940 à moins de 1 % aujourd'hui. Que des coopératives de travailleurs gèrent 500 restaurants en Inde depuis 1958 - et que personne ne vous en a jamais parlé.
 
 **La restauration est l'un des secteurs les plus exploiteurs du capitalisme moderne. Et c'est aussi l'un de ceux où les alternatives sont les plus concrètes et documentées.**
 
@@ -6174,13 +6174,13 @@ Vous ne savez probablement pas que 1 cuisinier sur 4 aux États-Unis subit de la
 
 Le rêve méritocratique : commencer comme plongeur, finir chef propriétaire. La réalité : 90 % des restaurants ferment ou changent de propriétaire dans les 5 premières années. La plupart des travailleurs de la restauration gagnent moins que le salaire minimum vital, dépendent des pourboires pour survivre, et n'ont pas d'assurances.
 
-Aux États-Unis, le salaire minimum fédéral pour les travailleurs à pourboire est bloqué à **2,13 $/heure** depuis **1991** — il y a 35 ans. Au Canada, le salaire minimum à pourboire est inférieur au salaire minimum général dans plusieurs provinces (Québec : 12,60 $ vs 15,75 $ en 2026).
+Aux États-Unis, le salaire minimum fédéral pour les travailleurs à pourboire est bloqué à **2,13 $/heure** depuis **1991** - il y a 35 ans. Au Canada, le salaire minimum à pourboire est inférieur au salaire minimum général dans plusieurs provinces (Québec : 12,60 $ vs 15,75 $ en 2026).
 
 Le mythe du « self-made man » de la restauration ignore trois réalités :
 
-1. **La mobilité est bloquée par la structure**. Dans un restaurant traditionnel, la hiérarchie est rigide : plongeur → commis → cuisinier → sous-chef → chef. Chaque échelon dépend du bon vouloir du chef. Il n'y a pas de « mérite » — il y a des relations, de la chance, et une endurance à la violence psychologique.
+1. **La mobilité est bloquée par la structure**. Dans un restaurant traditionnel, la hiérarchie est rigide : plongeur → commis → cuisinier → sous-chef → chef. Chaque échelon dépend du bon vouloir du chef. Il n'y a pas de « mérite » - il y a des relations, de la chance, et une endurance à la violence psychologique.
 
-2. **Les pourboires ne récompensent pas le mérite**. Une étude de Cornell (Lynn & Sturman, 2010) montre que les pourboires sont corrélés au genre, à l'apparence physique et à la race du serveur — pas à la qualité du service.
+2. **Les pourboires ne récompensent pas le mérite**. Une étude de Cornell (Lynn & Sturman, 2010) montre que les pourboires sont corrélés au genre, à l'apparence physique et à la race du serveur - pas à la qualité du service.
 
 3. **Le capital nécessaire pour ouvrir un restaurant est prohibitif**. Un restaurant moyen coûte entre 250 000 $ et 500 000 $ à ouvrir. Sans héritage, sans prêt bancaire (refusé aux travailleurs pauvres), sans investisseurs, c'est impossible. Le « self-made man » est un mythe de survivant.
 
@@ -6188,13 +6188,13 @@ Le mythe du « self-made man » de la restauration ignore trois réalités :
 
 ---
 
-## Mythe 2 : « La compétition rend meilleur — la cuisine, c'est un sport d'élite »
+## Mythe 2 : « La compétition rend meilleur - la cuisine, c'est un sport d'élite »
 
 Gordon Ramsay, l'icône de la cuisine télévisée, a déclaré : « Une cuisine doit être un environnement assertif, bruyant, agressif pour que les choses fonctionnent. »
 
-Cette culture toxique est documentée par la recherche. Une étude publiée dans *Journal of Interpersonal Violence* (2021) révèle que **1 cuisinier sur 4 aux États-Unis signale avoir subi des violences physiques au travail** — soit environ 632 500 victimes. Une autre étude dans *International Journal of Hospitality Management* (2024) documente la *supervision abusive* comme norme dans les cuisines commerciales : crier, humilier, jeter des objets, menacer. Ce n'est pas une exception. C'est le modèle.
+Cette culture toxique est documentée par la recherche. Une étude publiée dans *Journal of Interpersonal Violence* (2021) révèle que **1 cuisinier sur 4 aux États-Unis signale avoir subi des violences physiques au travail** - soit environ 632 500 victimes. Une autre étude dans *International Journal of Hospitality Management* (2024) documente la *supervision abusive* comme norme dans les cuisines commerciales : crier, humilier, jeter des objets, menacer. Ce n'est pas une exception. C'est le modèle.
 
-*Work, Employment and Society* (2023) a développé une typologie des réponses des travailleurs à la violence au travail : éviter, résister, endurer. Ce que les chercheurs ont trouvé est glaçant : **la plupart des travailleurs endurent stratégiquement** — ils acceptent la violence comme prix à payer pour avancer dans leur carrière.
+*Work, Employment and Society* (2023) a développé une typologie des réponses des travailleurs à la violence au travail : éviter, résister, endurer. Ce que les chercheurs ont trouvé est glaçant : **la plupart des travailleurs endurent stratégiquement** - ils acceptent la violence comme prix à payer pour avancer dans leur carrière.
 
 Les stagiaires sont particulièrement vulnérables. Une étude dans *Journal of Hospitality & Tourism Education* (2021) a analysé 2 256 rapports de 210 stagiaires en cuisine. Résultat : **la violence verbale et la mauvaise gestion sont les incidents les plus fréquents**. Les étudiants apprennent que la violence est normale avant même d'entrer dans l'industrie.
 
@@ -6204,15 +6204,15 @@ Les stagiaires sont particulièrement vulnérables. Une étude dans *Journal of 
 
 ## Mythe 3 : « Les restaurants sont des lieux de diversité et d'inclusion »
 
-Les restaurants se vantent de leur « cuisine du monde » — thaï, mexicain, indien, éthiopien. Mais cette diversité de façade cache une réalité d'exploitation systématique des travailleurs immigrés :
+Les restaurants se vantent de leur « cuisine du monde » - thaï, mexicain, indien, éthiopien. Mais cette diversité de façade cache une réalité d'exploitation systématique des travailleurs immigrés :
 
-1. **Les travailleurs immigrés sont surreprésentés dans les emplois les plus durs**. Cuisine (chaleur, coupures, brûlures), plonge (produits chimiques, horaires de nuit), livraison (accidents, agressions). Ce sont les « back of house » — ceux que le client ne voit jamais.
+1. **Les travailleurs immigrés sont surreprésentés dans les emplois les plus durs**. Cuisine (chaleur, coupures, brûlures), plonge (produits chimiques, horaires de nuit), livraison (accidents, agressions). Ce sont les « back of house » - ceux que le client ne voit jamais.
 
 2. **Les salaires sont maintenus bas par la menace de déportation**. Les travailleurs sans papiers n'ont aucun recours contre le vol de salaire, les heures supplémentaires non payées, les conditions dangereuses. S'ils se plaignent, ils sont dénoncés à l'immigration.
 
 3. **La « cuisine ethnique » est une marchandise**. Lisa Heldke, philosophe, a inventé le concept de « colonialisme alimentaire culturel » : les cuisines du monde sont appropriées, décontextualisées, et vendues par des chefs blancs à des prix que les communautés d'origine ne peuvent pas se payer.
 
-Un article dans *Journal of Asian Studies* documente comment la diaspora chinoise a utilisé les restaurants comme stratégie de survie dans 15 pays — de la Norvège à Maurice, d'Israël au Brésil. Ces restaurants sont des actes de résistance culturelle, pas des « expériences culinaires exotiques » pour consommateurs occidentaux.
+Un article dans *Journal of Asian Studies* documente comment la diaspora chinoise a utilisé les restaurants comme stratégie de survie dans 15 pays - de la Norvège à Maurice, d'Israël au Brésil. Ces restaurants sont des actes de résistance culturelle, pas des « expériences culinaires exotiques » pour consommateurs occidentaux.
 
 > La diversité culinaire que vous célébrez est le produit de la migration forcée, de l'exploitation systémique, et de la résilience de communautés qui n'avaient pas d'autre choix.
 
@@ -6222,9 +6222,9 @@ Un article dans *Journal of Asian Studies* documente comment la diaspora chinois
 
 C'est factuellement faux. L'histoire le prouve.
 
-En 1936, les travailleurs des coffee houses indiens — alors propriété de l'empire colonial britannique — ont commencé à s'organiser. En 1958, ils ont formé l'**Indian Coffee House**, une coopérative de travailleurs qui gère aujourd'hui **500 établissements** à travers l'Inde. C'est la plus grande chaîne de restaurants en coopérative au monde. Et personne ne vous en a jamais parlé.
+En 1936, les travailleurs des coffee houses indiens - alors propriété de l'empire colonial britannique - ont commencé à s'organiser. En 1958, ils ont formé l'**Indian Coffee House**, une coopérative de travailleurs qui gère aujourd'hui **500 établissements** à travers l'Inde. C'est la plus grande chaîne de restaurants en coopérative au monde. Et personne ne vous en a jamais parlé.
 
-*International Labor and Working-Class History* (Cambridge University Press) documente ce mouvement : les travailleurs sont passés de vendeurs de café dans la rue à propriétaires collectifs d'un bien immobilier de premier choix à Connaught Place, New Delhi. Le gouvernement d'Indira Gandhi a tenté de les démolir en 1976 — ils ont survécu.
+*International Labor and Working-Class History* (Cambridge University Press) documente ce mouvement : les travailleurs sont passés de vendeurs de café dans la rue à propriétaires collectifs d'un bien immobilier de premier choix à Connaught Place, New Delhi. Le gouvernement d'Indira Gandhi a tenté de les démolir en 1976 - ils ont survécu.
 
 Aux États-Unis, le taux de syndicalisation dans la restauration était d'**environ 25 % dans les années 1940**. Il est aujourd'hui **inférieur à 1 %**. Ce n'est pas parce que c'est « impossible ». C'est parce que :
 
@@ -6232,9 +6232,9 @@ Aux États-Unis, le taux de syndicalisation dans la restauration était d'**envi
 2. Les campagnes de terreur antisyndicales (menaces de fermeture, licenciements, dénonciations à l'immigration).
 3. La rotation extrême du personnel (100-150 % par an dans la restauration rapide).
 
-Mais les choses changent. En septembre 2026, le maire de New York, Zohran Mamdani, a signé l'*Executive Order No. 20* créant le **Mayor's Office of Worker Power** — un bureau municipal dédié à aider les travailleurs à s'organiser, y compris dans la restauration. Le conseil municipal de New York a proposé un salaire minimum de **30 $/heure d'ici 2030** et l'élimination du crédit de pourboire.
+Mais les choses changent. En septembre 2026, le maire de New York, Zohran Mamdani, a signé l'*Executive Order No. 20* créant le **Mayor's Office of Worker Power** - un bureau municipal dédié à aider les travailleurs à s'organiser, y compris dans la restauration. Le conseil municipal de New York a proposé un salaire minimum de **30 $/heure d'ici 2030** et l'élimination du crédit de pourboire.
 
-À Oakland, **Understory** est un restaurant coopératif fondé en 2020 par des travailleurs de couleur. Gouvernance collective, salaires égaux, décisions démocratiques. À Seattle, **Pidgin Cooperative** ouvre un restaurant et *bottle shop* en coopérative. Ce ne sont pas des utopies — ce sont des entreprises fonctionnelles.
+À Oakland, **Understory** est un restaurant coopératif fondé en 2020 par des travailleurs de couleur. Gouvernance collective, salaires égaux, décisions démocratiques. À Seattle, **Pidgin Cooperative** ouvre un restaurant et *bottle shop* en coopérative. Ce ne sont pas des utopies - ce sont des entreprises fonctionnelles.
 
 > La restauration peut être syndicalisée. Elle l'a été. Elle le redevient. Ceux qui disent que c'est impossible sont ceux qui bénéficient de l'exploitation.
 
@@ -6244,9 +6244,9 @@ Mais les choses changent. En septembre 2026, le maire de New York, Zohran Mamdan
 
 Le pourboire est présenté comme une gratification, une récompense du bon service. En réalité, c'est un mécanisme d'exploitation à trois niveaux :
 
-1. **Racisme structurel** : les travailleurs noirs reçoivent systématiquement des pourboires inférieurs aux travailleurs blancs, même à qualité de service égale (Lynn et al., 2008, *Cornell Hospitality Quarterly*). Les femmes reçoivent des pourboires plus élevés que les hommes — mais seulement si elles correspondent aux standards de beauté conventionnels.
+1. **Racisme structurel** : les travailleurs noirs reçoivent systématiquement des pourboires inférieurs aux travailleurs blancs, même à qualité de service égale (Lynn et al., 2008, *Cornell Hospitality Quarterly*). Les femmes reçoivent des pourboires plus élevés que les hommes - mais seulement si elles correspondent aux standards de beauté conventionnels.
 
-2. **Salaire infra-minimum** : le système du pourboire permet aux employeurs de payer moins que le salaire minimum. Le client devient le patron — c'est à lui de décider si le travailleur mange ce soir.
+2. **Salaire infra-minimum** : le système du pourboire permet aux employeurs de payer moins que le salaire minimum. Le client devient le patron - c'est à lui de décider si le travailleur mange ce soir.
 
 3. **Évasion fiscale et absence de protection sociale** : les pourboires en espèces sont difficiles à tracer. Les travailleurs à pourboire ont des cotisations retraite plus faibles, des indemnités chômage réduites, et aucune protection en cas d'accident.
 
@@ -6262,11 +6262,11 @@ Faux. Et voici pourquoi :
 
 1. **Les *ghost kitchens*** : des cuisines sans salle à manger, optimisées pour la livraison Uber Eats/DoorDash. Conditions de travail encore pires : isolement, absence de témoins, cadences dictées par l'algorithme.
 
-2. **L'ubérisation de la livraison** : les livreurs ne sont pas des employés — ce sont des « partenaires » indépendants. Pas de salaire minimum, pas d'assurance, pas de protection. Leur rémunération dépend d'un algorithme opaque qui maximise le profit de la plateforme.
+2. **L'ubérisation de la livraison** : les livreurs ne sont pas des employés - ce sont des « partenaires » indépendants. Pas de salaire minimum, pas d'assurance, pas de protection. Leur rémunération dépend d'un algorithme opaque qui maximise le profit de la plateforme.
 
-3. **Le greenwashing** : les restaurants affichent des labels « durable », « local », « éthique » — mais continuent à payer des salaires de misère. Le capitalisme a compris que les consommateurs veulent se sentir bien en consommant. Il leur vend du bien-être, pas du changement.
+3. **Le greenwashing** : les restaurants affichent des labels « durable », « local », « éthique » - mais continuent à payer des salaires de misère. Le capitalisme a compris que les consommateurs veulent se sentir bien en consommant. Il leur vend du bien-être, pas du changement.
 
-4. **La concentration du capital** : les groupes de restauration (Darden, Yum! Brands, McDonald's) contrôlent une part croissante du marché. Les restaurants indépendants ferment. La diversité culinaire diminue. Les conditions de travail s'uniformisent — vers le bas.
+4. **La concentration du capital** : les groupes de restauration (Darden, Yum! Brands, McDonald's) contrôlent une part croissante du marché. Les restaurants indépendants ferment. La diversité culinaire diminue. Les conditions de travail s'uniformisent - vers le bas.
 
 > L'industrie ne s'améliore pas. Elle s'optimise. Et l'optimisation capitaliste signifie toujours la même chose : plus de profit pour les propriétaires, moins de dignité pour les travailleurs.
 
@@ -6278,7 +6278,7 @@ Faux. Et voici pourquoi :
 
 2. **Syndicalisation massive et coopératives**. S'inspirer de l'Indian Coffee House (500 établissements, 70 ans d'existence) et des coopératives émergentes (Understory, Pidgin). La restauration en coopérative fonctionne. Elle doit devenir la norme, pas l'exception.
 
-3. **Nationaliser les plateformes de livraison**. Uber Eats, DoorDash, Deliveroo — ces plateformes extraient 15-30 % de chaque commande sans produire de nourriture, sans employer de livreurs, sans posséder de cuisines. Elles sont des rentiers parasitaires. Une plateforme publique de livraison, gérée démocratiquement, avec des livreurs salariés.
+3. **Nationaliser les plateformes de livraison**. Uber Eats, DoorDash, Deliveroo - ces plateformes extraient 15-30 % de chaque commande sans produire de nourriture, sans employer de livreurs, sans posséder de cuisines. Elles sont des rentiers parasitaires. Une plateforme publique de livraison, gérée démocratiquement, avec des livreurs salariés.
 
 4. **Régulariser tous les travailleurs sans papiers**. La menace de déportation est l'arme principale des patrons de la restauration. Sans cette menace, les travailleurs peuvent exiger des salaires décents et des conditions sécuritaires.
 
@@ -6295,7 +6295,7 @@ Le simulateur de Nebula Forge permet de visualiser ces transformations :
 - **Syndicalisation et coopératives** : le module « Travailleurs » permet de modéliser l'impact de la syndicalisation sur les salaires et les conditions.
 - **Lutte contre l'immigration à deux vitesses** : le module « Immigration » montre comment la régularisation des travailleurs sans papiers améliore les conditions de tout le monde.
 
-> Un monde où les restaurants sont des coopératives, les livreurs sont des salariés protégés, et les pourboires sont abolis — ce monde est techniquement possible. Le simulateur vous montre comment.
+> Un monde où les restaurants sont des coopératives, les livreurs sont des salariés protégés, et les pourboires sont abolis - ce monde est techniquement possible. Le simulateur vous montre comment.
 
 ---
 
@@ -6303,11 +6303,11 @@ Le simulateur de Nebula Forge permet de visualiser ces transformations :
 
 La restauration est un microcosme du capitalisme : violence normalisée, hiérarchie autoritaire, travailleurs immigrés exploités, cultures appropriées, et un discours méritocratique qui cache la réalité de l'exploitation.
 
-Mais c'est aussi un secteur où les alternatives existent — concrètes, documentées, fonctionnelles. L'Indian Coffee House a 70 ans. Understory a 4 ans. Le Mayor's Office of Worker Power a quelques semaines.
+Mais c'est aussi un secteur où les alternatives existent - concrètes, documentées, fonctionnelles. L'Indian Coffee House a 70 ans. Understory a 4 ans. Le Mayor's Office of Worker Power a quelques semaines.
 
 La question n'est pas : « Est-ce que la restauration peut être différente ? » La question est : « Qui vous empêche de savoir qu'elle l'est déjà ? »
 
-> La prochaine fois que vous mangez dans un restaurant, regardez qui est en cuisine. Regardez qui nettoie. Regardez qui livre. Et demandez-vous : qui profite de leur travail — et qui pourrait en profiter autrement ?
+> La prochaine fois que vous mangez dans un restaurant, regardez qui est en cuisine. Regardez qui nettoie. Regardez qui livre. Et demandez-vous : qui profite de leur travail - et qui pourrait en profiter autrement ?
 
 ---
 
@@ -6321,9 +6321,9 @@ La question n'est pas : « Est-ce que la restauration peut être différente ? �
 6. Lynn & Sturman (2010). *Tipping and Its Alternatives*. Cornell Hospitality Quarterly.
 7. Lynn et al. (2008). *Consumer Racial Discrimination in Tipping*. Cornell Hospitality Quarterly.
 8. Bhattacharya (2023). *The Indian Coffee House Workers Movement, 1936-1977*. International Labor and Working-Class History, Cambridge University Press. doi:10.1017/S0147547923000165
-9. Indian Coffee House — indiancoffeehouse.com
-10. Understory Oakland — understoryoakland.com
-11. Pidgin Cooperative Seattle — seattle.eater.com (2025)
+9. Indian Coffee House - indiancoffeehouse.com
+10. Understory Oakland - understoryoakland.com
+11. Pidgin Cooperative Seattle - seattle.eater.com (2025)
 12. Heldke, Lisa (2003). *Exotic Appetites: Ruminations of a Food Adventurer*. Routledge.
 13. Cho, Lily. *Eating Chinese: Culture on the Menu in Small Town Canada*. University of Toronto Press.
 14. New York City Council (2026). Proposed $30/hour Minimum Wage and Tipped Worker Changes.
@@ -6331,7 +6331,7 @@ La question n'est pas : « Est-ce que la restauration peut être différente ? �
 16. #LivingOffTips: Reframing Food System Labor Through Tipped Workers' Narratives. Food Systems Journal.
 17. Zagat Q&A: What History Can Teach Us About Unionizing Restaurants.
 `,
-    contentEn: `# The Hell of Restaurants — How Capitalism Exploits Food, Workers, and Cultures
+    contentEn: `# The Hell of Restaurants - How Capitalism Exploits Food, Workers, and Cultures
 
 > Nebula Forge Digital Studio · Political Economy & Society
 
@@ -6339,7 +6339,7 @@ La question n'est pas : « Est-ce que la restauration peut être différente ? �
 
 You probably ate at a restaurant this week. Maybe you ordered on Uber Eats. Maybe you left a tip thinking it went straight to the server.
 
-You probably don't know that 1 in 4 cooks in the United States experiences physical violence at work. That tipping was historically designed to underpay Black workers and women. That the unionization rate in the restaurant industry dropped from roughly 25% in the 1940s to under 1% today. That worker cooperatives have been running 500 restaurants in India since 1958 — and no one ever told you about it.
+You probably don't know that 1 in 4 cooks in the United States experiences physical violence at work. That tipping was historically designed to underpay Black workers and women. That the unionization rate in the restaurant industry dropped from roughly 25% in the 1940s to under 1% today. That worker cooperatives have been running 500 restaurants in India since 1958 - and no one ever told you about it.
 
 **The restaurant industry is one of the most exploitative sectors of modern capitalism. And it's also one of the sectors where the alternatives are most concrete and well-documented.**
 
@@ -6349,13 +6349,13 @@ You probably don't know that 1 in 4 cooks in the United States experiences physi
 
 The meritocratic dream: start as a dishwasher, end up as chef-owner. The reality: 90% of restaurants close or change ownership within 5 years of opening. Most restaurant workers earn below the living wage, depend on tips to survive, and have no benefits.
 
-In the United States, the federal minimum wage for tipped workers has been stuck at **$2.13/hour** since **1991** — 35 years. In Canada, the tipped minimum wage is lower than the general minimum in several provinces (Quebec: $12.60 vs $15.75 as of 2026).
+In the United States, the federal minimum wage for tipped workers has been stuck at **$2.13/hour** since **1991** - 35 years. In Canada, the tipped minimum wage is lower than the general minimum in several provinces (Quebec: $12.60 vs $15.75 as of 2026).
 
 The "self-made" myth of the restaurant industry ignores three realities:
 
-1. **Mobility is structurally blocked**. In a traditional restaurant, the hierarchy is rigid: dishwasher → prep cook → line cook → sous-chef → chef. Each rung depends on the chef's goodwill. There is no "merit" — there are connections, luck, and endurance of psychological abuse.
+1. **Mobility is structurally blocked**. In a traditional restaurant, the hierarchy is rigid: dishwasher → prep cook → line cook → sous-chef → chef. Each rung depends on the chef's goodwill. There is no "merit" - there are connections, luck, and endurance of psychological abuse.
 
-2. **Tips don't reward merit**. A Cornell study (Lynn & Sturman, 2010) shows that tips correlate with the server's gender, physical appearance, and race — not service quality.
+2. **Tips don't reward merit**. A Cornell study (Lynn & Sturman, 2010) shows that tips correlate with the server's gender, physical appearance, and race - not service quality.
 
 3. **The capital required to open a restaurant is prohibitive**. An average restaurant costs $250,000 to $500,000 to open. Without inheritance, without a bank loan (denied to poor workers), without investors, it's impossible. The "self-made man" is a survivor's myth.
 
@@ -6363,13 +6363,13 @@ The "self-made" myth of the restaurant industry ignores three realities:
 
 ---
 
-## Myth 2: "Competition makes you better — the kitchen is an elite sport"
+## Myth 2: "Competition makes you better - the kitchen is an elite sport"
 
 Gordon Ramsay, the icon of televised cooking, once stated: "A kitchen has to be an assertive, boisterous, aggressive environment for things to work."
 
-This toxic culture is documented by research. A study published in the *Journal of Interpersonal Violence* (2021) reveals that **1 in 4 cooks in the United States reports experiencing physical violence at work** — approximately 632,500 victims. Another study in the *International Journal of Hospitality Management* (2024) documents *abusive supervision* as the norm in commercial kitchens: yelling, humiliating, throwing objects, threatening. This isn't an exception. It's the model.
+This toxic culture is documented by research. A study published in the *Journal of Interpersonal Violence* (2021) reveals that **1 in 4 cooks in the United States reports experiencing physical violence at work** - approximately 632,500 victims. Another study in the *International Journal of Hospitality Management* (2024) documents *abusive supervision* as the norm in commercial kitchens: yelling, humiliating, throwing objects, threatening. This isn't an exception. It's the model.
 
-*Work, Employment and Society* (2023) developed a typology of worker responses to workplace violence: avoid, resist, endure. What the researchers found is chilling: **most workers endure strategically** — they accept violence as the price to pay to advance their careers.
+*Work, Employment and Society* (2023) developed a typology of worker responses to workplace violence: avoid, resist, endure. What the researchers found is chilling: **most workers endure strategically** - they accept violence as the price to pay to advance their careers.
 
 Interns are particularly vulnerable. A study in the *Journal of Hospitality & Tourism Education* (2021) analyzed 2,256 reports from 210 kitchen interns. Result: **verbal violence and mismanagement are the most frequent incidents**. Students learn that violence is normal before they even enter the industry.
 
@@ -6379,15 +6379,15 @@ Interns are particularly vulnerable. A study in the *Journal of Hospitality & To
 
 ## Myth 3: "Restaurants are places of diversity and inclusion"
 
-Restaurants boast about their "world cuisine" — Thai, Mexican, Indian, Ethiopian. But this facade of diversity hides a reality of systematic exploitation of immigrant workers:
+Restaurants boast about their "world cuisine" - Thai, Mexican, Indian, Ethiopian. But this facade of diversity hides a reality of systematic exploitation of immigrant workers:
 
-1. **Immigrant workers are overrepresented in the hardest jobs**. Kitchen (heat, cuts, burns), dishwashing (chemicals, night shifts), delivery (accidents, assaults). These are the "back of house" — the ones the customer never sees.
+1. **Immigrant workers are overrepresented in the hardest jobs**. Kitchen (heat, cuts, burns), dishwashing (chemicals, night shifts), delivery (accidents, assaults). These are the "back of house" - the ones the customer never sees.
 
 2. **Wages are kept low by the threat of deportation**. Undocumented workers have no recourse against wage theft, unpaid overtime, or dangerous conditions. If they complain, they're reported to immigration.
 
 3. **"Ethnic cuisine" is a commodity**. Philosopher Lisa Heldke coined the concept of "cultural food colonialism": world cuisines are appropriated, decontextualized, and sold by white chefs at prices the originating communities cannot afford.
 
-An article in the *Journal of Asian Studies* documents how the Chinese diaspora used restaurants as a survival strategy in 15 countries — from Norway to Mauritius, from Israel to Brazil. These restaurants are acts of cultural resistance, not "exotic culinary experiences" for Western consumers.
+An article in the *Journal of Asian Studies* documents how the Chinese diaspora used restaurants as a survival strategy in 15 countries - from Norway to Mauritius, from Israel to Brazil. These restaurants are acts of cultural resistance, not "exotic culinary experiences" for Western consumers.
 
 > The culinary diversity you celebrate is the product of forced migration, systemic exploitation, and the resilience of communities that had no other choice.
 
@@ -6397,9 +6397,9 @@ An article in the *Journal of Asian Studies* documents how the Chinese diaspora 
 
 This is factually false. History proves it.
 
-In 1936, workers at Indian coffee houses — then owned by the British colonial empire — began organizing. In 1958, they formed the **Indian Coffee House**, a worker cooperative that today manages **500 locations** across India. It is the largest cooperative restaurant chain in the world. And no one ever told you about it.
+In 1936, workers at Indian coffee houses - then owned by the British colonial empire - began organizing. In 1958, they formed the **Indian Coffee House**, a worker cooperative that today manages **500 locations** across India. It is the largest cooperative restaurant chain in the world. And no one ever told you about it.
 
-*International Labor and Working-Class History* (Cambridge University Press) documents this movement: workers went from selling coffee on the street to collectively owning prime real estate in Connaught Place, New Delhi. The Indira Gandhi government tried to demolish them in 1976 — they survived.
+*International Labor and Working-Class History* (Cambridge University Press) documents this movement: workers went from selling coffee on the street to collectively owning prime real estate in Connaught Place, New Delhi. The Indira Gandhi government tried to demolish them in 1976 - they survived.
 
 In the United States, the unionization rate in the restaurant industry was **around 25% in the 1940s**. Today it's **under 1%**. This isn't because it's "impossible." It's because:
 
@@ -6407,9 +6407,9 @@ In the United States, the unionization rate in the restaurant industry was **aro
 2. Anti-union terror campaigns (threats of closure, firing, immigration reporting).
 3. Extreme staff turnover (100-150% per year in fast food).
 
-But things are changing. In September 2026, New York City Mayor Zohran Mamdani signed *Executive Order No. 20* creating the **Mayor's Office of Worker Power** — a municipal office dedicated to helping workers organize, including in restaurants. The New York City Council proposed a **$30/hour minimum wage by 2030** and the elimination of the tip credit.
+But things are changing. In September 2026, New York City Mayor Zohran Mamdani signed *Executive Order No. 20* creating the **Mayor's Office of Worker Power** - a municipal office dedicated to helping workers organize, including in restaurants. The New York City Council proposed a **$30/hour minimum wage by 2030** and the elimination of the tip credit.
 
-In Oakland, **Understory** is a cooperative restaurant founded in 2020 by workers of color. Collective governance, equal wages, democratic decisions. In Seattle, **Pidgin Cooperative** is opening a restaurant and bottle shop as a cooperative. These aren't utopias — they're functional businesses.
+In Oakland, **Understory** is a cooperative restaurant founded in 2020 by workers of color. Collective governance, equal wages, democratic decisions. In Seattle, **Pidgin Cooperative** is opening a restaurant and bottle shop as a cooperative. These aren't utopias - they're functional businesses.
 
 > Restaurants can be unionized. They have been. They're being again. Those who say it's impossible are those who benefit from exploitation.
 
@@ -6419,9 +6419,9 @@ In Oakland, **Understory** is a cooperative restaurant founded in 2020 by worker
 
 Tipping is presented as a gratuity, a reward for good service. In reality, it's a mechanism of exploitation at three levels:
 
-1. **Structural racism**: Black workers consistently receive lower tips than white workers, even at equal service quality (Lynn et al., 2008, *Cornell Hospitality Quarterly*). Women receive higher tips than men — but only if they conform to conventional beauty standards.
+1. **Structural racism**: Black workers consistently receive lower tips than white workers, even at equal service quality (Lynn et al., 2008, *Cornell Hospitality Quarterly*). Women receive higher tips than men - but only if they conform to conventional beauty standards.
 
-2. **Sub-minimum wage**: the tipping system allows employers to pay less than minimum wage. The customer becomes the boss — deciding whether the worker eats tonight.
+2. **Sub-minimum wage**: the tipping system allows employers to pay less than minimum wage. The customer becomes the boss - deciding whether the worker eats tonight.
 
 3. **Tax evasion and lack of social protection**: cash tips are hard to trace. Tipped workers have lower retirement contributions, reduced unemployment benefits, and no protection in case of accidents.
 
@@ -6437,11 +6437,11 @@ False. And here's why:
 
 1. **Ghost kitchens**: kitchens with no dining room, optimized for Uber Eats/DoorDash delivery. Even worse conditions: isolation, no witnesses, algorithm-dictated pace.
 
-2. **The Uberization of delivery**: deliverers aren't employees — they're independent "partners." No minimum wage, no insurance, no protection. Their pay depends on an opaque algorithm that maximizes platform profit.
+2. **The Uberization of delivery**: deliverers aren't employees - they're independent "partners." No minimum wage, no insurance, no protection. Their pay depends on an opaque algorithm that maximizes platform profit.
 
-3. **Greenwashing**: restaurants display "sustainable," "local," "ethical" labels — but continue to pay poverty wages. Capitalism has understood that consumers want to feel good while consuming. It sells them well-being, not change.
+3. **Greenwashing**: restaurants display "sustainable," "local," "ethical" labels - but continue to pay poverty wages. Capitalism has understood that consumers want to feel good while consuming. It sells them well-being, not change.
 
-4. **Capital concentration**: restaurant groups (Darden, Yum! Brands, McDonald's) control a growing share of the market. Independent restaurants are closing. Culinary diversity is declining. Working conditions are standardizing — downward.
+4. **Capital concentration**: restaurant groups (Darden, Yum! Brands, McDonald's) control a growing share of the market. Independent restaurants are closing. Culinary diversity is declining. Working conditions are standardizing - downward.
 
 > The industry isn't improving. It's optimizing. And capitalist optimization always means the same thing: more profit for owners, less dignity for workers.
 
@@ -6453,7 +6453,7 @@ False. And here's why:
 
 2. **Mass unionization and cooperatives**. Draw inspiration from the Indian Coffee House (500 locations, 70 years of existence) and emerging cooperatives (Understory, Pidgin). Cooperative restaurants work. They must become the norm, not the exception.
 
-3. **Nationalize delivery platforms**. Uber Eats, DoorDash, Deliveroo — these platforms extract 15-30% of every order without producing food, without employing deliverers, without owning kitchens. They are parasitic rentiers. A public delivery platform, democratically managed, with salaried deliverers.
+3. **Nationalize delivery platforms**. Uber Eats, DoorDash, Deliveroo - these platforms extract 15-30% of every order without producing food, without employing deliverers, without owning kitchens. They are parasitic rentiers. A public delivery platform, democratically managed, with salaried deliverers.
 
 4. **Regularize all undocumented workers**. The threat of deportation is the restaurant industry's primary weapon. Without this threat, workers can demand decent wages and safe conditions.
 
@@ -6470,7 +6470,7 @@ The Nebula Forge simulator lets you visualize these transformations:
 - **Unionization and cooperatives**: the "Workers" module models the impact of unionization on wages and conditions.
 - **Fighting two-tier immigration**: the "Immigration" module shows how regularizing undocumented workers improves conditions for everyone.
 
-> A world where restaurants are cooperatives, deliverers are protected employees, and tipping is abolished — that world is technically possible. The simulator shows you how.
+> A world where restaurants are cooperatives, deliverers are protected employees, and tipping is abolished - that world is technically possible. The simulator shows you how.
 
 ---
 
@@ -6478,11 +6478,11 @@ The Nebula Forge simulator lets you visualize these transformations:
 
 The restaurant industry is a microcosm of capitalism: normalized violence, authoritarian hierarchy, exploited immigrant workers, appropriated cultures, and a meritocratic discourse that hides the reality of exploitation.
 
-But it's also a sector where alternatives exist — concrete, documented, functional. The Indian Coffee House is 70 years old. Understory is 4 years old. The Mayor's Office of Worker Power is a few weeks old.
+But it's also a sector where alternatives exist - concrete, documented, functional. The Indian Coffee House is 70 years old. Understory is 4 years old. The Mayor's Office of Worker Power is a few weeks old.
 
 The question isn't: "Can the restaurant industry be different?" The question is: "Who is preventing you from knowing that it already is?"
 
-> The next time you eat at a restaurant, look at who's in the kitchen. Look at who's cleaning. Look at who's delivering. And ask yourself: who profits from their labor — and who could profit otherwise?
+> The next time you eat at a restaurant, look at who's in the kitchen. Look at who's cleaning. Look at who's delivering. And ask yourself: who profits from their labor - and who could profit otherwise?
 
 ---
 
@@ -6496,9 +6496,9 @@ The question isn't: "Can the restaurant industry be different?" The question is:
 6. Lynn & Sturman (2010). *Tipping and Its Alternatives*. Cornell Hospitality Quarterly.
 7. Lynn et al. (2008). *Consumer Racial Discrimination in Tipping*. Cornell Hospitality Quarterly.
 8. Bhattacharya (2023). *The Indian Coffee House Workers Movement, 1936-1977*. International Labor and Working-Class History, Cambridge University Press. doi:10.1017/S0147547923000165
-9. Indian Coffee House — indiancoffeehouse.com
-10. Understory Oakland — understoryoakland.com
-11. Pidgin Cooperative Seattle — seattle.eater.com (2025)
+9. Indian Coffee House - indiancoffeehouse.com
+10. Understory Oakland - understoryoakland.com
+11. Pidgin Cooperative Seattle - seattle.eater.com (2025)
 12. Heldke, Lisa (2003). *Exotic Appetites: Ruminations of a Food Adventurer*. Routledge.
 13. Cho, Lily. *Eating Chinese: Culture on the Menu in Small Town Canada*. University of Toronto Press.
 14. New York City Council (2026). Proposed $30/hour Minimum Wage and Tipped Worker Changes.

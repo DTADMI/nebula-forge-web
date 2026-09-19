@@ -1,5 +1,5 @@
 /**
- * Module linguistique, identité & décolonisation — Simulateur v4
+ * Module linguistique, identité & décolonisation - Simulateur v4
  *
  * Débunk :
  *   - Le concept de « Québécois de souche » et son caractère ethnique excluant
@@ -7,15 +7,15 @@
  *   - La criminalisation des personnes migrantes
  *
  * Affirme :
- *   - Personne n'est « illégal » — en particulier sur des terres volées
+ *   - Personne n'est « illégal » - en particulier sur des terres volées
  *   - La protection du français est légitime mais doit être facilitante, pas punitive
  *   - La valorisation des langues autochtones est une obligation morale et juridique
- *   - Tout le monde est immigré — la seule différence est la date d'arrivée
+ *   - Tout le monde est immigré - la seule différence est la date d'arrivée
  *
  * Sources :
- *   - TRC (CVR) — Commission de vérité et réconciliation
- *   - StatCan — Langues autochtones 2021 : première baisse enregistrée
- *   - OQLF — Rapports d'inspection
+ *   - TRC (CVR) - Commission de vérité et réconciliation
+ *   - StatCan - Langues autochtones 2021 : première baisse enregistrée
+ *   - OQLF - Rapports d'inspection
  *   - Charte canadienne des droits et libertés
  *   - UNDRIP / DNUDPA
  */
@@ -89,20 +89,20 @@ export const IDENTITY_MYTHS: IdentityMyth[] = [
   {
     id: "de-souche",
     myth: "Les « Québécois de souche » sont les vrais Québécois. Les autres sont des « immigrants ».",
-    reality: "Tout le monde est immigré. Les ancêtres français sont arrivés il y a ~400 ans, les ancêtres britanniques il y a ~250 ans. Les seuls peuples non-immigrants sont les 11 nations autochtones qui habitent le territoire depuis des millénaires. L'expression « de souche » est une construction raciste du 19e siècle — « souche » fait référence au « sang » et à la « race ».",
+    reality: "Tout le monde est immigré. Les ancêtres français sont arrivés il y a ~400 ans, les ancêtres britanniques il y a ~250 ans. Les seuls peuples non-immigrants sont les 11 nations autochtones qui habitent le territoire depuis des millénaires. L'expression « de souche » est une construction raciste du 19e siècle - « souche » fait référence au « sang » et à la « race ».",
     evidence: "Le Québec compte 11 nations autochtones (Innus, Cris, Anishinaabe, Mohawks, Mi'kmaq, etc.) présentes depuis 10 000+ ans. L'expression « de souche » a été popularisée par le nationalisme ethnique du 19e-20e siècle. La Charte québécoise des droits interdit la discrimination ethnique.",
   },
   {
     id: "nobody-illegal",
     myth: "Les « immigrants illégaux » sont des criminels qui ne respectent pas les lois.",
-    reality: "Personne n'est « illégal ». C'est une construction juridique qui criminalise des êtres humains. Sur des terres volées aux peuples autochtones, aucun État colonial n'a la légitimité morale de déclarer qui que ce soit « illégal ». Les personnes sans statut sont des travailleurs, des parents, des voisins — pas des criminels.",
+    reality: "Personne n'est « illégal ». C'est une construction juridique qui criminalise des êtres humains. Sur des terres volées aux peuples autochtones, aucun État colonial n'a la légitimité morale de déclarer qui que ce soit « illégal ». Les personnes sans statut sont des travailleurs, des parents, des voisins - pas des criminels.",
     evidence: "Mouvement No One Is Illegal (fondé 1990s Allemagne). DNUDPA reconnaît la souveraineté autochtone sur les territoires non cédés. Montréal et Toronto sont sur des territoires autochtones non cédés (Kanien'kehá:ka, Wendat, Mississaugas).",
   },
   {
     id: "french-decline",
     myth: "Le français est menacé par l'immigration. Les immigrants refusent d'apprendre le français.",
-    reality: "94% des immigrants arrivés avant 2016 parlent français ou anglais. La 2e génération maîtrise le français aussi bien — parfois mieux — que les contemporains d'immigration plus ancienne. Le vrai problème n'est pas l'immigration : c'est le sous-financement des programmes de francisation et l'approche punitive qui décourage plutôt que d'accueillir.",
-    evidence: "OQLF : 98% des commerces montréalais offrent le service en français. Le Japon offre des cours de japonais gratuits et intensifs aux résidents étrangers — une approche facilitante, pas punitive.",
+    reality: "94% des immigrants arrivés avant 2016 parlent français ou anglais. La 2e génération maîtrise le français aussi bien - parfois mieux - que les contemporains d'immigration plus ancienne. Le vrai problème n'est pas l'immigration : c'est le sous-financement des programmes de francisation et l'approche punitive qui décourage plutôt que d'accueillir.",
+    evidence: "OQLF : 98% des commerces montréalais offrent le service en français. Le Japon offre des cours de japonais gratuits et intensifs aux résidents étrangers - une approche facilitante, pas punitive.",
   },
   {
     id: "indigenous-languages",

@@ -1,4 +1,4 @@
-# Analyse complète — Simulateur de redistribution économique Québec/Canada
+# Analyse complète - Simulateur de redistribution économique Québec/Canada
 
 **Propriétaire** : darke.000 / Nebula Forge · **Dernière mise à jour** : 2026-08-26
 
@@ -12,7 +12,7 @@ Le simulateur est directement inspiré de la vidéo **« The Extraction: Capital
 
 - Le capitalisme non régulé produit **mécaniquement** une concentration extrême des richesses (top 5% = 87% du capital, Gini = 0,96)
 - ~34% de la population tombe en **exclusion sociale** en 50 ans de simulation
-- Les salaires stagnent pendant que les profits explosent — même avec une productivité croissante
+- Les salaires stagnent pendant que les profits explosent - même avec une productivité croissante
 - **Seule l'intervention de l'État** (impôts progressifs, redistribution, salaire minimum, dividende citoyen) modifie la trajectoire
 
 Notre simulateur transpose cette logique aux **données réelles du Canada et du Québec (2025-2026)**.
@@ -102,7 +102,7 @@ Un **glossaire de 100+ termes** sourcés est intégré via `<GlossaryTooltip>` s
 | Taux d'inclusion des gains en capital | 66,67% | Budget fédéral 2024 |
 | TVQ + TPS (Québec) | 14,975% | Revenu Québec |
 | Salaire minimum (Québec) | 16,10 $/h | CNT (mai 2025) |
-| Impôt sur la fortune | Aucun | — |
+| Impôt sur la fortune | Aucun | - |
 | Budget Québec 2025-2026 | 130,6 G$ | Finances Québec |
 | Recettes fiscales fédérales | 355,6 G$ | Ministère des Finances Canada |
 | Déficit gouvernemental (Q1 2026) | 16,4 G$ | StatCan |
@@ -318,14 +318,14 @@ Scénario « ruissellement » poussé à l'extrême.
 
 | Source | Lien |
 | --- | --- |
-| Statistique Canada — Comptes du bilan national (T1 2026) | `statcan.gc.ca` |
-| DPB/PBO — Estimation du sommet de la distribution des richesses (2025) | `pbo-dpb.ca` |
-| Revenu Québec — Barèmes d'imposition 2026 | `revenuquebec.ca` |
-| ARC — Taux d'imposition fédéraux 2026 | `canada.ca` |
+| Statistique Canada - Comptes du bilan national (T1 2026) | `statcan.gc.ca` |
+| DPB/PBO - Estimation du sommet de la distribution des richesses (2025) | `pbo-dpb.ca` |
+| Revenu Québec - Barèmes d'imposition 2026 | `revenuquebec.ca` |
+| ARC - Taux d'imposition fédéraux 2026 | `canada.ca` |
 | Budget du Québec 2025-2026 | `finances.gouv.qc.ca` |
 | The Extraction: Capitalism Simulator | `postcapitalistrobots.com` |
-| Thomas Blanchet — Long Run Wealth Tax Simulator | `thomasblanchet.github.io` |
-| Gabriel Zucman & Emmanuel Saez — Tax Simulator (Berkeley) | `eml.berkeley.edu/~saez` |
+| Thomas Blanchet - Long Run Wealth Tax Simulator | `thomasblanchet.github.io` |
+| Gabriel Zucman & Emmanuel Saez - Tax Simulator (Berkeley) | `eml.berkeley.edu/~saez` |
 
 ---
 
@@ -335,18 +335,18 @@ Scénario « ruissellement » poussé à l'extrême.
 
 | Fichier | Rôle |
 | --- | --- |
-| `lib/simulator/engine.ts` | Moteur de simulation pure (TypeScript, sans React) — fonctions `simulate()`, `computeGini()`, etc. |
-| `components/simulator/simulator-client.tsx` | Interface utilisateur interactive (React client component) — sliders, graphiques SVG, KPIs |
-| `app/simulator/page.tsx` | Page Next.js (server component) — metadata SEO + wrapper Suspense |
+| `lib/simulator/engine.ts` | Moteur de simulation pure (TypeScript, sans React) - fonctions `simulate()`, `computeGini()`, etc. |
+| `components/simulator/simulator-client.tsx` | Interface utilisateur interactive (React client component) - sliders, graphiques SVG, KPIs |
+| `app/simulator/page.tsx` | Page Next.js (server component) - metadata SEO + wrapper Suspense |
 | `lib/data.ts` | Blog post intégré dans le CMS statique |
 
 ### Technologies utilisées
 
-- **React 19 / Next.js 16** — framework
-- **TypeScript 5.9** — typage strict, pas de `any`
-- **SVG pur** — graphiques sans dépendance externe (pas de Chart.js/D3)
-- **Tailwind CSS 4** — design system cohérent avec le reste du site
-- **CSS custom properties** — thème dark adaptatif
+- **React 19 / Next.js 16** - framework
+- **TypeScript 5.9** - typage strict, pas de `any`
+- **SVG pur** - graphiques sans dépendance externe (pas de Chart.js/D3)
+- **Tailwind CSS 4** - design system cohérent avec le reste du site
+- **CSS custom properties** - thème dark adaptatif
 
 ### Pourquoi pas de bibliothèque de graphiques ?
 
@@ -358,13 +358,13 @@ Scénario « ruissellement » poussé à l'extrême.
 
 ## 9. Pistes d'amélioration futures
 
-1. **Module commerce international** — interdépendances Canada-USA et impact des droits de douane
-2. **Module climatique** — lier les émissions de CO₂ à la production industrielle et aux redevances
-3. **Courbe de Laffer dynamique** — point d'inflexion où les hausses d'impôts réduisent les recettes
-4. **Module fédéral-provincial** complet — interactions Québec-Ottawa-péréquation
-5. **Module dette publique** — accumulation des déficits et service de la dette
-6. **Module justice intergénérationnelle** — qui paie pour la transition écologique ?
-7. **Module immobilier** — bulle spéculative et logement abordable
-8. **Export PDF/PNG** — capture des graphiques pour partage sur les réseaux sociaux
-9. **Version EN/FR** — internationalisation complète (ui déjà prête pour i18n)
-10. **Backend de persistence** — sauvegarde des scénarios personnalisés
+1. **Module commerce international** - interdépendances Canada-USA et impact des droits de douane
+2. **Module climatique** - lier les émissions de CO₂ à la production industrielle et aux redevances
+3. **Courbe de Laffer dynamique** - point d'inflexion où les hausses d'impôts réduisent les recettes
+4. **Module fédéral-provincial** complet - interactions Québec-Ottawa-péréquation
+5. **Module dette publique** - accumulation des déficits et service de la dette
+6. **Module justice intergénérationnelle** - qui paie pour la transition écologique ?
+7. **Module immobilier** - bulle spéculative et logement abordable
+8. **Export PDF/PNG** - capture des graphiques pour partage sur les réseaux sociaux
+9. **Version EN/FR** - internationalisation complète (ui déjà prête pour i18n)
+10. **Backend de persistence** - sauvegarde des scénarios personnalisés

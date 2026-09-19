@@ -1,5 +1,5 @@
 /**
- * Module souveraineté numérique & indépendance technologique — Simulateur v4
+ * Module souveraineté numérique & indépendance technologique - Simulateur v4
  *
  * Problèmes :
  *   - Canada dépend à ~85% du cloud US (AWS, Azure, GCP) pour ses données
@@ -16,11 +16,11 @@
  *   - Réseau internet rural/municipal public
  *
  * Sources :
- *   - Treasury Board Canada — Digital Sovereignty Framework (2025)
- *   - Globe and Mail — Canada Wants to Detangle Data from US Tech (2025)
- *   - Policy Options — The Right Way for Canada to Secure Cloud Sovereignty
- *   - Canadian Shield Institute — Sovereign Compute Options for Canada (2026)
- *   - Gaia-X / Sovereign Cloud Stack (SCS) — European sovereign cloud
+ *   - Treasury Board Canada - Digital Sovereignty Framework (2025)
+ *   - Globe and Mail - Canada Wants to Detangle Data from US Tech (2025)
+ *   - Policy Options - The Right Way for Canada to Secure Cloud Sovereignty
+ *   - Canadian Shield Institute - Sovereign Compute Options for Canada (2026)
+ *   - Gaia-X / Sovereign Cloud Stack (SCS) - European sovereign cloud
  *   - TELUS Sovereign AI Factory Rimouski
  *   - ThinkOn Sovereign VPC
  */

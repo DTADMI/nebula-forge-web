@@ -1,5 +1,5 @@
 /**
- * Module gangs, cartels, organisations criminelles & extrême droite — Simulateur v4
+ * Module gangs, cartels, organisations criminelles & extrême droite - Simulateur v4
  *
  * Modélise l'impact des stratégies multi-phases de transformation sociétale
  * pour réduire le crime organisé et l'extrémisme violent.
@@ -15,15 +15,15 @@
  *
  * Sources :
  *   - Global Initiative Against Transnational Organized Crime (2024)
- *   - VoxDevLit — Organised Crime and Development (2025)
- *   - NBER — Civilian Alternatives to Policing: Medellín RCT (2022)
- *   - EXIT-Deutschland — deradicalization evidence base
- *   - Jerry Lee Program — 12 RCT restorative justice (2015)
- *   - Libera Terra — anti-mafia cooperatives (Italy)
- *   - EZLN/Zapatistas — autonomous governance & crime reduction
- *   - FARC collective reincorporation — UNIDIR (2026)
- *   - Public Safety Canada — gang control meta-analysis (2012)
- *   - Sécurité publique Canada — Active Clubs threat assessment (2024)
+ *   - VoxDevLit - Organised Crime and Development (2025)
+ *   - NBER - Civilian Alternatives to Policing: Medellín RCT (2022)
+ *   - EXIT-Deutschland - deradicalization evidence base
+ *   - Jerry Lee Program - 12 RCT restorative justice (2015)
+ *   - Libera Terra - anti-mafia cooperatives (Italy)
+ *   - EZLN/Zapatistas - autonomous governance & crime reduction
+ *   - FARC collective reincorporation - UNIDIR (2026)
+ *   - Public Safety Canada - gang control meta-analysis (2012)
+ *   - Sécurité publique Canada - Active Clubs threat assessment (2024)
  */
 
 // ═══════════════════════════════════════════════════════════════
@@ -175,8 +175,8 @@ export const ORGANIZED_CRIME_MYTHS: OrganizedCrimeMyth[] = [
   {
     id: "immigration-causes-crime",
     myth: "L'immigration cause la criminalité. Les gangs sont composés d'immigrants.",
-    reality: "Aucune corrélation positive entre immigration et criminalité. Les immigrants commettent MOINS de crimes que les natifs. Les gangs se forment dans les zones de pauvreté concentrée et d'exclusion économique — des conditions qui affectent immigrants ET natifs. Le lien causal est pauvreté → crime, pas immigration → crime.",
-    evidence: "Reuters (2024) : revue exhaustive des recherches — pas de lien immigration-crime. NBER (2025) : les immigrants aux US ont des taux d'incarcération inférieurs de 60% aux natifs. Cambridge (2024) : Statistical Dilution — les études qui trouvent un lien souffrent de biais méthodologiques.",
+    reality: "Aucune corrélation positive entre immigration et criminalité. Les immigrants commettent MOINS de crimes que les natifs. Les gangs se forment dans les zones de pauvreté concentrée et d'exclusion économique - des conditions qui affectent immigrants ET natifs. Le lien causal est pauvreté → crime, pas immigration → crime.",
+    evidence: "Reuters (2024) : revue exhaustive des recherches - pas de lien immigration-crime. NBER (2025) : les immigrants aux US ont des taux d'incarcération inférieurs de 60% aux natifs. Cambridge (2024) : Statistical Dilution - les études qui trouvent un lien souffrent de biais méthodologiques.",
     phase: 2,
   },
   {
@@ -189,7 +189,7 @@ export const ORGANIZED_CRIME_MYTHS: OrganizedCrimeMyth[] = [
   {
     id: "extremism-is-evil-not-poverty",
     myth: "L'extrême droite, c'est une question d'idéologie et de haine. La pauvreté n'a rien à voir.",
-    reality: "L'extrême droite recrute dans toutes les classes mais ses 'soldats' violents sont majoritairement des hommes jeunes socialement isolés, en situation précaire ou de déclassement. L'idéologie est le carburant — l'aliénation sociale est le moteur. La prévention de la radicalisation passe par la reconstruction du lien social et de l'espoir économique.",
+    reality: "L'extrême droite recrute dans toutes les classes mais ses 'soldats' violents sont majoritairement des hommes jeunes socialement isolés, en situation précaire ou de déclassement. L'idéologie est le carburant - l'aliénation sociale est le moteur. La prévention de la radicalisation passe par la reconstruction du lien social et de l'espoir économique.",
     evidence: "EXIT-Allemagne : sorties réussies combinant soutien matériel (emploi, logement) + déconstruction idéologique. The Walrus (2024) : les 'Active Clubs' canadiens recrutent via 'fitness et fraternité', exploitant l'isolement masculin. Project UPSTREAM Canada (2025) : prévention par inclusion sociale.",
     phase: 3,
   },

@@ -1,9 +1,9 @@
-# Stratégie intégrée de transformation sociétale — Gangs, cartels, organisations criminelles & extrême droite
+# Stratégie intégrée de transformation sociétale - Gangs, cartels, organisations criminelles & extrême droite
 
 **Propriétaire** : Nebula Forge / darke.000 · **Dernière mise à jour** : 2026-07-22
 **Statut** : Document de référence · **Module simulateur** : `lib/simulator/organized-crime.ts`
 
-> **Avertissement épistémologique** : Ce document traite de sujets sensibles — violence, crime organisé, extrémisme, racisme systémique, colonialisme, capitalisme. Il adopte une perspective structurelle et matérialiste : les organisations criminelles et extrémistes ne sont PAS des phénomènes mystérieux ou « maléfiques » mais des **produits prévisibles de conditions matérielles spécifiques** (inégalités, exclusion, impunité, absence d'alternatives économiques légitimes, propagande). Les traiter comme des pathologies individuelles ou des « monstres » empêche de comprendre leurs causes — et donc de les résoudre.
+> **Avertissement épistémologique** : Ce document traite de sujets sensibles - violence, crime organisé, extrémisme, racisme systémique, colonialisme, capitalisme. Il adopte une perspective structurelle et matérialiste : les organisations criminelles et extrémistes ne sont PAS des phénomènes mystérieux ou « maléfiques » mais des **produits prévisibles de conditions matérielles spécifiques** (inégalités, exclusion, impunité, absence d'alternatives économiques légitimes, propagande). Les traiter comme des pathologies individuelles ou des « monstres » empêche de comprendre leurs causes - et donc de les résoudre.
 
 ---
 
@@ -11,7 +11,7 @@
 
 ### 1.1 La thèse structurelle
 
-Le crime organisé n'est pas une aberration du capitalisme — il en est une **composante fonctionnelle**. Dans les zones où l'État est absent, faible, corrompu ou prédateur, les organisations criminelles émergent comme **fournisseurs de gouvernance parallèle** :
+Le crime organisé n'est pas une aberration du capitalisme - il en est une **composante fonctionnelle**. Dans les zones où l'État est absent, faible, corrompu ou prédateur, les organisations criminelles émergent comme **fournisseurs de gouvernance parallèle** :
 
 | Fonction sociale | État légitime | Organisation criminelle |
 |---|---|---|
@@ -22,13 +22,13 @@ Le crime organisé n'est pas une aberration du capitalisme — il en est une **c
 | Identité & appartenance | Citoyenneté, communauté | Appartenance au gang/cartel/clan |
 
 **Références clés** :
-- VoxDevLit — *Organised Crime and Development* (2025) : « Weak state capacity, dense local social networks, and incentives from illicit markets enable the rise and expansion of criminal organisations. »
-- Springer — *Organized crime as a link between inequality and corruption* (2024) : « Inequality can nurture corruption by empowering organized crime because collusion between local police forces and criminal organizations is more likely in societies characterized by high inequality. »
-- Global Initiative Against Transnational Organized Crime — *Building Blocks of a Global Strategy* (2024)
+- VoxDevLit - *Organised Crime and Development* (2025) : « Weak state capacity, dense local social networks, and incentives from illicit markets enable the rise and expansion of criminal organisations. »
+- Springer - *Organized crime as a link between inequality and corruption* (2024) : « Inequality can nurture corruption by empowering organized crime because collusion between local police forces and criminal organizations is more likely in societies characterized by high inequality. »
+- Global Initiative Against Transnational Organized Crime - *Building Blocks of a Global Strategy* (2024)
 
 ### 1.2 Le modèle de gouvernance criminelle
 
-Les gangs et cartels ne sont pas simplement « criminels » — ils sont souvent des **gouvernements de facto** dans les territoires qu'ils contrôlent :
+Les gangs et cartels ne sont pas simplement « criminels » - ils sont souvent des **gouvernements de facto** dans les territoires qu'ils contrôlent :
 
 - **Taxation** : extorsion systématique des commerces (~extortion tax)
 - **Régulation** : contrôle des marchés locaux, prix, concurrence
@@ -36,7 +36,7 @@ Les gangs et cartels ne sont pas simplement « criminels » — ils sont souvent
 - **Protection** : sécurité contre les gangs rivaux (que leur présence même crée)
 - **Services sociaux** : distribution de ressources, emplois pour les jeunes
 
-**Étude de cas — El Salvador (Restud 2024)** : Analyse de 50 000 paiements d'extorsion documentant comment la concurrence entre gangs augmente l'extorsion, tandis que les pactes de non-agression entre gangs la réduisent. Les gangs fonctionnent comme des **monopoles territoriaux** — leur violence n'est pas « gratuite » mais économiquement rationnelle.
+**Étude de cas - El Salvador (Restud 2024)** : Analyse de 50 000 paiements d'extorsion documentant comment la concurrence entre gangs augmente l'extorsion, tandis que les pactes de non-agression entre gangs la réduisent. Les gangs fonctionnent comme des **monopoles territoriaux** - leur violence n'est pas « gratuite » mais économiquement rationnelle.
 
 ### 1.3 L'extrême droite comme organisation criminelle particulière
 
@@ -52,10 +52,10 @@ L'extrême droite organisée combine des caractéristiques du crime organisé **
 | Légitimation | Aucune (clandestinité) | Discours politique public, « respectabilité » |
 
 **Cas documentés** :
-- Allemagne : NSU (Nationalsozialistischer Untergrund) — 10 meurtres, liens avec services de renseignement
-- Canada : « Active Clubs » (clubs de combat nationalistes blancs) — rapport interne Sécurité publique Canada (2024) : « risque de violence extrême »
-- États-Unis : Proud Boys, Oath Keepers — infiltration policière/militaire documentée (FBI 2023 : 25% des membres ont des liens avec forces de l'ordre ou armée)
-- Suède : NMR (Nordic Resistance Movement) — organisation paramilitaire néo-nazie
+- Allemagne : NSU (Nationalsozialistischer Untergrund) - 10 meurtres, liens avec services de renseignement
+- Canada : « Active Clubs » (clubs de combat nationalistes blancs) - rapport interne Sécurité publique Canada (2024) : « risque de violence extrême »
+- États-Unis : Proud Boys, Oath Keepers - infiltration policière/militaire documentée (FBI 2023 : 25% des membres ont des liens avec forces de l'ordre ou armée)
+- Suède : NMR (Nordic Resistance Movement) - organisation paramilitaire néo-nazie
 
 ---
 
@@ -70,13 +70,13 @@ L'extrême droite organisée combine des caractéristiques du crime organisé **
 | Méthode | État d'urgence, suspension des droits constitutionnels, 80 000 arrestations (1% de la population) |
 | Homicides | 105/100k (2015) → 2,4/100k (2024). **Succès apparent massif.** |
 | Coûts | Torture systématique documentée, 3 000+ morts en détention, enfants arrêtés, démocratie érodée |
-| Durabilité | Inconnue. Les gangs n'ont pas disparu — ils sont en prison. Que se passe-t-il quand les prisonniers sortent ? |
-| Réplicabilité | Impossible dans une démocratie fonctionnelle — viole toutes les conventions internationales |
+| Durabilité | Inconnue. Les gangs n'ont pas disparu - ils sont en prison. Que se passe-t-il quand les prisonniers sortent ? |
+| Réplicabilité | Impossible dans une démocratie fonctionnelle - viole toutes les conventions internationales |
 
-**Leçon** : La répression ultra-violente « marche » à court terme si vous détruisez l'État de droit. Ce n'est pas une solution — c'est un échange (sécurité contre liberté). Le coût à long terme (génération criminalisée, institutions détruites) est probablement catastrophique.
+**Leçon** : La répression ultra-violente « marche » à court terme si vous détruisez l'État de droit. Ce n'est pas une solution - c'est un échange (sécurité contre liberté). Le coût à long terme (génération criminalisée, institutions détruites) est probablement catastrophique.
 
 **Objection** : « Au moins les gens peuvent sortir dans la rue maintenant. »
-**Réponse** : C'est vrai pour les victimes d'extorsion aujourd'hui. Mais les 80 000 prisonniers (dont beaucoup d'innocents — les arrestations sont arbitraires, basées sur le quartier, pas sur des preuves) sont majoritairement des jeunes hommes pauvres. Leurs enfants grandissent sans père. La prochaine génération hérite d'un traumatisme massif. Et les structures économiques qui produisent les gangs (pauvreté, inégalité, absence d'opportunités) n'ont PAS changé. C'est un pansement sur une hémorragie.
+**Réponse** : C'est vrai pour les victimes d'extorsion aujourd'hui. Mais les 80 000 prisonniers (dont beaucoup d'innocents - les arrestations sont arbitraires, basées sur le quartier, pas sur des preuves) sont majoritairement des jeunes hommes pauvres. Leurs enfants grandissent sans père. La prochaine génération hérite d'un traumatisme massif. Et les structures économiques qui produisent les gangs (pauvreté, inégalité, absence d'opportunités) n'ont PAS changé. C'est un pansement sur une hémorragie.
 
 #### 2.1.2 War on Drugs (global, 1971-présent)
 
@@ -90,33 +90,33 @@ L'extrême droite organisée combine des caractéristiques du crime organisé **
 
 ### 2.2 STRATÉGIES DE PRÉVENTION (root causes)
 
-#### 2.2.1 Social Urbanism — Medellín (Colombie, 2000s-2010s)
+#### 2.2.1 Social Urbanism - Medellín (Colombie, 2000s-2010s)
 
 | Intervention | Détail |
 |---|---|
 | Bibliothèques-parcs | 5 bibliothèques monumentales dans les quartiers les plus violents (architecture de prestige) |
-| Metrocable | Téléphériques reliant les favelas au centre-ville — désenclavement physique |
+| Metrocable | Téléphériques reliant les favelas au centre-ville - désenclavement physique |
 | Écoles de qualité | Investissement massif dans l'éducation dans les comunas |
 | Centres communautaires | Espaces publics, sport, culture |
 | Résultat | Homicides : 380/100k (1991) → 20/100k (2020). **Réduction de 95%.** |
 
-**Leçon** : Le social urbanism n'est pas une « politique de sécurité » au sens policier — c'est une politique **d'inclusion spatiale et sociale**. Les gangs perdent leur « marché » de recrutement quand les jeunes ont des alternatives crédibles.
+**Leçon** : Le social urbanism n'est pas une « politique de sécurité » au sens policier - c'est une politique **d'inclusion spatiale et sociale**. Les gangs perdent leur « marché » de recrutement quand les jeunes ont des alternatives crédibles.
 
 **Objection** : « Medellín a aussi eu des opérations policières dures. »
 **Réponse** : Oui, mais la chronologie est claire : la baisse DURABLE a commencé APRÈS le social urbanism de Sergio Fajardo (2004-2007). Les opérations policières sous Uribe (2002-2010) avaient un effet temporaire. La transformation physique et sociale de la ville a créé les conditions de la paix durable.
 
-#### 2.2.2 Operación Convivencia — Medellín (expérience contrôlée, NBER 2022)
+#### 2.2.2 Operación Convivencia - Medellín (expérience contrôlée, NBER 2022)
 
 | Aspect | Résultat |
 |---|---|
-| Méthode | 80 quartiers randomisés — 40 reçoivent intervention intensive (services civils, résolution de conflits communautaire, confiance dans l'État) vs 40 contrôle |
+| Méthode | 80 quartiers randomisés - 40 reçoivent intervention intensive (services civils, résolution de conflits communautaire, confiance dans l'État) vs 40 contrôle |
 | Résultat à 20 mois | **Pas d'impact moyen** sur la sécurité ou la légitimité de l'État |
 | Résultat conditionnel | Effet POSITIF seulement dans les quartiers où l'État était déjà relativement présent. Dans les quartiers dominés par les gangs, l'intervention n'a pas suffi à déplacer la gouvernance criminelle |
-| Leçon | Les gangs ne cèdent pas le territoire facilement. L'intervention doit être **soutenue, massive et de long terme** — pas un projet pilote de 20 mois |
+| Leçon | Les gangs ne cèdent pas le territoire facilement. L'intervention doit être **soutenue, massive et de long terme** - pas un projet pilote de 20 mois |
 
-**Leçon cruciale** : Les approches communautaires légères ne suffisent PAS dans les zones de forte implantation criminelle. Il faut une **présence étatique transformationnelle** (infrastructure, éducation, emplois, justice) — pas juste des travailleurs sociaux et des réunions de quartier.
+**Leçon cruciale** : Les approches communautaires légères ne suffisent PAS dans les zones de forte implantation criminelle. Il faut une **présence étatique transformationnelle** (infrastructure, éducation, emplois, justice) - pas juste des travailleurs sociaux et des réunions de quartier.
 
-#### 2.2.3 Prévention jeunesse — Youth Gang Prevention Fund (Canada)
+#### 2.2.3 Prévention jeunesse - Youth Gang Prevention Fund (Canada)
 
 - 1,39 M$ sur 5 ans à la Maison des jeunes de Saint-Léonard (Montréal)
 - 1 M$ à Elsipogtog First Nation (NB) pour prévention gangs
@@ -142,11 +142,11 @@ L'extrême droite organisée combine des caractéristiques du crime organisé **
 
 #### 2.3.2 Évaluation APR NRW (programme de sortie extrême droite, Rhénanie-du-Nord-Westphalie)
 
-- Étude empirique (Möller, Küpper, Buchheit, Neuscheler — universitaire, pas militante)
+- Étude empirique (Möller, Küpper, Buchheit, Neuscheler - universitaire, pas militante)
 - Résultats : réduction significative des attitudes extrémistes chez les participants
 - Facteurs de succès : accompagnement individualisé, durée (>2 ans), combinaison aide matérielle + soutien idéologique
 
-#### 2.3.3 Norvège & Suède — Programmes pionniers de déradicalisation
+#### 2.3.3 Norvège & Suède - Programmes pionniers de déradicalisation
 
 - Parmi les premiers programmes de déradicalisation au monde (années 1990)
 - Approche : travailleurs sociaux spécialisés, dialogue, réintégration communautaire
@@ -154,7 +154,7 @@ L'extrême droite organisée combine des caractéristiques du crime organisé **
 
 ### 2.4 STRATÉGIES AUTONOMES (hors-État)
 
-#### 2.4.1 Zapatistes — Chiapas (Mexique, 1994-présent)
+#### 2.4.1 Zapatistes - Chiapas (Mexique, 1994-présent)
 
 | Aspect | Résultat |
 |---|---|
@@ -167,16 +167,16 @@ L'extrême droite organisée combine des caractéristiques du crime organisé **
 > « The way is sought to deal with it together with the towns. It is what is being checked to not allow these things. If a member of the organization [commits a crime], they are judged by the community assembly. »
 
 **Objection** : « C'est un modèle qui ne marche qu'à petite échelle, dans des communautés indigènes homogènes. »
-**Réponse partielle** : L'homogénéité culturelle facilite effectivement le contrôle social communautaire. Mais le principe — gouvernance locale, responsabilité collective, alternatives économiques — est transférable. Les coopératives italiennes anti-mafia (Libera Terra) appliquent des principes similaires dans un contexte culturel totalement différent.
+**Réponse partielle** : L'homogénéité culturelle facilite effectivement le contrôle social communautaire. Mais le principe - gouvernance locale, responsabilité collective, alternatives économiques - est transférable. Les coopératives italiennes anti-mafia (Libera Terra) appliquent des principes similaires dans un contexte culturel totalement différent.
 
-#### 2.4.2 Libera Terra — Italie (1995-présent)
+#### 2.4.2 Libera Terra - Italie (1995-présent)
 
 | Aspect | Résultat |
 |---|---|
 | Modèle | Confiscation des biens mafieux → réallocation à des coopératives sociales |
 | Échelle | Des centaines de propriétés, des milliers d'hectares agricoles |
 | Emploi | Emploie des personnes défavorisées : anciens détenus, personnes en rétablissement, personnes sorties d'hôpitaux psychiatriques |
-| Produits | Pâtes, vin, huile d'olive, produits biologiques — marque « Libera Terra » |
+| Produits | Pâtes, vin, huile d'olive, produits biologiques - marque « Libera Terra » |
 | Impact | Transformation symbolique + économique : la terre de la mafia devient terre de justice sociale |
 
 **Leçon** : La confiscation des avoirs criminels + réallocation à l'économie sociale est l'une des stratégies les plus puissantes. Elle combine justice (punition des mafieux), réparation (les biens servent la communauté) et prévention (emplois alternatifs dans les zones d'influence mafieuse).
@@ -184,11 +184,11 @@ L'extrême droite organisée combine des caractéristiques du crime organisé **
 **Objection** : « La mafia italienne existe toujours. »
 **Réponse** : Oui. Aucune stratégie n'est une solution unique ou définitive. Libera Terra ne PRÉTEND PAS avoir éliminé la mafia. Mais dans les communautés où elle opère, elle a créé des **alternatives concrètes** qui réduisent la dépendance économique à l'économie mafieuse. C'est une guerre de position, pas une bataille décisive.
 
-#### 2.4.3 FARC — Réincorporation collective (Colombie, 2016-présent)
+#### 2.4.3 FARC - Réincorporation collective (Colombie, 2016-présent)
 
 | Aspect | Résultat |
 |---|---|
-| Contexte | Accord de paix 2016 — 13 000 ex-combattants à réintégrer |
+| Contexte | Accord de paix 2016 - 13 000 ex-combattants à réintégrer |
 | Approche | Coopératives collectives, projets productifs, territoires de réincorporation |
 | Succès | ~80% des ex-combattants restent dans le processus (données UNIDIR 2025) |
 | Difficultés | Manque de terres, assassinats ciblés (~400 ex-combattants tués depuis 2016), accès au crédit |
@@ -201,20 +201,20 @@ L'extrême droite organisée combine des caractéristiques du crime organisé **
 
 ### 2.5 STRATÉGIES DE JUSTICE ALTERNATIVE
 
-#### 2.5.1 Justice réparatrice — Programme Jerry Lee (Australie + UK, 1995-2004)
+#### 2.5.1 Justice réparatrice - Programme Jerry Lee (Australie + UK, 1995-2004)
 
 | Aspect | Résultat |
 |---|---|
 | Méthode | 12 essais randomisés contrôlés (RCT), 2 231 délinquants, 1 179 victimes |
 | Résultats | Réduction significative de la récidive, meilleure satisfaction des victimes, coûts inférieurs |
-| Publication | 75 articles et rapports, 20 ans de suivi — le programme le PLUS rigoureusement évalué au monde |
+| Publication | 75 articles et rapports, 20 ans de suivi - le programme le PLUS rigoureusement évalué au monde |
 
 **Leçon** : La justice réparatrice « marche » au sens scientifique du terme (essais randomisés, réplication internationale, effets persistants). Elle ne remplace PAS la justice pénale pour les crimes graves mais elle est **plus efficace** pour une large gamme d'infractions.
 
 **Objection** : « La justice réparatrice, c'est pour les petits délits. Pas pour le crime organisé. »
 **Réponse** : L'étude de perception (SAGE, 2019) montre que même pour le crime organisé, les stakeholders (victimes, délinquants, praticiens) voient un potentiel significatif. Ce n'est pas applicable aux chefs de cartel (qui n'ont aucun intérêt à participer), mais c'est TRÈS applicable aux « soldats » de base, aux jeunes recrues, aux participants sous contrainte. L'échelle pertinente est le maillon faible de l'organisation, pas sa direction.
 
-#### 2.5.2 Alternatives civiles à la police — CAHOOTS (Eugene, Oregon, 1989-présent)
+#### 2.5.2 Alternatives civiles à la police - CAHOOTS (Eugene, Oregon, 1989-présent)
 
 - Équipes mobiles de crise : un infirmier psy + un travailleur social (pas de police)
 - 20% des appels d'urgence détournés de la police vers CAHOOTS
@@ -225,7 +225,7 @@ L'extrême droite organisée combine des caractéristiques du crime organisé **
 
 ## 3. Analyse comparative : prévention vs répression
 
-### 3.1 Méta-analyse — Sécurité publique Canada (2012)
+### 3.1 Méta-analyse - Sécurité publique Canada (2012)
 
 Revue systématique de 38 études d'évaluation de stratégies anti-gangs :
 
@@ -234,7 +234,7 @@ Revue systématique de 38 études d'évaluation de stratégies anti-gangs :
 | Prévention pure | Effets modestes mais positifs (coût/bénéfice favorable) |
 | Régulation de l'activité des gangs | Données insuffisantes |
 | Approche judiciaire (répression) | Effets mixtes, souvent nuls ou négatifs à long terme |
-| Approche globale (Spergel Model) | **La plus prometteuse** — combine prévention + intervention + répression ciblée + réinsertion |
+| Approche globale (Spergel Model) | **La plus prometteuse** - combine prévention + intervention + répression ciblée + réinsertion |
 | Approches holistiques | Prometteuses mais peu évaluées rigoureusement |
 
 ### 3.2 Le Spergel Model (Comprehensive Gang Model)
@@ -269,11 +269,11 @@ La répression du crime organisé suit un **cycle d'adaptation** documenté :
 4. **Reconstitution** → les nouvelles cellules se font concurrence → PLUS de violence, pas moins
 5. **Consolidation** → une cellule gagne → nouveau monopole → retour à l'étape 1
 
-Ce cycle est documenté au Mexique (guerre contre les cartels depuis 2006 : fragmentation des grands cartels en centaines de petits groupes PLUS violents), au Brésil (PCC — né EN PRISON comme réponse à la répression), en Italie (Cosa Nostra affaiblie → 'Ndrangheta plus puissante).
+Ce cycle est documenté au Mexique (guerre contre les cartels depuis 2006 : fragmentation des grands cartels en centaines de petits groupes PLUS violents), au Brésil (PCC - né EN PRISON comme réponse à la répression), en Italie (Cosa Nostra affaiblie → 'Ndrangheta plus puissante).
 
 ---
 
-## 4. Stratégie intégrée proposée — Modèle en 4 phases
+## 4. Stratégie intégrée proposée - Modèle en 4 phases
 
 ### 4.1 Vue d'ensemble
 
@@ -292,7 +292,7 @@ URGENCE                    STABILISATION               TRANSFORMATION           
                     ÉVALUATION CONTINUE + CORRECTION DE TRAJECTOIRE
 ```
 
-### 4.2 Phase 1 — URGENCE (0-2 ans)
+### 4.2 Phase 1 - URGENCE (0-2 ans)
 
 **Objectif** : Arrêter l'hémorragie. Réduire les homicides de 50%+. Protéger les populations vulnérables.
 
@@ -309,7 +309,7 @@ URGENCE                    STABILISATION               TRANSFORMATION           
 - **La police sabote le processus** → Contournement : supervision civile indépendante, médiatisation, pression politique
 - **La communauté ne fait pas confiance** → Contournement : travailleurs de rue issus de la communauté (ex-gang members formés), anonymat garanti
 
-### 4.3 Phase 2 — STABILISATION (2-5 ans)
+### 4.3 Phase 2 - STABILISATION (2-5 ans)
 
 **Objectif** : Créer les conditions de la paix durable. Désengagement massif des gangs.
 
@@ -326,7 +326,7 @@ URGENCE                    STABILISATION               TRANSFORMATION           
 - **Pas assez d'emplois légaux** → L'État comme employeur de dernier ressort (garantie d'emploi public pour tout sortant de gang)
 - **Stigmatisation des ex-membres** → Loi interdisant la discrimination à l'embauche basée sur le casier judiciaire (sauf crimes violents graves), campagne de sensibilisation employeurs
 
-### 4.4 Phase 3 — TRANSFORMATION (5-10 ans)
+### 4.4 Phase 3 - TRANSFORMATION (5-10 ans)
 
 **Objectif** : S'attaquer aux causes structurelles. Transformation économique et sociale.
 
@@ -344,7 +344,7 @@ URGENCE                    STABILISATION               TRANSFORMATION           
 - **Fuite des capitaux** → Contrôle des capitaux, taxe de sortie (exit tax)
 - **Corruption des programmes** → Transparence radicale (données ouvertes), audits citoyens, protection des lanceurs d'alerte
 
-### 4.5 Phase 4 — CONSOLIDATION (10-20 ans)
+### 4.5 Phase 4 - CONSOLIDATION (10-20 ans)
 
 **Objectif** : La paix structurelle. Le crime organisé devient marginal parce que ses causes ont disparu.
 
@@ -444,16 +444,16 @@ Année 0 ──┬── Année 2 ──── Année 5
 
 **Réponse** : C'est une demi-vérité. Les LEADERS criminels qui contrôlent des empires de plusieurs milliards ne « comprennent » effectivement que le rapport de force. Mais :
 1. Les leaders représentent <1% des membres d'organisations criminelles
-2. Les 99% restants — soldats, guetteurs, recruteurs, logisticiens — sont majoritairement des jeunes hommes pauvres sans alternatives
+2. Les 99% restants - soldats, guetteurs, recruteurs, logisticiens - sont majoritairement des jeunes hommes pauvres sans alternatives
 3. La « force » contre les leaders (quand elle est possible) doit être chirurgicale, pas indiscriminée
 4. La « force » indiscriminée (Bukele) produit une génération de traumatisés qui seront les criminels de demain
 
-La stratégie proposée combine « force chirurgicale » contre les leaders irrécupérables + « porte de sortie » pour les soldats + « alternatives » pour les recrues potentielles. C'est plus sophistiqué que « tout répression » ou « tout Bisounours » — c'est une stratégie DIFFÉRENCIÉE.
+La stratégie proposée combine « force chirurgicale » contre les leaders irrécupérables + « porte de sortie » pour les soldats + « alternatives » pour les recrues potentielles. C'est plus sophistiqué que « tout répression » ou « tout Bisounours » - c'est une stratégie DIFFÉRENCIÉE.
 
 ### 6.2 « Les coopératives ne peuvent pas remplacer l'économie de la drogue. Un kilo de cocaïne vaut 100x le salaire minimum. »
 
 **Réponse** : Mathématiquement vrai si on compare le REVENU BRUT d'un narcotrafiquant au SALAIRE d'un coopérateur. Mais :
-1. Le narcotrafiquant de base (soldat, guetteur) gagne très peu — les profits vont aux leaders
+1. Le narcotrafiquant de base (soldat, guetteur) gagne très peu - les profits vont aux leaders
 2. L'espérance de vie d'un membre de gang au Salvador est de ~25 ans. Le « salaire » inclut un risque de mort
 3. La solution n'est pas de proposer un salaire ÉQUIVALENT au narcotrafic (impossible) mais de proposer une VIE DÉCENTE SANS RISQUE DE MORT
 4. La décriminalisation des drogues RÉDUIT le prix de la drogue (c'est le but : détruire la prime de risque qui fait la rente des cartels)
@@ -466,16 +466,16 @@ La stratégie proposée combine « force chirurgicale » contre les leaders irr�
 - Mais : patrouilles de routine désarmées (comme au Royaume-Uni, en Norvège, en Nouvelle-Zélande)
 - Équipes civiles pour les crises non-violentes (santé mentale, itinérance, conflits familiaux)
 - Justice réparatrice pour les infractions non-violentes (pas pour les meurtres ou viols)
-- Prison pour les criminels violents DANGEREUX — mais prison « ouverte » (fermes, ateliers) pour les non-dangereux
+- Prison pour les criminels violents DANGEREUX - mais prison « ouverte » (fermes, ateliers) pour les non-dangereux
 
-Ce n'est pas du laxisme — c'est une allocation RATIONNELLE des ressources. Actuellement, la police perd 30-40% de son temps sur des appels non-criminels (santé mentale, itinérance, bruit) qu'elle n'est pas formée pour traiter.
+Ce n'est pas du laxisme - c'est une allocation RATIONNELLE des ressources. Actuellement, la police perd 30-40% de son temps sur des appels non-criminels (santé mentale, itinérance, bruit) qu'elle n'est pas formée pour traiter.
 
 ### 6.4 « L'extrême droite, c'est différent. C'est une idéologie, pas une question de pauvreté. »
 
-**Réponse** : Partiellement vrai — mais incomplet.
+**Réponse** : Partiellement vrai - mais incomplet.
 1. L'extrême droite recrute dans TOUTES les classes sociales, y compris les classes moyennes éduquées
 2. MAIS : les « soldats » de l'extrême droite violente (ceux qui commettent les agressions) sont majoritairement des hommes jeunes, précaires, isolés socialement
-3. L'idéologie est le « carburant » — la précarité et l'isolement sont le « moteur »
+3. L'idéologie est le « carburant » - la précarité et l'isolement sont le « moteur »
 4. EXIT-Deutschland a montré que la combinaison « soutien matériel + déconstruction idéologique » fonctionne
 5. La prévention de l'extrême droite passe AUSSI par la réduction de l'isolement social, la reconstruction du tissu communautaire, et l'éducation à l'esprit critique (Finlande : #1 en résistance à la désinformation)
 
@@ -488,7 +488,7 @@ Ce n'est pas du laxisme — c'est une allocation RATIONNELLE des ressources. Act
 
 La question n'est pas « a-t-on l'argent ? » mais « dépense-t-on l'argent intelligemment ? » Actuellement, on dépense ~15 G$/an en répression (police + justice + prisons) pour un résultat médiocre. La proposition est de REDIRIGER ces fonds vers ce qui marche.
 
-**Source** : Washington State Institute for Public Policy — analyse coût-bénéfice de centaines de programmes : chaque dollar investi en prévention rapporte 2-25$ en coûts évités.
+**Source** : Washington State Institute for Public Policy - analyse coût-bénéfice de centaines de programmes : chaque dollar investi en prévention rapporte 2-25$ en coûts évités.
 
 ---
 
@@ -540,39 +540,39 @@ Le panneau UI permettra à l'utilisateur de :
 ## 8. Sources
 
 ### Académiques
-- VoxDevLit — *Organised Crime and Development* (2025) — `voxdev.org`
-- Springer — *Organized crime as a link between inequality and corruption* (2024) — DOI: 10.1007/s10657-023-09764-x
-- Springer Nature — *Gang Rule(s): Towards a Political Economy of Youth Gang Dynamics in Nicaragua* (2024) — DOI: 10.1007/s11133-024-09561-1
-- Review of Economic Studies — *Market Structure and Extortion: Evidence from 50,000 Extortion Payments* (2024) — `restud.com`
-- NBER — *Civilian Alternatives to Policing: Evidence from Medellín* (2022) — Working Paper 29692
-- SSRN — *State-Evading Solutions to Violence: Organized Crime and Governance in Indigenous Mexico* (2021)
-- SAGE — *An area of untapped potential? Restorative justice and organized crime* (2019) — DOI: 10.1177/1748895819858379
-- SAGE — *The effectiveness of restorative justice programs: A meta-analysis* (2023) — DOI: 10.1177/17488958231215228
-- Springer — *Twelve experiments in restorative justice: the Jerry Lee program* (2015) — DOI: 10.1007/s11292-015-9247-6
-- Journal of Deradicalization — *One Size Does Not Fit All: Exit Programmes in Europe* — `journals.publicknowledgeproject.org`
-- UNIDIR — *Headway and Hurdles: FARC-EP Ex-combatants Reincorporation* (2026)
-- Wageningen University — *Understanding sustainability: cooperatives by demobilized FARC members* — `edepot.wur.nl`
+- VoxDevLit - *Organised Crime and Development* (2025) - `voxdev.org`
+- Springer - *Organized crime as a link between inequality and corruption* (2024) - DOI: 10.1007/s10657-023-09764-x
+- Springer Nature - *Gang Rule(s): Towards a Political Economy of Youth Gang Dynamics in Nicaragua* (2024) - DOI: 10.1007/s11133-024-09561-1
+- Review of Economic Studies - *Market Structure and Extortion: Evidence from 50,000 Extortion Payments* (2024) - `restud.com`
+- NBER - *Civilian Alternatives to Policing: Evidence from Medellín* (2022) - Working Paper 29692
+- SSRN - *State-Evading Solutions to Violence: Organized Crime and Governance in Indigenous Mexico* (2021)
+- SAGE - *An area of untapped potential? Restorative justice and organized crime* (2019) - DOI: 10.1177/1748895819858379
+- SAGE - *The effectiveness of restorative justice programs: A meta-analysis* (2023) - DOI: 10.1177/17488958231215228
+- Springer - *Twelve experiments in restorative justice: the Jerry Lee program* (2015) - DOI: 10.1007/s11292-015-9247-6
+- Journal of Deradicalization - *One Size Does Not Fit All: Exit Programmes in Europe* - `journals.publicknowledgeproject.org`
+- UNIDIR - *Headway and Hurdles: FARC-EP Ex-combatants Reincorporation* (2026)
+- Wageningen University - *Understanding sustainability: cooperatives by demobilized FARC members* - `edepot.wur.nl`
 
 ### Organisations & rapports
-- Global Initiative Against Transnational Organized Crime — *Building Blocks of a Global Strategy* (2024)
-- Global Initiative — *Resilience in Action: Civil Society's Role* (2025)
-- UNU — *Multilateral Responses to Transnational Organized Crime* (2024)
-- International Crisis Group — *Curbing Violence in Latin America's Drug Trafficking Hotspots* (2024)
-- Sécurité publique Canada — *Effectiveness of Street Gang Control Strategies: Systematic Review* (2012)
-- Sécurité publique Canada — *Youth Gang Prevention Fund* (2024-2025)
-- Justice Canada — *Assessing the Effectiveness of Organized Crime Control Strategies*
-- CBC News — *White nationalist fight clubs pose risk for 'extreme violence'* (2024)
-- The Conversation — *How the far right is evolving and growing in Canada* (2024)
-- The Walrus — *Far-Right Extremism Is Here* (2024)
+- Global Initiative Against Transnational Organized Crime - *Building Blocks of a Global Strategy* (2024)
+- Global Initiative - *Resilience in Action: Civil Society's Role* (2025)
+- UNU - *Multilateral Responses to Transnational Organized Crime* (2024)
+- International Crisis Group - *Curbing Violence in Latin America's Drug Trafficking Hotspots* (2024)
+- Sécurité publique Canada - *Effectiveness of Street Gang Control Strategies: Systematic Review* (2012)
+- Sécurité publique Canada - *Youth Gang Prevention Fund* (2024-2025)
+- Justice Canada - *Assessing the Effectiveness of Organized Crime Control Strategies*
+- CBC News - *White nationalist fight clubs pose risk for 'extreme violence'* (2024)
+- The Conversation - *How the far right is evolving and growing in Canada* (2024)
+- The Walrus - *Far-Right Extremism Is Here* (2024)
 
 ### Programmes et modèles
-- EXIT-Deutschland — `verfassungsschutz.de`
-- Libera Terra — `liberaterra.it`
-- EZLN / Zapatistes — *Autonomous Government I* (radiozapatista.org)
-- CAHOOTS — White Bird Clinic, Eugene, Oregon
-- Cure Violence — `cvg.org`
-- Project UPSTREAM — Canadian Centre for Safer Communities
-- FARC reincorporation — ETCR Agua Bonita, Colombie
+- EXIT-Deutschland - `verfassungsschutz.de`
+- Libera Terra - `liberaterra.it`
+- EZLN / Zapatistes - *Autonomous Government I* (radiozapatista.org)
+- CAHOOTS - White Bird Clinic, Eugene, Oregon
+- Cure Violence - `cvg.org`
+- Project UPSTREAM - Canadian Centre for Safer Communities
+- FARC reincorporation - ETCR Agua Bonita, Colombie
 
 ---
 
@@ -586,4 +586,4 @@ Le cadre proposé est délibérément **anti-autoritaire, anti-carcéral, et ant
 - La prison perpétue et aggrave les problèmes qu'elle prétend résoudre
 - La transformation sociale est possible, mais elle exige du temps, des ressources, et une volonté politique que les sociétés actuelles n'ont pas encore démontrée
 
-> « On ne résout pas un problème avec le même niveau de pensée qui l'a créé. » — attribué à Albert Einstein
+> « On ne résout pas un problème avec le même niveau de pensée qui l'a créé. » - attribué à Albert Einstein

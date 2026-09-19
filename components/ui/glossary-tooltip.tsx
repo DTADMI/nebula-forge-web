@@ -7,7 +7,7 @@ import { useI18n } from "@/lib/i18n";
 import Link from "next/link";
 
 /**
- * GlossaryTooltip — Inline tooltip that renders via portal to avoid clipping.
+ * GlossaryTooltip - Inline tooltip that renders via portal to avoid clipping.
  *
  * Desktop : hover → tooltip (debounced hide to prevent flickering)
  * Mobile : tap → tooltip (toggle on/off)
@@ -51,7 +51,7 @@ export default function GlossaryTooltip({ term, children, side = "top", classNam
     setReady(true);
   }, [side]);
 
-  // Show — cancel any pending hide
+  // Show - cancel any pending hide
   const show = useCallback(() => {
     if (hideTimerRef.current) {
       clearTimeout(hideTimerRef.current);
@@ -63,7 +63,7 @@ export default function GlossaryTooltip({ term, children, side = "top", classNam
     });
   }, [updatePosition]);
 
-  // Hide — debounced to allow mouse to reach tooltip portal
+  // Hide - debounced to allow mouse to reach tooltip portal
   const hide = useCallback(() => {
     hideTimerRef.current = setTimeout(() => {
       setOpen(false);

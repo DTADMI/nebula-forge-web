@@ -1,12 +1,12 @@
 /**
- * Module: Cotisation Sociale Générale Universelle (CSGU) — Simulator v5
+ * Module: Cotisation Sociale Générale Universelle (CSGU) - Simulator v5
  *
  * Models a universal social contribution applied to ALL income streams
  * (labor, capital, replacement, property), replacing the regressive patchwork
  * of capped payroll taxes with a single broad-based democratic fund.
  *
  * Core principle (Bernard Friot): cotisation ≠ impôt.
- * Social contributions are socialized wages — deferred/democratized salary
+ * Social contributions are socialized wages - deferred/democratized salary
  * managed collectively by workers, not state taxes. They directly fund GDP
  * by creating a pool of value that is distributed according to qualification,
  * not market position.
@@ -30,14 +30,14 @@
  * └─────────────────────┴──────────────┴─────────────┴──────────┘
  *
  * References:
- *   - Bernard Friot — Puissance du salariat (2012), Émanciper le travail (2014)
- *   - Réseau Salariat — Pour un salaire à la qualification personnelle
- *   - CSG (France) — Loi de finances 1991, Cour des Comptes (2013)
- *   - IREC Québec — Bulletin de la retraite no.57
- *   - CGT — Mémo Sécu no.7: Cotisation sociale et impôt
- *   - HillNotes — Social Security Contributions in Canada (2021)
- *   - Retraite Québec — Régime de rentes du Québec
- *   - OECD — Financing Social Protection (2024)
+ *   - Bernard Friot - Puissance du salariat (2012), Émanciper le travail (2014)
+ *   - Réseau Salariat - Pour un salaire à la qualification personnelle
+ *   - CSG (France) - Loi de finances 1991, Cour des Comptes (2013)
+ *   - IREC Québec - Bulletin de la retraite no.57
+ *   - CGT - Mémo Sécu no.7: Cotisation sociale et impôt
+ *   - HillNotes - Social Security Contributions in Canada (2021)
+ *   - Retraite Québec - Régime de rentes du Québec
+ *   - OECD - Financing Social Protection (2024)
  */
 
 // ═══════════════════════════════════════════════════════════════
@@ -75,9 +75,9 @@ export interface CsguParams {
   ecologyAllocation: number;
   /** % allocated to housing fund */
   housingAllocation: number;
-  /** Exemption de franchise — annual income exempt from CSGU */
+  /** Exemption de franchise - annual income exempt from CSGU */
   csguExemption: number;
-  /** Application progressive — taux réduit sous un certain seuil */
+  /** Application progressive - taux réduit sous un certain seuil */
   csguReducedRate: number;
   /** Seuil sous lequel le taux réduit s'applique */
   csguReducedThreshold: number;
@@ -177,7 +177,7 @@ export const CSGU_STATS = {
   oecdSocialContributionGDPAvg: 9.2, // % average
   franceSocialContributionGDP: 16.8, // % France (highest in OECD)
   canadaSocialContributionGDP: 4.8,  // % Canada
-  denmarkSocialContributionGDP: 0.8, // % Denmark (lowest — general taxation model)
+  denmarkSocialContributionGDP: 0.8, // % Denmark (lowest - general taxation model)
 };
 
 export const DEFAULT_CSGU: CsguParams = {
@@ -208,52 +208,52 @@ export const DEFAULT_CSGU: CsguParams = {
 export const CSGU_MYTHS = [
   {
     id: "csgu-myth-1",
-    myth: "La CSGU, c'est juste une taxe de plus — encore un impôt sur le dos des travailleurs.",
-    reality: "La cotisation sociale n'est PAS un impôt. C'est du salaire SOCIALISÉ — de l'argent qui appartient aux travailleurs, géré par leurs représentants, pour financer des droits collectifs (santé, retraite, éducation). Contrairement à l'impôt qui va au trésor public et que le gouvernement dépense comme il veut, la cotisation sociale est affectée à des caisses spécifiques gérées par les partenaires sociaux. La CSGU remplace des cotisations EXISTANTES — ce n'est pas un prélèvement additionnel.",
+    myth: "La CSGU, c'est juste une taxe de plus - encore un impôt sur le dos des travailleurs.",
+    reality: "La cotisation sociale n'est PAS un impôt. C'est du salaire SOCIALISÉ - de l'argent qui appartient aux travailleurs, géré par leurs représentants, pour financer des droits collectifs (santé, retraite, éducation). Contrairement à l'impôt qui va au trésor public et que le gouvernement dépense comme il veut, la cotisation sociale est affectée à des caisses spécifiques gérées par les partenaires sociaux. La CSGU remplace des cotisations EXISTANTES - ce n'est pas un prélèvement additionnel.",
     evidence: "En France, les cotisations sociales représentent 62% du financement de la protection sociale. Elles ne sont pas comptabilisées comme des impôts mais comme du salaire différé.",
-    source: "CGT — Mémo Sécu no.7: Cotisation sociale et impôt, Friot — Puissance du salariat (2012)",
+    source: "CGT - Mémo Sécu no.7: Cotisation sociale et impôt, Friot - Puissance du salariat (2012)",
   },
   {
     id: "csgu-myth-2",
-    myth: "Un taux unique (flat rate) est régressif — les pauvres paient le même % que les riches.",
-    reality: "Le taux est uniforme mais l'ASSIETTE est progressiste. Un travailleur à 40 000$ paie 20% sur (40 000 - 15 000 exemption) = 5 000$ de CSGU. Un PDG à 2 000 000$ paie 20% sur 1 985 000$ = 397 000$. En proportion du revenu, le PDG paie BEAUCOUP plus — surtout que les cotisations actuelles (RRQ, EI) sont CAPÉES à 68 500$ et 63 200$. Sans plafond, la CSGU est MASSIVEMENT plus progressive que le système actuel.",
+    myth: "Un taux unique (flat rate) est régressif - les pauvres paient le même % que les riches.",
+    reality: "Le taux est uniforme mais l'ASSIETTE est progressiste. Un travailleur à 40 000$ paie 20% sur (40 000 - 15 000 exemption) = 5 000$ de CSGU. Un PDG à 2 000 000$ paie 20% sur 1 985 000$ = 397 000$. En proportion du revenu, le PDG paie BEAUCOUP plus - surtout que les cotisations actuelles (RRQ, EI) sont CAPÉES à 68 500$ et 63 200$. Sans plafond, la CSGU est MASSIVEMENT plus progressive que le système actuel.",
     evidence: "Dans le système actuel, un PDG à 2M$ paie la même cotisation RRQ qu'un cadre à 70 000$ (~4 000$). Avec une CSGU à 20% non plafonnée : 397 000$ vs 5 000$.",
-    source: "Retraite Québec — taux RRQ 2024, calculs simulateur CSGU Nebula Forge",
+    source: "Retraite Québec - taux RRQ 2024, calculs simulateur CSGU Nebula Forge",
   },
   {
     id: "csgu-myth-3",
-    myth: "Les cotisations sociales tuent l'emploi — les entreprises vont délocaliser.",
-    reality: "Les cotisations sociales remplacent des cotisations EXISTANTES que les entreprises paient DÉJÀ (RRQ: 6.4%, EI: 1.85%, FSS: 2.7%, CNESST: ~1.5% = 12.45% employeur). La CSGU n'augmente pas le coût du travail — elle l'uniformise et le rend plus prévisible. De plus, un travailleur en bonne santé, éduqué, avec un filet de sécurité, est PLUS productif. Les pays avec les plus hautes cotisations sociales (France, Allemagne, pays nordiques) ont une productivité horaire SUPÉRIEURE à celle du Canada.",
+    myth: "Les cotisations sociales tuent l'emploi - les entreprises vont délocaliser.",
+    reality: "Les cotisations sociales remplacent des cotisations EXISTANTES que les entreprises paient DÉJÀ (RRQ: 6.4%, EI: 1.85%, FSS: 2.7%, CNESST: ~1.5% = 12.45% employeur). La CSGU n'augmente pas le coût du travail - elle l'uniformise et le rend plus prévisible. De plus, un travailleur en bonne santé, éduqué, avec un filet de sécurité, est PLUS productif. Les pays avec les plus hautes cotisations sociales (France, Allemagne, pays nordiques) ont une productivité horaire SUPÉRIEURE à celle du Canada.",
     evidence: "OCDE (2024) : productivité horaire France = 72$, Canada = 54$. Eurostat : les pays à haute protection sociale n'ont pas de chômage plus élevé.",
-    source: "OCDE — Productivity Statistics (2024), Eurostat — Labour Market Data",
+    source: "OCDE - Productivity Statistics (2024), Eurostat - Labour Market Data",
   },
   {
     id: "csgu-myth-4",
-    myth: "On ne peut pas financer un salaire à vie/UBI — ça coûterait des centaines de milliards impossibles à trouver.",
-    reality: "Un UBI de 1 500$/mois pour 7,4M d'adultes au Québec coûte ~133 G$/an. Une CSGU à 22% sur une assiette de 530 G$ (tous les revenus: salaires + capital + propriété) rapporte 117 G$. Ajoutez l'élimination des dépenses fiscales (4,2 G$ charité), la taxation des fondations (2 G$), l'impôt successoral (15 G$), et vous avez ~138 G$. C'est MATHÉMATIQUEMENT faisable. La question n'est pas la faisabilité financière — c'est la volonté politique.",
+    myth: "On ne peut pas financer un salaire à vie/UBI - ça coûterait des centaines de milliards impossibles à trouver.",
+    reality: "Un UBI de 1 500$/mois pour 7,4M d'adultes au Québec coûte ~133 G$/an. Une CSGU à 22% sur une assiette de 530 G$ (tous les revenus: salaires + capital + propriété) rapporte 117 G$. Ajoutez l'élimination des dépenses fiscales (4,2 G$ charité), la taxation des fondations (2 G$), l'impôt successoral (15 G$), et vous avez ~138 G$. C'est MATHÉMATIQUEMENT faisable. La question n'est pas la faisabilité financière - c'est la volonté politique.",
     evidence: "Calculs basés sur les données de Statistique Québec, Retraite Québec, ARC, et le modèle de microsimulation du simulateur Nebula Forge.",
-    source: "Statistique Québec — Comptes économiques (2024), simulateur CSGU Nebula Forge",
+    source: "Statistique Québec - Comptes économiques (2024), simulateur CSGU Nebula Forge",
   },
   {
     id: "csgu-myth-5",
-    myth: "Les cotisations sociales, c'est un truc français — ça ne s'applique pas au Québec/Canada.",
-    reality: "Le Québec a DÉJÀ un système de cotisations sociales : RRQ, RQAP, FSS, CNESST. Ce sont littéralement des cotisations sociales. Le problème n'est pas leur existence — c'est qu'elles sont ÉMIETTÉES en 5 programmes distincts avec des plafonds différents, des taux différents, et aucune vision cohérente. La CSGU propose simplement d'UNIFIER et d'ÉLARGIR ce qui existe déjà en un système cohérent, inspiré des meilleures pratiques internationales (France, Allemagne, Suède).",
-    evidence: "Le modèle québécois est déjà hybride cotisations/impôts — RRQ et RQAP sont des cotisations sociales pures, gérées paritairement. La CSGU étend cette logique.",
-    source: "Retraite Québec, HillNotes — Social Security Contributions in Canada (2021)",
+    myth: "Les cotisations sociales, c'est un truc français - ça ne s'applique pas au Québec/Canada.",
+    reality: "Le Québec a DÉJÀ un système de cotisations sociales : RRQ, RQAP, FSS, CNESST. Ce sont littéralement des cotisations sociales. Le problème n'est pas leur existence - c'est qu'elles sont ÉMIETTÉES en 5 programmes distincts avec des plafonds différents, des taux différents, et aucune vision cohérente. La CSGU propose simplement d'UNIFIER et d'ÉLARGIR ce qui existe déjà en un système cohérent, inspiré des meilleures pratiques internationales (France, Allemagne, Suède).",
+    evidence: "Le modèle québécois est déjà hybride cotisations/impôts - RRQ et RQAP sont des cotisations sociales pures, gérées paritairement. La CSGU étend cette logique.",
+    source: "Retraite Québec, HillNotes - Social Security Contributions in Canada (2021)",
   },
 ];
 
 // ═══════════════════════════════════════════════════════════════
-// FRAMEWORK — Cotisation ≠ Impôt
+// FRAMEWORK - Cotisation ≠ Impôt
 // ═══════════════════════════════════════════════════════════════
 
 export const CSGU_FRAMEWORK = {
-  title: "Cotisation sociale ≠ Impôt — le cadre théorique de Bernard Friot",
+  title: "Cotisation sociale ≠ Impôt - le cadre théorique de Bernard Friot",
   subtitle: "Pourquoi la CSGU n'est pas une taxe mais du salaire socialisé",
   coreDistinction: [
     {
       dimension: "Nature économique",
-      cotisation: "Salaire socialisé — part de la valeur ajoutée produite par le travail qui est mise en commun pour financer des droits collectifs.",
+      cotisation: "Salaire socialisé - part de la valeur ajoutée produite par le travail qui est mise en commun pour financer des droits collectifs.",
       impot: "Prélèvement obligatoire de l'État sur les revenus privés pour financer le budget général.",
     },
     {
@@ -277,30 +277,30 @@ export const CSGU_FRAMEWORK = {
       impot: "« C'est l'argent de L'ÉTAT, pris sur MON salaire. » Sentiment de spoliation individuelle.",
     },
   ],
-  friotQuote: "« La cotisation sociale n'est pas un coût du travail. Elle est la reconnaissance que toute richesse est produite collectivement et doit bénéficier collectivement. Ce n'est pas l'État qui finance la protection sociale — c'est le travail qui se finance lui-même à travers la socialisation d'une partie de la valeur qu'il crée. » — Bernard Friot, Puissance du salariat (2012)",
+  friotQuote: "« La cotisation sociale n'est pas un coût du travail. Elle est la reconnaissance que toute richesse est produite collectivement et doit bénéficier collectivement. Ce n'est pas l'État qui finance la protection sociale - c'est le travail qui se finance lui-même à travers la socialisation d'une partie de la valeur qu'il crée. » - Bernard Friot, Puissance du salariat (2012)",
   sources: [
-    "Friot — Puissance du salariat (2012), La Dispute",
-    "Friot — Émanciper le travail (2014), La Dispute",
-    "Réseau Salariat — Manifeste pour un salaire à la qualification personnelle",
-    "CGT — Mémo Sécu no.7: Cotisation sociale et impôt",
-    "IREC Québec — Bulletin de la retraite no.57 (2023)",
+    "Friot - Puissance du salariat (2012), La Dispute",
+    "Friot - Émanciper le travail (2014), La Dispute",
+    "Réseau Salariat - Manifeste pour un salaire à la qualification personnelle",
+    "CGT - Mémo Sécu no.7: Cotisation sociale et impôt",
+    "IREC Québec - Bulletin de la retraite no.57 (2023)",
   ],
 };
 
 // ═══════════════════════════════════════════════════════════════
-// SALAIRE À VIE — Concept
+// SALAIRE À VIE - Concept
 // ═══════════════════════════════════════════════════════════════
 
 export const SALAIRE_A_VIE = {
   title: "Le salaire à la qualification personnelle (salaire à vie)",
   subtitle: "Le concept central de Bernard Friot et du Réseau Salariat",
-  description: "Le salaire à vie est un système où chaque personne reçoit un salaire continu, de la majorité (18 ans) à la mort, basé sur sa qualification professionnelle — pas sur son emploi. Il est financé par la cotisation sociale (CSGU) et géré par une caisse de sécurité sociale démocratisée.",
+  description: "Le salaire à vie est un système où chaque personne reçoit un salaire continu, de la majorité (18 ans) à la mort, basé sur sa qualification professionnelle - pas sur son emploi. Il est financé par la cotisation sociale (CSGU) et géré par une caisse de sécurité sociale démocratisée.",
   keyFeatures: [
     "1. Salaire attaché à la PERSONNE, pas au POSTE. Vous gardez votre qualification (et votre salaire) même si vous changez d'emploi, créez une entreprise, ou prenez une pause.",
     "2. Qualification déterminée par des jurys de pairs (reconnaissance des compétences), pas par le marché.",
     "3. Échelons de qualification progressifs (4 niveaux) avec des salaires correspondants. Passage au niveau supérieur par validation des acquis.",
     "4. Financement par cotisation sociale (CSGU) sur TOUTE la valeur ajoutée (pas seulement les salaires).",
-    "5. Gestion démocratique par les cotisants — pas par l'État ni par le marché.",
+    "5. Gestion démocratique par les cotisants - pas par l'État ni par le marché.",
   ],
   fourLevels: [
     { level: 1, title: "Secteur d'activité", description: "Première qualification après formation initiale / études", salary: "2 500$/mois (30 000$/an)" },
@@ -309,9 +309,9 @@ export const SALAIRE_A_VIE = {
     { level: 4, title: "Création/innovation", description: "Contribution originale au champ professionnel", salary: "7 000$/mois (84 000$/an)" },
   ],
   sources: [
-    "Friot — Puissance du salariat (2012)",
-    "Réseau Salariat — Pour un salaire à la qualification personnelle",
-    "IREC — Le Bulletin de la retraite, no.57 (2023)",
+    "Friot - Puissance du salariat (2012)",
+    "Réseau Salariat - Pour un salaire à la qualification personnelle",
+    "IREC - Le Bulletin de la retraite, no.57 (2023)",
   ],
 };
 

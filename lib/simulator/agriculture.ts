@@ -1,5 +1,5 @@
 /**
- * Module agriculture & souveraineté alimentaire — Simulateur v4
+ * Module agriculture & souveraineté alimentaire - Simulateur v4
  *
  * Problèmes :
  *   - Concentration corporative extrême (3 chaînes = 63% marché épicerie)
@@ -16,13 +16,13 @@
  *   - Planification agricole démocratique (conseils de politique alimentaire)
  *
  * Sources :
- *   - CAMP — Monopoly in Canadian Food System (2024)
- *   - La Via Campesina — Food Sovereignty Declaration
- *   - FAO — Agroecology Case Studies
- *   - MAPAQ — Portrait de l'agriculture québécoise
- *   - The Narwhal — Investor Ownership of Prairie Farmland
- *   - Équiterre — Souveraineté alimentaire
- *   - MST Brésil — Modèle de réforme agraire populaire
+ *   - CAMP - Monopoly in Canadian Food System (2024)
+ *   - La Via Campesina - Food Sovereignty Declaration
+ *   - FAO - Agroecology Case Studies
+ *   - MAPAQ - Portrait de l'agriculture québécoise
+ *   - The Narwhal - Investor Ownership of Prairie Farmland
+ *   - Équiterre - Souveraineté alimentaire
+ *   - MST Brésil - Modèle de réforme agraire populaire
  */
 
 // ═══════════════════════════════════════════════════════════════
@@ -96,68 +96,68 @@ export interface AgricultureOutput {
 }
 
 // ═══════════════════════════════════════════════════════════════
-// STATISTIQUES — Système alimentaire canadien
+// STATISTIQUES - Système alimentaire canadien
 // ═══════════════════════════════════════════════════════════════
 
 export const FOOD_SYSTEM_STATS: FoodSystemStat[] = [
   {
     label: "Concentration épicerie (top 3)",
     value: "63%",
-    source: "CAMP 2024 — Loblaws, Sobeys, Metro contrôlent 63% du marché",
+    source: "CAMP 2024 - Loblaws, Sobeys, Metro contrôlent 63% du marché",
     icon: "🛒",
   },
   {
     label: "Autosuffisance alimentaire Canada",
     value: "~50%",
-    source: "MAPAQ 2024 — le Canada importe la moitié de sa nourriture",
+    source: "MAPAQ 2024 - le Canada importe la moitié de sa nourriture",
     icon: "📦",
   },
   {
     label: "Terres agricoles perdues / an",
     value: "~32 000 ha",
-    source: "StatCan 2023 — conversion en développement urbain/industriel",
+    source: "StatCan 2023 - conversion en développement urbain/industriel",
     icon: "🏗️",
   },
   {
     label: "Agriculture biologique QC",
     value: "4,2%",
-    source: "MAPAQ 2024 — objectif 15% d'ici 2030, loin d'être atteint",
+    source: "MAPAQ 2024 - objectif 15% d'ici 2030, loin d'être atteint",
     icon: "🌱",
   },
   {
     label: "Dette agricole moyenne (Canada)",
     value: "1,5 M$ / ferme",
-    source: "StatCan 2024 — +85% depuis 2000, intérêts = 1er poste de dépense",
+    source: "StatCan 2024 - +85% depuis 2000, intérêts = 1er poste de dépense",
     icon: "📉",
   },
   {
     label: "Pesticides / an (Canada)",
     value: "~100 000 tonnes",
-    source: "Santé Canada 2023 — glyphosate = 1er herbicide, cancérigène probable (OMS)",
+    source: "Santé Canada 2023 - glyphosate = 1er herbicide, cancérigène probable (OMS)",
     icon: "☠️",
   },
   {
     label: "Émissions GES agriculture (QC)",
     value: "10,2%",
-    source: "MELCCFP 2024 — surtout élevage (méthane) et engrais azotés (N2O)",
+    source: "MELCCFP 2024 - surtout élevage (méthane) et engrais azotés (N2O)",
     icon: "🏭",
   },
   {
     label: "Gaspillage alimentaire Canada",
     value: "35,5 Mt / an",
-    source: "RECYC-QUÉBEC 2024 — 58% de toute la nourriture produite au Canada est gaspillée",
+    source: "RECYC-QUÉBEC 2024 - 58% de toute la nourriture produite au Canada est gaspillée",
     icon: "🗑️",
   },
   {
     label: "Déserts alimentaires (Canada)",
     value: "~2 400 communautés",
-    source: "StatCan 2024 — dont 90% des communautés autochtones du Nord",
+    source: "StatCan 2024 - dont 90% des communautés autochtones du Nord",
     icon: "🏜️",
   },
   {
     label: "Revenu agricole net (QC)",
     value: "~30 000$/ferme",
-    source: "MAPAQ 2024 — malgré 8,5 G$ de recettes brutes, marges écrasées par intrants",
+    source: "MAPAQ 2024 - malgré 8,5 G$ de recettes brutes, marges écrasées par intrants",
     icon: "💸",
   },
 ];
@@ -276,7 +276,7 @@ export function simulateAgriculture(p: AgricultureParams): AgricultureOutput {
     (p.farmToSchoolProgram ? 50 : 0)
   );
   const healthcareSavingsFood = round(
-    (nutritionImprovementScore / 100) * 3.5 // G$ — meilleure nutrition = -10% maladies chroniques
+    (nutritionImprovementScore / 100) * 3.5 // G$ - meilleure nutrition = -10% maladies chroniques
   );
 
   // --- Coopératives ---

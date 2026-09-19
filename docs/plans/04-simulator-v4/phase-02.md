@@ -9,9 +9,9 @@ Translate all ~80 glossary terms into both English and French. This is the large
 
 ## Changes
 
-- `lib/i18n/translations/en.ts` — Add `glossary` section with all ~80 terms in English. Structure: `glossary.terms.<termId>.term` / `.shortDef` / `.fullDef` / `.seeAlso`
+- `lib/i18n/translations/en.ts` - Add `glossary` section with all ~80 terms in English. Structure: `glossary.terms.<termId>.term` / `.shortDef` / `.fullDef` / `.seeAlso`
 
-- `lib/i18n/translations/fr.ts` — Same structure in Quebec French. Must match EN keys exactly.
+- `lib/i18n/translations/fr.ts` - Same structure in Quebec French. Must match EN keys exactly.
 
 ### Term categories and key terms to translate
 

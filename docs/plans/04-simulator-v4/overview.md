@@ -1,24 +1,24 @@
-# Plan: Simulator v4 — Complete Overhaul
+# Plan: Simulator v4 - Complete Overhaul
 
 **Owner:** Darker <NF>
 **Created:** 2026-07-21
 **Updated:** 2026-07-24
-**Status:** complete — All 17 phases delivered + 2 bonus phases
+**Status:** complete - All 17 phases delivered + 2 bonus phases
 
 ## Scope
 
 ### In scope
-1. **Communism Spectrum** — Replace binary scenarios with a continuous spectrum of economic models with pilotable sliders (market socialism → democratic planning → participatory economics → full collectivization)
-2. **Glossary System** — Reusable glossary with inline definitions for all economic/philosophical/conceptual terms (~90 terms)
-3. **Tooltip System** — Desktop+mobile hover/tap tooltips on every KPI, slider, graph, control, with glossary links
-4. **IHM/Ergonomics Overhaul** — Apply QuestHunt rules: responsive-accessibility, player-surface-compaction, brand-copy-localization, mobile-first
-5. **Visual Differentiation** — Color gradients, distinct visual identities per section, badge colors, enhanced data visualization
-6. **Public Services Nationalization** (13 levers) — Railways, transit, hospitals, housing construction, social housing, agriculture, water, energy grid, ecological transition, ethical AI & data commons
-7. **Immigration Simulator** — Positive contribution, reduction consequences, debunk myths
-8. **Worker Exploitation** — TFWP tied-work-permit, structural solutions via UBI/job sharing
-9. **Digital Sovereignty & Tech Independence** — Model 85% US cloud dependency, simulate sovereign digital infrastructure (Crown corp data centers, Gaia-X/SCS, local hosting, public code repos), interprovincial tech partnerships, non-alignment
-10. **Interprovincial Partnerships** — Resource sharing, trade barrier reduction, energy corridors, fiscal federalism, labor mobility
-11. **Compactness** — Progressive disclosure, tabs, accordions, redirects
+1. **Communism Spectrum** - Replace binary scenarios with a continuous spectrum of economic models with pilotable sliders (market socialism → democratic planning → participatory economics → full collectivization)
+2. **Glossary System** - Reusable glossary with inline definitions for all economic/philosophical/conceptual terms (~90 terms)
+3. **Tooltip System** - Desktop+mobile hover/tap tooltips on every KPI, slider, graph, control, with glossary links
+4. **IHM/Ergonomics Overhaul** - Apply QuestHunt rules: responsive-accessibility, player-surface-compaction, brand-copy-localization, mobile-first
+5. **Visual Differentiation** - Color gradients, distinct visual identities per section, badge colors, enhanced data visualization
+6. **Public Services Nationalization** (13 levers) - Railways, transit, hospitals, housing construction, social housing, agriculture, water, energy grid, ecological transition, ethical AI & data commons
+7. **Immigration Simulator** - Positive contribution, reduction consequences, debunk myths
+8. **Worker Exploitation** - TFWP tied-work-permit, structural solutions via UBI/job sharing
+9. **Digital Sovereignty & Tech Independence** - Model 85% US cloud dependency, simulate sovereign digital infrastructure (Crown corp data centers, Gaia-X/SCS, local hosting, public code repos), interprovincial tech partnerships, non-alignment
+10. **Interprovincial Partnerships** - Resource sharing, trade barrier reduction, energy corridors, fiscal federalism, labor mobility
+11. **Compactness** - Progressive disclosure, tabs, accordions, redirects
 
 ### Out of scope
 - Backend/API changes (simulator is fully client-side)
@@ -48,9 +48,9 @@
 10. **Modular engine architecture**: Each domain is a pure-function module, combined in `simulate()`
 
 ## Alternatives Considered
-- **Separate simulator pages**: Rejected — single unified simulator is more powerful
-- **Server-side computation**: Rejected — would add latency, reduce interactivity
-- **Third-party chart library**: Rejected — pure SVG keeps bundle small
+- **Separate simulator pages**: Rejected - single unified simulator is more powerful
+- **Server-side computation**: Rejected - would add latency, reduce interactivity
+- **Third-party chart library**: Rejected - pure SVG keeps bundle small
 
 ## Verification Strategy
 - All 43 existing simulator tests must pass
@@ -60,18 +60,18 @@
 
 ## Research Sources
 - Statistics Canada, PBO Canada, Revenu Québec, CRA
-- Amnesty International — TFWP report (2025)
-- UN Special Rapporteur — contemporary forms of slavery
-- World Inequality Lab — Public Ownership vs Privatisation
-- FAO — Food sovereignty case studies (Cuba, Nicaragua, Brazil, Venezuela, Bolivia)
-- China South-North Water Transfer Project — ecological planning
-- Data-Owning Democracy (SAGE Journals) — ethical AI
-- Mastini, Kallis, Hickel — Green New Deal Without Growth
-- Public Rail Now — Economic case for public rail
-- Canadian Shield Institute — Sovereign Compute Options for Canada
-- Gaia-X/SCS — European sovereign cloud architecture
+- Amnesty International - TFWP report (2025)
+- UN Special Rapporteur - contemporary forms of slavery
+- World Inequality Lab - Public Ownership vs Privatisation
+- FAO - Food sovereignty case studies (Cuba, Nicaragua, Brazil, Venezuela, Bolivia)
+- China South-North Water Transfer Project - ecological planning
+- Data-Owning Democracy (SAGE Journals) - ethical AI
+- Mastini, Kallis, Hickel - Green New Deal Without Growth
+- Public Rail Now - Economic case for public rail
+- Canadian Shield Institute - Sovereign Compute Options for Canada
+- Gaia-X/SCS - European sovereign cloud architecture
 - ThinkOn Sovereign VPC, TELUS Sovereign AI Factory Rimouski
-- CFIB — interprovincial trade barriers
+- CFIB - interprovincial trade barriers
 
 ## Phases (17 total)
 

@@ -1,25 +1,25 @@
 /**
- * Module: Depoliticization & Democracy Erosion — Simulator v5
+ * Module: Depoliticization & Democracy Erosion - Simulator v5
  *
  * Models how charity-industrial complex, philanthrocapitalism, and neoliberal
  * framing depoliticize systemic issues and undermine democratic institutions.
  *
  * Key mechanisms modeled:
- * 1. Charity overhead gap — $ lost to administrative overhead vs direct govt aid
- * 2. Tax expenditure on charitable deductions — regressive subsidy to wealthy donors
- * 3. Food bank institutionalization — metric of welfare state erosion
- * 4. Advocacy suppression — NPOs dependent on govt funding self-censor
- * 5. Philanthrocapitalism tax shelter — billionaire charity as avoidance
- * 6. Depoliticizing framing impact — political engagement erosion score
+ * 1. Charity overhead gap - $ lost to administrative overhead vs direct govt aid
+ * 2. Tax expenditure on charitable deductions - regressive subsidy to wealthy donors
+ * 3. Food bank institutionalization - metric of welfare state erosion
+ * 4. Advocacy suppression - NPOs dependent on govt funding self-censor
+ * 5. Philanthrocapitalism tax shelter - billionaire charity as avoidance
+ * 6. Depoliticizing framing impact - political engagement erosion score
  *
  * Sources:
- *   - Institute for Policy Studies — The True Cost of Billionaire Philanthropy
- *   - Carleton University — Registered Charities Tax Expenditures (2024)
- *   - SAGE Journals — Corporate domination of food banks (2022)
- *   - CBPP — Government low-income program efficiency (90%+ to recipients)
- *   - Indiana Law Journal — The Dual Subsidy Theory of Charitable Deductions
- *   - Palgrave Communications — Exclusion of the People in Neoliberalism
- *   - Policy Options IRPP — Food insecurity is policy failure (2025)
+ *   - Institute for Policy Studies - The True Cost of Billionaire Philanthropy
+ *   - Carleton University - Registered Charities Tax Expenditures (2024)
+ *   - SAGE Journals - Corporate domination of food banks (2022)
+ *   - CBPP - Government low-income program efficiency (90%+ to recipients)
+ *   - Indiana Law Journal - The Dual Subsidy Theory of Charitable Deductions
+ *   - Palgrave Communications - Exclusion of the People in Neoliberalism
+ *   - Policy Options IRPP - Food insecurity is policy failure (2025)
  */
 
 // ═══════════════════════════════════════════════════════════════
@@ -30,7 +30,7 @@ export interface DepoliticizationParams {
   // Charity regulation
   capCharityOverheadPct: boolean;       // Plafonner les frais admin/collecte à 15%
   charityOverheadCap: number;           // % max de frais admin permis
-  requireCharityTransparency: boolean;  // Transparence obligatoire — salaires CEO, contrats
+  requireCharityTransparency: boolean;  // Transparence obligatoire - salaires CEO, contrats
   banCorporateCharityBoards: boolean;   // Interdire les membres de CA corporatifs dans OBNL
 
   // Tax reform
@@ -49,7 +49,7 @@ export interface DepoliticizationParams {
   // Democratic protection
   removeNPOAdvocacyLimits: boolean;     // Retirer toute limite au plaidoyer politique des OBNL
   publicFundingForAdvocacyNPOs: boolean;// Financement public des OBNL de plaidoyer citoyen
-  politicalEngagementEducation: boolean;// Éducation civique obligatoire — médias, démocratie, propagande
+  politicalEngagementEducation: boolean;// Éducation civique obligatoire - médias, démocratie, propagande
   banCorporatePoliticalDonations: boolean; // Interdire les dons corporatifs aux partis politiques
 
   // Depoliticization counter-measures
@@ -148,50 +148,50 @@ export const DEFAULT_DEPOLITICIZATION: DepoliticizationParams = {
 export const DEPOLITICIZATION_MYTHS = [
   {
     id: "depol-myth-1",
-    myth: "La charité privée est plus efficace que l'État — moins de bureaucratie, plus d'impact direct.",
-    reality: "Les programmes gouvernementaux d'aide directe (Sécurité de la vieillesse, Allocations familiales, Prestation canadienne d'urgence) ont un taux d'efficacité de 90%+ — l'argent va directement aux citoyens. Les organismes caritatifs ont en moyenne 26% de frais administratifs et de collecte. La charité coûte PLUS CHER par dollar d'aide reçue que les transferts gouvernementaux directs.",
+    myth: "La charité privée est plus efficace que l'État - moins de bureaucratie, plus d'impact direct.",
+    reality: "Les programmes gouvernementaux d'aide directe (Sécurité de la vieillesse, Allocations familiales, Prestation canadienne d'urgence) ont un taux d'efficacité de 90%+ - l'argent va directement aux citoyens. Les organismes caritatifs ont en moyenne 26% de frais administratifs et de collecte. La charité coûte PLUS CHER par dollar d'aide reçue que les transferts gouvernementaux directs.",
     evidence: "CBPP (2024) : 90%+ des fonds fédéraux d'aide aux personnes vont directement aux bénéficiaires. ARC : les frais de collecte des grands OBNL varient de 15% à 60%.",
-    source: "CBPP — Government Program Efficiency (2024), ARC — Charities Directorate Data",
+    source: "CBPP - Government Program Efficiency (2024), ARC - Charities Directorate Data",
   },
   {
     id: "depol-myth-2",
-    myth: "Les déductions pour dons de charité encouragent la générosité — tout le monde y gagne.",
-    reality: "Les déductions fiscales pour dons sont massivement régressives. Un don de 1 000$ par un contribuable au taux marginal de 53% coûte 530$ au trésor public. Le même don par un contribuable à 15% coûte 150$. 38% des dépenses fiscales profitent au top 1%. C'est le public qui subventionne les choix philanthropiques des plus riches — sans aucun contrôle démocratique sur comment cet argent est dépensé.",
-    evidence: "Carleton University — Tax Expenditures for Charities (2024) : 4,2 G$/an en dépenses fiscales. Institute for Policy Studies : 74 cents de fonds publics pour chaque dollar de don milliardaire.",
-    source: "Carleton — PARG note 2024-41, IPS — True Cost of Billionaire Philanthropy",
+    myth: "Les déductions pour dons de charité encouragent la générosité - tout le monde y gagne.",
+    reality: "Les déductions fiscales pour dons sont massivement régressives. Un don de 1 000$ par un contribuable au taux marginal de 53% coûte 530$ au trésor public. Le même don par un contribuable à 15% coûte 150$. 38% des dépenses fiscales profitent au top 1%. C'est le public qui subventionne les choix philanthropiques des plus riches - sans aucun contrôle démocratique sur comment cet argent est dépensé.",
+    evidence: "Carleton University - Tax Expenditures for Charities (2024) : 4,2 G$/an en dépenses fiscales. Institute for Policy Studies : 74 cents de fonds publics pour chaque dollar de don milliardaire.",
+    source: "Carleton - PARG note 2024-41, IPS - True Cost of Billionaire Philanthropy",
   },
   {
     id: "depol-myth-3",
-    myth: "Les banques alimentaires sont une solution temporaire à une crise passagère — elles vont disparaître quand l'économie ira mieux.",
-    reality: "Les banques alimentaires au Canada existent depuis 1981. Elles n'ont jamais disparu — elles ont CRÛ de 82% entre 2019 et 2024. Ce ne sont pas des solutions 'temporaires' : ce sont des institutions PERMANENTES qui normalisent la pauvreté et dépolitisent l'insécurité alimentaire. Elles permettent aux gouvernements de se déresponsabiliser : 'Pourquoi investir dans l'aide sociale si les banques alimentaires s'en occupent ?'",
-    evidence: "Banques alimentaires Canada — Bilan-Faim 2024 : 2 millions de visites/mois. James (SAGE, 2022) : les banques alimentaires sont devenues des piliers institutionnalisés de l'économie néolibérale.",
-    source: "Food Banks Canada — Bilan-Faim (2024), SAGE Journals — Corporate Domination of Food Banks (2022)",
+    myth: "Les banques alimentaires sont une solution temporaire à une crise passagère - elles vont disparaître quand l'économie ira mieux.",
+    reality: "Les banques alimentaires au Canada existent depuis 1981. Elles n'ont jamais disparu - elles ont CRÛ de 82% entre 2019 et 2024. Ce ne sont pas des solutions 'temporaires' : ce sont des institutions PERMANENTES qui normalisent la pauvreté et dépolitisent l'insécurité alimentaire. Elles permettent aux gouvernements de se déresponsabiliser : 'Pourquoi investir dans l'aide sociale si les banques alimentaires s'en occupent ?'",
+    evidence: "Banques alimentaires Canada - Bilan-Faim 2024 : 2 millions de visites/mois. James (SAGE, 2022) : les banques alimentaires sont devenues des piliers institutionnalisés de l'économie néolibérale.",
+    source: "Food Banks Canada - Bilan-Faim (2024), SAGE Journals - Corporate Domination of Food Banks (2022)",
   },
   {
     id: "depol-myth-4",
-    myth: "Les grandes fondations philanthropiques (Gates, Rockefeller, Weston) font un travail extraordinaire — elles remplacent avantageusement l'État.",
-    reality: "La philanthropie des milliardaires est un MÉCANISME DE POUVOIR, pas de la générosité. Les fondations : (1) sont des abris fiscaux — les dons en actions ne déclenchent AUCUN gain en capital, (2) donnent aux milliardaires un pouvoir politique sans mandat démocratique — Bill Gates a plus d'influence sur la santé mondiale que l'OMS, (3) financent des causes qui ne remettent jamais en question le système qui a créé leur richesse. La charité des milliardaires est un OUTIL DE CONTRÔLE SOCIAL, pas une solution à la pauvreté.",
-    evidence: "Gates Foundation : 50 G$ d'actifs, siège à l'OMS, à GAVI, au conseil du Financial Times. McGoey — No Such Thing as a Free Gift (2015). Giridharadas — Winners Take All (2018).",
-    source: "Giridharadas — Winners Take All (2018), McGoey — No Such Thing as a Free Gift (2015), Reich — Just Giving (2018)",
+    myth: "Les grandes fondations philanthropiques (Gates, Rockefeller, Weston) font un travail extraordinaire - elles remplacent avantageusement l'État.",
+    reality: "La philanthropie des milliardaires est un MÉCANISME DE POUVOIR, pas de la générosité. Les fondations : (1) sont des abris fiscaux - les dons en actions ne déclenchent AUCUN gain en capital, (2) donnent aux milliardaires un pouvoir politique sans mandat démocratique - Bill Gates a plus d'influence sur la santé mondiale que l'OMS, (3) financent des causes qui ne remettent jamais en question le système qui a créé leur richesse. La charité des milliardaires est un OUTIL DE CONTRÔLE SOCIAL, pas une solution à la pauvreté.",
+    evidence: "Gates Foundation : 50 G$ d'actifs, siège à l'OMS, à GAVI, au conseil du Financial Times. McGoey - No Such Thing as a Free Gift (2015). Giridharadas - Winners Take All (2018).",
+    source: "Giridharadas - Winners Take All (2018), McGoey - No Such Thing as a Free Gift (2015), Reich - Just Giving (2018)",
   },
   {
     id: "depol-myth-5",
-    myth: "Le bénévolat et l'engagement communautaire sont la base d'une société en santé — l'État devrait encourager ça, pas le remplacer.",
-    reality: "Le bénévolat est admirable. Mais quand il REMPLACE des services publics — soins aux aînés, aide alimentaire, soutien scolaire — il devient une SUBVENTION au désengagement de l'État. Une société où les aînés dépendent de bénévoles pour manger n'est pas une 'communauté solidaire' — c'est une société qui a abandonné ses membres les plus vulnérables. Le bénévolat doit COMPLÉTER les services publics, pas s'y SUBSTITUER.",
-    evidence: "L'État providence keynésien d'après-guerre considérait que la dignité humaine exigeait des DROITS garantis par l'État, pas de la CHARITÉ. Ce renversement — des droits à la charité — est le cœur du projet néolibéral.",
-    source: "Riches — Food Banks and the Welfare Crisis (2002), Esping-Andersen — Three Worlds of Welfare Capitalism",
+    myth: "Le bénévolat et l'engagement communautaire sont la base d'une société en santé - l'État devrait encourager ça, pas le remplacer.",
+    reality: "Le bénévolat est admirable. Mais quand il REMPLACE des services publics - soins aux aînés, aide alimentaire, soutien scolaire - il devient une SUBVENTION au désengagement de l'État. Une société où les aînés dépendent de bénévoles pour manger n'est pas une 'communauté solidaire' - c'est une société qui a abandonné ses membres les plus vulnérables. Le bénévolat doit COMPLÉTER les services publics, pas s'y SUBSTITUER.",
+    evidence: "L'État providence keynésien d'après-guerre considérait que la dignité humaine exigeait des DROITS garantis par l'État, pas de la CHARITÉ. Ce renversement - des droits à la charité - est le cœur du projet néolibéral.",
+    source: "Riches - Food Banks and the Welfare Crisis (2002), Esping-Andersen - Three Worlds of Welfare Capitalism",
   },
   {
     id: "depol-myth-6",
-    myth: "Les médias rapportent objectivement les faits — ils ne font pas de propagande.",
+    myth: "Les médias rapportent objectivement les faits - ils ne font pas de propagande.",
     reality: "73% des reportages sur la pauvreté utilisent un cadrage de 'responsabilité individuelle' (mauvais choix de vie, paresse) contre seulement 12% qui mentionnent des causes STRUCTURELLES (inégalités, salaire minimum, logement inabordable). Les médias appartiennent à des milliardaires et corporations : Postmedia (Chatham Asset Management, USA), Quebecor (Pierre-Karl Péladeau), Bell Media (BCE Inc.). La concentration des médias est un OUTIL DE DÉPOLITISATION : les causes structurelles de la pauvreté sont systématiquement absentes du discours public.",
-    evidence: "Digital News Report Canada (2025) : 39% de confiance dans les médias. Edelman Trust Barometer (2024). Winseck — Media Concentration in Canada (GMICP, 2022).",
-    source: "Winseck — GMICP Media Concentration (2022), Digital News Report Canada (2025)",
+    evidence: "Digital News Report Canada (2025) : 39% de confiance dans les médias. Edelman Trust Barometer (2024). Winseck - Media Concentration in Canada (GMICP, 2022).",
+    source: "Winseck - GMICP Media Concentration (2022), Digital News Report Canada (2025)",
   },
 ];
 
 // ═══════════════════════════════════════════════════════════════
-// DEPOLITICIZATION TECHNIQUES — for educational display
+// DEPOLITICIZATION TECHNIQUES - for educational display
 // ═══════════════════════════════════════════════════════════════
 
 export const DEPOLITICIZATION_TECHNIQUES = [
@@ -203,7 +203,7 @@ export const DEPOLITICIZATION_TECHNIQUES = [
   },
   {
     technique: "TINA (There Is No Alternative)",
-    description: "Présenter les politiques néolibérales comme des fatalités naturelles — 'on n'a pas le choix', 'c'est comme ça que le monde fonctionne', 'on ne peut pas lutter contre le marché'. Margaret Thatcher : 'There is no alternative.' Ce discours rend toute contestation IRRATIONNELLE par définition.",
+    description: "Présenter les politiques néolibérales comme des fatalités naturelles - 'on n'a pas le choix', 'c'est comme ça que le monde fonctionne', 'on ne peut pas lutter contre le marché'. Margaret Thatcher : 'There is no alternative.' Ce discours rend toute contestation IRRATIONNELLE par définition.",
     examples: "Discours d'austérité, 'il faut être compétitif', 'on ne peut pas augmenter les impôts sinon les entreprises vont partir'.",
     counterStrategy: "Documenter les alternatives réelles existantes (pays nordiques, coopératives, modèles post-capitalistes), montrer que le TINA est un CHOIX politique.",
   },
@@ -221,14 +221,14 @@ export const DEPOLITICIZATION_TECHNIQUES = [
   },
   {
     technique: "Concentration des médias et cadrage médiatique",
-    description: "Quand 5 conglomérats contrôlent 80% des médias, le discours public est manufacturé. Les propriétaires milliardaires ne publieront pas d'enquêtes sur l'évasion fiscale, la concentration des richesses ou la corruption du financement politique — ces sujets menacent directement leurs intérêts de classe.",
-    examples: "Postmedia (90% des quotidiens canadiens), Bell Media, Quebecor — tous contrôlés par des milliardaires. 300+ communautés sans aucun média local.",
+    description: "Quand 5 conglomérats contrôlent 80% des médias, le discours public est manufacturé. Les propriétaires milliardaires ne publieront pas d'enquêtes sur l'évasion fiscale, la concentration des richesses ou la corruption du financement politique - ces sujets menacent directement leurs intérêts de classe.",
+    examples: "Postmedia (90% des quotidiens canadiens), Bell Media, Quebecor - tous contrôlés par des milliardaires. 300+ communautés sans aucun média local.",
     counterStrategy: "Financement public du journalisme (CBC), coopératives médiatiques (CN2i), plafonnement de la concentration (15%), éducation aux médias obligatoire (modèle finlandais).",
   },
   {
     technique: "Langage managérial et technocratique",
     description: "Transformer des choix politiques en questions 'techniques' qui relèvent de 'l'expertise' plutôt que du débat démocratique. 'Ce n'est pas une question politique, c'est une question de viabilité budgétaire.' L'économie est présentée comme une science dure, pas comme un champ de bataille idéologique.",
-    examples: "Discours sur 'l'assainissement des finances publiques', 'la modernisation de l'État', 'la rationalisation des dépenses' — tout un vocabulaire qui masque des choix politiques conservateurs sous un vernis de neutralité technique.",
+    examples: "Discours sur 'l'assainissement des finances publiques', 'la modernisation de l'État', 'la rationalisation des dépenses' - tout un vocabulaire qui masque des choix politiques conservateurs sous un vernis de neutralité technique.",
     counterStrategy: "Démocratisation des choix budgétaires (budget participatif), éducation économique populaire, contre-expertise citoyenne.",
   },
 ];

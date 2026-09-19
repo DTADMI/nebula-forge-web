@@ -292,7 +292,7 @@ function IncomeBracketEditor({ brackets, onChange }: { brackets: IncomeTaxBracke
 }
 
 // ──────────────────────────────────────────
-// TABLEAU DE COMPARAISON — Sim vs Baseline
+// TABLEAU DE COMPARAISON - Sim vs Baseline
 // ──────────────────────────────────────────
 
 function ComparisonTable({ output, baseline, t }: { output: SimOutput; baseline: SimOutput; t: (k: string) => string }) {
@@ -425,7 +425,7 @@ export default function SimulatorClient() {
     // Bidirectional: set nationalization services based on spectrum
     const co = getDimensionValue("collectiveOwnership", val / 100);
     const newSvc: Record<string, number> = {};
-    // Hydro-Québec already nationalized at 100% — always include at current level
+    // Hydro-Québec already nationalized at 100% - always include at current level
     newSvc.energy = 100;
     if (co > 0.15) newSvc.energy = 100;
     if (co > 0.20) newSvc.water = Math.max(50, Math.round((co - 0.15) * 130));
@@ -515,7 +515,7 @@ export default function SimulatorClient() {
               background: spectrumGradient,
               accentColor: spectrumValue <= 40 ? "#ef4444" : spectrumValue <= 60 ? "#eab308" : "#22c55e",
             }}
-            aria-label="Spectre économique — 0 = ultra-capitaliste, 100 = communisme intégral"
+            aria-label="Spectre économique - 0 = ultra-capitaliste, 100 = communisme intégral"
           />
 
           {/* Marqueurs de scénarios */}
@@ -723,7 +723,7 @@ export default function SimulatorClient() {
 {mode === "advanced" && (
         <div className="space-y-6">
           <div className="grid lg:grid-cols-2 gap-6">
-            {/* Gauche — Paliers + Curseurs sociaux */}
+            {/* Gauche - Paliers + Curseurs sociaux */}
             <div className="space-y-6">
               <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4">
                 <h3 className="text-sm font-semibold text-blue-300 mb-3">{t("simulator.incomeTaxBrackets")}</h3>
@@ -744,7 +744,7 @@ export default function SimulatorClient() {
               </div>
             </div>
 
-            {/* Droite — Toggles */}
+            {/* Droite - Toggles */}
             <div className="space-y-4">
               <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4 space-y-2">
                 <h3 className="text-sm font-semibold text-teal-300 mb-2">{t("simulator.dynamicModel")}</h3>

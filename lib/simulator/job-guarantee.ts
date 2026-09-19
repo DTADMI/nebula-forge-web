@@ -1,7 +1,7 @@
 /**
  * Module: Garantie d'Emploi (Job Guarantee)
  *
- * Government as employer of last resort — every person willing and able
+ * Government as employer of last resort - every person willing and able
  * to work is offered a useful, dignified, paid-at-living-wage public job.
  *
  * Core mechanism:
@@ -35,11 +35,11 @@
  *   - Counter-cyclical: auto-stabilizes demand during recessions
  *
  * References:
- *   - La Brèche — CSGU dossier, Garantie d'Emploi
- *   - Tcherneva, Pavlina R. — The Case for a Job Guarantee (2020)
- *   - Wray, L. Randall — Modern Money Theory (MMT approach to JG)
- *   - Statistique Canada — Enquête sur la population active (2024)
- *   - Emploi Québec — Prestations d'assurance-emploi (2024)
+ *   - La Brèche - CSGU dossier, Garantie d'Emploi
+ *   - Tcherneva, Pavlina R. - The Case for a Job Guarantee (2020)
+ *   - Wray, L. Randall - Modern Money Theory (MMT approach to JG)
+ *   - Statistique Canada - Enquête sur la population active (2024)
+ *   - Emploi Québec - Prestations d'assurance-emploi (2024)
  */
 
 export interface JobGuaranteeParams {
@@ -76,19 +76,19 @@ export interface JobGuaranteeOutput {
   eiSavings: number;
   /** Social assistance savings (G$) */
   socialAssistanceSavings: number;
-  /** Net fiscal impact (G$) — negative = costs money, positive = saves money */
+  /** Net fiscal impact (G$) - negative = costs money, positive = saves money */
   netFiscalImpact: number;
   /** Unemployment rate after JG (%) */
   effectiveUnemploymentRate: number;
   /** % of unemployed absorbed */
   unemploymentReduction: number;
-  /** GDP impact (G$) — productivity + demand effects */
+  /** GDP impact (G$) - productivity + demand effects */
   gdpImpact: number;
   /** Community benefit score (0-100) */
   communityBenefitScore: number;
-  /** Gender equity score (0-100) — JG disproportionately helps women */
+  /** Gender equity score (0-100) - JG disproportionately helps women */
   genderEquityScore: number;
-  /** Annual worker output value (G$) — value of work produced */
+  /** Annual worker output value (G$) - value of work produced */
   annualOutputValue: number;
   /** Return on investment (output value / net fiscal cost) */
   roi: number;

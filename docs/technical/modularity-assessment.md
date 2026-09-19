@@ -1,4 +1,4 @@
-# Nebula Forge Web — Modularity Assessment
+# Nebula Forge Web - Modularity Assessment
 
 **Date**: 2026-05-29
 **Status**: Studio landing page. Smallest project, clean.
@@ -8,9 +8,9 @@
 ### Strengths
 - **No monoliths**
 - **Small, focused components** (11 files, 3 dirs):
-  - `components/ui/` — use-mobile, loading skeleton, error state
-  - `components/layout/` — Navbar, footer
-  - `components/home/` — Home page client
+  - `components/ui/` - use-mobile, loading skeleton, error state
+  - `components/layout/` - Navbar, footer
+  - `components/home/` - Home page client
   - Root: Theme toggle, theme provider, partner form, language switcher, contact form
 - **Clean single-responsibility pattern**
 
@@ -18,13 +18,13 @@
 
 ### Strengths
 - **Minimal lib/** (13 files):
-  - `lib/i18n/` — Full NF i18n pattern
-  - `lib/projects.ts` — Project data
+  - `lib/i18n/` - Full NF i18n pattern
+  - `lib/projects.ts` - Project data
   - `lib/feature-flags.ts` + `lib/use-feature-flags.ts`
   - `lib/validators.ts` + `lib/utils.ts`
 
 ### Concerns
-- `lib/projects.ts` — Could be config/data rather than lib
+- `lib/projects.ts` - Could be config/data rather than lib
 - Perfectly adequate for a landing page
 
 ## 3. Cross-Project Reuse Potential
@@ -41,7 +41,7 @@ All concerns well-separated for this project size. No issues.
 
 ## 5. Performance Impact
 
-Minimal — landing page with low complexity.
+Minimal - landing page with low complexity.
 
 ## Summary
 

@@ -1,5 +1,5 @@
 /**
- * Module partenariats interprovinciaux — Simulateur v4
+ * Module partenariats interprovinciaux - Simulateur v4
  *
  * Problèmes :
  *   - Barrières au commerce interprovincial coûtent ~200 G$/an à l'économie canadienne
@@ -18,10 +18,10 @@
  *   - Partenariats en R&D et innovation
  *
  * Sources :
- *   - CFIB — State of Internal Trade Report (June 2025)
+ *   - CFIB - State of Internal Trade Report (June 2025)
  *   - Accord de libre-échange canadien (ALEC / CFTA)
- *   - PBO — Impact of Trade Barriers (2025)
- *   - Hydro-Québec — interconnexions Ontario/Nouveau-Brunswick/Nouvelle-Angleterre
+ *   - PBO - Impact of Trade Barriers (2025)
+ *   - Hydro-Québec - interconnexions Ontario/Nouveau-Brunswick/Nouvelle-Angleterre
  *   - Fédération canadienne de l'entreprise indépendante
  */
 

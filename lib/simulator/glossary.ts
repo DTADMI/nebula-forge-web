@@ -1,18 +1,18 @@
 /**
- * Glossaire — Définitions des termes économiques, philosophiques et conceptuels
+ * Glossaire - Définitions des termes économiques, philosophiques et conceptuels
  * utilisés dans le simulateur de redistribution.
  *
  * Catégories :
- *   economics      — concepts économiques généraux
- *   taxation       — fiscalité et impôts
- *   inequality     — inégalités et mesures
- *   communism      — modèles alternatifs, socialisme, communisme
- *   publicServices — services publics, nationalisations
- *   ecology        — écologie, transition, environnement
- *   immigration    — immigration, asile, migration
- *   labor          — travail, exploitation, droits des travailleurs
- *   technology     — souveraineté numérique, infrastructure tech
- *   interprovincial— relations fédérales-provinciales, barrières commerciales
+ *   economics      - concepts économiques généraux
+ *   taxation       - fiscalité et impôts
+ *   inequality     - inégalités et mesures
+ *   communism      - modèles alternatifs, socialisme, communisme
+ *   publicServices - services publics, nationalisations
+ *   ecology        - écologie, transition, environnement
+ *   immigration    - immigration, asile, migration
+ *   labor          - travail, exploitation, droits des travailleurs
+ *   technology     - souveraineté numérique, infrastructure tech
+ *   interprovincial- relations fédérales-provinciales, barrières commerciales
  */
 
 export type GlossaryCategory =
@@ -50,7 +50,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le coefficient de Gini (ou indice de Gini) est un indicateur statistique mesurant le degré d'inégalité dans la distribution des revenus ou de la richesse d'une population. Il varie de 0 (égalité parfaite) à 1 (inégalité maximale). Il est calculé à partir de la courbe de Lorenz : plus la courbe s'éloigne de la diagonale d'égalité parfaite, plus le Gini est élevé. Un Gini autour de 0,25 est typique des pays nordiques ; autour de 0,35-0,40 pour le Canada ; au-dessus de 0,50 dans les sociétés très inégalitaires.",
     category: "economics",
     seeAlso: ["lorenz", "decile", "wealth-concentration"],
-    sources: ["Our World in Data — Gini Coefficient", "Statistique Canada — Enquête sur la sécurité financière"],
+    sources: ["Our World in Data - Gini Coefficient", "Statistique Canada - Enquête sur la sécurité financière"],
   },
   {
     id: "lorenz",
@@ -59,7 +59,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La courbe de Lorenz est un graphique qui représente la proportion cumulée de la richesse (ou du revenu) détenue par la proportion cumulée de la population, classée par ordre croissant. La diagonale représente une distribution parfaitement égalitaire. L'aire entre la courbe de Lorenz et cette diagonale, divisée par l'aire totale sous la diagonale, donne le coefficient de Gini.",
     category: "economics",
     seeAlso: ["gini", "decile"],
-    sources: ["Max O. Lorenz (1905) — Methods of Measuring the Concentration of Wealth"],
+    sources: ["Max O. Lorenz (1905) - Methods of Measuring the Concentration of Wealth"],
   },
   {
     id: "decile",
@@ -68,7 +68,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Un décile est une valeur statistique qui divise une population en 10 parties égales de 10% chacune. Le premier décile (D1) représente les 10% les plus pauvres, le dernier décile (D10) les 10% les plus riches. Les déciles permettent d'analyser la distribution de la richesse ou du revenu à travers toute la population. On utilise aussi les percentiles (100 groupes) pour une granularité plus fine.",
     category: "economics",
     seeAlso: ["percentile", "gini", "lorenz"],
-    sources: ["Statistique Canada — Distribution du revenu"],
+    sources: ["Statistique Canada - Distribution du revenu"],
   },
   {
     id: "percentile",
@@ -77,7 +77,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Un percentile divise une population en 100 parties égales. Le 50e percentile est la médiane. Le 99e percentile correspond au seuil d'entrée du 1% le plus riche. Les percentiles sont utiles pour étudier les extrêmes de la distribution : le top 1%, le top 0,1%, etc.",
     category: "economics",
     seeAlso: ["decile", "top-one-pct", "wealth-concentration"],
-    sources: ["PBO Canada — Estimating the top tail of family wealth (2025)"],
+    sources: ["PBO Canada - Estimating the top tail of family wealth (2025)"],
   },
   {
     id: "gdp",
@@ -86,7 +86,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le PIB mesure la production économique totale d'un pays sur une période donnée, généralement un an. Il peut être calculé de trois façons : par la production (somme des valeurs ajoutées), par les revenus (salaires + profits + impôts) ou par les dépenses (consommation + investissement + dépenses publiques + exportations nettes). Le PIB par habitant donne une mesure approximative du niveau de vie moyen, mais ne capture pas les inégalités ni le bien-être.",
     category: "economics",
     seeAlso: ["purchasing-power", "inflation"],
-    sources: ["Statistique Canada — Comptes nationaux", "Banque Mondiale — Indicateurs de développement"],
+    sources: ["Statistique Canada - Comptes nationaux", "Banque Mondiale - Indicateurs de développement"],
   },
   {
     id: "purchasing-power",
@@ -95,7 +95,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le pouvoir d'achat mesure la capacité d'un revenu à acquérir des biens et services. Il dépend du revenu nominal (le montant en dollars) mais aussi du niveau des prix (inflation). Si les prix augmentent plus vite que les revenus, le pouvoir d'achat baisse même si le revenu nominal augmente. Le pouvoir d'achat médian est un meilleur indicateur du niveau de vie que le PIB par habitant.",
     category: "economics",
     seeAlso: ["gdp", "inflation", "median"],
-    sources: ["Statistique Canada — Indice des prix à la consommation"],
+    sources: ["Statistique Canada - Indice des prix à la consommation"],
   },
   {
     id: "inflation",
@@ -104,7 +104,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "L'inflation est la hausse généralisée du niveau des prix sur une période prolongée. Elle est mesurée par l'Indice des Prix à la Consommation (IPC). Une inflation modérée (~2%) est considérée comme saine par les banques centrales. L'hyperinflation (>50% par mois) détruit la valeur de la monnaie. L'inflation touche plus durement les ménages à faible revenu, qui consacrent une part plus importante de leur budget aux biens essentiels.",
     category: "economics",
     seeAlso: ["purchasing-power", "gdp"],
-    sources: ["Banque du Canada — Politique monétaire", "Statistique Canada — IPC"],
+    sources: ["Banque du Canada - Politique monétaire", "Statistique Canada - IPC"],
   },
   {
     id: "median",
@@ -113,7 +113,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La médiane est la valeur centrale d'une distribution. Contrairement à la moyenne, elle n'est pas influencée par les valeurs extrêmes (comme les revenus des ultra-riches). Le revenu médian est donc un meilleur indicateur du revenu « typique » que le revenu moyen. Quand le revenu moyen est supérieur au revenu médian, cela indique que les hauts revenus tirent la moyenne vers le haut.",
     category: "economics",
     seeAlso: ["decile", "purchasing-power", "gini"],
-    sources: ["Statistique Canada — Revenu des ménages"],
+    sources: ["Statistique Canada - Revenu des ménages"],
   },
   {
     id: "elasticity",
@@ -122,7 +122,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "L'élasticité mesure la variation en pourcentage d'une variable en réponse à une variation de 1% d'une autre variable. Dans le simulateur, l'élasticité de Laffer mesure de combien l'assiette fiscale se rétrécit quand les taux marginaux augmentent. L'élasticité de fuite des capitaux mesure combien de capitaux quittent le pays quand l'impôt sur la fortune s'alourdit. Une élasticité de 0 signifie aucune réaction ; 1 signifie une réaction proportionnelle.",
     category: "economics",
     seeAlso: ["laffer", "capital-flight"],
-    sources: ["Arthur Laffer — The Laffer Curve", "OCDE — Tax Policy Studies"],
+    sources: ["Arthur Laffer - The Laffer Curve", "OCDE - Tax Policy Studies"],
   },
   {
     id: "multiplier",
@@ -131,7 +131,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "L'effet multiplicateur keynésien décrit comment une injection de dépenses (publiques ou privées) dans l'économie génère un impact supérieur au montant initial. Par exemple, si l'État investit 1 G$ dans la construction de logements sociaux, les travailleurs reçoivent des salaires qu'ils dépensent dans les commerces locaux, qui à leur tour paient leurs fournisseurs, etc. Le multiplicateur dépend des « fuites » (épargne, importations, impôts).",
     category: "economics",
     seeAlso: ["gdp", "elasticity"],
-    sources: ["Keynes — Théorie Générale (1936)", "FMI — Fiscal Multipliers"],
+    sources: ["Keynes - Théorie Générale (1936)", "FMI - Fiscal Multipliers"],
   },
   {
     id: "externality",
@@ -140,7 +140,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Une externalité est un effet secondaire d'une activité économique qui impacte des personnes non impliquées dans la transaction, sans que cet impact soit reflété dans les prix. Les externalités négatives (pollution, congestion, épuisement des ressources) représentent un coût social que le marché ne prend pas en compte. Les externalités positives (éducation, vaccination, recherche fondamentale) sont des bénéfices sociaux sous-investis par le marché privé. La taxation pigouvienne vise à internaliser ces externalités.",
     category: "economics",
     seeAlso: ["gdp"],
-    sources: ["Pigou — The Economics of Welfare (1920)"],
+    sources: ["Pigou - The Economics of Welfare (1920)"],
   },
 
   // ═══════════════════ TAXATION ═══════════════════
@@ -151,7 +151,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Un impôt est dit progressif lorsque son taux augmente avec la base taxable. L'impôt sur le revenu canadien est progressif : quelqu'un qui gagne 50 000$ paie un taux effectif plus bas que quelqu'un qui gagne 200 000$. La progressivité est justifiée par le principe de capacité contributive : un dollar supplémentaire a moins d'utilité pour une personne riche que pour une personne pauvre. L'impôt sur la fortune est aussi progressif.",
     category: "taxation",
     seeAlso: ["regressive-tax", "marginal-rate", "effective-rate"],
-    sources: ["ARC — Barèmes d'imposition 2026", "Revenu Québec — Taux d'imposition"],
+    sources: ["ARC - Barèmes d'imposition 2026", "Revenu Québec - Taux d'imposition"],
   },
   {
     id: "regressive-tax",
@@ -160,7 +160,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Un impôt est régressif lorsque son poids relatif diminue à mesure que le revenu augmente. Les taxes à la consommation (TVQ/TPS) sont régressives : un ménage pauvre consacre une part plus importante de son revenu à la consommation taxée qu'un ménage riche (qui épargne davantage). Une flat tax (taux unique pour tous) est aussi régressive en pratique car elle ne tient pas compte de la capacité contributive.",
     category: "taxation",
     seeAlso: ["progressive-tax", "sales-tax"],
-    sources: ["OCDE — Taxing Wages", "Institut de recherche en économie contemporaine"],
+    sources: ["OCDE - Taxing Wages", "Institut de recherche en économie contemporaine"],
   },
   {
     id: "marginal-rate",
@@ -169,7 +169,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le taux marginal est le taux auquel le dernier dollar de revenu est imposé. Dans un système à tranches, chaque dollar supplémentaire est taxé au taux de la tranche dans laquelle il tombe. Il ne faut pas confondre taux marginal et taux effectif : si votre taux marginal est de 50%, cela ne signifie pas que vous payez 50% de tous vos revenus, mais seulement 50% sur la portion qui dépasse le seuil de la dernière tranche.",
     category: "taxation",
     seeAlso: ["effective-rate", "progressive-tax"],
-    sources: ["ARC — Barèmes d'imposition 2026"],
+    sources: ["ARC - Barèmes d'imposition 2026"],
   },
   {
     id: "effective-rate",
@@ -178,7 +178,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le taux effectif est le ratio entre le montant total d'impôt payé et le revenu total. Il est toujours inférieur ou égal au taux marginal dans un système progressif. Par exemple, un contribuable dont le taux marginal est de 53% peut avoir un taux effectif de 32% parce que ses premiers dollars sont imposés à des taux plus bas. Le taux effectif est la mesure pertinente pour évaluer la charge fiscale réelle.",
     category: "taxation",
     seeAlso: ["marginal-rate", "progressive-tax"],
-    sources: ["ARC — Statistiques fiscales", "Revenu Québec — Statistiques fiscales"],
+    sources: ["ARC - Statistiques fiscales", "Revenu Québec - Statistiques fiscales"],
   },
   {
     id: "laffer",
@@ -187,7 +187,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La courbe de Laffer illustre la relation entre le taux d'imposition et les recettes fiscales. À un taux de 0%, les recettes sont nulles. À un taux de 100%, les recettes sont aussi nulles (personne ne travaillerait). Entre les deux, il existe un taux optimal qui maximise les recettes. Le débat porte sur la position de ce point optimal. L'élasticité de Laffer mesure la sensibilité de la base taxable aux variations du taux.",
     category: "taxation",
     seeAlso: ["elasticity", "capital-flight"],
-    sources: ["Arthur Laffer — The Laffer Curve (1974)", "OCDE — Tax Policy Reforms"],
+    sources: ["Arthur Laffer - The Laffer Curve (1974)", "OCDE - Tax Policy Reforms"],
   },
   {
     id: "capital-flight",
@@ -196,7 +196,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La fuite des capitaux désigne le transfert d'actifs financiers hors d'un pays, souvent vers des juridictions à faible fiscalité (paradis fiscaux). Elle est motivée par la volonté d'échapper à l'impôt, aux régulations ou à l'instabilité politique. Les contrôles des capitaux (taxes sur les transferts sortants, déclaration obligatoire, restrictions) visent à réduire cette fuite. L'élasticité de fuite mesure la sensibilité des capitaux au différentiel fiscal.",
     category: "taxation",
     seeAlso: ["elasticity", "tax-haven", "capital-controls"],
-    sources: ["Tax Justice Network — Financial Secrecy Index", "OCDE — BEPS Project"],
+    sources: ["Tax Justice Network - Financial Secrecy Index", "OCDE - BEPS Project"],
   },
   {
     id: "tax-haven",
@@ -205,7 +205,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Un paradis fiscal est un territoire qui combine un faible niveau d'imposition avec une forte opacité financière, permettant aux particuliers et aux entreprises d'y dissimuler des revenus et des actifs. Les techniques incluent les sociétés écran, les fiducies offshore et les comptes bancaires non déclarés. Le Tax Justice Network estime que 10 000 à 12 000 milliards de dollars sont cachés dans les paradis fiscaux mondiaux.",
     category: "taxation",
     seeAlso: ["capital-flight", "offshore", "trust"],
-    sources: ["Tax Justice Network", "OCDE — Common Reporting Standard"],
+    sources: ["Tax Justice Network", "OCDE - Common Reporting Standard"],
   },
   {
     id: "wealth-tax",
@@ -214,7 +214,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "L'impôt sur la fortune (ou impôt sur le patrimoine) est un prélèvement annuel basé sur la valeur nette des actifs d'un individu, au-delà d'un seuil d'exemption. Il existe sous différentes formes : Norvège (0,7-1,1%), Espagne (0,2-3,5%), Suisse (taux cantonal). La France a remplacé son ISF par l'IFI (immobilier uniquement). Les partisans y voient un outil de réduction des inégalités ; les opposants craignent la fuite des capitaux.",
     category: "taxation",
     seeAlso: ["capital-flight", "progressive-tax", "gini"],
-    sources: ["OCDE — The Role and Design of Net Wealth Taxes", "Norwegian Tax Administration"],
+    sources: ["OCDE - The Role and Design of Net Wealth Taxes", "Norwegian Tax Administration"],
   },
   {
     id: "inheritance-tax",
@@ -223,7 +223,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "L'impôt sur les successions (ou droits de succession) est prélevé sur la valeur des biens transmis par une personne décédée à ses héritiers. Il est progressif dans de nombreux pays (France : jusqu'à 45%, Japon : jusqu'à 55%, Corée du Sud : 50%). Le Canada n'a pas d'impôt sur les successions en tant que tel, mais impose les gains en capital au décès (disposition réputée). Cet impôt vise à limiter la perpétuation des inégalités à travers les générations.",
     category: "taxation",
     seeAlso: ["wealth-tax", "gini", "wealth-concentration"],
-    sources: ["OCDE — Inheritance Taxation", "ARC — Disposition réputée au décès"],
+    sources: ["OCDE - Inheritance Taxation", "ARC - Disposition réputée au décès"],
   },
   {
     id: "exit-tax",
@@ -232,7 +232,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "L'impôt de sortie (exit tax) est prélevé sur les gains en capital accumulés mais non encore réalisés lorsqu'un contribuable cesse d'être résident fiscal d'un pays. Il vise à empêcher l'évitement fiscal par changement de résidence : sans exit tax, un contribuable pourrait accumuler des gains en capital non imposés au Canada, déménager dans un paradis fiscal, puis vendre ses actifs sans payer d'impôt canadien.",
     category: "taxation",
     seeAlso: ["capital-flight", "tax-haven", "capital-gains"],
-    sources: ["ARC — Emigration and Taxation", "OCDE — Exit Taxes"],
+    sources: ["ARC - Emigration and Taxation", "OCDE - Exit Taxes"],
   },
   {
     id: "capital-gains",
@@ -241,7 +241,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Les gains en capital représentent la différence positive entre le prix de vente et le prix d'achat d'un actif. Au Canada, un pourcentage du gain (taux d'inclusion) est ajouté au revenu imposable. En 2026, le taux d'inclusion est de 66,67% pour les gains > 250 000$. Les gains sur la résidence principale sont exonérés. Les gains en capital sont une source majeure de revenus pour les ménages aisés.",
     category: "taxation",
     seeAlso: ["progressive-tax", "inheritance-tax"],
-    sources: ["ARC — Gains en capital 2026", "Budget fédéral 2024"],
+    sources: ["ARC - Gains en capital 2026", "Budget fédéral 2024"],
   },
   {
     id: "sales-tax",
@@ -250,7 +250,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Les taxes de vente (TPS fédérale et TVQ québécoise) sont des taxes à la consommation ajoutées au prix de la plupart des biens et services. Ce sont des taxes régressives car les ménages à faible revenu y consacrent une part plus importante de leur budget. Certains produits essentiels (aliments de base, médicaments) sont détaxés. Les taxes de vente représentent une source importante de revenus pour les gouvernements.",
     category: "taxation",
     seeAlso: ["regressive-tax", "progressive-tax"],
-    sources: ["Revenu Québec — TVQ", "ARC — TPS/TVH"],
+    sources: ["Revenu Québec - TVQ", "ARC - TPS/TVH"],
   },
   {
     id: "corporate-tax",
@@ -259,7 +259,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "L'impôt sur les sociétés (ou impôt corporatif) est calculé sur les bénéfices nets des entreprises. Au Canada, il combine un taux fédéral (15% général) et un taux provincial (11,5% au Québec). Le taux effectif est souvent inférieur grâce aux crédits d'impôt, déductions et stratégies d'optimisation fiscale. Le débat porte sur l'équilibre entre compétitivité (attirer les entreprises) et contribution équitable aux services publics.",
     category: "taxation",
     seeAlso: ["laffer", "progressive-tax", "tax-haven"],
-    sources: ["ARC — Taux d'imposition des sociétés", "Revenu Québec — Impôt des sociétés"],
+    sources: ["ARC - Taux d'imposition des sociétés", "Revenu Québec - Impôt des sociétés"],
   },
   {
     id: "beneficial-owner",
@@ -268,7 +268,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le bénéficiaire effectif (ou ayant droit économique) est la personne qui exerce un contrôle réel sur une entité (société, fiducie, fondation), même si le titre de propriété légal est détenu par un prête-nom ou une société écran. Un registre public des bénéficiaires effectifs permet de lever le voile sur les structures opaques utilisées pour l'évasion fiscale, le blanchiment d'argent et la corruption.",
     category: "taxation",
     seeAlso: ["tax-haven", "trust", "offshore"],
-    sources: ["GAFI — Beneficial Ownership", "Gouvernement du Canada — Registre des bénéficiaires effectifs"],
+    sources: ["GAFI - Beneficial Ownership", "Gouvernement du Canada - Registre des bénéficiaires effectifs"],
   },
 
   // ═══════════════════ INEQUALITY ═══════════════════
@@ -279,7 +279,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La concentration de la richesse mesure la part du patrimoine total détenue par les segments les plus riches de la population. Elle est typiquement plus élevée que la concentration des revenus car la richesse s'accumule sur plusieurs générations (héritage, rendements composés). La concentration extrême de la richesse est problématique pour la démocratie (capture du pouvoir politique par les élites) et l'économie (demande agrégée déprimée).",
     category: "inequality",
     seeAlso: ["gini", "top-one-pct", "wealth-tax"],
-    sources: ["PBO Canada — Top tail of family wealth (2025)", "World Inequality Database"],
+    sources: ["PBO Canada - Top tail of family wealth (2025)", "World Inequality Database"],
   },
   {
     id: "top-one-pct",
@@ -288,7 +288,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le « 1% » désigne le centile supérieur de la distribution des revenus ou de la richesse. Au Canada, le top 1% des familles économiques détient environ 24% de la richesse nette totale selon le DPB (2025). Le seuil d'entrée est estimé à 7,8 millions de dollars de patrimoine. Le top 0,1% (~40 000 personnes) détient à lui seul environ 8% du patrimoine national.",
     category: "inequality",
     seeAlso: ["wealth-concentration", "percentile", "wealth-tax"],
-    sources: ["PBO Canada — Estimating the top tail (2025)", "World Inequality Database"],
+    sources: ["PBO Canada - Estimating the top tail (2025)", "World Inequality Database"],
   },
   {
     id: "poverty-line",
@@ -297,7 +297,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le seuil de pauvreté (ou ligne de pauvreté) est le revenu minimum nécessaire pour couvrir les besoins essentiels (logement, nourriture, transport, vêtements). Au Canada, la Mesure du Panier de Consommation (MPC) est le seuil officiel, variant selon la région et la taille du ménage. Environ 7-10% des Canadiens vivent sous le seuil de pauvreté. Le taux de pauvreté est un indicateur clé de l'efficacité des politiques sociales.",
     category: "inequality",
     seeAlso: ["poverty-rate", "ubi", "gini"],
-    sources: ["Statistique Canada — Mesure du panier de consommation", "Gouvernement du Canada — Stratégie de réduction de la pauvreté"],
+    sources: ["Statistique Canada - Mesure du panier de consommation", "Gouvernement du Canada - Stratégie de réduction de la pauvreté"],
   },
   {
     id: "poverty-rate",
@@ -306,7 +306,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le taux de pauvreté mesure la proportion de la population dont le revenu est inférieur au seuil de pauvreté (MPC au Canada). Il peut être calculé avant ou après impôts et transferts sociaux. La réduction du taux de pauvreté est un objectif central des politiques de redistribution. Les transferts (allocations familiales, supplément de revenu, UBI) et les services publics (logement social, transports subventionnés) sont les principaux leviers.",
     category: "inequality",
     seeAlso: ["poverty-line", "ubi", "social-spending"],
-    sources: ["Statistique Canada — Enquête canadienne sur le revenu"],
+    sources: ["Statistique Canada - Enquête canadienne sur le revenu"],
   },
   {
     id: "social-mobility",
@@ -315,7 +315,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La mobilité sociale mesure dans quelle mesure le statut socio-économique d'une personne dépend de ses origines familiales. Une société à forte mobilité sociale permet aux individus de s'élever indépendamment de leur naissance. La mobilité intergénérationnelle est liée à l'accès à l'éducation, aux soins de santé, au logement et aux réseaux sociaux. La concentration de la richesse et l'héritage réduisent la mobilité sociale.",
     category: "inequality",
     seeAlso: ["wealth-concentration", "inheritance-tax", "gini"],
-    sources: ["OCDE — A Broken Social Elevator?", "Statistique Canada — Mobilité intergénérationnelle du revenu"],
+    sources: ["OCDE - A Broken Social Elevator?", "Statistique Canada - Mobilité intergénérationnelle du revenu"],
   },
 
   // ═══════════════════ COMMUNISM / ALTERNATIVES ═══════════════════
@@ -326,7 +326,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le socialisme de marché (ou économie socialiste de marché) est un système où les moyens de production sont possédés socialement (coopératives, État, collectivités) mais où les marchés continuent de fonctionner pour allouer les biens et services. Les entreprises sont autogérées par leurs travailleurs. Ce modèle diffère de l'économie planifiée centralisée et du capitalisme de marché. John Roemer et David Schweickart en sont des théoriciens contemporains majeurs.",
     category: "communism",
     seeAlso: ["democratic-planning", "worker-cooperative", "participatory-economics"],
-    sources: ["John Roemer — A Future for Socialism (1994)", "David Schweickart — After Capitalism (2002)"],
+    sources: ["John Roemer - A Future for Socialism (1994)", "David Schweickart - After Capitalism (2002)"],
   },
   {
     id: "democratic-planning",
@@ -335,7 +335,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La planification démocratique (ou planification participative) est un modèle économique où la production et la distribution sont déterminées par des processus démocratiques décentralisés plutôt que par le marché ou un État centralisé. Les propositions incluent la planification par négociation itérative entre conseils de travailleurs et de consommateurs, l'utilisation d'outils informatiques pour coordonner l'information, et des mécanismes de délibération citoyenne pour les grands arbitrages.",
     category: "communism",
     seeAlso: ["market-socialism", "participatory-economics", "worker-cooperative"],
-    sources: ["Pat Devine — Democracy and Economic Planning (1988)", "Robin Hahnel — Democratic Economic Planning (2021)"],
+    sources: ["Pat Devine - Democracy and Economic Planning (1988)", "Robin Hahnel - Democratic Economic Planning (2021)"],
   },
   {
     id: "participatory-economics",
@@ -344,7 +344,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "L'économie participative (ou parecon) est un modèle économique alternatif développé par Michael Albert et Robin Hahnel. Il repose sur : (1) des conseils de travailleurs et de consommateurs pour la prise de décision, (2) une rémunération basée sur l'effort et le sacrifice plutôt que sur la propriété ou le pouvoir de négociation, (3) des « complexes de tâches équilibrés » pour éviter la division entre planificateurs et exécutants, (4) une planification participative décentralisée.",
     category: "communism",
     seeAlso: ["democratic-planning", "worker-cooperative", "market-socialism"],
-    sources: ["Michael Albert — Parecon: Life After Capitalism (2003)", "Robin Hahnel — Of the People, By the People (2012)"],
+    sources: ["Michael Albert - Parecon: Life After Capitalism (2003)", "Robin Hahnel - Of the People, By the People (2012)"],
   },
   {
     id: "worker-cooperative",
@@ -353,7 +353,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Une coopérative de travail (ou coopérative de production) est une entreprise dont les travailleurs sont collectivement propriétaires et prennent les décisions démocratiquement (un membre = une voix, quel que soit le capital investi). Mondragon en Espagne (80 000+ employés) et l'ULCCS en Inde (13 000 travailleurs) sont des exemples à grande échelle. Les coopératives combinent viabilité économique et finalité sociale.",
     category: "communism",
     seeAlso: ["market-socialism", "nationalization"],
-    sources: ["Mondragon Corporation", "CICOPA — Global Cooperative Movement"],
+    sources: ["Mondragon Corporation", "CICOPA - Global Cooperative Movement"],
   },
   {
     id: "nationalization",
@@ -362,16 +362,16 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La nationalisation est l'acquisition par l'État de tout ou partie du capital d'une entreprise privée. Elle peut être totale (100%) ou partielle (>50%). Objectifs : contrôler des secteurs stratégiques (énergie, transports, eau), sauver des entreprises en faillite (too big to fail), capter des rentes (ressources naturelles), ou garantir l'accès universel à des services essentiels. L'expropriation est la forme la plus radicale ; le rachat d'actions est plus graduel.",
     category: "communism",
     seeAlso: ["market-socialism", "public-ownership", "worker-cooperative"],
-    sources: ["World Inequality Lab — Public vs Private Ownership (2025)", "Enderwick — Nationalisation Challenges (2025)"],
+    sources: ["World Inequality Lab - Public vs Private Ownership (2025)", "Enderwick - Nationalisation Challenges (2025)"],
   },
   {
     id: "social-roi",
     term: "Retour social (ROI social)",
-    shortDef: "Mesure du bénéfice collectif par dollar investi — santé, éducation, sécurité, cohésion — au-delà du seul rendement financier.",
+    shortDef: "Mesure du bénéfice collectif par dollar investi - santé, éducation, sécurité, cohésion - au-delà du seul rendement financier.",
     fullDef: "Le retour social sur investissement (ROI social) mesure la valeur collective créée par une dépense publique ou une nationalisation : meilleure santé, réduction de la pauvreté, cohésion sociale, sécurité, environnement. Contrairement au ROI financier (profit), il comptabilise les externalités positives. Par exemple, chaque dollar investi en logement social rapporte 2-3$ en coûts évités (santé, police, prisons). L'échelle de 1 à 5 étoiles du simulateur résume ce multiplicateur : 1★ = faible retour social, 5★ = retour social maximal (santé, éducation, logement).",
     category: "economics",
     seeAlso: ["nationalization", "public-ownership", "poverty-line"],
-    sources: ["Washington State Institute for Public Policy — Benefit-Cost Analysis", "OCDE — Social Impact Measurement"],
+    sources: ["Washington State Institute for Public Policy - Benefit-Cost Analysis", "OCDE - Social Impact Measurement"],
   },
   {
     id: "public-ownership",
@@ -380,7 +380,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La propriété publique désigne les biens et services possédés et gérés par l'État ou les collectivités territoriales au nom de l'intérêt général. Elle s'oppose à la propriété privée. Les services publics (santé, éducation, infrastructures) sont typiquement sous propriété publique. Le débat propriété publique vs privée porte sur l'efficacité, l'équité d'accès, la qualité de service et la redevabilité démocratique.",
     category: "communism",
     seeAlso: ["nationalization", "universal-basic-services", "market-socialism"],
-    sources: ["World Inequality Lab — Is Public Ownership Better? (2025)"],
+    sources: ["World Inequality Lab - Is Public Ownership Better? (2025)"],
   },
   {
     id: "commons",
@@ -389,7 +389,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Les biens communs (commons) sont des ressources gérées collectivement par une communauté selon des règles auto-définies, en dehors de la logique de propriété privée ou de contrôle étatique. Elinor Ostrom (Prix Nobel 2009) a démontré que les communautés peuvent gérer efficacement des ressources partagées sans privatisation ni contrôle étatique, sous certaines conditions. Les communs numériques (logiciel libre, données ouvertes) en sont une expression contemporaine.",
     category: "communism",
     seeAlso: ["worker-cooperative", "data-commons", "market-socialism"],
-    sources: ["Elinor Ostrom — Governing the Commons (1990)", "David Bollier — Think Like a Commoner (2013)"],
+    sources: ["Elinor Ostrom - Governing the Commons (1990)", "David Bollier - Think Like a Commoner (2013)"],
   },
   {
     id: "ubi",
@@ -398,7 +398,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le revenu universel (Universal Basic Income, UBI) ou dividende citoyen est un revenu versé par l'État à tous les citoyens, sans condition de ressources, de travail ou de contrepartie. Il vise à : (1) éliminer la pauvreté, (2) donner à chacun la liberté de refuser un emploi indigne, (3) reconnaître le travail non rémunéré (soins, bénévolat), (4) préparer la société à l'automatisation. Des expérimentations ont eu lieu en Finlande, Kenya, Ontario, Espagne et Californie.",
     category: "communism",
     seeAlso: ["poverty-line", "social-spending", "universal-basic-services"],
-    sources: ["Basic Income Earth Network", "Expérience ontarienne — Hamilton/Brantford/Lindsay (2017-2019)"],
+    sources: ["Basic Income Earth Network", "Expérience ontarienne - Hamilton/Brantford/Lindsay (2017-2019)"],
   },
   {
     id: "universal-basic-services",
@@ -407,7 +407,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Les Services Universels de Base (Universal Basic Services, UBS) proposent de garantir l'accès gratuit et universel aux besoins essentiels par la fourniture publique directe plutôt que par des transferts monétaires. Le modèle UBS couvre typiquement : santé, éducation, logement, transport public, alimentation de base, eau et assainissement, et accès Internet. L'approche UBS est complémentaire au revenu universel (UBI).",
     category: "communism",
     seeAlso: ["ubi", "public-ownership", "nationalization"],
-    sources: ["UCL Institute for Global Prosperity — Universal Basic Services", "Social Europe — UBS: Road to a Just Transition"],
+    sources: ["UCL Institute for Global Prosperity - Universal Basic Services", "Social Europe - UBS: Road to a Just Transition"],
   },
   {
     id: "communism",
@@ -416,7 +416,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le communisme et le socialisme forment un spectre de systèmes économiques caractérisés par différents degrés de propriété collective des moyens de production, de planification économique et de redistribution des richesses. Ce spectre va du capitalisme régulé (modèle nordique) au communisme intégral (propriété collective totale, abolition de la propriété privée des moyens de production), en passant par la social-démocratie (économie de marché avec fort État-providence), le socialisme de marché (coopératives et propriété sociale avec mécanismes de marché) et la planification démocratique (décisions économiques prises démocratiquement).",
     category: "communism",
     seeAlso: ["market-socialism", "democratic-planning", "participatory-economics", "worker-cooperative", "nationalization"],
-    sources: ["Marx & Engels — Le Manifeste du Parti Communiste (1848)", "John Roemer — A Future for Socialism (1994)", "Robin Hahnel — Democratic Economic Planning (2021)"],
+    sources: ["Marx & Engels - Le Manifeste du Parti Communiste (1848)", "John Roemer - A Future for Socialism (1994)", "Robin Hahnel - Democratic Economic Planning (2021)"],
   },
   {
     id: "degrowth",
@@ -425,7 +425,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La décroissance (degrowth) est un mouvement politique, économique et social qui propose de réduire délibérément la production et la consommation matérielles dans les pays riches pour respecter les limites planétaires, tout en améliorant le bien-être et la justice sociale. Elle se distingue de la récession (subie) et du concept de développement durable (qui postule la compatibilité entre croissance et limites écologiques).",
     category: "communism",
     seeAlso: ["green-new-deal", "circular-economy", "gdp"],
-    sources: ["Jason Hickel — Less is More (2020)", "Timothée Parrique — The Political Economy of Degrowth (2019)"],
+    sources: ["Jason Hickel - Less is More (2020)", "Timothée Parrique - The Political Economy of Degrowth (2019)"],
   },
   {
     id: "solidarity-economy",
@@ -434,7 +434,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "L'économie sociale et solidaire (ESS) regroupe les organisations qui placent les finalités sociales et environnementales avant le profit : coopératives, mutuelles, associations, fondations, entreprises d'insertion. Au Québec, l'ESS représente environ 11 000 entreprises, 220 000 emplois et 48 G$ de chiffre d'affaires. Le Chantier de l'économie sociale en est le réseau de promotion et de développement.",
     category: "communism",
     seeAlso: ["worker-cooperative", "commons", "market-socialism"],
-    sources: ["Chantier de l'économie sociale — Québec", "RIPESS — Réseau intercontinental de promotion de l'ESS"],
+    sources: ["Chantier de l'économie sociale - Québec", "RIPESS - Réseau intercontinental de promotion de l'ESS"],
   },
 
   // ═══════════════════ PUBLIC SERVICES ═══════════════════
@@ -445,7 +445,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Les dépenses sociales regroupent l'ensemble des dépenses publiques destinées à protéger les citoyens contre les risques sociaux (maladie, chômage, vieillesse, pauvreté) et à promouvoir l'égalité des chances (éducation, garde d'enfants). Au Québec, elles représentent environ 55% du budget provincial (santé ~40%, éducation ~20%, services sociaux ~15%). Les pays nordiques y consacrent 60-70% de leur budget.",
     category: "publicServices",
     seeAlso: ["ubi", "universal-basic-services", "poverty-rate"],
-    sources: ["Gouvernement du Québec — Budget 2026", "OCDE — Social Expenditure Database"],
+    sources: ["Gouvernement du Québec - Budget 2026", "OCDE - Social Expenditure Database"],
   },
   {
     id: "social-housing",
@@ -454,7 +454,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le logement social (HLM, coopératives d'habitation, OSBL, logement abordable) désigne les logements dont le loyer est fixé en fonction du revenu du locataire (généralement 25% du revenu) ou à un niveau inférieur au marché. Le logement social est un levier majeur de réduction de la pauvreté et des inégalités. Au Québec, plus de 200 000 ménages vivent en logement social ou communautaire.",
     category: "publicServices",
     seeAlso: ["rent-control", "universal-basic-services"],
-    sources: ["SCHL — Rapport sur le logement", "FRAPRU — Dossier logement social"],
+    sources: ["SCHL - Rapport sur le logement", "FRAPRU - Dossier logement social"],
   },
   {
     id: "rent-control",
@@ -463,7 +463,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le contrôle des loyers est une politique de régulation du marché locatif qui plafonne la hausse annuelle des loyers. Au Québec, le Tribunal administratif du logement (TAL) publie des taux indicatifs, mais les hausses ne sont pas strictement plafonnées. Les formes de contrôle incluent : plafond fixe (ex: 2%/an), indexation sur l'inflation, contrôle des loyers entre locataires (vacancy control vs vacancy decontrol).",
     category: "publicServices",
     seeAlso: ["social-housing", "poverty-line"],
-    sources: ["TAL — Fixation de loyer", "RCLALQ — Dossier contrôle des loyers"],
+    sources: ["TAL - Fixation de loyer", "RCLALQ - Dossier contrôle des loyers"],
   },
   {
     id: "single-payer",
@@ -472,7 +472,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le système à payeur unique (single-payer) est un modèle de financement des soins de santé où un seul organisme public (l'État ou une caisse publique) paie tous les services médicaux, financés par l'impôt. Le Canada a un système à payeur unique pour les services médicalement nécessaires (chaque province gère son propre régime). Ce modèle élimine les compagnies d'assurance privées comme intermédiaires, réduisant les coûts administratifs.",
     category: "publicServices",
     seeAlso: ["universal-basic-services", "social-spending"],
-    sources: ["ICIS — Dépenses de santé", "Rapport Romanow — Commission sur l'avenir des soins de santé (2002)"],
+    sources: ["ICIS - Dépenses de santé", "Rapport Romanow - Commission sur l'avenir des soins de santé (2002)"],
   },
 
   // ═══════════════════ ECOLOGY ═══════════════════
@@ -483,7 +483,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le Green New Deal (ou Pacte vert) est un ensemble de propositions visant à répondre simultanément à la crise climatique et aux inégalités économiques par : (1) des investissements publics massifs dans les énergies renouvelables, (2) la création d'emplois verts avec garantie d'emploi, (3) la rénovation thermique des bâtiments, (4) le développement massif des transports en commun, (5) une transition juste pour les travailleurs des secteurs carbonés.",
     category: "ecology",
     seeAlso: ["degrowth", "fossil-fuel-phaseout", "just-transition"],
-    sources: ["Mastini, Kallis, Hickel — A Green New Deal Without Growth (2021)", "The Leap Manifesto (Canada)"],
+    sources: ["Mastini, Kallis, Hickel - A Green New Deal Without Growth (2021)", "The Leap Manifesto (Canada)"],
   },
   {
     id: "just-transition",
@@ -492,7 +492,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La transition juste est un cadre qui vise à garantir que la décarbonation de l'économie ne se fasse pas au détriment des travailleurs et des communautés dépendantes des industries fossiles. Principes : reconversion professionnelle garantie, création d'emplois locaux, investissements ciblés dans les régions touchées, participation des syndicats et communautés aux décisions. Adoptée dans l'Accord de Paris (2015).",
     category: "ecology",
     seeAlso: ["green-new-deal", "fossil-fuel-phaseout"],
-    sources: ["OIT — Just Transition Guidelines", "Accord de Paris (2015) — Préambule"],
+    sources: ["OIT - Just Transition Guidelines", "Accord de Paris (2015) - Préambule"],
   },
   {
     id: "fossil-fuel-phaseout",
@@ -501,7 +501,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La sortie des énergies fossiles (fossil fuel phaseout) est l'élimination progressive de l'exploitation du pétrole, du gaz et du charbon. Elle implique : (1) l'arrêt des subventions aux énergies fossiles, (2) l'interdiction de nouvelles extractions, (3) le démantèlement planifié des infrastructures existantes, (4) l'électrification des transports, (5) la reconversion des travailleurs du secteur. Le GIEC estime que la majorité des réserves fossiles doivent rester dans le sol pour limiter le réchauffement à 1,5°C.",
     category: "ecology",
     seeAlso: ["green-new-deal", "just-transition", "degrowth"],
-    sources: ["GIEC — Rapports AR6", "Agence Internationale de l'Énergie — Net Zero Roadmap"],
+    sources: ["GIEC - Rapports AR6", "Agence Internationale de l'Énergie - Net Zero Roadmap"],
   },
   {
     id: "agroecology",
@@ -510,7 +510,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "L'agroécologie est une approche de l'agriculture qui applique les principes écologiques à la production alimentaire tout en intégrant les dimensions sociales, économiques et politiques. Pratiques : rotation des cultures, polyculture, agroforesterie, compostage, lutte biologique, réduction des intrants chimiques. La FAO reconnaît l'agroécologie comme voie pour atteindre les ODD. Mouvements phares : La Via Campesina, MST (Brésil).",
     category: "ecology",
     seeAlso: ["food-sovereignty", "land-reform", "circular-economy"],
-    sources: ["FAO — Les 10 éléments de l'agroécologie", "La Via Campesina — Déclaration de Nyéléni (2007)"],
+    sources: ["FAO - Les 10 éléments de l'agroécologie", "La Via Campesina - Déclaration de Nyéléni (2007)"],
   },
   {
     id: "food-sovereignty",
@@ -519,7 +519,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La souveraineté alimentaire est le droit des peuples à une alimentation saine et culturellement appropriée, produite avec des méthodes durables, et le droit de définir leurs propres systèmes alimentaires. Elle s'oppose au modèle agro-industriel dominé par les multinationales. Piliers : protéger les marchés locaux, garantir des prix rémunérateurs, accès à la terre et aux semences, reconnaissance du rôle des femmes. Concept porté par La Via Campesina.",
     category: "ecology",
     seeAlso: ["agroecology", "land-reform", "commons"],
-    sources: ["La Via Campesina — Déclaration de Nyéléni (2007)", "FAO — Directives sur le droit à l'alimentation"],
+    sources: ["La Via Campesina - Déclaration de Nyéléni (2007)", "FAO - Directives sur le droit à l'alimentation"],
   },
   {
     id: "water-commons",
@@ -528,7 +528,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Les communs de l'eau sont une approche de gestion qui traite l'eau comme un bien commun inaliénable plutôt qu'une marchandise. Principes : propriété publique des infrastructures hydriques, tarification sociale progressive (gratuité pour les besoins vitaux, tarif croissant pour les usages excessifs), gestion participative par bassin versant, interdiction de la privatisation. L'Uruguay a inscrit l'eau comme bien commun dans sa constitution après un référendum (2004).",
     category: "ecology",
     seeAlso: ["commons", "public-ownership", "nationalization"],
-    sources: ["Uruguay — Reforma Constitucional del Agua (2004)", "UN Water — Rapport mondial sur la mise en valeur des ressources en eau"],
+    sources: ["Uruguay - Reforma Constitucional del Agua (2004)", "UN Water - Rapport mondial sur la mise en valeur des ressources en eau"],
   },
   {
     id: "circular-economy",
@@ -537,7 +537,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "L'économie circulaire est un système économique qui vise à découpler la création de valeur de la consommation de ressources finies. Principes : (1) éliminer les déchets dès la conception, (2) maintenir les produits et matériaux en usage le plus longtemps possible (réparation, réemploi, reconditionnement), (3) régénérer les systèmes naturels. Elle s'oppose au modèle linéaire extractiviste. L'UE et la Chine ont adopté des stratégies d'économie circulaire.",
     category: "ecology",
     seeAlso: ["degrowth", "green-new-deal"],
-    sources: ["Fondation Ellen MacArthur", "UE — Plan d'action économie circulaire"],
+    sources: ["Fondation Ellen MacArthur", "UE - Plan d'action économie circulaire"],
   },
 
   // ═══════════════════ IMMIGRATION ═══════════════════
@@ -548,7 +548,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le Programme des travailleurs étrangers temporaires (PTET, ou TFWP en anglais) permet aux employeurs canadiens d'embaucher des ressortissants étrangers pour combler des pénuries de main-d'œuvre temporaires. Sa caractéristique la plus critiquée est le permis de travail lié à un employeur unique (tied/closed work permit) qui empêche le travailleur de changer d'employeur, créant une relation de pouvoir asymétrique et un risque élevé d'exploitation.",
     category: "immigration",
     seeAlso: ["tied-work-permit", "modern-slavery", "labor-exploitation"],
-    sources: ["Amnesty International — TFWP Report (2025)", "IRCC — Programme des travailleurs étrangers temporaires"],
+    sources: ["Amnesty International - TFWP Report (2025)", "IRCC - Programme des travailleurs étrangers temporaires"],
   },
   {
     id: "tied-work-permit",
@@ -557,7 +557,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le permis de travail lié (closed/tied work permit) est un type de permis de travail canadien qui restreint le travailleur à un employeur spécifique. Il ne peut pas changer d'emploi sans demander un nouveau permis. Cette restriction crée un déséquilibre de pouvoir : le travailleur craint des représailles (licenciement, expulsion) s'il dénonce des abus. Amnesty International et l'ONU ont qualifié ce système de « terrain propice à l'esclavage moderne ».",
     category: "immigration",
     seeAlso: ["tfwp", "modern-slavery", "labor-exploitation"],
-    sources: ["Amnesty International — « Un permis pour exploiter » (2025)", "ONU — Rapport du Rapporteur spécial sur l'esclavage (2024)"],
+    sources: ["Amnesty International - « Un permis pour exploiter » (2025)", "ONU - Rapport du Rapporteur spécial sur l'esclavage (2024)"],
   },
   {
     id: "modern-slavery",
@@ -566,7 +566,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "L'esclavage moderne englobe les situations de travail forcé, de servitude pour dettes, de traite des êtres humains et d'exploitation où une personne ne peut pas refuser ou quitter son travail en raison de menaces, violence, coercition, tromperie ou abus de pouvoir. Au Canada, les travailleurs migrants avec permis lié sont particulièrement vulnérables. L'OIT estime que 50 millions de personnes vivent en situation d'esclavage moderne dans le monde (2022).",
     category: "labor",
     seeAlso: ["tied-work-permit", "tfwp", "labor-exploitation"],
-    sources: ["OIT — Estimations mondiales de l'esclavage moderne (2022)", "Walk Free — Global Slavery Index"],
+    sources: ["OIT - Estimations mondiales de l'esclavage moderne (2022)", "Walk Free - Global Slavery Index"],
   },
   {
     id: "labor-exploitation",
@@ -575,7 +575,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "L'exploitation du travail désigne les conditions où le travailleur ne reçoit pas une part équitable de la valeur qu'il produit. Formes : salaires sous le minimum légal, heures supplémentaires non payées, confiscation de passeport, menaces de dénonciation aux autorités migratoires, logement insalubre fourni par l'employeur à prix abusif, absence de contrat écrit. Le déséquilibre du rapport de force est la condition structurelle de l'exploitation.",
     category: "labor",
     seeAlso: ["tied-work-permit", "modern-slavery", "ubi", "job-sharing", "union-density"],
-    sources: ["BIT — conventions fondamentales", "CNESST — Normes du travail au Québec"],
+    sources: ["BIT - conventions fondamentales", "CNESST - Normes du travail au Québec"],
   },
   {
     id: "migration-surplus",
@@ -584,7 +584,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le surplus migratoire (immigration surplus) est le gain économique net généré par l'immigration pour le pays d'accueil. Il provient de plusieurs mécanismes : (1) complémentarité des compétences (les immigrants apportent des qualifications différentes), (2) contribution fiscale nette (impôts payés vs services reçus), (3) stimulation de l'innovation et de l'entrepreneuriat, (4) atténuation du vieillissement démographique. La littérature économique estime ce surplus entre 0,1% et 0,5% du PIB.",
     category: "immigration",
     seeAlso: ["tfwp", "gdp", "social-spending"],
-    sources: ["StatCan — Impact économique de l'immigration", "Banque du Canada — Effets de l'immigration accrue (2023)"],
+    sources: ["StatCan - Impact économique de l'immigration", "Banque du Canada - Effets de l'immigration accrue (2023)"],
   },
 
   // ═══════════════════ LABOR ═══════════════════
@@ -595,7 +595,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le partage du travail (work-sharing) est une stratégie de réduction collective du temps de travail pour répartir l'emploi entre plus de personnes. Mécanismes : réduction de la semaine légale (ex: 32h au lieu de 40h), incitations fiscales aux entreprises qui embauchent plus avec moins d'heures par employé, indemnisation partielle par l'assurance-emploi des heures non travaillées. Appliqué avec succès en Allemagne (Kurzarbeit) pendant la crise de 2008-09.",
     category: "labor",
     seeAlso: ["ubi", "labor-exploitation", "worker-cooperative"],
-    sources: ["OIT — Guide du partage du travail", "Allemagne — Programme Kurzarbeit"],
+    sources: ["OIT - Guide du partage du travail", "Allemagne - Programme Kurzarbeit"],
   },
   {
     id: "union-density",
@@ -604,7 +604,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La densité syndicale (ou taux de syndicalisation) mesure la proportion de salariés couverts par une convention collective. Au Québec, elle est d'environ 39% (une des plus élevées en Amérique du Nord), contre ~29% au Canada et ~10% aux États-Unis. Une densité syndicale élevée est associée à des salaires plus élevés, moins d'inégalités, et de meilleures conditions de travail pour l'ensemble des travailleurs (effet d'entraînement).",
     category: "labor",
     seeAlso: ["labor-exploitation", "worker-cooperative"],
-    sources: ["Statistique Canada — Taux de syndicalisation", "OIT — Statistiques syndicales"],
+    sources: ["Statistique Canada - Taux de syndicalisation", "OIT - Statistiques syndicales"],
   },
   {
     id: "workplace-democracy",
@@ -613,7 +613,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La démocratie au travail (ou démocratie d'entreprise) est l'extension des principes démocratiques à la sphère professionnelle. Formes : cogestion (représentation des travailleurs au conseil d'administration, comme en Allemagne), autogestion (les travailleurs élisent leurs dirigeants), coopératives de travail (propriété collective), comités d'entreprise avec pouvoir décisionnel. L'idée est que les personnes affectées par les décisions devraient pouvoir y participer.",
     category: "labor",
     seeAlso: ["worker-cooperative", "union-density", "participatory-economics"],
-    sources: ["Isabelle Ferreras — Le Manifeste Travail (2020)", "Allemagne — Loi sur la cogestion (Mitbestimmungsgesetz)"],
+    sources: ["Isabelle Ferreras - Le Manifeste Travail (2020)", "Allemagne - Loi sur la cogestion (Mitbestimmungsgesetz)"],
   },
 
   // ═══════════════════ TECHNOLOGY ═══════════════════
@@ -624,7 +624,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La souveraineté numérique désigne le contrôle par une entité (pays, province, communauté) de ses infrastructures et données numériques. Elle implique : (1) l'hébergement local des données (data centers souverains), (2) l'utilisation de logiciels libres/open source pour éviter la dépendance à des fournisseurs étrangers, (3) la maîtrise des câbles sous-marins et réseaux de télécommunication, (4) la formation d'une main-d'œuvre tech locale. Le Canada dépend à 85% des clouds américains (AWS/Azure/GCP).",
     category: "technology",
     seeAlso: ["data-commons", "gaia-x", "sovereign-cloud"],
-    sources: ["Canadian Shield Institute — Sovereign Compute Options (2026)", "Gaia-X European Sovereign Cloud"],
+    sources: ["Canadian Shield Institute - Sovereign Compute Options (2026)", "Gaia-X European Sovereign Cloud"],
   },
   {
     id: "sovereign-cloud",
@@ -633,7 +633,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Un cloud souverain est une infrastructure de services infonuagiques (stockage, calcul, IA) qui respecte la souveraineté juridique et physique d'un pays : données hébergées sur le territoire national, opérées par une entité de droit national, non soumises à des lois extraterritoriales (comme le US CLOUD Act). Exemples : Gaia-X (UE), TELUS Sovereign AI Factory (Rimouski), ThinkOn VPC (Canada), SCS (Allemagne).",
     category: "technology",
     seeAlso: ["digital-sovereignty", "gaia-x", "data-commons"],
-    sources: ["Gaia-X European Sovereign Cloud", "TELUS — Rimouski AI Factory (2025)", "Canadian Shield Institute (2026)"],
+    sources: ["Gaia-X European Sovereign Cloud", "TELUS - Rimouski AI Factory (2025)", "Canadian Shield Institute (2026)"],
   },
   {
     id: "gaia-x",
@@ -642,7 +642,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Gaia-X est une initiative européenne lancée en 2019 visant à créer une infrastructure de données souveraine, ouverte et interopérable pour l'Europe. Plutôt qu'un cloud unique, Gaia-X définit des standards communs (identité, confiance, interopérabilité) auxquels les fournisseurs de services cloud doivent se conformer. Le Sovereign Cloud Stack (SCS) en est l'implémentation open source de référence. Objectif : réduire la dépendance aux fournisseurs américains.",
     category: "technology",
     seeAlso: ["sovereign-cloud", "digital-sovereignty", "data-commons"],
-    sources: ["Gaia-X Association — Architecture Overview", "Sovereign Cloud Stack (SCS) — Technical Documentation"],
+    sources: ["Gaia-X Association - Architecture Overview", "Sovereign Cloud Stack (SCS) - Technical Documentation"],
   },
   {
     id: "data-commons",
@@ -660,7 +660,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "L'IA éthique est une approche du développement de l'intelligence artificielle qui place les valeurs humaines et démocratiques au centre. Principes : transparence des algorithmes, absence de biais discriminatoires, respect de la vie privée, contrôle humain significatif, responsabilité (qui est responsable en cas d'erreur ?). Le débat inclut la propriété des modèles d'IA (public/privé/commun), l'accès aux données d'entraînement et l'utilisation de l'IA pour la planification démocratique.",
     category: "technology",
     seeAlso: ["data-commons", "digital-sovereignty", "democratic-planning"],
-    sources: ["UNESCO — Recommandation sur l'éthique de l'IA", "Commons-Governed AI (arXiv, 2026)"],
+    sources: ["UNESCO - Recommandation sur l'éthique de l'IA", "Commons-Governed AI (arXiv, 2026)"],
   },
 
   // ═══════════════════ INTERPROVINCIAL ═══════════════════
@@ -671,7 +671,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Les barrières interprovinciales sont les différences de réglementation entre provinces qui créent des obstacles au commerce intérieur canadien. Exemples : normes de camionnage différentes, certifications professionnelles non reconnues d'une province à l'autre, règles d'appel d'offres publiques distinctes, barrières à la vente directe d'alcool, restrictions au transport interprovincial de produits agricoles. La FCEI estime leur coût à 50-130 G$ par an. Le gouvernement fédéral a lancé « One Canadian Economy » pour les réduire.",
     category: "interprovincial",
     seeAlso: ["fiscal-federalism", "energy-corridor"],
-    sources: ["FCEI — Barrières au commerce intérieur", "Gouvernement du Canada — One Canadian Economy (2025)"],
+    sources: ["FCEI - Barrières au commerce intérieur", "Gouvernement du Canada - One Canadian Economy (2025)"],
   },
   {
     id: "fiscal-federalism",
@@ -680,7 +680,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le fédéralisme fiscal est l'organisation des relations financières entre les différents niveaux de gouvernement dans une fédération. Au Canada, cela inclut : (1) la péréquation (transferts fédéraux aux provinces moins riches pour garantir des services publics comparables), (2) le Transfert canadien en matière de santé (TCS), (3) le Transfert canadien en matière de programmes sociaux (TCPS), (4) les champs de taxation partagés (impôt sur le revenu, TVQ/TPS).",
     category: "interprovincial",
     seeAlso: ["interprovincial-barriers", "social-spending"],
-    sources: ["Ministère des Finances Canada — Transferts fédéraux", "Commission sur le déséquilibre fiscal (2002)"],
+    sources: ["Ministère des Finances Canada - Transferts fédéraux", "Commission sur le déséquilibre fiscal (2002)"],
   },
   {
     id: "energy-corridor",
@@ -689,7 +689,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Un corridor énergétique interprovincial est une infrastructure planifiée de transport d'énergie reliant plusieurs provinces. Exemples : ligne de transport d'électricité du Labrador vers le Québec et les Maritimes (Muskrat Falls), interconnexion des réseaux hydroélectriques du Manitoba vers l'Ontario, projet de corridor d'hydrogène propre Alberta-Colombie-Britannique. Ces corridors permettent de mutualiser les ressources énergétiques renouvelables à l'échelle nationale.",
     category: "interprovincial",
     seeAlso: ["interprovincial-barriers", "fiscal-federalism"],
-    sources: ["Régie de l'énergie du Canada — Profils énergétiques", "Hydro-Québec — Interconnexions"],
+    sources: ["Régie de l'énergie du Canada - Profils énergétiques", "Hydro-Québec - Interconnexions"],
   },
 
   // ═══════════════════ ADDITIONAL TERMS ═══════════════════
@@ -700,7 +700,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La réforme agraire est une politique de redistribution des terres visant à corriger la concentration excessive de la propriété foncière. Elle inclut : (1) le plafonnement de la superficie possédable, (2) l'expropriation avec compensation des grands domaines, (3) la distribution des terres aux paysans et aux coopératives, (4) le soutien technique et financier aux nouveaux propriétaires.",
     category: "communism",
     seeAlso: ["food-sovereignty", "agroecology", "commons", "cooperative-housing"],
-    sources: ["FAO — Directives volontaires sur la gouvernance foncière", "MST Brésil — Historique de la lutte pour la terre"],
+    sources: ["FAO - Directives volontaires sur la gouvernance foncière", "MST Brésil - Historique de la lutte pour la terre"],
   },
   {
     id: "cooperative-housing",
@@ -709,7 +709,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Une coopérative d'habitation est un immeuble dont les résidents sont collectivement propriétaires via une coopérative à but non lucratif. Chaque membre paie un loyer qui couvre les coûts réels (hypothèque, entretien, taxes). Il n'y a pas de propriétaire externe qui extrait un profit. Les décisions sont prises démocratiquement (1 personne = 1 voix). Les coopératives d'habitation offrent des loyers 25-40% inférieurs au marché privé.",
     category: "communism",
     seeAlso: ["social-housing", "rent-control", "commons", "solidarity-economy"],
-    sources: ["CQCH — Confédération québécoise des coopératives d'habitation", "FUCVAM Uruguay — 25 000 familles en coopératives"],
+    sources: ["CQCH - Confédération québécoise des coopératives d'habitation", "FUCVAM Uruguay - 25 000 familles en coopératives"],
   },
   {
     id: "community-land-trust",
@@ -718,7 +718,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Une fiducie foncière communautaire (Community Land Trust, CLT) est une organisation à but non lucratif qui acquiert des terrains et les retire définitivement du marché spéculatif. Les terrains sont détenus en fiducie par la communauté. Les résidents achètent ou louent uniquement le bâtiment, pas le terrain. Le prix de revente est plafonné pour garantir l'abordabilité à perpétuité. Ce modèle brise le cycle spéculation-expulsion-gentrification.",
     category: "communism",
     seeAlso: ["cooperative-housing", "commons", "land-reform", "rent-control"],
-    sources: ["Burlington CLT — Vermont", "Community Land Trust Network — UK", "CLT Bruxelles"],
+    sources: ["Burlington CLT - Vermont", "Community Land Trust Network - UK", "CLT Bruxelles"],
   },
   {
     id: "time-bank",
@@ -727,7 +727,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Une banque de temps est un système d'échange où la monnaie est le temps. Chaque heure de service rendu donne droit à une heure de service reçu, quelle que soit la nature du service (jardinage, cours, garde d'enfants, bricolage). Ce système valorise toutes les compétences également, renforce le lien social et permet aux personnes sans moyens financiers d'accéder à des services. Les Accorderies au Québec sont un exemple de réseau de banques de temps.",
     category: "communism",
     seeAlso: ["solidarity-economy", "commons", "ubi"],
-    sources: ["Accorderie — Québec", "TimeBanks USA — Edgar Cahn (fondateur)"],
+    sources: ["Accorderie - Québec", "TimeBanks USA - Edgar Cahn (fondateur)"],
   },
   {
     id: "participatory-budget",
@@ -736,7 +736,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le budget participatif est un mécanisme de démocratie directe où un pourcentage du budget municipal ou régional est réservé à des projets proposés et votés par les citoyens. Le processus inclut : (1) des assemblées de quartier pour proposer des projets, (2) des commissions techniques pour évaluer la faisabilité, (3) un vote citoyen pour prioriser. Porto Alegre (Brésil) a été le pionnier mondial avec 50 000 participants annuels. Les villes avec budget participatif fort ont enregistré une réduction de corruption de 20-30%.",
     category: "communism",
     seeAlso: ["democratic-planning", "commons"],
-    sources: ["Porto Alegre — Orçamento Participativo (1989)", "Paris — Budget Participatif (5% des investissements)", "New York — PBNYC"],
+    sources: ["Porto Alegre - Orçamento Participativo (1989)", "Paris - Budget Participatif (5% des investissements)", "New York - PBNYC"],
   },
   {
     id: "worker-buyout",
@@ -745,7 +745,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La reprise d'entreprise par les salariés (RES) est un processus où les travailleurs rachètent leur entreprise lorsque celle-ci menace de fermer ou d'être délocalisée. La loi argentine (2001) et la loi française (2014, Loi Hamon) donnent un droit de premier refus aux salariés. Un financement public transitoire et un accompagnement technique sont fournis. Plus de 90% des entreprises récupérées survivent à 5 ans, contre 50% des startups classiques.",
     category: "communism",
     seeAlso: ["worker-cooperative", "solidarity-economy"],
-    sources: ["Loi argentine — 300+ entreprises récupérées (2001-2020)", "Loi Hamon — France (2014)", "Loi Marcora — Italie"],
+    sources: ["Loi argentine - 300+ entreprises récupérées (2001-2020)", "Loi Hamon - France (2014)", "Loi Marcora - Italie"],
   },
   {
     id: "land-reform",
@@ -754,16 +754,16 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La réforme agraire est une politique de redistribution des terres visant à corriger la concentration excessive de la propriété foncière. Elle inclut : (1) le plafonnement de la superficie possédable, (2) l'expropriation avec compensation des grands domaines, (3) la distribution des terres aux paysans sans terre et aux coopératives, (4) le soutien technique et financier aux nouveaux propriétaires. Des réformes agraires majeures ont eu lieu en Bolivie, au Brésil (MST), au Zimbabwe, en Corée du Sud et au Japon.",
     category: "communism",
     seeAlso: ["food-sovereignty", "agroecology", "commons"],
-    sources: ["FAO — Directives volontaires sur la gouvernance foncière", "MST Brésil — Historique de la lutte pour la terre"],
+    sources: ["FAO - Directives volontaires sur la gouvernance foncière", "MST Brésil - Historique de la lutte pour la terre"],
   },
   {
     id: "tax-base",
     term: "Assiette fiscale",
     shortDef: "Ensemble des revenus, biens ou transactions sur lesquels un impôt est prélevé. Plus l'assiette est large, plus l'impôt rapporte.",
-    fullDef: "L'assiette fiscale (ou base taxable) est la matière imposable : revenus, patrimoine, consommation, bénéfices — sur laquelle un impôt est calculé. Élargir l'assiette (en réduisant les exemptions, niches et loopholes) permet de collecter plus de revenus à taux constant, ou de baisser les taux tout en maintenant les recettes. À l'inverse, des niches fiscales trop nombreuses réduisent l'assiette et obligent à des taux plus élevés sur ce qui reste imposable.",
+    fullDef: "L'assiette fiscale (ou base taxable) est la matière imposable : revenus, patrimoine, consommation, bénéfices - sur laquelle un impôt est calculé. Élargir l'assiette (en réduisant les exemptions, niches et loopholes) permet de collecter plus de revenus à taux constant, ou de baisser les taux tout en maintenant les recettes. À l'inverse, des niches fiscales trop nombreuses réduisent l'assiette et obligent à des taux plus élevés sur ce qui reste imposable.",
     category: "taxation",
     seeAlso: ["effective-rate", "tax-haven", "progressive-tax"],
-    sources: ["OCDE — Base Erosion and Profit Shifting", "ARC — Dépenses fiscales"],
+    sources: ["OCDE - Base Erosion and Profit Shifting", "ARC - Dépenses fiscales"],
   },
   {
     id: "tax-revenue",
@@ -772,7 +772,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Les revenus fiscaux (ou recettes fiscales) sont l'ensemble des sommes perçues par l'État via l'impôt sur le revenu, l'impôt sur les sociétés, la TVQ/TPS, les taxes foncières, les droits d'accise, etc. Au Canada, les revenus fiscaux totaux représentent environ 33% du PIB. Le simulateur calcule les revenus fiscaux générés par chaque configuration de paramètres, incluant les nouvelles sources (impôt sur la fortune, succession, nationalisations).",
     category: "taxation",
     seeAlso: ["tax-base", "progressive-tax", "budget-balance"],
-    sources: ["Statistique Canada — Comptes publics", "OCDE — Revenue Statistics"],
+    sources: ["Statistique Canada - Comptes publics", "OCDE - Revenue Statistics"],
   },
   {
     id: "budget-balance",
@@ -781,7 +781,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le solde budgétaire est la différence entre les recettes (impôts, taxes, redevances) et les dépenses (services publics, transferts, investissements) de l'État pour une année donnée. Un solde positif = surplus budgétaire (l'État gagne plus qu'il ne dépense). Un solde négatif = déficit (l'État emprunte). Le simulateur calcule le solde budgétaire résultant des réformes pour montrer si elles s'autofinancent ou nécessitent de l'endettement.",
     category: "taxation",
     seeAlso: ["tax-revenue", "social-spending", "nationalization"],
-    sources: ["Ministère des Finances du Canada", "DPB — Bureau du directeur parlementaire du budget"],
+    sources: ["Ministère des Finances du Canada", "DPB - Bureau du directeur parlementaire du budget"],
   },
   {
     id: "offshore",
@@ -790,7 +790,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Un compte offshore est un compte financier ouvert dans une juridiction étrangère, généralement un paradis fiscal (Îles Caïmans, Suisse, Panama, Bahamas), souvent à travers des sociétés écran ou des fiducies. S'il n'est pas déclaré aux autorités fiscales du pays de résidence, il constitue de la fraude fiscale. Les « Panama Papers » (2016) et « Pandora Papers » (2021) ont révélé l'ampleur mondiale de l'évasion fiscale offshore.",
     category: "taxation",
     seeAlso: ["tax-haven", "beneficial-owner", "trust"],
-    sources: ["ICIJ — Panama Papers (2016)", "ICIJ — Pandora Papers (2021)", "Tax Justice Network"],
+    sources: ["ICIJ - Panama Papers (2016)", "ICIJ - Pandora Papers (2021)", "Tax Justice Network"],
   },
   {
     id: "trust",
@@ -799,7 +799,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Une fiducie (trust) est un arrangement juridique où une personne (le constituant) transfère des biens à une autre (le fiduciaire) qui les gère au profit de tiers (les bénéficiaires). Les fiducies sont légitimes pour la planification successorale, mais sont aussi utilisées pour : (1) dissimuler le bénéficiaire effectif, (2) fractionner le revenu pour réduire l'impôt, (3) protéger des actifs des créanciers. La Nouvelle-Zélande a créé un registre public des fiducies en 2024.",
     category: "taxation",
     seeAlso: ["beneficial-owner", "offshore", "tax-haven"],
-    sources: ["ARC — Règles sur les fiducies", "Transparency International — Trusts and Beneficial Ownership"],
+    sources: ["ARC - Règles sur les fiducies", "Transparency International - Trusts and Beneficial Ownership"],
   },
   {
     id: "resource-royalty",
@@ -808,7 +808,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Les redevances (royalties) sur les ressources naturelles sont des prélèvements que l'État impose aux entreprises qui exploitent les ressources non renouvelables du sous-sol (pétrole, gaz, minerais) ou renouvelables (forêts, eau). Elles représentent la contrepartie financière de l'épuisement d'un patrimoine collectif. La Norvège prélève 78% de redevances sur ses hydrocarbures et a accumulé un fonds souverain de plus de 1 700 G$.",
     category: "taxation",
     seeAlso: ["nationalization", "public-ownership"],
-    sources: ["Norvège — Government Pension Fund Global", "Ressources Naturelles Canada — Redevances"],
+    sources: ["Norvège - Government Pension Fund Global", "Ressources Naturelles Canada - Redevances"],
   },
   {
     id: "capital-controls",
@@ -817,7 +817,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Les contrôles des capitaux sont des mesures réglementaires qui restreignent la libre circulation des capitaux à travers les frontières. Formes : taxes sur les transferts sortants, plafonds de transfert, obligation de déclaration, restrictions aux investissements étrangers dans certains secteurs. Ils visent à : (1) réduire la volatilité financière, (2) limiter la fuite des capitaux, (3) préserver l'assiette fiscale nationale, (4) maintenir l'autonomie de la politique monétaire.",
     category: "taxation",
     seeAlso: ["capital-flight", "tax-haven", "exit-tax"],
-    sources: ["FMI — Capital Controls Framework", "Islande — Contrôles des capitaux post-2008"],
+    sources: ["FMI - Capital Controls Framework", "Islande - Contrôles des capitaux post-2008"],
   },
 
   // ═══════════════════ COMPRENDRE LES MODÈLES ÉCONOMIQUES ═══════════════════
@@ -827,10 +827,10 @@ export const GLOSSARY: GlossaryTerm[] = [
     id: "capitalism",
     term: "Capitalisme",
     shortDef: "Système économique où les moyens de production (usines, entreprises, terres) sont majoritairement détenus par des acteurs privés qui visent le profit.",
-    fullDef: "Le capitalisme est un système économique caractérisé par la propriété privée des moyens de production, la recherche du profit comme moteur principal, la concurrence sur les marchés, et le travail salarié. Il n'existe pas UN capitalisme — il y a un spectre allant du capitalisme sauvage (dérégulé, faible protection sociale) au capitalisme régulé (modèle nordique, social-démocratie). Le capitalisme a permis une croissance matérielle sans précédent mais a aussi produit des crises cycliques, des inégalités extrêmes et des dégradations écologiques.",
+    fullDef: "Le capitalisme est un système économique caractérisé par la propriété privée des moyens de production, la recherche du profit comme moteur principal, la concurrence sur les marchés, et le travail salarié. Il n'existe pas UN capitalisme - il y a un spectre allant du capitalisme sauvage (dérégulé, faible protection sociale) au capitalisme régulé (modèle nordique, social-démocratie). Le capitalisme a permis une croissance matérielle sans précédent mais a aussi produit des crises cycliques, des inégalités extrêmes et des dégradations écologiques.",
     category: "economics",
     seeAlso: ["communism", "market-socialism", "democratic-planning", "social-democracy"],
-    sources: ["Thomas Piketty — Capital et Idéologie (2019)", "Karl Polanyi — La Grande Transformation (1944)", "Ha-Joon Chang — 23 Things They Don't Tell You About Capitalism (2010)"],
+    sources: ["Thomas Piketty - Capital et Idéologie (2019)", "Karl Polanyi - La Grande Transformation (1944)", "Ha-Joon Chang - 23 Things They Don't Tell You About Capitalism (2010)"],
   },
   {
     id: "social-democracy",
@@ -839,7 +839,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La social-démocratie est un système qui conserve l'économie de marché capitaliste mais la régule fortement par l'État-providence : impôts progressifs, services publics universels (santé, éducation, garderies), protections sociales (assurance-emploi, retraites), négociations collectives entre syndicats et patronat, et régulation des marchés. Les pays nordiques (Norvège, Suède, Danemark, Finlande) sont les exemples classiques. Ce n'est PAS du socialisme (les moyens de production restent privés).",
     category: "communism",
     seeAlso: ["capitalism", "communism", "market-socialism", "nordic-model"],
-    sources: ["Esping-Andersen — The Three Worlds of Welfare Capitalism (1990)", "OCDE — Panorama des indicateurs sociaux"],
+    sources: ["Esping-Andersen - The Three Worlds of Welfare Capitalism (1990)", "OCDE - Panorama des indicateurs sociaux"],
   },
   {
     id: "red-scare",
@@ -848,7 +848,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La Peur rouge (Red Scare) désigne deux périodes de panique anticommuniste aux États-Unis : 1917-1920 (après la Révolution russe) et 1947-1957 (McCarthysme). Ces campagnes ont : (1) criminalisé les idées socialistes/communistes, (2) purgé les syndicats, universités et Hollywood de toute personne suspectée de sympathies de gauche, (3) créé une association durable dans l'imaginaire collectif entre communisme = menace, tyrannie, violence. Cette propagande a été exportée dans tout le bloc occidental via les médias, le cinéma et l'éducation, créant un biais qui persiste aujourd'hui.",
     category: "communism",
     seeAlso: ["communism", "capitalism", "social-democracy"],
-    sources: ["Ellen Schrecker — Many Are the Crimes: McCarthyism in America (1998)", "Cold War propaganda declassification archives"],
+    sources: ["Ellen Schrecker - Many Are the Crimes: McCarthyism in America (1998)", "Cold War propaganda declassification archives"],
   },
   {
     id: "democratic-planning",
@@ -857,7 +857,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La planification démocratique (ou planification participative) est un modèle de coordination économique qui remplace le marché (capitalisme) ET la planification bureaucratique centralisée (modèle soviétique). Les citoyens participent directement aux décisions de production à travers des assemblées locales, des conseils de secteur et une négociation itérative. Ce modèle a été théorisé par Pat Devine, Michael Albert et Robin Hahnel (Parecon). Des éléments de planification démocratique existent dans les budgets participatifs (Porto Alegre), les conseils de politique alimentaire, et la planification indicative.",
     category: "communism",
     seeAlso: ["communism", "market-socialism", "participatory-economics", "participatory-budget"],
-    sources: ["Robin Hahnel — Democratic Economic Planning (2021)", "Pat Devine — Democracy and Economic Planning (1988)", "Michael Albert — Parecon: Life After Capitalism (2003)"],
+    sources: ["Robin Hahnel - Democratic Economic Planning (2021)", "Pat Devine - Democracy and Economic Planning (1988)", "Michael Albert - Parecon: Life After Capitalism (2003)"],
   },
   {
     id: "market-socialism",
@@ -866,25 +866,25 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le socialisme de marché est un modèle économique où les moyens de production sont socialisés (coopératives de travailleurs, propriété publique locale) mais où la coordination économique se fait par le marché (prix, concurrence) plutôt que par un plan central. Les coopératives se font concurrence sur le marché, mais sans capitalistes privés qui extraient la plus-value. Ce modèle combine l'efficacité informationnelle du marché avec la démocratie au travail. John Roemer et David Schweickart en sont les théoriciens contemporains.",
     category: "communism",
     seeAlso: ["worker-cooperative", "communism", "democratic-planning", "social-democracy"],
-    sources: ["John Roemer — A Future for Socialism (1994)", "David Schweickart — After Capitalism (2002)"],
+    sources: ["John Roemer - A Future for Socialism (1994)", "David Schweickart - After Capitalism (2002)"],
   },
   {
     id: "nordic-model",
     term: "Modèle nordique (capitalisme négocié)",
     shortDef: "Variante du capitalisme combinant économie de marché avec syndicats forts, négociations collectives et filet social universel. Ni socialiste ni communiste.",
-    fullDef: "Le modèle nordique (pays scandinaves) combine : (1) une économie de marché capitaliste, (2) des syndicats très puissants (70-90% de syndicalisation), (3) des négociations collectives centralisées (salaires, conditions de travail), (4) un État-providence universel généreux, (5) une forte imposition progressive. Ce modèle est parfois appelé 'flexicurité' car il combine flexibilité du marché du travail et sécurité sociale. Important : ce n'est PAS du socialisme — les entreprises restent privées et la recherche du profit est le moteur principal.",
+    fullDef: "Le modèle nordique (pays scandinaves) combine : (1) une économie de marché capitaliste, (2) des syndicats très puissants (70-90% de syndicalisation), (3) des négociations collectives centralisées (salaires, conditions de travail), (4) un État-providence universel généreux, (5) une forte imposition progressive. Ce modèle est parfois appelé 'flexicurité' car il combine flexibilité du marché du travail et sécurité sociale. Important : ce n'est PAS du socialisme - les entreprises restent privées et la recherche du profit est le moteur principal.",
     category: "communism",
     seeAlso: ["social-democracy", "capitalism", "worker-cooperative"],
-    sources: ["Esping-Andersen — The Three Worlds of Welfare Capitalism (1990)", "OCDE — Employment Outlook"],
+    sources: ["Esping-Andersen - The Three Worlds of Welfare Capitalism (1990)", "OCDE - Employment Outlook"],
   },
   {
     id: "ideology",
     term: "Idéologie économique",
-    shortDef: "Ensemble de croyances partagées sur la façon dont l'économie devrait fonctionner. Toute position économique est idéologique — même s'en réclamer neutre.",
+    shortDef: "Ensemble de croyances partagées sur la façon dont l'économie devrait fonctionner. Toute position économique est idéologique - même s'en réclamer neutre.",
     fullDef: "Une idéologie économique est un système de croyances qui explique et justifie un ordre économique particulier. Le capitalisme est une idéologie, tout comme le socialisme ou le communisme. La prétention que 'le marché est apolitique' ou 'naturel' est elle-même une position idéologique. L'économiste Joan Robinson disait : la fonction de l'idéologie est de faire paraître naturel et inévitable ce qui est en réalité historique et modifiable. Comprendre ses propres biais idéologiques est une composante essentielle de la littératie économique.",
     category: "economics",
     seeAlso: ["capitalism", "communism", "red-scare", "trickle-down"],
-    sources: ["Thomas Piketty — Capital et Idéologie (2019)", "Joan Robinson — Economic Philosophy (1962)", "Karl Marx — L'Idéologie allemande (1846)"],
+    sources: ["Thomas Piketty - Capital et Idéologie (2019)", "Joan Robinson - Economic Philosophy (1962)", "Karl Marx - L'Idéologie allemande (1846)"],
   },
   {
     id: "trickle-down",
@@ -893,7 +893,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La théorie du ruissellement (trickle-down economics) postule que les réductions d'impôts pour les entreprises et les plus riches stimulent l'investissement, créent des emplois et profitent à toute la société. Cette théorie a été testée empiriquement depuis les années 1980 (Reaganomics, Thatcherisme, réformes fiscales canadiennes). Les données montrent qu'elle ne fonctionne pas : les baisses d'impôt pour les riches augmentent les inégalités sans accélérer la croissance. Le FMI, l'OCDE et de nombreuses études académiques ont documenté cet échec.",
     category: "taxation",
     seeAlso: ["capitalism", "ideology", "neoliberalism", "top-one-pct"],
-    sources: ["FMI — Causes and Consequences of Income Inequality (2015)", "OCDE — In It Together: Why Less Inequality Benefits All (2015)", "David Hope & Julian Limberg — The Economic Consequences of Major Tax Cuts for the Rich (2020)"],
+    sources: ["FMI - Causes and Consequences of Income Inequality (2015)", "OCDE - In It Together: Why Less Inequality Benefits All (2015)", "David Hope & Julian Limberg - The Economic Consequences of Major Tax Cuts for the Rich (2020)"],
   },
   {
     id: "neoliberalism",
@@ -902,7 +902,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le néolibéralisme est une doctrine économique et politique qui a émergé dans les années 1970 (Friedman, Hayek, École de Chicago) et qui prône : (1) la réduction du rôle de l'État, (2) les privatisations, (3) la dérégulation des marchés, (4) la libéralisation du commerce, (5) l'austérité budgétaire. Appliqué à partir des années 1980 (Reagan, Thatcher, accords de libre-échange), le néolibéralisme a coïncidé avec une explosion des inégalités, une stagnation des salaires réels et une instabilité financière accrue dans la plupart des pays de l'OCDE.",
     category: "economics",
     seeAlso: ["capitalism", "trickle-down", "ideology", "privatization"],
-    sources: ["Naomi Klein — The Shock Doctrine (2007)", "David Harvey — A Brief History of Neoliberalism (2005)", "Philip Mirowski — Never Let a Serious Crisis Go to Waste (2013)"],
+    sources: ["Naomi Klein - The Shock Doctrine (2007)", "David Harvey - A Brief History of Neoliberalism (2005)", "Philip Mirowski - Never Let a Serious Crisis Go to Waste (2013)"],
   },
   {
     id: "participatory-economics",
@@ -911,7 +911,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "L'économie participative (Participatory Economics, Parecon) est un modèle économique alternatif au capitalisme et au socialisme centralisé, développé par Michael Albert et Robin Hahnel. Ses piliers : (1) conseils de travailleurs et de consommateurs pour la prise de décision, (2) rémunération selon l'effort et le sacrifice (pas selon la propriété ou la chance), (3) rotation des tâches pour éviter la division du travail aliénante, (4) planification participative décentralisée plutôt que marché ou plan central.",
     category: "communism",
     seeAlso: ["democratic-planning", "market-socialism", "worker-cooperative"],
-    sources: ["Michael Albert — Parecon: Life After Capitalism (2003)", "Robin Hahnel — Democratic Economic Planning (2021)"],
+    sources: ["Michael Albert - Parecon: Life After Capitalism (2003)", "Robin Hahnel - Democratic Economic Planning (2021)"],
   },
   {
     id: "privatization",
@@ -920,7 +920,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La privatisation consiste à transférer des actifs ou services publics au secteur privé. Vagues de privatisations : années 1980-1990 au Royaume-Uni (Thatcher), Europe de l'Est post-communiste, Amérique latine. Justification théorique : le privé serait plus efficace que le public. Les données empiriques montrent des résultats mitigés : les gains d'efficacité viennent souvent de suppressions d'emplois et de dégradation des conditions de travail, pas d'une meilleure gestion. Les monopoles naturels privatisés (eau, énergie, rail) créent des rentes privées aux dépens des usagers.",
     category: "economics",
     seeAlso: ["neoliberalism", "nationalization", "public-ownership", "commons"],
-    sources: ["World Inequality Lab — Public vs Private Ownership (2025)", "MDPI — Nationalisation Challenges (2025)", "Public Services International"],
+    sources: ["World Inequality Lab - Public vs Private Ownership (2025)", "MDPI - Nationalisation Challenges (2025)", "Public Services International"],
   },
 
   // ═══════════════════ JUSTICE, IDENTITÉ & DÉCOLONISATION ═══════════════════
@@ -928,10 +928,10 @@ export const GLOSSARY: GlossaryTerm[] = [
     id: "de-souche",
     term: "'De souche' (mythe)",
     shortDef: "Expression raciste du 19e siècle utilisée pour distinguer les 'vrais' Québécois blancs des immigrants, fondée sur l'idée de 'sang' et de 'race'.",
-    fullDef: "L'expression 'Québécois de souche' est une construction raciste du 19e-20e siècle. 'Souche' fait référence au 'sang', à une filiation raciale imaginaire, excluant de l'identité québécoise toute personne non-blanche. Tous les humains du Québec — à l'exception des 11 nations autochtones présentes depuis 10 000+ ans — sont issus de l'immigration. La seule différence est la date d'arrivée : 400 ans (français), 250 ans (britanniques), 50 ans (haïtienne, vietnamienne, italienne), 5 ans.",
+    fullDef: "L'expression 'Québécois de souche' est une construction raciste du 19e-20e siècle. 'Souche' fait référence au 'sang', à une filiation raciale imaginaire, excluant de l'identité québécoise toute personne non-blanche. Tous les humains du Québec - à l'exception des 11 nations autochtones présentes depuis 10 000+ ans - sont issus de l'immigration. La seule différence est la date d'arrivée : 400 ans (français), 250 ans (britanniques), 50 ans (haïtienne, vietnamienne, italienne), 5 ans.",
     category: "immigration",
     seeAlso: ["nobody-is-illegal", "colonialism", "linguistic-rights"],
-    sources: ["CBC — Ethnic nationalism in Quebec", "Charte québécoise des droits et libertés", "TRC/CVR — Commission de vérité et réconciliation"],
+    sources: ["CBC - Ethnic nationalism in Quebec", "Charte québécoise des droits et libertés", "TRC/CVR - Commission de vérité et réconciliation"],
   },
   {
     id: "nobody-is-illegal",
@@ -940,7 +940,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le mouvement No One Is Illegal (NOII), fondé dans les années 1990 en Allemagne, affirme que la criminalisation des personnes migrantes est une construction coloniale injuste. Sur les terres volées aux peuples autochtones, aucun État colonial n'a la légitimité morale de déclarer qui que ce soit 'illégal'. Le slogan 'No One Is Illegal on Stolen Land' lie la justice migratoire à la souveraineté autochtone et à la décolonisation.",
     category: "immigration",
     seeAlso: ["de-souche", "colonialism", "immigration-myths"],
-    sources: ["No One Is Illegal — réseau international", "DNUDPA / UNDRIP", "Mouvement Idle No More"],
+    sources: ["No One Is Illegal - réseau international", "DNUDPA / UNDRIP", "Mouvement Idle No More"],
   },
   {
     id: "restorative-justice",
@@ -949,16 +949,16 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La justice réparatrice (restorative justice) est une approche alternative à la justice punitive. Au lieu de demander 'quelle loi a été enfreinte et quelle punition mérite le coupable?', elle demande 'qui a été blessé et comment réparer le tort?' Elle implique des cercles de dialogue entre la personne qui a causé le tort, la victime, et la communauté. Les données montrent une réduction de la récidive de 30% et une satisfaction des victimes plus élevée que la justice punitive.",
     category: "communism",
     seeAlso: ["alternatives-to-police", "housing-first", "decriminalization"],
-    sources: ["John Howard Society", "Ministère de la Justice Canada — Justice réparatrice"],
+    sources: ["John Howard Society", "Ministère de la Justice Canada - Justice réparatrice"],
   },
   {
     id: "alternatives-to-police",
     term: "Alternatives à la police",
     shortDef: "Modèles de réponse aux crises (santé mentale, itinérance, conflits) par des équipes civiles spécialisées plutôt que par des policiers armés.",
-    fullDef: "Les alternatives à la police (CAHOOTS, HEART, STAR) sont des programmes qui redirigent les appels d'urgence non-violents vers des équipes civiles spécialisées : travailleurs sociaux, infirmiers psychiatriques, médiateurs communautaires. Le modèle CAHOOTS (Eugene, Oregon, depuis 1989) répond à ~17% des appels 911 avec des intervenants civils — pour une fraction du coût policier. Résultats documentés : réduction des arrestations, des hospitalisations forcées et des coûts.",
+    fullDef: "Les alternatives à la police (CAHOOTS, HEART, STAR) sont des programmes qui redirigent les appels d'urgence non-violents vers des équipes civiles spécialisées : travailleurs sociaux, infirmiers psychiatriques, médiateurs communautaires. Le modèle CAHOOTS (Eugene, Oregon, depuis 1989) répond à ~17% des appels 911 avec des intervenants civils - pour une fraction du coût policier. Résultats documentés : réduction des arrestations, des hospitalisations forcées et des coûts.",
     category: "communism",
     seeAlso: ["restorative-justice", "poverty-line", "housing-first"],
-    sources: ["NBER 2025 — Durham HEART evaluation", "CAHOOTS Eugene Oregon", "Frontiers in Psychology — CBHCR workforce proposal"],
+    sources: ["NBER 2025 - Durham HEART evaluation", "CAHOOTS Eugene Oregon", "Frontiers in Psychology - CBHCR workforce proposal"],
   },
   {
     id: "housing-first",
@@ -967,7 +967,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Housing First est une approche de lutte contre l'itinérance développée par Sam Tsemberis (Pathways to Housing, New York, 1992). Le principe : le logement est un droit humain fondamental, pas une récompense à mériter. On fournit un logement permanent d'abord, PUIS on offre des services de soutien (santé mentale, dépendances) sur une base volontaire. Les données montrent 85% de rétention en logement après 2 ans, contre 35% pour les approches traditionnelles. C'est aussi moins cher que laisser les gens dans la rue (urgences, prisons, refuges).",
     category: "publicServices",
     seeAlso: ["social-housing", "poverty-line", "ubi"],
-    sources: ["Tsemberis — Housing First (2010)", "At Home/Chez Soi — Projet pancanadien de recherche"],
+    sources: ["Tsemberis - Housing First (2010)", "At Home/Chez Soi - Projet pancanadien de recherche"],
   },
   {
     id: "drug-decriminalization",
@@ -976,7 +976,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La décriminalisation des drogues signifie que la possession de petites quantités pour usage personnel n'est plus un crime. Ce n'est PAS la légalisation (le trafic reste illégal). Le Portugal (depuis 2001) est le modèle phare : décriminalisation de toutes les drogues + investissement massif en traitement. Résultats : overdoses mortelles ÷ 4, nouveaux cas de VIH ÷ 5, consommation chez les jeunes en baisse. L'Oregon (2021-2024) a montré que le fentanyl (confondeur externe) masque l'effet de la décriminalisation sur les overdoses.",
     category: "publicServices",
     seeAlso: ["alternatives-to-police", "restorative-justice"],
-    sources: ["Portugal — European Monitoring Centre for Drugs and Drug Addiction", "JAMA — Oregon Measure 110 evaluation (2024)", "Transform Drug Policy Foundation"],
+    sources: ["Portugal - European Monitoring Centre for Drugs and Drug Addiction", "JAMA - Oregon Measure 110 evaluation (2024)", "Transform Drug Policy Foundation"],
   },
   {
     id: "sex-work-decrim",
@@ -985,7 +985,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La décriminalisation du travail du sexe (à ne pas confondre avec la légalisation/réglementation) retire les lois pénales qui criminalisent les travailleurs·euses et les clients, et traite le travail du sexe comme un travail. Le modèle néo-zélandais (Prostitution Reform Act 2003) est considéré comme le gold standard mondial. Résultats documentés : meilleure santé et sécurité des TDS, capacité à signaler les violence à la police sans peur d'être arrêté, relation de confiance avec les services de santé, pas d'augmentation du nombre de TDS.",
     category: "labor",
     seeAlso: ["alternatives-to-police", "restorative-justice", "minimum-wage"],
-    sources: ["NZ Prostitution Reform Act 2003", "OMS — Sex Work Implementation Tool", "Amnesty International — Policy on Sex Work"],
+    sources: ["NZ Prostitution Reform Act 2003", "OMS - Sex Work Implementation Tool", "Amnesty International - Policy on Sex Work"],
   },
   {
     id: "linguistic-imperialism",
@@ -994,7 +994,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "L'impérialisme linguistique désigne la domination d'une langue sur d'autres à travers des rapports de pouvoir coloniaux, économiques et culturels. Exemples : l'anglais imposé par la colonisation britannique puis l'hégémonie américaine, le français imposé par la colonisation française et canadienne aux peuples autochtones via les pensionnats. L'impérialisme linguistique cause la disparition de langues : 70+ langues autochtones au Canada sont menacées, et 2021 a marqué la première baisse enregistrée du nombre de locuteurs.",
     category: "immigration",
     seeAlso: ["linguistic-rights", "de-souche", "indigenous-language-revitalization"],
-    sources: ["Robert Phillipson — Linguistic Imperialism (1992)", "StatCan — Langues autochtones 2021"],
+    sources: ["Robert Phillipson - Linguistic Imperialism (1992)", "StatCan - Langues autochtones 2021"],
   },
   {
     id: "linguistic-rights",
@@ -1003,16 +1003,16 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Les droits linguistiques sont la protection juridique du droit de parler, apprendre et transmettre sa langue. Au Canada, ils sont protégés par la Charte (art. 16-23) pour le français et l'anglais, et par la Loi sur les langues autochtones (2019) et la DNUDPA pour les langues autochtones. Les droits linguistiques incluent : le droit à l'éducation dans sa langue, le droit aux services publics dans sa langue, et la protection contre la discrimination linguistique.",
     category: "immigration",
     seeAlso: ["linguistic-imperialism", "indigenous-language-revitalization", "de-souche"],
-    sources: ["Charte canadienne des droits et libertés — art. 16-23", "Loi sur les langues autochtones (2019)", "DNUDPA"],
+    sources: ["Charte canadienne des droits et libertés - art. 16-23", "Loi sur les langues autochtones (2019)", "DNUDPA"],
   },
   {
     id: "indigenous-language-revitalization",
     term: "Revitalisation des langues autochtones",
     shortDef: "Ensemble des efforts pour sauver et faire revivre les langues autochtones menacées d'extinction par le colonialisme et les pensionnats.",
-    fullDef: "La revitalisation des langues autochtones répond à l'urgence créée par le génocide culturel des pensionnats (reconnu par la CVR en 2015). 2021 : première baisse enregistrée des locuteurs (-4,3%). Stratégies : écoles d'immersion (modèle maori des Kohanga Reo, hawaïen des Punana Leo), programmes maître-apprenti, médias en langue autochtone (radio, télé, YouTube), reconnaissance officielle. Chaque langue qui disparaît emporte avec elle un système de connaissance irremplaçable — médecine, écologie, philosophie, parenté.",
+    fullDef: "La revitalisation des langues autochtones répond à l'urgence créée par le génocide culturel des pensionnats (reconnu par la CVR en 2015). 2021 : première baisse enregistrée des locuteurs (-4,3%). Stratégies : écoles d'immersion (modèle maori des Kohanga Reo, hawaïen des Punana Leo), programmes maître-apprenti, médias en langue autochtone (radio, télé, YouTube), reconnaissance officielle. Chaque langue qui disparaît emporte avec elle un système de connaissance irremplaçable - médecine, écologie, philosophie, parenté.",
     category: "immigration",
     seeAlso: ["linguistic-imperialism", "linguistic-rights", "colonialism"],
-    sources: ["CVR 2015 — rapport final", "StatCan — 2021 : première baisse des locuteurs de langues autochtones", "Kohanga Reo — modèle maori"],
+    sources: ["CVR 2015 - rapport final", "StatCan - 2021 : première baisse des locuteurs de langues autochtones", "Kohanga Reo - modèle maori"],
   },
 
   // ═══════════════════ MÉDIAS, JOURNALISME & DÉMOCRATIE ═══════════════════
@@ -1020,10 +1020,10 @@ export const GLOSSARY: GlossaryTerm[] = [
     id: "news-desert",
     term: "Désert médiatique (News Desert)",
     shortDef: "Communauté qui n'a plus aucun média local pour couvrir ses institutions, ses élections et sa vie civique.",
-    fullDef: "Un désert médiatique (news desert) est une communauté — ville, village, comté — qui ne dispose d'aucun journal local, station de radio ou média en ligne qui couvre ses affaires locales. Au Canada, plus de 300 communautés sont des déserts médiatiques (CCPA 2025). Depuis 2008, 470 journaux ont fermé et 15 000 journalistes ont perdu leur emploi. Les déserts médiatiques créent de la corruption : sans journaliste pour surveiller le conseil municipal, les élus sont moins redevables.",
+    fullDef: "Un désert médiatique (news desert) est une communauté - ville, village, comté - qui ne dispose d'aucun journal local, station de radio ou média en ligne qui couvre ses affaires locales. Au Canada, plus de 300 communautés sont des déserts médiatiques (CCPA 2025). Depuis 2008, 470 journaux ont fermé et 15 000 journalistes ont perdu leur emploi. Les déserts médiatiques créent de la corruption : sans journaliste pour surveiller le conseil municipal, les élus sont moins redevables.",
     category: "media",
     seeAlso: ["media-concentration", "media-literacy", "public-broadcasting"],
-    sources: ["CCPA — News Deprivation in Canadian Communities (2025)", "LSE — As Newspapers Close, Local Corruption Thrives (2024)"],
+    sources: ["CCPA - News Deprivation in Canadian Communities (2025)", "LSE - As Newspapers Close, Local Corruption Thrives (2024)"],
   },
   {
     id: "media-concentration",
@@ -1032,16 +1032,16 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La concentration médiatique désigne la propriété de multiples médias par un petit nombre d'entreprises. Au Canada : Postmedia contrôle 50%+ des quotidiens, Bell Média domine la télévision privée, Rogers contrôle le câble, Quebecor domine le marché francophone. Cette concentration réduit la diversité des voix journalistiques, homogénéise le contenu (contenu 'Postmedia' identique dans tous les journaux), et crée des conflits d'intérêts entre journalisme et intérêts commerciaux des propriétaires.",
     category: "media",
     seeAlso: ["news-desert", "cross-media-ownership", "antitrust"],
-    sources: ["GMICP — Media and Internet Concentration in Canada 1984-2022"],
+    sources: ["GMICP - Media and Internet Concentration in Canada 1984-2022"],
   },
   {
     id: "public-broadcasting",
     term: "Média public (Radio-Canada/CBC)",
     shortDef: "Diffuseur public financé par l'État mais indépendant éditorialement, avec un mandat de service public d'information.",
-    fullDef: "Un diffuseur public (public broadcaster) est un média financé par des fonds publics mais protégé de l'ingérence gouvernementale par une loi garantissant son indépendance éditoriale. Radio-Canada/CBC reçoit ~1,2 G$/an (l'un des financements publics les plus bas de l'OCDE par habitant — 33$/habitant vs 120$ pour la BBC). Contrairement aux médias privés, un diffuseur public n'a pas d'actionnaires à satisfaire et peut investir dans le journalisme d'enquête, la couverture régionale et les contenus culturels non rentables.",
+    fullDef: "Un diffuseur public (public broadcaster) est un média financé par des fonds publics mais protégé de l'ingérence gouvernementale par une loi garantissant son indépendance éditoriale. Radio-Canada/CBC reçoit ~1,2 G$/an (l'un des financements publics les plus bas de l'OCDE par habitant - 33$/habitant vs 120$ pour la BBC). Contrairement aux médias privés, un diffuseur public n'a pas d'actionnaires à satisfaire et peut investir dans le journalisme d'enquête, la couverture régionale et les contenus culturels non rentables.",
     category: "media",
     seeAlso: ["news-desert", "media-concentration"],
-    sources: ["BBC — Royal Charter", "OCDE — Financement des médias publics"],
+    sources: ["BBC - Royal Charter", "OCDE - Financement des médias publics"],
   },
   {
     id: "cross-media-ownership",
@@ -1050,7 +1050,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La propriété croisée (cross-media ownership) se produit quand une entreprise contrôle plusieurs types de médias dans une même région : journaux, télévision, radio, Internet. Au Canada, Bell possède à la fois CTV (télé), des stations de radio, et est un fournisseur Internet. Quebecor possède TVA, le Journal de Montréal, Videotron (Internet). Cela crée un conflit d'intérêts structurel : un fournisseur Internet a intérêt à affaiblir la neutralité du net, et ses journaux ne couvriront pas cette question de façon critique.",
     category: "media",
     seeAlso: ["media-concentration", "news-desert", "net-neutrality"],
-    sources: ["GMICP — Media and Internet Concentration in Canada"],
+    sources: ["GMICP - Media and Internet Concentration in Canada"],
   },
   {
     id: "media-literacy",
@@ -1059,7 +1059,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "L'éducation aux médias (media literacy) est l'ensemble des compétences qui permettent de : (1) identifier la source et la fiabilité d'une information, (2) distinguer fait, opinion et publicité déguisée, (3) comprendre les biais médiatiques et algorithmiques, (4) vérifier les faits. La Finlande (pays #1 en résistance à la désinformation) l'enseigne dès le primaire. Au Canada, ce n'est pas obligatoire dans la plupart des provinces.",
     category: "media",
     seeAlso: ["news-desert", "misinformation"],
-    sources: ["Finlande — Media Literacy Curriculum (K-12)", "UNESCO — Media and Information Literacy"],
+    sources: ["Finlande - Media Literacy Curriculum (K-12)", "UNESCO - Media and Information Literacy"],
   },
   {
     id: "misinformation",
@@ -1068,16 +1068,16 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La mésinformation est une information fausse partagée sans intention de nuire (ex: un article daté republié sans vérification). La désinformation est une information fausse créée et diffusée intentionnellement pour tromper (ex: propagande, théories du complot). 80% des Canadiens voient de l'information suspecte au moins mensuellement (StatCan 2025). 55% pensent que les journalistes trompent délibérément (Edelman 2024).",
     category: "media",
     seeAlso: ["media-literacy", "news-desert", "public-broadcasting"],
-    sources: ["StatCan — Shifting Perceptions of Misinformation (2025)", "Edelman Trust Barometer Canada (2024)"],
+    sources: ["StatCan - Shifting Perceptions of Misinformation (2025)", "Edelman Trust Barometer Canada (2024)"],
   },
   {
     id: "journalism-cooperative",
     term: "Coopérative journalistique",
     shortDef: "Média détenu et gouverné démocratiquement par ses journalistes et/ou lecteurs, plutôt que par des actionnaires externes.",
-    fullDef: "Une coopérative journalistique est un média dont la propriété est collective : soit par les journalistes eux-mêmes (coop de travail), soit par les lecteurs (coop de consommation), soit les deux (coop de solidarité). Exemples : CN2i (Coopérative nationale de l'information indépendante — 6 quotidiens au Québec), The Rover (Montréal, investigation), Mediapart (France, 220 000 abonnés). Ce modèle libère le journalisme de la pression des actionnaires et des conflits d'intérêts publicitaires.",
+    fullDef: "Une coopérative journalistique est un média dont la propriété est collective : soit par les journalistes eux-mêmes (coop de travail), soit par les lecteurs (coop de consommation), soit les deux (coop de solidarité). Exemples : CN2i (Coopérative nationale de l'information indépendante - 6 quotidiens au Québec), The Rover (Montréal, investigation), Mediapart (France, 220 000 abonnés). Ce modèle libère le journalisme de la pression des actionnaires et des conflits d'intérêts publicitaires.",
     category: "media",
     seeAlso: ["worker-cooperative", "media-concentration", "news-desert"],
-    sources: ["CN2i — Coopérative nationale de l'information", "Mediapart — modèle économique (2018)"],
+    sources: ["CN2i - Coopérative nationale de l'information", "Mediapart - modèle économique (2018)"],
   },
   {
     id: "gafam-revenue",
@@ -1086,7 +1086,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Google et Meta (Facebook) contrôlent environ 80% des revenus publicitaires numériques au Canada (~12,4 G$/an). Ils utilisent le contenu journalistique gratuitement sur leurs plateformes tout en aspirant les revenus publicitaires qui finançaient historiquement les salles de rédaction. L'Australie (News Media Bargaining Code 2021) a forcé Google et Meta à négocier des compensations. Au Canada, la Loi C-18 a poussé Google à contribuer 100 M$/an, mais Meta a bloqué les nouvelles au Canada plutôt que de payer.",
     category: "media",
     seeAlso: ["media-concentration", "news-desert"],
-    sources: ["Loi C-18 — Online News Act", "Australie — News Media Bargaining Code (2021)"],
+    sources: ["Loi C-18 - Online News Act", "Australie - News Media Bargaining Code (2021)"],
   },
 
 
@@ -1098,43 +1098,43 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La dépolitisation est une stratégie de contrôle social qui consiste à retirer du débat démocratique les questions qui devraient y être centrales : qui possède quoi, qui décide pour qui, comment sont réparties les ressources. Les mécanismes incluent : le cadrage individualisant (la pauvreté = échec personnel), le discours TINA (There Is No Alternative), la technocratisation (transformer des choix politiques en questions techniques), et la philanthropie (présenter la charité comme solution aux problèmes créés par le capitalisme).",
     category: "economics",
     seeAlso: ["trickle-down", "capitalism", "media-concentration"],
-    sources: ["Palgrave Communications — Exclusion of the People in Neoliberalism", "Giridharadas — Winners Take All"],
+    sources: ["Palgrave Communications - Exclusion of the People in Neoliberalism", "Giridharadas - Winners Take All"],
   },
   {
     id: "philanthrocapitalism",
     term: "Philanthrocapitalisme",
     shortDef: "Application des méthodes du capitalisme au secteur philanthropique. Les milliardaires décident des priorités sociales sans mandat démocratique.",
-    fullDef: "Le philanthrocapitalisme, terme popularisé par Matthew Bishop (2008), désigne l'application de logiques de marché au secteur caritatif : venture philanthropy, impact investing, social bonds. Ses critiques (Giridharadas, McGoey, Reich) soulignent que : (1) les milliardaires utilisent la philanthropie pour légitimer leur richesse tout en bloquant les réformes fiscales, (2) les fondations contournent la démocratie — Bill Gates a plus d'influence sur la santé mondiale que l'OMS, (3) les dons en actions évitent totalement l'impôt sur le gain en capital, faisant de la philanthropie un abri fiscal massif.",
+    fullDef: "Le philanthrocapitalisme, terme popularisé par Matthew Bishop (2008), désigne l'application de logiques de marché au secteur caritatif : venture philanthropy, impact investing, social bonds. Ses critiques (Giridharadas, McGoey, Reich) soulignent que : (1) les milliardaires utilisent la philanthropie pour légitimer leur richesse tout en bloquant les réformes fiscales, (2) les fondations contournent la démocratie - Bill Gates a plus d'influence sur la santé mondiale que l'OMS, (3) les dons en actions évitent totalement l'impôt sur le gain en capital, faisant de la philanthropie un abri fiscal massif.",
     category: "economics",
     seeAlso: ["depoliticization", "tax-haven", "inequality"],
-    sources: ["Giridharadas — Winners Take All (2018)", "McGoey — No Such Thing as a Free Gift (2015)", "Reich — Just Giving (2018)"],
+    sources: ["Giridharadas - Winners Take All (2018)", "McGoey - No Such Thing as a Free Gift (2015)", "Reich - Just Giving (2018)"],
   },
   {
     id: "charity-industrial-complex",
     term: "Complexe caritatif-industriel",
     shortDef: "Système où la charité institutionnalisée remplace les services publics, créant une dépendance structurelle qui bénéficie aux élites économiques et politiques.",
-    fullDef: "Le complexe caritatif-industriel désigne l'écosystème d'organismes caritatifs, fondations, banques alimentaires et OBNL qui forment un filet social parallèle — sous-financé, non-démocratique, et structurellement dépendant des inégalités qu'il prétend combattre. Caractéristiques : (1) les CEO gagnent 150 000$+ par an, (2) 26% en moyenne part en frais admin/collecte, (3) le secteur dépend de la pauvreté pour exister — éliminer la pauvreté éliminerait leurs emplois, (4) les corporations siègent aux CA et bloquent les réformes structurelles.",
+    fullDef: "Le complexe caritatif-industriel désigne l'écosystème d'organismes caritatifs, fondations, banques alimentaires et OBNL qui forment un filet social parallèle - sous-financé, non-démocratique, et structurellement dépendant des inégalités qu'il prétend combattre. Caractéristiques : (1) les CEO gagnent 150 000$+ par an, (2) 26% en moyenne part en frais admin/collecte, (3) le secteur dépend de la pauvreté pour exister - éliminer la pauvreté éliminerait leurs emplois, (4) les corporations siègent aux CA et bloquent les réformes structurelles.",
     category: "economics",
     seeAlso: ["depoliticization", "philanthrocapitalism", "food-banks"],
-    sources: ["SAGE — Corporate Domination of Food Banks (2022)", "Riches — Food Banks and the Welfare Crisis (2002)"],
+    sources: ["SAGE - Corporate Domination of Food Banks (2022)", "Riches - Food Banks and the Welfare Crisis (2002)"],
   },
   {
     id: "food-banks",
-    term: "Banques alimentaires — institutionnalisation",
+    term: "Banques alimentaires - institutionnalisation",
     shortDef: "Créées comme solution temporaire en 1981, les banques alimentaires sont devenues des institutions permanentes qui normalisent la pauvreté et déresponsabilisent l'État.",
-    fullDef: "Les banques alimentaires canadiennes existent depuis 1981. En 2024, elles enregistrent 2 millions de visites par mois (+82% depuis 2019). Elles sont devenues des piliers institutionnalisés de l'économie néolibérale : (1) elles permettent aux gouvernements de ne pas agir sur les causes structurelles, (2) 62% ont des sponsors corporatifs majeurs qui font du branding sur la pauvreté, (3) elles créent une main-d'œuvre bénévole qui masque l'absence de services publics. La sécurité alimentaire est un DROIT — pas une faveur caritative.",
+    fullDef: "Les banques alimentaires canadiennes existent depuis 1981. En 2024, elles enregistrent 2 millions de visites par mois (+82% depuis 2019). Elles sont devenues des piliers institutionnalisés de l'économie néolibérale : (1) elles permettent aux gouvernements de ne pas agir sur les causes structurelles, (2) 62% ont des sponsors corporatifs majeurs qui font du branding sur la pauvreté, (3) elles créent une main-d'œuvre bénévole qui masque l'absence de services publics. La sécurité alimentaire est un DROIT - pas une faveur caritative.",
     category: "publicServices",
     seeAlso: ["depoliticization", "charity-industrial-complex", "poverty-line"],
-    sources: ["Banques alimentaires Canada — Bilan-Faim 2024", "Riches — Food Banks and the Welfare Crisis (2002)"],
+    sources: ["Banques alimentaires Canada - Bilan-Faim 2024", "Riches - Food Banks and the Welfare Crisis (2002)"],
   },
   {
     id: "tina",
     term: "TINA (There Is No Alternative)",
     shortDef: "Slogan de Margaret Thatcher (années 1980) devenu le pilier discursif du néolibéralisme : présenter le capitalisme de marché comme la seule option possible.",
-    fullDef: "TINA (There Is No Alternative) est le cadre discursif le plus puissant du néolibéralisme. Popularisé par Margaret Thatcher, il affirme que le capitalisme de marché, la dérégulation, l'austérité et la privatisation sont des fatalités naturelles — pas des choix politiques. Ce discours rend la contestation littéralement impensable : pourquoi débattre de ce qui est inévitable ? Or, des alternatives existent et fonctionnent : pays nordiques, coopératives (Mondragon), planification démocratique, budgets participatifs. TINA est un MENSONGE politique, pas une vérité économique.",
+    fullDef: "TINA (There Is No Alternative) est le cadre discursif le plus puissant du néolibéralisme. Popularisé par Margaret Thatcher, il affirme que le capitalisme de marché, la dérégulation, l'austérité et la privatisation sont des fatalités naturelles - pas des choix politiques. Ce discours rend la contestation littéralement impensable : pourquoi débattre de ce qui est inévitable ? Or, des alternatives existent et fonctionnent : pays nordiques, coopératives (Mondragon), planification démocratique, budgets participatifs. TINA est un MENSONGE politique, pas une vérité économique.",
     category: "economics",
     seeAlso: ["depoliticization", "capitalism", "market-socialism"],
-    sources: ["Palgrave Communications — Exclusion of the People (2017)", "Fisher — Capitalist Realism (2009)"],
+    sources: ["Palgrave Communications - Exclusion of the People (2017)", "Fisher - Capitalist Realism (2009)"],
   },
   {
     id: "individual-responsibility",
@@ -1143,7 +1143,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le cadrage par responsabilité individuelle est la technique de dépolitisation la plus répandue. 73% des reportages médiatiques sur la pauvreté utilisent ce cadrage contre 12% qui mentionnent des causes structurelles. Ce cadrage stigmatise les personnes pauvres, rend la pauvreté moralement méritée, et bloque toute politique redistributive.",
     category: "economics",
     seeAlso: ["depoliticization", "tina", "meritocracy"],
-    sources: ["SAGE — Media Framing of Poverty (2023)", "Ryan — The Myth of Meritocracy (2020)"],
+    sources: ["SAGE - Media Framing of Poverty (2023)", "Ryan - The Myth of Meritocracy (2020)"],
   },
   {
     id: "meritocracy",
@@ -1152,7 +1152,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "La méritocratie est un mythe fondateur du capitalisme : 'Si tu travailles fort, tu vas réussir.' En réalité, 60% des milliardaires ont hérité leur fortune (Piketty, 2022). Le code postal de naissance détermine plus la réussite scolaire que le QI. La méritocratie est un outil de LÉGITIMATION des inégalités : si les riches 'méritent' leur richesse, personne n'a le droit de la contester.",
     category: "economics",
     seeAlso: ["individual-responsibility", "inheritance-inequality", "depoliticization"],
-    sources: ["Piketty — Capital et idéologie (2019)", "Sandel — The Tyranny of Merit (2020)"],
+    sources: ["Piketty - Capital et idéologie (2019)", "Sandel - The Tyranny of Merit (2020)"],
   },
 
   // ═══════════════════ FONDEMENTS THÉORIQUES ═══════════════════
@@ -1160,37 +1160,37 @@ export const GLOSSARY: GlossaryTerm[] = [
     id: "labor-theory-of-value",
     term: "Théorie de la valeur-travail",
     shortDef: "Principe économique fondamental : seule la force de travail humaine crée de la valeur nouvelle. Le capital (machines, argent) ne fait que transmettre sa valeur existante.",
-    fullDef: "La théorie de la valeur-travail, développée par les économistes classiques (Adam Smith, David Ricardo) et approfondie par Karl Marx, établit que la valeur d'une marchandise est déterminée par la quantité de travail socialement nécessaire pour la produire. Le capital — machines, usines, argent — ne CRÉE pas de valeur nouvelle : il transmet sa propre valeur (amortissement) au produit. Seul le travail humain vivant ajoute de la valeur. C'est le fondement pour comprendre que le profit capitaliste provient de l'exploitation du travail (valeur créée par le travailleur > salaire versé = survaleur appropriée par le propriétaire du capital).",
+    fullDef: "La théorie de la valeur-travail, développée par les économistes classiques (Adam Smith, David Ricardo) et approfondie par Karl Marx, établit que la valeur d'une marchandise est déterminée par la quantité de travail socialement nécessaire pour la produire. Le capital - machines, usines, argent - ne CRÉE pas de valeur nouvelle : il transmet sa propre valeur (amortissement) au produit. Seul le travail humain vivant ajoute de la valeur. C'est le fondement pour comprendre que le profit capitaliste provient de l'exploitation du travail (valeur créée par le travailleur > salaire versé = survaleur appropriée par le propriétaire du capital).",
     category: "economics",
     seeAlso: ["capitalism", "labor-exploitation", "surplus-value"],
-    sources: ["Marx — Le Capital, Livre I (1867)", "Ricardo — On the Principles of Political Economy (1817)", "Smith — The Wealth of Nations (1776)"],
+    sources: ["Marx - Le Capital, Livre I (1867)", "Ricardo - On the Principles of Political Economy (1817)", "Smith - The Wealth of Nations (1776)"],
   },
   {
     id: "surplus-value",
     term: "Survaleur (plus-value)",
     shortDef: "Différence entre la valeur créée par le travail et le salaire versé. Cette survaleur est la source du profit capitaliste.",
-    fullDef: "La survaleur (ou plus-value) est le concept central de l'analyse marxiste du capitalisme. Un·e travailleur·euse produit en 4 heures la valeur équivalente à son salaire quotidien, mais travaille 8 heures. Les 4 heures supplémentaires produisent une valeur qui est appropriée gratuitement par l'employeur : c'est la survaleur. Elle est la source de TOUS les profits, dividendes, intérêts et rentes dans l'économie. Sans survaleur, le capitalisme n'existe pas — c'est mathématique, pas idéologique.",
+    fullDef: "La survaleur (ou plus-value) est le concept central de l'analyse marxiste du capitalisme. Un·e travailleur·euse produit en 4 heures la valeur équivalente à son salaire quotidien, mais travaille 8 heures. Les 4 heures supplémentaires produisent une valeur qui est appropriée gratuitement par l'employeur : c'est la survaleur. Elle est la source de TOUS les profits, dividendes, intérêts et rentes dans l'économie. Sans survaleur, le capitalisme n'existe pas - c'est mathématique, pas idéologique.",
     category: "economics",
     seeAlso: ["labor-theory-of-value", "capitalism", "labor-exploitation"],
-    sources: ["Marx — Le Capital, Livre I (1867)", "Harvey — A Companion to Marx's Capital (2010)"],
+    sources: ["Marx - Le Capital, Livre I (1867)", "Harvey - A Companion to Marx's Capital (2010)"],
   },
   {
     id: "origin-of-wealth",
     term: "Origine de la richesse",
     shortDef: "Toute richesse provient du travail humain appliqué à la nature. Le capital n'est que du travail passé accumulé. Il est IMPOSSIBLE d'accumuler du capital sans exploitation.",
-    fullDef: "La richesse n'apparaît pas magiquement par la possession d'actifs. Toute valeur économique a pour origine le travail humain transformant des ressources naturelles. Un immeuble vaut ce qu'il vaut parce que des travailleur·euse·s l'ont construit. Une action vaut ce qu'elle vaut parce que des travailleur·euse·s produisent dans l'entreprise. Le 'rendement du capital' (intérêts, dividendes, loyers) n'est pas une création de valeur par le capital — c'est une CAPTATION de valeur créée par le travail d'autrui. C'est pourquoi il est impossible d'accumuler du capital sans exploitation : chaque dollar de profit provient d'un dollar de survaleur extorquée au travail.",
+    fullDef: "La richesse n'apparaît pas magiquement par la possession d'actifs. Toute valeur économique a pour origine le travail humain transformant des ressources naturelles. Un immeuble vaut ce qu'il vaut parce que des travailleur·euse·s l'ont construit. Une action vaut ce qu'elle vaut parce que des travailleur·euse·s produisent dans l'entreprise. Le 'rendement du capital' (intérêts, dividendes, loyers) n'est pas une création de valeur par le capital - c'est une CAPTATION de valeur créée par le travail d'autrui. C'est pourquoi il est impossible d'accumuler du capital sans exploitation : chaque dollar de profit provient d'un dollar de survaleur extorquée au travail.",
     category: "economics",
     seeAlso: ["labor-theory-of-value", "surplus-value", "capitalism", "trickle-down"],
-    sources: ["Marx — Le Capital (1867)", "Piketty — Le Capital au XXIe siècle (2013)", "Zucman — The Hidden Wealth of Nations (2015)"],
+    sources: ["Marx - Le Capital (1867)", "Piketty - Le Capital au XXIe siècle (2013)", "Zucman - The Hidden Wealth of Nations (2015)"],
   },
   {
     id: "private-property",
     term: "Propriété privée des moyens de production",
-    shortDef: "Distinction cruciale : propriété PERSONNELLE (vos affaires) ≠ propriété PRIVÉE (usines, banques, terres — ce qui permet d'exploiter le travail d'autrui).",
-    fullDef: "Il faut distinguer la propriété personnelle (votre brosse à dents, votre maison, votre voiture — des biens d'USAGE) de la propriété privée des moyens de production (usines, banques, terres agricoles, brevets — des biens qui permettent d'EXTRAIRE de la valeur du travail d'autrui). Le socialisme ne propose pas de supprimer la propriété personnelle mais de socialiser la propriété PRIVÉE des moyens de production pour que les travailleur·euse·s — pas des actionnaires absent·e·s — contrôlent démocratiquement la production.",
+    shortDef: "Distinction cruciale : propriété PERSONNELLE (vos affaires) ≠ propriété PRIVÉE (usines, banques, terres - ce qui permet d'exploiter le travail d'autrui).",
+    fullDef: "Il faut distinguer la propriété personnelle (votre brosse à dents, votre maison, votre voiture - des biens d'USAGE) de la propriété privée des moyens de production (usines, banques, terres agricoles, brevets - des biens qui permettent d'EXTRAIRE de la valeur du travail d'autrui). Le socialisme ne propose pas de supprimer la propriété personnelle mais de socialiser la propriété PRIVÉE des moyens de production pour que les travailleur·euse·s - pas des actionnaires absent·e·s - contrôlent démocratiquement la production.",
     category: "communism",
     seeAlso: ["capitalism", "market-socialism", "cooperatives"],
-    sources: ["Marx & Engels — Manifeste du Parti communiste (1848)", "Piketty — Capital et idéologie (2019)"],
+    sources: ["Marx & Engels - Manifeste du Parti communiste (1848)", "Piketty - Capital et idéologie (2019)"],
   },
   {
     id: "gdp-critique",
@@ -1199,7 +1199,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Le Produit Intérieur Brut (PIB) a été développé par Simon Kuznets en 1934 pour mesurer la production économique pendant la Grande Dépression. Kuznets lui-même avertissait que le PIB ne mesure PAS le bien-être. Le PIB compte comme positif : les accidents de voiture (réparations), la pollution (dépollution), les prisons (construction), les guerres (armement). Il ignore : le travail domestique non rémunéré (majoritairement féminin), le bénévolat, la dégradation environnementale, la santé mentale, les inégalités. Des alternatives existent : IDH (ONU), Indice de Bonheur National Brut (Bhoutan), Better Life Index (OCDE), GPI (Genuine Progress Indicator).",
     category: "economics",
     seeAlso: ["gini", "poverty-rate", "purchasing-power"],
-    sources: ["Kuznets — National Income 1929-1932 (1934)", "Stiglitz, Sen, Fitoussi — Rapport sur la mesure des performances économiques (2009)", "OCDE — Better Life Index"],
+    sources: ["Kuznets - National Income 1929-1932 (1934)", "Stiglitz, Sen, Fitoussi - Rapport sur la mesure des performances économiques (2009)", "OCDE - Better Life Index"],
   },
   {
     id: "inheritance-inequality",
@@ -1208,7 +1208,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Selon Piketty (2022), plus de 60% des milliardaires mondiaux doivent leur fortune à l'héritage, contre 30-40% dans les années 1970. L'impôt successoral est l'outil le plus direct pour briser la concentration dynastique des richesses. Les modèles efficaces : France (45% au-dessus de 1,8 M€, mais avec de nombreuses exemptions), Japon (55% taux marginal), Corée du Sud (50%). Le Canada n'a PAS d'impôt successoral fédéral (les gains en capital sont réputés réalisés au décès, mais la résidence principale et de nombreux actifs sont exonérés).",
     category: "taxation",
     seeAlso: ["wealth-concentration", "top-one-pct", "capital-gains"],
-    sources: ["Piketty — Une brève histoire de l'égalité (2022)", "OCDE — Inheritance Taxation in OECD Countries (2021)"],
+    sources: ["Piketty - Une brève histoire de l'égalité (2022)", "OCDE - Inheritance Taxation in OECD Countries (2021)"],
   },
   {
     id: "prison-cost",
@@ -1217,7 +1217,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     fullDef: "Au Canada fédéral, le coût annuel par détenu est d'environ 125 000$ (Service correctionnel Canada, 2024). Pour 40 000 détenus, cela représente ~5 G$/an. Chaque dollar investi en prévention rapporte 2-25$ en coûts évités (Washington State Institute for Public Policy). Rediriger 20% du budget carcéral (~1 G$/an) vers le logement social, la santé mentale, les programmes jeunesse et la justice réparatrice réduirait la population carcérale de 30-50% en 10 ans tout en améliorant la sécurité publique.",
     category: "publicServices",
     seeAlso: ["restorative-justice", "alternatives-to-police", "housing-first", "drug-decriminalization"],
-    sources: ["Service correctionnel Canada — Rapport annuel 2024", "Washington State Institute for Public Policy — Benefit-Cost Analysis"],
+    sources: ["Service correctionnel Canada - Rapport annuel 2024", "Washington State Institute for Public Policy - Benefit-Cost Analysis"],
   },
   {
     id: "public-transit",

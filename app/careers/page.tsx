@@ -5,7 +5,7 @@ import { getServerTranslations } from "@/lib/i18n/server";
 
 export const metadata: Metadata = {
   title: "Careers",
-  description: "Join Nebula Forge Digital Studio — explore current job opportunities and apply.",
+  description: "Join Nebula Forge Digital Studio - explore current job opportunities and apply.",
 };
 
 export default async function CareersPage() {

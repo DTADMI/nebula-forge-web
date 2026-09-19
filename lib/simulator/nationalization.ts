@@ -1,19 +1,19 @@
 /**
- * Module de nationalisation des services publics — Simulateur v4
+ * Module de nationalisation des services publics - Simulateur v4
  *
  * 13 services publics avec toggles et sliders de degré de nationalisation (0-100%).
  * Chaque service a des données réelles sourcées : coût actuel, économies potentielles,
  * revenus captables, impacts sociaux.
  *
  * Sources :
- *   - World Inequality Lab — Public vs Private Ownership (2025)
- *   - MDPI — Nationalisation Challenges (2025)
- *   - Public Rail Now — Economic Case for Public Rail
- *   - SCHL — Rapport sur le logement
- *   - ICIS — Dépenses de santé
- *   - FAO — Food sovereignty case studies
- *   - Uruguay — Water constitutional reform (2004)
- *   - Canadian Shield Institute — Sovereign Compute Options (2026)
+ *   - World Inequality Lab - Public vs Private Ownership (2025)
+ *   - MDPI - Nationalisation Challenges (2025)
+ *   - Public Rail Now - Economic Case for Public Rail
+ *   - SCHL - Rapport sur le logement
+ *   - ICIS - Dépenses de santé
+ *   - FAO - Food sovereignty case studies
+ *   - Uruguay - Water constitutional reform (2004)
+ *   - Canadian Shield Institute - Sovereign Compute Options (2026)
  */
 
 // ═══════════════════════════════════════════════════════════════
@@ -76,7 +76,7 @@ export interface NationalizationOutput {
 }
 
 // ═══════════════════════════════════════════════════════════════
-// DONNÉES — Services publics
+// DONNÉES - Services publics
 // ═══════════════════════════════════════════════════════════════
 
 export const SERVICES: ServiceNationalization[] = [

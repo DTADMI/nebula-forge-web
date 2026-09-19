@@ -1,5 +1,5 @@
 /**
- * Module: IUR — Impôt Unique sur le Revenu (Unified Income Tax)
+ * Module: IUR - Impôt Unique sur le Revenu (Unified Income Tax)
  *
  * Replaces the current multi-bracket income tax (federal + provincial)
  * with a single progressive system where:
@@ -8,7 +8,7 @@
  *    → 98.6% of workers pay zero income tax on labor income
  * 2. Capital income (dividends, interest, capital gains, rent) pays from the FIRST euro
  *    → 15 progressive brackets ensure capital pays its share
- * 3. Revenue ceiling at 12 SMIC — income above this is taxed at 100%
+ * 3. Revenue ceiling at 12 SMIC - income above this is taxed at 100%
  * 4. Integrated: replaces BOTH federal AND provincial income tax with a single tax
  *
  * Current Quebec/Canada system (2024):
@@ -28,10 +28,10 @@
  * 4 SMIC = ~$114,660/year (effectively zero tax for 98.6% of workers)
  *
  * References:
- *   - La Brèche — CSGU dossier, notes 02-06
- *   - ARC — Taux fédéraux 2026
- *   - Revenu Québec — Barèmes 2026
- *   - DPB/PBO — Coût des dépenses fiscales (2026)
+ *   - La Brèche - CSGU dossier, notes 02-06
+ *   - ARC - Taux fédéraux 2026
+ *   - Revenu Québec - Barèmes 2026
+ *   - DPB/PBO - Coût des dépenses fiscales (2026)
  */
 
 export interface IurParams {
@@ -43,7 +43,7 @@ export interface IurParams {
   capitalFirstBracketRate: number;
   /** Capital income: rate on top bracket (%) */
   capitalTopBracketRate: number;
-  /** Income ceiling (× SMIC) — 100% tax above this */
+  /** Income ceiling (× SMIC) - 100% tax above this */
   incomeCeilingSmics: number;
   /** Number of capital income brackets */
   capitalBrackets: number;
@@ -58,7 +58,7 @@ export interface IurOutput {
   laborTaxRevenue: number;
   /** Revenue from capital income tax (G$) */
   capitalTaxRevenue: number;
-  /** Current income tax revenue (G$) — federal + provincial combined */
+  /** Current income tax revenue (G$) - federal + provincial combined */
   currentIncomeTaxRevenue: number;
   /** Tax expenditure savings (G$) */
   taxExpenditureSavings: number;
@@ -181,7 +181,7 @@ export function simulateIur(p: IurParams): IurOutput {
     const fullCapitalBase = S.totalCapitalIncome + S.taxableCapitalGains; // incl. the currently exempt 50%
 
     // 15 progressive brackets from 10% to 100%
-    // Average rate depends on distribution — most capital income is at the top
+    // Average rate depends on distribution - most capital income is at the top
     // Estimate ~35% effective rate on capital with 15 brackets (top-heavy distribution)
     capitalTaxRevenue = fullCapitalBase * 0.32;
   } else {

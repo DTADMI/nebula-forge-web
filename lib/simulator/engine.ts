@@ -1,5 +1,5 @@
 /**
- * Économie québécoise & canadienne — Moteur de simulation de redistribution v3
+ * Économie québécoise & canadienne - Moteur de simulation de redistribution v3
  *
  * Ajouts v3 :
  *   - Modèle dynamique (croissance, courbe de Laffer, fuite des capitaux)
@@ -13,11 +13,11 @@
  *   - Bouclage des loopholes (paquet intégré)
  *
  * Sources :
- *   - Statistique Canada — Comptes du bilan national (T1 2026)
- *   - DPB/PBO — Estimation du sommet de la distribution (2025)
- *   - Revenu Québec — Barèmes 2026
- *   - ARC — Taux fédéraux 2026
- *   - Hydro-Québec — Rapport annuel 2025 (dividende 2,2 G$)
+ *   - Statistique Canada - Comptes du bilan national (T1 2026)
+ *   - DPB/PBO - Estimation du sommet de la distribution (2025)
+ *   - Revenu Québec - Barèmes 2026
+ *   - ARC - Taux fédéraux 2026
+ *   - Hydro-Québec - Rapport annuel 2025 (dividende 2,2 G$)
  *   - Norwegian Tax Administration, Swiss cantonal rates, Spanish wealth tax
  *   - CRA Tax Gap Report (2026)
  */
@@ -436,7 +436,7 @@ function computeNationalizationRevenue(p: SimParams): number {
   if (p.nationalizeHydroQuebec) {
     rev += 4.4 * (p.hydroQuebecDividendPct / 100);
   }
-  // Banques Big 5 — capitalisation boursière ~1 200 G$, saisie à bankNationalizationShare%
+  // Banques Big 5 - capitalisation boursière ~1 200 G$, saisie à bankNationalizationShare%
   if (p.nationalizeBigFiveBanks) {
     const annualProfitShare = 1200 * 0.045 * (p.bankNationalizationShare / 100); // ~4.5% rendement annuel
     rev += annualProfitShare;
@@ -688,7 +688,7 @@ export function simulate(p: SimParams): SimOutput {
 }
 
 // ═══════════════════════════════════════════════════════════════
-// SPECTRE COMMUNISME — Meta-contrôleur 0-100
+// SPECTRE COMMUNISME - Meta-contrôleur 0-100
 // ═══════════════════════════════════════════════════════════════
 
 /**
@@ -744,7 +744,7 @@ function lerp(a: number, b: number, t: number): number {
  * Applique le spectre communisme pour dériver les paramètres du simulateur.
  *
  * @param spectrum - Position sur le spectre (0 = ultra-capitaliste, 100 = communisme intégral)
- * @returns Partial<SimParams> — les paramètres dérivés du spectre
+ * @returns Partial<SimParams> - les paramètres dérivés du spectre
  */
 export function applySpectrum(spectrum: number): Partial<SimParams> {
   const t = clamp(spectrum, 0, 100) / 100;
@@ -803,7 +803,7 @@ export function applySpectrum(spectrum: number): Partial<SimParams> {
   // ── Redevances ressources ──
   const resourceRoyaltyRate = Math.round(lerp(0, 75, ep + co * 0.3));
 
-  // ── Propriété collective — nationalisations ──
+  // ── Propriété collective - nationalisations ──
   const nationalizeHydroQuebec = co > 0.4;
   const hydroQuebecDividendPct = nationalizeHydroQuebec ? Math.round(lerp(50, 100, (co - 0.4) / 0.6)) : 0;
   const nationalizeBigFiveBanks = co > 0.55;
@@ -863,7 +863,7 @@ export function applySpectrum(spectrum: number): Partial<SimParams> {
 }
 
 // ═══════════════════════════════════════════════════════════════
-// SCÉNARIOS PRÉDÉFINIS — Bookmarks sur le spectre
+// SCÉNARIOS PRÉDÉFINIS - Bookmarks sur le spectre
 // ═══════════════════════════════════════════════════════════════
 
 export type ScenarioName = "actuel" | "socialDemocrate" | "communiste" | "ultraCapitaliste" | "norvege" | "nationalisationsFortes";

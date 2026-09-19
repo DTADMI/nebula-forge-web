@@ -34,7 +34,7 @@ export function IrpPanelRender({ params }: { params: IrpParams; onChange: (p: Ir
           </div>
           {o.safeguardTriggered && (
             <div className="bg-red-900/20 border border-red-800/30 rounded-lg p-2 text-[10px] text-red-300">
-              ⚠️ Clause de sauvegarde activee — {o.enterprisesSafeguarded}% des entreprises protegees
+              ⚠️ Clause de sauvegarde activee - {o.enterprisesSafeguarded}% des entreprises protegees
             </div>
           )}
           <div className="bg-gray-800/30 rounded-lg p-2 text-[10px] text-gray-300">
