@@ -1,0 +1,72 @@
+---
+id: lexique-concepts-mots-lutte
+order: 55
+title: "Le lexique : les mots pour nommer le capitalisme (et le défaire)"
+titleEn: "The lexicon: the words to name capitalism (and undo it)"
+excerpt: Dé-marchandisation, accumulation primitive, clôture des communs,
+  capitalisme émotionnel, validisme, précariat... Les concepts clés du blog,
+  chacun avec une définition courte et un lien vers sa note. Nommer, c'est déjà
+  commencer à défaire.
+excerptEn: Decommodification, primitive accumulation, enclosure of the commons,
+  emotional capitalism, ableism, precariat... The blog's key concepts, each with
+  a short definition and a link to its note. Naming is already the beginning of
+  undoing.
+category: Philosophie politique
+date: 2026-10-17
+status: published
+slug: lexique-concepts-mots-lutte
+---
+
+Ce blog emploie des mots précis, parce que nommer est le premier acte politique. Ce lexique regroupe les concepts clés, chacun avec une définition courte et un lien vers la note qui le développe. À garder sous la main.
+
+## Les mécanismes du capitalisme
+
+- **Accumulation primitive** : le moment originel où le capital s'est constitué par la **violence** - l'expulsion des paysans de leurs terres, l'esclavage, le pillage colonial - et non par « l'épargne » des entrepreneurs. Marx, *Le Capital*. Voir [l'archéologie du possible](/blog/avant-capitalisme-archeologie-du-possible-economie-morale).
+- **Accumulation par dépossession** : la version contemporaine, par David Harvey - le capital ne crée pas seulement de la richesse, il en **prend** (privatisation, dette, guerre). Voir [le tunnel de pillage](/blog/tunnel-accumulation-force-exploitation-legale).
+- **Clôture des communs** (*enclosure*) : la privatisation des biens communs (terres, eau, air, savoir), qui transforme un droit d'usage collectif en propriété privée. Voir [voler les communs](/blog/enclosure-communs-vol-revente-legislation).
+- **« Affamer la bête »** (*starve the beast*) : la stratégie de **sous-financement délibéré** des services publics, pour les rendre insupportables puis les privatiser. Voir [le délabrement programmé](/blog/pauperisation-services-publics-delabrement-programme-neoliberalisme).
+- **Financiarisation** : la domination du capital financier (spéculation, dette) sur l'économie réelle. Voir [la finance contre la société](/blog/finance-dette-monnaie-systeme-financier).
+
+## Les concepts politiques
+
+- **Dé-marchandisation** : sortir un bien ou un service de la logique du marché, pour en faire un **droit** (la santé, le logement, l'eau). Le fil rouge de tout le blog. Voir [le programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal).
+- **Économie morale** : la norme selon laquelle, en temps de crise, la communauté - et les riches - ont l'**obligation** de nourrir les pauvres. Le droit à la subsistance prime sur la propriété. Thompson, Scott. Voir [l'archéologie du possible](/blog/avant-capitalisme-archeologie-du-possible-economie-morale).
+- **Communisme ordinaire** : l'entraide quotidienne et sans calcul (« de chacun selon ses moyens, à chacun selon ses besoins ») que nous pratiquons tous·tes déjà - tenir la porte, aider, partager. Graeber. Voir [la nature humaine](/blog/mythe-nature-humaine-egoisme-cooperation-altruisme).
+- **Réalisme capitaliste** : la conviction qu'il n'y a pas d'alternative au capitalisme - « plus facile d'imaginer la fin du monde que la fin du capitalisme ». Fisher. Voir [l'art et l'imagination](/blog/art-culture-imagination-lutte).
+- **Hégémonie** : la domination qui passe par le **consentement** (les idées, la culture) plutôt que par la force seule. Gramsci. Voir [la fabrique du consentement](/blog/fabrication-consentement-propagande-medias).
+
+## Les concepts sur l'intime
+
+- **Capitalisme émotionnel** : la colonisation des affects et des relations par la logique du marché. Illouz. Voir [l'amour au prix du marché](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques).
+- **Amatonormativité** : l'hypothèse que tout le monde est « mieux » dans une relation amoureuse exclusive - qui dévalorise l'amitié et les autres liens. Brake. Voir [l'amitié](/blog/amitie-relation-democratique-neoliberalisme).
+- **Mononormativité** : la monogamie comme norme institutionnalisée, privilégiée par l'État. Schippers. Voir [la non-monogamie éthique](/blog/non-monogamie-ethique-polyamour-anarchie-relationnelle).
+- **Non-monogamie éthique (ENM)** : des relations non exclusives **consenties, communiquées, transparentes** - à distinguer de l'abus qui en usurpe le nom.
+
+## Les concepts sur le corps et la domination
+
+- **Validisme** : la norme du « corps productif », qui exclut les personnes handicapées. Voir [le corps productif](/blog/handicap-validisme-capitalisme).
+- **Précariat** : la classe des travailleur·euse·s précaires (gig, plateformes, intérim), sans sécurité. Voir [la classe](/blog/classe-ouvriere-precariat-analyse).
+- **TINA** (*There Is No Alternative*) : le slogan qui rend toute alternative « impensable ». Voir [la fabrique du consentement](/blog/fabrication-consentement-propagande-medias).
+- **Land Back** : le mouvement de **restitution des terres** aux peuples autochtones. Voir [la colonie qu'on ne voit pas](/blog/colonialisme-peuplement-terres-volees-land-back-decolonisation).
+- **Écosocialisme** : la planification **démocratique** de la production selon les besoins et les limites planétaires. Voir [le climat](/blog/climat-ecosocialisme-transition).
+
+## Les outils du programme
+
+- **Salaire à vie (CSGU)** : un revenu inconditionnel qui découple la survie de l'emploi - la condition matérielle de la liberté.
+- **Impôt sur la fortune (IRP)** : la taxation des très riches pour financer les services publics.
+- **Budget participatif** : les habitant·e·s décident directement d'une partie du budget. Voir [la démocratie directe](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).
+- **Justice réparatrice** : réparer le tort causé plutôt que punir. Voir [la justice](/blog/justice-reparatrice-prisons-alternatives-couts-prevention).
+
+Ce lexique est vivant : il s'enrichit à chaque note. Nommer, c'est déjà commencer à défaire.
+
+## Explorez dans le simulateur
+
+Le simulateur intègre un glossaire de 80+ termes, avec des infobulles sur chaque paramètre.
+
+👉 **[Accéder au simulateur](/simulator)** (onglet Glossaire)
+
+> On ne peut pas défaire ce qu'on ne sait pas nommer.
+
+---
+
+**Sources** : ce lexique synthétise les notes du blog ; chaque concept renvoie à sa note source (liens ci-dessus). Références principales : Marx, *Le Capital* ; Harvey ; Fisher, *Capitalist Realism* ; Graeber, *Debt* et *The Dawn of Everything* ; Illouz ; Brake ; Schippers ; Federici ; Gramsci.

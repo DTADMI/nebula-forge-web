@@ -44,14 +44,38 @@ All blog posts in lib/data.ts must follow the blog writing style defined in .age
 The blog is **truthful and objective, but explicitly not neutral.** It is, among other things, a project of rehabilitating the historical truth about communism and of building the premises of a political program. Its declared epistemology is **Marxist, materialist, anti-imperialist and decolonial**. Never add editorial disclaimers claiming neutrality or impartiality to blog posts; if a post contains one, remove or correct it. Facts must be accurate and sourced, but the articles take a side - and say so.
 
 - Every blog post MUST open with a hook (quote, statistic, or vivid image) in the first 3 sentences.
-- Where applicable, posts MUST use the myth-busting format: Ce qu on nous dit / La realite.
+- Where applicable, posts MUST use the myth-busting format: Ce qu'on nous dit / La realite.
 - Every claim of fact MUST be backed by at least one source in the Sources section.
 - Every post MUST connect its topic to at least one existing or planned simulator module.
-- Every post MUST end with a punchy conclusion � never trail off weakly.
+- Every post MUST end with a punchy conclusion - never trail off weakly.
 - Every post MUST have both FR (primary) and EN versions using content and contentEn fields.
 - Paragraphs: 2-4 sentences max. Bold key phrases. Use blockquotes for emphasis.
 - Pop culture references and analogies are encouraged but must illuminate, not distract.
 - No info-dumping. Numbers tell a story, not a spreadsheet.
+
+### Blog Communication Patterns (NF-BLOG-002)
+
+Every blog post MUST embody **at least one** of the ten evidence-based communication patterns documented in `docs/technical/blog-communication-strategies.md` (section 3) and implemented in the `blog-writing-style` skill. The patterns are grounded in peer-reviewed cognitive psychology, neurobiology, and science communication.
+
+- The ten patterns: (1) information-gap hook, (2) myth-busting, (3) analogical bridge, (4) narrative transportation, (5) humanized numbers, (6) problem-agitate-solution, (7) local anchoring, (8) primacy-recency sandwich, (9) "why this matters to you" framing, (10) demanding simplicity.
+- Every post MUST pass the ethical test: does the technique make the reader **more** lucid, or less? Clickbait, manufactured FOMO, fear-mongering, and deception are forbidden regardless of effectiveness.
+- Anti-patterns are forbidden: seductive off-topic details, untranslated jargon, walls of raw numbers, misleading analogies, false neutrality, weak conclusions.
+- The page architecture is part of the writing contract: follow `docs/technical/blog-reading-architecture.md`. Use explicit `##`/`###` headings, keep the reading column measured, and choose short, structured, long-form, comparison, or simulator format according to the article's length and purpose.
+- The renderer owns article spacing: paragraphs use one idea and a consistent separation; `h2` and `h3` use the documented before/after rhythm. Do not add blank Markdown lines as layout or use visual decoration to compensate for dense writing. The desktop grid must remain within the viewport through flexible tracks.
+- Tables are only for small comparisons and must have semantic headers, an accessible name, units, a period, and a source. Graphs and illustrations must have a precise purpose, source, caption, text alternative, and nearby explanation; do not use 3D effects, truncated axes, or color alone to persuade.
+- `pnpm check:blog` is a blocking content guard. It checks bilingual content, Sources footers, structural headings, comparison structures, table syntax, image alternatives, and the derived format routing. It must run before lint, typecheck, tests, and build.
+- `pnpm test:e2e -- e2e/blog-reading-architecture.spec.ts` is required when changing article CSS or layout; it checks 320 px containment, desktop overflow, and the spacing contract.
+- The canonical evidence base (with DOIs) is `docs/technical/blog-communication-strategies.md`. The skill `.agents/skills/blog-writing-style/SKILL.md` is its operational companion.
+
+### Blog Research Rigor (NF-BLOG-003)
+
+Every blog note MUST be grounded in **fresh, sourced research that goes beyond the examples named by the requester**. The requester's examples are a starting point, never the ceiling.
+
+- Every note MUST perform at least one **web research pass** before drafting, and MUST cite real, verifiable sources in the `Sources` footer.
+- Every **statistic, figure, and factual claim** MUST be **fact-checked** against a source. Where a figure is an order of magnitude rather than an exact datum, it MUST be marked with `~` (e.g. `~42 G$/an`).
+- The author MUST actively seek **counter-examples, comparative cases, and historical precedents beyond** the requester's examples (e.g. if a requester cites Kyoto, also research Catalonia, Wales, the Māori language nests, the Dutch waterschappen, etc.).
+- The research pass MUST be **broad**: multiple angles, multiple sources, multiple regions and eras - not a single example.
+- No note is complete without this research pass. The procedure is in the `blog-writing-style` skill (section "Research requirements").
 
 ### Search And Shell
 

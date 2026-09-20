@@ -197,7 +197,26 @@ export interface FooterTranslations {
   privacy: string;
   terms: string;
   cookies: string;
+  support: string;
+  supportHint: string;
   copyright: string;
+}
+
+export interface SupportTranslations {
+  title: string;
+  subtitle: string;
+  whyTitle: string;
+  whyIndependence: string;
+  whyNoAds: string;
+  whyProject: string;
+  donateTitle: string;
+  donateDesc: string;
+  donateButton: string;
+  donateNote: string;
+  noAccountNote: string;
+  contactAlternative: string;
+  articleCta: string;
+  articleCtaButton: string;
 }
 
 export interface ErrorTranslations {
@@ -217,6 +236,27 @@ export interface BlogTranslations {
   noPosts: string;
   noPostsMessage: string;
   postNotFound: string;
+  filterByCategory: string;
+  previous: string;
+  next: string;
+  pageOf: string;
+  pageSize: string;
+  showAll: string;
+  articleDetails: string;
+  readingTime: string;
+  articleFormat: string;
+  longForm: string;
+  tableOfContents: string;
+  inThisArticle: string;
+  dataTable: string;
+  categories: {
+    all: string;
+    economy: string;
+    society: string;
+    design: string;
+    health: string;
+    philosophy: string;
+  };
 }
 
 export interface CareersTranslations {
@@ -966,6 +1006,40 @@ export interface SimulatorTranslations {
   inhGiftRev: string;
   inhTrustRev: string;
   inhCharityInc: string;
+
+  // ── Housing Panel ──
+  housingPanel: string;
+  housingActive: string;
+  housingInactive: string;
+  housingRevenue: string;
+  housingUnits: string;
+  housingSocial: string;
+  housingAfford: string;
+  housingOwners: string;
+  housingJobs: string;
+  housingReforms: string;
+  housingStats: string;
+  housingDrain: string;
+  housingOwn: string;
+  housingBuild: string;
+  housingVacancy: string;
+  housingVacancyHint: string;
+  housingMultiTax: string;
+  housingMultiTaxHint: string;
+  housingRefPrices: string;
+  housingRefPricesHint: string;
+  housingBuyout: string;
+  housingBuyoutHint: string;
+  housingLandBank: string;
+  housingLandBankHint: string;
+  housingRequisition: string;
+  housingRequisitionHint: string;
+  housingPreemption: string;
+  housingPreemptionHint: string;
+  housingReno: string;
+  housingRenoHint: string;
+  housingBTP: string;
+  housingBTPHint: string;
   filterModules: string;
 }
 
@@ -1055,6 +1129,7 @@ export interface Translations {
   careers: CareersTranslations;
   newsletter: NewsletterTranslations;
   sponsors: SponsorsTranslations;
+  support: SupportTranslations;
   projectDetail: ProjectDetailTranslations;
   simulator: SimulatorTranslations;
   glossary: GlossaryUITranslations;

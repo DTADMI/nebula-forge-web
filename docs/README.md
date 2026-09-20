@@ -45,6 +45,7 @@ Feature flags are defined in `lib/feature-flags.ts`. Flags control visibility of
 | `/` | Home | Static data, feature flags |
 | `/about` | Static | i18n translations |
 | `/contact` | Form | Resend email |
+| `/soutien` | Static | `lib/support.ts` + i18n (Liberapay donation) |
 | `/careers` | Static (`force-static`) | i18n translations |
 | `/partners` | Form | Resend email |
 | `/upcoming` | Static | `lib/projects.ts` + feature flags |
@@ -66,6 +67,18 @@ The economic redistribution simulator (`/simulator`) lets users explore wealth r
 - **Blog post**: `/blog/simulateur-redistribution-quebec-canada-2026`
 - **Documentation**: `docs/simulator-analysis.md`
 
+### Blog & Content Strategy
+
+The NFW blog publishes editorial notes (economy, politics, health, housing, democracy) written with a **truthful and objective but explicitly not neutral** stance (Marxist, materialist, anti-imperialist, decolonial). Blog content lives in `content/blog/*.md` (one Markdown file per note, FR + `.en.md`), regenerated into `lib/blog-posts.generated.ts` by `pnpm build:blog`.
+
+| Document | Purpose |
+|---|---|
+| `docs/technical/blog-communication-strategies.md` | Evidence-based communication patterns (10 patterns, cognitive psychology / neurobiology, with DOIs) |
+| `docs/technical/blog-reading-architecture.md` | Novice-friendly visual structure, typography, responsive reading formats, and publication checklist |
+| `docs/technical/blog-content-management.md` | Content management, moderation, engagement (no likes/comments), RSS, and support button decisions |
+| `.agents/skills/blog-writing-style/SKILL.md` | Operational skill for writing/revising/auditing blog posts |
+| `AGENTS.md` (NF-BLOG-001/002) | Hard rules: every post uses >=1 pattern, hook, sources, FR+EN, no neutral-both-sides |
+
 ### Deployment
 
 ```bash
@@ -74,6 +87,7 @@ pnpm build
 ```
 
 Content changes follow this workflow:
-1. Edit the relevant TypeScript file
-2. Commit and push to GitHub
-3. Vercel auto-deploys (`vercel-deploy.yml` workflow triggered on CI success)
+1. Edit or add `content/blog/<slug>.md` (+ `<slug>.en.md`)
+2. Run `pnpm build:blog` then `pnpm check:blog` (regenerates + validates)
+3. Commit and push to GitHub
+4. Vercel auto-deploys (`vercel-deploy.yml` workflow triggered on CI success)

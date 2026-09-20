@@ -1,0 +1,120 @@
+#!/usr/bin/env node
+// Blog content guard - validates the source of truth (content/blog/*.md).
+// Runs before lint, typecheck, tests and build (see .githooks/pre-commit).
+
+import fs from "node:fs";
+import path from "node:path";
+import { parse } from "yaml";
+import { generateBlogPostsTs } from "./build-blog-data.mjs";
+
+const CONTENT_DIR = path.resolve("content/blog");
+
+function parseFrontmatter(text) {
+  if (!text.startsWith("---")) return { frontmatter: {}, body: text };
+  const end = text.indexOf("\n---", 3);
+  if (end < 0) return { frontmatter: {}, body: text };
+  const fmText = text.slice(3, end).trim();
+  const body = text.slice(end + 4).replace(/^\n/, "");
+  const frontmatter = fmText ? parse(fmText) : {};
+  return { frontmatter, body };
+}
+
+function wordCount(text) {
+  return text.trim().split(/\s+/u).filter(Boolean).length;
+}
+
+function hasTable(text) {
+  return /^\s*\|.+\|\s*\n\s*\|\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|\s*$/mu.test(text);
+}
+
+function hasHeading(text) {
+  return /^#{2,3}\s+\S/mu.test(text);
+}
+
+function headingCount(text) {
+  return [...text.matchAll(/^#{2,3}\s+.+$/gmu)].length;
+}
+
+function topLevelHeadingCount(text) {
+  return [...text.matchAll(/^##\s+.+$/gmu)].length;
+}
+
+function sourceFooter(text) {
+  const match = text.match(/\*\*Sources\*\*\s*:?\s*([\s\S]*)$/iu);
+  return match?.[1]?.trim() ?? "";
+}
+
+const files = fs
+  .readdirSync(CONTENT_DIR)
+  .filter((f) => f.endsWith(".md") && !f.endsWith(".en.md"))
+  .sort();
+
+const failures = [];
+const formats = new Map();
+let checked = 0;
+let drafts = 0;
+
+for (const file of files) {
+  const base = file.replace(/\.md$/, "");
+  const frRaw = fs.readFileSync(path.join(CONTENT_DIR, file), "utf8");
+  const enPath = path.join(CONTENT_DIR, `${base}.en.md`);
+  const enRaw = fs.existsSync(enPath) ? fs.readFileSync(enPath, "utf8") : "";
+
+  const { frontmatter, body } = parseFrontmatter(frRaw);
+  const { body: enBody } = parseFrontmatter(enRaw);
+
+  const id = frontmatter.id ?? base;
+  const slug = frontmatter.slug ?? base;
+  const title = frontmatter.title ?? "";
+  const content = body;
+  const contentEn = enBody;
+  const isDraft = frontmatter.status === "draft";
+
+  if (isDraft) {
+    drafts += 1;
+    if (!content.trim()) failures.push(`${id}: missing French content (draft)`);
+    if (!contentEn.trim()) failures.push(`${id}: missing English content (draft)`);
+    continue;
+  }
+
+  const words = wordCount(content);
+  const headings = headingCount(content);
+  const comparison = /\b(?:comparaison?|élections?|elections?|partis?|programmes?|platforms?)\b/mu.test(`${slug} ${title}`.toLowerCase());
+  const simulator = /simulateur|simulator/mu.test(`${slug} ${title}`.toLowerCase());
+  const format = simulator ? "simulator" : comparison && hasTable(content) ? "comparison" : words >= 1800 || headings >= 6 ? "long-form" : headings >= 2 ? "structured" : "brief";
+  formats.set(format, (formats.get(format) ?? 0) + 1);
+  checked += 1;
+
+  if (!content.trim()) failures.push(`${id}: missing French content`);
+  if (!contentEn.trim()) failures.push(`${id}: missing English content (${base}.en.md)`);
+  if (!/\*\*Sources\*\*/iu.test(content)) failures.push(`${id}: missing French Sources footer`);
+  if (!/\*\*Sources\*\*/iu.test(contentEn)) failures.push(`${id}: missing English Sources footer`);
+  if (sourceFooter(content).length < 40) failures.push(`${id}: French Sources footer is too short to identify evidence`);
+  if (sourceFooter(contentEn).length < 40) failures.push(`${id}: English Sources footer is too short to identify evidence`);
+  if (Math.abs(topLevelHeadingCount(content) - topLevelHeadingCount(contentEn)) > 3) failures.push(`${id}: French and English top-level heading structures have drifted`);
+  if ((words >= 1200 || headings >= 3) && !hasHeading(content)) failures.push(`${id}: structured or long content needs Markdown headings`);
+  if (comparison && !hasTable(content) && !/^(?:-|\*)\s+.+$/mu.test(content)) failures.push(`${id}: comparison content needs a table or a structured list`);
+  if (/!\[[^\]]*\]\([^)]*\)/u.test(content) && /!\[\]\(/u.test(content)) failures.push(`${id}: every image needs non-empty alt text`);
+  if (/^\s*\|/mu.test(content) && !hasTable(content)) failures.push(`${id}: table-like content has no valid Markdown header separator`);
+}
+
+console.log(`Blog content guard: ${checked} entries checked${drafts ? `, ${drafts} draft(s) skipped` : ""}.`);
+console.log(`Format routing: ${[...formats.entries()].map(([format, count]) => `${format}=${count}`).join(", ")}`);
+
+// Verify the committed generated file is in sync with the markdown source.
+const { output: expected, failures: genFailures } = generateBlogPostsTs();
+const generatedPath = path.resolve("lib/blog-posts.generated.ts");
+const committed = fs.existsSync(generatedPath) ? fs.readFileSync(generatedPath, "utf8") : "";
+if (genFailures.length > 0) {
+  for (const failure of genFailures) failures.push(`generation: ${failure}`);
+}
+if (committed !== expected) {
+  failures.push("lib/blog-posts.generated.ts is out of sync with content/blog/*.md - run: pnpm build:blog");
+}
+
+if (failures.length > 0) {
+  console.error(`Blog content guard failed with ${failures.length} issue(s):`);
+  for (const failure of failures) console.error(`- ${failure}`);
+  process.exit(1);
+}
+console.log("Blog content guard passed.");

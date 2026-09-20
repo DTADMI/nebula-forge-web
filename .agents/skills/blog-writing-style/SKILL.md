@@ -1,0 +1,156 @@
+---
+name: blog-writing-style
+description: Write and revise Nebula Forge blog posts (NFW + QH) using evidence-based communication patterns grounded in cognitive psychology, neurobiology, and science communication. Use when writing, revising, translating, or auditing any blog post or long-form article so it captivates, explains complex topics, and is memorable - without manipulating.
+---
+
+# blog-writing-style
+
+## Purpose
+
+Produce blog notes that **captivate, explain, and are remembered** - backed by the science of communication, not intuition. This skill operationalizes `nebula-forge-web/docs/technical/blog-communication-strategies.md` (read it first for the full evidence base and sources). It applies to NFW blog posts (editorial, Marxist/anti-imperialist/decolonial, in `nebula-forge-web/lib/data.ts`) and QH blog posts (product/community, in `quest-hunt-web/lib/blog/posts.ts`).
+
+## The Prime Constraint: captivate without manipulating
+
+Our studio's Prime Directive is **"Don't Do Evil. Never Do Evil."** Our blog actively denounces *dark patterns*. So every technique here must pass one test:
+
+> **Does this make the reader more lucid, or less?**
+
+Curiosity, narrative, concrete examples, and framing that increase understanding are legitimate. Clickbait, manufactured FOMO, fear-mongering, and cherry-picking are forbidden - regardless of how effective they are. Captivation built on genuine relevance and curiosity, never on deception.
+
+## Editorial stance (NFW only)
+
+NFW posts are **truthful and objective about the facts, and explicitly partisan about the politics.** Not neutral, and not pretending to be. Epistemology: **Marxist, materialist, anti-imperialist, decolonial** (anti-fascism follows directly). "Not neutral" does NOT license fabrication, cherry-picking, or straw-manning - the position is defended with evidence, not despite it. Remove any disclaimer claiming the blog is "neutral" or "balanced between both sides". QH posts are product/community content and do not carry this stance.
+
+**In practice (election and political notes especially)**: never present competing options as equally valid when they are not. State the preferred option plainly and explain why, explain why the alternatives are worse, and be explicit about the preferred option's own limits. Some positions are dangerous, and pretending otherwise "for balance" is a lie - and it abandons readers who don't read between the lines. Invite the reader to verify (simulator, sources) rather than demanding faith. Be honest and humble, never moralizing or condescending. Contextualize every label (e.g. "socialist", "decommodification") so it never appears as a dangling word without its reasoning.
+
+## Research requirements (NF-BLOG-003)
+
+Every note MUST be grounded in **fresh, sourced research that goes beyond the requester's examples**. The requester's examples are a starting point, never the ceiling.
+
+- **Research pass before drafting**: at least one web research pass per note (multiple queries, multiple angles), before writing.
+- **Go beyond the requester's examples**: if they cite Kyoto, also research Catalonia, Wales, the Māori language nests, the Dutch waterschappen, etc. Always seek counter-examples, comparative cases, historical precedents.
+- **Fact-check every figure**: every statistic and factual claim MUST be checked against a source. Mark order-of-magnitude figures with `~` (e.g. `~42 G$/an`).
+- **Broad, not thin**: multiple sources, multiple regions, multiple eras. A single example is insufficient.
+- **Cite in the Sources footer**: every note ends with a `**Sources** :` footer listing the real, verifiable references.
+- A note is **not complete** without this pass. This is a hard rule (NF-BLOG-003), not a suggestion.
+
+## The 10 patterns
+
+**Every blog post MUST use at least one of these patterns** (rule NF-BLOG-002). Most good posts combine 2-3. Full recipes in the strategy doc, section 3.
+
+| # | Patron | Science | La recette en une phrase |
+|---|---|---|---|
+| 1 | **Accroche par écart d'information** | Loewenstein (1994), Gruber (2014) | Ouvrir par une question/statistique qui rend visible un vide de connaissance à combler |
+| 2 | **Débunk réfutatif** (Ce qu'on nous dit / La réalité) | littérature refutation-texts | Nommer l'idée fausse, puis la corriger par les données, mythe par mythe |
+| 3 | **Pont analogique** (concret → abstrait) | Gentner (1983), Thibodeau (2011) | Une image familière dont la structure relationnelle éclaire exactement l'idée abstraite |
+| 4 | **Récit transportant** (personnage + arc) | Green & Brock (2000), Braddock & Dillard (2016) | Une personne, un arc situation→obstacle→transformation, combiné aux données |
+| 5 | **Chiffre humanisé** (données à échelle humaine) | Paivio (1986), Freling (2020) | Chaque nombre reçoit un traducteur concret : "X fois plus que", durée ressentie, "sur 100" |
+| 6 | **Problème → Agitation → Solution (PAS)** | Kahneman & Tversky (1979) | Problème réel, pourquoi il fait mal/va empirer, puis une alternative chiffrable |
+| 7 | **Ancrage local** (et vous, ici, maintenant) | Trope & Liberman (2010) | Relier l'exemple global à Montréal/Québec/"votre portefeuille" |
+| 8 | **Sandwich mémoriel** (primauté-récence) | Murdock (1962) | Idées clés au début ET à la fin, milieu découpé en blocs courts titrés |
+| 9 | **Cadrage "pourquoi ça vous concerne"** | NIH, Petty & Cacioppo (1986) | Répondre dès l'ouverture à "pourquoi moi je devrais lire ça" |
+| 10 | **Simplicité exigeante** (langage clair) | Sweller (1988), Harp & Mayer (1998) | Phrases courtes, zéro jargon sans définition, zéro digression, chunking |
+
+## Anti-patterns (never do these)
+
+- **Détail séduisant hors sujet** : une anecdote/pro référence pop-culture amusante mais non pertinente **réduit** la mémorisation du message central (Harp & Mayer 1998). La référence doit éclairer, sinon on la coupe.
+- **Jargon non traduit** : tout terme technique se définit immédiatement, sinon le lecteur décroche.
+- **Mur de chiffres** : jamais de tableau de 30 nombres bruts ; 3 chiffres humanisés valent mieux.
+- **Analogie trompeuse** : vérifier que la métaphore mène à la BONNE conclusion (Thibodeau & Boroditsky 2011).
+- **Fausse neutralité** : présenter "les deux côtés" à égalité quand un seul est étayé est une position déguisée.
+- **Conclusion molle** : la fin est un des 2 moments les plus retenus ; jamais de platitude.
+- **Clickbait rageur** : provoquer peur/colère sans tenir la promesse du titre = dark pattern, interdit.
+
+## Engagement techniques
+
+Beyond the 10 patterns, make the note **worth reading** (more than a newspaper):
+
+- **ABT narrative (And, But, Therefore)**: a setup ("And"), a complication ("But"), a resolution ("Therefore"). Gives every section a mini-arc.
+- **Curiosity gap / open loop**: open a question early and answer it later; make the reader *want* to keep reading.
+- **A concrete person**: ground abstraction in one specific human (a renter at 40k$ paying 1 200$, a nurse, a gig worker) and trace what each choice does to them.
+- **Analogy as bridge**: link the abstract to the familiar (one strong analogy per post).
+- **Humility, not talking down**: write as if to an intelligent peer who disagrees; argue, never lecture. Anticipate and answer the strongest objection.
+- **Take a position out loud, then invite verification**: state the conclusion, then give the reader the tools to check it (simulator, sources). Persuasion through evidence, not authority.
+
+## Implementation checklist
+
+When writing or revising a blog post, verify ALL of:
+
+- [ ] Uses **at least one** of the 10 patterns (ideally 2-3; pattern 10 is transversal).
+- [ ] Opens with a hook (pattern 1/4/7/9) in the first 3 sentences - never dry exposition.
+- [ ] Every statistic is contextualized/humanized (pattern 5).
+- [ ] Every technical term defined at first use (pattern 10).
+- [ ] Every factual claim has a source in a Sources section.
+- [ ] Ends with a punch (quote, call, vision) - never a weak trail-off (pattern 8).
+- [ ] Connects the topic to at least one simulator module (NFW).
+- [ ] FR and EN versions both exist and follow the same patterns (NF-BLOG-001).
+- [ ] Montreal/Quebec local connection is explicit where relevant (pattern 7).
+- [ ] No seductive/off-topic details remain (anti-pattern 1).
+- [ ] Paragraphs 2-4 sentences; bold key phrases; blockquotes for emphasis.
+- [ ] Ethical line respected: the text makes the reader MORE lucid, not less.
+- [ ] For NFW: truthful and objective, explicitly positioned - no false-neutrality disclaimers.
+- [ ] Takes a clear position: names the preferred option and why, names why alternatives are worse, names the preferred option's own limits (no false balance).
+- [ ] Contextualizes every label ("socialist", "decommodification") - never a dangling term without its reasoning.
+- [ ] Uses ABT + curiosity gap + a concrete person + one strong analogy.
+- [ ] Invites verification (simulator/sources) instead of demanding faith.
+- [ ] Sources are diverse: multiple outlets + primary sources (party platforms, PBO, institutes), never a single centrist media.
+- [ ] Comparisons (parties, programs, options) use a table or short list - never a wall of dense prose.
+- [ ] When revising an existing note, NO substantive information is dropped (preserve point-by-point comparisons, figures, and sources); improving clarity must not delete content.
+
+## Reading architecture (NFW)
+
+Writing quality includes the page shape. Choose the layout from `nebula-forge-web/docs/technical/blog-reading-architecture.md`: short notes use one measured column; structured analyses expose a section map; long analyses add a persistent desktop outline. Keep body lines near 66 characters, use 1.5-1.65 unitless line-height, left-align text, and separate paragraphs clearly. Use headings that announce ideas, short comparison tables, sourced charts with alt text, and blockquotes only when they add evidence or emphasis. Never add images, graphs, animations, or visual noise merely to break up a page.
+
+The NFW article renderer derives reading time, heading anchors, a table of contents, long-form treatment, responsive table overflow, and image loading from the Markdown. Authors still need to write the headings, sources, alt text, and explanatory captions correctly.
+
+### Spacing contract
+
+- Keep one idea per paragraph; do not insert extra blank Markdown lines to create visual spacing.
+- Use `##` for a new major idea and `###` for a subsection. A heading must introduce the paragraph that follows it, never stand alone at the bottom of a column.
+- The renderer owns spacing: body `1rem` on narrow screens / `1.0625rem` on larger screens, line-height `1.68-1.7`, paragraph separation `1.25rem`, `h2` spacing `3.25rem / 1rem`, and `h3` spacing `2.25rem / 0.75rem` before/after.
+- Do not solve a dense page by adding images, bolding every sentence, or shrinking the font. Split the idea, add a meaningful heading, list, quote, or table.
+- Use a Markdown list when the text names separate items or steps. The renderer restores visible bullets/numbers and adds space between items. Use an italic blockquote (`> *...*`) only for a meaningful, accurately attributed quotation, followed by context.
+- The desktop reading grid must use flexible tracks so the sidebar and the measured reading column fit within the viewport. Validate at 320 px and at a desktop width with browser tests.
+
+## Evidence, tables, graphs, and illustrations
+
+Separate three layers in every note: **evidence** (what a source establishes), **interpretation** (the inference drawn from it), and **editorial position** (the political conclusion). Do not present a heuristic such as ABT, a narrative device, or a cognitive theory as a universal law. Social, psychological, and anthropological findings are situated and probabilistic; name the population, context, date, uncertainty, and limits when they matter.
+
+Use a table only for a small, explicit comparison. Give it column headers, a short accessible name, units, period, missing-value conventions, and a source. Keep prose out of cells when a list or separate subsection would be clearer. A wide table must remain scrollable on mobile and the surrounding prose must state the main finding.
+
+Use a graph or illustration only when it carries information that prose cannot carry as well. Include a precise caption, source, axes, units, period, uncertainty, and a nearby textual description of the trend. Avoid 3D effects, truncated axes, decorative gradients, and color-only distinctions. Complex visuals require a useful text alternative and a longer description. Images of people and communities need context and credit; never use suffering as decoration.
+
+The complete operational rules and the research sources are in `nebula-forge-web/docs/technical/blog-reading-architecture.md`.
+
+## Pop culture, analogies, and humor
+
+- Film/anime/games are fine as **illuminating** references: *Matrix*, *Star Wars* (Death Star), *Dune* (spice = oil), *Fullmetal Alchemist* (equivalent exchange).
+- Everyday analogies: "c'est comme blâmer les passagers pour la pénurie de canots de sauvetage".
+- Humor: dark sarcasm about the absurdity of the system; **never punch down**.
+- Rule: the joke must illuminate, not distract. If a reference needs explanation, skip it.
+
+## Emojis (with parsimony, context-aware)
+
+Emojis improve scannability and warmth - but ONLY where appropriate:
+
+- **Appropriate**: structural/informative notes (a program, a glossary, a list of measures), myth-busting markers (✅ / ❌), CTA links (👉), one marker per section or list item in lighter articles.
+- **Inappropriate**: serious or violent topics (femicides, violence, genocide, colonialism, fascism) - no emojis there, they would trivialize the subject.
+- **Parsimony**: at most one emoji per heading or list-item group; never as decoration only; never a wall of emojis.
+
+## EN/FR parity
+
+- The English version is a **parallel text**, not a literal translation. Same rules, same patterns; jokes adapted (not translated), data presented differently if needed.
+- Default locale is `fr` (Quebec French). EN is the explicit fallback, not the default. Quebec conventions: courriel, connexion, etc.
+
+## Files affected
+
+- `nebula-forge-web/lib/data.ts` - NFW blog content
+- `quest-hunt-web/lib/blog/posts.ts` - QH blog content
+- `nebula-forge-web/docs/technical/blog-communication-strategies.md` - full evidence base (canonical reference)
+- This skill (root + project copies)
+
+## Reference
+
+- `nebula-forge-web/docs/technical/blog-communication-strategies.md` - the full scientific evidence base with DOIs
+- Root AGENTS.md, sections NF-CI-002 (editorial stance) and documentation standards
+- `nebula-forge-web/AGENTS.md` sections NF-BLOG-001 / NF-BLOG-002

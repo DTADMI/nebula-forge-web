@@ -1,0 +1,63 @@
+There is one thing we almost never hear in public debate anymore: the word **"class"**. We speak of "middle class", of "merit", of "luck". But not of the working class, not of exploitation. It is strange, for a Marxist blog, to have to recall it: **class exists, and it is the motor of history.**
+
+This note names it, describes it as it has become, and explains why naming it is the first step to re-arming it.
+
+## The class has not disappeared: it has been precarized
+
+We are told the factory closed, that the "classic" working class is dead, replaced by a prosperous "middle class". This is a **statistical myth**.
+
+The reality: the working class has not disappeared - it has been **transformed** and **precarized**. To the permanent factory workers have been added (and often substituted) the **gig workers**, the delivery cyclists, the temps, the self-employed, the platform workers - millions of people **without security**, paid by the task, "free" to be exploited. This is what is called the **precariat**.
+
+The class did not evaporate into the "middle class": it was **fragmented**, the better to be disarmed.
+
+## Meritocracy: the myth that divides
+
+The great myth of the "middle class" rests on another myth: **meritocracy**. "If you work hard, you will succeed; if you fail, it is your fault." This myth makes each of us believe we are a future exception - a future boss - not an exploited person.
+
+The reality: social mobility is in fact **very low**. Rich children stay rich, poor children stay poor (Bourdieu showed it: school turns birth privileges into "merit"). Meritocracy is not a promise: it is a **justification** of inequality - and a **division** (the "deserving" against the "welfare cheats").
+
+## What they tell us / The reality
+
+### Myth 1: "The working class has disappeared"
+
+**What they tell us**: there are no more factories, no more proletariat.
+
+**The reality**: the proletariat **changed form** (gig, platforms, services), not disappeared. The majority of the population lives from the **sale of its labour power** - the very definition of the working class, broadened.
+
+### Myth 2: "We are all middle class"
+
+**What they tell us**: everyone is "average", there are no more classes.
+
+**The reality**: the **top 1%** holds 24% of the wealth; the bottom 40%, 3%. The "middle class" is a fiction masking massive **polarization**. (See [our note on inequality](/blog/simulateur-redistribution-quebec-canada-2026).)
+
+### Myth 3: "It's a matter of merit"
+
+**What they tell us**: everyone has what they deserve.
+
+**The reality**: birth determines almost everything. Meritocracy is a **fairy tale** the winners tell themselves, and the losers internalize. (See [our note on school](/blog/ecole-machine-neoliberalisme-formatage-enfance).)
+
+## The strategy: re-arm the class
+
+**1. Name it.** Say "class", "exploitation", "capital". The class vocabulary is the first weapon: whoever names domination makes it visible - and therefore contestable.
+
+**2. Organize the precariat.** The gig workers, the deliverers, the temps: unionize them, connect them, give them security (living wage, status, protection).
+
+**3. Solidarity against fragmentation.** Capital divides (permanent vs precarious, "deserving" vs "welfare cheats", men vs women). The class re-arms through **solidarity**: alone one weighs nothing, organized, we weigh everything.
+
+**4. The lifetime wage (CSGU).** Decouple survival from employment: the end of the precarity blackmail. It is the material condition of dignity.
+
+**5. Self-management.** The workers, not the bosses, must decide production (see [our note on unions](/blog/syndicalisme-histoire-mythes-strategies-gauche)).
+
+The class is not dead. It is **disarmed** - fragmented, precarized, guilt-ridden. Re-arming it is the first task of a movement that calls itself communist.
+
+## Explore in the simulator
+
+The CSGU (lifetime wage) module and the living wage, in our simulator, model the end of precarity. Activate them and observe.
+
+👉 **[Open the simulator](/simulator)**
+
+> You don't escape your class. You organize it.
+
+---
+
+**Sources**: Marx & Engels, *The Communist Manifesto* (1848) · Standing, *The Precariat* (2011) · Bourdieu, *Distinction* (1979) and *The Inheritors* (1964) · Piketty, *Capital in the Twenty-First Century* (2013) · Wright, *Class Counts* (1997) · Thompson, *The Making of the English Working Class* (1963).
