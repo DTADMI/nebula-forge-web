@@ -1,6 +1,6 @@
 # Gestion, rédaction et modération des notes de blog NFW
 
-**Propriétaire** : darke.000 / Nebula Forge · **Dernière mise à jour** : 2026-09-17
+**Propriétaire** : darke.000 / Nebula Forge · **Dernière mise à jour** : 2026-09-21
 
 Ce document trace l'ensemble des décisions et recommandations sur la gestion des
 notes de blog de Nebula Forge Web (NFW). Il répond à deux questions : comment
@@ -17,6 +17,7 @@ commentaires) sans authentification.
 | 4 | Fil RSS (alternative à la newsletter/commentaires) | 1 | ✅ Fait |
 | 5 | Bouton de soutien financier volontaire | 1 | ✅ Fait |
 | 6 | Outil d'authoring local-first (CMS desktop) | 2 | ✅ Fait (app web locale) |
+| 6b | Modération : recherche, filtres, git, suppression, publication par note | 2 | ✅ Fait (v2, 2026-09-21) |
 | 7 | Likes publics | - | ❌ Rejeté |
 | 8 | Commentaires sans authentification | - | ❌ Rejeté |
 | 9 | Discussion via le fédiverse (Mastodon) | 2 | ⏳ Différé |
@@ -117,6 +118,42 @@ Fichier : `scripts/authoring-server.mjs`. Il offre :
 Le serveur est lié à `127.0.0.1` uniquement (jamais exposé, jamais déployé).
 Il réutilise la dépendance `yaml` déjà présente. Le contenu reste dans
 `content/blog/*.md`, source de vérité.
+
+### Phase 2bis : améliorations de modération (2026-09-21)
+
+La première version listait toutes les notes sans filtre, ne proposait aucun
+moyen de supprimer, affichait un aperçu dont le bouton n'existait pas, et
+passait le message de commit à `execSync` (interprété par le shell). La
+version 2 corrige et complète :
+
+| # | Amélioration | Pourquoi |
+| --- | --- | --- |
+| 1 | Recherche (titre, slug, catégorie) + filtres Toutes / Brouillons / Publiées / Modifiées | Avec 70+ notes, un tri visuel de l'état de modération est indispensable |
+| 2 | Indicateurs git : branche courante + badge « git » sur chaque note modifiée | Voir d'un coup d'œil ce qui reste à committer avant publication |
+| 3 | Suppression d'une note (FR + EN) avec confirmation | Nettoyage des brouillons abandonnés sans passer par le terminal |
+| 4 | Aperçu Markdown réellement activable (bouton) + colonne élargie | Le bouton `togglePreview()` existait mais aucun déclencheur dans l'interface |
+| 5 | Publication par note (FR + EN + fichier généré), avertissement si d'autres notes sont modifiées | Évite d'embarquer des brouillons non relus dans un commit de publication |
+| 6 | Garde-fou de modifications non enregistrées + `Ctrl/Cmd+S` | Empêche de perdre un article en changeant de note |
+| 7 | `execFileSync` au lieu de `execSync` pour git | Un message de commit contenant `$(...)` ou des accents graves n'est plus interprété par le shell |
+| 8 | Vérification de l'en-tête `Host` (127.0.0.1 / localhost) | Défense contre le DNS rebinding, en complément du bind loopback |
+| 9 | `NF_AUTHOR_CONTENT_DIR` + export des helpers + `--help` | Rend le serveur testable sans toucher au contenu réel |
+
+Tests : `tests/unit/authoring-server.test.ts` (parseFrontmatter, wordCount,
+CRUD, ordre, suppression). Le serveur reste **localhost uniquement** et n'est
+jamais déployé.
+
+### Backlog (non implémenté, priorisé)
+
+| Priorité | Fonctionnalité | Notes |
+| --- | --- | --- |
+| Haute | Renommer le slug | Renomme `<slug>.md` / `<slug>.en.md` et met à jour `slug` + `id` |
+| Haute | Statut `review` (rédigé -> relecture -> publié) | Exige `status: draft \| review \| published` et la mise à jour du filtre `getBlogPosts()` |
+| Moyenne | Publication en lot de tous les brouillons validés | Utile après une série de relectures |
+| Moyenne | Aperçu EN + aperçu côte à côte | Le rendu FR est déjà là |
+| Moyenne | Recherche plein texte dans le corps des notes | Actuellement limitée au titre/slug/catégorie |
+| Basse | Historique git par note (`git log -p -- <slug>.md`) | Confort de relecture |
+| Basse | Gestion/insertion d'images avec texte alternatif | Le garde-fou exige déjà un `alt` non vide |
+| Basse | Export d'une note (PDF/HTML) | Hors périmètre éditorial actuel |
 
 ### Évolution future (optionnelle)
 

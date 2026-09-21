@@ -18,16 +18,34 @@ import http from "node:http";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { execSync } from "node:child_process";
+import { execFileSync } from "node:child_process";
 import { parse, stringify } from "yaml";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(__dirname, "..");
-const CONTENT_DIR = path.join(REPO_ROOT, "content", "blog");
+// NF_AUTHOR_CONTENT_DIR lets tests (and alternate content roots) point at a
+// sandbox instead of the real content/blog. Normal use leaves it unset.
+const CONTENT_DIR = process.env.NF_AUTHOR_CONTENT_DIR
+  ? path.resolve(process.env.NF_AUTHOR_CONTENT_DIR)
+  : path.join(REPO_ROOT, "content", "blog");
 const PORT = Number(process.env.NF_AUTHOR_PORT || 8787);
 const HOST = "127.0.0.1";
 
 const SLUG_RE = /^[a-z0-9][a-z0-9-]*[a-z0-9]$/;
+
+// Only 127.0.0.1 / localhost may reach this server. Combined with the loopback
+// bind this blocks DNS-rebinding (a public hostname resolving to 127.0.0.1).
+const ALLOWED_HOSTS = new Set([
+  `${HOST}:${PORT}`,
+  `localhost:${PORT}`,
+  `[::1]:${PORT}`,
+]);
+
+function git(args) {
+  // execFileSync (not execSync): arguments are passed as an array, so a commit
+  // message can never be interpreted by the shell (no `$()`, backticks, pipes).
+  return execFileSync("git", args, { cwd: REPO_ROOT, encoding: "utf8" });
+}
 
 // ── helpers ────────────────────────────────────────────────────────────────
 
@@ -92,35 +110,109 @@ function nextOrder() {
   return listNotes().reduce((max, n) => Math.max(max, n.order || 0), 0) + 1;
 }
 
-function runValidate() {
+function gitQuiet(args) {
   try {
-    const buildOut = execSync("pnpm build:blog", { cwd: REPO_ROOT, encoding: "utf8" });
-    const checkOut = execSync("pnpm check:blog", { cwd: REPO_ROOT, encoding: "utf8" });
-    return { ok: true, output: `${buildOut.trim()}\n${checkOut.trim()}` };
+    return { ok: true, output: git(args) };
   } catch (err) {
-    return { ok: false, output: err.stdout ?? String(err) };
+    return { ok: false, output: String(err.stdout ?? err.stderr ?? err) };
   }
 }
 
-function runPublish(message, push) {
+function deleteNote(slug) {
+  const frPath = path.join(CONTENT_DIR, `${slug}.md`);
+  const enPath = path.join(CONTENT_DIR, `${slug}.en.md`);
+  let removed = false;
+  if (fs.existsSync(frPath)) {
+    fs.unlinkSync(frPath);
+    removed = true;
+  }
+  if (fs.existsSync(enPath)) {
+    fs.unlinkSync(enPath);
+    removed = true;
+  }
+  return removed;
+}
+
+function listDirtySlugs() {
+  // Slugs with uncommitted changes under content/blog, plus whether the
+  // generated file itself is dirty. Used by the UI and by per-note publish.
+  const result = gitQuiet(["status", "--porcelain", "--", "content/blog", "lib/blog-posts.generated.ts"]);
+  if (!result.ok) return { slugs: [], generated: false, ok: false };
+  const slugs = new Set();
+  let generated = false;
+  for (const line of result.output.split("\n")) {
+    const file = line.slice(3).trim();
+    if (!file) continue;
+    if (file === "lib/blog-posts.generated.ts") {
+      generated = true;
+      continue;
+    }
+    const base = path.basename(file).replace(/\.en\.md$/, "").replace(/\.md$/, "");
+    if (base) slugs.add(base);
+  }
+  return { slugs: [...slugs], generated, ok: true };
+}
+
+function gitBranch() {
+  const result = gitQuiet(["rev-parse", "--abbrev-ref", "HEAD"]);
+  return result.ok ? result.output.trim() : "";
+}
+
+function runValidate() {
+  try {
+    const buildOut = execFileSync("pnpm", ["build:blog"], { cwd: REPO_ROOT, encoding: "utf8" });
+    const checkOut = execFileSync("pnpm", ["check:blog"], { cwd: REPO_ROOT, encoding: "utf8" });
+    return { ok: true, output: `${buildOut.trim()}\n${checkOut.trim()}` };
+  } catch (err) {
+    return { ok: false, output: String(err.stdout ?? err.stderr ?? err) };
+  }
+}
+
+function runPublish(message, push, slug) {
   try {
     const check = runValidate();
     if (!check.ok) return { ok: false, output: `Validation failed:\n${check.output}` };
-    const add = execSync('git add content/blog lib/blog-posts.generated.ts', { cwd: REPO_ROOT, encoding: "utf8" });
-    const commit = execSync(`git commit -m ${JSON.stringify(message)}`, { cwd: REPO_ROOT, encoding: "utf8" });
-    let pushOut = "";
-    if (push) {
-      pushOut = execSync("git push", { cwd: REPO_ROOT, encoding: "utf8" });
+
+    const dirty = listDirtySlugs();
+    const others = slug ? dirty.slugs.filter((s) => s !== slug) : dirty.slugs;
+
+    // Stage only the selected note (FR + EN) plus the regenerated data file.
+    // lib/blog-posts.generated.ts reflects every saved note, so warn when other
+    // notes are also uncommitted - their content would ride along in this commit.
+    const addPaths = ["lib/blog-posts.generated.ts"];
+    if (slug) {
+      const frPath = path.relative(REPO_ROOT, path.join(CONTENT_DIR, `${slug}.md`));
+      const enPath = path.relative(REPO_ROOT, path.join(CONTENT_DIR, `${slug}.en.md`));
+      if (fs.existsSync(path.join(REPO_ROOT, frPath))) addPaths.push(frPath);
+      if (fs.existsSync(path.join(REPO_ROOT, enPath))) addPaths.push(enPath);
+    } else {
+      addPaths.unshift("content/blog");
     }
-    return { ok: true, output: `${commit.trim()}${pushOut ? "\n" + pushOut.trim() : ""}` };
+
+    git(["add", "--", ...addPaths]);
+    const commit = git(["commit", "-m", message]);
+    let pushOut = "";
+    if (push) pushOut = git(["push"]);
+
+    const warning = others.length
+      ? `\n\nAttention: ${others.length} autre(s) note(s) modifiee(s) non incluse(s) dans ce commit: ${others.join(", ")}.`
+      : "";
+    return { ok: true, output: `${commit.trim()}${pushOut ? "\n" + pushOut.trim() : ""}${warning}` };
   } catch (err) {
-    return { ok: false, output: err.stdout ?? String(err) };
+    return { ok: false, output: String(err.stdout ?? err.stderr ?? err) };
   }
 }
 
 // ── HTTP server ─────────────────────────────────────────────────────────────
 
 const server = http.createServer(async (req, res) => {
+  const hostHeader = String(req.headers.host ?? "");
+  if (!ALLOWED_HOSTS.has(hostHeader)) {
+    res.writeHead(403, { "Content-Type": "application/json; charset=utf-8" });
+    res.end(JSON.stringify({ error: "forbidden host" }));
+    return;
+  }
+
   const url = new URL(req.url, `http://${HOST}:${PORT}`);
   const send = (status, body, type = "application/json") => {
     res.writeHead(status, { "Content-Type": `${type}; charset=utf-8` });
@@ -133,8 +225,23 @@ const server = http.createServer(async (req, res) => {
       return;
     }
 
+    if (url.pathname === "/api/status" && req.method === "GET") {
+      const dirty = listDirtySlugs();
+      send(200, { branch: gitBranch(), ...dirty });
+      return;
+    }
+
     if (url.pathname === "/api/notes" && req.method === "GET") {
       send(200, listNotes());
+      return;
+    }
+
+    if (url.pathname === "/api/note" && req.method === "DELETE") {
+      const slug = url.searchParams.get("slug") ?? "";
+      if (!SLUG_RE.test(slug)) return send(400, { error: "invalid slug" });
+      const removed = deleteNote(slug);
+      if (!removed) return send(404, { error: "not found" });
+      send(200, { ok: true, slug });
       return;
     }
 
@@ -177,7 +284,8 @@ const server = http.createServer(async (req, res) => {
     if (url.pathname === "/api/publish" && req.method === "POST") {
       const body = await readJson(req);
       const message = body.message || "blog: update notes";
-      send(200, runPublish(message, Boolean(body.push)));
+      const slug = typeof body.slug === "string" && SLUG_RE.test(body.slug) ? body.slug : null;
+      send(200, runPublish(message, Boolean(body.push), slug));
       return;
     }
 
@@ -202,9 +310,50 @@ function readJson(req) {
   });
 }
 
-server.listen(PORT, HOST, () => {
-  console.log(`\n  NFW authoring tool running at http://${HOST}:${PORT}\n  (localhost only - never deployed. Stop with Ctrl+C.)\n`);
-});
+const isMain =
+  process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+
+if (process.argv.includes("--help") || process.argv.includes("-h")) {
+  console.log(`NFW local authoring server (local-first CMS).
+
+Usage: pnpm author            # start on http://127.0.0.1:8787
+       node scripts/authoring-server.mjs --help
+
+Environment:
+  NF_AUTHOR_PORT          listening port (default 8787)
+  NF_AUTHOR_CONTENT_DIR   content root override (default content/blog; tests)
+
+Endpoints (JSON, localhost only):
+  GET    /api/notes        list notes
+  GET    /api/note?slug=   read one note (FR + EN + frontmatter)
+  POST   /api/note         create/update a note
+  DELETE /api/note?slug=   delete FR + EN files
+  GET    /api/status       git branch + dirty slugs
+  POST   /api/validate     run build:blog + check:blog
+  POST   /api/publish      validate, stage, commit (optional push)
+`);
+  process.exit(0);
+}
+
+if (isMain) {
+  server.listen(PORT, HOST, () => {
+    console.log(`\n  NFW authoring tool running at http://${HOST}:${PORT}\n  (localhost only - never deployed. Stop with Ctrl+C.)\n`);
+  });
+}
+
+export {
+  parseFrontmatter,
+  wordCount,
+  readNote,
+  listNotes,
+  writeNote,
+  nextOrder,
+  deleteNote,
+  listDirtySlugs,
+  runValidate,
+  CONTENT_DIR,
+  SLUG_RE,
+};
 
 // ── Editor UI (self-contained HTML/CSS/JS) ─────────────────────────────────
 
@@ -227,8 +376,12 @@ const EDITOR_HTML = `<!doctype html>
   button.primary:hover { background:#1d4ed8; }
   button.warn { background:#7c2d12; border-color:#9a3412; }
   button.warn:hover { background:#9a3412; }
-  .wrap { display:grid; grid-template-columns:260px 1fr 1fr; height:calc(100vh - 49px); }
-  #list { border-right:1px solid #1f2937; overflow-y:auto; padding:8px; }
+  .wrap { display:grid; grid-template-columns:280px 1fr 1fr; height:calc(100vh - 49px); }
+  .wrap.preview-on { grid-template-columns:280px 1fr 1fr 1fr; }
+  #sidebar { display:flex; flex-direction:column; min-width:0; border-right:1px solid #1f2937; }
+  .filters { display:flex; flex-direction:column; gap:6px; padding:8px; border-bottom:1px solid #1f2937; }
+  .filters input, .filters select { background:#0b0d10; color:#e5e7eb; border:1px solid #374151; border-radius:6px; padding:6px 8px; font-size:12px; }
+  #list { flex:1; overflow-y:auto; padding:8px; }
   #list .note { padding:8px 10px; border-radius:8px; margin-bottom:4px; cursor:pointer; }
   #list .note:hover { background:#1f2937; }
   #list .note.active { background:#1e3a5f; }
@@ -263,12 +416,26 @@ const EDITOR_HTML = `<!doctype html>
   <div class="actions">
     <button id="newBtn" onclick="newNote()">+ Nouvelle note</button>
     <button onclick="saveNote()">💾 Enregistrer</button>
+    <button id="previewBtn" onclick="togglePreview()">👁 Aperçu</button>
     <button onclick="validate()">✓ Valider</button>
+    <button class="warn" onclick="deleteCurrent()">🗑 Supprimer</button>
     <button class="warn" onclick="publish()">🚀 Publier (git commit)</button>
   </div>
 </header>
-<div class="wrap">
-  <div id="list"></div>
+<div class="wrap" id="wrap">
+  <div id="sidebar">
+    <div class="filters">
+      <input id="search" placeholder="Rechercher (titre, slug, catégorie)" oninput="renderList()">
+      <select id="statusFilter" onchange="renderList()">
+        <option value="all">Toutes les notes</option>
+        <option value="draft">Brouillons</option>
+        <option value="published">Publiées</option>
+        <option value="dirty">Modifiées (git)</option>
+      </select>
+      <div id="gitinfo" style="font-size:11px;color:#6b7280"></div>
+    </div>
+    <div id="list"></div>
+  </div>
   <div class="col">
     <div class="col-head"><span>Métadonnées</span></div>
     <div class="meta">
@@ -290,7 +457,7 @@ const EDITOR_HTML = `<!doctype html>
     <textarea id="editor_en" spellcheck="false" oninput="onEdit()"></textarea>
   </div>
   <div class="col" style="display:none" id="previewCol">
-    <div class="col-head"><span>Aperçu</span><button onclick="togglePreview()">masquer</button></div>
+    <div class="col-head"><span>Aperçu (FR)</span><button onclick="togglePreview()">masquer</button></div>
     <div id="preview"></div>
   </div>
 </div>
@@ -299,29 +466,56 @@ const EDITOR_HTML = `<!doctype html>
 <script>
 var notes = [];
 var currentSlug = null;
+var dirty = false;
+var loading = false;
+var dirtySlugs = [];
+var gitBranchName = "";
 
 function $(id){ return document.getElementById(id); }
 
 function log(msg, ok){ var l=$("log"); l.style.display="block"; l.textContent = msg; l.style.color = ok===false ? "#f87171" : "#9ca3af"; }
 
+function markClean(){ dirty = false; $("newBtn").textContent = "+ Nouvelle note"; }
+function markDirty(){ if(loading) return; dirty = true; $("newBtn").textContent = "+ Nouvelle note •"; }
+
 async function api(path, opts){ var r = await fetch(path, opts); return await r.json(); }
 
-async function loadList(){
+async function loadData(){
   notes = await api("/api/notes");
+  var st = await api("/api/status");
+  dirtySlugs = st.slugs || [];
+  gitBranchName = st.branch || "";
+  $("gitinfo").textContent = "git: " + gitBranchName + (dirtySlugs.length ? " · " + dirtySlugs.length + " note(s) modifiee(s)" : " · propre");
+  renderList();
+}
+
+function renderList(){
+  var q = ($("search").value || "").toLowerCase().trim();
+  var filter = $("statusFilter").value;
   var list = $("list"); list.innerHTML = "";
+  var shown = 0;
   notes.forEach(function(n){
+    if(q && !((n.title+" "+n.slug+" "+(n.category||"")).toLowerCase().includes(q))) return;
+    if(filter === "draft" && n.status !== "draft") return;
+    if(filter === "published" && n.status === "draft") return;
+    if(filter === "dirty" && dirtySlugs.indexOf(n.slug) < 0) return;
+    shown++;
     var el = document.createElement("div");
     el.className = "note" + (n.slug === currentSlug ? " active" : "");
     var badge = '<span class="badge ' + n.status + '">' + n.status + "</span>";
-    el.innerHTML = '<div class="t">' + escapeHtml(n.title) + badge + "</div>" +
+    var dirt = dirtySlugs.indexOf(n.slug) >= 0 ? ' <span class="badge" style="background:#78350f;color:#fcd34d">git</span>' : "";
+    el.innerHTML = '<div class="t">' + escapeHtml(n.title) + badge + dirt + "</div>" +
       '<div class="m">' + n.date + " · " + n.words + " mots · " + escapeHtml(n.category) + "</div>";
     el.onclick = function(){ openNote(n.slug); };
     list.appendChild(el);
   });
+  if(!shown){ list.innerHTML = '<div style="padding:10px;color:#6b7280;font-size:12px">Aucune note.</div>'; }
 }
 
 async function openNote(slug){
+  if(dirty && !confirm("Modifications non enregistrees. Continuer et les perdre ?")) return;
   currentSlug = slug;
+  loading = true;
   var note = await api("/api/note?slug=" + encodeURIComponent(slug));
   $("f_title").value = note.frontmatter.title || "";
   $("f_titleEn").value = note.frontmatter.titleEn || "";
@@ -333,12 +527,16 @@ async function openNote(slug){
   $("f_excerptEn").value = note.frontmatter.excerptEn || "";
   $("editor_fr").value = note.fr;
   $("editor_en").value = note.en;
+  loading = false;
+  markClean();
   onEdit();
-  loadList();
+  renderList();
 }
 
 function newNote(){
+  if(dirty && !confirm("Modifications non enregistrees. Continuer et les perdre ?")) return;
   currentSlug = null;
+  loading = true;
   ["f_title","f_titleEn","f_excerpt","f_excerptEn"].forEach(function(id){ $(id).value = ""; });
   $("f_slug").value = "";
   $("f_category").value = "Économie politique";
@@ -346,7 +544,10 @@ function newNote(){
   $("f_status").value = "draft";
   $("editor_fr").value = "";
   $("editor_en").value = "";
+  loading = false;
+  markClean();
   onEdit();
+  renderList();
 }
 
 async function saveNote(){
@@ -367,7 +568,15 @@ async function saveNote(){
     en: $("editor_en").value
   };
   var r = await api("/api/note", { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify(body) });
-  if(r.ok){ log("Enregistré: " + slug); currentSlug = slug; loadList(); }
+  if(r.ok){ log("Enregistre: " + slug); currentSlug = slug; markClean(); loadData(); }
+  else { log("Erreur: " + (r.error || "inconnue"), false); }
+}
+
+async function deleteCurrent(){
+  if(!currentSlug){ log("Aucune note selectionnee.", false); return; }
+  if(!confirm("Supprimer definitivement " + currentSlug + " (FR + EN) ?")) return;
+  var r = await api("/api/note?slug=" + encodeURIComponent(currentSlug), { method:"DELETE" });
+  if(r.ok){ log("Supprime: " + currentSlug); currentSlug = null; markClean(); loadData(); }
   else { log("Erreur: " + (r.error || "inconnue"), false); }
 }
 
@@ -378,21 +587,36 @@ async function validate(){
 }
 
 async function publish(){
+  var target = currentSlug || "toutes les notes";
   var msg = prompt("Message de commit:", "blog: update " + (currentSlug || "notes"));
   if(!msg) return;
-  var push = confirm("Pousser (git push) après le commit ?");
-  log("Publication en cours...");
-  var r = await api("/api/publish", { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({ message: msg, push: push }) });
+  var push = confirm("Pousser (git push) apres le commit ?");
+  log("Publication en cours (" + target + ")...");
+  var r = await api("/api/publish", { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({ message: msg, push: push, slug: currentSlug }) });
   log(r.output, r.ok);
+  loadData();
 }
 
-function togglePreview(){ var c=$("previewCol"); c.style.display = c.style.display==="none" ? "" : "none"; }
+function togglePreview(){
+  var c=$("previewCol");
+  var on = c.style.display === "none";
+  c.style.display = on ? "" : "none";
+  $("wrap").className = "wrap" + (on ? " preview-on" : "");
+  $("previewBtn").textContent = on ? "👁 Masquer" : "👁 Aperçu";
+  onEdit();
+}
 
 function onEdit(){
   $("fr_words").textContent = $("editor_fr").value.trim().split(/\\s+/).filter(Boolean).length + " mots";
   $("en_words").textContent = $("editor_en").value.trim().split(/\\s+/).filter(Boolean).length + " mots";
   $("preview").innerHTML = renderMarkdown($("editor_fr").value);
+  markDirty();
 }
+
+window.addEventListener("beforeunload", function(e){ if(dirty){ e.preventDefault(); e.returnValue = ""; } });
+window.addEventListener("keydown", function(e){ if((e.ctrlKey||e.metaKey) && e.key === "s"){ e.preventDefault(); saveNote(); } });
+
+loadData();
 
 function escapeHtml(s){ return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
 
@@ -449,7 +673,6 @@ function renderTable(lines, start){
   return html;
 }
 
-loadList();
 </script>
 </body>
 </html>`;
