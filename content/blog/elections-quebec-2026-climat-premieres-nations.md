@@ -1,0 +1,135 @@
+---
+id: elections-quebec-2026-climat-premieres-nations
+order: 79
+title: "Climat et nations autochtones : ce que les partis proposent vraiment"
+titleEn: "Climate and Indigenous nations: what the parties actually propose"
+excerpt: "Le 5 octobre 2026, le Québec vote. La campagne parlera de taxes et
+  d'hôpitaux, mais deux dossiers décideront du siècle : la crise climatique et
+  les droits des 11 nations autochtones. Comparaison des programmes, mythes
+  démontés, et les questions qu'aucun parti ne devrait pouvoir esquiver."
+excerptEn: "On October 5, 2026, Quebec votes. The campaign will talk about
+  taxes and hospitals, but two files will decide the century: the climate
+  crisis and the rights of the 11 Indigenous nations. A comparison of the
+  platforms, myths dismantled, and the questions no party should be able to
+  dodge."
+category: Économie politique
+date: 2026-09-21
+status: published
+slug: elections-quebec-2026-climat-premieres-nations
+---
+
+Le 5 octobre 2026, le Québec vote. Les débats parleront de taxes, d'hôpitaux et de logements. Mais deux dossiers décideront du siècle, et ils occupent presque tout le silence de la campagne : **la crise climatique** et les droits des **11 nations autochtones**.
+
+Cette note ne prétend pas à la neutralité. Elle est écologiste, anticoloniale et assumée. Mais chaque chiffre est sourcé, daté, et vérifiable - et nous dirons aussi ce qui dérange nos propres préférences.
+
+## Les faits, avant les slogans
+
+Commençons par ce qui ne dépend d'aucun programme : l'état réel du Québec.
+
+La cible officielle est de **-37,5 % de gaz à effet de serre (GES) d'ici 2030**, par rapport à 1990. Le ministre de l'Environnement de la CAQ lui-même reconnaissait que « la marche à franchir est très haute ». Le secteur le plus pollueur n'est pas l'industrie : c'est **le transport, 43,3 % du bilan** (selon le plus récent inventaire cité par Radio-Canada).
+
+Le budget climat, lui, recule. La mise à jour 2026-2031 du Plan pour une économie verte (PEV) alloue **8,2 milliards $ sur cinq ans, contre 10,1 milliards $ dans le cadre précédent**. Les programmes de réduction des GES passent de 7,9 à **5,7 milliards $**. L'électrification des autobus urbains chute de 709 à **387 millions $**; le transport scolaire, de 459 à **150 millions $** (Radio-Canada, juin 2026). Seule l'adaptation augmente, à **1,3 milliard $ (+30 %)**.
+
+Autrement dit : on prépare le Québec à subir le climat qu'on refuse de freiner.
+
+Du côté autochtone, un chiffre dit tout. De 2007 à 2022, la participation électorale moyenne dans les communautés autochtones étudiées a été de **18,94 %, contre 67,88 % dans l'ensemble du Québec**. En 2022 : **14,66 % contre 66,15 %**, un écart de 51,49 points. À Wendake, elle atteint 59,85 %; à Akwesasne, **0 %**; à Kahnawake, **0,86 %** (Élections Québec, analyse DGE-6414).
+
+Ce n'est pas de l'apathie. Pour plusieurs nations, voter à une élection québécoise revient à reconnaître une autorité contestée sur des territoires non cédés. Pour d'autres, les obstacles sont concrets : bureaux éloignés, information mal adaptée, barrières linguistiques, méfiance envers des institutions qui refusent de nommer **le racisme systémique** qui les traverse.
+
+## Les cinq partis, sans détour
+
+| Parti (chef) | Cible GES | Énergie et transport | Enjeux autochtones | Position |
+| --- | --- | --- | --- | --- |
+| **CAQ** (Christine Fréchette) | -37,5 % en 2030 | PEV amputé de 1,9 G$; 200 M$ pour la SÉPAQ; chantier forestier et 144 M$ pour l'industrie | Continuité; refuse le principe de Joyce « dans toute sa portée »; traité Petapan non conclu | Reconnaissance de vocabulaire, sans réforme de fond |
+| **PLQ** (Charles Milliard) | jusqu'à -45 % en 2030 (congrès 2021) | Cadre financier « prudent », équilibre en 2029-2030, 11,9 G$ de promesses | Droits, accès aux services, langues autochtones, fédéralisme coopératif | « Plus poli dans le même cadre » |
+| **QS** (Ruba Ghazal, Sol Zanetti) | -37,5 % en 2030, carboneutre en 2050 | 23 G$ en 10 ans pour le transport collectif; gratuité pour les moins de 25 ans et les 65 ans et plus | Assume racisme systémique, principe de Joyce, justice territoriale; premier projet de loi coconstruit | Le plus clair sur les droits, mais dans une souveraineté que la majorité des Autochtones rejettent |
+| **PQ** (Paul St-Pierre Plamondon) | -42,5 % en 2034, « cible flexible » | Passe mobilité à 95 $/mois; efficacité énergétique comme « prochaine Baie-James » | Chapitre autochtone du Livre bleu toujours manquant; enjeux ramenés à la souveraineté | Souveraineté d'abord, nations ensuite |
+| **PCQ** (Éric Duhaime) | Aucune; abolition de la taxe carbone | Retrait du marché du carbone; relance du gaz de schiste de l'Utica | Développement économique, sans droits collectifs ni territoire | « On ne règle pas une relation coloniale avec un plan d'affaires » |
+
+Pour le détail complet des promesses par parti (logement, santé, impôts), voir [notre note sur les programmes de 2026](/blog/elections-provinciales-2026-programmes-partis-impacts).
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « Le Québec est un leader climatique mondial »
+
+**Ce qu'on nous dit** : grâce à l'hydroélectricité, le Québec ferait partie de l'élite verte de la planète.
+
+**La réalité** : une électricité propre ne rend pas une économie sobre. Le transport pèse **43,3 %** des émissions, et la cible de 2030 est déjà, selon les experts, hors d'atteinte. Surtout, Québec **coupe dans le budget qui finance la réduction** : -1,9 milliard $ sur cinq ans, autobus urbains presque divisés par deux. Un leader qui sabre son propre plan n'est pas un leader.
+
+### Mythe 2 : « La taxe carbone est un fardeau inutile »
+
+**Ce qu'on nous dit** : le PCQ promet d'abolir la taxe carbone, de quitter le marché du carbone et de suspendre la taxe sur l'essence. L'argent « retournerait aux Québécois ».
+
+**La réalité** : le marché du carbone est **la principale source de financement de l'action climatique du Québec**. L'abolir, c'est financer l'adaptation (inondations, érosion, canicules) par la dette ou par des coupes ailleurs. Le prix à la pompe baisse aujourd'hui; la facture climatique, elle, monte pour vos enfants.
+
+### Mythe 3 : « Le gaz de schiste nous rendrait riches et souverains »
+
+**Ce qu'on nous dit** : le PCQ promet d'exploiter le gaz de l'Utica pour « enrichir le Québec », réduire la dépendance aux États-Unis et générer **environ 9,4 milliards $ sur dix ans** et plus de 6 000 emplois par an.
+
+**La réalité** : la fracturation hydraulique est **interdite au Québec depuis 2022**, et pour des raisons qui n'ont pas disparu : eau, sols, méthane. Ensuite, l'argument de « souveraineté » ne tient pas : le plan prévoit d'**exporter les surplus vers l'Europe**, donc de vendre une ressource non renouvelable contre une dépendance nouvelle. Enfin, chaque dollar investi dans un puits de gaz est un dollar retiré à l'efficacité énergétique, qui est la vraie « prochaine Baie-James ».
+
+### Mythe 4 : « Les mines critiques sont incontournables, donc tout est permis »
+
+**Ce qu'on nous dit** : la transition électrique exige lithium, graphite et nickel; il faut ouvrir les mines, point.
+
+**La réalité** : le besoin est réel, la méthode ne l'est pas. Des **claims miniers sont octroyés en quelques clics, sans consultation des nations qui occupent le territoire**. Cinq Premières Nations, menées par Lac-Simon, ont exigé une refonte du processus; la communauté Kebaowek s'est même dotée de **sa propre loi** sur les consultations. À Lac-Simon, la nation s'est opposée au projet Novador, une mine à ciel ouvert de Fresnillo, allant jusqu'aux tribunaux.
+
+Un consentement libre, préalable et éclairé n'est pas une case à cocher. C'est la condition qui distingue une transition juste d'une nouvelle extraction coloniale.
+
+### Mythe 5 : « Les Premières Nations sont consultées »
+
+**Ce qu'on nous dit** : le gouvernement « dialogue de nation à nation », consulte, écoute.
+
+**La réalité** : consulter n'est pas consentir. La réforme du régime forestier a été dénoncée par des représentants des Premières Nations pour son **manque de transparence et l'absence de consultation adéquate**. Le refus de reconnaître pleinement le **principe de Joyce** - cette obligation de soins exempts de discrimination, nommée d'après Joyce Echaquan, morte à l'hôpital de Joliette le 28 septembre 2020 - reste emblématique. Et le **traité Petapan**, négocié par trois communautés innues depuis **1979**, n'est toujours pas conclu.
+
+### Mythe 6 : « L'indépendance se fera avec les Autochtones »
+
+**Ce qu'on nous dit** : le PQ et QS promettent de bâtir la souveraineté en partenariat avec les nations.
+
+**La réalité** : le **chapitre autochtone du Livre bleu du PQ est toujours manquant**; les chefs ont jugé la démarche « prématurée ». L'APNQL a rejeté sans équivoque le projet de constitution de la CAQ, qualifié de **colonial, centralisateur et incompatible** avec les droits des Premières Nations. Québec solidaire va le plus loin - projet de loi coconstruit, manifeste pour un pays « entièrement décolonisé » - mais inscrit ses engagements dans une souveraineté que la grande majorité des Autochtones rejettent.
+
+La leçon est claire : **on ne réclame pas sa propre souveraineté en niant celle des autres**. Une indépendance qui commence par subordonner les nations autochtones ne sera qu'un changement de drapeau sur la même relation coloniale.
+
+## Ce que ça change, concrètement
+
+Le climat et les traités ne sont pas des abstractions. Ce sont des factures, des trajets et des lits d'hôpitaux.
+
+**Pour votre portefeuille** : le PCQ abaisse le prix de l'essence et abolit la taxe carbone; le PQ promet une passe mobilité à **95 $/mois**; QS rend le transport collectif **gratuit pour les moins de 25 ans et les 65 ans et plus**, avec un crédit d'impôt de 20 % pour les autres. Le PLQ parie sur la rigueur : équilibre budgétaire en 2029-2030.
+
+**Pour votre santé et votre environnement** : moins de budget climat, c'est plus de canicules subies, plus d'érosion côtière et plus d'inondations non prévenues. À Rouyn-Noranda, la Fonderie Horne a déjà illustré le prix de l'inaction réglementaire.
+
+**Pour les communautés autochtones** : la différence entre un gouvernement qui « consulte » et un gouvernement qui **coconstruit** se mesure en droits, en services de santé et en territoires. Quand une élection provinciale n'intéresse que 14,66 % des électeurs autochtones, ce n'est pas un problème de motivation : c'est un verdict sur la relation coloniale.
+
+## Le test démocratique
+
+Comme l'écrivait l'avocat innu Nadir André, une campagne sérieuse devrait obliger chaque parti à répondre à des questions précises, pas à des vœux pieux.
+
+- **Reconnaît-il le racisme systémique** dans les services publics?
+- **S'engage-t-il à appliquer le principe de Joyce**, dans toute sa portée?
+- **Quelle place donne-t-il aux gouvernements autochtones** dans les décisions sur les ressources, les infrastructures et l'aménagement du territoire?
+- **Comment respecte-t-il les droits linguistiques autochtones**, et avec quel financement stable?
+- **Comment mesurera-t-il les progrès**, autrement qu'en comptant les comités?
+
+Aucun des cinq partis ne répond aujourd'hui à l'ensemble. C'est le vide que la campagne doit combler - ou avouer.
+
+## Ce que nous défendons
+
+Notre position est écologiste et anticoloniale, et elle assume de l'être.
+
+**Sur le climat** : la sortie des fossiles doit être **planifiée démocratiquement**, pas laissée au marché. Cela veut dire arrêter d'amputer le PEV, financer massivement le transport collectif et l'efficacité énergétique, et refuser le chantage au gaz de schiste comme « richesse ». La planification écologique n'est pas une punition : c'est la seule manière de garantir le confort de toutes et tous sans détruire la planète.
+
+**Sur les nations autochtones** : la relation doit passer de la **consultation au consentement**, du plan d'affaires aux droits. Cela veut dire appliquer le principe de Joyce partout, reconnaître le racisme systémique, conclure des traités comme Petapan, et intégrer les gouvernements autochtones **en amont** de toute décision sur le territoire.
+
+**Sur nos propres préférences** : oui, Québec solidaire est le parti qui assume le plus clairement ces mots. Non, cela ne suffit pas : une souveraineté portée sans les nations contre leur gré reproduirait l'injustice. La co-construction doit être une condition, pas un slogan.
+
+## Explorez dans le simulateur
+
+Notre [simulateur électoral provincial 2026](/simulateur-electoral) vous permet de comparer les programmes et de voir l'impact estimé sur votre portefeuille, vos impôts et votre quotidien. Activez les modules environnement et services publics, et regardez ce que chaque bulletin change réellement.
+
+Pour l'analyse complète des cinq plateformes au-delà du climat, lire [notre note du 15 septembre](/blog/elections-provinciales-2026-programmes-partis-impacts).
+
+> On ne sauve pas le climat en attendant le profit, et on ne décolonise pas en consultant des comités. On le fait en partageant le pouvoir - sur la production comme sur le territoire.
+
+---
+
+**Sources** : Élections Québec, *Vote autochtone au Québec : une participation faible et inégale* (analyse DGE-6414, 2026) · Radio-Canada, *Québec confirme revoir à la baisse son budget climatique* (juin 2026) · Radio-Canada, *Environnement : le bilan de la CAQ plombé par un « manque de cohérence et de vision »* · Radio-Canada / Nadir André, *Questions autochtones : le silence électoral* (3 septembre 2026) · APNQL, communiqué *Élections provinciales : l'APNQL invite les partis à bâtir ensemble un accès plus équitable aux services publics* (9 septembre 2026) · Radio-Canada, *Claims miniers : des Premières Nations exigent une implication accrue* (2026) · Radio-Canada, *Constitution et souveraineté : le non catégorique des chefs de l'APNQL* (2026) · La Presse, *Toutes les promesses des partis - Environnement* (10 septembre 2026) · La Presse, *Le PQ mise sur le transport durable et abordable* (12 août 2026) · La Presse, *Québec solidaire veut introduire la gratuité pour les jeunes* (12 septembre 2026) · La Presse, *Cadre financier du PLQ : des promesses de 11,9 milliards* (13 septembre 2026) · Parti conservateur du Québec, *Le PCQ veut enrichir le Québec grâce à son gaz naturel* (31 août 2026) · La Presse, *Livre bleu du Parti québécois : le chapitre manquant* (21 juin 2026) · Le Devoir, *Le PQ dépose un plan environnemental sans « mesures moralisatrices »* (2026).
