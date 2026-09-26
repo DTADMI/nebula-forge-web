@@ -34,7 +34,7 @@ Nous croyons que les décisions fiscales devraient être **éclairées par des d
 
 Un impôt de **1%/an sur la fortune > 2 M$** (modèle scandinave) réduit le Gini de ~0.45 à ~0.35 et finance des dépenses sociales significatives **sans déficit**. Ce n'est pas une opinion : la Norvège, le Danemark et la Suisse l'appliquent avec succès.
 
-### 2. L'UBI n'est pas « utopique » — il est chiffrable
+### 2. L'UBI n'est pas « utopique » - il est chiffrable
 
 Un dividende citoyen de **500$/mois** pour tou·te·s les adultes québécois coûte environ **~42 G$/an**. C'est ~32% du budget du Québec. Finançable avec un impôt sur la fortune modéré + une hausse du taux corporatif.
 
@@ -44,7 +44,7 @@ Passer le salaire minimum de 16,10$ à 20$/h sort environ 1,5 point de pourcenta
 
 ### 4. Le « ruissellement » ne ruisselle pas
 
-Le scénario ultra-capitaliste (flat tax 15%, aucun impôt sur la fortune, corporatif à 15%, salaire minimum réduit) produit un Gini de ~0.52, réduit les recettes fiscales de ~60%, et augmente le taux de pauvreté de 3 points — le tout avec un déficit budgétaire massif.
+Le scénario ultra-capitaliste (flat tax 15%, aucun impôt sur la fortune, corporatif à 15%, salaire minimum réduit) produit un Gini de ~0.52, réduit les recettes fiscales de ~60%, et augmente le taux de pauvreté de 3 points - le tout avec un déficit budgétaire massif.
 
 ## Limites du modèle
 

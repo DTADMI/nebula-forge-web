@@ -26,7 +26,7 @@ C'est, à peu de choses près, le système de santé québécois.
 
 Un médecin met **10 ans** à être formé. Une infirmière praticienne, **7 ans**. Un pharmacien, **6 ans**. Une infirmière clinicienne, **4 ans**. Un préposé aux bénéficiaires, **3 mois**. Tous ces gens savent faire des choses. Mais dans nos hôpitaux, une grande partie de leur savoir reste **légalement bloqué** derrière une signature qui coûte 10 ans à obtenir.
 
-Résultat : un médecin passe **30 à 40 % de son temps** sur des tâches qu'une infirmière praticienne, un pharmacien ou même un agent administratif pourrait faire aussi bien — souvent mieux, parce qu'ils ont été formés *spécifiquement* pour ça (Association médicale canadienne, 2023).
+Résultat : un médecin passe **30 à 40 % de son temps** sur des tâches qu'une infirmière praticienne, un pharmacien ou même un agent administratif pourrait faire aussi bien - souvent mieux, parce qu'ils ont été formés *spécifiquement* pour ça (Association médicale canadienne, 2023).
 
 **Ce n'est pas un problème de compétence. C'est un problème de pouvoir.**
 
@@ -44,7 +44,7 @@ Au 19e siècle, la médecine se professionnalise en Amérique du Nord. Les méde
 
 **C'est le modèle de la guilde médiévale transposé au 21e siècle :** un corps de métier fermé, avec ses propres règles d'entrée, ses propres normes, et un monopole légal sur un domaine. Sauf que dans le cas de la santé, ce monopole porte sur la vie des gens.
 
-Les autres professions (infirmières, pharmaciens, dentistes, sages-femmes, optométristes, physiothérapeutes) obtiennent progressivement leur propre reconnaissance — mais toujours **en dessous** et **sous la supervision** du corps médical. On leur concède des « actes délégués », pas des autonomies réelles.
+Les autres professions (infirmières, pharmaciens, dentistes, sages-femmes, optométristes, physiothérapeutes) obtiennent progressivement leur propre reconnaissance - mais toujours **en dessous** et **sous la supervision** du corps médical. On leur concède des « actes délégués », pas des autonomies réelles.
 
 > **Au Moyen Âge, les barbiers avaient le droit de saigner les malades. Today, un inhalothérapeute qui a 4 ans de formation spécialisée sur les voies respiratoires ne peut pas ajuster un ventilateur sans ordonnance médicale.**
 
@@ -53,7 +53,7 @@ Les autres professions (infirmières, pharmaciens, dentistes, sages-femmes, opto
 
 ## Voyage dans le temps : comment les grandes civilisations répartissaient les soins
 
-Avant de réformer, regardons comment les meilleurs systèmes de l'histoire ont résolu ce problème — car c'est un problème que **chaque civilisation a dû résoudre, et que plusieurs ont mieux résolu que nous.**
+Avant de réformer, regardons comment les meilleurs systèmes de l'histoire ont résolu ce problème - car c'est un problème que **chaque civilisation a dû résoudre, et que plusieurs ont mieux résolu que nous.**
 
 ### 1. L'Égypte ancienne (3000-500 av. J.-C.) : la spécialisation sans hiérarchie rigide
 
@@ -61,21 +61,21 @@ Les papyrus médicaux égyptiens (Ebers, Edwin Smith, ~1550 av. J.-C.) décriven
 
 ### 2. Rome et la santé publique (IIe av. - IIIe ap. J.-C.) : l'État qui investit dans les infrastructures
 
-Rome a compris un truc que nous réapprenons à peine : **la santé est une affaire publique**. Aqueducs, égouts, bains publics, contrôle des aliments — Rome a investi massivement dans ce qu'on appelle aujourd'hui la « prévention primaire ». Le *Collegium Medicorum* (débuts des guildes de médecins) n'a jamais limité l'accès aux soins pour le peuple. **Le résultat : une espérance de vie urbaine que l'Europe n'a retrouvée qu'au 19e siècle.**
+Rome a compris un truc que nous réapprenons à peine : **la santé est une affaire publique**. Aqueducs, égouts, bains publics, contrôle des aliments - Rome a investi massivement dans ce qu'on appelle aujourd'hui la « prévention primaire ». Le *Collegium Medicorum* (débuts des guildes de médecins) n'a jamais limité l'accès aux soins pour le peuple. **Le résultat : une espérance de vie urbaine que l'Europe n'a retrouvée qu'au 19e siècle.**
 
 ### 3. Les bimaristans islamiques (IXe-XIVe siècle) : l'hôpital public universel
 
-C'est peut-être l'exemple le plus inspirant de l'histoire. Les *bimaristans* (de « bimar » = malade, et « -stan » = lieu) étaient des **hôpitaux publics gratuits**, financés par des fondations de bienfaisance (*waqf*), ouverts à **tous — sans distinction de race, de religion, de genre ou de nationalité** (comme le décrit l'Encyclopaedia Iranica).
+C'est peut-être l'exemple le plus inspirant de l'histoire. Les *bimaristans* (de « bimar » = malade, et « -stan » = lieu) étaient des **hôpitaux publics gratuits**, financés par des fondations de bienfaisance (*waqf*), ouverts à **tous - sans distinction de race, de religion, de genre ou de nationalité** (comme le décrit l'Encyclopaedia Iranica).
 
-Le premier grand bimaristan, à Bagdad (fondé vers 805 par Harun al-Rashid), employait des **médecins spécialistes ET des praticiens de santé**, mais aussi des **pharmaciens** avec des boutiques intégrées, des **infirmiers**, et des **administrateurs-médecins**. C'est dans le monde islamique médiéval que **la pharmacie s'est séparée de la médecine** comme profession distincte — sans créer de hiérarchie paralysante.
+Le premier grand bimaristan, à Bagdad (fondé vers 805 par Harun al-Rashid), employait des **médecins spécialistes ET des praticiens de santé**, mais aussi des **pharmaciens** avec des boutiques intégrées, des **infirmiers**, et des **administrateurs-médecins**. C'est dans le monde islamique médiéval que **la pharmacie s'est séparée de la médecine** comme profession distincte - sans créer de hiérarchie paralysante.
 
 > **Il y a plus de 1 000 ans, Bagdad avait des hôpitaux publics gratuits, ouverts à tous, avec des pharmaciens intégrés et des services sociaux. Montréal en 2026 a 28 semaines d'attente. C'est pas une crise du « public », c'est une régression civilisationnelle.**
 
 ### 4. Les feldshers soviétiques (XIXe-XXe siècle) : résoudre une pénurie par délégation
 
-Quand la Russie tsariste — puis l'URSS — a fait face à une pénurie massive de médecins dans les zones rurales, elle a créé le **feldsher** : un praticien de santé « semi-professionnel » formé en 2-3 ans, capable de traiter les affections courantes, accoucher, et référer les cas graves. Un ancêtre direct des « physician assistants » modernes.
+Quand la Russie tsariste - puis l'URSS - a fait face à une pénurie massive de médecins dans les zones rurales, elle a créé le **feldsher** : un praticien de santé « semi-professionnel » formé en 2-3 ans, capable de traiter les affections courantes, accoucher, et référer les cas graves. Un ancêtre direct des « physician assistants » modernes.
 
-Résultat documenté par le NEJM (1968) et l'OMS : **des soins de base disponibles partout**, là où les médecins universitaires ne voulaient pas aller. Le feldsher n'était pas un « médecin au rabais » — c'était un praticien **formé pour répondre à un besoin précis**, avec un périmètre clair.
+Résultat documenté par le NEJM (1968) et l'OMS : **des soins de base disponibles partout**, là où les médecins universitaires ne voulaient pas aller. Le feldsher n'était pas un « médecin au rabais » - c'était un praticien **formé pour répondre à un besoin précis**, avec un périmètre clair.
 
 ### 5. Les « médecins aux pieds nus » chinois (1960s-1980s) : la santé pour 800 millions de ruraux
 
@@ -89,9 +89,9 @@ Le résultat (OMS, années 1970) : un bond spectaculaire de l'espérance de vie 
 
 Cuba est le seul pays du monde à avoir construit la répartition des tâches **autour de la relation** plutôt que de l'hôpital. Chaque **consultorio** (cabinet de quartier) accueille un **médecin de famille + une infirmière** qui vivent *dans le quartier* qu'ils desservent. Ils connaissent chaque famille, chaque asthmatique, chaque diabétique. Les polycliniques coordonnent 20-40 équipes.
 
-Résultat : **~33 000 médecins de famille pour 11 millions d'habitants** (1:2 500), plus de 6 % du PIB en santé, et des résultats de santé comparables aux États-Unis pour **1/15e du coût** — parce que les problèmes sont attrapés *avant* qu'ils ne deviennent des urgences hospitalières.
+Résultat : **~33 000 médecins de famille pour 11 millions d'habitants** (1:2 500), plus de 6 % du PIB en santé, et des résultats de santé comparables aux États-Unis pour **1/15e du coût** - parce que les problèmes sont attrapés *avant* qu'ils ne deviennent des urgences hospitalières.
 
-> **Cuba a misé sur le maillon le plus cheap du système — la prévention de proximité — et a gagné. Nous, on mise sur le maillon le plus cher — l'hôpital curatif — et on perd.**
+> **Cuba a misé sur le maillon le plus cheap du système - la prévention de proximité - et a gagné. Nous, on mise sur le maillon le plus cher - l'hôpital curatif - et on perd.**
 
 ---
 
@@ -131,7 +131,7 @@ Pour les pharmaciens : l'étude Rx OUTMAP au Nouveau-Brunswick a évalué des ph
 
 Au Royaume-Uni, le programme *Pharmacy First* (2024) permet aux pharmaciens de prescrire pour 7 affections courantes. L'évaluation préliminaire montre : **désengorgement des urgences, zéro incident de sécurité rapporté.**
 
-> **Le vrai danger pour la sécurité des patients, ce n'est pas l'infirmière qui ajuste une prescription — c'est le patient qui abandonne parce qu'il n'a pas pu voir un médecin en 28 semaines.**
+> **Le vrai danger pour la sécurité des patients, ce n'est pas l'infirmière qui ajuste une prescription - c'est le patient qui abandonne parce qu'il n'a pas pu voir un médecin en 28 semaines.**
 
 
 ---
@@ -148,9 +148,9 @@ La séparation hôpital-pharmacie coûte **des vies et des milliards.** Pourquoi
 - **Erreurs de médication au congé** : quand le patient quitte l'hôpital avec une ordonnance mal communiquée, le pharmacien communautaire est le dernier rempart. Mais sans accès au dossier hospitalier, il doit souvent **deviner**.
 - Le cas classique : un patient sort de l'hôpital avec 3 nouveaux médicaments, 2 arrêtés, 1 dose modifiée. Son pharmacien voit l'ancienne liste. Le patient prend mal sa dose. **Réhospitalisation évitable.**
 
-Une étude récente (BMJ Open, 2025) montre que la **réconciliation médicamenteuse dirigée par un pharmacien** à l'hôpital — c'est-à-dire un pharmacien intégré à l'équipe hospitalière qui vérifie tous les médicaments — réduit les erreurs de médication et génère des **économies nettes** (moins de réhospitalisations, moins d'effets indésirables).
+Une étude récente (BMJ Open, 2025) montre que la **réconciliation médicamenteuse dirigée par un pharmacien** à l'hôpital - c'est-à-dire un pharmacien intégré à l'équipe hospitalière qui vérifie tous les médicaments - réduit les erreurs de médication et génère des **économies nettes** (moins de réhospitalisations, moins d'effets indésirables).
 
-**Au Québec**, les pharmaciens hospitaliers existent mais leur pouvoir est limité : ils conseillent, ils ne prescrivent pas (sauf exceptions). La loi 41 (2015, en vigueur progressivement) élargit enfin leur rôle — prescriptions pour affections mineures, ajustements de doses, prolongation d'ordonnances — mais le changement est **trop lent et trop timide.**
+**Au Québec**, les pharmaciens hospitaliers existent mais leur pouvoir est limité : ils conseillent, ils ne prescrivent pas (sauf exceptions). La loi 41 (2015, en vigueur progressivement) élargit enfin leur rôle - prescriptions pour affections mineures, ajustements de doses, prolongation d'ordonnances - mais le changement est **trop lent et trop timide.**
 
 **Aux Pays-Bas**, chaque patient a un « pharmacien attitré » qui gère l'ensemble de son dossier médicamenteux, peu importe le prescripteur. Résultat : le taux d'erreurs médicamenteuses y est **parmi les plus bas d'Europe** (OCDE, 2024).
 
@@ -158,18 +158,18 @@ Une étude récente (BMJ Open, 2025) montre que la **réconciliation médicament
 
 ---
 
-## Mythe 3 : « Les soins dentaires, c'est du luxe — on peut les garder au privé »
+## Mythe 3 : « Les soins dentaires, c'est du luxe - on peut les garder au privé »
 
 ### Ce qu'on nous dit
 > « Le gouvernement n'a pas les moyens de payer les couronnes de tout le monde. Les dents, c'est pas la vie ou la mort. »
 
 ### La réalité
 
-**Environ 95 % des soins dentaires au Canada sont financés privément.** C'est le seul domaine de la santé entièrement livré au marché — et les résultats sont prévisibles.
+**Environ 95 % des soins dentaires au Canada sont financés privément.** C'est le seul domaine de la santé entièrement livré au marché - et les résultats sont prévisibles.
 
 Une carie non traitée → infection → abcès → septicémie → **décès**. Oui, des gens meurent de problèmes dentaires évitables en Amérique du Nord. Les urgences dentaires représentent **1 à 3 % de toutes les visites aux urgences** aux États-Unis, et la plupart auraient été évitées avec des soins préventifs.
 
-Et l'écart d'accès est violent : **37 % des Canadiens sans assurance privée** n'ont pas vu de dentiste en 2023, contre 17 % de ceux avec une couverture (Statistique Canada, 2024). Le régime canadien de soins dentaires (RCSD) lancé en 2024 couvre maintenant les enfants, les aînés et les personnes handicapées à faible revenu — un progrès. Mais il exclut encore une grande partie de la population.
+Et l'écart d'accès est violent : **37 % des Canadiens sans assurance privée** n'ont pas vu de dentiste en 2023, contre 17 % de ceux avec une couverture (Statistique Canada, 2024). Le régime canadien de soins dentaires (RCSD) lancé en 2024 couvre maintenant les enfants, les aînés et les personnes handicapées à faible revenu - un progrès. Mais il exclut encore une grande partie de la population.
 
 **La solution n'est pas de tout couvrir à 100 % demain.** C'est :
 1. Intégrer les **soins dentaires préventifs** (nettoyage, dépistage) dans le régime public
@@ -180,18 +180,18 @@ Et l'écart d'accès est violent : **37 % des Canadiens sans assurance privée**
 
 ---
 
-## Mythe 4 : « L'anesthésie, c'est trop risqué pour la déléguer — ça prend un médecin »
+## Mythe 4 : « L'anesthésie, c'est trop risqué pour la déléguer - ça prend un médecin »
 
 ### Ce qu'on nous dit
 > « L'anesthésie est le domaine le plus dangereux de la médecine. Un patient peut mourir en 30 secondes. Seuls les anesthésistes formés 13 ans peuvent gérer ça. »
 
 ### La réalité
 
-Aux États-Unis, les **Certified Registered Nurse Anesthetists (CRNA)** pratiquent l'anesthésie de façon autonome depuis plus de 150 ans. Ils administrent **plus de 50 millions d'anesthésies par an**, souvent sans supervision médicale directe — notamment dans les régions rurales où aucun anesthésiste n'est disponible. Les études comparatives (Cochrane, 2016) ne montrent **aucune différence de sécurité** entre les CRNA et les anesthésistes pour les interventions à risque standard.
+Aux États-Unis, les **Certified Registered Nurse Anesthetists (CRNA)** pratiquent l'anesthésie de façon autonome depuis plus de 150 ans. Ils administrent **plus de 50 millions d'anesthésies par an**, souvent sans supervision médicale directe - notamment dans les régions rurales où aucun anesthésiste n'est disponible. Les études comparatives (Cochrane, 2016) ne montrent **aucune différence de sécurité** entre les CRNA et les anesthésistes pour les interventions à risque standard.
 
 Au Royaume-Uni, les **Operating Department Practitioners (ODP)** assistent les anesthésistes et gèrent des aspects techniques de l'anesthésie. En Suède et aux Pays-Bas, les **infirmières anesthésistes** sont la norme depuis des décennies.
 
-Au Canada, la Société canadienne des anesthésiologistes (SCA) maintient que l'anesthésie est une **pratique médicale exclusive** — malgré la preuve internationale du contraire. Les infirmières anesthésistes n'existent tout simplement pas au Canada. **C'est un monopole pur et dur, pas une décision fondée sur les données.**
+Au Canada, la Société canadienne des anesthésiologistes (SCA) maintient que l'anesthésie est une **pratique médicale exclusive** - malgré la preuve internationale du contraire. Les infirmières anesthésistes n'existent tout simplement pas au Canada. **C'est un monopole pur et dur, pas une décision fondée sur les données.**
 
 Résultat : les hôpitaux ruraux au Canada ferment leurs blocs opératoires faute d'anesthésiste, alors qu'une infirmière anesthésiste formée pourrait tenir le bloc pour 80 % des interventions courantes.
 
@@ -200,7 +200,7 @@ Résultat : les hôpitaux ruraux au Canada ferment leurs blocs opératoires faut
 
 ---
 
-## Mythe 5 : « La hiérarchie médicale est naturelle — quelqu'un doit diriger »
+## Mythe 5 : « La hiérarchie médicale est naturelle - quelqu'un doit diriger »
 
 ### Ce qu'on nous dit
 > « Dans une équipe de soins, il faut bien un chef. Le médecin a la formation la plus longue. C'est logique que ce soit lui qui prenne les décisions finales. »
@@ -211,44 +211,44 @@ Ce qu'on appelle « hiérarchie naturelle » est en fait une **construction hist
 
 Le modèle **Buurtzorg aux Pays-Bas** est la preuve inverse : 10 000 infirmières en équipes autogérées, **sans cadres intermédiaires**, sans hiérarchie médicale. Résultat : satisfaction patient et employé **parmi les plus élevées d'Europe**, coûts **inférieurs** au modèle traditionnel. Parce que les infirmières décident *ensemble* de ce qui est le mieux pour chaque patient, sans attendre une signature.
 
-Les **équipes interprofessionnelles** québécoises (GMF) montrent aussi la voie : quand médecin, infirmière, pharmacien, nutritionniste et travailleur social travaillent en **co-responsabilité**, pas en subordination, les résultats s'améliorent (inscriptions accrues, visites programmées, accessibilité sans rendez-vous — Strumpf et al., 2017).
+Les **équipes interprofessionnelles** québécoises (GMF) montrent aussi la voie : quand médecin, infirmière, pharmacien, nutritionniste et travailleur social travaillent en **co-responsabilité**, pas en subordination, les résultats s'améliorent (inscriptions accrues, visites programmées, accessibilité sans rendez-vous - Strumpf et al., 2017).
 
-> **Un chef d'orchestre ne dirige pas parce qu'il joue de tous les instruments. Il dirige parce qu'il coordonne ceux qui les jouent. Le médecin devrait être un chef d'orchestre, pas un dictateur — et surtout pas un goulot d'étranglement.**
-
----
+> **Un chef d'orchestre ne dirige pas parce qu'il joue de tous les instruments. Il dirige parce qu'il coordonne ceux qui les jouent. Le médecin devrait être un chef d'orchestre, pas un dictateur - et surtout pas un goulot d'étranglement.**
 
 ---
 
-## Mythe 6 : « La médecine naturelle/alternative, c'est la liberté de choix — et ça ne fait de mal à personne »
+---
+
+## Mythe 6 : « La médecine naturelle/alternative, c'est la liberté de choix - et ça ne fait de mal à personne »
 
 ### Ce qu'on nous dit
 > « Si les gens préfèrent l'homéopathie, les huiles essentielles ou l'acupuncture à la médecine conventionnelle, c'est leur droit. La médecine officielle est vendue aux pharmas de toute façon. Au moins le naturel, c'est sans danger. »
 
 ### La réalité
 
-Ce mythe est **le plus triste** de la série. Pas parce qu'il est faux — il l'est — mais parce qu'il révèle que le capitalisme a réussi à **détruire la confiance dans la science** au point que des gens préfèrent de l'eau sucrée à un médicament qui marche.
+Ce mythe est **le plus triste** de la série. Pas parce qu'il est faux - il l'est - mais parce qu'il révèle que le capitalisme a réussi à **détruire la confiance dans la science** au point que des gens préfèrent de l'eau sucrée à un médicament qui marche.
 
 **Voici comment le capitalisme fabrique la méfiance envers la science :**
 
 1. **L'industrie pharmaceutique ment effectivement.** Purdue Pharma a menti sur l'OxyContin (500 000 morts). L'industrie du sucre a caché ses études. L'industrie du tabac a nié le cancer pendant 40 ans. Chaque scandale réel fabrique **10 000 sceptiques légitimes**.
 
-2. **La médecine conventionnelle devient inabordable.** Quand un flacon d'insuline coûte 300 $ et qu'un homéopathe coûte 80 $, le « choix » est forcé par le prix — pas par la conviction. C'est le capitalisme qui crée le problème (inabordabilité), puis le « marché des alternatives » qui vend la « solution » (moins chère, inefficace).
+2. **La médecine conventionnelle devient inabordable.** Quand un flacon d'insuline coûte 300 $ et qu'un homéopathe coûte 80 $, le « choix » est forcé par le prix - pas par la conviction. C'est le capitalisme qui crée le problème (inabordabilité), puis le « marché des alternatives » qui vend la « solution » (moins chère, inefficace).
 
 3. **Les réseaux sociaux amplifient le scepticisme.** L'algorithme de Facebook/YouTube/TikTok favorise le contenu controversé et émotionnel. Une vidéo qui dit « Big Pharma vous cache ce remède miracle » fera 10× plus de vues qu'une vidéo qui explique le mécanisme d'action d'un médicament. La science est chiante. Le complot est excitant.
 
-4. **Les communautés marginalisées sont les plus ciblées.** Les discriminations réelles dans le système de santé (personnes racisées, autochtones, trans) fabriquent une méfiance **légitime** — mais les charlatans la captent pour vendre leurs produits.
+4. **Les communautés marginalisées sont les plus ciblées.** Les discriminations réelles dans le système de santé (personnes racisées, autochtones, trans) fabriquent une méfiance **légitime** - mais les charlatans la captent pour vendre leurs produits.
 
-5. **L'industrie du bien-être (wellness) pèse 6 800 milliards de dollars** — plus que la pharmaceutique. Gwyneth Paltrow, Goop, les influenceurs Instagram : ils vendent des jus détox, des cristaux, des bracelets magnétiques à des prix délirants. **Le capitalisme a trouvé le produit parfait : un produit qui ne peut pas échouer, parce que si tu ne guéris pas, c'est que « tu n'y croyais pas assez ».**
+5. **L'industrie du bien-être (wellness) pèse 6 800 milliards de dollars** - plus que la pharmaceutique. Gwyneth Paltrow, Goop, les influenceurs Instagram : ils vendent des jus détox, des cristaux, des bracelets magnétiques à des prix délirants. **Le capitalisme a trouvé le produit parfait : un produit qui ne peut pas échouer, parce que si tu ne guéris pas, c'est que « tu n'y croyais pas assez ».**
 
 ### Les données
 
-La revue Cochrane (2024) sur l'homéopathie pour les infections respiratoires chez l'enfant conclut : **« Aucune preuve de bénéfice au-delà du placebo. »** L'évaluation du gouvernement australien (NHMRC, 2024) confirme : **environ 42 % des essais cliniques homéopathiques présentent un risque élevé de biais** — et quand on ne garde que les études rigoureuses, l'effet disparaît.
+La revue Cochrane (2024) sur l'homéopathie pour les infections respiratoires chez l'enfant conclut : **« Aucune preuve de bénéfice au-delà du placebo. »** L'évaluation du gouvernement australien (NHMRC, 2024) confirme : **environ 42 % des essais cliniques homéopathiques présentent un risque élevé de biais** - et quand on ne garde que les études rigoureuses, l'effet disparaît.
 
 La méta-analyse systématique de PMC (2023) sur toutes les méta-analyses homéopathiques conclut : **« aucune condition médicale pour laquelle il existe des preuves fiables que l'homéopathie est efficace. »**
 
 **Et le « au moins, c'est sans danger » ?** Faux. Les « remèdes naturels » interagissent avec les vrais médicaments, causent des hémorragies, des hépatites fulminantes (compléments à base de plantes), et surtout **retardent le traitement**. Un cancer traité à l'homéopathie pendant 6 mois avant d'aller voir un vrai oncologue, c'est un cancer qui était soignable et qui ne l'est plus. Steve Jobs lui-même a refusé la chirurgie pour son cancer du pancréas pendant 9 mois, préférant les traitements alternatifs. Résultat : il est mort d'un cancer qui avait un taux de survie de 95 % avec la chirurgie conventionnelle.
 
-> **L'homéopathie, c'est de l'eau dans laquelle on a dilué une molécule jusqu'à ce qu'il n'en reste plus une seule — puis on prétend que l'eau se « souvient » de la molécule. Si l'eau se souvenait de tout ce qu'on y a mis, une baignoire serait un cours d'histoire.**
+> **L'homéopathie, c'est de l'eau dans laquelle on a dilué une molécule jusqu'à ce qu'il n'en reste plus une seule - puis on prétend que l'eau se « souvient » de la molécule. Si l'eau se souvenait de tout ce qu'on y a mis, une baignoire serait un cours d'histoire.**
 
 ### Comment la gauche devrait répondre
 
@@ -256,17 +256,17 @@ La réponse de gauche à ce problème **n'est pas « croyez aveuglément en la s
 
 1. **Rendre la médecine conventionnelle GRATUITE et ACCESSIBLE.** Si personne ne choisit entre payer son loyer et payer ses médicaments, l'attrait des alternatives « pas chères » disparaît. La gratuité totale est le meilleur antidote au charlatanisme.
 
-2. **Réguler l'industrie du bien-être avec les mêmes standards que la pharmaceutique.** Aujourd'hui, un complément alimentaire peut être vendu sans preuve d'efficacité ni de sécurité. Exiger des preuves cliniques pour tout produit à allégation santé — comme on le fait pour les médicaments.
+2. **Réguler l'industrie du bien-être avec les mêmes standards que la pharmaceutique.** Aujourd'hui, un complément alimentaire peut être vendu sans preuve d'efficacité ni de sécurité. Exiger des preuves cliniques pour tout produit à allégation santé - comme on le fait pour les médicaments.
 
-3. **Interdire la publicité pour les « thérapies » non prouvées.** Si tu ne peux pas prouver que ton bracelet magnétique guérit l'arthrite, tu n'as pas le droit d'en faire la pub. Aujourd'hui, Goop peut dire n'importe quoi sur son site. La FTC américaine lui a juste infligé une amende de 145 000 $ — soit 0,05 % de son chiffre d'affaires annuel.
+3. **Interdire la publicité pour les « thérapies » non prouvées.** Si tu ne peux pas prouver que ton bracelet magnétique guérit l'arthrite, tu n'as pas le droit d'en faire la pub. Aujourd'hui, Goop peut dire n'importe quoi sur son site. La FTC américaine lui a juste infligé une amende de 145 000 $ - soit 0,05 % de son chiffre d'affaires annuel.
 
-4. **Investir dans l'éducation scientifique dès l'école primaire.** La littératie scientifique n'est pas un luxe — c'est un vaccin cognitif. Apprendre à lire une étude, à distinguer corrélation et causalité, à repérer un biais de sélection. Le modèle finlandais (n°1 mondial en résistance à la désinformation) intègre la littératie médiatique dès le primaire.
+4. **Investir dans l'éducation scientifique dès l'école primaire.** La littératie scientifique n'est pas un luxe - c'est un vaccin cognitif. Apprendre à lire une étude, à distinguer corrélation et causalité, à repérer un biais de sélection. Le modèle finlandais (n°1 mondial en résistance à la désinformation) intègre la littératie médiatique dès le primaire.
 
-5. **Démocratiser la recherche médicale.** Quand la recherche est financée par les pharmas, elle est perçue comme biaisée — et elle l'est souvent. Une recherche publique, transparente, avec des résultats publiés obligatoirement (y compris les résultats négatifs), reconstruit la confiance.
+5. **Démocratiser la recherche médicale.** Quand la recherche est financée par les pharmas, elle est perçue comme biaisée - et elle l'est souvent. Une recherche publique, transparente, avec des résultats publiés obligatoirement (y compris les résultats négatifs), reconstruit la confiance.
 
-6. **Intégrer les thérapies complémentaires validées dans le système public.** Pas l'homéopathie — l'acupuncture pour certaines douleurs chroniques (efficacité modérée mais documentée), la méditation pour l'anxiété, la physiothérapie préventive. Si le système public les offre gratuitement, il coupe l'herbe sous le pied du privé.
+6. **Intégrer les thérapies complémentaires validées dans le système public.** Pas l'homéopathie - l'acupuncture pour certaines douleurs chroniques (efficacité modérée mais documentée), la méditation pour l'anxiété, la physiothérapie préventive. Si le système public les offre gratuitement, il coupe l'herbe sous le pied du privé.
 
-> **La réponse au charlatanisme n'est pas « taisez-vous et croyez les docteurs ». C'est un système de santé gratuit, transparent, et démocratique — où personne n'a BESOIN de croire aux miracles parce que les soins qui marchent sont déjà disponibles sans condition.**
+> **La réponse au charlatanisme n'est pas « taisez-vous et croyez les docteurs ». C'est un système de santé gratuit, transparent, et démocratique - où personne n'a BESOIN de croire aux miracles parce que les soins qui marchent sont déjà disponibles sans condition.**
 
 ## La stratégie intégrée pour Montréal
 
@@ -274,7 +274,7 @@ Voici le plan complet, qui combine la répartition des tâches, l'intégration h
 
 ---
 
-### Volet 1 : Équipes de soins primaires élargies — modèle cubain adapté
+### Volet 1 : Équipes de soins primaires élargies - modèle cubain adapté
 
 **Inspiration :** Cuba (consultorios), Buurtzorg (autogestion), GMF québécois (interprofessionnel)
 
@@ -305,7 +305,7 @@ Voici le plan complet, qui combine la répartition des tâches, l'intégration h
 - Un pharmacien hospitalier **intégré à l'équipe de sortie** réconcilie tous les médicaments AVANT le départ
 - Le dossier est transmis **instantanément** au pharmacien communautaire via le DSQ (Dossier Santé Québec)
 - Le pharmacien communautaire fait un suivi téléphonique à J+3, J+15, J+30 pour les patients à risque
-- Chaque patient a un **pharmacien désigné** — comme aux Pays-Bas — responsable de l'ensemble de son dossier médicamenteux
+- Chaque patient a un **pharmacien désigné** - comme aux Pays-Bas - responsable de l'ensemble de son dossier médicamenteux
 
 **Bonification :** permettre aux pharmaciens de **prescrire pour toutes les affections listées « mineures »** (pas seulement les 7 actuelles au Québec, mais les 32 de l'Ontario, étendues) + **ajuster toute dose chronique** sans nouvelle ordonnance.
 
@@ -313,7 +313,7 @@ Voici le plan complet, qui combine la répartition des tâches, l'intégration h
 
 ### Volet 3 : Soins dentaires intégrés au public préventif
 
-- **Intégrer l'hygiéniste dentaire dans les USQ** — dépistage, nettoyage, éducation (coût : 50 000-70 000 $/an par hygiéniste)
+- **Intégrer l'hygiéniste dentaire dans les USQ** - dépistage, nettoyage, éducation (coût : 50 000-70 000 $/an par hygiéniste)
 - **Cliniques dentaires publiques** dans les CLSC avec dentistes et hygiénistes pour soins de base
 - **Équipes mobiles scolaires** visitant les écoles primaires 2× par an (dépistage + vernis fluoré)
 - **Dental therapists** formés (modèle Saskatchewan historique + Australie) pour les régions éloignées et les communautés autochtones
@@ -325,14 +325,14 @@ Voici le plan complet, qui combine la répartition des tâches, l'intégration h
 
 ### Volet 4 : Anesthésie par infirmières spécialisées
 
-- Créer un programme de **Certified Registered Nurse Anesthetist (CRNA) québécois** — formation de 2 ans post-bac en sciences infirmières
+- Créer un programme de **Certified Registered Nurse Anesthetist (CRNA) québécois** - formation de 2 ans post-bac en sciences infirmières
 - Autoriser la pratique autonome pour les chirurgies à risque standard (classe ASA I-II)
 - Supervision médicale obligatoire pour les cas complexes (ASA III-IV)
 - Déployer prioritairement dans les **régions sans anesthésiste** (Côte-Nord, Abitibi, Gaspésie), où des blocs opératoires sont fermés faute de personnel
 
 ---
 
-### Volet 5 : Professions sous-utilisées — déplafonnement
+### Volet 5 : Professions sous-utilisées - déplafonnement
 
 | Profession | Action | Impact |
 |---|---|---|
@@ -344,7 +344,7 @@ Voici le plan complet, qui combine la répartition des tâches, l'intégration h
 
 ---
 
-### Volet 6 : Gouvernance et formation — casser le monopole par en haut et par en bas
+### Volet 6 : Gouvernance et formation - casser le monopole par en haut et par en bas
 
 **Par en haut (gouvernance) :**
 - Réformer les **collèges professionnels** : séparer la fonction de « protection du public » (légitime) de la fonction de « défense du territoire professionnel » (illégitime et contre-productive). Créer un **Titre d'Acte Unifié** : si 3 professions peuvent démontrer une compétence équivalente pour un acte, l'acte est ouvert aux 3.
@@ -393,7 +393,7 @@ La répartition des tâches en santé n'est pas une question technique. C'est un
 
 L'histoire nous le montre : **chaque fois qu'une civilisation a élargi le cercle des soignants** (les barbiers-chirurgiens médiévaux, les feldshers soviétiques, les barefoot doctors chinois, les consultorios cubains, les infirmières anesthésistes américaines, les Buurtzorg néerlandais), elle a **gagné en couverture, en équité et en efficacité.**
 
-Et chaque fois qu'une profession a rétréci ce cercle pour protéger son turf, elle a **perdu en accès et en résultats** — même si ses membres individuels y ont gagné.
+Et chaque fois qu'une profession a rétréci ce cercle pour protéger son turf, elle a **perdu en accès et en résultats** - même si ses membres individuels y ont gagné.
 
 **Le système de santé québécois a une pénurie de soignants ? Non. Il a une abondance de soignants sous-utilisés et un monopole qui les empêche de travailler.**
 
@@ -407,20 +407,20 @@ Le problème n'est pas de former plus de médecins. C'est de **libérer les 320 
 
 ### Répartition des tâches et champs de pratique
 1. Springer (2024). « Effects of task-shifting from PCPs to nurses ». Human Resources for Health
-2. University of Toronto DLSPH (2026). « Expanded Scope: NPs, Pharmacists, Paramedics — Evidence Brief »
+2. University of Toronto DLSPH (2026). « Expanded Scope: NPs, Pharmacists, Paramedics - Evidence Brief »
 3. Strumpf, E. et al. (2017). « Impact of team-based primary care in Quebec (GMF) ». Journal of Health Economics
 4. Journal for Nurse Practitioners (2024). « NP-Pharmacist Collaboration in Telehealth »
 
 ### Pharmacie et hôpital
 5. PMC (2024). « Evaluation of Professional Pharmacy Activities under Advanced Agreements (EPAP) in Quebec »
-6. BMJ Open (2025). « Pharmacist-led medication reconciliation in CKD — Cost-Benefit »
+6. BMJ Open (2025). « Pharmacist-led medication reconciliation in CKD - Cost-Benefit »
 7. Frontiers in Pharmacology (2024). « Pragmatic trial: hospital pharmacist reconciliation »
 8. Community Pharmacy England (2024). « Pharmacy First service »
 9. John et al. (2025). « Pharmacist prescribing for minor ailments in Canada ». BMJ Open
 
 ### Soins dentaires et optométrie
 10. Canadian Dental Association (2023). « Bridging the Financial Gap: Dental Care Ecosystem »
-11. Statistique Canada (2024). « Enquête sur la santé dans les collectivités canadiennes — soins dentaires »
+11. Statistique Canada (2024). « Enquête sur la santé dans les collectivités canadiennes - soins dentaires »
 12. Canadian Association of Optometrists (2026). « National Strategy and Scope Expansion »
 
 ### Anesthésie
@@ -445,4 +445,4 @@ Le problème n'est pas de former plus de médecins. C'est de **libérer les 320 
 
 ---
 
-*Dernière mise à jour : 5 septembre 2026. Document vivant — signalez-nous des données, études ou exemples pertinents.*
+*Dernière mise à jour : 5 septembre 2026. Document vivant - signalez-nous des données, études ou exemples pertinents.*

@@ -17,7 +17,7 @@ Chaque produit que nous bâtissons commence par la même question : à quoi ress
 
 C'est cette question qui est à l'origine de **Nebula Forge Digital Studio**. Nous bâtissons une gamme de produits numériques dans les jeux, les plateformes sociales, la finance et les outils créatifs.
 
-Notre produit phare, **QuestHunt**, est déjà en ligne — il transforme la façon dont les gens explorent les villes à travers des aventures ludiques. Derrière lui, toute une série de projets passionnants prend forme.
+Notre produit phare, **QuestHunt**, est déjà en ligne - il transforme la façon dont les gens explorent les villes à travers des aventures ludiques. Derrière lui, toute une série de projets passionnants prend forme.
 
 ## Ce que nous bâtissons
 

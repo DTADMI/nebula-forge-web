@@ -63,7 +63,19 @@ describe("check-french-accents guard", () => {
       const result = runGuard(dir);
       expect(result.status).toBe(1);
       expect(result.stderr).toContain("{oo}");
-      expect(result.stderr.toLowerCase()).toContain("mojibake");
+      expect(result.stderr.toLowerCase()).toContain("cp1252");
+    } finally {
+      fs.rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
+  it("fails on an em-dash in any content file", () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), "nfw-accents-"));
+    try {
+      writeNote(dir, "emdash.md", "Une phrase — avec un tiret cadratin.");
+      const result = runGuard(dir);
+      expect(result.status).toBe(1);
+      expect(result.stderr).toContain("U+2014");
     } finally {
       fs.rmSync(dir, { recursive: true, force: true });
     }

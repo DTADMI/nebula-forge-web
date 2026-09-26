@@ -8,7 +8,7 @@ titleEn: "Restorative justice, prisons, and alternatives: when every prison
 excerpt: 40 000 détenus au Canada coûtent 5 G$/an. La justice réparatrice coûte
   3x moins cher que le tribunal et réduit la récidive de 30%. Et si on
   redirigeait une partie du budget carcéral vers le logement, la santé mentale
-  et la prévention — ce qui marche VRAIMENT ?
+  et la prévention - ce qui marche VRAIMENT ?
 excerptEn: 40 000 prisoners in Canada cost 5 G$/year. Restorative justice costs
   3x less than court and cuts reoffending by 30%. What if we redirected part of
   the carceral budget toward housing, mental health, and prevention - what
@@ -19,7 +19,7 @@ status: published
 slug: justice-reparatrice-prisons-alternatives-couts-prevention
 ---
 
-Le Canada détient environ **40 000 personnes** dans ses prisons fédérales et provinciales. Coût annuel : **~5 milliards de dollars** (125 000$ par détenu·e par an). Taux de récidive dans les 2 ans suivant la libération : **~40%**. La prison est l'institution la plus chère et la moins efficace de l'État — et pourtant, on continue d'en construire.
+Le Canada détient environ **40 000 personnes** dans ses prisons fédérales et provinciales. Coût annuel : **~5 milliards de dollars** (125 000$ par détenu·e par an). Taux de récidive dans les 2 ans suivant la libération : **~40%**. La prison est l'institution la plus chère et la moins efficace de l'État - et pourtant, on continue d'en construire.
 
 ## Le coût réel des prisons
 
@@ -41,12 +41,12 @@ Pour mettre 125 000$ en perspective, cela représente **plus que les frais de sc
 
 Le programme Jerry Lee (Australie + Royaume-Uni, 1995-2004) est l'évaluation la plus rigoureuse jamais menée sur la justice réparatrice :
 
-- **12 essais randomisés contrôlés** (RCT) — le gold standard scientifique
+- **12 essais randomisés contrôlés** (RCT) - le gold standard scientifique
 - **2 231 délinquants, 1 179 victimes**
 - **Résultat** : réduction significative de la récidive, 80%+ de satisfaction des victimes
 - **Coût** : 3x moins cher qu'un procès classique
 
-Le mécanisme est simple : au lieu de demander « quelle punition pour l'accusé ? », la justice réparatrice demande « comment réparer le tort causé à la victime et à la communauté ? » Ce n'est pas du laxisme — c'est PLUS exigeant que la prison. Le délinquant doit faire face à sa victime, admettre sa responsabilité, et élaborer un plan concret de réparation.
+Le mécanisme est simple : au lieu de demander « quelle punition pour l'accusé ? », la justice réparatrice demande « comment réparer le tort causé à la victime et à la communauté ? » Ce n'est pas du laxisme - c'est PLUS exigeant que la prison. Le délinquant doit faire face à sa victime, admettre sa responsabilité, et élaborer un plan concret de réparation.
 
 ### D'autres modèles qui fonctionnent
 
@@ -87,19 +87,19 @@ Aucun des scénarios catastrophes prédits par les opposants ne s'est réalisé.
 
 ### « C'est du laxisme. Les criminels doivent être punis. »
 
-La justice réparatrice est PLUS exigeante que la prison — elle force le délinquant à faire face à sa victime, à admettre sa responsabilité, et à RÉPARER concrètement. La prison est passive : on s'assoit dans une cellule et on attend.
+La justice réparatrice est PLUS exigeante que la prison - elle force le délinquant à faire face à sa victime, à admettre sa responsabilité, et à RÉPARER concrètement. La prison est passive : on s'assoit dans une cellule et on attend.
 
 ### « On ne peut pas faire ça pour les crimes violents. »
 
-La justice réparatrice ne Remplace pas l'incarcération pour les crimes violents graves — elle la COMPLÈTE. La sécurité publique prime. Mais même en prison, des programmes de dialogue victime-délinquant existent (Sycamore Tree, UK). Les victimes qui y participent rapportent une réduction significative de leur peur et de leur colère.
+La justice réparatrice ne Remplace pas l'incarcération pour les crimes violents graves - elle la COMPLÈTE. La sécurité publique prime. Mais même en prison, des programmes de dialogue victime-délinquant existent (Sycamore Tree, UK). Les victimes qui y participent rapportent une réduction significative de leur peur et de leur colère.
 
 ### « Ça coûte trop cher. »
 
-Faux. Chaque dollar investi en prévention rapporte 2-25$ en coûts évités (Washington State Institute for Public Policy, analyse de centaines de programmes). La question n'est pas le coût — c'est sur QUOI on dépense.
+Faux. Chaque dollar investi en prévention rapporte 2-25$ en coûts évités (Washington State Institute for Public Policy, analyse de centaines de programmes). La question n'est pas le coût - c'est sur QUOI on dépense.
 
 ### « Les gens ne se sentiront pas en sécurité. »
 
-Le sentiment de sécurité est légitime. Mais la sécurité RÉELLE ne vient pas de plus de prisons — elle vient de communautés où les gens ont un toit, un revenu, des services de santé mentale, et des alternatives à la criminalité. Medellín (Colombie) est passée de 380 homicides/100k à 20/100k en investissant dans des bibliothèques, des écoles et des transports, pas dans des prisons.
+Le sentiment de sécurité est légitime. Mais la sécurité RÉELLE ne vient pas de plus de prisons - elle vient de communautés où les gens ont un toit, un revenu, des services de santé mentale, et des alternatives à la criminalité. Medellín (Colombie) est passée de 380 homicides/100k à 20/100k en investissant dans des bibliothèques, des écoles et des transports, pas dans des prisons.
 
 ## Ce que le simulateur permet d'explorer
 
@@ -107,14 +107,14 @@ Notre simulateur de redistribution intègre désormais un module **Crime & Préc
 
 - ✅ **Cercles de justice réparatrice** : activez/désactivez et voyez l'impact sur la récidive et la population carcérale
 - ✅ **Équipes civiles de crise (CAHOOTS)** : redirigez les appels non-criminels vers des professionnel·les de santé
-- ✅ **Housing First** : logement garanti sans condition — réduction de la criminalité de survie
-- ✅ **Décriminalisation des drogues** : modèle portugais — impact sur le marché noir et les arrestations
+- ✅ **Housing First** : logement garanti sans condition - réduction de la criminalité de survie
+- ✅ **Décriminalisation des drogues** : modèle portugais - impact sur le marché noir et les arrestations
 - ✅ **Justice réparatrice vs punitive** : comparez les coûts et les résultats
 - ✅ **Alternatives à l'incarcération** : peines communautaires, travaux d'intérêt général, cercles de guérison
 
 ## 🔗 Explorez
 
-👉 **[Accéder au simulateur](/simulator)** — activer le mode expert, section « Crime & Précarité »
+👉 **[Accéder au simulateur](/simulator)** - activer le mode expert, section « Crime & Précarité »
 
 👉 **[Consulter la documentation complète sur la justice réparatrice](/docs)**
 

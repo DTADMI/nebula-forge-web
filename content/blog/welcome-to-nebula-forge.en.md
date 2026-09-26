@@ -2,7 +2,7 @@ Every product we build starts with the same question: what would the world look 
 
 That question is why **Nebula Forge Digital Studio** exists. We are building a portfolio of digital products across gaming, social platforms, finance, and creative tools.
 
-Our flagship product, **QuestHunt**, is already live — transforming how people explore cities through gamified adventures. Behind it, a pipeline of exciting projects is taking shape.
+Our flagship product, **QuestHunt**, is already live - transforming how people explore cities through gamified adventures. Behind it, a pipeline of exciting projects is taking shape.
 
 ## What We're Building
 

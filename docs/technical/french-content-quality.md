@@ -37,9 +37,9 @@ guard that now blocks them.
 2. **English titles quoted inside a French note keep their English spelling.**
    Do not add French accents to proper names or English titles, even when they
    contain a word that looks French (`Evolution`, `Education`, `Regulation`).
-3. **Use a plain ASCII hyphen (`-`), never an em-dash (U+2014), in new content.**
-   The root NF rule forbids U+2014 in committed files. (Existing notes still
-   contain em-dashes; see "Known remaining work" below.)
+3. **Use a plain ASCII hyphen (`-`), never an em-dash (U+2014), in any content
+   file.** The root NF rule forbids U+2014 in committed files. The guard now
+   enforces this on every `content/blog/*.md` file (FR and EN).
 4. **Never leave an NF placeholder (`{O}`, `{E}`, `{oo}`, ...) in committed
    content.** Resolve tokens before writing the file.
 
@@ -48,14 +48,18 @@ guard that now blocks them.
 `scripts/check-french-accents.mjs` enforces the rule. It runs as part of
 `pnpm check:blog`, which the pre-commit hook and CI already run.
 
-The guard checks each French note (`content/blog/*.md`, excluding `.en.md`) for:
+The guard processes every `content/blog/*.md` file (FR and `.en.md`) and checks:
+
+- **Em-dash (U+2014)** in any content file - fails; use an ASCII hyphen.
+- **Mojibake signatures** (`Ã©`, `â€`, `\uFFFD`, `Â«` / `Â»`).
+- **Unreplaced placeholders** (`{oo}`, `{E}`, ...).
+
+And, for French notes only (excluding `.en.md`):
 
 - **Unaccented French words** from a curated denylist
   (`scripts/french-accent-denylist.json`), e.g. `mecanisme`, `allegorie`,
   `Etats`. The denylist is matched with Unicode-aware word boundaries, so
   `clé` is not mistaken for `cle`.
-- **Mojibake signatures** (`Ã©`, `â€`, `\uFFFD`, `Â«` / `Â»`).
-- **Unreplaced placeholders** (`{oo}`, `{E}`, ...).
 - **An advisory accent-density floor** (20 accents per 1000 letters). A file
   far below the floor is a strong signal of whole-file accent stripping. This
   is a warning, not a failure, because link-heavy notes naturally sit lower.
@@ -95,14 +99,14 @@ guard and asserts the expected pass/fail result.
 
 ## Known remaining work
 
-- **Em-dashes.** 14 French notes still contain U+2014 em-dashes that predate the
-  root "no em-dash" rule. They render correctly, so they were left out of the
-  accent repair to keep that diff reviewable. Normalizing them is tracked
-  separately.
 - **Homographs.** The guard cannot detect an accent stripped from a word whose
   unaccented form is also valid French (`marche` / `marché`, `cote` / `côté`,
   `a` / `à`). Those require reading the sentence. Prefer a full read of any new
   note before publishing.
+- **Repo-wide em-dashes.** All 784 em-dashes in `content/blog` (22 files, FR and
+  EN) were normalized to ASCII hyphens on 2026-09-26 and the guard now blocks
+  new ones. Other NFW files (`AGENTS.md`, some `docs/`) still contain em-dashes
+  that predate the root rule; normalizing those is a separate cleanup.
 
 ## Related documents
 

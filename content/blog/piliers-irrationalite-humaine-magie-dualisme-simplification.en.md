@@ -1,4 +1,4 @@
-# The Three Pillars of Human Irrationality — Magic, Dualism, and the Simplification Trap
+# The Three Pillars of Human Irrationality - Magic, Dualism, and the Simplification Trap
 
 > Nebula Forge Digital Studio · Political Psychology & Society
 
@@ -6,7 +6,7 @@
 
 Why do intelligent people believe crystals cure cancer? Why do we see the world in good vs. evil, left vs. right, us vs. them? Why do we prefer a simple, false explanation over a complex, true one?
 
-The answer lies in three cognitive pillars, documented by decades of research. These aren't moral failings. They're **fundamental properties of the human mind** — and capitalism exploits them systematically.
+The answer lies in three cognitive pillars, documented by decades of research. These aren't moral failings. They're **fundamental properties of the human mind** - and capitalism exploits them systematically.
 
 ---
 
@@ -16,29 +16,29 @@ In 2014, a study published in *SAGE Open* stated: **belief in magic is a fundame
 
 This isn't a bug. It's a **byproduct of our cognitive architecture**. Cognitive psychology research (Helsinki, 2021) shows that paranormal, superstitious, magical, and supernatural (PSMS) beliefs rest on four universal biases:
 
-1. **Agency detection**: seeing intent behind random events. A noise in the forest? A predator, not the wind. Survival favored hyper-detection — and today, we "detect" conspiracies, synchronicities, signs.
+1. **Agency detection**: seeing intent behind random events. A noise in the forest? A predator, not the wind. Survival favored hyper-detection - and today, we "detect" conspiracies, synchronicities, signs.
 
 2. **Confirmation bias**: seeking evidence that confirms what we already believe, ignoring what contradicts it.
 
 3. **Teleological thinking**: everything has a purpose, a reason for being. "Why is this disease happening to ME?" The materialist answer (chance + biology) is unsatisfying. The magical answer (karma, cosmic lesson) is comforting.
 
-4. **Proportionality bias**: big events must have big causes. JFK's assassination CAN'T be the work of one man with a rifle. There MUST be a massive conspiracy — because the effect is massive.
+4. **Proportionality bias**: big events must have big causes. JFK's assassination CAN'T be the work of one man with a rifle. There MUST be a massive conspiracy - because the effect is massive.
 
-A study in the *Journal for the Scientific Study of Religion* (2023) examined the evolutionary drivers of magic. Conclusion: **magic, religion, and science coexist. Secularization doesn't eliminate magical belief — it displaces it.**
+A study in the *Journal for the Scientific Study of Religion* (2023) examined the evolutionary drivers of magic. Conclusion: **magic, religion, and science coexist. Secularization doesn't eliminate magical belief - it displaces it.**
 
 People no longer believe in fairies. They believe in crystals, the law of attraction, synchronicities, quantum healing, manifestation.
 
 Capitalism has turned this predisposition into a **$6.8 trillion market** (the global wellness industry). Coaches sell "manifestation" at $5,000 per seminar. Goop sells jade eggs to insert into the vagina to "balance energies." Cryptocurrency is financial magic: you say the right words (blockchain, DeFi, Web3), perform the right ritual (HODL), and wealth appears.
 
-> We don't believe in magic because we're stupid. We believe in it because our brains are wired to see intentions everywhere — and capitalism has built a global industry to sell magic *rebranded*.
+> We don't believe in magic because we're stupid. We believe in it because our brains are wired to see intentions everywhere - and capitalism has built a global industry to sell magic *rebranded*.
 
 ---
 
-## Pillar 2: Dualism — The Imaginary Natural Law of Opposition
+## Pillar 2: Dualism - The Imaginary Natural Law of Opposition
 
 In 2015, a team of psychologists published a striking finding in *PubMed*: **adults are intuitive mind-body dualists**. We spontaneously separate mind from body. This tendency emerges at age 3-4 and persists even in self-declared materialists.
 
-Subsequent studies (*Nature Scientific Reports*, 2023; *Cognitive Science*, 2023) refined the mechanism: dualism interacts with essentialism. We believe everything has an "essence" — and that this essence determines whether it belongs to category A or category B.
+Subsequent studies (*Nature Scientific Reports*, 2023; *Cognitive Science*, 2023) refined the mechanism: dualism interacts with essentialism. We believe everything has an "essence" - and that this essence determines whether it belongs to category A or category B.
 
 Cognitive dualism extends far beyond mind/body questions. It produces **binary thinking**:
 - Good / Evil
@@ -50,7 +50,7 @@ Cognitive dualism extends far beyond mind/body questions. It produces **binary t
 - Market / State
 - Capitalism / Communism
 
-We spontaneously — pre-rationally — believe everything has an opposite, even when reality is a **spectrum, not a dichotomy**.
+We spontaneously - pre-rationally - believe everything has an opposite, even when reality is a **spectrum, not a dichotomy**.
 
 How capitalism exploits this pillar:
 
@@ -60,28 +60,28 @@ How capitalism exploits this pillar:
 4. **Gamification**: won/lost, us vs. them, competitive ranking. The world is a leaderboard.
 5. **Privilege discourse**: privileged/unprivileged as binary, instead of an intersectional spectrum where every person is simultaneously advantaged on some axes and disadvantaged on others.
 
-> Dualism is the most dangerous pillar because it's invisible. We don't even realize we think in oppositions. Capitalism didn't invent binary thinking — but it industrialized it more effectively than any system before it.
+> Dualism is the most dangerous pillar because it's invisible. We don't even realize we think in oppositions. Capitalism didn't invent binary thinking - but it industrialized it more effectively than any system before it.
 
 ---
 
 ## Pillar 3: Simplification and the Occam Trap
 
-We prefer simple explanations. Occam's razor isn't just a philosophical principle — it's a **deep cognitive mechanism**, experimentally documented (*Cognitive Psychology*, 2024). We value cognitive efficiency: an explanation that solves the problem with minimal mental effort is perceived as more satisfying. It's adaptive — conserving cognitive energy was crucial for survival.
+We prefer simple explanations. Occam's razor isn't just a philosophical principle - it's a **deep cognitive mechanism**, experimentally documented (*Cognitive Psychology*, 2024). We value cognitive efficiency: an explanation that solves the problem with minimal mental effort is perceived as more satisfying. It's adaptive - conserving cognitive energy was crucial for survival.
 
 But here's the trap, and it's fascinating.
 
-A recent study published on OSF (2025) discovered a major counterintuitive finding: **people who endorse conspiracy theories do NOT prefer simple explanations. They prefer COMPLEX explanations that *overfit* the data** — meaning they explain TOO MUCH, accounting for every detail, even those that don't need explanation.
+A recent study published on OSF (2025) discovered a major counterintuitive finding: **people who endorse conspiracy theories do NOT prefer simple explanations. They prefer COMPLEX explanations that *overfit* the data** - meaning they explain TOO MUCH, accounting for every detail, even those that don't need explanation.
 
-The crucial difference: it's not simplicity they're seeking. It's **CERTAINTY**. An explanation that accounts for EVERYTHING — every event, every anomaly, every coincidence — eliminates uncertainty. It's false, but comforting.
+The crucial difference: it's not simplicity they're seeking. It's **CERTAINTY**. An explanation that accounts for EVERYTHING - every event, every anomaly, every coincidence - eliminates uncertainty. It's false, but comforting.
 
 Capitalism exploits this pillar industrially:
 - **Conspiracy theories as product**: clicks, engagement, ads. A conspiracy is a viral product.
 - **Clickbait journalism**: simplistic headlines for complex problems.
-- **Political slogans**: "Make America Great Again" — 5 words to explain all your problems.
+- **Political slogans**: "Make America Great Again" - 5 words to explain all your problems.
 - **Miracle solutions**: this pill, this diet, this method, this *hack*.
 - **Influencers**: simple, false answers to complex, true questions.
 
-> The problem isn't that people prefer simple explanations. The problem is that capitalism has industrialized the production of simple, false explanations — because they generate more clicks, views, and money than complex, true ones.
+> The problem isn't that people prefer simple explanations. The problem is that capitalism has industrialized the production of simple, false explanations - because they generate more clicks, views, and money than complex, true ones.
 
 ---
 
@@ -112,19 +112,19 @@ If people understood that:
 
 ...capitalism would face an existential threat. Its business model depends on exploiting our cognitive vulnerabilities.
 
-> Human irrationality isn't a bug — it's a market. And capitalism is the best seller that market has ever had.
+> Human irrationality isn't a bug - it's a market. And capitalism is the best seller that market has ever had.
 
 ---
 
 ## What the Left Should Do
 
-1. **Teach cognitive biases in school.** Not as an elective — as a core civic competency, on par with reading, writing, and arithmetic. A citizen who doesn't know their own biases is a manipulable citizen.
+1. **Teach cognitive biases in school.** Not as an elective - as a core civic competency, on par with reading, writing, and arithmetic. A citizen who doesn't know their own biases is a manipulable citizen.
 
 2. **Create media that rewards complexity.** Subsidize long-form, nuanced journalism that refuses false symmetries and simplistic explanations. A 20-minute article with no clear "villain."
 
 3. **Build platforms whose algorithm optimizes understanding, not engagement.** A public platform without ads, tracking, or time-maximization. An algorithm whose KPI is "learned something" rather than "scrolled for 47 minutes."
 
-4. **Rehabilitate the complex "we."** The left should display its internal disagreements as a strength — proof that you can think in nuances *and still act together*. Unity doesn't require uniformity.
+4. **Rehabilitate the complex "we."** The left should display its internal disagreements as a strength - proof that you can think in nuances *and still act together*. Unity doesn't require uniformity.
 
 5. **Use the same biases for good.** If humans are wired for magic, let's tell *magical* stories about solidarity and mutual aid. If humans think in dualism, let's create a collective "us" (class, community, species) against a structural problem (capital, climate breakdown). If humans want simple explanations, let's explain r > g in one sentence.
 
@@ -134,13 +134,13 @@ If people understood that:
 
 The Nebula Forge redistribution simulator is a direct response to these three pillars:
 
-- **Against magic**: it exposes MECHANISMS. No hidden forces — sliders, rates, visible and adjustable equations. Economics is political choices, not mysterious forces.
+- **Against magic**: it exposes MECHANISMS. No hidden forces - sliders, rates, visible and adjustable equations. Economics is political choices, not mysterious forces.
 
-- **Against dualism**: the 0-100 economic spectrum replaces the false capitalism/communism dichotomy with a continuous gradient. You're not "capitalist" or "socialist" — you're at 43 on a spectrum, with specific policies.
+- **Against dualism**: the 0-100 economic spectrum replaces the false capitalism/communism dichotomy with a continuous gradient. You're not "capitalist" or "socialist" - you're at 43 on a spectrum, with specific policies.
 
 - **Against simplification**: the 18 modules show that the economy is a complex system where everything interacts. But each individual module is simple enough to understand, and the interconnections are visible.
 
-> The simulator is a tool for **cognitive literacy applied to economics**. It doesn't tell you what to think. It shows you *how* to think — and how to protect yourself from your own brain.
+> The simulator is a tool for **cognitive literacy applied to economics**. It doesn't tell you what to think. It shows you *how* to think - and how to protect yourself from your own brain.
 
 ---
 
@@ -148,9 +148,9 @@ The Nebula Forge redistribution simulator is a direct response to these three pi
 
 Humans aren't irrational by accident. We're irrational in **predictable, structured, documentable** ways. And this predictable irrationality is the most profitable raw material of surveillance capitalism.
 
-Magic, dualism, and simplification aren't sins — they're emergent properties of our brains. The problem isn't that they exist. The problem is that capitalism exploits them 24/7, with algorithms optimized by armies of behavioral psychology PhDs.
+Magic, dualism, and simplification aren't sins - they're emergent properties of our brains. The problem isn't that they exist. The problem is that capitalism exploits them 24/7, with algorithms optimized by armies of behavioral psychology PhDs.
 
-The answer isn't to become perfectly rational — that's impossible, and believing you're rational is the greatest bias of all. The answer is to **understand how we're being manipulated**, and to build institutions, media, and platforms that protect us from our own brains.
+The answer isn't to become perfectly rational - that's impossible, and believing you're rational is the greatest bias of all. The answer is to **understand how we're being manipulated**, and to build institutions, media, and platforms that protect us from our own brains.
 
 > An economic system that depends on human irrationality to survive is a system that's **afraid of the truth**. And a system that's afraid of the truth is a system that can be defeated by it.
 

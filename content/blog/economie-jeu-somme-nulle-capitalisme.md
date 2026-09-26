@@ -14,10 +14,10 @@ status: published
 slug: economie-jeu-somme-nulle-capitalisme
 ---
 
-# L'économie est un jeu à somme nulle — et le capitalisme vous ment à ce sujet
+# L'économie est un jeu à somme nulle - et le capitalisme vous ment à ce sujet
 
-> **Propriétaire** : Nebula Forge Digital Studio — **Dernière mise à jour** : 10 septembre 2026
-> **Catégorie** : Économie politique — **Temps de lecture** : 30 minutes
+> **Propriétaire** : Nebula Forge Digital Studio - **Dernière mise à jour** : 10 septembre 2026
+> **Catégorie** : Économie politique - **Temps de lecture** : 30 minutes
 
 ---
 
@@ -25,23 +25,23 @@ slug: economie-jeu-somme-nulle-capitalisme
 
 En 2025, le 1 % le plus riche du Canada détenait **24 % de toute la richesse du pays.** Le top 10 % en détenait **53 %.** Le top 20 % : **69 %.** (PBO, 2025)
 
-Pendant ce temps, l'écart de revenu a atteint un **record historique** de 47,1 points de pourcentage — le plus élevé depuis qu'on mesure cette donnée. (StatCan, 2024)
+Pendant ce temps, l'écart de revenu a atteint un **record historique** de 47,1 points de pourcentage - le plus élevé depuis qu'on mesure cette donnée. (StatCan, 2024)
 
 L'année 2025 a empiré la situation : l'écart a continué de se creuser parce que les gains boursiers ont profité aux plus riches, tandis que les salaires des plus pauvres stagnaient. (StatCan, T1 2025)
 
-Et pourtant, on vous répète depuis 40 ans que « l'économie est un jeu à somme positive » — que la richesse des uns ne vient PAS de l'appauvrissement des autres. Que la croissance profite à tout le monde. Que quand les riches s'enrichissent, tout le monde en bénéficie.
+Et pourtant, on vous répète depuis 40 ans que « l'économie est un jeu à somme positive » - que la richesse des uns ne vient PAS de l'appauvrissement des autres. Que la croissance profite à tout le monde. Que quand les riches s'enrichissent, tout le monde en bénéficie.
 
-**Cet article va démontrer que c'est faux — et que le mensonge est délibéré.**
+**Cet article va démontrer que c'est faux - et que le mensonge est délibéré.**
 
 ---
 
 ## Ce qu'on nous dit
 
-> « L'économie de marché n'est pas un jeu à somme nulle. Quand quelqu'un crée de la valeur, tout le monde en profite. La richesse se crée, elle ne se transfère pas. C'est pour ça que le capitalisme est meilleur que le socialisme — tout le monde peut gagner. »
+> « L'économie de marché n'est pas un jeu à somme nulle. Quand quelqu'un crée de la valeur, tout le monde en profite. La richesse se crée, elle ne se transfère pas. C'est pour ça que le capitalisme est meilleur que le socialisme - tout le monde peut gagner. »
 
 ## La réalité
 
-**L'économie capitaliste est EXACTEMENT un jeu à somme nulle — mais le système est conçu pour cacher les perdants et célébrer les gagnants.**
+**L'économie capitaliste est EXACTEMENT un jeu à somme nulle - mais le système est conçu pour cacher les perdants et célébrer les gagnants.**
 
 ---
 
@@ -49,20 +49,20 @@ Et pourtant, on vous répète depuis 40 ans que « l'économie est un jeu à som
 
 ### L'origine du mythe
 
-L'expression vient d'un discours de John F. Kennedy en 1963. Dans les années 1950-1960, elle décrivait une réalité partielle : dans les pays industrialisés, tous les groupes de revenu progressaient effectivement — ceux du bas plus rapidement que ceux du haut.
+L'expression vient d'un discours de John F. Kennedy en 1963. Dans les années 1950-1960, elle décrivait une réalité partielle : dans les pays industrialisés, tous les groupes de revenu progressaient effectivement - ceux du bas plus rapidement que ceux du haut.
 
 Mais cette dynamique n'était PAS due au marché. Elle était due à :
 - Des taux d'imposition marginaux de 70-90 % sur les plus hauts revenus (États-Unis, 1945-1963)
 - Des syndicats couvrant 30-35 % de la main-d'oeuvre
 - Une croissance économique de 4-5 % par an (reconstruction d'après-guerre)
 
-Dès que ces conditions ont été démantelées (baisses d'impôts Reagan/Thatcher, affaiblissement des syndicats, ralentissement de la croissance) — la marée a continué de monter, mais **seulement pour les yachts.**
+Dès que ces conditions ont été démantelées (baisses d'impôts Reagan/Thatcher, affaiblissement des syndicats, ralentissement de la croissance) - la marée a continué de monter, mais **seulement pour les yachts.**
 
 ### Les données
 
 L'étude décisive de Hope & Limberg (LSE, 2022) a analysé 50 ans de baisses d'impôts pour les riches dans 18 pays de l'OCDE. Conclusion :
 
-- **Les baisses d'impôts pour les riches augmentent les inégalités** — à court et moyen terme
+- **Les baisses d'impôts pour les riches augmentent les inégalités** - à court et moyen terme
 - **Elles n'ont AUCUN effet significatif sur la croissance économique ou l'emploi**
 - Le seul effet mesurable : les riches deviennent plus riches
 
@@ -76,15 +76,15 @@ L'étude de l'OCDE (2023) sur le découplage salaires-productivité confirme : d
 
 ### Les données
 
-Le FMI — pas exactement un repaire de marxistes — a publié une étude (Ostry, Berg & Tsangarides, 2014) qui conclut :
+Le FMI - pas exactement un repaire de marxistes - a publié une étude (Ostry, Berg & Tsangarides, 2014) qui conclut :
 
 - **Une inégalité nette plus faible est corrélée à une croissance plus rapide et plus durable**
-- **La redistribution n'a pas d'effet négatif significatif sur la croissance** — sauf à des niveaux extrêmes (qu'aucun pays n'atteint)
+- **La redistribution n'a pas d'effet négatif significatif sur la croissance** - sauf à des niveaux extrêmes (qu'aucun pays n'atteint)
 - Un pays qui réduit son inégalité de 1 point de Gini augmente la durée de ses périodes de croissance de **50 %**
 
-Une méta-analyse de 22 pays à haut revenu (Wiley, 2023) confirme : le découplage entre salaires et productivité est causé par **la baisse de la part du travail dans le revenu national** — pas par la technologie, pas par la mondialisation. Par le rapport de force capital-travail.
+Une méta-analyse de 22 pays à haut revenu (Wiley, 2023) confirme : le découplage entre salaires et productivité est causé par **la baisse de la part du travail dans le revenu national** - pas par la technologie, pas par la mondialisation. Par le rapport de force capital-travail.
 
-> **L'inégalité ne stimule pas l'innovation. Elle stimule l'instabilité sociale, la baisse de la demande agrégée, et la montée de l'extrême droite. L'innovation, elle, vient des investissements publics en recherche et éducation — pas des yachts.**
+> **L'inégalité ne stimule pas l'innovation. Elle stimule l'instabilité sociale, la baisse de la demande agrégée, et la montée de l'extrême droite. L'innovation, elle, vient des investissements publics en recherche et éducation - pas des yachts.**
 
 ---
 

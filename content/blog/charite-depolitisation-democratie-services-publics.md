@@ -6,9 +6,9 @@ title: "La charité contre la démocratie : comment le complexe
 titleEn: "Charity against democracy: how the charitable-industrial complex
   depoliticizes, impoverishes, and destroys public services"
 excerpt: "Les banques alimentaires existent depuis 44 ans. Elles n'ont jamais
-  disparu — elles ont crû de 82% depuis 2019. La charité n'est pas une solution
+  disparu - elles ont crû de 82% depuis 2019. La charité n'est pas une solution
   à la pauvreté : c'est le MÉCANISME qui permet à l'État de se désengager. Voici
-  comment philanthropie, fondations et ONG détruisent la démocratie — et ce
+  comment philanthropie, fondations et ONG détruisent la démocratie - et ce
   qu'on peut faire."
 excerptEn: "Food banks have existed for 44 years. They never disappeared - they
   grew 82% since 2019. Charity is not a solution to poverty: it is the MECHANISM
@@ -26,9 +26,9 @@ Pas avec les bénévoles qui donnent leur temps. Pas avec les gens qui donnent 2
 
 Le problème est **systémique**.
 
-Le problème, c'est que la charité — en tant qu'INSTITUTION — est devenue le principal outil de dépolitisation des inégalités dans nos sociétés. Elle permet aux gouvernements de se désengager. Elle permet aux milliardaires de se donner une image de bienfaiteurs. Elle permet aux corporations de faire du branding sur la pauvreté qu'elles contribuent à créer.
+Le problème, c'est que la charité - en tant qu'INSTITUTION - est devenue le principal outil de dépolitisation des inégalités dans nos sociétés. Elle permet aux gouvernements de se désengager. Elle permet aux milliardaires de se donner une image de bienfaiteurs. Elle permet aux corporations de faire du branding sur la pauvreté qu'elles contribuent à créer.
 
-Et elle nous fait croire — à nous, citoyens — que la pauvreté est une question de GÉNÉROSITÉ plutôt qu'une question de JUSTICE.
+Et elle nous fait croire - à nous, citoyens - que la pauvreté est une question de GÉNÉROSITÉ plutôt qu'une question de JUSTICE.
 
 ## Le complexe caritatif-industriel : 302 G$ par année
 
@@ -60,14 +60,14 @@ Les banques alimentaires ne sont PAS une solution temporaire. Elles sont devenue
 
 1. **Normalisent la pauvreté** : on s'habitue à voir des files d'attente pour manger, comme si c'était normal dans un pays du G7
 2. **Déresponsabilisent l'État** : pourquoi investir dans l'aide sociale si « la communauté s'en occupe » ?
-3. **Permettent le branding corporatif sur la misère** : Loblaws, Walmart, Metro — les mêmes entreprises qui paient des salaires de pauvreté — apposent leur logo sur des boîtes de conserve données aux personnes qu'elles maintiennent dans la pauvreté
-4. **Emploient des CEO à 200 000$** pour gérer la pénurie — pas pour l'éliminer
+3. **Permettent le branding corporatif sur la misère** : Loblaws, Walmart, Metro - les mêmes entreprises qui paient des salaires de pauvreté - apposent leur logo sur des boîtes de conserve données aux personnes qu'elles maintiennent dans la pauvreté
+4. **Emploient des CEO à 200 000$** pour gérer la pénurie - pas pour l'éliminer
 
 Comme l'écrit le chercheur Graham Riches : « Les banques alimentaires sont devenues les piliers d'un filet de sécurité sociale privatisé, sous-financé, et non-démocratique. »
 
 ## La philanthropie des milliardaires : un abri fiscal, pas de la générosité
 
-Les grandes fondations — Gates (50 G$), Rockefeller, Weston, Thomson — sont présentées comme des modèles de générosité.
+Les grandes fondations - Gates (50 G$), Rockefeller, Weston, Thomson - sont présentées comme des modèles de générosité.
 
 En réalité, la philanthropie des milliardaires est :
 
@@ -75,7 +75,7 @@ En réalité, la philanthropie des milliardaires est :
 
 Quand un milliardaire donne des actions à sa fondation, il ne déclenche **AUCUN gain en capital**. L'impôt qu'il aurait dû payer sur la vente de ces actions est définitivement effacé. Le public subventionne ce « don » à hauteur de 53% (taux marginal supérieur).
 
-L'Institute for Policy Studies a calculé que pour chaque dollar donné par un milliardaire américain, **74 cents** proviennent des contribuables — en impôts non perçus.
+L'Institute for Policy Studies a calculé que pour chaque dollar donné par un milliardaire américain, **74 cents** proviennent des contribuables - en impôts non perçus.
 
 ### 2. Un pouvoir politique sans mandat démocratique
 
@@ -85,7 +85,7 @@ C'est la définition d'un déficit démocratique.
 
 ### 3. Un outil de légitimation des inégalités
 
-La philanthropie permet aux ultra-riches de se présenter comme des bienfaiteurs tout en maintenant intact le système qui produit les inégalités qu'ils prétendent combattre. Jeff Bezos donne 10 G$ pour le climat — mais Amazon émet 71 millions de tonnes de CO2 par an. La fondation Gates finance des vaccins — mais Microsoft a évité des milliards en impôts via l'optimisation fiscale.
+La philanthropie permet aux ultra-riches de se présenter comme des bienfaiteurs tout en maintenant intact le système qui produit les inégalités qu'ils prétendent combattre. Jeff Bezos donne 10 G$ pour le climat - mais Amazon émet 71 millions de tonnes de CO2 par an. La fondation Gates finance des vaccins - mais Microsoft a évité des milliards en impôts via l'optimisation fiscale.
 
 Comme l'écrit Anand Giridharadas dans *Winners Take All* : « Les élites mondiales ont compris qu'il est plus facile de réparer les dégâts du capitalisme avec de la philanthropie que de changer le capitalisme lui-même. »
 
@@ -101,7 +101,7 @@ Résultat : la pauvreté est perçue comme une faute morale, pas comme un échec
 
 « On n'a pas le choix. » « C'est comme ça que le monde fonctionne. » « On ne peut pas lutter contre le marché. »
 
-Ce discours — popularisé par Margaret Thatcher — rend toute contestation du capitalisme littéralement impensable. Si le capitalisme est une fatalité naturelle (comme la gravité), pourquoi en débattre ?
+Ce discours - popularisé par Margaret Thatcher - rend toute contestation du capitalisme littéralement impensable. Si le capitalisme est une fatalité naturelle (comme la gravité), pourquoi en débattre ?
 
 Sauf que le capitalisme est un CHOIX politique. Des alternatives existent et fonctionnent : pays nordiques, coopératives (Mondragon, 80 000 employés-propriétaires), planification démocratique, budgets participatifs.
 
@@ -115,13 +115,13 @@ L'État externalise ses responsabilités sociales vers des ONG/OBNL qu'il sous-f
 
 ### 5. La concentration des médias
 
-Postmedia (USA) contrôle 90% des quotidiens canadiens. Bell Media, Quebecor — tous contrôlés par des milliardaires. Ces propriétaires ne publieront jamais d'enquêtes sur l'évasion fiscale ou la concentration des richesses : ces sujets menacent directement leurs intérêts de classe.
+Postmedia (USA) contrôle 90% des quotidiens canadiens. Bell Media, Quebecor - tous contrôlés par des milliardaires. Ces propriétaires ne publieront jamais d'enquêtes sur l'évasion fiscale ou la concentration des richesses : ces sujets menacent directement leurs intérêts de classe.
 
 ### 6. Le langage technocratique
 
 « Assainissement des finances publiques. » « Modernisation de l'État. » « Rationalisation des dépenses. » Tout un vocabulaire qui masque des choix politiques conservateurs sous un vernis de neutralité technique. L'économie est présentée comme une science dure, pas comme un champ de bataille idéologique.
 
-## La charité coûte plus cher que l'État — et fait moins bien
+## La charité coûte plus cher que l'État - et fait moins bien
 
 C'est un fait peu connu mais bien documenté :
 
@@ -145,7 +145,7 @@ Notre simulateur permet désormais de modéliser ces réformes :
 6. **Rediriger les 4,2 G$/an de dépenses fiscales** vers les services publics directs (santé, logement, éducation)
 
 ### Démocratie
-7. **Éducation civique et médiatique obligatoire** (modèle finlandais — #1 mondial en résistance à la désinformation)
+7. **Éducation civique et médiatique obligatoire** (modèle finlandais - #1 mondial en résistance à la désinformation)
 8. **Interdire les dons corporatifs aux partis politiques** : les entreprises ne sont pas des citoyennes
 
 ## La charité est un patch. La justice est un droit.
@@ -156,14 +156,14 @@ La nourriture n'est pas une faveur. Le logement n'est pas une récompense. La sa
 
 Ce sont des DROITS.
 
-Et les droits ne se quémandent pas dans une banque alimentaire avec un logo de Loblaws sur la porte. Ils s'exigent — et se garantissent par des politiques publiques, pas par des campagnes de collecte de fonds.
+Et les droits ne se quémandent pas dans une banque alimentaire avec un logo de Loblaws sur la porte. Ils s'exigent - et se garantissent par des politiques publiques, pas par des campagnes de collecte de fonds.
 
 ## 🔗 Explorez
 
-👉 **[Accéder au simulateur](/simulator)** — activer le mode expert, section « Dépolitisation & Démocratie »
+👉 **[Accéder au simulateur](/simulator)** - activer le mode expert, section « Dépolitisation & Démocratie »
 
-👉 **[Consulter le glossaire](/glossaire)** — 120+ termes documentés et sourcés
+👉 **[Consulter le glossaire](/glossaire)** - 120+ termes documentés et sourcés
 
 ---
 
-**Sources** : Banques alimentaires Canada — Bilan-Faim (2024) · ARC — Charities Directorate · Carleton University PARG note 2024-41 · Institute for Policy Studies — True Cost of Billionaire Philanthropy · Giridharadas — Winners Take All (2018) · McGoey — No Such Thing as a Free Gift (2015) · Reich — Just Giving (2018) · Riches — Food Banks and the Welfare Crisis (2002) · SAGE — Corporate Domination of Food Banks (2022) · Palgrave Communications — Exclusion of the People (2017) · Fisher — Capitalist Realism (2009) · CBPP — Government Efficiency (2024) · Digital News Report Canada (2025)
+**Sources** : Banques alimentaires Canada - Bilan-Faim (2024) · ARC - Charities Directorate · Carleton University PARG note 2024-41 · Institute for Policy Studies - True Cost of Billionaire Philanthropy · Giridharadas - Winners Take All (2018) · McGoey - No Such Thing as a Free Gift (2015) · Reich - Just Giving (2018) · Riches - Food Banks and the Welfare Crisis (2002) · SAGE - Corporate Domination of Food Banks (2022) · Palgrave Communications - Exclusion of the People (2017) · Fisher - Capitalist Realism (2009) · CBPP - Government Efficiency (2024) · Digital News Report Canada (2025)

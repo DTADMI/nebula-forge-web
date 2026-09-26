@@ -18,11 +18,11 @@ status: published
 slug: simulateur-v4-redistribution-quebec-canada
 ---
 
-Notre simulateur de redistribution économique passe en **version 4** — une refonte majeure qui transforme un outil fiscal en un véritable **laboratoire de politiques publiques interactif**.
+Notre simulateur de redistribution économique passe en **version 4** - une refonte majeure qui transforme un outil fiscal en un véritable **laboratoire de politiques publiques interactif**.
 
 ## 🧭 Un spectre économique plutôt que des scénarios binaires
 
-Fini les 6 scénarios prédéfinis. Le simulateur propose désormais un **curseur continu de 0 à 100** — de l'ultra-capitalisme (flat tax, zéro impôt fortune) au socialisme intégral (UBI 2500$/mois, nationalisations totales).
+Fini les 6 scénarios prédéfinis. Le simulateur propose désormais un **curseur continu de 0 à 100** - de l'ultra-capitalisme (flat tax, zéro impôt fortune) au socialisme intégral (UBI 2500$/mois, nationalisations totales).
 
 Chaque position active **6 dimensions indépendantes** :
 
@@ -39,7 +39,7 @@ Chaque position active **6 dimensions indépendantes** :
 
 ## 🏛️ 13 services publics nationalisables
 
-Le module de nationalisation permet d'activer **13 services publics** — chacun avec un curseur de **degré de propriété publique** (0-100%).
+Le module de nationalisation permet d'activer **13 services publics** - chacun avec un curseur de **degré de propriété publique** (0-100%).
 
 | Catégorie | Services |
 |---|---|
@@ -62,7 +62,7 @@ Ajustez les cibles d'immigration, activez les réformes du Programme des travail
 
 ## 🤝 Exploitation des travailleurs & esclavage moderne
 
-Le Canada est visé par un rapport de l'ONU (2024) sur l'**esclavage moderne** dans le PTET — 350 000 travailleurs avec **permis liés** à un seul employeur. Le simulateur permet de :
+Le Canada est visé par un rapport de l'ONU (2024) sur l'**esclavage moderne** dans le PTET - 350 000 travailleurs avec **permis liés** à un seul employeur. Le simulateur permet de :
 
 - Abolir les permis liés (-70% exploitation)
 - Requalifier 1,7M de gig workers en employés
@@ -78,7 +78,7 @@ Le simulateur propose : agroécologie, circuits courts, fiducies foncières agri
 
 ## 🌿 Écologie & transition verte
 
-Le Canada est sur une trajectoire de **-34% d'émissions d'ici 2030** — la cible est de **-40 à -45%**. Le simulateur permet d'activer :
+Le Canada est sur une trajectoire de **-34% d'émissions d'ici 2030** - la cible est de **-40 à -45%**. Le simulateur permet d'activer :
 
 - Expansion Hydro-Québec + éolien
 - Rénovation massive des bâtiments (18% des émissions)
@@ -103,17 +103,17 @@ Réformes simulables : équipes civiles d'intervention de crise (modèle CAHOOTS
 
 ## 🗣️ Diversité linguistique & décolonisation
 
-Déconstruction du mythe « de souche » (construction raciste du 19e siècle). Personne n'est « illégal » — surtout sur des terres volées. Protection du français par facilitation (pas punition — modèle japonais de cours gratuits). 70+ langues autochtones menacées : revitalisation par écoles d'immersion (modèle maori/hawaïen).
+Déconstruction du mythe « de souche » (construction raciste du 19e siècle). Personne n'est « illégal » - surtout sur des terres volées. Protection du français par facilitation (pas punition - modèle japonais de cours gratuits). 70+ langues autochtones menacées : revitalisation par écoles d'immersion (modèle maori/hawaïen).
 
 ## 📰 Médias, journalisme & démocratie
 
 300+ communautés canadiennes sont des **déserts médiatiques**. Depuis 2008 : 470 journaux fermés, 15 000 journalistes perdus. Postmedia contrôle 50% des quotidiens. Seulement **39%** des Canadiens font confiance aux médias.
 
-Solutions : financement CBC 1,2G$ → 2G$, fonds journalisme local taxé sur les GAFAM (modèle australien), plafond de propriété 15%, coopératives journalistiques (modèle CN2i), éducation aux médias obligatoire (modèle Finlande — #1 en résistance à la désinformation).
+Solutions : financement CBC 1,2G$ → 2G$, fonds journalisme local taxé sur les GAFAM (modèle australien), plafond de propriété 15%, coopératives journalistiques (modèle CN2i), éducation aux médias obligatoire (modèle Finlande - #1 en résistance à la désinformation).
 
 ## 📚 Un glossaire de 80+ termes sourcés
 
-Chaque concept économique, philosophique et politique du simulateur est documenté dans un **glossaire intégré** (onglet Glossaire). Tooltips sur tous les KPIs, sliders et contrôles — desktop (hover) et mobile (tap).
+Chaque concept économique, philosophique et politique du simulateur est documenté dans un **glossaire intégré** (onglet Glossaire). Tooltips sur tous les KPIs, sliders et contrôles - desktop (hover) et mobile (tap).
 
 ## 🎯 Essayez le simulateur
 

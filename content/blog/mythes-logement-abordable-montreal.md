@@ -1,9 +1,9 @@
 ---
 id: mythes-logement-abordable
 order: 6
-title: Pourquoi la crise du logement n'est pas une fatalité — Mythes, données et
+title: Pourquoi la crise du logement n'est pas une fatalité - Mythes, données et
   solutions pour Montréal
-titleEn: Why the housing crisis is not inevitable — Myths, data, and solutions
+titleEn: Why the housing crisis is not inevitable - Myths, data, and solutions
   for Montreal
 excerpt: 25 000 logements vacants à Montréal, 70% de hausse des loyers en 10
   ans. Démontons les mythes qui paralysent le débat sur le logement.
@@ -15,15 +15,15 @@ status: published
 slug: mythes-logement-abordable-montreal
 ---
 
-> « Le logement est un droit humain, pas une marchandise. » — Leilani Farha, Rapporteuse spéciale de l'ONU
+> « Le logement est un droit humain, pas une marchandise. » - Leilani Farha, Rapporteuse spéciale de l'ONU
 
 ---
 
 ## Le problème : une crise fabriquée
 
-À Montréal, le loyer moyen est passé de **617 $ en 2006 à 1 291 $ en 2025** — une hausse de **70 %** en deux décennies. Une augmentation de 6 % supplémentaires pourrait précipiter **30 000 personnes** dans l'insécurité financière. Pendant ce temps, près de **25 000 logements** restent vacants sur l'île de Montréal, selon les données d'Hydro-Québec analysées par Radio-Canada (Schué, 2025).
+À Montréal, le loyer moyen est passé de **617 $ en 2006 à 1 291 $ en 2025** - une hausse de **70 %** en deux décennies. Une augmentation de 6 % supplémentaires pourrait précipiter **30 000 personnes** dans l'insécurité financière. Pendant ce temps, près de **25 000 logements** restent vacants sur l'île de Montréal, selon les données d'Hydro-Québec analysées par Radio-Canada (Schué, 2025).
 
-Le parc de tentes de la rue Notre-Dame a atteint **près de 100 tentes** en 2026 — un record. Et on nous répète que la solution est simple : « il suffit de construire plus ».
+Le parc de tentes de la rue Notre-Dame a atteint **près de 100 tentes** en 2026 - un record. Et on nous répète que la solution est simple : « il suffit de construire plus ».
 
 **La réalité est plus complexe.** Ce texte examine **neuf mythes** qui paralysent le débat sur le logement, en les confrontant aux données empiriques et aux exemples internationaux.
 
@@ -35,7 +35,7 @@ Le parc de tentes de la rue Notre-Dame a atteint **près de 100 tentes** en 2026
 > « Le marché réglera le problème si on élimine le zonage et qu'on laisse construire. L'offre créera l'abordabilité par ruissellement. »
 
 ### La réalité
-Les études empiriques montrent un tableau **nuancé**. Oui, augmenter l'offre ralentit la croissance des loyers à l'échelle régionale (Been et al., 2019). Mais le « ruissellement » prend **des décennies** dans les marchés à haute pression, et les logements neufs de marché sont structurellement inabordables pour les ménages à faible revenu (Nestor & Anacker, 2024). À Montréal, le taux d'inoccupation a légèrement augmenté en 2025 — **sans effet sur l'abordabilité** pour les plus précaires.
+Les études empiriques montrent un tableau **nuancé**. Oui, augmenter l'offre ralentit la croissance des loyers à l'échelle régionale (Been et al., 2019). Mais le « ruissellement » prend **des décennies** dans les marchés à haute pression, et les logements neufs de marché sont structurellement inabordables pour les ménages à faible revenu (Nestor & Anacker, 2024). À Montréal, le taux d'inoccupation a légèrement augmenté en 2025 - **sans effet sur l'abordabilité** pour les plus précaires.
 
 > **La construction privée seule ne produit pas d'abordabilité. Elle produit du profit.**
 
@@ -53,15 +53,15 @@ Ce mythe confond **logement social résiduel** (modèle anglo-saxon) et **logeme
 
 **Vienne, Autriche :** 60 % de la population en logement municipal ou subventionné. Loyers à 20-25 % du revenu (contre 40-50 % à Montréal). Financement initial par une taxe de luxe (taxe Breitner). Les *Gemeindebauten* incluent bibliothèques, jardins d'enfants, espaces verts. 220 000 unités municipales.
 
-**Singapour :** 80 % de la population en logement public (HDB). Sous un gouvernement capitaliste et anticommuniste. La question n'est pas le système politique — c'est la décision politique de traiter le logement comme un droit.
+**Singapour :** 80 % de la population en logement public (HDB). Sous un gouvernement capitaliste et anticommuniste. La question n'est pas le système politique - c'est la décision politique de traiter le logement comme un droit.
 
-**Vietnam :** Plan de 1 million de logements sociaux (Décision 338/QD-TTg, 2023). L'État fournit le terrain, les entreprises publiques construisent. Résultat mitigé (seulement 10 % atteint en 2024) mais approche systémique. Le Vietnam consacre ~2 % du PIB au logement social — le Canada, moins de 0,1 %.
+**Vietnam :** Plan de 1 million de logements sociaux (Décision 338/QD-TTg, 2023). L'État fournit le terrain, les entreprises publiques construisent. Résultat mitigé (seulement 10 % atteint en 2024) mais approche systémique. Le Vietnam consacre ~2 % du PIB au logement social - le Canada, moins de 0,1 %.
 
 **Cuba :** Droit constitutionnel au logement (article 83). Problème : pénurie chronique de matériaux, détérioration. Depuis 2011, construction privée autorisée. Leçon : propriété étatique sans investissement = dégradation. Vienne fait mieux.
 
-**Chine :** 70 millions d'unités de logement social construites (2008-2023). Mais le système du *hukou* exclut les migrants ruraux. Leçon : construire massivement est possible — l'universalité d'accès est essentielle.
+**Chine :** 70 millions d'unités de logement social construites (2008-2023). Mais le système du *hukou* exclut les migrants ruraux. Leçon : construire massivement est possible - l'universalité d'accès est essentielle.
 
-**New York 2026 :** Programme *City of Yes for Housing Opportunity* — fin du zonage unifamilial, bonus de densité, légalisation des ADU. Objectif : 100 000 logements en 15 ans. Résultats préliminaires : +14 % de permis, 35 % abordables. Leçon : la réforme du zonage fonctionne dans un marché dense, mais doit protéger les plus vulnérables.
+**New York 2026 :** Programme *City of Yes for Housing Opportunity* - fin du zonage unifamilial, bonus de densité, légalisation des ADU. Objectif : 100 000 logements en 15 ans. Résultats préliminaires : +14 % de permis, 35 % abordables. Leçon : la réforme du zonage fonctionne dans un marché dense, mais doit protéger les plus vulnérables.
 
 **Montréal :** 1 300 coopératives d'habitation au Québec. *Bâtir son quartier* : 16 000 unités dans 479 projets. Sous-financé chroniquement depuis le retrait fédéral de 1993.
 
@@ -77,9 +77,9 @@ Ce mythe confond **logement social résiduel** (modèle anglo-saxon) et **logeme
 ### La réalité
 La recherche est **beaucoup plus nuancée** : à court terme, le contrôle réduit les loyers et augmente de ~20 % la rétention des locataires (DIW Berlin, 2024). À long terme, des contrôles *stricts* peuvent réduire l'offre de 15-32 % (Monràs & García-Montalvo, 2024, Catalogne).
 
-Mais la question clé est le **design** : le modèle québécois (TAL, clause F) protège les locataires existants sans décourager la construction neuve. Le vrai problème : l'absence de contrôle des loyers **entre deux locataires** — les propriétaires maximisent les hausses au changement de bail, créant un incitatif au *renoviction*.
+Mais la question clé est le **design** : le modèle québécois (TAL, clause F) protège les locataires existants sans décourager la construction neuve. Le vrai problème : l'absence de contrôle des loyers **entre deux locataires** - les propriétaires maximisent les hausses au changement de bail, créant un incitatif au *renoviction*.
 
-> **Ce n'est pas le contrôle des loyers qui réduit l'offre — c'est la financiarisation. Et il faut réguler les hausses inter-locataires.**
+> **Ce n'est pas le contrôle des loyers qui réduit l'offre - c'est la financiarisation. Et il faut réguler les hausses inter-locataires.**
 
 
 ---
@@ -90,9 +90,9 @@ Mais la question clé est le **design** : le modèle québécois (TAL, clause F)
 > « Les sans-abris sont dans la rue à cause de leurs problèmes personnels. »
 
 ### La réalité
-La première cause d'itinérance au Canada est **la perte de logement pour des raisons économiques** — pas la maladie mentale. Le modèle **Housing First** (logement inconditionnel d'abord, services ensuite) fait ses preuves.
+La première cause d'itinérance au Canada est **la perte de logement pour des raisons économiques** - pas la maladie mentale. Le modèle **Housing First** (logement inconditionnel d'abord, services ensuite) fait ses preuves.
 
-**Finlande, preuve de concept :** itinérance réduite de 70 % (2008-2022). Programmes PAAVO (2008-2011) et AUNE (2016-2019). Coût net neutre ou positif — chaque personne logée coûte moins cher en services d'urgence et justice (ROI 1:1,2 à 1:1,5). La Finlande est le **seul pays de l'UE où l'itinérance diminue**.
+**Finlande, preuve de concept :** itinérance réduite de 70 % (2008-2022). Programmes PAAVO (2008-2011) et AUNE (2016-2019). Coût net neutre ou positif - chaque personne logée coûte moins cher en services d'urgence et justice (ROI 1:1,2 à 1:1,5). La Finlande est le **seul pays de l'UE où l'itinérance diminue**.
 
 **Montréal :** protocoles de « zones de tolérance » adoptés, un progrès. Mais insuffisant sans investissement massif en logement permanent avec soutien.
 
@@ -118,7 +118,7 @@ Les études causales (Wachsmuth & St-Hilaire, McGill UPGO, 2026) montrent un imp
 > « Quelques propriétés d'investisseurs étrangers. Une goutte d'eau. »
 
 ### La réalité
-Radio-Canada (Schué, 2025) a identifié **près de 25 000 logements vacants** sur l'île de Montréal via les données Hydro-Québec — l'équivalent de plusieurs années de construction. Vancouver a généré 142 M$ avec sa taxe sur les logements vacants depuis 2017.
+Radio-Canada (Schué, 2025) a identifié **près de 25 000 logements vacants** sur l'île de Montréal via les données Hydro-Québec - l'équivalent de plusieurs années de construction. Vancouver a généré 142 M$ avec sa taxe sur les logements vacants depuis 2017.
 
 **Montréal :** registre obligatoire, taxe de 3 % (5 % non-résidents), revenus → logement social. La spéculation finance la solution.
 
@@ -130,7 +130,7 @@ Radio-Canada (Schué, 2025) a identifié **près de 25 000 logements vacants** s
 ## Mythe 7 : « Le socialisme/communisme ne peut pas résoudre la crise du logement »
 
 ### Ce qu'on nous dit
-> « Les politiques socialistes de logement ont toujours échoué. Les HLM soviétiques — des blocs gris sans âme. Le marché est le seul système qui fonctionne. »
+> « Les politiques socialistes de logement ont toujours échoué. Les HLM soviétiques - des blocs gris sans âme. Le marché est le seul système qui fonctionne. »
 
 ### La réalité
 Ce mythe est le **verrou idéologique** qui empêche toute discussion sérieuse.
@@ -139,13 +139,13 @@ Ce mythe est le **verrou idéologique** qui empêche toute discussion sérieuse.
 
 **2. Vienne : 100 ans de socialisme municipal réussi.** 65 000 logements construits en 15 ans (1919-1934) avec standards élevés : lumière naturelle, eau courante, espaces verts. Financement : taxe Breitner sur le luxe. Vienne est classée « ville la plus agréable à vivre » (The Economist, 2022-2024).
 
-**3. Singapour : 80 % en logement public sous un gouvernement capitaliste.** L'État possède 90 % du territoire. La question n'est pas le système politique — c'est la décision de traiter le logement comme un bien public.
+**3. Singapour : 80 % en logement public sous un gouvernement capitaliste.** L'État possède 90 % du territoire. La question n'est pas le système politique - c'est la décision de traiter le logement comme un bien public.
 
 **4. Le modèle coopératif québécois : propriété sociale dans une économie de marché.** 1 300 coopératives, loyer basé sur le coût réel, autogestion. Sort le logement de la spéculation sans nationalisation.
 
 **5. Vietnam, Chine, Cuba : leçons contrastées.** Vietnam (plan 1M de logements, mais lenteur bureaucratique). Chine (70M d'unités, mais ségrégation par le *hukou*). Cuba (droit constitutionnel, mais pénurie de matériaux). Leçon commune : l'universalité et l'investissement continu sont essentiels.
 
-**6. New York 2026 : la voie réformiste.** *City of Yes* — réforme du zonage, 100 000 logements visés. +14 % de permis en 2026. Fonctionne, mais doit protéger les plus vulnérables.
+**6. New York 2026 : la voie réformiste.** *City of Yes* - réforme du zonage, 100 000 logements visés. +14 % de permis en 2026. Fonctionne, mais doit protéger les plus vulnérables.
 
 > **Tous les modèles réussis partagent un point commun : le logement est un bien social, pas un actif financier. Le système politique est secondaire. La volonté d'extraire le logement du marché spéculatif est primaire.**
 
@@ -159,25 +159,25 @@ Ce mythe est le **verrou idéologique** qui empêche toute discussion sérieuse.
 
 ### La réalité
 
-Ce mythe est le plus instrumentalisé politiquement — et le plus trompeur dans sa simplicité apparente.
+Ce mythe est le plus instrumentalisé politiquement - et le plus trompeur dans sa simplicité apparente.
 
 **1. La corrélation n'est pas une causalité.** En 2023, la population canadienne a augmenté de 3,2 % (la plus forte hausse depuis 1957), portée par ~805 000 résidents non permanents et ~472 000 résidents permanents (Statistique Canada). Dans le même temps, les loyers ont grimpé. Mais cette coïncidence temporelle masque la cause réelle : **la construction de logements est structurellement déficiente depuis 30 ans, bien avant l'accélération migratoire récente.**
 
 **2. La SCHL estime le déficit à 3,5 millions d'unités** d'ici 2030 pour rétablir l'abordabilité. Il faudrait **doubler** le rythme de construction annuel (de ~240 000 à 430 000-480 000), et ce **indépendamment des niveaux d'immigration**. Même si le Canada fermait ses frontières demain, la pénurie accumulée depuis 1993 continuerait de faire pression sur les prix.
 
-**3. Les immigrants construisent les logements.** Le secteur de la construction au Canada dépend massivement de la main-d'œuvre immigrante : environ **25 % des travailleurs de la construction** sont immigrants, et ce pourcentage grimpe à **40-50 % dans les grands centres urbains** (Statistique Canada, 2024). Sans immigration, la capacité de construire les logements nécessaires s'effondrerait — aggravant la crise au lieu de la résoudre.
+**3. Les immigrants construisent les logements.** Le secteur de la construction au Canada dépend massivement de la main-d'œuvre immigrante : environ **25 % des travailleurs de la construction** sont immigrants, et ce pourcentage grimpe à **40-50 % dans les grands centres urbains** (Statistique Canada, 2024). Sans immigration, la capacité de construire les logements nécessaires s'effondrerait - aggravant la crise au lieu de la résoudre.
 
 **4. L'effet net à long terme est neutre ou positif.** Le Bureau du Directeur parlementaire du budget (DPB, 2025) conclut que l'immigration augmente la demande de logements à court terme (décalage offre-demande), mais qu'à long terme, l'apport de main-d'œuvre dans la construction et l'élargissement de l'assiette fiscale permettent de financer davantage de logements sociaux et d'infrastructures.
 
-**5. Le cadrage « immigration = crise » est une diversion.** Le rapport *Do Immigrants Cause Higher Housing Prices?* (Future Skills Centre, 2025) identifie les vrais déterminants : financiarisation, zonage restrictif, retrait de l'État fédéral depuis 1993, et spéculation — les mêmes causes que nous détaillons ci-dessous. Blâmer l'immigration permet d'éviter de parler de ces politiques.
+**5. Le cadrage « immigration = crise » est une diversion.** Le rapport *Do Immigrants Cause Higher Housing Prices?* (Future Skills Centre, 2025) identifie les vrais déterminants : financiarisation, zonage restrictif, retrait de l'État fédéral depuis 1993, et spéculation - les mêmes causes que nous détaillons ci-dessous. Blâmer l'immigration permet d'éviter de parler de ces politiques.
 
 **6. Les immigrants sont disproportionnément vulnérables à la crise.** Loin d'en être la cause, les nouveaux arrivants sont parmi les plus touchés : taux de propriété plus bas, loyers moyens plus élevés (car concentrés dans les grands centres), discrimination sur le marché locatif, surpeuplement des logements. L'ironie est cruelle : on les accuse de causer la crise pendant qu'ils en sont les premières victimes.
 
-> **Couper l'immigration sans construire de logements, c'est comme blâmer les passagers pour la pénurie de canots de sauvetage. Le bateau a été construit sans eux — et ils sont les premiers à bord à construire les canots.**
+> **Couper l'immigration sans construire de logements, c'est comme blâmer les passagers pour la pénurie de canots de sauvetage. Le bateau a été construit sans eux - et ils sont les premiers à bord à construire les canots.**
 
 ---
 
-## Mythe 9 : « Être propriétaire ou locataire, ça revient au même — un loyer ou une hypothèque, c'est pareil »
+## Mythe 9 : « Être propriétaire ou locataire, ça revient au même - un loyer ou une hypothèque, c'est pareil »
 
 ### Ce qu'on nous dit
 
@@ -189,13 +189,13 @@ Cette confusion n'est pas une erreur individuelle. **C'est un symptôme de la ma
 
 **1. La différence fondamentale entre loyer et hypothèque : l'équité**
 
-Chaque dollar de loyer est **perdu à jamais**. Chaque dollar de remboursement de capital hypothécaire est **de l'épargne forcée** — il construit votre avoir propre (équité). Même si les mensualités sont identiques :
+Chaque dollar de loyer est **perdu à jamais**. Chaque dollar de remboursement de capital hypothécaire est **de l'épargne forcée** - il construit votre avoir propre (équité). Même si les mensualités sont identiques :
 
 | | Loyer de 2 000 $/mois | Hypothèque de 2 000 $/mois (1 200 $ intérêt + 800 $ capital) |
 |---|---|---|
 | Après 1 an | 0 $ d'avoir | 9 600 $ d'avoir |
 | Après 10 ans | 0 $ d'avoir | 96 000 $ d'avoir + prise de valeur probable |
-| Après 25 ans | 0 $ d'avoir | Logement payé — valeur nette de 400 000 $ à 800 000 $ (marché de Montréal) |
+| Après 25 ans | 0 $ d'avoir | Logement payé - valeur nette de 400 000 $ à 800 000 $ (marché de Montréal) |
 
 La réponse classique : « Oui, mais je peux *investir la différence* entre le loyer et ce que coûterait une hypothèque ! »
 
@@ -203,11 +203,11 @@ La réponse classique : « Oui, mais je peux *investir la différence* entre le 
 
 **2. Le mythe du « je vais investir la différence »**
 
-L'étude de Bernstein et Koudijs (NBER/CFPB, 2021), *The Mortgage Piggy Bank*, démontre que **pour chaque dollar de capital hypothécaire remboursé, la valeur nette des ménages augmente de près d'un dollar.** Pourquoi ? Parce que les gens **ne réduisent pas leur consommation pour investir la différence** — le remboursement hypothécaire est la SEULE épargne qu'ils maintiennent de façon disciplinée sur 25 ans.
+L'étude de Bernstein et Koudijs (NBER/CFPB, 2021), *The Mortgage Piggy Bank*, démontre que **pour chaque dollar de capital hypothécaire remboursé, la valeur nette des ménages augmente de près d'un dollar.** Pourquoi ? Parce que les gens **ne réduisent pas leur consommation pour investir la différence** - le remboursement hypothécaire est la SEULE épargne qu'ils maintiennent de façon disciplinée sur 25 ans.
 
-L'hypothèque est ce qu'on appelle un **dispositif d'épargne forcée** (*forced savings mechanism*). Comme les cotisations au RRQ : on ne les « choisit » pas, et c'est précisément pour ça qu'elles fonctionnent. L'humain moyen n'est pas un investisseur rationnel optimisant son portefeuille sur 30 ans — c'est une personne qui, si l'argent reste dans son compte, le dépense.
+L'hypothèque est ce qu'on appelle un **dispositif d'épargne forcée** (*forced savings mechanism*). Comme les cotisations au RRQ : on ne les « choisit » pas, et c'est précisément pour ça qu'elles fonctionnent. L'humain moyen n'est pas un investisseur rationnel optimisant son portefeuille sur 30 ans - c'est une personne qui, si l'argent reste dans son compte, le dépense.
 
-L'analyse de PWL Capital (2025) sur la période 2005-2024 montre que « louer + investir la différence » peut effectivement produire une valeur nette comparable à l'achat — **mais seulement si l'investisseur maintient une discipline parfaite pendant 20-33 ans, ne retire jamais l'argent pour une urgence, et obtient des rendements de marché constants.** En pratique, moins de 5 % des locataires épargnent et investissent la différence de façon systématique (source : RBC Economics, 2024).
+L'analyse de PWL Capital (2025) sur la période 2005-2024 montre que « louer + investir la différence » peut effectivement produire une valeur nette comparable à l'achat - **mais seulement si l'investisseur maintient une discipline parfaite pendant 20-33 ans, ne retire jamais l'argent pour une urgence, et obtient des rendements de marché constants.** En pratique, moins de 5 % des locataires épargnent et investissent la différence de façon systématique (source : RBC Economics, 2024).
 
 > **Le problème n'est pas que « louer + investir » soit mathématiquement faux. Le problème est que la mathématique décrit un être humain qui n'existe pas.**
 
@@ -218,51 +218,51 @@ Selon l'Enquête sur la sécurité financière de Statistique Canada (2023) :
 - **Valeur nette médiane des locataires : ~274 000 $**
 - **Écart : 5 fois**
 
-Et cet écart n'est pas seulement dû au revenu (les propriétaires gagnent en moyenne 114 000 $/an vs 60 000 $/an pour les locataires — mais cet écart de revenu ne représente qu'un facteur de 1,9×, alors que l'écart de richesse est de 5×). Le logement *crée* de la richesse au-delà du simple revenu, via :
+Et cet écart n'est pas seulement dû au revenu (les propriétaires gagnent en moyenne 114 000 $/an vs 60 000 $/an pour les locataires - mais cet écart de revenu ne représente qu'un facteur de 1,9×, alors que l'écart de richesse est de 5×). Le logement *crée* de la richesse au-delà du simple revenu, via :
 - L'épargne forcée du capital hypothécaire
 - L'appréciation du bien (exonérée d'impôt sur la résidence principale)
 - L'effet de levier (vous gagnez la prise de valeur sur la totalité de la maison, pas seulement sur votre mise de fonds)
 
-Chez les jeunes ménages (moins de 35 ans), les propriétaires ont une valeur nette **10 fois supérieure** à celle des locataires du même âge. À l'approche de la retraite (55-64 ans), l'écart atteint **30 fois** — parce que 25 ans d'accumulation d'équité ont fait leur œuvre pendant que le locataire a payé 25 ans de loyer sans rien accumuler.
+Chez les jeunes ménages (moins de 35 ans), les propriétaires ont une valeur nette **10 fois supérieure** à celle des locataires du même âge. À l'approche de la retraite (55-64 ans), l'écart atteint **30 fois** - parce que 25 ans d'accumulation d'équité ont fait leur œuvre pendant que le locataire a payé 25 ans de loyer sans rien accumuler.
 
-L'IRIS (2024), dans son analyse *Les inégalités entre locataires et propriétaires vont-elles s'accroître ?*, conclut que la crise actuelle du logement **aggrave mécaniquement cet écart** : ceux qui ne peuvent pas accéder à la propriété aujourd'hui seront encore plus pauvres demain, non pas à cause de mauvais choix individuels, mais à cause d'un système qui a fait de la propriété le principal mécanisme de constitution de patrimoine — tout en en fermant l'accès.
+L'IRIS (2024), dans son analyse *Les inégalités entre locataires et propriétaires vont-elles s'accroître ?*, conclut que la crise actuelle du logement **aggrave mécaniquement cet écart** : ceux qui ne peuvent pas accéder à la propriété aujourd'hui seront encore plus pauvres demain, non pas à cause de mauvais choix individuels, mais à cause d'un système qui a fait de la propriété le principal mécanisme de constitution de patrimoine - tout en en fermant l'accès.
 
 **4. La confusion chemin/objectif : l'hypothèque bancaire n'est pas la seule forme de propriété**
 
-C'est ici que l'analyse devient politique — et c'est probablement la source de la confusion de cette personne qui « n'aspire pas à la propriété ».
+C'est ici que l'analyse devient politique - et c'est probablement la source de la confusion de cette personne qui « n'aspire pas à la propriété ».
 
-Le capitalisme a réussi une opération idéologique remarquable : **faire croire que propriété = hypothèque bancaire.** Comme si la seule façon d'être propriétaire de son logement était de s'endetter pendant 25 ans auprès d'une banque privée. Cette équation implicite pousse certaines personnes à rejeter la propriété *parce qu'elles rejettent la servitude bancaire* — sans réaliser qu'elles rejettent du même coup la sécurité d'occupation, l'autonomie, et l'accumulation de patrimoine.
+Le capitalisme a réussi une opération idéologique remarquable : **faire croire que propriété = hypothèque bancaire.** Comme si la seule façon d'être propriétaire de son logement était de s'endetter pendant 25 ans auprès d'une banque privée. Cette équation implicite pousse certaines personnes à rejeter la propriété *parce qu'elles rejettent la servitude bancaire* - sans réaliser qu'elles rejettent du même coup la sécurité d'occupation, l'autonomie, et l'accumulation de patrimoine.
 
 **Ce n'est pas la propriété qu'elles rejettent. C'est l'hypothèque. Et l'hypothèque n'est qu'UN chemin parmi d'autres :**
 
 - **La coopérative d'habitation :** vous êtes collectivement propriétaire avec les autres résident·e·s. Pas de banque, pas de mise de fonds individuelle de 50 000 $. Loyer basé sur le coût réel. 1 300 coopératives existent déjà au Québec.
 - **La fiducie foncière communautaire (Community Land Trust) :** la communauté possède le terrain, vous possédez le bâtiment (ou les deux sont possédés collectivement). Le prix de revente est plafonné pour rester abordable à perpétuité. Modèle utilisé avec succès à Boston, Burlington, Londres, Bruxelles. Montréal en a créé une première en 2021 (Fiducie foncière de la Communauté Milton-Parc).
 - **L'autoconstruction et les coopératives de construction :** vous construisez vous-même, sans promoteur privé, sans marge de profit de 15-20 %. Réduit le coût de 30-50 %. Possible collectivement (habitats groupés, cohousing).
-- **Le bail emphytéotique (99 ans) :** vous êtes propriétaire du bâtiment, la Ville ou une fiducie reste propriétaire du terrain. Vous ne payez pas le prix du terrain — seulement celui du bâtiment. Vienne et Singapour utilisent ce modèle à grande échelle.
-- **L'héritage, la donation, la succession familiale :** posséder sans passer par une banque. Ce n'est pas « de la chance » — c'est le fonctionnement normal de toute société où le logement n'est pas une marchandise.
+- **Le bail emphytéotique (99 ans) :** vous êtes propriétaire du bâtiment, la Ville ou une fiducie reste propriétaire du terrain. Vous ne payez pas le prix du terrain - seulement celui du bâtiment. Vienne et Singapour utilisent ce modèle à grande échelle.
+- **L'héritage, la donation, la succession familiale :** posséder sans passer par une banque. Ce n'est pas « de la chance » - c'est le fonctionnement normal de toute société où le logement n'est pas une marchandise.
 
-> **Refuser la propriété parce qu'on refuse les banques, c'est comme refuser de manger parce qu'on refuse les supermarchés. La solution n'est pas de renoncer au repas — c'est de changer de fournisseur.**
+> **Refuser la propriété parce qu'on refuse les banques, c'est comme refuser de manger parce qu'on refuse les supermarchés. La solution n'est pas de renoncer au repas - c'est de changer de fournisseur.**
 
 **5. « La liberté » de la location : une liberté de précarité**
 
 L'argument « je préfère la liberté de pouvoir déménager n'importe quand » mérite d'être examiné :
-- **Être propriétaire n'empêche pas de déménager.** On vend, on loue son bien, on le met en gestion. La « liberté » du locataire est un argument pour les personnes qui *peuvent* déménager — c'est-à-dire celles qui ont les moyens de payer un nouveau dépôt, les frais de déménagement, et un loyer potentiellement plus élevé.
-- **Le locataire n'est pas « libre » — il est à la merci du propriétaire.** Rénoviction. Reprise de logement. Hausse de loyer entre deux locataires (non régulée au Québec). Vente de l'immeuble à un nouveau propriétaire qui veut « optimiser » les loyers. Un propriétaire-occupant ne subit RIEN de tout cela.
+- **Être propriétaire n'empêche pas de déménager.** On vend, on loue son bien, on le met en gestion. La « liberté » du locataire est un argument pour les personnes qui *peuvent* déménager - c'est-à-dire celles qui ont les moyens de payer un nouveau dépôt, les frais de déménagement, et un loyer potentiellement plus élevé.
+- **Le locataire n'est pas « libre » - il est à la merci du propriétaire.** Rénoviction. Reprise de logement. Hausse de loyer entre deux locataires (non régulée au Québec). Vente de l'immeuble à un nouveau propriétaire qui veut « optimiser » les loyers. Un propriétaire-occupant ne subit RIEN de tout cela.
 - **La liberté, c'est de contrôler son propre toit.** Ne pas avoir à demander la permission pour peindre un mûr, avoir un animal, accueillir un·e proche, adapter le logement à un handicap, faire du bruit après 22h sans crainte d'expulsion.
 
-**6. Les vrais coûts de la propriété — et pourquoi ils ne changent pas la conclusion**
+**6. Les vrais coûts de la propriété - et pourquoi ils ne changent pas la conclusion**
 
 Soyons honnêtes : être propriétaire coûte cher *au-delà* de l'hypothèque. Ces coûts sont réels. Mais les ignorer, comme les gonfler pour justifier la location, sont deux erreurs symétriques.
 
 | Coût | Montant typique (Montréal) | Contrepartie locative équivalente |
 |---|---|---|
 | Taxes municipales et scolaires | 3 000 $ - 6 000 $/an | Incluses dans le loyer (le propriétaire les refile) |
-| Entretien et réparations | ~1 % de la valeur/an (5 000 $ - 8 000 $) | Inclus dans le loyer — mais exécuté *quand le proprio veut* |
+| Entretien et réparations | ~1 % de la valeur/an (5 000 $ - 8 000 $) | Inclus dans le loyer - mais exécuté *quand le proprio veut* |
 | Assurance habitation | 800 $ - 1 500 $/an | Assurance locataire : 300 $ - 500 $/an (écart : ~700 $) |
 | Frais de condo (si applicable) | 200 $ - 600 $/mois | Inclus dans le loyer |
-| Taxe de bienvenue (droits de mutation) | ~1 % du prix d'achat (ponctuel) | Aucune — mais le proprio la paie à chaque transaction |
+| Taxe de bienvenue (droits de mutation) | ~1 % du prix d'achat (ponctuel) | Aucune - mais le proprio la paie à chaque transaction |
 | Notaire, inspection, déménagement | 3 000 $ - 5 000 $ (ponctuel) | Déménagement seulement (1 000 $ - 2 000 $) |
-| Intérêts hypothécaires (portion non-récupérable) | Variables selon taux — à 5 %, ~60 % de la mensualité les premières années | 100 % du loyer est non-récupérable |
+| Intérêts hypothécaires (portion non-récupérable) | Variables selon taux - à 5 %, ~60 % de la mensualité les premières années | 100 % du loyer est non-récupérable |
 | SCHL (si mise de fonds < 20 %) | 2,8 % - 4 % du prêt (ajouté au capital) | Aucune |
 
 **La comparaison honnête :**
@@ -277,16 +277,16 @@ Sur 25 ans, un propriétaire montréalais avec une maison de 500 000 $ paie envi
 Pendant ce temps, un locataire avec un loyer équivalent (2 000 $/mois, indexé 2 %/an) paie :
 - **~730 000 $** de loyer (INTÉGRALEMENT perdus)
 
-**Différence nette en faveur du propriétaire : 155 000 $ - 330 000 $.** Et ceci AVANT la prise de valeur du bien (historiquement 3-5 %/an à Montréal, soit potentiellement 500 000 $ - 1 000 000 $ de gain en capital — totalement exonéré d'impôt pour la résidence principale).
+**Différence nette en faveur du propriétaire : 155 000 $ - 330 000 $.** Et ceci AVANT la prise de valeur du bien (historiquement 3-5 %/an à Montréal, soit potentiellement 500 000 $ - 1 000 000 $ de gain en capital - totalement exonéré d'impôt pour la résidence principale).
 
-> **Même en comptant TOUS les coûts cachés, être propriétaire revient moins cher à long terme que louer — et en plus, il vous reste la maison.**
+> **Même en comptant TOUS les coûts cachés, être propriétaire revient moins cher à long terme que louer - et en plus, il vous reste la maison.**
 
 Et pour celles et ceux qui répondent « mais l'entretien, c'est du temps et du stress », la réponse est oui. C'est vrai. Mais :
-- En coopérative, l'entretien est collectif — on se le partage
+- En coopérative, l'entretien est collectif - on se le partage
 - En logement municipal (Vienne), c'est la Ville qui s'en occupe
-- Et pour un propriétaire solo, 5 000 $/an d'entretien, c'est 400 $/mois — largement compensé par le fait qu'après 25 ans, le loyer est à 0 $ alors que le locataire paie encore (et pour toujours)
+- Et pour un propriétaire solo, 5 000 $/an d'entretien, c'est 400 $/mois - largement compensé par le fait qu'après 25 ans, le loyer est à 0 $ alors que le locataire paie encore (et pour toujours)
 
-> **Les coûts de la propriété ne sont pas un argument contre la propriété. Ce sont un argument contre le modèle où chaque ménage doit gérer sa propriété seul, comme une petite entreprise de logement. La solution n'est pas « rester locataire d'un propriétaire privé » — c'est « mutualiser la propriété pour mutualiser les coûts » (coopératives, logement municipal).**
+> **Les coûts de la propriété ne sont pas un argument contre la propriété. Ce sont un argument contre le modèle où chaque ménage doit gérer sa propriété seul, comme une petite entreprise de logement. La solution n'est pas « rester locataire d'un propriétaire privé » - c'est « mutualiser la propriété pour mutualiser les coûts » (coopératives, logement municipal).**
 
 **7. Ce que ça révèle sur l'idéologie capitaliste**
 
@@ -295,9 +295,9 @@ Qu'une personne en vienne à dire sincèrement « je ne vois pas la différence 
 Le capitalisme a réussi à :
 1. Faire de la propriété privée à crédit bancaire le SEUL modèle de propriété envisageable
 2. Rendre ce modèle tellement répulsif (endettement à vie, stress financier, dépendance aux taux d'intérêt) que des gens préfèrent renoncer à la propriété elle-même
-3. Pendant ce temps, cette renonciation les maintient dans un système où leur loyer enrichit un propriétaire-investisseur — transfert net de richesse du locataire pauvre vers le propriétaire riche
+3. Pendant ce temps, cette renonciation les maintient dans un système où leur loyer enrichit un propriétaire-investisseur - transfert net de richesse du locataire pauvre vers le propriétaire riche
 
-**Le piège est parfait :** si tu acceptes l'hypothèque, tu enrichis la banque (intérêts). Si tu refuses l'hypothèque et restes locataire, tu enrichis le propriétaire (loyer). **Dans les deux cas, tu ne possèdes rien à la fin — sauf que dans le premier, il te reste la maison.**
+**Le piège est parfait :** si tu acceptes l'hypothèque, tu enrichis la banque (intérêts). Si tu refuses l'hypothèque et restes locataire, tu enrichis le propriétaire (loyer). **Dans les deux cas, tu ne possèdes rien à la fin - sauf que dans le premier, il te reste la maison.**
 
 La sortie de ce piège n'est ni « tous propriétaires avec hypothèque » ni « tous locataires libres ». Elle est :
 - **Propriété collective sans endettement bancaire** (coopératives)
@@ -311,10 +311,10 @@ La sortie de ce piège n'est ni « tous propriétaires avec hypothèque » ni «
 ## Les causes structurelles de la crise
 
 ### 1. La financiarisation du logement
-Depuis 2008, les investisseurs institutionnels (REITs) traitent l'immobilier résidentiel comme une classe d'actif. Au Canada, les REITs détiennent 200 000+ unités locatives — actionnaires exigent 5-8 % de rendement. L'ONU (Farha, 2017) dénonce cette financiarisation comme une violation du droit au logement.
+Depuis 2008, les investisseurs institutionnels (REITs) traitent l'immobilier résidentiel comme une classe d'actif. Au Canada, les REITs détiennent 200 000+ unités locatives - actionnaires exigent 5-8 % de rendement. L'ONU (Farha, 2017) dénonce cette financiarisation comme une violation du droit au logement.
 
 ### 2. Le retrait de l'État fédéral
-Seul pays du G7 sans stratégie nationale continue. 1993 : fin du financement fédéral des nouveaux logements sociaux. Perte nette estimée : 100 000 unités. 2017 : Stratégie nationale (82 G$/10 ans) — mais la SCHL estimait le besoin à 300 G$.
+Seul pays du G7 sans stratégie nationale continue. 1993 : fin du financement fédéral des nouveaux logements sociaux. Perte nette estimée : 100 000 unités. 2017 : Stratégie nationale (82 G$/10 ans) - mais la SCHL estimait le besoin à 300 G$.
 
 ### 3. La spéculation foncière et la vacance
 Taux bas (2010-2022) → prix gonflés. Exemption du gain en capital sur résidence principale (~10 G$/an de subvention invisible). Aucune contrainte sur l'achat de multiples propriétés.
@@ -370,15 +370,15 @@ La crise du logement est connectée à tous les mécanismes de redistribution qu
 
 ## Conclusion
 
-La crise du logement à Montréal n'est pas une catastrophe naturelle ni une loi économique inévitable. **C'est le résultat de décisions politiques — et donc de rapports de force.**
+La crise du logement à Montréal n'est pas une catastrophe naturelle ni une loi économique inévitable. **C'est le résultat de décisions politiques - et donc de rapports de force.**
 
-Les mythes — « le marché va régler ça », « le logement social ne marche pas », « le contrôle des loyers est toujours contre-productif », « le socialisme en logement est une utopie » — servent à **naturaliser** ces décisions, à les faire passer pour des lois objectives.
+Les mythes - « le marché va régler ça », « le logement social ne marche pas », « le contrôle des loyers est toujours contre-productif », « le socialisme en logement est une utopie » - servent à **naturaliser** ces décisions, à les faire passer pour des lois objectives.
 
-Mais les données sont claires : **chaque ville qui a choisi de traiter le logement comme un droit a réussi.** Vienne. Helsinki. Singapour. Les coopératives québécoises. New York commence à bouger. Le Vietnam et la Chine montrent que la construction massive pilotée par l'État est techniquement possible — la question est *pour qui* et avec quelle inclusion.
+Mais les données sont claires : **chaque ville qui a choisi de traiter le logement comme un droit a réussi.** Vienne. Helsinki. Singapour. Les coopératives québécoises. New York commence à bouger. Le Vietnam et la Chine montrent que la construction massive pilotée par l'État est techniquement possible - la question est *pour qui* et avec quelle inclusion.
 
 Le problème n'est pas technique. Il n'est pas économique. **Il est politique.**
 
-> « Tout ce qui est nécessaire pour que le logement devienne un droit, c'est que nous décidions collectivement que ça l'est. Le reste, c'est de l'ingénierie — et de la volonté. »
+> « Tout ce qui est nécessaire pour que le logement devienne un droit, c'est que nous décidions collectivement que ça l'est. Le reste, c'est de l'ingénierie - et de la volonté. »
 
 
 ---
@@ -401,11 +401,11 @@ Le problème n'est pas technique. Il n'est pas économique. **Il est politique.*
 ### Modèles internationaux
 8. The Guardian (2024). « How Vienna became the world's most livable city »
 9. Ylikoski, T. et al. (2025). « Finland's Housing First policy ». *Social Policy & Administration*. DOI: 10.1111/spol.13161
-10. Centre for Liveable Cities, Singapore (2024). « Providing Homes for All — Insights from Singapore & Vienna »
+10. Centre for Liveable Cities, Singapore (2024). « Providing Homes for All - Insights from Singapore & Vienna »
 11. Policy Options / IRPP (2024). « Does Vienna have the answer to Canada's housing crisis? »
-12. Gouvernement du Vietnam (2023). Décision 338/QD-TTg — Plan de logements sociaux
-13. Constitution de Cuba (2019). Article 83 — Droit au logement
-14. NYC Department of City Planning (2024-2026). « City of Yes — Progress Report »
+12. Gouvernement du Vietnam (2023). Décision 338/QD-TTg - Plan de logements sociaux
+13. Constitution de Cuba (2019). Article 83 - Droit au logement
+14. NYC Department of City Planning (2024-2026). « City of Yes - Progress Report »
 
 ### Financiarisation et locations court terme
 15. The Conversation (2024). « La financiarisation du marché immobilier depuis 2008 »
@@ -414,7 +414,7 @@ Le problème n'est pas technique. Il n'est pas économique. **Il est politique.*
 
 ### Coopératives et logement québécois
 18. Bâtir son quartier (2025). « Réalisations ». batirsonquartier.com
-19. SCHL (2024). Communiqué — 900 logements à Montréal
+19. SCHL (2024). Communiqué - 900 logements à Montréal
 20. FRAPRU (2025). « Dossier noir sur le logement au Québec »
 
 ### Démocratie et gouvernance
@@ -429,8 +429,8 @@ Le problème n'est pas technique. Il n'est pas économique. **Il est politique.*
 27. The Breach (2024). « Migrants are building Canada's homes while getting blamed for housing policy failures »
 28. ISSofBC (2024). « Is immigration really driving Canada's housing affordability crisis? »
 
-### Propriété vs location — données et épargne forcée
-29. Statistique Canada (2023). « Enquête sur la sécurité financière — Actifs, dettes et valeur nette des familles canadiennes ». Octobre 2024.
+### Propriété vs location - données et épargne forcée
+29. Statistique Canada (2023). « Enquête sur la sécurité financière - Actifs, dettes et valeur nette des familles canadiennes ». Octobre 2024.
 30. Bernstein, A. & Koudijs, P. (2021). « The Mortgage Piggy Bank: The Long-Run Costs and Benefits of Amortization ». *NBER Working Paper No. 28574* / *CFPB Office of Research Working Paper*. DOI: 10.3386/w28574
 31. PWL Capital (2025). « Renting vs. Owning a Home in Canada, 2005-2024 ». Rapport d'analyse.
 32. RBC Economics (2024). « Proof Point: Canadian Renters Face Higher Hurdles to Accumulating Wealth than Homeowners ». Décembre 2024.
@@ -439,8 +439,8 @@ Le problème n'est pas technique. Il n'est pas économique. **Il est politique.*
 35. CMHC / SCHL (2023). « Does Owning a Home Build More Wealth? An Analysis of Homeownership and Wealth Accumulation ». Rapport de recherche.
 36. Shelterforce (2024). « Why Combining Community Land Trusts and Limited Equity Co-ops Benefits Residents ».
 37. Lincoln Institute of Land Policy (2014). « Shared Equity Homeownership: Community Land Trusts and Limited Equity Cooperatives ». Ehlenz, M.
-38. Fiducie foncière de la Communauté Milton-Parc (2021). Montréal — Première fiducie foncière communautaire au Québec.
+38. Fiducie foncière de la Communauté Milton-Parc (2021). Montréal - Première fiducie foncière communautaire au Québec.
 
 ---
 
-*Dernière mise à jour : 3 septembre 2026. Document vivant — signalez-nous des études, données ou exemples pertinents, en particulier sur les modèles vietnamien, chinois et cubain dont les données en français/anglais sont moins accessibles.*. Document vivant — signalez-nous des études, données ou exemples pertinents, en particulier sur les modèles vietnamien, chinois et cubain dont les données en français/anglais sont moins accessibles.*
+*Dernière mise à jour : 3 septembre 2026. Document vivant - signalez-nous des études, données ou exemples pertinents, en particulier sur les modèles vietnamien, chinois et cubain dont les données en français/anglais sont moins accessibles.*. Document vivant - signalez-nous des études, données ou exemples pertinents, en particulier sur les modèles vietnamien, chinois et cubain dont les données en français/anglais sont moins accessibles.*

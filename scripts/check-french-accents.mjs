@@ -73,21 +73,41 @@ function accentDensity(text) {
   return letters === 0 ? 0 : (accents / letters) * 1000;
 }
 
-const files = fs
+const allFiles = fs
   .readdirSync(CONTENT_DIR)
-  .filter((f) => f.endsWith(".md") && !f.endsWith(".en.md"))
+  .filter((f) => f.endsWith(".md"))
   .sort();
+const files = allFiles.filter((f) => !f.endsWith(".en.md"));
 
 const failures = [];
 let checked = 0;
 
+// Pass 1 - character signatures, both languages (FR and .en.md).
+for (const file of allFiles) {
+  const raw = fs.readFileSync(path.join(CONTENT_DIR, file), "utf8");
+  const report = (message) => failures.push(`${file}: ${message}`);
+
+  if (raw.includes("\u2014")) {
+    report('em-dash (U+2014) found - use a plain ASCII hyphen "-"');
+  }
+  for (const { name, re } of MOJIBAKE) {
+    re.lastIndex = 0;
+    const found = raw.match(re);
+    if (found) report(`${name} detected (${found.length}x)`);
+  }
+  const placeholders = raw.match(PLACEHOLDER);
+  if (placeholders) {
+    report(`unreplaced placeholder(s): ${[...new Set(placeholders)].join(", ")}`);
+  }
+}
+
+// Pass 2 - French-only checks: denylist and accent-density floor.
 for (const file of files) {
   const raw = fs.readFileSync(path.join(CONTENT_DIR, file), "utf8");
   const { frontmatter, body } = splitFrontmatter(raw);
   const isDraft = /^status:\s*draft\s*$/m.test(frontmatter);
   const report = (message) => failures.push(`${file}: ${message}`);
 
-  // 1. Denylist of unaccented French forms.
   const denylistSource = [
     ...frontmatterProse(frontmatter).split("\n").map((l, i) => [l, `frontmatter:${i + 1}`]),
     ...body.split("\n").map((l, i) => [stripMarkdown(l), i + 1]),
@@ -101,19 +121,6 @@ for (const file of files) {
     }
   }
 
-  // 2. Mojibake and placeholder signatures (body + frontmatter).
-  const all = `${frontmatterProse(frontmatter)}\n${body}`;
-  for (const { name, re } of MOJIBAKE) {
-    re.lastIndex = 0;
-    const found = all.match(re);
-    if (found) report(`${name} detected (${found.length}x)`);
-  }
-  const placeholders = all.match(PLACEHOLDER);
-  if (placeholders) {
-    report(`unreplaced placeholder(s): ${[...new Set(placeholders)].join(", ")}`);
-  }
-
-  // 3. Advisory accent-density floor (whole-file accent stripping).
   if (!isDraft) {
     checked += 1;
     const density = accentDensity(body);
