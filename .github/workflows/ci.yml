@@ -47,6 +47,9 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       # Lint + typecheck handled by pre-commit; Next.js build catches type errors
+      - name: Blog content guard
+        run: pnpm check:blog
+
       - name: Test
         run: pnpm test
 

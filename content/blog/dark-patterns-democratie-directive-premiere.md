@@ -195,7 +195,7 @@ Le principe fondamental de la démocratie libérale est que les citoyens font de
 
 ### 3. Régression fiscale cognitive
 
-L'étude de Lund University sur « Digital Distraction, Attention Régulation, and Inequality » (2024) démontre que **la capacité à résister aux dark patterns est inégalement répartie selon le capital économique et éducatif.** Les dark patterns sont un impôt régressif sur l'attention — les plus vulnérables paient le plus.
+L'étude de Lund University sur « Digital Distraction, Attention Regulation, and Inequality » (2024) démontre que **la capacité à résister aux dark patterns est inégalement répartie selon le capital économique et éducatif.** Les dark patterns sont un impôt régressif sur l'attention — les plus vulnérables paient le plus.
 
 ### 4. Normalisation de la tromperie
 

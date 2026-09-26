@@ -249,7 +249,7 @@ The left's answer isn't "believe blindly in science." Science has been instrumen
 
 ## The Integrated Strategy for Montreal
 
-### Pillar 1: Expanded Primary Care Teams â€” Adapted Cuban Model
+### Pillar 1: Expanded Primary Care Teams - Adapted Cuban Model
 
 What we build: a Neighborhood Care Unit (NCU) per 5,000-7,000 residents (400 NCUs for Montreal). Composition: 1 Family Physician, 2 Nurse Practitioners, 2 Clinical Nurses, 1 Clinical Pharmacist, 1 Social Worker, 1 Nutritionist, 0.5 Physiotherapist, 1 Admin Assistant.
 
@@ -257,7 +257,7 @@ Why it works: 70-80 percent of a family doctor visits could be handled by an NP 
 
 ### Pillar 2: Hospital-Pharmacy-Community Integration
 
-A clinical pharmacist integrated into the discharge team reconciles all medications. The record is transmitted instantly to the community pharmacist via Quebec DSQ. Follow-up calls at day 3, 15, 30. Each patient has a designated pharmacist â€” as in the Netherlands. Allow pharmacists to prescribe for all minor ailments (Ontario 32, extended) and adjust any chronic dose.
+A clinical pharmacist integrated into the discharge team reconciles all medications. The record is transmitted instantly to the community pharmacist via Quebec DSQ. Follow-up calls at day 3, 15, 30. Each patient has a designated pharmacist - as in the Netherlands. Allow pharmacists to prescribe for all minor ailments (Ontario 32, extended) and adjust any chronic dose.
 
 ### Pillar 3: Preventive Dental Care in the Public System
 
@@ -265,7 +265,7 @@ Integrate dental hygienists into NCUs. Public dental clinics in CLSCs. Mobile sc
 
 ### Pillar 4: Nurse Anesthesia
 
-Create Quebec CRNA program â€” 2 years post-BSN. Autonomous practice for standard-risk surgery. Priority to regions without anesthesiologists.
+Create Quebec CRNA program - 2 years post-BSN. Autonomous practice for standard-risk surgery. Priority to regions without anesthesiologists.
 
 ### Pillar 5: De-Cap Underused Professions
 

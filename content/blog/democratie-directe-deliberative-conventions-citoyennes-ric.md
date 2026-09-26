@@ -105,7 +105,7 @@ Pour un programme matérialiste, ces outils ne sont pas des gadgets réformistes
 
 **4. Le budget participatif généralisé.** Que les citoyen·ne·s décident directement des investissements publics - à Porto Alegre, c'est ce qui a fait sortir les quartiers pauvres de l'abandon.
 
-**5. La démocratie au travail.** Etendre la démocratie là où elle est le plus absente : dans l'entreprise, l'hôpital, l'école. La démocratie politique sans démocratie économique est une coquille vide.
+**5. La démocratie au travail.** Étendre la démocratie là où elle est le plus absente : dans l'entreprise, l'hôpital, l'école. La démocratie politique sans démocratie économique est une coquille vide.
 
 La leçon d'Athènes à Porto Alegre est la même : **la démocratie n'est pas un événement qui se produit tous les quatre ans. C'est une capacité qu'on exerce, ou qu'on perd.** Le néolibéralisme nous a confisqué cette capacité en la réduisant à un bulletin de vote. La reprendre - par le tirage au sort, l'initiative, le référendum, le budget participatif - c'est reprendre le pouvoir, concrètement, ici et maintenant.
 

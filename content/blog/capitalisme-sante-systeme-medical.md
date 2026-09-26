@@ -546,7 +546,7 @@ La question n'est pas « combien coûte la santé publique ? » — c'est **« c
 17. Globe and Mail (2025). « Alberta Bill 11: public-private health care model breaches Canada Health Act »
 
 ### Pharmaceutiques et financiarisation
-18. Fédéral Trade Commission (2024). « FTC sues prescription drug middlemen for artificially inflating insulin prices »
+18. Federal Trade Commission (2024). « FTC sues prescription drug middlemen for artificially inflating insulin prices »
 19. Annals of Internal Medicine (2013). « Hospital Administrative Costs in Eight Nations », Health Affairs
 20. Hardman & Co (2024). « 2024 Pharma Statistics »
 21. Fierce Pharma (2024). « Top 20 Pharma Companies 2024 Revenue »

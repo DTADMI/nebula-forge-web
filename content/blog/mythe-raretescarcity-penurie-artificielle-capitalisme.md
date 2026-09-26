@@ -117,7 +117,7 @@ Mullainathan et Shafir ont publié en 2013 dans *Science* une étude majeure —
 
 3. La rareté réduit le **contrôle exécutif** : la capacité de planifier, de résister aux impulsions, de prendre des décisions rationnelles.
 
-Une méta-revue publiée dans *Theory and Décision* (2021) a confirmé ces mécanismes mais a nuancé : la rareté induit bien un *focus* attentionnel (positif à court terme) et une *négligence* (négatif à long terme), mais la causalité pauvreté → décisions sous-optimales est bidirectionnelle — les mauvaises décisions renforcent la pauvreté qui renforce les mauvaises décisions.
+Une méta-revue publiée dans *Theory and Decision* (2021) a confirmé ces mécanismes mais a nuancé : la rareté induit bien un *focus* attentionnel (positif à court terme) et une *négligence* (négatif à long terme), mais la causalité pauvreté → décisions sous-optimales est bidirectionnelle — les mauvaises décisions renforcent la pauvreté qui renforce les mauvaises décisions.
 
 L'étude de Mani et al. (2013) sur les agriculteurs indiens est particulièrement éloquente : les mêmes personnes, avant la récolte (pauvreté) et après la récolte (relative aisance), montrent des performances cognitives significativement différentes. Avant la récolte : QI plus bas, pires décisions. Après la récolte : QI normal, bonnes décisions. Ce n'est pas la personne qui est déficiente. C'est la rareté qui dégrade ses capacités.
 
@@ -226,12 +226,12 @@ Le capitalisme n'est pas la nature. C'est une parenthèse. Et la parenthèse peu
 1. Mani, Mullainathan, Shafir & Zhao (2013). *Poverty Impedes Cognitive Function*. Science, 341(6149), 976-980. doi:10.1126/science.1238041
 2. Mullainathan & Shafir (2013). *Scarcity: Why Having Too Little Means So Much*. Times Books. ISBN: 978-0805092646
 3. Shah, Mullainathan & Shafir (2012). *Some Conséquences of Having Too Little*. Science, 338(6107), 682-685. doi:10.1126/science.1222426
-4. Kropotkine, Pierre (1902). *L'Entraide : un facteur d'évolution*. Traduction française, Hachette. Édition originale anglaise : *Mutual Aid: A Factor of Évolution*, Heinemann.
-5. Dugatkin, Lee Alan (2011). *The Prince of Évolution: Peter Kropotkin's Adventures in Science and Politics*. Scientific American.
+4. Kropotkine, Pierre (1902). *L'Entraide : un facteur d'évolution*. Traduction française, Hachette. Édition originale anglaise : *Mutual Aid: A Factor of Evolution*, Heinemann.
+5. Dugatkin, Lee Alan (2011). *The Prince of Evolution: Peter Kropotkin's Adventures in Science and Politics*. Scientific American.
 6. Eisenberg & Nelson (2002). *Public vs. Proprietary Science: A Fruitful Tension?* Daedalus, 131(2), 89-101.
 7. Heller & Eisenberg (1998). *Can Patents Deter Innovation? The Anticommons in Biomedical Research*. Science, 280(5364), 698-701. doi:10.1126/science.280.5364.698
-8. Editorial (2022). *Scarcity, Régulation, and the Abundance Society*. Frontiers in Research Metrics and Analytics, 7. doi:10.3389/frma.2022.1104460
-9. De Vries & Visser (2021). *Poverty and Economic Décision Making: A Review of Scarcity Theory*. Theory and Décision, 92, 5-37. doi:10.1007/s11238-021-09802-7
+8. Editorial (2022). *Scarcity, Regulation, and the Abundance Society*. Frontiers in Research Metrics and Analytics, 7. doi:10.3389/frma.2022.1104460
+9. De Vries & Visser (2021). *Poverty and Economic Decision Making: A Review of Scarcity Theory*. Theory and Decision, 92, 5-37. doi:10.1007/s11238-021-09802-7
 10. Vox (2024). *What Is Post-Scarcity, Explained*. Vox Media.
 11. NIESR (2024). *Exploring Post-Scarcity*. National Institute of Economic and Social Research.
 12. Georgetown Law (2024). *Intellectual Property: From Democratizing Knowledge to Enclosing It*. Denny Center for Democratic Capitalism.

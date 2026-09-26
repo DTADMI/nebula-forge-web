@@ -294,8 +294,8 @@ Qu'une personne en vienne à dire sincèrement « je ne vois pas la différence 
 
 Le capitalisme a réussi à :
 1. Faire de la propriété privée à crédit bancaire le SEUL modèle de propriété envisageable
-2. Rendre ce modéle tellement répulsif (endettement à vie, stress financier, dépendance aux taux d'intérét) que des gens préférent renoncer à la propriété elle-même
-3. Pendant ce temps, cette renonciation les maintient dans un systéme où leur loyer enrichit un propriétaire-investisseur — transfert net de richesse du locataire pauvre vers le propriétaire riche
+2. Rendre ce modèle tellement répulsif (endettement à vie, stress financier, dépendance aux taux d'intérêt) que des gens préfèrent renoncer à la propriété elle-même
+3. Pendant ce temps, cette renonciation les maintient dans un système où leur loyer enrichit un propriétaire-investisseur — transfert net de richesse du locataire pauvre vers le propriétaire riche
 
 **Le piège est parfait :** si tu acceptes l'hypothèque, tu enrichis la banque (intérêts). Si tu refuses l'hypothèque et restes locataire, tu enrichis le propriétaire (loyer). **Dans les deux cas, tu ne possèdes rien à la fin — sauf que dans le premier, il te reste la maison.**
 
@@ -396,7 +396,7 @@ Le problème n'est pas technique. Il n'est pas économique. **Il est politique.*
 
 ### Contrôle des loyers
 6. DIW Berlin (2024). « Rent control effects: an almost complete review of the literature »
-7. Monràs, J. & García-Montalvo, J. (2024). « Second-Génération Rent Controls in Catalonia ». *UCLA Anderson*
+7. Monràs, J. & García-Montalvo, J. (2024). « Second-Generation Rent Controls in Catalonia ». *UCLA Anderson*
 
 ### Modèles internationaux
 8. The Guardian (2024). « How Vienna became the world's most livable city »

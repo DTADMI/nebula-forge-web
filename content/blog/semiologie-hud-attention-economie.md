@@ -131,7 +131,7 @@ Résultat : une « course aux armements attentionnelle » où chaque interface d
 
 ### 3. L'inégalité face à la distraction
 
-L'étude « Digital Distraction, Attention Régulation, and Inequality » (Philosophy & Technology, 2024) démontre que **la capacité à résister à la distraction numérique est inégalement répartie.**
+L'étude « Digital Distraction, Attention Regulation, and Inequality » (Philosophy & Technology, 2024) démontre que **la capacité à résister à la distraction numérique est inégalement répartie.**
 
 Les personnes avec plus de capital économique et éducatif ont plus de ressources pour :
 - Acheter des outils de blocage de pub / distraction
