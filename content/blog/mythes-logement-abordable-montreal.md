@@ -77,7 +77,7 @@ Ce mythe confond **logement social résiduel** (modèle anglo-saxon) et **logeme
 ### La réalité
 La recherche est **beaucoup plus nuancée** : à court terme, le contrôle réduit les loyers et augmente de ~20 % la rétention des locataires (DIW Berlin, 2024). À long terme, des contrôles *stricts* peuvent réduire l'offre de 15-32 % (Monràs & García-Montalvo, 2024, Catalogne).
 
-Mais la question clé est le **design** : le modèle québécois (TAL, clause F) protège les locataires existants sans décourager la construction neuve. Le vrai problème : l'absence de contrôle des loyers **entre deux locataires** - les propriétaires maximisent les hausses au changement de bail, créant un incitatif au *renoviction*.
+Mais la question clé est le **design** : le modèle québécois (TAL, clause F) protège les locataires existants sans décourager la construction neuve. Le vrai problème : l'absence de contrôle des loyers **entre deux locataires** - les propriétaires maximisent les hausses au changement de bail, créant un incitatif à la *rénoviction*.
 
 > **Ce n'est pas le contrôle des loyers qui réduit l'offre - c'est la financiarisation. Et il faut réguler les hausses inter-locataires.**
 

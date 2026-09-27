@@ -97,6 +97,51 @@ A regression test lives in `tests/unit/french-accents.test.ts`. It feeds a
 corrupted note, a clean note, a placeholder and a mojibake sequence to the
 guard and asserts the expected pass/fail result.
 
+## 2026-09-27 verification pass (beyond the denylist)
+
+The 2026-09-26 repair fixed the accent-stripping class. On 2026-09-27 the whole FR
+corpus was re-checked with methods that do not depend on the denylist, to confirm the
+class is really gone and to find anything the denylist cannot see.
+
+| Method | Scope | Result |
+|---|---|---|
+| `pnpm check:blog` | 78 FR notes, denylist + mojibake + placeholders | pass |
+| `hunspell -d fr_CA` on the extracted prose (frontmatter, code, links, URLs and `**Sources**` paragraphs removed, inclusive-writing dots joined) | 79 FR notes | 1141 unknown words, all reviewed: English citation titles, proper nouns, deliberate loanwords, inclusive forms. No French word with a missing accent |
+| Corpus consistency (same root written with and without accents) | 79 FR notes | 235 candidate roots, 228 reviewed. All legitimate: verb pairs (`montre` / `montré`), homographs (`marche` / `marché`), and nouns (`la finance`, `une analyse`) |
+| Special-character audit | 79 FR notes | 0 zero-width, 0 BOM, 0 U+FFFD, 0 bidi marks, 0 stray variation selectors. The 9 U+FE0F found are attached to real emoji. The 1635 middle dots are inclusive writing |
+| Generated-file sync | `lib/blog-posts.generated.ts` | no mojibake, and regenerating produced no diff |
+| i18n bundles | `lib/i18n/translations/{fr,en}.ts` | 0 mojibake |
+
+Two genuine defects were found and fixed, both in the *proper noun / borrowed term* class,
+which the denylist did not cover:
+
+| Defect | Location | Fix |
+|---|---|---|
+| `Leger` for the Quebec polling firm, while two other notes correctly write `Léger` | `content/blog/economie-jeu-somme-nulle-capitalisme.md` (2 occurrences) | `Léger`, and `leger` added to the denylist |
+| `renoviction` unaccented and with the wrong gender (`un incitatif au renoviction`) | `content/blog/mythes-logement-abordable-montreal.md` | `un incitatif à la rénoviction`, and `renoviction` added to the denylist |
+
+Deliberately **not** changed, because they are correct as written:
+
+- `Quebec` and `Montreal` unaccented: every occurrence in FR prose is inside an English
+  citation title or in the newspaper name *Montreal Gazette*.
+- `Mondragon` (8x) vs `Mondragón` (2x): the corporation's official name carries the
+  accent, but `Mondragon` is an accepted French form and is the dominant one here, so both
+  are left in place. This is a style variant, not a defect.
+- `Meta`, `General Motors`, `General Mining Law`, `Legal Analysis`, `Theory and Decision`,
+  `Creative Commons`, `Metro`, `Pidgin Cooperative`: brand and citation names, unaccented
+  by design.
+- Verb and noun forms that legitimately need no accent: `il en prive`, `il se prive`,
+  `tu te prives`, `la finance`, `une analyse`, `sous-paye`, `gratuite`.
+
+### Method note (an error made and corrected during this pass)
+
+The first corpus-consistency script reported "0 suspects". That result was meaningless:
+the script skipped every word without an accent (`if key == lw: continue`) before grouping,
+so the "unaccented form" side of every comparison was empty and it could never find
+anything. The corrected script produced 235 candidates. Lesson: a checker that returns
+the empty result must be validated against a known positive before its output is trusted.
+Recorded in `../../docs/technical/improvement-log.md`.
+
 ## Known remaining work
 
 - **Homographs.** The guard cannot detect an accent stripped from a word whose

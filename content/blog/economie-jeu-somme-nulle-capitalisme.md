@@ -102,7 +102,7 @@ Depuis les années 1990, la productivité du travail a augmenté dans presque to
 
 ## Mythe 4 : L'immobilier montréalais, c'est l'offre et la demande
 
-L'étude Vivre en Ville x Leger (2024) : 48,2% des ménages de Ville-Marie consacrent plus de 30% de leurs revenus au logement. 30,3% y consacrent plus de 50%. Loyer moyen à Ville-Marie : 1 367$ contre 984$ pour l'île.
+L'étude Vivre en Ville x Léger (2024) : 48,2% des ménages de Ville-Marie consacrent plus de 30% de leurs revenus au logement. 30,3% y consacrent plus de 50%. Loyer moyen à Ville-Marie : 1 367$ contre 984$ pour l'île.
 
 La financiarisation du logement (Journal of Planning, 2024) : les grands propriétaires institutionnels (REITs, fonds de pension, private equity) ont systématiquement augmenté les loyers au-dessus de l'inflation à Montréal.
 
@@ -176,7 +176,7 @@ La solution n'est pas de mieux réguler le transfert. C'est de changer le systè
 4. OCDE (2023). Decoupling of Wages from Productivity.
 5. Ostry, Berg & Tsangarides (FMI, 2014). Redistribution, Inequality, and Growth.
 6. Piketty, T. (2014). Capital in the Twenty-First Century.
-7. Vivre en Ville x Leger (2024). Étude sur le marché locatif résidentiel.
+7. Vivre en Ville x Léger (2024). Étude sur le marché locatif résidentiel.
 8. Journal of Planning (2024). High Rises and Housing Stress.
 9. Canadian Tax Observatory (2026). Canada's K-shaped Economy.
 10. INRS (2018). La nouvelle géographie sociale de Montréal.
