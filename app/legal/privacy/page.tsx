@@ -43,7 +43,7 @@ export default async function PrivacyPage() {
             href="mailto:nebula.forge.digital.studio@gmail.com?subject=Privacy%20Inquiry"
             className="text-primary hover:underline"
           >
-            contact us via email
+            {t("legal.contactEmail")}
           </a>
           .
         </p>

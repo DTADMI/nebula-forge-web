@@ -46,7 +46,7 @@ export default async function TermsPage() {
             href="mailto:nebula.forge.digital.studio@gmail.com?subject=Terms%20of%20Service"
             className="text-primary hover:underline"
           >
-            contact us via email
+            {t("legal.contactEmail")}
           </a>
           .
         </p>

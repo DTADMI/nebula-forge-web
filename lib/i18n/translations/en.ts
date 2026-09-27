@@ -1106,6 +1106,7 @@ const en: Translations = {
 
   legal: {
     lastUpdated: "Last updated: May 2026",
+    contactEmail: "contact us via email",
     terms: {
       title: "Terms of Service",
       description: "Terms of service for Nebula Forge Digital Studio websites and applications.",

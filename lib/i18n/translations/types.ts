@@ -1090,6 +1090,7 @@ export interface GlossaryUITranslations {
 
 export interface LegalTranslations {
   lastUpdated: string;
+  contactEmail: string;
   terms: {
     title: string;
     description: string;

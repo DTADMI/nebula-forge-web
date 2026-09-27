@@ -40,7 +40,7 @@ export default async function CookiesPage() {
             href="mailto:nebula.forge.digital.studio@gmail.com?subject=Cookie%20Policy"
             className="text-primary hover:underline"
           >
-            contact us via email
+            {t("legal.contactEmail")}
           </a>
           .
         </p>

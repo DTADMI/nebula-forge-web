@@ -1118,6 +1118,7 @@ const fr: Translations = {
 
   legal: {
     lastUpdated: "Dernière mise à jour : mai 2026",
+    contactEmail: "nous écrire par courriel",
     terms: {
       title: "Conditions d'utilisation",
       description: "Conditions d'utilisation des sites Web et applications de Nebula Forge Digital Studio.",
