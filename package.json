@@ -26,7 +26,9 @@
     "author": "node scripts/authoring-server.mjs",
     "test:all": "pnpm lint && pnpm typecheck && pnpm test && pnpm test:e2e",
     "check": "pnpm build:blog && pnpm check:blog && pnpm lint && pnpm typecheck && pnpm test && pnpm build",
-    "run-all-checks": "pnpm build:blog && pnpm check:blog && pnpm lint && pnpm typecheck && pnpm test && pnpm build"
+    "run-all-checks": "pnpm build:blog && pnpm check:blog && pnpm lint && pnpm typecheck && pnpm test && pnpm build",
+    "audit:blog-sources": "node scripts/audit-blog-source-links.mjs",
+    "audit:blog-sources:write": "node scripts/audit-blog-source-links.mjs --write"
   },
   "prettier": {
     "semi": true,
