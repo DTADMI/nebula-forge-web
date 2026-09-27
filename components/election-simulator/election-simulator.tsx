@@ -343,7 +343,7 @@ export default function ElectionSimulator({ scenarioId }: { scenarioId: string }
       {view === "compare" && (
         <section className="space-y-4">
           <div className="overflow-x-auto rounded-xl border border-gray-800">
-            <table className="w-full text-sm min-w-[640px]">
+            <table className="w-full text-sm">
               <thead>
                 <tr className="bg-gray-900/70 text-gray-400 text-xs">
                   <th className="text-left p-3 font-medium">{fr ? "Parti" : "Party"}</th>

@@ -26,6 +26,8 @@ NFW is a fully static site. No database, no server-side rendering for content pa
 
 - `optimizePackageImports`: `lucide-react`, `date-fns` - tree-shake icon and date imports
 - `sharp` installed for production image optimization
+- **Blog list is a server component.** `app/blog/page.tsx` maps `getBlogPosts()` to a lightweight projection (`BlogListPost`: slug, date, category, titles, excerpts) and passes it to `components/blog/blog-list-client.tsx`. Before this split, the client page imported `getBlogPosts()` directly, which shipped every note body (FR + EN, ~1.5 MB of generated text) to the browser. Never import `@/lib/data` from a client component; keep it behind a server boundary and pass only the fields the UI needs.
+- **Blog articles embed both languages** so switching locale is instant. This is a deliberate trade-off: the note body is duplicated in the RSC payload, but no extra network round-trip is needed and the content is already static text.
 
 ## CSP & Security Headers
 

@@ -85,3 +85,8 @@ export async function getServerTranslations() {
   const locale = await resolveLocale();
   return createTranslator(locale);
 }
+
+/** Build a translator for an explicit locale (no request context needed). */
+export function getTranslationsFor(locale: LocaleCode) {
+  return createTranslator(locale);
+}

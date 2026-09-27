@@ -1,0 +1,166 @@
+"use client";
+
+import Link from "next/link";
+import type { ReactNode } from "react";
+import { ArrowLeft, BookOpen, Calendar, Clock3, Globe, Heart, List } from "lucide-react";
+import { useI18n } from "@/lib/i18n/provider";
+import { categoryBadgeColor } from "@/lib/blog-category-colors";
+
+export interface BlogLangView {
+  lang: "fr" | "en";
+  title: string;
+  excerpt: string | null;
+  readingMinutes: number;
+  isLongForm: boolean;
+  format: string;
+  audience: string;
+  headings: { id: string; level: 2 | 3; label: string }[];
+  body: ReactNode;
+}
+
+interface BlogArticleProps {
+  fr: BlogLangView;
+  en: BlogLangView | null;
+  category: string;
+  dateIso: string;
+}
+
+// The article is rendered server-side in every available language and the
+// client picks one from the active locale. Switching language is therefore
+// instant (no server round-trip, no manual refresh).
+export function BlogArticle({ fr, en, category, dateIso }: BlogArticleProps) {
+  const { t, locale, setLocale } = useI18n();
+  const view = locale === "en" && en ? en : fr;
+  const hasEn = Boolean(en);
+  const displayDate = new Date(dateIso).toLocaleDateString(locale === "fr" ? "fr-CA" : "en-CA", {
+    year: "numeric",
+    month: "long",
+    day: "numeric",
+  });
+
+  return (
+    <div className="container mx-auto max-w-6xl px-4 py-10 md:py-16">
+      <div className="flex items-center justify-between mb-10">
+        <Link
+          href="/blog"
+          className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-primary"
+        >
+          <ArrowLeft className="h-3 w-3" />
+          {t("blog.backToBlog")}
+        </Link>
+        {hasEn && (
+          <button
+            type="button"
+            onClick={() => setLocale(view.lang === "fr" ? "en" : "fr")}
+            className="inline-flex items-center gap-1.5 text-xs rounded-full border border-border px-3 py-1 hover:bg-accent transition-colors"
+            aria-label={view.lang === "fr" ? "Read in English" : "Lire en français"}
+          >
+            <Globe className="h-3 w-3" />
+            {view.lang === "fr" ? "EN" : "FR"}
+          </button>
+        )}
+      </div>
+
+      <article
+        className={`blog-layout blog-format-${view.format} blog-audience-${view.audience}${view.isLongForm ? " blog-layout-long" : ""}`}
+        data-blog-format={view.format}
+        data-blog-audience={view.audience}
+        lang={view.lang}
+      >
+        <header className="mx-auto max-w-4xl">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-muted-foreground mb-4">
+            <span className={`rounded-full px-2.5 py-0.5 text-xs font-medium ${categoryBadgeColor(category)}`}>
+              {category}
+            </span>
+            <span className="inline-flex items-center gap-1">
+              <Calendar className="h-3 w-3" />
+              {displayDate}
+            </span>
+          </div>
+
+          <h1 className="text-balance text-4xl font-bold tracking-tight md:text-5xl">{view.title}</h1>
+          {view.excerpt && (
+            <p className="mt-6 max-w-3xl text-lg leading-8 text-muted-foreground md:text-xl">{view.excerpt}</p>
+          )}
+          <div
+            className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 border-y border-border py-3 text-sm text-muted-foreground"
+            aria-label={t("blog.articleDetails")}
+          >
+            <span className="inline-flex items-center gap-1.5">
+              <Clock3 className="h-4 w-4" aria-hidden />
+              {t("blog.readingTime", { minutes: view.readingMinutes })}
+            </span>
+            <span className="inline-flex items-center gap-1.5">
+              <BookOpen className="h-4 w-4" aria-hidden />
+              {t(view.isLongForm ? "blog.longForm" : "blog.articleFormat")}
+            </span>
+          </div>
+        </header>
+
+        {view.headings.length > 0 && (
+          <nav className="blog-toc mx-auto mt-8 max-w-4xl" aria-label={t("blog.tableOfContents")}>
+            <div className="flex items-center gap-2 text-sm font-semibold">
+              <List className="h-4 w-4 text-primary" aria-hidden />
+              {t("blog.tableOfContents")}
+            </div>
+            <ol className="mt-3 grid gap-2 text-sm sm:grid-cols-2">
+              {view.headings.map((item) => (
+                <li key={item.id} className={item.level === 3 ? "sm:pl-4" : ""}>
+                  <a
+                    href={`#${item.id}`}
+                    className="text-muted-foreground underline-offset-4 hover:text-primary hover:underline"
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+        )}
+
+        {view.body && (
+          <div className="blog-reading-grid mt-10">
+            {view.isLongForm && view.headings.length > 0 && (
+              <aside className="blog-side-toc" aria-label={t("blog.tableOfContents")}>
+                <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                  {t("blog.inThisArticle")}
+                </p>
+                <ol className="mt-3 space-y-2 border-l border-border pl-3 text-sm">
+                  {view.headings.map((item) => (
+                    <li key={item.id} className={item.level === 3 ? "pl-3" : ""}>
+                      <a href={`#${item.id}`} className="text-muted-foreground hover:text-primary">
+                        {item.label}
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </aside>
+            )}
+            <div className="blog-prose prose prose-gray dark:prose-invert max-w-none">{view.body}</div>
+          </div>
+        )}
+      </article>
+
+      <div className="mx-auto max-w-4xl mt-12 rounded-2xl border border-border bg-card p-6 text-center">
+        <p className="text-muted-foreground">{t("support.articleCta")}</p>
+        <Link
+          href="/soutien"
+          className="mt-4 inline-flex items-center gap-2 rounded-lg bg-royal-orange px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-royal-orange/90"
+        >
+          <Heart className="h-4 w-4" aria-hidden="true" />
+          {t("support.articleCtaButton")}
+        </Link>
+      </div>
+
+      <div className="mt-12 pt-8 border-t border-border">
+        <Link
+          href="/blog"
+          className="inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline"
+        >
+          <ArrowLeft className="h-3 w-3" />
+          {t("blog.allPosts")}
+        </Link>
+      </div>
+    </div>
+  );
+}

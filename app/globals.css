@@ -380,6 +380,12 @@
     min-width: 9rem;
   }
 
+  /* Responsive-table labels: hidden on wide screens (where the real header row
+     is visible), shown as a per-cell label once the table becomes cards. */
+  .blog-table-card-label {
+    display: none;
+  }
+
   .blog-prose img {
     block-size: auto;
     border-radius: var(--radius);
@@ -417,7 +423,72 @@
       line-height: 1.68;
     }
 
-    .blog-prose table { min-width: 52rem; }
+    /* Turn each table row into a labelled card so nothing needs horizontal
+       scrolling on a phone. The header row stays in the accessibility tree
+       (visually hidden) and every cell carries a visible label. */
+    .blog-prose .blog-table-wrap {
+      overflow-x: visible;
+      border: 0;
+      border-radius: 0;
+      background: transparent;
+    }
+
+    .blog-prose table {
+      display: block;
+      width: 100%;
+      min-width: 0;
+    }
+
+    .blog-prose thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      padding: 0;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .blog-prose tbody,
+    .blog-prose tr,
+    .blog-prose td {
+      display: block;
+      width: 100%;
+      min-width: 0;
+    }
+
+    .blog-prose tr {
+      margin-block: 0 1rem;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: color-mix(in srgb, var(--card) 94%, var(--primary));
+      overflow: hidden;
+    }
+
+    .blog-prose td {
+      padding: 0.65rem 0.9rem;
+      border: 0;
+      border-block-start: 1px solid var(--border);
+      text-align: left;
+    }
+
+    .blog-prose tr td:first-child {
+      border-block-start: 0;
+      background: color-mix(in srgb, var(--primary) 10%, transparent);
+      font-weight: 600;
+    }
+
+    .blog-table-card-label {
+      display: block;
+      margin-block-end: 0.2rem;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--muted-foreground);
+    }
   }
 
   .nf-aurora-panel {

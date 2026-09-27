@@ -253,6 +253,7 @@ const en: Translations = {
     filterByCategory: "Filter by category",
     previous: "Previous",
     next: "Next",
+    pagination: "Pagination",
     pageOf: "Page {page} of {total}",
     pageSize: "Items per page",
     showAll: "All",

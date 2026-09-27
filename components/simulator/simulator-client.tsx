@@ -192,27 +192,27 @@ function Toggle({ label, value, onChange, hint }: { label: string; value: boolea
 
 function WealthBarChart({ deciles }: { deciles: SimOutput["deciles"] }) {
   const maxShare = Math.max(...deciles.map((d) => d.wealthShare));
-  const h = 140; const barW = 24; const gap = 16; const w = deciles.length * (barW + gap);
   return (
-    <div className="overflow-x-auto -mx-2 px-2">
-    <svg viewBox={`0 0 ${w} ${h + 30}`} className="w-full max-w-lg mx-auto min-w-[360px]" aria-label="Distribution de la richesse par décile" role="img">
-      <title>Distribution de la richesse par décile</title>
-      <line x1={0} y1={18} x2={w} y2={18} stroke="#4b5563" strokeDasharray="4 2" strokeWidth={1} />
-      <text x={2} y={16} fill="#6b7280" fontSize={8}>10%</text>
-      {deciles.map((d, i) => {
-        const barH = Math.max(2, (d.wealthShare / maxShare) * h);
-        return (
-          <g key={i}>
-            <rect x={i * (barW + gap)} y={h - barH + 18} width={barW} height={barH} rx={2}
-              fill={d.decile >= 9 ? "#ef4444" : d.decile >= 7 ? "#f59e0b" : d.decile >= 5 ? "#eab308" : "#22c55e"} opacity={0.85}>
-              <title>{d.label}: {d.wealthShare.toFixed(1)}%</title>
-            </rect>
-            <text x={i * (barW + gap) + barW / 2} y={h + 30} textAnchor="middle" fill="#9ca3af" fontSize={9}>{d.decile}</text>
-            <text x={i * (barW + gap) + barW / 2} y={h - barH + 12} textAnchor="middle" fill="#e5e7eb" fontSize={8}>{d.wealthShare.toFixed(1)}%</text>
-          </g>
-        );
-      })}
-    </svg>
+    <div className="w-full" role="img" aria-label="Distribution de la richesse par décile">
+      <div className="flex items-end gap-1 sm:gap-2">
+        {deciles.map((d) => {
+          const color = d.decile >= 9 ? "#ef4444" : d.decile >= 7 ? "#f59e0b" : d.decile >= 5 ? "#eab308" : "#22c55e";
+          const height = Math.max(2, (d.wealthShare / maxShare) * 100);
+          return (
+            <div key={d.decile} className="flex-1 min-w-0 flex flex-col items-center gap-1">
+              <span className="hidden sm:block text-[10px] tabular-nums text-gray-200">{d.wealthShare.toFixed(1)}%</span>
+              <div className="w-full h-28 sm:h-36 flex items-end">
+                <div
+                  className="w-full rounded-sm opacity-85"
+                  style={{ height: `${height}%`, backgroundColor: color }}
+                  title={`${d.label}: ${d.wealthShare.toFixed(1)}%`}
+                />
+              </div>
+              <span className="text-[9px] sm:text-[10px] text-gray-400">{d.decile}</span>
+            </div>
+          );
+        })}
+      </div>
     </div>
   );
 }
@@ -528,11 +528,13 @@ export default function SimulatorClient() {
             {SCENARIOS.map((s) => {
               // Alternate between top and bottom row on mobile to avoid overlap
               const isTop = s.spectrumValue <= 50;
+              // Clamp edge labels so they do not overflow the 320px viewport.
+              const align = s.spectrumValue <= 5 ? "translate-x-0" : s.spectrumValue >= 95 ? "-translate-x-full" : "-translate-x-1/2";
               return (
               <button
                 key={s.name}
                 onClick={() => applyScenario(s.name)}
-                className={`absolute -translate-x-1/2 text-[9px] sm:text-[10px] font-medium transition-all whitespace-nowrap ${
+                className={`absolute ${align} text-[9px] sm:text-[10px] font-medium transition-all whitespace-nowrap ${
                   activeScenario === s.name
                     ? "text-white"
                     : "text-gray-500 hover:text-gray-300"
@@ -592,17 +594,17 @@ export default function SimulatorClient() {
       )}
 
       {/* ── TOGGLE SIMPLE / EXPERT ── */}
-      <div className="flex gap-2 border-b border-gray-800 pb-2">
+      <div className="flex flex-wrap gap-2 border-b border-gray-800 pb-2">
         <button onClick={() => setMode("overview")}
-          className={`px-4 py-1.5 text-sm font-medium rounded-t-lg transition-colors ${mode === "overview" ? "bg-gray-800 text-white" : "text-gray-400 hover:text-gray-200"}`}>
+          className={`px-2.5 sm:px-4 py-1.5 text-xs sm:text-sm font-medium rounded-t-lg transition-colors ${mode === "overview" ? "bg-gray-800 text-white" : "text-gray-400 hover:text-gray-200"}`}>
           {t("simulator.overview")}
         </button>
         <button onClick={() => setMode("advanced")}
-          className={`px-4 py-1.5 text-sm font-medium rounded-t-lg transition-colors ${mode === "advanced" ? "bg-gray-800 text-white" : "text-gray-400 hover:text-gray-200"}`}>
+          className={`px-2.5 sm:px-4 py-1.5 text-xs sm:text-sm font-medium rounded-t-lg transition-colors ${mode === "advanced" ? "bg-gray-800 text-white" : "text-gray-400 hover:text-gray-200"}`}>
           {t("simulator.advanced")}
         </button>
         <button onClick={() => setMode("compare")}
-          className={`px-4 py-1.5 text-sm font-medium rounded-t-lg transition-colors ${mode === "compare" ? "bg-gray-800 text-white" : "text-gray-400 hover:text-gray-200"}`}>
+          className={`px-2.5 sm:px-4 py-1.5 text-xs sm:text-sm font-medium rounded-t-lg transition-colors ${mode === "compare" ? "bg-gray-800 text-white" : "text-gray-400 hover:text-gray-200"}`}>
           📊 {t("simulator.compare")}
         </button>
       </div>
@@ -630,11 +632,11 @@ export default function SimulatorClient() {
 
           {/* Graphiques */}
           <section className="grid lg:grid-cols-2 gap-6">
-            <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4">
+            <div className="min-w-0 bg-gray-900/50 rounded-xl border border-gray-800 p-4">
               <h3 className="text-sm font-semibold text-gray-300 mb-4">{t("simulator.distribution")}</h3>
               <WealthBarChart deciles={output.deciles} />
             </div>
-            <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4">
+            <div className="min-w-0 bg-gray-900/50 rounded-xl border border-gray-800 p-4">
               <h3 className="text-sm font-semibold text-gray-300 mb-4"><GlossaryTooltip term="gini">{t("simulator.gini")}</GlossaryTooltip></h3>
               <GiniChart before={output.giniBefore} after={output.giniAfter} t={t} />
               <p className="text-xs text-center text-gray-500 mt-4">{t("simulator.giniCaption")}</p>
@@ -648,10 +650,10 @@ export default function SimulatorClient() {
               <table className="w-full text-xs border-collapse">
                 <thead>
                   <tr className="bg-gray-800/50 text-gray-400">
-                    <th className="text-left p-2"><GlossaryTooltip term="decile">Décile</GlossaryTooltip></th>
+                    <th className="text-right p-2"><GlossaryTooltip term="decile">Décile</GlossaryTooltip></th>
                     <th className="text-right p-2"><GlossaryTooltip term="wealth-concentration">% Richesse</GlossaryTooltip></th>
-                    <th className="text-right p-2">Richesse moy.</th>
-                    <th className="text-right p-2">Revenu moy.</th>
+                    <th className="text-right p-2 hidden sm:table-cell">Richesse moy.</th>
+                    <th className="text-right p-2 hidden sm:table-cell">Revenu moy.</th>
                     <th className="text-right p-2"><GlossaryTooltip term="effective-rate">Taux eff.</GlossaryTooltip></th>
                   </tr>
                 </thead>
@@ -660,8 +662,8 @@ export default function SimulatorClient() {
                     <tr key={d.decile} className="border-b border-gray-800 hover:bg-gray-800/30">
                       <td className={`p-2 font-medium ${d.decile >= 9 ? "text-red-400" : d.decile <= 2 ? "text-green-400" : "text-gray-300"}`}>{d.label}</td>
                       <td className="text-right p-2 tabular-nums">{d.wealthShare.toFixed(1)}%</td>
-                      <td className="text-right p-2 tabular-nums">{fmtMoney(d.avgWealth)}$</td>
-                      <td className="text-right p-2 tabular-nums">{fmtMoney(d.avgIncome)}$</td>
+                      <td className="text-right p-2 tabular-nums hidden sm:table-cell">{fmtMoney(d.avgWealth)}$</td>
+                      <td className="text-right p-2 tabular-nums hidden sm:table-cell">{fmtMoney(d.avgIncome)}$</td>
                       <td className="text-right p-2 tabular-nums">{d.taxBurdenPct}%</td>
                     </tr>
                   ))}

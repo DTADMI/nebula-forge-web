@@ -54,7 +54,7 @@ Une citation mérite son propre bloc lorsqu'une voix, une formulation originale 
 
 Un tableau sert à comparer ou retrouver des valeurs. Il ne sert pas à mettre en page des paragraphes. La première ligne doit contenir des en-têtes explicites ; la page ajoute un nom accessible au tableau et les lecteurs d'écran reçoivent des cellules `th` identifiées comme en-têtes de colonne. Garder un tableau de comparaison à quelques colonnes et lignes utiles. Si la comparaison devient trop large, réduire le nombre de dimensions ou proposer plusieurs tableaux thématiques.
 
-Sur mobile, un tableau large reste défilable horizontalement dans sa propre zone. Le texte autour doit expliquer ce que le lecteur doit remarquer : le lecteur ne devrait pas avoir à deviner la conclusion en parcourant des chiffres. Les unités, la période, la population étudiée, les valeurs manquantes et la source apparaissent dans le texte ou dans une légende immédiatement associée.
+Sur mobile, un tableau ne demande **pas** de défilement horizontal : chaque ligne devient une **carte** et chaque cellule affiche le nom de sa colonne au-dessus de sa valeur. Le composant `components/blog/responsive-table.tsx` injecte ces étiquettes (`blog-table-card-label`) à partir de la ligne d'en-tête du Markdown ; le CSS `app/globals.css` (règle `@media (max-width: 640px)`) empile la ligne et masque l'en-tête visuellement tout en le laissant dans l'arbre d'accessibilité. Les étiquettes sont du vrai texte (pas un pseudo-élément CSS) pour rester lisibles par les lecteurs d'écran. Le texte autour doit expliquer ce que le lecteur doit remarquer : le lecteur ne devrait pas avoir à deviner la conclusion en parcourant des chiffres. Les unités, la période, la population étudiée, les valeurs manquantes et la source apparaissent dans le texte ou dans une légende immédiatement associée.
 
 ### Graphes, images et illustrations
 
@@ -76,7 +76,7 @@ Le corps du texte utilise une taille de `1rem` sur petit écran et `1.0625rem` a
 
 Ces valeurs sont des repères de lecture, pas une décoration : elles créent une hiérarchie visible sans transformer chaque phrase en bloc isolé. Le format court conserve ces valeurs ; le format structuré et le long format utilisent la même densité afin que le lecteur ne doive pas réapprendre la page. Les tailles utilisent des unités relatives ou fluides afin que le lecteur puisse agrandir le texte jusqu'à 200 %.
 
-Les tableaux ne doivent pas être compressés jusqu'à devenir illisibles. Sur un petit écran, le tableau conserve sa largeur utile et devient défilable horizontalement. Les couleurs ne sont jamais l'unique moyen de distinguer deux données : les en-têtes et les libellés restent présents.
+Les tableaux ne doivent pas être compressés jusqu'à devenir illisibles. Sur un petit écran (moins de 640 px), le tableau quitte le mode grille pour un mode **cartes empilées libellées** : aucune cellule ne sort du cadre. Au-delà de 640 px, la grille reprend et, si elle est plus large que son conteneur, le défilement horizontal reste confiné à la zone du tableau. Les couleurs ne sont jamais l'unique moyen de distinguer deux données : les en-têtes et les libellés restent présents.
 
 ### Contrat visuel par format
 
@@ -84,7 +84,7 @@ Les tableaux ne doivent pas être compressés jusqu'à devenir illisibles. Sur u
 |---|---|---|---|
 | `brief` | Une idée, moins de 1 200 mots et peu de sections | Ouverture, 1 à 2 blocs, conclusion | Une colonne, pas de sommaire latéral, paragraphes courts |
 | `structured` | Analyse intermédiaire avec au moins 2 sections | Ouverture, `##` explicites, conclusion | Sommaire au-dessus du texte, une idée par paragraphe |
-| `comparison` | Options ou programmes comparés | Critères, tableau court ou listes, interprétation | Tableau défilable dans sa propre zone, conclusion après les données |
+| `comparison` | Options ou programmes comparés | Critères, tableau court ou listes, interprétation | Tableau empilé en cartes libellées sur mobile, grille sur écran large, conclusion après les données |
 | `long-form` | Au moins 1 800 mots ou 6 sections | Fil directeur, sections autonomes, rappels, conclusion | Sommaire supérieur et latéral, mêmes marges de texte |
 | `simulator` | Article qui explique un outil interactif | Problème, méthode, limites, lecture des résultats | L'explication précède l'outil ; aucune donnée importante ne repose sur l'interface seule |
 
@@ -98,6 +98,8 @@ Le routage est calculé dans `lib/blog-reading.ts`. La grille de bureau réserve
 - Chaque terme spécialisé est-il défini lors de sa première apparition ?
 - Les chiffres ont-ils une source, une date, une unité et une mise en contexte ?
 - Les tableaux sont-ils courts et compréhensibles sur 320 px ?
+- Les tableaux s'empilent-ils en cartes libellées (aucun défilement horizontal) à 320 px ?
+- Le changement de langue met-il à jour tout l'article sans rechargement manuel ?
 - Les images ont-elles un texte alternatif et une fonction réelle ?
 - Les graphes indiquent-ils axes, unités, période, source et incertitude ?
 - Les tableaux ont-ils des en-têtes sémantiques, une légende accessible et une seule question de comparaison ?

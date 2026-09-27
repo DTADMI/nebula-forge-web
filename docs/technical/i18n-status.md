@@ -2,6 +2,17 @@
 
 ## Architecture
 
+### Language switching
+
+Two paths, both required:
+
+1. **Client-rendered content** (labels, navigation, blog list): `useI18n().setLocale()` updates React state, `localStorage` and the cookie; the UI re-renders immediately.
+2. **Server-rendered content** (any page section rendered by an RSC): `components/language-switcher.tsx` calls `setLocale(next)` **and** `router.refresh()`, so the server re-renders with the new cookie. Without the `router.refresh()`, server-rendered text keeps the old language until a manual reload - a real bug fixed on 2026-09-26.
+
+Blog notes take a third path: `app/blog/[slug]/page.tsx` renders **both** languages server-side and `components/blog/blog-article.tsx` selects one from the active locale. Switching a note is therefore instant and does not depend on a server round-trip. The `?lang=` query parameter is no longer used for content selection (the cookie is the single source of truth); blog-list links no longer append it.
+
+The regression guard is `e2e/blog-reading-architecture.spec.ts` ("blog language switching"): it switches language on a note and asserts the `lang` attribute and the body text change without a reload.
+
 Context-based i18n (cross-project pattern):
 
 | Layer | File | Purpose |

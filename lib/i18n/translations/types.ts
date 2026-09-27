@@ -239,6 +239,7 @@ export interface BlogTranslations {
   filterByCategory: string;
   previous: string;
   next: string;
+  pagination: string;
   pageOf: string;
   pageSize: string;
   showAll: string;
