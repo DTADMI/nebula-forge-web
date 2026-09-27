@@ -17,6 +17,7 @@ import {
   SPECTRUM_DIMENSIONS,
 } from "@/lib/simulator/engine";
 import { useI18n } from "@/lib/i18n";
+import { ResponsiveTable } from "@/components/ui/responsive-table";
 
 // ──────────────────────────────────────────
 // HELPERS
@@ -311,8 +312,12 @@ function ComparisonTable({ output, baseline, t }: { output: SimOutput; baseline:
     { label: t("simulator.giniDelta"), sim: (output.giniAfter - baseline.giniAfter).toFixed(3), base: "\u2014", lower: true, tooltip: "gini" },
   ];
   return (
-    <div className="overflow-x-auto">
-      <table className="w-full text-xs">
+    <div>
+      <ResponsiveTable
+        label={t("simulator.compareTable")}
+        variant="dark"
+        className="w-full text-xs"
+      >
         <thead>
           <tr className="border-b border-gray-700 text-gray-400">
             <th className="text-left py-2 font-medium">{t("simulator.compareMetric")}</th>
@@ -343,7 +348,7 @@ function ComparisonTable({ output, baseline, t }: { output: SimOutput; baseline:
             );
           })}
         </tbody>
-      </table>
+      </ResponsiveTable>
       <p className="text-[10px] text-gray-600 mt-2 italic">{t("simulator.compareNote")}</p>
     </div>
   );
@@ -645,15 +650,19 @@ export default function SimulatorClient() {
 
           {/* Tableau déciles + Profil côte à côte */}
           <section className="grid lg:grid-cols-3 gap-6">
-            <div className="lg:col-span-2 overflow-x-auto bg-gray-900/50 rounded-xl border border-gray-800 p-4">
+            <div className="lg:col-span-2 bg-gray-900/50 rounded-xl border border-gray-800 p-4">
               <h3 className="text-sm font-semibold text-gray-300 mb-3">{t("simulator.decilesTable")}</h3>
-              <table className="w-full text-xs border-collapse">
+              <ResponsiveTable
+                label={t("simulator.decilesTable")}
+                variant="dark"
+                className="w-full text-xs border-collapse"
+              >
                 <thead>
                   <tr className="bg-gray-800/50 text-gray-400">
                     <th className="text-right p-2"><GlossaryTooltip term="decile">Décile</GlossaryTooltip></th>
                     <th className="text-right p-2"><GlossaryTooltip term="wealth-concentration">% Richesse</GlossaryTooltip></th>
-                    <th className="text-right p-2 hidden sm:table-cell">Richesse moy.</th>
-                    <th className="text-right p-2 hidden sm:table-cell">Revenu moy.</th>
+                    <th className="text-right p-2">Richesse moy.</th>
+                    <th className="text-right p-2">Revenu moy.</th>
                     <th className="text-right p-2"><GlossaryTooltip term="effective-rate">Taux eff.</GlossaryTooltip></th>
                   </tr>
                 </thead>
@@ -662,13 +671,13 @@ export default function SimulatorClient() {
                     <tr key={d.decile} className="border-b border-gray-800 hover:bg-gray-800/30">
                       <td className={`p-2 font-medium ${d.decile >= 9 ? "text-red-400" : d.decile <= 2 ? "text-green-400" : "text-gray-300"}`}>{d.label}</td>
                       <td className="text-right p-2 tabular-nums">{d.wealthShare.toFixed(1)}%</td>
-                      <td className="text-right p-2 tabular-nums hidden sm:table-cell">{fmtMoney(d.avgWealth)}$</td>
-                      <td className="text-right p-2 tabular-nums hidden sm:table-cell">{fmtMoney(d.avgIncome)}$</td>
+                      <td className="text-right p-2 tabular-nums">{fmtMoney(d.avgWealth)}$</td>
+                      <td className="text-right p-2 tabular-nums">{fmtMoney(d.avgIncome)}$</td>
                       <td className="text-right p-2 tabular-nums">{d.taxBurdenPct}%</td>
                     </tr>
                   ))}
                 </tbody>
-              </table>
+              </ResponsiveTable>
             </div>
 
             {/* Profil citoyen simplifié */}

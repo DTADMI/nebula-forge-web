@@ -9,6 +9,7 @@ import {
 } from "@/lib/simulator/wealth-tax-myths";
 import { useI18n } from "@/lib/i18n";
 import GlossaryTooltip from "@/components/ui/glossary-tooltip";
+import { ResponsiveTable } from "@/components/ui/responsive-table";
 
 export default function WealthTaxMythsPanel() {
   const { t } = useI18n();
@@ -112,8 +113,12 @@ export default function WealthTaxMythsPanel() {
 
           {/* Tab: Country Models */}
           {tab === "models" && (
-            <div className="overflow-x-auto">
-              <table className="w-full text-xs">
+            <div>
+              <ResponsiveTable
+                label={t("simulator.wtmModels")}
+                variant="dark"
+                className="w-full text-xs"
+              >
                 <thead>
                   <tr className="border-b border-gray-700 text-gray-400">
                     <th className="text-left py-1.5 font-medium">{t("simulator.wtmCountry")}</th>
@@ -134,7 +139,7 @@ export default function WealthTaxMythsPanel() {
                     </tr>
                   ))}
                 </tbody>
-              </table>
+              </ResponsiveTable>
               <p className="text-[10px] text-gray-600 mt-2 italic">{t("simulator.wtmFootnote")}</p>
             </div>
           )}

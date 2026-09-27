@@ -61,6 +61,8 @@ export interface CommonTranslations {
   closeMenu: string;
   skipToContent: string;
   toggleTheme: string;
+  switchToEnglish: string;
+  switchToFrench: string;
 }
 
 export interface NavTranslations {
@@ -811,6 +813,7 @@ export interface SimulatorTranslations {
   compare: string;
   compareTitle: string;
   compareMetric: string;
+  compareTable: string;
   compareSim: string;
   compareBaseline: string;
   compareNote: string;

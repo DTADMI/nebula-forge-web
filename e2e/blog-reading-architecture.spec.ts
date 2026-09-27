@@ -63,7 +63,7 @@ test.describe("blog language switching", () => {
     const beforeLang = await article.getAttribute("lang");
     const beforeBody = await page.locator(".blog-prose").innerText();
 
-    await page.locator('button[aria-label^="Switch to"]').first().click();
+    await page.locator('[data-testid="language-switcher"]:visible').first().click();
 
     await expect(article).not.toHaveAttribute("lang", beforeLang ?? "");
     const afterBody = await page.locator(".blog-prose").innerText();
@@ -76,21 +76,68 @@ test.describe("blog language switching", () => {
     const article = page.locator("article.blog-layout");
     const beforeLang = await article.getAttribute("lang");
 
-    await page.locator('button[aria-label="Read in English"], button[aria-label="Lire en français"]').click();
+    await page.getByTestId("article-language-toggle").click();
 
     await expect(article).not.toHaveAttribute("lang", beforeLang ?? "");
   });
 });
 
 test.describe("mobile containment", () => {
+  const routes = [
+    "/",
+    "/about",
+    "/blog",
+    "/blog/elections-provinciales-2026-programmes-partis-impacts",
+    "/careers",
+    "/contact",
+    "/glossaire",
+    "/legal/terms",
+    "/legal/privacy",
+    "/legal/cookies",
+    "/partners",
+    "/projects/questhunt",
+    "/projects/pi-studio",
+    "/sponsors",
+    "/upcoming",
+    "/simulator",
+    "/simulateur-electoral",
+    "/simulateur-federal",
+    "/simulateur-municipal",
+    "/soutien",
+  ];
+
   test("key pages have no horizontal overflow at 320px", async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 568 });
-    for (const url of ["/blog", "/simulator", "/simulateur-electoral"]) {
+    for (const url of routes) {
       await page.goto(url);
       const overflow = await page.evaluate(
         () => document.documentElement.scrollWidth - document.documentElement.clientWidth
       );
       expect(overflow, `${url} overflows horizontally`).toBe(0);
     }
+  });
+
+  test("simulator tables stack into labelled cards at 320px", async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 568 });
+    await page.goto("/simulator");
+
+    const table = page.locator("[data-responsive-table]").first();
+    await expect(table.locator(".rt-label").first()).toBeVisible();
+    await expect(table.locator("table")).toHaveCSS("display", "block");
+    const overflow = await table.evaluate((el) => el.scrollWidth - el.clientWidth);
+    expect(overflow).toBeLessThanOrEqual(1);
+  });
+
+  test("election comparison table stacks into labelled cards at 320px", async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 568 });
+    await page.goto("/simulateur-electoral");
+    await page.getByRole("button", { name: /Comparer tous les partis|Compare all parties/ }).click();
+
+    const table = page.locator("[data-responsive-table]").first();
+    await expect(table.locator(".rt-label").first()).toBeVisible();
+    const overflow = await page.evaluate(
+      () => document.documentElement.scrollWidth - document.documentElement.clientWidth
+    );
+    expect(overflow).toBe(0);
   });
 });

@@ -67,6 +67,8 @@ const fr: Translations = {
     closeMenu: "Fermer le menu",
     skipToContent: "Aller au contenu",
     toggleTheme: "Changer le thème",
+    switchToEnglish: "Passer à l'anglais",
+    switchToFrench: "Passer au français",
   },
 
   nav: {
@@ -767,6 +769,7 @@ const fr: Translations = {
     compare: "Comparer",
     compareTitle: "Comparaison simulation vs référence",
     compareMetric: "Métrique",
+    compareTable: "Comparaison des métriques",
     compareSim: "Simulation",
     compareBaseline: "Référence",
     compareNote: "↓ = meilleur (plus bas = mieux pour Gini, pauvreté)   ↑ = augmentation (mieux pour revenus, UBI, dépenses)",

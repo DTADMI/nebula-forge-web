@@ -53,7 +53,8 @@ export function BlogArticle({ fr, en, category, dateIso }: BlogArticleProps) {
             type="button"
             onClick={() => setLocale(view.lang === "fr" ? "en" : "fr")}
             className="inline-flex items-center gap-1.5 text-xs rounded-full border border-border px-3 py-1 hover:bg-accent transition-colors"
-            aria-label={view.lang === "fr" ? "Read in English" : "Lire en français"}
+            aria-label={view.lang === "fr" ? t("common.switchToEnglish") : t("common.switchToFrench")}
+            data-testid="article-language-toggle"
           >
             <Globe className="h-3 w-3" />
             {view.lang === "fr" ? "EN" : "FR"}

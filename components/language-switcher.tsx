@@ -8,7 +8,7 @@ import { Globe } from "lucide-react";
 import { useRouter } from "next/navigation";
 
 export function LanguageSwitcher() {
-  const { locale, setLocale } = useI18n();
+  const { locale, setLocale, t } = useI18n();
   const router = useRouter();
   const { check, loading } = useFeatureFlags();
 
@@ -18,6 +18,7 @@ export function LanguageSwitcher() {
   if (visibleLocales.length <= 1) return null;
 
   const nextLocale = visibleLocales.find((l) => l.code !== locale)?.code as LocaleCode;
+  const switchLabel = nextLocale === "en" ? t("common.switchToEnglish") : t("common.switchToFrench");
 
   const switchLocale = () => {
     if (!nextLocale) return;
@@ -32,8 +33,9 @@ export function LanguageSwitcher() {
       type="button"
       onClick={switchLocale}
       className="rounded-lg p-2 text-muted-foreground hover:text-foreground hover:bg-accent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 focus-visible:ring-offset-2"
-      aria-label={`Switch to ${nextLocale}`}
-      title={`Switch to ${nextLocale}`}
+      aria-label={switchLabel}
+      title={switchLabel}
+      data-testid="language-switcher"
     >
       <Globe className="h-5 w-5" />
       <span className="sr-only">{nextLocale}</span>

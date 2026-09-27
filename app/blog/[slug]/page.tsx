@@ -8,7 +8,7 @@ import { getBlogPost, getBlogPosts, type BlogPost } from "@/lib/data";
 import { getBlogReadingProfile, prepareBlogContent } from "@/lib/blog-reading";
 import { getServerTranslations, getTranslationsFor } from "@/lib/i18n/server";
 import { BlogArticle, type BlogLangView } from "@/components/blog/blog-article";
-import { ResponsiveTable } from "@/components/blog/responsive-table";
+import { ResponsiveTable } from "@/components/ui/responsive-table";
 
 interface BlogPostPageProps {
   params: Promise<{ slug: string }>;

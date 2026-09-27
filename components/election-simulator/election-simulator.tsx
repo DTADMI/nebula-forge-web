@@ -10,6 +10,7 @@ import { MUNICIPAL_2025 } from "@/lib/simulator/elections/municipal-2025";
 import { FEDERAL_2025 } from "@/lib/simulator/elections/federal-2025";
 import { useI18n } from "@/lib/i18n";
 import GlossaryTooltip from "@/components/ui/glossary-tooltip";
+import { ResponsiveTable } from "@/components/ui/responsive-table";
 
 const SCENARIOS: Record<string, ElectionScenario> = {
   "provincial-2026": PROVINCIAL_2026,
@@ -342,8 +343,12 @@ export default function ElectionSimulator({ scenarioId }: { scenarioId: string }
       {/* ── VUE COMPARATIF ── */}
       {view === "compare" && (
         <section className="space-y-4">
-          <div className="overflow-x-auto rounded-xl border border-gray-800">
-            <table className="w-full text-sm">
+          <ResponsiveTable
+            label={fr ? "Comparatif des partis" : "Party comparison"}
+            variant="dark"
+            wrapperClassName="rounded-xl border border-gray-800"
+            className="w-full text-sm"
+          >
               <thead>
                 <tr className="bg-gray-900/70 text-gray-400 text-xs">
                   <th className="text-left p-3 font-medium">{fr ? "Parti" : "Party"}</th>
@@ -369,8 +374,7 @@ export default function ElectionSimulator({ scenarioId }: { scenarioId: string }
                   </tr>
                 ))}
               </tbody>
-            </table>
-          </div>
+          </ResponsiveTable>
           <p className="text-xs text-gray-500 italic">
             {fr
               ? "Astuce : bougez les curseurs de votre situation (revenu, logement, voitures, enfants) et regardez quel parti vous avantage le plus. Les impacts qualitatifs (santé, environnement, langue) ne sont pas comptés en dollars mais comptent dans votre vie."

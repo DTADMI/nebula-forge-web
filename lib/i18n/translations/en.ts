@@ -67,6 +67,8 @@ const en: Translations = {
     closeMenu: "Close menu",
     skipToContent: "Skip to content",
     toggleTheme: "Toggle theme",
+    switchToEnglish: "Switch to English",
+    switchToFrench: "Switch to French",
   },
 
   nav: {
@@ -757,6 +759,7 @@ const en: Translations = {
     compare: "Compare",
     compareTitle: "Simulation vs Baseline Comparison",
     compareMetric: "Metric",
+    compareTable: "Metrics comparison",
     compareSim: "Simulation",
     compareBaseline: "Baseline",
     compareNote: "↓ = better (lower is better for Gini, poverty, etc.)   ↑ = increase (better for revenue, UBI, spending)",
