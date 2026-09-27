@@ -58,9 +58,9 @@ export default function Footer() {
                 <Image
                   src="/images/NebulaForge_logo.png"
                   alt="Nebula Forge Logo"
-                  width={48}
-                  height={48}
+                  fill
                   className="object-contain"
+                  sizes="48px"
                 />
               </div>
               <div className="flex flex-col">

@@ -34,17 +34,18 @@ function CsguBody({ o }: { o: ReturnType<typeof simulateCsgu> }) {
 }
 
 function Ks({ o }: { o: ReturnType<typeof simulateCsgu> }) {
+  const { t } = useI18n();
   return (
     <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
-      <Kpi label="Recettes" value={F(o.totalRevenue)} color="cyan" />
-      <Kpi label="Impact" value={(o.netFiscalImpact>=0?"+":"")+F(o.netFiscalImpact)} color={o.netFiscalImpact>=0?"green":"red"} />
-      <Kpi label="UBI/mois" value={o.ubiMonthlyAmount+"$"} color="green" />
-      <Kpi label="Taux median" value={P(o.medianWorkerEffectiveRate)} color="yellow" />
-      <Kpi label="Taux top 1%" value={P(o.top1EffectiveRate)} color="red" />
-      <Kpi label="Progressivite" value={o.progressivityScore+"/100"} color="blue" />
-      <Kpi label="Part PIB" value={P(o.socialContributionGDPShare)+" PIB"} color="cyan" />
-      <Kpi label="Gouvernance" value={o.workerGovernanceScore+"/100"} color="teal" />
-      <Kpi label="Beneficiaires" value={P(o.populationNetBenefiting)} color="green" />
+      <Kpi label={t("simulator.csguRevenue")} value={F(o.totalRevenue)} color="cyan" />
+      <Kpi label={t("simulator.csguImpact")} value={(o.netFiscalImpact>=0?"+":"")+F(o.netFiscalImpact)} color={o.netFiscalImpact>=0?"green":"red"} />
+      <Kpi label={t("simulator.csguUbiMonthly")} value={o.ubiMonthlyAmount+"$"} color="green" />
+      <Kpi label={t("simulator.medianRate")} value={P(o.medianWorkerEffectiveRate)} color="yellow" />
+      <Kpi label={t("simulator.top1Rate")} value={P(o.top1EffectiveRate)} color="red" />
+      <Kpi label={t("simulator.csguProgressivity")} value={o.progressivityScore+"/100"} color="blue" />
+      <Kpi label={t("simulator.csguGdpShare")} value={P(o.socialContributionGDPShare)+" PIB"} color="cyan" />
+      <Kpi label={t("simulator.csguGovernance")} value={o.workerGovernanceScore+"/100"} color="teal" />
+      <Kpi label={t("simulator.csguBeneficiaries")} value={P(o.populationNetBenefiting)} color="green" />
     </div>
   );
 }

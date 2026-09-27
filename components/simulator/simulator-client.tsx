@@ -111,6 +111,7 @@ function Kpi({ label, value, delta, color = "blue", tooltipId: termId }: {
 function Slider({ label, value, min, max, step, unit = "", onChange, hint, tooltipId: termId }: {
   label: string; value: number; min: number; max: number; step: number; unit?: string; onChange: (v: number) => void; hint?: string; tooltipId?: string;
 }) {
+  const { t } = useI18n();
   const [editing, setEditing] = useState(false);
   const [editVal, setEditVal] = useState("");
   const clamp = (v: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, v));
@@ -137,7 +138,7 @@ function Slider({ label, value, min, max, step, unit = "", onChange, hint, toolt
         <button
           onClick={editing ? commitEdit : startEdit}
           className="tabular-nums text-gray-400 font-mono text-xs hover:text-white transition-colors cursor-pointer border-b border-dotted border-gray-600 hover:border-gray-400"
-          title="Cliquer pour saisir une valeur précise"
+          title={t("simulator.clickToEnterValue")}
         >
           {editing ? (
             <input
@@ -192,9 +193,10 @@ function Toggle({ label, value, onChange, hint }: { label: string; value: boolea
 // ──────────────────────────────────────────
 
 function WealthBarChart({ deciles }: { deciles: SimOutput["deciles"] }) {
+  const { t } = useI18n();
   const maxShare = Math.max(...deciles.map((d) => d.wealthShare));
   return (
-    <div className="w-full" role="img" aria-label="Distribution de la richesse par décile">
+    <div className="w-full" role="img" aria-label={t("simulator.distribution")}>
       <div className="flex items-end gap-1 sm:gap-2">
         {deciles.map((d) => {
           const color = d.decile >= 9 ? "#ef4444" : d.decile >= 7 ? "#f59e0b" : d.decile >= 5 ? "#eab308" : "#22c55e";
@@ -244,6 +246,7 @@ function GiniChart({ before, after, t }: { before: number; after: number; t: (k:
 // ──────────────────────────────────────────
 
 function WealthBracketEditor({ brackets, onChange }: { brackets: WealthTaxBracket[]; onChange: (b: WealthTaxBracket[]) => void }) {
+  const { t } = useI18n();
   const add = () => {
     const last = brackets[brackets.length - 1];
     const n = last.threshold === Infinity ? 20_000_000 : last.threshold * 2;
@@ -261,16 +264,17 @@ function WealthBracketEditor({ brackets, onChange }: { brackets: WealthTaxBracke
             onChange={(e) => { const nb = [...brackets]; nb[i] = { ...nb[i], rate: Number(e.target.value) }; onChange(nb); }}
             className="w-full h-1 accent-yellow-400" />
           {b.threshold !== Infinity && brackets.length > 2 ? (
-            <button onClick={() => rm(i)} className="text-red-400 hover:text-red-300 text-lg leading-none text-center" aria-label="Supprimer">&times;</button>
+            <button onClick={() => rm(i)} className="text-red-400 hover:text-red-300 text-lg leading-none text-center" aria-label={t("simulator.remove")}>&times;</button>
           ) : <span />}
         </div>
       ))}
-      <button onClick={add} className="text-xs text-blue-400 hover:text-blue-300 mt-1">+ Ajouter un palier</button>
+      <button onClick={add} className="text-xs text-blue-400 hover:text-blue-300 mt-1">{t("simulator.addBracket")}</button>
     </div>
   );
 }
 
 function IncomeBracketEditor({ brackets, onChange }: { brackets: IncomeTaxBracket[]; onChange: (b: IncomeTaxBracket[]) => void }) {
+  const { t } = useI18n();
   const add = () => {
     const last = brackets[brackets.length - 1];
     const n = last.threshold === Infinity ? 350_000 : last.threshold + 100_000;
@@ -286,11 +290,11 @@ function IncomeBracketEditor({ brackets, onChange }: { brackets: IncomeTaxBracke
           <span className="text-blue-400 text-right font-mono">F {b.federalRate}%</span>
           <span className="text-cyan-400 text-right font-mono">Q {b.quebecRate}%</span>
           {b.threshold !== Infinity && brackets.length > 2 ? (
-            <button onClick={() => rm(i)} className="text-red-400 hover:text-red-300 text-lg leading-none text-center" aria-label="Supprimer">&times;</button>
+            <button onClick={() => rm(i)} className="text-red-400 hover:text-red-300 text-lg leading-none text-center" aria-label={t("simulator.remove")}>&times;</button>
           ) : <span />}
         </div>
       ))}
-      <button onClick={add} className="text-xs text-blue-400 hover:text-blue-300 mt-1">+ Ajouter un palier</button>
+      <button onClick={add} className="text-xs text-blue-400 hover:text-blue-300 mt-1">{t("simulator.addBracket")}</button>
     </div>
   );
 }
@@ -525,7 +529,7 @@ export default function SimulatorClient() {
               background: spectrumGradient,
               accentColor: spectrumValue <= 40 ? "#ef4444" : spectrumValue <= 60 ? "#eab308" : "#22c55e",
             }}
-            aria-label="Spectre économique - 0 = ultra-capitaliste, 100 = communisme intégral"
+            aria-label={t("simulator.spectrumSliderAria")}
           />
 
           {/* Marqueurs de scénarios */}
@@ -659,11 +663,11 @@ export default function SimulatorClient() {
               >
                 <thead>
                   <tr className="bg-gray-800/50 text-gray-400">
-                    <th className="text-right p-2"><GlossaryTooltip term="decile">Décile</GlossaryTooltip></th>
-                    <th className="text-right p-2"><GlossaryTooltip term="wealth-concentration">% Richesse</GlossaryTooltip></th>
-                    <th className="text-right p-2">Richesse moy.</th>
-                    <th className="text-right p-2">Revenu moy.</th>
-                    <th className="text-right p-2"><GlossaryTooltip term="effective-rate">Taux eff.</GlossaryTooltip></th>
+                    <th className="text-right p-2"><GlossaryTooltip term="decile">{t("simulator.decile")}</GlossaryTooltip></th>
+                    <th className="text-right p-2"><GlossaryTooltip term="wealth-concentration">{t("simulator.wealthShare")}</GlossaryTooltip></th>
+                    <th className="text-right p-2">{t("simulator.decileAvgWealth")}</th>
+                    <th className="text-right p-2">{t("simulator.decileAvgIncome")}</th>
+                    <th className="text-right p-2"><GlossaryTooltip term="effective-rate">{t("simulator.decileEffectiveRate")}</GlossaryTooltip></th>
                   </tr>
                 </thead>
                 <tbody>
@@ -694,8 +698,8 @@ export default function SimulatorClient() {
               <p className="text-xs text-gray-500 italic mt-2">{cr.profile.description}</p>
                 <p className="text-xs text-gray-500 mt-2">{t("simulator.profilePreview").replace("{income}", fmtMoney(cr.profile.income)).replace("{wealth}", fmtMoney(cr.profile.netWorth))}</p>
                 <div className="mt-2 space-y-1 text-xs text-gray-400">
-                <p>Revenu brut : <span className="text-white font-mono">{fmtMoney(cr.profile.income)}$</span></p>
-                <p>Patrimoine : <span className="text-white font-mono">{fmtMoney(cr.profile.netWorth)}$</span></p>
+                <p>{t("simulator.profileIncome")} : <span className="text-white font-mono">{fmtMoney(cr.profile.income)}$</span></p>
+                <p>{t("simulator.profileNetWorth")} : <span className="text-white font-mono">{fmtMoney(cr.profile.netWorth)}$</span></p>
               </div>
               <div className="mt-3 space-y-2 border-t border-gray-800 pt-3">
                 <h4 className="text-xs font-semibold text-gray-400 uppercase tracking-wide">{t("simulator.citizenResult")}</h4>
@@ -707,8 +711,8 @@ export default function SimulatorClient() {
               </div>
               {output.rentControlSavings > 0 && (
                 <p className="text-xs text-green-400 mt-2">
-                  💰 Économie locataire : <strong>{output.rentControlSavings}$/an</strong>
-                  {output.socialHousingUnits > 0 && <> · <strong>{output.socialHousingUnits.toLocaleString()}</strong> logements sociaux</>}
+                  💰 {t("simulator.renterSavings")} : <strong>{output.rentControlSavings}$/an</strong>
+                  {output.socialHousingUnits > 0 && <> · <strong>{output.socialHousingUnits.toLocaleString()}</strong> {t("simulator.socialHousingUnits")}</>}
                 </p>
               )}
             </div>
@@ -751,12 +755,12 @@ export default function SimulatorClient() {
               </div>
               <div className="bg-gray-900/50 rounded-xl border border-gray-800 p-4 space-y-3">
                 <h3 className="text-sm font-semibold text-green-300 mb-3">{t("simulator.socialRedistribution")}</h3>
-                <Slider label="Dividende citoyen (UBI)" value={params.ubiAmount} min={0} max={3000} step={50} unit="$/mois" onChange={(v) => updateParam("ubiAmount", v)} />
-                <Slider label="Salaire minimum" value={params.minimumWage} min={10} max={30} step={0.25} unit="$/h" onChange={(v) => updateParam("minimumWage", v)} />
-                <Slider label="Dépenses sociales" value={params.socialSpendingPct} min={20} max={85} step={1} unit="% budget" onChange={(v) => updateParam("socialSpendingPct", v)} />
-                <Slider label="Redevances ressources" value={params.resourceRoyaltyRate} min={0} max={75} step={1} unit="%" onChange={(v) => updateParam("resourceRoyaltyRate", v)} />
-                <Slider label="Taux corporatif" value={params.corporateTaxRate} min={10} max={50} step={0.5} unit="%" onChange={(v) => updateParam("corporateTaxRate", v)} />
-                <Slider label="Inclusion gains capital" value={params.capitalGainsInclusionRate} min={0} max={100} step={5} unit="%" onChange={(v) => updateParam("capitalGainsInclusionRate", v)} />
+                <Slider label={t("simulator.ubiDividend")} value={params.ubiAmount} min={0} max={3000} step={50} unit="$/mois" onChange={(v) => updateParam("ubiAmount", v)} />
+                <Slider label={t("simulator.minimumWage")} value={params.minimumWage} min={10} max={30} step={0.25} unit="$/h" onChange={(v) => updateParam("minimumWage", v)} />
+                <Slider label={t("simulator.socialSpending")} value={params.socialSpendingPct} min={20} max={85} step={1} unit="% budget" onChange={(v) => updateParam("socialSpendingPct", v)} />
+                <Slider label={t("simulator.resourceRoyalties")} value={params.resourceRoyaltyRate} min={0} max={75} step={1} unit="%" onChange={(v) => updateParam("resourceRoyaltyRate", v)} />
+                <Slider label={t("simulator.corporateTaxRate")} value={params.corporateTaxRate} min={10} max={50} step={0.5} unit="%" onChange={(v) => updateParam("corporateTaxRate", v)} />
+                <Slider label={t("simulator.capitalGainsInclusion")} value={params.capitalGainsInclusionRate} min={0} max={100} step={5} unit="%" onChange={(v) => updateParam("capitalGainsInclusionRate", v)} />
               </div>
             </div>
 
@@ -810,8 +814,8 @@ export default function SimulatorClient() {
                 )}
                 {output.rentControlSavings > 0 && (
                   <p className="text-xs text-green-400 mt-2">
-                    💰 Économie moyenne/ménage locataire : <strong>{output.rentControlSavings}$/an</strong>
-                    {output.socialHousingUnits > 0 && <> · <strong>{output.socialHousingUnits.toLocaleString()}</strong> logements sociaux créés</>}
+                    💰 {t("simulator.renterAvgSavings")} : <strong>{output.rentControlSavings}$/an</strong>
+                    {output.socialHousingUnits > 0 && <> · <strong>{output.socialHousingUnits.toLocaleString()}</strong> {t("simulator.socialHousingUnitsCreated")}</>}
                   </p>
                 )}
               </div>
