@@ -2,7 +2,8 @@
 
 import { useState, useMemo, useRef, useEffect } from "react";
 import Link from "next/link";
-import { Calendar, ChevronLeft, ChevronRight } from "lucide-react";
+import { useSearchParams } from "next/navigation";
+import { Calendar, ChevronLeft, ChevronRight, Search, X } from "lucide-react";
 import { norm, TAB_COLORS, categoryBadgeColor } from "@/lib/blog-category-colors";
 import { useTranslation } from "@/lib/i18n/provider";
 
@@ -28,26 +29,81 @@ const CATEGORY_TABS = [
   { key: "philosophy", i18nKey: "blog.categories.philosophy", match: ["philosophie politique"] },
 ];
 
+const SORTS = [
+  { key: "date-desc", i18nKey: "blog.sortDateDesc" },
+  { key: "date-asc", i18nKey: "blog.sortDateAsc" },
+  { key: "title-asc", i18nKey: "blog.sortTitleAsc" },
+  { key: "title-desc", i18nKey: "blog.sortTitleDesc" },
+];
+
+const DEFAULT_SORT = "date-desc";
+const DEFAULT_SIZE = 6;
+
 export function BlogListClient({ posts }: { posts: BlogListPost[] }) {
   const { t, locale } = useTranslation();
-  const [activeTab, setActiveTab] = useState("all");
-  const [page, setPage] = useState(1);
-  const [pageSize, setPageSize] = useState(6);
+  const searchParams = useSearchParams();
+
+  // Etat initial derive des parametres d'URL : un lien partage reproduit la vue.
+  const [activeTab, setActiveTab] = useState(() => {
+    const value = searchParams.get("cat") ?? "all";
+    return CATEGORY_TABS.some((tab) => tab.key === value) ? value : "all";
+  });
+  const [page, setPage] = useState(() => {
+    const value = Number(searchParams.get("page"));
+    return value > 0 ? value : 1;
+  });
+  const [pageSize, setPageSize] = useState(() => {
+    const value = Number(searchParams.get("size"));
+    return PAGE_SIZES.includes(value) ? value : DEFAULT_SIZE;
+  });
+  const [query, setQuery] = useState(() => searchParams.get("q") ?? "");
+  const [sort, setSort] = useState(() => {
+    const value = searchParams.get("sort") ?? DEFAULT_SORT;
+    return SORTS.some((item) => item.key === value) ? value : DEFAULT_SORT;
+  });
 
   const listRef = useRef<HTMLDivElement>(null);
   const isFirstRender = useRef(true);
 
   const filteredPosts = useMemo(() => {
-    if (activeTab === "all") return posts;
     const tab = CATEGORY_TABS.find((entry) => entry.key === activeTab);
-    if (!tab || tab.match.length === 0) return posts;
-    return posts.filter((post) => tab.match.some((match) => norm(match) === norm(post.category ?? "")));
-  }, [activeTab, posts]);
+    const q = norm(query.trim());
+
+    const matches = posts.filter((post) => {
+      const inCategory =
+        !tab || tab.match.length === 0 || tab.match.some((match) => norm(match) === norm(post.category ?? ""));
+      if (!inCategory) return false;
+      if (!q) return true;
+      const haystack = norm(
+        [post.title, post.titleEn, post.excerpt, post.excerptEn, post.category]
+          .filter(Boolean)
+          .join(" "),
+      );
+      return haystack.includes(q);
+    });
+
+    const titleOf = (post: BlogListPost) => (locale === "fr" ? post.title : post.titleEn || post.title);
+    return matches.sort((a, b) => {
+      switch (sort) {
+        case "date-asc":
+          return new Date(a.date).getTime() - new Date(b.date).getTime();
+        case "title-asc":
+          return titleOf(a).localeCompare(titleOf(b), locale === "fr" ? "fr-CA" : "en-CA");
+        case "title-desc":
+          return titleOf(b).localeCompare(titleOf(a), locale === "fr" ? "fr-CA" : "en-CA");
+        case "date-desc":
+        default:
+          return new Date(b.date).getTime() - new Date(a.date).getTime();
+      }
+    });
+  }, [activeTab, posts, query, sort, locale]);
 
   const totalPages = Math.max(1, Math.ceil(filteredPosts.length / pageSize));
   const safePage = Math.min(page, totalPages);
   const start = (safePage - 1) * pageSize;
   const pagePosts = filteredPosts.slice(start, start + pageSize);
+
+  const hasActiveFilters = activeTab !== "all" || query.trim() !== "" || sort !== DEFAULT_SORT;
 
   const handleTab = (key: string) => {
     setActiveTab(key);
@@ -59,8 +115,28 @@ export function BlogListClient({ posts }: { posts: BlogListPost[] }) {
     setPage(1);
   };
 
-  // On page/tab/page-size change, return focus + scroll to the top of the list
-  // (nav controls live at the bottom; otherwise the user lands mid/bottom of the new page).
+  const clearFilters = () => {
+    setQuery("");
+    setActiveTab("all");
+    setSort(DEFAULT_SORT);
+    setPage(1);
+  };
+
+  // Refleter l'etat dans l'URL pour qu'un lien partage reproduise la meme vue.
+  useEffect(() => {
+    const params = new URLSearchParams();
+    if (query.trim()) params.set("q", query.trim());
+    if (activeTab !== "all") params.set("cat", activeTab);
+    if (sort !== DEFAULT_SORT) params.set("sort", sort);
+    if (pageSize !== DEFAULT_SIZE) params.set("size", String(pageSize));
+    if (safePage > 1) params.set("page", String(safePage));
+    const qs = params.toString();
+    window.history.replaceState(null, "", `${window.location.pathname}${qs ? `?${qs}` : ""}`);
+  }, [query, activeTab, sort, pageSize, safePage]);
+
+  // On page/tab/page-size/query/sort change, return focus + scroll to the top of
+  // the list (nav controls live at the bottom; otherwise the user lands
+  // mid/bottom of the new page).
   useEffect(() => {
     if (isFirstRender.current) {
       isFirstRender.current = false;
@@ -71,7 +147,7 @@ export function BlogListClient({ posts }: { posts: BlogListPost[] }) {
       el.scrollIntoView({ behavior: "smooth", block: "start" });
       el.focus({ preventScroll: true });
     }
-  }, [safePage, activeTab, pageSize]);
+  }, [safePage, activeTab, pageSize, query, sort]);
 
   return (
     <div className="container mx-auto max-w-4xl px-4 py-12 md:py-16">
@@ -82,9 +158,63 @@ export function BlogListClient({ posts }: { posts: BlogListPost[] }) {
         </p>
       </div>
 
+      {/* Recherche + tri (NF-UX-007) */}
+      <div className="mb-6 flex flex-col gap-3 sm:flex-row sm:items-end">
+        <div className="flex-1">
+          <label htmlFor="blog-search" className="mb-1.5 block text-xs font-medium text-muted-foreground">
+            {t("blog.search")}
+          </label>
+          <div className="relative">
+            <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden />
+            <input
+              id="blog-search"
+              type="search"
+              value={query}
+              onChange={(e) => {
+                setQuery(e.target.value);
+                setPage(1);
+              }}
+              placeholder={t("blog.searchPlaceholder")}
+              className="w-full rounded-lg border border-border bg-card py-2 pl-9 pr-9 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
+            />
+            {query && (
+              <button
+                type="button"
+                onClick={() => {
+                  setQuery("");
+                  setPage(1);
+                }}
+                aria-label={t("blog.clearFilters")}
+                className="absolute right-2 top-1/2 -translate-y-1/2 rounded-md p-1 text-muted-foreground hover:text-foreground"
+              >
+                <X className="h-4 w-4" aria-hidden />
+              </button>
+            )}
+          </div>
+        </div>
+        <div className="sm:w-56">
+          <label htmlFor="blog-sort" className="mb-1.5 block text-xs font-medium text-muted-foreground">
+            {t("blog.sortBy")}
+          </label>
+          <select
+            id="blog-sort"
+            value={sort}
+            onChange={(e) => {
+              setSort(e.target.value);
+              setPage(1);
+            }}
+            className="w-full rounded-lg border border-border bg-card px-3 py-2 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
+          >
+            {SORTS.map((item) => (
+              <option key={item.key} value={item.key}>{t(item.i18nKey)}</option>
+            ))}
+          </select>
+        </div>
+      </div>
+
       {/* Category tabs */}
       <nav
-        className="flex flex-wrap justify-center gap-1.5 mb-8"
+        className="flex flex-wrap justify-center gap-1.5 mb-4"
         role="tablist"
         aria-label={t("blog.filterByCategory")}
       >
@@ -104,6 +234,22 @@ export function BlogListClient({ posts }: { posts: BlogListPost[] }) {
           </button>
         ))}
       </nav>
+
+      <div className="mb-4 flex flex-wrap items-center justify-between gap-2 text-sm text-muted-foreground">
+        <p aria-live="polite">
+          {t("blog.resultsCount", { shown: filteredPosts.length, total: posts.length })}
+        </p>
+        {hasActiveFilters && (
+          <button
+            type="button"
+            onClick={clearFilters}
+            className="inline-flex items-center gap-1 rounded-md px-2 py-1 text-xs font-medium text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
+          >
+            <X className="h-3 w-3" aria-hidden />
+            {t("blog.clearFilters")}
+          </button>
+        )}
+      </div>
 
       <div ref={listRef} tabIndex={-1} className="grid gap-6 md:gap-8 outline-none">
         {pagePosts.map((post) => (
@@ -137,6 +283,16 @@ export function BlogListClient({ posts }: { posts: BlogListPost[] }) {
           <Calendar className="mx-auto h-10 w-10 text-muted-foreground mb-4" />
           <h2 className="text-xl font-semibold">{t("blog.noPosts")}</h2>
           <p className="mt-2 text-muted-foreground">{t("blog.noPostsMessage")}</p>
+          {hasActiveFilters && (
+            <button
+              type="button"
+              onClick={clearFilters}
+              className="mt-4 inline-flex items-center gap-1 rounded-lg border border-border px-3 py-2 text-sm font-medium hover:bg-secondary"
+            >
+              <X className="h-3.5 w-3.5" aria-hidden />
+              {t("blog.clearFilters")}
+            </button>
+          )}
         </div>
       )}
 

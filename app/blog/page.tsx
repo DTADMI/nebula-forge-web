@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import { getBlogPosts } from "@/lib/data";
 import { BlogListClient, type BlogListPost } from "@/components/blog/blog-list-client";
 
@@ -16,5 +17,11 @@ export default function BlogPage() {
     hasEn: Boolean(post.contentEn),
   }));
 
-  return <BlogListClient posts={posts} />;
+  // BlogListClient lit les parametres d'URL (vue partageable) : useSearchParams
+  // exige une frontiere Suspense en rendu serveur.
+  return (
+    <Suspense fallback={null}>
+      <BlogListClient posts={posts} />
+    </Suspense>
+  );
 }
