@@ -224,7 +224,146 @@ Quand un article est écrit ou révisé, vérifier :
 
 ---
 
-## 7. Sources
+## 7. Registres de ton, humour, références populaires et immersion
+
+### 7.1 Le déséquilibre à corriger : fort en logos et ethos, plus faible en pathos
+
+Nos notes sont déjà solides sur deux des trois appuis de la persuasion :
+
+- **Logos** (la logique) : chiffres sourcés, tableaux de comparaison, structure mythe/réalité, liens vers le simulateur.
+- **Ethos** (la crédibilité) : sources vérifiables, limites reconnues, position assumée sans fausse neutralité, refus du cherry-picking.
+
+Le troisième appui, le **pathos** (l'émotion), est le plus discret. Or un lecteur qui comprend mais ne ressent rien ne partage rien. Le pathos n'est pas un ornement : c'est le passage de « je suis d'accord » à « je m'en souviens, j'en parle, j'agis ».
+
+Deux garde-fous avant tout : la ligne rouge de la section 1.1 reste entière (émouvoir pour faire comprendre, jamais pour manipuler), et **tous les tons ne conviennent pas à tous les textes**. L'humour qui éclaire une absurdité économique serait une faute sur un sujet de violence.
+
+### 7.2 Matrice des registres : choisir le ton selon le texte
+
+| Registre | Sujets typiques | Humour | Référence populaire | Immersion (deuxième personne, scène vécue) |
+|---|---|---|---|---|
+| **Analytique sobre** | budget, fiscalité, comparaison de programmes, méthode | Non | Exceptionnelle, seulement pour éclairer | Vouvoiement neutre, exemples chiffrés |
+| **Réfutatif mordant** | mythes économiques, désinformation | Ironie dirigée contre l'argument | Une analogie forte | « Vous avez déjà entendu que... » |
+| **Satirique absurde** | dark patterns, gourous, fraude, bureaucratie kafkaïenne | Oui, l'absurde du système mis en scène | Oui, une par note | Scène du quotidien jouée au présent |
+| **Chaleureux immersif** | logement, travail, amour, amitié, santé vécue | Touche légère possible | Rare | Forte : une scène, le « vous » |
+| **Essayistique réflexif** | aliénation, langage, désir, philosophie politique | Rare, une pointe | Une oeuvre comme appui conceptuel | Questions adressées au lecteur |
+| **Narratif historique** | grèves, colonisation, événements | Non | Non | Un personnage, une scène datée |
+| **Solennel commémoratif** | violences, génocides, deuils, colonialisme | **Jamais** | **Jamais** | Témoignage, gravité, aucun emoji |
+
+Règle de cohérence : un même article garde un registre dominant ; il peut en emprunter un second ponctuellement (une pointe d'ironie dans une note chaleureuse), mais jamais mélanger les extrêmes (satire et sujet funèbre dans le même texte).
+
+### 7.3 L'humour qui éclaire
+
+Ce que dit la recherche, sans exagérer son pouvoir :
+
+- L'humour **augmente l'attention** et l'appréciation de la source, et il peut **réduire la contre-argumentation** : une blague occupe l'esprit pendant que l'argument passe (Young, 2008 ; Nabi et al., 2007).
+- Son effet **direct sur la persuasion est modeste et conditionnel** au type d'humour et au sujet ; les résultats sur les messages satiriques sont mitigés (méta-analyse de six expériences, 2024).
+- Un climat humoristique positif favorise la **présence** ressentie et le rappel du message (2009).
+
+Traduction en règles d'écriture :
+
+- **L'humour vise le système, l'argument ou le pouvoir, jamais une personne ou un groupe dominé** (règle du « punching up », jamais « punching down »).
+- **Dire l'absurde plutôt que le dénoncer** : montrer la chose telle qu'elle est, la laisser se condamner elle-même. Exemple déjà publié : « On privatise les profits, on socialise les coûts - le beurre, l'argent du beurre, et la crémière. »
+- **Une seule pointe par section**, jamais une cascade ; l'humour répété dilue le sérieux du propos.
+- **Le ton sombre est permis, la moquerie des victimes ne l'est pas** : l'ironie sur une politique qui échoue, pas sur celles et ceux qui la subissent.
+- **Si la blague demande une explication, elle est ratée** : on la coupe.
+
+### 7.4 Les références populaires
+
+Une référence populaire (film, série, anime, jeu, chanson) est un **pont vers le connu** : elle donne une image toute faite au lecteur et allège un sujet abstrait. C'est une arme à double tranchant :
+
+- **Elle éclaire ou elle distrait.** Une référence hors sujet réduit la mémorisation du message central (effet des détails séduisants, Harp & Mayer, 1998). Si elle n'éclaire pas exactement l'idée, elle sort.
+- **Elle vieillit.** Une référence trop récente date le texte ; préférer les oeuvres durables, ou assumer la référence comme datée.
+- **Elle exclut.** Une référence que le lecteur ne connaît pas crée une barrière. Elle doit être compréhensible par le contexte, ou accompagnée d'une demi-phrase de rappel.
+- **Elle reste rare.** Une ou deux références bien choisies par note, jamais un patchwork.
+
+Exemples qui fonctionnent déjà chez nous : *Star Wars* (l'Étoile Noire pour la destruction à distance), *Fullmetal Alchemist* (l'échange équivalent pour le travail, la valeur et son coût). La référence sert alors de **modèle relationnel** (patron 3), pas de décoration.
+
+### 7.5 L'immersion par la deuxième personne et la scène vécue
+
+La recherche sur la narration montre que l'immersion augmente la persuasion (patron 4) et que le choix de la perspective et l'adresse directe au lecteur influencent l'immersion ressentie (Sánchez Carrasco et al., 2024). En pratique :
+
+- **Ouvrir sur une scène que le lecteur a vécue**, au présent, à la deuxième personne : « Vous avez déjà essayé de vous désabonner... ». Le sujet abstrait devient une expérience.
+- **Nommer l'émotion juste**, sans la forcer : colère devant l'injustice, fatigue devant l'usine à gaz, soulagement devant une solution.
+- **Traduire chaque chiffre en conséquence personnelle** : le montant, le délai, la file d'attente, l'année de vie. (voir patron 5)
+- **Parler d'une personne précise** (un locataire, une infirmière, un livreur) et suivre ce que chaque décision lui fait.
+- **Éviter le gimmick** : la deuxième personne est un outil, pas une marque de fabrique. Un texte où chaque paragraphe commence par « Vous » devient artificiel.
+
+### 7.6 Pathos, logos, ethos : comment nos textes travaillent les trois
+
+| Appui | Ce qui le construit | Outils déjà présents | Ce qu'on ajoute |
+|---|---|---|---|
+| **Logos** | faits, chiffres, cohérence, sources | patrons 2, 5, 6 et 10 ; tableaux ; simulateur ; section Sources | comparer explicitement, montrer l'incertitude |
+| **Ethos** | honnêteté, expertise, position claire, humilité | sources vérifiables, limites reconnues, refus de la fausse neutralité | nommer les objections, inviter à vérifier |
+| **Pathos** | émotion au service de la compréhension | patrons 4, 6 et 7 ; une personne concrète ; ancrage local | humour ciblé, référence pop éclairante, scène immersive |
+
+Le bon texte ne choisit pas : il combine les trois. Le logos donne la **preuve**, l'ethos donne la **confiance**, le pathos donne l'**envie de lire et d'agir**. Un texte fort en logos mais sec reste un rapport ; un texte fort en pathos mais creux devient de la propagande.
+
+### 7.7 Dosage et garde-fous (check-list)
+
+Avant publication, vérifier :
+
+- [ ] Le registre dominant est adapté au sujet (matrice 7.2) et les extrêmes ne sont pas mélangés.
+- [ ] Au moins **une scène vécue ou une adresse directe au lecteur** (immersion), si le sujet le permet.
+- [ ] Au moins **un moment d'humour ciblé** quand le sujet le permet, visant le système ou l'argument, jamais les personnes dominées.
+- [ ] Au plus **une ou deux références populaires** par note, chacune éclairant l'idée ; aucune référence gratuite.
+- [ ] Les sujets graves (violence, génocide, deuil) n'ont **ni humour, ni emoji, ni référence populaire légère**.
+- [ ] Chaque chiffre reste humanisé (patron 5) : le pathos ne remplace jamais la donnée.
+- [ ] La ligne rouge tient : le lecteur ressort plus lucide, pas moins.
+
+## 8. Architecture visuelle de lecture
+
+Un article bien argumenté peut rester illisible si sa page présente un long bloc uniforme. La structure visuelle doit réduire l'effort de repérage, laisser le lecteur régler la taille du texte et rendre les relations entre les idées visibles. Elle ne remplace pas l'argument : elle donne à l'argument une forme que la mémoire de travail peut suivre.
+
+### 8.1 Patron choisi pour NFW
+
+Les articles NFW suivent maintenant une architecture adaptative :
+
+1. **En-tête éditorial** : catégorie, date, titre, extrait et temps de lecture. L'extrait explique l'enjeu avant la première section.
+2. **Carte de lecture** : un sommaire apparaît lorsque le texte contient des sections. Il permet de comprendre l'organisation avant de commencer et de revenir à une section précise.
+3. **Colonne de texte mesurée** : le corps reste proche de 66 caractères par ligne sur grand écran. La colonne extérieure peut accueillir le sommaire latéral des analyses longues.
+4. **Hiérarchie Markdown visible** : les niveaux `##` et `###` deviennent des repères visuels et des ancres accessibles. Les tableaux défilent horizontalement sur petit écran au lieu de déformer la page.
+5. **Blocs de preuve** : les citations, listes et tableaux sont espacés et différenciés. Une image n'est ajoutée que si elle apporte une preuve, une comparaison ou une orientation ; une image décorative ne doit pas interrompre le raisonnement.
+
+### 8.2 Choisir le format selon le billet
+
+| Profil | Déclencheur | Architecture recommandée |
+|---|---|---|
+| Note courte | moins de 1 800 mots et peu de sections | Une colonne, extrait bref, sections espacées, conclusion visible. |
+| Analyse structurée | plusieurs sections ou tableau de données | Carte de lecture, sous-titres explicites, chiffres humanisés, tableau défilant. |
+| Analyse longue | au moins 1 800 mots ou 6 sections | Carte de lecture, sommaire latéral fixe sur grand écran, sections autonomes, rappels intermédiaires et conclusion forte. |
+| Comparaison ou débunk | plusieurs positions, mythes ou options | Un bloc par idée : affirmation, preuve, conséquence. Les tableaux servent aux comparaisons courtes, pas aux murs de chiffres. |
+| Simulateur ou méthode | article orienté vers un outil | Résultat attendu en ouverture, limites du modèle avant l'appel à l'action, puis lien vers le simulateur. |
+
+Ces seuils sont des aides de mise en page, pas des règles éditoriales mécaniques. Le rédacteur peut choisir un format différent si la logique du texte le justifie.
+
+### 8.3 Règles typographiques
+
+- Utiliser une taille de corps confortable, des unités relatives et un interligne sans unité fixe, autour de `1.5` à `1.65`.
+- Garder les lignes autour de 45 à 75 caractères quand c'est possible ; ne jamais dépasser volontairement 80 caractères dans une présentation destinée à la lecture.
+- Aligner le texte à gauche. Ne pas justifier les paragraphes.
+- Séparer les paragraphes par un espace supérieur à l'espace entre les lignes, afin que la limite entre deux idées soit visible.
+- Garder les titres courts, informatifs et hiérarchisés. Un titre doit annoncer une idée, pas seulement un thème.
+- Ne pas utiliser la couleur seule pour signaler une différence. Les catégories, tableaux et citations doivent aussi avoir une structure textuelle ou sémantique.
+- Préserver le redimensionnement jusqu'à 200 %, le retour à la ligne et la navigation clavier.
+
+### 8.4 Recherche externe et limites
+
+La mise en page s'appuie sur des recommandations de lisibilité et d'accessibilité, pas sur une promesse de « format le plus performant » valable pour tous les publics. Les études de lecture web ne justifient pas de masquer le contenu, d'ajouter des animations permanentes ou de fabriquer une urgence.
+
+- W3C, *Understanding Success Criterion 1.4.8: Visual Presentation*, WCAG 2.2, https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html : largeur de 80 caractères maximum, texte non justifié, interligne d'au moins 1,5 et espacement des paragraphes accru.
+- web.dev, *Typography*, https://web.dev/learn/design/typography : unités relatives, `clamp()` redimensionnable, ligne autour de 66 caractères et `line-height` sans unité.
+- Nielsen Norman Group, Jakob Nielsen, *Legibility, Readability, and Comprehension: Making Users Read Your Words*, 2015, mis à jour 2022, https://www.nngroup.com/articles/legibility-readability-comprehension/ : distinction entre visibilité, facilité de lecture et compréhension ; taille confortable, contraste et typographie simple.
+- ISO, *ISO 24495-3:2026 Plain language - Part 3: Science writing* : rédaction scientifique en langage clair, à appliquer avec les règles de vérification factuelle et de position éditoriale de NFW.
+
+## 9. Rigueur des sciences humaines et des techniques d'engagement
+
+Les techniques de narration rendent une idée plus facile à suivre, mais elles ne prouvent pas que l'idée est vraie. Chaque note sépare explicitement trois niveaux : ce que les sources établissent, l'interprétation de l'auteur et la position politique de NFW. Les résultats de psychologie, sociologie et anthropologie doivent être présentés avec leur population, leur contexte, leur période et leurs limites ; une étude située ne devient pas une loi universelle sur « l'humain ».
+
+Le patron ABT (And, But, Therefore), l'écart de curiosité, l'analogie et le récit sont des outils de composition. Ils peuvent améliorer l'orientation et l'intérêt, mais leur efficacité dépend du public, du sujet et de la qualité de l'argument. Ils ne doivent jamais servir à cacher une incertitude, à remplacer une source ou à créer une fausse urgence. La curiosité doit être refermée par une réponse réelle, et toute analogie doit indiquer où elle cesse de fonctionner.
+
+Une note captivante traite le lecteur comme un adulte capable de juger : elle nomme son point de vue, donne les éléments qui permettent de le vérifier, répond à l'objection la plus solide et reconnaît ce que ses données ne permettent pas de conclure. La ligne éditoriale engagée autorise la prise de position ; elle n'autorise ni la surinterprétation, ni la caricature des adversaires, ni l'effacement d'un fait défavorable.
+
+## 10. Sources
 
 ### Psychologie cognitive et de la mémoire
 - Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. *Cognitive Science*, 12(2), 257-285. https://doi.org/10.1207/s15516709cog1202_4
@@ -261,55 +400,11 @@ Quand un article est écrit ou révisé, vérifier :
 - Acfas. *Guide pratique de vulgarisation scientifique*. acfas.ca
 - DigiObs. *Vulgarisation scientifique : expliquer sans trahir*. digiobs.com
 
-## 4. Architecture visuelle de lecture
+### Humour, pathos et immersion
+- Young, D. G. (2008). The Privileged Role of the Late-Night Joke: Exploring Humor's Role in Disrupting Argument Scrutiny. *Media Psychology*, 11(1), 119-142. https://doi.org/10.1080/15213260701837073
+- Nabi, R. L., Moyer-Gusé, E., & Byrne, S. (2007). All Joking Aside: A Serious Investigation into the Persuasive Effect of Funny Social Issue Messages. *Communication Monographs*, 74(1), 29-54. https://doi.org/10.1080/03637750701196896
+- *The underlying mechanisms of the persuasiveness of different types of satirical news messages* (2024), six expériences, N = 3 139. PubMed Central PMC11614037. https://pmc.ncbi.nlm.nih.gov/articles/PMC11614037/
+- *Effects of Humor on Presence and Recall of Persuasive Messages* (2009). *Communication Quarterly*, 57(2). https://doi.org/10.1080/01463370902881619
+- Sánchez Carrasco, P., van Hoften, M., & Schoenmakers, G.-J. (2024). What I Can Do with the Right Version of You: The Impact of Narrative Perspective on Reader Immersion, and How (in)Formal Address Pronouns Influence Immersion Reports. *Languages*, 9(8), 265. https://doi.org/10.3390/languages9080265
+- Gimbel, S., & Henrigillis, A. Punching Up and Down in the Comic Thunderdome. In *It's Funny 'Cause It's True*. Humanities LibreTexts. https://human.libretexts.org/Bookshelves/Philosophy/Introduction_to_Philosophy/It's_Funny_'Cause_It's_True_(Henrigillis_and_Gimbel)/04%3A_Ethics/4.04%3A_Punching_Up_and_Down_in_the_Comic_Thunderdome
 
-Un article bien argumenté peut rester illisible si sa page présente un long bloc uniforme. La structure visuelle doit réduire l'effort de repérage, laisser le lecteur régler la taille du texte et rendre les relations entre les idées visibles. Elle ne remplace pas l'argument : elle donne à l'argument une forme que la mémoire de travail peut suivre.
-
-### 4.1 Patron choisi pour NFW
-
-Les articles NFW suivent maintenant une architecture adaptative :
-
-1. **En-tête éditorial** : catégorie, date, titre, extrait et temps de lecture. L'extrait explique l'enjeu avant la première section.
-2. **Carte de lecture** : un sommaire apparaît lorsque le texte contient des sections. Il permet de comprendre l'organisation avant de commencer et de revenir à une section précise.
-3. **Colonne de texte mesurée** : le corps reste proche de 66 caractères par ligne sur grand écran. La colonne extérieure peut accueillir le sommaire latéral des analyses longues.
-4. **Hiérarchie Markdown visible** : les niveaux `##` et `###` deviennent des repères visuels et des ancres accessibles. Les tableaux défilent horizontalement sur petit écran au lieu de déformer la page.
-5. **Blocs de preuve** : les citations, listes et tableaux sont espacés et différenciés. Une image n'est ajoutée que si elle apporte une preuve, une comparaison ou une orientation ; une image décorative ne doit pas interrompre le raisonnement.
-
-### 4.2 Choisir le format selon le billet
-
-| Profil | Déclencheur | Architecture recommandée |
-|---|---|---|
-| Note courte | moins de 1 800 mots et peu de sections | Une colonne, extrait bref, sections espacées, conclusion visible. |
-| Analyse structurée | plusieurs sections ou tableau de données | Carte de lecture, sous-titres explicites, chiffres humanisés, tableau défilant. |
-| Analyse longue | au moins 1 800 mots ou 6 sections | Carte de lecture, sommaire latéral fixe sur grand écran, sections autonomes, rappels intermédiaires et conclusion forte. |
-| Comparaison ou débunk | plusieurs positions, mythes ou options | Un bloc par idée : affirmation, preuve, conséquence. Les tableaux servent aux comparaisons courtes, pas aux murs de chiffres. |
-| Simulateur ou méthode | article orienté vers un outil | Résultat attendu en ouverture, limites du modèle avant l'appel à l'action, puis lien vers le simulateur. |
-
-Ces seuils sont des aides de mise en page, pas des règles éditoriales mécaniques. Le rédacteur peut choisir un format différent si la logique du texte le justifie.
-
-### 4.3 Règles typographiques
-
-- Utiliser une taille de corps confortable, des unités relatives et un interligne sans unité fixe, autour de `1.5` à `1.65`.
-- Garder les lignes autour de 45 à 75 caractères quand c'est possible ; ne jamais dépasser volontairement 80 caractères dans une présentation destinée à la lecture.
-- Aligner le texte à gauche. Ne pas justifier les paragraphes.
-- Séparer les paragraphes par un espace supérieur à l'espace entre les lignes, afin que la limite entre deux idées soit visible.
-- Garder les titres courts, informatifs et hiérarchisés. Un titre doit annoncer une idée, pas seulement un thème.
-- Ne pas utiliser la couleur seule pour signaler une différence. Les catégories, tableaux et citations doivent aussi avoir une structure textuelle ou sémantique.
-- Préserver le redimensionnement jusqu'à 200 %, le retour à la ligne et la navigation clavier.
-
-### 4.4 Recherche externe et limites
-
-La mise en page s'appuie sur des recommandations de lisibilité et d'accessibilité, pas sur une promesse de « format le plus performant » valable pour tous les publics. Les études de lecture web ne justifient pas de masquer le contenu, d'ajouter des animations permanentes ou de fabriquer une urgence.
-
-- W3C, *Understanding Success Criterion 1.4.8: Visual Presentation*, WCAG 2.2, https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html : largeur de 80 caractères maximum, texte non justifié, interligne d'au moins 1,5 et espacement des paragraphes accru.
-- web.dev, *Typography*, https://web.dev/learn/design/typography : unités relatives, `clamp()` redimensionnable, ligne autour de 66 caractères et `line-height` sans unité.
-- Nielsen Norman Group, Jakob Nielsen, *Legibility, Readability, and Comprehension: Making Users Read Your Words*, 2015, mis à jour 2022, https://www.nngroup.com/articles/legibility-readability-comprehension/ : distinction entre visibilité, facilité de lecture et compréhension ; taille confortable, contraste et typographie simple.
-- ISO, *ISO 24495-3:2026 Plain language - Part 3: Science writing* : rédaction scientifique en langage clair, à appliquer avec les règles de vérification factuelle et de position éditoriale de NFW.
-
-## 5. Rigueur des sciences humaines et des techniques d'engagement
-
-Les techniques de narration rendent une idée plus facile à suivre, mais elles ne prouvent pas que l'idée est vraie. Chaque note sépare explicitement trois niveaux : ce que les sources établissent, l'interprétation de l'auteur et la position politique de NFW. Les résultats de psychologie, sociologie et anthropologie doivent être présentés avec leur population, leur contexte, leur période et leurs limites ; une étude située ne devient pas une loi universelle sur « l'humain ».
-
-Le patron ABT (And, But, Therefore), l'écart de curiosité, l'analogie et le récit sont des outils de composition. Ils peuvent améliorer l'orientation et l'intérêt, mais leur efficacité dépend du public, du sujet et de la qualité de l'argument. Ils ne doivent jamais servir à cacher une incertitude, à remplacer une source ou à créer une fausse urgence. La curiosité doit être refermée par une réponse réelle, et toute analogie doit indiquer où elle cesse de fonctionner.
-
-Une note captivante traite le lecteur comme un adulte capable de juger : elle nomme son point de vue, donne les éléments qui permettent de le vérifier, répond à l'objection la plus solide et reconnaît ce que ses données ne permettent pas de conclure. La ligne éditoriale engagée autorise la prise de position ; elle n'autorise ni la surinterprétation, ni la caricature des adversaires, ni l'effacement d'un fait défavorable.

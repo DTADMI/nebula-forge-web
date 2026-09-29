@@ -92,6 +92,11 @@ When writing or revising a blog post, verify ALL of:
 - [ ] Takes a clear position: names the preferred option and why, names why alternatives are worse, names the preferred option's own limits (no false balance).
 - [ ] Contextualizes every label ("socialist", "decommodification") - never a dangling term without its reasoning.
 - [ ] Uses ABT + curiosity gap + a concrete person + one strong analogy.
+- [ ] The dominant **tone register matches the subject** (matrix above), and the extremes are not mixed.
+- [ ] At least **one lived scene or direct address** to the reader (immersion), where the subject allows it.
+- [ ] At least **one moment of aimed humor** where the subject allows it; it targets the system/argument/power, never a dominated group.
+- [ ] At most **one or two pop-culture references**, each illuminating the point; no gratuitous reference.
+- [ ] Grave subjects (violence, genocide, mourning) carry **no humor, no emoji, no light pop reference**.
 - [ ] Invites verification (simulator/sources) instead of demanding faith.
 - [ ] Sources are diverse: multiple outlets + primary sources (party platforms, PBO, institutes), never a single centrist media.
 - [ ] Comparisons (parties, programs, options) use a table or short list - never a wall of dense prose.
@@ -122,12 +127,33 @@ Use a graph or illustration only when it carries information that prose cannot c
 
 The complete operational rules and the research sources are in `nebula-forge-web/docs/technical/blog-reading-architecture.md`.
 
-## Pop culture, analogies, and humor
+## Tone registers - one register per text, chosen from the subject (NF-BLOG-004)
 
-- Film/anime/games are fine as **illuminating** references: *Matrix*, *Star Wars* (Death Star), *Dune* (spice = oil), *Fullmetal Alchemist* (equivalent exchange).
-- Everyday analogies: "c'est comme blâmer les passagers pour la pénurie de canots de sauvetage".
-- Humor: dark sarcasm about the absurdity of the system; **never punch down**.
-- Rule: the joke must illuminate, not distract. If a reference needs explanation, skip it.
+A single voice for every subject is what makes a blog monotonous. **Not every tone suits every text.** Pick the dominant register from the subject, then verify the dosage in section 7.2 and 7.7 of the strategy doc.
+
+| Register | Typical subject | Humor | Pop reference | Immersion (2nd person, lived scene) |
+|---|---|---|---|---|
+| **Analytical sober** | budget, taxation, program comparison, method | No | Exceptional, only to illuminate | Neutral address, numbered examples |
+| **Sharp rebuttal** | economic myths, disinformation | Irony aimed at the argument | One strong analogy | "You've heard that..." |
+| **Absurdist satire** | dark patterns, gurus, fraud, kafkaesque bureaucracy | Yes - the system's absurdity staged | Yes, one per note | A present-tense everyday scene |
+| **Warm immersive** | housing, work, love, friendship, lived health | A light touch possible | Rare | Strong: one scene, "you" |
+| **Reflective essay** | alienation, language, desire, political philosophy | Rare, one jab | A work as conceptual support | Questions to the reader |
+| **Historical narrative** | strikes, colonization, events | No | No | A character, a dated scene |
+| **Solemn commemorative** | violence, genocide, mourning, colonialism | **Never** | **Never** | Testimony, gravity, no emoji |
+
+A note keeps one dominant register; it may borrow a second briefly, but never mixes the extremes (satire and a funerary subject in the same text).
+
+## Humor, pop culture, and immersion (the pathos layer)
+
+Our notes are already strong on **logos** (sourced figures, tables, simulator) and **ethos** (verifiable sources, stated position, acknowledged limits). The weakest layer is **pathos**: a reader who understands but feels nothing does not share. The passages below expand this skill's own "Pop culture, analogies, and humor" guidance; the evidence is in section 7 of `blog-communication-strategies.md`.
+
+**Humor that illuminates.** Research is nuanced: humor raises attention and source liking and can reduce counterarguing (Young 2008; Nabi et al. 2007), but its direct effect on persuasion is modest and conditional (2024 meta-analysis of six experiments; 2009 presence/recall study). Rules: aim every joke at **the system, the argument, or power, never at a dominated person or group** (punch up, never punch down); **state the absurd rather than denouncing it** - let it condemn itself ("on privatise les profits, on socialise les coûts - le beurre, l'argent du beurre, et la crémière"); one jab per section, never a cascade; if the joke needs explaining, cut it.
+
+**Pop culture, used sparingly.** A film/anime/game reference is a **bridge to the known** and must serve as a relational model (pattern 3), not decoration: *Star Wars* (Death Star = destruction at a distance), *Fullmetal Alchemist* (equivalent exchange = labour, value, cost), *Matrix*, *Dune* (spice = oil). Constraints: it must illuminate exactly the point or it goes (seductive-detail effect, Harp & Mayer 1998); one or two per note maximum; avoid ephemeral memes because they date the text; make it understandable from context or add half a sentence of reminder, because an unknown reference excludes readers.
+
+**Immersion by the second person and a lived scene.** Opening on a scene the reader has lived, in the present, addressed to "you" ("Vous avez déjà essayé de vous désabonner...") turns an abstraction into an experience; narrative perspective and direct address influence felt immersion (Sánchez Carrasco et al. 2024; pattern 4). Name the just emotion (anger at injustice, exhaustion at red tape, relief at a solution); translate every figure into a personal consequence (pattern 5); follow one concrete person; and avoid the gimmick - not every paragraph may start with "Vous".
+
+**Combining all three.** Logos gives the **proof**, ethos gives the **trust**, pathos gives the **desire to read and act**. A logo-heavy text stays a report; a pathos-heavy text without evidence becomes propaganda. See the pathos/logos/ethos table in section 7.6 of the strategy doc.
 
 ## Emojis (with parsimony, context-aware)
 
@@ -144,7 +170,8 @@ Emojis improve scannability and warmth - but ONLY where appropriate:
 
 ## Files affected
 
-- `nebula-forge-web/lib/data.ts` - NFW blog content
+- `nebula-forge-web/content/blog/*.md` - NFW blog content (FR primary + `.en.md`)
+- `nebula-forge-web/lib/data.ts` - blog data access facade
 - `quest-hunt-web/lib/blog/posts.ts` - QH blog content
 - `nebula-forge-web/docs/technical/blog-communication-strategies.md` - full evidence base (canonical reference)
 - This skill (root + project copies)

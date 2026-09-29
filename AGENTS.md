@@ -19,10 +19,10 @@
 
 ## Quick Start
 
-1. `docs/README.md` — Documentation index
-2. `lib/feature-flags.ts` — Feature flag system and defaults
-3. `lib/projects.ts` — Upcoming projects data
-4. `lib/data.ts` — Blog posts and static content data
+1. `docs/README.md` - Documentation index
+2. `lib/feature-flags.ts` - Feature flag system and defaults
+3. `lib/projects.ts` - Upcoming projects data
+4. `lib/data.ts` - Blog posts and static content data
 
 ## Repository Map
 
@@ -51,6 +51,7 @@ The blog is **truthful and objective, but explicitly not neutral.** It is, among
 - Every post MUST have both FR (primary) and EN versions using content and contentEn fields.
 - Paragraphs: 2-4 sentences max. Bold key phrases. Use blockquotes for emphasis.
 - Pop culture references and analogies are encouraged but must illuminate, not distract.
+- The tone register must match the subject, and the pathos layer must be present where the subject allows it (NF-BLOG-004).
 - No info-dumping. Numbers tell a story, not a spreadsheet.
 
 ### Blog Communication Patterns (NF-BLOG-002)
@@ -66,6 +67,17 @@ Every blog post MUST embody **at least one** of the ten evidence-based communica
 - `pnpm check:blog` is a blocking content guard. It checks bilingual content, Sources footers, structural headings, comparison structures, table syntax, image alternatives, and the derived format routing. It must run before lint, typecheck, tests, and build.
 - `pnpm test:e2e -- e2e/blog-reading-architecture.spec.ts` is required when changing article CSS or layout; it checks 320 px containment, desktop overflow, and the spacing contract.
 - The canonical evidence base (with DOIs) is `docs/technical/blog-communication-strategies.md`. The skill `.agents/skills/blog-writing-style/SKILL.md` is its operational companion.
+- The pathos layer is part of the contract: a post must use a tone register suited to its subject, one or two illuminating pop-culture references at most, at least one lived scene or direct address to the reader where the subject allows, and aimed humor that targets the system or the argument, never a dominated person or group. Grave subjects (violence, genocide, mourning) carry no humor, no emoji, and no light pop reference. See section 7 of the strategy doc and rule NF-BLOG-004.
+
+### Blog Tone Registers And Pathos (NF-BLOG-004)
+
+Every post picks **one dominant tone register** from the subject, not one universal voice. The registers and their dosage are defined in section 7.2 of `docs/technical/blog-communication-strategies.md` and in the `blog-writing-style` skill: analytical sober, sharp rebuttal, absurdist satire, warm immersive, reflective essay, historical narrative, solemn commemorative.
+
+- A post keeps one dominant register and may borrow a second only briefly; it never mixes the extremes (satire and a funerary subject).
+- Humor is allowed only when the subject allows it, and always aims up (the system, the argument, power), never down (a dominated person or group).
+- Pop-culture references are capped at one or two per note, must illuminate the exact idea (pattern 3), and must be understandable from context.
+- Where the subject allows, include a lived scene or a direct address to the reader; keep the tone honest rather than performative.
+- Logos (proof), ethos (trust) and pathos (desire to read and act) must be combined, not traded off.
 
 ### Blog Research Rigor (NF-BLOG-003)
 
@@ -146,8 +158,8 @@ pitfall classes.
 
 - **Framework**: Next.js 16 (App Router) + React 19
 - **Styling**: Tailwind CSS v4 with Nebula Forge design tokens
-- **Data**: Fully static — content is TypeScript constants in `lib/data.ts` and `lib/projects.ts`
-- **Email**: Resend — contact/partner form notifications
+- **Data**: Fully static - content is TypeScript constants in `lib/data.ts` and `lib/projects.ts`
+- **Email**: Resend - contact/partner form notifications
 - **Hosting**: Vercel
 - **Analytics**: Vercel Analytics + Speed Insights
 - **Package Manager**: pnpm
