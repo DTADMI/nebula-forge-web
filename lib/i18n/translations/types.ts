@@ -249,6 +249,15 @@ export interface BlogTranslations {
   tableOfContents: string;
   inThisArticle: string;
   dataTable: string;
+  search: string;
+  searchPlaceholder: string;
+  sortBy: string;
+  sortDateDesc: string;
+  sortDateAsc: string;
+  sortTitleAsc: string;
+  sortTitleDesc: string;
+  resultsCount: string;
+  clearFilters: string;
   categories: {
     all: string;
     economy: string;

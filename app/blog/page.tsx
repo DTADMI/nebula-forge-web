@@ -1,8 +1,9 @@
 "use client";
 
-import { useState, useMemo, useRef, useEffect } from "react";
+import { useState, useMemo, useRef, useEffect, Suspense } from "react";
 import Link from "next/link";
-import { Calendar, ChevronLeft, ChevronRight } from "lucide-react";
+import { useSearchParams } from "next/navigation";
+import { Calendar, ChevronLeft, ChevronRight, Search, X } from "lucide-react";
 import { getBlogPosts } from "@/lib/data";
 import { norm, TAB_COLORS, categoryBadgeColor } from "@/lib/blog-category-colors";
 import { useTranslation } from "@/lib/i18n/provider";
@@ -18,11 +19,37 @@ const CATEGORY_TABS = [
   { key: "philosophy", i18nKey: "blog.categories.philosophy", match: ["philosophie politique"] },
 ];
 
-export default function BlogPage() {
+const SORTS = [
+  { key: "date-desc", i18nKey: "blog.sortDateDesc" },
+  { key: "date-asc", i18nKey: "blog.sortDateAsc" },
+  { key: "title-asc", i18nKey: "blog.sortTitleAsc" },
+  { key: "title-desc", i18nKey: "blog.sortTitleDesc" },
+];
+
+const DEFAULT_SORT = "date-desc";
+const DEFAULT_SIZE = 6;
+
+function BlogContent() {
   const { t, locale } = useTranslation();
-  const [activeTab, setActiveTab] = useState("all");
-  const [page, setPage] = useState(1);
-  const [pageSize, setPageSize] = useState(6);
+  const searchParams = useSearchParams();
+  // Etat initial derive des parametres d'URL : un lien partage reproduit la vue.
+  const [activeTab, setActiveTab] = useState(() => {
+    const value = searchParams.get("cat") ?? "all";
+    return CATEGORY_TABS.some((tab) => tab.key === value) ? value : "all";
+  });
+  const [page, setPage] = useState(() => {
+    const value = Number(searchParams.get("page"));
+    return value > 0 ? value : 1;
+  });
+  const [pageSize, setPageSize] = useState(() => {
+    const value = Number(searchParams.get("size"));
+    return PAGE_SIZES.includes(value) ? value : DEFAULT_SIZE;
+  });
+  const [query, setQuery] = useState(() => searchParams.get("q") ?? "");
+  const [sort, setSort] = useState(() => {
+    const value = searchParams.get("sort") ?? DEFAULT_SORT;
+    return SORTS.some((item) => item.key === value) ? value : DEFAULT_SORT;
+  });
 
   const listRef = useRef<HTMLDivElement>(null);
   const isFirstRender = useRef(true);
@@ -30,16 +57,56 @@ export default function BlogPage() {
   const allPosts = useMemo(() => getBlogPosts(), []);
 
   const filteredPosts = useMemo(() => {
-    if (activeTab === "all") return allPosts;
-    const tab = CATEGORY_TABS.find((t) => t.key === activeTab);
-    if (!tab || tab.match.length === 0) return allPosts;
-    return allPosts.filter((p) => tab.match.some((m) => norm(m) === norm(p.category ?? "")));
-  }, [activeTab, allPosts]);
+    const tab = CATEGORY_TABS.find((item) => item.key === activeTab);
+    const q = norm(query.trim());
+    const matches = allPosts.filter((post) => {
+      const inCategory =
+        !tab || tab.match.length === 0 || tab.match.some((m) => norm(m) === norm(post.category ?? ""));
+      if (!inCategory) return false;
+      if (!q) return true;
+      const haystack = norm(
+        [post.title, post.titleEn, post.excerpt, post.excerptEn, post.category]
+          .filter(Boolean)
+          .join(" "),
+      );
+      return haystack.includes(q);
+    });
+
+    const titleOf = (post: (typeof allPosts)[number]) =>
+      locale === "fr" ? post.title : post.titleEn || post.title;
+    return matches.sort((a, b) => {
+      switch (sort) {
+        case "date-asc":
+          return new Date(a.date).getTime() - new Date(b.date).getTime();
+        case "title-asc":
+          return titleOf(a).localeCompare(titleOf(b), locale === "fr" ? "fr-CA" : "en-CA");
+        case "title-desc":
+          return titleOf(b).localeCompare(titleOf(a), locale === "fr" ? "fr-CA" : "en-CA");
+        case "date-desc":
+        default:
+          return new Date(b.date).getTime() - new Date(a.date).getTime();
+      }
+    });
+  }, [activeTab, allPosts, query, sort, locale]);
 
   const totalPages = Math.max(1, Math.ceil(filteredPosts.length / pageSize));
   const safePage = Math.min(page, totalPages);
   const start = (safePage - 1) * pageSize;
   const pagePosts = filteredPosts.slice(start, start + pageSize);
+
+  const hasActiveFilters = activeTab !== "all" || query.trim() !== "" || sort !== DEFAULT_SORT;
+
+  // Refleter l'etat dans l'URL pour qu'un lien partage reproduise la meme vue.
+  useEffect(() => {
+    const params = new URLSearchParams();
+    if (query.trim()) params.set("q", query.trim());
+    if (activeTab !== "all") params.set("cat", activeTab);
+    if (sort !== DEFAULT_SORT) params.set("sort", sort);
+    if (pageSize !== DEFAULT_SIZE) params.set("size", String(pageSize));
+    if (safePage > 1) params.set("page", String(safePage));
+    const qs = params.toString();
+    window.history.replaceState(null, "", `${window.location.pathname}${qs ? `?${qs}` : ""}`);
+  }, [query, activeTab, sort, pageSize, safePage]);
 
   const handleTab = (key: string) => {
     setActiveTab(key);
@@ -48,6 +115,13 @@ export default function BlogPage() {
 
   const handlePageSize = (size: number) => {
     setPageSize(size);
+    setPage(1);
+  };
+
+  const clearFilters = () => {
+    setQuery("");
+    setActiveTab("all");
+    setSort(DEFAULT_SORT);
     setPage(1);
   };
 
@@ -63,7 +137,7 @@ export default function BlogPage() {
       el.scrollIntoView({ behavior: "smooth", block: "start" });
       el.focus({ preventScroll: true });
     }
-  }, [safePage, activeTab, pageSize]);
+  }, [safePage, activeTab, pageSize, query, sort]);
 
   return (
     <div className="container mx-auto max-w-4xl px-4 py-12 md:py-16">
@@ -74,9 +148,63 @@ export default function BlogPage() {
         </p>
       </div>
 
+      {/* Recherche + tri (NF-UX-007) */}
+      <div className="mb-6 flex flex-col gap-3 sm:flex-row sm:items-end">
+        <div className="flex-1">
+          <label htmlFor="blog-search" className="mb-1.5 block text-xs font-medium text-muted-foreground">
+            {t("blog.search")}
+          </label>
+          <div className="relative">
+            <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden />
+            <input
+              id="blog-search"
+              type="search"
+              value={query}
+              onChange={(e) => {
+                setQuery(e.target.value);
+                setPage(1);
+              }}
+              placeholder={t("blog.searchPlaceholder")}
+              className="w-full rounded-lg border border-border bg-card py-2 pl-9 pr-9 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
+            />
+            {query && (
+              <button
+                type="button"
+                onClick={() => {
+                  setQuery("");
+                  setPage(1);
+                }}
+                aria-label={t("blog.clearFilters")}
+                className="absolute right-2 top-1/2 -translate-y-1/2 rounded-md p-1 text-muted-foreground hover:text-foreground"
+              >
+                <X className="h-4 w-4" aria-hidden />
+              </button>
+            )}
+          </div>
+        </div>
+        <div className="sm:w-56">
+          <label htmlFor="blog-sort" className="mb-1.5 block text-xs font-medium text-muted-foreground">
+            {t("blog.sortBy")}
+          </label>
+          <select
+            id="blog-sort"
+            value={sort}
+            onChange={(e) => {
+              setSort(e.target.value);
+              setPage(1);
+            }}
+            className="w-full rounded-lg border border-border bg-card px-3 py-2 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
+          >
+            {SORTS.map((item) => (
+              <option key={item.key} value={item.key}>{t(item.i18nKey)}</option>
+            ))}
+          </select>
+        </div>
+      </div>
+
       {/* Category tabs */}
       <nav
-        className="flex flex-wrap justify-center gap-1.5 mb-8"
+        className="flex flex-wrap justify-center gap-1.5 mb-4"
         role="tablist"
         aria-label={t("blog.filterByCategory")}
       >
@@ -96,6 +224,22 @@ export default function BlogPage() {
           </button>
         ))}
       </nav>
+
+      <div className="mb-4 flex flex-wrap items-center justify-between gap-2 text-sm text-muted-foreground">
+        <p aria-live="polite">
+          {t("blog.resultsCount", { shown: filteredPosts.length, total: allPosts.length })}
+        </p>
+        {hasActiveFilters && (
+          <button
+            type="button"
+            onClick={clearFilters}
+            className="inline-flex items-center gap-1 rounded-md px-2 py-1 text-xs font-medium text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
+          >
+            <X className="h-3 w-3" aria-hidden />
+            {t("blog.clearFilters")}
+          </button>
+        )}
+      </div>
 
       <div ref={listRef} tabIndex={-1} className="grid gap-6 md:gap-8 outline-none">
         {pagePosts.map((post) => (
@@ -125,6 +269,16 @@ export default function BlogPage() {
           <Calendar className="mx-auto h-10 w-10 text-muted-foreground mb-4" />
           <h2 className="text-xl font-semibold">{t("blog.noPosts")}</h2>
           <p className="mt-2 text-muted-foreground">{t("blog.noPostsMessage")}</p>
+          {hasActiveFilters && (
+            <button
+              type="button"
+              onClick={clearFilters}
+              className="mt-4 inline-flex items-center gap-1 rounded-lg border border-border px-3 py-2 text-sm font-medium hover:bg-secondary"
+            >
+              <X className="h-3.5 w-3.5" aria-hidden />
+              {t("blog.clearFilters")}
+            </button>
+          )}
         </div>
       )}
 
@@ -146,29 +300,38 @@ export default function BlogPage() {
           </label>
           {filteredPosts.length > pageSize && (
             <nav className="flex items-center justify-between gap-3" aria-label="Pagination">
-          <button
-            onClick={() => setPage((p) => Math.max(1, p - 1))}
-            disabled={safePage <= 1}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-border px-3 py-2 text-sm font-medium transition-colors hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 disabled:opacity-40 disabled:pointer-events-none"
-          >
-            <ChevronLeft className="h-4 w-4" aria-hidden />
-            {t("blog.previous")}
-          </button>
-          <span className="text-sm text-muted-foreground">
-            {t("blog.pageOf", { page: safePage, total: totalPages })}
-          </span>
-          <button
-            onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
-            disabled={safePage >= totalPages}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-border px-3 py-2 text-sm font-medium transition-colors hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 disabled:opacity-40 disabled:pointer-events-none"
-          >
-            {t("blog.next")}
-            <ChevronRight className="h-4 w-4" aria-hidden />
-          </button>
-        </nav>
+              <button
+                onClick={() => setPage((p) => Math.max(1, p - 1))}
+                disabled={safePage <= 1}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-border px-3 py-2 text-sm font-medium transition-colors hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 disabled:opacity-40 disabled:pointer-events-none"
+              >
+                <ChevronLeft className="h-4 w-4" aria-hidden />
+                {t("blog.previous")}
+              </button>
+              <span className="text-sm text-muted-foreground">
+                {t("blog.pageOf", { page: safePage, total: totalPages })}
+              </span>
+              <button
+                onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
+                disabled={safePage >= totalPages}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-border px-3 py-2 text-sm font-medium transition-colors hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 disabled:opacity-40 disabled:pointer-events-none"
+              >
+                {t("blog.next")}
+                <ChevronRight className="h-4 w-4" aria-hidden />
+              </button>
+            </nav>
           )}
         </div>
       )}
     </div>
+  );
+}
+
+export default function BlogPage() {
+  // useSearchParams exige une frontiere Suspense (rendu client de la liste).
+  return (
+    <Suspense fallback={null}>
+      <BlogContent />
+    </Suspense>
   );
 }

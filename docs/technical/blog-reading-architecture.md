@@ -23,7 +23,7 @@ La page d'article construit automatiquement plusieurs repères à partir de `lib
 - les titres Markdown de niveau `##` et `###` alimentent un sommaire ;
 - les articles d'au moins 1 800 mots ou 6 sections reçoivent un sommaire latéral sur grand écran ;
 - la colonne de lecture est limitée à environ 66 caractères par ligne ;
-- les tableaux disposent d'une zone de défilement horizontale sur petit écran ;
+- les tableaux s'adaptent à leur contenant : tableau sémantique sur largeur suffisante, cartes empilées avec libellé de colonne sur contenant étroit (mobile ou colonne/panneau réduit), sans défilement horizontal imposé ;
 - les citations, listes et titres ont des espacements propres pour éviter l'effet de mur de texte ;
 - les images Markdown sont chargées avec un texte alternatif et ne sont pas ajoutées automatiquement.
 
@@ -54,7 +54,9 @@ Une citation mérite son propre bloc lorsqu'une voix, une formulation originale 
 
 Un tableau sert à comparer ou retrouver des valeurs. Il ne sert pas à mettre en page des paragraphes. La première ligne doit contenir des en-têtes explicites ; la page ajoute un nom accessible au tableau et les lecteurs d'écran reçoivent des cellules `th` identifiées comme en-têtes de colonne. Garder un tableau de comparaison à quelques colonnes et lignes utiles. Si la comparaison devient trop large, réduire le nombre de dimensions ou proposer plusieurs tableaux thématiques.
 
-Sur mobile, un tableau large reste défilable horizontalement dans sa propre zone. Le texte autour doit expliquer ce que le lecteur doit remarquer : le lecteur ne devrait pas avoir à deviner la conclusion en parcourant des chiffres. Les unités, la période, la population étudiée, les valeurs manquantes et la source apparaissent dans le texte ou dans une légende immédiatement associée.
+Sur un contenant étroit, un tableau large ne force pas un défilement horizontal : il se présente en cartes empilées, une ligne par carte, chaque valeur précédée du libellé de sa colonne. Le tableau sémantique reste dans le DOM (les lecteurs d'écran continuent de relier chaque valeur à son en-tête). Le texte autour doit expliquer ce que le lecteur doit remarquer : le lecteur ne devrait pas avoir à deviner la conclusion en parcourant des chiffres. Les unités, la période, la population étudiée, les valeurs manquantes et la source apparaissent dans le texte ou dans une légende immédiatement associée.
+
+Le choix du composant suit la matrice de décision de la competence `.agents/skills/responsive-data-display/SKILL.md` : cartes empilées, onglets par option, onglets par groupe de colonnes, ou liste de définitions, selon la forme des données et la largeur réellement disponible (et non selon la seule taille de l'écran).
 
 ### Graphes, images et illustrations
 
@@ -76,7 +78,7 @@ Le corps du texte utilise une taille de `1rem` sur petit écran et `1.0625rem` a
 
 Ces valeurs sont des repères de lecture, pas une décoration : elles créent une hiérarchie visible sans transformer chaque phrase en bloc isolé. Le format court conserve ces valeurs ; le format structuré et le long format utilisent la même densité afin que le lecteur ne doive pas réapprendre la page. Les tailles utilisent des unités relatives ou fluides afin que le lecteur puisse agrandir le texte jusqu'à 200 %.
 
-Les tableaux ne doivent pas être compressés jusqu'à devenir illisibles. Sur un petit écran, le tableau conserve sa largeur utile et devient défilable horizontalement. Les couleurs ne sont jamais l'unique moyen de distinguer deux données : les en-têtes et les libellés restent présents.
+Les tableaux ne doivent pas être compressés jusqu'à devenir illisibles. Sur un contenant étroit, le tableau se replie en cartes empilées plutôt que de déborder ou de déborder horizontalement ; sur un contenant large, il reste un tableau aligné. Les couleurs ne sont jamais l'unique moyen de distinguer deux données : les en-têtes et les libellés restent présents dans les deux présentations.
 
 ### Contrat visuel par format
 
@@ -84,7 +86,7 @@ Les tableaux ne doivent pas être compressés jusqu'à devenir illisibles. Sur u
 |---|---|---|---|
 | `brief` | Une idée, moins de 1 200 mots et peu de sections | Ouverture, 1 à 2 blocs, conclusion | Une colonne, pas de sommaire latéral, paragraphes courts |
 | `structured` | Analyse intermédiaire avec au moins 2 sections | Ouverture, `##` explicites, conclusion | Sommaire au-dessus du texte, une idée par paragraphe |
-| `comparison` | Options ou programmes comparés | Critères, tableau court ou listes, interprétation | Tableau défilable dans sa propre zone, conclusion après les données |
+| `comparison` | Options ou programmes comparés | Critères, tableau court ou listes, interprétation | Tableau adaptatif (cartes empilées sur contenant étroit), conclusion après les données |
 | `long-form` | Au moins 1 800 mots ou 6 sections | Fil directeur, sections autonomes, rappels, conclusion | Sommaire supérieur et latéral, mêmes marges de texte |
 | `simulator` | Article qui explique un outil interactif | Problème, méthode, limites, lecture des résultats | L'explication précède l'outil ; aucune donnée importante ne repose sur l'interface seule |
 

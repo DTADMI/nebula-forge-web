@@ -343,11 +343,18 @@
     font-style: italic;
   }
 
-  .blog-prose pre,
-  .blog-prose .blog-table-wrap {
+  .blog-prose pre {
     max-inline-size: 100%;
     overflow-x: auto;
     overscroll-behavior-inline: contain;
+  }
+
+  /* NF-UX-008 : la presentation du tableau s'adapte a son contenant, sans
+     jamais imposer de defilement horizontal. On mesure la colonne de lecture
+     elle-meme (requete de conteneur) afin de couvrir aussi les panneaux
+     redimensionnes, pas seulement les petits ecrans. */
+  .blog-prose {
+    container-type: inline-size;
   }
 
   .blog-prose .blog-table-wrap {
@@ -357,27 +364,134 @@
     border: 1px solid var(--border);
     border-radius: var(--radius);
     background: color-mix(in srgb, var(--card) 94%, var(--primary));
-    scrollbar-width: thin;
   }
 
   .blog-prose table {
-    min-width: 52rem;
-    width: max-content;
+    width: 100%;
     table-layout: auto;
     margin: 0;
+    border-collapse: collapse;
   }
 
   .blog-prose th,
   .blog-prose td {
-    min-width: 7rem;
-    padding: 0.75rem 0.9rem;
+    padding: 0.65rem 0.8rem;
     vertical-align: top;
     line-height: 1.45;
+    border: 1px solid var(--border);
+    overflow-wrap: anywhere;
   }
 
-  .blog-prose th:first-child,
-  .blog-prose td:first-child {
-    min-width: 9rem;
+  .blog-prose thead th {
+    background: color-mix(in srgb, var(--card) 88%, var(--primary));
+    text-align: start;
+    font-weight: 600;
+  }
+
+  /* Contenant etroit (mobile OU colonne/panneau < 640px) : cartes empilees.
+     L'en-tete reste dans l'arbre d'accessibilite (technique sr-only) et
+     chaque cellule expose son libelle de colonne, donc aucune information
+     n'est perdue et le lecteur d'ecran relie toujours valeur et en-tete. */
+  @media (max-width: 640px) {
+    .blog-prose .blog-table-wrap table,
+    .blog-prose .blog-table-wrap tbody,
+    .blog-prose .blog-table-wrap tr,
+    .blog-prose .blog-table-wrap td {
+      display: block;
+      width: 100%;
+    }
+
+    .blog-prose .blog-table-wrap thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
+
+    .blog-prose .blog-table-wrap tr {
+      margin-block-end: 1rem;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: color-mix(in srgb, var(--card) 94%, var(--primary));
+      overflow: hidden;
+    }
+
+    .blog-prose .blog-table-wrap tr:last-child {
+      margin-block-end: 0;
+    }
+
+    .blog-prose .blog-table-wrap td {
+      display: grid;
+      grid-template-columns: minmax(0, 40%) minmax(0, 1fr);
+      gap: 0.75rem;
+      border: 0;
+      border-block-end: 1px solid var(--border);
+      padding: 0.65rem 0.85rem;
+    }
+
+    .blog-prose .blog-table-wrap tr td:last-child {
+      border-block-end: 0;
+    }
+
+    .blog-prose .blog-table-wrap td::before {
+      content: attr(data-label);
+      font-weight: 600;
+      color: var(--muted-foreground);
+      overflow-wrap: anywhere;
+    }
+  }
+
+  @container (max-width: 640px) {
+    .blog-prose .blog-table-wrap table,
+    .blog-prose .blog-table-wrap tbody,
+    .blog-prose .blog-table-wrap tr,
+    .blog-prose .blog-table-wrap td {
+      display: block;
+      width: 100%;
+    }
+
+    .blog-prose .blog-table-wrap thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
+
+    .blog-prose .blog-table-wrap tr {
+      margin-block-end: 1rem;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: color-mix(in srgb, var(--card) 94%, var(--primary));
+      overflow: hidden;
+    }
+
+    .blog-prose .blog-table-wrap tr:last-child {
+      margin-block-end: 0;
+    }
+
+    .blog-prose .blog-table-wrap td {
+      display: grid;
+      grid-template-columns: minmax(0, 40%) minmax(0, 1fr);
+      gap: 0.75rem;
+      border: 0;
+      border-block-end: 1px solid var(--border);
+      padding: 0.65rem 0.85rem;
+    }
+
+    .blog-prose .blog-table-wrap tr td:last-child {
+      border-block-end: 0;
+    }
+
+    .blog-prose .blog-table-wrap td::before {
+      content: attr(data-label);
+      font-weight: 600;
+      color: var(--muted-foreground);
+      overflow-wrap: anywhere;
+    }
   }
 
   .blog-prose img {
@@ -416,8 +530,6 @@
       font-size: 1rem;
       line-height: 1.68;
     }
-
-    .blog-prose table { min-width: 52rem; }
   }
 
   .nf-aurora-panel {

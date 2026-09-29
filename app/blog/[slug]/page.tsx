@@ -9,6 +9,7 @@ import rehypeSanitize from "rehype-sanitize";
 import { getBlogPost, getBlogPosts } from "@/lib/data";
 import { categoryBadgeColor } from "@/lib/blog-category-colors";
 import { getBlogReadingProfile, prepareBlogContent } from "@/lib/blog-reading";
+import { ResponsiveTable } from "@/components/blog/responsive-table";
 import { getServerTranslations } from "@/lib/i18n/server";
 
 interface BlogPostPageProps {
@@ -146,8 +147,7 @@ export default async function BlogPostPage({ params, searchParams }: BlogPostPag
               components={{
                 h2: ({ children, ...props }) => <h2 id={headingId(children)} {...props}>{children}</h2>,
                 h3: ({ children, ...props }) => <h3 id={headingId(children)} {...props}>{children}</h3>,
-                table: ({ children, ...props }) => <div className="blog-table-wrap"><table aria-label={t("blog.dataTable")} {...props}><caption className="sr-only">{t("blog.dataTable")}</caption>{children}</table></div>,
-                th: ({ children, ...props }) => <th scope="col" {...props}>{children}</th>,
+                table: ({ children }) => <ResponsiveTable label={t("blog.dataTable")}>{children}</ResponsiveTable>,
                 img: ({ alt, ...props }) => <img {...props} alt={alt ?? ""} loading="lazy" />,
               }}
             >
