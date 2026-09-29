@@ -1,8 +1,10 @@
 import "server-only";
 import { Resend } from "resend";
 
-const TO_EMAIL = "nebula.forge.digital.studio@gmail.com";
-const FROM_EMAIL = "noreply@nebulaforge.com";
+// Recipient and sender are env-driven so the studio can switch the Resend
+// domain/key without a code change. Defaults keep the current addresses.
+const TO_EMAIL = process.env.CONTACT_TO_EMAIL || "nebula.forge.digital.studio@gmail.com";
+const FROM_EMAIL = process.env.RESEND_FROM || "noreply@nebulaforge.com";
 
 function getResend(): Resend {
   const apiKey = process.env.RESEND_API_KEY;
