@@ -8,7 +8,7 @@ import { getBlogPost, getBlogPosts, type BlogPost } from "@/lib/data";
 import { getBlogReadingProfile, prepareBlogContent } from "@/lib/blog-reading";
 import { getServerTranslations, getTranslationsFor } from "@/lib/i18n/server";
 import { BlogArticle, type BlogLangView } from "@/components/blog/blog-article";
-import { ResponsiveTable } from "@/components/ui/responsive-table";
+import { ComparisonTable } from "@/components/blog/comparison-table";
 
 interface BlogPostPageProps {
   params: Promise<{ slug: string }>;
@@ -81,9 +81,9 @@ function buildView(
           </h3>
         ),
         table: ({ children, node: _node, ...props }) => (
-          <ResponsiveTable label={t("blog.dataTable")} {...props}>
+          <ComparisonTable label={t("blog.dataTable")} {...props}>
             {children}
-          </ResponsiveTable>
+          </ComparisonTable>
         ),
         th: ({ children, node: _node, ...props }) => (
           <th scope="col" {...props}>

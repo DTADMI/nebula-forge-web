@@ -1,9 +1,10 @@
 ---
 id: elections-provinciales-2026
 order: 23
-title: "Élections 2026 : pourquoi nous préférons Québec solidaire - et comment
-  faire mieux"
-titleEn: "Election 2026: why we prefer Quebec solidaire - and how to do better"
+title: "Élections provinciales du Québec, octobre 2026 : pourquoi nous préférons
+  Québec solidaire - et comment faire mieux"
+titleEn: "Quebec provincial election, October 2026: why we prefer Quebec solidaire
+  - and how to do better"
 excerpt: "Le loyer moyen à Montréal a doublé en dix ans. Les urgences débordent.
   Et ces problèmes ne sont pas des accidents : ce sont des choix politiques. Le
   5 octobre, on vote - et on ne fera pas semblant d'être neutres : voici

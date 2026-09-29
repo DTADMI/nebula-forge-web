@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { ArrowLeft, BookOpen, Calendar, Clock3, Globe, Heart, List } from "lucide-react";
+import { ArrowLeft, BookOpen, Calendar, Clock3, Globe, Heart, List, Mail } from "lucide-react";
 import { useI18n } from "@/lib/i18n/provider";
 import { categoryBadgeColor } from "@/lib/blog-category-colors";
 
@@ -151,6 +151,15 @@ export function BlogArticle({ fr, en, category, dateIso }: BlogArticleProps) {
           <Heart className="h-4 w-4" aria-hidden="true" />
           {t("support.articleCtaButton")}
         </Link>
+        <p className="mt-4">
+          <Link
+            href="/contact"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline"
+          >
+            <Mail className="h-4 w-4" aria-hidden="true" />
+            {t("home.cta.contactButton")}
+          </Link>
+        </p>
       </div>
 
       <div className="mt-12 pt-8 border-t border-border">
