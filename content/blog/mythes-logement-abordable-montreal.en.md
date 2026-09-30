@@ -8,7 +8,9 @@ In Montreal, the average rent rose from **$617 in 2006 to $1,291 in 2025** - a *
 
 The Notre-Dame Street tent encampment swelled to **nearly 100 tents** in 2026 - a record. And we keep hearing the same refrain: "just build more."
 
-**Reality is more complex.** This article examines **ten myths** that paralyze the housing debate, confronting them with empirical data and international examples.
+**Reality is more complex.** This article examines **nine myths** that paralyze the housing debate, confronting them with empirical data and international examples.
+
+You pay $1,291. In your back alley, a boarded-up door. On your street, three windows dark for a year. A ten-minute walk away, a tent encampment. These are not three separate worlds: it's the same market - and it works exactly like a game of Monopoly. Once every property is bought, the game continues for the owners and stops for everyone else. The difference is that here, you can't close the box and start over.
 
 ---
 
@@ -22,6 +24,8 @@ The Notre-Dame Street tent encampment swelled to **nearly 100 tents** in 2026 - 
 Empirical studies paint a **nuanced** picture. Yes, increasing housing supply slows rent growth regionally (Been et al., 2019). But filtering takes **decades** in high-pressure markets, and new market-rate units are structurally unaffordable for low-income households (Nestor & Anacker, 2024). In Montreal, the vacancy rate increased slightly in 2025 - **with no effect on affordability for the most vulnerable**. Why? Because new construction targets the "luxury" segment, where margins are highest.
 
 > **Private construction alone doesn't produce affordability. It produces profit.**
+
+Trickle-down in housing is like waiting for rain to pass through seven floors of concrete to water the plants in the basement: the theory is elegant, the basement stays dry.
 
 **What Montreal Should Do:** Condition building permits on a percentage of affordable units (inclusionary zoning), following the City's already-adopted Règlement pour une métropole mixte (20-20-20: 20% social housing, 20% affordable, 20% family-sized).
 
@@ -354,6 +358,8 @@ The myths - "the market will fix it," "social housing doesn't work," "rent contr
 But the data is clear: **every city that has chosen to treat housing as a right rather than a commodity has succeeded.** Vienna. Helsinki. Singapore. Quebec's cooperatives. New York is starting to move. Vietnam and China show that mass state-driven construction is technically possible - the question is *for whom* we build, andwith what inclusion.
 
 The problem is not technical. It is not economic. **It is political.**
+
+In a game of Monopoly, everyone eventually works out who is going to win - and everyone keeps playing anyway. The housing crisis is that moment. Except the rules of the game are not laws of nature: they are human decisions. And human decisions can be changed.
 
 > "All that is necessary for housing to become a right is that we collectively decide it is. The rest is engineering - and will."
 

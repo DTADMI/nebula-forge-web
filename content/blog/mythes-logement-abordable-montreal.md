@@ -25,6 +25,8 @@ slug: mythes-logement-abordable-montreal
 
 Le parc de tentes de la rue Notre-Dame a atteint **près de 100 tentes** en 2026 - un record. Et on nous répète que la solution est simple : « il suffit de construire plus ».
 
+Vous payez 1 291 $. Dans votre ruelle, une porte condamnée. Sur votre rue, trois fenêtres éteintes depuis un an. À dix minutes de marche, un parc de tentes. Ce ne sont pas trois mondes séparés : c'est le même marché - et il fonctionne comme une partie de Monopoly. Une fois toutes les propriétés achetées, la partie continue pour les propriétaires et s'arrête pour les autres. La différence, c'est qu'ici on ne peut pas fermer la boîte et recommencer.
+
 **La réalité est plus complexe.** Ce texte examine **neuf mythes** qui paralysent le débat sur le logement, en les confrontant aux données empiriques et aux exemples internationaux.
 
 ---
@@ -38,6 +40,8 @@ Le parc de tentes de la rue Notre-Dame a atteint **près de 100 tentes** en 2026
 Les études empiriques montrent un tableau **nuancé**. Oui, augmenter l'offre ralentit la croissance des loyers à l'échelle régionale (Been et al., 2019). Mais le « ruissellement » prend **des décennies** dans les marchés à haute pression, et les logements neufs de marché sont structurellement inabordables pour les ménages à faible revenu (Nestor & Anacker, 2024). À Montréal, le taux d'inoccupation a légèrement augmenté en 2025 - **sans effet sur l'abordabilité** pour les plus précaires.
 
 > **La construction privée seule ne produit pas d'abordabilité. Elle produit du profit.**
+
+Le ruissellement, dans le logement, c'est comme attendre que la pluie traverse sept étages de béton pour arroser les plantes du sous-sol : la théorie est élégante, le sous-sol reste sec.
 
 **Ce que Montréal devrait faire :** Conditionner les permis de construction à un pourcentage de logements abordables (inclusionary zoning), comme le Règlement pour une métropole mixte (20-20-20).
 
@@ -377,6 +381,8 @@ Les mythes - « le marché va régler ça », « le logement social ne marche pa
 Mais les données sont claires : **chaque ville qui a choisi de traiter le logement comme un droit a réussi.** Vienne. Helsinki. Singapour. Les coopératives québécoises. New York commence à bouger. Le Vietnam et la Chine montrent que la construction massive pilotée par l'État est techniquement possible - la question est *pour qui* et avec quelle inclusion.
 
 Le problème n'est pas technique. Il n'est pas économique. **Il est politique.**
+
+Dans une partie de Monopoly, tout le monde finit par comprendre qui va gagner - et tout le monde continue quand même à jouer. La crise du logement, c'est ce moment-là. Sauf que les règles du jeu ne sont pas des lois de la nature : ce sont des décisions humaines. Et des décisions humaines, ça se change.
 
 > « Tout ce qui est nécessaire pour que le logement devienne un droit, c'est que nous décidions collectivement que ça l'est. Le reste, c'est de l'ingénierie - et de la volonté. »
 

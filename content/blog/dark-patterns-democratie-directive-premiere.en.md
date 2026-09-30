@@ -49,6 +49,8 @@ A Princeton University study (2020) scanned 53,000 websites: **11% used at least
 | **Nagging** | Repeating a request until the user gives in | Repeated pop-ups for notifications or 5-star ratings | Cognitive fatigue; reduced user satisfaction |
 | **Bad Defaults** | Pre-selecting the company-favorable option | Auto-subscription after free trial, no explicit confirmation | 48% of free trial subscriptions never voluntarily cancelled |
 
+This trap has a name in the industry: the *roach motel* - easy to check in, you crawl out. The web has its own Hotel California: you can sign up any time you like, but you can never leave. And the "Accept All" / "Manage Preferences" button pair is not a choice: it's the red pill and the blue pill from *The Matrix*, except in the film both pills were visible, the same size, and you didn't have to untick 487 boxes.
+
 ---
 
 ## Myth 3: "Dark Patterns Only Fool Distracted People. Smart People Spot Them."
@@ -182,6 +184,8 @@ When the world's largest companies (Meta, Amazon, Google) use dark patterns at s
 ### 5. Atrophy of Collective Vigilance
 
 If every interface tries to trick you, vigilance becomes exhausting. Users develop "consent fatigue" - they click "Accept All" not because they consent, but because they can't take it anymore. This fatigue makes them more vulnerable to future manipulations. A vicious circle.
+
+Accept cookies? Accept. Accept all. Accept and continue. Accept to close. The "Refuse" button is an 8-pixel grey italic link that leads to a page that never loads. Clicking "Accept All" is not consent: it's a surrender. And the industry calls this "protecting user privacy."
 
 ---
 

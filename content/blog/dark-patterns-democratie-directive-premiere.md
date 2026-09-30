@@ -68,6 +68,8 @@ Une étude de l'Université de Princeton (2020) a scanné 53 000 sites web : **1
 | **Nagging** | Répéter une demande jusqu'à ce que l'utilisateur cède | Pop-ups répétés pour activer les notifications ou noter l'app 5 étoiles | Usure cognitive ; baisse de la satisfaction utilisateur |
 | **Bad Defaults** | Pré-sélectionner l'option avantageuse pour l'entreprise | Abonnement automatique après essai gratuit, sans confirmation explicite | 48 % des abonnements d'essai gratuit ne sont jamais annulés volontairement |
 
+Le piège porte un nom dans l'industrie : le *roach motel* - on entre facilement, on sort en rampant. Le web a sa version de l'Hôtel California : on peut s'inscrire quand on veut, mais on ne peut jamais partir. Et le duo de boutons « Tout accepter » / « Gérer mes préférences » n'est pas un choix : c'est le choix rouge et le choix bleu de *Matrix*, sauf que dans le film, les deux pilules étaient visibles, de la même taille, et qu'on ne perdait pas 20 minutes à décocher 487 cases.
+
 ---
 
 ## Mythe 3 : « Les dark patterns ne trompent que les gens distraits. Les gens intelligents les repèrent. »
@@ -204,6 +206,8 @@ Quand les plus grandes entreprises du monde (Meta, Amazon, Google) utilisent des
 ### 5. Atrophie de la vigilance collective
 
 Si chaque interface essaie de vous tromper, la vigilance devient épuisante. Les utilisateurs développent une « fatigue du consentement » - ils cliquent « Accepter tout » non pas parce qu'ils consentent, mais parce qu'ils n'en peuvent plus. Cette fatigue les rend plus vulnérables aux manipulations futures. C'est un cercle vicieux.
+
+Acceptez-vous les cookies ? Accepter. Accepter tout. Accepter et continuer. Accepter pour fermer. Le bouton « Refuser » est un lien gris de 8 pixels, en italique, qui mène à une page qui ne se charge pas. Cliquer « Tout accepter » n'est pas un consentement : c'est une reddition. Et l'industrie appelle ça « protéger la vie privée des utilisateurs ».
 
 ---
 
