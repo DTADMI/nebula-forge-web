@@ -23,6 +23,8 @@ Les États-Unis sont le **seul pays riche au monde sans congé parental payé f�
 
 Derrière ces chiffres, il y a ce que la philosophe Nancy Fraser appelle la **crise du soin** : le capitalisme dépend d'un travail de reproduction - élever les enfants, soigner, entretenir les liens - qu'il ne paie pas, et qu'il détruit méthodiquement. Cette note raconte comment, sous le néolibéralisme, on en est venu à **faire des enfants qu'on ne voit presque plus**.
 
+Si vous avez déjà calculé combien de minutes par jour vous passez réellement avec votre enfant en dehors du sommeil, vous connaissez déjà le sujet. Ce n'est pas un manque d'amour : c'est une organisation du travail qui le rend impossible.
+
 ## Ce que le capitalisme ne paie pas : la reproduction sociale
 
 Toute économie repose sur un travail invisible : mettre au monde des enfants, les nourrir, les éduquer, les rassurer, les soigner quand ils sont malades. Marx l'appelait la reproduction de la force de travail. Les féministes l'appellent la **reproduction sociale**. Sans lui, aucun travailleur·euse n'existerait, aucune économie ne tiendrait une semaine.

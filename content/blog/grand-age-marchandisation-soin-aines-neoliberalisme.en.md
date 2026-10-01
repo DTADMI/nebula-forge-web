@@ -2,6 +2,8 @@ In the United States, over **70% of nursing homes** are now run for profit. And 
 
 This is the exact counterpart, at the other end of life, of what we described for childhood in our note on [parenthood](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin). Eldercare follows the same trajectory: community → family → commodity. Here is how, and how to take it back.
 
+You have a parent, a grandparent - or you will grow old yourself. The question is not whether this concerns you, but when: in a society that turns dependency into a product, we are all customers in waiting.
+
 ## The same story as at the beginning of life
 
 Let us re-read the trajectory. For children as for elders, care has followed three stages:

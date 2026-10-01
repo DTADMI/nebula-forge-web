@@ -2,6 +2,8 @@ On Tinder, a profile is judged in a fraction of a second, swiped left or right, 
 
 That question is far from innocent. It is the exact symptom of what sociologist Eva Illouz calls **emotional capitalism**: the colonization of our affects, our self-esteem, and our loves by the logic of the market. This note explains how neoliberalism crept into the intimate - and what societies organized differently teach us about the possibility of loving outside the market.
 
+Have you ever had to "sell" your qualities in three sentences, like a startup pitch, before earning the right to a first coffee? Welcome to emotional capitalism.
+
 ## The market moves into the bedroom
 
 Neoliberalism is not just an economic policy. It is, as Wendy Brown showed, a **rationality** that "remakes everything and everyone in the image of homo oeconomicus". Its most insidious effect is not in our wallets: it is in how we perceive ourselves and others.

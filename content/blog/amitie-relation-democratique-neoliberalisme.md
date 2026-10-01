@@ -22,6 +22,8 @@ slug: amitie-relation-democratique-neoliberalisme
 
 La solitude tue autant que **15 cigarettes par jour** - c'est la conclusion de la plus grande méta-analyse jamais menée sur le sujet (148 études, 308 849 personnes, Julianne Holt-Lunstad, 2010). En 1990, **33 %** des Américain·es disaient avoir dix ami·es proches ou plus. En 2021, ils·elles n'étaient plus que **13 %**. Et **15 % des hommes** déclarent n'avoir **aucun·e ami·e proche**.
 
+Pensez à la dernière fois que vous avez passé une soirée entière avec quelqu'un sans regarder votre téléphone. Difficile de s'en souvenir ? Vous n'êtes pas seul·e - et ce n'est pas un problème de volonté.
+
 Ce n'est pas un hasard. L'amitié - la plus volontaire, la plus égalitaire, la plus **démocratique** des relations humaines - est précisément celle que le néolibéralisme détruit. Cette note, qui complète nos textes sur [l'amour au prix du marché](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques) et [la non-monogamie éthique](/blog/non-monogamie-ethique-polyamour-anarchie-relationnelle), explique pourquoi, et comment la reprendre.
 
 ## Pourquoi l'amitié est la relation la plus démocratique

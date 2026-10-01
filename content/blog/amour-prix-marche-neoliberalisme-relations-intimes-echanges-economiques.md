@@ -27,6 +27,8 @@ Sur Tinder, un profil se jauge en une fraction de seconde, se « swipe » à gau
 
 Cette question n'a rien d'anodin. Elle est le symptôme exact de ce que la sociologue Eva Illouz appelle le **capitalisme émotionnel** : la colonisation de nos affects, de notre estime et de nos amours par la logique du marché. Cette note explique comment le néolibéralisme s'est immiscé dans l'intime - et ce que des sociétés organisées autrement nous apprennent sur la possibilité d'aimer hors du marché.
 
+Vous avez déjà dû « vendre » vos qualités en trois phrases, comme un pitch de start-up, avant d'avoir droit à un premier café ? Bienvenue dans le capitalisme émotionnel.
+
 ## Le marché s'installe dans la chambre à coucher
 
 Le néolibéralisme n'est pas qu'une politique économique. C'est, comme l'a montré Wendy Brown, une **rationalité** qui « refaçonne tout et tout le monde à l'image de l'homo oeconomicus ». Son effet le plus insidieux n'est pas dans nos portefeuilles : il est dans la manière dont nous nous percevons nous-mêmes et les autres.

@@ -1,5 +1,7 @@
 Loneliness kills as much as **15 cigarettes a day** - that is the conclusion of the largest meta-analysis ever conducted on the subject (148 studies, 308,849 people, Julianne Holt-Lunstad, 2010). In 1990, **33%** of Americans said they had ten or more close friends. By 2021, only **13%** did. And **15% of men** report having **no close friends at all**.
 
+Think of the last time you spent a whole evening with someone without looking at your phone. Hard to remember? You are not alone - and it is not a matter of willpower.
+
 This is not a coincidence. Friendship - the most voluntary, the most egalitarian, the most **democratic** of human relationships - is precisely the one that neoliberalism destroys. This note, completing our pieces on [love at market price](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques) and [ethical non-monogamy](/blog/non-monogamie-ethique-polyamour-anarchie-relationnelle), explains why, and how to take it back.
 
 ## Why friendship is the most democratic relationship

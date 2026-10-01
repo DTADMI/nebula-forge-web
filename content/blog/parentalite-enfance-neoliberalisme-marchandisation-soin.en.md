@@ -2,6 +2,8 @@ The United States is the **only rich country in the world without federal paid p
 
 Behind these figures lies what philosopher Nancy Fraser calls the **crisis of care**: capitalism depends on reproductive labour - raising children, caring, sustaining bonds - which it does not pay for, and which it methodically destroys. This note tells how, under neoliberalism, we came to **have children we barely see**.
 
+If you have ever counted how many minutes a day you actually spend with your child outside of sleep, you already know the subject. It is not a lack of love: it is a work organization that makes it impossible.
+
 ## What capitalism doesn't pay for: social reproduction
 
 Every economy rests on invisible work: bringing children into the world, feeding them, educating them, reassuring them, caring for them when they are sick. Marx called it the reproduction of labour power. Feminists call it **social reproduction**. Without it, no worker would exist, no economy would last a week.

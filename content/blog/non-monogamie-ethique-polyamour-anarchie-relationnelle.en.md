@@ -1,5 +1,7 @@
 At least **5% of North American adults** live in a "consensually non-monogamous" relationship, and nearly **one in five** has tried it. Yet non-monogamy remains a catch-all word, abused on dating apps, often emptied of its political meaning. This note is the sequel to our piece on [love at market price](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques): if neoliberalism turned the intimate into a market, ethical non-monogamy is one of the ways - among others - of refusing that market. But on one condition: that it stays **ethical**.
 
+Have you ever heard someone say "I'm polyamorous" to justify not answering their messages? That is not ethical non-monogamy: that is ghosting with militant vocabulary.
+
 ## An umbrella term, several profiles
 
 "Non-monogamy" is an **umbrella term** covering very different practices. Their common point: **non-exclusivity** (sexual, romantic, or both). What separates them: the form.

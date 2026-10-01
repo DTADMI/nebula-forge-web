@@ -22,6 +22,8 @@ slug: non-monogamie-ethique-polyamour-anarchie-relationnelle
 
 Au moins **5 % des adultes nord-américains** vivent une relation « consensuellement non-monogame », et près d'**une personne sur cinq** l'a déjà essayée. Pourtant, la non-monogamie reste un mot-valise, galvaudé sur les applications de rencontre, souvent vidé de son sens politique. Cette note est la suite de notre texte sur [l'amour au prix du marché](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques) : si le néolibéralisme a transformé l'intime en marché, la non-monogamie éthique est l'une des façons - parmi d'autres - de refuser ce marché. Mais à une condition : qu'elle reste **éthique**.
 
+Vous avez déjà entendu quelqu'un dire « je suis polyamoureux » pour justifier de ne pas répondre à ses messages ? Ce n'est pas de la non-monogamie éthique : c'est du ghosting avec un vocabulaire militant.
+
 ## Un terme parapluie, plusieurs profils
 
 La « non-monogamie » est un **terme parapluie** qui englobe des pratiques très différentes. Le point commun de toutes : la **non-exclusivité** (sexuelle, romantique, ou les deux). Ce qui les sépare : la forme.

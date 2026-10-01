@@ -21,6 +21,8 @@ Aux États-Unis, plus de **70 % des maisons de retraite** sont désormais géré
 
 C'est le pendant exact, à l'autre bout de la vie, de ce que nous avons décrit pour l'enfance dans notre note sur [la parentalité](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin). Le soin des aîné·es subit la même trajectoire : communauté → famille → marchandise. Voici comment, et comment le reprendre.
 
+Vous avez un parent, un grand-parent - ou vous vieillirez vous-même. La question n'est pas si cela vous concerne, mais quand : dans une société qui transforme la dépendance en produit, nous sommes toustes des clients en attente.
+
 ## La même histoire qu'au début de la vie
 
 Relisons la trajectoire. Pour les enfants comme pour les aîné·es, le soin a suivi trois étapes :
