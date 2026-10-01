@@ -2,10 +2,10 @@
   "name": "nebula-forge-web",
   "version": "1.0.0",
   "private": true,
-  "packageManager": "pnpm@11.5.0",
+  "packageManager": "pnpm@12.8.1",
   "engines": {
     "node": ">=24.0.0",
-    "pnpm": ">=11.5.0"
+    "pnpm": ">=12.8.1"
   },
   "description": "Nebula Forge Digital Studio - multi-project commercialization portfolio company website",
   "scripts": {
