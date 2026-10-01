@@ -20,6 +20,8 @@ slug: bataille-non-votants-gauche-campagne-terrain
 
 Dans presque toutes les élections, le plus grand « parti » n'est pas celui qui gagne : ce sont les **abstentionnistes**. Aux États-Unis, une personne sur trois qui pouvait voter ne vote pas - et ces non-votants sont massivement les **jeunes, les pauvres, les locataires, les racisés, les immigrés**. Or, en 2025, un socialiste a gagné New York en frappant à **un million de portes**. Cette note pose le problème, ses causes et ses conséquences, et dit à la gauche une chose simple : **il faut aller vers les gens.** Elle complète [notre note sur le droit de vote](/blog/droit-de-vote-suffrage-immigration-vote-naissance) et [notre note sur le vote obligatoire](/blog/droit-de-vote-suffrage-immigration-vote-naissance).
 
+Imaginez un dimanche après-midi de novembre, dans un corridor de HLM de Queens. Vous frappez vingt portes : douze ne répondent pas, sept répondent « je ne vote pas, ça ne change rien », une vous laisse parler deux minutes. C'est ainsi qu'on finit par frapper un million de portes - pas dans un discours, porte par porte. La politique n'est pas *The West Wing* : il n'y a pas de réplique parfaite écrite par Aaron Sorkin, juste des portes qui claquent et des gens pressés.
+
 ## Le problème : on ne courtise que celles et ceux qui votent déjà
 
 Les partis modernes ne cherchent presque plus à **convaincre** : ils cherchent à **mobiliser** leurs électeurs déjà acquis. Les consultants, armés de données, ciblent les « électeurs probables » - celles et ceux qui votent déjà - et **ignorent les abstentionnistes**, jugés trop coûteux à convaincre.

@@ -29,6 +29,10 @@ Non seulement il est faux - le monde produit assez pour nourrir, loger, soigner 
 
 > La rareté n'est pas une loi de la nature. C'est une arme politique. Et cette arme est pointée sur vous.
 
+C'est le principe de *Squid Game* : des joueurs endettés se battent pour une cagnotte, sans savoir que les règles sont écrites par ceux qui regardent depuis la tribune. La différence, c'est que dans la vraie vie, on ne nous a même pas demandé notre consentement pour jouer.
+
+On vous a aussi dit que « y'en a pas assez pour tout le monde ». C'est la phrase exacte qu'on entend devant un buffet déjà pillé.
+
 ---
 
 ## Mythe 1 : La rareté est une condition naturelle et inévitable

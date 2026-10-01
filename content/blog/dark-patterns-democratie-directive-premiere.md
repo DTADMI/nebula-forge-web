@@ -222,7 +222,7 @@ Chez Nebula Forge, la Directive Première n'est pas une posture marketing. C'est
 | Incitation design | Maximiser l'engagement -> dark patterns | Respecter l'utilisateur -> pro-social design |
 | Conséquence d'un dark pattern | Plus de revenus, promotion | Perte de confiance, violation de la Directive Première |
 
-Nos règles de design (documentées dans les Règles IHM de QuestHunt - \`ihm-evaluation-report.md\`, \`pro-social-design-strategy.md\`, \`hud-semiology-and-iconography.md\`) sont la traduction opérationnelle de la Directive Première :
+Nos règles de design (documentées dans les Règles IHM de QuestHunt - `ihm-evaluation-report.md`, `pro-social-design-strategy.md`, `hud-semiology-and-iconography.md`) sont la traduction opérationnelle de la Directive Première :
 
 | Règle QH | Principe | Dark pattern évité |
 |---|---|---|
@@ -300,7 +300,7 @@ Changer le modèle économique. Tout le reste est du sparadrap sur une hémorrag
 
 ---
 
-**Sources** : et Références
+**Sources** :
 
 1. Brignull, H. (2010). *Dark Patterns: Deception vs. Honesty in UI Design.* darkpatterns.org
 2. Gray, C. et al. (2024). *An Ontology of Dark Patterns.* CHI '24. DOI: 10.1145/3613904.3642435

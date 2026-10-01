@@ -21,6 +21,8 @@ Il est « complètement immoral de pouvoir vivre de la misère des autres ». Po
 
 La **rente**, c'est un revenu **sans travail**. Le propriétaire qui loue ne produit pas le logement : il le **détient**. Son « revenu » vient du fait qu'un autre a besoin d'un toit. Marx appelait cela l'**exploitation** - et la location en est la forme la plus quotidienne, la plus intime.
 
+Dans *Les Misérables*, les Thénardiers louent à Fantine une chambre, la nourriture et les « soins » de sa fille Cosette - et lui envoient des factures jusqu'à ce qu'elle vende ses cheveux, puis ses dents. La rente locative moderne est moins littéraire, mais la mécanique est la même : on ne paie pas le toit, on paie le droit d'y dormir, et le prix monte tant que le locataire n'a pas d'autre choix.
+
 Les chiffres le disent. À Montréal, la **valeur des terrains et des loyers a explosé** pendant que les salaires stagnaient : les loyers ont grimpé d'environ **70 % en 10 ans**. Pendant ce temps, des **milliers de logements restent vides** (voir [notre note sur les mythes du logement](/blog/mythes-logement-abordable-montreal)). La crise du logement n'est pas un manque de toits : c'est un **trop-plein de rente**.
 
 ## Les modèles : la propriété pour toutes et tous

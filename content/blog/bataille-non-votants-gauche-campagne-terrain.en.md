@@ -1,5 +1,7 @@
 In almost every election, the biggest "party" is not the one that wins: it is the **abstainers**. In the United States, one in three people who could vote does not vote - and these non-voters are overwhelmingly the **young, the poor, renters, racialized people, immigrants**. Yet in 2025, a socialist won New York by knocking on **one million doors**. This note poses the problem, its causes and consequences, and tells the left one simple thing: **you must go to the people.** It completes [our note on the right to vote](/blog/droit-de-vote-suffrage-immigration-vote-naissance).
 
+Picture a November Sunday afternoon, in a public-housing corridor in Queens. You knock on twenty doors: twelve don't answer, seven say "I don't vote, it changes nothing", one lets you talk for two minutes. That is how you end up knocking on a million doors - not in a speech, door by door. Politics is not *The West Wing*: there is no perfect line written by Aaron Sorkin, just doors slamming and people in a hurry.
+
 ## The problem: we only court those who already vote
 
 Modern parties almost no longer try to **persuade**: they try to **mobilize** their already-won voters. Consultants, armed with data, target "likely voters" - those who already vote - and **ignore abstainers**, deemed too costly to convince.

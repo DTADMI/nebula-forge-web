@@ -17,6 +17,8 @@ It is the reference model, and it is brilliantly simple:
 
 The genius: **it is not taxes that fund social housing - it is people's savings, returned to the people.** A closed, virtuous circuit, where the people's money houses the people. And the saver gets a safe investment.
 
+Everyone knows this character: George Bailey in *It's a Wonderful Life* lends his neighbours' savings to build their homes, while Mr. Potter buys everything up to rent it back at a premium. The Livret A is George Bailey as a public institution - except it doesn't need an angel to survive.
+
 ## Other models, worldwide
 
 **Vienna (Austria).** The Austrian capital has built social housing since **1923** - the famous *Gemeindebau*. Two pillars: **municipal** housing (owned by the city) and **limited-profit housing associations** (heavily regulated, subsidized, obliged to serve the common good). And above all, a decisive tool: the **Wohnfonds Wien**, a **public land bank** that buys land, controls it, and takes it out of speculation - so the city keeps control of its soil. Result: over half of Viennese live in social or affordable housing, and Vienna is regularly ranked among the world's most "livable" cities.

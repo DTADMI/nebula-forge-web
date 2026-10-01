@@ -4,6 +4,8 @@ It is "completely immoral to be able to live off other people's misery." Yet tha
 
 **Rent** is income **without work**. The landlord who rents out does not produce the home: they **hold** it. Their "income" comes from the fact that someone else needs a roof. Marx called this **exploitation** - and renting is its most daily, most intimate form.
 
+In *Les Misérables*, the Thénardiers rent Fantine a room, food, and "care" for her daughter Cosette - then send her bills until she sells her hair, then her teeth. The modern rental rent is less literary, but the mechanism is the same: you don't pay for the roof, you pay for the right to sleep under it, and the price rises as long as the tenant has no other choice.
+
 The numbers say it. In Montreal, **land and rent values exploded** while wages stagnated: rents rose by roughly **70% in 10 years**. Meanwhile, **thousands of homes sit empty** (see [our note on the housing myths](/blog/mythes-logement-abordable-montreal)). The housing crisis is not a lack of roofs: it is an **excess of rent**.
 
 ## The models: ownership for everyone

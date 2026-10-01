@@ -449,4 +449,4 @@ Dans une partie de Monopoly, tout le monde finit par comprendre qui va gagner - 
 
 ---
 
-*Dernière mise à jour : 3 septembre 2026. Document vivant - signalez-nous des études, données ou exemples pertinents, en particulier sur les modèles vietnamien, chinois et cubain dont les données en français/anglais sont moins accessibles.*. Document vivant - signalez-nous des études, données ou exemples pertinents, en particulier sur les modèles vietnamien, chinois et cubain dont les données en français/anglais sont moins accessibles.*
+*Dernière mise à jour : 3 septembre 2026. Document vivant - signalez-nous des études, données ou exemples pertinents, en particulier sur les modèles vietnamien, chinois et cubain dont les données en français/anglais sont moins accessibles.*

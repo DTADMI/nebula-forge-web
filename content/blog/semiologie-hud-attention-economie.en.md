@@ -13,6 +13,8 @@
 
 **Every pixel of an interface is a political decision.** Where to place information, how to represent it, what to hide and what to show determines who understands, who succeeds, who gives up.
 
+Games have known this for a long time. In *Dead Space*, the health bar is not in a corner of the screen: it is on the character's suit. You don't read a gauge, you look at a body. In *Alien*, the Nostromo displays green screens that are barely legible - and that is precisely the point: aboard a ship that doesn't want you, the interface is a wall. A pictogram in the right place is not an aesthetic detail: it is the difference between understanding and giving up.
+
 At QuestHunt, we have HUD semiology rules: Position > Icon, One concept one place, State communicates meaning, Details on demand, Accessibility is part of the sign system.
 
 ---

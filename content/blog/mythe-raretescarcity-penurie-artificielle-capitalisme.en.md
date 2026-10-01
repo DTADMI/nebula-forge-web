@@ -12,6 +12,10 @@ Not only is it false - the world produces enough to feed, house, heal, and educa
 
 > Scarcity is not a law of nature. It is a political weapon. And that weapon is pointed at you.
 
+This is the logic of *Squid Game*: indebted players fight over a jackpot, never told that the rules are written by the people watching from the stands. The difference is that in real life, nobody even asked for our consent to play.
+
+You were also told "there's not enough to go around." That is the exact sentence you hear in front of a buffet that has already been raided.
+
 ---
 
 ## Myth 1: Scarcity Is a Natural and Inevitable Condition

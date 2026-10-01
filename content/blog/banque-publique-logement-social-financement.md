@@ -38,6 +38,8 @@ C'est le modèle de référence, et il est d'une simplicité géniale :
 
 Le génie du système : **ce n'est pas l'impôt qui finance le logement social - c'est l'épargne des gens, qui revient aux gens.** Un circuit fermé, vertueux, où l'argent du peuple finance le logement du peuple. Et l'épargnant·e, lui, a un placement sûr.
 
+On connaît ce personnage : George Bailey, dans *La vie est belle* (*It's a Wonderful Life*), prête l'épargne de ses voisins pour construire leurs maisons, pendant que M. Potter rachète tout pour louer au prix fort. Le Livret A, c'est George Bailey en institution publique - sauf qu'il n'a pas besoin d'un ange pour survivre.
+
 ## D'autres modèles, à travers le monde
 
 **Vienne (Autriche).** La capitale autrichienne construit du logement social depuis **1923** - le fameux *Gemeindebau*. Deux piliers : le logement **municipal** (propriété de la ville) et les **associations d'habitation à but lucratif limité** (fortement régulées, subventionnées, obligées de servir l'intérêt commun). Et surtout, un outil décisif : le **Wohnfonds Wien**, une **banque foncière publique** qui achète des terrains, les contrôle, et les sort de la spéculation - pour que la ville garde la main sur son sol. Résultat : plus de la moitié des Viennois·e·s vivent dans un logement social ou abordable, et Vienne est régulièrement classée parmi les villes les plus « vivables » du monde.

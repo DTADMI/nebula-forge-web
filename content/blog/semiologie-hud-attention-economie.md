@@ -29,7 +29,9 @@ slug: semiologie-hud-attention-economie
 
 **Chaque pixel d'une interface est une décision politique.** Où placer une information, comment la représenter, ce qu'on cache et ce qu'on montre - ces choix déterminent qui comprend, qui réussit, qui abandonne.
 
-Chez QuestHunt, nous avons des règles de sémiologie HUD (documentées dans \`hud-semiology-and-iconography.md\` et \`visual-noise-réduction.md\`) qui régissent :
+Les jeux le savent depuis longtemps. Dans *Dead Space*, la barre de vie n'est pas dans un coin de l'écran : elle est sur la combinaison du personnage. On ne lit pas une jauge, on regarde un corps. Dans *Alien*, le Nostromo affiche des écrans verts à peu près illisibles - et c'est exactement le propos : dans un vaisseau qui ne veut pas de vous, l'interface est un mur. Un pictogramme au bon endroit n'est pas un détail esthétique : c'est la différence entre comprendre et abandonner.
+
+Chez QuestHunt, nous avons des règles de sémiologie HUD (documentées dans `hud-semiology-and-iconography.md` et `visual-noise-réduction.md`) qui régissent :
 
 - **Position > Icône** : un joueur mémorise un emplacement plus vite qu'un pictogramme. Bouger un indicateur entre deux pages, c'est le rendre invisible.
 - **Un concept, un endroit** : chaque métrique apparaît une seule fois à l'écran.

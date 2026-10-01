@@ -22,6 +22,7 @@
     "test:e2e": "playwright test",
     "test:e2e:ui": "playwright test --ui",
     "check:blog": "node scripts/check-blog-content.mjs && node scripts/check-french-accents.mjs",
+    "audit:blog:pathos": "node scripts/audit-blog-pathos.mjs",
     "build:blog": "node scripts/build-blog-data.mjs",
     "author": "node scripts/authoring-server.mjs",
     "test:all": "pnpm lint && pnpm typecheck && pnpm test && pnpm test:e2e",
