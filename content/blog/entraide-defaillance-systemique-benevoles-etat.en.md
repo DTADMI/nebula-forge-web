@@ -81,4 +81,4 @@ Both can be true at the same time. That's exactly the problem.
 
 ---
 
-**Sources** : CUNY Chronicle / Ground Floor (2026) · Nonprofit Quarterly (2026) · Urban Affairs Review, Los Angeles Mutual Aid (2026) · Beeck Center, Georgetown (COVID-19 Mutual Aid) · Truthout (2025) · Food Banks Canada, HungerCount (2024) · Moisson Montréal (2025) · CBPP - Government Efficiency vs Charity · *Winners Take All*, Anand Giridharadas (2018)
+**Sources**: CUNY Chronicle / Ground Floor (2026) · Nonprofit Quarterly (2026) · Urban Affairs Review, Los Angeles Mutual Aid (2026) · Beeck Center, Georgetown (COVID-19 Mutual Aid) · Truthout (2025) · Food Banks Canada, HungerCount (2024) · Moisson Montréal (2025) · CBPP - Government Efficiency vs Charity · *Winners Take All*, Anand Giridharadas (2018)

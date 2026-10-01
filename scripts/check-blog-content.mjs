@@ -99,6 +99,8 @@ for (const file of files) {
   if (!contentEn.trim()) failures.push(`${id}: missing English content (${base}.en.md)`);
   if (!/\*\*Sources\*\*/iu.test(content)) failures.push(`${id}: missing French Sources footer`);
   if (!/\*\*Sources\*\*/iu.test(contentEn)) failures.push(`${id}: missing English Sources footer`);
+  if (!/\*\*Sources\*\* :/u.test(content)) failures.push(`${id}: French Sources footer must use the standard format '**Sources** :'`);
+  if (!/\*\*Sources\*\*:/u.test(contentEn)) failures.push(`${id}: English Sources footer must use the standard format '**Sources**:'`);
   if (sourceFooter(content).length < 40) failures.push(`${id}: French Sources footer is too short to identify evidence`);
   if (sourceFooter(contentEn).length < 40) failures.push(`${id}: English Sources footer is too short to identify evidence`);
   if (Math.abs(topLevelHeadingCount(content) - topLevelHeadingCount(contentEn)) > 3) failures.push(`${id}: French and English top-level heading structures have drifted`);

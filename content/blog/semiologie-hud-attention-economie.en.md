@@ -82,7 +82,7 @@ The semiology of an interface is never neutral. Under capitalism, choices are di
 
 A pictogram in the right place, that doesn't move, that says exactly what it must without lying - that's a small political miracle. And that's why we document it, codify it, and defend it.
 
-**Sources** :
+**Sources**:
 1. Nature Human Behaviour (2024). Protect Our Environment from Information Overload.
 2. Frontiers in Psychology (2023). Dealing with Information Overload.
 3. Big Data & Society (2024). From Attention Economy to Cognitive Lock-ins.

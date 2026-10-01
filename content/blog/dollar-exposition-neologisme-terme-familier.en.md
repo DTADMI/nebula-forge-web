@@ -76,4 +76,4 @@ Spend it on the idea that makes your work unique - and borrow the rest. That is 
 
 ---
 
-**Sources** : Darko Suvin, *Metamorphoses of Science Fiction* (1979) · Jakob Nielsen, "Recognition rather than Recall" heuristic (NN/g) · Nelson Cowan, research on working memory limits · Mata Haggis-Burridge, "The suspension of disbelief versus the budget of believability" · Mythcreants, "How to Teach World Terms Without Confusing Readers" · *Portal* (Valve), the calf-spring example
+**Sources**: Darko Suvin, *Metamorphoses of Science Fiction* (1979) · Jakob Nielsen, "Recognition rather than Recall" heuristic (NN/g) · Nelson Cowan, research on working memory limits · Mata Haggis-Burridge, "The suspension of disbelief versus the budget of believability" · Mythcreants, "How to Teach World Terms Without Confusing Readers" · *Portal* (Valve), the calf-spring example

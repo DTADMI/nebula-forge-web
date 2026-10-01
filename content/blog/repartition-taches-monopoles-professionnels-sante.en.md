@@ -311,7 +311,7 @@ Quebec's healthcare system has a caregiver shortage? No. It has an abundance of 
 
 ---
 
-**Sources** :
+**Sources**:
 
 ### Task Distribution
 1. Springer (2024). Effects of task-shifting from PCPs to nurses. Human Resources for Health
@@ -411,7 +411,7 @@ Quebec has a caregiver shortage? No. It has an abundance of underused caregivers
 
 ---
 
-**Sources** :
+**Sources**:
 
 ### Task Distribution
 1. Springer (2024). Effects of task-shifting from PCPs to nurses. Human Resources for Health

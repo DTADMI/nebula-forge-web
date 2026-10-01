@@ -208,7 +208,7 @@ Capitalism isn't nature. It's a parenthesis. And the parenthesis can be closed.
 
 ---
 
-**Sources** :
+**Sources**:
 
 1. Mani, Mullainathan, Shafir & Zhao (2013). *Poverty Impedes Cognitive Function*. Science, 341(6149), 976-980. doi:10.1126/science.1238041
 2. Mullainathan & Shafir (2013). *Scarcity: Why Having Too Little Means So Much*. Times Books. ISBN: 978-0805092646

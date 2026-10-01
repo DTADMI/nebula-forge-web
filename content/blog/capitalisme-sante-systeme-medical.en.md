@@ -466,7 +466,7 @@ The question isn't "how much does public healthcare cost?" - it's **"how much do
 
 ---
 
-**Sources** :
+**Sources**:
 
 ### Canadian and Quebec Data
 1. Fraser Institute (2025). "Waiting Your Turn: Wait Times for Health Care in Canada, 2025"

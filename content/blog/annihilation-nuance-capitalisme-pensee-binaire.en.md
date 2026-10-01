@@ -46,4 +46,4 @@ Binary thinking is surveillance capitalism's fuel. Without it, algorithms can't 
 
 > In a complex world, binary thinking isn't an opinion - it's a surrender. The first step to taking power back is reclaiming the right to say: it's complicated.
 
-**Sources** : Nature Comms Psych 2025; Stanford Science 2025; Pew 2024; McIntosh 1989; American Political Thought 2022; Herman & Chomsky 1988; Northwestern Law 2016.
+**Sources**: Nature Comms Psych 2025; Stanford Science 2025; Pew 2024; McIntosh 1989; American Political Thought 2022; Herman & Chomsky 1988; Northwestern Law 2016.

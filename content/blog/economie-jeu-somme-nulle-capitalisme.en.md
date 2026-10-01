@@ -50,4 +50,4 @@ Capitalism isn't a positive-sum game. It's a mixed game where upward wealth tran
 
 > That 24% of Canadian wealth belongs to 1% of the population isn't an accident. It's the mathematical result of a system where owning pays more than working. And as long as r > g, no reform will change that arithmetic.
 
-**Sources** : PBO 2025; StatCan 2024-2025; Hope & Limberg 2022; OECD 2023; Ostry et al. 2014; Piketty 2014; Vivre en Ville x Leger 2024; INRS 2018; Canadian Tax Observatory 2026.
+**Sources**: PBO 2025; StatCan 2024-2025; Hope & Limberg 2022; OECD 2023; Ostry et al. 2014; Piketty 2014; Vivre en Ville x Leger 2024; INRS 2018; Canadian Tax Observatory 2026.

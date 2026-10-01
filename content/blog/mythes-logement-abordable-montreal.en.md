@@ -366,7 +366,7 @@ In a game of Monopoly, everyone eventually works out who is going to win - and e
 
 ---
 
-**Sources** :
+**Sources**:
 
 ### Montreal Data
 1. Schué, R. (2025). "Nearly 25,000 Vacant Units in Montreal." *Radio-Canada*

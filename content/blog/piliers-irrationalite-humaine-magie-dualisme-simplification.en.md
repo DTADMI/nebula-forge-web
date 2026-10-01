@@ -160,7 +160,7 @@ The answer isn't to become perfectly rational - that's impossible, and believing
 
 ---
 
-**Sources** :
+**Sources**:
 
 1. SAGE Open (2014). *The Belief in Magic in the Age of Science*. doi:10.1177/2158244014521433
 2. Lindeman & Svedholm (2012). *What's in a Term? Paranormal, Superstitious, Magical and Supernatural Beliefs*. Review of General Psychology. doi:10.1037/a0027158

@@ -37,9 +37,9 @@ Ce document trace les recommandations d'enrichissement du corpus (manques, compl
 | # | Tâche | Statut |
 |---|---|---|
 | 14 | Normaliser la taxonomie des catégories | ✅ (Annonces, Économie→Économie politique, et les nouvelles notes) |
-| 15 | Standardiser le format « Sources » (un seul format en pied de note) | ⬜ (cosmétique, à faire en nettoyage final) |
-| 16 | Créer un glossaire/lexique consolidé | ⬜ (à faire) |
-| 17 | Chiffrer le programme Montréal (annexe budget) | ⬜ (à faire) |
+| 15 | Standardiser le format « Sources » (un seul format en pied de note) | ✅ (FR `**Sources** :` et EN `**Sources**:` uniformisés sur les 84 notes; format imposé par `check-blog-content.mjs`) |
+| 16 | Créer un glossaire/lexique consolidé | ✅ (`lexique-concepts-mots-lutte`) |
+| 17 | Chiffrer le programme Montréal (annexe budget) | ✅ (`chiffrage-programme-financement-montreal`) |
 | 18 | Structurer le livre en volumes | ✅ (Prendre / Vivre / Reprendre) |
 
 ## D. Demande explicite

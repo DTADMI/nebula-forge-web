@@ -278,7 +278,7 @@ Change the economic model. Everything else is a band-aid on a hemorrhage.
 
 ---
 
-**Sources** :
+**Sources**:
 
 1. Brignull, H. (2010). *Dark Patterns: Deception vs. Honesty in UI Design.* darkpatterns.org
 2. Gray, C. et al. (2024). *An Ontology of Dark Patterns.* CHI '24. DOI: 10.1145/3613904.3642435

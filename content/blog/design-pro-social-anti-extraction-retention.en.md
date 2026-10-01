@@ -99,4 +99,4 @@ Pro-social design isn't an ethical nice-to-have. It's the only coherent structur
 
 > When your business model forces you to make your product more addictive, you don't have a design problem. You have a business model problem. And it won't be solved by a more ethical designer - it's solved by changing who owns the company.
 
-**Sources** : Cook et al. 2016, 2022; Kaufman & Flanagan 2015; Niantic 2019-2024; Scannell & Gifford 2010; Deci & Ryan 2000; Dunbar 1992; QuestHunt Pro-Social docs 2026; Platform Cooperativism Consortium.
+**Sources**: Cook et al. 2016, 2022; Kaufman & Flanagan 2015; Niantic 2019-2024; Scannell & Gifford 2010; Deci & Ryan 2000; Dunbar 1992; QuestHunt Pro-Social docs 2026; Platform Cooperativism Consortium.
