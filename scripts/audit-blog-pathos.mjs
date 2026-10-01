@@ -38,6 +38,7 @@ const POP = [
   "don't look up", "dont look up", "star trek", "seul sur mars",
   "the martian", "do they know it's christmas", "manifestation",
   "parks and recreation", "truman show", "the extraction", "moneyball",
+  "risk",
 ];
 
 const HUMOR = [

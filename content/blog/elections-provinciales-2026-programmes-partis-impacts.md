@@ -23,6 +23,8 @@ slug: elections-provinciales-2026-programmes-partis-impacts
 
 Le loyer moyen à Montréal a doublé en une décennie. Les listes d'attente en santé dépassent 28 semaines. Et voici une chose que les débats télévisés ne disent presque jamais : **ces problèmes ne sont pas des accidents - ce sont les résultats de choix politiques, faits par les partis qui gouvernent depuis des décennies.**
 
+On juge une équipe sur sa fiche, pas sur son discours d'avant-match. Les partis ont une fiche : des décennies de loyers doublés et de listes d'attente. Prétendre que ces crises tombent du ciel est absurde - elles ont des auteurs.
+
 Le 5 octobre 2026, vous voterez. Et nous, on ne va pas faire semblant d'être neutres, parce que la neutralité, ici, serait un mensonge - et un mensonge dangereux. **Ce texte prend position, clairement : nous préférons le programme de Québec solidaire (QS).** Nous allons vous expliquer pourquoi, honnêtement - y compris pourquoi QS est loin d'être parfait, et ce qu'il faudrait faire de mieux.
 
 Mais on ne vous demande pas de nous croire sur parole. À la fin, on vous donne un outil pour vérifier par vous-même, chiffre par chiffre.

@@ -32,6 +32,8 @@ Un logement mal isolé, c'est d'abord un logement **froid** et **humide**. Et le
 
 En hiver, on conseille aux locataires de « baisser le chauffage et mettre un chandail ». Personne ne conseille aux propriétaires de « monter l'isolation et baisser le loyer ». Le confort des premiers est une consigne ; celui des seconds est un coût qu'ils refusent.
 
+L'ironie, c'est que le logement mal isolé est souvent le plus cher à chauffer : on paie davantage pour avoir froid.
+
 ## L'isolation phonique : le vivre-ensemble en jeu
 
 L'isolation, ce n'est pas que thermique. C'est aussi **acoustique**. Et un logement mal isolé du son, c'est un logement où l'on **entend tout** : les voisins qui marchent, les disputes, la télévision.

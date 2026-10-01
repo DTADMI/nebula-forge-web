@@ -12,6 +12,8 @@ A poorly insulated home is first a **cold** and **damp** home. And cold and damp
 
 In winter, tenants are advised to "turn down the heat and put on a sweater." Nobody advises landlords to "increase the insulation and lower the rent." The comfort of the former is an instruction; the comfort of the latter is a cost they refuse.
 
+The irony is that a poorly insulated home is often the most expensive to heat: you pay more to be cold.
+
 ## Acoustic insulation: living together at stake
 
 Insulation is not only thermal. It is also **acoustic**. And a poorly sound-insulated home is a home where one **hears everything**: the neighbours walking, the arguments, the television.

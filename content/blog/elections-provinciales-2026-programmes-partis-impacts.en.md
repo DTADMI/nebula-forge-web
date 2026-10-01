@@ -1,5 +1,7 @@
 The average rent in Montreal has doubled in a decade. Health-care wait lists exceed 28 weeks. And here is something the televised debates almost never say: **these problems are not accidents - they are the results of political choices, made by the parties that have governed for decades.**
 
+A team is judged on its record, not on its pre-match speech. The parties have a record: decades of doubled rents and waiting lists. Pretending these crises fall from the sky is absurd - they have authors.
+
 On October 5, 2026, you will vote. And we will not pretend to be neutral, because neutrality here would be a lie - and a dangerous one. **This piece takes a side, clearly: we prefer the Quebec solidaire (QS) platform.** We will tell you why, honestly - including why QS is far from perfect, and what should be done better.
 
 But we are not asking you to take our word for it. At the end, we give you a tool to verify, figure by figure.
