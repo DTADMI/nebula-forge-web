@@ -16,6 +16,8 @@ slug: simulateur-redistribution-quebec-canada-2026
 
 Le Canada est l'un des pays les plus riches du monde. Pourtant, le **top 1%** (~169 000 familles détenant au moins 7,8 M$ de richesse) possède **24% de la richesse totale**. Les 40% les moins nantis se partagent **3%**. Et l'écart se creuse.
 
+Vous avez une opinion sur les impôts. Mais avez-vous déjà vu ce que vos chiffres donnent ? Déplacez un curseur, et regardez la courbe de richesse se tordre en direct. C'est tout l'objet de ce simulateur.
+
 Inspiré du simulateur *The Extraction: Capitalism Simulator* (postcapitalistrobots.com), qui modélise une économie de marché fermée et démontre comment le capitalisme « extractiviste » produit mécaniquement une concentration extrême des richesses (Gini de 0,96 en 50 ans avec 34% d'exclusion sociale), nous avons construit un **simulateur interactif de redistribution adapté aux données réelles du Québec et du Canada (2025-2026)**.
 
 ## Pourquoi ce simulateur ?

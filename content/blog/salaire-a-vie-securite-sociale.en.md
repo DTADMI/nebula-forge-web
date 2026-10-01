@@ -1,4 +1,4 @@
-[HOOK TO WRITE] - striking figure or opening quote.
+In *Star Trek*, money no longer exists: people work out of vocation, not survival. We long took that for science fiction. Yet the seed is already here, in our social security: part of our income already does not depend on an employer. The lifetime wage does not invent it - it generalizes it.
 
 ## The principle
 

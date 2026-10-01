@@ -15,6 +15,8 @@ slug: salaire-a-vie-securite-sociale
 
 ## Le principe
 
+Dans *Star Trek*, l'argent n'existe plus : on y travaille par vocation, pas pour survivre. On a longtemps pris ça pour de la science-fiction. Pourtant, le germe est déjà là, dans notre Sécurité sociale : une part de notre revenu ne dépend déjà plus d'un employeur. Le salaire à vie ne l'invente pas - il la généralise.
+
 Le **salaire à vie** (Bernard Friot) part d'un constat : notre **sécurité sociale** est déjà un salaire déconnecté de l'emploi (maladie, retraite, famille). Il s'agit de le **généraliser** : un revenu continu, attaché à la **personne** et à sa **qualification**, pas à un poste.
 
 ## À développer

@@ -34,6 +34,9 @@ const POP = [
   "la vie est belle", "it's a wonderful life", "george bailey", "les misérables",
   "miserables", "thénardier", "thenardier", "dead space", "alien",
   "the west wing", "squid game", "twin peaks", "blade runner",
+  "magicien d'oz", "wizard of oz", "blues brothers", "nomadland",
+  "don't look up", "dont look up", "star trek", "seul sur mars",
+  "the martian", "do they know it's christmas", "manifestation",
 ];
 
 const HUMOR = [

@@ -1,5 +1,7 @@
 Canada is one of the richest countries in the world. Yet the **top 1%** (~169 000 families holding at least 7.8 M$ of wealth) owns **24% of total wealth**. The bottom 40% share **3%**. And the gap keeps widening.
 
+You have an opinion about taxes. But have you ever seen what your numbers actually produce? Move a slider, and watch the wealth curve twist live. That is exactly what this simulator is for.
+
 Inspired by *The Extraction: Capitalism Simulator* (postcapitalistrobots.com), which models a closed market economy and shows how "extractivist" capitalism mechanically produces extreme wealth concentration (a Gini of 0.96 in 50 years, with 34% social exclusion), we built an **interactive redistribution simulator adapted to real Quebec and Canada data (2025-2026)**.
 
 ## Why this simulator?

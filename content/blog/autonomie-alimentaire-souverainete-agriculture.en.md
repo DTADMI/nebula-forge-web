@@ -1,5 +1,7 @@
 Canada imports nearly **half of its food**. Three grocery chains control **63% of the market**. And average farm debt reaches **$1.5M per farm**. During the pandemic, we discovered the fragility of this chain: a world where we eat thanks to ships, trucks, and logistics chains we do not control. This note addresses **food autonomy** - how to create it, manage it, maintain it. It extends [our Montreal program](/blog/programme-montreal-politique-socialisme-municipal) and [our note on the commons](/blog/enclosure-communs-vol-revente-legislation).
 
+Open your fridge. Count what comes from here. If you are like the Canadian average, roughly half of what you see crossed a border before reaching your plate. In *The Martian*, a man survives by growing potatoes on a red desert. A province that imports half its meal does not have that luxury: it needs the ships to arrive.
+
 ## Food sovereignty, not just "security"
 
 We must first distinguish two concepts often confused:
