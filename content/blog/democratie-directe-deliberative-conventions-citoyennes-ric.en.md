@@ -2,6 +2,8 @@ In 2018, Ireland - a country where abortion was banned by the Constitution - set
 
 This is not utopia: it is **deliberative democracy**, and it works. This note inventories it: the mechanisms, the problems they solve, the myths fighting them, and their real successes across the world and the ages.
 
+You have never voted on a law, and you will probably never vote on a budget. Yet on abortion in Ireland or climate in France, randomly selected citizens settled it. Sortition is not a gadget: it is an answer to your powerlessness.
+
 ## The problem: a democracy that no longer governs
 
 Our representative democracy suffers from four documented ills:

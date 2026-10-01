@@ -20,6 +20,8 @@ slug: armee-de-reserve-capital-chomage-precarite
 
 En 2021, aux États-Unis, **4,4 millions de personnes** ont démissionné en un seul mois - un record en vingt ans. Pourquoi ? Parce que la pandémie avait, un bref instant, **réduit l'armée de réserve** - et que les travailleur·euse·s, soudain plus rares, ont retrouvé du pouvoir : iels ont pu exiger, démissionner, se faire respecter. C'est la preuve, en acte, du concept le plus important que vous n'avez peut-être jamais entendu nommer : **l'armée industrielle de réserve**. Cette note l'explique, en complément de [notre note sur la classe](/blog/classe-ouvriere-precariat-analyse), [l'aliénation](/blog/alienation-travail-sens-marx) et [la technologie](/blog/technologie-ia-surveillance-capitalisme).
 
+Vous passez une entrevue demain, et sur dix candidatures il y en a quarante autres derrière la porte. Ce n'est pas votre CV qui vous affaiblit : c'est l'armée de réserve qui attend dehors.
+
 ## Le concept : Marx, *Le Capital*, chapitre 25
 
 Marx l'a théorisé en 1867 : le capitalisme **a besoin** d'une masse de travailleur·euse·s de réserve - des chômeur·euse·s, des précaires, des sous-employé·e·s - prêts à accepter n'importe quoi pour survivre. Cette « **armée industrielle de réserve** » (ou « surpopulation relative ») se décline en plusieurs formes :

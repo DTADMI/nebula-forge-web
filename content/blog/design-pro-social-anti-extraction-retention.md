@@ -23,6 +23,8 @@ slug: design-pro-social-anti-extraction-retention
 
 > Un bon produit, c'est un produit engageant. Si les gens passent du temps dessus, c'est qu'ils l'aiment. La rétention est le meilleur indicateur de qualité.
 
+Vous avez déjà passé 45 minutes sur une application sans savoir pourquoi, à la fin ? Ce n'était pas un accident : c'était le produit.
+
 ## La réalité
 
 La rétention mesure l'addiction, pas la qualité. Un casino a une excellente rétention. Une cigarette aussi.

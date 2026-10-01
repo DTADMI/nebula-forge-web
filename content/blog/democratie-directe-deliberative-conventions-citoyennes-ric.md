@@ -25,6 +25,8 @@ En 2018, l'Irlande - pays où l'avortement était interdit par la Constitution -
 
 Ce n'est pas une utopie : c'est la **démocratie délibérative**, et elle fonctionne. Cette note en dresse l'inventaire : les mécanismes, les problèmes qu'ils résolvent, les mythes qui les combattent, et leurs succès réels à travers le monde et les âges.
 
+Vous n'avez jamais voté une loi, et vous ne voterez probablement jamais un budget. Pourtant, sur l'avortement en Irlande ou le climat en France, ce sont des citoyen·ne·s tiré·e·s au sort qui ont tranché. Le tirage au sort n'est pas un gadget : c'est une réponse à votre impuissance.
+
 ## Le problème : une démocratie qui ne gouverne plus
 
 Notre démocratie représentative souffre de quatre maux, documentés partout :

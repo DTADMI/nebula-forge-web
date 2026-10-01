@@ -22,6 +22,8 @@ slug: syndicalisme-histoire-mythes-strategies-gauche
 
 Les syndicats sont la plus grande institution démocratique dont personne ne parle. Ils ont arraché la fin du travail des enfants, la journée de huit heures, la santé et la sécurité au travail, les congés payés. Ils ont aussi exclu les travailleurs noirs, les femmes et les immigrants, défendu des privilèges de métier, et été brisés par la loi, la violence et la mondialisation. Les deux sont vrais.
 
+Vous avez déjà renoncé à dénoncer une condition de travail en vous disant que « ça ne sert à rien » ? C'est exactement le calcul que le patronat espère que vous ferez. Cette note explique pourquoi cesser d'y croire a un prix - et pourquoi s'organiser le change.
+
 Ce texte est une analyse engagée. Il assume un point de vue, celui de la gauche socialiste. Mais il ne demande pas qu'on le croie sur parole : chaque affirmation est sourcée, chaque limite est nommée, chaque mythe est confronté aux données.
 
 ## 1. Ce que les syndicats changent (les faits)

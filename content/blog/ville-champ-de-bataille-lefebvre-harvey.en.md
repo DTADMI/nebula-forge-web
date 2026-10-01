@@ -1,5 +1,7 @@
 In 1968, philosopher Henri Lefebvre published a book whose title became a slogan: *The Right to the City*. His thesis: the city is not a setting where life unfolds - it is a **product of capital**, shaped for profit, and the "right to the city" is the right to **make it**, not endure it. This note extends [our note on the livable city](/blog/ville-vivable-design-urbain-capitalisme), going into the political economy of space.
 
+The rising rent, the window facing a construction site, the park replaced by a parking lot: you do not suffer these things by chance. You suffer the city turned into a product. The good news is that a product can be taken back.
+
 ## The city as a product of capital
 
 Lefebvre, then David Harvey, showed that **urbanization is a capitalist process**: capital **builds the city** as it builds factories - to absorb its surpluses, to speculate, to control.

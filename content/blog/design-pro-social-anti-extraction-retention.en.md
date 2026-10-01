@@ -5,6 +5,8 @@
 ## What They Say
 > A good product is an engaging product. If people spend time on it, they love it. Retention is the best quality metric.
 
+Have you ever spent 45 minutes on an app without knowing why, by the end? That was not an accident: that was the product.
+
 ## The Reality
 Retention measures addiction, not quality. A casino has excellent retention. So does a cigarette.
 

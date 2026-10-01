@@ -20,6 +20,8 @@ slug: ville-champ-de-bataille-lefebvre-harvey
 
 En 1968, le philosophe Henri Lefebvre publie un livre au titre devenu slogan : *Le droit à la ville*. Sa thèse : la ville n'est pas un décor où se déroule la vie - c'est un **produit du capital**, façonné pour le profit, et le « droit à la ville » est le droit de **la faire**, pas de la subir. Cette note prolonge [notre note sur la ville vivable](/blog/ville-vivable-design-urbain-capitalisme), en allant à l'économie politique de l'espace.
 
+Le loyer qui monte, la fenêtre qui donne sur un chantier, le parc remplacé par un stationnement : vous ne subissez pas ces choses par hasard. Vous subissez la ville devenue produit. La bonne nouvelle, c'est qu'un produit, ça se reprend.
+
 ## La ville comme produit du capital
 
 Lefebvre, puis David Harvey, ont montré que l'**urbanisation est un processus capitaliste** : le capital **construit la ville** comme il construit des usines - pour absorber ses surplus, pour spéculer, pour contrôler.

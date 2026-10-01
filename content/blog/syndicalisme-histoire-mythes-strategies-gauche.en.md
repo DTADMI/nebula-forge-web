@@ -1,5 +1,7 @@
 Unions are the largest democratic institution nobody talks about. They won the end of child labour, the eight-hour day, workplace health and safety, paid holidays. They also excluded Black workers, women and immigrants, defended craft privileges, and were broken by law, violence and globalisation. Both things are true.
 
+Have you ever given up reporting a working condition, telling yourself "it's pointless"? That is exactly the calculation employers hope you make. This note explains why giving up on it has a cost - and why organizing changes it.
+
 This is a committed analysis. It takes a side, that of the socialist left. But it does not ask to be taken on faith: every claim is sourced, every limit is named, every myth is confronted with data.
 
 ## 1. What unions change (the evidence)

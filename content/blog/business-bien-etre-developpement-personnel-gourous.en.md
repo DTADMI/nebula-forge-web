@@ -1,5 +1,7 @@
 The global "wellness" economy weighs **$6.8 trillion** - and aims for **$9.8 trillion** by 2029. Gwyneth Paltrow's Goop sells jade eggs to insert into the vagina to "balance energies"; a doctor reviewed its **161 products**: **90%** are unsupported by any science. And this is not new: it is the contemporary version of the **snake-oil salesman**. This note addresses the wellness and self-help business - and the deep causes that let it thrive. It extends [our note on the three pillars of irrationality](/blog/piliers-irrationalite-humaine-magie-dualisme-simplification) and [our note on depression](/blog/sante-mentale-sens-capitalisme).
 
+Have you ever bought a self-help book, a meditation app, or crystals? You are not naive: you were just tired, and the market was there, with its promise.
+
 ## An old story: snake oil and the Flexner Report
 
 The "snake-oil salesman" is not a metaphor. In the 19th century, the United States teemed with **"patent medicines"** - "elixirs, drops, powders, and pills" of miraculous virtue, often inert, sometimes toxic, sold through heavy advertising. It was one of the first great markets of modern advertising: they sold **hope in a bottle**.

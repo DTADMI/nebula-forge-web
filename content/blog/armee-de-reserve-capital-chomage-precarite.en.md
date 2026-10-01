@@ -1,5 +1,7 @@
 In 2021, in the United States, **4.4 million people** quit their jobs in a single month - a twenty-year record. Why? Because the pandemic had, for a brief moment, **shrunk the reserve army** - and workers, suddenly scarcer, regained power: they could demand, quit, be respected. It is the proof, in action, of the most important concept you may have never heard named: **the industrial reserve army**. This note explains it, completing [our note on class](/blog/classe-ouvriere-precariat-analyse), [alienation](/blog/alienation-travail-sens-marx), and [technology](/blog/technologie-ia-surveillance-capitalisme).
 
+You have an interview tomorrow, and for every ten applications there are forty others behind the door. It is not your resume weakening you: it is the reserve army waiting outside.
+
 ## The concept: Marx, *Capital*, chapter 25
 
 Marx theorized it in 1867: capitalism **needs** a mass of reserve workers - the unemployed, the precarious, the underemployed - ready to accept anything to survive. This "**industrial reserve army**" (or "relative surplus population") takes several forms:

@@ -21,6 +21,8 @@ slug: business-bien-etre-developpement-personnel-gourous
 
 L'économie mondiale du « bien-être » pèse **6 800 milliards de dollars** - et elle vise les **9 800 milliards** d'ici 2029. La marque Goop de Gwyneth Paltrow vend des œufs de jade à insérer dans le vagin pour « équilibrer les énergies » ; un médecin a passé en revue ses **161 produits** : **90 %** ne sont soutenus par aucune science. Et ce n'est pas nouveau : c'est la version contemporaine du **vendeur d'huile de serpent**. Cette note traite du business du bien-être et du développement personnel - et des causes profondes qui le laissent prospérer. Elle prolonge [notre note sur les trois piliers de l'irrationalité](/blog/piliers-irrationalite-humaine-magie-dualisme-simplification) et [notre note sur la dépression](/blog/sante-mentale-sens-capitalisme).
 
+Vous avez déjà acheté un livre de développement personnel, une appli de méditation, ou des cristaux ? Vous n'êtes pas naïf·ve : vous étiez fatigué·e, et le marché était là, avec sa promesse.
+
 ## Une vieille histoire : l'huile de serpent et le rapport Flexner
 
 Le « vendeur d'huile de serpent » n'est pas une métaphore. Au 19e siècle, les États-Unis regorgeaient de **« patent medicines »** - des « élixirs, gouttes, poudres et pilules » aux vertus mirifiques, souvent inertes, parfois toxiques, vendus à grand renfort de publicité. C'était l'un des premiers grands marchés de la publicité moderne : on vendait de l'**espoir en bouteille**.
