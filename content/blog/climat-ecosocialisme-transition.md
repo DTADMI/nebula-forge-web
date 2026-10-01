@@ -21,6 +21,8 @@ La crise climatique est la plus grande démonstration jamais faite de l'échec d
 
 Face à cela, deux fausses routes, et une vraie. Cette note trace la vraie.
 
+Le film *Don't Look Up* a résumé la chose en deux heures : les scientifiques crient, les puissants baissent les yeux, et le public regarde le spectacle. C'est drôle, puis plus du tout. Notre époque n'a pas besoin du film : elle le joue en direct.
+
 ## Le faux débat : croissance verte contre décroissance
 
 On nous propose deux options, toutes deux piégées :

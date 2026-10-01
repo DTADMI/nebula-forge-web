@@ -2,6 +2,8 @@ The climate crisis is the greatest demonstration ever made of the market's failu
 
 Facing this, two false roads, and one true one. This note traces the true one.
 
+The film *Don't Look Up* summed it up in two hours: scientists scream, the powerful look away, and the public watches the show. It is funny, then it is not funny at all. Our era does not need the film: it is performing it live.
+
 ## The false debate: green growth versus degrowth
 
 We are offered two options, both trapped:

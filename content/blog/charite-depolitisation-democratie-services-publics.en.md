@@ -4,6 +4,10 @@ Not with the volunteers who give their time. Not with the people who give 20$/mo
 
 The problem is **systemic**.
 
+How many times have you dropped a $2 coin into a checkout counter tin, less out of conviction than to avoid looking stingy? That is not a criticism. It is exactly the problem.
+
+We have had the song *Do They Know It's Christmas?* since 1984: stars gather for Africa without ever asking why Africa needs them. Forty years later, the song still plays - and so does the poverty.
+
 The problem is that charity - as an INSTITUTION - has become the main tool for depoliticizing inequality in our societies. It lets governments disengage. It lets billionaires brand themselves as benefactors. It lets corporations do branding on the poverty they help create.
 
 And it makes us - citizens - believe that poverty is a matter of GENEROSITY rather than JUSTICE.

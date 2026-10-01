@@ -26,6 +26,10 @@ Pas avec les bénévoles qui donnent leur temps. Pas avec les gens qui donnent 2
 
 Le problème est **systémique**.
 
+Combien de fois avez-vous mis un 2 $ dans une tirelire à la caisse, moins par conviction que pour ne pas passer pour un radin ? Ce n'est pas une critique. C'est exactement le problème.
+
+On a la chanson *Do They Know It's Christmas?* depuis 1984 : des stars se réunissent pour l'Afrique sans jamais demander pourquoi l'Afrique a besoin d'elles. Quarante ans plus tard, la chanson tourne encore - la pauvreté aussi.
+
 Le problème, c'est que la charité - en tant qu'INSTITUTION - est devenue le principal outil de dépolitisation des inégalités dans nos sociétés. Elle permet aux gouvernements de se désengager. Elle permet aux milliardaires de se donner une image de bienfaiteurs. Elle permet aux corporations de faire du branding sur la pauvreté qu'elles contribuent à créer.
 
 Et elle nous fait croire - à nous, citoyens - que la pauvreté est une question de GÉNÉROSITÉ plutôt qu'une question de JUSTICE.
