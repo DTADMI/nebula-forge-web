@@ -2,6 +2,8 @@ On October 5, 2026, Quebec votes. The debates will talk about taxes, hospitals a
 
 This note does not claim neutrality. It is ecological, anti-colonial and unapologetic. But every figure is sourced, dated and verifiable - and we will also say what disturbs our own preferences.
 
+Whether or not you are Indigenous, whether or not you vote, what is decided on October 5 will not leave you intact: the climate of your children, and respect for treaties signed before you were born.
+
 ## The facts, before the slogans
 
 Let us start with what depends on no platform: the real state of Quebec.

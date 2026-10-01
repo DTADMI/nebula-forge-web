@@ -23,6 +23,8 @@ Valérie Plante ne se représentait pas. Son parti, Projet Montréal, porté par
 
 Ce texte est une analyse engagée, qui assume un point de vue de gauche. Mais chaque engagement est sourcé, et notre simulateur vous permet de rejouer ce scrutin avec votre propre situation.
 
+Cinq partis, deux crises jumelles, et une campagne qui a surtout parlé d'elle-même. Le grand gagnant de la soirée s'appelle l'abstention - et personne ne l'a encore remercié.
+
 ## 1. Le décor : cinq partis, deux crises jumelles
 
 Le sondage Léger de la campagne était clair : les deux enjeux qui préoccupaient le plus les Montréalais étaient le **logement** (n° 1) et l'**itinérance** (n° 2), devant la taxation, la circulation, le transport collectif et la criminalité. Cinq formations y répondaient de cinq façons :

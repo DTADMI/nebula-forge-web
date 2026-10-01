@@ -2,6 +2,8 @@ Valerie Plante did not run again. Her party, Projet Montreal, led by Luc Rabouin
 
 This is an engaged analysis, taking a left point of view. But every commitment is sourced, and our simulator lets you replay this vote with your own situation.
 
+Five parties, two twin crises, and a campaign that mostly talked about itself. The big winner of the night is called abstention - and nobody has thanked it yet.
+
 ## 1. The landscape: five parties, two twin crises
 
 The campaign's Leger poll was clear: the two issues that worried Montrealers most were **housing** (#1) and **homelessness** (#2), ahead of taxation, traffic, transit and crime. Five parties answered in five ways:

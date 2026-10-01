@@ -1,5 +1,7 @@
 The Colorado River feeds **40 million people**, seven US states, and Mexico. But its sharing rests on an agreement signed in **1922** - the "Law of the River" - based on **false flow measurements**, which over-allocated the water. A century later, seven states cannot **agree**, and the federal government must impose cuts. The root cause? The river is **carved up** among political borders that have **no relation** to its reality. This note addresses the **illogical carving of territory**, and the alternative: **eco-regions** and **watersheds**.
 
+Look at a map of your administrations: your municipality, your county, your province, your country. Now look at a map of your watershed. They don't match - and that is exactly the problem. Our borders look like a game of *Risk* played by people who have never seen the river.
+
 ## The problem: borders that don't follow rivers
 
 Our borders - states, regions, municipalities - were drawn by **wars, colonial treaties, historical accidents**. Few follow **rivers, watersheds, ecosystems**. The result: a single river, a single forest, a single aquifer are **carved up** among dozens of jurisdictions that do not coordinate.

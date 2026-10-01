@@ -24,6 +24,8 @@ Il y a un chiffre qui résume tout le 2 novembre 2025, et ce n'est pas le 43,4 %
 
 Ce texte est une analyse engagée, qui assume un point de vue de gauche. Chaque chiffre est sourcé, et [chaque lien mène à la source](/blog/elections-municipales-montreal-2025-programmes) - vous pouvez tout vérifier.
 
+C'est comme un film dont on aime l'affiche et que personne ne va voir : le parti était apprécié, l'affiche n'a pas vendu le billet. Six Montréalais sur dix ne sont pas allés voter. Ce n'est pas de l'apathie, c'est une réponse - et ce texte la prend au sérieux.
+
 ## 1. Ce que les chiffres disent, exactement
 
 La participation d'abord, parce qu'elle conditionne tout le reste : **37,07 %**. Sur 1 135 883 personnes inscrites, 421 115 se sont déplacées. Autrement dit, la nouvelle mairesse de Montréal a été élue avec les voix de **moins de 16 % des personnes inscrites**. Ce n'est pas un reproche fait à Soraya Martinez Ferrada : c'est le portrait d'une démocratie municipale où **six Montréalais sur dix ne votent pas**.

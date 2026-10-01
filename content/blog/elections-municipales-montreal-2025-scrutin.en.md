@@ -2,6 +2,8 @@ There is one number that sums up November 2, 2025, and it is not the 43.4%. It i
 
 This is an engaged analysis that takes a left position. Every figure is sourced, and [every link leads to the source](/blog/elections-municipales-montreal-2025-programmes) - you can check all of it.
 
+It is like a film whose poster everyone likes and that nobody goes to see: the party was liked, the poster did not sell the ticket. Six Montrealers in ten did not vote. That is not apathy, it is an answer - and this text takes it seriously.
+
 ## 1. What the numbers actually say
 
 Turnout first, because it conditions everything else: **37.07%**. Out of 1,135,883 registered electors, 421,115 showed up. In other words, the new mayor of Montreal was elected with the votes of **fewer than 16% of registered electors**. This is not a reproach aimed at Soraya Martinez Ferrada; it is the portrait of a municipal democracy where **six Montrealers in ten do not vote**.
