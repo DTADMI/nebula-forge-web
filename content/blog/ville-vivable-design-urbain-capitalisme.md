@@ -20,6 +20,8 @@ slug: ville-vivable-design-urbain-capitalisme
 ## Le test du visiteur
 Imaginez atterrir dans une ville inconnue avec un enfant de 7 ans. Pouvez-vous: rejoindre votre hébergement en transport en commun, trouver de quoi manger localement, laisser l'enfant jouer dehors sans danger, vous déplacer à vélo ou à pied, trouver un parc gratuit où vous asseoir sans consommer? Si oui - ville bien conçue. Ce test mesure la qualité de la civilisation, pas le potentiel touristique.
 
+Une ville où un enfant de 7 ans ne peut aller nulle part seul n'est pas une ville : c'est un stationnement avec des condos.
+
 ## Ce qu'on nous dit
 Les villes évoluent naturellement. Le marché s'équilibre. Le design urbain, c'est une question de goût, pas de politique.
 

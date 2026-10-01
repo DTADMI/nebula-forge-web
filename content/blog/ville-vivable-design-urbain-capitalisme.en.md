@@ -5,6 +5,8 @@
 ## The Visitor Test
 Land in an unknown city with a 7-year-old. Can you: reach your lodging by transit, find local food, let the child play safely outside, bike or walk to explore, find a free park to sit without consuming? If yes - you're in a well-designed city. This isn't tourism. It measures civilization quality.
 
+A city where a 7-year-old cannot go anywhere alone is not a city: it is a parking lot with condos.
+
 ## What They Say
 Cities evolve naturally. The market balances itself. Urban design is a matter of taste, not politics.
 

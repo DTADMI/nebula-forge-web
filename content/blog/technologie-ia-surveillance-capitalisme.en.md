@@ -2,6 +2,8 @@ Every click, every search, every geolocated step is **recorded, sold, monetized*
 
 This note dissects the machine, and what it does to our lives, our minds, our jobs.
 
+Have you ever talked about a product near your phone, then seen an ad for it? That was not magic. In *The Truman Show*, Truman lives in a set he does not know is watching him; we do not even have the set, we have the feed.
+
 ## Surveillance capitalism
 
 Zuboff sums it up: surveillance capitalism **"claims human experience as free raw material"**. Our behaviours, predicted and shaped, are sold to advertisers. It is not an "exchange" (our data for services): it is **unilateral extraction**, without real consent.

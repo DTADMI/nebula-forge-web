@@ -1,5 +1,7 @@
 In Singapore, the State owns **90% of the land** - and leases it for 99 years. In Vienna, a public land bank buys land to take it out of speculation. And around the world, **community land trusts** (CLTs) separate the **land** (collective) from the **building** (private). This is the principle of **land nationalization**: the land stays everyone's, even if the house is yours. This note explains it, completing [our note on the commons](/blog/enclosure-communs-vol-revente-legislation) and [our note on the housing bank](/blog/banque-publique-logement-social-financement).
 
+You can own a house: someone built it. But nobody made the land. Yet there are people collecting rent for something they never produced - which is absurd: it is the real-estate version of selling air.
+
 ## The principle: separate the land from the building
 
 The idea is simple, and it is old: **land belongs to no one, or it belongs to everyone.** What is yours is the **building** - the house you built or bought. But the **soil** it sits on is a **common**: it was not "produced" by anyone, and its value comes not from its owner, but from the **community** (location, infrastructure, services, the neighbourhood).

@@ -2,6 +2,8 @@ Municipal elections are the ones that touch your daily life the most - the clear
 
 This is an engaged analysis, taking a left point of view. But every commitment is sourced, and our simulator lets you replay this vote with your own situation.
 
+Municipal politics gets a bad rap - too local to be noble, too serious for *Parks and Recreation*. Yet it is where we decide whether your child crosses the street safely, and whether your rent stays payable.
+
 ## 1. Three visions, three Montreals
 
 - **Projet Montreal (Valerie Plante)**: continuity of the outgoing mayor - 60,000 affordable homes, the 15-minute city, the Express Bike Network (REV), and tax hikes capped at inflation.

@@ -5,6 +5,8 @@
 ## Hook
 64% of Americans think social media has a negative effect on their country (Pew, 2024). Political polarization threatens democratic institutions. Nature Communications Psychology (2025) confirmed: polarization correlates with cognitive distortions - the same psychological mechanisms as depression and anxiety. Binary, absolutist, black-and-white thinking. You're with us or against us. Every complex problem reduced to two options. All nuance is betrayal.
 
+The real world is not *Star Wars*: there are not two camps, there are people paying rent. Reducing that to a bit - zero or one - is exactly what informational capitalism loves: a bit sells better than a sentence with nuance.
+
 Who benefits? Capitalism. Because a population that thinks in binary cannot imagine systemic alternatives.
 
 ## Myth 1: Polarization Is Natural

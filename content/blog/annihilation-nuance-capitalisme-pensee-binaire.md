@@ -23,6 +23,8 @@ slug: annihilation-nuance-capitalisme-pensee-binaire
 
 Pensée binaire, absolutiste, noir ou blanc. Tu es avec nous ou contre nous. Tout problème complexe est réduit à deux options. Toute nuance est une trahison.
 
+Le monde réel n'est pas *Star Wars* : il n'y a pas deux camps, il y a des gens qui paient le loyer. Réduire cela à un bit - zéro ou un - est exactement ce que le capitalisme informationnel adore : un bit se vend mieux qu'une phrase qui nuance.
+
 Qui profite de cette destruction de la pensée dialectique? Le capitalisme. Parce qu'une population qui pense en noir ou blanc est une population qui ne peut pas imaginer une alternative systémique.
 
 ## Mythe 1 : La polarisation, c'est naturel

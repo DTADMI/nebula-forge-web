@@ -19,6 +19,8 @@ Chaque clic, chaque recherche, chaque pas géolocalisé est **enregistré, vendu
 
 Cette note décortique la machine, et ce qu'elle fait à nos vies, à nos esprits, à nos emplois.
 
+Vous avez déjà parlé d'un produit devant votre téléphone, puis vu une publicité pour ce produit ? Ce n'était pas de la magie. Dans *The Truman Show*, Truman vit dans un décor dont il ignore qu'il est observé ; nous n'avons même pas le décor, nous avons le fil.
+
 ## Le capitalisme de surveillance
 
 Zuboff le résume ainsi : le capitalisme de surveillance **« revendique l'expérience humaine comme matière première gratuite »**. Nos comportements, prédits et façonnés, sont vendus à des annonceurs. Ce n'est pas un « échange » (nos données contre des services) : c'est une **extraction unilatérale**, sans consentement réel.

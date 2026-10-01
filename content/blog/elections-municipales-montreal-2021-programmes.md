@@ -21,6 +21,8 @@ Les élections municipales sont celles qui touchent le plus votre quotidien - la
 
 Ce texte est une analyse engagée, qui assume un point de vue de gauche. Mais chaque engagement est sourcé, et notre simulateur vous permet de rejouer ce scrutin avec votre propre situation.
 
+La politique municipale a mauvaise presse - trop locale pour être noble, trop sérieuse pour *Parks and Recreation*. Pourtant, c'est là que se décide si votre enfant traverse la rue en sécurité, et si votre loyer reste payable.
+
 ## 1. Trois visions, trois Montréal
 
 - **Projet Montréal (Valérie Plante)** : la continuité de la mairesse sortante - 60 000 logements abordables, la ville de 15 minutes, le Réseau Express Vélo (REV), et des hausses de taxes limitées à l'inflation.
