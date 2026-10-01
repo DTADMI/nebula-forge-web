@@ -1,5 +1,7 @@
 In France, **83% of the population** holds a Livret A - that small savings account everyone has. And that Livret A alone funds **over 70% of the country's social housing**, through a public institution created in **1816**: the Caisse des Dépôts. There, in one sentence, is what a **public housing bank** is. This note explains it, completing [our note on housing](/blog/mythes-logement-abordable-montreal) and [our note on finance](/blog/finance-dette-monnaie-systeme-financier).
 
+You may hold a Livret A without knowing it houses people. If you are French, your small savings already fund 70% of social housing. The question is not to invent a system: it already exists; it is to bring it here.
+
 ## The problem: social housing has no financing
 
 Social housing is a **blind spot of the market**. Private banks don't like financing it: it doesn't yield enough (capped rents), and it yields too slowly (decades to repay). Result: social housing is **underfunded**, and the housing crisis drags on, while the market builds to sell, not to house.

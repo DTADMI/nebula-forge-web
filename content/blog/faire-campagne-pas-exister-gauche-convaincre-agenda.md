@@ -28,6 +28,8 @@ Et « exister », en politique, a un sens très précis : être là où on nous 
 
 Cette note ne revient pas sur la technique du terrain - nous l'avons traitée dans [notre note sur la bataille des non-votants](/blog/bataille-non-votants-gauche-campagne-terrain). Elle s'attaque à une confusion plus profonde, et plus coûteuse : celle entre **occuper l'espace** et **gagner du terrain**. Une gauche qui existe défend ses acquis auprès des siens. Une gauche qui fait campagne va chercher celles et ceux qui ne sont pas encore d'accord, et celles et ceux qui ne votent plus.
 
+C'est le pari de *Moneyball* : gagner en allant chercher ce que les autres considèrent comme sans valeur. Les non-votants sont l'électorat sous-évalué de la décennie - et le seul marché politique qui ne coûte rien à conquérir.
+
 ## Exister n'est pas faire campagne
 
 Le propre d'une campagne, c'est **d'essayer de convaincre des gens qui ne partagent pas encore nos idées**. Compter sur sa base, ce n'est pas une campagne : c'est une tournée d'adieux.

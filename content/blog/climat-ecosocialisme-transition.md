@@ -21,6 +21,8 @@ La crise climatique est la plus grande démonstration jamais faite de l'échec d
 
 Face à cela, deux fausses routes, et une vraie. Cette note trace la vraie.
 
+Vous avez vécu une canicule, puis vu une COP s'achever sur un communiqué. Vous savez déjà, au fond, que le problème n'est pas le climat : c'est qui décide.
+
 Le film *Don't Look Up* a résumé la chose en deux heures : les scientifiques crient, les puissants baissent les yeux, et le public regarde le spectacle. C'est drôle, puis plus du tout. Notre époque n'a pas besoin du film : elle le joue en direct.
 
 ## Le faux débat : croissance verte contre décroissance

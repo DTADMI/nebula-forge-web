@@ -26,6 +26,8 @@ Ces trois affaires relèvent d'une même famille : les **fausses solutions**. De
 
 Les fausses solutions, c'est le Magicien d'Oz : une grosse tête verte qui menace, un rideau, et derrière, un homme qui tire des ficelles. Le mot « méga-bassine » lui-même est un tour de passe-passe : on appelle « réserve de substitution » un bassin qu'on pompe dans la nappe, comme on appelle un licenciement une « restructuration ». Tirez le rideau.
 
+Vous avez déjà coché une case « compensation carbone » en achetant un billet d'avion ? Vous venez de financer une fausse solution - et ce n'est pas votre faute, c'est celle d'un système qui a besoin que vous vous sentiez quitte.
+
 ## Le schéma commun : la « solution » qui garde le problème
 
 Toutes les fausses solutions suivent le même patron, en quatre temps :

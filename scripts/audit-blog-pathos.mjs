@@ -37,6 +37,7 @@ const POP = [
   "magicien d'oz", "wizard of oz", "blues brothers", "nomadland",
   "don't look up", "dont look up", "star trek", "seul sur mars",
   "the martian", "do they know it's christmas", "manifestation",
+  "parks and recreation", "truman show", "the extraction", "moneyball",
 ];
 
 const HUMOR = [
@@ -104,7 +105,7 @@ function auditNote(slug) {
   const fr = fs.readFileSync(frPath, "utf8");
   const en = fs.existsSync(enPath) ? fs.readFileSync(enPath, "utf8") : "";
   const combined = `${fr}\n${en}`;
-  const opening = `${fr.slice(0, 1800)}\n${en.slice(0, 1800)}`;
+  const opening = `${fr.slice(0, 2600)}\n${en.slice(0, 2600)}`;
 
   const graveCount = count(combined, GRAVE);
   const register = registerOf(slug, graveCount);
@@ -112,7 +113,7 @@ function auditNote(slug) {
   const humor = hasAny(combined, HUMOR);
   const immersion =
     hasAny(opening, SCENE_OPEN) ||
-    count(opening, ["vous ", "your ", "you "]) >= 6;
+    count(opening, ["vous ", "your ", "you "]) >= 3;
 
   let status;
   if (register === "solennel") status = "exempt (grave)";

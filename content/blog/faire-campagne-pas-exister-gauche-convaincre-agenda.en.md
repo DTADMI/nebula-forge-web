@@ -27,6 +27,8 @@ And "existing", in politics, means something very precise: being where you are a
 
 This note is not about door-knocking technique - we covered that in [our note on the battle of the non-voters](/blog/bataille-non-votants-gauche-campagne-terrain). It targets a deeper and more costly confusion: the one between **occupying space** and **gaining ground**. A left that exists defends what it has to its own people. A left that campaigns goes after those who do not yet agree, and those who no longer vote.
 
+This is the *Moneyball* bet: win by going after what others consider worthless. Non-voters are the undervalued electorate of the decade - and the only political market that costs nothing to win.
+
 ## Existing is not campaigning
 
 The whole point of a campaign is to **try to persuade people who do not yet share our ideas**. Counting on your base is not a campaign: it is a farewell tour.

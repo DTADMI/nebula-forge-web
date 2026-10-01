@@ -21,6 +21,8 @@ slug: banque-publique-logement-social-financement
 
 En France, **83 % de la population** détient un Livret A - ce petit compte d'épargne que tout le monde a. Et ce Livret A finance, à lui seul, **plus de 70 % du logement social** du pays, via une institution publique créée en **1816** : la Caisse des Dépôts. Voilà, en une phrase, ce qu'est une **banque publique du logement**. Cette note l'explique, en complément de [notre note sur le logement](/blog/mythes-logement-abordable-montreal) et [notre note sur la finance](/blog/finance-dette-monnaie-systeme-financier).
 
+Vous avez peut-être un Livret A sans savoir qu'il loge des gens. Si vous êtes français·e, votre petite épargne finance déjà 70 % du logement social. La question n'est pas d'inventer un système : il existe déjà ; il s'agit de le faire ici.
+
 ## Le problème : le logement social n'a pas de financement
 
 Le logement social est un **angle mort du marché**. Les banques privées n'aiment pas le financer : il ne rapporte pas assez (loyers plafonnés), et il rapporte trop lentement (il faut des décennies pour rembourser). Résultat : le logement social est **sous-financé**, et la crise du logement s'éternise, pendant que le marché construit pour vendre, pas pour loger.
