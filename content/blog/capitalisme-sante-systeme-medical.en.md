@@ -68,7 +68,7 @@ In the United States - the most privatized healthcare system in the developed wo
 
 **Concretely:** for every dollar spent on healthcare in the US, 34 cents go to private bureaucracy. The American healthcare system employs more people to **deny care** than to **provide it**.
 
-And the result? The US spends **2.5 times more per capita** than the OECD average (2,555 vs ~,000), for a life expectancy of **78.4 years** - **2.7 years BELOW the OECD average** (OECD Health at a Glance 2025). Avoidable mortality is 217 per 100,000 in the US versus 145 OECD average.
+And the result? The US spends **2.5 times more per capita** than the OECD average ($12,555 vs ~$5,000), for a life expectancy of **78.4 years** - **2.7 years BELOW the OECD average** (OECD Health at a Glance 2025). Avoidable mortality is 217 per 100,000 in the US versus 145 OECD average.
 
 > **The healthcare "market" is the only market in the world where the more you spend, the less you get. It's a Death Star: astronomical cost, disappointing results, and a massive bureaucracy to justify its existence.**
 
@@ -90,7 +90,7 @@ Introducing a parallel private system **does not reduce wait times in the public
 
 **The private sector doesn't add resources to the system. It plugs in as a parasite on the public system's labor pool.**
 
-Documented outcome in Quebec: doctors move to private practice, charge 00 per visit (not covered by RAMQ), and meanwhile their former public patients wait *even longer* because there are *even fewer doctors* available. In 2024, a record number of Quebec doctors abandoned the public system for private practice (Montreal Gazette, 2024).
+Documented outcome in Quebec: doctors move to private practice, charge $200 per visit (not covered by RAMQ), and meanwhile their former public patients wait *even longer* because there are *even fewer doctors* available. In 2024, a record number of Quebec doctors abandoned the public system for private practice (Montreal Gazette, 2024).
 
 Supreme irony: the Quebec government's proposal to shift patients waiting >1 year to for-profit private clinics came with the explicit admission that **it would cost taxpayers MORE** (Montreal Gazette, 2024). Privatize the profits, socialize the costs - the butter, the butter's money, and the butter-maker's daughter.
 
@@ -108,7 +108,7 @@ Supreme irony: the Quebec government's proposal to shift patients waiting >1 yea
 
 **Canada spends less on healthcare than almost every comparable country.** In 2023, total health spending was **12.2% of GDP** - below France (12.4%), Germany (12.9%), the Netherlands (11.2%)... and far below the US (17.3%). (OECD, 2024)
 
-And Quebec specifically: the 2024-2025 health budget is **~0B**, about **38% of the provincial budget**. Is that a lot? Yes. But it's also the price of a healthy population.
+And Quebec specifically: the 2024-2025 health budget is **~$60B**, about **38% of the provincial budget**. Is that a lot? Yes. But it's also the price of a healthy population.
 
 The question isn't "can we afford it?" - it's **"where does the money go?"** Currently, a growing share goes to private staffing agencies renting nurses to public hospitals at **00/hour** (3-4x the normal wage), to private clinics billing RAMQ for simple surgeries, and to consulting firms (McKinsey, Deloitte) paid to "optimize" the system. **We privatize delivery while keeping public funding - the worst possible combination.**
 
@@ -182,15 +182,15 @@ In Quebec, the same mechanism exists: medical school admission quotas set by the
 
 Ah yes, "medical tourism" as an argument. Speaking of tourism: **Americans go to Cuba for healthcare.** Yes, Cuba.
 
-Cuba spends **58 per capita** on health - **1/15th of the US budget** - and achieves comparable or better results on basic health indicators (life expectancy, infant mortality, vaccination coverage). Not because of superior technology - because the Cuban system invests massively in **primary care and prevention**, with one family doctor per neighborhood who *knows* their patients.
+Cuba spends **$558 per capita** on health - **1/15th of the US budget** - and achieves comparable or better results on basic health indicators (life expectancy, infant mortality, vaccination coverage). Not because of superior technology - because the Cuban system invests massively in **primary care and prevention**, with one family doctor per neighborhood who *knows* their patients.
 
-And the real medical tourists? They don't go to the US for the *system*. They go to Mayo Clinic, Cleveland, Johns Hopkins - **islands of excellence in an ocean of administrative mediocrity.** The Saudi medical tourist paying 00,000 for cardiac surgery doesn't offset the 500,000 Americans who go bankrupt each year from medical bills.
+And the real medical tourists? They don't go to the US for the *system*. They go to Mayo Clinic, Cleveland, Johns Hopkins - **islands of excellence in an ocean of administrative mediocrity.** The Saudi medical tourist paying $500,000 for cardiac surgery doesn't offset the 500,000 Americans who go bankrupt each year from medical bills.
 
 US costs are inflated by:
 - Administration (34.2% as we saw)
 - Middlemen: insurers, PBMs (Pharmacy Benefit Managers) negotiating drug prices for insurers while taking a cut - the FTC sued them in September 2024 for *artificially inflating insulin prices* to maximize their profits
 - Pharma marketing: US labs spend more on advertising than R&D
-- Pricing: insulin that costs 0 to produce sells for 00 in the US. Same drug. Same factory. Elsewhere, it's capped.
+- Pricing: insulin that costs $10 to produce sells for $300 in the US. Same drug. Same factory. Elsewhere, it's capped.
 
 > **The US healthcare system isn't expensive because it's good. It's expensive because there's an army of parasites between you and your doctor, and each one takes a commission. It's the most expensive private bureaucracy in human history.**
 
@@ -257,7 +257,7 @@ Approximately **25% of healthcare workers in Canada** are foreign-born - nurses,
 Canada spends less than the OECD average on healthcare as a percentage of GDP (12.2% vs 12.9%) - but the real anomaly is *distribution*: hospitals and specialists are well-funded, but primary care, prevention, mental health, and home support are starved. It's the "rescue people after they fall, never catch them before" model.
 
 ### 2. The Financialization of Care
-Since the 1990s, private clinic chains, investment funds, and healthcare REITs have entered Canada's health system like a market. Private surgical clinics bill RAMQ while paying dividends to shareholders. Staffing agencies rent nurses to public hospitals at 00/hour - while the same hospital pays them 5/hour in-house. The difference? It leaves the public system and goes to shareholders.
+Since the 1990s, private clinic chains, investment funds, and healthcare REITs have entered Canada's health system like a market. Private surgical clinics bill RAMQ while paying dividends to shareholders. Staffing agencies rent nurses to public hospitals at $200/hour - while the same hospital pays them $45/hour in-house. The difference? It leaves the public system and goes to shareholders.
 
 ### 3. The Numerus Clausus and Training Caps
 As explained, France capped medical training for 50 years, and Quebec imitated it in other forms. We trained "just enough" doctors to create permanent scarcity - which became an argument for privatizing.
@@ -286,11 +286,11 @@ The most immediate level. The most brutal. And the most widely documented.
 
 In Canada, nearly **1 in 4 people** (22%) reported in 2024 splitting pills, skipping doses, or abandoning a prescription **due to cost** (Léger poll for the Heart and Stroke Foundation, 2024). A split heart pill is a preventable stroke. An unfinished antibiotic is bacterial resistance. A prescription never filled is a death deferred.
 
-In the United States, the absurdity reaches dystopian proportions: **100 million Americans** carry medical debt - **20 billion** in total. 14 million owe more than ,000. 3 million owe more than 0,000 (KFF, 2024).
+In the United States, the absurdity reaches dystopian proportions: **100 million Americans** carry medical debt - **$220 billion** in total. 14 million owe more than $1,000. 3 million owe more than $10,000 (KFF, 2024).
 
 Medical bills remain the **leading cause of personal bankruptcy** in the US. And for those who don't go bankrupt, the solution is **GoFundMe** - over 200,000 medical crowdfunding campaigns per year. People begging for chemo on the internet.
 
-> **Imagine a society where your survival depends on your ability to write a sob story compelling enough to convince strangers to send you . This isn't dystopia. It's America in 2026.**
+> **Imagine a society where your survival depends on your ability to write a sob story compelling enough to convince strangers to send you $5. This isn't dystopia. It's America in 2026.**
 
 And Canada isn't far behind: about **20% of Canadians** lack adequate coverage for prescription drugs. We don't (yet) go bankrupt from surgery - but we skip insulin doses. Which amounts to the same thing, just slower.
 
@@ -298,7 +298,7 @@ And Canada isn't far behind: about **20% of Canadians** lack adequate coverage f
 
 ### Loop 2: Medium Term - Avoiding Care, Worsening Disease
 
-If a doctor's visit costs 00, you don't go. If taking unpaid time off for an appointment costs half a day's wages, you don't go. If the waitlist is 28 weeks, you give up.
+If a doctor's visit costs $200, you don't go. If taking unpaid time off for an appointment costs half a day's wages, you don't go. If the waitlist is 28 weeks, you give up.
 
 Medium-term consequences are **exponential**:
 
@@ -306,7 +306,7 @@ Medium-term consequences are **exponential**:
 - Undiagnosed hypertension → stroke at 55 → permanent disability → job loss → homelessness.
 - A cancer detected late because you had no family doctor → metastasis → harsh chemotherapy → 5-year survival cut by a third.
 
-**Every dollar not spent on prevention costs 10 dollars in curative care.** And the capitalist system loves this - because curative care is where the margins are. Prevention is free. Heart surgery is 0,000.
+**Every dollar not spent on prevention costs 10 dollars in curative care.** And the capitalist system loves this - because curative care is where the margins are. Prevention is free. Heart surgery is $50,000.
 
 > **The system isn't inefficient. It's perfectly optimized - to extract maximum profit from every unprevented disease.**
 
@@ -321,7 +321,7 @@ In the US, **~55% of the population** is covered by employer-linked health insur
 
 Canada doesn't have this problem for basic care (thank you, Tommy Douglas), but it does **for medications, dental, physiotherapy, mental health.** Your workplace plan covers your antidepressants? Change jobs and you face a 90-day waiting period. Meanwhile, abrupt antidepressant withdrawal can cause suicidal ideation.
 
-**Healthcare tied to employment is a mechanism of social control.** You can't quit a toxic job because your asthmatic child needs their inhaler. You can't start your own business because you need the drug plan. You can't retire because your dental crowns cost ,000.
+**Healthcare tied to employment is a mechanism of social control.** You can't quit a toxic job because your asthmatic child needs their inhaler. You can't start your own business because you need the drug plan. You can't retire because your dental crowns cost $5,000.
 
 > **This is capitalism in its purest form: I give you what you need to survive, and in exchange, you do what I say. Feudalism had chains. Capitalism has group health insurance.**
 
@@ -333,11 +333,11 @@ Here's how the private sector "innovates" in healthcare:
 
 **Step 1: Create the problem.** The food industry (sugar, processed foods, child-targeted marketing) manufactures an obesity and type 2 diabetes epidemic. In the US, **42% of adults** are obese. Not from lack of willpower - because corn syrup is subsidized and cheaper than fresh vegetables.
 
-**Step 2: Sell the solution at extortionate prices.** Novo Nordisk and Eli Lilly sell Ozempic and Wegovy for **00 to ,400 per month.** Estimated production cost: ** per month** (BMJ study, 2024). Markup: several thousand percent.
+**Step 2: Sell the solution at extortionate prices.** Novo Nordisk and Eli Lilly sell Ozempic and Wegovy for **$900 to $1,400 per month.** Estimated production cost: **$5 per month** (BMJ study, 2024). Markup: several thousand percent.
 
-**Step 3: Patent to block competition.** Pharmaceutical patents last 20 years. During that time, no generics. The drug that costs  to produce is sold at 100x-200x. When the patent expires? Tweak an inert molecule and re-patent for another 20 years.
+**Step 3: Patent to block competition.** Pharmaceutical patents last 20 years. During that time, no generics. The drug that costs $5 to produce is sold at 100x-200x. When the patent expires? Tweak an inert molecule and re-patent for another 20 years.
 
-**Step 4: Buy the regulators.** In the US, the pharmaceutical industry spends **~00 million/year** on federal lobbying - more than any other sector (OpenSecrets, 2024). Result: Medicare couldn't negotiate drug prices (until the limited 2022 reform). Insulin, invented in 1921 by Canadian researchers who sold the patent for  so everyone could afford it, now sells for 00 a vial.
+**Step 4: Buy the regulators.** In the US, the pharmaceutical industry spends **~$300 million/year** on federal lobbying - more than any other sector (OpenSecrets, 2024). Result: Medicare couldn't negotiate drug prices (until the limited 2022 reform). Insulin, invented in 1921 by Canadian researchers who sold the patent for $1 so everyone could afford it, now sells for $300 a vial.
 
 **Step 5: When people die anyway, blame them.** "It's a patient compliance issue." "People don't take their meds." "Obesity is a lifestyle choice."
 
@@ -351,7 +351,7 @@ This is the most insidious strategy because it's invisible: the State keeps payi
 
 Concrete examples:
 
-- **Nurse staffing agencies:** a nurse earns 5/hr at the public hospital. The private agency bills 00/hr to that same hospital. The nurse gets 0/hr through the agency. The agency pockets 40/hr. The hospital, unable to refuse (shortage), pays 4x the normal price.
+- **Nurse staffing agencies:** a nurse earns $45/hr at the public hospital. The private agency bills $200/hr to that same hospital. The nurse gets $60/hr through the agency. The agency pockets $140/hr. The hospital, unable to refuse (shortage), pays 4x the normal price.
 - **Public-Private Partnerships (P3s) for hospitals:** private consortiums build and maintain public hospitals under 30-year contracts. Documented outcome in Quebec (CHUM, CHU Sainte-Justine): **cost overruns of 50-100%**, annual payments inflating operating budgets for decades.
 - **Private surgical clinics:** they take the simple, profitable procedures (cataracts, knees, hips) and leave complex, unprofitable cases to the public system.
 
@@ -364,7 +364,7 @@ Concrete examples:
 
 Capitalist healthcare is a **ghost train**. They scare you (potential heart attack), they sell you tickets for every car (consultation, tests, prescription, surgery, lifelong medication), and at the exit, you're either cured (bad customer), chronically ill (loyal customer), or dead (no longer a customer - but others are waiting in line).
 
-The "sweet spot" is **stable chronic illness.** Well-managed diabetes, controlled hypertension, depression kept afloat. Sick enough to consume care for life, but not sick enough to die and stop paying. Each chronic patient is a **monthly subscription** of 00 to ,000 in medications, forever.
+The "sweet spot" is **stable chronic illness.** Well-managed diabetes, controlled hypertension, depression kept afloat. Sick enough to consume care for life, but not sick enough to die and stop paying. Each chronic patient is a **monthly subscription** of $500 to $2,000 in medications, forever.
 
 > **In a capitalist system, your complete recovery is lost revenue. Your premature death is a lost customer. Your stable chronic illness is the perfect product.**
 
@@ -410,7 +410,7 @@ These mechanisms map directly onto our existing simulators:
 Double family medicine and nursing slots in 10 years. Medical admissions from 3,000 to 6,000/year by 2035. Free tuition in exchange for 5 years public service. 5-year public service obligation before private practice (Quebec College of Physicians' own recommendation).
 
 ### 2. Eliminate Parasitic Intermediaries
-Ban for-profit private staffing agencies - hire directly at 0/hour instead of 00/hour. Create a public drug procurement agency (bulk purchasing = 40-60% lower prices). Ban direct-to-consumer pharma advertising.
+Ban for-profit private staffing agencies - hire directly at $60/hour instead of $200/hour. Create a public drug procurement agency (bulk purchasing = 40-60% lower prices). Ban direct-to-consumer pharma advertising.
 
 ### 3. Massive Redeployment to Primary Care and Prevention
 1,000 new family physicians assigned to reinforced CLSCs with social workers, nutritionists, psychologists. Autonomous nurse practitioners in every neighborhood. Mobile screening clinics for disadvantaged districts. Mixed teams: 1 doctor + 3 nurses + 1 nutritionist + 1 social worker + 1 pharmacist per 5,000 residents.

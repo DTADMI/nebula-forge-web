@@ -44,6 +44,16 @@ function sourceFooter(text) {
   return match?.[1]?.trim() ?? "";
 }
 
+// Content defects that must never ship: unfinished placeholders and values
+// corrupted by a stripped currency sign (incident 2026-09-29: a `$`-stripping
+// pipeline turned "$220 billion" into "20 billion" and "$50,000" into "0,000"
+// in the English version of one note).
+const PLACEHOLDER = /(\[hook|\(to complete|\(à compléter|to be completed|\bTODO\b|\bTBD\b|lorem ipsum)/iu;
+// A space before a comma-group ("than ,000") or a value starting with 0,000 is
+// the signature of a stripped currency sign; English thousands use a digit
+// before the comma, and French uses a space separator, so both are safe.
+const STRIPPED_MONEY = [/[ (],\d{3}\b/u, /\s0,000\b/u];
+
 const files = fs
   .readdirSync(CONTENT_DIR)
   .filter((f) => f.endsWith(".md") && !f.endsWith(".en.md"))
@@ -94,6 +104,13 @@ for (const file of files) {
   if (Math.abs(topLevelHeadingCount(content) - topLevelHeadingCount(contentEn)) > 3) failures.push(`${id}: French and English top-level heading structures have drifted`);
   if ((words >= 1200 || headings >= 3) && !hasHeading(content)) failures.push(`${id}: structured or long content needs Markdown headings`);
   if (comparison && !hasTable(content) && !/^(?:-|\*)\s+.+$/mu.test(content)) failures.push(`${id}: comparison content needs a table or a structured list`);
+  for (const [label, text] of [["French", content], ["English", contentEn]]) {
+    if (PLACEHOLDER.test(text)) failures.push(`${id}: ${label} content still contains an unfinished placeholder`);
+    for (const pattern of STRIPPED_MONEY) {
+      if (pattern.test(text)) failures.push(`${id}: ${label} content looks corrupted (stripped currency sign)`);
+    }
+    if ((text.match(/\*\*/gu) ?? []).length % 2 !== 0) failures.push(`${id}: ${label} content has an unmatched bold marker (broken emphasis)`);
+  }
   if (/!\[[^\]]*\]\([^)]*\)/u.test(content) && /!\[\]\(/u.test(content)) failures.push(`${id}: every image needs non-empty alt text`);
   if (/^\s*\|/mu.test(content) && !hasTable(content)) failures.push(`${id}: table-like content has no valid Markdown header separator`);
 }

@@ -127,7 +127,7 @@ Ironie suprême : la proposition du gouvernement du Québec de transférer les p
 
 **Le Canada dépense moins pour sa santé que presque tous les pays comparables.** En 2023, les dépenses totales de santé représentaient **12,2 % du PIB** - en dessous de la France (12,4 %), de l'Allemagne (12,9 %), des Pays-Bas (11,2 %)... et très loin des États-Unis (17,3 %). (OCDE, 2024)
 
-Et si on parle du Québec spécifiquement : le budget santé 2024-2025 est de **~60 G*, soit environ **38 % du budget provincial**. C'est beaucoup ? Oui. Mais c'est aussi le prix d'une population en santé.
+Et si on parle du Québec spécifiquement : le budget santé 2024-2025 est de **~60 G$**, soit environ **38 % du budget provincial**. C'est beaucoup ? Oui. Mais c'est aussi le prix d'une population en santé.
 
 La question n'est pas « a-t-on les moyens ? » - c'est **« où va l'argent ? »** Actuellement, une part croissante va aux agences de placement privées qui louent des infirmières à l'hôpital public à 200 $ l'heure (3-4× le salaire normal), aux cliniques privées qui facturent la RAMQ pour des chirurgies simples, et aux firmes de consultants (McKinsey, Deloitte) payées pour « optimiser » le système. **On privatise la prestation tout en gardant le financement public - la pire combinaison possible.**
 
