@@ -324,7 +324,6 @@ export function simulateCsgu(p: CsguParams): CsguOutput {
 
   // ── Revenue calculation ──
   // Base: salary + capital + property + replacement income
-  let taxableBase = 0;
 
   // Labor income: exemption de franchise + taux réduit sous le seuil
   const laborExempt = p.csguExemption * S.quebecLaborForce; // total exempt labor income
@@ -338,34 +337,29 @@ export function simulateCsgu(p: CsguParams): CsguOutput {
     const reducedAdjustment = reducedBracketSize * ((p.csguRate - p.csguReducedRate) / 100);
     laborRevenue = standardRateRevenue - reducedAdjustment;
   }
-  taxableBase += laborBase;
 
   // Capital income
   let capitalRevenue = 0;
   if (p.csguOnCapital) {
     capitalRevenue = S.quebecCapitalIncome * (p.csguRate / 100);
-    taxableBase += S.quebecCapitalIncome;
   }
 
   // Property income
   let propertyRevenue = 0;
   if (p.csguOnProperty) {
     propertyRevenue = S.quebecPropertyIncome * (p.csguRate / 100);
-    taxableBase += S.quebecPropertyIncome;
   }
 
   // Replacement income
   let replacementRevenue = 0;
   if (p.csguOnReplacement) {
     replacementRevenue = S.quebecReplacementIncome * (p.csguReducedRate / 100); // lower rate on replacement
-    taxableBase += S.quebecReplacementIncome;
   }
 
   // Retained corporate profits
   let retainedProfitsRevenue = 0;
   if (p.csguOnRetainedProfits) {
     retainedProfitsRevenue = S.quebecRetainedProfits * (p.csguRate / 100);
-    taxableBase += S.quebecRetainedProfits;
   }
 
   const totalRevenue = laborRevenue + capitalRevenue + propertyRevenue + replacementRevenue + retainedProfitsRevenue;

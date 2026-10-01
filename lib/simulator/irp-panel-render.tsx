@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { simulateIrp, IRP_STATS, type IrpParams } from "@/lib/simulator/irp";
+import { simulateIrp, type IrpParams } from "@/lib/simulator/irp";
 import { useI18n } from "@/lib/i18n";
 
 export function IrpPanelRender({ params }: { params: IrpParams; onChange: (p: IrpParams) => void }) {

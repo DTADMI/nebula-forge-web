@@ -23,7 +23,7 @@ Valérie Plante ne se représentait pas. Son parti, Projet Montréal, porté par
 
 Ce texte est une analyse engagée, qui assume un point de vue de gauche. Mais chaque engagement est sourcé, et notre simulateur vous permet de rejouer ce scrutin avec votre propre situation.
 
-Cinq partis, deux crises jumelles, et une campagne qui a surtout parlé d'elle-même. Le grand gagnant de la soirée s'appelle l'abstention - et personne ne l'a encore remercié.
+Cinq partis, deux crises jumelles, et une campagne qui a surtout parlé d'elle-même. Le grand gagnant de la soirée s'appelle l'abstention - et personne ne l'a encore remercié. La campagne a ressemblé à *Succession* version municipale : des héritiers qui se déchirent pendant que la ville attend.
 
 ## 1. Le décor : cinq partis, deux crises jumelles
 

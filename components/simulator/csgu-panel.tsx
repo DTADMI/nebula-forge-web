@@ -25,7 +25,6 @@ export function CsguPanel({ params }: { params: CsguParams; onChange: (p: CsguPa
 }
 
 function CsguBody({ o }: { o: ReturnType<typeof simulateCsgu> }) {
-  const { t } = useI18n();
   return (
     <div className="px-4 pb-4 space-y-3 overflow-x-auto">
       <Ks o={o} />

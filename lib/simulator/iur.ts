@@ -145,10 +145,6 @@ export function simulateIur(p: IurParams): IurOutput {
     };
   }
 
-  const smic = S.smicAnnuel;
-  const exemptionThreshold = p.laborExemptionSmics * smic;
-  const ceilingThreshold = p.incomeCeilingSmics * smic;
-
   // ── Labor income tax ──
   // Workers below 4 SMIC: zero tax
   // Above 4 SMIC: progressive to 100% at 12 SMIC
@@ -157,17 +153,7 @@ export function simulateIur(p: IurParams): IurOutput {
   // Rough distribution model:
   // ~98.6% of workers below 4 SMIC ($114,660)
   // The remaining 1.4% above 4 SMIC contribute progressively
-  const workersAboveExemption = S.quebecTaxFilers * 0.014; // ~86,800 filers
   const laborIncomeAboveExemption = S.totalLaborIncome * 0.08; // ~8% of labor income above 4 SMIC (~17.2 G$)
-
-  // Progressive brackets above exemption (labor)
-  const laborBrackets = [
-    { from: exemptionThreshold, to: 6 * smic, rate: 0.10 },
-    { from: 6 * smic, to: 8 * smic, rate: 0.30 },
-    { from: 8 * smic, to: 10 * smic, rate: 0.50 },
-    { from: 10 * smic, to: ceilingThreshold, rate: 0.70 },
-    { from: ceilingThreshold, to: Infinity, rate: 1.00 },
-  ];
 
   // Simplified calculation: weighted average ~35% effective on above-exemption income
   laborTaxRevenue = laborIncomeAboveExemption * 0.35;

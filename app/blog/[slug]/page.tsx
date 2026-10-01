@@ -90,7 +90,10 @@ function buildView(
             {children}
           </th>
         ),
-        img: ({ alt, node: _node, ...props }) => <img {...props} alt={alt ?? ""} loading="lazy" />,
+        img: ({ alt, node: _node, ...props }) => (
+          // eslint-disable-next-line @next/next/no-img-element -- Markdown images have no intrinsic dimensions here; next/image requires width/height or fill.
+          <img {...props} alt={alt ?? ""} loading="lazy" />
+        ),
       }}
     >
       {content}

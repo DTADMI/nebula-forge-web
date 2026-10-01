@@ -27,7 +27,7 @@ export function IurPanelRender({ params, onChange }: { params: IurParams; onChan
   );
 }
 
-function IurInner({ params, onChange, o }: { params: IurParams; onChange: (p: IurParams) => void; o: ReturnType<typeof simulateIur> }) {
+function IurInner({ o }: { params: IurParams; onChange: (p: IurParams) => void; o: ReturnType<typeof simulateIur> }) {
   const { t } = useI18n();
   return (
     <div className="px-4 pb-4 space-y-3 overflow-x-auto">
