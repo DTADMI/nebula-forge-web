@@ -8,11 +8,15 @@ Why do intelligent people believe crystals cure cancer? Why do we see the world 
 
 The answer lies in three cognitive pillars, documented by decades of research. These aren't moral failings. They're **fundamental properties of the human mind** - and capitalism exploits them systematically.
 
+Have you ever knocked on wood, avoided walking under a ladder, or kept a "lucky charm" in a pocket? Welcome to the club: nobody leaves it completely, and that is precisely the point.
+
 ---
 
 ## Pillar 1: Belief in Magic
 
 In 2014, a study published in *SAGE Open* stated: **belief in magic is a fundamental property of the human mind**. Even individuals who consider themselves perfectly rational display implicit magical beliefs. We deeply desire forces that transcend the material.
+
+Magical belief has simply changed vocabulary. Fewer charms, more "manifestation", "law of attraction", and crystals on social media: the same desire that higher forces take care of our problems - and the same industry selling it.
 
 This isn't a bug. It's a **byproduct of our cognitive architecture**. Cognitive psychology research (Helsinki, 2021) shows that paranormal, superstitious, magical, and supernatural (PSMS) beliefs rest on four universal biases:
 

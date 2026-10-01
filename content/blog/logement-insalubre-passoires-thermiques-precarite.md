@@ -20,6 +20,8 @@ slug: logement-insalubre-passoires-thermiques-precarite
 
 En France, des millions de personnes vivent dans des « **passoires thermiques** » - des logements si mal isolés qu'on y gèle l'hiver et qu'on y étouffe l'été. Des ménages qui doivent choisir entre se chauffer et se nourrir. Et ce n'est pas qu'une question de confort : c'est une question de **santé**, de **vivre-ensemble** et d'**écologie**. Cette note complète [notre note sur le logement](/blog/mythes-logement-abordable-montreal) et [le climat](/blog/climat-ecosocialisme-transition).
 
+Imaginez un matin de janvier. Vous vous levez dans un appartement à 14 degrés. Vous enfilez deux chandails, vous laissez l'eau chaude couler sur vos mains. Vous avez 70 ans, votre loyer est de 900 $, et chauffer la pièce signifie couper ailleurs. Ce n'est pas un scénario : c'est le quotidien de millions de personnes. Et ce n'est pas leur faute.
+
 ## Les passoires thermiques : le froid, la moisissure, la maladie
 
 Un logement mal isolé, c'est d'abord un logement **froid** et **humide**. Et le froid et l'humidité tuent :
@@ -27,6 +29,8 @@ Un logement mal isolé, c'est d'abord un logement **froid** et **humide**. Et le
 - **Santé** : les logements froids et humides provoquent maladies respiratoires, asthme, infections, et aggravent les maladies chroniques. Chaque hiver, des **dizaines de milliers de morts** sont attribuées au froid dans le logement (les « surmortalités hivernales »).
 - **Précarité énergétique** : des millions de ménages doivent choisir entre **chauffer et manger**. La « précarité énergétique » touche des millions de foyers en Europe (~12 millions dans l'UE), et elle frappe d'abord les **plus pauvres** - qui louent les logements les moins isolés.
 - **Les moisissures** : l'humidité des murs mal isolés produit des moisissures, qui empoisonnent l'air intérieur et provoquent allergies et maladies pulmonaires.
+
+En hiver, on conseille aux locataires de « baisser le chauffage et mettre un chandail ». Personne ne conseille aux propriétaires de « monter l'isolation et baisser le loyer ». Le confort des premiers est une consigne ; celui des seconds est un coût qu'ils refusent.
 
 ## L'isolation phonique : le vivre-ensemble en jeu
 

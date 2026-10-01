@@ -24,6 +24,8 @@ slug: fausses-solutions-verdissage-capitalisme-vert
 
 Ces trois affaires relèvent d'une même famille : les **fausses solutions**. Des mécanismes qui, vus de loin, semblent de bonnes idées - économiser l'eau, compenser le carbone, financer la nature - mais qui, en réalité, **préservent le problème** tout en le verdissant. Cette note décortique la machine, en complément de nos notes sur [les communs](/blog/enclosure-communs-vol-revente-legislation) et [l'eau](/blog/enclosure-communs-vol-revente-legislation).
 
+Les fausses solutions, c'est le Magicien d'Oz : une grosse tête verte qui menace, un rideau, et derrière, un homme qui tire des ficelles. Le mot « méga-bassine » lui-même est un tour de passe-passe : on appelle « réserve de substitution » un bassin qu'on pompe dans la nappe, comme on appelle un licenciement une « restructuration ». Tirez le rideau.
+
 ## Le schéma commun : la « solution » qui garde le problème
 
 Toutes les fausses solutions suivent le même patron, en quatre temps :

@@ -2,6 +2,8 @@ There's one thing nobody says out loud when we talk about food banks, soup kitch
 
 This is not an attack on volunteers. It's an attack on the system that makes them necessary.
 
+In *The Blues Brothers*, Jake and Elwood put the band back together to save the orphanage the City stopped funding. It's funny because it's a movie. In real life, the orphanage is called Moisson Montreal, the collection never ends, and nobody dances.
+
 ## The reality: mutual aid has become infrastructure
 
 In New York City, **47 million visits** were recorded at soup kitchens, food pantries, and community food programs in a single year - an **all-time record**, 3.3 million more than at the worst of the pandemic (CUNY Chronicle, 2026). The state "plays no role": no ID, no appointment, no forms. Just neighbors feeding neighbors.

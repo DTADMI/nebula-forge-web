@@ -22,6 +22,8 @@ Il y a une chose que personne ne dit tout haut quand on parle des banques alimen
 
 Ce n'est pas une attaque contre les bénévoles. C'est une attaque contre le système qui les rend nécessaires.
 
+Dans *The Blues Brothers*, Jake et Elwood reforment le band pour sauver l'orphelinat que la Ville a cessé de financer. C'est drôle parce que c'est un film. Dans la vraie vie, l'orphelinat s'appelle Moisson Montréal, la quête ne s'arrête jamais, et personne ne danse.
+
 ## Le constat : l'entraide est devenue une infrastructure
 
 À New York, **47 millions de visites** ont été enregistrées dans les soupes populaires, banques alimentaires et programmes communautaires en un an - le **record absolu**, 3,3 millions de plus qu'au pire de la pandémie (CUNY Chronicle, 2026). L'État « ne joue aucun rôle » : pas d'ID, pas de rendez-vous, pas de formulaire. Juste des voisins qui nourrissent des voisins.

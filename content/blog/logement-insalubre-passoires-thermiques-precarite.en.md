@@ -1,5 +1,7 @@
 In France, millions of people live in "**thermal sieves**" - homes so poorly insulated that one freezes in winter and suffocates in summer. Households that must choose between heating and eating. And it is not just a matter of comfort: it is a matter of **health**, of **living together**, and of **ecology**. This note completes [our note on housing](/blog/mythes-logement-abordable-montreal) and [the climate](/blog/climat-ecosocialisme-transition).
 
+Picture a January morning. You get up in an apartment at 14 degrees Celsius. You put on two sweaters, you let hot water run over your hands. You are 70 years old, your rent is $900, and heating the room means cutting something else. This is not a scenario: it is the daily life of millions of people. And it is not their fault.
+
 ## Thermal sieves: cold, mould, illness
 
 A poorly insulated home is first a **cold** and **damp** home. And cold and damp kill:
@@ -7,6 +9,8 @@ A poorly insulated home is first a **cold** and **damp** home. And cold and damp
 - **Health**: cold, damp homes cause respiratory illness, asthma, infections, and worsen chronic diseases. Every winter, **tens of thousands of deaths** are attributed to cold housing ("excess winter mortality").
 - **Energy poverty**: millions of households must choose between **heating and eating**. "Energy poverty" affects millions of homes in Europe (~12 million in the EU), and it strikes first the **poorest** - who rent the least insulated homes.
 - **Mould**: the damp of poorly insulated walls produces mould, poisoning indoor air and causing allergies and lung disease.
+
+In winter, tenants are advised to "turn down the heat and put on a sweater." Nobody advises landlords to "increase the insulation and lower the rent." The comfort of the former is an instruction; the comfort of the latter is a cost they refuse.
 
 ## Acoustic insulation: living together at stake
 

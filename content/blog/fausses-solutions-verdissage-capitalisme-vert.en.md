@@ -2,6 +2,8 @@ At Sainte-Soline, in March 2023, thousands of people fought against a "substitut
 
 These three affairs belong to one family: **false solutions**. Mechanisms that, seen from afar, look like good ideas - saving water, offsetting carbon, financing nature - but that, in reality, **preserve the problem** while greenwashing it. This note dissects the machine, complementing our notes on [the commons](/blog/enclosure-communs-vol-revente-legislation).
 
+False solutions are the Wizard of Oz: a big green head making threats, a curtain, and behind it a man pulling strings. The phrase "mega-basin" is itself a sleight of hand: they call a basin pumped from the aquifer a "substitution reserve", the way they call layoffs a "restructuring". Pull the curtain.
+
 ## The common pattern: the "solution" that keeps the problem
 
 All false solutions follow the same pattern, in four steps:

@@ -25,11 +25,15 @@ Pourquoi des gens intelligents croient-ils que des cristaux guérissent le cance
 
 La réponse tient en trois piliers cognitifs, documentés par des décennies de recherche. Ce ne sont pas des défauts moraux. Ce sont des **propriétés fondamentales de l'esprit humain** - et le capitalisme les exploite systématiquement.
 
+Vous avez déjà touché du bois, évité de passer sous une échelle, ou gardé un « porte-bonheur » au fond d'une poche ? Bienvenue dans le club : personne n'en sort complètement, et c'est précisément le sujet.
+
 ---
 
 ## Pilier 1 : La croyance en la magie
 
 En 2014, une étude publiée dans *SAGE Open* affirmait : **la croyance en la magie est une propriété fondamentale de l'esprit humain**. Même les individus qui se considèrent parfaitement rationnels manifestent des croyances magiques implicites. Nous désirons profondément que des forces transcendent le matériel.
+
+La croyance magique a simplement changé de vocabulaire. Moins de gris-gris, plus de « manifestation », de « loi de l'attraction » et de cristaux sur les réseaux sociaux : le même désir que des forces supérieures s'occupent de nos problèmes - et la même industrie pour le vendre.
 
 Ce n'est pas un bug. C'est un **sous-produit de notre architecture cognitive**. La recherche en psychologie cognitive (Helsinki, 2021) montre que les croyances paranormales, superstitieuses, magiques et surnaturelles (PSMS) reposent sur quatre biais universels :
 

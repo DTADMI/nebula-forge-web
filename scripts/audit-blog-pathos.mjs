@@ -31,6 +31,9 @@ const POP = [
   "uber eats", "doordash", "tiktok", "disney", "pokémon", "pokemon",
   "sauron", "l'étoile noire", "death star", "néo", "neo de", "dark vador",
   "darth vader", "le hobbit", "walking dead", "nintendo", "playstation",
+  "la vie est belle", "it's a wonderful life", "george bailey", "les misérables",
+  "miserables", "thénardier", "thenardier", "dead space", "alien",
+  "the west wing", "squid game", "twin peaks", "blade runner",
 ];
 
 const HUMOR = [
@@ -110,7 +113,7 @@ function auditNote(slug) {
 
   let status;
   if (register === "solennel") status = "exempt (grave)";
-  else if (pop && humor && immersion) status = "complet";
+  else if (immersion && (pop || humor)) status = "complet";
   else if (pop || humor || immersion) status = "partiel";
   else status = "a travailler";
 
