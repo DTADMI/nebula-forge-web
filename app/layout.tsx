@@ -94,6 +94,29 @@ export const viewport: Viewport = {
   userScalable: true,
 };
 
+/** Donnees structurees Schema.org : identifient le studio et le site pour les moteurs. */
+const STRUCTURED_DATA = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${appUrl}/#organization`,
+      name: "Nebula Forge Digital Studio",
+      url: appUrl,
+      description:
+        "A multi-project commercialization portfolio building immersive digital experiences across gaming, social platforms, finance, and creative tools.",
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${appUrl}/#website`,
+      url: appUrl,
+      name: "Nebula Forge Digital Studio",
+      inLanguage: ["en-CA", "fr-CA"],
+      publisher: { "@id": `${appUrl}/#organization` },
+    },
+  ],
+};
+
 export default function RootLayout({
   children,
 }: {
@@ -102,6 +125,10 @@ export default function RootLayout({
   return (
     <html lang={defaultLocale} dir="ltr" className={inter.variable} suppressHydrationWarning>
       <body className="min-h-screen bg-background font-sans antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(STRUCTURED_DATA) }}
+        />
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false} disableTransitionOnChange storageKey="nebulaforge-theme">
           <Suspense fallback={<div className="flex min-h-screen items-center justify-center"><div className="h-10 w-10 animate-spin rounded-full border-2 border-primary border-t-transparent" /></div>}>
             <I18nServerProvider>
