@@ -78,18 +78,13 @@ nebula-forge-web/
 
 - 🟡 Product case study pages with metrics
 
-## Completed
-
-- ✅ Portfolio project detail pages (`app/projects/[slug]/page.tsx`) with `generateStaticParams`, `revalidate=3600`, EN/FR i18n (`projectDetail.*` keys), status/category/features/technologies display, and navigation from `/upcoming` cards
-
----
-
 ## Planned
 
 - 🔜 Vercel V0 theme builder integration
 
 ## Done after this plan was written
 
+- ✅ Portfolio project detail pages (`app/projects/[slug]/page.tsx`) with `generateStaticParams`, `revalidate=3600`, EN/FR i18n (`projectDetail.*` keys), status/category/features/technologies display, and navigation from `/upcoming` cards
 - ✅ Newsletter Resend integration (`app/actions/subscribe-newsletter.ts`, `lib/email.ts` `subscribeNewsletter` - the form was no longer a mock)
 - ✅ Local authoring tool for blog notes (`pnpm author`, localhost only, never deployed - see `docs/technical/blog-content-management.md`). This is not a site CMS: the public site stays fully static with no database, no admin route and no API route.
 
