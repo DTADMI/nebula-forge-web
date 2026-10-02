@@ -12,7 +12,7 @@ const nextConfig = {
   cacheComponents: true,
   images: {
     remotePatterns: [
-      { protocol: "https", hostname: "*.nebulaforge.com" },
+      { protocol: "https", hostname: "**.nebulaforge.ca" },
       { protocol: "https", hostname: "questhunt.app" },
       { protocol: "https", hostname: "images.unsplash.com" },
     ],
