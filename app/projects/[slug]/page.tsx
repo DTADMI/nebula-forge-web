@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ExternalLink, Sparkles, Layers } from "lucide-react";
 import { getProject, getProjectSlugs } from "@/lib/data";
@@ -11,6 +12,28 @@ export function generateStaticParams() {
 type Props = {
   params: Promise<{ slug: string }>;
 };
+
+// Metadata propre par projet : sans cela, les pages /projects/<slug> heritaient
+// du titre de l accueil, donc chaque projet se presentait de facon identique
+// dans les resultats de recherche.
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params;
+  const project = getProject(slug);
+  if (!project) {
+    return { title: "Project not found", robots: { index: false, follow: false } };
+  }
+  return {
+    title: project.name,
+    description: project.description,
+    alternates: { canonical: `/projects/${slug}` },
+    openGraph: {
+      type: "website",
+      title: project.name,
+      description: project.description,
+      url: `/projects/${slug}`,
+    },
+  };
+}
 
 export default async function ProjectDetailPage({ params }: Props) {
   const { slug } = await params;
