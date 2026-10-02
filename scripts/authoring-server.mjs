@@ -353,10 +353,22 @@ function runDiff(slug, root = GIT_ROOT, contentDir = CONTENT_DIR) {
   return gitQuiet(["diff", "--", fr, en], root);
 }
 
-function runHistory(slug, root = GIT_ROOT, contentDir = CONTENT_DIR) {
+function runHistory(slug, root = GIT_ROOT, contentDir = CONTENT_DIR, full = false) {
   const fr = path.relative(root, path.join(contentDir, `${slug}.md`));
   const en = path.relative(root, path.join(contentDir, `${slug}.en.md`));
-  return gitQuiet(["log", "--oneline", "--no-decorate", "-8", "--", fr, en], root);
+  // Full history carries patches, so it is bounded to the last 3 commits.
+  const args = full
+    ? ["log", "--no-decorate", "-p", "-3", "--", fr, en]
+    : ["log", "--oneline", "--no-decorate", "-8", "--", fr, en];
+  return gitQuiet(args, root);
+}
+
+// (RAF) Export a note: FR carries its frontmatter, EN is the body only.
+function runExport(slug, lang = "fr", contentDir = CONTENT_DIR) {
+  const wantEn = lang === "en";
+  const file = path.join(contentDir, `${slug}${wantEn ? ".en" : ""}.md`);
+  if (!fs.existsSync(file)) return { ok: false, error: "not found" };
+  return { ok: true, filename: `${slug}${wantEn ? ".en" : ""}.md`, content: fs.readFileSync(file, "utf8") };
 }
 
 function publishGit({ message, target, slug = null, slugs, root = GIT_ROOT, contentDir = CONTENT_DIR }) {
@@ -543,7 +555,14 @@ function createServer() {
     if (url.pathname === "/api/history" && req.method === "GET") {
       const slug = url.searchParams.get("slug") ?? "";
       if (!SLUG_RE.test(slug)) return send(400, { error: "invalid slug" });
-      send(200, runHistory(slug));
+      send(200, runHistory(slug, GIT_ROOT, CONTENT_DIR, url.searchParams.get("full") === "1"));
+      return;
+    }
+
+    if (url.pathname === "/api/export" && req.method === "GET") {
+      const slug = url.searchParams.get("slug") ?? "";
+      if (!SLUG_RE.test(slug)) return send(400, { error: "invalid slug" });
+      send(200, runExport(slug, url.searchParams.get("lang") === "en" ? "en" : "fr"));
       return;
     }
 
@@ -641,6 +660,7 @@ export {
   upstreamRemote,
   runDiff,
   runHistory,
+  runExport,
   listDirtySlugs,
   runValidate,
   CONTENT_DIR,

@@ -236,13 +236,15 @@ mono-opérateur, jamais déployé ni exposé ; ses libellés restent en françai
 ne passent pas par le système i18n du site, qui s'applique aux surfaces produit.
 Le documenter évite une conformité fictive.
 
-### Backlog (non implémenté, priorisé)
+### Backlog (clos le 2026-10-02)
 
-| Priorité | Fonctionnalité | Notes |
-| --- | --- | --- |
-| Basse | Export d'une note (PDF/HTML) | Hors périmètre éditorial actuel |
-| Basse | Historique git complet (`git log -p`) | L'historique court (`-8`) est en place |
-| Basse | Aperçu côte à côte sur très grand écran | L'aperçu est déjà une 3e colonne au-delà de 1024 px |
+Tout le backlog initial est implémenté :
+
+- **Export** : téléchargement Markdown (FR avec frontmatter, EN corps seul) via `GET /api/export`, et impression PDF par le navigateur (bouton Exporter, menu contextuel « Imprimer / PDF »).
+- **Historique git complet** : `GET /api/history?slug=&full=1` ajoute `git log -p -3` (borné aux 3 derniers commits), en plus de l'historique court.
+- **Aperçu côte à côte** : déjà une 3e colonne au-delà de 1024 px ; l'entrée de backlog était redondante.
+
+Idées restantes, non engagées : recadrage d'images, verrouillage de note (édition exclusive), export EPUB du livre.
 
 ### Évolution future (optionnelle)
 

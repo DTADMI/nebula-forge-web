@@ -191,6 +191,9 @@
     <button class="tool" onclick="insertImage()" aria-label="Inserer une image" title="Inserer une image (texte alternatif obligatoire)">
       <span class="ico" aria-hidden="true">🖼</span><span class="lbl">Image</span>
     </button>
+    <button class="tool" onclick="exportMarkdown()" aria-label="Exporter la note" title="Telecharger la note en Markdown (.md)">
+      <span class="ico" aria-hidden="true">⤓</span><span class="lbl">Exporter</span>
+    </button>
     <button class="tool" onclick="validate()" aria-label="Valider le contenu" title="Valider (build:blog + check:blog)">
       <span class="ico" aria-hidden="true">✓</span><span class="lbl">Valider</span>
     </button>
@@ -545,6 +548,9 @@ function openCtx(ev, slug){
     ["Ouvrir", function(){ openNote(slug); }],
     ["Diff", function(){ showDiff(slug); }],
     ["Historique", function(){ showHistory(slug); }],
+    ["Historique complet", function(){ showHistory(slug, true); }],
+    ["Exporter (.md)", function(){ exportMarkdown(slug); }],
+    ["Imprimer / PDF", function(){ printNote(slug); }],
     ["Publier preview", function(){ publishSlug("preview", slug); }],
     ["Publier prod", function(){ publishSlug("prod", slug); }],
     ["Supprimer", function(){ deleteSlug(slug); }, true],
@@ -676,7 +682,43 @@ function validate(){
 }
 
 function showDiff(slug){ slug = slug || currentSlug; if (!slug){ log("Selectionne une note.", false); return; } log("Diff " + slug + "..."); api("/api/diff?slug=" + encodeURIComponent(slug)).then(function(r){ log(r.output || "(aucun changement non committe)", r.ok); }); }
-function showHistory(slug){ slug = slug || currentSlug; if (!slug){ log("Selectionne une note.", false); return; } log("Historique " + slug + "..."); api("/api/history?slug=" + encodeURIComponent(slug)).then(function(r){ log(r.output || "(aucun commit)", r.ok); }); }
+function showHistory(slug, full){ slug = slug || currentSlug; if (!slug){ log("Selectionne une note.", false); return; } log((full ? "Historique complet " : "Historique ") + slug + "..."); api("/api/history?slug=" + encodeURIComponent(slug) + (full ? "&full=1" : "")).then(function(r){ log(r.output || "(aucun commit)", r.ok); }); }
+
+function exportMarkdown(slug){
+  slug = slug || currentSlug;
+  if (!slug){ log("Selectionne une note.", false); return; }
+  api("/api/export?slug=" + encodeURIComponent(slug) + "&lang=" + previewLang).then(function(r){
+    if (!r.ok){ log("Erreur export: " + (r.error || "inconnue"), false); return; }
+    var blob = new Blob([r.content], { type: "text/markdown;charset=utf-8" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = r.filename;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); }, 1000);
+    log("Exporte: " + r.filename);
+  });
+}
+
+function printNote(slug){
+  slug = slug || currentSlug;
+  if (!slug){ log("Selectionne une note.", false); return; }
+  var w = window.open("", "_blank");
+  if (!w){ log("Autorise les fenetres pop-up pour imprimer.", false); return; }
+  var title = escapeHtml($("f_title").value || slug);
+  var html = "<!doctype html><html><head><meta charset='utf-8'><title>" + title + "</title>";
+  html += "<style>body{font-family:system-ui,sans-serif;max-width:70ch;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#111}";
+  html += "img{max-width:100%}table{border-collapse:collapse;width:100%}th,td{border:1px solid #ccc;padding:4px 8px;text-align:left}";
+  html += "blockquote{border-left:3px solid #ccc;padding-left:1rem;color:#555}a{color:#1e40af}h2{margin-top:1.6em}";
+  html += "@media print{body{margin:0}}</style></head><body>";
+  html += "<h1>" + title + "</h1>" + renderMarkdown(previewLang === "en" ? $("editor_en").value : $("editor_fr").value);
+  html += "</body></html>";
+  w.document.write(html);
+  w.document.close();
+  w.focus();
+  setTimeout(function(){ w.print(); }, 300);
+}
 
 function insertImage(){
   if (!currentSlug){ log("Enregistre d'abord la note avant d'inserer une image.", false); return; }

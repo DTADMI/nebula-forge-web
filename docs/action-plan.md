@@ -2,7 +2,7 @@
 
 > Landing page and product portfolio site for Nebula Forge Digital Studio.
 
-**Last Updated**: June 18, 2026
+**Last Updated**: 2026-10-02
 
 ---
 
@@ -87,7 +87,11 @@ nebula-forge-web/
 ## Planned
 
 - 🔜 Vercel V0 theme builder integration
-- 🔜 Newsletter Resend integration (form component ready, needs email action)
+
+## Done after this plan was written
+
+- ✅ Newsletter Resend integration (`app/actions/subscribe-newsletter.ts`, `lib/email.ts` `subscribeNewsletter` - the form was no longer a mock)
+- ✅ Local authoring tool for blog notes (`pnpm author`, localhost only, never deployed - see `docs/technical/blog-content-management.md`). This is not a site CMS: the public site stays fully static with no database, no admin route and no API route.
 
 ---
 

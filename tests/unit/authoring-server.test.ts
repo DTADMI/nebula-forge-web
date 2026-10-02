@@ -37,7 +37,8 @@ interface AuthoringModule {
     contentDir: string;
   }) => { ok: boolean; branch?: string; output: string };
   runDiff: (slug: string, root: string, contentDir: string) => { ok: boolean; output: string };
-  runHistory: (slug: string, root: string, contentDir: string) => { ok: boolean; output: string };
+  runHistory: (slug: string, root: string, contentDir: string, full?: boolean) => { ok: boolean; output: string };
+  runExport: (slug: string, lang?: string, contentDir?: string) => { ok: boolean; filename?: string; content?: string; error?: string };
   saveImage: (opts: {
     slug: string;
     alt: string;
@@ -264,6 +265,7 @@ describe("HTTP API (localhost only)", () => {
     expect(html).toContain('id="pageInfo"');
     expect(html).toContain("aria-multiselectable");
     expect(html).toContain('id="imageFile"');
+    expect(html).toContain("exportMarkdown");
     expect(html).toContain("aria-label");
     expect(html).toContain("title=");
   });
@@ -439,6 +441,36 @@ describe("publish targets and diff", () => {
     const history = mod.runHistory("hist-note", root, contentDir);
     expect(history.ok).toBe(true);
     expect(history.output).toContain("add hist note");
+  });
+
+  it("returns a full patch history bounded to recent commits", () => {
+    const { root, contentDir } = makeRepo();
+    writeNote(contentDir, "full-note", "## FR\n\nUn.", "## EN\n\nOne.");
+    run(root, ["add", "-A"]);
+    run(root, ["commit", "-q", "-m", "first"]);
+    writeNote(contentDir, "full-note", "## FR\n\nDeux.", "## EN\n\nTwo.");
+    run(root, ["add", "-A"]);
+    run(root, ["commit", "-q", "-m", "second"]);
+    const full = mod.runHistory("full-note", root, contentDir, true);
+    expect(full.ok).toBe(true);
+    expect(full.output).toContain("second");
+    expect(full.output).toContain("+Deux.");
+  });
+
+  it("exports FR with frontmatter and EN as body-only", () => {
+    const { root, contentDir } = makeRepo();
+    writeNote(contentDir, "export-note", "## FR\n\nCorps.", "## EN\n\nBody.");
+    run(root, ["add", "-A"]);
+    run(root, ["commit", "-q", "-m", "add export note"]);
+    const fr = mod.runExport("export-note", "fr", contentDir);
+    expect(fr.ok).toBe(true);
+    expect(fr.filename).toBe("export-note.md");
+    expect(fr.content).toContain("id: export-note");
+    const en = mod.runExport("export-note", "en", contentDir);
+    expect(en.ok).toBe(true);
+    expect(en.filename).toBe("export-note.en.md");
+    expect(en.content).toContain("Body.");
+    expect(en.content).not.toContain("---");
   });
 
   it("saves an image with mandatory alt text and fixes the extension", () => {
