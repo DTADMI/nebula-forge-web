@@ -19,7 +19,7 @@ interface Note {
 interface AuthoringModule {
   parseFrontmatter: (text: string) => { frontmatter: Frontmatter; body: string };
   wordCount: (text: string) => number;
-  listNotes: () => Array<Record<string, unknown>>;
+  listNotes: (q?: string) => Array<Record<string, unknown>>;
   readNote: (slug: string) => Note | null;
   writeNote: (note: { slug: string; frontmatter: Frontmatter; fr: string; en: string }) => void;
   nextOrder: () => number;
@@ -31,11 +31,20 @@ interface AuthoringModule {
   publishGit: (opts: {
     message: string;
     target: "preview" | "prod";
-    slug: string | null;
+    slug?: string | null;
+    slugs?: string[];
     root: string;
     contentDir: string;
   }) => { ok: boolean; branch?: string; output: string };
   runDiff: (slug: string, root: string, contentDir: string) => { ok: boolean; output: string };
+  runHistory: (slug: string, root: string, contentDir: string) => { ok: boolean; output: string };
+  saveImage: (opts: {
+    slug: string;
+    alt: string;
+    filename: string;
+    dataBase64: string;
+    repoRoot: string;
+  }) => { ok: boolean; markdown?: string; path?: string; error?: string };
 }
 
 const FR = `---\nid: test-note\norder: 5\ntitle: "Titre test"\ntitleEn: "Test title"\ncategory: Test\ndate: 2026-01-01\nstatus: draft\nslug: test-note\n---\n\n## Section\n\nCorps francais avec accents: ete, cle, foret.\n`;
@@ -124,6 +133,11 @@ describe("notes CRUD", () => {
     const note = mod.readNote("second-note");
     expect(note?.fr).toContain("Contenu deuxieme");
     expect(note?.en).toContain("Second content");
+  });
+
+  it("searches the full body server-side", () => {
+    expect(mod.listNotes("foret").some((n) => n.slug === "test-note")).toBe(true);
+    expect(mod.listNotes("zzz-absent").some((n) => n.slug === "test-note")).toBe(false);
   });
 
   it("deletes both language files", () => {
@@ -238,6 +252,20 @@ describe("HTTP API (localhost only)", () => {
     const html = await res.text();
     expect(html).toContain("onTitleInput()");
     expect(html).not.toContain('id="f_slug" readonly');
+  });
+
+  it("follows the NF visual rules (palette, pagination, compaction, a11y)", async () => {
+    const html = await (await fetch(`${baseUrl}/`)).text();
+    for (const color of ["#38a169", "#3182ce", "#9f7aea", "#ed8936", "#f87171"]) {
+      expect(html).toContain(color);
+    }
+    expect(html).toContain("prefers-reduced-motion");
+    expect(html).toContain('id="pageSize"');
+    expect(html).toContain('id="pageInfo"');
+    expect(html).toContain("aria-multiselectable");
+    expect(html).toContain('id="imageFile"');
+    expect(html).toContain("aria-label");
+    expect(html).toContain("title=");
   });
 
   it("deletes a note over HTTP", async () => {
@@ -382,5 +410,46 @@ describe("publish targets and diff", () => {
         else process.env[key] = value;
       }
     }
+  });
+
+  it("publishes a batch preview to a batch branch", () => {
+    const { root, bare, contentDir } = makeRepo();
+    writeNote(contentDir, "batch-a", "## FR\n\nA.", "## EN\n\nA.");
+    writeNote(contentDir, "batch-b", "## FR\n\nB.", "## EN\n\nB.");
+    const res = mod.publishGit({
+      message: "batch commit",
+      target: "preview",
+      slugs: ["batch-a", "batch-b"],
+      root,
+      contentDir,
+    });
+    expect(res.ok).toBe(true);
+    expect(res.branch).toBe("preview/batch");
+    expect(run(bare, ["branch", "--list", "preview/batch"])).toContain("preview/batch");
+    const listed = run(root, ["show", "--stat", "--oneline", "HEAD"]);
+    expect(listed).toContain("batch-a.md");
+    expect(listed).toContain("batch-b.md");
+  });
+
+  it("returns the git history of a note", () => {
+    const { root, contentDir } = makeRepo();
+    writeNote(contentDir, "hist-note", "## FR\n\nCorps.", "## EN\n\nBody.");
+    run(root, ["add", "-A"]);
+    run(root, ["commit", "-q", "-m", "add hist note"]);
+    const history = mod.runHistory("hist-note", root, contentDir);
+    expect(history.ok).toBe(true);
+    expect(history.output).toContain("add hist note");
+  });
+
+  it("saves an image with mandatory alt text and fixes the extension", () => {
+    const repo = fs.mkdtempSync(path.join(os.tmpdir(), "nfw-img-"));
+    const png = Buffer.from("89504e470d0a1a0a", "hex").toString("base64");
+    expect(mod.saveImage({ slug: "img-note", alt: "", filename: "x.png", dataBase64: png, repoRoot: repo }).ok).toBe(false);
+    expect(mod.saveImage({ slug: "img-note", alt: "schema", filename: "x.svg", dataBase64: png, repoRoot: repo }).ok).toBe(false);
+    const saved = mod.saveImage({ slug: "img-note", alt: "un schema", filename: "Mon Schema.PNG", dataBase64: png, repoRoot: repo });
+    expect(saved.ok).toBe(true);
+    expect(saved.markdown).toContain("![un schema](/blog/media/img-note/");
+    expect(saved.markdown).toContain(".png)");
+    expect(fs.existsSync(path.join(repo, "public", String(saved.path)))).toBe(true);
   });
 });

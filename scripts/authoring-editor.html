@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NFW - Notes editor</title>
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #0f172a;
+    --bg-soft: #111c31;
+    --card: #1e293b;
+    --border: #334155;
+    --fg: #f1f5f9;
+    --muted-fg: #cbd5e1;
+    --faint: #94a3b8;
+    --green: #38a169;
+    --blue: #3182ce;
+    --purple: #9f7aea;
+    --orange: #ed8936;
+    --auburn: #f87171;
+    --ring: #4ade80;
+    --radius: 10px;
+    --tool: 38px;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+    font-size: 14px;
+  }
+  /* Calm, fast transitions; disabled for reduced-motion users. */
+  button, .note, .badge, select, input, textarea { transition: background-color .15s ease, color .15s ease, border-color .15s ease; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+  }
+
+  /* ── Toolbar ─────────────────────────────────────────────────────────── */
+  .topbar {
+    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    padding: 8px 12px; border-bottom: 1px solid var(--border);
+    background: var(--bg-soft); position: sticky; top: 0; z-index: 20;
+  }
+  .brand { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 14px; }
+  .brand .mark { width: 10px; height: 10px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 3px rgba(56,161,105,.18); }
+  .toolbar { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-left: auto; }
+  .tool-group { display: flex; gap: 6px; padding-left: 6px; border-left: 1px solid var(--border); }
+  .tool {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    min-height: var(--tool); min-width: var(--tool); padding: 0 10px;
+    border: 1px solid var(--border); background: var(--card); color: var(--fg);
+    border-radius: 8px; font-size: 13px; cursor: pointer;
+  }
+  .tool:hover { background: #29384f; }
+  .tool:focus-visible { outline: 2px solid var(--ring); outline-offset: 1px; }
+  .tool .ico { font-size: 15px; line-height: 1; }
+  .tool .lbl { display: none; white-space: nowrap; }
+  .tool--primary { border-color: var(--green); background: var(--green); color: #04140c; font-weight: 600; }
+  .tool--primary:hover { background: #45b378; }
+  .tool--preview { border-color: var(--blue); color: var(--blue); }
+  .tool--danger { border-color: var(--auburn); color: var(--auburn); }
+  .tool--danger:hover { background: rgba(248,113,113,.14); }
+
+  /* ── Layout ──────────────────────────────────────────────────────────── */
+  .layout { display: grid; grid-template-columns: 1fr; min-height: calc(100vh - 57px); }
+  .panel { min-width: 0; display: flex; flex-direction: column; }
+  .panel + .panel { border-top: 1px solid var(--border); }
+
+  /* ── Sidebar: filters + list + pager ─────────────────────────────────── */
+  .filters { display: flex; flex-direction: column; gap: 6px; padding: 8px; border-bottom: 1px solid var(--border); }
+  .filters input, .filters select {
+    width: 100%; min-width: 0; background: var(--bg); color: var(--fg);
+    border: 1px solid var(--border); border-radius: 8px; padding: 7px 9px; font-size: 12px;
+  }
+  .filters input:focus-visible, .filters select:focus-visible { outline: 2px solid var(--ring); outline-offset: 1px; }
+  .filter-row { display: flex; gap: 6px; align-items: center; }
+  .filter-row > * { min-width: 0; }
+  .filter-row .grow { flex: 1 1 auto; }
+  .filter-row .dir { flex: 0 0 auto; min-width: var(--tool); }
+  .count { font-size: 11px; color: var(--faint); white-space: nowrap; }
+  .gitinfo { font-size: 11px; color: var(--faint); text-overflow: ellipsis; overflow: hidden; white-space: nowrap; }
+
+  .batchbar {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+    padding: 6px 8px; border-bottom: 1px solid var(--border);
+    background: rgba(49,130,206,.12);
+  }
+  .batchbar[hidden] { display: none; }
+  .batchbar .bcount { font-size: 12px; font-weight: 600; }
+  .batchbar button { min-height: 30px; }
+  .batchbar .btn-mini { border: 1px solid var(--border); background: var(--card); color: var(--fg); border-radius: 7px; padding: 4px 9px; font-size: 12px; cursor: pointer; }
+
+  .list { flex: 1 1 auto; overflow-y: auto; padding: 6px; min-height: 60px; outline: none; }
+  .list:focus-visible { outline: 2px solid var(--ring); outline-offset: -2px; }
+  .selectall { display: flex; align-items: center; gap: 7px; padding: 4px 8px; font-size: 11px; color: var(--faint); }
+  .note { display: flex; align-items: flex-start; gap: 8px; padding: 7px 8px; border-radius: 8px; border: 1px solid transparent; cursor: pointer; }
+  .note:hover { background: var(--card); }
+  .note.active { background: rgba(56,161,105,.14); border-color: rgba(56,161,105,.45); }
+  .note .pick { flex: 0 0 auto; margin-top: 2px; accent-color: var(--green); }
+  .note-body { min-width: 0; flex: 1 1 auto; }
+  .note .t { display: flex; align-items: center; gap: 6px; min-width: 0; }
+  .note .tt { font-size: 13px; font-weight: 600; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .note .dot { flex: 0 0 auto; width: 8px; height: 8px; border-radius: 50%; background: var(--cat, var(--muted-fg)); }
+  .note .m { font-size: 11px; color: var(--faint); margin-top: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .badge { flex: 0 0 auto; font-size: 10px; padding: 1px 6px; border-radius: 999px; border: 1px solid var(--c, var(--border)); color: var(--c, var(--muted-fg)); }
+  .badge.git { border-color: var(--orange); color: var(--orange); }
+  .empty { padding: 12px; color: var(--faint); font-size: 12px; }
+
+  .pager { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 8px; border-top: 1px solid var(--border); }
+  .pager button { min-width: var(--tool); min-height: 30px; border: 1px solid var(--border); background: var(--card); color: var(--fg); border-radius: 7px; cursor: pointer; }
+  .pager button:disabled { opacity: .4; cursor: default; }
+  .pager .pageinfo { font-size: 11px; color: var(--muted-fg); font-variant-numeric: tabular-nums; }
+
+  /* ── Editor ──────────────────────────────────────────────────────────── */
+  .meta { display: grid; grid-template-columns: 1fr; gap: 8px; padding: 10px; border-bottom: 1px solid var(--border); background: var(--bg-soft); }
+  .meta label { font-size: 11px; color: var(--muted-fg); display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+  .meta input, .meta select { min-width: 0; background: var(--bg); color: var(--fg); border: 1px solid var(--border); border-radius: 7px; padding: 6px 8px; font-size: 13px; }
+  .meta .full { grid-column: 1 / -1; }
+
+  .tabs { display: flex; gap: 6px; padding: 7px 10px; border-bottom: 1px solid var(--border); }
+  .tab { min-height: 30px; padding: 0 12px; border: 1px solid var(--border); background: var(--card); color: var(--muted-fg); border-radius: 999px; cursor: pointer; font-size: 12px; }
+  .tab.active { background: var(--blue); border-color: var(--blue); color: #fff; }
+
+  .editors { flex: 1 1 auto; display: grid; grid-template-columns: 1fr; min-height: 0; }
+  .editors [data-pane] { min-height: 0; }
+  .editors #pane_fr, .editors #pane_en { display: none; flex-direction: column; }
+  .editors #pane_preview { display: none; }
+  .editors[data-view="fr"] #pane_fr { display: flex; }
+  .editors[data-view="en"] #pane_en { display: flex; }
+  .editors[data-view="preview"] #pane_preview { display: block; }
+  .col-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 12px; font-size: 12px; color: var(--muted-fg); border-bottom: 1px solid var(--border); }
+  textarea { flex: 1 1 auto; width: 100%; min-height: 300px; background: var(--bg); color: var(--fg); border: none; outline: none; padding: 12px; font-family: ui-monospace, "Cascadia Code", Consolas, monospace; font-size: 13px; resize: vertical; line-height: 1.55; }
+  textarea:focus-visible { outline: 2px solid var(--ring); outline-offset: -2px; }
+  #preview { overflow-y: auto; padding: 16px 20px; line-height: 1.6; font-size: 15px; }
+  #preview h1, #preview h2, #preview h3 { line-height: 1.25; }
+  #preview h2 { font-size: 22px; margin-top: 26px; }
+  #preview h3 { font-size: 18px; margin-top: 18px; }
+  #preview blockquote { border-left: 3px solid var(--border); margin: 12px 0; padding: 2px 14px; color: var(--faint); font-style: italic; }
+  #preview table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+  #preview th, #preview td { border: 1px solid var(--border); padding: 6px 10px; text-align: left; }
+  #preview hr { border: none; border-top: 1px solid var(--border); margin: 20px 0; }
+  #preview a { color: var(--blue); }
+
+  /* ── Context menu ────────────────────────────────────────────────────── */
+  .ctx { position: fixed; z-index: 40; min-width: 180px; background: var(--card); border: 1px solid var(--border); border-radius: 9px; padding: 5px; box-shadow: 0 12px 30px rgba(0,0,0,.45); }
+  .ctx[hidden] { display: none; }
+  .ctx button { display: block; width: 100%; text-align: left; min-height: 30px; border: none; background: transparent; color: var(--fg); border-radius: 6px; padding: 5px 9px; font-size: 12px; cursor: pointer; }
+  .ctx button:hover { background: #29384f; }
+  .ctx button.danger { color: var(--auburn); }
+
+  /* ── Log ─────────────────────────────────────────────────────────────── */
+  #log { position: fixed; bottom: 0; left: 0; right: 0; z-index: 30; display: none; background: var(--bg-soft); border-top: 1px solid var(--border); padding: 8px 14px; font-family: ui-monospace, monospace; font-size: 12px; white-space: pre-wrap; max-height: 170px; overflow-y: auto; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+  /* ── Wide layout ─────────────────────────────────────────────────────── */
+  @media (min-width: 1024px) {
+    .tool .lbl { display: inline; }
+    .layout { grid-template-columns: 300px minmax(0, 1fr); min-height: calc(100vh - 57px); }
+    .panel + .panel { border-top: none; border-left: 1px solid var(--border); }
+    .meta { grid-template-columns: 1fr 1fr; }
+    .tabs { display: none; }
+    .editors[data-view] #pane_fr, .editors[data-view] #pane_en { display: flex; }
+    .editors[data-view] #pane_preview { display: none; }
+    .editors[data-view="fr"], .editors[data-view="en"] { grid-template-columns: 1fr 1fr; }
+    .editors.preview-on { grid-template-columns: 1fr 1fr 1fr; }
+    .editors.preview-on [data-pane] { display: flex !important; }
+    .editors.preview-on #pane_preview { display: block !important; }
+    textarea { min-height: 0; }
+  }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="mark" aria-hidden="true"></span><span>NFW Notes</span></div>
+  <div class="toolbar" role="toolbar" aria-label="Actions">
+    <button class="tool" id="newBtn" onclick="newNote()" aria-label="Nouvelle note (Ctrl+N)" title="Nouvelle note (Ctrl+N)">
+      <span class="ico" aria-hidden="true">＋</span><span class="lbl">Nouvelle</span>
+    </button>
+    <button class="tool" onclick="saveNote()" aria-label="Enregistrer (Ctrl+S)" title="Enregistrer (Ctrl+S)">
+      <span class="ico" aria-hidden="true">💾</span><span class="lbl">Enregistrer</span>
+    </button>
+    <button class="tool" onclick="showDiff()" aria-label="Voir le diff git" title="Voir le diff git de la note (non committe)">
+      <span class="ico" aria-hidden="true">≠</span><span class="lbl">Diff</span>
+    </button>
+    <button class="tool" onclick="showHistory()" aria-label="Voir l'historique git" title="Voir les derniers commits de la note">
+      <span class="ico" aria-hidden="true">🕘</span><span class="lbl">Historique</span>
+    </button>
+    <button class="tool" onclick="insertImage()" aria-label="Inserer une image" title="Inserer une image (texte alternatif obligatoire)">
+      <span class="ico" aria-hidden="true">🖼</span><span class="lbl">Image</span>
+    </button>
+    <button class="tool" onclick="validate()" aria-label="Valider le contenu" title="Valider (build:blog + check:blog)">
+      <span class="ico" aria-hidden="true">✓</span><span class="lbl">Valider</span>
+    </button>
+    <div class="tool-group" role="group" aria-label="Publier">
+      <button class="tool tool--preview" onclick="publish('preview','scope')" aria-label="Publier en preview" title="Publier en preview (branche dediee, deploy preview)">
+        <span class="ico" aria-hidden="true">👁</span><span class="lbl">Preview</span>
+      </button>
+      <button class="tool tool--primary" onclick="publish('prod','scope')" aria-label="Publier en production" title="Publier en production (push sur la branche principale)">
+        <span class="ico" aria-hidden="true">🚀</span><span class="lbl">Prod</span>
+      </button>
+    </div>
+    <button class="tool tool--danger" onclick="deleteCurrent()" aria-label="Supprimer la note" title="Supprimer la note (FR + EN)">
+      <span class="ico" aria-hidden="true">🗑</span><span class="lbl">Supprimer</span>
+    </button>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="panel" id="sidebar" aria-label="Liste des notes">
+    <div class="filters">
+      <input id="search" type="search" placeholder="Rechercher (titre, corps, categorie)" title="Recherche plein texte dans le titre, le corps et la categorie" oninput="onSearchInput()" aria-label="Rechercher">
+      <div class="filter-row">
+        <select id="statusFilter" class="grow" onchange="onControlChange()" title="Filtrer par statut : brouillon, en relecture, publie, ou modifie (git)" aria-label="Filtre de statut">
+          <option value="all">Tous les statuts</option>
+          <option value="draft">Brouillons</option>
+          <option value="review">En relecture</option>
+          <option value="published">Publiees</option>
+          <option value="dirty">Modifiees (git)</option>
+        </select>
+        <select id="sortKey" class="grow" onchange="onControlChange()" title="Trier par ordre, date, titre ou nombre de mots" aria-label="Tri">
+          <option value="order">Ordre</option>
+          <option value="date">Date</option>
+          <option value="title">Titre</option>
+          <option value="words">Mots</option>
+        </select>
+        <button class="dir" id="sortDir" onclick="toggleDir()" title="Inverser le sens du tri (croissant / decroissant)" aria-label="Inverser le sens du tri">↓</button>
+      </div>
+      <div class="filter-row">
+        <select id="pageSize" class="grow" onchange="onPageSize()" title="Nombre de notes par page" aria-label="Taille de page">
+          <option value="6">6 / page</option>
+          <option value="12">12 / page</option>
+          <option value="24">24 / page</option>
+          <option value="all">Tout</option>
+        </select>
+        <span class="count" id="count" aria-live="polite"></span>
+      </div>
+      <div class="gitinfo" id="gitinfo" title="Branche git courante et nombre de notes modifiees non commitees"></div>
+      <div class="batchbar" id="batchbar" hidden>
+        <span class="bcount" id="batchCount" aria-live="polite"></span>
+        <button class="btn-mini" onclick="publish('preview','batch')" title="Publier la selection en preview">Preview</button>
+        <button class="btn-mini" onclick="publish('prod','batch')" title="Publier la selection en production">Prod</button>
+        <button class="btn-mini" onclick="clearSelection()" title="Vider la selection">Vider</button>
+      </div>
+    </div>
+    <div id="list" class="list" tabindex="-1" role="listbox" aria-label="Notes" aria-multiselectable="true"></div>
+    <div class="pager">
+      <button id="prevPage" onclick="changePage(-1)" title="Page precedente" aria-label="Page precedente">‹</button>
+      <span class="pageinfo" id="pageInfo"></span>
+      <button id="nextPage" onclick="changePage(1)" title="Page suivante" aria-label="Page suivante">›</button>
+    </div>
+  </aside>
+
+  <section class="panel" aria-label="Editeur">
+    <div class="meta">
+      <label>Titre FR<input id="f_title" oninput="onTitleInput()" title="Titre affiche en francais"></label>
+      <label>Titre EN<input id="f_titleEn" title="Titre affiche en anglais"></label>
+      <label class="full">Slug (modifiable : renomme FR + EN)<input id="f_slug" oninput="onSlugInput()" spellcheck="false" title="Identifiant du fichier ; le modifier renomme les fichiers FR et EN"></label>
+      <label>Categorie<input id="f_category" list="cats" title="Categorie editoriale de la note">
+        <datalist id="cats">
+          <option>Économie politique</option><option>Démocratie &amp; Société</option><option>Santé</option>
+          <option>Urbanisme &amp; Société</option><option>Philosophie politique</option><option>Création &amp; Méthode</option>
+        </datalist>
+      </label>
+      <label>Date<input id="f_date" type="date" title="Date de publication"></label>
+      <label>Statut<select id="f_status" title="Brouillon : exclu du site. En relecture : exclu, valide. Publie : en ligne.">
+        <option value="draft">draft</option><option value="review">review</option><option value="published">published</option>
+      </select></label>
+      <label>Extrait FR<input id="f_excerpt" title="Resume affiche dans la liste du blog (FR)"></label>
+      <label>Extrait EN<input id="f_excerptEn" title="Resume affiche dans la liste du blog (EN)"></label>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Vues">
+      <button class="tab active" id="tab_fr" role="tab" aria-selected="true" onclick="setView('fr')">FR</button>
+      <button class="tab" id="tab_en" role="tab" aria-selected="false" onclick="setView('en')">EN</button>
+      <button class="tab" id="tab_preview" role="tab" aria-selected="false" onclick="setView('preview')">Apercu</button>
+    </div>
+
+    <div class="editors" id="editors" data-view="fr">
+      <div id="pane_fr" data-pane>
+        <div class="col-head"><span>Francais (FR)</span><span id="fr_words"></span></div>
+        <textarea id="editor_fr" spellcheck="false" oninput="onEdit()" aria-label="Corps francais"></textarea>
+      </div>
+      <div id="pane_en" data-pane>
+        <div class="col-head"><span>English (EN)</span><span id="en_words"></span></div>
+        <textarea id="editor_en" spellcheck="false" oninput="onEdit()" aria-label="Corps anglais"></textarea>
+      </div>
+      <div id="pane_preview" data-pane>
+        <div class="col-head">
+          <span>Apercu</span>
+          <span>
+            <button class="btn-mini" onclick="setPreviewLang('fr')" title="Apercu francais">FR</button>
+            <button class="btn-mini" onclick="setPreviewLang('en')" title="Apercu anglais">EN</button>
+          </span>
+        </div>
+        <div id="preview"></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="ctx" id="ctx" hidden role="menu" aria-label="Actions de la note"></div>
+<div id="log" role="status" aria-live="polite"></div>
+<input type="file" id="imageFile" accept="image/png,image/jpeg,image/webp,image/gif,image/avif" class="sr-only" onchange="onImagePicked()" aria-label="Fichier image">
+
+<script>
+var notes = [];
+var currentSlug = null;
+var dirty = false;
+var loading = false;
+var dirtySlugs = [];
+var gitBranchName = "";
+var baseFrHash = null;
+var baseEnHash = null;
+var autoSlug = true;
+var selected = {};
+var view = "fr";
+var previewLang = "fr";
+var searchTimer = null;
+var ctxSlug = null;
+var state = { q: "", status: "all", sort: "order", dir: "asc", page: 1, size: 6 };
+
+var STATUS_COLORS = { published: "var(--green)", review: "var(--blue)", draft: "var(--orange)" };
+var CAT_COLORS = ["var(--green)", "var(--blue)", "var(--purple)", "var(--orange)", "var(--auburn)"];
+var ALLOWED_SIZES = [6, 12, 24];
+
+function $(id){ return document.getElementById(id); }
+
+function el(tag, cls, text){
+  var e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+
+function catColor(cat){
+  var s = String(cat || "");
+  var h = 0;
+  for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
+  return CAT_COLORS[h % CAT_COLORS.length];
+}
+
+function log(msg, ok){
+  var l = $("log");
+  l.style.display = "block";
+  l.textContent = msg;
+  l.style.color = ok === false ? "var(--auburn)" : "var(--muted-fg)";
+}
+
+function markClean(){ dirty = false; $("newBtn").classList.remove("dirty"); }
+function markDirty(){ if (loading) return; dirty = true; }
+function api(path, opts){ return fetch(path, opts).then(function(r){ return r.json(); }); }
+
+/* ── URL state (shareable view: q, status, sort, dir, page, size) ───────── */
+function persistUrl(){
+  var p = new URLSearchParams();
+  if (state.q) p.set("q", state.q);
+  if (state.status !== "all") p.set("status", state.status);
+  if (state.sort !== "order") p.set("sort", state.sort);
+  if (state.dir !== "asc") p.set("dir", state.dir);
+  if (state.page > 1) p.set("page", String(state.page));
+  if (state.size !== 6) p.set("size", String(state.size));
+  var qs = p.toString();
+  history.replaceState(null, "", qs ? location.pathname + "?" + qs : location.pathname);
+}
+
+function readUrl(){
+  var p = new URLSearchParams(location.search);
+  state.q = p.get("q") || "";
+  state.status = p.get("status") || "all";
+  state.sort = p.get("sort") || "order";
+  state.dir = p.get("dir") === "desc" ? "desc" : "asc";
+  state.page = Math.max(1, parseInt(p.get("page") || "1", 10) || 1);
+  var sz = p.get("size");
+  if (sz === "all") state.size = "all";
+  else state.size = ALLOWED_SIZES.indexOf(parseInt(sz, 10)) >= 0 ? parseInt(sz, 10) : 6;
+  $("search").value = state.q;
+  $("statusFilter").value = state.status;
+  $("sortKey").value = state.sort;
+  $("sortDir").textContent = state.dir === "desc" ? "↑" : "↓";
+  $("pageSize").value = String(state.size);
+}
+
+/* ── Data ───────────────────────────────────────────────────────────────── */
+function loadData(){
+  return api("/api/status").then(function(st){
+    dirtySlugs = st.slugs || [];
+    gitBranchName = st.branch || "";
+    $("gitinfo").textContent = "git: " + gitBranchName + (dirtySlugs.length ? " · " + dirtySlugs.length + " modifiee(s)" : " · propre");
+    return loadNotes();
+  });
+}
+
+function loadNotes(){
+  return api("/api/notes?q=" + encodeURIComponent(state.q)).then(function(list){
+    notes = list;
+    renderList();
+  });
+}
+
+function onSearchInput(){
+  if (searchTimer) clearTimeout(searchTimer);
+  searchTimer = setTimeout(function(){
+    state.q = $("search").value.trim();
+    state.page = 1;
+    loadNotes();
+  }, 250);
+}
+
+function onControlChange(){
+  state.status = $("statusFilter").value;
+  state.sort = $("sortKey").value;
+  state.page = 1;
+  renderList();
+}
+
+function onPageSize(){
+  var v = $("pageSize").value;
+  state.size = v === "all" ? "all" : parseInt(v, 10);
+  state.page = 1;
+  renderList();
+  focusList();
+}
+
+function toggleDir(){
+  state.dir = state.dir === "asc" ? "desc" : "asc";
+  $("sortDir").textContent = state.dir === "desc" ? "↑" : "↓";
+  state.page = 1;
+  renderList();
+  focusList();
+}
+
+/* ── List rendering + pagination (NF-UX-007) ────────────────────────────── */
+function filteredSorted(){
+  var rows = notes.filter(function(n){
+    if (state.status === "draft" && n.status !== "draft") return false;
+    if (state.status === "review" && n.status !== "review") return false;
+    if (state.status === "published" && n.status !== "published") return false;
+    if (state.status === "dirty" && dirtySlugs.indexOf(n.slug) < 0) return false;
+    return true;
+  });
+  var dir = state.dir === "desc" ? -1 : 1;
+  rows.sort(function(a, b){
+    var av, bv;
+    if (state.sort === "title"){ av = a.title.toLowerCase(); bv = b.title.toLowerCase(); }
+    else if (state.sort === "date"){ av = a.date || ""; bv = b.date || ""; }
+    else if (state.sort === "words"){ av = a.words || 0; bv = b.words || 0; }
+    else { av = a.order || 0; bv = b.order || 0; }
+    if (av < bv) return -1 * dir;
+    if (av > bv) return 1 * dir;
+    return a.slug.localeCompare(b.slug);
+  });
+  return rows;
+}
+
+function renderList(){
+  var rows = filteredSorted();
+  var size = state.size === "all" ? (rows.length || 1) : state.size;
+  var totalPages = Math.max(1, Math.ceil(rows.length / size));
+  if (state.page > totalPages) state.page = totalPages;
+  var start = (state.page - 1) * size;
+  var pageRows = state.size === "all" ? rows : rows.slice(start, start + size);
+
+  var list = $("list");
+  list.innerHTML = "";
+
+  if (pageRows.length){
+    var allOnPage = pageRows.every(function(n){ return !!selected[n.slug]; });
+    var sa = el("label", "selectall");
+    var sac = el("input");
+    sac.type = "checkbox"; sac.checked = allOnPage;
+    sac.setAttribute("aria-label", "Tout selectionner sur la page");
+    sac.onchange = function(){
+      pageRows.forEach(function(n){ if (sac.checked) selected[n.slug] = true; else delete selected[n.slug]; });
+      renderList();
+    };
+    sa.appendChild(sac); sa.appendChild(el("span", null, "Tout selectionner"));
+    list.appendChild(sa);
+  }
+
+  pageRows.forEach(function(n){
+    var row = el("div", "note" + (n.slug === currentSlug ? " active" : ""));
+    row.style.setProperty("--cat", catColor(n.category));
+    row.setAttribute("role", "option");
+    row.setAttribute("aria-selected", n.slug === currentSlug ? "true" : "false");
+    var pick = el("input");
+    pick.type = "checkbox"; pick.className = "pick"; pick.checked = !!selected[n.slug];
+    pick.setAttribute("aria-label", "Selectionner " + n.title);
+    pick.onclick = function(ev){ ev.stopPropagation(); if (pick.checked) selected[n.slug] = true; else delete selected[n.slug]; updateBatchBar(); };
+    var body = el("div", "note-body");
+    body.onclick = function(){ openNote(n.slug); };
+    body.oncontextmenu = function(ev){ ev.preventDefault(); openCtx(ev, n.slug); };
+    var t = el("div", "t");
+    t.appendChild(el("span", "dot"));
+    t.appendChild(el("span", "tt", n.title));
+    var badge = el("span", "badge", n.status);
+    badge.style.setProperty("--c", STATUS_COLORS[n.status] || "var(--muted-fg)");
+    t.appendChild(badge);
+    if (dirtySlugs.indexOf(n.slug) >= 0) t.appendChild(el("span", "badge git", "git"));
+    var m = el("div", "m", (n.date || "") + " · " + n.words + " mots · " + (n.category || ""));
+    body.appendChild(t); body.appendChild(m);
+    row.appendChild(pick); row.appendChild(body);
+    list.appendChild(row);
+  });
+
+  if (!pageRows.length) list.appendChild(el("div", "empty", "Aucune note pour ce filtre."));
+
+  $("count").textContent = rows.length + " note(s)";
+  $("pageInfo").textContent = rows.length ? (start + 1) + "–" + (start + pageRows.length) + " / " + rows.length : "0";
+  $("prevPage").disabled = state.page <= 1;
+  $("nextPage").disabled = state.page >= totalPages;
+  updateBatchBar();
+  persistUrl();
+}
+
+function focusList(){ var l = $("list"); l.scrollIntoView({ block: "start" }); l.focus({ preventScroll: true }); }
+
+function changePage(delta){
+  var rows = filteredSorted();
+  var size = state.size === "all" ? (rows.length || 1) : state.size;
+  var totalPages = Math.max(1, Math.ceil(rows.length / size));
+  var next = state.page + delta;
+  if (next < 1 || next > totalPages) return;
+  state.page = next;
+  renderList();
+  focusList();
+}
+
+/* ── Selection / batch (IHM multi-action) ───────────────────────────────── */
+function updateBatchBar(){
+  var count = Object.keys(selected).length;
+  $("batchbar").hidden = count === 0;
+  $("batchCount").textContent = count + " selectionnee(s)";
+}
+function clearSelection(){ selected = {}; renderList(); }
+
+/* ── Context menu ───────────────────────────────────────────────────────── */
+function openCtx(ev, slug){
+  ctxSlug = slug;
+  var menu = $("ctx");
+  menu.innerHTML = "";
+  var items = [
+    ["Ouvrir", function(){ openNote(slug); }],
+    ["Diff", function(){ showDiff(slug); }],
+    ["Historique", function(){ showHistory(slug); }],
+    ["Publier preview", function(){ publishSlug("preview", slug); }],
+    ["Publier prod", function(){ publishSlug("prod", slug); }],
+    ["Supprimer", function(){ deleteSlug(slug); }, true],
+  ];
+  items.forEach(function(it){
+    var b = el("button", it[2] ? "danger" : null, it[0]);
+    b.onclick = function(){ closeCtx(); it[1](); };
+    menu.appendChild(b);
+  });
+  menu.hidden = false;
+  var w = menu.offsetWidth, h = menu.offsetHeight;
+  menu.style.left = Math.min(ev.clientX, window.innerWidth - w - 8) + "px";
+  menu.style.top = Math.min(ev.clientY, window.innerHeight - h - 8) + "px";
+}
+function closeCtx(){ $("ctx").hidden = true; ctxSlug = null; }
+document.addEventListener("mousedown", function(e){ if (!$("ctx").hidden && !$("ctx").contains(e.target)) closeCtx(); });
+document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeCtx(); });
+
+/* ── Editor ─────────────────────────────────────────────────────────────── */
+function setView(v){
+  view = v;
+  var eds = $("editors");
+  eds.setAttribute("data-view", v);
+  eds.classList.toggle("preview-on", v === "preview");
+  ["fr", "en", "preview"].forEach(function(k){
+    var b = $("tab_" + k);
+    var on = k === v;
+    b.classList.toggle("active", on);
+    b.setAttribute("aria-selected", on ? "true" : "false");
+  });
+  if (v === "preview") updatePreview();
+}
+function setPreviewLang(l){ previewLang = l; updatePreview(); }
+function updatePreview(){ $("preview").innerHTML = renderMarkdown(previewLang === "en" ? $("editor_en").value : $("editor_fr").value); }
+
+function openNote(slug){
+  if (dirty && !confirm("Modifications non enregistrees. Continuer et les perdre ?")) return;
+  currentSlug = slug;
+  loading = true;
+  return api("/api/note?slug=" + encodeURIComponent(slug)).then(function(note){
+    $("f_title").value = note.frontmatter.title || "";
+    $("f_titleEn").value = note.frontmatter.titleEn || "";
+    $("f_slug").value = note.slug;
+    $("f_category").value = note.frontmatter.category || "";
+    $("f_date").value = note.frontmatter.date || "";
+    $("f_status").value = note.frontmatter.status || "published";
+    $("f_excerpt").value = note.frontmatter.excerpt || "";
+    $("f_excerptEn").value = note.frontmatter.excerptEn || "";
+    $("editor_fr").value = note.fr;
+    $("editor_en").value = note.en;
+    baseFrHash = note.frHash || null;
+    baseEnHash = note.enHash || null;
+    autoSlug = false;
+    loading = false;
+    onEdit();
+    markClean();
+    renderList();
+  });
+}
+
+function newNote(){
+  if (dirty && !confirm("Modifications non enregistrees. Continuer et les perdre ?")) return;
+  currentSlug = null;
+  loading = true;
+  ["f_title", "f_titleEn", "f_excerpt", "f_excerptEn"].forEach(function(id){ $(id).value = ""; });
+  $("f_slug").value = "";
+  $("f_category").value = "Économie politique";
+  $("f_date").value = new Date().toISOString().slice(0, 10);
+  $("f_status").value = "draft";
+  $("editor_fr").value = "";
+  $("editor_en").value = "";
+  baseFrHash = null; baseEnHash = null; autoSlug = true;
+  loading = false;
+  onEdit();
+  markClean();
+  renderList();
+}
+
+function saveNote(){
+  var slug = $("f_slug").value.trim();
+  if (!slug) { log("Renseigne un slug (a-z, 0-9, tirets).", false); return Promise.resolve(); }
+  if (!/^[a-z0-9][a-z0-9-]*[a-z0-9]$/.test(slug)) { log("Slug invalide (a-z, 0-9, tirets).", false); return Promise.resolve(); }
+  var body = {
+    slug: slug, id: slug, previousSlug: currentSlug,
+    baseFrHash: baseFrHash, baseEnHash: baseEnHash,
+    title: $("f_title").value, titleEn: $("f_titleEn").value,
+    excerpt: $("f_excerpt").value, excerptEn: $("f_excerptEn").value,
+    category: $("f_category").value, date: $("f_date").value, status: $("f_status").value,
+    fr: $("editor_fr").value, en: $("editor_en").value
+  };
+  return api("/api/note", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }).then(function(r){
+    if (r.ok){
+      log("Enregistre: " + r.slug + (r.renamedFrom ? " (renomme depuis " + r.renamedFrom + ")" : ""));
+      currentSlug = r.slug;
+      markClean();
+      return openNote(r.slug).then(loadData);
+    }
+    log("Erreur: " + (r.error || "inconnue"), false);
+  });
+}
+
+function deleteCurrent(){ if (currentSlug) deleteSlug(currentSlug); }
+function deleteSlug(slug){
+  if (!confirm("Supprimer definitivement " + slug + " (FR + EN) ?")) return;
+  api("/api/note?slug=" + encodeURIComponent(slug), { method: "DELETE" }).then(function(r){
+    if (r.ok){ log("Supprime: " + slug); if (currentSlug === slug) currentSlug = null; delete selected[slug]; loadData(); }
+    else log("Erreur: " + (r.error || "inconnue"), false);
+  });
+}
+
+function slugify(s){
+  return String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 90).replace(/-+$/g, "");
+}
+function onTitleInput(){ if (currentSlug === null && autoSlug) $("f_slug").value = slugify($("f_title").value); }
+function onSlugInput(){ autoSlug = false; $("f_slug").value = $("f_slug").value.toLowerCase().replace(/[^a-z0-9-]+/g, "-").replace(/^-+|-+$/g, ""); }
+
+function onEdit(){
+  $("fr_words").textContent = $("editor_fr").value.trim().split(/\s+/).filter(Boolean).length + " mots";
+  $("en_words").textContent = $("editor_en").value.trim().split(/\s+/).filter(Boolean).length + " mots";
+  if (view === "preview") updatePreview();
+  markDirty();
+}
+
+/* ── Actions: validate, diff, history, image, publish ───────────────────── */
+function validate(){
+  log("Validation en cours...");
+  api("/api/validate", { method: "POST" }).then(function(r){ log(r.output, r.ok); });
+}
+
+function showDiff(slug){ slug = slug || currentSlug; if (!slug){ log("Selectionne une note.", false); return; } log("Diff " + slug + "..."); api("/api/diff?slug=" + encodeURIComponent(slug)).then(function(r){ log(r.output || "(aucun changement non committe)", r.ok); }); }
+function showHistory(slug){ slug = slug || currentSlug; if (!slug){ log("Selectionne une note.", false); return; } log("Historique " + slug + "..."); api("/api/history?slug=" + encodeURIComponent(slug)).then(function(r){ log(r.output || "(aucun commit)", r.ok); }); }
+
+function insertImage(){
+  if (!currentSlug){ log("Enregistre d'abord la note avant d'inserer une image.", false); return; }
+  $("imageFile").click();
+}
+function onImagePicked(){
+  var f = $("imageFile").files && $("imageFile").files[0];
+  if (!f) return;
+  var alt = prompt("Texte alternatif (obligatoire) :");
+  if (!alt || !alt.trim()){ log("Texte alternatif requis.", false); $("imageFile").value = ""; return; }
+  var reader = new FileReader();
+  reader.onload = function(){
+    var b64 = String(reader.result).split(",")[1] || "";
+    api("/api/image", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ slug: currentSlug, alt: alt, filename: f.name, dataBase64: b64 }) }).then(function(r){
+      if (r.ok){ insertAtCursor(r.markdown); log("Image ajoutee: " + r.path); }
+      else log("Erreur image: " + (r.error || "inconnue"), false);
+      $("imageFile").value = "";
+    });
+  };
+  reader.readAsDataURL(f);
+}
+function insertAtCursor(text){
+  var ta = view === "en" ? $("editor_en") : $("editor_fr");
+  var start = ta.selectionStart || 0, end = ta.selectionEnd || 0;
+  ta.value = ta.value.slice(0, start) + text + ta.value.slice(end);
+  ta.selectionStart = ta.selectionEnd = start + text.length;
+  ta.focus();
+  onEdit();
+}
+
+function publishSlug(target, slug){ publish(target, "slug", slug); }
+function publish(target, kind, slug){
+  var slugs = null, scope;
+  if (kind === "batch"){
+    slugs = Object.keys(selected);
+    if (!slugs.length) return;
+    scope = slugs.length + " note(s)";
+  } else if (slug || (kind === "scope" && currentSlug)){
+    slugs = [slug || currentSlug];
+    scope = slugs[0];
+  } else {
+    slugs = [];
+    scope = "toutes les notes modifiees";
+  }
+  var msg = prompt("Message de commit:", "blog: update " + (slugs.length === 1 ? slugs[0] : "notes"));
+  if (!msg) return;
+  if (target === "prod" && !confirm("Publier en PROD (push sur la branche principale) ?")) return;
+  log("Publication " + (target === "preview" ? "PREVIEW" : "PROD") + " (" + scope + ")...");
+  api("/api/publish", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ message: msg, target: target, slug: slugs.length === 1 ? slugs[0] : null, slugs: slugs }) }).then(function(r){
+    log(r.output || (r.ok ? "Publie." : "Echec."), r.ok);
+    if (r.ok) selected = {};
+    loadData();
+  });
+}
+
+/* ── Markdown preview (minimal, no dependency) ──────────────────────────── */
+var BT = String.fromCharCode(96);
+function escapeHtml(s){ return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+function inlineMd(s){
+  s = s.replace(new RegExp(BT + "([^" + BT + "]+)" + BT, "g"), "<code>$1</code>");
+  s = s.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+  s = s.replace(/\*([^*]+)\*/g, "<em>$1</em>");
+  s = s.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+  return s;
+}
+function renderMarkdown(md){
+  var lines = escapeHtml(md).split("\n");
+  var out = [], i = 0, list = null, para = [];
+  function flushPara(){ if (para.length){ out.push("<p>" + para.join(" ") + "</p>"); para = []; } }
+  function closeList(){ if (list){ out.push("</" + list + ">"); list = null; } }
+  while (i < lines.length){
+    var line = lines[i];
+    var h = line.match(/^(#{2,4})\s+(.*)$/);
+    var hr = line.match(/^---\s*$/);
+    var ul = line.match(/^[-*]\s+(.*)$/);
+    var ol = line.match(/^\d+\.\s+(.*)$/);
+    var bq = line.match(/^>\s?(.*)$/);
+    var tbl = line.match(/^\|.*\|$/);
+    if (h){ flushPara(); closeList(); out.push("<h" + h[1].length + ">" + inlineMd(h[2]) + "</h" + h[1].length + ">"); }
+    else if (hr){ flushPara(); closeList(); out.push("<hr>"); }
+    else if (tbl){ flushPara(); closeList(); out.push(renderTable(lines, i)); while (i < lines.length && /^\|/.test(lines[i])) i++; i--; }
+    else if (ul || ol){
+      flushPara();
+      var tag = ul ? "ul" : "ol";
+      if (list !== tag){ closeList(); out.push("<" + tag + ">"); list = tag; }
+      out.push("<li>" + inlineMd((ul || ol)[1]) + "</li>");
+    }
+    else if (bq){ flushPara(); closeList(); out.push("<blockquote>" + inlineMd(bq[1]) + "</blockquote>"); }
+    else if (line.trim() === ""){ flushPara(); closeList(); }
+    else { para.push(inlineMd(line)); }
+    i++;
+  }
+  flushPara(); closeList();
+  return out.join("\n");
+}
+function renderTable(lines, start){
+  var html = "<table>";
+  function cells(line){ return line.split("|").map(function(c){ return c.trim(); }).filter(function(c, idx, a){ return !(idx === 0 && c === "") && !(idx === a.length - 1 && c === ""); }); }
+  var header = cells(lines[start]);
+  html += "<thead><tr>" + header.map(function(c){ return "<th>" + c + "</th>"; }).join("") + "</tr></thead><tbody>";
+  var i = start + 1;
+  if (i < lines.length && /^\|\s*:?-+/.test(lines[i])) i++;
+  for (; i < lines.length && /^\|/.test(lines[i]); i++) html += "<tr>" + cells(lines[i]).map(function(c){ return "<td>" + c + "</td>"; }).join("") + "</tr>";
+  html += "</tbody></table>";
+  return html;
+}
+
+/* ── Keyboard shortcuts (IHM multi-action) ──────────────────────────────── */
+window.addEventListener("beforeunload", function(e){ if (dirty){ e.preventDefault(); e.returnValue = ""; } });
+window.addEventListener("keydown", function(e){
+  if ((e.ctrlKey || e.metaKey) && e.key === "s"){ e.preventDefault(); saveNote(); }
+  else if ((e.ctrlKey || e.metaKey) && e.key === "n"){ e.preventDefault(); newNote(); }
+  else if ((e.ctrlKey || e.metaKey) && e.key === "e"){ e.preventDefault(); setView(view === "fr" ? "en" : "fr"); }
+});
+
+readUrl();
+loadData();
+</script>
+</body>
+</html>

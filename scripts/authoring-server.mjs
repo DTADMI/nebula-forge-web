@@ -118,10 +118,44 @@ function fileHash(filePath) {
 // Atomic write: write to a sibling temp file, then rename over the target.
 // A crash leaves either the old file or the new one, never a truncated mix.
 function atomicWrite(filePath, content) {
+  atomicWriteBuffer(filePath, Buffer.from(content, "utf8"));
+}
+
+function atomicWriteBuffer(filePath, buffer) {
   fs.mkdirSync(path.dirname(filePath), { recursive: true });
   const tmp = `${filePath}.${process.pid}.${crypto.randomUUID()}.tmp`;
-  fs.writeFileSync(tmp, content, "utf8");
+  fs.writeFileSync(tmp, buffer);
   fs.renameSync(tmp, filePath);
+}
+
+// Image insertion (RAF): store a validated image under public/blog/media/<slug>/
+// and return the Markdown snippet. SVG is refused (script-bearing XML), the alt
+// text is mandatory, and the size is bounded.
+const IMAGE_TYPES = {
+  ".png": "image/png",
+  ".jpg": "image/jpeg",
+  ".jpeg": "image/jpeg",
+  ".webp": "image/webp",
+  ".gif": "image/gif",
+  ".avif": "image/avif",
+};
+
+function saveImage({ slug, alt, filename, dataBase64, repoRoot = REPO_ROOT }) {
+  if (!SLUG_RE.test(slug)) return { ok: false, error: "invalid slug" };
+  const cleanAlt = String(alt ?? "").trim();
+  if (!cleanAlt) return { ok: false, error: "alt text required" };
+  const ext = path.extname(String(filename ?? "")).toLowerCase();
+  if (!IMAGE_TYPES[ext]) return { ok: false, error: "unsupported image type (png, jpg, webp, gif, avif)" };
+  const buffer = Buffer.from(String(dataBase64 ?? ""), "base64");
+  if (buffer.length === 0) return { ok: false, error: "empty image" };
+  if (buffer.length > 8 * 1024 * 1024) return { ok: false, error: "image too large (max 8 MB)" };
+  const base =
+    path.basename(String(filename), ext).toLowerCase().replace(/[^a-z0-9-]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 60) ||
+    "image";
+  const file = `${Date.now().toString(36)}-${base}${ext}`;
+  const publicPath = `/blog/media/${slug}/${file}`;
+  atomicWriteBuffer(path.join(repoRoot, "public", "blog", "media", slug, file), buffer);
+  return { ok: true, path: publicPath, markdown: `![${cleanAlt}](${publicPath})` };
 }
 
 // Best-effort snapshot before an overwrite (NF-SAFE-002). Git remains the
@@ -155,23 +189,29 @@ function readNote(slug) {
   };
 }
 
-function listNotes() {
+function listNotes(q = "") {
+  const needle = String(q).trim().toLowerCase();
   return fs
     .readdirSync(CONTENT_DIR)
     .filter((f) => f.endsWith(".md") && !f.endsWith(".en.md"))
     .map((f) => {
       const slug = f.replace(/\.md$/, "");
       const note = readNote(slug);
+      const title = note.frontmatter.title ?? slug;
+      const category = note.frontmatter.category ?? "";
       return {
         slug,
-        title: note.frontmatter.title ?? slug,
+        title,
         status: note.frontmatter.status ?? "published",
-        category: note.frontmatter.category ?? "",
+        category,
         date: note.frontmatter.date ?? "",
         order: note.frontmatter.order ?? 0,
         words: note.words,
+        haystack: `${title}\n${slug}\n${category}\n${note.fr}\n${note.en}`.toLowerCase(),
       };
     })
+    .filter((n) => !needle || n.haystack.includes(needle))
+    .map(({ haystack, ...rest }) => rest)
     .sort((a, b) => a.order - b.order);
 }
 
@@ -313,20 +353,33 @@ function runDiff(slug, root = GIT_ROOT, contentDir = CONTENT_DIR) {
   return gitQuiet(["diff", "--", fr, en], root);
 }
 
-function publishGit({ message, target, slug, root = GIT_ROOT, contentDir = CONTENT_DIR }) {
+function runHistory(slug, root = GIT_ROOT, contentDir = CONTENT_DIR) {
+  const fr = path.relative(root, path.join(contentDir, `${slug}.md`));
+  const en = path.relative(root, path.join(contentDir, `${slug}.en.md`));
+  return gitQuiet(["log", "--oneline", "--no-decorate", "-8", "--", fr, en], root);
+}
+
+function publishGit({ message, target, slug = null, slugs, root = GIT_ROOT, contentDir = CONTENT_DIR }) {
+  const slugList = Array.isArray(slugs)
+    ? [...new Set(slugs.filter((s) => SLUG_RE.test(s)))]
+    : slug
+      ? [slug]
+      : [];
   try {
     const dirty = listDirtySlugs(root);
-    const others = slug ? dirty.slugs.filter((s) => s !== slug) : dirty.slugs;
+    const others = slugList.length ? dirty.slugs.filter((s) => !slugList.includes(s)) : dirty.slugs;
 
-    // Stage only the selected note (FR + EN) plus the regenerated data file.
+    // Stage only the selected note(s) (FR + EN) plus the regenerated data file.
     // lib/blog-posts.generated.ts reflects every saved note, so warn when other
     // notes are also uncommitted - their content would ride along in this commit.
     const addPaths = ["lib/blog-posts.generated.ts"];
-    if (slug) {
-      const frPath = path.relative(root, path.join(contentDir, `${slug}.md`));
-      const enPath = path.relative(root, path.join(contentDir, `${slug}.en.md`));
-      if (fs.existsSync(path.join(root, frPath))) addPaths.push(frPath);
-      if (fs.existsSync(path.join(root, enPath))) addPaths.push(enPath);
+    if (slugList.length) {
+      for (const s of slugList) {
+        const frPath = path.relative(root, path.join(contentDir, `${s}.md`));
+        const enPath = path.relative(root, path.join(contentDir, `${s}.en.md`));
+        if (fs.existsSync(path.join(root, frPath))) addPaths.push(frPath);
+        if (fs.existsSync(path.join(root, enPath))) addPaths.push(enPath);
+      }
     } else {
       addPaths.unshift("content/blog");
     }
@@ -340,7 +393,8 @@ function publishGit({ message, target, slug, root = GIT_ROOT, contentDir = CONTE
     let previewUrl = null;
     if (target === "preview") {
       remote = upstreamRemote(root);
-      branch = previewBranchName(slug);
+      const branchKey = slugList.length === 0 ? "all" : slugList.length === 1 ? slugList[0] : "batch";
+      branch = previewBranchName(branchKey);
       pushOut = git(["push", remote, `HEAD:refs/heads/${branch}`], root);
       previewUrl = previewUrlFor(branch);
     } else {
@@ -363,16 +417,17 @@ function publishGit({ message, target, slug, root = GIT_ROOT, contentDir = CONTE
       branch,
       remote,
       previewUrl,
+      slugs: slugList,
     };
   } catch (err) {
     return { ok: false, output: String(err.stdout ?? err.stderr ?? err) };
   }
 }
 
-function runPublish(message, target, slug) {
+function runPublish(message, target, slug, slugs) {
   const check = runValidate();
   if (!check.ok) return { ok: false, output: `Validation failed:\n${check.output}` };
-  return publishGit({ message, target, slug });
+  return publishGit({ message, target, slug, slugs });
 }
 
 // ── HTTP server ─────────────────────────────────────────────────────────────
@@ -412,7 +467,7 @@ function createServer() {
     }
 
     if (url.pathname === "/api/notes" && req.method === "GET") {
-      send(200, listNotes());
+      send(200, listNotes(url.searchParams.get("q") ?? ""));
       return;
     }
 
@@ -485,12 +540,31 @@ function createServer() {
       return;
     }
 
+    if (url.pathname === "/api/history" && req.method === "GET") {
+      const slug = url.searchParams.get("slug") ?? "";
+      if (!SLUG_RE.test(slug)) return send(400, { error: "invalid slug" });
+      send(200, runHistory(slug));
+      return;
+    }
+
+    if (url.pathname === "/api/image" && req.method === "POST") {
+      const body = await readJson(req);
+      send(200, saveImage({
+        slug: body.slug ?? "",
+        alt: body.alt,
+        filename: body.filename,
+        dataBase64: body.dataBase64,
+      }));
+      return;
+    }
+
     if (url.pathname === "/api/publish" && req.method === "POST") {
       const body = await readJson(req);
       const message = body.message || "blog: update notes";
       const target = body.target === "preview" ? "preview" : "prod";
       const slug = typeof body.slug === "string" && SLUG_RE.test(body.slug) ? body.slug : null;
-      send(200, runPublish(message, target, slug));
+      const slugs = Array.isArray(body.slugs) ? body.slugs.filter((s) => typeof s === "string") : undefined;
+      send(200, runPublish(message, target, slug, slugs));
       return;
     }
 
@@ -560,11 +634,13 @@ export {
   hashContent,
   cleanGitEnv,
   createServer,
+  saveImage,
   publishGit,
   runPublish,
   previewBranchName,
   upstreamRemote,
   runDiff,
+  runHistory,
   listDirtySlugs,
   runValidate,
   CONTENT_DIR,
@@ -573,375 +649,5 @@ export {
 
 // ── Editor UI (self-contained HTML/CSS/JS) ─────────────────────────────────
 
-const EDITOR_HTML = `<!doctype html>
-<html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NFW - Notes editor</title>
-<style>
-  :root { color-scheme: dark; }
-  * { box-sizing: border-box; }
-  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:#0b0d10; color:#e5e7eb; }
-  header { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:12px 16px; border-bottom:1px solid #1f2937; background:#111418; position:sticky; top:0; z-index:10; }
-  header h1 { font-size:16px; margin:0; }
-  header .actions { display:flex; gap:8px; }
-  button { cursor:pointer; border:1px solid #374151; background:#1f2937; color:#e5e7eb; padding:8px 14px; border-radius:8px; font-size:13px; }
-  button:hover { background:#374151; }
-  button.primary { background:#2563eb; border-color:#2563eb; }
-  button.primary:hover { background:#1d4ed8; }
-  button.warn { background:#7c2d12; border-color:#9a3412; }
-  button.warn:hover { background:#9a3412; }
-  .wrap { display:grid; grid-template-columns:280px 1fr 1fr; height:calc(100vh - 49px); }
-  .wrap.preview-on { grid-template-columns:280px 1fr 1fr 1fr; }
-  #sidebar { display:flex; flex-direction:column; min-width:0; border-right:1px solid #1f2937; }
-  .filters { display:flex; flex-direction:column; gap:6px; padding:8px; border-bottom:1px solid #1f2937; }
-  .filters input, .filters select { background:#0b0d10; color:#e5e7eb; border:1px solid #374151; border-radius:6px; padding:6px 8px; font-size:12px; }
-  #list { flex:1; overflow-y:auto; padding:8px; }
-  #list .note { padding:8px 10px; border-radius:8px; margin-bottom:4px; cursor:pointer; }
-  #list .note:hover { background:#1f2937; }
-  #list .note.active { background:#1e3a5f; }
-  #list .note .t { font-size:13px; font-weight:600; }
-  #list .note .m { font-size:11px; color:#9ca3af; }
-  .badge { display:inline-block; font-size:10px; padding:1px 6px; border-radius:999px; margin-left:6px; vertical-align:1px; }
-  .badge.draft { background:#7c2d12; color:#fdba74; }
-  .badge.published { background:#14532d; color:#86efac; }
-  .badge.review { background:#1e3a8a; color:#93c5fd; }
-  .col { display:flex; flex-direction:column; min-width:0; }
-  .col + .col { border-left:1px solid #1f2937; }
-  .col-head { padding:8px 12px; font-size:12px; font-weight:600; color:#9ca3af; border-bottom:1px solid #1f2937; display:flex; justify-content:space-between; align-items:center; }
-  textarea { flex:1; background:#0b0d10; color:#e5e7eb; border:none; outline:none; padding:12px; font-family:ui-monospace, "Cascadia Code", Consolas, monospace; font-size:13px; resize:none; line-height:1.5; }
-  #preview { flex:1; overflow-y:auto; padding:16px 20px; background:#101418; line-height:1.6; font-size:15px; }
-  #preview h1,#preview h2,#preview h3 { line-height:1.25; }
-  #preview h2 { font-size:22px; margin-top:26px; }
-  #preview h3 { font-size:18px; margin-top:18px; }
-  #preview blockquote { border-left:3px solid #374151; margin:12px 0; padding:2px 14px; color:#9ca3af; font-style:italic; }
-  #preview table { border-collapse:collapse; width:100%; margin:12px 0; }
-  #preview th,#preview td { border:1px solid #374151; padding:6px 10px; text-align:left; }
-  #preview hr { border:none; border-top:1px solid #374151; margin:20px 0; }
-  #preview a { color:#60a5fa; }
-  .meta { display:grid; grid-template-columns:1fr 1fr; gap:8px; padding:10px 12px; border-bottom:1px solid #1f2937; background:#111418; }
-  .meta label { font-size:11px; color:#9ca3af; display:flex; flex-direction:column; gap:3px; }
-  .meta input, .meta select { background:#0b0d10; color:#e5e7eb; border:1px solid #374151; border-radius:6px; padding:6px 8px; font-size:13px; }
-  .meta .full { grid-column:1 / -1; }
-  #log { position:fixed; bottom:0; left:0; right:0; background:#111418; border-top:1px solid #1f2937; padding:8px 14px; font-family:ui-monospace, monospace; font-size:12px; white-space:pre-wrap; max-height:160px; overflow-y:auto; display:none; }
-  @media (max-width: 900px) {
-    header { flex-wrap:wrap; }
-    .wrap, .wrap.preview-on { grid-template-columns:1fr; height:auto; }
-    #sidebar { border-right:none; border-bottom:1px solid #1f2937; }
-    #list { max-height:220px; }
-    .col + .col { border-left:none; border-top:1px solid #1f2937; }
-    textarea { min-height:320px; }
-  }
-</style>
-</head>
-<body>
-<header>
-  <h1>NFW - Notes editor</h1>
-  <div class="actions">
-    <button id="newBtn" onclick="newNote()">+ Nouvelle note</button>
-    <button onclick="saveNote()">💾 Enregistrer</button>
-    <button id="previewBtn" onclick="togglePreview()">👁 Aperçu</button>
-    <button onclick="validate()">✓ Valider</button>
-    <button class="warn" onclick="deleteCurrent()">🗑 Supprimer</button>
-    <button onclick="showDiff()">≠ Diff</button>
-    <button id="previewPublishBtn" onclick="publish('preview')">👁 Publier preview</button>
-    <button class="primary" onclick="publish('prod')">🚀 Publier prod</button>
-  </div>
-</header>
-<div class="wrap" id="wrap">
-  <div id="sidebar">
-    <div class="filters">
-      <input id="search" placeholder="Rechercher (titre, slug, catégorie)" oninput="renderList()">
-      <select id="statusFilter" onchange="renderList()">
-        <option value="all">Toutes les notes</option>
-        <option value="draft">Brouillons</option>
-        <option value="review">En relecture</option>
-        <option value="published">Publiées</option>
-        <option value="dirty">Modifiées (git)</option>
-      </select>
-      <div id="gitinfo" style="font-size:11px;color:#6b7280"></div>
-    </div>
-    <div id="list"></div>
-  </div>
-  <div class="col">
-    <div class="col-head"><span>Métadonnées</span></div>
-    <div class="meta">
-      <label>Titre FR<input id="f_title" oninput="onTitleInput()"></label>
-      <label>Titre EN<input id="f_titleEn"></label>
-      <label class="full">Slug (modifiable : renomme FR + EN)<input id="f_slug" oninput="onSlugInput()" spellcheck="false"></label>
-      <label>Catégorie<input id="f_category" list="cats"></label>
-      <datalist id="cats"><option>Économie politique</option><option>Démocratie & société</option><option>Santé</option><option>Urbanisme & société</option><option>Philosophie politique</option></datalist>
-      <label>Date<input id="f_date" type="date"></label>
-      <label>Statut<select id="f_status"><option value="draft">draft</option><option value="review">review</option><option value="published">published</option></select></label>
-      <label>Extrait FR<input id="f_excerpt"></label>
-      <label>Extrait EN<input id="f_excerptEn"></label>
-    </div>
-    <div class="col-head"><span>Français (FR)</span><span id="fr_words"></span></div>
-    <textarea id="editor_fr" spellcheck="false" oninput="onEdit()"></textarea>
-  </div>
-  <div class="col">
-    <div class="col-head"><span>English (EN)</span><span id="en_words"></span></div>
-    <textarea id="editor_en" spellcheck="false" oninput="onEdit()"></textarea>
-  </div>
-  <div class="col" style="display:none" id="previewCol">
-    <div class="col-head"><span>Aperçu (FR)</span><button onclick="togglePreview()">masquer</button></div>
-    <div id="preview"></div>
-  </div>
-</div>
-<div id="log"></div>
-
-<script>
-var notes = [];
-var currentSlug = null;
-var dirty = false;
-var loading = false;
-var dirtySlugs = [];
-var gitBranchName = "";
-var baseFrHash = null;
-var baseEnHash = null;
-var autoSlug = true;
-
-function $(id){ return document.getElementById(id); }
-
-function log(msg, ok){ var l=$("log"); l.style.display="block"; l.textContent = msg; l.style.color = ok===false ? "#f87171" : "#9ca3af"; }
-
-function markClean(){ dirty = false; $("newBtn").textContent = "+ Nouvelle note"; }
-function markDirty(){ if(loading) return; dirty = true; $("newBtn").textContent = "+ Nouvelle note •"; }
-
-async function api(path, opts){ var r = await fetch(path, opts); return await r.json(); }
-
-async function loadData(){
-  notes = await api("/api/notes");
-  var st = await api("/api/status");
-  dirtySlugs = st.slugs || [];
-  gitBranchName = st.branch || "";
-  $("gitinfo").textContent = "git: " + gitBranchName + (dirtySlugs.length ? " · " + dirtySlugs.length + " note(s) modifiee(s)" : " · propre");
-  renderList();
-}
-
-function renderList(){
-  var q = ($("search").value || "").toLowerCase().trim();
-  var filter = $("statusFilter").value;
-  var list = $("list"); list.innerHTML = "";
-  var shown = 0;
-  notes.forEach(function(n){
-    if(q && !((n.title+" "+n.slug+" "+(n.category||"")).toLowerCase().includes(q))) return;
-    if(filter === "draft" && n.status !== "draft") return;
-    if(filter === "review" && n.status !== "review") return;
-    if(filter === "published" && n.status === "draft") return;
-    if(filter === "dirty" && dirtySlugs.indexOf(n.slug) < 0) return;
-    shown++;
-    var el = document.createElement("div");
-    el.className = "note" + (n.slug === currentSlug ? " active" : "");
-    var badge = '<span class="badge ' + n.status + '">' + n.status + "</span>";
-    var dirt = dirtySlugs.indexOf(n.slug) >= 0 ? ' <span class="badge" style="background:#78350f;color:#fcd34d">git</span>' : "";
-    el.innerHTML = '<div class="t">' + escapeHtml(n.title) + badge + dirt + "</div>" +
-      '<div class="m">' + n.date + " · " + n.words + " mots · " + escapeHtml(n.category) + "</div>";
-    el.onclick = function(){ openNote(n.slug); };
-    list.appendChild(el);
-  });
-  if(!shown){ list.innerHTML = '<div style="padding:10px;color:#6b7280;font-size:12px">Aucune note.</div>'; }
-}
-
-async function openNote(slug){
-  if(dirty && !confirm("Modifications non enregistrees. Continuer et les perdre ?")) return;
-  currentSlug = slug;
-  loading = true;
-  var note = await api("/api/note?slug=" + encodeURIComponent(slug));
-  $("f_title").value = note.frontmatter.title || "";
-  $("f_titleEn").value = note.frontmatter.titleEn || "";
-  $("f_slug").value = note.slug;
-  $("f_category").value = note.frontmatter.category || "";
-  $("f_date").value = note.frontmatter.date || "";
-  $("f_status").value = note.frontmatter.status || "published";
-  $("f_excerpt").value = note.frontmatter.excerpt || "";
-  $("f_excerptEn").value = note.frontmatter.excerptEn || "";
-  $("editor_fr").value = note.fr;
-  $("editor_en").value = note.en;
-  baseFrHash = note.frHash || null;
-  baseEnHash = note.enHash || null;
-  autoSlug = false;
-  loading = false;
-  onEdit();
-  markClean();
-  renderList();
-}
-
-function newNote(){
-  if(dirty && !confirm("Modifications non enregistrees. Continuer et les perdre ?")) return;
-  currentSlug = null;
-  loading = true;
-  ["f_title","f_titleEn","f_excerpt","f_excerptEn"].forEach(function(id){ $(id).value = ""; });
-  $("f_slug").value = "";
-  $("f_category").value = "Économie politique";
-  $("f_date").value = new Date().toISOString().slice(0,10);
-  $("f_status").value = "draft";
-  $("editor_fr").value = "";
-  $("editor_en").value = "";
-  baseFrHash = null;
-  baseEnHash = null;
-  autoSlug = true;
-  loading = false;
-  onEdit();
-  markClean();
-  renderList();
-}
-
-async function saveNote(){
-  var slug = $("f_slug").value.trim();
-  if(!slug){ log("Renseigne un slug (a-z, 0-9, tirets).", false); return; }
-  if(!/^[a-z0-9][a-z0-9-]*[a-z0-9]$/.test(slug)){ log("Slug invalide (a-z, 0-9, tirets).", false); return; }
-  var body = {
-    slug: slug,
-    id: slug,
-    previousSlug: currentSlug,
-    baseFrHash: baseFrHash,
-    baseEnHash: baseEnHash,
-    title: $("f_title").value,
-    titleEn: $("f_titleEn").value,
-    excerpt: $("f_excerpt").value,
-    excerptEn: $("f_excerptEn").value,
-    category: $("f_category").value,
-    date: $("f_date").value,
-    status: $("f_status").value,
-    fr: $("editor_fr").value,
-    en: $("editor_en").value
-  };
-  var r = await api("/api/note", { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify(body) });
-  if(r.ok){
-    log("Enregistre: " + r.slug + (r.renamedFrom ? " (renomme depuis " + r.renamedFrom + ")" : ""));
-    currentSlug = r.slug;
-    markClean();
-    await openNote(r.slug);
-    loadData();
-  }
-  else { log("Erreur: " + (r.error || "inconnue"), false); }
-}
-
-function slugify(s){
-  return String(s||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase()
-    .replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,90).replace(/-+$/g,"");
-}
-
-function onTitleInput(){
-  if(currentSlug === null && autoSlug){ $("f_slug").value = slugify($("f_title").value); }
-}
-
-function onSlugInput(){
-  autoSlug = false;
-  $("f_slug").value = $("f_slug").value.toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/^-+|-+$/g,"");
-}
-
-async function deleteCurrent(){
-  if(!currentSlug){ log("Aucune note selectionnee.", false); return; }
-  if(!confirm("Supprimer definitivement " + currentSlug + " (FR + EN) ?")) return;
-  var r = await api("/api/note?slug=" + encodeURIComponent(currentSlug), { method:"DELETE" });
-  if(r.ok){ log("Supprime: " + currentSlug); currentSlug = null; markClean(); loadData(); }
-  else { log("Erreur: " + (r.error || "inconnue"), false); }
-}
-
-async function validate(){
-  log("Validation en cours...");
-  var r = await api("/api/validate", { method:"POST" });
-  log(r.output, r.ok);
-}
-
-async function publish(target){
-  var targetLabel = target === "preview" ? "PREVIEW" : "PROD";
-  var scope = currentSlug || "toutes les notes modifiees";
-  var msg = prompt("Message de commit:", "blog: update " + (currentSlug || "notes"));
-  if(!msg) return;
-  if(target === "prod" && !confirm("Publier en PROD (push sur la branche principale) ?")) return;
-  log("Publication " + targetLabel + " en cours (" + scope + ")...");
-  var r = await api("/api/publish", { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({ message: msg, slug: currentSlug, target: target }) });
-  log(r.output || (r.ok ? "Publie." : "Echec."), r.ok);
-  loadData();
-}
-
-async function showDiff(){
-  if(!currentSlug){ log("Selectionne une note pour voir son diff.", false); return; }
-  log("Diff pour " + currentSlug + "...");
-  var r = await api("/api/diff?slug=" + encodeURIComponent(currentSlug));
-  log(r.output || "(aucun changement non committe)", r.ok);
-}
-
-function togglePreview(){
-  var c=$("previewCol");
-  var on = c.style.display === "none";
-  c.style.display = on ? "" : "none";
-  $("wrap").className = "wrap" + (on ? " preview-on" : "");
-  $("previewBtn").textContent = on ? "👁 Masquer" : "👁 Aperçu";
-  onEdit();
-}
-
-function onEdit(){
-  $("fr_words").textContent = $("editor_fr").value.trim().split(/\\s+/).filter(Boolean).length + " mots";
-  $("en_words").textContent = $("editor_en").value.trim().split(/\\s+/).filter(Boolean).length + " mots";
-  $("preview").innerHTML = renderMarkdown($("editor_fr").value);
-  markDirty();
-}
-
-window.addEventListener("beforeunload", function(e){ if(dirty){ e.preventDefault(); e.returnValue = ""; } });
-window.addEventListener("keydown", function(e){ if((e.ctrlKey||e.metaKey) && e.key === "s"){ e.preventDefault(); saveNote(); } });
-
-loadData();
-
-function escapeHtml(s){ return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
-
-function inlineMd(s){
-  s = s.replace(/\\\`([^\`]+)\\\`/g, "<code>$1</code>");
-  s = s.replace(/\\*\\*([^*]+)\\*\\*/g, "<strong>$1</strong>");
-  s = s.replace(/\\*([^*]+)\\*/g, "<em>$1</em>");
-  s = s.replace(/\\[([^\\]]+)\\]\\(([^)]+)\\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
-  return s;
-}
-
-function renderMarkdown(md){
-  var lines = escapeHtml(md).split("\\n");
-  var out = []; var i = 0; var list = null; var para = [];
-  function flushPara(){ if(para.length){ out.push("<p>" + para.join(" ") + "</p>"); para = []; } }
-  function closeList(){ if(list){ out.push("</" + list + ">"); list = null; } }
-  while(i < lines.length){
-    var line = lines[i];
-    var h = line.match(/^(#{2,4})\\s+(.*)$/);
-    var hr = line.match(/^---\\s*$/);
-    var ul = line.match(/^[-*]\\s+(.*)$/);
-    var ol = line.match(/^\\d+\\.\\s+(.*)$/);
-    var bq = line.match(/^>\\s?(.*)$/);
-    var tbl = line.match(/^\\|.*\\|$/);
-    if(h){ flushPara(); closeList(); out.push("<h" + h[1].length + ">" + inlineMd(h[2]) + "</h" + h[1].length + ">"); }
-    else if(hr){ flushPara(); closeList(); out.push("<hr>"); }
-    else if(tbl){ flushPara(); closeList(); out.push(renderTable(lines, i)); while(i < lines.length && /^\\|/.test(lines[i])) i++; i--; }
-    else if(ul || ol){
-      flushPara();
-      var tag = ul ? "ul" : "ol";
-      if(list !== tag){ closeList(); out.push("<" + tag + ">"); list = tag; }
-      out.push("<li>" + inlineMd((ul||ol)[1]) + "</li>");
-    }
-    else if(bq){ flushPara(); closeList(); out.push("<blockquote>" + inlineMd(bq[1]) + "</blockquote>"); }
-    else if(line.trim() === ""){ flushPara(); closeList(); }
-    else { para.push(inlineMd(line)); }
-    i++;
-  }
-  flushPara(); closeList();
-  return out.join("\\n");
-}
-
-function renderTable(lines, start){
-  var html = "<table>";
-  var header = lines[start].split("|").map(function(c){return c.trim();}).filter(function(c,i,a){return !(i===0&&c==="")&&!(i===a.length-1&&c==="");});
-  html += "<thead><tr>" + header.map(function(c){return "<th>" + c + "</th>";}).join("") + "</tr></thead><tbody>";
-  var i = start + 1;
-  if(i < lines.length && /^\\|\\s*:?-+/.test(lines[i])) i++; // skip separator
-  for(; i < lines.length && /^\\|/.test(lines[i]); i++){
-    var cells = lines[i].split("|").map(function(c){return c.trim();}).filter(function(c,idx,a){return !(idx===0&&c==="")&&!(idx===a.length-1&&c==="");});
-    html += "<tr>" + cells.map(function(c){return "<td>" + c + "</td>";}).join("") + "</tr>";
-  }
-  html += "</tbody></table>";
-  return html;
-}
-
-</script>
-</body>
-</html>`;
+// Editor UI lives in its own file so it is real HTML/CSS/JS (no template-literal escaping).
+const EDITOR_HTML = fs.readFileSync(path.join(__dirname, "authoring-editor.html"), "utf8");

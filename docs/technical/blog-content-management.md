@@ -196,16 +196,53 @@ publication (branche preview poussée dans un dépôt git temporaire, commit pro
 le diff et le statut `review`. `tests/unit/audit-blog-pathos.test.ts` protège
 l'heuristique de registre du script d'audit.
 
+### Phase 2quinquies : conformité visuelle NF et fin du RAF (2026-10-02)
+
+Évaluation de l'interface contre les règles visuelles transverses
+(`ux-compaction`, `visual-noise-reduction`, `responsive-data-display`,
+`form-field-tooltips`, `ihm-multi-action`, NF-UX-001/002/003/005/007/008).
+Manquements trouvés et corrigés :
+
+| Règle | Manquement | Correction |
+| --- | --- | --- |
+| NF-UX-007 (listes) | 85 notes en défilement continu, ni pagination, ni sélecteur de taille, ni tri, ni état d'URL | Pagination + taille 6/12/24/tout, tri (ordre/date/titre/mots) + sens, retour en haut + focus, état dans l'URL |
+| NF-UX-008 (couleurs) | Bleus/gris génériques, aucune distinction par statut/catégorie | Palette NF (royal-green/blue/purple/orange/auburn), couleur distincte par statut et par catégorie, survol par couleur |
+| NF-UX-002 (compaction) | Toolbar à 7 boutons libellés qui déborde | Icône + libellé masqué < 1024 px, `aria-label` + `title`, cibles ≥ 38 px |
+| NF-UX-005 / tooltips | Aucun tooltip de champ ou de bouton | `title` sur chaque champ, bouton et action, avec raccourci clavier |
+| visual-noise-reduction | Barre d'actions secondaires toujours visible | Preview/Prod groupés, barre de lot contextuelle, divulgation progressive |
+| `prefers-reduced-motion` | Aucune prise en compte | Transitions CSS annulées sous `prefers-reduced-motion` |
+| ihm-multi-action | Une seule modalité, pas de lot | Sélection multiple + publication en lot, menu contextuel (clic droit), raccourcis Ctrl+S/N/E |
+
+Fin du RAF (backlog) :
+
+- **Recherche plein texte** dans le titre, le corps et la catégorie (`GET /api/notes?q=`, filtrage serveur).
+- **Publication en lot** : sélection de plusieurs notes, puis Preview ou Prod sur la sélection (`publishGit({ slugs })`, branche `preview/batch`).
+- **Insertion d'images** avec texte alternatif obligatoire (`POST /api/image` ; png/jpg/webp/gif/avif, SVG refusé, max 8 Mo) ; le Markdown est inséré au curseur.
+- **Historique git par note** (`GET /api/history?slug=`).
+- **Aperçu EN** (bascule FR/EN dans le panneau d'aperçu).
+
+L'interface est passée dans un fichier dédié `scripts/authoring-editor.html`
+(vrai HTML/CSS/JS, plus aucun échappement de template literal), servi tel quel
+par le serveur.
+
+Vérification : serveur local + Playwright à **320 / 768 / 1280 px** - aucun
+contrôle rogné, aucun débordement significatif (1 px sous-pixel), pagination
+1–6 -> 7–12, sélection multiple visible, aucune erreur console. Le test HTTP
+vérifie aussi la palette, `prefers-reduced-motion`, la pagination,
+`aria-multiselectable`, `aria-label` et `title`.
+
+**Exception documentée (i18n)** : cet outil est un poste de travail local
+mono-opérateur, jamais déployé ni exposé ; ses libellés restent en français et
+ne passent pas par le système i18n du site, qui s'applique aux surfaces produit.
+Le documenter évite une conformité fictive.
+
 ### Backlog (non implémenté, priorisé)
 
 | Priorité | Fonctionnalité | Notes |
 | --- | --- | --- |
-| Moyenne | Publication en lot de tous les brouillons validés | La publication sans note sélectionnée stage tout `content/blog` ; une sélection multiple et un panneau de relecture restent à faire |
-| Moyenne | Aperçu EN + aperçu côte à côte | Le rendu FR est déjà là |
-| Moyenne | Recherche plein texte dans le corps des notes | Actuellement limitée au titre/slug/catégorie |
-| Basse | Historique git par note (`git log -p -- <slug>.md`) | Confort de relecture |
-| Basse | Gestion/insertion d'images avec texte alternatif | Le garde-fou exige déjà un `alt` non vide |
 | Basse | Export d'une note (PDF/HTML) | Hors périmètre éditorial actuel |
+| Basse | Historique git complet (`git log -p`) | L'historique court (`-8`) est en place |
+| Basse | Aperçu côte à côte sur très grand écran | L'aperçu est déjà une 3e colonne au-delà de 1024 px |
 
 ### Évolution future (optionnelle)
 
