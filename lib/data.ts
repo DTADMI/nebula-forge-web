@@ -18,10 +18,10 @@ export function getDefaultProjects(): UpcomingProject[] {
   }));
 }
 
-// Published notes only (status: "draft" are excluded from the public site,
-// sitemap and static generation). getBlogPost() still resolves any slug.
+// Published notes only (status "draft" and "review" are excluded from the
+// public site, sitemap and static generation). getBlogPost() still resolves any slug.
 export function getBlogPosts(): BlogPost[] {
-  return BLOG_POSTS.filter((p) => p.status !== "draft");
+  return BLOG_POSTS.filter((p) => p.status !== "draft" && p.status !== "review");
 }
 
 export function getBlogPost(slug: string): BlogPost | null {

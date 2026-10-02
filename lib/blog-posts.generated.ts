@@ -11,7 +11,7 @@ export interface BlogPost {
   contentEn?: string | null;
   category: string | null;
   date: string;
-  status?: "draft" | "published";
+  status?: "draft" | "review" | "published";
   slug: string;
 }
 

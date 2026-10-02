@@ -166,12 +166,41 @@ Tests : `tests/unit/authoring-server.test.ts` couvre désormais l'**API HTTP**
 conflit d'édition externe (409). Le serveur reste **localhost uniquement** et
 n'est jamais déployé.
 
+### Phase 2quater : workflow éditorial et publication preview/prod (2026-10-02)
+
+L'outil couvre le cycle complet d'un CMS git-based (le standard du marché :
+TinaCMS, Decap, Sveltia, Keystatic), avec **trois statuts** et **deux cibles de
+publication** :
+
+| Statut | Sur le site | Validé par `check:blog` |
+| --- | --- | --- |
+| `draft` | Exclu | Ignoré (brouillon) |
+| `review` | Exclu | Oui (relu avant approbation) |
+| `published` | Publié | Oui |
+
+- **Preview** : commit local puis push sur une branche dédiée `preview/<slug>`
+  (stable par note). L'hébergeur (Vercel) construit un deploy preview sans
+  toucher à la production ; une seconde preview fast-forward la même branche.
+- **Prod** : commit local puis `git push` sur la branche amont (production).
+- **Diff** : `GET /api/diff?slug=` renvoie le diff git du couple FR + EN, pour
+  relire avant de publier.
+- **URL de preview** : définir `NFW_PREVIEW_URL_TEMPLATE` (avec `{branch}`) pour
+  afficher directement l'URL, par exemple
+  `https://nebula-forge-web-git-{branch}-darke.vercel.app`. Sinon l'outil affiche
+  la branche et Vercel fournit l'URL dans son tableau de bord.
+- **`NF_AUTHOR_GIT_ROOT`** : pointe les opérations git vers un autre dépôt
+  (tests). Usage normal : non défini.
+
+Tests : `tests/unit/authoring-server.test.ts` couvre l'API HTTP, les cibles de
+publication (branche preview poussée dans un dépôt git temporaire, commit prod),
+le diff et le statut `review`. `tests/unit/audit-blog-pathos.test.ts` protège
+l'heuristique de registre du script d'audit.
+
 ### Backlog (non implémenté, priorisé)
 
 | Priorité | Fonctionnalité | Notes |
 | --- | --- | --- |
-| Haute | Statut `review` (rédigé -> relecture -> publié) | Exige `status: draft \| review \| published` et la mise à jour du filtre `getBlogPosts()` |
-| Moyenne | Publication en lot de tous les brouillons validés | Utile après une série de relectures |
+| Moyenne | Publication en lot de tous les brouillons validés | La publication sans note sélectionnée stage tout `content/blog` ; une sélection multiple et un panneau de relecture restent à faire |
 | Moyenne | Aperçu EN + aperçu côte à côte | Le rendu FR est déjà là |
 | Moyenne | Recherche plein texte dans le corps des notes | Actuellement limitée au titre/slug/catégorie |
 | Basse | Historique git par note (`git log -p -- <slug>.md`) | Confort de relecture |

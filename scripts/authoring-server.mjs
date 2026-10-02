@@ -29,6 +29,11 @@ const REPO_ROOT = path.resolve(__dirname, "..");
 const CONTENT_DIR = process.env.NF_AUTHOR_CONTENT_DIR
   ? path.resolve(process.env.NF_AUTHOR_CONTENT_DIR)
   : path.join(REPO_ROOT, "content", "blog");
+// Git operations can be pointed at another repository root (tests). Normal use
+// leaves this unset and runs in the NFW repo itself.
+const GIT_ROOT = process.env.NF_AUTHOR_GIT_ROOT
+  ? path.resolve(process.env.NF_AUTHOR_GIT_ROOT)
+  : REPO_ROOT;
 const PORT = Number(process.env.NF_AUTHOR_PORT || 8787);
 const HOST = "127.0.0.1";
 const BACKUP_DIR = path.join(REPO_ROOT, ".cache", "authoring-backups");
@@ -60,10 +65,30 @@ function hostAllowed(req) {
 // header (curl, same-origin GET) are allowed.
 const LOOPBACK_ORIGIN_RE = /^https?:\/\/(127\.0\.0\.1|localhost|\[::1\])(:\d+)?$/;
 
-function git(args) {
+// Git exports GIT_DIR, GIT_INDEX_FILE, GIT_WORK_TREE, ... to hooks. A test or a
+// tool that shells out to git for another root would silently inherit those and
+// operate on the CALLER's repository (incident 2026-10-02: a pre-commit test
+// hit the real repo and broke the commit). Strip them so `cwd` is authoritative.
+const GIT_ENV_KEYS = [
+  "GIT_DIR",
+  "GIT_INDEX_FILE",
+  "GIT_WORK_TREE",
+  "GIT_PREFIX",
+  "GIT_OBJECT_DIRECTORY",
+  "GIT_ALTERNATE_OBJECT_DIRECTORIES",
+  "GIT_COMMON_DIR",
+];
+
+function cleanGitEnv(base = process.env) {
+  const env = { ...base };
+  for (const key of GIT_ENV_KEYS) delete env[key];
+  return env;
+}
+
+function git(args, root = GIT_ROOT) {
   // execFileSync (not execSync): arguments are passed as an array, so a commit
   // message can never be interpreted by the shell (no `$()`, backticks, pipes).
-  return execFileSync("git", args, { cwd: REPO_ROOT, encoding: "utf8" });
+  return execFileSync("git", args, { cwd: root, encoding: "utf8", env: cleanGitEnv() });
 }
 
 // ── helpers ────────────────────────────────────────────────────────────────
@@ -168,9 +193,9 @@ function nextOrder() {
   return listNotes().reduce((max, n) => Math.max(max, n.order || 0), 0) + 1;
 }
 
-function gitQuiet(args) {
+function gitQuiet(args, root = GIT_ROOT) {
   try {
-    return { ok: true, output: git(args) };
+    return { ok: true, output: git(args, root) };
   } catch (err) {
     return { ok: false, output: String(err.stdout ?? err.stderr ?? err) };
   }
@@ -217,10 +242,10 @@ function checkConflict(slug, baseFrHash, baseEnHash) {
   return null;
 }
 
-function listDirtySlugs() {
+function listDirtySlugs(root = GIT_ROOT) {
   // Slugs with uncommitted changes under content/blog, plus whether the
   // generated file itself is dirty. Used by the UI and by per-note publish.
-  const result = gitQuiet(["status", "--porcelain", "--", "content/blog", "lib/blog-posts.generated.ts"]);
+  const result = gitQuiet(["status", "--porcelain", "--", "content/blog", "lib/blog-posts.generated.ts"], root);
   if (!result.ok) return { slugs: [], generated: false, ok: false };
   const slugs = new Set();
   let generated = false;
@@ -237,8 +262,8 @@ function listDirtySlugs() {
   return { slugs: [...slugs], generated, ok: true };
 }
 
-function gitBranch() {
-  const result = gitQuiet(["rev-parse", "--abbrev-ref", "HEAD"]);
+function gitBranch(root = GIT_ROOT) {
+  const result = gitQuiet(["rev-parse", "--abbrev-ref", "HEAD"], root);
   return result.ok ? result.output.trim() : "";
 }
 
@@ -252,12 +277,45 @@ function runValidate() {
   }
 }
 
-function runPublish(message, push, slug) {
-  try {
-    const check = runValidate();
-    if (!check.ok) return { ok: false, output: `Validation failed:\n${check.output}` };
+function upstreamRemote(root = GIT_ROOT) {
+  const upstream = gitQuiet(["rev-parse", "--abbrev-ref", "--symbolic-full-name", "@{u}"], root);
+  if (upstream.ok && upstream.output.includes("/")) {
+    return upstream.output.trim().split("/")[0];
+  }
+  const remotes = gitQuiet(["remote"], root);
+  if (remotes.ok) {
+    const list = remotes.output.trim().split("\n").filter(Boolean);
+    if (list.includes("origin")) return "origin";
+    if (list[0]) return list[0];
+  }
+  return "origin";
+}
 
-    const dirty = listDirtySlugs();
+// A preview is pushed to a dedicated branch so the host (Vercel) builds a
+// deploy preview without touching the production branch. The name is stable
+// per note so a second preview fast-forwards the same branch.
+function previewBranchName(slug) {
+  const safe = slug && SLUG_RE.test(slug) ? slug : "all";
+  return `preview/${safe}`;
+}
+
+// Optional: set NFW_PREVIEW_URL_TEMPLATE (with a {branch} placeholder) to have
+// the tool print the deploy-preview URL, e.g.
+//   https://nebula-forge-web-git-{branch}-darke.vercel.app
+function previewUrlFor(branch) {
+  const template = process.env.NFW_PREVIEW_URL_TEMPLATE;
+  return template ? template.replace("{branch}", branch) : null;
+}
+
+function runDiff(slug, root = GIT_ROOT, contentDir = CONTENT_DIR) {
+  const fr = path.relative(root, path.join(contentDir, `${slug}.md`));
+  const en = path.relative(root, path.join(contentDir, `${slug}.en.md`));
+  return gitQuiet(["diff", "--", fr, en], root);
+}
+
+function publishGit({ message, target, slug, root = GIT_ROOT, contentDir = CONTENT_DIR }) {
+  try {
+    const dirty = listDirtySlugs(root);
     const others = slug ? dirty.slugs.filter((s) => s !== slug) : dirty.slugs;
 
     // Stage only the selected note (FR + EN) plus the regenerated data file.
@@ -265,26 +323,56 @@ function runPublish(message, push, slug) {
     // notes are also uncommitted - their content would ride along in this commit.
     const addPaths = ["lib/blog-posts.generated.ts"];
     if (slug) {
-      const frPath = path.relative(REPO_ROOT, path.join(CONTENT_DIR, `${slug}.md`));
-      const enPath = path.relative(REPO_ROOT, path.join(CONTENT_DIR, `${slug}.en.md`));
-      if (fs.existsSync(path.join(REPO_ROOT, frPath))) addPaths.push(frPath);
-      if (fs.existsSync(path.join(REPO_ROOT, enPath))) addPaths.push(enPath);
+      const frPath = path.relative(root, path.join(contentDir, `${slug}.md`));
+      const enPath = path.relative(root, path.join(contentDir, `${slug}.en.md`));
+      if (fs.existsSync(path.join(root, frPath))) addPaths.push(frPath);
+      if (fs.existsSync(path.join(root, enPath))) addPaths.push(enPath);
     } else {
       addPaths.unshift("content/blog");
     }
 
-    git(["add", "--", ...addPaths]);
-    const commit = git(["commit", "-m", message]);
+    git(["add", "--", ...addPaths], root);
+    const commit = git(["commit", "-m", message], root);
+
     let pushOut = "";
-    if (push) pushOut = git(["push"]);
+    let branch = gitBranch(root);
+    let remote = null;
+    let previewUrl = null;
+    if (target === "preview") {
+      remote = upstreamRemote(root);
+      branch = previewBranchName(slug);
+      pushOut = git(["push", remote, `HEAD:refs/heads/${branch}`], root);
+      previewUrl = previewUrlFor(branch);
+    } else {
+      pushOut = git(["push"], root);
+    }
 
     const warning = others.length
       ? `\n\nAttention: ${others.length} autre(s) note(s) modifiee(s) non incluse(s) dans ce commit: ${others.join(", ")}.`
       : "";
-    return { ok: true, output: `${commit.trim()}${pushOut ? "\n" + pushOut.trim() : ""}${warning}` };
+    const previewLine =
+      target === "preview"
+        ? `\n\nPreview: branche ${branch} poussee sur ${remote}.` +
+          (previewUrl
+            ? `\n${previewUrl}`
+            : " Le deploiement preview apparaitra dans le tableau de bord Vercel.")
+        : "";
+    return {
+      ok: true,
+      output: `${commit.trim()}${pushOut ? "\n" + pushOut.trim() : ""}${previewLine}${warning}`,
+      branch,
+      remote,
+      previewUrl,
+    };
   } catch (err) {
     return { ok: false, output: String(err.stdout ?? err.stderr ?? err) };
   }
+}
+
+function runPublish(message, target, slug) {
+  const check = runValidate();
+  if (!check.ok) return { ok: false, output: `Validation failed:\n${check.output}` };
+  return publishGit({ message, target, slug });
 }
 
 // ── HTTP server ─────────────────────────────────────────────────────────────
@@ -377,7 +465,7 @@ function createServer() {
         excerptEn: body.excerptEn || null,
         category: body.category || null,
         date: body.date || new Date().toISOString().slice(0, 10),
-        status: body.status === "draft" ? "draft" : "published",
+        status: ["draft", "review", "published"].includes(body.status) ? body.status : "published",
         slug,
       };
       writeNote({ slug, frontmatter, fr: body.fr ?? "", en: body.en ?? "" });
@@ -390,11 +478,19 @@ function createServer() {
       return;
     }
 
+    if (url.pathname === "/api/diff" && req.method === "GET") {
+      const slug = url.searchParams.get("slug") ?? "";
+      if (!SLUG_RE.test(slug)) return send(400, { error: "invalid slug" });
+      send(200, runDiff(slug));
+      return;
+    }
+
     if (url.pathname === "/api/publish" && req.method === "POST") {
       const body = await readJson(req);
       const message = body.message || "blog: update notes";
+      const target = body.target === "preview" ? "preview" : "prod";
       const slug = typeof body.slug === "string" && SLUG_RE.test(body.slug) ? body.slug : null;
-      send(200, runPublish(message, Boolean(body.push), slug));
+      send(200, runPublish(message, target, slug));
       return;
     }
 
@@ -462,7 +558,13 @@ export {
   renameNote,
   checkConflict,
   hashContent,
+  cleanGitEnv,
   createServer,
+  publishGit,
+  runPublish,
+  previewBranchName,
+  upstreamRemote,
+  runDiff,
   listDirtySlugs,
   runValidate,
   CONTENT_DIR,
@@ -504,6 +606,7 @@ const EDITOR_HTML = `<!doctype html>
   .badge { display:inline-block; font-size:10px; padding:1px 6px; border-radius:999px; margin-left:6px; vertical-align:1px; }
   .badge.draft { background:#7c2d12; color:#fdba74; }
   .badge.published { background:#14532d; color:#86efac; }
+  .badge.review { background:#1e3a8a; color:#93c5fd; }
   .col { display:flex; flex-direction:column; min-width:0; }
   .col + .col { border-left:1px solid #1f2937; }
   .col-head { padding:8px 12px; font-size:12px; font-weight:600; color:#9ca3af; border-bottom:1px solid #1f2937; display:flex; justify-content:space-between; align-items:center; }
@@ -541,7 +644,9 @@ const EDITOR_HTML = `<!doctype html>
     <button id="previewBtn" onclick="togglePreview()">👁 Aperçu</button>
     <button onclick="validate()">✓ Valider</button>
     <button class="warn" onclick="deleteCurrent()">🗑 Supprimer</button>
-    <button class="warn" onclick="publish()">🚀 Publier (git commit)</button>
+    <button onclick="showDiff()">≠ Diff</button>
+    <button id="previewPublishBtn" onclick="publish('preview')">👁 Publier preview</button>
+    <button class="primary" onclick="publish('prod')">🚀 Publier prod</button>
   </div>
 </header>
 <div class="wrap" id="wrap">
@@ -551,6 +656,7 @@ const EDITOR_HTML = `<!doctype html>
       <select id="statusFilter" onchange="renderList()">
         <option value="all">Toutes les notes</option>
         <option value="draft">Brouillons</option>
+        <option value="review">En relecture</option>
         <option value="published">Publiées</option>
         <option value="dirty">Modifiées (git)</option>
       </select>
@@ -567,7 +673,7 @@ const EDITOR_HTML = `<!doctype html>
       <label>Catégorie<input id="f_category" list="cats"></label>
       <datalist id="cats"><option>Économie politique</option><option>Démocratie & société</option><option>Santé</option><option>Urbanisme & société</option><option>Philosophie politique</option></datalist>
       <label>Date<input id="f_date" type="date"></label>
-      <label>Statut<select id="f_status"><option value="published">published</option><option value="draft">draft</option></select></label>
+      <label>Statut<select id="f_status"><option value="draft">draft</option><option value="review">review</option><option value="published">published</option></select></label>
       <label>Extrait FR<input id="f_excerpt"></label>
       <label>Extrait EN<input id="f_excerptEn"></label>
     </div>
@@ -622,6 +728,7 @@ function renderList(){
   notes.forEach(function(n){
     if(q && !((n.title+" "+n.slug+" "+(n.category||"")).toLowerCase().includes(q))) return;
     if(filter === "draft" && n.status !== "draft") return;
+    if(filter === "review" && n.status !== "review") return;
     if(filter === "published" && n.status === "draft") return;
     if(filter === "dirty" && dirtySlugs.indexOf(n.slug) < 0) return;
     shown++;
@@ -740,15 +847,23 @@ async function validate(){
   log(r.output, r.ok);
 }
 
-async function publish(){
-  var target = currentSlug || "toutes les notes";
+async function publish(target){
+  var targetLabel = target === "preview" ? "PREVIEW" : "PROD";
+  var scope = currentSlug || "toutes les notes modifiees";
   var msg = prompt("Message de commit:", "blog: update " + (currentSlug || "notes"));
   if(!msg) return;
-  var push = confirm("Pousser (git push) apres le commit ?");
-  log("Publication en cours (" + target + ")...");
-  var r = await api("/api/publish", { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({ message: msg, push: push, slug: currentSlug }) });
-  log(r.output, r.ok);
+  if(target === "prod" && !confirm("Publier en PROD (push sur la branche principale) ?")) return;
+  log("Publication " + targetLabel + " en cours (" + scope + ")...");
+  var r = await api("/api/publish", { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({ message: msg, slug: currentSlug, target: target }) });
+  log(r.output || (r.ok ? "Publie." : "Echec."), r.ok);
   loadData();
+}
+
+async function showDiff(){
+  if(!currentSlug){ log("Selectionne une note pour voir son diff.", false); return; }
+  log("Diff pour " + currentSlug + "...");
+  var r = await api("/api/diff?slug=" + encodeURIComponent(currentSlug));
+  log(r.output || "(aucun changement non committe)", r.ok);
 }
 
 function togglePreview(){

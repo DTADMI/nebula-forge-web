@@ -4,6 +4,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import type { Server } from "node:http";
+import { execFileSync } from "node:child_process";
 
 // The authoring server reads CONTENT_DIR at import time, so the sandbox env var
 // must be set before the dynamic import below.
@@ -26,6 +27,15 @@ interface AuthoringModule {
   renameNote: (oldSlug: string, newSlug: string) => { ok: boolean; error?: string };
   hashContent: (text: string) => string;
   createServer: () => Server;
+  previewBranchName: (slug: string | null) => string;
+  publishGit: (opts: {
+    message: string;
+    target: "preview" | "prod";
+    slug: string | null;
+    root: string;
+    contentDir: string;
+  }) => { ok: boolean; branch?: string; output: string };
+  runDiff: (slug: string, root: string, contentDir: string) => { ok: boolean; output: string };
 }
 
 const FR = `---\nid: test-note\norder: 5\ntitle: "Titre test"\ntitleEn: "Test title"\ncategory: Test\ndate: 2026-01-01\nstatus: draft\nslug: test-note\n---\n\n## Section\n\nCorps francais avec accents: ete, cle, foret.\n`;
@@ -234,5 +244,143 @@ describe("HTTP API (localhost only)", () => {
     const res = await fetch(`${baseUrl}/api/note?slug=http-create`, { method: "DELETE" });
     expect(res.status).toBe(200);
     expect(fs.existsSync(path.join(sandbox, "http-create.md"))).toBe(false);
+  });
+
+  it("accepts a 'review' status and persists it", async () => {
+    const res = await postNote({
+      slug: "http-review",
+      title: "Review",
+      status: "review",
+      fr: "## FR\n\nCorps.",
+      en: "## EN\n\nBody.",
+      baseFrHash: null,
+      baseEnHash: null,
+    });
+    expect(res.status).toBe(200);
+    const note = (await (await fetch(`${baseUrl}/api/note?slug=http-review`)).json()) as {
+      frontmatter: { status: string };
+    };
+    expect(note.frontmatter.status).toBe("review");
+  });
+});
+
+// Layout: draft -> review -> published, with a preview branch that a host such
+// as Vercel builds as a deploy preview, and prod on the upstream branch.
+describe("publish targets and diff", () => {
+  function run(cwd: string, args: string[]): string {
+    // Strip the git env vars a hook exports, so cwd is authoritative even when
+    // the suite runs inside a pre-commit hook (incident 2026-10-02).
+    const env = { ...process.env };
+    for (const key of [
+      "GIT_DIR",
+      "GIT_INDEX_FILE",
+      "GIT_WORK_TREE",
+      "GIT_PREFIX",
+      "GIT_OBJECT_DIRECTORY",
+      "GIT_ALTERNATE_OBJECT_DIRECTORIES",
+      "GIT_COMMON_DIR",
+    ]) {
+      delete env[key];
+    }
+    return execFileSync("git", args, { cwd, encoding: "utf8", env });
+  }
+
+  function makeRepo(): { root: string; bare: string; contentDir: string } {
+    const root = fs.mkdtempSync(path.join(os.tmpdir(), "nfw-git-"));
+    const bare = fs.mkdtempSync(path.join(os.tmpdir(), "nfw-bare-"));
+    const contentDir = path.join(root, "content", "blog");
+    run(root, ["init", "-q", "-b", "main"]);
+    run(root, ["config", "user.email", "test@example.com"]);
+    run(root, ["config", "user.name", "Test"]);
+    fs.mkdirSync(path.join(root, "lib"), { recursive: true });
+    fs.mkdirSync(contentDir, { recursive: true });
+    fs.writeFileSync(path.join(root, "lib", "blog-posts.generated.ts"), "// generated\n", "utf8");
+    run(root, ["add", "-A"]);
+    run(root, ["commit", "-q", "-m", "init"]);
+    run(bare, ["init", "-q", "--bare"]);
+    run(root, ["remote", "add", "origin", bare]);
+    run(root, ["push", "-q", "-u", "origin", "main"]);
+    return { root, bare, contentDir };
+  }
+
+  function writeNote(contentDir: string, slug: string, fr: string, en: string): void {
+    fs.writeFileSync(path.join(contentDir, `${slug}.md`), `---\nid: ${slug}\n---\n\n${fr}\n`, "utf8");
+    fs.writeFileSync(path.join(contentDir, `${slug}.en.md`), `${en}\n`, "utf8");
+  }
+
+  it("names a stable preview branch per note", () => {
+    expect(mod.previewBranchName("mon-article")).toBe("preview/mon-article");
+    expect(mod.previewBranchName(null)).toBe("preview/all");
+  });
+
+  it("pushes a preview to a dedicated remote branch", () => {
+    const { root, bare, contentDir } = makeRepo();
+    writeNote(contentDir, "prev-note", "## FR\n\nCorps.", "## EN\n\nBody.");
+    const res = mod.publishGit({
+      message: "preview commit",
+      target: "preview",
+      slug: "prev-note",
+      root,
+      contentDir,
+    });
+    expect(res.ok).toBe(true);
+    expect(res.branch).toBe("preview/prev-note");
+    const branches = run(bare, ["branch", "--list", "preview/prev-note"]);
+    expect(branches).toContain("preview/prev-note");
+  });
+
+  it("pushes prod on the current upstream branch", () => {
+    const { root, bare, contentDir } = makeRepo();
+    writeNote(contentDir, "prod-note", "## FR\n\nCorps.", "## EN\n\nBody.");
+    const res = mod.publishGit({
+      message: "prod commit",
+      target: "prod",
+      slug: "prod-note",
+      root,
+      contentDir,
+    });
+    expect(res.ok).toBe(true);
+    const log = run(bare, ["log", "--oneline", "main"]);
+    expect(log).toContain("prod commit");
+  });
+
+  it("returns the working-tree diff for a note", () => {
+    const { root, contentDir } = makeRepo();
+    writeNote(contentDir, "diff-note", "## FR\n\nOriginal.", "## EN\n\nOriginal.");
+    run(root, ["add", "-A"]);
+    run(root, ["commit", "-q", "-m", "add note"]);
+    writeNote(contentDir, "diff-note", "## FR\n\nNouveau contenu.", "## EN\n\nOriginal.");
+    const diff = mod.runDiff("diff-note", root, contentDir);
+    expect(diff.ok).toBe(true);
+    expect(diff.output).toContain("Nouveau contenu");
+  });
+
+  it("ignores a GIT_DIR/GIT_INDEX_FILE inherited from a hook", () => {
+    const { root, bare, contentDir } = makeRepo();
+    writeNote(contentDir, "env-note", "## FR\n\nCorps.", "## EN\n\nBody.");
+    const saved = {
+      GIT_DIR: process.env.GIT_DIR,
+      GIT_INDEX_FILE: process.env.GIT_INDEX_FILE,
+      GIT_WORK_TREE: process.env.GIT_WORK_TREE,
+    };
+    process.env.GIT_DIR = path.join(root, "does-not-exist.git");
+    process.env.GIT_INDEX_FILE = path.join(root, "hostile-index");
+    process.env.GIT_WORK_TREE = path.join(root, "hostile-worktree");
+    try {
+      const res = mod.publishGit({
+        message: "env commit",
+        target: "preview",
+        slug: "env-note",
+        root,
+        contentDir,
+      });
+      expect(res.ok).toBe(true);
+      expect(run(bare, ["branch", "--list", "preview/env-note"])).toContain("preview/env-note");
+    } finally {
+      for (const [key, value] of Object.entries(saved)) {
+        if (value === undefined) delete process.env[key];
+        else process.env[key] = value;
+      }
+    }
   });
 });
