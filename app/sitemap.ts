@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { getBlogPosts } from "@/lib/data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || "https://nebulaforge.ca";
+  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || "https://www.nebulaforge.ca";
   const buildDate = new Date();
 
   const routes = [

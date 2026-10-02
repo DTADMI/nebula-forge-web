@@ -14,7 +14,7 @@ const inter = Inter({
   variable: "--font-inter",
 });
 
-const appUrl = (process.env.NEXT_PUBLIC_APP_URL || "https://nebulaforge.ca").replace(/\/+$/, "");
+const appUrl = (process.env.NEXT_PUBLIC_APP_URL || "https://www.nebulaforge.ca").replace(/\/+$/, "");
 
 export const metadata: Metadata = {
   metadataBase: new URL(appUrl),

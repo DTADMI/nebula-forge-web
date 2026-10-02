@@ -10,7 +10,7 @@ function escapeXml(value: string): string {
 }
 
 export async function GET() {
-  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || "https://nebulaforge.ca";
+  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || "https://www.nebulaforge.ca";
   const posts = getBlogPosts();
   const now = new Date().toUTCString();
 
