@@ -1,6 +1,13 @@
 import { Suspense } from "react";
+import type { Metadata } from "next";
 import { getBlogPosts } from "@/lib/data";
 import { BlogListClient, type BlogListPost } from "@/components/blog/blog-list-client";
+
+export const metadata: Metadata = {
+  title: "Blog",
+  description:
+    "Analysis, essays and studio notes from Nebula Forge Digital Studio, including our editorial work on technology, politics and culture.",
+};
 
 // Server component: only the lightweight list projection is sent to the client.
 // Importing getBlogPosts() inside a client component would ship every note body
