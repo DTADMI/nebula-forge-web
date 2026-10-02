@@ -19,6 +19,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { execFileSync } from "node:child_process";
+import crypto from "node:crypto";
 import { parse, stringify } from "yaml";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -30,16 +31,34 @@ const CONTENT_DIR = process.env.NF_AUTHOR_CONTENT_DIR
   : path.join(REPO_ROOT, "content", "blog");
 const PORT = Number(process.env.NF_AUTHOR_PORT || 8787);
 const HOST = "127.0.0.1";
+const BACKUP_DIR = path.join(REPO_ROOT, ".cache", "authoring-backups");
 
 const SLUG_RE = /^[a-z0-9][a-z0-9-]*[a-z0-9]$/;
 
-// Only 127.0.0.1 / localhost may reach this server. Combined with the loopback
-// bind this blocks DNS-rebinding (a public hostname resolving to 127.0.0.1).
-const ALLOWED_HOSTS = new Set([
-  `${HOST}:${PORT}`,
-  `localhost:${PORT}`,
-  `[::1]:${PORT}`,
-]);
+// Only loopback hostnames may reach this server, and only on the port it is
+// actually listening on. Combined with the loopback bind this blocks
+// DNS-rebinding (a public hostname resolving to 127.0.0.1). Checking the real
+// socket port (not a fixed constant) keeps the guard correct when
+// NF_AUTHOR_PORT is set or when tests bind an ephemeral port.
+function isLoopbackHostname(name) {
+  return name === "127.0.0.1" || name === "localhost" || name === "::1" || name === "[::1]";
+}
+
+function hostAllowed(req) {
+  const host = String(req.headers.host ?? "");
+  try {
+    const parsed = new URL(`http://${host}`);
+    if (!isLoopbackHostname(parsed.hostname)) return false;
+    const port = parsed.port || "80";
+    return port === String(req.socket.localPort);
+  } catch {
+    return false;
+  }
+}
+
+// A cross-site page cannot forge a loopback Origin. Requests without an Origin
+// header (curl, same-origin GET) are allowed.
+const LOOPBACK_ORIGIN_RE = /^https?:\/\/(127\.0\.0\.1|localhost|\[::1\])(:\d+)?$/;
 
 function git(args) {
   // execFileSync (not execSync): arguments are passed as an array, so a commit
@@ -63,6 +82,35 @@ function wordCount(text) {
   return text.trim().split(/\s+/u).filter(Boolean).length;
 }
 
+function hashContent(text) {
+  return crypto.createHash("sha256").update(text ?? "", "utf8").digest("hex");
+}
+
+function fileHash(filePath) {
+  return fs.existsSync(filePath) ? hashContent(fs.readFileSync(filePath, "utf8")) : null;
+}
+
+// Atomic write: write to a sibling temp file, then rename over the target.
+// A crash leaves either the old file or the new one, never a truncated mix.
+function atomicWrite(filePath, content) {
+  fs.mkdirSync(path.dirname(filePath), { recursive: true });
+  const tmp = `${filePath}.${process.pid}.${crypto.randomUUID()}.tmp`;
+  fs.writeFileSync(tmp, content, "utf8");
+  fs.renameSync(tmp, filePath);
+}
+
+// Best-effort snapshot before an overwrite (NF-SAFE-002). Git remains the
+// durable history; this catches a same-session mistake before it is committed.
+function snapshot(filePath, content) {
+  try {
+    fs.mkdirSync(BACKUP_DIR, { recursive: true });
+    const stamp = new Date().toISOString().replace(/[:.]/g, "-");
+    fs.writeFileSync(path.join(BACKUP_DIR, `${path.basename(filePath)}.${stamp}.bak`), content, "utf8");
+  } catch {
+    // A failed backup must never block an edit.
+  }
+}
+
 function readNote(slug) {
   const frPath = path.join(CONTENT_DIR, `${slug}.md`);
   const enPath = path.join(CONTENT_DIR, `${slug}.en.md`);
@@ -77,6 +125,8 @@ function readNote(slug) {
     fr: body,
     en: enBody,
     words: wordCount(body),
+    frHash: hashContent(frRaw),
+    enHash: enRaw ? hashContent(enRaw) : null,
   };
 }
 
@@ -102,8 +152,16 @@ function listNotes() {
 
 function writeNote({ slug, frontmatter, fr, en }) {
   const fmText = `---\n${stringify(frontmatter)}---\n\n`;
-  fs.writeFileSync(path.join(CONTENT_DIR, `${slug}.md`), fmText + fr.trim() + "\n", "utf8");
-  fs.writeFileSync(path.join(CONTENT_DIR, `${slug}.en.md`), en.trim() + "\n", "utf8");
+  const frPath = path.join(CONTENT_DIR, `${slug}.md`);
+  const enPath = path.join(CONTENT_DIR, `${slug}.en.md`);
+  const files = [
+    [frPath, fmText + fr.trim() + "\n"],
+    [enPath, (en ?? "").trim() + "\n"],
+  ];
+  for (const [filePath, content] of files) {
+    if (fs.existsSync(filePath)) snapshot(filePath, fs.readFileSync(filePath, "utf8"));
+    atomicWrite(filePath, content);
+  }
 }
 
 function nextOrder() {
@@ -131,6 +189,32 @@ function deleteNote(slug) {
     removed = true;
   }
   return removed;
+}
+
+// Rename the FR + EN pair. Refuses if the destination already exists, so a
+// rename can never silently overwrite another note.
+function renameNote(oldSlug, newSlug) {
+  if (!SLUG_RE.test(oldSlug) || !SLUG_RE.test(newSlug)) return { ok: false, error: "invalid slug" };
+  if (oldSlug === newSlug) return { ok: true };
+  for (const ext of [".md", ".en.md"]) {
+    const from = path.join(CONTENT_DIR, `${oldSlug}${ext}`);
+    const to = path.join(CONTENT_DIR, `${newSlug}${ext}`);
+    if (fs.existsSync(to)) return { ok: false, error: `le slug cible existe deja: ${path.basename(to)}` };
+    if (fs.existsSync(from)) fs.renameSync(from, to);
+  }
+  return { ok: true };
+}
+
+// Compare the on-disk files with the hashes the client loaded. Returns an error
+// message when an external edit happened, or null when it is safe to write.
+function checkConflict(slug, baseFrHash, baseEnHash) {
+  if (baseFrHash === undefined && baseEnHash === undefined) return null;
+  const fr = fileHash(path.join(CONTENT_DIR, `${slug}.md`));
+  const en = fileHash(path.join(CONTENT_DIR, `${slug}.en.md`));
+  if ((baseFrHash ?? null) !== fr || (baseEnHash ?? null) !== en) {
+    return "la note a ete modifiee sur le disque depuis son ouverture (edition externe detectee)";
+  }
+  return null;
 }
 
 function listDirtySlugs() {
@@ -205,11 +289,19 @@ function runPublish(message, push, slug) {
 
 // ── HTTP server ─────────────────────────────────────────────────────────────
 
-const server = http.createServer(async (req, res) => {
-  const hostHeader = String(req.headers.host ?? "");
-  if (!ALLOWED_HOSTS.has(hostHeader)) {
+function createServer() {
+  return http.createServer(async (req, res) => {
+  if (!hostAllowed(req)) {
     res.writeHead(403, { "Content-Type": "application/json; charset=utf-8" });
     res.end(JSON.stringify({ error: "forbidden host" }));
+    return;
+  }
+
+  const mutating =
+    req.method === "POST" || req.method === "DELETE" || req.method === "PUT" || req.method === "PATCH";
+  if (mutating && req.headers.origin !== undefined && !LOOPBACK_ORIGIN_RE.test(String(req.headers.origin))) {
+    res.writeHead(403, { "Content-Type": "application/json; charset=utf-8" });
+    res.end(JSON.stringify({ error: "forbidden origin" }));
     return;
   }
 
@@ -258,8 +350,25 @@ const server = http.createServer(async (req, res) => {
       const body = await readJson(req);
       const slug = body.slug ?? "";
       if (!SLUG_RE.test(slug)) return send(400, { error: "invalid slug (a-z, 0-9, hyphens)" });
-      const existing = readNote(slug);
+      const previousSlug =
+        typeof body.previousSlug === "string" && SLUG_RE.test(body.previousSlug)
+          ? body.previousSlug
+          : null;
+      const sourceSlug = previousSlug ?? slug;
+      const existing = readNote(sourceSlug);
+
+      // Refuse to overwrite an edit made outside this session (another agent,
+      // another browser tab, a git checkout).
+      const conflict = checkConflict(sourceSlug, body.baseFrHash, body.baseEnHash);
+      if (conflict) return send(409, { error: conflict });
+
+      if (previousSlug && previousSlug !== slug) {
+        const renamed = renameNote(previousSlug, slug);
+        if (!renamed.ok) return send(409, { error: renamed.error });
+      }
+
       const frontmatter = {
+        ...(existing ? existing.frontmatter : {}),
         id: body.id || slug,
         order: existing ? existing.frontmatter.order ?? nextOrder() : nextOrder(),
         title: body.title || "",
@@ -272,7 +381,7 @@ const server = http.createServer(async (req, res) => {
         slug,
       };
       writeNote({ slug, frontmatter, fr: body.fr ?? "", en: body.en ?? "" });
-      send(200, { ok: true, slug });
+      send(200, { ok: true, slug, renamedFrom: previousSlug && previousSlug !== slug ? previousSlug : null });
       return;
     }
 
@@ -293,7 +402,8 @@ const server = http.createServer(async (req, res) => {
   } catch (err) {
     send(500, { error: String(err) });
   }
-});
+  });
+}
 
 function readJson(req) {
   return new Promise((resolve, reject) => {
@@ -336,7 +446,7 @@ Endpoints (JSON, localhost only):
 }
 
 if (isMain) {
-  server.listen(PORT, HOST, () => {
+  createServer().listen(PORT, HOST, () => {
     console.log(`\n  NFW authoring tool running at http://${HOST}:${PORT}\n  (localhost only - never deployed. Stop with Ctrl+C.)\n`);
   });
 }
@@ -349,6 +459,10 @@ export {
   writeNote,
   nextOrder,
   deleteNote,
+  renameNote,
+  checkConflict,
+  hashContent,
+  createServer,
   listDirtySlugs,
   runValidate,
   CONTENT_DIR,
@@ -408,6 +522,14 @@ const EDITOR_HTML = `<!doctype html>
   .meta input, .meta select { background:#0b0d10; color:#e5e7eb; border:1px solid #374151; border-radius:6px; padding:6px 8px; font-size:13px; }
   .meta .full { grid-column:1 / -1; }
   #log { position:fixed; bottom:0; left:0; right:0; background:#111418; border-top:1px solid #1f2937; padding:8px 14px; font-family:ui-monospace, monospace; font-size:12px; white-space:pre-wrap; max-height:160px; overflow-y:auto; display:none; }
+  @media (max-width: 900px) {
+    header { flex-wrap:wrap; }
+    .wrap, .wrap.preview-on { grid-template-columns:1fr; height:auto; }
+    #sidebar { border-right:none; border-bottom:1px solid #1f2937; }
+    #list { max-height:220px; }
+    .col + .col { border-left:none; border-top:1px solid #1f2937; }
+    textarea { min-height:320px; }
+  }
 </style>
 </head>
 <body>
@@ -439,9 +561,9 @@ const EDITOR_HTML = `<!doctype html>
   <div class="col">
     <div class="col-head"><span>Métadonnées</span></div>
     <div class="meta">
-      <label>Titre FR<input id="f_title"></label>
+      <label>Titre FR<input id="f_title" oninput="onTitleInput()"></label>
       <label>Titre EN<input id="f_titleEn"></label>
-      <label class="full">Slug (lecture seule)<input id="f_slug" readonly></label>
+      <label class="full">Slug (modifiable : renomme FR + EN)<input id="f_slug" oninput="onSlugInput()" spellcheck="false"></label>
       <label>Catégorie<input id="f_category" list="cats"></label>
       <datalist id="cats"><option>Économie politique</option><option>Démocratie & société</option><option>Santé</option><option>Urbanisme & société</option><option>Philosophie politique</option></datalist>
       <label>Date<input id="f_date" type="date"></label>
@@ -470,6 +592,9 @@ var dirty = false;
 var loading = false;
 var dirtySlugs = [];
 var gitBranchName = "";
+var baseFrHash = null;
+var baseEnHash = null;
+var autoSlug = true;
 
 function $(id){ return document.getElementById(id); }
 
@@ -527,9 +652,12 @@ async function openNote(slug){
   $("f_excerptEn").value = note.frontmatter.excerptEn || "";
   $("editor_fr").value = note.fr;
   $("editor_en").value = note.en;
+  baseFrHash = note.frHash || null;
+  baseEnHash = note.enHash || null;
+  autoSlug = false;
   loading = false;
-  markClean();
   onEdit();
+  markClean();
   renderList();
 }
 
@@ -544,9 +672,12 @@ function newNote(){
   $("f_status").value = "draft";
   $("editor_fr").value = "";
   $("editor_en").value = "";
+  baseFrHash = null;
+  baseEnHash = null;
+  autoSlug = true;
   loading = false;
-  markClean();
   onEdit();
+  markClean();
   renderList();
 }
 
@@ -557,6 +688,9 @@ async function saveNote(){
   var body = {
     slug: slug,
     id: slug,
+    previousSlug: currentSlug,
+    baseFrHash: baseFrHash,
+    baseEnHash: baseEnHash,
     title: $("f_title").value,
     titleEn: $("f_titleEn").value,
     excerpt: $("f_excerpt").value,
@@ -568,8 +702,28 @@ async function saveNote(){
     en: $("editor_en").value
   };
   var r = await api("/api/note", { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify(body) });
-  if(r.ok){ log("Enregistre: " + slug); currentSlug = slug; markClean(); loadData(); }
+  if(r.ok){
+    log("Enregistre: " + r.slug + (r.renamedFrom ? " (renomme depuis " + r.renamedFrom + ")" : ""));
+    currentSlug = r.slug;
+    markClean();
+    await openNote(r.slug);
+    loadData();
+  }
   else { log("Erreur: " + (r.error || "inconnue"), false); }
+}
+
+function slugify(s){
+  return String(s||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase()
+    .replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,90).replace(/-+$/g,"");
+}
+
+function onTitleInput(){
+  if(currentSlug === null && autoSlug){ $("f_slug").value = slugify($("f_title").value); }
+}
+
+function onSlugInput(){
+  autoSlug = false;
+  $("f_slug").value = $("f_slug").value.toLowerCase().replace(/[^a-z0-9-]+/g,"-").replace(/^-+|-+$/g,"");
 }
 
 async function deleteCurrent(){

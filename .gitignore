@@ -49,3 +49,6 @@ next-env.d.ts
 # scratch/test generators
 **/*_test.*
 **/_test.*
+
+# local authoring tool snapshots (not history; git is the durable snapshot)
+.cache/

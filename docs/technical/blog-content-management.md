@@ -1,6 +1,6 @@
 # Gestion, rédaction et modération des notes de blog NFW
 
-**Propriétaire** : darke.000 / Nebula Forge · **Dernière mise à jour** : 2026-09-21
+**Propriétaire** : darke.000 / Nebula Forge · **Dernière mise à jour** : 2026-10-02
 
 Ce document trace l'ensemble des décisions et recommandations sur la gestion des
 notes de blog de Nebula Forge Web (NFW). Il répond à deux questions : comment
@@ -142,11 +142,34 @@ Tests : `tests/unit/authoring-server.test.ts` (parseFrontmatter, wordCount,
 CRUD, ordre, suppression). Le serveur reste **localhost uniquement** et n'est
 jamais déployé.
 
+### Phase 2ter : création fiable, renommage et sécurité (2026-10-02)
+
+Un audit du compagnon a révélé un **bug bloquant** : le champ slug était
+`readonly` et vidé à la création, donc une nouvelle note ne pouvait jamais être
+enregistrée. Le serveur ne protégeait pas non plus contre une écriture
+concurrente (autre session d'agent, autre onglet, `git checkout`) ni contre une
+requête intersite. Corrections et ajouts :
+
+| # | Amélioration | Pourquoi |
+| --- | --- | --- |
+| 1 | Slug modifiable + généré automatiquement depuis le titre FR | Débloque la création de note ; permet aussi de **renommer** une note existante |
+| 2 | Renommage du couple `<slug>.md` / `<slug>.en.md` (`previousSlug`) | Le backlog haute priorité « renommer le slug », sans écraser une note existante |
+| 3 | Écriture atomique (fichier temporaire puis `rename`) + snapshot `.cache/authoring-backups/` | Un plantage ne laisse jamais un fichier tronqué (NF-SAFE-002) |
+| 4 | Détection d'édition externe par hash SHA-256 (`baseFrHash` / `baseEnHash`, HTTP 409) | N'écrase plus une modification faite hors session (NF-GIT-002) |
+| 5 | Garde d'`Origin` sur POST/DELETE (loopback uniquement) | Bloque une requête intersite vers le serveur local |
+| 6 | Vérification du `Host` sur le **port réellement écouté** | Rend le garde-fou correct avec `NF_AUTHOR_PORT` et les tests sur port éphémère |
+| 7 | Conservation des champs de frontmatter inconnus + panneau responsive à 900 px | Un ajout de champ n'est plus perdu ; l'interface reste utilisable en fenêtre étroite |
+| 8 | Correction du garde-fou « modifications non enregistrées » | Ouvrir une note la marquait à tort comme modifiée |
+
+Tests : `tests/unit/authoring-server.test.ts` couvre désormais l'**API HTTP**
+(15 tests) : liste, création, renommage, suppression, refus intersite (403) et
+conflit d'édition externe (409). Le serveur reste **localhost uniquement** et
+n'est jamais déployé.
+
 ### Backlog (non implémenté, priorisé)
 
 | Priorité | Fonctionnalité | Notes |
 | --- | --- | --- |
-| Haute | Renommer le slug | Renomme `<slug>.md` / `<slug>.en.md` et met à jour `slug` + `id` |
 | Haute | Statut `review` (rédigé -> relecture -> publié) | Exige `status: draft \| review \| published` et la mise à jour du filtre `getBlogPosts()` |
 | Moyenne | Publication en lot de tous les brouillons validés | Utile après une série de relectures |
 | Moyenne | Aperçu EN + aperçu côte à côte | Le rendu FR est déjà là |
