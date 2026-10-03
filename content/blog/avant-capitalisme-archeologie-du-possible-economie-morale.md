@@ -17,6 +17,8 @@ status: published
 slug: avant-capitalisme-archeologie-du-possible-economie-morale
 ---
 
+Un village, la nuit. Une maison prend feu. Il n'y a pas de caserne, pas de numéro d'urgence, pas de camion rouge. Et pourtant, en quelques minutes, tout le monde est dehors, en chaîne, se passant des seaux d'eau. Personne n'est payé. Personne ne facture. Ce qui sauve la maison n'est pas un contrat : c'est une **obligation**. Voilà ce que notre époque a oublié : on peut organiser la survie autrement qu'par le marché.
+
 « Il est plus facile d'imaginer la fin du monde que la fin du capitalisme », écrivait Mark Fisher. Cette phrase, notre blog la combat note après note. Mais il nous manquait un outil. En voici un : une **archéologie du possible** - l'examen honnête de ce que les sociétés d'avant le capitalisme savaient faire, pour nous rappeler que notre arrangement économique n'est ni naturel, ni éternel, ni le seul possible.
 
 Cette note explicite une méthode que nous utilisons déjà, en filigrane, dans nos textes sur [le soin](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin), [l'amitié](/blog/amitie-relation-democratique-neoliberalisme) ou [les communs](/blog/enclosure-communs-vol-revente-legislation). Elle la nomme, en pose les garde-fous, et l'applique systématiquement.
@@ -32,11 +34,26 @@ Cette image est utile, mais elle tend deux pièges, et il faut les nommer pour l
 
 Alors, à quoi sert l'image ? À une seule chose, mais essentielle : **défataliser le présent.** Si ces sociétés organisaient différemment la dette, la terre, le soin, la santé, l'accueil des étrangers - alors nos arrangements actuels ne « coulent pas de source ». Ils ont été **inventés**, souvent **imposés**, et peuvent donc être **défaits**. L'analogie n'est pas une recette à copier. C'est une preuve de contingence - un levier pour imaginer autre chose.
 
+> **Approfondir : l'« économie morale », un concept discuté**
+>
+> L'expression vient d'E. P. Thompson (1971), qui l'a forgée pour décrire les émeutes de la faim en Angleterre : les foules ne pillaient pas au hasard, elles défendaient une **norme partagée** - le prix juste du pain en temps de disette. James Scott a étendu l'idée aux paysans d'Asie du Sud-Est (« éthique de subsistance »). Le concept est **puissant mais contesté** : des historien·ne·s lui reprochent d'idéaliser les communautés, d'être flou (« nébuleux »), et de sous-estimer les conflits internes. Thompson lui-même a précisé qu'il n'opposait pas une « bonne » économie morale à une « mauvaise » économie de marché, mais décrivait une logique sociale. Le bon usage est donc **précis** : non pas « le passé était juste », mais « il existait des règles collectives de survie, et elles ont été remplacées par des règles de profit ». Cette nuance renforce la thèse : elle montre qu'on peut **défataliser** sans idéaliser.
+>
+> - E. P. Thompson, *The Moral Economy of the English Crowd in the Eighteenth Century*, Past & Present, 1971.
+> - James C. Scott, *The Moral Economy of the Peasant*, Yale University Press, 1976.
+> - *Moral Economy: The Afterlife of a Nebulous Concept*, 2022.
+
 ## L'intuition juste : la confiance comme première monnaie
 
 Au cœur de l'analogie, il y a une intuition, et elle est **correcte** : dans un petit groupe où chacun dépend des autres, la **confiance** est la ressource la plus précieuse - et elle ne s'achète pas.
 
 L'anthropologie le confirme. Marcel Mauss l'a montré en 1925 : dans les sociétés sans État ni marché, l'échange n'est pas un commerce, c'est un **cycle de dons et de contre-dons** qui tisse des liens. David Graeber en a tiré le concept d'« économies humaines » : des économies dont le but est de **réorganiser les relations entre personnes**, pas d'allouer des marchandises. Et Elinor Ostrom (Nobel 2009) a documenté des milliers de communs gérés durablement pendant des siècles par la **réputation** et la **réciprocité** - sans propriété privée ni État.
+
+> **Approfondir : les principes d'Ostrom**
+>
+> Elinor Ostrom (prix Nobel 2009) n'a pas seulement montré que des communs fonctionnent : elle a identifié **huit principes de conception** qui rendent une institution de commun **robuste** dans le temps : des limites claires, des règles adaptées au contexte et décidées par les usager·ère·s, une gouvernance participative, un suivi par les pairs, des sanctions graduées, des mécanismes de résolution des conflits, la reconnaissance du droit d'organiser, et une gouvernance à plusieurs niveaux. Ce n'est pas une recette magique : les communs échouent aussi, quand les inégalités sont trop fortes ou qu'un pouvoir extérieur impose ses règles. Mais c'est une **preuve empirique** que la propriété privée ou l'État ne sont pas les seules façons de gérer une ressource partagée.
+>
+> - Elinor Ostrom, *Governing the Commons*, Cambridge University Press, 1990.
+> - Ostrom Workshop, *Design Principles* (Indiana University).
 
 La confiance, là-dedans, se construit par ce que les biologistes appellent des « signaux coûteux » : des gestes qui coûtent quelque chose (du temps, du travail, des dons) et qui signalent donc un engagement sincère. Les traditions, les rites, les fêtes communes - tout cela n'est pas « décoratif » : c'est de la **technologie de la confiance**. Là où nous achetons la sécurité avec de l'argent, ces sociétés la fabriquaient avec du lien.
 
@@ -47,6 +64,13 @@ Appliquons la méthode, honnêtement, question par question.
 **Les étrangers et les sans-abri.** Dans la Grèce antique, l'hospitalité (*xenia*) était une **obligation sacrée** : Zeus Xenios protégeait les étrangers, et « tous les étrangers et mendiants sont de Zeus ». L'hôte offrait nourriture, abri et protection - sans contrepartie immédiate. Le même réflexe existe dans le droit de l'hospitalité arabe, le droit coutumier anglais, ou l'accueil du voyageur chez les Inuits. Y avait-il des « sans-abri » ? Des marginaux, des exilés, des bannis - oui, toujours. Mais le **sans-abrisme de masse**, structural, permanent, est une invention moderne : il naît de la clôture des communs, qui a expulsé les paysans de leurs terres, puis de l'urbanisation capitaliste. Hier, un étranger de passage était **hébergé**. Aujourd'hui, il est **abandonné**.
 
 **La santé et l'hôpital.** Les premiers vrais hôpitaux du monde furent les **bimaristans** du monde musulman (Bagdad, Damas, Le Caire, 8e-13e siècle) : des établissements **gratuits**, avec des médecins salariés et des écoles de médecine. En Europe, le soin des malades relevait des **hospices monastiques** et des Hôtels-Dieu - de la charité religieuse, c'est-à-dire une obligation communautaire. Dans les villages, la santé était l'affaire des **sages-femmes** et des guérisseuses, porteuses d'un savoir féminin collectif - jusqu'à ce que la chasse aux « sorcières » (Silvia Federici l'a montré) les persécute et transfère le savoir médical aux médecins masculins. La santé a donc été, des siècles durant, une **obligation morale et communautaire** - avant d'être une marchandise.
+
+> **Approfondir : les bimaristans, des hôpitaux gratuits avant l'heure**
+>
+> Dès le 8e siècle, le monde musulman développe les **bimaristans** : des hôpitaux urbains où les soins sont **gratuits**, financés par des fondations pieuses (waqf), avec des médecins salariés, des services séparés pour les hommes et les femmes, et parfois des consultations externes. Le bimaristan de Bagdad, au 9e siècle, aurait compté une vingtaine de médecins ; celui du Caire (al-Mansouri, 13e siècle) est resté célèbre. Les historien·ne·s de la médecine insistent : ces institutions ne sont pas de simples « ancêtres » de l'hôpital moderne, elles ont leur propre histoire, mêlant charité, politique et savoir médical. Le point pour nous : **soigner gratuitement les malades, y compris les pauvres, a déjà été une institution publique** - pas une utopie.
+>
+> - Ahmed Ragab, *The Medieval Islamic Hospital*, Cambridge University Press, 2015.
+> - *Bīmārestān*, Encyclopaedia Iranica.
 
 **Les incendies et les accidents.** Éteindre le feu de la maison du voisin était une **obligation** : les « chaînes de seaux », la corvée d'assistance, les mutuelles d'entraide. Les sociétés de secours mutuels (18e-19e siècle) - l'ancêtre de la sécurité sociale - assuraient leurs membres contre la maladie, l'accident, le décès, par la **cotisation solidaire**, pas par le profit.
 
@@ -91,5 +115,10 @@ Notre simulateur modélise précisément ces « formes communales » : revenu in
 > On ne rêve pas du passé. On s'en sert pour prouver que le présent n'est pas une prison.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : communs](/glossaire#commons), [propriété publique](/glossaire#public-ownership) et [services publics universels](/glossaire#universal-basic-services).
+> - [Nebula Forge : la clôture des communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme) et [le mythe de la nature humaine égoïste](/blog/mythe-nature-humaine-egoisme-cooperation-altruisme).
 
 **Sources** : Fisher, *Capitalist Realism* (2009) · Mauss, *Essai sur le don* (1925) · Graeber, *Debt: The First 5000 Years* (2011) et *On the Moral Grounds of Economic Relations* (« économies humaines », « communisme ordinaire ») · Ostrom, *Governing the Commons* (1990, Nobel 2009) · Thompson, *The Moral Economy of the English Crowd* (Past & Present, 1971) · Scott, *The Moral Economy of the Peasant* (1976) · Hudson, *... and forgive them their debts* (jubilés, shmita) · *The law of hospitality* (HAU, 2012) · *Xenia* (hospitalité grecque, « tous les étrangers sont de Zeus ») · Federici, *Caliban et la sorcière* (2004, chasse aux guérisseuses) · *Bimaristan* (hôpitaux islamiques, 8e-13e siècle) · Foucault, *Naissance de la clinique* (1963) · Polanyi, *La Grande Transformation* (1944).
