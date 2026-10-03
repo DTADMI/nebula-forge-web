@@ -18,6 +18,8 @@ status: published
 slug: ecole-machine-neoliberalisme-formatage-enfance
 ---
 
+Rappelez-vous. Une salle, des bureaux alignés, une horloge au mur, une cloche. Vous connaissez ce lieu : vous y avez passé une décennie ou plus. On vous y a appris à lire et à compter. On vous y a aussi appris autre chose, que personne n'avait inscrit au programme.
+
 Au début du 20e siècle, un grand réformateur de l'éducation américaine, Ellwood Cubberley, écrivait sans détour : « Nos écoles sont, en un sens, des **usines**, où les produits bruts (les enfants) doivent être façonnés en produits répondant aux exigences de la vie. » Un siècle plus tard, la métaphore est devenue la réalité - et l'enfant, une pièce sur une chaîne de montage.
 
 Cette note est la suite de notre texte sur [la parentalité sous le néolibéralisme](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin). Si l'on a des enfants qu'on ne voit plus, c'est en partie parce qu'une institution - l'école - s'en occupe à notre place, et les **formate**. Voici comment, et ce que ça leur coûte.
@@ -28,6 +30,13 @@ L'école de masse, telle que nous la connaissons, n'a pas été inventée pour �
 
 Son modèle, c'est l'usine de la révolution industrielle : des salles alignées comme des ateliers, des cloches qui sonnent comme des pointeuses, des élèves rangés par âge comme des lots de marchandises, des tâches standardisées, un rythme imposé. Frederick Taylor, le père du « management scientifique », a été appliqué aux salles de classe : découper le savoir en opérations, chronométrer, uniformiser, contrôler. Le but n'était pas la connaissance, c'était la **docilité**.
 
+> **Approfondir : Taylor à l'école**
+>
+> Frederick Winslow Taylor, l'inventeur du « management scientifique », ne s'intéressait pas qu'à l'usine : il voyait l'éducation comme un terrain de diffusion de ses idées. Découper chaque tâche en gestes simples, chronométrer, standardiser, mesurer le rendement : ces principes ont été transposés aux salles de classe par les administrateurs scolaires du début du 20e siècle, en quête d'« efficacité » et de « reddition de comptes ». Les tests standardisés en sont l'héritier direct. L'ironie est que Taylor lui-même finit par critiquer une application trop mécanique - mais le modèle était lancé : l'élève comme unité de production, le savoir comme stock à optimiser.
+>
+> - *Uniting Management and Education in Pursuit of Efficiency: F.W. Taylor's Training Reform Legacy*.
+> - *Fragmentation, Standardization, and the Wild (Mother) Goose Chase for Educational Productivity and Accountability*.
+
 Ce que l'école enseigne en premier, ce n'est pas la lecture ni le calcul. C'est ce que le sociologue Philip Jackson a appelé, en 1968, le **curriculum caché** :
 
 - **L'obéissance** : rester assis·e, lever la main, attendre son tour, ne pas parler sans permission.
@@ -36,6 +45,13 @@ Ce que l'école enseigne en premier, ce n'est pas la lecture ni le calcul. C'est
 - **La résignation** : accepter l'ennui, l'autorité arbitraire, le sens absent - « parce que c'est comme ça ».
 
 Autrement dit : l'école n'apprend pas seulement des choses. Elle apprend aux enfants à **être des salarié·e·s** - ponctuels, obéissants, compétitifs, résignés. C'est son curriculum caché, et c'est le plus important de tous.
+
+> **Approfondir : le curriculum caché, documenté**
+>
+> Depuis Philip Jackson (1968), la recherche a accumulé les preuves : une revue de portée récente sur le curriculum caché recense des normes reproduites par l'école - conformité, hiérarchie, ponctualité, compétition - transmises par le contexte social, les rôles de groupe et les médias scolaires. Une partie du débat porte sur le mot « caché » : certains chercheur·euse·s soutiennent qu'il n'est pas si caché - les enfants en parlent, et les enseignant·e·s le savent. Peu importe l'étiquette : ce qui compte, c'est que l'école enseigne **des rapports sociaux** autant que des matières, et que ces rapports préparent à la subordination.
+>
+> - *A Scoping Review on the Hidden Curriculum in Education*, 2024.
+> - *The un-hidden curriculum: ethnographic findings*, Journal of Curriculum Studies, 2025.
 
 ## Le formatage : priver les enfants de leur enfance
 
@@ -69,6 +85,14 @@ Il y a un détail révélateur : les vacances scolaires. On répète partout que
 **C'est faux.** Les historiens l'ont démonté : au début du 19e siècle, les écoles rurales tenaient des sessions **l'été** (les routes étaient impraticables en hiver), et les écoles urbaines, elles, fermaient l'été parce que les villes étaient **insalubres** - chaleur, épidémies, absence d'aération. Les longues vacances d'été sont une invention **urbaine**, pas agricole. Le mythe agraire est une légende confortable.
 
 Pourquoi ce détail compte ? Parce qu'il révèle quelque chose de plus profond : le calendrier scolaire n'a jamais été pensé pour les enfants. Il a été pensé pour les adultes - leur santé, leur travail, leurs besoins. Et aujourd'hui, le débat sur les vacances est un débat **entre adultes** : comment garder les enfants pour que les parents puissent produire. L'enfant, lui, n'est jamais consulté.
+
+> **Approfondir : la vraie histoire des grandes vacances**
+>
+> Les historien·ne·s de l'éducation ont démonté le mythe agraire. Au début du 19e siècle, les écoles rurales tenaient en fait des sessions **l'été** (les routes étant impraticables en hiver) ; les écoles urbaines, elles, fermaient l'été surtout parce que les villes étaient **insalubres** - chaleur, épidémies, air vicié. Les grandes vacances modernes sont une invention **urbaine** et sanitaire, consolidée par les réformes scolaires, pas un héritage des moissons. Ce détail prouve la thèse de la note : le calendrier scolaire n'a jamais été conçu pour les enfants, mais pour la santé, le travail et les besoins des adultes.
+>
+> - PBS NewsHour, *Agrarian roots? Think again. Debunking the myth of summer vacation*.
+> - Los Angeles Times, *How schools got long summer breaks - and how to get rid of them*.
+> - *From Vacation to Summer School: The Transformation of Summer Education in New York City, 1894-1915*, History of Education Quarterly.
 
 ## Ce qu'on nous dit / La réalité
 
@@ -120,5 +144,10 @@ Le module « éducation » et la réduction du temps de travail, dans notre simu
 > On ne prépare pas les enfants au monde. On leur apprend à le changer.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : services publics universels](/glossaire#universal-basic-services) et [planification démocratique](/glossaire#democratic-planning).
+> - [Nebula Forge : l'adultisme](/blog/adultisme-enfantisme-oppression-enfants-droits) et [le droit de vote](/blog/droit-de-vote-suffrage-immigration-vote-naissance).
 
 **Sources** : Cubberley (cité dans Larry Cuban, *Schools as Factories*, NEPC) · Jackson, *Life in Classrooms* (1968, « curriculum caché ») · Postman, *The Disappearance of Childhood* (1982) · Illich, *Deschooling Society* (1971) · Freire, *Pedagogy of the Oppressed* (1968, « modèle bancaire ») · Foucault, *Surveiller et punir* (1975, institutions disciplinaires) · Bourdieu & Passeron, *Les Héritiers* (1964) · *A Scoping Review on the Hidden Curriculum in Education* · *From neoliberal policy to neoliberal pedagogy* (J. of Pedagogy) · *Agrarian roots? Debunking the myth of summer vacation* (PBS) · Zimmerman, *How schools got long summer breaks* (LA Times) · Gatto, *Dumbing Us Down* (1992).

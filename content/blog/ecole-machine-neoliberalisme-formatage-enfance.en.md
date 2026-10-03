@@ -1,3 +1,5 @@
+Remember. A room, desks in rows, a clock on the wall, a bell. You know this place: you spent a decade or more there. It taught you to read and count. It also taught you something else, which no one had written into the programme.
+
 In the early 20th century, a great American education reformer, Ellwood Cubberley, wrote without euphemism: "Our schools are, in a sense, **factories**, in which the raw products (children) are to be shaped and fashioned into products to meet the various demands of life." A century later, the metaphor has become reality - and the child, a part on an assembly line.
 
 This note continues our piece on [parenthood under neoliberalism](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin). If we have children we barely see, it is partly because an institution - school - takes care of them in our place, and **formats** them. Here is how, and what it costs them.
@@ -8,6 +10,13 @@ Mass schooling, as we know it, was not invented to make children flourish. It wa
 
 Its model is the factory of the industrial revolution: rooms lined up like workshops, bells ringing like time clocks, pupils sorted by age like batches of goods, standardized tasks, an imposed rhythm. Frederick Taylor, the father of "scientific management", was applied to classrooms: carve knowledge into operations, time it, standardize it, control it. The goal was not knowledge, it was **docility**.
 
+> **Go deeper: Taylor at school**
+>
+> Frederick Winslow Taylor, the inventor of "scientific management", was not interested in the factory alone: he saw education as ground for spreading his ideas. Carving each task into simple gestures, timing it, standardizing it, measuring output: these principles were transposed to classrooms by early-20th-century school administrators in search of "efficiency" and "accountability". Standardized testing is their direct heir. The irony is that Taylor himself ended up criticizing too mechanical an application - but the model was launched: the pupil as a unit of production, knowledge as a stock to optimize.
+>
+> - *Uniting Management and Education in Pursuit of Efficiency: F.W. Taylor's Training Reform Legacy*.
+> - *Fragmentation, Standardization, and the Wild (Mother) Goose Chase for Educational Productivity and Accountability*.
+
 What school teaches first is not reading or arithmetic. It is what sociologist Philip Jackson called, in 1968, the **hidden curriculum**:
 
 - **Obedience**: stay seated, raise your hand, wait your turn, don't speak without permission.
@@ -16,6 +25,13 @@ What school teaches first is not reading or arithmetic. It is what sociologist P
 - **Resignation**: accept boredom, arbitrary authority, absent meaning - "because that's how it is".
 
 In other words: school does not only teach things. It teaches children to **be employees** - punctual, obedient, competitive, resigned. That is its hidden curriculum, and it is the most important one of all.
+
+> **Go deeper: the hidden curriculum, documented**
+>
+> Since Philip Jackson (1968), research has piled up the evidence: a recent scoping review of the hidden curriculum lists norms reproduced by school - conformity, hierarchy, punctuality, competition - transmitted through the social context, group roles and school media. Part of the debate concerns the word "hidden": some researchers argue it is not so hidden - children talk about it, and teachers know it. Whatever the label, what matters is that school teaches **social relations** as much as subjects, and that those relations prepare for subordination.
+>
+> - *A Scoping Review on the Hidden Curriculum in Education*, 2024.
+> - *The un-hidden curriculum: ethnographic findings*, Journal of Curriculum Studies, 2025.
 
 ## Formatting: robbing children of their childhood
 
@@ -49,6 +65,14 @@ There is a revealing detail: school vacations. Everyone repeats that the long su
 **That is false.** Historians have dismantled it: in the early 19th century, rural schools held sessions in the **summer** (roads were impassable in winter), while urban schools closed in summer because cities were **unhealthy** - heat, epidemics, no ventilation. The long summer break is an **urban** invention, not an agricultural one. The agrarian myth is a comfortable legend.
 
 Why does this detail matter? Because it reveals something deeper: the school calendar was never designed for children. It was designed for adults - their health, their work, their needs. And today, the debate over vacations is a debate **between adults**: how to keep the children so parents can produce. The child is never consulted.
+
+> **Go deeper: the real history of the summer break**
+>
+> Historians of education have dismantled the agrarian myth. In the early 19th century, rural schools in fact held sessions in the **summer** (roads being impassable in winter); urban schools closed in summer mainly because cities were **unhealthy** - heat, epidemics, foul air. The modern long summer break is an **urban** and sanitary invention, consolidated by school reforms, not an inheritance from the harvest. This detail proves the note's thesis: the school calendar was never designed for children, but for the health, work and needs of adults.
+>
+> - PBS NewsHour, *Agrarian roots? Think again. Debunking the myth of summer vacation*.
+> - Los Angeles Times, *How schools got long summer breaks - and how to get rid of them*.
+> - *From Vacation to Summer School: The Transformation of Summer Education in New York City, 1894-1915*, History of Education Quarterly.
 
 ## What they tell us / The reality
 
@@ -100,5 +124,10 @@ The "education" module and the reduction of working time, in our simulator, mode
 > You don't prepare children for the world. You teach them to change it.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: universal basic services](/glossaire#universal-basic-services) and [democratic planning](/glossaire#democratic-planning).
+> - [Nebula Forge: adultism](/blog/adultisme-enfantisme-oppression-enfants-droits) and [the right to vote](/blog/droit-de-vote-suffrage-immigration-vote-naissance).
 
 **Sources**: Cubberley (cited in Larry Cuban, *Schools as Factories*, NEPC) · Jackson, *Life in Classrooms* (1968, "hidden curriculum") · Postman, *The Disappearance of Childhood* (1982) · Illich, *Deschooling Society* (1971) · Freire, *Pedagogy of the Oppressed* (1968, "banking model") · Foucault, *Discipline and Punish* (1975, disciplinary institutions) · Bourdieu & Passeron, *The Inheritors* (1964) · *A Scoping Review on the Hidden Curriculum in Education* · *From neoliberal policy to neoliberal pedagogy* (J. of Pedagogy) · *Agrarian roots? Debunking the myth of summer vacation* (PBS) · Zimmerman, *How schools got long summer breaks* (LA Times) · Gatto, *Dumbing Us Down* (1992).
