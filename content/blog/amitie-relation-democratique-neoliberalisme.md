@@ -51,6 +51,13 @@ Concrètement, cela se traduit par ce qu'on appelle l'« **escalator relationnel
 
 Ce déclassement n'est pas innocent. Il sert une économie qui a besoin du couple comme **unité de consommation, de logement et de soin**. Dévaloriser l'amitié, c'est forcer tout le monde à se rabattre sur le couple - et à en dépendre.
 
+> **Approfondir : l'amatonormativité, un concept récent**
+>
+> Elizabeth Brake a forgé le terme en 2012, dans *Minimizing Marriage* : l'**hypothèse diffuse** que tout le monde est « mieux » dans une relation amoureuse exclusive et durable, et que cette relation est supérieure aux autres attachements. Le concept a migré vers la théorie queer, les études littéraires et les communautés aromantiques. Sa force est d'être **juridique** autant que culturel : si une seule forme de relation est reconnue, les autres deviennent invisibles - et les personnes qui n'entrent pas dans le moule, précaires. Brake propose non pas d'abolir le mariage, mais de **pluraliser** la reconnaissance : que des liens choisis, amicaux ou non romantiques, puissent recevoir les mêmes protections (héritage, soin, décision).
+>
+> - Elizabeth Brake, *Minimizing Marriage: Marriage, Morality, and the Law*, Oxford University Press, 2012.
+> - Elizabeth Brake, *Amatonormativity*, elizabethbrake.com.
+
 ## Comment le néolibéralisme détruit l'amitié
 
 Le néolibéralisme n'a pas seulement déclassé l'amitié. Il l'a **matériellement rendue impossible**. Quatre mécanismes :
@@ -78,6 +85,14 @@ Le néolibéralisme n'a pas seulement déclassé l'amitié. Il l'a **matérielle
 **Ce qu'on nous dit** : le couple est la forme la plus haute et la plus accomplie de l'amour.
 
 **La réalité** : c'est de l'**amatonormativité**, pas une vérité. La Harvard Study of Adult Development - la plus longue étude sur le bonheur (depuis 1938, plus de 80 ans) - conclut que ce qui prédit le bonheur et la santé n'est pas le statut de couple, mais la **qualité des relations**, toutes formes confondues. Un·e ami·e de toujours vaut, pour la santé, n'importe quel mariage.
+
+> **Approfondir : la solitude, une épidémie mesurée**
+>
+> En 2023, le *Surgeon General* états-unien a publié un avis déclarant la solitude et l'isolement une **épidémie de santé publique**, avec des effets comparables à ceux du tabagisme. La Harvard Study of Adult Development, qui suit des hommes depuis 1938, conclut que la **qualité des relations** - pas leur statut - prédit le mieux le bonheur et la santé. Les enquêtes *American Friendship* documentent la « récession de l'amitié » : en 2021, **15 % des hommes** n'avaient aucun ami proche ; en 2024, ce chiffre monte à **20 % chez les hommes célibataires**. Nuance nécessaire : « épidémie » est un mot fort, et la mesure de la solitude dépend de la question posée. Mais la direction est robuste : les liens se raréfient, et cela se paie.
+>
+> - Office of the Surgeon General, *Our Epidemic of Loneliness and Isolation*, 2023.
+> - Waldinger & Schulz, *The Good Life* (Harvard Study of Adult Development).
+> - Survey Center on American Life, *The State of American Friendship*, 2021 ; PBS NewsHour, *friendship recession*, 2024.
 
 ### Mythe 3 : « L'amitié, c'est pour la jeunesse ; les adultes ont une famille »
 
@@ -128,5 +143,10 @@ Le module CSGU (salaire à vie) et la semaine de travail réduite, dans notre si
 > L'amitié n'est pas un luxe. C'est la plus haute forme de lien que nous sachions créer - et la plus dangereuse pour le marché.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : communs](/glossaire#commons), [services publics universels](/glossaire#universal-basic-services) et [revenu de base](/glossaire#ubi).
+> - [Nebula Forge : l'amour au prix du marché](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques), [la non-monogamie éthique](/blog/non-monogamie-ethique-polyamour-anarchie-relationnelle) et [la santé mentale](/blog/sante-mentale-sens-capitalisme).
 
 **Sources** : Holt-Lunstad et al., *Social Relationships and Mortality Risk: A Meta-analytic Review* (PLoS Medicine, 2010, 148 études, 308 849 personnes) · Waldinger & Schulz, *The Good Life* (Harvard Study of Adult Development, depuis 1938) · *Our Epidemic of Loneliness and Isolation* (US Surgeon General, 2023) · *The American Friendship Project* (PLoS One, 2024) · Cox, *The State of American Friendship* (Survey Center on American Life, 2021) · Brake, *Minimizing Marriage* (2012, « amatonormativité ») · Oldenburg, *The Great Good Place* (1989, « tiers-lieux ») · Aristotle, *Éthique à Nicomaque* (« l'amitié tient les cités ensemble ») · Graeber, *Debt* (2011, « communisme ordinaire ») · Engels, *L'Origine de la famille, de la propriété privée et de l'État* (1884) · *Men Have No Friends and Women Bear the Burden* (Harper's Bazaar) · Putnam, *Bowling Alone* (2000) · Pahl, *On Friendship* (2000) · Derrida, *Politiques de l'amitié* (1994).

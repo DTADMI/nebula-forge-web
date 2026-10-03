@@ -29,6 +29,13 @@ Concretely, this translates into what is called the "**relationship escalator**"
 
 This downgrading is not innocent. It serves an economy that needs the couple as its **unit of consumption, housing, and care**. Devaluing friendship forces everyone to fall back on the couple - and to depend on it.
 
+> **Go deeper: amatonormativity, a recent concept**
+>
+> Elizabeth Brake coined the term in 2012, in *Minimizing Marriage*: the **diffuse assumption** that everyone is "better off" in an exclusive, long-term romantic relationship, and that this relationship is superior to other attachments. The concept migrated into queer theory, literary studies and aromantic communities. Its strength is being **legal** as much as cultural: if only one form of relationship is recognized, the others become invisible - and the people who do not fit the mould, precarious. Brake proposes not abolishing marriage but **pluralizing** recognition: chosen bonds, friendly or non-romantic, should receive the same protections (inheritance, care, decision-making).
+>
+> - Elizabeth Brake, *Minimizing Marriage: Marriage, Morality, and the Law*, Oxford University Press, 2012.
+> - Elizabeth Brake, *Amatonormativity*, elizabethbrake.com.
+
 ## How neoliberalism destroys friendship
 
 Neoliberalism did not merely downgrade friendship. It made it **materially impossible**. Four mechanisms:
@@ -56,6 +63,14 @@ To this a fifth, gendered factor is added: the **isolation of men**. Patriarchy 
 **What they tell us**: the couple is the highest and most accomplished form of love.
 
 **The reality**: that is **amatonormativity**, not truth. The Harvard Study of Adult Development - the longest study of happiness (since 1938, over 80 years) - concludes that what predicts happiness and health is not couple status, but the **quality of relationships**, across all forms. A lifelong friend is worth, for health, any marriage.
+
+> **Go deeper: loneliness, a measured epidemic**
+>
+> In 2023, the US Surgeon General published an advisory declaring loneliness and isolation a **public health epidemic**, with effects comparable to smoking. The Harvard Study of Adult Development, tracking men since 1938, concludes that the **quality of relationships** - not their status - best predicts happiness and health. The *American Friendship* surveys document the "friendship recession": in 2021, **15% of men** had no close friend; in 2024, that figure rises to **20% among single men**. Necessary nuance: "epidemic" is a strong word, and the measurement of loneliness depends on the question asked. But the direction is robust: bonds are thinning, and it costs.
+>
+> - Office of the Surgeon General, *Our Epidemic of Loneliness and Isolation*, 2023.
+> - Waldinger & Schulz, *The Good Life* (Harvard Study of Adult Development).
+> - Survey Center on American Life, *The State of American Friendship*, 2021; PBS NewsHour, *friendship recession*, 2024.
 
 ### Myth 3: "Friendship is for youth; adults have a family"
 
@@ -106,5 +121,10 @@ The CSGU (lifetime wage) module and the reduced working week, in our simulator, 
 > Friendship is not a luxury. It is the highest form of bond we know how to create - and the most dangerous for the market.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: commons](/glossaire#commons), [universal basic services](/glossaire#universal-basic-services) and [basic income](/glossaire#ubi).
+> - [Nebula Forge: love at market price](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques), [ethical non-monogamy](/blog/non-monogamie-ethique-polyamour-anarchie-relationnelle) and [mental health](/blog/sante-mentale-sens-capitalisme).
 
 **Sources**: Holt-Lunstad et al., *Social Relationships and Mortality Risk: A Meta-analytic Review* (PLoS Medicine, 2010, 148 studies, 308,849 people) · Waldinger & Schulz, *The Good Life* (Harvard Study of Adult Development, since 1938) · *Our Epidemic of Loneliness and Isolation* (US Surgeon General, 2023) · *The American Friendship Project* (PLoS One, 2024) · Cox, *The State of American Friendship* (Survey Center on American Life, 2021) · Brake, *Minimizing Marriage* (2012, "amatonormativity") · Oldenburg, *The Great Good Place* (1989, "third places") · Aristotle, *Nicomachean Ethics* ("friendship holds cities together") · Graeber, *Debt* (2011, "everyday communism") · Engels, *The Origin of the Family, Private Property and the State* (1884) · *Men Have No Friends and Women Bear the Burden* (Harper's Bazaar) · Putnam, *Bowling Alone* (2000) · Pahl, *On Friendship* (2000) · Derrida, *Politics of Friendship* (1994).
