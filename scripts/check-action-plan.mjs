@@ -10,9 +10,10 @@
 //
 // Rule: every list item under an open section ("In Progress", "Planned", "Next",
 // "En cours", "Prevu", "Prochain") MUST reference an artifact - a backticked path
-// such as `docs/technical/foo.md`, or a markdown link. A bare placeholder fails.
-// Completed sections and decisions are ignored, and an explicit empty marker
-// such as _(aucune entree planifiee)_ is allowed.
+// such as `docs/technical/foo.md`, or a markdown link - OR inherit one from a
+// parent item (a group header that carries the reference covers its nested
+// items). A bare placeholder fails. Completed sections and decisions are ignored,
+// and an explicit empty marker such as _(aucune entree planifiee)_ is allowed.
 //
 // Usage: node scripts/check-action-plan.mjs [path-to-plan]
 
@@ -27,31 +28,46 @@ const OPEN_SECTION = /^(in progress|planned|next|en cours|pr[eé]vu|prochain)/i;
 const HAS_REF = /`[^`]+`|\[[^\]]+\]\([^)]+\)/;
 
 /**
- * Return the human-readable failures for open plan items that cite no artifact.
- * Pure function so it can be unit-tested without touching the filesystem.
- * @param {string} markdown
- * @returns {string[]}
+ * Return the human-readable failures for open plan items that cite no artifact
+ * and inherit none. Pure function so it can be unit-tested without the
+ * filesystem. @param {string} markdown @returns {string[]}
  */
 export function findUnspecifiedItems(markdown) {
   const lines = String(markdown).split("\n");
   const failures = [];
   let section = "";
+  /** Ancestor chain of the current item: { indent, hasRef }. */
+  let ancestors = [];
+
   lines.forEach((line, index) => {
     const heading = line.match(/^##\s+(.+)$/);
     if (heading) {
       section = heading[1].trim();
+      ancestors = [];
       return;
     }
     if (!OPEN_SECTION.test(section)) return;
-    const item = line.match(/^\s*[-*]\s+(.+)$/);
+
+    const item = line.match(/^(\s*)[-*]\s+(.+)$/);
     if (!item) return;
-    const text = item[1].trim();
+    const indent = item[1].length;
+    const text = item[2].trim();
     if (!text) return;
-    // Explicit empty marker, e.g. _(aucune entree planifiee)_.
-    if (/^[_(]/.test(text) && /[)_]$/.test(text)) return;
-    if (HAS_REF.test(text)) return;
-    const clean = text.replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/gu, "").trim();
-    failures.push(`ligne ${index + 1} (${section}): « ${clean} » ne cite aucun artefact`);
+
+    // Keep only strict ancestors of the current item.
+    while (ancestors.length > 0 && ancestors[ancestors.length - 1].indent >= indent) {
+      ancestors.pop();
+    }
+    const covered = ancestors.some((a) => a.hasRef);
+    const hasRef = HAS_REF.test(text);
+    const emptyMarker = /^[_(]/.test(text) && /[)_]$/.test(text);
+
+    if (!covered && !hasRef && !emptyMarker) {
+      const clean = text.replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/gu, "").trim();
+      failures.push(`ligne ${index + 1} (${section}): « ${clean} » ne cite aucun artefact`);
+    }
+    // A covered item propagates coverage to its own children.
+    ancestors.push({ indent, hasRef: hasRef || covered });
   });
   return failures;
 }
@@ -72,8 +88,8 @@ if (isMain) {
     console.error(`check-action-plan: ${failures.length} item(s) de plan sans spec (EC-017):`);
     for (const failure of failures) console.error(`  - ${failure}`);
     console.error(
-      "\nUn item ouvert doit citer un artefact (`docs/...`) ou un lien. Sinon c'est un placeholder :\n" +
-        "le definir (critere d'acceptation + source) ou le retirer.",
+      "\nUn item ouvert doit citer un artefact (`docs/...`) ou un lien, ou heriter d'un parent qui en cite un.\n" +
+        "Sinon c'est un placeholder : le definir (critere d'acceptation + source) ou le retirer.",
     );
     process.exit(1);
   }
