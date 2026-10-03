@@ -1,3 +1,5 @@
+You turn on the tap. Water flows, almost free, because it is a **commons** - publicly managed, accessible to all. A few shelves away, the same water is bottled and costs hundreds of times more. Between the two, no value was created: an **operation** took place. Someone enclosed what belonged to everyone.
+
 Nestle (now BlueTriton in North America) pumped California's and Michigan's water for **almost nothing** for decades, bottled it, and sold it back for hundreds of times the price of tap water. Since **1872**, a US law has allowed anyone to buy public land containing gold for **less than $5 an acre**. And the Moon, declared "the common heritage of mankind" in 1967, is now being carved into concessions by accords signed in 2020.
 
 These are not three different stories. They are **one single recipe**, repeated for five centuries, on every continent and into space:
@@ -7,6 +9,14 @@ These are not three different stories. They are **one single recipe**, repeated 
 3. **Legislate** to turn the theft into law, and lock it in.
 
 Karl Marx called the first step **"primitive accumulation"**: the violent moment when people are separated from their means of living to launch capitalism. Karl Polanyi saw it as the great "disembedding" of the economy from society. David Harvey renamed it **"accumulation by dispossession"**, to remind us it never stopped. This note documents the recipe, domain by domain.
+
+> **Go deeper: primitive accumulation is not over**
+>
+> Marx described "primitive accumulation" as the **beginning** of capitalism: the enclosure of the commons, the expropriation of peasants, slavery and colonization "freed" a landless workforce ready to work for a wage. This was long presented as a medieval relic. Harvey answers that dispossession is **permanent**: privatizations, patents on life, carbon markets, Global South debt - every generation replays the enclosure. Silvia Federici adds the gender dimension: primitive accumulation also expropriated women's reproductive labour, making it invisible and free. The recipe is not ancient; it is the **normal mode** of capitalism.
+>
+> - Karl Marx, *Capital*, vol. I, ch. 26-27.
+> - David Harvey, *The New Imperialism*, 2003.
+> - Silvia Federici, *Caliban and the Witch*, 2004.
 
 ## The recipe in three steps
 
@@ -48,6 +58,14 @@ Since Kyoto (1997), the atmosphere itself has been carved into tradable "credits
 
 The Outer Space Treaty (1967) declares space "the common heritage of mankind", forbidding any national appropriation. But the **Artemis Accords** (2020), signed by the United States and its allies, reinterpret this principle to authorize commercial exploitation of the Moon and asteroids. The 2015 US law had already opened the way to private ownership of space resources. The Moon is living, in fast-forward, the same story as Indigenous lands.
 
+> **Go deeper: the Artemis Accords, a mining law in the sky**
+>
+> The Outer Space Treaty (1967) declares space the "common heritage of mankind" and bans national appropriation. But in 2015 a US law opened the private ownership of space resources; then the **Artemis Accords** (2020), negotiated bilaterally by the United States, reinterpret the treaty to allow extraction and to create "safety zones" around sites. Two points strike legal scholars: the accords were **not debated** at the UN Committee on the Peaceful Uses of Outer Space (COPUOS), and they are **bilateral** - thus bypassing multilateralism. The scientific critique is direct: this interpretation "puts the safe development of space at risk". It is the three-step recipe, transposed to the Moon: appropriate, resell, legislate.
+>
+> - *The Artemis Accords and the Future of Space Law*, ASIL Insights.
+> - *U.S. policy puts the safe development of space at risk*, Science, 2020.
+> - *The Artemis Accords: One Small Step for Space Law?*, Opinio Juris, 2020.
+
 ### The living: seeds
 
 Even the genome does not escape the recipe: companies patent seeds (Monsanto/Bayer) and turn a 10 000-year-old collective peasant heritage into private property, then sue farmers who "infringe" by replanting their own seeds.
@@ -65,6 +83,14 @@ Even the genome does not escape the recipe: companies patent seeds (Monsanto/Bay
 **What they tell us**: a common good will inevitably be overused, so we must privatize it to protect it (Garrett Hardin's 1968 article).
 
 **The reality**: Hardin described an "open pasture" that never existed. Nobel laureate **Elinor Ostrom** (2009) documented thousands of commons sustainably managed by their communities for centuries. It is **enclosure** that destroys commons, not their collective use.
+
+> **Go deeper: the "tragedy of the commons", a founding myth**
+>
+> Garrett Hardin's 1968 essay is one of the most cited in history - and one of the most contested. Its premise, an "open pasture" where each herder overstocks it, describes an **imaginary institutional situation**: in real commons, rules of access, quotas and sanctions existed. Contemporary science (Ostrom) shows that neither the market nor the State manages best, but **communities with institutions** - clear boundaries, rules decided by users, peer monitoring. The "tragedy" is therefore not a law of nature: it is an argument used to justify privatization. The problem is not the commons, it is the **absence of rules** - and rules can be written.
+>
+> - Garrett Hardin, *The Tragedy of the Commons*, Science, 1968.
+> - Elinor Ostrom, *Governing the Commons*, Cambridge University Press, 1990.
+> - *Digging deeper into Hardin's pasture*, Journal of Institutional Economics, 2019.
 
 ### Myth 3: "That is ancient history"
 
@@ -113,5 +139,10 @@ Our simulator models the nationalization of natural resources (water, energy, la
 > You don't protect a commons by privatizing it. You protect it by taking it back.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: commons](/glossaire#commons), [water commons](/glossaire#water-commons) and [land reform](/glossaire#land-reform).
+> - [Nebula Forge: the archaeology of the possible](/blog/avant-capitalisme-archeologie-du-possible-economie-morale) and [green colonialism](/blog/colonialisme-vert-mythe-eden-africain).
 
 **Sources**: Marx, *Capital*, vol. I, ch. 26-27 (primitive accumulation and enclosure) · Polanyi, *The Great Transformation* (1944) · Harvey, *The New Imperialism* (2003, accumulation by dispossession) · Federici, *Caliban and the Witch* (2004) · Ostrom, *Governing the Commons* (1990, Nobel 2009) · Jaffee, *A More Perfect Commodity* (bottled water) · Euronews, *Danone accused of drying up water tables in Volvic* (2023) · The Guardian, *The fight to stop Nestle from taking America's water* · Murdock, *De Beers cartel* (US v. De Beers, 1948) · General Mining Law of 1872 (govinfo.gov) · *The Indians Must Yield: Homestead Act and the displacement of Native peoples* (GHI) · Outer Space Treaty (1967) · Artemis Accords (NASA, 2020) · US Space Act (2015) · Newell & Paterson, *Climate Capitalism* · *Climate rent: a Marxist critique of the EU ETS* (2024) · Whanganui River / Te Awa Tupua (NZ, 2017) · Constitution of Ecuador (2008, rights of nature) · Cochabamba Water War (2000) · Via Campesina (seed sovereignty).

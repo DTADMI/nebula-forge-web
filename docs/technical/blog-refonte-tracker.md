@@ -13,8 +13,8 @@
 | Statut | Nb | Lot |
 | --- | --- | --- |
 | à travailler | 6 | 1 |
-| partiel | 18 | 2 |
-| complet | 52 | 3 |
+| partiel | 17 | 2 |
+| complet | 53 | 3 |
 | exempt (sujet grave) | 9 | - |
 
 ## Notes
@@ -42,7 +42,6 @@
 | 2 | `cynisme-intelligence-pose-dialogue` | refutatif | partiel | ✔ |
 | 2 | `economie-jeu-somme-nulle-capitalisme` | refutatif | partiel |  |
 | 2 | `elections-quebec-2026-climat-premieres-nations` | analytique | partiel |  |
-| 2 | `enclosure-communs-vol-revente-legislation-neoliberalisme` | analytique | partiel |  |
 | 2 | `entraide-defaillance-systemique-benevoles-etat` | analytique | partiel | ✔ |
 | 2 | `fabrication-consentement-propagande-medias` | analytique | partiel |  |
 | 2 | `fascisme-extreme-droite-histoire-resistance` | analytique | partiel |  |
@@ -82,6 +81,7 @@
 | 3 | `elections-municipales-montreal-2021-programmes` | analytique | complet |  |
 | 3 | `elections-municipales-montreal-2025-programmes` | analytique | complet |  |
 | 3 | `elections-provinciales-2026-programmes-partis-impacts` | analytique | complet |  |
+| 3 | `enclosure-communs-vol-revente-legislation-neoliberalisme` | analytique | complet | ✔ |
 | 3 | `enfer-restauration-exploitation-capitalisme-travailleurs` | chaleureux | complet |  |
 | 3 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | analytique | complet |  |
 | 3 | `fausses-solutions-verdissage-capitalisme-vert` | refutatif | complet |  |
