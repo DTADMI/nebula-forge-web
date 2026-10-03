@@ -19,6 +19,8 @@ status: published
 slug: adultisme-enfantisme-oppression-enfants-droits
 ---
 
+Fermez les yeux une seconde. Pensez à la dernière fois où quelqu'un a décidé de votre corps, de votre emploi du temps ou de votre avenir **sans vous demander votre avis**. Si vous cherchez bien, c'est peut-être très loin - et vous aviez huit ans. L'école, le coucher, la coupe de cheveux, les vêtements, ce qu'on vous a mis dans l'assiette, un examen ou une opération. Vous n'avez pas voté sur ces choses. Personne ne vous a demandé. C'était normal : c'était pour votre bien.
+
 Nous avons des mots pour nommer le racisme, le sexisme, l'homophobie. Mais l'oppression du groupe humain le plus nombreux - et le seul dont nous avons **toutes et tous** fait partie - n'a presque pas de nom dans le langage courant. La psychanalyste Elisabeth Young-Bruehl l'a baptisée, en 2011, du nom de **« childism »** (l'« enfantisme ») : un préjugé contre les enfants, comparable au racisme, au sexisme et à l'homophobie. Et le pouvoir que les adultes exercent sur les enfants a, lui aussi, un nom : l'**adultisme**.
 
 Cette note traite de cette oppression qu'on ne nomme jamais. Elle prolonge nos notes sur [la parentalité](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin), [l'école-machine](/blog/ecole-machine-neoliberalisme-formatage-enfance), [les violences](/blog/violence-feminicides-excision-enfants-hommes-fatalite) et [le droit de vote](/blog/droit-de-vote-suffrage-immigration-vote-naissance).
@@ -33,6 +35,13 @@ L'**enfantisme** (childism), c'est le **préjugé** qui sous-tend ce pouvoir : l
 2. **L'exploitation sexuelle** : traiter l'enfant comme un objet de satisfaction.
 3. **L'effacement de l'identité** : considérer l'enfant comme une « page blanche », une **propriété** de ses parents, un « futur adulte » - jamais une **personne présente**, avec ses droits et sa voix.
 
+> **Approfondir : le « childism » selon Young-Bruehl**
+>
+> Elisabeth Young-Bruehl a forgé le terme en 2011 pour désigner un **préjugé de groupe** : non pas des actes isolés de maltraitance, mais un système d'attitudes qui traite les enfants comme intrinsèquement inférieurs. Elle le rapproche explicitement du racisme, du sexisme et de l'homophobie, tout en notant une différence : l'enfant **devient** adulte, et le préjugé change de camp en cours de route. Le concept a été discuté - certains préfèrent parler de « discrimination fondée sur l'âge » ou d'intersectionnalité - mais il a le mérite de nommer un angle mort. Le mot « adultisme », plus ancien, vient des mouvements de jeunes (Flasher, 1978) et désigne le pouvoir des adultes sur les enfants. Deux mots, une même réalité : une domination qu'on ne pense jamais comme telle.
+>
+> - Elisabeth Young-Bruehl, *Childism: Confronting Prejudice Against Children*, Yale University Press, 2011.
+> - Flasher, *Adultism*, 1978.
+
 ## Une oppression structurelle, pas une anecdote
 
 L'adultisme n'est pas un « détail ». C'est une structure, qui traverse tout :
@@ -44,11 +53,25 @@ L'adultisme n'est pas un « détail ». C'est une structure, qui traverse tout :
 
 Et comme toute oppression, elle est **invisible pour les dominant·e·s** : les adultes ne la voient pas, parce qu'iels en sont les bénéficiaires.
 
+> **Approfondir : la fessée, une loi toujours en vigueur**
+>
+> Au Canada, l'article 43 du Code criminel offre encore une **défense juridique** aux parents et enseignant·e·s qui usent d'une force « raisonnable » pour corriger un enfant. Ce n'est pas un vestige oublié : un projet de loi visant à l'abroger (C-273) a franchi la deuxième lecture en février 2024, puis est mort à la dissolution du Parlement en 2025. La Commission de vérité et réconciliation demandait cette abrogation (appel à l'action n° 6). Le contraste est instructif : une société qui interdit depuis longtemps de frapper un adulte tolère encore de frapper un enfant au nom de l'éducation. Le mot « raisonnable » fait tout le travail : il transforme une violence en correction.
+>
+> - Code criminel du Canada, article 43.
+> - CBC, *Beyond 94 - Repeal the 'Spanking Law'* ; projet de loi C-273.
+
 ## D'où ça vient : une histoire
 
 L'enfance comme **âge distinct**, protégé, est une invention récente (Neil Postman l'a montré). Pendant des siècles, l'enfant était une **propriété**, une main-d'œuvre, une monnaie d'échange. Ellen Key a rêvé, en 1900, d'un « **siècle de l'enfant** » - un siècle où l'enfant serait enfin reconnu. La **Convention internationale des droits de l'enfant** (1989) est le traité le plus ratifié au monde - et pourtant, les droits qu'elle proclame restent largement **décoratifs** : l'enfant a le droit d'être « protégé », mais pas celui de **décider**.
 
 La protection sans participation, c'est le paternalisme : on protège l'enfant **comme un objet**, pas comme une personne. C'est l'adultisme, en habit de bienveillance.
+
+> **Approfondir : le vote des enfants, comment ça marcherait**
+>
+> Une des propositions les plus discutées est le **vote par procuration parental** (dit *Demeny voting*, du nom du démographe Paul Demeny) : les parents voteraient au nom de leurs enfants, éventuellement avec un vote pondéré. L'idée vise à donner un poids politique aux intérêts des plus jeunes, qui subiront le plus longtemps les décisions d'aujourd'hui (dette, climat, urbanisme). Elle a ses critiques : elle renforcerait le poids des familles, et le vote parental n'est pas le vote de l'enfant. D'autres pistes existent : abaisser l'âge du vote à 16 ans, créer des assemblées d'enfants consultatives, ou réserver une part de représentation. Aucune n'est parfaite - mais toutes valent mieux que l'invisibilité actuelle. Le principe à retenir : **ceux qui vivront le plus longtemps avec les conséquences devraient avoir voix au chapitre.**
+>
+> - Paul Demeny, *Pronatalist Policies*, 1986 ; *Demeny voting*, littérature académique.
+> - UNICEF, *Should children vote?*
 
 ## Ce qu'on nous dit / La réalité
 
@@ -101,5 +124,10 @@ Le module « éducation » et le vote dès la naissance, dans notre simulateur, 
 > On n'est pas une page blanche. On est une personne - dès le premier souffle.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : planification démocratique](/glossaire#democratic-planning) et [services publics universels](/glossaire#universal-basic-services).
+> - [Nebula Forge : le droit de vote](/blog/droit-de-vote-suffrage-immigration-vote-naissance) et [l'école-machine](/blog/ecole-machine-neoliberalisme-formatage-enfance).
 
 **Sources** : Young-Bruehl, *Childism: Confronting Prejudice Against Children* (2011) · Flasher, *Adultism* (1978) · Ellen Key, *Le Siècle de l'enfant* (1900) · Convention internationale des droits de l'enfant (ONU, 1989, traité le plus ratifié) · Postman, *La Disparition de l'enfance* (1982) · UNICEF, *Should children vote?* · Demeny, *Pronatalist Policies* (1986, le vote par procuration) · Firestone, *The Dialectic of Sex* (1970, la libération des enfants).

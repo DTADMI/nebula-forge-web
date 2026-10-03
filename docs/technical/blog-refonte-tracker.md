@@ -12,8 +12,8 @@
 
 | Statut | Nb | Lot |
 | --- | --- | --- |
-| à travailler | 7 | 1 |
-| partiel | 19 | 2 |
+| à travailler | 6 | 1 |
+| partiel | 20 | 2 |
 | complet | 50 | 3 |
 | exempt (sujet grave) | 9 | - |
 
@@ -30,13 +30,13 @@
 | - | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | solennel | exempt (grave) |  |
 | - | `sante-mentale-sens-capitalisme` | solennel | exempt (grave) |  |
 | - | `violence-feminicides-excision-enfants-hommes-fatalite` | solennel | exempt (grave) |  |
-| 1 | `adultisme-enfantisme-oppression-enfants-droits` | analytique | a travailler |  |
 | 1 | `chiffrage-programme-financement-montreal` | satirique | a travailler | ✔ |
 | 1 | `dictature-automobile-routes-transports-lobbys` | analytique | a travailler | ✔ |
 | 1 | `elections-municipales-montreal-2025-scrutin` | analytique | a travailler | ✔ |
 | 1 | `finance-dette-monnaie-systeme-financier` | analytique | a travailler | ✔ |
 | 1 | `handicap-validisme-capitalisme` | chaleureux | a travailler | ✔ |
 | 1 | `justice-reparatrice-prisons-alternatives-couts-prevention` | analytique | a travailler | ✔ |
+| 2 | `adultisme-enfantisme-oppression-enfants-droits` | analytique | partiel | ✔ |
 | 2 | `avant-capitalisme-archeologie-du-possible-economie-morale` | narratif | partiel |  |
 | 2 | `colonialisme-vert-mythe-eden-africain` | refutatif | partiel |  |
 | 2 | `cynisme-intelligence-pose-dialogue` | refutatif | partiel | ✔ |
