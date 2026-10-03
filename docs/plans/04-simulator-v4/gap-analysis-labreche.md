@@ -2,6 +2,10 @@
 
 > **Owner**: Nebula Forge · **Last Updated**: 2026-09-08  
 > Comparaison avec `ce-que-le-capital-vous-prend.html` (La Brèche / PaduTeam, septembre 2026)
+>
+> **Nature**: analyse comparative, pas un plan de suivi. L'état du simulateur v4 est
+> consigné dans `overview.md` (*Status: complete*). Les priorités ci-dessous sont des
+> candidats d'enrichissement, pas des engagements ouverts.
 
 ## Résumé exécutif
 

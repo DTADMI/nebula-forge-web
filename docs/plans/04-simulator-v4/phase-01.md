@@ -1,5 +1,9 @@
 # Phase 01: Glossary system + GlossaryTooltip component
 
+> **Status: complete.** The `[ ]` boxes below are the original test plan, not a live
+> tracker. Delivery is recorded in `overview.md` (*Status: complete - All 17 phases
+> delivered + 2 bonus phases*).
+
 **Depends on:** None - can start immediately
 **Files touched:** 3-4
 

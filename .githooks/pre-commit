@@ -48,10 +48,13 @@ run_check() {
 # ── 1. Blog content ──────────────────────────
 run_check "blog-content" "pnpm check:blog"
 
-# ── 2. Lint ──────────────────────────────────
+# ── 2. Action-plan hygiene (EC-017) ──────────
+run_check "action-plan" "pnpm check:plan"
+
+# ── 3. Lint ──────────────────────────────────
 run_check "lint" "pnpm lint --cache"
 
-# ── 3. Typecheck ─────────────────────────────
+# ── 4. Typecheck ─────────────────────────────
 run_check "typecheck" "pnpm typecheck"
 
 # ── If --quick, stop here ────────────────────
@@ -66,7 +69,7 @@ if [ "$QUICK" = "--quick" ]; then
   fi
 fi
 
-# ── 4. Unit tests ────────────────────────────
+# ── 5. Unit tests ────────────────────────────
 if node -e "const p=require('./package.json');process.exit(p.scripts&&p.scripts.test?0:1)" 2>/dev/null; then
   run_check "test" "pnpm test"
 else
@@ -74,7 +77,7 @@ else
   echo "  ⚠️  No 'test' script — skipping (add one!)"
 fi
 
-# ── 5. Build ─────────────────────────────────
+# ── 6. Build ─────────────────────────────────
 if node -e "const p=require('./package.json');process.exit(p.scripts&&p.scripts.build?0:1)" 2>/dev/null; then
   run_check "build" "pnpm build"
 else

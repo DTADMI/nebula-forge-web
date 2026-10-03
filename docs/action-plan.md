@@ -80,7 +80,7 @@ _(aucun chantier en cours)_
 
 ## Planned
 
-- 🔜 Vercel V0 theme builder integration
+_(aucune entrée planifiée)_
 
 ## Decisions
 
@@ -90,6 +90,12 @@ _(aucun chantier en cours)_
   which was dropped with the admin surface. It never named the metrics, their source, or an
   acceptance criterion. Frozen impact figures are not sourceable from this static repo and would
   go stale (EC-001, EC-017). Reintroduce only with a specification and a data source.
+- **2026-10-02 - removing "Vercel V0 theme builder integration".** Introduced in the same
+  placeholder action-plan (`fe5aa98`) and mentioned nowhere else in the repo: `git log -S`
+  "Vercel V0" returns only that commit. It named no spec, no user problem and no artifact, so no
+  agent could execute it without inventing the requirement. This was the second occurrence of
+  EC-017, so the rule is now enforced mechanically: `scripts/check-action-plan.mjs` rejects any
+  open plan item that does not reference an artifact (`docs/...`) or a link.
 
 ## Done after this plan was written
 
