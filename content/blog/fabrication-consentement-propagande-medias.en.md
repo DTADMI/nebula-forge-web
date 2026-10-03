@@ -1,3 +1,5 @@
+Turn on the news. Two stories lead: a strike, framed as a "disruption", and a stock-market rise, framed as "good news". No one lied. Yet everything is already said: who is a nuisance, who deserves praise. The framing did the work before the first word.
+
 In 1988, two researchers, Edward Herman and Noam Chomsky, published a book with a brutal title: *Manufacturing Consent*. Their thesis: in a "democratic" society, one does not govern by force - one governs by **propaganda**. And propaganda, unlike the dictatorships that display it, works all the better for being **invisible**.
 
 This note is the foundation of this whole blog. Because debunking myths - about human nature, about crime, about the economy - is first understanding **how these myths are manufactured**. Here is the machine, its filters, and how to free ourselves from it.
@@ -17,6 +19,22 @@ Herman and Chomsky showed that the media, even "free", produce a **consent** to 
 **5. The common enemy.** An "enemy" to hate (communism yesterday, "terrorism", "Islam", "China" today) unifies and prevents nuance. Fear of the enemy welds consent.
 
 The result: information that is not "false", but **selective** and **framed**. One does not necessarily lie - one **chooses** what to show, and how.
+
+> **Go deeper: the five filters, a contested model**
+>
+> The propaganda model has been criticized, and that must be said. Critics point to its **determinism** (filters would mechanically produce a single result), its **whiff of conspiracy** (when it describes structural constraints, not a plot), and its **blind spot**: audiences are not passive, and the internet multiplied voices. Researchers have updated the model for the age of platforms and data (Propaganda 2.0). The debate is real. What remains solid: **ownership**, **advertising**, **sourcing** and **fear of the enemy** still bound what can be said, even when the number of channels explodes. The model is not a law; it is a **reading grid** to test on cases.
+>
+> - *The Herman-Chomsky Propaganda Model: A Critical Appraisal*, Sociology Compass, 2010.
+> - Christian Fuchs, *Propaganda 2.0*, in *The Propaganda Model Today*, 2018.
+> - Edward S. Herman, *The Propaganda Model: A Retrospective*, 2003.
+
+> **Go deeper: manufacturing consent before Chomsky**
+>
+> The phrase has a history. In 1922, journalist Walter Lippmann published *Public Opinion* and spoke of the "manufacture of consent": for him, public opinion is an irrational force that must be **managed**, and democracy should be guided by experts. His contemporary Edward Bernays, a public-relations pioneer, drew from it in 1947 the "**engineering of consent**": the art of manipulating people **without their knowing it**. Bernays, Freud's nephew, put these methods at the service of corporations and governments. Herman and Chomsky reverse the idea: what Lippmann and Bernays saw as a democratic necessity, they describe as **class domination**. The historical nuance matters: the word is not neutral; it was first a **project of power**.
+>
+> - Walter Lippmann, *Public Opinion*, 1922.
+> - Edward L. Bernays, *The Engineering of Consent*, 1947.
+> - *Semantic Tyranny: How Edward L. Bernays Stole Walter Lippmann's Mojo*, International Journal of Communication.
 
 ## What it produces: consent to the unacceptable
 
@@ -47,6 +65,14 @@ The manufacture of consent has concrete, measurable effects:
 
 **The reality**: it is not gullibility, it is **saturation**. One is bombarded, repeated, framed - and has neither the time, the energy, nor the access to alternative information. Manipulation is not an individual fault: it is an **industry**.
 
+> **Go deeper: the Finnish media-literacy model**
+>
+> If propaganda is an industry, resistance can be taught. Finland has woven media literacy into its **national curriculum for decades**, from preschool (around ages 3-4): analysing media, recognizing disinformation, cross-checking sources, arguing. Its **national media education policy** was formalized in 2019, and the country is regularly ranked first in resistance to disinformation. This is not a matter of "IQ" or culture: it is an **education**, from childhood, in **critical judgement**. The lesson for us: the best defence against the manufacture of consent is not to believe less, it is to **verify better** - and that can be taught.
+>
+> - OECD, *Media literacy education system* (Finland).
+> - Finnish government, *Media literacy in Finland: National media education policy*, 2019.
+> - AP News, *Finland's preschool classrooms lead the fight against fake news*.
+
 ## The strategy: take back the narrative
 
 **1. Identify the filters.** Know who owns, who funds, who supplies the information - and what is absent. The first critical skill is to **notice the silences**.
@@ -70,5 +96,10 @@ The "media" module of our simulator models public, independent, non-market media
 > One does not think freely in a cage. One thinks freely by breaking the bars of framing.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: media literacy](/glossaire#media-literacy), [media concentration](/glossaire#media-concentration) and [public broadcasting](/glossaire#public-broadcasting).
+> - [Nebula Forge: cynicism is not intelligence](/blog/cynisme-intelligence-pose-dialogue) and [dark patterns against democracy](/blog/dark-patterns-democratie-directive-premiere).
 
 **Sources**: Herman & Chomsky, *Manufacturing Consent* (1988, the 5-filter propaganda model) · Chomsky, *Media and Democracy* · *Digital News Report Canada* (2025, Postmedia/Bell/Quebecor concentration) · Postman, *Amusing Ourselves to Death* (1985) · Lippmann, *Public Opinion* (1922, the "manufacture of consent") · Entman, *Framing* (1993) · Finland, media education (disinformation resistance).
