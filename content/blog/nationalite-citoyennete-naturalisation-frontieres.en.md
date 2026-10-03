@@ -1,3 +1,5 @@
+A passport. A booklet of a few grams, a few pages, a stamp. Depending on the country that issued it, it opens almost every border in the world - or almost none. Two people with the same degree, the same trade, the same language: one travels freely, the other spends years in visa queues. This is not a difference in merit. It is a birth lottery.
+
 Where you were born decides everything: where you can live, work, be cared for, vote, legally exist. This invisible line is called **nationality**. We are told it is a natural obviousness - "I am French", "I am Canadian", as one would say "I am tall" or "I have brown eyes". False: nationality is a **legal fiction**, invented, imposed, and one that **sorts** humans. This note completes [our note on borders](/blog/immigration-frontieres-xenophobie).
 
 ## Nationality: a recent and violent invention
@@ -12,6 +14,20 @@ Nationality has a precise function: **sorting**. It separates "citizens" (who ha
 
 And for those who fail, or cannot, there remains **statelessness**: millions of people **without nationality**, deprived of every right, of any legal existence - administrative ghosts. (See [our note on borders](/blog/immigration-frontieres-xenophobie).)
 
+> **Go deeper: statelessness, a life without papers**
+>
+> Hannah Arendt, herself stateless in the 1930s, showed that losing one's nationality means losing the "**right to have rights**": without a State to recognize you, you are no longer a legal person. The UNHCR counts **several million** stateless people worldwide - Rohingya in Myanmar, populations displaced by the partition of India, children born to stateless parents. The 1954 Convention on the Status of Stateless Persons exists, but few States set up a real procedure to restore a nationality. Statelessness is not an accident: it is the logical product of a system that makes legal existence depend on belonging to a State.
+>
+> - Hannah Arendt, *The Origins of Totalitarianism*, 1951.
+> - UNHCR, *Global Trends Report 2024* (stateless people).
+
+> **Go deeper: naturalization, a two-speed market**
+>
+> For most people, becoming a citizen is a **narrow gate**: years of residence, fees, income, language and "good conduct" conditions. For the rich, the same nationality can be **bought**: more than a hundred countries run a residence or citizenship-by-investment scheme, with Caribbean programmes starting around **US$200,000** and Vanuatu around US$180,000. The contrast is the heart of the problem: the paper that is earned slowly, at the price of proven loyalty, is obtained in a few months when you can pay. Nationality is not only a border, it is also a **market**.
+>
+> - Henley & Partners, *Leading Citizenship by Investment Programs*.
+> - Sovereign Residence, *Citizenship and Golden Visa Cost Index*, 2026.
+
 ## What they tell us / The reality
 
 ### Myth 1: "Nationality is natural, one is born French or Canadian"
@@ -19,6 +35,13 @@ And for those who fail, or cannot, there remains **statelessness**: millions of 
 **What they tell us**: it is an identity, an essence.
 
 **The reality**: nationality is a **recent legal construct**, not an essence. It changes with borders (whole peoples changed nationality without moving), and it is **imposed** - one does not choose it at birth.
+
+> **Go deeper: peoples change nationality without moving**
+>
+> Nothing shows it better than redrawn borders. When the German Empire annexed Alsace-Lorraine in **1871**, its inhabitants became German - without doing anything but staying home; some were offered an "**option of nationality**", on condition of leaving. In Eastern Europe, the partitions and displacements of the 20th century made and unmade nationalities at the rhythm of treaties. The fact that legal belonging **follows the border** proves it is a legal artefact: if it were a nature, it would not change on a diplomatic stroke of the pen.
+>
+> - EHNE, *The Option of Nationality* (changing borders and nationalities).
+> - *Belonging to the Nation: Inclusion and Exclusion in the Polish-German Borderlands, 1939-1951*.
 
 ### Myth 2: "Nationality guarantees equality between citizens"
 
@@ -55,5 +78,10 @@ The "immigration" module of our simulator models open borders and their impacts.
 > One is not born of a nationality. One is assigned to it.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: nobody is illegal](/glossaire#nobody-is-illegal) and [labour exploitation](/glossaire#labor-exploitation).
+> - [Nebula Forge: borders and xenophobia](/blog/immigration-frontieres-xenophobie) and [imperialism](/blog/imperialisme-guerre-pillage-domination).
 
 **Sources**: Anderson, *Imagined Communities* (1983, the nation as construct) · Arendt, *The Origins of Totalitarianism* (1951, statelessness) · *The passport and the history of nationality* (Torpey, *The Invention of the Passport*, 2000) · *Naturalization* (conditions, fees) · UNHCR, *Stateless persons* (millions) · Sharma, *Home Rule* (2020) · Balibar, *We, the People of Europe?* (2001).
