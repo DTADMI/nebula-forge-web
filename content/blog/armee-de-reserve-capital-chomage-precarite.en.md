@@ -22,11 +22,25 @@ What is this army for? One decisive thing: **keeping wages low and disciplining 
 
 ## How the system managed the recent crises
 
-**COVID (2020-2021).** The pandemic first **laid off** en masse - swelling the reserve army. Then, revealingly, it **exposed** who the "essential" were: caregivers, delivery workers, cashiers - precisely the most precarious, the least paid, sacrificed in the name of "essential work" without the corresponding rights. (One in five nurses left the profession in the United States.)
+**COVID (2020-2021).** The pandemic first **laid off** en masse - swelling the reserve army. Then, revealingly, it **exposed** who the "essential" were: caregivers, delivery workers, cashiers - precisely the most precarious, the least paid, sacrificed in the name of "essential work" without the corresponding rights. (About **100,000 nurses** left the profession during the pandemic, and nearly **one in five** plans to leave by 2027.)
 
 But then an unexpected phenomenon proved everything: the **Great Resignation**. When labour became scarce (the reserve having shrunk), workers **regained power** - and quit en masse, demanding better pay and respect. The reasons cited (Pew): low pay, no advancement, feeling disrespected. **It is the reserve army, in negative: when it empties, wages rise; when it refills, they fall.**
 
+> **Go deeper: the "essential", exposed and sacrificed**
+>
+> The pandemic produced a cruel revealer. A study of low-wage service workers interviewed before and during the crisis (*No Choice but to Be Essential*, 2021) documents **aggravated precarity**: longer hours, virus exposure, and above all **no room to refuse**. Being "essential" brought no new rights - it confirmed who could be sacrificed. The recognition movement ("thank the caregivers") coexisted with low pay and degraded conditions. The contrast says it all: the social value of a trade has nothing to do with its wage, and even less with its bargaining power.
+>
+> - *No Choice but to Be Essential: Expanding Dimensions of Precarity During COVID-19*, Sociological Perspectives, 2021.
+> - NCSBN, *Nursing Workforce Shortages* (100,000 departures, 1 in 5 intending to leave by 2027).
+
 **AI (2023-...).** Goldman Sachs estimates **300 million jobs** worldwide are exposed to automation by AI - about two in three jobs are affected to varying degrees. The system's response is predictable: talk of "reskilling", "upskilling" - that is, pushing responsibility **onto the individual** ("train yourself"), while the reserve army **swells**. AI is not "liberation": it is, for now, a **massive expansion of the reserve army**.
+
+> **Go deeper: AI and the reserve army**
+>
+> Goldman Sachs (2023) estimates that generative AI exposes the equivalent of **300 million full-time jobs** to automation, and that two-thirds of occupations are affected to varying degrees. The figure is an **exposure**, not a mechanical destruction: automation has always displaced tasks and created other jobs. But it has always done one more thing: **transfer productivity gains to capital**. Without redistribution, the machine **enlarges** the reserve; it does not free it. That is why the debate on AI cannot be separated from the one on sharing the gains: the same technology can reduce working time or intensify exploitation, depending on who decides.
+>
+> - Goldman Sachs, *The Potentially Large Effects of Artificial Intelligence on Economic Growth*, 2023.
+> - BBC, *AI could replace equivalent of 300 million jobs*, 2023.
 
 ## The repercussions, domain by domain
 
@@ -85,5 +99,10 @@ The CSGU (lifetime wage) module and the job guarantee, in our simulator, model t
 > Unemployment is not an accident. It is capital's weapon. Disarming it is the first of liberations.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: basic income](/glossaire#ubi), [job sharing](/glossaire#job-sharing) and [labour exploitation](/glossaire#labor-exploitation).
+> - [Nebula Forge: the working class and the precariat](/blog/classe-ouvriere-precariat-analyse) and [surveillance AI](/blog/technologie-ia-surveillance-capitalisme).
 
 **Sources**: Marx, *Capital*, vol. I, ch. 25 ("the industrial reserve army") · Pew, *The Great Resignation* (2022, 4.4M quits/month, the reasons) · BLS, *Monthly Labor Review* (the Great Resignation) · The Atlantic, *Why Health-Care Workers Are Quitting* (1 in 5 left) · Goldman Sachs, *AI and the Global Workforce* (300M jobs exposed) · Standing, *The Precariat* (2011) · WEF, *Future of Jobs*.

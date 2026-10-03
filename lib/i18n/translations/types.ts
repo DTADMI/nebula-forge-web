@@ -1184,6 +1184,7 @@ export interface AudioTranslations {
   local: string;
   online: string;
   progress: string;
+  unavailable: string;
 }
 
 export interface Translations {

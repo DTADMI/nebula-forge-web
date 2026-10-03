@@ -56,7 +56,7 @@
 | 3 | `amitie-relation-democratique-neoliberalisme` | chaleureux | complet | ✔ |
 | 3 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | chaleureux | complet | ✔ |
 | 3 | `annihilation-nuance-capitalisme-pensee-binaire` | refutatif | complet | ✔ |
-| 3 | `armee-de-reserve-capital-chomage-precarite` | analytique | complet |  |
+| 3 | `armee-de-reserve-capital-chomage-precarite` | analytique | complet | ✔ |
 | 3 | `art-culture-imagination-lutte` | analytique | complet |  |
 | 3 | `art-transgressif-recuperation-extreme-droite` | analytique | complet |  |
 | 3 | `autonomie-alimentaire-souverainete-agriculture` | analytique | complet |  |

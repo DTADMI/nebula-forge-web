@@ -42,11 +42,25 @@ Marx l'a théorisé en 1867 : le capitalisme **a besoin** d'une masse de travail
 
 ## Comment le système a géré les crises récentes
 
-**La COVID (2020-2021).** La pandémie a d'abord **licencié** en masse - grossissant l'armée de réserve. Puis, fait révélateur, elle a **révélé** qui étaient les « essentiels » : les soignant·e·s, les livreur·euse·s, les caissier·ère·s - précisément les plus précaires, les moins payé·e·s, qu'on a sacrifié·e·s au nom du « travail essentiel » sans leur donner les droits correspondants. (Une infirmière sur cinq a quitté le métier aux États-Unis.)
+**La COVID (2020-2021).** La pandémie a d'abord **licencié** en masse - grossissant l'armée de réserve. Puis, fait révélateur, elle a **révélé** qui étaient les « essentiels » : les soignant·e·s, les livreur·euse·s, les caissier·ère·s - précisément les plus précaires, les moins payé·e·s, qu'on a sacrifié·e·s au nom du « travail essentiel » sans leur donner les droits correspondants. (Environ **100 000 infirmières** ont quitté le métier pendant la pandémie, et près d'**une sur cinq** prévoit partir d'ici 2027.)
 
 Mais ensuite, un phénomène inattendu a tout démontré : la **Grande Démission**. Quand la main-d'œuvre s'est faite rare (la réserve ayant fondu), les travailleur·euse·s ont **retrouvé du pouvoir** - et ont démissionné en masse, exigeant de meilleurs salaires et le respect. Les raisons citées (Pew) : bas salaires, aucune possibilité d'avancement, sentiment d'être méprisé·e. **C'est l'armée de réserve, en négatif : quand elle se vide, les salaires montent ; quand elle se remplit, ils retombent.**
 
+> **Approfondir : les « essentiels », révélés et sacrifiés**
+>
+> La pandémie a produit un révélateur cruel. Une étude sur des travailleur·euse·s de services à bas salaire interrogé·e·s avant et pendant la crise (*No Choice but to Be Essential*, 2021) documente une **précarité aggravée** : horaires élargis, exposition au virus, et surtout **aucune marge pour refuser**. Être « essentiel » n'a pas apporté de droits nouveaux - cela a confirmé qui pouvait être sacrifié·e. Le mouvement de reconnaissance (« merci aux soignant·e·s ») a coexisté avec des salaires bas et des conditions dégradées. Le contraste dit tout : la valeur sociale d'un métier n'a rien à voir avec son salaire, et encore moins avec son pouvoir de négociation.
+>
+> - *No Choice but to Be Essential: Expanding Dimensions of Precarity During COVID-19*, Sociological Perspectives, 2021.
+> - NCSBN, *Nursing Workforce Shortages* (100 000 départs, 1/5 en intention de partir d'ici 2027).
+
 **L'IA (2023-...).** Goldman Sachs estime que **300 millions d'emplois** dans le monde sont exposés à l'automatisation par l'IA - environ deux emplois sur trois sont touchés à des degrés divers. La réponse du système est prévisible : on parle de « reconversion », de « montée en compétences » - c'est-à-dire qu'on renvoie la responsabilité **sur l'individu** (« forme-toi »), pendant que l'armée de réserve **grossit**. L'IA n'est pas une « libération » : c'est, pour l'instant, un **élargissement massif de l'armée de réserve**.
+
+> **Approfondir : l'IA et l'armée de réserve**
+>
+> Goldman Sachs (2023) estime que l'IA générative expose l'équivalent de **300 millions d'emplois à temps plein** à l'automatisation, et que les deux tiers des métiers sont touchés à des degrés divers. Le chiffre est une **exposition**, pas une destruction mécanique : l'automatisation a toujours déplacé des tâches et créé d'autres emplois. Mais elle a toujours fait une chose de plus : **transférer les gains de productivité au capital**. Sans redistribution, la machine **élargit** la réserve, elle ne la libère pas. C'est pourquoi le débat sur l'IA ne peut pas être séparé de celui sur le partage des gains : la même technologie peut réduire le temps de travail ou intensifier l'exploitation, selon qui décide.
+>
+> - Goldman Sachs, *The Potentially Large Effects of Artificial Intelligence on Economic Growth*, 2023.
+> - BBC, *AI could replace equivalent of 300 million jobs*, 2023.
 
 ## Les répercussions, domaine par domaine
 
@@ -105,5 +119,10 @@ Le module CSGU (salaire à vie) et la garantie d'emploi, dans notre simulateur, 
 > Le chômage n'est pas un accident. C'est l'arme du capital. La désarmer, c'est la première des libérations.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : revenu de base](/glossaire#ubi), [partage du travail](/glossaire#job-sharing) et [exploitation du travail](/glossaire#labor-exploitation).
+> - [Nebula Forge : la classe ouvrière et le précariat](/blog/classe-ouvriere-precariat-analyse) et [l'IA de surveillance](/blog/technologie-ia-surveillance-capitalisme).
 
 **Sources** : Marx, *Le Capital*, livre I, ch. 25 (« l'armée industrielle de réserve ») · Pew, *The Great Resignation* (2022, 4,4 M de démissions/mois, les raisons) · BLS, *Monthly Labor Review* (la Grande Démission) · The Atlantic, *Why Health-Care Workers Are Quitting* (1/5 a quitté) · Goldman Sachs, *AI and the Global Workforce* (300 M d'emplois exposés) · Standing, *Le Précariat* (2011) · WEF, *Future of Jobs*.
