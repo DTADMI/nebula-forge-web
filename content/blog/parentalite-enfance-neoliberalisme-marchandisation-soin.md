@@ -19,7 +19,7 @@ status: published
 slug: parentalite-enfance-neoliberalisme-marchandisation-soin
 ---
 
-Les États-Unis sont le **seul pays riche au monde sans congé parental payé fédéral**. En moyenne, une mère américaine reprend le travail **7,2 semaines** après l'accouchement - et un père, **3 jours**. Dans les années 1950, un père diplômé du secondaire pouvait faire vivre à lui seul une famille entière ; aujourd'hui, seuls **31 %** des couples avec enfants ont un père qui travaille et une mère au foyer.
+Les États-Unis sont le **seul pays riche au monde sans congé parental payé fédéral**. En moyenne, une mère états-unienne reprend le travail **7,2 semaines** après l'accouchement - et un père, **3 jours**. Dans les années 1950, un père diplômé du secondaire pouvait faire vivre à lui seul une famille entière ; aujourd'hui, seuls **31 %** des couples avec enfants ont un père qui travaille et une mère au foyer.
 
 Derrière ces chiffres, il y a ce que la philosophe Nancy Fraser appelle la **crise du soin** : le capitalisme dépend d'un travail de reproduction - élever les enfants, soigner, entretenir les liens - qu'il ne paie pas, et qu'il détruit méthodiquement. Cette note raconte comment, sous le néolibéralisme, on en est venu à **faire des enfants qu'on ne voit presque plus**.
 

@@ -62,7 +62,7 @@ L'impérialisme, c'est :
 - Les guerres pour les ressources et les routes commerciales.
 - La dette, les coups d'État et les sanctions qui maintiennent les pays pauvres dans la dépendance.
 
-L'anti-impérialisme, c'est le camp des peuples qui se libèrent : la révolution cubaine (1959), la guerre de libération de l'Algérie (1954-1962), le Vietnam contre les invasions française puis américaine, les luttes de libération africaines (Amílcar Cabral en Guinée-Bissau, Samora Machel au Mozambique), la révolution burkinabè de Thomas Sankara (1983-1987). Des luttes imparfaites, mais qui ont arraché des indépendances et des conquêtes sociales bien réelles.
+L'anti-impérialisme, c'est le camp des peuples qui se libèrent : la révolution cubaine (1959), la guerre de libération de l'Algérie (1954-1962), le Vietnam contre les invasions française puis états-unienne, les luttes de libération africaines (Amílcar Cabral en Guinée-Bissau, Samora Machel au Mozambique), la révolution burkinabè de Thomas Sankara (1983-1987). Des luttes imparfaites, mais qui ont arraché des indépendances et des conquêtes sociales bien réelles.
 
 ## 5. Décolonial : l'indépendance ne suffit pas
 

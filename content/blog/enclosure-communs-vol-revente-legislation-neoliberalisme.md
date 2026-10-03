@@ -6,7 +6,7 @@ title: "Voler les communs, les revendre, puis légaliser le vol : la recette des
 titleEn: "Steal the commons, resell them, then legalize the theft: the recipe of
   neoliberalism's heroes"
 excerpt: "Nestlé pompe l'eau presque gratuitement et la revend des centaines de
-  fois plus cher. Depuis 1872, une loi américaine brade l'or des terres
+  fois plus cher. Depuis 1872, une loi états-unienne brade l'or des terres
   publiques à moins de 5$ l'acre. La Lune, « patrimoine commun de l'humanité »,
   est découpée en concessions. Une seule recette, depuis cinq siècles :
   s'approprier, revendre, légiférer."
@@ -23,7 +23,7 @@ slug: enclosure-communs-vol-revente-legislation-neoliberalisme
 
 Vous ouvrez le robinet. L'eau coule, presque gratuite, parce qu'elle est un **commun** - gérée publiquement, accessible à tous. Quelques rayons plus loin, la même eau est en bouteille et coûte des centaines de fois plus cher. Entre les deux, il n'y a pas eu de création de valeur : il y a eu une **opération**. Quelqu'un a clôturé ce qui appartenait à tout le monde.
 
-Nestlé (désormais BlueTriton en Amérique du Nord) a pompé pendant des décennies l'eau de la Californie et du Michigan pour **presque rien**, l'a embouteillée, et l'a revendue des centaines de fois plus cher que l'eau du robinet. Depuis **1872**, une loi américaine permet d'acheter une terre publique contenant de l'or pour **moins de 5 $ l'acre**. Et la Lune, déclarée « patrimoine commun de l'humanité » en 1967, est aujourd'hui découpée en concessions par des accords signés en 2020.
+Nestlé (désormais BlueTriton en Amérique du Nord) a pompé pendant des décennies l'eau de la Californie et du Michigan pour **presque rien**, l'a embouteillée, et l'a revendue des centaines de fois plus cher que l'eau du robinet. Depuis **1872**, une loi états-unienne permet d'acheter une terre publique contenant de l'or pour **moins de 5 $ l'acre**. Et la Lune, déclarée « patrimoine commun de l'humanité » en 1967, est aujourd'hui découpée en concessions par des accords signés en 2020.
 
 Ce ne sont pas trois histoires différentes. C'est **une seule recette**, répétée depuis cinq siècles, sur tous les continents et jusque dans l'espace :
 
@@ -79,11 +79,11 @@ Depuis Kyoto (1997), l'atmosphère elle-même est découpée en « crédits » �
 
 ### L'espace et la Lune : la dernière frontière
 
-Le Traité de l'espace (1967) déclare l'espace « patrimoine commun de l'humanité », interdisant toute appropriation nationale. Mais les **accords Artemis** (2020), signés par les États-Unis et leurs alliés, réinterprètent ce principe pour autoriser l'exploitation commerciale de la Lune et des astéroïdes. La loi américaine de 2015 avait déjà ouvert la voie à la propriété privée des ressources spatiales. La Lune est en train de vivre, en accéléré, la même histoire que les terres autochtones.
+Le Traité de l'espace (1967) déclare l'espace « patrimoine commun de l'humanité », interdisant toute appropriation nationale. Mais les **accords Artemis** (2020), signés par les États-Unis et leurs alliés, réinterprètent ce principe pour autoriser l'exploitation commerciale de la Lune et des astéroïdes. La loi états-unienne de 2015 avait déjà ouvert la voie à la propriété privée des ressources spatiales. La Lune est en train de vivre, en accéléré, la même histoire que les terres autochtones.
 
 > **Approfondir : les accords Artemis, une loi minière dans le ciel**
 >
-> Le Traité de l'espace (1967) déclare l'espace « patrimoine commun de l'humanité » et interdit toute appropriation nationale. Mais en 2015, une loi américaine ouvre la propriété privée des ressources spatiales ; puis les **accords Artemis** (2020), négociés bilatéralement par les États-Unis, réinterprètent le traité pour autoriser l'extraction et créer des « zones de sécurité » autour des sites. Deux points frappent les juristes : les accords n'ont **pas été débattus** à la Commission des Nations unies sur les utilisations pacifiques de l'espace (COPUOS), et ils sont **bilatéraux** - donc contournent le multilatéralisme. La critique scientifique est directe : cette interprétation « met en danger le développement sûr de l'espace ». C'est la recette en trois temps, transposée à la Lune : s'approprier, revendre, légiférer.
+> Le Traité de l'espace (1967) déclare l'espace « patrimoine commun de l'humanité » et interdit toute appropriation nationale. Mais en 2015, une loi états-unienne ouvre la propriété privée des ressources spatiales ; puis les **accords Artemis** (2020), négociés bilatéralement par les États-Unis, réinterprètent le traité pour autoriser l'extraction et créer des « zones de sécurité » autour des sites. Deux points frappent les juristes : les accords n'ont **pas été débattus** à la Commission des Nations unies sur les utilisations pacifiques de l'espace (COPUOS), et ils sont **bilatéraux** - donc contournent le multilatéralisme. La critique scientifique est directe : cette interprétation « met en danger le développement sûr de l'espace ». C'est la recette en trois temps, transposée à la Lune : s'approprier, revendre, légiférer.
 >
 > - *The Artemis Accords and the Future of Space Law*, ASIL Insights.
 > - *U.S. policy puts the safe development of space at risk*, Science, 2020.

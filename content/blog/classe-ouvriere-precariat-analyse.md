@@ -19,7 +19,7 @@ Il y a une chose qu'on n'entend presque plus dans le débat public : le mot **«
 
 Cette note la nomme, la décrit telle qu'elle est devenue, et explique pourquoi la nommer est le premier pas pour la réarmer.
 
-Prenez la personne qui vous a livré votre repas hier soir. Pas de congés payés, pas de salaire garanti, un algorithme comme patron. Elle a des horaires, un compte à rendre, des charges - et pourtant, dans les statistiques, elle n'est « pas vraiment » une travailleuse comme les autres. Le cinéma l'a montré sans le nommer : *Nomadland* suit des retraités américains qui vivent dans des vans parce qu'une vie de travail n'a pas suffi à payer un loyer. On a appelé ça une « liberté ». On aurait pu appeler ça une classe.
+Prenez la personne qui vous a livré votre repas hier soir. Pas de congés payés, pas de salaire garanti, un algorithme comme patron. Elle a des horaires, un compte à rendre, des charges - et pourtant, dans les statistiques, elle n'est « pas vraiment » une travailleuse comme les autres. Le cinéma l'a montré sans le nommer : *Nomadland* suit des retraités états-uniens qui vivent dans des vans parce qu'une vie de travail n'a pas suffi à payer un loyer. On a appelé ça une « liberté ». On aurait pu appeler ça une classe.
 
 ## La classe n'a pas disparu : elle s'est précarisée
 

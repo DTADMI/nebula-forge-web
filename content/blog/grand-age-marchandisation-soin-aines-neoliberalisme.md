@@ -3,7 +3,7 @@ id: grand-age-marchandisation-soin-aines-neoliberalisme
 order: 35
 title: "Le grand âge à l'encan : la marchandisation du soin des aîné·es"
 titleEn: "Old age for sale: the commodification of eldercare"
-excerpt: 70 % des maisons de retraite américaines sont à but lucratif - et quand
+excerpt: 70 % des maisons de retraite états-uniennes sont à but lucratif - et quand
   le capital-investissement les rachète, la mortalité des résident·es augmente
   de 11 %. C'est le pendant, à la fin de la vie, de la marchandisation de
   l'enfance. Voici la machine, et comment la démonter.

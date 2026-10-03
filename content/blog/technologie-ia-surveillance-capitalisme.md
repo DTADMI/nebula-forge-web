@@ -65,7 +65,7 @@ L'« intelligence artificielle » est le nouveau visage de cette machine. Elle f
 
 **4. Interdire la surveillance de masse.** Reconnaissance faciale, scoring social : moratoire et interdiction. La surveillance est un outil de contrôle, pas de sécurité.
 
-**5. Souveraineté numérique.** Sortir de la dépendance aux géants américains (85 % du cloud) : data centers publics, logiciels libres dans l'administration. (Voir [notre note sur le simulateur v4](/blog/simulateur-v4-redistribution-quebec-canada).)
+**5. Souveraineté numérique.** Sortir de la dépendance aux géants états-uniens (85 % du cloud) : data centers publics, logiciels libres dans l'administration. (Voir [notre note sur le simulateur v4](/blog/simulateur-v4-redistribution-quebec-canada).)
 
 La leçon est simple : **le numérique n'est pas « à côté » du capitalisme - il en est la pointe avancée.** Le reprendre, c'est reprendre la matière première de nos vies.
 
@@ -79,4 +79,4 @@ Le module « souveraineté numérique » de notre simulateur modélise des data 
 
 ---
 
-**Sources** : Zuboff, *L'Âge du capitalisme de surveillance* (2019) · Srnicek, *Capitalisme de plateforme* (2016) · Eubanks, *Automating Inequality* (2018) · Noble, *Algorithms of Oppression* (2018) · *85 % du cloud américain* (souveraineté numérique) · Pasquale, *The Black Box Society* (2015).
+**Sources** : Zuboff, *L'Âge du capitalisme de surveillance* (2019) · Srnicek, *Capitalisme de plateforme* (2016) · Eubanks, *Automating Inequality* (2018) · Noble, *Algorithms of Oppression* (2018) · *85 % du cloud états-unien* (souveraineté numérique) · Pasquale, *The Black Box Society* (2015).

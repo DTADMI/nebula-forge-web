@@ -74,7 +74,7 @@ Mais un symptôme n'est pas une cause. S'attaquer au symptôme sans comprendre l
 
 ### Cause 1 : la gravité culturelle des États-Unis
 
-La cause première, massive, est la **proximité des États-Unis** et leur **soft power** : télévision, cinéma, musique, séries, plateformes, culture populaire tout entière. Cette gravité culturelle donne à nombre de Canadiennes et Canadiens - surtout près de la frontière - l'impression de **partager cette culture**, qu'elle est « la leur ». On grandit en regardant des séries américaines, en écoutant de la musique américaine, et l'on finit par se sentir plus proche de New York que de Montréal.
+La cause première, massive, est la **proximité des États-Unis** et leur **soft power** : télévision, cinéma, musique, séries, plateformes, culture populaire tout entière. Cette gravité culturelle donne à nombre de Canadiennes et Canadiens - surtout près de la frontière - l'impression de **partager cette culture**, qu'elle est « la leur ». On grandit en regardant des séries états-uniennes, en écoutant de la musique états-unienne, et l'on finit par se sentir plus proche de New York que de Montréal.
 
 Ce n'est pas un hasard : c'est la domination par l'attraction, infiniment plus efficace que la force. On ne vous impose pas l'anglais : on vous fait **aimer** l'Amérique. Et la langue suit la culture.
 
@@ -129,7 +129,7 @@ La leçon est la même partout : **on protège une langue en la rendant vivante 
 
 Que faire, alors ? Six pistes, dans l'ordre des causes.
 
-1. **S'attaquer aux causes, pas au symptôme.** L'anglicisation des lieux de travail est un symptôme. Les causes sont le soft power américain, la perte de dignité, le cercle des ressentiments, la fragmentation. C'est là qu'il faut agir.
+1. **S'attaquer aux causes, pas au symptôme.** L'anglicisation des lieux de travail est un symptôme. Les causes sont le soft power états-unien, la perte de dignité, le cercle des ressentiments, la fragmentation. C'est là qu'il faut agir.
 2. **Contre le soft power, une culture francophone forte.** On ne résiste pas à la gravité culturelle par des interdits, mais par des séries, des chansons, des œuvres qui donnent **envie** d'être francophone. L'envie bat la contrainte.
 3. **Contre la perte de dignité, le respect.** Traiter les gens, dans leur langue, avec respect. La reconnaissance, pas la punition.
 4. **Contre le cercle des ressentiments, le dialogue.** Comprendre que la rigidité des uns répond à la menace ressentie, et réciproquement. Briser le cercle par la compréhension.

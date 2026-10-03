@@ -33,7 +33,7 @@ Méta-analyse globale (J. Transport Geography, 2024): violence (1,35M morts/an -
 
 Appleyard & Lintell (San Francisco, 1972): trois rues identiques sauf trafic. Rue faible trafic (2000/jour): 3,0 amis par résident. Rue trafic élevé (16000): 0,9 amis. Trois fois plus de trafic = trois fois moins d'amis.
 
-Nature (2024): les autoroutes urbaines sont des barrières aux liens sociaux dans les 50 plus grandes villes américaines.
+Nature (2024): les autoroutes urbaines sont des barrières aux liens sociaux dans les 50 plus grandes villes états-uniennes.
 
 Mobilité des enfants (Hillman, PSI): 80% des 7-8 ans allaient seuls à l'école en 1971. 9% en 1990. ~5% aujourd'hui. Pas la faute des parents - la faute des rues remplies de machines de deux tonnes.
 

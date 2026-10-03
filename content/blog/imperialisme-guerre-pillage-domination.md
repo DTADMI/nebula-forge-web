@@ -3,7 +3,7 @@ id: imperialisme-guerre-pillage-domination
 order: 43
 title: "L'impérialisme n'est pas mort : guerre, pillage et domination"
 titleEn: "Imperialism is not dead: war, plunder, and domination"
-excerpt: "900 milliards par an pour l'armée américaine, des bases dans 80 pays,
+excerpt: "900 milliards par an pour l'armée états-unienne, des bases dans 80 pays,
   des dizaines de gouvernements renversés depuis 1945. L'impérialisme n'a pas
   disparu avec les colonies : il a changé de forme. Voici ses masques (guerre,
   coups d'État, sanctions, dette) et la stratégie pour le défaire."
@@ -71,7 +71,7 @@ L'impérialisme n'a pas disparu avec la décolonisation. Il a changé de costume
 
 **4. La solidarité internationale des travailleur·euse·s.** L'impérialisme divise les peuples (nous contre eux) ; la solidarité les unit. Aucune guerre n'est « juste » quand elle sert le capital.
 
-**5. Comprendre que l'ennemi est un système, pas un peuple.** L'impérialisme n'est pas « les Américains » ou « l'Occident » : c'est le capitalisme, qui a besoin de s'étendre pour survivre. Le combattre, c'est combattre le capital - partout, y compris chez soi.
+**5. Comprendre que l'ennemi est un système, pas un peuple.** L'impérialisme n'est pas « les états-uniens » ou « l'Occident » : c'est le capitalisme, qui a besoin de s'étendre pour survivre. Le combattre, c'est combattre le capital - partout, y compris chez soi.
 
 L'impérialisme n'est pas une politique étrangère parmi d'autres. C'est le **visage extérieur** du même système qui, à l'intérieur, affame les services publics, privatise les communs et divise les gens. Le défaire, c'est défaire le capitalisme lui-même.
 

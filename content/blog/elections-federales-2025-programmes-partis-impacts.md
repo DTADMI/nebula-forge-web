@@ -24,7 +24,7 @@ Ce texte est une analyse engagée, qui assume un point de vue de gauche. Mais ch
 
 ## 1. Le décor : voter en pleine guerre commerciale
 
-La campagne de 2025 s'est jouée sur fond de tarifs américains. Cinq formations présentaient cinq rapports à l'État :
+La campagne de 2025 s'est jouée sur fond de tarifs états-uniens. Cinq formations présentaient cinq rapports à l'État :
 
 - **PLC (Mark Carney)** : baisser la première tranche d'impôt de 15 % à 14 %, supprimer la TPS sur une première maison, et un train à grande vitesse Toronto-Québec.
 - **PCC (Pierre Poilievre)** : baisser la TPS de 5 % à 4 %, retirer la TPS sur le neuf, 2,3 millions de logements, et « axe the tax ».

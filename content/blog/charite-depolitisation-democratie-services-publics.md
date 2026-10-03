@@ -79,7 +79,7 @@ En réalité, la philanthropie des milliardaires est :
 
 Quand un milliardaire donne des actions à sa fondation, il ne déclenche **AUCUN gain en capital**. L'impôt qu'il aurait dû payer sur la vente de ces actions est définitivement effacé. Le public subventionne ce « don » à hauteur de 53% (taux marginal supérieur).
 
-L'Institute for Policy Studies a calculé que pour chaque dollar donné par un milliardaire américain, **74 cents** proviennent des contribuables - en impôts non perçus.
+L'Institute for Policy Studies a calculé que pour chaque dollar donné par un milliardaire états-unien, **74 cents** proviennent des contribuables - en impôts non perçus.
 
 ### 2. Un pouvoir politique sans mandat démocratique
 

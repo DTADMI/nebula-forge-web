@@ -24,7 +24,7 @@ Leur revendication ? Ne pas être payés par l'État.
 
 Ils manifestaient *contre* le premier système d'assurance-maladie universel en Amérique du Nord, lancé le 1er juillet 1962 par le gouvernement CCF de Tommy Douglas - un pasteur baptiste socialiste qui allait être élu « plus grand Canadien de l'histoire » 42 ans plus tard. Les docteurs brandissaient des pancartes : « La médecine socialiste, c'est la fin de la liberté. »
 
-**60 ans plus tard**, le Canada dépense **30 % de moins par habitant** que les États-Unis pour des résultats de santé **meilleurs sur presque tous les indicateurs**. L'espérance de vie canadienne dépasse l'américaine de **3,5 ans**. La mortalité évitable est **40 % plus basse**. Et personne - personne - ne fait faillite parce qu'il a eu un cancer.
+**60 ans plus tard**, le Canada dépense **30 % de moins par habitant** que les États-Unis pour des résultats de santé **meilleurs sur presque tous les indicateurs**. L'espérance de vie canadienne dépasse celle des États-Unis de **3,5 ans**. La mortalité évitable est **40 % plus basse**. Et personne - personne - ne fait faillite parce qu'il a eu un cancer.
 
 Pourtant, le système est en crise. Et les mêmes voix qui criaient au « socialisme » en 1962 crient aujourd'hui à la « privatisation nécessaire ».
 
@@ -41,7 +41,7 @@ Pourtant, le système est en crise. Et les mêmes voix qui criaient au « social
 
 **1962. Saskatchewan.** Tommy Douglas, un premier ministre provincial socialiste, lance le premier régime public d'assurance-maladie en Amérique du Nord. Les médecins déclenchent une grève de 23 jours. Ils perdent. Le modèle est adopté par le fédéral en 1968, puis par toutes les provinces.
 
-Le Canada venait d'inventer un truc que même les Américains rêveraient d'avoir : **tu vas chez le médecin, tu montres ta carte soleil, tu reçois des soins. Zéro facture. Zéro faillite.**
+Le Canada venait d'inventer un truc que même les états-uniens rêveraient d'avoir : **tu vas chez le médecin, tu montres ta carte soleil, tu reçois des soins. Zéro facture. Zéro faillite.**
 
 **1990s. Le virage du déficit.** Les gouvernements fédéral et provinciaux commencent à réduire les transferts en santé. Fermetures de lits d'hôpitaux. Gel des admissions en médecine. Coupes dans les soins à domicile. Le mantra : « faire plus avec moins ». **Spoiler : on ne peut pas faire plus avec moins. On fait moins avec moins.**
 
@@ -86,7 +86,7 @@ C'est le mythe fondateur. Et il est **démontable en un seul chiffre : 34,2 % co
 
 Aux États-Unis - le système de santé le plus privé du monde développé - **34,2 % des dépenses de santé partent en administration** : facturation, marketing, refus de remboursement, paperasse d'assurance, primes de PDG. Au Canada, avec son système à payeur unique, ce taux est de **17 %** (Annals of Internal Medicine, 2020).
 
-**Concrètement :** pour chaque dollar dépensé en santé aux États-Unis, 34 cents partent en bureaucratie privée. Le système de santé américain emploie plus de gens pour **refuser des soins** que pour **en donner**.
+**Concrètement :** pour chaque dollar dépensé en santé aux États-Unis, 34 cents partent en bureaucratie privée. Le système de santé états-unien emploie plus de gens pour **refuser des soins** que pour **en donner**.
 
 Et le résultat ? Les États-Unis dépensent **2,5 fois plus par habitant** que la moyenne de l'OCDE (12 555 $ vs ~5 000 $), pour une espérance de vie de **78,4 ans** - **2,7 ans SOUS la moyenne de l'OCDE** (OECD Health at a Glance 2025). La mortalité évitable est de 217 pour 100 000 aux États-Unis contre 145 en moyenne OCDE.
 
@@ -203,19 +203,19 @@ Au Québec, le même mécanisme existe : les quotas d'admission en médecine son
 
 ### La réalité
 
-Ah oui, le « tourisme médical » comme argument. Puisqu'on parle de tourisme : **les Américains vont se faire soigner à Cuba.** Oui, Cuba.
+Ah oui, le « tourisme médical » comme argument. Puisqu'on parle de tourisme : **les états-uniens vont se faire soigner à Cuba.** Oui, Cuba.
 
-Cuba dépense **558 $ par habitant** en santé - soit **1/15e du budget américain** - et obtient des résultats comparables ou supérieurs sur les indicateurs de santé de base (espérance de vie, mortalité infantile, couverture vaccinale). Pas à cause d'une technologie supérieure - parce que le système cubain investit massivement dans **les soins primaires et la prévention**, avec un médecin de famille par quartier qui *connaît* ses patients.
+Cuba dépense **558 $ par habitant** en santé - soit **1/15e du budget états-unien** - et obtient des résultats comparables ou supérieurs sur les indicateurs de santé de base (espérance de vie, mortalité infantile, couverture vaccinale). Pas à cause d'une technologie supérieure - parce que le système cubain investit massivement dans **les soins primaires et la prévention**, avec un médecin de famille par quartier qui *connaît* ses patients.
 
-Et les vrais touristes médicaux ? Ils ne vont pas aux États-Unis pour le système. Ils vont à la Mayo Clinic, à Cleveland, à Johns Hopkins - **des îlots d'excellence dans un océan de médiocrité administrative.** Le touriste médical saoudien qui paie 500 000 $ pour une chirurgie cardiaque ne compense pas les 500 000 Américains qui font faillite chaque année à cause de factures médicales.
+Et les vrais touristes médicaux ? Ils ne vont pas aux États-Unis pour le système. Ils vont à la Mayo Clinic, à Cleveland, à Johns Hopkins - **des îlots d'excellence dans un océan de médiocrité administrative.** Le touriste médical saoudien qui paie 500 000 $ pour une chirurgie cardiaque ne compense pas les 500 000 états-uniens qui font faillite chaque année à cause de factures médicales.
 
-Le coût américain est gonflé par :
+Le coût états-unien est gonflé par :
 - L'administration (34,2 % comme on l'a vu)
 - Les intermédiaires : assureurs, PBMs (Pharmacy Benefit Managers) qui négocient les prix des médicaments au nom des assureurs mais se servent au passage - la FTC les a poursuivis en septembre 2024 pour avoir *artificiellement gonflé le prix de l'insuline* pour maximiser leurs profits
-- Le marketing pharmaceutique : les laboratoires américains dépensent plus en publicité qu'en R&D
+- Le marketing pharmaceutique : les laboratoires états-uniens dépensent plus en publicité qu'en R&D
 - Les prix : l'insuline qui coûte 10 $ à produire se vend 300 $ aux États-Unis. Même médicament. Même usine. Ailleurs, elle est plafonnée.
 
-> **Le système de santé américain n'est pas cher parce qu'il est bon. Il est cher parce qu'il y a une armée de parasites entre vous et votre médecin, et chacun prend sa commission. C'est la bureaucratie privée la plus coûteuse de l'histoire humaine.**
+> **Le système de santé états-unien n'est pas cher parce qu'il est bon. Il est cher parce qu'il y a une armée de parasites entre vous et votre médecin, et chacun prend sa commission. C'est la bureaucratie privée la plus coûteuse de l'histoire humaine.**
 
 ---
 
@@ -312,7 +312,7 @@ Le niveau le plus immédiat. Le plus brutal. Et le plus largement documenté.
 
 Au Canada, près de **1 personne sur 4** (22 %) a déclaré en 2024 avoir fractionné des pilules, sauté des doses ou abandonné une ordonnance **pour des raisons de coût** (sondage Léger pour la Fondation des maladies du cœur, 2024). Une pilule pour le cœur fractionnée, c'est un AVC évitable. Un antibiotique pas fini, c'est une résistance bactérienne. Une ordonnance jamais remplie, c'est une mort en différé.
 
-Aux États-Unis, l'absurdité atteint des proportions dystopiques : **100 millions d'Américains** ont une dette médicale - **220 milliards de dollars** au total. 14 millions doivent plus de 1 000 $. 3 millions doivent plus de 10 000 $ (KFF, 2024).
+Aux États-Unis, l'absurdité atteint des proportions dystopiques : **100 millions d'états-uniens** ont une dette médicale - **220 milliards de dollars** au total. 14 millions doivent plus de 1 000 $. 3 millions doivent plus de 10 000 $ (KFF, 2024).
 
 Les factures médicales restent la **première cause de faillite personnelle** aux États-Unis. Et pour celles et ceux qui ne font pas faillite, la solution, c'est le **GoFundMe** - plus de 200 000 campagnes de financement médical par an. Des gens qui mendient leur chimio sur Internet.
 

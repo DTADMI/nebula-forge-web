@@ -23,7 +23,7 @@ Ce renversement est possible. Et pourtant, la plupart de nos villes font l'inver
 
 Le zonage paraît technique et ennuyeux. C'est exactement pour cela qu'il est si efficace. Derrière les cartes de « zones résidentielles », « zones industrielles » et « usages permis », il y a une machine à **trier les gens par classe et par origine**.
 
-Aux États-Unis, le **zonage unifamilial** - qui interdit tout autre chose qu'une maison individuelle sur de vastes pans de ville - est né en partie pour **exclure**. L'historien Richard Rothstein, dans *The Color of Law* (2017), documente comment le zonage, les clauses raciales et le « redlining » ont servi à **séparer les Noir·e·s du reste de la population**, un héritage qui structure encore les villes américaines.
+Aux États-Unis, le **zonage unifamilial** - qui interdit tout autre chose qu'une maison individuelle sur de vastes pans de ville - est né en partie pour **exclure**. L'historien Richard Rothstein, dans *The Color of Law* (2017), documente comment le zonage, les clauses raciales et le « redlining » ont servi à **séparer les Noir·e·s du reste de la population**, un héritage qui structure encore les villes états-uniennes.
 
 Le mécanisme est simple : en imposant de **grands terrains minimums**, des **parkings minimums** et l'interdiction du multi-logement, on fait monter les prix. Les riches s'isolent dans des **enclaves**, et les autres sont repoussés en périphérie - dépendants de la voiture, donc du pétrole, donc du travail qui paie pour se déplacer.
 

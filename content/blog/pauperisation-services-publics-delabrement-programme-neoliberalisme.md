@@ -75,7 +75,7 @@ Chaque étape a son vocabulaire : « rigueur », « modernisation », « efficie
 - **7,6 millions** sur liste d'attente au NHS (2025).
 - **~1 million** de Québécois·es sans médecin de famille.
 - **jusqu'à 24 %** de l'eau perdue en fuites dans le réseau privatisé anglais (contre ~7 % dans le réseau public néerlandais).
-- **12 à 17 %** de frais administratifs des assureurs privés américains, contre **~2 %** pour Medicare public.
+- **12 à 17 %** de frais administratifs des assureurs privés états-uniens, contre **~2 %** pour Medicare public.
 - **~40 %** de hausse réelle des factures d'eau anglaises depuis la privatisation (1989).
 
 Ces chiffres ne sont pas des accidents de gestion. Ils sont le **produit voulu** de l'étape 2.

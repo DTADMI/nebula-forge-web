@@ -89,7 +89,7 @@ Le Canada est sur une trajectoire de **-34% d'émissions d'ici 2030** - la cible
 
 ## 💻 Souveraineté numérique
 
-Le Canada dépend à **85% du cloud américain** (AWS, Azure, GCP). Le simulateur modélise : data centers souverains, logiciels libres dans l'administration (économies : 1,5 G$/an de licences), fondation IA publique, internet municipal public.
+Le Canada dépend à **85% du cloud états-unien** (AWS, Azure, GCP). Le simulateur modélise : data centers souverains, logiciels libres dans l'administration (économies : 1,5 G$/an de licences), fondation IA publique, internet municipal public.
 
 ## 🤝 Partenariats interprovinciaux
 

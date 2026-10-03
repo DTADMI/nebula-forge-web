@@ -59,7 +59,7 @@ La leçon vaut partout, y compris ici : **le statu quo n'a pas besoin d'être d�
 
 ## Premier mécanisme : ce dont personne ne parle n'existe pas
 
-En 1968, deux chercheurs, Maxwell McCombs et Donald Shaw, ont suivi les électeurs de Chapel Hill pendant la campagne présidentielle américaine. Résultat : la corrélation entre les thèmes mis en avant par les médias et les thèmes que les électeurs jugeaient importants atteignait **+0,967**. Presque parfaitement superposés.
+En 1968, deux chercheurs, Maxwell McCombs et Donald Shaw, ont suivi les électeurs de Chapel Hill pendant la campagne présidentielle états-unienne. Résultat : la corrélation entre les thèmes mis en avant par les médias et les thèmes que les électeurs jugeaient importants atteignait **+0,967**. Presque parfaitement superposés.
 
 Autrement dit : **ce dont on parle devient ce qui compte.** Ce n'est pas un détail de communication, c'est un mécanisme de pouvoir. L'agenda public n'est pas un espace vide où chacun déposerait son programme : c'est un rapport de force.
 

@@ -20,7 +20,7 @@ status: published
 slug: eco-regions-bassins-versants-divisions-territoriales
 ---
 
-Le fleuve Colorado alimente **40 millions de personnes**, sept États américains et le Mexique. Mais son partage repose sur un accord signé en **1922** - le « Law of the River » - fondé sur des **mesures de débit fausses**, qui ont sur-alloué l'eau. Un siècle plus tard, sept États n'arrivent **pas à s'entendre**, et l'État fédéral doit imposer des coupes. La cause profonde ? Le fleuve est **découpé** entre des frontières politiques qui n'ont **aucun rapport** avec sa réalité. Cette note traite de la **découpe illogique du territoire**, et de l'alternative : les **éco-régions** et les **bassins versants**.
+Le fleuve Colorado alimente **40 millions de personnes**, sept États des États-Unis et le Mexique. Mais son partage repose sur un accord signé en **1922** - le « Law of the River » - fondé sur des **mesures de débit fausses**, qui ont sur-alloué l'eau. Un siècle plus tard, sept États n'arrivent **pas à s'entendre**, et l'État fédéral doit imposer des coupes. La cause profonde ? Le fleuve est **découpé** entre des frontières politiques qui n'ont **aucun rapport** avec sa réalité. Cette note traite de la **découpe illogique du territoire**, et de l'alternative : les **éco-régions** et les **bassins versants**.
 
 Regardez une carte de vos administrations : votre municipalité, votre MRC, votre province, votre pays. Maintenant, regardez une carte de votre bassin versant. Elles ne se ressemblent pas - et c'est exactement le problème. Nos frontières ressemblent à une partie de *Risk* jouée par des gens qui n'ont jamais vu la rivière.
 

@@ -29,7 +29,7 @@ Le philosophe Henry George l'a formulé en 1879 dans *Progrès et pauvreté* : l
 
 ## Les modèles, à travers le monde
 
-**La fiducie foncière communautaire (CLT).** Une organisation **sans but lucratif** (ou publique) possède la **terre**, et la **loue** à long terme (99 ans) aux résident·e·s, qui possèdent leur **bâtiment**. En séparant la terre du bâtiment, la fiducie **sort la terre du marché** : le prix du sol ne peut plus spéculer, et quand la valeur monte (grâce à la collectivité), c'est la collectivité qui la capte - pas un spéculateur. Ce modèle, né du mouvement des droits civiques américains, essaime dans le monde.
+**La fiducie foncière communautaire (CLT).** Une organisation **sans but lucratif** (ou publique) possède la **terre**, et la **loue** à long terme (99 ans) aux résident·e·s, qui possèdent leur **bâtiment**. En séparant la terre du bâtiment, la fiducie **sort la terre du marché** : le prix du sol ne peut plus spéculer, et quand la valeur monte (grâce à la collectivité), c'est la collectivité qui la capte - pas un spéculateur. Ce modèle, né du mouvement des droits civiques états-uniens, essaime dans le monde.
 
 **Singapour et Hong Kong.** L'État y possède l'essentiel du sol et le **loue** (bail emphytéotique). La « rente foncière » ainsi captée a **financé** le développement, le logement public (HDB à Singapour), les infrastructures. La leçon : la propriété publique du sol n'a pas freiné la prospérité - elle l'a **fondée**.
 

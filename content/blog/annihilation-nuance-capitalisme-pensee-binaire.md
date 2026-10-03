@@ -3,7 +3,7 @@ id: annihilation-nuance-capitalisme
 order: 16
 title: Pourquoi le capitalisme a besoin que vous pensiez en noir ou blanc
 titleEn: Why capitalism needs you to think in black and white
-excerpt: 64% des Américains pensent que les réseaux sociaux sont négatifs. La
+excerpt: 64% des états-uniens pensent que les réseaux sociaux sont négatifs. La
   polarisation n'est pas naturelle - elle est fabriquée. Comment le capitalisme
   détruit la pensée dialectique.
 excerptEn: 64% of Americans think social media is negative. Polarization is not
@@ -19,7 +19,7 @@ slug: annihilation-nuance-capitalisme-pensee-binaire
 > Nebula Forge Digital Studio - 10 septembre 2026 - Société & Psychologie politique
 
 ## Hook
-64% des Américains pensent que les médias sociaux ont un effet négatif sur leur pays (Pew, 2024). La polarisation politique a atteint des niveaux qui menacent les institutions démocratiques. Et une étude de Nature Communications Psychology (2025) vient de confirmer ce que beaucoup soupçonnaient : la polarisation est corrélée aux distorsions cognitives - les mêmes mécanismes psychologiques que la dépression et l'anxiété.
+64% des états-uniens pensent que les médias sociaux ont un effet négatif sur leur pays (Pew, 2024). La polarisation politique a atteint des niveaux qui menacent les institutions démocratiques. Et une étude de Nature Communications Psychology (2025) vient de confirmer ce que beaucoup soupçonnaient : la polarisation est corrélée aux distorsions cognitives - les mêmes mécanismes psychologiques que la dépression et l'anxiété.
 
 Pensée binaire, absolutiste, noir ou blanc. Tu es avec nous ou contre nous. Tout problème complexe est réduit à deux options. Toute nuance est une trahison.
 

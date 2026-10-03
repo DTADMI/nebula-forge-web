@@ -30,7 +30,7 @@ Ce texte est une analyse engagée. Il assume un point de vue, celui de la gauche
 
 ### Les salaires
 
-Le syndicalisme augmente les salaires de ses membres, et il tire vers le haut les salaires des non-membres. Deux mécanismes sont documentés : l'effet de menace (les employeurs non syndiqués paient davantage pour décourager la syndicalisation) et l'effet de négociation (le salaire syndiqué devient une option de rechange crédible). Farber, Herbst, Kuziemko et Naidu (Quarterly Journal of Economics, 2021) reconstruisent un siècle de données américaines : la syndicalisation a été un facteur majeur de compression salariale, et son déclin explique une part importante de la hausse des inégalités depuis les années 1970.
+Le syndicalisme augmente les salaires de ses membres, et il tire vers le haut les salaires des non-membres. Deux mécanismes sont documentés : l'effet de menace (les employeurs non syndiqués paient davantage pour décourager la syndicalisation) et l'effet de négociation (le salaire syndiqué devient une option de rechange crédible). Farber, Herbst, Kuziemko et Naidu (Quarterly Journal of Economics, 2021) reconstruisent un siècle de données états-uniennes : la syndicalisation a été un facteur majeur de compression salariale, et son déclin explique une part importante de la hausse des inégalités depuis les années 1970.
 
 ### Les inégalités
 

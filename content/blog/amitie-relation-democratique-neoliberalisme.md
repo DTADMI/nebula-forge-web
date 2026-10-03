@@ -6,7 +6,7 @@ title: "L'amitié, la plus démocratique des relations : comment le néolibéral
 titleEn: "Friendship, the most democratic of relationships: how neoliberalism
   destroys it, and how to take it back"
 excerpt: La solitude tue autant que 15 cigarettes par jour. En 1990, 33 % des
-  Américain·es avaient dix ami·es proches ; en 2021, 13 %. L'amitié - la
+  états-unien·es avaient dix ami·es proches ; en 2021, 13 %. L'amitié - la
   relation la plus volontaire, la plus égalitaire, la plus démocratique - est
   précisément celle que le néolibéralisme détruit. Voici pourquoi, et comment la
   reprendre.
@@ -20,7 +20,7 @@ status: published
 slug: amitie-relation-democratique-neoliberalisme
 ---
 
-La solitude tue autant que **15 cigarettes par jour** - c'est la conclusion de la plus grande méta-analyse jamais menée sur le sujet (148 études, 308 849 personnes, Julianne Holt-Lunstad, 2010). En 1990, **33 %** des Américain·es disaient avoir dix ami·es proches ou plus. En 2021, ils·elles n'étaient plus que **13 %**. Et **15 % des hommes** déclarent n'avoir **aucun·e ami·e proche**.
+La solitude tue autant que **15 cigarettes par jour** - c'est la conclusion de la plus grande méta-analyse jamais menée sur le sujet (148 études, 308 849 personnes, Julianne Holt-Lunstad, 2010). En 1990, **33 %** des états-unien·es disaient avoir dix ami·es proches ou plus. En 2021, ils·elles n'étaient plus que **13 %**. Et **15 % des hommes** déclarent n'avoir **aucun·e ami·e proche**.
 
 Pensez à la dernière fois que vous avez passé une soirée entière avec quelqu'un sans regarder votre téléphone. Difficile de s'en souvenir ? Vous n'êtes pas seul·e - et ce n'est pas un problème de volonté.
 

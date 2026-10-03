@@ -20,7 +20,7 @@ slug: ecole-machine-neoliberalisme-formatage-enfance
 
 Rappelez-vous. Une salle, des bureaux alignés, une horloge au mur, une cloche. Vous connaissez ce lieu : vous y avez passé une décennie ou plus. On vous y a appris à lire et à compter. On vous y a aussi appris autre chose, que personne n'avait inscrit au programme.
 
-Au début du 20e siècle, un grand réformateur de l'éducation américaine, Ellwood Cubberley, écrivait sans détour : « Nos écoles sont, en un sens, des **usines**, où les produits bruts (les enfants) doivent être façonnés en produits répondant aux exigences de la vie. » Un siècle plus tard, la métaphore est devenue la réalité - et l'enfant, une pièce sur une chaîne de montage.
+Au début du 20e siècle, un grand réformateur de l'éducation états-unienne, Ellwood Cubberley, écrivait sans détour : « Nos écoles sont, en un sens, des **usines**, où les produits bruts (les enfants) doivent être façonnés en produits répondant aux exigences de la vie. » Un siècle plus tard, la métaphore est devenue la réalité - et l'enfant, une pièce sur une chaîne de montage.
 
 Cette note est la suite de notre texte sur [la parentalité sous le néolibéralisme](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin). Si l'on a des enfants qu'on ne voit plus, c'est en partie parce qu'une institution - l'école - s'en occupe à notre place, et les **formate**. Voici comment, et ce que ça leur coûte.
 

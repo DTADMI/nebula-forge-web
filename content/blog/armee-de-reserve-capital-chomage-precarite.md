@@ -3,7 +3,7 @@ id: armee-de-reserve-capital-chomage-precarite
 order: 71
 title: "L'armée de réserve du capital : pourquoi le chômage n'est pas un accident"
 titleEn: "Capital's reserve army: why unemployment is not an accident"
-excerpt: "En 2021, 4,4 millions d'Américain·e·s ont démissionné en un mois -
+excerpt: "En 2021, 4,4 millions d'états-unien·e·s ont démissionné en un mois -
   parce que la pandémie avait, un instant, vidé l'armée de réserve, et que les
   travailleur·euse·s ont retrouvé du pouvoir. Voici le concept marxiste le plus
   important qu'on ne nomme jamais : le chômage n'est pas un accident, c'est le

@@ -258,7 +258,7 @@ La réponse de gauche à ce problème **n'est pas « croyez aveuglément en la s
 
 2. **Réguler l'industrie du bien-être avec les mêmes standards que la pharmaceutique.** Aujourd'hui, un complément alimentaire peut être vendu sans preuve d'efficacité ni de sécurité. Exiger des preuves cliniques pour tout produit à allégation santé - comme on le fait pour les médicaments.
 
-3. **Interdire la publicité pour les « thérapies » non prouvées.** Si tu ne peux pas prouver que ton bracelet magnétique guérit l'arthrite, tu n'as pas le droit d'en faire la pub. Aujourd'hui, Goop peut dire n'importe quoi sur son site. La FTC américaine lui a juste infligé une amende de 145 000 $ - soit 0,05 % de son chiffre d'affaires annuel.
+3. **Interdire la publicité pour les « thérapies » non prouvées.** Si tu ne peux pas prouver que ton bracelet magnétique guérit l'arthrite, tu n'as pas le droit d'en faire la pub. Aujourd'hui, Goop peut dire n'importe quoi sur son site. La FTC états-unienne lui a juste infligé une amende de 145 000 $ - soit 0,05 % de son chiffre d'affaires annuel.
 
 4. **Investir dans l'éducation scientifique dès l'école primaire.** La littératie scientifique n'est pas un luxe - c'est un vaccin cognitif. Apprendre à lire une étude, à distinguer corrélation et causalité, à repérer un biais de sélection. Le modèle finlandais (n°1 mondial en résistance à la désinformation) intègre la littératie médiatique dès le primaire.
 
@@ -391,7 +391,7 @@ Voici le plan complet, qui combine la répartition des tâches, l'intégration h
 
 La répartition des tâches en santé n'est pas une question technique. C'est une question **politique** : qui a le droit de soigner, et qui en garde le monopole.
 
-L'histoire nous le montre : **chaque fois qu'une civilisation a élargi le cercle des soignants** (les barbiers-chirurgiens médiévaux, les feldshers soviétiques, les barefoot doctors chinois, les consultorios cubains, les infirmières anesthésistes américaines, les Buurtzorg néerlandais), elle a **gagné en couverture, en équité et en efficacité.**
+L'histoire nous le montre : **chaque fois qu'une civilisation a élargi le cercle des soignants** (les barbiers-chirurgiens médiévaux, les feldshers soviétiques, les barefoot doctors chinois, les consultorios cubains, les infirmières anesthésistes états-uniennes, les Buurtzorg néerlandais), elle a **gagné en couverture, en équité et en efficacité.**
 
 Et chaque fois qu'une profession a rétréci ce cercle pour protéger son turf, elle a **perdu en accès et en résultats** - même si ses membres individuels y ont gagné.
 

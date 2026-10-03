@@ -27,7 +27,7 @@ Vous avez déjà acheté un livre de développement personnel, une appli de méd
 
 Le « vendeur d'huile de serpent » n'est pas une métaphore. Au 19e siècle, les États-Unis regorgeaient de **« patent medicines »** - des « élixirs, gouttes, poudres et pilules » aux vertus mirifiques, souvent inertes, parfois toxiques, vendus à grand renfort de publicité. C'était l'un des premiers grands marchés de la publicité moderne : on vendait de l'**espoir en bouteille**.
 
-En 1910, le **rapport Flexner** a frappé : Abraham Flexner a exposé l'état désastreux de l'éducation médicale américaine, dénoncé les écoles de charlatans, et posé les bases de la médecine moderne - la médecine fondée sur la **preuve**, contre la médecine fondée sur le **vœu pieux**. Mais la fraude sanitaire, comme le note un historien, est une « **plante vivace** » : elle ne meurt jamais, elle **mue**. L'huile de serpent d'hier, c'est l'œuf de jade d'aujourd'hui.
+En 1910, le **rapport Flexner** a frappé : Abraham Flexner a exposé l'état désastreux de l'éducation médicale états-unienne, dénoncé les écoles de charlatans, et posé les bases de la médecine moderne - la médecine fondée sur la **preuve**, contre la médecine fondée sur le **vœu pieux**. Mais la fraude sanitaire, comme le note un historien, est une « **plante vivace** » : elle ne meurt jamais, elle **mue**. L'huile de serpent d'hier, c'est l'œuf de jade d'aujourd'hui.
 
 ## Les formes modernes : wellness et développement personnel
 
@@ -63,7 +63,7 @@ Pourquoi ces vendeurs d'espoir prospèrent-ils ? Les causes sont **structurelles
 
 **Ce qu'on nous dit** : pense positif, et l'univers te donnera.
 
-**La réalité** : c'est de la **pseudoscience pure** - aucune étude, aucun mécanisme, aucune preuve. Et c'est **cruel** : si la maladie, la pauvreté ou le malheur te frappent, c'est ta faute - tu n'as pas assez « vibré » positif. Barbara Ehrenreich, dans *Smile or Die*, a montré comment cette idéologie, née du capitalisme américain, **blâme la victime** et **désarme la révolte**. (Voir [notre note sur le cynisme](/blog/cynisme-intelligence-pose-dialogue).)
+**La réalité** : c'est de la **pseudoscience pure** - aucune étude, aucun mécanisme, aucune preuve. Et c'est **cruel** : si la maladie, la pauvreté ou le malheur te frappent, c'est ta faute - tu n'as pas assez « vibré » positif. Barbara Ehrenreich, dans *Smile or Die*, a montré comment cette idéologie, née du capitalisme états-unien, **blâme la victime** et **désarme la révolte**. (Voir [notre note sur le cynisme](/blog/cynisme-intelligence-pose-dialogue).)
 
 ### Mythe 3 : « Le développement personnel te libère »
 

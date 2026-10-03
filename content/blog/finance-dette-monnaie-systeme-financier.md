@@ -52,7 +52,7 @@ Voilà la double règle : **socialiser les pertes des banques, privatiser les sa
 
 La « finance » se présente comme le cœur de l'économie moderne. En réalité, elle ne produit presque **rien** : elle **parasite**. La spéculation, les produits dérivés, la « financiarisation » de tout (le logement, la santé, l'eau) ne créent pas de valeur - elles en **capturent** une part croissante, au détriment de la production réelle et du travail.
 
-Le résultat est mesurable. Depuis 2000, les grandes entreprises américaines ont dépensé **trois fois plus** en rachats d'actions et en dividendes que sur la période 1971-1999 - au détriment de l'investissement productif. La part de la richesse qui va au capital financier (dividendes, intérêts, loyers) a crû, pendant que les salaires stagnaient et que le rendement du capital dépassait la croissance, ce qui **concentre** mécaniquement la richesse (Piketty).
+Le résultat est mesurable. Depuis 2000, les grandes entreprises états-uniennes ont dépensé **trois fois plus** en rachats d'actions et en dividendes que sur la période 1971-1999 - au détriment de l'investissement productif. La part de la richesse qui va au capital financier (dividendes, intérêts, loyers) a crû, pendant que les salaires stagnaient et que le rendement du capital dépassait la croissance, ce qui **concentre** mécaniquement la richesse (Piketty).
 
 > **Approfondir : la finance extrait-elle vraiment plus qu'elle n'investit ?**
 >
