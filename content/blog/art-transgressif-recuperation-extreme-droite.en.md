@@ -74,6 +74,13 @@ Media psychology explains why. Identification with a character, especially one w
 
 *The Matrix* is the most revealing case, because the film is explicitly anti-authoritarian and its creators, the Wachowski sisters, described trans, anticapitalist and liberation narratives. None of that stopped the **red pill** metaphor from being appropriated by the manosphere and then the far right, to mean not escape from the illusion of capitalism, but a break with "political correctness," feminism and the denunciation of racism. (Lewis and Marwick, 2017; Ganesh, 2018) **The liberating symbol was turned into a reactionary one.**
 
+> **Go deeper: the red pill, itinerary of a symbol**
+>
+> The itinerary is documented. *The Matrix* (1999) offers an exit from illusion: choosing the red pill means seeing the real world. In the 2010s, the **manosphere** took up the image to mean awakening to the "male condition"; Lewis and Marwick (2017) document that shift, then Ganesh (2018) shows how the far right integrates it into a digital hate culture. What matters for our argument: the symbol was not "stolen" once and for all, it was **re-signified** by a circuit - forums, memes, algorithms. Each step adds a layer the author no longer controls. Turning a symbol around therefore requires understanding its **circuit**, not just its original text.
+>
+> - Lewis & Marwick, *Taking the Red Pill*, Annenberg School, 2017.
+> - Ganesh, *The Ungovernability of Digital Hate Culture*, Journal of International Affairs, 2018.
+
 ## Why the right wins on the aesthetic terrain
 
 Recuperation is not only a matter of texts. It is a matter of **infrastructure**, and that is where the left often loses.
@@ -142,6 +149,13 @@ The deepest root of recuperation may not be ambiguity, but **aesthetic nihilism*
 
 Against this, **solarpunk** science fiction proposes showing ecologically sustainable futures that are desirable and credible: not another dystopia, but an **imaginary of collective abundance**. Popularized in the 2010s, it produced a manifesto published in 2019 that defines it as a movement seeking to answer the question: what does a sustainable civilization look like, and how do we get there? (A Solarpunk Manifesto, 2019) The philosopher Ernst Bloch similarly spoke of the **concrete utopia**: not a vague dream, but a possible within reach, shown precisely enough to become desirable. Solarpunk is not a magic solution; it is an antidote to the culture of the worst.
 
+> **Go deeper: solarpunk, between concrete utopia and recuperable aesthetic**
+>
+> Solarpunk carries the very risk it claims to fight: once it becomes a **style** (green visuals, solar neon, greenhouse aesthetics), it can sell as a product without a project. The critique is real, and it is also the strength of the idea: the 2019 manifesto embraces a **diversity of practices**, from design to politics, rather than a canon. Solarpunk is therefore not a salvation: it is a **test**. It is worth what it makes imaginable and organizable - desirable neighbourhoods, energies, institutions - not its images. The distinction is the same as everywhere in this note: between the **aesthetic** of a future and its **infrastructure**.
+>
+> - *A Solarpunk Manifesto*, 2019.
+> - Ernst Bloch, *The Principle of Hope* (concrete utopia).
+
 ## What it looks like, concretely, in Montreal
 
 A Friday evening, in a CEGEP film club in Montreal. *Fight Club* is screening. Afterward, a 19-year-old student argues, very seriously: Tyler was right, everything needs to be smashed. Around him, a few embarrassed laughs, a few nodding heads.
@@ -149,6 +163,11 @@ A Friday evening, in a CEGEP film club in Montreal. *Fight Club* is screening. A
 The teacher neither censors nor moralizes. She asks: **who, in the film, pays the price of that "smashing"?** And the group traces the chain: the employees, the clients, the bodies, the city. Then she asks the question that displaces everything: if the film really mocks wounded masculinity, why is Tyler filmed like a rock star?
 
 Meaning was not locked down as people left the room. It was taken up, discussed, contested - and that is exactly how an imaginary is built, slowly, in real places, with real people. Neither the statement of intent nor censorship would have done that work. **A public institution, a non-precarious employee, a space for discussion: that is the infrastructure of the cultural battle.**
+
+> **Further reading**
+>
+> - [NFW glossary: media concentration](/glossaire#media-concentration), [media literacy](/glossaire#media-literacy) and [commons](/glossaire#commons).
+> - [Nebula Forge: imagination in power](/blog/art-culture-imagination-lutte) and [manufacturing consent](/blog/fabrication-consentement-propagande-medias).
 
 ## Explore it in the simulator
 

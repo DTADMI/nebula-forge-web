@@ -74,6 +74,13 @@ La recherche en psychologie des médias explique pourquoi. L'identification à u
 
 *The Matrix* est le cas le plus révélateur, parce que le film est explicitement anti-autoritaire et que ses créatrices, les sœurs Wachowski, ont décrit des récits trans, anticapitalistes et de libération. Rien de tout cela n'a empêché la métaphore de la **pilule rouge** d'être appropriée par la manosphère puis par l'extrême droite, pour désigner non pas la sortie de l'illusion du capitalisme, mais la rupture avec le « politiquement correct », le féminisme et la dénonciation du racisme. (Lewis et Marwick, 2017 ; Ganesh, 2018) **Le symbole libérateur a été retourné en symbole réactionnaire.**
 
+> **Approfondir : la pilule rouge, itinéraire d'un symbole**
+>
+> L'itinéraire est documenté. *The Matrix* (1999) propose une sortie de l'illusion : choisir la pilule rouge, c'est voir le monde réel. Dans les années 2010, la **manosphère** reprend l'image pour désigner la prise de conscience de la « condition masculine » ; Lewis et Marwick (2017) documentent ce glissement, puis Ganesh (2018) montre comment l'extrême droite l'intègre à une culture de haine numérique. Ce qui compte pour notre propos : le symbole n'a pas été « volé » une fois pour toutes, il a été **re-signifié** par un circuit - forums, mèmes, algorithmes. Chaque étape ajoute une couche que l'auteur·e ne contrôle plus. Retourner un symbole suppose donc de comprendre son **circuit**, pas seulement son texte d'origine.
+>
+> - Lewis & Marwick, *Taking the Red Pill*, Annenberg School, 2017.
+> - Ganesh, *The Ungovernability of Digital Hate Culture*, Journal of International Affairs, 2018.
+
 ## Pourquoi la réaction gagne sur le terrain esthétique
 
 La récupération n'est pas qu'une affaire de textes. C'est une affaire d'**infrastructures**, et c'est là que la gauche perd souvent.
@@ -142,6 +149,13 @@ La racine la plus profonde de la récupération n'est peut-être pas l'ambiguït
 
 Face à cela, la science-fiction **solarpunk** propose de montrer des futurs écologiquement soutenables, désirables et crédibles : pas une dystopie de plus, mais un **imaginaire d'abondance collective**. Popularisée dans les années 2010, elle a donné lieu à un manifeste publié en 2019 qui la définit comme un mouvement cherchant à répondre à la question : à quoi ressemble une civilisation soutenable, et comment y arriver ? (A Solarpunk Manifesto, 2019) Le philosophe Ernst Bloch parlait de même de l'**utopie concrète** : non pas un rêve vague, mais un possible à portée de main, montré assez précisément pour devenir désirable. Le solarpunk n'est pas une solution magique ; c'est un antidote à la culture du pire.
 
+> **Approfondir : le solarpunk, entre utopie concrète et esthétique récupérable**
+>
+> Le solarpunk porte lui-même le risque qu'il prétend combattre : devenu un **style** (visuels verdoyants, néon solaire, esthétique de la serre), il peut se vendre comme un produit sans projet. La critique est réelle, et c'est aussi la force de l'idée : le manifeste de 2019 assume une **diversité de pratiques**, du design à la politique, plutôt qu'un canon. Le solarpunk n'est donc pas un salut : c'est un **test**. Il vaut par ce qu'il rend imaginable et organisable - des quartiers, des énergies, des institutions désirables - pas par ses images. La distinction est la même que partout dans cette note : entre l'**esthétique** d'un futur et son **infrastructure**.
+>
+> - *A Solarpunk Manifesto*, 2019.
+> - Ernst Bloch, *Le Principe espérance* (utopie concrète).
+
 ## Ce que ça donne, concrètement, à Montréal
 
 Un vendredi soir, dans un ciné-club de Cégep à Montréal. On projette *Fight Club*. Après la séance, un étudiant de 19 ans argumente, très sérieux : Tyler avait raison, il faut tout casser. Autour de lui, quelques rires gênés, quelques têtes qui hochent.
@@ -149,6 +163,11 @@ Un vendredi soir, dans un ciné-club de Cégep à Montréal. On projette *Fight 
 L'enseignante ne censure pas, ne moralise pas. Elle demande : **qui, dans le film, paie le prix de ce « tout casser » ?** Et le groupe remonte la chaîne : les employés, les clients, les corps, la ville. Puis elle pose la question qui déplace tout : si le film se moque vraiment de la masculinité blessée, pourquoi Tyler est-il filmé comme une rock star ?
 
 Le sens n'a pas été verrouillé à la sortie de la salle. Il a été repris, discuté, disputé - et c'est exactement ainsi qu'un imaginaire se construit, lentement, dans des lieux réels, avec des gens réels. Ni la note d'intention ni la censure n'auraient fait ce travail. **Une institution publique, une salariée non précaire, un espace de discussion : voilà l'infrastructure de la bataille culturelle.**
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : concentration des médias](/glossaire#media-concentration), [littératie médiatique](/glossaire#media-literacy) et [communs](/glossaire#commons).
+> - [Nebula Forge : l'imagination au pouvoir](/blog/art-culture-imagination-lutte) et [la fabrique du consentement](/blog/fabrication-consentement-propagande-medias).
 
 ## Explorez dans le simulateur
 
