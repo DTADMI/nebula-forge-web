@@ -12,8 +12,8 @@
 
 | Statut | Nb | Lot |
 | --- | --- | --- |
-| à travailler | 8 | 1 |
-| partiel | 18 | 2 |
+| à travailler | 7 | 1 |
+| partiel | 19 | 2 |
 | complet | 50 | 3 |
 | exempt (sujet grave) | 9 | - |
 
@@ -37,7 +37,6 @@
 | 1 | `finance-dette-monnaie-systeme-financier` | analytique | a travailler | ✔ |
 | 1 | `handicap-validisme-capitalisme` | chaleureux | a travailler | ✔ |
 | 1 | `justice-reparatrice-prisons-alternatives-couts-prevention` | analytique | a travailler | ✔ |
-| 1 | `planification-democratique-decentralisee-participative` | analytique | a travailler |  |
 | 2 | `avant-capitalisme-archeologie-du-possible-economie-morale` | narratif | partiel |  |
 | 2 | `colonialisme-vert-mythe-eden-africain` | refutatif | partiel |  |
 | 2 | `cynisme-intelligence-pose-dialogue` | refutatif | partiel | ✔ |
@@ -51,6 +50,7 @@
 | 2 | `fascisme-extreme-droite-histoire-resistance` | analytique | partiel |  |
 | 2 | `langue-nationale-glottophobie-accents-quebec` | analytique | partiel | ✔ |
 | 2 | `nationalite-citoyennete-naturalisation-frontieres` | analytique | partiel |  |
+| 2 | `planification-democratique-decentralisee-participative` | analytique | partiel | ✔ |
 | 2 | `programme-montreal-politique-socialisme-municipal` | analytique | partiel |  |
 | 2 | `simulateur-v4-redistribution-quebec-canada` | analytique | partiel |  |
 | 2 | `tunnel-accumulation-force-exploitation-legale` | satirique | partiel |  |
