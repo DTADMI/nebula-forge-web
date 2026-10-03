@@ -52,3 +52,6 @@ next-env.d.ts
 
 # local authoring tool snapshots (not history; git is the durable snapshot)
 .cache/
+
+# Generated blog narration - not committed. See docs/technical/audio-articles.md.
+public/audio/blog/

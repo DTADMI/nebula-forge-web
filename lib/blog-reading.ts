@@ -29,6 +29,28 @@ function slugify(value: string): string {
     .replace(/^-|-$/g, "") || "section";
 }
 
+/**
+ * Converts prepared blog Markdown to plain prose for the speech-synthesis
+ * fallback player. It deliberately keeps the words (including the optional
+ * "Approfondir" blocks) and drops only the syntax.
+ */
+export function markdownToPlainText(content: string): string {
+  return content
+    .replace(/```[\s\S]*?```/g, " ")
+    .replace(/`([^`]+)`/g, "$1")
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, " ")
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
+    .replace(/^\s{0,3}#{1,6}\s*/gm, "")
+    .replace(/^\s*>\s?/gm, "")
+    .replace(/^\s*[-*+]\s+/gm, "")
+    .replace(/^\s*\d+\.\s+/gm, "")
+    .replace(/^\s*\|.*\|\s*$/gm, " ")
+    .replace(/[*_~]{1,3}/g, "")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 export function prepareBlogContent(content: string, title: string): string {
   const lines = content.split("\n");
   const titleKey = slugify(title);

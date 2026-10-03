@@ -7,9 +7,10 @@ import rehypeSanitize from "rehype-sanitize";
 import { remarkBlogBlocks } from "@/lib/blog-blocks-remark";
 import { blogSanitizeSchema } from "@/lib/blog-sanitize-schema";
 import { getBlogPost, getBlogPosts, type BlogPost } from "@/lib/data";
-import { getBlogReadingProfile, prepareBlogContent } from "@/lib/blog-reading";
+import { getBlogReadingProfile, markdownToPlainText, prepareBlogContent } from "@/lib/blog-reading";
 import { getServerTranslations, getTranslationsFor } from "@/lib/i18n/server";
 import { BlogArticle, type BlogLangView } from "@/components/blog/blog-article";
+import { getBlogAudio } from "@/lib/blog-audio";
 import { ComparisonTable } from "@/components/blog/comparison-table";
 
 interface BlogPostPageProps {
@@ -103,6 +104,7 @@ function buildView(
   ) : null;
 
   const isLongForm = profile.format === "long-form" || profile.format === "comparison";
+  const audio = getBlogAudio(post.slug, lang);
   return {
     lang,
     title,
@@ -112,6 +114,9 @@ function buildView(
     format: profile.format,
     audience: profile.audience,
     headings: profile.headings,
+    audioText: content ? markdownToPlainText(content) : "",
+    audioSrc: audio?.file ?? null,
+    audioDuration: audio?.durationSeconds ?? null,
     body,
   };
 }

@@ -5,6 +5,7 @@ import type { ReactNode } from "react";
 import { ArrowLeft, BookOpen, Calendar, Clock3, Globe, Heart, List, Mail } from "lucide-react";
 import { useI18n } from "@/lib/i18n/provider";
 import { categoryBadgeColor } from "@/lib/blog-category-colors";
+import { BlogAudioPlayer } from "@/components/blog/blog-audio-player";
 
 export interface BlogLangView {
   lang: "fr" | "en";
@@ -15,6 +16,9 @@ export interface BlogLangView {
   format: string;
   audience: string;
   headings: { id: string; level: 2 | 3; label: string }[];
+  audioText: string;
+  audioSrc: string | null;
+  audioDuration: number | null;
   body: ReactNode;
 }
 
@@ -97,6 +101,17 @@ export function BlogArticle({ fr, en, category, dateIso }: BlogArticleProps) {
             </span>
           </div>
         </header>
+
+        <div className="mx-auto mt-8 max-w-4xl">
+          <BlogAudioPlayer
+            src={view.audioSrc}
+            text={view.audioText}
+            title={view.title}
+            lang={view.lang}
+            durationSeconds={view.audioDuration}
+            downloadFileName={view.audioSrc ? `${view.lang}-${view.audioSrc.split("/").pop()}` : undefined}
+          />
+        </div>
 
         {view.headings.length > 0 && (
           <nav className="blog-toc mx-auto mt-8 max-w-4xl" aria-label={t("blog.tableOfContents")}>

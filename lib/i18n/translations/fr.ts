@@ -1218,6 +1218,21 @@ const fr: Translations = {
       media: "Médias & Journalisme",
     },
   },
+  audio: {
+    listen: "Écouter cet article",
+    play: "Lecture",
+    pause: "Pause",
+    speed: "Vitesse de lecture",
+    seek: "Position de lecture",
+    skipBack: "Reculer de 15 secondes",
+    skipForward: "Avancer de 15 secondes",
+    download: "Télécharger l'audio",
+    mute: "Couper le son",
+    unmute: "Rétablir le son",
+    error: "L'audio n'a pas pu être lu. Le texte reste disponible ci-dessous.",
+    fallback: "Lecture par la synthèse vocale du navigateur.",
+    notSupported: "La lecture audio n'est pas prise en charge par ce navigateur.",
+  },
 };
 
 export default fr;

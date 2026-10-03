@@ -1206,6 +1206,21 @@ const en: Translations = {
       media: "Media & Journalism",
     },
   },
+  audio: {
+    listen: "Listen to this article",
+    play: "Play",
+    pause: "Pause",
+    speed: "Playback speed",
+    seek: "Playback position",
+    skipBack: "Back 15 seconds",
+    skipForward: "Forward 15 seconds",
+    download: "Download audio",
+    mute: "Mute",
+    unmute: "Unmute",
+    error: "Audio could not be played. The text remains available below.",
+    fallback: "Read with your browser's speech synthesis.",
+    notSupported: "Audio playback is not supported by this browser.",
+  },
 };
 
 export default en;

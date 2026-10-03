@@ -22,6 +22,8 @@
     "test:e2e": "playwright test",
     "test:e2e:ui": "playwright test --ui",
     "check:blog": "node scripts/check-blog-content.mjs && node scripts/check-french-accents.mjs && node scripts/check-blog-links.mjs",
+    "audio:dry-run": "node scripts/audio/generate-blog-audio.mjs --dry-run",
+    "audio:generate": "node scripts/audio/generate-blog-audio.mjs",
     "check:plan": "node scripts/check-action-plan.mjs",
     "audit:blog:pathos": "node scripts/audit-blog-pathos.mjs",
     "build:blog": "node scripts/build-blog-data.mjs",

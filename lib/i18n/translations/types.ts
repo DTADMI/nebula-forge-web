@@ -1165,6 +1165,22 @@ export interface LegalTranslations {
   };
 }
 
+export interface AudioTranslations {
+  listen: string;
+  play: string;
+  pause: string;
+  speed: string;
+  seek: string;
+  skipBack: string;
+  skipForward: string;
+  download: string;
+  mute: string;
+  unmute: string;
+  error: string;
+  fallback: string;
+  notSupported: string;
+}
+
 export interface Translations {
   common: CommonTranslations;
   nav: NavTranslations;
@@ -1183,5 +1199,6 @@ export interface Translations {
   simulator: SimulatorTranslations;
   glossary: GlossaryUITranslations;
   legal: LegalTranslations;
+  audio: AudioTranslations;
   [key: string]: unknown;
 }
