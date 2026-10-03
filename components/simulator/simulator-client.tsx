@@ -144,6 +144,7 @@ function Slider({ label, value, min, max, step, unit = "", onChange, hint, toolt
             <input
               type="number"
               value={editVal}
+              aria-label={label}
               onChange={(e) => setEditVal(e.target.value)}
               onBlur={commitEdit}
               onKeyDown={(e) => { if (e.key === "Enter") commitEdit(); if (e.key === "Escape") setEditing(false); }}
@@ -159,6 +160,7 @@ function Slider({ label, value, min, max, step, unit = "", onChange, hint, toolt
         </button>
       </div>
       <input type="range" min={min} max={max} step={step} value={value}
+        title={hint ?? label}
         onChange={(e) => onChange(Number(e.target.value))}
         className="w-full h-1.5 bg-gray-700 rounded-full appearance-none cursor-pointer accent-blue-500
           [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:h-4 [&::-webkit-slider-thumb]:w-4
@@ -261,6 +263,7 @@ function WealthBracketEditor({ brackets, onChange }: { brackets: WealthTaxBracke
           <span className="text-gray-400 text-right font-mono truncate">{b.threshold === Infinity ? "+Inf" : `${fmtMoney(b.threshold)}$`}</span>
           <span className="text-yellow-400 text-right font-mono">{b.rate.toFixed(1)}%</span>
           <input type="range" min={0} max={5} step={0.1} value={b.rate}
+            aria-label={t("simulator.bracketRate")}
             onChange={(e) => { const nb = [...brackets]; nb[i] = { ...nb[i], rate: Number(e.target.value) }; onChange(nb); }}
             className="w-full h-1 accent-yellow-400" />
           {b.threshold !== Infinity && brackets.length > 2 ? (

@@ -42,6 +42,13 @@ export interface CommonTranslations {
     company: string;
     partnerType: string;
     location: string;
+    firstNameTooltip: string;
+    lastNameTooltip: string;
+    emailTooltip: string;
+    companyTooltip: string;
+    partnerTypeTooltip: string;
+    locationTooltip: string;
+    messageTooltip: string;
     required: string;
   };
   forms: {
@@ -563,6 +570,7 @@ export interface SimulatorTranslations {
   workerPayTransp: string;
   workerPayTranspHint: string;
   workerMaxWeek: string;
+  bracketRate: string;
 
   // ── Agriculture Panel ──
   agriPanel: string;
@@ -1086,6 +1094,7 @@ export interface GlossaryUITranslations {
   title: string;
   subtitle: string;
   searchPlaceholder: string;
+  searchTooltip: string;
   expandAll: string;
   collapseAll: string;
   resultsFor: string;

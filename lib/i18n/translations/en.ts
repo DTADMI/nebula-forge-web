@@ -46,6 +46,13 @@ const en: Translations = {
       company: "Company / Organization",
       partnerType: "Partner Type",
       location: "Location",
+      firstNameTooltip: "Your first name.",
+      lastNameTooltip: "Your last name.",
+      emailTooltip: "An address to reply to you.",
+      companyTooltip: "Your company or organisation, if any.",
+      partnerTypeTooltip: "The type of partnership you have in mind.",
+      locationTooltip: "Your city or region.",
+      messageTooltip: "Describe your project or request.",
       required: "Required",
     },
     forms: {
@@ -509,6 +516,7 @@ const en: Translations = {
     workerPayTransp: "Pay transparency law",
     workerPayTranspHint: "Mandatory salary disclosure - reduces gender pay gap by 35%",
     workerMaxWeek: "Maximum work week",
+    bracketRate: "Tax rate applied to this bracket.",
 
     // ── Agriculture Panel ──
     agriPanel: "Agriculture & Food Sovereignty",
@@ -1175,6 +1183,7 @@ const en: Translations = {
     title: "Glossary",
     subtitle: "Definitions of economic, philosophical and conceptual terms used in the simulators. Each term is sourced and linked to related concepts.",
     searchPlaceholder: "Search a term… (Gini, UBI, nationalization…)",
+    searchTooltip: "Filters terms by name, definition or category.",
     expandAll: "Expand all",
     collapseAll: "Collapse all",
     learnMore: "Learn more →",

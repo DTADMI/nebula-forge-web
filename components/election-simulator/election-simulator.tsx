@@ -90,6 +90,7 @@ function Slider({
       </div>
       <input
         type="range" min={min} max={max} step={step} value={value}
+        title={label}
         onChange={(e) => onChange(Number(e.target.value))}
         className="w-full h-1.5 bg-gray-700 rounded-full appearance-none cursor-pointer accent-royal-blue
           [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:h-4 [&::-webkit-slider-thumb]:w-4

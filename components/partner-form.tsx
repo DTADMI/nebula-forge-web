@@ -83,6 +83,7 @@ export function PartnerForm() {
           </label>
           <input
             type="text"
+            title={t("common.labels.firstNameTooltip")}
             {...register("firstName")}
             className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
           />
@@ -96,6 +97,7 @@ export function PartnerForm() {
           </label>
           <input
             type="text"
+            title={t("common.labels.lastNameTooltip")}
             {...register("lastName")}
             className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
           />
@@ -111,6 +113,7 @@ export function PartnerForm() {
           </label>
           <input
             type="email"
+            title={t("common.labels.emailTooltip")}
             {...register("email")}
             className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
           />
@@ -124,6 +127,7 @@ export function PartnerForm() {
           </label>
           <input
             type="text"
+            title={t("common.labels.companyTooltip")}
             {...register("company")}
             className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
           />
@@ -138,6 +142,7 @@ export function PartnerForm() {
             {t("common.labels.partnerType")}
           </label>
           <select
+            title={t("common.labels.partnerTypeTooltip")}
             {...register("partnerType")}
             className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
           >
@@ -158,6 +163,7 @@ export function PartnerForm() {
           </label>
           <input
             type="text"
+            title={t("common.labels.locationTooltip")}
             {...register("location")}
             className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
           />
@@ -169,6 +175,7 @@ export function PartnerForm() {
         </label>
         <textarea
           rows={4}
+          title={t("common.labels.messageTooltip")}
           {...register("message")}
           className="w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-ring resize-y"
         />

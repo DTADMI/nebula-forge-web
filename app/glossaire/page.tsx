@@ -40,6 +40,7 @@ export default function GlossaryPage() {
         <input
           type="search"
           value={search}
+          title={t("glossary.searchTooltip")}
           onChange={(e) => setSearch(e.target.value)}
           placeholder={t("glossary.searchPlaceholder")}
           className="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-gray-200 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-blue-500/50 transition-colors"

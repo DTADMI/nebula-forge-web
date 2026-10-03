@@ -127,6 +127,7 @@ export default function WorkerExploitationPanel({ params, onChange }: WorkerPane
                   <span className="text-gray-300 font-mono">{params.maxWorkWeek}h</span>
                 </div>
                 <input type="range" min={25} max={50} step={5} value={params.maxWorkWeek}
+                  title={t("simulator.workerMaxWeek")}
                   onChange={(e) => onChange({ ...params, maxWorkWeek: Number(e.target.value) })}
                   className="w-full h-1 bg-gray-700 rounded-full accent-green-500" />
               </div>

@@ -46,6 +46,13 @@ const fr: Translations = {
       company: "Entreprise / Organisation",
       partnerType: "Type de partenaire",
       location: "Emplacement",
+      firstNameTooltip: "Votre prenom.",
+      lastNameTooltip: "Votre nom de famille.",
+      emailTooltip: "Une adresse pour vous repondre.",
+      companyTooltip: "Votre entreprise ou organisation, si applicable.",
+      partnerTypeTooltip: "Le type de partenariat envisage.",
+      locationTooltip: "Votre ville ou region.",
+      messageTooltip: "Decrivez votre projet ou votre demande.",
       required: "Requis",
     },
     forms: {
@@ -519,6 +526,7 @@ const fr: Translations = {
     workerPayTransp: "Loi sur la transparence salariale",
     workerPayTranspHint: "Divulgation salariale obligatoire - réduit l'écart F/H de 35%",
     workerMaxWeek: "Semaine de travail maximale",
+    bracketRate: "Taux d'imposition applique a cette tranche.",
 
     // ── Panneau Agriculture ──
     agriPanel: "Agriculture & Souveraineté alimentaire",
@@ -1187,6 +1195,7 @@ const fr: Translations = {
     title: "Glossaire",
     subtitle: "Définitions des termes économiques, philosophiques et conceptuels utilisés dans les simulateurs. Chaque terme est sourcé et relié aux concepts voisins.",
     searchPlaceholder: "Rechercher un terme… (Gini, UBI, nationalisation…)",
+    searchTooltip: "Filtre les termes par nom, definition ou categorie.",
     expandAll: "Tout déplier",
     collapseAll: "Tout replier",
     learnMore: "En savoir plus →",

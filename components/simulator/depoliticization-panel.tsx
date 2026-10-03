@@ -46,6 +46,7 @@ function SliderRow({ label, value, min, max, step, unit = "", onChange, hint }: 
         <span className="text-xs font-mono text-gray-200">{value}{unit}</span>
       </div>
       <input type="range" min={min} max={max} step={step} value={value}
+        title={hint ?? label}
         onChange={(e) => onChange(Number(e.target.value))}
         className="w-full h-1.5 mt-0.5 rounded-full appearance-none bg-gray-700 cursor-pointer
           [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:w-3.5 [&::-webkit-slider-thumb]:h-3.5
