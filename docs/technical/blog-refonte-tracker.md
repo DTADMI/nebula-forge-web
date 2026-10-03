@@ -1,0 +1,107 @@
+# Suivi de la refonte des notes NFW
+
+**Proprietaire** : Nebula Forge / darke.000  
+**Derniere mise a jour** : 2026-10-03
+
+> Fichier genere par `node scripts/audit-blog-pathos.mjs --json`. Ne pas editer
+> a la main : regenerer apres chaque lot. Statut = signaux pathos detectes
+> automatiquement, pas une note de qualite.
+
+## Avancement
+
+| Statut | Nb | Lot |
+| --- | --- | --- |
+| a travailler | 11 | 1 |
+| partiel | 16 | 2 |
+| complet | 50 | 3 |
+| exempt (grave) | 8 | - |
+
+## Notes
+
+| Lot | Slug | Registre | Statut | Fait |
+| --- | --- | --- | --- | --- |
+| 1 | `adultisme-enfantisme-oppression-enfants-droits` | analytique | a travailler |  |
+| 1 | `chiffrage-programme-financement-montreal` | satirique | a travailler |  |
+| 1 | `cynisme-intelligence-pose-dialogue` | refutatif | a travailler |  |
+| 1 | `dictature-automobile-routes-transports-lobbys` | analytique | a travailler |  |
+| 1 | `elections-municipales-montreal-2025-scrutin` | analytique | a travailler |  |
+| 1 | `finance-dette-monnaie-systeme-financier` | analytique | a travailler |  |
+| 1 | `genre-division-propagande-patriarcat-feminisme-solidarite` | analytique | a travailler |  |
+| 1 | `handicap-validisme-capitalisme` | chaleureux | a travailler |  |
+| 1 | `justice-reparatrice-prisons-alternatives-couts-prevention` | analytique | a travailler |  |
+| 1 | `planification-democratique-decentralisee-participative` | analytique | a travailler |  |
+| 1 | `zonage-pietonnisation-ville-marchable` | analytique | a travailler |  |
+| 2 | `avant-capitalisme-archeologie-du-possible-economie-morale` | narratif | partiel |  |
+| 2 | `colonialisme-vert-mythe-eden-africain` | refutatif | partiel |  |
+| 2 | `droit-de-vote-suffrage-immigration-vote-naissance` | narratif | partiel |  |
+| 2 | `ecole-machine-neoliberalisme-formatage-enfance` | chaleureux | partiel |  |
+| 2 | `economie-jeu-somme-nulle-capitalisme` | refutatif | partiel |  |
+| 2 | `elections-quebec-2026-climat-premieres-nations` | analytique | partiel |  |
+| 2 | `enclosure-communs-vol-revente-legislation-neoliberalisme` | analytique | partiel |  |
+| 2 | `entraide-defaillance-systemique-benevoles-etat` | analytique | partiel |  |
+| 2 | `fabrication-consentement-propagande-medias` | analytique | partiel |  |
+| 2 | `fascisme-extreme-droite-histoire-resistance` | analytique | partiel |  |
+| 2 | `langue-nationale-glottophobie-accents-quebec` | analytique | partiel | x |
+| 2 | `nationalite-citoyennete-naturalisation-frontieres` | analytique | partiel |  |
+| 2 | `programme-montreal-politique-socialisme-municipal` | analytique | partiel |  |
+| 2 | `simulateur-v4-redistribution-quebec-canada` | analytique | partiel |  |
+| 2 | `tunnel-accumulation-force-exploitation-legale` | satirique | partiel |  |
+| 2 | `welcome-to-nebula-forge` | analytique | partiel |  |
+| 3 | `alienation-travail-sens-marx` | chaleureux | complet |  |
+| 3 | `amitie-relation-democratique-neoliberalisme` | chaleureux | complet |  |
+| 3 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | chaleureux | complet |  |
+| - | `angles-morts-liberalisme-colonial-imperialisme` | solennel | exempt (grave) |  |
+| 3 | `annihilation-nuance-capitalisme-pensee-binaire` | refutatif | complet |  |
+| 3 | `armee-de-reserve-capital-chomage-precarite` | analytique | complet |  |
+| 3 | `art-culture-imagination-lutte` | analytique | complet |  |
+| 3 | `art-transgressif-recuperation-extreme-droite` | analytique | complet |  |
+| 3 | `autonomie-alimentaire-souverainete-agriculture` | analytique | complet |  |
+| 3 | `banque-publique-logement-social-financement` | chaleureux | complet |  |
+| 3 | `bataille-non-votants-gauche-campagne-terrain` | narratif | complet |  |
+| 3 | `business-bien-etre-developpement-personnel-gourous` | satirique | complet |  |
+| 3 | `capitalisme-sante-systeme-medical` | analytique | complet |  |
+| 3 | `charite-depolitisation-democratie-services-publics` | analytique | complet |  |
+| 3 | `citoyennete-vs-nationalite-residence` | analytique | complet |  |
+| 3 | `classe-ouvriere-precariat-analyse` | analytique | complet |  |
+| 3 | `climat-ecosocialisme-transition` | analytique | complet |  |
+| - | `colonialisme-peuplement-terres-volees-land-back-decolonisation` | solennel | exempt (grave) |  |
+| 3 | `dark-patterns-democratie-directive-premiere` | satirique | complet |  |
+| 3 | `de-marchandiser-services-imposes-etat` | analytique | complet |  |
+| 3 | `democratie-directe-deliberative-conventions-citoyennes-ric` | analytique | complet |  |
+| 3 | `design-pro-social-anti-extraction-retention` | satirique | complet |  |
+| 3 | `dollar-exposition-neologisme-terme-familier` | analytique | complet |  |
+| 3 | `eco-regions-bassins-versants-divisions-territoriales` | analytique | complet |  |
+| 3 | `elections-federales-2025-programmes-partis-impacts` | analytique | complet |  |
+| 3 | `elections-municipales-montreal-2021-programmes` | analytique | complet |  |
+| 3 | `elections-municipales-montreal-2025-programmes` | analytique | complet |  |
+| 3 | `elections-provinciales-2026-programmes-partis-impacts` | analytique | complet |  |
+| 3 | `enfer-restauration-exploitation-capitalisme-travailleurs` | chaleureux | complet |  |
+| 3 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | analytique | complet |  |
+| 3 | `fausses-solutions-verdissage-capitalisme-vert` | refutatif | complet |  |
+| 3 | `fin-rente-locative-acces-propriete` | analytique | complet |  |
+| 3 | `grand-age-marchandisation-soin-aines-neoliberalisme` | chaleureux | complet |  |
+| - | `immigration-frontieres-xenophobie` | solennel | exempt (grave) |  |
+| - | `imperialisme-guerre-pillage-domination` | solennel | exempt (grave) |  |
+| - | `lexique-concepts-mots-lutte` | solennel | exempt (grave) |  |
+| 3 | `logement-insalubre-passoires-thermiques-precarite` | chaleureux | complet |  |
+| 3 | `mythe-nature-humaine-egoisme-cooperation-altruisme` | refutatif | complet |  |
+| 3 | `mythe-raretescarcity-penurie-artificielle-capitalisme` | satirique | complet |  |
+| 3 | `mythes-logement-abordable-montreal` | refutatif | complet |  |
+| 3 | `nationalisation-sol-terre-publique` | analytique | complet |  |
+| 3 | `non-monogamie-ethique-polyamour-anarchie-relationnelle` | chaleureux | complet |  |
+| 3 | `parentalite-enfance-neoliberalisme-marchandisation-soin` | chaleureux | complet |  |
+| 3 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | refutatif | complet |  |
+| 3 | `piliers-irrationalite-humaine-magie-dualisme-simplification` | analytique | complet |  |
+| - | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | solennel | exempt (grave) |  |
+| 3 | `repartition-taches-monopoles-professionnels-sante` | analytique | complet |  |
+| 3 | `salaire-a-la-qualification-friot` | analytique | complet |  |
+| 3 | `salaire-a-vie-securite-sociale` | analytique | complet |  |
+| - | `sante-mentale-sens-capitalisme` | solennel | exempt (grave) |  |
+| 3 | `semiologie-hud-attention-economie` | satirique | complet |  |
+| 3 | `simulateur-redistribution-quebec-canada-2026` | analytique | complet |  |
+| 3 | `syndicalisme-histoire-mythes-strategies-gauche` | refutatif | complet |  |
+| 3 | `tarte-allegorie-accaparement-redistribution` | analytique | complet |  |
+| 3 | `technologie-ia-surveillance-capitalisme` | analytique | complet |  |
+| 3 | `ville-champ-de-bataille-lefebvre-harvey` | analytique | complet |  |
+| 3 | `ville-vivable-design-urbain-capitalisme` | analytique | complet |  |
+| - | `violence-feminicides-excision-enfants-hommes-fatalite` | solennel | exempt (grave) |  |

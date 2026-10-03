@@ -16,21 +16,38 @@ status: published
 slug: handicap-validisme-capitalisme
 ---
 
-Il y a une norme invisible qui gouverne nos vies : la norme du **corps productif**. Le corps sain, valide, performant, qui travaille vite et sans arrêt. Toutes celles et ceux qui s'en écartent - les personnes handicapées, malades, âgées - sont traité·e·s comme une **anomalie**, un « coût », un problème à gérer.
+Berkeley, Californie, un soir du début des années 1970. Michael Pachovas et quelques amis en fauteuil roulant arrivent devant un trottoir sans rampe. Ils versent du ciment dans un moule de fortune, façonnent une pente grossière, et passent. La police menace de les arrêter ; elle ne le fait pas. Ce geste, raconte la *Stanford Social Innovation Review*, n'était pas seulement un acte politique : c'était l'invention d'un objet qui, aujourd'hui, sert à tout le monde - poussettes, chariots de livraison, valises, personnes vieillissantes. Le trottoir abaissé dit exactement ce que le système refuse de comprendre : rendre un lieu accessible aux corps handicapés le rend meilleur pour tous les corps.
 
-Cette note nomme ce système : le **validisme**. Et elle montre ce qu'il révèle du capitalisme.
+Et pourtant, la norme qui gouverne nos vies reste celle du **corps productif**. Le corps sain, valide, performant, qui travaille vite et sans arrêt. Toutes celles et ceux qui s'en écartent - personnes handicapées, malades, âgées - sont traités comme une **anomalie**, un « coût », un problème à gérer. Cette note nomme ce système : le **validisme**. Et elle montre ce qu'il révèle du capitalisme.
 
 ## Le validisme : la norme du corps productif
 
-Le validisme, c'est l'idée que le corps « valide » est la norme, et que le corps « handicapé » est une **déviation**. Cette idée n'est pas naturelle : elle est **produite** par un système qui mesure les êtres à leur **productivité**.
+Le validisme, c'est l'idée que le corps « valide » est la norme, et que le corps « handicapé » en est une **déviation**. Cette idée n'est pas naturelle : elle est **produite** par un système qui mesure les êtres à leur productivité.
 
-Le capitalisme a besoin de corps qui produisent vite, sans s'arrêter, sans coûter. Le corps handicapé - qui demande du temps, du soin, de l'aménagement - est donc un **« coût »** à minimiser. On le cache, on l'exclut, on le rend invisible. L'inaccessibilité (des transports, des bâtiments, du travail) n'est pas un oubli : c'est un **choix**, qui dit « tu n'as pas ta place ici ».
+Le capitalisme a besoin de corps qui produisent vite, sans s'arrêter, sans coûter. Le corps handicapé - qui demande du temps, du soin, de l'aménagement - devient donc un « coût » à minimiser. On le cache, on l'exclut, on le rend invisible. L'inaccessibilité des transports, des bâtiments, du travail n'est pas un oubli : c'est un **choix**, qui dit « tu n'as pas ta place ici ».
+
+> **Approfondir : le modèle social du handicap**
+>
+> Longtemps, le handicap a été pensé comme un problème **médical** : une déficience logée dans le corps, à réparer ou à compenser. Le chercheur britannique Michael Oliver a renversé la question : une personne en fauteuil bloquée devant un bureau de vote est-elle empêchée par ses jambes, ou par l'absence de rampe ? La réponse fonde le **modèle social** du handicap : ce n'est pas la déficience qui produit l'exclusion, c'est l'organisation de la société. Vic Finkelstein, dès 1980, avait montré que la mise à l'écart des personnes handicapées accompagne l'histoire de la production : quand le travail se déplace de la maison vers l'usine, celles et ceux qui ne peuvent pas suivre le rythme sont laissées de côté. Le handicap n'est pas un accident individuel ; c'est un rapport social.
+>
+> - Michael Oliver, *The Politics of Disablement*, Macmillan, 1990.
+> - Vic Finkelstein, *Attitudes and Disabled People*, World Rehabilitation Fund, 1980.
 
 ## Ce que le validisme révèle
 
-Le validisme nous dit une vérité crue sur le capitalisme : **il ne reconnaît de valeur qu'à ce qui produit.** Une personne n'est « utile » que si elle travaille, que si elle « rapporte ». Toutes les vies qui ne « produisent » pas - les personnes handicapées, les aîné·e·s, les malades, les enfants - sont traitées comme des **charges**.
+Le validisme nous dit une vérité crue sur le capitalisme : **il ne reconnaît de valeur qu'à ce qui produit.** Une personne n'est « utile » que si elle travaille, que si elle « rapporte ». Toutes les vies qui ne produisent pas - personnes handicapées, aîné·e·s, malades, enfants - sont traitées comme des **charges**.
 
-C'est la même logique que nous avons dénoncée dans [notre note sur le grand âge](/blog/grand-age-marchandisation-soin-aines-neoliberalisme) : le « fardeau » n'est pas la personne, c'est un système qui ne reconnaît que la productivité. Et c'est la même logique qui frappe les femmes (le soin gratuit), les personnes racisées (le travail sous-payé), les précaires : **le corps comme outil, et rien d'autre.**
+C'est la même logique que dans [notre note sur le grand âge](/blog/grand-age-marchandisation-soin-aines-neoliberalisme) : le « fardeau » n'est pas la personne, c'est un système qui ne reconnaît que la productivité. Et c'est la même logique qui frappe les femmes (le soin gratuit), les personnes racisées (le travail sous-payé), les précaires : **le corps comme outil, et rien d'autre.**
+
+Les chiffres, au Canada, donnent à cette phrase un poids très concret. En 2022, 27 % de la population de 15 ans et plus - environ 8 millions de personnes - vivait avec au moins une incapacité. En 2023, le taux d'emploi des personnes ayant une incapacité était de **47,1 %**, contre **66,9 %** pour les personnes sans incapacité. Près de vingt points d'écart : ce n'est pas une différence de talent, c'est un système qui n'aménage rien.
+
+> **Approfondir : ce que disent les chiffres, et ce qu'ils coûtent**
+>
+> Statistique Canada documente l'écart d'emploi, mais aussi la pauvreté : les personnes handicapées sont surreprésentées dans les faibles revenus, et les besoins d'aide non comblés faute de moyens sont fréquents. Or le coût de l'exclusion est rarement comptabilisé. Une synthèse de la London School of Hygiene and Tropical Medicine sur les pays à revenu faible et intermédiaire conclut que l'exclusion des personnes handicapées a un coût économique et social massif, et que l'inclusion rapporte. Autrement dit : ce qui coûte cher, ce n'est pas l'accessibilité, c'est le fait de s'en passer.
+>
+> - Statistique Canada, *Caractéristiques de l'activité sur le marché du travail des personnes ayant une incapacité et sans incapacité*, 2023.
+> - Statistique Canada, *Accessibility in Canada: Results from the 2022 Canadian Survey on Disability*, 2024.
+> - London School of Hygiene and Tropical Medicine, *Costs of exclusion and gains of inclusion of people with disabilities*.
 
 ## Ce qu'on nous dit / La réalité
 
@@ -44,7 +61,14 @@ C'est la même logique que nous avons dénoncée dans [notre note sur le grand �
 
 **Ce qu'on nous dit** : c'est un fardeau pour la société.
 
-**La réalité** : ce qui coûte cher, ce n'est pas le soin et l'accessibilité - c'est l'**exclusion**. Une société accessible profite à **tout le monde** (les rampes servent aux poussettes, aux livreurs, aux aîné·e·s). Et aucune vie n'a de « prix ».
+**La réalité** : ce qui coûte cher, ce n'est pas le soin et l'accessibilité - c'est l'**exclusion**. Une société accessible profite à tout le monde. L'effet du trottoir abaissé en est la preuve la plus banale et la plus forte.
+
+> **Approfondir : l'effet du trottoir abaissé**
+>
+> La *Stanford Social Innovation Review* a donné un nom à ce phénomène : le **curb cut effect**. Une mesure conçue pour un groupe précis (les personnes en fauteuil) finit par bénéficier à un ensemble beaucoup plus large : poussettes, chariots, valises, livreurs, cyclistes, personnes âgées. Les rampes d'accès, les sous-titres, les portes automatiques, la reconnaissance vocale : autant d'adaptations nées du handicap, devenues des évidences pour tous. Ce n'est pas un argument de charité, c'est un argument d'efficacité : réparer l'exclusion élargit l'usage.
+>
+> - *The Curb-Cut Effect*, Stanford Social Innovation Review, 2017.
+> - David Dyer Lawson, *The Curb Cut Effect of Accessibility Accommodations*, OCAD University, 2015.
 
 ### Mythe 3 : « C'est une question de charité »
 
@@ -54,17 +78,20 @@ C'est la même logique que nous avons dénoncée dans [notre note sur le grand �
 
 ## La stratégie : une société pour tous les corps
 
-**1. L'accessibilité universelle.** Concevoir la ville, les transports, le travail **accessibles à tous les corps** - par défaut, pas en option. Une société accessible est une société pour tout le monde.
+Que faire, alors ? Cinq pistes, dans l'ordre des causes.
 
-**2. Le salaire à vie (CSGU).** Découpler la survie de la productivité : personne ne doit dépendre de sa capacité à « produire » pour vivre dignement.
+1. **L'accessibilité universelle.** Concevoir la ville, les transports, le travail accessibles à tous les corps - par défaut, pas en option. C'est la leçon du trottoir abaissé : ce qu'on fait pour les plus contraints profite à tous.
+2. **Le salaire à vie (CSGU).** Découpler la survie de la productivité : personne ne doit dépendre de sa capacité à produire pour vivre dignement.
+3. **Des soins publics et gratuits.** La santé, le soin, l'accompagnement comme droits, pas comme marchandises.
+4. **La voix des premiers concernés.** « Rien sur nous sans nous » : les politiques du handicap doivent être décidées **par** les personnes handicapées, pas « pour » elles.
+5. **Déconstruire la norme du corps productif.** Reconnaître que la valeur d'une vie ne se mesure pas à sa productivité. C'est le sens profond de la dé-marchandisation.
 
-**3. Des soins publics et gratuits.** La santé, le soin, l'accompagnement comme **droits** - pas comme marchandises.
+La leçon est simple : **une société se juge à la manière dont elle traite celles et ceux qui ne produisent pas.** Reprenons le trottoir de Berkeley. Les amis de Michael Pachovas n'ont pas demandé la pitié : ils ont coulé du ciment. C'est cela, la justice : moins de compassion affichée, plus de béton accessible.
 
-**4. La voix des premier·ère·s concerné·e·s.** « Rien sur nous sans nous » : les politiques du handicap doivent être décidées **par** les personnes handicapées, pas « pour » elles.
-
-**5. Déconstruire la norme du corps productif.** Reconnaître que la valeur d'une vie ne se mesure pas à sa productivité. C'est le sens profond de la dé-marchandisation : une société qui accueille **tous** les corps, parce qu'elle ne les juge plus à l'aune du profit.
-
-La leçon est simple : **une société se juge à la manière dont elle traite celles et ceux qui ne « produisent » pas.** Le validisme est la pointe du capitalisme ; le défaire, c'est défaire le capitalisme lui-même - et bâtir une société où chaque corps a sa place.
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : services publics universels](/glossaire#universal-basic-services) et [retour social sur investissement](/glossaire#social-roi).
+> - [Nebula Forge : le grand âge et la marchandisation du soin](/blog/grand-age-marchandisation-soin-aines-neoliberalisme).
 
 ## Explorez dans le simulateur
 
@@ -76,4 +103,14 @@ Le module CSGU (salaire à vie) et les soins publics, dans notre simulateur, mod
 
 ---
 
-**Sources** : Oliver, *The Politics of Disablement* (1990, le modèle social du handicap) · Garland-Thomson, *Extraordinary Bodies* (1997) · Finkelstein, *Attitudes and Disabled People* (1980) · *Rien sur nous sans nous* (mouvement des personnes handicapées) · McRuer, *Crip Theory* (2006) · Morris, *Pride Against Prejudice* (1991).
+**Sources** :
+
+- Michael Oliver, *The Politics of Disablement*, Macmillan, 1990 ; *Understanding Disability: From Theory to Practice*, 1996.
+- Vic Finkelstein, *Attitudes and Disabled People*, World Rehabilitation Fund, 1980.
+- Rosemarie Garland-Thomson, *Extraordinary Bodies*, Columbia University Press, 1997.
+- Robert McRuer, *Crip Theory*, NYU Press, 2006.
+- Statistique Canada, *Caractéristiques de l'activité sur le marché du travail des personnes ayant une incapacité et sans incapacité*, 2023 (47,1 % contre 66,9 %).
+- Statistique Canada, *Accessibility in Canada: Results from the 2022 Canadian Survey on Disability*, 2024 (27 %, 8,0 millions).
+- *The Curb-Cut Effect*, Stanford Social Innovation Review, 2017.
+- London School of Hygiene and Tropical Medicine, *Costs of exclusion and gains of inclusion of people with disabilities*.
+- *Nothing about us without us* (mouvement des personnes handicapées).

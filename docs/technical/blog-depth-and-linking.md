@@ -56,15 +56,51 @@ Deux destinations, deux roles distincts :
 | **Approfondissements NFW** (pages editoriales) | Developper un theme transversal, evergreen | Page editoriale longue, sourcee, liee aux notes qui l'utilisent |
 | **Wiki Ascent Legacy** (`https://www.ascentlegacy.ca/wiki`) | Reference sur la genealogie, l'histoire, les civilisations, les langues | Article source, cite et verifie, maintenu par AL |
 
-**Pourquoi pas un wiki collaboratif ouvert sur NFW.** NFW est volontairement
-**statique, sans authentification ni base de donnees** (`blog-content-management.md`).
-Un wiki ouvert exigerait une moderation permanente, une gestion du vandalisme et
-un systeme d'identite - exactement ce que le projet a rejete pour des raisons de
-protection de la vie privee et de charge. De plus, un blog politiquement assume
-est une cible de trolls. La bonne pratique pour un site editorial est **le
-glossaire + les pages d'approfondissement editoriaux**, pas le wiki ouvert. La
-collaboration communautaire vivra sur AL, dont le wiki a deja la gouvernance, la
-moderation et les sources (contenu NF-CI).
+**Ce qui est exclu, exactement, et ce qui ne l'est pas.** Il faut distinguer
+deux choses que le mot « wiki » confond :
+
+| | Wiki collaboratif ouvert | Wiki editorial (ce qu'on peut faire) |
+| --- | --- | --- |
+| Qui ecrit | Tout le monde, avec un compte | L'equipe, dans des fichiers versionnes |
+| Infrastructure | Base de donnees, authentification, historique de revisions | Statique, comme le reste de NFW |
+| Cout principal | Moderation permanente, vandalisme, guerre d'edition, identite | Redaction et relecture |
+| Risque | Un site politique assume attire les trolls | Aucun risque nouveau |
+
+Ce qui est exclu, c'est **l'edition ouverte par des comptes inconnus**, pas l'idee
+d'un espace encyclopedique. NFW est volontairement statique, sans
+authentification ni base de donnees (`blog-content-management.md` a deja rejete
+likes et commentaires pour ces raisons). Un wiki ouvert ajouterait exactement
+l'infrastructure et la charge que le projet a refusees.
+
+Ce qui n'est **pas** exclu, et qu'on retient :
+
+1. des **pages d'approfondissement editoriales** sur NFW (fichiers Markdown
+   versionnes, comme les notes), qui jouent le role d'un wiki sans en avoir le
+   cout ;
+2. le **glossaire etendu** (`/glossaire`, aujourd'hui 130 termes) comme reference
+   terminologique stable ;
+3. des **liens vers le wiki d'Ascent Legacy**, qui porte deja la collaboration,
+   la moderation, la gouvernance et les sources savantes (contenu NF-CI).
+
+Si l'equipe veut un jour un wiki **ouvert** sur NFW, c'est une decision produit
+qui change l'architecture (base de donnees, comptes, moderation) : elle est
+possible, mais elle doit etre prise explicitement, pas glissee dans un mecanisme
+de blog. En attendant, le wiki editorial + le glossaire + le maillage vers AL
+couvrent le besoin sans le cout.
+
+### Verification des liens sortants vers le wiki AL
+
+Avant de generaliser un lien vers AL, verifier que la page de **production**
+existe (regle NF-RIGOR-002 : la page doit etre ouverte, pas seulement citee).
+
+- Verifie le 2026-10-03 : `https://www.ascentlegacy.ca/wiki/medumba-tone-system-linguistic-exploration`
+  repond et affiche l'article (statut « Draft » mais public). Le wiki de prod
+  compte 128 pages.
+- Methode : ouvrir l'URL, verifier le titre et le corps, puis noter la date et le
+  slug dans le bloc de liens de la note.
+- Ne jamais lier un slug suppose : le slug d'un article AL est celui de
+  `supabase/migrations/*_wiki_seed.sql` (ex. `medumba-tone-system-linguistic-exploration`),
+  et il doit etre confirme par ouverture de page.
 
 ## Grammaire Markdown retenue
 
