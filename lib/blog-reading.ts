@@ -77,6 +77,12 @@ function countWords(content: string): number {
   return content.trim().split(/\s+/).filter(Boolean).length;
 }
 
+/** Reading time in minutes at 220 words per minute (same basis as the article). */
+export function estimateReadingMinutes(content: string | null | undefined): number {
+  if (!content) return 1;
+  return Math.max(1, Math.ceil(countWords(content) / 220));
+}
+
 function hasMarkdownTable(content: string): boolean {
   return /^\s*\|.+\|\s*\n\s*\|\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|\s*$/m.test(content);
 }

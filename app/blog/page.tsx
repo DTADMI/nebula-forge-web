@@ -1,7 +1,9 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
 import { getBlogPosts } from "@/lib/data";
-import { BlogListClient, type BlogListPost } from "@/components/blog/blog-list-client";
+import { estimateReadingMinutes } from "@/lib/blog-reading";
+import { BlogListClient } from "@/components/blog/blog-list-client";
+import type { BlogListPost } from "@/lib/blog-filters";
 
 export const metadata: Metadata = {
   title: "Blog",
@@ -22,6 +24,7 @@ export default function BlogPage() {
     excerpt: post.excerpt ?? null,
     excerptEn: post.excerptEn ?? null,
     hasEn: Boolean(post.contentEn),
+    readingMinutes: estimateReadingMinutes(post.content),
   }));
 
   // BlogListClient lit les parametres d'URL (vue partageable) : useSearchParams

@@ -268,6 +268,20 @@ export interface BlogTranslations {
   sortTitleDesc: string;
   resultsCount: string;
   clearFilters: string;
+  filters: string;
+  period: string;
+  dateFrom: string;
+  dateTo: string;
+  languageFilter: string;
+  onlyEn: string;
+  lengthFilter: string;
+  lengthAll: string;
+  lengthShort: string;
+  lengthMedium: string;
+  lengthLong: string;
+  sortDurationDesc: string;
+  sortDurationAsc: string;
+  resultsFiltered: string;
   categories: {
     all: string;
     economy: string;
