@@ -13,8 +13,8 @@
 | Statut | Nb | Lot |
 | --- | --- | --- |
 | à travailler | 6 | 1 |
-| partiel | 17 | 2 |
-| complet | 53 | 3 |
+| partiel | 16 | 2 |
+| complet | 54 | 3 |
 | exempt (sujet grave) | 9 | - |
 
 ## Notes
@@ -40,7 +40,6 @@
 | 2 | `avant-capitalisme-archeologie-du-possible-economie-morale` | narratif | partiel | ✔ |
 | 2 | `colonialisme-vert-mythe-eden-africain` | refutatif | partiel | ✔ |
 | 2 | `cynisme-intelligence-pose-dialogue` | refutatif | partiel | ✔ |
-| 2 | `economie-jeu-somme-nulle-capitalisme` | refutatif | partiel |  |
 | 2 | `elections-quebec-2026-climat-premieres-nations` | analytique | partiel |  |
 | 2 | `entraide-defaillance-systemique-benevoles-etat` | analytique | partiel | ✔ |
 | 2 | `fabrication-consentement-propagande-medias` | analytique | partiel |  |
@@ -77,6 +76,7 @@
 | 3 | `droit-de-vote-suffrage-immigration-vote-naissance` | narratif | complet | ✔ |
 | 3 | `eco-regions-bassins-versants-divisions-territoriales` | analytique | complet |  |
 | 3 | `ecole-machine-neoliberalisme-formatage-enfance` | chaleureux | complet | ✔ |
+| 3 | `economie-jeu-somme-nulle-capitalisme` | refutatif | complet | ✔ |
 | 3 | `elections-federales-2025-programmes-partis-impacts` | analytique | complet |  |
 | 3 | `elections-municipales-montreal-2021-programmes` | analytique | complet |  |
 | 3 | `elections-municipales-montreal-2025-programmes` | analytique | complet |  |
