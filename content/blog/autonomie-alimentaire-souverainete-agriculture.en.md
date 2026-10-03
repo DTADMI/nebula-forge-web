@@ -11,6 +11,13 @@ We must first distinguish two concepts often confused:
 
 The difference is political: security is being fed; sovereignty is **deciding** how we feed ourselves. Food autonomy is sovereignty, applied to a territory.
 
+> **Go deeper: food sovereignty according to La Via Campesina**
+>
+> The concept was formulated in 1996 by La Via Campesina, then sharpened in 2007 at **Nyeleni (Mali)**, where more than 500 representatives from 80 countries adopted a definition that became the reference: the right of peoples to healthy, culturally appropriate food produced through ecologically sound and sustainable methods, **and to define their own food system**. It puts the needs of those who produce, distribute and consume food at the heart of policies, before the demands of markets and corporations. Food sovereignty is therefore not a slogan: it is a **decision grid** - who decides, for whom, and by what criteria.
+>
+> - La Via Campesina, *Food Sovereignty: A Manifesto*, 1996.
+> - *Nyeleni Declaration*, Forum for Food Sovereignty, 2007.
+
 ## The problem: a globalized, fragile food system
 
 The current system is built on three pillars that make it **fragile**:
@@ -43,11 +50,26 @@ And this is where **interprovincial partnerships** come in. **Interprovincial tr
 
 Food autonomy is not **autarky** (withdrawing into oneself). It is **cooperation**: a network of territories feeding themselves **together**, at the scale of the basin, the province, the federation - rather than depending on global chains. Eliminating interprovincial barriers, and building **food solidarity between provinces**, is a cornerstone of this autonomy.
 
+> **Go deeper: interprovincial barriers, a debated figure**
+>
+> The cost of internal trade barriers is the subject of **widely divergent** estimates, and that must be said. The IMF puts the gain from full dismantling at about **7% of GDP** (~$210B), equivalent to a 9% "tariff"; other figures circulate (~$200-240B). But the Canadian Centre for Policy Alternatives (CCPA) disputes these amounts: they rest on overly optimistic assumptions, and poorly designed liberalization (mutual recognition of standards) could **weaken** protections. The CFIB, for its part, documents that **88% of SMEs** want barriers removed. The solid point is therefore not the exact figure, but that there is a **reservoir of cooperation** here - provided it serves workers and social standards, not undermines them.
+>
+> - IMF, *Canada: internal trade barriers*, 2025 (~7% of GDP).
+> - CCPA, *Those big GDP numbers about interprovincial trade barriers are wrong*.
+> - CFIB, *State of Internal Trade Report Card*, 2024.
+
 ## The example that changed everything: Cuba
 
 The most striking case is **Cuba**. In 1990, the collapse of the USSR abruptly cut the island off from its imports of oil, fertilizers, and food. Facing announced famine, Cuba invented, by necessity, the world's largest agroecological transition: land redistribution, diversification, **urban agriculture** (the *organopónicos*, urban gardens feeding Havana), **organic** agriculture without oil.
 
 The result is documented: Cuba **fed its population** without synthetic fertilizers or pesticides, and became, according to researchers, "one of the most vibrant urban agricultural movements in the world". The lesson: food autonomy is **possible**, even in extreme conditions - provided one **chooses** it.
+
+> **Go deeper: Cuba, what the transition really did**
+>
+> The "special period" of the 1990s was a **brutal crisis**: loss of Soviet imports, rationing, shortage, exodus. The agroecological transition was no stroll: it was imposed by necessity, and it produced **partial but real** results - land redistribution, diversification, urban agriculture (Havana's *organoponicos*), and food production without oil inputs. Researchers insist: it is "one of the most vibrant urban agricultural movements in the world", but also a **partial** answer to an immense problem. The takeaway: autonomy is possible; it does not come without cost or political choice.
+>
+> - *Food Security, Food Sovereignty, and Urban Agriculture in Cuba*, Latin American Perspectives, 2024.
+> - *A Cuban Success Story: Urban Agriculture*, Review of Radical Political Economics.
 
 ## What they tell us / The reality
 
@@ -84,6 +106,11 @@ The result is documented: Cuba **fed its population** without synthetic fertiliz
 **6. Urban agriculture.** Feed cities from cities, and recreate the link to the land.
 
 The lesson is simple: **eating should not depend on ships, logistics chains, and shareholders.** Feeding oneself is the first of freedoms - and taking it back is the first of sovereignties.
+
+> **Further reading**
+>
+> - [NFW glossary: food sovereignty](/glossaire#food-sovereignty), [land reform](/glossaire#land-reform) and [commons](/glossaire#commons).
+> - [Nebula Forge: stealing the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme) and [the program for Montreal](/blog/programme-montreal-politique-socialisme-municipal).
 
 ## Explore in the simulator
 
