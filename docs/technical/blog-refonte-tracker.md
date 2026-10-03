@@ -33,7 +33,7 @@
 | 1 | `adultisme-enfantisme-oppression-enfants-droits` | analytique | a travailler |  |
 | 1 | `chiffrage-programme-financement-montreal` | satirique | a travailler | ✔ |
 | 1 | `dictature-automobile-routes-transports-lobbys` | analytique | a travailler | ✔ |
-| 1 | `elections-municipales-montreal-2025-scrutin` | analytique | a travailler |  |
+| 1 | `elections-municipales-montreal-2025-scrutin` | analytique | a travailler | ✔ |
 | 1 | `finance-dette-monnaie-systeme-financier` | analytique | a travailler | ✔ |
 | 1 | `handicap-validisme-capitalisme` | chaleureux | a travailler | ✔ |
 | 1 | `justice-reparatrice-prisons-alternatives-couts-prevention` | analytique | a travailler | ✔ |

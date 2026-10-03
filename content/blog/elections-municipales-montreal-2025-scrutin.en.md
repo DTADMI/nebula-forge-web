@@ -23,6 +23,12 @@ The final gap between the top two is **34,383 votes**. Scaled to a city, that is
 
 The council that came out of it is mostly blue: **34 of 65 seats** for Ensemble Montreal, **25** for Projet Montreal, plus three seats for Equipe LaSalle, two for Equipe Anjou and one for Equipe Saint-Leonard. The detail matters: Ensemble Montreal sits **one seat above the majority threshold**. That is enough to govern, not enough to do everything, because votes requiring two thirds of council force the administration to negotiate with Projet Montreal's opposition, led by Ericka Alneus.
 
+> **Go deeper: why turnout falls**
+>
+> The decline is not specific to 2025. In 2021, turnout had already reached **38.3%** in Montreal, down about four points from 2017 - and Elections Montreal observed then that in **48 of 58 districts**, abstaining was more popular than voting. The causes compound: no outgoing mayor, a short campaign, growing disaffiliation, and a feeling that the municipal vote changes little in daily life. It is that last point that should worry a governing left: abstention is not a void, it is a verdict rendered without words.
+>
+> - Elections Montreal, *2021 general election review* (38.3%, down about 4 points; abstention majority in 48 of 58 districts).
+
 ## 2. Two electorates, two opposite messages
 
 The 2025 vote tells two contradictory stories at once, which is exactly why it has to be read closely.
@@ -51,6 +57,13 @@ The hardest lesson of this election is about fragmentation. "Other candidates" d
 
 The result for them was **zero seats**. Transition Montreal, Action Montreal and Futur Montreal elected no one and will not sit at city hall. A political force that wins 18% of the vote and no representation, in a city largely not governed by that vote, is a problem **of the electoral system**, not of popularity. The question is not whether those voters were right; it is whether a democracy that renders them silent deserves to be defended as it is.
 
+> **Go deeper: the voting system explains the fragmentation**
+>
+> In Quebec, municipal elections use **single-member plurality** (first past the post): in each district, whoever comes first takes the seat, everyone else gets nothing. There is no proportional compensation. Direct consequence: a force that wins 18% of the vote and zero seats is not an accident, it is the arithmetic result of a system that recognizes only the winner. An INRS study examined a possible municipal-level proportional system and its difficulties (district size, borough representation). The debate is therefore not "were those voters right?", but: **can a city call itself democratic when one elector in five has no voice on council?**
+>
+> - Municipal elections in Quebec, single-member plurality.
+> - INRS, *Municipal proportional representation: reflections and lessons from the Montreal case*.
+
 ## 5. What followed: the first 100 days and the first budget
 
 An election is not judged on election night alone. Here is where the administration stood in February 2026, promise by promise.
@@ -60,6 +73,13 @@ Homelessness moved from words to figures: in the first budget, in January 2026, 
 On property tax, precision matters, because this is the direct bill: residential taxes rise **3.8%** and non-residential taxes **3.4%**, while Montreal inflation was 3.4% in September 2025. The promise was to keep the increase in line with inflation; it slightly exceeds it - not by much, but the nuance matters to a household.
 
 On housing, the heaviest move is a retreat that has to be named: the bylaw requiring large developers to include social, affordable and family housing is being dismantled, replaced in the short term by a 20% off-market requirement, then by **financial incentives** instead of obligations. This is a substantive shift: from constraining the developer to subsidising the developer. It is not a policy of abundance; it is a policy of encouragement.
+
+> **Go deeper: the mixed metropolis bylaw, a timeline**
+>
+> The RMM was born in 2021: adopted on **25 January**, it required large residential projects to contribute social, affordable and family housing - the famous "20/20/20". Five years later, the new administration set it on the path to replacement: a 20% off-market requirement in the short term, then **financial incentives** instead of obligations. The change of method is the real subject. Moving from constraining the developer to subsidising the developer makes off-market housing depend on goodwill and public funds rather than on a rule. One may prefer either; it is simply necessary to see that they are not the same policy, and that the second costs the city directly.
+>
+> - City of Montreal, *Reglement pour une metropole mixte* (adopted 25 January 2021).
+> - La Presse, *Montreal axes the mixed metropolis bylaw*, 23 January 2026.
 
 The rest of the programme moves unevenly: the mayors' table is in place, forty municipal lots were offered to non-profits, the "Montreal, cultural metropolis" office was revived, four bike lanes are being audited, and the city plans to cut **1,000 positions by 2029** - at least 250 this year, for roughly $16 million in savings. The mayor gave herself **80 out of 100**.
 
@@ -78,5 +98,10 @@ Our simulator lets you replay this vote from your own situation: income, owner o
 Every concept used here - rent control, social housing, inclusion requirements, police intervention - is defined, with its history, its myths and real examples, in our [glossary](/glossaire). The full list and the official sources are in [the 2025 platforms note](/blog/elections-municipales-montreal-2025-programmes).
 
 The November 2 realignment is not an interlude. It is what happens to a governing left when it wears out in office, splits on its left, and leaves the ground of popular anger to a municipal right that understood earlier that housing and homelessness would be the two real doors into this election. The lesson is not "unite"; it is that a municipal left has to produce visible results **on housing**, where people's lives become unmanageable. Everything else, Montrealers eventually stop believing.
+
+> **Further reading**
+>
+> - [NFW glossary: rent control](/glossaire#rent-control), [social housing](/glossaire#social-housing) and [alternatives to police](/glossaire#alternatives-to-police).
+> - [Nebula Forge: the 2025 platforms, source by source](/blog/elections-municipales-montreal-2025-programmes) and [the 2021 municipal vote](/blog/elections-municipales-montreal-2021-programmes).
 
 **Sources**: Elections Montreal, *General election of November 2, 2025* ([official results publication](https://elections.montreal.ca/fr/publication-du-rapport-de-recensement-des-votes-de-lelection-generale-2025/) and [official vote-count report, summary](https://elections.montreal.ca/wp-content/uploads/2025/11/Rapport-officiel-du-recensement-des-votes-2025-sommaire.pdf)) · Radio-Canada, *Soraya Martinez Ferrada elected, the Projet Montreal era ends* (November 2, 2025) ([link](https://ici.radio-canada.ca/nouvelle/2204664/soraya-martinez-ferrada-elue-montreal)) · La Presse, *A vote marked by the collapse of Projet Montreal* (November 7, 2025) ([link](https://www.lapresse.ca/actualites/elections-municipales/2025-11-07/montreal/un-scrutin-marque-par-la-chute-de-projet-montreal.php)) · La Presse, *A hard morning after for Projet Montreal* (November 4, 2025) ([link](https://www.lapresse.ca/actualites/elections-municipales/2025-11-04/defaite-de-luc-rabouin/dur-lendemain-de-veille-pour-projet-montreal.php)) · La Presse, *Soraya Martinez Ferrada: 10 promises under the microscope* (February 19, 2026) ([link](https://www.lapresse.ca/actualites/grand-montreal/100-jours-a-la-mairie-de-montreal/soraya-martinez-ferrada-se-donne-une-note-de-80/2026-02-19/soraya-martinez-ferrada/10-promesses-sous-le-microscope.php)) · Radio-Canada, *Montreal: a budget and taxes rising faster than inflation* (January 2026) ([link](https://ici.radio-canada.ca/nouvelle/2220006/montreal-budget-taxes-martinez-ferrada-2026)) · City of Montreal, *City council* ([link](https://montreal.ca/conseils-decisionnels/conseil-municipal)) · CityNews Montreal, *Mayor Soraya Martinez Ferrada unveils $7.7B budget* (January 12, 2026) ([link](https://montreal.citynews.ca/2026/01/12/mayor-martinez-ferrada-budget-homelessness-housing/)) · Elections Quebec, *Municipal election results, Montreal* ([link](https://www.electionsquebec.qc.ca/resultats-et-statistiques/resultats-election-municipale/MUN_66023/17694/))

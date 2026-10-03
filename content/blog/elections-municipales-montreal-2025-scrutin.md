@@ -45,6 +45,12 @@ L'écart final entre les deux premières places est de **34 383 voix**. Traduit 
 
 Le conseil municipal qui en sort est majoritairement bleu : **34 sièges sur 65** pour Ensemble Montréal, **25** pour Projet Montréal, plus trois sièges pour l'Équipe LaSalle, deux pour l'Équipe Anjou et un pour l'Équipe Saint-Léonard. Le détail compte : Ensemble Montréal est à **un siège au-dessus du seuil de la majorité**. Cela suffit pour gouverner, pas pour tout faire : les votes qui exigent les deux tiers du conseil obligent l'administration à négocier avec l'opposition de Projet Montréal, dirigée par Ericka Alneus.
 
+> **Approfondir : pourquoi la participation tombe**
+>
+> La baisse n'est pas propre à 2025. En 2021, la participation avait déjà atteint **38,3 %** à Montréal, en recul d'environ quatre points par rapport à 2017 - et Élections Montréal observait alors que, dans **48 des 58 districts**, s'abstenir était plus populaire que voter. Les causes se cumulent : absence de mairesse sortante, campagne courte, désaffiliation, et le sentiment que le vote municipal change peu la vie quotidienne. C'est ce dernier point qui devrait inquiéter une gauche de gouvernement : l'abstention n'est pas un vide, c'est un jugement rendu sans mots.
+>
+> - Élections Montréal, *Bilan de l'élection générale de 2021* (38,3 %, recul d'environ 4 points ; abstention majoritaire dans 48 districts sur 58).
+
 ## 2. Deux électorats, deux messages opposés
 
 Le scrutin de 2025 raconte deux choses contradictoires, et c'est précisément pour cela qu'il faut le lire en détail.
@@ -73,6 +79,13 @@ La leçon la plus dure de ce scrutin concerne la fragmentation. Les « autres ca
 
 Résultat : **zéro siège** pour eux. Transition Montréal, Action Montréal et Futur Montréal n'ont pas fait élire une seule personne et ne siègeront pas à l'hôtel de ville. Une force politique qui obtient 18 % des voix et aucune représentation, dans une ville majoritairement non gouvernée par ce vote-là, c'est un problème **de système électoral**, pas de popularité. La question n'est pas de savoir si ces électeurs avaient raison, mais si une démocratie qui les rend muets mérite d'être défendue telle quelle.
 
+> **Approfondir : le mode de scrutin explique la fragmentation**
+>
+> Au Québec, les élections municipales se font au **scrutin uninominal majoritaire à un tour** : dans chaque district, celle ou celui qui arrive premier prend le siège, les autres n'ont rien. Il n'existe aucune compensation proportionnelle. Conséquence directe : une force qui obtient 18 % des voix et zéro siège n'est pas un accident, c'est le résultat arithmétique d'un système qui ne reconnaît que le premier. Une étude de l'INRS a examiné une éventuelle proportionnalité à l'échelle municipale et ses difficultés (taille des districts, représentation des arrondissements). Le débat n'est donc pas « ces électeurs avaient-ils raison ? », mais : **une ville peut-elle se dire démocratique quand un électeur sur cinq n'a aucune voix au conseil ?**
+>
+> - Élections municipales au Québec, scrutin uninominal majoritaire à un tour.
+> - INRS, *Le mode de scrutin proportionnel à l'échelle municipale : réflexions et leçons tirées du cas montréalais*.
+
 ## 5. Ce qui a suivi : les 100 jours et le premier budget
 
 Un vote d'octobre-octobre ne se juge pas seulement le soir même. Voici où en était l'administration en février 2026, promesse par promesse.
@@ -82,6 +95,13 @@ L'itinérance est passée de la parole aux chiffres : au premier budget, en janv
 Sur l'impôt foncier, il faut être précis, parce que c'est la facture directe : les taxes résidentielles montent de **3,8 %** et les non résidentielles de **3,4 %**, alors que l'inflation montréalaise était de 3,4 % en septembre 2025. La promesse était de limiter la hausse à l'inflation ; elle la dépasse légèrement - pas de beaucoup, mais la nuance compte pour un ménage.
 
 Et sur le logement, le geste le plus lourd est un recul qu'il faut nommer : le Règlement pour une métropole mixte, qui obligeait les grands promoteurs à inclure des logements sociaux, abordables et familiaux, est en train d'être démonté, remplacé à court terme par une exigence de 20 % hors marché, puis par des **incitatifs financiers** plutôt que des obligations. C'est un déplacement de fond : on passe de la contrainte au promoteur au subventionnement du promoteur. Ce n'est pas une politique d'abondance ; c'est une politique d'encouragement.
+
+> **Approfondir : le Règlement pour une métropole mixte, chronologie**
+>
+> Le RMM est né en 2021 : adopté le **25 janvier**, il imposait aux grands projets résidentiels une contribution en logements sociaux, abordables et familiaux - le fameux « 20/20/20 ». Cinq ans plus tard, la nouvelle administration l'a mis sur la voie du remplacement : une exigence de 20 % hors marché à court terme, puis des **incitatifs financiers** plutôt que des obligations. Le changement de méthode est le vrai sujet. Passer de la contrainte au promoteur à la subvention du promoteur, c'est faire dépendre le logement hors marché de la bonne volonté et des fonds publics plutôt que d'une règle. On peut préférer l'un ou l'autre ; il faut simplement voir que ce n'est pas la même politique, et que la seconde coûte directement à la Ville.
+>
+> - Ville de Montréal, *Règlement pour une métropole mixte* (adopté le 25 janvier 2021).
+> - La Presse, *Montréal met la hache dans le Règlement pour une métropole mixte*, 23 janvier 2026.
 
 Le reste du programme avance à un rythme inégal : la Table des maires est en place, quarante terrains municipaux ont été offerts à des organismes sans but lucratif, le bureau « Montréal, métropole culturelle » a été relancé, quatre pistes cyclables sont auditées, et la Ville prévoit la suppression de **1 000 postes d'ici 2029** - dont au moins 250 dès cette année, pour environ 16 millions d'économies. La mairesse s'est donné **80 sur 100** à ce stade.
 
@@ -100,5 +120,10 @@ Notre simulateur vous permet de rejouer ce scrutin en partant de votre situation
 Chaque notion utilisée ici - contrôle des loyers, logement social, obligation de mixité, intervention policière - est définie, avec son histoire, ses mythes et des exemples, dans notre [glossaire](/glossaire). La liste complète et les liens vers les sources officielles sont dans [les programmes de 2025](/blog/elections-municipales-montreal-2025-programmes).
 
 Le basculement du 2 novembre n'est pas une parenthèse. C'est ce qui arrive à une gauche de gouvernement quand elle s'use au pouvoir, se divise sur sa gauche et laisse le terrain de la colère populaire à une droite municipale qui a compris, avant elle, que le logement et l'itinérance seraient les deux véritables portes d'entrée de cette élection. La leçon n'est pas « il faut se rassembler » : c'est qu'une politique municipale de gauche doit produire des résultats visibles **sur l'habitation**, là où la vie des gens devient ingérable. Le reste, les Montréalais finissent par ne plus y croire.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : contrôle des loyers](/glossaire#rent-control), [logement social](/glossaire#social-housing) et [alternatives à la police](/glossaire#alternatives-to-police).
+> - [Nebula Forge : les programmes de 2025, source par source](/blog/elections-municipales-montreal-2025-programmes) et [le scrutin municipal de 2021](/blog/elections-municipales-montreal-2021-programmes).
 
 **Sources** : Élections Montréal, *Élection générale du 2 novembre 2025* ([publication officielle des résultats](https://elections.montreal.ca/fr/publication-du-rapport-de-recensement-des-votes-de-lelection-generale-2025/) et [rapport officiel du recensement des votes, sommaire](https://elections.montreal.ca/wp-content/uploads/2025/11/Rapport-officiel-du-recensement-des-votes-2025-sommaire.pdf)) · Radio-Canada, *Soraya Martinez Ferrada élue, l'ère Projet Montréal prend fin* (2 novembre 2025) ([lien](https://ici.radio-canada.ca/nouvelle/2204664/soraya-martinez-ferrada-elue-montreal)) · La Presse, *Un scrutin marqué par la chute de Projet Montréal* (7 novembre 2025) ([lien](https://www.lapresse.ca/actualites/elections-municipales/2025-11-07/montreal/un-scrutin-marque-par-la-chute-de-projet-montreal.php)) · La Presse, *Dur lendemain de veille pour Projet Montréal* (4 novembre 2025) ([lien](https://www.lapresse.ca/actualites/elections-municipales/2025-11-04/defaite-de-luc-rabouin/dur-lendemain-de-veille-pour-projet-montreal.php)) · La Presse, *Soraya Martinez Ferrada : 10 promesses sous le microscope* (19 février 2026) ([lien](https://www.lapresse.ca/actualites/grand-montreal/100-jours-a-la-mairie-de-montreal/soraya-martinez-ferrada-se-donne-une-note-de-80/2026-02-19/soraya-martinez-ferrada/10-promesses-sous-le-microscope.php)) · Radio-Canada, *Montréal : un budget et des taxes qui augmentent plus vite que l'inflation* (janvier 2026) ([lien](https://ici.radio-canada.ca/nouvelle/2220006/montreal-budget-taxes-martinez-ferrada-2026)) · Ville de Montréal, *Conseil municipal* ([lien](https://montreal.ca/conseils-decisionnels/conseil-municipal)) · CityNews Montreal, *Mayor Soraya Martinez Ferrada unveils $7.7B budget* (12 janvier 2026) ([lien](https://montreal.citynews.ca/2026/01/12/mayor-martinez-ferrada-budget-homelessness-housing/)) · Élections Québec, *Résultats de l'élection municipale, Montréal* ([lien](https://www.electionsquebec.qc.ca/resultats-et-statistiques/resultats-election-municipale/MUN_66023/17694/))
