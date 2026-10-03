@@ -45,7 +45,7 @@
 | 2 | `economie-jeu-somme-nulle-capitalisme` | refutatif | partiel |  |
 | 2 | `elections-quebec-2026-climat-premieres-nations` | analytique | partiel |  |
 | 2 | `enclosure-communs-vol-revente-legislation-neoliberalisme` | analytique | partiel |  |
-| 2 | `entraide-defaillance-systemique-benevoles-etat` | analytique | partiel |  |
+| 2 | `entraide-defaillance-systemique-benevoles-etat` | analytique | partiel | ✔ |
 | 2 | `fabrication-consentement-propagande-medias` | analytique | partiel |  |
 | 2 | `fascisme-extreme-droite-histoire-resistance` | analytique | partiel |  |
 | 2 | `langue-nationale-glottophobie-accents-quebec` | analytique | partiel | ✔ |

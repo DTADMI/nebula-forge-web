@@ -24,6 +24,13 @@ Mutual aid is real, necessary, and admirable. But it has **always** emerged wher
 
 That's not a coincidence. It's a law: **mutual aid blooms on the ruins of public service.**
 
+> **Go deeper: Black mutual aid, born where the state excluded**
+>
+> History confirms it. In the United States, African-American mutual aid was first built in **church basements** (food drives for families excluded from public relief), in **benevolent societies** that pooled money for funerals, housing and healthcare when white institutions refused, and in **freedom schools**. Historians and outlets such as *Nonprofit Quarterly* document it: these networks were not a "supplement" to the state, they **replaced** a state that excluded. In other words, mutual aid is not proof that "the community can manage on its own": it is proof that, when the state abandons people, the most excluded have to organize their own survival.
+>
+> - *Before the State Showed Up: Black Mutual Aid as the Infrastructure of Our Democracy*, Nonprofit Quarterly.
+> - Gilder Lehrman Institute, *Mutual Assistance: Building Black Community Life in Freedom*.
+
 ## The pressure valve: how generosity depoliticizes misery
 
 Here's the part nobody likes hearing.
@@ -36,7 +43,13 @@ When a mutual aid network fills the state's gaps, it does three things at once:
 
 That's the mutual aid triangle: **it saves, it masks, it sacrifices itself.**
 
-Canada's food banks have existed for 44 years. They were supposed to be temporary. They've **grown 82% since 2019**. A "temporary" solution that became a permanent institution isn't a solution - it's the **normalization of poverty**.
+Canada's food banks have existed for 44 years. They were supposed to be temporary. In 2025 they recorded **nearly 2.2 million visits in a single month** (March), roughly **double** the 2019 level - a growth Food Banks Canada describes as sustained. A "temporary" solution that became a permanent institution isn't a solution - it's the **normalization of poverty**.
+
+> **Go deeper: the number that keeps breaking records**
+>
+> Food Banks Canada's *HungerCount 2025* counts about **2.166 million visits in March 2025**, up about **5%** year over year and **99%** compared with 2019. It took decades to reach one million monthly visits, and barely five years to **double** that figure. The data cover some 5,500 food banks and community organizations. The point is not the record itself: it is that a **charitable** response has become the main food response of a rich country. An emergency network that doubles in five years does not signal a success of mutual aid; it signals **structural failure**.
+>
+> - Food Banks Canada, *HungerCount 2025* (2.166M visits in March 2025, +99% since 2019).
 
 ## The myth: "Nonprofits do it better than the state, that's why we let them"
 
@@ -49,6 +62,13 @@ Canada's food banks have existed for 44 years. They were supposed to be temporar
 Here's a little-known fact: **direct government transfers cost less per dollar of aid delivered than charity**. Direct aid programs (old age security, family allowances) deliver **90-94%** of funds to recipients. Charities deliver **68-74%** after administrative and fundraising costs (26% on average).
 
 Mutual aid isn't "more efficient" - it's **more precarious**. It depends on donations, volunteers, and grants that can be cut with a stroke of a pen. The state has the power to levy taxes - that is, to guarantee by law that food, housing, and health don't depend on goodwill.
+
+> **Go deeper: beware the "overhead myth"**
+>
+> The "26% administrative costs" ratio is a **contested** metric, and that should be said rather than leaned on without nuance. In 2013, the three leading American philanthropic rating organizations published an open letter denouncing the "overhead myth": the percentage spent on administration is a **poor indicator of performance**, because it penalizes organizations that invest in training, evaluation and fundraising - and can create a "nonprofit starvation cycle". The effect is even documented in psychology: **evaluability bias** makes donors prefer a low overhead ratio over real effectiveness. So the right argument is not "charity has overhead, therefore it is bad". It is **structural**: a right guaranteed by taxation does not depend on charity; charity depends on the cycle, on fashion and on goodwill. That is what makes it precarious, not its bookkeeping.
+>
+> - *To the Donors of America* (open letter against the overhead myth, 2013).
+> - *The evaluability bias in charitable giving*, Judgment and Decision Making, 2014.
 
 And it's worse: Los Angeles research (Urban Affairs Review) shows that mutual aid hubs have become a **"politics of refusal"** - a space to process grief and make sense of chaos in the face of institutional abandonment. People don't organize *instead of* the state because they prefer it. They organize because "**the city has completely turned its back on us.**"
 
@@ -80,5 +100,10 @@ Next time you donate to a food bank, ask yourself: am I giving food, or am I pay
 Both can be true at the same time. That's exactly the problem.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: charity industrial complex](/glossaire#charity-industrial-complex), [food banks](/glossaire#food-banks) and [philanthrocapitalism](/glossaire#philanthrocapitalism).
+> - [Nebula Forge: charity against rights](/blog/charite-depolitisation-democratie-services-publics).
 
 **Sources**: CUNY Chronicle / Ground Floor (2026) · Nonprofit Quarterly (2026) · Urban Affairs Review, Los Angeles Mutual Aid (2026) · Beeck Center, Georgetown (COVID-19 Mutual Aid) · Truthout (2025) · Food Banks Canada, HungerCount (2024) · Moisson Montréal (2025) · CBPP - Government Efficiency vs Charity · *Winners Take All*, Anand Giridharadas (2018)
