@@ -343,6 +343,82 @@
     font-style: italic;
   }
 
+  /* Blocs de profondeur (voir docs/technical/blog-depth-and-linking.md).
+     `details` est natif : accessible au clavier, indexable, sans JS. */
+  .blog-prose details.blog-deepdive {
+    margin-block: 1.5rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: color-mix(in srgb, var(--card) 96%, var(--primary));
+  }
+
+  .blog-prose .blog-deepdive-summary {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    cursor: pointer;
+    padding: 0.85rem 1rem;
+    font-size: 0.98rem;
+    font-weight: 600;
+    line-height: 1.45;
+    color: var(--foreground);
+    list-style: none;
+  }
+
+  .blog-prose .blog-deepdive-summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .blog-prose .blog-deepdive-summary::before {
+    content: "";
+    flex: 0 0 auto;
+    width: 0.45rem;
+    height: 0.45rem;
+    margin-block-start: 0.42em;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(-45deg);
+    transition: transform 0.15s ease;
+  }
+
+  .blog-prose details.blog-deepdive[open] > .blog-deepdive-summary::before {
+    transform: rotate(45deg);
+  }
+
+  .blog-prose details.blog-deepdive > :not(summary) {
+    margin-inline: 1rem;
+  }
+
+  .blog-prose details.blog-deepdive > :last-child {
+    margin-block-end: 1rem;
+  }
+
+  .blog-prose .blog-more {
+    margin-block: 2rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: color-mix(in srgb, var(--card) 96%, var(--primary));
+    padding: 1rem 1.25rem;
+  }
+
+  .blog-prose .blog-more > p:first-child {
+    margin-block: 0 0.75rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted-foreground);
+  }
+
+  .blog-prose .blog-more ul {
+    margin-block: 0;
+    padding-inline-start: 1.1rem;
+  }
+
+  .blog-prose .blog-more li + li {
+    margin-block-start: 0.5rem;
+  }
+
   .blog-prose pre {
     max-inline-size: 100%;
     overflow-x: auto;
