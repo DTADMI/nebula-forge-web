@@ -20,6 +20,12 @@ Mark Fisher l'a écrit : « il est plus facile d'imaginer la fin du monde que la
 
 Cette note dit pourquoi l'art, la culture et l'imagination ne sont pas des « à-côtés » - mais la **première ligne** de la lutte.
 
+> **Approfondir : le réalisme capitaliste de Fisher**
+>
+> Mark Fisher (2009) nomme « **réalisme capitaliste** » une situation culturelle où le capitalisme n'est plus une économie parmi d'autres, mais la **limite de l'imaginaire** : il devient impossible de concevoir sérieusement une alternative, comme il était impossible de concevoir la fin du monde sans elle. Son diagnostic est devenu célèbre. Il est aussi **discuté** : certain·e·s critiques jugent la thèse trop totalisante (les alternatives existent et se pratiquent), d'autres lui reprochent son abstraction. Le concept garde sa force quand on le traite comme un **diagnostic culturel** à vérifier, pas comme une loi : où, concrètement, l'alternative est-elle rendue impensable ? C'est cette question qui ouvre l'action.
+>
+> - Mark Fisher, *Capitalist Realism: Is There No Alternative?*, Zero Books, 2009.
+
 ## L'imagination confisquée
 
 Le capitalisme ne contrôle pas seulement la production. Il contrôle le **récit**. Les films, les séries, les jeux, la publicité : partout, on nous raconte que le monde est « comme ça » - compétitif, égoïste, sans alternative. C'est le **réalisme capitaliste** : la colonisation de l'imaginaire, qui rend toute autre organisation du monde **impensable**.
@@ -31,6 +37,13 @@ Et l'art, lui, est **marchandisé** : réduit à un produit, à un « contenu »
 Mais l'art est aussi, depuis toujours, une **arme de résistance**. Les chansons qui réveillent, les romans qui font voir autrement, les images qui rendent visible l'invisible : l'art a ce pouvoir que n'a pas le discours - il **touche**, il **bouleverse**, il **ouvre des possibles**.
 
 C'est pourquoi les révolutions ont toujours été aussi des **révolutions culturelles** : on ne change pas le monde sans changer la façon dont on le voit, le sent, l'imagine. L'art n'est pas la cerise sur le gâteau de la lutte - c'est le **moteur** de l'imagination politique.
+
+> **Approfondir : l'utopie concrète**
+>
+> Parler d'utopie ne signifie pas rêver en l'air. Ernst Bloch distingue l'**utopie abstraite** (le rêve qui ne dit pas par quels moyens) de l'**utopie concrète** - celle qui s'enracine dans les potentialités déjà présentes. Ruth Levitas en tire une méthode : l'utopie comme **outil d'exploration** du social, l'« reconstitution imaginaire de la société ». Concrètement : au lieu d'opposer le « réalisme » aux rêves, on demande à chaque proposition ce qu'elle implique, à quoi ressemblerait une journée dans ce monde-là, et quels chemins y mènent. C'est exactement ce que fait notre simulateur - chiffrer l'utopie pour la rendre discutable.
+>
+> - Ernst Bloch, *Le Principe espérance* (1954-1959).
+> - Ruth Levitas, *Utopia as Method: The Imaginary Reconstitution of Society*, Palgrave Macmillan, 2013.
 
 ## Ce qu'on nous dit / La réalité
 
@@ -65,6 +78,11 @@ C'est pourquoi les révolutions ont toujours été aussi des **révolutions cult
 **5. Reconnaître l'art comme bien commun.** L'art n'appartient à personne et profite à tous. Le sortir du marché, c'est le rendre à l'humanité.
 
 La leçon de Fisher est un programme : **si l'on veut changer le monde, il faut d'abord le ré-imaginer.** Et c'est exactement ce que fait l'art libre - il prouve, en le montrant, qu'un autre monde est possible.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : concentration des médias](/glossaire#media-concentration), [radiodiffusion publique](/glossaire#public-broadcasting) et [communs](/glossaire#commons).
+> - [Nebula Forge : la fabrique du consentement](/blog/fabrication-consentement-propagande-medias) et [l'art transgressif et l'extrême droite](/blog/art-transgressif-recuperation-extreme-droite).
 
 ## Explorez dans le simulateur
 
