@@ -47,7 +47,7 @@
 | 2 | `langue-nationale-glottophobie-accents-quebec` | analytique | partiel | ✔ |
 | 2 | `nationalite-citoyennete-naturalisation-frontieres` | analytique | partiel | ✔ |
 | 2 | `planification-democratique-decentralisee-participative` | analytique | partiel | ✔ |
-| 2 | `programme-montreal-politique-socialisme-municipal` | analytique | partiel |  |
+| 2 | `programme-montreal-politique-socialisme-municipal` | analytique | partiel | ✔ |
 | 2 | `simulateur-v4-redistribution-quebec-canada` | analytique | partiel |  |
 | 2 | `tunnel-accumulation-force-exploitation-legale` | satirique | partiel |  |
 | 2 | `welcome-to-nebula-forge` | analytique | partiel |  |

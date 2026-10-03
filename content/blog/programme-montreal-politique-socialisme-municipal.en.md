@@ -1,3 +1,5 @@
+Take a map of Montreal and lay it on the table. Every street, every park, every service - water, bus, school, hospital - has a story: who funded it, who benefits, who is excluded. This note proposes to change that story, **service by service**. Not a slogan, but an assembled program.
+
 From the start, this blog has announced its project: not only to critique capitalism, but to **"build the premises of a political program"** - a program that organizations, and especially Montreal, could take up. This note is those premises: no longer separate diagnoses, but **a program, assembled**.
 
 Every measure below is concrete, fundable, and already detailed in a dedicated note (link to each note). The principle uniting them fits in two words: **decommodify** and **democratize**. Take life out of the market, and give power back to the people.
@@ -120,6 +122,30 @@ These eleven pillars are not eleven isolated reforms. They form **one system**, 
 2. **Democratize**: these rights are not administered by a bureaucracy, but **decided** by those who live them - inhabitants, workers, users.
 
 This is what the notes of this blog, taken one by one, each demonstrate in their own way. Assembled, it is a **program**: the city taken back from the market, service by service, and returned to those who live in it.
+
+> **Go deeper: decommodification, a principle, not a slogan**
+>
+> To decommodify is to take a good or service out of the profit logic: it stops being sold and becomes **guaranteed**. Karl Polanyi (1944) described the opposite movement, the "embedding" and then disembedding of the economy from society, and the making of "fictitious commodities": labour, land and money, treated as products when they are not. The test is simple and merciless: **can someone be denied this good because they cannot pay?** If so, it is not yet a right - it is a disguised commodity. This program applies that test to eleven domains.
+>
+> - Karl Polanyi, *The Great Transformation*, 1944.
+
+> **Go deeper: participatory budgeting, how it works**
+>
+> Participatory budgeting is not a consultation: it is a **decision**. In Porto Alegre (Brazil), from 1989, residents decided a real share of the municipal budget, through neighbourhood assemblies, delegates and a public arbitration of priorities. The mechanism steered investment toward poor neighbourhoods, and tens of thousands of people took part. Limits exist: socially unequal participation, risk of co-optation, difficulty handling large issues. But it is one of the rare mechanisms where the decision **binds** power instead of merely advising it - which is why the program makes it a pillar, not a garnish.
+>
+> - *Participatory Economic Democracy in Action: Participatory Budgeting in Porto Alegre*, Review of Radical Political Economics, 2011.
+
+> **Go deeper: where the money comes from**
+>
+> Funding is nothing magical, and the figures are public. The top 1% in Canada holds **24%** of net wealth (PBO, 2025); an annual 1% tax above $10M would raise several billion a year (PBO). The net federal tax gap reached **$34.7B** in 2022, and the PBO estimated **$25B or more** in tax that corporations may have avoided in 2018. Debt remission, for its part, is humanity's oldest social policy. The full detail is in [our costing note](/blog/chiffrage-programme-financement-montreal).
+>
+> - Parliamentary Budget Officer, *High-net-worth Family Database*, 2025.
+> - Canada Revenue Agency, *Overall federal tax gap report*, 2022.
+
+> **Further reading**
+>
+> - [NFW glossary: participatory budgeting](/glossaire#participatory-budget), [universal basic services](/glossaire#universal-basic-services) and [public ownership](/glossaire#public-ownership).
+> - [Nebula Forge: where is the money? Costing the program](/blog/chiffrage-programme-financement-montreal) and [the 2025 municipal election](/blog/elections-municipales-montreal-2025-scrutin).
 
 ## Explore in the simulator
 

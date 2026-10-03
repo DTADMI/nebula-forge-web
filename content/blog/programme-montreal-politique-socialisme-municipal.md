@@ -20,6 +20,8 @@ status: published
 slug: programme-montreal-politique-socialisme-municipal
 ---
 
+Prenez une carte de Montréal et posez-la sur la table. Chaque rue, chaque parc, chaque service - l'eau, le bus, l'école, l'hôpital - a une histoire : qui l'a financé, qui en profite, qui en est exclu. Cette note propose de changer cette histoire, **service par service**. Non pas un slogan, mais un programme assemblé.
+
 Depuis le début, ce blog annonce son projet : non pas seulement critiquer le capitalisme, mais **« bâtir les prémisses d'un programme politique »** - un programme que des organisations, et surtout Montréal, pourraient reprendre. Cette note est cette prémisses : non plus des diagnostics séparés, mais **un programme, assemblé**.
 
 Chaque mesure ci-dessous est concrète, finançable, et déjà détaillée dans une note dédiée (lien vers chaque note). Le principe qui les unit tient en deux mots : **dé-marchandiser** et **démocratiser**. Sortir la vie du marché, et remettre le pouvoir aux gens.
@@ -142,6 +144,30 @@ Ces onze piliers ne sont pas onze réformes isolées. Ils forment **un seul syst
 2. **Démocratiser** : ces droits ne sont pas administrés par une bureaucratie, mais **décidés** par celles et ceux qui les vivent - les habitant·e·s, les travailleur·euse·s, les usager·ère·s.
 
 C'est ce que les notes de ce blog, prises une à une, démontrent chacune à leur façon. Assemblé, c'est un **programme** : la ville reprise au marché, service par service, et rendue à celles et ceux qui y vivent.
+
+> **Approfondir : la dé-marchandisation, un principe, pas un slogan**
+>
+> Dé-marchandiser, c'est retirer un bien ou un service de la logique du profit : il cesse d'être vendu et devient **garanti**. Karl Polanyi (1944) a décrit le mouvement inverse, l'« encastrement » puis le désencastrement de l'économie hors de la société, et la fabrication de « marchandises fictives » : le travail, la terre et la monnaie, traités comme des produits alors qu'ils ne le sont pas. Le critère est simple et impitoyable : **peut-on priver quelqu'un de ce bien parce qu'il ne peut pas payer ?** Si oui, ce n'est pas encore un droit - c'est une marchandise déguisée. Le programme de cette note applique ce test à onze domaines.
+>
+> - Karl Polanyi, *La Grande Transformation*, 1944.
+
+> **Approfondir : le budget participatif, comment ça marche**
+>
+> Le budget participatif n'est pas une consultation : c'est une **décision**. À Porto Alegre (Brésil), à partir de 1989, les habitant·e·s ont décidé d'une part réelle du budget municipal, par des assemblées de quartier, des délégué·e·s et un arbitrage public des priorités. Le dispositif a orienté les investissements vers les quartiers pauvres, et des dizaines de milliers de personnes y ont participé. Les limites existent : participation socialement inégale, risque de cooptation, difficulté à traiter les grands enjeux. Mais c'est l'un des rares mécanismes où la décision **contraint** le pouvoir au lieu de l'éclairer - et c'est pourquoi le programme en fait un pilier, pas une cerise.
+>
+> - *Participatory Economic Democracy in Action: Participatory Budgeting in Porto Alegre*, Review of Radical Political Economics, 2011.
+
+> **Approfondir : d'où vient l'argent**
+>
+> Le financement n'a rien de magique, et les chiffres sont publics. Le top 1 % canadien détient **24 %** du patrimoine (DPB, 2025) ; un impôt annuel de 1 % au-delà de 10 M$ rapporterait plusieurs milliards par an (DPB). L'écart fiscal fédéral net atteignait **34,7 G$** en 2022, et le DPB estimait à **25 G$ ou plus** l'impôt que les entreprises pourraient avoir évité en 2018. La remise de dette, elle, est la plus vieille politique sociale de l'humanité. Le détail complet est dans [notre note de chiffrage](/blog/chiffrage-programme-financement-montreal).
+>
+> - Bureau du directeur parlementaire du budget, *High-net-worth Family Database*, 2025.
+> - Agence du revenu du Canada, *Rapport sur l'écart fiscal fédéral*, 2022.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : budget participatif](/glossaire#participatory-budget), [services publics universels](/glossaire#universal-basic-services) et [propriété publique](/glossaire#public-ownership).
+> - [Nebula Forge : où est l'argent ? Le chiffrage](/blog/chiffrage-programme-financement-montreal) et [les élections municipales de 2025](/blog/elections-municipales-montreal-2025-scrutin).
 
 ## Explorez dans le simulateur
 
