@@ -1232,6 +1232,11 @@ const fr: Translations = {
     error: "L'audio n'a pas pu être lu. Le texte reste disponible ci-dessous.",
     fallback: "Lecture par la synthèse vocale du navigateur.",
     notSupported: "La lecture audio n'est pas prise en charge par ce navigateur.",
+    voice: "Voix de lecture",
+    voiceAuto: "Voix automatique",
+    local: "locale",
+    online: "en ligne",
+    progress: "Progression",
   },
 };
 

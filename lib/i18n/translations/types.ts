@@ -1179,6 +1179,11 @@ export interface AudioTranslations {
   error: string;
   fallback: string;
   notSupported: string;
+  voice: string;
+  voiceAuto: string;
+  local: string;
+  online: string;
+  progress: string;
 }
 
 export interface Translations {

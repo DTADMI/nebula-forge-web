@@ -1220,6 +1220,11 @@ const en: Translations = {
     error: "Audio could not be played. The text remains available below.",
     fallback: "Read with your browser's speech synthesis.",
     notSupported: "Audio playback is not supported by this browser.",
+    voice: "Reading voice",
+    voiceAuto: "Automatic voice",
+    local: "local",
+    online: "online",
+    progress: "Progress",
   },
 };
 

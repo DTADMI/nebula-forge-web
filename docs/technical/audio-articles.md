@@ -5,40 +5,64 @@
 ## Objectif
 
 Offrir une version audio de chaque note, **au début de l'article, à la vitesse
-choisie**. Le lecteur doit pouvoir écouter sans autoplay, sans pistage, et sans
-que le texte cesse d'être la source de vérité (priorité absolue : ne jamais faire
-le mal, l'audio est une option, jamais un substitut).
+choisie**. Aucun autoplay, aucun pistage, l'audio reste une option et le texte
+demeure la source de vérité (priorité absolue : ne jamais faire le mal).
 
-Cette fonctionnalité applique le skill transversal `.agents/skills/audio-articles/SKILL.md`
-(NF-AUDIO-001), dont l'implémentation de référence est dans `ascent-legacy`.
+La direction retenue est la **synthèse vocale du navigateur**, pas
+l'enregistrement de fichiers. Elle applique le skill transversal
+`.agents/skills/audio-articles/SKILL.md` (NF-AUDIO-001), dont l'implémentation de
+référence pré-générée vit dans `ascent-legacy` (stockage Supabase).
 
 ## État dans NFW
 
 | Élément | État |
 | --- | --- |
 | Lecteur accessible en tête de note | ✅ `components/blog/blog-audio-player.tsx` |
-| Vitesse de lecture (0,75× à 2×) | ✅ `playbackRate` (fichier) et `utterance.rate` (synthèse vocale) |
-| Repli synthèse vocale du navigateur | ✅ audio disponible immédiatement, sans outil TTS |
-| Génération Piper + ffmpeg incrémentale | ✅ `scripts/audio/generate-blog-audio.mjs` |
-| Cache par empreinte SHA-256 du texte | ✅ une note inchangée est ignorée |
-| Hook avant push | ✅ `.githooks/pre-push` (avertissement non bloquant) |
-| Fichiers MP3 commités | ❌ volontairement non (voir la contrainte ci-dessous) |
+| Synthèse vocale du navigateur (moteur principal) | ✅ aucune génération, aucun fichier |
+| Vitesse de lecture (0,75× à 2×) | ✅ `utterance.rate`, persistée par note et entre les notes |
+| Sélection de la voix | ✅ voix filtrées par langue, « automatique » par défaut |
+| Avancement | ✅ segment courant sur le nombre total de segments |
+| Préférences (vitesse + voix) | ✅ `localStorage` (`nfw-blog-audio-prefs`) |
+| Fichier pré-généré (optionnel) | ⏳ supporté si `src` fourni par un manifeste, non activé |
+| Génération Piper + ffmpeg | ⏳ script optionnel, non utilisé par défaut (voir plus bas) |
 
-### La contrainte de stockage
+## Comment fonctionne la synthèse vocale
 
-NFW est un site **statique, sans base de données ni stockage objet**. Deux options
-seulement permettent de diffuser un MP3 pré-généré :
+Le navigateur expose `window.speechSynthesis` et l'objet
+`SpeechSynthesisUtterance`. On lui confie un texte, une langue et des réglages
+(`rate`, `pitch`, `volume`, `voice`), puis on appelle `speak()`. Les commandes
+`pause()`, `resume()` et `cancel()` contrôlent la lecture.
 
-1. le **committer** : exclu, 85 notes × 2 langues représentent des centaines de Mo,
-   et le skill interdit de versionner l'audio généré ;
-2. l'héberger hors du dépôt : c'est la voie à choisir, mais elle exige un bucket
-   (Supabase Storage, Vercel Blob, ...) et donc une décision de service.
+- **Les voix sont fournies par le système ou le navigateur.** Edge et Safari
+  utilisent souvent des voix **locales** (hors ligne) ; Chrome peut utiliser des
+  voix **réseau** selon la plateforme. La liste se charge de façon **asynchrone**
+  (`voiceschanged`), donc le lecteur la rafraîchit à l'arrivée.
+- **Pas de position temporelle.** Contrairement à un fichier, la synthèse
+  n'expose pas de `currentTime`. Le lecteur découpe la note en **segments** de
+  moins de 180 caractères (Chrome tronque les énoncés trop longs) et affiche
+  l'avancement `segment / total`.
+- **Chaque segment émet `onstart`, `onend`, `onboundary`, `onerror`.** Un
+  `cancel()` déclenche `onerror` avec `interrupted` ou `canceled` : ces cas sont
+  ignorés pour ne pas afficher une fausse erreur.
+- **Un geste utilisateur est requis pour démarrer** (iOS notamment) : c'est
+  pourquoi il n'y a pas d'autoplay.
+- **La lecture s'arrête si l'on quitte la page** ; à la fin du dernier segment,
+  le lecteur repasse en pause.
 
-En attendant cette décision, le lecteur **fonctionne déjà** partout grâce à la
-**synthèse vocale du navigateur** (`SpeechSynthesis`), qui lit le texte de la note.
-Le script pré-généré est prêt: dès qu'un bucket est retenu, on exécute
-`pnpm audio:generate`, on commite `lib/blog-audio.generated.ts` (et non les MP3),
-et le lecteur préfère automatiquement le fichier quand il existe.
+**Confidentialité.** Le moteur vocal n'est pas choisi explicitement par NFW : le
+navigateur utilise la voix disponible. Quand une voix locale existe, elle est
+préférée ; sinon, une voix réseau du navigateur peut être employée. Aucun texte
+n'est envoyé à un service tiers géré par NFW.
+
+## Pourquoi la synthèse plutôt que des fichiers
+
+- **Rien à générer, rien à héberger.** NFW est statique, sans base ni stockage
+  objet : la synthèse supprime entièrement la question du stockage.
+- **Jamais périmé.** Toute correction de texte est lue immédiatement, alors qu'un
+  fichier pré-généré doit être régénéré à chaque modification.
+- **Coût nul et vie privée.** Aucun appel payant, aucun enregistrement conservé.
+- **Le lecteur garde le choix.** La vitesse et la voix sont ajustables, ce qu'un
+  fichier fixe ne permet pas au-delà du `playbackRate`.
 
 ## Composant
 
@@ -46,52 +70,43 @@ et le lecteur préfère automatiquement le fichier quand il existe.
 
 - Props : `src`, `text`, `title`, `lang`, `durationSeconds`, `speeds`,
   `downloadFileName`.
-- Si `src` existe : lecture de fichier (pause, avance/recule de 15 s, position,
-  vitesse, son, téléchargement).
-- Sinon : synthèse vocale par phrases (limite des navigateurs), pause/reprise,
-  vitesse.
-- Le `<audio>` est la source de vérité ; React ne fait que refléter son état.
+- Mode synthèse : découpage en segments, pause/reprise, vitesse, choix de voix,
+  avancement. Mode fichier (si `src`) : position, avance/recule de 15 s, son,
+  téléchargement.
 - Aucun autoplay, aucune requête réseau en mode synthèse.
 
-## Génération
+## Génération pré-générée (optionnelle, non activée)
+
+Le script `scripts/audio/generate-blog-audio.mjs` reste disponible si un
+stockage objet est un jour retenu :
 
 ```bash
 pnpm audio:dry-run     # liste ce qui serait généré, sans rien écrire
-pnpm audio:generate    # génère (nécessite Piper + ffmpeg + NFW_PIPER_VOICE)
+pnpm audio:generate    # nécessite Piper + ffmpeg + NFW_PIPER_VOICE
 ```
 
-Chaîne : Markdown de la note → texte brut → `sha256(voice + langue + texte)` →
-Piper (WAV) → ffmpeg (MP3 mono 96 kbit/s) → durée → `public/audio/blog/<slug>.<langue>.<hash>.mp3`
-→ `lib/blog-audio.generated.ts`.
-
-La génération reste **hors du build web** : Vercel n'a jamais besoin de Piper ni
-de ffmpeg. Une note modifiée produit un nouvel objet, l'ancien est supprimé.
-
-## Rafraîchissement au push
-
-`.githooks/pre-push` lance `pnpm audio:dry-run` et affiche un avertissement
-**non bloquant** si des notes n'ont pas d'audio à jour. Il ne bloque jamais un push
-et ne fait rien sur une machine sans Piper/ffmpeg. Quand un bucket sera en place,
-l'étape deviendra mutante (`pnpm audio:generate`) avant le commit.
+Il produit `public/audio/blog/<slug>.<langue>.<hash>.mp3` et
+`lib/blog-audio.generated.ts` (cache SHA-256 pour ignorer les notes inchangées).
+Les MP3 ne sont pas commités (`.gitignore`). Aucun hook n'est branché : le
+lecteur préfère un fichier seulement s'il en existe un dans le manifeste.
 
 ## Accessibilité
 
 - Contrôles natifs (`button`, `range`, `select`) : clavier et lecteurs d'écran.
-- Le lecteur est une région nommée (`aria-label`), chaque contrôle a un nom.
-- La vitesse est un contrôle de premier plan, pas un bonus.
+- Le lecteur est une région nommée ; chaque contrôle a un nom accessible.
+- La vitesse et la voix sont des contrôles de premier plan.
 - Une erreur s'affiche en `role="alert"` ; jamais de bouton mort silencieux.
 - `prefers-reduced-motion` respecté (aucune animation propre au lecteur).
 
 ## Vérification
 
 - `pnpm typecheck && pnpm test` : test unitaire de `markdownToPlainText`.
-- `pnpm audio:dry-run` doit scanner 170 fichiers (85 notes × 2 langues).
-- Manuellement : ouvrir une note, vérifier le lecteur en tête d'article, changer la
-  vitesse, lancer puis mettre en pause.
+- Manuellement : ouvrir une note, lancer la lecture, changer la vitesse et la
+  voix, vérifier la persistance après rechargement, mettre en pause/reprendre.
 
 ## Voir aussi
 
 - `.agents/skills/audio-articles/SKILL.md` (procédure transversale, NF-AUDIO-001)
-- `ascent-legacy/docs/technical/audio-articles.md` (implémentation de référence, Supabase)
-- `voxforge/` (installation Piper et voix)
+- `ascent-legacy/docs/technical/audio-articles.md` (pré-généré, Supabase)
+- `voxforge/` (Piper, si l'on revient au pré-généré)
 - `.agents/skills/ai-cost-optimization/SKILL.md` (routage et budgets)

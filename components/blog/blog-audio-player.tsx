@@ -5,13 +5,13 @@ import { Download, Headphones, Pause, Play, RotateCcw, RotateCw, Volume2, Volume
 import { useI18n } from "@/lib/i18n/provider";
 
 export interface BlogAudioPlayerProps {
-  /** Public URL of a pre-generated narration. When absent, speech synthesis is used. */
+  /** Optional pre-generated narration URL. When absent, speech synthesis is used. */
   src?: string | null;
   /** Plain text of the note, read aloud by the speech-synthesis fallback. */
   text?: string;
   /** Note title, shown as the player label. */
   title?: string;
-  /** Language of the note, used by the speech-synthesis fallback. */
+  /** Language of the note, used to pick a matching voice. */
   lang?: "fr" | "en";
   /** Known duration in seconds from the generation step. */
   durationSeconds?: number | null;
@@ -24,8 +24,9 @@ export interface BlogAudioPlayerProps {
 
 const DEFAULT_SPEEDS = [0.75, 1, 1.25, 1.5, 2];
 const SKIP_SECONDS = 15;
-// Chrome truncates very long utterances; split on sentence boundaries.
-const MAX_CHUNK = 200;
+// Chrome truncates very long utterances; keep each one small and natural.
+const MAX_CHUNK = 180;
+const PREFS_KEY = "nfw-blog-audio-prefs";
 
 function formatTime(totalSeconds: number): string {
   if (!Number.isFinite(totalSeconds) || totalSeconds < 0) return "0:00";
@@ -35,28 +36,78 @@ function formatTime(totalSeconds: number): string {
 }
 
 function splitIntoChunks(text: string): string[] {
-  const sentences = text.match(/[^.!?…]+[.!?…]*\s*/g) ?? [text];
+  const normalized = text.replace(/\s+/g, " ").trim();
+  if (normalized.length <= MAX_CHUNK) return [normalized];
+  const sentences = normalized.match(/[^.!?…]+[.!?…]*\s*/g) ?? [normalized];
   const chunks: string[] = [];
   let current = "";
+  const flush = () => {
+    if (current.trim()) chunks.push(current.trim());
+    current = "";
+  };
   for (const sentence of sentences) {
-    if ((current + sentence).length > MAX_CHUNK && current.length > 0) {
-      chunks.push(current.trim());
-      current = sentence;
-    } else {
+    if ((current + sentence).length <= MAX_CHUNK) {
       current += sentence;
+      continue;
     }
+    flush();
+    if (sentence.length <= MAX_CHUNK) {
+      current = sentence;
+      continue;
+    }
+    let wordBuffer = "";
+    for (const word of sentence.split(" ")) {
+      if ((wordBuffer + " " + word).trim().length > MAX_CHUNK) {
+        if (wordBuffer.trim()) chunks.push(wordBuffer.trim());
+        wordBuffer = "";
+      }
+      wordBuffer += (wordBuffer ? " " : "") + word;
+    }
+    if (wordBuffer.trim()) chunks.push(wordBuffer.trim());
   }
-  if (current.trim()) chunks.push(current.trim());
-  return chunks.length > 0 ? chunks : [text];
+  flush();
+  return chunks.length > 0 ? chunks : [normalized];
+}
+
+function pickVoice(voices: SpeechSynthesisVoice[], lang: "fr" | "en"): SpeechSynthesisVoice | null {
+  const prefix = lang === "fr" ? "fr" : "en";
+  const candidates = voices.filter((voice) => voice.lang?.toLowerCase().startsWith(prefix));
+  const regions = lang === "fr" ? ["fr-ca", "fr-fr"] : ["en-ca", "en-us", "en-gb"];
+  for (const region of regions) {
+    const exact = candidates.filter((voice) => voice.lang.toLowerCase() === region);
+    const local = exact.find((voice) => voice.localService);
+    if (local) return local;
+    if (exact[0]) return exact[0];
+  }
+  return candidates.find((voice) => voice.localService) ?? candidates[0] ?? null;
+}
+
+function readPrefs(): { speed?: number; voiceName?: string } {
+  if (typeof window === "undefined") return {};
+  try {
+    const raw = window.localStorage.getItem(PREFS_KEY);
+    return raw ? (JSON.parse(raw) as { speed?: number; voiceName?: string }) : {};
+  } catch {
+    return {};
+  }
+}
+
+function savePrefs(prefs: { speed: number; voiceName: string }): void {
+  if (typeof window === "undefined") return;
+  try {
+    window.localStorage.setItem(PREFS_KEY, JSON.stringify(prefs));
+  } catch {
+    // storage unavailable (private mode); the player still works.
+  }
 }
 
 /**
  * Accessible narration player rendered at the top of a blog note.
  *
- * No autoplay, no tracking. When a pre-generated file exists it is used;
- * otherwise the browser's speech synthesis reads the note, so audio works even
- * before the offline TTS pipeline has run. Speed is a first-class control in
- * both modes (playbackRate for files, utterance rate for speech synthesis).
+ * No autoplay, no tracking. Speech synthesis is the primary engine: it needs no
+ * generated file, never goes stale, and costs nothing. When a pre-generated
+ * `src` exists it is used instead. Speed, voice and paragraph progress are
+ * first-class controls in both modes.
  */
 export function BlogAudioPlayer({
   src,
@@ -73,21 +124,51 @@ export function BlogAudioPlayer({
   const rateRef = React.useRef(1);
   const chunksRef = React.useRef<string[]>([]);
   const indexRef = React.useRef(0);
+
+  const [voices, setVoices] = React.useState<SpeechSynthesisVoice[]>([]);
+  const [voiceName, setVoiceName] = React.useState("");
   const [playing, setPlaying] = React.useState(false);
   const [currentTime, setCurrentTime] = React.useState(0);
   const [duration, setDuration] = React.useState(durationSeconds ?? 0);
   const [speed, setSpeed] = React.useState(1);
   const [muted, setMuted] = React.useState(false);
   const [failed, setFailed] = React.useState<"file" | "unsupported" | null>(null);
+  const [chunkIndex, setChunkIndex] = React.useState(0);
+  const [chunkCount, setChunkCount] = React.useState(0);
 
   const hasFile = Boolean(src);
   const hasText = Boolean(text && text.trim().length > 0);
+
+  const languageVoices = React.useMemo(
+    () => voices.filter((voice) => voice.lang?.toLowerCase().startsWith(lang === "fr" ? "fr" : "en")),
+    [voices, lang]
+  );
+
+  // Voices load asynchronously; prefs are read once after mount (deferred to
+  // avoid a synchronous setState inside the effect).
+  React.useEffect(() => {
+    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
+    const synth = window.speechSynthesis;
+    const update = () => setVoices(synth.getVoices());
+    synth.addEventListener?.("voiceschanged", update);
+    const timer = window.setTimeout(() => {
+      update();
+      const prefs = readPrefs();
+      if (typeof prefs.speed === "number") setSpeed(prefs.speed);
+      if (typeof prefs.voiceName === "string") setVoiceName(prefs.voiceName);
+    }, 0);
+    return () => {
+      window.clearTimeout(timer);
+      synth.removeEventListener?.("voiceschanged", update);
+    };
+  }, []);
 
   React.useEffect(() => {
     rateRef.current = speed;
     const audio = audioRef.current;
     if (audio) audio.playbackRate = speed;
-  }, [speed]);
+    savePrefs({ speed, voiceName });
+  }, [speed, voiceName]);
 
   React.useEffect(() => {
     return () => {
@@ -107,27 +188,49 @@ export function BlogAudioPlayer({
     const synth = window.speechSynthesis;
     synth.cancel();
     if (chunksRef.current.length === 0) chunksRef.current = splitIntoChunks(text ?? "");
-    indexRef.current = startIndex;
-    setPlaying(true);
+    setChunkCount(chunksRef.current.length);
+    const chosen = languageVoices.find((voice) => voice.name === voiceName) ?? pickVoice(voices, lang);
     for (let i = startIndex; i < chunksRef.current.length; i += 1) {
       const utterance = new SpeechSynthesisUtterance(chunksRef.current[i]);
       utterance.lang = lang === "fr" ? "fr-CA" : "en-CA";
       utterance.rate = rateRef.current;
-      if (i === chunksRef.current.length - 1) {
-        utterance.onend = () => {
-          setPlaying(false);
-        };
+      if (chosen) {
+        utterance.voice = chosen;
+        utterance.lang = chosen.lang;
       }
-      utterance.onerror = () => {
-        setFailed("file");
-        setPlaying(false);
+      utterance.onstart = () => {
+        indexRef.current = i;
+        setChunkIndex(i);
+      };
+      if (i === chunksRef.current.length - 1) {
+        utterance.onend = () => setPlaying(false);
+      }
+      utterance.onerror = (event) => {
+        if (event.error !== "interrupted" && event.error !== "canceled") setFailed("file");
       };
       synth.speak(utterance);
-      indexRef.current = i;
+    }
+    setPlaying(true);
+  };
+
+  const restartSpeechIfPlaying = () => {
+    if (!hasFile && typeof window !== "undefined" && "speechSynthesis" in window && window.speechSynthesis.speaking) {
+      speakFrom(indexRef.current);
     }
   };
 
-  const toggleSpeech = () => {
+  const onToggle = () => {
+    if (hasFile) {
+      const audio = audioRef.current;
+      if (!audio) return;
+      if (audio.paused) void audio.play().catch(() => setFailed("file"));
+      else audio.pause();
+      return;
+    }
+    if (typeof window === "undefined" || !("speechSynthesis" in window)) {
+      setFailed("unsupported");
+      return;
+    }
     const synth = window.speechSynthesis;
     if (synth.speaking && !synth.paused) {
       synth.pause();
@@ -140,17 +243,17 @@ export function BlogAudioPlayer({
       return;
     }
     speakFrom(0);
-    setPlaying(true);
   };
 
-  const toggleFile = () => {
-    const audio = audioRef.current;
-    if (!audio) return;
-    if (audio.paused) {
-      void audio.play().catch(() => setFailed("file"));
-    } else {
-      audio.pause();
-    }
+  const changeSpeed = (value: number) => {
+    rateRef.current = value;
+    setSpeed(value);
+    restartSpeechIfPlaying();
+  };
+
+  const changeVoice = (value: string) => {
+    setVoiceName(value);
+    restartSpeechIfPlaying();
   };
 
   const seekTo = (value: number) => {
@@ -167,9 +270,6 @@ export function BlogAudioPlayer({
     audio.currentTime = Math.min(Math.max(0, audio.currentTime + delta), max || 0);
     setCurrentTime(audio.currentTime);
   };
-
-  const onToggle = hasFile ? toggleFile : toggleSpeech;
-  const controlsDisabled = Boolean(failed);
 
   return (
     <section
@@ -200,7 +300,7 @@ export function BlogAudioPlayer({
         <button
           type="button"
           onClick={onToggle}
-          disabled={controlsDisabled}
+          disabled={Boolean(failed)}
           aria-label={playing ? t("audio.pause") : t("audio.play")}
           className="blog-audio-btn blog-audio-btn-primary"
         >
@@ -212,7 +312,7 @@ export function BlogAudioPlayer({
             <button
               type="button"
               onClick={() => skipBy(-SKIP_SECONDS)}
-              disabled={controlsDisabled}
+              disabled={Boolean(failed)}
               aria-label={t("audio.skipBack")}
               className="blog-audio-btn"
             >
@@ -221,7 +321,7 @@ export function BlogAudioPlayer({
             <button
               type="button"
               onClick={() => skipBy(SKIP_SECONDS)}
-              disabled={controlsDisabled}
+              disabled={Boolean(failed)}
               aria-label={t("audio.skipForward")}
               className="blog-audio-btn"
             >
@@ -257,18 +357,48 @@ export function BlogAudioPlayer({
             <span className="blog-audio-time">{formatTime(duration)}</span>
           </div>
         ) : (
-          <p className="blog-audio-note">{t("audio.fallback")}</p>
+          <p className="blog-audio-note">
+            {t("audio.fallback")}
+            {chunkCount > 0 && (
+              <span className="blog-audio-count" aria-label={t("audio.progress")}>
+                {" "}
+                {Math.min(chunkIndex + 1, chunkCount)} / {chunkCount}
+              </span>
+            )}
+          </p>
         )}
       </div>
 
       <div className="blog-audio-actions">
+        {languageVoices.length > 1 && (
+          <>
+            <label className="sr-only" htmlFor="blog-audio-voice">
+              {t("audio.voice")}
+            </label>
+            <select
+              id="blog-audio-voice"
+              value={voiceName}
+              onChange={(event) => changeVoice(event.target.value)}
+              aria-label={t("audio.voice")}
+              className="blog-audio-select"
+            >
+              <option value="">{t("audio.voiceAuto")}</option>
+              {languageVoices.map((voice) => (
+                <option key={voice.name} value={voice.name}>
+                  {voice.name} ({voice.localService ? t("audio.local") : t("audio.online")})
+                </option>
+              ))}
+            </select>
+          </>
+        )}
+
         <label className="sr-only" htmlFor="blog-audio-speed">
           {t("audio.speed")}
         </label>
         <select
           id="blog-audio-speed"
           value={speed}
-          onChange={(event) => setSpeed(Number(event.target.value))}
+          onChange={(event) => changeSpeed(Number(event.target.value))}
           aria-label={t("audio.speed")}
           className="blog-audio-select"
         >

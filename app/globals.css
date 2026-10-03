@@ -523,6 +523,11 @@
     color: var(--muted-foreground);
   }
 
+  .blog-audio-count {
+    font-variant-numeric: tabular-nums;
+    color: var(--muted-foreground);
+  }
+
   .blog-audio-error {
     color: var(--destructive, #b91c1c);
   }
