@@ -12,8 +12,8 @@
 
 | Statut | Nb | Lot |
 | --- | --- | --- |
-| à travailler | 10 | 1 |
-| partiel | 17 | 2 |
+| à travailler | 9 | 1 |
+| partiel | 18 | 2 |
 | complet | 50 | 3 |
 | exempt (sujet grave) | 8 | - |
 
@@ -38,7 +38,6 @@
 | 1 | `handicap-validisme-capitalisme` | chaleureux | a travailler | ✔ |
 | 1 | `justice-reparatrice-prisons-alternatives-couts-prevention` | analytique | a travailler |  |
 | 1 | `planification-democratique-decentralisee-participative` | analytique | a travailler |  |
-| 1 | `zonage-pietonnisation-ville-marchable` | analytique | a travailler |  |
 | 2 | `avant-capitalisme-archeologie-du-possible-economie-morale` | narratif | partiel |  |
 | 2 | `colonialisme-vert-mythe-eden-africain` | refutatif | partiel |  |
 | 2 | `cynisme-intelligence-pose-dialogue` | refutatif | partiel | ✔ |
@@ -56,6 +55,7 @@
 | 2 | `simulateur-v4-redistribution-quebec-canada` | analytique | partiel |  |
 | 2 | `tunnel-accumulation-force-exploitation-legale` | satirique | partiel |  |
 | 2 | `welcome-to-nebula-forge` | analytique | partiel |  |
+| 2 | `zonage-pietonnisation-ville-marchable` | analytique | partiel | ✔ |
 | 3 | `alienation-travail-sens-marx` | chaleureux | complet |  |
 | 3 | `amitie-relation-democratique-neoliberalisme` | chaleureux | complet |  |
 | 3 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | chaleureux | complet |  |
