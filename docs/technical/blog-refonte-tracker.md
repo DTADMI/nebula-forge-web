@@ -54,7 +54,7 @@
 | 2 | `zonage-pietonnisation-ville-marchable` | analytique | partiel | ✔ |
 | 3 | `alienation-travail-sens-marx` | chaleureux | complet | ✔ |
 | 3 | `amitie-relation-democratique-neoliberalisme` | chaleureux | complet | ✔ |
-| 3 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | chaleureux | complet |  |
+| 3 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | chaleureux | complet | ✔ |
 | 3 | `annihilation-nuance-capitalisme-pensee-binaire` | refutatif | complet |  |
 | 3 | `armee-de-reserve-capital-chomage-precarite` | analytique | complet |  |
 | 3 | `art-culture-imagination-lutte` | analytique | complet |  |

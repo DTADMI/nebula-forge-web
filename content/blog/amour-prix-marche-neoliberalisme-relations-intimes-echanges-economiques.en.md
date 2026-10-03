@@ -4,6 +4,13 @@ That question is far from innocent. It is the exact symptom of what sociologist 
 
 Have you ever had to "sell" your qualities in three sentences, like a startup pitch, before earning the right to a first coffee? Welcome to emotional capitalism.
 
+> **Go deeper: Illouz's emotional capitalism**
+>
+> Eva Illouz (*Cold Intimacies*, 2007) overturns a received idea: capitalism did not create an **emotion-free** world, it created an intensely **emotional** culture - in the corporation, the family and the couple. Her thesis: economic rationality and affect do not oppose each other, they **interweave**. Therapeutic language ("communicate", "flourish") now serves to manage relationships turned into spaces of exchange. The result is a paradox: more formal freedom, and more uncertainty. It is not love that turned cold; it is the **structure** that makes it calculable.
+>
+> - Eva Illouz, *Cold Intimacies: The Making of Emotional Capitalism*, Polity, 2007.
+> - Eva Illouz, *Why Love Hurts*, 2012.
+
 ## The market moves into the bedroom
 
 Neoliberalism is not just an economic policy. It is, as Wendy Brown showed, a **rationality** that "remakes everything and everyone in the image of homo oeconomicus". Its most insidious effect is not in our wallets: it is in how we perceive ourselves and others.
@@ -60,6 +67,13 @@ Neoliberalism presents itself as a fatality. Anthropology says otherwise. Three 
 
 **The Mosuo of China (the "Na").** On the shores of Lugu Lake, a matrilineal society lives without marriage: "walking marriages" (*zouhun*). Women freely choose their lovers, without contract, without obligation, without status or money entering the picture. Men do not "court" with their resources; women expect no economic commitment. Why does it work? Because **economic survival does not run through the couple**: the household is matrilineal, headed by the grandmother, and children are raised by the maternal family. The love relationship is free precisely because it is not an economic transaction.
 
+> **Go deeper: the Mosuo, neither matriarchy nor paradise**
+>
+> Beware of idealizing the Mosuo, and of freezing them in time. The literature shows they are often **romanticized** - as an exotic "matriarchy" - by tourism and sometimes by research, when their society is complex and **changing**. Since the 1990s, tourism at Lugu Lake has transformed the local economy and eroded the traditional visiting system; marriage and inheritance practices shift on contact with the market and the state. The counter-example keeps its force: a society where survival **does not run through the couple** makes the relationship freer. But it is not an untouched model - it is a living society, with its own tensions.
+>
+> - *From Nu Guo to Nu'er Guo: Negotiating Desire in the Land of the Mosuo*, Modern China, 2005.
+> - *Economic Impacts of Tourism and Erosion of the Visiting System Among the Mosuo of Lugu Lake*, The Asia Pacific Journal of Anthropology, 2010.
+
 **Gift economies.** Marcel Mauss showed in 1925: in many societies, exchange is not a market, it is a **cycle of gifts and counter-gifts** that weaves bonds. Graeber draws the lesson: "human economies" exist to **reorganize relations between people**, not to allocate commodities. Where we say "what do you bring to the table?", other societies ask "what do we owe one another?".
 
 **The Nordic model.** The most "decommodified" societies (where health, education, housing do not depend on the market) are also those where the couple is least an economic necessity. When you can live with dignity without clinging to a partner for survival, you choose the other for who they are, not for what they "bring". This is Gosta Esping-Andersen's political lesson on "decommodification": the more we take life out of the market, the freer love becomes.
@@ -83,6 +97,11 @@ A materialist program answers, point by point:
 The stakes are not to "love better" individually. It is to understand that the way we love is **determined by the way we produce and exchange**. As long as survival runs through the market, the market will colonize our hearts. To decommodify it is to set love free.
 
 👉 To go further on one concrete way of resisting this market, read our note on [ethical non-monogamy](/blog/non-monogamie-ethique-polyamour-anarchie-relationnelle).
+
+> **Further reading**
+>
+> - [NFW glossary: basic income](/glossaire#ubi), [universal basic services](/glossaire#universal-basic-services) and [commons](/glossaire#commons).
+> - [Nebula Forge: friendship, the most democratic relationship](/blog/amitie-relation-democratique-neoliberalisme) and [ethical non-monogamy](/blog/non-monogamie-ethique-polyamour-anarchie-relationnelle).
 
 ## Explore in the simulator
 

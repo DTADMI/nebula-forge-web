@@ -29,6 +29,13 @@ Cette question n'a rien d'anodin. Elle est le symptôme exact de ce que la socio
 
 Vous avez déjà dû « vendre » vos qualités en trois phrases, comme un pitch de start-up, avant d'avoir droit à un premier café ? Bienvenue dans le capitalisme émotionnel.
 
+> **Approfondir : le capitalisme émotionnel d'Illouz**
+>
+> Eva Illouz (*Cold Intimacies*, 2007) renverse une idée reçue : le capitalisme n'a pas créé un monde **sans** émotions, il a créé une culture intensément **émotionnelle** - dans l'entreprise, la famille et le couple. Sa thèse : la rationalité économique et l'affect ne s'opposent pas, ils se **mêlent**. Le langage thérapeutique (« communiquer », « s'épanouir ») sert désormais à gérer des relations devenues des espaces d'échange. Le résultat est un paradoxe : plus de liberté formelle, et plus d'incertitude. Ce n'est pas l'amour qui est devenu froid, c'est la **structure** qui le rend calculable.
+>
+> - Eva Illouz, *Cold Intimacies: The Making of Emotional Capitalism*, Polity, 2007.
+> - Eva Illouz, *Why Love Hurts*, 2012.
+
 ## Le marché s'installe dans la chambre à coucher
 
 Le néolibéralisme n'est pas qu'une politique économique. C'est, comme l'a montré Wendy Brown, une **rationalité** qui « refaçonne tout et tout le monde à l'image de l'homo oeconomicus ». Son effet le plus insidieux n'est pas dans nos portefeuilles : il est dans la manière dont nous nous percevons nous-mêmes et les autres.
@@ -85,6 +92,13 @@ Le néolibéralisme se présente comme une fatalité. L'anthropologie dit le con
 
 **Les Mosuo de Chine (les « Na »).** Aux abords du lac Lugu, une société matrilinéaire vit sans mariage : les « mariages ambulants » (*zouhun*). Les femmes choisissent librement leurs amant·es, sans contrat, sans obligation, sans que le statut ou l'argent n'entre en jeu. Les hommes ne « courtisent » pas avec leurs ressources ; les femmes n'attendent pas d'engagement économique. Pourquoi ça marche ? Parce que la **survie économique ne passe pas par le couple** : la maison est matrilinéaire, dirigée par la grand-mère, et les enfants sont élevés par la famille maternelle. La relation amoureuse est libre précisément parce qu'elle n'est pas une transaction économique.
 
+> **Approfondir : les Mosuo, ni matriarcat ni paradis**
+>
+> Attention à ne pas idéaliser les Mosuo, et à ne pas les figer. La littérature montre qu'ils sont souvent **romancés** - comme « matriarcat » exotique - par le tourisme et parfois par la recherche, alors que leur société est complexe et **en évolution**. Depuis les années 1990, le tourisme au lac Lugu a transformé l'économie locale et érodé le système de visites traditionnel ; les pratiques de mariage et d'héritage se transforment au contact du marché et de l'État. Le contre-exemple garde sa force : une société où la survie **ne passe pas par le couple** rend la relation plus libre. Mais il n'est pas un modèle intouché - c'est une société vivante, avec ses tensions.
+>
+> - *From Nü Guo to Nü'er Guo: Negotiating Desire in the Land of the Mosuo*, Modern China, 2005.
+> - *Economic Impacts of Tourism and Erosion of the Visiting System Among the Mosuo of Lugu Lake*, The Asia Pacific Journal of Anthropology, 2010.
+
 **Les économies du don.** Marcel Mauss l'a montré en 1925 : dans beaucoup de sociétés, l'échange n'est pas un marché, c'est un **cycle de dons et de contre-dons** qui tisse des liens. Graeber en tire la leçon : les « économies humaines » existent pour **réorganiser les relations entre personnes**, pas pour allouer des marchandises. Là où nous disons « qu'est-ce que tu ramènes à la table ? », d'autres sociétés demandent « qu'est-ce que nous nous devons l'un·e à l'autre ? ».
 
 **Le modèle nordique.** Les sociétés les plus « dé-marchandisées » (où la santé, l'éducation, le logement ne dépendent pas du marché) sont aussi celles où le couple est le moins une nécessité économique. Quand on peut vivre dignement sans s'accrocher à un·e partenaire pour sa survie, on choisit l'autre pour ce qu'iel est, pas pour ce qu'iel « apporte ». C'est la leçon politique de Gøsta Esping-Andersen sur la « dé-marchandisation » : plus on sort la vie du marché, plus l'amour redevient libre.
@@ -108,6 +122,11 @@ Un programme matérialiste répond, là encore, point par point :
 L'enjeu n'est pas de « mieux aimer » individuellement. C'est de comprendre que la manière dont nous aimons est **déterminée par la manière dont nous produisons et échangeons**. Tant que la survie passera par le marché, le marché colonisera nos cœurs. Le dé-marchandiser, c'est libérer l'amour.
 
 👉 Pour aller plus loin sur une façon concrète de résister à ce marché, lisez notre note sur [la non-monogamie éthique](/blog/non-monogamie-ethique-polyamour-anarchie-relationnelle).
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : revenu de base](/glossaire#ubi), [services publics universels](/glossaire#universal-basic-services) et [communs](/glossaire#commons).
+> - [Nebula Forge : l'amitié, la plus démocratique des relations](/blog/amitie-relation-democratique-neoliberalisme) et [la non-monogamie éthique](/blog/non-monogamie-ethique-polyamour-anarchie-relationnelle).
 
 ## Explorez dans le simulateur
 
