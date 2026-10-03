@@ -14,6 +14,22 @@ test.describe("blog reading architecture", () => {
     expect(await partyList).toBe("disc");
   });
 
+  test("typing in the blog search never scrolls the filter bar out of view or steals focus", async ({ page }) => {
+    await page.goto("/blog");
+    const search = page.locator("#blog-search");
+    await search.click();
+    await search.pressSequentially("eco");
+
+    // Regression: a scroll effect used to run on every keystroke and steal
+    // focus from the input, hiding the filter controls above the viewport.
+    await expect(search).toBeFocused();
+    const visible = await search.evaluate((el) => {
+      const rect = el.getBoundingClientRect();
+      return rect.top >= 0 && rect.bottom <= window.innerHeight;
+    });
+    expect(visible).toBe(true);
+  });
+
   test("stacks note tables as labelled cards at 320px (no horizontal scroll)", async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 568 });
     await page.goto(comparisonUrl);

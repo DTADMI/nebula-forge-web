@@ -64,6 +64,16 @@ export function BlogListClient({ posts }: { posts: BlogListPost[] }) {
 
   const listRef = useRef<HTMLDivElement>(null);
   const isFirstRender = useRef(true);
+  const paginationRef = useRef(false);
+
+  // Defilement vers la liste UNIQUEMENT lors d'un changement de page : les
+  // controles de pagination sont en bas de page, on ramene le lecteur au debut
+  // de la liste. Jamais sur la recherche (chaque frappe volait le focus et
+  // faisait sortir la barre de filtres du viewport).
+  const goToPage = (next: number) => {
+    paginationRef.current = true;
+    setPage(next);
+  };
 
   const filteredPosts = useMemo(() => {
     const tab = CATEGORY_TABS.find((entry) => entry.key === activeTab);
@@ -134,20 +144,23 @@ export function BlogListClient({ posts }: { posts: BlogListPost[] }) {
     window.history.replaceState(null, "", `${window.location.pathname}${qs ? `?${qs}` : ""}`);
   }, [query, activeTab, sort, pageSize, safePage]);
 
-  // On page/tab/page-size/query/sort change, return focus + scroll to the top of
-  // the list (nav controls live at the bottom; otherwise the user lands
-  // mid/bottom of the new page).
+  // On page change, return focus + scroll to the top of the list (nav controls
+  // live at the bottom). Only pagination triggers this: typing in the search
+  // field, or changing tab/sort/page-size, must never move the viewport or
+  // steal focus from the control the reader is using.
   useEffect(() => {
     if (isFirstRender.current) {
       isFirstRender.current = false;
       return;
     }
+    if (!paginationRef.current) return;
+    paginationRef.current = false;
     const el = listRef.current;
     if (el) {
       el.scrollIntoView({ behavior: "smooth", block: "start" });
       el.focus({ preventScroll: true });
     }
-  }, [safePage, activeTab, pageSize, query, sort]);
+  }, [safePage]);
 
   return (
     <div className="container mx-auto max-w-4xl px-4 py-12 md:py-16">
@@ -315,7 +328,7 @@ export function BlogListClient({ posts }: { posts: BlogListPost[] }) {
           {filteredPosts.length > pageSize && (
             <nav className="flex items-center justify-between gap-3" aria-label={t("blog.pagination")}>
               <button
-                onClick={() => setPage((p) => Math.max(1, p - 1))}
+                onClick={() => goToPage(Math.max(1, safePage - 1))}
                 disabled={safePage <= 1}
                 className="inline-flex items-center gap-1.5 rounded-lg border border-border px-3 py-2 text-sm font-medium transition-colors hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 disabled:opacity-40 disabled:pointer-events-none"
               >
@@ -326,7 +339,7 @@ export function BlogListClient({ posts }: { posts: BlogListPost[] }) {
                 {t("blog.pageOf", { page: safePage, total: totalPages })}
               </span>
               <button
-                onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
+                onClick={() => goToPage(Math.min(totalPages, safePage + 1))}
                 disabled={safePage >= totalPages}
                 className="inline-flex items-center gap-1.5 rounded-lg border border-border px-3 py-2 text-sm font-medium transition-colors hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 disabled:opacity-40 disabled:pointer-events-none"
               >
