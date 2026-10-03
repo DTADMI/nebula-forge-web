@@ -18,6 +18,8 @@ status: published
 slug: elections-quebec-2026-climat-premieres-nations
 ---
 
+Le 5 octobre 2026, un bureau de vote ouvre quelque part au Québec. Dans un village, un aîné regarde l'urne sans s'en approcher : pour sa nation, voter ici serait reconnaître une autorité sur une terre jamais cédée. À quelques kilomètres, un autre électeur glisse son bulletin sans y penser, comme on règle une facture. Les deux décisions ne pèsent pas le même poids - et pourtant, ce jour-là, elles décideront du même siècle.
+
 Le 5 octobre 2026, le Québec vote. Les débats parleront de taxes, d'hôpitaux et de logements. Mais deux dossiers décideront du siècle, et ils occupent presque tout le silence de la campagne : **la crise climatique** et les droits des **11 nations autochtones**.
 
 Cette note ne prétend pas à la neutralité. Elle est écologiste, anticoloniale et assumée. Mais chaque chiffre est sourcé, daté, et vérifiable - et nous dirons aussi ce qui dérange nos propres préférences.
@@ -37,6 +39,12 @@ Autrement dit : on prépare le Québec à subir le climat qu'on refuse de freine
 Du côté autochtone, un chiffre dit tout. De 2007 à 2022, la participation électorale moyenne dans les communautés autochtones étudiées a été de **18,94 %, contre 67,88 % dans l'ensemble du Québec**. En 2022 : **14,66 % contre 66,15 %**, un écart de 51,49 points. À Wendake, elle atteint 59,85 %; à Akwesasne, **0 %**; à Kahnawake, **0,86 %** (Élections Québec, analyse DGE-6414).
 
 Ce n'est pas de l'apathie. Pour plusieurs nations, voter à une élection québécoise revient à reconnaître une autorité contestée sur des territoires non cédés. Pour d'autres, les obstacles sont concrets : bureaux éloignés, information mal adaptée, barrières linguistiques, méfiance envers des institutions qui refusent de nommer **le racisme systémique** qui les traverse.
+
+> **Approfondir : lire correctement la participation autochtone**
+>
+> L'écart est spectaculaire, mais il se lit mal. Ce n'est **pas** une mesure de l'intérêt pour la politique : à Wendake, la participation atteint 59,85 %, alors qu'elle est de 0,86 % à Kahnawake et de 0 % à Akwesasne. Ces écarts ne traduisent pas de l'apathie, mais un rapport différencié à une **autorité contestée** sur des territoires non cédés, et des obstacles matériels (bureaux, langue, information). Interpréter ce chiffre comme un « désintérêt » serait une erreur d'analyse - et, en creux, un jugement colonial.
+>
+> - Élections Québec, *Vote autochtone au Québec : une participation faible et inégale* (analyse DGE-6414, 2026).
 
 ## Les cinq partis, sans détour
 
@@ -83,6 +91,20 @@ Un consentement libre, préalable et éclairé n'est pas une case à cocher. C'e
 **Ce qu'on nous dit** : le gouvernement « dialogue de nation à nation », consulte, écoute.
 
 **La réalité** : consulter n'est pas consentir. La réforme du régime forestier a été dénoncée par des représentants des Premières Nations pour son **manque de transparence et l'absence de consultation adéquate**. Le refus de reconnaître pleinement le **principe de Joyce** - cette obligation de soins exempts de discrimination, nommée d'après Joyce Echaquan, morte à l'hôpital de Joliette le 28 septembre 2020 - reste emblématique. Et le **traité Petapan**, négocié par trois communautés innues depuis **1979**, n'est toujours pas conclu.
+
+> **Approfondir : le principe de Joyce, ce qu'il oblige**
+>
+> Joyce Echaquan est morte à l'hôpital de Joliette le 28 septembre 2020, en direct sur les réseaux sociaux, injuriée par le personnel soignant. Le **principe de Joyce**, proposé par la nation atikamekw, exige pour tous les Autochtones un **accès équitable, sans discrimination**, à tous les services sociaux et de santé, et la reconnaissance de leurs savoirs. Le rapport d'enquête du coroner constate d'ailleurs que le plan québécois s'en rapproche sans le nommer ni l'adopter. La nuance politique compte : refuser de nommer le principe « dans toute sa portée », c'est reconnaître le problème en refusant de s'obliger.
+>
+> - Bureau du coroner du Québec, *Rapport d'enquête - Joyce Echaquan*, 2020-EP00275.
+> - Nation atikamekw, *Le Principe de Joyce*.
+
+> **Approfondir : consentement libre, préalable et éclairé**
+>
+> La Déclaration de l'ONU sur les droits des peuples autochtones (2007), appuyée sans réserve par le Canada en 2016, énonce le **consentement libre, préalable et éclairé (CLPE)** pour tout déplacement ou projet touchant les terres. La *Loi sur la Déclaration des Nations Unies sur les droits des peuples autochtones* (2021) oblige le gouvernement fédéral à aligner ses lois. Mais le Canada et le Québec distinguent encore « **consulter** » et « **consentir** » : l'obligation de consulter (l'honneur de la Couronne) n'est pas un veto. Toute la ligne de fracture est là - et c'est exactement ce que cette élection doit trancher.
+>
+> - Loi sur la Déclaration des Nations Unies sur les droits des peuples autochtones, L.C. 2021, ch. 14.
+> - Justice Canada, *About the Act*.
 
 ### Mythe 6 : « L'indépendance se fera avec les Autochtones »
 
@@ -133,5 +155,10 @@ Pour l'analyse complète des cinq plateformes au-delà du climat, lire [notre no
 > On ne sauve pas le climat en attendant le profit, et on ne décolonise pas en consultant des comités. On le fait en partageant le pouvoir - sur la production comme sur le territoire.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : revitalisation des langues autochtones](/glossaire#indigenous-language-revitalization), [réforme agraire](/glossaire#land-reform) et [redevance sur les ressources](/glossaire#resource-royalty).
+> - [Nebula Forge : les programmes provinciaux de 2026](/blog/elections-provinciales-2026-programmes-partis-impacts) et [la nationalité](/blog/nationalite-citoyennete-naturalisation-frontieres).
 
 **Sources** : Élections Québec, *Vote autochtone au Québec : une participation faible et inégale* (analyse DGE-6414, 2026) · Radio-Canada, *Québec confirme revoir à la baisse son budget climatique* (juin 2026) · Radio-Canada, *Environnement : le bilan de la CAQ plombé par un « manque de cohérence et de vision »* · Radio-Canada / Nadir André, *Questions autochtones : le silence électoral* (3 septembre 2026) · APNQL, communiqué *Élections provinciales : l'APNQL invite les partis à bâtir ensemble un accès plus équitable aux services publics* (9 septembre 2026) · Radio-Canada, *Claims miniers : des Premières Nations exigent une implication accrue* (2026) · Radio-Canada, *Constitution et souveraineté : le non catégorique des chefs de l'APNQL* (2026) · La Presse, *Toutes les promesses des partis - Environnement* (10 septembre 2026) · La Presse, *Le PQ mise sur le transport durable et abordable* (12 août 2026) · La Presse, *Québec solidaire veut introduire la gratuité pour les jeunes* (12 septembre 2026) · La Presse, *Cadre financier du PLQ : des promesses de 11,9 milliards* (13 septembre 2026) · Parti conservateur du Québec, *Le PCQ veut enrichir le Québec grâce à son gaz naturel* (31 août 2026) · La Presse, *Livre bleu du Parti québécois : le chapitre manquant* (21 juin 2026) · Le Devoir, *Le PQ dépose un plan environnemental sans « mesures moralisatrices »* (2026).

@@ -1,3 +1,5 @@
+On October 5, 2026, a polling station opens somewhere in Quebec. In a village, an elder looks at the ballot box without approaching: for his nation, voting here would mean recognizing an authority over a land never ceded. A few kilometres away, another voter drops a ballot without thinking, as one pays a bill. The two decisions do not weigh the same - and yet, that day, they will decide the same century.
+
 On October 5, 2026, Quebec votes. The debates will talk about taxes, hospitals and housing. But two files will decide the century, and they fill almost all of the campaign's silence: **the climate crisis** and the rights of the **11 Indigenous nations**.
 
 This note does not claim neutrality. It is ecological, anti-colonial and unapologetic. But every figure is sourced, dated and verifiable - and we will also say what disturbs our own preferences.
@@ -17,6 +19,12 @@ In other words: we are preparing Quebec to endure the climate we refuse to slow 
 On the Indigenous side, one figure says it all. From 2007 to 2022, average voter turnout in the Indigenous communities studied was **18.94%, against 67.88% across Quebec**. In 2022: **14.66% against 66.15%**, a gap of 51.49 points. In Wendake it reaches 59.85%; in Akwesasne, **0%**; in Kahnawake, **0.86%** (Élections Québec, DGE-6414 analysis).
 
 This is not apathy. For several nations, voting in a Quebec election means recognizing an authority contested over unceded territories. For others, the barriers are concrete: distant polling stations, poorly adapted information, language barriers, distrust of institutions that refuse to name **the systemic racism** running through them.
+
+> **Go deeper: reading Indigenous participation correctly**
+>
+> The gap is spectacular, but it is easily misread. It is **not** a measure of interest in politics: in Wendake, turnout reaches 59.85%, while it is 0.86% in Kahnawake and 0% in Akwesasne. These gaps express not apathy but a differentiated relationship to a **contested authority** over unceded territories, plus material barriers (polling stations, language, information). Reading the figure as "disinterest" would be an analytical error - and, between the lines, a colonial judgement.
+>
+> - Elections Quebec, *Indigenous vote in Quebec: low and unequal participation* (DGE-6414 analysis, 2026).
 
 ## The five parties, without detour
 
@@ -63,6 +71,20 @@ Free, prior and informed consent is not a checkbox. It is the condition that sep
 **What we are told**: the government holds "nation-to-nation dialogue," consults, listens.
 
 **The reality**: consulting is not consenting. The forest regime reform was denounced by First Nations representatives for its **lack of transparency and absence of adequate consultation**. The refusal to fully recognize **Joyce's Principle** - the duty of care free from discrimination, named after Joyce Echaquan, who died at the Joliette hospital on September 28, 2020 - remains emblematic. And the **Petapan treaty**, negotiated by three Innu communities since **1979**, is still unconcluded.
+
+> **Go deeper: Joyce's Principle, what it obliges**
+>
+> Joyce Echaquan died at the Joliette hospital on September 28, 2020, live on social media, insulted by care staff. **Joyce's Principle**, proposed by the Atikamekw nation, demands for all Indigenous people **equitable access, free from discrimination**, to all social and health services, and recognition of their knowledge. The coroner's inquiry report notes that the Quebec plan comes close to it without naming or adopting it. The political nuance matters: refusing to name the principle "in its full scope" means recognizing the problem while refusing to be bound by it.
+>
+> - Quebec Coroner's Office, *Report of inquiry - Joyce Echaquan*, 2020-EP00275.
+> - Atikamekw Nation, *Joyce's Principle*.
+
+> **Go deeper: free, prior and informed consent**
+>
+> The UN Declaration on the Rights of Indigenous Peoples (2007), endorsed without qualification by Canada in 2016, sets out **free, prior and informed consent (FPIC)** for any displacement or project affecting lands. The *United Nations Declaration on the Rights of Indigenous Peoples Act* (2021) requires the federal government to align its laws. But Canada and Quebec still distinguish "**consulting**" from "**consenting**": the duty to consult (the honour of the Crown) is not a veto. The whole fault line is there - and that is exactly what this election must settle.
+>
+> - United Nations Declaration on the Rights of Indigenous Peoples Act, S.C. 2021, c. 14.
+> - Justice Canada, *About the Act*.
 
 ### Myth 6: "Independence will be built with Indigenous peoples"
 
@@ -113,5 +135,10 @@ For the full analysis of the five platforms beyond climate, read [our September 
 > You do not save the climate by waiting for profit, and you do not decolonize by consulting committees. You do it by sharing power - over production and over territory.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: Indigenous language revitalization](/glossaire#indigenous-language-revitalization), [land reform](/glossaire#land-reform) and [resource royalty](/glossaire#resource-royalty).
+> - [Nebula Forge: the 2026 provincial platforms](/blog/elections-provinciales-2026-programmes-partis-impacts) and [nationality](/blog/nationalite-citoyennete-naturalisation-frontieres).
 
 **Sources**: Élections Québec, *Vote autochtone au Québec : une participation faible et inégale* (DGE-6414 analysis, 2026) · Radio-Canada, *Québec confirme revoir à la baisse son budget climatique* (June 2026) · Radio-Canada, *Environnement : le bilan de la CAQ plombé par un "manque de cohérence et de vision"* · Radio-Canada / Nadir André, *Questions autochtones : le silence électoral* (September 3, 2026) · APNQL, press release *Élections provinciales : l'APNQL invite les partis à bâtir ensemble un accès plus équitable aux services publics* (September 9, 2026) · Radio-Canada, *Claims miniers : des Premières Nations exigent une implication accrue* (2026) · Radio-Canada, *Constitution et souveraineté : le non catégorique des chefs de l'APNQL* (2026) · La Presse, *Toutes les promesses des partis - Environnement* (September 10, 2026) · La Presse, *Le PQ mise sur le transport durable et abordable* (August 12, 2026) · La Presse, *Québec solidaire veut introduire la gratuité pour les jeunes* (September 12, 2026) · La Presse, *Cadre financier du PLQ : des promesses de 11,9 milliards* (September 13, 2026) · Parti conservateur du Québec, *Le PCQ veut enrichir le Québec grâce à son gaz naturel* (August 31, 2026) · La Presse, *Livre bleu du Parti québécois : le chapitre manquant* (June 21, 2026) · Le Devoir, *Le PQ dépose un plan environnemental sans "mesures moralisatrices"* (2026).
