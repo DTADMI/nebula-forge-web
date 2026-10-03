@@ -15,31 +15,52 @@ status: published
 slug: chiffrage-programme-financement-montreal
 ---
 
-À chaque mesure de [notre programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal), on répond : « on n'a pas les moyens ». Cette note répond, chiffres à l'appui. Elle est le **chiffrage** du programme - et la preuve que l'argent existe. Les chiffres sont approximatifs (ordre de grandeur), tirés de notre simulateur et des sources publiques.
+La scène est toujours la même. Un conseil municipal, une commission parlementaire, un plateau de télévision. Quelqu'un propose une chose simple : rendre le transport en commun gratuit, construire du logement social, nourrir les enfants à l'école. La mesure coûte à peu près ce que coûtent deux ou trois autoroutes. Et pourtant, avant même la fin de la phrase, le refrain arrive, automatique, les sourcils graves : « **On n'a pas les moyens.** »
 
-## Les coûts
+Personne ne demande jamais « les moyens de quoi ? ». On ne vérifie pas les chiffres. Le phrase suffit à fermer le débat. C'est exactement à cela qu'elle sert. Alors, faisons l'exercice qu'on refuse de faire : mettre les coûts d'un côté, l'argent de l'autre, et regarder où il se trouve vraiment.
+
+> **Approfondir : la réponse en une phrase courte**
+>
+> « On n'a pas les moyens » ne signifie pas « il n'y a pas d'argent ». Cela signifie « il est déjà pris ». Et il est pris par des gens qui, eux, n'ont aucun mal à le trouver : les 169 400 familles canadiennes du top 1 % détiennent à elles seules **24 % du patrimoine net** du pays, soit chacune au moins 7,4 M$ (DPB, données 2023). Le débat ne porte donc pas sur l'existence de la richesse, mais sur sa **répartition** - et sur notre capacité collective à la reprendre.
+>
+> - Bureau du directeur parlementaire du budget, *Estimating the top tail of the family wealth distribution in Canada*, mise à jour 2025.
+
+## Les coûts : ce que le programme demande
+
+À chaque mesure de [notre programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal), il y a un coût. Il faut le dire clairement, sans esquiver.
 
 | Mesure | Ordre de grandeur |
-|---|---|
-| Salaire à vie (CSGU), ~500 $/mois pour tou·te·s les adultes du Québec | **~42 G$/an** (~32 % du budget du Québec) |
-| Logement social massif + rénovation thermique | ~15-20 G$/an sur 10 ans |
-| Transports en commun gratuits + développement | ~5-8 G$/an |
-| Santé et soin (embauche massive, crèches, aînés) | ~10-15 G$/an |
+| --- | --- |
+| Salaire à vie (CSGU), ~500 $/mois pour tous les adultes du Québec | **~42 G$/an** (environ le quart du budget du Québec) |
+| Logement social massif et rénovation thermique | ~15-20 G$/an sur 10 ans |
+| Transport en commun gratuit et développement | ~5-8 G$/an |
+| Santé, soins, crèches, aînés | ~10-15 G$/an |
 | Éducation, justice réparatrice, démocratie | ~5 G$/an |
 
-Total : **~80-90 G$/an** - l'équivalent d'une fraction des richesses captées par le haut.
+Total : **de l'ordre de 80-90 G$/an**. Ce sont des ordres de grandeur, volontairement arrondis : l'objectif n'est pas de fausser la comptabilité, mais de rendre l'échelle comparable. Car 80 G$, c'est beaucoup - et c'est **moins** que ce qui s'évapore déjà du système.
 
-## Les sources de financement
+> **Approfondir : comment on vérifie un tel chiffre**
+>
+> Un chiffrage sérieux ne se contente pas d'un total. Il faut trois choses : (1) une **base de calcul explicite** (par exemple, 500 $/mois × 12 × nombre d'adultes du Québec, soit environ 42 G$); (2) des **hypothèses de comportement** (combien de gens prendront le programme, comment l'économie réagit); (3) des **sources publiques** (Statistique Canada, DPB, Revenu Québec). Ce chiffrage-ci donne des ordres de grandeur à partir du simulateur et de données publiques ; il n'a pas la prétention d'un budget officiel. Mais il suffit à démontrer la chose essentielle : le programme n'est pas irréaliste parce que « l'argent n'existe pas ». Il est tout simplement financé par des choix de répartition, pas par de la magie.
 
-**1. L'impôt sur la fortune (IRP).** Le top 1 % détient **24 % de la richesse** au Canada. Un impôt de **1 %/an sur la fortune au-delà de 2 M$** (modèle scandinave) rapporte des dizaines de milliards, et réduit les inégalités en même temps qu'il finance le programme. (Voir [le simulateur](/blog/simulateur-redistribution-quebec-canada-2026).)
+## Les sources : où l'argent se trouve réellement
 
-**2. La fin de l'évasion fiscale.** Les paradis fiscaux coûtent au Canada des **dizaines de milliards** par an en impôts non perçus. Les fermer, c'est récupérer l'argent déjà dû.
+**1. L'impôt sur la fortune.** Le top 1 % détient **24 % de la richesse** au Canada (DPB, 2023). Un impôt annuel de **1 % sur la fortune nette au-delà de 10 M$** rapporterait plusieurs milliards par an selon les chiffrages du DPB - et réduirait les inégalités en même temps. Le seuil compte : ce n'est pas le patrimoine d'une famille ordinaire qu'on viserait, mais la richesse extrême.
 
-**3. La taxe sur les transactions financières.** Une taxe Tobin, même minime (0,1 %), sur les millions de transactions spéculatives quotidiennes, rapporte des milliards - en taxant la spéculation, pas le travail.
+**2. Le trou fiscal.** Selon le rapport de l'Agence du revenu du Canada sur l'écart fiscal, l'écart fiscal brut représentait **59,5 G$** (16 % des recettes fédérales) pour l'année d'imposition 2022, et **34,7 G$** après les efforts de perception. Le DPB estime par ailleurs que les entreprises canadiennes pourraient avoir évité **25 G$ ou plus** en impôts en 2018. Fermer les paradis fiscaux, c'est récupérer de l'argent **déjà dû**.
 
-**4. La réaffectation des budgets.** Le Canada dépense **~15 G$/an** dans le système pénal (et des milliards de plus dans l'armée). La justice réparatrice, les alternatives à la prison et la réduction du budget militaire libèrent des fonds massifs. (Voir [la justice réparatrice](/blog/justice-reparatrice-prisons-alternatives-couts-prevention) et [l'impérialisme](/blog/imperialisme-guerre-pillage-domination).)
+**3. La taxe sur les transactions financières.** Une petite taxe sur les transactions, du type de celle que proposait James Tobin, rapporterait des milliards, sans taxer le travail productif mais la **spéculation**.
 
-**5. La nationalisation des profits privatisés.** L'eau, l'énergie, les transports, le logement : sortis du marché, ils cessent de verser des dividendes aux actionnaires et financent le commun.
+**4. La réaffectation des budgets.** Le Canada dépense des milliards dans le système pénal et dans l'armée. La justice réparatrice, les alternatives à la prison et la réduction des dépenses militaires libèrent des sommes considérables (voir [notre note](/blog/justice-reparatrice-prisons-alternatives-couts-prevention)).
+
+**5. La sortie du marché de ce qui est privatisé.** Eau, énergie, transport, logement : sortis du marché, ils cessent de verser des dividendes à des actionnaires et financent le commun.
+
+> **Approfondir : le trou fiscal, chiffré sans exagérer**
+>
+> Attention à ne pas confondre **évasion** (illégal), **évitement** (légal mais agressif) et **erreur**. Le rapport de l'ARC décompose l'écart fiscal : une part correspond à la fraude et à l'évasion, une autre à l'évitement, une autre à la non-conformité ordinaire. Sur 59,5 G$ bruts, l'ARC récupère une partie par ses activités de perception, ce qui donne 34,7 G$ nets. Et le chiffre de 25 G$ du DPB sur les entreprises est une **estimation**, construite sur un scénario (10 % des transferts vers les paradis fiscaux serviraient à éviter l'impôt). Ces montants sont donc des ordres de grandeur, pas des recettes garanties - mais même la moitié suffirait à financer une part énorme du programme.
+>
+> - Agence du revenu du Canada, *Rapport sur l'écart fiscal fédéral* (années d'imposition 2014-2022).
+> - DPB, *Preliminary Findings on International Taxation*.
 
 ## Ce qu'on nous dit / La réalité
 
@@ -47,29 +68,34 @@ Total : **~80-90 G$/an** - l'équivalent d'une fraction des richesses captées p
 
 **Ce qu'on nous dit** : le programme est irréaliste, trop cher.
 
-**La réalité** : l'argent **existe** - il est dans les 24 % du top 1 %, dans les paradis fiscaux, dans les budgets militaire et carcéral. « On n'a pas les moyens » veut dire : « on préfère le laisser aux riches et aux banques ». (Voir [la finance](/blog/finance-dette-monnaie-systeme-financier).)
+**La réalité** : l'argent **existe** - dans les 24 % détenus par le top 1 %, dans les 34,7 G$ d'écart fiscal net, dans les budgets militaire et carcéral. « On n'a pas les moyens » veut dire : « on préfère le laisser là où il est ». C'est un choix, pas une contrainte.
 
 ### Mythe 2 : « Taxer les riches les fera fuir »
 
 **Ce qu'on nous dit** : l'impôt sur la fortune provoque l'exode des capitaux.
 
-**La réalité** : les études sur les impôts sur la fortune réels (Scandinavie, France) montrent que l'exode est **surestimé**, et que le contrôle des capitaux + la transparence le limitent. Et la « fuite » n'est pas une fatalité : c'est un choix politique (on peut l'interdire). (Voir [notre note sur les communs](/blog/enclosure-communs-vol-revente-legislation).)
+**La réalité** : les chiffrages du DPB intègrent déjà une **réaction comportementale** (une fraction de la richesse échappe à l'assiette), et le résultat reste positif. L'exode est réel mais **surestimé**, et il se limite par la transparence, la coordination internationale et le contrôle des capitaux. La « fuite » n'est pas une loi de la nature : c'est un choix politique - et on peut le contrarier.
 
-### Mythe 3 : « Le programme va ruiner l'économie »
+### Mythe 3 : « Redistribuer ruine l'économie »
 
 **Ce qu'on nous dit** : redistribuer tue la croissance.
 
-**La réalité** : la redistribution **stimule** la demande (les pauvres dépensent, les riches thésaurisent). Les pays les plus égalitaires (nordiques) sont aussi parmi les plus prospères. La « ruine » n'est pas dans la redistribution : elle est dans la concentration. (Voir [les inégalités](/blog/simulateur-redistribution-quebec-canada-2026).)
+**La réalité** : la redistribution **stimule** la demande (les bas revenus dépensent, les très riches thésaurisent). Les pays les plus égalitaires comptent parmi les plus prospères. La ruine n'est pas dans la redistribution : elle est dans la concentration.
 
 ## Le point : la question n'est pas le coût, c'est la répartition
 
-Il n'y a pas de « manque d'argent ». Il y a une **capture** : des milliards détournés vers les riches, les banques, les guerres et les prisons. Le chiffrage du programme n'est pas une liste de dépenses : c'est une **liste de réappropriations**. Chaque milliard repris au capital est un milliard rendu aux gens.
+Il n'y a pas de « manque d'argent ». Il y a une **capture**. Le chiffrage du programme n'est donc pas une liste de dépenses : c'est une **liste de réappropriations**. Chaque milliard repris est un milliard rendu.
 
-C'est la leçon de tout ce blog : **la pauvreté n'est pas une fatalité, c'est un vol.** Le chiffrage le prouve - chiffres à l'appui.
+C'est la leçon de tout ce blog : **la pauvreté n'est pas une fatalité, c'est un vol.** Reprenons la scène du conseil municipal. Quand on répond « on n'a pas les moyens » à une mesure de 50 millions, on ne dit pas que cet argent n'existe pas - on dit qu'il est allé ailleurs, et qu'il rapporte davantage là où il est. La question n'est donc jamais « combien ça coûte ». La question est : **à qui profite le silence ?**
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : impôt sur la fortune](/glossaire#wealth-tax), [paradis fiscal](/glossaire#tax-haven), [fuite des capitaux](/glossaire#capital-flight) et [offshore](/glossaire#offshore).
+> - [Nebula Forge : la justice réparatrice, prévention contre répression](/blog/justice-reparatrice-prisons-alternatives-couts-prevention).
 
 ## Explorez dans le simulateur
 
-Notre simulateur modélise précisément ces leviers : impôt sur la fortune (IRP), salaire à vie (CSGU), nationalisations, taxe sur les transactions. Ajustez-les et voyez le budget s'équilibrer - et la pauvreté reculer.
+Notre simulateur modélise précisément ces leviers : impôt sur la fortune, salaire à vie, nationalisations, taxe sur les transactions. Ajustez-les et voyez le budget s'équilibrer - et la pauvreté reculer.
 
 👉 **[Accéder au simulateur](/simulator)**
 
@@ -77,4 +103,11 @@ Notre simulateur modélise précisément ces leviers : impôt sur la fortune (IR
 
 ---
 
-**Sources** : ce chiffrage s'appuie sur notre simulateur (données Statistique Canada, PBO, Revenu Québec) · Piketty, *Le Capital au XXIe siècle* (2013) · Saez & Zucman, *Le Triomphe de l'injustice* (2019) · *Coût du système pénal* (~15 G$/an) · *Évasion fiscale au Canada* (PBO) · Tobin, *taxe sur les transactions* (1972).
+**Sources** :
+
+- Bureau du directeur parlementaire du budget, *Estimating the top tail of the family wealth distribution in Canada*, mise à jour 2025 (top 1 % : 24 % du patrimoine, 169 400 familles, seuil de 7,4 M$).
+- DPB, *Implementing annual wealth tax - Cost Estimate* (impôt annuel de 1 % au-delà de 10 M$).
+- Agence du revenu du Canada, *Rapport sur l'écart fiscal fédéral*, années d'imposition 2014-2022 (écart brut 59,5 G$, net 34,7 G$).
+- DPB, *Preliminary Findings on International Taxation* (entreprises : 25 G$ ou plus en 2018).
+- DPB, *Financial Transaction Tax - Cost Estimate* ; James Tobin, taxe sur les transactions (1972).
+- Thomas Piketty, *Le Capital au XXIe siècle*, 2013 ; Saez & Zucman, *Le Triomphe de l'injustice*, 2019.
