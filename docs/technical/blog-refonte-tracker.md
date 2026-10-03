@@ -60,7 +60,7 @@
 | 3 | `art-culture-imagination-lutte` | analytique | complet | ✔ |
 | 3 | `art-transgressif-recuperation-extreme-droite` | analytique | complet | ✔ |
 | 3 | `autonomie-alimentaire-souverainete-agriculture` | analytique | complet | ✔ |
-| 3 | `banque-publique-logement-social-financement` | chaleureux | complet |  |
+| 3 | `banque-publique-logement-social-financement` | chaleureux | complet | ✔ |
 | 3 | `bataille-non-votants-gauche-campagne-terrain` | narratif | complet |  |
 | 3 | `business-bien-etre-developpement-personnel-gourous` | satirique | complet |  |
 | 3 | `capitalisme-sante-systeme-medical` | analytique | complet |  |

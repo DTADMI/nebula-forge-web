@@ -40,13 +40,33 @@ C'est le modèle de référence, et il est d'une simplicité géniale :
 
 Le génie du système : **ce n'est pas l'impôt qui finance le logement social - c'est l'épargne des gens, qui revient aux gens.** Un circuit fermé, vertueux, où l'argent du peuple finance le logement du peuple. Et l'épargnant·e, lui, a un placement sûr.
 
+> **Approfondir : le Livret A, ce que la CDC en fait vraiment**
+>
+> Le mécanisme est précis. Les encours du Livret A (et des autres épargnes réglementées) sont centralisés dans le **Fonds d'épargne** de la Caisse des Dépôts, qui les transforme en prêts à long et **très long terme - jusqu'à 80 ans**. Ces prêts financent des programmes « d'intérêt général » désignés par l'État : au premier chef le **logement social**, mais aussi la politique de la ville, la transition écologique et l'investissement public local. Nuance utile : le Livret A ne finance donc pas *uniquement* le logement social, et son taux est **fixé par l'État**, ce qui relie le dispositif à la décision politique. Le point de fond reste : ce n'est pas l'impôt qui crée la ressource, c'est l'épargne populaire, garantie et **fléchée** vers le long terme.
+>
+> - Caisse des Dépôts, *Rapport du fonds d'épargne*, 2025 (prêts jusqu'à 80 ans).
+> - Housing Europe, *Optimal Use of Private Finance for Social and Affordable Housing* (France, 83 % détiennent un Livret A).
+
 On connaît ce personnage : George Bailey, dans *La vie est belle* (*It's a Wonderful Life*), prête l'épargne de ses voisins pour construire leurs maisons, pendant que M. Potter rachète tout pour louer au prix fort. Le Livret A, c'est George Bailey en institution publique - sauf qu'il n'a pas besoin d'un ange pour survivre.
 
 ## D'autres modèles, à travers le monde
 
 **Vienne (Autriche).** La capitale autrichienne construit du logement social depuis **1923** - le fameux *Gemeindebau*. Deux piliers : le logement **municipal** (propriété de la ville) et les **associations d'habitation à but lucratif limité** (fortement régulées, subventionnées, obligées de servir l'intérêt commun). Et surtout, un outil décisif : le **Wohnfonds Wien**, une **banque foncière publique** qui achète des terrains, les contrôle, et les sort de la spéculation - pour que la ville garde la main sur son sol. Résultat : plus de la moitié des Viennois·e·s vivent dans un logement social ou abordable, et Vienne est régulièrement classée parmi les villes les plus « vivables » du monde.
 
+> **Approfondir : Vienne, le logement social comme politique de long terme**
+>
+> Le modèle viennois ne date pas d'hier : les **Gemeindebauten** (logements municipaux) ont commencé à être construits en **1923**, et logent aujourd'hui environ **500 000 personnes**, soit près d'un quart de la ville. Le **wohnfonds_wien**, créé en 1984 sous le nom de WBSF, est l'outil foncier : il **achète et contrôle les terrains**, et finance la construction à travers un mix de prêts provinciaux (jusqu'à 40 % du coût, sur 20 ans), de contributions des locataires et de subventions. La nuance à garder : ce modèle n'est ni gratuit ni intemporel - il repose sur de l'investissement public massif et sur un **choix politique** maintenu depuis un siècle, régulièrement contesté par la droite. C'est précisément pour cela qu'il compte : une politique de logement, c'est une décision reconduite, pas un miracle.
+>
+> - Wiener Wohnen, *Geschäftsbericht 2024*.
+> - wohnfonds_wien, *Tätigkeitsbericht 2024* et *Finanzierungsarten*.
+
 **La Bank of North Dakota (États-Unis).** La seule banque **publique** du pays, créée en 1919, plus de cent ans d'existence. Elle démontre, dans le pays le plus capitaliste du monde, qu'une banque publique peut financer le logement, les petites entreprises et les communautés - sans être une « utopie bureaucratique ».
+
+> **Approfondir : la Bank of North Dakota, une banque publique rentable**
+>
+> Créée en **1919** avec un capital de 2 M$, la BND est la **seule banque publique** des États-Unis. Les chiffres contredisent l'objection d'inefficacité : fin 2023, elle affichait **10,1 G$ d'actifs** et un profit record de **192,7 M$**, avec un rendement d'environ 18 %. Ses profits ne partent pas en dividendes : ils financent des programmes de prêt, la reprise après sinistre et des prêts aux petites entreprises, souvent **en participation** avec les banques communautaires locales. Elle n'est pas un contre-modèle parfait : elle opère sous supervision de la législature de l'État, avec un mandat étroit. Mais elle prouve une chose simple : une banque publique peut être **rentable et utile** quand sa mission est définie démocratiquement.
+>
+> - Bank of North Dakota, *About BND* et *2023 Annual Report*.
 
 **Singapour, la Finlande, le Danemark.** Même leçon partout : quand l'État (ou la collectivité) **finance** et **contrôle** le logement, le logement cesse d'être une marchandise et devient un droit.
 
@@ -95,6 +115,11 @@ Mais le pas est encore timide : ce qu'il faut, c'est une **vraie banque publique
 **5. L'articulation avec le reste.** La banque du logement n'est pas une fin : elle s'articule au **plafonnement des loyers**, au **logement social massif**, aux **fiducies foncières** et au **salaire à vie** - les leviers de notre [programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal).
 
 La leçon est simple : **le logement social ne se financera jamais par le marché, parce que le marché ne finance pas ce qui ne rapporte pas.** Il faut donc une banque qui ne cherche pas le profit, mais le **droit au logement**. C'est ce que la France, Vienne et le Québec (timidement) ont commencé à faire. Le généraliser, c'est rendre au peuple ce qui lui appartient : son épargne, et son toit.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : propriété publique](/glossaire#public-ownership), [logement social](/glossaire#social-housing) et [contrôle des loyers](/glossaire#rent-control).
+> - [Nebula Forge : les mythes du logement abordable](/blog/mythes-logement-abordable-montreal) et [le programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal).
 
 ## Explorez dans le simulateur
 
