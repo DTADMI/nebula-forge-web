@@ -6,6 +6,12 @@ At the start of *The Lion King* (1994), the sun rises over a savanna teeming wit
 
 Yet, writes Guillaume Blanc, this "Africa of vast wilderness free of human presence **does not exist**". Peoples have moved across, cultivated and raised livestock on these lands for centuries. The myth of the African Eden is not an innocent mistake: it is a **colonial invention**, built to justify control over territories and their resources. It directly extends [our note on settler colonialism](/blog/colonialisme-peuplement-terres-volees-land-back-decolonisation).
 
+> **Go deeper: where the African Eden myth comes from**
+>
+> Guillaume Blanc dates the invention to the late 19th century: convinced they had found in Africa the nature that had vanished from Europe, colonists created the continent's first nature parks, from the Congo to South Africa. Then, after the independences of the 1960s, former colonial administrators **retrained as international environmental experts**. The personnel changes, the vocabulary changes (sustainability, biodiversity), but the idea remains: Africa is an Eden to be saved **from Africans**. The myth is therefore not a mere cinema cliche: it is an **institutional genealogy**, a way of governing territories and peoples that outlives the Empire.
+>
+> - Guillaume Blanc, *The Invention of Green Colonialism*, 2020.
+
 ## Parks that are not empty, but emptied
 
 The story Blanc tells, based on the case of **Ethiopia**, is one of continuity. In the colonial era, a wild African nature is invented to create **hunting reserves** reserved for the colonists. Then, in the name of "conservation", these reserves become **national parks** - and the peasants who lived there are **expelled**.
@@ -21,6 +27,13 @@ Under the cover of "win-win solutions", market-driven conservation shifts the qu
 ## Conservation refugees
 
 The scale is massive. Journalist Mark Dowie speaks of **"conservation refugees"**: **millions** of people displaced wherever it has been decreed that humans must disappear from "wild" spaces. The phenomenon is not limited to Africa: it touches Asia and Latin America, and hits Indigenous peoples first.
+
+> **Go deeper: how many conservation refugees?**
+>
+> The figure is **hard to establish**, and that must be said. Estimates offered by the UN, the IUCN and several anthropologists range from **5 million to tens of millions** of displaced people. National cases give a sense of scale: India officially acknowledges **1.6 million** people displaced by protected areas; Chad counts around **600,000**; more than **100,000** Maasai have been displaced from northern Kenya and the Serengeti plains. These numbers are **orders of magnitude**, not censuses - which is itself revealing: few states count this category of refugees. The scale is enough: we are talking about **millions of people**, not isolated cases.
+>
+> - Mark Dowie, *Conservation Refugees: The Hundred-Year Conflict between Global Conservation and Native Peoples*, MIT Press, 2009.
+> - Orion Magazine, *Conservation Refugees* (UN/IUCN estimates).
 
 ## What they tell us / The reality
 
@@ -52,7 +65,19 @@ The scale is massive. Journalist Mark Dowie speaks of **"conservation refugees"*
 
 **4. Refuse green commodification.** Oppose carbon offsets and "nature" markets that turn living lands into financial assets.
 
+> **Go deeper: does community conservation work?**
+>
+> The honest answer is: **often, but not always**. A study of **128 community-based conservation projects** found that more than 80% had positive outcomes - for human well-being **or** the environment - but only **32%** succeeded on **both** at once. A systematic review of Indigenous lands documents often-positive conservation outcomes, while stressing that comparisons with state-managed protected areas are hard to make cleanly. The lesson is therefore not "community solves everything": it is that **communities' right to decide and to benefit** greatly improves the odds, whereas expulsion destroys them. As with Ostrom: commons are not a utopia, but they are not automatic either.
+>
+> - *Catalyzing success in community-based conservation*, Conservation Biology, 2023.
+> - *Governance and Conservation Effectiveness in Protected Areas and Indigenous and Local Community Lands*, Annual Review of Environment and Resources, 2023.
+
 The lesson is simple: **there is no nature without peoples.** Green colonialism invented an empty Eden the better to empty the land of its inhabitants. An emancipatory ecology, by contrast, begins by returning the land to those who make it live.
+
+> **Further reading**
+>
+> - [NFW glossary: commons](/glossaire#commons) and [land reform](/glossaire#land-reform).
+> - [Nebula Forge: settler colonialism](/blog/colonialisme-peuplement-terres-volees-land-back-decolonisation) and [the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
 
 ## Explore in the simulator
 

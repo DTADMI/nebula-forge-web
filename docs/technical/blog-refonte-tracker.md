@@ -38,7 +38,7 @@
 | 1 | `justice-reparatrice-prisons-alternatives-couts-prevention` | analytique | a travailler | ✔ |
 | 2 | `adultisme-enfantisme-oppression-enfants-droits` | analytique | partiel | ✔ |
 | 2 | `avant-capitalisme-archeologie-du-possible-economie-morale` | narratif | partiel | ✔ |
-| 2 | `colonialisme-vert-mythe-eden-africain` | refutatif | partiel |  |
+| 2 | `colonialisme-vert-mythe-eden-africain` | refutatif | partiel | ✔ |
 | 2 | `cynisme-intelligence-pose-dialogue` | refutatif | partiel | ✔ |
 | 2 | `droit-de-vote-suffrage-immigration-vote-naissance` | narratif | partiel |  |
 | 2 | `ecole-machine-neoliberalisme-formatage-enfance` | chaleureux | partiel |  |
