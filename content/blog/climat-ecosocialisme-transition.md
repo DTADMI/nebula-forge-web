@@ -44,7 +44,7 @@ Concrètement :
 - **Sortir des fossiles, planifié** : fermer les puits et les centrales selon un calendrier décidé démocratiquement, en reconvertissant les travailleur·euse·s (pas en les jetant).
 - **Énergie 100 % publique** : Hydro-Québec élargi, éolien et solaire publics, gratuité des transports décarbonés.
 - **Rénover massivement** les bâtiments (18 % des émissions), en créant des emplois publics.
-- **Dé-marchandiser la nature** : l'eau, la terre, la forêt comme **communs**, pas comme actifs (voir [notre note](/blog/enclosure-communs-vol-revente-legislation)).
+- **Dé-marchandiser la nature** : l'eau, la terre, la forêt comme **communs**, pas comme actifs (voir [notre note](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme)).
 
 ## Ce qu'on nous dit / La réalité
 

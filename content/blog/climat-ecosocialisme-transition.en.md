@@ -25,7 +25,7 @@ Concretely:
 - **A planned fossil-fuel phase-out**: close wells and plants according to a democratically decided timetable, retraining workers (not throwing them away).
 - **100% public energy**: expanded Hydro-Quebec, public wind and solar, free decarbonized transit.
 - **Mass retrofit** of buildings (18% of emissions), creating public jobs.
-- **Decommodify nature**: water, land, forest as **commons**, not assets (see [our note](/blog/enclosure-communs-vol-revente-legislation)).
+- **Decommodify nature**: water, land, forest as **commons**, not assets (see [our note](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme)).
 
 ## What they tell us / The reality
 

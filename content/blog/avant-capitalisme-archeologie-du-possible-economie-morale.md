@@ -21,7 +21,7 @@ Un village, la nuit. Une maison prend feu. Il n'y a pas de caserne, pas de numé
 
 « Il est plus facile d'imaginer la fin du monde que la fin du capitalisme », écrivait Mark Fisher. Cette phrase, notre blog la combat note après note. Mais il nous manquait un outil. En voici un : une **archéologie du possible** - l'examen honnête de ce que les sociétés d'avant le capitalisme savaient faire, pour nous rappeler que notre arrangement économique n'est ni naturel, ni éternel, ni le seul possible.
 
-Cette note explicite une méthode que nous utilisons déjà, en filigrane, dans nos textes sur [le soin](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin), [l'amitié](/blog/amitie-relation-democratique-neoliberalisme) ou [les communs](/blog/enclosure-communs-vol-revente-legislation). Elle la nomme, en pose les garde-fous, et l'applique systématiquement.
+Cette note explicite une méthode que nous utilisons déjà, en filigrane, dans nos textes sur [le soin](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin), [l'amitié](/blog/amitie-relation-democratique-neoliberalisme) ou [les communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme). Elle la nomme, en pose les garde-fous, et l'applique systématiquement.
 
 ## La méthode, et ses deux pièges
 
@@ -80,7 +80,7 @@ Appliquons la méthode, honnêtement, question par question.
 
 **Le soin des enfants, des aînés, et les funérailles.** Nous l'avons déjà raconté dans nos notes sur [la parentalité](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin) et [le grand âge](/blog/grand-age-marchandisation-soin-aines-neoliberalisme) : le soin était porté par la **communauté** - les tantes, les grands-mères, les voisines - avant d'être replié sur la famille, puis vendu. Les funérailles, elles, étaient des rites **collectifs** : la veillée, le deuil partagé, la communauté qui enterre les siens.
 
-**La terre et l'héritage.** La terre n'était pas une marchandise : c'était un **commun**, détenu collectivement (champs ouverts, pâturages communs, forêts communales). On en avait l'**usufruit**, pas la propriété. La clôture des communs (les « enclosures » anglaises), à partir du 15e siècle, a transformé ce droit d'usage en propriété privée, et expulsé des millions de paysans. (Voir notre note sur [la clôture des communs](/blog/enclosure-communs-vol-revente-legislation).)
+**La terre et l'héritage.** La terre n'était pas une marchandise : c'était un **commun**, détenu collectivement (champs ouverts, pâturages communs, forêts communales). On en avait l'**usufruit**, pas la propriété. La clôture des communs (les « enclosures » anglaises), à partir du 15e siècle, a transformé ce droit d'usage en propriété privée, et expulsé des millions de paysans. (Voir notre note sur [la clôture des communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).)
 
 **Les routes et les travaux.** Les grands travaux - routes, ponts, digues - étaient accomplis par la **corvée** : une obligation collective de travail, alternant avec des corvées royales (souvent tyranniques, il faut le dire). Mais l'idée que les infrastructures appartiennent à tous et se construisent en commun est, elle, très ancienne.
 

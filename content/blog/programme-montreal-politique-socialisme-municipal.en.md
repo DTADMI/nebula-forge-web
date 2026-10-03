@@ -109,7 +109,7 @@ Every measure below is concrete, fundable, and already detailed in a dedicated n
 **The program**:
 - **A wealth tax (IRP)** and a **financial-transactions tax**.
 - **An end to tax evasion** and tax havens.
-- **Reappropriation of privatized wealth** (see [the commons note](/blog/enclosure-communs-vol-revente-legislation)).
+- **Reappropriation of privatized wealth** (see [the commons note](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme)).
 - **Debt remission** (student, medical, housing) - the modern jubilee.
 
 ## What unites all of this

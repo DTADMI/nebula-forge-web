@@ -1,4 +1,4 @@
-Canada imports nearly **half of its food**. Three grocery chains control **63% of the market**. And average farm debt reaches **$1.5M per farm**. During the pandemic, we discovered the fragility of this chain: a world where we eat thanks to ships, trucks, and logistics chains we do not control. This note addresses **food autonomy** - how to create it, manage it, maintain it. It extends [our Montreal program](/blog/programme-montreal-politique-socialisme-municipal) and [our note on the commons](/blog/enclosure-communs-vol-revente-legislation).
+Canada imports nearly **half of its food**. Three grocery chains control **63% of the market**. And average farm debt reaches **$1.5M per farm**. During the pandemic, we discovered the fragility of this chain: a world where we eat thanks to ships, trucks, and logistics chains we do not control. This note addresses **food autonomy** - how to create it, manage it, maintain it. It extends [our Montreal program](/blog/programme-montreal-politique-socialisme-municipal) and [our note on the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
 
 Open your fridge. Count what comes from here. If you are like the Canadian average, roughly half of what you see crossed a border before reaching your plate. In *The Martian*, a man survives by growing potatoes on a red desert. A province that imports half its meal does not have that luxury: it needs the ships to arrive.
 
@@ -31,7 +31,7 @@ Food autonomy is the **exit** from these three pillars.
 
 **4. Farmland trusts.** Agricultural land is **speculated on** (it goes to subdivisions and investments). Land trusts take it **out of the market**, renting it long-term to peasants - so the land stays with **those who farm it**.
 
-**5. Seed sovereignty.** Seeds are **patented** by multinationals (see [our note on the commons](/blog/enclosure-communs-vol-revente-legislation)). Food sovereignty requires the right to **resow freely**, without depending on industrial seeds.
+**5. Seed sovereignty.** Seeds are **patented** by multinationals (see [our note on the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme)). Food sovereignty requires the right to **resow freely**, without depending on industrial seeds.
 
 **6. Cooperative conversion.** Agricultural cooperatives (the **Mondragon** model, or Quebec dairy cooperatives): producers **owning** their tool, deciding together - not employees of an agro-industrialist.
 

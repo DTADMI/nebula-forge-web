@@ -17,7 +17,7 @@ status: published
 slug: de-marchandiser-services-imposes-etat
 ---
 
-Il y a une injustice silencieuse, et elle est partout : **on nous fait payer pour obéir.** Payer un notaire privé pour un acte que la loi rend obligatoire. Payer un comptable pour déclarer des impôts que l'État connaît déjà. Payer un « marchand agréé » pour un passeport, une visite médicale, une traduction certifiée - des obligations imposées par l'État, confiées à des intermédiaires privés qui en tirent profit. Cette note pose un principe simple, en complément de [notre note sur les communs](/blog/enclosure-communs-vol-revente-legislation) : **une activité imposée par l'État ne devrait jamais être une marchandise.**
+Il y a une injustice silencieuse, et elle est partout : **on nous fait payer pour obéir.** Payer un notaire privé pour un acte que la loi rend obligatoire. Payer un comptable pour déclarer des impôts que l'État connaît déjà. Payer un « marchand agréé » pour un passeport, une visite médicale, une traduction certifiée - des obligations imposées par l'État, confiées à des intermédiaires privés qui en tirent profit. Cette note pose un principe simple, en complément de [notre note sur les communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme) : **une activité imposée par l'État ne devrait jamais être une marchandise.**
 
 ## Le principe : ce que l'État impose, l'État le fournit
 

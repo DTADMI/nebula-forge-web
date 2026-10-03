@@ -4,7 +4,7 @@ This blog uses precise words, because naming is the first political act. This le
 
 - **Primitive accumulation**: the originating moment when capital was constituted by **violence** - the expulsion of peasants from their land, slavery, colonial plunder - not by entrepreneurs' "savings". Marx, *Capital*. See [the archaeology of the possible](/blog/avant-capitalisme-archeologie-du-possible-economie-morale).
 - **Accumulation by dispossession**: the contemporary version, by David Harvey - capital does not only create wealth, it **takes** it (privatization, debt, war). See [the tunnel of plunder](/blog/tunnel-accumulation-force-exploitation-legale).
-- **Enclosure of the commons**: the privatization of common goods (land, water, air, knowledge), turning a collective use-right into private property. See [stealing the commons](/blog/enclosure-communs-vol-revente-legislation).
+- **Enclosure of the commons**: the privatization of common goods (land, water, air, knowledge), turning a collective use-right into private property. See [stealing the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
 - **"Starve the beast"**: the strategy of **deliberate underfunding** of public services, to make them unbearable then privatize them. See [deliberate decay](/blog/pauperisation-services-publics-delabrement-programme-neoliberalisme).
 - **Financialization**: the domination of financial capital (speculation, debt) over the real economy. See [finance against society](/blog/finance-dette-monnaie-systeme-financier).
 

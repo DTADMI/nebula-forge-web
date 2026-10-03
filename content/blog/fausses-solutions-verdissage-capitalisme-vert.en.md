@@ -1,6 +1,6 @@
 At Sainte-Soline, in March 2023, thousands of people fought against a "substitution reserve" - a giant open-air water basin, grandly called a "mega-basin". The scientific journal *Nature* published, in 2025, a verdict without appeal on carbon credits: "**they are failing to help with climate change**", their impacts being overstated by a factor of **5 to 10**. And on biodiversity credits, environmental groups warn: "don't be fooled".
 
-These three affairs belong to one family: **false solutions**. Mechanisms that, seen from afar, look like good ideas - saving water, offsetting carbon, financing nature - but that, in reality, **preserve the problem** while greenwashing it. This note dissects the machine, complementing our notes on [the commons](/blog/enclosure-communs-vol-revente-legislation).
+These three affairs belong to one family: **false solutions**. Mechanisms that, seen from afar, look like good ideas - saving water, offsetting carbon, financing nature - but that, in reality, **preserve the problem** while greenwashing it. This note dissects the machine, complementing our notes on [the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
 
 False solutions are the Wizard of Oz: a big green head making threats, a curtain, and behind it a man pulling strings. The phrase "mega-basin" is itself a sleight of hand: they call a basin pumped from the aquifer a "substitution reserve", the way they call layoffs a "restructuring". Pull the curtain.
 
@@ -58,7 +58,7 @@ The logic is the same everywhere: one **commodifies nature** to finance... its d
 
 **What they tell us**: by pricing nature, we protect it.
 
-**The reality**: pricing nature means turning it into a commodity - and a commodity is **sold**, **cut up**, **speculated on**. One does not protect a common good by privatizing it: one hands it to the market. This is the lesson of our note on [the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation).
+**The reality**: pricing nature means turning it into a commodity - and a commodity is **sold**, **cut up**, **speculated on**. One does not protect a common good by privatizing it: one hands it to the market. This is the lesson of our note on [the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
 
 ### Myth 3: "Mega-basins save water"
 

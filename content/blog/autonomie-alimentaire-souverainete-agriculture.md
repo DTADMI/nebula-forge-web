@@ -19,7 +19,7 @@ status: published
 slug: autonomie-alimentaire-souverainete-agriculture
 ---
 
-Le Canada importe près de la **moitié de sa nourriture**. Trois chaînes d'épicerie contrôlent **63 % du marché**. Et la dette agricole moyenne atteint **1,5 M$ par ferme**. Pendant la pandémie, on a découvert la fragilité de cette chaîne : un monde où l'on mange grâce à des bateaux, des camions et des chaînes logistiques qu'on ne contrôle pas. Cette note traite de l'**autonomie alimentaire** - comment la créer, la gérer, la maintenir. Elle prolonge [notre programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal) et [notre note sur les communs](/blog/enclosure-communs-vol-revente-legislation).
+Le Canada importe près de la **moitié de sa nourriture**. Trois chaînes d'épicerie contrôlent **63 % du marché**. Et la dette agricole moyenne atteint **1,5 M$ par ferme**. Pendant la pandémie, on a découvert la fragilité de cette chaîne : un monde où l'on mange grâce à des bateaux, des camions et des chaînes logistiques qu'on ne contrôle pas. Cette note traite de l'**autonomie alimentaire** - comment la créer, la gérer, la maintenir. Elle prolonge [notre programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal) et [notre note sur les communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
 
 Ouvrez votre frigo. Comptez ce qui vient d'ici. Si vous êtes comme la moyenne canadienne, à peu près la moitié de ce que vous voyez a traversé une frontière avant d'atteindre votre assiette. Dans *Seul sur Mars*, un homme survit parce qu'il fait pousser des patates dans un désert rouge. Une province qui importe la moitié de son repas n'a pas ce luxe : elle a besoin que les bateaux arrivent.
 
@@ -52,7 +52,7 @@ L'autonomie alimentaire, c'est la **sortie** de ces trois piliers.
 
 **4. Les fiducies foncières agricoles.** La terre agricole est **spéculée** (elle part en lotissements et en placements). Les fiducies foncières la **sortent du marché**, et la louent à long terme à des paysan·ne·s - pour que la terre reste **à celles et ceux qui la cultivent**.
 
-**5. La souveraineté semencière.** Les semences sont **brevetées** par des multinationales (voir [notre note sur les communs](/blog/enclosure-communs-vol-revente-legislation)). La souveraineté alimentaire exige le droit de **ressemer librement**, sans dépendre des semences industrielles.
+**5. La souveraineté semencière.** Les semences sont **brevetées** par des multinationales (voir [notre note sur les communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme)). La souveraineté alimentaire exige le droit de **ressemer librement**, sans dépendre des semences industrielles.
 
 **6. La conversion coopérative.** Les coopératives agricoles (modèle **Mondragon**, ou les coopératives laitières québécoises) : les producteur·rice·s **propriétaires** de leur outil, décidant ensemble - pas des salarié·e·s d'un agro-industriel.
 

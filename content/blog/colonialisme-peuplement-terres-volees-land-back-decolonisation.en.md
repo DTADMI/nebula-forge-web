@@ -1,6 +1,6 @@
 This blog calls itself **decolonial**. But what does that mean, concretely, here - in Quebec, in Canada, on land that was never ceded? Montreal is built on the unceded territory of the **Kanien'kehá:ka (Mohawk)**. Canada is not a country "founded" by pioneers: it is a **settler colony**, built on the theft of land and the elimination of its original inhabitants. This note - the first in a series on domination - names this reality, dismantles its myths, and lays out the struggle for land and sovereignty.
 
-It extends our note on [the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation): settler colonialism is the most accomplished form of "accumulation by dispossession".
+It extends our note on [the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme): settler colonialism is the most accomplished form of "accumulation by dispossession".
 
 ## What settler colonialism is
 

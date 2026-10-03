@@ -21,7 +21,7 @@ slug: colonialisme-peuplement-terres-volees-land-back-decolonisation
 
 Ce blog se dit **décolonial**. Mais qu'est-ce que ça veut dire, concrètement, ici - au Québec, au Canada, sur des terres qui n'ont jamais été cédées ? Montréal est bâtie sur le territoire non cédé des **Kanien'kehá:ka (Mohawk)**. Le Canada n'est pas un pays « fondé » par des pionniers : c'est une **colonie de peuplement**, édifiée sur le vol de la terre et l'élimination de ses habitant·e·s originel·le·s. Cette note - la première d'une série sur la domination - nomme cette réalité, démonte ses mythes, et expose le combat pour la terre et la souveraineté.
 
-Elle prolonge notre note sur [la clôture des communs](/blog/enclosure-communs-vol-revente-legislation) : le colonialisme de peuplement est la forme la plus aboutie de l'« accumulation par dépossession ».
+Elle prolonge notre note sur [la clôture des communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme) : le colonialisme de peuplement est la forme la plus aboutie de l'« accumulation par dépossession ».
 
 ## Ce qu'est le colonialisme de peuplement
 

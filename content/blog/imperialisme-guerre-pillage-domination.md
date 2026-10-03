@@ -25,7 +25,7 @@ Ce blog se dit **anti-impérialiste**. Cette note explique ce que ça veut dire,
 
 Lénine l'a défini en 1916 dans *L'Impérialisme, stade suprême du capitalisme* : quand le capitalisme arrive à maturité, il ne se contente plus de produire - il doit **s'étendre**. Le capital concentré, devenu « capital financier », cherche partout de nouveaux marchés, de nouvelles matières premières, de nouvelles terres à exploiter. Et il le fait par la **force** : guerres, invasions, coups d'État, sanctions.
 
-David Harvey, un siècle plus tard, a donné un nom au mécanisme : l'**« accumulation par dépossession »**. Le capital ne crée pas seulement de la richesse - il **en prend**. La privatisation, la dette, les guerres, la spéculation : autant de façons de déposséder des peuples de leurs terres, de leurs ressources, de leurs vies. (Voir [notre note sur la clôture des communs](/blog/enclosure-communs-vol-revente-legislation).)
+David Harvey, un siècle plus tard, a donné un nom au mécanisme : l'**« accumulation par dépossession »**. Le capital ne crée pas seulement de la richesse - il **en prend**. La privatisation, la dette, les guerres, la spéculation : autant de façons de déposséder des peuples de leurs terres, de leurs ressources, de leurs vies. (Voir [notre note sur la clôture des communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).)
 
 ## Les formes de l'impérialisme moderne
 

@@ -131,7 +131,7 @@ Chaque mesure ci-dessous est concrète, finançable, et déjà détaillée dans 
 **Le programme** :
 - **Impôt sur la fortune** (IRP) et **taxe sur les transactions financières**.
 - **Fin de l'évasion fiscale** et des paradis fiscaux.
-- **Réappropriation des richesses privatisées** (voir [la note sur les communs](/blog/enclosure-communs-vol-revente-legislation)).
+- **Réappropriation des richesses privatisées** (voir [la note sur les communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme)).
 - **Remise de dettes** (étudiantes, médicales, de logement) - le jubilé moderne.
 
 ## Ce qui unit tout cela

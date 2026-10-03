@@ -27,7 +27,7 @@ La formule de Blanc est cinglante : **« les parcs ne sont pas vides, ils ont é
 
 ## L'accaparement vert
 
-Ce mécanisme a un nom dans la littérature scientifique : le **« green grabbing »** (accaparement vert). Des chercheurs comme Fairhead, Leach et Scoones (2012) le définissent comme une **accumulation par dépossession** menée au nom de la protection de l'environnement : terres, forêts et eaux saisies à des communautés pour des projets de conservation, de compensation carbone ou d'« économie verte ». C'est l'exact prolongement de [l'enclosure des communs](/blog/enclosure-communs-vol-revente-legislation), repeinte en vert.
+Ce mécanisme a un nom dans la littérature scientifique : le **« green grabbing »** (accaparement vert). Des chercheurs comme Fairhead, Leach et Scoones (2012) le définissent comme une **accumulation par dépossession** menée au nom de la protection de l'environnement : terres, forêts et eaux saisies à des communautés pour des projets de conservation, de compensation carbone ou d'« économie verte ». C'est l'exact prolongement de [l'enclosure des communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme), repeinte en vert.
 
 Sous couvert de « solutions gagnant-gagnant », la conservation pilotée par le marché déplace la question : la nature devient une marchandise à protéger, et les populations locales deviennent des obstacles à écarter.
 

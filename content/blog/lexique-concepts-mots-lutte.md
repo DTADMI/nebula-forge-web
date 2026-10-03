@@ -23,7 +23,7 @@ Ce blog emploie des mots précis, parce que nommer est le premier acte politique
 
 - **Accumulation primitive** : le moment originel où le capital s'est constitué par la **violence** - l'expulsion des paysans de leurs terres, l'esclavage, le pillage colonial - et non par « l'épargne » des entrepreneurs. Marx, *Le Capital*. Voir [l'archéologie du possible](/blog/avant-capitalisme-archeologie-du-possible-economie-morale).
 - **Accumulation par dépossession** : la version contemporaine, par David Harvey - le capital ne crée pas seulement de la richesse, il en **prend** (privatisation, dette, guerre). Voir [le tunnel de pillage](/blog/tunnel-accumulation-force-exploitation-legale).
-- **Clôture des communs** (*enclosure*) : la privatisation des biens communs (terres, eau, air, savoir), qui transforme un droit d'usage collectif en propriété privée. Voir [voler les communs](/blog/enclosure-communs-vol-revente-legislation).
+- **Clôture des communs** (*enclosure*) : la privatisation des biens communs (terres, eau, air, savoir), qui transforme un droit d'usage collectif en propriété privée. Voir [voler les communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
 - **« Affamer la bête »** (*starve the beast*) : la stratégie de **sous-financement délibéré** des services publics, pour les rendre insupportables puis les privatiser. Voir [le délabrement programmé](/blog/pauperisation-services-publics-delabrement-programme-neoliberalisme).
 - **Financiarisation** : la domination du capital financier (spéculation, dette) sur l'économie réelle. Voir [la finance contre la société](/blog/finance-dette-monnaie-systeme-financier).
 

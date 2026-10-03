@@ -50,7 +50,7 @@ The real lesson is therefore deeper: **there is no fixed human nature.** There i
 
 **What they tell us**: a common good will inevitably be overexploited.
 
-**The reality**: Elinor Ostrom (Nobel 2009) documented **thousands** of commons sustainably managed through cooperation for centuries. Hardin described an "open pasture" that never existed. (See [our note on the commons](/blog/enclosure-communs-vol-revente-legislation).)
+**The reality**: Elinor Ostrom (Nobel 2009) documented **thousands** of commons sustainably managed through cooperation for centuries. Hardin described an "open pasture" that never existed. (See [our note on the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).)
 
 ## Why this myth is political
 

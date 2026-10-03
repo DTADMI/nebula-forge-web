@@ -14,7 +14,7 @@ Blanc's formula is damning: **"the parks are not empty, they have been emptied."
 
 ## Green grabbing
 
-This mechanism has a name in the scientific literature: **"green grabbing"**. Scholars such as Fairhead, Leach and Scoones (2012) define it as **accumulation by dispossession** carried out in the name of environmental protection: lands, forests and waters seized from communities for conservation, carbon-offset or "green economy" projects. It is the exact extension of [the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation), repainted green.
+This mechanism has a name in the scientific literature: **"green grabbing"**. Scholars such as Fairhead, Leach and Scoones (2012) define it as **accumulation by dispossession** carried out in the name of environmental protection: lands, forests and waters seized from communities for conservation, carbon-offset or "green economy" projects. It is the exact extension of [the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme), repainted green.
 
 Under the cover of "win-win solutions", market-driven conservation shifts the question: nature becomes a commodity to protect, and local populations become obstacles to be cleared away.
 

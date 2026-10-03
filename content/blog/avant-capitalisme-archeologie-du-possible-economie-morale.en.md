@@ -2,7 +2,7 @@ A village, at night. A house catches fire. There is no fire station, no emergenc
 
 "It is easier to imagine the end of the world than the end of capitalism", wrote Mark Fisher. Our blog fights this sentence, note after note. But we were missing a tool. Here is one: an **archaeology of the possible** - an honest examination of what pre-capitalist societies knew how to do, to remind us that our economic arrangement is neither natural, nor eternal, nor the only possible one.
 
-This note makes explicit a method we already use, in filigree, in our pieces on [care](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin), [friendship](/blog/amitie-relation-democratique-neoliberalisme), and [the commons](/blog/enclosure-communs-vol-revente-legislation). It names it, sets its guardrails, and applies it systematically.
+This note makes explicit a method we already use, in filigree, in our pieces on [care](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin), [friendship](/blog/amitie-relation-democratique-neoliberalisme), and [the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme). It names it, sets its guardrails, and applies it systematically.
 
 ## The method, and its two traps
 
@@ -61,7 +61,7 @@ Let us apply the method, honestly, question by question.
 
 **Care of children, elders, and funerals.** We already told this in our notes on [parenthood](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin) and [old age](/blog/grand-age-marchandisation-soin-aines-neoliberalisme): care was carried by the **community** - aunts, grandmothers, neighbours - before being folded onto the family, then sold. Funerals were **collective** rites: the wake, shared mourning, the community burying its own.
 
-**Land and inheritance.** Land was not a commodity: it was a **common**, held collectively (open fields, common pastures, communal forests). One had **usufruct**, not property. Enclosure - the fencing of the commons, from the 15th century - turned this use-right into private property, and expelled millions of peasants. (See our note on [the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation).)
+**Land and inheritance.** Land was not a commodity: it was a **common**, held collectively (open fields, common pastures, communal forests). One had **usufruct**, not property. Enclosure - the fencing of the commons, from the 15th century - turned this use-right into private property, and expelled millions of peasants. (See our note on [the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).)
 
 **Roads and works.** Great works - roads, bridges, dikes - were accomplished through the **corvée**: a collective labour obligation, alternating with royal corvées (often tyrannical, it must be said). But the idea that infrastructures belong to all and are built in common is very old.
 

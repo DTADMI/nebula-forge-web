@@ -70,7 +70,7 @@ La vraie leçon est donc plus profonde : **il n'y a pas de nature humaine fixe.*
 
 **Ce qu'on nous dit** : un bien commun sera forcément surexploité.
 
-**La réalité** : Elinor Ostrom (Nobel 2009) a documenté des **milliers** de communs gérés durablement par la coopération pendant des siècles. Hardin décrivait un « pâturage ouvert » qui n'a jamais existé. (Voir [notre note sur les communs](/blog/enclosure-communs-vol-revente-legislation).)
+**La réalité** : Elinor Ostrom (Nobel 2009) a documenté des **milliers** de communs gérés durablement par la coopération pendant des siècles. Hardin décrivait un « pâturage ouvert » qui n'a jamais existé. (Voir [notre note sur les communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).)
 
 ## Pourquoi ce mythe est politique
 

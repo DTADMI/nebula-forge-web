@@ -60,7 +60,7 @@ Facing this, there is an alternative, thought since the 1970s: **bioregionalism*
 
 **3. Against illogical carving -> cross-border cooperation.** Where rivers cross borders (Colorado, Nile, Mekong), **just and ecological** treaties, based on the reality of the basin, not on outdated colonial agreements.
 
-**4. De-commodifying water.** Water as a **common**, managed by the basin's communities (see [our note on the commons](/blog/enclosure-communs-vol-revente-legislation)), not as a commodity to fight over between States.
+**4. De-commodifying water.** Water as a **common**, managed by the basin's communities (see [our note on the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme)), not as a commodity to fight over between States.
 
 **5. De-responsibilization -> ecological responsibility.** An institution **responsible for the whole ecosystem** (not a portion), accountable to the populations that depend on it. The end of irresponsibility by fragmentation.
 

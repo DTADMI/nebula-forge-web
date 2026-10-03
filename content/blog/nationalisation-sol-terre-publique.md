@@ -17,7 +17,7 @@ status: published
 slug: nationalisation-sol-terre-publique
 ---
 
-À Singapour, l'État possède **90 % du sol** - et le loue pour 99 ans. À Vienne, une banque foncière publique achète les terrains pour les sortir de la spéculation. Et partout dans le monde, des **fiducies foncières communautaires** (Community Land Trust) séparent la **terre** (collective) du **bâtiment** (privé). C'est le principe de la **nationalisation du sol** : la terre reste à tous, même si la maison est à vous. Cette note l'explique, en complément de [notre note sur les communs](/blog/enclosure-communs-vol-revente-legislation) et [notre note sur la banque du logement](/blog/banque-publique-logement-social-financement).
+À Singapour, l'État possède **90 % du sol** - et le loue pour 99 ans. À Vienne, une banque foncière publique achète les terrains pour les sortir de la spéculation. Et partout dans le monde, des **fiducies foncières communautaires** (Community Land Trust) séparent la **terre** (collective) du **bâtiment** (privé). C'est le principe de la **nationalisation du sol** : la terre reste à tous, même si la maison est à vous. Cette note l'explique, en complément de [notre note sur les communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme) et [notre note sur la banque du logement](/blog/banque-publique-logement-social-financement).
 
 On peut posséder une maison : quelqu'un l'a construite. Mais personne n'a fabriqué le sol. Pourtant, il existe des gens qui touchent un loyer pour quelque chose qu'ils n'ont jamais produit - c'est absurde : c'est la version immobilière de vendre l'air.
 

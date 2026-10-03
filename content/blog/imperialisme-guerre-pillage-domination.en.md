@@ -6,7 +6,7 @@ This blog calls itself **anti-imperialist**. This note explains what that means,
 
 Lenin defined it in 1916 in *Imperialism, the Highest Stage of Capitalism*: when capitalism reaches maturity, it is no longer content to produce - it must **expand**. Concentrated capital, now "finance capital", seeks everywhere new markets, new raw materials, new lands to exploit. And it does so by **force**: wars, invasions, coups, sanctions.
 
-David Harvey, a century later, gave the mechanism a name: **"accumulation by dispossession"**. Capital does not only create wealth - it **takes** it. Privatization, debt, wars, speculation: so many ways of dispossessing peoples of their lands, their resources, their lives. (See [our note on the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation).)
+David Harvey, a century later, gave the mechanism a name: **"accumulation by dispossession"**. Capital does not only create wealth - it **takes** it. Privatization, debt, wars, speculation: so many ways of dispossessing peoples of their lands, their resources, their lives. (See [our note on the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).)
 
 ## The forms of modern imperialism
 

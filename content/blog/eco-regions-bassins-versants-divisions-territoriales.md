@@ -82,7 +82,7 @@ Les **éco-régions** (les unités écologiques que la science décrit, comme ce
 
 **3. Contre la découpe illogique → la coopération transfrontalière.** Là où les fleuves traversent des frontières (Colorado, Nil, Mékong), des traités **justes et écologiques**, fondés sur la réalité du bassin, pas sur des accords coloniaux périmés.
 
-**4. La dé-marchandisation de l'eau.** L'eau comme **commun**, gérée par les communautés du bassin (voir [notre note sur les communs](/blog/enclosure-communs-vol-revente-legislation)), pas comme une marchandise à s'arracher entre États.
+**4. La dé-marchandisation de l'eau.** L'eau comme **commun**, gérée par les communautés du bassin (voir [notre note sur les communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme)), pas comme une marchandise à s'arracher entre États.
 
 **5. La déresponsabilisation → la responsabilité écologique.** Une institution **responsable de l'écosystème entier** (pas d'une portion), comptable devant les populations qui en dépendent. La fin de l'irresponsabilité par fragmentation.
 

@@ -22,7 +22,7 @@ slug: fausses-solutions-verdissage-capitalisme-vert
 
 À Sainte-Soline, en mars 2023, des milliers de personnes se sont battues contre une « réserve de substitution » - un immense bassin d'eau à ciel ouvert, pompeusement appelé « méga-bassine ». La revue scientifique *Nature* a publié, en 2025, un verdict sans appel sur les crédits carbone : « **ils échouent à aider le climat** », leurs impacts étant surestimés d'un facteur **5 à 10**. Et sur les crédits biodiversité, les groupes environnementaux préviennent : « ne vous laissez pas berner ».
 
-Ces trois affaires relèvent d'une même famille : les **fausses solutions**. Des mécanismes qui, vus de loin, semblent de bonnes idées - économiser l'eau, compenser le carbone, financer la nature - mais qui, en réalité, **préservent le problème** tout en le verdissant. Cette note décortique la machine, en complément de nos notes sur [les communs](/blog/enclosure-communs-vol-revente-legislation) et [l'eau](/blog/enclosure-communs-vol-revente-legislation).
+Ces trois affaires relèvent d'une même famille : les **fausses solutions**. Des mécanismes qui, vus de loin, semblent de bonnes idées - économiser l'eau, compenser le carbone, financer la nature - mais qui, en réalité, **préservent le problème** tout en le verdissant. Cette note décortique la machine, en complément de nos notes sur [les communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme) et [l'eau](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
 
 Les fausses solutions, c'est le Magicien d'Oz : une grosse tête verte qui menace, un rideau, et derrière, un homme qui tire des ficelles. Le mot « méga-bassine » lui-même est un tour de passe-passe : on appelle « réserve de substitution » un bassin qu'on pompe dans la nappe, comme on appelle un licenciement une « restructuration ». Tirez le rideau.
 
@@ -80,7 +80,7 @@ La logique est la même partout : on **marchandise la nature** pour financer... 
 
 **Ce qu'on nous dit** : en donnant un prix à la nature, on la protège.
 
-**La réalité** : donner un prix à la nature, c'est la transformer en marchandise - et une marchandise se **vend**, se **découpe**, se **spécule**. On ne protège pas un bien commun en le privatisant : on le livre au marché. C'est la leçon de notre note sur [la clôture des communs](/blog/enclosure-communs-vol-revente-legislation).
+**La réalité** : donner un prix à la nature, c'est la transformer en marchandise - et une marchandise se **vend**, se **découpe**, se **spécule**. On ne protège pas un bien commun en le privatisant : on le livre au marché. C'est la leçon de notre note sur [la clôture des communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
 
 ### Mythe 3 : « Les méga-bassines économisent l'eau »
 
