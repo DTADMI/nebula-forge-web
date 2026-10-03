@@ -50,7 +50,7 @@
 | 2 | `programme-montreal-politique-socialisme-municipal` | analytique | partiel | ✔ |
 | 2 | `simulateur-v4-redistribution-quebec-canada` | analytique | partiel |  |
 | 2 | `tunnel-accumulation-force-exploitation-legale` | satirique | partiel | ✔ |
-| 2 | `welcome-to-nebula-forge` | analytique | partiel |  |
+| 2 | `welcome-to-nebula-forge` | analytique | partiel | ✔ |
 | 2 | `zonage-pietonnisation-ville-marchable` | analytique | partiel | ✔ |
 | 3 | `alienation-travail-sens-marx` | chaleureux | complet |  |
 | 3 | `amitie-relation-democratique-neoliberalisme` | chaleureux | complet |  |

@@ -30,10 +30,27 @@ Notre produit phare, **QuestHunt**, est déjà en ligne - il transforme la faço
 - **GameHub** : Plateforme de jeux propulsée par WebGPU
 - **AscentLegacy** : Construction de mondes explorant les civilisations africaines
 
+- **AscentLegacy** : Construction de mondes explorant les civilisations africaines
+
+> **Approfondir : « Ne jamais faire le mal », un principe de conception**
+>
+> Le principe n'est pas un slogan d'affichage : il se traduit par des choix techniques vérifiables. Pas de *dark patterns* (ces interfaces qui piègent l'utilisateur), pas de pistage publicitaire, pas d'authentification exigée pour lire, pas d'infinis défilements conçus pour l'addiction. Les garde-fous sont dans le code et dans la CI : tests d'accessibilité, audit des composants, refus de la collecte inutile. Un produit qui a besoin de manipuler pour fonctionner n'est pas un bon produit - c'est un piège.
+>
+> - Voir notre blog : [les dark patterns contre la démocratie](/blog/dark-patterns-democratie-directive-premiere).
+
+> **Approfondir : pourquoi un portfolio, et pas un produit unique**
+>
+> Chaque projet est un **dépôt autonome**, clonable seul : pas de paquet partagé, pas de dépendance croisée. Le code réutilisable se **copie** d'un projet à l'autre plutôt que de créer une bibliothèque commune. Ce choix a un coût (duplication) et un bénéfice : aucun projet ne peut bloquer les autres, et chacun reste compréhensible en entier. C'est une réponse directe à la fragilité des monorepos géants et des dépendances en cascade.
+
 > « Bâtir des expériences numériques immersives dans les jeux, les plateformes sociales, la finance et les outils créatifs. »
 
 Suivez notre parcours tandis que nous donnons vie à ces projets.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : IA éthique](/glossaire#ethical-ai) et [communs numériques](/glossaire#data-commons).
+> - [Nebula Forge : notre position éditoriale](/blog/position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial) et [le simulateur de redistribution](/blog/simulateur-redistribution-quebec-canada-2026).
 
 **Sources** : pages publiques et fiches de projet Nebula Forge Digital Studio dans ce dépôt (consultées le 17 septembre 2026).
