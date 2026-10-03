@@ -37,3 +37,38 @@ test.describe("Blog narration is storage-free", () => {
     }
   });
 });
+
+test.describe("Blog narration player fits a 320px viewport", () => {
+  test("no clipping and no horizontal overflow at 320px", async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 568 });
+    await page.goto("/blog/langue-nationale-glottophobie-accents-quebec", {
+      waitUntil: "domcontentloaded",
+    });
+    await page.waitForTimeout(2500);
+
+    const supportsSpeech = await page.evaluate(() => "speechSynthesis" in window);
+    if (!supportsSpeech) test.skip(true, "No speech engine in this browser");
+
+    const player = page.getByTestId("blog-audio-player");
+    await expect(player).toBeVisible();
+
+    const overflow = await page.evaluate(
+      () => document.documentElement.scrollWidth > window.innerWidth + 1,
+    );
+    expect(overflow).toBe(false);
+
+    const box = await player.boundingBox();
+    expect(box).not.toBeNull();
+    if (box) {
+      expect(box.x).toBeGreaterThanOrEqual(-1);
+      expect(box.x + box.width).toBeLessThanOrEqual(321);
+    }
+
+    for (const control of await player.locator("button, select, progress").all()) {
+      const controlBox = await control.boundingBox();
+      if (controlBox) {
+        expect(controlBox.x + controlBox.width).toBeLessThanOrEqual(321);
+      }
+    }
+  });
+});
