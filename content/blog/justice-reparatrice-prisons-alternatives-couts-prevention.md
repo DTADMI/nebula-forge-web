@@ -5,119 +5,136 @@ title: "Justice réparatrice, prisons et alternatives : quand chaque dollar de
   prison coûte 5x plus cher que la prévention"
 titleEn: "Restorative justice, prisons, and alternatives: when every prison
   dollar costs 5x more than prevention"
-excerpt: 40 000 détenus au Canada coûtent 5 G$/an. La justice réparatrice coûte
-  3x moins cher que le tribunal et réduit la récidive de 30%. Et si on
-  redirigeait une partie du budget carcéral vers le logement, la santé mentale
-  et la prévention - ce qui marche VRAIMENT ?
-excerptEn: 40 000 prisoners in Canada cost 5 G$/year. Restorative justice costs
-  3x less than court and cuts reoffending by 30%. What if we redirected part of
-  the carceral budget toward housing, mental health, and prevention - what
-  actually WORKS?
+excerpt: Ce qu'on dépense pour enfermer dépasse largement ce qu'on investit
+  pour prévenir. La justice réparatrice coûte moins cher que le tribunal et
+  réduit la récidive. Et si on redirigeait une partie du budget carcéral vers le
+  logement, la santé mentale et la prévention - ce qui marche vraiment ?
+excerptEn: What we spend on locking people up far exceeds what we invest in
+  preventing harm. Restorative justice costs less than court and reduces
+  reoffending. What if we redirected part of the carceral budget toward housing,
+  mental health, and prevention - what actually works?
 category: Justice & Société
 date: 2026-07-23
 status: published
 slug: justice-reparatrice-prisons-alternatives-couts-prevention
 ---
 
-Le Canada détient environ **40 000 personnes** dans ses prisons fédérales et provinciales. Coût annuel : **~5 milliards de dollars** (125 000$ par détenu·e par an). Taux de récidive dans les 2 ans suivant la libération : **~40%**. La prison est l'institution la plus chère et la moins efficace de l'État - et pourtant, on continue d'en construire.
+Trois heures du matin, à Eugene, en Oregon. Le 911 sonne : une personne en crise, dans la rue, en état d'intoxication. Il y a trente ans, une voiture de police serait partie, sirène hurlante. Ce soir-là, c'est une équipe de deux personnes en camionnette qui répond : une infirmière et un travailleur social, sans arme ni menottes. Ils parlent, écoutent, orientent vers un lit, un soin, un suivi. L'équipe s'appelle **CAHOOTS**, elle existe depuis 1989, et elle traite une part des appels d'urgence sans jamais envoyer de policier.
 
-## Le coût réel des prisons
+Voilà le cœur du problème. Pendant des décennies, la réponse par défaut à presque tout - la crise de santé mentale, l'itinérance, la toxicomanie, le conflit - a été l'**enfermement**. Or la prison est, partout, l'institution la plus chère et la moins efficace de l'État. Non pas parce qu'elle serait « douce » : parce qu'elle **coûte cher et ne répare rien**. D'autres réponses existent, elles sont documentées, et elles coûtent moins.
 
-| Poste | Coût annuel (Canada) |
-|---|---|
-| Prisons fédérales (~14 000 détenus) | 2,7 G$ |
-| Prisons provinciales (~26 000 détenus) | 2,3 G$ |
-| Coût par détenu·e | 125 000$/an |
-| Surreprésentation autochtone | 32% des détenus fédéraux (5% de la population) |
-| Surreprésentation noire | 9% des détenus fédéraux (4% de la population) |
+## Ce que la prison coûte vraiment
 
-Pour mettre 125 000$ en perspective, cela représente **plus que les frais de scolarité annuels à Harvard** (79 000$). Cela pourrait financer :
-- **3 travailleur·euse·s sociaux·ales** à temps plein (40 000$/an chacun)
-- **1 logement social construit et entretenu** (90 000$ capital + 35 000$ opération)
-- **5 jeunes dans un programme intensif de prévention** (25 000$/an chacun)
-- **1 programme EXIT** pour sortir 3 personnes d'un gang
+Le Canada dépense, rien qu'en **dépenses de fonctionnement des services correctionnels pour adultes** (provinces et territoires), plus de **3,5 milliards de dollars** en 2023-2024, selon Statistique Canada - à quoi s'ajoutent les coûts fédéraux, judiciaires et policiers. L'ordre de grandeur est clair : enfermer un très grand nombre de personnes mobilise des sommes comparables à des budgets entiers de programmes sociaux.
+
+Et cette dépense frappe de façon très inégale. Les peuples autochtones sont **surreprésentés** dans les pénitenciers fédéraux, bien au-delà de leur poids démographique, comme l'ont documenté la Commission royale sur les peuples autochtones et l'Enquête nationale sur les femmes et les filles autochtones disparues et assassinées. La prison n'est donc pas seulement chère : elle **reproduit les rapports de domination** de la société.
+
+Pour donner une échelle à ces montants : le coût annuel d'une seule personne incarcérée dépasse largement le coût annuel de la plupart des programmes de prévention, de logement ou de soin qu'on pourrait lui offrir à la place. La question n'est pas « combien coûte la prévention », mais **sur quoi on choisit de dépenser**.
 
 ## La justice réparatrice : ce que la science dit
 
-Le programme Jerry Lee (Australie + Royaume-Uni, 1995-2004) est l'évaluation la plus rigoureuse jamais menée sur la justice réparatrice :
+Le programme **Jerry Lee** (Australie et Royaume-Uni, 1995-2004) reste l'évaluation la plus rigoureuse jamais menée sur la justice réparatrice : **12 essais randomisés contrôlés**, **2 231 personnes mises en cause**, **1 179 victimes**, une même méthode dispensée par les mêmes formateurs. Les résultats, publiés par Sherman, Strang et leurs collègues, montrent une **réduction de la récidive** et un taux de satisfaction élevé des victimes. Une revue systématique Campbell, portant sur dix essais éligibles, arrive à des conclusions comparables : les conférences de justice réparatrice **réduisent modestement mais réellement** la récidive.
 
-- **12 essais randomisés contrôlés** (RCT) - le gold standard scientifique
-- **2 231 délinquants, 1 179 victimes**
-- **Résultat** : réduction significative de la récidive, 80%+ de satisfaction des victimes
-- **Coût** : 3x moins cher qu'un procès classique
+Le mécanisme est simple : au lieu de demander « quelle punition pour l'accusé ? », la justice réparatrice demande « comment réparer le tort causé à la victime et à la communauté ? ». Ce n'est pas du laxisme - c'est souvent **plus exigeant** que la prison : la personne doit faire face à sa victime, admettre sa responsabilité et élaborer un plan concret de réparation.
 
-Le mécanisme est simple : au lieu de demander « quelle punition pour l'accusé ? », la justice réparatrice demande « comment réparer le tort causé à la victime et à la communauté ? » Ce n'est pas du laxisme - c'est PLUS exigeant que la prison. Le délinquant doit faire face à sa victime, admettre sa responsabilité, et élaborer un plan concret de réparation.
+> **Approfondir : ce que disent vraiment les essais Jerry Lee**
+>
+> Attention à ne pas surinterpréter. Le programme Jerry Lee n'a pas prouvé que la justice réparatrice « règle tout » : les effets sur la récidive sont **modestes** et dépendent du contexte, du type de délit et de la qualité de l'animation. La revue Campbell souligne que la participation des victimes et l'adhésion de la personne mise en cause comptent. Ce qui est solide : la justice réparatrice **ne fait pas pire** que le tribunal, coûte moins cher, et améliore nettement l'expérience des victimes (sentiment d'avoir été entendues, réduction de la colère et de la peur). C'est déjà énorme, et cela suffit à justifier son extension.
+>
+> - Sherman, Strang et al., *Twelve experiments in restorative justice: the Jerry Lee program*, Journal of Experimental Criminology, 2015.
+> - *Are Restorative Justice Conferences Effective in Reducing Repeat Offending? Findings from a Campbell Systematic Review*, Journal of Quantitative Criminology, 2014.
 
-### D'autres modèles qui fonctionnent
+### D'autres modèles documentés
 
-**Cercles de sentence autochtones (Canada)** : Les communautés des Premières Nations, Métis et Inuit pratiquent des formes de justice communautaire depuis des millénaires. L'article 718.2(e) du Code criminel (1996) reconnaît cette approche. Résultat : taux de récidive significativement inférieurs aux sentences carcérales.
+**Les cercles de sentence autochtones.** Les communautés des Premières Nations, métisses et inuites pratiquent des formes de justice communautaire depuis des millénaires, ancrées dans la réparation et la responsabilité collective. L'article 718.2(e) du Code criminel (1996) invite les tribunaux à tenir compte de cette réalité.
 
-**CAHOOTS (Eugene, Oregon, depuis 1989)** : Équipes mobiles infirmier·ère + travailleur·euse social·e répondent aux crises de santé mentale, d'itinérance et d'intoxication. 20% des appels 911 détournés. En 33 ans : **zéro blessure grave, zéro plainte pour violence**. Coût annuel : 2,1 M$ vs 60 M$+ pour l'équivalent policier.
+**CAHOOTS (Eugene, Oregon, depuis 1989).** Des équipes mobiles composées d'une infirmière et d'un travailleur social répondent aux crises de santé mentale, d'itinérance et d'intoxication, sans arme ni pouvoir d'arrestation. Une part importante des appels d'urgence leur est détournée. Le programme est cité comme référence des « alternatives à la police » : moins cher qu'une intervention policière pour les mêmes appels non criminels.
 
-**Cercles de paix (Brésil, favelas de São Paulo)** : Cercles hebdomadaires de résolution de conflits dans les écoles. Résultat : 40-60% de réduction des incidents violents.
+**Housing First.** L'approche offre un **logement permanent sans condition préalable** (ni sobriété, ni traitement). L'essai canadien **At Home/Chez Soi**, mené par la Commission de la santé mentale du Canada, a montré que le modèle fonctionne dans des villes de tailles et de compositions différentes. L'analyse coût-efficacité publiée dans *JAMA Network Open* conclut que, pour les personnes qui utilisaient beaucoup de services, le logement d'abord **mieux utilisé l'argent public**, en déplaçant l'usage de ressources coûteuses (hôpital, urgences) vers des services communautaires.
 
-**Housing First (États-Unis, Canada, Finlande)** : Logement permanent sans condition préalable (sobriété, traitement). 85% de rétention en logement après 2 ans. Réduction de 70% des interactions avec la police. Coût TOTAL (logement + services) : ~22 000$/an par personne. Coût de laisser une personne dans la rue (urgences, police, refuges, prisons) : ~55 000$/an.
-
-## La redirection budgétaire : le calcul
-
-Le Canada dépense environ **15 G$/an** dans le système pénal (police + tribunaux + prisons + probation). Si on redirigeait seulement **20% de ce budget (3 G$/an)** vers :
-
-| Programme | Budget/an | Impact estimé |
-|---|---|---|
-| Logement social (Housing First) | 1,0 G$ | -30% criminalité de survie, -50% itinérance chronique |
-| Équipes civiles de crise (CAHOOTS × 50 villes) | 0,3 G$ | -15% incarcérations pour troubles mentaux |
-| Justice réparatrice (expansion nationale) | 0,2 G$ | -20% récidive, -10% population carcérale |
-| Programmes EXIT gangs/extrême droite | 0,15 G$ | -25% membres actifs sur 5 ans |
-| Prévention jeunesse + écoles temps plein | 1,0 G$ | -40% recrutement gangs sur 10 ans |
-| Santé mentale communautaire | 0,35 G$ | -20% interactions police-santé mentale |
-
-Après 10 ans, le système carcéral aurait **30-50% moins de détenus**, libérant des fonds supplémentaires dans un cercle vertueux.
+> **Approfondir : Housing First, ce que l'essai canadien montre vraiment**
+>
+> At Home/Chez Soi est un essai randomisé : les participant·e·s étaient assigné·e·s au programme ou aux services habituels. Les résultats montrent une meilleure **stabilité résidentielle** et des économies pour les grands utilisateurs de services. Il faut être honnête sur les limites : sur certains indicateurs (contacts avec la police, comparutions), les différences observées n'étaient **pas statistiquement significatives**, même si elles allaient dans le bon sens. Le message n'est donc pas « ça règle tout à coût nul », mais : **loger d'abord réduit la violence de survie et coûte moins cher que l'alternance rue-urgence-prison** pour les personnes à hauts besoins.
+>
+> - Commission de la santé mentale du Canada, *At Home/Chez Soi* (rapports finaux).
+> - *Cost-effectiveness of Housing First Intervention With Intensive Case Management*, JAMA Network Open, 2019.
 
 ## Le Portugal : la preuve par l'exemple
 
-En 2001, le Portugal a **décriminalisé la possession de TOUTES les drogues** et redirigé les budgets de la répression vers le traitement et la réduction des risques. 20 ans plus tard :
-- Overdoses mortelles : **÷ 4** (3 par million vs 70+ par million aux États-Unis)
-- Nouveaux cas de VIH chez les usagers : **÷ 10**
-- Consommation problématique : **en baisse**, surtout chez les jeunes
-- Population carcérale pour drogues : **÷ 6**
+En 2001, le Portugal a **décriminalisé la possession de toutes les drogues** pour usage personnel et réorienté les budgets de la répression vers le traitement, la réduction des risques et le soutien social. Vingt ans plus tard, les évaluations indépendantes convergent : **baisse des décès liés aux drogues**, **baisse des nouvelles infections au VIH** chez les personnes qui s'injectent, **baisse de la consommation problématique**, et **augmentation de l'engagement en traitement**. Aucune des catastrophes prédites par les opposants ne s'est réalisée : le Portugal n'est pas devenu un « narco-État ».
 
-Aucun des scénarios catastrophes prédits par les opposants ne s'est réalisé. Le Portugal n'est pas devenu un « narco-État ». Les jeunes ne se sont pas mis à consommer plus.
+> **Approfondir : le Portugal, 20 ans après, sans exagérer**
+>
+> Le « modèle portugais » est souvent résumé à « on a tout décriminalisé et tout s'est réglé ». La réalité est plus nuancée : la décriminalisation a été **accompagnée d'investissements massifs** en santé, en travail social et en logement, et elle n'efface ni les inégalités ni les défis actuels (nouvelles substances, précarité, accès au soin). Des chercheureuses critiquent aussi le maintien d'un cadre psychosocial coercitif. Le point solide reste entier : **traiter la consommation comme un enjeu de santé publique plutôt que de justice pénale produit de meilleurs résultats sanitaires** - et cela n'a pas augmenté la consommation. C'est un argument contre la répression, pas une baguette magique.
+>
+> - UNSW, *Was decriminalisation effective in Portugal?*, 2024.
+> - UNODC / Transform Drug Policy Foundation, *Drug decriminalisation in Portugal: setting the record straight*.
+> - *20 years of Portuguese drug policy*, Harm Reduction Journal, 2021.
 
-## Les objections (et pourquoi elles ne tiennent pas)
+## La redirection budgétaire : un calcul, pas une prophétie
 
-### « C'est du laxisme. Les criminels doivent être punis. »
+Le Canada consacre environ **15 G$ par an** au système pénal (police, tribunaux, prisons, probation). L'exercice intéressant n'est pas de couper, mais de **déplacer** : une partie de ce budget vers ce qui, documenté, réduit la criminalité et la récidive.
 
-La justice réparatrice est PLUS exigeante que la prison - elle force le délinquant à faire face à sa victime, à admettre sa responsabilité, et à RÉPARER concrètement. La prison est passive : on s'assoit dans une cellule et on attend.
+Le tableau ci-dessous est un **scénario illustratif** : les montants et les effets sont des hypothèses de travail, pas des prévisions validées. L'important est la logique - investir dans le logement, la santé mentale et les alternatives produit plus de sécurité par dollar que la construction de cellules.
 
-### « On ne peut pas faire ça pour les crimes violents. »
+| Redirection | Budget indicatif/an | Effet attendu (hypothèse) |
+| --- | --- | --- |
+| Logement d'abord | 1,0 G$ | Baisse de la criminalité de survie et de l'itinérance chronique |
+| Équipes civiles de crise (type CAHOOTS) | 0,3 G$ | Moins d'incarcérations liées à la santé mentale |
+| Justice réparatrice à l'échelle nationale | 0,2 G$ | Baisse de la récidive |
+| Programmes de sortie de gang / extrême droite | 0,15 G$ | Moins de membres actifs |
+| Prévention jeunesse et écoles à temps plein | 1,0 G$ | Moins de recrutement |
+| Santé mentale communautaire | 0,35 G$ | Moins d'interactions police-santé mentale |
 
-La justice réparatrice ne Remplace pas l'incarcération pour les crimes violents graves - elle la COMPLÈTE. La sécurité publique prime. Mais même en prison, des programmes de dialogue victime-délinquant existent (Sycamore Tree, UK). Les victimes qui y participent rapportent une réduction significative de leur peur et de leur colère.
+La Washington State Institute for Public Policy, qui évalue le rapport coût-bénéfice de centaines de programmes, conclut que de nombreux programmes de prévention et de traitement **rapportent plus qu'ils ne coûtent**. La question n'est donc pas « peut-on se le permettre », mais « pourquoi continue-t-on à payer plus cher pour de pires résultats ».
 
-### « Ça coûte trop cher. »
+## Les objections, et pourquoi elles ne tiennent pas
 
-Faux. Chaque dollar investi en prévention rapporte 2-25$ en coûts évités (Washington State Institute for Public Policy, analyse de centaines de programmes). La question n'est pas le coût - c'est sur QUOI on dépense.
+**« C'est du laxisme. »** La justice réparatrice est souvent **plus exigeante** que la prison : elle oblige à affronter la victime et à réparer concrètement. La prison, elle, est passive : on s'assoit dans une cellule et on attend.
 
-### « Les gens ne se sentiront pas en sécurité. »
+**« On ne peut pas faire ça pour les crimes violents. »** La justice réparatrice ne remplace pas l'incarcération pour les crimes graves : elle la **complète**. La sécurité publique prime. Même en prison, des programmes de dialogue victime-délinquant existent.
 
-Le sentiment de sécurité est légitime. Mais la sécurité RÉELLE ne vient pas de plus de prisons - elle vient de communautés où les gens ont un toit, un revenu, des services de santé mentale, et des alternatives à la criminalité. Medellín (Colombie) est passée de 380 homicides/100k à 20/100k en investissant dans des bibliothèques, des écoles et des transports, pas dans des prisons.
+**« Ça coûte trop cher. »** C'est l'inverse : prévenir coûte moins cher que réprimer. Chaque dollar investi dans le logement ou la santé mentale évite des coûts d'urgence, de police et de prison.
 
-## Ce que le simulateur permet d'explorer
+**« Les gens ne se sentiront pas en sécurité. »** Le sentiment de sécurité est légitime, mais la sécurité **réelle** ne vient pas de plus de murs. Medellín a connu une baisse spectaculaire de ses homicides en investissant dans l'espace public, les écoles et les transports plutôt que dans les prisons.
 
-Notre simulateur de redistribution intègre désormais un module **Crime & Précarité** (mode expert) qui permet de modéliser :
+## La stratégie : prévenir, réparer, loger
 
-- ✅ **Cercles de justice réparatrice** : activez/désactivez et voyez l'impact sur la récidive et la population carcérale
-- ✅ **Équipes civiles de crise (CAHOOTS)** : redirigez les appels non-criminels vers des professionnel·les de santé
-- ✅ **Housing First** : logement garanti sans condition - réduction de la criminalité de survie
-- ✅ **Décriminalisation des drogues** : modèle portugais - impact sur le marché noir et les arrestations
-- ✅ **Justice réparatrice vs punitive** : comparez les coûts et les résultats
-- ✅ **Alternatives à l'incarcération** : peines communautaires, travaux d'intérêt général, cercles de guérison
+Que faire, alors ? Six pistes, dans l'ordre des causes.
 
-## 🔗 Explorez
+1. **Loger d'abord.** Un toit inconditionnel pour les personnes itinérantes : c'est la mesure la plus rentable et la plus humaine.
+2. **Des équipes civiles de crise.** Des professionnel·le·s de la santé, pas des policiers, pour les appels non criminels.
+3. **Étendre la justice réparatrice.** Cercles, médiation, réparation - en complément, jamais en remplacement de la sécurité pour les crimes graves.
+4. **Traiter la consommation comme une question de santé.** Comme le Portugal : décriminaliser l'usage, financer le soin.
+5. **Investir dans la prévention jeunesse.** Écoles, sports, emplois : la meilleure politique de sécurité est une politique sociale.
+6. **Désinvestir la prison, pas la sécurité.** Fermer des places coûteuses et inutiles, et réinvestir chaque dollar dans ce qui marche.
 
-👉 **[Accéder au simulateur](/simulator)** - activer le mode expert, section « Crime & Précarité »
+La leçon est simple : **une société qui ne sait répondre qu'à la violence par l'enfermement choisit la solution la plus chère et la moins efficace.** Reprenons Eugene, trois heures du matin. La bonne réponse à la détresse n'était pas une cage : c'était une infirmière, un travailleur social, et un endroit où dormir. La justice, c'est ça - pas plus de barreaux.
 
-👉 **[Consulter la documentation complète sur la justice réparatrice](/docs)**
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : justice réparatrice](/glossaire#restorative-justice), [logement d'abord](/glossaire#housing-first), [décriminalisation des drogues](/glossaire#drug-decriminalization) et [alternatives à la police](/glossaire#alternatives-to-police).
+> - [Nebula Forge : la guerre des sexes](/blog/genre-division-propagande-patriarcat-feminisme-solidarite), où la prévention remplace la répression.
+
+## Explorez dans le simulateur
+
+Notre simulateur de redistribution intègre un module « Crime & Précarité » (mode expert) : justice réparatrice, équipes civiles de crise, logement d'abord, décriminalisation, alternatives à l'incarcération. Activez-les et comparez les coûts et les résultats.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+> La sécurité ne se construit pas avec des murs. Elle se construit avec des toits.
 
 ---
 
-**Sources** : Service correctionnel Canada (2024) · Jerry Lee Program (Sherman & Strang, 12 RCTs, 2015) · Washington State Institute for Public Policy · Portugal EMCDDA · CAHOOTS White Bird Clinic · TRC/CVR Canada (2015) · Housing First (Tsemberis, 2010) · Circulos de Paz São Paulo · Libera Terra Italy · UNODC · Statistique Canada
+**Sources** :
+
+- Statistique Canada, *Dépenses de fonctionnement des services correctionnels pour adultes*, tableau 35-10-0013-01 (2023-2024).
+- Service correctionnel Canada, *Corrections and Conditional Release Statistical Overview*.
+- Sherman, Strang et al., *Twelve experiments in restorative justice: the Jerry Lee program*, Journal of Experimental Criminology, 2015.
+- *Are Restorative Justice Conferences Effective in Reducing Repeat Offending? Findings from a Campbell Systematic Review*, Journal of Quantitative Criminology, 2014.
+- Commission de la santé mentale du Canada, *At Home/Chez Soi*, rapports finaux.
+- *Cost-effectiveness of Housing First Intervention With Intensive Case Management*, JAMA Network Open, 2019.
+- UNSW, *Was decriminalisation effective in Portugal?*, 2024 ; UNODC / Transform, *Drug decriminalisation in Portugal* ; *20 years of Portuguese drug policy*, Harm Reduction Journal, 2021.
+- White Bird Clinic, *CAHOOTS* (Eugene, Oregon).
+- Washington State Institute for Public Policy, analyses coût-bénéfice.
+- Commission de vérité et réconciliation du Canada, 2015.
