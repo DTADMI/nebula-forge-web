@@ -17,8 +17,6 @@ export interface BlogLangView {
   audience: string;
   headings: { id: string; level: 2 | 3; label: string }[];
   audioText: string;
-  audioSrc: string | null;
-  audioDuration: number | null;
   body: ReactNode;
 }
 
@@ -104,12 +102,9 @@ export function BlogArticle({ fr, en, category, dateIso }: BlogArticleProps) {
 
         <div className="mx-auto mt-8 max-w-4xl">
           <BlogAudioPlayer
-            src={view.audioSrc}
             text={view.audioText}
             title={view.title}
             lang={view.lang}
-            durationSeconds={view.audioDuration}
-            downloadFileName={view.audioSrc ? `${view.lang}-${view.audioSrc.split("/").pop()}` : undefined}
           />
         </div>
 
