@@ -76,11 +76,20 @@ nebula-forge-web/
 
 ## In Progress
 
-- 🟡 Product case study pages with metrics
+_(aucun chantier en cours)_
 
 ## Planned
 
 - 🔜 Vercel V0 theme builder integration
+
+## Decisions
+
+- **2026-10-02 - removing "Product case study pages with metrics".** The line first appeared
+  as a placeholder (commit `fe5aa98`, 29 May 2026) and was promoted to "In Progress" during the
+  static pivot (commit `651b1c6`, same day), replacing "Blog post editor (create/edit in admin)"
+  which was dropped with the admin surface. It never named the metrics, their source, or an
+  acceptance criterion. Frozen impact figures are not sourceable from this static repo and would
+  go stale (EC-001, EC-017). Reintroduce only with a specification and a data source.
 
 ## Done after this plan was written
 
