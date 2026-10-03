@@ -35,6 +35,13 @@ Le business du faux espoir a aujourd'hui deux visages :
 
 **1. Le wellness (le « bien-être »).** Cristaux qui « guérissent », « manifestation » (penser très fort pour attirer l'argent), régimes « détox » sans base scientifique, thérapies quantiques, « soins énergétiques ». Le best-seller *Le Secret* (2006) a vendu la « **loi de l'attraction** » - l'idée que la pensée positive attire littéralement ce qu'on désire. C'est de la **pseudoscience** : aucune étude ne soutient ces prétentions. Mais elle vend.
 
+> **Approfondir : Goop, 145 000 $ d'amende et 90 % de produits sans preuve**
+>
+> En 2018, dix procureurs de Californie ont obtenu un **règlement de 145 000 $** contre Goop pour des allégations non fondées sur trois produits, dont les œufs de jade et de quartz « vaginaux ». Un médecin a passé en revue **161 produits** de la marque : environ **90 %** n'étaient soutenus par aucune science. Le mécanisme est instructif : le wellness prospère dans une **zone grise réglementaire** (les compléments alimentaires sont bien moins encadrés que les médicaments) et sur la confiance en une célébrité. La loi peut frapper, mais une amende de 145 000 $ reste dérisoire face aux revenus générés.
+>
+> - Orange County District Attorney, *Consumer protection settlement regarding Goop*, 2018.
+> - New York Times, *Goop agrees to pay $145,000 for 'unsubstantiated' claims*, 2018.
+
 **2. Le développement personnel (le « self-help »).** Coachs de vie, « club des 5 heures du matin », « état d'esprit » (*mindset*), « trouve ta passion », « sois la meilleure version de toi-même ». Là encore : un **discours** séduisant, et un **marché** prospère - des livres, des séminaires, des formations, des « certifications » de coach, qui promettent de vous révéler à vous-même.
 
 ## Les causes profondes : pourquoi on laisse faire
@@ -50,6 +57,13 @@ Pourquoi ces vendeurs d'espoir prospèrent-ils ? Les causes sont **structurelles
 **4. L'idéologie de l'« entrepreneur de soi ».** Le néolibéralisme nous a appris que nous sommes des **entreprises de nous-mêmes** (Foucault, Brown) : à optimiser, à « améliorer », à « performer ». Le développement personnel est l'**idéologie** de cet entrepreneur de soi - et il **rejette la faute sur l'individu** : si tu échoues, si tu es malade, si tu es pauvre, c'est que tu n'as pas assez « pensé positif ». C'est le « **blâme de la victime** », déguisé en sagesse.
 
 **5. La « conspiritualité » : le wellness rencontre l'extrême droite.** Naomi Klein, dans *Doppelganger* (2023), a documenté la convergence la plus inquiétante : pendant le COVID, des **coachs de vie, chiropracteurs, guérisseurs ayurvédiques** se sont mis à relayer des contenus **QAnon**, des théories du « grand remplacement », des diatribes antivax. C'est le « **monde miroir** » : le wellness, qui prétendait s'occuper du corps, a glissé vers le complot. La raison est structurelle : le wellness et le complot partagent la même **méfiance envers la science et les institutions**, le même culte du **soi** contre le **collectif**.
+
+> **Approfondir : la conspiritualité, un pont vers l'extrême droite**
+>
+> Naomi Klein (*Doppelganger*, 2023) documente la convergence : pendant la COVID, des figures du bien-être - coachs, chiropracteurs, guérisseurs - ont relayé des contenus **QAnon**, des thèses du « grand remplacement », des diatribes antivax. Le collectif *Conspirituality* cartographie cette jonction. Pourquoi cette parenté ? Les deux univers partagent une **méfiance envers la science et les institutions** et un culte du soi. La nuance nécessaire : la majorité des personnes qui pratiquent le wellness ne sont pas complotistes ; c'est une **frange** qui se radicalise - mais une frange bruyante et rentable, amplifiée par les algorithmes.
+>
+> - Naomi Klein, *Doppelganger: A Trip into the Mirror World*, 2023.
+> - Remski, Walker & Beres, *Conspirituality*.
 
 ## Ce qu'on nous dit / La réalité
 
@@ -104,6 +118,11 @@ Pourquoi ces vendeurs d'espoir prospèrent-ils ? Les causes sont **structurelles
 **6. Contre la conspiritualité → la science comme bien commun.** Défendre la science **publique**, accessible, contre la méfiance qui nourrit le complot - et contre la privatisation qui la discrédite.
 
 La leçon est simple : **les vendeurs d'huile de serpent ne prospèrent pas parce que les gens sont crédules. Ils prospèrent parce que le système crée des besoins (sens, santé, espoir) qu'il refuse de satisfaire - puis vend des contrefaçons.** La réponse n'est pas de mépriser celles et ceux qui achètent : c'est de **satisfaire les besoins réels** - par la santé publique, l'éducation, et la solidarité. Là où il y a un vrai sens collectif, le faux espoir n'a plus de marché.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : désinformation](/glossaire#misinformation) et [littératie médiatique](/glossaire#media-literacy).
+> - [Nebula Forge : les piliers de l'irrationalité](/blog/piliers-irrationalite-humaine-magie-dualisme-simplification) et [la santé mentale et le sens](/blog/sante-mentale-sens-capitalisme).
 
 ## Explorez dans le simulateur
 

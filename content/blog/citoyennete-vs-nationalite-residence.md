@@ -37,6 +37,13 @@ Autrement dit : quand on nous présente l'hérédité comme l'ordre naturel des 
 
 Que mesure le droit du sang ? Une filiation. C'est utile pour un héritage, une succession, un nom. Ce n'est pas une mesure de ce que vous êtes politiquement. Un enfant né à Montréal de parents québécois élevé à l'étranger, qui ne parle pas français, ne connaît pas le Québec et n'y reviendra jamais, est citoyen de plein droit. Une personne qui vit ici depuis vingt ans, qui en connaît les hivers, les quartiers, les services, qui y paie l'impôt sur chaque paie, ne l'est pas. Le premier compte dans le demos, la seconde non. C'est une absurdité, et c'est une injustice.
 
+> **Approfondir : ius soli, ius sanguinis, ius domicilii**
+>
+> Trois principes structurent le droit de la nationalité : le **sol** (être né sur le territoire), le **sang** (la filiation) et le **domicile** (la résidence). Patrick Weil et la *Law and History Review* montrent que le duo sol/sang, présenté comme immémorial, est une **fabrication du dix-neuvième siècle** ; le domicile, plus ancien, a été marginalisé au moment où la nation se fermait. Le débat contemporain (Carens, Bauböck) **réhabilite le *ius domicilii***. Aucun des trois n'est neutre : chacun décide, en silence, qui est « nous ».
+>
+> - Patrick Weil, *Qu'est-ce qu'un Français ?*, 2002.
+> - *Inventing Birthright*, Law and History Review.
+
 Le droit du sang a une face plus sombre encore. Poussé à bout, il devient un **droit ethnique**, un instrument de nettoyage. Au Koweït, à Bahreïn, aux Émirats, la déchéance de nationalité a servi, après 2011, à punir la dissidence et des minorités (bidoon, chiites) : des citoyens deviennent des étrangers dans leur propre pays. En République dominicaine, la décision de la Cour constitutionnelle **TC/0168/13 (2013)** a dépouillé rétroactivement des dizaines de milliers de Dominicains d'ascendance haïtienne, nés sur le sol dominicain, de leur nationalité, laissant beaucoup d'entre eux **apatrides**. En Birmanie, la loi de citoyenneté de 1982 a rendu les Rohingyas apatrides, préalable administratif au génocide. Dans ces trois cas, le sang et l'ethnie ont décidé qui existait juridiquement.
 
 Hannah Arendt avait nommé la conséquence : être privé de nationalité, c'est être privé du **« droit d'avoir des droits »**. Sans État pour vous reconnaître, vous n'existez plus devant les autres États. Le droit du sang n'est pas une tradition, c'est un pouvoir : celui de vous retirer le monde.
@@ -48,6 +55,13 @@ Le Canada aime se raconter comme un pays d'immigration ouvert. Son histoire de l
 Plus récemment, la **Loi renforçant la citoyenneté canadienne (projet de loi C-24, 2014)** a permis de révoquer la citoyenneté de binationaux sur des motifs de « sûreté nationale », créant une catégorie de citoyens à statut diminué : les Canadiens « de papier » que l'on pouvait expulser. Le projet de loi **C-6**, sanctionné le 19 juin 2017 et entré en vigueur le 11 octobre 2017, a abrogé ces motifs. La parenthèse a duré trois ans. Elle a prouvé une chose : une citoyenneté révocable n'est pas une citoyenneté, c'est un permis.
 
 Au Royaume-Uni, la pratique n'a cessé de s'étendre. Selon la bibliothèque de la Chambre des communes, plus de **1 500 ordonnances de déchéance** ont été prononcées entre 2010 et 2024 ; environ **220** l'ont été au motif de « l'intérêt public » entre 2010 et 2022, avec un pic à **104 en 2017**. Le cas de Shamima Begum a rendu visible une mécanique qui frappe presque toujours des personnes d'origine étrangère et racisées : on ne peut pas être apatride par cette voie, alors on choisit soigneusement celles et ceux qui ont une autre nationalité à perdre. L'État choisit ses répudiés.
+
+> **Approfondir : la déchéance de nationalité, chiffrée**
+>
+> Au Royaume-Uni, plus de **1 500 ordonnances de déchéance** ont été prononcées entre 2010 et 2024 ; environ **212** l'ont été pour « sûreté nationale » entre 2006 et 2020 - ce qui place le pays au **deuxième rang mondial** derrière Bahreïn. Une recherche de la Runnymede Trust (*Stripped: The Citizenship Divide*, 2024) estime que les personnes racisées sont environ **douze fois plus à risque** de se voir retirer leur nationalité. Le mécanisme est clair : comme la déchéance ne peut pas produire d'apatridie, on sélectionne celles et ceux qui ont **une autre nationalité à perdre**. La sélectivité n'est pas un effet secondaire : c'est le mécanisme lui-même.
+>
+> - Runnymede Trust, *Stripped: The Citizenship Divide*, 2024.
+> - UPR Info, *United Kingdom* (212 déchéances pour sûreté nationale).
 
 ## La prison ne doit pas être une mort civile
 
@@ -77,6 +91,12 @@ Ce n'est pas un détail administratif, c'est un déficit démocratique. Les pers
 
 Et ce point doit être dit sans effacer une histoire plus longue. Sur ce territoire, des nations autochtones exercent depuis bien avant l'arrivée des Européens leur propre droit de décider qui est membre. La loi de la **Kanien'kehá:ka de Kahnawà:ke** formule ce principe : le **droit inhérent** de chaque nation à déterminer son appartenance. Une citoyenneté fondée sur la résidence doit coexister avec ces souverainetés, pas les recouvrir. Reconnaître le droit de décider ensemble, c'est aussi reconnaître le droit des premiers peuples de décider chez eux.
 
+> **Approfondir : le droit inhérent des nations autochtones**
+>
+> La loi de la **Kanien'kehá:ka de Kahnawà:ke** affirme le **droit inhérent** de la nation à déterminer son appartenance - un principe qui précède l'État canadien et ne lui demande pas la permission. C'est la limite de toute réforme citoyenne unilatérale : une citoyenneté fondée sur la résidence doit **coexister** avec ces souverainetés, pas les recouvrir. On ne décolonise pas en imposant un nouveau critère d'en haut ; on le fait en reconnaissant le droit des peuples à décider chez eux.
+>
+> - *Kanien'kehá:ka of Kahnawà:ke Law* (droit inhérent de déterminer l'appartenance).
+
 ## Ce que nous proposons
 
 Concrètement, notre position tient en cinq règles simples.
@@ -98,6 +118,11 @@ La fraude, d'abord. Elle doit être punie, comme tout mensonge devant l'État. M
 La sécurité, ensuite. Les cas les plus graves sont jugés et condamnés par les tribunaux ordinaires ; la déchéance n'ajoute pas une peine, elle ajoute une **expulsion déguisée**, en choisissant ceux qui ont une autre nationalité à perdre. C'est précisément ce que le Canada a compris en abrogeant les motifs de sûreté nationale en 2017.
 
 La « valeur » de la citoyenneté, enfin. Cette idée que la rendre plus dure la rendrait plus précieuse est fausse et dangereuse. Une citoyenneté qui se mérite est une citoyenneté inégale : elle hiérarchise les personnes et fragilise celles qui en ont le plus besoin. Sa valeur ne vient pas de la difficulté de l'obtenir, mais de l'**égalité** qu'elle garantit. Une citoyenneté facile n'est pas une citoyenneté bon marché : c'est une citoyenneté juste.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : personne n'est illégal](/glossaire#nobody-is-illegal), [revitalisation des langues autochtones](/glossaire#indigenous-language-revitalization) et [réforme agraire](/glossaire#land-reform).
+> - [Nebula Forge : la nationalité n'est pas une nature](/blog/nationalite-citoyennete-naturalisation-frontieres) et [le droit de vote](/blog/droit-de-vote-suffrage-immigration-vote-naissance).
 
 ## Explorez dans le simulateur
 

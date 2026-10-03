@@ -12,6 +12,19 @@ The reality: the working class has not disappeared - it has been **transformed**
 
 The class did not evaporate into the "middle class": it was **fragmented**, the better to be disarmed.
 
+> **Go deeper: class is a relation, not a thing**
+>
+> E. P. Thompson (*The Making of the English Working Class*, 1963) shifted the definition: class is not a statistical category, it is a **historical relation** built in experience and struggle. The "class in itself" (objective position) becomes the "class for itself" (consciousness and organization) through a process, never given in advance. The political consequence: class is not a state to be observed, it is a **relation to be built** - hence the importance of naming and organizing rather than waiting.
+>
+> - E. P. Thompson, *The Making of the English Working Class*, 1963.
+
+> **Go deeper: is the precariat a class? A debate**
+>
+> Guy Standing (*The Precariat*, 2011) proposes seeing precarious workers as a **class in the making**, distinct from the proletariat. The thesis is useful - it names a real condition - and debated: Marxist critics (Allen, Mihci) object that the interests of the precariat and the working class are not opposed enough to ground two classes, and that seeing a "new class" can **divide** the struggle. The solid point: the precariat is a **fraction** of the class, not a replacement. Naming precarity does not require abandoning class.
+>
+> - Guy Standing, *The Precariat: The New Dangerous Class*, 2011.
+> - Kieran Allen, *The Precariat: New Class or Bogus Concept?*, 2014.
+
 ## Meritocracy: the myth that divides
 
 The great myth of the "middle class" rests on another myth: **meritocracy**. "If you work hard, you will succeed; if you fail, it is your fault." This myth makes each of us believe we are a future exception - a future boss - not an exploited person.
@@ -51,6 +64,11 @@ The reality: social mobility is in fact **very low**. Rich children stay rich, p
 **5. Self-management.** The workers, not the bosses, must decide production (see [our note on unions](/blog/syndicalisme-histoire-mythes-strategies-gauche)).
 
 The class is not dead. It is **disarmed** - fragmented, precarized, guilt-ridden. Re-arming it is the first task of a movement that calls itself communist.
+
+> **Further reading**
+>
+> - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [workplace democracy](/glossaire#workplace-democracy) and [job sharing](/glossaire#job-sharing).
+> - [Nebula Forge: alienation](/blog/alienation-travail-sens-marx) and [unionism](/blog/syndicalisme-histoire-mythes-strategies-gauche).
 
 ## Explore in the simulator
 

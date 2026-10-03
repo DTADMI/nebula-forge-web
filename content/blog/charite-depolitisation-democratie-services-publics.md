@@ -6,14 +6,14 @@ title: "La charité contre la démocratie : comment le complexe
 titleEn: "Charity against democracy: how the charitable-industrial complex
   depoliticizes, impoverishes, and destroys public services"
 excerpt: "Les banques alimentaires existent depuis 44 ans. Elles n'ont jamais
-  disparu - elles ont crû de 82% depuis 2019. La charité n'est pas une solution
-  à la pauvreté : c'est le MÉCANISME qui permet à l'État de se désengager. Voici
-  comment philanthropie, fondations et ONG détruisent la démocratie - et ce
-  qu'on peut faire."
-excerptEn: "Food banks have existed for 44 years. They never disappeared - they
-  grew 82% since 2019. Charity is not a solution to poverty: it is the MECHANISM
-  that lets the State disengage. Here is how philanthropy, foundations, and NGOs
-  destroy democracy - and what we can do about it."
+  disparu - leur fréquentation a environ doublé depuis 2019. La charité n'est
+  pas une solution à la pauvreté : c'est le MÉCANISME qui permet à l'État de se
+  désengager. Voici comment philanthropie, fondations et ONG détruisent la
+  démocratie - et ce qu'on peut faire."
+excerptEn: "Food banks have existed for 44 years. They never disappeared - their
+  use has roughly doubled since 2019. Charity is not a solution to poverty: it is
+  the MECHANISM that lets the State disengage. Here is how philanthropy,
+  foundations, and NGOs destroy democracy - and what we can do about it."
 category: Démocratie & Société
 date: 2026-09-17
 status: published
@@ -55,8 +55,8 @@ Les premières banques alimentaires au Canada ont ouvert en 1981. Elles étaient
 
 44 ans plus tard :
 
-- **2 millions** de visites par mois (2024)
-- **+82%** depuis 2019
+- **2,2 millions** de visites en mars 2025
+- **environ +99 %** depuis 2019 (la fréquentation a doublé)
 - **18,4%** des ménages canadiens en insécurité alimentaire (2023, contre 12,7% en 2019)
 - **62%** des banques alimentaires ont des sponsors corporatifs majeurs
 
@@ -69,6 +69,13 @@ Les banques alimentaires ne sont PAS une solution temporaire. Elles sont devenue
 
 Comme l'écrit le chercheur Graham Riches : « Les banques alimentaires sont devenues les piliers d'un filet de sécurité sociale privatisé, sous-financé, et non-démocratique. »
 
+> **Approfondir : ce que la recherche dit des banques alimentaires**
+>
+> Graham Riches (*Food Banks and the Welfare Crisis*) et des travaux plus récents (SAGE, 2022) documentent le même glissement : une solution d'urgence devenue une **institution permanente**, sous-financée et **non démocratique**, où la **domination corporative** (62 % de sponsors) transforme l'aide en vitrine de marque. Leur existence **déplace la responsabilité** de l'État vers le don. Il faut le dire sans ambiguïté : ce constat ne blâme pas les bénévoles ; il critique l'**institution** et le système qui la rend nécessaire.
+>
+> - Graham Riches, *Food Banks and the Welfare Crisis*, 2002.
+> - *Corporate Domination of Food Banks*, SAGE, 2022.
+
 ## La philanthropie des milliardaires : un abri fiscal, pas de la générosité
 
 Les grandes fondations - Gates (50 G$), Rockefeller, Weston, Thomson - sont présentées comme des modèles de générosité.
@@ -80,6 +87,12 @@ En réalité, la philanthropie des milliardaires est :
 Quand un milliardaire donne des actions à sa fondation, il ne déclenche **AUCUN gain en capital**. L'impôt qu'il aurait dû payer sur la vente de ces actions est définitivement effacé. Le public subventionne ce « don » à hauteur de 53% (taux marginal supérieur).
 
 L'Institute for Policy Studies a calculé que pour chaque dollar donné par un milliardaire états-unien, **74 cents** proviennent des contribuables - en impôts non perçus.
+
+> **Approfondir : la philanthropie comme abri fiscal**
+>
+> Le rapport *The True Cost of Billionaire Philanthropy* (Institute for Policy Studies, 2023) estime la **subvention publique directe** aux dons à environ **111 G$/an**, dont **73,34 G$** de recettes perdues en 2022 par les déductions caritatives, avant même de compter les **gains en capital** non imposés sur les actions données. Le mécanisme est simple : donner des actions appréciées n'entraîne **aucun impôt sur le gain en capital**, tout en ouvrant droit à une déduction. Nuance de méthode : le chiffre exact dépend des conventions, mais l'**ordre de grandeur** - des dizaines de milliards par an - est robuste. Le public subventionne des fondations privées qu'aucun électeur ne dirige.
+>
+> - Institute for Policy Studies, *The True Cost of Billionaire Philanthropy*, 2023.
 
 ### 2. Un pouvoir politique sans mandat démocratique
 
@@ -166,7 +179,12 @@ Et les droits ne se quémandent pas dans une banque alimentaire avec un logo de 
 
 👉 **[Accéder au simulateur](/simulator)** - activer le mode expert, section « Dépolitisation & Démocratie »
 
-👉 **[Consulter le glossaire](/glossaire)** - 120+ termes documentés et sourcés
+👉 **[Consulter le glossaire](/glossaire)** - 130+ termes documentés et sourcés
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : complexe de la charité industrielle](/glossaire#charity-industrial-complex), [philanthrocapitalisme](/glossaire#philanthrocapitalism) et [banques alimentaires](/glossaire#food-banks).
+> - [Nebula Forge : l'entraide qui cache la défaillance](/blog/entraide-defaillance-systemique-benevoles-etat) et [le chiffrage du programme](/blog/chiffrage-programme-financement-montreal).
 
 ---
 

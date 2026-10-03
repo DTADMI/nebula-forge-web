@@ -14,6 +14,13 @@ In other words: when heredity is presented as the natural order of things, we ar
 
 What does the law of blood measure? A lineage. That is useful for an inheritance, an estate, a name. It is not a measure of what you are politically. A child born in Montreal to Quebec parents, raised abroad, who does not speak French, does not know Quebec and will never return, is a full citizen. A person who has lived here for twenty years, who knows its winters, its neighbourhoods, its services, who pays tax on every paycheque, is not. The first counts in the demos; the second does not. That is absurd, and it is unjust.
 
+> **Go deeper: ius soli, ius sanguinis, ius domicilii**
+>
+> Three principles structure nationality law: **soil** (being born on the territory), **blood** (filiation) and **domicile** (residence). Patrick Weil and the *Law and History Review* show that the soil/blood duo, presented as immemorial, is a **nineteenth-century fabrication**; domicile, older, was marginalized as the nation closed in. Contemporary debate (Carens, Bauböck) **rehabilitates *ius domicilii***. None of the three is neutral: each decides, silently, who "we" are.
+>
+> - Patrick Weil, *Qu'est-ce qu'un Francais ?*, 2002.
+> - *Inventing Birthright*, Law and History Review.
+
 The law of blood has a darker face still. Pushed to its limit, it becomes an **ethnic law**, an instrument of cleansing. In Kuwait, Bahrain, and the Emirates, citizenship revocation has served, since 2011, to punish dissent and minorities (the bidoon, Shia communities): citizens become foreigners in their own country. In the Dominican Republic, Constitutional Court ruling **TC/0168/13 (2013)** retroactively stripped tens of thousands of Dominicans of Haitian descent, born on Dominican soil, of their nationality, leaving many **stateless**. In Myanmar, the 1982 citizenship law made the Rohingya stateless, the administrative precondition for genocide. In all three cases, blood and ethnicity decided who legally existed.
 
 Hannah Arendt named the consequence: to be stripped of nationality is to be stripped of the **"right to have rights."** Without a state to recognize you, you no longer exist before other states. The law of blood is not a tradition; it is a power: the power to take the world away from you.
@@ -25,6 +32,13 @@ Canada likes to tell itself it is an open country of immigration. Its nationalit
 More recently, the **Strengthening Canadian Citizenship Act (Bill C-24, 2014)** allowed the revocation of dual nationals' citizenship on "national security" grounds, creating a category of diminished citizens: "paper" Canadians who could be expelled. **Bill C-6**, given Royal Assent on 19 June 2017 and in force on 11 October 2017, repealed those grounds. The parenthesis lasted three years. It proved one thing: a revocable citizenship is not a citizenship, it is a permit.
 
 In the United Kingdom, the practice kept expanding. According to the House of Commons Library, more than **1,500 deprivation orders** were issued between 2010 and 2024; about **220** were made on "public good" grounds between 2010 and 2022, peaking at **104 in 2017**. The case of Shamima Begum made visible a machinery that almost always hits people of foreign origin and racialized people: one cannot be made stateless by this route, so the state carefully picks those who have another nationality to lose. The state chooses its outcasts.
+
+> **Go deeper: citizenship stripping, by the numbers**
+>
+> In the United Kingdom, more than **1,500 deprivation orders** were issued between 2010 and 2024; about **212** were made on "national security" grounds between 2006 and 2020 - placing the country **second worldwide** behind Bahrain. Research by the Runnymede Trust (*Stripped: The Citizenship Divide*, 2024) estimates that racialized people are about **twelve times more at risk** of having their nationality removed. The mechanism is clear: because stripping cannot produce statelessness, one selects those who have **another nationality to lose**. The selectivity is not a side effect: it is the mechanism itself.
+>
+> - Runnymede Trust, *Stripped: The Citizenship Divide*, 2024.
+> - UPR Info, *United Kingdom* (212 national-security deprivations).
 
 ## Prison must not be civil death
 
@@ -54,6 +68,12 @@ This is not an administrative detail, it is a democratic deficit. Immigrant peop
 
 And this must be said without erasing a longer history. On this territory, Indigenous nations have exercised their own right to decide who is a member since long before Europeans arrived. The law of the **Kanien'kehá:ka of Kahnawà:ke** states the principle: each nation's **inherent right** to determine its own membership. A citizenship grounded in residence must coexist with those sovereignties, not cover them over. Recognizing the right to decide together also means recognizing the right of First Peoples to decide at home.
 
+> **Go deeper: the inherent right of Indigenous nations**
+>
+> The law of the **Kanien'keha:ka of Kahnawa:ke** states the **inherent right** of the nation to determine its own membership - a principle that precedes the Canadian state and does not ask its permission. This is the limit of any unilateral citizenship reform: a citizenship grounded in residence must **coexist** with those sovereignties, not cover them over. One does not decolonize by imposing a new criterion from above; one does it by recognizing peoples' right to decide at home.
+>
+> - *Kanien'keha:ka of Kahnawa:ke Law* (inherent right to determine membership).
+
 ## What we propose
 
 Concretely, our position comes down to five simple rules.
@@ -75,6 +95,11 @@ Fraud first. It must be punished, like any lie before the state. But punishing a
 Security next. The gravest cases are tried and convicted by ordinary courts; deprivation does not add a sentence, it adds a **disguised expulsion**, by picking those who have another nationality to lose. This is precisely what Canada understood when it repealed the national-security grounds in 2017.
 
 The "value" of citizenship, finally. The idea that making it harder makes it more precious is false and dangerous. A citizenship that must be earned is an unequal citizenship: it ranks people and weakens those who need it most. Its value comes not from the difficulty of obtaining it, but from the **equality** it guarantees. An easy citizenship is not a cheap citizenship: it is a just one.
+
+> **Further reading**
+>
+> - [NFW glossary: nobody is illegal](/glossaire#nobody-is-illegal), [Indigenous language revitalization](/glossaire#indigenous-language-revitalization) and [land reform](/glossaire#land-reform).
+> - [Nebula Forge: nationality is not a nature](/blog/nationalite-citoyennete-naturalisation-frontieres) and [the right to vote](/blog/droit-de-vote-suffrage-immigration-vote-naissance).
 
 ## Explore in the simulator
 

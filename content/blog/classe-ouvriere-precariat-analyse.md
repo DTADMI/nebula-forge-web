@@ -29,6 +29,19 @@ La réalité : la classe ouvrière n'a pas disparu - elle s'est **transformée**
 
 La classe ne s'est pas évaporée dans la « classe moyenne » : elle s'est **fragmentée**, pour mieux être désarmée.
 
+> **Approfondir : la classe est un rapport, pas une chose**
+>
+> E. P. Thompson (*La Formation de la classe ouvrière anglaise*, 1963) a déplacé la définition : la classe n'est pas une catégorie statistique, c'est un **rapport historique** qui se construit dans l'expérience et la lutte. La « classe en soi » (position objective) devient « classe pour soi » (conscience et organisation) par un processus, jamais donné d'avance. Conséquence politique : la classe n'est pas un état à constater, c'est une **relation à construire** - d'où l'importance de nommer et d'organiser, plutôt que d'attendre.
+>
+> - E. P. Thompson, *The Making of the English Working Class*, 1963.
+
+> **Approfondir : le précariat, une classe ? Un débat**
+>
+> Guy Standing (*Le Précariat*, 2011) propose de voir dans les travailleur·euse·s précaires une **classe en formation**, distincte du prolétariat. La thèse est utile - elle nomme une condition réelle - et discutée : des critiques marxistes (Allen, Mihci) objectent que les intérêts du précariat et de la classe ouvrière ne sont pas assez opposés pour fonder deux classes, et qu'y voir une « nouvelle classe » peut **diviser** la lutte. Le point solide : le précariat est une **fraction** de la classe, pas une remplaçante. Nommer la précarité n'exige pas de renoncer à la classe.
+>
+> - Guy Standing, *The Precariat: The New Dangerous Class*, 2011.
+> - Kieran Allen, *The Precariat: New Class or Bogus Concept?*, 2014.
+
 ## La méritocratie : le mythe qui divise
 
 Le grand mythe de la « classe moyenne » repose sur un autre mythe : la **méritocratie**. « Si tu travailles dur, tu réussiras ; si tu échoues, c'est ta faute. » Ce mythe fait croire à chacun·e qu'iel est une exception en devenir - un·e futur·e patron·ne - et non un·e exploité·e.
@@ -68,6 +81,11 @@ La réalité : la mobilité sociale est en réalité **très faible**. Les enfan
 **5. L'autogestion.** Les travailleur·euse·s, pas les patron·ne·s, doivent décider de la production (voir [notre note sur le syndicalisme](/blog/syndicalisme-histoire-mythes-strategies-gauche)).
 
 La classe n'est pas morte. Elle est **désarmée** - fragmentée, précarisée, culpabilisée. La réarmer, c'est la tâche première d'un mouvement qui se veut communiste.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : exploitation du travail](/glossaire#labor-exploitation), [démocratie au travail](/glossaire#workplace-democracy) et [partage du travail](/glossaire#job-sharing).
+> - [Nebula Forge : l'aliénation](/blog/alienation-travail-sens-marx) et [le syndicalisme](/blog/syndicalisme-histoire-mythes-strategies-gauche).
 
 ## Explorez dans le simulateur
 

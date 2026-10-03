@@ -14,6 +14,13 @@ The business of false hope now has two faces:
 
 **1. Wellness.** Crystals that "heal", "manifestation" (thinking hard to attract money), "detox" diets without scientific basis, quantum therapies, "energy healing". The bestseller *The Secret* (2006) sold the "**law of attraction**" - the idea that positive thinking literally attracts what one desires. It is **pseudoscience**: no study supports these claims. But it sells.
 
+> **Go deeper: Goop, $145,000 in fines and 90% of products unsupported**
+>
+> In 2018, ten California district attorneys obtained a **$145,000 settlement** from Goop over unsubstantiated claims about three products, including the jade and quartz "vaginal" eggs. A physician reviewed **161 products** from the brand: about **90%** were backed by no science. The mechanism is instructive: wellness thrives in a **regulatory grey zone** (supplements are far less regulated than medicines) and on trust in a celebrity. The law can strike, but a $145,000 fine remains derisory against the revenue generated.
+>
+> - Orange County District Attorney, *Consumer protection settlement regarding Goop*, 2018.
+> - New York Times, *Goop agrees to pay $145,000 for 'unsubstantiated' claims*, 2018.
+
 **2. Self-help (personal development).** Life coaches, the "5 AM club", "mindset", "find your passion", "be the best version of yourself". Again: a seductive **discourse**, and a thriving **market** - books, seminars, trainings, coach "certifications", promising to reveal you to yourself.
 
 ## The deep causes: why we let it happen
@@ -29,6 +36,13 @@ Why do these sellers of hope thrive? The causes are **structural**, not individu
 **4. The ideology of the "entrepreneur of the self".** Neoliberalism taught us we are **businesses of ourselves** (Foucault, Brown): to optimize, to "improve", to "perform". Self-help is the **ideology** of this entrepreneur of the self - and it **blames the individual**: if you fail, if you are sick, if you are poor, it is because you did not "think positive" enough. This is "**victim-blaming**", disguised as wisdom.
 
 **5. "Conspirituality": wellness meets the far right.** Naomi Klein, in *Doppelganger* (2023), documented the most worrying convergence: during COVID, **life coaches, chiropractors, ayurvedic healers** began relaying **QAnon** content, "great replacement" theories, anti-vax tirades. This is the "**mirror world**": wellness, which claimed to care for the body, slid toward conspiracy. The reason is structural: wellness and conspiracy share the same **distrust of science and institutions**, the same cult of the **self** against the **collective**.
+
+> **Go deeper: conspirituality, a bridge to the far right**
+>
+> Naomi Klein (*Doppelganger*, 2023) documents the convergence: during COVID, wellness figures - coaches, chiropractors, healers - relayed **QAnon** content, "great replacement" claims, anti-vax tirades. The *Conspirituality* collective maps this junction. Why the kinship? Both worlds share a **distrust of science and institutions** and a cult of the self. The necessary nuance: most people who practise wellness are not conspiracists; it is a **fringe** that radicalizes - but a loud and profitable fringe, amplified by algorithms.
+>
+> - Naomi Klein, *Doppelganger: A Trip into the Mirror World*, 2023.
+> - Remski, Walker & Beres, *Conspirituality*.
 
 ## What they tell us / The reality
 
@@ -83,6 +97,11 @@ Why do these sellers of hope thrive? The causes are **structural**, not individu
 **6. Against conspirituality -> science as a common good.** Defend **public**, accessible science, against the distrust that feeds conspiracy - and against the privatization that discredits it.
 
 The lesson is simple: **snake-oil sellers do not thrive because people are gullible. They thrive because the system creates needs (meaning, health, hope) it refuses to satisfy - then sells counterfeits.** The answer is not to scorn those who buy: it is to **satisfy the real needs** - through public health, education, and solidarity. Where there is a real collective meaning, false hope has no market.
+
+> **Further reading**
+>
+> - [NFW glossary: misinformation](/glossaire#misinformation) and [media literacy](/glossaire#media-literacy).
+> - [Nebula Forge: the pillars of irrationality](/blog/piliers-irrationalite-humaine-magie-dualisme-simplification) and [mental health and meaning](/blog/sante-mentale-sens-capitalisme).
 
 ## Explore in the simulator
 

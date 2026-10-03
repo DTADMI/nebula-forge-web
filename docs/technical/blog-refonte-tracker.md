@@ -13,8 +13,8 @@
 | Statut | Nb | Lot |
 | --- | --- | --- |
 | à travailler | 6 | 1 |
-| partiel | 16 | 2 |
-| complet | 54 | 3 |
+| partiel | 17 | 2 |
+| complet | 53 | 3 |
 | exempt (sujet grave) | 9 | - |
 
 ## Notes
@@ -38,6 +38,7 @@
 | 1 | `justice-reparatrice-prisons-alternatives-couts-prevention` | analytique | a travailler | ✔ |
 | 2 | `adultisme-enfantisme-oppression-enfants-droits` | analytique | partiel | ✔ |
 | 2 | `avant-capitalisme-archeologie-du-possible-economie-morale` | narratif | partiel | ✔ |
+| 2 | `classe-ouvriere-precariat-analyse` | analytique | partiel | ✔ |
 | 2 | `colonialisme-vert-mythe-eden-africain` | refutatif | partiel | ✔ |
 | 2 | `cynisme-intelligence-pose-dialogue` | refutatif | partiel | ✔ |
 | 2 | `elections-quebec-2026-climat-premieres-nations` | analytique | partiel | ✔ |
@@ -62,11 +63,10 @@
 | 3 | `autonomie-alimentaire-souverainete-agriculture` | analytique | complet | ✔ |
 | 3 | `banque-publique-logement-social-financement` | chaleureux | complet | ✔ |
 | 3 | `bataille-non-votants-gauche-campagne-terrain` | narratif | complet | ✔ |
-| 3 | `business-bien-etre-developpement-personnel-gourous` | satirique | complet |  |
+| 3 | `business-bien-etre-developpement-personnel-gourous` | satirique | complet | ✔ |
 | 3 | `capitalisme-sante-systeme-medical` | analytique | complet |  |
-| 3 | `charite-depolitisation-democratie-services-publics` | analytique | complet |  |
-| 3 | `citoyennete-vs-nationalite-residence` | analytique | complet |  |
-| 3 | `classe-ouvriere-precariat-analyse` | analytique | complet |  |
+| 3 | `charite-depolitisation-democratie-services-publics` | analytique | complet | ✔ |
+| 3 | `citoyennete-vs-nationalite-residence` | analytique | complet | ✔ |
 | 3 | `climat-ecosocialisme-transition` | analytique | complet |  |
 | 3 | `dark-patterns-democratie-directive-premiere` | satirique | complet |  |
 | 3 | `de-marchandiser-services-imposes-etat` | analytique | complet |  |

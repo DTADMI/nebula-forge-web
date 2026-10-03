@@ -47,6 +47,13 @@ Food banks are NOT a temporary solution. They have become **permanent institutio
 
 As researcher Graham Riches writes: "Food banks have become the pillars of a privatized, under-funded, and non-democratic social safety net."
 
+> **Go deeper: what research says about food banks**
+>
+> Graham Riches (*Food Banks and the Welfare Crisis*) and more recent work (SAGE, 2022) document the same slide: an emergency solution turned into a **permanent institution**, under-funded and **non-democratic**, where **corporate domination** (62% sponsors) turns aid into brand exposure. Their existence **shifts responsibility** from the State onto donation. It must be said without ambiguity: this finding does not blame volunteers; it criticizes the **institution** and the system that makes it necessary.
+>
+> - Graham Riches, *Food Banks and the Welfare Crisis*, 2002.
+> - *Corporate Domination of Food Banks*, SAGE, 2022.
+
 ## Billionaire philanthropy: a tax shelter, not generosity
 
 The big foundations - Gates (50 G$), Rockefeller, Weston, Thomson - are presented as models of generosity.
@@ -58,6 +65,12 @@ In reality, billionaire philanthropy is:
 When a billionaire donates shares to their foundation, they trigger **NO capital gains**. The tax they would have paid on selling those shares is permanently erased. The public subsidizes this "gift" at 53% (top marginal rate).
 
 The Institute for Policy Studies calculated that for every dollar given by an American billionaire, **74 cents** come from taxpayers - in foregone taxes.
+
+> **Go deeper: philanthropy as a tax shelter**
+>
+> The report *The True Cost of Billionaire Philanthropy* (Institute for Policy Studies, 2023) estimates the **direct public subsidy** to donations at about **$111B a year**, including **$73.34B** of revenue lost in 2022 through charitable deductions, before even counting the **capital gains** not taxed on donated shares. The mechanism is simple: giving appreciated shares triggers **no tax on the capital gain**, while opening a deduction. A methodological nuance: the exact figure depends on conventions, but the **order of magnitude** - tens of billions a year - is robust. The public subsidizes private foundations that no voter directs.
+>
+> - Institute for Policy Studies, *The True Cost of Billionaire Philanthropy*, 2023.
 
 ### 2. Political power without democratic mandate
 
@@ -144,7 +157,12 @@ And rights are not begged for in a food bank with a Loblaws logo on the door. Th
 
 👉 **[Open the simulator](/simulator)** - enable expert mode, "Depoliticization & Democracy" section
 
-👉 **[Browse the glossary](/glossaire)** - 120+ documented and sourced terms
+👉 **[Browse the glossary](/glossaire)** - 130+ documented and sourced terms
+
+> **Further reading**
+>
+> - [NFW glossary: charity-industrial complex](/glossaire#charity-industrial-complex), [philanthrocapitalism](/glossaire#philanthrocapitalism) and [food banks](/glossaire#food-banks).
+> - [Nebula Forge: the mutual aid that hides the failure](/blog/entraide-defaillance-systemique-benevoles-etat) and [costing the program](/blog/chiffrage-programme-financement-montreal).
 
 ---
 
