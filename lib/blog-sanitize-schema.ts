@@ -16,6 +16,6 @@ export const blogSanitizeSchema: Schema = {
       ...(defaultSchema.attributes?.summary ?? []),
       ["className", "blog-deepdive-summary"],
     ],
-    nav: [["className", "blog-more"]],
+    nav: [["className", "blog-more"], "ariaLabel"],
   },
 };
