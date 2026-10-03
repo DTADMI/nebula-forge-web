@@ -31,6 +31,13 @@ C'est rationnel, à court terme. Mais c'est une **trahison de la démocratie**, 
 - **Qui vote ?** Les données (400 millions de bulletins analysés, PLOS One) sont écrasantes : votent surtout les **45-64 ans**, les **diplômé·e·s**, les **propriétaires**, les **riches**, les **Blancs** - le fameux profil « WEIRD » (occidental, éduqué, industrialisé, riche, démocratique). Les jeunes, les pauvres, les locataires, les racisé·e·s, les immigré·e·s votent **beaucoup moins**.
 - **Conséquence** : les politiques servent celles et ceux qui votent. On construit des politiques pour les retraité·e·s propriétaires, pas pour les jeunes locataires. Et le cercle vicieux se referme : les non-votants, ignorés, se sentent encore plus exclus - et votent encore moins.
 
+> **Approfondir : qui sont les non-votants**
+>
+> La plus vaste étude sur le sujet (PLOS One, 2022) analyse environ **400 millions de bulletins validés** aux États-Unis et documente des écarts de participation **profonds et géographiques** : la participation varie fortement selon la race, l'âge, le revenu et le quartier. Attention à ne pas faire des non-votants un bloc homogène : leurs raisons sont multiples (désaffiliation, obstacles pratiques, sentiment d'impuissance, déménagement, privation de droits). Mais une chose est constante : celles et ceux qui votent le moins sont aussi celles et ceux que les politiques publiques servent le moins. Ce n'est pas une fatalité d'apathie : c'est un **résultat** - et donc quelque chose qui se change.
+>
+> - *400 million voting records show profound racial and geographic disparities in voter turnout*, PLOS One, 2022.
+> - Knight Foundation, *The Untold Story of American Non-Voters*.
+
 Laisser gagner le statu quo, c'est **laisser gagner les dominants** - et la gauche, en courant après les « électeurs probables », court après le centre, s'éloigne de sa base, et **perd**.
 
 ## La preuve scientifique : la conversation profonde marche, le reste ne sert à rien
@@ -39,7 +46,20 @@ Il y a une découverte récente, et elle est décisive. Une méta-analyse de **4
 
 Mais il y a une exception, et elle change tout : le **deep canvassing** (« porte-à-porte profond »). Broockman & Kalla ont montré qu'une **conversation longue, empathique et sans jugement** - où l'on écoute la personne, où l'on échange des récits, sans la sermonner - **change durablement les opinions** (sur l'immigration, sur les préjugés), pendant des mois. La différence entre le contact superficiel (effet zéro) et la conversation profonde (effet durable) est la **clé** de tout.
 
+> **Approfondir : le deep canvassing, ce que la science démontre**
+>
+> L'expérience fondatrice (Broockman & Kalla, *Science*, 2016) a eu lieu porte-à-porte en Floride du Sud : une seule conversation d'environ **dix minutes**, centrée sur la prise de perspective et l'échange de récits sans jugement, a réduit durablement les préjugés envers les personnes trans - l'effet tenant encore **au moins trois mois plus tard**. Trois expériences de terrain pré-enregistrées ont ensuite reproduit le résultat sur les attitudes envers les immigrant·e·s sans papiers (*Reducing Exclusionary Attitudes*, 2020). La nuance : le deep canvassing n'est pas un script magique ; il demande du **temps**, des bénévoles formé·e·s et une posture d'écoute authentique. C'est précisément ce qui le distingue du démarchage et explique pourquoi il marche là où la publicité échoue.
+>
+> - Broockman & Kalla, *Durably reducing transphobia*, Science, 2016.
+> - Broockman & Kalla, *Reducing Exclusionary Attitudes Through Interpersonal Conversation*, 2020.
+
 Autrement dit : **ce n'est pas « frapper aux portes » qui marche. C'est écouter, vraiment, et parler d'égal à égal.** La gauche a, depuis toujours, cette arme - et elle l'a abandonnée pour des sondages.
+
+> **Approfondir : le contact classique ne convainc pas**
+>
+> La méta-analyse de référence (Kalla & Broockman, *American Political Science Review*, 2018) rassemble **49 expériences de terrain** menées lors d'élections générales. Conclusion : l'effet moyen du contact de campagne classique (publicités, appels, brefs passages) sur le choix final est **proche de zéro**. Les auteurs identifient des exceptions limitées (certains contacts de qualité, certains publics), mais le message d'ensemble est net : dépenser en publicité pour « convaincre » est un mauvais calcul. Ce constat déplace la question : si convaincre est si difficile, autant **écouter** - et c'est précisément ce que le deep canvassing fait.
+>
+> - Kalla & Broockman, *The Minimal Persuasive Effects of Campaign Contact in General Elections*, APRS, 2018.
 
 ## Ce que fait la gauche qui gagne
 
@@ -82,6 +102,11 @@ C'est cette méthode que Mamdani, LFI et les autres ont appliquée. Ce n'est pas
 La gauche a une tentation mortelle : croire qu'elle gagnera en lissant son message, en courtisant le centre, en imitant la droite, en dépensant en publicité. C'est faux, et la science le dit. **Ce qui gagne, c'est le terrain. Ce qui gagne, c'est d'aller vers les gens, de les écouter, de leur parler d'égal à égal, et de les organiser.**
 
 Les abstentionnistes ne sont pas « apathiques » : iels attendent qu'on vienne enfin leur parler, au lieu de les sonder. La gauche qui les ignore perd. La gauche qui va vers elleux gagne - et, surtout, **reconstruit la démocratie** là où elle est le plus malade : chez celles et ceux qui n'y croient plus.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : budget participatif](/glossaire#participatory-budget), [dépolitisation](/glossaire#depoliticization) et [planification démocratique](/glossaire#democratic-planning).
+> - [Nebula Forge : le droit de vote](/blog/droit-de-vote-suffrage-immigration-vote-naissance) et [la démocratie directe](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).
 
 ## Explorez dans le simulateur
 
