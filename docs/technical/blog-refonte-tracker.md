@@ -52,7 +52,7 @@
 | 2 | `tunnel-accumulation-force-exploitation-legale` | satirique | partiel | ✔ |
 | 2 | `welcome-to-nebula-forge` | analytique | partiel | ✔ |
 | 2 | `zonage-pietonnisation-ville-marchable` | analytique | partiel | ✔ |
-| 3 | `alienation-travail-sens-marx` | chaleureux | complet |  |
+| 3 | `alienation-travail-sens-marx` | chaleureux | complet | ✔ |
 | 3 | `amitie-relation-democratique-neoliberalisme` | chaleureux | complet |  |
 | 3 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | chaleureux | complet |  |
 | 3 | `annihilation-nuance-capitalisme-pensee-binaire` | refutatif | complet |  |

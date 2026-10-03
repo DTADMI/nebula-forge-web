@@ -20,6 +20,13 @@ Graeber showed the absurdity: capitalism, which claims to be the system of effic
 
 The result is a specific suffering: not the fatigue of overwork, but the **void** of working for nothing. Graeber cites thousands of testimonies: people paid to do nothing useful, who feel **annulled**.
 
+> **Go deeper: bullshit jobs, an open debate**
+>
+> The figure of "40% of useless jobs" comes from self-reported polls (YouGov, 37% in the United Kingdom), and the methodological critique is real. A study of European working-conditions surveys (2021) finds little support for Graeber's precise hypotheses; another, on the 2015 American survey, partly confirms his thesis. In other words: the **phenomenon** exists - many people judge their work socially useless - but its **measurement** and explanation are disputed. The concept retains value: it names a suffering that employment statistics make invisible.
+>
+> - *Alienation Is Not 'Bullshit': An Empirical Critique of Graeber's Theory of BS Jobs*, Work, Employment and Society, 2021.
+> - *'Bullshit' After All? Why People Consider Their Jobs Socially Useless*, 2023.
+
 ## What they tell us / The reality
 
 ### Myth 1: "Work sets you free"
@@ -33,6 +40,13 @@ The result is a specific suffering: not the fatigue of overwork, but the **void*
 **What they tell us**: work has always been a constraint, that's life.
 
 **The reality**: the distinction between "work" (creative expression) and "job" (selling one's time) is crucial. **Work** is as old as humanity and can be a joy; the **job** - selling your time to a boss - is a recent, alienating invention. (See [our archaeology of the possible](/blog/avant-capitalisme-archeologie-du-possible-economie-morale).)
+
+> **Go deeper: work versus job, an old distinction**
+>
+> Andre Gorz (*Critique of Economic Reason*, 1988) shows that what we call "work" is an **invention of modernity**: the form we know - measured, sold, placed at the centre of life - was generalized with industrialism. It is conflated neither with the chores needed for life, nor with free labour. Paul Lafargue, as early as 1880, denounced in *The Right to Be Lazy* a "morbid passion for work" turned against workers. The distinction is therefore no philosophical nicety: it tells us where to strike. People are not freed by being promised "a job"; they are freed by regaining control of their work and of the time of their lives.
+>
+> - Andre Gorz, *Critique of Economic Reason*, 1988.
+> - Paul Lafargue, *The Right to Be Lazy*, 1880.
 
 ### Myth 3: "Bullshit jobs are an exaggeration"
 
@@ -63,5 +77,10 @@ The CSGU (lifetime wage) module, reduced working time, and self-management, in o
 > Work is not the problem. Not being its master is.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: workplace democracy](/glossaire#workplace-democracy), [worker cooperative](/glossaire#worker-cooperative) and [job sharing](/glossaire#job-sharing).
+> - [Nebula Forge: mental health and meaning](/blog/sante-mentale-sens-capitalisme) and [unionism](/blog/syndicalisme-histoire-mythes-strategies-gauche).
 
 **Sources**: Marx, *Economic and Philosophic Manuscripts of 1844* (the four alienations) · Graeber, *Bullshit Jobs* (2018, ~40% of jobs judged useless) · Fromm, *The Sane Society* (1955) · Gorz, *Critique of Economic Reason* (1988) · Lafargue, *The Right to Be Lazy* (1880) · Braverman, *Labor and Monopoly Capital* (1974).

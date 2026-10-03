@@ -39,6 +39,13 @@ Graeber a montré l'absurdité : le capitalisme, qui se prétend le système de 
 
 Le résultat est une souffrance spécifique : non pas la fatigue de trop travailler, mais le **vide** de travailler pour rien. Graeber cite des milliers de témoignages : des gens payés à ne rien faire d'utile, qui se sentent **niés**.
 
+> **Approfondir : les bullshit jobs, un débat ouvert**
+>
+> Le chiffre de « 40 % d'emplois inutiles » vient de sondages déclaratifs (YouGov, 37 % au Royaume-Uni), et la critique méthodologique est réelle. Une étude sur les enquêtes européennes sur les conditions de travail (2021) trouve peu de soutien aux hypothèses précises de Graeber ; une autre, sur l'enquête états-unienne de 2015, en confirme partiellement la thèse. Autrement dit : le **phénomène** existe - beaucoup de gens jugent leur travail socialement inutile - mais sa **mesure** et son explication sont disputées. Le concept garde une valeur : il nomme une souffrance que les statistiques d'emploi invisibilisent.
+>
+> - *Alienation Is Not 'Bullshit': An Empirical Critique of Graeber's Theory of BS Jobs*, Work, Employment and Society, 2021.
+> - *'Bullshit' After All? Why People Consider Their Jobs Socially Useless*, 2023.
+
 ## Ce qu'on nous dit / La réalité
 
 ### Mythe 1 : « Le travail rend libre »
@@ -52,6 +59,13 @@ Le résultat est une souffrance spécifique : non pas la fatigue de trop travail
 **Ce qu'on nous dit** : le travail a toujours été une contrainte, c'est la vie.
 
 **La réalité** : la distinction entre « travail » (expression créative) et « emploi » (vente de son temps) est capitale. Le **travail** est aussi vieux que l'humanité et peut être une joie ; l'**emploi** - vendre son temps à un patron - est une invention récente et aliénante. (Voir [notre archéologie du possible](/blog/avant-capitalisme-archeologie-du-possible-economie-morale).)
+
+> **Approfondir : travail contre emploi, une distinction ancienne**
+>
+> André Gorz (*Métamorphoses du travail*, 1988) montre que ce que nous appelons « travail » est une **invention de la modernité** : la forme que nous connaissons - mesurée, vendue, placée au centre de la vie - a été généralisée avec l'industrialisme. Elle ne se confond ni avec les besognes nécessaires à la vie, ni avec le labeur libre. Paul Lafargue, dès 1880, dénonçait dans *Le Droit à la paresse* une « passion morbide pour le travail » retournée contre les travailleur·euse·s. La distinction n'est donc pas une coquetterie philosophique : elle indique où frapper. On ne libère pas les gens en leur promettant « un emploi » ; on les libère en leur rendant la maîtrise de leur travail et du temps de leur vie.
+>
+> - André Gorz, *Métamorphoses du travail : critique de la raison économique*, 1988.
+> - Paul Lafargue, *Le Droit à la paresse*, 1880.
 
 ### Mythe 3 : « Les bullshit jobs, c'est une exagération »
 
@@ -82,5 +96,10 @@ Le module CSGU (salaire à vie), la réduction du temps de travail et l'autogest
 > Le travail n'est pas le problème. C'est de ne pas en être maître.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : démocratie au travail](/glossaire#workplace-democracy), [coopérative de travail](/glossaire#worker-cooperative) et [partage du travail](/glossaire#job-sharing).
+> - [Nebula Forge : la santé mentale et le sens](/blog/sante-mentale-sens-capitalisme) et [le syndicalisme](/blog/syndicalisme-histoire-mythes-strategies-gauche).
 
 **Sources** : Marx, *Manuscrits de 1844* (les quatre aliénations) · Graeber, *Bullshit Jobs* (2018, ~40 % d'emplois jugés inutiles) · Fromm, *La Société saine* (1955) · Gorz, *Métamorphoses du travail* (1988) · Lafargue, *Le Droit à la paresse* (1880) · Braverman, *Travail et capitalisme monopoliste* (1974).
