@@ -1,5 +1,11 @@
 Our economic redistribution simulator moves to **version 4** - a major overhaul that turns a tax tool into a true **interactive public-policy laboratory**.
 
+> **Go deeper: a simulator is not a prediction**
+>
+> A simulator does not tell the future: it makes **mechanisms** and orders of magnitude visible. Each slider encodes an assumption (elasticity, behaviour, cost) that can be debated, and each result is an **estimate**, not a measurement. The tool's value is testing coherence: if we want such-and-such social protection, what level of taxation is needed, and on what? It is a calculator of trade-offs, not a crystal ball. The figures also change with every revision of the sources (Statistics Canada, PBO, Revenu Quebec).
+>
+> - See the blog: [costing the program](/blog/chiffrage-programme-financement-montreal).
+
 ## 🧭 An economic spectrum instead of binary scenarios
 
 No more 6 predefined scenarios. The simulator now offers a **continuous 0-to-100 slider** - from ultra-capitalism (flat tax, zero wealth tax) to integral socialism (UBI 2500$/month, full nationalizations).
@@ -91,7 +97,7 @@ Deconstructing the "old stock" myth (a racist 19th-century construct). No one is
 
 Solutions: CBC funding 1.2G$ → 2G$, a local-journalism fund taxed on GAFAM (Australian model), a 15% ownership cap, journalistic cooperatives (CN2i model), mandatory media literacy (Finland model - #1 in disinformation resistance).
 
-## 📚 A glossary of 80+ sourced terms
+## 📚 A glossary of 130+ sourced terms
 
 Every economic, philosophical, and political concept in the simulator is documented in an **integrated glossary** (Glossary tab). Tooltips on all KPIs, sliders, and controls - desktop (hover) and mobile (tap).
 
@@ -102,6 +108,19 @@ Every economic, philosophical, and political concept in the simulator is documen
 👉 **[Browse the glossary](/glossaire)**
 
 Adjust the parameters, explore the modules, compare the scenarios. The data is there, the sources are cited, the biases are documented.
+
+> **Go deeper: why a continuous slider, and not scenarios**
+>
+> Fixed scenarios give the illusion of a choice between ready-made packages. A **continuous 0-100 slider** forces you to see each position as a **mix** of policies, and to name what you keep and what you abandon. Beware the opposite trap: a spectrum does not make all positions equivalent. The blog takes a position; the simulator is there to **verify** what that position implies - and to measure what an opponent would have to admit to hold their own.
+>
+> **Go deeper: the limits of the data**
+>
+> Several indicators come from estimates (PBO, CCPA, CFIB), not certified accounts. The 85% cloud-dependency rate, the cost of interprovincial barriers (~$200B) or the net tax contribution of immigrants are **orders of magnitude**, debated. The tool cites and documents them; the reader must treat them as hypotheses to verify, not truths. That is the blog's rule (NF-RIGOR-002) applied to the interface.
+
+> **Further reading**
+>
+> - [NFW glossary: democratic planning](/glossaire#democratic-planning), [participatory economics](/glossaire#participatory-economics) and [market socialism](/glossaire#market-socialism).
+> - [Nebula Forge: a program for Montreal](/blog/programme-montreal-politique-socialisme-municipal) and [costing the program](/blog/chiffrage-programme-financement-montreal).
 
 ---
 

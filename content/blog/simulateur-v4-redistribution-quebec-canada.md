@@ -1,7 +1,7 @@
 ---
 id: simulator-v4
 order: 3
-title: "Simulateur v4 : 10 modules, 60+ termes de glossaire, un spectre
+title: "Simulateur v4 : 10 modules, 130+ termes de glossaire, un spectre
   économique complet"
 titleEn: "Simulator v4: 10 modules, 60+ glossary terms, a complete economic spectrum"
 excerpt: Le simulateur de redistribution passe en v4. Spectre communisme 0-100,
@@ -19,6 +19,12 @@ slug: simulateur-v4-redistribution-quebec-canada
 ---
 
 Notre simulateur de redistribution économique passe en **version 4** - une refonte majeure qui transforme un outil fiscal en un véritable **laboratoire de politiques publiques interactif**.
+
+> **Approfondir : un simulateur n'est pas une prédiction**
+>
+> Un simulateur ne dit pas l'avenir : il rend visibles des **mécanismes** et des ordres de grandeur. Chaque curseur encode une hypothèse (élasticité, comportement, coût) qui peut être discutée, et chaque résultat est une **estimation**, pas une mesure. L'utilité de l'outil est de tester des cohérences : si l'on veut telle protection sociale, quel niveau de prélèvement faut-il, et sur quoi ? C'est une calculatrice de compromis, pas une boule de cristal. Les chiffres changent d'ailleurs à chaque révision des sources (Statistique Canada, DPB, Revenu Québec).
+>
+> - Voir le blog : [le chiffrage du programme](/blog/chiffrage-programme-financement-montreal).
 
 ## 🧭 Un spectre économique plutôt que des scénarios binaires
 
@@ -111,7 +117,7 @@ Déconstruction du mythe « de souche » (construction raciste du 19e siècle). 
 
 Solutions : financement CBC 1,2G$ → 2G$, fonds journalisme local taxé sur les GAFAM (modèle australien), plafond de propriété 15%, coopératives journalistiques (modèle CN2i), éducation aux médias obligatoire (modèle Finlande - #1 en résistance à la désinformation).
 
-## 📚 Un glossaire de 80+ termes sourcés
+## 📚 Un glossaire de 130+ termes sourcés
 
 Chaque concept économique, philosophique et politique du simulateur est documenté dans un **glossaire intégré** (onglet Glossaire). Tooltips sur tous les KPIs, sliders et contrôles - desktop (hover) et mobile (tap).
 
@@ -122,6 +128,19 @@ Chaque concept économique, philosophique et politique du simulateur est documen
 👉 **[Consulter le glossaire](/glossaire)**
 
 Ajustez les paramètres, explorez les modules, comparez les scénarios. Les données sont là, les sources sont citées, les biais sont documentés.
+
+> **Approfondir : pourquoi un curseur continu, et non des scénarios**
+>
+> Les scénarios figés donnent l'illusion d'un choix entre paquets prêts à l'emploi. Un **curseur continu de 0 à 100** oblige à voir chaque position comme un **mélange** de politiques, et à nommer ce qu'on garde et ce qu'on abandonne. Attention au piège inverse : un spectre ne rend pas toutes les positions équivalentes. Le blog, lui, prend position ; le simulateur sert à **vérifier** ce que cette position implique - et à mesurer ce qu'un adversaire devrait admettre pour tenir la sienne.
+>
+> **Approfondir : les limites des données**
+>
+> Plusieurs indicateurs viennent d'estimations (PBO, CCPA, CFIB), pas de comptes certifiés. Le taux de 85 % de dépendance au cloud, le coût des barrières interprovinciales (~200 G$) ou la contribution fiscale nette des immigrant·e·s sont des **ordres de grandeur** discutés. L'outil les cite et les documente ; le lecteur doit les traiter comme des hypothèses à vérifier, pas comme des vérités. C'est la règle du blog (NF-RIGOR-002) appliquée à l'interface.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : planification démocratique](/glossaire#democratic-planning), [économie participative](/glossaire#participatory-economics) et [socialisme de marché](/glossaire#market-socialism).
+> - [Nebula Forge : un programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal) et [le chiffrage du programme](/blog/chiffrage-programme-financement-montreal).
 
 ---
 
