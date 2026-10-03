@@ -12,10 +12,10 @@
 
 | Statut | Nb | Lot |
 | --- | --- | --- |
-| à travailler | 9 | 1 |
+| à travailler | 8 | 1 |
 | partiel | 18 | 2 |
 | complet | 50 | 3 |
-| exempt (sujet grave) | 8 | - |
+| exempt (sujet grave) | 9 | - |
 
 ## Notes
 
@@ -23,6 +23,7 @@
 | --- | --- | --- | --- | --- |
 | - | `angles-morts-liberalisme-colonial-imperialisme` | solennel | exempt (grave) |  |
 | - | `colonialisme-peuplement-terres-volees-land-back-decolonisation` | solennel | exempt (grave) |  |
+| - | `genre-division-propagande-patriarcat-feminisme-solidarite` | solennel | exempt (grave) | ✔ |
 | - | `immigration-frontieres-xenophobie` | solennel | exempt (grave) |  |
 | - | `imperialisme-guerre-pillage-domination` | solennel | exempt (grave) |  |
 | - | `lexique-concepts-mots-lutte` | solennel | exempt (grave) |  |
@@ -34,7 +35,6 @@
 | 1 | `dictature-automobile-routes-transports-lobbys` | analytique | a travailler | ✔ |
 | 1 | `elections-municipales-montreal-2025-scrutin` | analytique | a travailler |  |
 | 1 | `finance-dette-monnaie-systeme-financier` | analytique | a travailler |  |
-| 1 | `genre-division-propagande-patriarcat-feminisme-solidarite` | analytique | a travailler |  |
 | 1 | `handicap-validisme-capitalisme` | chaleureux | a travailler | ✔ |
 | 1 | `justice-reparatrice-prisons-alternatives-couts-prevention` | analytique | a travailler |  |
 | 1 | `planification-democratique-decentralisee-participative` | analytique | a travailler |  |
