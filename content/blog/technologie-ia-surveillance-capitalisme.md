@@ -10,7 +10,7 @@ excerptEn: Our data is extracted like oil, AI replaces and watches us, and we
   are told it is 'progress'. Here is surveillance capitalism (Zuboff), what it
   does to us, and how to take it back.
 category: Démocratie & Société
-date: 2026-10-12
+date: 2026-09-17
 status: published
 slug: technologie-ia-surveillance-capitalisme
 ---

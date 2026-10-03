@@ -12,7 +12,7 @@ excerptEn: Decommodification, primitive accumulation, enclosure of the commons,
   a short definition and a link to its note. Naming is already the beginning of
   undoing.
 category: Philosophie politique
-date: 2026-10-17
+date: 2026-09-17
 status: published
 slug: lexique-concepts-mots-lutte
 ---

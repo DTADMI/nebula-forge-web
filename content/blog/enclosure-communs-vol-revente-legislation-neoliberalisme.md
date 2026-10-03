@@ -16,7 +16,7 @@ excerptEn: "Nestle pumps water for almost nothing and resells it hundreds of
   carved into concessions. One recipe, for five centuries: appropriate, resell,
   legislate."
 category: Économie politique
-date: 2026-09-21
+date: 2026-09-17
 status: published
 slug: enclosure-communs-vol-revente-legislation-neoliberalisme
 ---

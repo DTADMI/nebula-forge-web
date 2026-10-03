@@ -14,7 +14,7 @@ excerptEn: 75% of violence against women is committed by a known person - yet we
   women and men to better exploit them, and hurts everyone. Here are the causes,
   the consequences, and the solidarity that opposes it.
 category: Démocratie & Société
-date: 2026-10-04
+date: 2026-09-17
 status: published
 slug: genre-division-propagande-patriarcat-feminisme-solidarite
 ---

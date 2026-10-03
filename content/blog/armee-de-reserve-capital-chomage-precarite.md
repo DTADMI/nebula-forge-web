@@ -13,7 +13,7 @@ excerptEn: "In 2021, 4.4 million Americans quit in a month - because the
   power. Here is the most important Marxist concept never named: unemployment is
   not an accident, it is capital's fuel. And it can be abolished."
 category: Économie politique
-date: 2026-11-02
+date: 2026-09-17
 status: published
 slug: armee-de-reserve-capital-chomage-precarite
 ---

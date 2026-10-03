@@ -15,7 +15,7 @@ excerptEn: "Eleven pillars, one principle: decommodify and democratize. Housing,
   democracy, justice - here is the political program this blog has been
   building, note after note. Concrete, fundable, and assembled."
 category: Philosophie politique
-date: 2026-10-01
+date: 2026-09-17
 status: published
 slug: programme-montreal-politique-socialisme-municipal
 ---

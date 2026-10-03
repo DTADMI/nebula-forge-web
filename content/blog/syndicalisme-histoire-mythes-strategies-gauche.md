@@ -15,7 +15,7 @@ excerptEn: Unions raise wages, compress inequality and keep democracy alive at
   evidence, the debunked myths, the honest limits, and concrete left strategies
   - from Quebec to the soviets, from Mondragon to South Africa.
 category: Travail & Démocratie
-date: 2026-09-12
+date: 2026-09-17
 status: published
 slug: syndicalisme-histoire-mythes-strategies-gauche
 ---

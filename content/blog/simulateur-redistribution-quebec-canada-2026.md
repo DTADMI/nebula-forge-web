@@ -9,7 +9,7 @@ excerpt: Le top 1% détient 24% de la richesse au Canada. Et si on changeait les
 excerptEn: The top 1% holds 24% of Canada's wealth. What if we changed the tax
   rules? Explore our interactive simulator built on real 2026 data.
 category: Économie politique
-date: 2026-08-26
+date: 2026-09-17
 status: published
 slug: simulateur-redistribution-quebec-canada-2026
 ---

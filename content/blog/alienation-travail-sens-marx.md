@@ -12,7 +12,7 @@ excerptEn: You spend your life producing what you will never own, under orders
   alienation. Graeber showed half of jobs are pointless. Here is the diagnosis,
   and the exit.
 category: Philosophie politique
-date: 2026-10-18
+date: 2026-09-17
 status: published
 slug: alienation-travail-sens-marx
 ---

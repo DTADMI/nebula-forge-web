@@ -13,7 +13,7 @@ excerptEn: A doctor spends 30 to 40% of their time on tasks a nurse practitioner
   or pharmacist could do. 320 000 nurses held back. 95% of dental care
   privatized. Meanwhile, Baghdad had free public hospitals 1 200 years ago.
 category: Santé
-date: 2026-09-05
+date: 2026-09-17
 status: published
 slug: repartition-taches-monopoles-professionnels-sante
 ---

@@ -14,7 +14,7 @@ excerptEn: "We name racism, sexism, homophobia. But the oppression of the
   racism and sexism. Here are its causes, its myths, and the liberation it
   demands."
 category: Démocratie & Société
-date: 2026-10-31
+date: 2026-09-17
 status: published
 slug: adultisme-enfantisme-oppression-enfants-droits
 ---

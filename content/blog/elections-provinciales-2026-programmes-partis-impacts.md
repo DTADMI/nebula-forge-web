@@ -16,7 +16,7 @@ excerptEn: "The average rent in Montreal has doubled in ten years. Emergency
   is why QS is the best option, why the others are worse, and why QS is still
   far from perfect."
 category: Économie politique
-date: 2026-09-15
+date: 2026-09-17
 status: published
 slug: elections-provinciales-2026-programmes-partis-impacts
 ---

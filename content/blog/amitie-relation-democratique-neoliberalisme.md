@@ -15,7 +15,7 @@ excerptEn: Loneliness kills as much as 15 cigarettes a day. In 1990, 33% of
   voluntary, most egalitarian, most democratic relationship - is precisely the
   one neoliberalism destroys. Here is why, and how to take it back.
 category: Démocratie & Société
-date: 2026-09-24
+date: 2026-09-17
 status: published
 slug: amitie-relation-democratique-neoliberalisme
 ---

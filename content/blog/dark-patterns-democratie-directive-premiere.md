@@ -11,7 +11,7 @@ excerptEn: 88.2% of cookie banners violate the GDPR. Amazon earns 2.3 B$ a year
   from unwanted subscriptions. Dark patterns are not a bug - they are the engine
   of digital capitalism.
 category: Design & Société
-date: 2026-09-10
+date: 2026-09-17
 status: published
 slug: dark-patterns-democratie-directive-premiere
 ---

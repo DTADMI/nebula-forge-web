@@ -11,7 +11,7 @@ excerptEn: We are told debt is sacred, that finance creates wealth, that 'we
   can't afford it'. False. Finance is a system of extraction, and debt a weapon.
   Here is how it works, and how to take it back.
 category: Économie politique
-date: 2026-10-10
+date: 2026-09-17
 status: published
 slug: finance-dette-monnaie-systeme-financier
 ---

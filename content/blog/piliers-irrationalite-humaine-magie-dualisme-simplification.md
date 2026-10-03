@@ -10,7 +10,7 @@ excerptEn: "Magic, dualism, simplification: why our brains are wired for
   irrationality - and how capitalism exploits all three pillars around the
   clock."
 category: Philosophie politique
-date: 2026-09-10
+date: 2026-09-17
 status: published
 slug: piliers-irrationalite-humaine-magie-dualisme-simplification
 ---

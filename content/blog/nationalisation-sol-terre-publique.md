@@ -12,7 +12,7 @@ excerptEn: In Singapore, the State owns 90% of the land, and leases it. The
   nationalization - the separation of land and building - its causes, its models
   (CLT, leasehold, Henry George), and what it would change for housing.
 category: Économie politique
-date: 2026-11-05
+date: 2026-09-17
 status: published
 slug: nationalisation-sol-terre-publique
 ---

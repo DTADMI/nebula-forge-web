@@ -10,7 +10,7 @@ excerptEn: Every work has a limited budget of attention and belief. A familiar
   term is recognized but carries baggage; a new term is original but costs
   explanation. How to spend that budget without burning the work.
 category: Création & Méthode
-date: 2026-09-14
+date: 2026-09-17
 status: published
 slug: dollar-exposition-neologisme-terme-familier
 ---

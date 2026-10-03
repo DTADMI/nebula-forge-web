@@ -14,7 +14,7 @@ excerptEn: "Canada imports half its food, and three chains control 63% of the
   to the peasants, and interprovincial partnerships. From Cuba to Quebec, here
   is how we take back the first of sovereignties."
 category: Économie politique
-date: 2026-10-28
+date: 2026-09-17
 status: published
 slug: autonomie-alimentaire-souverainete-agriculture
 ---

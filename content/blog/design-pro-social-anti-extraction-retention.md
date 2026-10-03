@@ -10,7 +10,7 @@ excerpt: La rétention mesure l'addiction, pas la qualité. Pourquoi nous avons
 excerptEn: Retention measures addiction, not quality. Why we banned streaks,
   FOMO notifications, and retention dark patterns from our games.
 category: Design & Société
-date: 2026-09-10
+date: 2026-09-17
 status: published
 slug: design-pro-social-anti-extraction-retention
 ---

@@ -14,7 +14,7 @@ excerptEn: "Adding lanes worsens congestion. Signs don't save lives: it's the
   because lobbies destroyed the streetcars. Here is the history, the myths, and
   the exit."
 category: Démocratie & Société
-date: 2026-10-21
+date: 2026-09-17
 status: published
 slug: dictature-automobile-routes-transports-lobbys
 ---

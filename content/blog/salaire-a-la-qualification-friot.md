@@ -19,7 +19,7 @@ excerptEn: "Two people do the same work, one earns twice as much. We are told
   person's qualification, for life, funded by social contribution. Here is what
   that means, what it changes, and what can honestly be objected."
 category: Économie politique
-date: 2026-10-03
+date: 2026-09-29
 status: published
 slug: salaire-a-la-qualification-friot
 ---

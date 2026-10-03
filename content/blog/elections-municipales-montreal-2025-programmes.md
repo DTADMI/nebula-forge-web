@@ -14,7 +14,7 @@ excerptEn: "On November 2, 2025, Soraya Martinez Ferrada (Ensemble Montreal)
   homelessness, cleanliness, transport: what the five platforms promised your
   neighbourhood."
 category: Urbanisme & Société
-date: 2026-09-18
+date: 2026-09-17
 status: published
 slug: elections-municipales-montreal-2025-programmes
 ---

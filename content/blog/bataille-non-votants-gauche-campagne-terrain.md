@@ -13,7 +13,7 @@ excerptEn: "The biggest 'party' of every election is the abstainers: the young,
   on a million doors. Here is why we only court voters, why it is a dead end,
   and how the left can win by going to the people."
 category: Démocratie & Société
-date: 2026-11-01
+date: 2026-09-17
 status: published
 slug: bataille-non-votants-gauche-campagne-terrain
 ---

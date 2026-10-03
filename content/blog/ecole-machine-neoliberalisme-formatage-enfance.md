@@ -13,7 +13,7 @@ excerptEn: "'Our schools are factories, where the raw products (children) are
   disappearance of childhood, via the agrarian-vacation myth, here is how school
   formats children for wage labour - and how to free it."
 category: Démocratie & Société
-date: 2026-09-26
+date: 2026-09-17
 status: published
 slug: ecole-machine-neoliberalisme-formatage-enfance
 ---

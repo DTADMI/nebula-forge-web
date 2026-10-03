@@ -11,7 +11,7 @@ excerptEn: "We are told migrants 'steal our jobs', 'cost money', 'threaten our
   safety'. False, dismantled by all the data. Migration is not the problem:
   borders and poverty are. Here are the facts, and the solidarity."
 category: Démocratie & Société
-date: 2026-10-14
+date: 2026-09-17
 status: published
 slug: immigration-frontieres-xenophobie
 ---

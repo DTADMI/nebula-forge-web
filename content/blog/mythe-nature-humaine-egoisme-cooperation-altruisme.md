@@ -13,7 +13,7 @@ excerptEn: "Six shipwrecked boys survived 15 months by cooperating - the
   science has dismantled the myth of selfish human nature. Here is why this myth
   is a political weapon, and how to disarm it."
 category: Philosophie politique
-date: 2026-10-02
+date: 2026-09-17
 status: published
 slug: mythe-nature-humaine-egoisme-cooperation-altruisme
 ---

@@ -12,7 +12,7 @@ excerptEn: Were there homeless people before capitalism? How did societies
   questions honestly proves our economy is not a fatality. Here is the method,
   its guardrails, and its answers.
 category: Philosophie politique
-date: 2026-09-28
+date: 2026-09-17
 status: published
 slug: avant-capitalisme-archeologie-du-possible-economie-morale
 ---

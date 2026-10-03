@@ -13,7 +13,7 @@ excerptEn: 28.6 weeks of waiting. 23 746 deaths on the lists. 428 676 Quebecers
   left emergency rooms without care. The health system is not broken because it
   is public - it is broken because it was starved to be privatized.
 category: Santé
-date: 2026-09-04
+date: 2026-09-17
 status: published
 slug: capitalisme-sante-systeme-medical
 ---

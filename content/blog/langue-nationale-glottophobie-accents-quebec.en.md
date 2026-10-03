@@ -6,7 +6,7 @@ titleEn: "Language is a weapon: national languages, glottophobia, and the nuance
 excerpt: "No language is 'pure': the 'national' language is a political project, built by the school and the state. France, Korea, Cameroon, Quebec - and the accent, which is not a flaw but an identity that glottophobia stigmatizes. In Quebec, protecting French is legitimate; the target is wrong: integration takes a generation, and it is facilitated, not punished."
 excerptEn: "No language is 'pure': the 'national' language is a political project, built by the school and the state. France, Korea, Cameroon, Quebec - and the accent, which is not a flaw but an identity that glottophobia stigmatizes. In Quebec, protecting French is legitimate; the target is wrong: integration takes a generation, and it is facilitated, not punished."
 category: Démocratie & Société
-date: 2026-10-26
+date: 2026-09-17
 status: published
 slug: langue-nationale-glottophobie-accents-quebec
 ---

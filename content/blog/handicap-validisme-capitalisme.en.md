@@ -10,7 +10,7 @@ excerptEn: "Capitalism judges bodies by their productivity: disabled people are
   excluded, invisibilized, treated as a 'cost'. Here is ableism, what it says
   about the system, and the society that welcomes all bodies."
 category: Démocratie & Société
-date: 2026-10-16
+date: 2026-09-17
 status: published
 slug: handicap-validisme-capitalisme
 ---

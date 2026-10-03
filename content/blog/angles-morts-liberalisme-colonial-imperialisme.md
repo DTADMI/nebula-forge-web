@@ -17,7 +17,7 @@ excerptEn: "Part of bien-pensance opinion denounces Putin, Trump or Beijing with
   repair. Yet liberalism did not merely tolerate empire: it was built with it.
   Here is why that silence is a choice, and what it protects."
 category: Économie politique
-date: 2026-10-02
+date: 2026-09-29
 status: published
 slug: angles-morts-liberalisme-colonial-imperialisme
 ---

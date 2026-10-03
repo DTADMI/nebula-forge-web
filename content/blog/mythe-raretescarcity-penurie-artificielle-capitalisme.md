@@ -10,7 +10,7 @@ excerptEn: There's not enough to go around is capitalism's most profitable lie.
   Scarcity isn't a natural law - it's manufactured, maintained, and exploited.
   Kropotkin, Mullainathan-Shafir, and the tragedy of the anticommons.
 category: Économie politique
-date: 2026-09-11
+date: 2026-09-17
 status: published
 slug: mythe-raretescarcity-penurie-artificielle-capitalisme
 ---

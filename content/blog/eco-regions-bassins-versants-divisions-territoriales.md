@@ -15,7 +15,7 @@ excerptEn: "The Colorado is shared among seven states on the basis of 1922
   carving them among jurisdictions produces ecological irresponsibility. Here is
   the alternative - eco-regions, from Dutch waterschappen to the ancient Nile."
 category: Démocratie & Société
-date: 2026-10-27
+date: 2026-09-17
 status: published
 slug: eco-regions-bassins-versants-divisions-territoriales
 ---

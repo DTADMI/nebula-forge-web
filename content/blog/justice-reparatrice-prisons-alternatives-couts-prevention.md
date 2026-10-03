@@ -14,7 +14,7 @@ excerptEn: What we spend on locking people up far exceeds what we invest in
   reoffending. What if we redirected part of the carceral budget toward housing,
   mental health, and prevention - what actually works?
 category: Justice & Société
-date: 2026-07-23
+date: 2026-09-17
 status: published
 slug: justice-reparatrice-prisons-alternatives-couts-prevention
 ---

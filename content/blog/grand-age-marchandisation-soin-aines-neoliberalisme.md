@@ -12,7 +12,7 @@ excerptEn: 70% of US nursing homes are for-profit - and when private equity buys
   life, of the commodification of childhood. Here is the machine, and how to
   dismantle it.
 category: Démocratie & Société
-date: 2026-09-27
+date: 2026-09-17
 status: published
 slug: grand-age-marchandisation-soin-aines-neoliberalisme
 ---

@@ -12,7 +12,7 @@ excerptEn: "$900 billion a year for the US military, bases in 80 countries,
   with the colonies: it changed form. Here are its masks (war, coups, sanctions,
   debt) and the strategy to undo it."
 category: Philosophie politique
-date: 2026-10-05
+date: 2026-09-17
 status: published
 slug: imperialisme-guerre-pillage-domination
 ---

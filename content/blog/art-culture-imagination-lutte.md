@@ -11,7 +11,7 @@ excerptEn: "We are told art is a luxury, entertainment, a market. False. Art and
   imagination are a battlefield: capitalism commodifies them, but they are the
   weapon to imagine - and therefore build - another world."
 category: Démocratie & Société
-date: 2026-10-15
+date: 2026-09-17
 status: published
 slug: art-culture-imagination-lutte
 ---

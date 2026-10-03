@@ -16,7 +16,7 @@ excerptEn: "She has lived in Montreal for twenty years. She works, pays taxes,
   Why does the most real tie weigh less than the most abstract one? This piece
   defends a simple and demanding idea: residence alone should confer citizenship."
 category: Démocratie & Société
-date: 2026-10-01
+date: 2026-09-29
 status: published
 slug: citoyennete-vs-nationalite-residence
 ---

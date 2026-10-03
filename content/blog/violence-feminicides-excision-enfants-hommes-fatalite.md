@@ -14,7 +14,7 @@ excerptEn: 50,000 femicides a year, one every ten minutes. 230 million
   (patriarchy, capitalism, racism), the intersections, and the solutions proving
   violence is not a fatality.
 category: Démocratie & Société
-date: 2026-10-08
+date: 2026-09-17
 status: published
 slug: violence-feminicides-excision-enfants-hommes-fatalite
 ---

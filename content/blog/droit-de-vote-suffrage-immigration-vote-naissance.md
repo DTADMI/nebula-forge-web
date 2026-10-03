@@ -14,7 +14,7 @@ excerptEn: "Who is 'the people' who vote? Every extension of suffrage - to the
   radical principle that dissolves all exclusions, and the history that proves
   it."
 category: Démocratie & Société
-date: 2026-10-30
+date: 2026-09-17
 status: published
 slug: droit-de-vote-suffrage-immigration-vote-naissance
 ---

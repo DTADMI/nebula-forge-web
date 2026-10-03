@@ -10,7 +10,7 @@ excerptEn: "'We can't afford it' is capital's favourite lie. Here is the
   costing: every measure of the program has a cost, and every cost has a source.
   The money exists - it is elsewhere, and it can be taken back."
 category: Économie politique
-date: 2026-10-23
+date: 2026-09-17
 status: published
 slug: chiffrage-programme-financement-montreal
 ---

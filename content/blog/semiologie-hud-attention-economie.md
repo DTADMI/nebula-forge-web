@@ -9,7 +9,7 @@ excerpt: Chaque pixel d'une interface est une décision politique. Comment le
 excerptEn: Every pixel of an interface is a political decision. How capitalism
   exploits information overload, and why we have rules of HUD semiology.
 category: Design & Société
-date: 2026-09-10
+date: 2026-09-17
 status: published
 slug: semiologie-hud-attention-economie
 ---

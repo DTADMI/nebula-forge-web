@@ -15,7 +15,7 @@ excerptEn: "In the 2024 European elections, only 51% of La France insoumise
   with campaigning. Here is why that confusion serves the status quo, and what
   campaigning actually means."
 category: Démocratie & Société
-date: 2026-11-06
+date: 2026-09-28
 status: published
 slug: faire-campagne-pas-exister-gauche-convaincre-agenda
 ---

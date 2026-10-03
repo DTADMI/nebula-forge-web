@@ -6,7 +6,7 @@ titleEn: The economy is a zero-sum game - and capitalism is lying to you
 excerpt: "'A rising tide lifts all boats,' they say. In 2025 the richest 1% in Canada held 24% of the wealth and the income gap hit a record. Growth benefits capital, not labour: here are the six myths, and the arithmetic that dismantles them."
 excerptEn: "'A rising tide lifts all boats,' they say. In 2025 the richest 1% in Canada held 24% of the wealth and the income gap hit a record. Growth benefits capital, not labour: here are the six myths, and the arithmetic that dismantles them."
 category: Économie politique
-date: 2026-09-10
+date: 2026-09-17
 status: published
 slug: economie-jeu-somme-nulle-capitalisme
 ---

@@ -13,7 +13,7 @@ excerptEn: "47 million visits to New York food banks in one year - a record.
   Mutual aid saves lives, but it also works as a pressure valve: it absorbs the
   anger that should have forced change. And the volunteers end up sacrificed."
 category: Démocratie & Société
-date: 2026-09-12
+date: 2026-09-17
 status: published
 slug: entraide-defaillance-systemique-benevoles-etat
 ---

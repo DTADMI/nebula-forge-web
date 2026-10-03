@@ -14,7 +14,7 @@ excerptEn: "Being born here or there decides everything: where you can live,
   'citizens' and 'foreigners'. Here is what it is, its myths, and the idea of
   abolishing it."
 category: Démocratie & Société
-date: 2026-10-24
+date: 2026-09-17
 status: published
 slug: nationalite-citoyennete-naturalisation-frontieres
 ---

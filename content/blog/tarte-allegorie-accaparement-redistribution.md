@@ -10,7 +10,7 @@ excerpt: Quelqu'un coupe la file, vole le comptoir et redistribue les tartes. Tu
 excerptEn: Someone cuts the line, steals the counter, and redistributes the
   pies. You refuse on principle. Everyone accepts. Was that communism?
 category: Philosophie politique
-date: 2026-09-10
+date: 2026-09-17
 status: published
 slug: tarte-allegorie-accaparement-redistribution
 ---

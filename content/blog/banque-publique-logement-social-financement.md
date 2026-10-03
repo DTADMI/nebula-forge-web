@@ -14,7 +14,7 @@ excerptEn: In France, 83% of the population holds a Livret A - and that account
   Vienna, North Dakota), and how to implement it in Montreal - with the pitfalls
   and how to overcome them.
 category: Économie politique
-date: 2026-11-03
+date: 2026-09-17
 status: published
 slug: banque-publique-logement-social-financement
 ---

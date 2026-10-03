@@ -6,7 +6,7 @@ titleEn: "The lifetime wage: decoupling income from employment"
 excerpt: "Le salaire à vie n'est pas un revenu de base : il est attaché à la qualification, pas à la citoyenneté, et se finance par la cotisation, pas par l'impôt. Ce que la Sécurité sociale française a déjà commencé, et comment le généraliser."
 excerptEn: "The lifetime wage is not a basic income: it is attached to qualification, not citizenship, and is funded by contribution, not tax. What French social security has already begun, and how to generalize it."
 category: "Économie politique"
-date: "2026-09-29"
+date: 2026-09-17
 status: published
 slug: salaire-a-vie-securite-sociale
 ---

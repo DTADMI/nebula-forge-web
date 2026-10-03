@@ -11,7 +11,7 @@ excerptEn: "Fascism is not a relic of the 1930s: it is capital's response when
   the left rises. Eco drew up its traits, history showed its five-step recipe.
   Here is what it is, the myths masking it, and the strategy to fight it."
 category: Philosophie politique
-date: 2026-10-06
+date: 2026-09-17
 status: published
 slug: fascisme-extreme-droite-histoire-resistance
 ---

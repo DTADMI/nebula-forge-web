@@ -18,7 +18,7 @@ excerptEn: "On Tinder, a profile is judged in a fraction of a second and
   quest for value. Here is the machine, and the societies that love
   differently."
 category: Démocratie & Société
-date: 2026-09-22
+date: 2026-09-17
 status: published
 slug: amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques
 ---

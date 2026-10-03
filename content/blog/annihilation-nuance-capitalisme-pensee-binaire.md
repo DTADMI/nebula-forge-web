@@ -9,7 +9,7 @@ excerpt: 64 % des états-uniens pensent que les réseaux sociaux sont négatifs.
 excerptEn: 64% of Americans think social media is negative. Polarization is not
   natural - it is manufactured. How capitalism destroys dialectical thinking.
 category: Société
-date: 2026-09-10
+date: 2026-09-17
 status: published
 slug: annihilation-nuance-capitalisme-pensee-binaire
 ---

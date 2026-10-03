@@ -14,7 +14,7 @@ excerptEn: "Montreal is built on the unceded territory of the Kanien'kehá:ka.
   colony, and the theft of land is 'not an event, but a structure'. Here are the
   myths to dismantle, and the 'Land Back' struggle."
 category: Philosophie politique
-date: 2026-10-03
+date: 2026-09-17
 status: published
 slug: colonialisme-peuplement-terres-volees-land-back-decolonisation
 ---

@@ -12,7 +12,7 @@ excerptEn: "At the November 7, 2021 municipal vote, three visions clashed for
   and Mouvement Montreal's bilingualism. What did each platform propose for your
   neighbourhood and your tax bill?"
 category: Urbanisme & Société
-date: 2026-09-16
+date: 2026-09-17
 status: published
 slug: elections-municipales-montreal-2021-programmes
 ---

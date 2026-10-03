@@ -15,7 +15,7 @@ excerptEn: At Sainte-Soline, people fight mega-basins that 'grab' water. Nature
   10 times. And biodiversity credits? 'Don't be fooled.' Here is the common
   pattern of false solutions that greenwash the problem instead of solving it.
 category: Économie politique
-date: 2026-09-29
+date: 2026-09-17
 status: published
 slug: fausses-solutions-verdissage-capitalisme-vert
 ---

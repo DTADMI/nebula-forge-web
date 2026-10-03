@@ -12,7 +12,7 @@ excerptEn: "Why must you pay a private notary for a mandatory act? An accountant
   or a medical visit? Here is the principle: you should never pay an
   intermediary to obey the State."
 category: Économie politique
-date: 2026-11-04
+date: 2026-09-17
 status: published
 slug: de-marchandiser-services-imposes-etat
 ---

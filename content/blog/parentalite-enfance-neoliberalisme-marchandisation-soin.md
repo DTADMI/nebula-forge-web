@@ -14,7 +14,7 @@ excerptEn: "The US is the only rich country without paid parental leave: mothers
   the commodification of social reproduction - from nannies to the 'global care
   chains'. Here is how neoliberalism turned childhood into a commodity."
 category: Démocratie & Société
-date: 2026-09-25
+date: 2026-09-17
 status: published
 slug: parentalite-enfance-neoliberalisme-marchandisation-soin
 ---

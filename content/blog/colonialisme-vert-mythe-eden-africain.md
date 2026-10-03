@@ -6,7 +6,7 @@ titleEn: "Green colonialism: Africa without Africans"
 excerpt: "Le Roi Lion nous montre une Afrique peuplée d'animaux - et d'aucun Africain. Ce mythe de l'« Éden africain », dénoncé par l'historien Guillaume Blanc, a justifié un siècle d'expulsions au nom de la nature."
 excerptEn: "The Lion King shows us an Africa full of animals - and no Africans. This myth of the 'African Eden', denounced by historian Guillaume Blanc, has justified a century of expulsions in the name of nature."
 category: "Économie politique"
-date: "2026-09-17"
+date: 2026-09-18
 status: published
 slug: colonialisme-vert-mythe-eden-africain
 ---

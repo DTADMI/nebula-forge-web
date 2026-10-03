@@ -12,7 +12,7 @@ excerptEn: "7.6 million people on NHS waiting lists. One million Quebecers
   strategy, applied for 50 years to privatize what belongs to us. Here is the
   machine, the myths, and how to dismantle it."
 category: Économie politique
-date: 2026-09-20
+date: 2026-09-17
 status: published
 slug: pauperisation-services-publics-delabrement-programme-neoliberalisme
 ---

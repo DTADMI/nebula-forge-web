@@ -8,7 +8,7 @@ excerpt: Une ville où un enfant de 7 ans peut se déplacer seul à vélo est un
 excerptEn: A city where a 7-year-old can bike alone is a just city. 7 urbanism
   myths debunked.
 category: Urbanisme & Société
-date: 2026-09-10
+date: 2026-09-17
 status: published
 slug: ville-vivable-design-urbain-capitalisme
 ---

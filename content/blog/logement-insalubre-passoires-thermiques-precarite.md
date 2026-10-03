@@ -13,7 +13,7 @@ excerptEn: "Millions of poorly insulated homes, cold in winter, noisy all year.
   ecology. Here is the problem of thermal sieves, and the solution (which is
   also climatic)."
 category: Démocratie & Société
-date: 2026-10-22
+date: 2026-09-17
 status: published
 slug: logement-insalubre-passoires-thermiques-precarite
 ---

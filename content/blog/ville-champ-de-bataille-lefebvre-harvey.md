@@ -13,7 +13,7 @@ excerptEn: We are told the city is a neutral setting, that gentrification is
   the right to the city is a right to MAKE it, not endure it. Here is the
   battle, and how to win it.
 category: Démocratie & Société
-date: 2026-10-19
+date: 2026-09-17
 status: published
 slug: ville-champ-de-bataille-lefebvre-harvey
 ---

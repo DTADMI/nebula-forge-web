@@ -14,7 +14,7 @@ excerptEn: $6.8 trillion of 'wellness', and 90% of Goop's products with no
   business thrives on real needs (meaning, health, connection) that capitalism
   refuses to satisfy. Here are the causes, the myths, and the exit.
 category: Économie politique
-date: 2026-10-29
+date: 2026-09-17
 status: published
 slug: business-bien-etre-developpement-personnel-gourous
 ---

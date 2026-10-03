@@ -12,7 +12,7 @@ excerptEn: "Exhaustion, depression, burnout, suicide: we are told it is an
   a world that grinds. Here are its social causes, and the collective
   solutions."
 category: Démocratie & Société
-date: 2026-10-13
+date: 2026-09-17
 status: published
 slug: sante-mentale-sens-capitalisme
 ---

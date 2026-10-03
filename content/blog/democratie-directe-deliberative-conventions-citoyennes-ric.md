@@ -16,7 +16,7 @@ excerptEn: "In Ireland, 99 randomly selected citizens settled the abortion
   taking power back, the myths fighting it, and its successes from Athens to
   Porto Alegre."
 category: Démocratie & Société
-date: 2026-09-30
+date: 2026-09-17
 status: published
 slug: democratie-directe-deliberative-conventions-citoyennes-ric
 ---

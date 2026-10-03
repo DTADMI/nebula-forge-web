@@ -12,7 +12,7 @@ excerptEn: "We are not governed only by force: we are governed by propaganda -
   filters. Here is the machine that manufactures consent to wars, austerity, and
   fear - and how to dismantle it."
 category: Démocratie & Société
-date: 2026-10-07
+date: 2026-09-17
 status: published
 slug: fabrication-consentement-propagande-medias
 ---

@@ -14,7 +14,7 @@ excerptEn: "We often say our writing is truthful and objective but not neutral.
   their history, their struggles, and what they imply for housing, health,
   ecology, work, race and war."
 category: Philosophie politique
-date: 2026-09-19
+date: 2026-09-17
 status: published
 slug: position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial
 ---

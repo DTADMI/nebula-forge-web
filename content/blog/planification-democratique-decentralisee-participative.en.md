@@ -12,7 +12,7 @@ excerptEn: "'Plan or market?' is a false debate: the market is chaotic, and the
   decentralized, contextual planning. Here are its mechanisms, from Cybersyn to
   parecon."
 category: Économie politique
-date: 2026-10-20
+date: 2026-09-17
 status: published
 slug: planification-democratique-decentralisee-participative
 ---

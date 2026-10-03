@@ -15,7 +15,7 @@ excerptEn: "Food banks have existed for 44 years. They never disappeared - they
   that lets the State disengage. Here is how philanthropy, foundations, and NGOs
   destroy democracy - and what we can do about it."
 category: Démocratie & Société
-date: 2026-07-25
+date: 2026-09-17
 status: published
 slug: charite-depolitisation-democratie-services-publics
 ---

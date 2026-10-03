@@ -12,7 +12,7 @@ excerptEn: "The planet warms, profits rise, and the market claims it will save
   is ecosocialism: democratically planning the fossil-fuel phase-out,
   decommodifying nature."
 category: Philosophie politique
-date: 2026-10-09
+date: 2026-09-17
 status: published
 slug: climat-ecosocialisme-transition
 ---

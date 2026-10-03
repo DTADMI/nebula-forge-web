@@ -13,7 +13,7 @@ excerptEn: The redistribution simulator moves to v4. A 0-100 communism spectrum,
   agriculture, ecology, digital sovereignty, media, restorative justice, and
   more.
 category: Économie politique
-date: 2026-07-22
+date: 2026-09-17
 status: published
 slug: simulateur-v4-redistribution-quebec-canada
 ---

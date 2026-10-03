@@ -10,7 +10,7 @@ excerpt: 25 000 logements vacants à Montréal, 70% de hausse des loyers en 10
 excerptEn: 25 000 vacant homes in Montreal, rents up 70% in 10 years. Let us
   dismantle the myths that paralyze the housing debate.
 category: Économie politique
-date: 2026-09-03
+date: 2026-09-17
 status: published
 slug: mythes-logement-abordable-montreal
 ---

@@ -10,7 +10,7 @@ excerptEn: We are told the working class is dead, that we are all 'middle
   class', that success is a matter of merit. False. The class exists, it has
   been precarized, and naming it is already re-arming it.
 category: Économie politique
-date: 2026-10-11
+date: 2026-09-17
 status: published
 slug: classe-ouvriere-precariat-analyse
 ---

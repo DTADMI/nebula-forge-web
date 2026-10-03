@@ -12,7 +12,7 @@ excerptEn: "'Everything is rotten, and saying so proves I am lucid.' This pose
   off as intelligence. Here are its origins, its consequences, and the
   alternative: pessimism of the intellect, optimism of the will."
 category: Démocratie & Société
-date: 2026-10-25
+date: 2026-09-17
 status: published
 slug: cynisme-intelligence-pose-dialogue
 ---

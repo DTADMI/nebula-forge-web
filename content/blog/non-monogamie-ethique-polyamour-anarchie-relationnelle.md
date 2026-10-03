@@ -15,7 +15,7 @@ excerptEn: "5% of North American adults live in a consensually non-monogamous
   excludes, why it's political - and why it's not for everyone, and that's
   okay."
 category: Démocratie & Société
-date: 2026-09-23
+date: 2026-09-17
 status: published
 slug: non-monogamie-ethique-polyamour-anarchie-relationnelle
 ---
