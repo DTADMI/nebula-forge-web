@@ -1,3 +1,5 @@
+Picture two neighbours on the same landing. They work, pay their taxes and municipal property tax, send their children to the same school. One votes in every election; the other has never had a say, because they do not hold the right nationality. Nothing in their daily lives justifies the difference. Yet that is what a political boundary produces - and a boundary moves.
+
 There is a question democracy does not like to ask: **who is "the people" who vote?** Political scientists call it the "boundary problem" of democracy, and Robert Dahl, the great theorist of democracy, admitted as early as 1970 that it was "a problem almost totally neglected by all the greatest political philosophers". Yet everything follows from it: who is given the right to vote, and who is refused it. This note explores it, completing [our note on direct democracy](/blog/democratie-directe-deliberative-conventions-citoyennes-ric) and [our note on nationality](/blog/nationalite-citoyennete-naturalisation-frontieres).
 
 ## The history of suffrage: every extension was called "absurd"
@@ -18,6 +20,20 @@ Three major exclusions remain, and each deserves questioning:
 
 Behind these three exclusions lies one principle, and it is radical: **everyone subject to a community's laws should have a voice over those laws.** Philosophers call it the "**all-subjected principle**" or "**all affected interests**". Its oldest formulation is also its clearest: "**no taxation without representation**".
 
+> **Go deeper: felon disenfranchisement, in numbers**
+>
+> In the United States, about **4 million people** were barred from voting in 2024 because of a criminal conviction - **1.7%** of the voting-age population, according to The Sentencing Project. The racial disparities are documented and persistent: these laws, often inherited from the post-Reconstruction era, fall disproportionately on Black people. The legal debate is real - some states have restored voting rights - but the principle remains contested: a democracy that excludes an entire class of governed adults weakens itself.
+>
+> - The Sentencing Project, *Locked Out 2024: Four Million Denied Voting Rights Due to a Felony Conviction*.
+
+> **Go deeper: the "boundary problem", philosophy's blind spot**
+>
+> The boundary problem of democracy is simple to state: to decide **who** votes, one would already need to know **who** makes up the people - and that decision cannot itself be taken by a vote whose electorate is unknown. Robert Dahl (1970) noted that the great philosophers had almost all sidestepped it. Robert Goodin (2007) proposes settling it through the "**all affected interests**" principle: everyone whose interests are touched by a decision should have a say. The difficulty is its **extensibility**: applied strictly, it would include the whole world for a climate decision. The workable answer combines that principle with **subjection** (those who live under the law): it includes residents, children and prisoners without dissolving the political community into all humanity. The debate is far from settled - which is precisely why it must be raised.
+>
+> - Robert Dahl, *After the Revolution?*, 1970.
+> - Robert Goodin, *Enfranchising All Affected Interests, and Its Alternatives*, Philosophy & Public Affairs, 2007.
+> - *The Boundary Problem in Democratic Theory*, Res Publica, 2023.
+
 Applied, this principle dissolves the three exclusions:
 
 - **Children are subject to laws** -> they should have a voice. **Voting from birth** (*Demeny voting*, after demographer Paul Demeny, 1986) proposes that parents vote by **proxy** for their children until majority. It answers aging societies (retirees weigh heavily, children weigh nothing) and the **climate** question (those who will bear today's decisions have no vote). A more modest version: lowering the voting age to **16**, as Austria, Scotland, and several Latin American countries do.
@@ -25,6 +41,13 @@ Applied, this principle dissolves the three exclusions:
 - **Immigrants are subject to laws** -> they should vote. And history shows it is far from utopia: in the United States, noncitizens **voted legally from 1704 until the 1920s**, in most states, before nativism stripped them. Today, dozens of American cities (Maryland, Vermont, California, Washington DC) and European countries restore their **local** voting rights. (See [our note on nationality](/blog/nationalite-citoyennete-naturalisation-frontieres).)
 
 - **Prisoners are subject to laws** -> disenfranchisement does not "punish" the crime, it **weakens democracy's legitimacy** by creating a class of governed adults without a voice. It is an **additional** sentence, beyond the one pronounced - and it strikes racialized populations hardest.
+
+> **Go deeper: noncitizen voting, a history and a setback**
+>
+> The claim that "only citizens vote" is **historically false**. In the United States, noncitizens voted legally from as early as **1704**, and up to **forty states** allowed it between 1776 and 1926, including at the local and state level. The nativism of the 1920s ended the practice, Arkansas being the last state to ban it in 1926. The recent movement has scored points and suffered a setback that must be stated: New York passed a law in 2021 opening municipal voting to green-card holders, but the state appellate court **struck it down as unconstitutional in 2024**. The debate is therefore not closed; it is alive, and it shows that the right to vote is not fixed.
+>
+> - Ron Hayduk, *Voters in a Foreign Land: Alien Suffrage in the United States, 1704-1926*.
+> - *Fossella v. Adams*, New York appellate court, 2024 (New York law struck down).
 
 ## What if voting were compulsory?
 
@@ -85,5 +108,10 @@ The "democracy" module of our simulator models the expansion of the right to vot
 > You don't ask permission to vote. You take the power of being governed.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: participatory budgeting](/glossaire#participatory-budget) and [democratic planning](/glossaire#democratic-planning).
+> - [Nebula Forge: nationality and citizenship](/blog/nationalite-citoyennete-naturalisation-frontieres) and [direct democracy](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).
 
 **Sources**: Dahl, *After the Revolution?* (1970, the "boundary problem") · Goodin, *Enfranchising All Affected Interests* (2007) · Demeny, *Pronatalist Policies in Low-Fertility Countries* (1986, proxy voting) · Hayduk, *Democracy for All* and *Voters in a Foreign Land: Alien Suffrage in the US, 1704-1926* · *Felon Disenfranchisement and Democratic Legitimacy* (Social Theory and Practice, 2017) · *The Boundary Problem in Democratic Theory* (Res Publica, 2023) · *Voting age 16* (Austria 2007, Scotland 2014, Latin America) · NYC Intro 1867-A (2021, noncitizen municipal voting) · UNICEF, *Should children vote?*

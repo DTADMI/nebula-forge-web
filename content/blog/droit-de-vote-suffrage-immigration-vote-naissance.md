@@ -19,6 +19,8 @@ status: published
 slug: droit-de-vote-suffrage-immigration-vote-naissance
 ---
 
+Imaginez deux voisins sur le même palier. Ils travaillent, paient leurs impôts et leurs taxes municipales, envoient leurs enfants à la même école. L'un vote à toutes les élections ; l'autre n'a jamais eu voix au chapitre, parce qu'il n'a pas la bonne nationalité. Rien, dans leur vie quotidienne, ne justifie cette différence. C'est pourtant ce que produit une frontière politique - et une frontière se déplace.
+
 Il y a une question que la démocratie n'aime pas se poser : **qui est « le peuple » qui vote ?** Les politistes l'appellent le « problème des frontières de la démocratie » (*boundary problem*), et Robert Dahl, le grand théoricien de la démocratie, avouait dès 1970 que c'était « un problème presque totalement négligé par tous les plus grands philosophes politiques ». Pourtant, tout en découle : à qui l'on donne le droit de vote, et à qui on le refuse. Cette note l'explore, en complément de [notre note sur la démocratie directe](/blog/democratie-directe-deliberative-conventions-citoyennes-ric) et [notre note sur la nationalité](/blog/nationalite-citoyennete-naturalisation-frontieres).
 
 ## L'histoire du suffrage : chaque extension a été jugée « absurde »
@@ -39,6 +41,20 @@ Trois exclusions majeures subsistent, et chacune mérite d'être interrogée :
 
 Derrière ces trois exclusions, il y a un même principe, et il est radical : **toute personne soumise aux lois d'une communauté devrait avoir voix sur ces lois.** Les philosophes l'appellent le principe de « **l'assujettissement** » (*all-subjected principle*) ou des « **intérêts affectés** » (*all affected interests*). Sa formulation la plus ancienne est aussi la plus claire : « **pas de taxation sans représentation** ».
 
+> **Approfondir : la privation de vote des prisonniers, chiffrée**
+>
+> Aux États-Unis, environ **4 millions de personnes** étaient privées de vote en 2024 à cause d'une condamnation pénale, soit **1,7 %** de la population en âge de voter, selon The Sentencing Project. Les disparités raciales sont documentées et persistantes : ces lois, souvent héritées de la période post-Reconstruction, frappent de façon disproportionnée les personnes noires. Le débat juridique est réel - certains États ont rétabli le droit de vote - mais le principe reste contesté : une démocratie qui exclut une classe entière d'adultes gouvernés s'affaiblit elle-même.
+>
+> - The Sentencing Project, *Locked Out 2024: Four Million Denied Voting Rights Due to a Felony Conviction*.
+
+> **Approfondir : le « boundary problem », l'angle mort de la philosophie**
+>
+> Le problème des frontières de la démocratie est simple à énoncer : pour décider **qui** vote, il faudrait déjà savoir **qui** compose le peuple - et cette décision ne peut pas elle-même être prise par un vote dont on ne sait pas qui il inclut. Robert Dahl (1970) notait que les grands philosophes l'avaient presque tous contourné. Robert Goodin (2007) propose de trancher par le principe des « **intérêts affectés** » : toute personne dont les intérêts sont touchés par une décision devrait avoir voix. La difficulté est son **extensibilité** : appliqué strictement, il inclurait le monde entier pour une décision climatique. La réponse praticable est de combiner ce principe avec l'**assujettissement** (ceux qui vivent sous la loi) : on inclut les résidents, les enfants et les détenus, sans dissoudre la communauté politique dans l'humanité entière. Le débat est loin d'être réglé - et c'est précisément pour cela qu'il faut le poser.
+>
+> - Robert Dahl, *After the Revolution?*, 1970.
+> - Robert Goodin, *Enfranchising All Affected Interests, and Its Alternatives*, Philosophy & Public Affairs, 2007.
+> - *The Boundary Problem in Democratic Theory*, Res Publica, 2023.
+
 Appliqué, ce principe fait tomber les trois exclusions :
 
 - **Les enfants sont soumis aux lois** → ils devraient avoir une voix. Le **vote dès la naissance** (*Demeny voting*, du démographe Paul Demeny, 1986) propose que les parents votent par **procuration** pour leurs enfants jusqu'à leur majorité. C'est la réponse au vieillissement des sociétés (les retraité·e·s pèsent lourd, les enfants, rien), et à la question du **climat** (ceux qui subiront les décisions d'aujourd'hui n'ont aucun vote). Une version plus modeste : abaisser l'âge du vote à **16 ans**, comme l'Autriche, l'Écosse ou plusieurs pays d'Amérique latine.
@@ -46,6 +62,13 @@ Appliqué, ce principe fait tomber les trois exclusions :
 - **Les immigrant·e·s sont soumis aux lois** → ils devraient voter. Et l'histoire montre que c'est loin d'être une utopie : aux États-Unis, les non-citoyens **ont voté légalement de 1704 jusqu'aux années 1920**, dans la plupart des États, avant que la xénophobie ne les en prive. Aujourd'hui, des dizaines de villes américaines (Maryland, Vermont, Californie, Washington DC) et des pays européens leur rendent le droit de vote **local**. (Voir [notre note sur la nationalité](/blog/nationalite-citoyennete-naturalisation-frontieres).)
 
 - **Les prisonnier·ère·s sont soumis aux lois** → la privation de vote ne « punit » pas le crime, elle **affaiblit la légitimité** de la démocratie en créant une classe d'adultes gouvernés sans voix. C'est une peine **supplémentaire**, au-delà de la peine prononcée - et elle frappe massivement les populations racisées.
+
+> **Approfondir : le vote des non-citoyens, une histoire et un revers**
+>
+> L'affirmation « seuls les citoyens votent » est **historiquement fausse**. Aux États-Unis, des non-citoyens ont voté légalement dès **1704**, et jusqu'à **quarante États** le leur ont permis entre 1776 et 1926, y compris à l'échelle locale et étatique. La xénophobie des années 1920 a mis fin à cette pratique, l'Arkansas étant le dernier État à l'interdire en 1926. Le mouvement récent a marqué des points et essuyé un revers qu'il faut dire : New York a adopté en 2021 une loi ouvrant le vote municipal aux titulaires de cartes vertes, mais la cour d'appel de l'État l'a **déclarée inconstitutionnelle en 2024**. Le débat n'est donc pas clos ; il est vivant, et il indique que le droit de vote n'est pas figé.
+>
+> - Ron Hayduk, *Voters in a Foreign Land: Alien Suffrage in the United States, 1704-1926*.
+> - *Fossella v. Adams*, cour d'appel de New York, 2024 (loi new-yorkaise invalidée).
 
 ## Et si voter était obligatoire ?
 
@@ -106,5 +129,10 @@ Le module « démocratie » de notre simulateur modélise l'élargissement du dr
 > On ne demande pas la permission de voter. On prend le pouvoir d'être gouverné·e.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : budget participatif](/glossaire#participatory-budget) et [planification démocratique](/glossaire#democratic-planning).
+> - [Nebula Forge : la nationalité et la citoyenneté](/blog/nationalite-citoyennete-naturalisation-frontieres) et [la démocratie directe](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).
 
 **Sources** : Dahl, *After the Revolution?* (1970, le « boundary problem ») · Goodin, *Enfranchising All Affected Interests* (2007) · Demeny, *Pronatalist Policies in Low-Fertility Countries* (1986, le vote par procuration) · Hayduk, *Democracy for All* et *Voters in a Foreign Land: Alien Suffrage in the US, 1704-1926* · *Felon Disenfranchisement and Democratic Legitimacy* (Social Theory and Practice, 2017) · *The Boundary Problem in Democratic Theory* (Res Publica, 2023) · *Voting age 16* (Autriche 2007, Écosse 2014, Amérique latine) · NYC Intro 1867-A (2021, vote municipal des non-citoyens) · UNICEF, *Should children vote?*
