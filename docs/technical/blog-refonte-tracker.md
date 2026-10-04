@@ -13,7 +13,7 @@
 | Statut | Nb | Lot |
 | --- | --- | --- |
 | à travailler | 6 | 1 |
-| partiel | 17 | 2 |
+| partiel | 18 | 2 |
 | complet | 53 | 3 |
 | exempt (sujet grave) | 9 | - |
 
@@ -46,6 +46,7 @@
 | 2 | `fabrication-consentement-propagande-medias` | analytique | partiel | ✔ |
 | 2 | `fascisme-extreme-droite-histoire-resistance` | analytique | partiel | ✔ |
 | 2 | `langue-nationale-glottophobie-accents-quebec` | analytique | partiel | ✔ |
+| 2 | `monasteres-arts-martiaux-du-collectif-au-genie-solitaire` | analytique | partiel | ✔ |
 | 2 | `nationalite-citoyennete-naturalisation-frontieres` | analytique | partiel | ✔ |
 | 2 | `planification-democratique-decentralisee-participative` | analytique | partiel | ✔ |
 | 2 | `programme-montreal-politique-socialisme-municipal` | analytique | partiel | ✔ |
