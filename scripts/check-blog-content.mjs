@@ -53,6 +53,11 @@ const PLACEHOLDER = /(\[hook|\(to complete|\(à compléter|to be completed|\bTOD
 // the signature of a stripped currency sign; English thousands use a digit
 // before the comma, and French uses a space separator, so both are safe.
 const STRIPPED_MONEY = [/[ (],\d{3}\b/u, /\s0,000\b/u];
+// A stray heredoc/EOF marker left in a note is a write artefact, not content
+// (incident 2026-10-04: a `NFEOF` line shipped in the English version of the
+// Buddhist-currents note because the writer used a heredoc and never stripped
+// the terminator). It renders as a visible orphan line.
+const STRAY_MARKER = /^(?:NFEOF|EOF|__EOF__|HEREDOC|END)$/mu;
 
 const files = fs
   .readdirSync(CONTENT_DIR)
@@ -108,6 +113,7 @@ for (const file of files) {
   if (comparison && !hasTable(content) && !/^(?:-|\*)\s+.+$/mu.test(content)) failures.push(`${id}: comparison content needs a table or a structured list`);
   for (const [label, text] of [["French", content], ["English", contentEn]]) {
     if (PLACEHOLDER.test(text)) failures.push(`${id}: ${label} content still contains an unfinished placeholder`);
+    if (STRAY_MARKER.test(text)) failures.push(`${id}: ${label} content contains a stray heredoc/EOF marker`);
     for (const pattern of STRIPPED_MONEY) {
       if (pattern.test(text)) failures.push(`${id}: ${label} content looks corrupted (stripped currency sign)`);
     }
