@@ -197,6 +197,17 @@
     <button class="tool" onclick="validate()" aria-label="Valider le contenu" title="Valider (build:blog + check:blog)">
       <span class="ico" aria-hidden="true">✓</span><span class="lbl">Valider</span>
     </button>
+    <div class="tool-group" role="group" aria-label="Lecture audio">
+      <button class="tool" id="audioPlay" onclick="toggleAudio()" aria-label="Ecouter la note" title="Lire la note a voix haute (moteur vocal du navigateur : aucun fichier, aucun cout, toujours a jour)">
+        <span class="ico" aria-hidden="true">🔊</span><span class="lbl">Ecouter</span>
+      </button>
+      <select id="audioSpeed" title="Vitesse de lecture" aria-label="Vitesse de lecture" style="max-width:66px">
+        <option value="0.8">0.8x</option>
+        <option value="1" selected>1x</option>
+        <option value="1.25">1.25x</option>
+        <option value="1.5">1.5x</option>
+      </select>
+    </div>
     <div class="tool-group" role="group" aria-label="Publier">
       <button class="tool tool--preview" onclick="publish('preview','scope')" aria-label="Publier en preview" title="Publier en preview (branche dediee, deploy preview)">
         <span class="ico" aria-hidden="true">👁</span><span class="lbl">Preview</span>
@@ -836,6 +847,35 @@ window.addEventListener("keydown", function(e){
 
 readUrl();
 loadData();
+// ── Lecture audio (NF-AUDIO-001) ────────────────────────────────────────────
+// Narration par le moteur vocal du navigateur : aucun fichier, aucun cout,
+// toujours a jour puisque le texte est lu depuis l'apercu. Aucun autoplay.
+var audioUtterance = null;
+function audioSupported(){ return "speechSynthesis" in window; }
+function audioText(){
+  var el = document.getElementById("preview");
+  var t = el ? (el.innerText || el.textContent || "") : "";
+  return t.replace(/\n{3,}/g, "\n\n").trim();
+}
+function audioLabel(text){ var b = document.getElementById("audioPlay"); if (b){ var l = b.querySelector(".lbl"); if (l) l.textContent = text; } }
+function toggleAudio(){
+  if (!audioSupported()){ log("Lecture audio indisponible dans ce navigateur.", false); return; }
+  var synth = window.speechSynthesis;
+  if (synth.speaking && !synth.paused){ synth.pause(); audioLabel("Reprendre"); return; }
+  if (synth.paused){ synth.resume(); audioLabel("Pause"); return; }
+  var text = audioText();
+  if (!text){ log("Rien a lire (apercu vide).", false); return; }
+  synth.cancel();
+  audioUtterance = new SpeechSynthesisUtterance(text);
+  audioUtterance.lang = "fr-CA";
+  var speed = document.getElementById("audioSpeed");
+  audioUtterance.rate = speed ? (parseFloat(speed.value) || 1) : 1;
+  audioUtterance.onend = audioUtterance.onerror = function(){ audioLabel("Ecouter"); };
+  synth.speak(audioUtterance);
+  audioLabel("Pause");
+}
+function stopAudio(){ if (audioSupported() && window.speechSynthesis.speaking){ window.speechSynthesis.cancel(); } audioLabel("Ecouter"); }
+
 </script>
 </body>
 </html>
