@@ -36,6 +36,8 @@ test.describe("Blog narration is storage-free", () => {
       // The article body exposes the narration tracking root (word highlight,
       // click-to-read and follow all bind to it).
       await expect(page.locator("[data-audio-text-root]")).toHaveCount(1);
+      // Fast seek: an interactive position slider over the sentence chunks.
+      await expect(player.locator('input[type="range"]')).toHaveCount(1);
     }
   });
 });

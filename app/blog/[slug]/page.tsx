@@ -128,5 +128,5 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const fr = buildView(post, "fr", getTranslationsFor("fr").t);
   const en = post.contentEn ? buildView(post, "en", getTranslationsFor("en").t) : null;
 
-  return <BlogArticle fr={fr} en={en} category={post.category ?? ""} dateIso={post.date} />;
+  return <BlogArticle fr={fr} en={en} category={post.category ?? ""} dateIso={post.date} storageKey={slug} />;
 }

@@ -135,9 +135,25 @@ mutation du DOM** :
 4. **Suivi du defilement.** Si active, la page defile vers le mot lu seulement
    quand il sort du viewport (`block: center`), en respectant
    `prefers-reduced-motion`.
+5. **Reprise de la position.** La position (segment + mot) est memorisee par
+   article sous `nf-article-audio-positions` ; a la reouverture, le lecteur
+   repart de la (sans autoplay) et le curseur affiche l'endroit.
+6. **Avance rapide.** Un curseur (`input[type=range]`) couvre les segments : on
+   se deplace dans tout l'article ; si la lecture est active, elle reprend au
+   point choisi.
 
-**Preferences locales** (`localStorage`, cle `nf-article-audio-prefs`) :
-`speed`, `voiceName`, `follow`, `shortcuts`.
+**Correctif (2026-10-04).** L'ancienne file « tous les segments d'un coup »
+s'appuyait sur `speechSynthesis.speaking` / `paused`, qui ne se reinitialisent
+pas de facon fiable apres `pause()` / `cancel()` (bogue Chromium) : « play »
+apres pause appelait `resume()` sur une file vide et ne produisait aucun son.
+La lecture enonce desormais **un segment a la fois** (chainage par `onend`) et
+s'appuie sur une machine a etats propre (`idle | playing | paused`) ; `cancel()`
+est suivi de `resume()` et d'un `speak()` au tour suivant, pour toujours
+repartir.
+
+**Preferences locales** (`localStorage`) : `nf-article-audio-prefs`
+(`speed`, `voiceName`, `follow`, `shortcuts`) et `nf-article-audio-positions`
+(position de lecture par article).
 
 ### Integration (obligatoire pour activer le suivi)
 

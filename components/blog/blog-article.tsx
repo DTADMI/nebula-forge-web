@@ -25,12 +25,14 @@ interface BlogArticleProps {
   en: BlogLangView | null;
   category: string;
   dateIso: string;
+  /** Stable slug, forwarded to the audio player to remember the position. */
+  storageKey?: string;
 }
 
 // The article is rendered server-side in every available language and the
 // client picks one from the active locale. Switching language is therefore
 // instant (no server round-trip, no manual refresh).
-export function BlogArticle({ fr, en, category, dateIso }: BlogArticleProps) {
+export function BlogArticle({ fr, en, category, dateIso, storageKey }: BlogArticleProps) {
   const { t, locale, setLocale } = useI18n();
   const view = locale === "en" && en ? en : fr;
   const hasEn = Boolean(en);
@@ -105,6 +107,7 @@ export function BlogArticle({ fr, en, category, dateIso }: BlogArticleProps) {
             text={view.audioText}
             title={view.title}
             lang={view.lang}
+            storageKey={storageKey}
             trackSelector="[data-audio-text-root]"
           />
         </div>

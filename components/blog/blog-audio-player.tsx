@@ -33,6 +33,8 @@ export interface BlogAudioPlayerProps {
   lang?: 'fr' | 'en';
   /** Article title, shown as the player label. */
   title?: string;
+  /** Stable key (slug) used to remember the reader's position. */
+  storageKey?: string;
   /** Selectable reading rates. Defaults to 0.75 / 1 / 1.25 / 1.5 / 2. */
   speeds?: number[];
   className?: string;
@@ -61,8 +63,11 @@ export interface BlogAudioPlayerProps {
   }>;
 }
 
+type PlayMode = 'idle' | 'playing' | 'paused';
+
 const DEFAULT_SPEEDS = [0.75, 1, 1.25, 1.5, 2];
 const PREFS_KEY = 'nf-article-audio-prefs';
+const POSITIONS_KEY = 'nf-article-audio-positions';
 const HIGHLIGHT_NAME = 'nf-audio-word';
 
 interface AudioPrefs {
@@ -70,6 +75,11 @@ interface AudioPrefs {
   voiceName?: string;
   follow?: boolean;
   shortcuts?: boolean;
+}
+
+interface SavedPosition {
+  chunk: number;
+  word: number;
 }
 
 function pickVoice(voices: SpeechSynthesisVoice[], lang: 'fr' | 'en'): SpeechSynthesisVoice | null {
@@ -104,6 +114,29 @@ function savePrefs(prefs: Required<AudioPrefs>): void {
   }
 }
 
+function readPosition(key: string): SavedPosition | null {
+  if (typeof window === 'undefined' || !key) return null;
+  try {
+    const raw = window.localStorage.getItem(POSITIONS_KEY);
+    const map = raw ? (JSON.parse(raw) as Record<string, SavedPosition>) : {};
+    return map[key] ?? null;
+  } catch {
+    return null;
+  }
+}
+
+function savePosition(key: string, position: SavedPosition): void {
+  if (typeof window === 'undefined' || !key) return;
+  try {
+    const raw = window.localStorage.getItem(POSITIONS_KEY);
+    const map = raw ? (JSON.parse(raw) as Record<string, SavedPosition>) : {};
+    map[key] = position;
+    window.localStorage.setItem(POSITIONS_KEY, JSON.stringify(map));
+  } catch {
+    // Private mode: position is simply not remembered.
+  }
+}
+
 /** True when the browser can paint an arbitrary Range without touching the DOM. */
 function supportsHighlights(): boolean {
   if (typeof window === 'undefined') return false;
@@ -127,21 +160,27 @@ function paintHighlight(range: Range | null): void {
  * Accessible, storage-free narration player (NF-AUDIO-001). Copy of the canonical ascent-legacy player; keep the two in sync.
  *
  * The article text is read by the browser speech engine (`speechSynthesis`):
- * nothing is stored, nothing goes stale, and there is no storage cost. The
- * player renders only when the current device actually exposes a speech engine,
- * so it adapts to the material conditions of the environment. No autoplay, no
+ * nothing is stored server-side, nothing goes stale, and there is no storage
+ * cost. The player renders only when the device exposes a speech engine, so it
+ * adapts to the material conditions of the environment. No autoplay, no
  * tracking.
  *
- * Beyond playback, when a `trackSelector` resolves: the spoken word is
- * highlighted in the article (CSS Custom Highlight API, no DOM mutation), the
- * viewport can follow the reading, and clicking a word resumes from it. Keyboard
- * shortcuts cover play/pause, sentence jumps, speed and follow. Every preference
- * (speed, voice, follow, shortcuts) is remembered locally.
+ * Playback speaks ONE chunk at a time and chains the next from `onend`. The
+ * older "queue every chunk at once" design relied on `speechSynthesis.speaking`
+ * and `paused`, which do not reliably clear after `pause()`/`cancel()` in
+ * Chromium, so pressing play again could call `resume()` on an empty queue and
+ * produce no sound. The state machine here owns `idle | playing | paused`.
+ *
+ * With a `trackSelector`, the spoken word is highlighted (CSS Custom Highlight
+ * API, no DOM mutation), the viewport can follow, and clicking a word resumes
+ * from it. Speed, voice, follow and shortcuts are remembered locally, and the
+ * reading position is remembered per article so it resumes where it stopped.
  */
 export function BlogAudioPlayer({
   text,
   lang = 'fr',
   title,
+  storageKey,
   speeds = DEFAULT_SPEEDS,
   className,
   trackSelector,
@@ -150,15 +189,19 @@ export function BlogAudioPlayer({
   const { t } = useI18n();
   const rateRef = React.useRef(1);
   const indexRef = React.useRef(0);
+  const wordOffsetRef = React.useRef(0);
   const chunksRef = React.useRef<SpeechChunk[]>([]);
   const wordsRef = React.useRef<AudioWord[]>([]);
   const followRef = React.useRef(true);
+  const modeRef = React.useRef<PlayMode>('idle');
+  const finishedRef = React.useRef(false);
   const keyHandlerRef = React.useRef<(event: KeyboardEvent) => void>(() => {});
+  const speakChunkRef = React.useRef<(index: number, skipWords: number, restart: boolean) => void>(() => {});
 
   const [speechSupported, setSpeechSupported] = React.useState(false);
   const [voices, setVoices] = React.useState<SpeechSynthesisVoice[]>([]);
   const [voiceName, setVoiceName] = React.useState('');
-  const [playing, setPlaying] = React.useState(false);
+  const [mode, setMode] = React.useState<PlayMode>('idle');
   const [speed, setSpeed] = React.useState(1);
   const [failed, setFailed] = React.useState(false);
   const [chunkIndex, setChunkIndex] = React.useState(0);
@@ -167,6 +210,9 @@ export function BlogAudioPlayer({
   const [tracking, setTracking] = React.useState(false);
   const [canHighlight, setCanHighlight] = React.useState(false);
   const [chunkTotal, setChunkTotal] = React.useState(0);
+  const [hasSavedPosition, setHasSavedPosition] = React.useState(false);
+
+  const playing = mode === 'playing';
 
   const languageVoices = React.useMemo(
     () => voices.filter((voice) => voice.lang?.toLowerCase().startsWith(lang === 'fr' ? 'fr' : 'en')),
@@ -190,8 +236,8 @@ export function BlogAudioPlayer({
     shortcutsHint: labels?.shortcutsHint ?? t('audio.shortcutsHint'),
   };
 
-  // Detect the speech engine and load voices/preferences after mount, so the
-  // server render matches the first client render (no hydration mismatch).
+  // Detect the speech engine and load voices, preferences and the saved position
+  // after mount, so the server render matches the first client render.
   React.useEffect(() => {
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
     const synth = window.speechSynthesis;
@@ -213,12 +259,21 @@ export function BlogAudioPlayer({
       if (typeof prefs.shortcuts === 'boolean') setShortcuts(prefs.shortcuts);
       if (trackSelector) setTracking(Boolean(document.querySelector(trackSelector)));
       setCanHighlight(supportsHighlights());
+      if (storageKey) {
+        const saved = readPosition(storageKey);
+        if (saved && Number.isFinite(saved.chunk)) {
+          indexRef.current = Math.max(0, saved.chunk);
+          wordOffsetRef.current = Math.max(0, saved.word ?? 0);
+          setChunkIndex(indexRef.current);
+          setHasSavedPosition(true);
+        }
+      }
     }, 0);
     return () => {
       window.clearTimeout(timer);
       synth.removeEventListener?.('voiceschanged', update);
     };
-  }, [trackSelector]);
+  }, [trackSelector, storageKey]);
 
   React.useEffect(() => {
     rateRef.current = speed;
@@ -232,8 +287,9 @@ export function BlogAudioPlayer({
         window.speechSynthesis.cancel();
       }
       paintHighlight(null);
+      if (storageKey) savePosition(storageKey, { chunk: indexRef.current, word: wordOffsetRef.current });
     };
-  }, []);
+  }, [storageKey]);
 
   /** Build the chunk list (and the word map when a container is tracked). */
   const buildChunks = React.useCallback((): SpeechChunk[] => {
@@ -251,15 +307,15 @@ export function BlogAudioPlayer({
     return source ? splitIntoSpeechChunksWithWordIndex(source) : [];
   }, [text, trackSelector]);
 
-  // Chunk count for the progress display. Before the first play it is estimated
-  // from the text prop; once playing it is the exact tracked count.
+  // Chunk count for the seek display. Before the first play it is estimated from
+  // the text prop; once playing it is the exact tracked count.
   const estimatedTotal = React.useMemo(
     () => splitIntoSpeechChunksWithWordIndex((text ?? '').replace(/\s+/g, ' ').trim()).length,
     [text],
   );
   const totalChunks = chunkTotal || estimatedTotal;
 
-  /** Paint the word (or the whole chunk when boundary events are unavailable). */
+  /** Paint a word range (or the whole chunk when boundary events never fire). */
   const paint = React.useCallback((fromWord: number, toWord: number) => {
     const words = wordsRef.current;
     if (!words.length || fromWord < 0 || fromWord >= words.length) {
@@ -283,6 +339,80 @@ export function BlogAudioPlayer({
     }
   }, []);
 
+  const persistPosition = React.useCallback(() => {
+    if (storageKey) savePosition(storageKey, { chunk: indexRef.current, word: wordOffsetRef.current });
+  }, [storageKey]);
+
+  /** Speak a single chunk, chaining the next one from `onend`. */
+  const speakChunk = React.useCallback(
+    (index: number, skipWords: number, restart: boolean) => {
+      const synth = window.speechSynthesis;
+      const chunks = chunksRef.current;
+      if (index >= chunks.length) {
+        finishedRef.current = true;
+        modeRef.current = 'idle';
+        setMode('idle');
+        paintHighlight(null);
+        persistPosition();
+        return;
+      }
+      const spoken = sliceFromWord(chunks[index].text, skipWords);
+      const baseWord = chunks[index].firstWordIndex + skipWords;
+      const chosen = languageVoices.find((voice) => voice.name === voiceName) ?? pickVoice(voices, lang);
+      const utterance = new SpeechSynthesisUtterance(spoken);
+      utterance.lang = lang === 'fr' ? 'fr-CA' : 'en-CA';
+      utterance.rate = rateRef.current;
+      if (chosen) {
+        utterance.voice = chosen;
+        utterance.lang = chosen.lang;
+      }
+      utterance.onstart = () => {
+        indexRef.current = index;
+        wordOffsetRef.current = skipWords;
+        setChunkIndex(index);
+        const next = chunks[index + 1]?.firstWordIndex;
+        paint(baseWord, (next ?? wordsRef.current.length) - 1);
+      };
+      utterance.onboundary = (event) => {
+        if (event.name && event.name !== 'word') return;
+        const local = countSpeechWords(spoken.slice(0, event.charIndex));
+        wordOffsetRef.current = skipWords + local;
+        paint(baseWord + local, baseWord + local);
+      };
+      utterance.onend = () => {
+        if (modeRef.current === 'playing') {
+          speakChunkRef.current(index + 1, 0, false);
+        } else {
+          persistPosition();
+        }
+      };
+      utterance.onerror = (event) => {
+        if (event.error === 'interrupted' || event.error === 'canceled') return;
+        setFailed(true);
+        modeRef.current = 'idle';
+        setMode('idle');
+      };
+      if (restart) {
+        // Chromium quirk: `cancel()` does not always clear a paused engine, and
+        // an immediate `speak()` after `cancel()` can be dropped. Resume on the
+        // next macrotask, then speak, so a restart always produces sound.
+        synth.cancel();
+        window.setTimeout(() => {
+          if (modeRef.current !== 'playing') return;
+          synth.resume();
+          synth.speak(utterance);
+        }, 0);
+      } else {
+        synth.speak(utterance);
+      }
+    },
+    [paint, languageVoices, voiceName, voices, lang, persistPosition],
+  );
+
+  React.useEffect(() => {
+    speakChunkRef.current = speakChunk;
+  });
+
   const speakFrom = React.useCallback(
     (startChunk: number, skipWords = 0) => {
       if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
@@ -290,78 +420,58 @@ export function BlogAudioPlayer({
       chunksRef.current = chunks;
       setChunkTotal(chunks.length);
       if (!chunks.length) return;
-      const synth = window.speechSynthesis;
-      synth.cancel();
+      modeRef.current = 'playing';
+      finishedRef.current = false;
+      setMode('playing');
       paintHighlight(null);
-      const chosen = languageVoices.find((voice) => voice.name === voiceName) ?? pickVoice(voices, lang);
-      const first = Math.max(0, Math.min(startChunk, chunks.length - 1));
-      for (let i = first; i < chunks.length; i += 1) {
-        const skip = i === first ? Math.max(0, skipWords) : 0;
-        const spoken = sliceFromWord(chunks[i].text, skip);
-        const baseWord = chunks[i].firstWordIndex + skip;
-        const utterance = new SpeechSynthesisUtterance(spoken);
-        utterance.lang = lang === 'fr' ? 'fr-CA' : 'en-CA';
-        utterance.rate = rateRef.current;
-        if (chosen) {
-          utterance.voice = chosen;
-          utterance.lang = chosen.lang;
-        }
-        utterance.onstart = () => {
-          indexRef.current = i;
-          setChunkIndex(i);
-          const next = chunks[i + 1]?.firstWordIndex;
-          paint(baseWord, (next ?? wordsRef.current.length) - 1);
-        };
-        utterance.onboundary = (event) => {
-          if (event.name && event.name !== 'word') return;
-          const local = countSpeechWords(spoken.slice(0, event.charIndex));
-          paint(baseWord + local, baseWord + local);
-        };
-        if (i === chunks.length - 1) {
-          utterance.onend = () => {
-            setPlaying(false);
-            paintHighlight(null);
-          };
-        }
-        utterance.onerror = (event) => {
-          if (event.error !== 'interrupted' && event.error !== 'canceled') setFailed(true);
-        };
-        synth.speak(utterance);
-      }
-      setPlaying(true);
+      speakChunk(Math.max(0, Math.min(startChunk, chunks.length - 1)), Math.max(0, skipWords), true);
     },
-    [buildChunks, paint, languageVoices, voiceName, voices, lang],
+    [buildChunks, speakChunk],
   );
 
-  const restartIfPlaying = React.useCallback(() => {
-    if (typeof window !== 'undefined' && 'speechSynthesis' in window && window.speechSynthesis.speaking) {
-      speakFrom(indexRef.current);
-    }
-  }, [speakFrom]);
+  const saveAndPause = React.useCallback(() => {
+    if (typeof window !== 'undefined' && 'speechSynthesis' in window) window.speechSynthesis.cancel();
+    modeRef.current = 'paused';
+    setMode('paused');
+    setHasSavedPosition(true);
+    persistPosition();
+  }, [persistPosition]);
 
   const toggle = React.useCallback(() => {
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
-    const synth = window.speechSynthesis;
-    if (synth.speaking && !synth.paused) {
-      synth.pause();
-      setPlaying(false);
+    if (modeRef.current === 'playing') {
+      saveAndPause();
       return;
     }
-    if (synth.paused) {
-      synth.resume();
-      setPlaying(true);
+    if (modeRef.current === 'paused') {
+      speakFrom(indexRef.current, wordOffsetRef.current);
       return;
     }
-    speakFrom(0);
-  }, [speakFrom]);
+    // idle: restart from the beginning only when the article was fully read.
+    speakFrom(finishedRef.current ? 0 : indexRef.current, finishedRef.current ? 0 : wordOffsetRef.current);
+  }, [saveAndPause, speakFrom]);
 
-  const skipBy = React.useCallback(
-    (delta: number) => {
+  const skipTo = React.useCallback(
+    (index: number) => {
       const total = chunksRef.current.length || buildChunks().length;
-      speakFrom(Math.min(Math.max(0, indexRef.current + (delta > 0 ? 1 : -1)), Math.max(0, total - 1)));
+      const target = Math.max(0, Math.min(index, Math.max(0, total - 1)));
+      if (modeRef.current === 'idle') {
+        chunksRef.current = chunksRef.current.length ? chunksRef.current : buildChunks();
+        setChunkTotal(chunksRef.current.length);
+        indexRef.current = target;
+        wordOffsetRef.current = 0;
+        setChunkIndex(target);
+        paint(chunksRef.current[target]?.firstWordIndex ?? -1, chunksRef.current[target]?.firstWordIndex ?? -1);
+        return;
+      }
+      speakFrom(target, 0);
     },
-    [speakFrom, buildChunks],
+    [buildChunks, speakFrom, paint],
   );
+
+  const restartIfActive = React.useCallback(() => {
+    if (modeRef.current !== 'idle') speakFrom(indexRef.current, wordOffsetRef.current);
+  }, [speakFrom]);
 
   const stepSpeed = React.useCallback(
     (direction: number) => {
@@ -370,10 +480,10 @@ export function BlogAudioPlayer({
       if (next !== undefined && next !== speed) {
         rateRef.current = next;
         setSpeed(next);
-        restartIfPlaying();
+        restartIfActive();
       }
     },
-    [speeds, speed, restartIfPlaying],
+    [speeds, speed, restartIfActive],
   );
 
   // Click a word in the article to resume from it.
@@ -383,9 +493,7 @@ export function BlogAudioPlayer({
       const target = event.target as Element | null;
       if (!target || !target.closest(trackSelector)) return;
       if (target.closest('a')) return; // never hijack a link
-      if (!wordsRef.current.length) {
-        chunksRef.current = buildChunks();
-      }
+      if (!wordsRef.current.length) chunksRef.current = buildChunks();
       if (!wordsRef.current.length) return;
       const word = wordIndexAtPoint(wordsRef.current, event.clientX, event.clientY);
       if (word < 0) return;
@@ -415,11 +523,11 @@ export function BlogAudioPlayer({
           break;
         case 'ArrowLeft':
           event.preventDefault();
-          skipBy(-1);
+          skipTo(indexRef.current - 1);
           break;
         case 'ArrowRight':
           event.preventDefault();
-          skipBy(1);
+          skipTo(indexRef.current + 1);
           break;
         case 'ArrowUp':
           event.preventDefault();
@@ -435,12 +543,10 @@ export function BlogAudioPlayer({
           break;
         case 'Home':
           event.preventDefault();
-          speakFrom(0);
+          speakFrom(0, 0);
           break;
         case 'Escape':
-          window.speechSynthesis.cancel();
-          setPlaying(false);
-          paintHighlight(null);
+          saveAndPause();
           break;
       }
     };
@@ -467,9 +573,7 @@ export function BlogAudioPlayer({
       data-testid="blog-audio-player"
       data-audio-tracking={tracking ? 'on' : 'off'}
       data-audio-highlight={canHighlight ? 'on' : 'off'}
-      onKeyDown={(event) => {
-        if (event.key === 'Escape') window.speechSynthesis?.cancel();
-      }}
+      data-audio-saved={hasSavedPosition ? 'on' : 'off'}
       className={cn(
         'mb-6 flex flex-col gap-4 rounded-xl border border-border bg-card p-4 sm:flex-row sm:items-center sm:gap-5',
         className,
@@ -488,7 +592,7 @@ export function BlogAudioPlayer({
         <div className="flex items-center gap-1">
           <button
             type="button"
-            onClick={() => skipBy(-1)}
+            onClick={() => skipTo(indexRef.current - 1)}
             aria-label={L.skipBack}
             disabled={failed}
             className={cn(iconButton, 'text-foreground hover:bg-muted')}
@@ -497,7 +601,7 @@ export function BlogAudioPlayer({
           </button>
           <button
             type="button"
-            onClick={() => skipBy(1)}
+            onClick={() => skipTo(indexRef.current + 1)}
             aria-label={L.skipForward}
             disabled={failed}
             className={cn(iconButton, 'text-foreground hover:bg-muted')}
@@ -506,7 +610,7 @@ export function BlogAudioPlayer({
           </button>
           <button
             type="button"
-            onClick={() => speakFrom(0)}
+            onClick={() => speakFrom(0, 0)}
             aria-label={L.restart}
             disabled={failed}
             className={cn(iconButton, 'text-foreground hover:bg-muted')}
@@ -529,11 +633,14 @@ export function BlogAudioPlayer({
             <span className="w-10 shrink-0 text-right font-mono text-xs tabular-nums text-muted-foreground">
               {chunkIndex + 1}
             </span>
-            <progress
-              value={chunkIndex + 1}
-              max={Math.max(1, totalChunks)}
+            <input
+              type="range"
+              min={0}
+              max={Math.max(0, totalChunks - 1)}
+              value={chunkIndex}
+              onChange={(event) => skipTo(Number(event.target.value))}
               aria-label={L.seek}
-              className="h-1.5 w-full min-w-0 overflow-hidden rounded-full"
+              className="h-1.5 w-full min-w-0 cursor-pointer accent-primary"
             />
             <span className="w-10 shrink-0 font-mono text-xs tabular-nums text-muted-foreground">
               {totalChunks}
@@ -581,7 +688,7 @@ export function BlogAudioPlayer({
             value={voiceName}
             onChange={(event) => {
               setVoiceName(event.target.value);
-              restartIfPlaying();
+              restartIfActive();
             }}
             aria-label={L.voice}
             className="h-9 max-w-40 rounded-md border border-input bg-transparent px-2 text-sm text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
@@ -600,7 +707,7 @@ export function BlogAudioPlayer({
             const value = Number(event.target.value);
             rateRef.current = value;
             setSpeed(value);
-            restartIfPlaying();
+            restartIfActive();
           }}
           aria-label={L.speed}
           className="h-9 rounded-md border border-input bg-transparent px-2 text-sm text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
