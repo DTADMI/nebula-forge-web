@@ -143,6 +143,16 @@
   #preview th, #preview td { border: 1px solid var(--border); padding: 6px 10px; text-align: left; }
   #preview hr { border: none; border-top: 1px solid var(--border); margin: 20px 0; }
   #preview a { color: var(--blue); }
+  ::highlight(authoring-audio-word) {
+    background: rgba(74, 222, 128, 0.28);
+    text-decoration: underline;
+    text-decoration-color: rgba(74, 222, 128, 0.6);
+  }
+  #preview[data-audio-line-focus] :is(p, li, blockquote, h1, h2, h3, h4) { opacity: .35; transition: opacity .2s ease; }
+  #preview[data-audio-line-focus] :is(p, li, blockquote, h1, h2, h3, h4).audio-current { opacity: 1; }
+  @media (prefers-reduced-motion: reduce) {
+    #preview[data-audio-line-focus] :is(p, li, blockquote, h1, h2, h3, h4) { transition: none; }
+  }
 
   /* ── Context menu ────────────────────────────────────────────────────── */
   .ctx { position: fixed; z-index: 40; min-width: 180px; background: var(--card); border: 1px solid var(--border); border-radius: 9px; padding: 5px; box-shadow: 0 12px 30px rgba(0,0,0,.45); }
@@ -201,11 +211,22 @@
       <button class="tool" id="audioPlay" onclick="toggleAudio()" aria-label="Ecouter la note" title="Lire la note a voix haute (moteur vocal du navigateur : aucun fichier, aucun cout, toujours a jour)">
         <span class="ico" aria-hidden="true">🔊</span><span class="lbl">Ecouter</span>
       </button>
+      <button class="tool" onclick="skipAudio(-1)" aria-label="Phrase precedente" title="Phrase precedente (fleche gauche)"><span class="ico" aria-hidden="true">⏮</span></button>
+      <button class="tool" onclick="skipAudio(1)" aria-label="Phrase suivante" title="Phrase suivante (fleche droite)"><span class="ico" aria-hidden="true">⏭</span></button>
+      <button class="tool" onclick="restartAudio()" aria-label="Recommencer" title="Recommencer la note (Debut)"><span class="ico" aria-hidden="true">↺</span></button>
+      <button class="tool" id="audioFollow" onclick="toggleAudioFollow()" aria-pressed="true" aria-label="Suivre la lecture" title="Suivre la lecture dans l'apercu (F)"><span class="ico" aria-hidden="true">⇩</span></button>
+      <button class="tool" id="audioFocus" onclick="toggleAudioFocus()" aria-pressed="false" aria-label="Mode focus" title="Estomper le reste de l'apercu (L)"><span class="ico" aria-hidden="true">⌖</span></button>
       <select id="audioSpeed" title="Vitesse de lecture" aria-label="Vitesse de lecture" style="max-width:66px">
         <option value="0.8">0.8x</option>
         <option value="1" selected>1x</option>
         <option value="1.25">1.25x</option>
         <option value="1.5">1.5x</option>
+      </select>
+      <select id="audioSleep" title="Minuteur de sommeil" aria-label="Minuteur de sommeil" onchange="setAudioSleep(parseInt(this.value, 10) || 0)" style="max-width:74px">
+        <option value="0">Veille</option>
+        <option value="5">5 min</option>
+        <option value="15">15 min</option>
+        <option value="30">30 min</option>
       </select>
     </div>
     <div class="tool-group" role="group" aria-label="Publier">
@@ -595,11 +616,16 @@ function setView(v){
   if (v === "preview") updatePreview();
 }
 function setPreviewLang(l){ previewLang = l; updatePreview(); }
-function updatePreview(){ $("preview").innerHTML = renderMarkdown(previewLang === "en" ? $("editor_en").value : $("editor_fr").value); }
+function updatePreview(){
+  $("preview").innerHTML = renderMarkdown(previewLang === "en" ? $("editor_en").value : $("editor_fr").value);
+  audioChunks = []; audioWords = []; audioClearHighlight();
+}
 
 function openNote(slug){
   if (dirty && !confirm("Modifications non enregistrees. Continuer et les perdre ?")) return;
+  stopAudio();
   currentSlug = slug;
+  audioReset();
   loading = true;
   return api("/api/note?slug=" + encodeURIComponent(slug)).then(function(note){
     $("f_title").value = note.frontmatter.title || "";
@@ -624,7 +650,9 @@ function openNote(slug){
 
 function newNote(){
   if (dirty && !confirm("Modifications non enregistrees. Continuer et les perdre ?")) return;
+  stopAudio();
   currentSlug = null;
+  audioReset();
   loading = true;
   ["f_title", "f_titleEn", "f_excerpt", "f_excerptEn"].forEach(function(id){ $(id).value = ""; });
   $("f_slug").value = "";
@@ -848,33 +876,222 @@ window.addEventListener("keydown", function(e){
 readUrl();
 loadData();
 // ── Lecture audio (NF-AUDIO-001) ────────────────────────────────────────────
-// Narration par le moteur vocal du navigateur : aucun fichier, aucun cout,
-// toujours a jour puisque le texte est lu depuis l'apercu. Aucun autoplay.
-var audioUtterance = null;
+// Meme moteur que le lecteur public : un segment a la fois, machine a etats
+// (idle | playing | paused), surbrillance du mot lu, clic pour reprendre,
+// suivi, clavier et position memorisee. Aucun fichier, aucun cout.
+var AUDIO_HIGHLIGHT = "authoring-audio-word";
+var audioMode = "idle";
+var audioChunks = [];
+var audioWords = [];
+var audioIndex = 0;
+var audioWordOffset = 0;
+var audioFollow = true;
+var audioFocus = false;
+var audioCurrentBlock = null;
+var audioSleepStop = false;
+var audioSleepEnd = 0;
+var audioSleepTimer = null;
+
 function audioSupported(){ return "speechSynthesis" in window; }
-function audioText(){
-  var el = document.getElementById("preview");
-  var t = el ? (el.innerText || el.textContent || "") : "";
-  return t.replace(/\n{3,}/g, "\n\n").trim();
-}
 function audioLabel(text){ var b = document.getElementById("audioPlay"); if (b){ var l = b.querySelector(".lbl"); if (l) l.textContent = text; } }
+function audioRate(){ var s = document.getElementById("audioSpeed"); return s ? (parseFloat(s.value) || 1) : 1; }
+function audioPositionKey(){ return "nfw-authoring-audio:" + (currentSlug || "new"); }
+
+function audioHighlighter(){ var css = window.CSS; var H = window.Highlight; return (css && css.highlights && H) ? { css: css, H: H } : null; }
+function audioClearHighlight(){ var p = audioHighlighter(); if (p) p.css.highlights.delete(AUDIO_HIGHLIGHT); }
+function audioPaint(from, to){
+  var p = audioHighlighter();
+  if (!p || !audioWords.length || from < 0 || from >= audioWords.length){ audioClearHighlight(); return; }
+  var last = Math.min(Math.max(to, from), audioWords.length - 1);
+  var range = document.createRange();
+  range.setStart(audioWords[from].range.startContainer, audioWords[from].range.startOffset);
+  range.setEnd(audioWords[last].range.endContainer, audioWords[last].range.endOffset);
+  p.css.highlights.set(AUDIO_HIGHLIGHT, new p.H(range));
+  if (audioFocus){
+    var anchor = audioWords[from].range.startContainer.parentElement;
+    var block = anchor ? anchor.closest("p, li, blockquote, h1, h2, h3, h4, td") : null;
+    if (block !== audioCurrentBlock){ if (audioCurrentBlock) audioCurrentBlock.classList.remove("audio-current"); if (block) block.classList.add("audio-current"); audioCurrentBlock = block; }
+  }
+  if (!audioFollow) return;
+  var rect = range.getBoundingClientRect();
+  var margin = window.innerHeight * 0.25;
+  if (rect.top < margin || rect.bottom > window.innerHeight - margin){
+    var scrollAnchor = audioWords[from].range.startContainer.parentElement;
+    if (scrollAnchor) scrollAnchor.scrollIntoView({ block: "center", behavior: "smooth" });
+  }
+}
+
+function audioBuild(){
+  var root = document.getElementById("preview");
+  audioWords = [];
+  if (!root) return 0;
+  var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+    acceptNode: function(node){
+      if (!node.nodeValue || !node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+      var parent = node.parentElement;
+      if (parent && parent.closest("script, style, [aria-hidden='true']")) return NodeFilter.FILTER_REJECT;
+      return NodeFilter.FILTER_ACCEPT;
+    }
+  });
+  var parts = [];
+  var node = walker.nextNode();
+  while (node){
+    var value = node.nodeValue || "";
+    parts.push(value);
+    var re = /\S+/g, m;
+    while ((m = re.exec(value)) !== null){
+      var range = document.createRange();
+      range.setStart(node, m.index);
+      range.setEnd(node, m.index + m[0].length);
+      audioWords.push({ text: m[0], range: range });
+    }
+    node = walker.nextNode();
+  }
+  var text = parts.join(" ").replace(/\s+/g, " ").trim();
+  if (!text) return 0;
+  var sentences = text.match(/[^.!?]+[.!?]+|\S[^.!?]*$/g) || [text];
+  audioChunks = [];
+  var current = "", first = 0, cursor = 0;
+  sentences.forEach(function(sentence){
+    var piece = sentence.trim();
+    if (!piece) return;
+    var words = piece.match(/\S+/g);
+    var count = words ? words.length : 0;
+    if (current && current.length + piece.length + 1 > 240){ audioChunks.push({ text: current, first: first }); current = piece; first = cursor; }
+    else if (current){ current = current + " " + piece; }
+    else { current = piece; first = cursor; }
+    cursor += count;
+  });
+  if (current) audioChunks.push({ text: current, first: first });
+  return audioChunks.length;
+}
+
+function audioSliceFromWord(text, skip){
+  if (skip <= 0) return text;
+  var re = /\S+/g, m, seen = 0;
+  while ((m = re.exec(text)) !== null){ if (seen === skip) return text.slice(m.index); seen += 1; }
+  return text;
+}
+
+function audioPersist(){ try { localStorage.setItem(audioPositionKey(), JSON.stringify({ chunk: audioIndex, word: audioWordOffset })); } catch(e){} }
+function audioRestore(){ try { var raw = localStorage.getItem(audioPositionKey()); if (!raw) return; var p = JSON.parse(raw); if (p && isFinite(p.chunk)){ audioIndex = Math.max(0, p.chunk); audioWordOffset = Math.max(0, p.word || 0); } } catch(e){} }
+
+function audioSayChunk(index, skip, restart){
+  var synth = window.speechSynthesis;
+  if (index >= audioChunks.length){
+    audioMode = "idle"; audioLabel("Ecouter"); audioClearHighlight(); audioPersist();
+    return;
+  }
+  var spoken = audioSliceFromWord(audioChunks[index].text, skip);
+  var base = audioChunks[index].first + skip;
+  var u = new SpeechSynthesisUtterance(spoken);
+  u.lang = "fr-CA";
+  u.rate = audioRate();
+  u.onstart = function(){
+    audioIndex = index; audioWordOffset = skip;
+    var next = audioChunks[index + 1] ? audioChunks[index + 1].first : audioWords.length;
+    audioPaint(base, next - 1);
+  };
+  u.onboundary = function(ev){
+    if (ev.name && ev.name !== "word") return;
+    var local = spoken.slice(0, ev.charIndex).match(/\S+/g);
+    var n = local ? local.length : 0;
+    audioWordOffset = skip + n;
+    audioPaint(base + n, base + n);
+  };
+  u.onend = function(){
+    if (audioSleepStop){ audioSleepStop = false; audioSleepEnd = 0; if (audioSleepTimer){ clearInterval(audioSleepTimer); audioSleepTimer = null; } stopAudio(); return; }
+    if (audioMode === "playing") audioSayChunk(index + 1, 0, false); else audioPersist();
+  };
+  u.onerror = function(ev){ if (ev.error === "interrupted" || ev.error === "canceled") return; audioMode = "idle"; audioLabel("Ecouter"); };
+  if (restart){
+    synth.cancel();
+    window.setTimeout(function(){ if (audioMode !== "playing") return; synth.resume(); synth.speak(u); }, 0);
+  } else {
+    synth.speak(u);
+  }
+}
+
+function speakAudioFrom(index, skip){
+  if (!audioSupported()){ log("Lecture audio indisponible dans ce navigateur.", false); return; }
+  if (view !== "preview") updatePreview();
+  if (!audioBuild()){ log("Rien a lire (apercu vide).", false); return; }
+  audioMode = "playing";
+  audioLabel("Pause");
+  audioClearHighlight();
+  audioSayChunk(Math.max(0, Math.min(index, audioChunks.length - 1)), Math.max(0, skip || 0), true);
+}
+
 function toggleAudio(){
   if (!audioSupported()){ log("Lecture audio indisponible dans ce navigateur.", false); return; }
-  var synth = window.speechSynthesis;
-  if (synth.speaking && !synth.paused){ synth.pause(); audioLabel("Reprendre"); return; }
-  if (synth.paused){ synth.resume(); audioLabel("Pause"); return; }
-  var text = audioText();
-  if (!text){ log("Rien a lire (apercu vide).", false); return; }
-  synth.cancel();
-  audioUtterance = new SpeechSynthesisUtterance(text);
-  audioUtterance.lang = "fr-CA";
-  var speed = document.getElementById("audioSpeed");
-  audioUtterance.rate = speed ? (parseFloat(speed.value) || 1) : 1;
-  audioUtterance.onend = audioUtterance.onerror = function(){ audioLabel("Ecouter"); };
-  synth.speak(audioUtterance);
-  audioLabel("Pause");
+  if (audioMode === "playing"){ stopAudio(); return; }
+  speakAudioFrom(audioIndex, audioWordOffset);
 }
-function stopAudio(){ if (audioSupported() && window.speechSynthesis.speaking){ window.speechSynthesis.cancel(); } audioLabel("Ecouter"); }
+function stopAudio(){
+  if (audioSupported()) window.speechSynthesis.cancel();
+  audioMode = "paused"; audioLabel("Ecouter"); audioClearHighlight(); audioPersist();
+}
+function skipAudio(delta){
+  if (!audioChunks.length) audioBuild();
+  if (!audioChunks.length){ log("Rien a lire (apercu vide).", false); return; }
+  speakAudioFrom(Math.max(0, Math.min(audioIndex + delta, audioChunks.length - 1)), 0);
+}
+function restartAudio(){ speakAudioFrom(0, 0); }
+function audioReset(){ audioMode = "idle"; audioIndex = 0; audioWordOffset = 0; audioChunks = []; audioWords = []; audioClearHighlight(); audioRestore(); }
+function toggleAudioFollow(){ audioFollow = !audioFollow; var b = document.getElementById("audioFollow"); if (b) b.setAttribute("aria-pressed", audioFollow ? "true" : "false"); }
+function toggleAudioFocus(){
+  audioFocus = !audioFocus;
+  var b = document.getElementById("audioFocus"); if (b) b.setAttribute("aria-pressed", audioFocus ? "true" : "false");
+  var p = document.getElementById("preview");
+  if (!p) return;
+  if (audioFocus){ p.setAttribute("data-audio-line-focus", ""); }
+  else { p.removeAttribute("data-audio-line-focus"); if (audioCurrentBlock){ audioCurrentBlock.classList.remove("audio-current"); audioCurrentBlock = null; } }
+}
+function setAudioSleep(minutes){
+  if (audioSleepTimer){ clearInterval(audioSleepTimer); audioSleepTimer = null; }
+  audioSleepStop = false; audioSleepEnd = 0;
+  if (!minutes) return;
+  audioSleepEnd = Date.now() + minutes * 60000;
+  audioSleepTimer = setInterval(function(){ if (audioSleepEnd && Date.now() >= audioSleepEnd){ audioSleepStop = true; if (audioSleepTimer){ clearInterval(audioSleepTimer); audioSleepTimer = null; } } }, 1000);
+}
+
+// Clic sur un mot de l'apercu : reprendre la lecture a partir de ce mot.
+document.addEventListener("click", function(e){
+  var preview = document.getElementById("preview");
+  if (!preview || !preview.contains(e.target) || e.target.closest("a") || !audioSupported()) return;
+  if (!audioBuild()) return;
+  var doc = document, caret = null;
+  if (doc.caretPositionFromPoint){ caret = doc.caretPositionFromPoint(e.clientX, e.clientY); }
+  else if (doc.caretRangeFromPoint){ var r = doc.caretRangeFromPoint(e.clientX, e.clientY); if (r) caret = { offsetNode: r.startContainer, offset: r.startOffset }; }
+  if (!caret) return;
+  var idx = -1;
+  for (var i = 0; i < audioWords.length; i += 1){
+    var rg = audioWords[i].range;
+    if (rg.startContainer === caret.offsetNode && caret.offset >= rg.startOffset && caret.offset <= rg.endOffset){ idx = i; break; }
+  }
+  if (idx < 0) return;
+  var chunk = 0;
+  for (var j = 0; j < audioChunks.length; j += 1){ if (audioChunks[j].first <= idx) chunk = j; else break; }
+  speakAudioFrom(chunk, idx - audioChunks[chunk].first);
+});
+
+// Raccourcis clavier (ignores dans les champs de saisie).
+document.addEventListener("keydown", function(e){
+  if (e.metaKey || e.ctrlKey || e.altKey || !audioSupported()) return;
+  var t = e.target;
+  if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+  if (e.key === " "){ e.preventDefault(); toggleAudio(); }
+  else if (e.key === "ArrowLeft"){ e.preventDefault(); skipAudio(-1); }
+  else if (e.key === "ArrowRight"){ e.preventDefault(); skipAudio(1); }
+  else if (e.key === "ArrowUp"){ var up = document.getElementById("audioSpeed"); if (up) up.selectedIndex = Math.max(0, up.selectedIndex - 1); }
+  else if (e.key === "ArrowDown"){ var dn = document.getElementById("audioSpeed"); if (dn) dn.selectedIndex = Math.min(dn.options.length - 1, dn.selectedIndex + 1); }
+  else if (e.key === "f" || e.key === "F"){ toggleAudioFollow(); }
+  else if (e.key === "l" || e.key === "L"){ toggleAudioFocus(); }
+  else if (e.key === "Home"){ e.preventDefault(); restartAudio(); }
+  else if (e.key === "Escape"){ stopAudio(); }
+});
+
+window.addEventListener("beforeunload", function(){ if (audioMode !== "idle") stopAudio(); });
 
 </script>
 </body>

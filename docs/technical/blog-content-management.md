@@ -236,6 +236,27 @@ mono-opérateur, jamais déployé ni exposé ; ses libellés restent en françai
 ne passent pas par le système i18n du site, qui s'applique aux surfaces produit.
 Le documenter évite une conformité fictive.
 
+### Narration (NF-AUDIO-001)
+
+Le lecteur de l'editeur reprend le moteur du lecteur public du blog :
+
+- lecture **un segment a la fois** et machine a etats `idle | playing | paused`
+  (l'ancien `speechSynthesis.speaking`/`paused` ne se reinitialise pas de facon
+  fiable apres `pause()`/`cancel()`, le meme bogue que le blog) ;
+- **surbrillance du mot lu** dans l'apercu (API CSS Custom Highlight, portage de
+  `lib/audio/word-tracking.ts`, sans muter le DOM) ;
+- **clic sur un mot** pour reprendre la lecture de la ;
+- **raccourcis clavier** : Espace, ← →, ↑ ↓, F (suivi), L (focus), Debut, Echap ;
+- **suivi du defilement** et **mode focus** (estompe le reste), commutables ;
+- **minuteur de sommeil** (5/15/30 min), arret en fin de phrase ;
+- **position memorisee par note** (`localStorage`) ;
+- **arret automatique au changement de note** : `stopAudio()` est appele dans
+  `openNote` et `newNote` avant que le slug ne change, donc la position de
+  l'ancienne note est enregistree et la narration ne continue pas sur la nouvelle.
+
+Non repris volontairement : le confort typographique (l'editeur n'est pas une
+surface de lecture) et « lire la selection » (la selection sert a editer).
+
 ### Backlog (clos le 2026-10-02)
 
 Tout le backlog initial est implémenté :
