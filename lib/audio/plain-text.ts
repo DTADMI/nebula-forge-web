@@ -30,22 +30,55 @@ export function markdownToPlainText(markdown: string | null | undefined): string
  * truncate very long utterances in some browsers, and chunking also gives a
  * usable progress indicator and per-chunk navigation.
  */
-export function splitIntoSpeechChunks(text: string, maxLength = 240): string[] {
-  const normalized = text.trim();
+export interface SpeechChunk {
+  text: string;
+  /** Index of this chunk's first token in the whole text (same `\S+` rule). */
+  firstWordIndex: number;
+}
+
+const WORD_PATTERN = /\S+/g;
+
+/** Count tokens with the same rule `collectAudioWords` uses to build ranges. */
+export function countSpeechWords(text: string): number {
+  let count = 0;
+  const re = new RegExp(WORD_PATTERN.source, 'g');
+  while (re.exec(text) !== null) count += 1;
+  return count;
+}
+
+/**
+ * Chunk narration text, tracking the index of each chunk's first word. This is
+ * what lets a `SpeechSynthesisUtterance` boundary event (a character index) be
+ * mapped to a word range in the article DOM without depending on whitespace.
+ */
+export function splitIntoSpeechChunksWithWordIndex(text: string, maxLength = 240): SpeechChunk[] {
+  const normalized = text.replace(/\s+/g, ' ').trim();
   if (!normalized) return [];
   const sentences = normalized.match(/[^.!?]+[.!?]+|\S[^.!?]*$/g) ?? [normalized];
-  const chunks: string[] = [];
+  const chunks: SpeechChunk[] = [];
   let current = '';
+  let currentFirst = 0;
+  let wordCursor = 0;
   for (const sentence of sentences) {
     const piece = sentence.trim();
     if (!piece) continue;
+    const words = countSpeechWords(piece);
     if (current && current.length + piece.length + 1 > maxLength) {
-      chunks.push(current);
+      chunks.push({ text: current, firstWordIndex: currentFirst });
       current = piece;
+      currentFirst = wordCursor;
+    } else if (current) {
+      current = `${current} ${piece}`;
     } else {
-      current = current ? `${current} ${piece}` : piece;
+      current = piece;
+      currentFirst = wordCursor;
     }
+    wordCursor += words;
   }
-  if (current) chunks.push(current);
+  if (current) chunks.push({ text: current, firstWordIndex: currentFirst });
   return chunks;
+}
+
+export function splitIntoSpeechChunks(text: string, maxLength = 240): string[] {
+  return splitIntoSpeechChunksWithWordIndex(text, maxLength).map((chunk) => chunk.text);
 }

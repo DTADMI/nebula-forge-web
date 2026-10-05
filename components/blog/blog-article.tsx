@@ -105,6 +105,7 @@ export function BlogArticle({ fr, en, category, dateIso }: BlogArticleProps) {
             text={view.audioText}
             title={view.title}
             lang={view.lang}
+            trackSelector="[data-audio-text-root]"
           />
         </div>
 
@@ -147,7 +148,7 @@ export function BlogArticle({ fr, en, category, dateIso }: BlogArticleProps) {
                 </ol>
               </aside>
             )}
-            <div className="blog-prose prose prose-gray dark:prose-invert max-w-none">{view.body}</div>
+            <div className="blog-prose prose prose-gray dark:prose-invert max-w-none" data-audio-text-root>{view.body}</div>
           </div>
         )}
       </article>

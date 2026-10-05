@@ -30,10 +30,12 @@ test.describe("Blog narration is storage-free", () => {
     if (supportsSpeech) {
       const player = page.getByTestId("blog-audio-player");
       await expect(player).toBeVisible();
-      const selects = await player.locator("select").count();
-      expect(selects).toBeGreaterThanOrEqual(1);
-      expect(selects).toBeLessThanOrEqual(2);
-      await expect(player.locator("button")).toHaveCount(3);
+      // Play/pause, previous, next and restart are always present.
+      expect(await player.locator("button").count()).toBeGreaterThanOrEqual(3);
+      expect(await player.locator("select").count()).toBeGreaterThanOrEqual(1);
+      // The article body exposes the narration tracking root (word highlight,
+      // click-to-read and follow all bind to it).
+      await expect(page.locator("[data-audio-text-root]")).toHaveCount(1);
     }
   });
 });

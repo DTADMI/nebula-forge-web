@@ -89,6 +89,71 @@ un simple article, sans contrôle mort. Les helpers de texte vivent dans
 - Une erreur s'affiche en `role="alert"` ; jamais de bouton mort silencieux.
 - `prefers-reduced-motion` respecté (aucune animation propre au lecteur).
 
+## Fonctions de lecture avancees
+
+### Ce que font les applications du marche
+
+Recherche effectuee sur Speechify, ElevenReader, Readwise Reader, Microsoft
+Immersive Reader, NaturalReader et Voice Dream Reader (sources en bas de page).
+Fonctions qu'elles offrent, et decision pour NFW :
+
+| Fonction | Qui l'offre | NFW |
+| --- | --- | --- |
+| Surbrillance du mot lu, synchronisee | Speechify, ElevenReader, Immersive Reader | ✅ API Custom Highlight |
+| Reprendre la lecture en cliquant un mot | NaturalReader (Click-to-Read), Readwise (seek), Speechify | ✅ clic sur un mot du texte |
+| Raccourcis clavier (espace, fleches, vitesse) | NaturalReader, Immersive Reader | ✅ Espace, ← →, ↑ ↓, F, Debut, Echap |
+| Suivi du defilement (viewport) activable | Readwise (start from scroll), Immersive Reader | ✅ bouton, desactivable et memorise |
+| Saut de phrase avant/arriere | Voice Dream, Readwise | ✅ deja present |
+| Vitesse et voix memorisees | Voice Dream, NaturalReader | ✅ deja present (+ suivi, raccourcis) |
+| Avancement / progression | Readwise, ElevenReader | ✅ segment courant / total |
+| Menu au clic (Lire, Copier, Surligner, Traduire) | NaturalReader | ❌ hors perimetre (pas de notes en base) |
+| Minuteur de sommeil | Voice Dream | ❌ possible plus tard |
+| Focus ligne / ligne de lecture | Immersive Reader | ❌ possible plus tard (masque) |
+| Gestes casque (AirPods) | Readwise | ❌ depend de la plateforme |
+| Playlists / file de lecture | Voice Dream | ❌ hors perimetre NFW |
+
+### Implementation (NFW)
+
+Quatre fonctions ont ete ajoutees au lecteur, **sans stockage** et **sans
+mutation du DOM** :
+
+1. **Surbrillance du mot en cours.** `SpeechSynthesisUtterance.onboundary`
+   rapporte un index de caractere ; on le traduit en index de mot (meme regle
+   `\S+`), puis on peint un `Range` avec l'API **CSS Custom Highlight**
+   (`::highlight(nf-audio-word)`). Le DOM de l'article n'est jamais modifie. Ou
+   l'API n'existe pas, la surbrillance est absente mais la lecture continue.
+   Quand `onboundary` ne se declenche pas (Firefox, Safari), on surligne la
+   **phrase** entiere : le suivi reste utile.
+2. **Reprendre au clic sur un mot.** Un `Range` est construit pour chaque mot du
+   corps de l'article (`lib/audio/word-tracking.ts`) ; un clic sous le curseur
+   est converti en index de mot (`caretPositionFromPoint` / `caretRangeFromPoint`,
+   repli sur les rectangles), puis la lecture reprend au mot clique (le premier
+   enonce est tronque a partir de ce mot).
+3. **Raccourcis clavier.** Espace (lecture/pause), ← → (phrase precedente/
+   suivante), ↑ ↓ (vitesse), F (suivi), Debut (recommencer), Echap (arreter).
+   Ignores dans les champs de saisie et avec un modificateur. Activables ou non.
+4. **Suivi du defilement.** Si active, la page defile vers le mot lu seulement
+   quand il sort du viewport (`block: center`), en respectant
+   `prefers-reduced-motion`.
+
+**Preferences locales** (`localStorage`, cle `nf-article-audio-prefs`) :
+`speed`, `voiceName`, `follow`, `shortcuts`.
+
+### Integration (obligatoire pour activer le suivi)
+
+Le corps de l'article porte l'attribut `data-audio-text-root` et le lecteur
+recoit `trackSelector="[data-audio-text-root]"`. Sans cela, le lecteur reste un
+lecteur simple (pas de surbrillance ni de clic-pour-reprendre).
+
+### Degradation progressive
+
+| Capacite | Sans elle |
+| --- | --- |
+| `CSS.highlights` | pas de surbrillance ; lecture, clic et suivi restent |
+| `onboundary` | surbrillance par phrase au lieu du mot |
+| `caretPositionFromPoint` | repli sur les rectangles des mots |
+| Aucun `speechSynthesis` | le lecteur ne s'affiche pas |
+
 ## Vérification (matrice navigateurs)
 
 `e2e/blog-audio.spec.ts` vérifie sur **chaque navigateur installé** (Chromium,
@@ -113,3 +178,20 @@ doivent correspondre à la version installée :
 - `.agents/skills/audio-articles/SKILL.md` (procédure transversale, NF-AUDIO-001)
 - `ascent-legacy/docs/technical/audio-articles.md` (implémentation de référence)
 - `lib/blog-reading.ts` (`markdownToPlainText` utilisé pour le texte de la note)
+- `lib/audio/word-tracking.ts` (carte mot -> `Range`, clic et caret)
+- `components/blog/blog-audio-player.tsx` (lecteur, contrôles avancés)
+
+## Sources (fonctions du marché)
+
+- Speechify, *Listening features* et *Read Aloud* (surbrillance synchronisée,
+  reprendre à un mot, raccourcis), consulté le 2026-10-04.
+- ElevenLabs, *ElevenReader* / *What is a text reader* (lecture focalisée,
+  surbrillance du mot), consulté le 2026-10-04.
+- Readwise, *Text-to-Speech* (reprendre n'importe où, surligner en écoutant,
+  gestes casque), consulté le 2026-10-04.
+- Microsoft, *Immersive Reader / Read Aloud* (surbrillance mot à mot, vitesse),
+  consulté le 2026-10-04.
+- NaturalReader, *Reading Aids and Navigation* (Click-to-Read, hotkeys, menu au
+  clic), consulté le 2026-10-04.
+- Voice Dream, *Reader Feature List* (rythme/voix à la volée, minuteur), consulté
+  le 2026-10-04.

@@ -799,3 +799,14 @@
     transform: translateY(-8px);
   }
 }
+
+/* Narration word highlight (NF-AUDIO-001). Painted with the CSS Custom Highlight
+   API, so the article DOM is never mutated. Browsers without `CSS.highlights`
+   simply show no highlight; playback and follow still work. */
+::highlight(nf-audio-word) {
+  background-color: color-mix(in srgb, var(--primary, #276749) 26%, transparent);
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--primary, #276749) 55%, transparent);
+  text-decoration-thickness: 1px;
+}

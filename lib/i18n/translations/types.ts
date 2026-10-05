@@ -1195,6 +1195,11 @@ export interface AudioTranslations {
   notSupported: string;
   voice: string;
   voiceAuto: string;
+  restart: string;
+  follow: string;
+  shortcuts: string;
+  clickToRead: string;
+  shortcutsHint: string;
   local: string;
   online: string;
   progress: string;
