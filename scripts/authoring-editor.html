@@ -228,6 +228,17 @@
         <option value="15">15 min</option>
         <option value="30">30 min</option>
       </select>
+      <select id="audioVolume" title="Volume" aria-label="Volume" style="max-width:66px">
+        <option value="0.5">Vol 50</option>
+        <option value="0.75">Vol 75</option>
+        <option value="1" selected>Vol 100</option>
+      </select>
+      <select id="audioPitch" title="Tonalite" aria-label="Tonalite" style="max-width:70px">
+        <option value="0.85">Ton bas</option>
+        <option value="1" selected>Ton 1</option>
+        <option value="1.15">Ton haut</option>
+      </select>
+      <span id="audioProgress" aria-live="polite" title="Progression de la lecture" style="font-size:11px;color:var(--faint)"></span>
     </div>
     <div class="tool-group" role="group" aria-label="Publier">
       <button class="tool tool--preview" onclick="publish('preview','scope')" aria-label="Publier en preview" title="Publier en preview (branche dediee, deploy preview)">
@@ -895,6 +906,9 @@ var audioSleepTimer = null;
 function audioSupported(){ return "speechSynthesis" in window; }
 function audioLabel(text){ var b = document.getElementById("audioPlay"); if (b){ var l = b.querySelector(".lbl"); if (l) l.textContent = text; } }
 function audioRate(){ var s = document.getElementById("audioSpeed"); return s ? (parseFloat(s.value) || 1) : 1; }
+function audioVolume(){ var s = document.getElementById("audioVolume"); return s ? (parseFloat(s.value) || 1) : 1; }
+function audioPitch(){ var s = document.getElementById("audioPitch"); return s ? (parseFloat(s.value) || 1) : 1; }
+function audioProgress(text){ var el = document.getElementById("audioProgress"); if (el) el.textContent = text; }
 function audioPositionKey(){ return "nfw-authoring-audio:" + (currentSlug || "new"); }
 
 function audioHighlighter(){ var css = window.CSS; var H = window.Highlight; return (css && css.highlights && H) ? { css: css, H: H } : null; }
@@ -987,8 +1001,11 @@ function audioSayChunk(index, skip, restart){
   var u = new SpeechSynthesisUtterance(spoken);
   u.lang = "fr-CA";
   u.rate = audioRate();
+  u.volume = audioVolume();
+  u.pitch = audioPitch();
   u.onstart = function(){
     audioIndex = index; audioWordOffset = skip;
+    audioProgress((index + 1) + "/" + audioChunks.length);
     var next = audioChunks[index + 1] ? audioChunks[index + 1].first : audioWords.length;
     audioPaint(base, next - 1);
   };
@@ -1037,7 +1054,7 @@ function skipAudio(delta){
   speakAudioFrom(Math.max(0, Math.min(audioIndex + delta, audioChunks.length - 1)), 0);
 }
 function restartAudio(){ speakAudioFrom(0, 0); }
-function audioReset(){ audioMode = "idle"; audioIndex = 0; audioWordOffset = 0; audioChunks = []; audioWords = []; audioClearHighlight(); audioRestore(); }
+function audioReset(){ audioMode = "idle"; audioIndex = 0; audioWordOffset = 0; audioChunks = []; audioWords = []; audioClearHighlight(); audioProgress(""); audioRestore(); }
 function toggleAudioFollow(){ audioFollow = !audioFollow; var b = document.getElementById("audioFollow"); if (b) b.setAttribute("aria-pressed", audioFollow ? "true" : "false"); }
 function toggleAudioFocus(){
   audioFocus = !audioFocus;
