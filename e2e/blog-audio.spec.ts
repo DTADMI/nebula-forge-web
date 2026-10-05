@@ -36,8 +36,13 @@ test.describe("Blog narration is storage-free", () => {
       // The article body exposes the narration tracking root (word highlight,
       // click-to-read and follow all bind to it).
       await expect(page.locator("[data-audio-text-root]")).toHaveCount(1);
-      // Fast seek: an interactive position slider over the sentence chunks.
-      await expect(player.locator('input[type="range"]')).toHaveCount(1);
+      // Fast seek: an interactive position slider over the sentence chunks
+      // (the options panel adds more range inputs, so match at least one).
+      expect(await player.locator('input[type="range"]').count()).toBeGreaterThanOrEqual(1);
+      // Progressive disclosure: the advanced options live in a collapsible panel.
+      await expect(player.locator("details")).toHaveCount(1);
+      await expect(player.locator("summary")).toContainText(/option|confort/i);
+      expect(await player.locator("details select").count()).toBeGreaterThanOrEqual(2);
     }
   });
 });
@@ -68,7 +73,7 @@ test.describe("Blog narration player fits a 320px viewport", () => {
       expect(box.x + box.width).toBeLessThanOrEqual(321);
     }
 
-    for (const control of await player.locator("button, select, progress").all()) {
+    for (const control of await player.locator("button, select, input").all()) {
       const controlBox = await control.boundingBox();
       if (controlBox) {
         expect(controlBox.x + controlBox.width).toBeLessThanOrEqual(321);

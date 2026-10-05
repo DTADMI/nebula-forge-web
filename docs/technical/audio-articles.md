@@ -19,11 +19,15 @@ canonique** copié depuis `ascent-legacy`.
 | --- | --- |
 | Lecteur accessible en tête de note | ✅ `components/blog/blog-audio-player.tsx` |
 | Synthèse vocale du navigateur (seul moteur) | ✅ aucune génération, aucun fichier, aucun stockage |
-| Vitesse de lecture (0,75× à 2×) | ✅ `utterance.rate`, préférence conservée localement |
-| Sélection de la voix | ✅ voix filtrées par langue |
-| Avancement | ✅ segment courant sur le nombre total de segments |
-| Navigation | ✅ phrase précédente / phrase suivante |
-| Préférences (vitesse + voix) | ✅ `localStorage` (`nf-article-audio-prefs`) |
+| Lecture : vitesse, voix, volume, tonalité | ✅ + mémorisés |
+| Surbrillance du mot lu | ✅ API CSS Custom Highlight |
+| Reprendre au clic sur un mot / lire la sélection | ✅ |
+| Clavier (phrase, paragraphe, vitesse, suivi, focus) | ✅ |
+| Suivi du défilement activable | ✅ |
+| Avance rapide + position mémorisée par article | ✅ |
+| Minuteur de sommeil | ✅ arrêt en fin de phrase |
+| Confort de lecture (taille, interligne, espacement, thèmes, focus) | ✅ |
+| Temps restant estimé | ✅ |
 | Fichier pré-généré | ❌ retiré (coût de stockage non justifié) |
 | Matrice navigateurs (Chromium, Firefox, WebKit, mobile) | ✅ `e2e/blog-audio.spec.ts` |
 
@@ -100,47 +104,71 @@ Fonctions qu'elles offrent, et decision pour NFW :
 | Fonction | Qui l'offre | NFW |
 | --- | --- | --- |
 | Surbrillance du mot lu, synchronisee | Speechify, ElevenReader, Immersive Reader | ✅ API Custom Highlight |
-| Reprendre la lecture en cliquant un mot | NaturalReader (Click-to-Read), Readwise (seek), Speechify | ✅ clic sur un mot du texte |
-| Raccourcis clavier (espace, fleches, vitesse) | NaturalReader, Immersive Reader | ✅ Espace, ← →, ↑ ↓, F, Debut, Echap |
-| Suivi du defilement (viewport) activable | Readwise (start from scroll), Immersive Reader | ✅ bouton, desactivable et memorise |
-| Saut de phrase avant/arriere | Voice Dream, Readwise | ✅ deja present |
-| Vitesse et voix memorisees | Voice Dream, NaturalReader | ✅ deja present (+ suivi, raccourcis) |
-| Avancement / progression | Readwise, ElevenReader | ✅ segment courant / total |
-| Menu au clic (Lire, Copier, Surligner, Traduire) | NaturalReader | ❌ hors perimetre (pas de notes en base) |
-| Minuteur de sommeil | Voice Dream | ❌ possible plus tard |
-| Focus ligne / ligne de lecture | Immersive Reader | ❌ possible plus tard (masque) |
-| Gestes casque (AirPods) | Readwise | ❌ depend de la plateforme |
-| Playlists / file de lecture | Voice Dream | ❌ hors perimetre NFW |
+| Reprendre la lecture en cliquant un mot | NaturalReader, Readwise, Speechify | ✅ clic sur un mot |
+| Raccourcis clavier | NaturalReader, Immersive Reader | ✅ Espace, ← →, ↑ ↓, Page↑↓, F, L, Debut, Echap |
+| Suivi du defilement (viewport) activable | Readwise, Immersive Reader | ✅ bouton, memorise |
+| Saut de phrase avant/arriere | Voice Dream, Readwise | ✅ |
+| Saut de paragraphe avant/arriere | Immersive Reader, Readwise | ✅ boutons + PageUp/PageDown |
+| Avance rapide (seek) | Readwise, ElevenReader | ✅ curseur sur les segments |
+| Vitesse memorisee | Voice Dream, NaturalReader | ✅ |
+| Voix memorisee | Voice Dream, NaturalReader | ✅ |
+| Previsualisation de la voix | ElevenReader, Speechify | ✅ bouton |
+| Volume | Voice Dream | ✅ + memorise |
+| Tonalite (pitch) | plusieurs lecteurs | ✅ + memorise |
+| Minuteur de sommeil | Voice Dream | ✅ 5/15/30/60 min, arret en fin de phrase |
+| Reprise de la position par article | Readwise, ElevenReader | ✅ cle = slug |
+| Temps restant estime | ElevenReader, Readwise | ✅ |
+| Confort de lecture (taille, interligne, espacement) | Immersive Reader | ✅ memorise |
+| Themes de lecture (sepia, contraste) | Immersive Reader | ✅ |
+| Mode focus / ligne de lecture | Immersive Reader | ✅ estompe le reste (approximation) |
+| Lire la selection | Speechify, NaturalReader | ✅ |
+| Aide / raccourcis decouvrables | NaturalReader, Immersive Reader | ✅ panneau repliable |
+| Menu au clic (Copier, Surligner, Traduire) | NaturalReader | ❌ NFW statique, sans base |
+| Surligner ou annoter pendant l'ecoute | Readwise | ❌ NFW statique, sans compte |
+| Traduire pendant la lecture | Immersive Reader, NaturalReader | ❌ exige une API tierce |
+| Definition de mot / dictionnaire | Immersive Reader | ❌ reporte (le glossaire NFW en tient lieu) |
+| Playlists / bibliotheque | Voice Dream | ❌ pas de file multi-documents |
+| Telechargement hors ligne | ElevenReader | ❌ exclu par conception (sans stockage) |
+| Voix IA personnalisees | ElevenReader, Speechify | ❌ service payant tiers refuse |
+| OCR / capture d'ecran | Speechify | ❌ hors perimetre |
+| Gestes casque | Readwise | ❌ natif, hors web |
 
 ### Implementation (NFW)
 
-Quatre fonctions ont ete ajoutees au lecteur, **sans stockage** et **sans
+Quatorze fonctions composent le lecteur, **sans stockage serveur** et **sans
 mutation du DOM** :
 
 1. **Surbrillance du mot en cours.** `SpeechSynthesisUtterance.onboundary`
    rapporte un index de caractere ; on le traduit en index de mot (meme regle
    `\S+`), puis on peint un `Range` avec l'API **CSS Custom Highlight**
-   (`::highlight(nf-audio-word)`). Le DOM de l'article n'est jamais modifie. Ou
-   l'API n'existe pas, la surbrillance est absente mais la lecture continue.
-   Quand `onboundary` ne se declenche pas (Firefox, Safari), on surligne la
-   **phrase** entiere : le suivi reste utile.
-2. **Reprendre au clic sur un mot.** Un `Range` est construit pour chaque mot du
-   corps de l'article (`lib/audio/word-tracking.ts`) ; un clic sous le curseur
-   est converti en index de mot (`caretPositionFromPoint` / `caretRangeFromPoint`,
-   repli sur les rectangles), puis la lecture reprend au mot clique (le premier
-   enonce est tronque a partir de ce mot).
-3. **Raccourcis clavier.** Espace (lecture/pause), ← → (phrase precedente/
-   suivante), ↑ ↓ (vitesse), F (suivi), Debut (recommencer), Echap (arreter).
-   Ignores dans les champs de saisie et avec un modificateur. Activables ou non.
+   (`::highlight(nf-audio-word)`). Quand `onboundary` ne se declenche pas
+   (Firefox, Safari), on surligne la **phrase** entiere.
+2. **Reprendre au clic sur un mot.** Un `Range` par mot
+   (`lib/audio/word-tracking.ts`) ; un clic est converti en index de mot
+   (`caretPositionFromPoint` / `caretRangeFromPoint`, repli sur les rectangles),
+   puis la lecture reprend au mot clique.
+3. **Raccourcis clavier.** Espace (lecture/pause), ← → (phrase), Page↑↓
+   (paragraphe), ↑ ↓ (vitesse), F (suivi), L (focus), Debut (recommencer), Echap
+   (pause). Ignores dans les champs de saisie et avec un modificateur.
 4. **Suivi du defilement.** Si active, la page defile vers le mot lu seulement
    quand il sort du viewport (`block: center`), en respectant
    `prefers-reduced-motion`.
-5. **Reprise de la position.** La position (segment + mot) est memorisee par
-   article sous `nf-article-audio-positions` ; a la reouverture, le lecteur
-   repart de la (sans autoplay) et le curseur affiche l'endroit.
-6. **Avance rapide.** Un curseur (`input[type=range]`) couvre les segments : on
-   se deplace dans tout l'article ; si la lecture est active, elle reprend au
-   point choisi.
+5. **Reprise de la position.** Position (segment + mot) memorisee par article
+   (`nf-article-audio-positions`) ; a la reouverture, le lecteur repart de la.
+6. **Avance rapide.** Curseur (`input[type=range]`) sur les segments ; si la
+   lecture est active, elle reprend au point choisi.
+7. **Saut de paragraphe.** Les debuts de bloc sont detectes dans le DOM ; les
+   boutons (et Page↑↓) sautent de paragraphe en paragraphe.
+8. **Minuteur de sommeil.** 5/15/30/60 min ; l'arret se fait **en fin de phrase**,
+   jamais au milieu.
+9. **Voix et vitesse** memorisees, plus **previsualisation** de la voix choisie.
+10. **Volume et tonalite**, memorises.
+11. **Temps restant estime**, calcule a partir des mots restants et du rythme.
+12. **Confort de lecture** : taille du texte, interligne, espacement des lettres,
+    memorises ; appliques au corps de l'article seulement.
+13. **Themes de lecture** (normal, sepia, contraste eleve) et **mode focus** qui
+    estompe tout sauf le paragraphe lu.
+14. **Lire la selection** : lit le passage selectionne dans l'article.
 
 **Correctif (2026-10-04).** L'ancienne file « tous les segments d'un coup »
 s'appuyait sur `speechSynthesis.speaking` / `paused`, qui ne se reinitialisent
@@ -152,8 +180,9 @@ est suivi de `resume()` et d'un `speak()` au tour suivant, pour toujours
 repartir.
 
 **Preferences locales** (`localStorage`) : `nf-article-audio-prefs`
-(`speed`, `voiceName`, `follow`, `shortcuts`) et `nf-article-audio-positions`
-(position de lecture par article).
+(`speed`, `voiceName`, `follow`, `shortcuts`, `lineFocus`, `pitch`, `volume`,
+`fontSize`, `lineHeight`, `letterSpacing`, `theme`) et
+`nf-article-audio-positions` (position de lecture par article).
 
 ### Integration (obligatoire pour activer le suivi)
 

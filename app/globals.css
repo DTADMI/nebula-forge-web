@@ -810,3 +810,37 @@
   text-decoration-color: color-mix(in srgb, var(--primary, #276749) 55%, transparent);
   text-decoration-thickness: 1px;
 }
+
+/* Reading comfort (NF-AUDIO-001). Applied to the article body only, never to the
+   player. The reader controls it; nothing is stored server-side. */
+[data-audio-text-root].nf-read-sepia {
+  background-color: #f7f0e3;
+  color: #3b2f1e;
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+[data-audio-text-root].nf-read-sepia :is(h1, h2, h3, h4, a, strong) {
+  color: #5b4526;
+}
+[data-audio-text-root].nf-read-contrast {
+  background-color: #000;
+  color: #fff;
+}
+[data-audio-text-root].nf-read-contrast :is(h1, h2, h3, h4, a, strong, code) {
+  color: #ffe066;
+}
+
+/* Line focus: dim every block except the one being spoken. */
+[data-audio-text-root][data-audio-line-focus] :is(p, li, blockquote, h1, h2, h3, h4, td, figcaption) {
+  opacity: 0.35;
+  transition: opacity 0.2s ease;
+}
+[data-audio-text-root][data-audio-line-focus]
+  :is(p, li, blockquote, h1, h2, h3, h4, td, figcaption).nf-audio-current {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-audio-text-root][data-audio-line-focus] :is(p, li, blockquote, h1, h2, h3, h4, td, figcaption) {
+    transition: none;
+  }
+}
