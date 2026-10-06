@@ -66,6 +66,23 @@ A **materialist and decolonial** program cannot treat the Indigenous question as
 
 The lesson is brutal and necessary: **there is no collective "we" in Canada that does not rest on a theft.** Recognizing this is not self-flagellation - it is the beginning of reparation. And the first reparation is the land.
 
+> **Go deeper: settler colonialism, a structure, not an event**
+>
+> Patrick Wolfe (*Settler Colonialism and the Transformation of Anthropology*, 1999) has the formula: settler colonialism is "a **structure, not an event**." The point is not to extract but to **take the land** and make peoples disappear. Four logics structure it: **land**, **labour**, **sovereignty** and **knowledge**. Eve Tuck and K. Wayne Yang (*Decolonization is not a metaphor*, 2012) draw a warning: "decolonize" is not a metaphor for reforming schools or thought - **it is returning the land**. A sharp critique of vague uses of the word.
+>
+> - Patrick Wolfe, 1999; Eve Tuck and K. Wayne Yang, 2012; Lorenzo Veracini, *Settler Colonialism*, 2010.
+
+> **Go deeper: consent, not "consultation"**
+>
+> International law has a standard: **free, prior and informed consent** (FPIC), inscribed in the **UN Declaration on the Rights of Indigenous Peoples** (2007). Canada endorsed it... while presenting it as an "aspirational document", and often calls "consultation" what is an **announcement**. The **Wet'suwet'en** resistance (2020) against the coastal pipeline showed the gap: consent is not a box to tick, it is a **right to say no**. Until that consent is **enforceable**, sovereignty remains theoretical.
+>
+> - UN, *Declaration on the Rights of Indigenous Peoples*, 2007; Supreme Court of Canada, *Tsilhqot'in* (2014); Wet'suwet'en resistance, 2020.
+
+> **Further reading**
+>
+> - [NFW glossary: land reform](/glossaire#land-reform), [resource royalty](/glossaire#resource-royalty) and [restorative justice](/glossaire#restorative-justice).
+> - [Nebula Forge: race does not exist](/blog/race-non-existence-biologique-construction-sociale), [citizenship and nationality](/blog/citoyennete-vs-nationalite-residence) and [the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
+
 ## Explore in the simulator
 
 Our simulator models the nationalization of resources and the restitution of land: what an economy becomes that returns to Indigenous peoples what was taken from them. Activate these levers and observe.

@@ -158,6 +158,23 @@ The comparison is worth what its precision is worth. Here is what it yields, onc
 
 5. **What really unites the two is the common enemy.** Limitless accumulation, caste, empire, identity nationalism: this is what the tradition of the Buddha and the tradition of Marx each fight in their own way. It is on this ground, and not on that of metaphysics, that the encounter is possible and useful.
 
+> **Go deeper: engaged Buddhism, from Thích Nhất Hạnh to Ambedkar**
+>
+> Buddhist socialism is not an abstraction: it has founders. **Buddhadāsa Bhikkhu** (Thailand) forged "Dhammic socialism"; **Sulak Sivaraksa** turned it into political engagement; **Thích Nhất Hạnh** launched **engaged Buddhism** in Vietnam in the 1950s, linking meditation and social action; **B. R. Ambedkar**, an untouchable and drafter of the Indian Constitution, founded the **Navayana** (1956) by reading the Buddha as a **social** reformer against caste, before writing *Buddha or Karl Marx*. The common thread: **collective** liberation, not private salvation.
+>
+> - Buddhadāsa Bhikkhu, *Dhammic Socialism*; Sulak Sivaraksa; Thích Nhất Hạnh (engaged Buddhism); B. R. Ambedkar, *Buddha or Karl Marx*, 1956; founding of the Navayana, 1956.
+
+> **Go deeper: "modern Buddhism" is a recent invention**
+>
+> Beware the trap: the peaceful, philosophical "true Buddhism" often set against Buddhist nationalism is itself a **modern construction**. David McMahan (*The Making of Buddhist Modernism*, 2008) and Richard Gombrich show how Western orientalists and Asian reformers **co-produced** a "Protestant Buddhism", stripped of ritual and devotion. Consequence: one cannot defend "true Buddhism" against its nationalist drifts - one must name **which** institutions and **which** interests produce those drifts. The same requirement as everywhere: look at **materiality**, not essence.
+>
+> - David McMahan, *The Making of Buddhist Modernism*, 2008; Richard Gombrich, *Theravāda Buddhism*; Louis de La Vallée-Poussin, 1910.
+
+> **Further reading**
+>
+> - [NFW glossary: universal basic services](/glossaire#universal-basic-services), [labor exploitation](/glossaire#labor-exploitation) and [commons](/glossaire#commons).
+> - [Nebula Forge: mutual aid and systemic failure](/blog/entraide-defaillance-systemique-benevoles-etat), [before capitalism](/blog/avant-capitalisme-archeologie-du-possible-economie-morale) and [alienation and meaning](/blog/alienation-travail-sens-marx).
+
 ## Explore in the simulator
 
 Our simulator lets you model what a society does with its commons: health, education, housing, culture, care. Activate the universal services module and observe what changes in an economy that treats subsistence as a common good rather than a market.

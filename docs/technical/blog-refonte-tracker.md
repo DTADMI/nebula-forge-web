@@ -22,7 +22,7 @@
 | Lot | Slug | Registre | Statut | Profondeur |
 | --- | --- | --- | --- | --- |
 | - | `angles-morts-liberalisme-colonial-imperialisme` | solennel | exempt (grave) | ✔ |
-| - | `colonialisme-peuplement-terres-volees-land-back-decolonisation` | solennel | exempt (grave) |  |
+| - | `colonialisme-peuplement-terres-volees-land-back-decolonisation` | solennel | exempt (grave) | ✔ |
 | - | `genre-division-propagande-patriarcat-feminisme-solidarite` | solennel | exempt (grave) | ✔ |
 | - | `immigration-frontieres-xenophobie` | solennel | exempt (grave) |  |
 | - | `imperialisme-guerre-pillage-domination` | solennel | exempt (grave) |  |
@@ -80,19 +80,19 @@
 | 3 | `autonomie-alimentaire-souverainete-agriculture` | analytique | complet | ✔ |
 | 3 | `banque-publique-logement-social-financement` | chaleureux | complet | ✔ |
 | 3 | `bataille-non-votants-gauche-campagne-terrain` | narratif | complet | ✔ |
-| 3 | `bouddha-camarade-courants-bouddhiques-mouvements-communistes` | analytique | complet |  |
+| 3 | `bouddha-camarade-courants-bouddhiques-mouvements-communistes` | analytique | complet | ✔ |
 | 3 | `business-bien-etre-developpement-personnel-gourous` | satirique | complet | ✔ |
 | 3 | `capitalisme-sante-systeme-medical` | analytique | complet | ✔ |
 | 3 | `charite-depolitisation-democratie-services-publics` | analytique | complet | ✔ |
 | 3 | `citoyennete-vs-nationalite-residence` | analytique | complet | ✔ |
 | 3 | `climat-ecosocialisme-transition` | analytique | complet | ✔ |
 | 3 | `dark-patterns-democratie-directive-premiere` | satirique | complet | ✔ |
-| 3 | `de-marchandiser-services-imposes-etat` | analytique | complet |  |
+| 3 | `de-marchandiser-services-imposes-etat` | analytique | complet | ✔ |
 | 3 | `democratie-directe-deliberative-conventions-citoyennes-ric` | analytique | complet | ✔ |
 | 3 | `design-pro-social-anti-extraction-retention` | satirique | complet | ✔ |
 | 3 | `dollar-exposition-neologisme-terme-familier` | analytique | complet | ✔ |
 | 3 | `droit-de-vote-suffrage-immigration-vote-naissance` | narratif | complet | ✔ |
-| 3 | `eco-regions-bassins-versants-divisions-territoriales` | analytique | complet |  |
+| 3 | `eco-regions-bassins-versants-divisions-territoriales` | analytique | complet | ✔ |
 | 3 | `ecole-machine-neoliberalisme-formatage-enfance` | chaleureux | complet | ✔ |
 | 3 | `economie-jeu-somme-nulle-capitalisme` | refutatif | complet | ✔ |
 | 3 | `elections-federales-2025-programmes-partis-impacts` | analytique | complet |  |

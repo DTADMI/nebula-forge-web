@@ -171,6 +171,23 @@ La comparaison vaut ce que vaut sa précision. Voici ce qu'elle donne, une fois 
 
 5. **Ce qui unit vraiment les deux, c'est l'ennemi commun.** L'accumulation sans limite, la caste, l'empire, le nationalisme identitaire : voilà ce que combattent, chacune à sa manière, la tradition du Bouddha et celle de Marx. C'est sur ce terrain, et non sur celui des métaphysiques, que la rencontre est possible et utile.
 
+> **Approfondir : le bouddhisme engagé, de Thích Nhất Hạnh à Ambedkar**
+>
+> Le socialisme bouddhique n'est pas une abstraction : il a des fondateurs. **Buddhadāsa Bhikkhu** (Thaïlande) a forgé le « socialisme dhammique » ; **Sulak Sivaraksa** en a fait un engagement politique ; **Thích Nhất Hạnh** a lancé le **bouddhisme engagé** au Viêt Nam dans les années 1950, liant méditation et action sociale ; **B. R. Ambedkar**, intouchable et rédacteur de la Constitution indienne, a fondé le **Navayana** (1956) en lisant le Bouddha comme un réformateur **social** contre la caste, avant d'écrire *Buddha or Karl Marx*. Le fil commun : la libération **collective**, pas le salut privé.
+>
+> - Buddhadāsa Bhikkhu, *Dhammic Socialism* ; Sulak Sivaraksa ; Thích Nhất Hạnh (bouddhisme engagé) ; B. R. Ambedkar, *Buddha or Karl Marx*, 1956 ; fondation du Navayana, 1956.
+
+> **Approfondir : le « bouddhisme moderne » est une invention récente**
+>
+> Attention au piège : le « vrai bouddhisme » pacifique et philosophique qu'on oppose souvent aux nationalismes bouddhiques est lui-même une **construction moderne**. David McMahan (*The Making of Buddhist Modernism*, 2008) et Richard Gombrich montrent comment des orientalistes occidentaux et des réformateurs asiatiques ont **co-produit** un « bouddhisme protestant », épuré du rituel et de la dévotion. Conséquence : on ne peut pas défendre « le vrai bouddhisme » contre ses dérives nationalistes - il faut nommer **quelles** institutions et **quels** intérêts produisent ces dérives. Même exigence que partout : regarder la **matérialité**, pas l'essence.
+>
+> - David McMahan, *The Making of Buddhist Modernism*, 2008 ; Richard Gombrich, *Theravāda Buddhism* ; Louis de La Vallée-Poussin, 1910.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : services universels](/glossaire#universal-basic-services), [l'exploitation du travail](/glossaire#labor-exploitation) et [les communs](/glossaire#commons).
+> - [Nebula Forge : l'entraide et la défaillance systémique](/blog/entraide-defaillance-systemique-benevoles-etat), [avant le capitalisme](/blog/avant-capitalisme-archeologie-du-possible-economie-morale) et [l'aliénation et le sens](/blog/alienation-travail-sens-marx).
+
 ## Explorez dans le simulateur
 
 Notre simulateur permet de modéliser ce qu'une société fait de ses communs : santé, éducation, logement, culture, soin. Activez le module des services universels et observez ce que change une économie qui traite la subsistance comme un bien commun plutôt que comme un marché.

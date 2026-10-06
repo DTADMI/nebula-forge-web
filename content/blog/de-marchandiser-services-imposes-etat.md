@@ -67,6 +67,23 @@ Quand l'État impose la déclaration d'impôt, il doit la **rendre gratuite et s
 
 La leçon est simple : **l'obéissance à la loi ne devrait jamais être une source de profit.** Quand l'État vous oblige, il vous doit le service - pas un intermédiaire qui vous facture. Dé-marchandiser ces services, c'est supprimer une des plus sournoises des « taxes privées ».
 
+> **Approfondir : le précédent états-unien - Intuit contre le fisc**
+>
+> Aux États-Unis, l'IRS a tenté d'offrir une déclaration **pré-remplie et gratuite**. **Intuit** (TurboTax) et H&R Block ont dépensé des **centaines de millions** en lobbying pour l'empêcher, tout en participant à un programme « Free File » qui orientait les usagers vers des produits payants. Un projet pilote **Direct File** a été lancé en 2024, puis **fermé** en 2025. Leçon : la « gratuité » promise par un marché est toujours une **promesse conditionnelle** - le rempart est un service public, pas un code de conduite.
+>
+> - ProPublica, *How the Maker of TurboTax Fought Free, Simple Tax Filing* ; OpenSecrets (lobbying d'Intuit et H&R Block) ; IRS *Direct File* (2024-2025).
+
+> **Approfondir : la vénalité des offices, ou la taxe privée sur l'obéissance**
+>
+> Ce n'est pas nouveau : sous l'Ancien Régime, la **vénalité des offices** faisait de la justice et de l'administration des **propriétés privées** achetées et revendues - d'où une « taxe privée » sur chaque démarche. La Révolution l'abolit en 1789 pour **dé-marchandiser** l'État. Réintroduire des intermédiaires privés obligatoires (notaires « choisis », comptables, agréés), c'est **réinventer la vénalité** à petite échelle. La règle « ce que l'État impose, l'État le fournit » est donc un héritage républicain, pas une utopie.
+>
+> - Vénalité des offices (France, Ancien Régime ; abolition en 1789) ; Autorité de la concurrence, avis 25-A-09 (2025, professions réglementées).
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : services universels](/glossaire#universal-basic-services), [dépolitisation](/glossaire#depoliticization) et [propriété publique](/glossaire#public-ownership).
+> - [Nebula Forge : la justice réparatrice et les coûts de la prévention](/blog/justice-reparatrice-prisons-alternatives-couts-prevention), [la banque publique et le logement social](/blog/banque-publique-logement-social-financement) et [le business du bien-être](/blog/business-bien-etre-developpement-personnel-gourous).
+
 ## Explorez dans le simulateur
 
 Le module « services publics » de notre simulateur modélise la gratuité des services imposés. Activez-le et observez.

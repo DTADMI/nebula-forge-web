@@ -87,6 +87,23 @@ Un programme **matérialiste et décolonial** ne peut pas traiter la question au
 
 La leçon est brutale et nécessaire : **il n'y a pas de « nous » collectif au Canada qui ne repose pas sur un vol.** Le reconnaître, ce n'est pas se flageller - c'est commencer à réparer. Et la première réparation, c'est la terre.
 
+> **Approfondir : le colonialisme de peuplement, une structure, pas un événement**
+>
+> Patrick Wolfe (*Settler Colonialism and the Transformation of Anthropology*, 1999) a la formule : le colonialisme de peuplement est « une **structure, pas un événement** ». Il ne s'agit pas d'extraire, mais de **prendre la terre** et de faire disparaître les peuples. Quatre logiques le structurent : la **terre**, le **travail**, la **souveraineté** et le **savoir**. Eve Tuck et K. Wayne Yang (*Decolonization is not a metaphor*, 2012) en tirent un avertissement : « décoloniser » n'est pas une métaphore pour réformer l'école ou la pensée - **c'est rendre la terre**. Une critique mordante des usages vagues du mot.
+>
+> - Patrick Wolfe, 1999 ; Eve Tuck et K. Wayne Yang, 2012 ; Lorenzo Veracini, *Settler Colonialism*, 2010.
+
+> **Approfondir : le consentement, pas la « consultation »**
+>
+> Le droit international a un standard : le **consentement libre, préalable et éclairé** (CLPE), inscrit dans la **Déclaration des Nations unies sur les droits des peuples autochtones** (2007). Le Canada l'a approuvée… en la présentant comme un « document d'aspiration », et il appelle souvent « consultation » ce qui est une **annonce**. La résistance **Wet'suwet'en** (2020) contre le gazoduc côtier a montré l'écart : le consentement n'est pas une case à cocher, c'est un **droit de dire non**. Tant que ce consentement n'est pas **opposable**, la souveraineté reste théorique.
+>
+> - ONU, *Déclaration sur les droits des peuples autochtones*, 2007 ; Cour suprême du Canada, arrêt *Tsilhqot'in* (2014) ; résistance Wet'suwet'en, 2020.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : réforme agraire](/glossaire#land-reform), [redevances sur les ressources](/glossaire#resource-royalty) et [justice réparatrice](/glossaire#restorative-justice).
+> - [Nebula Forge : la race n'existe pas](/blog/race-non-existence-biologique-construction-sociale), [la citoyenneté et la nationalité](/blog/citoyennete-vs-nationalite-residence) et [l'enclosure des communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
+
 ## Explorez dans le simulateur
 
 Notre simulateur modélise la nationalisation des ressources et la restitution des terres : ce que devient une économie qui rend aux peuples autochtones ce qui leur a été pris. Activez ces leviers et observez.

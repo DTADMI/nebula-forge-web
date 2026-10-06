@@ -48,6 +48,23 @@ When the State imposes a tax return, it must make it **free and simple** - not d
 
 The lesson is simple: **obedience to the law should never be a source of profit.** When the State obliges you, it owes you the service - not an intermediary that bills you. Decommodifying these services is removing one of the most insidious "private taxes".
 
+> **Go deeper: the US precedent - Intuit against the tax agency**
+>
+> In the United States, the IRS tried to offer a **pre-filled, free** tax return. **Intuit** (TurboTax) and H&R Block spent **hundreds of millions** on lobbying to block it, while taking part in a "Free File" program that steered users toward paid products. A **Direct File** pilot launched in 2024, then was **shut down** in 2025. Lesson: the "free" promised by a market is always a **conditional promise** - the bulwark is a public service, not a code of conduct.
+>
+> - ProPublica, *How the Maker of TurboTax Fought Free, Simple Tax Filing*; OpenSecrets (Intuit and H&R Block lobbying); IRS *Direct File* (2024-2025).
+
+> **Go deeper: the venality of offices, or the private tax on obedience**
+>
+> This is not new: under the Ancien Régime, the **venality of offices** made justice and administration **private property**, bought and resold - hence a "private tax" on every procedure. The Revolution abolished it in 1789 to **decommodify** the state. Reintroducing mandatory private intermediaries (chosen notaries, accountants, authorized agents) is to **reinvent venality** on a small scale. The rule "what the state imposes, the state provides" is thus a republican inheritance, not a utopia.
+>
+> - Venality of offices (France, Ancien Régime; abolished 1789); French Competition Authority, opinion 25-A-09 (2025, regulated professions).
+
+> **Further reading**
+>
+> - [NFW glossary: universal basic services](/glossaire#universal-basic-services), [depoliticization](/glossaire#depoliticization) and [public ownership](/glossaire#public-ownership).
+> - [Nebula Forge: restorative justice and the costs of prevention](/blog/justice-reparatrice-prisons-alternatives-couts-prevention), [the public bank and social housing](/blog/banque-publique-logement-social-financement) and [the wellness business](/blog/business-bien-etre-developpement-personnel-gourous).
+
 ## Explore in the simulator
 
 The "public services" module of our simulator models free state-imposed services. Activate it and observe.

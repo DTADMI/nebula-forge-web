@@ -88,6 +88,23 @@ Les **éco-régions** (les unités écologiques que la science décrit, comme ce
 
 La leçon est simple : **le vivant ne connaît pas nos frontières.** Un fleuve, une forêt, un climat se moquent des lignes que nous traçons. Tant que nous gouvernerons par frontières politiques, nous gérerons le vivant **en morceaux** - et le vivant se vengera par des crises. Gouverner à l'échelle de l'éco-région, c'est enfin **regarder le corps entier** - et en être responsable.
 
+> **Approfondir : le biorégionalisme, et sa critique**
+>
+> Le courant naît avec **Peter Berg** et Raymond Dasmann (*Reinhabiting California*, 1977) : habiter un lieu en apprenant ses **limites** (bassin, sol, climat) plutôt qu'en important un modèle. Il a nourri des expériences concrètes (conseils de bassin, monnaies locales). La critique est instructive : *Bioregionalism: Science or Sensibility?* (Environmental Ethics) reproche au courant son **romantisme** - une « sensibilité » plus qu'une science. La réponse matérialiste : la biorégion n'est pas un idéal esthétique, c'est une **échelle de gestion** imposée par l'hydrologie et l'écologie. On garde l'unité sans acheter la nostalgie.
+>
+> - Peter Berg et Raymond Dasmann, *Reinhabiting California*, 1977 ; *Bioregionalism: Science or Sensibility?*, Environmental Ethics.
+
+> **Approfondir : les traités de fleuves, héritages coloniaux**
+>
+> Gouverner l'eau à la bonne échelle suppose de défaire des traités **coloniaux**. Le **Nil** est régi par des accords de **1929 et 1959** qui donnaient à l'Égypte un **droit de veto** sur l'amont - un héritage de l'empire britannique aujourd'hui contesté par l'Éthiopie (barrage de la Renaissance). Le **Colorado** (*Law of the River*, 1922) a été **sur-alloué** dès le départ, d'où les pénuries actuelles entre sept États et le Mexique. Leçon : les traités fondés sur la **ligne politique** et la **force** produisent des conflits ; ceux fondés sur la **réalité du bassin** et la **justice** peuvent tenir.
+>
+> - Traités du Nil (1929, 1959) ; *Colorado River Compact* (1922) ; OCDE (waterschappen) ; Karl Wittfogel, *Le Despotisme oriental*, 1957.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : l'eau comme commun](/glossaire#water-commons), [souveraineté alimentaire](/glossaire#food-sovereignty) et [planification démocratique](/glossaire#democratic-planning).
+> - [Nebula Forge : l'enclosure des communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme), [la verdification et le capitalisme vert](/blog/fausses-solutions-verdissage-capitalisme-vert) et [le colonialisme vert](/blog/colonialisme-vert-mythe-eden-africain).
+
 ## Explorez dans le simulateur
 
 Le module « écologie » de notre simulateur modélise la gestion de l'eau comme commun, à l'échelle du bassin. Activez-le et observez.

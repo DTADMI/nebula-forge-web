@@ -66,6 +66,23 @@ Facing this, there is an alternative, thought since the 1970s: **bioregionalism*
 
 The lesson is simple: **the living knows no borders.** A river, a forest, a climate ignore the lines we draw. As long as we govern by political borders, we will manage the living **in pieces** - and the living will take revenge through crises. Governing at the scale of the eco-region is finally **looking at the whole body** - and being responsible for it.
 
+> **Go deeper: bioregionalism, and its critique**
+>
+> The current begins with **Peter Berg** and Raymond Dasmann (*Reinhabiting California*, 1977): inhabiting a place by learning its **limits** (watershed, soil, climate) rather than importing a model. It fed concrete experiments (basin councils, local currencies). The critique is instructive: *Bioregionalism: Science or Sensibility?* (Environmental Ethics) faults the current for its **romanticism** - a "sensibility" more than a science. The materialist answer: the bioregion is not an aesthetic ideal, it is a **scale of management** imposed by hydrology and ecology. Keep the unit without buying the nostalgia.
+>
+> - Peter Berg and Raymond Dasmann, *Reinhabiting California*, 1977; *Bioregionalism: Science or Sensibility?*, Environmental Ethics.
+
+> **Go deeper: river treaties, colonial legacies**
+>
+> Governing water at the right scale means undoing **colonial** treaties. The **Nile** is governed by agreements of **1929 and 1959** that gave Egypt a **veto** over the upstream - a legacy of the British empire now contested by Ethiopia (the Renaissance Dam). The **Colorado** (*Law of the River*, 1922) was **over-allocated** from the start, hence current shortages among seven states and Mexico. Lesson: treaties built on the **political line** and **force** produce conflict; those built on the **reality of the basin** and **justice** can hold.
+>
+> - Nile treaties (1929, 1959); *Colorado River Compact* (1922); OECD (waterschappen); Karl Wittfogel, *Oriental Despotism*, 1957.
+
+> **Further reading**
+>
+> - [NFW glossary: water commons](/glossaire#water-commons), [food sovereignty](/glossaire#food-sovereignty) and [democratic planning](/glossaire#democratic-planning).
+> - [Nebula Forge: the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme), [greenwashing and green capitalism](/blog/fausses-solutions-verdissage-capitalisme-vert) and [green colonialism](/blog/colonialisme-vert-mythe-eden-africain).
+
 ## Explore in the simulator
 
 The "ecology" module of our simulator models water management as a common, at the scale of the basin. Activate it and observe.
