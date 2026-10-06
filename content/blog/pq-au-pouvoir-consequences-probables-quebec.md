@@ -35,22 +35,27 @@ Un mot sur la minorité : elle n'est pas un détail. Un gouvernement minoritaire
 >
 > - Voir `.agents/skills/price-and-market-claims/SKILL.md` et NF-RIGOR-002 (vérification des sources externes).
 
-## Ce que le PQ a promis (et ce qu'on peut lire)
+## Ce que le PQ a promis - et ce que ça implique vraiment
 
-D'après les engagements rendus publics pendant la campagne :
+Il faut le dire sans détour : **plusieurs de ces engagements, s'ils sont appliqués, dégraderont la vie de la majorité**, et presque aucun n'attaque la cause des problèmes (la marchandisation du logement, la dépendance au carburant, l'insuffisance des services). Quelques mesures sont positives, mais marginales ou sous-financées. Le tableau ci-dessous dit, pour chacune, **ce qu'elle change**, **à qui elle profite réellement** et **si le bilan est positif ou négatif** - parce qu'une liste ne dit rien tant qu'on n'a pas mis en face les gagnants et les perdants.
 
-| Secteur | Engagements documentés |
-| --- | --- |
-| **Coût de la vie** | Retrait de la taxe sur les biens usagés, baisse de la taxe sur l'essence de 7 cents/litre, aide alimentaire de 100 M$/an sur 4 ans, économies annoncées de 3 000 à 4 000 $/ménage par l'efficacité énergétique |
-| **Logement** | Remise de TVQ aux premiers acheteurs (jusqu'à 45 000 $) et crédit d'impôt porté de 1 400 $ à 3 000 $, allègement réglementaire, permis en 30 jours, harmonisation du Code du bâtiment |
-| **Immigration** | Moratoire sur l'immigration économique permanente de l'extérieur, sélection des résidents permanents parmi les temporaires, cible permanente d'environ 35 000, temporaires ramenés de 500 000+ à 250 000-300 000, français plus exigeant, cérémonie d'intégration obligatoire |
-| **Transports** | Passe mobilité à 95 $/mois partout au Québec, troisième lien réservé au transport collectif, plus d'investissements en transport collectif |
-| **Vivre ensemble** | Extension de la loi 101 aux cégeps, français obligatoire pour les enfants d'immigrants temporaires pendant 12 mois, français comptant pour 10 % des notes, défense et « bonification » de la loi 21, fin du financement des écoles religieuses |
-| **Itinérance** | 1 G$ sur 4 ans (400 M$ en logement adapté, 600 M$ en programmes sociaux), cible de réduction de 50 % d'ici 2030, budget d'urgence pour l'hiver |
-| **Drogues** | Approche « médicale », traiter la toxicomanie comme une maladie, plus de ressources, priorité aux jeunes |
-| **Santé** | Abolition de Santé Québec, réduction de 2,5 % de la masse salariale publique sur 3 ans, ratio gestionnaires/employés de 1:17 à 1:25 |
-| **Énergie et climat** | Efficacité énergétique présentée comme la « prochaine Baie-James », rabais de 2 000 $ pour un véhicule électrique, cible de -42,5 % de GES en 2034 |
-| **Souveraineté** | Référendum dans un premier mandat, mais pas avant le 20 janvier 2029 (fin du mandat de Donald Trump) |
+| Mesure (engagement documenté) | Ce que ça change concrètement | Qui en profite vraiment | Bilan |
+| --- | --- | --- | --- |
+| **Essence -7 ¢/L** | Prix à la pompe en baisse d'environ 7 cents | Les producteurs pétroliers et les gros rouleurs ; les régions éloignées | **Négatif** : gain dérisoire pour le public, **assèche le financement du transport collectif**, et contredit la cible de **-42,5 % de GES** |
+| **Taxe sur les biens usagés retirée** | L'occasion coûte moins cher | Ménages modestes | **Positif, mais marginal** (quelques dizaines de dollars) |
+| **Aide alimentaire (100 M$/an sur 4 ans)** | Plus de dépannage dans les banques alimentaires | Personnes en insécurité alimentaire | **Positif, insuffisant** : traite le **symptôme**, pas la pauvreté |
+| **Efficacité énergétique (3 000-4 000 $/ménage annoncés)** | Subventions pompes à chaleur, isolation | Propriétaires ; **locataires exclus** | **Positif si réellement financé** ; promesse **gonflée** et étalée sur des années |
+| **Logement : remise TVQ (45 000 $) + crédit porté à 3 000 $** | Aide à l'achat du neuf, allègement réglementaire | Constructeurs et vendeurs privés ; **locataires exclus** | **Négatif** : soutient la **demande** dans un marché **en pénurie**, ce qui pousse les prix ; n'ajoute pas de logement social |
+| **Immigration : moratoire, temporaires de 500 000+ à 250 000-300 000, permanents ~35 000** | Moins d'étudiants et de travailleurs étrangers temporaires | Répond à une angoisse **identitaire** | **Négatif** : pénalise universités, santé, restauration et régions ; précarise des personnes déjà présentes |
+| **Santé : abolition de Santé Québec, coupes de 2,5 %, ratio gestionnaires 1:25** | Restructuration majeure et réductions | - | **Négatif** : dégrade l'**accès** avant tout gain ; conflits syndicaux et départs |
+| **Itinérance : 1 G$ sur 4 ans, cible -50 % d'ici 2030** | Plus de logement adapté et de programmes sociaux | Personnes itinérantes | **Positif, mais sous le besoin** (QS proposait 1,5 G$, et la cible exige du logement) |
+| **Vivre ensemble : loi 101 aux cégeps, loi 21 « bonifiée », fin du financement des écoles religieuses** | Langue et laïcité renforcées par la loi | Une majorité francophone | **Mitigé à négatif** : **polarise** les minorités, multiplie les **recours judiciaires**, nuit à l'attractivité |
+| **Référendum dans un premier mandat (pas avant le 20 janvier 2029)** | Incertitude politique et économique durable | - | **Négatif** : **absorbe l'agenda**, tend les relations avec Ottawa sur tous les dossiers |
+| **Entreprises : impôt de 11,5 % à 9,5 %, FDE aboli, coupes** | Moins de recettes publiques | Grandes entreprises et actionnaires | **Négatif** : moins de moyens pour la santé, l'école et le transport |
+| **Drogues : approche « médicale », priorité aux jeunes** | Plus de traitement, approche santé | Personnes dépendantes | **Positif sur le principe** ; **flou** sur les sites d'injection supervisée |
+| **Énergie et climat : efficacité, rabais VE 2 000 $, -42,5 % de GES en 2034** | Efficacité et électrification | Ménages équipés | **Mitigé** : bon sur l'efficacité et le VE, **contredit par la baisse de la taxe sur l'essence** |
+
+**Le bilan d'ensemble, à première vue** : deux mesures vraiment utiles (itinérance, efficacité), quelques gestes marginaux, et **beaucoup de mesures qui soit ne touchent pas la cause, soit aggravent** (essence, immigration, santé, fiscalité des entreprises). Une proposition **plus juste** serait l'inverse : **bloquer les prix de l'énergie avec un plan de migration vers les renouvelables** (au lieu de subventionner le carburant), **construire du logement social** (au lieu de subventionner l'achat), **investir dans la santé et l'accueil** (au lieu de couper). Ces alternatives profiteraient **à la population et à l'écologie**, pas aux producteurs ni aux vendeurs. C'est le cœur de notre désaccord avec ce programme - et la raison de la gravité de ce moment.
 
 ## Ce qui va probablement changer, secteur par secteur
 

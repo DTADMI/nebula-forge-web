@@ -14,22 +14,29 @@ A word on the minority: it is no detail. A minority government must win the supp
 >
 > - See `.agents/skills/price-and-market-claims/SKILL.md` and NF-RIGOR-002 (external source verification).
 
-## What the PQ promised (and what we can read)
+## What the PQ promised - and what it really implies
 
-Based on the commitments made public during the campaign:
+Let us say it plainly: **several of these commitments, if applied, will degrade the life of the majority**, and almost none tackles the cause of the problems (the commodification of housing, dependence on fuel, underfunded services). A few measures are positive, but marginal or underfunded. The table below states, for each, **what it changes**, **who really benefits** and **whether the verdict is positive or negative** - because a list says nothing until the winners and losers are named.
 
-| Sector | Documented commitments |
-| --- | --- |
-| **Cost of living** | Remove the tax on used goods, cut the gas tax by 7 cents a litre, $100M/year over 4 years for food aid, announced savings of $3,000 to $4,000 per household through energy efficiency |
-| **Housing** | QST rebate for first-time buyers (up to $45,000) and a tax credit raised from $1,400 to $3,000, regulatory relief, 30-day permits, harmonized building code |
-| **Immigration** | Moratorium on permanent economic immigration from outside, selecting permanent residents from temporary ones, permanent target of about 35,000, temporary residents cut from 500,000+ to 250,000-300,000, higher French requirements, mandatory integration ceremony |
-| **Transit** | $95/month Passe mobilité across Quebec, third link reserved for public transit, more transit investment |
-| **Living together** | Extend Bill 101 to CEGEPs, mandatory French schooling for children of temporary immigrants for 12 months, French counting for 10% of grades, defense and "enhancement" of Bill 21, end to funding religious schools |
-| **Homelessness** | $1B over 4 years ($400M adapted housing, $600M social programs), a 50% reduction target by 2030, emergency winter budget |
-| **Drugs** | A "medical" approach, treating addiction as an illness, more resources, priority on youth |
-| **Health** | Abolish Santé Québec, cut public payroll by 2.5% over 3 years, manager-to-employee ratio from 1:17 to 1:25 |
-| **Energy and climate** | Efficiency presented as the "next James Bay," $2,000 EV rebate, -42.5% GHG target in 2034 |
-| **Sovereignty** | Referendum in a first mandate, but not before January 20, 2029 (end of Donald Trump's term) |
+| Measure (documented commitment) | What it concretely changes | Who really benefits | Verdict |
+| --- | --- | --- | --- |
+| **Gas tax -7 cents/L** | Pump price down by about 7 cents | Oil producers and heavy drivers; remote regions | **Negative**: derisory gain for the public, **drains public transit funding**, and contradicts the **-42.5% GHG** target |
+| **Tax on used goods removed** | Second-hand goods cost less | Modest households | **Positive, but marginal** (a few dozen dollars) |
+| **Food aid ($100M/year over 4 years)** | More help at food banks | People in food insecurity | **Positive, insufficient**: treats the **symptom**, not poverty |
+| **Energy efficiency ($3,000-4,000/household announced)** | Heat-pump and insulation subsidies | Homeowners; **renters excluded** | **Positive if truly funded**; promise **inflated** and spread over years |
+| **Housing: QST rebate ($45,000) + credit raised to $3,000** | Help buying new builds, regulatory relief | Private builders and sellers; **renters excluded** | **Negative**: supports **demand** in a **short-supplied** market, pushing prices up; adds no social housing |
+| **Immigration: moratorium, temporary residents from 500,000+ to 250,000-300,000, permanent ~35,000** | Fewer foreign students and temporary workers | Answers an **identity** anxiety | **Negative**: hurts universities, health, restaurants and regions; makes people already here precarious |
+| **Health: abolish Santé Québec, 2.5% cuts, manager ratio 1:25** | Major restructuring and cuts | - | **Negative**: degrades **access** before any gain; union conflict and departures |
+| **Homelessness: $1B over 4 years, -50% by 2030** | More adapted housing and social programs | Homeless people | **Positive, but below need** (QS proposed $1.5B, and the target requires housing) |
+| **Living together: Bill 101 at CEGEPs, "enhanced" Bill 21, end to funding religious schools** | Language and secularism strengthened by law | A francophone majority | **Mixed to negative**: **polarizes** minorities, multiplies **court challenges**, harms attractiveness |
+| **Referendum in a first mandate (not before January 20, 2029)** | Durable political and economic uncertainty | - | **Negative**: **absorbs the agenda**, strains relations with Ottawa on every file |
+| **Business: tax from 11.5% to 9.5%, FDE abolished, cuts** | Less public revenue | Large firms and shareholders | **Negative**: fewer means for health, schools and transit |
+| **Drugs: "medical" approach, priority on youth** | More treatment, health approach | People with addictions | **Positive in principle**; **unclear** on supervised injection sites |
+| **Energy and climate: efficiency, $2,000 EV rebate, -42.5% GHG by 2034** | Efficiency and electrification | Equipped households | **Mixed**: good on efficiency and EVs, **contradicted by the gas tax cut** |
+
+**The overall verdict, at first glance**: two genuinely useful measures (homelessness, efficiency), a few marginal gestures, and **many measures that either miss the cause or make it worse** (gas, immigration, health, corporate tax). A **fairer** proposal would be the opposite: **freeze energy prices with a migration plan to renewables** (instead of subsidizing fuel), **build social housing** (instead of subsidizing buying), **invest in health and welcome** (instead of cutting). Those alternatives would benefit **people and ecology**, not producers or sellers. This is the core of our disagreement with this platform - and why this moment is grave.
+
+## What will likely change
 
 ## What will likely change, sector by sector
 

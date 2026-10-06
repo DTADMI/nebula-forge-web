@@ -36,6 +36,18 @@ Three things must be said. **One**: these allegations are **made by competitors*
 >
 > - Reuters, *OpenAI says China's DeepSeek trained its AI by distilling US models*, February 12, 2026; CNBC, *Anthropic distillation battle turns to dark web, China concerns swell*, September 3, 2026; AI Trend Explorer, *AI Distillation Hypocrisy: Nadella Calls Out Labs*, 2026.
 
+## The ethics, upstream: where did what we distil come from?
+
+We debate the theft of **outputs** without looking at the **provenance** of what produced them. Before a model is distilled, it had to be trained - on what? Web content scraped without consent, books, images, code, often unpaid. **Distilling a model therefore means copying a work whose chain of ownership is already uncertain.** The analogy: a chef blames an apprentice for copying his recipe, when he himself built his repertoire in a library whose authors he never paid.
+
+Three angles the debate skips:
+
+1. **Provenance.** Training data includes copyrighted works (the **BBC** and **Reddit** suits against Anthropic), but also personal data and intimate content, without consent, traceability or benefit-sharing. A model is a **condensate** of all that.
+2. **Labour.** Data "cleaning" is done by workers in the global South, underpaid to sift through violence and hate. A *Time* report (2023) documented **Kenyan workers paid about $2/hour** for OpenAI. The learning chain rests on a chain of **exploitation**.
+3. **Purpose.** The same knowledge can be a **common** (local model, public service) or a **rent** (paid access). The technique does not decide: **ownership** decides.
+
+And the pattern is **colonial**: raw material (data, labour) is extracted in the South, transformed in the North, and the finished product is sold back - while the local copy is called "theft." That is exactly the logic Nadella denounced in another form: *those who own the learning infrastructure* capture the value. The ethics of distillation therefore begins **before** distillation: with traceability, consent and payment for what - and those - who produced the knowledge.
+
 ## What we are told / The reality
 
 ### Myth 1: "Distillation is theft"

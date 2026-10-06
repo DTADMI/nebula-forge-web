@@ -57,6 +57,18 @@ Trois choses doivent être dites. **Un** : ces allégations sont **portées par 
 >
 > - Reuters, *OpenAI says China's DeepSeek trained its AI by distilling US models*, 12 février 2026 ; CNBC, *Anthropic distillation battle turns to dark web, China concerns swell*, 3 septembre 2026 ; AI Trend Explorer, *AI Distillation Hypocrisy: Nadella Calls Out Labs*, 2026.
 
+## L'éthique, en amont : d'où venait ce qu'on distille ?
+
+On débat du vol des **sorties** sans regarder la **provenance** de ce qui les a produites. Avant qu'un modèle soit distillé, il a fallu l'entraîner - sur quoi ? Du contenu web aspiré sans consentement, des livres, des images, du code, souvent sans rémunération. **Distiller un modèle, c'est donc copier une œuvre dont la chaîne de propriété est déjà incertaine.** L'analogie : un chef reproche à un apprenti de copier sa recette, alors qu'il a lui-même bâti son répertoire dans une bibliothèque dont il n'a jamais payé les auteurs.
+
+Trois angles que le débat escamote :
+
+1. **La provenance.** Les données d'entraînement comprennent des œuvres protégées (les poursuites du **BBC** et de **Reddit** contre Anthropic), mais aussi des données personnelles et des contenus intimes, sans consentement, sans traçabilité et sans partage des bénéfices. Un modèle est un **condensé** de tout cela.
+2. **Le travail.** Le « nettoyage » des données est fait par des travailleu·r·se·s de pays du Sud, sous-payé·e·s pour trier la violence et la haine. Le reportage de *Time* (2023) a documenté des travailleurs **kényans payés environ 2 $/heure** pour OpenAI. La chaîne de l'apprentissage repose sur une chaîne d'**exploitation**.
+3. **La finalité.** Le même savoir peut être un **commun** (modèle local, service public) ou une **rente** (accès payant). La technique ne décide pas : la **propriété** décide.
+
+Et le schéma est **colonial** : on extrait la matière première (données, travail) au Sud, on la transforme au Nord, on revend le produit fini - et on appelle « vol » la copie locale. C'est exactement la logique que dénonçait Nadella sous une autre forme : *ceux qui possèdent l'infrastructure d'apprentissage* captent la valeur. L'éthique de la distillation commence donc **avant** la distillation : par la traçabilité, le consentement et la rémunération de ce - et de ceux - qui ont produit le savoir.
+
 ## Ce qu'on nous dit / La réalité
 
 ### Mythe 1 : « La distillation, c'est du vol »
