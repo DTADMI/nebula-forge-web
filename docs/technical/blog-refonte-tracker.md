@@ -61,7 +61,7 @@
 | 2 | `pourquoi-voter-contre-ses-interets` | analytique | partiel | ✔ |
 | 2 | `pq-au-pouvoir-consequences-probables-quebec` | analytique | partiel | ✔ |
 | 2 | `programme-montreal-politique-socialisme-municipal` | analytique | partiel | ✔ |
-| 2 | `race-non-existence-biologique-construction-sociale` | analytique | partiel |  |
+| 2 | `race-non-existence-biologique-construction-sociale` | analytique | partiel | ✔ |
 | 2 | `simulateur-v4-redistribution-quebec-canada` | analytique | partiel | ✔ |
 | 2 | `tunnel-accumulation-force-exploitation-legale` | satirique | partiel | ✔ |
 | 2 | `welcome-to-nebula-forge` | analytique | partiel | ✔ |
@@ -111,7 +111,7 @@
 | 3 | `parentalite-enfance-neoliberalisme-marchandisation-soin` | chaleureux | complet |  |
 | 3 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | refutatif | complet |  |
 | 3 | `performance-masculine-virilite-violence-narratif-sexualite` | analytique | complet |  |
-| 3 | `pib-absurdite-indicateur-croissance-bien-etre` | analytique | complet |  |
+| 3 | `pib-absurdite-indicateur-croissance-bien-etre` | analytique | complet | ✔ |
 | 3 | `piliers-irrationalite-humaine-magie-dualisme-simplification` | analytique | complet |  |
 | 3 | `repartition-taches-monopoles-professionnels-sante` | analytique | complet |  |
 | 3 | `salaire-a-la-qualification-friot` | analytique | complet |  |

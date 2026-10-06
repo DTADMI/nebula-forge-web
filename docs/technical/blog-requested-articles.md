@@ -27,15 +27,17 @@ au plus grand monde**. Connexion aux simulateurs.
 
 ## Nouveaux articles demandés
 
-| # | Sujet | Slug proposé | Statut |
+| # | Sujet | Slug | Statut |
 | --- | --- | --- | --- |
-| 1 | Pensée essentialisante / xénophobe, et le miroir des IA hostiles | `pensee-essentialisante-xenophobie-ia` | à écrire |
-| 2 | Non-existence biologique du concept de race, soft-power et découverte de sa « couleur » | `non-existence-biologique-races-humaines` | à écrire |
+| 1 | Pensée essentialisante / xénophobe, et le miroir des IA hostiles | `pensee-essentialisante-xenophobie-ia` | à écrire (l'essentialisme est traité dans la note race, mais pas le miroir IA) |
+| 2 | Non-existence biologique du concept de race, soft-power et découverte de sa « couleur » | `race-non-existence-biologique-construction-sociale` | **existait** ; angles manquants ajoutés (catégorie floue « noir », soft-power états-unien, découverte en voyage) |
 | 3 | La minorité bruyante en ligne façonne le monde (et les IA) | `minorite-bruyante-en-ligne-ia` | à écrire |
 | 4 | Réhabiliter le « je ne sais pas encore » et le puzzle du savoir | `rehabiliter-ne-pas-savoir` | à écrire |
-| 5 | L'absurdité du PIB | `absurdite-pib-bien-etre` | à écrire |
-| 6 | Biais de fixation, de statu quo, d'ancrage et coûts irrécupérables | `biais-fixation-statu-quo-couts-irrecuperables` | en cours |
-| 7 | Comparatif « et si QS avait gagné ? » | ajout à `pq-au-pouvoir-consequences-probables-quebec` | fait |
+| 5 | L'absurdité du PIB | `pib-absurdite-indicateur-croissance-bien-etre` | **existait** ; angles manquants ajoutés (pouvoir d'achat, santé du pays) |
+| 6 | Biais de fixation, de statu quo, d'ancrage et coûts irrécupérables | `biais-fixation-statu-quo-couts-irrecuperables` | fait |
+| 7 | Comparatif « et si QS avait gagné ? » | uniquement dans `pq-au-pouvoir-consequences-probables-quebec` | fait (ne concerne que cette note) |
+
+Note : le comparatif QS/PQ ne s'applique **qu'à la note sur la victoire du PQ**, pas à la série des comparatifs par niveau.
 
 ## Méthode et limites
 

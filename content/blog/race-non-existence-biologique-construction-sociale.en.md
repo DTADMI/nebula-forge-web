@@ -65,6 +65,23 @@ Many hatreds share one root: the belief that individuals are defined by a fixed,
 
 That move has an unexpected contemporary cousin: artificial intelligence agents. A language model learns statistical regularities in enormous corpora, then returns them as "truths" about groups. It does not distinguish a historical correlation from a nature. It essentializes, exactly as racist thinking does - not out of malice, but by construction. That is why any system claiming to say "what people are" deserves close scrutiny.
 
+> **Go deeper: "Black," a fuzzy category that covers everything**
+>
+> Skin colour does not sort into boxes: it is a **gradient** (clinal variation) that follows latitude and sunlight, not group borders. Dark skin is humanity's ancestral state; a variant such as *SLC24A5* explains much of European light skin and is rare elsewhere. Traits believed "racial" follow **ecology**, not "race": sickle cell follows the malaria map, not a colour. And the category itself changes with the border: the US "one-drop" rule classifies as "Black" a person Brazil would place in another box and other countries would see otherwise. "Black" is therefore a **political and historical umbrella**, not a biological group - and treating it as a smooth bloc flattens immense diversity.
+>
+> - Nina Jablonski and George Chaplin, *The Evolution of Human Skin Coloration*, 2000; F. Davis, *Who Is Black? One Nation's Definition*, 1991; Edward Telles, *Race in Another America*, 2004.
+
+> **Go deeper: US soft power and the standardization of "Blackness"**
+>
+> The United States exported a **Black/white** grid worldwide through cinema, music, universities, NGOs and social media. Imported into France, Quebec, Brazil or Africa, that grid **erases local histories** (colonization, métissage, ethnicities, castes) and imposes a mould. This is the phenomenon of the person who **discovers their "race" while travelling**: a Black French person becomes "African American" in the US; a person read as "white" at home is no longer so elsewhere. W. E. B. Du Bois already spoke of a "global colour line"; Paul Gilroy traced diaspora circulations. A perverse effect: that grid can **divide solidarities** (Afro-descendants against immigrants) by importing cleavages that are not ours.
+>
+> - W. E. B. Du Bois, *The Souls of Black Folk*, 1903; Paul Gilroy, *The Black Atlantic*, 1993; Jemima Pierre, *The Predicament of Blackness*, 2013.
+
+> **Further reading**
+>
+> - [NFW glossary: media literacy](/glossaire#media-literacy), [media concentration](/glossaire#media-concentration) and [nobody is illegal](/glossaire#nobody-is-illegal).
+> - [Nebula Forge: immigration and xenophobia](/blog/immigration-frontieres-xenophobie) and [nationality and citizenship](/blog/nationalite-citoyennete-naturalisation-frontieres).
+
 ## Explore in the simulator
 
 These questions of categories, redistribution and real equality can be tested. In our [simulator](/simulator), you can switch on measures that reduce structural inequality (social housing, public services, taxation) and watch what they change for a given household.

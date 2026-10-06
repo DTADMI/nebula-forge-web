@@ -81,6 +81,23 @@ Il y a une racine commune à beaucoup de haines : croire que les individus sont 
 
 Cette opération a un cousin contemporain inattendu : les agents d'intelligence artificielle. Un modèle de langage apprend des régularités statistiques dans d'énormes corpus, puis les restitue comme des "vérités" sur des groupes. Il ne distingue pas une corrélation historique d'une nature. Il essentialise, exactement comme le fait la pensée raciste - non par méchanceté, mais par construction. C'est pourquoi un système qui prétend dire "ce que sont" les gens doit être surveillé de près.
 
+> **Approfondir : « Noir », une catégorie floue qui recouvre tout**
+>
+> La couleur de peau ne se range pas en cases : c'est un **dégradé** (variation clinale) qui suit la latitude et l'ensoleillement, pas des frontières de groupe. La peau foncée est l'état ancestral de l'humanité ; un variant comme *SLC24A5* explique une grande part de la peau claire européenne et est rare ailleurs. Les traits qu'on croit « raciaux » suivent l'**écologie**, pas la « race » : la drépanocytose suit la carte du paludisme, pas une couleur. Et la catégorie elle-même change avec la frontière : la règle états-unienne du « une seule goutte » classe comme « noir » une personne que le Brésil rangerait dans une autre case et que d'autres pays verraient autrement. « Noir » est donc un **parapluie politique et historique**, pas un groupe biologique - et le traiter comme un bloc lisse une diversité immense.
+>
+> - Nina Jablonski et George Chaplin, *The Evolution of Human Skin Coloration*, 2000 ; F. Davis, *Who Is Black? One Nation's Definition*, 1991 ; Edward Telles, *Race in Another America*, 2004.
+
+> **Approfondir : le soft-power états-unien et la standardisation de la « noirceur »**
+>
+> Les États-Unis ont exporté mondialement une grille **noir/blanc** par le cinéma, la musique, les universités, les ONG et les réseaux sociaux. Importée en France, au Québec, au Brésil ou en Afrique, cette grille **efface des histoires locales** (colonisation, métissage, ethnicités, castes) et impose un moule. C'est le phénomène de la personne qui **découvre sa « race » en voyageant** : une personne noire française devient « African American » aux États-Unis ; une personne lue « blanche » chez elle ne l'est plus ailleurs. W. E. B. Du Bois parlait déjà d'une « ligne de couleur mondiale » ; Paul Gilroy a montré les circulations de la diaspora. Effet pervers : cette grille peut **diviser des solidarités** (Afrodescendants contre immigrants) en important des clivages qui ne sont pas les nôtres.
+>
+> - W. E. B. Du Bois, *Les Âmes du peuple noir*, 1903 ; Paul Gilroy, *L'Atlantique noir*, 1993 ; Jemima Pierre, *The Predicament of Blackness*, 2013.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : littératie médiatique](/glossaire#media-literacy), [concentration des médias](/glossaire#media-concentration) et [personne n'est illégal](/glossaire#nobody-is-illegal).
+> - [Nebula Forge : immigration et xénophobie](/blog/immigration-frontieres-xenophobie) et [nationalité et citoyenneté](/blog/nationalite-citoyennete-naturalisation-frontieres).
+
 ## Explorer dans le simulateur
 
 Ces questions de catégories, de redistribution et d'égalité réelle se testent. Dans notre [simulateur](/simulator), vous pouvez activer des mesures qui réduisent les inégalités structurelles (logement social, services publics, fiscalité) et observer ce qu'elles changent pour un ménage donné.

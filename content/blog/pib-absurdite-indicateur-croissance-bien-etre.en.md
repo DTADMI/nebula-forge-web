@@ -70,6 +70,23 @@ In practice, that means tracking several indicators at once:
 
 No single number will ever sum up a society. That is exactly why we must look at several.
 
+> **Go deeper: GDP is not purchasing power**
+>
+> GDP per capita is an **average**. But the average can rise while the **median** wage stagnates: this is the **decoupling** between productivity and pay observed since the 1970s (productivity grew far faster than typical pay). Growth can therefore coexist with a **fall in purchasing power** for the majority, replaced by credit and household debt. In other words, "the economy is doing well" and "people live badly" do not contradict each other - they measure two different things.
+>
+> - Economic Policy Institute, *The Productivity-Pay Gap* (Bivens and Mishel); OECD, *Employment Outlook*.
+
+> **Go deeper: GDP and a country's health**
+>
+> GDP correlates with life expectancy **at low incomes**, then the curve **flattens** (Preston curve, 1975): beyond a threshold, more wealth buys little more health. The United States, which spends the most per capita, has **lower** life expectancy than comparable countries - and "deaths of despair" (suicides, overdoses, liver disease) have pushed life expectancy down (Case and Deaton). A society can therefore be **rich and sick**. Inequality itself harms health (Wilkinson and Pickett): distribution matters more than the total.
+>
+> - Samuel Preston, *The Changing Relation between Mortality and Level of Economic Development*, 1975; Anne Case and Angus Deaton, *Deaths of Despair and the Future of Capitalism*, 2020; Richard Wilkinson and Kate Pickett, *The Spirit Level*, 2009.
+
+> **Further reading**
+>
+> - [NFW glossary: Gini coefficient](/glossaire#gini), [social return](/glossaire#social-roi) and [wealth concentration](/glossaire#wealth-concentration).
+> - [Nebula Forge: capitalism and health](/blog/capitalisme-sante-systeme-medical) and [the redistribution simulator](/blog/simulateur-redistribution-quebec-canada-2026).
+
 ## Explore in the simulator
 
 In our [simulator](/simulator), you can test what a policy aimed at well-being rather than growth alone changes: shorter working time, public services, housing, taxation. The modules show effects on households, not just an aggregate.

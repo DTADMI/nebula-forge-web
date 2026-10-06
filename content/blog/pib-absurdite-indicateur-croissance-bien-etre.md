@@ -86,6 +86,23 @@ Concrètement, cela veut dire suivre plusieurs indicateurs à la fois :
 
 Aucun chiffre unique ne résumera jamais une société. C'est précisément pour cela qu'il faut en regarder plusieurs.
 
+> **Approfondir : le PIB n'est pas le pouvoir d'achat**
+>
+> Le PIB par habitant est une **moyenne**. Or la moyenne peut monter pendant que le salaire **médian** stagne : c'est le **découplage** entre productivité et paie observé depuis les années 1970 (la productivité a augmenté bien plus vite que la rémunération typique). La croissance peut donc coexister avec une **baisse du pouvoir d'achat** pour la majorité, remplacée par le crédit et l'endettement des ménages. Autrement dit, « l'économie va bien » et « les gens vivent mal » ne se contredisent pas - ils mesurent deux choses différentes.
+>
+> - Economic Policy Institute, *The Productivity-Pay Gap* (Bivens et Mishel) ; OCDE, *Rapports sur l'emploi*. 
+
+> **Approfondir : le PIB et la santé d'un pays**
+>
+> Le PIB est corrélé à l'espérance de vie **aux faibles revenus**, puis la courbe **s'aplatit** (courbe de Preston, 1975) : au-delà d'un seuil, plus de richesse n'achète plus beaucoup de santé. Les États-Unis, qui dépensent le plus par habitant, ont une espérance de vie **inférieure** à des pays comparables - et les « morts de désespoir » (suicides, overdoses, maladies du foie) y ont reculé l'espérance de vie (Case et Deaton). Une société peut donc être **riche et malade**. Les inégalités elles-mêmes dégradent la santé (Wilkinson et Pickett) : la répartition compte plus que le total.
+>
+> - Samuel Preston, *The Changing Relation between Mortality and Level of Economic Development*, 1975 ; Anne Case et Angus Deaton, *Deaths of Despair and the Future of Capitalism*, 2020 ; Richard Wilkinson et Kate Pickett, *The Spirit Level*, 2009.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : coefficient de Gini](/glossaire#gini), [retour social](/glossaire#social-roi) et [concentration de la richesse](/glossaire#wealth-concentration).
+> - [Nebula Forge : capitalisme et santé](/blog/capitalisme-sante-systeme-medical) et [le simulateur de redistribution](/blog/simulateur-redistribution-quebec-canada-2026).
+
 ## Explorer dans le simulateur
 
 Dans notre [simulateur](/simulator), vous pouvez tester ce que change une politique qui vise le bien-être plutôt que la seule croissance : réduction du temps de travail, services publics, logement, fiscalité. Les modules affichent des effets sur les ménages, pas seulement un agrégat.
