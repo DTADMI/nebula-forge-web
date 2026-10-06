@@ -54,7 +54,7 @@ Strongholds by borough: Ensemble in **Pierrefonds-Roxboro** (83.98%), Projet in 
 
 ### Who votes, and who composes them
 
-- **Low turnout (37%)**: the municipal electorate skews toward **homeowners** and older people. Caution: the sources give no crosstabs by age, income or tenure; we say so rather than invent it.
+- **Low turnout (37%)**: the municipal electorate skews toward **homeowners** and older people. **The vote follows the geography of income**: at the extremes of the 2021 Census, Westmount (median household income ~$360,000) and Outremont (~$274,000) versus Faubourg Saint-Laurent (~$23,400) and Peter McGill (~$30,600). Yet Ensemble Montreal crushed the west (Pierrefonds-Roxboro 83.98%) and Projet dominated the Plateau (58.27%): the **east/west** divide tracks **income** and **tenure**. Caution: **ecological fallacy** - a neighbourhood's wealth does not tell how each individual voted.
 - **Profiles**: Soraya Martinez Ferrada (Ensemble) is a former federal Liberal MP and minister; Luc Rabouin (Projet) chaired the executive committee and was mayor of the Plateau; Craig Sauve (Transition), Gilbert Thibodeau (Action) and Jean-Francois Kacou (Futur) come from municipal politics.
 
 **From promises to acts**: the vote-by-vote review of city council remains to be done; work to do, not established fact.

@@ -85,7 +85,23 @@ Participation : **69,5 %**, la plus élevée depuis 1993. Le **NPD** s'effondre 
 - **Diplôme et immigration** (analyse *The Economist*) : le PLC a gagné dans les circonscriptions les plus **diplômées** ; le PCC dans celles comptant plus de personnes **nées à l'étranger** ou sans diplôme - un clivage qui ne recoupe pas la seule classe.
 - **Transferts de voix** (Abacus Data) : **42 %** des électeurs NPD de 2021 sont allés au PLC ; **78 %** des électeurs libéraux de 2021 sont restés libéraux.
 
-**Limite explicite** : les sources consultées ne donnent **pas de tranches de revenu** ni de composition de classe. Nous l'écrivons plutôt que de l'inventer ; les rapports d'Élections Canada et les études électorales permettraient de compléter.
+### Le vote par classe, genre et âge (données)
+
+Le dépouillement post-électoral 2025 donne les écarts **libéraux-conservateurs** par groupe :
+
+| Groupe | Écart PLC-PCC |
+| --- | --- |
+| Hommes de moins de 50 ans | PCC +16 |
+| Hommes de 50 ans et plus | PLC +2 |
+| Femmes de moins de 50 ans | PLC +7 |
+| Femmes de 50 ans et plus | PLC +18 |
+| **Cols bleus** (national) | **PCC +19** |
+| **Cols blancs** | **PLC +11** |
+| **Personnes racisées** | **PLC +13** |
+
+Autres faits saillants : **50 %** des cols bleus ont voté PCC (31 % PLC, 7 % NPD) ; les **hommes de 18-34 ans** ont voté PCC +12, ceux de **35-49 ans** PCC +20 ; par **statut d'occupation**, les locataires penchent PLC et les propriétaires avec hypothèque penchent PCC (18-49 ans) ; par **religion**, les musulmans votent PLC (+28), l'avance conservatrice chez les électeurs juifs passe de +25 (2021) à +35 (2025) ; par **syndicat**, le vote libéral gagne 11 points chez les syndiqué·e·s du public de 2021 à 2025.
+
+**Ce qui manque encore - et où le prendre** : les **tranches de revenu** et le **diplôme** ne figurent pas dans ce dépouillement. La source est l'**Étude électorale canadienne 2025** (n = 20 180 en campagne, 14 075 après le vote), déposée sur **Borealis** (DOI 10.5683/SP4/SSIISF) ; ces crosstabs s'obtiennent en téléchargeant les **microdonnées** et en les croisant (R ou Stata). C'est un travail de quelques heures, documenté dans `docs/technical/political-data-sources.md`, pas une impossibilité.
 
 ### Qui les compose ?
 

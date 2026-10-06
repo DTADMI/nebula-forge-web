@@ -46,7 +46,7 @@ Mayor: **Valerie Plante (Projet) 52.14%**, Denis Coderre (Ensemble) 37.97%, Bala
 
 ### Who votes, and who composes them
 
-- **Low turnout (38%)**: as in 2025, the municipal electorate skews toward **homeowners** and older people. **Limit**: no crosstabs by age, income or tenure in the sources; we say so rather than invent it.
+- **Low turnout (38%)**: as in 2025, the municipal electorate skews toward **homeowners** and older people. **The vote follows the geography of income**: Westmount (~$360,000) and Outremont (~$274,000) on one side, Faubourg Saint-Laurent (~$23,400) on the other (2021 Census); Projet swept the central boroughs and Ensemble the wealthier west. Caution: **ecological fallacy** (the neighbourhood does not tell the individual).
 - **Profiles**: Valerie Plante (Projet) comes from the community sector and municipal politics; Denis Coderre (Ensemble) is a former **federal minister** and mayor (2013-2017); Balarama Holness is a lawyer and former football player.
 
 **From promises to acts**: the vote-by-vote review of council remains to be done; work to do.

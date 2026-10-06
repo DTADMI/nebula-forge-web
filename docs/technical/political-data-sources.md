@@ -67,7 +67,23 @@ procès-verbaux et les règlements adoptés, pas sur un tableau nominatif.
   social/abordable/familial), adopté le **17 novembre 2020**, en vigueur le
   **1er avril 2021**, modifié depuis.
 
-## 5. Méthode et honnêteté
+## 5. Statut de collecte (2026-10-06)
+
+**Obtenu et intégré dans les articles** :
+
+- **Fédéral 2025** : écarts par âge/genre/région, **collet** (cols bleus PCC +19, cols blancs PLC +11), statut d'occupation, personnes racisées (PLC +13), religion, syndicats (dépouillement PoliSci 2025).
+- **Provincial 2026** : électorat par âge/genre/région (Nanos, sept. 2026).
+- **Municipal** : revenu médian des ménages par quartier/arrondissement (recensement 2021, `montrealcensus.com`, `donnees.montreal.ca`) mis en regard du clivage est/ouest.
+- **Votes** : loi 21 (73-35), loi 96 (78-29), loi 15, C-64 (votes 753/794), règlement 20-20-20.
+
+**Reste à obtenir (plan d'acquisition)** :
+
+- **Revenu et diplôme, fédéral** : télécharger les **microdonnées de la CES 2025** sur Borealis (DOI 10.5683/SP4/SSIISF) et croiser `vote` × `revenu` × `diplôme` (R/Stata).
+- **Revenu et diplôme, Québec** : crosstabs détaillés Léger/Pallas, ou module québécois de la CES ; sinon, croisement recensement × résultats par circonscription.
+- **Crosstabs municipaux** : inexistants ; utiliser le **revenu/statut d'occupation par arrondissement** (recensement) comme approximation, en signalant l'**erreur écologique**.
+- **Tableaux de vote exhaustifs** : 45e législature (ourcommons.ca), 43e législature (registre des votes), conseil municipal (procès-verbaux).
+
+## 6. Méthode et honnêteté
 
 1. Ne publier un chiffre croisé que si la **source** le donne ; sinon, l'indiquer
    comme manquant.

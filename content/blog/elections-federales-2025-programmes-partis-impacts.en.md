@@ -65,7 +65,23 @@ Turnout: **69.5%**, the highest since 1993. The **NDP** collapses (7 seats for 6
 - **Education and immigration** (*The Economist* analysis): the Liberals gained in the most **educated** ridings; the Conservatives in those with more **foreign-born** people or without a degree - a cleavage that does not map onto class alone.
 - **Voter migration** (Abacus Data): **42%** of 2021 NDP voters went Liberal; **78%** of 2021 Liberal voters stayed Liberal.
 
-**Explicit limit**: the sources consulted give **no income brackets** or class composition. We say so rather than invent it; Elections Canada reports and election studies would complete the picture.
+### The vote by class, gender and age (data)
+
+The 2025 post-election tally gives the **Liberal-Conservative** gaps by group:
+
+| Group | Liberal-Conservative gap |
+| --- | --- |
+| Men under 50 | Conservative +16 |
+| Men 50+ | Liberal +2 |
+| Women under 50 | Liberal +7 |
+| Women 50+ | Liberal +18 |
+| **Blue collar** (national) | **Conservative +19** |
+| **White collar** | **Liberal +11** |
+| **Racialized people** | **Liberal +13** |
+
+Other highlights: **50%** of blue-collar workers voted Conservative (31% Liberal, 7% NDP); **men aged 18-34** voted Conservative +12, those **35-49** Conservative +20; by **housing tenure**, renters lean Liberal and mortgage-holders lean Conservative (ages 18-49); by **religion**, Muslims vote Liberal (+28), and the Conservative lead among Jewish voters widened from +25 (2021) to +35 (2025); by **union**, the Liberal vote rose 11 points among public-sector union members from 2021 to 2025.
+
+**What is still missing - and where to get it**: **income brackets** and **education** do not appear in this tally. The source is the **2025 Canadian Election Study** (n = 20,180 during the campaign, 14,075 after the vote), deposited on **Borealis** (DOI 10.5683/SP4/SSIISF); these crosstabs are obtained by downloading the **microdata** and crossing them (R or Stata). It is a few hours of work, documented in `docs/technical/political-data-sources.md`, not an impossibility.
 
 ### Who composes them?
 

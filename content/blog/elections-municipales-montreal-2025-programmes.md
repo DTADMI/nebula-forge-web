@@ -75,7 +75,7 @@ Forts par arrondissement : Ensemble à **Pierrefonds-Roxboro** (83,98 %), Projet
 
 ### Qui vote, et qui compose
 
-- **Participation faible (37 %)** : l'électorat municipal penche vers les **propriétaires** et les personnes âgées. Prudence : les sources ne donnent pas de crosstabs par âge, revenu ou statut d'occupation ; on l'écrit au lieu de l'inventer.
+- **Participation faible (37 %)** : l'électorat municipal penche vers les **propriétaires** et les personnes âgées. **Le vote suit la géographie du revenu** : aux extrêmes du recensement 2021, Westmount (revenu médian des ménages ~360 000 $) et Outremont (~274 000 $) contre Faubourg Saint-Laurent (~23 400 $) et Peter McGill (~30 600 $). Or Ensemble Montréal a écrasé l'ouest (Pierrefonds-Roxboro 83,98 %) et Projet a dominé le Plateau (58,27 %) : le clivage **est/ouest** recoupe le **revenu** et le **statut d'occupation**. Prudence : **erreur écologique** - la richesse d'un quartier ne dit pas le vote de chaque individu.
 - **Profils** : Soraya Martinez Ferrada (Ensemble) est une ancienne députée et ministre **fédérale** libérale ; Luc Rabouin (Projet) a présidé le comité exécutif et fut maire du Plateau ; Craig Sauvé (Transition), Gilbert Thibodeau (Action) et Jean-François Kacou (Futur) viennent de la politique municipale.
 
 **Des promesses aux actes** : le dépouillement des votes du conseil municipal reste à faire ; chantier, pas fait établi.

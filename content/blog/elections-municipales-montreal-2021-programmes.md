@@ -65,7 +65,7 @@ Mairie : **Valérie Plante (Projet) 52,14 %**, Denis Coderre (Ensemble) 37,97 %,
 
 ### Qui vote, et qui compose
 
-- **Participation faible (38 %)** : comme en 2025, l'électorat municipal penche vers les **propriétaires** et les personnes âgées. **Limite** : pas de crosstabs par âge, revenu ou statut d'occupation dans les sources ; on l'écrit au lieu de l'inventer.
+- **Participation faible (38 %)** : comme en 2025, l'électorat municipal penche vers les **propriétaires** et les personnes âgées. **Le vote suit la géographie du revenu** : Westmount (~360 000 $) et Outremont (~274 000 $) d'un côté, Faubourg Saint-Laurent (~23 400 $) de l'autre (recensement 2021) ; Projet a balayé les arrondissements centraux et Ensemble l'ouest plus aisé. Prudence : **erreur écologique** (le quartier ne dit pas l'individu).
 - **Profils** : Valérie Plante (Projet) vient du milieu communautaire et de la politique municipale ; Denis Coderre (Ensemble) est un ancien **ministre fédéral** et maire (2013-2017) ; Balarama Holness est avocat et ancien joueur de football.
 
 **Des promesses aux actes** : le dépouillement des votes du conseil reste à faire ; chantier.
