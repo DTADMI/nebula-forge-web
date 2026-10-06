@@ -13,8 +13,8 @@
 | Statut | Nb | Lot |
 | --- | --- | --- |
 | à travailler | 6 | 1 |
-| partiel | 30 | 2 |
-| complet | 57 | 3 |
+| partiel | 32 | 2 |
+| complet | 58 | 3 |
 | exempt (sujet grave) | 9 | - |
 
 ## Notes
@@ -49,6 +49,7 @@
 | 2 | `fascisme-extreme-droite-histoire-resistance` | analytique | partiel | ✔ |
 | 2 | `kinks-consentement-justice-sexualites-libres` | analytique | partiel |  |
 | 2 | `langue-nationale-glottophobie-accents-quebec` | analytique | partiel | ✔ |
+| 2 | `minorite-bruyante-en-ligne-ia` | analytique | partiel | ✔ |
 | 2 | `monasteres-arts-martiaux-du-collectif-au-genie-solitaire` | analytique | partiel | ✔ |
 | 2 | `mythe-leaders-figures-messianiques-mouvements-sociaux` | refutatif | partiel | ✔ |
 | 2 | `mythe-monde-va-mieux-progres-pinker-omelas` | refutatif | partiel |  |
@@ -62,6 +63,7 @@
 | 2 | `pq-au-pouvoir-consequences-probables-quebec` | analytique | partiel | ✔ |
 | 2 | `programme-montreal-politique-socialisme-municipal` | analytique | partiel | ✔ |
 | 2 | `race-non-existence-biologique-construction-sociale` | analytique | partiel | ✔ |
+| 2 | `rehabiliter-ne-pas-savoir` | analytique | partiel | ✔ |
 | 2 | `simulateur-v4-redistribution-quebec-canada` | analytique | partiel | ✔ |
 | 2 | `tunnel-accumulation-force-exploitation-legale` | satirique | partiel | ✔ |
 | 2 | `welcome-to-nebula-forge` | analytique | partiel | ✔ |
@@ -110,6 +112,7 @@
 | 3 | `non-monogamie-ethique-polyamour-anarchie-relationnelle` | chaleureux | complet |  |
 | 3 | `parentalite-enfance-neoliberalisme-marchandisation-soin` | chaleureux | complet |  |
 | 3 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | refutatif | complet |  |
+| 3 | `pensee-essentialisante-xenophobie-ia` | analytique | complet | ✔ |
 | 3 | `performance-masculine-virilite-violence-narratif-sexualite` | analytique | complet |  |
 | 3 | `pib-absurdite-indicateur-croissance-bien-etre` | analytique | complet | ✔ |
 | 3 | `piliers-irrationalite-humaine-magie-dualisme-simplification` | analytique | complet |  |
