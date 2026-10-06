@@ -65,6 +65,23 @@ Turnout: **69.5%**, the highest since 1993. The **NDP** collapses (7 seats for 6
 - **Education and immigration** (*The Economist* analysis): the Liberals gained in the most **educated** ridings; the Conservatives in those with more **foreign-born** people or without a degree - a cleavage that does not map onto class alone.
 - **Voter migration** (Abacus Data): **42%** of 2021 NDP voters went Liberal; **78%** of 2021 Liberal voters stayed Liberal.
 
+### Turnout by age (official data)
+
+Before knowing **who people vote for**, we must know **who votes**. Elections Canada publishes turnout by age group (administrative data):
+
+| Group | 2025 turnout |
+| --- | --- |
+| 18-24 | 55.9% |
+| 25-34 | 59.6% |
+| 35-44 | 65.4% |
+| 45-54 | 70.5% |
+| 55-64 | 73.4% |
+| 65-74 | 77.6% |
+| 75+ | 69.1% |
+| **All ages** | **68.0%** |
+
+Reading: the gap between 18-24 (55.9%) and 65-74 (77.6%) is about **22 points**. The **young vote less** and voted **more Conservative**; **seniors vote more** and voted **more Liberal**. This explains part of the result - and recalls that a democracy leaving the young aside governs with seniors' preferences. Raw data: Elections Canada, `open.canada.ca` (CSV `turnout_by_age_gender_and_province_ge38_ge45.csv`).
+
 ### The vote by class, gender and age (data)
 
 The 2025 post-election tally gives the **Liberal-Conservative** gaps by group:

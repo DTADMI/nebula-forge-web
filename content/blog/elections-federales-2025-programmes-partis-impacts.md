@@ -85,6 +85,23 @@ Participation : **69,5 %**, la plus élevée depuis 1993. Le **NPD** s'effondre 
 - **Diplôme et immigration** (analyse *The Economist*) : le PLC a gagné dans les circonscriptions les plus **diplômées** ; le PCC dans celles comptant plus de personnes **nées à l'étranger** ou sans diplôme - un clivage qui ne recoupe pas la seule classe.
 - **Transferts de voix** (Abacus Data) : **42 %** des électeurs NPD de 2021 sont allés au PLC ; **78 %** des électeurs libéraux de 2021 sont restés libéraux.
 
+### La participation par âge (données officielles)
+
+Avant de savoir **pour qui** on vote, il faut savoir **qui vote**. Élections Canada publie la participation par groupe d'âge (données administratives) :
+
+| Groupe | Participation 2025 |
+| --- | --- |
+| 18-24 ans | 55,9 % |
+| 25-34 ans | 59,6 % |
+| 35-44 ans | 65,4 % |
+| 45-54 ans | 70,5 % |
+| 55-64 ans | 73,4 % |
+| 65-74 ans | 77,6 % |
+| 75 ans et plus | 69,1 % |
+| **Tous âges** | **68,0 %** |
+
+Lecture : l'écart entre les 18-24 ans (55,9 %) et les 65-74 ans (77,6 %) est d'environ **22 points**. Les **jeunes votent moins** et ont voté **plus conservateur** ; les **aînés votent plus** et ont voté **plus libéral**. Cela explique une partie du résultat - et rappelle qu'une démocratie qui laisse les jeunes de côté se gouverne avec les préférences des aînés. Données brutes : Élections Canada, `open.canada.ca` (CSV `turnout_by_age_gender_and_province_ge38_ge45.csv`).
+
 ### Le vote par classe, genre et âge (données)
 
 Le dépouillement post-électoral 2025 donne les écarts **libéraux-conservateurs** par groupe :
