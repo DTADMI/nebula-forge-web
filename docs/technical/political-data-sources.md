@@ -71,7 +71,7 @@ procès-verbaux et les règlements adoptés, pas sur un tableau nominatif.
 
 **Obtenu et intégré dans les articles** :
 
-- **Fédéral 2025** : écarts par âge/genre/région, **collet** (cols bleus PCC +19, cols blancs PLC +11), statut d'occupation, personnes racisées (PLC +13), religion, syndicats (dépouillement PoliSci 2025) ; **participation par âge** (Élections Canada, 18-24 : 55,9 %, 65-74 : 77,6 %, tous âges 68,0 %) avec CSV direct (`open.canada.ca`).
+- **Fédéral 2025** : écarts par âge/genre/région, **collet** (cols bleus PCC +19, cols blancs PLC +11), statut d'occupation, personnes racisées (PLC +13), religion, syndicats (dépouillement PoliSci 2025) ; **participation par âge, genre et province** (Élections Canada, CSV ouvert **parsé** : 18-24 : 55,9 %, 65-74 : 77,6 %, femmes 68,5 %, hommes 67,4 %, Québec 68,2 %, tous âges 68,0 %).
 - **Provincial 2026** : électorat par âge/genre/région (Nanos, sept. 2026).
 - **Municipal** : revenu médian des ménages par quartier/arrondissement (recensement 2021) mis en regard du clivage est/ouest.
 - **Votes** : loi 21 (73-35), loi 96 (78-29), loi 15, C-64, règlement 20-20-20.

@@ -78,9 +78,13 @@ Before knowing **who people vote for**, we must know **who votes**. Elections Ca
 | 55-64 | 73.4% |
 | 65-74 | 77.6% |
 | 75+ | 69.1% |
-| **All ages** | **68.0%** |
+| **All ages (Canada)** | **68.0%** |
+| Women | 68.5% |
+| Men | 67.4% |
+| **Quebec** | **68.2%** |
+| First-time voters | 55.3% |
 
-Reading: the gap between 18-24 (55.9%) and 65-74 (77.6%) is about **22 points**. The **young vote less** and voted **more Conservative**; **seniors vote more** and voted **more Liberal**. This explains part of the result - and recalls that a democracy leaving the young aside governs with seniors' preferences. Raw data: Elections Canada, `open.canada.ca` (CSV `turnout_by_age_gender_and_province_ge38_ge45.csv`).
+Reading: the gap between 18-24 (55.9%) and 65-74 (77.6%) is about **22 points**. The **young vote less** and voted **more Conservative**; **seniors vote more** and voted **more Liberal**. **Women** vote slightly more than **men** (68.5% vs 67.4%), and **Quebec** (68.2%) is at the Canadian average. This explains part of the result - and recalls that a democracy leaving the young aside governs with seniors' preferences. Raw data parsed from Elections Canada's open CSV (`open.canada.ca`, `turnout_by_age_gender_and_province_ge38_ge45.csv`).
 
 ### The vote by class, gender and age (data)
 

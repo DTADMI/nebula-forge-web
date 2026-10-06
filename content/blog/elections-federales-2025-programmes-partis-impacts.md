@@ -98,9 +98,13 @@ Avant de savoir **pour qui** on vote, il faut savoir **qui vote**. Élections Ca
 | 55-64 ans | 73,4 % |
 | 65-74 ans | 77,6 % |
 | 75 ans et plus | 69,1 % |
-| **Tous âges** | **68,0 %** |
+| **Tous âges (Canada)** | **68,0 %** |
+| Femmes | 68,5 % |
+| Hommes | 67,4 % |
+| **Québec** | **68,2 %** |
+| Premier vote | 55,3 % |
 
-Lecture : l'écart entre les 18-24 ans (55,9 %) et les 65-74 ans (77,6 %) est d'environ **22 points**. Les **jeunes votent moins** et ont voté **plus conservateur** ; les **aînés votent plus** et ont voté **plus libéral**. Cela explique une partie du résultat - et rappelle qu'une démocratie qui laisse les jeunes de côté se gouverne avec les préférences des aînés. Données brutes : Élections Canada, `open.canada.ca` (CSV `turnout_by_age_gender_and_province_ge38_ge45.csv`).
+Lecture : l'écart entre les 18-24 ans (55,9 %) et les 65-74 ans (77,6 %) est d'environ **22 points**. Les **jeunes votent moins** et ont voté **plus conservateur** ; les **aînés votent plus** et ont voté **plus libéral**. Les **femmes** votent un peu plus que les **hommes** (68,5 % contre 67,4 %), et le **Québec** (68,2 %) est dans la moyenne canadienne. Cela explique une partie du résultat - et rappelle qu'une démocratie qui laisse les jeunes de côté se gouverne avec les préférences des aînés. Données brutes parsées depuis le CSV ouvert d'Élections Canada (`open.canada.ca`, `turnout_by_age_gender_and_province_ge38_ge45.csv`).
 
 ### Le vote par classe, genre et âge (données)
 
