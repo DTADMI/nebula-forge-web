@@ -83,6 +83,23 @@ Rien de tout cela n'est irréversible. Les normes de pudeur ont changé plusieur
 
 **Décriminaliser le travail du sexe.** Tant que la seule nudité légitime sera la nudité tarifée, la répression frappera d'abord les personnes qui vivent de leur corps. Voir [sex-work-decrim](/glossaire#sex-work-decrim) et notre note sur les [paniques morales](/blog/paniques-morales-puritanisme-censure-sexualite).
 
+> **Approfondir : ce qu'on attend des hommes et des femmes**
+>
+> Le corps nu n'est pas interdit de la même façon pour tout le monde. Laura Mulvey (1975) a nommé le « regard masculin » : les femmes apprennent à être **regardées**, les hommes à **regarder** - et à désirer sans être désirés. D'où un double standard : une femme qui allaite doit se couvrir ; un homme torse nu à la plage est invisible. Les hommes sont conditionnés à la **performance**, les femmes à la **pudeur** ; les deux y perdent. Le « formatage de la pensée » commence là : on intériorise une attente avant même de l'avoir choisie.
+>
+> - Laura Mulvey, *Visual Pleasure and Narrative Cinema*, 1975 ; Fredrickson et Roberts, *Objectification Theory*, 1997.
+
+> **Approfondir : d'un corps sacré à un corps menacé**
+>
+> L'histoire aide. Michel Foucault (*Histoire de la sexualité*, 1976) montre que le corps et le sexe ont été organisés par des dispositifs de pouvoir (aveu, contrôle, norme). Thomas Laqueur (*Making Sex*, 1990) a montré que même l'anatomie a été lue à travers des modèles culturels. Le passage du corps **sacré** (le péché, la honte) au corps **marchandise** (le corps vend et fait vendre) n'a pas libéré : il a déplacé la honte vers le marché. Désacraliser la nudité, ce n'est pas tout montrer ; c'est **retirer au corps son statut de menace** pour en faire un commun, pas une marchandise.
+>
+> - Michel Foucault, *Histoire de la sexualité*, 1976 ; Thomas Laqueur, *Making Sex*, 1990.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : les communs](/glossaire#commons) et [littératie médiatique](/glossaire#media-literacy).
+> - [Nebula Forge : les paniques morales](/blog/paniques-morales-puritanisme-censure-sexualite), [la performance masculine](/blog/performance-masculine-virilite-violence-narratif-sexualite) et [kinks et consentement](/blog/kinks-consentement-justice-sexualites-libres).
+
 ## À explorer dans le simulateur
 
 Le [simulateur](/simulator) montre comment les politiques publiques répartissent les ressources entre contrôle et soin. Une société qui investit dans l'éducation, la santé et les espaces publics obtient de meilleurs résultats, y compris sur les questions de corps et de honte, qu'une société qui investit dans la surveillance.

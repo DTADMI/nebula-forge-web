@@ -70,6 +70,23 @@ None of this is irreversible. Norms of modesty have changed several times in his
 
 **Decriminalise sex work.** As long as the only legitimate nudity is paid nudity, repression will hit first the people who live off their bodies. See [sex-work-decrim](/glossaire#sex-work-decrim) and our note on [moral panics](/blog/paniques-morales-puritanisme-censure-sexualite).
 
+> **Go deeper: what is expected of men and women**
+>
+> The naked body is not forbidden in the same way for everyone. Laura Mulvey (1975) named the "male gaze": women learn to be **looked at**, men to **look** - and to desire without being desired. Hence a double standard: a woman breastfeeding must cover up; a shirtless man on the beach is invisible. Men are conditioned to **performance**, women to **modesty**; both lose. "Thought formatting" begins there: we internalize an expectation before even choosing it.
+>
+> - Laura Mulvey, *Visual Pleasure and Narrative Cinema*, 1975; Fredrickson and Roberts, *Objectification Theory*, 1997.
+
+> **Go deeper: from a sacred body to a threatened body**
+>
+> History helps. Michel Foucault (*The History of Sexuality*, 1976) shows that the body and sex have been organized by power apparatuses (confession, control, norm). Thomas Laqueur (*Making Sex*, 1990) showed that even anatomy was read through cultural models. The shift from the **sacred** body (sin, shame) to the **commodity** body (the body sells and makes things sell) did not liberate: it moved shame to the market. Desacralizing nudity is not showing everything; it is **removing the body's status as a threat** to make it a common, not a commodity.
+>
+> - Michel Foucault, *The History of Sexuality*, 1976; Thomas Laqueur, *Making Sex*, 1990.
+
+> **Further reading**
+>
+> - [NFW glossary: the commons](/glossaire#commons) and [media literacy](/glossaire#media-literacy).
+> - [Nebula Forge: moral panics](/blog/paniques-morales-puritanisme-censure-sexualite), [male performance](/blog/performance-masculine-virilite-violence-narratif-sexualite) and [kinks and consent](/blog/kinks-consentement-justice-sexualites-libres).
+
 ## Explore it in the simulator
 
 The [simulator](/simulator) shows how public policy distributes resources between control and care. A society that invests in education, health and public spaces achieves better outcomes, including on questions of body and shame, than a society that invests in surveillance.

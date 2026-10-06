@@ -87,6 +87,23 @@ On ne sort pas d'une panique morale par la pédagogie seule, parce qu'elle n'est
 
 **Éduquer plutôt que faire peur.** Une éducation sexuelle complète, non moralisatrice, qui parle de plaisir, de consentement, de limites et de risques, protège mieux que n'importe quel code de censure.
 
+> **Approfondir : la panique morale est un produit du marché**
+>
+> Stanley Cohen (*Folk Devils and Moral Panics*, 1972) a forgé le concept : une condition, un épisode, une personne sont définis comme **menace**, les « entrepreneurs de morale » et les médias amplifient, puis ça retombe. Le capitalisme en fait un **marché** : l'indignation vend - attention, clics, audiences. Gayle Rubin (1984) a montré que les « paniques sexuelles » servent à **hiérarchiser les sexualités** et à policer les minorités. Résultat concret : on interdit un mot, on démonétise une vidéo, on criminalise le travail du sexe - et on **précarise** les personnes qui en vivent. La panique ne protège personne : elle **déplace la violence** vers les plus vulnérables.
+>
+> - Stanley Cohen, 1972 ; Gayle Rubin, *Thinking Sex*, 1984 ; Stuart Hall et al., *Policing the Crisis*, 1978.
+
+> **Approfondir : réprimer ou améliorer - deux réponses opposées**
+>
+> Face à une panique, deux voies. La **répression** : censure, criminalisation, chasses aux sorcières - qui échouent (l'activité continue, en plus dangereux) et frappent les travailleuses du sexe, les artistes, les jeunes. La voie **méliorative** : éducation sexuelle, droits du travail pour les TDS (décriminalisation, modèle néo-zélandais de 2003), réduction des méfaits, littératie médiatique. L'approche **socialiste** ajoute la cause : dé-marchandiser ce qui pousse à l'exploitation (précarité, logement, revenu) et rendre le contrôle à la collectivité. On ne règle pas une panique en punissant : on la règle en **supprimant les conditions** qui la nourrissent.
+>
+> - Amnesty International, *Décriminaliser le travail du sexe*, 2016 ; *Prostitution Reform Act*, Nouvelle-Zélande, 2003.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : littératie médiatique](/glossaire#media-literacy), [concentration des médias](/glossaire#media-concentration) et [désinformation](/glossaire#misinformation).
+> - [Nebula Forge : kinks et consentement](/blog/kinks-consentement-justice-sexualites-libres), [la nudité désacralisée](/blog/nudite-desacralisee-corps-menace-allaitement-plage) et [la fabrication du consentement](/blog/fabrication-consentement-propagande-medias).
+
 ## À explorer dans le simulateur
 
 Le [simulateur](/simulator) permet de chiffrer ce que coûtent, en dollars et en vies, les politiques de répression et ce que rapporteraient des politiques de prévention, de logement et de soins. La panique morale est chère : elle déplace des ressources vers le contrôle et la punition, là où la [justice réparatrice](/blog/justice-reparatrice-prisons-alternatives-couts-prevention) et le [logement d'abord](/glossaire#housing-first) obtiennent de meilleurs résultats pour un coût inférieur.

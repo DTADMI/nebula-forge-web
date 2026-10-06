@@ -47,7 +47,7 @@
 | 2 | `entraide-defaillance-systemique-benevoles-etat` | analytique | partiel | ✔ |
 | 2 | `fabrication-consentement-propagande-medias` | analytique | partiel | ✔ |
 | 2 | `fascisme-extreme-droite-histoire-resistance` | analytique | partiel | ✔ |
-| 2 | `kinks-consentement-justice-sexualites-libres` | analytique | partiel |  |
+| 2 | `kinks-consentement-justice-sexualites-libres` | analytique | partiel | ✔ |
 | 2 | `langue-nationale-glottophobie-accents-quebec` | analytique | partiel | ✔ |
 | 2 | `minorite-bruyante-en-ligne-ia` | analytique | partiel | ✔ |
 | 2 | `monasteres-arts-martiaux-du-collectif-au-genie-solitaire` | analytique | partiel | ✔ |
@@ -55,8 +55,8 @@
 | 2 | `mythe-monde-va-mieux-progres-pinker-omelas` | refutatif | partiel |  |
 | 2 | `mythes-esthetiques-souffrance-art-beaute` | refutatif | partiel |  |
 | 2 | `nationalite-citoyennete-naturalisation-frontieres` | analytique | partiel | ✔ |
-| 2 | `nudite-desacralisee-corps-menace-allaitement-plage` | analytique | partiel |  |
-| 2 | `paniques-morales-puritanisme-censure-sexualite` | analytique | partiel |  |
+| 2 | `nudite-desacralisee-corps-menace-allaitement-plage` | analytique | partiel | ✔ |
+| 2 | `paniques-morales-puritanisme-censure-sexualite` | analytique | partiel | ✔ |
 | 2 | `planification-democratique-decentralisee-participative` | analytique | partiel | ✔ |
 | 2 | `police-jaywalking-controle-capital` | analytique | partiel | ✔ |
 | 2 | `pourquoi-voter-contre-ses-interets` | analytique | partiel | ✔ |
@@ -113,7 +113,7 @@
 | 3 | `parentalite-enfance-neoliberalisme-marchandisation-soin` | chaleureux | complet |  |
 | 3 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | refutatif | complet |  |
 | 3 | `pensee-essentialisante-xenophobie-ia` | analytique | complet | ✔ |
-| 3 | `performance-masculine-virilite-violence-narratif-sexualite` | analytique | complet |  |
+| 3 | `performance-masculine-virilite-violence-narratif-sexualite` | analytique | complet | ✔ |
 | 3 | `pib-absurdite-indicateur-croissance-bien-etre` | analytique | complet | ✔ |
 | 3 | `piliers-irrationalite-humaine-magie-dualisme-simplification` | analytique | complet |  |
 | 3 | `repartition-taches-monopoles-professionnels-sante` | analytique | complet |  |

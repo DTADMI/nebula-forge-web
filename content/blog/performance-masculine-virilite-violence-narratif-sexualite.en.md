@@ -76,6 +76,23 @@ The exit is not to "become a woman", nor to deny all difference. It is to **chan
 
 **Organise collectively.** [Unionism](/blog/syndicalisme-histoire-mythes-strategies-gauche) and social movements offer men another source of dignity than domination: that of solidarity. See also [gender, division and propaganda](/blog/genre-division-propagande-patriarcat-feminisme-solidarite).
 
+> **Go deeper: performance, the engine of capitalism**
+>
+> Performance is not only about virility: it is the ideology of the **entrepreneur of the self** (Foucault; Wendy Brown) - always operational, optimizing, never showing doubt. Men are over-conditioned to it: know, decide, drive, perform, even without desire or competence. The cost is twofold: **externalized** (violence, anger, control) or **internalized** (burnout, depression, suicide). Capitalism loves this hero: he demands nothing and exhausts himself. Leaving performance also means leaving a relation of production.
+>
+> - Wendy Brown, *Undoing the Demos*, 2015; see [our piece on self-help](/blog/business-bien-etre-developpement-personnel-gourous).
+
+> **Go deeper: deconstruct without leaving anyone behind**
+>
+> bell hooks (*The Will to Change*, 2004) said it: patriarchy **also wounds men**, forbidding tenderness and teaching them to fear love. A politics of liberation that scorns men reproduces the logic it fights. It needs **compassion for all genders** - without excusing violence or denying responsibility - and paths of deconstruction that reach people where they are (work, sport, fatherhood, mental health), not only through academic discourse. The problem is **systemic**: institutions (mental health, education, time, security) must make another way of being a man possible.
+>
+> - bell hooks, *The Will to Change*, 2004; see [our piece on gender](/blog/genre-division-propagande-patriarcat-feminisme-solidarite).
+
+> **Further reading**
+>
+> - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [workplace democracy](/glossaire#workplace-democracy) and [universal basic services](/glossaire#universal-basic-services).
+> - [Nebula Forge: gender and patriarchy](/blog/genre-division-propagande-patriarcat-feminisme-solidarite), [kinks and consent](/blog/kinks-consentement-justice-sexualites-libres) and [self-help](/blog/business-bien-etre-developpement-personnel-gourous).
+
 ## Explore it in the simulator
 
 The [simulator](/simulator) lets you compare the cost of repression with that of prevention. Investing in mental health, housing and education costs less, in the long run, than managing the consequences of violence and isolation. See [housing-first](/glossaire#housing-first) and [restorative-justice](/glossaire#restorative-justice).

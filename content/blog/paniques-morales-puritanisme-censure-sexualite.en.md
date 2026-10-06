@@ -74,6 +74,23 @@ You do not escape a moral panic through pedagogy alone, because it is not a misu
 
 **Educate rather than frighten.** Comprehensive, non-moralising sex education that talks about pleasure, consent, limits and risks protects better than any censorship code.
 
+> **Go deeper: the moral panic is a market product**
+>
+> Stanley Cohen (*Folk Devils and Moral Panics*, 1972) coined the concept: a condition, an episode, a person is defined as a **threat**, "moral entrepreneurs" and the media amplify it, then it subsides. Capitalism turns it into a **market**: outrage sells - attention, clicks, audiences. Gayle Rubin (1984) showed that "sex panics" serve to **rank sexualities** and police minorities. Concrete result: a word is banned, a video demonetized, sex work criminalized - and the people who live from these activities are made **precarious**. The panic protects no one: it **displaces violence** onto the most vulnerable.
+>
+> - Stanley Cohen, 1972; Gayle Rubin, *Thinking Sex*, 1984; Stuart Hall et al., *Policing the Crisis*, 1978.
+
+> **Go deeper: repress or improve - two opposite answers**
+>
+> Faced with a panic, two paths. **Repression**: censorship, criminalization, witch hunts - which fail (the activity continues, more dangerously) and hit sex workers, artists and the young. The **meliorative** path: sex education, labour rights for sex workers (decriminalization, the 2003 New Zealand model), harm reduction, media literacy. The **socialist** approach adds the cause: decommodify what pushes people into exploitation (precarity, housing, income) and return control to the collective. You do not settle a panic by punishing: you settle it by **removing the conditions** that feed it.
+>
+> - Amnesty International, *Decriminalize Sex Work*, 2016; *Prostitution Reform Act*, New Zealand, 2003.
+
+> **Further reading**
+>
+> - [NFW glossary: media literacy](/glossaire#media-literacy), [media concentration](/glossaire#media-concentration) and [misinformation](/glossaire#misinformation).
+> - [Nebula Forge: kinks and consent](/blog/kinks-consentement-justice-sexualites-libres), [desacralized nudity](/blog/nudite-desacralisee-corps-menace-allaitement-plage) and [the manufacture of consent](/blog/fabrication-consentement-propagande-medias).
+
 ## Explore it in the simulator
 
 The [simulator](/simulator) lets you put a number on what repressive policies cost, in dollars and in lives, and what prevention, housing and care policies would return. Moral panics are expensive: they shift resources toward control and punishment, where [restorative justice](/blog/justice-reparatrice-prisons-alternatives-couts-prevention) and [housing first](/glossaire#housing-first) achieve better outcomes at lower cost.

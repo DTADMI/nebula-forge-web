@@ -105,6 +105,23 @@ Que faire, concrètement ?
 
 **Refuser les récits généralisants.** Ni « tous les hommes », ni « les femmes sont pures ». La lutte contre la violence exige de nommer les mécanismes, pas de condamner des catégories.
 
+> **Approfondir : le kink n'est pas le problème, le système l'est**
+>
+> La bonne question n'est pas « faut-il tolérer ce kink ? » mais « **quelles conditions** produisent la souffrance ? ». Les traumas, le conditionnement de genre, la précarité, la honte apprise : voilà les causes. Une « chasse aux monstres » individuelle (dénoncer, exclure, punir) **ne les traite pas** - elle déplace la honte et empêche les gens de parler. L'approche juste est systémique et compatissante : éducation au consentement, accès aux soins, justice réparatrice, et un langage qui ne transforme pas les genres en **deux espèces** ennemies. On ne guérit pas une société en désignant des coupables : on la guérit en changeant les conditions et en donnant à chacun·e les moyens de se déconstruire sans se haïr.
+>
+> - Voir [notre note sur la performance masculine](/blog/performance-masculine-virilite-violence-narratif-sexualite) et [celle sur les paniques morales](/blog/paniques-morales-puritanisme-censure-sexualite).
+
+> **Approfondir : l'abus n'est pas un kink**
+>
+> Confondre kink et violence est l'erreur qui alimente la panique. Un kink est consenti, négocié, réversible ; l'abus est l'absence de consentement (le cadre **FRIES** : librement donné, réversible, informé, enthousiaste, spécifique). Les cadres existent (SSC, RACK) mais ne remplacent ni la loi ni les soins. Le trauma individuel doit être **accueilli**, pas jugé - et les situations problématiques traitées par leurs causes, non par la honte. Refuser le « kink shaming » ne veut pas dire excuser l'abus : cela veut dire **distinguer** les deux, et protéger les personnes.
+>
+> - Planned Parenthood, cadre FRIES ; voir [notre note sur les kinks](/blog/kinks-consentement-justice-sexualites-libres).
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : justice réparatrice](/glossaire#restorative-justice), [alternatives à la police](/glossaire#alternatives-to-police) et [littératie médiatique](/glossaire#media-literacy).
+> - [Nebula Forge : la performance masculine](/blog/performance-masculine-virilite-violence-narratif-sexualite), [la nudité désacralisée](/blog/nudite-desacralisee-corps-menace-allaitement-plage) et [le genre](/blog/genre-division-propagande-patriarcat-feminisme-solidarite).
+
 ## À explorer dans le simulateur
 
 Le [simulateur](/simulator) chiffre ce que coûtent la répression et l'incarcération, et ce que rapporteraient la prévention, le soutien et la justice réparatrice. Une société qui investit dans les services de première ligne et dans l'éducation au consentement obtient de meilleurs résultats, pour moins cher, qu'une société qui investit dans le contrôle.

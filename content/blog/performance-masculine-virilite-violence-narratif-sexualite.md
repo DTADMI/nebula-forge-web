@@ -89,6 +89,23 @@ La sortie n'est pas de « devenir une femme », ni de nier toute différence. El
 
 **S'organiser collectivement.** Le [syndicalisme](/blog/syndicalisme-histoire-mythes-strategies-gauche) et les mouvements sociaux offrent aux hommes une autre source de dignité que la domination : celle de la solidarité. Voir aussi [genre-division-propagande-patriarcat-feminisme-solidarite](/blog/genre-division-propagande-patriarcat-feminisme-solidarite).
 
+> **Approfondir : la performance, moteur du capitalisme**
+>
+> La performance n'est pas qu'une affaire de virilité : c'est l'idéologie de l'**entrepreneur de soi** (Foucault ; Wendy Brown) - être toujours opérationnel, optimiser, ne jamais montrer le doute. Les hommes y sont sur-conditionnés : savoir, décider, conduire, performer, même sans envie ni compétence. Le coût est double : **externalisé** (violence, colère, contrôle) ou **internalisé** (burn-out, dépression, suicide). Le capitalisme adore ce héros : il ne réclame rien et s'auto-épuise. Sortir de la performance, c'est aussi sortir d'un rapport de production.
+>
+> - Wendy Brown, *Undoing the Demos*, 2015 ; voir [notre note sur le développement personnel](/blog/business-bien-etre-developpement-personnel-gourous).
+
+> **Approfondir : déconstruire sans laisser personne derrière**
+>
+> bell hooks (*The Will to Change*, 2004) l'a dit : le patriarcat **blesse aussi les hommes**, en leur interdisant la tendresse et en leur apprenant à craindre l'amour. Une politique de libération qui méprise les hommes reproduit la logique qu'elle combat. Il faut de la **compassion pour tous les genres** - sans excuser la violence ni nier les responsabilités -, et des chemins de déconstruction qui atteignent les gens là où ils sont (travail, sport, paternité, santé mentale), pas seulement par le discours universitaire. Le problème est **systémique** : il faut des institutions (santé mentale, éducation, temps, sécurité) qui rendent possible une autre façon d'être un homme.
+>
+> - bell hooks, *The Will to Change*, 2004 ; voir [notre note sur le genre](/blog/genre-division-propagande-patriarcat-feminisme-solidarite).
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : exploitation du travail](/glossaire#labor-exploitation), [démocratie au travail](/glossaire#workplace-democracy) et [services universels](/glossaire#universal-basic-services).
+> - [Nebula Forge : le genre et le patriarcat](/blog/genre-division-propagande-patriarcat-feminisme-solidarite), [kinks et consentement](/blog/kinks-consentement-justice-sexualites-libres) et [le développement personnel](/blog/business-bien-etre-developpement-personnel-gourous).
+
 ## À explorer dans le simulateur
 
 Le [simulateur](/simulator) permet de comparer le coût de la répression et celui de la prévention. Investir dans la santé mentale, le logement et l'éducation coûte moins cher, à long terme, que gérer les conséquences de la violence et de l'isolement. Voir [housing-first](/glossaire#housing-first) et [restorative-justice](/glossaire#restorative-justice).

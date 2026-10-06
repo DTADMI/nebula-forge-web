@@ -92,6 +92,23 @@ What to do, concretely?
 
 **Refuse generalising narratives.** Neither "all men", nor "women are pure". The fight against violence requires naming mechanisms, not condemning categories.
 
+> **Go deeper: the kink is not the problem, the system is**
+>
+> The right question is not "should we tolerate this kink?" but "**what conditions** produce the suffering?" Trauma, gender conditioning, precarity, learned shame: those are the causes. An individual "monster hunt" (denounce, exclude, punish) **does not treat them** - it displaces shame and stops people from speaking. The just approach is systemic and compassionate: consent education, access to care, restorative justice, and a language that does not turn genders into **two enemy species**. You do not heal a society by designating culprits: you heal it by changing conditions and giving everyone the means to deconstruct themselves without hating themselves.
+>
+> - See [our piece on male performance](/blog/performance-masculine-virilite-violence-narratif-sexualite) and [our piece on moral panics](/blog/paniques-morales-puritanisme-censure-sexualite).
+
+> **Go deeper: abuse is not a kink**
+>
+> Confusing kink and violence is the error that feeds the panic. A kink is consented, negotiated, reversible; abuse is the absence of consent (the **FRIES** frame: freely given, reversible, informed, enthusiastic, specific). Frameworks exist (SSC, RACK) but replace neither the law nor care. Individual trauma must be **received**, not judged - and problematic situations addressed through their causes, not through shame. Refusing "kink shaming" does not mean excusing abuse: it means **distinguishing** the two, and protecting people.
+>
+> - Planned Parenthood, FRIES frame; see [our piece on kinks](/blog/kinks-consentement-justice-sexualites-libres).
+
+> **Further reading**
+>
+> - [NFW glossary: restorative justice](/glossaire#restorative-justice), [alternatives to police](/glossaire#alternatives-to-police) and [media literacy](/glossaire#media-literacy).
+> - [Nebula Forge: male performance](/blog/performance-masculine-virilite-violence-narratif-sexualite), [desacralized nudity](/blog/nudite-desacralisee-corps-menace-allaitement-plage) and [gender](/blog/genre-division-propagande-patriarcat-feminisme-solidarite).
+
 ## Explore it in the simulator
 
 The [simulator](/simulator) puts a number on what repression and incarceration cost, and what prevention, support and restorative justice would return. A society that invests in frontline services and consent education achieves better outcomes, for less money, than a society that invests in control.
