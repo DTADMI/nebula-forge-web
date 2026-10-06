@@ -32,6 +32,47 @@ This is where the platforms diverge most. The **NDP** expanded pharmacare, denta
 - **Energy**: the **LPC** subsidized home energy retrofits. The **CPC** bet on pipelines and resource development.
 - **Quebec nuance**: Quebec is NOT under the federal carbon tax (it has its own carbon market). So Poilievre's axe the tax has limited direct effect here.
 
+## Where they stand, and who votes for them
+
+Three axes structure the federal spectrum: **economy** (market vs redistribution), **nation** (Canada vs Quebec), **authority** (liberties vs order). References to check:
+
+| Party | Economy | Nation | Authority | References |
+| --- | --- | --- | --- | --- |
+| **Liberal** | centre / centre-left (tempered market, social safety net) | federalism | centre | [liberal.ca](https://liberal.ca), [Wikipedia](https://en.wikipedia.org/wiki/Liberal_Party_of_Canada) |
+| **Conservative** | right (cuts, oil, deregulation) | federalism, western wing | conservative-populist | [conservative.ca](https://www.conservative.ca), [Wikipedia](https://en.wikipedia.org/wiki/Conservative_Party_of_Canada) |
+| **NDP** | left (public services, dental, pharmacare) | federalism, open to Quebec | progressive | [ndp.ca](https://www.ndp.ca), [Wikipedia](https://en.wikipedia.org/wiki/New_Democratic_Party) |
+| **Bloc** | centre-left social-democratic | Quebec independence | progressive, conservative on identity | [blocquebecois.org](https://www.blocquebecois.org), [Wikipedia](https://en.wikipedia.org/wiki/Bloc_Qu%C3%A9b%C3%A9cois) |
+| **Green** | ecological left | federalism | progressive | [greenparty.ca](https://www.greenparty.ca), [Wikipedia](https://en.wikipedia.org/wiki/Green_Party_of_Canada) |
+
+**Proximities**: the NDP and Green compete for the ecological left; the Bloc and NDP are both social-democratic in Quebec, hence **rivals**; the Liberals and NDP cooperated (2022-2024 agreement); the Liberals and Conservatives form the classic centre alternation. The cleavages run less along "left/right" than **nation**, **region** and **age**.
+
+### Results and representation (2025)
+
+| Party | Seats (/343) | % of vote |
+| --- | --- | --- |
+| **Liberal** | 169 (minority) | 43.76% |
+| **Conservative** | 144 | 41.31% |
+| **Bloc** | 22 | 6.29% (27.7% in Quebec) |
+| **NDP** | 7 | 6.29% |
+| **Green** | 1 | 1.22% |
+
+Turnout: **69.5%**, the highest since 1993. The **NDP** collapses (7 seats for 6.3% of the vote) because of **first-past-the-post**: a party can win few seats with millions of votes. One more argument for **proportional representation**.
+
+### Who votes for them? (data, with limits)
+
+- **Age**: the **55+** voted heavily Liberal (about 52% vs 34% Conservative); the **young** voted more Conservative (about 41%). A classic **generational reversal**.
+- **Regions**: strong Liberal support in **Ontario** and the **Atlantic**; Conservative dominance in **Alberta** and **Saskatchewan**; Bloc at **27.7%** in Quebec.
+- **Education and immigration** (*The Economist* analysis): the Liberals gained in the most **educated** ridings; the Conservatives in those with more **foreign-born** people or without a degree - a cleavage that does not map onto class alone.
+- **Voter migration** (Abacus Data): **42%** of 2021 NDP voters went Liberal; **78%** of 2021 Liberal voters stayed Liberal.
+
+**Explicit limit**: the sources consulted give **no income brackets** or class composition. We say so rather than invent it; Elections Canada reports and election studies would complete the picture.
+
+### Who composes them?
+
+Public profiles, cautiously: **Mark Carney** (Liberal) is a former governor of the Bank of Canada and the Bank of England, with a **Goldman Sachs** past; **Pierre Poilievre** (Conservative) is a career politician; **Jagmeet Singh** (NDP) is a lawyer; **Yves-François Blanchet** (Bloc) is a former Quebec minister; **Elizabeth May** (Green) is an environmentalist. A profile does not determine a policy, but it informs priorities: finance for one, the party for another.
+
+**From promises to acts**: the **vote-by-vote and amendment-by-amendment** review of Parliament remains to be done; we document it as work to do, not as established fact.
+
 ## 3. Our simulator: your move
 
 We built a simulator where you enter your real situation (income, housing, children, cars, region) and each party shows the estimated impact on your annual budget and public services.

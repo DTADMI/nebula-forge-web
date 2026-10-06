@@ -32,6 +32,33 @@ It was the marker of Soraya Martinez Ferrada's campaign: fix homelessness, with 
 
 **Transition Montreal** dreamed big: metro extensions, tramways and a kilometre tax to fund it all. **Projet Montreal** proposed social transit pricing for low-income households. **Futur Montreal** promised buses every 15 minutes. **Action Montreal** wanted first to fix roads and eliminate potholes. Each party spoke to a different constituency.
 
+## The municipal spectrum, and who votes for them
+
+At the municipal level there is no "nation" axis: the spectrum reads on two axes, **urbanism** (growth/sprawl vs densification/ecology) and **management** (austerity vs services and local redistribution). References: party platforms and Wikipedia.
+
+| Party | Position | References |
+| --- | --- | --- |
+| **Projet Montreal** | centre-left, ecological, densification, active transit | [projetmontreal.org](https://projetmontreal.org) |
+| **Ensemble Montreal** | centre-right, management, business-friendly, sprawl tolerated | [ensemblemtl.org](https://ensemblemtl.org) |
+| **Transition Montreal** | left, split from Projet | [transitionmtl.org](https://transitionmtl.org) |
+| **Action Montreal** | centre, management | [actionmontreal.ca](https://actionmontreal.ca) |
+| **Futur Montreal** | centre-right | [futurmtl.ca](https://futurmtl.ca) |
+
+**Proximities**: Projet and Transition compete on the left (Transition is a split); Ensemble, Action and Futur share the centre-right; Projet and Ensemble form the alternation.
+
+### The real result (November 2, 2025)
+
+Mayor: **Ensemble Montreal (Soraya Martinez Ferrada) 43.4%**, Projet Montreal (Luc Rabouin) 35.05%, Action Montreal 10.16%, Transition Montreal 8.45%, Futur Montreal 2.12%. **Turnout: 37.07%** (down 1.25 points). Council: **Ensemble 34 seats out of 65**, Projet 25, the borough teams the rest.
+
+Strongholds by borough: Ensemble in **Pierrefonds-Roxboro** (83.98%), Projet in **Le Plateau-Mont-Royal** (58.27%), Equipe Anjou in Anjou (70.01%), Equipe LaSalle in LaSalle (66.87%), Ensemble in Saint-Leonard (44.74%). The **east/west** and **centre/periphery** divide is striking.
+
+### Who votes, and who composes them
+
+- **Low turnout (37%)**: the municipal electorate skews toward **homeowners** and older people. Caution: the sources give no crosstabs by age, income or tenure; we say so rather than invent it.
+- **Profiles**: Soraya Martinez Ferrada (Ensemble) is a former federal Liberal MP and minister; Luc Rabouin (Projet) chaired the executive committee and was mayor of the Plateau; Craig Sauve (Transition), Gilbert Thibodeau (Action) and Jean-Francois Kacou (Futur) come from municipal politics.
+
+**From promises to acts**: the vote-by-vote review of city council remains to be done; work to do, not established fact.
+
 ## 3. Our simulator: replay November 2, 2025
 
 We built a simulator where you enter your situation (income, owner or renter, cars, neighbourhood) and each 2025 municipal platform shows its estimated impact.

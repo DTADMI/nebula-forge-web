@@ -52,6 +52,47 @@ C'est là que les programmes divergent le plus. Le **NPD** élargissait l'assura
 - **Énergie** : le **PLC** subventionnait la rénovation énergétique des maisons. Le **PCC** misait sur les pipelines et l'exploitation des ressources.
 - **Nuance québécoise** : le Québec n'est PAS sous la taxe fédérale sur le carbone (il a sa propre bourse du carbone). Le « axe the tax » de Poilievre a donc un effet direct limité ici.
 
+## Où ils se situent, et qui vote pour eux
+
+Trois axes structurent l'échiquier fédéral : **économie** (marché ↔ redistribution), **nation** (Canada ↔ Québec), **autorité** (libertés ↔ ordre). Références pour vérifier :
+
+| Parti | Économie | Nation | Autorité | Références |
+| --- | --- | --- | --- | --- |
+| **PLC** | centre / centre-gauche (marché tempéré, filets sociaux) | fédéralisme | centre | [liberal.ca](https://liberal.ca), [Wikipédia](https://fr.wikipedia.org/wiki/Parti_lib%C3%A9ral_du_Canada) |
+| **PCC** | droite (coupes, pétrole, déréglementation) | fédéralisme, aile ouest | conservateur-populiste | [conservative.ca](https://www.conservative.ca), [Wikipédia](https://fr.wikipedia.org/wiki/Parti_conservateur_du_Canada) |
+| **NPD** | gauche (services publics, dentaire, pharmacare) | fédéralisme, ouverture au Québec | progressiste | [ndp.ca](https://www.ndp.ca), [Wikipédia](https://fr.wikipedia.org/wiki/Nouveau_Parti_d%C3%A9mocratique) |
+| **Bloc** | centre-gauche social-démocrate | indépendance du Québec | progressiste, conservateur sur l'identité | [blocquebecois.org](https://www.blocquebecois.org), [Wikipédia](https://fr.wikipedia.org/wiki/Bloc_qu%C3%A9b%C3%A9cois) |
+| **Vert** | gauche écologiste | fédéralisme | progressiste | [greenparty.ca](https://www.greenparty.ca), [Wikipédia](https://fr.wikipedia.org/wiki/Parti_vert_du_Canada) |
+
+**Proximités** : NPD et Vert se disputent la gauche écologiste ; Bloc et NPD sont tous deux social-démocrates au Québec, donc **concurrents** ; PLC et NPD ont coopéré (entente de 2022-2024) ; PLC et PCC forment l'alternance classique du centre. Les clivages passent moins par « gauche/droite » que par **nation**, **région** et **âge**.
+
+### Résultats et représentation (2025)
+
+| Parti | Sièges (/343) | % des voix |
+| --- | --- | --- |
+| **PLC** | 169 (minoritaire) | 43,76 % |
+| **PCC** | 144 | 41,31 % |
+| **Bloc** | 22 | 6,29 % (27,7 % au Québec) |
+| **NPD** | 7 | 6,29 % |
+| **Vert** | 1 | 1,22 % |
+
+Participation : **69,5 %**, la plus élevée depuis 1993. Le **NPD** s'effondre (7 sièges pour 6,3 % des voix) à cause du mode de scrutin **majoritaire à un tour** : un parti peut obtenir peu de sièges avec des millions de votes. Argument de plus pour la **représentation proportionnelle**.
+
+### Qui vote pour eux ? (données, avec limites)
+
+- **Âge** : les **55 ans et plus** ont massivement voté libéral (environ 52 % contre 34 % conservateur) ; les **jeunes** ont davantage voté conservateur (environ 41 %). Un **renversement générationnel** classique.
+- **Régions** : PLC fort en **Ontario** et dans l'**Atlantique** ; PCC dominant en **Alberta** et **Saskatchewan** ; Bloc à **27,7 %** au Québec.
+- **Diplôme et immigration** (analyse *The Economist*) : le PLC a gagné dans les circonscriptions les plus **diplômées** ; le PCC dans celles comptant plus de personnes **nées à l'étranger** ou sans diplôme - un clivage qui ne recoupe pas la seule classe.
+- **Transferts de voix** (Abacus Data) : **42 %** des électeurs NPD de 2021 sont allés au PLC ; **78 %** des électeurs libéraux de 2021 sont restés libéraux.
+
+**Limite explicite** : les sources consultées ne donnent **pas de tranches de revenu** ni de composition de classe. Nous l'écrivons plutôt que de l'inventer ; les rapports d'Élections Canada et les études électorales permettraient de compléter.
+
+### Qui les compose ?
+
+Profils publics, avec prudence : **Mark Carney** (PLC) est un ancien gouverneur de la Banque du Canada et de la Banque d'Angleterre, passé par **Goldman Sachs** ; **Pierre Poilievre** (PCC) est un politique de carrière ; **Jagmeet Singh** (NPD) est avocat ; **Yves-François Blanchet** (Bloc) est un ancien ministre québécois ; **Elizabeth May** (Vert) est environnementaliste. Un profil ne détermine pas une politique, mais il informe les priorités : la finance pour l'un, le parti pour l'autre.
+
+**Des promesses aux actes** : le dépouillement **vote par vote et amendement par amendement** du Parlement reste à faire ; nous le documentons comme chantier, pas comme fait établi.
+
 ## 3. Notre simulateur : à vous de jouer
 
 Nous avons construit un simulateur où vous entrez votre situation réelle (revenu, logement, enfants, voitures, région) et où chaque parti affiche l'impact estimé sur votre budget annuel et vos services publics.

@@ -12,7 +12,7 @@
 
 | Statut | Nb | Lot |
 | --- | --- | --- |
-| à travailler | 6 | 1 |
+| à travailler | 7 | 1 |
 | partiel | 32 | 2 |
 | complet | 58 | 3 |
 | exempt (sujet grave) | 9 | - |
@@ -36,6 +36,7 @@
 | 1 | `finance-dette-monnaie-systeme-financier` | analytique | a travailler | ✔ |
 | 1 | `handicap-validisme-capitalisme` | chaleureux | a travailler | ✔ |
 | 1 | `justice-reparatrice-prisons-alternatives-couts-prevention` | analytique | a travailler | ✔ |
+| 1 | `trickle-down-ruissellement-echec` | analytique | a travailler | ✔ |
 | 2 | `adultisme-enfantisme-oppression-enfants-droits` | analytique | partiel | ✔ |
 | 2 | `aimer-les-mechants-cynisme-redemption` | refutatif | partiel | ✔ |
 | 2 | `avant-capitalisme-archeologie-du-possible-economie-morale` | narratif | partiel | ✔ |

@@ -53,6 +53,33 @@ C'est le marqueur de la campagne de Soraya Martinez Ferrada : « régler l'itin�
 
 **Transition Montréal** rêvait grand : prolongements de métro, tramways et une taxe kilométrique pour financer le tout. **Projet Montréal** proposait une tarification sociale du transport collectif pour les ménages à faible revenu. **Futur Montréal** promettait des autobus toutes les 15 minutes. **Action Montréal** voulait d'abord réparer les routes et éliminer les nids-de-poule. Chaque parti parlait à une clientèle différente.
 
+## L'échiquier municipal, et qui vote pour eux
+
+Au municipal, pas d'axe « nation » : l'échiquier se lit sur deux axes, **urbanisme** (croissance/étalement ↔ densification/écologie) et **gestion** (austérité ↔ services et redistribution locale). Références : programmes des partis et Wikipédia.
+
+| Parti | Position | Références |
+| --- | --- | --- |
+| **Projet Montréal** | centre-gauche, écologiste, densification, transport actif | [projetmontreal.org](https://projetmontreal.org) |
+| **Ensemble Montréal** | centre-droit, gestion, proximité affaires, étalement toléré | [ensemblemtl.org](https://ensemblemtl.org) |
+| **Transition Montréal** | gauche, scission de Projet | [transitionmtl.org](https://transitionmtl.org) |
+| **Action Montréal** | centre, gestion | [actionmontreal.ca](https://actionmontreal.ca) |
+| **Futur Montréal** | centre-droit | [futurmtl.ca](https://futurmtl.ca) |
+
+**Proximités** : Projet et Transition se disputent la gauche (Transition est née d'une scission) ; Ensemble, Action et Futur se partagent le centre-droit ; Projet et Ensemble forment l'alternance.
+
+### Le résultat réel (2 novembre 2025)
+
+Mairie : **Ensemble Montréal (Soraya Martinez Ferrada) 43,4 %**, Projet Montréal (Luc Rabouin) 35,05 %, Action Montréal 10,16 %, Transition Montréal 8,45 %, Futur Montréal 2,12 %. **Participation : 37,07 %** (en baisse de 1,25 point). Conseil : **Ensemble 34 sièges sur 65**, Projet 25, les équipes d'arrondissement le reste.
+
+Forts par arrondissement : Ensemble à **Pierrefonds-Roxboro** (83,98 %), Projet au **Plateau-Mont-Royal** (58,27 %), Équipe Anjou à Anjou (70,01 %), Équipe LaSalle à LaSalle (66,87 %), Ensemble à Saint-Léonard (44,74 %). Le clivage **est/ouest** et **centre/périphérie** est frappant.
+
+### Qui vote, et qui compose
+
+- **Participation faible (37 %)** : l'électorat municipal penche vers les **propriétaires** et les personnes âgées. Prudence : les sources ne donnent pas de crosstabs par âge, revenu ou statut d'occupation ; on l'écrit au lieu de l'inventer.
+- **Profils** : Soraya Martinez Ferrada (Ensemble) est une ancienne députée et ministre **fédérale** libérale ; Luc Rabouin (Projet) a présidé le comité exécutif et fut maire du Plateau ; Craig Sauvé (Transition), Gilbert Thibodeau (Action) et Jean-François Kacou (Futur) viennent de la politique municipale.
+
+**Des promesses aux actes** : le dépouillement des votes du conseil municipal reste à faire ; chantier, pas fait établi.
+
 ## 3. Notre simulateur : rejouez le 2 novembre 2025
 
 Nous avons construit un simulateur où vous entrez votre situation (revenu, propriétaire ou locataire, voitures, quartier) et où chaque programme municipal de 2025 affiche son impact estimé.
