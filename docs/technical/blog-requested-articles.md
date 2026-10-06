@@ -1,0 +1,46 @@
+# Articles demandés et comparatifs politiques (RAF blog)
+
+**Propriétaire** : Nebula Forge Web · **Dernière mise à jour** : 2026-10-06
+
+## Statut des comparatifs par niveau électoral
+
+Les articles par niveau existent déjà, mais ils sont **courts** et ne couvrent pas
+tout ce qui est demandé.
+
+| Niveau | Note existante | Comble-t-elle la demande ? |
+| --- | --- | --- |
+| Fédéral 2025 | `elections-federales-2025-programmes-partis-impacts` | Partiel : promesses + impacts + simulateur ; **manque** spectre référencé, électorats, richesse des membres, proximité entre partis, % de représentativité, votes/amendements |
+| Provincial 2026 | `elections-provinciales-2026-programmes-partis-impacts` | Partiel : cinq partis, comparaison point par point, limites de QS ; **mêmes manques** |
+| Municipal Montréal 2025 | `elections-municipales-montreal-2025-programmes` + `-scrutin` | Partiel : logement, itinérance, taxes, transport, simulateur ; **mêmes manques** |
+| Municipal Montréal 2021 | `elections-municipales-montreal-2021-programmes` | Partiel |
+| Québec 2026 climat/Premières Nations | `elections-quebec-2026-climat-premieres-nations` | Thématique, pas comparatif complet |
+
+### Enrichissement à faire (par niveau)
+
+Pour chaque note de niveau : spectre politique **référencé** (liens), scores et
+**pourcentage de représentativité actuel**, promesses vs **actions concrètes**
+(votes, amendements), impacts sur le bien-être, le pouvoir d'achat, l'accès,
+l'écologie, les transports, les loyers et les communs, **connexions et proximité
+entre partis**, et une **étude sourcée des électorats** (classe sociale, âge et
+autres facteurs), puis la démonstration que **la gauche bien implémentée profite
+au plus grand monde**. Connexion aux simulateurs.
+
+## Nouveaux articles demandés
+
+| # | Sujet | Slug proposé | Statut |
+| --- | --- | --- | --- |
+| 1 | Pensée essentialisante / xénophobe, et le miroir des IA hostiles | `pensee-essentialisante-xenophobie-ia` | à écrire |
+| 2 | Non-existence biologique du concept de race, soft-power et découverte de sa « couleur » | `non-existence-biologique-races-humaines` | à écrire |
+| 3 | La minorité bruyante en ligne façonne le monde (et les IA) | `minorite-bruyante-en-ligne-ia` | à écrire |
+| 4 | Réhabiliter le « je ne sais pas encore » et le puzzle du savoir | `rehabiliter-ne-pas-savoir` | à écrire |
+| 5 | L'absurdité du PIB | `absurdite-pib-bien-etre` | à écrire |
+| 6 | Biais de fixation, de statu quo, d'ancrage et coûts irrécupérables | `biais-fixation-statu-quo-couts-irrecuperables` | en cours |
+| 7 | Comparatif « et si QS avait gagné ? » | ajout à `pq-au-pouvoir-consequences-probables-quebec` | fait |
+
+## Méthode et limites
+
+- Sources externes vérifiées (`price-and-market-claims`, NF-RIGOR-002).
+- Les pourcentages d'électorats et les profils de membres ne sont publiés que si
+  une source fiable les fournit ; sinon, on l'écrit explicitement.
+- Les articles politiques distinguent **promesse**, **action** et **impact**, et
+  signalent l'incertitude.

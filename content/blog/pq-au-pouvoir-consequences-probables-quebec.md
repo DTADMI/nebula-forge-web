@@ -113,6 +113,25 @@ Faire de l'**efficacité énergétique** la « prochaine Baie-James » est écon
 
 Le PQ promet un **référendum dans un premier mandat**, mais **pas avant le 20 janvier 2029**. Les sondages cités sont défavorables : 29 % voteraient oui, 14 % croient qu'un oui l'emporterait, et la souveraineté arrive **10e** dans les préoccupations. Un référendum crée de l'**incertitude économique**, tend les relations avec Ottawa sur **tous** les dossiers (transferts, immigration, logement) et peut **absorber l'agenda** au détriment du coût de la vie. Prédiction : un projet de loi ou un cadre référendaire, un débat intense, une probable **tension avec les autres partis** qui conditionnera l'appui parlementaire.
 
+## Et si Québec solidaire avait gagné ?
+
+QS a fait **9 sièges** (préliminaire) : loin du pouvoir. Mais la question « et si ? » n'est pas un exercice futile : elle dit **ce qui était possible**, et donc ce qui reste **défendable**. Sur les secteurs qui nous importent, le programme solidaire allait plus loin - et surtout au bon endroit.
+
+| Secteur | PQ (gagnant) | QS (ce qu'on aurait pu avoir) | En quoi c'était mieux |
+| --- | --- | --- | --- |
+| **Logement** | Aide à l'achat (remise TVQ, crédit), allègement réglementaire | **50 000 logements sociaux en un mandat**, le social au cœur du plan | On traite la **cause** (pénurie de logement social) et non le **symptôme** (soutenir la demande). Une offre sociale abaisse la pression sur **tous** les loyers, locataires compris |
+| **Itinérance** | 1 G$/4 ans, cible -50 % d'ici 2030 | **1,5 G$**, construction arrimée aux besoins des personnes | Plus de moyens et une logique **housing first** : on ne réduit pas l'itinérance sans loger les gens |
+| **Immigration** | Moratoire, temporaires ramenés à 250 000-300 000, permanent ~35 000, français exigeant | **70 000 permanents**, approche plus humaine et régionalisée | On évite de **précariser** les personnes déjà là, on soutient la **main-d'œuvre** et les **droits**, et on régionalise au lieu de couper |
+| **Transports** | Passe mobilité 95 $, plus d'investissements | **Redonner aux villes les moyens de leurs ambitions** | QS structure le **financement** ; le PQ risque l'effet ciseau en baissant la taxe sur l'essence qui finance le transport |
+| **Climat** | Efficacité, -42,5 % de GES en 2034, mais baisse de la taxe sur l'essence | Ambition climatique sans contradiction sur le carburant | Une politique climatique **cohérente** coûte moins cher à long terme que l'adaptation |
+| **Fiscalité** | Baisse d'impôt des entreprises (11,5 %→9,5 %), coupes de 2,5 % en santé | Redistribution, financement des **communs** | Moins de recettes pour les services publics, c'est **moins de pouvoir d'achat** collectif (santé, écoles, transport) |
+| **Vivre ensemble** | Loi 101 aux cégeps, loi 21 « bonifiée », fin du financement des écoles religieuses | Pas de mesures identitaires **coercitives** | Moins de **polarisation**, meilleur accueil réel, et une langue renforcée par les moyens plutôt que par la contrainte |
+| **Santé** | Abolition de Santé Québec, coupes, ratio gestionnaires | Renforcer et investir | Un choc de structure dans un réseau fragile **dégrade** l'accès avant de l'améliorer |
+
+Rien de tout cela ne fait de QS un parti parfait - ses finances, sa gouvernance interne et certaines de ses positions méritent le débat. Mais sur le **mieux-vivre**, le logement, l'itinérance, l'immigration et le climat, le programme solidaire était **plus robuste** parce qu'il s'attaquait aux causes. Et c'est là le point politique central de cette série : **une gauche bien implémentée profite au plus grand monde**, pas seulement à ses électeurs.
+
+Pourquoi ? Parce que les communs sont **collectifs** : 50 000 logements sociaux font baisser la pression sur **chaque** loyer ; un transport collectif financé réduit la facture de **tous** les ménages ; des services publics solides (santé, garderie, école) rendent du **pouvoir d'achat** à tout le monde ; une immigration organisée maintient la main-d'œuvre qui paie les pensions et les services ; une politique climatique cohérente évite des coûts futurs à toute la population. La redistribution n'est pas un jeu à somme nulle entre pauvres et riches : elle produit des biens dont **tout le monde** se sert. (Voir [notre note sur les programmes et leurs impacts](/blog/elections-provinciales-2026-programmes-partis-impacts).)
+
 ## Ce qu'on ne peut pas savoir
 
 - **Le résultat final** et la composition exacte de l'Assemblée.

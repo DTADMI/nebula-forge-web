@@ -13,7 +13,7 @@
 | Statut | Nb | Lot |
 | --- | --- | --- |
 | à travailler | 6 | 1 |
-| partiel | 29 | 2 |
+| partiel | 30 | 2 |
 | complet | 57 | 3 |
 | exempt (sujet grave) | 9 | - |
 
@@ -39,6 +39,7 @@
 | 2 | `adultisme-enfantisme-oppression-enfants-droits` | analytique | partiel | ✔ |
 | 2 | `aimer-les-mechants-cynisme-redemption` | refutatif | partiel | ✔ |
 | 2 | `avant-capitalisme-archeologie-du-possible-economie-morale` | narratif | partiel | ✔ |
+| 2 | `biais-fixation-statu-quo-couts-irrecuperables` | analytique | partiel | ✔ |
 | 2 | `classe-ouvriere-precariat-analyse` | analytique | partiel | ✔ |
 | 2 | `colonialisme-vert-mythe-eden-africain` | refutatif | partiel | ✔ |
 | 2 | `cynisme-intelligence-pose-dialogue` | refutatif | partiel | ✔ |

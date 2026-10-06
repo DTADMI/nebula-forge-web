@@ -92,6 +92,25 @@ Making **energy efficiency** the "next James Bay" is economically sound (a kilow
 
 The PQ promises a **referendum in a first mandate**, but **not before January 20, 2029**. The polls cited are unfavorable: 29% would vote yes, 14% believe a yes would win, and sovereignty ranks **10th** among concerns. A referendum creates **economic uncertainty**, strains relations with Ottawa on **every** file (transfers, immigration, housing) and can **absorb the agenda** at the expense of the cost of living. Prediction: a bill or a referendum framework, an intense debate, a likely **clash with the other parties** that will condition parliamentary support.
 
+## What if Québec solidaire had won?
+
+QS took **9 seats** (preliminary): far from power. But the question "what if?" is no idle exercise: it states **what was possible**, and therefore what remains **defensible**. On the sectors that matter to us, the solidarity platform went further - and, above all, to the right place.
+
+| Sector | PQ (winner) | QS (what could have been) | Why it was better |
+| --- | --- | --- | --- |
+| **Housing** | Buyer help (QST rebate, credit), regulatory relief | **50,000 social housing units in one mandate**, the social core of the plan | It addresses the **cause** (a shortage of social housing) rather than the **symptom** (supporting demand). Social supply lowers pressure on **all** rents, renters included |
+| **Homelessness** | $1B/4 years, -50% by 2030 target | **$1.5B**, construction matched to people's needs | More resources and a **housing first** logic: you do not cut homelessness without housing people |
+| **Immigration** | Moratorium, temporary residents cut to 250,000-300,000, permanent ~35,000, higher French | **70,000 permanent**, more humane and regionalized | It avoids making people already here **precarious**, supports **labor** and **rights**, and regionalizes instead of cutting |
+| **Transit** | $95 Passe mobilité, more investment | **Give cities back the means for their ambitions** | QS structures the **funding**; the PQ risks a scissors effect by cutting the gas tax that funds transit |
+| **Climate** | Efficiency, -42.5% GHG by 2034, but a gas tax cut | Climate ambition with no fuel contradiction | A **coherent** climate policy costs less in the long run than adaptation |
+| **Taxation** | Corporate tax cut (11.5% to 9.5%), 2.5% health cuts | Redistribution, funding the **commons** | Less revenue for public services means **less collective purchasing power** (health, schools, transit) |
+| **Living together** | Bill 101 at CEGEPs, "enhanced" Bill 21, end to religious school funding | No **coercive** identity measures | Less **polarization**, real inclusion, and a language strengthened by means rather than coercion |
+| **Health** | Abolish Santé Québec, cuts, manager ratio | Strengthen and invest | A structural shock in a fragile system **degrades** access before improving it |
+
+None of this makes QS a perfect party - its finances, internal governance and some positions deserve debate. But on **living standards**, housing, homelessness, immigration and climate, the solidarity platform was **more robust** because it tackled causes. And that is the central political point of this series: **a well-implemented left benefits the greatest number**, not only its own voters.
+
+Why? Because the commons are **collective**: 50,000 social housing units lower pressure on **every** rent; funded transit cuts the bill for **all** households; solid public services (health, daycare, school) return **purchasing power** to everyone; organized immigration maintains the workforce that pays pensions and services; a coherent climate policy avoids future costs for the whole population. Redistribution is not a zero-sum game between poor and rich: it produces goods that **everyone** uses. (See [our piece on platforms and their impacts](/blog/elections-provinciales-2026-programmes-partis-impacts).)
+
 ## What cannot be known
 
 - **The final result** and the exact composition of the Assembly.
