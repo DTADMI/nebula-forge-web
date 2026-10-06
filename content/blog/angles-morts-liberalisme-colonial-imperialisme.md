@@ -92,6 +92,23 @@ Notre position tient en quelques exigences claires.
 4. **Refuser les guerres « humanitaires ».** Aucune intervention sans mandat clair, sans contrôle des peuples concernés, sans but politique défini et vérifiable. On ne sauve pas un peuple en le privant de ses décisions.
 5. **Reconnaître les souverainetés autochtones** comme des souverainetés, pas comme des « parties prenantes » dans un processus qu'elles ne contrôlent pas.
 
+> **Approfondir : la colonialité du pouvoir, après les indépendances**
+>
+> Le concept est forgé par le sociologue péruvien **Aníbal Quijano** (2000) : la **colonialité** n'est pas le colonialisme (qui a pris fin formellement), c'est la **structure de hiérarchie raciale et économique** qui lui a survécu. Elle continue de classer les savoirs, les langues, les peuples et le travail : la « modernité » des uns suppose la mise à l'écart des autres. Walter Mignolo et Enrique Dussel ont prolongé : le droit, l'économie et même l'université restent organisés autour d'un centre qui se pense universel. Conséquence pour nous : un pays peut être **indépendant** et rester **subordonnné** - exporter des matières premières, importer des normes, dépendre d'un marché. Décoloniser n'est pas changer de drapeau : c'est changer la **structure** de propriété et de savoir.
+>
+> - Aníbal Quijano, *Colonialidad del poder, eurocentrismo y América Latina*, 2000 ; Walter Mignolo, *The Darker Side of Western Modernity*, 2011 ; Enrique Dussel, *Philosophy of Liberation*, 1985.
+
+> **Approfondir : l'impérialisme humanitaire**
+>
+> Les critiques de gauche de l'interventionnisme (Jean Bricmont, *Impérialisme humanitaire*, 2006 ; Noam Chomsky, *The New Military Humanism*, 1999) ont montré une mécanique : une **cause morale** (protéger des civils, faire tomber un dictateur, défendre les femmes) légitime une opération qui sert aussi des **intérêts matériels** (bases, ressources, marchés). Le cas libyen de 2011 est le plus cité : une résolution de l'ONU sur la protection des civils a abouti à la destruction d'un État et à un chaos durable. Attention : la critique **ne nie pas** les crimes des régimes visés ; elle refuse que le **langage humanitaire** serve de couverture. Le critère décolonial : qui décide, qui paie, qui profite ? Ce n'est pas la sincérité de l'intention qu'il faut juger, c'est la **structure** de l'intervention.
+>
+> - Jean Bricmont, *Impérialisme humanitaire*, 2006 ; Noam Chomsky, *The New Military Humanism*, 1999.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : propriété publique](/glossaire#public-ownership), [communs](/glossaire#commons) et [personne n'est illégal](/glossaire#nobody-is-illegal).
+> - [Nebula Forge : la race n'existe pas](/blog/race-non-existence-biologique-construction-sociale), [la pensée essentialisante](/blog/pensee-essentialisante-xenophobie-ia) et [l'impérialisme et le pillage](/blog/imperialisme-guerre-pillage-domination).
+
 ## Explorez dans le simulateur
 
 Les rapports de force ne sont pas une fatalité : ils se mesurent, ils se déplacent. Notre simulateur fédéral permet de tester des politiques de redistribution, de fiscalité et de transferts, et de voir qui gagne et qui perd selon les choix collectifs.

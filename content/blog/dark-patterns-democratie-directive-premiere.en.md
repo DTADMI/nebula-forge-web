@@ -217,6 +217,17 @@ Our design rules (documented in QuestHunt's HCI guidelines) are the operational 
 
 ---
 
+> **Go deeper: does regulation catch up? DSA, GDPR, FTC**
+>
+> The texts exist. The **GDPR** (2018) frames consent; the European **Digital Services Act** (2022) **explicitly bans** deceptive interfaces for very large platforms; the US **FTC** published the 2022 report *Bringing Dark Patterns to Light*. But the gap between text and effect remains wide: fines are often a **fraction of revenue**, enforcement is slow, and platforms **continuously test** new patterns the law has not yet named. Lesson: regulation is necessary but **insufficient alone** - it also needs **public and cooperative platforms**, a commons-oriented design, and collective vigilance. The real bulwark is not the rule that gets circumvented, it is the **business model** that no longer needs to deceive.
+>
+> - Regulation (EU) 2022/2065 (DSA), Article 25; GDPR (EU) 2016/679; FTC, *Bringing Dark Patterns to Light*, 2022; Norwegian Consumer Council, *Dark Patterns and the DSA*, 2022.
+
+> **Further reading**
+>
+> - [NFW glossary: ethical AI](/glossaire#ethical-ai), [data commons](/glossaire#data-commons) and [media concentration](/glossaire#media-concentration).
+> - [Nebula Forge: pro-social, anti-extraction design](/blog/design-pro-social-anti-extraction-retention), [the snake-oil sellers](/blog/business-bien-etre-developpement-personnel-gourous) and [why we vote against our interests](/blog/pourquoi-voter-contre-ses-interets).
+
 ## Simulator Connections
 
 Our Economic Redistribution Simulator lets you model these transformations:

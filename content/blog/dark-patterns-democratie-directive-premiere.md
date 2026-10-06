@@ -239,6 +239,17 @@ Nos règles de design (documentées dans les Règles IHM de QuestHunt - `ihm-eva
 
 ---
 
+> **Approfondir : la régulation rattrape-t-elle ? DSA, RGPD, FTC**
+>
+> Les textes existent. Le **RGPD** (2018) encadre le consentement ; le **Digital Services Act** européen (2022) **interdit explicitement** les interfaces trompeuses aux très grandes plateformes ; la **FTC** états-unienne a publié en 2022 le rapport *Bringing Dark Patterns to Light*. Mais l'écart entre le texte et l'effet reste grand : les amendes sont souvent une **fraction du chiffre d'affaires**, l'application est lente, et les plateformes **testent en continu** de nouveaux motifs que le droit n'a pas encore nommés. Leçon : la régulation est nécessaire mais **insuffisante seule** - il faut aussi des **plateformes publiques** et coopératives, un design du bien commun, et la vigilance collective. Le vrai rempart n'est pas la règle que l'on contourne, c'est le **modèle d'affaires** qui n'a plus besoin de tromper.
+>
+> - Règlement (UE) 2022/2065 (DSA), article 25 ; RGPD (UE) 2016/679 ; FTC, *Bringing Dark Patterns to Light*, 2022 ; Norwegian Consumer Council, *Dark Patterns and the DSA*, 2022.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : IA éthique](/glossaire#ethical-ai), [communs de données](/glossaire#data-commons) et [concentration des médias](/glossaire#media-concentration).
+> - [Nebula Forge : le design pro-social anti-extraction](/blog/design-pro-social-anti-extraction-retention), [les vendeurs d'huile de serpent](/blog/business-bien-etre-developpement-personnel-gourous) et [pourquoi on vote contre ses intérêts](/blog/pourquoi-voter-contre-ses-interets).
+
 ## Connexions au simulateur
 
 Le simulateur de redistribution économique de Nebula Forge Web vous permet de modéliser ces transformations :

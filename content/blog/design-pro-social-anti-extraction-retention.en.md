@@ -79,6 +79,17 @@ Algorithmic personalization exists to maximize dwell time, not to help. YouTube 
 
 ---
 
+> **Go deeper: retention mechanics, from Fogg to Eyal**
+>
+> Extractive design has a genealogy. **B. J. Fogg** (Stanford, *Persuasive Technology*, 2003) set out the behavioural model "trigger - motivation - ability"; **Nir Eyal** (*Hooked*, 2014) turned it into a commercial loop: trigger, action, **variable reward**, investment. The central piece is the **variable reward** - inherited from Skinner's work and the slot-machine principle described by **Natasha Dow Schüll** (*Addiction by Design*, 2012): it is the **uncertainty** of the reward, not its size, that hooks. **Adam Alter** (*Irresistible*, 2017) showed how the same mechanism spread across the economy. Pro-social design does exactly the opposite: **finite** goals, cooperation over competition, no slot-machine reinforcement. Naming the mechanic is already dismantling it.
+>
+> - B. J. Fogg, *Persuasive Technology*, 2003; Nir Eyal, *Hooked*, 2014; Natasha Dow Schüll, *Addiction by Design*, 2012; Adam Alter, *Irresistible*, 2017.
+
+> **Further reading**
+>
+> - [NFW glossary: ethical AI](/glossaire#ethical-ai), [data commons](/glossaire#data-commons) and [media literacy](/glossaire#media-literacy).
+> - [Nebula Forge: dark patterns and the First Directive](/blog/dark-patterns-democratie-directive-premiere), [the online loud minority](/blog/minorite-bruyante-en-ligne-ia) and [the wellness business](/blog/business-bien-etre-developpement-personnel-gourous).
+
 ## Simulator Connections
 
 The CSGU (lifetime wage) is key: if every citizen has a lifetime wage, games and apps don't need to be monetizable. Public game studios funded like theaters. Designers employed by the State to create joyful experiences - not retention machines. The IRP taxes extractive capital to fund non-extractive digital creation.

@@ -68,6 +68,23 @@ Our position comes down to a few clear demands.
 4. **Refuse "humanitarian" wars.** No intervention without a clear mandate, without the control of the peoples concerned, without a defined and verifiable political goal. You do not save a people by taking away their decisions.
 5. **Recognize Indigenous sovereignties** as sovereignties, not as "stakeholders" in a process they do not control.
 
+> **Go deeper: the coloniality of power, after independence**
+>
+> The concept was forged by Peruvian sociologist **Aníbal Quijano** (2000): **coloniality** is not colonialism (which formally ended), it is the **structure of racial and economic hierarchy** that outlived it. It still ranks knowledges, languages, peoples and labour: the "modernity" of some presupposes the sidelining of others. Walter Mignolo and Enrique Dussel extended it: law, economics and even the university remain organized around a centre that thinks itself universal. The consequence for us: a country can be **independent** and remain **subordinated** - exporting raw materials, importing norms, depending on a market. To decolonize is not to change the flag: it is to change the **structure** of property and knowledge.
+>
+> - Aníbal Quijano, *Colonialidad del poder, eurocentrismo y América Latina*, 2000; Walter Mignolo, *The Darker Side of Western Modernity*, 2011; Enrique Dussel, *Philosophy of Liberation*, 1985.
+
+> **Go deeper: humanitarian imperialism**
+>
+> Left critiques of interventionism (Jean Bricmont, *Humanitarian Imperialism*, 2006; Noam Chomsky, *The New Military Humanism*, 1999) exposed a mechanism: a **moral cause** (protecting civilians, toppling a dictator, defending women) legitimizes an operation that also serves **material interests** (bases, resources, markets). The Libyan case of 2011 is the most cited: a UN resolution on protecting civilians led to the destruction of a state and lasting chaos. Caution: the critique **does not deny** the crimes of the targeted regimes; it refuses to let **humanitarian language** serve as cover. The decolonial criterion: who decides, who pays, who profits? It is not the sincerity of intent that must be judged, it is the **structure** of the intervention.
+>
+> - Jean Bricmont, *Humanitarian Imperialism*, 2006; Noam Chomsky, *The New Military Humanism*, 1999.
+
+> **Further reading**
+>
+> - [NFW glossary: public ownership](/glossaire#public-ownership), [commons](/glossaire#commons) and [nobody is illegal](/glossaire#nobody-is-illegal).
+> - [Nebula Forge: race does not exist](/blog/race-non-existence-biologique-construction-sociale), [essentialist thinking](/blog/pensee-essentialisante-xenophobie-ia) and [imperialism and plunder](/blog/imperialisme-guerre-pillage-domination).
+
 ## Explore in the simulator
 
 The balance of power is not fate: it can be measured, it can be shifted. Our federal simulator lets you test redistribution, tax and transfer policies, and see who wins and who loses depending on collective choices.

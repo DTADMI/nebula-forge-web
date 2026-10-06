@@ -116,6 +116,17 @@ Niantic (Pokemon GO) a démontré que les joueurs participent à des actions civ
 
 ---
 
+> **Approfondir : les mécaniques de rétention, de Fogg à Eyal**
+>
+> Le design extractif a une généalogie. **B. J. Fogg** (Stanford, *Persuasive Technology*, 2003) a posé le modèle comportemental « déclencheur - motivation - capacité » ; **Nir Eyal** (*Hooked*, 2014) en a fait une boucle commerciale : déclencheur, action, **récompense variable**, investissement. La pièce centrale est la **récompense variable** - héritée des travaux de Skinner et du principe des machines à sous décrit par **Natasha Dow Schüll** (*Addiction by Design*, 2012) : c'est l'**incertitude** de la récompense, pas sa taille, qui accroche. **Adam Alter** (*Irresistible*, 2017) a montré comment le même mécanisme s'est diffusé à toute l'économie. Le design pro-social fait exactement l'inverse : objectifs **finis**, coopération plutôt que compétition, aucun renforcement de type machine à sous. Nommer la mécanique, c'est déjà la démonter.
+>
+> - B. J. Fogg, *Persuasive Technology*, 2003 ; Nir Eyal, *Hooked*, 2014 ; Natasha Dow Schüll, *Addiction by Design*, 2012 ; Adam Alter, *Irresistible*, 2017.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : IA éthique](/glossaire#ethical-ai), [communs de données](/glossaire#data-commons) et [littératie médiatique](/glossaire#media-literacy).
+> - [Nebula Forge : les dark patterns et la Directive Première](/blog/dark-patterns-democratie-directive-premiere), [la minorité bruyante en ligne](/blog/minorite-bruyante-en-ligne-ia) et [le business du bien-être](/blog/business-bien-etre-developpement-personnel-gourous).
+
 ## Connexions au simulateur
 
 Le module CSGU (salaire à vie) est la clé : si chaque citoyen a un salaire à vie, les jeux et applis n'ont plus besoin d'être monétisables. Des studios de jeu publics financés comme des théâtres. Des designers et artistes employés par l'État pour créer des expériences joyeuses - pas des machines à rétention. L'IRP taxe le capital extractif pour financer la création numérique non-extractive.

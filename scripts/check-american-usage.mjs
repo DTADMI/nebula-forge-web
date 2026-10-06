@@ -16,7 +16,17 @@ import fs from "node:fs";
 import path from "node:path";
 
 const BLOG_DIR = path.join("content", "blog");
-const ALLOWED_STARTS = ["amérique", "amérind", "interaméric", "mésoaméric", "mesoaméric"];
+const ALLOWED_STARTS = [
+  "amérique",
+  // Spanish/Portuguese spelling of the continent (América Latina, América del
+  // Sur): continental usage, never the United States alone. Cited verbatim in
+  // source titles such as Quijano, "Colonialidad del poder... y América Latina".
+  "américa",
+  "amérind",
+  "interaméric",
+  "mésoaméric",
+  "mesoaméric",
+];
 const ALLOWED_PREFIXES = ["latino-", "latino", "nord-", "nord", "méso-", "méso", "meso-", "meso", "pan-", "pan", "inter", "afro-états"];
 
 const files = fs
