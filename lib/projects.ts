@@ -43,7 +43,7 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
       "Campaigns & Events",
     ],
     technologies: ["Next.js 16", "Supabase", "Prisma", "PostGIS", "WebGPU", "Tailwind CSS 4"],
-    links: [{ label: "Play QuestHunt", url: "https://questhunt.com" }],
+    links: [{ label: "Play QuestHunt", url: "https://questhunt.app" }],
     featureFlagId: "project_questhunt",
     isActive: true,
     sortOrder: 1,

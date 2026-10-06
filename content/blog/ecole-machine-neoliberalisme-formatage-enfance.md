@@ -139,7 +139,7 @@ L'école n'est pas neutre. C'est le lieu où une société décide ce qu'elle ve
 
 Le module « éducation » et la réduction du temps de travail, dans notre simulateur, modélisent une société qui libère l'enfance de la logique du marché. Activez-les et observez.
 
-👉 **[Accéder au simulateur](/simulateur)** (mode expert)
+👉 **[Accéder au simulateur](/simulator)** (mode expert)
 
 > On ne prépare pas les enfants au monde. On leur apprend à le changer.
 

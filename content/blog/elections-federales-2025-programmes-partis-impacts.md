@@ -56,7 +56,7 @@ C'est là que les programmes divergent le plus. Le **NPD** élargissait l'assura
 
 Nous avons construit un simulateur où vous entrez votre situation réelle (revenu, logement, enfants, voitures, région) et où chaque parti affiche l'impact estimé sur votre budget annuel et vos services publics.
 
-👉 **[Essayer le simulateur électoral fédéral](/simulateur-fédéral)**
+👉 **[Essayer le simulateur électoral fédéral](/simulateur-federal)**
 
 🧠 Chaque concept clé (contrôle des loyers, logement social, alternatives à la police, transport collectif, etc.) est défini - signification, histoire, mythes débunkés et exemples de solutions socialistes - dans notre [glossaire](/glossaire).
 

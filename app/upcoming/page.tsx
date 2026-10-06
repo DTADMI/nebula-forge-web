@@ -43,7 +43,12 @@ export default function UpcomingPage() {
   const { check } = useFeatureFlags();
   const { t } = useTranslation();
 
-  const projects = getDefaultProjects().filter((project) => check(project.featureFlagId));
+  // Cette page liste les projets *a venir*. Un produit deja en ligne
+  // (status "alpha-live", comme QuestHunt) n'a rien a y faire : il est
+  // presente sur l'accueil avec un lien direct vers l'application live.
+  const projects = getDefaultProjects()
+    .filter((project) => project.status !== "alpha-live")
+    .filter((project) => check(project.featureFlagId));
 
   return (
     <div className="container mx-auto max-w-6xl px-4 py-16">
