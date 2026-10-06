@@ -36,68 +36,83 @@ Let us say it plainly: **several of these commitments, if applied, will degrade 
 
 **The overall verdict, at first glance**: two genuinely useful measures (homelessness, efficiency), a few marginal gestures, and **many measures that either miss the cause or make it worse** (gas, immigration, health, corporate tax). A **fairer** proposal would be the opposite: **freeze energy prices with a migration plan to renewables** (instead of subsidizing fuel), **build social housing** (instead of subsidizing buying), **invest in health and welcome** (instead of cutting). Those alternatives would benefit **people and ecology**, not producers or sellers. This is the core of our disagreement with this platform - and why this moment is grave.
 
-## What will likely change
+## What will change: the record of a dangerous direction
 
-## What will likely change, sector by sector
+This is not "let us give them a chance." It is the **record of a direction just taken**, and it is bad for the majority. Sector by sector: what each block of measures changes, the problem it raises, and what we object to - through a **materialist** lens (who wins, who pays) and a **decolonial** one (who is cast as the scapegoat).
 
-### Cost of living: quick wins, slower savings
+### Cost of living - verdict: **negative on gas**, marginal elsewhere
 
-The **quick** and visible measures are credible: the tax on used goods and the gas tax cut are simple administrative and budget moves in a first budget. The **$3,000 to $4,000 per household** savings from energy efficiency, however, require investment, subsidies and work: a **multi-year** effect, not a one-mandate one. Prediction: immediate gains on gas and used goods; efficiency gains spread out and probably below the promise in the short term.
+The gas tax cut (7 cents/L) and the removal of the used-goods tax are **quick**, hence credible in a first budget. The $3,000-4,000 per household from energy efficiency is **spread over years** and assumes households can invest first. **Our objection**: we subsidize **fuel** - a product whose consumption enriches oil companies - instead of **freezing energy prices** and funding the transition. We lower the cost of the problem instead of solving it. What it reveals: the government chooses to make gas cheaper rather than make transit **free or affordable** and energy **public and planned**.
 
-**Tension to watch**: cutting the gas tax reduces the main funding source for public transit. You cannot, at the same time, lower the price of fuel and fund the Passe mobilité without a new revenue source.
+### Housing - verdict: **negative**, especially for renters
 
-### Housing: beware the demand trap
+The QST rebate ($45,000) and the boosted credit support **demand** in a **short-supplied** market: they push prices up and benefit **sellers and builders** first. No **social housing** commitment at the scale of need. **Our objection**: we subsidize homeownership (which protects the **wealth** of owners, whose value rises) instead of **decommodifying housing**. The 40% of households that rent are the great absentees. The "reduce immigration to balance the market" part makes **newcomers** bear the crisis, not the rules of the land market.
 
-The homeownership plan is **demand-friendly**: a QST rebate of up to $45,000 and a boosted credit support buying. Economically, supporting demand in a **short-supplied** market can **push prices up** and partly benefit sellers. The supply side (30-day permits, harmonized code, prefabrication) is slower but sounder. The third part - **reducing immigration** to balance supply and demand - ties housing directly to immigration, a heavy political bet.
+### Immigration - verdict: **negative**, the fastest and harshest change
 
-**Prediction**: buying measures land quickly; construction takes years to respond; **renters** are the great absentees from the plan, apart from the adapted housing tied to homelessness. Watch the median price, which rose from $250,000 (2018) to $491,500.
+A sharp drop in foreign students and temporary workers; universities, restaurants, care and regions **hit**; federal friction; francization required without mass funding for French courses; closed permits and precarious status for people **already here**. **Our objection**: we cut **people**, not causes. **Decolonial reading**: an immigrant scapegoat is designated to divert class anger downward, exactly the logic of the "psychological wage" of whiteness (Du Bois, Roediger). Francization becomes a **punitive condition** rather than a right to integration. Division organizes the decline, not solidarity.
 
-> **Go deeper: the parliamentary minority changes the geometry**
->
-> With 59 seats out of 125, the PQ must win the support of the PLQ (40), the PCQ (19) or QS (9) on every budget. Concretely: (a) a **rupture budget** (tax cuts, cuts, health reform) is harder than in a majority; (b) **identity** bills can find support on the right (PCQ) on immigration and secularism, and support on the left (QS) on homelessness and climate - but not on the same text; (c) the risk of an **early election** is real. In other words, the platform most likely to pass is the **most consensual**, not the most radical. A reader asking "what will the PQ do" must always ask "with whom."
->
-> - Arithmetic: 59 + 63 needed; preliminary results table (FM93).
+### Public transit - verdict: **mixed**: good on the pass, bad on funding
 
-### Immigration: the fastest and heaviest change
+The $95 Passe mobilité is the most useful and measurable measure (up to 2.5 million people, $180-900/year in savings). But the gas tax cut **drains** the dedicated fund: what is given on one side is taken from the other. **Our objection**: fiscal populism that prefers the **short term** to **durable funding**. The right path: a stable source (parking, levies, transfers) and targeted **free** transit for youth and modest households.
 
-This is where the gap between promise and governance is widest - and fastest. The PQ wants a **moratorium** on permanent economic immigration from outside, to **select** permanent residents from temporary ones, to cut **temporary residents** from over 500,000 to 250,000-300,000, to set permanent immigration at ~35,000 and raise French requirements.
+### Living together - verdict: **negative**
 
-**Likely consequences**:
-- A **sharp drop** in foreign students and temporary workers, with a direct effect on **universities**, **restaurants**, **care** and some sectors - agriculture being explicitly recognized as dependent.
-- **Pressure on regions** and labor-short firms, with a short-term growth shock.
-- **Federal friction**: selection is provincial, but admission, work permits and asylum seekers are largely federal. A moratorium on economic immigration **from outside** will run into federal rules and international agreements.
-- **Francization**: raising requirements without massively funding French courses means promising an integration you do not fund.
-- **Living together**: a fast reduction, coupled with language measures, risks worsening the sense of exclusion among racialized communities and making people already present more precarious (closed permits, precarious status).
+Bill 101 at CEGEPs, "enhanced" Bill 21, an end to funding religious schools, an inquiry into the language of socialization: an **openly identity-based** program. **Our objection**: **secularism** becomes an instrument of **social discipline** more than a principle of equality, and **language** a conformity test. Court challenges, tensions with religious and racialized communities, falling attractiveness just when the economy lacks labour. **Decolonial reading**: a majority "we" is imposed by law; emancipation is not decreed, it is built through the conditions (school, housing, work) this program does not fund.
 
-### Public transit: a clear gain, uncertain funding
+### Homelessness - verdict: **positive, but insufficient and misdirected**
 
-The **$95/month Passe mobilité**, valid across all networks and regional, is the most popular and measurable measure: up to 2.5 million people, savings of $180/year in Montreal and up to $900/year in the first ring. Two caveats: (a) its funding will depend on cities, transit authorities and Ottawa; (b) the gas tax cut **drains** the dedicated fund. Prediction: a quick announcement, **negotiated and partial** implementation in the first year.
+$1B over 4 years ($400M adapted housing, $600M programs), a -50% target by 2030: the most just measure in the program. But **below need** (QS proposed $1.5B), and encampment management remains **police-led and municipal** - "zero tolerance" has been criticized for its damage. **Our objection**: funding **band-aids** without producing the **social housing** that alone gets people off the street. Without housing, the target is unreachable.
 
-### Living together: the risk of polarization
+### Drugs - verdict: **positive in principle, unclear on means**
 
-Extending **Bill 101** to CEGEPs, mandatory French for 12 months for children of temporary immigrants, French counting for 10% of grades, an inquiry into the socialization language of youth in Montreal and Laval, defense and "enhancement" of **Bill 21**, an end to funding religious schools: this is an **openly identity-based** program. It has a real electoral base and a real cost.
+A medical approach, addiction treated as an illness, priority on youth: a **public-health** orientation, not repression. **Our objection**: silence on **supervised injection sites** and front-line services leaves room for a step back. Harm reduction must be **complete** - otherwise prison is replaced by abandonment.
 
-**Likely impacts**: court challenges (Bill 21 and its notwithstanding clauses; Bill 101 at CEGEPs), tensions with religious and racialized communities, and an effect on Quebec's **attractiveness** for foreign workers and students - just when the economy lacks labor. "Living together" is a bet here: strengthening language and secularism can **unite** a francophone majority and **fracture** the rest. Tracking incidents, legal challenges and immigrant retention rates will be the most telling measure.
+### Health - verdict: **negative**
 
-### Homelessness: the announced priority, an ambitious target
+Abolishing Santé Québec, cutting payroll by 2.5%, a 1:25 manager ratio: a **structural shock** in an already fragile system. Gains will not come in 12 months; the **disruption** will. **Our objection**: the goal is **budgetary** (funding tax cuts), not **health**. The cost will be borne by the **workers** of the network and by the **sick**. You do not repair a public service by cutting into it.
 
-The PQ made it "the great social priority of the first year": **$1B over 4 years**, $400M in adapted housing, $600M in social programs, an emergency winter budget, and a target of **-50% by 2030**. It is a serious commitment, but it hits two walls: the **housing shortage** (you do not leave the street without housing) and the fact that encampment management is **municipal and police-led** - the "zero tolerance" practiced in Quebec City has been criticized for its damage. The -50% target is probably **unreachable without massive production of social and affordable housing**.
+### Energy and climate - verdict: **mixed and contradictory**
 
-### Drugs: a medical approach, missing details
+Energy efficiency as the "next James Bay" is sensible, and the -42.5% GHG target is ambitious. But the **gas tax cut** directly contradicts it. **Our objection**: an ecology **without constraint** and **without coherence**. What is needed: **freeze energy prices** (heating, electricity) while massively funding **retrofits** and **public transit** - a measure that benefits people **and** the climate, instead of a pump rebate that benefits oil companies.
 
-The PQ speaks of a **medical** approach, of treating addiction as an **illness** and increasing resources, with a priority on **youth safety** (drugs bought online). This is a **health-harm-reduction** orientation, closer to public health than to repression. What the documents do not clearly say: the fate of **supervised injection sites** and front-line services. Cautious prediction: more **treatment** and **prevention**; uncertainty on harm reduction, to watch in the first budget.
+### Taxation and work - verdict: **negative**
 
-### Health: institutional shock before gains
+Corporate tax from 11.5% to 9.5%, the FDE abolished, 2.5% cuts in the public sector: less revenue for health, schools and transit. **Our objection**: a **transfer from public to private**. **Materialist reading**: shareholders and large firms win, public workers and users pay. Nothing forces this choice: it is **political**.
 
-Abolishing **Santé Québec**, cutting payroll by 2.5% and moving from a 1:17 to a 1:25 manager ratio: a **major** structural reform in an already fragile system. Gains will not show in the first 12 months; the **disruption** will be immediate (staff uncertainty, departures, union conflict). The real indicator: emergency wait times and access to a family doctor, not the org chart.
+### Sovereignty - verdict: **negative as a diversion**, without a social project
 
-### Energy and climate: a coherent promise... in part
+A referendum in a first mandate (not before 2029), unfavourable polls (29% yes): the project **absorbs the agenda**, strains relations with Ottawa on every file and creates **economic uncertainty**. We are for **popular sovereignty**, but it settles neither rent nor health. **Our objection**: waving the nation as a substitute for the **social project** divides workers instead of uniting them. A sovereignty that decommodifies nothing is not a liberation: it is a flag over the same order.
 
-Making **energy efficiency** the "next James Bay" is economically sound (a kilowatt saved costs less than a kilowatt built) and compatible with lowering the cost of living. The **-42.5% GHG by 2034** target is ambitious. But the **gas tax cut** contradicts the climate goal, and the detail of the production increase (hydro, wind) was postponed until after the campaign. Prediction: real gains on efficiency and EVs; an unresolved contradiction on fuel.
+## Materialist and decolonial reading: who wins, who pays
 
-### Sovereignty and federal relations: the promise that weighs on everything else
+The program is not judged on intentions, but on **whom it serves**. Material balance:
 
-The PQ promises a **referendum in a first mandate**, but **not before January 20, 2029**. The polls cited are unfavorable: 29% would vote yes, 14% believe a yes would win, and sovereignty ranks **10th** among concerns. A referendum creates **economic uncertainty**, strains relations with Ottawa on **every** file (transfers, immigration, housing) and can **absorb the agenda** at the expense of the cost of living. Prediction: a bill or a referendum framework, an intense debate, a likely **clash with the other parties** that will condition parliamentary support.
+| Winners | Losers |
+| --- | --- |
+| Oil companies and heavy drivers (gas tax cut) | Public transit users (funding drained) |
+| Property developers and sellers (demand subsidy) | Renters (no social housing measure) |
+| Shareholders and large firms (tax cut) | Health-network workers and the sick (cuts) |
+| Landowners (land value protected) | Racialized and immigrant people (thresholds, punitive francization) |
+| An identity base (language and secularism measures) | Real "living together" (polarization, court cases) |
+
+**The decolonial reading** is clear: instead of attacking the **owners** of infrastructure and land, the program designates **displaced people** as the cause of the crisis. The classic pattern - division from below protects privilege from above. And the **anti-imperialist reading** recalls that the room for manoeuvre is constrained: tax cuts, energy extraversion and subordination to markets limit what a government can redistribute while property and investment remain private.
+
+## What to watch - and how to act
+
+**To watch** (measurable, verifiable): the used-goods and gas taxes in the first budget; an emergency winter homelessness budget; an immigration plan with lower thresholds and the fall in non-permanent residents; the Passe mobilité (announcement vs implementation); the abolition of Santé Québec and health wait times; a referendum framework with no vote before 2029.
+
+**How to act, and why**: a ballot does not by itself change a balance of power, but it can open or close spaces - and the **parliamentary minority** is one. We propose, from now on:
+
+1. **Organize where people live and work**: unions, tenant associations, neighbourhood committees, community groups. That is where the power that counts between elections is built.
+2. **Defend immigrant people**: oppose punitive thresholds, demand funded francization, refuse to let racial division replace class solidarity.
+3. **Make the municipal stage a laboratory**: housing, transit and homelessness are decided there too (see [our program for Montreal](/blog/programme-montreal-politique-socialisme-municipal)).
+4. **Fight for public services**: oppose health cuts and corporate tax cuts, demand taxing wealth instead of cutting.
+5. **Carry ecology as a common good**: frozen energy prices, mass retrofits, public transit - the ecology that benefits everyone, not punishment.
+6. **Demand transparency**: publish impacts by quintile (who wins, who loses) and check the promises, as this document commits to.
+7. **Prepare the alternative**: cost and spread a credible socialist project (social housing, a living wage, universal services) so the left is not merely a protest vote.
+
+The fight does not end on election night: it begins where the state stops. And if this government applies what it announced, **workers, renters, the sick and immigrant people will pay** - which is why we fight it, measure by measure, and why we call on others to do the same.
 
 ## What if Québec solidaire had won?
 
@@ -127,17 +142,14 @@ Why? Because the commons are **collective**: 50,000 social housing units lower p
 - **The reactions of courts and unions**, which can rewrite a calendar.
 - **Public opinion**: an unpopular referendum can bring down the government or push it back to the center.
 
-## Falsifiable predictions (12-month follow-up)
+## The tally, and the action
 
-1. The tax on used goods is removed and the gas tax drops by about 7 cents a litre in the first budget.
-2. An **emergency winter homelessness budget** is announced before winter.
-3. An **immigration plan** is tabled with lower thresholds; the number of non-permanent residents begins to fall.
-4. The **Passe mobilité** is announced, but full implementation is negotiated and spread out.
-5. The **abolition of Santé Québec** is tabled, but contested; health wait times do not improve in 12 months.
-6. A **referendum framework** is put under study, with no vote before 2029.
+Our predictions are not prophecies: they are **commitments to be held to account**. We will publish a follow-up, and we will check them - including what we got wrong.
+
+> **You do not govern with a program: you govern with an Assembly, a budget, courts and people. But you do not change the world with a ballot alone either. You change it by organizing, where you live, and by naming the power that decides.**
 
 > **Further reading**
->
+
 > - [NFW glossary: social housing](/glossaire#social-housing), [rent control](/glossaire#rent-control) and [public transit](/glossaire#public-transit).
 > - [Nebula Forge: Quebec 2026, climate and First Nations](/blog/elections-quebec-2026-climat-premieres-nations) and [the myths of affordable housing](/blog/mythes-logement-abordable-montreal).
 

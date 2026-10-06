@@ -21,7 +21,7 @@ slug: distillation-ia-hypocrisie-capitaliste-imperialiste
 
 La scène est devenue un rituel. Un labo occidental accuse un concurrent chinois d'avoir « volé » ses modèles. Le mot employé n'est pas « espionnage » ni « piratage » : c'est **distillation**. Et derrière le mot, il y a une technique parfaitement banale, un vide juridique, et surtout une question de pouvoir : **qui possède l'infrastructure de l'apprentissage ?**
 
-Cette note explique la distillation, l'accusation, et l'hypocrisie qu'elle révèle. Elle s'appuie sur des faits datés et distingue ce qui est **confirmé** de ce qui est **allégué**. Elle complète [notre note sur l'essentialisme et l'IA](/blog/pensee-essentialisante-xenophobie-ia) et [celle sur la minorité bruyante en ligne](/blog/minorite-bruyante-en-ligne-ia).
+Cette note explique la distillation, l'accusation, et l'hypocrisie qu'elle révèle. Elle s'appuie sur des faits datés et distingue ce qui est **confirmé** de ce qui est **allégué**. Et une chose doit être dite d'emblée : **toutes** les IA génératives sont entraînées sur des données prises - souvent **volées** - à l'ensemble des utilisateurs, artistes et participants du web, et sur le travail **mal ou non rémunéré** de personnes du Sud, **avant même** d'être distillées. Le « vol » n'est donc pas l'exception : c'est le point de départ. Elle complète [notre note sur l'essentialisme et l'IA](/blog/pensee-essentialisante-xenophobie-ia) et [celle sur la minorité bruyante en ligne](/blog/minorite-bruyante-en-ligne-ia).
 
 ## Qu'est-ce que la distillation ?
 
@@ -58,6 +58,8 @@ Trois choses doivent être dites. **Un** : ces allégations sont **portées par 
 > - Reuters, *OpenAI says China's DeepSeek trained its AI by distilling US models*, 12 février 2026 ; CNBC, *Anthropic distillation battle turns to dark web, China concerns swell*, 3 septembre 2026 ; AI Trend Explorer, *AI Distillation Hypocrisy: Nadella Calls Out Labs*, 2026.
 
 ## L'éthique, en amont : d'où venait ce qu'on distille ?
+
+**Aucune IA générative n'est propre.** Toutes ont été entraînées sur des données **prises ou volées** : textes, images, musiques, codes et données personnelles de l'ensemble des utilisateurs, artistes et participants du web - sans consentement, sans licence et sans rémunération. Et toutes ont aussi dépendu d'un travail humain **sous-payé ou bénévole** pour étiqueter, trier et « nettoyer » ces données. La distillation ne fait qu'ajouter une couche à cette chaîne.
 
 On débat du vol des **sorties** sans regarder la **provenance** de ce qui les a produites. Avant qu'un modèle soit distillé, il a fallu l'entraîner - sur quoi ? Du contenu web aspiré sans consentement, des livres, des images, du code, souvent sans rémunération. **Distiller un modèle, c'est donc copier une œuvre dont la chaîne de propriété est déjà incertaine.** L'analogie : un chef reproche à un apprenti de copier sa recette, alors qu'il a lui-même bâti son répertoire dans une bibliothèque dont il n'a jamais payé les auteurs.
 

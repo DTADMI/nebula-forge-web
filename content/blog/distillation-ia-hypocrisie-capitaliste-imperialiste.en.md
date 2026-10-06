@@ -1,6 +1,6 @@
 The scene has become a ritual. A Western lab accuses a Chinese competitor of having "stolen" its models. The word used is not "espionage" or "hacking": it is **distillation**. And behind the word lies a perfectly ordinary technique, a legal vacuum, and above all a question of power: **who owns the learning infrastructure?**
 
-This note explains distillation, the accusation, and the hypocrisy it reveals. It relies on dated facts and separates what is **confirmed** from what is **alleged**. It complements [our piece on essentialism and AI](/blog/pensee-essentialisante-xenophobie-ia) and [the one on the online loud minority](/blog/minorite-bruyante-en-ligne-ia).
+This note explains distillation, the accusation, and the hypocrisy it reveals. It relies on dated facts and separates what is **confirmed** from what is **alleged**. And one thing must be said at the outset: **all** generative AI is trained on data taken - often **stolen** - from all users, artists and participants of the web, and on the **underpaid or unpaid** labour of people in the global South, **before** being distilled at all. "Theft" is therefore not the exception: it is the starting point. It complements [our piece on essentialism and AI](/blog/pensee-essentialisante-xenophobie-ia) and [the one on the online loud minority](/blog/minorite-bruyante-en-ligne-ia).
 
 ## What is distillation?
 
@@ -37,6 +37,8 @@ Three things must be said. **One**: these allegations are **made by competitors*
 > - Reuters, *OpenAI says China's DeepSeek trained its AI by distilling US models*, February 12, 2026; CNBC, *Anthropic distillation battle turns to dark web, China concerns swell*, September 3, 2026; AI Trend Explorer, *AI Distillation Hypocrisy: Nadella Calls Out Labs*, 2026.
 
 ## The ethics, upstream: where did what we distil come from?
+
+**No generative AI is clean.** All were trained on data **taken or stolen**: texts, images, music, code and personal data from all users, artists and participants of the web - without consent, licence or payment. And all also depended on human labour that was **underpaid or unpaid** to label, sort and "clean" that data. Distillation merely adds one more layer to that chain.
 
 We debate the theft of **outputs** without looking at the **provenance** of what produced them. Before a model is distilled, it had to be trained - on what? Web content scraped without consent, books, images, code, often unpaid. **Distilling a model therefore means copying a work whose chain of ownership is already uncertain.** The analogy: a chef blames an apprentice for copying his recipe, when he himself built his repertoire in a library whose authors he never paid.
 
