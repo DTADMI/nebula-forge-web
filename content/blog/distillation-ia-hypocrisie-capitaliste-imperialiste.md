@@ -21,7 +21,11 @@ slug: distillation-ia-hypocrisie-capitaliste-imperialiste
 
 La scène est devenue un rituel. Un labo occidental accuse un concurrent chinois d'avoir « volé » ses modèles. Le mot employé n'est pas « espionnage » ni « piratage » : c'est **distillation**. Et derrière le mot, il y a une technique parfaitement banale, un vide juridique, et surtout une question de pouvoir : **qui possède l'infrastructure de l'apprentissage ?**
 
-Cette note explique la distillation, l'accusation, et l'hypocrisie qu'elle révèle. Elle s'appuie sur des faits datés et distingue ce qui est **confirmé** de ce qui est **allégué**. Et une chose doit être dite d'emblée : **toutes** les IA génératives sont entraînées sur des données prises - souvent **volées** - à l'ensemble des utilisateurs, artistes et participants du web, et sur le travail **mal ou non rémunéré** de personnes du Sud, **avant même** d'être distillées. Le « vol » n'est donc pas l'exception : c'est le point de départ. Elle complète [notre note sur l'essentialisme et l'IA](/blog/pensee-essentialisante-xenophobie-ia) et [celle sur la minorité bruyante en ligne](/blog/minorite-bruyante-en-ligne-ia).
+Cette note explique la distillation, l'accusation, et l'hypocrisie qu'elle révèle. Elle s'appuie sur des faits datés et distingue ce qui est **confirmé** de ce qui est **allégué**. Et une chose doit être dite d'emblée : **toutes** les IA génératives sont entraînées sur des données prises - souvent **volées** - à l'ensemble des utilisateurs, artistes et participants du web, et sur le travail **mal ou non rémunéré** de personnes du Sud, **avant même** d'être distillées. Le « vol » n'est donc pas l'exception : c'est le point de départ.
+
+**Ce n'est pas une charge contre l'IA.** L'IA n'est ni bonne ni mauvaise : c'est un **outil**, comme l'imprimerie, l'électricité ou le moteur. Ce que cette note dénonce, c'est l'**hypocrisie** - un rapport de pouvoir et de propriété -, pas la technique. La question n'est donc pas « pour ou contre l'IA », mais **qui la développe, dans quelle direction, et selon quelles pratiques**. Or ce choix est **humain**, et la responsabilité nous revient : imaginer, concevoir et mettre en œuvre des pratiques éthiques **de la création à l'usage**.
+
+Elle complète [notre note sur l'essentialisme et l'IA](/blog/pensee-essentialisante-xenophobie-ia) et [celle sur la minorité bruyante en ligne](/blog/minorite-bruyante-en-ligne-ia).
 
 ## Qu'est-ce que la distillation ?
 
@@ -105,6 +109,30 @@ Et le schéma est **colonial** : on extrait la matière première (données, tra
 4. **Réguler la rente, pas la copie.** Ce qu'il faut encadrer, c'est la concentration de l'infrastructure d'apprentissage (puces, centres, données), pas l'apprentissage lui-même.
 5. **Refuser le deux-poids-deux-mesures.** Appliquer aux labos les règles qu'ils invoquent contre les autres : consentement, licence, rémunération des créateurs.
 6. **Nommer l'impérialisme.** Quand un acteur dominant qualifie de « free-ride » le rattrapage d'un concurrent moins riche, ce n'est pas une question de propriété : c'est une **hiérarchie** qu'on veut maintenir.
+
+## Ni technophobie, ni technolâtrie : ce qui est de notre ressort
+
+Il faut distinguer nettement deux choses :
+
+- la **technique** (apprendre d'exemples, compresser un savoir) - un **outil**, comme l'écriture, l'imprimerie ou l'électricité ;
+- la **direction** et l'**usage** - qui décide, pour quoi, au profit de qui.
+
+Melvin Kranzberg l'a formulé en 1986 : *« La technologie n'est ni bonne ni mauvaise ; elle n'est pas non plus neutre. »* Langdon Winner a montré que les objets techniques **portent des politiques** : une architecture peut favoriser la concentration ou la délibération. Autrement dit : **l'IA n'est pas le problème** - l'hypocrisie, la rente et la concentration le sont. Le même modèle peut servir à soigner, traduire ou documenter des langues menacées - ou à surveiller, licencier ou manipuler. Ce n'est pas le modèle qui décide : c'est la **propriété** et les **règles**.
+
+Il y a donc une **responsabilité humaine**, et elle est collective : imaginer, concevoir et implémenter des pratiques éthiques **de la création à l'usage**.
+
+- **À la création** : traçabilité et consentement des données, rémunération des créateurs et des travailleu·r·se·s d'étiquetage, évaluation des biais, documentation des limites.
+- **En développement** : transparence sur les sources et les contrats, licences ouvertes, sobriété (un petit modèle suffit souvent), refus de la surveillance et des dark patterns.
+- **À l'usage** : bénéfice partagé, données et capacités pensées comme des **communs**, modèles **locaux et souverains**, droit de regard des personnes concernées.
+
+Ni technophobie (l'IA = mal), ni technolâtrie (l'IA = salut) : l'outil est ce qu'on en fait, et ce qu'on en fait dépend de **qui le contrôle** et de **quelques règles**. C'est le sens de notre propre travail autour d'une [IA éthique](/glossaire#ethical-ai) et de [communs de données](/glossaire#data-commons).
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : IA éthique](/glossaire#ethical-ai), [communs de données](/glossaire#data-commons) et [littératie médiatique](/glossaire#media-literacy).
+> - [Nebula Forge : la pensée essentialisante et l'IA](/blog/pensee-essentialisante-xenophobie-ia), [le design pro-social anti-extraction](/blog/design-pro-social-anti-extraction-retention) et [les dark patterns](/blog/dark-patterns-democratie-directive-premiere).
+>
+> - Melvin Kranzberg, *Technology and History: "Kranzberg's Laws"*, Technology and Culture, 1986 ; Langdon Winner, *Do Artifacts Have Politics?*, Daedalus, 1980.
 
 ## Explorez dans le simulateur
 

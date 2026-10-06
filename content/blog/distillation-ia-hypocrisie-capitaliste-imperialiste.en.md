@@ -1,6 +1,10 @@
 The scene has become a ritual. A Western lab accuses a Chinese competitor of having "stolen" its models. The word used is not "espionage" or "hacking": it is **distillation**. And behind the word lies a perfectly ordinary technique, a legal vacuum, and above all a question of power: **who owns the learning infrastructure?**
 
-This note explains distillation, the accusation, and the hypocrisy it reveals. It relies on dated facts and separates what is **confirmed** from what is **alleged**. And one thing must be said at the outset: **all** generative AI is trained on data taken - often **stolen** - from all users, artists and participants of the web, and on the **underpaid or unpaid** labour of people in the global South, **before** being distilled at all. "Theft" is therefore not the exception: it is the starting point. It complements [our piece on essentialism and AI](/blog/pensee-essentialisante-xenophobie-ia) and [the one on the online loud minority](/blog/minorite-bruyante-en-ligne-ia).
+This note explains distillation, the accusation, and the hypocrisy it reveals. It relies on dated facts and separates what is **confirmed** from what is **alleged**. And one thing must be said at the outset: **all** generative AI is trained on data taken - often **stolen** - from all users, artists and participants of the web, and on the **underpaid or unpaid** labour of people in the global South, **before** being distilled at all. "Theft" is therefore not the exception: it is the starting point.
+
+**This is not an attack on AI.** AI is neither good nor bad: it is a **tool**, like the printing press, electricity or the engine. What this note denounces is the **hypocrisy** - a relation of power and ownership -, not the technique. The question is therefore not "for or against AI", but **who develops it, in which direction, and under what practices**. That choice is **human**, and the responsibility falls to us: to imagine, design and implement ethical practices **from creation to use**.
+
+It complements [our piece on essentialism and AI](/blog/pensee-essentialisante-xenophobie-ia) and [the one on the online loud minority](/blog/minorite-bruyante-en-ligne-ia).
 
 ## What is distillation?
 
@@ -84,6 +88,30 @@ And the pattern is **colonial**: raw material (data, labour) is extracted in the
 4. **Regulate the rent, not the copy.** What must be framed is the concentration of the learning infrastructure (chips, data centres, data), not learning itself.
 5. **Refuse double standards.** Apply to labs the rules they invoke against others: consent, licence, payment to creators.
 6. **Name imperialism.** When a dominant actor calls a poorer competitor's catch-up "free-riding," it is not about property: it is a **hierarchy** to be maintained.
+
+## Neither technophobia nor technolatry: what is up to us
+
+Two things must be sharply distinguished:
+
+- the **technique** (learning from examples, compressing knowledge) - a **tool**, like writing, the printing press or electricity;
+- the **direction** and the **use** - who decides, for what, and in whose interest.
+
+Melvin Kranzberg put it in 1986: *"Technology is neither good nor bad; nor is it neutral."* Langdon Winner showed that technical objects **carry politics**: an architecture can favour concentration or deliberation. In other words: **AI is not the problem** - hypocrisy, rent and concentration are. The same model can serve to heal, translate or document endangered languages - or to surveil, lay off or manipulate. It is not the model that decides: it is **ownership** and **rules**.
+
+There is therefore a **human responsibility**, and it is collective: to imagine, design and implement ethical practices **from creation to use**.
+
+- **At creation**: traceability and consent for data, payment for creators and data-labelling workers, bias evaluation, documentation of limits.
+- **In development**: transparency on sources and contracts, open licences, sobriety (a small model is often enough), refusal of surveillance and dark patterns.
+- **At use**: shared benefit, data and capabilities treated as **commons**, **local and sovereign** models, a say for the people concerned.
+
+Neither technophobia (AI = bad) nor technolatry (AI = salvation): the tool is what we make of it, and what we make of it depends on **who controls it** and on **a few rules**. This is the meaning of our own work around [ethical AI](/glossaire#ethical-ai) and [data commons](/glossaire#data-commons).
+
+> **Further reading**
+>
+> - [NFW glossary: ethical AI](/glossaire#ethical-ai), [data commons](/glossaire#data-commons) and [media literacy](/glossaire#media-literacy).
+> - [Nebula Forge: essentialist thinking and AI](/blog/pensee-essentialisante-xenophobie-ia), [pro-social, anti-extraction design](/blog/design-pro-social-anti-extraction-retention) and [dark patterns](/blog/dark-patterns-democratie-directive-premiere).
+>
+> - Melvin Kranzberg, *Technology and History: "Kranzberg's Laws"*, Technology and Culture, 1986; Langdon Winner, *Do Artifacts Have Politics?*, Daedalus, 1980.
 
 ## Explore in the simulator
 
