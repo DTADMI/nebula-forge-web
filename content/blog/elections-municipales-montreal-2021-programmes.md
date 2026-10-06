@@ -47,6 +47,29 @@ C'est peut-être la ligne de fracture la plus visible au quotidien. **Projet Mon
 
 **Ensemble Montréal** faisait de la violence armée sa priorité, avec un volet policier renforcé. **Mouvement Montréal** proposait l'inverse : réduire le budget du SPVM pour financer la prévention et les services communautaires. Et il était le seul à vouloir un **statut bilingue officiel** pour Montréal, soumis à référendum.
 
+## L'échiquier de 2021, et qui a voté
+
+Même grille qu'en 2025 : **urbanisme** (densification/écologie ↔ étalement/gestion) et **gestion** (services ↔ austérité). Références : programmes 2021.
+
+| Parti | Position |
+| --- | --- |
+| **Projet Montréal** (Plante) | centre-gauche, écologiste, vélo et densification |
+| **Ensemble Montréal** (Coderre) | centre-droit, gestion, voiture et étalement |
+| **Mouvement Montréal** (Holness) | centre, langue et sécurité |
+| **Action Montréal** (Thibodeau) | centre, gestion |
+| **Équipe LaSalle / Équipe Anjou** | partis locaux d'arrondissement |
+
+### Le résultat réel (7 novembre 2021)
+
+Mairie : **Valérie Plante (Projet) 52,14 %**, Denis Coderre (Ensemble) 37,97 %, Balarama Holness (Mouvement Montréal) 7,23 %. Conseil : **Projet 37 sièges sur 65**, Ensemble 23, Équipe LaSalle 3, Équipe Anjou 2. **Participation : 38,32 %** (en baisse de 4,15 points depuis 2017). Projet a remporté **cinq conseils d'arrondissement à l'unanimité** et des majorités dans six autres ; Ensemble, cinq à l'unanimité ; Anjou et LaSalle sont restés aux partis locaux.
+
+### Qui vote, et qui compose
+
+- **Participation faible (38 %)** : comme en 2025, l'électorat municipal penche vers les **propriétaires** et les personnes âgées. **Limite** : pas de crosstabs par âge, revenu ou statut d'occupation dans les sources ; on l'écrit au lieu de l'inventer.
+- **Profils** : Valérie Plante (Projet) vient du milieu communautaire et de la politique municipale ; Denis Coderre (Ensemble) est un ancien **ministre fédéral** et maire (2013-2017) ; Balarama Holness est avocat et ancien joueur de football.
+
+**Des promesses aux actes** : le dépouillement des votes du conseil reste à faire ; chantier.
+
 ## 3. Notre simulateur : rejouez 2021
 
 Nous avons construit un simulateur où vous entrez votre situation (revenu, propriétaire ou locataire, voitures, quartier) et où chaque programme municipal de 2021 affiche son impact estimé.

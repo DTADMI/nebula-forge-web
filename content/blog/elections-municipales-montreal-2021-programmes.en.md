@@ -28,6 +28,29 @@ This may be the most visible daily fault line. **Projet Montreal** pushed the RE
 
 **Ensemble Montreal** made gun violence its priority, with a stronger police component. **Mouvement Montreal** proposed the opposite: cut the SPVM budget to fund prevention and community services. And it was alone in wanting an **official bilingual status** for Montreal, put to a referendum.
 
+## The 2021 spectrum, and who voted
+
+Same grid as 2025: **urbanism** (densification/ecology vs sprawl/management) and **management** (services vs austerity). References: 2021 platforms.
+
+| Party | Position |
+| --- | --- |
+| **Projet Montreal** (Plante) | centre-left, ecological, bikes and densification |
+| **Ensemble Montreal** (Coderre) | centre-right, management, cars and sprawl |
+| **Mouvement Montreal** (Holness) | centre, language and safety |
+| **Action Montreal** (Thibodeau) | centre, management |
+| **Equipe LaSalle / Equipe Anjou** | local borough parties |
+
+### The real result (November 7, 2021)
+
+Mayor: **Valerie Plante (Projet) 52.14%**, Denis Coderre (Ensemble) 37.97%, Balarama Holness (Mouvement Montreal) 7.23%. Council: **Projet 37 seats out of 65**, Ensemble 23, Equipe LaSalle 3, Equipe Anjou 2. **Turnout: 38.32%** (down 4.15 points from 2017). Projet won **five borough councils unanimously** and majorities in six more; Ensemble, five unanimously; Anjou and LaSalle stayed with local parties.
+
+### Who votes, and who composes them
+
+- **Low turnout (38%)**: as in 2025, the municipal electorate skews toward **homeowners** and older people. **Limit**: no crosstabs by age, income or tenure in the sources; we say so rather than invent it.
+- **Profiles**: Valerie Plante (Projet) comes from the community sector and municipal politics; Denis Coderre (Ensemble) is a former **federal minister** and mayor (2013-2017); Balarama Holness is a lawyer and former football player.
+
+**From promises to acts**: the vote-by-vote review of council remains to be done; work to do.
+
 ## 3. Our simulator: replay 2021
 
 We built a simulator where you enter your situation (income, owner or renter, cars, neighbourhood) and each 2021 municipal platform shows its estimated impact.
