@@ -13,8 +13,8 @@
 | Statut | Nb | Lot |
 | --- | --- | --- |
 | à travailler | 6 | 1 |
-| partiel | 18 | 2 |
-| complet | 53 | 3 |
+| partiel | 28 | 2 |
+| complet | 57 | 3 |
 | exempt (sujet grave) | 9 | - |
 
 ## Notes
@@ -37,6 +37,7 @@
 | 1 | `handicap-validisme-capitalisme` | chaleureux | a travailler | ✔ |
 | 1 | `justice-reparatrice-prisons-alternatives-couts-prevention` | analytique | a travailler | ✔ |
 | 2 | `adultisme-enfantisme-oppression-enfants-droits` | analytique | partiel | ✔ |
+| 2 | `aimer-les-mechants-cynisme-redemption` | refutatif | partiel | ✔ |
 | 2 | `avant-capitalisme-archeologie-du-possible-economie-morale` | narratif | partiel | ✔ |
 | 2 | `classe-ouvriere-precariat-analyse` | analytique | partiel | ✔ |
 | 2 | `colonialisme-vert-mythe-eden-africain` | refutatif | partiel | ✔ |
@@ -45,11 +46,20 @@
 | 2 | `entraide-defaillance-systemique-benevoles-etat` | analytique | partiel | ✔ |
 | 2 | `fabrication-consentement-propagande-medias` | analytique | partiel | ✔ |
 | 2 | `fascisme-extreme-droite-histoire-resistance` | analytique | partiel | ✔ |
+| 2 | `kinks-consentement-justice-sexualites-libres` | analytique | partiel |  |
 | 2 | `langue-nationale-glottophobie-accents-quebec` | analytique | partiel | ✔ |
 | 2 | `monasteres-arts-martiaux-du-collectif-au-genie-solitaire` | analytique | partiel | ✔ |
+| 2 | `mythe-leaders-figures-messianiques-mouvements-sociaux` | refutatif | partiel | ✔ |
+| 2 | `mythe-monde-va-mieux-progres-pinker-omelas` | refutatif | partiel |  |
+| 2 | `mythes-esthetiques-souffrance-art-beaute` | refutatif | partiel |  |
 | 2 | `nationalite-citoyennete-naturalisation-frontieres` | analytique | partiel | ✔ |
+| 2 | `nudite-desacralisee-corps-menace-allaitement-plage` | analytique | partiel |  |
+| 2 | `paniques-morales-puritanisme-censure-sexualite` | analytique | partiel |  |
 | 2 | `planification-democratique-decentralisee-participative` | analytique | partiel | ✔ |
+| 2 | `police-jaywalking-controle-capital` | analytique | partiel | ✔ |
+| 2 | `pourquoi-voter-contre-ses-interets` | analytique | partiel | ✔ |
 | 2 | `programme-montreal-politique-socialisme-municipal` | analytique | partiel | ✔ |
+| 2 | `race-non-existence-biologique-construction-sociale` | analytique | partiel |  |
 | 2 | `simulateur-v4-redistribution-quebec-canada` | analytique | partiel | ✔ |
 | 2 | `tunnel-accumulation-force-exploitation-legale` | satirique | partiel | ✔ |
 | 2 | `welcome-to-nebula-forge` | analytique | partiel | ✔ |
@@ -64,6 +74,7 @@
 | 3 | `autonomie-alimentaire-souverainete-agriculture` | analytique | complet | ✔ |
 | 3 | `banque-publique-logement-social-financement` | chaleureux | complet | ✔ |
 | 3 | `bataille-non-votants-gauche-campagne-terrain` | narratif | complet | ✔ |
+| 3 | `bouddha-camarade-courants-bouddhiques-mouvements-communistes` | analytique | complet |  |
 | 3 | `business-bien-etre-developpement-personnel-gourous` | satirique | complet | ✔ |
 | 3 | `capitalisme-sante-systeme-medical` | analytique | complet |  |
 | 3 | `charite-depolitisation-democratie-services-publics` | analytique | complet | ✔ |
@@ -88,6 +99,7 @@
 | 3 | `fausses-solutions-verdissage-capitalisme-vert` | refutatif | complet |  |
 | 3 | `fin-rente-locative-acces-propriete` | analytique | complet |  |
 | 3 | `grand-age-marchandisation-soin-aines-neoliberalisme` | chaleureux | complet |  |
+| 3 | `harry-potter-critique-hpmor-magicians-reponses` | analytique | complet | ✔ |
 | 3 | `logement-insalubre-passoires-thermiques-precarite` | chaleureux | complet |  |
 | 3 | `mythe-nature-humaine-egoisme-cooperation-altruisme` | refutatif | complet |  |
 | 3 | `mythe-raretescarcity-penurie-artificielle-capitalisme` | satirique | complet |  |
@@ -96,6 +108,8 @@
 | 3 | `non-monogamie-ethique-polyamour-anarchie-relationnelle` | chaleureux | complet |  |
 | 3 | `parentalite-enfance-neoliberalisme-marchandisation-soin` | chaleureux | complet |  |
 | 3 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | refutatif | complet |  |
+| 3 | `performance-masculine-virilite-violence-narratif-sexualite` | analytique | complet |  |
+| 3 | `pib-absurdite-indicateur-croissance-bien-etre` | analytique | complet |  |
 | 3 | `piliers-irrationalite-humaine-magie-dualisme-simplification` | analytique | complet |  |
 | 3 | `repartition-taches-monopoles-professionnels-sante` | analytique | complet |  |
 | 3 | `salaire-a-la-qualification-friot` | analytique | complet |  |
