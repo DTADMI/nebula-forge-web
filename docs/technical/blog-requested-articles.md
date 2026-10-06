@@ -9,10 +9,10 @@ tout ce qui est demandé.
 
 | Niveau | Note existante | Comble-t-elle la demande ? |
 | --- | --- | --- |
-| Fédéral 2025 | `elections-federales-2025-programmes-partis-impacts` | Partiel : promesses + impacts + simulateur ; **manque** spectre référencé, électorats, richesse des membres, proximité entre partis, % de représentativité, votes/amendements |
+| Fédéral 2025 | `elections-federales-2025-programmes-partis-impacts` | **enrichi** le 2026-10-06 : échiquier référencé, proximités, résultats/représentation (sièges, % voix, participation), électorat (âge, région, diplôme/immigration, transferts de voix, avec limites), profils des chefs |
 | Provincial 2026 | `elections-provinciales-2026-programmes-partis-impacts` | **enrichi** le 2026-10-06 : échiquier référencé, proximités, électorat (Nanos, avec limites), profils des dirigeant·e·s, représentation réelle, bilan CAQ, « la gauche profite à tous » |
-| Municipal Montréal 2025 | `elections-municipales-montreal-2025-programmes` + `-scrutin` | Partiel : logement, itinérance, taxes, transport, simulateur ; **mêmes manques** |
-| Municipal Montréal 2021 | `elections-municipales-montreal-2021-programmes` | Partiel |
+| Municipal Montréal 2025 | `elections-municipales-montreal-2025-programmes` + `-scrutin` | **enrichi** le 2026-10-06 : échiquier municipal, proximités, résultat réel (mairie + conseil), électorat (participation, clivage est/ouest, avec limites), profils |
+| Municipal Montréal 2021 | `elections-municipales-montreal-2021-programmes` | **enrichi** le 2026-10-06 : échiquier, résultat (Plante 52 %, Projet 37/65), participation, électorat (avec limites), profils |
 | Québec 2026 climat/Premières Nations | `elections-quebec-2026-climat-premieres-nations` | Thématique, pas comparatif complet |
 
 ### Enrichissement à faire (par niveau)
