@@ -13,7 +13,7 @@
 | Statut | Nb | Lot |
 | --- | --- | --- |
 | à travailler | 7 | 1 |
-| partiel | 32 | 2 |
+| partiel | 33 | 2 |
 | complet | 58 | 3 |
 | exempt (sujet grave) | 9 | - |
 
@@ -44,6 +44,7 @@
 | 2 | `classe-ouvriere-precariat-analyse` | analytique | partiel | ✔ |
 | 2 | `colonialisme-vert-mythe-eden-africain` | refutatif | partiel | ✔ |
 | 2 | `cynisme-intelligence-pose-dialogue` | refutatif | partiel | ✔ |
+| 2 | `distillation-ia-hypocrisie-capitaliste-imperialiste` | analytique | partiel | ✔ |
 | 2 | `elections-quebec-2026-climat-premieres-nations` | analytique | partiel | ✔ |
 | 2 | `entraide-defaillance-systemique-benevoles-etat` | analytique | partiel | ✔ |
 | 2 | `fabrication-consentement-propagande-medias` | analytique | partiel | ✔ |
