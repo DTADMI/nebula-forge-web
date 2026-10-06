@@ -73,6 +73,20 @@ Public profiles, cautiously: **Mark Carney** (Liberal) is a former governor of t
 
 **From promises to acts**: the **vote-by-vote and amendment-by-amendment** review of Parliament remains to be done; we document it as work to do, not as established fact.
 
+## Tallying votes and amendments
+
+**Official sources**: `ourcommons.ca/Members/en/votes` (every **recorded division**, with each MP's name and vote), **LEGISinfo** (bill stages and amendments) and **Hansard** (debates).
+
+Verified examples:
+
+| Bill | Date | Vote |
+| --- | --- | --- |
+| **C-64** (pharmacare) | Royal assent October 10, 2024 | recorded votes 753 and 794 |
+| **C-31** (dental care) | 2023 | adopted |
+| Capital gains (inclusion rate) | 2024 | adopted |
+
+**Work to do**: the exhaustive table of the 45th Parliament remains to be compiled, amendment by amendment.
+
 ## 3. Our simulator: your move
 
 We built a simulator where you enter your real situation (income, housing, children, cars, region) and each party shows the estimated impact on your annual budget and public services.

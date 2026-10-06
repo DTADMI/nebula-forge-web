@@ -93,6 +93,20 @@ Profils publics, avec prudence : **Mark Carney** (PLC) est un ancien gouverneur 
 
 **Des promesses aux actes** : le dépouillement **vote par vote et amendement par amendement** du Parlement reste à faire ; nous le documentons comme chantier, pas comme fait établi.
 
+## Dépouillement : votes et amendements
+
+**Sources officielles** : `ourcommons.ca/Members/en/votes` (chaque **vote par appel nominal**, avec le nom et le sens du vote de chaque député), **LEGISinfo** (étapes du projet de loi et amendements) et le **Hansard** (débats).
+
+Exemples vérifiés :
+
+| Projet de loi | Date | Vote |
+| --- | --- | --- |
+| **C-64** (assurance-médicaments) | sanction royale le 10 octobre 2024 | votes 753 et 794 enregistrés |
+| **C-31** (soins dentaires) | 2023 | adopté |
+| Gain en capital (taux d'inclusion) | 2024 | adopté |
+
+**Chantier** : le tableau exhaustif de la 45e législature reste à compiler, amendement par amendement.
+
 ## 3. Notre simulateur : à vous de jouer
 
 Nous avons construit un simulateur où vous entrez votre situation réelle (revenu, logement, enfants, voitures, région) et où chaque parti affiche l'impact estimé sur votre budget annuel et vos services publics.

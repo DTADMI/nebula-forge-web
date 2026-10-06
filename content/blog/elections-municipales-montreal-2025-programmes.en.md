@@ -59,6 +59,14 @@ Strongholds by borough: Ensemble in **Pierrefonds-Roxboro** (83.98%), Projet in 
 
 **From promises to acts**: the vote-by-vote review of city council remains to be done; work to do, not established fact.
 
+## Tallying votes and amendments
+
+**Official sources**: the **minutes** (proces-verbaux) of the city council and borough councils (`montreal.ca`) and the **bylaw** collection.
+
+Verified example: the **Reglement pour une metropole mixte** ("20-20-20"), adopted on **November 17, 2020**, in force on **April 1, 2021**, amended since - it requires roughly 20% social, 20% affordable and 20% family housing in new projects.
+
+**Limit**: at the municipal level, votes are not always **recorded by name** (show of hands). We therefore rely on minutes and adopted bylaws, not on a roll-call table.
+
 ## 3. Our simulator: replay November 2, 2025
 
 We built a simulator where you enter your situation (income, owner or renter, cars, neighbourhood) and each 2025 municipal platform shows its estimated impact.

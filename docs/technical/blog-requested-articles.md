@@ -41,6 +41,8 @@ Note : le comparatif QS/PQ ne s'applique **qu'à la note sur la victoire du PQ**
 
 ## Méthode et limites
 
+- **Où trouver les données** (électorats croisés par revenu/classe/genre, votes et amendements) : `docs/technical/political-data-sources.md`.
+- Un bloc **« Dépouillement : votes et amendements »** a été ajouté aux quatre comparatifs par niveau (source officielle + exemples vérifiés : loi 21 73-35, loi 96 78-29, loi 15, C-64, règlement 20-20-20). Le tableau exhaustif vote par vote reste un **chantier**.
 - Sources externes vérifiées (`price-and-market-claims`, NF-RIGOR-002).
 - Les pourcentages d'électorats et les profils de membres ne sont publiés que si
   une source fiable les fournit ; sinon, on l'écrit explicitement.

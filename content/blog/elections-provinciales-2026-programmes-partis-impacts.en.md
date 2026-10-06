@@ -108,6 +108,20 @@ You may have noticed we speak of "socialist solutions" in our glossary, and it c
 
 We are socialists because the analysis commands it. The problems we discuss - housing, health, education - have a common cause: **commodification** - treating as products for sale what should be rights. Socialism, for us, is not a label: it is the **logical answer** to this analysis. When housing is an investment, rents rise; when health is a market, the rich go first. The only way to solve these problems is to **take these goods out of the market** - and that is exactly what our glossary documents, with the history, the debunked myths, and the real examples (from Kerala to Porto Alegre, from Mondragon to the Nordic public services). [Browse the glossary](/glossaire) to learn more.
 
+## Tallying votes and amendments
+
+**Official sources**: the National Assembly's **Registre des votes** (`assnat.qc.ca`), the *Journal des debats* and each bill's page. They give the **for / against / abstention** vote, by member.
+
+Verified examples:
+
+| Bill | Date | Vote |
+| --- | --- | --- |
+| **Bill 21** (state secularism) | June 16, 2019 | **73 for, 35 against, 0 abstention** |
+| **Bill 96** (French language) | 2022 | **78 for, 29 against** |
+| **Bill 15** (Sante Quebec) | 2023 | adopted (registry 43-1-186) |
+
+**Work to do**: the exhaustive table of the 43rd legislature's votes, bill by bill and with amendments, remains to be compiled. We cite the registry's **direct link** rather than a summary.
+
 ## Verify for yourself - we are not asking for faith
 
 We told you what we think, and why. But do not take our word for it. We built a simulator where **you enter your real situation** - income, rent, children, car - and each party shows the estimated impact on your budget.

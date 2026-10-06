@@ -131,6 +131,20 @@ Vous avez peut-être remarqué que nous parlons de « solutions socialistes » d
 
 Nous sommes socialistes parce que l'analyse le commande. Les problèmes dont nous parlons - logement, santé, éducation - ont une cause commune : la **marchandisation** - le fait de traiter comme des produits à vendre ce qui devrait être des droits. Le socialisme, pour nous, n'est pas une étiquette : c'est la **réponse logique** à cette analyse. Quand un logement est un placement, les loyers montent ; quand la santé est un marché, les riches passent en premier. La seule façon de régler ces problèmes, c'est de **sortir ces biens du marché** - et c'est exactement ce que notre glossaire documente, avec l'histoire, les mythes débunkés et les exemples réels (du Kerala à Porto Alegre, de Mondragon aux services publics nordiques). [Consultez le glossaire](/glossaire) pour en apprendre davantage.
 
+## Dépouillement : votes et amendements
+
+**Sources officielles** : le **Registre des votes** de l'Assemblée nationale (`assnat.qc.ca`), le *Journal des débats* et les pages de chaque projet de loi. On y trouve le vote **pour / contre / abstention**, par député.
+
+Exemples vérifiés :
+
+| Projet de loi | Date | Vote |
+| --- | --- | --- |
+| **Loi 21** (laïcité de l'État) | 16 juin 2019 | **73 pour, 35 contre, 0 abstention** |
+| **Loi 96** (langue française) | 2022 | **78 pour, 29 contre** |
+| **Loi 15** (Santé Québec) | 2023 | adoptée (registre 43-1-186) |
+
+**Chantier** : le tableau exhaustif des votes de la 43e législature, projet par projet et avec les amendements, reste à compiler. On cite le **lien direct** du registre plutôt qu'un résumé.
+
 ## À vous de vérifier - on ne vous demande pas la foi
 
 Nous vous avons dit ce que nous pensons, et pourquoi. Mais ne nous croyez pas sur parole. Nous avons construit un simulateur où **vous entrez votre situation réelle** - revenu, loyer, enfants, voiture - et où chaque parti affiche l'impact estimé sur votre budget.

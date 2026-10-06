@@ -80,6 +80,14 @@ Forts par arrondissement : Ensemble à **Pierrefonds-Roxboro** (83,98 %), Projet
 
 **Des promesses aux actes** : le dépouillement des votes du conseil municipal reste à faire ; chantier, pas fait établi.
 
+## Dépouillement : votes et amendements
+
+**Sources officielles** : les **procès-verbaux** du conseil municipal et des conseils d'arrondissement (`montreal.ca`) et le recueil des **règlements**.
+
+Exemple vérifié : le **Règlement pour une métropole mixte** (« 20-20-20 »), adopté le **17 novembre 2020**, en vigueur le **1er avril 2021**, modifié depuis - il impose environ 20 % de logements sociaux, 20 % abordables et 20 % familiaux dans les nouveaux projets.
+
+**Limite** : au municipal, les votes ne sont pas toujours **nominatifs** (vote à main levée). On s'appuie donc sur les procès-verbaux et les règlements adoptés, pas sur un tableau nominatif.
+
 ## 3. Notre simulateur : rejouez le 2 novembre 2025
 
 Nous avons construit un simulateur où vous entrez votre situation (revenu, propriétaire ou locataire, voitures, quartier) et où chaque programme municipal de 2025 affiche son impact estimé.

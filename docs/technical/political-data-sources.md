@@ -1,0 +1,78 @@
+# Où trouver les données politiques (électorats, votes, amendements)
+
+**Propriétaire** : Nebula Forge Web · **Dernière mise à jour** : 2026-10-06
+
+Ce document recense les sources permettant de compléter les comparatifs par
+niveau (fédéral, provincial, municipal) : analyse croisée par revenu, classe,
+genre, âge ; votes et amendements ; et croisement entre électorat et profil
+social.
+
+## 1. Comportement électoral et électorats croisés
+
+| Source | Ce qu'on y trouve | Accès |
+| --- | --- | --- |
+| **Élections Canada** | Résultats officiels, données ouvertes (CSV), résultats par bureau de vote | `elections.ca` > Résultats officiels ; données ouvertes |
+| **Élections Québec** | Résultats, statistiques, taux de participation par circonscription | `electionsquebec.qc.ca/resultats-et-statistiques` |
+| **Étude électorale canadienne (CES)** | Enquête post-électorale avec variables de revenu, diplôme, âge, langue, région ; jeux de données téléchargeables | `ces-eec.ca` ; dépôt **Borealis** |
+| **CSES** (Comparative Study of Electoral Systems) | Module comparatif international (Canada inclus), variables socio-démographiques | `cses.org` |
+| **338Canada / Qc125** | Agrégateurs de sondages, suivis par genre, âge et région | `338canada.ca`, `qc125.com` |
+| **Maisons de sondage** (Léger, CROP, Ipsos, Abacus, Nanos, Pallas) | Rapports avec tableaux croisés (âge, revenu, région, langue) ; les crosstabs détaillés sont souvent dans le PDF | sites des firmes |
+| **Vote Compass / Vox Pop Labs** | Données de millions de répondants (avec réserves de représentativité) | `voxpoplabs.com` |
+| **ANES / ESS / World Values Survey / Eurobaromètre** | Comparaisons internationales (États-Unis, Europe, monde) | `electionstudies.org`, `europeansocialsurvey.org`, `worldvaluessurvey.org` |
+
+**Croiser électorat et profil social.** On combine généralement : (a) les
+**crosstabs d'enquête** (CES, sondages) pour la composition des électorats ;
+(b) le **recensement** de Statistique Canada pour le profil des
+circonscriptions ; (c) les **résultats par bureau de vote** d'Élections
+Canada/Québec pour l'inférence écologique. Attention à l'**erreur
+écologique** (déduire l'individu du groupe) et aux **petits échantillons**.
+
+## 2. Revenu, classe, patrimoine et inégalités
+
+| Source | Ce qu'on y trouve | Accès |
+| --- | --- | --- |
+| **Statistique Canada** | Recensement, **Enquête sociale générale (ESG)**, **Enquête sur la sécurité financière (ESF)**, Enquête canadienne sur le revenu, **Fichier de familles T1 (T1FF)**, Enquête sur la population active | `statcan.gc.ca` (données ouvertes) |
+| **Institut de la statistique du Québec (ISQ)** | Données québécoises comparables | `stat.gouv.qc.ca` |
+| **Directeur parlementaire du budget (DPB/PBO)** | Analyses distributives des mesures budgétaires (qui gagne, qui perd, par quintile) | `pbo-dpb.ca` |
+| **IRIS** | Analyses québécoises sur les inégalités et le logement | `iris-recherche.qc.ca` |
+| **OCDE** | Distribution des revenus, coin fiscal, prestations | `oecd.org` (Social and Welfare Statistics) |
+| **World Inequality Database (WID)** | Parts de revenu et de patrimoine des plus riches, long terme | `wid.world` |
+| **Luxembourg Income Study (LIS)** | Microdonnées comparées sur le revenu | `lisdata.lisdata.org` |
+
+## 3. Votes et amendements (actions concrètes)
+
+| Niveau | Source officielle | Détail |
+| --- | --- | --- |
+| **Fédéral** | `ourcommons.ca/Members/en/votes` | Chaque **vote par appel nominal** (division), avec le nom et le sens du vote de chaque député |
+| | **LEGISinfo** (`parl.ca/legisinfo`) | Étapes d'un projet de loi, amendements, comité | 
+| | **Hansard** (`ourcommons.ca/en/publications`) | Débats et contenu des amendements |
+| | **openparliament.ca** | Interface lisible, historique par député/parti |
+| **Provincial (Québec)** | **Registre des votes** de l'Assemblée nationale (`assnat.qc.ca`) | Vote par projet de loi, **pour/contre/abstention**, par député |
+| | **Journal des débats** | Amendements et débats |
+| **Municipal (Montréal)** | `montreal.ca` > **procès-verbaux** du conseil et des arrondissements ; **Règlements** | Résolutions, règlements adoptés, votes quand consignés |
+
+**Limite connue** : au municipal, les votes individuels ne sont pas toujours
+consignés avec le nom (vote à main levée). Il faut alors s'appuyer sur les
+procès-verbaux et les règlements adoptés, pas sur un tableau nominatif.
+
+## 4. Exemples déjà vérifiés
+
+- **Fédéral** : projet de loi **C-64** (régime d'assurance-médicaments),
+  sanction royale le **10 octobre 2024** ; votes par appel nominal 753 et 794
+  (`ourcommons.ca`).
+- **Provincial** : **loi 21** (laïcité), adoptée le **16 juin 2019**, **73 pour,
+  35 contre, 0 abstention** ; **loi 96** (langue), **78 pour, 29 contre** ;
+  **loi 15** (Santé Québec), adoptée en 2023 (registre des votes 43-1-186).
+- **Municipal** : **Règlement pour une métropole mixte** (« 20-20-20 », logement
+  social/abordable/familial), adopté le **17 novembre 2020**, en vigueur le
+  **1er avril 2021**, modifié depuis.
+
+## 5. Méthode et honnêteté
+
+1. Ne publier un chiffre croisé que si la **source** le donne ; sinon, l'indiquer
+   comme manquant.
+2. Distinguer **promesse**, **action** (vote) et **impact** (résultat mesuré).
+3. Citer le **lien direct** vers le registre de vote, pas seulement le titre du
+   projet de loi.
+4. Signaler l'**erreur écologique** et la **taille d'échantillon**.
+5. Tenir à jour le tableau de dépouillement par niveau (chantier continu).

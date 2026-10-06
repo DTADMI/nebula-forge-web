@@ -70,6 +70,14 @@ Mairie : **Valérie Plante (Projet) 52,14 %**, Denis Coderre (Ensemble) 37,97 %,
 
 **Des promesses aux actes** : le dépouillement des votes du conseil reste à faire ; chantier.
 
+## Dépouillement : votes et amendements
+
+**Sources officielles** : les **procès-verbaux** du conseil municipal et des arrondissements (`montreal.ca`) et le recueil des **règlements**.
+
+Exemple vérifié : le **Règlement pour une métropole mixte** (« 20-20-20 »), adopté le **17 novembre 2020**, en vigueur le **1er avril 2021** - environ 20 % de logements sociaux, 20 % abordables et 20 % familiaux dans les nouveaux projets.
+
+**Limite** : au municipal, les votes ne sont pas toujours **nominatifs** ; on s'appuie sur les procès-verbaux et les règlements adoptés.
+
 ## 3. Notre simulateur : rejouez 2021
 
 Nous avons construit un simulateur où vous entrez votre situation (revenu, propriétaire ou locataire, voitures, quartier) et où chaque programme municipal de 2021 affiche son impact estimé.
