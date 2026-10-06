@@ -13,7 +13,7 @@
 | Statut | Nb | Lot |
 | --- | --- | --- |
 | à travailler | 6 | 1 |
-| partiel | 28 | 2 |
+| partiel | 29 | 2 |
 | complet | 57 | 3 |
 | exempt (sujet grave) | 9 | - |
 
@@ -58,6 +58,7 @@
 | 2 | `planification-democratique-decentralisee-participative` | analytique | partiel | ✔ |
 | 2 | `police-jaywalking-controle-capital` | analytique | partiel | ✔ |
 | 2 | `pourquoi-voter-contre-ses-interets` | analytique | partiel | ✔ |
+| 2 | `pq-au-pouvoir-consequences-probables-quebec` | analytique | partiel | ✔ |
 | 2 | `programme-montreal-politique-socialisme-municipal` | analytique | partiel | ✔ |
 | 2 | `race-non-existence-biologique-construction-sociale` | analytique | partiel |  |
 | 2 | `simulateur-v4-redistribution-quebec-canada` | analytique | partiel | ✔ |
