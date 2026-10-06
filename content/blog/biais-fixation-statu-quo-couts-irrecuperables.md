@@ -110,6 +110,11 @@ Autrement dit : le statu quo n'a pas besoin d'être juste pour tenir. Il a besoi
 6. **Préférer les décisions réversibles et les sondes.** Tester petit, mesurer, ajuster (probe) plutôt que de parier tout d'un coup.
 7. **Changer le cadre et les personnes.** Nouveau point de vue, analogie d'un autre domaine, avis extérieurs (contre le « pas inventé ici » et la pensée de groupe).
 
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : planification démocratique](/glossaire#democratic-planning), [budget participatif](/glossaire#participatory-budget) et [communs](/glossaire#commons).
+> - [Nebula Forge : pourquoi on vote contre ses intérêts](/blog/pourquoi-voter-contre-ses-interets), [le cynisme et le dialogue](/blog/cynisme-intelligence-pose-dialogue) et [les piliers de l'irrationalité](/blog/piliers-irrationalite-humaine-magie-dualisme-simplification).
+
 ## Explorez dans le simulateur
 
 Notre simulateur permet de comparer plusieurs trajectoires politiques **à partir de zéro**, sans partir du système actuel. Manipulez les paramètres, testez des hypothèses, et regardez ce que change un autre point de départ.

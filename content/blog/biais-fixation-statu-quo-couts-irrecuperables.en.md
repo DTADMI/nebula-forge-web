@@ -89,6 +89,11 @@ In other words: the status quo does not need to be right to hold. It needs to be
 6. **Prefer reversible decisions and probes.** Test small, measure, adjust rather than betting everything at once.
 7. **Change the frame and the people.** A new point of view, an analogy from another field, outside opinions (against "not invented here" and groupthink).
 
+> **Further reading**
+>
+> - [NFW glossary: democratic planning](/glossaire#democratic-planning), [participatory budgeting](/glossaire#participatory-budget) and [commons](/glossaire#commons).
+> - [Nebula Forge: why we vote against our interests](/blog/pourquoi-voter-contre-ses-interets), [cynicism and dialogue](/blog/cynisme-intelligence-pose-dialogue) and [the pillars of irrationality](/blog/piliers-irrationalite-humaine-magie-dualisme-simplification).
+
 ## Explore in the simulator
 
 Our simulator lets you compare several policy trajectories **from scratch**, without starting from the current system. Move the parameters, test hypotheses, and watch what a different starting point changes.
