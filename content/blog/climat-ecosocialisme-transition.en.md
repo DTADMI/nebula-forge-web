@@ -61,6 +61,23 @@ Concretely:
 
 The planet has no time to wait for profit to decide. The only adequate answer is **democratic planning** - the end of the market over what keeps us alive.
 
+> **Go deeper: degrowth or green growth? The debate**
+>
+> Two camps face off. Advocates of **green growth** bet on an absolute "decoupling" of GDP from emissions; the most cited systematic reviews show that decoupling, where it exists, is **too weak and too slow** to hold 1.5 °C globally. Degrowthers (Hickel, Jackson) propose reducing the North's **material** production while guaranteeing well-being through redistribution. This is not a "return to candles": it is producing **less and better** - more care and public transit, fewer SUVs and less planned obsolescence. The debate is unsettled, but the **burden of proof** lies with those promising infinite growth on a finite planet.
+>
+> - Jason Hickel and Giorgos Kallis, *Is Green Growth Possible?*, New Political Economy, 2020; Helmut Haberl et al., *A systematic review of the evidence on decoupling*, 2020; Jason Hickel, *Less is More*, 2020; Tim Jackson, *Post Growth*, 2021.
+
+> **Go deeper: ecological planning, and its traps**
+>
+> The idea has an instructive precedent: the USSR **planned industry**, not ecology - it even maximized extraction (the drying of the Aral Sea, massive industrial pollution). Lesson: planning **without democracy** reproduces the productivist logic. That is why ecosocialism insists on **democracy** (assemblies of citizens and workers) rather than an engineer-state. Planning, yes - but **who** plans, and for **whom**, changes everything.
+>
+> - Michael Löwy, *Ecosocialism*, 2011; Joel Kovel, *The Enemy of Nature*, 2002; Kohei Saito, *Marx in the Anthropocene*, 2022; Murray Feshbach and Alfred Friendly, *Ecocide in the USSR*, 1992.
+
+> **Further reading**
+>
+> - [NFW glossary: democratic planning](/glossaire#democratic-planning), [commons](/glossaire#commons) and [food sovereignty](/glossaire#food-sovereignty).
+> - [Nebula Forge: greenwashing and green capitalism](/blog/fausses-solutions-verdissage-capitalisme-vert), [green colonialism](/blog/colonialisme-vert-mythe-eden-africain) and [Quebec 2026, climate and First Nations](/blog/elections-quebec-2026-climat-premieres-nations).
+
 ## Explore in the simulator
 
 The "ecology" module of our simulator models ecological planning and the fossil-fuel phase-out. Activate it and observe.

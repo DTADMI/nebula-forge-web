@@ -80,6 +80,23 @@ Concrètement :
 
 La planète n'a pas le temps d'attendre que le profit se décide. La seule réponse à la hauteur, c'est la **planification démocratique** - la fin du marché sur ce qui nous fait vivre.
 
+> **Approfondir : décroissance ou croissance verte ? Le débat**
+>
+> Deux camps s'affrontent. Les partisans de la **croissance verte** parient sur un « découplage » absolu entre PIB et émissions ; les revues systématiques les plus citées montrent que ce découplage, quand il existe, est **trop faible et trop lent** pour tenir le 1,5 °C à l'échelle mondiale. Les décroissants (Hickel, Jackson) proposent de réduire la production **matérielle** du Nord tout en garantissant le bien-être par la redistribution. Ce n'est pas le « retour à la bougie » : c'est produire **moins et mieux** - plus de soins et de transport collectif, moins de SUV et d'obsolescence programmée. Le débat n'est pas tranché, mais le **fardeau de la preuve** pèse sur ceux qui promettent une croissance infinie sur une planète finie.
+>
+> - Jason Hickel et Giorgos Kallis, *Is Green Growth Possible?*, New Political Economy, 2020 ; Helmut Haberl et al., *A systematic review of the evidence on decoupling*, 2020 ; Jason Hickel, *Less is More*, 2020 ; Tim Jackson, *Post Growth*, 2021.
+
+> **Approfondir : la planification écologique, et ses pièges**
+>
+> L'idée a un précédent instructif : l'URSS a **planifié l'industrie**, pas l'écologie - elle a même maximisé l'extraction (assèchement de la mer d'Aral, pollution industrielle massive). Leçon : une planification **sans démocratie** reproduit la logique productiviste. C'est pourquoi l'écosocialisme insiste sur la **démocratie** (assemblées de citoyen·ne·s et de travailleu·r·se·s) et non sur un État-ingénieur. Planifier, oui - mais **qui** planifie, et pour **qui**, change tout.
+>
+> - Michael Löwy, *Écosocialisme*, 2011 ; Joel Kovel, *The Enemy of Nature*, 2002 ; Kohei Saito, *Marx in the Anthropocene*, 2022 ; Murray Feshbach et Alfred Friendly, *Ecocide in the USSR*, 1992.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : planification démocratique](/glossaire#democratic-planning), [communs](/glossaire#commons) et [souveraineté alimentaire](/glossaire#food-sovereignty).
+> - [Nebula Forge : le verdissage et le capitalisme vert](/blog/fausses-solutions-verdissage-capitalisme-vert), [le colonialisme vert](/blog/colonialisme-vert-mythe-eden-africain) et [le Québec 2026, climat et Premières Nations](/blog/elections-quebec-2026-climat-premieres-nations).
+
 ## Explorez dans le simulateur
 
 Le module « écologie » de notre simulateur modélise la planification écologique et la sortie des fossiles. Activez-le et observez.

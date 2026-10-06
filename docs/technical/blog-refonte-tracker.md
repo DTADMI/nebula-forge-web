@@ -82,15 +82,15 @@
 | 3 | `bataille-non-votants-gauche-campagne-terrain` | narratif | complet | ✔ |
 | 3 | `bouddha-camarade-courants-bouddhiques-mouvements-communistes` | analytique | complet |  |
 | 3 | `business-bien-etre-developpement-personnel-gourous` | satirique | complet | ✔ |
-| 3 | `capitalisme-sante-systeme-medical` | analytique | complet |  |
+| 3 | `capitalisme-sante-systeme-medical` | analytique | complet | ✔ |
 | 3 | `charite-depolitisation-democratie-services-publics` | analytique | complet | ✔ |
 | 3 | `citoyennete-vs-nationalite-residence` | analytique | complet | ✔ |
-| 3 | `climat-ecosocialisme-transition` | analytique | complet |  |
+| 3 | `climat-ecosocialisme-transition` | analytique | complet | ✔ |
 | 3 | `dark-patterns-democratie-directive-premiere` | satirique | complet | ✔ |
 | 3 | `de-marchandiser-services-imposes-etat` | analytique | complet |  |
-| 3 | `democratie-directe-deliberative-conventions-citoyennes-ric` | analytique | complet |  |
+| 3 | `democratie-directe-deliberative-conventions-citoyennes-ric` | analytique | complet | ✔ |
 | 3 | `design-pro-social-anti-extraction-retention` | satirique | complet | ✔ |
-| 3 | `dollar-exposition-neologisme-terme-familier` | analytique | complet |  |
+| 3 | `dollar-exposition-neologisme-terme-familier` | analytique | complet | ✔ |
 | 3 | `droit-de-vote-suffrage-immigration-vote-naissance` | narratif | complet | ✔ |
 | 3 | `eco-regions-bassins-versants-divisions-territoriales` | analytique | complet |  |
 | 3 | `ecole-machine-neoliberalisme-formatage-enfance` | chaleureux | complet | ✔ |

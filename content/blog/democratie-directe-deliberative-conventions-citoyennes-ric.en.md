@@ -88,6 +88,23 @@ For a materialist program, these tools are not reformist gadgets: they are **lev
 
 The lesson from Athens to Porto Alegre is the same: **democracy is not an event that happens every four years. It is a capacity one exercises, or loses.** Neoliberalism confiscated this capacity by reducing it to a ballot. Taking it back - through sortition, initiative, referendum, participatory budgeting - is taking power back, concretely, here and now.
 
+> **Go deeper: what citizens' assemblies really changed**
+>
+> Ireland is the strongest case: an assembly of **99 randomly selected citizens** (2016-2018) on abortion, followed by a referendum passed with **66%** in 2018 - in a country long deeply Catholic. France followed with the **Citizens' Convention for Climate** (150 people, 2019-2020, 149 proposals), but most were **watered down or dropped**, for lack of binding commitment. The lesson is clear: sortition works when the decision is **binding**; advisory, it becomes an **alibi**.
+>
+> - Irish Citizens' Assembly, 2016-2018 reports; *Beyond the ballot box: coupling citizens' assemblies and parliaments in Ireland and France*, Parliamentary Affairs; Citizens' Convention for Climate, *The Proposals*, 2020.
+
+> **Go deeper: the traps of the citizen initiative referendum**
+>
+> The RIC (citizen-initiated referendum) is a tool, not a guarantee. In **California**, the direct initiative has been largely **captured by money**: campaigns running into hundreds of millions of dollars, funded by corporations. In **Switzerland**, the initiative has existed since 1891 (100,000 signatures), but the Federal Council can put forward a **counter-proposal**. The resulting rule: an initiative referendum without **spending caps**, without a **ban on private funding** and without **fair public information** becomes a plebiscite of the best-funded.
+>
+> - California Constitution, Article II; Swiss Federal Chancellery (popular initiative); Ballotpedia (initiative campaign spending).
+
+> **Further reading**
+>
+> - [NFW glossary: participatory budgeting](/glossaire#participatory-budget), [democratic planning](/glossaire#democratic-planning) and [depoliticization](/glossaire#depoliticization).
+> - [Nebula Forge: cynicism and dialogue](/blog/cynisme-intelligence-pose-dialogue) and [voting against our interests](/blog/pourquoi-voter-contre-ses-interets).
+
 ## Explore in the simulator
 
 The "democracy" module of our simulator models participatory budgeting and democratic planning: what a city becomes whose inhabitants decide directly. Activate it and observe.

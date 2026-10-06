@@ -68,6 +68,17 @@ We renamed it **"Djenouma"** (from "djen" = form, "ouma" = breath). Cost: one ne
 
 That is the dollar of exposition, spent in the right place.
 
+> **Go deeper: cognitive load theory (Sweller)**
+>
+> The note builds on working memory; the scholarly formulation is John Sweller's **cognitive load theory** (1988): learning is slowed when material imposes **extraneous** load (information irrelevant to meaning) rather than **intrinsic** load (the heart of the problem). Two useful corollaries: the **worked-example effect** (a concrete example beats an abstract definition) and the **expertise reversal effect** (what helps the beginner can hinder the expert). The "exposure dollar" is the direct application: spend the reader's cognitive budget **where it produces meaning**.
+>
+> - John Sweller, *Cognitive Load During Problem Solving*, Cognitive Science, 1988; Sweller, Ayres and Kalyuga, *Cognitive Load Theory*, 2011; Nelson Cowan, *The magical number 4*, 2001.
+
+> **Further reading**
+>
+> - [NFW glossary: media literacy](/glossaire#media-literacy), [commons](/glossaire#commons) and [ethical AI](/glossaire#ethical-ai).
+> - [Nebula Forge: distillation and AI](/blog/distillation-ia-hypocrisie-capitaliste-imperialiste), [pro-social design](/blog/design-pro-social-anti-extraction-retention) and [rehabilitating not-knowing](/blog/rehabiliter-ne-pas-savoir).
+
 ## The bottom line
 
 > The exposition budget does not forbid inventing. It forbids inventing just anywhere.

@@ -476,6 +476,23 @@ Et ce système se défend tout seul. L'industrie du tabac a caché les dangers d
 
 ---
 
+> **Approfondir : le privé est-il vraiment plus efficace ? Les chiffres**
+>
+> Le système le plus privatisé est aussi le plus cher. Les États-Unis consacrent environ **16 à 18 % de leur PIB** à la santé, contre **11 à 12 %** au Canada, pour une espérance de vie **plus basse** et des dépenses par personne plus élevées. Une part importante part dans les **frais administratifs** (assurances, facturation, autorisations préalables) : Woolhandler, Campbell et Himmelstein les ont estimés à près du double, par personne, aux États-Unis. Autrement dit : plus de marché, plus de coût, moins de résultats. La « concurrence » n'abaisse pas les prix, elle **ajoute un intermédiaire qui prend sa marge**.
+>
+> - OCDE, *Health at a Glance* ; Steffie Woolhandler, Terry Campbell, David Himmelstein, *Costs of Health Care Administration in the United States and Canada*, New England Journal of Medicine, 2003 ; ICIS (CIHI), *Dépenses de santé au Canada*.
+
+> **Approfondir : le complexe médico-industriel**
+>
+> Comme le complexe militaro-industriel décrit par Eisenhower, un **complexe médico-industriel** relie labos, assureurs, cliniques privées et pouvoirs publics. Deux anciens rédacteurs en chef de revues médicales l'ont documenté : Marcia Angell (*The Truth About the Drug Companies*, 2004) et John Abramson (*Sickening*, 2022) montrent un modèle qui **fabrique la maladie puis vend le remède** - prix opaques, marketing, lobbying massif. L'angle **anti-impérial** ajoute les **brevets** et l'accès inégal aux médicaments au Sud (accords TRIPS, vaccins COVID). La santé publique n'est pas naïve à cause des médecins : elle est **capturée** par des intérêts organisés.
+>
+> - Marcia Angell, *The Truth About the Drug Companies*, 2004 ; John Abramson, *Sickening*, 2022 ; OpenSecrets (dépenses de lobbying pharmaceutique) ; OMS, brevets et accès aux médicaments.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : propriété publique](/glossaire#public-ownership), [services universels](/glossaire#universal-basic-services) et [dépolitisation](/glossaire#depoliticization).
+> - [Nebula Forge : la charité et la dépolitisation](/blog/charite-depolitisation-democratie-services-publics) et [le PIB comme mauvais indicateur](/blog/pib-absurdite-indicateur-croissance-bien-etre).
+
 ## Le lien avec nos simulateurs
 
 La crise de la santé n'est pas un accident isolé. Elle est connectée à tous les mécanismes de redistribution que notre [simulateur économique Québec/Canada](/simulator) modélise :

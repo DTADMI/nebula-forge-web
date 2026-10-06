@@ -85,6 +85,17 @@ On l'a renommé **« Djenouma »** (de « djen » = forme, « ouma » = souffle)
 
 C'est le dollar d'exposition, dépensé au bon endroit.
 
+> **Approfondir : la théorie de la charge cognitive (Sweller)**
+>
+> La note s'appuie sur la mémoire de travail ; la formulation savante est la **théorie de la charge cognitive** de John Sweller (1988) : l'apprentissage est freiné quand le matériel impose une charge **extrinsèque** (informations inutiles au sens) plutôt qu'**intrinsèque** (le cœur du problème). Deux corollaires utiles : l'**effet d'exemple travaillé** (un exemple concret vaut mieux qu'une définition abstraite) et l'**effet d'inversion d'expertise** (ce qui aide le débutant peut gêner l'expert). Le « dollar d'exposition » en est l'application directe : dépenser le budget cognitif du lecteur **là où il produit du sens**.
+>
+> - John Sweller, *Cognitive Load During Problem Solving*, Cognitive Science, 1988 ; Sweller, Ayres et Kalyuga, *Cognitive Load Theory*, 2011 ; Nelson Cowan, *The magical number 4*, 2001.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : littératie médiatique](/glossaire#media-literacy), [communs](/glossaire#commons) et [IA éthique](/glossaire#ethical-ai).
+> - [Nebula Forge : la distillation et l'IA](/blog/distillation-ia-hypocrisie-capitaliste-imperialiste), [le design pro-social](/blog/design-pro-social-anti-extraction-retention) et [réhabiliter le ne-pas-savoir](/blog/rehabiliter-ne-pas-savoir).
+
 ## Le point final
 
 > Le budget d'exposition n'interdit pas d'inventer. Il interdit d'inventer n'importe où.

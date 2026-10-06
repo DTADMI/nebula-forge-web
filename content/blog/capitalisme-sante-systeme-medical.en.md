@@ -430,6 +430,23 @@ Amend the Canada Health Act to clarify prohibition on dual billing with automati
 
 ---
 
+> **Go deeper: is the private sector really more efficient? The numbers**
+>
+> The most privatized system is also the most expensive. The United States spends about **16 to 18% of GDP** on health, against **11 to 12%** in Canada, for a **lower** life expectancy and higher spending per person. A large part goes to **administrative costs** (insurance, billing, prior authorizations): Woolhandler, Campbell and Himmelstein estimated them at nearly double, per person, in the United States. In short: more market, more cost, less result. "Competition" does not lower prices, it **adds an intermediary that takes its margin**.
+>
+> - OECD, *Health at a Glance*; Steffie Woolhandler, Terry Campbell, David Himmelstein, *Costs of Health Care Administration in the United States and Canada*, New England Journal of Medicine, 2003; CIHI, *Health Spending in Canada*.
+
+> **Go deeper: the medical-industrial complex**
+>
+> Like the military-industrial complex described by Eisenhower, a **medical-industrial complex** links labs, insurers, private clinics and government. Two former medical-journal editors documented it: Marcia Angell (*The Truth About the Drug Companies*, 2004) and John Abramson (*Sickening*, 2022) show a model that **manufactures illness and then sells the cure** - opaque prices, marketing, massive lobbying. The **anti-imperial** angle adds **patents** and unequal access to medicines in the South (TRIPS, COVID vaccines). Public health is not naive because of doctors: it is **captured** by organized interests.
+>
+> - Marcia Angell, *The Truth About the Drug Companies*, 2004; John Abramson, *Sickening*, 2022; OpenSecrets (pharmaceutical lobbying); WHO, patents and access to medicines.
+
+> **Further reading**
+>
+> - [NFW glossary: public ownership](/glossaire#public-ownership), [universal basic services](/glossaire#universal-basic-services) and [depoliticization](/glossaire#depoliticization).
+> - [Nebula Forge: charity and depoliticization](/blog/charite-depolitisation-democratie-services-publics) and [GDP as a bad indicator](/blog/pib-absurdite-indicateur-croissance-bien-etre).
+
 ## Link With Our Simulators
 
 The health crisis isn't an isolated accident. It's connected to every redistribution mechanism our [Quebec/Canada Economic Simulator](/simulator) models:

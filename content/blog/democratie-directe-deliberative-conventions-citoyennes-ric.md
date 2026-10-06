@@ -111,6 +111,23 @@ Pour un programme matérialiste, ces outils ne sont pas des gadgets réformistes
 
 La leçon d'Athènes à Porto Alegre est la même : **la démocratie n'est pas un événement qui se produit tous les quatre ans. C'est une capacité qu'on exerce, ou qu'on perd.** Le néolibéralisme nous a confisqué cette capacité en la réduisant à un bulletin de vote. La reprendre - par le tirage au sort, l'initiative, le référendum, le budget participatif - c'est reprendre le pouvoir, concrètement, ici et maintenant.
 
+> **Approfondir : ce que les conventions citoyennes ont vraiment changé**
+>
+> L'Irlande est le cas le plus solide : une assemblée de **99 citoyen·ne·s tiré·e·s au sort** (2016-2018) sur l'avortement, suivie d'un référendum adopté à **66 %** en 2018 - dans un pays longtemps très catholique. La France a suivi avec la **Convention citoyenne pour le climat** (150 personnes, 2019-2020, 149 propositions), mais la plupart ont été **édulcorées ou abandonnées**, faute d'engagement contraignant. Leçon nette : le tirage au sort fonctionne quand la décision est **contraignante** ; consultatif, il devient un **alibi**.
+>
+> - Irish Citizens' Assembly, rapports 2016-2018 ; *Beyond the ballot box: coupling citizens' assemblies and parliaments in Ireland and France*, Parliamentary Affairs ; Convention citoyenne pour le climat, *Les propositions*, 2020.
+
+> **Approfondir : les pièges du RIC**
+>
+> Le RIC (référendum d'initiative citoyenne) est un outil, pas une garantie. En **Californie**, l'initiative directe a été largement **capturée par l'argent** : des campagnes à plusieurs centaines de millions de dollars, financées par des entreprises. En **Suisse**, l'initiative existe depuis 1891 (100 000 signatures), mais le Conseil fédéral peut opposer un **contre-projet**. Règle qui en découle : un RIC sans **plafonds de dépenses**, sans **interdiction du financement privé** et sans **information publique équitable** devient le plébiscite des mieux financés.
+>
+> - Constitution de la Californie, article II ; Swiss Federal Chancellery (initiative populaire) ; Ballotpedia (dépenses des campagnes d'initiative).
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : budget participatif](/glossaire#participatory-budget), [planification démocratique](/glossaire#democratic-planning) et [dépolitisation](/glossaire#depoliticization).
+> - [Nebula Forge : le cynisme et le dialogue](/blog/cynisme-intelligence-pose-dialogue) et [voter contre ses intérêts](/blog/pourquoi-voter-contre-ses-interets).
+
 ## Explorez dans le simulateur
 
 Le module « démocratie » de notre simulateur modélise le budget participatif et la planification démocratique : ce que devient une ville dont les habitant·e·s décident directement. Activez-le et observez.
