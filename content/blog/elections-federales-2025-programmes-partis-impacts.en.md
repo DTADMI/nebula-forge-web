@@ -104,6 +104,41 @@ Other highlights: **50%** of blue-collar workers voted Conservative (31% Liberal
 
 **What is still missing - and where to get it**: **income brackets** and **education** do not appear in this tally. The source is the **2025 Canadian Election Study** (n = 20,180 during the campaign, 14,075 after the vote), deposited on **Borealis** (DOI 10.5683/SP4/SSIISF); these crosstabs are obtained by downloading the **microdata** and crossing them (R or Stata). It is a few hours of work, documented in `docs/technical/political-data-sources.md`, not an impossibility.
 
+### Income, education, age and gender (CES 2025 microdata)
+
+Finally, the **individual data**. The **2025 Canadian Election Study** (14,075 post-election respondents) lets us cross *self-reported vote* x income x education x age x gender, weighted. Row shares (%), among major parties:
+
+**Household income**
+
+| Income | Liberal | Conservative | NDP | Bloc | Green | PPC |
+| --- | --- | --- | --- | --- | --- | --- |
+| $60k and under | 46.2 | 31.7 | **10.9** | 8.0 | 2.2 | 1.0 |
+| $60-110k | 45.1 | 37.2 | 7.6 | 7.6 | 1.7 | 0.8 |
+| Over $110k | 46.9 | 37.4 | 6.6 | 6.9 | 1.5 | 0.7 |
+
+**Education**
+
+| Schooling | Liberal | Conservative | NDP | Bloc | Green | PPC |
+| --- | --- | --- | --- | --- | --- | --- |
+| Less than secondary | 41.5 | 39.5 | 7.9 | 8.9 | 1.4 | 0.8 |
+| College/trades | 41.1 | 40.5 | 8.1 | 7.8 | 1.6 | 0.9 |
+| University | **53.7** | 28.7 | 8.5 | 6.1 | 2.1 | 0.9 |
+
+**Age and gender**
+
+| Group | Liberal | Conservative | NDP | Bloc |
+| --- | --- | --- | --- | --- |
+| 18-34 | 46.2 | 33.7 | 10.7 | 6.6 |
+| 35-54 | 40.3 | **40.5** | 8.9 | 7.1 |
+| 55-64 | 45.7 | 36.7 | 7.3 | 7.9 |
+| 65+ | 52.5 | 31.3 | 5.8 | 8.5 |
+| **Men** | 43.9 | 37.9 | 7.2 | 7.9 |
+| **Women** | 48.0 | 33.7 | 9.1 | 7.1 |
+
+**What it says**: **income** does not draw a strong gradient (the NDP is stronger at the bottom, the PPC at the top); **education** weighs heavily (university: Liberal 53.7% vs Conservative 28.7%); **women** and the **65+** lean clearly Liberal; the **35-54** bracket is the tightest.
+
+**Honest caution**: the **self-reported** vote overstates the winner (here the Liberals, ~46% vs 43.76% actual; the Conservatives ~35% vs 41.31%), and this portrait differs from the **actual-count** tally (which shows **young men** more Conservative). The two complement each other: the actual count gives the result, the CES gives the **structure** of the electorates - with its non-response biases. Both series are kept, not merged.
+
 ### Who composes them?
 
 Public profiles, cautiously: **Mark Carney** (Liberal) is a former governor of the Bank of Canada and the Bank of England, with a **Goldman Sachs** past; **Pierre Poilievre** (Conservative) is a career politician; **Jagmeet Singh** (NDP) is a lawyer; **Yves-François Blanchet** (Bloc) is a former Quebec minister; **Elizabeth May** (Green) is an environmentalist. A profile does not determine a policy, but it informs priorities: finance for one, the party for another.

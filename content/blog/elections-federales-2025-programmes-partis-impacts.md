@@ -124,6 +124,41 @@ Autres faits saillants : **50 %** des cols bleus ont voté PCC (31 % PLC, 7 % NP
 
 **Ce qui manque encore - et où le prendre** : les **tranches de revenu** et le **diplôme** ne figurent pas dans ce dépouillement. La source est l'**Étude électorale canadienne 2025** (n = 20 180 en campagne, 14 075 après le vote), déposée sur **Borealis** (DOI 10.5683/SP4/SSIISF) ; ces crosstabs s'obtiennent en téléchargeant les **microdonnées** et en les croisant (R ou Stata). C'est un travail de quelques heures, documenté dans `docs/technical/political-data-sources.md`, pas une impossibilité.
 
+### Revenu, diplôme, âge et genre (microdonnées CES 2025)
+
+Enfin les **données individuelles**. L'**Étude électorale canadienne 2025** (14 075 répondant·e·s après le vote) permet de croiser *vote déclaré* × revenu × diplôme × âge × genre, pondéré. Parts en ligne (%), parmi les partis principaux :
+
+**Revenu du ménage**
+
+| Revenu | Libéral | Conservateur | NPD | Bloc | Vert | PPC |
+| --- | --- | --- | --- | --- | --- | --- |
+| 60 k$ et moins | 46,2 | 31,7 | **10,9** | 8,0 | 2,2 | 1,0 |
+| 60-110 k$ | 45,1 | 37,2 | 7,6 | 7,6 | 1,7 | 0,8 |
+| Plus de 110 k$ | 46,9 | 37,4 | 6,6 | 6,9 | 1,5 | 0,7 |
+
+**Diplôme**
+
+| Scolarité | Libéral | Conservateur | NPD | Bloc | Vert | PPC |
+| --- | --- | --- | --- | --- | --- | --- |
+| Moins que le secondaire | 41,5 | 39,5 | 7,9 | 8,9 | 1,4 | 0,8 |
+| Collégial/technique | 41,1 | 40,5 | 8,1 | 7,8 | 1,6 | 0,9 |
+| Université | **53,7** | 28,7 | 8,5 | 6,1 | 2,1 | 0,9 |
+
+**Âge et genre**
+
+| Groupe | Libéral | Conservateur | NPD | Bloc |
+| --- | --- | --- | --- | --- |
+| 18-34 | 46,2 | 33,7 | 10,7 | 6,6 |
+| 35-54 | 40,3 | **40,5** | 8,9 | 7,1 |
+| 55-64 | 45,7 | 36,7 | 7,3 | 7,9 |
+| 65 et plus | 52,5 | 31,3 | 5,8 | 8,5 |
+| **Hommes** | 43,9 | 37,9 | 7,2 | 7,9 |
+| **Femmes** | 48,0 | 33,7 | 9,1 | 7,1 |
+
+**Ce que ça dit** : le **revenu** ne dessine pas de gradient fort (le NPD est plus fort en bas de l'échelle, le PCC en haut) ; le **diplôme** pèse lourd (université : PLC 53,7 % contre PCC 28,7 %) ; les **femmes** et les **65 ans et plus** penchent nettement libéral ; la tranche **35-54** est la plus serrée.
+
+**Précaution honnête** : le vote **déclaré** surévalue le gagnant (ici le PLC, ~46 % contre 43,76 % au réel ; le PCC ~35 % contre 41,31 %), et ce portrait diffère du dépouillement par **décompte réel** (qui montre les **jeunes hommes** plus conservateurs). Les deux se complètent : le décompte réel donne le résultat, la CES donne la **structure** des électorats - avec ses biais de non-réponse. Les deux séries sont conservées, non fusionnées.
+
 ### Qui les compose ?
 
 Profils publics, avec prudence : **Mark Carney** (PLC) est un ancien gouverneur de la Banque du Canada et de la Banque d'Angleterre, passé par **Goldman Sachs** ; **Pierre Poilievre** (PCC) est un politique de carrière ; **Jagmeet Singh** (NPD) est avocat ; **Yves-François Blanchet** (Bloc) est un ancien ministre québécois ; **Elizabeth May** (Vert) est environnementaliste. Un profil ne détermine pas une politique, mais il informe les priorités : la finance pour l'un, le parti pour l'autre.

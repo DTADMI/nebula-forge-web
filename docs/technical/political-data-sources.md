@@ -71,14 +71,14 @@ procès-verbaux et les règlements adoptés, pas sur un tableau nominatif.
 
 **Obtenu et intégré dans les articles** :
 
-- **Fédéral 2025** : écarts par âge/genre/région, **collet** (cols bleus PCC +19, cols blancs PLC +11), statut d'occupation, personnes racisées (PLC +13), religion, syndicats (dépouillement PoliSci 2025) ; **participation par âge, genre et province** (Élections Canada, CSV ouvert **parsé** : 18-24 : 55,9 %, 65-74 : 77,6 %, femmes 68,5 %, hommes 67,4 %, Québec 68,2 %, tous âges 68,0 %).
+- **Fédéral 2025** : écarts par âge/genre/région, **collet** (cols bleus PCC +19, cols blancs PLC +11), statut d'occupation, personnes racisées (PLC +13), religion, syndicats (dépouillement PoliSci 2025) ; **participation par âge, genre et province** (Élections Canada, CSV ouvert **parsé**) ; **revenu, diplôme, âge et genre** (microdonnées **CES 2025**, fichier `.tab` de la Borealis, DOI 10.5683/SP4/SSIISF, pondéré par `pes25_weight_general_all`, croisé `pes25_votechoice2025` × `cps25_income` × `cps25_education` × `cps25_age_in_years` × `cps25_genderid`).
 - **Provincial 2026** : électorat par âge/genre/région (Nanos, sept. 2026).
 - **Municipal** : revenu médian des ménages par quartier/arrondissement (recensement 2021) mis en regard du clivage est/ouest.
 - **Votes** : loi 21 (73-35), loi 96 (78-29), loi 15, C-64, règlement 20-20-20.
 
 **Reste à obtenir - accès précis (obstacles vérifiés)** :
 
-- **Revenu et diplôme, fédéral** : **CES 2025**, 1 440 variables / 20 180 observations, licence **CC BY-NC 4.0**, fichiers téléchargeables (« Access File ») sur Borealis (DOI 10.5683/SP4/SSIISF) → télécharger puis croiser `vote × revenu × diplôme` (R/Stata). Le *codebook* PDF documente les variables.
+- **Revenu et diplôme, Québec** : les crosstabs Léger/Pallas sont publiés en **PDF** (et les pages agrégateurs `poliwave.com` / `338canada.com/demopolls.htm` sont **rendues en JavaScript** et bloquées en accès automatisé - **403 / page vide**) : à ouvrir **dans un navigateur**. Alternative : croisement recensement × résultats par circonscription.
 - **Revenu et diplôme, Québec** : les crosstabs Léger/Pallas sont publiés en **PDF** (et les pages agrégateurs `poliwave.com` / `338canada.com/demopolls.htm` sont **rendues en JavaScript** et bloquées en accès automatisé - **403 / page vide**) : à ouvrir **dans un navigateur**. La **CES 2025** n'est pas provinciale ; utiliser le module québécois s'il existe, sinon le croisement recensement × résultats par circonscription.
 - **Crosstabs municipaux** : inexistants ; proxy **revenu/occupation par arrondissement**, en signalant l'**erreur écologique**.
 - **Tableaux de vote exhaustifs** : 45e législature (`ourcommons.ca/Members/en/votes`, portail JS à ouvrir au navigateur), 43e législature (registre des votes, accessible), conseil municipal (procès-verbaux).
