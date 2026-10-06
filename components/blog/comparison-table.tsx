@@ -42,6 +42,7 @@ interface ComparisonTableProps {
 
 export function ComparisonTable({ label, children }: ComparisonTableProps) {
   const [activeColumn, setActiveColumn] = useState(1);
+  const [activeRow, setActiveRow] = useState(0);
 
   const topLevel = Children.toArray(children).filter(isElement);
   const head = topLevel.find((child) => child.type === "thead");
@@ -55,8 +56,63 @@ export function ComparisonTable({ label, children }: ComparisonTableProps) {
   const dataColumns = headers.slice(1);
 
   // Pas une comparaison large (ou structure inattendue) : rendu responsive usuel.
-  if (dataColumns.length < 2 || hasColSpan) {
+  if (hasColSpan || dataColumns.length < 1 || bodyRows.length === 0) {
     return <ResponsiveTable label={label}>{children}</ResponsiveTable>;
+  }
+
+  // Tableau a DEUX colonnes (libelle -> valeur) : ce n'est pas une comparaison
+  // large, et le rendu en cartes empilees produit une longue colonne de
+  // panneaux. On le presente en ONGLETS par ligne : un onglet par libelle, le
+  // panneau affiche la valeur. Tableau complet conserve sur contenant large.
+  if (dataColumns.length === 1) {
+    return (
+      <>
+        <div className="hidden sm:block">
+          <ResponsiveTable label={label}>{children}</ResponsiveTable>
+        </div>
+
+        <div className="sm:hidden" data-comparison-tabs data-comparison-tabs-rows>
+          <div
+            role="tablist"
+            aria-label={label}
+            className="flex gap-1.5 overflow-x-auto pb-2 -mx-1 px-1"
+          >
+            {bodyRows.map((row, index) => {
+              const cells = Children.toArray(row.props.children).filter(isElement);
+              const rowLabel = cells[0] ? textOf(cells[0].props.children) : "";
+              const selected = activeRow === index;
+              return (
+                <button
+                  key={`${rowLabel}-${index}`}
+                  role="tab"
+                  type="button"
+                  aria-selected={selected}
+                  onClick={() => setActiveRow(index)}
+                  className={`shrink-0 rounded-full px-3 py-1.5 text-xs font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 ${
+                    selected
+                      ? "bg-primary text-primary-foreground"
+                      : "bg-secondary text-muted-foreground hover:text-foreground"
+                  }`}
+                >
+                  {rowLabel}
+                </button>
+              );
+            })}
+          </div>
+
+          <div
+            role="tabpanel"
+            className="mt-3 rounded-xl border border-border bg-card px-4 py-3 text-sm text-foreground"
+          >
+            {(() => {
+              const row = bodyRows[activeRow];
+              const cells = row ? Children.toArray(row.props.children).filter(isElement) : [];
+              return cells[1] ? cells[1].props.children : null;
+            })()}
+          </div>
+        </div>
+      </>
+    );
   }
 
   return (

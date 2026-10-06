@@ -141,6 +141,13 @@ export function BlogListClient({ posts }: { posts: BlogListPost[] }) {
     if (pageSize !== DEFAULT_SIZE) params.set("size", String(pageSize));
     if (safePage > 1) params.set("page", String(safePage));
     const qs = params.toString();
+    // Memorise la vue de la liste (filtres, tri, page) pour que le retour depuis
+    // un article restaure exactement la meme liste.
+    try {
+      window.sessionStorage.setItem("nfw:blog-list-search", qs ? `?${qs}` : "");
+    } catch {
+      // Navigation privee: on perd seulement le retour exact.
+    }
     window.history.replaceState(null, "", `${window.location.pathname}${qs ? `?${qs}` : ""}`);
   }, [query, activeTab, sort, dateFrom, dateTo, onlyEn, length, pageSize, safePage]);
 

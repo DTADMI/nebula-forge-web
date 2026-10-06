@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import type { ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { ArrowLeft, BookOpen, Calendar, Clock3, Globe, Heart, List, Mail } from "lucide-react";
 import { useI18n } from "@/lib/i18n/provider";
 import { categoryBadgeColor } from "@/lib/blog-category-colors";
@@ -34,6 +34,20 @@ interface BlogArticleProps {
 // instant (no server round-trip, no manual refresh).
 export function BlogArticle({ fr, en, category, dateIso, storageKey }: BlogArticleProps) {
   const { t, locale, setLocale } = useI18n();
+  // Retour vers la liste dans l'etat ou elle etait (filtres, tri, page),
+  // memorise par la liste elle-meme lors de son dernier rendu.
+  const [backHref, setBackHref] = useState("/blog");
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      try {
+        const saved = window.sessionStorage.getItem("nfw:blog-list-search");
+        if (saved) setBackHref(`/blog${saved}`);
+      } catch {
+        // Navigation privee: le lien par defaut reste /blog.
+      }
+    }, 0);
+    return () => window.clearTimeout(timer);
+  }, []);
   const view = locale === "en" && en ? en : fr;
   const hasEn = Boolean(en);
   const displayDate = new Date(dateIso).toLocaleDateString(locale === "fr" ? "fr-CA" : "en-CA", {
@@ -46,7 +60,8 @@ export function BlogArticle({ fr, en, category, dateIso, storageKey }: BlogArtic
     <div className="container mx-auto max-w-6xl px-4 py-10 md:py-16">
       <div className="flex items-center justify-between mb-10">
         <Link
-          href="/blog"
+          href={backHref}
+          data-testid="blog-back-to-list"
           className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-primary"
         >
           <ArrowLeft className="h-3 w-3" />
@@ -178,7 +193,7 @@ export function BlogArticle({ fr, en, category, dateIso, storageKey }: BlogArtic
 
       <div className="mt-12 pt-8 border-t border-border">
         <Link
-          href="/blog"
+          href={backHref}
           className="inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline"
         >
           <ArrowLeft className="h-3 w-3" />
