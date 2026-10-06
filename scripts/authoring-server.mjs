@@ -670,4 +670,13 @@ export {
 // ── Editor UI (self-contained HTML/CSS/JS) ─────────────────────────────────
 
 // Editor UI lives in its own file so it is real HTML/CSS/JS (no template-literal escaping).
-const EDITOR_HTML = fs.readFileSync(path.join(__dirname, "authoring-editor.html"), "utf8");
+// The narration engine is one source shared with the public player
+// (`lib/audio/narration-core.js`). It is inlined here with its `export ` prefixes
+// stripped, so the standalone editor needs no module server and stays
+// byte-identical to what the React player imports.
+const NARRATION_CORE = fs
+  .readFileSync(path.join(__dirname, "..", "lib", "audio", "narration-core.js"), "utf8")
+  .replace(/^export /gm, "");
+const EDITOR_HTML = fs
+  .readFileSync(path.join(__dirname, "authoring-editor.html"), "utf8")
+  .replace("// @@NARRATION_CORE@@", () => NARRATION_CORE);

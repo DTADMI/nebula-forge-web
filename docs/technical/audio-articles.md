@@ -68,6 +68,27 @@ n'est envoyé à un service tiers géré par NFW.
 - **Le lecteur garde le choix.** La vitesse et la voix sont ajustables, ce qu'un
   fichier fixe ne permet pas au-delà du `playbackRate`.
 
+## Moteur partage (narration-core)
+
+La logique de lecture vit dans **un seul module neutre**, sans framework :
+`lib/audio/narration-core.js` (+ `narration-core.d.ts`). Il contient la carte des
+mots (`collectAudioWords`, `wordIndexAtPoint`), le decoupage
+(`splitIntoSpeechChunksWithWordIndex`), la machine a etats et le moteur
+`NarrationEngine` (un segment a la fois, surbrillance, suivi, focus, position).
+
+Deux consommateurs, une seule source :
+
+- le **lecteur public** (`components/blog/blog-audio-player.tsx`) importe le
+  moteur et ne garde que l'UI et le confort de lecture ;
+- l'**editeur d'authoring** (`scripts/authoring-editor.html`, HTML/JS autonome)
+  le recoit **inline** : `scripts/authoring-server.mjs` lit le module, retire les
+  prefixes `export ` et remplace le marqueur `// @@NARRATION_CORE@@` avant de
+  servir la page. Aucun serveur de modules n'est necessaire, et le code reste
+  identique a celui importe par React.
+
+`lib/audio/plain-text.ts` et `lib/audio/word-tracking.ts` ne sont plus que des
+points de re-export, pour ne pas casser les imports existants ni les tests.
+
 ## Composant
 
 `components/blog/blog-audio-player.tsx`, client, **sans dépendance UI** (boutons

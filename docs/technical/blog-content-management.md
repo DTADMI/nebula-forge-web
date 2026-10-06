@@ -238,7 +238,9 @@ Le documenter évite une conformité fictive.
 
 ### Narration (NF-AUDIO-001)
 
-Le lecteur de l'editeur reprend le moteur du lecteur public du blog :
+Le lecteur de l'editeur est le **moteur partage** `lib/audio/narration-core.js`,
+le meme que le lecteur public, injecte par `scripts/authoring-server.mjs`
+(prefixes `export ` retires) :
 
 - lecture **un segment a la fois** et machine a etats `idle | playing | paused`
   (l'ancien `speechSynthesis.speaking`/`paused` ne se reinitialise pas de facon

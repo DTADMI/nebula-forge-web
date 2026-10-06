@@ -19,17 +19,8 @@ import {
 } from 'lucide-react';
 
 import { useI18n } from '@/lib/i18n/provider';
-import {
-  countSpeechWords,
-  splitIntoSpeechChunksWithWordIndex,
-  type SpeechChunk,
-} from '@/lib/audio/plain-text';
-import {
-  collectAudioWords,
-  sliceFromWord,
-  wordIndexAtPoint,
-  type AudioWord,
-} from '@/lib/audio/word-tracking';
+import { countSpeechWords, splitIntoSpeechChunksWithWordIndex } from '@/lib/audio/plain-text';
+import { NarrationEngine, type NarrationMode } from '@/lib/audio/narration-core';
 import { cn } from '@/lib/utils';
 
 export interface BlogAudioPlayerProps {
@@ -92,14 +83,11 @@ const LABEL_KEYS = {
   reset: '',
 } as const;
 
-type PlayMode = 'idle' | 'playing' | 'paused';
 type ReadingTheme = 'default' | 'sepia' | 'contrast';
 
 const DEFAULT_SPEEDS = [0.75, 1, 1.25, 1.5, 2];
 const SLEEP_CHOICES = [0, 5, 15, 30, 60];
 const PREFS_KEY = 'nf-article-audio-prefs';
-const POSITIONS_KEY = 'nf-article-audio-positions';
-const HIGHLIGHT_NAME = 'nf-audio-word';
 
 interface AudioPrefs {
   speed?: number;
@@ -113,11 +101,6 @@ interface AudioPrefs {
   lineHeight?: number;
   letterSpacing?: number;
   theme?: ReadingTheme;
-}
-
-interface SavedPosition {
-  chunk: number;
-  word: number;
 }
 
 const DEFAULTS = {
@@ -162,46 +145,12 @@ function savePrefs(prefs: AudioPrefs): void {
   }
 }
 
-function readPosition(key: string): SavedPosition | null {
-  if (typeof window === 'undefined' || !key) return null;
-  try {
-    const raw = window.localStorage.getItem(POSITIONS_KEY);
-    const map = raw ? (JSON.parse(raw) as Record<string, SavedPosition>) : {};
-    return map[key] ?? null;
-  } catch {
-    return null;
-  }
-}
-
-function savePosition(key: string, position: SavedPosition): void {
-  if (typeof window === 'undefined' || !key) return;
-  try {
-    const raw = window.localStorage.getItem(POSITIONS_KEY);
-    const map = raw ? (JSON.parse(raw) as Record<string, SavedPosition>) : {};
-    map[key] = position;
-    window.localStorage.setItem(POSITIONS_KEY, JSON.stringify(map));
-  } catch {
-    // Private mode: position is simply not remembered.
-  }
-}
-
 /** True when the browser can paint an arbitrary Range without touching the DOM. */
 function supportsHighlights(): boolean {
   if (typeof window === 'undefined') return false;
   const css = CSS as typeof CSS & { highlights?: Map<string, unknown> };
   const HighlightCtor = (window as unknown as { Highlight?: unknown }).Highlight;
   return Boolean(css.highlights && HighlightCtor);
-}
-
-function paintHighlight(range: Range | null): void {
-  const css = CSS as typeof CSS & { highlights?: Map<string, unknown> };
-  const HighlightCtor = (window as unknown as { Highlight?: new (...ranges: Range[]) => unknown }).Highlight;
-  if (!css.highlights || !HighlightCtor) return;
-  if (!range) {
-    css.highlights.delete(HIGHLIGHT_NAME);
-    return;
-  }
-  css.highlights.set(HIGHLIGHT_NAME, new HighlightCtor(range));
 }
 
 export function formatDuration(seconds: number): string {
@@ -211,26 +160,18 @@ export function formatDuration(seconds: number): string {
   return `${minutes}:${String(rest).padStart(2, '0')}`;
 }
 
-const BLOCK_SELECTOR = 'p, li, blockquote, h1, h2, h3, h4, td, figcaption';
-
 /**
- * Accessible, storage-free narration player (NF-AUDIO-001). Copy of the canonical ascent-legacy player; keep the two in sync.
+ * Accessible, storage-free narration player (NF-AUDIO-001).
+ *
+ * The playback engine is shared with the vanilla authoring CMS
+ * (`lib/audio/narration-core.js`): one chunk at a time, an explicit
+ * `idle | playing | paused` state machine, word highlighting, click-to-read,
+ * follow and line focus. This component only owns the UI and the reading
+ * comfort settings, and reads the engine state through callbacks.
  *
  * The article text is read by the browser speech engine (`speechSynthesis`):
- * nothing is stored server-side, nothing goes stale, and there is no storage
- * cost. The player renders only when the device exposes a speech engine, so it
- * adapts to the material conditions of the environment. No autoplay, no
- * tracking.
- *
- * Playback speaks ONE chunk at a time and chains the next from `onend`. State is
- * owned here (`idle | playing | paused`) because `speechSynthesis.speaking` and
- * `paused` do not reliably clear after `pause()`/`cancel()` in Chromium.
- *
- * With a `trackSelector`, the spoken word is highlighted (CSS Custom Highlight
- * API, no DOM mutation), the viewport can follow, and clicking a word resumes
- * from it. Reading comfort (font size, line height, spacing, theme), line focus,
- * speed, voice, pitch, volume, sleep timer, follow and shortcuts are all
- * remembered locally. The reading position is remembered per article.
+ * nothing is stored server-side, nothing goes stale, no storage cost. The player
+ * renders only when the device exposes a speech engine, and never autoplays.
  */
 export function BlogAudioPlayer({
   text,
@@ -243,28 +184,23 @@ export function BlogAudioPlayer({
   labels,
 }: BlogAudioPlayerProps) {
   const { t } = useI18n();
+  const engineRef = React.useRef<NarrationEngine | null>(null);
+  const langRef = React.useRef(lang);
+  const storageKeyRef = React.useRef(storageKey);
+  const fallbackTextRef = React.useRef(text);
+  const voiceRef = React.useRef<SpeechSynthesisVoice | null>(null);
   const rateRef = React.useRef(DEFAULTS.speed);
   const pitchRef = React.useRef(DEFAULTS.pitch);
   const volumeRef = React.useRef(DEFAULTS.volume);
-  const indexRef = React.useRef(0);
-  const wordOffsetRef = React.useRef(0);
-  const chunksRef = React.useRef<SpeechChunk[]>([]);
-  const wordsRef = React.useRef<AudioWord[]>([]);
-  const paragraphStartsRef = React.useRef<number[]>([]);
-  const currentBlockRef = React.useRef<HTMLElement | null>(null);
   const followRef = React.useRef(true);
   const lineFocusRef = React.useRef(false);
-  const modeRef = React.useRef<PlayMode>('idle');
-  const finishedRef = React.useRef(false);
   const sleepStopRef = React.useRef(false);
-  const sleepEndRef = React.useRef(0);
   const keyHandlerRef = React.useRef<(event: KeyboardEvent) => void>(() => {});
-  const speakChunkRef = React.useRef<(index: number, skipWords: number, restart: boolean) => void>(() => {});
 
   const [speechSupported, setSpeechSupported] = React.useState(false);
   const [voices, setVoices] = React.useState<SpeechSynthesisVoice[]>([]);
   const [voiceName, setVoiceName] = React.useState('');
-  const [mode, setMode] = React.useState<PlayMode>('idle');
+  const [mode, setMode] = React.useState<NarrationMode>('idle');
   const [speed, setSpeed] = React.useState(DEFAULTS.speed);
   const [pitch, setPitch] = React.useState(DEFAULTS.pitch);
   const [volume, setVolume] = React.useState(DEFAULTS.volume);
@@ -300,8 +236,38 @@ export function BlogAudioPlayer({
     return merged;
   }, [labels, t]);
 
-  // Detect the speech engine and load voices, preferences and the saved position
-  // after mount, so the server render matches the first client render.
+  // Keep the engine getters fresh without recreating it.
+  React.useEffect(() => {
+    langRef.current = lang;
+  }, [lang]);
+  React.useEffect(() => {
+    storageKeyRef.current = storageKey;
+  }, [storageKey]);
+  React.useEffect(() => {
+    fallbackTextRef.current = text;
+  }, [text]);
+  React.useEffect(() => {
+    rateRef.current = speed;
+  }, [speed]);
+  React.useEffect(() => {
+    pitchRef.current = pitch;
+  }, [pitch]);
+  React.useEffect(() => {
+    volumeRef.current = volume;
+  }, [volume]);
+  React.useEffect(() => {
+    followRef.current = follow;
+  }, [follow]);
+  React.useEffect(() => {
+    lineFocusRef.current = lineFocus;
+  }, [lineFocus]);
+  React.useEffect(() => {
+    const chosen = languageVoices.find((voice) => voice.name === voiceName) ?? pickVoice(voices, lang);
+    voiceRef.current = chosen ?? null;
+  }, [languageVoices, voiceName, voices, lang]);
+
+  // Detect the speech engine and load voices and preferences after mount, so the
+  // server render matches the first client render (no hydration mismatch).
   React.useEffect(() => {
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
     const synth = window.speechSynthesis;
@@ -311,54 +277,27 @@ export function BlogAudioPlayer({
       setSpeechSupported(true);
       update();
       const prefs = readPrefs();
-      if (typeof prefs.speed === 'number') {
-        setSpeed(prefs.speed);
-        rateRef.current = prefs.speed;
-      }
-      if (typeof prefs.pitch === 'number') {
-        setPitch(prefs.pitch);
-        pitchRef.current = prefs.pitch;
-      }
-      if (typeof prefs.volume === 'number') {
-        setVolume(prefs.volume);
-        volumeRef.current = prefs.volume;
-      }
+      if (typeof prefs.speed === 'number') setSpeed(prefs.speed);
+      if (typeof prefs.pitch === 'number') setPitch(prefs.pitch);
+      if (typeof prefs.volume === 'number') setVolume(prefs.volume);
       if (typeof prefs.voiceName === 'string') setVoiceName(prefs.voiceName);
-      if (typeof prefs.follow === 'boolean') {
-        setFollow(prefs.follow);
-        followRef.current = prefs.follow;
-      }
+      if (typeof prefs.follow === 'boolean') setFollow(prefs.follow);
       if (typeof prefs.shortcuts === 'boolean') setShortcuts(prefs.shortcuts);
-      if (typeof prefs.lineFocus === 'boolean') {
-        setLineFocus(prefs.lineFocus);
-        lineFocusRef.current = prefs.lineFocus;
-      }
+      if (typeof prefs.lineFocus === 'boolean') setLineFocus(prefs.lineFocus);
       if (typeof prefs.fontSize === 'number') setFontSize(prefs.fontSize);
       if (typeof prefs.lineHeight === 'number') setLineHeight(prefs.lineHeight);
       if (typeof prefs.letterSpacing === 'number') setLetterSpacing(prefs.letterSpacing);
       if (prefs.theme) setTheme(prefs.theme);
       if (trackSelector) setTracking(Boolean(document.querySelector(trackSelector)));
       setCanHighlight(supportsHighlights());
-      if (storageKey) {
-        const saved = readPosition(storageKey);
-        if (saved && Number.isFinite(saved.chunk)) {
-          indexRef.current = Math.max(0, saved.chunk);
-          wordOffsetRef.current = Math.max(0, saved.word ?? 0);
-          setChunkIndex(indexRef.current);
-          setHasSavedPosition(true);
-        }
-      }
     }, 0);
     return () => {
       window.clearTimeout(timer);
       synth.removeEventListener?.('voiceschanged', update);
     };
-  }, [trackSelector, storageKey]);
+  }, [trackSelector]);
 
   React.useEffect(() => {
-    rateRef.current = speed;
-    followRef.current = follow;
-    lineFocusRef.current = lineFocus;
     if (speechSupported) {
       savePrefs({
         speed,
@@ -374,20 +313,40 @@ export function BlogAudioPlayer({
         theme,
       });
     }
-  }, [
-    speed,
-    voiceName,
-    follow,
-    shortcuts,
-    lineFocus,
-    pitch,
-    volume,
-    fontSize,
-    lineHeight,
-    letterSpacing,
-    theme,
-    speechSupported,
-  ]);
+  }, [speed, voiceName, follow, shortcuts, lineFocus, pitch, volume, fontSize, lineHeight, letterSpacing, theme, speechSupported]);
+
+  // The shared engine owns playback, highlighting, follow and position. It is
+  // recreated when the article (storage key) or the tracked root changes, which
+  // stops the previous narration and restores the new article's position.
+  React.useEffect(() => {
+    if (!speechSupported) return;
+    const engine = new NarrationEngine({
+      getRoot: () => (trackSelector ? document.querySelector(trackSelector) : null),
+      getFallbackText: () => (fallbackTextRef.current ? String(fallbackTextRef.current) : ''),
+      getLang: () => langRef.current,
+      getVoice: () => voiceRef.current,
+      getRate: () => rateRef.current,
+      getPitch: () => pitchRef.current,
+      getVolume: () => volumeRef.current,
+      isFollow: () => followRef.current,
+      isLineFocus: () => lineFocusRef.current,
+      shouldStopAfterChunk: () => sleepStopRef.current,
+      getPositionKey: () => storageKeyRef.current ?? '',
+      onMode: (next) => setMode(next),
+      onProgress: (index, total) => {
+        setChunkIndex(index);
+        setChunkTotal(total);
+      },
+    });
+    engineRef.current = engine;
+    engine.restore();
+    setChunkIndex(engine.index);
+    setHasSavedPosition(engine.index > 0 || engine.wordOffset > 0);
+    return () => {
+      engine.destroy();
+      engineRef.current = null;
+    };
+  }, [speechSupported, trackSelector, storageKey]);
 
   // Apply reading comfort to the article body (external DOM, not React state).
   React.useEffect(() => {
@@ -403,28 +362,26 @@ export function BlogAudioPlayer({
     else root.removeAttribute('data-audio-line-focus');
   }, [trackSelector, fontSize, lineHeight, letterSpacing, theme, lineFocus]);
 
-  React.useEffect(() => {
-    return () => {
-      if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-        window.speechSynthesis.cancel();
-      }
-      paintHighlight(null);
-      if (storageKey) savePosition(storageKey, { chunk: indexRef.current, word: wordOffsetRef.current });
-    };
-  }, [storageKey]);
-
-  // Sleep timer: countdown only while a delay is set. Stops at the end of the
-  // current sentence (checked in `onend`), never mid-sentence.
+  // Sleep timer: countdown only while a delay is set. The engine stops at the
+  // end of the current sentence when `sleepStopRef` turns true.
   React.useEffect(() => {
     if (sleepMinutes <= 0) return;
-    sleepEndRef.current = Date.now() + sleepMinutes * 60_000;
+    const end = Date.now() + sleepMinutes * 60_000;
     const timer = window.setInterval(() => {
-      const left = Math.max(0, Math.round((sleepEndRef.current - Date.now()) / 1000));
+      const left = Math.max(0, Math.round((end - Date.now()) / 1000));
       setSleepRemaining(left);
       if (left <= 0) sleepStopRef.current = true;
     }, 1000);
     return () => window.clearInterval(timer);
   }, [sleepMinutes]);
+
+  React.useEffect(() => {
+    if (mode === 'paused' && sleepStopRef.current) {
+      sleepStopRef.current = false;
+      setSleepMinutes(0);
+      setSleepRemaining(0);
+    }
+  }, [mode]);
 
   // Track whether the reader selected text inside the article (for "read selection").
   React.useEffect(() => {
@@ -432,255 +389,37 @@ export function BlogAudioPlayer({
     const onSelectionChange = () => {
       const selection = window.getSelection();
       const root = document.querySelector(trackSelector);
-      const text = selection?.toString().trim() ?? '';
-      setHasSelection(
-        Boolean(text && selection?.anchorNode && root && root.contains(selection.anchorNode)),
-      );
+      const selected = selection?.toString().trim() ?? '';
+      setHasSelection(Boolean(selected && selection?.anchorNode && root && root.contains(selection.anchorNode)));
     };
     document.addEventListener('selectionchange', onSelectionChange);
     return () => document.removeEventListener('selectionchange', onSelectionChange);
   }, [trackSelector]);
-
-  /** Build the chunk list (word map + paragraph starts when tracking). */
-  const buildChunks = React.useCallback((): SpeechChunk[] => {
-    if (trackSelector) {
-      const root = document.querySelector(trackSelector);
-      if (root) {
-        const map = collectAudioWords(root);
-        wordsRef.current = map.words;
-        const domChunks = splitIntoSpeechChunksWithWordIndex(map.text);
-        if (domChunks.length) {
-          const starts: number[] = [];
-          let previous: Element | null = null;
-          for (let i = 0; i < domChunks.length; i += 1) {
-            const word = map.words[domChunks[i].firstWordIndex];
-            const block = word?.range.startContainer.parentElement?.closest(BLOCK_SELECTOR) ?? null;
-            if (block && block !== previous) {
-              starts.push(i);
-              previous = block;
-            }
-          }
-          paragraphStartsRef.current = starts.length ? starts : domChunks.map((_, i) => i);
-          return domChunks;
-        }
-      }
-    }
-    wordsRef.current = [];
-    paragraphStartsRef.current = [];
-    const source = (text ?? '').replace(/\s+/g, ' ').trim();
-    return source ? splitIntoSpeechChunksWithWordIndex(source) : [];
-  }, [text, trackSelector]);
 
   const estimatedTotal = React.useMemo(
     () => splitIntoSpeechChunksWithWordIndex((text ?? '').replace(/\s+/g, ' ').trim()).length,
     [text],
   );
   const totalChunks = chunkTotal || estimatedTotal;
-
   const totalWords = React.useMemo(() => countSpeechWords(text ?? ''), [text]);
-
-  // Rough time estimate: remaining words / (spoken words per minute x rate).
   const remainingSeconds = React.useMemo(() => {
     if (!totalChunks) return 0;
     const wordsLeft = Math.max(0, Math.round(totalWords * (1 - chunkIndex / totalChunks)));
-    const wordsPerMinute = 150 * (speed || 1);
-    return (wordsLeft / wordsPerMinute) * 60;
+    return (wordsLeft / (150 * (speed || 1))) * 60;
   }, [totalWords, totalChunks, chunkIndex, speed]);
 
-  /** Paint a word range (or the whole chunk when boundary events never fire). */
-  const paint = React.useCallback((fromWord: number, toWord: number) => {
-    const words = wordsRef.current;
-    if (!words.length || fromWord < 0 || fromWord >= words.length) {
-      paintHighlight(null);
-      return;
-    }
-    const last = Math.min(Math.max(toWord, fromWord), words.length - 1);
-    const range = document.createRange();
-    range.setStart(words[fromWord].range.startContainer, words[fromWord].range.startOffset);
-    range.setEnd(words[last].range.endContainer, words[last].range.endOffset);
-    paintHighlight(range);
-    if (lineFocusRef.current) {
-      const block = words[fromWord].range.startContainer.parentElement?.closest(BLOCK_SELECTOR) as HTMLElement | null;
-      if (block !== currentBlockRef.current) {
-        currentBlockRef.current?.classList.remove('nf-audio-current');
-        block?.classList.add('nf-audio-current');
-        currentBlockRef.current = block;
-      }
-    }
-    if (!followRef.current) return;
-    const rect = range.getBoundingClientRect();
-    const margin = window.innerHeight * 0.25;
-    if (rect.top < margin || rect.bottom > window.innerHeight - margin) {
-      const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-      words[fromWord].range.startContainer.parentElement?.scrollIntoView({
-        block: 'center',
-        behavior: reduced ? 'auto' : 'smooth',
-      });
-    }
+  const toggle = React.useCallback(() => {
+    setFailed(false);
+    engineRef.current?.toggle();
   }, []);
 
-  const persistPosition = React.useCallback(() => {
-    if (storageKey) savePosition(storageKey, { chunk: indexRef.current, word: wordOffsetRef.current });
-  }, [storageKey]);
+  const skipTo = React.useCallback((index: number) => {
+    engineRef.current?.seek(index);
+  }, []);
 
-  /** Speak a single chunk, chaining the next one from `onend`. */
-  const speakChunk = React.useCallback(
-    (index: number, skipWords: number, restart: boolean) => {
-      const synth = window.speechSynthesis;
-      const chunks = chunksRef.current;
-      if (index >= chunks.length) {
-        finishedRef.current = true;
-        modeRef.current = 'idle';
-        setMode('idle');
-        paintHighlight(null);
-        persistPosition();
-        return;
-      }
-      const spoken = sliceFromWord(chunks[index].text, skipWords);
-      const baseWord = chunks[index].firstWordIndex + skipWords;
-      const chosen = languageVoices.find((voice) => voice.name === voiceName) ?? pickVoice(voices, lang);
-      const utterance = new SpeechSynthesisUtterance(spoken);
-      utterance.lang = lang === 'fr' ? 'fr-CA' : 'en-CA';
-      utterance.rate = rateRef.current;
-      utterance.pitch = pitchRef.current;
-      utterance.volume = volumeRef.current;
-      if (chosen) {
-        utterance.voice = chosen;
-        utterance.lang = chosen.lang;
-      }
-      utterance.onstart = () => {
-        indexRef.current = index;
-        wordOffsetRef.current = skipWords;
-        setChunkIndex(index);
-        const next = chunks[index + 1]?.firstWordIndex;
-        paint(baseWord, (next ?? wordsRef.current.length) - 1);
-      };
-      utterance.onboundary = (event) => {
-        if (event.name && event.name !== 'word') return;
-        const local = countSpeechWords(spoken.slice(0, event.charIndex));
-        wordOffsetRef.current = skipWords + local;
-        paint(baseWord + local, baseWord + local);
-      };
-      utterance.onend = () => {
-        if (sleepStopRef.current) {
-          sleepStopRef.current = false;
-          setSleepMinutes(0);
-          setSleepRemaining(0);
-          if (typeof window !== 'undefined' && 'speechSynthesis' in window) window.speechSynthesis.cancel();
-          modeRef.current = 'paused';
-          setMode('paused');
-          setHasSavedPosition(true);
-          persistPosition();
-          return;
-        }
-        if (modeRef.current === 'playing') {
-          speakChunkRef.current(index + 1, 0, false);
-        } else {
-          persistPosition();
-        }
-      };
-      utterance.onerror = (event) => {
-        if (event.error === 'interrupted' || event.error === 'canceled') return;
-        setFailed(true);
-        modeRef.current = 'idle';
-        setMode('idle');
-      };
-      if (restart) {
-        // Chromium quirk: `cancel()` does not always clear a paused engine, and
-        // an immediate `speak()` after `cancel()` can be dropped. Resume on the
-        // next macrotask, then speak, so a restart always produces sound.
-        synth.cancel();
-        window.setTimeout(() => {
-          if (modeRef.current !== 'playing') return;
-          synth.resume();
-          synth.speak(utterance);
-        }, 0);
-      } else {
-        synth.speak(utterance);
-      }
-    },
-    [paint, languageVoices, voiceName, voices, lang, persistPosition],
-  );
-
-  React.useEffect(() => {
-    speakChunkRef.current = speakChunk;
-  });
-
-  const speakFrom = React.useCallback(
-    (startChunk: number, skipWords = 0) => {
-      if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
-      const chunks = buildChunks();
-      chunksRef.current = chunks;
-      setChunkTotal(chunks.length);
-      if (!chunks.length) return;
-      modeRef.current = 'playing';
-      finishedRef.current = false;
-      setMode('playing');
-      paintHighlight(null);
-      speakChunk(Math.max(0, Math.min(startChunk, chunks.length - 1)), Math.max(0, skipWords), true);
-    },
-    [buildChunks, speakChunk],
-  );
-
-  const saveAndPause = React.useCallback(() => {
-    if (typeof window !== 'undefined' && 'speechSynthesis' in window) window.speechSynthesis.cancel();
-    modeRef.current = 'paused';
-    setMode('paused');
-    setHasSavedPosition(true);
-    persistPosition();
-  }, [persistPosition]);
-
-  const toggle = React.useCallback(() => {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
-    if (modeRef.current === 'playing') {
-      saveAndPause();
-      return;
-    }
-    if (modeRef.current === 'paused') {
-      speakFrom(indexRef.current, wordOffsetRef.current);
-      return;
-    }
-    speakFrom(finishedRef.current ? 0 : indexRef.current, finishedRef.current ? 0 : wordOffsetRef.current);
-  }, [saveAndPause, speakFrom]);
-
-  const skipTo = React.useCallback(
-    (index: number) => {
-      const total = chunksRef.current.length || buildChunks().length;
-      const target = Math.max(0, Math.min(index, Math.max(0, total - 1)));
-      if (modeRef.current === 'idle') {
-        chunksRef.current = chunksRef.current.length ? chunksRef.current : buildChunks();
-        setChunkTotal(chunksRef.current.length);
-        indexRef.current = target;
-        wordOffsetRef.current = 0;
-        setChunkIndex(target);
-        paint(chunksRef.current[target]?.firstWordIndex ?? -1, chunksRef.current[target]?.firstWordIndex ?? -1);
-        return;
-      }
-      speakFrom(target, 0);
-    },
-    [buildChunks, speakFrom, paint],
-  );
-
-  const jumpParagraph = React.useCallback(
-    (direction: number) => {
-      const starts = paragraphStartsRef.current.length
-        ? paragraphStartsRef.current
-        : (chunksRef.current.length ? chunksRef.current : buildChunks()).map((_, i) => i);
-      const current = indexRef.current;
-      if (direction < 0) {
-        const previous = [...starts].reverse().find((start) => start < current);
-        skipTo(previous ?? 0);
-      } else {
-        const next = starts.find((start) => start > current);
-        if (next !== undefined) skipTo(next);
-      }
-    },
-    [buildChunks, skipTo],
-  );
-
-  const restartIfActive = React.useCallback(() => {
-    if (modeRef.current !== 'idle') speakFrom(indexRef.current, wordOffsetRef.current);
-  }, [speakFrom]);
+  const jumpParagraph = React.useCallback((direction: number) => {
+    engineRef.current?.jumpParagraph(direction);
+  }, []);
 
   const stepSpeed = React.useCallback(
     (direction: number) => {
@@ -689,60 +428,32 @@ export function BlogAudioPlayer({
       if (next !== undefined && next !== speed) {
         rateRef.current = next;
         setSpeed(next);
-        restartIfActive();
+        const engine = engineRef.current;
+        if (engine && engine.mode !== 'idle') engine.play(engine.index, engine.wordOffset);
       }
     },
-    [speeds, speed, restartIfActive],
+    [speeds, speed],
   );
 
+  const restartIfActive = React.useCallback(() => {
+    const engine = engineRef.current;
+    if (engine && engine.mode !== 'idle') engine.play(engine.index, engine.wordOffset);
+  }, []);
+
   const previewVoice = React.useCallback(() => {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
-    const synth = window.speechSynthesis;
-    synth.cancel();
-    paintHighlight(null);
-    modeRef.current = 'idle';
-    setMode('idle');
-    const chosen = languageVoices.find((voice) => voice.name === voiceName) ?? pickVoice(voices, lang);
     const sample = lang === 'fr' ? 'Voici la voix sélectionnée pour la lecture.' : 'This is the selected reading voice.';
-    const utterance = new SpeechSynthesisUtterance(sample);
-    utterance.lang = chosen?.lang ?? (lang === 'fr' ? 'fr-CA' : 'en-CA');
-    utterance.rate = rateRef.current;
-    utterance.pitch = pitchRef.current;
-    utterance.volume = volumeRef.current;
-    if (chosen) utterance.voice = chosen;
-    synth.resume();
-    synth.speak(utterance);
-  }, [languageVoices, voiceName, voices, lang]);
+    engineRef.current?.speakText(sample);
+  }, [lang]);
 
   const readSelection = React.useCallback(() => {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
     const selected = window.getSelection()?.toString().trim();
-    if (!selected) return;
-    const synth = window.speechSynthesis;
-    synth.cancel();
-    paintHighlight(null);
-    modeRef.current = 'idle';
-    setMode('idle');
-    const chosen = languageVoices.find((voice) => voice.name === voiceName) ?? pickVoice(voices, lang);
-    const utterance = new SpeechSynthesisUtterance(selected);
-    utterance.lang = chosen?.lang ?? (lang === 'fr' ? 'fr-CA' : 'en-CA');
-    utterance.rate = rateRef.current;
-    utterance.pitch = pitchRef.current;
-    utterance.volume = volumeRef.current;
-    if (chosen) utterance.voice = chosen;
-    synth.resume();
-    synth.speak(utterance);
-  }, [languageVoices, voiceName, voices, lang]);
+    if (selected) engineRef.current?.speakText(selected);
+  }, []);
 
   const setSleep = React.useCallback((minutes: number) => {
     setSleepMinutes(minutes);
-    if (minutes > 0) {
-      sleepEndRef.current = Date.now() + minutes * 60_000;
-      setSleepRemaining(minutes * 60);
-    } else {
-      setSleepRemaining(0);
-      sleepStopRef.current = false;
-    }
+    sleepStopRef.current = false;
+    setSleepRemaining(minutes > 0 ? minutes * 60 : 0);
   }, []);
 
   const resetComfort = React.useCallback(() => {
@@ -759,21 +470,14 @@ export function BlogAudioPlayer({
       const target = event.target as Element | null;
       if (!target || !target.closest(trackSelector)) return;
       if (target.closest('a') || target.closest('button')) return;
-      if (!wordsRef.current.length) chunksRef.current = buildChunks();
-      if (!wordsRef.current.length) return;
-      const word = wordIndexAtPoint(wordsRef.current, event.clientX, event.clientY);
-      if (word < 0) return;
-      const chunks = chunksRef.current;
-      let chunk = 0;
-      for (let i = 0; i < chunks.length; i += 1) {
-        if (chunks[i].firstWordIndex <= word) chunk = i;
-        else break;
-      }
-      speakFrom(chunk, Math.max(0, word - chunks[chunk].firstWordIndex));
+      const engine = engineRef.current;
+      if (!engine) return;
+      const word = engine.wordIndexAtPoint(event.clientX, event.clientY);
+      if (word >= 0) engine.playFromWord(word);
     };
     document.addEventListener('click', onClick);
     return () => document.removeEventListener('click', onClick);
-  }, [speechSupported, trackSelector, buildChunks, speakFrom]);
+  }, [speechSupported, trackSelector]);
 
   // Keyboard shortcuts. Reassigned after every render so the window listener
   // never goes stale; the listener itself is added once per enable toggle.
@@ -782,6 +486,8 @@ export function BlogAudioPlayer({
       if (event.metaKey || event.ctrlKey || event.altKey) return;
       const target = event.target as HTMLElement | null;
       if (target && (target.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName))) return;
+      const engine = engineRef.current;
+      if (!engine) return;
       switch (event.key) {
         case ' ':
           event.preventDefault();
@@ -789,11 +495,11 @@ export function BlogAudioPlayer({
           break;
         case 'ArrowLeft':
           event.preventDefault();
-          skipTo(indexRef.current - 1);
+          engine.skip(-1);
           break;
         case 'ArrowRight':
           event.preventDefault();
-          skipTo(indexRef.current + 1);
+          engine.skip(1);
           break;
         case 'PageUp':
           event.preventDefault();
@@ -821,10 +527,10 @@ export function BlogAudioPlayer({
           break;
         case 'Home':
           event.preventDefault();
-          speakFrom(0, 0);
+          engine.restart();
           break;
         case 'Escape':
-          saveAndPause();
+          engine.pause();
           break;
       }
     };
@@ -871,7 +577,7 @@ export function BlogAudioPlayer({
           <div className="flex items-center gap-1">
             <button
               type="button"
-              onClick={() => skipTo(indexRef.current - 1)}
+              onClick={() => skipTo(chunkIndex - 1)}
               aria-label={L.skipBack}
               disabled={failed}
               className={cn(iconButton, 'text-foreground hover:bg-muted')}
@@ -880,7 +586,7 @@ export function BlogAudioPlayer({
             </button>
             <button
               type="button"
-              onClick={() => skipTo(indexRef.current + 1)}
+              onClick={() => skipTo(chunkIndex + 1)}
               aria-label={L.skipForward}
               disabled={failed}
               className={cn(iconButton, 'text-foreground hover:bg-muted')}
@@ -889,7 +595,7 @@ export function BlogAudioPlayer({
             </button>
             <button
               type="button"
-              onClick={() => speakFrom(0, 0)}
+              onClick={() => engineRef.current?.restart()}
               aria-label={L.restart}
               disabled={failed}
               className={cn(iconButton, 'text-foreground hover:bg-muted')}
@@ -955,10 +661,7 @@ export function BlogAudioPlayer({
                 aria-label={L.lineFocus}
                 aria-pressed={lineFocus}
                 title={L.lineFocus}
-                className={cn(
-                  toggleButton,
-                  lineFocus ? 'bg-primary/15 text-primary' : 'text-muted-foreground hover:bg-muted',
-                )}
+                className={cn(toggleButton, lineFocus ? 'bg-primary/15 text-primary' : 'text-muted-foreground hover:bg-muted')}
               >
                 <Type aria-hidden="true" className="h-4 w-4" />
               </button>
@@ -978,7 +681,10 @@ export function BlogAudioPlayer({
           {languageVoices.length > 0 ? (
             <select
               value={voiceName}
-              onChange={(event) => setVoiceName(event.target.value)}
+              onChange={(event) => {
+                setVoiceName(event.target.value);
+                restartIfActive();
+              }}
               aria-label={L.voice}
               className={cn(fieldClass, 'h-9 max-w-36')}
             >

@@ -1,0 +1,139 @@
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+
+import { NarrationEngine } from "@/lib/audio/narration-core";
+
+class FakeUtterance {
+  text: string;
+  lang = "";
+  rate = 1;
+  pitch = 1;
+  volume = 1;
+  voice: SpeechSynthesisVoice | null = null;
+  onstart: (() => void) | null = null;
+  onend: (() => void) | null = null;
+  onboundary: ((event: { name?: string; charIndex: number }) => void) | null = null;
+  onerror: ((event: { error: string }) => void) | null = null;
+  constructor(text: string) {
+    this.text = text;
+  }
+}
+
+let spoken: FakeUtterance[];
+let progress: Array<[number, number]>;
+
+/** Four long sentences -> at least two 240-char chunks. */
+function longText() {
+  return ["a", "b", "c", "d"].map((letter) => `${letter.repeat(99)}.`).join(" ");
+}
+
+function installSpeechMock() {
+  spoken = [];
+  const synth = {
+    speaking: false,
+    paused: false,
+    speak: (utterance: FakeUtterance) => {
+      spoken.push(utterance);
+    },
+    cancel: () => {
+      /* the queue is tracked through `spoken` */
+    },
+    resume: () => {},
+    pause: () => {},
+    getVoices: () => [],
+  };
+  Object.defineProperty(window, "speechSynthesis", { value: synth, configurable: true });
+  Object.defineProperty(window, "SpeechSynthesisUtterance", { value: FakeUtterance, configurable: true });
+  Object.defineProperty(window, "Highlight", { value: class {}, configurable: true });
+  Object.defineProperty(window, "CSS", {
+    value: { highlights: new Map<string, unknown>() },
+    configurable: true,
+  });
+}
+
+function makeEngine(root: Element) {  progress = [];
+  return new NarrationEngine({
+    getRoot: () => root,
+    getFallbackText: () => "",
+    getLang: () => "fr",
+    getRate: () => 1,
+    getVoice: () => null,
+    onProgress: (index, total) => progress.push([index, total]),
+  });
+}
+
+describe("NarrationEngine (shared engine, NF-AUDIO-001)", () => {
+  beforeEach(() => {
+    vi.useFakeTimers();
+    document.body.innerHTML = "";
+    installSpeechMock();
+  });
+
+  afterEach(() => {
+    vi.useRealTimers();
+  });
+
+  it("speaks one chunk at a time and chains the next from onend", () => {
+    document.body.innerHTML = `<div id='root'><p>${longText()}</p></div>`;
+    const engine = makeEngine(document.getElementById("root")!);
+
+    engine.play();
+    vi.runAllTimers();
+    expect(engine.mode).toBe("playing");
+    expect(engine.total).toBeGreaterThan(1);
+    expect(spoken).toHaveLength(1);
+
+    spoken[0].onstart?.();
+    expect(progress.at(-1)?.[1]).toBe(engine.total);
+
+    spoken[0].onend?.();
+    // The next chunk starts only after the first one ends: never a long queue.
+    expect(spoken).toHaveLength(2);
+    expect(spoken[1].text).not.toBe(spoken[0].text);
+  });
+
+  it("pauses and remembers the position, then resumes from there", () => {
+    document.body.innerHTML = `<div id='root'><p>${longText()}</p></div>`;
+    const engine = makeEngine(document.getElementById("root")!);
+
+    engine.play();
+    vi.runAllTimers();
+    spoken[0].onstart?.();
+    spoken[0].onend?.();
+    const secondText = spoken[1].text;
+    spoken[1].onstart?.();
+
+    engine.pause();
+    expect(engine.mode).toBe("paused");
+    const index = engine.index;
+
+    engine.toggle();
+    vi.runAllTimers();
+    expect(engine.mode).toBe("playing");
+    expect(engine.index).toBe(index);
+    expect(spoken.at(-1)?.text).toBe(secondText);
+  });
+
+  it("starts at the clicked word", () => {
+    document.body.innerHTML = "<div id='root'><p>alpha beta gamma delta</p></div>";
+    const root = document.getElementById("root")!;
+    const engine = makeEngine(root);
+    engine.build();
+    const target = engine.words.findIndex((word) => word.text === "gamma");
+    expect(target).toBeGreaterThanOrEqual(0);
+
+    engine.playFromWord(target);
+    vi.runAllTimers();
+    expect(spoken.at(-1)?.text.startsWith("gamma")).toBe(true);
+  });
+
+  it("writes the spoken word into a custom highlight", () => {
+    document.body.innerHTML = "<div id='root'><p>alpha beta gamma</p></div>";
+    const engine = makeEngine(document.getElementById("root")!);
+    engine.play();
+    vi.runAllTimers();
+    spoken[0].onstart?.();
+    spoken[0].onboundary?.({ name: "word", charIndex: 0 });
+    const highlights = (window.CSS as unknown as { highlights: Map<string, unknown> }).highlights;
+    expect(highlights.has("nf-audio-word")).toBe(true);
+  });
+});
