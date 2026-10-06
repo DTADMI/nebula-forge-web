@@ -11,7 +11,7 @@ social.
 
 | Source | Ce qu'on y trouve | Accès |
 | --- | --- | --- |
-| **Élections Canada** | Résultats officiels, données ouvertes (CSV), résultats par bureau de vote | `elections.ca` > Résultats officiels ; données ouvertes |
+| **Élections Canada** | Résultats officiels, données ouvertes (CSV), résultats par bureau de vote ; **participation par âge/genre/province** | `elections.ca` ; `open.canada.ca` (CSV `turnout_by_age_gender_and_province_ge38_ge45.csv`) ; **script reproductible** `scripts/political-data/turnout-by-age.mjs` |
 | **Élections Québec** | Résultats, statistiques, taux de participation par circonscription | `electionsquebec.qc.ca/resultats-et-statistiques` |
 | **Étude électorale canadienne (CES)** | Enquête post-électorale avec variables de revenu, diplôme, âge, langue, région ; jeux de données téléchargeables | `ces-eec.ca` ; dépôt **Borealis** |
 | **CSES** (Comparative Study of Electoral Systems) | Module comparatif international (Canada inclus), variables socio-démographiques | `cses.org` |
