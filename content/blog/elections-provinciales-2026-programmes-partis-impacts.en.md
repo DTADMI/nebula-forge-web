@@ -20,6 +20,44 @@ Our compass is simple, and we give it to you: we analyze these platforms through
 - **PCQ (Eric Duhaime)**: radical austerity. $52.6B in promises funded by $60.3B in cuts - that is, fewer public services, more private, and a two-tier health system where the rich go first. It is the most dangerous platform for ordinary people.
 - **QS (Ruba Ghazal)**: decommodification. Cap rents, build social housing, universalize health care, tax wealth above $1M. It is the only party attacking the **causes** rather than the symptoms.
 
+### Where they stand on the spectrum (and who is close to whom)
+
+A spectrum is not a line. At least three axes matter: **economy** (market vs decommodification), **nation** (federalism vs sovereignty) and **authority** (liberties vs order). Here is the documented position, with references so you can check for yourself:
+
+| Party | Economy | Nation | Authority | References |
+| --- | --- | --- | --- | --- |
+| **CAQ** | managerial centre-right | nationalist autonomism | moderate conservatism | [coalitionavenirquebec.org](https://coalitionavenirquebec.org), [Wikipedia](https://en.wikipedia.org/wiki/Coalition_Avenir_Qu%C3%A9bec) |
+| **PLQ** | liberal centre-right (market, private) | federalism | moderate liberal | [plq.org](https://plq.org), [Wikipedia](https://en.wikipedia.org/wiki/Quebec_Liberal_Party) |
+| **PQ** | centre-left (state, moderate redistribution) | sovereignism | conservative on identity | [pq.org](https://pq.org), [Wikipedia](https://en.wikipedia.org/wiki/Parti_Qu%C3%A9b%C3%A9cois) |
+| **QS** | left (redistribution, decommodification) | left sovereignism | progressive (liberties) | [quebecsolidaire.net](https://quebecsolidaire.net), [Wikipedia](https://en.wikipedia.org/wiki/Qu%C3%A9bec_solidaire) |
+| **PCQ** | right (austerity, tax cuts) | autonomism and populism | authoritarian-populist | [conservateur.quebec](https://conservateur.quebec), [Wikipedia](https://en.wikipedia.org/wiki/Conservative_Party_of_Quebec) |
+
+**Who is close to whom**: the PQ and QS share **sovereignty** but diverge on economy and identity - a parliamentary alliance is possible on homelessness and climate, harder on secularism. The PQ and CAQ share **nationalist autonomism**; the PQ captured disappointed CAQ voters. The PLQ and CAQ share a **market economy**, and diverge on federalism. The PCQ and CAQ **fight over the right**: the PCQ siphoned the CAQ in 2026. The PLQ and PCQ are both federalist, but one is liberal-social, the other libertarian-populist.
+
+### Who votes for them? (data, with its limits)
+
+Noovo / Crave / Nanos Research poll, fieldwork September 12-14, 2026 (n=485, ±4.5 points, 19 times out of 20):
+
+| | Quebec | Montreal CMA | Quebec City CMA | Rest of Quebec | Men | Women | 18-34 | 35-54 | 55+ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **PQ** | 27.9% | 23.4% | 29.6% | **33.1%** | 28.9% | 26.9% | 28.2% | 25.2% | 29.7% |
+| **PLQ** | 23.7% | **32.4%** | 8.6% | 16.7% | 23.4% | 24.0% | 25.3% | 25.2% | 21.8% |
+| **CAQ** | 21.6% | 20.1% | 22.6% | 23.1% | 20.7% | 22.4% | **4.4%** | 19.0% | **32.8%** |
+| **PCQ** | 16.4% | 12.0% | **28.8%** | 18.7% | 19.0% | 13.8% | 22.5% | 22.0% | 9.0% |
+| **QS** | 8.7% | 10.1% | 9.5% | 6.7% | 5.6% | **11.7%** | **16.8%** | 7.9% | 4.8% |
+
+What it says: the **PQ** dominates outside Montreal and in Quebec City, and holds across ages; the **PLQ** is a Montreal party (32%) that collapses in Quebec City (9%); the **CAQ** is a party of the **55+** (32.8%) that has **vanished among 18-34 year-olds** (4.4%) - an electorate going extinct; the **PCQ** is young and male (19% of men, 13.8% of women) and strong in Quebec City; **QS** is young (16.8%), female (11.7% vs 5.6%) and Montreal-based.
+
+**Explicit limit**: this poll provides **neither education nor income**. We therefore cannot establish the **class composition** of the electorates here. We prefer to say so rather than invent it; detailed polling-house reports and the Canadian Election Study would complete the picture.
+
+### Who composes them? (what we know, and what we do not)
+
+The social class of leaders and candidates is **not systematically documented** by the parties. We can only name public profiles, cautiously: Paul St-Pierre Plamondon (PQ) is a lawyer and former adviser; Christine Fréchette (CAQ) is an economist and ex-minister; Charles Milliard (PLQ) chaired the Federation of Chambers of Commerce (business milieu); Éric Duhaime (PCQ) comes from conservative organizing; Ruba Ghazal (QS) is a former teacher and activist. An individual profile does not determine an orientation - but it informs: a party led by business speaks of "competitiveness," a party of activists speaks of "rights." We will not pretend to establish statistically the class of each candidate; that is a source we do not have.
+
+### Real representation (seats and votes)
+
+On October 5, 2026: PQ 59 seats (about 28-30% of the vote), PLQ 40 (~24%), PCQ 19 (~16%), QS 9 (~9-11%), CAQ 0. A party with a little over a quarter of the vote wins **almost half the seats**: our voting system amplifies winners and crushes third parties. One more argument for **proportional representation**.
+
 ## What each party would do to your life (point by point)
 
 A platform is not just about rent. Here are the six items that touch your daily life most - and what each party does with them:
@@ -36,6 +74,23 @@ A platform is not just about rent. Here are the six items that touch your daily 
 Think of a Montreal renter, $40,000 a year, $1,200 rent. The PCQ would return ~$2,280 in tax - but cut the services she depends on. The CAQ would change almost nothing: it let her rent double. QS would cap her rent within its first 100 days, tax the ultra-rich to build social housing, and make drugs and dental care public.
 
 The difference fits in one sentence: **the other four parties manage the crisis; QS attacks its causes.** Rent caps, social housing, universal public health - these are the levers we defend in [our Montreal program](/blog/programme-montreal-politique-socialisme-municipal).
+
+## From promises to acts: the CAQ record (2018-2026)
+
+You judge a team by its record. The CAQ governed two mandates:
+
+- **Taxes**: promised to "give money back to Quebecers" -> done, but funded by deficits and degraded services.
+- **Health**: promised to improve access -> reform (Bill 15), creation of Santé Québec, and **longer** waiting lists.
+- **Third link**: promised, delivered? -> **abandoned**, then redirected to public transit.
+- **Language and secularism**: promised -> **Bill 21** (2019) and **Bill 96** (2022).
+- **Immigration**: promised to control thresholds -> thresholds raised, then over **500,000** non-permanent residents.
+- **Environment**: promised to act -> targets pushed back, fossil projects maintained.
+
+**Limit**: this record is **qualitative**. Rigorous tracking would require sifting the votes and amendments in the National Assembly, party by party and file by file. We document it as **work to do**, not as established fact.
+
+## And the left? It benefits everyone
+
+Let us repeat the central argument, because it is counter-intuitive: a **well-implemented** left does not help only the poor. The **commons** are collective. Capping rents stabilizes the **whole** rental market; building social housing lowers pressure on **every** rent; making medicines and dental care public **returns purchasing power** to everyone; funded transit cuts household bills; taxing wealth funds services that **all** use. Redistribution is not a zero-sum game: it produces common goods.
 
 ## But QS is not perfect (and it must be said)
 
