@@ -117,6 +117,23 @@ Et ce n'est pas une affaire de nombre : nous avons montré dans [notre note sur 
 
 **« Le vote ne change pas le système. »** Vrai, et ce n'est pas une raison de s'en retirer. Une élection n'est pas une fin : c'est un point d'appui. Mais un point d'appui se prend, et il ne se prend pas en restant chez soi.
 
+> **Approfondir : organiser ou mobiliser ? La leçon de McAlevey**
+>
+> Jane McAlevey (*No Shortcuts: Organizing for Power in the New Gilded Age*, 2016) distingue deux façons de faire de la politique : **mobiliser** (rassembler ceux qui sont déjà d'accord, le temps d'une action) et **organiser** (aller chercher ceux qui ne sont pas encore là, quartier par quartier, et construire un pouvoir durable). La deuxième fait gagner les élections et les grèves ; la première les perd en donnant l'illusion du mouvement. C'est exactement le sujet de cette note : **faire campagne**, ce n'est pas prêcher les convertis, c'est fabriquer une majorité.
+>
+> - Jane McAlevey, *No Shortcuts*, 2016 ; Antonio Gramsci, *Cahiers de prison* (hégémonie, guerre de position).
+
+> **Approfondir : l'hégémonie, ou pourquoi le combat est culturel**
+>
+> Gramsci a expliqué pourquoi la gauche peut gagner des votes et perdre le pouvoir : le **consensus** se fabrique dans l'école, les médias, l'église, la famille - ce qu'il appelle la **société civile**. Prendre l'État sans avoir gagné les esprits produit un pouvoir fragile, sitôt renversé. Faire campagne **en continu**, c'est construire une **hégémonie** : rendre évidentes des idées qui ne le sont pas, et pas seulement le jour du scrutin.
+>
+> - Antonio Gramsci, *Cahiers de prison* ; Stuart Hall, *The Hard Road to Renewal*, 1988.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : budget participatif](/glossaire#participatory-budget), [littératie médiatique](/glossaire#media-literacy) et [dépolitisation](/glossaire#depoliticization).
+> - [Nebula Forge : la bataille des non-votants](/blog/bataille-non-votants-gauche-campagne-terrain), [la fabrication du consentement](/blog/fabrication-consentement-propagande-medias) et [pourquoi on vote contre ses intérêts](/blog/pourquoi-voter-contre-ses-interets).
+
 ## L'exhortation
 
 La gauche a une tentation mortelle : croire qu'elle peut se contenter d'exister. Être présente, être respectable, défendre ses acquis auprès des siens, et attendre que le bon sens revienne tout seul. Mais le bon sens ne revient pas tout seul : il est fabriqué, par ceux qui parlent le plus fort et le plus longtemps.

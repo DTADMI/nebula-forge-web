@@ -88,6 +88,23 @@ La logique est la même partout : on **marchandise la nature** pour financer... 
 
 **La réalité** : une méga-bassine ne « crée » pas d'eau et n'en économise pas. Elle **prélève** l'eau de la nappe et la **réserve** à une minorité d'agro-industriels, aux dépens des autres usagers. L'eau stockée n'est pas « sauvée » : elle est **accaparée**.
 
+> **Approfondir : comment un crédit carbone « compense » sans rien changer**
+>
+> Un crédit carbone est censé financer une réduction ailleurs pour justifier une émission ici. Trois failles le minent : l'**additionnalité** (la réduction aurait-elle eu lieu sans le crédit ?), la **fuite** (l'émission se déplace, elle ne disparaît pas) et la **permanence** (une forêt « protégée » brûle ou est coupée plus tard). Des travaux publiés dans *Nature* (2025) concluent que les programmes de crédits **échouent** largement à réduire les émissions. Pire : le mécanisme **externalise** l'effort du Nord vers le Sud, où la surveillance est faible - la version climatique du **colonialisme** déjà dénoncé dans [notre note sur le colonialisme vert](/blog/colonialisme-vert-mythe-eden-africain).
+>
+> - *Carbon credits are failing*, Nature, 2025 ; GIEC, rapport de synthèse ; Carbon Market Watch.
+
+> **Approfondir : la finance verte, ou le capital qui se repeint**
+>
+> Obligations vertes, critères ESG, fonds « durables » : la **finance verte** promet de réorienter le capital. Mais l'ESG est surtout un **exercice de communication** : les règles sont floues, l'auto-évaluation dominante, et le financement des énergies fossiles a **continué d'augmenter** après l'Accord de Paris. La conclusion matérialiste est simple : tant que le profit reste le critère, un label ne change pas la **destination** du capital. Ce n'est pas la finance qu'il faut verdir, c'est la **décision** qu'il faut démocratiser.
+>
+> - Accord de Paris (2015) ; rapports sur le financement des fossiles (Rainforest Action Network, *Banking on Climate Chaos*) ; critiques de l'ESG.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : communs](/glossaire#commons), [souveraineté alimentaire](/glossaire#food-sovereignty) et [planification démocratique](/glossaire#democratic-planning).
+> - [Nebula Forge : l'écosocialisme](/blog/climat-ecosocialisme-transition), [le colonialisme vert](/blog/colonialisme-vert-mythe-eden-africain) et [l'eau comme commun](/blog/eco-regions-bassins-versants-divisions-territoriales).
+
 ## Ce que les vraies solutions exigent
 
 Les vraies solutions ont un point commun : elles **s'attaquent à la cause**, pas au symptôme.

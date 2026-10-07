@@ -66,6 +66,23 @@ The logic is the same everywhere: one **commodifies nature** to finance... its d
 
 **The reality**: a mega-basin does not "create" water and does not save any. It **withdraws** water from the aquifer and **reserves** it for a minority of agro-industrialists, at the expense of other users. Stored water is not "saved": it is **grabbed**.
 
+> **Go deeper: how a carbon credit "offsets" without changing anything**
+>
+> A carbon credit is meant to fund a reduction elsewhere to justify an emission here. Three flaws undermine it: **additionality** (would the reduction have happened without the credit?), **leakage** (the emission moves, it does not disappear) and **permanence** (a "protected" forest burns or is cut later). Work published in *Nature* (2025) concludes that credit programs largely **fail** to reduce emissions. Worse: the mechanism **externalizes** the North's effort to the South, where monitoring is weak - the climate version of the **colonialism** already exposed in [our note on green colonialism](/blog/colonialisme-vert-mythe-eden-africain).
+>
+> - *Carbon credits are failing*, Nature, 2025; IPCC synthesis report; Carbon Market Watch.
+
+> **Go deeper: green finance, or capital repainting itself**
+>
+> Green bonds, ESG criteria, "sustainable" funds: **green finance** promises to redirect capital. But ESG is above all a **communication exercise**: rules are vague, self-assessment dominates, and fossil-fuel financing **kept rising** after the Paris Agreement. The materialist conclusion is simple: as long as profit is the criterion, a label does not change capital's **destination**. It is not finance that must be greened, it is **decision-making** that must be democratized.
+>
+> - Paris Agreement (2015); reports on fossil financing (Rainforest Action Network, *Banking on Climate Chaos*); critiques of ESG.
+
+> **Further reading**
+>
+> - [NFW glossary: commons](/glossaire#commons), [food sovereignty](/glossaire#food-sovereignty) and [democratic planning](/glossaire#democratic-planning).
+> - [Nebula Forge: ecosocialism](/blog/climat-ecosocialisme-transition), [green colonialism](/blog/colonialisme-vert-mythe-eden-africain) and [water as a commons](/blog/eco-regions-bassins-versants-divisions-territoriales).
+
 ## What real solutions demand
 
 Real solutions have one thing in common: they **attack the cause**, not the symptom.

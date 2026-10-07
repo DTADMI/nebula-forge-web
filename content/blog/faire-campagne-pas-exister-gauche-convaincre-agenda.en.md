@@ -116,6 +116,23 @@ And it is not about numbers: we showed in [our note on non-voters](/blog/bataill
 
 **"Voting does not change the system."** True, and that is no reason to withdraw from it. An election is not an end: it is a foothold. But a foothold has to be taken, and it is not taken by staying home.
 
+> **Go deeper: organize or mobilize? McAlevey's lesson**
+>
+> Jane McAlevey (*No Shortcuts: Organizing for Power in the New Gilded Age*, 2016) distinguishes two ways of doing politics: **mobilizing** (gathering those already on board, for the length of one action) and **organizing** (going to find those not yet there, block by block, and building durable power). The second wins elections and strikes; the first loses them by giving the illusion of a movement. That is exactly this note's subject: to **campaign** is not to preach to the converted, it is to manufacture a majority.
+>
+> - Jane McAlevey, *No Shortcuts*, 2016; Antonio Gramsci, *Prison Notebooks* (hegemony, war of position).
+
+> **Go deeper: hegemony, or why the fight is cultural**
+>
+> Gramsci explained why the left can win votes and lose power: **consent** is manufactured in schools, media, churches, families - what he calls **civil society**. Taking the state without winning minds produces fragile power, quickly overturned. Campaigning **continuously** means building **hegemony**: making ideas obvious that are not, and not only on election day.
+>
+> - Antonio Gramsci, *Prison Notebooks*; Stuart Hall, *The Hard Road to Renewal*, 1988.
+
+> **Further reading**
+>
+> - [NFW glossary: participatory budgeting](/glossaire#participatory-budget), [media literacy](/glossaire#media-literacy) and [depoliticization](/glossaire#depoliticization).
+> - [Nebula Forge: the battle of non-voters](/blog/bataille-non-votants-gauche-campagne-terrain), [the manufacture of consent](/blog/fabrication-consentement-propagande-medias) and [why we vote against our interests](/blog/pourquoi-voter-contre-ses-interets).
+
 ## The exhortation
 
 The left has a deadly temptation: to believe it can settle for existing. To be present, to be respectable, to defend what it has to its own people, and to wait for common sense to return on its own. But common sense does not return on its own: it is manufactured, by those who speak the loudest and the longest.

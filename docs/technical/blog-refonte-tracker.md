@@ -101,10 +101,10 @@
 | 3 | `elections-municipales-montreal-2025-programmes` | analytique | complet | ✔ |
 | 3 | `elections-provinciales-2026-programmes-partis-impacts` | analytique | complet | ✔ |
 | 3 | `enclosure-communs-vol-revente-legislation-neoliberalisme` | analytique | complet | ✔ |
-| 3 | `enfer-restauration-exploitation-capitalisme-travailleurs` | chaleureux | complet |  |
-| 3 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | analytique | complet |  |
-| 3 | `fausses-solutions-verdissage-capitalisme-vert` | refutatif | complet |  |
-| 3 | `fin-rente-locative-acces-propriete` | analytique | complet |  |
+| 3 | `enfer-restauration-exploitation-capitalisme-travailleurs` | chaleureux | complet | ✔ |
+| 3 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | analytique | complet | ✔ |
+| 3 | `fausses-solutions-verdissage-capitalisme-vert` | refutatif | complet | ✔ |
+| 3 | `fin-rente-locative-acces-propriete` | analytique | complet | ✔ |
 | 3 | `grand-age-marchandisation-soin-aines-neoliberalisme` | chaleureux | complet |  |
 | 3 | `harry-potter-critique-hpmor-magicians-reponses` | analytique | complet | ✔ |
 | 3 | `logement-insalubre-passoires-thermiques-precarite` | chaleureux | complet |  |

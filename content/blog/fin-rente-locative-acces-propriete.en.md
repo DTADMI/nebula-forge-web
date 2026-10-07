@@ -60,6 +60,23 @@ The numbers say it. In Montreal, **land and rent values exploded** while wages s
 
 **The reality**: the transition is **gradual**. Start by taxing multiple and vacant homes, by creating a land bank and a renovation service. Then extend the buyout right and preemption. No one is despoiled: we **dry up the rent**, we do not confiscate the home.
 
+> **Go deeper: ground rent, from Ricardo to George**
+>
+> **Rent** is what you collect without producing: it comes from **possession**, not labour. David Ricardo (1817) showed that as a city grows, ground rent captures a growing share of the wealth produced by others - what Henry George (1879) called the **"unearned increment."** His answer was the single tax on land value, to **take back for the community** what the community created. Marx extended it: rent is a **drain** on surplus value, a landlord's income that does not work the land. This is the theoretical basis of everything that follows: housing, land, speculation.
+>
+> - David Ricardo, *On the Principles of Political Economy and Taxation*, 1817; Henry George, *Progress and Poverty*, 1879; Karl Marx, *Capital*, vol. III (ground rent).
+
+> **Go deeper: the city as a commons (the right to the city)**
+>
+> Henri Lefebvre (*The Right to the City*, 1968) launched the idea: the city is not a stock of assets to grow, it is the collective work of those who inhabit it. Vienna's **social housing** (over 60% of residents housed by the city) and Singapore's **HDB** (over 80% of the population) show that a city can **take land out of the market** at scale. The lesson: the housing crisis is not a law of nature, it is a **decision** - and it can be reversed.
+>
+> - Henri Lefebvre, *The Right to the City*, 1968; City of Vienna (social housing); Singapore HDB.
+
+> **Further reading**
+>
+> - [NFW glossary: social housing](/glossaire#social-housing), [rent control](/glossaire#rent-control) and [land reform](/glossaire#land-reform).
+> - [Nebula Forge: the public bank and social housing](/blog/banque-publique-logement-social-financement), [the myths of affordable housing](/blog/mythes-logement-abordable-montreal) and [Montreal, the municipal program](/blog/programme-montreal-politique-socialisme-municipal).
+
 ## The strategy, with figures
 
 Take Quebec as an order of magnitude. A **vacant homes tax** (~25,000 units in Montreal) and a **progressive multi-home tax** (~500,000 secondary homes) can raise **several billion a year**, to reinvest in public housing. A **public renovation service** funded with a few billion creates **tens of thousands of jobs**. A **land bank** and a **public construction sector** accelerate social construction. The whole is **self-funded** by the rent we dry up - exactly the virtuous circuit of [our note on the housing bank](/blog/banque-publique-logement-social-financement).

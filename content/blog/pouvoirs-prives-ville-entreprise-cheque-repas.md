@@ -64,7 +64,7 @@ Ce n'est plus un avantage : c'est une **monnaie affectée**, émise par une entr
 
 Le rapport salarial est un rapport de **domination** : le salarié·e vend sa capacité de travail, mais c'est l'employeur qui commande l'usage. Le **salaire social** (repas, santé, éducation, transport) est la partie de la reproduction du travailleur·euse qui a été **socialisée** - garantie par l'impôt et l'État plutôt que par le bon vouloir du patron. Le chèque-repas fait le mouvement **inverse** : il **re-privatise** une parcelle du salaire social, en la transformant en coupon émis par une entreprise.
 
-Polanyi aurait dit : on retransforme une **marchandise fictive** en marché. Et l'effet est **politique** : fragmenter, c'est **dépolitisationner**. Au lieu d'un droit universel (un vrai repas au travail), on obtient un **privilège négocié**, inégal, contrôlé - et une source de profit pour un intermédiaire privé. C'est le même mouvement que le [chèque éducation](/blog/cheque-education-marchandisation-communs-ecole) : au lieu d'un commun, un coupon ; au lieu d'un droit, un marché.
+Polanyi aurait dit : on retransforme une **marchandise fictive** en marché. Et l'effet est **politique** : fragmenter, c'est **dépolitiser**. Au lieu d'un droit universel (un vrai repas au travail), on obtient un **privilège négocié**, inégal, contrôlé - et une source de profit pour un intermédiaire privé. C'est le même mouvement que le [chèque éducation](/blog/cheque-education-marchandisation-communs-ecole) : au lieu d'un commun, un coupon ; au lieu d'un droit, un marché.
 
 ## Lecture décoloniale et anti-impériale
 

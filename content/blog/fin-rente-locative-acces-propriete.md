@@ -77,6 +77,23 @@ Les chiffres le disent. À Montréal, la **valeur des terrains et des loyers a e
 
 **La réalité** : la transition est **progressive**. On commence par taxer les logements multiples et les vacants, par créer une banque foncière et un service de rénovation. Puis on étend le droit d'achat et la préemption. Personne n'est spolié : on **tarit la rente**, on ne confisque pas le logement.
 
+> **Approfondir : la rente foncière, de Ricardo à George**
+>
+> La **rente** est ce qu'on touche sans produire : elle naît de la **possession**, pas du travail. David Ricardo (1817) a montré qu'à mesure qu'une ville grandit, la rente foncière capte une part croissante de la richesse produite par d'autres - ce que Henry George (1879) a appelé le **« profit non gagné »** (*unearned increment*). Sa réponse était l'impôt unique sur la valeur du sol, pour **reprendre à la collectivité** ce que la collectivité a créé. Marx a prolongé : la rente est une **ponction** sur la plus-value, un revenu de propriétaire qui ne travaille pas la terre. C'est la base théorique de tout ce qui suit : logement, foncier, spéculation.
+>
+> - David Ricardo, *Des principes de l'économie politique et de l'impôt*, 1817 ; Henry George, *Progrès et pauvreté*, 1879 ; Karl Marx, *Le Capital*, livre III (la rente foncière).
+
+> **Approfondir : la ville comme commun (le droit à la ville)**
+>
+> Henri Lefebvre (*Le Droit à la ville*, 1968) a lancé l'idée : la ville n'est pas un stock d'actifs à faire fructifier, c'est l'œuvre collective de celles et ceux qui l'habitent. Le **logement social** de Vienne (plus de 60 % des habitants logés par la ville) et les **HDB** de Singapour (plus de 80 % de la population) montrent qu'une ville peut **sortir le sol du marché** à grande échelle. La leçon : la crise du logement n'est pas une loi de la nature, c'est une **décision** - et elle se renverse.
+>
+> - Henri Lefebvre, *Le Droit à la ville*, 1968 ; Ville de Vienne (logement social) ; Singapore HDB.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : logement social](/glossaire#social-housing), [contrôle des loyers](/glossaire#rent-control) et [réforme agraire](/glossaire#land-reform).
+> - [Nebula Forge : la banque publique et le logement social](/blog/banque-publique-logement-social-financement), [les mythes du logement abordable](/blog/mythes-logement-abordable-montreal) et [Montréal, le programme municipal](/blog/programme-montreal-politique-socialisme-municipal).
+
 ## La stratégie, chiffrée
 
 Prenons le Québec en ordre de grandeur. Une **taxe sur les logements vacants** (~25 000 unités à Montréal) et une **taxe progressive sur les logements multiples** (~500 000 logements secondaires) peuvent rapporter **plusieurs milliards par an**, à réinvestir dans le logement public. Un **service public de rénovation** doté de quelques milliards crée des **dizaines de milliers d'emplois**. Une **banque foncière** et un **BTP public** accélèrent la construction sociale. Le tout est **auto-financé** par la rente qu'on tarit - exactement le circuit vertueux de [notre note sur la banque du logement](/blog/banque-publique-logement-social-financement).
