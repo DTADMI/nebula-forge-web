@@ -25,6 +25,18 @@ voir `docs/technical/political-data-federal-votes-45.md`.
   (le HTML reste identique). Il faut soit **POSTer** le formulaire (avec
   `__VIEWSTATE`), soit piloter un **navigateur**.
 
+### Mécanismes vérifiés le 2026-10-06 (collecteur Playwright écrit)
+
+Le script `scripts/political-data/collect-quebec-votes.mjs` encode déjà tout ce qui suit :
+
+1. **User-Agent navigateur** obligatoire et `waitUntil: "domcontentloaded"` : avec `networkidle` et l'UA par défaut, la page ne se charge pas (0 sélecteur).
+2. **Bandeau cookies Didomi** (`#didomi-host`) qui **intercepte les clics** : il faut le retirer (`document.querySelector('#didomi-host').remove()`).
+3. Le bouton « Rechercher » (`input[value="Rechercher"]`) appelle la fonction JS **`RechercheTravaux()`** ; l'appeler directement contourne l'overlay.
+4. Les résultats sont dans la table **`#grilleResultats`** (ASP.NET).
+5. **Limite observée** : le filtre de session seul renvoie des **documents** (Journal des débats, feuilleton, dépôts), pas la liste des votes. Il faut préciser le **type de document** (`--type <valeur>` de `ddlChoixTypeDocuments`) ou passer par une autre sous-section. À ajuster en mode `--headed`.
+
+Le mode `--debug` écrit le HTML final dans `/tmp/assnat-debug.html` pour finir d'identifier le bon filtre.
+
 ### Méthode d'acquisition recommandée (par ordre de coût)
 
 1. **Playwright (à exécuter localement)** : ouvrir la page, sélectionner la
@@ -42,6 +54,7 @@ voir `docs/technical/political-data-federal-votes-45.md`.
 - **URL** : `https://montreal.ca/proces-verbaux` (page **rendue en JavaScript** : le HTML brut ne contient ni les liens ni les PDF, vérifié le 2026-10-06).
 - **Obstacle** : sans navigateur, aucun document n'est listé.
 - **Limite de fond** : au conseil municipal, une partie des votes se fait **à main levée** et n'est **pas nominative**. Il faut donc s'appuyer sur les **procès-verbaux** (résolutions adoptées, règlements) plutôt que sur un tableau nominatif - ce que signale déjà `political-data-sources.md`.
+- **Vérifié le 2026-10-06** : le contenu de la page est injecté en JavaScript ; un navigateur chargé sans script ne renvoie que 2 ancres de navigation. Le collecteur (`--montreal`) liste les 83 liens de la page ; l'extraction des documents nécessite d'attendre le rendu et de cibler la liste (mode `--headed`).
 
 ### Méthode d'acquisition recommandée
 
