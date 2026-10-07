@@ -18,7 +18,7 @@ Règle de conduite :
 | `pouvoirs-prives-ville-entreprise-cheque-repas` | Pullman : ~6 000 employés, grève de 1894, dessaisissement forcé en 1898 | Synthèse encyclopédique | Décision de la Cour suprême de l'Illinois (1898) ; rapport de la commission nationale de 1894 | Source primaire citée dans la note |
 | `pouvoirs-prives-ville-entreprise-cheque-repas` | Fordlândia : fondée en 1928, abandonnée en 1934 | Synthèse encyclopédique | Greg Grandin, *Fordlandia* (2009) ; archives Ford | Référence savante ajoutée |
 | `pouvoirs-prives-ville-entreprise-cheque-repas` | Humberstone/Sewell (Chili) et Cananea (1906, ségrégation, grève) | Synthèse encyclopédique | UNESCO (patrimoine mondial) ; archives mexicaines | Source institutionnelle citée |
-| `pouvoirs-prives-ville-entreprise-cheque-repas` | Titre-restaurant France : création en 1962, rôle de Jacques Borel | Synthèse encyclopédique | Textes officiels (URSSAF, service-public.fr, Commission nationale des titres-restaurant) | Source officielle citée |
+| `pouvoirs-prives-ville-entreprise-cheque-repas` | Titre-restaurant France : lancement en 1962 par Jacques Borel ; exonération en 1967 | **vérifié** | Franchise Wikipedia + Autorité de la concurrence | clos |
 | `pouvoirs-prives-ville-entreprise-cheque-repas` | « Villes-chartes » (Romer, 2009) et expériences au Honduras | Concept connu, mise en oeuvre non vérifiée | Article de Romer (2009) ; couverture de presse des ZEDE | Référence primaire ajoutée |
 | `cheque-education-marchandisation-communs-ecole` | Académies ségréguées (Sud états-unien, années 1960) et Pays-Bas (1917) | Synthèse encyclopédique | Kelley, *In the Shadow of Jim Crow* ; archives néerlandaises | Source savante citée |
 
@@ -26,6 +26,8 @@ Règle de conduite :
 
 Ces faits ont une source primaire ou institutionnelle déjà ouverte :
 
+- **Titres-restaurant France** : Jacques Borel lance le « crédit repas » en **1962** (modèle des *luncheon vouchers*, 1946) ; l'**exonération** légale date de **1967**. Le marché est sanctionné pour **entente** : Autorité de la concurrence, décision **19-D-24** du **18 décembre 2019** (environ **415 M€** aux quatre émetteurs historiques et à la CRT), après une première sanction en **2001** (décision 01-D-41). *Article corrigé le 2026-10-06.*
+- **Truck Act 1831** (Royaume-Uni) : texte primaire consulté sur `legislation.gov.uk` (1831 c. 37, 1 & 2 Will. 4), qui interdit le paiement du salaire en marchandises.
 - Programme brésilien PAT : **loi 6.321 du 14 avril 1976** (Planalto, texte officiel) ; volume annuel ~170 G reais (Reuters, 11 novembre 2025).
 - Chili (1981), Suède (1992), Colombie (PACES) : IADB, IFAU, travaux Hsieh & Urquiola, Murnane, Angrist ; Friedman 1955 (texte original).
 - Elizabeth Anderson, *Private Government* (Princeton University Press, 2017).
