@@ -372,6 +372,23 @@ La crise du logement est connectée à tous les mécanismes de redistribution qu
 
 ---
 
+> **Approfondir : pourquoi le mythe du « plus d'offre » tient malgré les faits**
+>
+> L'argument « construire plus, et les prix baisseront » repose sur la théorie du **ruissellement immobilier** (*filtering*) : le neuf libérerait, par glissement, du logement abordable. En pratique, le mécanisme est **trop lent et trop faible** face à la demande, et le logement neuf s'adresse aux revenus élevés. Surtout, le logement est devenu un **actif financier** : fonds d'investissement, REIT, propriétaires « institutionnels » achètent pour la **rente**, pas pour loger. La question n'est donc pas « construire ou pas », mais **pour qui** on construit : du logement social, ou des actifs.
+>
+> - August et Walks, *From social mix to political marginalization?*, 2018 (financialisation du locatif au Canada) ; critiques du *filtering*.
+
+> **Approfondir : le 20-20-20 de Montréal**
+>
+> Montréal a un outil que peu de villes ont : le **règlement 20-20-20** (adopté le 17 novembre 2020), qui oblige les grands projets à inclure **20 % de logements sociaux**, **20 % abordables** et **20 % familiaux**, ou à payer une contribution. C'est une **capture de la rente** : la ville reprend une part de la valeur créée par la construction. Le règlement a été contesté en justice par des promoteurs, mais il reste la bonne logique : **ne pas espérer que le marché donne ce qu'il faut lui imposer**.
+>
+> - Ville de Montréal, règlement 20-20-20 (17 novembre 2020) ; recours des promoteurs.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : logement social](/glossaire#social-housing), [contrôle des loyers](/glossaire#rent-control) et [réforme agraire](/glossaire#land-reform).
+> - [Nebula Forge : la rente locative](/blog/fin-rente-locative-acces-propriete), [la nationalisation du sol](/blog/nationalisation-sol-terre-publique) et [la banque publique et le logement social](/blog/banque-publique-logement-social-financement).
+
 ## Conclusion
 
 La crise du logement à Montréal n'est pas une catastrophe naturelle ni une loi économique inévitable. **C'est le résultat de décisions politiques - et donc de rapports de force.**

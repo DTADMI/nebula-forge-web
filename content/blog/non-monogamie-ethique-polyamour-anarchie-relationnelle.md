@@ -104,6 +104,23 @@ La non-monogamie éthique n'est pas une version « supérieure » de la monogami
 
 Comme le dit l'adage des milieux polyamoureux : **on ne « devient » pas poly pour fuir ses problèmes - on le devient parce que ça correspond à ce qu'on est.** Et si ça ne correspond pas, ce n'est ni un échec, ni un manque d'ouverture. C'est juste une autre façon d'aimer.
 
+> **Approfondir : l'amour est une institution, pas une nature**
+>
+> Notre façon d'aimer n'est pas éternelle : elle a une **histoire**. Friedrich Engels (*L'Origine de la famille, de la propriété privée et de l'État*, 1884) a montré que la **monogamie** est historiquement liée à la **propriété** et à la transmission du patrimoine - le mariage comme institution économique. Stephanie Coontz (*Marriage, a History*, 2005) a documenté que le mariage d'**amour** est une invention **récente**. Autrement dit : ce qu'on présente comme la « nature » est une **institution** qui a changé, et qui peut changer. La contester n'est pas détruire l'amour : c'est refuser de le faire tenir par la contrainte.
+>
+> - Friedrich Engels, *L'Origine de la famille, de la propriété privée et de l'État*, 1884 ; Stephanie Coontz, *Marriage, a History*, 2005.
+
+> **Approfondir : quand le capital récupère l'intime**
+>
+> Le capital sait **marchandiser** la libération des mœurs : applications de rencontre facturées, coachs relationnels, « polyamour » devenu un **style de vie** vendable. Eva Illouz (*Les Sentiments du capitalisme*, 2006 ; *Pourquoi l'amour fait mal*, 2012) analyse ce marché de l'intimité : la « rationalité » du choix amoureux en ligne, la mise en concurrence des partenaires. Le risque n'est pas que la non-monogamie soit « immorale » : c'est qu'elle devienne un **produit** de plus. La libération sexuelle devient un marché quand elle oublie la **matérialité** (logement, travail, dépendance économique) qui la rend possible.
+>
+> - Eva Illouz, *Les Sentiments du capitalisme*, 2006 ; Eva Illouz, *Pourquoi l'amour fait mal*, 2012.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : exploitation du travail](/glossaire#labor-exploitation), [communs](/glossaire#commons) et [littératie médiatique](/glossaire#media-literacy).
+> - [Nebula Forge : la marchandisation de l'amour](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques), [le kink et le consentement](/blog/kinks-consentement-justice-sexualites-libres) et [la division du genre](/blog/genre-division-propagande-patriarcat-feminisme-solidarite).
+
 ## La stratégie communiste : libérer toutes les formes d'amour
 
 Engels avait raison sur l'essentiel : **la forme de la famille suit le mode de production.** Tant que le couple sera l'unité économique de base - celui qui hérite, qui possède, qui survit - toutes les relations, monogames ou non, seront déformées par la propriété.

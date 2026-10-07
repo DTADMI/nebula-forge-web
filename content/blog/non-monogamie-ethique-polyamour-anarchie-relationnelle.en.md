@@ -82,6 +82,23 @@ Ethical non-monogamy is not a "superior" version of monogamy. It is one option a
 
 As the polyamorous adage goes: **you don't "become" poly to flee your problems - you become it because it matches who you are.** And if it doesn't match, that is neither a failure nor a lack of openness. It is simply another way of loving.
 
+> **Go deeper: love is an institution, not a nature**
+>
+> Our way of loving is not eternal: it has a **history**. Friedrich Engels (*The Origin of the Family, Private Property and the State*, 1884) showed that **monogamy** is historically tied to **property** and inheritance - marriage as an economic institution. Stephanie Coontz (*Marriage, a History*, 2005) documented that love marriage is a **recent** invention. In other words: what is presented as "nature" is an **institution** that has changed, and can change. Contesting it is not destroying love: it is refusing to hold love together by coercion.
+>
+> - Friedrich Engels, *The Origin of the Family, Private Property and the State*, 1884; Stephanie Coontz, *Marriage, a History*, 2005.
+
+> **Go deeper: when capital recuperates the intimate**
+>
+> Capital knows how to **commodify** the loosening of morals: paid dating apps, relationship coaches, "polyamory" turned into a sellable **lifestyle**. Eva Illouz (*Cold Intimacies*, 2007; *Why Love Hurts*, 2012) analyses this intimacy market: the "rationality" of online romantic choice, the competition between partners. The risk is not that non-monogamy is "immoral": it is that it becomes one more **product**. Sexual liberation becomes a market when it forgets the **materiality** (housing, work, economic dependency) that makes it possible.
+>
+> - Eva Illouz, *Cold Intimacies*, 2007; Eva Illouz, *Why Love Hurts*, 2012.
+
+> **Further reading**
+>
+> - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [commons](/glossaire#commons) and [media literacy](/glossaire#media-literacy).
+> - [Nebula Forge: the commodification of love](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques), [kink and consent](/blog/kinks-consentement-justice-sexualites-libres) and [gender division](/blog/genre-division-propagande-patriarcat-feminisme-solidarite).
+
 ## The communist strategy: free every form of love
 
 Engels was right on the essential point: **the form of the family follows the mode of production.** As long as the couple remains the basic economic unit - the one that inherits, owns, survives - all relationships, monogamous or not, will be distorted by property.

@@ -349,6 +349,23 @@ Permanent council with reserved seats. Participatory budget (min. 20%). Collecti
 
 ---
 
+> **Go deeper: why the "more supply" myth holds despite the facts**
+>
+> The argument "build more and prices will fall" rests on the theory of **housing filtering**: new stock would release affordable housing by trickling down. In practice, the mechanism is **too slow and too weak** against demand, and new housing targets high incomes. Above all, housing has become a **financial asset**: investment funds, REITs, "institutional" landlords buy for **rent**, not to house people. The question is therefore not "build or not," but **for whom** we build: social housing, or assets.
+>
+> - August and Walks, *From social mix to political marginalization?*, 2018 (financialization of rental housing in Canada); critiques of filtering.
+
+> **Go deeper: Montreal's 20-20-20**
+>
+> Montreal has a tool few cities have: **by-law 20-20-20** (adopted on November 17, 2020), requiring large projects to include **20% social housing**, **20% affordable** and **20% family units**, or to pay a contribution. It is a **capture of rent**: the city takes back part of the value created by construction. The by-law was challenged in court by developers, but it remains the right logic: **do not hope the market will give what must be imposed on it**.
+>
+> - City of Montreal, by-law 20-20-20 (November 17, 2020); developers' legal challenge.
+
+> **Further reading**
+>
+> - [NFW glossary: social housing](/glossaire#social-housing), [rent control](/glossaire#rent-control) and [land reform](/glossaire#land-reform).
+> - [Nebula Forge: ground rent](/blog/fin-rente-locative-acces-propriete), [nationalizing land](/blog/nationalisation-sol-terre-publique) and [the public bank and social housing](/blog/banque-publique-logement-social-financement).
+
 ## Conclusion
 
 Montreal's housing crisis is not a natural disaster. It is not an inevitable economic law. **It is the result of political decisions - and therefore of power relations.**

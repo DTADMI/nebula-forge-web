@@ -84,6 +84,23 @@ Démontons le mythe par l'autre bout.
 
 **La beauté ne devrait pas faire mal.** Le corps n'a pas à être puni pour être acceptable. Une esthétique qui exige la douleur est une esthétique de la domination. La vraie beauté - celle qui libère au lieu d'écraser - est celle qui part du corps tel qu'il est, et non de ce qu'on lui impose.
 
+> **Approfondir : le mythe du génie, et l'art comme travail**
+>
+> L'idée que l'artiste crée seul, par **inspiration**, est une invention **romantique** - et une idéologie de classe. Howard Becker (*Art Worlds*, 1982) a montré qu'une œuvre est toujours **collective** : matériaux, ateliers, critiques, galeries, publics. Le « génie » sert à **effacer** ce travail et à justifier qu'on le paie mal : si l'art est un don, pourquoi le rémunérer ? Raymond Williams a montré que la figure de l'artiste libre est née avec le **marché** de l'art. Dire « l'art est un travail » n'est pas une insulte : c'est la condition pour le **payer** et le reconnaître.
+>
+> - Howard S. Becker, *Art Worlds*, 1982 ; Raymond Williams, *Culture and Society*, 1958 ; Janet Wolff, *The Social Production of Art*, 1981.
+
+> **Approfondir : la beauté comme construction sociale**
+>
+> La « beauté » n'est pas un fait de nature : c'est un **standard**, produit et vendu. Pierre Bourdieu (*La Distinction*, 1979) a montré que le **goût** est un marqueur de classe - ce qu'on trouve « beau » distingue socialement. Naomi Wolf (*The Beauty Myth*, 1990) a documenté comment l'industrie de la beauté **fabrique** des normes (minceur, blancheur, jeunesse) pour vendre des produits, en ciblant d'abord les femmes. Ces normes sont aussi **racisées** : les canons dominants excluent. La souffrance pour « être belle » n'est donc pas une vanité : c'est le **coût** d'une norme imposée.
+>
+> - Pierre Bourdieu, *La Distinction*, 1979 ; Naomi Wolf, *The Beauty Myth*, 1990.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : exploitation du travail](/glossaire#labor-exploitation), [littératie médiatique](/glossaire#media-literacy) et [communs](/glossaire#commons).
+> - [Nebula Forge : l'art et l'imagination en lutte](/blog/art-culture-imagination-lutte), [l'art transgressif et sa récupération](/blog/art-transgressif-recuperation-extreme-droite) et [la performance masculine](/blog/performance-masculine-virilite-violence-narratif-sexualite).
+
 ## 6. Ce qu'on nous dit / La réalité
 
 ### Mythe 1 : « Le génie naît dans la souffrance »

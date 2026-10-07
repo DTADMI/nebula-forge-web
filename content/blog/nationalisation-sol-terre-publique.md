@@ -68,6 +68,23 @@ Le philosophe Henry George l'a formulé en 1879 dans *Progrès et pauvreté* : l
 
 **La réalité** : la transition peut se faire par **rachat** (compensation), pas par confiscation. Et l'injustice actuelle est inverse : le propriétaire d'un terrain s'enrichit de la **rente créée par la collectivité**, sans rien faire. Rendre cette rente à la collectivité, c'est **rétablir** la justice, pas la rompre.
 
+> **Approfondir : nationaliser le sol, pas seulement les immeubles**
+>
+> La **rente foncière** - ce que le sol rapporte à son propriétaire sans qu'il produise - est la clé de la crise du logement. Nationaliser les **bâtiments** ne suffit pas si le **sol** reste spéculatif : on peut toujours attendre la plus-value. C'est pourquoi le **bail emphytéotique** (location longue durée du sol public) et la **banque de terres** sont des outils puissants : la collectivité garde le sol, l'usage se loue, et la plus-value **revient au public**. Henry George proposait déjà, en 1879, de taxer la **valeur du sol** pour reprendre à la collectivité ce qu'elle a créé.
+>
+> - Henry George, *Progrès et pauvreté*, 1879 ; Ville de Vienne (logement social) ; Singapore HDB ; instruments de bail emphytéotique.
+
+> **Approfondir : le sol « public » est souvent un sol non cédé**
+>
+> Au Canada, une large part du territoire dit « de la Couronne » est en réalité **non cédée** : des terres autochtones jamais vendues ni cédées par traité. Nationaliser le sol sans reconnaître cela **reproduirait** l'appropriation coloniale. Un programme foncier juste doit donc passer par les **traités**, le **consentement** et la restitution (« Land Back »), pas par un nouvel État propriétaire. La leçon : une terre commune n'est pas une terre volée à nouveau.
+>
+> - Commission de vérité et réconciliation du Canada, *Rapport final*, 2015 ; mouvement *Land Back* ; arrêt *Tsilhqot'in* (2014).
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : réforme agraire](/glossaire#land-reform), [logement social](/glossaire#social-housing) et [propriété publique](/glossaire#public-ownership).
+> - [Nebula Forge : la rente locative](/blog/fin-rente-locative-acces-propriete), [le colonialisme de peuplement](/blog/colonialisme-peuplement-terres-volees-land-back-decolonisation) et [les mythes du logement abordable](/blog/mythes-logement-abordable-montreal).
+
 ## La stratégie : rendre le sol au peuple
 
 **1. La fiducie foncière communautaire.** Créer (ou soutenir) des fiducies qui achètent la terre et la **sortent du marché**, en la louant à long terme. (Le modèle CLT.)

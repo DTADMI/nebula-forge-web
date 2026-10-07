@@ -83,6 +83,23 @@ Let's dismantle the myth from the other end.
 
 **Beauty should not hurt.** The body does not have to be punished to be acceptable. An aesthetic that demands pain is an aesthetic of domination. True beauty -- the kind that liberates rather than crushes -- is the kind that starts from the body as it is, not from what is imposed upon it.
 
+> **Go deeper: the myth of genius, and art as work**
+>
+> The idea that an artist creates alone, by **inspiration**, is a **Romantic** invention - and a class ideology. Howard Becker (*Art Worlds*, 1982) showed that a work is always **collective**: materials, studios, critics, galleries, audiences. "Genius" serves to **erase** that work and justify paying it poorly: if art is a gift, why pay for it? Raymond Williams showed that the figure of the free artist was born with the **art market**. Saying "art is work" is not an insult: it is the condition for **paying** and recognizing it.
+>
+> - Howard S. Becker, *Art Worlds*, 1982; Raymond Williams, *Culture and Society*, 1958; Janet Wolff, *The Social Production of Art*, 1981.
+
+> **Go deeper: beauty as a social construction**
+>
+> "Beauty" is not a fact of nature: it is a **standard**, produced and sold. Pierre Bourdieu (*Distinction*, 1979) showed that **taste** is a class marker - what we find "beautiful" distinguishes us socially. Naomi Wolf (*The Beauty Myth*, 1990) documented how the beauty industry **manufactures** norms (thinness, whiteness, youth) to sell products, targeting women first. These norms are also **racialized**: dominant canons exclude. Suffering to "be beautiful" is therefore not vanity: it is the **cost** of an imposed norm.
+>
+> - Pierre Bourdieu, *Distinction*, 1979; Naomi Wolf, *The Beauty Myth*, 1990.
+
+> **Further reading**
+>
+> - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [media literacy](/glossaire#media-literacy) and [commons](/glossaire#commons).
+> - [Nebula Forge: art and imagination in struggle](/blog/art-culture-imagination-lutte), [transgressive art and its recuperation](/blog/art-transgressif-recuperation-extreme-droite) and [masculine performance](/blog/performance-masculine-virilite-violence-narratif-sexualite).
+
 ## 6. What we're told / The reality
 
 ### Myth 1: "Genius is born from suffering"

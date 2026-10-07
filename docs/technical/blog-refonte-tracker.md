@@ -55,7 +55,7 @@
 | 2 | `monasteres-arts-martiaux-du-collectif-au-genie-solitaire` | analytique | partiel | ✔ |
 | 2 | `mythe-leaders-figures-messianiques-mouvements-sociaux` | refutatif | partiel | ✔ |
 | 2 | `mythe-monde-va-mieux-progres-pinker-omelas` | refutatif | partiel | ✔ |
-| 2 | `mythes-esthetiques-souffrance-art-beaute` | refutatif | partiel |  |
+| 2 | `mythes-esthetiques-souffrance-art-beaute` | refutatif | partiel | ✔ |
 | 2 | `nationalite-citoyennete-naturalisation-frontieres` | analytique | partiel | ✔ |
 | 2 | `nudite-desacralisee-corps-menace-allaitement-plage` | analytique | partiel | ✔ |
 | 2 | `paniques-morales-puritanisme-censure-sexualite` | analytique | partiel | ✔ |
@@ -110,9 +110,9 @@
 | 3 | `logement-insalubre-passoires-thermiques-precarite` | chaleureux | complet | ✔ |
 | 3 | `mythe-nature-humaine-egoisme-cooperation-altruisme` | refutatif | complet | ✔ |
 | 3 | `mythe-raretescarcity-penurie-artificielle-capitalisme` | satirique | complet | ✔ |
-| 3 | `mythes-logement-abordable-montreal` | refutatif | complet |  |
-| 3 | `nationalisation-sol-terre-publique` | analytique | complet |  |
-| 3 | `non-monogamie-ethique-polyamour-anarchie-relationnelle` | chaleureux | complet |  |
+| 3 | `mythes-logement-abordable-montreal` | refutatif | complet | ✔ |
+| 3 | `nationalisation-sol-terre-publique` | analytique | complet | ✔ |
+| 3 | `non-monogamie-ethique-polyamour-anarchie-relationnelle` | chaleureux | complet | ✔ |
 | 3 | `parentalite-enfance-neoliberalisme-marchandisation-soin` | chaleureux | complet |  |
 | 3 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | refutatif | complet |  |
 | 3 | `pensee-essentialisante-xenophobie-ia` | analytique | complet | ✔ |

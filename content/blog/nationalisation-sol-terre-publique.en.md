@@ -49,6 +49,23 @@ Philosopher Henry George formulated it in 1879 in *Progress and Poverty*: the **
 
 **The reality**: the transition can be done by **buyback** (compensation), not confiscation. And the current injustice is the reverse: the landowner grows rich from the **rent created by the community**, doing nothing. Returning this rent to the community **restores** justice, not breaks it.
 
+> **Go deeper: nationalize the land, not just the buildings**
+>
+> **Ground rent** - what land yields to its owner without production - is the key to the housing crisis. Nationalizing **buildings** is not enough if the **land** remains speculative: one can always wait for the capital gain. That is why the **emphyteutic lease** (long-term lease of public land) and the **land bank** are powerful tools: the community keeps the land, use is leased, and the capital gain **returns to the public**. As early as 1879, Henry George proposed taxing **land value** to take back for the community what the community created.
+>
+> - Henry George, *Progress and Poverty*, 1879; City of Vienna (social housing); Singapore HDB; emphyteutic lease instruments.
+
+> **Go deeper: "public" land is often unceded land**
+>
+> In Canada, much of the territory called "Crown land" is in fact **unceded**: Indigenous lands never sold or ceded by treaty. Nationalizing land without recognizing this would **repeat** colonial appropriation. A just land program must therefore go through **treaties**, **consent** and restitution ("Land Back"), not through a new state owner. The lesson: a common land is not a land stolen again.
+>
+> - Truth and Reconciliation Commission of Canada, *Final Report*, 2015; the *Land Back* movement; *Tsilhqot'in* (2014).
+
+> **Further reading**
+>
+> - [NFW glossary: land reform](/glossaire#land-reform), [social housing](/glossaire#social-housing) and [public ownership](/glossaire#public-ownership).
+> - [Nebula Forge: ground rent](/blog/fin-rente-locative-acces-propriete), [settler colonialism](/blog/colonialisme-peuplement-terres-volees-land-back-decolonisation) and [the myths of affordable housing](/blog/mythes-logement-abordable-montreal).
+
 ## The strategy: give the land back to the people
 
 **1. The community land trust.** Create (or support) trusts that buy land and **take it out of the market**, leasing it long-term. (The CLT model.)
