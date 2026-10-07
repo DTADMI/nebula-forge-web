@@ -78,8 +78,8 @@ procès-verbaux et les règlements adoptés, pas sur un tableau nominatif.
 
 **Reste à obtenir - accès précis (obstacles vérifiés)** :
 
-- **Revenu et diplôme, Québec** : les crosstabs Léger/Pallas sont publiés en **PDF** (et les pages agrégateurs `poliwave.com` / `338canada.com/demopolls.htm` sont **rendues en JavaScript** et bloquées en accès automatisé - **403 / page vide**) : à ouvrir **dans un navigateur**. Alternative : croisement recensement × résultats par circonscription.
-- **Revenu et diplôme, Québec** : les crosstabs Léger/Pallas sont publiés en **PDF** (et les pages agrégateurs `poliwave.com` / `338canada.com/demopolls.htm` sont **rendues en JavaScript** et bloquées en accès automatisé - **403 / page vide**) : à ouvrir **dans un navigateur**. La **CES 2025** n'est pas provinciale ; utiliser le module québécois s'il existe, sinon le croisement recensement × résultats par circonscription.
+- **Revenu, scolarité, âge et genre, Québec** : **résolu le 2026-10-06** par les microdonnées **CES 2025** filtrées sur le Québec (`cps25_province = 11`) : le sous-échantillon compte plusieurs milliers de répondants, ce qui permet des crosstabs québécois pondérés. Sortie reproductible : `scripts/political-data/ces-quebec-crosstabs.mjs` → `docs/technical/political-data-ces-2025-crosstabs.md` (Québec **et** Canada, pour comparaison). La mention antérieure « la CES 2025 n'est pas provinciale » est **corrigée** : elle l'est, avec les précautions d'usage (vote déclaré, cellules minces).
+- **Crosstabs des firmes (Léger/Pallas)** : restent à ouvrir **dans un navigateur** (`poliwave.com`, `338canada.com/demopolls.htm` : JavaScript, HTTP 403 en accès automatisé). Utile comme **contre-vérification** des crosstabs CES.
 - **Crosstabs municipaux** : inexistants ; proxy **revenu/occupation par arrondissement**, en signalant l'**erreur écologique**.
 - **Tableaux de vote exhaustifs** : 45e législature (`ourcommons.ca/Members/en/votes`, portail JS à ouvrir au navigateur), 43e législature (registre des votes, accessible), conseil municipal (procès-verbaux).
 

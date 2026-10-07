@@ -157,6 +157,8 @@ Enfin les **données individuelles**. L'**Étude électorale canadienne 2025** (
 
 **Ce que ça dit** : le **revenu** ne dessine pas de gradient fort (le NPD est plus fort en bas de l'échelle, le PCC en haut) ; le **diplôme** pèse lourd (université : PLC 53,7 % contre PCC 28,7 %) ; les **femmes** et les **65 ans et plus** penchent nettement libéral ; la tranche **35-54** est la plus serrée.
 
+**Le Québec, dans le même jeu de données.** Filtré sur le Québec (`cps25_province = 11`), le sous-échantillon dessine un électorat **distinct** : chez les diplômé·e·s universitaires, le **PLC** domine (45,1 %) alors que le **PCC** tombe à **16,3 %** et le **Bloc** tient à 28,9 % ; chez les personnes **sans diplôme postsecondaire**, le Bloc monte à **33,4 %** et le PCC à **25,5 %**. Les **65 ans et plus** votent PLC à **48,0 %** (PCC 14,0 %, Bloc 35,6 %) ; chez les **18-34**, le PLC tombe à 35,7 % et le Bloc à 26,8 %. Autrement dit : au Québec, la **scolarité** sépare surtout le **PCC** du reste de l'échiquier, et le Bloc résiste mieux chez les moins diplômé·e·s. (Détail et précautions : `docs/technical/political-data-ces-2025-crosstabs.md`.)
+
 **Précaution honnête** : le vote **déclaré** surévalue le gagnant (ici le PLC, ~46 % contre 43,76 % au réel ; le PCC ~35 % contre 41,31 %), et ce portrait diffère du dépouillement par **décompte réel** (qui montre les **jeunes hommes** plus conservateurs). Les deux se complètent : le décompte réel donne le résultat, la CES donne la **structure** des électorats - avec ses biais de non-réponse. Les deux séries sont conservées, non fusionnées.
 
 ### Qui les compose ?

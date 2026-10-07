@@ -137,6 +137,8 @@ Finally, the **individual data**. The **2025 Canadian Election Study** (14,075 p
 
 **What it says**: **income** does not draw a strong gradient (the NDP is stronger at the bottom, the PPC at the top); **education** weighs heavily (university: Liberal 53.7% vs Conservative 28.7%); **women** and the **65+** lean clearly Liberal; the **35-54** bracket is the tightest.
 
+**Quebec, in the same dataset.** Filtered to Quebec (`cps25_province = 11`), the subsample draws a **distinct** electorate: among university graduates, the **Liberals** dominate (45.1%) while the **Conservatives** fall to **16.3%** and the **Bloc** holds at 28.9%; among people **without post-secondary credentials**, the Bloc rises to **33.4%** and the Conservatives to **25.5%**. The **65+** vote Liberal at **48.0%** (Conservative 14.0%, Bloc 35.6%); among the **18-34**, the Liberals fall to 35.7% and the Bloc to 26.8%. In other words: in Quebec, **education** mainly separates the **Conservatives** from the rest, and the Bloc holds better among the less educated. (Detail and caveats: `docs/technical/political-data-ces-2025-crosstabs.md`.)
+
 **Honest caution**: the **self-reported** vote overstates the winner (here the Liberals, ~46% vs 43.76% actual; the Conservatives ~35% vs 41.31%), and this portrait differs from the **actual-count** tally (which shows **young men** more Conservative). The two complement each other: the actual count gives the result, the CES gives the **structure** of the electorates - with its non-response biases. Both series are kept, not merged.
 
 ### Who composes them?
