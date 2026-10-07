@@ -69,6 +69,23 @@ The reference paper "From Attention Economy to Cognitive Lock-ins" (Big Data & S
 | Depoliticization | GAFAM spend billions lobbying to maintain the right to manipulate attention. |
 | Media / Democracy | A public information interface without retention algorithms = functioning democracy. |
 
+> **Go deeper: the attention economy**
+>
+> Herbert Simon saw it as early as **1971**: "a wealth of information creates a **poverty of attention**." The attention economy turned it into a business model: you do not sell a service, you sell **your brain time**. Tim Wu (*The Attention Merchants*, 2016) wrote its history; Shoshana Zuboff (*The Age of Surveillance Capitalism*, 2019) named its contemporary version - the **harvesting** of our behaviour. The consequence is strategic: a medium that lives on attention has no interest in **calming** you, only in **keeping** you.
+>
+> - Herbert Simon, 1971 (attention economy); Tim Wu, *The Attention Merchants*, 2016; Shoshana Zuboff, *The Age of Surveillance Capitalism*, 2019.
+
+> **Go deeper: reading the interface as a text**
+>
+> An interface is a **discourse**. Roland Barthes (*Mythologies*, 1957) showed that the most banal objects **carry an ideology** - they naturalize a power relation. Theo van Leeuwen and Gunther Kress (*Reading Images*, 1996) applied that grammar to the visual: a button, a contrast, an empty space say a great deal about **who commands**. This is exactly the object of **extractive semiology**: decoding what design wants you to **do**, not only what it says.
+>
+> - Roland Barthes, *Mythologies*, 1957; Gunther Kress and Theo van Leeuwen, *Reading Images*, 1996.
+
+> **Further reading**
+>
+> - [NFW glossary: media literacy](/glossaire#media-literacy), [media concentration](/glossaire#media-concentration) and [ethical AI](/glossaire#ethical-ai).
+> - [Nebula Forge: pro-social, anti-extraction design](/blog/design-pro-social-anti-extraction-retention), [dark patterns](/blog/dark-patterns-democratie-directive-premiere) and [the online loud minority](/blog/minorite-bruyante-en-ligne-ia).
+
 ## What the Left Should Do
 
 1. Recognize attention as a commons to protect - like air, water, silence. Regulate attention emissions like pollution.

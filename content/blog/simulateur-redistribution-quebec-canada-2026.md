@@ -48,6 +48,23 @@ Passer le salaire minimum de 16,10$ à 20$/h sort environ 1,5 point de pourcenta
 
 Le scénario ultra-capitaliste (flat tax 15%, aucun impôt sur la fortune, corporatif à 15%, salaire minimum réduit) produit un Gini de ~0.52, réduit les recettes fiscales de ~60%, et augmente le taux de pauvreté de 3 points - le tout avec un déficit budgétaire massif.
 
+> **Approfondir : ce que le simulateur modélise (et comment le lire)**
+>
+> Le simulateur n'est pas une **prédiction** : c'est un **laboratoire** de politiques. Il transforme des choix (impôt sur la fortune, impôt unique sur le revenu, cotisation sociale, garantie d'emploi, nationalisation partielle) en **indicateurs** : redistribution, recettes, inégalités, investissement. Son intérêt n'est pas de donner « la » bonne réponse, mais de rendre **visible** ce qui est habituellement invisible : qui paie, qui reçoit, et combien. Chaque hypothèse devrait être affichée, discutable et modifiable - un modèle fermé est un argument d'autorité, pas un outil.
+>
+> - Documentation du simulateur NFW ; travaux sur les modèles de microsimulation fiscale.
+
+> **Approfondir : les limites d'un modèle, et pourquoi elles ne le disqualifient pas**
+>
+> Tout modèle est une **simplification** : il laisse de côté les comportements d'évitement, les délais, les réactions des marchés (la « critique de Lucas »). Il faut donc le lire comme un **ordre de grandeur** et un outil de **pédagogie**, pas comme une prophétie. La bonne pratique, que nous suivons, est de **publier les hypothèses**, d'accepter la discussion et de **mettre à jour** le modèle quand les données changent. Un chiffre avec ses limites est plus honnête qu'un slogan sans.
+>
+> - Robert Lucas, « critique de Lucas » (1976) ; littérature sur la microsimulation et l'incertitude des modèles.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : impôt sur la fortune](/glossaire#wealth-tax), [services universels](/glossaire#universal-basic-services) et [inégalités (Gini)](/glossaire#gini).
+> - [Nebula Forge : le simulateur de redistribution](/blog/simulateur-v4-redistribution-quebec-canada), [la dé-marchandisation des services imposés](/blog/de-marchandiser-services-imposes-etat) et [le chiffrage du programme de Montréal](/blog/chiffrage-programme-financement-montreal).
+
 ## Limites du modèle
 
 Ce simulateur est un **modèle statique**. Il ne tient pas compte :

@@ -83,6 +83,23 @@ A text that does not name the failures is not credible.
 - Structure. Globalisation, value chains and financialisation move production where unions are weak.
 - An intrinsic limit. A union negotiates a contract inside capitalism. It can redistribute; it does not overthrow.
 
+> **Go deeper: the strike, a history of victories**
+>
+> Social gains are often presented as **gifts** from above. They are the product of **strikes**. In 1937, the occupation of General Motors' **Flint** plant won recognition for the auto union (UAW) - by **taking** the site, not by negotiating. In 1919, the **Winnipeg General Strike** paralysed the city. In Quebec, the **Asbestos strike (1949)** and the **Common Front of 1972** won rights and durable leverage. Recalling this history is not nostalgia: it answers the myth that "unions cost without delivering."
+>
+> - Flint strike (1937); Winnipeg General Strike (1919); Asbestos strike (1949); Common Front (1972).
+
+> **Go deeper: why unionism is reborn**
+>
+> After decades of decline, **union approval** is at highs in the United States (around **70%** according to Gallup in the 2020s) and campaigns have won at **Starbucks** and **Amazon**. The big **UAW strike (2023)** and public-sector strikes showed that a new generation no longer settles for "partnership": it wants **leverage**. Unionism is not reborn from nostalgia, but because precarity, inflation and surveillance have made **collective bargaining** vital again.
+>
+> - Gallup, *Labor Union Approval* (2020s); UAW strike (2023); Starbucks Workers United and Amazon Labor Union campaigns.
+
+> **Further reading**
+>
+> - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [workplace democracy](/glossaire#workplace-democracy) and [worker cooperative](/glossaire#worker-cooperative).
+> - [Nebula Forge: the restaurant hell](/blog/enfer-restauration-exploitation-capitalisme-travailleurs), [private powers](/blog/pouvoirs-prives-ville-entreprise-cheque-repas) and [campaigning](/blog/faire-campagne-pas-exister-gauche-convaincre-agenda).
+
 ## 5. Left strategies and action plans
 
 ### A. At the workplace

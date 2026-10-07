@@ -53,6 +53,23 @@ Fisher a nommé ce mal : le « **réalisme capitaliste** » - la conviction qu'i
 
 **La réalité** : la thérapie individuelle peut aider, mais elle ne peut pas soigner la **précarité**, la **solitude**, le **manque de sens**. Soigner des individus sans changer le monde, c'est vider l'océan à la petite cuillère.
 
+> **Approfondir : la dépression comme symptôme politique**
+>
+> La santé mentale est souvent présentée comme un problème **individuel** : un « déséquilibre », une « vulnérabilité ». Mark Fisher (*Le Réalisme capitaliste*, 2009) propose l'inverse : la dépression est le **symptôme** d'un ordre qui rend la vie précaire et le sens impossible. Johann Hari (*Chasing the Scream* / *Lost Connections*, 2018) a documenté les causes **sociales** : isolement, travail absurde, dette, logement instable. Traiter la détresse en la **médicalisant** seule, c'est déplacer la faute de la société vers la personne - et laisser le système intact.
+>
+> - Mark Fisher, *Le Réalisme capitaliste*, 2009 ; Johann Hari, *Lost Connections*, 2018 ; critique de la médicalisation.
+
+> **Approfondir : le burn-out, un fait de travail**
+>
+> L'OMS classe le **burn-out** comme un **phénomène lié au travail** (2019) : c'est un progrès, parce que cela nomme la **cause** au lieu de la noyer dans la psychologie. Intensification, horaires imprévisibles, perte de sens, supervision abusive : le burn-out est le corps qui **refuse** des conditions qu'on présente comme normales. Le soigner par la seule gestion du stress (« faites du yoga ») est une **injonction** de plus : on demande à la personne de s'adapter à ce qui la brise.
+>
+> - Organisation mondiale de la santé, classification du burn-out (2019) ; recherche sur les risques psychosociaux au travail.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : exploitation du travail](/glossaire#labor-exploitation), [services universels](/glossaire#universal-basic-services) et [dépolitisation](/glossaire#depoliticization).
+> - [Nebula Forge : l'aliénation et le sens](/blog/alienation-travail-sens-marx), [le business du bien-être](/blog/business-bien-etre-developpement-personnel-gourous) et [la classe ouvrière et le précariat](/blog/classe-ouvriere-precariat-analyse).
+
 ## La stratégie : soigner la société
 
 **1. S'attaquer aux causes.** Le salaire à vie (CSGU), le logement garanti, la réduction du temps de travail : les conditions matérielles qui font baisser la détresse.

@@ -32,6 +32,23 @@ Raising the minimum wage from 16.10$ to 20$/h lifts about 1.5 percentage points 
 
 The ultra-capitalist scenario (15% flat tax, no wealth tax, 15% corporate rate, reduced minimum wage) produces a Gini of ~0.52, cuts tax revenue by ~60%, and raises the poverty rate by 3 points - all with a massive budget deficit.
 
+> **Go deeper: what the simulator models (and how to read it)**
+>
+> The simulator is not a **prediction**: it is a **laboratory** of policies. It turns choices (wealth tax, single income tax, social contribution, job guarantee, partial nationalization) into **indicators**: redistribution, revenue, inequality, investment. Its value is not to give "the" right answer, but to make **visible** what is usually invisible: who pays, who receives, and how much. Every assumption should be displayed, debatable and modifiable - a closed model is an argument from authority, not a tool.
+>
+> - NFW simulator documentation; work on fiscal microsimulation models.
+
+> **Go deeper: the limits of a model, and why they do not disqualify it**
+>
+> Every model is a **simplification**: it leaves out avoidance behaviour, delays, market reactions (the "Lucas critique"). It must therefore be read as an **order of magnitude** and a **teaching** tool, not a prophecy. The right practice, which we follow, is to **publish the assumptions**, accept debate and **update** the model when data changes. A figure with its limits is more honest than a slogan without.
+>
+> - Robert Lucas, "Lucas critique" (1976); literature on microsimulation and model uncertainty.
+
+> **Further reading**
+>
+> - [NFW glossary: wealth tax](/glossaire#wealth-tax), [universal basic services](/glossaire#universal-basic-services) and [inequality (Gini)](/glossaire#gini).
+> - [Nebula Forge: the redistribution simulator](/blog/simulateur-v4-redistribution-quebec-canada), [decommodifying imposed services](/blog/de-marchandiser-services-imposes-etat) and [costing Montreal's program](/blog/chiffrage-programme-financement-montreal).
+
 ## Model limits
 
 This is a **static model**. It does not account for:

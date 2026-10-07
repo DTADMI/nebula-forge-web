@@ -28,7 +28,7 @@
 | - | `imperialisme-guerre-pillage-domination` | solennel | exempt (grave) | ✔ |
 | - | `lexique-concepts-mots-lutte` | solennel | exempt (grave) | ✔ |
 | - | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | solennel | exempt (grave) | ✔ |
-| - | `sante-mentale-sens-capitalisme` | solennel | exempt (grave) |  |
+| - | `sante-mentale-sens-capitalisme` | solennel | exempt (grave) | ✔ |
 | - | `violence-feminicides-excision-enfants-hommes-fatalite` | solennel | exempt (grave) |  |
 | 1 | `chiffrage-programme-financement-montreal` | satirique | a travailler | ✔ |
 | 1 | `dictature-automobile-routes-transports-lobbys` | analytique | a travailler | ✔ |
@@ -123,9 +123,9 @@
 | 3 | `repartition-taches-monopoles-professionnels-sante` | analytique | complet | ✔ |
 | 3 | `salaire-a-la-qualification-friot` | analytique | complet | ✔ |
 | 3 | `salaire-a-vie-securite-sociale` | analytique | complet | ✔ |
-| 3 | `semiologie-hud-attention-economie` | satirique | complet |  |
-| 3 | `simulateur-redistribution-quebec-canada-2026` | analytique | complet |  |
-| 3 | `syndicalisme-histoire-mythes-strategies-gauche` | refutatif | complet |  |
+| 3 | `semiologie-hud-attention-economie` | satirique | complet | ✔ |
+| 3 | `simulateur-redistribution-quebec-canada-2026` | analytique | complet | ✔ |
+| 3 | `syndicalisme-histoire-mythes-strategies-gauche` | refutatif | complet | ✔ |
 | 3 | `tarte-allegorie-accaparement-redistribution` | analytique | complet |  |
 | 3 | `technologie-ia-surveillance-capitalisme` | analytique | complet |  |
 | 3 | `ville-champ-de-bataille-lefebvre-harvey` | analytique | complet |  |

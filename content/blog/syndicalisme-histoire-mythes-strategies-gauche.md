@@ -105,6 +105,23 @@ Un texte qui ne nomme pas les échecs n'est pas crédible.
 - La structure. La mondialisation, les chaînes de valeur et la financiarisation déplacent la production là où les syndicats sont faibles.
 - La limite intrinsèque. Un syndicat négocie un contrat dans le capitalisme. Il peut redistribuer ; il ne renverse pas.
 
+> **Approfondir : la grève, une histoire de victoires**
+>
+> On présente souvent les conquêtes sociales comme des **cadeaux** d'en haut. Elles sont le produit de **grèves**. En 1937, l'occupation de l'usine **Flint** de General Motors a fait reconnaître le syndicat automobile (UAW) - par la **prise** des lieux, pas par la négociation. En 1919, la **grève générale de Winnipeg** a paralysé la ville. Au Québec, la grève de **l'amiante (1949)** et le **Front commun de 1972** ont arraché des droits et un rapport de force durable. Rappeler cette histoire n'est pas de la nostalgie : c'est répondre au mythe selon lequel « les syndicats coûtent sans rien apporter ».
+>
+> - Grève de Flint (1937) ; grève générale de Winnipeg (1919) ; grève de l'amiante (1949) ; Front commun (1972).
+
+> **Approfondir : pourquoi le syndicalisme renaît**
+>
+> Après des décennies de recul, l'**approbation syndicale** atteint des sommets aux États-Unis (autour de **70 %** selon Gallup dans les années 2020) et des campagnes ont gagné chez **Starbucks** et **Amazon**. Les grandes grèves de **l'UAW (2023)** et du secteur public ont montré qu'une nouvelle génération ne se contente plus de « partenariat » : elle veut un **rapport de force**. Le syndicalisme ne renaît pas par nostalgie, mais parce que la précarité, l'inflation et la surveillance ont rendu la **négociation collective** à nouveau vitale.
+>
+> - Gallup, *Labor Union Approval* (années 2020) ; grève de l'UAW (2023) ; campagnes Starbucks Workers United et Amazon Labor Union.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : exploitation du travail](/glossaire#labor-exploitation), [démocratie au travail](/glossaire#workplace-democracy) et [coopérative de travail](/glossaire#worker-cooperative).
+> - [Nebula Forge : l'enfer de la restauration](/blog/enfer-restauration-exploitation-capitalisme-travailleurs), [les pouvoirs privés](/blog/pouvoirs-prives-ville-entreprise-cheque-repas) et [faire campagne](/blog/faire-campagne-pas-exister-gauche-convaincre-agenda).
+
 ## 5. Stratégies et plans d'action de la gauche
 
 ### A. À l'entreprise

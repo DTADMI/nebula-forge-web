@@ -195,6 +195,23 @@ L'absence de \`aria-label\`, de focus visible, de contraste suffisant, de struct
 
 ---
 
+> **Approfondir : l'économie de l'attention**
+>
+> Herbert Simon l'avait vu dès **1971** : « une abondance d'information crée une **pauvreté d'attention** ». L'économie de l'attention en a fait un modèle d'affaires : on ne vend pas un service, on vend **votre temps de cerveau**. Tim Wu (*The Attention Merchants*, 2016) en a écrit l'histoire ; Shoshana Zuboff (*L'Âge du capitalisme de surveillance*, 2019) en a nommé la version contemporaine - la **cueillette** de nos comportements. La conséquence est stratégique : un média qui vit de l'attention n'a aucun intérêt à vous **calmer**, mais à vous **retenir**.
+>
+> - Herbert Simon, 1971 (économie de l'attention) ; Tim Wu, *The Attention Merchants*, 2016 ; Shoshana Zuboff, *L'Âge du capitalisme de surveillance*, 2019.
+
+> **Approfondir : lire l'interface comme un texte**
+>
+> Une interface est un **discours**. Roland Barthes (*Mythologies*, 1957) a montré que les objets les plus banals **transportent une idéologie** - ils naturalisent un rapport de pouvoir. Theo van Leeuwen et Gunther Kress (*Reading Images*, 1996) ont appliqué cette grammaire au visuel : un bouton, un contraste, un espace vide en disent long sur **qui commande**. C'est exactement l'objet de la **sémiologie extractive** : décoder ce que le design veut faire **faire**, pas seulement ce qu'il dit.
+>
+> - Roland Barthes, *Mythologies*, 1957 ; Gunther Kress et Theo van Leeuwen, *Reading Images*, 1996.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : littératie médiatique](/glossaire#media-literacy), [concentration des médias](/glossaire#media-concentration) et [IA éthique](/glossaire#ethical-ai).
+> - [Nebula Forge : le design pro-social anti-extraction](/blog/design-pro-social-anti-extraction-retention), [les dark patterns](/blog/dark-patterns-democratie-directive-premiere) et [la minorité bruyante en ligne](/blog/minorite-bruyante-en-ligne-ia).
+
 ## Ce que la gauche devrait faire
 
 1. **Reconnaître l'attention comme un bien commun à protéger.** Comme l'air, l'eau, le silence. Réguler les « émissions attentionnelles » comme on régule les émissions polluantes.

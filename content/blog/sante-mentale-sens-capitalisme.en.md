@@ -34,6 +34,23 @@ Fisher named this ill: "**capitalist realism**" - the conviction that there is n
 
 **The reality**: individual therapy can help, but it cannot heal **precarity**, **loneliness**, **lack of meaning**. Healing individuals without changing the world is emptying the ocean with a teaspoon.
 
+> **Go deeper: depression as a political symptom**
+>
+> Mental health is often presented as an **individual** problem: an "imbalance," a "vulnerability." Mark Fisher (*Capitalist Realism*, 2009) proposes the opposite: depression is the **symptom** of an order that makes life precarious and meaning impossible. Johann Hari (*Lost Connections*, 2018) documented the **social** causes: isolation, meaningless work, debt, unstable housing. Treating distress by **medicalizing** it alone shifts the blame from society to the person - and leaves the system intact.
+>
+> - Mark Fisher, *Capitalist Realism*, 2009; Johann Hari, *Lost Connections*, 2018; critique of medicalization.
+
+> **Go deeper: burnout, a fact of work**
+>
+> The WHO classifies **burnout** as an **occupational phenomenon** (2019): that is progress, because it names the **cause** instead of drowning it in psychology. Intensification, unpredictable hours, loss of meaning, abusive supervision: burnout is the body **refusing** conditions presented as normal. Treating it with stress management alone ("do yoga") is one more **injunction**: the person is asked to adapt to what is breaking them.
+>
+> - World Health Organization, burnout classification (2019); research on psychosocial risks at work.
+
+> **Further reading**
+>
+> - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [universal basic services](/glossaire#universal-basic-services) and [depoliticization](/glossaire#depoliticization).
+> - [Nebula Forge: alienation and meaning](/blog/alienation-travail-sens-marx), [the wellness business](/blog/business-bien-etre-developpement-personnel-gourous) and [the working class and the precariat](/blog/classe-ouvriere-precariat-analyse).
+
 ## The strategy: heal society
 
 **1. Attack the causes.** The lifetime wage (CSGU), guaranteed housing, reduced working time: the material conditions that lower distress.
