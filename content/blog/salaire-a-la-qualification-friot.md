@@ -84,6 +84,23 @@ Le Québec peut faire des pas concrets sans attendre la révolution : reconnaît
 4. **Un revenu de base inconditionnel** comme premier étage, en chemin vers le salaire à vie.
 5. **Dissocier le revenu de l'emploi** : un premier pas est de garantir que perdre un emploi n'entraîne jamais la perte du revenu de base.
 
+> **Approfondir : le salaire à la qualification, c'est quoi (Friot)**
+>
+> Bernard Friot propose de déplacer le salaire : l'attacher à la **qualification** de la personne, **acquise et reconnue**, plutôt qu'à l'emploi occupé. Concrètement : le **statut** du travail salarié (comme pour la fonction publique) garantit une rémunération liée à la qualification, et non au bon vouloir d'un employeur. Le salaire devient un **droit** attaché à la personne, pas un contrat révocable. L'idée n'est pas utopique : elle existe déjà pour des millions de fonctionnaires. La proposition est de la **généraliser**, en la sortant de l'exception.
+>
+> - Bernard Friot, *L'Enjeu du salaire*, 2012 ; Bernard Friot, *Votre salaire est un commun*, 2024.
+
+> **Approfondir : d'où vient la sécurité sociale**
+>
+> La **cotisation sociale** - le salaire socialisé, prélevé sur la valeur ajoutée et non sur les « charges » - est une **conquête** du programme du **Conseil national de la Résistance (1944)** : « la sécurité sociale » comme droit, pas comme assurance privée. Bernard Friot et d'autres y voient un **dépassement** du salariat : une partie du salaire est déjà **socialisée** (santé, retraite, famille). L'enjeu actuel est de l'**étendre** (salaire à vie, sécurité sociale du travail) au lieu de la laisser grignoter par la fiscalisation et le privé.
+>
+> - Programme du Conseil national de la Résistance, 1944 ; ordonnances de 1945-1946 ; Bernard Friot et Jean-Marie Harribey, sur le salaire socialisé.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : services universels](/glossaire#universal-basic-services), [démocratie au travail](/glossaire#workplace-democracy) et [revenu de base (UBI)](/glossaire#ubi).
+> - [Nebula Forge : le salaire à vie et la sécurité sociale](/blog/salaire-a-vie-securite-sociale), [la dé-marchandisation des services imposés](/blog/de-marchandiser-services-imposes-etat) et [la classe ouvrière et le précariat](/blog/classe-ouvriere-precariat-analyse).
+
 ## Explorez dans le simulateur
 
 Ce dont on parle est un transfert de valeur, et les transferts se chiffrent. Notre simulateur fédéral permet d'explorer la redistribution, la fiscalité et les transferts, et de voir ce que chaque modèle donne aux personnes plutôt qu'aux postes.

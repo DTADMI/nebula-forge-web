@@ -78,6 +78,23 @@ The difference is not cosmetic. UBI secures people **inside** the labour market;
 4. **Transform property.** Use-property of the tools of work: you own what you use, you do not live off rent.
 5. **Experiment at the regional scale.** Draw on Haute-Gaspésie: an honestly evaluated pilot with published results.
 
+> **Go deeper: lifetime wage or basic income? The difference matters**
+>
+> The **basic income** (UBI) and the **lifetime wage** look alike and oppose each other. UBI pays everyone a sum, often **replacing** benefits - which can serve to **dismantle** the welfare state (Milton Friedman defended a version of it). The **lifetime wage** (Friot) is a **right** attached to the person, funded by the **social contribution**, and it **replaces wage labour** instead of topping it up with a safety net. The first can be a market; the second is an **institution**. The nuance is not academic: it decides whether money liberates or **subsidizes** precarity.
+>
+> - Bernard Friot, *L'Enjeu du salaire*, 2012; André Gorz, *Misères du présent, richesse du possible*, 1997; Philippe Van Parijs and Yannick Vanderborght, *L'Allocation universelle*, 2005.
+
+> **Go deeper: what the experiments say**
+>
+> Real trials give a **mixed** picture. The **Alaska oil dividend** (1982+) reduces poverty without transforming the economy; the **Finnish pilot** (2017-2018) improved well-being and trust without changing employment; other trials show modest effects on work. None proves basic income is enough on its own. The lesson: a payment **without** strong public services and **without** transforming wage labour remains a band-aid. That is why we defend the lifetime wage **with** social security, not in its place.
+>
+> - Alaska Permanent Fund (1982+); Finnish pilot 2017-2018; syntheses on basic income trials.
+
+> **Further reading**
+>
+> - [NFW glossary: universal basic income](/glossaire#ubi), [universal basic services](/glossaire#universal-basic-services) and [workplace democracy](/glossaire#workplace-democracy).
+> - [Nebula Forge: the qualification wage](/blog/salaire-a-la-qualification-friot), [decommodifying imposed services](/blog/de-marchandiser-services-imposes-etat) and [alienation and meaning](/blog/alienation-travail-sens-marx).
+
 ## Explore in the simulator
 
 The **CSGU (Universal Social Contribution)** module of our simulator models an income decoupled from employment and funded by contribution. Turn it on and see what a lifetime wage changes.

@@ -387,6 +387,23 @@ Voici le plan complet, qui combine la répartition des tâches, l'intégration h
 
 ---
 
+> **Approfondir : le monopole professionnel, une rente déguisée**
+>
+> Les ordres professionnels limitent l'entrée : c'est leur fonction, et elle protège le public **et** les revenus de leurs membres. Ivan Illich (*Némésis médicale*, 1975) a dénoncé la « **iatrogenèse** » et la façon dont la profession médicale a capté la santé pour en faire un territoire. La question n'est pas d'abolir les compétences : c'est de distinguer la **qualification** (un savoir réel) du **monopole** (une barrière à l'entrée). Confondre les deux, c'est défendre une **rente** au nom de la sécurité - et bloquer toute délégation utile.
+>
+> - Ivan Illich, *Némésis médicale*, 1975 ; Andrew Abbott, *The System of Professions*, 1988 ; études sur les barrières à l'entrée des professions.
+
+> **Approfondir : déléguer sans déqualifier**
+>
+> Le **partage des tâches** (task-shifting) fonctionne quand il **enrichit** le travail : les infirmières praticiennes, les sages-femmes et les pharmaciens peuvent prendre en charge des actes simples avec d'excellents résultats. Il échoue quand il sert à **remplacer** un poste qualifié par un poste précaire - « déqualifier pour économiser ». La règle est donc double : **reconnaître** la tâche déléguée dans le salaire et la formation, et **démocratiser** la décision clinique. Sinon, on ne répartit pas : on rabaisse.
+>
+> - Recherche sur les infirmières praticiennes et les sages-femmes ; OMS, *Task shifting* ; travaux sur le *skill mix*.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : services universels](/glossaire#universal-basic-services), [démocratie au travail](/glossaire#workplace-democracy) et [propriété publique](/glossaire#public-ownership).
+> - [Nebula Forge : le système de santé et le complexe médico-industriel](/blog/capitalisme-sante-systeme-medical), [le grand âge et le soin](/blog/grand-age-marchandisation-soin-aines-neoliberalisme) et [la pénurie fabriquée](/blog/pauperisation-services-publics-delabrement-programme-neoliberalisme).
+
 ## Conclusion
 
 La répartition des tâches en santé n'est pas une question technique. C'est une question **politique** : qui a le droit de soigner, et qui en garde le monopole.

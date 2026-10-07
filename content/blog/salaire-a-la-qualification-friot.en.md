@@ -58,6 +58,23 @@ Quebec can take concrete steps without waiting for revolution: recognize qualifi
 4. **An unconditional basic income** as a first floor, on the way to the lifetime wage.
 5. **Separate income from employment**: a first step is to guarantee that losing a job never means losing the basic income.
 
+> **Go deeper: the qualification wage, what it is (Friot)**
+>
+> Bernard Friot proposes shifting the wage: attaching it to a person's **qualification**, **acquired and recognized**, rather than to the job held. Concretely: the **status** of salaried labour (as in the civil service) guarantees pay tied to qualification, not to an employer's goodwill. The wage becomes a **right** attached to the person, not a revocable contract. The idea is not utopian: it already exists for millions of public employees. The proposal is to **generalize** it, taking it out of the exception.
+>
+> - Bernard Friot, *L'Enjeu du salaire*, 2012; Bernard Friot, *Votre salaire est un commun*, 2024.
+
+> **Go deeper: where social security comes from**
+>
+> The **social contribution** - the socialized wage, levied on value added and not on "charges" - is a **conquest** of the **National Council of the Resistance (1944)** program: "social security" as a right, not a private insurance. Bernard Friot and others see in it a **going beyond** wage labour: part of the wage is already **socialized** (health, pension, family). Today's stake is to **extend** it (lifetime wage, social security of work) instead of letting it be eroded by taxation and the private sector.
+>
+> - National Council of the Resistance program, 1944; 1945-1946 ordinances; Bernard Friot and Jean-Marie Harribey, on the socialized wage.
+
+> **Further reading**
+>
+> - [NFW glossary: universal basic services](/glossaire#universal-basic-services), [workplace democracy](/glossaire#workplace-democracy) and [universal basic income](/glossaire#ubi).
+> - [Nebula Forge: lifetime wage and social security](/blog/salaire-a-vie-securite-sociale), [decommodifying imposed services](/blog/de-marchandiser-services-imposes-etat) and [the working class and the precariat](/blog/classe-ouvriere-precariat-analyse).
+
 ## Explore in the simulator
 
 What we are talking about is a transfer of value, and transfers can be counted. Our federal simulator lets you explore redistribution, taxation and transfers, and see what each model gives to people rather than to jobs.

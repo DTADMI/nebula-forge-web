@@ -86,6 +86,23 @@ Aujourd'hui, le même désir prend le nom de « **villes-chartes** » (charter c
 
 **La réalité** : le réseau est un **effet de verrouillage**. On ne peut pas dépenser partout, les titres expirent, et l'employeur peut en faire un critère d'embauche implicite. Ce qui est « volontaire » comme un avantage est **contraint** comme une monnaie.
 
+> **Approfondir : la monnaie de compagnie, ou l'argent qui n'en est pas**
+>
+> Payer en jetons plutôt qu'en monnaie n'est pas un détail : c'est un **instrument de contrôle**. La ville entreprise et la mine du 19e siècle versaient en **« scrip »** (monnaie de compagnie), dépensable au **magasin de la compagnie**, aux prix fixés par elle - on parle du *truck system*. C'était un cercle fermé : le salaire entrait et ressortait dans la même caisse, souvent en laissant une **dette** (le *debt peonage*), qui attachait le travailleur. Le Royaume-Uni a dû légiférer dès le **Truck Act de 1831** pour interdire ce paiement en nature. Le chèque-repas d'aujourd'hui est une forme **douce** du même principe : une monnaie fermée, émise par un tiers, dépensable seulement dans un réseau.
+>
+> - Truck Act 1831 (Royaume-Uni) ; histoire du *company scrip* et du *debt peonage* ; Tennessee Ernie Ford, *Sixteen Tons* (1955).
+
+> **Approfondir : la surveillance, de Taylor au « bossware »**
+>
+> Le pouvoir de l'employeur s'appuie sur la **mesure**. Harry Braverman (*Travail et capital monopoliste*, 1974) a montré comment le **taylorisme** a dépossédé les travailleur·e·s de leur savoir pour le transférer au capital, via le chronomètre. Shoshana Zuboff (*L'Âge du capitalisme de surveillance*, 2019) prolonge : chaque geste, chaque clic, chaque pause est **enregistré** et noté. Du chronomètre au logiciel, la logique est la même - **objectiver** le travail pour mieux le commander. Nommer cette continuité, c'est refuser de croire que le « bossware » est neutre.
+>
+> - Harry Braverman, *Travail et capital monopoliste*, 1974 ; Shoshana Zuboff, *L'Âge du capitalisme de surveillance*, 2019.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : exploitation du travail](/glossaire#labor-exploitation), [démocratie au travail](/glossaire#workplace-democracy) et [coopérative de travail](/glossaire#worker-cooperative).
+> - [Nebula Forge : le chèque éducation et les communs](/blog/cheque-education-marchandisation-communs-ecole), [l'enfer de la restauration](/blog/enfer-restauration-exploitation-capitalisme-travailleurs) et [l'aliénation et le sens](/blog/alienation-travail-sens-marx).
+
 ## Que faire
 
 1. **Un vrai repas au travail n'est pas un coupon.** Il doit être un **droit** ou un **salaire** - pas une monnaie émise par une entreprise.

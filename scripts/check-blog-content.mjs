@@ -110,6 +110,19 @@ for (const file of files) {
   if (sourceFooter(contentEn).length < 40) failures.push(`${id}: English Sources footer is too short to identify evidence`);
   if (Math.abs(topLevelHeadingCount(content) - topLevelHeadingCount(contentEn)) > 3) failures.push(`${id}: French and English top-level heading structures have drifted`);
   if ((words >= 1200 || headings >= 3) && !hasHeading(content)) failures.push(`${id}: structured or long content needs Markdown headings`);
+  // A note whose H2 sections repeat is a duplicated block, not a long note
+  // (incident 2026-10-06: the EN translation of the task-distribution note
+  // carried its whole final section - strategy, simulator, conclusion, sources -
+  // twice, with slightly different wording, so the page showed two conclusions).
+  for (const [label, text] of [["French", content], ["English", contentEn]]) {
+    const h2 = [...text.matchAll(/^##\s+(.+)$/gmu)].map((m) => m[1].trim());
+    const counts = new Map();
+    for (const heading of h2) counts.set(heading, (counts.get(heading) ?? 0) + 1);
+    const duplicated = [...counts.entries()].filter(([, count]) => count > 1).map(([heading]) => heading);
+    if (duplicated.length > 0) {
+      failures.push(`${id}: ${label} content has duplicate section headings (${duplicated.join("; ")}) - probable duplicated block`);
+    }
+  }
   if (comparison && !hasTable(content) && !/^(?:-|\*)\s+.+$/mu.test(content)) failures.push(`${id}: comparison content needs a table or a structured list`);
   for (const [label, text] of [["French", content], ["English", contentEn]]) {
     if (PLACEHOLDER.test(text)) failures.push(`${id}: ${label} content still contains an unfinished placeholder`);

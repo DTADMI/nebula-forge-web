@@ -66,6 +66,23 @@ Today the same desire goes by the name of **charter cities** or special zones: t
 
 **The reality**: the network is a **lock-in effect**. You cannot spend everywhere, vouchers expire, and the employer can make it an implicit hiring criterion. What is "voluntary" as a perk is **coerced** as a currency.
 
+> **Go deeper: company scrip, or money that is not money**
+>
+> Paying in tokens rather than currency is not a detail: it is an **instrument of control**. The company town and the 19th-century mine paid in **"scrip"** (company money), spendable at the **company store**, at prices it set - the *truck system*. It was a closed circle: the wage went in and came out of the same till, often leaving a **debt** (*debt peonage*) that tied the worker down. The United Kingdom had to legislate as early as the **Truck Act of 1831** to ban this payment in kind. Today's meal voucher is a **soft** form of the same principle: a closed currency, issued by a third party, spendable only within a network.
+>
+> - Truck Act 1831 (United Kingdom); history of company scrip and debt peonage; Tennessee Ernie Ford, *Sixteen Tons* (1955).
+
+> **Go deeper: surveillance, from Taylor to "bossware"**
+>
+> The employer's power rests on **measurement**. Harry Braverman (*Labor and Monopoly Capital*, 1974) showed how **Taylorism** dispossessed workers of their knowledge to transfer it to capital, via the stopwatch. Shoshana Zuboff (*The Age of Surveillance Capitalism*, 2019) extends it: every gesture, every click, every pause is **recorded** and scored. From stopwatch to software, the logic is the same - **objectify** work to better command it. Naming that continuity means refusing to believe "bossware" is neutral.
+>
+> - Harry Braverman, *Labor and Monopoly Capital*, 1974; Shoshana Zuboff, *The Age of Surveillance Capitalism*, 2019.
+
+> **Further reading**
+>
+> - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [workplace democracy](/glossaire#workplace-democracy) and [worker cooperative](/glossaire#worker-cooperative).
+> - [Nebula Forge: school vouchers and the commons](/blog/cheque-education-marchandisation-communs-ecole), [the restaurant hell](/blog/enfer-restauration-exploitation-capitalisme-travailleurs) and [alienation and meaning](/blog/alienation-travail-sens-marx).
+
 ## What to do
 
 1. **A real meal at work is not a coupon.** It must be a **right** or a **wage** - not a currency issued by a company.

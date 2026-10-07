@@ -78,6 +78,23 @@ La différence n'est pas cosmétique. Le RBI sécurise les gens **dans** le marc
 4. **Transformer la propriété.** Copropriété d'usage des outils de travail : on possède ce qu'on utilise, on ne vit pas de la rente.
 5. **Expérimenter à l'échelle régionale.** S'inspirer de la Haute-Gaspésie : un projet pilote évalué honnêtement, avec des résultats publiés.
 
+> **Approfondir : salaire à vie ou revenu de base ? La différence compte**
+>
+> Le **revenu de base** (UBI) et le **salaire à vie** se ressemblent et s'opposent. L'UBI verse une somme à tous, souvent en **remplacement** des aides - ce qui peut servir à **démanteler** l'État social (Milton Friedman en défendait une version). Le **salaire à vie** (Friot) est un **droit** attaché à la personne, financé par la **cotisation sociale**, et il **remplace le salariat** au lieu de le compléter par un filet. Le premier peut être un marché ; le second est une **institution**. La nuance n'est pas académique : elle décide si l'argent libère ou **subventionne** la précarité.
+>
+> - Bernard Friot, *L'Enjeu du salaire*, 2012 ; André Gorz, *Misères du présent, richesse du possible*, 1997 ; Philippe Van Parijs et Yannick Vanderborght, *L'Allocation universelle*, 2005.
+
+> **Approfondir : ce que disent les expériences**
+>
+> Les essais réels donnent un tableau **nuancé**. Le **dividende pétrolier de l'Alaska** (1982+) réduit la pauvreté sans transformer l'économie ; le **pilote finlandais** (2017-2018) a amélioré le bien-être et la confiance sans changer l'emploi ; d'autres essais montrent des effets modestes sur le travail. Aucun ne prouve que le revenu de base suffit seul. La leçon : un versement **sans** services publics solides et **sans** transformation du salariat reste un pansement. C'est pourquoi nous défendons le salaire à vie **avec** la sécurité sociale, pas à sa place.
+>
+> - Alaska Permanent Fund (1982+) ; pilote finlandais 2017-2018 ; synthèses sur les essais de revenu de base.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : revenu de base (UBI)](/glossaire#ubi), [services universels](/glossaire#universal-basic-services) et [démocratie au travail](/glossaire#workplace-democracy).
+> - [Nebula Forge : le salaire à la qualification](/blog/salaire-a-la-qualification-friot), [la dé-marchandisation des services imposés](/blog/de-marchandiser-services-imposes-etat) et [l'automation et le temps libéré](/blog/alienation-travail-sens-marx).
+
 ## Explorez dans le simulateur
 
 Le module **CSGU (Cotisation Sociale Universelle)** de notre simulateur modélise un revenu découplé de l'emploi et son financement par la cotisation. Activez-le et regardez ce que change un salaire à vie.

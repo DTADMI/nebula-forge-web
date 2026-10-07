@@ -119,10 +119,10 @@
 | 3 | `performance-masculine-virilite-violence-narratif-sexualite` | analytique | complet | ✔ |
 | 3 | `pib-absurdite-indicateur-croissance-bien-etre` | analytique | complet | ✔ |
 | 3 | `piliers-irrationalite-humaine-magie-dualisme-simplification` | analytique | complet | ✔ |
-| 3 | `pouvoirs-prives-ville-entreprise-cheque-repas` | analytique | complet |  |
-| 3 | `repartition-taches-monopoles-professionnels-sante` | analytique | complet |  |
-| 3 | `salaire-a-la-qualification-friot` | analytique | complet |  |
-| 3 | `salaire-a-vie-securite-sociale` | analytique | complet |  |
+| 3 | `pouvoirs-prives-ville-entreprise-cheque-repas` | analytique | complet | ✔ |
+| 3 | `repartition-taches-monopoles-professionnels-sante` | analytique | complet | ✔ |
+| 3 | `salaire-a-la-qualification-friot` | analytique | complet | ✔ |
+| 3 | `salaire-a-vie-securite-sociale` | analytique | complet | ✔ |
 | 3 | `semiologie-hud-attention-economie` | satirique | complet |  |
 | 3 | `simulateur-redistribution-quebec-canada-2026` | analytique | complet |  |
 | 3 | `syndicalisme-histoire-mythes-strategies-gauche` | refutatif | complet |  |

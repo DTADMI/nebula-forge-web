@@ -279,7 +279,6 @@ Reform professional colleges. Create Unified Act Titles. Mandatory interprofessi
 
 Shared Care Plan for each chronic patient. Case manager coordinates. Patient sees their plan, understands, participates.
 
-
 ---
 
 ## Simulator Connections
@@ -297,105 +296,22 @@ The future Health Simulator will integrate a Task Distribution sub-module.
 
 ---
 
-## Conclusion
+> **Go deeper: professional monopoly, a disguised rent**
+>
+> Professional orders restrict entry: that is their function, and it protects the public **and** their members' incomes. Ivan Illich (*Medical Nemesis*, 1975) denounced "**iatrogenesis**" and the way the medical profession captured health and made it a territory. The point is not to abolish skills: it is to distinguish **qualification** (real knowledge) from **monopoly** (a barrier to entry). Confusing the two means defending a **rent** in the name of safety - and blocking any useful delegation.
+>
+> - Ivan Illich, *Medical Nemesis*, 1975; Andrew Abbott, *The System of Professions*, 1988; studies on professional entry barriers.
 
-Task distribution in healthcare is not a technical question. It's a political one: who gets to heal, and who keeps the monopoly.
+> **Go deeper: delegate without deskilling**
+>
+> **Task-shifting** works when it **enriches** the work: nurse practitioners, midwives and pharmacists can take on simple procedures with excellent results. It fails when it serves to **replace** a skilled post with a precarious one - "deskill to save." The rule is therefore twofold: **recognize** the delegated task in pay and training, and **democratize** clinical decisions. Otherwise, it is not redistribution: it is downgrading.
+>
+> - Research on nurse practitioners and midwives; WHO, *Task shifting*; work on skill mix.
 
-History shows us: every time a civilization widened the circle of healers - medieval barber-surgeons, Soviet feldshers, Chinese barefoot doctors, Cuban consultorios, American nurse anesthetists, Dutch Buurtzorg - it gained in coverage, equity, and efficiency.
-
-And every time a profession narrowed that circle to protect its turf, it lost in access and outcomes - even if its individual members gained.
-
-Quebec's healthcare system has a caregiver shortage? No. It has an abundance of underused caregivers and a monopoly preventing them from working.
-
-> **A healthcare system that is afraid to let a nurse prescribe an asthma inhaler but lets 428,676 Quebecers leave the ER without care has a priorities problem. Not a competence problem. A priorities problem.**
-
----
-
-**Sources**:
-
-### Task Distribution
-1. Springer (2024). Effects of task-shifting from PCPs to nurses. Human Resources for Health
-2. Strumpf, E. et al. (2017). Impact of team-based primary care in Quebec (GMFs). J Health Economics
-
-### Pharmacy and Hospital
-3. BMJ Open (2025). Pharmacist-led medication reconciliation - Cost-Benefit
-4. John et al. (2025). Pharmacist prescribing for minor ailments in Canada. BMJ Open
-
-### Dental and Optometry
-5. Canadian Dental Association (2023). Bridging the Financial Gap
-6. Canadian Association of Optometrists (2026). Strategy and Scope Expansion
-
-### Anesthesia
-7. Cochrane (2016). Physician vs nurse anaesthetists
-
-### Historical Models
-8. NEJM (1968). The Russian Feldsher
-9. Zhang et al. (2016). China's barefoot doctors. Int J Equity Health
-10. PMC (2020). Cuba's family health care model
-11. Commonwealth Fund (2015). Buurtzorg Model
-12. PMC (2022). Public Health in Ancient Rome
-
-### Alternative Medicine and Distrust
-13. Cochrane (2024). Homeopathy for childhood respiratory infections
-14. NHMRC Australia (2024). Homeopathy Evidence Evaluation
-15. PMC (2023). Systematic review of homeopathy meta-analyses
-16. Vaccines (2025). Post-Pandemic Institutional Distrust. DOI: 10.3390/vaccines14070622
-17. Scientific Reports (2025). Institutional Trust and Misinformation
-18. The Walrus (2024). The Multi-Trillion-Dollar Wellness Industry Is Making Us Sick
-
----
-
-*Last updated: September 5, 2026. Living document.*
----
-
-## The Integrated Strategy for Montreal
-
-### Pillar 1: Expanded Primary Care Teams - Adapted Cuban Model
-
-What we build: a Neighborhood Care Unit (NCU) per 5,000-7,000 residents (400 NCUs for Montreal). Composition: 1 Family Physician, 2 Nurse Practitioners, 2 Clinical Nurses, 1 Clinical Pharmacist, 1 Social Worker, 1 Nutritionist, 0.5 Physiotherapist, 1 Admin Assistant.
-
-Why it works: 70-80 percent of a family doctor visits could be handled by an NP or pharmacist (CMA, 2023). One doctor plus 2 NPs plus 1 pharmacist equals three times as many patients seen.
-
-### Pillar 2: Hospital-Pharmacy-Community Integration
-
-A clinical pharmacist integrated into the discharge team reconciles all medications. The record is transmitted instantly to the community pharmacist via Quebec DSQ. Follow-up calls at day 3, 15, 30. Each patient has a designated pharmacist - as in the Netherlands. Allow pharmacists to prescribe for all minor ailments (Ontario 32, extended) and adjust any chronic dose.
-
-### Pillar 3: Preventive Dental Care in the Public System
-
-Integrate dental hygienists into NCUs. Public dental clinics in CLSCs. Mobile school teams 2x/year. Dental therapists for remote/Indigenous communities. Pharmacists authorized for oral screening.
-
-### Pillar 4: Nurse Anesthesia
-
-Create Quebec CRNA program - 2 years post-BSN. Autonomous practice for standard-risk surgery. Priority to regions without anesthesiologists.
-
-### Pillar 5: De-Cap Underused Professions
-
-Prosthetists-orthotists: autonomous, hired in CLSCs. Optometrists: retinal screening integrated into diabetes care. Midwives: more seats, equal pay. Respiratory therapists: autonomous ventilation adjustment.
-
-### Pillar 6: Governance and Training
-
-Reform professional colleges. Create Unified Act Titles. Mandatory interprofessional education from year 1. Career bridge programs.
-
-### Pillar 7: The Patient Journey as Organizing Principle
-
-Shared Care Plan for each chronic patient. Case manager coordinates. Patient sees their plan, understands, participates.
-
----
-
-## Simulator Connections
-
-| Domain | Simulator | Link to Task Distribution |
-|---|---|---|
-| Taxation | Wealth Tax | Funds 400 NCUs and massive training |
-| Enterprise | IRP (Distribution Tax) | Taxes profits of private staffing agencies and P3s |
-| Income | CSGU (Universal Social Contribution) | Lifetime wage enables continuing education |
-| Employment | Job Guarantee | Staffs NCUs, mobile clinics, community prevention |
-| Land | Nationalization | NCUs on ground floors of public social housing |
-| Democracy | Depoliticization | Reduces lobbying by professional colleges |
-
-The future Health Simulator will integrate a Task Distribution sub-module.
-
----
+> **Further reading**
+>
+> - [NFW glossary: universal basic services](/glossaire#universal-basic-services), [workplace democracy](/glossaire#workplace-democracy) and [public ownership](/glossaire#public-ownership).
+> - [Nebula Forge: the health system and the medical-industrial complex](/blog/capitalisme-sante-systeme-medical), [old age and care](/blog/grand-age-marchandisation-soin-aines-neoliberalisme) and [the manufactured shortage](/blog/pauperisation-services-publics-delabrement-programme-neoliberalisme).
 
 ## Conclusion
 
