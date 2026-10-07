@@ -104,6 +104,8 @@ What to do, concretely?
 >
 > - Planned Parenthood, FRIES frame; see [our piece on kinks](/blog/kinks-consentement-justice-sexualites-libres).
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: restorative justice](/glossaire#restorative-justice), [alternatives to police](/glossaire#alternatives-to-police) and [media literacy](/glossaire#media-literacy).

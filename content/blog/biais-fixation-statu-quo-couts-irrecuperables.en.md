@@ -89,6 +89,8 @@ In other words: the status quo does not need to be right to hold. It needs to be
 6. **Prefer reversible decisions and probes.** Test small, measure, adjust rather than betting everything at once.
 7. **Change the frame and the people.** A new point of view, an analogy from another field, outside opinions (against "not invented here" and groupthink).
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: democratic planning](/glossaire#democratic-planning), [participatory budgeting](/glossaire#participatory-budget) and [commons](/glossaire#commons).

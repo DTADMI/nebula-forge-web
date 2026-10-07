@@ -104,6 +104,8 @@ The lesson of history is clear: **public services do not die of old age. They ar
 >
 > - Research on health and education labour shortages; reports on outsourcing and private agencies.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: public ownership](/glossaire#public-ownership), [universal basic services](/glossaire#universal-basic-services) and [depoliticization](/glossaire#depoliticization).

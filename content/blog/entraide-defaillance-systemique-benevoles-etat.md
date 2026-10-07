@@ -121,6 +121,8 @@ Les deux peuvent être vrais en même temps. C'est exactement le problème.
 
 ---
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : complexe de la charité industrielle](/glossaire#charity-industrial-complex), [banques alimentaires](/glossaire#food-banks) et [philanthrocapitalisme](/glossaire#philanthrocapitalism).

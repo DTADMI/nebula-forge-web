@@ -92,6 +92,8 @@ What, then, is to be done? Five leads, in the order of the causes.
 
 The city is a **commons**. It was confiscated by the car, zoning and speculation. Let us return to the beginning: in Pontevedra, no one waited for a grand national plan. The city started with one street, then another. Taking it back means making it **walkable, mixed and alive** - for those who live in it, not for those who profit from it.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: public transit](/glossaire#public-transit) and [urban sprawl](/glossaire#urban-sprawl).

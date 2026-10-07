@@ -112,6 +112,8 @@ How? Through **praxis**: theory and action correct each other. We analyse, we ac
 >
 > - Cedric Robinson, *Black Marxism*, 1983; Angela Davis, *Women, Race and Class*, 1981; Aimé Césaire, *Discourse on Colonialism*, 1950.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [commons](/glossaire#commons) and [nobody is illegal](/glossaire#nobody-is-illegal).

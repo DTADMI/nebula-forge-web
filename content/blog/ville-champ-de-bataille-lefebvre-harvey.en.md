@@ -46,6 +46,8 @@ To this production of space is added a daily alienation: the **commute**. Capita
 >
 > - Neil Smith, *The New Urban Frontier*, 1996; work on the rent gap and gentrification.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: social housing](/glossaire#social-housing), [rent control](/glossaire#rent-control) and [urban sprawl](/glossaire#urban-sprawl).

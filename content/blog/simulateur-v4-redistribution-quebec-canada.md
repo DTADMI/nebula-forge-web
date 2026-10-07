@@ -137,6 +137,8 @@ Ajustez les paramètres, explorez les modules, comparez les scénarios. Les donn
 >
 > Plusieurs indicateurs viennent d'estimations (PBO, CCPA, CFIB), pas de comptes certifiés. Le taux de 85 % de dépendance au cloud, le coût des barrières interprovinciales (~200 G$) ou la contribution fiscale nette des immigrant·e·s sont des **ordres de grandeur** discutés. L'outil les cite et les documente ; le lecteur doit les traiter comme des hypothèses à vérifier, pas comme des vérités. C'est la règle du blog (NF-RIGOR-002) appliquée à l'interface.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : planification démocratique](/glossaire#democratic-planning), [économie participative](/glossaire#participatory-economics) et [socialisme de marché](/glossaire#market-socialism).

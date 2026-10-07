@@ -106,6 +106,8 @@ There is therefore a **human responsibility**, and it is collective: to imagine,
 
 Neither technophobia (AI = bad) nor technolatry (AI = salvation): the tool is what we make of it, and what we make of it depends on **who controls it** and on **a few rules**. This is the meaning of our own work around [ethical AI](/glossaire#ethical-ai) and [data commons](/glossaire#data-commons).
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: ethical AI](/glossaire#ethical-ai), [data commons](/glossaire#data-commons) and [media literacy](/glossaire#media-literacy).

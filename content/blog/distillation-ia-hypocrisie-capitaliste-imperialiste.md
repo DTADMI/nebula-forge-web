@@ -127,6 +127,8 @@ Il y a donc une **responsabilité humaine**, et elle est collective : imaginer, 
 
 Ni technophobie (l'IA = mal), ni technolâtrie (l'IA = salut) : l'outil est ce qu'on en fait, et ce qu'on en fait dépend de **qui le contrôle** et de **quelques règles**. C'est le sens de notre propre travail autour d'une [IA éthique](/glossaire#ethical-ai) et de [communs de données](/glossaire#data-commons).
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : IA éthique](/glossaire#ethical-ai), [communs de données](/glossaire#data-commons) et [littératie médiatique](/glossaire#media-literacy).

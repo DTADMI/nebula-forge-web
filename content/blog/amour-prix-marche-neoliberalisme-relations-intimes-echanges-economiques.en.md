@@ -98,6 +98,8 @@ The stakes are not to "love better" individually. It is to understand that the w
 
 👉 To go further on one concrete way of resisting this market, read our note on [ethical non-monogamy](/blog/non-monogamie-ethique-polyamour-anarchie-relationnelle).
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: basic income](/glossaire#ubi), [universal basic services](/glossaire#universal-basic-services) and [commons](/glossaire#commons).

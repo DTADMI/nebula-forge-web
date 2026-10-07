@@ -117,6 +117,8 @@ Un texte qui ne nomme pas les échecs n'est pas crédible.
 >
 > - Gallup, *Labor Union Approval* (années 2020) ; grève de l'UAW (2023) ; campagnes Starbucks Workers United et Amazon Labor Union.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : exploitation du travail](/glossaire#labor-exploitation), [démocratie au travail](/glossaire#workplace-democracy) et [coopérative de travail](/glossaire#worker-cooperative).

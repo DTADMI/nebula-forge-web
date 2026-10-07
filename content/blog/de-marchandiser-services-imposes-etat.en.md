@@ -60,6 +60,8 @@ The lesson is simple: **obedience to the law should never be a source of profit.
 >
 > - Venality of offices (France, Ancien Régime; abolished 1789); French Competition Authority, opinion 25-A-09 (2025, regulated professions).
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: universal basic services](/glossaire#universal-basic-services), [depoliticization](/glossaire#depoliticization) and [public ownership](/glossaire#public-ownership).

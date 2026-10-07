@@ -78,6 +78,8 @@ The CSGU (lifetime wage) module, reduced working time, and self-management, in o
 
 ---
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: workplace democracy](/glossaire#workplace-democracy), [worker cooperative](/glossaire#worker-cooperative) and [job sharing](/glossaire#job-sharing).

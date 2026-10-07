@@ -73,6 +73,8 @@ Understanding these intersections is understanding that one cannot fight violenc
 >
 > - World Health Organization, *Female genital mutilation*, 2024 fact sheet; UNICEF, community-led abandonment programs.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: restorative justice](/glossaire#restorative-justice), [universal basic services](/glossaire#universal-basic-services) and [nobody is illegal](/glossaire#nobody-is-illegal).

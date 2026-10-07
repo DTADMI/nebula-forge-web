@@ -68,6 +68,8 @@ Imperialism is not one foreign policy among others. It is the **external face** 
 >
 > - David Vine, *Base Nation*, 2015; Pentagon *Base Structure Report* (2018); reports on critical minerals and extraction.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: food sovereignty](/glossaire#food-sovereignty), [resource royalty](/glossaire#resource-royalty) and [tax haven](/glossaire#tax-haven).

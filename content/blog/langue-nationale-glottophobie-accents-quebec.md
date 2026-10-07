@@ -47,6 +47,8 @@ La « langue nationale » n'est pas née d'elle-même. Elle a été **fabriquée
 
 **Le Cameroun montre ce que fait la division coloniale.** Colonisé par l'Allemagne, le pays est partagé après la Première Guerre mondiale entre la France et la Grande-Bretagne. Deux puissances, deux langues officielles, et plus de 250 langues locales écrasées dans l'angle mort. Les anglophones, environ un quart de la population, se sentent marginalisés par une administration majoritairement francophone. Depuis 2016, cette fracture linguistique nourrit une crise violente dans les régions du Nord-Ouest et du Sud-Ouest. La langue n'est pas un ornement : c'est un accès à l'État, à l'école, à la justice.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Wiki Ascent Legacy : le système tonal du medumba](https://www.ascentlegacy.ca/wiki/medumba-tone-system-linguistic-exploration) - une langue bamiléké du Cameroun, décrite avec des sources savantes.

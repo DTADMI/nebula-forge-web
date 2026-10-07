@@ -58,6 +58,8 @@ Mass thermal renovation is therefore **triply winning**: it heals people (health
 >
 > - World Health Organization, *Housing and health*; reports on urban life-expectancy inequalities; heat-island data.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: social housing](/glossaire#social-housing), [rent control](/glossaire#rent-control) and [public ownership](/glossaire#public-ownership).

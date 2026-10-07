@@ -101,6 +101,8 @@ What, then, is to be done? Five leads, in the order of the causes.
 
 The lesson is simple: **the city is not naturally car-dependent. It was forced into it - by profit.** Let us return to Drachten. Monderman did not add infrastructure, he **removed** it, and the street became safer. That is the exit: not more concrete, less concrete - and the street given back to those who walk it.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: public transit](/glossaire#public-transit) and [urban sprawl](/glossaire#urban-sprawl).

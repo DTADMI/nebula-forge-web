@@ -140,6 +140,8 @@ Our simulator models the nationalization of natural resources (water, energy, la
 
 ---
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: commons](/glossaire#commons), [water commons](/glossaire#water-commons) and [land reform](/glossaire#land-reform).

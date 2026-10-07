@@ -95,6 +95,8 @@ But the step is still timid: what is needed is a **real public housing bank**, e
 
 The lesson is simple: **social housing will never be financed by the market, because the market does not finance what does not yield.** We therefore need a bank that seeks not profit, but the **right to housing**. That is what France, Vienna, and Quebec (timidly) have begun to do. Generalizing it is giving the people back what is theirs: their savings, and their roof.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: public ownership](/glossaire#public-ownership), [social housing](/glossaire#social-housing) and [rent control](/glossaire#rent-control).

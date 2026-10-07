@@ -145,6 +145,8 @@ Le module « éducation » et la réduction du temps de travail, dans notre simu
 
 ---
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : services publics universels](/glossaire#universal-basic-services) et [planification démocratique](/glossaire#democratic-planning).

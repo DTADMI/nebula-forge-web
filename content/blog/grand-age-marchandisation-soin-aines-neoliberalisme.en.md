@@ -87,6 +87,8 @@ The lesson is the same as at the beginning of life: **a society is judged by how
 >
 > - Nancy Fraser, *Contradictions of Capital and Care*, New Left Review, 2016; Arlie Hochschild, *The Managed Heart*, 1983.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: universal basic services](/glossaire#universal-basic-services), [labor exploitation](/glossaire#labor-exploitation) and [restorative justice](/glossaire#restorative-justice).

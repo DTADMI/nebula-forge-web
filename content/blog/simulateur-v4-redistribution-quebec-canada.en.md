@@ -117,6 +117,8 @@ Adjust the parameters, explore the modules, compare the scenarios. The data is t
 >
 > Several indicators come from estimates (PBO, CCPA, CFIB), not certified accounts. The 85% cloud-dependency rate, the cost of interprovincial barriers (~$200B) or the net tax contribution of immigrants are **orders of magnitude**, debated. The tool cites and documents them; the reader must treat them as hypotheses to verify, not truths. That is the blog's rule (NF-RIGOR-002) applied to the interface.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: democratic planning](/glossaire#democratic-planning), [participatory economics](/glossaire#participatory-economics) and [market socialism](/glossaire#market-socialism).

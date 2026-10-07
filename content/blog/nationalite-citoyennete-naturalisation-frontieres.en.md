@@ -79,6 +79,8 @@ The "immigration" module of our simulator models open borders and their impacts.
 
 ---
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: nobody is illegal](/glossaire#nobody-is-illegal) and [labour exploitation](/glossaire#labor-exploitation).

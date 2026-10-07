@@ -106,6 +106,8 @@ La leçon est la même qu'au début de la vie : **une société se juge à la fa
 >
 > - Nancy Fraser, *Contradictions of Capital and Care*, New Left Review, 2016 ; Arlie Hochschild, *The Managed Heart*, 1983.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : services universels](/glossaire#universal-basic-services), [exploitation du travail](/glossaire#labor-exploitation) et [justice réparatrice](/glossaire#restorative-justice).

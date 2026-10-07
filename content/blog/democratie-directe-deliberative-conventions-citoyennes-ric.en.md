@@ -100,6 +100,8 @@ The lesson from Athens to Porto Alegre is the same: **democracy is not an event 
 >
 > - California Constitution, Article II; Swiss Federal Chancellery (popular initiative); Ballotpedia (initiative campaign spending).
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: participatory budgeting](/glossaire#participatory-budget), [democratic planning](/glossaire#democratic-planning) and [depoliticization](/glossaire#depoliticization).

@@ -100,6 +100,8 @@ The CSGU (lifetime wage) module and the job guarantee, in our simulator, model t
 
 ---
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: basic income](/glossaire#ubi), [job sharing](/glossaire#job-sharing) and [labour exploitation](/glossaire#labor-exploitation).

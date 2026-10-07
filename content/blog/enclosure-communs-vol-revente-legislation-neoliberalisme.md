@@ -163,6 +163,8 @@ Notre simulateur modélise la nationalisation des ressources naturelles (eau, é
 
 ---
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : communs](/glossaire#commons), [communs de l'eau](/glossaire#water-commons) et [réforme agraire](/glossaire#land-reform).

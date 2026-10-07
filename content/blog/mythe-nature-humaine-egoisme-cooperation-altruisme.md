@@ -92,6 +92,8 @@ C'est exactement pourquoi ce mythe est martelé partout : dans les manuels d'éc
 >
 > - Pierre Kropotkine, *L'Entraide*, 1902 ; Samuel Bowles et Herbert Gintis, *A Cooperative Species*, 2011 ; Elinor Ostrom, *Governing the Commons*, 1990.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : les communs](/glossaire#commons), [démocratie au travail](/glossaire#workplace-democracy) et [coopérative de travail](/glossaire#worker-cooperative).

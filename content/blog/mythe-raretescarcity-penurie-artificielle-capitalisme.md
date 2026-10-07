@@ -193,6 +193,8 @@ Si les gens comprenaient que :
 >
 > - Amartya Sen, *Poverty and Famines: An Essay on Entitlement and Deprivation*, 1981 ; FAO (pertes et gaspillage alimentaires).
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : communs](/glossaire#commons), [souveraineté alimentaire](/glossaire#food-sovereignty) et [planification démocratique](/glossaire#democratic-planning).

@@ -92,6 +92,8 @@ Que faire, alors ? Cinq pistes, dans l'ordre des causes.
 
 La ville est un **commun**. Elle a été confisquée par la voiture, le zonage et la spéculation. Reprenons le début : à Pontevedra, personne n'a attendu un grand plan national. La ville a commencé par une rue, puis une autre. La reprendre, c'est la rendre **marchable, mixte et vivante** - pour celles et ceux qui y vivent, pas pour celles et ceux qui en tirent profit.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : transport en commun](/glossaire#public-transit) et [étalement urbain](/glossaire#urban-sprawl).

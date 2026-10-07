@@ -115,6 +115,8 @@ A materialist program answers, transfer by transfer.
 
 The conclusion is not "regulate the transfer better". It is **change the system that makes it mandatory**. Let us return to the cake. It grew, and your share shrank - not by accident, but by arithmetic: owning pays more than working. As long as r > g, no cosmetic reform will change that arithmetic. The good news is that arithmetic can be reversed: by taxing rent, by making labour independent of exploitation, and by taking the commons out of the market.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: wealth concentration](/glossaire#wealth-concentration), [Gini coefficient](/glossaire#gini) and [wealth tax](/glossaire#wealth-tax).

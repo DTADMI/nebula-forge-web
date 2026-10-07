@@ -101,6 +101,8 @@ La sortie n'est pas de « devenir une femme », ni de nier toute différence. El
 >
 > - bell hooks, *The Will to Change*, 2004 ; voir [notre note sur le genre](/blog/genre-division-propagande-patriarcat-feminisme-solidarite).
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : exploitation du travail](/glossaire#labor-exploitation), [démocratie au travail](/glossaire#workplace-democracy) et [services universels](/glossaire#universal-basic-services).

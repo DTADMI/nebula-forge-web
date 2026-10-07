@@ -87,6 +87,8 @@ L'ampleur est massive. Le journaliste Mark Dowie parle de **« conservation refu
 
 La leçon est simple : **il n'y a pas de nature sans peuples.** Le colonialisme vert a inventé un Éden vide pour mieux vider la terre de ses habitants. L'écologie émancipatrice, elle, commence par rendre la terre à celles et ceux qui la font vivre.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : communs](/glossaire#commons) et [réforme agraire](/glossaire#land-reform).

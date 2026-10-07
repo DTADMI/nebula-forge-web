@@ -169,6 +169,8 @@ Nos prédictions ne sont pas des prophéties : ce sont des **engagements à rend
 
 > **On ne gouverne pas avec un programme : on gouverne avec une Assemblée, un budget, des tribunaux et des gens. Mais on ne change pas non plus le monde avec un bulletin seul. On le change en s'organisant, là où l'on vit, et en nommant le pouvoir qui décide.**
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 
 > - [Glossaire NFW : logement social](/glossaire#social-housing), [contrôle des loyers](/glossaire#rent-control) et [transport en commun](/glossaire#public-transit).

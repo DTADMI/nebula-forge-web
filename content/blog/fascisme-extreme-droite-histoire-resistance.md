@@ -113,6 +113,8 @@ Notre simulateur modélise la redistribution qui prive le fascisme de son terrea
 
 ---
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : dépolitisation](/glossaire#depoliticization), [littératie médiatique](/glossaire#media-literacy) et [désinformation](/glossaire#misinformation).

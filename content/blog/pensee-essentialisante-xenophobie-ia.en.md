@@ -66,6 +66,8 @@ A necessary nuance: this does not mean AI is harmless or should not be regulated
 
 **The reality**: Tajfel showed that categorization alone suffices, even arbitrary; and competition (Sherif) does the rest. It is **institutions and interests** that draw camps, not the biology of differences.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: ethical AI](/glossaire#ethical-ai), [data commons](/glossaire#data-commons) and [media literacy](/glossaire#media-literacy).

@@ -92,6 +92,8 @@ What, then, is to be done? Five leads, in the order of the causes.
 
 The lesson is simple: **there is no "lack of money". There is distribution.** Let us return to 15 September 2008. The same day, the state was "broke" for wages and hospitals, and suddenly rich for banks. Money never lacked: it **changed hands**. Taking it back is the first reform.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: wealth tax](/glossaire#wealth-tax), [capital controls](/glossaire#capital-controls), [tax haven](/glossaire#tax-haven) and [offshore](/glossaire#offshore).

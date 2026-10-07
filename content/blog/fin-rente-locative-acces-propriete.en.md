@@ -72,6 +72,8 @@ The numbers say it. In Montreal, **land and rent values exploded** while wages s
 >
 > - Henri Lefebvre, *The Right to the City*, 1968; City of Vienna (social housing); Singapore HDB.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: social housing](/glossaire#social-housing), [rent control](/glossaire#rent-control) and [land reform](/glossaire#land-reform).

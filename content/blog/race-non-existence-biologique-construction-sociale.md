@@ -93,6 +93,8 @@ Cette opération a un cousin contemporain inattendu : les agents d'intelligence 
 >
 > - W. E. B. Du Bois, *Les Âmes du peuple noir*, 1903 ; Paul Gilroy, *L'Atlantique noir*, 1993 ; Jemima Pierre, *The Predicament of Blackness*, 2013.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : littératie médiatique](/glossaire#media-literacy), [concentration des médias](/glossaire#media-concentration) et [personne n'est illégal](/glossaire#nobody-is-illegal).

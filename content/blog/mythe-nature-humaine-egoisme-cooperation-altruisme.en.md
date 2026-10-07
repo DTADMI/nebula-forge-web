@@ -72,6 +72,8 @@ That is exactly why this myth is hammered everywhere: in economics textbooks (th
 >
 > - Peter Kropotkin, *Mutual Aid*, 1902; Samuel Bowles and Herbert Gintis, *A Cooperative Species*, 2011; Elinor Ostrom, *Governing the Commons*, 1990.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: commons](/glossaire#commons), [workplace democracy](/glossaire#workplace-democracy) and [worker cooperative](/glossaire#worker-cooperative).

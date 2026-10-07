@@ -100,6 +100,8 @@ La leçon est simple : **le vivant ne connaît pas nos frontières.** Un fleuve,
 >
 > - Traités du Nil (1929, 1959) ; *Colorado River Compact* (1922) ; OCDE (waterschappen) ; Karl Wittfogel, *Le Despotisme oriental*, 1957.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : l'eau comme commun](/glossaire#water-commons), [souveraineté alimentaire](/glossaire#food-sovereignty) et [planification démocratique](/glossaire#democratic-planning).

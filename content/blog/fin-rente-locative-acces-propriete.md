@@ -89,6 +89,8 @@ Les chiffres le disent. À Montréal, la **valeur des terrains et des loyers a e
 >
 > - Henri Lefebvre, *Le Droit à la ville*, 1968 ; Ville de Vienne (logement social) ; Singapore HDB.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : logement social](/glossaire#social-housing), [contrôle des loyers](/glossaire#rent-control) et [réforme agraire](/glossaire#land-reform).

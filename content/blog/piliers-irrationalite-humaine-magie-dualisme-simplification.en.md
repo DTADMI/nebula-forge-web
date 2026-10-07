@@ -160,6 +160,8 @@ The Nebula Forge redistribution simulator is a direct response to these three pi
 >
 > - Pierre Bourdieu, *Distinction*, 1979 (classification struggles); Umberto Eco, *Ur-Fascism*, 1995.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: media literacy](/glossaire#media-literacy), [depoliticization](/glossaire#depoliticization) and [ethical AI](/glossaire#ethical-ai).

@@ -128,6 +128,8 @@ Le résultat est documenté : Cuba a **nourri sa population** sans engrais ni pe
 
 La leçon est simple : **manger ne devrait pas dépendre des bateaux, des chaînes logistiques et des actionnaires.** Se nourrir est la première des libertés - et la reprendre, c'est la première des souverainetés.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : souveraineté alimentaire](/glossaire#food-sovereignty), [réforme agraire](/glossaire#land-reform) et [communs](/glossaire#commons).

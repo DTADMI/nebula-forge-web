@@ -67,6 +67,8 @@ Le chèque n'est pas une utopie : il a été testé, souvent dans des contextes 
 >
 > - Milton Friedman, *Capitalism and Freedom*, 1962 ; Friedrich Hayek, *La Constitution de la liberté*, 1960 ; recherches sur le *cream-skimming*.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : l'école et les communs](/glossaire#commons), [propriété publique](/glossaire#public-ownership) et [services universels](/glossaire#universal-basic-services).

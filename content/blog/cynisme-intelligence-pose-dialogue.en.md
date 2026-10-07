@@ -85,6 +85,8 @@ It also poisons dialogue. The cynic does not discuss: he **scoffs**. He proposes
 
 **The reality**: true criticism is **constructive** - it says what is wrong **and** what can be done. Pure negativity, with no proposal, is not criticism: it is **resignation**. Gramsci summed it up: "**pessimism of the intellect, optimism of the will**" - see things as they are, and act anyway.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: depoliticization](/glossaire#depoliticization), [media literacy](/glossaire#media-literacy) and [misinformation](/glossaire#misinformation).

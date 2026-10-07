@@ -86,6 +86,8 @@ What, then, is to be done? Five leads, in the order of the causes.
 
 The lesson is simple: **the choice is not between the chaos of the market and the dictatorship of the plan. It is democracy applied to the economy.** Let us return to the hexagonal room in Santiago. It was not a command bunker: it was a place to **see together** and decide close to the ground. The putschists understood before many economists: shared information and decentralized decision-making are a threat to the established order.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: democratic planning](/glossaire#democratic-planning), [participatory economics](/glossaire#participatory-economics) and [market socialism](/glossaire#market-socialism).

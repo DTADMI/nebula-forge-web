@@ -78,6 +78,8 @@ The lesson is simple: **the living knows no borders.** A river, a forest, a clim
 >
 > - Nile treaties (1929, 1959); *Colorado River Compact* (1922); OECD (waterschappen); Karl Wittfogel, *Oriental Despotism*, 1957.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: water commons](/glossaire#water-commons), [food sovereignty](/glossaire#food-sovereignty) and [democratic planning](/glossaire#democratic-planning).

@@ -123,6 +123,8 @@ La leçon de l'histoire est claire : **les services publics ne meurent pas de vi
 >
 > - Recherche sur les pénuries de main-d'œuvre en santé et en éducation ; rapports sur la sous-traitance et les agences privées.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : propriété publique](/glossaire#public-ownership), [services universels](/glossaire#universal-basic-services) et [dépolitisation](/glossaire#depoliticization).

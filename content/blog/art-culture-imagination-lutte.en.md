@@ -61,6 +61,8 @@ That is why revolutions have always been also **cultural revolutions**: one does
 
 Fisher's lesson is a program: **if we want to change the world, we must first re-imagine it.** And that is exactly what free art does - it proves, by showing it, that another world is possible.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: media concentration](/glossaire#media-concentration), [public broadcasting](/glossaire#public-broadcasting) and [commons](/glossaire#commons).

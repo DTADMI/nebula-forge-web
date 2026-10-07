@@ -87,6 +87,8 @@ Nuance nécessaire : cela ne veut pas dire que l'IA est sans danger ni qu'il ne 
 
 **La réalité** : Tajfel l'a montré, la catégorisation suffit, même arbitraire ; et la compétition (Sherif) fait le reste. Ce sont les **institutions et les intérêts** qui dressent les camps, pas la biologie des différences.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : IA éthique](/glossaire#ethical-ai), [communs de données](/glossaire#data-commons) et [littératie médiatique](/glossaire#media-literacy).

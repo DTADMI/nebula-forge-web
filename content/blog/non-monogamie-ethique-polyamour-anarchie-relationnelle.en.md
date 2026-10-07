@@ -94,6 +94,8 @@ As the polyamorous adage goes: **you don't "become" poly to flee your problems -
 >
 > - Eva Illouz, *Cold Intimacies*, 2007; Eva Illouz, *Why Love Hurts*, 2012.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [commons](/glossaire#commons) and [media literacy](/glossaire#media-literacy).

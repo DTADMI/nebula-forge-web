@@ -107,6 +107,8 @@ The result is documented: Cuba **fed its population** without synthetic fertiliz
 
 The lesson is simple: **eating should not depend on ships, logistics chains, and shareholders.** Feeding oneself is the first of freedoms - and taking it back is the first of sovereignties.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: food sovereignty](/glossaire#food-sovereignty), [land reform](/glossaire#land-reform) and [commons](/glossaire#commons).

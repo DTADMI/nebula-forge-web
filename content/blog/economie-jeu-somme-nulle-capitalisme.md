@@ -115,6 +115,8 @@ Un programme matérialiste répond, transfert par transfert.
 
 La conclusion n'est pas « mieux réguler le transfert ». C'est **changer le système qui le rend obligatoire**. Reprenons le gâteau. Il a grossi, et votre part a rétréci - non par accident, mais par arithmétique : posséder rapporte plus que travailler. Tant que r > g, aucune réforme cosmétique ne changera cette arithmétique. La bonne nouvelle, c'est qu'une arithmétique se renverse : en taxant la rente, en rendant le travail indépendant de l'exploitation, et en sortant les communs du marché.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : concentration de la richesse](/glossaire#wealth-concentration), [coefficient de Gini](/glossaire#gini) et [impôt sur la fortune](/glossaire#wealth-tax).

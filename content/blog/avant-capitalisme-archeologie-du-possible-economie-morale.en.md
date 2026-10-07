@@ -97,6 +97,8 @@ Our simulator models precisely these "communal forms": unconditional income (CSG
 
 ---
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: commons](/glossaire#commons), [public ownership](/glossaire#public-ownership) and [universal basic services](/glossaire#universal-basic-services).

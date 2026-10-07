@@ -87,6 +87,8 @@ L'impérialisme n'est pas une politique étrangère parmi d'autres. C'est le **v
 >
 > - David Vine, *Base Nation*, 2015 ; *Base Structure Report* du Pentagone (2018) ; rapports sur les minerais critiques et l'extraction.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : souveraineté alimentaire](/glossaire#food-sovereignty), [redevances sur les ressources](/glossaire#resource-royalty) et [paradis fiscaux](/glossaire#tax-haven).

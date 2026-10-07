@@ -119,6 +119,8 @@ Pourquoi ces vendeurs d'espoir prospèrent-ils ? Les causes sont **structurelles
 
 La leçon est simple : **les vendeurs d'huile de serpent ne prospèrent pas parce que les gens sont crédules. Ils prospèrent parce que le système crée des besoins (sens, santé, espoir) qu'il refuse de satisfaire - puis vend des contrefaçons.** La réponse n'est pas de mépriser celles et ceux qui achètent : c'est de **satisfaire les besoins réels** - par la santé publique, l'éducation, et la solidarité. Là où il y a un vrai sens collectif, le faux espoir n'a plus de marché.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : désinformation](/glossaire#misinformation) et [littératie médiatique](/glossaire#media-literacy).

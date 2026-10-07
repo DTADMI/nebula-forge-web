@@ -78,6 +78,8 @@ La rénovation thermique massive est donc **triplement gagnante** : elle soigne 
 >
 > - Organisation mondiale de la santé, *Housing and health* ; rapports sur les inégalités d'espérance de vie urbaines ; données sur les îlots de chaleur.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : logement social](/glossaire#social-housing), [contrôle des loyers](/glossaire#rent-control) et [propriété publique](/glossaire#public-ownership).

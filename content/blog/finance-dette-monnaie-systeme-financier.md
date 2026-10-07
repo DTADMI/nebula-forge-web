@@ -93,6 +93,8 @@ Que faire, alors ? Cinq pistes, dans l'ordre des causes.
 
 La leçon est simple : **il n'y a pas de « manque d'argent ». Il y a une répartition.** Reprenons le 15 septembre 2008. Le même jour, l'État était « sans le sou » pour les salaires et les hôpitaux, et soudain richissime pour les banques. L'argent n'a jamais manqué : il **changeait de mains**. La reprendre, c'est la première des réformes.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : impôt sur la fortune](/glossaire#wealth-tax), [contrôle des capitaux](/glossaire#capital-controls), [paradis fiscal](/glossaire#tax-haven) et [offshore](/glossaire#offshore).

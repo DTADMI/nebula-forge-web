@@ -70,6 +70,8 @@ A future Urbanism module will model: pedestrianization rate, car-to-resident rat
 >
 > - City of Vienna (social housing); Porto Alegre, *Orçamento Participativo* (1989+); literature on participatory planning.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: public transit](/glossaire#public-transit), [social housing](/glossaire#social-housing) and [democratic planning](/glossaire#democratic-planning).

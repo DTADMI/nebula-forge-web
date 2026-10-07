@@ -125,6 +125,8 @@ Le module « éducation » et le vote dès la naissance, dans notre simulateur, 
 
 ---
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : planification démocratique](/glossaire#democratic-planning) et [services publics universels](/glossaire#universal-basic-services).

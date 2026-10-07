@@ -74,6 +74,8 @@ The scale is massive. Journalist Mark Dowie speaks of **"conservation refugees"*
 
 The lesson is simple: **there is no nature without peoples.** Green colonialism invented an empty Eden the better to empty the land of its inhabitants. An emancipatory ecology, by contrast, begins by returning the land to those who make it live.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: commons](/glossaire#commons) and [land reform](/glossaire#land-reform).

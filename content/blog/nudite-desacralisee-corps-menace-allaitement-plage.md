@@ -95,6 +95,8 @@ Rien de tout cela n'est irréversible. Les normes de pudeur ont changé plusieur
 >
 > - Michel Foucault, *Histoire de la sexualité*, 1976 ; Thomas Laqueur, *Making Sex*, 1990.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : les communs](/glossaire#commons) et [littératie médiatique](/glossaire#media-literacy).

@@ -86,6 +86,8 @@ Que faire, alors ? Cinq pistes, dans l'ordre des causes.
 
 La leçon est simple : **on ne choisit pas entre le chaos du marché et la dictature du plan. On choisit la démocratie appliquée à l'économie.** Reprenons la salle hexagonale de Santiago. Ce n'était pas un bunker de commandement : c'était un lieu pour **voir ensemble** et décider au plus près. Les putschistes l'ont compris avant beaucoup d'économistes : une information partagée et une décision décentralisée, c'est une menace pour l'ordre établi.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : planification démocratique](/glossaire#democratic-planning), [économie participative](/glossaire#participatory-economics) et [socialisme de marché](/glossaire#market-socialism).

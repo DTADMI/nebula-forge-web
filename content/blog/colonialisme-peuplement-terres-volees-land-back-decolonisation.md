@@ -99,6 +99,8 @@ La leçon est brutale et nécessaire : **il n'y a pas de « nous » collectif au
 >
 > - ONU, *Déclaration sur les droits des peuples autochtones*, 2007 ; Cour suprême du Canada, arrêt *Tsilhqot'in* (2014) ; résistance Wet'suwet'en, 2020.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : réforme agraire](/glossaire#land-reform), [redevances sur les ressources](/glossaire#resource-royalty) et [justice réparatrice](/glossaire#restorative-justice).

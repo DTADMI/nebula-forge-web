@@ -111,6 +111,8 @@ What, then, is to be done? Six leads, in the order of the causes.
 
 The lesson is simple: **a society that can only answer violence with incarceration chooses the most expensive and least effective solution.** Let us return to Eugene, three in the morning. The right answer to distress was not a cage: it was a nurse, a social worker, and a place to sleep. Justice is that - not more bars.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: restorative justice](/glossaire#restorative-justice), [housing first](/glossaire#housing-first), [drug decriminalization](/glossaire#drug-decriminalization) and [alternatives to police](/glossaire#alternatives-to-police).

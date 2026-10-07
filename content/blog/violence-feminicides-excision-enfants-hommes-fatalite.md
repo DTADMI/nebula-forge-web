@@ -94,6 +94,8 @@ Comprendre ces intersections, c'est comprendre qu'on ne peut pas lutter contre l
 >
 > - Organisation mondiale de la santé, *Mutilations génitales féminines*, fiche 2024 ; UNICEF, programmes d'abandon communautaire.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : justice réparatrice](/glossaire#restorative-justice), [services universels](/glossaire#universal-basic-services) et [personne n'est illégal](/glossaire#nobody-is-illegal).

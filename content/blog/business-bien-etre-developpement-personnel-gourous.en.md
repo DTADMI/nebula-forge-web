@@ -98,6 +98,8 @@ Why do these sellers of hope thrive? The causes are **structural**, not individu
 
 The lesson is simple: **snake-oil sellers do not thrive because people are gullible. They thrive because the system creates needs (meaning, health, hope) it refuses to satisfy - then sells counterfeits.** The answer is not to scorn those who buy: it is to **satisfy the real needs** - through public health, education, and solidarity. Where there is a real collective meaning, false hope has no market.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: misinformation](/glossaire#misinformation) and [media literacy](/glossaire#media-literacy).

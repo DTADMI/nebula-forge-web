@@ -98,6 +98,8 @@ Aujourd'hui, le même désir prend le nom de « **villes-chartes** » (charter c
 >
 > - Harry Braverman, *Travail et capital monopoliste*, 1974 ; Shoshana Zuboff, *L'Âge du capitalisme de surveillance*, 2019.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : exploitation du travail](/glossaire#labor-exploitation), [démocratie au travail](/glossaire#workplace-democracy) et [coopérative de travail](/glossaire#worker-cooperative).

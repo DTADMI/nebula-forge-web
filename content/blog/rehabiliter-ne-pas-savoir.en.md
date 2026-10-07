@@ -62,6 +62,8 @@ The cost is everywhere: uninformed judgments, identity hatreds, inability to cor
 
 **The reality**: error is the **price of learning**. What disqualifies is refusing to correct it.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: media literacy](/glossaire#media-literacy), [depoliticization](/glossaire#depoliticization) and [data commons](/glossaire#data-commons).

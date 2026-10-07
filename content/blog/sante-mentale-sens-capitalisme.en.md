@@ -46,6 +46,8 @@ Fisher named this ill: "**capitalist realism**" - the conviction that there is n
 >
 > - World Health Organization, burnout classification (2019); research on psychosocial risks at work.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [universal basic services](/glossaire#universal-basic-services) and [depoliticization](/glossaire#depoliticization).

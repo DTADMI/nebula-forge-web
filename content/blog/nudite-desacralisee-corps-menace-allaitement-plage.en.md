@@ -82,6 +82,8 @@ None of this is irreversible. Norms of modesty have changed several times in his
 >
 > - Michel Foucault, *The History of Sexuality*, 1976; Thomas Laqueur, *Making Sex*, 1990.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: the commons](/glossaire#commons) and [media literacy](/glossaire#media-literacy).

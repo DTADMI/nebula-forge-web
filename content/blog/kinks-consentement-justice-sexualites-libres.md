@@ -117,6 +117,8 @@ Que faire, concrètement ?
 >
 > - Planned Parenthood, cadre FRIES ; voir [notre note sur les kinks](/blog/kinks-consentement-justice-sexualites-libres).
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : justice réparatrice](/glossaire#restorative-justice), [alternatives à la police](/glossaire#alternatives-to-police) et [littératie médiatique](/glossaire#media-literacy).

@@ -122,6 +122,8 @@ La leçon est simple : **on ne « concilie » pas travail et famille en achetant
 >
 > - Gary Becker, *Human Capital*, 1964 ; Annette Lareau, *Unequal Childhoods*, 2003.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : services universels](/glossaire#universal-basic-services), [exploitation du travail](/glossaire#labor-exploitation) et [communs](/glossaire#commons).

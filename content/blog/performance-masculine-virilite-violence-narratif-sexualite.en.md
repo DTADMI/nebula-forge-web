@@ -88,6 +88,8 @@ The exit is not to "become a woman", nor to deny all difference. It is to **chan
 >
 > - bell hooks, *The Will to Change*, 2004; see [our piece on gender](/blog/genre-division-propagande-patriarcat-feminisme-solidarite).
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [workplace democracy](/glossaire#workplace-democracy) and [universal basic services](/glossaire#universal-basic-services).

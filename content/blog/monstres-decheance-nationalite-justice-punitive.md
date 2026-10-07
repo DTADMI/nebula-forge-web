@@ -106,6 +106,8 @@ Le paradoxe est cruel : on **déshumanise** l'auteur, on le **sort** du « nous 
 
 Le monstre n'existe pas. Il y a des humains, des actes, et des **conditions**. Changer les conditions ne disculpe pas les actes : cela **empêche** qu'ils se répètent. C'est la seule réponse qui protège vraiment tout le monde - y compris celles et ceux que la peur pousse à exclure.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : justice réparatrice](/glossaire#restorative-justice), [alternatives à la police](/glossaire#alternatives-to-police) et [personne n'est illégal](/glossaire#nobody-is-illegal).

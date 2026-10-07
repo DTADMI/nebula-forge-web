@@ -110,6 +110,8 @@ Autrement dit : le statu quo n'a pas besoin d'être juste pour tenir. Il a besoi
 6. **Préférer les décisions réversibles et les sondes.** Tester petit, mesurer, ajuster (probe) plutôt que de parier tout d'un coup.
 7. **Changer le cadre et les personnes.** Nouveau point de vue, analogie d'un autre domaine, avis extérieurs (contre le « pas inventé ici » et la pensée de groupe).
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : planification démocratique](/glossaire#democratic-planning), [budget participatif](/glossaire#participatory-budget) et [communs](/glossaire#commons).

@@ -123,6 +123,8 @@ La leçon d'Athènes à Porto Alegre est la même : **la démocratie n'est pas u
 >
 > - Constitution de la Californie, article II ; Swiss Federal Chancellery (initiative populaire) ; Ballotpedia (dépenses des campagnes d'initiative).
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : budget participatif](/glossaire#participatory-budget), [planification démocratique](/glossaire#democratic-planning) et [dépolitisation](/glossaire#depoliticization).

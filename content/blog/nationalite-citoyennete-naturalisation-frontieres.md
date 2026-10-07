@@ -100,6 +100,8 @@ Le module « immigration » de notre simulateur modélise l'ouverture des fronti
 
 ---
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : personne n'est illégal](/glossaire#nobody-is-illegal) et [exploitation du travail](/glossaire#labor-exploitation).

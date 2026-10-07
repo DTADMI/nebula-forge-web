@@ -122,6 +122,8 @@ The CSGU (lifetime wage) module and the reduced working week, in our simulator, 
 
 ---
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: commons](/glossaire#commons), [universal basic services](/glossaire#universal-basic-services) and [basic income](/glossaire#ubi).

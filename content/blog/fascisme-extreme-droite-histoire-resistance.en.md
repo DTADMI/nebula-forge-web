@@ -95,6 +95,8 @@ Our simulator models the redistribution that deprives fascism of its soil: lifet
 
 ---
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: depoliticization](/glossaire#depoliticization), [media literacy](/glossaire#media-literacy) and [misinformation](/glossaire#misinformation).

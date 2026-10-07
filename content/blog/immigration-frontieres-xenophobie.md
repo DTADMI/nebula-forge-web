@@ -80,6 +80,8 @@ La leçon est simple : **personne n'est « illégal ».** Les frontières, elles
 >
 > - Convention de Genève relative au statut des réfugiés, 1951 ; HCR ; rapports sur Frontex et l'externalisation des frontières.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : personne n'est illégal](/glossaire#nobody-is-illegal), [services universels](/glossaire#universal-basic-services) et [exploitation du travail](/glossaire#labor-exploitation).

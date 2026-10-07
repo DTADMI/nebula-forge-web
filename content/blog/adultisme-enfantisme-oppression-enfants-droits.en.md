@@ -104,6 +104,8 @@ The "education" module and voting from birth, in our simulator, model a society 
 
 ---
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: democratic planning](/glossaire#democratic-planning) and [universal basic services](/glossaire#universal-basic-services).

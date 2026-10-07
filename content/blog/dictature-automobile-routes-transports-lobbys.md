@@ -101,6 +101,8 @@ Que faire, alors ? Cinq pistes, dans l'ordre des causes.
 
 La leçon est simple : **la ville n'est pas naturellement dépendante de l'auto. Elle y a été forcée - par le profit.** Reprenons Drachten. Monderman n'a pas ajouté une infrastructure, il en a **retiré** une, et la rue est devenue plus sûre. C'est cela, la sortie : pas plus de béton, moins de béton - et la rue rendue à celles et ceux qui y marchent.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : transport en commun](/glossaire#public-transit) et [étalement urbain](/glossaire#urban-sprawl).

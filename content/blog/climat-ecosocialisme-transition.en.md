@@ -73,6 +73,8 @@ The planet has no time to wait for profit to decide. The only adequate answer is
 >
 > - Michael Löwy, *Ecosocialism*, 2011; Joel Kovel, *The Enemy of Nature*, 2002; Kohei Saito, *Marx in the Anthropocene*, 2022; Murray Feshbach and Alfred Friendly, *Ecocide in the USSR*, 1992.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: democratic planning](/glossaire#democratic-planning), [commons](/glossaire#commons) and [food sovereignty](/glossaire#food-sovereignty).

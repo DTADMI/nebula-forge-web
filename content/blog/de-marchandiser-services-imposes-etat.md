@@ -79,6 +79,8 @@ La leçon est simple : **l'obéissance à la loi ne devrait jamais être une sou
 >
 > - Vénalité des offices (France, Ancien Régime ; abolition en 1789) ; Autorité de la concurrence, avis 25-A-09 (2025, professions réglementées).
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : services universels](/glossaire#universal-basic-services), [dépolitisation](/glossaire#depoliticization) et [propriété publique](/glossaire#public-ownership).

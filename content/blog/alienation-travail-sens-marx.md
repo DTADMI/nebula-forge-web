@@ -97,6 +97,8 @@ Le module CSGU (salaire à vie), la réduction du temps de travail et l'autogest
 
 ---
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : démocratie au travail](/glossaire#workplace-democracy), [coopérative de travail](/glossaire#worker-cooperative) et [partage du travail](/glossaire#job-sharing).

@@ -110,6 +110,8 @@ A materialist program answers, cause by cause.
 
 The lesson is simple and beautiful: **we were not divided because we are different. We were made different in order to be divided.** Let us return to the woman with keys clenched in her fist. No one taught her to recognize the danger **in her own kitchen**. The day education, law and material independence tell the truth about the intimate, it is not the streets she will fear a little less: it is the house she will finally be able to leave.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: restorative justice](/glossaire#restorative-justice) and [universal basic services](/glossaire#universal-basic-services).

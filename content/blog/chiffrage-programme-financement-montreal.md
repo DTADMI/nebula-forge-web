@@ -88,6 +88,8 @@ Il n'y a pas de « manque d'argent ». Il y a une **capture**. Le chiffrage du p
 
 C'est la leçon de tout ce blog : **la pauvreté n'est pas une fatalité, c'est un vol.** Reprenons la scène du conseil municipal. Quand on répond « on n'a pas les moyens » à une mesure de 50 millions, on ne dit pas que cet argent n'existe pas - on dit qu'il est allé ailleurs, et qu'il rapporte davantage là où il est. La question n'est donc jamais « combien ça coûte ». La question est : **à qui profite le silence ?**
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : impôt sur la fortune](/glossaire#wealth-tax), [paradis fiscal](/glossaire#tax-haven), [fuite des capitaux](/glossaire#capital-flight) et [offshore](/glossaire#offshore).

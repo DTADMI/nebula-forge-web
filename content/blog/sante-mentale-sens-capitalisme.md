@@ -65,6 +65,8 @@ Fisher a nommé ce mal : le « **réalisme capitaliste** » - la conviction qu'i
 >
 > - Organisation mondiale de la santé, classification du burn-out (2019) ; recherche sur les risques psychosociaux au travail.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : exploitation du travail](/glossaire#labor-exploitation), [services universels](/glossaire#universal-basic-services) et [dépolitisation](/glossaire#depoliticization).

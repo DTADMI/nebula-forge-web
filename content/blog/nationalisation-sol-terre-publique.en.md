@@ -61,6 +61,8 @@ Philosopher Henry George formulated it in 1879 in *Progress and Poverty*: the **
 >
 > - Truth and Reconciliation Commission of Canada, *Final Report*, 2015; the *Land Back* movement; *Tsilhqot'in* (2014).
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: land reform](/glossaire#land-reform), [social housing](/glossaire#social-housing) and [public ownership](/glossaire#public-ownership).

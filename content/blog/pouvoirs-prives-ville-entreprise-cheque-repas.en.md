@@ -78,6 +78,8 @@ Today the same desire goes by the name of **charter cities** or special zones: t
 >
 > - Harry Braverman, *Labor and Monopoly Capital*, 1974; Shoshana Zuboff, *The Age of Surveillance Capitalism*, 2019.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [workplace democracy](/glossaire#workplace-democracy) and [worker cooperative](/glossaire#worker-cooperative).

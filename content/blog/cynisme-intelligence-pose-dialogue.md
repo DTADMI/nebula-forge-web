@@ -85,6 +85,8 @@ Il empoisonne aussi le dialogue. Le cynique ne discute pas : il **raille**. Il n
 
 **La réalité** : la vraie critique est **constructive** - elle dit ce qui ne va pas **et** ce qu'on peut faire. La négativité pure, sans proposition, n'est pas de la critique : c'est de la **résignation**. Gramsci l'a résumé : « **pessimisme de l'intellect, optimisme de la volonté** » - voir les choses telles qu'elles sont, et agir quand même.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : dépolitisation](/glossaire#depoliticization), [littératie médiatique](/glossaire#media-literacy) et [désinformation](/glossaire#misinformation).

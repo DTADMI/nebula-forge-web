@@ -130,6 +130,8 @@ Le module « démocratie » de notre simulateur modélise l'élargissement du dr
 
 ---
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : budget participatif](/glossaire#participatory-budget) et [planification démocratique](/glossaire#democratic-planning).

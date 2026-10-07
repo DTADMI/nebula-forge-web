@@ -361,6 +361,8 @@ Permanent council with reserved seats. Participatory budget (min. 20%). Collecti
 >
 > - City of Montreal, by-law 20-20-20 (November 17, 2020); developers' legal challenge.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: social housing](/glossaire#social-housing), [rent control](/glossaire#rent-control) and [land reform](/glossaire#land-reform).

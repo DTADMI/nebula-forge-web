@@ -123,6 +123,8 @@ L'enjeu n'est pas de « mieux aimer » individuellement. C'est de comprendre que
 
 👉 Pour aller plus loin sur une façon concrète de résister à ce marché, lisez notre note sur [la non-monogamie éthique](/blog/non-monogamie-ethique-polyamour-anarchie-relationnelle).
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : revenu de base](/glossaire#ubi), [services publics universels](/glossaire#universal-basic-services) et [communs](/glossaire#commons).

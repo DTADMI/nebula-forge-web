@@ -1,0 +1,58 @@
+# Audit des standards des notes de blog NFW
+
+Owner: Nebula Forge Web
+Derniere mise a jour: 2026-10-07
+
+Ce document trace la reevaluation complete des notes de blog contre les standards
+editoriaux, au-dela de ce que le garde-fou bloquant (`pnpm check:blog`) verifie
+deja.
+
+## Deux niveaux de controle
+
+| Niveau | Outil | Bloque un commit ? | Verifie |
+| --- | --- | --- | --- |
+| Structure | `pnpm check:blog` (7 controles) | oui | deux langues presentes, footer de sources, parite des titres, H2 non dupliques, liens internes et glossaire, accents, dates |
+| Standards | `pnpm audit:blog-standards` | non (advisory) | bloc `Approfondir`, bloc « pour aller plus loin », nombre de sources, connexion au simulateur, plancher narratif (nombre de mots), maillage blog/glossaire |
+
+Le garde-fou bloquant prouve qu'une note est **bien formee**. L'audit prouve
+qu'elle suit les **standards editoriaux**. Les deux sont necessaires : un audit
+qui ne bloque rien est un rapport, un garde-fou qui ne mesure que la forme laisse
+passer une note sans profondeur.
+
+## Resultat de la passe du 2026-10-07
+
+- **107 notes** evaluees (5 brouillons ignores).
+- **0 ecart dur** apres correction.
+- **75 notes de politique** n'avaient aucun lien vers un simulateur : corrigees
+  par `scripts/add-simulator-links.mjs` (bloc court, adapte a la route :
+  `federal`, `municipal`, `electoral`), en FR et EN.
+- **10 notes** de culture/media/annonce restent sans lien simulateur : l'audit ne
+  l'exige pas pour ces categories, ou un simulateur de politique serait du
+  remplissage (ce que le guide de style interdit).
+
+## Pieges rencontres (et corriges)
+
+- **Faux positif de comptage des sources** : un compteur qui ne lisait que les
+  listes numerotees signalait « 0 source » sur des notes qui en avaient neuf,
+  ecrites en une ligne separee par `·`. Le compteur gere desormais les listes
+  numerotees, les puces et les separateurs `·` / `;`.
+- **Notes d'index et d'annonce** : un programme qui delegue ses sources aux notes
+  detaillees liees (`« indiquees dans les notes »`) et une annonce ne sont pas des
+  notes peu sourcees. L'audit les exempte explicitement.
+- **Insertion dans le frontmatter** : reconstruire `---<fm>---` perdait le saut de
+  ligne avant le marqueur de fin et cassait le YAML. La correction preserve le
+  prefixe exact et ne remplace que le corps.
+
+## Usage
+
+```bash
+pnpm audit:blog-standards            # rapport
+pnpm audit:blog-standards --strict   # code 1 si un ecart dur subsiste
+node scripts/add-simulator-links.mjs           # simulation d'ajout des liens
+```
+
+## Ce qui reste impossible a automatiser
+
+Le plancher narratif (une scene vecue, une voix, une limite assumee, une
+metaphore soutenue) et la qualite du raisonnement ne se mesurent pas par script.
+L'audit reduit la surface a relire, il ne remplace pas une relecture editoriale.

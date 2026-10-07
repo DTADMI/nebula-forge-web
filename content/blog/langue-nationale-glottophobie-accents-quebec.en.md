@@ -47,6 +47,8 @@ The "national language" was not born by itself. It was **manufactured**, by stat
 
 **Cameroon shows what colonial division does.** Colonized by Germany, the country was split after the First World War between France and Britain. Two powers, two official languages, and more than 250 local languages crushed in the blind spot. Anglophones, about a quarter of the population, feel marginalized by a mostly francophone administration. Since 2016, this linguistic fracture has fuelled a violent crisis in the North-West and South-West regions. Language is not an ornament: it is access to the state, to school, to justice.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [Ascent Legacy wiki: the tonal system of Medumba](https://www.ascentlegacy.ca/wiki/medumba-tone-system-linguistic-exploration) - a Bamileke language of Cameroon, described with scholarly sources.

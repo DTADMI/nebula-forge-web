@@ -92,6 +92,8 @@ Fiction kept the **vocabulary** of this morality (honour, the code, the dignity 
 
 **The reality**: modern wuxia is a **twentieth-century creation**, marked by the May Fourth Movement of 1919 and by a break with Confucian values. The lone hero is a **modern figure**, not an inherited one.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: commons](/glossaire#commons), [workplace democracy](/glossaire#workplace-democracy) and [worker cooperative](/glossaire#worker-cooperative).

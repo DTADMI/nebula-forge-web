@@ -100,6 +100,8 @@ La logique est la même partout : on **marchandise la nature** pour financer... 
 >
 > - Accord de Paris (2015) ; rapports sur le financement des fossiles (Rainforest Action Network, *Banking on Climate Chaos*) ; critiques de l'ESG.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : communs](/glossaire#commons), [souveraineté alimentaire](/glossaire#food-sovereignty) et [planification démocratique](/glossaire#democratic-planning).

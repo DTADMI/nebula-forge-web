@@ -87,6 +87,8 @@ What, then, is to be done? Five leads, in the order of the causes.
 
 The lesson is simple: **a society is judged by how it treats those who do not produce.** Let us return to the Berkeley curb. Michael Pachovas's friends did not ask for pity: they poured cement. That is justice: less displayed compassion, more accessible concrete.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: universal basic services](/glossaire#universal-basic-services) and [social return on investment](/glossaire#social-roi).

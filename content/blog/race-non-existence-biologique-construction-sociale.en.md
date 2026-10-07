@@ -77,6 +77,8 @@ That move has an unexpected contemporary cousin: artificial intelligence agents.
 >
 > - W. E. B. Du Bois, *The Souls of Black Folk*, 1903; Paul Gilroy, *The Black Atlantic*, 1993; Jemima Pierre, *The Predicament of Blackness*, 2013.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: media literacy](/glossaire#media-literacy), [media concentration](/glossaire#media-concentration) and [nobody is illegal](/glossaire#nobody-is-illegal).

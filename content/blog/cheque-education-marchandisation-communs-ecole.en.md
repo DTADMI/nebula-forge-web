@@ -48,6 +48,8 @@ Vouchers are not a utopia: they have been tested, often under authoritarian gove
 
 > - Milton Friedman, *Capitalism and Freedom*, 1962; Friedrich Hayek, *The Constitution of Liberty*, 1960; research on cream-skimming.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 
 > - [NFW glossary: the school and the commons](/glossaire#commons), [public ownership](/glossaire#public-ownership) and [universal basic services](/glossaire#universal-basic-services).

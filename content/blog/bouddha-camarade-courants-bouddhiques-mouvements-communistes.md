@@ -183,6 +183,8 @@ La comparaison vaut ce que vaut sa précision. Voici ce qu'elle donne, une fois 
 >
 > - David McMahan, *The Making of Buddhist Modernism*, 2008 ; Richard Gombrich, *Theravāda Buddhism* ; Louis de La Vallée-Poussin, 1910.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : services universels](/glossaire#universal-basic-services), [l'exploitation du travail](/glossaire#labor-exploitation) et [les communs](/glossaire#commons).

@@ -62,6 +62,8 @@ The lesson is simple: **no one is "illegal".** Borders are - walls erected to di
 >
 > - 1951 Geneva Convention relating to the Status of Refugees; UNHCR; reports on Frontex and border externalization.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: nobody is illegal](/glossaire#nobody-is-illegal), [universal basic services](/glossaire#universal-basic-services) and [labor exploitation](/glossaire#labor-exploitation).

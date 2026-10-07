@@ -71,6 +71,8 @@ Ce lexique est vivant : il s'enrichit à chaque note. Nommer, c'est déjà comme
 >
 > - `docs/documentation-standards.md` (NF-DOC-001) ; pédagogie de la vulgarisation.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : littératie médiatique](/glossaire#media-literacy), [dépolitisation](/glossaire#depoliticization) et [communs de données](/glossaire#data-commons).

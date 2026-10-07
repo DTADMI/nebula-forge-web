@@ -148,6 +148,8 @@ Our predictions are not prophecies: they are **commitments to be held to account
 
 > **You do not govern with a program: you govern with an Assembly, a budget, courts and people. But you do not change the world with a ballot alone either. You change it by organizing, where you live, and by naming the power that decides.**
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 
 > - [NFW glossary: social housing](/glossaire#social-housing), [rent control](/glossaire#rent-control) and [public transit](/glossaire#public-transit).

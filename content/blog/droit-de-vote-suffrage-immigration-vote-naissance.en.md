@@ -109,6 +109,8 @@ The "democracy" module of our simulator models the expansion of the right to vot
 
 ---
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: participatory budgeting](/glossaire#participatory-budget) and [democratic planning](/glossaire#democratic-planning).

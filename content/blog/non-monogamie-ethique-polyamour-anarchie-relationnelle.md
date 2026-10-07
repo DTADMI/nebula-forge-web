@@ -116,6 +116,8 @@ Comme le dit l'adage des milieux polyamoureux : **on ne « devient » pas poly p
 >
 > - Eva Illouz, *Les Sentiments du capitalisme*, 2006 ; Eva Illouz, *Pourquoi l'amour fait mal*, 2012.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : exploitation du travail](/glossaire#labor-exploitation), [communs](/glossaire#commons) et [littératie médiatique](/glossaire#media-literacy).

@@ -78,6 +78,8 @@ Futur module Urbanisme: taux de piétonnisation, ratio voitures/habitants, espac
 >
 > - Ville de Vienne (logement social) ; Porto Alegre, *Orçamento Participativo* (1989+) ; littérature sur la planification participative.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : transport en commun](/glossaire#public-transit), [logement social](/glossaire#social-housing) et [planification démocratique](/glossaire#democratic-planning).

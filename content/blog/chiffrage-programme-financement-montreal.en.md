@@ -88,6 +88,8 @@ There is no "lack of money". There is a **capture**. Costing the program is ther
 
 That is the lesson of this whole blog: **poverty is not a fatality, it is a theft.** Let us return to the city council scene. When someone answers "we can't afford it" to a $50 million measure, they are not saying that money does not exist - they are saying it has gone elsewhere, and that it yields more where it is. The question is therefore never "how much does it cost". The question is: **who benefits from the silence?**
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: wealth tax](/glossaire#wealth-tax), [tax haven](/glossaire#tax-haven), [capital flight](/glossaire#capital-flight) and [offshore](/glossaire#offshore).

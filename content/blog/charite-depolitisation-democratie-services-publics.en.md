@@ -159,6 +159,8 @@ And rights are not begged for in a food bank with a Loblaws logo on the door. Th
 
 👉 **[Browse the glossary](/glossaire)** - 130+ documented and sourced terms
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: charity-industrial complex](/glossaire#charity-industrial-complex), [philanthrocapitalism](/glossaire#philanthrocapitalism) and [food banks](/glossaire#food-banks).

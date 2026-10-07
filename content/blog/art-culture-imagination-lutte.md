@@ -79,6 +79,8 @@ C'est pourquoi les révolutions ont toujours été aussi des **révolutions cult
 
 La leçon de Fisher est un programme : **si l'on veut changer le monde, il faut d'abord le ré-imaginer.** Et c'est exactement ce que fait l'art libre - il prouve, en le montrant, qu'un autre monde est possible.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : concentration des médias](/glossaire#media-concentration), [radiodiffusion publique](/glossaire#public-broadcasting) et [communs](/glossaire#commons).

@@ -181,6 +181,8 @@ Et les droits ne se quémandent pas dans une banque alimentaire avec un logo de 
 
 👉 **[Consulter le glossaire](/glossaire)** - 130+ termes documentés et sourcés
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : complexe de la charité industrielle](/glossaire#charity-industrial-complex), [philanthrocapitalisme](/glossaire#philanthrocapitalism) et [banques alimentaires](/glossaire#food-banks).

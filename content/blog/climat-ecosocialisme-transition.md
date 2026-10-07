@@ -92,6 +92,8 @@ La planète n'a pas le temps d'attendre que le profit se décide. La seule répo
 >
 > - Michael Löwy, *Écosocialisme*, 2011 ; Joel Kovel, *The Enemy of Nature*, 2002 ; Kohei Saito, *Marx in the Anthropocene*, 2022 ; Murray Feshbach et Alfred Friendly, *Ecocide in the USSR*, 1992.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : planification démocratique](/glossaire#democratic-planning), [communs](/glossaire#commons) et [souveraineté alimentaire](/glossaire#food-sovereignty).

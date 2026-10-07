@@ -90,6 +90,8 @@ The difference is not cosmetic. UBI secures people **inside** the labour market;
 >
 > - Alaska Permanent Fund (1982+); Finnish pilot 2017-2018; syntheses on basic income trials.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: universal basic income](/glossaire#ubi), [universal basic services](/glossaire#universal-basic-services) and [workplace democracy](/glossaire#workplace-democracy).

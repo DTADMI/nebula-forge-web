@@ -95,6 +95,8 @@ Autrement dit : **la minorité bruyante devient la matière première de nos out
 
 **La réalité** : le droit d'exprimer une opinion n'est pas une garantie qu'elle soit informée. On peut **ne pas encore savoir** - et c'est plus honnête que juger sans avoir lu.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : littératie médiatique](/glossaire#media-literacy), [désinformation](/glossaire#misinformation) et [IA éthique](/glossaire#ethical-ai).

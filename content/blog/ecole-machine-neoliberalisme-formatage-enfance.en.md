@@ -125,6 +125,8 @@ The "education" module and the reduction of working time, in our simulator, mode
 
 ---
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: universal basic services](/glossaire#universal-basic-services) and [democratic planning](/glossaire#democratic-planning).

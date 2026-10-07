@@ -144,6 +144,8 @@ Le module CSGU (salaire à vie) et la semaine de travail réduite, dans notre si
 
 ---
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : communs](/glossaire#commons), [services publics universels](/glossaire#universal-basic-services) et [revenu de base](/glossaire#ubi).

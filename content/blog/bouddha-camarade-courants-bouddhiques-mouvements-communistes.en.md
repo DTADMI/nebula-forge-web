@@ -170,6 +170,8 @@ The comparison is worth what its precision is worth. Here is what it yields, onc
 >
 > - David McMahan, *The Making of Buddhist Modernism*, 2008; Richard Gombrich, *Theravāda Buddhism*; Louis de La Vallée-Poussin, 1910.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: universal basic services](/glossaire#universal-basic-services), [labor exploitation](/glossaire#labor-exploitation) and [commons](/glossaire#commons).

@@ -88,6 +88,8 @@ Que faire, alors ? Cinq pistes, dans l'ordre des causes.
 
 La leçon est simple : **une société se juge à la manière dont elle traite celles et ceux qui ne produisent pas.** Reprenons le trottoir de Berkeley. Les amis de Michael Pachovas n'ont pas demandé la pitié : ils ont coulé du ciment. C'est cela, la justice : moins de compassion affichée, plus de béton accessible.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : services publics universels](/glossaire#universal-basic-services) et [retour social sur investissement](/glossaire#social-roi).

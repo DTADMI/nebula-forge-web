@@ -95,6 +95,8 @@ A text that does not name the failures is not credible.
 >
 > - Gallup, *Labor Union Approval* (2020s); UAW strike (2023); Starbucks Workers United and Amazon Labor Union campaigns.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [workplace democracy](/glossaire#workplace-democracy) and [worker cooperative](/glossaire#worker-cooperative).

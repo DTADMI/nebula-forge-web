@@ -80,6 +80,8 @@ Le philosophe Henry George l'a formulé en 1879 dans *Progrès et pauvreté* : l
 >
 > - Commission de vérité et réconciliation du Canada, *Rapport final*, 2015 ; mouvement *Land Back* ; arrêt *Tsilhqot'in* (2014).
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : réforme agraire](/glossaire#land-reform), [logement social](/glossaire#social-housing) et [propriété publique](/glossaire#public-ownership).

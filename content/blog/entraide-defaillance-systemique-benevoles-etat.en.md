@@ -101,6 +101,8 @@ Both can be true at the same time. That's exactly the problem.
 
 ---
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: charity industrial complex](/glossaire#charity-industrial-complex), [food banks](/glossaire#food-banks) and [philanthrocapitalism](/glossaire#philanthrocapitalism).

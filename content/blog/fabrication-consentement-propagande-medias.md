@@ -116,6 +116,8 @@ Le module « médias » de notre simulateur modélise des médias publics, indé
 
 ---
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : littératie médiatique](/glossaire#media-literacy), [concentration des médias](/glossaire#media-concentration) et [radiodiffusion publique](/glossaire#public-broadcasting).

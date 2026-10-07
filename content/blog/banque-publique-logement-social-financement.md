@@ -116,6 +116,8 @@ Mais le pas est encore timide : ce qu'il faut, c'est une **vraie banque publique
 
 La leçon est simple : **le logement social ne se financera jamais par le marché, parce que le marché ne finance pas ce qui ne rapporte pas.** Il faut donc une banque qui ne cherche pas le profit, mais le **droit au logement**. C'est ce que la France, Vienne et le Québec (timidement) ont commencé à faire. Le généraliser, c'est rendre au peuple ce qui lui appartient : son épargne, et son toit.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : propriété publique](/glossaire#public-ownership), [logement social](/glossaire#social-housing) et [contrôle des loyers](/glossaire#rent-control).

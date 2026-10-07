@@ -78,6 +78,8 @@ The lesson is brutal and necessary: **there is no collective "we" in Canada that
 >
 > - UN, *Declaration on the Rights of Indigenous Peoples*, 2007; Supreme Court of Canada, *Tsilhqot'in* (2014); Wet'suwet'en resistance, 2020.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: land reform](/glossaire#land-reform), [resource royalty](/glossaire#resource-royalty) and [restorative justice](/glossaire#restorative-justice).

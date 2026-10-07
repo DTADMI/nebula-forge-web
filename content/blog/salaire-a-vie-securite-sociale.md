@@ -90,6 +90,8 @@ La différence n'est pas cosmétique. Le RBI sécurise les gens **dans** le marc
 >
 > - Alaska Permanent Fund (1982+) ; pilote finlandais 2017-2018 ; synthèses sur les essais de revenu de base.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : revenu de base (UBI)](/glossaire#ubi), [services universels](/glossaire#universal-basic-services) et [démocratie au travail](/glossaire#workplace-democracy).

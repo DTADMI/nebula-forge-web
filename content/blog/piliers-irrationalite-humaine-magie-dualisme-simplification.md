@@ -177,6 +177,8 @@ Le simulateur de redistribution de Nebula Forge est une réponse directe à ces 
 >
 > - Pierre Bourdieu, *La Distinction*, 1979 (luttes de classement) ; Umberto Eco, *Le Fascisme éternel*, 1995.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : littératie médiatique](/glossaire#media-literacy), [dépolitisation](/glossaire#depoliticization) et [IA éthique](/glossaire#ethical-ai).

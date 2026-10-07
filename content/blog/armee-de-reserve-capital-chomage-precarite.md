@@ -120,6 +120,8 @@ Le module CSGU (salaire à vie) et la garantie d'emploi, dans notre simulateur, 
 
 ---
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : revenu de base](/glossaire#ubi), [partage du travail](/glossaire#job-sharing) et [exploitation du travail](/glossaire#labor-exploitation).

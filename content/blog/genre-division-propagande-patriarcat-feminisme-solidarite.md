@@ -110,6 +110,8 @@ Un programme matérialiste répond, cause par cause.
 
 La leçon est simple et belle : **on ne nous a pas divisé·e·s parce que nous sommes différent·e·s. On nous a rendu·e·s différent·e·s pour nous diviser.** Revenons à la femme aux clés serrées dans le poing. Personne ne lui a appris à reconnaître le danger **dans sa propre cuisine**. Le jour où l'éducation, la loi et l'indépendance matérielle diront la vérité sur l'intime, ce ne sont pas les rues qu'elle craindra un peu moins : ce sera la maison qu'elle pourra enfin quitter.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : justice réparatrice](/glossaire#restorative-justice) et [services publics universels](/glossaire#universal-basic-services).

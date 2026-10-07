@@ -176,6 +176,8 @@ If people understood that:
 >
 > - Amartya Sen, *Poverty and Famines: An Essay on Entitlement and Deprivation*, 1981; FAO (food loss and waste).
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: commons](/glossaire#commons), [food sovereignty](/glossaire#food-sovereignty) and [democratic planning](/glossaire#democratic-planning).

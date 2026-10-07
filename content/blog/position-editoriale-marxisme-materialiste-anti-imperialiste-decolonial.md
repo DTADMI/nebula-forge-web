@@ -133,6 +133,8 @@ Comment ? Par la **praxis** : la théorie et l'action se corrigent mutuellement.
 >
 > - Cedric Robinson, *Black Marxism*, 1983 ; Angela Davis, *Femmes, race et classe*, 1981 ; Aimé Césaire, *Discours sur le colonialisme*, 1950.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : exploitation du travail](/glossaire#labor-exploitation), [communs](/glossaire#commons) et [personne n'est illégal](/glossaire#nobody-is-illegal).

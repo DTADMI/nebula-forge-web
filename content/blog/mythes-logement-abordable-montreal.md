@@ -384,6 +384,8 @@ La crise du logement est connectée à tous les mécanismes de redistribution qu
 >
 > - Ville de Montréal, règlement 20-20-20 (17 novembre 2020) ; recours des promoteurs.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : logement social](/glossaire#social-housing), [contrôle des loyers](/glossaire#rent-control) et [réforme agraire](/glossaire#land-reform).

@@ -74,6 +74,8 @@ In other words: **the loud minority becomes the raw material of our reasoning to
 
 **The reality**: the right to express an opinion is no guarantee that it is informed. One can **not know yet** - and that is more honest than judging without reading.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: media literacy](/glossaire#media-literacy), [misinformation](/glossaire#misinformation) and [ethical AI](/glossaire#ethical-ai).

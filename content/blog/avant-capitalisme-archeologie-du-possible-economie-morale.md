@@ -116,6 +116,8 @@ Notre simulateur modélise précisément ces « formes communales » : revenu in
 
 ---
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : communs](/glossaire#commons), [propriété publique](/glossaire#public-ownership) et [services publics universels](/glossaire#universal-basic-services).

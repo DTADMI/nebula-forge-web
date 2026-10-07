@@ -111,6 +111,8 @@ Que faire, alors ? Six pistes, dans l'ordre des causes.
 
 La leçon est simple : **une société qui ne sait répondre qu'à la violence par l'enfermement choisit la solution la plus chère et la moins efficace.** Reprenons Eugene, trois heures du matin. La bonne réponse à la détresse n'était pas une cage : c'était une infirmière, un travailleur social, et un endroit où dormir. La justice, c'est ça - pas plus de barreaux.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : justice réparatrice](/glossaire#restorative-justice), [logement d'abord](/glossaire#housing-first), [décriminalisation des drogues](/glossaire#drug-decriminalization) et [alternatives à la police](/glossaire#alternatives-to-police).

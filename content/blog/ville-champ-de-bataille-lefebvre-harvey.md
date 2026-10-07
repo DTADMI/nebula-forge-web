@@ -66,6 +66,8 @@ La **gentrification** en est la forme la plus visible : le capital rachète un q
 >
 > - Neil Smith, *The New Urban Frontier*, 1996 ; travail sur le *rent gap* et la gentrification.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : logement social](/glossaire#social-housing), [contrôle des loyers](/glossaire#rent-control) et [étalement urbain](/glossaire#urban-sprawl).

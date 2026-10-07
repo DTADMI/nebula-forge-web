@@ -93,6 +93,8 @@ The paradox is cruel: we **dehumanize** the perpetrator, we put them **outside**
 
 The monster does not exist. There are humans, acts, and **conditions**. Changing the conditions does not excuse acts: it **prevents** their repetition. That is the only response that truly protects everyone - including those whom fear pushes to exclude.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: restorative justice](/glossaire#restorative-justice), [alternatives to policing](/glossaire#alternatives-to-police) and [nobody is illegal](/glossaire#nobody-is-illegal).

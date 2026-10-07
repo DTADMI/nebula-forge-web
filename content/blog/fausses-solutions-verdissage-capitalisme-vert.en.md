@@ -78,6 +78,8 @@ The logic is the same everywhere: one **commodifies nature** to finance... its d
 >
 > - Paris Agreement (2015); reports on fossil financing (Rainforest Action Network, *Banking on Climate Chaos*); critiques of ESG.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: commons](/glossaire#commons), [food sovereignty](/glossaire#food-sovereignty) and [democratic planning](/glossaire#democratic-planning).

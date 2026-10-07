@@ -82,6 +82,8 @@ Le coût est partout : jugements non informés, haines d'identité, incapacité 
 
 **La réalité** : l'erreur est le **prix de l'apprentissage**. Ce qui disqualifie, c'est de refuser de la corriger.
 
+> **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
+
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : littératie médiatique](/glossaire#media-literacy), [dépolitisation](/glossaire#depoliticization) et [communs de données](/glossaire#data-commons).

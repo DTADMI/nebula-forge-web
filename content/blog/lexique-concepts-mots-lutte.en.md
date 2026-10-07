@@ -52,6 +52,8 @@ This lexicon is alive: it grows with each note. Naming is already the beginning 
 >
 > - `docs/documentation-standards.md` (NF-DOC-001); popularization pedagogy.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: media literacy](/glossaire#media-literacy), [depoliticization](/glossaire#depoliticization) and [data commons](/glossaire#data-commons).

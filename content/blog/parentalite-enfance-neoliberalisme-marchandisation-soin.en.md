@@ -101,6 +101,8 @@ The lesson is simple: **you don't "reconcile" work and family by buying care. Yo
 >
 > - Gary Becker, *Human Capital*, 1964; Annette Lareau, *Unequal Childhoods*, 2003.
 
+> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+
 > **Further reading**
 >
 > - [NFW glossary: universal basic services](/glossaire#universal-basic-services), [labor exploitation](/glossaire#labor-exploitation) and [commons](/glossaire#commons).
