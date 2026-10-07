@@ -93,6 +93,11 @@ The paradox is cruel: we **dehumanize** the perpetrator, we put them **outside**
 
 The monster does not exist. There are humans, acts, and **conditions**. Changing the conditions does not excuse acts: it **prevents** their repetition. That is the only response that truly protects everyone - including those whom fear pushes to exclude.
 
+> **Further reading**
+>
+> - [NFW glossary: restorative justice](/glossaire#restorative-justice), [alternatives to policing](/glossaire#alternatives-to-police) and [nobody is illegal](/glossaire#nobody-is-illegal).
+> - [Nebula Forge: restorative justice and the costs of prevention](/blog/justice-reparatrice-prisons-alternatives-couts-prevention), [race does not exist](/blog/race-non-existence-biologique-construction-sociale) and [citizenship versus nationality](/blog/citoyennete-vs-nationalite-residence).
+
 ## Explore in the simulator
 
 Our simulator's "justice" module models the comparative cost of **prison** and **prevention** (housing, health, support). Turn it on and see what a society that **keeps everyone inside** changes.
