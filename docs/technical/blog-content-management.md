@@ -275,6 +275,15 @@ Si un panneau intégré à **pi-studio** (agent desktop) devient souhaitable,
 ce serveur peut être réutilisé tel quel : la logique (`authoring-server.mjs`)
 se brancherait dans pi-studio sans changer le format de contenu.
 
+## Vérification des sources : brouillon ou réserve explicite (NF-BLOG-007)
+
+Quand une recherche externe échoue, qu'une clé d'API manque, qu'une page est inaccessible (403, JavaScript, paywall) ou qu'un chiffre ne peut pas être ouvert à la source primaire, il n'y a que deux conduites acceptables :
+
+1. **Mettre la note en brouillon** (`status: draft`) tant que les faits essentiels ne sont pas vérifiés ; ou
+2. **Publier avec une réserve explicite** : un encadré `> **Vérification à compléter : …**` qui nomme les affirmations non vérifiées, la source secondaire utilisée et la source primaire visée.
+
+Dans les deux cas, **créer une ligne dans `docs/technical/blog-verification-backlog.md`** (article, affirmation, source actuelle, comment vérifier, condition de clôture) et y revenir dès que la recherche redevient disponible. Une donnée non vérifiée n'est jamais présentée comme certaine (NF-RIGOR-002), et une absence de vérification est une **tâche**, pas une conclusion (NF-DATA-001).
+
 ## Références
 
 - `AGENTS.md` (racine et NFW) : règles éditoriales NF-BLOG-001/002/003.

@@ -84,6 +84,8 @@ Our simulator's "workplace democracy" module models cooperative ownership and ri
 
 > We do not call it "freedom" to be commanded at work, housed by your boss and paid in tokens. We call it a manor house - and we have already tried it.
 
+> **Verification to complete**: Brazilian Law 6.321 (1976) comes from the official text (Planalto) and the market volume from Reuters (2025); Pullman, Fordlândia, Humberstone/Sewell and Cananea rest on encyclopedic syntheses; Jacques Borel's role in the 1962 French creation remains to be confirmed against an official source. Tracking is kept in `docs/technical/blog-verification-backlog.md`.
+
 ---
 
 **Sources**: Elizabeth Anderson, *Private Government: How Employers Rule Our Lives (and Why We Don't Talk About It)*, Princeton University Press, 2017 (one in four US workers: "dictatorship") · Karl Polanyi, *The Great Transformation*, 1944 · Yanis Varoufakis, *Technofeudalism*, 2023 · Wikipedia, *Company town* (Pullman, 6,000 employees, 1894 strike, 1898 divestiture; Port Sunlight 1888; Bournville 1895; Arvida 1927; Humberstone and Sewell; Cananea 1906) · Wikipedia, *Fordlândia* (founded 1928, abandoned 1934) · Brazilian Law 6.321 of 14 April 1976 (Programa de Alimentação do Trabalhador) · Reuters, *Brazil caps fees, shortens payment terms in billion-dollar meal voucher market*, 11 November 2025 (about 170bn reais / $31.46bn a year) · Wikipedia, *Titre-restaurant* and Commission nationale des titres-restaurant (France, 1962) · Edenred (40th anniversary of the PAT) · Paul Romer, *charter cities*, 2009 · O. Henry, *The Admiral* (1904, "banana republic").

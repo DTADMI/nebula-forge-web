@@ -104,6 +104,8 @@ Le module « démocratie au travail » de notre simulateur modélise la proprié
 
 > On n'appelle pas « liberté » le fait d'être commandé au travail, logé par son patron et payé en jetons. On appelle ça une maison de maître - et on a déjà essayé.
 
+> **Vérification à compléter** : la loi brésilienne 6.321 (1976) vient du texte officiel (Planalto) et le volume du marché de Reuters (2025) ; Pullman, Fordlândia, Humberstone/Sewell et Cananea reposent sur des synthèses encyclopédiques ; le rôle de Jacques Borel dans la création française de 1962 reste à confirmer à une source officielle. Le suivi est tenu dans `docs/technical/blog-verification-backlog.md`.
+
 ---
 
 **Sources** : Elizabeth Anderson, *Private Government: How Employers Rule Our Lives (and Why We Don't Talk About It)*, Princeton University Press, 2017 (un travailleur états-unien sur quatre : « dictature ») · Karl Polanyi, *La Grande Transformation*, 1944 · Yanis Varoufakis, *Technofeudalism*, 2023 · Wikipédia, *Company town* (Pullman, 6 000 employés, grève de 1894, dessaisissement en 1898 ; Port Sunlight 1888 ; Bournville 1895 ; Arvida 1927 ; Humberstone et Sewell ; Cananea 1906) · Wikipédia, *Fordlândia* (fondée 1928, abandonnée 1934) · Loi brésilienne 6.321 du 14 avril 1976 (Programa de Alimentação do Trabalhador) · Reuters, *Brazil caps fees, shortens payment terms in billion-dollar meal voucher market*, 11 novembre 2025 (environ 170 G reais / 31,46 G $ US par an) · Wikipédia, *Titre-restaurant* et Commission nationale des titres-restaurant (France, 1962) · Edenred (40e anniversaire du PAT) · Paul Romer, *charter cities*, 2009 · O. Henry, *The Admiral* (1904, « république bananière »).

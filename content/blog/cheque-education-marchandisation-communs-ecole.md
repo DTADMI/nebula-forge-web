@@ -122,6 +122,8 @@ Le module « services publics » de notre simulateur permet de modéliser ce que
 
 > On ne choisit pas son commun : on le construit. Le chèque, lui, choisit pour nous - et ce qu'il choisit, c'est la sortie.
 
+> **Vérification à compléter** : les faits sur la marchandisation (Chili 1981, Suède 1992, Colombie) reposent sur des travaux de recherche (IADB, IFAU) et des sources primaires ; les cas Nord-américains (académies ségréguées, Pays-Bas 1917) reposent sur des synthèses encyclopédiques. Le suivi est tenu dans `docs/technical/blog-verification-backlog.md` ; toute correction sera publiée dans la note elle-même.
+
 ---
 
 **Sources** : Milton Friedman, *The Role of Government in Education*, 1955 · Milton Friedman, *Capitalism and Freedom*, 1962 · Friedrich Hayek, *La Constitution de la liberté*, 1960 · Elinor Ostrom, *Governing the Commons*, 1990 · Karl Polanyi, *La Grande Transformation*, 1944 · Naomi Klein, *La Stratégie du choc*, 2007 · David Harvey, *Le Nouvel Impérialisme*, 2003 · Banque interaméricaine de développement, *The Consequences of Educational Voucher Reform in Chile* · Hsieh & Urquiola, 2006 (Chili : plus de 1 000 écoles, +20 à 40 % d'inscriptions privées) · Murnane et al., 2017 (réformes chiliennes 2008 et 2015) · Susanne Wiborg (ségrégation scolaire en Suède) · IFAU, *School choice and segregation: evidence from Sweden*, 2015 · Angrist et al., 2002 et 2006 (Colombie PACES) · NBER, 2015 (Louisiane, effets négatifs) · *Zelman v. Simmons-Harris*, 2002 ; cours suprêmes de Floride (2006) et de Louisiane (2013) · Wikipedia, *School voucher* (compilation de sources primaires).
