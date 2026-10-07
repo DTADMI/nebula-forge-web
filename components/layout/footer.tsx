@@ -22,7 +22,8 @@ export default function Footer() {
     () => ({
       [t("footer.products")]: [
         { label: "QuestHunt", href: "https://questhunt.app", external: true },
-        { label: t("nav.upcoming"), href: "/upcoming" },
+        { label: "Ascent Legacy", href: "https://ascentlegacy.org", external: true },
+        { label: t("nav.products"), href: "/upcoming" },
         { label: t("nav.blog"), href: "/blog" },
       ],
       [t("footer.about")]: [

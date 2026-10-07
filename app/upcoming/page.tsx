@@ -74,10 +74,9 @@ export default function UpcomingPage() {
             const statusColor = STATUS_COLORS[project.status] || "bg-gray-800/40 text-gray-400 border-gray-600/40";
             const statusLabel = t(`common.status.${getStatusKey(project.status)}` as never) as string || project.status;
             return (
-              <Link
+              <div
                 key={project.id}
-                href={`/projects/${project.slug}`}
-                className="group rounded-xl border border-border bg-card p-6 transition-all hover:shadow-lg hover:border-primary/30 block"
+                className="group rounded-xl border border-border bg-card p-6 transition-all hover:shadow-lg hover:border-primary/30"
               >
                 <div className="flex items-start justify-between mb-3">
                   <div className="rounded-lg bg-primary/10 p-2">
@@ -101,19 +100,27 @@ export default function UpcomingPage() {
                   ))}
                 </div>
 
-                {project.links && project.links.length > 0 && (
-                  <div className="mt-4">
-                    {project.links.map((link) => (
-                      <span
-                        key={link.label}
+                <div className="mt-4 flex flex-wrap items-center gap-4">
+                  {project.links && project.links.length > 0 &&
+                    project.links.map((link) => (
+                      <a
+                        key={link.url}
+                        href={link.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline"
                       >
                         {link.label} <ArrowRight className="h-3 w-3" />
-                      </span>
+                      </a>
                     ))}
-                  </div>
-                )}
-              </Link>
+                  <Link
+                    href={`/projects/${project.slug}`}
+                    className="inline-flex items-center gap-1 text-sm font-medium text-muted-foreground hover:text-primary hover:underline"
+                  >
+                    {t("nav.details")} <ArrowRight className="h-3 w-3" />
+                  </Link>
+                </div>
+              </div>
             );
           })}
         </div>

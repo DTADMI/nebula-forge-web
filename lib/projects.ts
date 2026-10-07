@@ -76,13 +76,13 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "GameHub",
     slug: "gamehub",
     description:
-      "WebGPU-powered gaming platform with 18 browser games - arcade, board games, 3D puzzles, point-and-click narratives, leaderboards.",
+      "WebGPU-powered gaming platform with 24 browser games - arcade, board games, 3D puzzles, point-and-click narratives, leaderboards.",
     longDescription:
-      "GameHub is a WebGPU-powered gaming platform offering 18 browser games across genres: arcade classics, board games, 3D puzzle adventures, point-and-click narratives. Features global leaderboards, achievements, save/load, and full i18n (EN/FR). Built with Next.js, Three.js, and Supabase.",
+      "GameHub is a WebGPU-powered gaming platform offering 24 browser games across genres: arcade classics, board games, 3D puzzle adventures, point-and-click narratives. Features global leaderboards, achievements, save/load, and full i18n (EN/FR). Built with Next.js, Three.js, and Supabase.",
     status: "pending-completion",
     category: "Gaming & Technology",
     features: [
-      "18 Browser Games",
+      "24 Browser Games",
       "3D Puzzles (WebGPU)",
       "Leaderboards & Achievements",
       "Point-and-Click Adventures",
@@ -112,7 +112,7 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
       "Fully Offline / Privacy",
       "SRT, VTT, ASS Export",
     ],
-    technologies: ["Python", "Whisper", "Vosk", "ffmpeg", "Electron"],
+    technologies: ["Python", "Whisper", "Vosk", "ffmpeg", "Tauri"],
     featureFlagId: "project_captionforge",
     isActive: true,
     sortOrder: 5,
@@ -210,10 +210,10 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "AscentLegacy",
     slug: "ascentlegacy",
     description:
-      "Genealogy, family tree, and worldbuilding platform exploring African civilizations - interactive narratives, cultural heritage. Early stage.",
+      "Genealogy, family tree, and worldbuilding platform exploring African civilizations - interactive narratives, cultural heritage. Live at ascentlegacy.org.",
     longDescription:
-      "AscentLegacy combines genealogy, family tree building, and worldbuilding to explore African civilizations, mythology, and cultural heritage through interactive digital experiences. Educational content, narrative tools, and cultural preservation - early-stage research and prototyping.",
-    status: "early-stage",
+      "AscentLegacy combines genealogy, family tree building, and worldbuilding to explore African civilizations, mythology, and cultural heritage through interactive digital experiences: family trees, ancestral titles, historical events, endangered languages, educational content and narrative tools. Live at ascentlegacy.org.",
+    status: "alpha-live",
     category: "Education & Culture",
     features: [
       "Family Tree Builder",
@@ -223,8 +223,9 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
       "Worldbuilding Engine",
     ],
     technologies: ["Next.js", "Prisma", "Supabase", "PostgreSQL"],
+    links: [{ label: "Explore Ascent Legacy", url: "https://ascentlegacy.org" }],
     featureFlagId: "project_ascentlegacy",
-    isActive: false,
+    isActive: true,
     sortOrder: 10,
   },
   {

@@ -83,6 +83,7 @@ export interface NavTranslations {
   sponsors: string;
   simulator: string;
   upcoming: string;
+  details: string;
   legal: string;
   privacy: string;
   terms: string;

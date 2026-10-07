@@ -89,6 +89,7 @@ const fr: Translations = {
     sponsors: "Commanditaires",
     simulator: "Simulateur",
     upcoming: "À venir",
+    details: "Détails",
     legal: "Légal",
     privacy: "Confidentialité",
     terms: "Conditions",

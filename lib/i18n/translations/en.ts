@@ -89,6 +89,7 @@ const en: Translations = {
     sponsors: "Sponsors",
     simulator: "Simulator",
     upcoming: "Upcoming",
+    details: "Details",
     legal: "Legal",
     privacy: "Privacy",
     terms: "Terms",
