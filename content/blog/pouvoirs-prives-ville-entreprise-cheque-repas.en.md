@@ -101,7 +101,7 @@ Our simulator's "workplace democracy" module models cooperative ownership and ri
 
 > We do not call it "freedom" to be commanded at work, housed by your boss and paid in tokens. We call it a manor house - and we have already tried it.
 
-> **Verification to complete**: Brazilian Law 6.321 (1976) comes from the official text (Planalto) and the market volume from Reuters (2025); Pullman, Fordlândia, Humberstone/Sewell and Cananea rest on encyclopedic syntheses; Jacques Borel's role in the 1962 French creation remains to be confirmed against an official source. Tracking is kept in `docs/technical/blog-verification-backlog.md`.
+> **Verification to complete**: Brazilian Law 6.321 (1976) comes from the official text (Planalto) and the market volume from Reuters (2025); the French creation (1962) and exemption (1967), and Fordlândia, are now verified (Grandin 2009; Autorité de la concurrence 2019); **Pullman, Humberstone/Sewell and Cananea** still rest on encyclopedic syntheses. Tracking is kept in `docs/technical/blog-verification-backlog.md`.
 
 ---
 

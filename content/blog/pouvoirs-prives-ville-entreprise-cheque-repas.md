@@ -121,7 +121,7 @@ Le module « démocratie au travail » de notre simulateur modélise la proprié
 
 > On n'appelle pas « liberté » le fait d'être commandé au travail, logé par son patron et payé en jetons. On appelle ça une maison de maître - et on a déjà essayé.
 
-> **Vérification à compléter** : la loi brésilienne 6.321 (1976) vient du texte officiel (Planalto) et le volume du marché de Reuters (2025) ; Pullman, Fordlândia, Humberstone/Sewell et Cananea reposent sur des synthèses encyclopédiques ; le rôle de Jacques Borel dans la création française de 1962 reste à confirmer à une source officielle. Le suivi est tenu dans `docs/technical/blog-verification-backlog.md`.
+> **Vérification à compléter** : la loi brésilienne 6.321 (1976) vient du texte officiel (Planalto) et le volume du marché de Reuters (2025) ; la création française (1962) et l'exonération (1967), ainsi que Fordlândia, sont désormais vérifiées (Grandin 2009 ; Autorité de la concurrence 2019) ; **Pullman, Humberstone/Sewell et Cananea** reposent encore sur des synthèses encyclopédiques. Le suivi est tenu dans `docs/technical/blog-verification-backlog.md`.
 
 ---
 
