@@ -25,14 +25,24 @@ entre partis**, et une **étude sourcée des électorats** (classe sociale, âge
 autres facteurs), puis la démonstration que **la gauche bien implémentée profite
 au plus grand monde**. Connexion aux simulateurs.
 
+## Refonte éditoriale (lot 3) : clos le 2026-10-06
+
+La passe de profondeur et de maillage sur l'ensemble du blog est **terminée** :
+
+- **108 notes** publiées (FR + EN), **106 notes FR** contrôlées par les garde-fous ;
+- **0** note sans bloc `> **Approfondir**` ; **0** note sans bloc `> **Pour aller plus loin**` ; **0** note sans sources ;
+- **2 nouvelles notes** ajoutées à cette passe : `cheque-education-marchandisation-communs-ecole` et `pouvoirs-prives-ville-entreprise-cheque-repas` ;
+- **garde-fou** ajouté à `scripts/check-blog-content.mjs` : échec sur des titres H2 dupliqués (section EN dupliquée détectée et corrigée le 2026-10-06) ;
+- **faits non vérifiés** suivis dans `docs/technical/blog-verification-backlog.md` (règle NF-BLOG-007).
+
 ## Nouveaux articles demandés
 
 | # | Sujet | Slug | Statut |
 | --- | --- | --- | --- |
-| 1 | Pensée essentialisante / xénophobe, et le miroir des IA hostiles | `pensee-essentialisante-xenophobie-ia` | à écrire (l'essentialisme est traité dans la note race, mais pas le miroir IA) |
+| 1 | Pensée essentialisante / xénophobe, et le miroir des IA hostiles | `pensee-essentialisante-xenophobie-ia` | **écrit** (essentialisme, soft-power, miroir IA ; profondeur et maillage ajoutés) |
 | 2 | Non-existence biologique du concept de race, soft-power et découverte de sa « couleur » | `race-non-existence-biologique-construction-sociale` | **existait** ; angles manquants ajoutés (catégorie floue « noir », soft-power états-unien, découverte en voyage) |
-| 3 | La minorité bruyante en ligne façonne le monde (et les IA) | `minorite-bruyante-en-ligne-ia` | à écrire |
-| 4 | Réhabiliter le « je ne sais pas encore » et le puzzle du savoir | `rehabiliter-ne-pas-savoir` | à écrire |
+| 3 | La minorité bruyante en ligne façonne le monde (et les IA) | `minorite-bruyante-en-ligne-ia` | **écrit** (profondeur et maillage ajoutés) |
+| 4 | Réhabiliter le « je ne sais pas encore » et le puzzle du savoir | `rehabiliter-ne-pas-savoir` | **écrit** (profondeur et maillage ajoutés) |
 | 5 | L'absurdité du PIB | `pib-absurdite-indicateur-croissance-bien-etre` | **existait** ; angles manquants ajoutés (pouvoir d'achat, santé du pays) |
 | 6 | Biais de fixation, de statu quo, d'ancrage et coûts irrécupérables | `biais-fixation-statu-quo-couts-irrecuperables` | fait |
 | 7 | Comparatif « et si QS avait gagné ? » | uniquement dans `pq-au-pouvoir-consequences-probables-quebec` | fait (ne concerne que cette note) |
