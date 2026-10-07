@@ -148,6 +148,23 @@ The Nebula Forge redistribution simulator is a direct response to these three pi
 
 ---
 
+> **Go deeper: the magical thinking of economics**
+>
+> Capitalism produces its own **magical thinking**. The **efficient market hypothesis** assumes prices "know" everything - a belief the 2008 crisis refuted. Paul Krugman mocked the "**confidence fairy**": the idea that announcing budget cuts reassures and revives, with no real mechanism. Financial markets themselves run on **narratives** and faith: a rumour is enough to cause a crash. Saying "the market will adjust" is therefore often an act of **faith**, not analysis - and it serves to **justify inaction**.
+>
+> - Efficient market hypothesis (Fama, 1970) and its critiques; Paul Krugman, "confidence fairy"; Robert Shiller, *Irrational Exuberance*, 2000.
+
+> **Go deeper: the "us/them" dualism as a weapon**
+>
+> Simplifying into two camps is reassuring: the world becomes readable. But dualism is above all a **political weapon**. Bourdieu speaks of a **struggle over classification**: naming the "good" and the "bad" people is distributing status. Pushed to the extreme, "us/them" becomes the **core of fascism**: an internal enemy designated to explain suffering. That is why nuance is not weakness: it is **resistance**. See [our note on fascism](/blog/fascisme-extreme-droite-histoire-resistance) and [the myth of human nature](/blog/mythe-nature-humaine-egoisme-cooperation-altruisme).
+>
+> - Pierre Bourdieu, *Distinction*, 1979 (classification struggles); Umberto Eco, *Ur-Fascism*, 1995.
+
+> **Further reading**
+>
+> - [NFW glossary: media literacy](/glossaire#media-literacy), [depoliticization](/glossaire#depoliticization) and [ethical AI](/glossaire#ethical-ai).
+> - [Nebula Forge: cynicism and dialogue](/blog/cynisme-intelligence-pose-dialogue), [essentialist thinking](/blog/pensee-essentialisante-xenophobie-ia) and [the manufacture of consent](/blog/fabrication-consentement-propagande-medias).
+
 ## Conclusion
 
 Humans aren't irrational by accident. We're irrational in **predictable, structured, documentable** ways. And this predictable irrationality is the most profitable raw material of surveillance capitalism.

@@ -111,6 +111,23 @@ Un programme matérialiste et communiste répond problème par problème :
 
 La leçon de l'histoire est claire : **les services publics ne meurent pas de vieillesse. Ils sont assassinés.** Et ce qui est assassiné peut être ressuscité - par celles et ceux qui les utilisent, les font vivre et les reprennent en main.
 
+> **Approfondir : l'austérité, une idée dangereuse et un choix de classe**
+>
+> L'austérité n'est pas une nécessité comptable : c'est une **doctrine**. Mark Blyth (*Austerity: The History of a Dangerous Idea*, 2013) montre qu'elle a été réfutée par les faits - la « consolidation budgétaire » a souvent **aggravé** la dette en cassant la croissance - et que ses promoteurs le savaient. Le FMI lui-même a reconnu en 2012-2013 que les multiplicateurs avaient été sous-estimés. L'austérité n'est donc pas « la rigueur » : c'est un **transfert** - on coupe les services publics pour préserver les baisses d'impôt et les créanciers.
+>
+> - Mark Blyth, *Austerity: The History of a Dangerous Idea*, 2013 ; FMI, *World Economic Outlook*, 2012 (multiplicateurs) ; Olivier Blanchard et Daniel Leigh, 2013.
+
+> **Approfondir : la pénurie de personnel, fabriquée**
+>
+> La « pénurie » d'infirmières, d'enseignant·e·s ou de préposé·e·s n'est pas un accident démographique : elle est **organisée**. Gel des salaires, éclatement des horaires, recours à la sous-traitance et aux agences privées **chassent** la main-d'œuvre expérimentée - puis on invoque la pénurie pour **justifier** la privatisation. C'est un cercle vicieux classique : on **dégrade** le public, on constate le délabrement, et on vend le privé comme « la solution ». Nommer la séquence, c'est refuser de payer deux fois (en coupes, puis en profits).
+>
+> - Recherche sur les pénuries de main-d'œuvre en santé et en éducation ; rapports sur la sous-traitance et les agences privées.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : propriété publique](/glossaire#public-ownership), [services universels](/glossaire#universal-basic-services) et [dépolitisation](/glossaire#depoliticization).
+> - [Nebula Forge : le système de santé et le complexe médico-industriel](/blog/capitalisme-sante-systeme-medical), [la charité et la dépolitisation](/blog/charite-depolitisation-democratie-services-publics) et [le PQ au pouvoir](/blog/pq-au-pouvoir-consequences-probables-quebec).
+
 ## Essayez-le dans le simulateur
 
 Notre simulateur modélise la plupart de ces leviers : nationalisation des services publics, salaire à vie (CSGU), impôt sur la fortune (IRP), budget participatif, justice réparatrice. Activez le mode expert et explorez ce que donnerait une économie où l'eau, la santé et l'éducation cessent d'être des marchandises.

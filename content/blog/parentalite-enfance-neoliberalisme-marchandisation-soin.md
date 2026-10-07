@@ -110,6 +110,23 @@ Un programme matérialiste répond, mécanisme par mécanisme :
 
 La leçon est simple : **on ne « concilie » pas travail et famille en achetant du soin. On les concilie en réorganisant la société pour que le soin redevienne ce qu'il a toujours été - un bien commun, porté par tout le monde, et non une marchandise achetée par ceux qui en ont les moyens.**
 
+> **Approfondir : le soin comme infrastructure sociale**
+>
+> Élever un enfant, soigner un parent, tenir une maison : c'est un **travail**, la plupart du temps **gratuit**, fait majoritairement par des femmes. Silvia Federici (*Caliban et la sorcière*, 2004) montre que le capitalisme n'a pas seulement exploité l'usine : il a organisé la **dévalorisation** de ce travail reproductif, en le présentant comme une « vocation » naturelle. Nancy Fraser parle d'une **crise du soin** : l'État se retire, les familles absorbent, et les femmes paient. Le soin n'est donc pas un « supplément moral » : c'est une **infrastructure** - la condition de tout le reste.
+>
+> - Silvia Federici, *Caliban et la sorcière*, 2004 ; Nancy Fraser, *Contradictions of Capital and Care*, New Left Review, 2016 ; théorie de la reproduction sociale.
+
+> **Approfondir : l'enfant comme « capital humain »**
+>
+> La théorie du **capital humain** (Gary Becker, 1964) propose de lire l'éducation et l'éducation familiale comme des **investissements**. Appliquée à l'enfance, elle transforme le temps passé avec un enfant en **rendement** : cours privés, applications, « développement » mesurable. Annette Lareau (*Unequal Childhoods*, 2003) a montré que ce modèle **profite aux familles déjà dotées** et pénalise les autres. L'enfance devient un **marché** : au lieu d'un droit à grandir, une **course** dont les riches fixent les règles. Re-socialiser le soin, c'est rendre le temps de l'enfance à tout le monde.
+>
+> - Gary Becker, *Human Capital*, 1964 ; Annette Lareau, *Unequal Childhoods*, 2003.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : services universels](/glossaire#universal-basic-services), [exploitation du travail](/glossaire#labor-exploitation) et [communs](/glossaire#commons).
+> - [Nebula Forge : le grand âge et le soin](/blog/grand-age-marchandisation-soin-aines-neoliberalisme), [l'école comme machine](/blog/ecole-machine-neoliberalisme-formatage-enfance) et [le business du bien-être](/blog/business-bien-etre-developpement-personnel-gourous).
+
 ## Explorez dans le simulateur
 
 Le module CSGU (salaire à vie), la réduction du temps de travail, et la nationalisation des services publics, dans notre simulateur, modélisent une économie où le soin cesse d'être une marchandise. Activez-les et observez ce que devient une société qui a du temps pour ses enfants.

@@ -27,7 +27,7 @@
 | - | `immigration-frontieres-xenophobie` | solennel | exempt (grave) | ✔ |
 | - | `imperialisme-guerre-pillage-domination` | solennel | exempt (grave) | ✔ |
 | - | `lexique-concepts-mots-lutte` | solennel | exempt (grave) | ✔ |
-| - | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | solennel | exempt (grave) |  |
+| - | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | solennel | exempt (grave) | ✔ |
 | - | `sante-mentale-sens-capitalisme` | solennel | exempt (grave) |  |
 | - | `violence-feminicides-excision-enfants-hommes-fatalite` | solennel | exempt (grave) |  |
 | 1 | `chiffrage-programme-financement-montreal` | satirique | a travailler | ✔ |
@@ -113,12 +113,12 @@
 | 3 | `mythes-logement-abordable-montreal` | refutatif | complet | ✔ |
 | 3 | `nationalisation-sol-terre-publique` | analytique | complet | ✔ |
 | 3 | `non-monogamie-ethique-polyamour-anarchie-relationnelle` | chaleureux | complet | ✔ |
-| 3 | `parentalite-enfance-neoliberalisme-marchandisation-soin` | chaleureux | complet |  |
-| 3 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | refutatif | complet |  |
+| 3 | `parentalite-enfance-neoliberalisme-marchandisation-soin` | chaleureux | complet | ✔ |
+| 3 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | refutatif | complet | ✔ |
 | 3 | `pensee-essentialisante-xenophobie-ia` | analytique | complet | ✔ |
 | 3 | `performance-masculine-virilite-violence-narratif-sexualite` | analytique | complet | ✔ |
 | 3 | `pib-absurdite-indicateur-croissance-bien-etre` | analytique | complet | ✔ |
-| 3 | `piliers-irrationalite-humaine-magie-dualisme-simplification` | analytique | complet |  |
+| 3 | `piliers-irrationalite-humaine-magie-dualisme-simplification` | analytique | complet | ✔ |
 | 3 | `pouvoirs-prives-ville-entreprise-cheque-repas` | analytique | complet |  |
 | 3 | `repartition-taches-monopoles-professionnels-sante` | analytique | complet |  |
 | 3 | `salaire-a-la-qualification-friot` | analytique | complet |  |

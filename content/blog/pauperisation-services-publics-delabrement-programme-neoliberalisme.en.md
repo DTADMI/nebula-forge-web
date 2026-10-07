@@ -92,6 +92,23 @@ A materialist communist program answers problem by problem:
 
 The lesson of history is clear: **public services do not die of old age. They are killed.** And what is killed can be revived - by those who use them, keep them alive, and take them back into their own hands.
 
+> **Go deeper: austerity, a dangerous idea and a class choice**
+>
+> Austerity is not an accounting necessity: it is a **doctrine**. Mark Blyth (*Austerity: The History of a Dangerous Idea*, 2013) shows it has been refuted by the facts - "fiscal consolidation" often **worsened** debt by breaking growth - and that its promoters knew it. The IMF itself admitted in 2012-2013 that multipliers had been underestimated. Austerity is therefore not "rigour": it is a **transfer** - public services are cut to preserve tax cuts and creditors.
+>
+> - Mark Blyth, *Austerity: The History of a Dangerous Idea*, 2013; IMF, *World Economic Outlook*, 2012 (multipliers); Olivier Blanchard and Daniel Leigh, 2013.
+
+> **Go deeper: the manufactured staffing shortage**
+>
+> The "shortage" of nurses, teachers or care workers is not a demographic accident: it is **organized**. Pay freezes, fragmented schedules, outsourcing and private agencies **drive out** experienced staff - then the shortage is invoked to **justify** privatization. It is a classic vicious circle: **degrade** the public system, observe the decay, and sell the private sector as "the solution." Naming the sequence means refusing to pay twice (in cuts, then in profits).
+>
+> - Research on health and education labour shortages; reports on outsourcing and private agencies.
+
+> **Further reading**
+>
+> - [NFW glossary: public ownership](/glossaire#public-ownership), [universal basic services](/glossaire#universal-basic-services) and [depoliticization](/glossaire#depoliticization).
+> - [Nebula Forge: the health system and the medical-industrial complex](/blog/capitalisme-sante-systeme-medical), [charity and depoliticization](/blog/charite-depolitisation-democratie-services-publics) and [the PQ in power](/blog/pq-au-pouvoir-consequences-probables-quebec).
+
 ## Try it in the simulator
 
 Our simulator models most of these levers: nationalization of public services, a lifetime wage (CSGU), a wealth tax (IRP), participatory budgeting, restorative justice. Enable expert mode and explore what an economy would look like where water, health, and education stop being commodities.

@@ -165,6 +165,23 @@ Le simulateur de redistribution de Nebula Forge est une réponse directe à ces 
 
 ---
 
+> **Approfondir : la pensée magique de l'économie**
+>
+> Le capitalisme produit sa propre **pensée magique**. L'**hypothèse des marchés efficients** suppose que les prix « savent » tout - une croyance que la crise de 2008 a démentie. Paul Krugman a moqué la « **fée de la confiance** » : l'idée qu'annoncer des coupes budgétaires rassure et relance, sans mécanisme réel. Les marchés financiers eux-mêmes fonctionnent par **récits** et par foi : une rumeur suffit à faire un krach. Dire « le marché va s'ajuster » est donc souvent un acte de **foi**, pas une analyse - et il sert à **justifier l'inaction**.
+>
+> - Hypothèse des marchés efficients (Fama, 1970) et ses critiques ; Paul Krugman, « confidence fairy » ; Robert Shiller, *Irrational Exuberance*, 2000.
+
+> **Approfondir : le dualisme « nous/eux » comme arme**
+>
+> Simplifier en deux camps est rassurant : le monde devient lisible. Mais le dualisme est surtout une **arme politique**. Bourdieu parle de **lutte de classement** : nommer le « bon » et le « mauvais » peuple, c'est distribuer le statut. Poussé à l'extrême, le « nous/eux » devient le **cœur du fascisme** : un ennemi intérieur désigné pour expliquer la souffrance. C'est pourquoi la nuance n'est pas une faiblesse : c'est une **résistance**. Voir [notre note sur le fascisme](/blog/fascisme-extreme-droite-histoire-resistance) et [le mythe de la nature humaine](/blog/mythe-nature-humaine-egoisme-cooperation-altruisme).
+>
+> - Pierre Bourdieu, *La Distinction*, 1979 (luttes de classement) ; Umberto Eco, *Le Fascisme éternel*, 1995.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : littératie médiatique](/glossaire#media-literacy), [dépolitisation](/glossaire#depoliticization) et [IA éthique](/glossaire#ethical-ai).
+> - [Nebula Forge : le cynisme et le dialogue](/blog/cynisme-intelligence-pose-dialogue), [la pensée essentialisante](/blog/pensee-essentialisante-xenophobie-ia) et [la fabrication du consentement](/blog/fabrication-consentement-propagande-medias).
+
 ## Conclusion
 
 Les humains ne sont pas irrationnels par hasard. Nous sommes irrationnels de manière **prévisible, structurée, documentable**. Et cette irrationalité prévisible est la matière première la plus rentable du capitalisme de surveillance.

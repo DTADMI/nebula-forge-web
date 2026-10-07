@@ -89,6 +89,23 @@ A materialist program answers, mechanism by mechanism:
 
 The lesson is simple: **you don't "reconcile" work and family by buying care. You reconcile them by reorganizing society so care becomes what it always was - a common good, carried by everyone, not a commodity bought by those who can afford it.**
 
+> **Go deeper: care as social infrastructure**
+>
+> Raising a child, caring for a parent, running a home: this is **work**, mostly **unpaid**, done mainly by women. Silvia Federici (*Caliban and the Witch*, 2004) shows that capitalism did not only exploit the factory: it organized the **devaluation** of this reproductive work by presenting it as a natural "vocation." Nancy Fraser speaks of a **care crisis**: the state withdraws, families absorb, and women pay. Care is therefore not a "moral extra": it is **infrastructure** - the condition of everything else.
+>
+> - Silvia Federici, *Caliban and the Witch*, 2004; Nancy Fraser, *Contradictions of Capital and Care*, New Left Review, 2016; social reproduction theory.
+
+> **Go deeper: the child as "human capital"**
+>
+> **Human capital** theory (Gary Becker, 1964) proposes reading education and family upbringing as **investments**. Applied to childhood, it turns time spent with a child into **return**: private tutoring, apps, measurable "development." Annette Lareau (*Unequal Childhoods*, 2003) showed that this model **benefits already-endowed families** and penalizes others. Childhood becomes a **market**: instead of a right to grow up, a **race** whose rules the rich set. Re-socializing care means giving childhood time back to everyone.
+>
+> - Gary Becker, *Human Capital*, 1964; Annette Lareau, *Unequal Childhoods*, 2003.
+
+> **Further reading**
+>
+> - [NFW glossary: universal basic services](/glossaire#universal-basic-services), [labor exploitation](/glossaire#labor-exploitation) and [commons](/glossaire#commons).
+> - [Nebula Forge: old age and care](/blog/grand-age-marchandisation-soin-aines-neoliberalisme), [the school as a machine](/blog/ecole-machine-neoliberalisme-formatage-enfance) and [the wellness business](/blog/business-bien-etre-developpement-personnel-gourous).
+
 ## Explore in the simulator
 
 The CSGU (lifetime wage) module, the reduction of working time, and the nationalization of public services, in our simulator, model an economy where care ceases to be a commodity. Activate them and see what a society becomes that has time for its children.

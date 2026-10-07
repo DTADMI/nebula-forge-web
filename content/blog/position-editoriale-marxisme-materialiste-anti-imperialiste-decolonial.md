@@ -121,6 +121,23 @@ Comment ? Par la **praxis** : la théorie et l'action se corrigent mutuellement.
 - **Nations autochtones** : la souveraineté, la terre, la restitution.
 - **Agriculture** : la souveraineté alimentaire et l'agroécologie, contre l'agro-industrie.
 
+> **Approfondir : le matérialisme historique, en une page**
+>
+> Le matérialisme historique, c'est l'idée que les façons de **penser** et de **gouverner** s'expliquent d'abord par les façons de **produire et de posséder**. Marx l'a formulé dans sa préface de 1859 : ce n'est pas la conscience qui détermine l'être, mais l'être social qui détermine la conscience. Attention : ce n'est **pas** un déterminisme économique mécanique. Gramsci, E. P. Thompson et les historiens « par en bas » ont montré que la culture, les luttes et les institutions **agissent en retour** sur la base. Le matérialisme est une **méthode** : chercher qui possède, qui travaille, qui décide - pas une formule à réciter.
+>
+> - Karl Marx, *Contribution à la critique de l'économie politique* (préface, 1859) ; Antonio Gramsci, *Cahiers de prison* ; E. P. Thompson, *La Formation de la classe ouvrière anglaise*, 1963.
+
+> **Approfondir : classe et décolonisation, une seule lutte**
+>
+> L'anti-impérialisme et le décolonialisme ne sont pas des « ajouts » au combat de classe : ils en sont une **dimension constitutive**. Le capitalisme s'est construit sur la **traite**, la **colonisation** et la **spoliation** - comme le rappelle l'articulation entre exploitation et appropriation (Cedric Robinson, *Black Marxism*, 1983). La difficulté est de tenir ensemble **classe** et **race** sans réduire l'une à l'autre : les mouvements de libération ont montré que les deux se renforcent quand ils ne se nient pas. Notre position : une solidarité **matérialiste** qui refuse de choisir entre la lutte des travailleur·euse·s et celle des peuples dépossédés.
+>
+> - Cedric Robinson, *Black Marxism*, 1983 ; Angela Davis, *Femmes, race et classe*, 1981 ; Aimé Césaire, *Discours sur le colonialisme*, 1950.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : exploitation du travail](/glossaire#labor-exploitation), [communs](/glossaire#commons) et [personne n'est illégal](/glossaire#nobody-is-illegal).
+> - [Nebula Forge : les angles morts du libéralisme](/blog/angles-morts-liberalisme-colonial-imperialisme), [l'impérialisme et le pillage](/blog/imperialisme-guerre-pillage-domination) et [le colonialisme de peuplement](/blog/colonialisme-peuplement-terres-volees-land-back-decolonisation).
+
 ## 10. Limites et débats internes
 
 Nous ne prétendons pas détenir la vérité révélée. Le marxisme a une histoire traversée de débats, d'échecs et de crimes commis en son nom - le stalinisme en premier lieu - que nous ne défendons pas. Notre position tient en une phrase : **la boussole est bonne, mais la carte est à refaire sans cesse.** Nous citons nos sources, nous nommons nos doutes, et nous révisons quand les faits nous contredisent.

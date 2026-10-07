@@ -100,6 +100,23 @@ How? Through **praxis**: theory and action correct each other. We analyse, we ac
 - **Indigenous nations**: sovereignty, land, restitution.
 - **Agriculture**: food sovereignty and agroecology, against agro-industry.
 
+> **Go deeper: historical materialism, in one page**
+>
+> Historical materialism is the idea that ways of **thinking** and **governing** are explained first by ways of **producing and owning**. Marx formulated it in his 1859 preface: it is not consciousness that determines being, but social being that determines consciousness. Caution: this is **not** mechanical economic determinism. Gramsci, E. P. Thompson and "history from below" showed that culture, struggles and institutions **act back** on the base. Materialism is a **method**: find who owns, who works, who decides - not a formula to recite.
+>
+> - Karl Marx, *A Contribution to the Critique of Political Economy* (preface, 1859); Antonio Gramsci, *Prison Notebooks*; E. P. Thompson, *The Making of the English Working Class*, 1963.
+
+> **Go deeper: class and decolonization, one single struggle**
+>
+> Anti-imperialism and decolonialism are not "additions" to the class struggle: they are a **constitutive dimension** of it. Capitalism was built on the **slave trade**, **colonization** and **dispossession** - as the articulation of exploitation and appropriation recalls (Cedric Robinson, *Black Marxism*, 1983). The difficulty is holding **class** and **race** together without reducing one to the other: liberation movements have shown that both are strengthened when they do not deny each other. Our position: a **materialist** solidarity that refuses to choose between the struggle of workers and that of dispossessed peoples.
+>
+> - Cedric Robinson, *Black Marxism*, 1983; Angela Davis, *Women, Race and Class*, 1981; Aimé Césaire, *Discourse on Colonialism*, 1950.
+
+> **Further reading**
+>
+> - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [commons](/glossaire#commons) and [nobody is illegal](/glossaire#nobody-is-illegal).
+> - [Nebula Forge: the blind spots of liberalism](/blog/angles-morts-liberalisme-colonial-imperialisme), [imperialism and plunder](/blog/imperialisme-guerre-pillage-domination) and [settler colonialism](/blog/colonialisme-peuplement-terres-volees-land-back-decolonisation).
+
 ## 10. Limits and internal debates
 
 We do not claim to hold revealed truth. Marxism has a history crossed by debates, failures and crimes committed in its name - Stalinism first among them - which we do not defend. Our position fits in one sentence: **the compass is good, but the map must be redrawn constantly.** We cite our sources, we name our doubts, and we revise when the facts contradict us.
