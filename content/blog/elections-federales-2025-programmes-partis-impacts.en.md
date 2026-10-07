@@ -149,15 +149,16 @@ Public profiles, cautiously: **Mark Carney** (Liberal) is a former governor of t
 
 ## Tallying votes and amendments
 
-**Official sources**: `ourcommons.ca/Members/en/votes` (every **recorded division**, with each MP's name and vote), **LEGISinfo** (bill stages and amendments) and **Hansard** (debates).
+**Official sources**: `ourcommons.ca/Members/en/votes` (every **recorded division**, with each MP's name and vote), **LEGISinfo** (bill stages and amendments) and **Hansard** (debates), plus the **openparliament.ca API** for earlier parliaments. Generated tables: `docs/technical/political-data-federal-votes-45.md`, `-amendments-45.md`, `-votes-44.md` and `-votes-44-c64.md`.
 
 Verified examples:
 
-| Bill | Date | Vote |
+| Bill | Stage | Official tally |
 | --- | --- | --- |
-| **C-64** (pharmacare) | Royal assent October 10, 2024 | recorded votes 753 and 794 |
-| **C-31** (dental care) | 2023 | adopted |
-| Capital gains (inclusion rate) | 2024 | adopted |
+| **C-64** (pharmacare) | 2nd reading, May 7, 2024 | **753**: 177 yea, 148 nay |
+| **C-64** (pharmacare) | 3rd reading, June 3, 2024 (royal assent October 10, 2024) | **794**: 165 yea, 145 nay |
+| **C-31** (dental care and housing) | 3rd reading, October 27, 2022 | **205**: 172 yea, 138 nay |
+| **C-30** (spring economic update) - 45th Parl. | 3rd reading, June 18, 2026 | **173**: 166 yea, 159 nay |
 
 **Done**: the exhaustive table of the **174 divisions of the 45th Parliament** (date, subject, result, yeas/nays/paired, bill) is generated from the House of Commons' **official XML feed**, with the **per-caucus breakdown** of each division (`scripts/political-data/parse-ourcommons-votes.mjs` and `division-by-party.mjs`; results: `docs/technical/political-data-federal-votes-45.md`). **Remaining**: amendment detail for earlier parliaments. The **amendment divisions** of the 45th Parliament are compiled (`docs/technical/political-data-federal-amendments-45.md`, **85 amendment divisions**). **44th Parliament**: the House XML feed does not cover it, but the **openparliament.ca API** provides the **928 votes of session 44-1** (EN/FR descriptions). **C-64** (pharmacare) is thus verifiable: vote **753** (2nd reading, 177-148) and vote **794** (3rd reading, 165-145) - `docs/technical/political-data-federal-votes-44-c64.md`.
 

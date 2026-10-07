@@ -169,15 +169,16 @@ Profils publics, avec prudence : **Mark Carney** (PLC) est un ancien gouverneur 
 
 ## Dépouillement : votes et amendements
 
-**Sources officielles** : `ourcommons.ca/Members/en/votes` (chaque **vote par appel nominal**, avec le nom et le sens du vote de chaque député), **LEGISinfo** (étapes du projet de loi et amendements) et le **Hansard** (débats).
+**Sources officielles** : `ourcommons.ca/Members/en/votes` (chaque **vote par appel nominal**, avec le nom et le sens du vote de chaque député), **LEGISinfo** (étapes du projet de loi et amendements) et le **Hansard** (débats), ainsi que l'**API openparliament.ca** pour les législatures antérieures. Les tableaux générés : `docs/technical/political-data-federal-votes-45.md`, `-amendments-45.md`, `-votes-44.md` et `-votes-44-c64.md`.
 
 Exemples vérifiés :
 
-| Projet de loi | Date | Vote |
+| Projet de loi | Étape | Décompte officiel |
 | --- | --- | --- |
-| **C-64** (assurance-médicaments) | sanction royale le 10 octobre 2024 | votes 753 et 794 enregistrés |
-| **C-31** (soins dentaires) | 2023 | adopté |
-| Gain en capital (taux d'inclusion) | 2024 | adopté |
+| **C-64** (assurance-médicaments) | 2e lecture, 7 mai 2024 | **753** : 177 pour, 148 contre |
+| **C-64** (assurance-médicaments) | 3e lecture, 3 juin 2024 (sanction le 10 octobre 2024) | **794** : 165 pour, 145 contre |
+| **C-31** (soins dentaires et logement) | 3e lecture, 27 octobre 2022 | **205** : 172 pour, 138 contre |
+| **C-30** (mise à jour économique du printemps) - 45e lég. | 3e lecture, 18 juin 2026 | **173** : 166 pour, 159 contre |
 
 **Fait** : le tableau exhaustif des **174 divisions de la 45e législature** (date, sujet, résultat, pour/contre/appariés, projet de loi) est généré depuis le **flux XML officiel** de la Chambre des communes, avec le **décompte par caucus** de chaque division (`scripts/political-data/parse-ourcommons-votes.mjs` et `division-by-party.mjs` ; résultats : `docs/technical/political-data-federal-votes-45.md`). Les **85 divisions d'amendement** de la 45e législature sont aussi compilées (`docs/technical/political-data-federal-amendments-45.md`). **Reste** : les amendements des législatures antérieures. **44e législature** : le flux XML de la Chambre ne la couvre pas, mais l'**API openparliament.ca** fournit les **928 votes de la session 44‑1** (descriptions FR/EN). Le détail de **C‑64** (assurance‑médicaments) est ainsi vérifiable : vote **753** (2e lecture, 177‑148) et vote **794** (3e lecture, 165‑145) - `docs/technical/political-data-federal-votes-44-c64.md`.
 
