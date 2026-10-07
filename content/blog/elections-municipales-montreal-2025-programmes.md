@@ -88,6 +88,23 @@ Exemple vérifié : le **Règlement pour une métropole mixte** (« 20-20-20 »)
 
 **Limite** : au municipal, les votes ne sont pas toujours **nominatifs** (vote à main levée). On s'appuie donc sur les procès-verbaux et les règlements adoptés, pas sur un tableau nominatif.
 
+> **Approfondir : pourquoi la mairie compte plus qu'on ne croit**
+>
+> On traite la politique municipale comme une « petite » politique. C'est l'inverse : le logement (permis, zonage, logement social), le transport, les parcs, l'itinérance, la police et la culture se décident largement **à l'hôtel de ville**. Un conseil municipal peut bloquer ou débloquer des milliers de logements, rendre une rue marchable ou non. La faible participation y est donc d'autant plus coûteuse : le pouvoir le plus proche est aussi le plus **délaissé**.
+>
+> - Charte de la Ville de Montréal ; compétences municipales (zonage, logement, transport).
+
+> **Approfondir : le scrutin municipal, entre pluralité et machines**
+>
+> Le mode de scrutin municipal (pluralité par district, maire élu séparément) **sur-représente** les partis concentrés et **sous-représente** les appuis diffus. Ajouté à la faible participation, il donne un poids démesuré aux **réseaux organisés** (machines électorales, notables) et au financement. D'où les débats récurrents sur la **réforme du mode de scrutin** municipal et les plafonds de financement. La représentativité n'est pas un luxe : c'est la condition pour que les décisions tiennent.
+>
+> - Directeur général des élections du Québec ; rapports sur le financement politique municipal.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : logement social](/glossaire#social-housing), [budget participatif](/glossaire#participatory-budget) et [planification démocratique](/glossaire#democratic-planning).
+> - [Nebula Forge : le programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal), [Montréal 2021, les programmes](/blog/elections-municipales-montreal-2021-programmes) et [la démocratie directe et délibérative](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).
+
 ## 3. Notre simulateur : rejouez le 2 novembre 2025
 
 Nous avons construit un simulateur où vous entrez votre situation (revenu, propriétaire ou locataire, voitures, quartier) et où chaque programme municipal de 2025 affiche son impact estimé.

@@ -59,6 +59,23 @@ Verified example: the **Reglement pour une metropole mixte** ("20-20-20"), adopt
 
 **Limit**: at the municipal level, votes are not always **recorded by name**; we rely on minutes and adopted bylaws.
 
+> **Go deeper: the municipal system, and its low turnout**
+>
+> Montreal votes by **plurality in each district**: a few votes can win a seat. Municipal turnout hovers around **30-40%** (less than provincial and federal), and it is higher in **wealthy** neighbourhoods than in poor ones. Result: those who most need services (housing, transit, parks, homelessness) weigh least at the ballot box. Yet municipal politics is the one that most touches daily life.
+>
+> - Elections Montreal, 2021 turnout; Chief Electoral Officer of Quebec (municipal elections).
+
+> **Go deeper: Porto Alegre, the gold standard of participatory budgeting**
+>
+> The cited reference is not a slogan: in **Porto Alegre** (Brazil), from **1989**, residents directly decided a share of the municipal budget - and poor neighbourhoods were the first to receive running water and sewers. The mechanism has been taken up by **thousands** of governments. The lesson fits in one sentence: when people are given budget power, they do not vote "badly" - they vote for what they **lack**.
+>
+> - Porto Alegre, *Orçamento Participativo* (1989+); World Bank, *Participatory Budgeting*.
+
+> **Further reading**
+>
+> - [NFW glossary: social housing](/glossaire#social-housing), [participatory budgeting](/glossaire#participatory-budget) and [public transit](/glossaire#public-transit).
+> - [Nebula Forge: the program for Montreal](/blog/programme-montreal-politique-socialisme-municipal), [costing the program](/blog/chiffrage-programme-financement-montreal) and [Montreal 2025, the vote](/blog/elections-municipales-montreal-2025-scrutin).
+
 ## 3. Our simulator: replay 2021
 
 We built a simulator where you enter your situation (income, owner or renter, cars, neighbourhood) and each 2021 municipal platform shows its estimated impact.

@@ -145,6 +145,23 @@ Exemples vérifiés :
 
 **Chantier** : le tableau exhaustif des votes de la 43e législature, projet par projet et avec les amendements, reste à compiler. On cite le **lien direct** du registre plutôt qu'un résumé.
 
+> **Approfondir : la distorsion sièges/voix au Québec**
+>
+> Le Québec vote à **un tour**, et la distorsion est forte. En **2022**, la CAQ a obtenu **40,98 % des voix et 90 sièges sur 125** (72 %), pendant que le PCQ, avec **12,91 % des voix**, n'en obtenait **aucun**. QS (15,43 %) avait 11 sièges, le PLQ (14,37 %) 21, le PQ (14,61 %) 3. Un parti peut donc gouverner seul avec une minorité des voix, et un autre être **effacé** malgré un appui réel. C'est pourquoi la **proportionnelle** (ou un scrutin mixte) revient dans chaque débat électoral québécois.
+>
+> - Élections Québec, résultats 2022 ; indice de disproportionalité de Gallagher.
+
+> **Approfondir : de la promesse à l'acte, comment on vérifie**
+>
+> « Bilan » n'est pas une opinion : c'est une **méthode**. On recense la promesse, on cherche l'**acte** (projet de loi, vote, décret, budget), et on note l'écart - tenue, partielle, abandonnée. Des projets comme **Polimètre** (Université Laval) font exactement cela, promesse par promesse, avec la source primaire. C'est le même principe que notre « dépouillement » : ne pas juger sur le discours, mais sur le **registre**. Un électeur qui veut vérifier n'a pas besoin de nous croire : il a besoin du **lien**.
+>
+> - Polimètre (Université Laval) ; Assemblée nationale du Québec, registre des votes.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : planification démocratique](/glossaire#democratic-planning), [budget participatif](/glossaire#participatory-budget) et [dépolitisation](/glossaire#depoliticization).
+> - [Nebula Forge : le PQ au pouvoir](/blog/pq-au-pouvoir-consequences-probables-quebec), [la bataille des non-votants](/blog/bataille-non-votants-gauche-campagne-terrain) et [le Québec 2026, climat et Premières Nations](/blog/elections-quebec-2026-climat-premieres-nations).
+
 ## À vous de vérifier - on ne vous demande pas la foi
 
 Nous vous avons dit ce que nous pensons, et pourquoi. Mais ne nous croyez pas sur parole. Nous avons construit un simulateur où **vous entrez votre situation réelle** - revenu, loyer, enfants, voiture - et où chaque parti affiche l'impact estimé sur votre budget.

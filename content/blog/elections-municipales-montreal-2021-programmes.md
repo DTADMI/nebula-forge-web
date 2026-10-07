@@ -78,6 +78,23 @@ Exemple vérifié : le **Règlement pour une métropole mixte** (« 20-20-20 »)
 
 **Limite** : au municipal, les votes ne sont pas toujours **nominatifs** ; on s'appuie sur les procès-verbaux et les règlements adoptés.
 
+> **Approfondir : le scrutin municipal, et sa faible participation**
+>
+> Montréal vote par **pluralité dans chaque district** : un gain de quelques voix suffit pour emporter un siège. La participation municipale tourne autour de **30‑40 %** (moins qu'au provincial et au fédéral), et elle est plus élevée dans les quartiers **aisés** que dans les quartiers pauvres. Résultat : celles et ceux qui ont le plus besoin des services (logement, transport, parcs, itinérance) pèsent le moins dans l'urne. La politique municipale est pourtant celle qui touche le plus la vie quotidienne.
+>
+> - Élections Montréal, taux de participation 2021 ; Directeur général des élections du Québec (scrutin municipal).
+
+> **Approfondir : Porto Alegre, l'étalon du budget participatif**
+>
+> La référence citée n'est pas un slogan : à **Porto Alegre** (Brésil), à partir de **1989**, les habitant·e·s ont décidé directement d'une part du budget municipal - et les quartiers pauvres ont été les premiers à recevoir l'eau courante et les égouts. Le mécanisme a été repris par **des milliers** de gouvernements. La leçon tient en une phrase : quand on donne le pouvoir budgétaire aux gens, ils ne votent pas « mal » - ils votent pour ce qui leur **manque**.
+>
+> - Porto Alegre, *Orçamento Participativo* (1989+) ; Banque mondiale, *Participatory Budgeting*.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : budget participatif](/glossaire#participatory-budget), [logement social](/glossaire#social-housing) et [transport en commun](/glossaire#public-transit).
+> - [Nebula Forge : le programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal), [le chiffrage du programme](/blog/chiffrage-programme-financement-montreal) et [Montréal 2025, le scrutin](/blog/elections-municipales-montreal-2025-scrutin).
+
 ## 3. Notre simulateur : rejouez 2021
 
 Nous avons construit un simulateur où vous entrez votre situation (revenu, propriétaire ou locataire, voitures, quartier) et où chaque programme municipal de 2021 affiche son impact estimé.

@@ -67,6 +67,23 @@ Verified example: the **Reglement pour une metropole mixte** ("20-20-20"), adopt
 
 **Limit**: at the municipal level, votes are not always **recorded by name** (show of hands). We therefore rely on minutes and adopted bylaws, not on a roll-call table.
 
+> **Go deeper: why city hall matters more than you think**
+>
+> Municipal politics is treated as "small" politics. It is the opposite: housing (permits, zoning, social housing), transit, parks, homelessness, policing and culture are largely decided **at city hall**. A city council can block or unlock thousands of homes, make a street walkable or not. Low turnout there is therefore all the more costly: the closest power is also the most **neglected**.
+>
+> - Charter of the City of Montreal; municipal jurisdictions (zoning, housing, transit).
+
+> **Go deeper: the municipal system, between plurality and machines**
+>
+> The municipal system (plurality by district, mayor elected separately) **over-represents** concentrated parties and **under-represents** diffuse support. Added to low turnout, it gives disproportionate weight to **organized networks** (electoral machines, notables) and to money. Hence the recurring debates on **municipal electoral reform** and campaign spending caps. Representativeness is not a luxury: it is the condition for decisions to hold.
+>
+> - Chief Electoral Officer of Quebec; reports on municipal political financing.
+
+> **Further reading**
+>
+> - [NFW glossary: social housing](/glossaire#social-housing), [participatory budgeting](/glossaire#participatory-budget) and [democratic planning](/glossaire#democratic-planning).
+> - [Nebula Forge: the program for Montreal](/blog/programme-montreal-politique-socialisme-municipal), [Montreal 2021, the programs](/blog/elections-municipales-montreal-2021-programmes) and [direct and deliberative democracy](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).
+
 ## 3. Our simulator: replay November 2, 2025
 
 We built a simulator where you enter your situation (income, owner or renter, cars, neighbourhood) and each 2025 municipal platform shows its estimated impact.

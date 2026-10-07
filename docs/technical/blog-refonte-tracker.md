@@ -95,10 +95,10 @@
 | 3 | `eco-regions-bassins-versants-divisions-territoriales` | analytique | complet | ✔ |
 | 3 | `ecole-machine-neoliberalisme-formatage-enfance` | chaleureux | complet | ✔ |
 | 3 | `economie-jeu-somme-nulle-capitalisme` | refutatif | complet | ✔ |
-| 3 | `elections-federales-2025-programmes-partis-impacts` | analytique | complet |  |
-| 3 | `elections-municipales-montreal-2021-programmes` | analytique | complet |  |
-| 3 | `elections-municipales-montreal-2025-programmes` | analytique | complet |  |
-| 3 | `elections-provinciales-2026-programmes-partis-impacts` | analytique | complet |  |
+| 3 | `elections-federales-2025-programmes-partis-impacts` | analytique | complet | ✔ |
+| 3 | `elections-municipales-montreal-2021-programmes` | analytique | complet | ✔ |
+| 3 | `elections-municipales-montreal-2025-programmes` | analytique | complet | ✔ |
+| 3 | `elections-provinciales-2026-programmes-partis-impacts` | analytique | complet | ✔ |
 | 3 | `enclosure-communs-vol-revente-legislation-neoliberalisme` | analytique | complet | ✔ |
 | 3 | `enfer-restauration-exploitation-capitalisme-travailleurs` | chaleureux | complet |  |
 | 3 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | analytique | complet |  |

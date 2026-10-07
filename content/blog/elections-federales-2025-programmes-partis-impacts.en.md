@@ -169,6 +169,23 @@ We built a simulator where you enter your real situation (income, housing, child
 
 Move the sliders: at $45,000 renting, the NDP helps you on dental and mental health; at $130,000 owning, the LPC and CPC help you on tax; at 70, the Bloc helps you on Old Age Security.
 
+> **Go deeper: the votes-to-seats distortion**
+>
+> Federally, first-past-the-post produces **"false" majorities**. In 2021, the Liberals won **32.6% of the vote and 160 seats** (a majority), while the Conservatives, with **33.7% of the vote** - more votes -, got only **119**. The NDP, with **17.8%**, had **25**; the Bloc, **7.6%**, **32**. Maurice Duverger theorized it: this system pushes toward two-partyism and **over-represents** geographically concentrated parties. A "majority" government can thus govern against the majority of votes: electoral reform is a question of **legitimacy**.
+>
+> - Elections Canada, 2021 results; Maurice Duverger, *Political Parties*, 1951; Gallagher disproportionality index.
+
+> **Go deeper: who votes, and who does not**
+>
+> Turnout is not uniform. In 2025, 18-24 year-olds voted at **55.9%**, against **77.6%** for 65-74 year-olds (Elections Canada). Young people, renters, precarious people and newcomers vote less: not from indifference, but because politics **answers them less**. A vicious circle: the less you vote, the less you are represented, the less reason you have to vote. **Proportional representation** and voting at 16 are two levers to reverse it.
+>
+> - Elections Canada, *Voter turnout by age and gender*, 2025.
+
+> **Further reading**
+>
+> - [NFW glossary: participatory budgeting](/glossaire#participatory-budget), [universal basic services](/glossaire#universal-basic-services) and [food sovereignty](/glossaire#food-sovereignty).
+> - [Nebula Forge: the battle of non-voters](/blog/bataille-non-votants-gauche-campagne-terrain), [why we vote against our interests](/blog/pourquoi-voter-contre-ses-interets) and [the PQ in power](/blog/pq-au-pouvoir-consequences-probables-quebec).
+
 ## 4. What dollars do not say
 
 A platform is not just an account balance. Alto's high-speed rail is not only measured in time saved, but in connected communities. The Bloc's health transfers are not measured in dollars on your cheque, but in wait lists. And a tax on the ultra-rich funds services everyone benefits from - even those who don't pay it.

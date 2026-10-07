@@ -122,6 +122,23 @@ Verified examples:
 
 **Work to do**: the exhaustive table of the 43rd legislature's votes, bill by bill and with amendments, remains to be compiled. We cite the registry's **direct link** rather than a summary.
 
+> **Go deeper: the votes-to-seats distortion in Quebec**
+>
+> Quebec votes in **one round**, and the distortion is strong. In **2022**, the CAQ won **40.98% of the vote and 90 of 125 seats** (72%), while the PCQ, with **12.91% of the vote**, got **none**. QS (15.43%) had 11 seats, the PLQ (14.37%) 21, the PQ (14.61%) 3. A party can therefore govern alone with a minority of votes, and another be **wiped out** despite real support. That is why **proportional representation** (or a mixed system) returns in every Quebec electoral debate.
+>
+> - Elections Quebec, 2022 results; Gallagher disproportionality index.
+
+> **Go deeper: from promise to act, how to verify**
+>
+> "Track record" is not an opinion: it is a **method**. You list the promise, look for the **act** (bill, vote, decree, budget), and note the gap - kept, partial, abandoned. Projects like **Polimètre** (Université Laval) do exactly that, promise by promise, with the primary source. It is the same principle as our "tallying": do not judge on rhetoric, but on the **record**. A voter who wants to check does not need to believe us: they need the **link**.
+>
+> - Polimètre (Université Laval); National Assembly of Quebec, voting record.
+
+> **Further reading**
+>
+> - [NFW glossary: democratic planning](/glossaire#democratic-planning), [participatory budgeting](/glossaire#participatory-budget) and [depoliticization](/glossaire#depoliticization).
+> - [Nebula Forge: the PQ in power](/blog/pq-au-pouvoir-consequences-probables-quebec), [the battle of non-voters](/blog/bataille-non-votants-gauche-campagne-terrain) and [Quebec 2026, climate and First Nations](/blog/elections-quebec-2026-climat-premieres-nations).
+
 ## Verify for yourself - we are not asking for faith
 
 We told you what we think, and why. But do not take our word for it. We built a simulator where **you enter your real situation** - income, rent, children, car - and each party shows the estimated impact on your budget.

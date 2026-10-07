@@ -189,6 +189,23 @@ Nous avons construit un simulateur où vous entrez votre situation réelle (reve
 
 Bougez les curseurs : à 45 000 $ en location, le NPD vous avantage sur le dentaire et la santé mentale ; à 130 000 $ propriétaire, le PLC et le PCC vous avantagent sur l'impôt ; à 70 ans, le Bloc vous avantage sur la Sécurité de la vieillesse.
 
+> **Approfondir : la distorsion entre les voix et les sièges**
+>
+> Au fédéral, le scrutin majoritaire uninominal à un tour produit des **majorités « fausses »**. En 2021, les libéraux ont obtenu **32,6 % des voix et 160 sièges** (une majorité), pendant que les conservateurs, avec **33,7 % des voix** - plus de votes -, n'en obtenaient que **119**. Le NPD, avec **17,8 %**, en avait **25** ; le Bloc, **7,6 %**, **32**. Maurice Duverger l'a théorisé : ce mode pousse au bipartisme et **sur-représente** les partis concentrés géographiquement. Un gouvernement « majoritaire » peut donc gouverner contre la majorité des voix : la réforme du mode de scrutin est une question de **légitimité**.
+>
+> - Élections Canada, résultats 2021 ; Maurice Duverger, *Les partis politiques*, 1951 ; indice de disproportionalité de Gallagher.
+
+> **Approfondir : qui vote, et qui ne vote pas**
+>
+> La participation n'est pas uniforme. En 2025, les 18‑24 ans ont voté à **55,9 %**, contre **77,6 %** pour les 65‑74 ans (Élections Canada). Les jeunes, les locataires, les personnes précaires et les nouveaux arrivants votent moins : non par indifférence, mais parce que la politique leur **répond moins**. Cercle vicieux : moins on vote, moins on est représenté, moins on a de raisons de voter. La **proportionnelle** et le vote à 16 ans sont deux leviers pour l'inverser.
+>
+> - Élections Canada, *Voter turnout by age and gender*, 2025.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : budget participatif](/glossaire#participatory-budget), [services universels](/glossaire#universal-basic-services) et [souveraineté alimentaire](/glossaire#food-sovereignty).
+> - [Nebula Forge : la bataille des non-votants](/blog/bataille-non-votants-gauche-campagne-terrain), [pourquoi on vote contre ses intérêts](/blog/pourquoi-voter-contre-ses-interets) et [le PQ au pouvoir](/blog/pq-au-pouvoir-consequences-probables-quebec).
+
 ## 4. Ce que les dollars ne disent pas
 
 Un programme n'est pas qu'un solde de compte. Le train à grande vitesse d'Alto ne se mesure pas seulement en temps gagné, mais en communautés reliées. Les transferts en santé du Bloc ne se mesurent pas en dollars sur votre chèque, mais en listes d'attente. Et une taxe sur les ultrariches finance des services dont tout le monde profite - même ceux qui ne la paient pas.
