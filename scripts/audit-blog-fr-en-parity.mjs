@@ -51,14 +51,25 @@ for (const f of files) {
   const a = stats(fr);
   const b = stats(en);
   const diffs = Object.keys(a).filter((k) => Math.abs(a[k] - b[k]) >= 2);
-  rows.push({ base, gap: diffs.length ? diffs.join(",") : "", fr: a, en: b });
+  // Un ecart n'est un defaut que si l'ANGLAIS a MOINS de contenu que le francais.
+  // Pour le maillage et les blocs de profondeur, l'absence totale (FR > 0, EN = 0)
+  // suffit a signaler un manque ; pour le reste, un ecart de 2+.
+  const missing = Object.keys(a).filter((k) => {
+    if ((k === "deep" || k === "more") && a[k] > 0 && b[k] === 0) return true;
+    return a[k] - b[k] >= 2;
+  });
+  rows.push({ base, gap: diffs.length ? diffs.join(",") : "", missing, fr: a, en: b });
 }
 
 const problems = rows.filter((r) => r.gap);
-console.log(`Parite FR/EN : ${rows.length} notes, ${problems.length} avec un ecart structurel.`);
-for (const r of problems) {
-  console.log(`\n- ${r.base} : ${r.gap}`);
+const missingContent = rows.filter((r) => r.missing.length > 0);
+console.log(`Parite FR/EN : ${rows.length} notes, ${problems.length} avec un ecart structurel, ${missingContent.length} avec du contenu EN manquant.`);
+for (const r of rows.filter((r) => r.missing.length > 0)) {
+  console.log(`\n- EN MANQUANT ${r.base} : ${r.missing.join(",")}`);
   console.log(`  FR ${JSON.stringify(r.fr)}`);
-  if (r.en) console.log(`  EN ${JSON.stringify(r.en)}`);
+  console.log(`  EN ${JSON.stringify(r.en)}`);
 }
-if (FAIL && problems.length > 0) process.exit(1);
+for (const r of problems.filter((r) => r.missing.length === 0)) {
+  console.log(`\n- ${r.base} : ${r.gap} (ecart sans manque EN)`);
+}
+if (FAIL && missingContent.length > 0) process.exit(1);

@@ -127,6 +127,10 @@ The next work -- the one that does not yet exist -- will have to. A fantasy that
 
 ---
 
+> **Go deeper: fanfiction, copyright and ownership of worlds**
+>
+> HPMOR exists in a legal grey zone. Rowling has always tolerated non-commercial fanfiction, which allowed Yudkowsky to publish freely. But that tolerance is revocable, and it rests on the goodwill of an author whose political positions (notably on trans people) have become notoriously hostile. The deeper question is broader: who owns an imaginary world? Its creator, or the community that kept it alive? The debate goes beyond Harry Potter - it touches the very nature of culture in the age of copyright.
+
 **Sources**:
 - J.K. Rowling, *Harry Potter* (1997-2007), Bloomsbury/Scholastic.
 - Eliezer Yudkowsky, *Harry Potter and the Methods of Rationality* (2010-2015), published on fanfiction.net and hpmor.com.

@@ -101,6 +101,13 @@ Next time, I'll contest. And I hope you will too.
 
 ---
 
+> **Go deeper: what to do if you are stopped for jaywalking?**
+>
+> In Quebec, the *Highway Safety Code* does forbid crossing outside designated crossings. The fine is around $45. But you have the right to contest. Ask for the officer's badge number. Note the time, place and circumstances. Take photos of the intersection. If signage is missing or degraded, if works make the crossing dangerous or impassable, if no vehicle was in danger, you have arguments. The court can cancel the fine. And even if it does not, contesting collectively - with friends, neighbours, community groups - is a political act. The system counts on your silence. Speak.
+>
+> - *Highway Safety Code*, RLRQ c C-24.2, ss. 443-444.
+> - Éducaloi, "Contester une contravention," educaloi.qc.ca.
+
 **Sources**:
 - Peter Norton, *Fighting Traffic: The Dawn of the Motor Age in the American City*, MIT Press, 2008.
 - *United States v. National City Lines*, 1949 (conviction for conspiracy by car lobbies).

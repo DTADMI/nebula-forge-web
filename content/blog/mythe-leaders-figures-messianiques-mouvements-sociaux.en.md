@@ -107,6 +107,14 @@ The leader myth will not fall on its own. It is too useful to those who want to 
 
 ---
 
+> **Go deeper: messianism and colonization**
+>
+> Messianic movements are not a pathology of colonized peoples: they are a rational response to a situation of total domination. When every political path is blocked, when oppression is absolute, awaiting a supernatural saviour is a form of resistance - the only one available. The Matsouanist movement in Congo, the cargo cults of Melanesia, the Ghost Dance of the Indigenous nations of North America: all share this logic. Messianism is not a primitive belief. It is what remains when everything has been taken.
+>
+> - Michael Adas, *Prophets of Rebellion: Millenarian Protest Movements against the European Colonial Order*, 1979.
+> - Peter Worsley, *The Trumpet Shall Sound: A Study of "Cargo" Cults in Melanesia*, 1957.
+> - Michael Taussig, *The Devil and Commodity Fetishism in South America*, 1980.
+
 **Sources**:
 - Thomas Carlyle, *On Heroes, Hero-Worship, and the Heroic in History*, 1840.
 - Leo Tolstoy, *War and Peace*, 1869 (notably the chapter on the Battle of Borodino).
