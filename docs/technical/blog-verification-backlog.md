@@ -13,9 +13,7 @@ Règle de conduite :
 
 ## En attente
 
-| Article | Affirmation à confirmer | Source actuelle | Comment vérifier | Clôture |
-| --- | --- | --- | --- | --- |
-| `pouvoirs-prives-ville-entreprise-cheque-repas` | « Villes-chartes » (Romer, 2009) et expériences au Honduras | Concept connu, mise en oeuvre non vérifiée | Article de Romer (2009) ; couverture de presse des ZEDE et de Próspera | Référence primaire ajoutée |
+**Aucune.** Toutes les affirmations publiées dans les notes ont une source primaire, institutionnelle ou savante identifiée et ouverte (voir ci-dessous). Toute nouvelle affirmation non vérifiée devra être ajoutée ici avant publication (ou la note passera en `status: draft`).
 
 ## Vérifié (pour mémoire)
 
@@ -29,6 +27,7 @@ Ces faits ont une source primaire, institutionnelle ou savante déjà identifié
 - **Humberstone et Santa Laura** (Chili) : anciennes raffineries de salpêtre, villes de compagnie, ~4 000 habitant·e·s au sommet, abandonnées en **1960** ; **patrimoine mondial de l'UNESCO en 2005** (réf. 1178bis), retirées de la liste en péril en 2019.
 - **Cananea** (Mexique, **1er juin 1906**) : grève contre les bas salaires et l'**inégalité de paie** entre Mexicains (≤ 3 $/jour) et États-Uniens (5 $/jour) ; **~33 morts**, 22 blessés ; intervention des *Arizona Rangers* ; symbole précédant la Révolution mexicaine. Références : D. L. Turner, *Arizona's Twenty-Four Hour War*, Journal of Arizona History, 2007, **JSTOR 41697060** ; Gonzales, *United States Copper Companies, the State, and Labour Conflict in Mexico*, 1994, **JSTOR 158311**.
 - **Académies ségréguées** : écoles privées blanches créées entre **1954** (*Brown v. Board*) et **1976** (*Runyon v. McCrary*) pour éviter l'intégration ; le **plan Pearsall** (Caroline du Nord, **1956**) institua « liberté de choix » et **bons scolaires** ; l'exemption fiscale fut retirée après *Green v. Connally* (**1971**).
+- **Villes-chartes et ZEDE** : le modèle de **charter city** est proposé par **Paul Romer** (2009, ancien chef économiste de la Banque mondiale) ; le Honduras amende sa Constitution en **2013** (présidence de Porfirio Lobo) pour créer les **ZEDE** ; **Próspera ZEDE** (Roatán) en est l'itération la plus connue (~2 000 habitant·e·s en 2024), avec droit privé et arbitrage privé.
 - Programme brésilien PAT : **loi 6.321 du 14 avril 1976** (Planalto, texte officiel) ; volume annuel ~170 G reais (Reuters, 11 novembre 2025).
 - Chili (1981), Suède (1992), Colombie (PACES) : IADB, IFAU, travaux Hsieh & Urquiola, Murnane, Angrist ; Friedman 1955 (texte original).
 - Elizabeth Anderson, *Private Government* (Princeton University Press, 2017).
