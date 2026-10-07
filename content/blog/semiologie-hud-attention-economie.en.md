@@ -60,6 +60,40 @@ The reference paper "From Attention Economy to Cognitive Lock-ins" (Big Data & S
 ---
 
 
+## Why QuestHunt has HUD semiology rules
+
+Our HUD is not designed to maximize time spent. It is designed to **minimize the cognitive effort required to play.**
+
+| Rule | Effect | Capitalist anti-pattern avoided |
+| --- | --- | --- |
+| Stable position | No relearning | Random placement of options to force exploration |
+| Icon-first + tooltip | Fast recognition, optional exploration | Permanent text that eats visual space |
+| Progressive disclosure | No overload, focus on the task | Show everything to maximize "engagement" |
+| No duplication | Trust in the interface | Deliberate redundancy to create confusion |
+| State visible without reading | Instant feedback | Hide state to force the user to search |
+| Mobile-first 320px | Accessible on every device | Optimize for desktop = exclude mobile users (the world's majority) |
+| Touch targets 36x36px | No mis-taps, no frustration | Small buttons = errors = forced engagement (fixing your error) |
+
+---
+
+## Societal consequences of extractive semiology
+
+When interfaces are designed to extract rather than to inform:
+
+### 1. Chronic decision fatigue
+
+Every forced decision ("Accept cookies?", "Enable notifications?", "Rate the app?") costs cognitive energy. After 50 imposed micro-decisions in a day, the capacity to make real, important decisions is exhausted.
+
+### 2. Induced functional illiteracy
+
+When every interface lies (a button that says "No thanks" but actually says "Yes but later"), users develop a generalized distrust of text. They stop reading - they click at random. This acquired inability to read interfaces generalizes to reading itself.
+
+### 3. Structural inaccessibility
+
+The absence of `aria-label`, visible focus, sufficient contrast, semantic structure - this is not negligence. It is the direct result of a design process that optimizes for the "average" user (young, sighted, with a recent smartphone) and deliberately ignores the others.
+
+---
+
 ## Simulator Connections
 
 | Module | Link to Semiology |

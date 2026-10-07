@@ -251,7 +251,18 @@ The left's answer isn't "believe blindly in science." Science has been instrumen
 
 ### Pillar 1: Expanded Primary Care Teams - Adapted Cuban Model
 
-What we build: a Neighborhood Care Unit (NCU) per 5,000-7,000 residents (400 NCUs for Montreal). Composition: 1 Family Physician, 2 Nurse Practitioners, 2 Clinical Nurses, 1 Clinical Pharmacist, 1 Social Worker, 1 Nutritionist, 0.5 Physiotherapist, 1 Admin Assistant.
+What we build: a Neighborhood Care Unit (NCU) per 5,000-7,000 residents (400 NCUs for Montreal).
+
+| Professional | Number per NCU | Role |
+| --- | --- | --- |
+| Family physician | 1 | Complex cases, coordination, supervision |
+| Nurse practitioner (NP) | 2 | Diagnosis, prescription, follow-up for most chronic patients |
+| Clinical nurse | 2 | Routine care, education, vaccination, follow-up |
+| Clinical pharmacist | 1 | Medication management, prescribing for minor ailments, reconciliation |
+| Social worker | 1 | Housing, food security, referrals |
+| Nutritionist | 1 | Dietary counselling, diabetes/obesity prevention |
+| Physiotherapist | 0.5 (shared) | Rehabilitation, fall prevention |
+| Admin assistant | 1 | Reception, appointments (ten times cheaper than a doctor for scheduling) |
 
 Why it works: 70-80 percent of a family doctor visits could be handled by an NP or pharmacist (CMA, 2023). One doctor plus 2 NPs plus 1 pharmacist equals three times as many patients seen.
 
@@ -269,7 +280,12 @@ Create Quebec CRNA program - 2 years post-BSN. Autonomous practice for standard-
 
 ### Pillar 5: De-Cap Underused Professions
 
-Prosthetists-orthotists: autonomous, hired in CLSCs. Optometrists: retinal screening integrated into diabetes care. Midwives: more seats, equal pay. Respiratory therapists: autonomous ventilation adjustment.
+| Profession | Action | Impact |
+| --- | --- | --- |
+| **Prosthetists-orthotists** | Recognized as autonomous professionals (collective prescription); hired in CLSCs | Post-stroke rehabilitation, fall prevention, aging at home |
+| **Optometrists** | Retinal screening integrated into diabetes follow-up; right to refer directly without a doctor | 37 percent of diabetics without an annual eye exam = preventable blindness |
+| **Midwives** | More program seats; pay equal to obstetricians for low-risk births | C-section rate in Quebec: about 25 percent (vs 10-15 percent in Nordic countries). Each avoided C-section = $5,000 saved AND fewer complications |
+| **Respiratory therapists** | Autonomous acts for ventilator adjustment, weaning, asthma/COPD follow-up | Frees intensivists for critical cases |
 
 ### Pillar 6: Governance and Training
 
@@ -291,6 +307,7 @@ Shared Care Plan for each chronic patient. Case manager coordinates. Patient see
 | Employment | Job Guarantee | Staffs NCUs, mobile clinics, community prevention |
 | Land | Nationalization | NCUs on ground floors of public social housing |
 | Democracy | Depoliticization | Reduces lobbying by professional colleges |
+| Health | *(future module)* | Models the impact of de-capping (NCU, CRNA, prescribing pharmacist, midwife) |
 
 The future Health Simulator will integrate a Task Distribution sub-module.
 
