@@ -145,7 +145,7 @@ Finally, the **individual data**. The **2025 Canadian Election Study** (14,075 p
 
 Public profiles, cautiously: **Mark Carney** (Liberal) is a former governor of the Bank of Canada and the Bank of England, with a **Goldman Sachs** past; **Pierre Poilievre** (Conservative) is a career politician; **Jagmeet Singh** (NDP) is a lawyer; **Yves-François Blanchet** (Bloc) is a former Quebec minister; **Elizabeth May** (Green) is an environmentalist. A profile does not determine a policy, but it informs priorities: finance for one, the party for another.
 
-**From promises to acts**: the **vote-by-vote and amendment-by-amendment** review of Parliament remains to be done; we document it as work to do, not as established fact.
+**From promises to acts**: the **division results** of the 45th Parliament are now compiled from the official source (see below); **amendment** detail and earlier parliaments remain documented work, not established fact.
 
 ## Tallying votes and amendments
 
@@ -159,7 +159,7 @@ Verified examples:
 | **C-31** (dental care) | 2023 | adopted |
 | Capital gains (inclusion rate) | 2024 | adopted |
 
-**Work to do**: the exhaustive table of the 45th Parliament remains to be compiled, amendment by amendment.
+**Done**: the exhaustive table of the **174 divisions of the 45th Parliament** (date, subject, result, yeas/nays/paired, bill) is generated from the House of Commons' **official XML feed**, with the **per-caucus breakdown** of each division (`scripts/political-data/parse-ourcommons-votes.mjs` and `division-by-party.mjs`; results: `docs/technical/political-data-federal-votes-45.md`). **Remaining**: earlier parliaments (44th, where C-64 sits), which the XML feed does not cover; and **amendment** detail.
 
 ## 3. Our simulator: your move
 

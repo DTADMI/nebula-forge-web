@@ -165,7 +165,7 @@ Enfin les **données individuelles**. L'**Étude électorale canadienne 2025** (
 
 Profils publics, avec prudence : **Mark Carney** (PLC) est un ancien gouverneur de la Banque du Canada et de la Banque d'Angleterre, passé par **Goldman Sachs** ; **Pierre Poilievre** (PCC) est un politique de carrière ; **Jagmeet Singh** (NPD) est avocat ; **Yves-François Blanchet** (Bloc) est un ancien ministre québécois ; **Elizabeth May** (Vert) est environnementaliste. Un profil ne détermine pas une politique, mais il informe les priorités : la finance pour l'un, le parti pour l'autre.
 
-**Des promesses aux actes** : le dépouillement **vote par vote et amendement par amendement** du Parlement reste à faire ; nous le documentons comme chantier, pas comme fait établi.
+**Des promesses aux actes** : les **résultats des divisions** de la 45e législature sont désormais compilés depuis la source officielle (voir ci-dessous) ; le détail des **amendements** et les législatures antérieures restent un chantier documenté comme tel, pas comme fait établi.
 
 ## Dépouillement : votes et amendements
 
@@ -179,7 +179,7 @@ Exemples vérifiés :
 | **C-31** (soins dentaires) | 2023 | adopté |
 | Gain en capital (taux d'inclusion) | 2024 | adopté |
 
-**Chantier** : le tableau exhaustif de la 45e législature reste à compiler, amendement par amendement.
+**Fait** : le tableau exhaustif des **174 divisions de la 45e législature** (date, sujet, résultat, pour/contre/appariés, projet de loi) est généré depuis le **flux XML officiel** de la Chambre des communes, avec le **décompte par caucus** de chaque division (`scripts/political-data/parse-ourcommons-votes.mjs` et `division-by-party.mjs` ; résultats : `docs/technical/political-data-federal-votes-45.md`). **Reste** : les législatures antérieures (44e, où se trouve C-64), que le flux XML ne couvre pas ; et le détail des **amendements**.
 
 ## 3. Notre simulateur : à vous de jouer
 
