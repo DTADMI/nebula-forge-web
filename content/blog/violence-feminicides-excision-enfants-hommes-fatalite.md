@@ -82,6 +82,23 @@ Comprendre ces intersections, c'est comprendre qu'on ne peut pas lutter contre l
 
 **La réalité** : la violence a des **contextes**, pas un sexe. Les femmes sont tuées dans l'intime, les hommes dans la rue ; les deux sont victimes, différemment. Le mythe du « mâle prédateur » cache que les hommes sont aussi des victimes - et il enferme tout le monde dans des rôles.
 
+> **Approfondir : le féminicide, un continuum**
+>
+> Le mot **féminicide** a été forgé par Diana Russell (1976) pour nommer le meurtre de femmes **en raison de leur genre**. Il s'inscrit dans un **continuum** : contrôle, menaces, isolement, violences physiques, puis le meurtre. La recherche sur le **contrôle coercitif** montre que le danger maximal n'arrive pas « sans prévenir » : il est préparé par une domination quotidienne. Deux facteurs aggravent le risque : la **possession d'armes à feu** et la **grossesse**. Nommer ce continuum, c'est refuser de traiter ces morts comme des drames isolés.
+>
+> - Diana Russell, *The Politics of Rape*, 1975 / féminicide (1976) ; Evan Stark, *Coercive Control*, 2007 ; campagnes sur les armes et les féminicides.
+
+> **Approfondir : l'excision, un enjeu universel mal situé**
+>
+> Les **mutilations génitales féminines** concernent plus de **230 millions** de femmes et filles vivantes (OMS, 2024). Il faut le dire sans détour : ce sont des violences, pas une « tradition à respecter ». Mais le cadrage dominant les présente comme un problème **africain**, ce qui est doublement faux : la pratique existe aussi au Moyen-Orient et en Asie, et l'Occident a ses propres **violences esthétiques** (chirurgies génitales, normes). La méthode qui fonctionne est **communautaire** : abandon collectif, éducation, parole des femmes concernées - pas la leçon morale venue d'ailleurs. L'universel se **construit**, il ne s'impose pas.
+>
+> - Organisation mondiale de la santé, *Mutilations génitales féminines*, fiche 2024 ; UNICEF, programmes d'abandon communautaire.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : justice réparatrice](/glossaire#restorative-justice), [services universels](/glossaire#universal-basic-services) et [personne n'est illégal](/glossaire#nobody-is-illegal).
+> - [Nebula Forge : la performance masculine](/blog/performance-masculine-virilite-violence-narratif-sexualite), [le genre et le patriarcat](/blog/genre-division-propagande-patriarcat-feminisme-solidarite) et [les kinks et le consentement](/blog/kinks-consentement-justice-sexualites-libres).
+
 ## Les solutions : la violence n'est pas une fatalité
 
 Et voici la bonne nouvelle, la vraie : **on sait comment réduire la violence.** Les preuves existent :

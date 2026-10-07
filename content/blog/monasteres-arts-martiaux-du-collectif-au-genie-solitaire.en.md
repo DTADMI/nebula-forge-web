@@ -92,6 +92,11 @@ Fiction kept the **vocabulary** of this morality (honour, the code, the dignity 
 
 **The reality**: modern wuxia is a **twentieth-century creation**, marked by the May Fourth Movement of 1919 and by a break with Confucian values. The lone hero is a **modern figure**, not an inherited one.
 
+> **Further reading**
+>
+> - [NFW glossary: commons](/glossaire#commons), [workplace democracy](/glossaire#workplace-democracy) and [worker cooperative](/glossaire#worker-cooperative).
+> - [Nebula Forge: alienation and meaning](/blog/alienation-travail-sens-marx), [before capitalism](/blog/avant-capitalisme-archeologie-du-possible-economie-morale) and [mutual aid](/blog/entraide-defaillance-systemique-benevoles-etat).
+
 ## What we can draw from it
 
 The history of martial-arts monasteries is not nostalgic pretext. It is a **lesson on what holds a community together**: a shared economy, a common framework, a morality that limits internal violence, a use for those around it.

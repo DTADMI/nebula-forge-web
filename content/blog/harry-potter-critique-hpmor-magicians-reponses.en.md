@@ -104,6 +104,11 @@ What is still missing is a work that combines all three: the rational coherence 
 
 That work does not yet exist. But the materials are there.
 
+> **Further reading**
+>
+> - [NFW glossary: media literacy](/glossaire#media-literacy), [commons](/glossaire#commons) and [media concentration](/glossaire#media-concentration).
+> - [Nebula Forge: art and imagination in struggle](/blog/art-culture-imagination-lutte), [transgressive art and its recuperation](/blog/art-transgressif-recuperation-extreme-droite) and [moral panics](/blog/paniques-morales-puritanisme-censure-sexualite).
+
 ## 7. The question no one asks
 
 What if the real problem with Harry Potter is not technical but ideological?

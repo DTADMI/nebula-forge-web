@@ -12,9 +12,9 @@
 
 | Statut | Nb | Lot |
 | --- | --- | --- |
-| à travailler | 7 | 1 |
+| à travailler | 6 | 1 |
 | partiel | 33 | 2 |
-| complet | 60 | 3 |
+| complet | 61 | 3 |
 | exempt (sujet grave) | 9 | - |
 
 ## Notes
@@ -29,14 +29,13 @@
 | - | `lexique-concepts-mots-lutte` | solennel | exempt (grave) | ✔ |
 | - | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | solennel | exempt (grave) | ✔ |
 | - | `sante-mentale-sens-capitalisme` | solennel | exempt (grave) | ✔ |
-| - | `violence-feminicides-excision-enfants-hommes-fatalite` | solennel | exempt (grave) |  |
+| - | `violence-feminicides-excision-enfants-hommes-fatalite` | solennel | exempt (grave) | ✔ |
 | 1 | `chiffrage-programme-financement-montreal` | satirique | a travailler | ✔ |
 | 1 | `dictature-automobile-routes-transports-lobbys` | analytique | a travailler | ✔ |
 | 1 | `elections-municipales-montreal-2025-scrutin` | analytique | a travailler | ✔ |
 | 1 | `finance-dette-monnaie-systeme-financier` | analytique | a travailler | ✔ |
 | 1 | `handicap-validisme-capitalisme` | chaleureux | a travailler | ✔ |
 | 1 | `justice-reparatrice-prisons-alternatives-couts-prevention` | analytique | a travailler | ✔ |
-| 1 | `trickle-down-ruissellement-echec` | analytique | a travailler | ✔ |
 | 2 | `adultisme-enfantisme-oppression-enfants-droits` | analytique | partiel | ✔ |
 | 2 | `aimer-les-mechants-cynisme-redemption` | refutatif | partiel | ✔ |
 | 2 | `avant-capitalisme-archeologie-du-possible-economie-morale` | narratif | partiel | ✔ |
@@ -52,7 +51,6 @@
 | 2 | `kinks-consentement-justice-sexualites-libres` | analytique | partiel | ✔ |
 | 2 | `langue-nationale-glottophobie-accents-quebec` | analytique | partiel | ✔ |
 | 2 | `minorite-bruyante-en-ligne-ia` | analytique | partiel | ✔ |
-| 2 | `monasteres-arts-martiaux-du-collectif-au-genie-solitaire` | analytique | partiel | ✔ |
 | 2 | `mythe-leaders-figures-messianiques-mouvements-sociaux` | refutatif | partiel | ✔ |
 | 2 | `mythe-monde-va-mieux-progres-pinker-omelas` | refutatif | partiel | ✔ |
 | 2 | `mythes-esthetiques-souffrance-art-beaute` | refutatif | partiel | ✔ |
@@ -67,6 +65,7 @@
 | 2 | `race-non-existence-biologique-construction-sociale` | analytique | partiel | ✔ |
 | 2 | `rehabiliter-ne-pas-savoir` | analytique | partiel | ✔ |
 | 2 | `simulateur-v4-redistribution-quebec-canada` | analytique | partiel | ✔ |
+| 2 | `trickle-down-ruissellement-echec` | analytique | partiel | ✔ |
 | 2 | `tunnel-accumulation-force-exploitation-legale` | satirique | partiel | ✔ |
 | 2 | `welcome-to-nebula-forge` | analytique | partiel | ✔ |
 | 2 | `zonage-pietonnisation-ville-marchable` | analytique | partiel | ✔ |
@@ -108,6 +107,7 @@
 | 3 | `grand-age-marchandisation-soin-aines-neoliberalisme` | chaleureux | complet | ✔ |
 | 3 | `harry-potter-critique-hpmor-magicians-reponses` | analytique | complet | ✔ |
 | 3 | `logement-insalubre-passoires-thermiques-precarite` | chaleureux | complet | ✔ |
+| 3 | `monasteres-arts-martiaux-du-collectif-au-genie-solitaire` | analytique | complet | ✔ |
 | 3 | `mythe-nature-humaine-egoisme-cooperation-altruisme` | refutatif | complet | ✔ |
 | 3 | `mythe-raretescarcity-penurie-artificielle-capitalisme` | satirique | complet | ✔ |
 | 3 | `mythes-logement-abordable-montreal` | refutatif | complet | ✔ |

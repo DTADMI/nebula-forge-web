@@ -62,6 +62,11 @@ The cost is everywhere: uninformed judgments, identity hatreds, inability to cor
 
 **The reality**: error is the **price of learning**. What disqualifies is refusing to correct it.
 
+> **Further reading**
+>
+> - [NFW glossary: media literacy](/glossaire#media-literacy), [depoliticization](/glossaire#depoliticization) and [data commons](/glossaire#data-commons).
+> - [Nebula Forge: essentialist thinking](/blog/pensee-essentialisante-xenophobie-ia), [cynicism and dialogue](/blog/cynisme-intelligence-pose-dialogue) and [the lexicon of struggle](/blog/lexique-concepts-mots-lutte).
+
 ## How to cultivate "I don't know yet"
 
 1. **Normalize the sentence.** Say "I don't know yet, I will check" - and do it.

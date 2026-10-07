@@ -74,6 +74,11 @@ In other words: **the loud minority becomes the raw material of our reasoning to
 
 **The reality**: the right to express an opinion is no guarantee that it is informed. One can **not know yet** - and that is more honest than judging without reading.
 
+> **Further reading**
+>
+> - [NFW glossary: media literacy](/glossaire#media-literacy), [misinformation](/glossaire#misinformation) and [ethical AI](/glossaire#ethical-ai).
+> - [Nebula Forge: essentialist thinking](/blog/pensee-essentialisante-xenophobie-ia), [the manufacture of consent](/blog/fabrication-consentement-propagande-medias) and [the attention economy](/blog/semiologie-hud-attention-economie).
+
 ## What to do, concretely
 
 1. **Read the method, not the volume.** Ask: what source, what data, what interest? A viral thread is not proof.

@@ -65,6 +65,11 @@ The pattern repeats: trickle-down promises growth, it delivers deficits and ineq
 
 **The reality**: the curve exists in theory, but it does not say **where** the peak is. At the rates observed in rich countries, we were not on the wrong side: cutting taxes **reduced** revenue, not raised growth.
 
+> **Further reading**
+>
+> - [NFW glossary: wealth tax](/glossaire#wealth-tax), [wealth concentration](/glossaire#wealth-concentration) and [inequality (Gini)](/glossaire#gini).
+> - [Nebula Forge: the pie and grabbing](/blog/tarte-allegorie-accaparement-redistribution), [GDP, a bad indicator](/blog/pib-absurdite-indicateur-croissance-bien-etre) and [the redistribution simulator](/blog/simulateur-redistribution-quebec-canada-2026).
+
 ## What actually works
 
 1. **Support demand from below.** Transferring to modest households (housing, health, daycare, income) relaunches real consumption and growth.

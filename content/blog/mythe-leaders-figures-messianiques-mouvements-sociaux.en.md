@@ -76,6 +76,11 @@ This idea is false on three levels.
 
 **Third, it disempowers.** If only exceptional beings can change the world, then ordinary people need not try. The leader myth is a machine for producing passivity: it tells us "wait for the savior" instead of "organize yourselves." This is exactly its political function.
 
+> **Further reading**
+>
+> - [NFW glossary: democratic planning](/glossaire#democratic-planning), [depoliticization](/glossaire#depoliticization) and [participatory budgeting](/glossaire#participatory-budget).
+> - [Nebula Forge: campaigning](/blog/faire-campagne-pas-exister-gauche-convaincre-agenda), [the battle of non-voters](/blog/bataille-non-votants-gauche-campagne-terrain) and [why we vote against our interests](/blog/pourquoi-voter-contre-ses-interets).
+
 ## 5. The way out: politicize everyone, not celebrate a few
 
 The conclusion is not that movements should have no visible figures. Visibility is a tactical resource: a spokesperson can attract media attention, embody a message, serve as a rallying point. The problem is not visibility -- it is the concentration of power.

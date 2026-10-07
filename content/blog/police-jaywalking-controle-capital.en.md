@@ -77,6 +77,11 @@ The ticketing machine works because most people pay without arguing. Contesting 
 
 It is a form of regressive taxation. $45 doesn't weigh the same on everyone. For some, it's an annoyance. For others, it's a missed meal, a bill that won't be paid. And since poor neighborhoods are more surveilled than rich ones, it is the most precarious who pay the most.
 
+> **Further reading**
+>
+> - [NFW glossary: alternatives to policing](/glossaire#alternatives-to-police), [public transit](/glossaire#public-transit) and [participatory budgeting](/glossaire#participatory-budget).
+> - [Nebula Forge: the automobile dictatorship](/blog/dictature-automobile-routes-transports-lobbys), [the walkable city](/blog/zonage-pietonnisation-ville-marchable) and [urban design](/blog/ville-vivable-design-urbain-capitalisme).
+
 ## 5. The street must return to the people
 
 The conclusion of this piece is not "we must reform the police." The police are not reformable, because their function is not a defect that could be corrected: it is their reason for being. Protecting private property in a society founded on the concentration of property is protecting the rich against the poor. You don't reform that. You abolish it.

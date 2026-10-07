@@ -77,6 +77,11 @@ Cette idée est fausse à trois niveaux.
 
 **Enfin, elle déresponsabilise.** Si seuls des êtres d'exception peuvent changer le monde, alors les gens ordinaires n'ont pas à essayer. Le mythe du leader est une machine à produire de la passivité : il nous dit « attendez le sauveur » au lieu de « organisez-vous ». C'est exactement sa fonction politique.
 
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : planification démocratique](/glossaire#democratic-planning), [dépolitisation](/glossaire#depoliticization) et [budget participatif](/glossaire#participatory-budget).
+> - [Nebula Forge : faire campagne](/blog/faire-campagne-pas-exister-gauche-convaincre-agenda), [la bataille des non-votants](/blog/bataille-non-votants-gauche-campagne-terrain) et [pourquoi on vote contre ses intérêts](/blog/pourquoi-voter-contre-ses-interets).
+
 ## 5. La sortie : politiser tout le monde, pas célébrer quelques-un·e·s
 
 La conclusion n'est pas qu'il ne faut pas de figures visibles dans les mouvements. La visibilité est une ressource tactique : un·e porte-parole peut attirer l'attention médiatique, incarner un message, servir de point de ralliement. Le problème n'est pas la visibilité - c'est la concentration du pouvoir.

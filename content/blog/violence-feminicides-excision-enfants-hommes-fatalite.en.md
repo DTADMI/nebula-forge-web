@@ -61,6 +61,23 @@ Understanding these intersections is understanding that one cannot fight violenc
 
 **The reality**: violence has **contexts**, not a sex. Women are killed in the intimate, men in the street; both are victims, differently. The "male predator" myth hides that men are also victims - and it locks everyone into roles.
 
+> **Go deeper: femicide, a continuum**
+>
+> The word **femicide** was coined by Diana Russell (1976) to name the killing of women **because of their gender**. It belongs to a **continuum**: control, threats, isolation, physical violence, then murder. Research on **coercive control** shows that maximum danger does not arrive "without warning": it is prepared by everyday domination. Two factors worsen the risk: **firearm ownership** and **pregnancy**. Naming that continuum means refusing to treat these deaths as isolated dramas.
+>
+> - Diana Russell, *The Politics of Rape*, 1975 / femicide (1976); Evan Stark, *Coercive Control*, 2007; campaigns on firearms and femicide.
+
+> **Go deeper: FGM, a universal issue badly framed**
+>
+> **Female genital mutilation** affects more than **230 million** women and girls alive (WHO, 2024). It must be said plainly: this is violence, not a "tradition to respect." But the dominant framing presents it as an **African** problem, which is doubly false: the practice also exists in the Middle East and Asia, and the West has its own **aesthetic violence** (genital surgery, norms). The method that works is **community-led**: collective abandonment, education, the voices of the women concerned - not a moral lesson from elsewhere. The universal is **built**, not imposed.
+>
+> - World Health Organization, *Female genital mutilation*, 2024 fact sheet; UNICEF, community-led abandonment programs.
+
+> **Further reading**
+>
+> - [NFW glossary: restorative justice](/glossaire#restorative-justice), [universal basic services](/glossaire#universal-basic-services) and [nobody is illegal](/glossaire#nobody-is-illegal).
+> - [Nebula Forge: masculine performance](/blog/performance-masculine-virilite-violence-narratif-sexualite), [gender and patriarchy](/blog/genre-division-propagande-patriarcat-feminisme-solidarite) and [kinks and consent](/blog/kinks-consentement-justice-sexualites-libres).
+
 ## The solutions: violence is not a fatality
 
 And here is the good news, the real one: **we know how to reduce violence.** The evidence exists:

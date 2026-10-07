@@ -95,6 +95,11 @@ Autrement dit : **la minorité bruyante devient la matière première de nos out
 
 **La réalité** : le droit d'exprimer une opinion n'est pas une garantie qu'elle soit informée. On peut **ne pas encore savoir** - et c'est plus honnête que juger sans avoir lu.
 
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : littératie médiatique](/glossaire#media-literacy), [désinformation](/glossaire#misinformation) et [IA éthique](/glossaire#ethical-ai).
+> - [Nebula Forge : la pensée essentialisante](/blog/pensee-essentialisante-xenophobie-ia), [la fabrication du consentement](/blog/fabrication-consentement-propagande-medias) et [l'économie de l'attention](/blog/semiologie-hud-attention-economie).
+
 ## Que faire, concrètement
 
 1. **Lire la méthode, pas le volume.** Demander : quelle source, quelle donnée, quel intérêt ? Un fil viral n'est pas une preuve.

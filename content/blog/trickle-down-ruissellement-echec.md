@@ -82,6 +82,11 @@ Le tableau se répète : le ruissellement promet la croissance, il livre des dé
 
 **La réalité** : la courbe existe en théorie, mais elle ne dit **où** se situe le sommet. Aux taux observés dans les pays riches, on n'était pas du mauvais côté : baisser les impôts a **réduit** les recettes, pas augmenté la croissance.
 
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : impôt sur la fortune](/glossaire#wealth-tax), [concentration de la richesse](/glossaire#wealth-concentration) et [inégalités (Gini)](/glossaire#gini).
+> - [Nebula Forge : la tarte et l'accaparement](/blog/tarte-allegorie-accaparement-redistribution), [le PIB, mauvais indicateur](/blog/pib-absurdite-indicateur-croissance-bien-etre) et [le simulateur de redistribution](/blog/simulateur-redistribution-quebec-canada-2026).
+
 ## Ce qui marche vraiment
 
 1. **Soutenir la demande d'en bas.** Transférer vers les ménages modestes (logement, santé, garderies, revenu) relance la consommation réelle et la croissance.

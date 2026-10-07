@@ -82,6 +82,11 @@ Le coût est partout : jugements non informés, haines d'identité, incapacité 
 
 **La réalité** : l'erreur est le **prix de l'apprentissage**. Ce qui disqualifie, c'est de refuser de la corriger.
 
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : littératie médiatique](/glossaire#media-literacy), [dépolitisation](/glossaire#depoliticization) et [communs de données](/glossaire#data-commons).
+> - [Nebula Forge : la pensée essentialisante](/blog/pensee-essentialisante-xenophobie-ia), [le cynisme et le dialogue](/blog/cynisme-intelligence-pose-dialogue) et [le lexique des mots de lutte](/blog/lexique-concepts-mots-lutte).
+
 ## Comment cultiver le « je ne sais pas encore »
 
 1. **Normaliser la phrase.** Dire « je ne sais pas encore, je vais vérifier » - et le faire.

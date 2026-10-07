@@ -105,6 +105,11 @@ Ce qui manque encore, c'est une œuvre qui combine les trois : la cohérence rat
 
 Cette œuvre n'existe pas encore. Mais les matériaux sont là.
 
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : littératie médiatique](/glossaire#media-literacy), [communs](/glossaire#commons) et [concentration des médias](/glossaire#media-concentration).
+> - [Nebula Forge : l'art et l'imagination en lutte](/blog/art-culture-imagination-lutte), [l'art transgressif et sa récupération](/blog/art-transgressif-recuperation-extreme-droite) et [les paniques morales](/blog/paniques-morales-puritanisme-censure-sexualite).
+
 ## 7. La question que personne ne pose
 
 Et si le vrai problème de Harry Potter n'était pas technique mais idéologique ?

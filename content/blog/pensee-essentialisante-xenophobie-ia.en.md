@@ -66,6 +66,11 @@ A necessary nuance: this does not mean AI is harmless or should not be regulated
 
 **The reality**: Tajfel showed that categorization alone suffices, even arbitrary; and competition (Sherif) does the rest. It is **institutions and interests** that draw camps, not the biology of differences.
 
+> **Further reading**
+>
+> - [NFW glossary: ethical AI](/glossaire#ethical-ai), [data commons](/glossaire#data-commons) and [media literacy](/glossaire#media-literacy).
+> - [Nebula Forge: race does not exist](/blog/race-non-existence-biologique-construction-sociale), [the online loud minority](/blog/minorite-bruyante-en-ligne-ia) and [distillation and imperialism](/blog/distillation-ia-hypocrisie-capitaliste-imperialiste).
+
 ## How to resist
 
 1. **Individuate.** Resist "they." Seek the person, the story, the contradiction.

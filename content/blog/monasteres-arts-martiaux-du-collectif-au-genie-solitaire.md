@@ -112,6 +112,11 @@ La fiction a gardé le **vocabulaire** de cette morale (le honneur, le code, la 
 
 **La réalité** : le wuxia moderne est une **création du vingtième siècle**, marquée par le Mouvement du 4 mai 1919 et par une rupture avec les valeurs confucéennes. Le héros solitaire est une figure **moderne**, pas héritée.
 
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : communs](/glossaire#commons), [démocratie au travail](/glossaire#workplace-democracy) et [coopérative de travail](/glossaire#worker-cooperative).
+> - [Nebula Forge : l'aliénation et le sens](/blog/alienation-travail-sens-marx), [avant le capitalisme](/blog/avant-capitalisme-archeologie-du-possible-economie-morale) et [l'entraide](/blog/entraide-defaillance-systemique-benevoles-etat).
+
 ## Ce qu'on peut en tirer
 
 L'histoire des monastères d'arts martiaux n'est pas un prétexte nostalgique. C'est une **leçon sur ce qui fait tenir une communauté** : une économie partagée, un cadre commun, une morale qui limite la violence interne, une utilité pour l'entour.
