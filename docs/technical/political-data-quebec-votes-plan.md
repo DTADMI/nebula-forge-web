@@ -1,0 +1,73 @@
+# Plan d'acquisition - votes provinciaux (Québec) et municipaux (Montréal)
+
+**Propriétaire** : Nebula Forge Web · **Dernière mise à jour** : 2026-10-06
+
+Ce document suit l'item RAF « tableaux de vote exhaustifs » pour les niveaux
+**provincial** et **municipal**. Le **fédéral est fait** (flux XML sans clé) ;
+voir `docs/technical/political-data-federal-votes-45.md`.
+
+## 1. Assemblée nationale du Québec - registre des votes
+
+- **URL du registre** : `https://www.assnat.qc.ca/fr/travaux-parlementaires/registre-des-votes/index.html`
+- **Structure** : page **ASP.NET WebForms** (`__VIEWSTATE`, `__EVENTVALIDATION`). La liste des votes **n'est pas dans le HTML initial** : elle est chargée par **postback** quand on choisit une session ou une législature.
+- **Sélecteur observé** : `ddlChoixSessionLegislature`, avec des identifiants de session :
+
+| Valeur | Session |
+| --- | --- |
+| `1621` | 43e législature, 3e session (5 mai 2026 - 27 août 2026) |
+| `1617` | 43e législature, 2e session (30 septembre 2025 - 8 avril 2026) |
+| `1611` | 43e législature, 1re session (29 novembre 2022 - 10 septembre 2025) |
+| `1607` | 42e législature, 2e session (19 octobre 2021 - 28 août 2022) |
+
+- **Modèle d'URL d'un vote individuel** (déduit du gabarit de liens du site) :
+  `/fr/travaux-parlementaires/registre-des-votes/{identifiant}/index.html`.
+- **Obstacle vérifié** : un `GET` avec `?session=1611` ne renvoie **pas** la liste
+  (le HTML reste identique). Il faut soit **POSTer** le formulaire (avec
+  `__VIEWSTATE`), soit piloter un **navigateur**.
+
+### Méthode d'acquisition recommandée (par ordre de coût)
+
+1. **Playwright (à exécuter localement)** : ouvrir la page, sélectionner la
+   session, attendre le tableau, extraire les lignes. Le dépôt possède déjà
+   Playwright (`e2e/`) ; un script dédié peut être lancé hors CI.
+2. **Reproduire le postback** en Node/Python : récupérer `__VIEWSTATE` et
+   `__EVENTVALIDATION` dans le HTML, puis POSTer avec `ddlChoixSessionLegislature`.
+   Fragile (les jetons changent) mais sans navigateur.
+3. **Repli documentaire** : le **Journal des débats** publie le texte des
+   scrutins ; la page « Cheminement des projets de loi » donne l'étape et le
+   résultat. Utile pour **vérifier** un vote précis, pas pour un tableau exhaustif.
+
+## 2. Ville de Montréal - procès-verbaux du conseil
+
+- **URL** : `https://montreal.ca/proces-verbaux` (page **rendue en JavaScript** : le HTML brut ne contient ni les liens ni les PDF, vérifié le 2026-10-06).
+- **Obstacle** : sans navigateur, aucun document n'est listé.
+- **Limite de fond** : au conseil municipal, une partie des votes se fait **à main levée** et n'est **pas nominative**. Il faut donc s'appuyer sur les **procès-verbaux** (résolutions adoptées, règlements) plutôt que sur un tableau nominatif - ce que signale déjà `political-data-sources.md`.
+
+### Méthode d'acquisition recommandée
+
+1. **Playwright** : ouvrir la page, filtrer par type (« conseil municipal ») et
+   par année, récupérer les liens, télécharger les PDF, en extraire les
+   résolutions.
+2. **Alternative** : les **règlements** et **résolutions** sont aussi indexés
+   dans les « Documents officiels » de la Ville ; le règlement **20-20-20** en
+   est un exemple déjà vérifié.
+
+## 3. Ce qui est déjà acquis (ne pas refaire)
+
+- **Fédéral** : liste exhaustive des divisions (XML), décompte par caucus.
+- **Provincial (résultats)** : résultats 2022 et participation (Élections Québec).
+- **Québec (électorat)** : crosstabs pondérés CES 2025 (`docs/technical/political-data-ces-2025-crosstabs.md`).
+- **Votes cités ponctuellement** : loi 21 (73-35), loi 96 (78-29), loi 15, C-64, règlement 20-20-20.
+
+## 4. Suite
+
+- Le présent plan est la **tâche de complétion** tracée pour ces deux niveaux.
+- Dès qu'un navigateur est disponible (poste local, pas CI), exécuter la méthode
+  Playwright et publier les tableaux dans `docs/technical/` puis dans les
+  comparatifs concernés.
+
+## Références
+
+- `docs/technical/political-data-sources.md` - inventaire des sources.
+- `docs/technical/political-data-federal-votes-45.md` - votes fédéraux (fait).
+- `docs/technical/blog-verification-backlog.md` - registre de vérification.
