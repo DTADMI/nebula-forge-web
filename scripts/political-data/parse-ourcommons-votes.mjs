@@ -15,6 +15,7 @@
 
 const PARL = process.argv[2] ?? "45";
 const SESSION = process.argv[3] ?? "1";
+const FILTER = process.argv[4] ?? null; // ex. "amend" pour les divisions d'amendement
 const URL = "https://www.ourcommons.ca/members/en/votes/xml";
 
 function tag(block, name) {
@@ -44,19 +45,20 @@ async function main() {
     });
   }
   rows.sort((a, b) => b.division - a.division);
+  const filtered = FILTER ? rows.filter((r) => new RegExp(FILTER, "i").test(r.subject)) : rows;
 
   const out = [];
-  out.push(`# Votes par appel nominal - ${PARL}e Parlement, ${SESSION}re session`);
+  out.push(`# Votes par appel nominal - ${PARL}e Parlement, ${SESSION}re session${FILTER ? ` (filtre : /${FILTER}/i)` : ""}`);
   out.push("");
   out.push("**Propriétaire** : Nebula Forge Web · **Genere par** : `scripts/political-data/parse-ourcommons-votes.mjs`");
   out.push("");
   out.push("**Source** : Chambre des communes du Canada, flux XML officiel `https://www.ourcommons.ca/members/en/votes/xml`.");
-  out.push(`**Portee** : **${rows.length}** divisions pour le ${PARL}e Parlement, session ${SESSION}. Pour/contre = totaux officiels (pas le detail par depute).`);
+  out.push(`**Portee** : **${filtered.length}** divisions${FILTER ? " correspondant au filtre" : ""} pour le ${PARL}e Parlement, session ${SESSION}. Pour/contre = totaux officiels (pas le detail par depute).`);
   out.push("");
   out.push("| Division | Date | Sujet | Resultat | Pour | Contre | Apparies | Projet |");
   out.push("| --- | --- | --- | --- | --- | --- | --- | --- |");
   const esc = (s) => s.replace(/\|/g, "\\|");
-  for (const r of rows) {
+  for (const r of filtered) {
     out.push(`| ${r.division} | ${r.date} | ${esc(r.subject)} | ${r.result} | ${r.yeas} | ${r.nays} | ${r.paired} | ${r.bill || "-"} |`);
   }
   out.push("");

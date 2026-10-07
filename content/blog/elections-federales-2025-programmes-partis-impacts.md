@@ -179,7 +179,7 @@ Exemples vérifiés :
 | **C-31** (soins dentaires) | 2023 | adopté |
 | Gain en capital (taux d'inclusion) | 2024 | adopté |
 
-**Fait** : le tableau exhaustif des **174 divisions de la 45e législature** (date, sujet, résultat, pour/contre/appariés, projet de loi) est généré depuis le **flux XML officiel** de la Chambre des communes, avec le **décompte par caucus** de chaque division (`scripts/political-data/parse-ourcommons-votes.mjs` et `division-by-party.mjs` ; résultats : `docs/technical/political-data-federal-votes-45.md`). **Reste** : les législatures antérieures (44e, où se trouve C-64), que le flux XML ne couvre pas ; et le détail des **amendements**.
+**Fait** : le tableau exhaustif des **174 divisions de la 45e législature** (date, sujet, résultat, pour/contre/appariés, projet de loi) est généré depuis le **flux XML officiel** de la Chambre des communes, avec le **décompte par caucus** de chaque division (`scripts/political-data/parse-ourcommons-votes.mjs` et `division-by-party.mjs` ; résultats : `docs/technical/political-data-federal-votes-45.md`). **Reste** : les législatures antérieures (44e, où se trouve C-64), que le flux XML ne couvre pas. Le détail des **divisions d'amendement** de la 45e législature est lui aussi compilé (`docs/technical/political-data-federal-amendments-45.md`, **85 divisions** d'amendement).
 
 ## 3. Notre simulateur : à vous de jouer
 

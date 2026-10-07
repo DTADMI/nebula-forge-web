@@ -159,7 +159,7 @@ Verified examples:
 | **C-31** (dental care) | 2023 | adopted |
 | Capital gains (inclusion rate) | 2024 | adopted |
 
-**Done**: the exhaustive table of the **174 divisions of the 45th Parliament** (date, subject, result, yeas/nays/paired, bill) is generated from the House of Commons' **official XML feed**, with the **per-caucus breakdown** of each division (`scripts/political-data/parse-ourcommons-votes.mjs` and `division-by-party.mjs`; results: `docs/technical/political-data-federal-votes-45.md`). **Remaining**: earlier parliaments (44th, where C-64 sits), which the XML feed does not cover; and **amendment** detail.
+**Done**: the exhaustive table of the **174 divisions of the 45th Parliament** (date, subject, result, yeas/nays/paired, bill) is generated from the House of Commons' **official XML feed**, with the **per-caucus breakdown** of each division (`scripts/political-data/parse-ourcommons-votes.mjs` and `division-by-party.mjs`; results: `docs/technical/political-data-federal-votes-45.md`). **Remaining**: earlier parliaments (44th, where C-64 sits), which the XML feed does not cover. The **amendment divisions** of the 45th Parliament are also compiled (`docs/technical/political-data-federal-amendments-45.md`, **85 amendment divisions**).
 
 ## 3. Our simulator: your move
 
