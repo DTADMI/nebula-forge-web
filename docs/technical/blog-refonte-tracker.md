@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | à travailler | 6 | 1 |
 | partiel | 33 | 2 |
-| complet | 61 | 3 |
+| complet | 62 | 3 |
 | exempt (sujet grave) | 9 | - |
 
 ## Notes
@@ -108,6 +108,7 @@
 | 3 | `harry-potter-critique-hpmor-magicians-reponses` | analytique | complet | ✔ |
 | 3 | `logement-insalubre-passoires-thermiques-precarite` | chaleureux | complet | ✔ |
 | 3 | `monasteres-arts-martiaux-du-collectif-au-genie-solitaire` | analytique | complet | ✔ |
+| 3 | `monstres-decheance-nationalite-justice-punitive` | analytique | complet | ✔ |
 | 3 | `mythe-nature-humaine-egoisme-cooperation-altruisme` | refutatif | complet | ✔ |
 | 3 | `mythe-raretescarcity-penurie-artificielle-capitalisme` | satirique | complet | ✔ |
 | 3 | `mythes-logement-abordable-montreal` | refutatif | complet | ✔ |
