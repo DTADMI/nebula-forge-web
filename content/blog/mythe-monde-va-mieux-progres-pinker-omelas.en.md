@@ -94,6 +94,23 @@ The only answer is a philosophy of abundance. Not the consumerist abundance of c
 
 This abundance is materially possible. The wealth exists -- it is just concentrated. The problem is not production, it is distribution. And this is exactly what the Pinkerian discourse of "the world is getting better" obscures: the pie is growing, but the slices are increasingly unequal. Saying "everything is better" without saying "for whom" is taking the perspective of those who eat and ignoring those who starve.
 
+> **Go deeper: measuring progress, and its blind spots**
+>
+> Steven Pinker (*Enlightenment Now*, 2018) argues the world is getting better: less poverty, less violence, longer lives. Part of the curves is **real**. But critics like Jason Hickel show that this progress hides a very unequal **distribution** and an uncounted **ecological debt**: the North's growth was paid for by the South, and absolute poverty fell largely thanks to **China**, not the liberal consensus. So we can say "the world is getting better" **and** "a minority captured the progress": both are true, and the second is always missing from the optimistic tale.
+>
+> - Steven Pinker, *Enlightenment Now*, 2018; Jason Hickel, *The Divide*, 2017; Jason Hickel, *Less is More*, 2020.
+
+> **Go deeper: Omelas, or happiness paid for by a victim**
+>
+> Ursula K. Le Guin's story (*The Ones Who Walk Away from Omelas*, 1973) describes a happy city whose entire happiness rests on the suffering of one **imprisoned child**. The moral is disturbing: an order that produces good can be accepted **as long as we do not see** who pays the price. It is the exact image of our "better" world: the North's comfort rests on the South's underpaid labour, on extraction, and on lives the statistics do not count. Some "walk away from Omelas" - refuse. That is a political position, not an escape: **refusing a happiness built on others' misery**.
+>
+> - Ursula K. Le Guin, *The Ones Who Walk Away from Omelas*, 1973.
+
+> **Further reading**
+>
+> - [NFW glossary: inequality (Gini)](/glossaire#gini), [wealth concentration](/glossaire#wealth-concentration) and [social ROI](/glossaire#social-roi).
+> - [Nebula Forge: GDP, a bad indicator](/blog/pib-absurdite-indicateur-croissance-bien-etre), [imperialism and plunder](/blog/imperialisme-guerre-pillage-domination) and [degrowth and green growth](/blog/climat-ecosocialisme-transition).
+
 ## 7. What we're told / The reality
 
 ### Myth 1: "The world is objectively getting better"

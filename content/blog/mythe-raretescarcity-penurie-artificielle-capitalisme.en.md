@@ -164,6 +164,23 @@ If people understood that:
 
 ---
 
+> **Go deeper: scarcity is manufactured**
+>
+> Some scarcity is **organized**. Planned obsolescence - theorized as early as 1932 by Bernard London and practised by the **Phoebus cartel** (1924), which agreed to limit light-bulb lifespan - replaces durability with replacement. De Beers diamonds were made "rare" by marketing ("*A Diamond is Forever*", 1947) and stockpiling supply. Supermarkets destroy unsold goods while people go hungry. In other words: **goods are not lacking, a decision to share them is**. Scarcity is often a choice of **production**, not a law of nature.
+>
+> - Bernard London, *Ending the Depression Through Planned Obsolescence*, 1932; Phoebus cartel (1924-1939); De Beers marketing (1947).
+
+> **Go deeper: hunger is about distribution, not quantity**
+>
+> Amartya Sen (*Poverty and Famines*, 1981) showed, with data, that famines occur **without** food shortage: it is not food that is missing, it is the **right to access it** (income, land, market). The world produces far more than enough calories for everyone; hunger is a problem of **purchasing power and distribution**. This is the strongest empirical refutation of Malthusianism - and proof that the "scarcity" invoked to justify high prices is first a **scarcity of rights**.
+>
+> - Amartya Sen, *Poverty and Famines: An Essay on Entitlement and Deprivation*, 1981; FAO (food loss and waste).
+
+> **Further reading**
+>
+> - [NFW glossary: commons](/glossaire#commons), [food sovereignty](/glossaire#food-sovereignty) and [democratic planning](/glossaire#democratic-planning).
+> - [Nebula Forge: hunger and food banks](/blog/charite-depolitisation-democratie-services-publics), [food autonomy](/blog/autonomie-alimentaire-souverainete-agriculture) and [the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
+
 ## What the Left Should Do
 
 1. **Produce real abundance, not scarcity.** Nationalize essential sectors (healthcare, energy, housing) and manage them to maximize access, not profit.

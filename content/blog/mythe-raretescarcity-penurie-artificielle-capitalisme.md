@@ -181,6 +181,23 @@ Si les gens comprenaient que :
 
 ---
 
+> **Approfondir : la rareté, ça se fabrique**
+>
+> Une partie de la rareté est **organisée**. L'obsolescence programmée - théorisée dès 1932 par Bernard London et pratiquée par le **cartel Phoebus** (1924) qui s'entendit pour limiter la durée de vie des ampoules - remplace la durabilité par le renouvellement. Les diamants de De Beers ont été rendus « rares » par le marketing (« *A Diamond is Forever* », 1947) et le stockage de l'offre. La grande distribution détruit des invendus alors que des gens ont faim. Autrement dit : **il ne manque pas de biens, il manque une décision de les partager**. La rareté est souvent un choix de **production**, pas une loi de la nature.
+>
+> - Bernard London, *Ending the Depression Through Planned Obsolescence*, 1932 ; cartel Phoebus (1924-1939) ; marketing de De Beers (1947).
+
+> **Approfondir : la faim est une question de répartition, pas de quantité**
+>
+> Amartya Sen (*Poverty and Famines*, 1981) a montré, données à l'appui, que des famines surviennent **sans** pénurie alimentaire : ce n'est pas la nourriture qui manque, c'est le **droit d'y accéder** (revenu, terre, marché). Le monde produit largement assez de calories pour tous ; la faim est un problème de **pouvoir d'achat et de distribution**. C'est la réfutation empirique la plus forte du malthusianisme - et la preuve que la « rareté » invoquée pour justifier les prix élevés est d'abord une **rareté de droits**.
+>
+> - Amartya Sen, *Poverty and Famines: An Essay on Entitlement and Deprivation*, 1981 ; FAO (pertes et gaspillage alimentaires).
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : communs](/glossaire#commons), [souveraineté alimentaire](/glossaire#food-sovereignty) et [planification démocratique](/glossaire#democratic-planning).
+> - [Nebula Forge : la faim et les banques alimentaires](/blog/charite-depolitisation-democratie-services-publics), [l'autonomie alimentaire](/blog/autonomie-alimentaire-souverainete-agriculture) et [l'enclosure des communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
+
 ## Ce que la gauche devrait faire
 
 1. **Produire de l'abondance réelle, pas de la rareté**. Nationaliser les secteurs essentiels (santé, énergie, logement) et les gérer pour maximiser l'accès, pas le profit.

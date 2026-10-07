@@ -46,6 +46,23 @@ Mass thermal renovation is therefore **triply winning**: it heals people (health
 
 **The reality**: renovation **pays** - in health (fewer hospitalizations), in bills (less energy poverty), in climate (fewer emissions). It is an **investment**, not an expense. (And the money exists: see [our note on finance](/blog/finance-dette-monnaie-systeme-financier).)
 
+> **Go deeper: renovate without evicting**
+>
+> Banning energy-inefficient housing is necessary; done badly, it **evicts**. An energy retrofit that raises rents produces "renovictions": tenants are pushed out to re-let higher. France opened the way with the Climate and Resilience Act (2021): progressive ban on renting **G** (2025), **F** (2028), **E** (2034) homes. But without **rent control**, **relocation housing** and **public renovation**, the rule becomes a tool of **gentrification**. The right sequence: renovate first, rehouse on site, and make **owners** and the state pay, not tenants.
+>
+> - French Climate and Resilience Act (2021); reports on "renovictions" in Montreal; right-to-housing campaigns.
+
+> **Go deeper: substandard housing, a question of health and class**
+>
+> Substandard housing is not a nuisance: it is a **determinant of health**. Mould, cold, overheating, unsafe water, overcrowding: the WHO documents effects on respiratory illness, mental health and life expectancy. The nearly **10-year** life-expectancy gap between rich and poor neighbourhoods is the starkest measure. And the climate crisis hits these homes first: **heat islands** are always in poor neighbourhoods. Renovating the building stock is therefore a **public health** policy, not just an energy one.
+>
+> - World Health Organization, *Housing and health*; reports on urban life-expectancy inequalities; heat-island data.
+
+> **Further reading**
+>
+> - [NFW glossary: social housing](/glossaire#social-housing), [rent control](/glossaire#rent-control) and [public ownership](/glossaire#public-ownership).
+> - [Nebula Forge: ground rent and homeownership](/blog/fin-rente-locative-acces-propriete), [the public bank and social housing](/blog/banque-publique-logement-social-financement) and [the walkable city](/blog/zonage-pietonnisation-ville-marchable).
+
 ## The strategy: insulate, renovate, ban
 
 **1. Mass, public renovation.** A great thermal-renovation program, funded by the State, creating public jobs - the greatest possible public-health and climate operation.

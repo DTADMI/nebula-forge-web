@@ -60,6 +60,23 @@ If humans are selfish, then competition, accumulation, and privatization are "na
 
 That is exactly why this myth is hammered everywhere: in economics textbooks (the *homo oeconomicus*), in fiction (*Lord of the Flies*), in political discourse ("you can't change human nature"). It serves to make the existing order **uncontestable**. Dismantling it reopens possibility.
 
+> **Go deeper: what anthropology really says**
+>
+> The myth of the "naturally selfish" human has been refuted by decades of fieldwork. Marshall Sahlins (*Stone Age Economics*, 1972) showed that hunter-gatherer societies worked **less** than we do and shared; David Graeber and David Wengrow (*The Dawn of Everything*, 2021) dismantled the idea of a linear "evolution" from band to king. Sharing is not a moral exception: it is a **survival strategy** as old as humanity.
+>
+> - Marshall Sahlins, *Stone Age Economics*, 1972; David Graeber and David Wengrow, *The Dawn of Everything*, 2021.
+
+> **Go deeper: cooperation, an evolutionary fact**
+>
+> Peter Kropotkin (*Mutual Aid: A Factor of Evolution*, 1902) already argued that mutual aid favours survival. Modern biology largely proves him right: **reciprocity** and **altruism** are selected traits (Samuel Bowles and Herbert Gintis, *A Cooperative Species*, 2011). And the supposed "tragedy of the commons" (Hardin, 1968) was empirically contradicted by Elinor Ostrom (*Governing the Commons*, 1990): communities know how to **manage** a shared resource without privatization or coercion. The "human nature" invoked to justify the market is therefore not science: it is **ideology**.
+>
+> - Peter Kropotkin, *Mutual Aid*, 1902; Samuel Bowles and Herbert Gintis, *A Cooperative Species*, 2011; Elinor Ostrom, *Governing the Commons*, 1990.
+
+> **Further reading**
+>
+> - [NFW glossary: commons](/glossaire#commons), [workplace democracy](/glossaire#workplace-democracy) and [worker cooperative](/glossaire#worker-cooperative).
+> - [Nebula Forge: mutual aid and systemic failure](/blog/entraide-defaillance-systemique-benevoles-etat), [before capitalism](/blog/avant-capitalisme-archeologie-du-possible-economie-morale) and [the zero-sum game economy](/blog/economie-jeu-somme-nulle-capitalisme).
+
 ## The strategy: build institutions that make people cooperate
 
 Since humans are **plastic**, the question is not "what is our nature?" but "**what institutions do we want?**".

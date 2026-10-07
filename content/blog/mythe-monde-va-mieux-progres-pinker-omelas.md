@@ -95,6 +95,23 @@ La seule réponse est une philosophie de l'abondance. Non pas l'abondance consum
 
 Cette abondance est matériellement possible. Les richesses existent - elles sont juste concentrées. Le problème n'est pas la production, c'est la distribution. Et c'est exactement ce que le discours pinkérien du « monde qui va mieux » occulte : le gâteau grossit, mais les parts sont de plus en plus inégales. Dire « tout va mieux » sans dire « pour qui », c'est prendre le point de vue de celleux qui mangent et ignorer celleux qui crèvent de faim.
 
+> **Approfondir : mesurer le progrès, et ses angles morts**
+>
+> Steven Pinker (*Enlightenment Now*, 2018) défend l'idée que le monde va mieux : moins de pauvreté, moins de violence, plus de longévité. Une partie des courbes est **réelle**. Mais des critiques comme Jason Hickel montrent que ces progrès cachent une **répartition** très inégale et une **dette écologique** non comptabilisée : la croissance du Nord a été payée par le Sud, et la pauvreté absolue a reculé largement grâce à la **Chine**, pas au consensus libéral. On peut donc dire « le monde va mieux » **et** « une minorité a capté le progrès » : les deux sont vrais, et le second manque toujours au récit optimiste.
+>
+> - Steven Pinker, *Enlightenment Now*, 2018 ; Jason Hickel, *The Divide*, 2017 ; Jason Hickel, *Less is More*, 2020.
+
+> **Approfondir : Omelas, ou le bonheur payé par une victime**
+>
+> La nouvelle d'Ursula K. Le Guin (*Ceux qui partent d'Omelas*, 1973) décrit une cité heureuse dont tout le bonheur repose sur la souffrance d'un **enfant enfermé**. La morale est dérangeante : on peut accepter un ordre qui produit du bien **tant qu'on ne voit pas** qui en paie le prix. C'est l'image exacte de notre monde « meilleur » : le confort du Nord repose sur le travail mal payé du Sud, sur l'extraction et sur des vies que les statistiques ne comptent pas. Certains « partent d'Omelas » - n'acceptent pas. C'est une position politique, pas une fuite : **refuser un bonheur assis sur le malheur d'autrui**.
+>
+> - Ursula K. Le Guin, *Ceux qui partent d'Omelas*, 1973.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : inégalités (Gini)](/glossaire#gini), [concentration de la richesse](/glossaire#wealth-concentration) et [le PIB](/glossaire#social-roi).
+> - [Nebula Forge : le PIB, mauvais indicateur](/blog/pib-absurdite-indicateur-croissance-bien-etre), [l'impérialisme et le pillage](/blog/imperialisme-guerre-pillage-domination) et [la décroissance et la croissance verte](/blog/climat-ecosocialisme-transition).
+
 ## 7. Ce qu'on nous dit / La réalité
 
 ### Mythe 1 : « Le monde va objectivement mieux »

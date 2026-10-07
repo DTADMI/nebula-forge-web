@@ -66,6 +66,23 @@ La rénovation thermique massive est donc **triplement gagnante** : elle soigne 
 
 **La réalité** : la rénovation **rapporte** - en santé (moins d'hospitalisations), en factures (moins de précarité énergétique), en climat (moins d'émissions). C'est un **investissement**, pas une dépense. (Et l'argent existe : voir [notre note sur la finance](/blog/finance-dette-monnaie-systeme-financier).)
 
+> **Approfondir : rénover sans expulser**
+>
+> Interdire les passoires thermiques est nécessaire ; mal fait, cela **expulse**. Une rénovation énergétique qui augmente les loyers produit des « rénovictions » : on chasse les locataires pour relouer plus cher. La France a ouvert la voie avec la loi Climat et Résilience (2021) : interdiction progressive de louer les logements **G** (2025), **F** (2028), **E** (2034). Mais sans **encadrement des loyers**, **logement relais** et **rénovation publique**, la règle devient un outil de **gentrification**. La bonne séquence : rénover d'abord, reloger sur place, et faire payer par les **propriétaires** et l'État, pas par les locataires.
+>
+> - Loi française Climat et Résilience (2021) ; rapports sur les « rénovictions » à Montréal ; campagne pour le droit au logement.
+
+> **Approfondir : l'habitat indigne, une question de santé et de classe**
+>
+> Le logement insalubre n'est pas un désagrément : c'est un **déterminant de santé**. Moisissures, froid, surchauffe, eau non potable, promiscuité : l'OMS documente les effets sur les maladies respiratoires, la santé mentale et l'espérance de vie. L'écart d'espérance de vie de près de **10 ans** entre quartiers riches et pauvres en est la mesure la plus brutale. Et la crise climatique frappe d'abord ces logements : les **îlots de chaleur** sont toujours dans les quartiers pauvres. Rénover le bâti, c'est donc une politique de **santé publique**, pas seulement d'énergie.
+>
+> - Organisation mondiale de la santé, *Housing and health* ; rapports sur les inégalités d'espérance de vie urbaines ; données sur les îlots de chaleur.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : logement social](/glossaire#social-housing), [contrôle des loyers](/glossaire#rent-control) et [propriété publique](/glossaire#public-ownership).
+> - [Nebula Forge : la rente locative et l'accès à la propriété](/blog/fin-rente-locative-acces-propriete), [la banque publique et le logement social](/blog/banque-publique-logement-social-financement) et [la ville marchable](/blog/zonage-pietonnisation-ville-marchable).
+
 ## La stratégie : isoler, rénover, interdire
 
 **1. La rénovation massive et publique.** Un grand programme de rénovation thermique, financé par l'État, créant des emplois publics - la plus grande opération de santé publique et climatique possible.

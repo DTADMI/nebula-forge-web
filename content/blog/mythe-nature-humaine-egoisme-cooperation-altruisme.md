@@ -80,6 +80,23 @@ Si l'humain est égoïste, alors la compétition, l'accumulation et la privatisa
 
 C'est exactement pourquoi ce mythe est martelé partout : dans les manuels d'économie (l'*homo oeconomicus*), dans les fictions (*Sa Majesté des mouches*), dans les discours politiques (« on ne change pas la nature humaine »). Il sert à rendre l'ordre existant **incontestable**. Le démonter, c'est rouvrir la possibilité.
 
+> **Approfondir : ce que dit vraiment l'anthropologie**
+>
+> Le mythe de l'humain « naturellement égoïste » a été réfuté par des décennies de terrain. Marshall Sahlins (*Âge de pierre, âge d'abondance*, 1972) a montré que les sociétés de chasseurs-cueilleurs travaillaient **moins** que nous et partageaient ; David Graeber et David Wengrow (*Au commencement était…*, 2021) ont démonté l'idée d'une « évolution » linéaire de la bande au roi. Le partage n'est pas une exception morale : c'est une **stratégie de survie** vieille comme l'humanité.
+>
+> - Marshall Sahlins, *Âge de pierre, âge d'abondance*, 1972 ; David Graeber et David Wengrow, *Au commencement était…*, 2021.
+
+> **Approfondir : la coopération, un fait évolutionnaire**
+>
+> Pierre Kropotkine (*L'Entraide, un facteur de l'évolution*, 1902) avait déjà soutenu que l'entraide favorise la survie. La biologie moderne lui donne largement raison : la **réciprocité** et l'**altruisme** sont des traits sélectionnés (Samuel Bowles et Herbert Gintis, *A Cooperative Species*, 2011). Et la prétendue « tragédie des communs » (Hardin, 1968) a été contredite empiriquement par Elinor Ostrom (*Governing the Commons*, 1990) : les communautés savent **gérer** une ressource partagée sans privatisation ni coercition. La « nature humaine » invoquée pour justifier le marché n'est donc pas une science : c'est une **idéologie**.
+>
+> - Pierre Kropotkine, *L'Entraide*, 1902 ; Samuel Bowles et Herbert Gintis, *A Cooperative Species*, 2011 ; Elinor Ostrom, *Governing the Commons*, 1990.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : les communs](/glossaire#commons), [démocratie au travail](/glossaire#workplace-democracy) et [coopérative de travail](/glossaire#worker-cooperative).
+> - [Nebula Forge : l'entraide et la défaillance systémique](/blog/entraide-defaillance-systemique-benevoles-etat), [avant le capitalisme](/blog/avant-capitalisme-archeologie-du-possible-economie-morale) et [l'économie du jeu à somme nulle](/blog/economie-jeu-somme-nulle-capitalisme).
+
 ## La stratégie : bâtir des institutions qui font coopérer
 
 Puisque l'humain est **plastique**, la question n'est pas « quelle est notre nature ? » mais « **quelles institutions voulons-nous ?** ».
