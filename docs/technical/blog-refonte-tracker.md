@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | à travailler | 7 | 1 |
 | partiel | 33 | 2 |
-| complet | 58 | 3 |
+| complet | 60 | 3 |
 | exempt (sujet grave) | 9 | - |
 
 ## Notes
@@ -84,6 +84,7 @@
 | 3 | `business-bien-etre-developpement-personnel-gourous` | satirique | complet | ✔ |
 | 3 | `capitalisme-sante-systeme-medical` | analytique | complet | ✔ |
 | 3 | `charite-depolitisation-democratie-services-publics` | analytique | complet | ✔ |
+| 3 | `cheque-education-marchandisation-communs-ecole` | chaleureux | complet | ✔ |
 | 3 | `citoyennete-vs-nationalite-residence` | analytique | complet | ✔ |
 | 3 | `climat-ecosocialisme-transition` | analytique | complet | ✔ |
 | 3 | `dark-patterns-democratie-directive-premiere` | satirique | complet | ✔ |
@@ -118,6 +119,7 @@
 | 3 | `performance-masculine-virilite-violence-narratif-sexualite` | analytique | complet | ✔ |
 | 3 | `pib-absurdite-indicateur-croissance-bien-etre` | analytique | complet | ✔ |
 | 3 | `piliers-irrationalite-humaine-magie-dualisme-simplification` | analytique | complet |  |
+| 3 | `pouvoirs-prives-ville-entreprise-cheque-repas` | analytique | complet |  |
 | 3 | `repartition-taches-monopoles-professionnels-sante` | analytique | complet |  |
 | 3 | `salaire-a-la-qualification-friot` | analytique | complet |  |
 | 3 | `salaire-a-vie-securite-sociale` | analytique | complet |  |
