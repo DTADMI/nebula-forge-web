@@ -59,6 +59,23 @@ Ce blog emploie des mots précis, parce que nommer est le premier acte politique
 
 Ce lexique est vivant : il s'enrichit à chaque note. Nommer, c'est déjà commencer à défaire.
 
+> **Approfondir : nommer, c'est déjà lutter**
+>
+> Le vocabulaire est un **terrain de bataille**. George Orwell (*Politics and the English Language*, 1946) l'a montré : quand le langage officiel remplace les mots simples par des périphrases, il rend l'injustice **invisible** - la « pacification », le « transfert de population », les « réductions d'effectifs ». Stuart Hall a poursuivi : gagner les mots, c'est gagner le **cadre** dans lequel on pense. C'est pourquoi ce lexique existe : reprendre le vocabulaire, c'est **rendre visible** ce que le pouvoir nomme autrement.
+>
+> - George Orwell, *Politics and the English Language*, 1946 ; Stuart Hall, *Le Populisme autoritaire*, 1988.
+
+> **Approfondir : le piège du jargon**
+>
+> Le vocabulaire militant a un risque inverse : devenir un **mot de passe**. Un lexique qui n'est compris que par les initié·e·s **exclut** au lieu d'armer. Notre standard de documentation (NF-DOC-001) demande de définir avant d'utiliser, et cette note en est l'application : un mot de lutte n'est utile que s'il est **explicable en une phrase** à quelqu'un qui ne l'a jamais entendu. Sinon, il ne libère personne ; il hiérarchise.
+>
+> - `docs/documentation-standards.md` (NF-DOC-001) ; pédagogie de la vulgarisation.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : littératie médiatique](/glossaire#media-literacy), [dépolitisation](/glossaire#depoliticization) et [communs de données](/glossaire#data-commons).
+> - [Nebula Forge : réhabiliter le ne-pas-savoir](/blog/rehabiliter-ne-pas-savoir), [la fabrication du consentement](/blog/fabrication-consentement-propagande-medias) et [le cynisme et le dialogue](/blog/cynisme-intelligence-pose-dialogue).
+
 ## Explorez dans le simulateur
 
 Le simulateur intègre un glossaire de 80+ termes, avec des infobulles sur chaque paramètre.

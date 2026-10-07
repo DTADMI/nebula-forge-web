@@ -40,6 +40,23 @@ This blog uses precise words, because naming is the first political act. This le
 
 This lexicon is alive: it grows with each note. Naming is already the beginning of undoing.
 
+> **Go deeper: naming is already fighting**
+>
+> Vocabulary is a **battleground**. George Orwell (*Politics and the English Language*, 1946) showed it: when official language replaces plain words with euphemism, it makes injustice **invisible** - "pacification," "population transfer," "reductions in force." Stuart Hall continued it: winning the words is winning the **frame** in which people think. This is why this lexicon exists: reclaiming vocabulary means **making visible** what power names otherwise.
+>
+> - George Orwell, *Politics and the English Language*, 1946; Stuart Hall, *The Hard Road to Renewal*, 1988.
+
+> **Go deeper: the jargon trap**
+>
+> Activist vocabulary has an opposite risk: becoming a **password**. A lexicon understood only by initiates **excludes** instead of arming. Our documentation standard (NF-DOC-001) requires defining before using, and this note is its application: a word of struggle is useful only if it can be **explained in one sentence** to someone who has never heard it. Otherwise it liberates no one; it ranks people.
+>
+> - `docs/documentation-standards.md` (NF-DOC-001); popularization pedagogy.
+
+> **Further reading**
+>
+> - [NFW glossary: media literacy](/glossaire#media-literacy), [depoliticization](/glossaire#depoliticization) and [data commons](/glossaire#data-commons).
+> - [Nebula Forge: rehabilitating not-knowing](/blog/rehabiliter-ne-pas-savoir), [the manufacture of consent](/blog/fabrication-consentement-propagande-medias) and [cynicism and dialogue](/blog/cynisme-intelligence-pose-dialogue).
+
 ## Explore in the simulator
 
 The simulator integrates a glossary of 80+ terms, with tooltips on every parameter.

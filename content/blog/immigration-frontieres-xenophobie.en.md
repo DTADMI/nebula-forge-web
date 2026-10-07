@@ -50,6 +50,23 @@ And borders do not "protect": they **kill**. Thousands die every year in the Med
 
 The lesson is simple: **no one is "illegal".** Borders are - walls erected to divide the exploited and protect the exploiters. Abolishing them is abolishing one of capital's oldest weapons.
 
+> **Go deeper: the border as a labour regulator**
+>
+> A border is not only a wall: it is an **economic instrument**. It maintains a **rightless** workforce, hence docile, and pushes down the wages of those already here. W. E. B. Du Bois spoke of the **"psychological wage"** of whiteness: racial division gives poor workers a symbolic status that diverts them from their real solidarity. It is the same mechanism today: privileges from below are protected by blaming the foreigner, while employers profit from an army of undocumented workers. The border **organizes** the labour market.
+>
+> - W. E. B. Du Bois, *Black Reconstruction in America*, 1935; David Roediger, *The Wages of Whiteness*, 1991.
+
+> **Go deeper: asylum and non-refoulement**
+>
+> International law protects people who flee: the **1951 Geneva Convention** and the principle of **non-refoulement** forbid returning someone to danger. In practice, Europe externalizes control (Frontex, deals with Turkey, Libya, Morocco) and turns exiles into **offences**. The Mediterranean remains the world's deadliest migration route. The lesson is clear: it is not "the crisis" that makes the border, it is the border that **makes** the tragedy.
+>
+> - 1951 Geneva Convention relating to the Status of Refugees; UNHCR; reports on Frontex and border externalization.
+
+> **Further reading**
+>
+> - [NFW glossary: nobody is illegal](/glossaire#nobody-is-illegal), [universal basic services](/glossaire#universal-basic-services) and [labor exploitation](/glossaire#labor-exploitation).
+> - [Nebula Forge: essentialist thinking](/blog/pensee-essentialisante-xenophobie-ia), [citizenship versus nationality](/blog/citoyennete-vs-nationalite-residence) and [voting rights for immigrants](/blog/droit-de-vote-suffrage-immigration-vote-naissance).
+
 ## Explore in the simulator
 
 The "immigration" module of our simulator models open borders and their real impacts. Activate it and observe.

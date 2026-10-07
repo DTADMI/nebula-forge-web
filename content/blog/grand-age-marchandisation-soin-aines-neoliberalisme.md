@@ -94,6 +94,23 @@ Et là encore, la chaîne se mondialise : comme pour les nourrices, des travaill
 
 La leçon est la même qu'au début de la vie : **une société se juge à la façon dont elle traite celles et ceux qui ne « produisent » plus.** Tant que le grand âge sera un marché, les aîné·es seront des coûts à minimiser. Le re-socialiser, c'est reconnaître que le soin - du berceau à la tombe - est la première des richesses.
 
+> **Approfondir : le vieillissement comme marché**
+>
+> La perte d'autonomie est devenue un **marché** : résidences privées, soins à domicile à forfait, assurances « dépendance ». On appelle cela la « silver economy » - une croissance comme une autre. Mais qui paie ? Les personnes âgées elles-mêmes, leurs familles, et les travailleu·r·se·s du soin, mal payé·e·s. L'OMS a proclamé une **Décennie du vieillissement en bonne santé (2021-2030)** ; le risque est que le langage de la santé serve de **vernis** à la marchandisation. La question n'est pas « comment financer la dépendance ? », mais **« qui décide des conditions dans lesquelles on vieillit ? »**
+>
+> - Organisation mondiale de la santé, *Decade of Healthy Ageing*, 2021-2030 ; Commission sur le vieillissement ; critiques de la privatisation des soins de longue durée (CHSLD).
+
+> **Approfondir : le soin, un travail de femmes et de personnes racisées**
+>
+> Le soin n'est pas « naturel » : c'est un **travail**, majoritairement effectué par des femmes, souvent racisées ou immigrantes, et **dévalué** parce qu'il est socialement associé au « dévouement » plutôt qu'à la compétence. Nancy Fraser (*Contradictions of Capital and Care*, 2016) montre que le capital dépend de ce travail gratuit ou mal payé tout en l'épuisant. Le grand âge est donc un **enjeu de classe et de genre** : le marchandiser, c'est exploiter davantage celles et ceux qui s'en occupent, pour dégager un profit.
+>
+> - Nancy Fraser, *Contradictions of Capital and Care*, New Left Review, 2016 ; Arlie Hochschild, *The Managed Heart*, 1983.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : services universels](/glossaire#universal-basic-services), [exploitation du travail](/glossaire#labor-exploitation) et [justice réparatrice](/glossaire#restorative-justice).
+> - [Nebula Forge : le handicap et le validisme](/blog/handicap-validisme-capitalisme), [le business du bien-être](/blog/business-bien-etre-developpement-personnel-gourous) et [démarchandiser les services imposés](/blog/de-marchandiser-services-imposes-etat).
+
 ## Explorez dans le simulateur
 
 Le module « santé » et « nationalisation des services », dans notre simulateur, modélisent un système de soin public, gratuit et doté en personnel - pour tous les âges. Activez-les et observez.

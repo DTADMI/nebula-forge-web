@@ -56,6 +56,23 @@ Imperialism did not disappear with decolonization. It changed costume:
 
 Imperialism is not one foreign policy among others. It is the **external face** of the same system that, internally, starves public services, privatizes the commons, and divides people. To undo it is to undo capitalism itself.
 
+> **Go deeper: debt as a neocolonial weapon**
+>
+> One of the most powerful tools of modern imperialism is **debt**. IMF and World Bank loans, granted at rates that may look gentle, force borrowing countries to **privatize**, **liberalize** and **cut** public services - "structural adjustment." Thomas Sankara, president of Burkina Faso assassinated in 1987, said it plainly before the OAU: *"debt is a cleverly managed reconquest of Africa."* Debt is not a financial accident: it is a mechanism of power.
+>
+> - Thomas Sankara, OAU speech, 1987; Patrick Bond, *Looting Africa*, 2006; critiques of structural adjustment.
+
+> **Go deeper: bases and extraction**
+>
+> Empire is not always visible: it is often **stationary**. The United States maintains about **750 bases** worldwide, across dozens of countries - a network that projects power and protects the **routes of oil** and resources. Add "access" agreements for minerals and private military companies. Control of energy and critical metals (cobalt, lithium) extends the colonial logic today: **extract** in the South, **process** and **profit** in the North.
+>
+> - David Vine, *Base Nation*, 2015; Pentagon *Base Structure Report* (2018); reports on critical minerals and extraction.
+
+> **Further reading**
+>
+> - [NFW glossary: food sovereignty](/glossaire#food-sovereignty), [resource royalty](/glossaire#resource-royalty) and [tax haven](/glossaire#tax-haven).
+> - [Nebula Forge: the blind spots of liberalism](/blog/angles-morts-liberalisme-colonial-imperialisme), [distillation and imperialism](/blog/distillation-ia-hypocrisie-capitaliste-imperialiste) and [settler colonialism](/blog/colonialisme-peuplement-terres-volees-land-back-decolonisation).
+
 ## Explore in the simulator
 
 Our simulator models the reallocation of the military budget toward care, education, and housing. Activate this lever and see what a society becomes that stops funding war.

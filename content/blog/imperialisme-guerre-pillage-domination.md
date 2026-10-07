@@ -75,6 +75,23 @@ L'impérialisme n'a pas disparu avec la décolonisation. Il a changé de costume
 
 L'impérialisme n'est pas une politique étrangère parmi d'autres. C'est le **visage extérieur** du même système qui, à l'intérieur, affame les services publics, privatise les communs et divise les gens. Le défaire, c'est défaire le capitalisme lui-même.
 
+> **Approfondir : la dette comme arme néocoloniale**
+>
+> Un des outils les plus puissants de l'impérialisme moderne est la **dette**. Les prêts du FMI et de la Banque mondiale, accordés à des taux qui peuvent sembler doux, obligent les pays emprunteurs à **privatiser**, **libéraliser** et **couper** les services publics - l'« ajustement structurel ». Thomas Sankara, président du Burkina Faso assassiné en 1987, l'a dit sans détour devant l'OUA : *« la dette est une reconquête de l'Afrique, conçue et gérée avec finesse »*. La dette n'est pas un accident financier : c'est un mécanisme de pouvoir.
+>
+> - Thomas Sankara, discours à l'OUA, 1987 ; Patrick Bond, *Looting Africa*, 2006 ; critiques de l'ajustement structurel.
+
+> **Approfondir : les bases et l'extraction**
+>
+> L'empire ne se voit pas toujours : il est souvent **stationnaire**. Les États-Unis maintiennent environ **750 bases** dans le monde, sur des dizaines de pays - un maillage qui projette le pouvoir et protège les **routes du pétrole** et des ressources. À quoi s'ajoutent les « accords » d'accès aux minerais et les sociétés militaires privées. Le contrôle de l'énergie et des métaux critiques (cobalt, lithium) prolonge aujourd'hui la logique coloniale : on **extrait** au Sud, on **transforme** et on **profite** au Nord.
+>
+> - David Vine, *Base Nation*, 2015 ; *Base Structure Report* du Pentagone (2018) ; rapports sur les minerais critiques et l'extraction.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : souveraineté alimentaire](/glossaire#food-sovereignty), [redevances sur les ressources](/glossaire#resource-royalty) et [paradis fiscaux](/glossaire#tax-haven).
+> - [Nebula Forge : les angles morts du libéralisme](/blog/angles-morts-liberalisme-colonial-imperialisme), [la distillation et l'impérialisme](/blog/distillation-ia-hypocrisie-capitaliste-imperialiste) et [le colonialisme de peuplement](/blog/colonialisme-peuplement-terres-volees-land-back-decolonisation).
+
 ## Explorez dans le simulateur
 
 Notre simulateur modélise la réaffectation du budget militaire vers le soin, l'éducation et le logement. Activez ce levier et observez ce que devient une société qui cesse de financer la guerre.

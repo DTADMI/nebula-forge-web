@@ -68,6 +68,23 @@ Et les frontières, elles, ne « protègent » pas : elles **tuent**. Des millie
 
 La leçon est simple : **personne n'est « illégal ».** Les frontières, elles, le sont - des murs érigés pour diviser les exploité·e·s et protéger les exploiteurs. Les abolir, c'est abolir une des plus vieilles armes du capital.
 
+> **Approfondir : la frontière comme régulateur du travail**
+>
+> Une frontière n'est pas seulement un mur : c'est un **instrument économique**. Elle maintient une main-d'œuvre **sans droits**, donc docile, et fait pression à la baisse sur les salaires des gens déjà là. W. E. B. Du Bois a parlé du **« salaire psychologique »** de la blancheur : la division raciale donne à des travailleurs pauvres un statut symbolique qui les détourne de leur vraie solidarité. C'est le même mécanisme qu'aujourd'hui : on protège des privilèges d'en bas en accusant l'étranger, pendant que les employeurs profitent d'une armée de travailleu·r·se·s sans papiers. La frontière **organise** le marché du travail.
+>
+> - W. E. B. Du Bois, *Black Reconstruction in America*, 1935 ; David Roediger, *The Wages of Whiteness*, 1991.
+
+> **Approfondir : l'asile et le non-refoulement**
+>
+> Le droit international protège les personnes qui fuient : la **Convention de Genève de 1951** et le principe de **non-refoulement** interdisent de renvoyer quelqu'un vers un danger. En pratique, l'Europe externalise le contrôle (Frontex, accords avec la Turquie, la Libye, le Maroc) et transforme des exilé·e·s en **délits**. La Méditerranée reste la route migratoire la plus meurtrière du monde. La leçon est nette : ce n'est pas la « crise » qui fait la frontière, c'est la frontière qui **fait** le drame.
+>
+> - Convention de Genève relative au statut des réfugiés, 1951 ; HCR ; rapports sur Frontex et l'externalisation des frontières.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : personne n'est illégal](/glossaire#nobody-is-illegal), [services universels](/glossaire#universal-basic-services) et [exploitation du travail](/glossaire#labor-exploitation).
+> - [Nebula Forge : la pensée essentialisante](/blog/pensee-essentialisante-xenophobie-ia), [la citoyenneté contre la nationalité](/blog/citoyennete-vs-nationalite-residence) et [le droit de vote des immigré·es](/blog/droit-de-vote-suffrage-immigration-vote-naissance).
+
 ## Explorez dans le simulateur
 
 Le module « immigration » de notre simulateur modélise l'ouverture des frontières et ses impacts réels. Activez-le et observez.

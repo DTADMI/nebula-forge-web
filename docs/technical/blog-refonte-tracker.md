@@ -24,9 +24,9 @@
 | - | `angles-morts-liberalisme-colonial-imperialisme` | solennel | exempt (grave) | ✔ |
 | - | `colonialisme-peuplement-terres-volees-land-back-decolonisation` | solennel | exempt (grave) | ✔ |
 | - | `genre-division-propagande-patriarcat-feminisme-solidarite` | solennel | exempt (grave) | ✔ |
-| - | `immigration-frontieres-xenophobie` | solennel | exempt (grave) |  |
-| - | `imperialisme-guerre-pillage-domination` | solennel | exempt (grave) |  |
-| - | `lexique-concepts-mots-lutte` | solennel | exempt (grave) |  |
+| - | `immigration-frontieres-xenophobie` | solennel | exempt (grave) | ✔ |
+| - | `imperialisme-guerre-pillage-domination` | solennel | exempt (grave) | ✔ |
+| - | `lexique-concepts-mots-lutte` | solennel | exempt (grave) | ✔ |
 | - | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | solennel | exempt (grave) |  |
 | - | `sante-mentale-sens-capitalisme` | solennel | exempt (grave) |  |
 | - | `violence-feminicides-excision-enfants-hommes-fatalite` | solennel | exempt (grave) |  |
@@ -105,7 +105,7 @@
 | 3 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | analytique | complet | ✔ |
 | 3 | `fausses-solutions-verdissage-capitalisme-vert` | refutatif | complet | ✔ |
 | 3 | `fin-rente-locative-acces-propriete` | analytique | complet | ✔ |
-| 3 | `grand-age-marchandisation-soin-aines-neoliberalisme` | chaleureux | complet |  |
+| 3 | `grand-age-marchandisation-soin-aines-neoliberalisme` | chaleureux | complet | ✔ |
 | 3 | `harry-potter-critique-hpmor-magicians-reponses` | analytique | complet | ✔ |
 | 3 | `logement-insalubre-passoires-thermiques-precarite` | chaleureux | complet |  |
 | 3 | `mythe-nature-humaine-egoisme-cooperation-altruisme` | refutatif | complet |  |

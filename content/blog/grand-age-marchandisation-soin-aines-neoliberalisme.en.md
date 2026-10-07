@@ -75,6 +75,23 @@ And here too, the chain goes global: as with nannies, migrant care workers - oft
 
 The lesson is the same as at the beginning of life: **a society is judged by how it treats those who no longer "produce".** As long as old age is a market, elders will be costs to minimize. To re-socialize it is to recognize that care - from cradle to grave - is the first of all riches.
 
+> **Go deeper: ageing as a market**
+>
+> Loss of autonomy has become a **market**: private residences, flat-rate home care, "dependency" insurance. This is called the "silver economy" - growth like any other. But who pays? Older people themselves, their families, and care workers, poorly paid. The WHO has proclaimed a **Decade of Healthy Ageing (2021-2030)**; the risk is that the language of health serves as a **veneer** for commodification. The question is not "how do we fund dependency?" but **"who decides the conditions in which we grow old?"**
+>
+> - World Health Organization, *Decade of Healthy Ageing*, 2021-2030; critiques of long-term care privatization.
+
+> **Go deeper: care, the work of women and racialized people**
+>
+> Care is not "natural": it is **work**, mostly done by women, often racialized or immigrant, and **devalued** because it is socially tied to "devotion" rather than skill. Nancy Fraser (*Contradictions of Capital and Care*, 2016) shows that capital depends on this unpaid or underpaid work while exhausting it. Old age is therefore an **issue of class and gender**: to commodify it is to exploit further those who provide the care, to extract a profit.
+>
+> - Nancy Fraser, *Contradictions of Capital and Care*, New Left Review, 2016; Arlie Hochschild, *The Managed Heart*, 1983.
+
+> **Further reading**
+>
+> - [NFW glossary: universal basic services](/glossaire#universal-basic-services), [labor exploitation](/glossaire#labor-exploitation) and [restorative justice](/glossaire#restorative-justice).
+> - [Nebula Forge: disability and ableism](/blog/handicap-validisme-capitalisme), [the wellness business](/blog/business-bien-etre-developpement-personnel-gourous) and [decommodifying imposed services](/blog/de-marchandiser-services-imposes-etat).
+
 ## Explore in the simulator
 
 The "health" module and "nationalization of services", in our simulator, model a public, free, well-staffed care system - for all ages. Activate them and observe.
