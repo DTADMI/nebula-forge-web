@@ -126,7 +126,7 @@
 | 3 | `semiologie-hud-attention-economie` | satirique | complet | ✔ |
 | 3 | `simulateur-redistribution-quebec-canada-2026` | analytique | complet | ✔ |
 | 3 | `syndicalisme-histoire-mythes-strategies-gauche` | refutatif | complet | ✔ |
-| 3 | `tarte-allegorie-accaparement-redistribution` | analytique | complet |  |
-| 3 | `technologie-ia-surveillance-capitalisme` | analytique | complet |  |
-| 3 | `ville-champ-de-bataille-lefebvre-harvey` | analytique | complet |  |
-| 3 | `ville-vivable-design-urbain-capitalisme` | analytique | complet |  |
+| 3 | `tarte-allegorie-accaparement-redistribution` | analytique | complet | ✔ |
+| 3 | `technologie-ia-surveillance-capitalisme` | analytique | complet | ✔ |
+| 3 | `ville-champ-de-bataille-lefebvre-harvey` | analytique | complet | ✔ |
+| 3 | `ville-vivable-design-urbain-capitalisme` | analytique | complet | ✔ |

@@ -54,6 +54,23 @@ La **gentrification** en est la forme la plus visible : le capital rachète un q
 
 **La réalité** : c'est un choix **imposé** - par les prix du logement, qui repoussent les travailleur·euse·s loin des centres. Le trajet n'est pas un choix : c'est une **taxe sur les pauvres**, en temps et en argent.
 
+> **Approfondir : le droit à la ville, de Lefebvre à Harvey**
+>
+> Henri Lefebvre (*Le Droit à la ville*, 1968) a lancé l'idée : la ville n'est pas un **stock** d'actifs, c'est l'œuvre de celles et ceux qui l'habitent. David Harvey (*Le Droit à la ville*, 2008) en a fait une revendication **matérialiste** : ce droit est **collectif**, il porte sur ce qu'on **produit** ensemble, pas sur la propriété privée. Harvey relie cela à l'**accumulation par dépossession** : la gentrification n'est pas un « rajeunissement naturel », c'est un transfert de richesse de locataires pauvres vers promoteurs et nouveaux arrivants riches.
+>
+> - Henri Lefebvre, *Le Droit à la ville*, 1968 ; David Harvey, *Le Droit à la ville*, 2008 ; David Harvey, *Le Nouvel Impérialisme*, 2003.
+
+> **Approfondir : la gentrification par le « rent gap »**
+>
+> Neil Smith (*The New Urban Frontier*, 1996) a nommé le moteur : l'**écart de loyer** (*rent gap*) entre ce que le sol rapporte et ce qu'il pourrait rapporter s'il était « revalorisé ». Quand cet écart devient assez grand, investir devient rentable - et les habitants sont chassés. La gentrification n'est donc pas une préférence culturelle : c'est un calcul. Smith parle d'une « ville ** revancharde** » : la punition des pauvres pour la « faute » d'occuper de la valeur. D'où l'importance de la **mise hors marché** : logement social, contrôle des loyers, terres publiques.
+>
+> - Neil Smith, *The New Urban Frontier*, 1996 ; travail sur le *rent gap* et la gentrification.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : logement social](/glossaire#social-housing), [contrôle des loyers](/glossaire#rent-control) et [étalement urbain](/glossaire#urban-sprawl).
+> - [Nebula Forge : la rente locative](/blog/fin-rente-locative-acces-propriete), [la nationalisation du sol](/blog/nationalisation-sol-terre-publique) et [le zonage et la ville marchable](/blog/zonage-pietonnisation-ville-marchable).
+
 ## La stratégie : le droit à la ville
 
 **1. La ville pour les habitant·e·s, pas pour le profit.** Contre la spéculation immobilière : plafonner les loyers, taxer les logements vacants, exproprier les spéculateurs (voir [notre note sur le logement](/blog/mythes-logement-abordable-montreal)).

@@ -66,6 +66,23 @@ Modules existants: Nationalisation (transports, logement), CSGU (logement social
 
 Futur module Urbanisme: taux de piétonnisation, ratio voitures/habitants, espaces verts/quartier, accessibilité transport, score 15-minute city. Chaque curseur modifie santé publique, cohésion sociale, émissions, inégalités spatiales.
 
+> **Approfondir : le design urbain n'est pas neutre**
+>
+> Jane Jacobs (*Déclin et survie des grandes villes américaines*, 1961) a montré qu'un quartier vit par ses **rues**, ses rez-de-chaussée actifs et ses « yeux sur la rue » - contre les grands ensembles et les autoroutes urbaines. Son adversaire, Robert Moses, incarnait la « rénovation » qui **rase** des quartiers pauvres pour tracer des voies rapides : le design est un **choix politique**. Aujourd'hui, la « ville du quart d'heure » subit un sort inverse : récupérée par des théories du complot. Le problème n'est pas l'idée, c'est **qui décide** et pour qui.
+>
+> - Jane Jacobs, *Déclin et survie des grandes villes américaines*, 1961 ; Robert Caro, *The Power Broker*, 1974.
+
+> **Approfondir : qui décide de la ville ?**
+>
+> L'urbanisme est trop souvent **conduit par les promoteurs** : on dessine ce qui se vend, puis on appelle cela « la croissance ». Le contre-modèle existe : **Vienne** (logement social, plus de 60 % des habitant·e·s) et le **budget participatif** de Porto Alegre montrent qu'on peut ouvrir la décision. Le « design » ne suffit pas : il faut **redistribuer le pouvoir** de décider ce qu'on construit, où, et pour qui. Une place piétonne sans logement abordable n'est pas une politique, c'est une **image**.
+>
+> - Ville de Vienne (logement social) ; Porto Alegre, *Orçamento Participativo* (1989+) ; littérature sur la planification participative.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : transport en commun](/glossaire#public-transit), [logement social](/glossaire#social-housing) et [planification démocratique](/glossaire#democratic-planning).
+> - [Nebula Forge : la ville marchable](/blog/zonage-pietonnisation-ville-marchable), [la dictature automobile](/blog/dictature-automobile-routes-transports-lobbys) et [le droit à la ville](/blog/ville-champ-de-bataille-lefebvre-harvey).
+
 ## Ce que la gauche devrait faire pour Montréal
 1. Piétonnisation massive: 50% rues résidentielles en zones 10 km/h sans transit d'ici 2035.
 2. Réseau cyclable intégral: piste protégée sur chaque rue.

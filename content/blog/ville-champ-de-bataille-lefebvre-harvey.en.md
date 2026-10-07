@@ -34,6 +34,23 @@ To this production of space is added a daily alienation: the **commute**. Capita
 
 **The reality**: it is an **imposed** choice - by housing prices, which push workers far from the centres. The commute is not a choice: it is a **tax on the poor**, in time and money.
 
+> **Go deeper: the right to the city, from Lefebvre to Harvey**
+>
+> Henri Lefebvre (*The Right to the City*, 1968) launched the idea: the city is not a **stock** of assets, it is the work of those who inhabit it. David Harvey (*The Right to the City*, 2008) turned it into a **materialist** demand: this right is **collective**, it concerns what we **produce** together, not private property. Harvey links it to **accumulation by dispossession**: gentrification is not a "natural rejuvenation," it is a transfer of wealth from poor tenants to developers and wealthy newcomers.
+>
+> - Henri Lefebvre, *The Right to the City*, 1968; David Harvey, *The Right to the City*, 2008; David Harvey, *The New Imperialism*, 2003.
+
+> **Go deeper: gentrification through the "rent gap"**
+>
+> Neil Smith (*The New Urban Frontier*, 1996) named the engine: the **rent gap** between what land yields and what it could yield if "revalued." When that gap becomes large enough, investing becomes profitable - and residents are driven out. Gentrification is therefore not a cultural preference: it is a calculation. Smith speaks of a "**revanchist** city": punishing the poor for the "crime" of occupying value. Hence the importance of **taking housing out of the market**: social housing, rent control, public land.
+>
+> - Neil Smith, *The New Urban Frontier*, 1996; work on the rent gap and gentrification.
+
+> **Further reading**
+>
+> - [NFW glossary: social housing](/glossaire#social-housing), [rent control](/glossaire#rent-control) and [urban sprawl](/glossaire#urban-sprawl).
+> - [Nebula Forge: ground rent](/blog/fin-rente-locative-acces-propriete), [nationalizing land](/blog/nationalisation-sol-terre-publique) and [zoning and the walkable city](/blog/zonage-pietonnisation-ville-marchable).
+
 ## The strategy: the right to the city
 
 **1. The city for inhabitants, not for profit.** Against real-estate speculation: cap rents, tax vacant homes, expropriate speculators (see [our note on housing](/blog/mythes-logement-abordable-montreal)).

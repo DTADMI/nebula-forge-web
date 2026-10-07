@@ -38,6 +38,23 @@ And it is not just a matter of "privacy". It is a matter of **power**: whoever p
 
 **The reality**: technology is **designed** by and for interests. Surveillance capitalism is not a "bad use" of a neutral tool: it is an entire **business model**, built on extraction. The question is not use, it is **ownership**.
 
+> **Go deeper: surveillance as a business model**
+>
+> Shoshana Zuboff describes the mechanism: capturing our behaviour produces a **behavioural surplus**, which becomes the raw material of a **prediction** sold to advertisers and insurers. It is a power she calls **instrumentarian**: not only observing, but **modifying** conduct. Predictive policing, social scoring, geo-tracking: AI is not merely a calculation tool, it is an **infrastructure of control**. And "innovation" often serves to **extend** that control, not to free us from work.
+>
+> - Shoshana Zuboff, *The Age of Surveillance Capitalism*, 2019; work on predictive policing.
+
+> **Go deeper: AI and work - replacing or disciplining?**
+>
+> AI does not merely "delete" jobs: it **disciplines** workers. Algorithms that rate, assign shifts, evaluate in real time: this is **Taylorism 2.0** (Braverman, 1974), with knowledge and pace transferred from the person to the machine. The real question is therefore not "how many jobs will be destroyed?" but **who controls the tool and to what end**: helping the work, or commanding it?
+>
+> - Harry Braverman, *Labor and Monopoly Capital*, 1974; Kellogg, Valentine and Christin, *Algorithms at Work*, 2020.
+
+> **Further reading**
+>
+> - [NFW glossary: ethical AI](/glossaire#ethical-ai), [data commons](/glossaire#data-commons) and [media literacy](/glossaire#media-literacy).
+> - [Nebula Forge: distillation and AI](/blog/distillation-ia-hypocrisie-capitaliste-imperialiste), [private powers](/blog/pouvoirs-prives-ville-entreprise-cheque-repas) and [essentialist thinking and AI](/blog/pensee-essentialisante-xenophobie-ia).
+
 ## The strategy: take back the digital
 
 **1. Ban extraction.** Drastically regulate data collection: no surveillance without real consent, no data selling. Privacy is a right, not a commodity.

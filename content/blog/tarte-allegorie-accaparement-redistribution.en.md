@@ -70,6 +70,23 @@ The allegory's question is exactly what the Nebula Forge simulator tries to solv
 
 ---
 
+> **Go deeper: allegory as a method (and its rivals)**
+>
+> Allegory is not an ornament: it is **reasoning** made tangible. Plato (the cave), Brecht (epic theatre) and thought experiments use it to show a mechanism at a glance. The most famous liberal one is John Rawls' **veil of ignorance** (1971): imagine you do not know your place, and choose the fairest rule. Hardin's "tragedy of the commons" (1968) is the **inverse** allegory, used to justify privatization - and empirically refuted (Ostrom). Comparing allegories means comparing the **political projects** they serve.
+>
+> - Plato, *The Republic* (the cave); John Rawls, *A Theory of Justice*, 1971; Garrett Hardin, *The Tragedy of the Commons*, 1968; Elinor Ostrom, *Governing the Commons*, 1990.
+
+> **Go deeper: grabbing and redistribution, the orders of magnitude**
+>
+> The allegory holds because the numbers are stubborn. In the 2010s-2020s, the **richest 1%** captured around a **quarter** of income growth in Canada - an order of magnitude documented by the Parliamentary Budget Officer. **Wealth** is even more concentrated, and **fortunes** escape through tax havens (a gap estimated at tens of billions a year in Canada). Note, however: the "pie" is not fixed. We do not redistribute a given quantity, we **change who decides production** - which is why socialism is not reduced to sharing.
+>
+> - Parliamentary Budget Officer of Canada (1% share); Oxfam, reports on inequality; estimates of tax avoidance.
+
+> **Further reading**
+>
+> - [NFW glossary: wealth tax](/glossaire#wealth-tax), [wealth concentration](/glossaire#wealth-concentration) and [inequality (Gini)](/glossaire#gini).
+> - [Nebula Forge: trickle-down](/blog/trickle-down-ruissellement-echec), [GDP, a bad indicator](/blog/pib-absurdite-indicateur-croissance-bien-etre) and [the redistribution simulator](/blog/simulateur-v4-redistribution-quebec-canada).
+
 ## Conclusion
 The Pie has no single answer. That's why it's powerful.
 

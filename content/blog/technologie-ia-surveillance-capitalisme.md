@@ -55,6 +55,23 @@ L'« intelligence artificielle » est le nouveau visage de cette machine. Elle f
 
 **La réalité** : la technologie est **conçue** par et pour des intérêts. Le capitalisme de surveillance n'est pas un « mauvais usage » d'un outil neutre : c'est un **modèle économique** entier, construit sur l'extraction. La question n'est pas l'usage, c'est la **propriété**.
 
+> **Approfondir : la surveillance comme modèle d'affaires**
+>
+> Shoshana Zuboff décrit le mécanisme : capter nos comportements produit un **surplus comportemental**, qui devient la matière première d'une **prédiction** vendue aux annonceurs et aux assureurs. C'est un pouvoir qu'elle appelle **instrumentarien** : pas seulement observer, mais **modifier** les conduites. Police prédictive, notation sociale, traçage géographique : l'IA n'est pas qu'un outil de calcul, c'est une **infrastructure de contrôle**. Et « l'innovation » sert souvent à **étendre** ce contrôle, pas à nous libérer du travail.
+>
+> - Shoshana Zuboff, *L'Âge du capitalisme de surveillance*, 2019 ; travaux sur la police prédictive.
+
+> **Approfondir : l'IA et le travail - remplacer ou discipliner ?**
+>
+> L'IA ne se contente pas de « supprimer » des emplois : elle **discipline** les travailleur·e·s. Algorithmes qui notent, qui assignent les quarts, qui évaluent en temps réel : c'est le **taylorisme 2.0** (Braverman, 1974), le savoir et le rythme transférés de la personne à la machine. La vraie question n'est donc pas « combien d'emplois seront détruits ? », mais **qui contrôle l'outil et pour quoi faire** : aider le travail, ou le commander ?
+>
+> - Harry Braverman, *Travail et capital monopoliste*, 1974 ; Kellogg, Valentine et Christin, *Algorithms at Work*, 2020.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : IA éthique](/glossaire#ethical-ai), [communs de données](/glossaire#data-commons) et [littératie médiatique](/glossaire#media-literacy).
+> - [Nebula Forge : la distillation et l'IA](/blog/distillation-ia-hypocrisie-capitaliste-imperialiste), [les pouvoirs privés](/blog/pouvoirs-prives-ville-entreprise-cheque-repas) et [la pensée essentialisante et l'IA](/blog/pensee-essentialisante-xenophobie-ia).
+
 ## La stratégie : reprendre le numérique
 
 **1. Interdire l'extraction.** Règlementer drastiquement la collecte de données : pas de surveillance sans consentement réel, pas de vente de données. La vie privée est un droit, pas une marchandise.

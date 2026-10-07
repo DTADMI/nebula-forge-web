@@ -117,6 +117,23 @@ Les modules CSGU (salaire à vie), Nationalisation, Coopérative, Job Guarantee 
 
 ---
 
+> **Approfondir : l'allégorie comme méthode (et ses concurrentes)**
+>
+> L'allégorie n'est pas un ornement : c'est un **raisonnement** rendu sensible. Platon (la caverne), Brecht (le théâtre épique) et les expériences de pensée s'en servent pour montrer un mécanisme d'un seul coup d'œil. La plus célèbre, libérale, est le **voile d'ignorance** de John Rawls (1971) : imaginez que vous ignorez votre place, et choisissez la règle la plus juste. La « tragédie des communs » de Hardin (1968) est une allégorie **inverse**, qui sert à justifier la privatisation - et que l'empirie a réfutée (Ostrom). Comparer les allégories, c'est comparer les **projets politiques** qu'elles servent.
+>
+> - Platon, *La République* (la caverne) ; John Rawls, *Théorie de la justice*, 1971 ; Garrett Hardin, *The Tragedy of the Commons*, 1968 ; Elinor Ostrom, *Governing the Commons*, 1990.
+
+> **Approfondir : accaparement et redistribution, les ordres de grandeur**
+>
+> L'allégorie tient parce que les chiffres sont têtus. Dans les années 2010-2020, le **1 % le plus riche** a capté autour d'un **quart** de la croissance du revenu au Canada - un ordre de grandeur que le Directeur parlementaire du budget a documenté. Le **patrimoine** est encore plus concentré, et la **fortune** s'évade par les paradis fiscaux (écart estimé à des dizaines de milliards par année au Canada). Attention, pourtant : la « tarte » n'est pas fixe. On ne redistribue pas une quantité donnée, on **change qui décide de la production** - c'est pourquoi le socialisme ne se réduit pas à un partage.
+>
+> - Directeur parlementaire du budget du Canada (part du 1 %) ; Oxfam, rapports sur les inégalités ; estimations de l'évitement fiscal.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : impôt sur la fortune](/glossaire#wealth-tax), [concentration de la richesse](/glossaire#wealth-concentration) et [inégalités (Gini)](/glossaire#gini).
+> - [Nebula Forge : le ruissellement](/blog/trickle-down-ruissellement-echec), [le PIB, mauvais indicateur](/blog/pib-absurdite-indicateur-croissance-bien-etre) et [le simulateur de redistribution](/blog/simulateur-v4-redistribution-quebec-canada).
+
 ## Conclusion
 
 L'allégorie de la tarte n'a pas de réponse unique. C'est pour ça qu'elle est puissante.

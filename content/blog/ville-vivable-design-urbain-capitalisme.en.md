@@ -58,6 +58,23 @@ Existing modules: Nationalization (transit, housing), CSGU (makes social housing
 
 A future Urbanism module will model: pedestrianization rate, car-to-resident ratio, green space per neighborhood, transit accessibility, 15-minute city scores. Each slider changes public health, social cohesion, emissions, and spatial inequality indicators.
 
+> **Go deeper: urban design is not neutral**
+>
+> Jane Jacobs (*The Death and Life of Great American Cities*, 1961) showed that a neighbourhood lives through its **streets**, active ground floors and "eyes on the street" - against large housing blocks and urban highways. Her adversary, Robert Moses, embodied the "renewal" that **razes** poor neighbourhoods to cut expressways: design is a **political choice**. Today, the "15-minute city" suffers the opposite fate: recuperated by conspiracy theories. The problem is not the idea, it is **who decides** and for whom.
+>
+> - Jane Jacobs, *The Death and Life of Great American Cities*, 1961; Robert Caro, *The Power Broker*, 1974.
+
+> **Go deeper: who decides the city?**
+>
+> Urban planning is too often **developer-driven**: what sells is drawn, then called "growth." The counter-model exists: **Vienna** (social housing, over 60% of residents) and Porto Alegre's **participatory budgeting** show the decision can be opened. "Design" is not enough: we must **redistribute the power** to decide what is built, where and for whom. A pedestrian square without affordable housing is not a policy, it is an **image**.
+>
+> - City of Vienna (social housing); Porto Alegre, *Orçamento Participativo* (1989+); literature on participatory planning.
+
+> **Further reading**
+>
+> - [NFW glossary: public transit](/glossaire#public-transit), [social housing](/glossaire#social-housing) and [democratic planning](/glossaire#democratic-planning).
+> - [Nebula Forge: the walkable city](/blog/zonage-pietonnisation-ville-marchable), [the automobile dictatorship](/blog/dictature-automobile-routes-transports-lobbys) and [the right to the city](/blog/ville-champ-de-bataille-lefebvre-harvey).
+
 ## What the Left Should Do for Montreal
 1. Massive pedestrianization: 50% of residential streets at 10 km/h no transit by 2035.
 2. Full cycling network: protected bike lanes on every street. Dutch model.
