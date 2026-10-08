@@ -58,3 +58,28 @@ Note : le comparatif QS/PQ ne s'applique **qu'à la note sur la victoire du PQ**
   une source fiable les fournit ; sinon, on l'écrit explicitement.
 - Les articles politiques distinguent **promesse**, **action** et **impact**, et
   signalent l'incertitude.
+
+## Lot du 2026-10-08 : articles demandes (lois et societe)
+
+Demande utilisateur groupee autour des **propositions de loi** et de la
+**societe**. Aucun brouillon n'existait : le pipeline de pre-redaction locale est
+desactive depuis la correction de l'incident de gel (opt-in, defaut off), donc le
+sidecar ne pre-redige plus. Les articles sont ecrits directement, sources
+primaires citees.
+
+| # | Sujet | Slug | Statut |
+| --- | --- | --- | --- |
+| 1 | Stop Killing Games, preservation des jeux, propositions de lois | `stop-killing-games-jeux-video-preservation-lois` | ✅ ecrit (FR+EN) |
+| 2 | Prescription acquisitive / usucapion / adverse possession | `prescription-acquisitive-usucapion-adverse-possession-lois` | ✅ ecrit (FR+EN) |
+| 3 | Feminicides racistes, intersections genre/race, lois | `feminicides-racistes-intersections-lois-justice` | ✅ ecrit (FR+EN) |
+| 4 | Systeme educatif, homeschooling, gratuite, bourses, programmes vs besoins + lois | - | ⏳ a faire |
+| 5 | Cout de la non-gestion des problemes sociaux (liste et exemples) | - | ⏳ a faire |
+| 6 | Du culte des ancetres au culte de divinites (cranes, agence, heros, neutralite morale) | - | ⏳ a faire |
+| 7 | Arrogance et hubris du recit historique euro-centre | - | ⏳ a faire |
+| 8 | L'histoire humaine est faite de migrations | - | ⏳ a faire |
+| 9 | Ajout a l'article sur la penurie manufacturee : le ressentiment dans les files | - | ⏳ a faire (edition) |
+| 10 | Rituels d'apaisement et de desamorcage sociaux (middle management, greves) | - | ⏳ a faire |
+
+Regle de redaction appliquee : frontmatter NFW complet, bloc `Approfondir`, bloc
+`Pour aller plus loin`, sources primaires, parite FR/EN, et lien simulateur pour
+les categories de politique. Verification : `pnpm check:blog` (garde-fou complet).
