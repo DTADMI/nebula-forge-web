@@ -94,7 +94,7 @@ Le choix n'est pas « garder ou supprimer ». C'est **séparer deux usages** que
 
 **Encadrer la fonction de capture.** Pour se protéger des occupations abusives, la réponse saine n'est pas d'allonger le délai à l'infini, mais d'exiger des **signaux publics** : paiement de taxes, entretien visible, notification aux propriétaires inscrits, et un **délai de contestation clair** pendant lequel le propriétaire peut agir.
 
-**Rendre le titre vivant.** Le vrai remède à long terme est de **tenir les registres à jour** : un cadastre exact, des successions réglées, des droits autochtones reconnus. Là où le titre est fiable, la prescription acquisitive devient ce qu'elle aurait toujours dû être : un filet de sécurité, pas un mode d'acquisition.
+**Rendre le titre vivant.** Le vrai remède à long terme est de **tenir les registres à jour** : un cadastre exact, des successions réglées, des droits autochtones reconnus. Là où le titre est fiable, la prescription acquisitive devient ce qu'elle aurait toujours dû être : un filet de sécurité, pas un mode d'acquisition. C'est, en creux, une [réforme foncière](/glossaire#land-reform) qui ne dit pas son nom.
 
 Ces règles ne sont pas tombées du ciel : elles sont écrites par des élu·e·s. Ce que chaque parti propose en matière de logement, de fiscalité et de droits se compare au [simulateur fédéral](/simulateur-federal).
 

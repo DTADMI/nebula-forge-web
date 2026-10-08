@@ -96,7 +96,7 @@ Aucun de ces principes n'oblige un éditeur à maintenir un serveur à vie. Ils 
 
 Le refus du 16 juin 2026 n'est pas anodin : il dit, en langage administratif, que la vente d'un bien numérique durable ne crée pas d'obligation durable. L'ICE a prouvé que plus d'un million de personnes pensent le contraire, dans 24 pays.
 
-Le combat se déplace désormais vers le Digital Fairness Act et vers le législatif national. C'est le moment où la pression citoyenne compte le plus : entre le code volontaire que personne ne contrôle et la loi qui engage, il y a le même écart qu'entre l'espoir et le droit. Le mouvement existe pour fermer cet écart.
+Le combat se déplace désormais vers le Digital Fairness Act et vers le législatif national. C'est le moment où la pression citoyenne compte le plus : entre le code volontaire que personne ne contrôle et la loi qui engage, il y a le même écart qu'entre l'espoir et le droit. Le mouvement existe pour fermer cet écart. Le jeu video appartient au patrimoine commun numerique, ce que le glossaire appelle les [donnees comme communs](/glossaire#data-commons) : ce qui s'eteint ne se rallume pas.
 
 > **Approfondir : comment vérifier qu'un jeu est déjà « mort » ?**
 >

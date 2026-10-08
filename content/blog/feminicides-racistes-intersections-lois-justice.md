@@ -42,7 +42,7 @@ Mais « toutes les femmes » est une catégorie trop large. Dès qu'on croise le
 
 Trois mécanismes, bien identifiés par les chercheur·euse·s :
 
-**Le tri policier et judiciaire.** Une plainte déposée par une femme autochtone, noire ou sans statut est moins souvent traitée comme une urgence. Au Canada, l'enquête nationale a nommé explicitement la défaillance de la police et du système de justice criminelle.
+**Le tri policier et judiciaire.** Une plainte déposée par une femme autochtone, noire ou sans statut est moins souvent traitée comme une urgence. Au Canada, l'enquête nationale a nommé explicitement la défaillance de la police et du système de justice criminelle. C'est l'argument le plus solide en faveur d'[alternatives à la police](/glossaire#alternatives-to-police) pour les situations de détresse, et d'un accompagnement communautaire autonome.
 
 **La hiérarchie médiatique.** Une disparition autochtone ou une morte travailleuse du sexe fait moins de manchettes. Ce qui n'est pas couvert ne devient pas un problème public, et ce qui n'est pas un problème public ne devient pas une priorité budgétaire.
 
