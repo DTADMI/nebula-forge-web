@@ -17,7 +17,7 @@ excerptEn: "A $45 fine for crossing a street under construction in Verdun. A
   real role of the police."
 category: Democracy & Society
 date: 2026-10-04
-status: draft
+status: published
 slug: police-jaywalking-controle-capital
 ---
 
@@ -76,6 +76,8 @@ And this is exactly what the system counts on.
 The ticketing machine works because most people pay without arguing. Contesting a ticket means taking a risk: time, energy, anxiety, and the possibility of losing anyway. The cost-benefit calculation, for an individual, almost always leans toward paying. The system knows this. It is designed for it.
 
 It is a form of regressive taxation. $45 doesn't weigh the same on everyone. For some, it's an annoyance. For others, it's a missed meal, a bill that won't be paid. And since poor neighborhoods are more surveilled than rich ones, it is the most precarious who pay the most.
+
+> **Simulator**: measure these choices with the [simulator](/simulateur-municipal).
 
 > **Further reading**
 >

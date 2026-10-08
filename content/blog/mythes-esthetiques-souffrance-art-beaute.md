@@ -14,7 +14,7 @@ excerptEn: "The cursed artist, painful beauty, genius born from misery: these
   Botox, here is how suffering was aestheticized - and who benefits."
 category: Culture & Médias
 date: 2026-10-04
-status: draft
+status: published
 slug: mythes-esthetiques-souffrance-art-beaute
 ---
 

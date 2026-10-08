@@ -17,7 +17,7 @@ excerptEn: "From Spartacus to Mandela, the history of revolutions is told as a
   functions, and how to break free."
 category: Philosophie politique
 date: 2026-10-04
-status: draft
+status: published
 slug: mythe-leaders-figures-messianiques-mouvements-sociaux
 ---
 
@@ -76,6 +76,8 @@ Cette idée est fausse à trois niveaux.
 **Ensuite, elle nie l'action collective.** Aucune révolution n'a été faite par une personne seule. Chaque « grand homme » ou « grande femme » de l'histoire est porté·e par des milliers ou des millions d'anonymes qui ont organisé, manifesté, combattu, produit, soigné, transmis. Le mythe du leader est une opération d'effacement : il retire de l'histoire celles et ceux qui l'ont faite.
 
 **Enfin, elle déresponsabilise.** Si seuls des êtres d'exception peuvent changer le monde, alors les gens ordinaires n'ont pas à essayer. Le mythe du leader est une machine à produire de la passivité : il nous dit « attendez le sauveur » au lieu de « organisez-vous ». C'est exactement sa fonction politique.
+
+> **Simulateur** : mesurez ces choix avec le [simulateur](/simulateur-federal).
 
 > **Pour aller plus loin**
 >

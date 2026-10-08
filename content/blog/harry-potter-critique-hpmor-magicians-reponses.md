@@ -19,7 +19,7 @@ excerptEn: "Harry Potter captivated a generation. But in hindsight, its
   unresolved."
 category: Culture & Médias
 date: 2026-10-04
-status: draft
+status: published
 slug: harry-potter-critique-hpmor-magicians-reponses
 ---
 

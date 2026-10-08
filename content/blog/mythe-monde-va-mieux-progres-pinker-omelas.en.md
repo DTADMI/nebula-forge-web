@@ -16,7 +16,7 @@ excerptEn: "\"Everything is getting better: we live longer, we're less poor, we
   neither guaranteed nor innocent."
 category: Political Philosophy
 date: 2026-10-04
-status: draft
+status: published
 slug: mythe-monde-va-mieux-progres-pinker-omelas
 ---
 
@@ -105,6 +105,8 @@ This abundance is materially possible. The wealth exists -- it is just concentra
 > Ursula K. Le Guin's story (*The Ones Who Walk Away from Omelas*, 1973) describes a happy city whose entire happiness rests on the suffering of one **imprisoned child**. The moral is disturbing: an order that produces good can be accepted **as long as we do not see** who pays the price. It is the exact image of our "better" world: the North's comfort rests on the South's underpaid labour, on extraction, and on lives the statistics do not count. Some "walk away from Omelas" - refuse. That is a political position, not an escape: **refusing a happiness built on others' misery**.
 >
 > - Ursula K. Le Guin, *The Ones Who Walk Away from Omelas*, 1973.
+
+> **Simulator**: measure these choices with the [simulator](/simulateur-federal).
 
 > **Further reading**
 >

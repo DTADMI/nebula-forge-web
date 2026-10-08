@@ -16,7 +16,7 @@ excerptEn: "From Spartacus to Mandela, the history of revolutions is told as a
   functions, and how to break free."
 category: Political Philosophy
 date: 2026-10-04
-status: draft
+status: published
 slug: mythe-leaders-figures-messianiques-mouvements-sociaux
 ---
 
@@ -75,6 +75,8 @@ This idea is false on three levels.
 **Second, it denies collective action.** No revolution has ever been made by a single person. Every "great man" or "great woman" of history is carried by thousands or millions of anonymous people who organized, demonstrated, fought, produced, healed, transmitted. The leader myth is an operation of erasure: it removes from history those who made it.
 
 **Third, it disempowers.** If only exceptional beings can change the world, then ordinary people need not try. The leader myth is a machine for producing passivity: it tells us "wait for the savior" instead of "organize yourselves." This is exactly its political function.
+
+> **Simulator**: measure these choices with the [simulator](/simulateur-federal).
 
 > **Further reading**
 >

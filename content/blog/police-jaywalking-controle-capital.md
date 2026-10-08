@@ -17,7 +17,7 @@ excerptEn: "A $45 fine for crossing a street under construction in Verdun. A
   real role of the police."
 category: Démocratie & Société
 date: 2026-10-04
-status: draft
+status: published
 slug: police-jaywalking-controle-capital
 ---
 
@@ -76,6 +76,8 @@ Et c'est exactement sur cela que le système compte.
 La machine à amendes fonctionne parce que la plupart des gens paient sans discuter. Contester une contravention, c'est prendre un risque : temps, énergie, anxiété, et la possibilité de perdre quand même. Le calcul coût-bénéfice, pour un individu, penche presque toujours vers le paiement. Le système le sait. Il est conçu pour cela.
 
 C'est une forme de taxation régressive. Les 45 $ ne pèsent pas de la même manière sur tout le monde. Pour certain·e·s, c'est une contrariété. Pour d'autres, c'est un repas qui manque, une facture qui ne sera pas payée. Et comme les quartiers pauvres sont plus surveillés que les quartiers riches, ce sont les plus précaires qui paient le plus.
+
+> **Simulateur** : mesurez ces choix avec le [simulateur](/simulateur-municipal).
 
 > **Pour aller plus loin**
 >

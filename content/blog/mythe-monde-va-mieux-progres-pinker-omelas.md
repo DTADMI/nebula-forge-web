@@ -17,7 +17,7 @@ excerptEn: "\"Everything is getting better: we live longer, we're less poor, we
   neither guaranteed nor innocent."
 category: Philosophie politique
 date: 2026-10-04
-status: draft
+status: published
 slug: mythe-monde-va-mieux-progres-pinker-omelas
 ---
 
@@ -106,6 +106,8 @@ Cette abondance est matériellement possible. Les richesses existent - elles son
 > La nouvelle d'Ursula K. Le Guin (*Ceux qui partent d'Omelas*, 1973) décrit une cité heureuse dont tout le bonheur repose sur la souffrance d'un **enfant enfermé**. La morale est dérangeante : on peut accepter un ordre qui produit du bien **tant qu'on ne voit pas** qui en paie le prix. C'est l'image exacte de notre monde « meilleur » : le confort du Nord repose sur le travail mal payé du Sud, sur l'extraction et sur des vies que les statistiques ne comptent pas. Certains « partent d'Omelas » - n'acceptent pas. C'est une position politique, pas une fuite : **refuser un bonheur assis sur le malheur d'autrui**.
 >
 > - Ursula K. Le Guin, *Ceux qui partent d'Omelas*, 1973.
+
+> **Simulateur** : mesurez ces choix avec le [simulateur](/simulateur-federal).
 
 > **Pour aller plus loin**
 >
