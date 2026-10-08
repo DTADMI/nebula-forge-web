@@ -79,6 +79,8 @@ primaires citees.
 | 8 | L'histoire humaine est faite de migrations | - | ⏳ a faire |
 | 9 | Ajout a l'article sur la penurie manufacturee : le ressentiment dans les files | - | ⏳ a faire (edition) |
 | 10 | Rituels d'apaisement et de desamorcage sociaux (middle management, greves) | - | ⏳ a faire |
+| 11 | Community land trust / fiducie fonciere communautaire | `community-land-trust-fiducie-fonciere-communautaire-logement` | ✅ ecrit (FR+EN) |
+| 12 | Libraries of Things (bibliotheques d'objets) | `libraries-of-things-bibliotheques-objets-partage-propriete` | ✅ ecrit (FR+EN) |
 
 Regle de redaction appliquee : frontmatter NFW complet, bloc `Approfondir`, bloc
 `Pour aller plus loin`, sources primaires, parite FR/EN, et lien simulateur pour
