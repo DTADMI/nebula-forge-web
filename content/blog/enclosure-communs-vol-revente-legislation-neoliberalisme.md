@@ -151,6 +151,8 @@ Un programme matérialiste répond à la recette, étape par étape :
 
 **5. Contre la dépossession permanente → la contre-hégémonie.** Gramsci encore : construire des communs réels (coopératives, jardins communautaires, logiciels libres, régies publiques de l'eau) qui démontrent, ici et maintenant, qu'une autre économie existe.
 
+**6. Contre la clôture numérique → le double pouvoir.** Les plateformes (Amazon, Uber, YouTube) sont les clôtures d'aujourd'hui : elles ne produisent pas, elles prélèvent une rente sur celles et ceux qui opèrent sur leur fief. C'est le « technoféodalisme » décrit par l'économiste Yanis Varoufakis. Face à cela, l'essayiste Eric Rosenfield propose de construire un **double pouvoir** : des institutions parallèles (coopératives de travailleurs, fiducies foncières communautaires, jardins d'outils, mutuelles d'entraide) qui rendent la classe possédante progressivement inutile. La leçon du plan Meidner en Suède (1982-1991, fonds des salariés privatisé après le retour de la droite) est nette : réformer le capitalisme pas à pas ne tient pas si l'on ne construit pas, en même temps, le pouvoir qui doit le remplacer.
+
 La leçon de cinq siècles est simple : **ce qui a été volé peut être repris.** Les communs n'ont pas disparu - ils ont été volés. Et un vol, même légiféré, reste un vol.
 
 ## Explorez dans le simulateur

@@ -128,6 +128,8 @@ A materialist program answers the recipe, step by step:
 
 **5. Against permanent dispossession -> counter-hegemony.** Gramsci again: build real commons (cooperatives, community gardens, free software, public water utilities) that demonstrate, here and now, that another economy exists.
 
+**6. Against digital enclosure -> dual power.** Platforms (Amazon, Uber, YouTube) are today's enclosures: they do not produce, they extract rent from those operating on their fief. This is the "technofeudalism" described by economist Yanis Varoufakis. Against it, essayist Eric Rosenfield proposes building **dual power**: parallel institutions (worker cooperatives, community land trusts, tool libraries, mutual-aid networks) that make the owning class progressively unnecessary. The lesson of Sweden's Meidner Plan (1982-1991, the wage-earner fund privatised after the right returned) is clear: reforming capitalism step by step does not hold if, at the same time, you do not build the power meant to replace it.
+
 The lesson of five centuries is simple: **what was stolen can be taken back.** The commons did not disappear - they were stolen. And theft, even legislated, remains theft.
 
 ## Explore in the simulator
