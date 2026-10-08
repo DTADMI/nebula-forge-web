@@ -223,7 +223,7 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
       "Worldbuilding Engine",
     ],
     technologies: ["Next.js", "Prisma", "Supabase", "PostgreSQL"],
-    links: [{ label: "Explore Ascent Legacy", url: "https://ascentlegacy.org" }],
+    links: [{ label: "Explore Ascent Legacy", url: "https://www.ascentlegacy.ca" }],
     featureFlagId: "project_ascentlegacy",
     isActive: true,
     sortOrder: 10,

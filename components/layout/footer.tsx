@@ -22,7 +22,7 @@ export default function Footer() {
     () => ({
       [t("footer.products")]: [
         { label: "QuestHunt", href: "https://questhunt.app", external: true },
-        { label: "Ascent Legacy", href: "https://ascentlegacy.org", external: true },
+        { label: "Ascent Legacy", href: "https://www.ascentlegacy.ca", external: true },
         { label: t("nav.products"), href: "/upcoming" },
         { label: t("nav.blog"), href: "/blog" },
       ],
