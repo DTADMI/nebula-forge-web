@@ -147,8 +147,8 @@
 | 791 | 2024-05-30 | Projet de loi C-64, Loi concernant l'assurance médicaments (amendement à l'étape du rapport) | Failed | 130 | 169 | 8 | 44-1/C-64 |
 | 790 | 2024-05-29 | 2e lecture du projet de loi C-356, Loi concernant les paiements versés par le Canada et les exigences en matière de logement et modifiant certaines lois | Failed | 117 | 203 | 8 | 44-1/C-356 |
 | 789 | 2024-05-29 | 2e lecture du projet de loi C-368, Loi modifiant la Loi sur les aliments et drogues (produits de santé naturels) | Passed | 171 | 146 | 8 | 44-1/C-368 |
-| 788 | 2024-05-29 | 3e lecture et adoption du projet de loi C-49, Loi modifiant la Loi de mise en œuvre de l'Accord atlantique Canada — Terre-Neuve-et-Labrador et la Loi de mise en œuvre de l'Accord Canada — Nouvelle-Écosse sur les hydrocarbures extracôtiers et apportant des modifications corrélatives à d'autres lois | Passed | 176 | 144 | 8 | 44-1/C-49 |
-| 787 | 2024-05-29 | Projet de loi C-49, Loi modifiant la Loi de mise en œuvre de l'Accord atlantique Canada — Terre-Neuve-et-Labrador et la Loi de mise en œuvre de l'Accord Canada — Nouvelle-Écosse sur les hydrocarbures extracôtiers et apportant des modifications corrélatives à d'autres lois (nouveau renvoi à un comité) | Failed | 116 | 205 | 8 | 44-1/C-49 |
+| 788 | 2024-05-29 | 3e lecture et adoption du projet de loi C-49, Loi modifiant la Loi de mise en œuvre de l'Accord atlantique Canada - Terre-Neuve-et-Labrador et la Loi de mise en œuvre de l'Accord Canada - Nouvelle-Écosse sur les hydrocarbures extracôtiers et apportant des modifications corrélatives à d'autres lois | Passed | 176 | 144 | 8 | 44-1/C-49 |
+| 787 | 2024-05-29 | Projet de loi C-49, Loi modifiant la Loi de mise en œuvre de l'Accord atlantique Canada - Terre-Neuve-et-Labrador et la Loi de mise en œuvre de l'Accord Canada - Nouvelle-Écosse sur les hydrocarbures extracôtiers et apportant des modifications corrélatives à d'autres lois (nouveau renvoi à un comité) | Failed | 116 | 205 | 8 | 44-1/C-49 |
 | 786 | 2024-05-28 | Renvoi à un comité d’une question de privilège | Failed | 142 | 168 | 12 | - |
 | 785 | 2024-05-28 | 3e lecture et adoption du projet de loi C-59, Loi portant exécution de certaines dispositions de l'énoncé économique de l'automne déposé au Parlement le 21 novembre 2023 et de certaines dispositions du budget déposé au Parlement le 28 mars 2023 (Articles 323 à 341) | Passed | 175 | 144 | 12 | 44-1/C-59 |
 | 784 | 2024-05-28 | 3e lecture et adoption du projet de loi C-59, Loi portant exécution de certaines dispositions de l'énoncé économique de l'automne déposé au Parlement le 21 novembre 2023 et de certaines dispositions du budget déposé au Parlement le 28 mars 2023 (Articles 320 à 322) | Passed | 318 | 0 | 12 | 44-1/C-59 |
@@ -163,7 +163,7 @@
 | 775 | 2024-05-28 | Motion de clôture | Passed | 172 | 145 | 12 | - |
 | 774 | 2024-05-27 | 3e lecture et adoption du projet de loi C-58, Loi modifiant le Code canadien du travail et le Règlement de 2012 sur le Conseil canadien des relations industrielles | Passed | 316 | 0 | 4 | 44-1/C-58 |
 | 773 | 2024-05-27 | Motion de l’opposition (Intrusions fédérales dans les champs de compétence exclusifs du Québec et des provinces) | Failed | 149 | 172 | 4 | - |
-| 772 | 2024-05-27 | Attribution de temps pour le projet de loi C-49, Loi modifiant la Loi de mise en œuvre de l'Accord atlantique Canada — Terre-Neuve-et-Labrador et la Loi de mise en œuvre de l'Accord Canada — Nouvelle-Écosse sur les hydrocarbures extracôtiers et apportant des modifications corrélatives à d'autres lois | Passed | 170 | 147 | 4 | 44-1/C-49 |
+| 772 | 2024-05-27 | Attribution de temps pour le projet de loi C-49, Loi modifiant la Loi de mise en œuvre de l'Accord atlantique Canada - Terre-Neuve-et-Labrador et la Loi de mise en œuvre de l'Accord Canada - Nouvelle-Écosse sur les hydrocarbures extracôtiers et apportant des modifications corrélatives à d'autres lois | Passed | 170 | 147 | 4 | 44-1/C-49 |
 | 771 | 2024-05-22 | Affaires émanant du gouvernement no 39 (Délibérations sur le projet de loi C-64, Loi concernant l'assurance médicaments) | Passed | 166 | 140 | 8 | - |
 | 770 | 2024-05-22 | Affaires émanant du gouvernement no 39 (Délibérations sur le projet de loi C-64, Loi concernant l'assurance médicaments) (amendement) | Failed | 141 | 167 | 8 | - |
 | 769 | 2024-05-22 | Motion de clôture | Passed | 166 | 144 | 8 | - |
@@ -185,7 +185,7 @@
 | 753 | 2024-05-07 | 2e lecture du projet de loi C-64, Loi concernant l'assurance médicaments | Passed | 177 | 148 | 2 | 44-1/C-64 |
 | 752 | 2024-05-07 | 2e lecture du projet de loi C-64, Loi concernant l'assurance médicaments (amendement motivé) | Failed | 151 | 176 | 2 | 44-1/C-64 |
 | 751 | 2024-05-06 | Attribution de temps pour le projet de loi C-64, Loi concernant l'assurance médicaments | Passed | 180 | 147 | 0 | 44-1/C-64 |
-| 750 | 2024-05-02 | Adoption à l’étape du rapport du projet de loi C-49, Loi modifiant la Loi de mise en œuvre de l'Accord atlantique Canada — Terre-Neuve-et-Labrador et la Loi de mise en œuvre de l'Accord Canada — Nouvelle-Écosse sur les hydrocarbures extracôtiers et apportant des modifications corrélatives à d'autres lois | Passed | 177 | 142 | 2 | 44-1/C-49 |
+| 750 | 2024-05-02 | Adoption à l’étape du rapport du projet de loi C-49, Loi modifiant la Loi de mise en œuvre de l'Accord atlantique Canada - Terre-Neuve-et-Labrador et la Loi de mise en œuvre de l'Accord Canada - Nouvelle-Écosse sur les hydrocarbures extracôtiers et apportant des modifications corrélatives à d'autres lois | Passed | 177 | 142 | 2 | 44-1/C-49 |
 | 749 | 2024-05-02 | Motion des voies et moyens no 24 | Passed | 176 | 150 | 2 | - |
 | 748 | 2024-05-02 | Motion visant à passer à l’Ordre du jour | Passed | 176 | 147 | 2 | - |
 | 747 | 2024-05-01 | Politique budgétaire | Passed | 172 | 150 | 4 | - |
@@ -505,8 +505,8 @@
 | 433 | 2023-10-25 | Affaires émanant des députés M-79 (Modifications au Règlement) | Failed | 55 | 269 | 6 | - |
 | 432 | 2023-10-25 | Affaires émanant des députés M-79 (Modifications au Règlement) (amendement) | Failed | 54 | 269 | 6 | - |
 | 431 | 2023-10-25 | 3e lecture et adoption du projet de loi C-284, Loi prévoyant l’élaboration d’une stratégie nationale sur les soins oculaires | Passed | 324 | 0 | 6 | 44-1/C-284 |
-| 430 | 2023-10-25 | 3e lecture et adoption du projet de loi C-280, Loi modifiant la Loi sur la faillite et l’insolvabilité et la Loi sur les arrangements avec les créanciers des compagnies (fiducie réputée — fruits et légumes périssables) | Passed | 320 | 1 | 6 | 44-1/C-280 |
-| 429 | 2023-10-25 | 3e lecture et adoption du projet de loi C-252, Loi modifiant la Loi sur les aliments et drogues (interdiction — publicité d'aliments et de boissons destinée aux enfants) | Passed | 208 | 116 | 6 | 44-1/C-252 |
+| 430 | 2023-10-25 | 3e lecture et adoption du projet de loi C-280, Loi modifiant la Loi sur la faillite et l’insolvabilité et la Loi sur les arrangements avec les créanciers des compagnies (fiducie réputée - fruits et légumes périssables) | Passed | 320 | 1 | 6 | 44-1/C-280 |
+| 429 | 2023-10-25 | 3e lecture et adoption du projet de loi C-252, Loi modifiant la Loi sur les aliments et drogues (interdiction - publicité d'aliments et de boissons destinée aux enfants) | Passed | 208 | 116 | 6 | 44-1/C-252 |
 | 428 | 2023-10-23 | 2e lecture du projet de loi C-50, Loi concernant la responsabilité, la transparence et la mobilisation à l'appui de la création d'emplois durables pour les travailleurs et de la croissance économique dans une économie carboneutre | Passed | 175 | 144 | 6 | 44-1/C-50 |
 | 427 | 2023-10-19 | Attribution de temps pour le projet de loi C-50, Loi concernant la responsabilité, la transparence et la mobilisation à l'appui de la création d'emplois durables pour les travailleurs et de la croissance économique dans une économie carboneutre | Passed | 175 | 146 | 0 | 44-1/C-50 |
 | 426 | 2023-10-18 | 2e lecture du projet de loi C-320, Loi modifiant la Loi sur le système correctionnel et la mise en liberté sous condition (communication de renseignements à la victime) | Passed | 328 | 0 | 4 | 44-1/C-320 |
@@ -515,9 +515,9 @@
 | 423 | 2023-10-18 | 2e lecture du projet de loi C-314, Loi modifiant le Code criminel (aide médicale à mourir) | Failed | 150 | 167 | 4 | 44-1/C-314 |
 | 422 | 2023-10-18 | 2e lecture du projet de loi C-319, Loi modifiant la Loi sur la sécurité de la vieillesse (montant de la pleine pension) | Passed | 173 | 155 | 4 | 44-1/C-319 |
 | 421 | 2023-10-18 | Motion de l’opposition (Plan financier) | Failed | 148 | 181 | 4 | - |
-| 420 | 2023-10-17 | 2e lecture du projet de loi C-49, Loi modifiant la Loi de mise en œuvre de l'Accord atlantique Canada — Terre-Neuve-et-Labrador et la Loi de mise en œuvre de l'Accord Canada — Nouvelle-Écosse sur les hydrocarbures extracôtiers et apportant des modifications corrélatives à d'autres lois | Passed | 210 | 113 | 4 | 44-1/C-49 |
-| 419 | 2023-10-17 | 2e lecture du projet de loi C-49, Loi modifiant la Loi de mise en œuvre de l'Accord atlantique Canada — Terre-Neuve-et-Labrador et la Loi de mise en œuvre de l'Accord Canada — Nouvelle-Écosse sur les hydrocarbures extracôtiers et apportant des modifications corrélatives à d'autres lois (amendement motivé) | Failed | 114 | 209 | 4 | 44-1/C-49 |
-| 418 | 2023-10-16 | Attribution de temps pour le projet de loi C-49, Loi modifiant la Loi de mise en œuvre de l'Accord atlantique Canada — Terre-Neuve-et-Labrador et la Loi de mise en œuvre de l'Accord Canada — Nouvelle-Écosse sur les hydrocarbures extracôtiers et apportant des modifications corrélatives à d'autres lois | Passed | 177 | 149 | 4 | 44-1/C-49 |
+| 420 | 2023-10-17 | 2e lecture du projet de loi C-49, Loi modifiant la Loi de mise en œuvre de l'Accord atlantique Canada - Terre-Neuve-et-Labrador et la Loi de mise en œuvre de l'Accord Canada - Nouvelle-Écosse sur les hydrocarbures extracôtiers et apportant des modifications corrélatives à d'autres lois | Passed | 210 | 113 | 4 | 44-1/C-49 |
+| 419 | 2023-10-17 | 2e lecture du projet de loi C-49, Loi modifiant la Loi de mise en œuvre de l'Accord atlantique Canada - Terre-Neuve-et-Labrador et la Loi de mise en œuvre de l'Accord Canada - Nouvelle-Écosse sur les hydrocarbures extracôtiers et apportant des modifications corrélatives à d'autres lois (amendement motivé) | Failed | 114 | 209 | 4 | 44-1/C-49 |
+| 418 | 2023-10-16 | Attribution de temps pour le projet de loi C-49, Loi modifiant la Loi de mise en œuvre de l'Accord atlantique Canada - Terre-Neuve-et-Labrador et la Loi de mise en œuvre de l'Accord Canada - Nouvelle-Écosse sur les hydrocarbures extracôtiers et apportant des modifications corrélatives à d'autres lois | Passed | 177 | 149 | 4 | 44-1/C-49 |
 | 417 | 2023-10-05 | 2e lecture du projet de loi S-12, Loi modifiant le Code criminel, la Loi sur l’enregistrement de renseignements sur les délinquants sexuels et la Loi sur le transfèrement international des délinquants | Passed | 314 | 0 | 2 | 44-1/S-12 |
 | 416 | 2023-10-04 | Motion de l’opposition (Taxes sur le carbone) | Failed | 119 | 209 | 0 | - |
 | 415 | 2023-09-27 | 3e lecture et adoption du projet de loi S-222, Loi modifiant la Loi sur le ministère des Travaux publics et des Services gouvernementaux (utilisation du bois) | Passed | 326 | 0 | 2 | 44-1/S-222 |
@@ -604,7 +604,7 @@
 | 334 | 2023-05-29 | Motion de l’opposition (Crise des opioïdes) (amendement) | Failed | 114 | 208 | 0 | - |
 | 333 | 2023-05-18 | 3e lecture et adoption du projet de loi C-21, Loi modifiant certaines lois et d'autres textes en conséquence (armes à feu) | Passed | 207 | 113 | 4 | 44-1/C-21 |
 | 332 | 2023-05-18 | Projet de loi C-21, Loi modifiant certaines lois et d'autres textes en conséquence (armes à feu) (nouveau renvoi à un comité) | Failed | 110 | 209 | 4 | 44-1/C-21 |
-| 331 | 2023-05-17 | 2e lecture du projet de loi C-280, Loi modifiant la Loi sur la faillite et l’insolvabilité et la Loi sur les arrangements avec les créanciers des compagnies (fiducie réputée — fruits et légumes périssables) | Passed | 315 | 0 | 8 | 44-1/C-280 |
+| 331 | 2023-05-17 | 2e lecture du projet de loi C-280, Loi modifiant la Loi sur la faillite et l’insolvabilité et la Loi sur les arrangements avec les créanciers des compagnies (fiducie réputée - fruits et légumes périssables) | Passed | 315 | 0 | 8 | 44-1/C-280 |
 | 330 | 2023-05-17 | Adoption à l’étape du rapport du projet de loi C-21, Loi modifiant certaines lois et d'autres textes en conséquence (armes à feu) | Passed | 205 | 111 | 8 | 44-1/C-21 |
 | 329 | 2023-05-17 | Projet de loi C-21, Loi modifiant certaines lois et d'autres textes en conséquence (armes à feu) (amendement à l'étape du rapport) | Passed | 316 | 0 | 8 | 44-1/C-21 |
 | 328 | 2023-05-17 | Projet de loi C-21, Loi modifiant certaines lois et d'autres textes en conséquence (armes à feu) (amendement à l'étape du rapport) | Passed | 203 | 111 | 8 | 44-1/C-21 |
@@ -727,7 +727,7 @@
 | 211 | 2022-11-03 | Premier rapport du Comité permanent des anciens combattants | Passed | 318 | 0 | 0 | - |
 | 210 | 2022-11-03 | 2e lecture du projet de loi S-5, Loi modifiant la Loi canadienne sur la protection de l’environnement (1999), apportant des modifications connexes à la Loi sur les aliments et drogues et abrogeant la Loi sur la quasi-élimination du sulfonate de perfluorooctane | Passed | 320 | 0 | 0 | 44-1/S-5 |
 | 209 | 2022-11-02 | 2e lecture du projet de loi S-227, Loi instituant la Journée canadienne de l’alimentation | Passed | 323 | 0 | 0 | 44-1/S-227 |
-| 208 | 2022-11-02 | 2e lecture du projet de loi S-207, Loi visant à modifier le nom de la circonscription électorale de Châteauguay—Lacolle | Failed | 154 | 169 | 0 | 44-1/S-207 |
+| 208 | 2022-11-02 | 2e lecture du projet de loi S-207, Loi visant à modifier le nom de la circonscription électorale de Châteauguay-Lacolle | Failed | 154 | 169 | 0 | 44-1/S-207 |
 | 207 | 2022-11-02 | Motion de l’opposition (Vérification de gestion de l'application ArriveCAN) | Passed | 173 | 149 | 0 | - |
 | 206 | 2022-10-31 | 2e lecture du projet de loi C-9, Loi modifiant la Loi sur les juges | Passed | 327 | 0 | 0 | 44-1/C-9 |
 | 205 | 2022-10-27 | 3e lecture et adoption du projet de loi C-31, Loi concernant des mesures d'allègement du coût de la vie relatives aux soins dentaires et au logement locatif | Passed | 172 | 138 | 0 | 44-1/C-31 |
@@ -754,7 +754,7 @@
 | 184 | 2022-10-05 | Troisième rapport du Comité permanent de la santé | Passed | 323 | 0 | 4 | - |
 | 183 | 2022-10-04 | Quatrième rapport du Comité permanent des affaires étrangères et du développement international | Passed | 323 | 0 | 2 | - |
 | 182 | 2022-10-03 | Motion de l’opposition (Moratoire sur de nouvelles taxes) | Failed | 119 | 205 | 0 | - |
-| 181 | 2022-09-28 | 2e lecture du projet de loi C-252, Loi modifiant la Loi sur les aliments et drogues (interdiction — publicité d'aliments et de boissons destinée aux enfants) | Passed | 209 | 113 | 6 | 44-1/C-252 |
+| 181 | 2022-09-28 | 2e lecture du projet de loi C-252, Loi modifiant la Loi sur les aliments et drogues (interdiction - publicité d'aliments et de boissons destinée aux enfants) | Passed | 209 | 113 | 6 | 44-1/C-252 |
 | 180 | 2022-09-28 | 2e lecture du projet de loi C-238, Loi concernant la langue française | Failed | 56 | 268 | 6 | 44-1/C-238 |
 | 179 | 2022-09-28 | 2e lecture du projet de loi C-210, Loi modifiant la Loi électorale du Canada (âge de voter) | Failed | 77 | 246 | 6 | 44-1/C-210 |
 | 178 | 2022-09-28 | Affaires émanant des députés M-42 (Mois du patrimoine hindou) | Passed | 324 | 0 | 6 | - |

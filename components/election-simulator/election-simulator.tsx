@@ -327,7 +327,7 @@ export default function ElectionSimulator({ scenarioId }: { scenarioId: string }
                   </div>
                   <div className={`shrink-0 text-right ${impact.annualDollars > 0 ? "text-green-400" : impact.annualDollars < 0 ? "text-red-400" : "text-gray-500"}`}>
                     <p className="font-bold tabular-nums text-base">
-                      {impact.annualDollars > 0 ? "+" : ""}{impact.annualDollars === 0 ? "—" : fmtMoney(impact.annualDollars)}
+                      {impact.annualDollars > 0 ? "+" : ""}{impact.annualDollars === 0 ? "-" : fmtMoney(impact.annualDollars)}
                     </p>
                     {impact.annualDollars !== 0 && (
                       <p className="text-[10px] text-gray-500">{fmtMoney(impact.low)} à {fmtMoney(impact.high)}</p>

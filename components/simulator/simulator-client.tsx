@@ -316,7 +316,7 @@ function ComparisonTable({ output, baseline, t }: { output: SimOutput; baseline:
     { label: t("simulator.ubiCost"), sim: fmtB(output.ubiCost) + "$", base: fmtB(baseline.ubiCost) + "$", lower: false, tooltip: "ubi" },
     { label: t("simulator.capitalFlight"), sim: fmtB(output.capitalFlightLoss) + "$", base: fmtB(baseline.capitalFlightLoss) + "$", lower: true, tooltip: "capital-flight" },
     { label: t("simulator.socialSpending"), sim: fmtB(output.socialSpending) + "$", base: fmtB(baseline.socialSpending) + "$", lower: false, tooltip: "social-spending" },
-    { label: t("simulator.giniDelta"), sim: (output.giniAfter - baseline.giniAfter).toFixed(3), base: "\u2014", lower: true, tooltip: "gini" },
+    { label: t("simulator.giniDelta"), sim: (output.giniAfter - baseline.giniAfter).toFixed(3), base: "-", lower: true, tooltip: "gini" },
   ];
   return (
     <div>
@@ -337,8 +337,8 @@ function ComparisonTable({ output, baseline, t }: { output: SimOutput; baseline:
           {rows.map((r, i) => {
             const simN = parseFloat(r.sim);
             const baseN = parseFloat(r.base);
-            const delta = isNaN(simN) || isNaN(baseN) ? "\u2014" : (simN - baseN).toFixed(1);
-            const deltaNum = typeof delta === "string" && delta !== "\u2014" ? parseFloat(delta) : 0;
+            const delta = isNaN(simN) || isNaN(baseN) ? "-" : (simN - baseN).toFixed(1);
+            const deltaNum = typeof delta === "string" && delta !== "-" ? parseFloat(delta) : 0;
             const improvement = r.lower ? (deltaNum < 0) : (deltaNum > 0);
             const isZero = Math.abs(deltaNum) < 0.01;
             return (
@@ -348,8 +348,8 @@ function ComparisonTable({ output, baseline, t }: { output: SimOutput; baseline:
                 </td>
                 <td className="py-1.5 text-right text-white font-mono">{r.sim}</td>
                 <td className="py-1.5 text-right text-gray-500 font-mono">{r.base}</td>
-                <td className={`py-1.5 text-right font-mono ${delta === "\u2014" || isZero ? "text-gray-500" : improvement ? "text-green-400" : "text-red-400"}`}>
-                  {delta === "\u2014" ? "\u2014" : isZero ? "=" + delta : improvement ? "\u2193" + delta : "\u2191" + delta.replace("-", "")}
+                <td className={`py-1.5 text-right font-mono ${delta === "-" || isZero ? "text-gray-500" : improvement ? "text-green-400" : "text-red-400"}`}>
+                  {delta === "-" ? "-" : isZero ? "=" + delta : improvement ? "\u2193" + delta : "\u2191" + delta.replace("-", "")}
                 </td>
               </tr>
             );
