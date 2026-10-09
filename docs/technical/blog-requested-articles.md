@@ -78,7 +78,7 @@ primaires citees.
 | 7 | Arrogance et hubris du recit historique euro-centre | `recit-euro-centre-alexandre-vaincus-histoire` | ✅ ecrit (FR+EN) |
 | 8 | L'histoire humaine est faite de migrations | `histoire-humaine-migrations-mythe-immobilite` | ✅ ecrit (FR+EN) |
 | 9 | Ajout a l'article sur la penurie manufacturee : le ressentiment dans les files | `penurie-fabriquee-neoliberalisme-impuissance-apprise` | ✅ fait (section ajoutee, FR+EN) |
-| 10 | Rituels d'apaisement et de desamorcage sociaux (middle management, greves) | - | ⏳ a faire |
+| 10 | Rituels d'apaisement et de desamorcage sociaux (middle management, greves) | `rituels-apaisement-desamorcage-social-middle-management-greves` | ✅ ecrit (FR+EN) |
 | 11 | Community land trust / fiducie fonciere communautaire | `community-land-trust-fiducie-fonciere-communautaire-logement` | ✅ ecrit (FR+EN) |
 | 12 | Libraries of Things (bibliotheques d'objets) | `libraries-of-things-bibliotheques-objets-partage-propriete` | ✅ ecrit (FR+EN) |
 | 13 | La bibliotheque comme modele economique (acces vs propriete, economie-bibliotheque) | `bibliotheque-modele-economique-communs-acces-partage` | ✅ ecrit (FR+EN) |
