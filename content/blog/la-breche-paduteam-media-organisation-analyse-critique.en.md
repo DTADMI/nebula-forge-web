@@ -19,13 +19,15 @@ status: published
 slug: la-breche-paduteam-media-organisation-analyse-critique
 ---
 
-We were asked to analyse "the programme of La Brèche and PaduTeam". We have to start by saying it: **there is none**. Neither is a party, neither publishes an electoral programme, and looking for a catalogue of measures would mean looking for something that does not exist.
+We were asked to analyse "the programme of La Brèche and PaduTeam". We have to start by distinguishing two things. **There is no general programme**: La Brèche is not a party, publishes no electoral platform, and looking for "the" programme in the singular would miss what they actually do. **But sectoral programmes do exist**, costed, published as supports for their videos, and accompanied by simulators.
 
 What exists is more interesting, and more disorienting for our usual grids. It is a **new political form**: an association that groups media, and a movement that groups grievances. This text analyses that form, with our criteria, and says what we take from it and what we refuse.
 
 ## 1. What it is, precisely
 
-**La Brèche** is an **association** with an **explicitly stated communist Marxist** positioning, grouping **three complementary media** engaged in political analysis, the dissemination of critical ideas and militant action. It grew out of the MPs set aside by La France insoumise in the 2024 legislative elections: Clémentine Autain, Alexis Corbière, Raquel Garrido, Danielle Simonnet, Hendrik Davi and Olivier Madaule launched the movement in **July 2024** under another name, before structuring it as an association.
+**La Brèche** is an **association** with an **explicitly stated communist Marxist** positioning, grouping **three complementary media** engaged in political analysis, the dissemination of critical ideas and militant action. It groups **three media**: the video channel **PaduTeam**, the journal **Positions Revue**, and the channel of the movement **On ne veut plus !**. Its own tagline states its line: "Enlarging every breach in capitalism so the communist ideal can re-emerge."
+
+**It must not be confused with L'Après, and we made that mistake in a first version of this text.** **L'Après** is a distinct **political movement**, founded in **July 2024** by the MPs set aside by La France insoumise (Clémentine Autain, Alexis Corbière, Raquel Garrido, Danielle Simonnet, Hendrik Davi, Olivier Madaule), which absorbed La Gauche démocratique et sociale in February 2025 and then Ensemble ! in May 2025, and is positioning for the 2027 presidential election. **La Brèche is an association of media, not a party**, and we do not support L'Après.
 
 **PaduTeam** is a **YouTube channel created in 2023 by Padu** (it complements his main channel): daily political news, decoding, "react" formats, with a gaze presented as Marxist and documented. It is described as **Marxist-Communist, of Leninist tendency**, and claims an audience in the order of **100,000 subscribers** and **over a million views a month**. Its presenters include Docteur Zoé and Chris.
 
@@ -33,7 +35,21 @@ What exists is more interesting, and more disorienting for our usual grids. It i
 
 Finally, La Brèche produces a **militant documentary**: *À l'assaut du ciel, Cuba ou la solidarité anti-impérialiste*, with **148 screenings organised** and showings possible from 3 July 2026, subtitled in six languages.
 
-## 2. The thesis: the media has become the organisation
+## 2. What exists as a programme: the Carnet A
+
+The supports for their videos are public. One of them is a **complete policy package**, and it concerns housing and land: **"Land is not a commodity. Nor is credit."**
+
+What it proposes, measure by measure: **public credit at 0%**, **notaries as a public service**, **renovation as third-party payment**, **a national rent schedule**, **an end to professional landlords**, and **nationalisation of land in 2031**. The document adds that each measure is illustrated by a concrete case, and that **a simulator calculates what it changes for the household**.
+
+Two observations, and they matter to us.
+
+**This is closer to our own proposals than any of the six programmes we compared.** Our housing recommendation rests on a [land trust](/blog/community-land-trust-fiducie-fonciere-communautaire-logement) and a [public bank](/blog/banque-publique-logement-social-financement): take land out of the market, and finance it through public credit. Their Carnet A goes further on one point, **nationalisation of land**, and less far on another, the **trust**, which transfers ownership to a local body rather than to the state.
+
+**They use a simulator, as we do.** That is not a detail: a simulator forces you to publish your assumptions, and therefore to be refutable. That is exactly the function of our own calculation tools, and the sign that an organisation wants to be contested on its figures rather than its indignation.
+
+**What is still missing: a general text.** The Carnet A is a **sectoral** programme. It says nothing about taxation, health, schools, defence or foreign policy. That general text is precisely what we are waiting for, and will analyse when it is published.
+
+## 3. The thesis: the media has become the organisation
 
 This is what makes the form interesting. A classic party has a programme, members, branches, a congress and a newspaper. **Here there is only the newspaper**, and it is no longer a newspaper: it is a video channel, with its subscribers, its views, its formats, and a light associative structure on top.
 
@@ -45,7 +61,7 @@ Three consequences, and they are heavy.
 
 **Personality becomes the infrastructure.** The channels rest on identifiable presenters. An organisation that depends on faces depends on what those faces decide to do, including leaving.
 
-## 3. What is solid, and must be acknowledged
+## 4. What is solid, and must be acknowledged
 
 Three things, without reservation.
 
@@ -55,7 +71,7 @@ Three things, without reservation.
 
 **The demands are concrete and verifiable.** Retirement at 60, higher wages, public services: these are measurable objects, not themes. That is what distinguishes a mobilisation from a mood.
 
-## 4. What our criteria reproach them for
+## 5. What our criteria reproach them for
 
 We apply the same five questions as to any programme. None gets a complete answer.
 
@@ -67,7 +83,7 @@ We apply the same five questions as to any programme. None gets a complete answe
 
 **What holds over time?** Nothing guarantees it yet. An association of three media holds as long as the three media hold.
 
-## 5. The criticism coming from the left itself
+## 6. The criticism coming from the left itself
 
 It must be mentioned, because it is documented and because it is instructive.
 
@@ -75,19 +91,19 @@ It must be mentioned, because it is documented and because it is instructive.
 
 Two lessons. First, an organisation that presents itself as "the real left" mechanically exposes itself to another presenting itself as the real real left: it is a genre, and it reproduces. Second, and more serious: **polemic is the most profitable format for a channel**. Attacking another activist produces more views than explaining a policy. When audience is the measure of strength, dispute becomes a resource, and disagreement stops being a tool.
 
-## 6. What we take, what we do not
+## 7. What we take, what we do not
 
 | Element | Do we take it? | Why |
 | --- | --- | --- |
 | Explicitly claimed Marxism | **yes** | Naming your position beats disguising it as neutrality |
 | Anti-imperialism treated through work, not words | **yes** | 148 screenings on Cuba is organising, not content |
 | Concrete, measurable demands | **yes** | Retirement, wages, public services: objects, not themes |
-| A binding text committing the organisation | **no, and we regret it** | Without a text, nothing can be contested on its own terms |
+| A binding text committing the organisation | **partially** | Sectoral programmes (the Carnet A) are costed and simulable; a general text committing the association is still missing |
 | Audience as the measure of strength | **no** | A view is a contact, not an organised person |
 | Polemic as the central format | **no** | It is profitable, so it displaces the work of explanation |
 | Anti-imperialism as content, absent from the demands | **no** | It is the same absence as in every programme analysed |
 
-## 7. What this form says about the left in 2026
+## 8. What this form says about the left in 2026
 
 One simple and slightly worrying thing: **the barrier to entry for a political organisation has become a camera**, and the unit of account is the view.
 
@@ -121,7 +137,9 @@ And there is a question this form makes urgent, and does not yet answer: **what 
 
 **Sources**:
 - La Brèche, association presentation dossier (la-breche.org): explicitly stated communist Marxist positioning, three complementary media, PaduTeam audience; official page of the documentary *À l'assaut du ciel, Cuba ou la solidarité anti-impérialiste* (148 screenings organised, showings from 3 July 2026, subtitles in six languages); video support page.
-- Structure emerging from the MPs set aside by LFI in 2024 and the movement launched in July 2024: Le Point (12 July 2024), Entrevue, Marianne.
+- The association's three media: PaduTeam, Positions Revue, On ne veut plus ! (presentation dossier, la-breche.org; On ne veut plus ! channel description; the association's own biography).
+- Correction: **La Brèche is not L'Après.** L'Après is a distinct political movement founded in July 2024 by Clémentine Autain, Alexis Corbière, Raquel Garrido, Danielle Simonnet and Hendrik Davi, which absorbed La Gauche démocratique et sociale (February 2025) then Ensemble ! (May 2025) and is positioning for 2027: Wikipedia (FR/EN), Libération CheckNews (12 July 2024), Public Sénat, Ouest-France, Le Monde (24 August 2026).
+- Sectoral programme "the Carnet A" (housing and land): La Brèche support page (la-breche.org/diapos), support "Land is not a commodity. Nor is credit." (public credit at 0%, notaries as a public service, renovation as third-party payment, national rent schedule, end of professional landlords, nationalisation of land in 2031, simulator).
 - PaduTeam: channel created in 2023 by Padu (complementing @pasduhring); description of the Marxist, documented and accessible line; La Brèche Tipeee page describing both channels.
 - "On ne veut plus !": movement initiated by members of La Brèche and PaduTeam, born on 10 September 2025; demands (retirement at 60, higher wages, defence of public services) and national mobilisation of 17 October 2026: onneveutplus.fr and its YouTube channel.
 - Criticisms: Révolution permanente, "Venezuela, anti-imperialism: PaduTeam got it all wrong"; "Marxist critique of PaduTeam" (marxiste.be); "PaduTeam, technology and contemporary Marxist sects" (partage-le.com, January 2026); PolitiWiki for the composition of PaduTeam.
