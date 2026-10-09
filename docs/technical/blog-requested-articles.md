@@ -91,3 +91,4 @@ Regle de redaction appliquee : frontmatter NFW complet, bloc `Approfondir`, bloc
 les categories de politique. Verification : `pnpm check:blog` (garde-fou complet).
 | 17 | Programme de recommandations Montreal / Quebec / Canada, interieur et exterieur | `programme-recommande-montreal-quebec-canada-interieur-exterieur` | ✅ ecrit (FR+EN) |
 | 18 | Analyse comparee des programmes de gauche existants ou passes | `programmes-gauche-comparaison-ce-quon-peut-reprendre` | ✅ ecrit (FR+EN) |
+| 19 | Analyse de La Breche / PaduTeam (media-organisation) | `la-breche-paduteam-media-organisation-analyse-critique` | ✅ ecrit (FR+EN) |
