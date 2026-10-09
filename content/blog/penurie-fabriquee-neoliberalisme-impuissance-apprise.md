@@ -96,6 +96,42 @@ Mark Fisher, encore lui, formulait la synthèse la plus cruelle : une partie de 
 > - Loopstra, Fledderjohann, Reeves & Stuckler, « Impact of Welfare Benefit Sanctioning on Food Insecurity », *Journal of Social Policy*, 47(3), 2018. doi:10.1017/S0047279417000915
 > - Mark Fisher, *Capitalist Realism*, 2009.
 
+## Le ressentiment dans la file : la colère est juste, mais mal orientée
+
+Il existe une scène que tout le monde a vécue. Vous faites la file. Quelqu'un passe devant, ou se fait servir avant vous parce qu'il a invoqué une urgence, ou parce qu'on l'a reçu sans rendez-vous alors que vous, vous en avez un depuis six semaines. La colère monte, et elle monte **contre cette personne**.
+
+C'est le mécanisme le plus efficace de toute la fabrique de pénurie, parce qu'il est presque invisible : il **déplace** la colère sans la faire disparaître.
+
+**Comment il fonctionne.** On réduit l'offre : guichets fermés, personnel non remplacé, lits supprimés, médecins partis, logements non construits. La ressource rare doit alors être rationnée, et le seul instrument de rationnement qui ne coûte rien à décider, c'est **l'attente**. Puis on laisse la file se disputer l'ordre d'arrivée. Le problème structurel (il manque des guichets) devient un conflit interpersonnel (elle a « resquillé »).
+
+Et la colère n'est pas irrationnelle : elle est **exactement la bonne réaction dans la mauvaise direction**. La personne devant vous a le même besoin que vous et ne décide de rien. La personne qui décide, elle, n'est pas dans la file.
+
+**Le pire cas : la file comme produit.** Quand on peut **vendre** la priorité, on a un intérêt direct à ne pas supprimer l'attente. Coupe-file payant, abonnement prioritaire, accès accéléré, forfait de service : chaque mode de contournement payant transforme une pénurie en gamme de produits. Une file qu'on peut vendre n'est plus un problème à résoudre, c'est un **actif à entretenir**. Voilà pourquoi la file ne disparaît pas : elle est devenue rentable.
+
+**Pourquoi cela change tout.** Tant que la colère vise l'autre usager, la demande collective de capacité n'a pas lieu. On se plaint d'une personne au lieu de réclamer un guichet, une infirmière, un médecin, un logement. Le ressentiment fait le travail de la résignation : il produit de la passivité, mais une passivité **bruyante**, occupée à se battre contre les mauvaises cibles.
+
+C'est la même architecture que dans la pénurie en général : une cause lointaine et non nommée, un effet proche et nommable. Nommer la cause proche (l'autre dans la file) est plus facile que d'affronter la cause lointaine, et cela ne coûte rien à personne au sommet.
+
+**Ce qu'il faut faire, concrètement.** Trois gestes.
+
+**Compter la file.** La longueur de l'attente, le nombre d'appels non répondus, les rendez-vous refusés, les fermetures de guichets. Une file mesurée devient un problème de capacité, pas une question de discipline.
+
+**Nommer la cause lointaine.** Remplacer « quelqu'un est passé devant » par « il manque trois guichets », « deux postes de médecin ne sont pas pourvus », « l'Urgence a fermé un secteur ». Une phrase active, avec un responsable non anonyme.
+
+**Refuser la gamme de la pénurie.** S'opposer à la vente de la priorité, parce qu'elle crée l'intérêt de maintenir l'attente. Un service public qui vend un raccourci se met à produire la file qu'il prétend réduire.
+
+La colère est un bon signal et un mauvais guide. Elle est juste parce qu'elle réagit à un manque réel. Elle est mal orientée parce qu'elle vise celui qui subit le manque plutôt que celui qui l'organise.
+
+> **Approfondir : reconnaître une pénurie convertie en gamme**
+>
+> Trois signes qu'une file n'est plus un défaut mais un modèle d'affaires.
+>
+> **1. Le raccourci est payant.** Si l'on peut acheter la priorité, la file est devenue un revenu.
+> **2. La capacité ne bouge pas.** On ajoute des voies rapides, on n'ajoute pas de guichets. La mesure révèle l'intention.
+> **3. Le blâme est diffus.** On parle de « demande trop forte », jamais de capacité choisie. Quand la demande est désignée comme la cause et l'offre jamais interrogée, le tour est joué.
+>
+> Le test est simple : si la direction gagne de l'argent à cause de l'attente, elle n'a aucun intérêt à la supprimer.
+
 ## Ce qu'on nous dit / La réalité
 
 **Ce qu'on nous dit** : « il n'y a pas d'argent ». **La réalité** : il y a des choix de répartition, des paradis fiscaux, des dépenses militaires, des cadeaux fiscaux, et une dette publique dont on exige le remboursement quand elle sert les créanciers, mais que l'on finance sans broncher quand elle sert le capital.

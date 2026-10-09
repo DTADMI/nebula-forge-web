@@ -74,6 +74,42 @@ Mark Fisher, again, offered the cruellest synthesis: part of contemporary depres
 > - Loopstra, Fledderjohann, Reeves & Stuckler, "Impact of Welfare Benefit Sanctioning on Food Insecurity", *Journal of Social Policy*, 47(3), 2018. doi:10.1017/S0047279417000915
 > - Mark Fisher, *Capitalist Realism*, 2009.
 
+## Resentment in the queue: the anger is right, but badly aimed
+
+There is a scene everyone has lived. You are queuing. Someone goes ahead of you, or gets served before you because they invoked an emergency, or because they were seen without an appointment while you have had one for six weeks. Anger rises, and it rises **against that person**.
+
+This is the most effective mechanism in the whole manufacture of scarcity, because it is almost invisible: it **displaces** anger without making it disappear.
+
+**How it works.** Supply is cut: counters closed, staff not replaced, beds removed, doctors gone, homes not built. The scarce resource must then be rationed, and the only rationing instrument that costs nothing to decide is **waiting**. Then the queue is left to argue over the order of arrival. The structural problem (counters are missing) becomes an interpersonal conflict (she "jumped" the line).
+
+And the anger is not irrational: it is **exactly the right reaction in the wrong direction**. The person ahead of you has the same need as you and decides nothing. The person who decides is not in the queue.
+
+**The worst case: the queue as a product.** When priority can be **sold**, there is a direct interest in not removing the wait. Paid fast lanes, priority subscriptions, accelerated access, service packages: every paid bypass turns a shortage into a product range. A queue that can be sold is no longer a problem to solve, it is an **asset to maintain**. That is why the queue does not disappear: it has become profitable.
+
+**Why this changes everything.** As long as anger targets the other user, no collective demand for capacity happens. People complain about a person instead of demanding a counter, a nurse, a doctor, a home. Resentment does the work of resignation: it produces passivity, but a **noisy** passivity, busy fighting the wrong targets.
+
+It is the same architecture as in scarcity in general: a distant, unnamed cause, and a near, nameable effect. Naming the near cause (the other in the queue) is easier than confronting the distant one, and it costs no one at the top anything.
+
+**What to do, concretely.** Three gestures.
+
+**Count the queue.** The length of the wait, unanswered calls, refused appointments, closed counters. A measured queue becomes a capacity problem, not a discipline question.
+
+**Name the distant cause.** Replace "someone went ahead" with "three counters are missing", "two doctor posts are unfilled", "the emergency room closed a section". An active sentence, with a non-anonymous responsible party.
+
+**Refuse the scarcity range.** Oppose the sale of priority, because it creates the interest in maintaining the wait. A public service that sells a shortcut starts producing the queue it claims to reduce.
+
+Anger is a good signal and a bad guide. It is right because it reacts to a real lack. It is badly aimed because it targets the one suffering the lack rather than the one organising it.
+
+> **Go deeper: recognising a scarcity turned into a product range**
+>
+> Three signs that a queue is no longer a defect but a business model.
+>
+> **1. The shortcut is paid.** If priority can be bought, the queue has become revenue.
+> **2. Capacity does not move.** Fast lanes are added, counters are not. The measurement reveals the intention.
+> **3. Blame is diffuse.** People speak of "too much demand", never of chosen capacity. When demand is named as the cause and supply is never questioned, the trick is done.
+>
+> The test is simple: if management makes money because of the wait, it has no interest in removing it.
+
 ## What we are told / The reality
 
 **What we are told**: "there is no money". **The reality**: there are distribution choices, tax havens, military spending, tax gifts, and a public debt whose repayment is demanded when it serves creditors but financed without blinking when it serves capital.

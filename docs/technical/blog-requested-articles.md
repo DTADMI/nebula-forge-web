@@ -77,7 +77,7 @@ primaires citees.
 | 6 | Du culte des ancetres au culte de divinites (cranes, agence, heros, neutralite morale) | `ancetres-divinites-cranes-agence-heros-neutralite-morale` | ✅ ecrit (FR+EN) |
 | 7 | Arrogance et hubris du recit historique euro-centre | `recit-euro-centre-alexandre-vaincus-histoire` | ✅ ecrit (FR+EN) |
 | 8 | L'histoire humaine est faite de migrations | `histoire-humaine-migrations-mythe-immobilite` | ✅ ecrit (FR+EN) |
-| 9 | Ajout a l'article sur la penurie manufacturee : le ressentiment dans les files | - | ⏳ a faire (edition) |
+| 9 | Ajout a l'article sur la penurie manufacturee : le ressentiment dans les files | `penurie-fabriquee-neoliberalisme-impuissance-apprise` | ✅ fait (section ajoutee, FR+EN) |
 | 10 | Rituels d'apaisement et de desamorcage sociaux (middle management, greves) | - | ⏳ a faire |
 | 11 | Community land trust / fiducie fonciere communautaire | `community-land-trust-fiducie-fonciere-communautaire-logement` | ✅ ecrit (FR+EN) |
 | 12 | Libraries of Things (bibliotheques d'objets) | `libraries-of-things-bibliotheques-objets-partage-propriete` | ✅ ecrit (FR+EN) |
