@@ -84,6 +84,7 @@ primaires citees.
 | 13 | La bibliotheque comme modele economique (acces vs propriete, economie-bibliotheque) | `bibliotheque-modele-economique-communs-acces-partage` | ✅ ecrit (FR+EN) |
 | 14 | La resignation face aux "inevitables" (analogie de la tempete, KKC) | `resignation-systeme-catastrophe-naturelle-inevitable` | ✅ ecrit (FR+EN) |
 | 15 | Couts, charges, taxes, investissements : la manipulation neoliberale des termes | `couts-charges-taxes-investissements-vocabulaire-neoliberalisme` | ✅ ecrit (FR+EN) |
+| 16 | Les modes de scrutin, celui du Quebec et son impact sur les elections | `modes-scrutin-quebec-impact-elections-reforme` | ✅ ecrit (FR+EN) |
 
 Regle de redaction appliquee : frontmatter NFW complet, bloc `Approfondir`, bloc
 `Pour aller plus loin`, sources primaires, parite FR/EN, et lien simulateur pour

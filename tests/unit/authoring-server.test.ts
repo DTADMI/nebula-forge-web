@@ -56,8 +56,18 @@ let mod: AuthoringModule;
 let server: Server;
 let baseUrl = "";
 
+// Every temporary directory this suite creates is registered here and removed in
+// afterAll. Without it the suite leaked one nfw-git- plus one nfw-bare- directory
+// per makeRepo() call (3 196 directories, 712 MB, accumulated in /tmp).
+const tempDirs: string[] = [];
+function makeTempDir(prefix: string): string {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), prefix));
+  tempDirs.push(dir);
+  return dir;
+}
+
 beforeAll(async () => {
-  sandbox = fs.mkdtempSync(path.join(os.tmpdir(), "nfw-author-"));
+  sandbox = makeTempDir("nfw-author-");
   process.env.NF_AUTHOR_CONTENT_DIR = sandbox;
   fs.writeFileSync(path.join(sandbox, "test-note.md"), FR, "utf8");
   fs.writeFileSync(path.join(sandbox, "test-note.en.md"), EN, "utf8");
@@ -72,7 +82,9 @@ beforeAll(async () => {
 afterAll(async () => {
   await new Promise<void>((resolve) => server.close(() => resolve()));
   delete process.env.NF_AUTHOR_CONTENT_DIR;
-  fs.rmSync(sandbox, { recursive: true, force: true });
+  for (const dir of tempDirs) {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
 });
 
 describe("parseFrontmatter", () => {
@@ -316,8 +328,8 @@ describe("publish targets and diff", () => {
   }
 
   function makeRepo(): { root: string; bare: string; contentDir: string } {
-    const root = fs.mkdtempSync(path.join(os.tmpdir(), "nfw-git-"));
-    const bare = fs.mkdtempSync(path.join(os.tmpdir(), "nfw-bare-"));
+    const root = makeTempDir("nfw-git-");
+    const bare = makeTempDir("nfw-bare-");
     const contentDir = path.join(root, "content", "blog");
     run(root, ["init", "-q", "-b", "main"]);
     run(root, ["config", "user.email", "test@example.com"]);
@@ -474,7 +486,7 @@ describe("publish targets and diff", () => {
   });
 
   it("saves an image with mandatory alt text and fixes the extension", () => {
-    const repo = fs.mkdtempSync(path.join(os.tmpdir(), "nfw-img-"));
+    const repo = makeTempDir("nfw-img-");
     const png = Buffer.from("89504e470d0a1a0a", "hex").toString("base64");
     expect(mod.saveImage({ slug: "img-note", alt: "", filename: "x.png", dataBase64: png, repoRoot: repo }).ok).toBe(false);
     expect(mod.saveImage({ slug: "img-note", alt: "schema", filename: "x.svg", dataBase64: png, repoRoot: repo }).ok).toBe(false);
