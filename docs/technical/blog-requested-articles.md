@@ -73,7 +73,7 @@ primaires citees.
 | 2 | Prescription acquisitive / usucapion / adverse possession | `prescription-acquisitive-usucapion-adverse-possession-lois` | ✅ ecrit (FR+EN) |
 | 3 | Feminicides racistes, intersections genre/race, lois | `feminicides-racistes-intersections-lois-justice` | ✅ ecrit (FR+EN) |
 | 4 | Systeme educatif, homeschooling, gratuite, bourses, programmes vs besoins + lois | `ecole-gratuite-bourses-programmes-besoins-societe` | ✅ ecrit (FR+EN) |
-| 5 | Cout de la non-gestion des problemes sociaux (liste et exemples) | - | ⏳ a faire |
+| 5 | Cout de la non-gestion des problemes sociaux (liste et exemples) | `cout-non-gestion-problemes-sociaux` | ✅ ecrit (FR+EN) |
 | 6 | Du culte des ancetres au culte de divinites (cranes, agence, heros, neutralite morale) | - | ⏳ a faire |
 | 7 | Arrogance et hubris du recit historique euro-centre | - | ⏳ a faire |
 | 8 | L'histoire humaine est faite de migrations | - | ⏳ a faire |

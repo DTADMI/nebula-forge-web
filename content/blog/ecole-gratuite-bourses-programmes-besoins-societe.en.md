@@ -129,7 +129,7 @@ These are public choices. What each party proposes on education, taxation and ho
 
 > **Further reading**
 >
-> - Our note on the cost of not acting in public services: [Charity and depoliticisation](/blog/charite-depolitisation-democratie-services-publics).
+> - Our note on the cost of not managing social problems: [The cost of doing nothing](/blog/cout-non-gestion-problemes-sociaux).
 > - Our note on the commodification of school: [The education voucher](/blog/cheque-education-marchandisation-communs-ecole).
 
 ---

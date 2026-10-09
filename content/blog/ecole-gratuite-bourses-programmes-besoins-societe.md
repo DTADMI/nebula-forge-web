@@ -130,7 +130,7 @@ Ce sont des choix publics. Ce que chaque parti propose sur l'éducation, la fisc
 
 > **Pour aller plus loin**
 >
-> - Notre note sur le coût du ne-pas-faire dans les services publics : [La charité et la dépolitisaton](/blog/charite-depolitisation-democratie-services-publics).
+> - Notre note sur le coût de la non-gestion des problèmes sociaux : [Le coût du ne-pas-faire](/blog/cout-non-gestion-problemes-sociaux).
 > - Notre note sur la marchandisation de l'école : [Le chèque-éducation](/blog/cheque-education-marchandisation-communs-ecole).
 
 ---

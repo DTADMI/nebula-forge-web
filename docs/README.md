@@ -77,6 +77,7 @@ The NFW blog publishes editorial notes (economy, politics, health, housing, demo
 | `docs/technical/blog-reading-architecture.md` | Novice-friendly visual structure, typography, responsive reading formats, and publication checklist |
 | `docs/technical/blog-content-management.md` | Content management, moderation, engagement (no likes/comments), RSS, and support button decisions |
 | `docs/technical/french-content-quality.md` | French accent and special-character rules: corruption classes, the `check:blog` guard, and repair procedure |
+| `docs/technical/blog-posture-audit.md` | Editorial posture audit: debunk pattern, materialist/anti-imperialist/decolonial vocabulary, world-and-ages example diversity (`audit-blog-stance.mjs`) |
 | `.agents/skills/blog-writing-style/SKILL.md` | Operational skill for writing/revising/auditing blog posts |
 | `AGENTS.md` (NF-BLOG-001/002) | Hard rules: every post uses >=1 pattern, hook, sources, FR+EN, no neutral-both-sides |
 
