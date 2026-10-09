@@ -82,6 +82,7 @@ primaires citees.
 | 11 | Community land trust / fiducie fonciere communautaire | `community-land-trust-fiducie-fonciere-communautaire-logement` | ✅ ecrit (FR+EN) |
 | 12 | Libraries of Things (bibliotheques d'objets) | `libraries-of-things-bibliotheques-objets-partage-propriete` | ✅ ecrit (FR+EN) |
 | 13 | La bibliotheque comme modele economique (acces vs propriete, economie-bibliotheque) | `bibliotheque-modele-economique-communs-acces-partage` | ✅ ecrit (FR+EN) |
+| 14 | La resignation face aux "inevitables" (analogie de la tempete, KKC) | `resignation-systeme-catastrophe-naturelle-inevitable` | ✅ ecrit (FR+EN) |
 
 Regle de redaction appliquee : frontmatter NFW complet, bloc `Approfondir`, bloc
 `Pour aller plus loin`, sources primaires, parite FR/EN, et lien simulateur pour
