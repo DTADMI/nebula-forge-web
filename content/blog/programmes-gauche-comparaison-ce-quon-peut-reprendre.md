@@ -132,6 +132,8 @@ Et c'est une lacune lourde : une politique sociale intérieure, sans politique �
 
 **Ce qui se perd le plus vite est ce qui dépendait d'une conjoncture.** Le programme du CNR a été arraché dans la rupture et démantelé dans la normalité. Un acquis sans mouvement social permanent est un acquis en sursis.
 
+Ces mécanismes se comparent et se chiffrent. Ce que chaque parti propose sur les services publics, la fiscalité et le logement se lit au [simulateur fédéral](/simulateur-federal), et l'effet d'une redistribution des sièges au [simulateur de redistribution](/blog/simulateur-redistribution-quebec-canada-2026). Notre propre lecture de ces programmes est une [idéologie](/glossaire#ideology) assumée, pas une neutralité.
+
 > **Approfondir : comment évaluer un programme de gauche en cinq questions**
 >
 > **1. Quel rapport de force le porte ?** Un programme sans base sociale identifiable est un voeu.
