@@ -74,7 +74,7 @@ primaires citees.
 | 3 | Feminicides racistes, intersections genre/race, lois | `feminicides-racistes-intersections-lois-justice` | ✅ ecrit (FR+EN) |
 | 4 | Systeme educatif, homeschooling, gratuite, bourses, programmes vs besoins + lois | `ecole-gratuite-bourses-programmes-besoins-societe` | ✅ ecrit (FR+EN) |
 | 5 | Cout de la non-gestion des problemes sociaux (liste et exemples) | `cout-non-gestion-problemes-sociaux` | ✅ ecrit (FR+EN) |
-| 6 | Du culte des ancetres au culte de divinites (cranes, agence, heros, neutralite morale) | - | ⏳ a faire |
+| 6 | Du culte des ancetres au culte de divinites (cranes, agence, heros, neutralite morale) | `ancetres-divinites-cranes-agence-heros-neutralite-morale` | ✅ ecrit (FR+EN) |
 | 7 | Arrogance et hubris du recit historique euro-centre | - | ⏳ a faire |
 | 8 | L'histoire humaine est faite de migrations | - | ⏳ a faire |
 | 9 | Ajout a l'article sur la penurie manufacturee : le ressentiment dans les files | - | ⏳ a faire (edition) |
