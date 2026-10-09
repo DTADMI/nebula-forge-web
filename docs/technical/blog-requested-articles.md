@@ -89,3 +89,4 @@ primaires citees.
 Regle de redaction appliquee : frontmatter NFW complet, bloc `Approfondir`, bloc
 `Pour aller plus loin`, sources primaires, parite FR/EN, et lien simulateur pour
 les categories de politique. Verification : `pnpm check:blog` (garde-fou complet).
+| 17 | Programme de recommandations Montreal / Quebec / Canada, interieur et exterieur | `programme-recommande-montreal-quebec-canada-interieur-exterieur` | ✅ ecrit (FR+EN) |
