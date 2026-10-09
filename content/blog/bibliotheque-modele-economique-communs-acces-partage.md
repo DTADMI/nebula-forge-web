@@ -35,6 +35,8 @@ Trois opérations, que presque aucune entreprise ne combine :
 
 **Elle fonctionne hors marché.** L'accès ne dépend pas du revenu. C'est un **service non marchand** : gratuit, ou à un prix qui n'a pas de sens économique. La bibliothèque est donc un espace où une partie de la société échappe à la loi de l'offre et de la demande, volontairement et durablement.
 
+L'idée est plus ancienne et plus large que l'Occident. À **Tombouctou**, au Mali, des dizaines de milliers de **manuscrits médiévaux** (XIIIe au XVIIe siècle) ont été conservés pendant des siècles par des familles et des institutions savantes, souvent cachés pour survivre aux pillages et aux conquêtes. Une bibliothèque n'est pas d'abord un bâtiment public à l'européenne : c'est une société qui décide que le savoir se transmet, et qui en paie le prix. Cette généalogie compte : elle retire à l'Occident le monopole de l'institution.
+
 ## 2. Combien ça rapporte réellement
 
 Contrairement à une intuition répandue, une bibliothèque n'est pas un coût net. Plusieurs études de **retour sur investissement** (ROI) l'ont mesuré, dollar par dollar investi :
@@ -131,5 +133,6 @@ Ce que chaque parti propose sur le financement des services publics se compare a
 - Andrewism (Andrew Sage), « What If We Ran The Economy? How Library Economies Work » : The Anarchist Library.
 - Steven Weber, concept de bien anti-rival (non exclusif, non rival, valeur croissante avec le nombre d'usager·ère·s) ; « Anti-rival good » : références encyclopédiques en économie.
 - Elinor Ostrom, *Governing the Commons*, 1990.
+- Manuscrits de Tombouctou (Mali, XIIIe-XVIIe siècles) et leur conservation : documentation de l'Institut Ahmed Baba et de l'UNESCO.
 - *Hachette Book Group c. Internet Archive* : décision de la cour d'appel fédérale du deuxième circuit des États-Unis, 4 septembre 2024 (prêt numérique contrôlé jugé contrefaisant) : EFF, Copyright Alliance, Internet Archive Blogs.
 - « Services non marchands » : définition économique (gratuit ou prix non économiquement significatif).

@@ -35,6 +35,8 @@ Three operations that almost no business combines:
 
 **It operates outside the market.** Access does not depend on income. It is a **non-market service**: free, or at a price with no economic meaning. The library is therefore a space where part of society deliberately and durably escapes supply and demand.
 
+The idea is older and wider than the West. In **Timbuktu**, Mali, tens of thousands of **medieval manuscripts** (13th to 17th century) were preserved for centuries by families and scholarly institutions, often hidden to survive looting and conquest. A library is not first a European-style public building: it is a society deciding that knowledge is transmitted, and paying the price. That genealogy matters: it removes the West's monopoly on the institution.
+
 ## 2. How much it actually returns
 
 Contrary to a common intuition, a library is not a net cost. Several **return on investment** (ROI) studies have measured it, dollar for dollar invested:
@@ -131,5 +133,6 @@ What each party proposes on the funding of public services can be compared at th
 - Andrewism (Andrew Sage), "What If We Ran The Economy? How Library Economies Work": The Anarchist Library.
 - Steven Weber, concept of the anti-rival good (non-excludable, non-rival, value rising with the number of users); "Anti-rival good": economics reference entries.
 - Elinor Ostrom, *Governing the Commons*, 1990.
+- Timbuktu manuscripts (Mali, 13th-17th century) and their preservation: documentation from the Ahmed Baba Institute and UNESCO.
 - *Hachette Book Group v. Internet Archive*: US Second Circuit Court of Appeals decision, 4 September 2024 (controlled digital lending found infringing): EFF, Copyright Alliance, Internet Archive Blogs.
 - "Non-market services": economic definition (free or at a price with no significant economic meaning).

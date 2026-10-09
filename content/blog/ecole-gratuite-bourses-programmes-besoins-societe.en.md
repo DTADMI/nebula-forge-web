@@ -113,6 +113,8 @@ Seven principles, drawn from the facts above:
 
 School is not a private matter with incidental public aid. It is **infrastructure**: it forms a country's workforce, citizenship and culture, and it does so over twenty years. Underfunding it means paying later, in overqualification, shortages and precarity.
 
+A useful counter-example comes from the global South. **Kerala**, in India, shows near-universal literacy and strong schooling outcomes for a fraction of the global North's cost per student, driven by a library movement and mass literacy campaigns. The argument "we cannot afford it" does not hold when a poorer state does better: the question is not available wealth, but the priority given to it.
+
 These are public choices. What each party proposes on education, taxation and housing can be compared at the [federal simulator](/simulateur-federal).
 
 > **Go deeper: evaluating an education policy with five questions**
@@ -140,4 +142,5 @@ These are public choices. What each party proposes on education, taxation and ho
 - France, grant based on social criteria and the 2023 reform: enseignementsup-recherche.gouv.fr; evaluation of aid based on social criteria: vie-publique.fr.
 - National Home Education Research Institute, US homeschooling statistics (3.408 million in 2024-2025); growth analysis: Johns Hopkins Institute for Education Policy.
 - Statistics Canada, education-job mismatch among immigrants (26.7% overqualification among bachelor's holders in 2021): statcan.gc.ca.
+- Kerala (India), near-universal literacy and library movement, total literacy campaign (late 1980s): documentation from UNESCO and the Kerala State Library Council.
 - LMIC, "Eligible Bachelors: Canada's Newest University Graduates Face an Increasingly Challenging Job Market": lmic-cimt.ca.

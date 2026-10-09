@@ -114,6 +114,8 @@ Sept principes, tirés des faits ci-dessus :
 
 L'école n'est pas une affaire privée avec une aide publique accessoire. C'est un [service public universel](/glossaire#universal-basic-services) : elle forme la main-d'oeuvre, la citoyenneté et la culture d'un pays, et elle le fait sur vingt ans. La financer au rabais, c'est payer plus tard, dans la surqualification, la pénurie et la précarité.
 
+Un contre-exemple utile vient du Sud global. Le **Kerala**, en Inde, affiche une alphabétisation quasi universelle et de bons résultats scolaires pour une fraction du coût par élève du Nord global, portés par un mouvement de bibliothèques et des campagnes d'alphabétisation de masse. L'argument « on ne peut pas se le permettre » ne tient pas quand un État plus pauvre fait mieux : la question n'est pas la richesse disponible, mais la priorité qu'on lui donne.
+
 Ce sont des choix publics. Ce que chaque parti propose sur l'éducation, la fiscalité et le logement se compare au [simulateur fédéral](/simulateur-federal).
 
 > **Approfondir : évaluer une politique éducative en cinq questions**
@@ -141,4 +143,5 @@ Ce sont des choix publics. Ce que chaque parti propose sur l'éducation, la fisc
 - France, bourse sur critères sociaux et réforme de la rentrée 2023 : enseignementsup-recherche.gouv.fr ; évaluation des aides sur critères sociaux : vie-publique.fr.
 - National Home Education Research Institute, statistiques sur l'école à la maison aux États-Unis (3,408 millions en 2024-2025) ; analyse de la croissance : Johns Hopkins Institute for Education Policy.
 - Statistique Canada, mésappariement formation-emploi des personnes immigrantes (26,7 % de surqualification chez les titulaires d'un baccalauréat en 2021) : statcan.gc.ca.
+- Kerala (Inde), alphabétisation quasi universelle et mouvement de bibliothèques, campagne d'alphabétisation totale (fin des années 1980) : documentation de l'UNESCO et de la Kerala State Library Council.
 - LMIC, « Eligible Bachelors: Canada's Newest University Graduates Face an Increasingly Challenging Job Market » : lmic-cimt.ca.

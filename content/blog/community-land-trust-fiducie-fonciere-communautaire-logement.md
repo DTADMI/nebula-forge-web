@@ -41,6 +41,8 @@ Les CLT ne sont plus des expériences isolées.
 
 **Bruxelles et Londres.** Le Community Land Trust Bruxelles a livré ses premiers logements (quartier Transvaal), et le London CLT prouve que le modèle fonctionne dans une métropole financiarisée. Les deux figurent parmi les cas documentés par le réseau européen.
 
+**Porto Rico, Caño Martín Peña.** Dans les communautés riveraines de la lagune de San Juan, les habitant·e·s ont formé une **fiducie foncière communautaire** pour se protéger de la spéculation et de l'expulsion. C'est l'un des rares cas où la fiducie sert d'abord à **défendre un quartier menacé**, et non à produire des logements neufs. Le modèle n'est donc pas une invention du Nord global : il a été repris et adapté là où la terre est un enjeu de survie.
+
 **Europe.** Le rapport d'état des lieux du **European Community Land Trust Network** (fin 2025) s'appuie sur plus de **500 CLT** et plus de **31 500 logements**.
 
 **Canada.** Le Réseau canadien des fiducies foncières communautaires documente une expansion continue : selon le recensement de 2023, **53 % des Canadien·ne·s vivent dans une région métropolitaine où opère un CLT**, et **27 % des régions métropolitaines** en comptent au moins un.
@@ -105,6 +107,7 @@ Ces choix sont des choix publics. Ce que chaque parti propose sur le logement, l
 - Champlain Housing Trust (Burlington, Vermont, 1984) : fiche du International Center for Community Land Trusts ; Shelterforce, « Champlain Housing Trust: Breadth and Depth » (2021).
 - European Community Land Trust Network, rapport *Community Land Trusts in Europe: State of the Sector* (2025) : plus de 500 CLT, plus de 31 500 logements.
 - Community Land Trust Bruxelles, rapport annuel 2025 (quartier Transvaal) : cltb.be.
+- Fideicomiso de la Tierra del Caño Martín Peña (Porto Rico), fiducie foncière communautaire de San Juan : documentation du International Center for Community Land Trusts.
 - Réseau canadien des fiducies foncières communautaires, recensement de 2023 : communityland.ca.
 - Territoires solidaires (Québec) et Fiducie foncière communautaire de Verdun : territoiressolidaires.ca, verduncommun.ca.
 - Eric Rosenfield (Literate Machine), *The Technofeudal Roadmap to Socialism*, 8 octobre 2026 (chapitre « Dual Power ») : literatemachine.com.

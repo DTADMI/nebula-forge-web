@@ -1,0 +1,78 @@
+#!/usr/bin/env node
+// audit-blog-stance.mjs - mesurer le respect des regles editoriales de posture
+// sur le corpus du blog NFW.
+//
+// POURQUOI
+//   La posture du blog (marxiste materialiste, anti-imperialiste, decoloniale)
+//   et le patron de debusquage refutatif sont des REGLES, pas des intentions.
+//   Une regle qu'on ne mesure pas derive silencieusement. Ce script compte, par
+//   note publiee : le bloc de debusquage, la diversite des exemples (monde et
+//   ages), le vocabulaire materialiste, et le vocabulaire anti-imperialiste et
+//   decolonial.
+//
+// LIMITE ASSUMEE
+//   Ce sont des PROXIES lexicales. Elles detectent l'absence, pas la qualite : un
+//   texte peut citer « Haiti » et dire n'importe quoi. L'audit sert a trouver les
+//   notes a relire, pas a decerner un certificat.
+import fs from "node:fs";
+import path from "node:path";
+
+const DIR = "content/blog";
+const EXEMPT = new Set([
+  // La note de posture elle-meme, et les annonces produit.
+  "position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial",
+]);
+
+const MATERIALIST = /\b(classe|classes|lutte des classes|capital|capitalis|exploitation|exploite|prolétari|proletari|bourgeois|plus-value|moyens de production|salari[ée]|travailleurs?|travailleuses|propri[ée]t[ée]|matérialis|materialis|survaleur|rentier|rente)\b/i;
+
+const ANTI_IMPERIALIST = /\b(impérialis|imperialis|colonialis|colonie|colonisation|décoloni|decoloni|néocoloni|neocoloni|extraction|extractivis|Sud global|global South|autochtone|autochtones|Premières Nations|First Nations|spoliation|dépossession|depossession|souveraineté|souverainete|dette|endettement|blocus|embargo|ingérence|ingerence|coup d.État|Mossadegh|Arbenz|Lumumba|Allende|Nkrumah)\b/i;
+
+const DEBUNK = /(Ce qu'on nous dit|Ce qu’on nous dit|La réalité\b|The reality\b|What we are told)/i;
+
+// Exemples hors Occident (ou peuples colonises), avec leurs variantes anglaises.
+const NON_WESTERN = /\b(Afrique|Africa|Asie|Asia|Amérique latine|Latin America|Haïti|Haiti|Brésil|Brazil|Chili|Chile|Cuba|Vietnam|Palestine|Congo|Algérie|Algeria|Bolivie|Bolivia|Mexique|Mexico|Iran|Nigeria|Kenya|Zimbabwe|Afrique du Sud|South Africa|Kerala|Rojava|zapatis|Zapatista|Mondragón|Mondragon|Burkina|Mali|Sénégal|Senegal|Cambodge|Cambodia|Laos|Indonésie|Indonesia|Philippines|Chine|China|Inde|India|Nepal|Népal|Jamaïque|Jamaica|Ghana|Éthiopie|Ethiopia|Égypte|Egypt|Irak|Iraq|Syrie|Syria|Liban|Lebanon|Tunisie|Tunisia|Maroc|Morocco|Māori|Maori|Inuit|Cris|Cree|Navajo|Mapuche|Aymara|Quechua|Sami|Saami)\b/;
+
+// Marqueurs historiques larges : siecles anciens et dates pre-1900.
+const HISTORICAL = /(XVI{1,3}e|XVII{1,3}e|XVIII{1,3}e|XIX{1,3}e|1[0-8][0-9]{2}|antiquit|Moyen Âge|Moyen Age|romain|Rome|Grèce antique|Athènes)\b|\b(1[0-7][0-9]{2}|18[0-9]{2})\b/;
+
+const files = fs.readdirSync(DIR).filter((f) => f.endsWith(".md") && !f.endsWith(".en.md"));
+
+const rows = [];
+for (const file of files) {
+  const slug = file.replace(/\.md$/, "");
+  if (EXEMPT.has(slug)) continue;
+  const text = fs.readFileSync(path.join(DIR, file), "utf-8");
+  rows.push({
+    slug,
+    debunk: DEBUNK.test(text),
+    materialist: MATERIALIST.test(text),
+    antiImp: ANTI_IMPERIALIST.test(text),
+    nonWestern: NON_WESTERN.test(text),
+    historical: HISTORICAL.test(text),
+  });
+}
+
+const n = rows.length;
+const count = (k) => rows.filter((r) => r[k]).length;
+const pct = (k) => ((count(k) / n) * 100).toFixed(1);
+
+console.log(`Audit de posture editoriale : ${n} notes publiees (hors note de posture).`);
+console.log("");
+console.log(`  Debusquage refutatif (\"Ce qu'on nous dit / La realite\") : ${count("debunk")}/${n} (${pct("debunk")}%)`);
+console.log(`  Vocabulaire materialiste (classe, capital, exploitation...) : ${count("materialist")}/${n} (${pct("materialist")}%)`);
+console.log(`  Vocabulaire anti-imperialiste / decolonial : ${count("antiImp")}/${n} (${pct("antiImp")}%)`);
+console.log(`  Exemple hors Occident : ${count("nonWestern")}/${n} (${pct("nonWestern")}%)`);
+console.log(`  Exemple historique large : ${count("historical")}/${n} (${pct("historical")}%)`);
+
+const gaps = rows.filter((r) => !r.materialist || !r.antiImp || !r.nonWestern);
+console.log("");
+console.log(`Notes sans au moins un des trois marqueurs (materialiste, anti-imperialiste, hors Occident) : ${gaps.length}`);
+for (const g of gaps.slice(0, 40)) {
+  const missing = [];
+  if (!g.materialist) missing.push("materialiste");
+  if (!g.antiImp) missing.push("anti-imperialiste");
+  if (!g.nonWestern) missing.push("hors-Occident");
+  if (!g.historical) missing.push("historique");
+  console.log(`  - ${g.slug} : manque ${missing.join(", ")}`);
+}
+if (gaps.length > 40) console.log(`  ... et ${gaps.length - 40} autres`);

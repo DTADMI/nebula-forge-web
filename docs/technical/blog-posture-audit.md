@@ -1,0 +1,70 @@
+# Audit de posture éditoriale du blog NFW
+
+**Propriétaire** : Nebula Forge Web · **Dernière mise à jour** : 2026-10-08
+
+## Pourquoi ce document
+
+La posture du blog NFW est **une règle, pas une intention** :
+
+- **véridique et objectif sur les faits, explicitement partisan sur la politique** ;
+- épistémologie **marxiste, matérialiste, anti-impérialiste, décoloniale** (anti-fascisme par conséquence) ;
+- patron de **débusquage réfutatif** (« Ce qu'on nous dit / La réalité ») quand le sujet s'y prête ;
+- consigne d'**aller au-delà des exemples du demandeur** : contre-exemples, cas comparatifs, précédents historiques, à travers **le monde et les âges**.
+
+Sources de vérité : `blog-communication-strategies.md` (patron 2), `.agents/skills/blog-writing-style/SKILL.md`, et la note de posture `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial`.
+
+Une règle qu'on ne mesure pas dérive en silence. D'où l'outil.
+
+## L'outil
+
+```bash
+node scripts/audit-blog-stance.mjs
+```
+
+Il compte, par note publiée (la note de posture elle-même est exclue) :
+
+| Indicateur | Ce qu'il détecte |
+| --- | --- |
+| Débusquage réfutatif | présence du bloc « Ce qu'on nous dit / La réalité » |
+| Vocabulaire matérialiste | classe, capital, exploitation, moyens de production, plus-value, propriété, rente |
+| Vocabulaire anti-impérialiste / décolonial | impérialisme, colonialisme, décolonisation, extraction, Sud global, autochtone, spoliation, souveraineté, dette |
+| Exemple hors Occident | Afrique, Asie, Amérique latine, Caraïbes, peuples autochtones, cas nommés (Haïti, Brésil, Chili, Kerala, Rojava, Mondragón, zapatistes, etc.) |
+| Exemple historique large | XVIe à XIXe siècle, dates antérieures à 1900, Antiquité, Moyen Âge |
+
+## Résultat du 2026-10-08 (120 notes)
+
+| Indicateur | Taux |
+| --- | --- |
+| Débusquage réfutatif | **60,8 %** (73/120) |
+| Vocabulaire matérialiste | **78,3 %** (94/120) |
+| Vocabulaire anti-impérialiste / décolonial | **55,8 %** (67/120) |
+| Exemple hors Occident | **37,5 %** (45/120) |
+| Exemple historique large | **44,2 %** (53/120) |
+
+Une première passe du 2026-10-08 a renforcé trois notes où l'ajout était pertinent : fiducie foncière de Caño Martín Peña (Porto Rico), manuscrits de Tombouctou (Mali), alphabétisation du Kerala (Inde). Elle a fait passer le hors-Occident de 35,8 % à 37,5 % et l'historique de 43,3 % à 44,2 %.
+
+## Lecture honnête
+
+**Ce qui est solide.** Le vocabulaire matérialiste est présent dans près de huit notes sur dix. La dimension de classe et d'exploitation est donc bien installée.
+
+**Ce qui est faible.** Les **exemples hors Occident** (35,8 %) et les **exemples historiques larges** (43,3 %) sont les deux points faibles. Le corpus reste centré sur le Québec, le Canada et l'Occident. C'est exactement ce que la consigne « aller au-delà des exemples du demandeur » cherche à éviter : un blog décolonial qui ne cite que des cas du Nord global rate sa propre posture.
+
+**Ce qui n'est pas un défaut.** Une note sur une élection municipale de Montréal n'a pas à citer Haïti. Les règles sont des **orientations**, pas des cases à cocher partout. L'audit sert à trouver les notes **à relire**, pas à décerner un certificat.
+
+**Limite de l'outil.** Ce sont des **proxies lexicales** : elles détectent l'absence, pas la qualité. Un texte peut citer « Haïti » et dire n'importe quoi. L'outil ne remplace pas la relecture ; il la cible.
+
+## Prochaine passe proposée (non forcée par l'outil)
+
+Priorité aux notes où l'ajout d'un cas comparatif est **pertinent**, c'est-à-dire où le texte traite d'un mécanisme général (logement, école, communs, travail, dette) que d'autres pays ont résolu autrement :
+
+1. notes récentes sur les communs et les modèles alternatifs (fiducie foncière, bibliothèques d'objets, économie-bibliothèque, école) ;
+2. notes de politique économique où un contre-exemple existe réellement (logement social, financement public, extraction) ;
+3. notes historiques, où la profondeur manque le plus.
+
+Ne jamais ajouter un exemple qui ne sert pas l'argument : la règle « détail séduisant hors sujet » s'applique. Un exemple décoratif réduit la mémorisation du message central.
+
+## Comment relancer
+
+```bash
+node scripts/audit-blog-stance.mjs            # rapport et liste des notes à relire
+```

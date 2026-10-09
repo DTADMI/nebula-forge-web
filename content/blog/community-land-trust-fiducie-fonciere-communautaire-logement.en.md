@@ -41,6 +41,8 @@ CLTs are no longer isolated experiments.
 
 **Brussels and London.** Community Land Trust Brussels has delivered its first homes (Transvaal district), and London CLT proves the model works in a financialised metropolis. Both are documented cases in the European network.
 
+**Puerto Rico, Caño Martín Peña.** In the riverside communities of the San Juan lagoon, residents formed a **community land trust** to protect themselves from speculation and eviction. It is one of the rare cases where the trust first serves to **defend a threatened neighbourhood**, not to produce new housing. The model is therefore not an invention of the global North: it was taken up and adapted where land is a matter of survival.
+
 **Europe.** The **European Community Land Trust Network** state-of-the-sector report (late 2025) draws on more than **500 CLTs** and more than **31,500 homes**.
 
 **Canada.** The Canadian Network of Community Land Trusts documents continuous expansion: according to the 2023 census, **53% of Canadians live in a metropolitan area where a CLT operates**, and **27% of metropolitan areas** have at least one.
@@ -105,6 +107,7 @@ These choices are public choices. What each party proposes on housing, land and 
 - Champlain Housing Trust (Burlington, Vermont, 1984): International Center for Community Land Trusts case study; Shelterforce, "Champlain Housing Trust: Breadth and Depth" (2021).
 - European Community Land Trust Network, *Community Land Trusts in Europe: State of the Sector* report (2025): more than 500 CLTs, more than 31,500 homes.
 - Community Land Trust Brussels, 2025 annual report (Transvaal district): cltb.be.
+- Fideicomiso de la Tierra del Caño Martín Peña (Puerto Rico), community land trust in San Juan: documentation from the International Center for Community Land Trusts.
 - Canadian Network of Community Land Trusts, 2023 census: communityland.ca.
 - Territoires solidaires (Quebec) and Verdun Community Land Trust: territoiressolidaires.ca, verduncommun.ca.
 - Eric Rosenfield (Literate Machine), *The Technofeudal Roadmap to Socialism*, 8 October 2026 ("Dual Power" chapter): literatemachine.com.
