@@ -76,7 +76,7 @@ primaires citees.
 | 5 | Cout de la non-gestion des problemes sociaux (liste et exemples) | `cout-non-gestion-problemes-sociaux` | ✅ ecrit (FR+EN) |
 | 6 | Du culte des ancetres au culte de divinites (cranes, agence, heros, neutralite morale) | `ancetres-divinites-cranes-agence-heros-neutralite-morale` | ✅ ecrit (FR+EN) |
 | 7 | Arrogance et hubris du recit historique euro-centre | `recit-euro-centre-alexandre-vaincus-histoire` | ✅ ecrit (FR+EN) |
-| 8 | L'histoire humaine est faite de migrations | - | ⏳ a faire |
+| 8 | L'histoire humaine est faite de migrations | `histoire-humaine-migrations-mythe-immobilite` | ✅ ecrit (FR+EN) |
 | 9 | Ajout a l'article sur la penurie manufacturee : le ressentiment dans les files | - | ⏳ a faire (edition) |
 | 10 | Rituels d'apaisement et de desamorcage sociaux (middle management, greves) | - | ⏳ a faire |
 | 11 | Community land trust / fiducie fonciere communautaire | `community-land-trust-fiducie-fonciere-communautaire-logement` | ✅ ecrit (FR+EN) |
