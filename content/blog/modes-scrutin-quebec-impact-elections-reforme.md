@@ -23,7 +23,7 @@ slug: modes-scrutin-quebec-impact-elections-reforme
 
 Le 3 octobre 2022, la Coalition avenir Québec a obtenu **40,98 %** des voix et **90 sièges sur 125**. La même soirée, le Parti québécois a obtenu **14,61 %** des voix et **3 sièges**. Le Parti conservateur du Québec, avec **12,91 %**, n'en a obtenu **aucun**.
 
-Ces trois résultats sortent du même bulletin de vote, compté selon les mêmes règles. Ce ne sont pas des anomalies : c'est ce que produit le mode de scrutin québécois, de façon prévisible, depuis plus de deux siècles.
+Ces trois résultats sortent du même bulletin de vote, compté selon les mêmes règles. Ce ne sont pas des anomalies : c'est ce que produit le mode de scrutin québécois, de façon prévisible, depuis plus de deux siècles. Et c'est une question de [démocratie](/glossaire#democratic-planning) avant d'être une question de technique électorale. Ce ne sont pas des anomalies : c'est ce que produit le mode de scrutin québécois, de façon prévisible, depuis plus de deux siècles.
 
 ## 1. Le mode de scrutin québécois : ce qu'il est
 
@@ -147,6 +147,8 @@ Trois conséquences vérifiables de la réforme proposée, telles qu'elles resso
 **La majorité doit se construire, pas se constater.** Un gouvernement doit négocier un programme commun au lieu d'appliquer le sien. C'est plus lent, et c'est le prix de la représentation.
 
 **Le taux de participation peut monter.** La participation québécoise de 2022 était de **66,15 %**. Un tiers des électeurs s'est abstenu ; une partie d'entre eux ne le fait pas par hasard, mais parce que leur vote n'a aucune chance de produire une représentation. C'est au moins une hypothèse à tester.
+
+Ces règles se décident en politique. Ce que chaque parti propose sur la réforme se compare au [simulateur fédéral](/simulateur-federal), et l'effet d'une redistribution des sièges se mesure au [simulateur de redistribution](/blog/simulateur-redistribution-quebec-canada-2026).
 
 Le mode de scrutin n'est pas un détail technique : c'est la règle qui décide si un vote pèse ou disparaît. Le Québec applique la même depuis 1791, quatre partis ont signé pour la changer en 2018, et le projet a été enterré en décembre 2021. Ce qui manque n'est pas le modèle, ni le soutien, ni les études : c'est un mécanisme qui empêche les gagnants du système actuel de décider seuls de son avenir.
 

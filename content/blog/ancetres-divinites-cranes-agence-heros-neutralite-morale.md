@@ -77,7 +77,7 @@ Parce que la fabrication des divinités est le **premier laboratoire de la natur
 
 Le mécanisme est le même que celui de nos « catastrophes naturelles » sociales : on transporte dans la nature ce qui a été fait. Sauf qu'ici, le transport est sacré. Un ordre politique qui devient un ordre divin cesse d'être discutable : contester le roi, c'est contester le dieu.
 
-Comprendre que les dieux ont une histoire - qu'ils ont des ancêtres, des supports, des commanditaires - n'est pas détruire le sacré des autres. C'est **rendre à l'humain ce qui est humain**, ce qui est la condition de toute politique.
+Comprendre que les dieux ont une histoire - qu'ils ont des ancêtres, des supports, des commanditaires - n'est pas détruire le sacré des autres. C'est la même opération que celle qui consiste à désarmer une [idéologie](/glossaire#ideology) : rendre à l'humain ce qui est humain. C'est **rendre à l'humain ce qui est humain**, ce qui est la condition de toute politique.
 
 ## 7. Comment lire une divinité en cinq questions
 
@@ -91,8 +91,7 @@ Comprendre que les dieux ont une histoire - qu'ils ont des ancêtres, des suppor
 
 **Que protège-t-elle ?** Un territoire, une dynastie, un ordre social. Le dieu protège ce que le pouvoir veut conserver.
 
-> **Approfondir : ce que le crâne plâtré de Jéricho enseigne**
->
+> **Approfondir : ce que le crâne plâtré de Jéricho enseigne**>
 > À Jéricho, la détermination des traits des crânes plâtrés a montré qu'ils ne reproduisaient pas fidèlement un individu : les visages sont **typés et conventionnels**, pas des portraits. C'est un détail décisif.
 >
 > Il signifie que le culte des ancêtres ne commence pas par le souvenir d'une personne, mais par la fabrication d'un **type** : « l'ancêtre » plutôt que « cet ancêtre-là ». Le passage de la personne à la catégorie, de l'individu au rôle, est déjà inscrit dans le plâtre.

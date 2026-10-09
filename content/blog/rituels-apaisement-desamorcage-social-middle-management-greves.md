@@ -136,6 +136,8 @@ Trois conséquences pratiques :
 
 Une colère qu'on refroidit est une colère qu'on désarme. Une colère qu'on écoute, avec un mandat et un rapport de force, est une colère qui change quelque chose. Entre les deux, il n'y a pas une différence d'intention, mais une différence de **pouvoir**.
 
+Ce rapport de force se mesure : impôts, services publics, logement, droit du travail. Ce que chaque parti propose se compare au [simulateur fédéral](/simulateur-federal).
+
 > **Approfondir : quatre signes qu'un dispositif d'écoute est un rituel**
 >
 > **1. Il écoute, il ne décide pas.** Une instance de recommandation qui n'a jamais changé une décision est un tampon.

@@ -115,7 +115,7 @@ Devant un état de fait présenté comme inévitable, trois questions suffisent.
 
 **Une alternative ?** Existe-t-elle ailleurs, même imparfaitement ? Si oui, le problème n'est pas la possibilité, mais le rapport de forces.
 
-Un état de fait qui a un auteur, un intérêt et une alternative n'est pas une tempête. C'est une **construction**. Et une construction, contrairement à la foudre, se démolit ou se refait.
+Un état de fait qui a un auteur, un intérêt et une alternative n'est pas une tempête. C'est une **construction**, et la nommer ainsi est un acte de [dépolitisation](/glossaire#depoliticization) à l'envers : on rend à la décision ce qu'on avait attribué au climat. Et une construction, contrairement à la foudre, se démolit ou se refait.
 
 La résignation n'est pas le contraire de la colère. C'est son contraire le plus utile : elle transforme un adversaire en climat. Tant qu'on prend le système pour une tornade, la bataille reste solitaire, et se perd d'avance. Le jour où l'on comprend intuitivement qu'il a été fait, et qu'il peut être défait, la question change de nature : elle passe de « comment survivre » à « comment s'organiser ».
 
