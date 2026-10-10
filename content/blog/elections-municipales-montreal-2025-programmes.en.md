@@ -42,7 +42,7 @@ At the municipal level there is no "nation" axis: the spectrum reads on two axes
 | **Ensemble Montreal** | centre-right, management, business-friendly, sprawl tolerated | [ensemblemtl.org](https://ensemblemtl.org) |
 | **Transition Montreal** | left, split from Projet | [transitionmtl.org](https://transitionmtl.org) |
 | **Action Montreal** | centre, management | [actionmontreal.ca](https://actionmontreal.ca) |
-| **Futur Montreal** | centre-right | [futurmtl.ca](https://futurmtl.ca) |
+| **Futur Montreal** | centre-right | [futurmontreal.com](https://futurmontreal.com/) |
 
 **Proximities**: Projet and Transition compete on the left (Transition is a split); Ensemble, Action and Futur share the centre-right; Projet and Ensemble form the alternation.
 
