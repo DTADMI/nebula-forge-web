@@ -1,7 +1,7 @@
 # Audit des standards des notes de blog NFW
 
 Owner: Nebula Forge Web
-Derniere mise a jour: 2026-10-07
+Derniere mise a jour: 2026-10-10
 
 Ce document trace la reevaluation complete des notes de blog contre les standards
 editoriaux, au-dela de ce que le garde-fou bloquant (`pnpm check:blog`) verifie
@@ -42,6 +42,16 @@ passer une note sans profondeur.
 - **Insertion dans le frontmatter** : reconstruire `---<fm>---` perdait le saut de
   ligne avant le marqueur de fin et cassait le YAML. La correction preserve le
   prefixe exact et ne remplace que le corps.
+
+## Passe du 2026-10-10
+
+- **132 notes** evaluees, **0 ecart dur** (deep >= 1, more >= 1, sources >= 3,
+  simulateur >= 1 pour la politique, FR >= 400 mots, EN >= 300 mots).
+- Les blocs de profondeur sont presents dans **toutes** les notes.
+- Le polissage narratif (lot 1 : 12 notes, lot 2 : 42 notes) reste un backlog
+  editorial, suivi dans `blog-refonte-tracker.md`.
+- Detail des trois passes : `blog-quality-passes.md`. Vivacite des liens
+  sortants : `blog-outbound-links-audit.md` (71/73, 0 lien casse).
 
 ## Usage
 

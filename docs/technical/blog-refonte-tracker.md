@@ -12,10 +12,10 @@
 
 | Statut | Nb | Lot |
 | --- | --- | --- |
-| à travailler | 6 | 1 |
-| partiel | 33 | 2 |
-| complet | 62 | 3 |
-| exempt (sujet grave) | 9 | - |
+| à travailler | 12 | 1 |
+| partiel | 42 | 2 |
+| complet | 68 | 3 |
+| exempt (sujet grave) | 10 | - |
 
 ## Notes
 
@@ -23,6 +23,7 @@
 | --- | --- | --- | --- | --- |
 | - | `angles-morts-liberalisme-colonial-imperialisme` | solennel | exempt (grave) | ✔ |
 | - | `colonialisme-peuplement-terres-volees-land-back-decolonisation` | solennel | exempt (grave) | ✔ |
+| - | `feminicides-racistes-intersections-lois-justice` | solennel | exempt (grave) | ✔ |
 | - | `genre-division-propagande-patriarcat-feminisme-solidarite` | solennel | exempt (grave) | ✔ |
 | - | `immigration-frontieres-xenophobie` | solennel | exempt (grave) | ✔ |
 | - | `imperialisme-guerre-pillage-domination` | solennel | exempt (grave) | ✔ |
@@ -31,25 +32,36 @@
 | - | `sante-mentale-sens-capitalisme` | solennel | exempt (grave) | ✔ |
 | - | `violence-feminicides-excision-enfants-hommes-fatalite` | solennel | exempt (grave) | ✔ |
 | 1 | `chiffrage-programme-financement-montreal` | satirique | a travailler | ✔ |
+| 1 | `community-land-trust-fiducie-fonciere-communautaire-logement` | chaleureux | a travailler | ✔ |
+| 1 | `cout-non-gestion-problemes-sociaux` | analytique | a travailler | ✔ |
 | 1 | `dictature-automobile-routes-transports-lobbys` | analytique | a travailler | ✔ |
 | 1 | `elections-municipales-montreal-2025-scrutin` | analytique | a travailler | ✔ |
 | 1 | `finance-dette-monnaie-systeme-financier` | analytique | a travailler | ✔ |
 | 1 | `handicap-validisme-capitalisme` | chaleureux | a travailler | ✔ |
 | 1 | `justice-reparatrice-prisons-alternatives-couts-prevention` | analytique | a travailler | ✔ |
+| 1 | `la-breche-paduteam-media-organisation-analyse-critique` | analytique | a travailler | ✔ |
+| 1 | `mythe-genie-creation-collective-merite-responsabilite` | refutatif | a travailler | ✔ |
+| 1 | `programmes-gauche-comparaison-ce-quon-peut-reprendre` | analytique | a travailler | ✔ |
+| 1 | `recit-euro-centre-alexandre-vaincus-histoire` | analytique | a travailler | ✔ |
 | 2 | `adultisme-enfantisme-oppression-enfants-droits` | analytique | partiel | ✔ |
 | 2 | `aimer-les-mechants-cynisme-redemption` | refutatif | partiel | ✔ |
+| 2 | `ancetres-divinites-cranes-agence-heros-neutralite-morale` | analytique | partiel | ✔ |
 | 2 | `avant-capitalisme-archeologie-du-possible-economie-morale` | narratif | partiel | ✔ |
 | 2 | `biais-fixation-statu-quo-couts-irrecuperables` | analytique | partiel | ✔ |
+| 2 | `bibliotheque-modele-economique-communs-acces-partage` | analytique | partiel | ✔ |
 | 2 | `classe-ouvriere-precariat-analyse` | analytique | partiel | ✔ |
 | 2 | `colonialisme-vert-mythe-eden-africain` | refutatif | partiel | ✔ |
 | 2 | `cynisme-intelligence-pose-dialogue` | refutatif | partiel | ✔ |
 | 2 | `distillation-ia-hypocrisie-capitaliste-imperialiste` | analytique | partiel | ✔ |
+| 2 | `ecole-gratuite-bourses-programmes-besoins-societe` | chaleureux | partiel | ✔ |
 | 2 | `elections-quebec-2026-climat-premieres-nations` | analytique | partiel | ✔ |
 | 2 | `entraide-defaillance-systemique-benevoles-etat` | analytique | partiel | ✔ |
 | 2 | `fabrication-consentement-propagande-medias` | analytique | partiel | ✔ |
 | 2 | `fascisme-extreme-droite-histoire-resistance` | analytique | partiel | ✔ |
+| 2 | `histoire-humaine-migrations-mythe-immobilite` | refutatif | partiel | ✔ |
 | 2 | `kinks-consentement-justice-sexualites-libres` | analytique | partiel | ✔ |
 | 2 | `langue-nationale-glottophobie-accents-quebec` | analytique | partiel | ✔ |
+| 2 | `libraries-of-things-bibliotheques-objets-partage-propriete` | analytique | partiel | ✔ |
 | 2 | `minorite-bruyante-en-ligne-ia` | analytique | partiel | ✔ |
 | 2 | `mythe-leaders-figures-messianiques-mouvements-sociaux` | refutatif | partiel | ✔ |
 | 2 | `mythe-monde-va-mieux-progres-pinker-omelas` | refutatif | partiel | ✔ |
@@ -61,9 +73,13 @@
 | 2 | `police-jaywalking-controle-capital` | analytique | partiel | ✔ |
 | 2 | `pourquoi-voter-contre-ses-interets` | analytique | partiel | ✔ |
 | 2 | `pq-au-pouvoir-consequences-probables-quebec` | analytique | partiel | ✔ |
+| 2 | `prescription-acquisitive-usucapion-adverse-possession-lois` | analytique | partiel | ✔ |
 | 2 | `programme-montreal-politique-socialisme-municipal` | analytique | partiel | ✔ |
+| 2 | `programme-recommande-montreal-quebec-canada-interieur-exterieur` | analytique | partiel | ✔ |
 | 2 | `race-non-existence-biologique-construction-sociale` | analytique | partiel | ✔ |
 | 2 | `rehabiliter-ne-pas-savoir` | analytique | partiel | ✔ |
+| 2 | `resignation-systeme-catastrophe-naturelle-inevitable` | analytique | partiel | ✔ |
+| 2 | `rituels-apaisement-desamorcage-social-middle-management-greves` | analytique | partiel | ✔ |
 | 2 | `simulateur-v4-redistribution-quebec-canada` | analytique | partiel | ✔ |
 | 2 | `trickle-down-ruissellement-echec` | analytique | partiel | ✔ |
 | 2 | `tunnel-accumulation-force-exploitation-legale` | satirique | partiel | ✔ |
@@ -73,6 +89,7 @@
 | 3 | `amitie-relation-democratique-neoliberalisme` | chaleureux | complet | ✔ |
 | 3 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | chaleureux | complet | ✔ |
 | 3 | `annihilation-nuance-capitalisme-pensee-binaire` | refutatif | complet | ✔ |
+| 3 | `appartenance-chez-soi-abstention-toilettes-publiques` | analytique | complet | ✔ |
 | 3 | `armee-de-reserve-capital-chomage-precarite` | analytique | complet | ✔ |
 | 3 | `art-culture-imagination-lutte` | analytique | complet | ✔ |
 | 3 | `art-transgressif-recuperation-extreme-droite` | analytique | complet | ✔ |
@@ -86,6 +103,7 @@
 | 3 | `cheque-education-marchandisation-communs-ecole` | chaleureux | complet | ✔ |
 | 3 | `citoyennete-vs-nationalite-residence` | analytique | complet | ✔ |
 | 3 | `climat-ecosocialisme-transition` | analytique | complet | ✔ |
+| 3 | `couts-charges-taxes-investissements-vocabulaire-neoliberalisme` | analytique | complet | ✔ |
 | 3 | `dark-patterns-democratie-directive-premiere` | satirique | complet | ✔ |
 | 3 | `de-marchandiser-services-imposes-etat` | analytique | complet | ✔ |
 | 3 | `democratie-directe-deliberative-conventions-citoyennes-ric` | analytique | complet | ✔ |
@@ -107,6 +125,7 @@
 | 3 | `grand-age-marchandisation-soin-aines-neoliberalisme` | chaleureux | complet | ✔ |
 | 3 | `harry-potter-critique-hpmor-magicians-reponses` | analytique | complet | ✔ |
 | 3 | `logement-insalubre-passoires-thermiques-precarite` | chaleureux | complet | ✔ |
+| 3 | `modes-scrutin-quebec-impact-elections-reforme` | analytique | complet | ✔ |
 | 3 | `monasteres-arts-martiaux-du-collectif-au-genie-solitaire` | analytique | complet | ✔ |
 | 3 | `monstres-decheance-nationalite-justice-punitive` | analytique | complet | ✔ |
 | 3 | `mythe-nature-humaine-egoisme-cooperation-altruisme` | refutatif | complet | ✔ |
@@ -117,6 +136,7 @@
 | 3 | `parentalite-enfance-neoliberalisme-marchandisation-soin` | chaleureux | complet | ✔ |
 | 3 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | refutatif | complet | ✔ |
 | 3 | `pensee-essentialisante-xenophobie-ia` | analytique | complet | ✔ |
+| 3 | `penurie-fabriquee-neoliberalisme-impuissance-apprise` | analytique | complet | ✔ |
 | 3 | `performance-masculine-virilite-violence-narratif-sexualite` | analytique | complet | ✔ |
 | 3 | `pib-absurdite-indicateur-croissance-bien-etre` | analytique | complet | ✔ |
 | 3 | `piliers-irrationalite-humaine-magie-dualisme-simplification` | analytique | complet | ✔ |
@@ -125,7 +145,9 @@
 | 3 | `salaire-a-la-qualification-friot` | analytique | complet | ✔ |
 | 3 | `salaire-a-vie-securite-sociale` | analytique | complet | ✔ |
 | 3 | `semiologie-hud-attention-economie` | satirique | complet | ✔ |
+| 3 | `si-tu-nes-pas-content-va-ailleurs` | analytique | complet | ✔ |
 | 3 | `simulateur-redistribution-quebec-canada-2026` | analytique | complet | ✔ |
+| 3 | `stop-killing-games-jeux-video-preservation-lois` | analytique | complet | ✔ |
 | 3 | `syndicalisme-histoire-mythes-strategies-gauche` | refutatif | complet | ✔ |
 | 3 | `tarte-allegorie-accaparement-redistribution` | analytique | complet | ✔ |
 | 3 | `technologie-ia-surveillance-capitalisme` | analytique | complet | ✔ |

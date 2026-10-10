@@ -1,7 +1,7 @@
 # Registre de vérification du blog (données non encore confirmées)
 
 **Propriétaire :** Éditorial NFW
-**Dernière mise à jour :** 2026-10-06
+**Dernière mise à jour :** 2026-10-10
 
 Ce registre suit les affirmations publiées dont la **source primaire n'a pas encore été ouverte** par un agent (NF-RIGOR-002). Une entrée ici n'est pas une erreur : c'est une **tâche de complétion**. La règle qui l'accompagne est dans `docs/technical/blog-content-management.md` (section « Vérification des sources ») et dans `.agents/skills/blog-writing-style/SKILL.md`.
 
@@ -14,6 +14,18 @@ Règle de conduite :
 ## En attente
 
 **Aucune.** Toutes les affirmations publiées dans les notes ont une source primaire, institutionnelle ou savante identifiée et ouverte (voir ci-dessous). Toute nouvelle affirmation non vérifiée devra être ajoutée ici avant publication (ou la note passera en `status: draft`).
+
+## Points de vigilance (passe du 2026-10-10)
+
+Sources primaires **réelles mais protégées contre les robots** (HTTP 403/406) : le
+contenu a été confirmé par recherche, mais l'ouverture automatisée échoue. À
+rouvrir manuellement lors d'une prochaine relecture. Ce ne sont pas des
+affirmations en attente, seulement des liens dont la vérification reste à refaire
+de vive voix.
+
+- `si-tu-nes-pas-content-va-ailleurs` - **UNHCR, *Global Trends 2024*** (129,9 M de personnes déplacées/apatrides ; ~4,4 M d'apatrides ; 1,6 M de retours) : page et PDF officiels en 403. Chiffres confirmés par le PDF officiel via recherche ; condition de clôture : ouvrir la page dans un navigateur et recopier les chiffres.
+- `si-tu-nes-pas-content-va-ailleurs` - ***Maclean's*, *The long history of 'go back to where you came from' in Canada*** : 403 aux robots, consulté via Wayback (lien de remplacement, 200) ; la citation « toutes les quelques semaines » provient du Réseau canadien contre la haine, rapportée dans l'article.
+- `si-tu-nes-pas-content-va-ailleurs` - ***HuffPost Canada*** : 406 aux robots, page réelle (200 avec un navigateur).
 
 ## Vérifié (pour mémoire)
 

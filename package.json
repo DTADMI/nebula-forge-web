@@ -31,7 +31,9 @@
     "run-all-checks": "pnpm build:blog && pnpm check:blog && pnpm check:plan && pnpm lint && pnpm typecheck && pnpm test && pnpm build",
     "audit:blog-sources": "node scripts/audit-blog-source-links.mjs",
     "audit:blog-sources:write": "node scripts/audit-blog-source-links.mjs --write",
-    "audit:blog-standards": "node scripts/audit-blog-standards.mjs"
+    "audit:blog-standards": "node scripts/audit-blog-standards.mjs",
+    "audit:blog-links": "node scripts/audit-blog-outbound-links.mjs",
+    "audit:blog-links:write": "node scripts/audit-blog-outbound-links.mjs --write"
   },
   "prettier": {
     "semi": true,
