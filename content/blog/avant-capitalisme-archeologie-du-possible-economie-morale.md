@@ -21,6 +21,8 @@ Un village, la nuit. Une maison prend feu. Il n'y a pas de caserne, pas de numé
 
 « Il est plus facile d'imaginer la fin du monde que la fin du capitalisme », écrivait Mark Fisher. Cette phrase, notre blog la combat note après note. Mais il nous manquait un outil. En voici un : une **archéologie du possible** - l'examen honnête de ce que les sociétés d'avant le capitalisme savaient faire, pour nous rappeler que notre arrangement économique n'est ni naturel, ni éternel, ni le seul possible.
 
+L'ironie est que les sociétés qu'on dit « primitives » avaient souvent des institutions plus protectrices que les nôtres : greniers communs, droits d'usage, obligation d'entraide.
+
 Cette note explicite une méthode que nous utilisons déjà, en filigrane, dans nos textes sur [le soin](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin), [l'amitié](/blog/amitie-relation-democratique-neoliberalisme) ou [les communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme). Elle la nomme, en pose les garde-fous, et l'applique systématiquement.
 
 ## La méthode, et ses deux pièges

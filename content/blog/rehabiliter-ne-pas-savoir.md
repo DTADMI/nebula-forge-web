@@ -22,6 +22,8 @@ Dans une classe, un enfant hésite et dit : « je ne sais pas ». Le silence qui
 
 Nous avons fait de l'ignorance une honte, de l'erreur une faute morale, du doute une faiblesse. Et nous récoltons exactement ce que nous avons semé : des gens qui jugent sans savoir, qui défendent leurs opinions comme leur personne, et qui n'apprennent plus. Cette note propose l'inverse : **réhabiliter le « je ne sais pas encore »**, détacher ses croyances de soi, et retrouver le plaisir du savoir. Elle complète [notre note sur les biais de fixation](/blog/biais-fixation-statu-quo-couts-irrecuperables) et [notre note sur le cynisme](/blog/cynisme-intelligence-pose-dialogue).
 
+L'ironie, c'est que celui qui prétend tout savoir n'apprend plus rien - et qu'il le cache en parlant plus fort.
+
 ## Ce qu'on a conditionné, et ce que ça coûte
 
 Trois confusions nous sont inculquées très tôt.

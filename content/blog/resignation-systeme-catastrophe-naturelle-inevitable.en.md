@@ -25,6 +25,8 @@ Nobody gathers to fight a tornado. You look at the sky, grab your things, step o
 
 That sentence appears almost word for word in Patrick Rothfuss's *The Name of the Wind*. Kvothe uses it to explain why he loves Denna despite what she puts him through: "Denna is a wild thing. Like a hind or a summer storm. If a storm blows down your house, or breaks a tree, you don't say the storm was mean. It was cruel. It acted according to its nature and something unfortunately was hurt."
 
+It is the meteorological version of the blue pill in *The Matrix*: the system is explained as one would explain a tornado, so that nothing can be demanded of it. A natural disaster has no author; a system does.
+
 Cruel, not mean. The distinction is excellent, and Rothfuss applies it to a person. It is a serious moral distinction: it refuses to attribute intention where there is none.
 
 The problem starts when you apply it to what has authors.

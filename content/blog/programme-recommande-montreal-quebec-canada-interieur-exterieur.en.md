@@ -21,6 +21,8 @@ slug: programme-recommande-montreal-quebec-canada-interieur-exterieur
 
 Our comparisons by level say what each party proposes and what it would do. They do not say what **we** recommend, or why. That is what this text is for.
 
+The absurdity is that most of the measures we recommend already exist somewhere - and are presented here as utopias.
+
 Two clarifications up front, so no intent is imputed to us:
 
 **This is not a party platform.** We are not a party, we support none, and we call on no one to vote for anyone. We apply criteria to proposals.

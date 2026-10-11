@@ -2,6 +2,8 @@ A village, at night. A house catches fire. There is no fire station, no emergenc
 
 "It is easier to imagine the end of the world than the end of capitalism", wrote Mark Fisher. Our blog fights this sentence, note after note. But we were missing a tool. Here is one: an **archaeology of the possible** - an honest examination of what pre-capitalist societies knew how to do, to remind us that our economic arrangement is neither natural, nor eternal, nor the only possible one.
 
+The irony is that the societies we call "primitive" often had institutions more protective than ours: common granaries, rights of use, an obligation of mutual aid.
+
 This note makes explicit a method we already use, in filigree, in our pieces on [care](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin), [friendship](/blog/amitie-relation-democratique-neoliberalisme), and [the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme). It names it, sets its guardrails, and applies it systematically.
 
 ## The method, and its two traps

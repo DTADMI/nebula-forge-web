@@ -2,6 +2,8 @@ In a classroom, a child hesitates and says: "I don't know." The silence that fol
 
 We have turned ignorance into shame, error into a moral fault, doubt into weakness. And we reap exactly what we sowed: people who judge without knowing, who defend their opinions as their person, and who stop learning. This note proposes the opposite: **rehabilitate "I don't know yet,"** detach beliefs from the self, and recover the pleasure of knowledge. It complements [our piece on fixation biases](/blog/biais-fixation-statu-quo-couts-irrecuperables) and [our piece on cynicism](/blog/cynisme-intelligence-pose-dialogue).
 
+The irony is that whoever claims to know everything stops learning - and hides it by talking louder.
+
 ## What we have been conditioned to, and what it costs
 
 Three confusions are instilled very early.

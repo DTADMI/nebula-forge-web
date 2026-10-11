@@ -26,6 +26,8 @@ Personne ne se rassemble pour combattre une tornade. On regarde le ciel, on pren
 
 Cette phrase, on la retrouve presque mot pour mot dans *The Name of the Wind* de Patrick Rothfuss. Kvothe y explique pourquoi il aime Denna malgré ce qu'elle lui fait subir : « Denna est une créature sauvage. Comme une biche ou une tempête d'été. Si une tempête abat ta maison, ou casse un arbre, tu ne dis pas que la tempête était méchante. Elle a été cruelle. Elle a agi selon sa nature et quelque chose a malheureusement été blessé. »
 
+C'est la version météorologique de la pilule bleue de *The Matrix* : on explique le système comme on expliquerait une tornade, pour n'avoir rien à lui demander. Une catastrophe naturelle n'a pas d'auteur ; un système, si.
+
 Cruel, pas méchant. La distinction est excellente, et Rothfuss l'applique à une personne. C'est une distinction morale sérieuse : elle refuse de prêter l'intention là où il n'y en a pas.
 
 Le problème commence quand on l'applique à ce qui a des auteurs.

@@ -21,6 +21,8 @@ slug: programme-recommande-montreal-quebec-canada-interieur-exterieur
 
 Nos comparatifs par niveau disent ce que chaque parti propose et ce que cela ferait. Ils ne disent pas ce que **nous** recommandons, et pourquoi. C'est l'objet de ce texte.
 
+L'absurde, c'est que la plupart des mesures que nous recommandons existent déjà quelque part - et qu'on les présente ici comme des utopies.
+
 Deux précisions d'entrée, pour qu'on ne nous prête pas d'intentions :
 
 **Ce n'est pas un programme de parti.** Nous ne sommes pas un parti, nous n'en soutenons aucun, et nous n'appelons à voter pour personne. Nous appliquons des critères à des propositions.
