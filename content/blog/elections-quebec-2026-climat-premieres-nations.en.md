@@ -2,6 +2,8 @@ On October 5, 2026, a polling station opens somewhere in Quebec. In a village, a
 
 On October 5, 2026, Quebec votes. The debates will talk about taxes, hospitals and housing. But two files will decide the century, and they fill almost all of the campaign's silence: **the climate crisis** and the rights of the **11 Indigenous nations**.
 
+You may have read *Dune*: an empire extracts spice from a planet, and the local populations vanish from the official narrative. The comparison is no accident: colonization always proceeds this way.
+
 This note does not claim neutrality. It is ecological, anti-colonial and unapologetic. But every figure is sourced, dated and verifiable - and we will also say what disturbs our own preferences.
 
 Whether or not you are Indigenous, whether or not you vote, what is decided on October 5 will not leave you intact: the climate of your children, and respect for treaties signed before you were born.

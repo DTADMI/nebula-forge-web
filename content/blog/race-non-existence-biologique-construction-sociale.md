@@ -26,6 +26,8 @@ Ce n'est pas une opinion politique. C'est un résultat de mesure. Depuis vingt a
 
 Nous allons voir ce que la génétique mesure réellement, pourquoi le mot survit malgré tout, et pourquoi cette survie n'est pas innocente.
 
+Vous avez sûrement déjà vu cette idée à l'œuvre dans une fiction : dans *Harry Potter*, les « sang-pur » croient que l'ascendance décide de la valeur d'une personne. La saga appelle cela un préjugé de sang. Nous, nous l'avons appelé une science - et c'est bien pire.
+
 ## Un mot, deux choses
 
 Il faut distinguer deux usages du mot "race".

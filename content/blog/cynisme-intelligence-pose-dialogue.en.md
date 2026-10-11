@@ -21,6 +21,8 @@ A kitchen table, somewhere in Montreal. Someone talks about rent being too high,
 
 Cynicism presents itself as **lucidity**. Seeing the worst, supposedly, is being clear-sighted; hoping is being naive. "Your ideal is fine, but be realistic." This pose has immense power: it **disarms** anyone who dares propose something else, before they even speak. This note dismantles it, alongside [our note on the manufacture of consent](/blog/fabrication-consentement-propagande-medias) and [capitalist realism](/blog/art-culture-imagination-lutte).
 
+You have surely heard that line, one evening, and nodded without thinking. That is precisely the intended effect: making you believe that giving up is understanding.
+
 ## The pose: cynicism as proof of lucidity
 
 But cynicism is not lucidity. It is **disguised resignation**. Lucidity sees the problems **and** the possibilities; cynicism sees only the problems, and concludes powerlessness. It is not seeing more clearly: it is **seeing less**, while believing oneself superior.

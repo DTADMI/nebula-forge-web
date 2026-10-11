@@ -24,6 +24,8 @@ In 1965, six Tongan boys were shipwrecked. Fifteen months later, they were found
 
 But this story says something else too. It says that the figure of the leader -- the one who decides, who commands, who "leads" -- is not a natural necessity. It is a construction. And like any construction, it has a history.
 
+You may have seen, in a group, a team or an assembly, someone seize power without anyone deciding it. Hierarchy is not always chosen: it installs itself.
+
 This piece is an archaeology of the leader myth. Where does it come from? What is it for? And how do real movements -- the ones that win -- function without it?
 
 ## 1. The great man: a 19th-century theory that refuses to die

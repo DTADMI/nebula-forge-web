@@ -25,6 +25,8 @@ En 1965, six garçons tongiens font naufrage. Quinze mois plus tard, ils sont re
 
 Mais cette histoire dit autre chose aussi. Elle dit que la figure du leader - celui qui décide, qui commande, qui « mène » - n'est pas une nécessité naturelle. C'est une construction. Et comme toute construction, elle a une histoire.
 
+Vous avez peut-être vu, dans un groupe, une équipe ou une assemblée, quelqu'un prendre le pouvoir sans que personne l'ait décidé. La hiérarchie n'est pas toujours choisie : elle s'installe.
+
 Cette note est une archéologie du mythe du leader. D'où vient-il ? À quoi sert-il ? Et comment les mouvements réels - ceux qui gagnent - fonctionnent-ils sans lui ?
 
 ## 1. Le grand homme : une théorie du XIXe siècle qui refuse de mourir

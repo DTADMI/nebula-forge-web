@@ -22,6 +22,8 @@ En 1821, le poète anglais John Keats meurt de la tuberculose à 25 ans, à Rome
 
 Ce n'est pas un hasard. C'est un mythe - l'un des plus tenaces de la culture occidentale. Il en existe en réalité plusieurs, reliés entre eux par un fil commun : l'idée que la souffrance est nécessaire à la beauté, que la douleur est le prix du génie, que l'art véritable naît dans la misère. Cette note les démonte un par un.
 
+Vous avez déjà entendu cette idée, souvent chez quelqu'un qui admire un artiste mort trop jeune. Elle a l'air d'un hommage ; c'est en réalité une machine à justifier la misère.
+
 ## 1. Le mythe de l'artiste maudit : une invention romantique
 
 Avant le XIXe siècle, l'artiste n'était pas un génie tourmenté. C'était un artisan.

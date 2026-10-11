@@ -21,6 +21,8 @@ In 1821, the English poet John Keats died of tuberculosis at age 25, in Rome, on
 
 This is not an accident. It is a myth -- one of the most persistent in Western culture. There are in fact several, linked by a common thread: the idea that suffering is necessary for beauty, that pain is the price of genius, that true art is born in misery. This piece dismantles them one by one.
 
+You have already heard this idea, often from someone who admires an artist who died too young. It looks like a tribute; it is in fact a machine for justifying misery.
+
 ## 1. The cursed artist myth: a Romantic invention
 
 Before the 19th century, the artist was not a tormented genius. They were a craftsperson.

@@ -22,6 +22,8 @@ Le 5 octobre 2026, un bureau de vote ouvre quelque part au Québec. Dans un vill
 
 Le 5 octobre 2026, le Québec vote. Les débats parleront de taxes, d'hôpitaux et de logements. Mais deux dossiers décideront du siècle, et ils occupent presque tout le silence de la campagne : **la crise climatique** et les droits des **11 nations autochtones**.
 
+Vous avez peut-être lu *Dune* : un empire extrait l'épice d'une planète, et les populations locales disparaissent du récit officiel. La comparaison n'est pas fortuite : la colonisation procède toujours ainsi.
+
 Cette note ne prétend pas à la neutralité. Elle est écologiste, anticoloniale et assumée. Mais chaque chiffre est sourcé, daté, et vérifiable - et nous dirons aussi ce qui dérange nos propres préférences.
 
 Que vous soyez autochtone ou non, que vous votiez ou non, ce qui se décidera le 5 octobre ne vous laissera pas intact : le climat de vos enfants, et le respect de traités signés avant votre naissance.

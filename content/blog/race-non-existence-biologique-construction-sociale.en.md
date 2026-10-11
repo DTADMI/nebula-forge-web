@@ -10,6 +10,8 @@ This is not a political opinion. It is a measurement result. Over twenty years, 
 
 Below: what genetics actually measures, why the word survives anyway, and why that survival is not innocent.
 
+You have surely seen this idea at work in fiction: in *Harry Potter*, the "pure-blood" believe that ancestry decides a person's worth. The saga calls it blood prejudice. We called it science - and that is far worse.
+
 ## One word, two things
 
 Two uses of the word "race" must be separated.

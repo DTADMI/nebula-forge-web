@@ -21,6 +21,8 @@ Une table de cuisine, quelque part à Montréal. Quelqu'un parle d'un logement t
 
 Le cynisme se présente comme une **lucidité**. Voir le pire, ce serait être clairvoyant ; espérer, ce serait être naïf. « Ton idéal est beau, mais sois réaliste. » Cette pose a un pouvoir immense : elle **désarme** quiconque ose proposer autre chose, avant même qu'il ne parle. Cette note la démonte, en complément de [notre note sur la fabrique du consentement](/blog/fabrication-consentement-propagande-medias) et [le réalisme capitaliste](/blog/art-culture-imagination-lutte).
 
+Vous avez sûrement entendu cette phrase, un soir, et hoché la tête sans y penser. C'est précisément l'effet recherché : vous faire croire que renoncer, c'est comprendre.
+
 ## La pose : le cynisme comme preuve de lucidité
 
 Or le cynisme n'est pas de la lucidité. C'est de la **résignation déguisée**. La lucidité voit les problèmes **et** les possibilités ; le cynisme ne voit que les problèmes, et conclut à l'impuissance. Ce n'est pas voir plus clair : c'est **voir moins**, en se croyant supérieur.
