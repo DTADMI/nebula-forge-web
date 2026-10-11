@@ -25,6 +25,8 @@ Il n'existe pas de peuple qui soit resté sur place. Pas un.
 
 L'humanité est née en Afrique, en est sortie par vagues, a peuplé chaque continent, chaque île, chaque vallée. Le « chez-soi immobile », l'idée d'une population qui aurait toujours été là, à la même place, est une **frontière récente** présentée comme une mémoire ancienne. La génétique, l'archéologie et la linguistique disent la même chose depuis des décennies : nous sommes les descendants de gens qui sont partis.
 
+Vous avez probablement, dans votre arbre, un départ - une traversée, un exil, une fuite. La migration n'est pas l'exception de l'histoire : elle en est la trame.
+
 Ce n'est pas un argument moral. C'est un fait, et il a des conséquences politiques très directes.
 
 ## 1. Sortir d'Afrique : 300 000 ans d'humanité

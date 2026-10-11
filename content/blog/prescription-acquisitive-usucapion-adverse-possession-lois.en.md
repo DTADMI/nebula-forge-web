@@ -25,6 +25,8 @@ A neighbour builds his fence a metre too far. Nobody objects. Ten years later, t
 
 One legal mechanism links these situations: **acquisitive prescription**. It is old, it is global, and it is politically explosive, because it says something uncomfortable: property is not only a title, it is also a **fact** that time eventually recognises.
 
+You may have a fence that encroaches a little on a neighbour's land, or the reverse. That everyday detail hides one of the oldest mechanisms of law.
+
 ## 1. A mechanism as old as Roman law
 
 The Latin name is *usucapio*: *usu capere*, "to take by use". Rome had already codified it, with two ideas that cross the centuries:

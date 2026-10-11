@@ -25,6 +25,8 @@ There is no people that stayed put. Not one.
 
 Humanity was born in Africa, left it in waves, populated every continent, every island, every valley. The "motionless homeland", the idea of a population that was always there, in the same place, is a **recent border** presented as an ancient memory. Genetics, archaeology and linguistics have been saying the same thing for decades: we are the descendants of people who left.
 
+You have probably, in your own tree, a departure - a crossing, an exile, a flight. Migration is not the exception in history: it is its fabric.
+
 This is not a moral argument. It is a fact, and it has very direct political consequences.
 
 ## 1. Leaving Africa: 300,000 years of humanity

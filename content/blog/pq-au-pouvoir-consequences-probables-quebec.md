@@ -29,6 +29,8 @@ Cette note est une **prédiction, pas un reportage**. Trois choses doivent être
 
 Un mot sur la minorité : elle n'est pas un détail. Un gouvernement minoritaire doit obtenir l'appui d'au moins une autre formation pour ses budgets et ses projets de loi. Cela **ralentit** les mesures radicales et **favorise** les compromis - ou provoque une élection rapprochée. Presque tout ce qui suit dépend de ce paramètre.
 
+Vous avez peut-être déjà vu un gouvernement minoritaire à l'œuvre : chaque budget devient une négociation, chaque promesse un compromis.
+
 > **Approfondir : comment on juge une prédiction, et pourquoi la nôtre peut se tromper**
 >
 > Une bonne prédiction n'est pas une prophétie : c'est une **hypothèse conditionnelle** qu'on peut contredire. Nous avançons des mécanismes (« si le PQ veut sa Passe mobilité, il devra négocier avec les villes et l'ARTM »), pas des certitudes. Trois sources d'erreur nous guettent : (a) le **biais de plateforme** - croire qu'un parti fait ce qu'il a promis ; l'histoire regorge de promesses abandonnées au pouvoir ; (b) le **biais d'institution** - sous-estimer la résistance du fonctionnaire, des tribunaux, des syndicats ; (c) le **biais budgétaire** - une baisse d'impôt et une hausse de dépenses peuvent coexister dans un programme, pas dans un budget. Nous nous engageons à publier un **suivi à 12 mois** qui cochera ces prédictions, y compris celles qui auront échoué.

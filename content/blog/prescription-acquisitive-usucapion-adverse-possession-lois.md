@@ -25,6 +25,8 @@ Un voisin construit sa clôture un mètre trop loin. Personne ne proteste. Dix a
 
 Un seul mécanisme juridique relie ces situations : la **prescription acquisitive**. Elle est ancienne, elle est mondiale, et elle est politiquement brûlante, parce qu'elle dit une chose dérangeante : la propriété n'est pas seulement un titre, c'est aussi un **fait** que le temps finit par reconnaître.
 
+Vous avez peut-être une clôture qui empiète d'un rien sur le terrain du voisin, ou l'inverse. Ce détail quotidien cache un des mécanismes les plus anciens du droit.
+
 ## 1. Un mécanisme vieux comme le droit romain
 
 Le nom latin est *usucapio* : *usu capere*, « prendre par l'usage ». Rome l'avait déjà codifié, avec deux idées qui traversent les siècles :

@@ -8,6 +8,8 @@ This note is a **prediction, not a report**. Three things must be said up front:
 
 A word on the minority: it is no detail. A minority government must win the support of at least one other party for its budgets and bills. That **slows** radical measures and **favors** compromise - or triggers an early election. Almost everything below depends on this parameter.
 
+You have perhaps already seen a minority government at work: every budget becomes a negotiation, every promise a compromise.
+
 > **Go deeper: how a prediction is judged, and why ours can be wrong**
 >
 > A good prediction is not a prophecy: it is a **conditional hypothesis** that can be contradicted. We state mechanisms ("if the PQ wants its Passe mobilité, it will have to negotiate with cities and the ARTM"), not certainties. Three sources of error await us: (a) the **platform bias** - believing a party does what it promised; history is full of promises abandoned in power; (b) the **institution bias** - underestimating the resistance of the civil service, courts and unions; (c) the **budget bias** - a tax cut and higher spending can coexist in a program, not in a budget. We commit to publishing a **12-month follow-up** that checks these predictions, including those that failed.
