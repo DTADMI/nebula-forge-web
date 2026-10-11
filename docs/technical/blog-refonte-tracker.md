@@ -12,9 +12,9 @@
 
 | Statut | Nb | Lot |
 | --- | --- | --- |
-| à travailler | 8 | 1 |
+| à travailler | 5 | 1 |
 | partiel | 44 | 2 |
-| complet | 72 | 3 |
+| complet | 75 | 3 |
 | exempt (sujet grave) | 13 | - |
 
 ## Notes
@@ -34,12 +34,9 @@
 | - | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | solennel | exempt (grave) | ✔ |
 | - | `sante-mentale-sens-capitalisme` | solennel | exempt (grave) | ✔ |
 | - | `violence-feminicides-excision-enfants-hommes-fatalite` | solennel | exempt (grave) | ✔ |
-| 1 | `community-land-trust-fiducie-fonciere-communautaire-logement` | chaleureux | a travailler | ✔ |
-| 1 | `dictature-automobile-routes-transports-lobbys` | analytique | a travailler | ✔ |
 | 1 | `elections-municipales-montreal-2025-scrutin` | analytique | a travailler | ✔ |
 | 1 | `finance-dette-monnaie-systeme-financier` | analytique | a travailler | ✔ |
 | 1 | `la-breche-paduteam-media-organisation-analyse-critique` | analytique | a travailler | ✔ |
-| 1 | `mythe-genie-creation-collective-merite-responsabilite` | refutatif | a travailler | ✔ |
 | 1 | `programmes-gauche-comparaison-ce-quon-peut-reprendre` | analytique | a travailler | ✔ |
 | 1 | `recit-euro-centre-alexandre-vaincus-histoire` | analytique | a travailler | ✔ |
 | 2 | `adultisme-enfantisme-oppression-enfants-droits` | analytique | partiel | ✔ |
@@ -105,12 +102,14 @@
 | 3 | `chiffrage-programme-financement-montreal` | satirique | complet | ✔ |
 | 3 | `citoyennete-vs-nationalite-residence` | analytique | complet | ✔ |
 | 3 | `climat-ecosocialisme-transition` | analytique | complet | ✔ |
+| 3 | `community-land-trust-fiducie-fonciere-communautaire-logement` | chaleureux | complet | ✔ |
 | 3 | `cout-non-gestion-problemes-sociaux` | analytique | complet | ✔ |
 | 3 | `couts-charges-taxes-investissements-vocabulaire-neoliberalisme` | analytique | complet | ✔ |
 | 3 | `dark-patterns-democratie-directive-premiere` | satirique | complet | ✔ |
 | 3 | `de-marchandiser-services-imposes-etat` | analytique | complet | ✔ |
 | 3 | `democratie-directe-deliberative-conventions-citoyennes-ric` | analytique | complet | ✔ |
 | 3 | `design-pro-social-anti-extraction-retention` | satirique | complet | ✔ |
+| 3 | `dictature-automobile-routes-transports-lobbys` | analytique | complet | ✔ |
 | 3 | `dollar-exposition-neologisme-terme-familier` | analytique | complet | ✔ |
 | 3 | `droit-de-vote-suffrage-immigration-vote-naissance` | narratif | complet | ✔ |
 | 3 | `eco-regions-bassins-versants-divisions-territoriales` | analytique | complet | ✔ |
@@ -133,6 +132,7 @@
 | 3 | `modes-scrutin-quebec-impact-elections-reforme` | analytique | complet | ✔ |
 | 3 | `monasteres-arts-martiaux-du-collectif-au-genie-solitaire` | analytique | complet | ✔ |
 | 3 | `monstres-decheance-nationalite-justice-punitive` | analytique | complet | ✔ |
+| 3 | `mythe-genie-creation-collective-merite-responsabilite` | refutatif | complet | ✔ |
 | 3 | `mythe-nature-humaine-egoisme-cooperation-altruisme` | refutatif | complet | ✔ |
 | 3 | `mythe-raretescarcity-penurie-artificielle-capitalisme` | satirique | complet | ✔ |
 | 3 | `mythes-logement-abordable-montreal` | refutatif | complet | ✔ |
