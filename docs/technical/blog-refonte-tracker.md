@@ -15,7 +15,7 @@
 | à travailler | 12 | 1 |
 | partiel | 44 | 2 |
 | complet | 68 | 3 |
-| exempt (sujet grave) | 12 | - |
+| exempt (sujet grave) | 13 | - |
 
 ## Notes
 
@@ -29,6 +29,7 @@
 | - | `immigration-frontieres-xenophobie` | solennel | exempt (grave) | ✔ |
 | - | `imperialisme-guerre-pillage-domination` | solennel | exempt (grave) | ✔ |
 | - | `lexique-concepts-mots-lutte` | solennel | exempt (grave) | ✔ |
+| - | `lois-traite-esclavage-moderne-inefficacite-solutions` | solennel | exempt (grave) | ✔ |
 | - | `piege-statut-migrant-permis-fermes-titres-sejour` | solennel | exempt (grave) | ✔ |
 | - | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | solennel | exempt (grave) | ✔ |
 | - | `sante-mentale-sens-capitalisme` | solennel | exempt (grave) | ✔ |
