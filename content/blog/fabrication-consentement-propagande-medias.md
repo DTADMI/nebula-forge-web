@@ -19,6 +19,8 @@ slug: fabrication-consentement-propagande-medias
 
 Allumez le bulletin de nouvelles. Deux sujets ouvrent : une grève, présentée comme une « perturbation », et une hausse de la bourse, présentée comme une « bonne nouvelle ». Personne n'a menti. Pourtant, tout est déjà dit : qui dérange, qui mérite. Le cadrage a fait le travail avant le premier mot.
 
+Vous avez déjà regardé ce bulletin sans y voir un mensonge. C'est précisément la force du cadrage : il ne dit pas de chose fausse, il choisit ce qui compte.
+
 En 1988, deux chercheurs, Edward Herman et Noam Chomsky, ont publié un livre au titre brutal : *La Fabrication du consentement*. Leur thèse : dans une société « démocratique », on ne gouverne pas par la force - on gouverne par la **propagande**. Et la propagande, contrairement aux dictatures qui l'affichent, fonctionne d'autant mieux qu'elle est **invisible**.
 
 Cette note est le socle de tout ce blog. Car débunker des mythes - sur la nature humaine, sur la criminalité, sur l'économie - c'est d'abord comprendre **comment ces mythes sont fabriqués**. Voici la machine, ses filtres, et comment s'en libérer.

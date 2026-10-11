@@ -1,5 +1,7 @@
 Turn on the news. Two stories lead: a strike, framed as a "disruption", and a stock-market rise, framed as "good news". No one lied. Yet everything is already said: who is a nuisance, who deserves praise. The framing did the work before the first word.
 
+You have already watched that newscast without seeing a lie. That is precisely the power of framing: it does not say anything false, it chooses what counts.
+
 In 1988, two researchers, Edward Herman and Noam Chomsky, published a book with a brutal title: *Manufacturing Consent*. Their thesis: in a "democratic" society, one does not govern by force - one governs by **propaganda**. And propaganda, unlike the dictatorships that display it, works all the better for being **invisible**.
 
 This note is the foundation of this whole blog. Because debunking myths - about human nature, about crime, about the economy - is first understanding **how these myths are manufactured**. Here is the machine, its filters, and how to free ourselves from it.

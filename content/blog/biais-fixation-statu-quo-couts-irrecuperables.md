@@ -21,6 +21,8 @@ slug: biais-fixation-statu-quo-couts-irrecuperables
 
 Une ville garde son système de bus parce que « ça a toujours fonctionné ainsi », alors que la fréquentation s'effondre. Une entreprise continue d'investir dans un logiciel condamné « parce qu'on a déjà payé trois millions ». Un gouvernement défend une réforme ratée « parce qu'on ne va pas reculer maintenant ». Dans les trois cas, la même mécanique : ce n'est pas la réalité qui décide, c'est **la première idée, l'habitude et ce qu'on a déjà investi**.
 
+Vous avez déjà gardé un abonnement inutile, un projet condamné ou une relation épuisante - parce que « ça a coûté trop cher pour arrêter ». C'est la même mécanique, à votre échelle.
+
 Cette note recense ces biais, vérifie leurs sources, et surtout propose comment s'en dégager. Elle complète [notre note sur le vote malgré soi](/blog/pourquoi-voter-contre-ses-interets) et [notre note sur le cynisme et le dialogue](/blog/cynisme-intelligence-pose-dialogue).
 
 ## D'abord : ces biais sont normaux

@@ -1,5 +1,7 @@
 A city keeps its bus system because "it has always worked this way," even as ridership collapses. A company keeps investing in a doomed software "because we already paid three million." A government defends a failed reform "because we are not going to back down now." In all three cases, the same mechanics: it is not reality that decides, it is **the first idea, the habit, and what has already been invested**.
 
+You have already kept a useless subscription, a doomed project or an exhausting relationship - because "it cost too much to stop". It is the same mechanics, at your own scale.
+
 This note lists these biases, verifies their sources, and above all proposes how to break free. It complements [our piece on voting against oneself](/blog/pourquoi-voter-contre-ses-interets) and [our piece on cynicism and dialogue](/blog/cynisme-intelligence-pose-dialogue).
 
 ## First: these biases are normal

@@ -25,6 +25,8 @@ About nine thousand years ago in Jericho, someone took the skull of a dead perso
 
 That gesture - keeping the skull, remaking the face, keeping the dead among the living - is where this article starts. Because deities come out of it.
 
+You have already seen one of these plastered skulls in a museum, or its photograph. What you were looking at was not a funeral object: it was the first link in a chain leading to the gods.
+
 ## 1. Why keep a skull
 
 The skull is not a bone like the others. It is what remains when everything else is gone, and it is the seat of the face: what makes a person recognisable. Decorating it is not a decorative act, it is a **relational** act: a presence is maintained.

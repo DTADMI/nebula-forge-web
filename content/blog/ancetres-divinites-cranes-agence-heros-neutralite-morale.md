@@ -25,6 +25,8 @@ Il y a environ neuf mille ans, à Jéricho, quelqu'un a repris le crâne d'un mo
 
 Ce geste - garder le crâne, refaire le visage, conserver le mort parmi les vivants - est le point de départ de cet article. Parce que de là viennent les divinités.
 
+Vous avez déjà vu, dans un musée ou sur une photographie, un de ces crânes plâtrés. Ce que vous regardiez n'était pas un objet funéraire : c'était le premier maillon d'une chaîne qui mène aux dieux.
+
 ## 1. Pourquoi garder un crâne
 
 Le crâne n'est pas un os comme les autres. C'est ce qui reste quand tout le reste a disparu, et c'est le siège du visage : ce par quoi on reconnaît quelqu'un. Le décorer n'est pas un acte décoratif, c'est un acte **relationnel** : on maintient une présence.

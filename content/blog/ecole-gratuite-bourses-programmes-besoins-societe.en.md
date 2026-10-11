@@ -23,6 +23,8 @@ slug: ecole-gratuite-bourses-programmes-besoins-societe
 
 "Public school is free." That is a sentence of law. In real life, it is false every year, in August, when the back-to-school list arrives: notebooks, calculator, uniform or clothes, transport, outings, contributions, specialised equipment. Free education exists in the texts; it fills with holes in household budgets.
 
+You have already paid for that "free" schooling: the August list, the mandatory calculator, the school trip, the specialised equipment.
+
 This note examines four linked questions: what is actually funded under the name of free education, why homeschooling is regulated (or restricted), what grants are for, and why so many graduates work below their qualification.
 
 ## 1. What "free education" actually covers

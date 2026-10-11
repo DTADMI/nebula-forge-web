@@ -1,5 +1,7 @@
 He is sixty-eight, he worked forty years in a factory that no longer exists, and he votes for the party that wants to cut health insurance, weaken the union he once belonged to, and lower taxes on millionaires. Every time we talk about him, we say the same sentence: "he votes against his interests." The sentence lands, final, and it closes the conversation. That is exactly the problem.
 
+You may have said that sentence yourself. If it closes the conversation, it is because it does not explain it.
+
 For the question is real - yes, people vote against policies that would help them, and it matters - but "they are stupid" is not an answer. It is a comfort. The real question is not *why they don't understand*, but **what makes their choice coherent for them, and what could change it?** Answering means going down three floors: matter, structure, mind. This note complements [our piece on the battle of the non-voters](/blog/bataille-non-votants-gauche-campagne-terrain) and [our piece on the manufacture of consent](/blog/fabrication-consentement-propagande-medias).
 
 ## "Against your interests": what are we talking about?

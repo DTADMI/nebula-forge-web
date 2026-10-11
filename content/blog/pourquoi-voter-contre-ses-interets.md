@@ -21,6 +21,8 @@ slug: pourquoi-voter-contre-ses-interets
 
 Il a soixante-huit ans, il a travaillé quarante ans dans une usine qui n'existe plus, et il vote pour le parti qui veut couper l'assurance-maladie, affaiblir le syndicat auquel il a appartenu et baisser l'impôt des millionnaires. Chaque fois qu'on parle de lui, on dit la même phrase : « il vote contre ses intérêts ». La phrase tombe, définitive, et elle clôt toute discussion. C'est exactement le problème.
 
+Vous avez peut-être dit cette phrase vous-même. Si elle clôt la discussion, c'est qu'elle ne l'explique pas.
+
 Car si la question est réelle - oui, des gens votent contre des politiques qui les aideraient, et cela compte -, la réponse « ils sont bêtes » n'est pas une réponse. C'est un confort. La vraie question n'est pas *pourquoi ils ne comprennent pas*, mais **qu'est-ce qui rend leur choix cohérent pour eux, et qu'est-ce qui pourrait le changer ?** Répondre demande de descendre trois étages : la matière, la structure, l'esprit. Cette note complète [notre note sur la bataille des non-votants](/blog/bataille-non-votants-gauche-campagne-terrain) et [notre note sur la fabrication du consentement](/blog/fabrication-consentement-propagande-medias).
 
 ## « Contre ses intérêts » : de quoi parle-t-on ?

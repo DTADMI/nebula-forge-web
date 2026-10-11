@@ -24,6 +24,8 @@ slug: ecole-gratuite-bourses-programmes-besoins-societe
 
 « L'école publique est gratuite. » C'est une phrase de loi. Dans la vraie vie, elle est fausse tous les ans, au mois d'août, quand la liste de la rentrée arrive : cahiers, calculatrice, uniforme ou vêtements, transport, sorties, contributions, matériel spécialisé. La gratuité existe dans les textes ; elle se remplit de trous dans le budget des familles.
 
+Vous avez déjà payé cette « gratuité » : la liste d'août, la calculatrice obligatoire, la sortie scolaire, le matériel spécialisé.
+
 Cette note examine quatre questions liées : que finance-t-on vraiment sous le nom de gratuité, pourquoi encadre-t-on (ou interdit-on) l'école à la maison, à quoi servent les bourses, et pourquoi tant de diplômé·e·s travaillent-ils·elles en dessous de leur qualification.
 
 ## 1. Ce que « gratuité scolaire » recouvre
