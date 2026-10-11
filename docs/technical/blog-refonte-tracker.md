@@ -13,8 +13,8 @@
 | Statut | Nb | Lot |
 | --- | --- | --- |
 | à travailler | 0 | 1 |
-| partiel | 44 | 2 |
-| complet | 80 | 3 |
+| partiel | 39 | 2 |
+| complet | 85 | 3 |
 | exempt (sujet grave) | 13 | - |
 
 ## Notes
@@ -39,22 +39,18 @@
 | 2 | `ancetres-divinites-cranes-agence-heros-neutralite-morale` | analytique | partiel | ✔ |
 | 2 | `avant-capitalisme-archeologie-du-possible-economie-morale` | narratif | partiel | ✔ |
 | 2 | `biais-fixation-statu-quo-couts-irrecuperables` | analytique | partiel | ✔ |
-| 2 | `bibliotheque-modele-economique-communs-acces-partage` | analytique | partiel | ✔ |
-| 2 | `classe-ouvriere-precariat-analyse` | analytique | partiel | ✔ |
 | 2 | `colonialisme-vert-mythe-eden-africain` | refutatif | partiel | ✔ |
 | 2 | `cynisme-intelligence-pose-dialogue` | refutatif | partiel | ✔ |
 | 2 | `depossession-maternite-exploitation-juvenile-care` | analytique | partiel | ✔ |
 | 2 | `distillation-ia-hypocrisie-capitaliste-imperialiste` | analytique | partiel | ✔ |
 | 2 | `ecole-gratuite-bourses-programmes-besoins-societe` | chaleureux | partiel | ✔ |
 | 2 | `elections-quebec-2026-climat-premieres-nations` | analytique | partiel | ✔ |
-| 2 | `entraide-defaillance-systemique-benevoles-etat` | analytique | partiel | ✔ |
 | 2 | `fabrication-consentement-propagande-medias` | analytique | partiel | ✔ |
 | 2 | `fascisme-extreme-droite-histoire-resistance` | analytique | partiel | ✔ |
 | 2 | `histoire-humaine-migrations-mythe-immobilite` | refutatif | partiel | ✔ |
 | 2 | `kinks-consentement-justice-sexualites-libres` | analytique | partiel | ✔ |
 | 2 | `langue-nationale-glottophobie-accents-quebec` | analytique | partiel | ✔ |
 | 2 | `libraries-of-things-bibliotheques-objets-partage-propriete` | analytique | partiel | ✔ |
-| 2 | `minorite-bruyante-en-ligne-ia` | analytique | partiel | ✔ |
 | 2 | `mythe-leaders-figures-messianiques-mouvements-sociaux` | refutatif | partiel | ✔ |
 | 2 | `mythe-monde-va-mieux-progres-pinker-omelas` | refutatif | partiel | ✔ |
 | 2 | `mythes-esthetiques-souffrance-art-beaute` | refutatif | partiel | ✔ |
@@ -74,7 +70,6 @@
 | 2 | `resignation-systeme-catastrophe-naturelle-inevitable` | analytique | partiel | ✔ |
 | 2 | `rituels-apaisement-desamorcage-social-middle-management-greves` | analytique | partiel | ✔ |
 | 2 | `simulateur-v4-redistribution-quebec-canada` | analytique | partiel | ✔ |
-| 2 | `trickle-down-ruissellement-echec` | analytique | partiel | ✔ |
 | 2 | `tunnel-accumulation-force-exploitation-legale` | satirique | partiel | ✔ |
 | 2 | `welcome-to-nebula-forge` | analytique | partiel | ✔ |
 | 2 | `zonage-pietonnisation-ville-marchable` | analytique | partiel | ✔ |
@@ -89,6 +84,7 @@
 | 3 | `autonomie-alimentaire-souverainete-agriculture` | analytique | complet | ✔ |
 | 3 | `banque-publique-logement-social-financement` | chaleureux | complet | ✔ |
 | 3 | `bataille-non-votants-gauche-campagne-terrain` | narratif | complet | ✔ |
+| 3 | `bibliotheque-modele-economique-communs-acces-partage` | analytique | complet | ✔ |
 | 3 | `bouddha-camarade-courants-bouddhiques-mouvements-communistes` | analytique | complet | ✔ |
 | 3 | `business-bien-etre-developpement-personnel-gourous` | satirique | complet | ✔ |
 | 3 | `capitalisme-sante-systeme-medical` | analytique | complet | ✔ |
@@ -96,6 +92,7 @@
 | 3 | `cheque-education-marchandisation-communs-ecole` | chaleureux | complet | ✔ |
 | 3 | `chiffrage-programme-financement-montreal` | satirique | complet | ✔ |
 | 3 | `citoyennete-vs-nationalite-residence` | analytique | complet | ✔ |
+| 3 | `classe-ouvriere-precariat-analyse` | analytique | complet | ✔ |
 | 3 | `climat-ecosocialisme-transition` | analytique | complet | ✔ |
 | 3 | `community-land-trust-fiducie-fonciere-communautaire-logement` | chaleureux | complet | ✔ |
 | 3 | `cout-non-gestion-problemes-sociaux` | analytique | complet | ✔ |
@@ -117,6 +114,7 @@
 | 3 | `elections-provinciales-2026-programmes-partis-impacts` | analytique | complet | ✔ |
 | 3 | `enclosure-communs-vol-revente-legislation-neoliberalisme` | analytique | complet | ✔ |
 | 3 | `enfer-restauration-exploitation-capitalisme-travailleurs` | chaleureux | complet | ✔ |
+| 3 | `entraide-defaillance-systemique-benevoles-etat` | analytique | complet | ✔ |
 | 3 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | analytique | complet | ✔ |
 | 3 | `fausses-solutions-verdissage-capitalisme-vert` | refutatif | complet | ✔ |
 | 3 | `fin-rente-locative-acces-propriete` | analytique | complet | ✔ |
@@ -127,6 +125,7 @@
 | 3 | `justice-reparatrice-prisons-alternatives-couts-prevention` | analytique | complet | ✔ |
 | 3 | `la-breche-paduteam-media-organisation-analyse-critique` | analytique | complet | ✔ |
 | 3 | `logement-insalubre-passoires-thermiques-precarite` | chaleureux | complet | ✔ |
+| 3 | `minorite-bruyante-en-ligne-ia` | analytique | complet | ✔ |
 | 3 | `modes-scrutin-quebec-impact-elections-reforme` | analytique | complet | ✔ |
 | 3 | `monasteres-arts-martiaux-du-collectif-au-genie-solitaire` | analytique | complet | ✔ |
 | 3 | `monstres-decheance-nationalite-justice-punitive` | analytique | complet | ✔ |
@@ -156,5 +155,6 @@
 | 3 | `syndicalisme-histoire-mythes-strategies-gauche` | refutatif | complet | ✔ |
 | 3 | `tarte-allegorie-accaparement-redistribution` | analytique | complet | ✔ |
 | 3 | `technologie-ia-surveillance-capitalisme` | analytique | complet | ✔ |
+| 3 | `trickle-down-ruissellement-echec` | analytique | complet | ✔ |
 | 3 | `ville-champ-de-bataille-lefebvre-harvey` | analytique | complet | ✔ |
 | 3 | `ville-vivable-design-urbain-capitalisme` | analytique | complet | ✔ |
