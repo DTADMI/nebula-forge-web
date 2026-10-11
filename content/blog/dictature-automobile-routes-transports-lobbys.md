@@ -23,6 +23,8 @@ Drachten, Frise, Pays-Bas, début des années 2000. L'ingénieur Hans Monderman 
 
 Cette idée dérange parce qu'elle contredit un siècle de politique routière. Cette note raconte la guerre de l'automobile contre la ville - et comment la gagner. Elle prolonge [notre note sur la ville vivable](/blog/ville-vivable-design-urbain-capitalisme).
 
+Vous avez déjà roulé sur une autoroute à six voies, à l'heure de pointe, en regardant les voitures immobiles. Le film *Cars* de Disney raconte l'histoire inverse : une petite ville prospère, contournée par une autoroute, puis oubliée. Ce n'est pas une fable : c'est le résumé de la politique routière - on construit l'infrastructure qui efface ce qu'elle traverse, et on appelle cela la mobilité.
+
 ## Le mythe des routes : plus de voies = moins de bouchons
 
 C'est le mythe fondateur de l'urbanisme automobile, et il est **faux** : ajouter des voies n'élimine pas les bouchons, il les **déplace** et les **aggrave**. C'est la « **demande induite** », documentée par les économistes Gilles Duranton et Matthew Turner : aux États-Unis, sur les autoroutes métropolitaines, les kilomètres parcourus par les véhicules augmentent **un pour un** avec les kilomètres de voies ajoutées. Chaque voie nouvelle attire de nouveaux automobilistes, jusqu'à ce que le bouchon revienne - plus large. La ville qui s'adapte à la voiture ne fait que créer plus de voitures.

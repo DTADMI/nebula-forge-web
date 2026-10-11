@@ -15,6 +15,8 @@ Why is a house so expensive? Not because of the walls. Brick, wood, roofing, lab
 
 The **community land trust** (CLT) starts from that simple observation: if you take land out of the market, housing becomes affordable again. And if you take it out **permanently**, it stays that way.
 
+Have you ever calculated how many years of wages the **land** under your home is worth? In many cities, the answer exceeds a lifetime of work. Like Dorothy in *The Wizard of Oz*, everyone ends up saying it: there is no place like home - except that "home", today, is first of all a financial asset.
+
 ## 1. Where it comes from: Georgia, 1969
 
 The first CLT was not born in a planning office, but in the civil-rights movement. In 1969, organisers in the US South, including Charles Sherrod, Shirley Sherrod and Slater King, founded **New Communities Inc.** near Albany, Georgia: about 5,000 acres, with collectively owned land combined with individually occupied homes and cooperatively farmed farmland. At the time, it was one of the largest properties owned by Black farmers in the United States.

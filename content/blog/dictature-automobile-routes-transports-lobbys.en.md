@@ -23,6 +23,8 @@ Drachten, Friesland, the Netherlands, early 2000s. Engineer Hans Monderman tackl
 
 That idea is unsettling because it contradicts a century of road policy. This note tells the story of the automobile's war on the city - and how to win it. It extends [our note on the livable city](/blog/ville-vivable-design-urbain-capitalisme).
 
+You have driven on a six-lane highway at rush hour, watching the cars stand still. Disney's *Cars* tells the opposite story: a thriving small town, bypassed by a highway, then forgotten. This is no fable: it is the summary of road policy - building the infrastructure that erases what it crosses, and calling it mobility.
+
 ## The myth of roads: more lanes = less congestion
 
 It is the founding myth of automobile urbanism, and it is **false**: adding lanes does not remove congestion, it **displaces** and **worsens** it. This is **induced demand**, documented by economists Gilles Duranton and Matthew Turner: in the United States, on metropolitan interstates, vehicle-kilometres travelled increase **one for one** with lane-kilometres added. Each new lane attracts new motorists, until congestion returns - wider. A city that adapts to the car only creates more cars.

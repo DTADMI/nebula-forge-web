@@ -2,6 +2,8 @@ Take a photograph of a mountain. In the image, a peak: sharp, glorious, isolated
 
 The word "genius" works like that photograph. It lights up one name and leaves in shadow the crowd, the time, the tools and the luck that made the name possible. And from that light, a conclusion is drawn: this person **deserved**. That is the moment a question of history of science becomes a political question.
 
+You may know *Moneyball* (2011): a baseball team wins not through a providential genius, but by changing the **method** - by spotting value that others despised. That is exactly this note's thesis: "genius" is often the visible tip of a system that produced it, and that we prefer not to look at.
+
 ## The myth of the lone genius
 
 The idea is not new and it has named fathers. In 1841, Thomas Carlyle proposed his "great man" theory: history is made by a few exceptional individuals, and the rest follows. In 1869, Francis Galton pushed further in *Hereditary Genius*: genius is an **inherited quality**, passed down in certain families. Genius becomes a substance, a property of the body.

@@ -15,6 +15,8 @@ Pourquoi une maison coûte-t-elle si cher ? Pas à cause des murs. La brique, le
 
 Le **community land trust** (CLT), ou **fiducie foncière communautaire**, part de cette observation simple : si l'on retire le sol du marché, le logement redevient abordable. Et si on l'en retire **pour toujours**, il le reste.
 
+Avez-vous déjà calculé combien d'années de salaire vaut le **terrain** sous votre logement ? Dans bien des villes, la réponse dépasse une vie de travail. Comme Dorothy dans *Le Magicien d'Oz*, tout le monde finit par le dire : on n'est jamais si bien que chez soi - sauf que « chez soi », aujourd'hui, est d'abord un actif financier.
+
 ## 1. D'où ça vient : la Géorgie, 1969
 
 Le premier CLT n'est pas né dans un bureau d'urbanisme, mais dans le mouvement des droits civiques. En 1969, des organisateurs du Sud des États-Unis, dont Charles Sherrod, Shirley Sherrod et Slater King, fondent **New Communities Inc.** près d'Albany, en Géorgie : environ 5 000 acres, la propriété foncière collective combinée à des maisons occupées individuellement et à une terre cultivée en coopérative. À l'époque, c'est l'une des plus grandes propriétés détenues par des agriculteurs noir·e·s aux États-Unis.

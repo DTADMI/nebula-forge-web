@@ -23,6 +23,8 @@ Prenez une photographie de montagne. Sur l'image, un sommet, net, glorieux, isol
 
 Le mot « génie » fonctionne comme cette photo. Il éclaire un nom et laisse dans l'ombre la foule, le temps, les outils et le hasard qui ont rendu ce nom possible. Et de cette lumière, on tire une conclusion : cette personne **méritait**. C'est le moment où une question d'histoire des sciences devient une question politique.
 
+Vous connaissez peut-être *Moneyball* (2011) : une équipe de baseball gagne non grâce à un génie providentiel, mais en changeant la **méthode** - en repérant la valeur que les autres méprisaient. C'est exactement la thèse de cette note : le « génie » est souvent la pointe visible d'un système qui l'a produit, et qu'on préfère ne pas regarder.
+
 ## Le mythe du génie solitaire
 
 L'idée n'est pas nouvelle et elle a des pères nommés. En 1841, Thomas Carlyle propose sa théorie du « grand homme » : l'histoire serait faite par quelques individus exceptionnels, et le reste suivrait. En 1869, Francis Galton pousse la thèse plus loin dans *Hereditary Genius* : le génie serait une **qualité héréditaire**, transmise dans certaines familles. Le génie devient une substance, une propriété du corps.
