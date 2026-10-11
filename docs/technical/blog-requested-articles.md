@@ -126,3 +126,8 @@ elle efface, et pourquoi), plutôt qu'une galerie de destins.
 | # | Sujet | Slug | Statut |
 | --- | --- | --- | --- |
 | 1 | Héros méconnus : oubli, mémoire et pouvoir (Sendler, Sugihara, Wu, Stevens, Tharpe, guerre des femmes igbo, Haïti) | `heros-meconnus-oubli-pouvoir-reconnaissance` | ✅ ecrit (FR+EN) |
+
+## État au 2026-10-11
+
+- **Refonte de profondeur (lots 1 et 2) : terminée.** 0 note « à travailler », 0 note « partielle » ; 125 notes `complet`, 13 exemptées (sujet grave). Suivi : `blog-refonte-tracker.md`.
+- **Seul item RAF restant** : le tableau de votes exhaustif **Québec / Montréal**, **bloqué sur une tâche navigateur** (`docs/technical/blog-raf-browser-tasks.md`, `docs/technical/political-data-quebec-votes-plan.md`). Le **fédéral** est fait et branché (`political-data-federal-votes-45.md`).
