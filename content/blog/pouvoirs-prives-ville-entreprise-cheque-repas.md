@@ -41,7 +41,7 @@ Mais dès que le patron est aussi le propriétaire, le **monopole** est total : 
 | Un emploi et une protection apparente | Le **droit de sortie** : partir, c'est tout perdre à la fois |
 | Une « morale » (sobriété) | La **liberté** : la vie privée devient un critère d'emploi |
 
-La logique a traversé les empires. **Fordlândia**, fondée par Henry Ford en **1928** dans la forêt amazonienne, devait être une ville américaine de 10 000 personnes produisant du caoutchouc pour ses usines : ce fut un échec, abandonné en **1934**. Les **zones minières** de Humberstone et Sewell au **Chili** (patrimoine mondial de l'UNESCO) rappellent que ces villes servaient l'**extraction** : on logeait les mineurs loin de tout, sous la coupe de la compagnie. **Cananea** (Mexique, 1906), ville minière états-unienne où Américains et Mexicains étaient **ségrégués**, a vu sa grève devenir un des déclencheurs de la Révolution mexicaine.
+La logique a traversé les empires. **Fordlândia**, fondée par Henry Ford en **1928** dans la forêt amazonienne, devait être une ville de compagnie de 10 000 personnes produisant du caoutchouc pour ses usines : ce fut un échec, abandonné en **1934**. Les **zones minières** de Humberstone et Sewell au **Chili** (patrimoine mondial de l'UNESCO) rappellent que ces villes servaient l'**extraction** : on logeait les mineurs loin de tout, sous la coupe de la compagnie. **Cananea** (Mexique, 1906), ville minière états-unienne où les États-Uniens et les Mexicains étaient **ségrégués**, a vu sa grève devenir un des déclencheurs de la Révolution mexicaine.
 
 ## Le chèque-repas : une monnaie privée dans votre assiette
 

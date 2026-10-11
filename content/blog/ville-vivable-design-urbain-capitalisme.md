@@ -68,9 +68,9 @@ Futur module Urbanisme: taux de piétonnisation, ratio voitures/habitants, espac
 
 > **Approfondir : le design urbain n'est pas neutre**
 >
-> Jane Jacobs (*Déclin et survie des grandes villes américaines*, 1961) a montré qu'un quartier vit par ses **rues**, ses rez-de-chaussée actifs et ses « yeux sur la rue » - contre les grands ensembles et les autoroutes urbaines. Son adversaire, Robert Moses, incarnait la « rénovation » qui **rase** des quartiers pauvres pour tracer des voies rapides : le design est un **choix politique**. Aujourd'hui, la « ville du quart d'heure » subit un sort inverse : récupérée par des théories du complot. Le problème n'est pas l'idée, c'est **qui décide** et pour qui.
+> Jane Jacobs (*The Death and Life of Great American Cities*, 1961) a montré qu'un quartier vit par ses **rues**, ses rez-de-chaussée actifs et ses « yeux sur la rue » - contre les grands ensembles et les autoroutes urbaines. Son adversaire, Robert Moses, incarnait la « rénovation » qui **rase** des quartiers pauvres pour tracer des voies rapides : le design est un **choix politique**. Aujourd'hui, la « ville du quart d'heure » subit un sort inverse : récupérée par des théories du complot. Le problème n'est pas l'idée, c'est **qui décide** et pour qui.
 >
-> - Jane Jacobs, *Déclin et survie des grandes villes américaines*, 1961 ; Robert Caro, *The Power Broker*, 1974.
+> - Jane Jacobs, *The Death and Life of Great American Cities*, 1961 ; Robert Caro, *The Power Broker*, 1974.
 
 > **Approfondir : qui décide de la ville ?**
 >

@@ -18,15 +18,17 @@ import path from "node:path";
 const BLOG_DIR = path.join("content", "blog");
 const ALLOWED_STARTS = [
   "amérique",
-  // Spanish/Portuguese spelling of the continent (América Latina, América del
-  // Sur): continental usage, never the United States alone. Cited verbatim in
-  // source titles such as Quijano, "Colonialidad del poder... y América Latina".
-  "américa",
   "amérind",
   "interaméric",
   "mésoaméric",
   "mesoaméric",
 ];
+// Spanish/Portuguese "América" is continental only when it is the WHOLE token
+// (América Latina, América del Sur). A bare "américa" as a prefix also matches
+// French "américain/américaine", the very misuse this guard exists to stop
+// (incident 2026-10-10: "réautorisations américaines" slipped through because
+// "américaines".startsWith("américa") was true). Keep it exact, never a prefix.
+const ALLOWED_EXACT = ["américa"];
 const ALLOWED_PREFIXES = ["latino-", "latino", "nord-", "nord", "méso-", "méso", "meso-", "meso", "pan-", "pan", "inter", "afro-états"];
 
 const files = fs
@@ -41,7 +43,8 @@ for (const file of files) {
     for (const match of line.matchAll(/améric\w*/gi)) {
       const word = match[0].toLowerCase();
       const before = line.slice(0, match.index).toLowerCase();
-      const allowedWord = ALLOWED_STARTS.some((start) => word.startsWith(start));
+      const allowedWord =
+        ALLOWED_STARTS.some((start) => word.startsWith(start)) || ALLOWED_EXACT.includes(word);
       const allowedPrefix = ALLOWED_PREFIXES.some((prefix) => before.endsWith(prefix));
       if (!allowedWord && !allowedPrefix) {
         problems.push({ file, line: index + 1, word: match[0] });
