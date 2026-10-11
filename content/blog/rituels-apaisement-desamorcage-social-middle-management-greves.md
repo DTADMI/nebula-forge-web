@@ -25,6 +25,8 @@ Un client crie au téléphone. Une employée de centre d'appels écoute, s'excus
 
 Ce petit scénario a un nom savant depuis 1952. Le sociologue Erving Goffman a publié cette année-là un texte devenu classique, *On Cooling the Mark Out* : il y décrit le travail des escrocs qui, après avoir pris l'argent de leur victime, doivent l'aider à **accepter sa perte** sans faire de scandale. Refroidir le dindon (the mark), c'est gérer la déception pour éviter la révolte.
 
+Vous avez sûrement déjà vécu ce refroidissement : on vous écoute poliment, on note, on promet, et rien ne change.
+
 Goffman ne parlait pas que des escrocs. Il nota que la pratique existe partout où il y a une déception à faire avaler : banques, hôpitaux, universités, entreprises. En 1960, Burton R. Clark a étendu le concept à l'enseignement supérieur : l'école refroidit les ambitions de ses étudiant·e·s plutôt que d'admettre qu'elle n'a pas de place pour tout le monde.
 
 C'est le sujet de cette note : les **rituels d'apaisement**. Leur histoire, leurs formes, leurs versions néolibérales, et ce que la recherche en dit réellement.

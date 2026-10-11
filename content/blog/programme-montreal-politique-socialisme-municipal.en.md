@@ -1,5 +1,7 @@
 Take a map of Montreal and lay it on the table. Every street, every park, every service - water, bus, school, hospital - has a story: who funded it, who benefits, who is excluded. This note proposes to change that story, **service by service**. Not a slogan, but an assembled program.
 
+You may have already voted for a municipal program without knowing what was really in it. This one you can read, discuss and change.
+
 From the start, this blog has announced its project: not only to critique capitalism, but to **"build the premises of a political program"** - a program that organizations, and especially Montreal, could take up. This note is those premises: no longer separate diagnoses, but **a program, assembled**.
 
 Every measure below is concrete, fundable, and already detailed in a dedicated note (link to each note). The principle uniting them fits in two words: **decommodify** and **democratize**. Take life out of the market, and give power back to the people.

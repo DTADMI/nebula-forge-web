@@ -20,6 +20,8 @@ slug: simulateur-v4-redistribution-quebec-canada
 
 Notre simulateur de redistribution économique passe en **version 4** - une refonte majeure qui transforme un outil fiscal en un véritable **laboratoire de politiques publiques interactif**.
 
+Vous avez déjà utilisé un budget en ligne et trouvé les chiffres plausibles sans pouvoir les vérifier. Ici, chaque curseur est explicite, et chaque résultat, discutable.
+
 > **Approfondir : un simulateur n'est pas une prédiction**
 >
 > Un simulateur ne dit pas l'avenir : il rend visibles des **mécanismes** et des ordres de grandeur. Chaque curseur encode une hypothèse (élasticité, comportement, coût) qui peut être discutée, et chaque résultat est une **estimation**, pas une mesure. L'utilité de l'outil est de tester des cohérences : si l'on veut telle protection sociale, quel niveau de prélèvement faut-il, et sur quoi ? C'est une calculatrice de compromis, pas une boule de cristal. Les chiffres changent d'ailleurs à chaque révision des sources (Statistique Canada, DPB, Revenu Québec).

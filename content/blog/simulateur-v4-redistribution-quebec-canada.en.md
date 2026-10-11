@@ -1,5 +1,7 @@
 Our economic redistribution simulator moves to **version 4** - a major overhaul that turns a tax tool into a true **interactive public-policy laboratory**.
 
+You have already used an online budget and found the figures plausible without being able to check them. Here, every slider is explicit, and every result, arguable.
+
 > **Go deeper: a simulator is not a prediction**
 >
 > A simulator does not tell the future: it makes **mechanisms** and orders of magnitude visible. Each slider encodes an assumption (elasticity, behaviour, cost) that can be debated, and each result is an **estimate**, not a measurement. The tool's value is testing coherence: if we want such-and-such social protection, what level of taxation is needed, and on what? It is a calculator of trade-offs, not a crystal ball. The figures also change with every revision of the sources (Statistics Canada, PBO, Revenu Quebec).

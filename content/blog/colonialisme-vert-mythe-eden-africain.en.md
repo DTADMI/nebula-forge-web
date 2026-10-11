@@ -1,5 +1,7 @@
 At the start of *The Lion King* (1994), the sun rises over a savanna teeming with animals - lions, elephants, giraffes, zebras - all converging on the king's rock. There is only one absentee from this "march of the animals": the African. For historian Guillaume Blanc, this image is not innocent: it is the Disney version of the **myth of the African Eden**, a pristine nature that must be protected from Africans themselves. His book, *The Invention of Green Colonialism*, dismantles this myth and exposes the **green colonialism** it has served to justify.
 
+You have already seen this scene: African nature filmed without Africans. It is not a cartoon detail - it is an ideology.
+
 ## The myth of the African Eden
 
 *The Lion King* did more than all the animal documentaries combined: it etched into the global imagination the idea of an **Africa without Africans**. A land of endless plains, untouched for millennia, where animals reign and humans - when they appear - are a threat.

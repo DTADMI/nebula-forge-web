@@ -22,6 +22,8 @@ slug: programme-montreal-politique-socialisme-municipal
 
 Prenez une carte de Montréal et posez-la sur la table. Chaque rue, chaque parc, chaque service - l'eau, le bus, l'école, l'hôpital - a une histoire : qui l'a financé, qui en profite, qui en est exclu. Cette note propose de changer cette histoire, **service par service**. Non pas un slogan, mais un programme assemblé.
 
+Vous avez peut-être déjà voté pour un programme municipal sans savoir ce qu'il contenait vraiment. Celui-ci, vous pouvez le lire, le discuter et le modifier.
+
 Depuis le début, ce blog annonce son projet : non pas seulement critiquer le capitalisme, mais **« bâtir les prémisses d'un programme politique »** - un programme que des organisations, et surtout Montréal, pourraient reprendre. Cette note est cette prémisses : non plus des diagnostics séparés, mais **un programme, assemblé**.
 
 Chaque mesure ci-dessous est concrète, finançable, et déjà détaillée dans une note dédiée (lien vers chaque note). Le principe qui les unit tient en deux mots : **dé-marchandiser** et **démocratiser**. Sortir la vie du marché, et remettre le pouvoir aux gens.

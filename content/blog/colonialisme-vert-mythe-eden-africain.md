@@ -13,6 +13,8 @@ slug: colonialisme-vert-mythe-eden-africain
 
 Au début du *Roi Lion* (1994), le soleil se lève sur une savane grouillante d'animaux - lions, éléphants, girafes, zèbres - qui convergent tous vers le rocher du roi. Il n'y a qu'un absent dans cette « marche des animaux » : l'Africain. Pour l'historien Guillaume Blanc, cette image n'est pas anodine : c'est la version Disney du **mythe de l'Éden africain**, une nature vierge qu'il faudrait protéger des Africains eux-mêmes. Son livre, *L'invention du colonialisme vert*, démonte ce mythe et révèle le **colonialisme vert** qu'il a servi à justifier.
 
+Vous avez déjà vu cette scène : la nature africaine filmée sans Africains. Ce n'est pas un détail de dessin animé - c'est une idéologie.
+
 ## Le mythe de l'Éden africain
 
 Le *Roi Lion* a fait mieux que tous les documentaires animaliers réunis : il a gravé dans l'imaginaire mondial l'idée d'une **Afrique sans Africains**. Une terre de plaines infinies, intacte depuis des millénaires, où les animaux règnent et où les humains - quand ils apparaissent - sont une menace.

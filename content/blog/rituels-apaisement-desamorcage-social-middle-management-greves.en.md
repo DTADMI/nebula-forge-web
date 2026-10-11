@@ -25,6 +25,8 @@ A client shouts on the phone. A call-centre employee listens, apologises, promis
 
 This small scenario has had a scholarly name since 1952. Sociologist Erving Goffman published that year a now-classic text, *On Cooling the Mark Out*: he described the work of con artists who, after taking their victim's money, must help them **accept the loss** without making a scene. Cooling the mark out means managing disappointment to avoid revolt.
 
+You have surely experienced this cooling: you are politely heard, notes are taken, promises are made, and nothing changes.
+
 Goffman was not only talking about con artists. He noted the practice exists wherever there is a disappointment to be swallowed: banks, hospitals, universities, firms. In 1960, Burton R. Clark extended the concept to higher education: the school cools the ambitions of its students rather than admitting it has no room for everyone.
 
 This note is about **cooling rituals**. Their history, their forms, their neoliberal versions, and what research actually says.
