@@ -20,6 +20,8 @@ Berkeley, Californie, un soir du début des années 1970. Michael Pachovas et qu
 
 Et pourtant, la norme qui gouverne nos vies reste celle du **corps productif**. Le corps sain, valide, performant, qui travaille vite et sans arrêt. Toutes celles et ceux qui s'en écartent - personnes handicapées, malades, âgées - sont traités comme une **anomalie**, un « coût », un problème à gérer. Cette note nomme ce système : le **validisme**. Et elle montre ce qu'il révèle du capitalisme.
 
+Vous avez déjà poussé une poussette dans une gare, porté une valise dans un escalier, tendu le bras pour aider un parent vieillissant. À ce moment précis, vous avez touché du doigt le quotidien permanent de millions de personnes : un monde bâti pour un seul type de corps. La bonne nouvelle, c'est que ce monde se refait - et qu'il se refait mieux pour tout le monde.
+
 ## Le validisme : la norme du corps productif
 
 Le validisme, c'est l'idée que le corps « valide » est la norme, et que le corps « handicapé » en est une **déviation**. Cette idée n'est pas naturelle : elle est **produite** par un système qui mesure les êtres à leur productivité.
@@ -69,6 +71,10 @@ Les chiffres, au Canada, donnent à cette phrase un poids très concret. En 2022
 >
 > - *The Curb-Cut Effect*, Stanford Social Innovation Review, 2017.
 > - David Dyer Lawson, *The Curb Cut Effect of Accessibility Accommodations*, OCAD University, 2015.
+
+Le jeu vidéo *The Last of Us Part II* (2020) en donne une version manette : plus de soixante options d'accessibilité - aides à la visée, navigation assistée, descriptions audio - conçues pour des joueurs aveugles ou à mobilité réduite, et qui ont amélioré l'expérience de millions d'autres. Le trottoir abaissé, appliqué à l'écran.
+
+L'ironie est parfaite : l'entreprise qui célèbre sa « semaine de l'inclusion » tout en gardant un escalier à l'entrée pratique la formule idéale - la diversité en affiche, l'accessibilité en option. Le validisme n'a pas besoin d'être méchant ; il lui suffit d'être pratique.
 
 ### Mythe 3 : « C'est une question de charité »
 

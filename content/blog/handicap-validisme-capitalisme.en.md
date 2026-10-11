@@ -19,6 +19,8 @@ Berkeley, California, one evening in the early 1970s. Michael Pachovas and a few
 
 And yet the norm governing our lives remains that of the **productive body**. The healthy, able, performing body, which works fast and without stopping. All those who deviate from it - disabled, sick, elderly people - are treated as an **anomaly**, a "cost", a problem to manage. This note names this system: **ableism**. And it shows what it reveals about capitalism.
 
+You have pushed a stroller through a train station, carried a suitcase up stairs, reached out to help an aging parent. In that precise moment, you touched the permanent daily life of millions of people: a world built for a single type of body. The good news is that this world can be rebuilt - and rebuilt better for everyone.
+
 ## Ableism: the norm of the productive body
 
 Ableism is the idea that the "able" body is the norm, and the "disabled" body a **deviation**. This idea is not natural: it is **produced** by a system that measures beings by their productivity.
@@ -68,6 +70,10 @@ The figures, in Canada, give that sentence very concrete weight. In 2022, 27% of
 >
 > - *The Curb-Cut Effect*, Stanford Social Innovation Review, 2017.
 > - David Dyer Lawson, *The Curb Cut Effect of Accessibility Accommodations*, OCAD University, 2015.
+
+The video game *The Last of Us Part II* (2020) offers a controller-shaped version: more than sixty accessibility options - aim assistance, assisted navigation, audio descriptions - designed for blind or motor-impaired players, which improved the experience of millions of others. The curb cut, applied to the screen.
+
+The irony is perfect: the company that celebrates its "inclusion week" while keeping a staircase at the entrance practices the ideal formula - diversity on the poster, accessibility optional. Ableism does not need to be mean; it only needs to be practical.
 
 ### Myth 3: "It's a question of charity"
 

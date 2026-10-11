@@ -19,6 +19,8 @@ La scène est toujours la même. Un conseil municipal, une commission parlementa
 
 Personne ne demande jamais « les moyens de quoi ? ». On ne vérifie pas les chiffres. Le phrase suffit à fermer le débat. C'est exactement à cela qu'elle sert. Alors, faisons l'exercice qu'on refuse de faire : mettre les coûts d'un côté, l'argent de l'autre, et regarder où il se trouve vraiment.
 
+Vous avez déjà vu cette scène. Peut-être même avez-vous posé la question « les moyens de quoi ? », et reçu pour toute réponse un soupir. Le débat budgétaire ressemble alors à une partie de **Monopoly** : les règles sont écrites d'avance, les propriétaires encaissent, et quand vous tombez sur leur case, on vous explique que vous n'aviez qu'à mieux jouer. L'ironie est que ce jeu de société a été conçu, à l'origine, pour **dénoncer** l'absurdité des monopoles fonciers - avant de devenir un divertissement familial.
+
 > **Approfondir : la réponse en une phrase courte**
 >
 > « On n'a pas les moyens » ne signifie pas « il n'y a pas d'argent ». Cela signifie « il est déjà pris ». Et il est pris par des gens qui, eux, n'ont aucun mal à le trouver : les 169 400 familles canadiennes du top 1 % détiennent à elles seules **24 % du patrimoine net** du pays, soit chacune au moins 7,4 M$ (DPB, données 2023). Le débat ne porte donc pas sur l'existence de la richesse, mais sur sa **répartition** - et sur notre capacité collective à la reprendre.
@@ -113,3 +115,4 @@ Notre simulateur modélise précisément ces leviers : impôt sur la fortune, sa
 - DPB, *Preliminary Findings on International Taxation* (entreprises : 25 G$ ou plus en 2018).
 - DPB, *Financial Transaction Tax - Cost Estimate* ; James Tobin, taxe sur les transactions (1972).
 - Thomas Piketty, *Le Capital au XXIe siècle*, 2013 ; Saez & Zucman, *Le Triomphe de l'injustice*, 2019.
+- Elizabeth Magie, *The Landlord's Game*, 1903 (ancêtre du Monopoly, conçu pour dénoncer les monopoles fonciers).

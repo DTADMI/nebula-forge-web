@@ -19,6 +19,8 @@ The scene is always the same. A city council, a parliamentary committee, a TV pa
 
 No one ever asks "afford what?". No one checks the numbers. The phrase is enough to close the debate. That is exactly what it is for. So let us do the exercise everyone refuses to do: put the costs on one side, the money on the other, and see where it actually is.
 
+You have seen this scene before. You may even have asked "afford what?", and received a sigh for an answer. Budget debate then looks like a game of **Monopoly**: the rules are written in advance, the owners collect, and when you land on their square, you are told you should have played better. The irony is that this board game was originally designed to **denounce** the absurdity of land monopolies - before becoming a family entertainment.
+
 > **Go deeper: the one-line answer**
 >
 > "We can't afford it" does not mean "there is no money". It means "it is already taken". And it is taken by people who have no trouble finding it: the 169,400 Canadian families in the top 1% alone hold **24% of the country's net wealth**, each with at least $7.4M (PBO, 2023 data). The debate is therefore not about whether wealth exists, but about its **distribution** - and our collective ability to take it back.
@@ -113,3 +115,4 @@ Our simulator models precisely these levers: wealth tax, lifetime wage, national
 - PBO, *Preliminary Findings on International Taxation* (corporations: $25B or more in 2018).
 - PBO, *Financial Transaction Tax - Cost Estimate*; James Tobin, transaction tax (1972).
 - Thomas Piketty, *Capital in the Twenty-First Century*, 2013; Saez & Zucman, *The Triumph of Injustice*, 2019.
+- Elizabeth Magie, *The Landlord's Game*, 1903 (ancestor of Monopoly, designed to denounce land monopolies).
