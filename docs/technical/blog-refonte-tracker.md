@@ -12,9 +12,9 @@
 
 | Statut | Nb | Lot |
 | --- | --- | --- |
-| à travailler | 10 | 1 |
+| à travailler | 8 | 1 |
 | partiel | 44 | 2 |
-| complet | 70 | 3 |
+| complet | 72 | 3 |
 | exempt (sujet grave) | 13 | - |
 
 ## Notes
@@ -35,11 +35,9 @@
 | - | `sante-mentale-sens-capitalisme` | solennel | exempt (grave) | ✔ |
 | - | `violence-feminicides-excision-enfants-hommes-fatalite` | solennel | exempt (grave) | ✔ |
 | 1 | `community-land-trust-fiducie-fonciere-communautaire-logement` | chaleureux | a travailler | ✔ |
-| 1 | `cout-non-gestion-problemes-sociaux` | analytique | a travailler | ✔ |
 | 1 | `dictature-automobile-routes-transports-lobbys` | analytique | a travailler | ✔ |
 | 1 | `elections-municipales-montreal-2025-scrutin` | analytique | a travailler | ✔ |
 | 1 | `finance-dette-monnaie-systeme-financier` | analytique | a travailler | ✔ |
-| 1 | `justice-reparatrice-prisons-alternatives-couts-prevention` | analytique | a travailler | ✔ |
 | 1 | `la-breche-paduteam-media-organisation-analyse-critique` | analytique | a travailler | ✔ |
 | 1 | `mythe-genie-creation-collective-merite-responsabilite` | refutatif | a travailler | ✔ |
 | 1 | `programmes-gauche-comparaison-ce-quon-peut-reprendre` | analytique | a travailler | ✔ |
@@ -107,6 +105,7 @@
 | 3 | `chiffrage-programme-financement-montreal` | satirique | complet | ✔ |
 | 3 | `citoyennete-vs-nationalite-residence` | analytique | complet | ✔ |
 | 3 | `climat-ecosocialisme-transition` | analytique | complet | ✔ |
+| 3 | `cout-non-gestion-problemes-sociaux` | analytique | complet | ✔ |
 | 3 | `couts-charges-taxes-investissements-vocabulaire-neoliberalisme` | analytique | complet | ✔ |
 | 3 | `dark-patterns-democratie-directive-premiere` | satirique | complet | ✔ |
 | 3 | `de-marchandiser-services-imposes-etat` | analytique | complet | ✔ |
@@ -129,6 +128,7 @@
 | 3 | `grand-age-marchandisation-soin-aines-neoliberalisme` | chaleureux | complet | ✔ |
 | 3 | `handicap-validisme-capitalisme` | chaleureux | complet | ✔ |
 | 3 | `harry-potter-critique-hpmor-magicians-reponses` | analytique | complet | ✔ |
+| 3 | `justice-reparatrice-prisons-alternatives-couts-prevention` | analytique | complet | ✔ |
 | 3 | `logement-insalubre-passoires-thermiques-precarite` | chaleureux | complet | ✔ |
 | 3 | `modes-scrutin-quebec-impact-elections-reforme` | analytique | complet | ✔ |
 | 3 | `monasteres-arts-martiaux-du-collectif-au-genie-solitaire` | analytique | complet | ✔ |
