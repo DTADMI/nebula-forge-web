@@ -4,6 +4,8 @@ This is an engaged analysis that takes a left position. Every figure is sourced,
 
 It is like a film whose poster everyone likes and that nobody goes to see: the party was liked, the poster did not sell the ticket. Six Montrealers in ten did not vote. That is not apathy, it is an answer - and this text takes it seriously.
 
+You may know *Parks and Recreation*: the series where local politics looks tiny and proves decisive. In Montreal in 2025, reality outdid fiction: the party was more popular than the person carrying it.
+
 ## 1. What the numbers actually say
 
 Turnout first, because it conditions everything else: **37.07%**. Out of 1,135,883 registered electors, 421,115 showed up. In other words, the new mayor of Montreal was elected with the votes of **fewer than 16% of registered electors**. This is not a reproach aimed at Soraya Martinez Ferrada; it is the portrait of a municipal democracy where **six Montrealers in ten do not vote**.

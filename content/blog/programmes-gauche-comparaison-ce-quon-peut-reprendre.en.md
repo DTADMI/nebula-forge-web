@@ -27,6 +27,8 @@ Our [programme of recommendations](/blog/programme-recommande-montreal-quebec-ca
 
 The left has produced programmes for over a century, and some have transformed entire countries. Ignoring them would be a mistake: we would reinvent mechanisms already tested, and repeat their errors. This text compares six documented experiments and says, case by case, what transfers here and what does not.
 
+You have perhaps watched *The West Wing*: an administration that writes programmes and discovers, every week, the gap between promise and implementation. The real left made that journey for a century, and came back with lessons. This note sifts them.
+
 ## 1. The method: how to compare a programme
 
 Four questions, asked of every programme.

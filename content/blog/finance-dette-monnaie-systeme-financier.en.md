@@ -19,6 +19,8 @@ slug: finance-dette-monnaie-systeme-financier
 
 This note dissects the financial machine - the one that makes "we can't afford it" true for healthcare, yet always finds billions for banks and wars.
 
+You have surely heard the line: "the debt must be repaid." It sounds like a law of nature. In *Succession*, the heirs tear each other apart for an empire, and money is never a means there: it is the goal. Real finance is less televised and more brutal - and it has rules this note will open.
+
 ## Debt: a weapon, not a fatality
 
 We are told over and over that debt is **sacred**, that it must be repaid, "or else bankruptcy". This is a myth, and a recent one. For millennia, societies practised **debt cancellation**: Mesopotamian clean slates, the Hebrew *shmita* (release every seven years), the jubilee (every fifty). This is not wishful thinking: Assyriologists documented the tradition long before the Scriptures. (We told this in [our archaeology of the possible](/blog/avant-capitalisme-archeologie-du-possible-economie-morale).)

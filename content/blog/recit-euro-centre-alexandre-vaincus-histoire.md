@@ -27,6 +27,8 @@ Du côté de Persépolis, la capitale cérémonielle de l'Empire achéménide, l
 
 Cet article ne dit pas qu'il faut cesser de raconter Alexandre. Il dit que **le point de vue du vaincu n'est pas un supplément d'âme, c'est une partie des faits**.
 
+Vous connaissez *Game of Thrones* : dans ce monde, l'histoire s'écrit depuis le trône, et les vaincus n'ont droit qu'à une ligne. Le récit euro-centré procède de même : il ne falsifie pas toujours les faits, il choisit la **place d'où on les regarde**.
+
 ## 1. Ce qu'une « victoire » veut dire de l'autre côté
 
 Une victoire militaire est un événement à deux faces. Pour le vainqueur : une bataille, une ruse, une gloire. Pour le vaincu : une ville prise, une population tuée, déportée ou asservie, un sanctuaire détruit, un ordre du monde aboli.

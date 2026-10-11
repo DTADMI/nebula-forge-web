@@ -20,6 +20,8 @@ slug: finance-dette-monnaie-systeme-financier
 
 Cette note décortique la machine financière - celle qui fait qu'on « n'a pas les moyens » de se soigner, mais qu'on trouve toujours des milliards pour les banques et les guerres.
 
+Vous avez sûrement entendu la formule : « il faut rembourser la dette ». Elle sonne comme une loi de la nature. Dans *Succession*, les héritiers se déchirent pour un empire, et l'argent n'y est jamais un moyen : c'est le but. La finance réelle est moins télévisée et plus brutale - et elle a des règles que cette note va ouvrir.
+
 ## La dette : une arme, pas une fatalité
 
 On nous répète que la dette est **sacrée**, qu'il faut la rembourser, « sinon c'est la faillite ». C'est un mythe, et il est récent. Pendant des millénaires, les sociétés pratiquaient la **remise de dette** : les annulations mésopotamiennes, la *shmita* hébraïque (remise tous les sept ans), le jubilé (tous les cinquante). Ce n'est pas une vue de l'esprit : les assyriologues ont documenté cette tradition bien avant les Écritures. (Nous l'avons raconté dans [notre archéologie du possible](/blog/avant-capitalisme-archeologie-du-possible-economie-morale).)

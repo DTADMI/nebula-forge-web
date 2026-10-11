@@ -24,6 +24,8 @@ On nous a demandé d'analyser « le programme de La Brèche et de la PaduTeam »
 
 Ce qui existe est plus intéressant, et plus déroutant pour nos grilles habituelles. C'est une **forme politique nouvelle** : une association qui regroupe des médias, et un mouvement qui regroupe des mécontentements. Ce texte analyse cette forme, avec nos critères, et dit ce qu'on en prend et ce qu'on en refuse.
 
+Vous connaissez peut-être *The Truman Show* : un univers entièrement mis en scène pour la caméra. Une organisation qui réunit des médias et un mouvement pose une question voisine, et moins confortable : où s'arrête l'information, où commence la mise en scène ?
+
 ## 1. Ce que c'est, précisément
 
 **La Brèche** est une **association** au positionnement **communiste marxiste clairement assumé**, qui regroupe **trois médias** : la chaîne vidéo **PaduTeam**, la revue **Positions Revue**, et la chaîne du mouvement **On ne veut plus !**. Sa formule dit sa ligne : « Agrandir toutes les brèches du capitalisme pour faire resurgir l'idéal communiste ! »

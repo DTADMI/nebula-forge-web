@@ -27,6 +27,8 @@ From the side of Persepolis, the ceremonial capital of the Achaemenid Empire, th
 
 This article does not say we should stop telling Alexander's story. It says that **the point of view of the defeated is not an added touch of soul, it is part of the facts**.
 
+You know *Game of Thrones*: in that world, history is written from the throne, and the defeated get one line. The Eurocentric narrative works the same way: it does not always falsify facts, it chooses the **place from which we look at them**.
+
 ## 1. What a "victory" means on the other side
 
 A military victory is an event with two faces. For the winner: a battle, a stratagem, a glory. For the defeated: a city taken, a population killed, deported or enslaved, a sanctuary destroyed, a world order abolished.

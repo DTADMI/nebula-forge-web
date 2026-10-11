@@ -23,6 +23,8 @@ We were asked to analyse "the programme of La Brèche and PaduTeam". We have to 
 
 What exists is more interesting, and more disorienting for our usual grids. It is a **new political form**: an association that groups media, and a movement that groups grievances. This text analyses that form, with our criteria, and says what we take from it and what we refuse.
 
+You may know *The Truman Show*: a world entirely staged for the camera. An organization that brings together media and a movement raises a neighbouring, less comfortable question: where does information end, where does staging begin?
+
 ## 1. What it is, precisely
 
 **La Brèche** is an **association** with an **explicitly stated communist Marxist** positioning, grouping **three complementary media** engaged in political analysis, the dissemination of critical ideas and militant action. It groups **three media**: the video channel **PaduTeam**, the journal **Positions Revue**, and the channel of the movement **On ne veut plus !**. Its own tagline states its line: "Enlarging every breach in capitalism so the communist ideal can re-emerge."

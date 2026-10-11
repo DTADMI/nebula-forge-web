@@ -26,6 +26,8 @@ Ce texte est une analyse engagée, qui assume un point de vue de gauche. Chaque 
 
 C'est comme un film dont on aime l'affiche et que personne ne va voir : le parti était apprécié, l'affiche n'a pas vendu le billet. Six Montréalais sur dix ne sont pas allés voter. Ce n'est pas de l'apathie, c'est une réponse - et ce texte la prend au sérieux.
 
+Vous connaissez peut-être *Parks and Recreation* : la série où la politique locale paraît minuscule et se révèle décisive. À Montréal, en 2025, la réalité a dépassé la fiction : le parti était plus populaire que la personne qui le portait.
+
 ## 1. Ce que les chiffres disent, exactement
 
 La participation d'abord, parce qu'elle conditionne tout le reste : **37,07 %**. Sur 1 135 883 personnes inscrites, 421 115 se sont déplacées. Autrement dit, la nouvelle mairesse de Montréal a été élue avec les voix de **moins de 16 % des personnes inscrites**. Ce n'est pas un reproche fait à Soraya Martinez Ferrada : c'est le portrait d'une démocratie municipale où **six Montréalais sur dix ne votent pas**.

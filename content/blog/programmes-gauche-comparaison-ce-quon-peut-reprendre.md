@@ -27,6 +27,8 @@ Notre [programme de recommandations](/blog/programme-recommande-montreal-quebec-
 
 La gauche a produit des programmes depuis plus d'un siècle, et certains ont transformé des pays entiers. Les ignorer serait une faute : on réinventerait des mécanismes déjà éprouvés, en répétant leurs erreurs. Ce texte compare six expériences documentées et dit, cas par cas, ce qui se transpose ici et ce qui ne se transpose pas.
 
+Vous avez peut-être vu *The West Wing* : une administration qui rédige des programmes et découvre, chaque semaine, l'écart entre la promesse et l'application. La gauche réelle a fait ce voyage pendant un siècle, et elle en est revenue avec des leçons. Cette note les dépouille.
+
 ## 1. La méthode : comment on compare un programme
 
 Quatre questions, posées à chaque programme.
