@@ -12,9 +12,9 @@
 
 | Statut | Nb | Lot |
 | --- | --- | --- |
-| à travailler | 5 | 1 |
+| à travailler | 0 | 1 |
 | partiel | 44 | 2 |
-| complet | 75 | 3 |
+| complet | 80 | 3 |
 | exempt (sujet grave) | 13 | - |
 
 ## Notes
@@ -34,11 +34,6 @@
 | - | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | solennel | exempt (grave) | ✔ |
 | - | `sante-mentale-sens-capitalisme` | solennel | exempt (grave) | ✔ |
 | - | `violence-feminicides-excision-enfants-hommes-fatalite` | solennel | exempt (grave) | ✔ |
-| 1 | `elections-municipales-montreal-2025-scrutin` | analytique | a travailler | ✔ |
-| 1 | `finance-dette-monnaie-systeme-financier` | analytique | a travailler | ✔ |
-| 1 | `la-breche-paduteam-media-organisation-analyse-critique` | analytique | a travailler | ✔ |
-| 1 | `programmes-gauche-comparaison-ce-quon-peut-reprendre` | analytique | a travailler | ✔ |
-| 1 | `recit-euro-centre-alexandre-vaincus-histoire` | analytique | a travailler | ✔ |
 | 2 | `adultisme-enfantisme-oppression-enfants-droits` | analytique | partiel | ✔ |
 | 2 | `aimer-les-mechants-cynisme-redemption` | refutatif | partiel | ✔ |
 | 2 | `ancetres-divinites-cranes-agence-heros-neutralite-morale` | analytique | partiel | ✔ |
@@ -118,16 +113,19 @@
 | 3 | `elections-federales-2025-programmes-partis-impacts` | analytique | complet | ✔ |
 | 3 | `elections-municipales-montreal-2021-programmes` | analytique | complet | ✔ |
 | 3 | `elections-municipales-montreal-2025-programmes` | analytique | complet | ✔ |
+| 3 | `elections-municipales-montreal-2025-scrutin` | analytique | complet | ✔ |
 | 3 | `elections-provinciales-2026-programmes-partis-impacts` | analytique | complet | ✔ |
 | 3 | `enclosure-communs-vol-revente-legislation-neoliberalisme` | analytique | complet | ✔ |
 | 3 | `enfer-restauration-exploitation-capitalisme-travailleurs` | chaleureux | complet | ✔ |
 | 3 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | analytique | complet | ✔ |
 | 3 | `fausses-solutions-verdissage-capitalisme-vert` | refutatif | complet | ✔ |
 | 3 | `fin-rente-locative-acces-propriete` | analytique | complet | ✔ |
+| 3 | `finance-dette-monnaie-systeme-financier` | analytique | complet | ✔ |
 | 3 | `grand-age-marchandisation-soin-aines-neoliberalisme` | chaleureux | complet | ✔ |
 | 3 | `handicap-validisme-capitalisme` | chaleureux | complet | ✔ |
 | 3 | `harry-potter-critique-hpmor-magicians-reponses` | analytique | complet | ✔ |
 | 3 | `justice-reparatrice-prisons-alternatives-couts-prevention` | analytique | complet | ✔ |
+| 3 | `la-breche-paduteam-media-organisation-analyse-critique` | analytique | complet | ✔ |
 | 3 | `logement-insalubre-passoires-thermiques-precarite` | chaleureux | complet | ✔ |
 | 3 | `modes-scrutin-quebec-impact-elections-reforme` | analytique | complet | ✔ |
 | 3 | `monasteres-arts-martiaux-du-collectif-au-genie-solitaire` | analytique | complet | ✔ |
@@ -146,6 +144,8 @@
 | 3 | `pib-absurdite-indicateur-croissance-bien-etre` | analytique | complet | ✔ |
 | 3 | `piliers-irrationalite-humaine-magie-dualisme-simplification` | analytique | complet | ✔ |
 | 3 | `pouvoirs-prives-ville-entreprise-cheque-repas` | analytique | complet | ✔ |
+| 3 | `programmes-gauche-comparaison-ce-quon-peut-reprendre` | analytique | complet | ✔ |
+| 3 | `recit-euro-centre-alexandre-vaincus-histoire` | analytique | complet | ✔ |
 | 3 | `repartition-taches-monopoles-professionnels-sante` | analytique | complet | ✔ |
 | 3 | `salaire-a-la-qualification-friot` | analytique | complet | ✔ |
 | 3 | `salaire-a-vie-securite-sociale` | analytique | complet | ✔ |
