@@ -40,9 +40,22 @@ Same grid as 2025: **urbanism** (densification/ecology vs sprawl/management) and
 | **Action Montreal** (Thibodeau) | centre, management |
 | **Equipe LaSalle / Equipe Anjou** | local borough parties |
 
+### Who is close to whom
+
+On the municipal grid, proximity does not follow labels.
+
+- **Projet Montreal and Mouvement Montreal** share a progressive base (climate, housing, prevention) and diverge on **policing** and **language** - two themes on which Holness was more radical, and which fractured the progressive vote.
+- **Ensemble Montreal and Action Montreal** occupy the same managerial centre-right space; their competition mainly split the anti-Plante vote.
+- **Equipe LaSalle and Equipe Anjou** belong to neither bloc: they are borough parties, and their stake is local.
+- On **council**, Projet-Ensemble majorities form file by file (snow clearing, technical budgets), while **social housing** and the **REV** remain sharp dividing lines.
+
+In other words, in Montreal the geometry of alliances is **file by file**, not bloc against bloc.
+
 ### The real result (November 7, 2021)
 
 Mayor: **Valerie Plante (Projet) 52.14%**, Denis Coderre (Ensemble) 37.97%, Balarama Holness (Mouvement Montreal) 7.23%. Council: **Projet 37 seats out of 65**, Ensemble 23, Equipe LaSalle 3, Equipe Anjou 2. **Turnout: 38.32%** (down 4.15 points from 2017). Projet won **five borough councils unanimously** and majorities in six more; Ensemble, five unanimously; Anjou and LaSalle stayed with local parties.
+
+**Representation**: the plurality system creates distortion. Balarama Holness won **7.23%** of the mayoral vote, but Mouvement Montreal won **no council seat at all**; Projet Montreal, with **52%** of the vote, won **37 of 65 seats** (57%). This is not an arithmetic detail: a real current can be **erased** from the assembly that decides.
 
 ### Who votes, and who composes them
 
@@ -85,6 +98,8 @@ We built a simulator where you enter your situation (income, owner or renter, ca
 🧠 Every key concept (rent control, social housing, alternatives to police, public transit, etc.) is defined - meaning, history, debunked myths and examples of socialist solutions worldwide - in our [glossary](/glossaire).
 
 The lesson of the municipal level is humble: most impacts are **qualitative** - the quality of a neighbourhood, the feeling of safety, the language of your city. A municipal budget does not change your federal tax return, but it changes the street you walk down every morning.
+
+And a political reminder: where the municipal left has governed, its gains - the REV, the 20-20-20 bylaw, safer streets - do not benefit only its voters. A common good, by definition, is shared.
 
 > City hall does not decide your salary. It decides the city you cross to go earn it.
 

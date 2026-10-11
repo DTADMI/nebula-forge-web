@@ -59,9 +59,22 @@ Même grille qu'en 2025 : **urbanisme** (densification/écologie ↔ étalement/
 | **Action Montréal** (Thibodeau) | centre, gestion |
 | **Équipe LaSalle / Équipe Anjou** | partis locaux d'arrondissement |
 
+### Qui est proche de qui
+
+Sur la grille municipale, les proximités ne suivent pas les étiquettes.
+
+- **Projet Montréal et Mouvement Montréal** partagent un socle progressiste (climat, logement, prévention) et divergent sur la **police** et la **langue** - deux thèmes sur lesquels Holness était plus radical, et qui ont fracturé le vote progressiste.
+- **Ensemble Montréal et Action Montréal** occupent le même espace de centre-droit gestionnaire ; leur concurrence a surtout divisé le vote anti-Plante.
+- **Équipe LaSalle et Équipe Anjou** ne s'inscrivent dans aucun des deux blocs : ce sont des partis d'arrondissement, dont l'enjeu est local.
+- Au **conseil**, des majorités Projet-Ensemble se forment dossier par dossier (déneigement, budget technique), tandis que le **logement social** et le **REV** restent des lignes de clivage nettes.
+
+Autrement dit, à Montréal, la géométrie des alliances est **dossier par dossier**, pas bloc contre bloc.
+
 ### Le résultat réel (7 novembre 2021)
 
 Mairie : **Valérie Plante (Projet) 52,14 %**, Denis Coderre (Ensemble) 37,97 %, Balarama Holness (Mouvement Montréal) 7,23 %. Conseil : **Projet 37 sièges sur 65**, Ensemble 23, Équipe LaSalle 3, Équipe Anjou 2. **Participation : 38,32 %** (en baisse de 4,15 points depuis 2017). Projet a remporté **cinq conseils d'arrondissement à l'unanimité** et des majorités dans six autres ; Ensemble, cinq à l'unanimité ; Anjou et LaSalle sont restés aux partis locaux.
+
+**Représentativité** : le scrutin de pluralité crée une distorsion. Balarama Holness a récolté **7,23 %** des voix à la mairie, mais Mouvement Montréal n'a obtenu **aucun siège** au conseil ; Projet Montréal, avec **52 %** des voix, en a obtenu **37 sur 65** (57 %). Ce n'est pas un détail arithmétique : un courant réel peut être **effacé** de l'assemblée qui décide.
 
 ### Qui vote, et qui compose
 
@@ -104,6 +117,8 @@ Nous avons construit un simulateur où vous entrez votre situation (revenu, prop
 🧠 Chaque concept clé (contrôle des loyers, logement social, alternatives à la police, transport collectif, etc.) est défini - signification, histoire, mythes débunkés et exemples de solutions socialistes - dans notre [glossaire](/glossaire).
 
 La leçon du municipal est humble : la plupart des impacts sont **qualitatifs** - la qualité d'un quartier, le sentiment de sécurité, la langue de votre ville. Un budget municipal ne change pas votre fiche d'impôt fédérale, mais il change la rue où vous marchez chaque matin.
+
+Et un rappel politique : là où la gauche municipale a gouverné, ses gains - le REV, le règlement 20-20-20, des rues plus sûres - ne profitent pas qu'à ses électeurs. Un bien commun, par définition, se partage.
 
 > La mairie ne décide pas de votre salaire. Elle décide de la ville que vous traversez pour aller le gagner.
 
