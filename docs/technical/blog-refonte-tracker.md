@@ -13,8 +13,8 @@
 | Statut | Nb | Lot |
 | --- | --- | --- |
 | à travailler | 0 | 1 |
-| partiel | 14 | 2 |
-| complet | 111 | 3 |
+| partiel | 9 | 2 |
+| complet | 116 | 3 |
 | exempt (sujet grave) | 13 | - |
 
 ## Notes
@@ -36,15 +36,10 @@
 | - | `violence-feminicides-excision-enfants-hommes-fatalite` | solennel | exempt (grave) | ✔ |
 | 2 | `adultisme-enfantisme-oppression-enfants-droits` | analytique | partiel | ✔ |
 | 2 | `avant-capitalisme-archeologie-du-possible-economie-morale` | narratif | partiel | ✔ |
-| 2 | `cynisme-intelligence-pose-dialogue` | refutatif | partiel | ✔ |
-| 2 | `elections-quebec-2026-climat-premieres-nations` | analytique | partiel | ✔ |
 | 2 | `langue-nationale-glottophobie-accents-quebec` | analytique | partiel | ✔ |
 | 2 | `libraries-of-things-bibliotheques-objets-partage-propriete` | analytique | partiel | ✔ |
-| 2 | `mythe-leaders-figures-messianiques-mouvements-sociaux` | refutatif | partiel | ✔ |
-| 2 | `mythes-esthetiques-souffrance-art-beaute` | refutatif | partiel | ✔ |
 | 2 | `nationalite-citoyennete-naturalisation-frontieres` | analytique | partiel | ✔ |
 | 2 | `programme-recommande-montreal-quebec-canada-interieur-exterieur` | analytique | partiel | ✔ |
-| 2 | `race-non-existence-biologique-construction-sociale` | analytique | partiel | ✔ |
 | 2 | `rehabiliter-ne-pas-savoir` | analytique | partiel | ✔ |
 | 2 | `resignation-systeme-catastrophe-naturelle-inevitable` | analytique | partiel | ✔ |
 | 2 | `welcome-to-nebula-forge` | analytique | partiel | ✔ |
@@ -76,6 +71,7 @@
 | 3 | `community-land-trust-fiducie-fonciere-communautaire-logement` | chaleureux | complet | ✔ |
 | 3 | `cout-non-gestion-problemes-sociaux` | analytique | complet | ✔ |
 | 3 | `couts-charges-taxes-investissements-vocabulaire-neoliberalisme` | analytique | complet | ✔ |
+| 3 | `cynisme-intelligence-pose-dialogue` | refutatif | complet | ✔ |
 | 3 | `dark-patterns-democratie-directive-premiere` | satirique | complet | ✔ |
 | 3 | `de-marchandiser-services-imposes-etat` | analytique | complet | ✔ |
 | 3 | `democratie-directe-deliberative-conventions-citoyennes-ric` | analytique | complet | ✔ |
@@ -94,6 +90,7 @@
 | 3 | `elections-municipales-montreal-2025-programmes` | analytique | complet | ✔ |
 | 3 | `elections-municipales-montreal-2025-scrutin` | analytique | complet | ✔ |
 | 3 | `elections-provinciales-2026-programmes-partis-impacts` | analytique | complet | ✔ |
+| 3 | `elections-quebec-2026-climat-premieres-nations` | analytique | complet | ✔ |
 | 3 | `enclosure-communs-vol-revente-legislation-neoliberalisme` | analytique | complet | ✔ |
 | 3 | `enfer-restauration-exploitation-capitalisme-travailleurs` | chaleureux | complet | ✔ |
 | 3 | `entraide-defaillance-systemique-benevoles-etat` | analytique | complet | ✔ |
@@ -117,9 +114,11 @@
 | 3 | `monasteres-arts-martiaux-du-collectif-au-genie-solitaire` | analytique | complet | ✔ |
 | 3 | `monstres-decheance-nationalite-justice-punitive` | analytique | complet | ✔ |
 | 3 | `mythe-genie-creation-collective-merite-responsabilite` | refutatif | complet | ✔ |
+| 3 | `mythe-leaders-figures-messianiques-mouvements-sociaux` | refutatif | complet | ✔ |
 | 3 | `mythe-monde-va-mieux-progres-pinker-omelas` | refutatif | complet | ✔ |
 | 3 | `mythe-nature-humaine-egoisme-cooperation-altruisme` | refutatif | complet | ✔ |
 | 3 | `mythe-raretescarcity-penurie-artificielle-capitalisme` | satirique | complet | ✔ |
+| 3 | `mythes-esthetiques-souffrance-art-beaute` | refutatif | complet | ✔ |
 | 3 | `mythes-logement-abordable-montreal` | refutatif | complet | ✔ |
 | 3 | `nationalisation-sol-terre-publique` | analytique | complet | ✔ |
 | 3 | `non-monogamie-ethique-polyamour-anarchie-relationnelle` | chaleureux | complet | ✔ |
@@ -140,6 +139,7 @@
 | 3 | `prescription-acquisitive-usucapion-adverse-possession-lois` | analytique | complet | ✔ |
 | 3 | `programme-montreal-politique-socialisme-municipal` | analytique | complet | ✔ |
 | 3 | `programmes-gauche-comparaison-ce-quon-peut-reprendre` | analytique | complet | ✔ |
+| 3 | `race-non-existence-biologique-construction-sociale` | analytique | complet | ✔ |
 | 3 | `racisme-faible-attente-exploitation-invisibilite-victimes` | analytique | complet | ✔ |
 | 3 | `recit-euro-centre-alexandre-vaincus-histoire` | analytique | complet | ✔ |
 | 3 | `repartition-taches-monopoles-professionnels-sante` | analytique | complet | ✔ |
