@@ -21,7 +21,7 @@ status: published
 slug: mythe-monde-va-mieux-progres-pinker-omelas
 ---
 
-Vous l'avez entendue. Cette phrase qu'on vous sort en dîner de famille, en débat entre ami·e·s, ou pire, dans la bouche de quelqu'un qui se dit de gauche : « Objectivement, le monde va mieux. On vit plus longtemps, on est moins pauvres, on produit plus avec moins. »
+Vous avez déjà entendu cette phrase, en dîner de famille, en débat entre ami·e·s, ou pire, dans la bouche de quelqu'un qui se dit de gauche : « Objectivement, le monde va mieux. On vit plus longtemps, on est moins pauvres, on produit plus avec moins. »
 
 Cette phrase a un auteur, ou presque. Steven Pinker, professeur de psychologie à Harvard, a publié en 2018 *Enlightenment Now* (traduit en français par *Le triomphe des Lumières*), un pavé de 576 pages qui martèle une thèse unique : grâce à la raison, à la science et à l'humanisme hérités des Lumières, l'humanité n'a jamais été aussi prospère, en paix, en santé, et heureuse. Le livre est truffé de graphiques qui montent vers la droite. Bill Gates l'a qualifié de « mon nouveau livre préféré de tous les temps ».
 

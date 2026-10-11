@@ -1,5 +1,7 @@
 The scene has become a ritual. A Western lab accuses a Chinese competitor of having "stolen" its models. The word used is not "espionage" or "hacking": it is **distillation**. And behind the word lies a perfectly ordinary technique, a legal vacuum, and above all a question of power: **who owns the learning infrastructure?**
 
+You have probably seen the accusation in your feeds. Here is what it hides.
+
 This note explains distillation, the accusation, and the hypocrisy it reveals. It relies on dated facts and separates what is **confirmed** from what is **alleged**. And one thing must be said at the outset: **all** generative AI is trained on data taken - often **stolen** - from all users, artists and participants of the web, and on the **underpaid or unpaid** labour of people in the global South, **before** being distilled at all. "Theft" is therefore not the exception: it is the starting point.
 
 **This is not an attack on AI.** AI is neither good nor bad: it is a **tool**, like the printing press, electricity or the engine. What this note denounces is the **hypocrisy** - a relation of power and ownership -, not the technique. The question is therefore not "for or against AI", but **who develops it, in which direction, and under what practices**. That choice is **human**, and the responsibility falls to us: to imagine, design and implement ethical practices **from creation to use**.

@@ -2,6 +2,8 @@ In 1991, France discovered that public television could tremble before a cartoon
 
 That lesson has a name in sociology. It is called a moral panic, and it is one of the most profitable and most destructive mechanisms in our societies.
 
+You have seen such a panic up close: a video game, a series, a social network, the hated group of the moment. The script changes; the machine does not.
+
 ## A machine, not an accident
 
 The concept was forged by sociologist Stanley Cohen in *Folk Devils and Moral Panics* (1972), from a study of clashes between youth gangs in Clacton and Brighton in the early 1960s. Cohen observed a sequence that keeps repeating: a real incident, disproportionate media coverage, a reaction from the authorities, then a new wave of coverage confirming the reaction. He called the targets of this process "folk devils" and the spiral that swallows them "deviancy amplification".

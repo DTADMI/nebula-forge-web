@@ -13,6 +13,8 @@ slug: aimer-les-mechants-cynisme-redemption
 
 Un souper de famille, un dimanche. Quelqu'un lance, la bouche à moitié pleine : « Rogue, c'est le vrai héros de *Harry Potter*. » Autour de la table, personne ne bronche. On a tous entendu la phrase. On l'a peut-être dite.
 
+Vous avez peut-être dit cette phrase vous-même, un dimanche, sans y penser.
+
 Le même soir, ailleurs, quelqu'un explique que Végéta est « un père aimant », que Kylo Ren « méritait sa seconde chance », que Sheldon Cooper « est juste honnête ». Trois personnages qui n'ont presque rien en commun, sinon ceci : ils ont fait du mal, le récit ne l'a jamais vraiment réparé, et une partie du public les aime quand même. Parfois **plus** que les gentils.
 
 Ce n'est pas une coquetterie de fan. C'est un phénomène mesurable, documenté par la psychologie des médias, et il dit quelque chose de précis sur la façon dont nous jugeons - et dont on nous apprend à juger. **Pourquoi préfère-t-on les méchants ? Et qu'est-ce que cette préférence confond ?**

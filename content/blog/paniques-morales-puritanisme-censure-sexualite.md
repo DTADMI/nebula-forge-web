@@ -15,6 +15,8 @@ En 1991, la France découvre que la télévision publique peut trembler devant u
 
 Cette leçon a un nom en sociologie. Elle s'appelle la panique morale, et elle est l'un des mécanismes les plus rentables et les plus destructeurs de nos sociétés.
 
+Vous avez déjà vu une telle panique de près : un jeu vidéo, une série, un réseau social, le groupe honni du moment. Le scénario change, la mécanique non.
+
 ## Une mécanique, pas un accident
 
 Le concept est forgé par le sociologue Stanley Cohen dans *Folk Devils and Moral Panics* (1972), à partir de l'étude des affrontements entre bandes de jeunes à Clacton et Brighton au début des années 1960. Cohen observe une séquence qui se répète : un incident réel, une couverture médiatique disproportionnée, une réaction des autorités, puis une nouvelle vague de couverture qui confirme la réaction. Il appelle les cibles de ce processus des « diables populaires » (*folk devils*) et la spirale qui les engloutit une « amplification de la déviance ».

@@ -13,6 +13,8 @@ slug: aimer-les-mechants-cynisme-redemption
 
 A family dinner, on a Sunday. Someone says, mouth half full: "Snape is the real hero of *Harry Potter*." Around the table, nobody flinches. We have all heard the line. We may have said it ourselves.
 
+You may have said that line yourself, on a Sunday, without thinking.
+
 That same evening, elsewhere, someone explains that Vegeta is "a loving father," that Kylo Ren "deserved a second chance," that Sheldon Cooper "is just honest." Three characters with almost nothing in common, except this: they have done harm, the story never truly repaired it, and part of the audience loves them anyway. Sometimes **more** than the good guys.
 
 This is not a fan's quirk. It is a measurable phenomenon, documented by media psychology, and it says something precise about how we judge, and how we are taught to judge. **Why do we prefer villains? And what does that preference confuse?**

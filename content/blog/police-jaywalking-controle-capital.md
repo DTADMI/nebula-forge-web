@@ -25,6 +25,8 @@ Il y a quelques années, tôt le matin, je me rendais à l'hôpital dans un quar
 
 Une voiture de police m'a suivi. Elle m'a arrêté alors que je tournais à gauche, presque arrivé à destination. Une policière est sortie, puis sa collègue. Questions. Vérification dans leur base de données. Contravention : 45 $ pour *jaywalking* - avoir traversé la rue hors des clous.
 
+Avez-vous déjà traversé une rue déserte sans faire de mal à personne ? Si oui, cette note vous concerne directement.
+
 J'ai expliqué. L'hôpital. Le retard. Le quartier inconnu. Les travaux. La vérification avant de traverser. Rien n'y a fait. J'ai compris, assez vite, que mes explications ne servaient à rien. Leur objectif n'était pas de « servir et protéger ». Il était de verbaliser.
 
 Cette note part de cette expérience. Elle la dépasse. Parce que cette contravention de 45 $ n'est pas une anecdote personnelle : c'est un symptôme. Le symptôme d'un système où la police ne protège pas les gens - elle protège l'ordre, et l'ordre, c'est la propriété.

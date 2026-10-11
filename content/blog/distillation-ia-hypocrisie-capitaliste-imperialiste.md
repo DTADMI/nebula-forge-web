@@ -21,6 +21,8 @@ slug: distillation-ia-hypocrisie-capitaliste-imperialiste
 
 La scène est devenue un rituel. Un labo occidental accuse un concurrent chinois d'avoir « volé » ses modèles. Le mot employé n'est pas « espionnage » ni « piratage » : c'est **distillation**. Et derrière le mot, il y a une technique parfaitement banale, un vide juridique, et surtout une question de pouvoir : **qui possède l'infrastructure de l'apprentissage ?**
 
+Vous avez peut-être vu passer l'accusation dans vos fils d'actualité. Voici ce qu'elle cache.
+
 Cette note explique la distillation, l'accusation, et l'hypocrisie qu'elle révèle. Elle s'appuie sur des faits datés et distingue ce qui est **confirmé** de ce qui est **allégué**. Et une chose doit être dite d'emblée : **toutes** les IA génératives sont entraînées sur des données prises - souvent **volées** - à l'ensemble des utilisateurs, artistes et participants du web, et sur le travail **mal ou non rémunéré** de personnes du Sud, **avant même** d'être distillées. Le « vol » n'est donc pas l'exception : c'est le point de départ.
 
 **Ce n'est pas une charge contre l'IA.** L'IA n'est ni bonne ni mauvaise : c'est un **outil**, comme l'imprimerie, l'électricité ou le moteur. Ce que cette note dénonce, c'est l'**hypocrisie** - un rapport de pouvoir et de propriété -, pas la technique. La question n'est donc pas « pour ou contre l'IA », mais **qui la développe, dans quelle direction, et selon quelles pratiques**. Or ce choix est **humain**, et la responsabilité nous revient : imaginer, concevoir et mettre en œuvre des pratiques éthiques **de la création à l'usage**.

@@ -20,7 +20,7 @@ status: published
 slug: mythe-monde-va-mieux-progres-pinker-omelas
 ---
 
-You've heard it. That sentence someone drops at a family dinner, in a debate among friends, or worse, from the mouth of someone who calls themselves left-wing: "Objectively, the world is getting better. We live longer, we're less poor, we produce more with less."
+You have heard it. That sentence someone drops at a family dinner, in a debate among friends, or worse, from the mouth of someone who calls themselves left-wing: "Objectively, the world is getting better. We live longer, we're less poor, we produce more with less."
 
 This sentence has an author, more or less. Steven Pinker, a psychology professor at Harvard, published *Enlightenment Now* in 2018, a 576-page tome hammering a single thesis: thanks to reason, science, and humanism inherited from the Enlightenment, humanity has never been as prosperous, peaceful, healthy, and happy. The book is stuffed with graphs that go up and to the right. Bill Gates called it "my new favorite book of all time."
 

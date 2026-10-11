@@ -25,6 +25,8 @@ A few years ago, early in the morning, I was heading to the hospital in a neighb
 
 A police car followed me. It stopped me as I turned left, almost at my destination. A police officer got out, then her colleague. Questions. A check in their database. A $45 fine for jaywalking -- crossing the street outside the crosswalk.
 
+Have you ever crossed an empty street without harming anyone? If so, this note concerns you directly.
+
 I explained. The hospital. The lateness. The unfamiliar neighborhood. The construction. The check before crossing. Nothing made a difference. I understood, quickly enough, that my explanations were useless. Their goal was not to "serve and protect." It was to ticket.
 
 This piece starts from that experience. It goes beyond it. Because that $45 fine is not a personal anecdote: it is a symptom. The symptom of a system where the police do not protect people -- they protect order, and order is property.
