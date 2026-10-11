@@ -13,8 +13,8 @@
 | Statut | Nb | Lot |
 | --- | --- | --- |
 | à travailler | 0 | 1 |
-| partiel | 19 | 2 |
-| complet | 106 | 3 |
+| partiel | 14 | 2 |
+| complet | 111 | 3 |
 | exempt (sujet grave) | 13 | - |
 
 ## Notes
@@ -36,7 +36,6 @@
 | - | `violence-feminicides-excision-enfants-hommes-fatalite` | solennel | exempt (grave) | ✔ |
 | 2 | `adultisme-enfantisme-oppression-enfants-droits` | analytique | partiel | ✔ |
 | 2 | `avant-capitalisme-archeologie-du-possible-economie-morale` | narratif | partiel | ✔ |
-| 2 | `colonialisme-vert-mythe-eden-africain` | refutatif | partiel | ✔ |
 | 2 | `cynisme-intelligence-pose-dialogue` | refutatif | partiel | ✔ |
 | 2 | `elections-quebec-2026-climat-premieres-nations` | analytique | partiel | ✔ |
 | 2 | `langue-nationale-glottophobie-accents-quebec` | analytique | partiel | ✔ |
@@ -44,14 +43,10 @@
 | 2 | `mythe-leaders-figures-messianiques-mouvements-sociaux` | refutatif | partiel | ✔ |
 | 2 | `mythes-esthetiques-souffrance-art-beaute` | refutatif | partiel | ✔ |
 | 2 | `nationalite-citoyennete-naturalisation-frontieres` | analytique | partiel | ✔ |
-| 2 | `programme-montreal-politique-socialisme-municipal` | analytique | partiel | ✔ |
 | 2 | `programme-recommande-montreal-quebec-canada-interieur-exterieur` | analytique | partiel | ✔ |
 | 2 | `race-non-existence-biologique-construction-sociale` | analytique | partiel | ✔ |
-| 2 | `racisme-faible-attente-exploitation-invisibilite-victimes` | analytique | partiel | ✔ |
 | 2 | `rehabiliter-ne-pas-savoir` | analytique | partiel | ✔ |
 | 2 | `resignation-systeme-catastrophe-naturelle-inevitable` | analytique | partiel | ✔ |
-| 2 | `rituels-apaisement-desamorcage-social-middle-management-greves` | analytique | partiel | ✔ |
-| 2 | `simulateur-v4-redistribution-quebec-canada` | analytique | partiel | ✔ |
 | 2 | `welcome-to-nebula-forge` | analytique | partiel | ✔ |
 | 3 | `aimer-les-mechants-cynisme-redemption` | refutatif | complet | ✔ |
 | 3 | `alienation-travail-sens-marx` | chaleureux | complet | ✔ |
@@ -77,6 +72,7 @@
 | 3 | `citoyennete-vs-nationalite-residence` | analytique | complet | ✔ |
 | 3 | `classe-ouvriere-precariat-analyse` | analytique | complet | ✔ |
 | 3 | `climat-ecosocialisme-transition` | analytique | complet | ✔ |
+| 3 | `colonialisme-vert-mythe-eden-africain` | refutatif | complet | ✔ |
 | 3 | `community-land-trust-fiducie-fonciere-communautaire-logement` | chaleureux | complet | ✔ |
 | 3 | `cout-non-gestion-problemes-sociaux` | analytique | complet | ✔ |
 | 3 | `couts-charges-taxes-investissements-vocabulaire-neoliberalisme` | analytique | complet | ✔ |
@@ -142,14 +138,18 @@
 | 3 | `pouvoirs-prives-ville-entreprise-cheque-repas` | analytique | complet | ✔ |
 | 3 | `pq-au-pouvoir-consequences-probables-quebec` | analytique | complet | ✔ |
 | 3 | `prescription-acquisitive-usucapion-adverse-possession-lois` | analytique | complet | ✔ |
+| 3 | `programme-montreal-politique-socialisme-municipal` | analytique | complet | ✔ |
 | 3 | `programmes-gauche-comparaison-ce-quon-peut-reprendre` | analytique | complet | ✔ |
+| 3 | `racisme-faible-attente-exploitation-invisibilite-victimes` | analytique | complet | ✔ |
 | 3 | `recit-euro-centre-alexandre-vaincus-histoire` | analytique | complet | ✔ |
 | 3 | `repartition-taches-monopoles-professionnels-sante` | analytique | complet | ✔ |
+| 3 | `rituels-apaisement-desamorcage-social-middle-management-greves` | analytique | complet | ✔ |
 | 3 | `salaire-a-la-qualification-friot` | analytique | complet | ✔ |
 | 3 | `salaire-a-vie-securite-sociale` | analytique | complet | ✔ |
 | 3 | `semiologie-hud-attention-economie` | satirique | complet | ✔ |
 | 3 | `si-tu-nes-pas-content-va-ailleurs` | analytique | complet | ✔ |
 | 3 | `simulateur-redistribution-quebec-canada-2026` | analytique | complet | ✔ |
+| 3 | `simulateur-v4-redistribution-quebec-canada` | analytique | complet | ✔ |
 | 3 | `stop-killing-games-jeux-video-preservation-lois` | analytique | complet | ✔ |
 | 3 | `syndicalisme-histoire-mythes-strategies-gauche` | refutatif | complet | ✔ |
 | 3 | `tarte-allegorie-accaparement-redistribution` | analytique | complet | ✔ |
