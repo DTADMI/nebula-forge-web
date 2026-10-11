@@ -1,6 +1,6 @@
 # Articles demandés et comparatifs politiques (RAF blog)
 
-**Propriétaire** : Nebula Forge Web · **Dernière mise à jour** : 2026-10-10
+**Propriétaire** : Nebula Forge Web · **Dernière mise à jour** : 2026-10-11
 
 ## Statut des comparatifs par niveau électoral
 
@@ -12,7 +12,7 @@ tout ce qui est demandé.
 | Fédéral 2025 | `elections-federales-2025-programmes-partis-impacts` | **enrichi** le 2026-10-06 : échiquier référencé, proximités, résultats/représentation (sièges, % voix, participation), électorat (âge, région, diplôme/immigration, transferts de voix, avec limites), profils des chefs |
 | Provincial 2026 | `elections-provinciales-2026-programmes-partis-impacts` | **enrichi** le 2026-10-06 : échiquier référencé, proximités, électorat (Nanos, avec limites), profils des dirigeant·e·s, représentation réelle, bilan CAQ, « la gauche profite à tous » |
 | Municipal Montréal 2025 | `elections-municipales-montreal-2025-programmes` + `-scrutin` | **enrichi** le 2026-10-06 : échiquier municipal, proximités, résultat réel (mairie + conseil), électorat (participation, clivage est/ouest, avec limites), profils |
-| Municipal Montréal 2021 | `elections-municipales-montreal-2021-programmes` | **enrichi** le 2026-10-06 : échiquier, résultat (Plante 52 %, Projet 37/65), participation, électorat (avec limites), profils |
+| Municipal Montréal 2021 | `elections-municipales-montreal-2021-programmes` | **enrichi** le 2026-10-06 puis le 2026-10-11 : échiquier, résultat (Plante 52 %, Projet 37/65), participation, électorat (avec limites), **proximités entre partis**, **représentativité** (Holness 7,23 % sans siège), profils |
 | Québec 2026 climat/Premières Nations | `elections-quebec-2026-climat-premieres-nations` | Thématique, pas comparatif complet |
 
 ### Enrichissement à faire (par niveau)
@@ -52,7 +52,7 @@ Note : le comparatif QS/PQ ne s'applique **qu'à la note sur la victoire du PQ**
 ## Méthode et limites
 
 - **Où trouver les données** (électorats croisés par revenu/classe/genre, votes et amendements) : `docs/technical/political-data-sources.md`.
-- Un bloc **« Dépouillement : votes et amendements »** a été ajouté aux quatre comparatifs par niveau (source officielle + exemples vérifiés : loi 21 73-35, loi 96 78-29, loi 15, C-64, règlement 20-20-20). Le tableau exhaustif vote par vote reste un **chantier**.
+- Un bloc **« Dépouillement : votes et amendements »** a été ajouté aux quatre comparatifs par niveau (source officielle + exemples vérifiés : loi 21 73-35, loi 96 78-29, loi 15, C-64, règlement 20-20-20). Le tableau exhaustif vote par vote reste un **chantier**, et il est **bloque sur une tache navigateur**. Tentative automatisee du 2026-10-11 : le collecteur Playwright se lance (`collect-quebec-votes.mjs`) mais le registre de l'Assemblee nationale renvoie des **documents** (journaux des debats, feuilletons, depots), pas les scrutins ; le modele d'URL `/registre-des-votes/{id}/index.html` renvoie 404. Il faut identifier le bon filtre ou l'identifiant reel en mode **headed** (voir `docs/technical/blog-raf-browser-tasks.md`). Les votes **federaux** sont, eux, complets et branches.
 - Sources externes vérifiées (`price-and-market-claims`, NF-RIGOR-002).
 - Les pourcentages d'électorats et les profils de membres ne sont publiés que si
   une source fiable les fournit ; sinon, on l'écrit explicitement.
