@@ -25,6 +25,8 @@ In a budget, social action appears as an expense. Inaction appears nowhere: it i
 
 That is an accounting error, and a political one. **Inaction has an invoice**, and it is almost always higher than action. It is simply paid from other lines, at other times, by other actors. It does not disappear: it hides.
 
+You may know the film *Don't Look Up*: a comet is heading for Earth, the evidence is there, and everyone carries on with their business. The non-management of social problems is the same story, in slow motion: we know the figures, we know what homelessness costs, and we wait for the invoice to arrive - sent to someone else.
+
 This note gathers the figures of doing nothing, line by line.
 
 ## 1. Homelessness: $100,000 on the street, $22,000 housed

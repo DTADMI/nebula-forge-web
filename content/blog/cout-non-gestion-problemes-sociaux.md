@@ -26,6 +26,8 @@ Dans un budget, l'action sociale apparaît comme une dépense. L'inaction, elle,
 
 C'est une erreur comptable, et une erreur politique. **L'inaction a une facture**, et elle est presque toujours plus élevée que l'action. Simplement, elle est payée par d'autres postes, à d'autres moments, par d'autres acteurs. Elle ne disparaît pas : elle se cache.
 
+Vous connaissez peut-être le film *Don't Look Up* : une comète fonce sur la Terre, les preuves sont là, et tout le monde continue de vaquer à ses affaires. La non-gestion des problèmes sociaux, c'est la même histoire, en plus lent : on connaît les chiffres, on sait ce que coûte l'itinérance, et on attend que la facture arrive - envoyée à quelqu'un d'autre.
+
 Cette note rassemble les chiffres du ne-pas-faire, poste par poste.
 
 ## 1. L'itinérance : 100 000 $ dans la rue, 22 000 $ logé

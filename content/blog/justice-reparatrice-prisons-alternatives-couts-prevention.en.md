@@ -23,6 +23,8 @@ Three in the morning, in Eugene, Oregon. 911 rings: a person in crisis, in the s
 
 That is the heart of the problem. For decades, the default response to almost everything - mental health crisis, homelessness, addiction, conflict - has been **incarceration**. Yet prison is, everywhere, the most expensive and least effective institution of the state. Not because it is "soft": because it **costs a lot and repairs nothing**. Other responses exist, they are documented, and they cost less.
 
+You probably know literature's most famous ex-convict: **Jean Valjean**, in *Les Misérables*. He steals a loaf of bread, is punished without measure, and the whole novel is a demonstration of what a merciless system costs. *Les Misérables* is not a fiction of the past: it is the portrait of a machine that, even today, costs more than the harm it claims to repair.
+
 ## What prison really costs
 
 Canada spends, on **operating expenditures for adult correctional services** alone (provinces and territories), more than **$3.5 billion** in 2023-2024, according to Statistics Canada - to which federal, judicial and police costs are added. The order of magnitude is clear: locking up very large numbers of people mobilizes sums comparable to entire social program budgets.

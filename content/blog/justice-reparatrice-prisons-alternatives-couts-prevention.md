@@ -23,6 +23,8 @@ Trois heures du matin, à Eugene, en Oregon. Le 911 sonne : une personne en cris
 
 Voilà le cœur du problème. Pendant des décennies, la réponse par défaut à presque tout - la crise de santé mentale, l'itinérance, la toxicomanie, le conflit - a été l'**enfermement**. Or la prison est, partout, l'institution la plus chère et la moins efficace de l'État. Non pas parce qu'elle serait « douce » : parce qu'elle **coûte cher et ne répare rien**. D'autres réponses existent, elles sont documentées, et elles coûtent moins.
 
+Vous connaissez sans doute le plus célèbre ex-détenu de la littérature : **Jean Valjean**, dans *Les Misérables*. Il vole un pain, on le punit sans mesure, et tout le roman est la démonstration de ce que coûte un système sans miséricorde. *Les Misérables* n'est pas une fiction du passé : c'est le portrait d'une machine qui, aujourd'hui encore, coûte plus cher que le tort qu'elle prétend réparer.
+
 ## Ce que la prison coûte vraiment
 
 Le Canada dépense, rien qu'en **dépenses de fonctionnement des services correctionnels pour adultes** (provinces et territoires), plus de **3,5 milliards de dollars** en 2023-2024, selon Statistique Canada - à quoi s'ajoutent les coûts fédéraux, judiciaires et policiers. L'ordre de grandeur est clair : enfermer un très grand nombre de personnes mobilise des sommes comparables à des budgets entiers de programmes sociaux.
