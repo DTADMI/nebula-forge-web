@@ -13,8 +13,8 @@
 | Statut | Nb | Lot |
 | --- | --- | --- |
 | à travailler | 0 | 1 |
-| partiel | 34 | 2 |
-| complet | 90 | 3 |
+| partiel | 29 | 2 |
+| complet | 95 | 3 |
 | exempt (sujet grave) | 13 | - |
 
 ## Notes
@@ -35,15 +35,11 @@
 | - | `sante-mentale-sens-capitalisme` | solennel | exempt (grave) | ✔ |
 | - | `violence-feminicides-excision-enfants-hommes-fatalite` | solennel | exempt (grave) | ✔ |
 | 2 | `adultisme-enfantisme-oppression-enfants-droits` | analytique | partiel | ✔ |
-| 2 | `ancetres-divinites-cranes-agence-heros-neutralite-morale` | analytique | partiel | ✔ |
 | 2 | `avant-capitalisme-archeologie-du-possible-economie-morale` | narratif | partiel | ✔ |
-| 2 | `biais-fixation-statu-quo-couts-irrecuperables` | analytique | partiel | ✔ |
 | 2 | `colonialisme-vert-mythe-eden-africain` | refutatif | partiel | ✔ |
 | 2 | `cynisme-intelligence-pose-dialogue` | refutatif | partiel | ✔ |
 | 2 | `depossession-maternite-exploitation-juvenile-care` | analytique | partiel | ✔ |
-| 2 | `ecole-gratuite-bourses-programmes-besoins-societe` | chaleureux | partiel | ✔ |
 | 2 | `elections-quebec-2026-climat-premieres-nations` | analytique | partiel | ✔ |
-| 2 | `fabrication-consentement-propagande-medias` | analytique | partiel | ✔ |
 | 2 | `fascisme-extreme-droite-histoire-resistance` | analytique | partiel | ✔ |
 | 2 | `histoire-humaine-migrations-mythe-immobilite` | refutatif | partiel | ✔ |
 | 2 | `kinks-consentement-justice-sexualites-libres` | analytique | partiel | ✔ |
@@ -54,7 +50,6 @@
 | 2 | `nationalite-citoyennete-naturalisation-frontieres` | analytique | partiel | ✔ |
 | 2 | `nudite-desacralisee-corps-menace-allaitement-plage` | analytique | partiel | ✔ |
 | 2 | `planification-democratique-decentralisee-participative` | analytique | partiel | ✔ |
-| 2 | `pourquoi-voter-contre-ses-interets` | analytique | partiel | ✔ |
 | 2 | `pq-au-pouvoir-consequences-probables-quebec` | analytique | partiel | ✔ |
 | 2 | `prescription-acquisitive-usucapion-adverse-possession-lois` | analytique | partiel | ✔ |
 | 2 | `programme-montreal-politique-socialisme-municipal` | analytique | partiel | ✔ |
@@ -72,6 +67,7 @@
 | 3 | `alienation-travail-sens-marx` | chaleureux | complet | ✔ |
 | 3 | `amitie-relation-democratique-neoliberalisme` | chaleureux | complet | ✔ |
 | 3 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | chaleureux | complet | ✔ |
+| 3 | `ancetres-divinites-cranes-agence-heros-neutralite-morale` | analytique | complet | ✔ |
 | 3 | `annihilation-nuance-capitalisme-pensee-binaire` | refutatif | complet | ✔ |
 | 3 | `appartenance-chez-soi-abstention-toilettes-publiques` | analytique | complet | ✔ |
 | 3 | `armee-de-reserve-capital-chomage-precarite` | analytique | complet | ✔ |
@@ -80,6 +76,7 @@
 | 3 | `autonomie-alimentaire-souverainete-agriculture` | analytique | complet | ✔ |
 | 3 | `banque-publique-logement-social-financement` | chaleureux | complet | ✔ |
 | 3 | `bataille-non-votants-gauche-campagne-terrain` | narratif | complet | ✔ |
+| 3 | `biais-fixation-statu-quo-couts-irrecuperables` | analytique | complet | ✔ |
 | 3 | `bibliotheque-modele-economique-communs-acces-partage` | analytique | complet | ✔ |
 | 3 | `bouddha-camarade-courants-bouddhiques-mouvements-communistes` | analytique | complet | ✔ |
 | 3 | `business-bien-etre-developpement-personnel-gourous` | satirique | complet | ✔ |
@@ -102,6 +99,7 @@
 | 3 | `dollar-exposition-neologisme-terme-familier` | analytique | complet | ✔ |
 | 3 | `droit-de-vote-suffrage-immigration-vote-naissance` | narratif | complet | ✔ |
 | 3 | `eco-regions-bassins-versants-divisions-territoriales` | analytique | complet | ✔ |
+| 3 | `ecole-gratuite-bourses-programmes-besoins-societe` | chaleureux | complet | ✔ |
 | 3 | `ecole-machine-neoliberalisme-formatage-enfance` | chaleureux | complet | ✔ |
 | 3 | `economie-jeu-somme-nulle-capitalisme` | refutatif | complet | ✔ |
 | 3 | `elections-federales-2025-programmes-partis-impacts` | analytique | complet | ✔ |
@@ -112,6 +110,7 @@
 | 3 | `enclosure-communs-vol-revente-legislation-neoliberalisme` | analytique | complet | ✔ |
 | 3 | `enfer-restauration-exploitation-capitalisme-travailleurs` | chaleureux | complet | ✔ |
 | 3 | `entraide-defaillance-systemique-benevoles-etat` | analytique | complet | ✔ |
+| 3 | `fabrication-consentement-propagande-medias` | analytique | complet | ✔ |
 | 3 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | analytique | complet | ✔ |
 | 3 | `fausses-solutions-verdissage-capitalisme-vert` | refutatif | complet | ✔ |
 | 3 | `fin-rente-locative-acces-propriete` | analytique | complet | ✔ |
@@ -142,6 +141,7 @@
 | 3 | `pib-absurdite-indicateur-croissance-bien-etre` | analytique | complet | ✔ |
 | 3 | `piliers-irrationalite-humaine-magie-dualisme-simplification` | analytique | complet | ✔ |
 | 3 | `police-jaywalking-controle-capital` | analytique | complet | ✔ |
+| 3 | `pourquoi-voter-contre-ses-interets` | analytique | complet | ✔ |
 | 3 | `pouvoirs-prives-ville-entreprise-cheque-repas` | analytique | complet | ✔ |
 | 3 | `programmes-gauche-comparaison-ce-quon-peut-reprendre` | analytique | complet | ✔ |
 | 3 | `recit-euro-centre-alexandre-vaincus-histoire` | analytique | complet | ✔ |
