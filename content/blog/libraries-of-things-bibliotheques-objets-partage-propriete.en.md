@@ -23,6 +23,8 @@ Open the nearest closet. You will probably find an object you bought, used two o
 
 Your neighbour has exactly the same object in the same condition. The market rejoices: two sales beat one, and two objects sleep. All the growth measured by gross domestic product counts that unused-and-used-up as wealth.
 
+The absurdity: an object borrowed a few minutes a year sleeps in a closet the rest of the time.
+
 The **library of things** (LoT) proposes another rule: borrow what you do not use enough to own. One hammer, shared by a hundred households, delivers the same service as one hammer per household, using a hundred times less material and money.
 
 ## 1. The principle: a library, not just for books

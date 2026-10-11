@@ -15,6 +15,8 @@ Picture the scene. A business meeting in Montreal. Someone walks in with an acce
 
 One in two French people considers they "speak with an accent". More than a quarter say they are regularly mocked or discriminated against because of it. The word for this was coined in 2016 by sociolinguist Philippe Blanchet: **glottophobia**, discrimination based on the way one speaks. It entered the dictionary in 2023. But behind the word lies a larger history: the **political manufacture of languages**, their hierarchy, and the war that accents wage on one another. This note tells it, down to the nuanced case of Quebec.
 
+The irony is that the most mocked accents are often those of colonized languages - as if domination continued into pronunciation.
+
 ## No language is "pure"
 
 First fact, massive and ignored: **no language is pure.** Every language borrows, mixes, changes. French itself is a patchwork of Latin, Gaulish, Frankish, Arabic, English, and dozens of borrowings. The "purity" of a language is a myth - in the precise sense: a political fiction invented to rank people.

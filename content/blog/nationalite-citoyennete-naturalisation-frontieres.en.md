@@ -2,6 +2,8 @@ A passport. A booklet of a few grams, a few pages, a stamp. Depending on the cou
 
 Where you were born decides everything: where you can live, work, be cared for, vote, legally exist. This invisible line is called **nationality**. We are told it is a natural obviousness - "I am French", "I am Canadian", as one would say "I am tall" or "I have brown eyes". False: nationality is a **legal fiction**, invented, imposed, and one that **sorts** humans. This note completes [our note on borders](/blog/immigration-frontieres-xenophobie).
 
+The absurdity is that an accident of birth decides everything, and twenty years of living there decides almost nothing.
+
 ## Nationality: a recent and violent invention
 
 Nationality - legal belonging to a State - is in no way natural. It is an **invention of the modern State**, born with bureaucracy, passports, and borders. Before it, one belonged to a **community**, a city, a clan, a religion - **multiple and shifting** belongings, not an identity card.

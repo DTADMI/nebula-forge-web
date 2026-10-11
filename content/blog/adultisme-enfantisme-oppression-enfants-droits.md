@@ -23,6 +23,8 @@ Fermez les yeux une seconde. Pensez à la dernière fois où quelqu'un a décid�
 
 Nous avons des mots pour nommer le racisme, le sexisme, l'homophobie. Mais l'oppression du groupe humain le plus nombreux - et le seul dont nous avons **toutes et tous** fait partie - n'a presque pas de nom dans le langage courant. La psychanalyste Elisabeth Young-Bruehl l'a baptisée, en 2011, du nom de **« childism »** (l'« enfantisme ») : un préjugé contre les enfants, comparable au racisme, au sexisme et à l'homophobie. Et le pouvoir que les adultes exercent sur les enfants a, lui aussi, un nom : l'**adultisme**.
 
+L'absurde est là : nous demandons aux enfants de comprendre les adultes, et rarement aux adultes de comprendre les enfants.
+
 Cette note traite de cette oppression qu'on ne nomme jamais. Elle prolonge nos notes sur [la parentalité](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin), [l'école-machine](/blog/ecole-machine-neoliberalisme-formatage-enfance), [les violences](/blog/violence-feminicides-excision-enfants-hommes-fatalite) et [le droit de vote](/blog/droit-de-vote-suffrage-immigration-vote-naissance).
 
 ## L'adultisme : un pouvoir sans nom

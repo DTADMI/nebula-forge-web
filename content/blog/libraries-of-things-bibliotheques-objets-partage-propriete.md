@@ -24,6 +24,8 @@ Ouvrez le placard le plus proche. Vous y trouverez probablement un objet que vou
 
 Votre voisin·e a exactement le même objet dans le même état. Le marché s'en réjouit : deux ventes mieux qu'une, et deux objets qui dorment. Toute la croissance mesurée par le produit intérieur brut compte cet invendu-utilisé comme une richesse.
 
+L'absurde, c'est qu'un objet loué quelques minutes par an dort dans un placard tout le reste du temps.
+
 La **bibliothèque d'objets** (*library of things*, ou LoT) propose une autre règle : on emprunte ce qu'on n'utilise pas assez pour le posséder. Un seul marteau, partagé par cent foyers, rend le même service qu'un marteau par foyer, en consommant cent fois moins de matière et d'argent.
 
 ## 1. Le principe : la bibliothèque, pas seulement pour les livres

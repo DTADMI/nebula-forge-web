@@ -15,6 +15,8 @@ slug: welcome-to-nebula-forge
 
 Chaque produit que nous bâtissons commence par la même question : à quoi ressemblerait le monde si les logiciels étaient conçus pour la joie, la découverte et la communauté - et non pour l'addiction, le FOMO et l'extraction ?
 
+Comme dans *The Matrix*, la curiosité est la pilule rouge : elle ne promet pas le confort, elle montre le monde tel qu'il est. Notre pari, c'est qu'on peut bâtir des outils qui font cela - sans piéger personne.
+
 Vous êtes arrivé ici par curiosité, pas par obligation. Tant mieux : ici, on ne vous demandera pas de compte pour lire la suite - ce serait mal commencer.
 
 C'est cette question qui est à l'origine de **Nebula Forge Digital Studio**. Nous bâtissons une gamme de produits numériques dans les jeux, les plateformes sociales, la finance et les outils créatifs.

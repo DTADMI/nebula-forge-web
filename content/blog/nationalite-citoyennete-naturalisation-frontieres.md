@@ -23,6 +23,8 @@ Un passeport. Un livret de quelques grammes, quelques pages, un tampon. Selon le
 
 Où tu es né·e décide de tout : où tu peux vivre, travailler, te soigner, voter, exister légalement. Cette ligne invisible s'appelle la **nationalité**. On nous la présente comme une évidence naturelle - « je suis Français », « je suis Canadienne », comme on dirait « je suis grand » ou « j'ai les yeux bruns ». C'est faux : la nationalité est une **fiction juridique**, inventée, imposée, et qui **trie** les humains. Cette note complète [notre note sur les frontières](/blog/immigration-frontieres-xenophobie).
 
+L'absurde est qu'un accident de naissance décide de tout, et vingt ans de vie sur place, de presque rien.
+
 ## La nationalité : une invention récente et violente
 
 La nationalité - l'appartenance légale à un État - n'a rien de naturel. Elle est une **invention de l'État moderne**, née avec la bureaucratie, les passeports et les frontières. Avant elle, on appartenait à une **communauté**, une ville, un clan, une religion - des appartenances **multiples et mouvantes**, pas une carte d'identité.

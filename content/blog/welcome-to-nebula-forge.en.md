@@ -1,5 +1,7 @@
 Every product we build starts with the same question: what would the world look like if software were designed for joy, discovery, and community - not for addiction, FOMO, and extraction?
 
+As in *The Matrix*, curiosity is the red pill: it does not promise comfort, it shows the world as it is. Our bet is that we can build tools that do this - without trapping anyone.
+
 You came here out of curiosity, not obligation. Good: here, we won't ask you to create an account to read on - that would be a poor way to start.
 
 That question is why **Nebula Forge Digital Studio** exists. We are building a portfolio of digital products across gaming, social platforms, finance, and creative tools.

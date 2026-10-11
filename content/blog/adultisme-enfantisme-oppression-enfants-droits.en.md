@@ -2,6 +2,8 @@ Close your eyes for a second. Think of the last time someone decided your body, 
 
 We have words for racism, sexism, homophobia. But the oppression of the largest human group - and the only one **all of us** once belonged to - has almost no name in everyday language. Psychoanalyst Elisabeth Young-Bruehl named it in 2011: **"childism"** - a prejudice against children, comparable to racism, sexism, and homophobia. And the power adults hold over children has a name too: **adultism**.
 
+The absurdity is right there: we ask children to understand adults, and rarely adults to understand children.
+
 This note addresses this oppression we never name. It extends our notes on [parenthood](/blog/parentalite-enfance-neoliberalisme-marchandisation-soin), [the school-machine](/blog/ecole-machine-neoliberalisme-formatage-enfance), [violence](/blog/violence-feminicides-excision-enfants-hommes-fatalite), and [the right to vote](/blog/droit-de-vote-suffrage-immigration-vote-naissance).
 
 ## Adultism: a power without a name

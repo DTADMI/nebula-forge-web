@@ -15,6 +15,8 @@ Imaginez la scène. Une réunion d'entreprise, à Montréal. Une personne arrive
 
 Un Français sur deux estime « parler avec un accent ». Plus d'un quart dit en être régulièrement l'objet de moqueries ou de discriminations. Le mot qui décrit cela a été forgé en 2016 par le sociolinguiste Philippe Blanchet : **glottophobie**, la discrimination fondée sur la façon de parler. Il est entré dans le dictionnaire en 2023. Mais derrière le mot, il y a une histoire plus vaste : celle de la **fabrication politique des langues**, de leur hiérarchie, et de la guerre que se livrent les accents. Cette note la raconte, jusqu'au cas - nuancé - du Québec.
 
+L'ironie est que les accents les plus moqués sont souvent ceux des langues colonisées - comme si la domination se prolongeait dans la prononciation.
+
 ## Aucune langue n'est « pure »
 
 Premier fait, massif et ignoré : **aucune langue n'est pure.** Toutes les langues empruntent, se mélangent, évoluent. Le français lui-même est un patchwork de latin, de gaulois, de francique, d'arabe, d'anglais, de dizaines d'emprunts. La « pureté » d'une langue est un mythe - au sens précis : une fiction politique, inventée pour hiérarchiser.
