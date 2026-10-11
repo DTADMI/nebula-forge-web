@@ -12,9 +12,9 @@ tache, pas un detail.
 
 | Mesure | Valeur |
 | --- | --- |
-| URLs sortantes uniques | 112 |
-| Resolvent | 103 |
-| A verifier | 9 |
+| URLs sortantes uniques | 124 |
+| Resolvent | 114 |
+| A verifier | 10 |
 
 ## Liens a verifier
 
@@ -22,8 +22,9 @@ tache, pas un detail.
 | --- | --- | --- | --- |
 | blocked | 403 | https://normlex.ilo.org/dyn/nrmlx_en/f?p=NORMLEXPUB:12100:0::NO::P12100_ILO_CODE:C189 | `depossession-maternite-exploitation-juvenile-care` |
 | blocked | 406 | https://www.huffpost.com/archive/ca/entry/go-back-to-your-country-canada_ca_5dc2e808e4b0b0861f91edfa | `si-tu-nes-pas-content-va-ailleurs` |
-| blocked | 403 | https://www.ilo.org/dyn/normlex/en/f?p=NORMLEXPUB:12100:0::NO::P12100_ILO_CODE:C029 | `esclavage-moderne-traite-surexploitation-21e-siecle` |
+| blocked | 403 | https://www.ilo.org/dyn/normlex/en/f?p=NORMLEXPUB:12100:0::NO::P12100_ILO_CODE:C029 | `esclavage-moderne-traite-surexploitation-21e-siecle`, `piege-statut-migrant-permis-fermes-titres-sejour` |
 | blocked | 403 | https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000034290626/ | `esclavage-moderne-traite-surexploitation-21e-siecle` |
+| blocked | 403 | https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049040245 | `piege-statut-migrant-permis-fermes-titres-sejour` |
 | blocked | 403 | https://www.liberation.fr/idees-et-debats/alizee-delpierre-sociologue-dans-lesclavage-moderne-on-na-pas-de-victimes-au-sens-ou-on-ne-les-voit-pas-20260908_OBFB6ROY55BH5LYVSOVYBHHZSQ/ | `depossession-maternite-exploitation-juvenile-care` |
 | blocked | 403 | https://www.ohchr.org/en/instruments-mechanisms/instruments/protocol-prevent-suppress-and-punish-trafficking-persons | `esclavage-moderne-traite-surexploitation-21e-siecle` |
 | blocked | 403 | https://www.ohchr.org/fr/press-releases/2026/10/lived-realities-racialised-groups-are-true-test-canadas-anti-racism-efforts | `esclavage-moderne-traite-surexploitation-21e-siecle` |
