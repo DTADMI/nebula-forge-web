@@ -109,10 +109,10 @@ legislateur, solutions).
 | 1 | Panorama : traite, travail force et surexploitation au 21e siecle (France, Canada, Etats-Unis) | `esclavage-moderne-traite-surexploitation-21e-siecle` | ✅ ecrit (FR+EN), integre l'entretien Alizee Delpierre (ELUCID, 2026) et son livre *Comme des esclaves* |
 | 2 | Le piege du statut : titres de sejour, permis fermes, fausses promesses, resignation et manque d'espoir | `piege-statut-migrant-permis-fermes-titres-sejour` | ✅ ecrit (FR+EN), permis fermes Canada, OQTF France, H-2A Etats-Unis, kafala, « production legale de l'illegalite » (De Genova) |
 | 3 | Depossession de la maternite et exploitation juvenile intrafamiliale | `depossession-maternite-exploitation-juvenile-care` | ✅ ecrit (FR+EN), chaînes globales du care (Hochschild/Parreñas), OIT C189, cas Canada |
-| 4 | Racisme banal et racisme de faible attente dans l'exploitation | (a ecrire) | ⬜ backlog |
+| 4 | Racisme banal et racisme de faible attente dans l'exploitation | `racisme-faible-attente-exploitation-invisibilite-victimes` | ✅ ecrit (FR+EN), racisme ordinaire (Essed), capitalisme racial (Robinson), victime idéale (Christie), couverture médiatique (Sommers/Ifill) |
 | 5 | L'incompetence du legislateur et les solutions qui marchent (permis ouverts, cloison, diligence, responsabilite dirigee par les travailleurs) | (a ecrire) | ⬜ backlog |
 
-Note : la note 1 couvre deja chacun de ces angles en sections ; les notes 4 et 5
-restent des approfondissements possibles, pas des doublons necessaires. La note 3
-(depossession de la maternite) et la note 2 (piege du statut) sont ecrites parce
-qu'elles ouvrent des angles absents du reste du corpus.
+Note : la note 1 couvre deja chacun de ces angles en sections ; la note 5
+(incompetence du legislateur et solutions) reste un approfondissement possible.
+Les notes 2, 3 et 4 sont ecrites parce qu'elles ouvrent des angles absents du
+reste du corpus.

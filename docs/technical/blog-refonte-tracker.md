@@ -13,7 +13,7 @@
 | Statut | Nb | Lot |
 | --- | --- | --- |
 | à travailler | 12 | 1 |
-| partiel | 43 | 2 |
+| partiel | 44 | 2 |
 | complet | 68 | 3 |
 | exempt (sujet grave) | 12 | - |
 
@@ -80,6 +80,7 @@
 | 2 | `programme-montreal-politique-socialisme-municipal` | analytique | partiel | ✔ |
 | 2 | `programme-recommande-montreal-quebec-canada-interieur-exterieur` | analytique | partiel | ✔ |
 | 2 | `race-non-existence-biologique-construction-sociale` | analytique | partiel | ✔ |
+| 2 | `racisme-faible-attente-exploitation-invisibilite-victimes` | analytique | partiel | ✔ |
 | 2 | `rehabiliter-ne-pas-savoir` | analytique | partiel | ✔ |
 | 2 | `resignation-systeme-catastrophe-naturelle-inevitable` | analytique | partiel | ✔ |
 | 2 | `rituels-apaisement-desamorcage-social-middle-management-greves` | analytique | partiel | ✔ |
