@@ -13,8 +13,8 @@
 | Statut | Nb | Lot |
 | --- | --- | --- |
 | à travailler | 0 | 1 |
-| partiel | 9 | 2 |
-| complet | 116 | 3 |
+| partiel | 4 | 2 |
+| complet | 121 | 3 |
 | exempt (sujet grave) | 13 | - |
 
 ## Notes
@@ -34,15 +34,11 @@
 | - | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | solennel | exempt (grave) | ✔ |
 | - | `sante-mentale-sens-capitalisme` | solennel | exempt (grave) | ✔ |
 | - | `violence-feminicides-excision-enfants-hommes-fatalite` | solennel | exempt (grave) | ✔ |
-| 2 | `adultisme-enfantisme-oppression-enfants-droits` | analytique | partiel | ✔ |
 | 2 | `avant-capitalisme-archeologie-du-possible-economie-morale` | narratif | partiel | ✔ |
-| 2 | `langue-nationale-glottophobie-accents-quebec` | analytique | partiel | ✔ |
-| 2 | `libraries-of-things-bibliotheques-objets-partage-propriete` | analytique | partiel | ✔ |
-| 2 | `nationalite-citoyennete-naturalisation-frontieres` | analytique | partiel | ✔ |
 | 2 | `programme-recommande-montreal-quebec-canada-interieur-exterieur` | analytique | partiel | ✔ |
 | 2 | `rehabiliter-ne-pas-savoir` | analytique | partiel | ✔ |
 | 2 | `resignation-systeme-catastrophe-naturelle-inevitable` | analytique | partiel | ✔ |
-| 2 | `welcome-to-nebula-forge` | analytique | partiel | ✔ |
+| 3 | `adultisme-enfantisme-oppression-enfants-droits` | analytique | complet | ✔ |
 | 3 | `aimer-les-mechants-cynisme-redemption` | refutatif | complet | ✔ |
 | 3 | `alienation-travail-sens-marx` | chaleureux | complet | ✔ |
 | 3 | `amitie-relation-democratique-neoliberalisme` | chaleureux | complet | ✔ |
@@ -108,6 +104,8 @@
 | 3 | `justice-reparatrice-prisons-alternatives-couts-prevention` | analytique | complet | ✔ |
 | 3 | `kinks-consentement-justice-sexualites-libres` | analytique | complet | ✔ |
 | 3 | `la-breche-paduteam-media-organisation-analyse-critique` | analytique | complet | ✔ |
+| 3 | `langue-nationale-glottophobie-accents-quebec` | analytique | complet | ✔ |
+| 3 | `libraries-of-things-bibliotheques-objets-partage-propriete` | analytique | complet | ✔ |
 | 3 | `logement-insalubre-passoires-thermiques-precarite` | chaleureux | complet | ✔ |
 | 3 | `minorite-bruyante-en-ligne-ia` | analytique | complet | ✔ |
 | 3 | `modes-scrutin-quebec-impact-elections-reforme` | analytique | complet | ✔ |
@@ -121,6 +119,7 @@
 | 3 | `mythes-esthetiques-souffrance-art-beaute` | refutatif | complet | ✔ |
 | 3 | `mythes-logement-abordable-montreal` | refutatif | complet | ✔ |
 | 3 | `nationalisation-sol-terre-publique` | analytique | complet | ✔ |
+| 3 | `nationalite-citoyennete-naturalisation-frontieres` | analytique | complet | ✔ |
 | 3 | `non-monogamie-ethique-polyamour-anarchie-relationnelle` | chaleureux | complet | ✔ |
 | 3 | `nudite-desacralisee-corps-menace-allaitement-plage` | analytique | complet | ✔ |
 | 3 | `paniques-morales-puritanisme-censure-sexualite` | analytique | complet | ✔ |
@@ -158,4 +157,5 @@
 | 3 | `tunnel-accumulation-force-exploitation-legale` | satirique | complet | ✔ |
 | 3 | `ville-champ-de-bataille-lefebvre-harvey` | analytique | complet | ✔ |
 | 3 | `ville-vivable-design-urbain-capitalisme` | analytique | complet | ✔ |
+| 3 | `welcome-to-nebula-forge` | analytique | complet | ✔ |
 | 3 | `zonage-pietonnisation-ville-marchable` | analytique | complet | ✔ |
