@@ -20,6 +20,8 @@ Un meeting. Des drapeaux, un chef qui parle d'« unité », et un ennemi désign
 
 Quand on pense « fascisme », on pense aux années 1930 : Mussolini, Hitler, les chemises noires, les camps. On se dit que c'était « une époque ». Mais le fascisme n'est pas une relique : c'est une **réponse**, toujours disponible, du capital face à une gauche qui monte. Et il revient - sous de nouveaux habits, avec les mêmes mécanismes.
 
+Vous avez peut-être vu, dans un rassemblement récent, les mêmes gestes, les mêmes mots, la même mise en scène. Rien n'est inventé : tout est réutilisé.
+
 Cette note répond à l'engagement de notre [position éditoriale](/blog/position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial), qui tient l'anti-fascisme pour une conséquence directe de notre analyse. Elle dit ce qu'est le fascisme, comment il monte, et comment on le combat.
 
 ## Ce qu'est le fascisme

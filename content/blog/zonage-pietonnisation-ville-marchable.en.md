@@ -17,6 +17,8 @@ slug: zonage-pietonnisation-ville-marchable
 
 Pontevedra, Galicia, 1999. The historic centre is suffocating under cars: the Herrería square is a parking lot, the alleys serve as shortcuts, and pedestrians have no room left. The city decides to start with the simplest thing: give a few streets back to people. Twenty years later, Pontevedra has become the world reference for the **walkable city**. Its mayor says it bluntly: "this is not a car-free city; it is a city where only the necessary cars are allowed." The hierarchy has been reversed: first pedestrians and wheelchair users, then bicycles, public transit, and finally the private car.
 
+You have already walked on a street where cars brush past you, or waited an hour to cross. This is not fate: Pontevedra shows the opposite.
+
 That reversal is possible. And yet most of our cities have done the opposite for a century: they **physically separate the rich from the poor**, push workers ever further out, and pave over zones where you cannot even walk. The city is not neutral: it is a **battlefield** (see [our note on Lefebvre and Harvey](/blog/ville-champ-de-bataille-lefebvre-harvey)). This note explains how to take it back.
 
 ## Zoning: a weapon of exclusion

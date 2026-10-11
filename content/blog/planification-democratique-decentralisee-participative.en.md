@@ -21,6 +21,8 @@ Santiago, Chile, 1972. In a hexagonal room, four swivel chairs face a wall of sc
 
 The project is called **Cybersyn**, imagined by British cybernetician Stafford Beer, and it was not meant to command the economy from above: it was meant to **inform** workers so they could decide close to the ground. In September 1973, Pinochet's coup destroys the project. The room is dismantled, the idea buried for decades.
 
+You have perhaps already used a tool that "recommends" what to buy or what to think. Cybersyn asked the same technical question, with the opposite goal: not to steer you, but to equip you.
+
 And yet Cybersyn says the essential thing. For a century we have been told the same false choice: either the **market** (chaotic, unequal, but "free") or the **plan** (Soviet, bureaucratic, authoritarian). That debate is a **prison**. A third way exists, as old as socialism: **democratic planning**. This note lays out its mechanisms, alongside [our note on direct democracy](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).
 
 ## The false debate: market versus plan

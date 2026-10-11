@@ -15,6 +15,8 @@ Une mère s'assoit sur un banc de parc, sort un sein et nourrit son bébé. En m
 
 Ce réflexe n'a rien de naturel. C'est le produit d'une opération culturelle longue, délibérée, et parfaitement réversible. Elle porte un nom : la désacralisation de la nudité.
 
+Vous avez déjà détourné le regard devant une mère qui allaite, ou vu quelqu'un le faire. Ce réflexe n'est pas une pudeur innée : c'est une leçon apprise.
+
 ## Ce que « désacraliser » veut dire
 
 Il faut d'abord distinguer trois registres du corps nu, que la modernité a écrasés en un seul.

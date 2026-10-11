@@ -13,6 +13,8 @@ slug: kinks-consentement-justice-sexualites-libres
 
 Une personne de trente ans avoue, à voix basse, un fantasme qu'elle porte depuis l'adolescence. Elle attend une réaction de dégoût. Elle reçoit une question : « Est-ce que tout le monde est consentant ? » Oui. « Est-ce que ça te fait du bien ? » Oui. « Alors de quoi as-tu honte ? »
 
+Vous avez peut-être, vous aussi, porté un désir que vous n'osez nommer - ou jugé quelqu'un pour le sien.
+
 Cette scène devrait être banale. Elle ne l'est pas, parce que nous vivons dans une culture qui confond trois choses très différentes : le **désir inhabituel**, le **trouble** et l'**abus**. Confondre ces trois catégories ne protège personne. Cela fait honte à des gens qui ne font de mal à personne, et cela laisse passer les abuseurs qui, eux, savent très bien se cacher derrière la respectabilité.
 
 ## De quoi on parle

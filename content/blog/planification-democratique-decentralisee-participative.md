@@ -21,6 +21,8 @@ Santiago du Chili, 1972. Dans une salle en forme d'hexagone, quatre fauteuils pi
 
 Ce projet s'appelle **Cybersyn**, il a été imaginé par le cybernéticien britannique Stafford Beer, et il ne visait pas à commander l'économie d'en haut : il visait à **informer** les travailleur·euse·s pour qu'iels décident au plus près du terrain. En septembre 1973, le coup d'État de Pinochet détruit le projet. La salle est démantelée, l'idée enterrée pour des décennies.
 
+Vous avez peut-être déjà utilisé un outil qui vous « recommande » quoi acheter ou quoi penser. Cybersyn posait la même question technique, avec un objectif inverse : non pas vous piloter, mais vous outiller.
+
 Cybersyn dit pourtant l'essentiel. On nous répète le même faux choix depuis un siècle : soit le **marché** (chaotique, inégalitaire, mais « libre »), soit le **plan** (soviétique, bureaucratique, autoritaire). Ce débat est une **prison**. Il existe une troisième voie, aussi vieille que le socialisme : la **planification démocratique**. Cette note en expose les mécanismes, en complément de [notre note sur la démocratie directe](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).
 
 ## Le faux débat : marché contre plan

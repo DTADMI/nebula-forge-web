@@ -17,6 +17,8 @@ slug: zonage-pietonnisation-ville-marchable
 
 Pontevedra, Galice, 1999. Le centre historique étouffe sous les voitures : la place de la Herrería est un stationnement, les ruelles servent de raccourci, et les piétons n'ont plus de place. La ville décide de commencer par le plus simple : rendre quelques rues aux gens. Vingt ans plus tard, Pontevedra est devenue la référence mondiale de la **ville marchable**. Son maire le dit sans détour : « ce n'est pas une ville sans voitures ; c'est une ville où l'on n'autorise que les voitures nécessaires ». La hiérarchie a été renversée : d'abord les piétons et les fauteuils roulants, puis les vélos, les transports publics, et enfin la voiture privée.
 
+Vous avez déjà marché sur une rue où les voitures vous frôlent, ou attendu une heure pour traverser. Ce n'est pas une fatalité : Pontevedra montre l'inverse.
+
 Ce renversement est possible. Et pourtant, la plupart de nos villes font l'inverse depuis un siècle : elles **séparent physiquement les riches des pauvres**, poussent les travailleureuses toujours plus loin, et bétonnent des zones où l'on ne peut même pas marcher. La ville n'est pas neutre : elle est un **champ de bataille** (voir [notre note sur Lefebvre et Harvey](/blog/ville-champ-de-bataille-lefebvre-harvey)). Cette note explique comment la reprendre.
 
 ## Le zonage : une arme d'exclusion

@@ -2,6 +2,8 @@ A mother sits on a park bench, takes out a breast and feeds her baby. Within two
 
 That reflex is nothing natural. It is the product of a long, deliberate, and perfectly reversible cultural operation. It has a name: the de-sacralisation of nudity.
 
+You have already looked away from a breastfeeding mother, or seen someone do so. That reflex is not innate modesty: it is a lesson learned.
+
 ## What "de-sacralise" means
 
 We must first distinguish three registers of the naked body, which modernity has crushed into one.

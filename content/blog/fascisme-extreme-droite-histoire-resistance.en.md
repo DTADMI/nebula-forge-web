@@ -2,6 +2,8 @@ A rally. Flags, a leader talking about "unity", and an enemy named in the room. 
 
 When we think of "fascism", we think of the 1930s: Mussolini, Hitler, the blackshirts, the camps. We tell ourselves it was "an era". But fascism is not a relic: it is a **response**, always available, of capital facing a rising left. And it is coming back - in new clothes, with the same mechanisms.
 
+You have perhaps seen, at a recent rally, the same gestures, the same words, the same staging. Nothing is invented: everything is reused.
+
 This note answers the commitment of our [editorial position](/blog/position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial), which holds anti-fascism as a direct consequence of our analysis. It says what fascism is, how it rises, and how we fight it.
 
 ## What fascism is

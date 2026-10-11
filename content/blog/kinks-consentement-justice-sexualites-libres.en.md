@@ -1,5 +1,7 @@
 A thirty-year-old admits, in a low voice, a fantasy she has carried since adolescence. She expects disgust. She gets a question: "Is everyone consenting?" Yes. "Does it make you feel good?" Yes. "Then what are you ashamed of?"
 
+You too may have carried a desire you dare not name - or judged someone for theirs.
+
 This scene should be banal. It is not, because we live in a culture that confuses three very different things: **unusual desire**, **disorder** and **abuse**. Confusing these three categories protects no one. It shames people who harm no one, and it lets abusers through, the ones who know perfectly well how to hide behind respectability.
 
 ## What we are talking about
