@@ -1,7 +1,7 @@
 # Audit de vivacite des liens sortants du blog
 
 > **Proprietaire** : Nebula Forge Web  
-> **Derniere mise a jour** : 2026-10-10  
+> **Derniere mise a jour** : 2026-10-11  
 > **Genere par** : `node scripts/audit-blog-outbound-links.mjs --write`
 
 Chaque lien sortant cite dans une note FR ou EN a ete ouvert une fois. Un
@@ -12,14 +12,18 @@ tache, pas un detail.
 
 | Mesure | Valeur |
 | --- | --- |
-| URLs sortantes uniques | 73 |
-| Resolvent | 71 |
-| A verifier | 2 |
+| URLs sortantes uniques | 102 |
+| Resolvent | 96 |
+| A verifier | 6 |
 
 ## Liens a verifier
 
 | Verdict | Statut | URL | Notes |
 | --- | --- | --- | --- |
 | blocked | 406 | https://www.huffpost.com/archive/ca/entry/go-back-to-your-country-canada_ca_5dc2e808e4b0b0861f91edfa | `si-tu-nes-pas-content-va-ailleurs` |
+| blocked | 403 | https://www.ilo.org/dyn/normlex/en/f?p=NORMLEXPUB:12100:0::NO::P12100_ILO_CODE:C029 | `esclavage-moderne-traite-surexploitation-21e-siecle` |
+| blocked | 403 | https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000034290626/ | `esclavage-moderne-traite-surexploitation-21e-siecle` |
+| blocked | 403 | https://www.ohchr.org/en/instruments-mechanisms/instruments/protocol-prevent-suppress-and-punish-trafficking-persons | `esclavage-moderne-traite-surexploitation-21e-siecle` |
+| blocked | 403 | https://www.ohchr.org/fr/press-releases/2026/10/lived-realities-racialised-groups-are-true-test-canadas-anti-racism-efforts | `esclavage-moderne-traite-surexploitation-21e-siecle` |
 | blocked | 403 | https://www.unhcr.org/publications/global-trends-2024 | `si-tu-nes-pas-content-va-ailleurs` |
 

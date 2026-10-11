@@ -15,7 +15,7 @@
 | à travailler | 12 | 1 |
 | partiel | 42 | 2 |
 | complet | 68 | 3 |
-| exempt (sujet grave) | 10 | - |
+| exempt (sujet grave) | 11 | - |
 
 ## Notes
 
@@ -23,6 +23,7 @@
 | --- | --- | --- | --- | --- |
 | - | `angles-morts-liberalisme-colonial-imperialisme` | solennel | exempt (grave) | ✔ |
 | - | `colonialisme-peuplement-terres-volees-land-back-decolonisation` | solennel | exempt (grave) | ✔ |
+| - | `esclavage-moderne-traite-surexploitation-21e-siecle` | solennel | exempt (grave) | ✔ |
 | - | `feminicides-racistes-intersections-lois-justice` | solennel | exempt (grave) | ✔ |
 | - | `genre-division-propagande-patriarcat-feminisme-solidarite` | solennel | exempt (grave) | ✔ |
 | - | `immigration-frontieres-xenophobie` | solennel | exempt (grave) | ✔ |

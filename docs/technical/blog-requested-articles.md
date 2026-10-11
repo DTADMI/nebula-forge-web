@@ -92,3 +92,25 @@ les categories de politique. Verification : `pnpm check:blog` (garde-fou complet
 | 17 | Programme de recommandations Montreal / Quebec / Canada, interieur et exterieur | `programme-recommande-montreal-quebec-canada-interieur-exterieur` | ✅ ecrit (FR+EN) |
 | 18 | Analyse comparee des programmes de gauche existants ou passes | `programmes-gauche-comparaison-ce-quon-peut-reprendre` | ✅ ecrit (FR+EN) |
 | 19 | Analyse de La Breche / PaduTeam (media-organisation) | `la-breche-paduteam-media-organisation-analyse-critique` | ✅ ecrit (FR+EN) |
+
+## Lot du 2026-10-10 : esclavage moderne, traite et surexploitation
+
+Demande utilisateur : articles sur l'esclavage, la traite humaine et la
+surexploitation au 21e siecle en France, au Canada et aux Etats-Unis, sous tous
+les angles (histoire, consentement factice / contrainte a consentir, tranches
+d'age, genres, titres de sejour, fausses promesses, resignation, manque d'espoir,
+racisme banal, racisme de faible attente, causes systemiques, depossession de la
+maternite, liens au neoliberalisme, au colonialisme et a l'imperialisme,
+secteurs y compris insoupconnes, acteurs de la lutte, incompetence du
+legislateur, solutions).
+
+| # | Sujet | Slug | Statut |
+| --- | --- | --- | --- |
+| 1 | Panorama : traite, travail force et surexploitation au 21e siecle (France, Canada, Etats-Unis) | `esclavage-moderne-traite-surexploitation-21e-siecle` | ✅ ecrit (FR+EN), integre l'entretien Alizee Delpierre (ELUCID, 2026) et son livre *Comme des esclaves* |
+| 2 | Le piege du statut : titres de sejour, permis fermes, fausses promesses, resignation et manque d'espoir | (a ecrire) | ⬜ backlog |
+| 3 | Depossession de la maternite et exploitation juvenile intrafamiliale | (a ecrire) | ⬜ backlog |
+| 4 | Racisme banal et racisme de faible attente dans l'exploitation | (a ecrire) | ⬜ backlog |
+| 5 | L'incompetence du legislateur et les solutions qui marchent (permis ouverts, cloison, diligence, responsabilite dirigee par les travailleurs) | (a ecrire) | ⬜ backlog |
+
+Note : la note 1 couvre deja chacun de ces angles en sections ; les notes 2 a 5
+sont des approfondissements possibles, pas des doublons necessaires.
