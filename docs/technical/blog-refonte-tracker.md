@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | à travailler | 0 | 1 |
 | partiel | 24 | 2 |
-| complet | 100 | 3 |
+| complet | 101 | 3 |
 | exempt (sujet grave) | 13 | - |
 
 ## Notes
@@ -114,6 +114,7 @@
 | 3 | `grand-age-marchandisation-soin-aines-neoliberalisme` | chaleureux | complet | ✔ |
 | 3 | `handicap-validisme-capitalisme` | chaleureux | complet | ✔ |
 | 3 | `harry-potter-critique-hpmor-magicians-reponses` | analytique | complet | ✔ |
+| 3 | `heros-meconnus-oubli-pouvoir-reconnaissance` | analytique | complet | ✔ |
 | 3 | `justice-reparatrice-prisons-alternatives-couts-prevention` | analytique | complet | ✔ |
 | 3 | `kinks-consentement-justice-sexualites-libres` | analytique | complet | ✔ |
 | 3 | `la-breche-paduteam-media-organisation-analyse-critique` | analytique | complet | ✔ |

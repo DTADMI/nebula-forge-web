@@ -12,10 +12,10 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 
 | Measure | Value |
 | --- | --- |
-| Source entries | 1004 |
-| Entries with a link | 130 |
-| Coverage | 12.9 % |
-| Notes analysed | 137 |
+| Source entries | 1016 |
+| Entries with a link | 142 |
+| Coverage | 14.0 % |
+| Notes analysed | 138 |
 
 ## Notes with the most unlinked entries
 

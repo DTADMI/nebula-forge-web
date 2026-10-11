@@ -116,3 +116,13 @@ Note : la note 1 couvre deja chacun de ces angles en sections ; les notes 2, 3, 
 et 5 sont ecrites parce qu'elles ouvrent des angles absents du reste du corpus.
 Le lot du 2026-10-10 (esclavage moderne) est donc **complet** : panorama + statut +
 maternite + racisme + lois et solutions.
+
+## Lot du 2026-10-11 : héros méconnus
+
+Demande utilisateur : un article sur les « héros méconnus » (unsung heroes).
+Angle retenu : l'oubli comme sélection politique (qui la mémoire retient, qui
+elle efface, et pourquoi), plutôt qu'une galerie de destins.
+
+| # | Sujet | Slug | Statut |
+| --- | --- | --- | --- |
+| 1 | Héros méconnus : oubli, mémoire et pouvoir (Sendler, Sugihara, Wu, Stevens, Tharpe, guerre des femmes igbo, Haïti) | `heros-meconnus-oubli-pouvoir-reconnaissance` | ✅ ecrit (FR+EN) |
