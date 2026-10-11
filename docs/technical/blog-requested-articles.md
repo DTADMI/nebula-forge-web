@@ -1,6 +1,6 @@
 # Articles demandés et comparatifs politiques (RAF blog)
 
-**Propriétaire** : Nebula Forge Web · **Dernière mise à jour** : 2026-10-06
+**Propriétaire** : Nebula Forge Web · **Dernière mise à jour** : 2026-10-10
 
 ## Statut des comparatifs par niveau électoral
 
@@ -108,9 +108,11 @@ legislateur, solutions).
 | --- | --- | --- | --- |
 | 1 | Panorama : traite, travail force et surexploitation au 21e siecle (France, Canada, Etats-Unis) | `esclavage-moderne-traite-surexploitation-21e-siecle` | ✅ ecrit (FR+EN), integre l'entretien Alizee Delpierre (ELUCID, 2026) et son livre *Comme des esclaves* |
 | 2 | Le piege du statut : titres de sejour, permis fermes, fausses promesses, resignation et manque d'espoir | (a ecrire) | ⬜ backlog |
-| 3 | Depossession de la maternite et exploitation juvenile intrafamiliale | (a ecrire) | ⬜ backlog |
+| 3 | Depossession de la maternite et exploitation juvenile intrafamiliale | `depossession-maternite-exploitation-juvenile-care` | ✅ ecrit (FR+EN), chaînes globales du care (Hochschild/Parreñas), OIT C189, cas Canada |
 | 4 | Racisme banal et racisme de faible attente dans l'exploitation | (a ecrire) | ⬜ backlog |
 | 5 | L'incompetence du legislateur et les solutions qui marchent (permis ouverts, cloison, diligence, responsabilite dirigee par les travailleurs) | (a ecrire) | ⬜ backlog |
 
-Note : la note 1 couvre deja chacun de ces angles en sections ; les notes 2 a 5
-sont des approfondissements possibles, pas des doublons necessaires.
+Note : la note 1 couvre deja chacun de ces angles en sections ; les notes 2, 4 et 5
+restent des approfondissements possibles, pas des doublons necessaires. La note 3
+(depossession de la maternite) est ecrite parce qu'elle ouvre un angle absent du
+reste du corpus.

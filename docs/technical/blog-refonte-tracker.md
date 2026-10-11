@@ -13,7 +13,7 @@
 | Statut | Nb | Lot |
 | --- | --- | --- |
 | à travailler | 12 | 1 |
-| partiel | 42 | 2 |
+| partiel | 43 | 2 |
 | complet | 68 | 3 |
 | exempt (sujet grave) | 11 | - |
 
@@ -53,6 +53,7 @@
 | 2 | `classe-ouvriere-precariat-analyse` | analytique | partiel | ✔ |
 | 2 | `colonialisme-vert-mythe-eden-africain` | refutatif | partiel | ✔ |
 | 2 | `cynisme-intelligence-pose-dialogue` | refutatif | partiel | ✔ |
+| 2 | `depossession-maternite-exploitation-juvenile-care` | analytique | partiel | ✔ |
 | 2 | `distillation-ia-hypocrisie-capitaliste-imperialiste` | analytique | partiel | ✔ |
 | 2 | `ecole-gratuite-bourses-programmes-besoins-societe` | chaleureux | partiel | ✔ |
 | 2 | `elections-quebec-2026-climat-premieres-nations` | analytique | partiel | ✔ |
