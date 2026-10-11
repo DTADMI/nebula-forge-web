@@ -2,6 +2,8 @@ There's one thing nobody says out loud when we talk about food banks, soup kitch
 
 This is not an attack on volunteers. It's an attack on the system that makes them necessary.
 
+You may have already dropped a box of food in a bin, or given a few hours at a soup kitchen. That gesture is useful - and it is exactly what this note wants to look in the face.
+
 In *The Blues Brothers*, Jake and Elwood put the band back together to save the orphanage the City stopped funding. It's funny because it's a movie. In real life, the orphanage is called Moisson Montreal, the collection never ends, and nobody dances.
 
 ## The reality: mutual aid has become infrastructure

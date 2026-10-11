@@ -2,7 +2,7 @@ There is one thing we almost never hear in public debate anymore: the word **"cl
 
 This note names it, describes it as it has become, and explains why naming it is the first step to re-arming it.
 
-Take the person who delivered your meal last night. No paid holidays, no guaranteed wage, an algorithm for a boss. They have a schedule, someone to answer to, expenses - and yet, in the statistics, they are "not really" a worker like the others. Cinema showed it without naming it: *Nomadland* follows American retirees living in vans because a lifetime of work was not enough to pay rent. We called it "freedom". We could have called it a class.
+Think about the person who delivered your meal last night. No paid holidays, no guaranteed wage, an algorithm for a boss. They have a schedule, someone to answer to, expenses - and yet, in the statistics, they are "not really" a worker like the others. Cinema showed it without naming it: *Nomadland* follows American retirees living in vans because a lifetime of work was not enough to pay rent. We called it "freedom". We could have called it a class.
 
 ## The class has not disappeared: it has been precarized
 

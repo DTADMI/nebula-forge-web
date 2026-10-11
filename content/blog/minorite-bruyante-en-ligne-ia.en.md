@@ -1,5 +1,7 @@
 Under a video presenting a left reformist program proposing, in France, a move to a 6th Republic, the comments pile up. "The French are running a contest for the most republics." "They think changing the Republic will solve their problems." "What got into them?" The tone is sarcastic, assured. Almost no one in that thread seems to have asked **what** a Republic is, or why serious people propose one. The information exists, a few searches away. It was not sought.
 
+You have already opened a comment thread under a political video, then closed the tab, discouraged. The problem is not the amount of noise: it is its **manufacture**.
+
 This is no anecdote. It is the normal operation of a space where **volume counts more than truth** - and where that volume is produced by a minority. This note describes these mechanisms, their effects on our perception of the world, and how they now contaminate the AI we build.
 
 ## A minority produces almost everything

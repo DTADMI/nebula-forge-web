@@ -23,6 +23,8 @@ slug: bibliotheque-modele-economique-communs-acces-partage
 
 Demandez à quelqu'un ce qu'est une bibliothèque. On vous répondra un lieu calme, des livres, de l'aide aux devoirs. Rarement une **institution économique**. C'est pourtant ce qu'elle est : une organisation qui achète en commun, prête à la place de vendre, et produit un service à un coût défendable.
 
+Vous avez déjà emprunté un livre, un DVD, un outil ou un instrument dans une bibliothèque. Vous avez donc déjà participé à une institution qui achète en commun et prête au lieu de vendre.
+
 La question que pose cet article est simple : si ce modèle fonctionne pour les livres, pourquoi s'arrêter aux livres ? Et que nous apprend-il sur la manière dont une économie pourrait être organisée ?
 
 ## 1. Ce qu'une bibliothèque fait économiquement

@@ -23,6 +23,8 @@ slug: bibliotheque-modele-economique-communs-acces-partage
 
 Ask someone what a library is. You will hear about a quiet place, books, homework help. Rarely an **economic institution**. Yet that is what it is: an organisation that buys in common, lends instead of selling, and delivers a service at a defensible cost.
 
+You have already borrowed a book, a DVD, a tool or an instrument from a library. You have therefore already taken part in an institution that buys in common and lends instead of selling.
+
 The question this article asks is simple: if this model works for books, why stop at books? And what does it teach us about how an economy could be organised?
 
 ## 1. What a library does economically

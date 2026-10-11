@@ -19,6 +19,8 @@ slug: trickle-down-ruissellement-echec
 
 Dans les années 1920, le secrétaire au Trésor états-unien Andrew Mellon défendait une idée simple : baissons les impôts des plus riches, ils investiront, et la prospérité **descendra** vers les autres. Son prédécesseur avait une image pour cela : « si vous nourrissez bien le cheval, les moineaux finiront par trouver des graines dans sa crotte ». La formule est restée : *trickle-down*, le **ruissellement**.
 
+Vous avez sûrement déjà entendu l'argument : baissons les impôts des riches, ils investiront, et tout le monde en profitera. Voici son histoire, et son bilan.
+
 Un siècle plus tard, la recette a été essayée partout - Reagan en 1981, Bush en 2001 et 2003, le Kansas en 2012, le Royaume-Uni en 2022 - avec le même résultat. Cette note explique la théorie, ce que les données en disent, et pourquoi elle survit à ses propres échecs.
 
 ## Ce que promet la théorie

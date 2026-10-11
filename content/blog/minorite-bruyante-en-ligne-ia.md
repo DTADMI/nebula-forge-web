@@ -21,6 +21,8 @@ slug: minorite-bruyante-en-ligne-ia
 
 Sous une vidéo qui présente un programme de gauche réformiste proposant, en France, de passer à la 6e République, les commentaires s'enchaînent. « Les Français font le concours du plus grand nombre de républiques. » « Ils croient qu'il suffit de changer de République pour régler leurs problèmes. » « Quelle lubie leur a pris ? » Le ton est sarcastique, assuré. Presque personne, dans ce fil, ne semble s'être demandé **ce qu'est** une République, ni pourquoi des gens sérieux la proposent. L'information existe pourtant, accessible en quelques recherches. Elle n'a pas été cherchée.
 
+Vous avez déjà ouvert un fil de commentaires sous une vidéo politique, puis refermé l'onglet, découragé. Le problème n'est pas la quantité de bruit : c'est sa **fabrication**.
+
 Ce n'est pas un détail anecdotique. C'est le fonctionnement normal d'un espace où **le volume compte plus que la vérité** - et où ce volume est produit par une minorité. Cette note décrit ces mécanismes, leurs effets sur notre perception du monde, et la façon dont ils contaminent désormais les IA que nous construisons.
 
 ## Une minorité produit presque tout

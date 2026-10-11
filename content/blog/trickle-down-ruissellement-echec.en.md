@@ -1,5 +1,7 @@
 In the 1920s, US Treasury Secretary Andrew Mellon defended a simple idea: cut taxes on the richest, they will invest, and prosperity will **come down** to everyone else. His predecessor had an image for it: "if you feed the horse well, the sparrows will eventually find grain in its droppings." The phrase stuck: *trickle-down*.
 
+You have surely heard the argument: cut taxes on the rich, they will invest, and everyone will benefit. Here is its history, and its record.
+
 A century later, the recipe has been tried everywhere - Reagan in 1981, Bush in 2001 and 2003, Kansas in 2012, the United Kingdom in 2022 - with the same result. This note explains the theory, what the data say, and why it survives its own failures.
 
 ## What the theory promises
