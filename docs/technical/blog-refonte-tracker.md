@@ -13,8 +13,8 @@
 | Statut | Nb | Lot |
 | --- | --- | --- |
 | à travailler | 0 | 1 |
-| partiel | 24 | 2 |
-| complet | 101 | 3 |
+| partiel | 19 | 2 |
+| complet | 106 | 3 |
 | exempt (sujet grave) | 13 | - |
 
 ## Notes
@@ -38,16 +38,12 @@
 | 2 | `avant-capitalisme-archeologie-du-possible-economie-morale` | narratif | partiel | ✔ |
 | 2 | `colonialisme-vert-mythe-eden-africain` | refutatif | partiel | ✔ |
 | 2 | `cynisme-intelligence-pose-dialogue` | refutatif | partiel | ✔ |
-| 2 | `depossession-maternite-exploitation-juvenile-care` | analytique | partiel | ✔ |
 | 2 | `elections-quebec-2026-climat-premieres-nations` | analytique | partiel | ✔ |
-| 2 | `histoire-humaine-migrations-mythe-immobilite` | refutatif | partiel | ✔ |
 | 2 | `langue-nationale-glottophobie-accents-quebec` | analytique | partiel | ✔ |
 | 2 | `libraries-of-things-bibliotheques-objets-partage-propriete` | analytique | partiel | ✔ |
 | 2 | `mythe-leaders-figures-messianiques-mouvements-sociaux` | refutatif | partiel | ✔ |
 | 2 | `mythes-esthetiques-souffrance-art-beaute` | refutatif | partiel | ✔ |
 | 2 | `nationalite-citoyennete-naturalisation-frontieres` | analytique | partiel | ✔ |
-| 2 | `pq-au-pouvoir-consequences-probables-quebec` | analytique | partiel | ✔ |
-| 2 | `prescription-acquisitive-usucapion-adverse-possession-lois` | analytique | partiel | ✔ |
 | 2 | `programme-montreal-politique-socialisme-municipal` | analytique | partiel | ✔ |
 | 2 | `programme-recommande-montreal-quebec-canada-interieur-exterieur` | analytique | partiel | ✔ |
 | 2 | `race-non-existence-biologique-construction-sociale` | analytique | partiel | ✔ |
@@ -56,7 +52,6 @@
 | 2 | `resignation-systeme-catastrophe-naturelle-inevitable` | analytique | partiel | ✔ |
 | 2 | `rituels-apaisement-desamorcage-social-middle-management-greves` | analytique | partiel | ✔ |
 | 2 | `simulateur-v4-redistribution-quebec-canada` | analytique | partiel | ✔ |
-| 2 | `tunnel-accumulation-force-exploitation-legale` | satirique | partiel | ✔ |
 | 2 | `welcome-to-nebula-forge` | analytique | partiel | ✔ |
 | 3 | `aimer-les-mechants-cynisme-redemption` | refutatif | complet | ✔ |
 | 3 | `alienation-travail-sens-marx` | chaleureux | complet | ✔ |
@@ -88,6 +83,7 @@
 | 3 | `dark-patterns-democratie-directive-premiere` | satirique | complet | ✔ |
 | 3 | `de-marchandiser-services-imposes-etat` | analytique | complet | ✔ |
 | 3 | `democratie-directe-deliberative-conventions-citoyennes-ric` | analytique | complet | ✔ |
+| 3 | `depossession-maternite-exploitation-juvenile-care` | analytique | complet | ✔ |
 | 3 | `design-pro-social-anti-extraction-retention` | satirique | complet | ✔ |
 | 3 | `dictature-automobile-routes-transports-lobbys` | analytique | complet | ✔ |
 | 3 | `distillation-ia-hypocrisie-capitaliste-imperialiste` | analytique | complet | ✔ |
@@ -115,6 +111,7 @@
 | 3 | `handicap-validisme-capitalisme` | chaleureux | complet | ✔ |
 | 3 | `harry-potter-critique-hpmor-magicians-reponses` | analytique | complet | ✔ |
 | 3 | `heros-meconnus-oubli-pouvoir-reconnaissance` | analytique | complet | ✔ |
+| 3 | `histoire-humaine-migrations-mythe-immobilite` | refutatif | complet | ✔ |
 | 3 | `justice-reparatrice-prisons-alternatives-couts-prevention` | analytique | complet | ✔ |
 | 3 | `kinks-consentement-justice-sexualites-libres` | analytique | complet | ✔ |
 | 3 | `la-breche-paduteam-media-organisation-analyse-critique` | analytique | complet | ✔ |
@@ -143,6 +140,8 @@
 | 3 | `police-jaywalking-controle-capital` | analytique | complet | ✔ |
 | 3 | `pourquoi-voter-contre-ses-interets` | analytique | complet | ✔ |
 | 3 | `pouvoirs-prives-ville-entreprise-cheque-repas` | analytique | complet | ✔ |
+| 3 | `pq-au-pouvoir-consequences-probables-quebec` | analytique | complet | ✔ |
+| 3 | `prescription-acquisitive-usucapion-adverse-possession-lois` | analytique | complet | ✔ |
 | 3 | `programmes-gauche-comparaison-ce-quon-peut-reprendre` | analytique | complet | ✔ |
 | 3 | `recit-euro-centre-alexandre-vaincus-histoire` | analytique | complet | ✔ |
 | 3 | `repartition-taches-monopoles-professionnels-sante` | analytique | complet | ✔ |
@@ -156,6 +155,7 @@
 | 3 | `tarte-allegorie-accaparement-redistribution` | analytique | complet | ✔ |
 | 3 | `technologie-ia-surveillance-capitalisme` | analytique | complet | ✔ |
 | 3 | `trickle-down-ruissellement-echec` | analytique | complet | ✔ |
+| 3 | `tunnel-accumulation-force-exploitation-legale` | satirique | complet | ✔ |
 | 3 | `ville-champ-de-bataille-lefebvre-harvey` | analytique | complet | ✔ |
 | 3 | `ville-vivable-design-urbain-capitalisme` | analytique | complet | ✔ |
 | 3 | `zonage-pietonnisation-ville-marchable` | analytique | complet | ✔ |
