@@ -13,8 +13,8 @@
 | Statut | Nb | Lot |
 | --- | --- | --- |
 | à travailler | 0 | 1 |
-| partiel | 4 | 2 |
-| complet | 121 | 3 |
+| partiel | 0 | 2 |
+| complet | 125 | 3 |
 | exempt (sujet grave) | 13 | - |
 
 ## Notes
@@ -34,10 +34,6 @@
 | - | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | solennel | exempt (grave) | ✔ |
 | - | `sante-mentale-sens-capitalisme` | solennel | exempt (grave) | ✔ |
 | - | `violence-feminicides-excision-enfants-hommes-fatalite` | solennel | exempt (grave) | ✔ |
-| 2 | `avant-capitalisme-archeologie-du-possible-economie-morale` | narratif | partiel | ✔ |
-| 2 | `programme-recommande-montreal-quebec-canada-interieur-exterieur` | analytique | partiel | ✔ |
-| 2 | `rehabiliter-ne-pas-savoir` | analytique | partiel | ✔ |
-| 2 | `resignation-systeme-catastrophe-naturelle-inevitable` | analytique | partiel | ✔ |
 | 3 | `adultisme-enfantisme-oppression-enfants-droits` | analytique | complet | ✔ |
 | 3 | `aimer-les-mechants-cynisme-redemption` | refutatif | complet | ✔ |
 | 3 | `alienation-travail-sens-marx` | chaleureux | complet | ✔ |
@@ -50,6 +46,7 @@
 | 3 | `art-culture-imagination-lutte` | analytique | complet | ✔ |
 | 3 | `art-transgressif-recuperation-extreme-droite` | analytique | complet | ✔ |
 | 3 | `autonomie-alimentaire-souverainete-agriculture` | analytique | complet | ✔ |
+| 3 | `avant-capitalisme-archeologie-du-possible-economie-morale` | narratif | complet | ✔ |
 | 3 | `banque-publique-logement-social-financement` | chaleureux | complet | ✔ |
 | 3 | `bataille-non-votants-gauche-campagne-terrain` | narratif | complet | ✔ |
 | 3 | `biais-fixation-statu-quo-couts-irrecuperables` | analytique | complet | ✔ |
@@ -137,11 +134,14 @@
 | 3 | `pq-au-pouvoir-consequences-probables-quebec` | analytique | complet | ✔ |
 | 3 | `prescription-acquisitive-usucapion-adverse-possession-lois` | analytique | complet | ✔ |
 | 3 | `programme-montreal-politique-socialisme-municipal` | analytique | complet | ✔ |
+| 3 | `programme-recommande-montreal-quebec-canada-interieur-exterieur` | analytique | complet | ✔ |
 | 3 | `programmes-gauche-comparaison-ce-quon-peut-reprendre` | analytique | complet | ✔ |
 | 3 | `race-non-existence-biologique-construction-sociale` | analytique | complet | ✔ |
 | 3 | `racisme-faible-attente-exploitation-invisibilite-victimes` | analytique | complet | ✔ |
 | 3 | `recit-euro-centre-alexandre-vaincus-histoire` | analytique | complet | ✔ |
+| 3 | `rehabiliter-ne-pas-savoir` | analytique | complet | ✔ |
 | 3 | `repartition-taches-monopoles-professionnels-sante` | analytique | complet | ✔ |
+| 3 | `resignation-systeme-catastrophe-naturelle-inevitable` | analytique | complet | ✔ |
 | 3 | `rituels-apaisement-desamorcage-social-middle-management-greves` | analytique | complet | ✔ |
 | 3 | `salaire-a-la-qualification-friot` | analytique | complet | ✔ |
 | 3 | `salaire-a-vie-securite-sociale` | analytique | complet | ✔ |
