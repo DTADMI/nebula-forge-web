@@ -13,8 +13,8 @@
 | Statut | Nb | Lot |
 | --- | --- | --- |
 | à travailler | 0 | 1 |
-| partiel | 29 | 2 |
-| complet | 95 | 3 |
+| partiel | 24 | 2 |
+| complet | 100 | 3 |
 | exempt (sujet grave) | 13 | - |
 
 ## Notes
@@ -40,16 +40,12 @@
 | 2 | `cynisme-intelligence-pose-dialogue` | refutatif | partiel | ✔ |
 | 2 | `depossession-maternite-exploitation-juvenile-care` | analytique | partiel | ✔ |
 | 2 | `elections-quebec-2026-climat-premieres-nations` | analytique | partiel | ✔ |
-| 2 | `fascisme-extreme-droite-histoire-resistance` | analytique | partiel | ✔ |
 | 2 | `histoire-humaine-migrations-mythe-immobilite` | refutatif | partiel | ✔ |
-| 2 | `kinks-consentement-justice-sexualites-libres` | analytique | partiel | ✔ |
 | 2 | `langue-nationale-glottophobie-accents-quebec` | analytique | partiel | ✔ |
 | 2 | `libraries-of-things-bibliotheques-objets-partage-propriete` | analytique | partiel | ✔ |
 | 2 | `mythe-leaders-figures-messianiques-mouvements-sociaux` | refutatif | partiel | ✔ |
 | 2 | `mythes-esthetiques-souffrance-art-beaute` | refutatif | partiel | ✔ |
 | 2 | `nationalite-citoyennete-naturalisation-frontieres` | analytique | partiel | ✔ |
-| 2 | `nudite-desacralisee-corps-menace-allaitement-plage` | analytique | partiel | ✔ |
-| 2 | `planification-democratique-decentralisee-participative` | analytique | partiel | ✔ |
 | 2 | `pq-au-pouvoir-consequences-probables-quebec` | analytique | partiel | ✔ |
 | 2 | `prescription-acquisitive-usucapion-adverse-possession-lois` | analytique | partiel | ✔ |
 | 2 | `programme-montreal-politique-socialisme-municipal` | analytique | partiel | ✔ |
@@ -62,7 +58,6 @@
 | 2 | `simulateur-v4-redistribution-quebec-canada` | analytique | partiel | ✔ |
 | 2 | `tunnel-accumulation-force-exploitation-legale` | satirique | partiel | ✔ |
 | 2 | `welcome-to-nebula-forge` | analytique | partiel | ✔ |
-| 2 | `zonage-pietonnisation-ville-marchable` | analytique | partiel | ✔ |
 | 3 | `aimer-les-mechants-cynisme-redemption` | refutatif | complet | ✔ |
 | 3 | `alienation-travail-sens-marx` | chaleureux | complet | ✔ |
 | 3 | `amitie-relation-democratique-neoliberalisme` | chaleureux | complet | ✔ |
@@ -112,6 +107,7 @@
 | 3 | `entraide-defaillance-systemique-benevoles-etat` | analytique | complet | ✔ |
 | 3 | `fabrication-consentement-propagande-medias` | analytique | complet | ✔ |
 | 3 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | analytique | complet | ✔ |
+| 3 | `fascisme-extreme-droite-histoire-resistance` | analytique | complet | ✔ |
 | 3 | `fausses-solutions-verdissage-capitalisme-vert` | refutatif | complet | ✔ |
 | 3 | `fin-rente-locative-acces-propriete` | analytique | complet | ✔ |
 | 3 | `finance-dette-monnaie-systeme-financier` | analytique | complet | ✔ |
@@ -119,6 +115,7 @@
 | 3 | `handicap-validisme-capitalisme` | chaleureux | complet | ✔ |
 | 3 | `harry-potter-critique-hpmor-magicians-reponses` | analytique | complet | ✔ |
 | 3 | `justice-reparatrice-prisons-alternatives-couts-prevention` | analytique | complet | ✔ |
+| 3 | `kinks-consentement-justice-sexualites-libres` | analytique | complet | ✔ |
 | 3 | `la-breche-paduteam-media-organisation-analyse-critique` | analytique | complet | ✔ |
 | 3 | `logement-insalubre-passoires-thermiques-precarite` | chaleureux | complet | ✔ |
 | 3 | `minorite-bruyante-en-ligne-ia` | analytique | complet | ✔ |
@@ -132,6 +129,7 @@
 | 3 | `mythes-logement-abordable-montreal` | refutatif | complet | ✔ |
 | 3 | `nationalisation-sol-terre-publique` | analytique | complet | ✔ |
 | 3 | `non-monogamie-ethique-polyamour-anarchie-relationnelle` | chaleureux | complet | ✔ |
+| 3 | `nudite-desacralisee-corps-menace-allaitement-plage` | analytique | complet | ✔ |
 | 3 | `paniques-morales-puritanisme-censure-sexualite` | analytique | complet | ✔ |
 | 3 | `parentalite-enfance-neoliberalisme-marchandisation-soin` | chaleureux | complet | ✔ |
 | 3 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | refutatif | complet | ✔ |
@@ -140,6 +138,7 @@
 | 3 | `performance-masculine-virilite-violence-narratif-sexualite` | analytique | complet | ✔ |
 | 3 | `pib-absurdite-indicateur-croissance-bien-etre` | analytique | complet | ✔ |
 | 3 | `piliers-irrationalite-humaine-magie-dualisme-simplification` | analytique | complet | ✔ |
+| 3 | `planification-democratique-decentralisee-participative` | analytique | complet | ✔ |
 | 3 | `police-jaywalking-controle-capital` | analytique | complet | ✔ |
 | 3 | `pourquoi-voter-contre-ses-interets` | analytique | complet | ✔ |
 | 3 | `pouvoirs-prives-ville-entreprise-cheque-repas` | analytique | complet | ✔ |
@@ -158,3 +157,4 @@
 | 3 | `trickle-down-ruissellement-echec` | analytique | complet | ✔ |
 | 3 | `ville-champ-de-bataille-lefebvre-harvey` | analytique | complet | ✔ |
 | 3 | `ville-vivable-design-urbain-capitalisme` | analytique | complet | ✔ |
+| 3 | `zonage-pietonnisation-ville-marchable` | analytique | complet | ✔ |
