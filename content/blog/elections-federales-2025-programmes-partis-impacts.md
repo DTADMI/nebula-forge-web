@@ -62,7 +62,7 @@ Trois axes structurent l'échiquier fédéral : **économie** (marché ↔ redis
 | **PCC** | droite (coupes, pétrole, déréglementation) | fédéralisme, aile ouest | conservateur-populiste | [conservative.ca](https://www.conservative.ca), [Wikipédia](https://fr.wikipedia.org/wiki/Parti_conservateur_du_Canada) |
 | **NPD** | gauche (services publics, dentaire, pharmacare) | fédéralisme, ouverture au Québec | progressiste | [ndp.ca](https://www.ndp.ca), [Wikipédia](https://fr.wikipedia.org/wiki/Nouveau_Parti_d%C3%A9mocratique) |
 | **Bloc** | centre-gauche social-démocrate | indépendance du Québec | progressiste, conservateur sur l'identité | [blocquebecois.org](https://www.blocquebecois.org), [Wikipédia](https://fr.wikipedia.org/wiki/Bloc_qu%C3%A9b%C3%A9cois) |
-| **Vert** | gauche écologiste | fédéralisme | progressiste | [greenparty.ca](https://www.greenparty.ca), [Wikipédia](https://fr.wikipedia.org/wiki/Parti_vert_du_Canada) |
+| **Vert** | gauche écologiste | fédéralisme | progressiste | [Wikipédia](https://fr.wikipedia.org/wiki/Parti_vert_du_Canada) |
 
 **Proximités** : NPD et Vert se disputent la gauche écologiste ; Bloc et NPD sont tous deux social-démocrates au Québec, donc **concurrents** ; PLC et NPD ont coopéré (entente de 2022-2024) ; PLC et PCC forment l'alternance classique du centre. Les clivages passent moins par « gauche/droite » que par **nation**, **région** et **âge**.
 

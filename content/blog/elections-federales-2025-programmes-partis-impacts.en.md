@@ -42,7 +42,7 @@ Three axes structure the federal spectrum: **economy** (market vs redistribution
 | **Conservative** | right (cuts, oil, deregulation) | federalism, western wing | conservative-populist | [conservative.ca](https://www.conservative.ca), [Wikipedia](https://en.wikipedia.org/wiki/Conservative_Party_of_Canada) |
 | **NDP** | left (public services, dental, pharmacare) | federalism, open to Quebec | progressive | [ndp.ca](https://www.ndp.ca), [Wikipedia](https://en.wikipedia.org/wiki/New_Democratic_Party) |
 | **Bloc** | centre-left social-democratic | Quebec independence | progressive, conservative on identity | [blocquebecois.org](https://www.blocquebecois.org), [Wikipedia](https://en.wikipedia.org/wiki/Bloc_Qu%C3%A9b%C3%A9cois) |
-| **Green** | ecological left | federalism | progressive | [greenparty.ca](https://www.greenparty.ca), [Wikipedia](https://en.wikipedia.org/wiki/Green_Party_of_Canada) |
+| **Green** | ecological left | federalism | progressive | [Wikipedia](https://en.wikipedia.org/wiki/Green_Party_of_Canada) |
 
 **Proximities**: the NDP and Green compete for the ecological left; the Bloc and NDP are both social-democratic in Quebec, hence **rivals**; the Liberals and NDP cooperated (2022-2024 agreement); the Liberals and Conservatives form the classic centre alternation. The cleavages run less along "left/right" than **nation**, **region** and **age**.
 
