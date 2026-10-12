@@ -243,6 +243,8 @@ export interface BlogTranslations {
   subtitle: string;
   backToBlog: string;
   allPosts: string;
+  readNext: string;
+  articleNavigation: string;
   noPosts: string;
   noPostsMessage: string;
   postNotFound: string;

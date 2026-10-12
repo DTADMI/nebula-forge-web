@@ -6,6 +6,7 @@ import { ArrowLeft, BookOpen, Calendar, Clock3, Globe, Heart, List, Mail } from 
 import { useI18n } from "@/lib/i18n/provider";
 import { categoryBadgeColor } from "@/lib/blog-category-colors";
 import { BlogAudioPlayer } from "@/components/blog/blog-audio-player";
+import type { RelatedPost } from "@/lib/blog-related";
 
 export interface BlogLangView {
   lang: "fr" | "en";
@@ -27,12 +28,17 @@ interface BlogArticleProps {
   dateIso: string;
   /** Stable slug, forwarded to the audio player to remember the position. */
   storageKey?: string;
+  /** Computed related notes (read next), computed at build time. */
+  related?: RelatedPost[];
+  /** Previous/next note in the published list order. */
+  prev?: RelatedPost | null;
+  next?: RelatedPost | null;
 }
 
 // The article is rendered server-side in every available language and the
 // client picks one from the active locale. Switching language is therefore
 // instant (no server round-trip, no manual refresh).
-export function BlogArticle({ fr, en, category, dateIso, storageKey }: BlogArticleProps) {
+export function BlogArticle({ fr, en, category, dateIso, storageKey, related = [], prev = null, next = null }: BlogArticleProps) {
   const { t, locale, setLocale } = useI18n();
   // Retour vers la liste dans l'etat ou elle etait (filtres, tri, page),
   // memorise par la liste elle-meme lors de son dernier rendu.
@@ -171,6 +177,24 @@ export function BlogArticle({ fr, en, category, dateIso, storageKey }: BlogArtic
         )}
       </article>
 
+      {related.length > 0 && (
+        <nav className="blog-more mx-auto mt-12 max-w-4xl" aria-label={t("blog.readNext")}>
+          <p className="text-sm font-semibold">{t("blog.readNext")}</p>
+          <ul className="mt-3 grid gap-2">
+            {related.map((item) => (
+              <li key={item.slug}>
+                <Link
+                  href={`/blog/${item.slug}`}
+                  className="text-sm text-muted-foreground underline-offset-4 hover:text-primary hover:underline"
+                >
+                  {locale === "en" && item.titleEn ? item.titleEn : item.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
+
       <div className="mx-auto max-w-4xl mt-12 rounded-2xl border border-border bg-card p-6 text-center">
         <p className="text-muted-foreground">{t("support.articleCta")}</p>
         <Link
@@ -191,7 +215,10 @@ export function BlogArticle({ fr, en, category, dateIso, storageKey }: BlogArtic
         </p>
       </div>
 
-      <div className="mt-12 pt-8 border-t border-border">
+      <nav
+        className="mt-12 pt-8 border-t border-border flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between"
+        aria-label={t("blog.articleNavigation")}
+      >
         <Link
           href={backHref}
           className="inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline"
@@ -199,7 +226,29 @@ export function BlogArticle({ fr, en, category, dateIso, storageKey }: BlogArtic
           <ArrowLeft className="h-3 w-3" />
           {t("blog.allPosts")}
         </Link>
-      </div>
+        <div className="flex items-center gap-5">
+          {prev && (
+            <Link
+              href={`/blog/${prev.slug}`}
+              data-testid="blog-prev-article"
+              className="text-sm text-muted-foreground hover:text-primary"
+              title={locale === "en" && prev.titleEn ? prev.titleEn : prev.title}
+            >
+              ← {t("blog.previous")}
+            </Link>
+          )}
+          {next && (
+            <Link
+              href={`/blog/${next.slug}`}
+              data-testid="blog-next-article"
+              className="text-sm text-muted-foreground hover:text-primary"
+              title={locale === "en" && next.titleEn ? next.titleEn : next.title}
+            >
+              {t("blog.next")} →
+            </Link>
+          )}
+        </div>
+      </nav>
     </div>
   );
 }

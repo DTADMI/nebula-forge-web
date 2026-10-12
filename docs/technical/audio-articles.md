@@ -190,6 +190,10 @@ mutation du DOM** :
 13. **Themes de lecture** (normal, sepia, contraste eleve) et **mode focus** qui
     estompe tout sauf le paragraphe lu.
 14. **Lire la selection** : lit le passage selectionne dans l'article.
+15. **Clic pour lire / mettre en pause** : pendant la lecture, un clic dans le
+    texte met en pause ; en pause ou a l'arret, un clic reprend a partir du mot
+    clique. Une selection de texte active n'est jamais detournee (le clic est
+    ignore), pour que « Lire la selection » reste utilisable.
 
 **Correctif (2026-10-04).** L'ancienne file « tous les segments d'un coup »
 s'appuyait sur `speechSynthesis.speaking` / `paused`, qui ne se reinitialisent

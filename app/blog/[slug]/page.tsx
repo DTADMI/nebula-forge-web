@@ -7,6 +7,7 @@ import rehypeSanitize from "rehype-sanitize";
 import { remarkBlogBlocks } from "@/lib/blog-blocks-remark";
 import { blogSanitizeSchema } from "@/lib/blog-sanitize-schema";
 import { getBlogPost, getBlogPosts, type BlogPost } from "@/lib/data";
+import { getAdjacentPosts, getRelatedPosts } from "@/lib/blog-related";
 import { getBlogReadingProfile, markdownToPlainText, prepareBlogContent } from "@/lib/blog-reading";
 import { getServerTranslations, getTranslationsFor } from "@/lib/i18n/server";
 import { BlogArticle, type BlogLangView } from "@/components/blog/blog-article";
@@ -127,6 +128,21 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
   const fr = buildView(post, "fr", getTranslationsFor("fr").t);
   const en = post.contentEn ? buildView(post, "en", getTranslationsFor("en").t) : null;
+  // Computed at build time from the note's own text (no tracking, deterministic).
+  const all = getBlogPosts();
+  const related = getRelatedPosts(slug, all, 3);
+  const { prev, next } = getAdjacentPosts(slug, all);
 
-  return <BlogArticle fr={fr} en={en} category={post.category ?? ""} dateIso={post.date} storageKey={slug} />;
+  return (
+    <BlogArticle
+      fr={fr}
+      en={en}
+      category={post.category ?? ""}
+      dateIso={post.date}
+      storageKey={slug}
+      related={related}
+      prev={prev}
+      next={next}
+    />
+  );
 }

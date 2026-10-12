@@ -463,7 +463,10 @@ export function BlogAudioPlayer({
     setTheme(DEFAULTS.theme);
   }, []);
 
-  // Click a word in the article to resume from it.
+  // Click a word in the article to stop or continue narration from there.
+  // - while playing: a click pauses (the reader can then click the target word);
+  // - while paused or idle: narration resumes from the clicked word.
+  // An active text selection is never hijacked, so "read selection" stays usable.
   React.useEffect(() => {
     if (!speechSupported || !trackSelector) return;
     const onClick = (event: MouseEvent) => {
@@ -472,8 +475,15 @@ export function BlogAudioPlayer({
       if (target.closest('a') || target.closest('button')) return;
       const engine = engineRef.current;
       if (!engine) return;
+      const selection = window.getSelection();
+      if (selection && !selection.isCollapsed && selection.toString().trim()) return;
       const word = engine.wordIndexAtPoint(event.clientX, event.clientY);
-      if (word >= 0) engine.playFromWord(word);
+      if (word < 0) return;
+      if (engine.mode === 'playing') {
+        engine.toggle();
+        return;
+      }
+      engine.playFromWord(word);
     };
     document.addEventListener('click', onClick);
     return () => document.removeEventListener('click', onClick);
