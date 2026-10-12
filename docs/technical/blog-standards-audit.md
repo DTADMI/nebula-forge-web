@@ -26,9 +26,24 @@ passer une note sans profondeur.
 - **75 notes de politique** n'avaient aucun lien vers un simulateur : corrigees
   par `scripts/add-simulator-links.mjs` (bloc court, adapte a la route :
   `federal`, `municipal`, `electoral`), en FR et EN.
-- **10 notes** de culture/media/annonce restent sans lien simulateur : l'audit ne
-  l'exige pas pour ces categories, ou un simulateur de politique serait du
-  remplissage (ce que le guide de style interdit).
+- **15 notes** de culture/media/annonce restent sans lien simulateur (verifie
+  le 2026-10-11) : l'audit ne l'exige pas pour ces categories, et un simulateur
+  de politique serait du remplissage (ce que le guide de style interdit). La
+  liste est : `aimer-les-mechants-cynisme-redemption`,
+  `art-transgressif-recuperation-extreme-droite`,
+  `dollar-exposition-neologisme-terme-familier`,
+  `ancetres-divinites-cranes-agence-heros-neutralite-morale`,
+  `harry-potter-critique-hpmor-magicians-reponses`,
+  `mythes-esthetiques-souffrance-art-beaute`,
+  `paniques-morales-puritanisme-censure-sexualite`,
+  `recit-euro-centre-alexandre-vaincus-histoire`,
+  `stop-killing-games-jeux-video-preservation-lois`,
+  `dark-patterns-democratie-directive-premiere`,
+  `design-pro-social-anti-extraction-retention`,
+  `semiologie-hud-attention-economie`, `capitalisme-sante-systeme-medical`,
+  `repartition-taches-monopoles-professionnels-sante`,
+  `annihilation-nuance-capitalisme-pensee-binaire`. Aucun ajout n'est justifie :
+  l'exemption est volontaire, pas un oubli.
 
 ## Pieges rencontres (et corriges)
 
