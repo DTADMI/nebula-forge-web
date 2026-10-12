@@ -63,7 +63,7 @@ export function BlogArticle({ fr, en, category, dateIso, storageKey, related = [
   });
 
   return (
-    <div className="container mx-auto max-w-6xl px-4 py-10 md:py-16">
+    <div className="container mx-auto max-w-6xl px-4 pt-20 pb-10 md:pt-24 md:pb-16">
       <div className="flex items-center justify-between mb-10">
         <Link
           href={backHref}

@@ -92,7 +92,12 @@ test.describe("blog related reading and article navigation", () => {
     await page.goto(articleUrl);
     const first = page.locator("[data-testid='blog-related-link']").first();
     const target = await first.getAttribute("href");
+    expect(target).toMatch(/^\/blog\/[a-z0-9-]+$/);
+    await first.scrollIntoViewIfNeeded();
     await first.click();
-    await expect(page).toHaveURL(new RegExp(`${target}$`));
+    // Client-side navigation can be slower than the default 5s under a parallel
+    // run across five browsers; wait for the pathname explicitly.
+    await page.waitForURL((url) => url.pathname === target, { timeout: 20000 });
+    expect(new URL(page.url()).pathname).toBe(target);
   });
 });

@@ -475,6 +475,10 @@ export function BlogAudioPlayer({
       if (target.closest('a') || target.closest('button')) return;
       const engine = engineRef.current;
       if (!engine) return;
+      // A double/triple click selects a word: do not turn selection into playback
+      // or pause. An active non-collapsed selection is left untouched too, so the
+      // "read selection" button keeps its passage.
+      if (event.detail > 1) return;
       const selection = window.getSelection();
       if (selection && !selection.isCollapsed && selection.toString().trim()) return;
       const word = engine.wordIndexAtPoint(event.clientX, event.clientY);
@@ -577,6 +581,7 @@ export function BlogAudioPlayer({
         <div className="flex items-center gap-3">
           <button
             type="button"
+            data-testid="audio-toggle"
             onClick={toggle}
             disabled={failed}
             aria-label={playing ? L.pause : L.play}

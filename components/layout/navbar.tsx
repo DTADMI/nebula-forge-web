@@ -137,6 +137,7 @@ export default function Navbar() {
         <button
           ref={toggleButtonRef}
           className="md:hidden p-2 text-muted-foreground hover:text-foreground rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 focus-visible:ring-offset-2 shrink-0"
+          data-testid="mobile-menu-toggle"
           onClick={handleToggle}
           aria-label={t("common.toggleNavigation")}
           aria-expanded={mobileOpen}
