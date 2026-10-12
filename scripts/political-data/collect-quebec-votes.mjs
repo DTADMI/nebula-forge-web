@@ -52,6 +52,20 @@ async function dismissConsent(page) {
 
 async function collectAssnat(page) {
   const out = [];
+  // The registre renders votes from a page-method XHR:
+  //   POST /Gabarits/RegistreDesVotes.aspx/Rechercher  ->  {"d": {"Donnees": [...]}}
+  // Scraping #grilleResultats only sees rendered HTML; intercepting the JSON
+  // gives the structured rows (and their exact schema). A headed run writes
+  // them to /tmp/assnat-votes-*.json so the schema can be finalised once.
+  const captured = [];
+  page.on("response", async (res) => {
+    if (!/RegistreDesVotes\.aspx\/(Rechercher|Paginer)/i.test(res.url())) return;
+    try {
+      captured.push({ url: res.url(), payload: await res.json() });
+    } catch {
+      // Not JSON (error page): ignore, the DOM fallback still runs.
+    }
+  });
   await page.goto("https://www.assnat.qc.ca/fr/travaux-parlementaires/registre-des-votes/index.html", { waitUntil: "domcontentloaded", timeout: 60000 });
   await page.waitForTimeout(4000);
   await dismissConsent(page);
@@ -96,6 +110,29 @@ async function collectAssnat(page) {
     out.push(`_${rows.length} ligne(s) pour la session ${s.id}._`);
     out.push("");
   }
+
+  if (captured.length > 0) {
+    out.push("## JSON capture (RegistreDesVotes.aspx/Rechercher)");
+    out.push("");
+    let index = 0;
+    for (const entry of captured) {
+      const d = entry.payload?.d ?? entry.payload;
+      const rowsList = Array.isArray(d?.Donnees) ? d.Donnees : [];
+      const keys = rowsList[0] && typeof rowsList[0] === "object" ? Object.keys(rowsList[0]).join(", ") : "(aucune ligne)";
+      const file = `/tmp/assnat-votes-${index}.json`;
+      try {
+        fs.writeFileSync(file, JSON.stringify(entry.payload, null, 2));
+      } catch {
+        // Writing is best-effort.
+      }
+      out.push(`- **${rowsList.length}** ligne(s) - champs : ${keys} - dump : \`${file}\``);
+      index += 1;
+    }
+    out.push("");
+    out.push("_Le schema exact est dans /tmp/assnat-votes-*.json ; le tableau final se construit a partir de ces champs._");
+    out.push("");
+  }
+
   return out;
 }
 

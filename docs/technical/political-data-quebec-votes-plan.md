@@ -79,6 +79,42 @@ Le mode `--debug` écrit le HTML final dans `/tmp/assnat-debug.html` pour finir 
   Playwright et publier les tableaux dans `docs/technical/` puis dans les
   comparatifs concernés.
 
+## 5. Endpoint découvert (2026-10-11) - à utiliser dans le collecteur
+
+Les votes du registre ne sont **pas** dans le HTML : ils sont rendus par une
+**page-method AJAX** appelée depuis `Rechercher()` :
+
+```
+POST https://www.assnat.qc.ca/Gabarits/RegistreDesVotes.aspx/Rechercher
+Content-Type: application/json; charset=utf-8
+X-Requested-With: XMLHttpRequest
+
+{
+  "motsCles": "",
+  "sessionLegislature": "1611",
+  "colonneTri": "Date",
+  "directionTri": "Descending",
+  "numPage": "1",
+  "quantiteParPage": "25",
+  "codeLangue": "fr",
+  "rafraichirEtatPagination": "true"
+}
+```
+
+Reponse attendue : `{ "d": { "Donnees": [ ... ], ... } }`. Les champs exacts de
+chaque vote (date, titre, resultat, lien) sont **inconnus** jusqu'a la premiere
+capture reelle ; le collecteur les dumpe desormais dans `/tmp/assnat-votes-*.json`.
+
+**Ce qui ne marche pas.** Un `curl` direct (avec ou sans cookie de session, avec
+ou sans `X-MicrosoftAjax`) renvoie **500** : la methode depend de l'etat client du
+postback (jetons, pagination, `hdnNomRequete`). Il faut donc un **navigateur**,
+mais on peut s'y contenter d'**intercepter la reponse XHR** au lieu de scraper le
+DOM - ce que fait maintenant `collect-quebec-votes.mjs`.
+
+**Suite** : lancer `node scripts/political-data/collect-quebec-votes.mjs --headed`
+(ou headless si la session s'etablit), recuperer `/tmp/assnat-votes-*.json`, et
+construire le tableau provincial a partir du schema observe.
+
 ## Références
 
 - `docs/technical/political-data-sources.md` - inventaire des sources.
