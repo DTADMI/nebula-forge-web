@@ -90,6 +90,7 @@ When writing or revising a blog post, verify ALL of:
 - [ ] Ethical line respected: the text makes the reader MORE lucid, not less.
 - [ ] For NFW: truthful and objective, explicitly positioned - no false-neutrality disclaimers.
 - [ ] Takes a clear position: names the preferred option and why, names why alternatives are worse, names the preferred option's own limits (no false balance).
+- [ ] Meets the narrative floor (NF-BLOG-005): a lived or documented scene, a voice ("vous"/"on"), one stated limit or self-objection, one sustained metaphor, a close that returns to the opening.
 - [ ] Contextualizes every label ("socialist", "decommodification") - never a dangling term without its reasoning.
 - [ ] Uses ABT + curiosity gap + a concrete person + one strong analogy.
 - [ ] The dominant **tone register matches the subject** (matrix above), and the extremes are not mixed.
@@ -155,6 +156,34 @@ Our notes are already strong on **logos** (sourced figures, tables, simulator) a
 
 **Combining all three.** Logos gives the **proof**, ethos gives the **trust**, pathos gives the **desire to read and act**. A logo-heavy text stays a report; a pathos-heavy text without evidence becomes propaganda. See the pathos/logos/ethos table in section 7.6 of the strategy doc.
 
+## Voice and narration: tell it, do not only state it (NF-BLOG-005)
+
+A note made of maxims and bullet lists is **a report, not a text**. Before the evidence, the reader needs a **scene, a voice, and an arc**. The author's previous blog (archived at `docs/reference/ancien-blog-darnaryelfantaisie/`) demonstrates seven working registers; the full analysis is in `ANALYSE-STYLES.md` and the operational rules are here.
+
+The seven registers, and what each one contributes:
+
+| Register | Model text | Device to reuse |
+|---|---|---|
+| **Moral tale (fable)** | *La Nature Humaine* | Refrain between sections, closing twist that reverses the opening image |
+| **Reflective personal essay** | *Gentleman/Gentilhomme* | Stated self-objection ("on me dira que..."), one sustained metaphor, humble ending |
+| **Participatory confession** | *Sujet intime: l'effet spectateur* | Direct address, situated anecdote, admitted uncertainty, a real question |
+| **Lyrical / dreamlike prose** | *Reve et Fantaisie 1* | Short-burst sentences, controlled accumulation, leitmotif question |
+| **Immersive fantasy** | *Falaise* | World built through felt detail, invented lexicon justified by use, POV of the non-hero |
+| **Engaged poetry** | *Interrogations a ma descendance* | Anaphora as skeleton, direct question as close |
+| **Satirical theatre** | *De Griots et d'Assassins* | Stichomythia, punch-up humour, contrast between comfort and the thesis |
+
+**Mandatory minimum per note (the narrative floor):**
+
+1. **One lived or documented scene** in the opening or first section, in the present where possible, addressed to the reader. No invented facts: a scene is either sourced, or an explicitly labelled reconstruction of public statements.
+2. **A voice**: "vous" / "on" / "nous" at least once, so a person speaks, not an institution.
+3. **One stated limit or self-objection** ("la limite de cette analyse", "on me repondra que..."). Honesty buys the right to a position.
+4. **One sustained metaphor**, not a scattering. It must lead to the right conclusion (Thibodeau & Boroditsky 2011).
+5. **A close that returns to the opening** and shows what changed, or a direct question left to the reader. Never a flat summary.
+
+**Length is a choice, not a burden.** A note may be long only if the reader chooses the depth: the narrative body must be self-sufficient, and extra precision belongs in collapsible "Approfondir" blocks and in linked glossary / wiki pages (see `blog-reading-architecture.md`). Never solve "this is too short" by padding: add a sourced fact, a scene, or a linked page.
+
+**Do not import the old blog's looseness.** The archive is a voice reference, not an editorial model. The seductive-detail effect still bans off-topic digressions (Harp & Mayer 1998), every factual claim still needs a source (NF-BLOG-003), and humour never targets a dominated group.
+
 ## Emojis (with parsimony, context-aware)
 
 Emojis improve scannability and warmth - but ONLY where appropriate:
@@ -163,10 +192,20 @@ Emojis improve scannability and warmth - but ONLY where appropriate:
 - **Inappropriate**: serious or violent topics (femicides, violence, genocide, colonialism, fascism) - no emojis there, they would trivialize the subject.
 - **Parsimony**: at most one emoji per heading or list-item group; never as decoration only; never a wall of emojis.
 
+## When verification fails (draft, or explicit caveat + backlog)
+
+When external research fails, an API key is missing, a page is unreachable (403, JavaScript, paywall), or a figure cannot be opened at the primary source, there are only two acceptable courses:
+
+1. **Set the note to draft** (`status: draft`) until the essential facts are verified; or
+2. **Publish with an explicit caveat**: a `> **Verification to complete: …**` block naming the unverified claims, the secondary source used, and the primary source targeted.
+
+In both cases, **add a row to `docs/technical/blog-verification-backlog.md`** (article, claim, current source, how to verify, closure condition) and return to it as soon as research is available again. An unverified fact is never presented as certain (NF-RIGOR-002), and a missing verification is a **task**, not a conclusion (NF-DATA-001).
+
 ## EN/FR parity
 
 - The English version is a **parallel text**, not a literal translation. Same rules, same patterns; jokes adapted (not translated), data presented differently if needed.
 - Default locale is `fr` (Quebec French). EN is the explicit fallback, not the default. Quebec conventions: courriel, connexion, etc.
+- **Terminology (NF-LANG-002):** in French, never write "américain" to mean only the United States - write "états-unien" (lowercase). Keep "américain" for the continent, with a prefix (latino-américain, nord-américain, interaméricain, Amérique du Nord). In English, "American" is correct for the United States.
 
 ## Files affected
 
