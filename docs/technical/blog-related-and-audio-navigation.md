@@ -50,6 +50,10 @@ change pas d'une exécution à l'autre.
   (clé i18n `blog.readNext`).
 - Test : `tests/unit/blog-related.test.ts` (exclusion de soi, limite,
   déterminisme, priorité au lien explicite, brouillons exclus, corpus réel).
+- Rendu : cartes cliquables (titre + étiquette de catégorie), `data-testid="blog-related"`.
+- E2E : `e2e/blog-related.spec.ts` (bloc de 3, liens précédent/suivant hors de
+  soi-même, suivi d'un lien, et **aucun débordement à 320 px** - cartes et
+  navigation mesurées dans le viewport).
 
 **Limite assumée** : quand aucune note ne partage de signal, le bloc se remplit
 avec les notes récentes (« à lire ensuite » au sens large). C'est déterministe,

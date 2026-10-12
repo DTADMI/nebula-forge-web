@@ -178,16 +178,26 @@ export function BlogArticle({ fr, en, category, dateIso, storageKey, related = [
       </article>
 
       {related.length > 0 && (
-        <nav className="blog-more mx-auto mt-12 max-w-4xl" aria-label={t("blog.readNext")}>
-          <p className="text-sm font-semibold">{t("blog.readNext")}</p>
-          <ul className="mt-3 grid gap-2">
+        <nav className="mx-auto mt-12 max-w-4xl" aria-label={t("blog.readNext")} data-testid="blog-related">
+          <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">{t("blog.readNext")}</p>
+          <ul className="mt-3 grid gap-3">
             {related.map((item) => (
               <li key={item.slug}>
                 <Link
                   href={`/blog/${item.slug}`}
-                  className="text-sm text-muted-foreground underline-offset-4 hover:text-primary hover:underline"
+                  data-testid="blog-related-link"
+                  className="flex h-full flex-col gap-2 rounded-xl border border-border bg-card p-4 transition-colors hover:border-primary/60 hover:bg-accent"
                 >
-                  {locale === "en" && item.titleEn ? item.titleEn : item.title}
+                  <span className="font-medium leading-snug">
+                    {locale === "en" && item.titleEn ? item.titleEn : item.title}
+                  </span>
+                  {item.category && (
+                    <span
+                      className={`inline-flex w-fit rounded-full px-2 py-0.5 text-[11px] font-medium ${categoryBadgeColor(item.category)}`}
+                    >
+                      {item.category}
+                    </span>
+                  )}
                 </Link>
               </li>
             ))}
@@ -218,6 +228,7 @@ export function BlogArticle({ fr, en, category, dateIso, storageKey, related = [
       <nav
         className="mt-12 pt-8 border-t border-border flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between"
         aria-label={t("blog.articleNavigation")}
+        data-testid="blog-article-nav"
       >
         <Link
           href={backHref}
@@ -226,25 +237,31 @@ export function BlogArticle({ fr, en, category, dateIso, storageKey, related = [
           <ArrowLeft className="h-3 w-3" />
           {t("blog.allPosts")}
         </Link>
-        <div className="flex items-center gap-5">
+        <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-4">
           {prev && (
             <Link
               href={`/blog/${prev.slug}`}
               data-testid="blog-prev-article"
-              className="text-sm text-muted-foreground hover:text-primary"
+              className="rounded-lg border border-border px-3 py-2 text-sm text-muted-foreground transition-colors hover:border-primary/60 hover:text-primary"
               title={locale === "en" && prev.titleEn ? prev.titleEn : prev.title}
             >
-              ← {t("blog.previous")}
+              <span className="block text-[11px] uppercase tracking-wider">← {t("blog.previous")}</span>
+              <span className="block font-medium leading-snug text-foreground">
+                {locale === "en" && prev.titleEn ? prev.titleEn : prev.title}
+              </span>
             </Link>
           )}
           {next && (
             <Link
               href={`/blog/${next.slug}`}
               data-testid="blog-next-article"
-              className="text-sm text-muted-foreground hover:text-primary"
+              className="rounded-lg border border-border px-3 py-2 text-sm text-muted-foreground transition-colors hover:border-primary/60 hover:text-primary sm:text-right"
               title={locale === "en" && next.titleEn ? next.titleEn : next.title}
             >
-              {t("blog.next")} →
+              <span className="block text-[11px] uppercase tracking-wider">{t("blog.next")} →</span>
+              <span className="block font-medium leading-snug text-foreground">
+                {locale === "en" && next.titleEn ? next.titleEn : next.title}
+              </span>
             </Link>
           )}
         </div>
