@@ -116,6 +116,19 @@ pouvait relancer la narration et faire perdre la sélection (utile au bouton
 L'indication i18n `clickToRead` est mise à jour dans les deux langues pour
 décrire le comportement réel.
 
+**E2E** : `e2e/blog-audio-click.spec.ts` (synthèse vocale stubée pour être
+ déterministe) vérifie que le bouton bascule Lecture/Pause, qu'un clic dans le
+ texte **met en pause** pendant la lecture, qu'un clic en pause **reprend au mot
+ cliqué**, et qu'un clic hors du texte ne change rien. Vert sur chromium, webkit,
+ firefox, mobile-chrome et mobile-safari.
+
+**Correctif de recouvrement (2026-10-11)** : sur mobile, l'en-tête fixe (`h-16`)
+recouvrait la première rangée de l'article, et le bouton de langue n'était pas
+cliquable (le clic était intercepté par la barre). Le conteneur d'article passe de
+`py-10` à `pt-20 pb-10 md:pt-24 md:pb-16`, ce qui dégage la barre. Vérifié par
+`e2e/blog-reading-architecture.spec.ts` (tests de changement de langue, mobile
+inclus).
+
 ### Pourquoi c'est le bon compromis
 
 Un vrai « glisser pour sélectionner » n'émet pas d'événement `click` dans la
