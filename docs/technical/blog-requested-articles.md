@@ -46,7 +46,7 @@ La passe de profondeur et de maillage sur l'ensemble du blog est **terminée** :
 | 5 | L'absurdité du PIB | `pib-absurdite-indicateur-croissance-bien-etre` | **existait** ; angles manquants ajoutés (pouvoir d'achat, santé du pays) |
 | 6 | Biais de fixation, de statu quo, d'ancrage et coûts irrécupérables | `biais-fixation-statu-quo-couts-irrecuperables` | fait |
 | 7 | Comparatif « et si QS avait gagné ? » | uniquement dans `pq-au-pouvoir-consequences-probables-quebec` | fait (ne concerne que cette note) |
-| 8 | Mouvement pro-therapie et injonction individualisante : tendances sectaires, formatage neoliberal, analogie Octobre Rose/Movember | `therapie-injonction-individualisante-neoliberalism` | **ecrit** 2026-10-13 (FR+EN, 23 sources, posture materialiste/decoloniale, empathie sur les apports reels de la therapie, nuance auto-soin non neoliberal, ancrage RAMQ Quebec) |
+| 8 | Mouvement pro-therapie et injonction individualisante : tendances sectaires, formatage neoliberal, analogie Octobre Rose/Movember | `therapie-injonction-individualisante-neoliberalisme` | **ecrit** 2026-10-13 (FR+EN, 23 sources, posture materialiste/decoloniale, empathie sur les apports reels de la therapie, nuance auto-soin non neoliberal, ancrage RAMQ Quebec) |
 
 Note : le comparatif QS/PQ ne s'applique **qu'à la note sur la victoire du PQ**, pas à la série des comparatifs par niveau.
 
