@@ -70,6 +70,14 @@ L'analogie éclaire la structure, et elle est documentée. Ces campagnes de sens
 
 Le mécanisme est le même que pour la thérapie injonctive : **on donne à l'individu une chose à faire pour se sentir utile**, et cette chose absorbe l'énergie qui aurait pu viser les causes. C'est le reproche classique fait à la **charité** : elle soulage, et parfois elle **désarme** la revendication.
 
+## La critique impossible : le formatage moral de la pensée
+
+Il reste un ressort, plus insidieux que l'économie : le **formatage moral**. Dans certains milieux du soin et de la sensibilisation, un vocabulaire s'installe qui **pré-assigne des positions morales**. Celui qui doute devient « en déni ». Celle qui critique devient « toxique » ou « non sécuritaire ». L'interrogation légitime (cette méthode me convient-elle ? ce thérapeute m'aide-t-il ? ce dispositif est-il le bon ?) est lue comme une **attaque**, alors qu'elle est la condition même d'un soin qui marche.
+
+C'est le point commun avec les dynamiques **sectaires** : un langage interne, une frontière nette entre les « éveillés » et les autres, et une **intolérance à la remise en question** qui protège le groupe plutôt que la personne. Le résultat est exactement ce que la recherche sur la communication appelle un **effet de formatage** : la pensée est pré-cadrée, donc la critique constructive n'a plus de place où se dire. Et sans critique, une pratique **cesse de s'améliorer**.
+
+La critique n'est pas l'ennemie du soin : elle en est le **garde-fou**. Reconnaître qu'une thérapie peut aider **et** qu'elle peut nuire, qu'un thérapeute peut être bienveillant **et** biaisé, qu'une campagne peut financer du concret **et** dépolitiser : tenir les deux à la fois est la seule position adulte. Le refus de cette complexité, lui, ressemble moins à une science qu'à une **foi**.
+
 ## D'où ça vient : une courte histoire
 
 L'injonction n'est pas tombée du ciel. L'asile a enfermé, puis on a voulu « traiter moralement ». Dans les années 1960-70, un courant **critique** (Basaglia, Szasz, Laing, et *Mad Studies* aujourd'hui) a contesté le pouvoir des institutions psychiatriques. En parallèle, des débats internes portent sur la **médicalisation** de la tristesse ordinaire et l'**inflation diagnostique** des manuels (DSM). Nuance honnête : une méta-analyse récente trouve, en moyenne, **peu de changement** de « sévérité » diagnostique d'une version du DSM à l'autre. Le débat est donc **ouvert**, pas tranché. Ce qui reste, c'est la leçon politique : une société a toujours inventé une manière de nommer, et de traiter, ce qu'elle refuse de changer.
@@ -100,7 +108,7 @@ Empathie et rigueur ne s'opposent pas : on peut reconnaître ce que la thérapie
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : dépolitisation](/glossaire#depoliticization), [responsabilité individuelle](/glossaire#individual-responsibility) et [néolibéralisme](/glossaire#neoliberalism).
-> - [Nebula Forge : le système de santé et le complexe médico-industriel](/blog/capitalisme-sante-systeme-medical), [le handicap et le validisme](/blog/handicap-validisme-capitalisme) et [la pensée essentialisante](/blog/pensee-essentialisante-xenophobie-ia).
+> - [Nebula Forge : le système de santé et le complexe médico-industriel](/blog/capitalisme-sante-systeme-medical), [le handicap et le validisme](/blog/handicap-validisme-capitalisme) et [la pensée essentialisante (positions morales pré-assignées)](/blog/pensee-essentialisante-xenophobie-ia).
 
 ## Essayez-le dans le simulateur
 
