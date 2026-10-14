@@ -1,0 +1,111 @@
+---
+id: therapie-injonction-individualisante
+order: 139
+title: "L'injonction à la thérapie : quand le mal-être devient ta responsabilité"
+titleEn: "The therapy injunction: when distress becomes your responsibility"
+excerpt: "« Va voir quelqu'un. » La phrase est devenue un réflexe, presque une politesse. Mais
+  pourquoi l'adresse-t-on toujours à l'individu, et jamais à ce qui le brise ? Enquête sur
+  une injonction qui soulage certains, et qui en même temps dépolitise le mal-être collectif."
+excerptEn: "\"Go see someone.\" The phrase has become a reflex, almost a courtesy. But why is
+  it always addressed to the individual, never to what breaks them? An inquiry into an
+  injunction that helps some people and, at the same time, depoliticizes collective distress."
+category: Démocratie & Société
+date: 2026-10-13
+status: published
+slug: therapie-injonction-individualisante-neoliberalisme
+---
+
+Un ami vous confie qu'il n'en peut plus. Vous répondez, sans y penser : « tu devrais voir quelqu'un ». La phrase est devenue un réflexe, presque une politesse. Elle part d'une bonne intention, et souvent d'un vécu : la thérapie a aidé des gens qu'on aime.
+
+Pourtant, une question mérite d'être posée à voix haute : **pourquoi l'injonction est-elle toujours adressée à l'individu, et jamais à ce qui le brise ?** Pourquoi, quand un pays entier s'effondre dans l'anxiété et l'épuisement, la réponse proposée est-elle une séance par personne, et non un changement de ce qui produit la souffrance ?
+
+Ce texte ne dit pas que la thérapie ne sert à rien. Il dit qu'une pratique utile peut servir de **cache-misère politique** : elle soigne des individus que le système continue de casser.
+
+## Ce qu'on nous dit / La réalité
+
+### Mythe 1 : « La thérapie fonctionne pour tout le monde »
+
+**Ce qu'on nous dit** : il existe des méthodes validées, et si ça ne marche pas, c'est que vous n'avez pas trouvé la bonne ou assez insisté.
+
+**La réalité** : en psychothérapie, l'écart entre les méthodes est souvent plus faible que l'écart entre les thérapeutes et les personnes. La littérature parle même d'un « **verdict du dodo** » : tout le monde gagne, et tout le monde doit avoir des prix. Les facteurs dits **communs** (alliance, attentes, relation) expliqueraient une large part de l'effet, tandis que les techniques **spécifiques** n'en expliqueraient qu'une fraction. Ce résultat est **contesté** : d'autres chercheurs soutiennent que l'équivalence entre approches est fausse et dangereuse, car elle découragerait de chercher ce qui marche pour une personne donnée. Les deux lectures ont leurs données. Ce qui est solide, c'est le constat : **l'adéquation personne-méthode-thérapeute compte plus que l'étiquette de l'école**.
+
+### Mythe 2 : « Si ça ne va pas, c'est ton problème »
+
+**Ce qu'on nous dit** : le mal-être est une affaire privée de gestion de soi. Change tes habitudes, tes pensées, ton hygiène de vie.
+
+**La réalité** : les déterminants **structurels** de la détresse sont massifs et documentés : inégalités de revenus, précarité, insécurité alimentaire, violence, logement, guerres, changement climatique. Une littérature entière, y compris dans les revues de psychiatrie, reproche à la santé mentale dominante de privilégier les facteurs individuels et biomédicaux en mettant de côté les forces qui fabriquent la souffrance.
+
+### Mythe 3 : « La science est neutre »
+
+**Ce qu'on nous dit** : la psychologie est une science, donc au-dessus de la culture et des rapports de pouvoir.
+
+**La réalité** : la psychologie traverse une **crise de réplication** (des résultats célèbres qui ne tiennent pas), et des travaux montrent que la recherche est largement construite sur des populations « WEIRD » (occidentales, instruites, industrialisées, riches, démocratiques). Des ruptures **culturelles** entre thérapeute et patiente (racisme, incompréhension des réalités vécues) mènent à des abandons prématurés. La discipline le reconnaît de plus en plus : des revues appellent à une approche **décoloniale**, y compris depuis les courants critiques comme les *Mad Studies*.
+
+## Ce que la thérapie apporte vraiment
+
+Il faut le dire clairement, parce que nier les bénéfices serait malhonnête : pour beaucoup de gens, **la thérapie aide, et parfois sauve**. Un espace régulier, une écoute sans jugement, des outils concrets, une personne qui ne vous doit rien : cela change des trajectoires.
+
+Mais l'utile a des **limites mesurées** qu'on tait :
+
+- une petite part des patients **s'aggrave** pendant un suivi. Les méta-analyses sur la dépression retrouvent un taux médian de détérioration d'environ **4 %** dans les groupes en thérapie. Ce n'est pas un argument contre la thérapie ; c'est un argument contre la promesse « ça marche pour tout le monde » ;
+- l'effet dépend fortement du thérapeute, qui a ses **biais**, sa fatigue, ses angles morts. Un thérapeute peut **renforcer** un trauma s'il réduit une expérience structurelle (racisme, pauvreté, validisme) à un problème personnel ;
+- il n'existe **aucune méthode universelle**. Trouver ce qui vous convient est un travail de recherche, parfois long, souvent coûteux. Or on présente ce travail comme une évidence, alors qu'il est le cœur du problème.
+
+## Le formatage néolibéral : transformer le politique en personnel
+
+Voici la thèse centrale, et elle est étayée : la **culture thérapeutique** s'est articulée au néolibéralisme. Des travaux académiques montrent qu'elle est devenue une **technologie de gouvernement** : elle apprend à chacun à gérer sa subjectivité comme une entreprise gère ses risques. Le chômage devient « manque de confiance ». Le burn-out devient « mauvaise gestion de son énergie ». L'injustice devient « blessure à guérir ».
+
+Le glissement est repérable dans un mot : la **responsabilisation**. On déplace la responsabilité du **système** vers l'**individu**. On appelle cela « autonomie », « résilience », « self-care ». Le très sérieux reproche fait au discours du *self-care* par la littérature en éthique du soin est exactement celui-ci : il a été mobilisé pour **démanteler les ressources publiques** et **renvoyer le soin à chaque citoyen**.
+
+Attention à ne pas jeter l'auto-soin avec l'eau du bain : d'autres travaux, issus des féminismes noirs, décoloniaux et du handicap, rappellent que prendre soin de soi n'est **pas toujours** néolibéral. Quand il vient de communautés que les institutions ont abandonnées, il est **collectif et politique**. La critique porte sur l'usage qui en est fait par les pouvoirs : auto-soin **au lieu de** services publics, plutôt qu'**en plus d'** eux.
+
+Conséquence pratique : quand on renvoie une crise **systémique** vers une solution **individuelle**, on ne la règle pas. Pire : on la **dépolitise**. Le sujet change, la conversation nécessaire n'a pas lieu.
+
+## Le miroir d'Octobre Rose et de Movember
+
+L'analogie éclaire la structure, et elle est documentée. Ces campagnes de sensibilisation, nées d'élans sincères et utiles, ont dérivé vers un format qui ressemble au nôtre :
+
+- **Octobre Rose** : le ruban a été racheté par le marketing. Des critiques, jusque dans le *British Medical Journal*, dénoncent le **pinkwashing** : des entreprises vendent des produits roses (jusqu'à de l'alcool, facteur de risque du cancer du sein) et donnent l'impression d'agir. L'action individuelle symbolique (acheter, partager, courir) remplace l'action structurelle (réguler, dépister, prévenir).
+- **Movember** : la campagne finance de vrais programmes, mais des critiques, y compris dans la presse étudiante et universitaire, pointent une performance **apolitique** : beaucoup de bruit au mois de novembre, peu de remise en cause de ce qui tue les hommes (conditions de travail, isolement, masculinité sous pression économique).
+
+Le mécanisme est le même que pour la thérapie injonctive : **on donne à l'individu une chose à faire pour se sentir utile**, et cette chose absorbe l'énergie qui aurait pu viser les causes. C'est le reproche classique fait à la **charité** : elle soulage, et parfois elle **désarme** la revendication.
+
+## D'où ça vient : une courte histoire
+
+L'injonction n'est pas tombée du ciel. L'asile a enfermé, puis on a voulu « traiter moralement ». Dans les années 1960-70, un courant **critique** (Basaglia, Szasz, Laing, et *Mad Studies* aujourd'hui) a contesté le pouvoir des institutions psychiatriques. En parallèle, des débats internes portent sur la **médicalisation** de la tristesse ordinaire et l'**inflation diagnostique** des manuels (DSM). Nuance honnête : une méta-analyse récente trouve, en moyenne, **peu de changement** de « sévérité » diagnostique d'une version du DSM à l'autre. Le débat est donc **ouvert**, pas tranché. Ce qui reste, c'est la leçon politique : une société a toujours inventé une manière de nommer, et de traiter, ce qu'elle refuse de changer.
+
+## Ce que ça coûte, ici, au Québec
+
+L'ancrage est concret. Au Québec, la **RAMQ ne couvre pas** un psychologue en **pratique privée** : le régime couvre la psychologie reçue dans le **réseau public** (hôpital, CLSC), avec des attentes et un choix limités ; en privé, la facture est **directement à votre charge**. Dit autrement : la « solution individuelle » proposée est, ici, **individuellement payante**, alors que la cause (travail, loyer, solitude, inégalités) est, elle, **collective**.
+
+## Ce qu'on peut faire : du soin, oui, mais aussi du politique
+
+1. **Ne pas jeter la thérapie.** Continuer à financer et améliorer l'accès public, réduire l'attente, garantir le choix de la langue et la compétence culturelle des intervenant·es. Un soin de qualité est un droit, pas un luxe.
+2. **Ne pas confondre le soin et la cause.** Un service public de santé mentale ne dispense pas de traiter ce qui produit la détresse : travail, logement, inégalités, isolement.
+3. **Refuser la traduction systématique du social en personnel.** Quand quelqu'un dit « je n'en peux plus », répondre « va voir quelqu'un » est parfois juste, et parfois une façon de ne pas entendre ce qu'il décrit vraiment : un système.
+4. **Redonner un contenu collectif à la souffrance.** Les communs, la solidarité organisée, la transformation du travail et du logement agissent sur les déterminants structurels que la séance individuelle ne touche pas.
+
+Empathie et rigueur ne s'opposent pas : on peut reconnaître ce que la thérapie offre **et** refuser qu'on l'utilise pour éviter les vraies conversations.
+
+> **Approfondir : la charité qui désarme**
+>
+> Donner, sensibiliser, soigner : ces gestes soulagent réellement. Le problème commence quand ils **remplacent** la revendication. Voir [la charité et la dépolitisation](/blog/charite-depolitisation-democratie-services-publics).
+
+> **Approfondir : qui a le droit de soigner ?**
+>
+> En santé, des **monopoles professionnels** décident qui peut aider, à quel prix, et avec quelle approche. Cela pèse directement sur l'accès. Voir [la répartition des tâches et les monopoles professionnels en santé](/blog/repartition-taches-monopoles-professionnels-sante).
+
+> **Simulateur** : explorez ce qu'un système qui traite les déterminants structurels (revenu, logement, temps de travail) change au bien-être collectif, avec le [simulateur fédéral](/simulateur-federal).
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : dépolitisation](/glossaire#depoliticization), [responsabilité individuelle](/glossaire#individual-responsibility) et [néolibéralisme](/glossaire#neoliberalism).
+> - [Nebula Forge : le système de santé et le complexe médico-industriel](/blog/capitalisme-sante-systeme-medical), [le handicap et le validisme](/blog/handicap-validisme-capitalisme) et [la pensée essentialisante](/blog/pensee-essentialisante-xenophobie-ia).
+
+## Essayez-le dans le simulateur
+
+La thérapie ne se simule pas, mais ce qu'on lui demande de réparer, si. Notre simulateur modélise les leviers qui agissent sur les déterminants structurels de la détresse : temps de travail, salaire à vie (CSGU), impôt sur la fortune, logement social, services publics universels, budget participatif. Activez le mode expert et comparez « soigner les individus » et « changer les conditions ».
+
+👉 **[Accéder au simulateur](/simulator)**
+
+**Sources** : [Urošević, *Therapy Culture and the Production of Subjectivity in Neoliberalism*](https://journal.ifdt.bg.ac.rs/index.php/fid/article/view/1762) · *The Therapeutic Spirit of Neoliberalism* (JSTOR, Critical Inquiry) · *The misleading Dodo Bird verdict: how much of the outcome variance is explained by common and specific factors?* (ScienceDirect, 2018) · Hunsley & Di Giulio, *Weighing the Evidence for Psychotherapy Equivalence* (2002, réexamen) · Cuijpers et al., *Negative effects of psychotherapies for adult depression: a meta-analysis of deterioration rates* (Journal of Affective Disorders, 2018) · *The effects of psychotherapies for depression on response, remission and deterioration* (Acta Psychiatrica Scandinavica, 2021) · *Perceptions of racial, ethnic and cultural ruptures in counseling* (Journal of Counseling & Development, 2024) · *Racial, ethnic, cultural and national disparities in counseling and psychotherapy outcome* (APA) · *The replication crisis as an indicator of two fundamental misalignments* (ScienceDirect, 2024) · *Replication and reproducibility in cross-cultural psychology* (Journal of Cross-Cultural Psychology) · *Global mental health research and practice: a decolonial approach* (The Lancet Psychiatry, 2022) · [*Decolonising global mental health: the role of Mad Studies*](https://www.cambridge.org/core/journals/global-mental-health/article/decolonising-global-mental-health-the-role-of-mad-studies/EEF259FE948CAA0E25E57036D547EBFC) (Cambridge, Global Mental Health) · *A social determination framework for mental health* (Globalization and Health, Springer) · *Global mental health and its social determinants* (ScienceDirect) · *Caring for ourselves? Self-care and neoliberalism* (Cambridge, Policy Press) · *When Self-Care is Not Neoliberal* (Hypatia, Cambridge) · Carter, *Backlash against the "pinkwashing" of breast cancer awareness campaigns* (BMJ, 2015) · McGill, *The trouble with pinkwashing* · *Movember's Apolitical Performance* (The University Times, 2025) · [*Diagnostic inflation in the DSM: a meta-analysis of changes in diagnostic stringency*](https://pubmed.ncbi.nlm.nih.gov/32736153/) (2020) · *Implications of critical perspectives for psychiatric practice* (Psychiatric Clinics of North America, 2025) · RAMQ, *M'informer sur les services couverts* et *Professionnels offrant des services couverts* (2026).
