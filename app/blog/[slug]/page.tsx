@@ -31,9 +31,29 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
   if (!post) return {};
 
   const useEn = locale === "en" && Boolean(post.contentEn);
+  const title = useEn && post.titleEn ? post.titleEn : post.title;
+  const description = (useEn && post.excerptEn ? post.excerptEn : post.excerpt) ?? undefined;
   return {
-    title: useEn && post.titleEn ? post.titleEn : post.title,
-    description: (useEn && post.excerptEn ? post.excerptEn : post.excerpt) ?? undefined,
+    title,
+    description,
+    // Explicit sharing metadata: without it the card falls back to the layout
+    // (generic title, no per-article image), which is why pasted links used to
+    // unfurl with no thumbnail. `opengraph-image.tsx` provides the image.
+    openGraph: {
+      type: "article",
+      title,
+      description,
+      url: `/blog/${post.slug}`,
+      siteName: "Nebula Forge",
+      locale: useEn ? "en_CA" : "fr_CA",
+      publishedTime: post.date,
+      ...(post.category ? { tags: [post.category] } : {}),
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+    },
   };
 }
 
