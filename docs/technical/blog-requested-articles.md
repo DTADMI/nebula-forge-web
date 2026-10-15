@@ -54,6 +54,7 @@ La passe de profondeur et de maillage sur l'ensemble du blog est **terminée** :
 | 13 | Black capitalism : critique (Washington/NNBL, Nixon OMBE 1969, Black Manifesto, Tulsa, Frazier, Robinson), alternatives cooperatives (FSC, Ujamaa, Rodney), analogies culturelles | `black-capitalism-critique-capitalisme-racial-cooperatives` | **ecrit** 2026-10-13 (FR+EN, sources verifiees) |
 | 14 | Identite/personnalite comme continuite des experiences et de la memoire : indices (soi relationnel, inertie du sommeil, Alzheimer/Clive Wearing), navire de Thesee, verdict elargi, extension IA (persona drift, contexte borne, regles post-entrainement) | `identite-personnalite-continuite-memoire-thesee-ia` | **ecrit** 2026-10-13 (FR+EN, sources verifiees) |
 | 15 | Barbier/coiffeur comme lieu therapeutique : base documentee (PsychoHairapy, ancres de quartier), critique honnete (ce n'est pas une therapie, risque de substitution, mais entraide auto-organisee, preuve mince) | `therapie-injonction-individualisante-neoliberalisme` (section ajoutee) | **ecrit** 2026-10-13 (FR+EN, sources verifiees) |
+| 16 | Ascendance of a Bookworm : critique gauchiste de l'isekai (le merite du repas, guilde, noblesse, adoption, « qui ne travaille pas ne mange pas » : 2 Thess 3:10, Lenine, workhouses ; contre-exemples : communs, ayni/minka, yui, entraide) | `ascendance-bookworm-critique-isekai-capitalisme` | **ecrit** 2026-10-13 (FR+EN, sources verifiees) |
 
 Note : le comparatif QS/PQ ne s'applique **qu'à la note sur la victoire du PQ**, pas à la série des comparatifs par niveau.
 
