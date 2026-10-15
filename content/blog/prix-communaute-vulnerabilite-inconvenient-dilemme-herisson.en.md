@@ -45,7 +45,7 @@ The moral of the hedgehog's dilemma is not "get closer". It is: **find the just 
 
 Sociology knows the "dark side of *Gemeinschaft*" well: in some rural communities, cohesion also serves to **silence**. Barclay and Donnermeyer showed cases where victims of crime were pushed to keep quiet to "keep the peace", under **threat of exclusion**. Conformity, surveillance, gossip, punishment of difference: these are **costs**, and they are not the same as the inconvenience of a neighbour's noise.
 
-**Zygmunt Bauman** (*Community: Seeking Safety in an Insecure World*, 2001) names the core of it: community promises **safety** and costs **freedom**, and there is no final resolution to that tension. **Richard Sennett** (*Together*, 2012) distinguishes two versions: the **covenantal** community, which demands that everyone be alike, and the **civic** community, which negotiates difference. The first costs less at the outset and ends up costing the essential.
+**Zygmunt Bauman** (*Community: Seeking Safety in an Insecure World*, 2001) names the core of it: community promises **safety** and costs **freedom**, and there is no final resolution to that tension. **Richard Sennett** (*Together*, 2012) distinguishes two versions: the **covenantal** community, which demands that everyone be alike, and the **civic** community, which negotiates difference. The first costs less at the outset and ends up costing the essential. The **congregation** is the archetype of that covenantal community: it produces **real** mutual aid and meaning, and it can demand conformity, shame and exclusion in return. See [religions: what they heal, what they damage](/blog/therapie-injonction-individualisante-neoliberalisme).
 
 ### Nuance 3: the cost is distributed unequally
 
