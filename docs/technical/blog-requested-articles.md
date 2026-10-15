@@ -135,3 +135,5 @@ elle efface, et pourquoi), plutôt qu'une galerie de destins.
 
 - **Refonte de profondeur (lots 1 et 2) : terminée.** 0 note « à travailler », 0 note « partielle » ; 125 notes `complet`, 13 exemptées (sujet grave). Suivi : `blog-refonte-tracker.md`.
 - **Seul item RAF restant** : le tableau de votes exhaustif **Québec / Montréal**, **bloqué sur une tâche navigateur** (`docs/technical/blog-raf-browser-tasks.md`, `docs/technical/political-data-quebec-votes-plan.md`). Le **fédéral** est fait et branché (`political-data-federal-votes-45.md`).
+| 12 | Rent-to-own : critiquer la location-vente prédatrice (logement et biens) ; defaut >50%, inclusion predatrice, histoire (tallymen, Provident), dette coloniale, alternatives cooperatives | `rent-to-own-location-vente-predation-credit-alternatives` | **ecrit** 2026-10-13 (FR+EN, sources verifiees) |
+| 13 | Black capitalism : critique (Washington/NNBL, Nixon OMBE 1969, Black Manifesto, Tulsa, Frazier, Robinson), alternatives cooperatives (FSC, Ujamaa, Rodney), analogies culturelles | `black-capitalism-critique-capitalisme-racial-cooperatives` | **ecrit** 2026-10-13 (FR+EN, sources verifiees) |
