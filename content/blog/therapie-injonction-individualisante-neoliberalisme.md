@@ -103,6 +103,18 @@ Attention à ne pas jeter l'auto-soin avec l'eau du bain : d'autres travaux, iss
 
 Conséquence pratique : quand on renvoie une crise **systémique** vers une solution **individuelle**, on ne la règle pas. Pire : on la **dépolitise**. Le sujet change, la conversation nécessaire n'a pas lieu.
 
+## Le dilemme du hérisson : pourquoi on préfère souvent payer quelqu'un
+
+Schopenhauer a laissé une image qui éclaire tout ce dossier. L'hiver, des hérissons se rapprochent pour se tenir chaud ; plus ils se rapprochent, plus ils se piquent. Ils finissent par trouver une **distance juste** - assez près pour la chaleur, assez loin pour ne pas saigner. Freud a popularisé l'image, et *Neon Genesis Evangelion* en a fait un lieu commun : **on ne peut pas être proche sans se blesser, ni seul sans avoir froid.**
+
+C'est là que l'injonction thérapeutique révèle sa séduction. Une thérapie offre quelque chose de rare : de la **chaleur sans les piquants**. La relation est **cadrée**, **bornée** et **payée**. Le professionnel ne vous jugera pas à l'épicerie, ne vous demandera pas de l'aider à déménager, ne s'offusquera pas si vous disparaissez un mois. La distance est **contractuelle** : elle commence et finit à l'heure prévue.
+
+Il faut le redire : ce n'est pas un défaut, c'est un **service réel**, et parfois vital. Mais il faut voir ce que ce service **remplace** possiblement. Ce que la communauté exige comme un **coût** (se montrer, être présent, supporter, s'engager), le marché le propose comme un **produit**. Et une société qui peut **acheter** la chaleur est une société où la chaleur gratuite - celle des voisins, des amis, des tiers lieux - paraît soudain un **mauvais calcul** : trop d'efforts, trop de risques, trop d'inconvénients.
+
+Le dilemme du hérisson n'a pas pour réponse « éloignez-vous » ni « collez-vous ». Sa réponse est **négociez la distance** - ce que fait une communauté, et ce qu'une transaction **évite**. La transaction ne règle pas le dilemme : elle le **contourne** en supprimant l'un des deux hérissons. C'est pourquoi la thérapie injonctive n'est pas seulement une individualisation de la souffrance ; c'est aussi la **substitution d'une relation marchande à une relation commune**.
+
+> **Voir aussi :** ce que coûte réellement la communauté, et pourquoi l'inconvénient n'est pas un défaut du système mais le système lui-même, dans [le prix de la communauté](/blog/prix-communaute-vulnerabilite-inconvenient-dilemme-herisson).
+
 ## La dépression au travail : l'épidémie qu'on traite comme une faute
 
 Il y a un angle où le mensonge est presque parfait : **la santé mentale au travail**.

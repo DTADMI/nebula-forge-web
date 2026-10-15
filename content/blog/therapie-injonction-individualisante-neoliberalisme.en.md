@@ -86,6 +86,18 @@ Careful not to throw self-care out with the bathwater: other work, from Black, d
 
 The practical consequence: when a **systemic** crisis is pushed toward an **individual** solution, it is not solved. Worse: it is **depoliticised**. The subject changes, and the necessary conversation never happens.
 
+## The hedgehog's dilemma: why we often prefer to pay someone
+
+Schopenhauer left an image that illuminates this whole file. In winter, hedgehogs move closer to share warmth; the closer they get, the more they prick each other. They end up finding a **just distance** - close enough for warmth, far enough not to bleed. Freud popularised the image, and *Neon Genesis Evangelion* made it a commonplace: **you cannot be close without being hurt, nor alone without being cold.**
+
+That is where the therapeutic injunction reveals its appeal. Therapy offers something rare: **warmth without the quills**. The relationship is **framed**, **bounded** and **paid for**. The professional will not judge you at the grocery store, will not ask you to help them move, will not take offence if you vanish for a month. The distance is **contractual**: it starts and ends at the appointed hour.
+
+It bears repeating: this is not a flaw, it is a **real service**, and sometimes a vital one. But we must see what that service may **replace**. What community demands as a **cost** (being seen, being present, bearing with others, committing), the market offers as a **product**. And a society that can **buy** warmth is a society where free warmth - from neighbours, friends, third places - suddenly looks like a **bad deal**: too much effort, too much risk, too much inconvenience.
+
+The answer to the hedgehog's dilemma is neither "move away" nor "cling on". It is **negotiate the distance** - which is what a community does, and what a transaction **avoids**. The transaction does not solve the dilemma: it **bypasses** it by removing one of the two hedgehogs. That is why the therapy injunction is not only an individualisation of suffering; it is also the **substitution of a market relation for a communal one**.
+
+> **See also:** what community really costs, and why inconvenience is not a flaw in the system but the system itself, in [the price of community](/blog/prix-communaute-vulnerabilite-inconvenient-dilemme-herisson).
+
 ## Workplace depression: the epidemic treated as a fault
 
 There is one angle where the lie is almost perfect: **mental health at work**.

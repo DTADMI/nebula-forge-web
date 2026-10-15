@@ -79,7 +79,7 @@ Une communauté qui demande d'accepter les **imperfections** peut glisser vers u
 
 ### Nuance 5 : la vulnérabilité n'est pas une vertu en soi
 
-Le discours populaire sur la vulnérabilité (sa version la plus médiatisée, celle des conférences à grand succès) peut devenir une **injonction** : sois transparent, sois un livre ouvert, raconte ton trauma, « ouvre-toi ». C'est-à-dire une **extraction** de plus - et une extraction demandée à ceux qui ont déjà peu. La vulnérabilité qui compte n'est pas **exigée** : elle est **choisie**, **bornée** et **réciproque**. Une confession sans porte de sortie n'est pas de l'intimité, c'est de l'exposition.
+Le discours populaire sur la vulnérabilité (sa version la plus médiatisée, celle des conférences à grand succès) peut devenir une **injonction** : sois transparent, sois un livre ouvert, raconte ton trauma, « ouvre-toi ». C'est-à-dire une **extraction** de plus - et une extraction demandée à ceux qui ont déjà peu. La vulnérabilité qui compte n'est pas **exigée** : elle est **choisie**, **bornée** et **réciproque**. Une confession sans porte de sortie n'est pas de l'intimité, c'est de l'exposition. Le pendant institutionnel de cette injonction est le réflexe **« va voir quelqu'un »** : quand le mal-être collectif est renvoyé à chacun, la vulnérabilité devient une **prestation**, et la chaleur gratuite (voisins, amis, tiers lieux) paraît un mauvais calcul. C'est le dilemme du hérisson contourné par une transaction : voir [l'injonction à la thérapie](/blog/therapie-injonction-individualisante-neoliberalisme).
 
 ### Nuance 6 : le capital social peut fermer autant qu'ouvrir
 
@@ -130,7 +130,7 @@ Mais il faut trois conditions, sinon la phrase devient une **justification** : q
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : biens communs](/glossaire#commons) et [économie solidaire](/glossaire#solidarity-economy).
-> - [L'entraide face à la défaillance systémique](/blog/entraide-defaillance-systemique-benevoles-etat) et [le pro-social contre l'extraction](/blog/design-pro-social-anti-extraction-retention).
+> - [L'entraide face à la défaillance systémique](/blog/entraide-defaillance-systemique-benevoles-etat), [le pro-social contre l'extraction](/blog/design-pro-social-anti-extraction-retention) et [l'injonction à la thérapie](/blog/therapie-injonction-individualisante-neoliberalisme).
 
 ## Essayez-le dans le simulateur
 
