@@ -56,6 +56,26 @@ Then came the hardest lesson, and it is **neoliberal**. In Europe and North Amer
 
 From these examples, we do not conclude "others do better". We draw a **rule**: what acts on distress is rarely the technique alone, but the **conditions around it** - social ties, continuity, non-stigmatisation, meaning, material security, the chance to be useful to the group. This is what the literature calls **common** factors, and it is also what the injunctive therapy **loses sight of**: it isolates a session and forgets the village, the wage, the housing and the work that make it effective - or useless.
 
+### The barber and the stylist: the "third place" as care
+
+In many Black American communities (and beyond: salons, cafés, hammams, churches, tea houses), people say that **the barber or stylist acts as a therapist**. The argument has a real basis, and it must be taken seriously before being criticised.
+
+**What is documented.** The barbershop and the salon are **neighbourhood anchors**: qualitative studies describe them as safe places where people talk, confide, and sometimes intervene in a crisis. Trained programmes have grown there: **trained barbers** in mental health, the **PsychoHairapy** approach (Mbilishaka) training stylists as frontline health workers, and tested interventions - the best known targeting **hypertension** among Black men (a randomised trial in barbershops), and violence-reduction programmes (Shape-Up).
+
+**Why it works (when it works).** For **material** reasons, not mystical ones:
+- trust and the **length** of the relationship (years, sometimes a lifetime);
+- **cultural proximity** and the absence of stigma (no file, no hospital waiting room);
+- **physical touch** and care for the body;
+- the place as a **social space** - what sociology calls the *third place*, between home and work.
+
+**The critique, honestly.**
+1. **It is not therapy.** No clinical training, no supervision, no guaranteed confidentiality, no therapeutic accountability. Confusing human warmth with treatment loads the barber with a burden he did not ask for and is not equipped to carry.
+2. **The risk of substitution.** If the salon replaces an absent health service, the repair of a **collective** lack is **individualised** (and often **gendered**): the same trap as rent-to-own or the therapy injunction, applied here to a community left to fend for itself.
+3. **But not the same thing.** A decisive nuance: this care is not a market, it is **self-organised** mutual aid, with real ties. Calling it "neoliberal" would be unfair. The right reading: it is **real solidarity compensating for a real withdrawal** - and the solution is not to replace it, but to **back it** with accessible public services.
+4. **The evidence base is thin.** Many studies are small, qualitative, local. The famous barbershop randomised trials concern mostly **physical** outcomes, not psychological ones. So we must claim less than the popular narrative claims.
+
+**What these places really are.** Neither a clinic nor a gimmick: **social determinants of mental health** - ties, meaning, an entry point where people already are. Exactly the lesson of the previous section: what acts is the **environment** around the person. And exactly what the **therapy injunction** forgot: it sends the person to an institution, sometimes destroying the only tie that held them.
+
 ## The neoliberal formatting: turning the political into the personal
 
 Here is the central thesis, and it is supported: **therapy culture** became articulated with neoliberalism. Academic work shows it became a **technology of government**: it teaches each of us to manage our subjectivity the way a firm manages its risks. Unemployment becomes "lack of confidence." Burnout becomes "poor energy management." Injustice becomes "a wound to heal."
