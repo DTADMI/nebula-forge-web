@@ -79,12 +79,34 @@ C'est ici qu'il faut de la rigueur, car les références populaires trahissent s
 - **Wakanda** (dans *Black Panther*) est une **Afrofuturista** fantasmatique, pas un programme : c'est une **monarchie** dont la richesse repose sur une ressource (le vibranium) ; le film lui-même, avec Killmonger, en soulève la **contradiction** (un pays riche qui n'aide pas les siens). À utiliser comme **allégorie**, pas comme plan.
 - **« Buy Black »** soulage ponctuellement et **dépolitise** structurellement : c'est l'équivalent, dans la consommation, du rent-to-own - on **inclut** et on **extrait**, en donnant l'impression d'agir.
 
+## La critique de gauche : Garvey, l'« empire noir » et le piège de l'État-nation
+
+Il faut rendre justice à Marcus Garvey avant de le critiquer : l'**UNIA** est le plus grand mouvement noir de son époque, porteur d'une **fierté** réelle dans un monde qui la refuse. Mais la gauche lui a adressé deux objections, et elles restent valables.
+
+- **Le nationalisme contre la classe.** Les socialistes noirs de l'époque, et jusqu'à *Jacobin* aujourd'hui, reprochent à Garvey de connaître **peu l'Afrique** et de n'offrir **rien aux travailleur·ses noirs** sur ce qui structure leur vie : salaires, logement, syndicats. Un drapeau ne remplace pas un contrat de travail.
+- **Le piège de l'État-nation.** *The Funambulist* parle de « **Black Zionism** » : fonder la libération sur un **État** revient à **reproduire la logique coloniale** - une terre « promise » à un peuple, avec le risque de **déposséder les Africain·es** qui y vivent déjà. C'est le reproche adressé à tout projet de terre promise.
+- **Le précédent, et il est instructif.** Avant Garvey, l'**American Colonization Society** (1816), fondée par des **blancs** (Henry Clay, Francis Scott Key), a « rapatrié » quelque 12 000 à 15 000 personnes vers ce qui devint le Liberia. Le projet n'était pas l'émancipation : c'était le **débarras**. Retenir la leçon : quand un projet de « retour » arrange aussi les puissants, il faut examiner **à qui il profite**.
+
+C'est cela, la critique décisive : le racisme n'est pas résolu par un **billet d'avion**, et l'Afrique n'est pas un **espace vide** à occuper. Les dérivées de ce rêve - « Year of Return » (Ghana, 2019), « Blaxit », l'éthiopianisme, les micro-nations imaginaires - partagent un même angle mort : elles traitent le racisme comme un **problème de lieu**, alors que c'est un **problème de pouvoir**. Par ailleurs, Garvey et Du Bois ne s'opposaient pas seulement sur le lieu, mais sur la **stratégie** : intégration et combat politique d'un côté, séparatisme et commerce de l'autre.
+
+## Wakanda : les problèmes du fantasme
+
+Wakanda est une **allégorie**, pas un programme, et le dire permet de l'utiliser correctement plutôt que de la confondre avec un modèle.
+
+- **Une monarchie héréditaire** accédant au trône par un **rite de combat** : l'anti-démocratie.
+- **Une économie de la ressource unique** (le vibranium) : c'est le **modèle de la malédiction des ressources**, où la richesse est monopolisée et la justice dépend du bon vouloir du souverain.
+- **L'isolationnisme** contredit le panafricanisme : un pays riche qui laisse les siens souffrir ailleurs - la **contradiction** que Killmonger incarne, et que le film lui-même met en scène.
+- **La critique afrofuturiste** (Redefining the Colonial ; Asante & Pindi ; *The Conversation*) : le film offre une **Afrique imaginaire** là où existent des **luttes réelles**, et sa réussite hollywoodienne dépolitise autant qu'elle célèbre.
+
+Wakanda vaut comme **image du possible** (une Afrique non colonisée), jamais comme **plan** (une monarchie à ressource). Le confondre avec un projet politique, c'est retomber dans le rêve d'empire.
+
 ## Ce qui marche : du collectif, pas du capital
 
 1. **Réparations.** La dette est **mesurable** : spoliation, ségrégation, crédit refusé. Le *Black Manifesto* l'avait chiffrée. Un **transfert** répare ; une **boutique** ne répare pas.
 2. **Coopératives et sol.** La Federation of Southern Cooperatives défend la **terre** ; les fiducies foncières retirent le sol du marché - voir [la fiducie foncière communautaire](/blog/community-land-trust-fiducie-fonciere-communautaire-logement).
 3. **Éducation et santé publiques.** Ce sont les **biens communs** qui ont le plus fait progresser les populations, ici comme ailleurs.
-4. **Contre la règle du marché.** Dans un système racial, la **règle** est la cible, pas l'acteur : ce qui émancipa Greenwood fut une **communauté**, et ce qui l'emporta fut une **loi**.
+4. **Panafricanisme par le bas, pas par l'empire.** La solidarité internationale (indépendances, coopérations Sud-Sud, Sankara, Nkrumah) lie les peuples ; l'empire noir les oppose. Le projet n'est pas d'**occuper** une terre, c'est de **s'unir** contre un système.
+5. **Contre la règle du marché.** Dans un système racial, la **règle** est la cible, pas l'acteur : ce qui émancipa Greenwood fut une **communauté**, et ce qui l'emporta fut une **loi**.
 
 > **Approfondir : la race comme construction sociale**
 >
@@ -107,4 +129,4 @@ Notre simulateur modélise la **réparation** plutôt que la **substitution** : 
 
 👉 **[Accéder au simulateur](/simulator)**
 
-**Sources** : Wikipedia, *Black capitalism* · Washington, *National Negro Business League* (1900-1915), Du Bois Review (Cambridge) · Boston Review, *A Bad Check for Black America* (sur l'OMBE, décret 11458, 1969) · CRS, *The Minority Business Development Agency: An Overview of Its History* (OMBE 1969, MBDA 1979) · *Black Power-Nixon Style: The Nixon Administration and Minority Business Enterprise* (Business History Review) · *The Debate on Reparations: the Black Manifesto* (Michigan Historical Review) · Frazier, *Black Bourgeoisie* (1957) et *Between Scorn and Longing: Frazier's Black Bourgeoisie* (JSTOR) · Robinson, *Black Marxism: The Making of the Black Radical Tradition* (1983) · *The Destruction of Black Wall Street: Tulsa's 1921 Riot* (Wiley) et *After the Burning: The Economic Effects of the 1921 Tulsa Race Massacre* (NBER) · Gordon Nembhard, *Collective Courage* et Federation of Southern Cooperatives (1967) · Rodney, *How Europe Underdeveloped Africa* (1972).
+**Sources** : Wikipedia, *Black capitalism* · Washington, *National Negro Business League* (1900-1915), Du Bois Review (Cambridge) · Boston Review, *A Bad Check for Black America* (sur l'OMBE, décret 11458, 1969) · CRS, *The Minority Business Development Agency: An Overview of Its History* (OMBE 1969, MBDA 1979) · *Black Power-Nixon Style: The Nixon Administration and Minority Business Enterprise* (Business History Review) · *The Debate on Reparations: the Black Manifesto* (Michigan Historical Review) · Frazier, *Black Bourgeoisie* (1957) et *Between Scorn and Longing: Frazier's Black Bourgeoisie* (JSTOR) · Robinson, *Black Marxism: The Making of the Black Radical Tradition* (1983) · *The Destruction of Black Wall Street: Tulsa's 1921 Riot* (Wiley) et *After the Burning: The Economic Effects of the 1921 Tulsa Race Massacre* (NBER) · Gordon Nembhard, *Collective Courage* et Federation of Southern Cooperatives (1967) · Rodney, *How Europe Underdeveloped Africa* (1972). · Jacobin, *Why Black Socialists Opposed Marcus Garvey* (2026) · W. C. Anderson, *The Lingering Threat of Black Zionism* (The Funambulist) · American Colonization Society (Britannica ; Wikipedia) · *DuBois versus Garvey: Race Propagandists at War* (JSTOR) · *Redefining the Colonial: An Afrofuturist Analysis of Wakanda* (JFS, 2019) · Asante & Pindi, *(Re)imagining African futures: Wakanda and the politics of representation* · The Conversation, *Black Panther, Wakanda Forever and the problem with Hollywood* (2023)

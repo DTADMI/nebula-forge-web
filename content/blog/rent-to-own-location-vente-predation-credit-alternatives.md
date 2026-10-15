@@ -59,6 +59,18 @@ Trois enseignements, qui dépassent le produit :
 2. **On t'inclut pour mieux t'extraire.** L'exclusion et l'inclusion prédateuse ne s'opposent pas : elles se **relaient**. On exclut du crédit bancaire, puis on inclut par une porte plus chère.
 3. **Le logement comme marchandise produit la trappe.** Si le sol et le bâti sont des actifs, la location-vente est une **modalité de la rente**, pas un chemin vers l'émancipation.
 
+## La critique de gauche : la propriété n'est pas la solution
+
+La gauche va plus loin que « c'est prédateur ». Son objection est **structurelle** : le rent-to-own n'est pas un accident du crédit, c'est la **forme populaire de la rente**.
+
+- **La rente contre la production.** Pour la critique marxiste, la rente est un revenu **sans production** : le propriétaire prélève une part de la valeur sans la créer. Le rent-to-own organise cela à l'échelle du ménage : on ne vend pas un bien, on **loue un droit d'y accéder**.
+- **Le logement comme actif.** La **financiarisation du logement** transforme un **droit social** en **actif d'investissement** ; la protection sociale **par le patrimoine** (*asset-based welfare*) remplace les services publics par la propriété individuelle - et cette substitution est le cœur de la critique. Voir les travaux fédéraux canadiens sur la financiarisation du logement et la littérature comparée sur l'*asset-based welfare*.
+- **L'« ownership society ».** Le slogan de George W. Bush (2004) résume l'idéologie : au lieu de garantir un toit, faire de chacun un **propriétaire**. C'est la version politique du rent-to-own. Or, dans un marché de la rareté, **tout le monde ne peut pas être propriétaire** : il faut des perdants.
+- **La conclusion de gauche** : arrêtons de vouloir rendre tout le monde propriétaire. Ce qui garantit un toit, c'est la **démarchandisation**, pas la généralisation de l'accession. Le but n'est pas que chacun **achète** son logement, c'est que chacun **en ait un** - par le public, la coopérative, la fiducie.
+
+Le désaccord n'est donc pas « prédateur ou non » : il est **axiologique**. À droite, on veut **plus d'accession** ; à gauche, on veut **moins de marché**.
+
+
 ## Ce qui marche vraiment (monde et âges)
 
 L'humanité a déjà résolu ce problème, et **sans** mettre chaque ménage sur une trappe.
@@ -72,6 +84,8 @@ L'humanité a déjà résolu ce problème, et **sans** mettre chaque ménage sur
 - **Le trio du Québec** : plafonner les loyers, **construire hors marché**, et **retirer le sol du marché**.
 
 Le point commun : on ne rend pas chaque individu solvable ; on **rend le bien accessible**. Le rent-to-own fait l'inverse : il rend le bien **payant** et la personne **endettable**.
+
+Et la gauche ajoute sa propre liste : **démarchandiser**, pas seulement réguler - plafonner les loyers, **exproprier** quand c'est nécessaire, généraliser le logement public, soutenir les **syndicats de locataires**, et traiter le logement comme une **infrastructure**, pas comme un actif.
 
 ## Ce qu'on peut faire, ici
 
@@ -102,4 +116,4 @@ Notre simulateur modélise la sortie du crédit extractif : logement social, coo
 
 👉 **[Accéder au simulateur](/simulator)**
 
-**Sources** : NCLC, *The Rent-to-Own Racket* (2016) et *Policy Recommendations: Ways to Prevent Built-to-Fail Land Contracts* (2024, défaut précoce > 50 %) · NAACP, *Rent to Own Schemes and Predatory Lending Practices* · Cates, *Poverty Delivered: Rent-to-Own and Predatory Inclusion* (SAGE, 2021) · U.S. Department of Defense (2005), classification du rent-to-own comme prêt prédateur · Wikipedia, *Rent-to-own* (histoire et périmètre) · O'Connell, *Credit and Community: Working-Class Debt in the UK since 1880* (Oxford) et *The Provident Clothing and Supply Company* (1925-1960) · Debt Justice / CADTM, *The colonial roots of global south debt* (2023) · *Dirt and Debt: The Racialization of Default in Brazil* (Érudit, 2023) · BSA, *The History of Building Societies* · Encyclopédie canadienne, *Housing Co-operatives* · Cooperative Housing International, *FUCVAM* · Socialhousing Wien, *History* (Vienne rouge) et Gov.sg, *Singapore's public housing*.
+**Sources** : NCLC, *The Rent-to-Own Racket* (2016) et *Policy Recommendations: Ways to Prevent Built-to-Fail Land Contracts* (2024, défaut précoce > 50 %) · NAACP, *Rent to Own Schemes and Predatory Lending Practices* · Cates, *Poverty Delivered: Rent-to-Own and Predatory Inclusion* (SAGE, 2021) · U.S. Department of Defense (2005), classification du rent-to-own comme prêt prédateur · Wikipedia, *Rent-to-own* (histoire et périmètre) · O'Connell, *Credit and Community: Working-Class Debt in the UK since 1880* (Oxford) et *The Provident Clothing and Supply Company* (1925-1960) · Debt Justice / CADTM, *The colonial roots of global south debt* (2023) · *Dirt and Debt: The Racialization of Default in Brazil* (Érudit, 2023) · BSA, *The History of Building Societies* · Encyclopédie canadienne, *Housing Co-operatives* · Cooperative Housing International, *FUCVAM* · Socialhousing Wien, *History* (Vienne rouge) et Gov.sg, *Singapore's public housing*. · Deficit gere par la Chambre des communes / Gouvernement du Canada, *The Financialization of Housing in Canada* (2022) · *Comparing asset-based welfare capitalism* (Housing Studies, 2022) et Springer, *Housing Inequalities and Social Policy Under Global Neoliberalism* (2026) · *What is Rent?* (The Anarchist Library)

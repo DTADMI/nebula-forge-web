@@ -42,6 +42,17 @@ Three lessons, beyond the product:
 2. **You are included in order to be extracted from.** Exclusion and predatory inclusion do not oppose each other: they **relay**. You are excluded from bank credit, then included through a dearer door.
 3. **Housing as a commodity produces the trap.** If land and buildings are assets, lease-to-own is a **form of rent extraction**, not a road to emancipation.
 
+## The left critique: property is not the solution
+
+The left goes further than "it is predatory". Its objection is **structural**: rent-to-own is not a credit accident, it is the **popular form of rent extraction**.
+
+- **Rent against production.** For the Marxist critique, rent is income **without production**: the owner takes a share of value without creating it. Rent-to-own organises that at household scale: what is sold is not a good, but a **leased right of access** to it.
+- **Housing as an asset.** The **financialisation of housing** turns a **social right** into an **investment asset**; protection through **asset-based welfare** replaces public services with individual ownership - and that substitution is the core of the critique (Canadian federal work on housing financialisation; comparative literature on asset-based welfare).
+- **The "ownership society".** George W. Bush's 2004 slogan sums up the ideology: instead of guaranteeing a roof, make everyone an **owner**. That is the political version of rent-to-own. But in a scarcity market, **everyone cannot be an owner**: losers are required.
+- **The left's conclusion**: stop trying to make everyone an owner. What guarantees a roof is **decommodification**, not the generalisation of purchase. The goal is not that each person **buys** their housing, but that each person **has** one - through the public sector, the cooperative, the trust.
+
+The disagreement is therefore not "predatory or not": it is **axiological**. The right wants **more ownership**; the left wants **less market**.
+
 ## What actually works (world and ages)
 
 Humanity has already solved this problem - **without** putting every household on a trap.
@@ -55,6 +66,8 @@ Humanity has already solved this problem - **without** putting every household o
 - **Quebec's trio**: cap rents, **build outside the market**, and **remove land from the market**.
 
 The common point: you do not make each individual solvent; you **make the good accessible**. Rent-to-own does the opposite: it makes the good **payable** and the person **indebted**.
+
+And the left adds its own list: **decommodify**, not merely regulate - cap rents, **expropriate** where needed, generalise public housing, support **tenant unions**, and treat housing as **infrastructure**, not an asset.
 
 ## What we can do, here
 
@@ -85,4 +98,4 @@ Our simulator models the exit from extractive credit: social housing, cooperativ
 > - [NFW glossary: worker cooperative](/glossaire#worker-cooperative), [solidarity economy](/glossaire#solidarity-economy) and [social housing](/glossaire#social-housing).
 > - [Nebula Forge: the myths of affordable housing](/blog/mythes-logement-abordable-montreal), [the community land trust](/blog/community-land-trust-fiducie-fonciere-communautaire-logement) and [divide and rule](/blog/neoliberalisme-diviser-regner-astuces-systemiques-solutions).
 
-**Sources**: NCLC, *The Rent-to-Own Racket* (2016) and *Policy Recommendations: Ways to Prevent Built-to-Fail Land Contracts* (2024, early default > 50%) · NAACP, *Rent to Own Schemes and Predatory Lending Practices* · Cates, *Poverty Delivered: Rent-to-Own and Predatory Inclusion* (SAGE, 2021) · U.S. Department of Defense (2005), rent-to-own listed as predatory lending · Wikipedia, *Rent-to-own* (history and scope) · O'Connell, *Credit and Community: Working-Class Debt in the UK since 1880* (Oxford) and *The Provident Clothing and Supply Company* (1925-1960) · Debt Justice / CADTM, *The colonial roots of global south debt* (2023) · *Dirt and Debt: The Racialization of Default in Brazil* (Érudit, 2023) · BSA, *The History of Building Societies* · Canadian Encyclopedia, *Housing Co-operatives* · Cooperative Housing International, *FUCVAM* · Socialhousing Wien, *History* (Red Vienna) and Gov.sg, *Singapore's public housing*.
+**Sources**: NCLC, *The Rent-to-Own Racket* (2016) and *Policy Recommendations: Ways to Prevent Built-to-Fail Land Contracts* (2024, early default > 50%) · NAACP, *Rent to Own Schemes and Predatory Lending Practices* · Cates, *Poverty Delivered: Rent-to-Own and Predatory Inclusion* (SAGE, 2021) · U.S. Department of Defense (2005), rent-to-own listed as predatory lending · Wikipedia, *Rent-to-own* (history and scope) · O'Connell, *Credit and Community: Working-Class Debt in the UK since 1880* (Oxford) and *The Provident Clothing and Supply Company* (1925-1960) · Debt Justice / CADTM, *The colonial roots of global south debt* (2023) · *Dirt and Debt: The Racialization of Default in Brazil* (Érudit, 2023) · BSA, *The History of Building Societies* · Canadian Encyclopedia, *Housing Co-operatives* · Cooperative Housing International, *FUCVAM* · Socialhousing Wien, *History* (Red Vienna) and Gov.sg, *Singapore's public housing*. · House of Commons / Government of Canada, *The Financialization of Housing in Canada* (2022) · *Comparing asset-based welfare capitalism* (Housing Studies, 2022) and Springer, *Housing Inequalities and Social Policy Under Global Neoliberalism* (2026) · *What is Rent?* (The Anarchist Library)
