@@ -16,6 +16,8 @@ status: published
 slug: neoliberalisme-diviser-regner-astuces-systemiques-solutions
 ---
 
+**Vous** connaissez la scène : on **vous** demande d'aimer votre collègue et de le battre, le même jour. **Vous** l'avez peut-être vécue au travail, dans un open space où l'on vous dit « tous ensemble », en vous classant du même coup l'un contre l'autre. L'absurdité n'est pas une hypothèse : c'est une organisation du travail.
+
 Une vidéo satirique imaginait récemment un manuel de management enseignant aux patrons « comment diviser les travailleurs » : organigrammes, uniformes, primes d'équipe, intérimaires, concurrence entre collègues. Le ressort comique tient à une chose : **tout y est vrai**.
 
 Mais il faut se méfier d'une lecture trop facile. Parler de « complot » serait rassurant et faux. Ce que décrit la satire n'est pas une réunion secrète de méchants : c'est un **système** qui produit la division **tout seul**, par ses règles ordinaires. Voilà pourquoi ces mécanismes sont si difficiles à voir : personne n'a besoin de les vouloir pour qu'ils fonctionnent.

@@ -1,3 +1,5 @@
+**You** know the scene: **you** are asked to love your colleague and to beat your colleague, on the same day. **You** may have lived it at work, in an open space where they say "all together" while ranking **you** against each other. The absurdity is not a hypothesis: it is a work organisation.
+
 A recent satirical video imagined a management manual teaching bosses "how to divide workers": org charts, uniforms, team bonuses, temps, competition between colleagues. The comedy works because of one thing: **all of it is true**.
 
 But beware of too easy a reading. Calling it a "conspiracy" would be comforting and false. What the satire describes is not a secret meeting of villains: it is a **system** that produces division **on its own**, through its ordinary rules. That is why these mechanisms are so hard to see: no one needs to intend them for them to work.

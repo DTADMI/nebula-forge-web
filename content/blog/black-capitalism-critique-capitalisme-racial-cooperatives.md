@@ -16,7 +16,11 @@ status: published
 slug: black-capitalism-critique-capitalisme-racial-cooperatives
 ---
 
+Imaginez la scène. On **vous** explique que le racisme a confisqué la terre, l'école et le crédit de vos grands-parents, puis qu'on va réparer cela - en **vous** vendant une boutique. **Vous** avez bien lu. C'est le programme « black capitalism », et l'absurdité est assumée.
+
 Le mot surprend toujours : **« Black capitalism »** a été popularisé par un président républicain. En 1968, Richard Nixon en fait un thème de campagne, puis un programme. En **1969**, il signe un décret créant le *Office of Minority Business Enterprise* (OMBE) - une agence **sans budget propre**, chargée de solliciter des dons privés. Le titre d'un article du *Boston Review* résume l'affaire : **« un chèque en bois pour l'Amérique noire »**.
+
+Comme au **Monopoly** : on te vend la case, mais le plateau, les règles et la banque restent à ceux qui les ont dessinés. Et quand tu perds, ce n'est pas un accident : c'est la règle.
 
 L'idée était simple, et elle circule encore : puisque le racisme a privé les Noir·es de capital, donnons-leur des **entreprises**. L'émancipation passerait par le marché. Mais un demi-siècle plus tard, l'**écart de patrimoine** entre ménages blancs et noirs aux États-Unis reste massif. Et si ce n'était pas un échec accidentel, mais le **produit logique** du projet ?
 

@@ -1,4 +1,8 @@
+Imagine the scene. You are told that racism confiscated your grandparents' land, schooling and credit, and that this will now be repaired - by selling **you** a shop. **You** read that right. Such is the "black capitalism" programme, and the absurdity is deliberate.
+
 The word still surprises: **"Black capitalism"** was popularised by a Republican president. In 1968 Richard Nixon made it a campaign theme, then a programme. In **1969** he signed an order creating the *Office of Minority Business Enterprise* (OMBE) - an agency with **no budget of its own**, tasked with soliciting private donations. The title of a *Boston Review* piece sums it up: **"a bad check for Black America"**.
+
+As in **Monopoly**: you are sold the square, but the board, the rules and the bank stay with those who drew them. And when you lose, it is not an accident: it is the rule.
 
 The idea was simple, and it still circulates: since racism stripped Black people of capital, give them **businesses**. Emancipation would come through the market. But half a century later, the **wealth gap** between white and Black households in the United States remains huge. And what if this were not an accidental failure, but the **logical product** of the project?
 
