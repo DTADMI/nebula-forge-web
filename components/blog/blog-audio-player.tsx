@@ -81,6 +81,20 @@ const LABEL_KEYS = {
   remaining: '',
   shortcutsTitle: '',
   reset: '',
+  followTooltip: '',
+  seekTooltip: '',
+  skipBackTooltip: '',
+  skipForwardTooltip: '',
+  restartTooltip: '',
+  volumeTooltip: '',
+  pitchTooltip: '',
+  fontSizeTooltip: '',
+  lineHeightTooltip: '',
+  letterSpacingTooltip: '',
+  previewTooltip: '',
+  readSelectionTooltip: '',
+  resetComfortTooltip: '',
+  themeTooltip: '',
 } as const;
 
 type ReadingTheme = 'default' | 'sepia' | 'contrast';
@@ -192,8 +206,7 @@ export function BlogAudioPlayer({
   const rateRef = React.useRef(DEFAULTS.speed);
   const pitchRef = React.useRef(DEFAULTS.pitch);
   const volumeRef = React.useRef(DEFAULTS.volume);
-  const followRef = React.useRef(true);
-  const lineFocusRef = React.useRef(false);
+  const followRef = React.useRef(true);  const lineFocusRef = React.useRef(false);
   const sleepStopRef = React.useRef(false);
   const keyHandlerRef = React.useRef<(event: KeyboardEvent) => void>(() => {});
 
@@ -257,6 +270,29 @@ export function BlogAudioPlayer({
   }, [volume]);
   React.useEffect(() => {
     followRef.current = follow;
+  }, [follow]);
+
+  // User scroll turns the follower OFF without stopping playback: the reader
+  // takes over the page. We listen to *intent* events (wheel, touch, keys)
+  // rather than `scroll`, so the engine's own smooth scrollIntoView does not
+  // switch the follower off by itself.
+  React.useEffect(() => {
+    if (!follow) return;
+    const stopFollow = (event: Event) => {
+      if (event.type === 'keydown') {
+        const key = (event as KeyboardEvent).key;
+        if (!['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End'].includes(key)) return;
+      }
+      setFollow(false);
+    };
+    window.addEventListener('wheel', stopFollow, { passive: true });
+    window.addEventListener('touchmove', stopFollow, { passive: true });
+    window.addEventListener('keydown', stopFollow);
+    return () => {
+      window.removeEventListener('wheel', stopFollow);
+      window.removeEventListener('touchmove', stopFollow);
+      window.removeEventListener('keydown', stopFollow);
+    };
   }, [follow]);
   React.useEffect(() => {
     lineFocusRef.current = lineFocus;
@@ -585,6 +621,7 @@ export function BlogAudioPlayer({
             onClick={toggle}
             disabled={failed}
             aria-label={playing ? L.pause : L.play}
+            title={playing ? L.pause : L.play}
             className={cn(iconButton, 'bg-primary text-primary-foreground hover:opacity-90')}
           >
             {playing ? <Pause aria-hidden="true" className="h-5 w-5" /> : <Play aria-hidden="true" className="h-5 w-5" />}
@@ -594,6 +631,7 @@ export function BlogAudioPlayer({
               type="button"
               onClick={() => skipTo(chunkIndex - 1)}
               aria-label={L.skipBack}
+              title={L.skipBackTooltip}
               disabled={failed}
               className={cn(iconButton, 'text-foreground hover:bg-muted')}
             >
@@ -603,6 +641,7 @@ export function BlogAudioPlayer({
               type="button"
               onClick={() => skipTo(chunkIndex + 1)}
               aria-label={L.skipForward}
+              title={L.skipForwardTooltip}
               disabled={failed}
               className={cn(iconButton, 'text-foreground hover:bg-muted')}
             >
@@ -612,6 +651,7 @@ export function BlogAudioPlayer({
               type="button"
               onClick={() => engineRef.current?.restart()}
               aria-label={L.restart}
+              title={L.restartTooltip}
               disabled={failed}
               className={cn(iconButton, 'text-foreground hover:bg-muted')}
             >
@@ -643,6 +683,7 @@ export function BlogAudioPlayer({
                 value={chunkIndex}
                 onChange={(event) => skipTo(Number(event.target.value))}
                 aria-label={L.seek}
+                title={L.seekTooltip}
                 className={rangeClass}
               />
               <span className="w-10 shrink-0 font-mono text-xs tabular-nums text-muted-foreground">
@@ -665,7 +706,7 @@ export function BlogAudioPlayer({
                 onClick={() => setFollow((value) => !value)}
                 aria-label={L.follow}
                 aria-pressed={follow}
-                title={L.follow}
+                title={L.followTooltip}
                 className={cn(toggleButton, follow ? 'bg-primary/15 text-primary' : 'text-muted-foreground hover:bg-muted')}
               >
                 <ArrowDownToLine aria-hidden="true" className="h-4 w-4" />
@@ -720,6 +761,7 @@ export function BlogAudioPlayer({
               restartIfActive();
             }}
             aria-label={L.speed}
+            title={L.speed}
             className={cn(fieldClass, 'h-9')}
           >
             {speeds.map((rate) => (
@@ -744,12 +786,13 @@ export function BlogAudioPlayer({
               <Sparkles aria-hidden="true" className="h-3.5 w-3.5" />
               {L.preview}
             </span>
-            <button type="button" onClick={previewVoice} className={cn(fieldClass, 'h-8 hover:bg-muted')}>
+            <button type="button" onClick={previewVoice} title={L.previewTooltip} className={cn(fieldClass, 'h-8 hover:bg-muted')}>
               {L.preview}
             </button>
             <button
               type="button"
               onClick={readSelection}
+              title={L.readSelectionTooltip}
               disabled={!hasSelection}
               className={cn(fieldClass, 'h-8 hover:bg-muted disabled:opacity-40')}
             >
@@ -811,6 +854,7 @@ export function BlogAudioPlayer({
               value={volume}
               onChange={(event) => setVolume(Number(event.target.value))}
               aria-label={L.volume}
+              title={L.volumeTooltip}
               className={rangeClass}
             />
             <span className="text-xs font-medium text-muted-foreground">{L.pitch}</span>
@@ -822,6 +866,7 @@ export function BlogAudioPlayer({
               value={pitch}
               onChange={(event) => setPitch(Number(event.target.value))}
               aria-label={L.pitch}
+              title={L.pitchTooltip}
               className={rangeClass}
             />
           </div>
@@ -841,6 +886,7 @@ export function BlogAudioPlayer({
                   step={1}
                   value={fontSize}
                   onChange={(event) => setFontSize(Number(event.target.value))}
+                  title={L.fontSizeTooltip}
                   className={rangeClass}
                 />
               </label>
@@ -853,6 +899,7 @@ export function BlogAudioPlayer({
                   step={0.1}
                   value={lineHeight}
                   onChange={(event) => setLineHeight(Number(event.target.value))}
+                  title={L.lineHeightTooltip}
                   className={rangeClass}
                 />
               </label>
@@ -865,6 +912,7 @@ export function BlogAudioPlayer({
                   step={0.01}
                   value={letterSpacing}
                   onChange={(event) => setLetterSpacing(Number(event.target.value))}
+                  title={L.letterSpacingTooltip}
                   className={rangeClass}
                 />
               </label>
@@ -874,13 +922,14 @@ export function BlogAudioPlayer({
                 value={theme}
                 onChange={(event) => setTheme(event.target.value as ReadingTheme)}
                 aria-label={L.theme}
+                title={L.themeTooltip}
                 className={cn(fieldClass, 'h-8')}
               >
                 <option value="default">{L.themeDefault}</option>
                 <option value="sepia">{L.themeSepia}</option>
                 <option value="contrast">{L.themeContrast}</option>
               </select>
-              <button type="button" onClick={resetComfort} className={cn(fieldClass, 'h-8 hover:bg-muted')}>
+              <button type="button" onClick={resetComfort} title={L.resetComfortTooltip} className={cn(fieldClass, 'h-8 hover:bg-muted')}>
                 {L.reset}
               </button>
             </div>

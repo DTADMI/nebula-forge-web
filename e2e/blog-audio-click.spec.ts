@@ -68,4 +68,30 @@ test.describe("audio click-to-read and pause", () => {
     await page.locator("h1").first().click();
     await expect(toggle).toHaveAttribute("aria-label", PAUSE_LABEL);
   });
+
+  test("scrolling releases the follower without stopping playback", async ({ page }) => {
+    await stubSpeech(page);
+    await page.goto(articleUrl, { waitUntil: "domcontentloaded" });
+    const supported = await page.evaluate(() => "speechSynthesis" in window);
+    test.skip(!supported, "No speech engine in this browser");
+
+    const toggle = page.getByTestId("audio-toggle");
+    await toggle.click();
+    await expect(toggle).toHaveAttribute("aria-label", PAUSE_LABEL);
+
+    // While narration is tracking, the follow toggle is offered and pressed.
+    const follow = page.getByRole("button", { name: /suivi|follow/i });
+    await expect(follow).toHaveAttribute("aria-pressed", "true");
+
+    // A *user* scroll turns the follower off (intent event, not `scroll`).
+    // We dispatch the wheel event directly: real wheel input is unavailable on
+    // mobile-safari, and the handler is the thing under test.
+    await page.evaluate(() => {
+      window.dispatchEvent(new WheelEvent("wheel", { deltaY: 900, bubbles: true }));
+    });
+    await expect(follow).toHaveAttribute("aria-pressed", "false");
+
+    // ...and playback must keep going: the toggle still says Pause.
+    await expect(toggle).toHaveAttribute("aria-label", PAUSE_LABEL);
+  });
 });
