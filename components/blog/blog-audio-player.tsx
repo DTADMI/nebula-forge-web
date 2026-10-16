@@ -55,6 +55,7 @@ const LABEL_KEYS = {
   skipBack: '',
   skipForward: '',
   unavailable: '',
+  noVoices: '',
   restart: '',
   follow: '',
   shortcuts: '',
@@ -218,6 +219,11 @@ export function BlogAudioPlayer({
   const [pitch, setPitch] = React.useState(DEFAULTS.pitch);
   const [volume, setVolume] = React.useState(DEFAULTS.volume);
   const [failed, setFailed] = React.useState(false);
+  // Voices load asynchronously: `getVoices()` is empty on the first call, and
+  // some browsers (Brave, LibreWolf, Mullvad) never expose any voice at all for
+  // anti-fingerprinting reasons. We only warn after a grace period, so the
+  // notice never flashes on browsers that do expose voices.
+  const [voicesChecked, setVoicesChecked] = React.useState(false);
   const [chunkIndex, setChunkIndex] = React.useState(0);
   const [follow, setFollow] = React.useState(true);
   const [shortcuts, setShortcuts] = React.useState(true);
@@ -327,8 +333,10 @@ export function BlogAudioPlayer({
       if (trackSelector) setTracking(Boolean(document.querySelector(trackSelector)));
       setCanHighlight(supportsHighlights());
     }, 0);
+    const voicesTimer = window.setTimeout(() => setVoicesChecked(true), 1500);
     return () => {
       window.clearTimeout(timer);
+      window.clearTimeout(voicesTimer);
       synth.removeEventListener?.('voiceschanged', update);
     };
   }, [trackSelector]);
@@ -601,8 +609,14 @@ export function BlogAudioPlayer({
   const toggleButton =
     'inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-40';
   const rangeClass = 'h-1.5 w-full min-w-0 cursor-pointer accent-primary';
+  // A supported browser with an empty voice list is the Brave / LibreWolf /
+  // Mullvad case: the Web Speech API exists but deliberately exposes no voice.
+  // We only INFORM: disabling the controls would break real WebKit/Safari cases
+  // where voices arrive late, and the engine already owns the failure state.
+  const noVoices = speechSupported && voicesChecked && voices.length === 0 && !failed;
+
   const fieldClass =
-    'rounded-md border border-input bg-transparent px-2 text-sm text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring';
+    'rounded-md border border-input bg-background px-2 text-sm text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring [&>option]:bg-background [&>option]:text-foreground';
 
   return (
     <section
@@ -671,6 +685,8 @@ export function BlogAudioPlayer({
 
           {failed ? (
             <p className="text-xs text-destructive" role="alert">{L.unavailable}</p>
+          ) : noVoices ? (
+            <p className="text-xs text-muted-foreground" role="alert">{L.noVoices}</p>
           ) : (
             <div className="flex items-center gap-3">
               <span className="w-10 shrink-0 text-right font-mono text-xs tabular-nums text-muted-foreground">

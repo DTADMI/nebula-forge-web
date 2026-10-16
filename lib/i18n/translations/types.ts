@@ -1242,6 +1242,7 @@ export interface AudioTranslations {
   online: string;
   progress: string;
   unavailable: string;
+  noVoices: string;
 }
 
 export interface Translations {

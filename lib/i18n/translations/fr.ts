@@ -1250,6 +1250,7 @@ const fr: Translations = {
     fallback: "Lecture par la synthèse vocale du navigateur.",
     notSupported: "La lecture audio n'est pas prise en charge par ce navigateur.",
     unavailable: "La synthèse vocale n'est pas disponible sur cet appareil.",
+    noVoices: "Aucune voix n'est visible dans ce navigateur. Certains navigateurs (Brave, LibreWolf, Mullvad) masquent la liste des voix pour empêcher le traçage, et Linux n'installe souvent qu'une voix mécanique (espeak-ng). Essayez Firefox ou Chrome, ou installez une voix système.",
     voice: "Voix de lecture",
     voiceAuto: "Voix automatique",
     restart: "Recommencer",

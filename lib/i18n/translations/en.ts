@@ -1238,6 +1238,7 @@ const en: Translations = {
     fallback: "Read with your browser's speech synthesis.",
     notSupported: "Audio playback is not supported by this browser.",
     unavailable: "Speech is not available on this device.",
+    noVoices: "No voice is visible in this browser. Some browsers (Brave, LibreWolf, Mullvad) hide the voice list to prevent tracking, and Linux often installs only a mechanical voice (espeak-ng). Try Firefox or Chrome, or install a system voice.",
     voice: "Reading voice",
     voiceAuto: "Automatic voice",
     restart: "Restart",
