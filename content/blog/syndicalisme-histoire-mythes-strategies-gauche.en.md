@@ -97,11 +97,6 @@ A text that does not name the failures is not credible.
 
 > **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
 
-> **Further reading**
->
-> - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [workplace democracy](/glossaire#workplace-democracy) and [worker cooperative](/glossaire#worker-cooperative).
-> - [Nebula Forge: the restaurant hell](/blog/enfer-restauration-exploitation-capitalisme-travailleurs), [private powers](/blog/pouvoirs-prives-ville-entreprise-cheque-repas) and [campaigning](/blog/faire-campagne-pas-exister-gauche-convaincre-agenda).
-
 ## 5. Left strategies and action plans
 
 ### A. At the workplace
@@ -134,6 +129,11 @@ Platforms, logistics, home care: organise where labour law has not arrived yet.
 ### G. Avoid the transmission-belt trap
 
 A union subordinate to a party or a state stops being a union. Workers' autonomy is the condition, not the ornament.
+
+> **Further reading**
+>
+> - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [workplace democracy](/glossaire#workplace-democracy) and [worker cooperative](/glossaire#worker-cooperative).
+> - [Nebula Forge: the restaurant hell](/blog/enfer-restauration-exploitation-capitalisme-travailleurs), [private powers](/blog/pouvoirs-prives-ville-entreprise-cheque-repas) and [campaigning](/blog/faire-campagne-pas-exister-gauche-convaincre-agenda).
 
 ## 6. Conclusion
 

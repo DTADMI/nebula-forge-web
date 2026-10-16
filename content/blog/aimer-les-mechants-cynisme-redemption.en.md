@@ -41,13 +41,6 @@ Popular culture constantly confuses the two. We call "deep" what is merely dark.
 
 This confusion has a close cousin, which we have already analyzed elsewhere: the idea that cynicism is a form of intelligence. It deserves a reread, because it is exactly the bridge between "I love this character" and "this character was right." (See [Cynicism, intelligence and pose](/blog/cynisme-intelligence-pose-dialogue).)
 
-> **Going deeper: why dark feels deep**
->
-> There is a simple cognitive reason. A dark character produces more **explanations** to seek: why are they like this? What are they hiding? Moral curiosity (Wylie and Gantman, 2023) is satisfied by that puzzle, and that satisfaction is easily mistaken for depth. Conversely, a frankly good character offers little puzzle, and the philosopher Susan Wolf showed as early as 1982 that faultless moral goodness strikes us as almost **boring**, even suspect. The trap is therefore not loving dark characters: it is mistaking the pleasure of the puzzle for proof of moral truth. We can find a character fascinating and find them detestable. Both hold together.
->
-> - Susan Wolf, "Moral Saints," *The Journal of Philosophy*, vol. 79, no. 8, 1982, p. 419-439.
-> - Wylie and Gantman, *Scientific Reports*, vol. 13, 2023, DOI 10.1038/s41598-023-30312-9.
-
 > **Go deeper: why darkness looks deep**
 >
 > There is a simple cognitive reason. A dark character generates more **explanations** to seek: why is he like this? What is he hiding? Moral curiosity (Wylie and Gantman, 2023) is satisfied by this enigma, and that satisfaction is easily confused with depth. Conversely, a frankly good character offers little enigma, and philosopher Susan Wolf showed as early as 1982 that flawless moral goodness strikes us as almost **boring**, even suspect. The trap is therefore not loving dark characters: it is mistaking the pleasure of the enigma for proof of moral truth. One can find a character fascinating and find them detestable. Both hold together.
@@ -62,12 +55,6 @@ Let us say it plainly: "it's complex" has become, in our conversations, a **conv
 Yet complexity has never been an immunity. Albert Bandura described eight mechanisms through which we detach from guilt: **moral justification** ("it's for his family"), **euphemistic labelling** ("he's just doing chemistry"), **displacement of responsibility** ("it's the system"), **minimization** ("it's not that bad"), **dehumanization** of the victims, and others. (Bandura, 1999) These mechanisms are not reserved for criminals: they are the same ones an audience activates to keep loving a character. A 2022 experimental study even showed that **narrative cues** can be manipulated to encourage or discourage that disengagement in viewers. (Frazer, Moyer-Gusé and Grizzard, 2022)
 
 In other words: a story can **train** us to excuse. This is not a fatality, it is a writing choice, and it has effects.
-
-> **Going deeper: Bandura's eight mechanisms, applied to fandom**
->
-> Bandura's model (1999) describes how an ordinary person comes to commit, or accept, acts they would otherwise condemn. Transposed to the reception of fiction, it becomes a formidable reading grid. **Moral justification** turns harm into necessary good. **Euphemistic labelling** makes it trivial. **Advantageous comparison** relativizes it ("there's worse"). **Displacement of responsibility** attributes it to an external cause. **Diffusion of responsibility** drowns it in a collective. **Distortion of consequences** minimizes the damage. **Dehumanization** strips victims of the right to complain. Finally, **attribution of blame** returns guilt onto the victim. When a fandom defends an abusive character, it almost always uses three or four of these levers, without knowing it. Naming them does not "spoil" the pleasure: it makes the discussion possible.
->
-> - Albert Bandura, "Moral Disengagement in the Perpetuation of Inhumanities," *Personality and Social Psychology Review*, vol. 3, no. 3, 1999, p. 193-209.
 
 > **Go deeper: Bandura's eight mechanisms, applied to fandom**
 >
@@ -84,12 +71,6 @@ Let us recall the facts, as the seven novels establish them. Snape joins the Dea
 The story, however, crowns him. Harry learns the truth, declares him "the bravest man I ever knew," and names his son Albus Severus. The word "Always" has become a global meme. **Service to the right cause stands in for repair.**
 
 This is where the distinction becomes useful. **Repair** requires three things: acknowledging the harm, bearing its cost, and changing the conduct that caused it. Snape does none of the three. He remains, until his death, a man who spent his life frightening children. That his courage is real does not cancel this: **courage and cruelty can coexist, and that is precisely what complexity should make us see, not forget.**
-
-> **Going deeper: why death erases everything**
->
-> The "redemption by death" trope (*Redemption Equals Death*) is so common that it has its own sub-categories: the villain who sacrifices himself and dies redeemed, the one whose death **itself** counts as redemption (*Death Equals Redemption*), and the one whose death moves the audience to pity (*Alas, Poor Villain*). (TV Tropes, 2024) The mechanism is powerful because it is **free**: dying costs the story nothing, demands no restitution, and avoids the difficult scene where the character would have to face those they hurt. Sacrifice produces a strong emotion, and that emotion is mistaken for justice. But a dead person does not repair: they close the file. Snape's character even escapes that trope, since he dies without ever having acknowledged his wrongs toward his students. The story grants him the hero's mourning without asking him to account.
->
-> - TV Tropes, *Redemption Equals Death* and *Death Equals Redemption*, consulted in 2026.
 
 > **Go deeper: why death erases everything**
 >
@@ -108,13 +89,6 @@ The decisive moment, however, is one of the darkest in the series. In the Buu sa
 That sacrifice is sincere, and it is moving. But it is also **ambiguous**: Vegeta first wants to settle a score with a rival. And above all, one heroic act does not erase a massacre. Yet that is what collective memory does. In *Dragon Ball Super* and in a large part of the fandom, Vegeta becomes a **loving father** and a gruff husband. The story itself encourages this reading: it shows him grocery shopping, protecting Trunks, worrying about Bulma. (Toriyama and Toyotarō, 2015-)
 
 But nothing in what he did constitutes a model of a good father or a good friend. He trained Trunks brutally, ignored his family for years, and remains, in his relationships, a man whose pride comes before everything. **A character is not rewritten by adding tender scenes; they are rewritten by showing that they have understood the harm they did.** Vegeta never really shows it.
-
-> **Going deeper: "Draco in Leather Pants" and rewriting by fandom**
->
-> The phenomenon has a name, born in the *Harry Potter* fandom: *Draco in Leather Pants*, the tendency to erase or excuse a villain's unpleasant traits to turn them into a seductive antihero. (TV Tropes; Fanlore) This is not merely artistic licence: it is a mechanism of **moral rewriting**, where the audience completes the text with what it wishes to find there. Vegeta's fandom offers a textbook case, but the mechanism is general. It is reinforced by derivative works, which have a commercial interest in making a popular character likeable. The lesson for writers: **what you do not show, the audience will fill in, and not always in the direction you intended.**
->
-> - TV Tropes, *Draco in Leather Pants*, consulted in 2026.
-> - Fanlore, *Fanon Draco*, consulted in 2026.
 
 > **Go deeper: "Draco in Leather Pants" and rewriting by fandom**
 >
@@ -154,13 +128,6 @@ That refusal has a documented cost. A scholarly analysis compares Sheldon to Abe
 
 Sheldon is therefore the most instructive case, because he shows that **moral laundering can be built into the work**. No need for a complaisant fandom: a laugh track, a likeable character, and a story that never makes consequences be paid are enough. The question is not "is Sheldon mean?" The question is: **why does the story ask us to find this funny?**
 
-> **Going deeper: the laugh track, a moral cue**
->
-> The laugh track is not neutral. It tells the audience: "this is a joke." When the joke is a sexist or ableist remark, the cue turns judgment into reflex: we laugh before we have evaluated. Noticing this is not censorship, it is analysis. The sitcoms that age badly are often those that used laughter to **defuse** a behaviour rather than to denounce it. The difference is visible on a rewrite: a scene where the laughter targets the character ages well; a scene where the laughter targets their victim ages very badly.
->
-> - Baden Gaeke Franz, "Rejection or Celebration? Autistic Representation in Sitcom Television," *Studies in Social Justice*, vol. 16, no. 2, 2022, DOI 10.26522/ssj.v16i2.2590.
-> - Betty Kaklamanidou, "Autism spectrum disorder in contemporary American sitcoms," *Critical Studies in Television*, vol. 19, no. 4, 2024, DOI 10.1177/17496020231163306.
-
 > **Go deeper: the laugh track, a moral cue**
 >
 > The laugh track is not neutral. It tells the audience: "this is a joke." When the joke is a sexist or ableist remark, the cue turns judgment into reflex: we laugh before we have assessed. Noticing this is not censorship, it is analysis. Sitcoms that age badly are often those that used laughter to **defuse** a behaviour rather than to denounce it. The difference is visible on rewatch: a scene where the laughter targets the character ages well; a scene where the laughter targets their victim ages very badly.
@@ -177,12 +144,6 @@ First, **narrative transportation**, immersion in a story, reduces our critical 
 The result is not that people become criminals. It is subtler, and more serious: **we learn to find charming what should alert us**. We learn that the brilliant abuser is "complicated," that the victim is "sensitive," that the powerful man who suffers deserves more attention than those he makes suffer. These reflexes do not stay in the living room.
 
 There is a political dimension here that cannot be avoided. A culture that repeats that **charisma excuses cruelty** prepares an audience to excuse real abusers, real bosses, real strongmen. The cult of the "great man," of the misunderstood genius, of the saviour who has his flaws but "is right deep down," is the same story applied to politics. And it has an imperial history: the dominant culture industry, largely American, exports around the world the image of the **sympathetic perpetrator**, while the victims remain extras. A work born at the centre of empire is read, in the peripheries, through the filters of domination. **The battle over meaning is not only aesthetic: it is political.**
-
-> **Going deeper: the "great man" and the saviour narrative**
->
-> The redeemed-villain story looks a lot like the great-man myth: an exceptional figure, above the rules, whose flaws are said to be the price of genius. That myth has a function: it **personalizes** structures. A system that produces violence becomes the affair of an extraordinary individual, whom we can admire or detest, instead of a social order we could change. This is why materialist critique insists: behind the bastard, there is a system. Showing it does not excuse the bastard, it prevents him from serving as a lightning rod.
->
-> - See [Annihilation, nuance and binary thinking](/blog/annihilation-nuance-capitalisme-pensee-binaire) for the distinction between nuance and relativism.
 
 > **Go deeper: the "great man" and the saviour narrative**
 >
@@ -244,12 +205,6 @@ One heroic act does not erase a life of violence. Moral accounting is not a bala
 
 When you recognize a moral justification, a euphemistic labelling, a minimization of consequences, name it. Not to moralize, but to make a reflex visible. A named mechanism loses part of its force.
 
-> **Going deeper: the difference between redemption and atonement**
->
-> The distinction is not only moral, it is narrative. **Redemption** requires a judge, the story, the audience, a character, to declare the account settled. It produces a strong emotion and a relief, but it has a cost: it assumes that someone can absolve on the victims' behalf. **Atonement**, by contrast, requires no judge: it requires time, acts, and the acceptance that forgiveness may never come. This is why Endeavor is more interesting than Vader: his family does not forgive him, and the series lets him carry that. Repair is not a reward; it is a debt paid without certainty of being acquitted.
->
-> - See [Transgressive art facing recuperation](/blog/art-transgressif-recuperation-extreme-droite) for the aesthetic side of this question.
-
 > **Go deeper: the difference between redemption and atonement**
 >
 > The distinction is not only moral, it is narrative. **Redemption** requires a judge - the story, the audience, a character - who declares the account settled. It produces a strong emotion and relief, but it has a cost: it assumes someone can absolve on the victims' behalf. **Atonement**, by contrast, requires no judge: it requires time, acts, and the acceptance that forgiveness may never come. This is why Endeavor is more interesting than Vader: his family does not forgive him, and the series lets him carry that. Reparation is not a reward; it is a debt paid without certainty of being acquitted.
@@ -265,16 +220,6 @@ The teacher does not contradict, does not moralize. He asks: **which students di
 Then he asks the second question: **why does death erase everything?** And there the discussion changes ground. We are no longer talking about a character, we are talking about a collective reflex, the one that confuses sacrifice and justice. A student says she had never noticed that Snape never apologized. Another says it changes nothing about her love for the character, and she is right: we can love Snape and see clearly. **What changed is not the pleasure: it is the gaze.**
 
 This is exactly what a public institution can do, and what neither censorship nor a statement of intent will do: give a place, time, and a question that shifts things. Media literacy is not a morality course. It is training in seeing **how** a story makes us love what it should make us question.
-
-> **To go further**
->
-> - [NFW glossary: media literacy](/glossaire#media-literacy), [media concentration](/glossaire#media-concentration) and [ideology](/glossaire#ideology).
-> - [Nebula Forge: cynicism, intelligence and pose](/blog/cynisme-intelligence-pose-dialogue) and [transgressive art facing recuperation](/blog/art-transgressif-recuperation-extreme-droite).
-
-> **Further reading**
->
-> - [NFW glossary: media literacy](/glossaire#media-literacy), [media concentration](/glossaire#media-concentration) and [ideology](/glossaire#ideology).
-> - [Nebula Forge: cynicism, intelligence and pose](/blog/cynisme-intelligence-pose-dialogue) and [transgressive art and recuperation](/blog/art-transgressif-recuperation-extreme-droite).
 
 ## Our limits, stated frankly
 
@@ -299,5 +244,10 @@ In our simulator, the **Depoliticization** module shows how a story that persona
 👉 **[Access the simulator](/simulator)**
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: media literacy](/glossaire#media-literacy), [media concentration](/glossaire#media-concentration) and [ideology](/glossaire#ideology).
+> - [Nebula Forge: cynicism, intelligence and pose](/blog/cynisme-intelligence-pose-dialogue) and [transgressive art and recuperation](/blog/art-transgressif-recuperation-extreme-droite).
 
 **Sources**: Paul Zillmann and Joanne Cantor, "Affective responses to the emotions of a protagonist," *Journal of Experimental Social Psychology*, vol. 13, no. 2, 1977, p. 155-165, DOI 10.1016/S0022-1031(77)80008-5 · Arthur A. Raney, "Disposition-based theories of enjoyment," in *Communication and Emotion*, Lawrence Erlbaum, 2003 · Albert Bandura, "Moral Disengagement in the Perpetuation of Inhumanities," *Personality and Social Psychology Review*, vol. 3, no. 3, 1999, p. 193-209, DOI 10.1207/s15327957pspr0303_3 · Jordan Wylie and Ana Gantman, "People are curious about immoral and morally ambiguous others," *Scientific Reports*, vol. 13, 2023, DOI 10.1038/s41598-023-30312-9 · Rebecca J. Krause and Derek D. Rucker, "Can Bad Be Good? The Attraction of a Darker Self," *Psychological Science*, vol. 31, no. 5, 2020, p. 518-530, DOI 10.1177/0956797620909742 · Jessica E. Black, Yomna Helmy, Olivia Robson and Jennifer L. Barnes, "Who can resist a villain? Morality, Machiavellianism, imaginative resistance and liking for dark fictional characters," *Poetics*, vol. 74, 2019, article 101344, DOI 10.1016/j.poetic.2018.12.005 · Susan Wolf, "Moral Saints," *The Journal of Philosophy*, vol. 79, no. 8, 1982, p. 419-439, DOI 10.2307/2026228 · Rebecca Frazer, Emily Moyer-Gusé and Matthew Grizzard, "Moral Disengagement Cues and Consequences for Victims in Entertainment Narratives: An Experimental Investigation," *Media Psychology*, vol. 25, no. 4, 2022, p. 619-637, DOI 10.1080/15213269.2022.2034020 · Mina Tsay-Vogel and K. Maja Krakowiak, "The impact of perceived character similarity and identification on moral disengagement," *International Journal of Arts and Technology*, vol. 4, no. 1, 2011, p. 102-110, DOI 10.1504/IJART.2011.037773 · Melanie C. Green and Timothy C. Brock, "The role of transportation in the persuasiveness of public narratives," *Journal of Personality and Social Psychology*, vol. 79, no. 5, 2000, p. 701-721, DOI 10.1037/0022-3514.79.5.701 · J. K. Rowling, *Harry Potter*, seven novels, Bloomsbury, 1997-2007 (character of Severus Snape) · Akira Toriyama, *Dragon Ball*, Shueisha, 1984-1995, and *Dragon Ball Super*, 2015- (character of Vegeta) · Kohei Horikoshi, *My Hero Academia*, Shueisha, 2014- (character of Endeavor) · Baden Gaeke Franz, "Rejection or Celebration? Autistic Representation in Sitcom Television," *Studies in Social Justice*, vol. 16, no. 2, 2022, DOI 10.26522/ssj.v16i2.2590 · Betty Kaklamanidou, "Autism spectrum disorder in contemporary American sitcoms: Narrative and social implication," *Critical Studies in Television*, vol. 19, no. 4, 2024, p. 486-500, DOI 10.1177/17496020231163306 · TV Tropes, *Redemption Equals Death*, *Death Equals Redemption*, *Draco in Leather Pants* and *Jerk with a Heart of Gold*, consulted in 2026.

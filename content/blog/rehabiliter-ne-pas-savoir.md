@@ -86,11 +86,6 @@ Le coût est partout : jugements non informés, haines d'identité, incapacité 
 
 > **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : littératie médiatique](/glossaire#media-literacy), [dépolitisation](/glossaire#depoliticization) et [communs de données](/glossaire#data-commons).
-> - [Nebula Forge : la pensée essentialisante](/blog/pensee-essentialisante-xenophobie-ia), [le cynisme et le dialogue](/blog/cynisme-intelligence-pose-dialogue) et [le lexique des mots de lutte](/blog/lexique-concepts-mots-lutte).
-
 ## Comment cultiver le « je ne sais pas encore »
 
 1. **Normaliser la phrase.** Dire « je ne sais pas encore, je vais vérifier » - et le faire.
@@ -110,5 +105,10 @@ Les notions (humilité intellectuelle, schéma, rappel actif) sont définies dan
 > On n'a pas à avoir honte de ne pas savoir. On a seulement à ne pas s'y installer. Tout sachant a commencé par ne pas savoir.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : littératie médiatique](/glossaire#media-literacy), [dépolitisation](/glossaire#depoliticization) et [communs de données](/glossaire#data-commons).
+> - [Nebula Forge : la pensée essentialisante](/blog/pensee-essentialisante-xenophobie-ia), [le cynisme et le dialogue](/blog/cynisme-intelligence-pose-dialogue) et [le lexique des mots de lutte](/blog/lexique-concepts-mots-lutte).
 
 **Sources** : Krumrei-Mancuso, Haggard, LaBouff et Rowatt, *Links between Intellectual Humility and Acquiring Knowledge*, 2019 · Leary et al., *Cognitive and Interpersonal Features of Intellectual Humility*, 2017 · Kruger et Dunning, *Unskilled and Unaware of It*, 1999, et la littérature critique sur l'effet · Tetlock, *Expert Political Judgment*, 2005 ; Tetlock et Gardner, *Superforecasting*, 2015 · Loewenstein, *The Psychology of Curiosity: A Review and Reinterpretation*, 1994 · Dweck, *Mindset*, 2006 · Galef, *The Scout Mindset*, 2021 · Bartlett, *Remembering*, 1932 · Roediger et Karpicke, *Test-Enhanced Learning*, 2006 · Bjork, *Desirable Difficulties*, 1994 · Van Bavel et Packer, *The Power of Us*, 2021.

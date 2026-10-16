@@ -74,11 +74,6 @@ That is exactly why this myth is hammered everywhere: in economics textbooks (th
 
 > **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
 
-> **Further reading**
->
-> - [NFW glossary: commons](/glossaire#commons), [workplace democracy](/glossaire#workplace-democracy) and [worker cooperative](/glossaire#worker-cooperative).
-> - [Nebula Forge: mutual aid and systemic failure](/blog/entraide-defaillance-systemique-benevoles-etat), [before capitalism](/blog/avant-capitalisme-archeologie-du-possible-economie-morale) and [the zero-sum game economy](/blog/economie-jeu-somme-nulle-capitalisme).
-
 ## The strategy: build institutions that make people cooperate
 
 Since humans are **plastic**, the question is not "what is our nature?" but "**what institutions do we want?**".
@@ -104,5 +99,10 @@ The CSGU (lifetime wage) module, nationalization, and participatory budgeting, i
 > You don't "change" human nature. You choose the institutions that reveal it.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: commons](/glossaire#commons), [workplace democracy](/glossaire#workplace-democracy) and [worker cooperative](/glossaire#worker-cooperative).
+> - [Nebula Forge: mutual aid and systemic failure](/blog/entraide-defaillance-systemique-benevoles-etat), [before capitalism](/blog/avant-capitalisme-archeologie-du-possible-economie-morale) and [the zero-sum game economy](/blog/economie-jeu-somme-nulle-capitalisme).
 
 **Sources**: Bregman, *Humankind: A Hopeful History* (2020) and *Utopia for Realists* (2017) · Bregman, *The real Lord of the Flies* (The Guardian, 2020) · Graeber & Wengrow, *The Dawn of Everything* (2021) · Kropotkin, *Mutual Aid: A Factor of Evolution* (1902) · De Waal, *Primates and Philosophers* (Tanner Lectures, 2005) · Solnit, *A Paradise Built in Hell* (2009, disaster altruism) · Ostrom, *Governing the Commons* (1990) · Hardin, *The Tragedy of the Commons* (1968) · Dawkins, *The Selfish Gene* (1976) · Hobbes, *Leviathan* (1651) · Rousseau, *Discourse on the Origin of Inequality* (1755).

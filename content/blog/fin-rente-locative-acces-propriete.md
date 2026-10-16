@@ -91,11 +91,6 @@ Les chiffres le disent. À Montréal, la **valeur des terrains et des loyers a e
 
 > **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : logement social](/glossaire#social-housing), [contrôle des loyers](/glossaire#rent-control) et [réforme agraire](/glossaire#land-reform).
-> - [Nebula Forge : la banque publique et le logement social](/blog/banque-publique-logement-social-financement), [les mythes du logement abordable](/blog/mythes-logement-abordable-montreal) et [Montréal, le programme municipal](/blog/programme-montreal-politique-socialisme-municipal).
-
 ## La stratégie, chiffrée
 
 Prenons le Québec en ordre de grandeur. Une **taxe sur les logements vacants** (~25 000 unités à Montréal) et une **taxe progressive sur les logements multiples** (~500 000 logements secondaires) peuvent rapporter **plusieurs milliards par an**, à réinvestir dans le logement public. Un **service public de rénovation** doté de quelques milliards crée des **dizaines de milliers d'emplois**. Une **banque foncière** et un **BTP public** accélèrent la construction sociale. Le tout est **auto-financé** par la rente qu'on tarit - exactement le circuit vertueux de [notre note sur la banque du logement](/blog/banque-publique-logement-social-financement).
@@ -113,5 +108,10 @@ Le module « logement » de notre simulateur modélise chacun de ces leviers : t
 > Le logement est un droit. La rente, elle, est un vol.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : logement social](/glossaire#social-housing), [contrôle des loyers](/glossaire#rent-control) et [réforme agraire](/glossaire#land-reform).
+> - [Nebula Forge : la banque publique et le logement social](/blog/banque-publique-logement-social-financement), [les mythes du logement abordable](/blog/mythes-logement-abordable-montreal) et [Montréal, le programme municipal](/blog/programme-montreal-politique-socialisme-municipal).
 
 **Sources** : Ville de Vancouver, *Empty Homes Tax* (3 % de la valeur imposable, baisse de 58 % des logements vacants 2017-2023) · Gouvernement de la Colombie-Britannique, *Speculation and Vacancy Tax* (99 % des résident·e·s exempté·e·s) · *Housing Policies in Singapore* (ADB Institute, taux de propriété ~90 %, HDB) · *Growth with Equity: Land Value Capture in Singapore* (Phang, 90 % du sol public) · *Social housing in Vienna* (socialhousing.wien) et IBA Wien (~60 % en logement subventionné, ~40 % social) · *How Vienna implements 5 pillars of housing* (ACASH, location-accession) · HSB (coopératives suédoises) · Mondragon (BTP coopératif) · Karl Marx, *Le Capital* (la rente) · Henry George, *Progrès et pauvreté* (1879).

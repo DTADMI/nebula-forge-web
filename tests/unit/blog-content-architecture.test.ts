@@ -47,6 +47,25 @@ describe("findArchitectureFailures", () => {
     expect(findArchitectureFailures("x", fr, fr)).toEqual([]);
   });
 
+  it("flags a substantive section after the closing reading block", () => {
+    const fr = body("## Analyse\n\nTexte.\n\n> **Pour aller plus loin**\n>\n> - [a](/blog/a)\n\n## La stratégie\n\nEnfin.\n");
+    const failures = findArchitectureFailures("x", fr, fr);
+    expect(failures.some((f) => f.includes("after the closing reading block"))).toBe(true);
+  });
+
+  it("allows a final conclusion after the closing reading block", () => {
+    const fr = body("## Analyse\n\nTexte.\n\n> **Pour aller plus loin**\n>\n> - [a](/blog/a)\n\n## Conclusion\n\nFin.\n");
+    expect(findArchitectureFailures("x", fr, fr)).toEqual([]);
+  });
+
+  it("flags a duplicated closing reading block", () => {
+    const fr = body(
+      "> **Pour aller plus loin**\n>\n> - [a](/blog/a)\n\n## Analyse\n\nTexte.\n\n> **Pour aller plus loin**\n>\n> - [b](/blog/b)\n",
+    );
+    const failures = findArchitectureFailures("x", fr, fr);
+    expect(failures.some((f) => f.includes("closing reading blocks"))).toBe(true);
+  });
+
   it("headingsOf returns H2 titles in order", () => {
     expect(headingsOf(body("## A\n\nx\n\n## B\n\ny\n"))).toEqual(["A", "B"]);
   });

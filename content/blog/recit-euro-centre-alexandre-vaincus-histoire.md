@@ -119,11 +119,6 @@ La rigueur exige de séparer deux registres, et de le dire clairement.
 
 C'est la règle de l'article, et elle vaut ici plus qu'ailleurs : **chercher la voix manquante, sans la fabriquer.** Dire « ce document a brûlé » est un fait ; dire « ce document prouvait X » est une invention, à moins d'une copie, d'une citation ou d'un témoignage.
 
-> **Pour aller plus loin**
->
-> - [Le handicap et le validisme](/blog/handicap-validisme-capitalisme) et [la race n'existe pas biologiquement](/blog/race-non-existence-biologique-construction-sociale) : comment des catégories se fabriquent en « natures ».
-> - [Le point de vue des vaincus, note de méthode](/blog/recit-euro-centre-alexandre-vaincus-histoire).
-
 ## 5. L'historiographie a déjà répondu
 
 Ce n'est pas une idée nouvelle, et il faut rendre à qui de droit.
@@ -188,6 +183,8 @@ Le point de vue des vaincus n'efface pas les faits. Il les **complète**. Et une
 >
 > - Notre note sur le mythe des leaders : [Le mythe des leaders](/blog/mythe-leaders-figures-messianiques-mouvements-sociaux).
 > - Notre note sur la naturalisation des états de fait : [La tornade n'a pas d'auteur](/blog/resignation-systeme-catastrophe-naturelle-inevitable).
+> - [Le handicap et le validisme](/blog/handicap-validisme-capitalisme) et [la race n'existe pas biologiquement](/blog/race-non-existence-biologique-construction-sociale) : comment des catégories se fabriquent en « natures ».
+> - [Le point de vue des vaincus, note de méthode](/blog/recit-euro-centre-alexandre-vaincus-histoire).
 
 ---
 

@@ -113,6 +113,8 @@ La preuve que les règles sont choisies n'est pas un raisonnement : c'est une ar
 
 Ce que l'archive enseigne, en trois phrases. Premièrement, les communs ne sont pas un rêve : ils sont millénaires (Bali, Andes, waqf), et Ostrom en a formalisé les conditions. Deuxièmement, l'échec doit être attribué à la **méthode**, pas au projet : la collectivisation stalinienne et maoïste était autoritaire, et c'est l'autoritarisme qui a tué, non l'idée de partage. Troisièmement, une alternative qui tient est presque toujours **institutionnalisée** : des règles, des droits, des sanctions, une démocratie interne. Le vieux jeu n'était pas plus naturel. Il a simplement duré plus longtemps.
 
+> **Vérification à compléter :** plusieurs exemples comparatifs de ce tableau (ayni et minka andins, waqf, communs et guildes médiévaux, confédération haudenosaunee, autogestion yougoslave, collegia romains, greniers de régulation chinois, mit'a inca, fonds pétrolier norvégien, dividende de l'Alaska, rachats communautaires écossais, conseils communaux vénézuéliens) reposent sur des sources savantes identifiées mais dont la page primaire n'a pas encore été ouverte par un agent. Ils sont suivis dans `docs/technical/blog-verification-backlog.md` (NF-BLOG-007).
+
 ## Explorez dans le simulateur
 
 Qui compte dans le « nous » détermine quelles règles on peut écrire. Notre simulateur électoral permet de modifier la composition du corps électoral et de voir, chiffres en main, ce que chaque inclusion ou exclusion change aux majorités et aux politiques possibles.

@@ -75,11 +75,6 @@ Understanding these intersections is understanding that one cannot fight violenc
 
 > **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
 
-> **Further reading**
->
-> - [NFW glossary: restorative justice](/glossaire#restorative-justice), [universal basic services](/glossaire#universal-basic-services) and [nobody is illegal](/glossaire#nobody-is-illegal).
-> - [Nebula Forge: masculine performance](/blog/performance-masculine-virilite-violence-narratif-sexualite), [gender and patriarchy](/blog/genre-division-propagande-patriarcat-feminisme-solidarite) and [kinks and consent](/blog/kinks-consentement-justice-sexualites-libres).
-
 ## The solutions: violence is not a fatality
 
 And here is the good news, the real one: **we know how to reduce violence.** The evidence exists:
@@ -107,5 +102,10 @@ The CSGU (lifetime wage) module, guaranteed housing, and restorative justice, in
 > We do not "endure" violence. We undo it - together, at the root.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: restorative justice](/glossaire#restorative-justice), [universal basic services](/glossaire#universal-basic-services) and [nobody is illegal](/glossaire#nobody-is-illegal).
+> - [Nebula Forge: masculine performance](/blog/performance-masculine-virilite-violence-narratif-sexualite), [gender and patriarchy](/blog/genre-division-propagande-patriarcat-feminisme-solidarite) and [kinks and consent](/blog/kinks-consentement-justice-sexualites-libres).
 
 **Sources**: UNODC / UN Women, *Femicides in 2024* (~50,000/yr, 60% by a close one, one every 10 minutes) · WHO, *Female genital mutilation* (>230 million, 30 countries, not prescribed by religions) · UNFPA, *Harmful norms* (excision as social norm, not religious) · BJS, *Homicide Victimization* (male rate 3.5× female) · WHO, *Violence against children* (1 adult in 4) · *Femicide: the causes* (possession, control) · Federici, *Caliban and the Witch* (2004) · Delphy, *The Main Enemy* (1970) · hooks, *The Will to Change* (2004, men and patriarchy).

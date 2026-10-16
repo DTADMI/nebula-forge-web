@@ -245,11 +245,6 @@ Nos règles de design (documentées dans les Règles IHM de QuestHunt - `ihm-eva
 >
 > - Règlement (UE) 2022/2065 (DSA), article 25 ; RGPD (UE) 2016/679 ; FTC, *Bringing Dark Patterns to Light*, 2022 ; Norwegian Consumer Council, *Dark Patterns and the DSA*, 2022.
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : IA éthique](/glossaire#ethical-ai), [communs de données](/glossaire#data-commons) et [concentration des médias](/glossaire#media-concentration).
-> - [Nebula Forge : le design pro-social anti-extraction](/blog/design-pro-social-anti-extraction-retention), [les vendeurs d'huile de serpent](/blog/business-bien-etre-developpement-personnel-gourous) et [pourquoi on vote contre ses intérêts](/blog/pourquoi-voter-contre-ses-interets).
-
 ## Connexions au simulateur
 
 Le simulateur de redistribution économique de Nebula Forge Web vous permet de modéliser ces transformations :
@@ -294,6 +289,11 @@ Des écoles publiques de design numérique orientées « services publics et com
 Le Platform Cooperativism Consortium recense déjà des centaines d'alternatives : Coopify (livraison), Common Platform (réseau social), InterCooperative Network (infrastructure). Une stratégie de gauche doit financer et promouvoir ces alternatives - pas seulement critiquer les GAFAM.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : IA éthique](/glossaire#ethical-ai), [communs de données](/glossaire#data-commons) et [concentration des médias](/glossaire#media-concentration).
+> - [Nebula Forge : le design pro-social anti-extraction](/blog/design-pro-social-anti-extraction-retention), [les vendeurs d'huile de serpent](/blog/business-bien-etre-developpement-personnel-gourous) et [pourquoi on vote contre ses intérêts](/blog/pourquoi-voter-contre-ses-interets).
 
 ## Conclusion
 

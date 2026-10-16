@@ -67,11 +67,6 @@ Fisher a nommé ce mal : le « **réalisme capitaliste** » - la conviction qu'i
 
 > **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : exploitation du travail](/glossaire#labor-exploitation), [services universels](/glossaire#universal-basic-services) et [dépolitisation](/glossaire#depoliticization).
-> - [Nebula Forge : l'aliénation et le sens](/blog/alienation-travail-sens-marx), [le business du bien-être](/blog/business-bien-etre-developpement-personnel-gourous) et [la classe ouvrière et le précariat](/blog/classe-ouvriere-precariat-analyse).
-
 ## La stratégie : soigner la société
 
 **1. S'attaquer aux causes.** Le salaire à vie (CSGU), le logement garanti, la réduction du temps de travail : les conditions matérielles qui font baisser la détresse.
@@ -95,5 +90,10 @@ Le module CSGU (salaire à vie), la réduction du temps de travail et les soins 
 > La détresse n'est pas une faiblesse. C'est un signal d'alarme collectif.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : exploitation du travail](/glossaire#labor-exploitation), [services universels](/glossaire#universal-basic-services) et [dépolitisation](/glossaire#depoliticization).
+> - [Nebula Forge : l'aliénation et le sens](/blog/alienation-travail-sens-marx), [le business du bien-être](/blog/business-bien-etre-developpement-personnel-gourous) et [la classe ouvrière et le précariat](/blog/classe-ouvriere-precariat-analyse).
 
 **Sources** : Fisher, *Capitalist Realism* (2009) et *La hantise de quitter sa peau* (dépression politique) · OMS, *La dépression, première cause de maladie* (prévisions) · Hari, *Chasing the Scream* / *Lost Connections* (2018, les causes sociales) · Ehrenberg, *La Fatigue d'être soi* (1998) · Canguilhem, *Le Normal et le pathologique* (1943) · Dejours, *Souffrance en France* (1998).

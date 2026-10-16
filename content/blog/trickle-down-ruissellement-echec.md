@@ -84,11 +84,6 @@ Le tableau se répète : le ruissellement promet la croissance, il livre des dé
 
 **La réalité** : la courbe existe en théorie, mais elle ne dit **où** se situe le sommet. Aux taux observés dans les pays riches, on n'était pas du mauvais côté : baisser les impôts a **réduit** les recettes, pas augmenté la croissance.
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : impôt sur la fortune](/glossaire#wealth-tax), [concentration de la richesse](/glossaire#wealth-concentration) et [inégalités (Gini)](/glossaire#gini).
-> - [Nebula Forge : la tarte et l'accaparement](/blog/tarte-allegorie-accaparement-redistribution), [le PIB, mauvais indicateur](/blog/pib-absurdite-indicateur-croissance-bien-etre) et [le simulateur de redistribution](/blog/simulateur-redistribution-quebec-canada-2026).
-
 ## Ce qui marche vraiment
 
 1. **Soutenir la demande d'en bas.** Transférer vers les ménages modestes (logement, santé, garderies, revenu) relance la consommation réelle et la croissance.
@@ -106,5 +101,10 @@ Les notions de propension à consommer, d'évitement fiscal et de retour social 
 > Le ruissellement n'a jamais coulé. Ce qui coule, quand on le décide, c'est la redistribution.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : impôt sur la fortune](/glossaire#wealth-tax), [concentration de la richesse](/glossaire#wealth-concentration) et [inégalités (Gini)](/glossaire#gini).
+> - [Nebula Forge : la tarte et l'accaparement](/blog/tarte-allegorie-accaparement-redistribution), [le PIB, mauvais indicateur](/blog/pib-absurdite-indicateur-croissance-bien-etre) et [le simulateur de redistribution](/blog/simulateur-redistribution-quebec-canada-2026).
 
 **Sources** : Dabla-Norris, Kochhar, Suphaphiphat, Ricka et Tsounta, *Causes and Consequences of Income Inequality: A Global Perspective*, FMI, 2015 · *Kansas experiment* (Kansas Senate Bill Substitute HB 2117, 2012 ; abrogation 2017) · Tax Policy Center et Brookings, analyses de l'expérience du Kansas · Arthur Laffer / courbe de Laffer (années 1980) · Kemp-Roth Tax Cut, 1981 · Alan Greenspan sur « affamer la bête », rapporté dans Ron Suskind, *The Price of Loyalty*, 2004 · Bureau of Economic Analysis et Center on Budget and Policy Priorities · Centre for Economic Performance / Institute for Fiscal Studies sur le mini-budget britannique de 2022.

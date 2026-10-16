@@ -88,6 +88,8 @@ Every blog note MUST be grounded in **fresh, sourced research that goes beyond t
 - The author MUST actively seek **counter-examples, comparative cases, and historical precedents beyond** the requester's examples (e.g. if a requester cites Kyoto, also research Catalonia, Wales, the Māori language nests, the Dutch waterschappen, etc.).
 - The research pass MUST be **broad**: multiple angles, multiple sources, multiple regions and eras - not a single example.
 - The author MUST research the **worldwide, centuries-long record of collectivist, emancipatory and alternative experiments** (self-management, commons, cooperatives, communal land, redistribution, public ownership) across regions and eras, **including failures, costs and coercive variants**, and MUST state what should and should not be reproduced. The requester's list is a floor, never a ceiling.
+- A published **verification caveat** (`> **Vérification à compléter :**` / `> **Verification to complete:**`) MUST have a row in `docs/technical/blog-verification-backlog.md`, and every tracked row MUST point to a real note that carries a caveat. Enforced by `scripts/check-blog-verification.mjs`.
+- **Additions are woven, never appended**: `scripts/lib/blog-architecture.mjs` fails on a section after the Sources footer, on a substantive section placed after the closing reading block (`Pour aller plus loin` / `Further reading`), and on a duplicated closing block. An addition must be integrated into the body (and may force restructuring), not glued at the end.
 - No note is complete without this research pass. The procedure is in the `blog-writing-style` skill (section "Research requirements").
 
 ### Search And Shell

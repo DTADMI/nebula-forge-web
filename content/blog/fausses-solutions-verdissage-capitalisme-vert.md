@@ -102,11 +102,6 @@ La logique est la même partout : on **marchandise la nature** pour financer... 
 
 > **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : communs](/glossaire#commons), [souveraineté alimentaire](/glossaire#food-sovereignty) et [planification démocratique](/glossaire#democratic-planning).
-> - [Nebula Forge : l'écosocialisme](/blog/climat-ecosocialisme-transition), [le colonialisme vert](/blog/colonialisme-vert-mythe-eden-africain) et [l'eau comme commun](/blog/eco-regions-bassins-versants-divisions-territoriales).
-
 ## Ce que les vraies solutions exigent
 
 Les vraies solutions ont un point commun : elles **s'attaquent à la cause**, pas au symptôme.
@@ -138,5 +133,10 @@ Notre simulateur modélise la nationalisation des ressources naturelles, la plan
 > On ne compense pas la destruction d'un monde. On l'empêche.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : communs](/glossaire#commons), [souveraineté alimentaire](/glossaire#food-sovereignty) et [planification démocratique](/glossaire#democratic-planning).
+> - [Nebula Forge : l'écosocialisme](/blog/climat-ecosocialisme-transition), [le colonialisme vert](/blog/colonialisme-vert-mythe-eden-africain) et [l'eau comme commun](/blog/eco-regions-bassins-versants-divisions-territoriales).
 
 **Sources** : *Carbon credits are failing to help with climate change - here's why* (Nature, 2025) · *Are Carbon Offsets Fixable?* (Annual Review of Environment and Resources, surestimation 5-10×) · *Sainte-Soline : la mégabassine continue d'empoisonner la vie locale* (Le Monde, 2026) · *Méga-bassines : « accaparement » de l'eau ou « accélérateur » de transition ?* (L'Info Durable) · France Inter, *Cinq questions sur les méga-bassines* (2022) · *Biodiversity credits: an outdated and misguided solution* (Debates Indígenas, 2026) · *Selling Nature: The EU's Role in Creating Markets for Biodiversity* (Rosa-Luxemburg-Stiftung, 2026) · *Commodifying nature's complexity* (IDOS, 2026) · Polanyi, *La Grande Transformation* (1944, « marchandises fictives ») · *Climate rent: a Marxist critique of the EU ETS* (2024) · Newell & Paterson, *Climate Capitalism* (2010).

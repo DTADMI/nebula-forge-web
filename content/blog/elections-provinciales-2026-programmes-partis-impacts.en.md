@@ -134,11 +134,6 @@ Verified examples:
 >
 > - Polimètre (Université Laval); National Assembly of Quebec, voting record.
 
-> **Further reading**
->
-> - [NFW glossary: democratic planning](/glossaire#democratic-planning), [participatory budgeting](/glossaire#participatory-budget) and [depoliticization](/glossaire#depoliticization).
-> - [Nebula Forge: the PQ in power](/blog/pq-au-pouvoir-consequences-probables-quebec), [the battle of non-voters](/blog/bataille-non-votants-gauche-campagne-terrain) and [Quebec 2026, climate and First Nations](/blog/elections-quebec-2026-climat-premieres-nations).
-
 ## Verify for yourself - we are not asking for faith
 
 We told you what we think, and why. But do not take our word for it. We built a simulator where **you enter your real situation** - income, rent, children, car - and each party shows the estimated impact on your budget.
@@ -150,5 +145,10 @@ Move the sliders. At $40,000 renting, see what QS does for your rent. At $150,00
 > Voting is not choosing the lowest bill. It is choosing the world we want to live in. And we want a world where housing, health, and education are not commodities - but rights.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: democratic planning](/glossaire#democratic-planning), [participatory budgeting](/glossaire#participatory-budget) and [depoliticization](/glossaire#depoliticization).
+> - [Nebula Forge: the PQ in power](/blog/pq-au-pouvoir-consequences-probables-quebec), [the battle of non-voters](/blog/bataille-non-votants-gauche-campagne-terrain) and [Quebec 2026, climate and First Nations](/blog/elections-quebec-2026-climat-premieres-nations).
 
 **Sources**: Official party platforms (CAQ, PLQ, PQ, QS, PCQ - 2026 financial frameworks) · Parliamentary Budget Officer (promise costing) · Institut de recherche et d'informations socioeconomiques (IRIS) · Statistics Canada (inequality, housing) · Our own sourced analyses, with links to each note above.

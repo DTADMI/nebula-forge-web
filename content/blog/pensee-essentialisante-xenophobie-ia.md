@@ -89,11 +89,6 @@ Nuance nécessaire : cela ne veut pas dire que l'IA est sans danger ni qu'il ne 
 
 > **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : IA éthique](/glossaire#ethical-ai), [communs de données](/glossaire#data-commons) et [littératie médiatique](/glossaire#media-literacy).
-> - [Nebula Forge : la race n'existe pas](/blog/race-non-existence-biologique-construction-sociale), [la minorité bruyante en ligne](/blog/minorite-bruyante-en-ligne-ia) et [la distillation et l'impérialisme](/blog/distillation-ia-hypocrisie-capitaliste-imperialiste).
-
 ## Comment résister
 
 1. **Individuer.** Résister au « ils ». Chercher la personne, l'histoire, la contradiction.
@@ -112,5 +107,10 @@ Les concepts (essentialisme, homogénéité de l'externe, infrahumanisation) son
 > On ne combat pas un camp en lui prêtant une essence. On le dissout en retrouvant des personnes, des intérêts et des communs.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : IA éthique](/glossaire#ethical-ai), [communs de données](/glossaire#data-commons) et [littératie médiatique](/glossaire#media-literacy).
+> - [Nebula Forge : la race n'existe pas](/blog/race-non-existence-biologique-construction-sociale), [la minorité bruyante en ligne](/blog/minorite-bruyante-en-ligne-ia) et [la distillation et l'impérialisme](/blog/distillation-ia-hypocrisie-capitaliste-imperialiste).
 
 **Sources** : Medin et Ortony, *Psychological Essentialism*, 1989 · Gelman, *The Essential Child*, 2003 · Park et Rothbart, *Perception of Out-Group Homogeneity*, 1982 · Leyens et al., *The Emotional Side of Prejudice: Infra-humanization*, 2000 · Tajfel, *Social Categorization and Intergroup Behaviour*, 1971 · Sherif, *Robbers Cave Experiment*, 1954 · Allport, *The Nature of Prejudice*, 1954 · Haslam, *Natural Kinds, Human Kinds, and Dehumanization*, 1998 · Bostrom, *Superintelligence*, 2014 · Bender, Gebru et al., *On the Dangers of Stochastic Parrots*, 2021 · Kahan, cognition protectrice de l'identité.

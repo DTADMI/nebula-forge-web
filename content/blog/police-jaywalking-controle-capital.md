@@ -81,11 +81,6 @@ C'est une forme de taxation régressive. Les 45 $ ne pèsent pas de la même man
 
 > **Simulateur** : mesurez ces choix avec le [simulateur](/simulateur-municipal).
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : alternatives à la police](/glossaire#alternatives-to-police), [transport en commun](/glossaire#public-transit) et [budget participatif](/glossaire#participatory-budget).
-> - [Nebula Forge : la dictature automobile](/blog/dictature-automobile-routes-transports-lobbys), [la ville marchable](/blog/zonage-pietonnisation-ville-marchable) et [le design urbain](/blog/ville-vivable-design-urbain-capitalisme).
-
 ## 5. La rue doit revenir aux gens
 
 La conclusion de cette note n'est pas « il faut réformer la police ». La police n'est pas réformable, parce que sa fonction n'est pas un défaut qu'on pourrait corriger : c'est sa raison d'être. Protéger la propriété privée dans une société fondée sur la concentration de la propriété, c'est protéger les riches contre les pauvres. On ne réforme pas cela. On l'abolit.
@@ -104,6 +99,11 @@ La prochaine fois, je contesterai. Et j'espère que vous aussi.
 > - Éducaloi, « Contester une contravention », educaloi.qc.ca.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : alternatives à la police](/glossaire#alternatives-to-police), [transport en commun](/glossaire#public-transit) et [budget participatif](/glossaire#participatory-budget).
+> - [Nebula Forge : la dictature automobile](/blog/dictature-automobile-routes-transports-lobbys), [la ville marchable](/blog/zonage-pietonnisation-ville-marchable) et [le design urbain](/blog/ville-vivable-design-urbain-capitalisme).
 
 **Sources** :
 - Peter Norton, *Fighting Traffic: The Dawn of the Motor Age in the American City*, MIT Press, 2008.

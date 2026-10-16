@@ -81,11 +81,6 @@ It is a form of regressive taxation. $45 doesn't weigh the same on everyone. For
 
 > **Simulator**: measure these choices with the [simulator](/simulateur-municipal).
 
-> **Further reading**
->
-> - [NFW glossary: alternatives to policing](/glossaire#alternatives-to-police), [public transit](/glossaire#public-transit) and [participatory budgeting](/glossaire#participatory-budget).
-> - [Nebula Forge: the automobile dictatorship](/blog/dictature-automobile-routes-transports-lobbys), [the walkable city](/blog/zonage-pietonnisation-ville-marchable) and [urban design](/blog/ville-vivable-design-urbain-capitalisme).
-
 ## 5. The street must return to the people
 
 The conclusion of this piece is not "we must reform the police." The police are not reformable, because their function is not a defect that could be corrected: it is their reason for being. Protecting private property in a society founded on the concentration of property is protecting the rich against the poor. You don't reform that. You abolish it.
@@ -111,6 +106,11 @@ Next time, I'll contest. And I hope you will too.
 >
 > - *Highway Safety Code*, RLRQ c C-24.2, ss. 443-444.
 > - Éducaloi, "Contester une contravention," educaloi.qc.ca.
+
+> **Further reading**
+>
+> - [NFW glossary: alternatives to policing](/glossaire#alternatives-to-police), [public transit](/glossaire#public-transit) and [participatory budgeting](/glossaire#participatory-budget).
+> - [Nebula Forge: the automobile dictatorship](/blog/dictature-automobile-routes-transports-lobbys), [the walkable city](/blog/zonage-pietonnisation-ville-marchable) and [urban design](/blog/ville-vivable-design-urbain-capitalisme).
 
 **Sources**:
 - Peter Norton, *Fighting Traffic: The Dawn of the Motor Age in the American City*, MIT Press, 2008.

@@ -119,11 +119,6 @@ Rigour requires separating two registers, and saying so clearly.
 
 This is the article's rule, and it applies here more than anywhere: **seek the missing voice, without fabricating it.** Saying "this document burned" is a fact; saying "this document proved X" is an invention, unless there is a copy, a quotation or a testimony.
 
-> **Further reading**
->
-> - [Disability and ableism](/blog/handicap-validisme-capitalisme) and [race does not exist biologically](/blog/race-non-existence-biologique-construction-sociale): how categories are manufactured into "natures."
-> - [The point of view of the defeated, a methodological note](/blog/recit-euro-centre-alexandre-vaincus-histoire).
-
 ## 5. Historiography has already answered
 
 This is not a new idea, and credit must go where it is due.
@@ -188,6 +183,8 @@ The point of view of the defeated does not erase the facts. It **completes** the
 >
 > - Our note on the myth of leaders: [The myth of leaders](/blog/mythe-leaders-figures-messianiques-mouvements-sociaux).
 > - Our note on the naturalisation of states of affairs: [The tornado has no author](/blog/resignation-systeme-catastrophe-naturelle-inevitable).
+> - [Disability and ableism](/blog/handicap-validisme-capitalisme) and [race does not exist biologically](/blog/race-non-existence-biologique-construction-sociale): how categories are manufactured into "natures."
+> - [The point of view of the defeated, a methodological note](/blog/recit-euro-centre-alexandre-vaincus-histoire).
 
 ---
 

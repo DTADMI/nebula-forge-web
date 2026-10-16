@@ -96,11 +96,6 @@ As the polyamorous adage goes: **you don't "become" poly to flee your problems -
 
 > **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
 
-> **Further reading**
->
-> - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [commons](/glossaire#commons) and [media literacy](/glossaire#media-literacy).
-> - [Nebula Forge: the commodification of love](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques), [kink and consent](/blog/kinks-consentement-justice-sexualites-libres) and [gender division](/blog/genre-division-propagande-patriarcat-feminisme-solidarite).
-
 ## The communist strategy: free every form of love
 
 Engels was right on the essential point: **the form of the family follows the mode of production.** As long as the couple remains the basic economic unit - the one that inherits, owns, survives - all relationships, monogamous or not, will be distorted by property.
@@ -128,5 +123,10 @@ The CSGU (lifetime wage) module and the "nationalization" module of our simulato
 > Loving several is neither progress nor regression. It is a possibility - that only makes sense if it is free, consensual, and rid of calculation.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [commons](/glossaire#commons) and [media literacy](/glossaire#media-literacy).
+> - [Nebula Forge: the commodification of love](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques), [kink and consent](/blog/kinks-consentement-justice-sexualites-libres) and [gender division](/blog/genre-division-propagande-patriarcat-feminisme-solidarite).
 
 **Sources**: *What do we know about consensual non-monogamy?* (Current Opinion in Psychology, review) · Haupert et al., *Prevalence of experiences with CNM* (J. Sex & Marital Therapy, 2017) · Rubel & Bogaert, *CNM: Psychological well-being and relationship quality* (J. Sex Research, 2015) · Moors, Matsick & Schechinger, *Unique and shared relationship benefits of CNM* (Eur. Psychologist) · Schippers, *Beyond Monogamy: Polyamory and the Future of Polyqueer Sexualities* (2016) · Engels, *The Origin of the Family, Private Property and the State* (1884) · *Thinking Relationship Anarchy from a Queer Feminist Approach* (Sexualities, SAGE) · *The Ethics of Relationship Anarchy* (Anarchist Library) · *Contracts, Polyamory, and Late Liberalism* (Anthropological Theory) · Jansen, *Between Socialist Transformation and Capitalist Incorporation* (GDM, 2018) · Sheff, *Children of Polyamorous Families* (2013) · TallBear, *Making Love and Relations Beyond Settler Sex and Family* · OPEN, *What is non-monogamy?* (open-love.org).

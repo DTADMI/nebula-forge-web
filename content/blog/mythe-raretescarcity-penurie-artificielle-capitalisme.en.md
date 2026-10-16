@@ -178,11 +178,6 @@ If people understood that:
 
 > **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
 
-> **Further reading**
->
-> - [NFW glossary: commons](/glossaire#commons), [food sovereignty](/glossaire#food-sovereignty) and [democratic planning](/glossaire#democratic-planning).
-> - [Nebula Forge: hunger and food banks](/blog/charite-depolitisation-democratie-services-publics), [food autonomy](/blog/autonomie-alimentaire-souverainete-agriculture) and [the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
-
 ## What the Left Should Do
 
 1. **Produce real abundance, not scarcity.** Nationalize essential sectors (healthcare, energy, housing) and manage them to maximize access, not profit.
@@ -210,6 +205,11 @@ The Nebula Forge simulator is a direct response to the scarcity myth:
 > The simulator isn't a tool for managing scarcity. It's a tool for demonstrating that scarcity is a choice - and that shared abundance is another one.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: commons](/glossaire#commons), [food sovereignty](/glossaire#food-sovereignty) and [democratic planning](/glossaire#democratic-planning).
+> - [Nebula Forge: hunger and food banks](/blog/charite-depolitisation-democratie-services-publics), [food autonomy](/blog/autonomie-alimentaire-souverainete-agriculture) and [the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
 
 ## Conclusion
 

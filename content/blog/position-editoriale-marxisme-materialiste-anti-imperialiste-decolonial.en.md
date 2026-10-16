@@ -114,11 +114,6 @@ How? Through **praxis**: theory and action correct each other. We analyse, we ac
 
 > **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
 
-> **Further reading**
->
-> - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [commons](/glossaire#commons) and [nobody is illegal](/glossaire#nobody-is-illegal).
-> - [Nebula Forge: the blind spots of liberalism](/blog/angles-morts-liberalisme-colonial-imperialisme), [imperialism and plunder](/blog/imperialisme-guerre-pillage-domination) and [settler colonialism](/blog/colonialisme-peuplement-terres-volees-land-back-decolonisation).
-
 ## 10. Limits and internal debates
 
 We do not claim to hold revealed truth. Marxism has a history crossed by debates, failures and crimes committed in its name - Stalinism first among them - which we do not defend. Our position fits in one sentence: **the compass is good, but the map must be redrawn constantly.** We cite our sources, we name our doubts, and we revise when the facts contradict us.
@@ -126,5 +121,10 @@ We do not claim to hold revealed truth. Marxism has a history crossed by debates
 > Our position is not a flag to wave. It is a method for understanding - and a bet: that the world can be changed.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [commons](/glossaire#commons) and [nobody is illegal](/glossaire#nobody-is-illegal).
+> - [Nebula Forge: the blind spots of liberalism](/blog/angles-morts-liberalisme-colonial-imperialisme), [imperialism and plunder](/blog/imperialisme-guerre-pillage-domination) and [settler colonialism](/blog/colonialisme-peuplement-terres-volees-land-back-decolonisation).
 
 **Sources**: Marx and Engels (The Communist Manifesto, 1848; The German Ideology, 1845-46) · Marx (Capital, 1867; Theses on Feuerbach, 1845) · Lenin (Imperialism, the Highest Stage of Capitalism, 1916) · Fanon (Black Skin, White Masks, 1952; The Wretched of the Earth, 1961) · Cesaire (Discourse on Colonialism, 1950) · Quijano (Coloniality of Power, 1992) · Federici (Caliban and the Witch, 2004) · Cabral (Unity and Struggle) · Sankara (Speeches).

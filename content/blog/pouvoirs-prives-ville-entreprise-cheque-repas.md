@@ -100,11 +100,6 @@ Aujourd'hui, le même désir prend le nom de « **villes-chartes** » (charter c
 
 > **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : exploitation du travail](/glossaire#labor-exploitation), [démocratie au travail](/glossaire#workplace-democracy) et [coopérative de travail](/glossaire#worker-cooperative).
-> - [Nebula Forge : le chèque éducation et les communs](/blog/cheque-education-marchandisation-communs-ecole), [l'enfer de la restauration](/blog/enfer-restauration-exploitation-capitalisme-travailleurs) et [l'aliénation et le sens](/blog/alienation-travail-sens-marx).
-
 ## Que faire
 
 1. **Un vrai repas au travail n'est pas un coupon.** Il doit être un **droit** ou un **salaire** - pas une monnaie émise par une entreprise.
@@ -124,5 +119,10 @@ Le module « démocratie au travail » de notre simulateur modélise la proprié
 > On n'appelle pas « liberté » le fait d'être commandé au travail, logé par son patron et payé en jetons. On appelle ça une maison de maître - et on a déjà essayé.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : exploitation du travail](/glossaire#labor-exploitation), [démocratie au travail](/glossaire#workplace-democracy) et [coopérative de travail](/glossaire#worker-cooperative).
+> - [Nebula Forge : le chèque éducation et les communs](/blog/cheque-education-marchandisation-communs-ecole), [l'enfer de la restauration](/blog/enfer-restauration-exploitation-capitalisme-travailleurs) et [l'aliénation et le sens](/blog/alienation-travail-sens-marx).
 
 **Sources** : Elizabeth Anderson, *Private Government: How Employers Rule Our Lives (and Why We Don't Talk About It)*, Princeton University Press, 2017 (un travailleur états-unien sur quatre : « dictature ») · Karl Polanyi, *La Grande Transformation*, 1944 · Yanis Varoufakis, *Technofeudalism*, 2023 · Wikipédia, *Company town* (Pullman, 6 000 employés, grève de 1894, dessaisissement en 1898 ; Port Sunlight 1888 ; Bournville 1895 ; Arvida 1927 ; Humberstone et Sewell ; Cananea 1906) · Wikipédia, *Fordlândia* (fondée 1928, abandonnée 1934) · Loi brésilienne 6.321 du 14 avril 1976 (Programa de Alimentação do Trabalhador) · Reuters, *Brazil caps fees, shortens payment terms in billion-dollar meal voucher market*, 11 novembre 2025 (environ 170 G reais / 31,46 G $ US par an) · Wikipédia, *Titre-restaurant* et Commission nationale des titres-restaurant (France, 1962-1967) · Autorité de la concurrence, décision **19-D-24** du 18 décembre 2019 (~415 M€) · Edenred (40e anniversaire du PAT) · Paul Romer, *charter cities*, 2009 · Honduras, amendement constitutionnel de 2013 (ZEDE) · Próspera ZEDE (Roatán, ~2 000 hab. en 2024) · O. Henry, *The Admiral* (1904, « république bananière ») · Greg Grandin, *Fordlandia*, Metropolitan Books, 2009 (ISBN 978-0-8050-8236-4) · D. L. Turner, *Arizona's Twenty-Four Hour War*, Journal of Arizona History, 2007 · Mark Hooker, *Freedom of Education*, 2009 · UNESCO, réf. 1178bis (Humberstone et Santa Laura, 2005).

@@ -89,11 +89,6 @@ Il empoisonne aussi le dialogue. Le cynique ne discute pas : il **raille**. Il n
 
 > **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : dépolitisation](/glossaire#depoliticization), [littératie médiatique](/glossaire#media-literacy) et [désinformation](/glossaire#misinformation).
-> - [Nebula Forge : la fabrique du consentement](/blog/fabrication-consentement-propagande-medias).
-
 ## La stratégie : le pessimisme de l'intellect, l'optimisme de la volonté
 
 Que faire, alors ? Cinq gestes, dans l'ordre des causes.
@@ -115,6 +110,11 @@ Notre simulateur est, en lui-même, une réponse au cynisme : des alternatives *
 > Le cynisme est la paresse de l'intelligence. L'espoir est son courage.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : dépolitisation](/glossaire#depoliticization), [littératie médiatique](/glossaire#media-literacy) et [désinformation](/glossaire#misinformation).
+> - [Nebula Forge : la fabrique du consentement](/blog/fabrication-consentement-propagande-medias).
 
 **Sources** :
 

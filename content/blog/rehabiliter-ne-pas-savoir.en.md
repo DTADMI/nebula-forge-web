@@ -66,11 +66,6 @@ The cost is everywhere: uninformed judgments, identity hatreds, inability to cor
 
 > **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
 
-> **Further reading**
->
-> - [NFW glossary: media literacy](/glossaire#media-literacy), [depoliticization](/glossaire#depoliticization) and [data commons](/glossaire#data-commons).
-> - [Nebula Forge: essentialist thinking](/blog/pensee-essentialisante-xenophobie-ia), [cynicism and dialogue](/blog/cynisme-intelligence-pose-dialogue) and [the lexicon of struggle](/blog/lexique-concepts-mots-lutte).
-
 ## How to cultivate "I don't know yet"
 
 1. **Normalize the sentence.** Say "I don't know yet, I will check" - and do it.
@@ -90,5 +85,10 @@ Key notions (intellectual humility, schema, active recall) are defined in our [g
 > You need not be ashamed of not knowing. You only must not settle there. Every knower began by not knowing.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: media literacy](/glossaire#media-literacy), [depoliticization](/glossaire#depoliticization) and [data commons](/glossaire#data-commons).
+> - [Nebula Forge: essentialist thinking](/blog/pensee-essentialisante-xenophobie-ia), [cynicism and dialogue](/blog/cynisme-intelligence-pose-dialogue) and [the lexicon of struggle](/blog/lexique-concepts-mots-lutte).
 
 **Sources**: Krumrei-Mancuso, Haggard, LaBouff and Rowatt, *Links between Intellectual Humility and Acquiring Knowledge*, 2019 · Leary et al., *Cognitive and Interpersonal Features of Intellectual Humility*, 2017 · Kruger and Dunning, *Unskilled and Unaware of It*, 1999, and the critical literature on the effect · Tetlock, *Expert Political Judgment*, 2005; Tetlock and Gardner, *Superforecasting*, 2015 · Loewenstein, *The Psychology of Curiosity: A Review and Reinterpretation*, 1994 · Dweck, *Mindset*, 2006 · Galef, *The Scout Mindset*, 2021 · Bartlett, *Remembering*, 1932 · Roediger and Karpicke, *Test-Enhanced Learning*, 2006 · Bjork, *Desirable Difficulties*, 1994 · Van Bavel and Packer, *The Power of Us*, 2021.

@@ -82,11 +82,6 @@ Le philosophe Henry George l'a formulé en 1879 dans *Progrès et pauvreté* : l
 
 > **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : réforme agraire](/glossaire#land-reform), [logement social](/glossaire#social-housing) et [propriété publique](/glossaire#public-ownership).
-> - [Nebula Forge : la rente locative](/blog/fin-rente-locative-acces-propriete), [le colonialisme de peuplement](/blog/colonialisme-peuplement-terres-volees-land-back-decolonisation) et [les mythes du logement abordable](/blog/mythes-logement-abordable-montreal).
-
 ## La stratégie : rendre le sol au peuple
 
 **1. La fiducie foncière communautaire.** Créer (ou soutenir) des fiducies qui achètent la terre et la **sortent du marché**, en la louant à long terme. (Le modèle CLT.)
@@ -110,5 +105,10 @@ Le module « nationalisation » et « logement » de notre simulateur modélise 
 > La terre n'est à personne. Elle est à toutes et tous.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : réforme agraire](/glossaire#land-reform), [logement social](/glossaire#social-housing) et [propriété publique](/glossaire#public-ownership).
+> - [Nebula Forge : la rente locative](/blog/fin-rente-locative-acces-propriete), [le colonialisme de peuplement](/blog/colonialisme-peuplement-terres-volees-land-back-decolonisation) et [les mythes du logement abordable](/blog/mythes-logement-abordable-montreal).
 
 **Sources** : Henry George, *Progrès et pauvreté* (1879, la rente foncière) · *Community Land Trust* (progress.org) · *Economic Development and the Distribution of Land Rents in Singapore* (1996) · *Myths and Realities of Public Land Leasing* (Lincoln Institute of Land Policy) · *Land value capture in Hong Kong and Singapore* · *Wohnfonds Wien* (banque foncière) · *Green Social Housing: Lessons from Vienna* (2025).

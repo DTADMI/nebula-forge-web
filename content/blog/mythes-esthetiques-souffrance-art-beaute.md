@@ -98,11 +98,6 @@ Démontons le mythe par l'autre bout.
 >
 > - Pierre Bourdieu, *La Distinction*, 1979 ; Naomi Wolf, *The Beauty Myth*, 1990.
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : exploitation du travail](/glossaire#labor-exploitation), [littératie médiatique](/glossaire#media-literacy) et [communs](/glossaire#commons).
-> - [Nebula Forge : l'art et l'imagination en lutte](/blog/art-culture-imagination-lutte), [l'art transgressif et sa récupération](/blog/art-transgressif-recuperation-extreme-droite) et [la performance masculine](/blog/performance-masculine-virilite-violence-narratif-sexualite).
-
 ## 6. Ce qu'on nous dit / La réalité
 
 ### Mythe 1 : « Le génie naît dans la souffrance »
@@ -130,6 +125,11 @@ La prochaine fois qu'on vous dit qu'il faut souffrir pour créer, répondez : no
 Et la prochaine fois qu'on vous présente un·e artiste maudit·e comme preuve que le génie naît dans la misère, demandez : combien de génies la misère a-t-elle tués avant qu'ils ne créent quoi que ce soit ?
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : exploitation du travail](/glossaire#labor-exploitation), [littératie médiatique](/glossaire#media-literacy) et [communs](/glossaire#commons).
+> - [Nebula Forge : l'art et l'imagination en lutte](/blog/art-culture-imagination-lutte), [l'art transgressif et sa récupération](/blog/art-transgressif-recuperation-extreme-droite) et [la performance masculine](/blog/performance-masculine-virilite-violence-narratif-sexualite).
 
 **Sources** :
 - Susan Sontag, *La Maladie comme métaphore* (1978) et *Le Sida et ses métaphores* (1989).

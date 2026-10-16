@@ -207,11 +207,6 @@ L'absence de \`aria-label\`, de focus visible, de contraste suffisant, de struct
 >
 > - Roland Barthes, *Mythologies*, 1957 ; Gunther Kress et Theo van Leeuwen, *Reading Images*, 1996.
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : littératie médiatique](/glossaire#media-literacy), [concentration des médias](/glossaire#media-concentration) et [IA éthique](/glossaire#ethical-ai).
-> - [Nebula Forge : le design pro-social anti-extraction](/blog/design-pro-social-anti-extraction-retention), [les dark patterns](/blog/dark-patterns-democratie-directive-premiere) et [la minorité bruyante en ligne](/blog/minorite-bruyante-en-ligne-ia).
-
 ## Ce que la gauche devrait faire
 
 1. **Reconnaître l'attention comme un bien commun à protéger.** Comme l'air, l'eau, le silence. Réguler les « émissions attentionnelles » comme on régule les émissions polluantes.
@@ -223,6 +218,11 @@ L'absence de \`aria-label\`, de focus visible, de contraste suffisant, de struct
 4. **Enseigner la sémiologie numérique dès l'école primaire.** Comprendre comment une interface manipule l'attention est une compétence civique aussi fondamentale que lire ou compter.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : littératie médiatique](/glossaire#media-literacy), [concentration des médias](/glossaire#media-concentration) et [IA éthique](/glossaire#ethical-ai).
+> - [Nebula Forge : le design pro-social anti-extraction](/blog/design-pro-social-anti-extraction-retention), [les dark patterns](/blog/dark-patterns-democratie-directive-premiere) et [la minorité bruyante en ligne](/blog/minorite-bruyante-en-ligne-ia).
 
 ## Conclusion
 

@@ -72,11 +72,6 @@ A future Urbanism module will model: pedestrianization rate, car-to-resident rat
 
 > **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
 
-> **Further reading**
->
-> - [NFW glossary: public transit](/glossaire#public-transit), [social housing](/glossaire#social-housing) and [democratic planning](/glossaire#democratic-planning).
-> - [Nebula Forge: the walkable city](/blog/zonage-pietonnisation-ville-marchable), [the automobile dictatorship](/blog/dictature-automobile-routes-transports-lobbys) and [the right to the city](/blog/ville-champ-de-bataille-lefebvre-harvey).
-
 ## What the Left Should Do for Montreal
 1. Massive pedestrianization: 50% of residential streets at 10 km/h no transit by 2035.
 2. Full cycling network: protected bike lanes on every street. Dutch model.
@@ -85,6 +80,11 @@ A future Urbanism module will model: pedestrianization rate, car-to-resident rat
 5. Canopy plan: 40% tree cover in every neighborhood by 2040. Thermal justice.
 6. Public benches: one free public seat every 100 meters. Right to exist in public space.
 7. Municipal third places: library-cafes, community gardens, shared workshops per neighborhood.
+
+> **Further reading**
+>
+> - [NFW glossary: public transit](/glossaire#public-transit), [social housing](/glossaire#social-housing) and [democratic planning](/glossaire#democratic-planning).
+> - [Nebula Forge: the walkable city](/blog/zonage-pietonnisation-ville-marchable), [the automobile dictatorship](/blog/dictature-automobile-routes-transports-lobbys) and [the right to the city](/blog/ville-champ-de-bataille-lefebvre-harvey).
 
 ## Conclusion
 The best cities aren't those with the tallest towers or widest highways. They're the ones where a 7-year-old can cross the street safely, sit on a bench for free, and explore their neighborhood by bike alone. That's civilization.

@@ -118,6 +118,8 @@ Brutalization rests on a lie of omission: that these tools have never been tried
 
 The fiscal evidence points the same way. Wealth taxes exist today (Norway, Spain, Switzerland; France until 2018) and are administrable; experience shows the main danger is not massive flight but political erosion and proliferating exemptions. Thomas Piketty documented the return of inheritance as the leading source of wealth, and Gabriel Zucman with Emmanuel Saez the decline of progressivity since the 1980s. What our simulator puts into numbers therefore has an empirical history, not only an intention.
 
+> **Verification to complete:** several comparative examples in this table (Roman collegia and public grain supply, imperial Chinese ever-normal granaries, Inca mit'a, waqf, the Norwegian petroleum fund, the Alaska Permanent Fund dividend, Scottish community buyouts, Venezuelan communal councils) rest on scholarly sources that are identified but whose primary page has not yet been opened by an agent. They are tracked in `docs/technical/blog-verification-backlog.md` (NF-BLOG-007).
+
 ## Explore in the simulator
 
 The redistribution simulator lets you combine the wealth tax, the CSGU, succession taxation and the nationalization of services, and see the effect on the Gini coefficient, poverty, capital flight and the budget balance.

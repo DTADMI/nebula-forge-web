@@ -89,11 +89,6 @@ It also poisons dialogue. The cynic does not discuss: he **scoffs**. He proposes
 
 > **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
 
-> **Further reading**
->
-> - [NFW glossary: depoliticization](/glossaire#depoliticization), [media literacy](/glossaire#media-literacy) and [misinformation](/glossaire#misinformation).
-> - [Nebula Forge: the manufacture of consent](/blog/fabrication-consentement-propagande-medias).
-
 ## The strategy: pessimism of the intellect, optimism of the will
 
 What, then, is to be done? Five gestures, in the order of the causes.
@@ -115,6 +110,11 @@ Our simulator is itself an answer to cynicism: **costed and modelled** alternati
 > Cynicism is the laziness of intelligence. Hope is its courage.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: depoliticization](/glossaire#depoliticization), [media literacy](/glossaire#media-literacy) and [misinformation](/glossaire#misinformation).
+> - [Nebula Forge: the manufacture of consent](/blog/fabrication-consentement-propagande-medias).
 
 **Sources**:
 

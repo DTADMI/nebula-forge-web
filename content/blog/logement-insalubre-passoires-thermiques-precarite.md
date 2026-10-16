@@ -80,11 +80,6 @@ La rénovation thermique massive est donc **triplement gagnante** : elle soigne 
 
 > **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : logement social](/glossaire#social-housing), [contrôle des loyers](/glossaire#rent-control) et [propriété publique](/glossaire#public-ownership).
-> - [Nebula Forge : la rente locative et l'accès à la propriété](/blog/fin-rente-locative-acces-propriete), [la banque publique et le logement social](/blog/banque-publique-logement-social-financement) et [la ville marchable](/blog/zonage-pietonnisation-ville-marchable).
-
 ## La stratégie : isoler, rénover, interdire
 
 **1. La rénovation massive et publique.** Un grand programme de rénovation thermique, financé par l'État, créant des emplois publics - la plus grande opération de santé publique et climatique possible.
@@ -108,5 +103,10 @@ Le module « écologie » et « nationalisation » de notre simulateur modélise
 > On ne « gaspille » pas dans une passoire. On y survit - mal.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : logement social](/glossaire#social-housing), [contrôle des loyers](/glossaire#rent-control) et [propriété publique](/glossaire#public-ownership).
+> - [Nebula Forge : la rente locative et l'accès à la propriété](/blog/fin-rente-locative-acces-propriete), [la banque publique et le logement social](/blog/banque-publique-logement-social-financement) et [la ville marchable](/blog/zonage-pietonnisation-ville-marchable).
 
 **Sources** : ONPE, *précarité énergétique* (millions de ménages) · *Passoires thermiques* (DPE F/G, France) · *Surmortalité hivernale et logement froid* (santé publique) · *Le bâtiment : ~40 % de l'énergie, ~1/3 des émissions* (GIEC/ADEME) · OMS, *logement et santé* (moisissures, maladies respiratoires) · *Bruit et conflits de voisinage* (études) · *Rénovation thermique* (18 % des émissions, climat).

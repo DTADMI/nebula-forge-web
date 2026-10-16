@@ -119,11 +119,6 @@ Un texte qui ne nomme pas les échecs n'est pas crédible.
 
 > **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : exploitation du travail](/glossaire#labor-exploitation), [démocratie au travail](/glossaire#workplace-democracy) et [coopérative de travail](/glossaire#worker-cooperative).
-> - [Nebula Forge : l'enfer de la restauration](/blog/enfer-restauration-exploitation-capitalisme-travailleurs), [les pouvoirs privés](/blog/pouvoirs-prives-ville-entreprise-cheque-repas) et [faire campagne](/blog/faire-campagne-pas-exister-gauche-convaincre-agenda).
-
 ## 5. Stratégies et plans d'action de la gauche
 
 ### A. À l'entreprise
@@ -156,6 +151,11 @@ Plateformes, logistique, soins à domicile : organiser là où le droit du trava
 ### G. Éviter le piège de la courroie de transmission
 
 Un syndicat subordonné à un parti ou à l'État cesse d'être un syndicat. L'autonomie ouvrière est la condition, pas l'ornement.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : exploitation du travail](/glossaire#labor-exploitation), [démocratie au travail](/glossaire#workplace-democracy) et [coopérative de travail](/glossaire#worker-cooperative).
+> - [Nebula Forge : l'enfer de la restauration](/blog/enfer-restauration-exploitation-capitalisme-travailleurs), [les pouvoirs privés](/blog/pouvoirs-prives-ville-entreprise-cheque-repas) et [faire campagne](/blog/faire-campagne-pas-exister-gauche-convaincre-agenda).
 
 ## 6. Conclusion
 

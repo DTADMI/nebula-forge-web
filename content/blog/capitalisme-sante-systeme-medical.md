@@ -488,11 +488,6 @@ Et ce système se défend tout seul. L'industrie du tabac a caché les dangers d
 >
 > - Marcia Angell, *The Truth About the Drug Companies*, 2004 ; John Abramson, *Sickening*, 2022 ; OpenSecrets (dépenses de lobbying pharmaceutique) ; OMS, brevets et accès aux médicaments.
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : propriété publique](/glossaire#public-ownership), [services universels](/glossaire#universal-basic-services) et [dépolitisation](/glossaire#depoliticization).
-> - [Nebula Forge : la charité et la dépolitisation](/blog/charite-depolitisation-democratie-services-publics) et [le PIB comme mauvais indicateur](/blog/pib-absurdite-indicateur-croissance-bien-etre).
-
 ## Le lien avec nos simulateurs
 
 La crise de la santé n'est pas un accident isolé. Elle est connectée à tous les mécanismes de redistribution que notre [simulateur économique Québec/Canada](/simulator) modélise :
@@ -517,6 +512,11 @@ La crise de la santé n'est pas un accident isolé. Elle est connectée à tous 
 Avec des curseurs pour visualiser l'effet sur les listes d'attente, les décès évitables, et le coût par habitant.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : propriété publique](/glossaire#public-ownership), [services universels](/glossaire#universal-basic-services) et [dépolitisation](/glossaire#depoliticization).
+> - [Nebula Forge : la charité et la dépolitisation](/blog/charite-depolitisation-democratie-services-publics) et [le PIB comme mauvais indicateur](/blog/pib-absurdite-indicateur-croissance-bien-etre).
 
 ## Conclusion
 

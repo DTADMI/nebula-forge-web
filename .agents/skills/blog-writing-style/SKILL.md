@@ -202,6 +202,8 @@ When external research fails, an API key is missing, a page is unreachable (403,
 
 In both cases, **add a row to `docs/technical/blog-verification-backlog.md`** (article, claim, current source, how to verify, closure condition) and return to it as soon as research is available again. An unverified fact is never presented as certain (NF-RIGOR-002), and a missing verification is a **task**, not a conclusion (NF-DATA-001).
 
+**Garde mecanique** : `scripts/check-blog-verification.mjs` echoue si une note publiee porte un caveat sans ligne au registre, si le registre cite un slug inexistant ou une note sans caveat, ou si le caveat n'existe que dans une langue. Pour les ajouts, `scripts/lib/blog-architecture.mjs` echoue sur une section apres les sources, une section substantielle apres le bloc de lecture final, ou un bloc de lecture final duplique : un ajout se coud dans le corps, il ne se colle pas a la fin.
+
 ## EN/FR parity
 
 - The English version is a **parallel text**, not a literal translation. Same rules, same patterns; jokes adapted (not translated), data presented differently if needed.

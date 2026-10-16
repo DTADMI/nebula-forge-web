@@ -60,11 +60,6 @@ Mass thermal renovation is therefore **triply winning**: it heals people (health
 
 > **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
 
-> **Further reading**
->
-> - [NFW glossary: social housing](/glossaire#social-housing), [rent control](/glossaire#rent-control) and [public ownership](/glossaire#public-ownership).
-> - [Nebula Forge: ground rent and homeownership](/blog/fin-rente-locative-acces-propriete), [the public bank and social housing](/blog/banque-publique-logement-social-financement) and [the walkable city](/blog/zonage-pietonnisation-ville-marchable).
-
 ## The strategy: insulate, renovate, ban
 
 **1. Mass, public renovation.** A great thermal-renovation program, funded by the State, creating public jobs - the greatest possible public-health and climate operation.
@@ -88,5 +83,10 @@ The "ecology" and "nationalization" modules of our simulator model mass renovati
 > You don't "waste" in a sieve. You survive in it - badly.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: social housing](/glossaire#social-housing), [rent control](/glossaire#rent-control) and [public ownership](/glossaire#public-ownership).
+> - [Nebula Forge: ground rent and homeownership](/blog/fin-rente-locative-acces-propriete), [the public bank and social housing](/blog/banque-publique-logement-social-financement) and [the walkable city](/blog/zonage-pietonnisation-ville-marchable).
 
 **Sources**: ONPE, *energy poverty* (millions of households) · *Thermal sieves* (DPE F/G, France) · *Excess winter mortality and cold housing* (public health) · *Buildings: ~40% of energy, ~1/3 of emissions* (IPCC/ADEME) · WHO, *housing and health* (mould, respiratory illness) · *Noise and neighbourhood conflicts* (studies) · *Thermal renovation* (18% of emissions, climate).

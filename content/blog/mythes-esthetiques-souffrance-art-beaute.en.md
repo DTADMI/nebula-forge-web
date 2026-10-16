@@ -97,11 +97,6 @@ Let's dismantle the myth from the other end.
 >
 > - Pierre Bourdieu, *Distinction*, 1979; Naomi Wolf, *The Beauty Myth*, 1990.
 
-> **Further reading**
->
-> - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [media literacy](/glossaire#media-literacy) and [commons](/glossaire#commons).
-> - [Nebula Forge: art and imagination in struggle](/blog/art-culture-imagination-lutte), [transgressive art and its recuperation](/blog/art-transgressif-recuperation-extreme-droite) and [masculine performance](/blog/performance-masculine-virilite-violence-narratif-sexualite).
-
 ## 6. What we're told / The reality
 
 ### Myth 1: "Genius is born from suffering"
@@ -129,6 +124,11 @@ The next time someone tells you you have to suffer to create, answer: no, you ne
 And the next time someone presents a cursed artist as proof that genius is born from misery, ask: how many geniuses did misery kill before they could create anything?
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [media literacy](/glossaire#media-literacy) and [commons](/glossaire#commons).
+> - [Nebula Forge: art and imagination in struggle](/blog/art-culture-imagination-lutte), [transgressive art and its recuperation](/blog/art-transgressif-recuperation-extreme-droite) and [masculine performance](/blog/performance-masculine-virilite-violence-narratif-sexualite).
 
 **Sources**:
 - Susan Sontag, *Illness as Metaphor* (1978) and *AIDS and Its Metaphors* (1989).

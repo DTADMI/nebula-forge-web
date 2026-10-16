@@ -50,8 +50,6 @@ Vouchers are not a utopia: they have been tested, often under authoritarian gove
 
 > **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
 
-> **Further reading**
-
 > - [NFW glossary: the school and the commons](/glossaire#commons), [public ownership](/glossaire#public-ownership) and [universal basic services](/glossaire#universal-basic-services).
 > - [Nebula Forge: the school as a machine](/blog/ecole-machine-neoliberalisme-formatage-enfance), [charity and depoliticization](/blog/charite-depolitisation-democratie-services-publics) and [the commodification of love](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques).
 
@@ -106,5 +104,7 @@ Our simulator's "public services" module lets you model what funding a commons (
 > You do not choose your commons: you build it. The voucher chooses for us - and what it chooses is exit.
 
 ---
+
+> **Further reading**
 
 **Sources**: Milton Friedman, *The Role of Government in Education*, 1955 · Milton Friedman, *Capitalism and Freedom*, 1962 · Friedrich Hayek, *The Constitution of Liberty*, 1960 · Elinor Ostrom, *Governing the Commons*, 1990 · Karl Polanyi, *The Great Transformation*, 1944 · Naomi Klein, *The Shock Doctrine*, 2007 · David Harvey, *The New Imperialism*, 2003 · Inter-American Development Bank, *The Consequences of Educational Voucher Reform in Chile* · Hsieh & Urquiola, 2006 (Chile: over 1,000 schools, +20-40% private enrolment) · Murnane et al., 2017 (Chilean reforms 2008 and 2015) · Susanne Wiborg (school segregation in Sweden) · IFAU, *School choice and segregation: evidence from Sweden*, 2015 · Angrist et al., 2002 and 2006 (Colombia PACES) · NBER, 2015 (Louisiana, negative effects) · *Zelman v. Simmons-Harris*, 2002; Florida (2006) and Louisiana (2013) supreme courts · Pearsall Plan (North Carolina, 1956) · *Green v. Connally* (1971) · Wikipedia, *School voucher* and *Segregation academy* (compilations of primary sources).

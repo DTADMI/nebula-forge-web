@@ -81,11 +81,6 @@ Cette idée est fausse à trois niveaux.
 
 > **Simulateur** : mesurez ces choix avec le [simulateur](/simulateur-federal).
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : planification démocratique](/glossaire#democratic-planning), [dépolitisation](/glossaire#depoliticization) et [budget participatif](/glossaire#participatory-budget).
-> - [Nebula Forge : faire campagne](/blog/faire-campagne-pas-exister-gauche-convaincre-agenda), [la bataille des non-votants](/blog/bataille-non-votants-gauche-campagne-terrain) et [pourquoi on vote contre ses intérêts](/blog/pourquoi-voter-contre-ses-interets).
-
 ## 5. La sortie : politiser tout le monde, pas célébrer quelques-un·e·s
 
 La conclusion n'est pas qu'il ne faut pas de figures visibles dans les mouvements. La visibilité est une ressource tactique : un·e porte-parole peut attirer l'attention médiatique, incarner un message, servir de point de ralliement. Le problème n'est pas la visibilité - c'est la concentration du pouvoir.
@@ -111,6 +106,11 @@ Le mythe du leader ne tombera pas tout seul. Il est trop utile à celles et ceux
 > - Michael Taussig, *The Devil and Commodity Fetishism in South America*, 1980.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : planification démocratique](/glossaire#democratic-planning), [dépolitisation](/glossaire#depoliticization) et [budget participatif](/glossaire#participatory-budget).
+> - [Nebula Forge : faire campagne](/blog/faire-campagne-pas-exister-gauche-convaincre-agenda), [la bataille des non-votants](/blog/bataille-non-votants-gauche-campagne-terrain) et [pourquoi on vote contre ses intérêts](/blog/pourquoi-voter-contre-ses-interets).
 
 **Sources** :
 - Thomas Carlyle, *On Heroes, Hero-Worship, and the Heroic in History*, 1840.

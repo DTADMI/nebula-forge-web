@@ -85,11 +85,6 @@ Algorithmic personalization exists to maximize dwell time, not to help. YouTube 
 >
 > - B. J. Fogg, *Persuasive Technology*, 2003; Nir Eyal, *Hooked*, 2014; Natasha Dow Schüll, *Addiction by Design*, 2012; Adam Alter, *Irresistible*, 2017.
 
-> **Further reading**
->
-> - [NFW glossary: ethical AI](/glossaire#ethical-ai), [data commons](/glossaire#data-commons) and [media literacy](/glossaire#media-literacy).
-> - [Nebula Forge: dark patterns and the First Directive](/blog/dark-patterns-democratie-directive-premiere), [the online loud minority](/blog/minorite-bruyante-en-ligne-ia) and [the wellness business](/blog/business-bien-etre-developpement-personnel-gourous).
-
 ## Simulator Connections
 
 The CSGU (lifetime wage) is key: if every citizen has a lifetime wage, games and apps don't need to be monetizable. Public game studios funded like theaters. Designers employed by the State to create joyful experiences - not retention machines. The IRP taxes extractive capital to fund non-extractive digital creation.
@@ -104,6 +99,11 @@ The CSGU (lifetime wage) is key: if every citizen has a lifetime wage, games and
 5. Support cooperative platforms (Platform Cooperativism Consortium).
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: ethical AI](/glossaire#ethical-ai), [data commons](/glossaire#data-commons) and [media literacy](/glossaire#media-literacy).
+> - [Nebula Forge: dark patterns and the First Directive](/blog/dark-patterns-democratie-directive-premiere), [the online loud minority](/blog/minorite-bruyante-en-ligne-ia) and [the wellness business](/blog/business-bien-etre-developpement-personnel-gourous).
 
 ## Conclusion
 Pro-social design isn't an ethical nice-to-have. It's the only coherent structural response to a system that made addiction its business model.

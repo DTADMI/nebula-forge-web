@@ -115,17 +115,17 @@ The absence of `aria-label`, visible focus, sufficient contrast, semantic struct
 >
 > - Roland Barthes, *Mythologies*, 1957; Gunther Kress and Theo van Leeuwen, *Reading Images*, 1996.
 
-> **Further reading**
->
-> - [NFW glossary: media literacy](/glossaire#media-literacy), [media concentration](/glossaire#media-concentration) and [ethical AI](/glossaire#ethical-ai).
-> - [Nebula Forge: pro-social, anti-extraction design](/blog/design-pro-social-anti-extraction-retention), [dark patterns](/blog/dark-patterns-democratie-directive-premiere) and [the online loud minority](/blog/minorite-bruyante-en-ligne-ia).
-
 ## What the Left Should Do
 
 1. Recognize attention as a commons to protect - like air, water, silence. Regulate attention emissions like pollution.
 2. Impose semiology standards for public digital services - precedent: BBC, Wikipedia, Signal have no dark patterns.
 3. Ban unsolicited notifications by default - consent must be opt-in, not forced opt-out.
 4. Teach digital semiology from primary school - Finland model: media literacy from primary school.
+
+> **Further reading**
+>
+> - [NFW glossary: media literacy](/glossaire#media-literacy), [media concentration](/glossaire#media-concentration) and [ethical AI](/glossaire#ethical-ai).
+> - [Nebula Forge: pro-social, anti-extraction design](/blog/design-pro-social-anti-extraction-retention), [dark patterns](/blog/dark-patterns-democratie-directive-premiere) and [the online loud minority](/blog/minorite-bruyante-en-ligne-ia).
 
 ## Conclusion
 

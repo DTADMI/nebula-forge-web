@@ -48,11 +48,6 @@ To this production of space is added a daily alienation: the **commute**. Capita
 
 > **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
 
-> **Further reading**
->
-> - [NFW glossary: social housing](/glossaire#social-housing), [rent control](/glossaire#rent-control) and [urban sprawl](/glossaire#urban-sprawl).
-> - [Nebula Forge: ground rent](/blog/fin-rente-locative-acces-propriete), [nationalizing land](/blog/nationalisation-sol-terre-publique) and [zoning and the walkable city](/blog/zonage-pietonnisation-ville-marchable).
-
 ## The strategy: the right to the city
 
 **1. The city for inhabitants, not for profit.** Against real-estate speculation: cap rents, tax vacant homes, expropriate speculators (see [our note on housing](/blog/mythes-logement-abordable-montreal)).
@@ -76,5 +71,10 @@ The "urbanism" and "nationalization" modules of our simulator model the city out
 > The city is not a setting. It is a conquest.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: social housing](/glossaire#social-housing), [rent control](/glossaire#rent-control) and [urban sprawl](/glossaire#urban-sprawl).
+> - [Nebula Forge: ground rent](/blog/fin-rente-locative-acces-propriete), [nationalizing land](/blog/nationalisation-sol-terre-publique) and [zoning and the walkable city](/blog/zonage-pietonnisation-ville-marchable).
 
 **Sources**: Lefebvre, *The Right to the City* (1968) and *The Production of Space* (1974) · Harvey, *The Urban Experience* and *The Right to the City* (2008) · *Gentrification* (Smith, *The New Urban Frontier*, 1996) · Moreno, *The 15-Minute City* (2020) · *Commuting time* (mobility studies) · Oldenburg, *The Great Good Place* (1989).

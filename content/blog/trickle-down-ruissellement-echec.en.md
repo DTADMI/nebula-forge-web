@@ -67,11 +67,6 @@ The pattern repeats: trickle-down promises growth, it delivers deficits and ineq
 
 **The reality**: the curve exists in theory, but it does not say **where** the peak is. At the rates observed in rich countries, we were not on the wrong side: cutting taxes **reduced** revenue, not raised growth.
 
-> **Further reading**
->
-> - [NFW glossary: wealth tax](/glossaire#wealth-tax), [wealth concentration](/glossaire#wealth-concentration) and [inequality (Gini)](/glossaire#gini).
-> - [Nebula Forge: the pie and grabbing](/blog/tarte-allegorie-accaparement-redistribution), [GDP, a bad indicator](/blog/pib-absurdite-indicateur-croissance-bien-etre) and [the redistribution simulator](/blog/simulateur-redistribution-quebec-canada-2026).
-
 ## What actually works
 
 1. **Support demand from below.** Transferring to modest households (housing, health, daycare, income) relaunches real consumption and growth.
@@ -89,5 +84,10 @@ The notions of propensity to consume, tax avoidance and social return are define
 > Trickle-down never trickled. What flows, when we decide it, is redistribution.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: wealth tax](/glossaire#wealth-tax), [wealth concentration](/glossaire#wealth-concentration) and [inequality (Gini)](/glossaire#gini).
+> - [Nebula Forge: the pie and grabbing](/blog/tarte-allegorie-accaparement-redistribution), [GDP, a bad indicator](/blog/pib-absurdite-indicateur-croissance-bien-etre) and [the redistribution simulator](/blog/simulateur-redistribution-quebec-canada-2026).
 
 **Sources**: Dabla-Norris, Kochhar, Suphaphiphat, Ricka and Tsounta, *Causes and Consequences of Income Inequality: A Global Perspective*, IMF, 2015 · *Kansas experiment* (Kansas Senate Bill Substitute HB 2117, 2012; repeal 2017) · Tax Policy Center and Brookings analyses of the Kansas experiment · Arthur Laffer / Laffer curve (1980s) · Kemp-Roth Tax Cut, 1981 · Alan Greenspan on "starve the beast," reported in Ron Suskind, *The Price of Loyalty*, 2004 · Bureau of Economic Analysis and Center on Budget and Policy Priorities · Centre for Economic Performance / Institute for Fiscal Studies on the 2022 UK mini-budget.

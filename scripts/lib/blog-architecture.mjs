@@ -23,6 +23,15 @@ const CTA_HEADING =
 const RECAP_HEADING =
   /^(?:ce qu'il faut retenir|à retenir|en bref|en r[ée]sum[ée]|what to remember|takeaways?|in short|summary|r[ée]sum[ée])/iu;
 const SIMULATOR_SECTION = /simulateur|simulator/iu;
+// A concluding reading block (NFW: "Pour aller plus loin" / "Further reading") is a
+// closing element. Anything substantive placed after it is the signature of a
+// piece that was closed and then appended to (session 2026-10-16, rule: additions
+// must be woven into the body, never glued at the end).
+const CLOSING_BLOCK = /^>\s*\*\*(?:Pour aller plus loin|Further reading)\*\*/gmu;
+// Sections legitimately allowed after the closing block: the simulator call to
+// action, a memorization recap, and the final closing section.
+const CLOSING_SECTION =
+  /^(?:\d+\.\s*)?(conclusion|en guise de conclusion|le point final|nos limites|limites( et d[ée]bats internes)?|à vous de v[ée]rifier|final word)/iu;
 
 /** H2 titles of a markdown body, in document order. */
 export function headingsOf(text) {
@@ -69,6 +78,28 @@ export function findArchitectureFailures(id, content, contentEn) {
       failures.push(
         `${id}: ${label} content has ${simulatorSections.length} simulator-connection sections (${simulatorSections.join("; ")}) - keep a single one`,
       );
+    }
+  }
+
+  for (const [label, text] of [
+    ["French", content],
+    ["English", contentEn],
+  ]) {
+    const closingBlocks = [...text.matchAll(CLOSING_BLOCK)];
+    if (closingBlocks.length > 1) {
+      failures.push(
+        `${id}: ${label} content has ${closingBlocks.length} closing reading blocks ("Pour aller plus loin"/"Further reading") - merge them into one`,
+      );
+    }
+    const last = closingBlocks[closingBlocks.length - 1];
+    if (last) {
+      const after = [...text.slice(last.index).matchAll(/^##\s+(.+)$/gmu)].map((m) => m[1].trim());
+      const orphan = after.find((heading) => !CTA_HEADING.test(heading) && !RECAP_HEADING.test(heading) && !CLOSING_SECTION.test(heading));
+      if (orphan) {
+        failures.push(
+          `${id}: ${label} content has a substantive section after the closing reading block ("${orphan}") - integrate it into the body instead of appending it`,
+        );
+      }
     }
   }
 

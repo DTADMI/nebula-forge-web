@@ -80,11 +80,6 @@ Futur module Urbanisme: taux de piétonnisation, ratio voitures/habitants, espac
 
 > **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : transport en commun](/glossaire#public-transit), [logement social](/glossaire#social-housing) et [planification démocratique](/glossaire#democratic-planning).
-> - [Nebula Forge : la ville marchable](/blog/zonage-pietonnisation-ville-marchable), [la dictature automobile](/blog/dictature-automobile-routes-transports-lobbys) et [le droit à la ville](/blog/ville-champ-de-bataille-lefebvre-harvey).
-
 ## Ce que la gauche devrait faire pour Montréal
 1. Piétonnisation massive: 50% rues résidentielles en zones 10 km/h sans transit d'ici 2035.
 2. Réseau cyclable intégral: piste protégée sur chaque rue.
@@ -93,6 +88,11 @@ Futur module Urbanisme: taux de piétonnisation, ratio voitures/habitants, espac
 5. Plan canopée: 40% couvert végétal par quartier d'ici 2040.
 6. Banc public tous les 100 mètres: droit d'exister sans consommer.
 7. Tiers-lieux municipaux: bibliothèques-cafés, jardins communautaires par quartier.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : transport en commun](/glossaire#public-transit), [logement social](/glossaire#social-housing) et [planification démocratique](/glossaire#democratic-planning).
+> - [Nebula Forge : la ville marchable](/blog/zonage-pietonnisation-ville-marchable), [la dictature automobile](/blog/dictature-automobile-routes-transports-lobbys) et [le droit à la ville](/blog/ville-champ-de-bataille-lefebvre-harvey).
 
 ## Conclusion
 Les meilleures villes ne sont pas celles aux plus hauts gratte-ciel. Ce sont celles où un enfant de 7 ans peut traverser la rue sans danger, s'asseoir sur un banc gratuit, et explorer son quartier à vélo seul. Ça, c'est la civilisation.

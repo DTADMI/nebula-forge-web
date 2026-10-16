@@ -110,6 +110,8 @@ The proof that rules are chosen is not an argument: it is an archive. Other game
 
 The archive teaches three things. First, commons are not a dream: they are millennial (Bali, the Andes, waqf), and Ostrom formalized their conditions. Second, failure must be attributed to the **method**, not the project: Stalinist and Maoist collectivization was authoritarian, and it was authoritarianism that killed, not the idea of sharing. Third, an alternative that lasts is almost always **institutionalized**: rules, rights, sanctions, internal democracy. The old game was not more natural. It has simply lasted longer.
 
+> **Verification to complete:** several comparative examples in this table (Andean ayni and minka, waqf, medieval commons and guilds, the Haudenosaunee confederacy, Yugoslav self-management, Roman collegia, imperial Chinese ever-normal granaries, Inca mit'a, the Norwegian petroleum fund, the Alaska Permanent Fund dividend, Scottish community buyouts, Venezuelan communal councils) rest on scholarly sources that are identified but whose primary page has not yet been opened by an agent. They are tracked in `docs/technical/blog-verification-backlog.md` (NF-BLOG-007).
+
 ## Explore in the simulator
 
 Who counts in the "we" determines which rules can be written. Our electoral simulator lets you change the composition of the electorate and see, numbers in hand, what each inclusion or exclusion does to majorities and to the policies that become possible.

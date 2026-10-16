@@ -204,11 +204,6 @@ Bougez les curseurs : à 45 000 $ en location, le NPD vous avantage sur le denta
 >
 > - Élections Canada, *Voter turnout by age and gender*, 2025.
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : budget participatif](/glossaire#participatory-budget), [services universels](/glossaire#universal-basic-services) et [souveraineté alimentaire](/glossaire#food-sovereignty).
-> - [Nebula Forge : la bataille des non-votants](/blog/bataille-non-votants-gauche-campagne-terrain), [pourquoi on vote contre ses intérêts](/blog/pourquoi-voter-contre-ses-interets) et [le PQ au pouvoir](/blog/pq-au-pouvoir-consequences-probables-quebec).
-
 ## 4. Ce que les dollars ne disent pas
 
 Un programme n'est pas qu'un solde de compte. Le train à grande vitesse d'Alto ne se mesure pas seulement en temps gagné, mais en communautés reliées. Les transferts en santé du Bloc ne se mesurent pas en dollars sur votre chèque, mais en listes d'attente. Et une taxe sur les ultrariches finance des services dont tout le monde profite - même ceux qui ne la paient pas.
@@ -216,5 +211,10 @@ Un programme n'est pas qu'un solde de compte. Le train à grande vitesse d'Alto 
 > Voter, c'est choisir quel État vous voulez - pas seulement quelle facture vous payez.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : budget participatif](/glossaire#participatory-budget), [services universels](/glossaire#universal-basic-services) et [souveraineté alimentaire](/glossaire#food-sovereignty).
+> - [Nebula Forge : la bataille des non-votants](/blog/bataille-non-votants-gauche-campagne-terrain), [pourquoi on vote contre ses intérêts](/blog/pourquoi-voter-contre-ses-interets) et [le PQ au pouvoir](/blog/pq-au-pouvoir-consequences-probables-quebec).
 
 **Sources** : Radio-Canada (Guide de l'électeur, plateformes 2025) · Le Devoir (plateformes libérale et néo-démocrate) · Parti conservateur (Plan pour le changement) · Les Affaires (cadre financier du Bloc) · Bloc Québécois (plateforme 2025).

@@ -63,11 +63,6 @@ Philosopher Henry George formulated it in 1879 in *Progress and Poverty*: the **
 
 > **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
 
-> **Further reading**
->
-> - [NFW glossary: land reform](/glossaire#land-reform), [social housing](/glossaire#social-housing) and [public ownership](/glossaire#public-ownership).
-> - [Nebula Forge: ground rent](/blog/fin-rente-locative-acces-propriete), [settler colonialism](/blog/colonialisme-peuplement-terres-volees-land-back-decolonisation) and [the myths of affordable housing](/blog/mythes-logement-abordable-montreal).
-
 ## The strategy: give the land back to the people
 
 **1. The community land trust.** Create (or support) trusts that buy land and **take it out of the market**, leasing it long-term. (The CLT model.)
@@ -91,5 +86,10 @@ The "nationalization" and "housing" modules of our simulator model public owners
 > Land belongs to no one. It belongs to everyone.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: land reform](/glossaire#land-reform), [social housing](/glossaire#social-housing) and [public ownership](/glossaire#public-ownership).
+> - [Nebula Forge: ground rent](/blog/fin-rente-locative-acces-propriete), [settler colonialism](/blog/colonialisme-peuplement-terres-volees-land-back-decolonisation) and [the myths of affordable housing](/blog/mythes-logement-abordable-montreal).
 
 **Sources**: Henry George, *Progress and Poverty* (1879, land rent) · *Community Land Trust* (progress.org) · *Economic Development and the Distribution of Land Rents in Singapore* (1996) · *Myths and Realities of Public Land Leasing* (Lincoln Institute of Land Policy) · *Land value capture in Hong Kong and Singapore* · *Wohnfonds Wien* (land bank) · *Green Social Housing: Lessons from Vienna* (2025).

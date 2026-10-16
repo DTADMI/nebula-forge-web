@@ -50,11 +50,6 @@ And it is not just a matter of "privacy". It is a matter of **power**: whoever p
 >
 > - Harry Braverman, *Labor and Monopoly Capital*, 1974; Kellogg, Valentine and Christin, *Algorithms at Work*, 2020.
 
-> **Further reading**
->
-> - [NFW glossary: ethical AI](/glossaire#ethical-ai), [data commons](/glossaire#data-commons) and [media literacy](/glossaire#media-literacy).
-> - [Nebula Forge: distillation and AI](/blog/distillation-ia-hypocrisie-capitaliste-imperialiste), [private powers](/blog/pouvoirs-prives-ville-entreprise-cheque-repas) and [essentialist thinking and AI](/blog/pensee-essentialisante-xenophobie-ia).
-
 ## The strategy: take back the digital
 
 **1. Ban extraction.** Drastically regulate data collection: no surveillance without real consent, no data selling. Privacy is a right, not a commodity.
@@ -78,5 +73,10 @@ The "digital sovereignty" module of our simulator models public data centers and
 > Your data is not the price to pay. It is the loot to take back.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: ethical AI](/glossaire#ethical-ai), [data commons](/glossaire#data-commons) and [media literacy](/glossaire#media-literacy).
+> - [Nebula Forge: distillation and AI](/blog/distillation-ia-hypocrisie-capitaliste-imperialiste), [private powers](/blog/pouvoirs-prives-ville-entreprise-cheque-repas) and [essentialist thinking and AI](/blog/pensee-essentialisante-xenophobie-ia).
 
 **Sources**: Zuboff, *The Age of Surveillance Capitalism* (2019) · Srnicek, *Platform Capitalism* (2016) · Eubanks, *Automating Inequality* (2018) · Noble, *Algorithms of Oppression* (2018) · *85% US cloud* (digital sovereignty) · Pasquale, *The Black Box Society* (2015).

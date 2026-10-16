@@ -114,11 +114,6 @@ La fiction a gardé le **vocabulaire** de cette morale (le honneur, le code, la 
 
 > **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : communs](/glossaire#commons), [démocratie au travail](/glossaire#workplace-democracy) et [coopérative de travail](/glossaire#worker-cooperative).
-> - [Nebula Forge : l'aliénation et le sens](/blog/alienation-travail-sens-marx), [avant le capitalisme](/blog/avant-capitalisme-archeologie-du-possible-economie-morale) et [l'entraide](/blog/entraide-defaillance-systemique-benevoles-etat).
-
 ## Ce qu'on peut en tirer
 
 L'histoire des monastères d'arts martiaux n'est pas un prétexte nostalgique. C'est une **leçon sur ce qui fait tenir une communauté** : une économie partagée, un cadre commun, une morale qui limite la violence interne, une utilité pour l'entour.
@@ -142,5 +137,10 @@ Notre simulateur permet de modéliser des services et des lieux hors marché : s
 > On n'a jamais été des génies solitaires. On a toujours été des communautés de gens qui s'entraînaient ensemble, et qui tenaient parce qu'elles le faisaient. La fiction qui l'oublie ne raconte pas le passé : elle raconte le capitalisme.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : communs](/glossaire#commons), [démocratie au travail](/glossaire#workplace-democracy) et [coopérative de travail](/glossaire#worker-cooperative).
+> - [Nebula Forge : l'aliénation et le sens](/blog/alienation-travail-sens-marx), [avant le capitalisme](/blog/avant-capitalisme-archeologie-du-possible-economie-morale) et [l'entraide](/blog/entraide-defaillance-systemique-benevoles-etat).
 
 **Sources** : Meir Shahar, *The Shaolin Monastery: History, Religion, and the Chinese Martial Arts*, University of Hawai'i Press, 2008 (stèle de 728, moines combattants, Ming) · Lu Zhouxiang, *A History of Shaolin: Buddhism, Kung Fu and Identity*, Routledge, 2019 (496-2016, propriétés foncières, milices) · *Shaolin Monastery*, Wikipédia (Sui Wendi, 100 hectares ; Tang-Song, plus de 14 000 acres et 2 000 moines ; milice de 1912 ; destruction de 1928 ; Révolution culturelle ; marque déposée en 1994 ; plus de quarante sociétés en 2011 ; abbés Shi Yongxin 1999-2025, Shi Yinle 2025-) · *Wuxia*, Wikipédia (Mouvement du 4 mai 1919, les huit attributs du *xia* dont l'individualisme, Jin Yong, interdictions) · Mikael S. Adolphson, *The Teeth and Claws of the Buddha: Monastic Warriors and Sōhei in Japanese History*, University of Hawai'i Press, 2007 · *Sōhei* et *Enryaku-ji*, Wikipédia · *Hwarang*, Wikipédia, et *Hwarangdo*, Encyclopædia Britannica (institutions éducatives, mentors bouddhistes, Cinq préceptes séculiers de Won'gwang, *sau*) · *Wǔdé (武德): Martial Virtue as the Soul of Shaolin*, Maling Shaolin Kung Fu Academy · *Embodied spirituality: Shaolin martial arts as a Chan Buddhist practice*, International Journal of Anthropology and Ethnology, 2024.

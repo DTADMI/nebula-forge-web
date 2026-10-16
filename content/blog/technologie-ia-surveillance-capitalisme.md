@@ -67,11 +67,6 @@ L'« intelligence artificielle » est le nouveau visage de cette machine. Elle f
 >
 > - Harry Braverman, *Travail et capital monopoliste*, 1974 ; Kellogg, Valentine et Christin, *Algorithms at Work*, 2020.
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : IA éthique](/glossaire#ethical-ai), [communs de données](/glossaire#data-commons) et [littératie médiatique](/glossaire#media-literacy).
-> - [Nebula Forge : la distillation et l'IA](/blog/distillation-ia-hypocrisie-capitaliste-imperialiste), [les pouvoirs privés](/blog/pouvoirs-prives-ville-entreprise-cheque-repas) et [la pensée essentialisante et l'IA](/blog/pensee-essentialisante-xenophobie-ia).
-
 ## La stratégie : reprendre le numérique
 
 **1. Interdire l'extraction.** Règlementer drastiquement la collecte de données : pas de surveillance sans consentement réel, pas de vente de données. La vie privée est un droit, pas une marchandise.
@@ -95,5 +90,10 @@ Le module « souveraineté numérique » de notre simulateur modélise des data 
 > Tes données ne sont pas le prix à payer. Elles sont le butin à reprendre.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : IA éthique](/glossaire#ethical-ai), [communs de données](/glossaire#data-commons) et [littératie médiatique](/glossaire#media-literacy).
+> - [Nebula Forge : la distillation et l'IA](/blog/distillation-ia-hypocrisie-capitaliste-imperialiste), [les pouvoirs privés](/blog/pouvoirs-prives-ville-entreprise-cheque-repas) et [la pensée essentialisante et l'IA](/blog/pensee-essentialisante-xenophobie-ia).
 
 **Sources** : Zuboff, *L'Âge du capitalisme de surveillance* (2019) · Srnicek, *Capitalisme de plateforme* (2016) · Eubanks, *Automating Inequality* (2018) · Noble, *Algorithms of Oppression* (2018) · *85 % du cloud états-unien* (souveraineté numérique) · Pasquale, *The Black Box Society* (2015).

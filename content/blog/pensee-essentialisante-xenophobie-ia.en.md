@@ -68,11 +68,6 @@ A necessary nuance: this does not mean AI is harmless or should not be regulated
 
 > **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
 
-> **Further reading**
->
-> - [NFW glossary: ethical AI](/glossaire#ethical-ai), [data commons](/glossaire#data-commons) and [media literacy](/glossaire#media-literacy).
-> - [Nebula Forge: race does not exist](/blog/race-non-existence-biologique-construction-sociale), [the online loud minority](/blog/minorite-bruyante-en-ligne-ia) and [distillation and imperialism](/blog/distillation-ia-hypocrisie-capitaliste-imperialiste).
-
 ## How to resist
 
 1. **Individuate.** Resist "they." Seek the person, the story, the contradiction.
@@ -91,5 +86,10 @@ Key concepts (essentialism, out-group homogeneity, infrahumanization) are define
 > You do not defeat a camp by granting it an essence. You dissolve it by recovering persons, interests and commons.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: ethical AI](/glossaire#ethical-ai), [data commons](/glossaire#data-commons) and [media literacy](/glossaire#media-literacy).
+> - [Nebula Forge: race does not exist](/blog/race-non-existence-biologique-construction-sociale), [the online loud minority](/blog/minorite-bruyante-en-ligne-ia) and [distillation and imperialism](/blog/distillation-ia-hypocrisie-capitaliste-imperialiste).
 
 **Sources**: Medin and Ortony, *Psychological Essentialism*, 1989 · Gelman, *The Essential Child*, 2003 · Park and Rothbart, *Perception of Out-Group Homogeneity*, 1982 · Leyens et al., *The Emotional Side of Prejudice: Infra-humanization*, 2000 · Tajfel, *Social Categorization and Intergroup Behaviour*, 1971 · Sherif, *Robbers Cave Experiment*, 1954 · Allport, *The Nature of Prejudice*, 1954 · Haslam, *Natural Kinds, Human Kinds, and Dehumanization*, 1998 · Bostrom, *Superintelligence*, 2014 · Bender, Gebru et al., *On the Dangers of Stochastic Parrots*, 2021 · Kahan, identity-protective cognition.

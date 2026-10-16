@@ -195,11 +195,6 @@ Si les gens comprenaient que :
 
 > **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : communs](/glossaire#commons), [souveraineté alimentaire](/glossaire#food-sovereignty) et [planification démocratique](/glossaire#democratic-planning).
-> - [Nebula Forge : la faim et les banques alimentaires](/blog/charite-depolitisation-democratie-services-publics), [l'autonomie alimentaire](/blog/autonomie-alimentaire-souverainete-agriculture) et [l'enclosure des communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
-
 ## Ce que la gauche devrait faire
 
 1. **Produire de l'abondance réelle, pas de la rareté**. Nationaliser les secteurs essentiels (santé, énergie, logement) et les gérer pour maximiser l'accès, pas le profit.
@@ -227,6 +222,11 @@ Le simulateur de Nebula Forge est une réponse directe au mythe de la rareté :
 > Le simulateur n'est pas un outil pour gérer la rareté. C'est un outil pour démontrer que la rareté est un choix - et que l'abondance partagée en est un autre.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : communs](/glossaire#commons), [souveraineté alimentaire](/glossaire#food-sovereignty) et [planification démocratique](/glossaire#democratic-planning).
+> - [Nebula Forge : la faim et les banques alimentaires](/blog/charite-depolitisation-democratie-services-publics), [l'autonomie alimentaire](/blog/autonomie-alimentaire-souverainete-agriculture) et [l'enclosure des communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
 
 ## Conclusion
 

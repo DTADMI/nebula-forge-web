@@ -104,11 +104,6 @@ What is still missing is a work that combines all three: the rational coherence 
 
 That work does not yet exist. But the materials are there.
 
-> **Further reading**
->
-> - [NFW glossary: media literacy](/glossaire#media-literacy), [commons](/glossaire#commons) and [media concentration](/glossaire#media-concentration).
-> - [Nebula Forge: art and imagination in struggle](/blog/art-culture-imagination-lutte), [transgressive art and its recuperation](/blog/art-transgressif-recuperation-extreme-droite) and [moral panics](/blog/paniques-morales-puritanisme-censure-sexualite).
-
 ## 7. The question no one asks
 
 What if the real problem with Harry Potter is not technical but ideological?
@@ -130,6 +125,11 @@ The next work -- the one that does not yet exist -- will have to. A fantasy that
 > **Go deeper: fanfiction, copyright and ownership of worlds**
 >
 > HPMOR exists in a legal grey zone. Rowling has always tolerated non-commercial fanfiction, which allowed Yudkowsky to publish freely. But that tolerance is revocable, and it rests on the goodwill of an author whose political positions (notably on trans people) have become notoriously hostile. The deeper question is broader: who owns an imaginary world? Its creator, or the community that kept it alive? The debate goes beyond Harry Potter - it touches the very nature of culture in the age of copyright.
+
+> **Further reading**
+>
+> - [NFW glossary: media literacy](/glossaire#media-literacy), [commons](/glossaire#commons) and [media concentration](/glossaire#media-concentration).
+> - [Nebula Forge: art and imagination in struggle](/blog/art-culture-imagination-lutte), [transgressive art and its recuperation](/blog/art-transgressif-recuperation-extreme-droite) and [moral panics](/blog/paniques-morales-puritanisme-censure-sexualite).
 
 **Sources**:
 - J.K. Rowling, *Harry Potter* (1997-2007), Bloomsbury/Scholastic.

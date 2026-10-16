@@ -108,11 +108,6 @@ This abundance is materially possible. The wealth exists -- it is just concentra
 
 > **Simulator**: measure these choices with the [simulator](/simulateur-federal).
 
-> **Further reading**
->
-> - [NFW glossary: inequality (Gini)](/glossaire#gini), [wealth concentration](/glossaire#wealth-concentration) and [social ROI](/glossaire#social-roi).
-> - [Nebula Forge: GDP, a bad indicator](/blog/pib-absurdite-indicateur-croissance-bien-etre), [imperialism and plunder](/blog/imperialisme-guerre-pillage-domination) and [degrowth and green growth](/blog/climat-ecosocialisme-transition).
-
 ## 7. What we're told / The reality
 
 ### Myth 1: "The world is objectively getting better"
@@ -142,6 +137,11 @@ If the answer is vague, it's because the person speaking to you is on the train 
 And if they have no answer at all, it's because they've never looked under the wheels.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: inequality (Gini)](/glossaire#gini), [wealth concentration](/glossaire#wealth-concentration) and [social ROI](/glossaire#social-roi).
+> - [Nebula Forge: GDP, a bad indicator](/blog/pib-absurdite-indicateur-croissance-bien-etre), [imperialism and plunder](/blog/imperialisme-guerre-pillage-domination) and [degrowth and green growth](/blog/climat-ecosocialisme-transition).
 
 **Sources**:
 - Steven Pinker, *Enlightenment Now: The Case for Reason, Science, Humanism, and Progress*, Viking, 2018.

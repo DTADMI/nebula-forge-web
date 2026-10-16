@@ -223,11 +223,6 @@ Our design rules (documented in QuestHunt's HCI guidelines) are the operational 
 >
 > - Regulation (EU) 2022/2065 (DSA), Article 25; GDPR (EU) 2016/679; FTC, *Bringing Dark Patterns to Light*, 2022; Norwegian Consumer Council, *Dark Patterns and the DSA*, 2022.
 
-> **Further reading**
->
-> - [NFW glossary: ethical AI](/glossaire#ethical-ai), [data commons](/glossaire#data-commons) and [media concentration](/glossaire#media-concentration).
-> - [Nebula Forge: pro-social, anti-extraction design](/blog/design-pro-social-anti-extraction-retention), [the snake-oil sellers](/blog/business-bien-etre-developpement-personnel-gourous) and [why we vote against our interests](/blog/pourquoi-voter-contre-ses-interets).
-
 ## Simulator Connections
 
 Our Economic Redistribution Simulator lets you model these transformations:
@@ -272,6 +267,11 @@ Public digital design schools oriented toward "public services and commons" - wh
 The Platform Cooperativism Consortium already catalogs hundreds of alternatives: Coopify (delivery), Common Platform (social network), InterCooperative Network (infrastructure). A left strategy must fund and promote these alternatives - not just criticize GAFAM.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: ethical AI](/glossaire#ethical-ai), [data commons](/glossaire#data-commons) and [media concentration](/glossaire#media-concentration).
+> - [Nebula Forge: pro-social, anti-extraction design](/blog/design-pro-social-anti-extraction-retention), [the snake-oil sellers](/blog/business-bien-etre-developpement-personnel-gourous) and [why we vote against our interests](/blog/pourquoi-voter-contre-ses-interets).
 
 ## Conclusion
 

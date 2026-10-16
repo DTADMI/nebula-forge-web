@@ -129,11 +129,6 @@ Et ce n'est pas une affaire de nombre : nous avons montré dans [notre note sur 
 >
 > - Antonio Gramsci, *Cahiers de prison* ; Stuart Hall, *The Hard Road to Renewal*, 1988.
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : budget participatif](/glossaire#participatory-budget), [littératie médiatique](/glossaire#media-literacy) et [dépolitisation](/glossaire#depoliticization).
-> - [Nebula Forge : la bataille des non-votants](/blog/bataille-non-votants-gauche-campagne-terrain), [la fabrication du consentement](/blog/fabrication-consentement-propagande-medias) et [pourquoi on vote contre ses intérêts](/blog/pourquoi-voter-contre-ses-interets).
-
 ## L'exhortation
 
 La gauche a une tentation mortelle : croire qu'elle peut se contenter d'exister. Être présente, être respectable, défendre ses acquis auprès des siens, et attendre que le bon sens revienne tout seul. Mais le bon sens ne revient pas tout seul : il est fabriqué, par ceux qui parlent le plus fort et le plus longtemps.
@@ -153,5 +148,10 @@ Notre simulateur électoral modélise l'effet d'une gauche qui **va vers les gen
 > Une gauche qui existe occupe des sièges. Une gauche qui fait campagne change des vies. Le statu quo, lui, n'attend qu'une chose : que personne ne se lève.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : budget participatif](/glossaire#participatory-budget), [littératie médiatique](/glossaire#media-literacy) et [dépolitisation](/glossaire#depoliticization).
+> - [Nebula Forge : la bataille des non-votants](/blog/bataille-non-votants-gauche-campagne-terrain), [la fabrication du consentement](/blog/fabrication-consentement-propagande-medias) et [pourquoi on vote contre ses intérêts](/blog/pourquoi-voter-contre-ses-interets).
 
 **Sources** : Katz & Mair, *Changing Models of Party Organization and Party Democracy: The Emergence of the Cartel Party* (Party Politics, 1995, « munitions » de la droite protestataire) · Mair, *Ruling the Void: The Hollowing of Western Democracy* (New Left Review 42, 2006 ; Verso, 2013, « démocratie sans demos », responsabilité contre réactivité) · McCombs & Shaw, *The Agenda-Setting Function of Mass Media* (Public Opinion Quarterly 36(2), 1972, corrélation +0,967, Chapel Hill) · Ipsos, *Profil des abstentionnistes* et *Sociologie des électorats*, européennes 2024 (enquête des 6-7 juin 2024, 8 923 personnes inscrites : 48,5 % d'abstention ; 73 % de votants chez les sympathisants Reconquête, 60 % RN, 61 % PS, 51 % LFI) · NBC News, *What Democrats can take from Zohran Mamdani's outreach* (2025, 100 000 bénévoles, 3,1 M de portes, 4,6 M d'appels, 2,7 M de textos, plus de 150 000 nouveaux inscrits ayant voté) · AP, *How Zohran Mamdani's 'joyous' ground game helped him topple Cuomo* (2025) · El País, *One hundred thousand volunteers and one million doors* (2025) · Kalla & Broockman, *The Minimal Persuasive Effects of Campaign Contact in General Elections* (American Political Science Review, 2018) · Broockman & Kalla, *Durably Reducing Transphobia* (Science, 2016) et *Reducing Exclusionary Attitudes through Interpersonal Conversation* (APSR, 2019) · Méta-analyse multi-niveaux, *How Political Efficacy Relates to Online and Offline Political Participation* (48 études, 184 effets, 51 860 répondants, 28 pays) · Commission européenne (JRC), *Political efficacy and participation* (30 pays européens) · Mavris, *Greece's Austerity Election* (New Left Review 76, 2012, PASOK de 43,9 % à 13,2 %) · BBC News, *How Greece's once-mighty Pasok party fell from grace* (2013) · Guardian et El País, *Podemos* (2014, 1 253 837 voix, 8 %, 5 sièges, parti de quatre mois).

@@ -128,11 +128,6 @@ And it is not about numbers: we showed in [our note on non-voters](/blog/bataill
 >
 > - Antonio Gramsci, *Prison Notebooks*; Stuart Hall, *The Hard Road to Renewal*, 1988.
 
-> **Further reading**
->
-> - [NFW glossary: participatory budgeting](/glossaire#participatory-budget), [media literacy](/glossaire#media-literacy) and [depoliticization](/glossaire#depoliticization).
-> - [Nebula Forge: the battle of non-voters](/blog/bataille-non-votants-gauche-campagne-terrain), [the manufacture of consent](/blog/fabrication-consentement-propagande-medias) and [why we vote against our interests](/blog/pourquoi-voter-contre-ses-interets).
-
 ## The exhortation
 
 The left has a deadly temptation: to believe it can settle for existing. To be present, to be respectable, to defend what it has to its own people, and to wait for common sense to return on its own. But common sense does not return on its own: it is manufactured, by those who speak the loudest and the longest.
@@ -152,5 +147,10 @@ Our election simulator models the effect of a left that **goes to the people** r
 > A left that exists holds seats. A left that campaigns changes lives. The status quo is waiting for one thing only: that nobody stands up.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: participatory budgeting](/glossaire#participatory-budget), [media literacy](/glossaire#media-literacy) and [depoliticization](/glossaire#depoliticization).
+> - [Nebula Forge: the battle of non-voters](/blog/bataille-non-votants-gauche-campagne-terrain), [the manufacture of consent](/blog/fabrication-consentement-propagande-medias) and [why we vote against our interests](/blog/pourquoi-voter-contre-ses-interets).
 
 **Sources**: Katz & Mair, *Changing Models of Party Organization and Party Democracy: The Emergence of the Cartel Party* (Party Politics, 1995, the far right's "ammunition") · Mair, *Ruling the Void: The Hollowing of Western Democracy* (New Left Review 42, 2006; Verso, 2013, "democracy without a demos", responsibility versus responsiveness) · McCombs & Shaw, *The Agenda-Setting Function of Mass Media* (Public Opinion Quarterly 36(2), 1972, +0.967 correlation, Chapel Hill) · Ipsos, *Profil des abstentionnistes* and *Sociologie des électorats*, 2024 European elections (6-7 June 2024 survey, 8,923 registered voters: 48.5% abstention; 73% turnout among Reconquête sympathisers, 60% RN, 61% PS, 51% LFI) · NBC News, *What Democrats can take from Zohran Mamdani's outreach* (2025, 100,000 volunteers, 3.1 M doors, 4.6 M calls, 2.7 M texts, 150,000+ newly registered voters who cast a ballot) · AP, *How Zohran Mamdani's 'joyous' ground game helped him topple Cuomo* (2025) · El País, *One hundred thousand volunteers and one million doors* (2025) · Kalla & Broockman, *The Minimal Persuasive Effects of Campaign Contact in General Elections* (American Political Science Review, 2018) · Broockman & Kalla, *Durably Reducing Transphobia* (Science, 2016) and *Reducing Exclusionary Attitudes through Interpersonal Conversation* (APSR, 2019) · Multilevel meta-analysis, *How Political Efficacy Relates to Online and Offline Political Participation* (48 studies, 184 effects, 51,860 respondents, 28 countries) · European Commission (JRC), *Political efficacy and participation* (30 European countries) · Mavris, *Greece's Austerity Election* (New Left Review 76, 2012, PASOK from 43.9% to 13.2%) · BBC News, *How Greece's once-mighty Pasok party fell from grace* (2013) · Guardian and El País, *Podemos* (2014, 1,253,837 votes, 8%, 5 seats, a four-month-old party).

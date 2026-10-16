@@ -44,11 +44,6 @@ The ultra-capitalist scenario (15% flat tax, no wealth tax, 15% corporate rate, 
 >
 > - Robert Lucas, "Lucas critique" (1976); literature on microsimulation and model uncertainty.
 
-> **Further reading**
->
-> - [NFW glossary: wealth tax](/glossaire#wealth-tax), [universal basic services](/glossaire#universal-basic-services) and [inequality (Gini)](/glossaire#gini).
-> - [Nebula Forge: the redistribution simulator](/blog/simulateur-v4-redistribution-quebec-canada), [decommodifying imposed services](/blog/de-marchandiser-services-imposes-etat) and [costing Montreal's program](/blog/chiffrage-programme-financement-montreal).
-
 ## Model limits
 
 This is a **static model**. It does not account for:
@@ -67,5 +62,10 @@ These limits are real. But they cut both ways: the "pro-growth" models that pred
 Adjust the parameters, compare scenarios, and form your own view. The data is there.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: wealth tax](/glossaire#wealth-tax), [universal basic services](/glossaire#universal-basic-services) and [inequality (Gini)](/glossaire#gini).
+> - [Nebula Forge: the redistribution simulator](/blog/simulateur-v4-redistribution-quebec-canada), [decommodifying imposed services](/blog/de-marchandiser-services-imposes-etat) and [costing Montreal's program](/blog/chiffrage-programme-financement-montreal).
 
 **Sources**: Statistics Canada (National Balance Sheet Accounts, Q1 2026) · PBO/DPB (Top distribution estimate, 2025) · Revenu Quebec (2026 brackets) · Quebec Budget 2025-2026 · *The Extraction: Capitalism Simulator* (postcapitalistrobots.com) · Thomas Blanchet (Long Run Wealth Tax Simulator) · Gabriel Zucman & Emmanuel Saez (Tax Simulator, Berkeley)

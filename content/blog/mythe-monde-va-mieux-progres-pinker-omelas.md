@@ -109,11 +109,6 @@ Cette abondance est matériellement possible. Les richesses existent - elles son
 
 > **Simulateur** : mesurez ces choix avec le [simulateur](/simulateur-federal).
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : inégalités (Gini)](/glossaire#gini), [concentration de la richesse](/glossaire#wealth-concentration) et [le PIB](/glossaire#social-roi).
-> - [Nebula Forge : le PIB, mauvais indicateur](/blog/pib-absurdite-indicateur-croissance-bien-etre), [l'impérialisme et le pillage](/blog/imperialisme-guerre-pillage-domination) et [la décroissance et la croissance verte](/blog/climat-ecosocialisme-transition).
-
 ## 7. Ce qu'on nous dit / La réalité
 
 ### Mythe 1 : « Le monde va objectivement mieux »
@@ -143,6 +138,11 @@ Si la réponse est vague, c'est que la personne qui vous parle est dans le train
 Et si elle n'a pas de réponse du tout, c'est qu'elle n'a jamais regardé sous les roues.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : inégalités (Gini)](/glossaire#gini), [concentration de la richesse](/glossaire#wealth-concentration) et [le PIB](/glossaire#social-roi).
+> - [Nebula Forge : le PIB, mauvais indicateur](/blog/pib-absurdite-indicateur-croissance-bien-etre), [l'impérialisme et le pillage](/blog/imperialisme-guerre-pillage-domination) et [la décroissance et la croissance verte](/blog/climat-ecosocialisme-transition).
 
 **Sources** :
 - Steven Pinker, *Enlightenment Now: The Case for Reason, Science, Humanism, and Progress*, Viking, 2018.

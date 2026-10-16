@@ -121,6 +121,8 @@ La brutalisation repose sur un mensonge par omission : ces outils n'ont jamais �
 
 L'évidence fiscale va dans le même sens. Les impôts sur la fortune existent aujourd'hui (Norvège, Espagne, Suisse; la France jusqu'en 2018) et sont administrables; l'expérience montre que le danger principal n'est pas la fuite massive, mais l'érosion politique et la multiplication des exonérations. Thomas Piketty a documenté le retour de l'héritage comme première source de richesse, et Gabriel Zucman avec Emmanuel Saez la chute de la progressivité depuis les années 1980. Ce que notre simulateur met en chiffres a donc une histoire empirique, pas seulement une intention.
 
+> **Vérification à compléter :** plusieurs exemples comparatifs de ce tableau (collegia romains et ravitaillement public, greniers de régulation de la Chine impériale, mit'a inca, waqf, fonds pétrolier norvégien, dividende permanent de l'Alaska, rachats communautaires écossais, conseils communaux vénézuéliens) reposent sur des sources savantes identifiées mais dont la page primaire n'a pas encore été ouverte par un agent. Ils sont suivis dans `docs/technical/blog-verification-backlog.md` (NF-BLOG-007).
+
 ## Explorez dans le simulateur
 
 Le simulateur de redistribution permet de combiner l'impôt sur la fortune, la CSGU, la fiscalité successorale et la nationalisation des services, et de voir l'effet sur le coefficient de Gini, la pauvreté, la fuite des capitaux et l'équilibre budgétaire.

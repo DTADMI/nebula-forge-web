@@ -99,11 +99,6 @@ Autrement dit : **la minorité bruyante devient la matière première de nos out
 
 > **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : littératie médiatique](/glossaire#media-literacy), [désinformation](/glossaire#misinformation) et [IA éthique](/glossaire#ethical-ai).
-> - [Nebula Forge : la pensée essentialisante](/blog/pensee-essentialisante-xenophobie-ia), [la fabrication du consentement](/blog/fabrication-consentement-propagande-medias) et [l'économie de l'attention](/blog/semiologie-hud-attention-economie).
-
 ## Que faire, concrètement
 
 1. **Lire la méthode, pas le volume.** Demander : quelle source, quelle donnée, quel intérêt ? Un fil viral n'est pas une preuve.
@@ -123,5 +118,10 @@ Les notions (spirale du silence, loi de puissance, bots sociaux) sont définies 
 > Ce qui est récompensé en ligne n'est pas ce qui aide à comprendre. Changer internet, c'est changer ce qu'il récompense.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : littératie médiatique](/glossaire#media-literacy), [désinformation](/glossaire#misinformation) et [IA éthique](/glossaire#ethical-ai).
+> - [Nebula Forge : la pensée essentialisante](/blog/pensee-essentialisante-xenophobie-ia), [la fabrication du consentement](/blog/fabrication-consentement-propagande-medias) et [l'économie de l'attention](/blog/semiologie-hud-attention-economie).
 
 **Sources** : Noelle-Neumann, *The Spiral of Silence*, 1974 · Nielsen, *Participation Inequality: The 90-9-1 Rule*, 2006 · Ferrara, Varol, Davis, Menczer et Flammini, *The Rise of Social Bots*, 2016 · Tufekci, *YouTube, the Great Radicalizer*, 2018 · Millie et al., *Engagement-Based Ranking*, 2021 · Bender, Gebru et al., *On the Dangers of Stochastic Parrots*, 2021 · Ouyang et al., *Training Language Models to Follow Instructions*, 2022 · Pew Research Center, enquêtes sur la représentativité des utilisateurs de médias sociaux.

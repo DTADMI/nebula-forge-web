@@ -79,11 +79,6 @@ Verified example: the **Reglement pour une metropole mixte** ("20-20-20"), adopt
 >
 > - Chief Electoral Officer of Quebec; reports on municipal political financing.
 
-> **Further reading**
->
-> - [NFW glossary: social housing](/glossaire#social-housing), [participatory budgeting](/glossaire#participatory-budget) and [democratic planning](/glossaire#democratic-planning).
-> - [Nebula Forge: the program for Montreal](/blog/programme-montreal-politique-socialisme-municipal), [Montreal 2021, the programs](/blog/elections-municipales-montreal-2021-programmes) and [direct and deliberative democracy](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).
-
 ## 3. Our simulator: replay November 2, 2025
 
 We built a simulator where you enter your situation (income, owner or renter, cars, neighbourhood) and each 2025 municipal platform shows its estimated impact.
@@ -97,5 +92,10 @@ As always at the municipal level, most impacts are **qualitative**: the cleanlin
 > City hall does not decide your salary. It decides whether the street you walk is clean, whether the bus arrives on time, and whether your rent stays payable.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: social housing](/glossaire#social-housing), [participatory budgeting](/glossaire#participatory-budget) and [democratic planning](/glossaire#democratic-planning).
+> - [Nebula Forge: the program for Montreal](/blog/programme-montreal-politique-socialisme-municipal), [Montreal 2021, the programs](/blog/elections-municipales-montreal-2021-programmes) and [direct and deliberative democracy](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).
 
 **Sources**: La Presse (Soraya Martinez Ferrada elected, Nov. 2, 2025) · Ensemble Montreal (2025 platform) · Projet Montreal (housing-centred platform) · La Presse (Projet Montreal's 2-3% tax cap) · Transition Montreal (housing plan) · Action Montreal (Gilbert Thibodeau) · CityNews (Futur Montreal platform).

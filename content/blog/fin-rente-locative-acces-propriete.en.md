@@ -74,11 +74,6 @@ The numbers say it. In Montreal, **land and rent values exploded** while wages s
 
 > **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
 
-> **Further reading**
->
-> - [NFW glossary: social housing](/glossaire#social-housing), [rent control](/glossaire#rent-control) and [land reform](/glossaire#land-reform).
-> - [Nebula Forge: the public bank and social housing](/blog/banque-publique-logement-social-financement), [the myths of affordable housing](/blog/mythes-logement-abordable-montreal) and [Montreal, the municipal program](/blog/programme-montreal-politique-socialisme-municipal).
-
 ## The strategy, with figures
 
 Take Quebec as an order of magnitude. A **vacant homes tax** (~25,000 units in Montreal) and a **progressive multi-home tax** (~500,000 secondary homes) can raise **several billion a year**, to reinvest in public housing. A **public renovation service** funded with a few billion creates **tens of thousands of jobs**. A **land bank** and a **public construction sector** accelerate social construction. The whole is **self-funded** by the rent we dry up - exactly the virtuous circuit of [our note on the housing bank](/blog/banque-publique-logement-social-financement).
@@ -96,5 +91,10 @@ The "housing" module of our simulator models each of these levers: vacancy tax, 
 > Housing is a right. Rent is a theft.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: social housing](/glossaire#social-housing), [rent control](/glossaire#rent-control) and [land reform](/glossaire#land-reform).
+> - [Nebula Forge: the public bank and social housing](/blog/banque-publique-logement-social-financement), [the myths of affordable housing](/blog/mythes-logement-abordable-montreal) and [Montreal, the municipal program](/blog/programme-montreal-politique-socialisme-municipal).
 
 **Sources**: City of Vancouver, *Empty Homes Tax* (3% of taxable value, 58% drop in vacant homes 2017-2023) · Government of British Columbia, *Speculation and Vacancy Tax* (99% of residents exempt) · *Housing Policies in Singapore* (ADB Institute, ~90% homeownership, HDB) · *Growth with Equity: Land Value Capture in Singapore* (Phang, 90% public land) · *Social housing in Vienna* (socialhousing.wien) and IBA Wien (~60% subsidized, ~40% social) · *How Vienna implements 5 pillars of housing* (ACASH, rent-to-purchase) · HSB (Swedish cooperatives) · Mondragon (cooperative construction) · Karl Marx, *Capital* (rent) · Henry George, *Progress and Poverty* (1879).

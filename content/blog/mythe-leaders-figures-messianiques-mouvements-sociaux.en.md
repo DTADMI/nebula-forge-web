@@ -80,11 +80,6 @@ This idea is false on three levels.
 
 > **Simulator**: measure these choices with the [simulator](/simulateur-federal).
 
-> **Further reading**
->
-> - [NFW glossary: democratic planning](/glossaire#democratic-planning), [depoliticization](/glossaire#depoliticization) and [participatory budgeting](/glossaire#participatory-budget).
-> - [Nebula Forge: campaigning](/blog/faire-campagne-pas-exister-gauche-convaincre-agenda), [the battle of non-voters](/blog/bataille-non-votants-gauche-campagne-terrain) and [why we vote against our interests](/blog/pourquoi-voter-contre-ses-interets).
-
 ## 5. The way out: politicize everyone, not celebrate a few
 
 The conclusion is not that movements should have no visible figures. Visibility is a tactical resource: a spokesperson can attract media attention, embody a message, serve as a rallying point. The problem is not visibility -- it is the concentration of power.
@@ -118,6 +113,11 @@ The leader myth will not fall on its own. It is too useful to those who want to 
 > - Michael Adas, *Prophets of Rebellion: Millenarian Protest Movements against the European Colonial Order*, 1979.
 > - Peter Worsley, *The Trumpet Shall Sound: A Study of "Cargo" Cults in Melanesia*, 1957.
 > - Michael Taussig, *The Devil and Commodity Fetishism in South America*, 1980.
+
+> **Further reading**
+>
+> - [NFW glossary: democratic planning](/glossaire#democratic-planning), [depoliticization](/glossaire#depoliticization) and [participatory budgeting](/glossaire#participatory-budget).
+> - [Nebula Forge: campaigning](/blog/faire-campagne-pas-exister-gauche-convaincre-agenda), [the battle of non-voters](/blog/bataille-non-votants-gauche-campagne-terrain) and [why we vote against our interests](/blog/pourquoi-voter-contre-ses-interets).
 
 **Sources**:
 - Thomas Carlyle, *On Heroes, Hero-Worship, and the Heroic in History*, 1840.

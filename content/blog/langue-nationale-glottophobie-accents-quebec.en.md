@@ -51,11 +51,6 @@ The "national language" was not born by itself. It was **manufactured**, by stat
 
 > **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
 
-> **Further reading**
->
-> - [Ascent Legacy wiki: the tonal system of Medumba](https://www.ascentlegacy.ca/wiki/medumba-tone-system-linguistic-exploration) - a Bamileke language of Cameroon, described with scholarly sources.
-> - [NFW glossary: linguistic imperialism](/glossaire#linguistic-imperialism) and [linguistic rights](/glossaire#linguistic-rights).
-
 ## The myths and the propaganda
 
 Three myths dominate the language debate.
@@ -146,6 +141,8 @@ The lesson is simple: **a language is not a fortress to defend against intruders
 >
 > - [NFW glossary: indigenous language revitalization](/glossaire#indigenous-language-revitalization).
 > - [Nebula Forge: how dark patterns destroy democracy](/blog/dark-patterns-democratie-directive-premiere) - language as a field of manipulation.
+> - [Ascent Legacy wiki: the tonal system of Medumba](https://www.ascentlegacy.ca/wiki/medumba-tone-system-linguistic-exploration) - a Bamileke language of Cameroon, described with scholarly sources.
+> - [NFW glossary: linguistic imperialism](/glossaire#linguistic-imperialism) and [linguistic rights](/glossaire#linguistic-rights).
 
 ## Explore in the simulator
 

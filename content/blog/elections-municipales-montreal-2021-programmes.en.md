@@ -84,11 +84,6 @@ Verified example: the **Reglement pour une metropole mixte** ("20-20-20"), adopt
 >
 > - Porto Alegre, *Orçamento Participativo* (1989+); World Bank, *Participatory Budgeting*.
 
-> **Further reading**
->
-> - [NFW glossary: social housing](/glossaire#social-housing), [participatory budgeting](/glossaire#participatory-budget) and [public transit](/glossaire#public-transit).
-> - [Nebula Forge: the program for Montreal](/blog/programme-montreal-politique-socialisme-municipal), [costing the program](/blog/chiffrage-programme-financement-montreal) and [Montreal 2025, the vote](/blog/elections-municipales-montreal-2025-scrutin).
-
 ## 3. Our simulator: replay 2021
 
 We built a simulator where you enter your situation (income, owner or renter, cars, neighbourhood) and each 2021 municipal platform shows its estimated impact.
@@ -104,5 +99,10 @@ And a political reminder: where the municipal left has governed, its gains - the
 > City hall does not decide your salary. It decides the city you cross to go earn it.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: social housing](/glossaire#social-housing), [participatory budgeting](/glossaire#participatory-budget) and [public transit](/glossaire#public-transit).
+> - [Nebula Forge: the program for Montreal](/blog/programme-montreal-politique-socialisme-municipal), [costing the program](/blog/chiffrage-programme-financement-montreal) and [Montreal 2025, the vote](/blog/elections-municipales-montreal-2025-scrutin).
 
 **Sources**: Projet Montreal (2021 electoral platform) · La Presse (Plante's 250 commitments) · La Presse (Coderre, 50,000 homes) · Journal Metro (Coderre's platform) · Mouvement Montreal (bilingualism announcement) · CBC (Holness's commitments).

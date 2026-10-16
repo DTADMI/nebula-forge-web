@@ -122,11 +122,6 @@ Niantic (Pokemon GO) a démontré que les joueurs participent à des actions civ
 >
 > - B. J. Fogg, *Persuasive Technology*, 2003 ; Nir Eyal, *Hooked*, 2014 ; Natasha Dow Schüll, *Addiction by Design*, 2012 ; Adam Alter, *Irresistible*, 2017.
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : IA éthique](/glossaire#ethical-ai), [communs de données](/glossaire#data-commons) et [littératie médiatique](/glossaire#media-literacy).
-> - [Nebula Forge : les dark patterns et la Directive Première](/blog/dark-patterns-democratie-directive-premiere), [la minorité bruyante en ligne](/blog/minorite-bruyante-en-ligne-ia) et [le business du bien-être](/blog/business-bien-etre-developpement-personnel-gourous).
-
 ## Connexions au simulateur
 
 Le module CSGU (salaire à vie) est la clé : si chaque citoyen a un salaire à vie, les jeux et applis n'ont plus besoin d'être monétisables. Des studios de jeu publics financés comme des théâtres. Des designers et artistes employés par l'État pour créer des expériences joyeuses - pas des machines à rétention. L'IRP taxe le capital extractif pour financer la création numérique non-extractive.
@@ -142,6 +137,11 @@ Le module CSGU (salaire à vie) est la clé : si chaque citoyen a un salaire à 
 5. Soutenir les plateformes coopératives (Platform Cooperativism Consortium) comme alternatives aux GAFAM.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : IA éthique](/glossaire#ethical-ai), [communs de données](/glossaire#data-commons) et [littératie médiatique](/glossaire#media-literacy).
+> - [Nebula Forge : les dark patterns et la Directive Première](/blog/dark-patterns-democratie-directive-premiere), [la minorité bruyante en ligne](/blog/minorite-bruyante-en-ligne-ia) et [le business du bien-être](/blog/business-bien-etre-developpement-personnel-gourous).
 
 ## Conclusion
 

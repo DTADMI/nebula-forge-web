@@ -100,11 +100,6 @@ Exemple vérifié : le **Règlement pour une métropole mixte** (« 20-20-20 »)
 >
 > - Directeur général des élections du Québec ; rapports sur le financement politique municipal.
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : logement social](/glossaire#social-housing), [budget participatif](/glossaire#participatory-budget) et [planification démocratique](/glossaire#democratic-planning).
-> - [Nebula Forge : le programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal), [Montréal 2021, les programmes](/blog/elections-municipales-montreal-2021-programmes) et [la démocratie directe et délibérative](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).
-
 ## 3. Notre simulateur : rejouez le 2 novembre 2025
 
 Nous avons construit un simulateur où vous entrez votre situation (revenu, propriétaire ou locataire, voitures, quartier) et où chaque programme municipal de 2025 affiche son impact estimé.
@@ -118,5 +113,10 @@ Comme toujours au municipal, la plupart des impacts sont **qualitatifs** : la pr
 > La mairie ne décide pas de votre salaire. Elle décide si la rue où vous marchez est propre, si le bus arrive à l'heure, et si votre loyer reste payable.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : logement social](/glossaire#social-housing), [budget participatif](/glossaire#participatory-budget) et [planification démocratique](/glossaire#democratic-planning).
+> - [Nebula Forge : le programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal), [Montréal 2021, les programmes](/blog/elections-municipales-montreal-2021-programmes) et [la démocratie directe et délibérative](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).
 
 **Sources** : La Presse (Soraya Martinez Ferrada élue, 2 nov. 2025) · Ensemble Montréal (plateforme 2025) · Projet Montréal (plateforme centrée sur le logement) · La Presse (taxes 2-3 % de Projet Montréal) · Transition Montréal (plan logement) · Action Montréal (Gilbert Thibodeau) · CityNews (plateforme de Futur Montréal).

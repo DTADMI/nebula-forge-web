@@ -94,11 +94,6 @@ C'est exactement pourquoi ce mythe est martelé partout : dans les manuels d'éc
 
 > **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : les communs](/glossaire#commons), [démocratie au travail](/glossaire#workplace-democracy) et [coopérative de travail](/glossaire#worker-cooperative).
-> - [Nebula Forge : l'entraide et la défaillance systémique](/blog/entraide-defaillance-systemique-benevoles-etat), [avant le capitalisme](/blog/avant-capitalisme-archeologie-du-possible-economie-morale) et [l'économie du jeu à somme nulle](/blog/economie-jeu-somme-nulle-capitalisme).
-
 ## La stratégie : bâtir des institutions qui font coopérer
 
 Puisque l'humain est **plastique**, la question n'est pas « quelle est notre nature ? » mais « **quelles institutions voulons-nous ?** ».
@@ -124,5 +119,10 @@ Le module CSGU (salaire à vie), la nationalisation et le budget participatif, d
 > On ne « change » pas la nature humaine. On choisit les institutions qui la révèlent.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : les communs](/glossaire#commons), [démocratie au travail](/glossaire#workplace-democracy) et [coopérative de travail](/glossaire#worker-cooperative).
+> - [Nebula Forge : l'entraide et la défaillance systémique](/blog/entraide-defaillance-systemique-benevoles-etat), [avant le capitalisme](/blog/avant-capitalisme-archeologie-du-possible-economie-morale) et [l'économie du jeu à somme nulle](/blog/economie-jeu-somme-nulle-capitalisme).
 
 **Sources** : Bregman, *Humankind: A Hopeful History* (2020) et *Utopia for Realists* (2017) · Bregman, *The real Lord of the Flies* (The Guardian, 2020) · Graeber & Wengrow, *Au commencement était...* (The Dawn of Everything, 2021) · Kropotkine, *L'Entraide, un facteur de l'évolution* (1902) · De Waal, *Primates et philosophes* (Tanner Lectures, 2005) · Solnit, *A Paradise Built in Hell* (2009, altruisme de catastrophe) · Ostrom, *Governing the Commons* (1990) · Hardin, *The Tragedy of the Commons* (1968) · Dawkins, *Le Gène égoïste* (1976) · Hobbes, *Léviathan* (1651) · Rousseau, *Discours sur l'origine de l'inégalité* (1755).

@@ -48,11 +48,6 @@ Fisher named this ill: "**capitalist realism**" - the conviction that there is n
 
 > **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
 
-> **Further reading**
->
-> - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [universal basic services](/glossaire#universal-basic-services) and [depoliticization](/glossaire#depoliticization).
-> - [Nebula Forge: alienation and meaning](/blog/alienation-travail-sens-marx), [the wellness business](/blog/business-bien-etre-developpement-personnel-gourous) and [the working class and the precariat](/blog/classe-ouvriere-precariat-analyse).
-
 ## The strategy: heal society
 
 **1. Attack the causes.** The lifetime wage (CSGU), guaranteed housing, reduced working time: the material conditions that lower distress.
@@ -76,5 +71,10 @@ The CSGU (lifetime wage) module, reduced working time, and public care, in our s
 > Distress is not a weakness. It is a collective alarm.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [universal basic services](/glossaire#universal-basic-services) and [depoliticization](/glossaire#depoliticization).
+> - [Nebula Forge: alienation and meaning](/blog/alienation-travail-sens-marx), [the wellness business](/blog/business-bien-etre-developpement-personnel-gourous) and [the working class and the precariat](/blog/classe-ouvriere-precariat-analyse).
 
 **Sources**: Fisher, *Capitalist Realism* (2009) and *Ghosts of My Life* (political depression) · WHO, *Depression, leading cause of illness* (projections) · Hari, *Lost Connections* (2018, social causes) · Ehrenberg, *The Weariness of the Self* (1998) · Canguilhem, *The Normal and the Pathological* (1943) · Dejours, *Suffering in France* (1998).

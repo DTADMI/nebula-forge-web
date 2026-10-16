@@ -80,11 +80,6 @@ Today the same desire goes by the name of **charter cities** or special zones: t
 
 > **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
 
-> **Further reading**
->
-> - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [workplace democracy](/glossaire#workplace-democracy) and [worker cooperative](/glossaire#worker-cooperative).
-> - [Nebula Forge: school vouchers and the commons](/blog/cheque-education-marchandisation-communs-ecole), [the restaurant hell](/blog/enfer-restauration-exploitation-capitalisme-travailleurs) and [alienation and meaning](/blog/alienation-travail-sens-marx).
-
 ## What to do
 
 1. **A real meal at work is not a coupon.** It must be a **right** or a **wage** - not a currency issued by a company.
@@ -104,5 +99,10 @@ Our simulator's "workplace democracy" module models cooperative ownership and ri
 > We do not call it "freedom" to be commanded at work, housed by your boss and paid in tokens. We call it a manor house - and we have already tried it.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [workplace democracy](/glossaire#workplace-democracy) and [worker cooperative](/glossaire#worker-cooperative).
+> - [Nebula Forge: school vouchers and the commons](/blog/cheque-education-marchandisation-communs-ecole), [the restaurant hell](/blog/enfer-restauration-exploitation-capitalisme-travailleurs) and [alienation and meaning](/blog/alienation-travail-sens-marx).
 
 **Sources**: Elizabeth Anderson, *Private Government: How Employers Rule Our Lives (and Why We Don't Talk About It)*, Princeton University Press, 2017 (one in four US workers: "dictatorship") · Karl Polanyi, *The Great Transformation*, 1944 · Yanis Varoufakis, *Technofeudalism*, 2023 · Wikipedia, *Company town* (Pullman, 6,000 employees, 1894 strike, 1898 divestiture; Port Sunlight 1888; Bournville 1895; Arvida 1927; Humberstone and Sewell; Cananea 1906) · Wikipedia, *Fordlândia* (founded 1928, abandoned 1934) · Brazilian Law 6.321 of 14 April 1976 (Programa de Alimentação do Trabalhador) · Reuters, *Brazil caps fees, shortens payment terms in billion-dollar meal voucher market*, 11 November 2025 (about 170bn reais / $31.46bn a year) · Wikipedia, *Titre-restaurant* and Commission nationale des titres-restaurant (France, 1962-1967) · Autorité de la concurrence, decision **19-D-24** of 18 December 2019 (~€415M) · Edenred (40th anniversary of the PAT) · Paul Romer, *charter cities*, 2009 · Honduras, 2013 constitutional amendment (ZEDEs) · Próspera ZEDE (Roatán, ~2,000 residents in 2024) · O. Henry, *The Admiral* (1904, "banana republic") · Greg Grandin, *Fordlandia*, Metropolitan Books, 2009 (ISBN 978-0-8050-8236-4) · D. L. Turner, *Arizona's Twenty-Four Hour War*, Journal of Arizona History, 2007 · Mark Hooker, *Freedom of Education*, 2009 · UNESCO, ref. 1178bis (Humberstone and Santa Laura, 2005).

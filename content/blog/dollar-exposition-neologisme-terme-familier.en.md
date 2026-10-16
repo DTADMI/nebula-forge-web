@@ -74,11 +74,6 @@ That is the dollar of exposition, spent in the right place.
 >
 > - John Sweller, *Cognitive Load During Problem Solving*, Cognitive Science, 1988; Sweller, Ayres and Kalyuga, *Cognitive Load Theory*, 2011; Nelson Cowan, *The magical number 4*, 2001.
 
-> **Further reading**
->
-> - [NFW glossary: media literacy](/glossaire#media-literacy), [commons](/glossaire#commons) and [ethical AI](/glossaire#ethical-ai).
-> - [Nebula Forge: distillation and AI](/blog/distillation-ia-hypocrisie-capitaliste-imperialiste), [pro-social design](/blog/design-pro-social-anti-extraction-retention) and [rehabilitating not-knowing](/blog/rehabiliter-ne-pas-savoir).
-
 ## The bottom line
 
 > The exposition budget does not forbid inventing. It forbids inventing just anywhere.
@@ -86,5 +81,10 @@ That is the dollar of exposition, spent in the right place.
 Spend it on the idea that makes your work unique - and borrow the rest. That is exactly how new standards are created, without burning the people who would discover them.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: media literacy](/glossaire#media-literacy), [commons](/glossaire#commons) and [ethical AI](/glossaire#ethical-ai).
+> - [Nebula Forge: distillation and AI](/blog/distillation-ia-hypocrisie-capitaliste-imperialiste), [pro-social design](/blog/design-pro-social-anti-extraction-retention) and [rehabilitating not-knowing](/blog/rehabiliter-ne-pas-savoir).
 
 **Sources**: Darko Suvin, *Metamorphoses of Science Fiction* (1979) · Jakob Nielsen, "Recognition rather than Recall" heuristic (NN/g) · Nelson Cowan, research on working memory limits · Mata Haggis-Burridge, "The suspension of disbelief versus the budget of believability" · Mythcreants, "How to Teach World Terms Without Confusing Readers" · *Portal* (Valve), the calf-spring example

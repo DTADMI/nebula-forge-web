@@ -80,11 +80,6 @@ The logic is the same everywhere: one **commodifies nature** to finance... its d
 
 > **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
 
-> **Further reading**
->
-> - [NFW glossary: commons](/glossaire#commons), [food sovereignty](/glossaire#food-sovereignty) and [democratic planning](/glossaire#democratic-planning).
-> - [Nebula Forge: ecosocialism](/blog/climat-ecosocialisme-transition), [green colonialism](/blog/colonialisme-vert-mythe-eden-africain) and [water as a commons](/blog/eco-regions-bassins-versants-divisions-territoriales).
-
 ## What real solutions demand
 
 Real solutions have one thing in common: they **attack the cause**, not the symptom.
@@ -116,5 +111,10 @@ Our simulator models the nationalization of natural resources, ecological planni
 > You don't offset the destruction of a world. You prevent it.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: commons](/glossaire#commons), [food sovereignty](/glossaire#food-sovereignty) and [democratic planning](/glossaire#democratic-planning).
+> - [Nebula Forge: ecosocialism](/blog/climat-ecosocialisme-transition), [green colonialism](/blog/colonialisme-vert-mythe-eden-africain) and [water as a commons](/blog/eco-regions-bassins-versants-divisions-territoriales).
 
 **Sources**: *Carbon credits are failing to help with climate change - here's why* (Nature, 2025) · *Are Carbon Offsets Fixable?* (Annual Review of Environment and Resources, 5-10x overstatement) · *Sainte-Soline: the mega-basin keeps poisoning local life* (Le Monde, 2026) · *Mega-basins: water "grabbing" or transition "accelerator"?* (L'Info Durable) · France Inter, *Five questions on mega-basins* (2022) · *Biodiversity credits: an outdated and misguided solution* (Debates Indígenas, 2026) · *Selling Nature: The EU's Role in Creating Markets for Biodiversity* (Rosa-Luxemburg-Stiftung, 2026) · *Commodifying nature's complexity* (IDOS, 2026) · Polanyi, *The Great Transformation* (1944, "fictitious commodities") · *Climate rent: a Marxist critique of the EU ETS* (2024) · Newell & Paterson, *Climate Capitalism* (2010).

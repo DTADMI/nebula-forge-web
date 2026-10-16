@@ -425,11 +425,6 @@ Amend the Canada Health Act to clarify prohibition on dual billing with automati
 >
 > - Marcia Angell, *The Truth About the Drug Companies*, 2004; John Abramson, *Sickening*, 2022; OpenSecrets (pharmaceutical lobbying); WHO, patents and access to medicines.
 
-> **Further reading**
->
-> - [NFW glossary: public ownership](/glossaire#public-ownership), [universal basic services](/glossaire#universal-basic-services) and [depoliticization](/glossaire#depoliticization).
-> - [Nebula Forge: charity and depoliticization](/blog/charite-depolitisation-democratie-services-publics) and [GDP as a bad indicator](/blog/pib-absurdite-indicateur-croissance-bien-etre).
-
 ## Link With Our Simulators
 
 The health crisis isn't an isolated accident. It's connected to every redistribution mechanism our [Quebec/Canada Economic Simulator](/simulator) models:
@@ -448,6 +443,11 @@ The health crisis isn't an isolated accident. It's connected to every redistribu
 **Coming soon:** a dedicated **Health Simulator** module modeling the impact of free medical school, universal pharmacare, prevention redeployment, and home care nationalization - with sliders for waitlist reduction, avoidable deaths, and per capita cost.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: public ownership](/glossaire#public-ownership), [universal basic services](/glossaire#universal-basic-services) and [depoliticization](/glossaire#depoliticization).
+> - [Nebula Forge: charity and depoliticization](/blog/charite-depolitisation-democratie-services-publics) and [GDP as a bad indicator](/blog/pib-absurdite-indicateur-croissance-bien-etre).
 
 ## Conclusion
 

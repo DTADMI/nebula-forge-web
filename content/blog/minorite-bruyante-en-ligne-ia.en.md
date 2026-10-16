@@ -78,11 +78,6 @@ In other words: **the loud minority becomes the raw material of our reasoning to
 
 > **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
 
-> **Further reading**
->
-> - [NFW glossary: media literacy](/glossaire#media-literacy), [misinformation](/glossaire#misinformation) and [ethical AI](/glossaire#ethical-ai).
-> - [Nebula Forge: essentialist thinking](/blog/pensee-essentialisante-xenophobie-ia), [the manufacture of consent](/blog/fabrication-consentement-propagande-medias) and [the attention economy](/blog/semiologie-hud-attention-economie).
-
 ## What to do, concretely
 
 1. **Read the method, not the volume.** Ask: what source, what data, what interest? A viral thread is not proof.
@@ -102,5 +97,10 @@ Key notions (spiral of silence, power law, social bots) are defined in our [glos
 > What is rewarded online is not what helps understanding. Changing the internet means changing what it rewards.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: media literacy](/glossaire#media-literacy), [misinformation](/glossaire#misinformation) and [ethical AI](/glossaire#ethical-ai).
+> - [Nebula Forge: essentialist thinking](/blog/pensee-essentialisante-xenophobie-ia), [the manufacture of consent](/blog/fabrication-consentement-propagande-medias) and [the attention economy](/blog/semiologie-hud-attention-economie).
 
 **Sources**: Noelle-Neumann, *The Spiral of Silence*, 1974 · Nielsen, *Participation Inequality: The 90-9-1 Rule*, 2006 · Ferrara, Varol, Davis, Menczer and Flammini, *The Rise of Social Bots*, 2016 · Tufekci, *YouTube, the Great Radicalizer*, 2018 · Millie et al., *Engagement-Based Ranking*, 2021 · Bender, Gebru et al., *On the Dangers of Stochastic Parrots*, 2021 · Ouyang et al., *Training Language Models to Follow Instructions*, 2022 · Pew Research Center, surveys on social media user representativeness.

@@ -68,11 +68,6 @@ La **gentrification** en est la forme la plus visible : le capital rachète un q
 
 > **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : logement social](/glossaire#social-housing), [contrôle des loyers](/glossaire#rent-control) et [étalement urbain](/glossaire#urban-sprawl).
-> - [Nebula Forge : la rente locative](/blog/fin-rente-locative-acces-propriete), [la nationalisation du sol](/blog/nationalisation-sol-terre-publique) et [le zonage et la ville marchable](/blog/zonage-pietonnisation-ville-marchable).
-
 ## La stratégie : le droit à la ville
 
 **1. La ville pour les habitant·e·s, pas pour le profit.** Contre la spéculation immobilière : plafonner les loyers, taxer les logements vacants, exproprier les spéculateurs (voir [notre note sur le logement](/blog/mythes-logement-abordable-montreal)).
@@ -96,5 +91,10 @@ Le module « urbanisme » et « nationalisation » de notre simulateur modélise
 > La ville n'est pas un décor. C'est une conquête.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : logement social](/glossaire#social-housing), [contrôle des loyers](/glossaire#rent-control) et [étalement urbain](/glossaire#urban-sprawl).
+> - [Nebula Forge : la rente locative](/blog/fin-rente-locative-acces-propriete), [la nationalisation du sol](/blog/nationalisation-sol-terre-publique) et [le zonage et la ville marchable](/blog/zonage-pietonnisation-ville-marchable).
 
 **Sources** : Lefebvre, *Le droit à la ville* (1968) et *La production de l'espace* (1974) · Harvey, *Géographie de la domination* et *Le capitalisme contre le droit à la ville* (2008) · *La gentrification* (Smith, *The New Urban Frontier*, 1996) · Moreno, *La ville du quart d'heure* (2020) · *Le temps de transport* (études sur la mobilité) · Oldenburg, *The Great Good Place* (1989).

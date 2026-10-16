@@ -184,11 +184,6 @@ Move the sliders: at $45,000 renting, the NDP helps you on dental and mental hea
 >
 > - Elections Canada, *Voter turnout by age and gender*, 2025.
 
-> **Further reading**
->
-> - [NFW glossary: participatory budgeting](/glossaire#participatory-budget), [universal basic services](/glossaire#universal-basic-services) and [food sovereignty](/glossaire#food-sovereignty).
-> - [Nebula Forge: the battle of non-voters](/blog/bataille-non-votants-gauche-campagne-terrain), [why we vote against our interests](/blog/pourquoi-voter-contre-ses-interets) and [the PQ in power](/blog/pq-au-pouvoir-consequences-probables-quebec).
-
 ## 4. What dollars do not say
 
 A platform is not just an account balance. Alto's high-speed rail is not only measured in time saved, but in connected communities. The Bloc's health transfers are not measured in dollars on your cheque, but in wait lists. And a tax on the ultra-rich funds services everyone benefits from - even those who don't pay it.
@@ -196,5 +191,10 @@ A platform is not just an account balance. Alto's high-speed rail is not only me
 > Voting is choosing what state you want - not just what bill you pay.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: participatory budgeting](/glossaire#participatory-budget), [universal basic services](/glossaire#universal-basic-services) and [food sovereignty](/glossaire#food-sovereignty).
+> - [Nebula Forge: the battle of non-voters](/blog/bataille-non-votants-gauche-campagne-terrain), [why we vote against our interests](/blog/pourquoi-voter-contre-ses-interets) and [the PQ in power](/blog/pq-au-pouvoir-consequences-probables-quebec).
 
 **Sources**: Radio-Canada (voter guide, 2025 platforms) · Le Devoir (Liberal and NDP platforms) · Conservative Party (Plan for Change) · Les Affaires (Bloc financial framework) · Bloc Quebecois (2025 platform).

@@ -69,11 +69,6 @@ Le chèque n'est pas une utopie : il a été testé, souvent dans des contextes 
 
 > **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : l'école et les communs](/glossaire#commons), [propriété publique](/glossaire#public-ownership) et [services universels](/glossaire#universal-basic-services).
-> - [Nebula Forge : l'école comme machine](/blog/ecole-machine-neoliberalisme-formatage-enfance), [la charité et la dépolitisation](/blog/charite-depolitisation-democratie-services-publics) et [la marchandisation de l'amour](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques).
-
 ## Lecture matérialiste : un enclos de plus
 
 Marchandiser un commun, c'est l'**enclore**. David Harvey (*Le Nouvel Impérialisme*, 2003) parle d'**accumulation par dépossession** : le capital ne s'étend pas seulement en produisant, il s'étend en **privatisant ce qui était partagé** - la terre, l'eau, les retraites, l'école. Le chèque est un **enclos** particulièrement élégant : rien n'est vendu au départ, l'État paie, l'impôt reste. Ce qui change, c'est **qui encaisse** et **qui décide**.
@@ -125,5 +120,10 @@ Le module « services publics » de notre simulateur permet de modéliser ce que
 > On ne choisit pas son commun : on le construit. Le chèque, lui, choisit pour nous - et ce qu'il choisit, c'est la sortie.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : l'école et les communs](/glossaire#commons), [propriété publique](/glossaire#public-ownership) et [services universels](/glossaire#universal-basic-services).
+> - [Nebula Forge : l'école comme machine](/blog/ecole-machine-neoliberalisme-formatage-enfance), [la charité et la dépolitisation](/blog/charite-depolitisation-democratie-services-publics) et [la marchandisation de l'amour](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques).
 
 **Sources** : Milton Friedman, *The Role of Government in Education*, 1955 · Milton Friedman, *Capitalism and Freedom*, 1962 · Friedrich Hayek, *La Constitution de la liberté*, 1960 · Elinor Ostrom, *Governing the Commons*, 1990 · Karl Polanyi, *La Grande Transformation*, 1944 · Naomi Klein, *La Stratégie du choc*, 2007 · David Harvey, *Le Nouvel Impérialisme*, 2003 · Banque interaméricaine de développement, *The Consequences of Educational Voucher Reform in Chile* · Hsieh & Urquiola, 2006 (Chili : plus de 1 000 écoles, +20 à 40 % d'inscriptions privées) · Murnane et al., 2017 (réformes chiliennes 2008 et 2015) · Susanne Wiborg (ségrégation scolaire en Suède) · IFAU, *School choice and segregation: evidence from Sweden*, 2015 · Angrist et al., 2002 et 2006 (Colombie PACES) · NBER, 2015 (Louisiane, effets négatifs) · *Zelman v. Simmons-Harris*, 2002 ; cours suprêmes de Floride (2006) et de Louisiane (2013) · Plan Pearsall (Caroline du Nord, 1956) · *Green v. Connally* (1971) · Wikipedia, *School voucher* et *Segregation academy* (compilations de sources primaires).

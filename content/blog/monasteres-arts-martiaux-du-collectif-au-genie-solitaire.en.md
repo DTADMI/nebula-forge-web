@@ -94,11 +94,6 @@ Fiction kept the **vocabulary** of this morality (honour, the code, the dignity 
 
 > **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
 
-> **Further reading**
->
-> - [NFW glossary: commons](/glossaire#commons), [workplace democracy](/glossaire#workplace-democracy) and [worker cooperative](/glossaire#worker-cooperative).
-> - [Nebula Forge: alienation and meaning](/blog/alienation-travail-sens-marx), [before capitalism](/blog/avant-capitalisme-archeologie-du-possible-economie-morale) and [mutual aid](/blog/entraide-defaillance-systemique-benevoles-etat).
-
 ## What we can draw from it
 
 The history of martial-arts monasteries is not nostalgic pretext. It is a **lesson on what holds a community together**: a shared economy, a common framework, a morality that limits internal violence, a use for those around it.
@@ -122,5 +117,10 @@ Our simulator models services and places outside the market: health, education, 
 > We were never lone geniuses. We have always been communities of people training together, holding together because they did. Fiction that forgets this does not tell the past: it tells capitalism.
 
 ---
+
+> **Further reading**
+>
+> - [NFW glossary: commons](/glossaire#commons), [workplace democracy](/glossaire#workplace-democracy) and [worker cooperative](/glossaire#worker-cooperative).
+> - [Nebula Forge: alienation and meaning](/blog/alienation-travail-sens-marx), [before capitalism](/blog/avant-capitalisme-archeologie-du-possible-economie-morale) and [mutual aid](/blog/entraide-defaillance-systemique-benevoles-etat).
 
 **Sources**: Meir Shahar, *The Shaolin Monastery: History, Religion, and the Chinese Martial Arts*, University of Hawai'i Press, 2008 (728 stele, fighting monks, Ming) · Lu Zhouxiang, *A History of Shaolin: Buddhism, Kung Fu and Identity*, Routledge, 2019 (496-2016, landholdings, militias) · *Shaolin Monastery*, Wikipedia (Sui Wendi, 100 hectares; Tang-Song, over 14,000 acres and 2,000 monks; 1912 militia; 1928 destruction; Cultural Revolution; trademark 1994; over forty companies by 2011; abbots Shi Yongxin 1999-2025, Shi Yinle 2025-) · *Wuxia*, Wikipedia (May Fourth Movement 1919, the eight attributes of the *xia* including individualism, Jin Yong, bans) · Mikael S. Adolphson, *The Teeth and Claws of the Buddha: Monastic Warriors and Sohei in Japanese History*, University of Hawai'i Press, 2007 · *Sohei* and *Enryaku-ji*, Wikipedia · *Hwarang*, Wikipedia, and *Hwarangdo*, Encyclopaedia Britannica (educational institutions, Buddhist mentors, Won'gwang's Five Secular Precepts, *sau*) · *Wude (武德): Martial Virtue as the Soul of Shaolin*, Maling Shaolin Kung Fu Academy · *Embodied spirituality: Shaolin martial arts as a Chan Buddhist practice*, International Journal of Anthropology and Ethnology, 2024.

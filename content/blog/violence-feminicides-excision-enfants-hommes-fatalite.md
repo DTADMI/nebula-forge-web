@@ -96,11 +96,6 @@ Comprendre ces intersections, c'est comprendre qu'on ne peut pas lutter contre l
 
 > **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : justice réparatrice](/glossaire#restorative-justice), [services universels](/glossaire#universal-basic-services) et [personne n'est illégal](/glossaire#nobody-is-illegal).
-> - [Nebula Forge : la performance masculine](/blog/performance-masculine-virilite-violence-narratif-sexualite), [le genre et le patriarcat](/blog/genre-division-propagande-patriarcat-feminisme-solidarite) et [les kinks et le consentement](/blog/kinks-consentement-justice-sexualites-libres).
-
 ## Les solutions : la violence n'est pas une fatalité
 
 Et voici la bonne nouvelle, la vraie : **on sait comment réduire la violence.** Les preuves existent :
@@ -128,5 +123,10 @@ Le module CSGU (salaire à vie), le logement garanti et la justice réparatrice,
 > On ne « supporte » pas la violence. On la défait - ensemble, à la racine.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : justice réparatrice](/glossaire#restorative-justice), [services universels](/glossaire#universal-basic-services) et [personne n'est illégal](/glossaire#nobody-is-illegal).
+> - [Nebula Forge : la performance masculine](/blog/performance-masculine-virilite-violence-narratif-sexualite), [le genre et le patriarcat](/blog/genre-division-propagande-patriarcat-feminisme-solidarite) et [les kinks et le consentement](/blog/kinks-consentement-justice-sexualites-libres).
 
 **Sources** : UNODC / ONU Femmes, *Féminicides en 2024* (~50 000/an, 60 % par un proche, une toutes les 10 minutes) · OMS, *Mutilations génitales féminines* (>230 millions, 30 pays, non prescrite par les religions) · UNFPA, *Harmful norms* (l'excision comme norme sociale, pas religieuse) · BJS, *Homicide Victimization* (taux masculin 3,5× le féminin) · OMS, *Violence contre les enfants* (1 adulte sur 4) · *Féminicide : les causes* (la possession, le contrôle) · Federici, *Caliban et la sorcière* (2004) · Delphy, *L'ennemi principal* (1970) · hooks, *La volonté de changer* (2004, les hommes et le patriarcat).

@@ -103,11 +103,6 @@ Exemple vérifié : le **Règlement pour une métropole mixte** (« 20-20-20 »)
 >
 > - Porto Alegre, *Orçamento Participativo* (1989+) ; Banque mondiale, *Participatory Budgeting*.
 
-> **Pour aller plus loin**
->
-> - [Glossaire NFW : budget participatif](/glossaire#participatory-budget), [logement social](/glossaire#social-housing) et [transport en commun](/glossaire#public-transit).
-> - [Nebula Forge : le programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal), [le chiffrage du programme](/blog/chiffrage-programme-financement-montreal) et [Montréal 2025, le scrutin](/blog/elections-municipales-montreal-2025-scrutin).
-
 ## 3. Notre simulateur : rejouez 2021
 
 Nous avons construit un simulateur où vous entrez votre situation (revenu, propriétaire ou locataire, voitures, quartier) et où chaque programme municipal de 2021 affiche son impact estimé.
@@ -123,5 +118,10 @@ Et un rappel politique : là où la gauche municipale a gouverné, ses gains - l
 > La mairie ne décide pas de votre salaire. Elle décide de la ville que vous traversez pour aller le gagner.
 
 ---
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : budget participatif](/glossaire#participatory-budget), [logement social](/glossaire#social-housing) et [transport en commun](/glossaire#public-transit).
+> - [Nebula Forge : le programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal), [le chiffrage du programme](/blog/chiffrage-programme-financement-montreal) et [Montréal 2025, le scrutin](/blog/elections-municipales-montreal-2025-scrutin).
 
 **Sources** : Projet Montréal (Plateforme électorale 2021) · La Presse (250 engagements de Plante) · La Presse (Coderre, 50 000 logements) · Journal Métro (programme de Coderre) · Mouvement Montréal (annonce du bilinguisme) · CBC (engagements de Holness).
