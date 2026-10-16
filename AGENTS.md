@@ -87,6 +87,7 @@ Every blog note MUST be grounded in **fresh, sourced research that goes beyond t
 - Every **statistic, figure, and factual claim** MUST be **fact-checked** against a source. Where a figure is an order of magnitude rather than an exact datum, it MUST be marked with `~` (e.g. `~42 G$/an`).
 - The author MUST actively seek **counter-examples, comparative cases, and historical precedents beyond** the requester's examples (e.g. if a requester cites Kyoto, also research Catalonia, Wales, the Māori language nests, the Dutch waterschappen, etc.).
 - The research pass MUST be **broad**: multiple angles, multiple sources, multiple regions and eras - not a single example.
+- The author MUST research the **worldwide, centuries-long record of collectivist, emancipatory and alternative experiments** (self-management, commons, cooperatives, communal land, redistribution, public ownership) across regions and eras, **including failures, costs and coercive variants**, and MUST state what should and should not be reproduced. The requester's list is a floor, never a ceiling.
 - No note is complete without this research pass. The procedure is in the `blog-writing-style` skill (section "Research requirements").
 
 ### Search And Shell

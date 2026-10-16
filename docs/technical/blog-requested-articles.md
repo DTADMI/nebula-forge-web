@@ -154,6 +154,14 @@ expropriation, nationalisation.
 | 1 | Les regles du jeu : naturalisation de l'ordre social, reification, justification du systeme, TINA, plurivers, pouvoir constituant | `regles-du-jeu-ordre-social-naturalise-mondes-possibles` | ✅ ecrit (FR+EN, 22 sources primaires : Marx, Lukacs, Hobsbawm et Ranger, Anderson, Barthes, Polanyi, Jost et Banaji, Fisher, Ramonet, Forum social mondial 2001, Escobar, Ostrom) |
 | 2 | Le contrat social brutalise : impots, ISF, heritage, CSG/CSGU, logement, communs, ISN 1945, expropriation, nationalisation | `contrat-social-brutalisation-atteintes-fiscalite-communs` | ✅ ecrit (FR+EN, sources primaires : ordonnance 45-1820, Senat ISF/IFI, service-public CDHR 2025, Legifrance CSG L136-1, INA 1990, Chambre des notaires du Quebec, canada.ca et pm.gc.ca gains en capital, Hydro-Quebec 1963, Ostrom) |
 
+Passe d'ampleur (2026-10-16) : les deux notes incluent un tableau comparatif du
+registre **mondial et historique** des tentatives collectivistes, avec leurs
+echecs (subak balinais, ayni et minka andins, waqf, communs medievaux,
+kibbutz, ejido, autogestion yougoslave, Porto Alegre, Kerala, Mondragon, Rojava,
+Cooperation Jackson, Cleveland/Preston, FUCVAM, rachats communautaires
+ecossais, conseils communaux venezueliens ; echecs coercitifs : Holodomor,
+Grande Famine, villagisation forcee).
+
 Connexions simulateur : `/simulateur-electoral` (note 1) et `/simulator` (note 2 :
 impot sur la fortune, CSGU, fiscalite successorale, nationalisation des services).
 Verification : `pnpm build:blog && pnpm check:blog` (garde-fou complet, 149 notes),

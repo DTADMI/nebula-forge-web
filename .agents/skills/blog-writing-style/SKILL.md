@@ -31,6 +31,7 @@ Every note MUST be grounded in **fresh, sourced research that goes beyond the re
 - **Go beyond the requester's examples**: if they cite Kyoto, also research Catalonia, Wales, the Māori language nests, the Dutch waterschappen, etc. Always seek counter-examples, comparative cases, historical precedents.
 - **Fact-check every figure**: every statistic and factual claim MUST be checked against a source. Mark order-of-magnitude figures with `~` (e.g. `~42 G$/an`).
 - **Broad, not thin**: multiple sources, multiple regions, multiple eras. A single example is insufficient.
+- **Collect the worldwide, centuries-long record**: actively research **collectivist, emancipatory and alternative experiments across regions and eras** (self-management, commons, cooperatives, communal and collective land, redistribution, public ownership), **including their failures, costs and coercive variants**. On any social problem, a note MUST show what has been tried elsewhere and when, evaluate the outcomes, and state what should and should not be reproduced. One region and one era is not a research pass, and "the requester only listed X" is never a reason to stop at X.
 - **Cite in the Sources footer**: every note ends with a `**Sources** :` footer listing the real, verifiable references.
 - A note is **not complete** without this pass. This is a hard rule (NF-BLOG-003), not a suggestion.
 
