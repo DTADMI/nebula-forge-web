@@ -135,3 +135,64 @@ Le point de vue des vaincus n'efface pas les faits. Il les **complète**. Et une
 - Historiographie critique : école des Annales (Marc Bloch, Lucien Febvre, Fernand Braudel) ; histoire par le bas et histoire sociale (E. P. Thompson, Eric Hobsbawm, Christopher Hill) ; Subaltern Studies (Ranajit Guha, Gayatri Chakravorty Spivak) ; Dipesh Chakrabarty, *Provincializing Europe*, Princeton University Press, 2000.
 - Estimations démographiques des Taïno (fourchette de 100 000 à plus d'un million avant le contact ; recensement d'environ 60 000 survivants après quinze ans ; effondrement en une cinquantaine d'années) : Wikipedia (génocide taïno), travaux universitaires, dont la critique de David Henige, *Numbers from Nowhere* (2022), sur la fragilité de ces modèles.
 - Critique de l'euro-centrisme en histoire mondiale et persistances du biais euro-centré dans les récits historiques : littérature postcoloniale et décoloniale comparée.
+
+## 8. L'Afrique « hors de l'histoire » : comment on a effacé un continent
+
+L'article parlait d'Alexandre et de Persépolis, puis des Taïnos. Il manquait le cas le plus lourd, celui où l'effacement n'a pas seulement caché une voix : il a prétendu qu'il n'y avait rien à écouter.
+
+### La phrase qui a fait le travail
+
+En 1837, dans ses *Leçons sur la philosophie de l'histoire*, **Hegel** écrit que l'Afrique ne constitue **« aucune partie historique du monde »**. Ce n'est pas une remarque isolée : la littérature universitaire y voit aujourd'hui **l'un des actes d'effacement philosophique les plus lourds de conséquence de la tradition intellectuelle moderne** - et, selon plusieurs travaux, une véritable **technologie coloniale** : d'abord on déclare un peuple hors de l'histoire, ensuite on justifie de le gouverner.
+
+Il faut mesurer la mécanique, car c'est celle de tout l'article : **on ne dit pas que les sources manquent, on dit que le sujet n'existe pas.** Puis on organise le monde en conséquence, et les sources manquent vraiment.
+
+### Ce qui existait, et qu'on n'a pas vu
+
+La liste est longue, documentée, et contredit directement la phrase de 1837 :
+
+- **Kush** (Nubie), **Nok**, **Aksoum**, le **Mali**, le **Songhaï**, le **Grand Zimbabwe**, le royaume du **Bénin**. Ces États ont des dates, des souverains, des monnaies, des routes commerciales et une archéologie.
+- **Tombouctou et Sankoré** : la **madrasa de Sankoré** (XIVᵉ ou début XVᵉ siècle) est un centre d'enseignement de premier plan. Les **manuscrits de Tombouctou** se comptent par **centaines de milliers** : droit islamique, théologie, mais aussi **poésie, histoire, astronomie, médecine, commerce**, et des **langues africaines écrites en caractères arabes**. Une bibliothèque entière, dans une ville que l'imaginaire colonial décrivait comme un trou perdu.
+- **La preuve qui gênait** : les **bronzes du Bénin**, le **Grand Zimbabwe** de pierre. Quand une réalisation ne cadrait pas avec le récit, on l'a **attribuée à d'autres** : Phéniciens, reine de Saba, « races » extérieures. Ce réflexe a un nom dans l'historiographie : le **déni d'agentivité**.
+
+### Comment le savoir se transmettait autrement
+
+C'est ici que le récit colonial a fait sa plus grande confusion : il a pris **l'absence d'écriture alphabétique généralisée** pour une **absence de savoir**.
+
+- **La tradition orale est un système, pas un vide.** Les **griots** (en langues mandingues les ***jeliw***, singulier *jeli*) constituent depuis **plus de mille ans** la **mémoire institutionnelle** de l'Afrique de l'Ouest : généalogies, traités, batailles, droits, réputations. Le texte est **stable parce que la performance est contrôlée** - et l'Occident a fini par le reconnaître comme source historique à part entière.
+- **L'écriture existait aussi**, et sous plusieurs formes : hiéroglyphes, **éthiopien classique (ge'ez)**, **ajami** (arabe adapté aux langues africaines), écritures **n'sibidi** et **vaï**.
+- **Le support n'était pas forcément le papier** : tissus, tambours, objets rituels, initiations, sociétés de savoir, transmission par les pairs et par les aînés. Le savoir circulait par la **relation**, pas par le document - exactement comme, dans nos propres sociétés, le métier se transmettait par le compagnonnage.
+
+### Pourquoi et comment on l'a perdu
+
+Il faut être précis : **on n'a pas « perdu » ces savoirs par accident**. Quatre mécanismes les ont détruits, et trois étaient délibérés.
+
+1. **L'esclavage et la déportation.** La traite atlantique et la traite transsaharienne ont arraché des **dizaines de millions** de personnes : chaque déportation coupe une chaîne de transmission (un maître, une lignée, une langue, un savoir). C'est la première rupture de masse, et elle précède la colonisation.
+2. **Le partage de Berlin (15 novembre 1884 - 26 février 1885).** Des puissances européennes fixent les règles du partage du continent, **sans un seul Africain à la table**. Les frontières sont tracées sur des cartes, à travers des peuples et des routes commerciales.
+3. **Le pillage et l'incendie.** Les **bronzes du royaume du Bénin** sont emportés en **1897** ; des bibliothèques et des archives brûlent. Le mouvement se répète encore : en **2012**, des manuscrits de Tombouctou ont dû être **exfiltrés** pour échapper à la destruction - et une partie de ce qui reste est aujourd'hui numérisée, précisément parce que la perte est irréversible.
+4. **La « mission civilisatrice » et l'évangélisation.** C'est le mécanisme le plus efficace, parce qu'il est **pédagogique** : la *mission civilisatrice* justifie la colonisation par l'assimilation culturelle, et les **missions chrétiennes** bâtissent un système scolaire de masse en Afrique subsaharienne. Un système qui **instruit** réellement, et qui **remplace** en même temps : la langue, la généalogie, le récit, l'autorité du savoir ancien. On n'interdit pas le savoir : on le rend **sans valeur**.
+
+**Walter Rodney** (*How Europe Underdeveloped Africa*, 1972) en tire la conclusion qui manque à tous les récits de « retard » : le sous-développement africain n'est pas un état **naturel**, c'est un **produit** - extraction, déplacement forcé, désorganisation des circuits, destruction des institutions.
+
+### Les récits qui en découlent
+
+De la phrase de 1837 dérive une **généalogie de récits** qu'on retrouve encore, presque mot pour mot :
+
+- « L'Afrique n'a pas d'histoire » → « l'Afrique n'a pas d'État » → « l'Afrique a besoin d'être civilisée » → « l'Afrique a besoin d'aide » → « l'Afrique est en retard ».
+- Et, plus récemment : « l'Afrique reçoit, elle ne produit pas ». Chaque étape conserve la **structure** de la première : **l'Afrique est l'objet du récit, jamais l'auteur**.
+
+**Valentin Mudimbe** (*The Invention of Africa*, 1988) nomme cela : l'Afrique dont parlent les sciences sociales n'a pas été **découverte**, elle a été **inventée** par une « bibliothèque coloniale » de textes qui se citent entre eux. C'est exactement le mécanisme décrit plus haut dans cet article - **qui écrit, et qui disparaît** - appliqué à un continent entier.
+
+### Ce qu'on sait, et ce qu'on peut seulement supposer
+
+La rigueur exige de séparer deux registres, et de le dire clairement.
+
+**Ce qu'on sait (faits, sources matérielles).** Les dates et l'étendue des États cités sont établies par l'archéologie, les fouilles, la datation radiocarbone, la numismatique et les documents ; les manuscrits de Tombouctou sont des objets **physiques**, catalogués et numérisés ; le partage de Berlin est documenté par son acte final ; les bronzes du Bénin sont **identifiés** et leur restitution est en cours de traitement.
+
+**Ce qu'on peut seulement supposer (hypothèses, à étiqueter comme telles).** Personne ne peut dire ce qu'aurait été l'histoire de l'Afrique sans la traite et sans la colonisation : c'est un **contrefactuel**, pas un fait. On peut raisonner, en revanche, sur des **pertes documentaires** : des bibliothèques privées entières ont disparu sans être copiées ; des langues se sont éteintes avec leurs derniers locuteurs ; des généalogies ont été coupées. On peut donc estimer **l'ampleur de ce qui manque** sans **inventer ce qu'il contenait**.
+
+C'est la règle de l'article, et elle vaut ici plus qu'ailleurs : **chercher la voix manquante, sans la fabriquer.** Dire « ce document a brûlé » est un fait ; dire « ce document prouvait X » est une invention, à moins d'une copie, d'une citation ou d'un témoignage.
+
+> **Pour aller plus loin**
+>
+> - [Le handicap et le validisme](/blog/handicap-validisme-capitalisme) et [la race n'existe pas biologiquement](/blog/race-non-existence-biologique-construction-sociale) : comment des catégories se fabriquent en « natures ».
+> - [Le point de vue des vaincus, note de méthode](/blog/recit-euro-centre-alexandre-vaincus-histoire).

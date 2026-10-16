@@ -135,3 +135,64 @@ The point of view of the defeated does not erase the facts. It **completes** the
 - Critical historiography: Annales school (Marc Bloch, Lucien Febvre, Fernand Braudel); history from below and social history (E. P. Thompson, Eric Hobsbawm, Christopher Hill); Subaltern Studies (Ranajit Guha, Gayatri Chakravorty Spivak); Dipesh Chakrabarty, *Provincializing Europe*, Princeton University Press, 2000.
 - Taíno demographic estimates (range of 100,000 to more than a million before contact; census of about 60,000 survivors after fifteen years; collapse within about fifty years): Wikipedia (Taíno genocide), academic work, including David Henige's critique, *Numbers from Nowhere* (2022), on the fragility of these models.
 - Critique of Eurocentrism in world history and persistence of Eurocentric bias in historical accounts: comparative postcolonial and decolonial literature.
+
+## 8. Africa "outside history": how a continent was erased
+
+The article discussed Alexander and Persepolis, then the Taíno. The heaviest case was missing: the one where erasure did not merely hide a voice, it claimed there was nothing to hear.
+
+### The sentence that did the work
+
+In 1837, in his *Lectures on the Philosophy of History*, **Hegel** writes that Africa constitutes **"no historical part of the world."** This is not an isolated remark: scholarship now reads it as **one of the most consequential acts of philosophical erasure in the modern intellectual tradition** - and, in several studies, as a genuine **colonial technology**: first you declare a people outside history, then you justify governing them.
+
+The mechanism deserves attention, because it is the mechanism of this whole article: **you do not say the sources are missing, you say the subject does not exist.** Then the world is organised accordingly, and the sources really do go missing.
+
+### What existed, and was not seen
+
+The list is long, documented, and directly contradicts the 1837 sentence:
+
+- **Kush** (Nubia), **Nok**, **Aksum**, **Mali**, **Songhai**, **Great Zimbabwe**, the kingdom of **Benin**. These states have dates, rulers, currencies, trade routes and an archaeology.
+- **Timbuktu and Sankoré**: the **Sankoré madrasa** (14th or early 15th century) is a leading centre of learning. The **Timbuktu manuscripts** number in the **hundreds of thousands**: Islamic law and theology, but also **poetry, history, astronomy, medicine, commerce**, and **African languages written in Arabic script**. A whole library, in a city colonial imagination described as a backwater.
+- **The inconvenient proof**: the **Benin bronzes**, the stone **Great Zimbabwe**. When an achievement did not fit the narrative, it was **attributed to others**: Phoenicians, the Queen of Sheba, outside "races." Historiography has a name for this reflex: the **denial of agency**.
+
+### How knowledge was transmitted otherwise
+
+This is where the colonial narrative made its greatest confusion: it mistook **the absence of widespread alphabetic writing** for an **absence of knowledge**.
+
+- **Oral tradition is a system, not a void.** The **griots** (in Manding languages the ***jeliw***, singular *jeli*) have been West Africa's **institutional memory** for **over a thousand years**: genealogies, treaties, battles, rights, reputations. The text is **stable because the performance is controlled** - and the West eventually recognised it as a historical source in its own right.
+- **Writing existed too**, in several forms: hieroglyphs, classical **Ethiopic (Ge'ez)**, **Ajami** (Arabic adapted to African languages), **Nsibidi** and **Vai** scripts.
+- **The medium was not always paper**: cloth, drums, ritual objects, initiations, knowledge societies, transmission by peers and elders. Knowledge travelled through **relationship**, not through the document - exactly as, in our own societies, a trade was passed on through apprenticeship.
+
+### Why and how it was lost
+
+Precision matters here: **these knowledges were not "lost" by accident**. Four mechanisms destroyed them, and three were deliberate.
+
+1. **Slavery and deportation.** The Atlantic and trans-Saharan trades tore away **tens of millions** of people: every deportation cuts a chain of transmission (a master, a lineage, a language, a body of knowledge). This is the first mass rupture, and it precedes colonisation.
+2. **The Berlin partition (15 November 1884 - 26 February 1885).** European powers set the rules for dividing the continent, **with no African at the table**. Borders were drawn on maps, across peoples and trade routes.
+3. **Looting and burning.** The **bronzes of the kingdom of Benin** were taken in **1897**; libraries and archives burned. The pattern repeats: in **2012**, Timbuktu manuscripts had to be **smuggled to safety** to escape destruction - and part of what survives is now digitised, precisely because the loss is irreversible.
+4. **The "civilizing mission" and evangelisation.** This is the most effective mechanism, because it is **pedagogical**: the *mission civilisatrice* justified colonisation through cultural assimilation, and **Christian missions** built a mass school system in sub-Saharan Africa. A system that genuinely **taught**, and at the same time **replaced**: the language, the genealogy, the narrative, the authority of older knowledge. Knowledge was not banned: it was made **worthless**.
+
+**Walter Rodney** (*How Europe Underdeveloped Africa*, 1972) draws the conclusion missing from every "backwardness" narrative: African underdevelopment is not a **natural** state, it is a **product** - extraction, forced displacement, disorganised circuits, destroyed institutions.
+
+### The narratives that follow
+
+From the 1837 sentence derives a **genealogy of narratives** we still find, almost word for word:
+
+- "Africa has no history" → "Africa has no state" → "Africa needs to be civilized" → "Africa needs help" → "Africa is behind."
+- And, more recently: "Africa receives, it does not produce." Every step keeps the **structure** of the first: **Africa is the object of the narrative, never its author.**
+
+**Valentin Mudimbe** (*The Invention of Africa*, 1988) names this: the Africa described by the social sciences was not **discovered**, it was **invented** by a "colonial library" of texts that cite one another. This is exactly the mechanism described earlier in this article - **who writes, and who disappears** - applied to an entire continent.
+
+### What we know, and what we can only suppose
+
+Rigour requires separating two registers, and saying so clearly.
+
+**What we know (facts, material sources).** The dates and extent of the states listed are established by archaeology, excavation, radiocarbon dating, numismatics and documents; the Timbuktu manuscripts are **physical** objects, catalogued and digitised; the Berlin partition is documented by its final act; the Benin bronzes are **identified** and their restitution is being processed.
+
+**What we can only suppose (hypotheses, to be labelled as such).** No one can say what Africa's history would have been without the slave trade and colonisation: that is a **counterfactual**, not a fact. We can, however, reason about **documentary losses**: entire private libraries vanished without being copied; languages died with their last speakers; genealogies were cut. So we can estimate **the scale of what is missing** without **inventing what it contained**.
+
+This is the article's rule, and it applies here more than anywhere: **seek the missing voice, without fabricating it.** Saying "this document burned" is a fact; saying "this document proved X" is an invention, unless there is a copy, a quotation or a testimony.
+
+> **Further reading**
+>
+> - [Disability and ableism](/blog/handicap-validisme-capitalisme) and [race does not exist biologically](/blog/race-non-existence-biologique-construction-sociale): how categories are manufactured into "natures."
+> - [The point of view of the defeated, a methodological note](/blog/recit-euro-centre-alexandre-vaincus-histoire).
