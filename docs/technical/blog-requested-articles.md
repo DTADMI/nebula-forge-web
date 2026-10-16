@@ -140,9 +140,28 @@ elle efface, et pourquoi), plutôt qu'une galerie de destins.
 ## État au 2026-10-11
 
 - **Refonte de profondeur (lots 1 et 2) : terminée.** 0 note « à travailler », 0 note « partielle » ; 125 notes `complet`, 13 exemptées (sujet grave). Suivi : `blog-refonte-tracker.md`.
+## Lot du 2026-10-16 : règles du jeu et contrat social
+
+Demande utilisateur : deux notes de fond. (1) Pourquoi on percoit l'ordre social
+comme une nature fixe plutot que comme un jeu dont les regles ont un auteur et
+peuvent etre reecrites (racines, causes, consequences, solutions). (2) Le contrat
+social, sa brutalisation et ses atteintes : impots, ISF, heritage et succession,
+CSG/CSGU, logement et immobilier, communs, impot de solidarite nationale,
+expropriation, nationalisation.
+
+| # | Sujet | Slug | Statut |
+| --- | --- | --- | --- |
+| 1 | Les regles du jeu : naturalisation de l'ordre social, reification, justification du systeme, TINA, plurivers, pouvoir constituant | `regles-du-jeu-ordre-social-naturalise-mondes-possibles` | ✅ ecrit (FR+EN, 22 sources primaires : Marx, Lukacs, Hobsbawm et Ranger, Anderson, Barthes, Polanyi, Jost et Banaji, Fisher, Ramonet, Forum social mondial 2001, Escobar, Ostrom) |
+| 2 | Le contrat social brutalise : impots, ISF, heritage, CSG/CSGU, logement, communs, ISN 1945, expropriation, nationalisation | `contrat-social-brutalisation-atteintes-fiscalite-communs` | ✅ ecrit (FR+EN, sources primaires : ordonnance 45-1820, Senat ISF/IFI, service-public CDHR 2025, Legifrance CSG L136-1, INA 1990, Chambre des notaires du Quebec, canada.ca et pm.gc.ca gains en capital, Hydro-Quebec 1963, Ostrom) |
+
+Connexions simulateur : `/simulateur-electoral` (note 1) et `/simulator` (note 2 :
+impot sur la fortune, CSGU, fiscalite successorale, nationalisation des services).
+Verification : `pnpm build:blog && pnpm check:blog` (garde-fou complet, 149 notes),
+`pnpm typecheck`, `pnpm lint`, `node scripts/audit-blog-standards.mjs`.
+
 ## Etat au 2026-10-16
 
 - **Votes provinciaux (Quebec) : clos.** Le registre de l'Assemblee nationale est collecte automatiquement (`scripts/political-data/collect-quebec-votes.mjs`, page-method `RegistreDesVotes.aspx/Rechercher`, pagination 1000) : **2 336 divisions** des sessions 43-3 a 42-1, publiees dans `docs/technical/political-data-quebec-votes.md` (+ JSON) et citees dans le comparatif provincial FR/EN.
 - **Votes municipaux (Montreal) : pointeur documente** (`docs/technical/political-data-montreal-proces-verbaux.md`) - les votes du conseil sont souvent a main levee, la source utile est le proces-verbal, accessible via le repertoire officiel.
 - **Federal : fait et branche** (`political-data-federal-votes-45.md`, `political-data-federal-votes-44-c64.md`).
-- **RAF blog : clos.** Aucun article demande en attente.
+- **RAF blog : clos pour les lots anterieurs.** Le lot du 2026-10-16 (regles du jeu, contrat social) est ecrit et verifie ; aucun article demande en attente.
