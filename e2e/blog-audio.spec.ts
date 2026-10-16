@@ -8,6 +8,12 @@ import { expect, test } from "@playwright/test";
  *  - loads its content (not the not-found page);
  *  - never references a stored audio file (no <audio> element, no /audio/ URL);
  *  - renders the browser-voice player when the device exposes speech synthesis.
+ *
+ * The voice list itself is platform-provided (speech-dispatcher on Linux) and is
+ * deliberately hidden by Brave, LibreWolf and Mullvad. The player must therefore
+ * INFORM when no voice is visible, and populate its selector when voices exist.
+ * The platform side is guarded by `scripts/install-piper-voices.sh`, which fails
+ * unless `spd-say -O` lists BOTH espeak-ng and piper-generic.
  */
 test.describe("Blog narration is storage-free", () => {
   test("blog note renders and has no stored audio", async ({ page }) => {
@@ -44,6 +50,94 @@ test.describe("Blog narration is storage-free", () => {
       await expect(player.locator("summary")).toContainText(/option|confort/i);
       expect(await player.locator("details select").count()).toBeGreaterThanOrEqual(2);
     }
+  });
+});
+
+test.describe("Blog narration voice selector reflects the platform voices", () => {
+  test("no visible voice -> the player informs instead of showing dead controls", async ({
+    page,
+  }) => {
+    // Deterministic on every machine: no CI runner has speech-dispatcher, and
+    // Brave / LibreWolf / Mullvad hide the voice list on purpose.
+    await page.addInitScript(() => {
+      const empty = {
+        speaking: false,
+        paused: false,
+        pending: false,
+        onvoiceschanged: null,
+        getVoices: () => [],
+        addEventListener() {},
+        removeEventListener() {},
+        speak() {},
+        cancel() {},
+        pause() {},
+        resume() {},
+      };
+      Object.defineProperty(window, "speechSynthesis", { value: empty, configurable: true });
+    });
+
+    await page.goto("/blog/langue-nationale-glottophobie-accents-quebec", {
+      waitUntil: "domcontentloaded",
+    });
+    const player = page.getByTestId("blog-audio-player");
+    await expect(player).toBeVisible();
+
+    // The message explains the cause and names the fix (no dead control).
+    await expect(player.getByRole("alert")).toContainText(/aucune voix|no voice/i, {
+      timeout: 5000,
+    });
+    expect(
+      await player.locator('select[aria-label*="voix" i], select[aria-label*="voice" i]').count(),
+    ).toBe(0);
+  });
+
+  test("a voice exists for the page language -> the selector is populated", async ({ page }) => {
+    await page.goto("/blog/langue-nationale-glottophobie-accents-quebec", {
+      waitUntil: "domcontentloaded",
+    });
+    const player = page.getByTestId("blog-audio-player");
+    await expect(player).toBeVisible();
+    await page.waitForTimeout(1800); // the player's voicesChecked timer
+
+    const state = await page.evaluate(async () => {
+      const synth = window.speechSynthesis;
+      if (!synth) return { supported: false, total: 0, lang: "fr", langVoices: 0 };
+      let voices = synth.getVoices();
+      if (voices.length === 0) {
+        await new Promise<void>((resolve) => {
+          let done = false;
+          const finish = () => {
+            if (!done) {
+              done = true;
+              resolve();
+            }
+          };
+          synth.addEventListener?.("voiceschanged", finish);
+          setTimeout(finish, 2500);
+        });
+        voices = synth.getVoices();
+      }
+      const lang = (document.documentElement.lang || "fr").slice(0, 2).toLowerCase();
+      return {
+        supported: true,
+        total: voices.length,
+        lang,
+        langVoices: voices.filter((v) => (v.lang || "").toLowerCase().startsWith(lang)).length,
+      };
+    });
+
+    test.skip(!state.supported, "No speech engine in this browser");
+    if (state.total === 0) {
+      // The platform hides the list: the informed state is the correct result,
+      // and the deterministic test above already guards it.
+      await expect(player.getByRole("alert")).toContainText(/aucune voix|no voice/i);
+      return;
+    }
+    test.skip(state.langVoices === 0, `No ${state.lang} voice exposed by this browser`);
+
+    const selector = player.locator('select[aria-label*="voix" i], select[aria-label*="voice" i]');
+    await expect(selector).toBeVisible();
+    expect(await selector.locator("option").count()).toBeGreaterThanOrEqual(1);
   });
 });
 
