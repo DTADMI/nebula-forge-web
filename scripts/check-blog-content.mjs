@@ -6,6 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { parse } from "yaml";
 import { generateBlogPostsTs } from "./build-blog-data.mjs";
+import { findArchitectureFailures } from "./lib/blog-architecture.mjs";
 
 const CONTENT_DIR = path.resolve("content/blog");
 
@@ -33,10 +34,6 @@ function hasHeading(text) {
 
 function headingCount(text) {
   return [...text.matchAll(/^#{2,3}\s+.+$/gmu)].length;
-}
-
-function topLevelHeadingCount(text) {
-  return [...text.matchAll(/^##\s+.+$/gmu)].length;
 }
 
 function sourceFooter(text) {
@@ -108,7 +105,6 @@ for (const file of files) {
   if (!/\*\*Sources\*\*:/u.test(contentEn)) failures.push(`${id}: English Sources footer must use the standard format '**Sources**:'`);
   if (sourceFooter(content).length < 40) failures.push(`${id}: French Sources footer is too short to identify evidence`);
   if (sourceFooter(contentEn).length < 40) failures.push(`${id}: English Sources footer is too short to identify evidence`);
-  if (Math.abs(topLevelHeadingCount(content) - topLevelHeadingCount(contentEn)) > 3) failures.push(`${id}: French and English top-level heading structures have drifted`);
   if ((words >= 1200 || headings >= 3) && !hasHeading(content)) failures.push(`${id}: structured or long content needs Markdown headings`);
   // A note whose H2 sections repeat is a duplicated block, not a long note
   // (incident 2026-10-06: the EN translation of the task-distribution note
@@ -124,6 +120,11 @@ for (const file of files) {
     }
   }
   if (comparison && !hasTable(content) && !/^(?:-|\*)\s+.+$/mu.test(content)) failures.push(`${id}: comparison content needs a table or a structured list`);
+  // Architecture guard, second level (session D, 2026-10-16): duplicated
+  // simulator-connection section, substantive section after the closing call to
+  // action, and FR/EN section drift. Pure rules live in lib/blog-architecture.mjs
+  // so tests/unit/blog-content-architecture.test.ts can prove they fire.
+  for (const failure of findArchitectureFailures(id, content, contentEn)) failures.push(failure);
   // Architecture guard (incident 2026-10-16) : une section placee APRES le
   // bloc de sources est la signature d'une piece rapportee apres coup, sans
   // relecture du texte entier. Un approfondissement se fond dans le corps de

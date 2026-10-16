@@ -276,14 +276,6 @@ This is exactly what a public institution can do, and what neither censorship no
 > - [NFW glossary: media literacy](/glossaire#media-literacy), [media concentration](/glossaire#media-concentration) and [ideology](/glossaire#ideology).
 > - [Nebula Forge: cynicism, intelligence and pose](/blog/cynisme-intelligence-pose-dialogue) and [transgressive art and recuperation](/blog/art-transgressif-recuperation-extreme-droite).
 
-## Explore in the simulator
-
-None of these reflexes is purely individual. They depend on who produces the stories, who distributes them, and what the system rewards. An industry that profits from making an abusive character likeable will produce likeable abusive characters.
-
-In our simulator, the **Depoliticization** module shows how a story that personalizes social problems diverts from structural analysis. The **Media, journalism and democracy** module shows what a pluralistic media ecosystem changes in the face of concentration. The **CSGU** module shows what creation becomes when artists are funded outside the market, and are therefore free to refuse the "profitable villain." The **cooperative** modules (education, media) show the construction of collective cultural institutions.
-
-👉 **[Access the simulator](/simulator)**
-
 ## Our limits, stated frankly
 
 We are not asking anyone to stop loving villains. That would be both puritanical and foolish: ambiguity is one of fiction's great strengths, and a culture that loves only perfect heroes produces dead stories. The pleasure of the moral puzzle is legitimate, and we defended it above.
@@ -297,6 +289,14 @@ What we do affirm, however, is simple. A story is not responsible for all its re
 > A character is not judged on their best moment, but on what they do with the knowledge of their harm.
 
 The next time someone tells you a fictional abuser "is complicated," ask: complicated for whom? For him, or for those he made suffer? The answer says almost everything.
+
+## Explore in the simulator
+
+None of these reflexes is purely individual. They depend on who produces the stories, who distributes them, and what the system rewards. An industry that profits from making an abusive character likeable will produce likeable abusive characters.
+
+In our simulator, the **Depoliticization** module shows how a story that personalizes social problems diverts from structural analysis. The **Media, journalism and democracy** module shows what a pluralistic media ecosystem changes in the face of concentration. The **CSGU** module shows what creation becomes when artists are funded outside the market, and are therefore free to refuse the "profitable villain." The **cooperative** modules (education, media) show the construction of collective cultural institutions.
+
+👉 **[Access the simulator](/simulator)**
 
 ---
 

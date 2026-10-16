@@ -188,14 +188,6 @@ Le sens n'a pas été verrouillé à la sortie de la salle. Il a été repris, d
 > - [Glossaire NFW : concentration des médias](/glossaire#media-concentration), [littératie médiatique](/glossaire#media-literacy) et [communs](/glossaire#commons).
 > - [Nebula Forge : l'imagination au pouvoir](/blog/art-culture-imagination-lutte) et [la fabrique du consentement](/blog/fabrication-consentement-propagande-medias).
 
-## Explorez dans le simulateur
-
-Aucune de ces pistes n'est une affaire purement individuelle. Elles dépendent de conditions matérielles : qui finance les artistes, qui possède les médias, qui contrôle la distribution.
-
-Dans notre simulateur, le module **Médias, journalisme et démocratie** montre ce que change un écosystème médiatique pluraliste face à la concentration. Le module **CSGU** montre ce que devient la création quand les artistes sont financés hors du marché - donc libres de refuser le « cool » rentable. Les modules **coopératives** (média, éducation, consommation) montrent, eux, la construction d'institutions culturelles collectives.
-
-👉 **[Accéder au simulateur](/simulator)**
-
 ## Nos limites, dites franchement
 
 Nous n'avons pas résolu le problème, et nous ne prétendons pas le faire.
@@ -211,6 +203,14 @@ Ce que nous affirmons, en revanche, c'est qu'il ne faut ni fuir la complexité n
 > Une œuvre n'a jamais un seul sens. Elle a celui qu'on lui prête, et celui qu'on lui dispute.
 
 La prochaine fois qu'on vous dira qu'une œuvre « appartient » désormais à la droite, rappelez-leur que rien n'est jamais clos. Le sens est un terrain, pas un verdict. Et les terrains, ça se reconquiert.
+
+## Explorez dans le simulateur
+
+Aucune de ces pistes n'est une affaire purement individuelle. Elles dépendent de conditions matérielles : qui finance les artistes, qui possède les médias, qui contrôle la distribution.
+
+Dans notre simulateur, le module **Médias, journalisme et démocratie** montre ce que change un écosystème médiatique pluraliste face à la concentration. Le module **CSGU** montre ce que devient la création quand les artistes sont financés hors du marché - donc libres de refuser le « cool » rentable. Les modules **coopératives** (média, éducation, consommation) montrent, eux, la construction d'institutions culturelles collectives.
+
+👉 **[Accéder au simulateur](/simulator)**
 
 ---
 

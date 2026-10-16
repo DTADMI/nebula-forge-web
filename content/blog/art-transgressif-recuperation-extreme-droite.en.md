@@ -188,14 +188,6 @@ Meaning was not locked down as people left the room. It was taken up, discussed,
 > - [NFW glossary: media concentration](/glossaire#media-concentration), [media literacy](/glossaire#media-literacy) and [commons](/glossaire#commons).
 > - [Nebula Forge: imagination in power](/blog/art-culture-imagination-lutte) and [manufacturing consent](/blog/fabrication-consentement-propagande-medias).
 
-## Explore it in the simulator
-
-None of these leads is a purely individual matter. They depend on material conditions: who funds artists, who owns the media, who controls distribution.
-
-In our simulator, the **Media, journalism and democracy** module shows what a pluralist media ecosystem changes in the face of concentration. The **CSGU** module shows what creation becomes when artists are funded outside the market - and are therefore free to refuse the profitable "cool." The **cooperatives** modules (media, education, consumption) show the building of collective cultural institutions.
-
-👉 **[Go to the simulator](/simulator)**
-
 ## Our limits, stated plainly
 
 We have not solved the problem, and we do not claim to.
@@ -211,6 +203,14 @@ What we do affirm, however, is that we must neither flee complexity nor leave it
 > A work never has a single meaning. It has the one people lend it, and the one people contest.
 
 The next time someone tells you a work now "belongs" to the right, remind them that nothing is ever closed. Meaning is a terrain, not a verdict. And terrains can be reclaimed.
+
+## Explore it in the simulator
+
+None of these leads is a purely individual matter. They depend on material conditions: who funds artists, who owns the media, who controls distribution.
+
+In our simulator, the **Media, journalism and democracy** module shows what a pluralist media ecosystem changes in the face of concentration. The **CSGU** module shows what creation becomes when artists are funded outside the market - and are therefore free to refuse the profitable "cool." The **cooperatives** modules (media, education, consumption) show the building of collective cultural institutions.
+
+👉 **[Go to the simulator](/simulator)**
 
 ---
 

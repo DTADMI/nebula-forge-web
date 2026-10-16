@@ -226,14 +226,6 @@ C'est exactement ce qu'une institution publique peut faire, et que ni la censure
 > - [Glossaire NFW : littératie médiatique](/glossaire#media-literacy), [concentration des médias](/glossaire#media-concentration) et [idéologie](/glossaire#ideology).
 > - [Nebula Forge : cynisme, intelligence et pose](/blog/cynisme-intelligence-pose-dialogue) et [l'art transgressif face à la récupération](/blog/art-transgressif-recuperation-extreme-droite).
 
-## Explorez dans le simulateur
-
-Aucun de ces réflexes n'est purement individuel. Ils dépendent de qui produit les récits, de qui les diffuse, et de ce que le système récompense. Une industrie qui gagne à rendre aimable un personnage abusif produira des personnages abusifs aimables.
-
-Dans notre simulateur, le module **Dépolitisation** montre comment un récit qui personnalise les problèmes sociaux détourne de l'analyse structurelle. Le module **Médias, journalisme et démocratie** montre ce que change un écosystème médiatique pluraliste face à la concentration. Le module **CSGU** montre ce que devient la création quand les artistes sont financés hors du marché - donc libres de refuser le « méchant rentable ». Les modules **coopératives** (éducation, média) montrent, eux, la construction d'institutions culturelles collectives.
-
-👉 **[Accéder au simulateur](/simulator)**
-
 ## Nos limites, dites franchement
 
 Nous ne demandons pas d'arrêter d'aimer les méchants. Ce serait à la fois puritain et stupide : l'ambiguïté est une des grandes forces de la fiction, et une culture qui n'aime que des héros parfaits produit des récits morts. Le plaisir de l'énigme morale est légitime, et nous l'avons défendu plus haut.
@@ -247,6 +239,14 @@ Ce que nous affirmons, en revanche, est simple. Un récit n'est pas responsable 
 > Un personnage n'est pas jugé sur son meilleur moment, mais sur ce qu'il fait de la connaissance de son mal.
 
 La prochaine fois qu'on vous dira qu'un abuseur fictif « est compliqué », demandez : compliqué pour qui ? Pour lui, ou pour ceux qu'il a fait souffrir ? La réponse dit presque tout.
+
+## Explorez dans le simulateur
+
+Aucun de ces réflexes n'est purement individuel. Ils dépendent de qui produit les récits, de qui les diffuse, et de ce que le système récompense. Une industrie qui gagne à rendre aimable un personnage abusif produira des personnages abusifs aimables.
+
+Dans notre simulateur, le module **Dépolitisation** montre comment un récit qui personnalise les problèmes sociaux détourne de l'analyse structurelle. Le module **Médias, journalisme et démocratie** montre ce que change un écosystème médiatique pluraliste face à la concentration. Le module **CSGU** montre ce que devient la création quand les artistes sont financés hors du marché - donc libres de refuser le « méchant rentable ». Les modules **coopératives** (éducation, média) montrent, eux, la construction d'institutions culturelles collectives.
+
+👉 **[Accéder au simulateur](/simulator)**
 
 ---
 

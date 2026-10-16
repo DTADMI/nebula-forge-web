@@ -387,23 +387,6 @@ And this system defends itself. The tobacco industry hid the dangers of cigarett
 | **Structural** | Pharma lobbying and regulatory capture | Laws protect patents, not patients. Prices never fall. |
 | **Structural** | Manufacture problem → patent solution → blame victim | Food industry creates obesity, pharma sells Ozempic, government says "eat better" |
 
----
-
-## New Simulator Connections
-
-These mechanisms map directly onto our existing simulators:
-
-| Mechanism | Simulator Module | What It Would Model |
-|---|---|---|
-| Rationing by price | **CSGU** (universal income) | A lifetime wage removes the eat-or-treat choice |
-| Healthcare tied to employment | **Job Guarantee** | Universal employment decouples care from any single employer |
-| Pharma profit extraction | **IRP** (capital share tax) | Taxing capital share of pharma profits funds pharmacare |
-| P3 parasitism | **Nationalization** | Public delivery of health services, no private margin |
-| Lobbying corruption | **Depoliticization** | Reducing pharma lobbying unlocks price negotiation |
-| Inequality as illness | **Housing module** (future) | Substandard housing causes the 10-year life expectancy gap |
-
-**The new Health Simulator module** will let users model the effect of these policies - from free medical school to universal pharmacare - with sliders for waitlists, avoidable deaths, and per-capita cost.
-
 ## 7 Proposals for Montreal
 
 ### 1. Massive Recruitment and Training Plan (Anti-Numerus Clausus)
