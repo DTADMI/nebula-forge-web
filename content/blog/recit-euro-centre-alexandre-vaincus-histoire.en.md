@@ -63,82 +63,9 @@ The causes are multiple and documented: forced labour in gold mines, a tribute s
 
 Here, statistical honesty is mandatory: **the range is too wide to decide**, and demographic models of this period have been severely criticised. But the order of magnitude is not in doubt: an entire population vanished within one human lifetime. Calling that a "discovery" rather than a **demographic catastrophe** is a choice of vocabulary, not a description.
 
-## 4. Historiography has already answered
+## 4. A third case, the heaviest: Africa "outside history"
 
-This is not a new idea, and credit must go where it is due.
-
-**The Annales school** (Marc Bloch, Lucien Febvre, then Fernand Braudel) shifted the gaze from great men to structures, economies, mentalities, the long run.
-
-**History from below** and social history, carried notably by British Marxist historians (E. P. Thompson, Eric Hobsbawm, Christopher Hill), asked the decisive question: **whose history is being told, and who was left out?**
-
-**Subaltern Studies**, launched in the late 1970s around Ranajit Guha, with Gayatri Chakravorty Spivak, theorised the erasure of the subaltern in the writing of history.
-
-**Dipesh Chakrabarty**, in *Provincializing Europe* (2000), formulated the most useful instruction for our subject: it is not about throwing Europe out, but about **provincialising** it, that is, ceasing to treat it as the universal measure of time and progress.
-
-In other words: the critique of Eurocentrism is not a recent moral posture. It is an established field of research, with methods.
-
-## 5. Why the heroic narrative survives
-
-If the critique is old and solid, why does the heroic narrative hold?
-
-Because it is **embodied**. It lives in school curricula, street names, statues, frescoes, banknotes, films. A narrative with monuments resists better than a counter-narrative with only articles.
-
-Because it is **simple**. One battle, one general, one date. The narrative of the defeated is multiple, fragmentary, and often tragic without a hero: it is remembered less well.
-
-Because it is **advantageous**. It legitimises borders, property, hierarchies. Whoever tells history from the top arrives at the top more easily.
-
-## 6. What this narrative costs
-
-The cost is not only symbolic.
-
-It produces a **hierarchy of lives**. When centuries of narrative turn a conquest into an epic, mass death becomes a detail and the hero's death an event. The descendants of conquered peoples grow up in countries where their ancestors are, literally, the scenery.
-
-It also produces a practical **blindness**. A country that does not know history from the point of view of the defeated misunderstands contemporary conflicts, because it lacks the memory of what was experienced as an invasion. Not knowing the other's point of view is not only an injustice: it is an analytical error.
-
-## 7. How to tell it otherwise
-
-Six rules, applicable to a course, a book or an article.
-
-**Name both faces.** For every "victory", write what it was for the defeated, with figures when they exist, and with uncertainty when it exists.
-
-**Name the source.** Say who wrote, in which language, for which audience, and who did not write. An account with no mention of sources is a victor's account by default.
-
-**Look for the missing voice, without inventing it.** Archaeology, administrative records, oral traditions, descendants' accounts. When the voice is missing, say so, and do not fabricate a convenient quote.
-
-**Refuse the judging word.** "Discovery", "pacification", "development": these are the newcomer's words. Name them, and look for the exact word.
-
-**Give a name, not scenery.** A population is not a landscape. A named person, a precise place, a date.
-
-**Refuse the symmetrical inversion.** It is not about replacing one heroic narrative with another, nor making a saint of the defeated. It is about adding the missing face, with its contradictions.
-
-The point of view of the defeated does not erase the facts. It **completes** them. And a history that claims to be universal without them is not universal: it is local, and it mistakes itself for the world.
-
-> **Go deeper: distinguishing the point of view from moral inversion**
->
-> Adding the voice of the defeated does not mean absolving them. This confusion is frequent, and it ruins the argument.
->
-> The Achaemenid Empire was an empire: it levied tribute, waged war, repressed revolts. The Taíno lived in chiefdom societies with their own hierarchies and conflicts. None of that excuses the burning of Persepolis or the demographic collapse of the Caribbean.
->
-> The rule is to **add the point of view**, not to **switch sides**. We are not asked to hate Alexander; we are asked to stop looking only from his saddle. It is exactly the same nuance as between explaining a crime and justifying it.
->
-> Working sources: Diodorus of Sicily on the sack of Persepolis (online translation, Livius); work on Eurocentrism in historiography and Subaltern Studies; critiques of demographic models (Henige, *Numbers from Nowhere*).
-
-> **Further reading**
->
-> - Our note on the myth of leaders: [The myth of leaders](/blog/mythe-leaders-figures-messianiques-mouvements-sociaux).
-> - Our note on the naturalisation of states of affairs: [The tornado has no author](/blog/resignation-systeme-catastrophe-naturelle-inevitable).
-
----
-
-**Sources**:
-- Alexander's taking of Persepolis (330 BCE), after Gaugamela (331): World History Encyclopedia, The Collector; Diodorus of Sicily, account of the sack of Persepolis (Livius).
-- Critical historiography: Annales school (Marc Bloch, Lucien Febvre, Fernand Braudel); history from below and social history (E. P. Thompson, Eric Hobsbawm, Christopher Hill); Subaltern Studies (Ranajit Guha, Gayatri Chakravorty Spivak); Dipesh Chakrabarty, *Provincializing Europe*, Princeton University Press, 2000.
-- Taíno demographic estimates (range of 100,000 to more than a million before contact; census of about 60,000 survivors after fifteen years; collapse within about fifty years): Wikipedia (Taíno genocide), academic work, including David Henige's critique, *Numbers from Nowhere* (2022), on the fragility of these models.
-- Critique of Eurocentrism in world history and persistence of Eurocentric bias in historical accounts: comparative postcolonial and decolonial literature.
-
-## 8. Africa "outside history": how a continent was erased
-
-The article discussed Alexander and Persepolis, then the Taíno. The heaviest case was missing: the one where erasure did not merely hide a voice, it claimed there was nothing to hear.
+After Persepolis and the Taíno, there remains the case where erasure did not merely hide a voice: it claimed there was nothing to hear.
 
 ### The sentence that did the work
 
@@ -196,3 +123,83 @@ This is the article's rule, and it applies here more than anywhere: **seek the m
 >
 > - [Disability and ableism](/blog/handicap-validisme-capitalisme) and [race does not exist biologically](/blog/race-non-existence-biologique-construction-sociale): how categories are manufactured into "natures."
 > - [The point of view of the defeated, a methodological note](/blog/recit-euro-centre-alexandre-vaincus-histoire).
+
+## 5. Historiography has already answered
+
+This is not a new idea, and credit must go where it is due.
+
+**The Annales school** (Marc Bloch, Lucien Febvre, then Fernand Braudel) shifted the gaze from great men to structures, economies, mentalities, the long run.
+
+**History from below** and social history, carried notably by British Marxist historians (E. P. Thompson, Eric Hobsbawm, Christopher Hill), asked the decisive question: **whose history is being told, and who was left out?**
+
+**Subaltern Studies**, launched in the late 1970s around Ranajit Guha, with Gayatri Chakravorty Spivak, theorised the erasure of the subaltern in the writing of history.
+
+**Dipesh Chakrabarty**, in *Provincializing Europe* (2000), formulated the most useful instruction for our subject: it is not about throwing Europe out, but about **provincialising** it, that is, ceasing to treat it as the universal measure of time and progress.
+
+In other words: the critique of Eurocentrism is not a recent moral posture. It is an established field of research, with methods.
+
+## 6. Why the heroic narrative survives
+
+If the critique is old and solid, why does the heroic narrative hold?
+
+Because it is **embodied**. It lives in school curricula, street names, statues, frescoes, banknotes, films. A narrative with monuments resists better than a counter-narrative with only articles.
+
+Because it is **simple**. One battle, one general, one date. The narrative of the defeated is multiple, fragmentary, and often tragic without a hero: it is remembered less well.
+
+Because it is **advantageous**. It legitimises borders, property, hierarchies. Whoever tells history from the top arrives at the top more easily.
+
+## 7. What this narrative costs
+
+The cost is not only symbolic.
+
+It produces a **hierarchy of lives**. When centuries of narrative turn a conquest into an epic, mass death becomes a detail and the hero's death an event. The descendants of conquered peoples grow up in countries where their ancestors are, literally, the scenery.
+
+It also produces a practical **blindness**. A country that does not know history from the point of view of the defeated misunderstands contemporary conflicts, because it lacks the memory of what was experienced as an invasion. Not knowing the other's point of view is not only an injustice: it is an analytical error.
+
+## 8. How to tell it otherwise
+
+Six rules, applicable to a course, a book or an article.
+
+**Name both faces.** For every "victory", write what it was for the defeated, with figures when they exist, and with uncertainty when it exists.
+
+**Name the source.** Say who wrote, in which language, for which audience, and who did not write. An account with no mention of sources is a victor's account by default.
+
+**Look for the missing voice, without inventing it.** Archaeology, administrative records, oral traditions, descendants' accounts. When the voice is missing, say so, and do not fabricate a convenient quote.
+
+**Refuse the judging word.** "Discovery", "pacification", "development": these are the newcomer's words. Name them, and look for the exact word.
+
+**Give a name, not scenery.** A population is not a landscape. A named person, a precise place, a date.
+
+**Refuse the symmetrical inversion.** It is not about replacing one heroic narrative with another, nor making a saint of the defeated. It is about adding the missing face, with its contradictions.
+
+The point of view of the defeated does not erase the facts. It **completes** them. And a history that claims to be universal without them is not universal: it is local, and it mistakes itself for the world.
+
+> **Go deeper: distinguishing the point of view from moral inversion**
+>
+> Adding the voice of the defeated does not mean absolving them. This confusion is frequent, and it ruins the argument.
+>
+> The Achaemenid Empire was an empire: it levied tribute, waged war, repressed revolts. The Taíno lived in chiefdom societies with their own hierarchies and conflicts. None of that excuses the burning of Persepolis or the demographic collapse of the Caribbean.
+>
+> The rule is to **add the point of view**, not to **switch sides**. We are not asked to hate Alexander; we are asked to stop looking only from his saddle. It is exactly the same nuance as between explaining a crime and justifying it.
+>
+> Working sources: Diodorus of Sicily on the sack of Persepolis (online translation, Livius); work on Eurocentrism in historiography and Subaltern Studies; critiques of demographic models (Henige, *Numbers from Nowhere*).
+
+> **Further reading**
+>
+> - Our note on the myth of leaders: [The myth of leaders](/blog/mythe-leaders-figures-messianiques-mouvements-sociaux).
+> - Our note on the naturalisation of states of affairs: [The tornado has no author](/blog/resignation-systeme-catastrophe-naturelle-inevitable).
+
+---
+
+**Sources**:
+- Alexander's taking of Persepolis (330 BCE), after Gaugamela (331): World History Encyclopedia, The Collector; Diodorus of Sicily, account of the sack of Persepolis (Livius).
+- Critical historiography: Annales school (Marc Bloch, Lucien Febvre, Fernand Braudel); history from below and social history (E. P. Thompson, Eric Hobsbawm, Christopher Hill); Subaltern Studies (Ranajit Guha, Gayatri Chakravorty Spivak); Dipesh Chakrabarty, *Provincializing Europe*, Princeton University Press, 2000.
+- Taíno demographic estimates (range of 100,000 to more than a million before contact; census of about 60,000 survivors after fifteen years; collapse within about fifty years): Wikipedia (Taíno genocide), academic work, including David Henige's critique, *Numbers from Nowhere* (2022), on the fragility of these models.
+- Critique of Eurocentrism in world history and persistence of Eurocentric bias in historical accounts: comparative postcolonial and decolonial literature.
+- Hegel, *Lectures on the Philosophy of History* (1837): Africa as "no historical part of the world"; critical reading: *Exiled from History: Africa in Hegel's Academic Practice*; *Philosophical Erasure as Colonial Technology*.
+- Timbuktu and Sankoré: the Sankoré madrasa (14th-early 15th century); *Timbuktu Manuscripts* (cataloguing, digitisation, the 2012 smuggling); BBC, *Mali's ancient documents captured online*.
+- States and archaeology: Kush, Nok, Aksum, Mali, Songhai, Great Zimbabwe, Benin; critique of the denial of agency (external attributions of Great Zimbabwe).
+- Oral tradition: *griots* / *jeliw* as institutional memory (Britannica; work on oral tradition as a historical source).
+- Berlin partition: final act, 15 November 1884 - 26 February 1885 (Britannica, World History Encyclopedia).
+- Slave trade and deportation; looting of the Benin bronzes (1897); civilizing mission and mission schools (*Missions, Education and Conversion in Colonial Africa*).
+- Walter Rodney, *How Europe Underdeveloped Africa* (1972); Valentin Mudimbe, *The Invention of Africa* (1988).

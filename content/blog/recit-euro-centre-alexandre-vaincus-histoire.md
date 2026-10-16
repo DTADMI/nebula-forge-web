@@ -63,82 +63,9 @@ Les causes sont multiples et documentées : travail forcé dans les mines d'or, 
 
 Ici, l'honnêteté statistique est obligatoire : **la fourchette est trop large pour trancher**, et les modèles démographiques de cette période ont été sévèrement critiqués. Mais l'ordre de grandeur ne l'est pas : une population entière a disparu en une vie humaine. Appeler cela une « découverte » et non une **catastrophe démographique** est un choix de vocabulaire, pas une description.
 
-## 4. L'historiographie a déjà répondu
+## 4. Un troisième cas, le plus lourd : l'Afrique « hors de l'histoire »
 
-Ce n'est pas une idée nouvelle, et il faut rendre à qui de droit.
-
-**L'école des Annales** (Marc Bloch, Lucien Febvre, puis Fernand Braudel) a déplacé le regard des grands hommes vers les structures, les économies, les mentalités, la longue durée.
-
-**L'histoire par le bas** et l'histoire sociale, portées notamment par les historiens marxistes britanniques (E. P. Thompson, Eric Hobsbawm, Christopher Hill), ont posé la question décisive : **de qui raconte-t-on l'histoire, et qui a été laissé de côté ?**
-
-**Les Subaltern Studies**, lancées à la fin des années 1970 autour de Ranajit Guha, avec Gayatri Chakravorty Spivak, ont théorisé l'effacement du subalterne dans l'écriture de l'histoire.
-
-**Dipesh Chakrabarty**, dans *Provincializing Europe* (2000), a formulé la consigne la plus utile pour notre sujet : il ne s'agit pas de jeter l'Europe, mais de la **provincialiser**, c'est-à-dire de cesser de la traiter comme la mesure universelle du temps et du progrès.
-
-Autrement dit : la critique de l'euro-centrisme n'est pas une posture morale récente. C'est un champ de recherche établi, avec des méthodes.
-
-## 5. Pourquoi le récit héroïque survit
-
-Si la critique est ancienne et solide, pourquoi le récit héroïque tient-il ?
-
-Parce qu'il est **incarné**. Il vit dans les programmes scolaires, les noms de rues, les statues, les fresques, les billets de banque, les films. Un récit qui a des monuments résiste mieux qu'un contre-récit qui n'a que des articles.
-
-Parce qu'il est **simple**. Une bataille, un général, une date. Le récit du vaincu est multiple, fragmentaire, et souvent tragique sans héros : il se retient moins bien.
-
-Parce qu'il est **avantageux**. Il légitime des frontières, des propriétés, des hiérarchies. Qui raconte l'histoire depuis le sommet arrive plus facilement au sommet.
-
-## 6. Ce que ce récit coûte
-
-Le coût n'est pas seulement symbolique.
-
-Il produit une **hiérarchie des vies**. Quand des siècles de récit transforment une conquête en épopée, la mort de masse devient un détail, et la mort du héros un événement. Les descendants des populations conquises grandissent dans des pays où leurs ancêtres sont, littéralement, le décor.
-
-Il produit aussi un **aveuglement pratique**. Un pays qui ne connaît pas l'histoire du point de vue des vaincus comprend mal les conflits contemporains, parce qu'il lui manque la mémoire de ce qui a été vécu comme une invasion. La méconnaissance du point de vue de l'autre n'est pas seulement une injustice : c'est une erreur d'analyse.
-
-## 7. Comment raconter autrement
-
-Six règles, applicables à un cours, un livre ou un article.
-
-**Nommer les deux faces.** Pour chaque « victoire », écrire ce qu'elle a été pour les vaincus, avec des chiffres quand ils existent, et avec l'incertitude quand elle existe.
-
-**Signaler la source.** Dire qui a écrit, dans quelle langue, pour quel public, et qui n'a pas écrit. Un récit sans mention des sources est un récit de vainqueur par défaut.
-
-**Chercher la voix manquante, sans l'inventer.** Archéologie, sources administratives, traditions orales, récits des descendants. Quand la voix manque, le dire, et ne pas fabriquer une citation commode.
-
-**Refuser le mot qui juge.** « Découverte », « pacification », « mise en valeur » : ce sont des mots de celui qui arrive. Le nommer, et chercher le mot juste. C'est une forme d'[impérialisme linguistique](/glossaire#linguistic-imperialism), où la langue du vainqueur devient la langue de l'histoire.
-
-**Donner un nom, pas un décor.** Une population n'est pas un paysage. Une personne nommée, un lieu précis, une date.
-
-**Refuser l'inversion symétrique.** Il ne s'agit pas de remplacer un récit héroïque par un autre, ni de faire du vaincu un saint. Il s'agit d'ajouter la face manquante, avec ses contradictions.
-
-Le point de vue des vaincus n'efface pas les faits. Il les **complète**. Et une histoire qui se prétend universelle sans eux n'est pas universelle : elle est locale, et elle se prend pour le monde.
-
-> **Approfondir : distinguer le point de vue de l'inversion morale**
->
-> Ajouter la voix des vaincus ne veut pas dire les innocenter. C'est une confusion fréquente, et elle ruine l'argument.
->
-> L'Empire achéménide était un empire : il levait des tributs, menait des guerres, réprimait des révoltes. Les Taïno vivaient dans des sociétés de chefferies avec leurs propres hiérarchies et conflits. Rien de tout cela n'excuse l'incendie de Persépolis ni l'effondrement démographique des Caraïbes.
->
-> La règle est d'**ajouter le point de vue**, pas de **changer de camp**. On ne demande pas de détester Alexandre ; on demande de cesser de regarder uniquement depuis sa selle. La nuance est exactement la même qu'entre expliquer un crime et le justifier.
->
-> Sources de travail : Diodore de Sicile sur le sac de Persépolis (traduction en ligne, Livius) ; travaux sur l'euro-centrisme historiographique et les Subaltern Studies ; critiques des modèles démographiques (Henige, *Numbers from Nowhere*).
-
-> **Pour aller plus loin**
->
-> - Notre note sur le mythe des leaders : [Le mythe des leaders](/blog/mythe-leaders-figures-messianiques-mouvements-sociaux).
-> - Notre note sur la naturalisation des états de fait : [La tornade n'a pas d'auteur](/blog/resignation-systeme-catastrophe-naturelle-inevitable).
-
----
-
-**Sources** :
-- Prise de Persépolis par Alexandre (330 avant notre ère), après Gaugamèle (331) : World History Encyclopedia, The Collector ; Diodore de Sicile, récit du sac de Persépolis (Livius).
-- Historiographie critique : école des Annales (Marc Bloch, Lucien Febvre, Fernand Braudel) ; histoire par le bas et histoire sociale (E. P. Thompson, Eric Hobsbawm, Christopher Hill) ; Subaltern Studies (Ranajit Guha, Gayatri Chakravorty Spivak) ; Dipesh Chakrabarty, *Provincializing Europe*, Princeton University Press, 2000.
-- Estimations démographiques des Taïno (fourchette de 100 000 à plus d'un million avant le contact ; recensement d'environ 60 000 survivants après quinze ans ; effondrement en une cinquantaine d'années) : Wikipedia (génocide taïno), travaux universitaires, dont la critique de David Henige, *Numbers from Nowhere* (2022), sur la fragilité de ces modèles.
-- Critique de l'euro-centrisme en histoire mondiale et persistances du biais euro-centré dans les récits historiques : littérature postcoloniale et décoloniale comparée.
-
-## 8. L'Afrique « hors de l'histoire » : comment on a effacé un continent
-
-L'article parlait d'Alexandre et de Persépolis, puis des Taïnos. Il manquait le cas le plus lourd, celui où l'effacement n'a pas seulement caché une voix : il a prétendu qu'il n'y avait rien à écouter.
+Après Persépolis et les Taïnos, il reste le cas où l'effacement n'a pas seulement caché une voix : il a prétendu qu'il n'y avait rien à écouter.
 
 ### La phrase qui a fait le travail
 
@@ -196,3 +123,83 @@ C'est la règle de l'article, et elle vaut ici plus qu'ailleurs : **chercher la 
 >
 > - [Le handicap et le validisme](/blog/handicap-validisme-capitalisme) et [la race n'existe pas biologiquement](/blog/race-non-existence-biologique-construction-sociale) : comment des catégories se fabriquent en « natures ».
 > - [Le point de vue des vaincus, note de méthode](/blog/recit-euro-centre-alexandre-vaincus-histoire).
+
+## 5. L'historiographie a déjà répondu
+
+Ce n'est pas une idée nouvelle, et il faut rendre à qui de droit.
+
+**L'école des Annales** (Marc Bloch, Lucien Febvre, puis Fernand Braudel) a déplacé le regard des grands hommes vers les structures, les économies, les mentalités, la longue durée.
+
+**L'histoire par le bas** et l'histoire sociale, portées notamment par les historiens marxistes britanniques (E. P. Thompson, Eric Hobsbawm, Christopher Hill), ont posé la question décisive : **de qui raconte-t-on l'histoire, et qui a été laissé de côté ?**
+
+**Les Subaltern Studies**, lancées à la fin des années 1970 autour de Ranajit Guha, avec Gayatri Chakravorty Spivak, ont théorisé l'effacement du subalterne dans l'écriture de l'histoire.
+
+**Dipesh Chakrabarty**, dans *Provincializing Europe* (2000), a formulé la consigne la plus utile pour notre sujet : il ne s'agit pas de jeter l'Europe, mais de la **provincialiser**, c'est-à-dire de cesser de la traiter comme la mesure universelle du temps et du progrès.
+
+Autrement dit : la critique de l'euro-centrisme n'est pas une posture morale récente. C'est un champ de recherche établi, avec des méthodes.
+
+## 6. Pourquoi le récit héroïque survit
+
+Si la critique est ancienne et solide, pourquoi le récit héroïque tient-il ?
+
+Parce qu'il est **incarné**. Il vit dans les programmes scolaires, les noms de rues, les statues, les fresques, les billets de banque, les films. Un récit qui a des monuments résiste mieux qu'un contre-récit qui n'a que des articles.
+
+Parce qu'il est **simple**. Une bataille, un général, une date. Le récit du vaincu est multiple, fragmentaire, et souvent tragique sans héros : il se retient moins bien.
+
+Parce qu'il est **avantageux**. Il légitime des frontières, des propriétés, des hiérarchies. Qui raconte l'histoire depuis le sommet arrive plus facilement au sommet.
+
+## 7. Ce que ce récit coûte
+
+Le coût n'est pas seulement symbolique.
+
+Il produit une **hiérarchie des vies**. Quand des siècles de récit transforment une conquête en épopée, la mort de masse devient un détail, et la mort du héros un événement. Les descendants des populations conquises grandissent dans des pays où leurs ancêtres sont, littéralement, le décor.
+
+Il produit aussi un **aveuglement pratique**. Un pays qui ne connaît pas l'histoire du point de vue des vaincus comprend mal les conflits contemporains, parce qu'il lui manque la mémoire de ce qui a été vécu comme une invasion. La méconnaissance du point de vue de l'autre n'est pas seulement une injustice : c'est une erreur d'analyse.
+
+## 8. Comment raconter autrement
+
+Six règles, applicables à un cours, un livre ou un article.
+
+**Nommer les deux faces.** Pour chaque « victoire », écrire ce qu'elle a été pour les vaincus, avec des chiffres quand ils existent, et avec l'incertitude quand elle existe.
+
+**Signaler la source.** Dire qui a écrit, dans quelle langue, pour quel public, et qui n'a pas écrit. Un récit sans mention des sources est un récit de vainqueur par défaut.
+
+**Chercher la voix manquante, sans l'inventer.** Archéologie, sources administratives, traditions orales, récits des descendants. Quand la voix manque, le dire, et ne pas fabriquer une citation commode.
+
+**Refuser le mot qui juge.** « Découverte », « pacification », « mise en valeur » : ce sont des mots de celui qui arrive. Le nommer, et chercher le mot juste. C'est une forme d'[impérialisme linguistique](/glossaire#linguistic-imperialism), où la langue du vainqueur devient la langue de l'histoire.
+
+**Donner un nom, pas un décor.** Une population n'est pas un paysage. Une personne nommée, un lieu précis, une date.
+
+**Refuser l'inversion symétrique.** Il ne s'agit pas de remplacer un récit héroïque par un autre, ni de faire du vaincu un saint. Il s'agit d'ajouter la face manquante, avec ses contradictions.
+
+Le point de vue des vaincus n'efface pas les faits. Il les **complète**. Et une histoire qui se prétend universelle sans eux n'est pas universelle : elle est locale, et elle se prend pour le monde.
+
+> **Approfondir : distinguer le point de vue de l'inversion morale**
+>
+> Ajouter la voix des vaincus ne veut pas dire les innocenter. C'est une confusion fréquente, et elle ruine l'argument.
+>
+> L'Empire achéménide était un empire : il levait des tributs, menait des guerres, réprimait des révoltes. Les Taïno vivaient dans des sociétés de chefferies avec leurs propres hiérarchies et conflits. Rien de tout cela n'excuse l'incendie de Persépolis ni l'effondrement démographique des Caraïbes.
+>
+> La règle est d'**ajouter le point de vue**, pas de **changer de camp**. On ne demande pas de détester Alexandre ; on demande de cesser de regarder uniquement depuis sa selle. La nuance est exactement la même qu'entre expliquer un crime et le justifier.
+>
+> Sources de travail : Diodore de Sicile sur le sac de Persépolis (traduction en ligne, Livius) ; travaux sur l'euro-centrisme historiographique et les Subaltern Studies ; critiques des modèles démographiques (Henige, *Numbers from Nowhere*).
+
+> **Pour aller plus loin**
+>
+> - Notre note sur le mythe des leaders : [Le mythe des leaders](/blog/mythe-leaders-figures-messianiques-mouvements-sociaux).
+> - Notre note sur la naturalisation des états de fait : [La tornade n'a pas d'auteur](/blog/resignation-systeme-catastrophe-naturelle-inevitable).
+
+---
+
+**Sources** :
+- Prise de Persépolis par Alexandre (330 avant notre ère), après Gaugamèle (331) : World History Encyclopedia, The Collector ; Diodore de Sicile, récit du sac de Persépolis (Livius).
+- Historiographie critique : école des Annales (Marc Bloch, Lucien Febvre, Fernand Braudel) ; histoire par le bas et histoire sociale (E. P. Thompson, Eric Hobsbawm, Christopher Hill) ; Subaltern Studies (Ranajit Guha, Gayatri Chakravorty Spivak) ; Dipesh Chakrabarty, *Provincializing Europe*, Princeton University Press, 2000.
+- Estimations démographiques des Taïno (fourchette de 100 000 à plus d'un million avant le contact ; recensement d'environ 60 000 survivants après quinze ans ; effondrement en une cinquantaine d'années) : Wikipedia (génocide taïno), travaux universitaires, dont la critique de David Henige, *Numbers from Nowhere* (2022), sur la fragilité de ces modèles.
+- Critique de l'euro-centrisme en histoire mondiale et persistances du biais euro-centré dans les récits historiques : littérature postcoloniale et décoloniale comparée.
+- Hegel, *Leçons sur la philosophie de l'histoire* (1837) : l'Afrique comme « aucune partie historique du monde » ; lecture critique : *Exiled from History: Africa in Hegel's Academic Practice* ; *Philosophical Erasure as Colonial Technology*.
+- Tombouctou et Sankoré : madrasa de Sankoré (XIVᵉ-début XVᵉ siècle) ; *Timbuktu Manuscripts* (catalogage, numérisation, exfiltration de 2012) ; BBC, *Mali's ancient documents captured online*.
+- États et archéologie : Kush, Nok, Aksoum, Mali, Songhaï, Grand Zimbabwe, Bénin ; critique du déni d'agentivité (attributions externes de Grand Zimbabwe).
+- Tradition orale : *griots* / *jeliw* comme mémoire institutionnelle (Britannica, travaux sur la tradition orale comme source historique).
+- Partage de Berlin : acte final, 15 novembre 1884 - 26 février 1885 (Britannica, World History Encyclopedia).
+- Traite et déportation ; pillage des bronzes du Bénin (1897) ; mission civilisatrice et écoles missionnaires (*Missions, Education and Conversion in Colonial Africa*).
+- Walter Rodney, *How Europe Underdeveloped Africa* (1972) ; Valentin Mudimbe, *The Invention of Africa* (1988).

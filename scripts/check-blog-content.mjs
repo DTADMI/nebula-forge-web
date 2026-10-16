@@ -124,6 +124,24 @@ for (const file of files) {
     }
   }
   if (comparison && !hasTable(content) && !/^(?:-|\*)\s+.+$/mu.test(content)) failures.push(`${id}: comparison content needs a table or a structured list`);
+  // Architecture guard (incident 2026-10-16) : une section placee APRES le
+  // bloc de sources est la signature d'une piece rapportee apres coup, sans
+  // relecture du texte entier. Un approfondissement se fond dans le corps de
+  // l'article (ou le fait restructurer) ; les sources restent la derniere chose.
+  for (const [label, text] of [["French", content], ["English", contentEn]]) {
+    const srcIndex = text.search(/^\*\*Sources\*\*/mu);
+    if (srcIndex >= 0) {
+      const orphan = text
+        .slice(srcIndex)
+        .split("\n")
+        .find((line) => /^##\s+/.test(line));
+      if (orphan) {
+        failures.push(
+          `${id}: ${label} content has a section after the Sources footer ("${orphan.trim()}") - integrate it into the body instead of appending it`,
+        );
+      }
+    }
+  }
   for (const [label, text] of [["French", content], ["English", contentEn]]) {
     if (PLACEHOLDER.test(text)) failures.push(`${id}: ${label} content still contains an unfinished placeholder`);
     if (STRAY_MARKER.test(text)) failures.push(`${id}: ${label} content contains a stray heredoc/EOF marker`);
