@@ -139,11 +139,11 @@ Exemples vérifiés :
 
 | Projet de loi | Date | Vote |
 | --- | --- | --- |
-| **Loi 21** (laïcité de l'État) | 16 juin 2019 | **73 pour, 35 contre, 0 abstention** |
-| **Loi 96** (langue française) | 2022 | **78 pour, 29 contre** |
-| **Loi 15** (Santé Québec) | 2023 | adoptée (registre 43-1-186) |
+| **Loi 21** (laïcité de l'État) | 16 juin 2019 | **73 pour, 35 contre** ([fiche 42-1-165](/fr/travaux-parlementaires/registre-des-votes/42-1-165/index.html)) |
+| **Loi 96** (langue française) | 24 mai 2022 | **78 pour, 29 contre** ([fiche 42-2-333](/fr/travaux-parlementaires/registre-des-votes/42-2-333/index.html)) |
+| **Loi 15** (Santé Québec) | 9 décembre 2023 | adoptée ([fiche 43-1-186](/fr/travaux-parlementaires/registre-des-votes/43-1-186/index.html)) |
 
-**Chantier** : le tableau exhaustif des votes de la 43e législature, projet par projet et avec les amendements, reste à compiler. On cite le **lien direct** du registre plutôt qu'un résumé.
+**Fait** : le tableau exhaustif est compilé, sans trou. Le registre couvre les votes **par appel nominal** depuis le début de la 42e législature - **2 336 divisions** (43-3 : 63 ; 43-2 : 170 ; 43-1 : 502 ; 42-2 : 351 ; 42-1 : 1 250), chacune avec sa date, son numéro et le lien vers sa fiche. Données et méthode : `docs/technical/political-data-quebec-votes.md` (JSON associé), produites par `scripts/political-data/collect-quebec-votes.mjs`.
 
 > **Approfondir : la distorsion sièges/voix au Québec**
 >

@@ -1,9 +1,16 @@
 # Plan d'acquisition - votes provinciaux (Québec) et municipaux (Montréal)
 
-**Propriétaire** : Nebula Forge Web · **Dernière mise à jour** : 2026-10-06
+**Propriétaire** : Nebula Forge Web · **Dernière mise à jour** : 2026-10-16
+
+**Statut** : le volet **provincial est clos** le 2026-10-16. Le collecteur
+`scripts/political-data/collect-quebec-votes.mjs` extrait les **2 336 divisions**
+des sessions 43-3 a 42-1 (registre officiel) ; resultat :
+`docs/technical/political-data-quebec-votes.md` + JSON. Le volet **municipal**
+reste un **pointeur** documente (les votes y sont souvent a main levee) :
+`docs/technical/political-data-montreal-proces-verbaux.md`.
 
 Ce document suit l'item RAF « tableaux de vote exhaustifs » pour les niveaux
-**provincial** et **municipal**. Le **fédéral est fait** (flux XML sans clé) ;
+**provincial** et **municipal**. Le **federal est fait** (flux XML sans cle) ;
 voir `docs/technical/political-data-federal-votes-45.md`.
 
 ## 1. Assemblée nationale du Québec - registre des votes
@@ -36,6 +43,27 @@ Le script `scripts/political-data/collect-quebec-votes.mjs` encode déjà tout c
 5. **Limite observée** : le filtre de session seul renvoie des **documents** (Journal des débats, feuilleton, dépôts), pas la liste des votes. Il faut préciser le **type de document** (`--type <valeur>` de `ddlChoixTypeDocuments`) ou passer par une autre sous-section. À ajuster en mode `--headed`.
 
 Le mode `--debug` écrit le HTML final dans `/tmp/assnat-debug.html` pour finir d'identifier le bon filtre.
+
+### Mecanisme resolu le 2026-10-16 (le collecteur le fait)
+
+1. Charger `/fr/travaux-parlementaires/registre-des-votes/index.html`, retirer
+   `#didomi-host`.
+2. Choisir la session dans
+   `#ctl00_ColCentre_ContenuColonneGauche_ddlChoixSessionLegislature` puis cliquer
+   `input.btnRechercheVotes` (fonction `LancerRecherche`).
+3. La liste vient de la page-method
+   `POST /Gabarits/RegistreDesVotes.aspx/Rechercher`, corps JSON
+   `{motsCles, sessionLegislature, colonneTri:"thDefaut", directionTri:"1",
+   numPage, quantiteParPage:"1000", codeLangue:"fr", rafraichirEtatPagination:"true"}`.
+   Reponse : `{"d":{"Donnees":[{DateVote,Numero,Titre,VoteURL,SessionLegislature}],
+   "NombreTotalDonnees":N,"NomRequete":"..."}}`.
+4. **Pagination obligatoire** : l'endpoint plafonne a **1000** lignes par page
+   (la session 42-1 en compte 1 250) ; iterer `numPage` jusqu'au total annonce.
+
+**Ce qui ne marche pas** : appeler `window.RechercheTravaux()` remplit
+`#grilleResultats` avec des **documents** (journaux des debats, feuilletons),
+jamais les votes - c'etait le bug du collecteur avant le 2026-10-16. Un `curl`
+direct sur la page-method renvoie **500** : elle depend de l'etat client.
 
 ### Méthode d'acquisition recommandée (par ordre de coût)
 
@@ -74,12 +102,14 @@ Le mode `--debug` écrit le HTML final dans `/tmp/assnat-debug.html` pour finir 
 
 ## 4. Suite
 
-- Le présent plan est la **tâche de complétion** tracée pour ces deux niveaux.
-- Dès qu'un navigateur est disponible (poste local, pas CI), exécuter la méthode
-  Playwright et publier les tableaux dans `docs/technical/` puis dans les
-  comparatifs concernés.
+- **Provincial : clos** (2026-10-16). Tableau exhaustif publie et cite dans le
+  comparatif provincial FR/EN.
+- **Municipal : pointeur** (`political-data-montreal-proces-verbaux.md`). Les
+  proces-verbaux se consultent dans le repertoire officiel (Constellio) ; la
+  compilation fine des resolutions reste optionnelle, les votes y etant souvent
+  a main levee.
 
-## 5. Endpoint découvert (2026-10-11) - à utiliser dans le collecteur
+## 5. Endpoint decouvert (2026-10-11) - resolu et integre au collecteur
 
 Les votes du registre ne sont **pas** dans le HTML : ils sont rendus par une
 **page-method AJAX** appelée depuis `Rechercher()` :

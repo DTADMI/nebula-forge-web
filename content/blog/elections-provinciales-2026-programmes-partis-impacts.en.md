@@ -116,11 +116,11 @@ Verified examples:
 
 | Bill | Date | Vote |
 | --- | --- | --- |
-| **Bill 21** (state secularism) | June 16, 2019 | **73 for, 35 against, 0 abstention** |
-| **Bill 96** (French language) | 2022 | **78 for, 29 against** |
-| **Bill 15** (Sante Quebec) | 2023 | adopted (registry 43-1-186) |
+| **Bill 21** (state secularism) | June 16, 2019 | **73 for, 35 against** ([record 42-1-165](/fr/travaux-parlementaires/registre-des-votes/42-1-165/index.html)) |
+| **Bill 96** (French language) | May 24, 2022 | **78 for, 29 against** ([record 42-2-333](/fr/travaux-parlementaires/registre-des-votes/42-2-333/index.html)) |
+| **Bill 15** (Sante Quebec) | December 9, 2023 | adopted ([record 43-1-186](/fr/travaux-parlementaires/registre-des-votes/43-1-186/index.html)) |
 
-**Work to do**: the exhaustive table of the 43rd legislature's votes, bill by bill and with amendments, remains to be compiled. We cite the registry's **direct link** rather than a summary.
+**Done**: the exhaustive table is now compiled, with no gap. The registry covers **recorded divisions** since the start of the 42nd Legislature - **2,336 divisions** (43-3: 63; 43-2: 170; 43-1: 502; 42-2: 351; 42-1: 1,250), each with its date, number and link to its record. Data and method: `docs/technical/political-data-quebec-votes.md` (plus JSON), produced by `scripts/political-data/collect-quebec-votes.mjs`.
 
 > **Go deeper: the votes-to-seats distortion in Quebec**
 >

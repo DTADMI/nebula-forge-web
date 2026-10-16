@@ -140,4 +140,9 @@ elle efface, et pourquoi), plutôt qu'une galerie de destins.
 ## État au 2026-10-11
 
 - **Refonte de profondeur (lots 1 et 2) : terminée.** 0 note « à travailler », 0 note « partielle » ; 125 notes `complet`, 13 exemptées (sujet grave). Suivi : `blog-refonte-tracker.md`.
-- **Seul item RAF restant** : le tableau de votes exhaustif **Québec / Montréal**, **bloqué sur une tâche navigateur** (`docs/technical/blog-raf-browser-tasks.md`, `docs/technical/political-data-quebec-votes-plan.md`). Le **fédéral** est fait et branché (`political-data-federal-votes-45.md`).
+## Etat au 2026-10-16
+
+- **Votes provinciaux (Quebec) : clos.** Le registre de l'Assemblee nationale est collecte automatiquement (`scripts/political-data/collect-quebec-votes.mjs`, page-method `RegistreDesVotes.aspx/Rechercher`, pagination 1000) : **2 336 divisions** des sessions 43-3 a 42-1, publiees dans `docs/technical/political-data-quebec-votes.md` (+ JSON) et citees dans le comparatif provincial FR/EN.
+- **Votes municipaux (Montreal) : pointeur documente** (`docs/technical/political-data-montreal-proces-verbaux.md`) - les votes du conseil sont souvent a main levee, la source utile est le proces-verbal, accessible via le repertoire officiel.
+- **Federal : fait et branche** (`political-data-federal-votes-45.md`, `political-data-federal-votes-44-c64.md`).
+- **RAF blog : clos.** Aucun article demande en attente.

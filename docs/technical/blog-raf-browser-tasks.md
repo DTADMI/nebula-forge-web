@@ -1,10 +1,13 @@
-# Mémo - tâches à exécuter au navigateur (RAF blog)
+# Memo - taches du RAF blog qui exigent un navigateur
 
-**Propriétaire** : Nebula Forge Web · **Dernière mise à jour** : 2026-10-07
+**Proprietaire** : Nebula Forge Web · **Derniere mise a jour** : 2026-10-16
 
-Ce mémo liste les **seules** tâches du RAF blog qui exigent un navigateur interactif. Tout le reste (contenu, parité, votes fédéraux, crosstabs CES) est automatisé.
+**Statut** : il ne reste **qu'une** tache reellement manuelle (les crosstabs des
+firmes). Le registre des votes de l'Assemblee nationale est desormais collecte
+**automatiquement** (Chromium headless) et les proces-verbaux de Montreal sont
+ramenes a un **pointeur** documente.
 
-Prérequis, une seule fois :
+Prerequis, une seule fois :
 
 ```bash
 cd /data/git/nebula-forge/nebula-forge-web
@@ -13,81 +16,93 @@ pnpm exec playwright install chromium
 
 ---
 
-## 1. Votes de l'Assemblée nationale du Québec (registre)
+## 1. Votes de l'Assemblee nationale du Quebec - AUTOMATISE
 
-**Pourquoi manuel** : page ASP.NET WebForms ; le HTML brut ne contient pas la liste (postback + overlay cookies).
-
-**Commande** :
+**Commande** (aucun navigateur interactif) :
 
 ```bash
-node scripts/political-data/collect-quebec-votes.mjs --headed --debug
+node scripts/political-data/collect-quebec-votes.mjs > docs/technical/political-data-quebec-votes.md
 ```
 
-**Ce qu'il faut faire dans la fenêtre qui s'ouvre** :
+**Mecanisme** (resolu le 2026-10-16) : charger le registre, retirer le bandeau
+Didomi, choisir la session dans
+`#ctl00_ColCentre_ContenuColonneGauche_ddlChoixSessionLegislature`, cliquer
+`input.btnRechercheVotes`, puis lire la page-method
+`POST /Gabarits/RegistreDesVotes.aspx/Rechercher` (`quantiteParPage=1000`,
+**pagination obligatoire** : la session 42-1 compte 1 250 divisions). Le
+collecteur ecrit aussi le JSON brut
+(`docs/technical/political-data-quebec-votes.json`).
 
-1. Le script sélectionne déjà la session et retire le bandeau cookies.
-2. Si la grille `#grilleResultats` affiche des **documents** (Journal des débats, feuilleton) plutôt que des **votes**, c'est que le **type de document** n'est pas le bon : dans la page, repérer le filtre **« Type de document »** de gauche, choisir la valeur qui liste les scrutins, et noter sa `value`.
-3. Relancer avec ce filtre :
+**Resultat** : **2 336 divisions** des sessions 43-3 a 42-1. **Attention** : le
+registre ne couvre que les votes **par appel nominal** depuis la 42e legislature
+(la plus ancienne capture est le 2019-11-21) ; la loi 21 (16 juin 2019) reste a
+verifier dans le *Journal des debats*.
 
-```bash
-node scripts/political-data/collect-quebec-votes.mjs --headed --type "<valeur>" \
-  > docs/technical/political-data-quebec-votes.md
-```
-
-**Vérifier** : la sortie contient des lignes avec une date de séance et un intitulé de vote pour la session **1611** (43e législature, 1re session, là où se trouvent loi 21, loi 96, loi 15).
-
-**Si le filtre reste introuvable** : ouvrir `https://www.assnat.qc.ca/fr/travaux-parlementaires/registre-des-votes/index.html` manuellement, choisir la session, et relever l'URL d'un vote (modèle `…/registre-des-votes/{id}/index.html`) ; à défaut, les résultats de vote figurent dans le **Journal des débats** de chaque séance.
+Ne **pas** appeler `window.RechercheTravaux()` : la recherche generique remplit
+`#grilleResultats` avec des documents, jamais les votes.
 
 ---
 
-## 2. Procès-verbaux du conseil municipal de Montréal
+## 2. Proces-verbaux de la Ville de Montreal - POINTEUR
 
-**Pourquoi manuel** : page entièrement rendue en JavaScript.
-
-**Commande** :
+**Commande** (liste les acces officiels) :
 
 ```bash
-node scripts/political-data/collect-quebec-votes.mjs --montreal --headed \
-  > docs/technical/political-data-montreal-proces-verbaux.md
+node scripts/political-data/collect-quebec-votes.mjs --montreal > docs/technical/political-data-montreal-proces-verbaux.md
 ```
 
-**Vérifier** : la section « Procès-verbaux (liens détectés) » contient des liens `.pdf` ou des fiches de séance (si seuls 2 liens de navigation apparaissent, augmenter l'attente du script ou copier les liens à la main).
+L'ancienne URL `montreal.ca/proces-verbaux` repond desormais « page introuvable ».
+La page vivante est `montreal.ca/conseils-decisionnels/conseil-municipal` ; les
+archives (ordres du jour, proces-verbaux) se consultent via le portail
+`ville.montreal.qc.ca` et le **repertoire des documents officiels** (Constellio,
+`mtl.ged.montreal.ca`).
 
-**Rappel de fond** : au conseil, une partie des votes est **à main levée** (non nominative). S'appuyer sur les **procès-verbaux** (résolutions, règlements) plutôt que sur un tableau nominatif.
+**Rappel de fond** : au conseil, une partie des votes est **a main levee** (non
+nominative). La source utile est le **proces-verbal** (resolutions et
+reglements), pas un tableau nominatif. La compilation fine des resolutions reste
+optionnelle.
 
 ---
 
-## 3. Crosstabs des firmes de sondage (Léger, Pallas)
+## 3. Crosstabs des firmes de sondage (Leger, Pallas) - MANUEL
 
-**Pourquoi manuel** : les pages agrégateurs sont rendues en JavaScript ou protégées (HTTP 403), et les crosstabs détaillés sont dans des **PDF**.
+**Pourquoi manuel** : les pages agregateurs sont rendues en JavaScript ou
+protegees (HTTP 403), et les crosstabs detailles sont dans des **PDF**.
 
-**URLs à ouvrir dans un navigateur** :
+**URLs a ouvrir dans un navigateur** :
 
 - `https://www.poliwave.com`
 - `https://338canada.com/demopolls.htm`
-- les pages « crosstabs » / « tableaux croisés » des maisons **Léger**, **Pallas**, **CROP**, **Nanos**.
+- les pages « crosstabs » / « tableaux croises » des maisons **Leger**, **Pallas**, **CROP**, **Nanos**.
 
-**Ce qu'il faut extraire** : intentions de vote croisées par **âge**, **genre**, **région**, **langue**, **revenu** (Québec / Canada), avec la **date** du sondage et la **taille d'échantillon**.
+**Ce qu'il faut extraire** : intentions de vote croisees par **age**, **genre**,
+**region**, **langue**, **revenu** (Quebec / Canada), avec la **date** du sondage
+et la **taille d'echantillon**.
 
-**Vérifier / consigner** :
+**Verifier / consigner** :
 
-- Noter pour chaque chiffre : firme, date, échantillon, marge d'erreur.
-- Comparer aux crosstabs CES 2025 déjà produits (`docs/technical/political-data-ces-2025-crosstabs.md`) : les écarts doivent s'expliquer (vote **déclaré** vs intentions, méthode, pondération).
-- Ne publier un chiffre de firme que s'il est **lu dans le PDF source**, pas dans un résumé d'agrégateur (NF-RIGOR-002).
+- Noter pour chaque chiffre : firme, date, echantillon, marge d'erreur.
+- Comparer aux crosstabs CES 2025 deja produits
+  (`docs/technical/political-data-ces-2025-crosstabs.md`) : les ecarts doivent
+  s'expliquer (vote **declare** vs intentions, methode, ponderation).
+- Ne publier un chiffre de firme que s'il est **lu dans le PDF source**, pas dans
+  un resume d'agregateur (NF-RIGOR-002).
 
 ---
 
-## 4. Après chaque collecte
+## 4. Apres chaque collecte
 
 ```bash
 cd /data/git/nebula-forge/nebula-forge-web
-pnpm check:blog          # garde-fous, dont la parité FR/EN
+pnpm check:blog          # garde-fous, dont la parite FR/EN
 ```
 
-Puis committer le ou les fichiers générés dans `docs/technical/`, et **relier** la donnée à la note concernée (section « Dépouillement ») plutôt que de la laisser isolée.
+Puis committer les fichiers generes dans `docs/technical/`, et **relier** la
+donnee a la note concernee (section « Depouillement ») plutot que de la laisser
+isolee.
 
-## Références
+## References
 
-- `docs/technical/political-data-quebec-votes-plan.md` - mécanismes reversed et méthode.
+- `docs/technical/political-data-quebec-votes-plan.md` - mecanismes reverses et methode.
 - `docs/technical/political-data-sources.md` - inventaire complet des sources.
-- `docs/technical/blog-verification-backlog.md` - registre de vérification (NF-BLOG-007).
+- `docs/technical/blog-verification-backlog.md` - registre de verification (NF-BLOG-007).
