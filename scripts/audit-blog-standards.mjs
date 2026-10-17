@@ -14,7 +14,9 @@
 //   - deep      : >= 1 `> **Approfondir` (FR) / `> **Go deeper` (EN)
 //   - more      : >= 1 `> **Pour aller plus loin` (FR) / `> **Further reading` (EN)
 //   - sources   : >= MIN_SOURCES numbered references, FR and EN
-//   - simulator : >= 1 link to /simulateur (NFW checklist)
+//   - simulator : >= 1 link to /simulateur, REQUIRED only for POLICY_CATEGORIES
+//                 (NFW checklist); culture/media/creation/announcement notes are
+//                 exempt, since a policy simulator there is filler
 //   - content   : FR >= MIN_WORDS_FR words, EN >= MIN_WORDS_EN
 //   - links     : >= 1 internal /blog link and >= 1 /glossaire link
 //
@@ -151,7 +153,7 @@ console.log("");
 if (failed.length === 0) {
   console.log("Aucun ecart dur : toutes les notes de politique citent un simulateur, et toutes sont suffisamment sourcees.");
   if (optionalSimulator.length > 0) {
-    console.log(`(Lien simulateur absent, non requis pour la categorie : ${optionalSimulator.length} note(s) culture/media/annonce.)`);
+    console.log(`(Lien simulateur absent, non requis hors des categories politiques (culture, medias, creation, sante, societe, annonces) : ${optionalSimulator.length} note(s).)`);
   }
   process.exit(0);
 }

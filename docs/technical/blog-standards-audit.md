@@ -45,6 +45,32 @@ passer une note sans profondeur.
   `annihilation-nuance-capitalisme-pensee-binaire`. Aucun ajout n'est justifie :
   l'exemption est volontaire, pas un oubli.
 
+## Portee des regles : les sujets politiques, pas tout le blog
+
+Deux regles du guide de style etaient formulees sans portee, donc lues comme
+universelles : la **connexion au simulateur** et l'**ancrage montrealais**. Elles
+ne s'appliquent qu'aux **sujets politiques** - ceux qui font partie du programme
+politique ou l'enrichiraient - et Montreal n'en est qu'un exemple.
+
+- L'audit `audit-blog-standards.mjs` scope deja le simulateur a `POLICY_CATEGORIES`
+  (Economie politique, Democratie & Societe, Philosophie politique, Travail &
+  Democratie, Justice & Societe, Urbanisme & Societe). Pour toute autre categorie,
+  le lien simulateur est **facultatif** et doit etre justifie par un module qui
+  s'applique reellement : un simulateur de politique dans une note de culture, de
+  medias, de creation ou une annonce est du remplissage, ce que le guide interdit.
+- L'ancrage local (patron 7) suit la meme portee : pertinent sur un sujet
+  politique, decoratif ailleurs. Sur un sujet de culture, une scene montrealaise
+  n'est justifiee que si elle **eclaire** le propos (par exemple une scene de
+  cegep pour la litteratie mediatique), jamais comme ornement.
+- Le texte des regles (AGENTS.md NF-BLOG-001, skill `blog-writing-style` racine
+  et copie projet, `blog-communication-strategies.md`) a ete aligne sur cette
+  portee le 2026-10-16.
+
+Constat de la passe du 2026-10-16 sur 150 notes : **131 notes politiques**, toutes
+avec un lien simulateur ; **19 notes non politiques**, dont **16 sans lien
+simulateur** (conformes, exemptees) et **3 avec un lien** (verifie : le module
+s'applique). Aucune correction d'article n'a ete requise.
+
 ## Pieges rencontres (et corriges)
 
 - **Faux positif de comptage des sources** : un compteur qui ne lisait que les

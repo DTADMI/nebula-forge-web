@@ -148,7 +148,7 @@ Chaque note de blog **doit incarner au moins un** de ces patrons. La plupart des
 
 **Science** : réduction de la distance psychologique (Trope & Liberman) ; pertinence ressentie (NIH ; Freling 2020).
 
-**La recette** : relier systématiquement l'exemple global à la **réalité locale du lecteur** (Montréal, le Québec). « Voici ce que fait Vienne. Voici comment Montréal pourrait l'adapter. » Parler au « vous » - le portefeuille du lecteur, ses services publics, son loyer.
+**La recette** : quand le sujet s'y prête - en particulier un **sujet politique** (programme, services publics, budget, logement, justice) - relier l'exemple global à la **réalité locale du lecteur** (Montréal, le Québec). « Voici ce que fait Vienne. Voici comment Montréal pourrait l'adapter. » Parler au « vous » - le portefeuille du lecteur, ses services publics, son loyer. Sur un sujet de culture, de medias, de creation ou dans une annonce, un ancrage local force releve de la decoration : mieux vaut s'en passer.
 
 **Exemple NFW** : les articles électoraux (« ce que les programmes feraient à votre portefeuille ») incarnent ce patron dès le titre.
 
@@ -220,7 +220,7 @@ Quand un article est écrit ou révisé, vérifier :
 - [ ] La **ligne rouge éthique** est respectée : le texte rend le lecteur plus lucide, pas moins (section 1.1).
 - [ ] La posture est **véridique et objective, explicitement engagée** - pas de fausse neutralité (section 1.2).
 - [ ] La version **FR et la version EN** existent et suivent les mêmes patrons (règle NF-BLOG-001).
-- [ ] L'article **relie** son sujet à au moins un module du simulateur (règle NF-BLOG-001).
+- [ ] **Article politique seulement** (partie du programme politique ou susceptible de l'enrichir) : l'article **relie** son sujet à au moins un module du simulateur **pertinent** (règle NF-BLOG-001). Les sujets de culture, de medias, de creation et les annonces en sont exempts - un simulateur de politique y serait du remplissage, ce que ce guide interdit.
 
 ---
 

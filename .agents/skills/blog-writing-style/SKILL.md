@@ -47,7 +47,7 @@ Every note MUST be grounded in **fresh, sourced research that goes beyond the re
 | 4 | **Récit transportant** (personnage + arc) | Green & Brock (2000), Braddock & Dillard (2016) | Une personne, un arc situation→obstacle→transformation, combiné aux données |
 | 5 | **Chiffre humanisé** (données à échelle humaine) | Paivio (1986), Freling (2020) | Chaque nombre reçoit un traducteur concret : "X fois plus que", durée ressentie, "sur 100" |
 | 6 | **Problème → Agitation → Solution (PAS)** | Kahneman & Tversky (1979) | Problème réel, pourquoi il fait mal/va empirer, puis une alternative chiffrable |
-| 7 | **Ancrage local** (et vous, ici, maintenant) | Trope & Liberman (2010) | Relier l'exemple global à Montréal/Québec/"votre portefeuille" |
+| 7 | **Ancrage local** (et vous, ici, maintenant) | Trope & Liberman (2010) | Sur un sujet politique : relier l'exemple global à Montréal/Québec/"votre portefeuille" |
 | 8 | **Sandwich mémoriel** (primauté-récence) | Murdock (1962) | Idées clés au début ET à la fin, milieu découpé en blocs courts titrés |
 | 9 | **Cadrage "pourquoi ça vous concerne"** | NIH, Petty & Cacioppo (1986) | Répondre dès l'ouverture à "pourquoi moi je devrais lire ça" |
 | 10 | **Simplicité exigeante** (langage clair) | Sweller (1988), Harp & Mayer (1998) | Phrases courtes, zéro jargon sans définition, zéro digression, chunking |
@@ -83,9 +83,9 @@ When writing or revising a blog post, verify ALL of:
 - [ ] Every technical term defined at first use (pattern 10).
 - [ ] Every factual claim has a source in a Sources section.
 - [ ] Ends with a punch (quote, call, vision) - never a weak trail-off (pattern 8).
-- [ ] Connects the topic to at least one simulator module (NFW).
+- [ ] **Political post only** (part of, or enriching, the political program): connects the topic to at least one genuinely relevant simulator module (NFW). Culture, media, creation and announcement posts are exempt - a forced policy simulator there is filler.
 - [ ] FR and EN versions both exist and follow the same patterns (NF-BLOG-001).
-- [ ] Montreal/Quebec local connection is explicit where relevant (pattern 7).
+- [ ] **Political post**: the Montreal/Quebec local connection is explicit (pattern 7). It is not required for culture, media, creation or announcement subjects.
 - [ ] No seductive/off-topic details remain (anti-pattern 1).
 - [ ] Paragraphs 2-4 sentences; bold key phrases; blockquotes for emphasis.
 - [ ] Ethical line respected: the text makes the reader MORE lucid, not less.

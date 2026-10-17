@@ -46,7 +46,7 @@ The blog is **truthful and objective, but explicitly not neutral.** It is, among
 - Every blog post MUST open with a hook (quote, statistic, or vivid image) in the first 3 sentences.
 - Where applicable, posts MUST use the myth-busting format: Ce qu'on nous dit / La realite.
 - Every claim of fact MUST be backed by at least one source in the Sources section.
-- Every post MUST connect its topic to at least one existing or planned simulator module.
+- **Political posts only** (those that belong to, or could enrich, the political program: economy, democracy, justice, work, urbanism, political philosophy) MUST connect their topic to at least one existing or planned simulator module, and MUST make the Montreal/Quebec local connection explicit where it fits. Culture, media, creation and announcement posts are NOT required to: a policy simulator there would be filler, which this guide forbids, and a forced local anchor reads as decoration. A simulator link on a non-political post is allowed only when a module genuinely applies.
 - Every post MUST end with a punchy conclusion - never trail off weakly.
 - Every post MUST have both FR (primary) and EN versions using content and contentEn fields.
 - Paragraphs: 2-4 sentences max. Bold key phrases. Use blockquotes for emphasis.
