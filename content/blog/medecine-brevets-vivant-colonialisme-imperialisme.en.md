@@ -1,0 +1,142 @@
+---
+id: medecine-brevets-vivant-colonialisme-imperialisme
+order: 151
+title: "La médecine sous brevet : éthique, colonisation et clôture du vivant"
+titleEn: "Medicine under patent: ethics, colonization, and the enclosure of the living"
+excerpt: "Le Canada a bâti une usine de vaccins à Montréal pour 126 M$, et elle est restée presque vide. Derrière ce fiasco, une histoire plus longue : une éthique née des atrocités, et des brevets qui transforment le vivant en péage."
+excerptEn: "Canada built a vaccine plant in Montreal for $126M, and it sat almost empty. Behind that failure lies a longer story: an ethics born of atrocity, and patents that turn life itself into a toll."
+category: Économie politique
+date: 2026-10-16
+status: published
+slug: medecine-brevets-vivant-colonialisme-imperialisme
+---
+
+A brand-new plant in Montreal, on the National Research Council site. Ottawa announced it in 2021, at the height of the pandemic: 126 million dollars, a capacity to produce vaccines "made in Canada." It was completed in 2021 and licensed by Health Canada in 2022. And for years it produced almost nothing: the Novavax vaccine it was meant to make never came out at the promised scale.
+
+You may have lived the intimate version of this story. The pharmacist naming a price. The list of covered drugs getting shorter. The question, asked quietly, of whether you can wait. **The medicine is not rare: its price is what makes it rare.**
+
+This article explains how we got here. It starts from a simple fact: medical ethics presents itself as a set of universal principles, while the institution that makes and sells medicines is anything but universal. **Property** decides who heals. Our thread is **enclosure**: after common land, we enclosed knowledge, then molecules, then genes.
+
+## A Montreal scene
+
+The Montreal plant has a name: the Biologics Manufacturing Centre (BMC), on the federal Royalmount site. The official story promised regained vaccine sovereignty. The real story, documented by CBC and by the industry itself, is that of a public building, paid for with taxes, still looking for private partners to fill a capacity it already owns.
+
+The same script played out in Quebec City with **Medicago**, the biotech that made plant-based vaccines. A promising platform, Quebec public support, then a shutdown by its Japanese parent in 2023, citing a COVID vaccine market it judged unfavourable. Scarce skills, partly trained with public money, scattered.
+
+On the other side, there is a reverse Quebec experiment. Since **January 1, 1997**, Quebec has covered its entire population through a drug insurance regime, mixed (public and private) but **universal** - a configuration unique in North America. It is proof that a political choice can, at least partly, take medicine out of a purely commercial relation.
+
+That contrast is the whole article: Quebec knows how to finance access, but it did not know how, or did not want, to keep the **capacity to produce**. And whoever produces decides.
+
+> **Go deeper: the BMC, a textbook case of sovereignty handed to the private sector**
+>
+> The Biologics Manufacturing Centre cost about 126 million Canadian dollars and was licensed by Health Canada in 2022. Its only announced manufacturing deal, with Novavax, did not lead to large-scale dose production. The point is not that the state always fails: it is that a public tool **without a public industrial policy** becomes a shell that the market fills only when it finds its interest. The lesson is not "the state is bad," it is "a public tool delivered to the private sector stays empty."
+
+## An ethics born of atrocity
+
+Modern medical ethics does not come from a wise moment of reflection. It comes from a series of crimes.
+
+The **Nuremberg Code** (1947) was born from the trial of Nazi doctors. The **Declaration of Helsinki** (1964) set the principles of research on human beings. The **Belmont Report** (1979) answered, in the United States, the Tuskegee study (1932-1972), where Black men with syphilis were left untreated in the name of science. And we now know the same public health service inoculated venereal diseases into prisoners and soldiers in **Guatemala** between 1946 and 1948.
+
+Everywhere, the same pattern: bodies judged **less important** than knowledge. In the United States, **Henrietta Lacks's** cells, taken in 1951 without consent, funded research fortunes while her family benefited nothing for decades. In the colonies, experiments were run on local populations, drugs were tested, people were sterilized in the name of eugenics.
+
+Keep the structure in mind, because it returns everywhere: medical ethics is a **reaction to atrocity**, never an advance. It mainly protects people *perceived* as vulnerable; as soon as a population is constructed as inferior, the principles slip.
+
+## The patent as an enclosure of the living
+
+Here is the legal frame of everything else: the **TRIPS** agreement, signed in Marrakech in 1994, requires every member of the World Trade Organization to recognize patents on medicines. Before, countries like India or Brazil did not patent pharmaceutical products. After, they did.
+
+A patent is presented as a reward for innovation. It is also, more plainly, an **enclosure**: a right to forbid others from producing. Common land had already been enclosed in Europe, turning peasants into wage earners. Knowledge, seeds, and now molecules and genes have been enclosed in turn.
+
+This enclosure has a name when it targets Indigenous knowledge: **biopiracy**. Indian neem, turmeric, Amazonian ayahuasca, basmati rice have all been the target of patents filed on uses known for centuries, sometimes millennia. Communities had to pay lawyers to recover what they had never given up. The **Nagoya Protocol** (2010) tries to set benefit sharing, but it rests on the goodwill of states and companies.
+
+> **Go deeper: enclosure, from land to genome**
+>
+> The word is not a vague metaphor. Karl Polanyi showed, in *The Great Transformation* (1944), how turning common land into a commodity dislocated societies. David Harvey extended the idea with "accumulation by dispossession." The patent on life is the contemporary version of that movement.
+>
+> India provided a decisive counter-example. In 2013, its Supreme Court refused Novartis's patent on Glivec (imatinib), on the grounds that the new crystalline form did not add sufficient **therapeutic efficacy** (Section 3(d) of Indian law): it was a form of **evergreening**, the technique that extends a monopoly by changing a detail. India thus protected generic manufacturing that today treats a large share of the Global South. Enclosure is never final: the law can reopen it.
+>
+> - See [the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
+
+## Colonial medicine
+
+Medicine did not merely accompany colonization: it was one of its tools. "Tropical medicine" served to protect settlers and soldiers, not the colonized. The **sanitary cordon** locked down entire populations. Colonial research institutes built careers on colonized bodies, and eugenics fed sterilization laws on several continents.
+
+That logic did not die with formal empires. It changed clothes. Today knowledge and data leave the South to be transformed in the North, then sold back to the South as patented medicines. Clinical trials move to countries where standards are looser and populations more compliant. A 1996 Pfizer trial on children during a meningitis epidemic in Nigeria remains a textbook case of that asymmetry.
+
+Colonial medicine left a precise legacy: health systems oriented toward the diseases of the rich, a legitimate distrust of medical institutions, and a structural **dependence** on Northern producers.
+
+## Price as rationing
+
+With a patent, price does not follow the cost of production: it follows what the market can pay. That is how an anti-HIV treatment cost about **$10,000 US per person per year** in 2000, before generic competition pushed it down to roughly **$100** in the 2010s - a fall of about 99% (MSF). The cost of research had not changed: only the monopoly had been lifted.
+
+| Marker | Value | Period |
+| --- | --- | --- |
+| First-line anti-HIV treatment | ~$10,000 US/person/year → ~$100 US | 2000 → 2010s |
+| The 39 firms' lawsuit against South Africa | dropped after 3 years | 1998-2001 |
+| COVID vaccine doses in low-income countries | ~1.5 doses per 100 people | Sept. 2021 |
+| COVID vaccine doses in high-income countries | ~100 doses per 100 people | Sept. 2021 |
+
+In **1998**, thirty-nine pharmaceutical companies sued South Africa to block a law allowing the purchase of medicines at the best price. Faced with global outrage and a campaign led notably by the **Treatment Action Campaign**, they withdrew their suit on **April 19, 2001**. That same year, the Doha Declaration recalled that public health takes precedence over patents. The price was not a fatality: it was a balance of forces.
+
+Then came COVID-19. In September 2021, of 5.5 billion doses administered worldwide, **80%** had gone to high- and upper-middle-income countries, while low-income countries were at about **1.5 doses per 100 people** (WHO). A proposal for a temporary patent waiver, led by India and South Africa, was buried in a minimal compromise. People spoke, without exaggeration, of **vaccine apartheid**.
+
+Opium shows the other face of the same mechanism. In 1996, Purdue Pharma launched OxyContin with the largest marketing campaign in pharmaceutical history, downplaying the risk of addiction. The result is a crisis that has killed more than 600,000 people. Profit was privatized, deaths socialized.
+
+## What has been tried elsewhere
+
+The market is not the only model, and history offers several, with their successes and failures.
+
+- **India and Brazil** built a generics industry and produced anti-HIV drugs for millions, relying on patent flexibility. The result: lives saved, but also quality questions and constant pressure from large laboratories.
+- **Thailand** issued, in 2006 and 2007, compulsory licences for anti-HIV drugs and an antiplatelet drug, in the name of its public regime. Firms retaliated with trade pressure. The lesson: a state can reopen the enclosure, but it pays the political price.
+- **Cuba** developed a public biotechnology industry and sends medical brigades, the **Henry Reeve** brigades, into epidemics worldwide. A success in access and public health, but a model carried by an authoritarian state with restricted freedoms: one can recognize the health outcome without absolving the regime.
+- **China** in the 1960s-1980s trained "barefoot doctors" who brought primary care to hundreds of millions of rural people. The system was largely dismantled with market reforms: health became a commodity, and access inequalities exploded.
+- **Alma-Ata** in 1978 (WHO/UNICEF) proclaimed health a "fundamental right" and primary care the path. From the 1980s, the World Bank and philanthropy pushed a "selective" version, apparently cheaper, which weakened public systems - a classic case of a regressive reform imposed from outside.
+
+There are also hybrid tools: the **Global Fund**, the **Medicines Patent Pool** (which negotiates voluntary licences for low-income countries), or Thomas Pogge's **Health Impact Fund**, which would reward innovation according to its health impact rather than its sales. Each has limits: voluntary licences cover only the drugs firms agree to release, and the HIF remains a largely untested proposal.
+
+> **Go deeper: philanthropy as a substitute for law**
+>
+> When the Gates Foundation buys vaccines and funds vertical programs, it does real, immediate good. But it also occupies the space that **public systems** and a binding **international rule** should hold. Private generosity remains revocable, selective, and unaccountable to the populations concerned. That is the difference between a right and a handout.
+
+## Sanitary imperialism
+
+Imperialism today does not take the form of a warship landing a vaccine. It takes the form of **price**, **debt**, **trade agreements** and **intellectual property**. The structural adjustment policies of the 1980s forced countries to cut public health spending, while patents guaranteed rents to Northern producers.
+
+Global health governance remains largely controlled by the best-endowed states and interests. The WHO depends on them for funding. Negotiations on a pandemic treaty stall on financing and technology sharing. **Regional manufacturing** - the WHO/Medicines Patent Pool mRNA hub at Afrigen in Cape Town, launched in June 2021 - advances slowly: first technology transfer in 2024, fifteen partners in 2025. It is a real breach, but a breach that hits the same wall: the enclosure of patents and know-how.
+
+## Our limits
+
+We are not saying that private pharmaceutical research produces nothing. It has produced essential medicines, and claiming otherwise would be false. Nor are we saying that all patents are harmful: a patent can, in some cases, finance costly development.
+
+Our argument is more precise. The problem is not that there is a reward for innovation; it is that this reward is **a monopoly right** that organizes rationing through price. The problem is not only yesterday's colonial medicine, it is its **structure** surviving in patents, data and supply chains.
+
+Nor do we claim the alternatives are spotless. Cuba is authoritarian, India has weaknesses in quality control, Thailand suffered retaliation, and Soviet public health produced as much rigidity as access. An honest analysis must hold both ends.
+
+Finally, our enclosure metaphor has a limit: one cannot "give back" a patent the way one gives back land. Reopening the enclosure of the living requires something other than nationalization: compulsory licences, public funding of research, data sharing, and a binding international rule. That is harder than a slogan.
+
+> **Further reading**
+>
+> - [NFW glossary: commons](/glossaire#commons), [public ownership](/glossaire#nationalization) and [ideology](/glossaire#ideology).
+> - [Capitalism and the medical system](/blog/capitalisme-sante-systeme-medical), [task redistribution and professional monopolies in health](/blog/repartition-taches-monopoles-professionnels-sante) and [the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
+
+## Conclusion: unenclosing the living
+
+Back to Montreal, to the federal building on Royalmount.
+
+A public tool, empty. A few kilometres away, a drug insurance regime that has covered everyone since 1997. Both exist in the same province, at the same time. So it is not a question of means or fate: it is a question of **balances of forces** and choices. One can cover people without producing medicines; one can build a plant without a policy to fill it. One can also decide that healing is not a toll.
+
+Medical ethics was born in response to atrocities. The question today is whether it will settle for managing consequences, or whether it will attack the cause: an institution that turns life into private property. Enclosure is not a natural fact. It was set by laws. It can be reopened by laws.
+
+Next time someone explains that a medicine is expensive "because research is costly," ask: **expensive for whom, and costly because of whom?**
+
+## Explore in the simulator
+
+This is not a problem of bad people, it is a problem of rules. The rules of property, financing and production decide who heals.
+
+In our [federal simulator](/simulateur-federal), the **Health (hospitals & care)** module shows what public stewardship of infrastructure changes. The **commons** module shows how to take knowledge out of the market without destroying it. The **Health cooperative** shows a collective path between the state and the firm. The **CSGU** module shows what research becomes when researchers are funded outside the patent - and are therefore free to study what heals rather than what sells.
+
+👉 **[Open the simulator](/simulator)**
+
+---
+
+**Sources**: CBC News, "Trudeau's promised made-in-Canada vaccine plant hasn't produced any shots," 2024, and BIOTECanada, "Three years and waiting for Canada's made-in-Montreal COVID shot," 2024 · Medicago Inc. (shutdown announced by Mitsubishi Chemical Group, 2023) · Pomey and Forest, "Public/Private Partnerships for Prescription Drug Coverage: Policy Lessons from Quebec," *Healthcare Policy*, 2007, and Fraser Institute, "Lessons from the Quebec universal prescription drug insurance program," 2020 · Nuremberg Code, 1947 · World Medical Association, *Declaration of Helsinki*, 1964 (revised) · *Belmont Report*, 1979 · CDC, Tuskegee study (1932-1972) · Reverby and Britannica, Guatemala syphilis experiments (1946-1948) · Rebecca Skloot, *The Immortal Life of Henrietta Lacks*, Crown, 2010 · WTO, TRIPS Agreement (1994) and Doha Declaration (2001) · MSF Access, "South Africa: Big Pharma Backs Down," 2001, and *New York Times*, "Drug Makers Drop South Africa Suit Over Aids Medicine," April 20, 2001 · MSF, *Untangling the Web of Antiretroviral Price Reductions*, 18th ed., and UNAIDS, "Big drops in the cost of antiretroviral medicines," 2021 · *Globalization and Health*, "To patent or not to patent? The case of Novartis' cancer drug Glivec in India," 2014, and Supreme Court of India, *Novartis AG v. Union of India*, 2013 · Stanford GSB, "Compulsory Licensing, Thailand, and Abbott Laboratories," 2007 · WHO, "Leaders make urgent call to accelerate vaccination globally and in Africa," September 14, 2021, and *The Lancet*, "Vaccine apartheid: global cooperation and equity," 2022 · WHO, mRNA technology transfer programme (Afrigen, Cape Town, 2021-) · Convention on Biological Diversity and Nagoya Protocol (2010) · Vandana Shiva, *Biopiracy: The Plunder of Nature and Knowledge*, South End Press, 1997 · PBS Frontline, "Inside the Aggressive Marketing of OxyContin," and *Journal of Public Health Policy*, "Networked narratives: Purdue Pharmaceuticals," 2025 · WHO/UNICEF, Alma-Ata Declaration, 1978 · WHO, Essential Medicines List, 1977 · Thomas Pogge, "The Health Impact Fund," *Cambridge Quarterly of Healthcare Ethics*, 2008 · Karl Polanyi, *The Great Transformation*, 1944 · David Harvey, *The New Imperialism*, 2003 (accumulation by dispossession).

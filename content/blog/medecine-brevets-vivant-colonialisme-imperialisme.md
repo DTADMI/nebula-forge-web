@@ -1,0 +1,142 @@
+---
+id: medecine-brevets-vivant-colonialisme-imperialisme
+order: 151
+title: "La médecine sous brevet : éthique, colonisation et clôture du vivant"
+titleEn: "Medicine under patent: ethics, colonization, and the enclosure of the living"
+excerpt: "Le Canada a bâti une usine de vaccins à Montréal pour 126 M$, et elle est restée presque vide. Derrière ce fiasco, une histoire plus longue : une éthique née des atrocités, et des brevets qui transforment le vivant en péage."
+excerptEn: "Canada built a vaccine plant in Montreal for $126M, and it sat almost empty. Behind that failure lies a longer story: an ethics born of atrocity, and patents that turn life itself into a toll."
+category: Économie politique
+date: 2026-10-16
+status: published
+slug: medecine-brevets-vivant-colonialisme-imperialisme
+---
+
+Une usine flambant neuve, à Montréal, sur le site du Conseil national de recherches. Ottawa l'annonce en 2021, en pleine pandémie : 126 millions de dollars, une capacité de production de vaccins « faite au Canada ». Elle est terminée en 2021, homologuée par Santé Canada en 2022. Et pendant des années, elle n'a pratiquement rien produit : le vaccin de Novavax qu'elle devait fabriquer n'y a jamais vu le jour à l'échelle promise.
+
+Vous en avez peut-être vécu la version intime. Le pharmacien qui annonce le prix. La liste des médicaments couverts qui se raccourcit. La question, posée à voix basse, de savoir si vous pouvez attendre. **Le médicament n'est pas rare : c'est son prix qui le rend rare.**
+
+Cet article raconte comment on en est arrivé là. Il part d'un fait simple : l'éthique médicale se présente comme un ensemble de principes universels, alors que l'institution qui fabrique et vend les médicaments, elle, est tout sauf universelle. C'est la **propriété** qui décide qui guérit. Notre fil rouge est **l'enclosure** : après les terres communes, on a clôturé le savoir, puis les molécules, puis les gènes.
+
+## Une scène montréalaise
+
+L'usine de Montréal a un nom : le Centre de production de produits biologiques (CPPB), sur le site fédéral du chemin Royalmount. Le récit officiel promettait une souveraineté vaccinale retrouvée. Le récit réel, documenté par CBC et le secteur lui-même, est celui d'un bâtiment public, financé à même les impôts, qui cherche encore des partenaires privés pour remplir une capacité qu'il possède déjà.
+
+Le même scénario s'est joué à Québec avec **Medicago**, la biotech qui produisait des vaccins à base de plantes. Plateforme prometteuse, soutien public québécois, puis arrêt des activités par sa maison mère japonaise en 2023, invoquant un marché du vaccin COVID jugé défavorable. Des compétences rares, formées en partie avec de l'argent public, se sont dispersées.
+
+En face, il existe une expérience québécoise inverse. Depuis le **1er janvier 1997**, le Québec couvre toute sa population par un régime d'assurance médicaments, mixte (public et privé) mais **universel** - une configuration unique en Amérique du Nord. C'est la démonstration qu'un choix politique peut, au moins en partie, sortir le médicament du seul rapport marchand.
+
+Ce contraste est tout l'article : le Québec sait financer l'accès, mais il n'a pas su, ou pas voulu, garder la **capacité de produire**. Or, qui produit décide.
+
+> **Approfondir : le CPPB, un cas d'école de la souveraineté confiée au privé**
+>
+> Le Centre de production de produits biologiques a coûté environ 126 millions de dollars canadiens et a été homologué par Santé Canada en 2022. Sa seule entente de fabrication annoncée, avec Novavax, n'a pas débouché sur la production de doses à grande échelle. Le point n'est pas que l'État échoue toujours : c'est qu'un outil public **sans politique industrielle publique** devient une coquille que le marché ne remplit que s'il y trouve son intérêt. La leçon n'est pas « l'État est mauvais », c'est « un outil public livré au privé reste vide ».
+
+## Une éthique née de l'atrocité
+
+L'éthique médicale moderne ne vient pas d'un sage moment de réflexion. Elle vient d'une suite de crimes.
+
+Le **Code de Nuremberg** (1947) naît du procès des médecins nazis. La **Déclaration d'Helsinki** (1964) fixe les principes de la recherche sur des êtres humains. Le **Rapport Belmont** (1979) répond, aux États-Unis, à l'étude de Tuskegee (1932-1972), où l'on a laissé des hommes noirs syphilitiques se passer de traitement au nom de la science. Et l'on sait aujourd'hui que le même service de santé publique a inoculé des maladies vénériennes à des prisonniers et des soldats au **Guatemala** entre 1946 et 1948.
+
+Partout, le même schéma : des corps jugés **moins importants** que la connaissance. Aux États-Unis, les cellules d'**Henrietta Lacks**, prélevées en 1951 sans consentement, ont fait la fortune de la recherche sans que sa famille en bénéficie pendant des décennies. Dans les colonies, on expérimente sur les populations locales, on teste des médicaments, on stérilise au nom de l'eugénisme.
+
+Retenez la structure, car elle revient partout : l'éthique médicale est une **réaction à l'atrocité**, jamais une avance. Elle protège surtout des personnes *perçues* comme vulnérables ; dès qu'une population est construite comme inférieure, les principes glissent.
+
+## Le brevet comme clôture du vivant
+
+Voici le cadre juridique de tout le reste : l'accord **ADPIC** (TRIPS), signé à Marrakech en 1994, impose à tous les membres de l'Organisation mondiale du commerce de reconnaître des brevets sur les médicaments. Avant, des pays comme l'Inde ou le Brésil ne brevetaient pas les produits pharmaceutiques. Après, si.
+
+Un brevet est présenté comme une récompense pour l'innovation. C'est aussi, plus prosaïquement, une **clôture** : un droit d'interdire aux autres de produire. On avait déjà clôturé les terres communes en Europe, transformant des paysans en salariés. On a ensuite clôturé le savoir-faire, les semences, et aujourd'hui les molécules et les gènes.
+
+Cette clôture a un nom quand elle vise les savoirs autochtones : la **biopiraterie**. Le neem indien, le curcuma, l'ayahuasca amazonienne, le basmati ont tous été la cible de brevets déposés sur des usages connus depuis des siècles, parfois millénaires. Des communautés ont dû payer des avocats pour récupérer ce qu'elles n'avaient jamais cédé. Le **Protocole de Nagoya** (2010) tente de poser un partage des bénéfices, mais il repose sur le bon vouloir des États et des entreprises.
+
+> **Approfondir : la clôture, de la terre au génome**
+>
+> Le mot n'est pas une métaphore vague. Karl Polanyi a montré, dans *La grande transformation* (1944), comment la transformation des terres communes en marchandise a disloqué les sociétés. David Harvey a prolongé l'idée avec l'« accumulation par dépossession ». Le brevet sur le vivant est la version contemporaine de ce mouvement.
+>
+> L'Inde en a fourni un contre-exemple décisif. En 2013, sa Cour suprême a refusé le brevet sur le Glivec (imatinib) de Novartis, au motif que la nouvelle forme cristalline n'apportait pas d'**efficacité thérapeutique** suffisante (article 3(d) de la loi indienne) : c'était une forme d'**evergreening**, cette technique qui prolonge un monopole en changeant un détail. L'Inde a ainsi protégé la fabrication de génériques qui soignent aujourd'hui une large part du Sud. La clôture n'est jamais définitive : le droit peut la rouvrir.
+>
+> - Voir [l'enclosure des communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
+
+## La médecine coloniale
+
+La médecine n'a pas seulement accompagné la colonisation : elle a été un de ses outils. La « médecine tropicale » a servi à protéger les colons et les soldats, pas les colonisés. Le **cordon sanitaire** a enfermé des populations entières. Les instituts de recherche coloniaux ont bâti des carrières sur des corps colonisés, et l'eugénisme a nourri des lois de stérilisation sur plusieurs continents.
+
+Cette logique n'est pas morte avec les empires formels. Elle a changé de costume. Aujourd'hui, le savoir et les données sortent du Sud pour être transformés au Nord, puis revendus au Sud sous forme de médicaments brevetés. Les essais cliniques se déplacent vers les pays où les normes sont plus souples et les populations plus dociles. Un essai mené en 1996 au Nigeria par Pfizer sur des enfants pendant une épidémie de méningite reste un cas d'école de cette asymétrie.
+
+Le colonialisme médical a produit un héritage précis : des systèmes de santé orientés vers les maladies des riches, une méfiance légitime envers l'institution médicale, et une **dépendance** structurelle à l'égard des producteurs du Nord.
+
+## Le prix comme rationnement
+
+Avec un brevet, le prix n'obéit pas au coût de production : il obéit à ce que le marché peut payer. C'est ainsi qu'un traitement anti-VIH coûtait, en 2000, environ **10 000 dollars US par personne et par an**, avant que la concurrence des génériques ne le fasse tomber jusqu'à environ **100 dollars** dans les années 2010 - une chute de l'ordre de 99 % (MSF). Le coût de recherche n'avait pas changé : seul le monopole avait été levé.
+
+| Repère | Valeur | Période |
+| --- | --- | --- |
+| Traitement anti-VIH de première ligne | ~10 000 $US/personne/an → ~100 $US | 2000 → années 2010 |
+| Poursuite des 39 firmes contre l'Afrique du Sud | abandonnée après 3 ans | 1998-2001 |
+| Doses de vaccin COVID dans les pays à faible revenu | ~1,5 dose pour 100 habitants | sept. 2021 |
+| Doses de vaccin COVID dans les pays à haut revenu | ~100 doses pour 100 habitants | sept. 2021 |
+
+En **1998**, trente-neuf compagnies pharmaceutiques attaquent l'Afrique du Sud pour empêcher une loi autorisant l'achat de médicaments au meilleur prix. Devant l'indignation mondiale et une campagne menée notamment par la **Treatment Action Campaign**, elles retirent leur plainte le **19 avril 2001**. La même année, la Déclaration de Doha rappelle que la santé publique prime sur les brevets. Le prix n'était pas une fatalité : c'était un rapport de forces.
+
+Puis vint le COVID-19. En septembre 2021, sur 5,5 milliards de doses administrées dans le monde, **80 %** l'avaient été dans les pays à revenu élevé ou intermédiaire supérieur, tandis que les pays à faible revenu en étaient à environ **1,5 dose pour 100 habitants** (OMS). Une proposition de levée temporaire des brevets, portée par l'Inde et l'Afrique du Sud, a été enterrée dans un compromis minimal. On a parlé, sans exagérer, d'**apartheid vaccinal**.
+
+L'opium montre l'autre face du même mécanisme. En 1996, Purdue Pharma lance l'OxyContin avec la plus grande campagne marketing de l'histoire pharmaceutique, en minimisant le risque de dépendance. Le résultat est une crise qui a fait plus de 600 000 morts. Le profit a été privatisé, les morts socialisées.
+
+## Ce qu'on a essayé ailleurs
+
+Le marché n'est pas le seul modèle, et l'histoire en offre plusieurs, avec leurs réussites et leurs échecs.
+
+- **L'Inde et le Brésil** ont construit une industrie de génériques et produit des anti-VIH pour des millions de personnes, en s'appuyant sur la flexibilité des brevets. Résultat : des vies sauvées, mais aussi des questions de qualité et une pression constante des grands laboratoires.
+- **La Thaïlande** a émis, en 2006 et 2007, des licences obligatoires pour des anti-VIH et un antiplaquettaire, au nom de son régime public. Les firmes ont répliqué par des pressions commerciales. La leçon : un État peut rouvrir la clôture, mais il paie le prix politique.
+- **Cuba** a développé une industrie biotechnologique publique et envoie des brigades médicales, les **Henry Reeve**, dans les épidémies du monde entier. Succès d'accès et de santé publique, mais modèle porté par un État autoritaire aux libertés restreintes : on peut reconnaître le résultat sanitaire sans absoudre le régime.
+- **La Chine** des années 1960-1980 a formé des « médecins aux pieds nus » qui ont porté des soins primaires à des centaines de millions de ruraux. Le système a été largement démantelé avec les réformes de marché : la santé est devenue une marchandise, et les inégalités d'accès ont explosé.
+- **L'Alma-Ata** de 1978 (OMS/UNICEF) proclame la santé « droit fondamental » et les soins primaires comme voie. Dès les années 1980, la Banque mondiale et la philanthropie poussent une version « sélective », moins coûteuse en apparence, qui affaiblit les systèmes publics - un exemple classique de réforme régressive imposée de l'extérieur.
+
+Il existe aussi des outils hybrides : le **Fonds mondial**, le **Medicines Patent Pool** (qui négocie des licences volontaires pour les pays à revenu faible), ou le **Health Impact Fund** de Thomas Pogge, qui rémunérerait l'innovation selon son impact sanitaire plutôt que selon les ventes. Chacun a ses limites : les licences volontaires ne couvrent que les médicaments que les firmes acceptent de lâcher, et le HIF reste une proposition largement non testée.
+
+> **Approfondir : la philanthropie comme substitut du droit**
+>
+> Quand la fondation Gates achète des vaccins et finance des programmes verticaux, elle fait un bien réel et immédiat. Mais elle occupe aussi l'espace que devraient tenir des **systèmes publics** et une **règle internationale** contraignante. Une générosité privée reste révocable, sélective et non redevable devant les populations concernées. C'est la différence entre un droit et une aumône.
+
+## L'impérialisme sanitaire
+
+L'impérialisme, aujourd'hui, ne prend pas la forme d'une flotte de guerre qui débarque un vaccin. Il prend la forme du **prix**, de la **dette**, des **accords commerciaux** et de la **propriété intellectuelle**. Les politiques d'ajustement structurel des années 1980 ont forcé des pays à réduire leurs dépenses publiques de santé, tandis que les brevets garantissaient des rentes aux producteurs du Nord.
+
+La gouvernance mondiale de la santé reste largement contrôlée par les États et les intérêts les mieux dotés. L'OMS en dépend pour son financement. Les négociations sur un traité pandémique achoppent sur le financement et sur le partage des technologies. La **fabrication régionale** - le hub ARNm d'Afrigen au Cap, lancé en juin 2021 par l'OMS et le Medicines Patent Pool - avance lentement : premier transfert de technologie en 2024, quinze partenaires en 2025. C'est une brèche réelle, mais une brèche qui se heurte au même obstacle : la clôture des brevets et des savoir-faire.
+
+## Nos limites
+
+Nous ne disons pas que la recherche pharmaceutique privée ne produit rien. Elle a produit des médicaments essentiels, et prétendre le contraire serait faux. Nous ne disons pas non plus que tous les brevets sont nuisibles : un brevet peut, dans certains cas, financer un développement coûteux.
+
+Notre argument est plus précis. Le problème n'est pas qu'il existe une récompense pour l'innovation ; c'est que cette récompense soit **un droit de monopole** qui organise le rationnement par le prix. Le problème n'est pas la médecine coloniale d'hier seulement, c'est sa **structure** qui survit dans les brevets, les données et les chaînes d'approvisionnement.
+
+Nous ne prétendons pas non plus que les alternatives soient sans tache. Cuba est autoritaire, l'Inde a ses fragilités de contrôle qualité, la Thaïlande a subi des représailles, et la santé publique soviétique a produit autant de rigidité que d'accès. Une analyse honnête doit tenir les deux bouts.
+
+Enfin, notre métaphore de l'enclosure a une limite : on ne peut pas « rendre » un brevet comme on rend une terre. Rouvrir la clôture du vivant demande autre chose que la nationalisation : des licences obligatoires, un financement public de la recherche, un partage des données, et une règle internationale contraignante. C'est plus difficile qu'un slogan.
+
+> **Pour aller plus loin**
+>
+> - [Glossaire NFW : communs](/glossaire#commons), [propriété publique](/glossaire#nationalization) et [idéologie](/glossaire#ideology).
+> - [Le capitalisme et le système médical](/blog/capitalisme-sante-systeme-medical), [la répartition des tâches et les monopoles professionnels en santé](/blog/repartition-taches-monopoles-professionnels-sante) et [l'enclosure des communs](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
+
+## Conclusion : déclôturer le vivant
+
+Revenons à Montréal, au bâtiment fédéral du chemin Royalmount.
+
+Un outil public, vide. À quelques kilomètres, un régime d'assurance médicaments qui couvre tout le monde depuis 1997. Les deux existent dans la même province, au même moment. Ce n'est donc pas une question de moyens ni de fatalité : c'est une question de **rapports de forces** et de choix. On peut couvrir les gens sans produire les médicaments ; on peut bâtir une usine sans politique pour la remplir. On peut aussi décider que guérir n'est pas un péage.
+
+L'éthique médicale est née en réponse à des atrocités. La question, aujourd'hui, est de savoir si elle se contentera de gérer les conséquences, ou si elle s'attaquera à la cause : une institution qui transforme le vivant en propriété privée. La clôture n'est pas un fait naturel. Elle a été posée par des lois. Elle peut être rouverte par des lois.
+
+La prochaine fois qu'on vous expliquera qu'un médicament coûte cher « parce que la recherche est coûteuse », demandez : **cher pour qui, et coûteux par la faute de qui ?**
+
+## Explorez dans le simulateur
+
+Ce n'est pas un problème de mauvaises personnes, c'est un problème de règles. Les règles de propriété, de financement et de production décident qui guérit.
+
+Dans notre [simulateur fédéral](/simulateur-federal), le module **Santé (hôpitaux & soins)** montre ce que change une prise en charge publique de l'infrastructure. Le module **communs** montre comment sortir un savoir du marché sans le détruire. La **Coopérative de santé** montre une voie collective entre l'État et la firme. Le module **CSGU** montre ce que devient la recherche quand les chercheur·euse·s sont financé·e·s hors du brevet - donc libres de chercher ce qui soigne plutôt que ce qui vend.
+
+👉 **[Accéder au simulateur](/simulator)**
+
+---
+
+**Sources** : CBC News, « Trudeau's promised made-in-Canada vaccine plant hasn't produced any shots », 2024, et BIOTECanada, « Three years and waiting for Canada's made-in-Montreal COVID shot », 2024 · Medicago Inc. (fin des activités annoncée par Mitsubishi Chemical Group, 2023) · Pomey et Forest, « Public/Private Partnerships for Prescription Drug Coverage: Policy Lessons from Quebec », *Healthcare Policy*, 2007, et Institut Fraser, « Lessons from the Quebec universal prescription drug insurance program », 2020 · Code de Nuremberg, 1947 · Association médicale mondiale, *Déclaration d'Helsinki*, 1964 (révisée) · *Rapport Belmont*, 1979 · CDC, étude de Tuskegee (1932-1972) · Reverby et Britannica, expériences de syphilis au Guatemala (1946-1948) · Rebecca Skloot, *The Immortal Life of Henrietta Lacks*, Crown, 2010 · OMC, accord ADPIC (1994) et Déclaration de Doha (2001) · MSF Access, « South Africa: Big Pharma Backs Down », 2001, et *New York Times*, « Drug Makers Drop South Africa Suit Over Aids Medicine », 20 avril 2001 · MSF, *Untangling the Web of Antiretroviral Price Reductions*, 18e éd., et UNAIDS, « Big drops in the cost of antiretroviral medicines », 2021 · *Globalization and Health*, « To patent or not to patent? The case of Novartis' cancer drug Glivec in India », 2014, et Cour suprême de l'Inde, *Novartis AG v. Union of India*, 2013 · Stanford GSB, « Compulsory Licensing, Thailand, and Abbott Laboratories », 2007 · OMS, « Leaders make urgent call to accelerate vaccination globally and in Africa », 14 septembre 2021, et *The Lancet*, « Vaccine apartheid: global cooperation and equity », 2022 · OMS, programme de transfert de technologie ARNm (Afrigen, Le Cap, 2021-) · Convention sur la diversité biologique et Protocole de Nagoya (2010) · Vandana Shiva, *Biopiracy: The Plunder of Nature and Knowledge*, South End Press, 1997 · PBS Frontline, « Inside the Aggressive Marketing of OxyContin », et *Journal of Public Health Policy*, « Networked narratives: Purdue Pharmaceuticals », 2025 · OMS/UNICEF, Déclaration d'Alma-Ata, 1978 · OMS, Liste des médicaments essentiels, 1977 · Thomas Pogge, « The Health Impact Fund », *Cambridge Quarterly of Healthcare Ethics*, 2008 · Karl Polanyi, *La grande transformation*, 1944 · David Harvey, *Le nouvel impérialisme*, 2003 (accumulation par dépossession).
