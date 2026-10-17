@@ -15,21 +15,21 @@ canonique** copié depuis `ascent-legacy`.
 
 ## État dans NFW
 
-| Élément | État |
-| --- | --- |
-| Lecteur accessible en tête de note | ✅ `components/blog/blog-audio-player.tsx` |
-| Synthèse vocale du navigateur (seul moteur) | ✅ aucune génération, aucun fichier, aucun stockage |
-| Lecture : vitesse, voix, volume, tonalité | ✅ + mémorisés |
-| Surbrillance du mot lu | ✅ API CSS Custom Highlight |
-| Reprendre au clic sur un mot / lire la sélection | ✅ |
-| Clavier (phrase, paragraphe, vitesse, suivi, focus) | ✅ |
-| Suivi du défilement activable | ✅ |
-| Avance rapide + position mémorisée par article | ✅ |
-| Minuteur de sommeil | ✅ arrêt en fin de phrase |
-| Confort de lecture (taille, interligne, espacement, thèmes, focus) | ✅ |
-| Temps restant estimé | ✅ |
-| Fichier pré-généré | ❌ retiré (coût de stockage non justifié) |
-| Matrice navigateurs (Chromium, Firefox, WebKit, mobile) | ✅ `e2e/blog-audio.spec.ts` |
+| Élément                                                            | État                                                |
+| ------------------------------------------------------------------ | --------------------------------------------------- |
+| Lecteur accessible en tête de note                                 | ✅ `components/blog/blog-audio-player.tsx`          |
+| Synthèse vocale du navigateur (seul moteur)                        | ✅ aucune génération, aucun fichier, aucun stockage |
+| Lecture : vitesse, voix, volume, tonalité                          | ✅ + mémorisés                                      |
+| Surbrillance du mot lu                                             | ✅ API CSS Custom Highlight                         |
+| Reprendre au clic sur un mot / lire la sélection                   | ✅                                                  |
+| Clavier (phrase, paragraphe, vitesse, suivi, focus)                | ✅                                                  |
+| Suivi du défilement activable                                      | ✅                                                  |
+| Avance rapide + position mémorisée par article                     | ✅                                                  |
+| Minuteur de sommeil                                                | ✅ arrêt en fin de phrase                           |
+| Confort de lecture (taille, interligne, espacement, thèmes, focus) | ✅                                                  |
+| Temps restant estimé                                               | ✅                                                  |
+| Fichier pré-généré                                                 | ❌ retiré (coût de stockage non justifié)           |
+| Matrice navigateurs (Chromium, Firefox, WebKit, mobile)            | ✅ `e2e/blog-audio.spec.ts`                         |
 
 ## Comment fonctionne la synthèse vocale
 
@@ -94,13 +94,13 @@ points de re-export, pour ne pas casser les imports existants ni les tests.
 `components/blog/blog-audio-player.tsx`, client, **sans dépendance UI** (boutons
 HTML natifs + Tailwind) pour rester copiable partout. Props :
 
-| Prop | Rôle |
-| --- | --- |
-| `text` | Texte brut de la note ; rien ne s'affiche si vide |
-| `lang` | `fr` ou `en`, pour choisir une voix correspondante |
-| `title` | Libellé visible |
-| `speeds` | Vitesses, par défaut `0,75 / 1 / 1,25 / 1,5 / 2` |
-| `labels` | Remplacement de chaque libellé (i18n) |
+| Prop     | Rôle                                               |
+| -------- | -------------------------------------------------- |
+| `text`   | Texte brut de la note ; rien ne s'affiche si vide  |
+| `lang`   | `fr` ou `en`, pour choisir une voix correspondante |
+| `title`  | Libellé visible                                    |
+| `speeds` | Vitesses, par défaut `0,75 / 1 / 1,25 / 1,5 / 2`   |
+| `labels` | Remplacement de chaque libellé (i18n)              |
 
 Il ne se rend **que si l'appareil expose `speechSynthesis`** : sinon la note reste
 un simple article, sans contrôle mort. Les helpers de texte vivent dans
@@ -122,37 +122,55 @@ Recherche effectuee sur Speechify, ElevenReader, Readwise Reader, Microsoft
 Immersive Reader, NaturalReader et Voice Dream Reader (sources en bas de page).
 Fonctions qu'elles offrent, et decision pour NFW :
 
-| Fonction | Qui l'offre | NFW |
-| --- | --- | --- |
-| Surbrillance du mot lu, synchronisee | Speechify, ElevenReader, Immersive Reader | ✅ API Custom Highlight |
-| Reprendre la lecture en cliquant un mot | NaturalReader, Readwise, Speechify | ✅ clic sur un mot |
-| Raccourcis clavier | NaturalReader, Immersive Reader | ✅ Espace, ← →, ↑ ↓, Page↑↓, F, L, Debut, Echap |
-| Suivi du defilement (viewport) activable | Readwise, Immersive Reader | ✅ bouton, memorise |
-| Saut de phrase avant/arriere | Voice Dream, Readwise | ✅ |
-| Saut de paragraphe avant/arriere | Immersive Reader, Readwise | ✅ boutons + PageUp/PageDown |
-| Avance rapide (seek) | Readwise, ElevenReader | ✅ curseur sur les segments |
-| Vitesse memorisee | Voice Dream, NaturalReader | ✅ |
-| Voix memorisee | Voice Dream, NaturalReader | ✅ |
-| Previsualisation de la voix | ElevenReader, Speechify | ✅ bouton |
-| Volume | Voice Dream | ✅ + memorise |
-| Tonalite (pitch) | plusieurs lecteurs | ✅ + memorise |
-| Minuteur de sommeil | Voice Dream | ✅ 5/15/30/60 min, arret en fin de phrase |
-| Reprise de la position par article | Readwise, ElevenReader | ✅ cle = slug |
-| Temps restant estime | ElevenReader, Readwise | ✅ |
-| Confort de lecture (taille, interligne, espacement) | Immersive Reader | ✅ memorise |
-| Themes de lecture (sepia, contraste) | Immersive Reader | ✅ |
-| Mode focus / ligne de lecture | Immersive Reader | ✅ estompe le reste (approximation) |
-| Lire la selection | Speechify, NaturalReader | ✅ |
-| Aide / raccourcis decouvrables | NaturalReader, Immersive Reader | ✅ panneau repliable |
-| Menu au clic (Copier, Surligner, Traduire) | NaturalReader | ❌ NFW statique, sans base |
-| Surligner ou annoter pendant l'ecoute | Readwise | ❌ NFW statique, sans compte |
-| Traduire pendant la lecture | Immersive Reader, NaturalReader | ❌ exige une API tierce |
-| Definition de mot / dictionnaire | Immersive Reader | ❌ reporte (le glossaire NFW en tient lieu) |
-| Playlists / bibliotheque | Voice Dream | ❌ pas de file multi-documents |
-| Telechargement hors ligne | ElevenReader | ❌ exclu par conception (sans stockage) |
-| Voix IA personnalisees | ElevenReader, Speechify | ❌ service payant tiers refuse |
-| OCR / capture d'ecran | Speechify | ❌ hors perimetre |
-| Gestes casque | Readwise | ❌ natif, hors web |
+| Fonction                                            | Qui l'offre                               | NFW                                             |
+| --------------------------------------------------- | ----------------------------------------- | ----------------------------------------------- |
+| Surbrillance du mot lu, synchronisee                | Speechify, ElevenReader, Immersive Reader | ✅ API Custom Highlight                         |
+| Reprendre la lecture en cliquant un mot             | NaturalReader, Readwise, Speechify        | ✅ clic sur un mot                              |
+| Raccourcis clavier                                  | NaturalReader, Immersive Reader           | ✅ Espace, ← →, ↑ ↓, Page↑↓, F, L, Debut, Echap |
+| Suivi du defilement (viewport) activable            | Readwise, Immersive Reader                | ✅ bouton, memorise                             |
+| Saut de phrase avant/arriere                        | Voice Dream, Readwise                     | ✅                                              |
+| Saut de paragraphe avant/arriere                    | Immersive Reader, Readwise                | ✅ boutons + PageUp/PageDown                    |
+| Avance rapide (seek)                                | Readwise, ElevenReader                    | ✅ curseur sur les segments                     |
+| Vitesse memorisee                                   | Voice Dream, NaturalReader                | ✅                                              |
+| Voix memorisee                                      | Voice Dream, NaturalReader                | ✅                                              |
+| Previsualisation de la voix                         | ElevenReader, Speechify                   | ✅ bouton                                       |
+| Volume                                              | Voice Dream                               | ✅ + memorise                                   |
+| Tonalite (pitch)                                    | plusieurs lecteurs                        | ✅ + memorise                                   |
+| Minuteur de sommeil                                 | Voice Dream                               | ✅ 5/15/30/60 min, arret en fin de phrase       |
+| Reprise de la position par article                  | Readwise, ElevenReader                    | ✅ cle = slug                                   |
+| Temps restant estime                                | ElevenReader, Readwise                    | ✅                                              |
+| Confort de lecture (taille, interligne, espacement) | Immersive Reader                          | ✅ memorise                                     |
+| Themes de lecture (sepia, contraste)                | Immersive Reader                          | ✅                                              |
+| Mode focus / ligne de lecture                       | Immersive Reader                          | ✅ estompe le reste (approximation)             |
+| Lire la selection                                   | Speechify, NaturalReader                  | ✅                                              |
+| Aide / raccourcis decouvrables                      | NaturalReader, Immersive Reader           | ✅ panneau repliable                            |
+| Menu au clic (Copier, Surligner, Traduire)          | NaturalReader                             | ❌ NFW statique, sans base                      |
+| Surligner ou annoter pendant l'ecoute               | Readwise                                  | ❌ NFW statique, sans compte                    |
+| Traduire pendant la lecture                         | Immersive Reader, NaturalReader           | ❌ exige une API tierce                         |
+| Definition de mot / dictionnaire                    | Immersive Reader                          | ❌ reporte (le glossaire NFW en tient lieu)     |
+| Playlists / bibliotheque                            | Voice Dream                               | ❌ pas de file multi-documents                  |
+| Telechargement hors ligne                           | ElevenReader                              | ❌ exclu par conception (sans stockage)         |
+| Voix IA personnalisees                              | ElevenReader, Speechify                   | ❌ service payant tiers refuse                  |
+| OCR / capture d'ecran                               | Speechify                                 | ❌ hors perimetre                               |
+| Gestes casque                                       | Readwise                                  | ❌ natif, hors web                              |
+
+### Niveau d'implementation, fonction par fonction
+
+La table ci-dessus compare la COUVERTURE ; voici le niveau reel de chacune, verifie
+dans le code le 2026-10-17 :
+
+| Niveau               | Fonctions                                                                                                                                                                                                                                                                                                       | Preuve ou limite                                                                                       |
+| -------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| Complet              | surbrillance du mot, clic pour reprendre, raccourcis, suivi du defilement, saut de phrase et de paragraphe, avance rapide, position par article, vitesse, voix, volume, tonalite, previsualisation de voix, minuteur de sommeil, temps restant, confort de lecture, themes, mode focus, lire la selection, aide | `components/blog/blog-audio-player.tsx` et `lib/audio/narration-core.js` ; 5 tests unitaires du moteur |
+| Partiel, avec raison | surbrillance AU MOT : seulement la ou le navigateur emet `onboundary` (Firefox et Safari ne l'emettent pas) ; ailleurs c'est la PHRASE entiere qui est surlignee                                                                                                                                                | degradation documentee, jamais un bouton mort                                                          |
+| Retire, avec raison  | fichier pre-genere : le cout de stockage ne se justifie pas pour un site statique, et le fichier serait toujours en retard sur le texte                                                                                                                                                                         | NF-AUDIO-001                                                                                           |
+| Differe              | definition de mot, traduction, playlists multi-documents, telechargement hors ligne, voix IA personnalisees, OCR, gestes casque                                                                                                                                                                                 | hors perimetre, ou exige un service tiers ou un compte : refuse par conception                         |
+
+Deux forces face au marche : NFW ne stocke RIEN et n'appelle AUCUN service tiers,
+donc une correction du texte est lue immediatement (un fichier pre-genere doit
+etre regenere) et aucune donnee ne sort du navigateur. Deux limites assumees : pas
+de bibliotheque multi-documents (Voice Dream) ni d'annotation persistante pendant
+l'ecoute (Readwise), parce que NFW est statique et sans compte.
 
 ### Implementation (NFW)
 
@@ -217,12 +235,12 @@ lecteur simple (pas de surbrillance ni de clic-pour-reprendre).
 
 ### Degradation progressive
 
-| Capacite | Sans elle |
-| --- | --- |
-| `CSS.highlights` | pas de surbrillance ; lecture, clic et suivi restent |
-| `onboundary` | surbrillance par phrase au lieu du mot |
-| `caretPositionFromPoint` | repli sur les rectangles des mots |
-| Aucun `speechSynthesis` | le lecteur ne s'affiche pas |
+| Capacite                 | Sans elle                                            |
+| ------------------------ | ---------------------------------------------------- |
+| `CSS.highlights`         | pas de surbrillance ; lecture, clic et suivi restent |
+| `onboundary`             | surbrillance par phrase au lieu du mot               |
+| `caretPositionFromPoint` | repli sur les rectangles des mots                    |
+| Aucun `speechSynthesis`  | le lecteur ne s'affiche pas                          |
 
 ## Vérification (matrice navigateurs)
 
@@ -274,6 +292,31 @@ Côté poste (Linux), la chaîne complète est décrite dans
 **Après un changement de voix système, fermer et rouvrir Firefox** : il ne relit
 la liste des voix qu'au démarrage.
 
+### Vitesse de lecture : dependance a l'hote (corrige le 2026-10-17)
+
+Le lecteur applique la vitesse a chaque enonce (`utterance.rate`). Tant que la
+voix venait d'espeak-ng, le changement s'entendait. Depuis que Piper est le
+module par defaut, le controle etait MORT, et cela ne se voyait qu'a l'oreille :
+Firefox envoie bien un taux, mais le module `sd_generic` ne le transmettait pas.
+
+Faits mesures sur ce poste : `spd-say -r -100 / 0 / 200` donnait 3,45 / 3,19 /
+3,33 s, donc une duree CONSTANTE (et 200 etait refuse : la plage est -100..100).
+La conf `piper-generic.conf` ne passait que `$DATA`. Deux pieges ont ete trouves en
+corrigeant :
+
+1. speech-dispatcher substitue `$RATE` comme FLOTTANT (`100.00`), pas comme
+   entier. Un filtre qui n'acceptait que des chiffres et un moins rejetait le
+   point decimal et ramenait tout a 0.
+2. en locale francaise, `awk` ecrit `0,500`. Piper, comme `float()` cote serveur,
+   attend un point : sans `LC_ALL=C`, la vitesse cassait de nouveau en silence.
+
+Chaine corrigee : `$RATE` (-100..100) devient `length_scale = 2^(-RATE/100)`, borne
+a 0.5..2.0, puis passe au serveur resident (`length_scale`) ou au repli binaire
+(`--length_scale`). Preuve : le serveur rend 1,95 / 3,13 / 5,64 s pour 0.5 / 1.0 /
+2.0, et `scripts/test-piper-warm-server.py` verrouille les quatre maillons. Sur une
+autre machine, si la vitesse ne s'entend pas, la cause est cote HOTE (un module qui
+ignore le taux), pas dans le lecteur.
+
 ## Voir aussi
 
 - `.agents/skills/audio-articles/SKILL.md` (procédure transversale, NF-AUDIO-001)
@@ -285,15 +328,15 @@ la liste des voix qu'au démarrage.
 
 ## Sources (fonctions du marché)
 
-- Speechify, *Listening features* et *Read Aloud* (surbrillance synchronisée,
+- Speechify, _Listening features_ et _Read Aloud_ (surbrillance synchronisée,
   reprendre à un mot, raccourcis), consulté le 2026-10-04.
-- ElevenLabs, *ElevenReader* / *What is a text reader* (lecture focalisée,
+- ElevenLabs, _ElevenReader_ / _What is a text reader_ (lecture focalisée,
   surbrillance du mot), consulté le 2026-10-04.
-- Readwise, *Text-to-Speech* (reprendre n'importe où, surligner en écoutant,
+- Readwise, _Text-to-Speech_ (reprendre n'importe où, surligner en écoutant,
   gestes casque), consulté le 2026-10-04.
-- Microsoft, *Immersive Reader / Read Aloud* (surbrillance mot à mot, vitesse),
+- Microsoft, _Immersive Reader / Read Aloud_ (surbrillance mot à mot, vitesse),
   consulté le 2026-10-04.
-- NaturalReader, *Reading Aids and Navigation* (Click-to-Read, hotkeys, menu au
+- NaturalReader, _Reading Aids and Navigation_ (Click-to-Read, hotkeys, menu au
   clic), consulté le 2026-10-04.
-- Voice Dream, *Reader Feature List* (rythme/voix à la volée, minuteur), consulté
+- Voice Dream, _Reader Feature List_ (rythme/voix à la volée, minuteur), consulté
   le 2026-10-04.

@@ -42,7 +42,10 @@ function installSpeechMock() {
     getVoices: () => [],
   };
   Object.defineProperty(window, "speechSynthesis", { value: synth, configurable: true });
-  Object.defineProperty(window, "SpeechSynthesisUtterance", { value: FakeUtterance, configurable: true });
+  Object.defineProperty(window, "SpeechSynthesisUtterance", {
+    value: FakeUtterance,
+    configurable: true,
+  });
   Object.defineProperty(window, "Highlight", { value: class {}, configurable: true });
   Object.defineProperty(window, "CSS", {
     value: { highlights: new Map<string, unknown>() },
@@ -50,7 +53,8 @@ function installSpeechMock() {
   });
 }
 
-function makeEngine(root: Element) {  progress = [];
+function makeEngine(root: Element) {
+  progress = [];
   return new NarrationEngine({
     getRoot: () => root,
     getFallbackText: () => "",
@@ -111,6 +115,30 @@ describe("NarrationEngine (shared engine, NF-AUDIO-001)", () => {
     expect(engine.mode).toBe("playing");
     expect(engine.index).toBe(index);
     expect(spoken.at(-1)?.text).toBe(secondText);
+  });
+
+  it("applies the current speed to every chunk (speed control)", () => {
+    document.body.innerHTML = `<div id='root'><p>${longText()}</p></div>`;
+    let rate = 1;
+    const engine = new NarrationEngine({
+      getRoot: () => document.getElementById("root"),
+      getFallbackText: () => "",
+      getLang: () => "fr",
+      getRate: () => rate,
+      getVoice: () => null,
+    });
+
+    engine.play();
+    vi.runAllTimers();
+    expect(spoken[0].rate).toBe(1);
+
+    // The speed control changes the getter and restarts the narration. The NEXT
+    // utterance must carry the new rate: otherwise the control is dead, which is
+    // exactly what happened once Piper became the default voice on Linux.
+    rate = 1.75;
+    engine.play(engine.index, engine.wordOffset);
+    vi.runAllTimers();
+    expect(spoken.at(-1)?.rate).toBe(1.75);
   });
 
   it("starts at the clicked word", () => {
