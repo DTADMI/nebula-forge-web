@@ -202,8 +202,6 @@ When external research fails, an API key is missing, a page is unreachable (403,
 
 In both cases, **add a row to `docs/technical/blog-verification-backlog.md`** (article, claim, current source, how to verify, closure condition) and return to it as soon as research is available again. An unverified fact is never presented as certain (NF-RIGOR-002), and a missing verification is a **task**, not a conclusion (NF-DATA-001).
 
-**Garde mecanique** : `scripts/check-blog-verification.mjs` echoue si une note publiee porte un caveat sans ligne au registre, si le registre cite un slug inexistant ou une note sans caveat, ou si le caveat n'existe que dans une langue. Pour les ajouts, `scripts/lib/blog-architecture.mjs` echoue sur une section apres les sources, une section substantielle apres le bloc de lecture final, ou un bloc de lecture final duplique : un ajout se coud dans le corps, il ne se colle pas a la fin.
-
 ## EN/FR parity
 
 - The English version is a **parallel text**, not a literal translation. Same rules, same patterns; jokes adapted (not translated), data presented differently if needed.
@@ -223,3 +221,46 @@ In both cases, **add a row to `docs/technical/blog-verification-backlog.md`** (a
 - `nebula-forge-web/docs/technical/blog-communication-strategies.md` - the full scientific evidence base with DOIs
 - Root AGENTS.md, sections NF-CI-002 (editorial stance) and documentation standards
 - `nebula-forge-web/AGENTS.md` sections NF-BLOG-001 / NF-BLOG-002
+
+## Architecture : un ajout se coud, il ne se colle pas (NF-LANG-003, regle du 2026-10-16)
+
+Cette regle vaut pour **tout ecrit** - article de blogue, documentation,
+procedure, ADR, README, contenu de quete, fiction - pas seulement pour les notes
+de blogue. Sa formulation de reference vit dans la constitution
+(`docs/technical/nf-constitution.md`, section Langue et ecriture) et son detail
+dans `AGENTS.full.md` (section NF-LANG-003).
+
+**Symptome a ne jamais produire** : une section neuve apres le bloc de sources,
+ou une phrase d'ouverture du genre « L'article parlait de X. Il manquait Y. »
+Ces deux marques disent au lecteur que la piece a ete rapportee apres coup.
+
+**Procedure obligatoire** pour tout approfondissement, nouveau point de vue ou
+nouvelle analyse :
+
+1. **Relire le texte entier** avant d'ecrire une ligne : architecture, ordre des
+   sections, ce qui est deja dit et ou.
+2. **Decider de la place** : le nouvel element appartient souvent a une section
+   existante, ou a une position precise du raisonnement (un troisieme cas se
+   place apres les deux autres cas, pas en annexe).
+3. **Restructurer si necessaire** : renumeroter, fusionner, deplacer, reecrire
+   les transitions, voire reecrire l'article. C'est souvent le bon choix.
+4. **Ne creer une section que si elle est la meilleure reponse** - jamais par
+   facilite d'ajout.
+5. **Terminer par les sources**, et verifier que le texte se lit d'un bout a
+   l'autre sans couture visible.
+
+**Garde mecanique** :
+
+- `scripts/check-blog-content.mjs` echoue si une section suit le bloc de sources
+  d'une note de blogue.
+- `scripts/check-blog-verification.mjs` echoue si une note publiee porte un
+  caveat sans ligne au registre, si le registre cite un slug inexistant ou une
+  note sans caveat, ou si le caveat n'existe que dans une langue.
+- `scripts/lib/blog-architecture.mjs` echoue sur une section apres les sources,
+  une section substantielle apres le bloc de lecture final, ou un bloc de
+  lecture final duplique.
+
+Pour les autres types d'ecrits, la garde est la relecture integrale : aucune
+section rapportee ne se detecte automatiquement hors du blogue, donc l'auteur
+(ou l'agent) reste le dernier filet. Un texte annonce comme approfondi doit donc
+etre **reorganise**, pas rallonge.
