@@ -243,11 +243,43 @@ WebKit exige des bibliothèques hôte sur Debian/Ubuntu :
 doivent correspondre à la version installée :
 `pnpm exec playwright install firefox webkit`.
 
+## Choix et qualité de la voix (2026-10-17)
+
+Le lecteur ne prend plus la première voix qui correspond à la langue.
+`lib/audio/voice-catalog.ts` classe les voix et en garde une liste courte :
+
+- familles reconnues (`neural`, `espeak`, `unknown`), une voix neuronale passe
+  avant une voix mécanique ;
+- préférence régionale (`fr-ca`, `fr-fr`) puis locale, départage déterministe ;
+- `curateVoices` plafonne le sélecteur : Firefox sous Linux expose des centaines
+  de variantes espeak-ng (« French (France)+Edward », ...), et un `<select>` de
+  306 options est un contrôle mort, pas un choix.
+
+Quand la meilleure voix disponible est de la famille mécanique espeak-ng, le
+lecteur affiche `audio.mechanicalVoice` : il informe sans bloquer, et indique
+d'installer une voix neuronale puis de rouvrir le navigateur.
+
+Côté poste (Linux), la chaîne complète est décrite dans
+`scripts/install-piper-voices.sh` et diagnostiquée par
+`scripts/check-speech-voices.sh`. Deux faits vérifiés le 2026-10-17 :
+
+1. Firefox n'expose que le **module par défaut** de speech-dispatcher. Avec
+   espeak-ng en défaut il liste **13 362 voix** (306 en français), toutes
+   mécaniques ; Piper, déclaré dans un module non défaut, est **invisible**.
+2. Piper rechargé à chaque morceau gelait Firefox (~26 s de CPU). Le serveur
+   **résident** `scripts/piper-warm-server.py` charge le modèle une fois :
+   mesuré à **32-70 ms** par phrase au lieu de ~1 400 ms. `--set-default` peut
+   donc mettre Piper par défaut sans geler le navigateur.
+
+**Après un changement de voix système, fermer et rouvrir Firefox** : il ne relit
+la liste des voix qu'au démarrage.
+
 ## Voir aussi
 
 - `.agents/skills/audio-articles/SKILL.md` (procédure transversale, NF-AUDIO-001)
 - `ascent-legacy/docs/technical/audio-articles.md` (implémentation de référence)
 - `lib/blog-reading.ts` (`markdownToPlainText` utilisé pour le texte de la note)
+- `lib/audio/voice-catalog.ts` (classement et sélection des voix)
 - `lib/audio/word-tracking.ts` (carte mot -> `Range`, clic et caret)
 - `components/blog/blog-audio-player.tsx` (lecteur, contrôles avancés)
 

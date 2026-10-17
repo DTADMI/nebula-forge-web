@@ -1239,6 +1239,7 @@ const en: Translations = {
     notSupported: "Audio playback is not supported by this browser.",
     unavailable: "Speech is not available on this device.",
     noVoices: "No voice is visible in this browser. Some browsers (Brave, LibreWolf, Mullvad) hide the voice list to prevent tracking, and Linux often installs only a mechanical voice (espeak-ng). Try Firefox or Chrome, or install a system voice.",
+    mechanicalVoice: "Mechanical voice (espeak-ng): Linux is not offering the browser a neural voice. Install one (\"scripts/install-piper-voices.sh\"), then close and reopen the browser, which only reads the voice list at startup.",
     voice: "Reading voice",
     voiceAuto: "Automatic voice",
     restart: "Restart",

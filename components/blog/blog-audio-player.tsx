@@ -21,6 +21,7 @@ import {
 import { useI18n } from '@/lib/i18n/provider';
 import { countSpeechWords, splitIntoSpeechChunksWithWordIndex } from '@/lib/audio/plain-text';
 import { NarrationEngine, type NarrationMode } from '@/lib/audio/narration-core';
+import { curateVoices, onlyMechanicalVoices, pickVoice } from '@/lib/audio/voice-catalog';
 import { cn } from '@/lib/utils';
 
 export interface BlogAudioPlayerProps {
@@ -56,6 +57,7 @@ const LABEL_KEYS = {
   skipForward: '',
   unavailable: '',
   noVoices: '',
+  mechanicalVoice: '',
   restart: '',
   follow: '',
   shortcuts: '',
@@ -127,19 +129,6 @@ const DEFAULTS = {
   letterSpacing: 0,
   theme: 'default' as ReadingTheme,
 };
-
-function pickVoice(voices: SpeechSynthesisVoice[], lang: 'fr' | 'en'): SpeechSynthesisVoice | null {
-  const prefix = lang === 'fr' ? 'fr' : 'en';
-  const candidates = voices.filter((voice) => voice.lang?.toLowerCase().startsWith(prefix));
-  const regions = lang === 'fr' ? ['fr-ca', 'fr-fr'] : ['en-ca', 'en-us', 'en-gb'];
-  for (const region of regions) {
-    const exact = candidates.filter((voice) => voice.lang.toLowerCase() === region);
-    const local = exact.find((voice) => voice.localService);
-    if (local) return local;
-    if (exact[0]) return exact[0];
-  }
-  return candidates.find((voice) => voice.localService) ?? candidates[0] ?? null;
-}
 
 function readPrefs(): AudioPrefs {
   if (typeof window === 'undefined') return {};
@@ -243,9 +232,15 @@ export function BlogAudioPlayer({
   const playing = mode === 'playing';
 
   const languageVoices = React.useMemo(
-    () => voices.filter((voice) => voice.lang?.toLowerCase().startsWith(lang === 'fr' ? 'fr' : 'en')),
+    () => curateVoices(voices, lang),
     [voices, lang],
   );
+  // The voice the engine will actually use. A saved name that is no longer
+  // offered (curated out of the Linux espeak soup) must not leave the selector
+  // on a value with no matching option, so the displayed value is derived
+  // instead of stored in an effect.
+  const selectedVoiceName =
+    languageVoices.find((voice) => voice.name === voiceName)?.name ?? languageVoices[0]?.name ?? '';
 
   const L = React.useMemo(() => {
     const merged = {} as Record<keyof typeof LABEL_KEYS, string>;
@@ -614,6 +609,11 @@ export function BlogAudioPlayer({
   // We only INFORM: disabling the controls would break real WebKit/Safari cases
   // where voices arrive late, and the engine already owns the failure state.
   const noVoices = speechSupported && voicesChecked && voices.length === 0 && !failed;
+  // Voices exist, but the best one is the mechanical espeak family. Inform
+  // without blocking: the reader can still listen, and the message says how to
+  // get a neural voice and why the browser must be reopened.
+  const mechanicalVoice =
+    speechSupported && voicesChecked && !noVoices && onlyMechanicalVoices(voices, lang);
 
   const fieldClass =
     'rounded-md border border-input bg-background px-2 text-sm text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring [&>option]:bg-background [&>option]:text-foreground';
@@ -682,6 +682,10 @@ export function BlogAudioPlayer({
               −{formatDuration(remainingSeconds)}
             </span>
           </div>
+
+          {mechanicalVoice ? (
+            <p className="text-xs text-muted-foreground" role="alert">{L.mechanicalVoice}</p>
+          ) : null}
 
           {failed ? (
             <p className="text-xs text-destructive" role="alert">{L.unavailable}</p>
@@ -752,7 +756,7 @@ export function BlogAudioPlayer({
 
           {languageVoices.length > 0 ? (
             <select
-              value={voiceName}
+              value={selectedVoiceName}
               onChange={(event) => {
                 setVoiceName(event.target.value);
                 restartIfActive();

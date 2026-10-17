@@ -1243,6 +1243,7 @@ export interface AudioTranslations {
   progress: string;
   unavailable: string;
   noVoices: string;
+  mechanicalVoice: string;
 }
 
 export interface Translations {
