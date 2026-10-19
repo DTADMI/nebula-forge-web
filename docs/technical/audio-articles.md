@@ -251,6 +251,19 @@ s'appuie sur une machine a etats propre (`idle | playing | paused`) ; `cancel()`
 est suivi de `resume()` et d'un `speak()` au tour suivant, pour toujours
 repartir.
 
+**Correctif (2026-10-19). Un enonce annule ne doit plus parler.** `cancel()`
+n'empeche pas Firefox de livrer encore `onend` pour l'enonce annule. Ce
+gestionnaire perime chainait `index + 1` pendant que la nouvelle chaine
+avancait : deux chaines s'entrelacaient, le lecteur **sautait et repetait des
+passages entiers**, et speech-dispatcher annulait les requetes en vol (le serveur
+Piper journalisait `BrokenPipeError`). Mesure sur une session reelle : 143
+segments en 48 s, avec des phrases repetees. Le moteur porte maintenant une
+**epoque** monotone, incrementee a chaque `cancel()` (`play`, `pause`,
+`speakText`, `destroy`) ; tout gestionnaire dont l'epoque est perimee retourne
+sans rien faire, donc une seule chaine reste active. Le wrapper utilise aussi
+`curl -f`, pour qu'une reponse d'erreur du serveur ne soit jamais jouee comme un
+fichier WAV.
+
 **Preferences locales** (`localStorage`) : `nf-article-audio-prefs`
 (`speed`, `voiceName`, `follow`, `shortcuts`, `lineFocus`, `pitch`, `volume`,
 `fontSize`, `lineHeight`, `letterSpacing`, `theme`) et

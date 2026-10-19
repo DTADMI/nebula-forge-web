@@ -119,6 +119,27 @@ describe("NarrationEngine (shared engine, NF-AUDIO-001)", () => {
     expect(spoken[0].lang).toBe("fr-CA");
   });
 
+  it("ignores onend from an utterance cancelled by a restart (no parallel chain)", () => {
+    document.body.innerHTML = `<div id='root'><p>${longText()}</p></div>`;
+    const engine = makeEngine(document.getElementById("root")!);
+
+    engine.play();
+    vi.runAllTimers();
+    const cancelled = spoken[0];
+    expect(spoken).toHaveLength(1);
+
+    // Restart before the first utterance ends: speed change, seek, click-to-read.
+    engine.play(0, 0);
+    vi.runAllTimers();
+    expect(spoken).toHaveLength(2);
+
+    // Firefox can still deliver `onend` for the cancelled utterance. Ignoring it
+    // is what prevents a second chain from advancing in parallel: without it the
+    // reader skipped and repeated whole passages (measured on the deployed site).
+    cancelled.onend?.();
+    expect(spoken).toHaveLength(2);
+  });
+
   it("pauses and remembers the position, then resumes from there", () => {
     document.body.innerHTML = `<div id='root'><p>${longText()}</p></div>`;
     const engine = makeEngine(document.getElementById("root")!);
