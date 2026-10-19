@@ -1,80 +1,72 @@
-There is a silent injustice, and it is everywhere: **we are made to pay to obey.** Paying a private notary for an act the law makes mandatory. Paying an accountant to file taxes the State already knows. Paying an "accredited merchant" for a passport, a medical visit, a certified translation - obligations imposed by the State, entrusted to private intermediaries who profit from them. This note poses a simple principle, completing [our note on the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme): **an activity imposed by the State should never be a commodity.**
+There is a silent injustice, and it is everywhere: we are made to pay in order to obey. Pay a private notary for an act the law makes mandatory. Pay an accountant to file taxes the state already knows. Pay an "accredited merchant" for a passport, a medical visit, a certified translation, obligations imposed by the state and entrusted to private intermediaries who profit from them.
 
-## The principle: what the State imposes, the State provides
+The image is simple: the state draws the road, the law says where you must pass, and then an intermediary installs a toll on it. You are not paying to arrive faster: you are paying for the right to follow the road you are forced to take. This note sets out a principle, alongside [our note on the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme): an activity imposed by the state should never be a commodity.
 
-The rule is clear, and it fits in one sentence: **when the State obliges someone to do something, it cannot at the same time charge for that obligation.** Otherwise, the tax becomes double: you pay the tax, and you pay on top for the right to pay it.
+## What the state imposes, the state provides
 
-When the State imposes a tax return, it must make it **free and simple** - not delegate it to a market of accountants and software. When it imposes a notarized act, it must provide a **public notary**, not a private monopoly. When it imposes a medical visit on immigrants, it must provide it - not entrust it to "accredited merchants" that open the door to corruption.
+The rule is clear: when the state obliges someone to do something, it cannot, at the same time, charge for that obligation. Otherwise the tax becomes double: you pay the tax, and you pay extra in order to be able to pay it.
 
-## The examples
+When the state imposes tax filing, it must make it free and simple, not delegate it to a market of accountants and software. When it imposes a notarised act, it must provide a public notary, not a private monopoly. When it imposes a medical visit on immigrants, it must provide it, not hand it to "accredited merchants" who open the door to corruption.
 
-**Taxes: the software and accountant scam.** In the United States, millions pay every year for software or an accountant to file their taxes - while the State **already** holds all the data (the employer, the bank, everything is reported). The solution has existed for decades: the **pre-filled return** - the State sends you your return already filled, you just validate. Most rich countries do this. But in the US, Intuit (TurboTax) spent **$103 million** on lobbying since 2003 to prevent free filing - and got the IRS's free service (Direct File) shut down in 2025. Translation: **a company bought the right to make you pay to obey.**
+## Three examples
 
-**The notariat: a private monopoly over a public mission.** In France as in Quebec, the notary is a "public officer" - exercising a **public-service mission**, but within a **private profession** with a monopoly. Some acts (real estate, marriage, succession) are **mandatorily** notarized - and the fee, though regulated, remains high. The "social notariat" proposes the opposite: make notaries **civil servants**, or create a **public notarial service** - so the mandatory act is a service, not a market.
+Taxes, first. In the United States, millions of people pay each year for software or an accountant to file their taxes, even though the state already holds all the data: the employer, the bank, everything is reported. The solution has existed for decades, and it is pre-filled filing: the state sends you your return already filled in, and you just confirm. That is what most rich countries do. But in the United States, the company Intuit, maker of TurboTax, has spent $103 million on lobbying since 2003 to block free filing, and secured the closure of the IRS's free Direct File service in 2025. In other words, a company bought the right to make you pay in order to obey.
 
-**Passports, medical visits, certified translations.** This is where commodification is most cynical - and most corrupting. The State imposes (often on immigrants) procedures - a medical visit, a sworn translation, a "visa" via an agency - then it **accredits** private intermediaries to perform them. This captive market ("the State imposes, accredited merchants cash in") is a **breeding ground for corruption**: agencies that overcharge, demand bribes, exploit administrative distress.
+The notarial profession, next. In France as in Quebec, the notary is a public officer: he carries out a public service mission, but within a private, monopoly profession. Certain acts, real estate, marriage, succession, require a notary, and the fee, though regulated, remains high. "Social notarial service" proposes the opposite: make notaries civil servants, or create a public notarial service, so that the mandatory act is a service and not a market.
 
-## What they tell us / The reality
+Passports, medical visits, certified translations, finally. This is where commodification is most cynical, and most corrupting. The state imposes, often on immigrants, procedures, a medical visit, a sworn translation, a visa through an agency, then accredits private intermediaries to carry them out. This captive market, where the state imposes and accredited merchants cash in, is a nest of corruption: agencies that overcharge, demand bribes, exploit administrative distress.
 
-### Myth 1: "The market is more efficient than the State"
+## Three beliefs to set down
 
-**What they tell us**: the private sector does it better and cheaper.
+### "The market is more efficient than the state"
 
-**The reality**: the pre-filled return is **simpler and free** - it is the market (Intuit) that blocks it. The private sector's "efficiency" here is a **lobbyist's argument**, not a fact: the private sector adds a cost (its profit) to something the State already knows how to do.
+The private sector would do better and cheaper, they say. Yet pre-filled filing is simpler and free, and it is the market, Intuit, that blocks it. The efficiency of the private sector here is a lobbyist's argument, not a fact: the private sector adds a cost, its profit, to something the state already knows how to do.
 
-### Myth 2: "It's protectionism, we must liberalize"
+### "It is protectionism, we should liberalise"
 
-**What they tell us**: decommodifying is corporatism.
+Decommodifying would be corporatism, they say. It is the opposite. The current notarial profession is a private monopoly, with a cap on numbers and offices sold at high prices: that is the corporatism. Decommodifying means abolishing the private monopoly and replacing it with a public service, open to all.
 
-**The reality**: it is the **opposite**. The current notariat is a **private monopoly** (numerus clausus, offices sold at high prices) - that is the corporatism. Decommodifying is **removing the private monopoly** and replacing it with a public service, open to all.
+### "It would cost the state too much"
 
-### Myth 3: "It would cost the State too much"
+Providing these services free would be ruinous, they say. Yet the state already holds the data and the infrastructure. The real cost is what citizens pay extra, to notaries, accountants, accredited merchants. Decommodifying means abolishing a private tax disguised as a service.
 
-**What they tell us**: providing these services free is ruinous.
+## The right not to pay in order to obey
 
-**The reality**: the State **already** holds the data and the infrastructure. The real cost is what citizens pay **on top** - to notaries, accountants, "accredited merchants". Decommodifying is **removing a private tax** disguised as a service.
+Pre-filled filing, first: the state fills in your return, since it has the data, and you confirm. Free, simple, and an end to the market of accountants and software.
 
-## The strategy: the right not to pay to obey
+A public notarial service, next: notaries as civil servants, or a public notarial service, so that the mandatory act is a public service, as justice should be (see [our note on justice](/blog/justice-reparatrice-prisons-alternatives-couts-prevention)).
 
-**1. The pre-filled return.** The State fills your tax return (it has the data), you validate. Free, simple, and the end of the accountant-and-software market.
+No accredited merchants for obligations, again: passports, medical visits, certified translations, the state provides them directly, free or at cost. No more paying intermediary, no more corruption.
 
-**2. The public notariat.** Civil-servant notaries, or a public notarial service - so the mandatory act is a public service, as justice should be. (See [our note on justice](/blog/justice-reparatrice-prisons-alternatives-couts-prevention).)
+The general principle, next, comes down to one simple law: any activity made mandatory by the state is provided by the state, free or at cost, never delegated to a profit-making market. That is the end of the private tax on obedience.
 
-**3. Zero "accredited merchant" for obligations.** Passports, medical visits, certified translations: the State **provides them directly**, free or at cost. No more paying intermediary, no more corruption.
+And transparency, finally: publish the real costs of these services, so everyone sees what the market takes extra.
 
-**4. The general principle.** A simple law: **"any activity made mandatory by the State is provided by the State, free or at cost, never delegated to a lucrative market."** It is the end of the "private tax" on obedience.
+The lesson is simple: obeying the law should never be a source of profit. When the state obliges you, it owes you the service, not an intermediary who bills you. Decommodifying these services means abolishing one of the most insidious private taxes.
 
-**5. Transparency.** Publish the real costs of these services, so everyone sees what the market takes from them on top.
-
-The lesson is simple: **obedience to the law should never be a source of profit.** When the State obliges you, it owes you the service - not an intermediary that bills you. Decommodifying these services is removing one of the most insidious "private taxes".
-
-> **Go deeper: the US precedent - Intuit against the tax agency**
+> **Go deeper: the US precedent, Intuit against the tax office**
 >
-> In the United States, the IRS tried to offer a **pre-filled, free** tax return. **Intuit** (TurboTax) and H&R Block spent **hundreds of millions** on lobbying to block it, while taking part in a "Free File" program that steered users toward paid products. A **Direct File** pilot launched in 2024, then was **shut down** in 2025. Lesson: the "free" promised by a market is always a **conditional promise** - the bulwark is a public service, not a code of conduct.
+> In the United States, the IRS tried to offer free, pre-filled filing. Intuit, maker of TurboTax, and H&R Block spent hundreds of millions on lobbying to block it, while taking part in a "Free File" programme that steered users toward paid products. A Direct File pilot launched in 2024, then closed in 2025. Lesson: the free service a market promises is always a conditional promise; the bulwark is a public service, not a code of conduct.
 >
 > - ProPublica, *How the Maker of TurboTax Fought Free, Simple Tax Filing*; OpenSecrets (Intuit and H&R Block lobbying); IRS *Direct File* (2024-2025).
 
 > **Go deeper: the venality of offices, or the private tax on obedience**
 >
-> This is not new: under the Ancien Régime, the **venality of offices** made justice and administration **private property**, bought and resold - hence a "private tax" on every procedure. The Revolution abolished it in 1789 to **decommodify** the state. Reintroducing mandatory private intermediaries (chosen notaries, accountants, authorized agents) is to **reinvent venality** on a small scale. The rule "what the state imposes, the state provides" is thus a republican inheritance, not a utopia.
+> This is nothing new. Under the Ancien Régime, the venality of offices turned justice and administration into private property, bought and resold, hence a private tax on every procedure. The Revolution abolished it in 1789 to decommodify the state. Reintroducing mandatory private intermediaries, imposed notaries, accountants, accredited agents, is reinventing venality on a small scale. The rule "what the state imposes, the state provides" is therefore a republican inheritance, not a utopia.
 >
 > - Venality of offices (France, Ancien Régime; abolished 1789); French Competition Authority, opinion 25-A-09 (2025, regulated professions).
 
-> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+## Explore in the simulator
+
+The "public services" module of our [federal simulator](/simulateur-federal) models free access to imposed services. Switch it on and watch.
+
+> Obeying should never have a price. A toll on the road to the law is not a service: it is a private tax on obedience.
 
 > **Further reading**
 >
-> - [NFW glossary: universal basic services](/glossaire#universal-basic-services), [depoliticization](/glossaire#depoliticization) and [public ownership](/glossaire#public-ownership).
+> - [NFW glossary: universal services](/glossaire#universal-basic-services), [depoliticisation](/glossaire#depoliticization) and [public ownership](/glossaire#public-ownership).
 > - [Nebula Forge: restorative justice and the costs of prevention](/blog/justice-reparatrice-prisons-alternatives-couts-prevention), [the public bank and social housing](/blog/banque-publique-logement-social-financement) and [the wellness business](/blog/business-bien-etre-developpement-personnel-gourous).
-
-## Explore in the simulator
-
-The "public services" module of our simulator models free state-imposed services. Activate it and observe.
-
-👉 **[Open the simulator](/simulator)**
-
-> Obeying should never have a price.
 
 ---
 
-**Sources**: ProPublica, *How the Maker of TurboTax Fought Free, Simple Tax Filing* · OpenSecrets, *Intuit and H&R Block set lobbying records* ($103M since 2003, Direct File shut) · OECD, *Pre-populated Personal Tax Returns* · Loi sur le notariat (Quebec) and notarial deontology code · Competition Authority, *Opinion 25-A-09* (2025, regulated professions) · *Les notaires et la réforme du statut des professions du droit* (Persée).
+**Sources**: ProPublica, *How the Maker of TurboTax Fought Free, Simple Tax Filing* · OpenSecrets, *Intuit and H&R Block set lobbying records* ($103M since 2003, Direct File closed) · OECD, *Pre-populated Personal Tax Returns* · Notaries Act (Quebec) and Code of Ethics for Notaries · French Competition Authority, *Opinion 25-A-09* (2025, regulated professions) · *Les notaires et la réforme du statut des professions du droit* (Persée).

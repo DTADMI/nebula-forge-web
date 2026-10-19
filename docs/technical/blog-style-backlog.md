@@ -4,7 +4,7 @@
 > Marqueurs : gras dense (> 6 pour 100 mots), ouvertures mecaniques (>= 2), absence de voix.
 > Un signal n'est pas un verdict : une note structurelle (lexique, comparatif) a le gras legitime.
 
-Notes analysees : 157. Notes avec au moins un signal : 81.
+Notes analysees : 157. Notes avec au moins un signal : 79.
 
 | Note | Signal | Gras/100m |
 | --- | --- | --- |
@@ -13,7 +13,6 @@ Notes analysees : 157. Notes avec au moins un signal : 81.
 | `welcome-to-nebula-forge` | gras(7.7/100m) | 7.7 |
 | `programme-montreal-politique-socialisme-municipal` | gras(34.6/100m) | 34.6 |
 | `technologie-ia-surveillance-capitalisme` | gras(16.2/100m) | 16.2 |
-| `de-marchandiser-services-imposes-etat` | gras(20.1/100m) | 20.1 |
 | `programme-recommande-montreal-quebec-canada-interieur-exterieur` | gras(19.3/100m) | 19.3 |
 | `imperialisme-guerre-pillage-domination` | gras(13.8/100m) | 13.8 |
 | `alienation-travail-sens-marx` | gras(18.1/100m) | 18.1 |
@@ -29,7 +28,6 @@ Notes analysees : 157. Notes avec au moins un signal : 81.
 | `planification-democratique-decentralisee-participative` | gras(11.4/100m) | 11.4 |
 | `nationalite-citoyennete-naturalisation-frontieres` | gras(11.9/100m) | 11.9 |
 | `classe-ouvriere-precariat-analyse` | gras(8.8/100m) | 8.8 |
-| `fin-rente-locative-acces-propriete` | gras(20.4/100m) | 20.4 |
 | `logement-insalubre-passoires-thermiques-precarite` | gras(14.0/100m) | 14.0 |
 | `pourquoi-voter-contre-ses-interets` | gras(18.7/100m) | 18.7 |
 | `chiffrage-programme-financement-montreal` | gras(9.2/100m) | 9.2 |
