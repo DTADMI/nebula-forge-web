@@ -329,6 +329,10 @@ lecteur audio (`pw-play`) sans delai sur un peripherique occupe fige le module, 
 speech-dispatcher attend dessus ; un enonce de 1 caractere (`«`) faisait aussi
 repondre `empty synthesis` au serveur resident. Correctifs : chaque lecteur et le
 binaire Piper sont bornes par `timeout`, et aucun morceau sans lettre n'est envoye.
+Deux durcissements supplementaires : la carte des mots n'est plus reconstruite a
+chaque `play()` (un `Range` par mot ; mesure 2026-10-19 : 2 480 mots par clic), et
+`resume()` n'est appele que si la synthese est reellement en pause (appel connu
+pour bloquer Firefox/Linux quand rien n'est en pause).
 
 En complement, le moteur n'avance plus sur `onend` seul : il attend `onend`
 **et** `speechSynthesis.speaking === false` (sonde de silence, plafond de 8 s),

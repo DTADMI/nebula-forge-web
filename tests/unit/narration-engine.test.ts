@@ -278,4 +278,17 @@ describe("NarrationEngine (shared engine, NF-AUDIO-001)", () => {
     const highlights = (window.CSS as unknown as { highlights: Map<string, unknown> }).highlights;
     expect(highlights.has("nf-audio-word")).toBe(true);
   });
+
+  it("does not rebuild the word map on every play (no Range churn)", () => {
+    document.body.innerHTML = `<div id='root'><p>${longText()}</p></div>`;
+    const engine = makeEngine(document.getElementById("root")!);
+    engine.build();
+    const firstWords = engine.words;
+    const firstChunks = engine.chunks;
+    // `play()` is called on every seek, speed change and restart. Rebuilding
+    // here allocated one Range per word each time (measured 2026-10-19).
+    engine.build();
+    expect(engine.words).toBe(firstWords);
+    expect(engine.chunks).toBe(firstChunks);
+  });
 });
