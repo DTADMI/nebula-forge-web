@@ -1,82 +1,76 @@
-Every click, every search, every geolocated step is **recorded, sold, monetized**. The digital giants - Google, Meta, Amazon - built empires on one raw material: **us**. Sociologist Shoshana Zuboff named this system: **surveillance capitalism**.
+Every click, every search, every geolocated step is recorded, sold, monetised. The digital giants, Google, Meta, Amazon, built empires on a raw material: us. The sociologist Shoshana Zuboff named this system surveillance capitalism.
 
 This note dissects the machine, and what it does to our lives, our minds, our jobs.
 
-Have you ever talked about a product near your phone, then seen an ad for it? That was not magic. In *The Truman Show*, Truman lives in a set he does not know is watching him; we do not even have the set, we have the feed.
+Have you ever talked about a product in front of your phone, then seen an ad for it? That was not magic. In *The Truman Show*, Truman lives in a set he does not know is watched; we do not even have the set, we have the feed.
 
-## Surveillance capitalism
+## What Zuboff saw
 
-Zuboff sums it up: surveillance capitalism **"claims human experience as free raw material"**. Our behaviours, predicted and shaped, are sold to advertisers. It is not an "exchange" (our data for services): it is **unilateral extraction**, without real consent.
+Zuboff sums it up this way: surveillance capitalism "claims human experience as free raw material." Our behaviours, predicted and shaped, are sold to advertisers. It is not an exchange, our data for services: it is a unilateral extraction, with no real consent.
 
-And it is not just a matter of "privacy". It is a matter of **power**: whoever predicts your behaviour can **shape** it - your purchases, your votes, your desires. Surveillance is not a side effect of the digital: it is its **business model**.
+And it is not merely a matter of privacy. It is a matter of power: whoever predicts your behaviour can shape it, your purchases, your votes, your desires. Surveillance is not a side effect of the digital, it is its business model.
 
-## AI: work disappearing, surveillance expanding
+But the ore image must be sharpened, because it says more than the usual metaphor. We call our data a "new oil". The comparison is flattering to us, and false. Oil lies under the ground, and we are the miners. Here, the deposit is us. We are not those who extract: we are what is extracted, and we carry it on ourselves without knowing.
 
-"Artificial intelligence" is the new face of this machine. It does two things:
+## AI: replace and watch
 
-**1. It replaces labour.** AI is sold to us as "progress" that will free humans from painful tasks. In reality, it is mostly deployed to **replace workers** and lower wages - without ever sharing the productivity gains. (It is the same movement as automation forever: gains to capital, losses to labour.)
+"Artificial intelligence" is the new face of this machine, and it does two things.
 
-**2. It surveils.** Facial recognition, social scoring, predictive policing: AI is the tool of **mass surveillance**, sold to States and corporations.
+It replaces work. AI is sold to us as progress that will free humans from painful tasks. In reality, it is deployed mainly to replace workers and lower wages, never sharing the productivity gains. It is the movement of every automation: gains to capital, losses to labour.
 
-## What they tell us / The reality
+And it watches. Facial recognition, social scoring, predictive policing: AI is the tool of mass surveillance, sold to states and corporations.
 
-### Myth 1: "It's a fair exchange: your data for free services"
+## Three beliefs to set down
 
-**What they tell us**: you give your data, you get Gmail or Facebook, it's fair.
+### "It is a fair exchange: your data for free services"
 
-**The reality**: it is not an exchange, it is **extraction**. The value of your data far exceeds the "service" received - and you have no control. It is like saying a farmer "exchanges" their land for the right to farm it for another.
+You give your data, you get Gmail or Facebook, that would be fair. Yet it is not an exchange, it is an extraction. The value of your data far exceeds the service received, and you have no control. It is like saying a farmer exchanges his land for the right to farm it for someone else.
 
-### Myth 2: "AI will free us from work"
+### "AI will free us from work"
 
-**What they tell us**: automation will free time for all.
+Automation would free time for everyone. Yet productivity gains go to capital, not labour. Automation without redistribution is unemployment and falling wages, not free time. The promise is kept only if the gains are shared, through a lifetime salary and reduced working time.
 
-**The reality**: productivity gains go to **capital**, not labour. Automation without redistribution is **unemployment** and falling wages, not free time. The promise is only kept if gains are **shared** (lifetime wage, reduced working time).
+### "Technology is neutral, use is what matters"
 
-### Myth 3: "Technology is neutral, it's the use that matters"
-
-**What they tell us**: the tool is neither good nor bad.
-
-**The reality**: technology is **designed** by and for interests. Surveillance capitalism is not a "bad use" of a neutral tool: it is an entire **business model**, built on extraction. The question is not use, it is **ownership**.
+The tool would be neither good nor bad. Yet technology is designed by and for interests. Surveillance capitalism is not a bad use of a neutral tool: it is an entire business model, built on extraction. The question is not use, it is ownership.
 
 > **Go deeper: surveillance as a business model**
 >
-> Shoshana Zuboff describes the mechanism: capturing our behaviour produces a **behavioural surplus**, which becomes the raw material of a **prediction** sold to advertisers and insurers. It is a power she calls **instrumentarian**: not only observing, but **modifying** conduct. Predictive policing, social scoring, geo-tracking: AI is not merely a calculation tool, it is an **infrastructure of control**. And "innovation" often serves to **extend** that control, not to free us from work.
+> Shoshana Zuboff describes the mechanism: capturing our behaviours produces a behavioural surplus, which becomes the raw material of a prediction sold to advertisers and insurers. It is a power she calls instrumentarian: not only to observe, but to modify conduct. Predictive policing, social scoring, geographic tracking: AI is not just a calculating tool, it is an infrastructure of control. And "innovation" often serves to extend that control, not to free us from work.
 >
 > - Shoshana Zuboff, *The Age of Surveillance Capitalism*, 2019; work on predictive policing.
 
-> **Go deeper: AI and work - replacing or disciplining?**
+> **Go deeper: AI and work, replace or discipline?**
 >
-> AI does not merely "delete" jobs: it **disciplines** workers. Algorithms that rate, assign shifts, evaluate in real time: this is **Taylorism 2.0** (Braverman, 1974), with knowledge and pace transferred from the person to the machine. The real question is therefore not "how many jobs will be destroyed?" but **who controls the tool and to what end**: helping the work, or commanding it?
+> AI does not merely delete jobs: it disciplines workers. Algorithms that rate, assign shifts, evaluate in real time: that is Taylorism 2.0 (Braverman, 1974), knowledge and pace transferred from the person to the machine. So the real question is not how many jobs will be destroyed, but who controls the tool and to what end: to help work, or to command it?
 >
 > - Harry Braverman, *Labor and Monopoly Capital*, 1974; Kellogg, Valentine and Christin, *Algorithms at Work*, 2020.
 
-## The strategy: take back the digital
+## Taking the digital back
 
-**1. Ban extraction.** Drastically regulate data collection: no surveillance without real consent, no data selling. Privacy is a right, not a commodity.
+Ban extraction, first: drastically regulate data collection, no surveillance without real consent, no data selling. Privacy is a right, not a commodity.
 
-**2. Democratize technology.** **Public and cooperative** platforms, governed by users (free software, decentralized networks), not shareholders.
+Democratise technology, next: public and cooperative platforms, governed by users, free software and decentralised networks, rather than by shareholders.
 
-**3. Share the gains of automation.** Reduce working time, guarantee a lifetime wage (CSGU): let the machine work for us, not against us.
+Share the gains of automation, again: reduce working time, guarantee a lifetime salary (CSGU), so the machine works for us, not against us.
 
-**4. Ban mass surveillance.** Facial recognition, social scoring: moratorium and ban. Surveillance is a tool of control, not security.
+Ban mass surveillance, next: facial recognition, social scoring, moratorium and prohibition. Surveillance is a tool of control, not of security.
 
-**5. Digital sovereignty.** Exit dependence on American giants (85% of the cloud): public data centers, free software in government. (See [our note on simulator v4](/blog/simulateur-v4-redistribution-quebec-canada).)
+And win digital sovereignty, finally: break dependence on the US giants, who hold 85% of the cloud, through public data centres and free software in government (see [our note on simulator v4](/blog/simulateur-v4-redistribution-quebec-canada)).
 
-The lesson is simple: **the digital is not "beside" capitalism - it is its spearhead.** Taking it back is taking back the raw material of our lives.
+The lesson is simple: the digital is not beside capitalism, it is its advanced edge. Taking it back means taking back the raw material of our lives.
 
 ## Explore in the simulator
 
-The "digital sovereignty" module of our simulator models public data centers and free software. Activate it and observe.
+The "digital sovereignty" module of our [federal simulator](/simulateur-federal) models public data centres and free software. Switch it on and watch.
 
-👉 **[Open the simulator](/simulator)**
-
-> Your data is not the price to pay. It is the loot to take back.
-
----
+> Your data is not the price to pay. It is the loot to take back. We are not the miners of the deposit: we are the deposit.
 
 > **Further reading**
 >
 > - [NFW glossary: ethical AI](/glossaire#ethical-ai), [data commons](/glossaire#data-commons) and [media literacy](/glossaire#media-literacy).
 > - [Nebula Forge: distillation and AI](/blog/distillation-ia-hypocrisie-capitaliste-imperialiste), [private powers](/blog/pouvoirs-prives-ville-entreprise-cheque-repas) and [essentialist thinking and AI](/blog/pensee-essentialisante-xenophobie-ia).
+
+---
 
 **Sources**: Zuboff, *The Age of Surveillance Capitalism* (2019) · Srnicek, *Platform Capitalism* (2016) · Eubanks, *Automating Inequality* (2018) · Noble, *Algorithms of Oppression* (2018) · *85% US cloud* (digital sovereignty) · Pasquale, *The Black Box Society* (2015).

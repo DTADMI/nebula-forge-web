@@ -1,80 +1,70 @@
-The World Health Organization predicts **depression** will be the leading cause of illness worldwide. Burnout is exploding. And we are told it is a matter of **brain**, of "chemistry", of individual weakness - to be treated with pills and individual therapy.
+The World Health Organization forecasts that depression will be the leading cause of illness worldwide. Burnout is exploding. And we are told it is a matter of brain, of "chemistry", of individual weakness, to be treated with pills and individual therapy.
 
-This note says otherwise: psychic distress is, in large part, a **social symptom**. And a symptom is treated at the root.
+This note says something else: psychological distress is, in large part, a social symptom. And a symptom is not treated by repairing the smoke detector. It is treated by putting out the fire.
 
 ## Distress is not only individual
 
-This is not to deny individual suffering, nor biology. But we must say what dominant "mental health" silences: distress has massive **social causes**.
+This is not about denying individual suffering, nor biology. But we must say what mainstream "mental health" keeps quiet: distress has massive social causes.
 
-**Precarity** (the fear of being fired overnight), **loneliness** (documented in [our note on friendship](/blog/amitie-relation-democratique-neoliberalisme)), **poverty**, **isolation**, **absent meaning** (why produce, consume, repeat?): so many causes of distress that neither the pill nor individual therapy heals. The psychiatrist and activist Mark Fisher said it bluntly: depression is a **political illness**.
+Precarity, the fear of being fired overnight, loneliness, which we documented in [our note on friendship](/blog/amitie-relation-democratique-neoliberalisme), poverty, isolation, absent meaning, the question "what is the point of producing, consuming, starting over?": so many causes of distress that neither the pill nor individual therapy treats. The psychiatrist and activist Mark Fisher said it bluntly: depression is a political illness.
 
 ## The loss of meaning
 
-Capitalism produced something unprecedented: material abundance accompanied by a **void of meaning**. We are told to "find our passion", to "fulfil ourselves", to "perform" - but work, consumption, competition give no meaning. They give **exhaustion**.
+Capitalism has produced something unprecedented: material abundance accompanied by a void of meaning. We are told to find our passion, to fulfil ourselves, to perform, but work, consumption and competition give no meaning. They give exhaustion.
 
-Fisher named this ill: "**capitalist realism**" - the conviction that there is no alternative, which makes depression at once **omnipresent** and **unthinkable as a political problem**. If the world is "like that", then distress is an individual matter - and each is alone with it.
+Fisher named this ill: capitalist realism, the conviction that there is no alternative, which makes depression both omnipresent and unthinkable as a political problem. If the world is "like that", then distress is an individual matter, and each person is alone with it.
 
-## What they tell us / The reality
+## Three beliefs to set down
 
-### Myth 1: "Depression is brain chemistry"
+### "Depression is brain chemistry"
 
-**What they tell us**: it is a chemical imbalance, an illness like any other.
+It would be a chemical imbalance, an illness like any other. Yet the chemical imbalance theory is largely refuted, and antidepressants, useful for some people, do not treat the causes. Distress is, to a massive degree, social: precarity, loneliness, absent meaning.
 
-**The reality**: the "chemical imbalance" theory is largely **refuted** - and antidepressants, useful for some, do not treat the **causes**. Distress is, to a massive degree, **social**: precarity, loneliness, absent meaning.
+### "It is individual weakness"
 
-### Myth 2: "It is individual weakness"
+If you are exhausted, it is because you are not strong enough, they say. Yet it is the world that is pathogenic, not people. Burnout is not weakness, it is the healthy reaction of a being to an inhuman system. The problem is not the person who breaks, it is what breaks them.
 
-**What they tell us**: if you are exhausted, you are not strong enough.
+### "You just need to see a doctor and get treatment"
 
-**The reality**: it is the world that is **pathogenic**, not people. Burnout is not weakness: it is the **healthy** reaction of a being to an inhuman system. The problem is not the person who cracks - it is what makes them crack.
-
-### Myth 3: "Just consult and get treated"
-
-**What they tell us**: the solution is therapy and medication.
-
-**The reality**: individual therapy can help, but it cannot heal **precarity**, **loneliness**, **lack of meaning**. Healing individuals without changing the world is emptying the ocean with a teaspoon.
+The solution would be therapy and medication. Yet individual therapy can help, but it cannot treat precarity, loneliness, the lack of meaning. Treating individuals without changing the world is bailing out the ocean with a teaspoon.
 
 > **Go deeper: depression as a political symptom**
 >
-> Mental health is often presented as an **individual** problem: an "imbalance," a "vulnerability." Mark Fisher (*Capitalist Realism*, 2009) proposes the opposite: depression is the **symptom** of an order that makes life precarious and meaning impossible. Johann Hari (*Lost Connections*, 2018) documented the **social** causes: isolation, meaningless work, debt, unstable housing. Treating distress by **medicalizing** it alone shifts the blame from society to the person - and leaves the system intact.
+> Mental health is often presented as an individual problem: an imbalance, a vulnerability. Mark Fisher, in *Capitalist Realism* (2009), proposes the opposite: depression is the symptom of an order that makes life precarious and meaning impossible. Johann Hari, in *Lost Connections* (2018), documented the social causes: isolation, meaningless work, debt, unstable housing. Treating distress by medicalising it alone shifts the blame from society onto the person, and leaves the system intact.
 >
-> - Mark Fisher, *Capitalist Realism*, 2009; Johann Hari, *Lost Connections*, 2018; critique of medicalization.
+> - Mark Fisher, *Capitalist Realism*, 2009; Johann Hari, *Lost Connections*, 2018; critique of medicalisation.
 
 > **Go deeper: burnout, a fact of work**
 >
-> The WHO classifies **burnout** as an **occupational phenomenon** (2019): that is progress, because it names the **cause** instead of drowning it in psychology. Intensification, unpredictable hours, loss of meaning, abusive supervision: burnout is the body **refusing** conditions presented as normal. Treating it with stress management alone ("do yoga") is one more **injunction**: the person is asked to adapt to what is breaking them.
+> The WHO classifies burnout as an occupational phenomenon (2019): that is progress, because it names the cause instead of drowning it in psychology. Intensification, unpredictable hours, loss of meaning, abusive supervision: burnout is the body refusing conditions presented as normal. Treating it only through stress management, "do some yoga", is one more injunction: the person is asked to adapt to what breaks them.
 >
-> - World Health Organization, burnout classification (2019); research on psychosocial risks at work.
+> - World Health Organization, classification of burnout (2019); research on psychosocial risks at work.
 
-> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+## Healing society
 
-## The strategy: heal society
+Address the causes, first: a lifetime salary (CSGU), guaranteed housing, reduced working time, the material conditions that bring distress down.
 
-**1. Attack the causes.** The lifetime wage (CSGU), guaranteed housing, reduced working time: the material conditions that lower distress.
+Against loneliness, next, connection: rebuild places to meet, communities, mutual aid (see [our note on friendship](/blog/amitie-relation-democratique-neoliberalisme)).
 
-**2. Against loneliness -> connection.** Rebuild meeting places, communities, mutual aid (see [our note on friendship](/blog/amitie-relation-democratique-neoliberalisme)).
+Against the loss of meaning, again, collective meaning: a world where we produce for needs, where we decide together, where work has meaning, not for profit but for life.
 
-**3. Against the loss of meaning -> collective meaning.** A world where we produce for needs, where we decide together, where work has meaning - not for profit, but for life.
+Accessible, non-market care, next: mental health as a public service, free, with enough caregivers, not a profit-making market.
 
-**4. Accessible, non-market care.** Mental health as a free public service, with enough caregivers - not a lucrative market.
+And break the taboo, finally: speak of distress as a collective problem, not an individual shame. Shame isolates, collective speech liberates.
 
-**5. Break the taboo.** Speak of distress as a **collective problem**, not an individual shame. Shame isolates; collective speech frees.
-
-The lesson is simple: **one does not heal a sick society by healing individuals. One heals it by changing what makes it sick.** Distress is not a fatality - it is a signal. Listening to it is the beginning of repair.
+The lesson is simple: you do not heal a sick society by healing individuals, you heal it by changing what makes it sick. Distress is not inevitable, it is a signal. Listening to it is beginning to repair.
 
 ## Explore in the simulator
 
-The CSGU (lifetime wage) module, reduced working time, and public care, in our simulator, model a society that heals its causes. Activate them and observe.
+The CSGU module (lifetime salary), reduced working time and public care, in our [federal simulator](/simulateur-federal), model a society that treats its causes. Switch them on and watch.
 
-👉 **[Open the simulator](/simulator)**
-
-> Distress is not a weakness. It is a collective alarm.
-
----
+> Distress is not weakness. It is a collective alarm signal. You do not repair the detector, you put out the fire.
 
 > **Further reading**
 >
-> - [NFW glossary: labor exploitation](/glossaire#labor-exploitation), [universal basic services](/glossaire#universal-basic-services) and [depoliticization](/glossaire#depoliticization).
+> - [NFW glossary: labour exploitation](/glossaire#labor-exploitation), [universal services](/glossaire#universal-basic-services) and [depoliticisation](/glossaire#depoliticization).
 > - [Nebula Forge: alienation and meaning](/blog/alienation-travail-sens-marx), [the wellness business](/blog/business-bien-etre-developpement-personnel-gourous) and [the working class and the precariat](/blog/classe-ouvriere-precariat-analyse).
 
-**Sources**: Fisher, *Capitalist Realism* (2009) and *Ghosts of My Life* (political depression) · WHO, *Depression, leading cause of illness* (projections) · Hari, *Lost Connections* (2018, social causes) · Ehrenberg, *The Weariness of the Self* (1998) · Canguilhem, *The Normal and the Pathological* (1943) · Dejours, *Suffering in France* (1998).
+---
+
+**Sources**: Fisher, *Capitalist Realism* (2009) and *Ghosts of My Life* (political depression) · WHO, *Depression, the leading cause of illness* (forecasts) · Hari, *Chasing the Scream* / *Lost Connections* (2018, the social causes) · Ehrenberg, *The Weariness of the Self* (1998) · Canguilhem, *The Normal and the Pathological* (1943) · Dejours, *Suffering in France* (1998).
