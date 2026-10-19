@@ -1,33 +1,33 @@
-Every product we build starts with the same question: what would the world look like if software were designed for joy, discovery, and community - not for addiction, FOMO, and extraction?
+Every product we build begins with the same question: what would the world look like if software were designed for joy, discovery and community, rather than for addiction, FOMO and extraction?
 
-As in *The Matrix*, curiosity is the red pill: it does not promise comfort, it shows the world as it is. Our bet is that we can build tools that do this - without trapping anyone.
+As in *The Matrix*, curiosity is the red pill: it does not promise comfort, it shows the world as it is. Our bet is that we can build tools that do that, without trapping anyone.
 
-You came here out of curiosity, not obligation. Good: here, we won't ask you to create an account to read on - that would be a poor way to start.
+You came here out of curiosity, not obligation. All the better: here, we will not ask you for an account to read on, that would be a bad start.
 
-That question is why **Nebula Forge Digital Studio** exists. We are building a portfolio of digital products across gaming, social platforms, finance, and creative tools.
+It is this question that gave rise to Nebula Forge Digital Studio. We build a range of digital products in games, social platforms, finance and creative tools.
 
-Our flagship product, **QuestHunt**, is already live - transforming how people explore cities through gamified adventures. Behind it, a pipeline of exciting projects is taking shape.
+Our flagship product, QuestHunt, is already live: it transforms the way people explore cities through playful adventures. Behind it, a whole series of projects is taking shape.
 
-## What We're Building
+## What we build
 
-- **QuestHunt**: Gamified geocaching with virtual, physical, and hybrid quests
-- **StoryForge**: Interactive narrative authoring platform
-- **LibraKeeper**: Financial management for small businesses
-- **VelvetGalaxy**: Social marketplace for artists and creators
-- **GameHub**: WebGPU-powered gaming platform
-- **AscentLegacy**: Worldbuilding exploring African civilizations
+- QuestHunt: playful geocaching with virtual, physical and hybrid quests
+- StoryForge: an interactive storytelling platform
+- LibraKeeper: financial management for small businesses
+- VelvetGalaxy: a social marketplace for artists and creators
+- GameHub: a game platform powered by WebGPU
+- AscentLegacy: worldbuilding exploring African civilisations
 
 > **Go deeper: "Never do evil", a design principle**
 >
-> The principle is not a slogan: it translates into verifiable technical choices. No *dark patterns* (interfaces that trap users), no advertising tracking, no login required to read, no infinite scroll designed for addiction. The guardrails live in the code and in CI: accessibility tests, component audits, refusal of useless data collection. A product that needs to manipulate in order to work is not a good product - it is a trap.
+> The principle is not a display slogan: it translates into verifiable technical choices. No dark patterns, those interfaces that trap the user, no advertising tracking, no authentication required to read, no infinite scroll designed for addiction. The guardrails are in the code and in CI: accessibility tests, component audits, refusing unnecessary collection. A product that needs to manipulate to work is not a good product, it is a trap.
 >
-> - See our blog: [how dark patterns destroy democracy](/blog/dark-patterns-democratie-directive-premiere).
+> - See our blog: [dark patterns against democracy](/blog/dark-patterns-democratie-directive-premiere).
 
-> **Go deeper: why a portfolio, not a single product**
+> **Go deeper: why a portfolio, and not a single product**
 >
-> Each project is an **autonomous repository**, clonable on its own: no shared package, no cross-dependency. Reusable code is **copied** from one project to another rather than turned into a common library. That choice has a cost (duplication) and a benefit: no project can block the others, and each stays understandable as a whole. It is a direct answer to the fragility of giant monorepos and cascading dependencies.
+> Each project is an autonomous repository, clonable on its own: no shared package, no cross-dependency. Reusable code is copied from one project to another rather than becoming a common library. This choice has a cost, duplication, and a benefit: no project can block the others, and each remains understandable in full. It is a direct answer to the fragility of giant monorepos and cascading dependencies.
 
-> "Building immersive digital experiences across gaming, social platforms, finance, and creative tools."
+> "Building immersive digital experiences in games, social platforms, finance and creative tools."
 
 Follow our journey as we bring these projects to life.
 
@@ -35,7 +35,7 @@ Follow our journey as we bring these projects to life.
 
 > **Further reading**
 >
-> - [NFW glossary: ethical AI](/glossaire#ethical-ai) and [data commons](/glossaire#data-commons).
+> - [NFW glossary: ethical AI](/glossaire#ethical-ai) and [digital commons](/glossaire#data-commons).
 > - [Nebula Forge: our editorial position](/blog/position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial) and [the redistribution simulator](/blog/simulateur-redistribution-quebec-canada-2026).
 
-**Sources**: Nebula Forge Digital Studio public project pages and project records in this repository (consulted September 17, 2026).
+**Sources**: public pages and project sheets of Nebula Forge Digital Studio in this repository (consulted 17 September 2026).
