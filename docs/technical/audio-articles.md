@@ -288,6 +288,21 @@ lieu du message trompeur de `wave`. Mesure apres correctif : 10 morceaux sur 10
 lus, accents compris. Garde durable : `scripts/test-piper-warm-server.py`
 (`check_encoding` rejoue les surrogates Latin-1).
 
+**Deuxieme defaut mesure (2026-10-19) : l'apostrophe arrive echappee.** Meme
+apres le correctif d'encodage, la voix semblait non francaise : elle lisait
+`d'autres` comme `d autres` et `l'agacement` comme `l agacement`. Les octets
+recus par l'adaptateur montrent la cause : speech-dispatcher **echappe
+l'apostrophe pour le shell** et l'echappement arrive **litteralement** au wrapper
+(`l'\''agacement`, octets `6c 27 5c 27 27 61`). Piper phonemisait alors `l` +
+pause + `agacement` au lieu de l'elision francaise (mesure : `EspeakPhonemizer`
+donne `laɡasmˈɑ̃` pour `l'agacement`, mais `ˈɛl aɡasmɑ̃` pour `l'\''agacement`).
+Le wrapper retablit desormais l'apostrophe **une seule fois**, avant tout autre
+traitement (`quote + backslash + quote + quote` -> `quote`), ce qui couvre tous
+les chemins (serveur resident, binaire, journal). Verifie de bout en bout via
+`spd-say` : `l'agacement et d'autres, verification` arrive intact. Garde durable :
+`check_apostrophe` dans `scripts/test-piper-warm-server.py` appelle l'adaptateur
+installe avec la forme echappee et exige le texte retabli.
+
 En complement, le moteur n'avance plus sur `onend` seul : il attend `onend`
 **et** `speechSynthesis.speaking === false` (sonde de silence, plafond de 8 s),
 et garde `estimateSpeechMs` comme chien de garde. C'est un durcissement contre
