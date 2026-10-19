@@ -1,82 +1,66 @@
-We are told migrants "steal our jobs", "cost money", "threaten our safety". These three claims are **false**, dismantled by the data - and yet they fuel xenophobia everywhere. This note restores the facts, completing our notes on [imperialism](/blog/imperialisme-guerre-pillage-domination) and [settler colonialism](/blog/colonialisme-peuplement-terres-volees-land-back-decolonisation).
+We hear it at every election: migrants "steal our jobs", "cost money", "threaten our safety". I have heard those three sentences in kitchens, on buses, at family dinners. They are false, and the data have said so for a long time. Yet they keep circulating, because they serve a purpose. This note restores the facts, alongside our notes on [imperialism](/blog/imperialisme-guerre-pillage-domination) and [colonialism](/blog/colonialisme-peuplement-terres-volees-land-back-decolonisation).
 
-## The myths, dismantled
+## Four things we are told
 
-**"They steal our jobs."** False. Studies show immigration **creates** jobs (migrants consume, start businesses, fill shortages) and has an overall **positive or neutral** impact on wages. (Statistics Canada, 2025.)
+"They steal our jobs." False. Studies show that immigration creates jobs, because migrants consume, start businesses and fill shortages, and that its overall effect on wages is positive or neutral (Statistics Canada, 2025).
 
-**"They cost money."** False. Migrants have a **positive net fiscal contribution** (~$12,000/year per person): they pay more in taxes than they receive in services.
+"They cost money." False. Their net fiscal contribution is positive, around $12,000 per person per year: they pay more in taxes than they receive in services.
 
-**"They threaten our safety."** False. **No link** exists between immigration and crime. The link is **poverty** - not origin. (It is exactly the same kind of lie as the myth dismantled in [our note on human nature](/blog/mythe-nature-humaine-egoisme-cooperation-altruisme).)
+"They threaten our safety." False. No link exists between immigration and crime. The link is poverty, not origin. It is the same kind of lie dismantled in [our note on human nature](/blog/mythe-nature-humaine-egoisme-cooperation-altruisme).
 
-## Why these myths persist
+"We cannot take everyone in." False, or rather badly framed. Rich countries have the means, and choose not to use them. The "migration crisis" is a crisis of distribution, not of resources. And migration is, in large part, produced by imperialism and by the wars those same countries wage.
 
-These myths persist not because they are true. They persist because they are **useful**.
+## Why the lie holds
 
-Xenophobia is the **perfect diversion**: while the migrant is designated as scapegoat, we don't look at who really impoverishes - capital, landlords, speculators. It is the same mechanism as [fascism](/blog/fascisme-extreme-droite-histoire-resistance): legitimate anger against exploitation is **redirected** toward the wrong target.
+These myths do not persist because they are true. They persist because they are useful.
 
-And borders do not "protect": they **kill**. Thousands die every year in the Mediterranean, in the desert, at the borders - because we turned the right to move into a crime.
+Xenophobia is the perfect diversion. While the migrant is designated as the scapegoat, no one looks at who really impoverishes people: capital, landlords, speculators. Legitimate anger at exploitation is redirected at the wrong target, exactly as [fascism](/blog/fascisme-extreme-droite-histoire-resistance) did before it.
 
-## What they tell us / The reality
+The scapegoat has an old history, and it is religious. In the ancient ritual, a goat was loaded with the community's faults, then driven into the desert. The community felt cleansed, and the fault, for its part, remained. That is the role assigned today to the foreigner: to carry the weight of what the system produces, then disappear.
 
-### Myth 1: "Migrants take our jobs"
+## What borders really do
 
-**What they tell us**: they steal our work.
+A border is not only a wall. It is an economic instrument, and it protects nothing. It kills.
 
-**The reality**: immigration **creates** jobs and has a positive or neutral impact on wages. Unemployment is not caused by migrants: it is caused by **policies** (austerity, offshoring, automation).
-
-### Myth 2: "Crime is linked to immigration"
-
-**What they tell us**: migrants are more criminal.
-
-**The reality**: **no link** exists. The real link is **poverty**. This racist myth is dismantled by decades of criminology - and yet it is hammered (see [our note on manufacturing consent](/blog/fabrication-consentement-propagande-medias)).
-
-### Myth 3: "We can't welcome everyone"
-
-**What they tell us**: it is materially impossible.
-
-**The reality**: rich countries have the **means** - they choose not to use them. The "migration crisis" is a **distribution crisis**, not a resource one. And migration is, in large part, **produced** by the imperialism and wars these very countries wage.
-
-## The strategy: the abolition of borders
-
-**1. Freedom of movement.** The right to move is a human right. Borders do not protect: they confine and kill.
-
-**2. Attack the causes of migration.** Wars, plunder, debt, climate: as long as imperialism destroys countries, people will flee. Abolishing borders means **ending imperialism**.
-
-**3. Solidarity against xenophobia.** Defend migrants, unconditionally - as one defends any oppressed person. Anti-racism is a commitment, not a posture.
-
-**4. Dismantle the myth.** Say, document, prove that migration is not a threat - it is an **enrichment**, and a consequence of capital's crimes.
-
-**5. Regularization and dignity.** Papers for all, equal rights, an end to the exploitation of status-less workers.
-
-The lesson is simple: **no one is "illegal".** Borders are - walls erected to divide the exploited and protect the exploiters. Abolishing them is abolishing one of capital's oldest weapons.
+Thousands of people die every year in the Mediterranean, in the desert, at borders, because the right to move has been turned into a crime. The border also keeps a workforce without rights, and therefore docile, and pushes down the wages of those already here.
 
 > **Go deeper: the border as a labour regulator**
 >
-> A border is not only a wall: it is an **economic instrument**. It maintains a **rightless** workforce, hence docile, and pushes down the wages of those already here. W. E. B. Du Bois spoke of the **"psychological wage"** of whiteness: racial division gives poor workers a symbolic status that diverts them from their real solidarity. It is the same mechanism today: privileges from below are protected by blaming the foreigner, while employers profit from an army of undocumented workers. The border **organizes** the labour market.
+> W. E. B. Du Bois spoke of the "psychological wage" of whiteness: racial division gives poor workers a symbolic status that turns them away from their real solidarity. It is the same mechanism today: privileges at the bottom are protected by blaming the foreigner, while employers profit from an army of undocumented workers. The border organises the labour market; it does not protect it.
 >
 > - W. E. B. Du Bois, *Black Reconstruction in America*, 1935; David Roediger, *The Wages of Whiteness*, 1991.
 
 > **Go deeper: asylum and non-refoulement**
 >
-> International law protects people who flee: the **1951 Geneva Convention** and the principle of **non-refoulement** forbid returning someone to danger. In practice, Europe externalizes control (Frontex, deals with Turkey, Libya, Morocco) and turns exiles into **offences**. The Mediterranean remains the world's deadliest migration route. The lesson is clear: it is not "the crisis" that makes the border, it is the border that **makes** the tragedy.
+> International law protects people who flee: the 1951 Geneva Convention and the principle of non-refoulement forbid sending someone back into danger. In practice, Europe externalises control (Frontex, deals with Turkey, Libya, Morocco) and turns exiles into offenders. The Mediterranean remains the world's deadliest migration route. The lesson is clear: it is not the "crisis" that makes the border, it is the border that makes the drama.
 >
-> - 1951 Geneva Convention relating to the Status of Refugees; UNHCR; reports on Frontex and border externalization.
+> - Geneva Convention relating to the Status of Refugees, 1951; UNHCR; reports on Frontex and the externalisation of borders.
 
-> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+## What should be done
 
-> **Further reading**
->
-> - [NFW glossary: nobody is illegal](/glossaire#nobody-is-illegal), [universal basic services](/glossaire#universal-basic-services) and [labor exploitation](/glossaire#labor-exploitation).
-> - [Nebula Forge: essentialist thinking](/blog/pensee-essentialisante-xenophobie-ia), [citizenship versus nationality](/blog/citoyennete-vs-nationalite-residence) and [voting rights for immigrants](/blog/droit-de-vote-suffrage-immigration-vote-naissance).
+Freedom of movement, first: the right to move is a human right, and borders do not protect, they confine and kill.
+
+Address the causes of migration, next: wars, plunder, debt, climate. As long as imperialism destroys countries, people will flee. Abolishing borders means ending imperialism.
+
+Solidarity against xenophobia, again: defend migrants without conditions, as one defends any oppressed person. Anti-racism is a commitment, not a posture.
+
+Dismantle the myth, next: say, document, prove that migration is not a threat. It is an enrichment, and a consequence of the crimes of capital.
+
+And regularisation, finally: papers for everyone, equal rights, an end to the exploitation of workers without status.
+
+The lesson fits in four words: no one is "illegal". Borders, for their part, are, walls erected to divide the exploited and protect the exploiters. Abolishing them means abolishing one of the oldest weapons of capital.
 
 ## Explore in the simulator
 
-The "immigration" module of our simulator models open borders and their real impacts. Activate it and observe.
+The "immigration" module of our [federal simulator](/simulateur-federal) models opening borders and its real impacts. Switch it on and watch.
 
-👉 **[Open the simulator](/simulator)**
+> No one is illegal. Walls, for their part, are crimes. The goat is driven out, but the fault remains.
 
-> No one is illegal. Walls are crimes.
+> **Further reading**
+>
+> - [NFW glossary: no one is illegal](/glossaire#nobody-is-illegal), [universal services](/glossaire#universal-basic-services) and [labour exploitation](/glossaire#labor-exploitation).
+> - [Nebula Forge: essentialist thinking](/blog/pensee-essentialisante-xenophobie-ia), [citizenship versus nationality](/blog/citoyennete-vs-nationalite-residence) and [voting rights for immigrants](/blog/droit-de-vote-suffrage-immigration-vote-naissance).
 
 ---
 
-**Sources**: Statistics Canada (2025, positive net fiscal contribution) · *Immigration and crime: no link* (criminology) · *Immigration and employment: positive or neutral impact* (studies) · Frontex / IOM (Mediterranean deaths) · Anderson, *No Borders* · Sharma, *Home Rule* (2020).
+**Sources**: Statistics Canada (2025, positive net fiscal contribution) · *Immigration and crime: no link* (criminology) · *Immigration and employment: positive or neutral impact* (studies) · Frontex / IOM (deaths in the Mediterranean) · Anderson, *No Borders* · Sharma, *Home Rule* (2020).
