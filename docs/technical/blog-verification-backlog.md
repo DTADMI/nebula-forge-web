@@ -1,7 +1,7 @@
 # Registre de vérification du blog (données non encore confirmées)
 
 **Propriétaire :** Éditorial NFW
-**Dernière mise à jour :** 2026-10-16
+**Dernière mise à jour :** 2026-10-19
 
 Ce registre suit les affirmations publiées dont la **source primaire n'a pas encore été ouverte** par un agent (NF-RIGOR-002). Une entrée ici n'est pas une erreur : c'est une **tâche de complétion**. La règle qui l'accompagne est dans `docs/technical/blog-content-management.md` (section « Vérification des sources ») et dans `.agents/skills/blog-writing-style/SKILL.md`.
 
@@ -13,32 +13,23 @@ Règle de conduite :
 
 ## En attente
 
-**Passe du 2026-10-16** : exemples comparatifs publiés dans les deux notes du lot
-« regles du jeu / contrat social », dont la source primaire n'a pas été ouverte
-par un agent. Ce sont des phénomènes historiques établis, cités de mémoire ;
-aucun chiffre exact publié n'en dépend, et aucune note ne les présente comme un
-datum. À ouvrir lors d'une prochaine relecture.
+**Aucune entrée en attente** au 2026-10-19.
 
-| Article | Affirmation | Source actuelle | Comment vérifier | Clôture |
-| --- | --- | --- | --- | --- |
-| `regles-du-jeu-ordre-social-naturalise-mondes-possibles` | Ayni et minka andins | Connaissance établie | Ouvrir J. Murra, *La organización económica del Estado inca*, 1978 | Citation ouvragée |
-| idem | Waqf (biens hors marché, santé et école, 9e s.) | Connaissance établie | Ouvrir *Encyclopaedia of Islam*, entrée « waqf », ou une étude savante | Citation savante |
-| idem | Communs et guildes médiévaux | Ostrom 1990, Polanyi 1944 | Vérifier via ces deux ouvrages | Citation ouvragée |
-| idem | Confédération haudenosaunee | Connaissance établie | Ouvrir une source savante (droit de la Grande Paix) | Citation savante |
-| idem | Autogestion yougoslave (1950-1990) | Connaissance établie | Ouvrir une étude économique sur la Yougoslavie | Citation savante |
-| idem | Rojava, Cooperation Jackson, Cleveland/Preston | Cooperation Jackson (Wikipedia, ouvert) ; community wealth building (Wikipedia, ouvert) | Rojava : ouvrir une source savante sur le confédéralisme communaliste | Citation savante |
-| `contrat-social-brutalisation-atteintes-fiscalite-communs` | Collegia romains et ravitaillement public | Connaissance établie | Ouvrir une source savante sur l'annone | Citation savante |
-| idem | Greniers de régulation en Chine impériale | Connaissance établie | Ouvrir une source savante sur les greniers d'État | Citation savante |
-| idem | Mit'a inca | Connaissance établie | Murra 1978 (supra) | Citation ouvragée |
-| idem | Fonds pétrolier norvégien (1990) | NBIM | Ouvrir le rapport annuel de la NBIM | Lien officiel |
-| idem | Dividende permanent de l'Alaska (1982) | Alaska Permanent Fund Corporation | Ouvrir le rapport annuel de l'APFC | Lien officiel |
-| idem | Rachats communautaires écossais (1993, 1997) | Scottish Land Commission | Ouvrir la fiche officielle | Lien officiel |
-| idem | Conseils communaux vénézuéliens (2005-) | Connaissance établie | Ouvrir une étude savante | Citation savante |
+La passe du 2026-10-19 a ouvert les sources savantes des 13 exemples comparatifs
+des notes *regles-du-jeu-ordre-social-naturalise-mondes-possibles* et
+*contrat-social-brutalisation-atteintes-fiscalite-communs* : Murra 1978 (mit'a,
+ayni, minka), Kuran 2001 (waqf), Fenton 1998 (confédération haudenosaunee),
+Woodward 1995 (autogestion yougoslave), Schmidinger 2018 (Rojava), Rickman 1980
+(annone et collegia), Will et Wong 1991 (greniers d'État chinois), NBIM (fonds
+pétrolier norvégien), APFC (dividende permanent de l'Alaska), Scottish Land
+Commission (rachats communautaires écossais - 1993 et 1997) et *Latin American
+Perspectives* 2017 (conseils communaux vénézuéliens). Les communs et guildes
+médiévaux restent couverts par Ostrom 1990 et Polanyi 1944, déjà cités.
 
-Sinon, **toutes les affirmations publiées dans les notes ont une source primaire,
-institutionnelle ou savante identifiée et ouverte** (voir ci-dessous). Toute
-nouvelle affirmation non vérifiée devra être ajoutée ici avant publication (ou la
-note passera en `status: draft`).
+Les citations sont désormais dans le pied de sources des deux notes, et les
+encadrés « Vérification à compléter » ont été retirés. Toute nouvelle affirmation
+non vérifiée devra être ajoutée ici avant publication, ou la note passera en
+`status: draft`.
 
 ## Points de vigilance (passe du 2026-10-10)
 
