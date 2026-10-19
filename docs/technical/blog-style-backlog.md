@@ -4,7 +4,7 @@
 > Marqueurs : gras dense (> 6 pour 100 mots), ouvertures mecaniques (>= 2), absence de voix.
 > Un signal n'est pas un verdict : une note structurelle (lexique, comparatif) a le gras legitime.
 
-Notes analysees : 157. Notes avec au moins un signal : 79.
+Notes analysees : 157. Notes avec au moins un signal : 78.
 
 | Note | Signal | Gras/100m |
 | --- | --- | --- |
@@ -29,7 +29,6 @@ Notes analysees : 157. Notes avec au moins un signal : 79.
 | `nationalite-citoyennete-naturalisation-frontieres` | gras(11.9/100m) | 11.9 |
 | `classe-ouvriere-precariat-analyse` | gras(8.8/100m) | 8.8 |
 | `logement-insalubre-passoires-thermiques-precarite` | gras(14.0/100m) | 14.0 |
-| `pourquoi-voter-contre-ses-interets` | gras(18.7/100m) | 18.7 |
 | `chiffrage-programme-financement-montreal` | gras(9.2/100m) | 9.2 |
 | `zonage-pietonnisation-ville-marchable` | gras(11.5/100m) | 11.5 |
 | `fascisme-extreme-droite-histoire-resistance` | gras(11.8/100m) | 11.8 |
