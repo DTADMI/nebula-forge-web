@@ -49,6 +49,10 @@ Pendant ce temps, les faits sont d'une autre échelle. Le rapport **Carbon Major
 
 Le vocabulaire de la « sobriété » a suivi le même chemin. Le mot naît dans le sillage du livre de Rabhi *Vers la sobriété heureuse* (Actes Sud, 2010, plus de 460 000 exemplaires). Douze ans plus tard, en **octobre 2022**, le gouvernement français publie son « plan de sobriété énergétique » - une circulaire d'État reprenant le mot d'ordre d'un penseur de la décroissance. **Un idéal de transformation devient une consigne de consommation.** Le geste individuel n'a pas seulement échoué : il a été **récupéré**, exactement comme prévu.
 
+> **Approfondir : d'où vient le mot « empreinte »**
+>
+> Les mots ne tombent pas du ciel. Le « calculateur d'empreinte carbone » n'est pas né d'une mode citoyenne : **BP le lance en 2004**, avec l'agence Ogilvy & Mather, pendant sa campagne « au-delà du pétrole ». L'idée est simple et rentable : déplacer la question des cheminées vers les cuisines. Le rapport *Carbon Majors* de CDP (2017) permet de mesurer l'écart : **100 producteurs liés à 71 % des émissions industrielles depuis 1988**. Autrement dit, l'outil qui nous apprend à compter nos gouttes a été offert par ceux qui possèdent la rivière. Retenir ce détail change tout : le geste individuel n'a pas été *détourné*, il a été **conçu**.
+
 ## Ce que « faire sa part » protège
 
 Le journaliste **Jean-Baptiste Malet** a consacré au phénomène une enquête restée célèbre, « Le système Pierre Rabhi », publiée dans *Le Monde diplomatique* en août 2018. Sa phrase d'ouverture décrit le mécanisme mieux que n'importe quel tract : **« La panne des grandes espérances politiques remet au goût du jour une vieille idée : pour changer le monde, il suffirait de se changer soi-même. »**

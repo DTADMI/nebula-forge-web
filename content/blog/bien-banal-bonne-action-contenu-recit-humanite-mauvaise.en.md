@@ -49,6 +49,10 @@ I am reusing a comparison from a discussion that I find just. Two politicians of
 
 This is not a trial of volunteers, nor of Sarah Cummins's banquet. It is a trial of **a narrative that turns emergency relief into a model of society** - because a system that survives on donations also survives on the idea that "it could work if we gave more". This point is developed elsewhere on this site: [charity against democracy](/blog/charite-depolitisation-democratie-services-publics) and [the mutual aid that hides the failure](/blog/entraide-defaillance-systemique-benevoles-etat).
 
+> **Go deeper: feel-good charity is an industry**
+>
+> "Good deed content" is not an accident, it has an economy. Humanitarian campaigns long exploited misery as bait; researchers named it *poverty porn* and measured both its effect on donations and the distortions it produces in how causes are understood. Several NGOs had to revise their imagery after the criticism. On platforms, the soft version is even more profitable: a good deed offends no one, is shared without risk, and is monetised like any other content. That is the definition of a **virtue put to work** - the gesture is free, the story is billable. Which is why the format resists moral objections: it does not depend on the sincerity of the publisher, but on the attention it captures.
+
 ## The medium changes the message
 
 There remains my interlocutor's argument, which is not naive: "showing these gestures normalises them, makes people want to join in." That is **a reasonable hypothesis** - and that is exactly where precision is needed.

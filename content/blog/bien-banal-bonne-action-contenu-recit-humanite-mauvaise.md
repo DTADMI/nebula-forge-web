@@ -49,6 +49,10 @@ J'ai repris ici une comparaison qui vient d'une discussion et que je trouve just
 
 Ce n'est pas un procès contre les bénévoles, ni contre le banquet de Sarah Cummins. C'est un procès contre **un récit qui transforme un secours d'urgence en modèle de société** - parce qu'un système qui tient grâce aux dons tient aussi grâce à l'idée que « ça pourrait marcher si on donnait plus ». Ce point est développé ailleurs sur ce site : [la charité contre la démocratie](/blog/charite-depolitisation-democratie-services-publics) et [l'entraide qui cache la défaillance](/blog/entraide-defaillance-systemique-benevoles-etat).
 
+> **Approfondir : la charité-vedette est une industrie**
+>
+> Le « contenu de bonnes actions » n'est pas un accident, il a une économie. Les campagnes humanitaires ont longtemps exploité la misère comme appât ; des chercheurs ont nommé cela le *poverty porn* et mesuré à la fois ses effets sur les dons et les déformations qu'il produit sur la compréhension des causes. Plusieurs ONG ont dû réviser leurs images après les critiques. Sur les plateformes, la version douce est plus rentable encore : une bonne action ne froisse personne, se partage sans risque et se monétise comme n'importe quel contenu. C'est la définition d'une **vertu mise au travail** - le geste est gratuit, le récit est payant. Voilà pourquoi le format résiste aux objections morales : il ne dépend pas de la sincérité de qui le publie, mais de l'attention qu'il capte.
+
 ## Le médium change le message
 
 Reste l'argument de mon interlocutrice, qui n'est pas naïf : « montrer ces gestes les normalise, donne envie d'en faire partie ». C'est **une hypothèse raisonnable** - et c'est justement là qu'il faut être précis.

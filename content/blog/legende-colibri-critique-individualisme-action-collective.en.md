@@ -49,6 +49,10 @@ Meanwhile the facts are on another scale. The **Carbon Majors** report by CDP (2
 
 The vocabulary of "sufficiency" followed the same path. The word grows in the wake of Rabhi's book *Vers la sobriete heureuse* (Actes Sud, 2010, more than 460,000 copies sold). Twelve years later, in **October 2022**, the French government publishes its "energy sufficiency plan" - a state circular recycling the rallying cry of a degrowth thinker. **An ideal of transformation becomes a consumption guideline.** The individual gesture has not merely failed: it has been **co-opted**, exactly as designed.
 
+> **Go deeper: where the word "footprint" comes from**
+>
+> Words do not fall from the sky. The "carbon footprint calculator" was not born of a citizen trend: **BP launched it in 2004**, with the agency Ogilvy & Mather, during its "beyond petroleum" campaign. The idea is simple and profitable: move the question from the smokestacks to the kitchens. The *Carbon Majors* report by CDP (2017) lets us measure the gap: **100 producers linked to 71% of industrial emissions since 1988**. In other words, the tool that teaches us to count our drops was offered by those who own the river. Keeping that detail changes everything: the individual gesture was not *hijacked*, it was **designed**.
+
 ## What "doing your part" protects
 
 The journalist **Jean-Baptiste Malet** devoted a celebrated investigation to the phenomenon, "Le systeme Pierre Rabhi", published in *Le Monde diplomatique* in August 2018. Its opening line describes the mechanism better than any leaflet: **"The breakdown of great political hopes brings back an old idea: to change the world, it would be enough to change yourself."**

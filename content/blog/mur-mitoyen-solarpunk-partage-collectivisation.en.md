@@ -13,6 +13,8 @@ slug: mur-mitoyen-solarpunk-partage-collectivisation
 
 In 2021, the dairy company Chobani released an ad that became famous: **"Dear Alice."** A granddaughter reads a letter from a grandmother describing the future left to her - fields, solar panels, greenhouses, a clean and luminous village. It is beautiful. It is also **an advertisement for a dairy company**.
 
+That image is familiar to you, and that is the problem. You have been sold this future dozens of times - in ads, in annual reports, in year-end speeches. Look at it closely: you will see separate houses, private gardens, and **no one sharing anything at all**.
+
 Voices in the solarpunk world protested: the dream was being hijacked. Not only because a multinational was selling yogurt, but because the future shown was **clean, individual and serene** - separate houses, smiling people alone, no conflict, no sharing. A set of cleanliness, emptied of its politics.
 
 This article argues the opposite. Solarpunk is not the dream of a clean life far from others; it is the dream of the **collectivization of resources**, of the library economy and of sharing. And if that dream is unsettling, it is because it reminds us of what industrial society erased: for millennia, people lived in **houses stuck to one another**, separated by a simple party wall.

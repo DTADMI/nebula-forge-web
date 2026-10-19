@@ -13,6 +13,8 @@ slug: mur-mitoyen-solarpunk-partage-collectivisation
 
 En 2021, la compagnie laitière Chobani diffuse une publicité devenue célèbre : **« Dear Alice »**. Une petite-fille lit la lettre d'une grand-mère qui lui décrit le futur qu'on lui a laissé - des champs, des panneaux solaires, des serres, un village propre et lumineux. C'est beau. C'est aussi **une publicité pour une compagnie laitière**.
 
+C'est une image qui vous est familière, et c'est le problème. On vous a vendu ce futur-là des dizaines de fois - dans des publicités, des rapports annuels, des discours de fin d'année. Regardez-la de près : vous y verrez des maisons séparées, des jardins privés, et **personne qui partage quoi que ce soit**.
+
 Des voix du milieu solarpunk ont protesté : le rêve était détourné. Pas seulement parce qu'une multinationale vendait du yogourt, mais parce que le futur montré était **propre, individuel et apaisé** - des maisons séparées, des gens seuls et souriants, aucun conflit, aucun partage. Un décor de propreté, vidé de sa politique.
 
 Cet article défend l'inverse. Le solarpunk n'est pas le rêve d'une vie propre loin des autres ; c'est celui de la **collectivisation des ressources**, de l'économie de bibliothèque et du partage. Et si ce rêve dérange, c'est qu'il nous rappelle ce que la société industrielle a effacé : pendant des millénaires, on a vécu dans des **maisons collées les unes aux autres**, séparées par un simple mur mitoyen.
