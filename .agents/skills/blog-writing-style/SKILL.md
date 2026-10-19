@@ -264,3 +264,55 @@ Pour les autres types d'ecrits, la garde est la relecture integrale : aucune
 section rapportee ne se detecte automatiquement hors du blogue, donc l'auteur
 (ou l'agent) reste le dernier filet. Un texte annonce comme approfondi doit donc
 etre **reorganise**, pas rallonge.
+
+
+## Voix humaine : les pieges qui font lire une note comme une machine (NF-BLOG-006)
+
+Le corpus a ete relu le 2026-10-19 contre la voix de l'ancien blog
+(`docs/reference/ancien-blog-darnaryelfantaisie/ANALYSE-STYLES.md`). Trois defauts
+font qu'une note **se lit mal** meme quand elle est exacte, sourcee et bien
+structuree. Ce sont des interdits, pas des preferences.
+
+### 1. Ne jamais s'appuyer sur une conversation hors page
+
+Une note ecrite a partir d'un echange prive (clavardage, appel, debat) peut y
+renvoyer sans le dire : « mon interlocutrice me repondait que... », « comme on me
+l'a dit », « dans notre discussion », « l'argument de mon interlocuteur ». Le
+lecteur n'a pas acces a cet echange. Le texte parait decousu, et il se lit comme
+le resume d'un contexte absent.
+
+**Regle : l'objection s'ecrit dans le texte.** « On me repondra que... »,
+« L'objection est raisonnable : ... », « Une idee repandue veut que... ». La garde
+`scripts/check-blog-offpage.mjs` (dans `pnpm check:blog`) echoue sur les
+formulations qui nomment un echange hors page.
+
+### 2. Pas de formules d'ouverture mecaniques
+
+Les amorces toutes faites (« Separons tout de suite deux choses », « Prenons une
+personne precise », « Voila pourquoi ») donnent a chaque paragraphe la meme
+respiration. Elles sont le marqueur le plus visible d'un texte fabrique. **Varier
+les entrees** : une phrase nominale courte, une question, une scene, une
+concession. Une formule de temps en temps n'est pas interdite ; la repetition en
+serie l'est.
+
+### 3. Le gras et les puces ne remplacent pas le raisonnement
+
+Une note qui empile des listes a puces et met une phrase sur deux en gras **saute
+le raisonnement au lieu de le conduire**. Le gras marque l'essentiel, pas la
+totalite. Une liste sert des elements distincts, jamais une argumentation
+continue. **Paragraphes de 2 a 4 phrases, narratifs, qui s'enchainent.**
+
+### La voix a retrouver (rappel operationnel)
+
+- une **scene** avant l'idee, situee et concrete ;
+- une **voix** : « je » quand le sujet le permet, « vous »/« on » pour adresser,
+  jamais l'institution ;
+- un **doute assume** (« suis-je trop romantique ? peut-etre » ; « la limite de
+  cette analyse ») ;
+- une **seule metaphore filee**, tenue jusqu'a la chute ;
+- une **chute qui reprend l'ouverture** et montre ce qui a change ;
+- des **phrases de longueurs variees** : une courte pour frapper, une longue pour
+  derouler.
+
+Et la contrepartie non negociable : la voix ne dispense jamais de la **source**
+(NF-BLOG-003). Le relachement documentaire de l'ancien blog ne se copie pas.

@@ -63,7 +63,7 @@ Pire : le « moins » d'intrants est souvent un « plus » d'exploitation. On fa
 
 ## 4. Le train : une analogie à améliorer
 
-Voici l'analogie que j'ai proposée à mon interlocuteur. Elle est imparfaite - je le dis tout de suite - mais elle capture quelque chose que les graphiques de Pinker ne montrent pas.
+Voici une analogie que je trouve utile. Elle est imparfaite - je le dis tout de suite - mais elle capture quelque chose que les graphiques de Pinker ne montrent pas.
 
 Imaginez un train. Il va de plus en plus vite. À son bord, des passager·e·s de première classe qui profitent du voyage : le wagon-restaurant est excellent, le paysage est beau, le confort est maximal. En deuxième classe, c'est plus serré, mais on avance. Et puis il y a les autres : celleux qui ne sont pas dans le train. Celleux qui construisent les rails, dans des conditions que personne dans le train ne voit. Celleux dont les terres ont été expropriées pour faire passer la voie. Celleux qui sont sur les rails.
 
@@ -75,7 +75,7 @@ Le train avance, oui. Il avance même de plus en plus vite. Mais il avance vers 
 
 ## 5. Le communisme n'est pas garanti
 
-Mon interlocuteur affirmait que le capitalisme était voué à s'effondrer, et que le communisme viendrait « définitivement » après. Cette conviction est répandue à gauche. Elle est aussi fausse que le pinkérisme qu'elle prétend combattre.
+Une idée répandue à gauche veut que le capitalisme soit voué à s'effondrer et que le communisme vienne « définitivement » après. Elle est aussi fausse que le pinkérisme qu'elle prétend combattre.
 
 Le capitalisme a une tendance aux crises - Marx l'a montré, et l'histoire l'a confirmé. Baisse tendancielle du taux de profit, surproduction, bulles financières : le système génère les raisons de sa propre instabilité. Mais il génère aussi des contre-tendances : nouveaux marchés, nouvelles technologies, destruction créatrice, endettement public, guerre. Le capitalisme ne s'effondre pas *malgré* ses crises ; il survit *par* elles, en se recomposant à chaque fois sur des bases plus barbares.
 
@@ -87,7 +87,7 @@ La seule position matérialiste est celle-ci : le futur n'est écrit nulle part.
 
 ## 6. Construire l'abondance, pas gérer la pénurie
 
-Il y a pourtant un point sur lequel mon interlocuteur avait raison - et c'est un point crucial.
+Il y a pourtant un point, et il est crucial, qu'il serait absurde de rater.
 
 La gauche ne gagnera pas en demandant des sacrifices. « Serrez-vous la ceinture pour la planète », « acceptez de perdre des avantages pour plus de justice » : ce discours est électoralement suicidaire et politiquement absurde. Il prend le cadre de la droite - la pénurie, le manque, la concurrence pour des ressources limitées - et le retourne contre les gens ordinaires. Il demande aux dominé·e·s de payer pour la sortie d'un système qui les domine.
 

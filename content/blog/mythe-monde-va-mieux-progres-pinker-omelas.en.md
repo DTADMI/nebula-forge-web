@@ -62,7 +62,7 @@ Worse: the "less" of inputs is often a "more" of exploitation. We do more with f
 
 ## 4. The train: an analogy to improve
 
-Here is the analogy I proposed to my interlocutor. It is imperfect -- I'll say so right away -- but it captures something that Pinker's graphs do not show.
+Here is an analogy I find useful. It is imperfect -- I'll say so right away -- but it captures something Pinker's graphs do not show.
 
 Imagine a train. It goes faster and faster. On board, first-class passengers enjoying the journey: the dining car is excellent, the scenery is beautiful, the comfort is maximal. In second class, it's tighter, but they're moving forward. And then there are the others: those not on the train. Those building the rails, in conditions no one on the train sees. Those whose lands were expropriated to make way for the track. Those on the rails.
 
@@ -74,7 +74,7 @@ The train advances, yes. It even advances faster and faster. But it advances tow
 
 ## 5. Communism is not guaranteed
 
-My interlocutor claimed that capitalism was doomed to collapse, and that communism would "definitively" come after. This conviction is widespread on the left. It is also as false as the Pinkerism it claims to combat.
+A widespread idea on the left holds that capitalism is doomed to collapse and that communism will "definitively" come after. It is as false as the Pinkerism it claims to combat.
 
 Capitalism has a tendency toward crisis -- Marx showed this, and history has confirmed it. Tendency of the rate of profit to fall, overproduction, financial bubbles: the system generates the reasons for its own instability. But it also generates counter-tendencies: new markets, new technologies, creative destruction, public debt, war. Capitalism does not collapse *despite* its crises; it survives *through* them, recomposing itself each time on more barbaric foundations.
 
@@ -86,7 +86,7 @@ The only materialist position is this: the future is written nowhere. It will be
 
 ## 6. Build abundance, don't manage scarcity
 
-Yet there is one point on which my interlocutor was right -- and it is a crucial one.
+Yet there is one point, and it is crucial, that it would be absurd to miss.
 
 The left will not win by demanding sacrifices. "Tighten your belts for the planet," "accept losing privileges for more justice": this discourse is electorally suicidal and politically absurd. It takes the right's frame -- scarcity, lack, competition for limited resources -- and turns it against ordinary people. It asks the dominated to pay for the exit from a system that dominates them.
 

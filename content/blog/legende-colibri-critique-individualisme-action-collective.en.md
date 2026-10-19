@@ -67,7 +67,7 @@ Human history has never moved drop by drop. **The right to strike, the end of ch
 
 Closer to us, on **27 September 2019**, Montreal saw the largest demonstration in its history: close to half a million people in the streets for the climate, after an earlier mobilisation of some 150,000 people on 15 March of the same year. Those crowds did not each carry one drop. **Together they formed a torrent capable of forcing governments to answer.** No carbon footprint calculator has ever had that effect.
 
-Take one specific person. A tenant in Montreal North sorts her waste, takes the bus and lowers her heating - her drop is real. But her building belongs to a landlord who lets everything rot, and the bus line in her neighbourhood was cut. **The drop she carries is real; the fire is a decision.** Asking her to redouble her individual efforts means handing her a second drop while hiding the fact that a neighbour owns the hydrant.
+Think of one specific person. A tenant in Montreal North sorts her waste, takes the bus and lowers her heating - her drop is real. But her building belongs to a landlord who lets everything rot, and the bus line in her neighbourhood was cut. **The drop she carries is real; the fire is a decision.** Asking her to redouble her individual efforts means handing her a second drop while hiding the fact that a neighbour owns the hydrant.
 
 ## The hummingbird was right about one thing
 

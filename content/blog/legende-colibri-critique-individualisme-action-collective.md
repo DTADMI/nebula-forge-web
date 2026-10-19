@@ -67,7 +67,7 @@ L'histoire humaine ne s'est jamais déplacée goutte par goutte. **Le droit de g
 
 Plus près de nous, le **27 septembre 2019**, Montréal a connu la plus importante manifestation de son histoire : près d'un demi-million de personnes dans les rues pour le climat, après une première mobilisation de quelque 150 000 personnes le 15 mars de la même année. Ces foules ne portaient pas une goutte chacune. **Elles formaient ensemble un torrent capable de forcer des gouvernements à répondre.** Aucun calculateur d'empreinte carbone n'a jamais eu cet effet.
 
-Prenons une personne précise. Une locataire de Montréal-Nord trie ses déchets, prend l'autobus et baisse son chauffage - sa goutte est réelle. Mais son immeuble appartient à un propriétaire qui laisse tout pourrir, et la ligne d'autobus de son quartier a été coupée. **La goutte qu'elle porte est réelle ; le feu, lui, est une décision.** Lui demander de redoubler d'efforts individuels, c'est lui remettre une deuxième goutte en lui cachant qu'un voisin possède la borne-fontaine.
+Pensez à une personne précise. Une locataire de Montréal-Nord trie ses déchets, prend l'autobus et baisse son chauffage - sa goutte est réelle. Mais son immeuble appartient à un propriétaire qui laisse tout pourrir, et la ligne d'autobus de son quartier a été coupée. **La goutte qu'elle porte est réelle ; le feu, lui, est une décision.** Lui demander de redoubler d'efforts individuels, c'est lui remettre une deuxième goutte en lui cachant qu'un voisin possède la borne-fontaine.
 
 ## Le colibri avait raison sur une seule chose
 

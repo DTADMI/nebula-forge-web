@@ -1,83 +1,89 @@
 ---
 id: bien-banal-bonne-action-contenu-recit-humanite-mauvaise
 order: 157
-title: "Le bien est banal : pourquoi faire d'une bonne action un contenu renforce le pire des récits"
-titleEn: "Goodness is banal: why turning a good deed into content reinforces the worst story"
-excerpt: "Un short de 2026 ressort un fait divers de 2017 : une femme annule son mariage à 30 000 $ et sert le banquet à des personnes sans-abri, « choquant tout le monde ». L'acte est bon. Le format est une machine qui vend le bien comme une exception - et c'est cette exception qui nous fait croire que les humains sont mauvais."
-excerptEn: "A 2026 short resurfaces a 2017 news story: a woman cancels her $30,000 wedding and serves the banquet to homeless people, 'shocking everyone'. The act is good. The format is a machine selling goodness as an exception - and that exception is what makes us believe humans are bad."
+title: "Le bien est banal : pourquoi une bonne action transformée en contenu renforce le pire des récits"
+titleEn: "Goodness is banal: why a good deed turned into content reinforces the worst story"
+excerpt: "Un short de 2026 ressort un fait divers de 2017 : une femme annule son mariage à 30 000 $ et sert le banquet à des personnes sans-abri, « choquant tout le monde ». L'acte est bon. Le format, lui, vend le bien comme une exception - et cette exception finit par nous faire croire que les humains sont mauvais."
+excerptEn: "A 2026 short resurfaces a 2017 news story: a woman cancels her $30,000 wedding and serves the banquet to homeless people, 'shocking everyone'. The act is good. The format sells goodness as an exception - and that exception ends up making us believe humans are bad."
 category: Culture & Médias
 date: 2026-10-18
 status: published
 slug: bien-banal-bonne-action-contenu-recit-humanite-mauvaise
 ---
 
-The short lands in your feed, like so many others. A headline in emotional capitals: **"She cancels her wedding a week before the date, then does something that shocked everyone."** A low violin. A voice narrating fast to hold attention. A 25-year-old woman, a $30,000 wedding called off in Carmel, Indiana, a non-refundable banquet for 170 guests, a bus stopping outside the venue, homeless people eating bourbon-glazed meatballs and wedding cake. Everyone smiles. Your heart tightens in the good way.
+The short landed in my feed, like so many others. A hurried voice, a low violin, a headline in capital letters: "She cancels her wedding a week before the date, then does something that shocked everyone." A 25-year-old woman, a $30,000 wedding called off in Carmel, Indiana, a non-refundable banquet for 170 guests, a bus stopping outside the venue, homeless people seated before bourbon-glazed meatballs and wedding cake. I smiled. It is hard not to smile at that.
 
-Then the irritation comes back. Why **"shocked"**? Why should it be surprising that a human being does such a thing?
+Then the irritation came, and it stayed a while. Why "shocked"? Since when should it be surprising that a human being does such a thing?
 
-The act is real and good: it was in **July 2017** that the Associated Press, the BBC and the Guardian told the story of Sarah Cummins. The problem is what was made of it, nearly a decade later: **content** - a hook, a machine selling goodness as an exception. And that exception repeats something false to us every day: that humans are bad, and goodness an anomaly.
+That day I did not discover an event. I discovered a staging. The event itself dates from July 2017: the Associated Press, the BBC and the Guardian were already telling the story of Sarah Cummins. What I was served, a few years later, was content. A hook. A machine selling goodness as an exception.
 
-## What bothers us is not the act, it is the format
+## First, salute the act
 
-Let us immediately separate two things the headline conflates. **The act**: a woman who does not want to waste a paid banquet and feeds people who are hungry. That is good, it is concrete, and the person facing the hot meal does not care about our theories. **The format**: a factory that picks up a 2017 news item, cuts it into a short, and resells it as a surprise.
+I start here because it is true, and because what follows might suggest the opposite. A woman who refuses to waste a paid banquet and feeds people who are hungry: that is good. The person in front of the hot plate does not care in the least what I think about the attention economy. They eat. That is all, and that is already a lot.
 
-That factory has a name. **"Poverty porn"** is any media - written, photographed or filmed - that exploits the condition of the poor to generate enough sympathy to sell newspapers, donations or audience. The recipe is documented: show the misery, frame the emotion, cut the context. Here the product is softer, but the mechanism is identical: **a good deed is exploited to sell attention.** One telling detail: the account that reposted the story is an aggregator publishing thirty items a day. It is not a testimony, it is inventory.
+So the problem is not the banquet. It is what was made of it: an account that publishes thirty items a day picks up a news story, cuts it into a short, adds one word, and resells it. It is not a testimony. It is inventory.
 
-The word "shocked" is the tell. It does not describe the audience's reaction, it **presupposes a norm**: that a generous act is rare and improbable. A surprise only makes sense if the backdrop of human history is bad.
+That industry has a name. **Poverty porn** is any media - written, photographed, filmed - that exploits the condition of the poor to generate enough sympathy to sell newspapers, donations or audience. The recipe is known: show the misery, frame the emotion, cut the context. Here the version is softer; the mechanism is identical. A good deed is exploited to sell attention.
 
-## The story we are served: "humans are bad"
+## The word "shocked" betrays us
 
-That presupposition is not innocent, and it is not new. The researcher **George Gerbner** named it back in the 1970s: the **"mean world syndrome"**. People who watch a lot of television perceive the world as more dangerous and frightening than it actually is. Violence, scandal and evil hold the screen because they capture attention, and over time our picture of reality takes the shape of the feed that builds it.
+The headline is very short, but it does an enormous amount of work. The word "shocked" does not describe a reaction: it installs a norm. It assumes that a generous act is rare, improbable, almost impossible. A surprise only makes sense if the backdrop of human history is bad.
 
-Measured reality says the opposite. In 2019, an international team dropped **more than 17,000 lost wallets in 355 cities across 40 countries**, varying the amount of money inside. The counter-intuitive result: wallets **containing money were reported more often** than those with none. Honesty is not the heroic exception of a handful of saints: it is an ordinary social norm, and it holds even when it can be betrayed without risk.
+That backdrop is not bad. We are simply trained to read it like a police blotter rather than a census. A police blotter records only what went wrong; it does not log the millions of ordinary gestures that broke nothing. A census counts everyone, including the people who hold the door and hand back the money they found. We read the first and believe we have read the second.
 
-That is the format's lie. By presenting a banal fact as a miracle, it **frames goodness as the exception**, and therefore evil as the rule. This is not merely false: it is **demobilising.** If humans are bad, then nothing is worth undertaking collectively, and the only thing left is to admire the rare heroes and keep scrolling.
+The researcher George Gerbner named this trap in the 1970s: the **mean world syndrome**. People who watch a lot of television end up believing the world is more dangerous and frightening than it is. Violence and scandal hold the screen because they capture attention; over time, our picture of reality takes the shape of the feed that builds it.
 
-## The banality of goodness, and the myth of the elect
+Measured reality says something else. In 2019, an international team dropped more than 17,000 lost wallets in 355 cities across 40 countries, varying the amount of money inside. The result is counter-intuitive: wallets containing money were reported more often than those with none. Honesty is not the feat of a handful of saints. It is an ordinary norm, and it holds even when it can be betrayed without risk.
 
-Psychology has a name for this. Philip Zimbardo and Zeno Franco speak of the **"banality of heroism"**. They dismantle the myth of the **"heroic elect"**: the reflex that attributes courageous acts to rare, almost superhuman qualities, as if such people were not one of us. Heroism, they write, belongs to ordinary people placed in the right situation with the right mindset. It is the exact mirror of Hannah Arendt's "banality of evil": the worst things too are done by ordinary people.
+That is what the format manufactures. By presenting a banal fact as a miracle, it makes goodness the exception and evil the rule. This is not merely false. It is demobilising: if humans are bad, then nothing is worth undertaking together, and all that remains is to admire the rare heroes while scrolling on.
 
-Look around you. Someone shoveled a neighbour's sidewalk. A driver let you merge. A person held the door while your arms were full. No one films that, and thankfully so: **that is the fabric.** Goodness does not need a camera, it needs to become a shared habit. The problem is not that kindness is rare, it is that we make it spectacular in order to monetise it.
+## The banality of goodness
 
-## Why charity remains a bandage
+Psychology has a name for the opposite reflex. Philip Zimbardo and Zeno Franco speak of the **banality of heroism**. They dismantle the myth of the **heroic elect**: the habit of attributing courageous acts to rare, almost superhuman qualities, as if such people were not one of us. Heroism, they write, belongs to ordinary people placed in the right situation with the right mindset. It is the exact mirror of Hannah Arendt's "banality of evil": the worst things too are done by ordinary people.
 
-A word now about the idea that comes with these videos: **"if everyone gave a little more, the world would be better."** It is the sentence that feels best and does the least work.
+Look around you, without a camera. Someone shoveled a neighbour's sidewalk. A driver let you merge. A person held the door while your arms were full. No one films that, and that is fortunate, because it is exactly what holds a street together. Goodness does not need a spotlight. It needs to become a shared habit, a little like a language: we do not notice the sentences we speak correctly, we notice the mistakes. A world where kindness is banal is a world where no one comments on it anymore.
 
-The right image is the **bandage on a haemorrhage**, or a system kept on **life support** when it should be replaced. Charity relieves real pain; it does not close the wound. Canada is the clearest case: the country's **first food bank** opens in Edmonton in **1981** as a **"temporary"** emergency measure. Forty-four years later, in **March 2024**, Canadian food banks cross **2,059,636 visits in a single month**, **+90% since 2019**, nearly a third of them children. In Quebec alone, 721,318 visits, **+109% since 2019**. The provisional became **permanent infrastructure** - and individual generosity has never pushed that number down.
+## The boat taking on water
 
-I am reusing a comparison from a discussion that I find just. Two politicians offer to help you: the first says "I will pay for your gas", the second says "I will lower the price at the pump". Both look like a win, and the first even looks more immediate. But the first is **public money handed, in part, to the oil industry**: it does not set the price, it subsidises it. Charity that feeds people without ever asking why the food is missing plays the same role: it **puts out the fire room by room while leaving the tap open**.
+There remains the idea that always accompanies these videos: "if everyone gave a little more, the world would be better." It is the sentence that feels best and demands the least work.
 
-This is not a trial of volunteers, nor of Sarah Cummins's banquet. It is a trial of **a narrative that turns emergency relief into a model of society** - because a system that survives on donations also survives on the idea that "it could work if we gave more". This point is developed elsewhere on this site: [charity against democracy](/blog/charite-depolitisation-democratie-services-publics) and [the mutual aid that hides the failure](/blog/entraide-defaillance-systemique-benevoles-etat).
+I have an image for it. A boat is taking on water. You can bail it out with a teaspoon, bravely, bucket after bucket, while the hole stays open. No one will say the bailer is useless: without it, you sink at once. But to spend your life bailing without ever caulking the hull is to turn emergency into a way of life.
+
+Charity is that bailer. It relieves real pain and it does not close the wound. Canada gives the clearest demonstration. The country's first food bank opens in Edmonton in 1981 as a **"temporary"** emergency measure. Forty-four years later, in March 2024, Canadian food banks cross **2,059,636 visits in a single month**, **+90% since 2019**, nearly a third of them children. In Quebec alone, 721,318 visits, **+109% since 2019**. The provisional became permanent infrastructure, and individual generosity has never pushed that number down.
+
+There is another way to say it, more political. Two promises look strangely alike: "I will pay for your gas" and "I will lower the price at the pump". The first looks more generous, more immediate. But paying for gas means handing public money to the oil industry; it does not set the price, it subsidises it. Charity that feeds people without ever asking why the food is missing works on the same side: it puts out the fire room by room while leaving the tap open.
+
+This is not a trial of volunteers, nor of Sarah Cummins's banquet. It is a trial of a narrative that turns emergency relief into a model of society. A system that survives on donations also survives on the idea that "it would be enough to give more". This point is developed elsewhere on this site: [charity against democracy](/blog/charite-depolitisation-democratie-services-publics) and [the mutual aid that hides the failure](/blog/entraide-defaillance-systemique-benevoles-etat).
 
 > **Go deeper: feel-good charity is an industry**
 >
 > "Good deed content" is not an accident, it has an economy. Humanitarian campaigns long exploited misery as bait; researchers named it *poverty porn* and measured both its effect on donations and the distortions it produces in how causes are understood. Several NGOs had to revise their imagery after the criticism. On platforms, the soft version is even more profitable: a good deed offends no one, is shared without risk, and is monetised like any other content. That is the definition of a **virtue put to work** - the gesture is free, the story is billable. Which is why the format resists moral objections: it does not depend on the sincerity of the publisher, but on the attention it captures.
 
-## The medium changes the message
+## "Showing these gestures normalises them"
 
-There remains my interlocutor's argument, which is not naive: "showing these gestures normalises them, makes people want to join in." That is **a reasonable hypothesis** - and that is exactly where precision is needed.
+I will be told I am harsh. That showing good deeds normalises them, that they make people want to take part, and that the motivation of whoever publishes hardly matters if a good deed circulates. The objection is reasonable, and I do not want to brush it aside.
 
-First, **the internet is not a community.** A community is a small group in habitual contact, sharing a place or an interest, where people meet again. A feed is something else: a queue of strangers scrolling, where content must beat content, trash beat trash. What is learned there best is not morality, it is **performance**: the moral posture that earns likes. Researchers have a name for that tendency, **"virtue signaling"** and **"moral grandstanding"**: talking morality to gain status.
+It rests on a hypothesis that deserves examination. First, the internet is not a community. A community is a small group in habitual contact, sharing a place or an interest, where people meet again. A feed is a queue of strangers scrolling, where content must beat content, where trash beats trash. What is learned there best is not morality: it is performance, the moral posture that earns likes. Researchers have a name for that tendency, **virtue signaling** and **moral grandstanding** - talking morality to gain status.
 
-Second, we must be honest about what science actually says. The idea that a good deed "licenses" a bad one afterwards - **"moral licensing"** - was tested in 2009, then **three replication attempts failed to confirm it**. So I will not lean on it. What holds is something else, more solid: **morality is learned by imitation, in relationship, with someone who can answer.** A child does not learn generosity by watching a short; a child learns it by sharing and being told why, in a place they return to.
+Second, we must be honest about what science actually says. The idea that a good deed "licenses" a bad one afterwards, **moral licensing**, was tested in 2009, then three replication attempts failed to confirm it. So I do not lean on it. What holds is something else, more solid: morality is learned by imitation, in relationship, from someone who can answer. A child does not learn generosity by watching a short. A child learns it the day they share and are told why, in a place they return to.
 
-Hence the image: a **fire alarm beeping in your feed** puts out no fire. The **evacuation drill in the building** trains the body. The first makes noise; the second makes a habit. The "content" format produces moved spectators; the community produces people who do, with no one filming.
+So the right image is not the good deed being broadcast. It is a fire alarm beeping in your feed: it puts out no fire. The evacuation drill, in the building, trains bodies, gestures, reflexes. The first makes noise; the second builds a habit.
 
-## "A good step" or "a good strategy"?
+## A step for one person, not a strategy for all
 
-Here, rephrased, is the real question raised in the discussion: is it **a good step** or **a good strategy**?
+There is one question to keep clear, because it decides everything: is this a good step, or a good strategy?
 
-The answer lies in two entities we must stop mixing. **First entity: the act, in a vacuum.** A person ate their fill. That is not a debate, it is a fact, and it is good. **Second entity: the act placed in a narrative.** There, the meaning changes. The same banquet can say "look, there are also good people" or "goodness is banally common, as it should be". Those two sentences are not the same, and they do not have the same effect. The first **accepts the frame** - humans are bad, except for a rare few - and merely decorates it. The second **overturns the frame**, and it is the only one that liberates.
+They are two different things. The first is the act, in a vacuum: a person ate their fill. That is not a debate, it is a fact, and it is good. The second is the act placed in a narrative. There, the meaning changes. The same banquet can say "look, there are also good people" or "goodness is banally common, as it should be". Those two sentences do not resemble each other, and they do not have the same effect. The first accepts the frame - humans are bad, except a rare few - and merely decorates it. The second overturns the frame, and it is the only one that liberates.
 
-That is why the line "this won't solve capitalism" is not a trial of the meal. It says that **the narrative of the gift does not replace the decision to guarantee**. A step for one person is not a strategy for everyone.
+That is why the line "this won't solve capitalism" is not a trial of the meal. It reminds us that the narrative of the gift does not replace the decision to guarantee. A step for one person is not a strategy for everyone.
 
 ## The common good is not a spectacle
 
-Back to the banquet. The image is beautiful: a wedding hall, candles, strangers at the table. But justice has no such image. **Justice is that no one needs a cancelled wedding banquet in order to eat.** It is not a video, it is not an emotion, it is a decision - a rent, a wage, a public service, a social safety net that forces no one to rely on a stranger's charity.
+Back to the banquet. The image is beautiful: a wedding hall, candles, strangers at the table. But justice has no such image. Justice is that no one needs a cancelled wedding banquet in order to eat. It is not a video, it is not an emotion. It is a decision: a rent, a wage, a public service, a social safety net that forces no one to rely on a stranger's charity.
 
-In Montreal, Moisson Montreal, Centraide and neighbourhood organisations do this work every day, with real dignity. But the March 2024 figures say what forty-four years of emergency already say: **a society that answers an income problem with generosity does not answer the problem, it manages it.**
+In Montreal, Moisson Montreal, Centraide and neighbourhood organisations do this work every day, with real dignity. But the March 2024 figures say what forty-four years of emergency already say: a society that answers an income problem with generosity does not answer the problem. It manages it.
 
-So the next time a short shows you a good deed "that shocked everyone", you can do two things at once. **Salute the person** who fed someone. And **refuse the narrative** that turns that gesture into a miracle - because believing goodness is rare is already accepting that the worst is normal. The tap, meanwhile, is still running. It is not a sponge we need, it is a valve.
+So the next time a short shows you a good deed "that shocked everyone", I suggest doing two things at once. Salute the person who fed someone. And refuse the narrative that turns that gesture into a miracle. Believing goodness is rare is already accepting that the worst is normal. While we bail with fervour, the hull is still taking on water.
 
 > **Further reading**
 >
