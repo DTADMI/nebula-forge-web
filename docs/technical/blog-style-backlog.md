@@ -4,13 +4,11 @@
 > Marqueurs : gras dense (> 6 pour 100 mots), ouvertures mecaniques (>= 2), absence de voix.
 > Un signal n'est pas un verdict : une note structurelle (lexique, comparatif) a le gras legitime.
 
-Notes analysees : 157. Notes avec au moins un signal : 42.
+Notes analysees : 157. Notes avec au moins un signal : 40.
 
 | Note | Signal | Gras/100m |
 | --- | --- | --- |
 | `lexique-concepts-mots-lutte` | gras(58.7/100m) | 58.7 |
-| `community-land-trust-fiducie-fonciere-communautaire-logement` | gras(7.7/100m) | 7.7 |
-| `elections-municipales-montreal-2021-programmes` | gras(10.2/100m) | 10.2 |
 | `bataille-non-votants-gauche-campagne-terrain` | gras(12.6/100m) | 12.6 |
 | `identite-personnalite-continuite-memoire-thesee-ia` | gras(15.6/100m) | 15.6 |
 | `finance-dette-monnaie-systeme-financier` | gras(6.7/100m) | 6.7 |

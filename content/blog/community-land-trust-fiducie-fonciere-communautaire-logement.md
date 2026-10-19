@@ -11,89 +11,85 @@ status: published
 slug: community-land-trust-fiducie-fonciere-communautaire-logement
 ---
 
-Pourquoi une maison coûte-t-elle si cher ? Pas à cause des murs. La brique, le bois, la toiture, la main-d'œuvre : tout cela a un coût, mais relativement stable. Ce qui explose, c'est le **sol**. Dans la plupart des villes, l'essentiel du prix d'un logement est le prix du terrain, gonflé par la spéculation, la rareté organisée et l'anticipation de plus-value.
+Pourquoi une maison coûte-t-elle si cher ? Pas à cause des murs. La brique, le bois, la toiture, la main-d'œuvre : tout cela a un coût, mais relativement stable. Ce qui explose, c'est le sol. Dans la plupart des villes, l'essentiel du prix d'un logement est le prix du terrain, gonflé par la spéculation, la rareté organisée et l'anticipation de plus-value.
 
-Le **community land trust** (CLT), ou **fiducie foncière communautaire**, part de cette observation simple : si l'on retire le sol du marché, le logement redevient abordable. Et si on l'en retire **pour toujours**, il le reste.
+Le community land trust (CLT), ou fiducie foncière communautaire, part de cette observation simple : si l'on retire le sol du marché, le logement redevient abordable. Et si on l'en retire pour toujours, il le reste.
 
-Avez-vous déjà calculé combien d'années de salaire vaut le **terrain** sous votre logement ? Dans bien des villes, la réponse dépasse une vie de travail. Comme Dorothy dans *Le Magicien d'Oz*, tout le monde finit par le dire : on n'est jamais si bien que chez soi - sauf que « chez soi », aujourd'hui, est d'abord un actif financier.
+Avez-vous déjà calculé combien d'années de salaire vaut le terrain sous votre logement ? Dans bien des villes, la réponse dépasse une vie de travail. Comme Dorothy dans *Le Magicien d'Oz*, tout le monde finit par le dire : on n'est jamais si bien que chez soi, sauf que « chez soi », aujourd'hui, est d'abord un actif financier.
 
 ## 1. D'où ça vient : la Géorgie, 1969
 
-Le premier CLT n'est pas né dans un bureau d'urbanisme, mais dans le mouvement des droits civiques. En 1969, des organisateurs du Sud des États-Unis, dont Charles Sherrod, Shirley Sherrod et Slater King, fondent **New Communities Inc.** près d'Albany, en Géorgie : environ 5 000 acres, la propriété foncière collective combinée à des maisons occupées individuellement et à une terre cultivée en coopérative. À l'époque, c'est l'une des plus grandes propriétés détenues par des agriculteurs noir·e·s aux États-Unis.
+Le premier CLT n'est pas né dans un bureau d'urbanisme, mais dans le mouvement des droits civiques. En 1969, des organisateurs du Sud des États-Unis, dont Charles Sherrod, Shirley Sherrod et Slater King, fondent New Communities Inc. près d'Albany, en Géorgie : environ 5 000 acres, la propriété foncière collective combinée à des maisons occupées individuellement et à une terre cultivée en coopérative. À l'époque, c'est l'une des plus grandes propriétés détenues par des agriculteurs noirs aux États-Unis.
 
-L'intuition est politique avant d'être technique : dans une société où la terre a été confisquée aux Noir·e·s par la violence et la loi, **reprendre la terre ensemble** est une condition de l'émancipation. New Communities devient le modèle reconnu du mouvement des CLT.
+L'intuition est politique avant d'être technique : dans une société où la terre a été confisquée aux Noirs par la violence et la loi, reprendre la terre ensemble est une condition de l'émancipation. New Communities devient le modèle reconnu du mouvement des CLT.
 
 ## 2. Comment ça marche : séparer le sol du bâti
 
-Le mécanisme tient en trois pièces :
+Le mécanisme tient en trois pièces.
 
-**Un organisme à but non lucratif détient le sol, pour toujours.** Il ne le revend pas. Il ne le met pas en garantie pour spéculer.
+Un organisme à but non lucratif détient le sol, pour toujours. Il ne le revend pas. Il ne le met pas en garantie pour spéculer.
 
-**L'occupant·e achète le bâtiment, pas le terrain.** Un **bail emphytéotique** (souvent de 99 ans, renouvelable et transmissible) relie les deux.
+L'occupant achète le bâtiment, pas le terrain. Un bail emphytéotique, souvent de 99 ans, renouvelable et transmissible, relie les deux.
 
-**Une formule de revente** encadre le prix de la prochaine transaction. L'occupant·e qui revend récupère sa mise et une part de la plus-value, mais pas la totalité : le reste profite à l'acheteur·euse suivant·e.
+Une formule de revente encadre le prix de la prochaine transaction. L'occupant qui revend récupère sa mise et une part de la plus-value, mais pas la totalité : le reste profite à l'acheteur suivant.
 
-Résultat : le prix d'entrée est plus bas (le terrain n'est pas payé), la mensualité est plus basse, et le logement reste abordable **à chaque revente**, sans subvention nouvelle. Ce n'est ni de la location, ni de la propriété classique : c'est une **propriété partagée**, où le droit d'usage est privé et le sol est commun.
+Résultat : le prix d'entrée est plus bas, le terrain n'est pas payé, la mensualité est plus basse, et le logement reste abordable à chaque revente, sans subvention nouvelle. Ce n'est ni de la location, ni de la propriété classique : c'est une propriété partagée, où le droit d'usage est privé et le sol est commun.
 
 ## 3. Ce que ça donne, à l'échelle
 
 Les CLT ne sont plus des expériences isolées.
 
-**Champlain Housing Trust (Burlington, Vermont).** Créé en 1984 sous le nom de Burlington Community Land Trust, avec l'appui de Bernie Sanders alors maire, il est aujourd'hui le plus grand CLT des États-Unis : des milliers de logements abordables gérés durablement dans la région. Il montre qu'un CLT municipalisé peut tenir sur des décennies et changer l'échelle.
+Champlain Housing Trust, à Burlington, Vermont : créé en 1984 sous le nom de Burlington Community Land Trust, avec l'appui de Bernie Sanders alors maire, il est aujourd'hui le plus grand CLT des États-Unis, avec des milliers de logements abordables gérés durablement dans la région. Il montre qu'un CLT municipalisé peut tenir sur des décennies et changer l'échelle.
 
-**Bruxelles et Londres.** Le Community Land Trust Bruxelles a livré ses premiers logements (quartier Transvaal), et le London CLT prouve que le modèle fonctionne dans une métropole financiarisée. Les deux figurent parmi les cas documentés par le réseau européen.
+Bruxelles et Londres : le Community Land Trust Bruxelles a livré ses premiers logements, quartier Transvaal, et le London CLT prouve que le modèle fonctionne dans une métropole financiarisée. Les deux figurent parmi les cas documentés par le réseau européen.
 
-**Porto Rico, Caño Martín Peña.** Dans les communautés riveraines de la lagune de San Juan, les habitant·e·s ont formé une **fiducie foncière communautaire** pour se protéger de la spéculation et de l'expulsion. C'est l'un des rares cas où la fiducie sert d'abord à **défendre un quartier menacé**, et non à produire des logements neufs. Le modèle n'est donc pas une invention du Nord global : il a été repris et adapté là où la terre est un enjeu de survie.
+Porto Rico, Caño Martín Peña : dans les communautés riveraines de la lagune de San Juan, les habitants ont formé une fiducie foncière communautaire pour se protéger de la spéculation et de l'expulsion. C'est l'un des rares cas où la fiducie sert d'abord à défendre un quartier menacé, et non à produire des logements neufs. Le modèle n'est donc pas une invention du Nord global : il a été repris et adapté là où la terre est un enjeu de survie.
 
-**Europe.** Le rapport d'état des lieux du **European Community Land Trust Network** (fin 2025) s'appuie sur plus de **500 CLT** et plus de **31 500 logements**.
+Europe : le rapport d'état des lieux du European Community Land Trust Network, fin 2025, s'appuie sur plus de 500 CLT et plus de 31 500 logements.
 
-**Canada.** Le Réseau canadien des fiducies foncières communautaires documente une expansion continue : selon le recensement de 2023, **53 % des Canadien·ne·s vivent dans une région métropolitaine où opère un CLT**, et **27 % des régions métropolitaines** en comptent au moins un.
+Canada : le Réseau canadien des fiducies foncières communautaires documente une expansion continue. Selon le recensement de 2023, 53 % des Canadiens vivent dans une région métropolitaine où opère un CLT, et 27 % des régions métropolitaines en comptent au moins un.
 
-**Québec.** Le modèle a été adapté sous le nom de **fiducie foncière communautaire** (FFC). Territoires solidaires accompagne les municipalités, et la Fiducie foncière communautaire de Verdun en montre une déclinaison montréalaise.
+Québec : le modèle a été adapté sous le nom de fiducie foncière communautaire (FFC). Territoires solidaires accompagne les municipalités, et la Fiducie foncière communautaire de Verdun en montre une déclinaison montréalaise.
 
 ## 4. Pourquoi c'est une institution de « double pouvoir »
 
-Un CLT n'est pas seulement un outil de logement. C'est une **institution parallèle** : une structure que la communauté crée et gouverne, qui ne dépend pas du bon vouloir d'un propriétaire privé.
+Un CLT n'est pas seulement un outil de logement. C'est une institution parallèle : une structure que la communauté crée et gouverne, qui ne dépend pas du bon vouloir d'un propriétaire privé.
 
-C'est exactement ce que le vidéaste et essayiste Eric Rosenfield décrit dans *The Technofeudal Roadmap to Socialism* (2026) comme une pièce du **double pouvoir** : construire, à côté des institutions existantes, des structures qui rendent la classe possédante progressivement inutile. Il insiste sur un point précis : dans un CLT, le sol n'est pas géré par une institution gouvernementale, vulnérable aux retournements politiques, mais par un **organisme à but non lucratif où les membres de la communauté détiennent des parts et votent démocratiquement**. Le sol est donc « plus véritablement socialisé » que la plupart des terrains publics.
+C'est exactement ce que le vidéaste et essayiste Eric Rosenfield décrit dans *The Technofeudal Roadmap to Socialism*, en 2026, comme une pièce du double pouvoir : construire, à côté des institutions existantes, des structures qui rendent la classe possédante progressivement inutile. Il insiste sur un point précis : dans un CLT, le sol n'est pas géré par une institution gouvernementale, vulnérable aux retournements politiques, mais par un organisme à but non lucratif où les membres de la communauté détiennent des parts et votent démocratiquement. Le sol est donc plus véritablement socialisé que la plupart des terrains publics.
 
-Le CLT partage cette logique avec d'autres institutions du même type : les **jardins d'outils** (ludothèques d'objets, dites *libraries of things*), les cuisines solidaires, les cliniques de réduction des risques, les coopératives de travailleurs et les mutuelles d'entraide. Adam Greenfield, dans *Lifehouse* (2024), les décrit comme les « briques de base du double pouvoir ».
+Le CLT partage cette logique avec d'autres institutions du même type : les jardins d'outils, ludothèques d'objets dites *libraries of things*, les cuisines solidaires, les cliniques de réduction des risques, les coopératives de travailleurs et les mutuelles d'entraide. Adam Greenfield, dans *Lifehouse*, 2024, les décrit comme les briques de base du double pouvoir.
 
 ## 5. Ce que ça ne résout pas
 
 L'honnêteté exige de nommer les limites.
 
-**La revente encadrée limite l'enrichissement.** C'est le prix du dispositif : l'occupant·e ne capte pas toute la plus-value. C'est un renoncement assumé à la logique de l'ascenseur patrimonial, et il faut le dire clairement à qui achète. Pour beaucoup, l'accès à un logement stable vaut mieux qu'une promesse de gain ; pour d'autres, c'est un frein.
+La revente encadrée limite l'enrichissement. C'est le prix du dispositif : l'occupant ne capte pas toute la plus-value. C'est un renoncement assumé à la logique de l'ascenseur patrimonial, et il faut le dire clairement à qui achète. Pour beaucoup, l'accès à un logement stable vaut mieux qu'une promesse de gain ; pour d'autres, c'est un frein.
 
-**La gouvernance est exigeante.** Le modèle tripartite classique (résident·e·s, communauté élargie, intérêt public) demande du temps, des compétences et une démocratie quotidienne. Mal géré, il s'épuise.
+La gouvernance est exigeante. Le modèle tripartite classique, résidents, communauté élargie, intérêt public, demande du temps, des compétences et une démocratie quotidienne. Mal géré, il s'épuise.
 
-**Le financement est le verrou principal.** Le CLT ne peut pas payer le sol avec de l'air. Sans subventions publiques, dons, prêts concessionnels ou fonds d'investissement communautaires, il ne démarre pas. C'est pour cette raison qu'avoir des élu·e·s favorables au logement social compte : le gouvernement crée des conditions légales et des financements.
+Le financement est le verrou principal. Le CLT ne peut pas payer le sol avec de l'air. Sans subventions publiques, dons, prêts concessionnels ou fonds d'investissement communautaires, il ne démarre pas. C'est pour cette raison qu'avoir des élus favorables au logement social compte : le gouvernement crée des conditions légales et des financements.
 
-**Le CLT ne remplace pas le logement public.** Il le complète. La comparaison avec Vienne, où le [logement social](/glossaire#social-housing) locatif couvre une grande partie de la population, est utile : le CLT n'est pas la seule voie, et il faut les deux.
+Le CLT ne remplace pas le logement public. Il le complète. La comparaison avec Vienne, où le [logement social](/glossaire#social-housing) locatif couvre une grande partie de la population, est utile : le CLT n'est pas la seule voie, et il faut les deux.
 
 ## 6. Comment passer à l'échelle
 
-Quatre leviers, tirés de l'expérience :
+Quatre leviers, tirés de l'expérience.
 
-**Un cadre légal.** Reconnaître le bail emphytéotique et la propriété dissociée du sol, protéger la vocation perpétuellement abordable, et prévoir des crédits d'impôt pour les dons de terrain.
+Un cadre légal, d'abord : reconnaître le bail emphytéotique et la propriété dissociée du sol, protéger la vocation perpétuellement abordable, et prévoir des crédits d'impôt pour les dons de terrain.
 
-**Un financement permanent.** Un fonds public ou parapublic dédié à l'acquisition de sol, comme il en existe pour d'autres infrastructures. Une fois le sol acquis, il ne ressort jamais du parc.
+Un financement permanent, ensuite : un fonds public ou parapublic dédié à l'acquisition de sol, comme il en existe pour d'autres infrastructures. Une fois le sol acquis, il ne ressort jamais du parc.
 
-**Des terrains publics transférés.** Les municipalités, les institutions et les ordres religieux possèdent des terrains. Les transférer à des CLT plutôt que les vendre au plus offrant.
+Des terrains publics transférés, encore : les municipalités, les institutions et les ordres religieux possèdent des terrains. Les transférer à des CLT plutôt que les vendre au plus offrant.
 
-**Un réseau.** Des fédérations, des institutions financières dédiées et des partages d'expertise (comme le fait le réseau européen) font baisser le coût de création de chaque nouveau CLT.
+Et un réseau, enfin : des fédérations, des institutions financières dédiées et des partages d'expertise, comme le fait le réseau européen, font baisser le coût de création de chaque nouveau CLT.
 
-Le CLT ne fait pas disparaître le marché. Il **retire une marchandise du marché** : le sol. Et il rend cette soustraction irréversible. C'est une manière rare de mener une politique sociale qui ne se défait pas à la prochaine alternance.
+Le CLT ne fait pas disparaître le marché. Il retire une marchandise du marché : le sol. Et il rend cette soustraction irréversible. C'est une manière rare de mener une politique sociale qui ne se défait pas à la prochaine alternance.
 
 Ces choix sont des choix publics. Ce que chaque parti propose sur le logement, le foncier et la fiscalité se compare au [simulateur fédéral](/simulateur-federal).
 
 > **Approfondir : un CLT, est-ce fait pour moi ?**
 >
-> **1. Que possédez-vous ?** Le bâtiment et un bail sur le sol, pas le sol. Vérifiez la durée du bail (souvent 99 ans), son renouvellement et les règles de transfert.
-> **2. Quel sera mon gain à la revente ?** La formule encadre le prix. Faites-la calculer avant d'acheter, sur des scénarios de hausse et de baisse.
-> **3. Qui décide ?** Le conseil (souvent tripartite) vote les règles, les loyers et les ventes. Assistez à une rencontre avant de vous engager.
-> **4. Quelles charges ?** Outre le prêt sur le bâti, il y a un droit de bail périodique et des frais de suivi. Demandez le total annuel.
-> **5. Quelles restrictions ?** Usage, sous-location, rénovation : le bail les encadre. Un CLT est un engagement, pas un achat libre de conditions.
+> Que possédez-vous ? Le bâtiment et un bail sur le sol, pas le sol. Vérifiez la durée du bail, souvent 99 ans, son renouvellement et les règles de transfert. Quel sera mon gain à la revente ? La formule encadre le prix. Faites-la calculer avant d'acheter, sur des scénarios de hausse et de baisse. Qui décide ? Le conseil, souvent tripartite, vote les règles, les loyers et les ventes. Assistez à une rencontre avant de vous engager. Quelles charges ? Outre le prêt sur le bâti, il y a un droit de bail périodique et des frais de suivi. Demandez le total annuel. Quelles restrictions ? Usage, sous-location, rénovation : le bail les encadre. Un CLT est un engagement, pas un achat libre de conditions.
 >
 > Pour du concret au Québec et au Canada, consultez le Réseau canadien des fiducies foncières communautaires et le rapport de 2023 de son recensement.
 
