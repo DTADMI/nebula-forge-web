@@ -4,7 +4,7 @@
 > Marqueurs : gras dense (> 6 pour 100 mots), ouvertures mecaniques (>= 2), absence de voix.
 > Un signal n'est pas un verdict : une note structurelle (lexique, comparatif) a le gras legitime.
 
-Notes analysees : 157. Notes avec au moins un signal : 38.
+Notes analysees : 157. Notes avec au moins un signal : 36.
 
 | Note | Signal | Gras/100m |
 | --- | --- | --- |
@@ -13,7 +13,6 @@ Notes analysees : 157. Notes avec au moins un signal : 38.
 | `finance-dette-monnaie-systeme-financier` | gras(6.7/100m) | 6.7 |
 | `amitie-relation-democratique-neoliberalisme` | gras(10.5/100m) | 10.5 |
 | `grand-age-marchandisation-soin-aines-neoliberalisme` | gras(8.4/100m) | 8.4 |
-| `ascendance-bookworm-critique-isekai-capitalisme` | gras(15.7/100m) | 15.7 |
 | `dictature-automobile-routes-transports-lobbys` | gras(8.4/100m) | 8.4 |
 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | gras(7.4/100m) | 7.4 |
 | `la-breche-paduteam-media-organisation-analyse-critique` | gras(9.5/100m) | 9.5 |
@@ -22,7 +21,6 @@ Notes analysees : 157. Notes avec au moins un signal : 38.
 | `violence-feminicides-excision-enfants-hommes-fatalite` | gras(9.5/100m) | 9.5 |
 | `entraide-defaillance-systemique-benevoles-etat` | gras(6.0/100m) | 6.0 |
 | `fausses-solutions-verdissage-capitalisme-vert` | gras(8.5/100m) | 8.5 |
-| `distillation-ia-hypocrisie-capitaliste-imperialiste` | gras(14.9/100m) | 14.9 |
 | `modes-scrutin-quebec-impact-elections-reforme` | gras(12.1/100m) | 12.1 |
 | `ecole-machine-neoliberalisme-formatage-enfance` | gras(6.6/100m) | 6.6 |
 | `genre-division-propagande-patriarcat-feminisme-solidarite` | gras(8.3/100m) | 8.3 |
