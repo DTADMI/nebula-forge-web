@@ -63,6 +63,28 @@ exécuté par le crochet pré-commit) :
 - **`scripts/check-blog-em-dashes.mjs`** (nouveau) : échoue sur tout U+2014 dans
   `content/blog` ; la règle du tiret ASCII n'était jusqu'ici tenue que par relecture.
 
+## Blog QH (passe complémentaire du 2026-10-19)
+
+Le blogue de QuestHunt n'a pas la même architecture que celui de NFW et ne relève
+pas des mêmes règles de fond (contenu produit et communauté, sans posture
+éditoriale partisane). État mesuré :
+
+- **Contenu réel : base de données.** `app/blog/page.tsx` et
+  `app/blog/[slug]/page.tsx` lisent la table `cms_blog_posts` (CSM), et la locale
+  n'agit que sur le formatage (date, « min de lecture »). Aucun article de blogue
+  QH n'est versionné en Markdown : il n'y a donc pas de corpus à auditer comme
+  celui de NFW.
+- **Repli statique en anglais seulement.** `quest-hunt-web/lib/blog/posts.ts`
+  (5 articles) ne sert que si `cms_blog_posts` ne renvoie aucun article publié.
+  Il est codé en dur en anglais : un visiteur fr y verrait des articles anglais,
+  ce qui contredit la règle « aucune chaîne en dur, EN/FR au minimum »
+  (NF-UI) et NF-BLOG-001.
+- **Aucune garde de blogue côté QH** : ni parité, ni liens, ni dates.
+
+**Recommandation** : soit traduire le repli (5 articles, champ `fr` et sélection
+par locale), soit le supprimer et traiter proprement l'état « aucun article »,
+puis ajouter une garde QH si le CMS introduit du contenu versionné.
+
 ## Reste ouvert (recommandations, non bloquant)
 
 - **Posture éditoriale** : 115 notes sur 156 n'ont pas au moins un des marqueurs
@@ -72,12 +94,14 @@ exécuté par le crochet pré-commit) :
 - **Sources avec lien** : la plupart des pieds citent des livres et rapports sans
   URL. Enrichir avec un DOI ou un lien quand il existe rend la vérification plus
   rapide.
-- **Liens sortants à revérifier** (403 anti-robot, probablement valides pour un
-  humain) : Legifrance, OHCHR, `science.org`, ScienceDirect, UNEP, UNHCR.
-  Commande : `pnpm audit:blog-links`.
-- **Blogue QH** (`quest-hunt-web/lib/blog/posts.ts`) : contenu produit et
-  communauté ; il ne relève pas de la posture éditoriale NFW et n'est pas couvert
-  par ces gardes. À vérifier séparément si on veut une passe équivalente.
+- **Liens sortants** : les 26 URL signalées par `pnpm audit:blog-links` sont des
+  **faux positifs du vérificateur**. Revérifiées le 2026-10-19 avec un agent
+  utilisateur navigateur depuis notre IP : Legifrance, OHCHR, ILO, UNESCO,
+  Britannica, `science.org`, ScienceDirect, SAGE, Wiley, UNEP et UNHCR répondent
+  toutes en **403 anti-robot**. Un humain les ouvre sans problème ; aucun de ces
+  liens n'est mort. À revérifier avec un outil qui respecte les robots ou avec un
+  service d'archives, jamais en les retirant du pied de sources.
+- **Blog QH** : voir la section précédente (repli statique EN, aucune garde).
 
 ## Refaire la passe
 
