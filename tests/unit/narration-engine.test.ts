@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
-import { NarrationEngine } from "@/lib/audio/narration-core";
+import { NarrationEngine, estimateSpeechMs } from "@/lib/audio/narration-core";
 
 class FakeUtterance {
   text: string;
@@ -65,6 +65,11 @@ function makeEngine(root: Element) {
   });
 }
 
+/** Flush only the `setTimeout(0)` restart, never the duration gate or watchdog. */
+function flushRestart() {
+  vi.advanceTimersByTime(0);
+}
+
 describe("NarrationEngine (shared engine, NF-AUDIO-001)", () => {
   beforeEach(() => {
     vi.useFakeTimers();
@@ -81,7 +86,7 @@ describe("NarrationEngine (shared engine, NF-AUDIO-001)", () => {
     const engine = makeEngine(document.getElementById("root")!);
 
     engine.play();
-    vi.runAllTimers();
+    flushRestart();
     expect(engine.mode).toBe("playing");
     expect(engine.total).toBeGreaterThan(1);
     expect(spoken).toHaveLength(1);
@@ -89,10 +94,41 @@ describe("NarrationEngine (shared engine, NF-AUDIO-001)", () => {
     spoken[0].onstart?.();
     expect(progress.at(-1)?.[1]).toBe(engine.total);
 
+    // An honest `end` (after the whole utterance) chains immediately.
+    vi.advanceTimersByTime(estimateSpeechMs(spoken[0].text, 1) + 1);
     spoken[0].onend?.();
-    // The next chunk starts only after the first one ends: never a long queue.
     expect(spoken).toHaveLength(2);
     expect(spoken[1].text).not.toBe(spoken[0].text);
+  });
+
+  it("delays the next chunk when onend arrives before the audio could finish", () => {
+    document.body.innerHTML = `<div id='root'><p>${longText()}</p></div>`;
+    const engine = makeEngine(document.getElementById("root")!);
+
+    engine.play();
+    flushRestart();
+    const expected = estimateSpeechMs(spoken[0].text, 1);
+    expect(expected).toBeGreaterThan(400);
+
+    // Firefox reported `end` after ~1 s for a chunk Piper needs ~5 s to speak.
+    spoken[0].onend?.();
+    expect(spoken).toHaveLength(1);
+
+    vi.advanceTimersByTime(expected - 1);
+    expect(spoken).toHaveLength(1);
+    vi.advanceTimersByTime(2);
+    expect(spoken).toHaveLength(2);
+  });
+
+  it("advances by watchdog when the browser fires neither end nor error", () => {
+    document.body.innerHTML = `<div id='root'><p>${longText()}</p></div>`;
+    const engine = makeEngine(document.getElementById("root")!);
+
+    engine.play();
+    flushRestart();
+    expect(spoken).toHaveLength(1);
+    vi.advanceTimersByTime(estimateSpeechMs(spoken[0].text, 1) + 5001);
+    expect(spoken).toHaveLength(2);
   });
 
   it("keeps the page language and never copies the voice language tag", () => {
@@ -112,7 +148,7 @@ describe("NarrationEngine (shared engine, NF-AUDIO-001)", () => {
     });
 
     engine.play();
-    vi.runAllTimers();
+    flushRestart();
     expect(spoken[0].voice).toBe(voice);
     // Firefox can report en-US for the French voice; copying that tag made the
     // host load the English Piper model and read French with an English voice.
@@ -124,19 +160,20 @@ describe("NarrationEngine (shared engine, NF-AUDIO-001)", () => {
     const engine = makeEngine(document.getElementById("root")!);
 
     engine.play();
-    vi.runAllTimers();
+    flushRestart();
     const cancelled = spoken[0];
     expect(spoken).toHaveLength(1);
 
     // Restart before the first utterance ends: speed change, seek, click-to-read.
     engine.play(0, 0);
-    vi.runAllTimers();
+    flushRestart();
     expect(spoken).toHaveLength(2);
 
     // Firefox can still deliver `onend` for the cancelled utterance. Ignoring it
     // is what prevents a second chain from advancing in parallel: without it the
     // reader skipped and repeated whole passages (measured on the deployed site).
     cancelled.onend?.();
+    vi.advanceTimersByTime(1000);
     expect(spoken).toHaveLength(2);
   });
 
@@ -145,9 +182,10 @@ describe("NarrationEngine (shared engine, NF-AUDIO-001)", () => {
     const engine = makeEngine(document.getElementById("root")!);
 
     engine.play();
-    vi.runAllTimers();
+    flushRestart();
     spoken[0].onstart?.();
     spoken[0].onend?.();
+    vi.advanceTimersByTime(estimateSpeechMs(spoken[0].text, 1) + 1);
     const secondText = spoken[1].text;
     spoken[1].onstart?.();
 
@@ -156,7 +194,7 @@ describe("NarrationEngine (shared engine, NF-AUDIO-001)", () => {
     const index = engine.index;
 
     engine.toggle();
-    vi.runAllTimers();
+    flushRestart();
     expect(engine.mode).toBe("playing");
     expect(engine.index).toBe(index);
     expect(spoken.at(-1)?.text).toBe(secondText);
@@ -174,7 +212,7 @@ describe("NarrationEngine (shared engine, NF-AUDIO-001)", () => {
     });
 
     engine.play();
-    vi.runAllTimers();
+    flushRestart();
     expect(spoken[0].rate).toBe(1);
 
     // The speed control changes the getter and restarts the narration. The NEXT
@@ -182,7 +220,7 @@ describe("NarrationEngine (shared engine, NF-AUDIO-001)", () => {
     // exactly what happened once Piper became the default voice on Linux.
     rate = 1.75;
     engine.play(engine.index, engine.wordOffset);
-    vi.runAllTimers();
+    flushRestart();
     expect(spoken.at(-1)?.rate).toBe(1.75);
   });
 
@@ -195,7 +233,7 @@ describe("NarrationEngine (shared engine, NF-AUDIO-001)", () => {
     expect(target).toBeGreaterThanOrEqual(0);
 
     engine.playFromWord(target);
-    vi.runAllTimers();
+    flushRestart();
     expect(spoken.at(-1)?.text.startsWith("gamma")).toBe(true);
   });
 
@@ -203,7 +241,7 @@ describe("NarrationEngine (shared engine, NF-AUDIO-001)", () => {
     document.body.innerHTML = "<div id='root'><p>alpha beta gamma</p></div>";
     const engine = makeEngine(document.getElementById("root")!);
     engine.play();
-    vi.runAllTimers();
+    flushRestart();
     spoken[0].onstart?.();
     spoken[0].onboundary?.({ name: "word", charIndex: 0 });
     const highlights = (window.CSS as unknown as { highlights: Map<string, unknown> }).highlights;

@@ -264,6 +264,21 @@ sans rien faire, donc une seule chaine reste active. Le wrapper utilise aussi
 `curl -f`, pour qu'une reponse d'erreur du serveur ne soit jamais jouee comme un
 fichier WAV.
 
+**Correctif (2026-10-19, mesure reproduite). Meme une seule chaine avancait trop
+tot.** Sur une page FR avec la voix `fr_FR-siwis-medium` et la vitesse 1,75, une
+sonde pilotant Firefox a mesure : un segment de 43 mots a rendu `end` apres
+**0,94 s**, un autre de 42 mots apres 4,88 s, alors que Piper demande environ
+5,5 s pour 30 mots a cette vitesse (le meme texte en anglais a vitesse 1,0
+rendait un `end` correct a 14,5 s). `onend` n'est donc pas fiable comme signal de
+fin d'audio dans cette condition, et chainer dessus relancait la lecture avant
+la fin : speech-dispatcher annulait ce qui jouait, d'ou les segments coupes et la
+voix qui semble « accentuee ». Le moteur n'avance plus sur `onend` seul : il
+estime la duree (`estimateSpeechMs`, 190 mots/minute a vitesse 1, cale sur Piper)
+et attend qu'elle soit ecoulee. `onend` ne peut plus que **retarder** l'avancee,
+jamais l'avancer ; un chien de garde de 5 s fait avancer si le navigateur
+n'emet ni `end` ni `error`. Deux tests verrouillent le retard et le chien de
+garde.
+
 **Preferences locales** (`localStorage`) : `nf-article-audio-prefs`
 (`speed`, `voiceName`, `follow`, `shortcuts`, `lineFocus`, `pitch`, `volume`,
 `fontSize`, `lineHeight`, `letterSpacing`, `theme`) et

@@ -22,6 +22,8 @@ export interface AudioWordMap {
 
 export function countSpeechWords(text: string): number;
 export function normalizeForSpeech(text: string): string;
+export const SPEECH_WORDS_PER_MINUTE: number;
+export function estimateSpeechMs(text: string, rate?: number): number;
 export function splitIntoSpeechChunksWithWordIndex(text: string, maxLength?: number, lang?: string): SpeechChunk[];
 export function splitIntoSpeechChunks(text: string, maxLength?: number, lang?: string): string[];
 export function sliceFromWord(text: string, skip: number): string;
