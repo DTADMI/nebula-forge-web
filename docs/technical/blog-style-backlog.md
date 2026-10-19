@@ -4,7 +4,7 @@
 > Marqueurs : gras dense (> 6 pour 100 mots), ouvertures mecaniques (>= 2), absence de voix.
 > Un signal n'est pas un verdict : une note structurelle (lexique, comparatif) a le gras legitime.
 
-Notes analysees : 157. Notes avec au moins un signal : 71.
+Notes analysees : 157. Notes avec au moins un signal : 69.
 
 | Note | Signal | Gras/100m |
 | --- | --- | --- |
@@ -13,7 +13,6 @@ Notes analysees : 157. Notes avec au moins un signal : 71.
 | `welcome-to-nebula-forge` | gras(7.7/100m) | 7.7 |
 | `programme-montreal-politique-socialisme-municipal` | gras(34.6/100m) | 34.6 |
 | `programme-recommande-montreal-quebec-canada-interieur-exterieur` | gras(19.3/100m) | 19.3 |
-| `art-culture-imagination-lutte` | gras(13.6/100m) | 13.6 |
 | `climat-ecosocialisme-transition` | gras(12.0/100m) | 12.0 |
 | `ville-champ-de-bataille-lefebvre-harvey` | gras(10.5/100m) | 10.5 |
 | `feminicides-racistes-intersections-lois-justice` | gras(8.1/100m) | 8.1 |
@@ -30,7 +29,6 @@ Notes analysees : 157. Notes avec au moins un signal : 71.
 | `salaire-a-vie-securite-sociale` | gras(11.1/100m) | 11.1 |
 | `banque-publique-logement-social-financement` | gras(16.9/100m) | 16.9 |
 | `colonialisme-peuplement-terres-volees-land-back-decolonisation` | gras(12.7/100m) | 12.7 |
-| `autonomie-alimentaire-souverainete-agriculture` | gras(16.7/100m) | 16.7 |
 | `cynisme-intelligence-pose-dialogue` | gras(9.4/100m) | 9.4 |
 | `eco-regions-bassins-versants-divisions-territoriales` | gras(17.2/100m) | 17.2 |
 | `elections-municipales-montreal-2025-programmes` | gras(10.6/100m) | 10.6 |

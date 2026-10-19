@@ -1,80 +1,72 @@
-Mark Fisher wrote it: "it is easier to imagine the end of the world than the end of capitalism". This sentence is not a metaphor: it is a **diagnosis**. Capitalism has colonized not only our lives, but our **imagination**. And it is there, precisely, that art becomes a battlefield.
+Mark Fisher wrote: "it is easier to imagine the end of the world than the end of capitalism." That sentence is not a metaphor, it is a diagnosis. Capitalism has colonised not only our lives, but our imagination. And it is precisely there that art becomes a battlefield.
 
-This note says why art, culture, and imagination are not "side-note" - but the **front line** of the struggle.
+The image is that of a map. You can fight over a territory as long as you know it exists; you do not fight for a country you have stopped carrying on the map. Capitalist realism has erased, from the map of the possible, everything that is not the market. Art is what redraws the map.
+
+This note says why art, culture and imagination are not side matters, but the front line of the struggle.
 
 > **Go deeper: Fisher's capitalist realism**
 >
-> Mark Fisher (2009) names "**capitalist realism**" a cultural situation where capitalism is no longer one economy among others, but the **limit of the imaginary**: it becomes impossible to seriously conceive an alternative, as it was impossible to conceive the end of the world without it. His diagnosis became famous. It is also **debated**: some critics find the thesis too totalizing (alternatives exist and are practised), others criticize its abstraction. The concept keeps its force when treated as a **cultural diagnosis** to be tested, not a law: where, concretely, is the alternative made unthinkable? That question opens the action.
+> Mark Fisher (2009) names "capitalist realism" a cultural situation where capitalism is no longer one economy among others, but the limit of the imaginary: it becomes impossible to seriously conceive an alternative, as it was impossible to conceive the end of the world without it. His diagnosis has become famous. It is also debated: some critics find the thesis too totalising, alternatives exist and are practised, others criticise its abstraction. The concept retains its force when treated as a cultural diagnosis to be tested, not a law: where, concretely, is the alternative made unthinkable? That question is what opens action.
 >
 > - Mark Fisher, *Capitalist Realism: Is There No Alternative?*, Zero Books, 2009.
 
-## The confiscated imagination
+## Confiscated imagination
 
-Capitalism does not only control production. It controls the **narrative**. Films, series, games, advertising: everywhere, we are told the world is "like that" - competitive, selfish, without alternative. This is **capitalist realism**: the colonization of the imaginary, making any other organization of the world **unthinkable**.
+Capitalism does not only control production. It controls the story. Films, series, games, advertising: everywhere, we are told the world is "like that", competitive, selfish, without alternative. That is capitalist realism, the colonisation of the imaginary, which makes any other organisation of the world unthinkable.
 
-And art is **commodified**: reduced to a product, a "content", an investment. The artist becomes a "self-entrepreneur", the work an "asset". We no longer create to say the world - we produce for the market.
+And art itself is commodified: reduced to a product, to content, to an investment. The artist becomes an entrepreneur of the self, the work an asset. We no longer create to say the world, we produce for the market.
 
 ## Art as a weapon
 
-But art has always been a **weapon of resistance**. The songs that awaken, the novels that make us see otherwise, the images that make the invisible visible: art has a power discourse does not - it **touches**, it **shakes**, it **opens possibilities**.
+But art is also, and always has been, a weapon of resistance. Songs that awaken, novels that make us see otherwise, images that make the invisible visible: art has a power that discourse lacks, it touches, it upends, it opens possibilities.
 
-That is why revolutions have always been also **cultural revolutions**: one does not change the world without changing how we see, feel, and imagine it. Art is not the cherry on the cake of the struggle - it is the **motor** of political imagination.
+That is why revolutions have always also been cultural revolutions: you do not change the world without changing the way it is seen, felt, imagined. Art is not the cherry on the cake of struggle, it is the engine of political imagination.
 
-> **Go deeper: the concrete utopia**
+> **Go deeper: concrete utopia**
 >
-> Speaking of utopia does not mean daydreaming. Ernst Bloch distinguishes **abstract utopia** (the dream that does not say by what means) from the **concrete utopia** - one rooted in potentialities already present. Ruth Levitas draws a method from it: utopia as a **tool for exploring** the social, the "imaginary reconstitution of society". Concretely: instead of opposing "realism" to dreams, we ask each proposal what it implies, what a day in that world would look like, and which paths lead there. That is exactly what our simulator does - costing utopia to make it debatable.
+> Speaking of utopia does not mean dreaming in the air. Ernst Bloch distinguishes abstract utopia, the dream that does not say by what means, from concrete utopia, the one rooted in potentialities already present. Ruth Levitas draws a method from it: utopia as a tool for exploring the social, the "imaginary reconstitution of society". Concretely, instead of opposing realism to dreams, we ask of each proposal what it implies, what a day in that world would look like, and what paths lead there. That is exactly what our simulator does: quantify the utopia to make it debatable.
 >
 > - Ernst Bloch, *The Principle of Hope* (1954-1959).
 > - Ruth Levitas, *Utopia as Method: The Imaginary Reconstitution of Society*, Palgrave Macmillan, 2013.
 
-## What they tell us / The reality
+## Three beliefs to set down
 
-### Myth 1: "Art is a luxury, entertainment"
+### "Art is a luxury, entertainment"
 
-**What they tell us**: art is for relaxing; politics is serious.
+Art would be for relaxing; politics would be serious. Yet art is where the imaginary is forged, and the imaginary precedes the real. We do not build what we cannot imagine. Art is not a luxury, it is a condition of transformation.
 
-**The reality**: art is where the **imaginary** is forged - and the imaginary precedes the real. We do not build what we cannot imagine. Art is not a luxury: it is a **condition** of transformation.
+### "Art must be profitable to exist"
 
-### Myth 2: "Art must be profitable to exist"
+If it does not sell, it is worth nothing. Yet market value is not value. The most decisive art is often the most free, the art that brings the market nothing and humanity everything. The market does not measure art, it betrays it.
 
-**What they tell us**: if it doesn't sell, it's worth nothing.
+### "Mass culture is neutral"
 
-**The reality**: market value is not value. The most decisive art is often the most **free** - that which yields nothing to the market and everything to humanity. The market does not measure art: it **betrays** it.
+Films and series would be mere entertainment. Yet mass culture is the vehicle of capitalist realism. Every story showing only one possible world is propaganda, even and especially when it believes itself apolitical (see [our note on manufacturing consent](/blog/fabrication-consentement-propagande-medias)).
 
-### Myth 3: "Mass culture is neutral"
+## Freeing the imagination
 
-**What they tell us**: films and series are mere entertainment.
+Art for all, not for the market, first: fund artists through a lifetime salary (CSGU), free creation from the tyranny of profitability. An artist who does not have to sell can create to say the world.
 
-**The reality**: mass culture is the **vehicle** of capitalist realism. Every narrative showing only one possible world is **propaganda** - even (especially) when it believes itself apolitical. (See [our note on manufacturing consent](/blog/fabrication-consentement-propagande-medias).)
+Popular places of creation, next: libraries, cultural centres, open workshops, spaces where people create together, free, without a commercial purpose.
 
-## The strategy: free the imagination
+A culture that opens possibilities, again: stories that show other worlds, not dystopias, but concrete utopias. Against capitalist realism, a radical imagination.
 
-**1. Art for all, not for the market.** Fund artists through the lifetime wage (CSGU), free creation from the tyranny of profitability. An artist who does not have to sell can create to say the world.
+Democratise cultural production, next: against monopolies, Disney, Netflix, the majors, cooperative media and works, produced by and for people.
 
-**2. Popular creation spaces.** Libraries, cultural centres, open workshops: spaces where we create together, freely, without market purpose.
+And recognise art as a common good, finally: art belongs to no one and benefits everyone. Taking it out of the market means giving it back to humanity.
 
-**3. A culture that opens possibilities.** Narratives showing other worlds - not dystopias, but **concrete utopias**. Against capitalist realism, a **radical imagination**.
+Fisher's lesson is a programme: if we want to change the world, we must first re-imagine it. And that is exactly what free art does, it proves, by showing it, that another world is possible.
 
-**4. Democratize cultural production.** Against the monopolies (Disney, Netflix, the majors): **cooperative** media and works, produced by and for the people.
+## Explore in the simulator
 
-**5. Recognize art as a common good.** Art belongs to no one and benefits everyone. Taking it out of the market is returning it to humanity.
+The CSGU module (lifetime salary) of our [federal simulator](/simulateur-federal) funds artists outside the market. Switch it on and watch what a society that frees the imagination becomes.
 
-Fisher's lesson is a program: **if we want to change the world, we must first re-imagine it.** And that is exactly what free art does - it proves, by showing it, that another world is possible.
-
-> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+> We do not build a world we cannot imagine. Art is the first worksite. An erased map cannot be travelled; free art redraws it.
 
 > **Further reading**
 >
 > - [NFW glossary: media concentration](/glossaire#media-concentration), [public broadcasting](/glossaire#public-broadcasting) and [commons](/glossaire#commons).
 > - [Nebula Forge: manufacturing consent](/blog/fabrication-consentement-propagande-medias) and [transgressive art and the far right](/blog/art-transgressif-recuperation-extreme-droite).
-
-## Explore in the simulator
-
-The CSGU (lifetime wage) module of our simulator funds artists outside the market. Activate it and see what a society becomes that frees the imagination.
-
-👉 **[Open the simulator](/simulator)**
-
-> You don't build a world you can't imagine. Art is the first construction site.
 
 ---
 

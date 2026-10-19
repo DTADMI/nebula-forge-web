@@ -1,127 +1,120 @@
-Canada imports nearly **half of its food**. Three grocery chains control **63% of the market**. And average farm debt reaches **$1.5M per farm**. During the pandemic, we discovered the fragility of this chain: a world where we eat thanks to ships, trucks, and logistics chains we do not control. This note addresses **food autonomy** - how to create it, manage it, maintain it. It extends [our Montreal program](/blog/programme-montreal-politique-socialisme-municipal) and [our note on the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
+Canada imports nearly half its food. Three grocery chains control 63% of the market. And average farm debt reaches $1.5M per farm. During the pandemic, we discovered the fragility of that chain: a world where we eat thanks to ships, trucks and logistics chains we do not control. This note deals with food autonomy, how to create it, manage it, maintain it. It extends [our programme for Montreal](/blog/programme-montreal-politique-socialisme-municipal) and [our note on the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
 
-Open your fridge. Count what comes from here. If you are like the Canadian average, roughly half of what you see crossed a border before reaching your plate. In *The Martian*, a man survives by growing potatoes on a red desert. A province that imports half its meal does not have that luxury: it needs the ships to arrive.
+Open your fridge. Count what comes from here. If you are like the Canadian average, about half of what you see crossed a border before reaching your plate. In *The Martian*, a man survives because he grows potatoes in a red desert. A province that imports half its meal does not have that luxury: it needs the ships to arrive.
 
-## Food sovereignty, not just "security"
+That is food dependence: your plate filled by a chain you neither see nor decide. Autonomy means taking back control of that chain, not producing everything yourself, but choosing your dependencies.
 
-We must first distinguish two concepts often confused:
+## Sovereignty, not just "security"
 
-- **Food security**: having enough to eat, wherever it comes from. A country can be "secure" while importing everything - and thus being **dependent**.
-- **Food sovereignty**: the **right of peoples** to healthy, culturally appropriate food produced through ecologically sound and sustainable methods - **and the right to define their own food systems**. This is the definition launched in 1996 by **La Via Campesina**, the global peasant movement (200 million members).
+First we must distinguish two concepts that get confused.
 
-The difference is political: security is being fed; sovereignty is **deciding** how we feed ourselves. Food autonomy is sovereignty, applied to a territory.
+Food security is having enough to eat, regardless of where it comes from. A country can be "secure" while importing everything, and therefore dependent. Food sovereignty is the right of peoples to healthy, culturally appropriate food, produced by ecologically sustainable methods, and the right to define their own food system. It is the definition launched in 1996 by La Via Campesina, the global peasant movement of 200 million members.
+
+The difference is political: security is being fed; sovereignty is deciding how one is fed. Food autonomy is sovereignty applied to a territory.
 
 > **Go deeper: food sovereignty according to La Via Campesina**
 >
-> The concept was formulated in 1996 by La Via Campesina, then sharpened in 2007 at **Nyeleni (Mali)**, where more than 500 representatives from 80 countries adopted a definition that became the reference: the right of peoples to healthy, culturally appropriate food produced through ecologically sound and sustainable methods, **and to define their own food system**. It puts the needs of those who produce, distribute and consume food at the heart of policies, before the demands of markets and corporations. Food sovereignty is therefore not a slogan: it is a **decision grid** - who decides, for whom, and by what criteria.
+> The concept was formulated in 1996 by La Via Campesina, then refined in 2007 at Nyéléni, Mali, where more than 500 representatives from 80 countries adopted a definition that has become the reference: the right of peoples to healthy, culturally appropriate food, produced by ecologically sustainable methods, and to define their own food system. It places the needs of those who produce, distribute and consume at the heart of policy, before the demands of markets and corporations. Food sovereignty is therefore not a slogan, it is a decision grid: who decides, for whom, and by what criteria.
 >
 > - La Via Campesina, *Food Sovereignty: A Manifesto*, 1996.
-> - *Nyeleni Declaration*, Forum for Food Sovereignty, 2007.
+> - *Nyéléni Declaration*, Forum for Food Sovereignty, 2007.
 
-## The problem: a globalized, fragile food system
+## The problem: a fragile system
 
-The current system is built on three pillars that make it **fragile**:
+The current system rests on three pillars that make it fragile.
 
-1. **Dependency**: importing half of one's food is depending on ships, oil, logistics chains - and the countries that control them. A war, a pandemic, a blockade, and we no longer eat.
-2. **Concentration**: three chains control 63% of the market. Their interest is not to feed: it is to **maximize profit**, at the expense of producers (underpaid) and consumers (overcharged).
-3. **Industrial agriculture**: monocultures, pesticides, synthetic fertilizers, massive debt ($1.5M/farm). It exhausts the soil, the climate, and the peasants - and it depends on oil.
+Dependence, first: importing half one's food means depending on ships, oil, logistics chains, and the countries that control them. A war, a pandemic, a blockade, and we stop eating.
 
-Food autonomy is the **exit** from these three pillars.
+Concentration, next: three chains control 63% of the market. Their interest is not to feed, it is to maximise profit, at the expense of producers, paid at a discount, and consumers, overcharged.
 
-## How to create, manage, and maintain autonomy
+Industrial agriculture, again: monocultures, pesticides, synthetic fertilisers, massive debt of $1.5M per farm. It exhausts soils, climate and peasants, and it depends on oil.
 
-**1. Agroecology.** The foundation: producing **with** nature, not against it - rotations, polycultures, natural fertility, without synthetic pesticides or fertilizers. This is what La Via Campesina defends as the "cornerstone" of food sovereignty: a **living** agriculture, not an industrial one.
+Food autonomy is the exit from these three pillars.
 
-**2. Short circuits.** Directly linking producers and consumers: **CSAs** (community-supported agriculture), public markets, cooperative groceries. The short circuit removes the intermediary (the three chains) and **repays** peasant labour.
+## How to create, manage and maintain autonomy
 
-**3. Urban agriculture.** Collective gardens, urban farms, cultivated rooftops: feeding cities **from** cities, and recreating the link between plate and land. Cuba gave the most striking demonstration (see below).
+Agroecology, first, is the foundation: produce with nature, not against it, rotations, polycultures, natural fertility, without pesticides or synthetic fertilisers. It is what La Via Campesina defends as the cornerstone of food sovereignty: a living agriculture, not industrial.
 
-**4. Farmland trusts.** Agricultural land is **speculated on** (it goes to subdivisions and investments). Land trusts take it **out of the market**, renting it long-term to peasants - so the land stays with **those who farm it**.
+Short circuits, next: link producers and consumers directly, through community-supported agriculture, public markets, cooperative grocery stores. The short circuit removes the intermediary, the three chains, and pays peasant labour.
 
-**5. Seed sovereignty.** Seeds are **patented** by multinationals (see [our note on the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme)). Food sovereignty requires the right to **resow freely**, without depending on industrial seeds.
+Urban agriculture, again: collective gardens, urban farms, cultivated rooftops. Feed cities from cities, and rebuild the link between plate and land. Cuba gave the most striking demonstration.
 
-**6. Cooperative conversion.** Agricultural cooperatives (the **Mondragon** model, or Quebec dairy cooperatives): producers **owning** their tool, deciding together - not employees of an agro-industrialist.
+Agricultural land trusts, next: farmland is speculated, it goes to subdivisions and investments. Trusts take it out of the market and lease it long-term to peasants, so land stays with those who cultivate it.
+
+Seed sovereignty, again: seeds are patented by multinationals (see [our note on the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme)). Food sovereignty demands the right to re-sow freely, without depending on industrial seeds.
+
+And cooperative conversion, finally: agricultural cooperatives, the Mondragon model or Quebec dairy cooperatives, where producers own their tool and decide together, rather than being employees of an agribusiness.
 
 ## The local case: Quebec and interprovincial partnerships
 
-Quebec has a long ambition of autonomy: from Jean Garon's "self-sufficiency" (1977) to the **2025-2035 Biofood Policy** ("Nourrir nos ambitions"). But it remains **dependent**: a large part of what we eat comes from elsewhere.
+Quebec has a long ambition of autonomy, from Jean Garon's "self-sufficiency" in 1977 to the 2025-2035 Biofood Policy, "Feeding our ambitions". But it remains dependent: a large part of what we eat comes from elsewhere.
 
-And this is where **interprovincial partnerships** come in. **Interprovincial trade barriers** cost the Canadian economy **~$200B/year** - and **88% of SMEs** want them eliminated. These barriers prevent precisely what could found autonomy: Quebec buying **Prairie wheat**, the Maritimes buying **Quebec milk and cheese**, pooling **purchases** and **processing**.
+And this is where interprovincial partnerships come in. Barriers to interprovincial trade cost the Canadian economy about $200bn a year, and 88% of SMEs want them eliminated. Those barriers prevent precisely what could found autonomy: Quebec buying Prairie wheat, the Maritimes buying Quebec milk and cheese, mutualising purchases and processing.
 
-Food autonomy is not **autarky** (withdrawing into oneself). It is **cooperation**: a network of territories feeding themselves **together**, at the scale of the basin, the province, the federation - rather than depending on global chains. Eliminating interprovincial barriers, and building **food solidarity between provinces**, is a cornerstone of this autonomy.
+Food autonomy is not autarky, withdrawing into oneself. It is cooperation: a network of territories feeding themselves together, at the scale of the basin, the province, the federation, rather than depending on global chains. Removing interprovincial barriers, and building food solidarity between provinces, is a centrepiece of that autonomy.
 
-> **Go deeper: interprovincial barriers, a debated figure**
+> **Go deeper: interprovincial barriers, a disputed figure**
 >
-> The cost of internal trade barriers is the subject of **widely divergent** estimates, and that must be said. The IMF puts the gain from full dismantling at about **7% of GDP** (~$210B), equivalent to a 9% "tariff"; other figures circulate (~$200-240B). But the Canadian Centre for Policy Alternatives (CCPA) disputes these amounts: they rest on overly optimistic assumptions, and poorly designed liberalization (mutual recognition of standards) could **weaken** protections. The CFIB, for its part, documents that **88% of SMEs** want barriers removed. The solid point is therefore not the exact figure, but that there is a **reservoir of cooperation** here - provided it serves workers and social standards, not undermines them.
+> The cost of internal trade barriers is subject to very divergent estimates, and that must be said. The IMF assesses the gain from full dismantling at about 7% of GDP, nearly $210bn, equivalent to a 9% tariff; other figures circulate, around $200 to $240bn. But the Canadian Centre for Policy Alternatives disputes these amounts: they would rest on overly optimistic assumptions, and poorly designed liberalisation, through mutual recognition of standards, could weaken protections. The CFIB, for its part, documents that 88% of SMEs call for removing barriers. The solid point is therefore not the exact figure, but the fact that there is a deposit of cooperation there, provided it is done in the service of workers and social standards, not against them.
 >
-> - IMF, *Canada: internal trade barriers*, 2025 (~7% of GDP).
+> - IMF, *Canada: internal trade barriers*, 2025 (≈7% of GDP).
 > - CCPA, *Those big GDP numbers about interprovincial trade barriers are wrong*.
 > - CFIB, *State of Internal Trade Report Card*, 2024.
 
 ## The example that changed everything: Cuba
 
-The most striking case is **Cuba**. In 1990, the collapse of the USSR abruptly cut the island off from its imports of oil, fertilizers, and food. Facing announced famine, Cuba invented, by necessity, the world's largest agroecological transition: land redistribution, diversification, **urban agriculture** (the *organopónicos*, urban gardens feeding Havana), **organic** agriculture without oil.
+The most striking case is Cuba. In 1990, the collapse of the USSR abruptly cut the island off from its imports of oil, fertiliser and food. Facing predicted famine, Cuba invented, out of necessity, the largest agroecological transition in the world: land redistribution, diversification, urban agriculture with the organopónicos, the urban gardens that feed Havana, organic agriculture without oil.
 
-The result is documented: Cuba **fed its population** without synthetic fertilizers or pesticides, and became, according to researchers, "one of the most vibrant urban agricultural movements in the world". The lesson: food autonomy is **possible**, even in extreme conditions - provided one **chooses** it.
+The result is documented: Cuba fed its population without synthetic fertiliser or pesticides, and became, according to researchers, "one of the most vibrant urban agriculture movements in the world". The lesson: food autonomy is possible, even in extreme conditions, provided it is chosen.
 
 > **Go deeper: Cuba, what the transition really did**
 >
-> The "special period" of the 1990s was a **brutal crisis**: loss of Soviet imports, rationing, shortage, exodus. The agroecological transition was no stroll: it was imposed by necessity, and it produced **partial but real** results - land redistribution, diversification, urban agriculture (Havana's *organoponicos*), and food production without oil inputs. Researchers insist: it is "one of the most vibrant urban agricultural movements in the world", but also a **partial** answer to an immense problem. The takeaway: autonomy is possible; it does not come without cost or political choice.
+> The "special period" of the 1990s was a brutal crisis: loss of Soviet imports, rationing, shortage, exodus. The agroecological transition was no stroll: it was imposed by necessity, and it produced partial but real results, land redistribution, diversification, urban agriculture, and food production without oil inputs. Researchers insist: it is "one of the most vibrant urban agriculture movements in the world", but also a partial response to an immense problem. To remember: autonomy is possible; it does not come without cost or political choice.
 >
 > - *Food Security, Food Sovereignty, and Urban Agriculture in Cuba*, Latin American Perspectives, 2024.
 > - *A Cuban Success Story: Urban Agriculture*, Review of Radical Political Economics.
 
-## What they tell us / The reality
+## Three beliefs to set down
 
-### Myth 1: "Industrial agriculture is the only way to feed the world"
+### "Industrial agriculture is the only way to feed the world"
 
-**What they tell us**: without fertilizers, pesticides, and monocultures, we couldn't feed 8 billion people.
+Without fertiliser, pesticides and monocultures, we would not feed eight billion people, they say. Yet agroecology feeds, and often better, per hectare, than industry, which wastes, exhausts and exports. Cuba, La Via Campesina and thousands of studies show it: we can feed the world without destroying it.
 
-**The reality**: agroecology **feeds** - and often better, per hectare, than industry (which wastes, exhausts, and exports). Cuba, La Via Campesina, and thousands of studies show it: we can feed the world **without** destroying it.
+### "Autonomy means autarky and withdrawal"
 
-### Myth 2: "Autonomy is autarky and withdrawal"
+Feeding oneself would be protectionism, nationalist withdrawal. Yet autonomy is not autarky, it is cooperation at the right scale, the basin, the province, the federation. Cuba was not autarkic, it reorganised its production. Autonomy means choosing your dependencies, not suffering them.
 
-**What they tell us**: feeding oneself is protectionism, nationalist withdrawal.
+### "It is too expensive, we cannot afford it"
 
-**The reality**: autonomy is not autarky - it is **cooperation** at the right scale (the basin, the province, the federation). Cuba was not "autarkic": it **reorganized** its production. Autonomy is choosing one's **dependencies**, not enduring them.
+Relocalising agriculture would cost too much. Yet the current system costs a lot: subsidies to agribusiness, health costs from junk food, climate costs from transport and fertiliser, farm debt. Autonomy is an investment that pays off: living lands, paid peasants, fed people (see [our note on costing](/blog/chiffrage-programme-financement-montreal)).
 
-### Myth 3: "It's too expensive, we can't afford it"
+## Food sovereignty, here and now
 
-**What they tell us**: relocalizing agriculture costs too much.
+Agroecology as the norm, first: leave industrial agriculture, rotations, polycultures, natural fertility, without synthetic pesticides.
 
-**The reality**: the current system **costs** - in subsidies to agro-industrialists, in health (junk food), in climate (transport, fertilizers), in peasant debt. Autonomy is an **investment** that pays: living land, paid peasants, fed people. (See [our note on costing](/blog/chiffrage-programme-financement-montreal).)
+Land to the peasants, next: agricultural land trusts, an end to land speculation, access to land for young farmers.
 
-## The strategy: food sovereignty, here and now
+Short circuits and cooperatives, again: community-supported agriculture, public markets, cooperative grocery stores, cooperative conversion, taking distribution back from the three chains.
 
-**1. Agroecology as the norm.** Exit industrial agriculture: rotations, polycultures, natural fertility, without synthetic pesticides.
+Seed sovereignty, next: the right to re-sow, against patents on life.
 
-**2. Land to the peasants.** Farmland trusts, an end to land speculation, access to land for the young (the "relève").
+Interprovincial partnerships, again: remove barriers, mutualise purchases and processing, build food solidarity between provinces.
 
-**3. Short circuits and cooperatives.** CSAs, public markets, cooperative groceries, cooperative conversion: take distribution back from the three chains.
+And urban agriculture, finally: feed cities from cities, and rebuild the link to land.
 
-**4. Seed sovereignty.** The right to resow, against patents on life.
+The lesson is simple: eating should not depend on ships, logistics chains and shareholders. Feeding oneself is the first of freedoms, and taking it back is the first of sovereignties.
 
-**5. Interprovincial partnerships.** Eliminate barriers (~$200B/year), pool purchases and processing, build food solidarity between provinces.
+## Explore in the simulator
 
-**6. Urban agriculture.** Feed cities from cities, and recreate the link to the land.
+The "agriculture" module of our [federal simulator](/simulateur-federal) models agroecology, short circuits, land trusts and cooperative conversion. Switch them on and watch.
 
-The lesson is simple: **eating should not depend on ships, logistics chains, and shareholders.** Feeding oneself is the first of freedoms - and taking it back is the first of sovereignties.
-
-> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+> You do not feed a people with shareholders. You feed them with peasants. A plate that crossed a border is not a free meal.
 
 > **Further reading**
 >
 > - [NFW glossary: food sovereignty](/glossaire#food-sovereignty), [land reform](/glossaire#land-reform) and [commons](/glossaire#commons).
-> - [Nebula Forge: stealing the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme) and [the program for Montreal](/blog/programme-montreal-politique-socialisme-municipal).
-
-## Explore in the simulator
-
-The "agriculture" module of our simulator models agroecology, short circuits, farmland trusts, and cooperative conversion. Activate them and observe.
-
-👉 **[Open the simulator](/simulator)**
-
-> You don't feed a people with shareholders. You feed it with peasants.
+> - [Nebula Forge: stealing the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme) and [the programme for Montreal](/blog/programme-montreal-politique-socialisme-municipal).
 
 ---
 
-**Sources**: La Via Campesina, *Food Sovereignty: A Manifesto* (1996, definition) and *Agroecology* · MAPAQ, *2025-2035 Biofood Policy - Nourrir nos ambitions* · IRÉC, *Quebec food autonomy and biofood policy* · *Cuba: Food Sovereignty and Urban Agriculture* (SAGE, 2024) and *A Cuban Success Story: Urban Agriculture* (SAGE) · *The organopónicos of Havana* · *Interprovincial barriers (~$200B/yr, 88% SMEs)* (CFIB) · *3 chains = 63% of the market, 50% imported, $1.5M/farm debt* (StatCan) · *CSA* (community-supported agriculture) · *Farmland trusts* · Mondragon (cooperatives).
+**Sources**: La Via Campesina, *Food Sovereignty: A Manifesto* (1996, definition) and *Agroecology* · MAPAQ, *Politique bioalimentaire 2025-2035 - Nourrir nos ambitions* · IRÉC, *Autonomie alimentaire et politique bioalimentaire du Québec* · *Cuba: Food Sovereignty and Urban Agriculture* (SAGE, 2024) and *A Cuban Success Story: Urban Agriculture* (SAGE) · *The organopónicos of Havana* · *Interprovincial barriers (~$200bn/year, 88% SMEs)* (CFIB) · *3 chains = 63% of market, 50% imported, $1.5M/farm debt* (StatCan) · *AMAP* (Associations pour le maintien d'une agriculture paysanne) · *Agricultural land trusts* · Mondragon (cooperatives).
