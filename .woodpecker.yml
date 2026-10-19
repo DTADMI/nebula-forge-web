@@ -42,4 +42,4 @@ steps:
         echo "Vercel target: $ENV_TARGET (branch=${CI_COMMIT_BRANCH:-none})"
         pnpm dlx vercel@54.14.5 pull --yes --environment="$ENV_TARGET"
         pnpm dlx vercel@54.14.5 build $PROD_FLAG
-        pnpm dlx vercel@54.14.5 deploy --prebuilt $PROD_FLAG
+        pnpm dlx vercel@54.14.5 deploy --prebuilt --archive=split-tgz $PROD_FLAG
