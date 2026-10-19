@@ -95,6 +95,30 @@ describe("NarrationEngine (shared engine, NF-AUDIO-001)", () => {
     expect(spoken[1].text).not.toBe(spoken[0].text);
   });
 
+  it("keeps the page language and never copies the voice language tag", () => {
+    document.body.innerHTML = `<div id='root'><p>Bonjour le monde. Une deuxieme phrase.</p></div>`;
+    const voice = {
+      name: "fr_FR-siwis-medium",
+      lang: "en-US",
+      localService: false,
+      default: false,
+    } as SpeechSynthesisVoice;
+    const engine = new NarrationEngine({
+      getRoot: () => document.getElementById("root"),
+      getFallbackText: () => "",
+      getLang: () => "fr",
+      getRate: () => 1,
+      getVoice: () => voice,
+    });
+
+    engine.play();
+    vi.runAllTimers();
+    expect(spoken[0].voice).toBe(voice);
+    // Firefox can report en-US for the French voice; copying that tag made the
+    // host load the English Piper model and read French with an English voice.
+    expect(spoken[0].lang).toBe("fr-CA");
+  });
+
   it("pauses and remembers the position, then resumes from there", () => {
     document.body.innerHTML = `<div id='root'><p>${longText()}</p></div>`;
     const engine = makeEngine(document.getElementById("root")!);

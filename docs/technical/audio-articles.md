@@ -321,20 +321,33 @@ Côté poste (Linux), la chaîne complète est décrite dans
 **Après un changement de voix système, fermer et rouvrir Firefox** : il ne relit
 la liste des voix qu'au démarrage.
 
-**La langue du segment doit venir du lecteur, pas d'une devinette (corrigé le
+**Le modèle nommé décide la langue, jamais le tag du navigateur (corrigé le
 2026-10-19).** La conf `piper-generic.conf` ne passait que `$DATA` et `$RATE`, et
 `piper-spd.sh` forçait `LANG_ARG=""` puis **re-devisait la langue de chaque
 segment** par une heuristique accent/mots-outils. Mesuré sur les 11 434 segments
 du blog : **530 (4,6 %) étaient classés `en` bien que français** (par exemple
 `L'exploitation sexuelle : traiter l'enfant...`), et lus par `en_US-amy`, donc à
 l'anglaise, avec des bascules de voix en pleine lecture. `GenericExecuteSynth`
-transmet maintenant `$LANGUAGE` et `$VOICE` (les variables que `sd_generic`
-substitue, documentées par la communauté Piper), et l'heuristique ne sert plus que
-de repli. Preuve mesurée : le journal `piper-spd.log` porte `lang=fr
-voice=fr_FR-siwis-medium` puis `lang=en voice=en_US-amy-medium` pour deux appels
-`spd-say -l fr` / `-l en`. `check-speech-voices.sh` échoue si la conf cesse de
-les transmettre, et `install-piper-voices.sh` vérifie désormais la synthèse FR et
-EN par la langue choisie.
+transmet depuis `$LANGUAGE` et `$VOICE` (les variables que `sd_generic`
+substitue, documentées par la communauté Piper).
+
+**Mais se fier à `$LANGUAGE` a été une régression du même jour, corrigée dans la
+foulée.** Firefox envoie `lang=en-US` tout en nommant la voix
+`fr_FR-siwis-medium` : choisir le modèle par la langue chargeait donc `en_US-amy`
+et faisait lire le français par une voix anglaise, alors même que la voix FR était
+sélectionnée. C'est **le modèle nommé qui décide** : `piper-spd.sh` dérive `fr` ou
+`en` du nom du modèle, `$LANGUAGE` ne sert que s'il n'y a aucune voix nommée, et
+le serveur résident reçoit désormais la voix explicite (`find_named_model`) plutôt
+qu'un simple code de langue. Côté page, `utterance.lang` garde la langue de
+l'article et n'est plus écrasé par `voice.lang`, que Firefox peut rapporter de
+façon identique pour toutes les voix speech-dispatcher. Preuves mesurées : le
+journal `piper-spd.log` porte `voix=fr_FR-siwis-medium.onnx langue=fr
+(lang_spd=en-US)`, et `/health` du serveur liste le modèle chargé par son nom
+après un appel `language=en, voice=fr_FR-siwis-medium`. `check-speech-voices.sh`
+appelle l'adaptateur avec ce désaccord et échoue s'il ne choisit pas le français ;
+`test-piper-warm-server.py` verrouille `find_named_model` et la dérivation ;
+`install-piper-voices.sh` vérifie la synthèse FR et EN et **redémarre** le serveur
+résident, sans quoi une correction du serveur resterait sans effet.
 
 ### Vitesse de lecture : dependance a l'hote (corrige le 2026-10-17)
 
