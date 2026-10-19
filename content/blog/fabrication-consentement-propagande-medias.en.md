@@ -1,30 +1,30 @@
-Turn on the news. Two stories lead: a strike, framed as a "disruption", and a stock-market rise, framed as "good news". No one lied. Yet everything is already said: who is a nuisance, who deserves praise. The framing did the work before the first word.
+Turn on the evening news. Two stories lead: a strike, presented as a "disruption", and a stock market rise, presented as "good news". No one lied. Yet everything is already said: who disturbs, who deserves. The framing did the work before the first word.
 
-You have already watched that newscast without seeing a lie. That is precisely the power of framing: it does not say anything false, it chooses what counts.
+You have watched that newscast without seeing a lie. That is precisely the strength of framing: it does not say anything false, it chooses what counts. And that choice, repeated every evening, ends up looking like the obvious.
 
-In 1988, two researchers, Edward Herman and Noam Chomsky, published a book with a brutal title: *Manufacturing Consent*. Their thesis: in a "democratic" society, one does not govern by force - one governs by **propaganda**. And propaganda, unlike the dictatorships that display it, works all the better for being **invisible**.
+In 1988, two researchers, Edward Herman and Noam Chomsky, published a book with a brutal title: *Manufacturing Consent*. Their thesis: in a "democratic" society, we are not governed by force, we are governed by propaganda. And propaganda, unlike the kind that dictatorships display openly, works all the better for being invisible.
 
-This note is the foundation of this whole blog. Because debunking myths - about human nature, about crime, about the economy - is first understanding **how these myths are manufactured**. Here is the machine, its filters, and how to free ourselves from it.
+This note is the foundation of this whole blog. For debunking myths, about human nature, about crime, about the economy, means first understanding how those myths are made. Here is the machine, its filters, and how to free yourself.
 
-## The propaganda model: five filters
+## Five filters, one output
 
-Herman and Chomsky showed that the media, even "free", produce a **consent** to the established order, through **five filters**:
+Herman and Chomsky showed that the media, even "free" ones, produce consent to the established order, through five filters.
 
-**1. Ownership.** The big media belong to a handful of billionaires and conglomerates (in Canada, Postmedia controls most dailies). Their interests - fiscal, political, class - are never attacked.
+The first is ownership. Major media belong to a handful of billionaires and conglomerates, and in Canada, Postmedia controls most dailies. Their interests, fiscal, political, class, are never attacked.
 
-**2. Advertising.** Media live off advertising, not readers. They won't bite the hand that feeds them: advertisers (banks, supermarkets, fossil fuels) are not criticized.
+The second is advertising. Media live on ads, not readers. They will not bite the hand that feeds them: advertisers are not criticised, banks, big-box stores, fossil fuels.
 
-**3. Sourcing.** Journalists depend on "official sources" - governments, corporations, accredited experts - who provide already-**framed** information. One interviews the ministry, not the protester.
+The third, sourcing. Journalists depend on "official sources", governments, corporations, accredited experts, who supply information that is already framed. You interview the ministry, not the demonstrator.
 
-**4. Flak.** When a media steps out of line, it faces **reprisals**: smear campaigns, advertising boycotts, lawsuits, "it's biased". Flak disciplines.
+The fourth, "flak". When a media outlet steps out of line, it suffers reprisals: smear campaigns, threats of advertising boycotts, lawsuits, accusations of bias. This flak disciplines.
 
-**5. The common enemy.** An "enemy" to hate (communism yesterday, "terrorism", "Islam", "China" today) unifies and prevents nuance. Fear of the enemy welds consent.
+The fifth, the common enemy. An enemy to hate, communism yesterday, "terrorism", "Islam", "China" today, unifies and blocks nuance. Fear of the enemy welds consent.
 
-The result: information that is not "false", but **selective** and **framed**. One does not necessarily lie - one **chooses** what to show, and how.
+The result is not false information, but selective and framed information. We do not necessarily lie: we choose what to show, and how. The machine does not manufacture lies, it manufactures obviousnesses.
 
 > **Go deeper: the five filters, a contested model**
 >
-> The propaganda model has been criticized, and that must be said. Critics point to its **determinism** (filters would mechanically produce a single result), its **whiff of conspiracy** (when it describes structural constraints, not a plot), and its **blind spot**: audiences are not passive, and the internet multiplied voices. Researchers have updated the model for the age of platforms and data (Propaganda 2.0). The debate is real. What remains solid: **ownership**, **advertising**, **sourcing** and **fear of the enemy** still bound what can be said, even when the number of channels explodes. The model is not a law; it is a **reading grid** to test on cases.
+> The propaganda model has been criticised, and that must be said. It is reproached for its determinism (the filters would mechanically produce a single result), for a suspicion of conspiracy (whereas it describes structural constraints, not a plot), and for its blind spot: the audience is not passive, and the internet has multiplied voices. Researchers have updated the model for the age of platforms and data (Propaganda 2.0). The debate is real. What remains solid: ownership, advertising, sourcing and fear of the enemy still bound what can be said, even as the number of channels explodes. The model is not a law; it is a reading grid to be tested on cases.
 >
 > - *The Herman-Chomsky Propaganda Model: A Critical Appraisal*, Sociology Compass, 2010.
 > - Christian Fuchs, *Propaganda 2.0*, in *The Propaganda Model Today*, 2018.
@@ -32,78 +32,71 @@ The result: information that is not "false", but **selective** and **framed**. O
 
 > **Go deeper: manufacturing consent before Chomsky**
 >
-> The phrase has a history. In 1922, journalist Walter Lippmann published *Public Opinion* and spoke of the "manufacture of consent": for him, public opinion is an irrational force that must be **managed**, and democracy should be guided by experts. His contemporary Edward Bernays, a public-relations pioneer, drew from it in 1947 the "**engineering of consent**": the art of manipulating people **without their knowing it**. Bernays, Freud's nephew, put these methods at the service of corporations and governments. Herman and Chomsky reverse the idea: what Lippmann and Bernays saw as a democratic necessity, they describe as **class domination**. The historical nuance matters: the word is not neutral; it was first a **project of power**.
+> The phrase has a history. In 1922, journalist Walter Lippmann published *Public Opinion* and spoke of "manufacturing consent": for him, public opinion is an irrational force to be managed, and democracy should be guided by experts. His contemporary Edward Bernays, a pioneer of public relations, drew from it in 1947 the "engineering of consent": the art of manipulating people without their noticing. Bernays, Freud's nephew, put these methods at the service of corporations and governments. Herman and Chomsky turn the idea around: what Lippmann and Bernays saw as a democratic necessity, they describe as class domination. The historical nuance matters: the word is not neutral, it was first a project of power.
 >
 > - Walter Lippmann, *Public Opinion*, 1922.
 > - Edward L. Bernays, *The Engineering of Consent*, 1947.
 > - *Semantic Tyranny: How Edward L. Bernays Stole Walter Lippmann's Mojo*, International Journal of Communication.
 
-## What it produces: consent to the unacceptable
+## What the machine produces
 
-The manufacture of consent has concrete, measurable effects:
+The manufacturing of consent has concrete, verifiable effects.
 
-- **Wars.** Every Western war was "sold" by a propaganda campaign: the "weapons of mass destruction" in Iraq (which did not exist), the "baby out of the incubator" in Kuwait (fabricated). Consent to war is manufactured, then the war is waged.
-- **Austerity.** "There is no alternative", "we can't afford it": decades of framing have made austerity "obvious", when it is a political choice.
-- **Fear of the other.** The myth of the immigration-crime link (dismantled: the link is poverty, not origin) is hammered to justify repression and division.
-- **Hatred of self and other.** The myths about human nature, about the sexes, about "welfare cheats" - so many factories of consent to cruelty.
+Wars, first. Every Western war has been sold by a propaganda campaign: the "weapons of mass destruction" in Iraq, which did not exist, the "baby taken out of the incubator" in Kuwait, fabricated. Consent to war is manufactured, then the war is waged.
 
-## What they tell us / The reality
+Austerity, next. "There is no alternative", "we cannot afford it": decades of framing have made austerity obvious, when it is a political choice.
 
-### Myth 1: "The media are free and neutral"
+Fear of the other, again. The myth of a link between immigration and crime, dismantled since the link is poverty and not origin, is hammered home to justify repression and division.
 
-**What they tell us**: the independent press guarantees diversity of viewpoints.
+And self-hatred, finally: the myths about human nature, about the sexes, about "welfare queens", so many factories of consent to cruelty.
 
-**The reality**: the media belong to billionaires, live off advertising, and depend on official sources. "Neutrality" is a framing, not an absence of bias. The spectrum of debate is bounded: between centre-right and far right, never to the left.
+## Three beliefs to set down
 
-### Myth 2: "Propaganda is for dictatorships"
+### "The media are free and neutral"
 
-**What they tell us**: we have press freedom; propaganda is Putin or Kim Jong-un.
+An independent press would guarantee a diversity of viewpoints, they say. Yet the media belong to billionaires, live on advertising and depend on official sources. Neutrality is a framing, not an absence of bias, and the spectrum of debate is bounded: between the centre-right and the far right, never on the left.
 
-**The reality**: the propaganda of democracies is subtler - and more effective - because it presents itself as "free information". Chomsky says it: the system works **all the better for believing itself free**.
+### "Propaganda is for dictatorships"
 
-### Myth 3: "People are too gullible; it's their fault"
+We, supposedly, have press freedom; propaganda would be Putin or Kim Jong-un. In truth, the propaganda of democracies is subtler, and more effective, because it presents itself as free information. Chomsky says it: the system works all the better for believing itself free.
 
-**What they tell us**: if people believe nonsense, it's because they don't think.
+### "People are too gullible, it is their fault"
 
-**The reality**: it is not gullibility, it is **saturation**. One is bombarded, repeated, framed - and has neither the time, the energy, nor the access to alternative information. Manipulation is not an individual fault: it is an **industry**.
+If people believe nonsense, it is because they do not think, they say. Yet it is not gullibility, it is saturation. We are bombarded, repeated at, framed, and we have neither the time, nor the energy, nor access to alternative information. Manipulation is not an individual fault, it is an industry.
 
-> **Go deeper: the Finnish media-literacy model**
+> **Go deeper: the Finnish media literacy model**
 >
-> If propaganda is an industry, resistance can be taught. Finland has woven media literacy into its **national curriculum for decades**, from preschool (around ages 3-4): analysing media, recognizing disinformation, cross-checking sources, arguing. Its **national media education policy** was formalized in 2019, and the country is regularly ranked first in resistance to disinformation. This is not a matter of "IQ" or culture: it is an **education**, from childhood, in **critical judgement**. The lesson for us: the best defence against the manufacture of consent is not to believe less, it is to **verify better** - and that can be taught.
+> If propaganda is an industry, resistance can be taught. Finland has integrated media literacy into its national curriculum for decades, from preschool (around ages 3-4): analysing media, recognising disinformation, cross-checking sources, arguing. Its national media education policy was formalised in 2019, and the country is regularly ranked first in resilience to disinformation. It is not a matter of IQ or culture: it is a teaching, from childhood, of critical judgment. The lesson for us: the best defence against the manufacturing of consent is not to believe less, it is to verify better, and that can be taught.
 >
 > - OECD, *Media literacy education system* (Finland).
 > - Finnish government, *Media literacy in Finland: National media education policy*, 2019.
 > - AP News, *Finland's preschool classrooms lead the fight against fake news*.
 
-## The strategy: take back the narrative
+## Take back the story
 
-**1. Identify the filters.** Know who owns, who funds, who supplies the information - and what is absent. The first critical skill is to **notice the silences**.
+Identify the filters, first: know who owns, who funds, who supplies the information, and what is absent. The first critical skill is to notice the silences.
 
-**2. Democratize the media.** Against concentration: funded, independent public media, cooperative and popular media, an end to the billionaires' monopoly.
+Democratise the media, next: against concentration, publicly funded and independent media, cooperative and popular media, an end to the billionaires' monopoly.
 
-**3. Counter-information.** Create, share, support alternative media - like this blog - that say what the filters silence.
+Counter-information, again: create, share, support alternative media, like this blog, that say what the filters keep quiet.
 
-**4. Media education.** Learn, from school, to read an article, to spot a framing, to distinguish a fact from an opinion. (The Finnish model, first in the world in disinformation resistance.)
+Media literacy, next: learn from school to read an article, to spot a framing, to tell a fact from an opinion, as Finland does.
 
-**5. Mobilization, not resignation.** Consent is manufactured in isolation; it is undone in organization. Discuss, debate, organize - that is the only real answer.
+And mobilisation, finally, rather than resignation. Consent is manufactured in isolation; it is undone in organisation. Discussing, debating, organising, that is the only real answer.
 
-The lesson is simple: **what is presented to us as "obvious" is often manufactured.** And a manufacture, once identified, loses its power. Dismantling the consent machine is taking back the capacity to think - and to act.
+The lesson is simple: what we are presented with as obvious is often a fabrication. And a fabrication, once identified, loses its power. Dismantling the consent machine means taking back the capacity to think, and to act.
 
 ## Explore in the simulator
 
-The "media" module of our simulator models public, independent, non-market media - against concentration and propaganda. Activate it and observe.
+The "media" module of our [federal simulator](/simulateur-federal) models public, independent and non-market media, against concentration and propaganda. Switch it on and watch.
 
-👉 **[Open the simulator](/simulator)**
-
-> One does not think freely in a cage. One thinks freely by breaking the bars of framing.
-
----
-
-> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+> We do not think freely in a cage. We think freely by breaking the bars of the framing.
 
 > **Further reading**
 >
 > - [NFW glossary: media literacy](/glossaire#media-literacy), [media concentration](/glossaire#media-concentration) and [public broadcasting](/glossaire#public-broadcasting).
 > - [Nebula Forge: cynicism is not intelligence](/blog/cynisme-intelligence-pose-dialogue) and [dark patterns against democracy](/blog/dark-patterns-democratie-directive-premiere).
 
-**Sources**: Herman & Chomsky, *Manufacturing Consent* (1988, the 5-filter propaganda model) · Chomsky, *Media and Democracy* · *Digital News Report Canada* (2025, Postmedia/Bell/Quebecor concentration) · Postman, *Amusing Ourselves to Death* (1985) · Lippmann, *Public Opinion* (1922, the "manufacture of consent") · Entman, *Framing* (1993) · Finland, media education (disinformation resistance).
+---
+
+**Sources**: Herman & Chomsky, *Manufacturing Consent* (1988, the five-filter propaganda model) · Chomsky, *Media Control* · *Digital News Report Canada* (2025, Postmedia/Bell/Quebecor concentration) · Postman, *Amusing Ourselves to Death* (1985) · Lippmann, *Public Opinion* (1922, "manufacturing consent") · Entman, *Framing* (1993) · Finland, media education (resilience to disinformation).
