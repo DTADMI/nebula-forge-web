@@ -260,24 +260,38 @@ Piper journalisait `BrokenPipeError`). Mesure sur une session reelle : 143
 segments en 48 s, avec des phrases repetees. Le moteur porte maintenant une
 **epoque** monotone, incrementee a chaque `cancel()` (`play`, `pause`,
 `speakText`, `destroy`) ; tout gestionnaire dont l'epoque est perimee retourne
-sans rien faire, donc une seule chaine reste active. Le wrapper utilise aussi
-`curl -f`, pour qu'une reponse d'erreur du serveur ne soit jamais jouee comme un
-fichier WAV.
+sans rien faire, donc une seule chaine reste active. Le wrapper verifie aussi le **code HTTP** de la reponse du serveur (`curl -s -w
+'%{http_code}'`, corps journalise en cas d'echec), pour qu'une reponse d'erreur
+ne soit jamais jouee comme un fichier WAV.
 
-**Correctif (2026-10-19, mesure reproduite). Meme une seule chaine avancait trop
-tot.** Sur une page FR avec la voix `fr_FR-siwis-medium` et la vitesse 1,75, une
-sonde pilotant Firefox a mesure : un segment de 43 mots a rendu `end` apres
-**0,94 s**, un autre de 42 mots apres 4,88 s, alors que Piper demande environ
-5,5 s pour 30 mots a cette vitesse (le meme texte en anglais a vitesse 1,0
-rendait un `end` correct a 14,5 s). `onend` n'est donc pas fiable comme signal de
-fin d'audio dans cette condition, et chainer dessus relancait la lecture avant
-la fin : speech-dispatcher annulait ce qui jouait, d'ou les segments coupes et la
-voix qui semble « accentuee ». Le moteur n'avance plus sur `onend` seul : il
-estime la duree (`estimateSpeechMs`, 190 mots/minute a vitesse 1, cale sur Piper)
-et attend qu'elle soit ecoulee. `onend` ne peut plus que **retarder** l'avancee,
-jamais l'avancer ; un chien de garde de 5 s fait avancer si le navigateur
-n'emet ni `end` ni `error`. Deux tests verrouillent le retard et le chien de
-garde.
+**Cause racine mesuree (2026-10-19) : les accents rendaient le morceau muet.**
+La mesure propre a corrige la premiere lecture de cet incident. Le motif reel
+opposait les morceaux **sans accent** (lus) aux morceaux **accentues** (muets) :
+`« Ce »`, `« Un crochet. »`, `« D'abord. »` passaient ; toute phrase contenant
+`é`, `è` ou `à` ne sortait pas. Cause : speech-dispatcher livre `$DATA` en
+**Latin-1**, Python lit `sys.argv` avec `surrogateescape`, donc `é` (`0xE9`)
+devient le surrogate isole `U+DCE9` ; Piper refuse de l'encoder en UTF-8 et le
+serveur resident repondait `HTTP 500`. Le corps de cette erreur disait
+`# channels not specified`, message de `wave` a la fermeture du WAV qui
+**masquait** la vraie erreur (`'utf-8' codec can't encode character '\udce9'`).
+Le repli binaire Piper recevait le meme texte et echouait pareil, donc le morceau
+etait **entierement muet**. Un `end` precoce etait le symptome de cet echec
+rapide, pas un defaut du navigateur.
+
+Le wrapper normalise maintenant l'encodage **une seule fois**, avant de
+construire le JSON : il recupere les octets d'origine
+(`text.encode("utf-8", "surrogateescape")`) puis les redecode en UTF-8, avec
+repli Latin-1 (un texte deja UTF-8 traverse sans alteration). Le serveur repare
+also un surrogate recu malgre tout (`repair_surrogates`) et construit lui-meme
+l'en-tete WAV, pour qu'une synthese vide echoue avec un message **veridique** au
+lieu du message trompeur de `wave`. Mesure apres correctif : 10 morceaux sur 10
+lus, accents compris. Garde durable : `scripts/test-piper-warm-server.py`
+(`check_encoding` rejoue les surrogates Latin-1).
+
+En complement, le moteur n'avance plus sur `onend` seul : il attend `onend`
+**et** `speechSynthesis.speaking === false` (sonde de silence, plafond de 8 s),
+et garde `estimateSpeechMs` comme chien de garde. C'est un durcissement contre
+une vraie fin d'audio manquee, pas la cause du defaut ci-dessus.
 
 **Preferences locales** (`localStorage`) : `nf-article-audio-prefs`
 (`speed`, `voiceName`, `follow`, `shortcuts`, `lineFocus`, `pitch`, `volume`,

@@ -20,6 +20,7 @@ class FakeUtterance {
 
 let spoken: FakeUtterance[];
 let progress: Array<[number, number]>;
+let speechSynth: { speaking: boolean; paused: boolean; pending: boolean };
 
 /** Four long sentences -> at least two 240-char chunks. */
 function longText() {
@@ -31,16 +32,26 @@ function installSpeechMock() {
   const synth = {
     speaking: false,
     paused: false,
+    pending: false,
     speak: (utterance: FakeUtterance) => {
       spoken.push(utterance);
+      synth.speaking = true;
     },
     cancel: () => {
+      // A cancel clears the audible state: the engine must not poll forever.
+      synth.speaking = false;
+      synth.pending = false;
       /* the queue is tracked through `spoken` */
     },
-    resume: () => {},
-    pause: () => {},
+    resume: () => {
+      synth.paused = false;
+    },
+    pause: () => {
+      synth.paused = true;
+    },
     getVoices: () => [],
   };
+  speechSynth = synth;
   Object.defineProperty(window, "speechSynthesis", { value: synth, configurable: true });
   Object.defineProperty(window, "SpeechSynthesisUtterance", {
     value: FakeUtterance,
@@ -94,29 +105,33 @@ describe("NarrationEngine (shared engine, NF-AUDIO-001)", () => {
     spoken[0].onstart?.();
     expect(progress.at(-1)?.[1]).toBe(engine.total);
 
-    // An honest `end` (after the whole utterance) chains immediately.
-    vi.advanceTimersByTime(estimateSpeechMs(spoken[0].text, 1) + 1);
+    // An honest `end` (the engine is already silent) chains immediately.
+    speechSynth.speaking = false;
     spoken[0].onend?.();
     expect(spoken).toHaveLength(2);
     expect(spoken[1].text).not.toBe(spoken[0].text);
   });
 
-  it("delays the next chunk when onend arrives before the audio could finish", () => {
+  it("waits for real silence when onend arrives while the audio still plays", () => {
     document.body.innerHTML = `<div id='root'><p>${longText()}</p></div>`;
     const engine = makeEngine(document.getElementById("root")!);
 
     engine.play();
     flushRestart();
-    const expected = estimateSpeechMs(spoken[0].text, 1);
-    expect(expected).toBeGreaterThan(400);
+    expect(spoken).toHaveLength(1);
 
-    // Firefox reported `end` after ~1 s for a chunk Piper needs ~5 s to speak.
+    // Firefox reported `end` while the utterance was still audible. Starting
+    // the next chunk here made speech-dispatcher cancel the current one, which
+    // is how long segments went silent (measured 2026-10-19, reader at 2x).
     spoken[0].onend?.();
     expect(spoken).toHaveLength(1);
 
-    vi.advanceTimersByTime(expected - 1);
+    vi.advanceTimersByTime(1000);
     expect(spoken).toHaveLength(1);
-    vi.advanceTimersByTime(2);
+
+    // The engine falls silent: the next chunk starts on the next poll.
+    speechSynth.speaking = false;
+    vi.advanceTimersByTime(101);
     expect(spoken).toHaveLength(2);
   });
 
@@ -127,7 +142,20 @@ describe("NarrationEngine (shared engine, NF-AUDIO-001)", () => {
     engine.play();
     flushRestart();
     expect(spoken).toHaveLength(1);
-    vi.advanceTimersByTime(estimateSpeechMs(spoken[0].text, 1) + 5001);
+    vi.advanceTimersByTime(estimateSpeechMs(spoken[0].text, 1) * 2 + 5001);
+    expect(spoken).toHaveLength(2);
+  });
+
+  it("stops polling and advances when speaking never clears", () => {
+    document.body.innerHTML = `<div id='root'><p>${longText()}</p></div>`;
+    const engine = makeEngine(document.getElementById("root")!);
+
+    engine.play();
+    flushRestart();
+    // `end` arrives, but `speaking` stays stuck true forever. The reader must
+    // not stall: the poll gives up after its cap and chains the next chunk.
+    spoken[0].onend?.();
+    vi.advanceTimersByTime(8100);
     expect(spoken).toHaveLength(2);
   });
 
@@ -184,8 +212,8 @@ describe("NarrationEngine (shared engine, NF-AUDIO-001)", () => {
     engine.play();
     flushRestart();
     spoken[0].onstart?.();
+    speechSynth.speaking = false;
     spoken[0].onend?.();
-    vi.advanceTimersByTime(estimateSpeechMs(spoken[0].text, 1) + 1);
     const secondText = spoken[1].text;
     spoken[1].onstart?.();
 
