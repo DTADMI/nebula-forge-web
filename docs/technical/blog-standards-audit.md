@@ -12,7 +12,7 @@ deja.
 | Niveau | Outil | Bloque un commit ? | Verifie |
 | --- | --- | --- | --- |
 | Structure | `pnpm check:blog` (7 controles) | oui | deux langues presentes, footer de sources, parite des titres, H2 non dupliques, liens internes et glossaire, accents, dates |
-| Standards | `pnpm audit:blog-standards` | non (advisory) | bloc `Approfondir`, bloc « pour aller plus loin », nombre de sources, connexion au simulateur, plancher narratif (nombre de mots), maillage blog/glossaire |
+| Standards | `node scripts/audit-blog-standards.mjs --strict` (integre a `pnpm check:blog` depuis le 2026-10-19) | oui | bloc `Approfondir`, bloc « pour aller plus loin », nombre de sources, connexion au simulateur, plancher narratif (nombre de mots), maillage blog/glossaire |
 
 Le garde-fou bloquant prouve qu'une note est **bien formee**. L'audit prouve
 qu'elle suit les **standards editoriaux**. Les deux sont necessaires : un audit
@@ -107,3 +107,18 @@ node scripts/add-simulator-links.mjs           # simulation d'ajout des liens
 Le plancher narratif (une scene vecue, une voix, une limite assumee, une
 metaphore soutenue) et la qualite du raisonnement ne se mesurent pas par script.
 L'audit reduit la surface a relire, il ne remplace pas une relecture editoriale.
+
+## Mise a jour 2026-10-19 : l'audit devient bloquant
+
+L'audit des standards n'est plus seulement un rapport. `--strict` est branche dans
+`pnpm check:blog`, donc dans le crochet pre-commit et dans la CI Woodpecker : une
+note sans bloc `Approfondir`/`Go deeper`, sans assez de sources, sans lien blogue
+ni glossaire, ou sans simulateur quand la categorie est politique, **bloque
+desormais le commit**.
+
+Un second garde a ete ajoute le meme jour : `scripts/check-blog-em-dashes.mjs`
+echoue sur tout U+2014 dans `content/blog` (la regle du tiret ASCII n'etait tenue
+que par relecture).
+
+Detail de la passe complete sur les 157 notes :
+`docs/technical/blog-conformance-2026-10-18.md`.

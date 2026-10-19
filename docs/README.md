@@ -78,6 +78,7 @@ The NFW blog publishes editorial notes (economy, politics, health, housing, demo
 | `docs/technical/blog-content-management.md` | Content management, moderation, engagement (no likes/comments), RSS, and support button decisions |
 | `docs/technical/french-content-quality.md` | French accent and special-character rules: corruption classes, the `check:blog` guard, and repair procedure |
 | `docs/technical/blog-posture-audit.md` | Editorial posture audit: debunk pattern, materialist/anti-imperialist/decolonial vocabulary, world-and-ages example diversity (`audit-blog-stance.mjs`) |
+| `docs/technical/blog-conformance-2026-10-18.md` | Full-corpus conformance pass (fond and forme): guards run, gaps fixed, durable guards wired into `check:blog`, and open items |
 | `.agents/skills/blog-writing-style/SKILL.md` | Operational skill for writing/revising/auditing blog posts |
 | `AGENTS.md` (NF-BLOG-001/002) | Hard rules: every post uses >=1 pattern, hook, sources, FR+EN, no neutral-both-sides |
 
@@ -91,5 +92,5 @@ pnpm build
 Content changes follow this workflow:
 1. Edit or add `content/blog/<slug>.md` (+ `<slug>.en.md`)
 2. Run `pnpm build:blog` then `pnpm check:blog` (regenerates + validates)
-3. Commit and push to GitHub
-4. Vercel auto-deploys (`vercel-deploy.yml` workflow triggered on CI success)
+3. Commit and push to Forgejo (`git push forgejo main`)
+4. Woodpecker CI (`.woodpecker.yml`) runs `pnpm check:blog` and `pnpm typecheck`, then deploys the prebuilt app to Vercel (production on `main`, preview otherwise). The GitHub workflows are disabled (`.github/workflows/*.disabled`).
