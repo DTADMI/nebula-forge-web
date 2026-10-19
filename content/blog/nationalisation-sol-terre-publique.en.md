@@ -1,95 +1,86 @@
-In Singapore, the State owns **90% of the land** - and leases it for 99 years. In Vienna, a public land bank buys land to take it out of speculation. And around the world, **community land trusts** (CLTs) separate the **land** (collective) from the **building** (private). This is the principle of **land nationalization**: the land stays everyone's, even if the house is yours. This note explains it, completing [our note on the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme) and [our note on the housing bank](/blog/banque-publique-logement-social-financement).
+In Singapore, the state owns 90% of the land, and leases it for 99 years. In Vienna, a public land bank buys plots to take them out of speculation. And around the world, community land trusts separate the land, collective, from the building, private. That is the principle of land nationalization: the land stays with everyone, even if the house is yours. This note explains it, alongside [our note on the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme) and [our note on the housing bank](/blog/banque-publique-logement-social-financement).
 
-You can own a house: someone built it. But nobody made the land. Yet there are people collecting rent for something they never produced - which is absurd: it is the real-estate version of selling air.
+You can own a house: someone built it. But no one manufactured the land. Yet there are people who collect rent for something they never produced. It is as absurd as selling air. No one ever manufactured air, and no one ever collects rent on it; land should follow the same rule.
 
-## The principle: separate the land from the building
+## The principle: separate land from building
 
-The idea is simple, and it is old: **land belongs to no one, or it belongs to everyone.** What is yours is the **building** - the house you built or bought. But the **soil** it sits on is a **common**: it was not "produced" by anyone, and its value comes not from its owner, but from the **community** (location, infrastructure, services, the neighbourhood).
+The idea is simple, and it is ancient: land belongs to no one, or it belongs to everyone. What is yours is the building, the house you built or bought. But the land it stands on is a commons: it was produced by no one, and its value comes not from its owner but from the community, the location, the infrastructure, the services, the neighbourhood.
 
-Philosopher Henry George formulated it in 1879 in *Progress and Poverty*: the **value of land** is a "rent" created by the collectivity - it should therefore **return to the collectivity**, not to an owner who did nothing to create it. That is the foundation of land nationalization.
+The philosopher Henry George put it in 1879 in *Progress and Poverty*: the value of land is a rent created by the collective, and it should therefore return to the collective, not to an owner who did nothing to create it. That is the foundation of land nationalization.
 
-## The models, worldwide
+## The models, around the world
 
-**The community land trust (CLT).** A **non-profit** (or public) organization owns the **land**, and **leases** it long-term (99 years) to residents, who own their **building**. By separating land from building, the trust **takes the land out of the market**: the price of soil can no longer speculate, and when value rises (thanks to the community), the community captures it - not a speculator. This model, born of the American civil-rights movement, is spreading worldwide.
+The community land trust, first. A non-profit, or public, organisation owns the land and leases it long-term, often 99 years, to residents, who own their building. By separating land from building, the trust takes land out of the market: the price of land can no longer speculate, and when value rises thanks to the collective, it is the collective that captures it, not a speculator. Born of the US civil rights movement, this model is spreading worldwide.
 
-**Singapore and Hong Kong.** The State owns most of the land and **leases** it (emphyteutic lease). The "land rent" thus captured **funded** development, public housing (the HDB in Singapore), infrastructure. The lesson: public land ownership did not hinder prosperity - it **founded** it.
+Singapore and Hong Kong, next. The state owns most of the land and leases it by long-term lease. The land rent captured this way financed development, public housing (the HDB in Singapore), infrastructure. The lesson: public ownership of land did not slow prosperity, it founded it.
 
-**Vienna (Wohnfonds).** The public land bank buys land **before** speculation, controls it, and leases it - so the city keeps control of its soil (see [our note on the housing bank](/blog/banque-publique-logement-social-financement)).
+Vienna, finally, with the Wohnfonds: the public land bank buys plots before speculation, controls them, and grants them on lease, so the city keeps control of its land (see [our note on the housing bank](/blog/banque-publique-logement-social-financement)).
 
 ## What it would change for housing
 
-- **The end of land speculation.** If soil cannot be bought, it cannot be speculated. The rise of land prices - the engine of the housing crisis - stops.
-- **Housing becomes affordable again.** The price of a house is the cost of the **building**, not the rent of the **soil**. Without the rent, housing costs what it costs to build.
-- **The community captures the value.** When a neighbourhood improves (thanks to public investment), it is the **community** that benefits - not the landowners. This is the principle of "land value capture".
-- **The right to housing, at last.** When land is common, housing ceases to be an investment and becomes a **right**.
+The end of land speculation, first: if land is not bought, it is not speculated, and the rise in land prices, the engine of the housing crisis, stops.
 
-## What they tell us / The reality
+Housing becomes affordable again, next. The price of a house is the cost of the building, not the rent of the land. Without the rent, housing costs what it costs to build.
 
-### Myth 1: "Property rights are sacred"
+The collective captures the value, again: when a neighbourhood improves thanks to public investment, it is the collective that benefits, not landowners. That is the principle of land value capture.
 
-**What they tell us**: nationalizing land is confiscation.
+And the right to housing, finally. When land is common, housing stops being an investment and becomes a right.
 
-**The reality**: land nationalization does **not** touch the building - you keep your house. It only confiscates the **land rent**, that is, a value you did **not create** (it comes from the community). And the transition can be **gradual**: amicable purchase, not brutal expropriation.
+## Four beliefs to set down
 
-### Myth 2: "It will kill investment and construction"
+### "The right to property is sacred"
 
-**What they tell us**: without land ownership, no one will build.
+Nationalising land would mean confiscation, they say. Yet land nationalization does not touch the building, and you keep your house. It confiscates only the land rent, a value you did not create, since it comes from the collective. And the transition can be gradual: purchase by agreement, not brutal expropriation.
 
-**The reality**: Singapore and Hong Kong - where the State owns the land - are among the world's most dynamic economies. One can **build and own** the building without owning the soil. It is the **leasehold** model, as old as law itself.
+### "It will kill investment and construction"
 
-### Myth 3: "It's too radical, unrealistic"
+Without land ownership, no one would build, they say. Yet Singapore and Hong Kong, where the state owns the land, are among the most dynamic economies in the world. You can build and own the building without owning the land: that is the leasehold model, as old as law itself.
 
-**What they tell us**: nationalizing land is a revolution.
+### "It is too radical, unrealistic"
 
-**The reality**: **community land trusts** are an **incremental, proven** tool, already present in hundreds of cities. One can start small: a municipal land trust, a land bank (like Vienna), and extend gradually. The revolution is what the current market makes necessary.
+Nationalising land would be a revolution, they say. Yet community land trusts are an incremental, proven tool, already present in hundreds of cities. You can start small, with a municipal land trust, a land bank like Vienna's, and extend it gradually. The revolution is what the current market makes necessary.
 
-### Myth 4: "It's unfair to those who bought"
+### "It is unfair to those who bought"
 
-**What they tell us**: those who paid for their land would be despoiled.
+Those who paid for their land would be dispossessed, they say. Yet the transition can be done by buyout, by compensation, rather than confiscation. And today's injustice is the reverse: a landowner enriches himself from a rent created by the collective, without doing anything. Returning that rent to the collective restores justice, it does not break it.
 
-**The reality**: the transition can be done by **buyback** (compensation), not confiscation. And the current injustice is the reverse: the landowner grows rich from the **rent created by the community**, doing nothing. Returning this rent to the community **restores** justice, not breaks it.
-
-> **Go deeper: nationalize the land, not just the buildings**
+> **Go deeper: nationalise the land, not just the buildings**
 >
-> **Ground rent** - what land yields to its owner without production - is the key to the housing crisis. Nationalizing **buildings** is not enough if the **land** remains speculative: one can always wait for the capital gain. That is why the **emphyteutic lease** (long-term lease of public land) and the **land bank** are powerful tools: the community keeps the land, use is leased, and the capital gain **returns to the public**. As early as 1879, Henry George proposed taxing **land value** to take back for the community what the community created.
+> Land rent, what land yields to its owner without his producing anything, is the key to the housing crisis. Nationalising buildings is not enough if the land stays speculative: you can always wait for the capital gain. That is why the long-term lease (leasing public land over the long run) and the land bank are powerful tools: the collective keeps the land, use is leased, and the gain returns to the public. Henry George already proposed, in 1879, taxing the value of land to recover for the collective what it created.
 >
-> - Henry George, *Progress and Poverty*, 1879; City of Vienna (social housing); Singapore HDB; emphyteutic lease instruments.
+> - Henry George, *Progress and Poverty*, 1879; City of Vienna (social housing); Singapore HDB; long-term lease instruments.
 
 > **Go deeper: "public" land is often unceded land**
 >
-> In Canada, much of the territory called "Crown land" is in fact **unceded**: Indigenous lands never sold or ceded by treaty. Nationalizing land without recognizing this would **repeat** colonial appropriation. A just land program must therefore go through **treaties**, **consent** and restitution ("Land Back"), not through a new state owner. The lesson: a common land is not a land stolen again.
+> In Canada, much of the territory called "Crown land" is in fact unceded: Indigenous lands never sold or ceded by treaty. Nationalising land without recognising this would reproduce colonial appropriation. A just land programme must therefore go through treaties, consent and restitution ("Land Back"), not through a new owner-state. The lesson: a common land is not a land stolen again.
 >
-> - Truth and Reconciliation Commission of Canada, *Final Report*, 2015; the *Land Back* movement; *Tsilhqot'in* (2014).
+> - Truth and Reconciliation Commission of Canada, *Final Report*, 2015; the *Land Back* movement; the *Tsilhqot'in* decision (2014).
 
-> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+## Give the land back to the people
 
-## The strategy: give the land back to the people
+The community land trust, first: create or support trusts that buy land and take it out of the market, leasing it long-term.
 
-**1. The community land trust.** Create (or support) trusts that buy land and **take it out of the market**, leasing it long-term. (The CLT model.)
+The public land bank, next: a public fund that buys plots before speculation, like Vienna's Wohnfonds (see [our note on the housing bank](/blog/banque-publique-logement-social-financement)).
 
-**2. The public land bank.** A public fund that **buys land** before speculation, like Vienna's Wohnfonds (see [our note on the housing bank](/blog/banque-publique-logement-social-financement)).
+Leasing, generalised, again: for all new social or affordable housing, land stays public, the building is private, through a 99-year lease.
 
-**3. Generalized leasehold.** For every new social or affordable home: the land stays public, the building is private, through a **99-year lease**.
+The land value tax, next: while waiting for full nationalization, tax the value of land heavily, and not the building, to capture the rent and discourage speculation. That is the Georgist tax.
 
-**4. The land value tax.** While waiting for full nationalization, heavily tax the **value of the land** (not the building) - to capture the rent and discourage speculation. (The Georgist tax.)
+And a gradual transition, finally: purchase by agreement rather than brutal expropriation. Land returns to the people over time, without dispossessing anyone.
 
-**5. Gradual transition.** Amicable buyback, not brutal expropriation. The land returns to the people **over time**, without despoiling anyone.
-
-The lesson is simple: **land was created by no one, and its value is created by all. It should therefore belong to all.** Land nationalization is not a utopia: it is what Singapore, Hong Kong, Vienna, and hundreds of land trusts already do. Generalizing it is attacking the **root** of the housing crisis - speculation on a good that is, by nature, common.
+The lesson is simple: land was created by no one, and its value is created by everyone. It should therefore belong to everyone. Land nationalization is not a utopia: it is what Singapore, Hong Kong, Vienna and hundreds of land trusts already do. Generalising it means attacking the root of the housing crisis, speculation on a good that is, by nature, common.
 
 ## Explore in the simulator
 
-The "nationalization" and "housing" modules of our simulator model public ownership of land. Activate them and observe.
+The "nationalization" and "housing" modules of our [federal simulator](/simulateur-federal) model public ownership of land. Switch them on and watch.
 
-👉 **[Open the simulator](/simulator)**
-
-> Land belongs to no one. It belongs to everyone.
-
----
+> Land belongs to no one. It belongs to everyone. What no one manufactured should have no owner.
 
 > **Further reading**
 >
 > - [NFW glossary: land reform](/glossaire#land-reform), [social housing](/glossaire#social-housing) and [public ownership](/glossaire#public-ownership).
-> - [Nebula Forge: ground rent](/blog/fin-rente-locative-acces-propriete), [settler colonialism](/blog/colonialisme-peuplement-terres-volees-land-back-decolonisation) and [the myths of affordable housing](/blog/mythes-logement-abordable-montreal).
+> - [Nebula Forge: the rental rent](/blog/fin-rente-locative-acces-propriete), [settler colonialism](/blog/colonialisme-peuplement-terres-volees-land-back-decolonisation) and [the myths of affordable housing](/blog/mythes-logement-abordable-montreal).
+
+---
 
 **Sources**: Henry George, *Progress and Poverty* (1879, land rent) · *Community Land Trust* (progress.org) · *Economic Development and the Distribution of Land Rents in Singapore* (1996) · *Myths and Realities of Public Land Leasing* (Lincoln Institute of Land Policy) · *Land value capture in Hong Kong and Singapore* · *Wohnfonds Wien* (land bank) · *Green Social Housing: Lessons from Vienna* (2025).

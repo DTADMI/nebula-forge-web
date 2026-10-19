@@ -4,7 +4,7 @@
 > Marqueurs : gras dense (> 6 pour 100 mots), ouvertures mecaniques (>= 2), absence de voix.
 > Un signal n'est pas un verdict : une note structurelle (lexique, comparatif) a le gras legitime.
 
-Notes analysees : 157. Notes avec au moins un signal : 83.
+Notes analysees : 157. Notes avec au moins un signal : 81.
 
 | Note | Signal | Gras/100m |
 | --- | --- | --- |
@@ -21,14 +21,12 @@ Notes analysees : 157. Notes avec au moins un signal : 83.
 | `art-culture-imagination-lutte` | gras(13.6/100m) | 13.6 |
 | `sante-mentale-sens-capitalisme` | gras(14.3/100m) | 14.3 |
 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | gras(19.5/100m) | 19.5 |
-| `nationalisation-sol-terre-publique` | gras(22.0/100m) | 22.0 |
 | `climat-ecosocialisme-transition` | gras(12.0/100m) | 12.0 |
 | `ville-champ-de-bataille-lefebvre-harvey` | gras(10.5/100m) | 10.5 |
 | `feminicides-racistes-intersections-lois-justice` | gras(8.1/100m) | 8.1 |
 | `armee-de-reserve-capital-chomage-precarite` | gras(17.2/100m) | 17.2 |
 | `simulateur-redistribution-quebec-canada-2026` | gras(6.5/100m) | 6.5 |
 | `planification-democratique-decentralisee-participative` | gras(11.4/100m) | 11.4 |
-| `rent-to-own-location-vente-predation-credit-alternatives` | gras(20.5/100m) | 20.5 |
 | `nationalite-citoyennete-naturalisation-frontieres` | gras(11.9/100m) | 11.9 |
 | `classe-ouvriere-precariat-analyse` | gras(8.8/100m) | 8.8 |
 | `fin-rente-locative-acces-propriete` | gras(20.4/100m) | 20.4 |
