@@ -4,7 +4,7 @@
 > Marqueurs : gras dense (> 6 pour 100 mots), ouvertures mecaniques (>= 2), absence de voix.
 > Un signal n'est pas un verdict : une note structurelle (lexique, comparatif) a le gras legitime.
 
-Notes analysees : 157. Notes avec au moins un signal : 34.
+Notes analysees : 157. Notes avec au moins un signal : 32.
 
 | Note | Signal | Gras/100m |
 | --- | --- | --- |
@@ -19,13 +19,11 @@ Notes analysees : 157. Notes avec au moins un signal : 34.
 | `violence-feminicides-excision-enfants-hommes-fatalite` | gras(9.5/100m) | 9.5 |
 | `entraide-defaillance-systemique-benevoles-etat` | gras(6.0/100m) | 6.0 |
 | `fausses-solutions-verdissage-capitalisme-vert` | gras(8.5/100m) | 8.5 |
-| `modes-scrutin-quebec-impact-elections-reforme` | gras(12.1/100m) | 12.1 |
 | `ecole-machine-neoliberalisme-formatage-enfance` | gras(6.6/100m) | 6.6 |
 | `genre-division-propagande-patriarcat-feminisme-solidarite` | gras(8.3/100m) | 8.3 |
 | `mythe-nature-humaine-egoisme-cooperation-altruisme` | gras(6.1/100m) | 6.1 |
 | `parentalite-enfance-neoliberalisme-marchandisation-soin` | gras(6.9/100m) | 6.9 |
 | `elections-quebec-2026-climat-premieres-nations` | gras(7.4/100m) | 7.4 |
-| `cheque-education-marchandisation-communs-ecole` | gras(11.1/100m) | 11.1 |
 | `economie-jeu-somme-nulle-capitalisme` | gras(6.0/100m) | 6.0 |
 | `langue-nationale-glottophobie-accents-quebec` | gras(6.3/100m) | 6.3 |
 | `recit-euro-centre-alexandre-vaincus-histoire` | gras(8.9/100m) | 8.9 |
