@@ -1,6 +1,6 @@
 # Lecture audio des notes de blog
 
-**Propriétaire** : Nebula Forge / darke.000 · **Dernière mise à jour** : 2026-10-03
+**Propriétaire** : Nebula Forge / darke.000 · **Dernière mise à jour** : 2026-10-19
 
 ## Objectif
 
@@ -45,6 +45,10 @@ Le navigateur expose `window.speechSynthesis` et l'objet
 - **Pas de position temporelle.** Contrairement à un fichier, la synthèse
   n'expose pas de `currentTime`. Le lecteur découpe la note en **segments**
   (phrases, moins de 240 caractères) et affiche l'avancement `segment / total`.
+- **Un segment trop long est tronqué sans erreur.** Chromium documente l'échec
+  silencieux au-delà d'une certaine taille (`issues.chromium.org/41346274`) ; les
+  navigateurs fondés sur speech-dispatcher se comportent de même. Le découpage
+  doit donc *garantir* la borne, pas seulement la viser.
 - **Chaque segment émet `onstart`, `onend`, `onboundary`, `onerror`.** Un
   `cancel()` déclenche `onerror` avec `interrupted` ou `canceled` : ces cas sont
   ignorés pour ne pas afficher une fausse erreur.
@@ -52,6 +56,31 @@ Le navigateur expose `window.speechSynthesis` et l'objet
   l'absence d'autoplay.
 - **La lecture s'arrête si l'on quitte la page** ; à la fin du dernier segment,
   le lecteur repasse en pause.
+
+### Bornage des segments et texte parlé (corrigé le 2026-10-19)
+
+Deux défauts se voyaient d'abord à l'oreille, et les mesures les ont circonscrits.
+
+**Des pans entiers sautés.** Le découpage ne coupait qu'entre les phrases ; un
+« paragraphe » sans ponctuation finale (les listes de sources séparées par `·`)
+devenait **un seul segment de 200 à 2 600 caractères**. Mesuré sur les 157 notes
+publiées : **1 002 segments sur 11 434 dépassaient 240 caractères**, 22 dépassaient
+1 000, le plus long faisait 2 623. Le navigateur en tronquait la fin, qui n'était
+donc jamais lue. `splitIntoSpeechChunksWithWordIndex` borne maintenant chaque
+segment en coupant **sur les espaces** (jamais à l'intérieur d'un mot, sinon la
+carte mot-à-mot se décale de tout ce qui suit), et un jeton insécable plus long
+que la borne (une URL nue) reste entier : c'est le seul cas autorisé à la
+dépasser. La segmentation utilise `Intl.Segmenter` quand il existe, ce qui garde
+`1.5` dans un même morceau là où l'ancienne expression régulière le coupait en
+`1.` + `5`.
+
+**Apostrophes et prononciations bizarres.** `normalizeForSpeech` replie les
+apostrophes typographiques sur `'` (la forme que le phonemiseur traite comme
+élision française dans toutes les positions) et remplace le séparateur `·` par une
+virgule de pause : sans cela espeak-ng lit `a · b · c` comme `a point b point c`.
+La normalisation est **conservatrice en jetons** : la carte des mots du DOM
+compte `\S+` et sert d'index à la surbrillance, au clic et aux sauts, donc retirer
+ou ajouter un jeton décalerait tout ce qui suit.
 
 **Confidentialité.** Le moteur vocal n'est pas choisi explicitement par NFW : le
 navigateur utilise la voix disponible. Quand une voix locale existe, elle est
@@ -291,6 +320,21 @@ Côté poste (Linux), la chaîne complète est décrite dans
 
 **Après un changement de voix système, fermer et rouvrir Firefox** : il ne relit
 la liste des voix qu'au démarrage.
+
+**La langue du segment doit venir du lecteur, pas d'une devinette (corrigé le
+2026-10-19).** La conf `piper-generic.conf` ne passait que `$DATA` et `$RATE`, et
+`piper-spd.sh` forçait `LANG_ARG=""` puis **re-devisait la langue de chaque
+segment** par une heuristique accent/mots-outils. Mesuré sur les 11 434 segments
+du blog : **530 (4,6 %) étaient classés `en` bien que français** (par exemple
+`L'exploitation sexuelle : traiter l'enfant...`), et lus par `en_US-amy`, donc à
+l'anglaise, avec des bascules de voix en pleine lecture. `GenericExecuteSynth`
+transmet maintenant `$LANGUAGE` et `$VOICE` (les variables que `sd_generic`
+substitue, documentées par la communauté Piper), et l'heuristique ne sert plus que
+de repli. Preuve mesurée : le journal `piper-spd.log` porte `lang=fr
+voice=fr_FR-siwis-medium` puis `lang=en voice=en_US-amy-medium` pour deux appels
+`spd-say -l fr` / `-l en`. `check-speech-voices.sh` échoue si la conf cesse de
+les transmettre, et `install-piper-voices.sh` vérifie désormais la synthèse FR et
+EN par la langue choisie.
 
 ### Vitesse de lecture : dependance a l'hote (corrige le 2026-10-17)
 

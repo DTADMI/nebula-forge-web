@@ -43,6 +43,7 @@ export function markdownToPlainText(content: string): string {
     .replace(/^\s{0,3}#{1,6}\s*/gm, "")
     .replace(/^\s*>\s?/gm, "")
     .replace(/^\s*[-*+]\s+/gm, "")
+    .replace(/^\s*([-*_])\1{2,}\s*$/gm, " ")
     .replace(/^\s*\d+\.\s+/gm, "")
     .replace(/^\s*\|.*\|\s*$/gm, " ")
     .replace(/[*_~]{1,3}/g, "")

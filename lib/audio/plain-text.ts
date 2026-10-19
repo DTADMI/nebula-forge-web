@@ -6,7 +6,7 @@
  * converted to plain text on the server and handed to the client player, which
  * reads it aloud. There is no generation script and no stored audio file.
  */
-export { countSpeechWords, splitIntoSpeechChunks, splitIntoSpeechChunksWithWordIndex } from './narration-core';
+export { countSpeechWords, normalizeForSpeech, splitIntoSpeechChunks, splitIntoSpeechChunksWithWordIndex } from './narration-core';
 export type { SpeechChunk } from './narration-core';
 
 export function markdownToPlainText(markdown: string | null | undefined): string {

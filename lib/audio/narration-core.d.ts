@@ -21,8 +21,9 @@ export interface AudioWordMap {
 }
 
 export function countSpeechWords(text: string): number;
-export function splitIntoSpeechChunksWithWordIndex(text: string, maxLength?: number): SpeechChunk[];
-export function splitIntoSpeechChunks(text: string, maxLength?: number): string[];
+export function normalizeForSpeech(text: string): string;
+export function splitIntoSpeechChunksWithWordIndex(text: string, maxLength?: number, lang?: string): SpeechChunk[];
+export function splitIntoSpeechChunks(text: string, maxLength?: number, lang?: string): string[];
 export function sliceFromWord(text: string, skip: number): string;
 export function collectAudioWords(root: Element): AudioWordMap;
 export function wordIndexAtCaret(words: AudioWord[], node: Node | null, offset: number): number;
