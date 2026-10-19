@@ -29,6 +29,7 @@ const DIR = path.resolve("content", "blog");
 const TOP_IDX = process.argv.indexOf("--top");
 const TOP = TOP_IDX >= 0 ? Number(process.argv[TOP_IDX + 1]) || 20 : 20;
 const JSON_OUT = process.argv.includes("--json");
+const WRITE = process.argv.includes("--write");
 
 const FORMULAIC = [
   /^S[eé]parons\b/,
@@ -79,6 +80,23 @@ const flagged = rows.filter((r) => r.flags.length > 0).sort((a, b) => b.flags.le
 
 if (JSON_OUT) {
   process.stdout.write(JSON.stringify(rows, null, 2) + "\n");
+} else if (WRITE) {
+  const lines = [
+    "# File de travail : voix des notes NFW",
+    "",
+    "> Genere par `node scripts/audit-blog-voice.mjs --write`. Ne pas editer a la main.",
+    "> Marqueurs : gras dense (> 6 pour 100 mots), ouvertures mecaniques (>= 2), absence de voix.",
+    "> Un signal n'est pas un verdict : une note structurelle (lexique, comparatif) a le gras legitime.",
+    "",
+    `Notes analysees : ${rows.length}. Notes avec au moins un signal : ${flagged.length}.`,
+    "",
+    "| Note | Signal | Gras/100m |",
+    "| --- | --- | --- |",
+    ...flagged.map((r) => `| \`${r.slug}\` | ${r.flags.join(", ")} | ${r.boldDensity.toFixed(1)} |`),
+  ];
+  const OUT = path.resolve("docs", "technical", "blog-style-backlog.md");
+  fs.writeFileSync(OUT, lines.join("\n") + "\n");
+  console.log(`blog-style-backlog: ${flagged.length} note(s) ecrite(s) dans docs/technical/blog-style-backlog.md`);
 } else {
   console.log(`Audit de voix NFW : ${rows.length} notes analysees.`);
   console.log(`Ouvertures mecaniques: ${rows.filter((r) => r.formulaic >= 2).length} note(s) avec >=2.`);
