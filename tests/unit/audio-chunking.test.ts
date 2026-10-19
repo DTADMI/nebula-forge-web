@@ -140,4 +140,17 @@ describe("splitIntoSpeechChunksWithWordIndex (bounded utterances)", () => {
       expect(chunk.text.length).toBeGreaterThanOrEqual(12);
     }
   });
+
+  it("keeps paragraph breaks and never orphans a paragraph's first word", () => {
+    // The paragraph break survives normalisation, so the chunker can treat it as
+    // a hard boundary (regression 2026-10-19: a chunk ended right after the next
+    // paragraph's first word, so the reader seemed to start it at word two).
+    expect(normalizeForSpeech("a\n\n\nb")).toBe("a\nb");
+    const paragraph = "Des mots ".repeat(12).trim();
+    const text = `${paragraph}\n\nCourte introduction du paragraphe suivant, avec une suite plus longue.`;
+    const chunks = splitIntoSpeechChunksWithWordIndex(text, 120, "fr");
+    const index = chunks.findIndex((chunk) => chunk.text.includes("Courte"));
+    expect(index).toBeGreaterThanOrEqual(0);
+    expect(chunks[index].text.startsWith("Courte")).toBe(true);
+  });
 });
