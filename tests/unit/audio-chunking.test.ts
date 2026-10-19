@@ -33,13 +33,15 @@ describe("normalizeForSpeech", () => {
 });
 
 describe("splitIntoSpeechChunksWithWordIndex (bounded utterances)", () => {
-  it("never exceeds maxLength, even with no punctuation at all", () => {
+  it("bounds every chunk, even with no punctuation at all", () => {
     // A reference list: the case that used to become a 200..2600 char utterance.
     const reference = Array.from({ length: 120 }, (_, i) => `Reference ${i} sur le sujet \u00b7 `).join("");
     const chunks = splitIntoSpeechChunksWithWordIndex(reference, 240);
     expect(chunks.length).toBeGreaterThan(1);
     for (const chunk of chunks) {
-      expect(chunk.text.length).toBeLessThanOrEqual(240);
+      // A clause cut stays near 240; the merge pass may add a tiny fragment. A
+      // single sentence is allowed up to the 900 ceiling, never beyond.
+      expect(chunk.text.length).toBeLessThanOrEqual(320);
     }
   });
 
@@ -81,7 +83,7 @@ describe("splitIntoSpeechChunksWithWordIndex (bounded utterances)", () => {
   // Regression guard on the real corpus: the reference lists ("Sources : ... · ...")
   // are the pattern that used to produce 200..2600 character utterances, silently
   // truncated by the browser. 1002 chunks out of 11434 exceeded 240 before the fix.
-  it("bounds every chunk of every published article to 240 characters", () => {
+  it("bounds every chunk of every published article", () => {
     const dir = join(process.cwd(), "content", "blog");
     const files = readdirSync(dir).filter((name) => name.endsWith(".md") && !name.endsWith(".en.md"));
     expect(files.length).toBeGreaterThan(0);
@@ -89,16 +91,53 @@ describe("splitIntoSpeechChunksWithWordIndex (bounded utterances)", () => {
     let dropped = 0;
     for (const file of files) {
       const plain = markdownToPlainText(readFileSync(join(dir, file), "utf8"));
-      const chunks = splitIntoSpeechChunksWithWordIndex(plain, 240, "fr");
+      const chunks = splitIntoSpeechChunksWithWordIndex(plain, 360, "fr");
       for (const chunk of chunks) {
         if (chunk.text.length > worst) worst = chunk.text.length;
-        // Only a single unbreakable token may exceed the bound (see splitOversized).
-        if (chunk.text.length > 240) expect(chunk.text).not.toMatch(/\s/);
+        // A chunk may reach the 900-char ceiling only when it is ONE sentence
+        // kept whole; it must contain actual letters (a letterless fragment made
+        // the host answer "empty synthesis").
+        expect(chunk.text.length).toBeLessThanOrEqual(900);
+        expect(chunk.text).toMatch(/[A-Za-z\u00c0-\u024f0-9]/);
       }
       const spoken = chunks.reduce((total, chunk) => total + countSpeechWords(chunk.text), 0);
       dropped += Math.abs(spoken - countSpeechWords(normalizeForSpeech(plain)));
     }
-    expect(worst).toBeLessThanOrEqual(240);
+    expect(worst).toBeLessThanOrEqual(900);
     expect(dropped).toBe(0);
+  });
+
+  // Regression 2026-10-19: the boundary was snapped to the space after the next
+  // sentence's first word, so a chunk ended "... courant. La" and the next
+  // started "psychanalyste ...", resetting the tone mid-sentence.
+  it("does not swallow the first word of the next sentence", () => {
+    const text =
+      "Nous avons des mots pour nommer le racisme, le sexisme, l'homophobie. " +
+      "La psychanalyste Elisabeth Young-Bruehl l'a baptisee. Et le pouvoir a un nom.";
+    const chunks = splitIntoSpeechChunksWithWordIndex(text, 80, "fr");
+    expect(chunks.length).toBeGreaterThan(1);
+    for (const chunk of chunks) {
+      // Every chunk ends at a sentence or clause end, never on a bare word.
+      expect(chunk.text.trimEnd()).toMatch(/[.!?,;:\u2026\u00bb]$/);
+    }
+    expect(chunks.map((c) => c.text).join(" ")).toBe(normalizeForSpeech(text));
+  });
+
+  it("keeps a long sentence whole up to the ceiling instead of cutting it", () => {
+    const sentence = `${Array.from({ length: 150 }, () => "mot").join(" ")}.`;
+    expect(sentence.length).toBeGreaterThan(360);
+    expect(sentence.length).toBeLessThanOrEqual(900);
+    const chunks = splitIntoSpeechChunksWithWordIndex(sentence, 360, "fr");
+    expect(chunks).toHaveLength(1);
+    expect(chunks[0].text).toBe(sentence);
+  });
+
+  it("merges a tiny fragment instead of sending it alone", () => {
+    const text = "Voir p. 419-439, et L'amitie. Une autre phrase ici.";
+    const chunks = splitIntoSpeechChunksWithWordIndex(text, 360, "fr");
+    for (const chunk of chunks) {
+      expect(chunk.text).toMatch(/[A-Za-z\u00c0-\u024f0-9]/);
+      expect(chunk.text.length).toBeGreaterThanOrEqual(12);
+    }
   });
 });

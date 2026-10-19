@@ -303,6 +303,33 @@ les chemins (serveur resident, binaire, journal). Verifie de bout en bout via
 `check_apostrophe` dans `scripts/test-piper-warm-server.py` appelle l'adaptateur
 installe avec la forme echappee et exige le texte retabli.
 
+**Troisieme defaut mesure (2026-10-19) : la frontiere de phrase avalait le premier
+mot.** Le lecteur terminait un bloc sur `... courant. La` et le suivant commencait
+`psychanalyste ...` : le premier mot de chaque phrase etait colle au bloc precedent,
+donc la phrase etait coupee en deux et le ton de la voix se reinitialisait au milieu
+d'une phrase. Cause : `Intl.Segmenter` inclut l'espace final dans son segment, donc
+sa frontiere pointe deja sur le premier caractere de la phrase suivante ; le recalage
+inconditionnel sur l'espace suivant mangeait ce mot. Le recalage est desormais
+conditionnel (seulement si la coupe tombe a l'interieur d'un jeton).
+
+Le decoupage vise maintenant 360 caracteres (mediane des phrases du corpus : 94,
+p90 : 219 ; 7,4 % depassent 240, 2,8 % depassent 360) et garde une phrase ENTIERE
+jusqu'a 900 caracteres : Firefox et Piper ont ete mesures lisant plus de 1200
+caracteres sans troncature. Au-dela, la coupe cherche une marque de proposition
+(virgule, deux-points, tiret) SUIVIE D'UN ESPACE ; une virgule soudee dans un jeton
+(`Katz,Mair`) n'est jamais une coupe. Un fragment sans lettre ou tres court est
+fusionne dans un voisin, jamais supprime. Mesure apres correctif : 8 coupes sans
+ponctuation sur 7 208 morceaux (contre 5 126 sur 11 525), et plus aucun morceau
+sans lettre.
+
+**Gel de Firefox (2026-10-19).** La sonde headless ne montre ni fuite (RSS stable
+autour de 420 Mo) ni blocage du fil principal (latence max 0 ms), donc le gel n'est
+pas dans le JavaScript de la page. La pile vocale pouvait en revanche bloquer : un
+lecteur audio (`pw-play`) sans delai sur un peripherique occupe fige le module, et
+speech-dispatcher attend dessus ; un enonce de 1 caractere (`«`) faisait aussi
+repondre `empty synthesis` au serveur resident. Correctifs : chaque lecteur et le
+binaire Piper sont bornes par `timeout`, et aucun morceau sans lettre n'est envoye.
+
 En complement, le moteur n'avance plus sur `onend` seul : il attend `onend`
 **et** `speechSynthesis.speaking === false` (sonde de silence, plafond de 8 s),
 et garde `estimateSpeechMs` comme chien de garde. C'est un durcissement contre

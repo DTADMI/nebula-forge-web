@@ -22,9 +22,12 @@ let spoken: FakeUtterance[];
 let progress: Array<[number, number]>;
 let speechSynth: { speaking: boolean; paused: boolean; pending: boolean };
 
-/** Four long sentences -> at least two 240-char chunks. */
+/** Ten real sentences -> at least two chunks at the 360-char target. */
 function longText() {
-  return ["a", "b", "c", "d"].map((letter) => `${letter.repeat(99)}.`).join(" ");
+  return Array.from(
+    { length: 10 },
+    (_, i) => `Phrase ${i} avec plusieurs mots ordinaires pour depasser largement la borne de morceau.`,
+  ).join(" ");
 }
 
 function installSpeechMock() {
