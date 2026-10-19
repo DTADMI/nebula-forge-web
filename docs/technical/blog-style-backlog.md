@@ -4,22 +4,18 @@
 > Marqueurs : gras dense (> 6 pour 100 mots), ouvertures mecaniques (>= 2), absence de voix.
 > Un signal n'est pas un verdict : une note structurelle (lexique, comparatif) a le gras legitime.
 
-Notes analysees : 157. Notes avec au moins un signal : 61.
+Notes analysees : 157. Notes avec au moins un signal : 57.
 
 | Note | Signal | Gras/100m |
 | --- | --- | --- |
 | `lexique-concepts-mots-lutte` | gras(58.7/100m) | 58.7 |
 | `ville-vivable-design-urbain-capitalisme` | gras(7.1/100m) | 7.1 |
 | `welcome-to-nebula-forge` | gras(7.7/100m) | 7.7 |
-| `ville-champ-de-bataille-lefebvre-harvey` | gras(10.5/100m) | 10.5 |
 | `feminicides-racistes-intersections-lois-justice` | gras(8.1/100m) | 8.1 |
 | `simulateur-redistribution-quebec-canada-2026` | gras(6.5/100m) | 6.5 |
-| `nationalite-citoyennete-naturalisation-frontieres` | gras(11.9/100m) | 11.9 |
 | `classe-ouvriere-precariat-analyse` | gras(8.8/100m) | 8.8 |
 | `chiffrage-programme-financement-montreal` | gras(9.2/100m) | 9.2 |
-| `zonage-pietonnisation-ville-marchable` | gras(11.5/100m) | 11.5 |
 | `libraries-of-things-bibliotheques-objets-partage-propriete` | gras(8.0/100m) | 8.0 |
-| `salaire-a-vie-securite-sociale` | gras(11.1/100m) | 11.1 |
 | `colonialisme-peuplement-terres-volees-land-back-decolonisation` | gras(12.7/100m) | 12.7 |
 | `cynisme-intelligence-pose-dialogue` | gras(9.4/100m) | 9.4 |
 | `eco-regions-bassins-versants-divisions-territoriales` | gras(17.2/100m) | 17.2 |
