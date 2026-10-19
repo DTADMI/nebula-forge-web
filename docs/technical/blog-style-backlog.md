@@ -4,7 +4,7 @@
 > Marqueurs : gras dense (> 6 pour 100 mots), ouvertures mecaniques (>= 2), absence de voix.
 > Un signal n'est pas un verdict : une note structurelle (lexique, comparatif) a le gras legitime.
 
-Notes analysees : 157. Notes avec au moins un signal : 88.
+Notes analysees : 157. Notes avec au moins un signal : 86.
 
 | Note | Signal | Gras/100m |
 | --- | --- | --- |
@@ -15,7 +15,6 @@ Notes analysees : 157. Notes avec au moins un signal : 88.
 | `programme-montreal-politique-socialisme-municipal` | gras(34.6/100m) | 34.6 |
 | `technologie-ia-surveillance-capitalisme` | gras(16.2/100m) | 16.2 |
 | `de-marchandiser-services-imposes-etat` | gras(20.1/100m) | 20.1 |
-| `biais-fixation-statu-quo-couts-irrecuperables` | gras(24.6/100m) | 24.6 |
 | `encadrement-loyers-rendement-proprietaire-solutions-monde` | gras(21.7/100m) | 21.7 |
 | `programme-recommande-montreal-quebec-canada-interieur-exterieur` | gras(19.3/100m) | 19.3 |
 | `imperialisme-guerre-pillage-domination` | gras(13.8/100m) | 13.8 |
@@ -44,7 +43,6 @@ Notes analysees : 157. Notes avec au moins un signal : 88.
 | `libraries-of-things-bibliotheques-objets-partage-propriete` | gras(8.0/100m) | 8.0 |
 | `salaire-a-vie-securite-sociale` | gras(11.1/100m) | 11.1 |
 | `banque-publique-logement-social-financement` | gras(16.9/100m) | 16.9 |
-| `black-capitalism-critique-capitalisme-racial-cooperatives` | gras(24.7/100m) | 24.7 |
 | `colonialisme-peuplement-terres-volees-land-back-decolonisation` | gras(12.7/100m) | 12.7 |
 | `autonomie-alimentaire-souverainete-agriculture` | gras(16.7/100m) | 16.7 |
 | `cynisme-intelligence-pose-dialogue` | gras(9.4/100m) | 9.4 |

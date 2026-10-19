@@ -1,110 +1,100 @@
-A city keeps its bus system because "it has always worked this way," even as ridership collapses. A company keeps investing in a doomed software "because we already paid three million." A government defends a failed reform "because we are not going to back down now." In all three cases, the same mechanics: it is not reality that decides, it is **the first idea, the habit, and what has already been invested**.
+A city keeps its bus system because "it has always worked this way", while ridership collapses. A company keeps investing in a doomed piece of software "because we have already paid three million". A government defends a failed reform "because we are not going to back down now". In all three cases, the same mechanism: it is not reality that decides, it is the first idea, the habit, and what has already been invested.
 
-You have already kept a useless subscription, a doomed project or an exhausting relationship - because "it cost too much to stop". It is the same mechanics, at your own scale.
+You have surely kept a useless subscription, a doomed project or an exhausting relationship, because "it has cost too much to stop". It is the same mechanism, at your scale. And that is what makes it so hard to see: we believe we are deciding, while we are following a rut.
 
-This note lists these biases, verifies their sources, and above all proposes how to break free. It complements [our piece on voting against oneself](/blog/pourquoi-voter-contre-ses-interets) and [our piece on cynicism and dialogue](/blog/cynisme-intelligence-pose-dialogue).
+This note lists these biases, checks their sources, and above all proposes how to break free. It completes [our note on voting against one's interests](/blog/pourquoi-voter-contre-ses-interets) and [our note on cynicism and dialogue](/blog/cynisme-intelligence-pose-dialogue).
 
 ## First: these biases are normal
 
-A cognitive bias is not stupidity: it is the **cost of a useful shortcut**. Our brain saves energy by reusing what it knows. The shortcut becomes a problem when the world has changed and the old solution no longer fits. No one is immune - not experts, not institutions. The question is not "who is stupid?", but "**how does a system allow a now-false idea to be corrected?**".
+A cognitive bias is not stupidity. It is the cost of a useful shortcut: our brain saves energy by reusing what it knows, and the first solution carves a groove. The shortcut becomes a problem the day the world changes without the solution changing with it. No one is immune, not experts, not institutions.
 
-## The biases at work, verified
+So the right question is not "who is stupid?", but "how does a system allow a false idea to be corrected?".
 
-**1. The Einstellung effect ("fixation").** Abraham Luchins (1942) demonstrated it with the *water jar problems*: after solving several problems with the same method, participants keep applying it even when a **simpler** solution exists. The brain stays "set" on the first procedure. This is the most precise name for being captured by a preconceived idea.
+## Ten times the same rut
 
-**2. Functional fixedness.** Karl Duncker (1945) showed, with the *candle problem*, that we no longer see an object beyond its usual function: the matchbox is "not a support." We fail to find the solution because we do not **reconsider** what is right in front of us.
+The Einstellung effect opens the list. Abraham Luchins demonstrated it in 1942 with the water-jug problems: after solving the same thing several times with the same method, participants keep applying it even when a simpler solution exists. The brain stays set on the first procedure.
 
-**3. Design fixation.** Jansson and Smith (1991) showed that engineers exposed to a bad example reproduce it **despite** instructions: the first image of a solution **locks** the field of the next ones. It is the bias that traps organizations in their own precedents.
+Functional fixedness, next. Karl Duncker showed in 1945, with the candle, that we no longer see an object except in its usual function: the matchbox is "not a support". We do not find the solution because we do not reconsider what is in front of us.
 
-**4. Status quo bias.** Samuelson and Zeckhauser (1988) showed that, with equivalent choices, people **keep** the current option: any change is perceived as carrying more **losses** than gains. It is the main engine of unconscious resistance to change.
+Then design fixation. David Jansson and Steven Smith showed in 1991 that engineers exposed to a bad example reproduce it despite instructions: the first image of a solution closes off the ones that follow. It is the bias that wedges organisations into their own precedents.
 
-**5. Anchoring.** Tversky and Kahneman (1974) showed that judgment starts from the **first information** received (the anchor) and adjusts **insufficiently**. The first figure, the first solution, the first framing weigh disproportionately on everything after.
+Status quo bias, again. Samuelson and Zeckhauser showed in 1988 that, given equivalent choices, people keep the current option: any change is seen as carrying more losses than gains. It is the main engine of resistance to change.
 
-**6. Sunk costs.** Arkes and Blumer (1985) documented the **sunk cost fallacy**: we continue because we have already invested time, money or effort. Rationally, only **future** costs and benefits count; but refusing to "lose" what is engaged pushes us deeper.
+Anchoring, next. Tversky and Kahneman showed in 1974 that judgment starts from the first information received and adjusts too little. The first figure, the first solution, the first framing weigh disproportionately on everything after.
 
-**7. Escalation of commitment.** Barry Staw (1976) showed that stubbornness **worsens** when we are responsible for the initial decision: saving face costs more than the project.
+Sunk costs, again. Arkes and Blumer documented in 1985 the "sunk cost fallacy": we continue because we have already invested time, money or energy. Rationally, only future costs and benefits count; but refusing to lose what is committed pushes us deeper in.
 
-**8. Loss aversion and the endowment effect.** Kahneman and Tversky (1979) established that losing hurts **more** than winning pleases. Thaler (1980) drew the **endowment effect** from it: we value what we already own more. That is why a redistributive policy looks like "taking" from some and "giving" to others - a purely psychological asymmetry.
+Escalation of commitment, next. Barry Staw showed in 1976 that stubbornness worsens when we are responsible for the initial decision: saving face then costs more than the project itself.
 
-**9. Path dependence and lock-in.** Paul David (1985, the QWERTY keyboard) and Brian Arthur (1989) showed that a mediocre initial choice can **self-reinforce** (habits, networks, investments) until it becomes nearly impossible to change: *lock-in*. It is the institutional cement of the status quo.
+Loss aversion and the endowment effect. Kahneman and Tversky established in 1979 that losing hurts more than winning pleases. Thaler drew from it in 1980 the endowment effect: we value more what we already own. That is why a redistributive policy looks like taking from some and giving to others, a purely psychological asymmetry.
 
-**10. Groupthink and "not invented here."** Irving Janis (1972) described **groupthink**: a cohesive group under pressure censors doubts and reproduces its own vision. "Not invented here" rejects an outside solution not because it is bad, but because it is not *ours*.
+Path dependence, finally, with its institutional cousin. Paul David (1985, the QWERTY keyboard) and Brian Arthur (1989) showed that a mediocre initial choice can reinforce itself through habits, networks and investments, until it becomes almost impossible to change: that is lock-in, the cement of the status quo.
+
+Then there is groupthink. Irving Janis described it in 1972: a tight collective under pressure censors doubts and reproduces its own view. The "not invented here" syndrome is its cousin: an outside solution is rejected not because it is bad, but because it is not ours.
 
 > **Go deeper: lock-in, or why we keep coal and QWERTY**
 >
-> Technological lock-in is the best example of a **collective** bias. The QWERTY keyboard, designed to slow typists, imposed itself through habit, training and networks - not through superiority (David, 1985). The same mechanism locks energy systems: **carbon lock-in** (Seto et al., 2016) names the web of infrastructure, norms and interests that makes keeping fossil fuels look "natural" even though we know it is destructive. Conclusion: a bias is not only in a head, it is **in the walls** - in buildings, contracts, careers. Changing a mind is not enough; the material frame must change.
+> Technological lock-in is the best example of a collective bias. The QWERTY keyboard, designed to slow typists down, imposed itself through habit, training and networks, and not through superiority (David, 1985). The same mechanism locks energy systems: carbon lock-in (Seto et al., 2016) names the whole set of infrastructures, norms and interests that make keeping fossil fuels "natural" even though we know it is destructive. Conclusion: a bias is not only in a head, it is in the walls, in buildings, contracts, careers. Changing a head is not enough; the material frame must change.
 >
 > - Paul David, *Clio and the Economics of QWERTY*, 1985; Brian Arthur, *Competing Technologies, Increasing Returns, and Lock-In*, 1989.
 > - Seto et al., *Carbon Lock-In*, 2016.
 
 ## What it does in politics
 
-These biases are not lab curiosities: they **govern** public decisions.
+These biases are not laboratory curiosities. They govern public decisions.
 
-- **There is no alternative (TINA).** Status quo bias, turned into ideology (Thatcher), makes the established order look like a natural fatality. A policy that believes it has no alternative looks for none.
-- **Institutions outlive their purpose.** Path dependence explains why ministries, programs and tax privileges survive decades after losing their justification.
-- **Bad projects dig in.** Wars, megaprojects, public-private partnerships: escalation of commitment and sunk costs make abandonment politically "shameful," even when it is the only rational decision.
-- **Carbon lock-in** blocks the ecological transition, and "not invented here" rejects solutions proven elsewhere.
-- **The voter** is no exception: we attach to the first narrative, the first leader, the first explanation, and changing our mind costs (forced coherence, anchoring).
+Status quo bias, turned into an ideology by Thatcher, makes the established order pass for a natural fatality: a policy that believes it has no alternative looks for none. Path dependence explains why ministries, programmes and tax privileges survive decades after losing their justification. Escalation of commitment and sunk costs make abandonment politically shameful, even when it is the only rational decision: wars, megaprojects, public-private partnerships. Carbon lock-in blocks the ecological transition, and "not invented here" rejects solutions proven elsewhere.
 
-In other words: the status quo does not need to be right to hold. It needs to be **the starting point**.
+Voter politics is no exception: we cling to the first story, the first leader, the first explanation, and changing our mind costs.
+
+In other words, the status quo does not need to be right to hold. It needs to be the starting point.
 
 > **Go deeper: how to unstick, collectively**
 >
-> Better brains are not enough; procedures help. Four documented tools: (1) the **pre-mortem** (Gary Klein, 2007): before deciding, imagine the project failed a year from now, and everyone writes why - which frees dissent; (2) the **red team / devil's advocate**: a team whose mandate is to attack the dominant thesis (Janis's anti-*groupthink*); (3) **brainstorming rules** (diverge before converging, do not judge while generating); (4) **kill criteria** set **before** the project, so that abandonment is not a humiliation but a rule. The common key: **externalize doubt** into a procedure, rather than relying on individual heroism.
+> Good intentions are not enough; procedures help. Four documented tools. The pre-mortem (Gary Klein, 2007): before deciding, you imagine the project has failed a year from now, and everyone writes why, which frees dissent. The red team, or devil's advocate: a team is mandated to attack the dominant thesis, Janis's anti-groupthink. The rules of brainstorming: diverge before converging, do not judge during generation. And exit criteria, decided before the project, so that abandonment is not a humiliation but a rule. The common key: externalise doubt into a procedure, rather than counting on individual heroism.
 >
 > - Gary Klein, *Performing a Project Premortem*, 2007; Irving Janis, *Victims of Groupthink*, 1972.
 
-## What we are told / The reality
+## Four beliefs to set down
 
-### Myth 1: "It is an intelligence problem"
+### "This is a matter of intelligence"
 
-**What we are told**: only a less intelligent person is dominated by the first idea.
+Only a person of low intelligence would be dominated by the first idea, they say. Yet the Einstellung effect has been observed in experts, and fixation, Duncker's as well as Jansson and Smith's, strikes engineers. Intelligence does not protect you; it can even strengthen a bad road by making it look more coherent.
 
-**The reality**: the Einstellung effect has been observed in experts; fixation (Duncker, Jansson and Smith) hits engineers. Intelligence does not protect; it can even **reinforce** a bad route by making it look more coherent.
+### "Change is always riskier"
 
-### Myth 2: "Change is always riskier"
+Do not touch anything, we might lose, they say. That is exactly status quo bias. There is a risk in changing nothing, and it is often greater, but less visible because it is spread over time: carbon lock-in, austerity.
 
-**What we are told**: touch nothing, we might lose.
+### "If we invested so much, it must have been worth it"
 
-**The reality**: that is exactly status quo bias. There is a **risk in changing nothing** - and it is often greater, but less visible because it is spread over time (carbon lock-in, austerity).
+We are not going to "throw away" what is already committed, they say. Yet sunk costs are recoverable nowhere. The right question is not "how much have we put in?", but "if I started from zero today, would I choose this?".
 
-### Myth 3: "If we invested so much, it was worth it"
+### "Experience proves it was the right method"
 
-**What we are told**: we will not "throw away" what is already committed.
+We have always done it, so it is good, they say. Confusing experience with habit is precisely the trap of anchoring and path dependence: an old practice may have been optimal in another world.
 
-**The reality**: sunk costs are **recoverable nowhere**. The right question is not "how much did we put in?", but "if I started from scratch today, would I choose this?".
+## How to climb out of the rut
 
-### Myth 4: "Experience proves it was the right method"
+The first rule is to reformulate the problem. Before looking for a solution, rewrite the question: a good reformulation opens doors the old one made invisible.
 
-**What we are told**: we have always done it, so it is good.
+Next, diverge before converging. Generate several options without judging, then evaluate. Never both at once.
 
-**The reality**: confusing **experience** with **habit** is the trap of anchoring and path dependence. An old practice may have been optimal **in another world**.
+Then run a pre-mortem: imagine the failure, write the causes, listen to dissenting voices. And set exit criteria in advance, saying before you start what will make you stop, which removes the shame from abandonment.
 
-## How to unstick: seven rules
+Separate the past from the decision, again: ask the question from scratch, ignore what is already spent. Prefer reversible decisions and probes: test small, measure, adjust, rather than betting everything at once.
 
-1. **Restate the problem.** Before seeking a solution, rewrite the question. A good restatement opens solutions the old one made invisible.
-2. **Diverge before converging.** Generate several options **without judging**, then evaluate. Never both at once.
-3. **Run a pre-mortem.** Imagine the failure, write the causes, hear the dissenting voices.
-4. **Set kill criteria in advance.** Say, before starting, what will make you stop. That removes the shame from abandonment.
-5. **Separate the past from the decision.** Ask the from-scratch question; ignore what is already spent.
-6. **Prefer reversible decisions and probes.** Test small, measure, adjust rather than betting everything at once.
-7. **Change the frame and the people.** A new point of view, an analogy from another field, outside opinions (against "not invented here" and groupthink).
-
-> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
-
-> **Further reading**
->
-> - [NFW glossary: democratic planning](/glossaire#democratic-planning), [participatory budgeting](/glossaire#participatory-budget) and [commons](/glossaire#commons).
-> - [Nebula Forge: why we vote against our interests](/blog/pourquoi-voter-contre-ses-interets), [cynicism and dialogue](/blog/cynisme-intelligence-pose-dialogue) and [the pillars of irrationality](/blog/piliers-irrationalite-humaine-magie-dualisme-simplification).
+And change the frame and the people: a new point of view, an analogy from another field, outside opinions, against "not invented here" and groupthink.
 
 ## Explore in the simulator
 
-Our simulator lets you compare several policy trajectories **from scratch**, without starting from the current system. Move the parameters, test hypotheses, and watch what a different starting point changes.
+Our [federal simulator](/simulateur-federal) lets you compare several political trajectories from scratch, without starting from the current system. Move the parameters, test hypotheses, and watch what a different starting point changes.
 
-👉 **[Go to the simulator](/simulator)**
+> The status quo does not need to be right to hold. It needs to be the starting point. Climbing out of the rut means giving yourself the right to start again from the question, not the answer.
 
-> The status quo does not need to be right to hold. It needs to be the starting point. To unstick is to give yourself the right to start again from the question, not the answer.
+> **Further reading**
+>
+> - [NFW glossary: democratic planning](/glossaire#democratic-planning), [participatory budget](/glossaire#participatory-budget) and [commons](/glossaire#commons).
+> - [Nebula Forge: why we vote against our interests](/blog/pourquoi-voter-contre-ses-interets), [cynicism and dialogue](/blog/cynisme-intelligence-pose-dialogue) and [the pillars of irrationality](/blog/piliers-irrationalite-humaine-magie-dualisme-simplification).
 
 ---
 
