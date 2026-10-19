@@ -1,120 +1,115 @@
-At Sainte-Soline, in March 2023, thousands of people fought against a "substitution reserve" - a giant open-air water basin, grandly called a "mega-basin". The scientific journal *Nature* published, in 2025, a verdict without appeal on carbon credits: "**they are failing to help with climate change**", their impacts being overstated by a factor of **5 to 10**. And on biodiversity credits, environmental groups warn: "don't be fooled".
+At Sainte-Soline, in March 2023, thousands of people fought against a "substitution reservoir", a huge open-air water basin pompously called a "mega-basin". The journal *Nature* published, in 2025, a damning verdict on carbon credits: they "fail to help the climate", their impacts overstated by a factor of 5 to 10. And on biodiversity credits, environmental groups warn: "don't be fooled".
 
-These three affairs belong to one family: **false solutions**. Mechanisms that, seen from afar, look like good ideas - saving water, offsetting carbon, financing nature - but that, in reality, **preserve the problem** while greenwashing it. This note dissects the machine, complementing our notes on [the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
+These three affairs belong to the same family: false solutions. Mechanisms that, from a distance, look like good ideas (save water, offset carbon, fund nature) but that, in reality, preserve the problem while greening it. This note takes apart the machine, alongside our notes on [the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme) and [water](/blog/eco-regions-bassins-versants-divisions-territoriales).
 
-False solutions are the Wizard of Oz: a big green head making threats, a curtain, and behind it a man pulling strings. The phrase "mega-basin" is itself a sleight of hand: they call a basin pumped from the aquifer a "substitution reserve", the way they call layoffs a "restructuring". Pull the curtain.
+False solutions are the Wizard of Oz: a big green head that threatens, a curtain, and behind it, a man pulling strings. The word "mega-basin" is itself a sleight of hand: a basin pumped from the aquifer is called a "substitution reservoir", just as a layoff is called a "restructuring". Pull the curtain.
 
-Have you ever ticked a "carbon offset" box when buying a plane ticket? You just funded a false solution - and that is not your fault, it is the fault of a system that needs you to feel settled up.
+Have you ever ticked a "carbon offset" box when buying a plane ticket? You have just funded a false solution, and that is not your fault, it is the fault of a system that needs you to feel even.
 
 ## The common pattern: the "solution" that keeps the problem
 
-All false solutions follow the same pattern, in four steps:
+All false solutions follow the same pattern, in four steps.
 
-1. **Don't touch the cause.** Extraction, industrial agriculture, fossil-fuel consumption are not questioned. They are accepted as given.
-2. **Greenwash the appearance.** This continuity is dressed in ecological vocabulary: "substitution", "offsetting", "transition", "nature-positive".
-3. **Commodify nature.** Water, air, biodiversity are turned into tradable assets - "credits", "reserves", "quotas".
-4. **Enrich the same.** The profits go to the agro-industrialists, the financial funds, and the intermediaries who created the problem.
+Not touching the cause, first: extraction, intensive agriculture, fossil energy consumption are not questioned. They are accepted as given.
 
-This is what Karl Polanyi called "**fictitious commodities**": things that were not produced to be sold (land, water, air, life), yet are treated as commodities. The false solution is the most accomplished form of this fiction: it claims to **repair** nature by **selling** it.
+Greening the appearance, next: that continuity is dressed in ecological vocabulary: "substitution", "offsetting", "transition", "nature-positive".
 
-## Mega-basins: privatizing water by "storing" it
+Commodifying nature, again: water, air, biodiversity are turned into tradable assets: "credits", "reserves", "quotas".
 
-Mega-basins are giant reservoirs (up to several hundred thousand cubic metres), dug to capture groundwater in winter and return it, in summer, to agricultural irrigation. Their promoters present them as "harvest insurance" against drought, and as a tool of "transition".
+And enriching the same, finally: the benefits go to agribusiness, financial funds and the intermediaries that created the problem.
 
-But look closer. The "stored" water is **pumped from the aquifer** - a common good - for the benefit of a **minority of farmers**, often in industrial agriculture (irrigated maize, export crops). Opponents are not mistaken: they denounce a "**water grab**". Because the basin does not "create" water: it **withdraws** it before other users, and **reserves** it for a few.
+This is what Karl Polanyi called "fictitious commodities": things not produced to be sold (land, water, air, life), yet treated as commodities. The false solution is the most complete form of that fiction: it claims to repair nature by selling it.
 
-The trap is exactly that of false solutions: the mega-basin does **not** reduce water consumption. It **secures it for agro-industry**, by privatizing it. And while a few farmers "insure their harvest", the aquifers fall, the rivers dry up, and the other users - municipalities, ecosystems, future generations - suffer scarcity. It is the tragedy of the commons, but **reversed**: one privatizes the common to "protect" it.
+## Mega-basins: privatising water by "storing" it
+
+Mega-basins are giant reservoirs (up to several hundred thousand cubic metres), dug to capture water from aquifers in winter and return it, in summer, to agricultural irrigation. Their promoters present them as "harvest insurance" against drought, and as a tool of "transition".
+
+But let us look closer. The water thus "stored" is pumped from the aquifer, a common good, for the benefit of a minority of farmers, often in intensive agriculture (irrigated maize, export crops). Opponents are not mistaken: they denounce a "water grab". For the basin does not "create" water: it withdraws it before other users, and reserves it for a few.
+
+The trap is exactly that of false solutions: the mega-basin does not reduce water consumption. It secures it for agribusiness, by privatising it. And while a few farmers "insure their harvest", aquifers drop, rivers dry up, and other users, communes, ecosystems, future generations, suffer the shortage. It is the tragedy of the commons, but inverted: the commons is privatised to "protect" it.
 
 ## Carbon credits: offsetting, that is, continuing
 
-The principle of the carbon credit is seductive: a polluter buys "credits" corresponding to emission reductions made elsewhere (planting trees, protecting a forest), and thus "offsets" their own pollution. Virtuous, in appearance.
+The principle of the carbon credit is appealing: a polluter buys "credits" corresponding to emission reductions made elsewhere (planting trees, protecting a forest), and thus "offsets" their own pollution. Virtuous, in appearance.
 
 The reality, documented by *Nature* (2025) and dozens of studies, is damning:
 
-- Credits **massively overstate** their impact - by a factor of 5 to 10, according to systematic reviews.
-- Many projects "offset" emissions that would have been avoided **anyway** (the "additionality" problem).
+- Credits massively overstate their impact, by a factor of 5 to 10, according to systematic reviews.
+- Many projects "offset" emissions that would have been avoided anyway (the "additionality" problem).
 - Planting a tree today does not offset burning oil today: fossil carbon takes thousands of years to be reabsorbed.
-- And above all: offsetting means **buying the right to continue**. The polluter reduces nothing - they pay not to change.
+- And above all: offsetting means buying the right to continue. The polluter reduces nothing, they pay not to change.
 
-The Marxist critique goes further: carbon markets turn the atmosphere into **rent**. You don't reduce emissions by commodifying them; you create a new class of rentiers of the sky, earning money from the crisis they caused.
+The Marxist critique goes further: carbon markets turn the atmosphere into rent. Emissions are not reduced by commodifying them; a new class of "sky rentiers" is created, profiting from the crisis they caused.
 
 ## Biodiversity credits: reducing life to an asset
 
-The same reasoning is now being applied to biodiversity. After carbon, "biodiversity credits" are created: certificates supposed to measure "gains" of nature (restoring a habitat, protecting a species), sold to companies so they can declare themselves "nature-positive".
+The same reasoning is now being applied to biodiversity. After carbon, "biodiversity credits" are being created: certificates supposed to measure "gains" of nature (restoring a habitat, protecting a species), sold to companies so they can declare themselves "nature-positive".
 
-Ecologists warn: "don't be fooled". Because biodiversity is **not reducible to a tradable asset**. Millions of species, complex relationships, whole ecosystems - one cannot cut them into "credits" without destroying them conceptually, then actually. And as with carbon, the record is disastrous: "biodiversity offsetting" has existed for 40 years, with a "very poor track record" and documented violations of human rights and Indigenous peoples' rights.
+Ecologists warn: "don't be fooled". For biodiversity is not reducible to a tradable asset. Millions of species, complex relations, whole ecosystems, they cannot be cut into "credits" without conceptually destroying them, then really. And as with carbon, the record is disastrous: "biodiversity offsetting" has existed for 40 years, with a "very poor record" and documented violations of human rights and the rights of Indigenous peoples.
 
-The logic is the same everywhere: one **commodifies nature** to finance... its destruction.
+The logic is the same everywhere: nature is commodified to finance its destruction.
 
-## What they tell us / The reality
+## Three beliefs to set down
 
-### Myth 1: "It's better than nothing"
+### "It is better than nothing"
 
-**What they tell us**: these mechanisms are imperfect, but better than inaction.
+These mechanisms would be imperfect, but better than inaction. Yet it is worse than nothing. A carbon credit overstated by a factor of 5 to 10 reduces nothing: it legitimises the continuation of emissions, by giving a clear conscience. The false solution is not a step forward: it is a lock that delays the real transition.
 
-**The reality**: it is worse than nothing. A carbon credit overstated by a factor of 5 to 10 "reduces" nothing - it **legitimizes** the continuation of emissions, with a clear conscience. The false solution is not a step forward: it is a **lock** that delays the real transition.
+### "The market can save nature"
 
-### Myth 2: "The market can save nature"
+By pricing nature, we would protect it. Yet pricing nature means turning it into a commodity, and a commodity is sold, cut up, speculated on. A common good is not protected by privatising it: it is handed to the market. This is the lesson of our note on [the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
 
-**What they tell us**: by pricing nature, we protect it.
+### "Mega-basins save water"
 
-**The reality**: pricing nature means turning it into a commodity - and a commodity is **sold**, **cut up**, **speculated on**. One does not protect a common good by privatizing it: one hands it to the market. This is the lesson of our note on [the enclosure of the commons](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme).
-
-### Myth 3: "Mega-basins save water"
-
-**What they tell us**: storing rainwater avoids waste.
-
-**The reality**: a mega-basin does not "create" water and does not save any. It **withdraws** water from the aquifer and **reserves** it for a minority of agro-industrialists, at the expense of other users. Stored water is not "saved": it is **grabbed**.
+Storing rainwater would avoid waste. Yet a mega-basin creates no water and saves none. It withdraws water from the aquifer and reserves it for a minority of agribusinesses, at the expense of other users. The stored water is not "saved": it is grabbed.
 
 > **Go deeper: how a carbon credit "offsets" without changing anything**
 >
-> A carbon credit is meant to fund a reduction elsewhere to justify an emission here. Three flaws undermine it: **additionality** (would the reduction have happened without the credit?), **leakage** (the emission moves, it does not disappear) and **permanence** (a "protected" forest burns or is cut later). Work published in *Nature* (2025) concludes that credit programs largely **fail** to reduce emissions. Worse: the mechanism **externalizes** the North's effort to the South, where monitoring is weak - the climate version of the **colonialism** already exposed in [our note on green colonialism](/blog/colonialisme-vert-mythe-eden-africain).
+> A carbon credit is meant to fund a reduction elsewhere to justify an emission here. Three flaws undermine it: additionality (would the reduction have happened without the credit?), leakage (the emission moves, it does not disappear), and permanence (a "protected" forest burns or is cut later). Work published in *Nature* (2025) concludes that credit programmes largely fail to reduce emissions. Worse: the mechanism outsources the effort from the North to the South, where monitoring is weak: the climate version of the colonialism already denounced in [our note on green colonialism](/blog/colonialisme-vert-mythe-eden-africain).
 >
-> - *Carbon credits are failing*, Nature, 2025; IPCC synthesis report; Carbon Market Watch.
+> - *Carbon credits are failing*, Nature, 2025; IPCC, synthesis report; Carbon Market Watch.
 
 > **Go deeper: green finance, or capital repainting itself**
 >
-> Green bonds, ESG criteria, "sustainable" funds: **green finance** promises to redirect capital. But ESG is above all a **communication exercise**: rules are vague, self-assessment dominates, and fossil-fuel financing **kept rising** after the Paris Agreement. The materialist conclusion is simple: as long as profit is the criterion, a label does not change capital's **destination**. It is not finance that must be greened, it is **decision-making** that must be democratized.
+> Green bonds, ESG criteria, "sustainable" funds: green finance promises to redirect capital. But ESG is above all a communication exercise: the rules are vague, self-assessment dominates, and fossil-fuel financing continued to rise after the Paris Agreement. The materialist conclusion is simple: as long as profit remains the criterion, a label does not change the destination of capital. It is not finance that must be greened, it is decision-making that must be democratised.
 >
 > - Paris Agreement (2015); reports on fossil financing (Rainforest Action Network, *Banking on Climate Chaos*); critiques of ESG.
 
-> **Simulator**: measure the effect of these choices (taxes, services, housing) with the [federal simulator](/simulateur-federal).
+## What real solutions require
 
-## What real solutions demand
+Real solutions have one point in common: they attack the cause, not the symptom.
 
-Real solutions have one thing in common: they **attack the cause**, not the symptom.
+Against the water grab, first: water as a commons, democratically managed by communities, and agroecological farming that does not need to irrigate to excess.
 
-- **Against water grabbing**: water as a **common good**, managed democratically by communities, and an **agroecological** agriculture that does not need to over-irrigate.
-- **Against carbon credits**: **real and immediate** emission reductions (a fossil-fuel phase-out), not offsets. The IPCC is clear: cut fast and hard, don't "offset".
-- **Against biodiversity credits**: **direct protection** of ecosystems (protected areas, rights of nature, Indigenous territorial sovereignty), not their financialization.
+Against carbon credits, next: real and immediate emission reductions (phasing out fossil fuels), not offsets. The IPCC is clear: cut fast and hard, do not "offset".
 
-## The communist strategy: take nature out of the market
+And against biodiversity credits, finally: direct protection of ecosystems (protected areas, rights of nature, territorial sovereignty of Indigenous peoples), not their financialisation.
 
-**1. Decommodify nature.** Water, air, land, biodiversity are not assets. They are **commons**, managed by the communities that depend on them - not by financial funds.
+## Taking nature out of the market
 
-**2. Refuse "solutions" that monetize the crisis.** No carbon credits, no biodiversity credits, no mega-basins. The ecological crisis is not "offset": it is **resolved**, by attacking the causes.
+Decommodify nature, first: water, air, land, biodiversity are not assets. They are commons, managed by the communities that depend on them, not by financial funds.
 
-**3. Attack the causes.** Agro-industry, fossil fuels, extractivism. Not their "greenwashing".
+Refuse the "solutions" that monetise the crisis, next: no carbon credits, no biodiversity credits, no mega-basins. The ecological crisis is not "offset": it is resolved, by attacking the causes.
 
-**4. Plan democratically.** The ecological transition is not entrusted to the market: it is **planned** - by workers, communities, and citizens, not by polluters.
+Attack the causes, again: agribusiness, fossil fuels, extractivism. Not their "greening".
 
-**5. Recognize the rights of nature.** Like Ecuador (2008) and the Whanganui River (2017): nature has rights, and these rights prevail over financial interests.
+Plan democratically, next: the ecological transition is not entrusted to the market: it is planned, by workers, communities and citizens, not by polluters.
 
-The lesson is simple: **when the "solution" preserves the problem, it is not a solution - it is an excuse.** And capitalism excels at turning its own damage into commodities to resell. Recognizing this is the first step to freeing ourselves from it.
+And recognise the rights of nature, finally: as Ecuador (2008) and the Whanganui River (2017) have: nature has rights, and those rights take precedence over financial interests.
+
+The lesson is simple: when the "solution" preserves the problem, it is not a solution, it is an excuse. And capitalism excels at turning its own damage into commodities to resell. Recognising it is the first step to freeing ourselves from it.
 
 ## Explore in the simulator
 
-Our simulator models the nationalization of natural resources, ecological planning, and the fossil-fuel phase-out. Activate these levers and see what a transition becomes that attacks causes, not symptoms.
+Our [federal simulator](/simulateur-federal) models the nationalisation of natural resources, ecological planning and the fossil phase-out. Switch these levers on and watch what a transition that attacks causes, not symptoms, becomes.
 
-👉 **[Open the simulator](/simulator)**
-
-> You don't offset the destruction of a world. You prevent it.
-
----
+> We do not offset the destruction of a world. We prevent it. Behind the big green head of the Wizard of Oz, there is a curtain, and behind the curtain, a man pulling strings.
 
 > **Further reading**
 >
 > - [NFW glossary: commons](/glossaire#commons), [food sovereignty](/glossaire#food-sovereignty) and [democratic planning](/glossaire#democratic-planning).
 > - [Nebula Forge: ecosocialism](/blog/climat-ecosocialisme-transition), [green colonialism](/blog/colonialisme-vert-mythe-eden-africain) and [water as a commons](/blog/eco-regions-bassins-versants-divisions-territoriales).
 
-**Sources**: *Carbon credits are failing to help with climate change - here's why* (Nature, 2025) · *Are Carbon Offsets Fixable?* (Annual Review of Environment and Resources, 5-10x overstatement) · *Sainte-Soline: the mega-basin keeps poisoning local life* (Le Monde, 2026) · *Mega-basins: water "grabbing" or transition "accelerator"?* (L'Info Durable) · France Inter, *Five questions on mega-basins* (2022) · *Biodiversity credits: an outdated and misguided solution* (Debates Indígenas, 2026) · *Selling Nature: The EU's Role in Creating Markets for Biodiversity* (Rosa-Luxemburg-Stiftung, 2026) · *Commodifying nature's complexity* (IDOS, 2026) · Polanyi, *The Great Transformation* (1944, "fictitious commodities") · *Climate rent: a Marxist critique of the EU ETS* (2024) · Newell & Paterson, *Climate Capitalism* (2010).
+---
+
+**Sources**: *Carbon credits are failing to help with climate change - here's why* (Nature, 2025) · *Are Carbon Offsets Fixable?* (Annual Review of Environment and Resources, overstatement 5-10×) · *Sainte-Soline: la mégabassine continue d'empoisonner la vie locale* (Le Monde, 2026) · *Méga-bassines: "accaparement" de l'eau ou "accélérateur" de transition?* (L'Info Durable) · France Inter, *Cinq questions sur les méga-bassines* (2022) · *Biodiversity credits: an outdated and misguided solution* (Debates Indígenas, 2026) · *Selling Nature: The EU's Role in Creating Markets for Biodiversity* (Rosa-Luxemburg-Stiftung, 2026) · *Commodifying nature's complexity* (IDOS, 2026) · Polanyi, *The Great Transformation* (1944, "fictitious commodities") · *Climate rent: a Marxist critique of the EU ETS* (2024) · Newell & Paterson, *Climate Capitalism* (2010).
