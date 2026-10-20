@@ -25,6 +25,8 @@ L'expression vient d'un discours de John F. Kennedy en 1963. Dans les années 19
 
 Mais cette dynamique n'était pas due au marché. Elle tenait à trois conditions : des taux marginaux d'imposition de 70 à 90 % sur les hauts revenus, des syndicats couvrant 30 à 35 % de la main-d'œuvre, et une croissance de 4 à 5 % par an au sortir de la guerre. Dès que ces conditions ont été démantelées, baisses d'impôts Reagan et Thatcher, affaiblissement syndical, croissance ralentie, la marée a continué de monter, mais seulement pour les yachts.
 
+Et cette question a été posée très tôt, hors d'Europe. En 1867, Dadabhai Naoroji, futur « grand vieil homme de l'Inde », publie *England's Debt to India* : il y documente un « drainage » systématique des richesses de l'Inde vers la Grande-Bretagne, plus du quart des revenus du pays, salaires des fonctionnaires, pensions, intérêts de la dette, rapatriement des profits. Ce n'était pas de la croissance mal partagée : c'était un transfert net, mesuré, d'une colonie vers la métropole, et il expliquait selon lui la pauvreté croissante du pays. Un siècle avant les débats sur les inégalités contemporaines, la comptabilité du jeu à somme nulle était déjà tenue.
+
 > **Approfondir : ce que disent les données sur les baisses d'impôts**
 >
 > L'étude décisive de Hope et Limberg (LSE, 2022) analyse 50 ans de baisses d'impôts pour les riches dans 18 pays de l'OCDE. Conclusion : ces baisses augmentent les inégalités, à court et à moyen terme, et n'ont aucun effet significatif sur la croissance ni sur l'emploi. Le seul effet mesurable : les riches deviennent plus riches. Le découplage entre productivité et salaires médians (OCDE, 2023) confirme le mécanisme : la productivité monte, les salaires stagnent, et le gain est capté par le capital. La marée ne soulève pas tous les bateaux, elle remplit les yachts et noie les canots.
@@ -141,6 +143,7 @@ Notre [simulateur fédéral](/simulateur-federal) modélise directement ces tran
 - Statistique Canada, *Distributions of Household Economic Accounts*, 2024-2025 (écart de revenu record).
 - Hope & Limberg, *Tax cuts for the wealthy only benefit the rich*, LSE, 2022.
 - OCDE, *Decoupling of Wages from Productivity*, 2023.
+- Dadabhai Naoroji, *England's Debt to India* (1867) et *Poverty and Un-British Rule in India* (1901) : théorie du *drain of wealth* (plus du quart des revenus de l'Inde vers la Grande-Bretagne).
 - Ostry, Berg & Tsangarides, *Redistribution, Inequality, and Growth*, FMI, 2014.
 - Thomas Piketty, *Le Capital au XXIe siècle*, Seuil, 2013.
 - Vivre en Ville x Léger, *Étude sur le marché locatif résidentiel*, 2024.

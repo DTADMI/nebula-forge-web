@@ -59,6 +59,8 @@ Four mechanisms do the work.
 
 Emotional algorithms, first: they amplify activating content, anger, fear, outrage, and bury nuance. False symmetry, next: every subject is presented as "two equal sides", even when one is factually false, which benefits the lie. Individualisation, again: every systemic problem is reframed as an individual defect, "work harder", "inform yourself better". And acceleration, finally: the constant flow prevents reflection. No time to nuance, the next outrage is arriving.
 
+And this is not an invention of algorithms. The colonial 19th century manufactured the most effective of binary thoughts: "tradition versus modernity", "East versus West", "barbarism versus civilisation". It was against this that the intellectual renaissance movements of the Arab world, the Nahda, rose in Egypt and the Levant: reformers translated, printed and discussed European sciences without renouncing their language or their history, refusing the false choice between freezing and disowning themselves. Their lesson fits in one sentence: one can take what liberates without surrendering what constitutes. Nuance does not need to be invented; it has already been practised, and fought, elsewhere.
+
 ## How the left should respond
 
 Teach dialectics from school, first: Finland integrates media literacy; going further means making contradiction a subject.
@@ -84,4 +86,4 @@ Our [federal simulator](/simulateur-federal) models the responses: public platfo
 
 ---
 
-**Sources**: *Nature Communications Psychology* (2025, polarisation and cognitive distortions) · Stanford, *Science* (2025, algorithmic re-ranking) · Pew Research (2024, 64%) · McIntosh, *White Privilege: Unpacking the Invisible Knapsack* (1989) · *Critical Race Theory: Confronting, Challenging, and Rethinking White Privilege*, Annual Reviews (2022) · Herman & Chomsky, *Manufacturing Consent* (1988, propaganda model) · Zach Sommers, *Missing White Woman Syndrome*, Journal of Criminal Law and Criminology (2016) · IADR, *The Role of Contradiction in Dialectical Thinking* and *The Myth of Thesis-Antithesis-Synthesis*.
+**Sources**: *Nature Communications Psychology* (2025, polarisation and cognitive distortions) · Stanford, *Science* (2025, algorithmic re-ranking) · Pew Research (2024, 64%) · McIntosh, *White Privilege: Unpacking the Invisible Knapsack* (1989) · *Critical Race Theory: Confronting, Challenging, and Rethinking White Privilege*, Annual Reviews (2022) · Herman & Chomsky, *Manufacturing Consent* (1988, propaganda model) · Zach Sommers, *Missing White Woman Syndrome*, Journal of Criminal Law and Criminology (2016) · IADR, *The Role of Contradiction in Dialectical Thinking* and *The Myth of Thesis-Antithesis-Synthesis* · Nahda (Arab renaissance, 19th century, Egypt and the Levant): literature on the Arab renaissance and printing; Edward Said, *Orientalism*, 1978 (the manufacture of the East/West binary).

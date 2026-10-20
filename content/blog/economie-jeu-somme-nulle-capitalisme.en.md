@@ -25,6 +25,8 @@ The phrase comes from a John F. Kennedy speech in 1963. In the 1950s-1960s, it d
 
 But that dynamic was *not* due to the market. It rested on three conditions: marginal tax rates of *70 to 90%* on high incomes, unions covering *30 to 35%* of the workforce, and growth of *4 to 5% a year* after the war. As soon as these conditions were dismantled (Reagan and Thatcher tax cuts, weakened unions, slower growth), the tide kept rising, but *only for the yachts*.
 
+And this question was posed very early, outside Europe. In 1867, Dadabhai Naoroji, the future "Grand Old Man of India", published *England's Debt to India*: he documented a systematic "drain" of India's wealth to Britain, more than a quarter of the country's revenue, officials' salaries, pensions, debt interest, repatriated profits. This was not unequal growth: it was a net, measured transfer from a colony to the metropole, and he argued it explained the country's growing poverty. A century before the debates on contemporary inequality, the zero-sum ledger was already being kept.
+
 > **Go deeper: what the data say about tax cuts for the rich**
 >
 > The decisive study by Hope and Limberg (LSE, 2022) analyses 50 years of tax cuts for the rich in 18 OECD countries. Conclusion: these cuts *increase inequality*, in the short and medium term, and have *no significant effect* on growth or employment. The only measurable effect: the rich get richer. The decoupling between productivity and median wages (OECD, 2023) confirms the mechanism: productivity rises, wages stagnate, and the gain is captured by capital. The tide does not lift all boats: it fills the yachts and drowns the canoes.
@@ -134,6 +136,7 @@ Our simulator directly models these transfers: a wealth tax against r > g, a lif
 - Statistics Canada, *Distributions of Household Economic Accounts*, 2024-2025 (record income gap).
 - Hope & Limberg, *Tax cuts for the wealthy only benefit the rich*, LSE, 2022.
 - OECD, *Decoupling of Wages from Productivity*, 2023.
+- Dadabhai Naoroji, *England's Debt to India* (1867) and *Poverty and Un-British Rule in India* (1901): the *drain of wealth* theory (more than a quarter of India's revenue to Britain).
 - Ostry, Berg & Tsangarides, *Redistribution, Inequality, and Growth*, IMF, 2014.
 - Thomas Piketty, *Capital in the Twenty-First Century*, 2013.
 - Vivre en Ville x Léger, *Étude sur le marché locatif résidentiel*, 2024.
