@@ -30,6 +30,8 @@ La flottante : les travailleurs licenciés puis réembauchés, au gré des cycle
 
 À quoi sert cette armée ? À une chose décisive : maintenir les salaires bas et discipliner les travailleurs. Tant qu'il y a une file d'attente de gens prêts à accepter moins, celles et ceux qui travaillent n'ont aucun pouvoir de négociation. La menace du remplacement, par le chômeur, le précaire, le migrant, la machine, est le fouet qui tient les salariés en respect.
 
+Et cette armée a eu, dans les colonies, une forme plus brutale encore. En Afrique du Sud, le Natives Land Act de 1913 a réservé aux Africains environ 7 % du territoire, le reste étant attribué aux colons blancs : privés de terre, les habitants des « réserves » n'avaient plus d'autre choix que de vendre leur travail dans les mines et les fermes, sous le régime des laissez-passer. On n'a pas seulement créé une armée de réserve : on l'a enfermée dans un territoire, pour que la faim fasse le travail du recruteur. Le capital n'a pas attendu la mondialisation pour inventer la main-d'œuvre jetable et captive.
+
 ## Les formes contemporaines
 
 L'armée de réserve n'a pas disparu, elle a changé de visage.
@@ -121,4 +123,4 @@ Le module CSGU (salaire à vie) et la garantie d'emploi, dans notre [simulateur 
 
 ---
 
-**Sources** : Marx, *Le Capital*, livre I, ch. 25 (« l'armée industrielle de réserve ») · Pew, *The Great Resignation* (2022, 4,4 M de démissions/mois, les raisons) · BLS, *Monthly Labor Review* (la Grande Démission) · The Atlantic, *Why Health-Care Workers Are Quitting* (1/5 a quitté) · Goldman Sachs, *AI and the Global Workforce* (300 M d'emplois exposés) · Standing, *Le Précariat* (2011) · WEF, *Future of Jobs*.
+**Sources** : Marx, *Le Capital*, livre I, ch. 25 (« l'armée industrielle de réserve ») · Pew, *The Great Resignation* (2022, 4,4 M de démissions/mois, les raisons) · BLS, *Monthly Labor Review* (la Grande Démission) · The Atlantic, *Why Health-Care Workers Are Quitting* (1/5 a quitté) · Goldman Sachs, *AI and the Global Workforce* (300 M d'emplois exposés) · Standing, *Le Précariat* (2011) · WEF, *Future of Jobs* · Armée de réserve coloniale : Natives Land Act (Afrique du Sud, 1913 ; réserves, laissez-passer, travail migrant).

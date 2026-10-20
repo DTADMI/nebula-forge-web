@@ -10,6 +10,8 @@ The floating: workers laid off then rehired, with the cycles. The latent: peasan
 
 What is this army for? For one decisive thing: keeping wages low and disciplining workers. As long as there is a queue of people ready to accept less, those who work have no bargaining power. The threat of replacement, by the unemployed, the precarious, the migrant, the machine, is the whip that keeps wage-earners in line.
 
+And this army took an even more brutal form in the colonies. In South Africa, the Natives Land Act of 1913 reserved about 7% of the territory for Africans, the rest being assigned to white settlers: stripped of land, the inhabitants of the "reserves" had no choice but to sell their labour in the mines and on the farms, under the pass system. They did not merely create a reserve army: they locked it inside a territory, so that hunger would do the recruiter's work. Capital did not wait for globalisation to invent disposable, captive labour.
+
 ## Contemporary forms
 
 The reserve army has not disappeared, it has changed face.
@@ -101,4 +103,4 @@ The CSGU module (lifetime salary) and the job guarantee, in our [federal simulat
 
 ---
 
-**Sources**: Marx, *Capital*, volume I, ch. 25 ("the industrial reserve army") · Pew, *The Great Resignation* (2022, 4.4M quits/month, the reasons) · BLS, *Monthly Labor Review* (the Great Resignation) · The Atlantic, *Why Health-Care Workers Are Quitting* (1/5 quit) · Goldman Sachs, *AI and the Global Workforce* (300M jobs exposed) · Standing, *The Precariat* (2011) · WEF, *Future of Jobs*.
+**Sources**: Marx, *Capital*, volume I, ch. 25 ("the industrial reserve army") · Pew, *The Great Resignation* (2022, 4.4M quits/month, the reasons) · BLS, *Monthly Labor Review* (the Great Resignation) · The Atlantic, *Why Health-Care Workers Are Quitting* (1/5 quit) · Goldman Sachs, *AI and the Global Workforce* (300M jobs exposed) · Standing, *The Precariat* (2011) · WEF, *Future of Jobs* · Colonial reserve army: Natives Land Act (South Africa, 1913; reserves, passes, migrant labour).
