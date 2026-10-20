@@ -12,6 +12,8 @@ The reality: the working class has not disappeared, it has transformed and been 
 
 The class did not evaporate into the middle class: it fragmented, to be better disarmed.
 
+And this precariat is not a novelty of the North. In Africa, Asia and Latin America, the majority of workers have never had status, contract or protection: it is the direct legacy of colonisation, which organised forced labour and extraction for the world market. The "protected wage earner" of rich countries has always been the exception, not the rule; what we now call precarisation is its extension to the North, not an invention.
+
 > **Go deeper: class is a relation, not a thing**
 >
 > E. P. Thompson (*The Making of the English Working Class*, 1963) shifted the definition: class is not a statistical category, it is a historical relation built in experience and struggle. The class in itself, an objective position, becomes a class for itself, consciousness and organisation, through a process, never given in advance. Political consequence: class is not a state to be observed, it is a relation to be built, hence the importance of naming and organising, rather than waiting.
@@ -72,4 +74,4 @@ The CSGU module, lifetime wage, and the decent wage, in our [federal simulator](
 
 ---
 
-**Sources**: Marx & Engels, *The Communist Manifesto* (1848) · Standing, *The Precariat* (2011) · Bourdieu, *Distinction* (1979) and *The Inheritors* (1964) · Piketty, *Capital in the Twenty-First Century* (2013) · Wright, *Class Counts* (1997) · Thompson, *The Making of the English Working Class* (1963).
+**Sources**: Marx & Engels, *The Communist Manifesto* (1848) · Standing, *The Precariat* (2011) · Bourdieu, *Distinction* (1979) and *The Inheritors* (1964) · Piketty, *Capital in the Twenty-First Century* (2013) · Wright, *Class Counts* (1997) · Thompson, *The Making of the English Working Class* (1963) · Colonialism and forced labour: International Labour Organization, *Stopping Forced Labour*, global report, 2001; Frederick Cooper, *Decolonization and African Society: The Labor Question in French and British Africa*, Cambridge University Press, 1996.

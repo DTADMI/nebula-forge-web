@@ -29,6 +29,8 @@ La réalité : la classe ouvrière n'a pas disparu, elle s'est transformée et p
 
 La classe ne s'est pas évaporée dans la classe moyenne : elle s'est fragmentée, pour mieux être désarmée.
 
+Et ce précariat n'est pas une nouveauté du Nord. En Afrique, en Asie et en Amérique latine, la majorité des travailleurs n'a jamais eu de statut, de contrat ni de protection : c'est l'héritage direct de la colonisation, qui a organisé le travail forcé et l'extraction pour le marché mondial. Le salariat protégé des pays riches a toujours été l'exception, pas la règle ; ce que l'on appelle aujourd'hui la précarisation, c'est son extension au Nord, pas une invention.
+
 > **Approfondir : la classe est un rapport, pas une chose**
 >
 > E. P. Thompson (*La Formation de la classe ouvrière anglaise*, 1963) a déplacé la définition : la classe n'est pas une catégorie statistique, c'est un rapport historique qui se construit dans l'expérience et la lutte. La classe en soi, position objective, devient classe pour soi, conscience et organisation, par un processus, jamais donné d'avance. Conséquence politique : la classe n'est pas un état à constater, c'est une relation à construire, d'où l'importance de nommer et d'organiser, plutôt que d'attendre.
@@ -89,4 +91,4 @@ Le module CSGU, salaire à vie, et le salaire décent, dans notre [simulateur f�
 
 ---
 
-**Sources** : Marx & Engels, *Manifeste du parti communiste* (1848) · Standing, *Le Précariat* (2011) · Bourdieu, *La Distinction* (1979) et *Les Héritiers* (1964) · Piketty, *Le Capital au XXIe siècle* (2013) · Wright, *Class Counts* (1997) · Thompson, *La Formation de la classe ouvrière anglaise* (1963).
+**Sources** : Marx & Engels, *Manifeste du parti communiste* (1848) · Standing, *Le Précariat* (2011) · Bourdieu, *La Distinction* (1979) et *Les Héritiers* (1964) · Piketty, *Le Capital au XXIe siècle* (2013) · Wright, *Class Counts* (1997) · Thompson, *La Formation de la classe ouvrière anglaise* (1963) · Colonialisme et travail forcé : Organisation internationale du travail, *Stopping Forced Labour*, rapport global, 2001 ; Frederick Cooper, *Decolonization and African Society: The Labor Question in French and British Africa*, Cambridge University Press, 1996.

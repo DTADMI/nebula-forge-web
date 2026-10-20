@@ -45,6 +45,8 @@ In the 1930s-50s, in the United States, a holding named National City Lines, fun
 
 And that was only one front. The car industry invented "jaywalking" in the 1920s, to shift the blame for accidents onto pedestrians, who until then had priority on the street, as the historian Peter Norton documents. It funded the road lobby, which had whole neighbourhoods razed for highways. It hammered the myth "the car equals freedom". The automobile did not "win" the city: it conquered it.
 
+And this is not only a story of the North. In India, the first railway line opened in 1853, between Bombay and Thane: it was built less to move people than to carry cotton and grain to the ports, in the service of colonial capital and extraction. The network of the Indies, like that of colonial Africa, followed the map of mines and plantations, not that of villages. The question "who is infrastructure for" therefore has a long past: yesterday the coloniser's rail, today the oil highway.
+
 > **Go deeper: what is documented, and what is myth**
 >
 > The story of the streetcar dismantling is often told too simply. It is documented that National City Lines, co-funded by GM, Standard Oil and Firestone, bought up networks and converted them to buses, and that these firms were convicted in 1949 of conspiracy (fines of a few thousand dollars, symbolic). But the disappearance of US streetcars also had other causes: underinvestment, regulated fares, suburbanisation, the rise of the individual car. The solid point is therefore not "a single firm destroyed everything", it is: organised private interests accelerated a shift that was not inevitable, and the narrative of "car freedom" served to legitimise it. The nuance strengthens the thesis instead of weakening it: we do not suffer a technical inevitability, we suffer choices.
@@ -104,3 +106,4 @@ The "transport" module of our [federal simulator](/simulateur-federal) models fr
 - Transportstyrelsen, *Nollvisionen*; International Transport Forum, *Sweden: Road Safety Country Profile*, 2025 (213 deaths in 2024, -21% since 2014).
 - VIGS / Free Public Transport Observatory, studies on Dunkirk, 2019 (+85% ridership, modal shift).
 - Sweden, *Vision Zero* (1997); Copenhagen, Amsterdam, Paris (bikes and trams); Bogotá, *TransMilenio* and *ciclovía*.
+- Colonial railways: opening of the first line in India (Bombay-Thane, 1853); Daniel Headrick, *The Tentacles of Progress: Technology Transfer in the Age of Imperialism*, Oxford University Press, 1988 (infrastructure in the service of extraction).

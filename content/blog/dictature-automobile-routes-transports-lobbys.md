@@ -66,6 +66,8 @@ Dans les années 1930-50, aux États-Unis, un holding nommé National City Lines
 
 Et ce n'était qu'un front. L'industrie automobile a inventé le jaywalking dans les années 1920, pour rejeter la faute des accidents sur les piétons, qui, jusque-là, avaient la priorité sur la rue, comme le documente l'historien Peter Norton. Elle a financé le lobby routier, qui a fait raser des quartiers entiers pour des autoroutes. Elle a martelé le mythe « la voiture égale la liberté ». L'automobile n'a pas gagné la ville : elle l'a conquise.
 
+Et ce n'est pas qu'une histoire du Nord. En Inde, la première ligne de chemin de fer ouvre en 1853, entre Bombay et Thane : elle est construite moins pour déplacer les gens que pour porter le coton et le grain vers les ports, au service du capital colonial et de l'extraction. Le réseau des Indes, comme celui de l'Afrique coloniale, épouse la carte des mines et des plantations, pas celle des villages. La question « à qui sert l'infrastructure » a donc un long passé : hier le rail du colon, aujourd'hui l'autoroute du pétrole.
+
 > **Approfondir : ce qui est documenté, et ce qui est mythe**
 >
 > L'histoire du démantèlement des tramways est souvent racontée de façon trop simple. Il est documenté que National City Lines, cofinancée par GM, Standard Oil et Firestone, a racheté des réseaux et les a convertis en bus, et que ces firmes ont été condamnées en 1949 pour conspiration, amendes de quelques milliers de dollars, symboliques. Mais la disparition des tramways états-uniens a aussi d'autres causes : sous-investissement, tarifs réglementés, suburbanisation, essor de l'auto individuelle. Le point solide n'est donc pas « une seule firme a tout détruit », c'est : des intérêts privés organisés ont accéléré un basculement qui n'était pas fatal, et le récit de la liberté automobile a servi à le légitimer. La nuance renforce la thèse au lieu de l'affaiblir : on ne subit pas une fatalité technique, on subit des choix.
@@ -125,3 +127,4 @@ Le module « transports » de notre [simulateur fédéral](/simulateur-federal) 
 - Transportstyrelsen, *Nollvisionen* ; International Transport Forum, *Sweden: Road Safety Country Profile*, 2025 (213 morts en 2024, -21 % depuis 2014).
 - VIGS / Observatoire des transports gratuits, études sur Dunkerque, 2019 (+85 % de fréquentation, report modal).
 - Suède, *Vision Zéro* (1997) ; Copenhague, Amsterdam, Paris (vélos et trams) ; Bogotá, *TransMilenio* et *ciclovía*.
+- Chemins de fer coloniaux : ouverture de la première ligne en Inde (Bombay-Thane, 1853) ; Daniel Headrick, *The Tentacles of Progress: Technology Transfer in the Age of Imperialism*, Oxford University Press, 1988 (infrastructures au service de l'extraction).
