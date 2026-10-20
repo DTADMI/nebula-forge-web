@@ -11,65 +11,61 @@ status: published
 slug: economie-jeu-somme-nulle-capitalisme
 ---
 
-Imaginez un gâteau. En 1980, il tenait sur une table. En 2025, il remplit la pièce entière. On vous répète que ce gâteau a grossi « pour tout le monde ». Mais quand on compte les parts, quelque chose ne colle pas : votre morceau est plus petit qu'avant, alors que le gâteau a doublé. La croissance a bien eu lieu. C'est sa **répartition** qui vous a dépouillé.
+Imaginez un gâteau. En 1980, il tenait sur une table. En 2025, il remplit la pièce entière. On vous répète que ce gâteau a grossi pour tout le monde. Mais quand on compte les parts, quelque chose ne colle pas : votre morceau est plus petit qu'avant, alors que le gâteau a doublé. La croissance a bien eu lieu. C'est sa répartition qui vous a dépouillé.
 
-Voilà la thèse de cette note, et elle est simple : **l'économie capitaliste n'est pas un jeu à somme positive où tout le monde gagne. C'est un jeu mixte - elle crée de la valeur, puis la transfère systématiquement du bas vers le haut.** Et le système est conçu pour cacher les perdants.
+Voilà la thèse de cette note, et elle est simple : l'économie capitaliste n'est pas un jeu à somme positive où tout le monde gagne. C'est un jeu mixte, elle crée de la valeur, puis la transfère systématiquement du bas vers le haut. Et le système est conçu pour cacher les perdants.
 
-En 2025, le 1 % le plus riche du Canada détenait **24 % de toute la richesse du pays**. Le top 10 % en détenait **53 %**. Le top 20 % : **69 %**. (DPB, 2025) Pendant ce temps, l'écart de revenu a atteint un **record historique** de 47,1 points de pourcentage, le plus élevé jamais mesuré (Statistique Canada, 2024). Et l'année 2025 a continué de creuser l'écart : les gains boursiers ont profité aux plus riches, pendant que les salaires du bas stagnaient.
+En 2025, le 1 % le plus riche du Canada détenait 24 % de toute la richesse du pays. Le top 10 % en détenait 53 %. Le top 20 % : 69 % (DPB, 2025). Pendant ce temps, l'écart de revenu a atteint un record historique de 47,1 points de pourcentage, le plus élevé jamais mesuré (Statistique Canada, 2024). Et l'année 2025 a continué de creuser l'écart : les gains boursiers ont profité aux plus riches, pendant que les salaires du bas stagnaient.
 
-Alors, quand on vous répète depuis quarante ans que « la richesse se crée, elle ne se transfère pas », il faut demander : **à qui profite ce mensonge ?**
+Alors, quand on vous répète depuis quarante ans que la richesse se crée, qu'elle ne se transfère pas, il faut demander : à qui profite ce mensonge ?
 
 ## Mythe 1 : « La marée montante soulève tous les bateaux »
 
 L'expression vient d'un discours de John F. Kennedy en 1963. Dans les années 1950-1960, elle décrivait une réalité partielle : dans les pays industrialisés, tous les groupes de revenu progressaient, et ceux du bas plus vite que ceux du haut.
 
-Mais cette dynamique n'était **pas** due au marché. Elle tenait à trois conditions : des taux marginaux d'imposition de **70 à 90 %** sur les hauts revenus, des syndicats couvrant **30 à 35 %** de la main-d'œuvre, et une croissance de **4 à 5 % par an** au sortir de la guerre. Dès que ces conditions ont été démantelées - baisses d'impôts Reagan et Thatcher, affaiblissement syndical, croissance ralentie - la marée a continué de monter, mais **seulement pour les yachts.**
+Mais cette dynamique n'était pas due au marché. Elle tenait à trois conditions : des taux marginaux d'imposition de 70 à 90 % sur les hauts revenus, des syndicats couvrant 30 à 35 % de la main-d'œuvre, et une croissance de 4 à 5 % par an au sortir de la guerre. Dès que ces conditions ont été démantelées, baisses d'impôts Reagan et Thatcher, affaiblissement syndical, croissance ralentie, la marée a continué de monter, mais seulement pour les yachts.
 
 > **Approfondir : ce que disent les données sur les baisses d'impôts**
 >
-> L'étude décisive de Hope et Limberg (LSE, 2022) analyse 50 ans de baisses d'impôts pour les riches dans 18 pays de l'OCDE. Conclusion : ces baisses **augmentent les inégalités**, à court et à moyen terme, et n'ont **aucun effet significatif** sur la croissance ni sur l'emploi. Le seul effet mesurable : les riches deviennent plus riches. Le découplage entre productivité et salaires médians (OCDE, 2023) confirme le mécanisme : la productivité monte, les salaires stagnent, et le gain est capté par le capital. La marée ne soulève pas tous les bateaux - elle remplit les yachts et noie les canots.
+> L'étude décisive de Hope et Limberg (LSE, 2022) analyse 50 ans de baisses d'impôts pour les riches dans 18 pays de l'OCDE. Conclusion : ces baisses augmentent les inégalités, à court et à moyen terme, et n'ont aucun effet significatif sur la croissance ni sur l'emploi. Le seul effet mesurable : les riches deviennent plus riches. Le découplage entre productivité et salaires médians (OCDE, 2023) confirme le mécanisme : la productivité monte, les salaires stagnent, et le gain est capté par le capital. La marée ne soulève pas tous les bateaux, elle remplit les yachts et noie les canots.
 >
 > - Hope & Limberg, *Tax cuts for the wealthy only benefit the rich*, LSE, 2022.
 > - OCDE, *Decoupling of Wages from Productivity*, 2023.
 
 ## Mythe 2 : « L'inégalité est nécessaire pour stimuler l'innovation »
 
-Le FMI - pas exactement un repaire de marxistes - a publié une étude (Ostry, Berg et Tsangarides, 2014) qui conclut :
+Le FMI, pas exactement un repaire de marxistes, a publié une étude (Ostry, Berg et Tsangarides, 2014) qui conclut que une inégalité nette plus faible est corrélée à une croissance plus rapide et plus durable ; que la redistribution n'a pas d'effet négatif significatif sur la croissance, sauf à des niveaux extrêmes qu'aucun pays n'atteint ; et que réduire l'inégalité d'un point de Gini allonge les périodes de croissance de 50 %.
 
-- une inégalité **nette plus faible** est corrélée à une croissance **plus rapide et plus durable** ;
-- la redistribution n'a **pas d'effet négatif significatif** sur la croissance, sauf à des niveaux extrêmes qu'aucun pays n'atteint ;
-- réduire l'inégalité d'un point de Gini allonge les périodes de croissance de **50 %**.
-
-Une méta-analyse de 22 pays à haut revenu (Wiley, 2023) ajoute une précision décisive : le découplage salaires-productivité est causé par **la baisse de la part du travail** dans le revenu national - pas par la technologie, pas par la mondialisation, mais par le **rapport de force** capital-travail.
+Une méta-analyse de 22 pays à haut revenu (Wiley, 2023) ajoute une précision décisive : le découplage salaires-productivité est causé par la baisse de la part du travail dans le revenu national, pas par la technologie, pas par la mondialisation, mais par le rapport de force capital-travail.
 
 > **Approfondir : d'où vient le mythe de la marée montante**
 >
-> L'image de Kennedy a été reprise comme une évidence économique. Elle décrit pourtant une fenêtre historique très particulière - l'après-guerre - où l'impôt, le syndicalisme et la croissance exceptionnelle corrigeaient les transferts. Confondre cette parenthèse avec une loi du marché, c'est prendre l'exception pour la règle. La marée montante n'a jamais été un mécanisme naturel : c'était une **construction politique**, défaite à partir des années 1980.
+> L'image de Kennedy a été reprise comme une évidence économique. Elle décrit pourtant une fenêtre historique très particulière, l'après-guerre, où l'impôt, le syndicalisme et la croissance exceptionnelle corrigeaient les transferts. Confondre cette parenthèse avec une loi du marché, c'est prendre l'exception pour la règle. La marée montante n'a jamais été un mécanisme naturel : c'était une construction politique, défaite à partir des années 1980.
 >
 > - Ostry, Berg & Tsangarides, *Redistribution, Inequality, and Growth*, FMI, 2014.
 > - Wiley, méta-analyse sur 22 pays à haut revenu, 2023.
 
 ## Mythe 3 : « La croissance profite à tous, c'est mathématique »
 
-Depuis les années 1990, la productivité du travail a augmenté dans presque tous les pays de l'OCDE - mais la rémunération médiane est restée plate. Où est passé le gain ? (OCDE, 2023) Environ **60 %** aux profits du capital, **25 %** au top 1 % des salariés, **10 %** au top 10 %, et **5 %** aux 90 % restants.
+Depuis les années 1990, la productivité du travail a augmenté dans presque tous les pays de l'OCDE, mais la rémunération médiane est restée plate. Où est passé le gain (OCDE, 2023) ? Environ 60 % aux profits du capital, 25 % au top 1 % des salariés, 10 % au top 10 %, et 5 % aux 90 % restants.
 
-La croissance est un gâteau qui grossit. Mais quand il passe de 100 à 200, le haut prend 95 % des nouvelles parts : votre part du gâteau **total** diminue. C'est cela, la « somme positive » qu'on vous vante.
+La croissance est un gâteau qui grossit. Mais quand il passe de 100 à 200, le haut prend 95 % des nouvelles parts : votre part du gâteau total diminue. C'est cela, la somme positive qu'on vous vante.
 
 ## Mythe 4 : « L'immobilier montréalais, c'est l'offre et la demande »
 
-L'étude Vivre en Ville et Léger (2024) mesure la réalité : **48,2 %** des ménages de Ville-Marie consacrent plus de 30 % de leur revenu au logement, et **30,3 %** plus de 50 %. Le loyer moyen y est de **1 367 $**, contre 984 $ pour l'île. La recherche sur la financiarisation (Journal of Planning, 2024) montre que les grands propriétaires institutionnels - REITs, fonds de pension, capital-investissement - ont systématiquement augmenté les loyers **au-dessus de l'inflation** à Montréal.
+L'étude Vivre en Ville et Léger (2024) mesure la réalité : 48,2 % des ménages de Ville-Marie consacrent plus de 30 % de leur revenu au logement, et 30,3 % plus de 50 %. Le loyer moyen y est de 1 367 $, contre 984 $ pour l'île. La recherche sur la financiarisation (Journal of Planning, 2024) montre que les grands propriétaires institutionnels, REITs, fonds de pension, capital-investissement, ont systématiquement augmenté les loyers au-dessus de l'inflation à Montréal.
 
-Ce n'est pas l'offre et la demande. C'est le **transfert organisé** de la richesse des locataires vers les propriétaires et les actionnaires de REITs. Le marché immobilier n'est pas un marché : c'est une **pompe à extraction**.
+Ce n'est pas l'offre et la demande. C'est le transfert organisé de la richesse des locataires vers les propriétaires et les actionnaires de REITs. Le marché immobilier n'est pas un marché : c'est une pompe à extraction.
 
 > **Approfondir : r > g, l'arithmétique de Piketty**
 >
-> La contribution centrale de Piketty (2014) tient en une inégalité : quand le rendement du capital (r) dépasse la croissance de l'économie (g), la richesse héritée croît plus vite que la richesse produite par le travail - et la concentration devient **mathématiquement inévitable**. Un exemple : vous gagnez 100 de salaire, votre voisin touche 100 de dividendes sur un héritage de 2 000 placé à 5 %. Trente ans plus tard, vous êtes à 3 000 (si votre salaire suit l'inflation) ; lui, sans travailler, est à 8 600, et ses enfants à 23 000. Ce n'est pas du mérite, c'est de l'arithmétique. La thèse est discutée (le r observé est net de risque et d'impôt, les patrimoines ne se transmettent pas intacts), mais la direction du mécanisme est robuste.
+> La contribution centrale de Piketty (2014) tient en une inégalité : quand le rendement du capital (r) dépasse la croissance de l'économie (g), la richesse héritée croît plus vite que la richesse produite par le travail, et la concentration devient mathématiquement inévitable. Un exemple : vous gagnez 100 de salaire, votre voisin touche 100 de dividendes sur un héritage de 2 000 placé à 5 %. Trente ans plus tard, vous êtes à 3 000, si votre salaire suit l'inflation ; lui, sans travailler, est à 8 600, et ses enfants à 23 000. Ce n'est pas du mérite, c'est de l'arithmétique. La thèse est discutée, le r observé est net de risque et d'impôt, les patrimoines ne se transmettent pas intacts, mais la direction du mécanisme est robuste.
 >
 > - Thomas Piketty, *Le Capital au XXIe siècle*, Seuil, 2013.
 
 ## Mythe 5 : « Penser à somme nulle, c'est une mentalité de perdant »
 
-La théorie des jeux distingue trois situations : la **somme nulle** (le poker : ce que gagne l'un, l'autre le perd), la **somme positive** (le commerce volontaire sans asymétrie de pouvoir), et la **somme négative** (la guerre). L'économie réelle est un **mixte** - mais le capitalisme excelle dans les transferts purs.
+La théorie des jeux distingue trois situations : la somme nulle, le poker, ce que gagne l'un, l'autre le perd ; la somme positive, le commerce volontaire sans asymétrie de pouvoir ; et la somme négative, la guerre. L'économie réelle est un mixte, mais le capitalisme excelle dans les transferts purs.
 
 | Transfert | Qui perd | Qui gagne | Mécanisme |
 | --- | --- | --- | --- |
@@ -79,25 +75,29 @@ La théorie des jeux distingue trois situations : la **somme nulle** (le poker :
 | Privatisation de services | Usagers | Actionnaires | Transfert d'actifs publics sous-évalués |
 | Spéculation immobilière | Locataires, primo-accédants | Propriétaires multiples | Prix qui montent plus vite que les revenus |
 
-Chacun de ces transferts est un jeu à somme nulle. Tous sont légaux, encouragés, et structurellement intégrés au capitalisme. Le capitalisme **crée** de la valeur (somme positive) **et** la transfère du bas vers le haut (somme nulle). Le problème n'est pas la création : c'est le transfert.
+Chacun de ces transferts est un jeu à somme nulle. Tous sont légaux, encouragés, et structurellement intégrés au capitalisme. Le capitalisme crée de la valeur, somme positive, et la transfère du bas vers le haut, somme nulle. Le problème n'est pas la création : c'est le transfert.
 
 ## Mythe 6 : « Le capital crée la richesse, il mérite son rendement »
 
-Le capital ne crée pas seul : il **capte**. Et la capture s'auto-entretient par l'arithmétique de r > g. La démonstration la plus parlante n'est pas un graphique : c'est une lignée. Trois générations suffisent pour que l'écart de naissance devienne un abîme. Aucun effort, aucun talent, aucune innovation n'explique cet écart. **La rente, elle, l'explique entièrement.**
+Le capital ne crée pas seul : il capte. Et la capture s'auto-entretient par l'arithmétique de r > g. La démonstration la plus parlante n'est pas un graphique : c'est une lignée. Trois générations suffisent pour que l'écart de naissance devienne un abîme. Aucun effort, aucun talent, aucune innovation n'explique cet écart. La rente, elle, l'explique entièrement.
 
 ## Comment le capitalisme cache le jeu à somme nulle
 
 Cinq mécanismes font le travail.
 
-1. **Le cadrage par la « création de valeur ».** Chaque fois qu'un milliardaire s'enrichit, les médias titrent qu'il a créé X milliards. Il en a **capté** X milliards.
-2. **La dilution temporelle.** Un transfert étalé sur trente ans - salaires qui stagnent pendant que les profits explosent - est invisible à l'échelle d'une vie.
-3. **La monétisation des communs.** Privatiser un service public produit un gain actionnaire immédiat et une perte diluée sur des millions de personnes.
-4. **L'individualisation de la responsabilité.** Si vous êtes pauvre, ce serait votre faute - ce qui cache que, quand r > g, le capital vous bat à plate couture.
-5. **La confusion du PIB et du bien-être.** Le PIB augmente quand une forêt est rasée, quand un hôpital privé remplace un public, ou quand une marée noire génère des contrats de nettoyage.
+Le cadrage par la création de valeur, d'abord : chaque fois qu'un milliardaire s'enrichit, les médias titrent qu'il a créé X milliards. Il en a capté X milliards.
+
+La dilution temporelle, ensuite : un transfert étalé sur trente ans, salaires qui stagnent pendant que les profits explosent, est invisible à l'échelle d'une vie.
+
+La monétisation des communs, encore : privatiser un service public produit un gain actionnaire immédiat et une perte diluée sur des millions de personnes.
+
+L'individualisation de la responsabilité, ensuite : si vous êtes pauvre, ce serait votre faute, ce qui cache que, quand r > g, le capital vous bat à plate couture.
+
+Et la confusion du PIB et du bien-être, enfin : le PIB augmente quand une forêt est rasée, quand un hôpital privé remplace un public, ou quand une marée noire génère des contrats de nettoyage.
 
 > **Approfondir : comment on mesure vraiment l'inégalité**
 >
-> Le coefficient de Gini résume l'inégalité en un chiffre (0 = égalité parfaite, 1 = inégalité totale), mais il est aveugle à la **queue** de la distribution : il ne dit pas si le 0,1 % s'envole. D'où l'importance des mesures de **part** - part du top 1 %, part du travail dans le revenu national - et des bases de données à haute valeur nette comme celle du DPB, qui intègre les très grandes fortunes. Statistique Canada produit les comptes distributifs, le DPB la base des familles fortunées. Aucune mesure n'est neutre : choisir l'indicateur, c'est déjà choisir ce qu'on rend visible.
+> Le coefficient de Gini résume l'inégalité en un chiffre, 0 égalité parfaite, 1 inégalité totale, mais il est aveugle à la queue de la distribution : il ne dit pas si le 0,1 % s'envole. D'où l'importance des mesures de part, part du top 1 %, part du travail dans le revenu national, et des bases de données à haute valeur nette comme celle du DPB, qui intègre les très grandes fortunes. Statistique Canada produit les comptes distributifs, le DPB la base des familles fortunées. Aucune mesure n'est neutre : choisir l'indicateur, c'est déjà choisir ce qu'on rend visible.
 >
 > - Bureau du directeur parlementaire du budget, *High-net-worth Family Database*, 2025.
 > - Statistique Canada, *Distributions of Household Economic Accounts*, 2024-2025.
@@ -106,14 +106,21 @@ Cinq mécanismes font le travail.
 
 Un programme matérialiste répond, transfert par transfert.
 
-1. **Impôt sur la fortune progressif** : 0,5 % sous 1 M$, 1 % de 1 à 5 M$, 2 % au-delà. Financerait le logement social et le transport.
-2. **Taxe sur les loyers excessifs** : si le loyer dépasse 30 % du revenu médian du quartier, le surplus est taxé à 80 %.
-3. **Interdire les REITs résidentiels** : le logement n'est pas un actif financier ; interdire la détention institutionnelle de logements locatifs.
-4. **Écart salarial maximal** : de 1 à 12 dans toute entreprise opérant à Montréal.
-5. **Banque publique municipale** : financer le logement social et coopératif sans passer par les marchés financiers.
-6. **Dividende citoyen** : reverser égalitairement 10 % des recettes fiscales municipales à chaque résident.
+Impôt sur la fortune progressif, d'abord : 0,5 % sous 1 M$, 1 % de 1 à 5 M$, 2 % au-delà. Financerait le logement social et le transport.
 
-La conclusion n'est pas « mieux réguler le transfert ». C'est **changer le système qui le rend obligatoire**. Reprenons le gâteau. Il a grossi, et votre part a rétréci - non par accident, mais par arithmétique : posséder rapporte plus que travailler. Tant que r > g, aucune réforme cosmétique ne changera cette arithmétique. La bonne nouvelle, c'est qu'une arithmétique se renverse : en taxant la rente, en rendant le travail indépendant de l'exploitation, et en sortant les communs du marché.
+Taxe sur les loyers excessifs, ensuite : si le loyer dépasse 30 % du revenu médian du quartier, le surplus est taxé à 80 %.
+
+Interdire les REITs résidentiels, encore : le logement n'est pas un actif financier, interdire la détention institutionnelle de logements locatifs.
+
+Écart salarial maximal, ensuite : de 1 à 12 dans toute entreprise opérant à Montréal.
+
+Banque publique municipale, encore : financer le logement social et coopératif sans passer par les marchés financiers.
+
+Et dividende citoyen, enfin : reverser égalitairement 10 % des recettes fiscales municipales à chaque résident.
+
+La conclusion n'est pas mieux réguler le transfert. C'est changer le système qui le rend obligatoire. Reprenons le gâteau. Il a grossi, et votre part a rétréci, non par accident, mais par arithmétique : posséder rapporte plus que travailler. Tant que r > g, aucune réforme cosmétique ne changera cette arithmétique. La bonne nouvelle, c'est qu'une arithmétique se renverse : en taxant la rente, en rendant le travail indépendant de l'exploitation, et en sortant les communs du marché.
+
+> Le fait que 24 % de la richesse canadienne appartienne à 1 % de la population n'est pas un accident. C'est le résultat mathématique d'un système où posséder rapporte plus que travailler.
 
 > **Simulateur** : mesurez l'effet de ces choix (impôts, services, logement) avec le [simulateur fédéral](/simulateur-federal).
 
@@ -124,11 +131,7 @@ La conclusion n'est pas « mieux réguler le transfert ». C'est **changer le sy
 
 ## Explorez dans le simulateur
 
-Notre simulateur modélise directement ces transferts : impôt sur la fortune contre r > g, salaire à vie (CSGU) qui rend le travail indépendant de l'exploitation, nationalisation qui retire les services publics du marché extractif, et bientôt un module de théorie des jeux pour visualiser chaque transaction.
-
-👉 **[Accéder au simulateur](/simulator)**
-
-> Le fait que 24 % de la richesse canadienne appartienne à 1 % de la population n'est pas un accident. C'est le résultat mathématique d'un système où posséder rapporte plus que travailler.
+Notre [simulateur fédéral](/simulateur-federal) modélise directement ces transferts : impôt sur la fortune contre r > g, salaire à vie (CSGU) qui rend le travail indépendant de l'exploitation, nationalisation qui retire les services publics du marché extractif, et bientôt un module de théorie des jeux pour visualiser chaque transaction.
 
 ---
 
