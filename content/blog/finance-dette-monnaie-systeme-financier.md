@@ -85,6 +85,8 @@ Le jubilé, d'abord : annuler les dettes, étudiantes, médicales, du Sud global
 
 La monnaie comme commun, ensuite : la monnaie n'est pas neutre, elle est créée par les banques privées, pour leur profit. La rendre publique, création monétaire par un organe démocratique, au service des besoins, change tout.
 
+Cette question n'est pas abstraite, et elle a un précédent cuisant. Le franc CFA, créé le 26 décembre 1945 pour les colonies françaises d'Afrique, lie encore aujourd'hui quatorze pays à une monnaie dont la parité et une partie des réserves sont garanties, et largement contrôlées, par la France puis par l'euro. L'indépendance politique n'a pas mis fin à l'arrangement monétaire : les États ont changé de drapeau, pas de dépendance. C'est la preuve par l'exemple que la monnaie n'est pas un détail technique : qui la contrôle contrôle une part de la souveraineté.
+
 Contrôler les capitaux, encore : taxer les transactions financières, fermer les paradis fiscaux, contrôler les mouvements de capitaux. Le capital ne doit pas fuir, il doit financer le commun.
 
 Démanteler la finance spéculative, ensuite : interdire les produits dérivés toxiques, la titrisation, la spéculation sur le logement, la nourriture, la santé.
@@ -116,3 +118,4 @@ Notre [simulateur fédéral](/simulateur-federal) modélise l'impôt sur la fort
 - Michael Hudson, *... and forgive them their debts*, 2018 ; David Graeber, *Debt: The First 5,000 Years*, 2011.
 - NBER, *Buybacks, Dividends, and Internal Corporate Investment* ; Williams & Kliman, LSE.
 - Thomas Piketty, *Le Capital au XXIe siècle*, 2013 ; Hyman Minsky, *Stabilizing an Unstable Economy*, 1986 ; Costas Lapavitsas, *Profiting Without Producing*, 2013 ; James Tobin, taxe sur les transactions, 1972.
+- Franc CFA (créé le 26 décembre 1945 pour les colonies françaises d'Afrique ; quatorze États, parité et réserves liées au Trésor français puis à l'euro) : Fanny Pigeaud et Ndongo Samba Sylla, *L'arme invisible de la Françafrique*, La Découverte, 2018.

@@ -67,6 +67,8 @@ The jubilee, first: cancel debts (student, medical, Global South, housing). Debt
 
 Money as a commons, next: money is not neutral: it is created by private banks, for their profit. Making it public (monetary creation by a democratic body, in the service of needs) changes everything.
 
+This question is not abstract, and it has a bitter precedent. The CFA franc, created on 26 December 1945 for the French colonies of Africa, still ties fourteen countries to a currency whose parity and part of whose reserves are guaranteed, and largely controlled, by France and then the euro. Political independence did not end the monetary arrangement: the states changed flag, not dependence. It is proof by example that money is not a technical detail: whoever controls it controls a share of sovereignty.
+
 Control capital, again: tax financial transactions, close tax havens, control capital movements. Capital must not flee: it must fund the commons.
 
 Dismantle speculative finance, next: ban toxic derivatives, securitisation, speculation on housing, food, health.
@@ -98,3 +100,4 @@ Our [federal simulator](/simulateur-federal) models the wealth tax, the transact
 - Michael Hudson, *... and forgive them their debts*, 2018; David Graeber, *Debt: The First 5,000 Years*, 2011.
 - NBER, *Buybacks, Dividends, and Internal Corporate Investment*; Williams & Kliman, LSE.
 - Thomas Piketty, *Capital in the Twenty-First Century*, 2013; Hyman Minsky, *Stabilizing an Unstable Economy*, 1986; Costas Lapavitsas, *Profiting Without Producing*, 2013; James Tobin, transaction tax, 1972.
+- CFA franc (created on 26 December 1945 for the French colonies of Africa; fourteen states, parity and reserves tied to the French Treasury then the euro): Fanny Pigeaud and Ndongo Samba Sylla, *L'arme invisible de la Françafrique*, La Découverte, 2018.
