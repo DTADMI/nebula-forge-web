@@ -50,6 +50,8 @@ La France insoumise. Mélenchon and LFI built their successes on door-to-door ca
 
 Bernie Sanders, AOC, Brazil's PT. The same lesson everywhere: the left's victories come from mobilising abstainers, the millions of people official politics ignores, through sustained ground work, not advertising.
 
+And this method has a precedent, well before polling. In 1892, José Martí founded the Cuban Revolutionary Party in New York: its bases, adopted after a meeting of exiles in Key West, appealed explicitly to all classes and races, and the party built a network of clubs among the exiles of Florida and New York, as much to raise funds as to persuade, neighbourhood by neighbourhood, those whom Spanish colonisation ignored. Three years later, that organisation launched Cuba's war of independence. The lesson has not aged: you do not win by talking to those already convinced, but by going to find the others, patiently, where they live.
+
 ## Going to the people, concretely
 
 Deep canvassing, not ads, first: long, empathetic, non-judgmental conversations, door to door, on the phone, in markets. It is the only form of contact whose effect science demonstrates.
@@ -97,4 +99,4 @@ Our [electoral simulator](/simulateur-electoral) models the impact of mobilising
 
 ---
 
-**Sources**: *How DSA Built Zohran Mamdani's Electoral Machine* (The Nation) · AP, *How Zohran Mamdani's 'joyous' ground game toppled Cuomo* (1 million doors, 104,000 volunteers) · Broockman & Kalla, *Durably reducing transphobia / exclusionary attitudes* (2016, 2019) · Kalla & Broockman, *The Minimal Persuasive Effects of Campaign Contact* (APSR, 2018, 49 experiments) · People's Action, *Deep Canvass Political Persuasion Experiment* (2020) · PLOS One, *400 million voting records* (participation disparities) · Pew, *Voter turnout 2020-2024* · Knight Foundation, *The Untold Story of American Non-Voters* · LFI, *popular caravans and door-to-door canvassing*.
+**Sources**: *How DSA Built Zohran Mamdani's Electoral Machine* (The Nation) · AP, *How Zohran Mamdani's 'joyous' ground game toppled Cuomo* (1 million doors, 104,000 volunteers) · Broockman & Kalla, *Durably reducing transphobia / exclusionary attitudes* (2016, 2019) · Kalla & Broockman, *The Minimal Persuasive Effects of Campaign Contact* (APSR, 2018, 49 experiments) · People's Action, *Deep Canvass Political Persuasion Experiment* (2020) · PLOS One, *400 million voting records* (participation disparities) · Pew, *Voter turnout 2020-2024* · Knight Foundation, *The Untold Story of American Non-Voters* · LFI, *popular caravans and door-to-door canvassing* · Cuban Revolutionary Party (José Martí, 1892): exile clubs, bases addressed to all classes and races.

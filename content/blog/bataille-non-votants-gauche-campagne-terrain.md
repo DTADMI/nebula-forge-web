@@ -70,6 +70,8 @@ La France insoumise. Mélenchon et LFI ont bâti leurs succès sur le porte-à-p
 
 Bernie Sanders, AOC, le PT brésilien. Même leçon partout : les victoires de la gauche viennent de la mobilisation des abstentionnistes, les millions de personnes que la politique officielle ignore, par un travail de terrain soutenu, pas par la publicité.
 
+Et cette méthode a un précédent, bien avant les sondages. En 1892, José Martí fonde à New York le Parti révolutionnaire cubain : ses bases, adoptées après une réunion d'exilés à Key West, s'adressaient explicitement à toutes les classes et à toutes les races, et le parti a bâti un réseau de clubs parmi les exilés de Floride et de New York, autant pour lever des fonds que pour convaincre, quartier par quartier, ceux que la colonisation espagnole ignorait. Trois ans plus tard, cette organisation a lancé la guerre d'indépendance de Cuba. La leçon n'a pas vieilli : on ne gagne pas en parlant à ceux qui sont déjà d'accord, mais en allant chercher les autres, patiemment, là où ils vivent.
+
 ## Aller vers les gens, concrètement
 
 Le deep canvassing, pas la pub, d'abord : des conversations longues, empathiques, sans jugement, au porte-à-porte, au téléphone, sur les marchés. C'est la seule forme de contact dont la science démontre l'effet.
@@ -117,4 +119,4 @@ Notre [simulateur électoral](/simulateur-electoral) modélise l'impact de la mo
 
 ---
 
-**Sources** : *How DSA Built Zohran Mamdani's Electoral Machine* (The Nation) · AP, *How Zohran Mamdani's 'joyous' ground game toppled Cuomo* (1 million de portes, 104 000 bénévoles) · Broockman & Kalla, *Durably reducing transphobia / exclusionary attitudes* (2016, 2019) · Kalla & Broockman, *The Minimal Persuasive Effects of Campaign Contact* (APSR, 2018, 49 expériences) · People's Action, *Deep Canvass Political Persuasion Experiment* (2020) · PLOS One, *400 million voting records* (disparités de participation) · Pew, *Voter turnout 2020-2024* · Knight Foundation, *The Untold Story of American Non-Voters* · LFI, *caravanes populaires et porte-à-porte*.
+**Sources** : *How DSA Built Zohran Mamdani's Electoral Machine* (The Nation) · AP, *How Zohran Mamdani's 'joyous' ground game toppled Cuomo* (1 million de portes, 104 000 bénévoles) · Broockman & Kalla, *Durably reducing transphobia / exclusionary attitudes* (2016, 2019) · Kalla & Broockman, *The Minimal Persuasive Effects of Campaign Contact* (APSR, 2018, 49 expériences) · People's Action, *Deep Canvass Political Persuasion Experiment* (2020) · PLOS One, *400 million voting records* (disparités de participation) · Pew, *Voter turnout 2020-2024* · Knight Foundation, *The Untold Story of American Non-Voters* · LFI, *caravanes populaires et porte-à-porte* · Parti révolutionnaire cubain (José Martí, 1892) : clubs d'exilés, bases adressées à toutes les classes et à toutes les races.
