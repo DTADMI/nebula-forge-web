@@ -41,7 +41,7 @@ Voilà ce que fabrique le format. En présentant un fait banal comme un miracle,
 
 La psychologie a un nom pour le réflexe inverse. Philip Zimbardo et Zeno Franco parlent de la « banalité de l'héroïsme ». Ils démontent le mythe de l'« élu héroïque » : cette habitude d'attribuer les actes courageux à des qualités rares, presque surhumaines, comme si ces gens n'étaient pas des nôtres. L'héroïsme, écrivent-ils, appartient à des gens ordinaires placés dans la bonne situation avec le bon état d'esprit. C'est l'exact miroir de la « banalité du mal » d'Hannah Arendt : les pires choses aussi sont commises par des gens ordinaires.
 
-Regardez autour de vous, sans caméra. Quelqu'un a déblayé la neige du trottoir du voisin. Un automobiliste vous a laissé vous insérer. Une personne vous a tenu la porte, les mains pleines. Personne ne filme cela, et c'est heureux, parce que c'est exactement ce qui fait tenir une rue. Le bien n'a pas besoin d'un projecteur. Il a besoin de devenir une habitude partagée, un peu comme une langue : on ne remarque pas les phrases qu'on prononce correctement, on remarque les fautes. Un monde où la gentillesse est banale est un monde où l'on ne la commente plus.
+Le bien ordinaire est partout, si l'on prend la peine de regarder sans caméra. Quelqu'un a déblayé la neige du trottoir du voisin. Un automobiliste vous a laissé vous insérer. Une personne vous a tenu la porte, les mains pleines. Personne ne filme cela, et c'est heureux, parce que c'est exactement ce qui fait tenir une rue. Le bien n'a pas besoin d'un projecteur. Il a besoin de devenir une habitude partagée, un peu comme une langue : on ne remarque pas les phrases qu'on prononce correctement, on remarque les fautes. Un monde où la gentillesse est banale est un monde où l'on ne la commente plus.
 
 ## La barque qui prend l'eau
 
@@ -79,7 +79,7 @@ C'est pourquoi la formule « ça ne résoudra pas le capitalisme » n'est pas un
 
 ## Le bien commun n'est pas un spectacle
 
-Revenons au banquet. L'image est belle : une salle de mariage, des bougies, des inconnus à table. Mais la justice, elle, n'a pas cette image. La justice, c'est que personne n'ait besoin d'un banquet annulé pour manger. Ce n'est pas une vidéo, ce n'est pas une émotion. C'est une décision : un loyer, un salaire, un service public, un filet social qui n'oblige personne à compter sur la charité d'un inconnu.
+Il reste le banquet. L'image est belle : une salle de mariage, des bougies, des inconnus à table. Mais la justice, elle, n'a pas cette image. La justice, c'est que personne n'ait besoin d'un banquet annulé pour manger. Ce n'est pas une vidéo, ce n'est pas une émotion. C'est une décision : un loyer, un salaire, un service public, un filet social qui n'oblige personne à compter sur la charité d'un inconnu.
 
 À Montréal, Moisson Montréal, Centraide et les organismes de quartier font ce travail chaque jour, avec une dignité réelle. Mais les chiffres de mars 2024 disent ce que quarante-quatre ans d'urgence disent déjà : une société qui répond par la générosité à un problème de revenu ne répond pas au problème. Elle le gère.
 
