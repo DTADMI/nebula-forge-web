@@ -47,3 +47,8 @@ sac de 1591, exode de 2012-2013).
 - Ne pas toucher `docs/technical/encoding-reference.md` (session tierce).
 - Le motif d'audit anti-impérialiste est lexical : « coloniale » ne matche pas,
   « colonisation » oui. Vérifier que le marqueur visé apparaît littéralement.
+- Les bornes de l'audit de posture sont Unicode depuis le 2026-10-19
+  (`(?<![\p{L}\p{N}])…(?![\p{L}\p{N}])`, drapeau `u`). Avant, `\b` (ASCII)
+  rendait morts les mots-clés à lettre accentuée en début ou en fin de mot
+  (« propriété », « salarié », « souveraineté », « Éthiopie »). Ne pas
+  réintroduire `\b` dans ces motifs.
