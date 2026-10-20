@@ -42,7 +42,7 @@ And like any oppression, it is invisible to the dominant: adults do not see it, 
 
 ## Where it comes from: a history
 
-Childhood as a distinct, protected age is a recent invention (Neil Postman showed it). For centuries, the child was property, labour, a bargaining chip. Ellen Key dreamed, in 1900, of a century of the child, a century in which the child would finally be recognised. The Convention on the Rights of the Child, in 1989, is the most ratified treaty in the world, and yet the rights it proclaims remain largely decorative: the child has the right to be protected, but not the right to decide.
+Childhood as a distinct, protected age is a recent invention (Neil Postman showed it). For centuries, the child was property, labour, a bargaining chip. The crudest example is industrial and colonial: in India under British colonisation, in the 19th century, jute and cotton mills hired children from the age of seven for up to nine hours a day, and the first law to regulate that work, the Indian Factories Act of 1881, simply set a floor of seven years and a ceiling of nine hours. This was not child protection: it was a setting of child labour, decided by the colonial state, Anglo-Scottish industrialists and the price of cheap labour. Ellen Key dreamed, in 1900, of a century of the child, a century in which the child would finally be recognised. The Convention on the Rights of the Child, in 1989, is the most ratified treaty in the world, and yet the rights it proclaims remain largely decorative: the child has the right to be protected, but not the right to decide.
 
 Protection without participation is paternalism: the child is protected as an object, not as a person. That is adultism, dressed as benevolence.
 
@@ -100,4 +100,4 @@ The "education" module and voting from birth, in our [federal simulator](/simula
 
 ---
 
-**Sources**: Young-Bruehl, *Childism: Confronting Prejudice Against Children* (2011) · Flasher, *Adultism* (1978) · Ellen Key, *The Century of the Child* (1900) · UN Convention on the Rights of the Child (1989, most ratified treaty) · Postman, *The Disappearance of Childhood* (1982) · UNICEF, *Should children vote?* · Demeny, *Pronatalist Policies* (1986, proxy voting) · Firestone, *The Dialectic of Sex* (1970, the liberation of children).
+**Sources**: Young-Bruehl, *Childism: Confronting Prejudice Against Children* (2011) · Flasher, *Adultism* (1978) · Ellen Key, *The Century of the Child* (1900) · UN Convention on the Rights of the Child (1989, most ratified treaty) · Postman, *The Disappearance of Childhood* (1982) · UNICEF, *Should children vote?* · Demeny, *Pronatalist Policies* (1986, proxy voting) · Firestone, *The Dialectic of Sex* (1970, the liberation of children) · Child labour in Indian mills: Indian Factories Act (1881, minimum age seven, nine hours a day); literature on work in the jute mills of Bengal.
