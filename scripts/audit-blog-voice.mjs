@@ -53,7 +53,10 @@ function analyse(text) {
     .split("\n\n")
     .map((p) => p.trim())
     .filter((p) => p && !p.startsWith("#") && !p.startsWith(">") && !p.startsWith("-") && !p.startsWith("*") && !/^\d+\./.test(p));
-  const words = paragraphs.join(" ").split(/\s+/).filter(Boolean).length || 1;
+  // Le denominateur couvre TOUT le corps (comme le numerateur) : sinon les
+  // puces, titres et citations portent du gras sans apporter de mots, et une
+  // note structurelle (lexique, comparatif) est signalee a tort.
+  const words = body.split(/\s+/).filter(Boolean).length || 1;
   const bold = (body.match(/\*\*[^*]+\*\*/g) ?? []).length;
   const boldDensity = (bold / words) * 100;
   const formulaic = paragraphs.filter((p) => FORMULAIC.some((re) => re.test(p))).length;
