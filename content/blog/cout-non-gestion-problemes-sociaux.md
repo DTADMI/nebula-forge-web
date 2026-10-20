@@ -85,6 +85,8 @@ Quatre raisons, toutes politiques.
 
 **Le mot « dépense » fait le travail.** Une ligne budgétaire qui augmente est une « dépense ». Une facture payée par les urgences, la prison et les refuges n'apparaît nulle part comme une ligne : elle est dispersée, donc invisible.
 
+Et cette facture a un précédent qui devrait hanter nos budgets. En Inde, sous la colonisation britannique, la priorité donnée à l'extraction du revenu plutôt qu'au secours a transformé des disettes en famines de masse. Celle du Bengale, en 1769-1770, puis celle de 1943, ont chacune tué des millions de personnes alors que le grain ne manquait pas. L'économiste Amartya Sen a montré, pour 1943, que la famine n'était pas un manque de nourriture mais une faillite des droits d'accès : les plus pauvres n'avaient plus les moyens d'acheter, et l'administration coloniale a continué d'exporter le riz et de rationner les villes au détriment des campagnes. Le coût de la non-gestion n'a pas toujours une ligne budgétaire. Sous le régime de l'exploitation coloniale, il a pris la forme de millions de morts.
+
 ## 7. Ce qu'une politique juste devrait faire
 
 **Rendre la facture visible.** Publier, chaque année, le coût du ne-pas-faire par poste : itinérance, santé mentale, violence conjugale, pauvreté. Ce qui est mesuré cesse d'être un non-choix.
@@ -127,3 +129,4 @@ Ces arbitrages se décident au budget, donc en politique. Ce que chaque parti pr
 - Canada Without Poverty, « The Cost of Poverty » (Colombie-Britannique : 3 à 4 milliards pour agir, 8,1 à 9,2 milliards pour ne rien faire) : cwp-csp.ca.
 - Statistique Canada, taux de pauvreté officiel de 9,9 % en 2022 (environ 3,8 millions de personnes) : statcan.gc.ca.
 - Campagne 2000, rapport 2025 sur la pauvreté des enfants et des familles : campaign2000.ca.
+- Amartya Sen, *Poverty and Famines: An Essay on Entitlement and Deprivation*, 1981 ; famines du Bengale de 1769-1770 (compagnie des Indes orientales, environ 10 millions de morts) et de 1943 (environ 3 millions, faillite des droits d'accès).

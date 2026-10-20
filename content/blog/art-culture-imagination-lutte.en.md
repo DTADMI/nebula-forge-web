@@ -22,6 +22,8 @@ But art is also, and always has been, a weapon of resistance. Songs that awaken,
 
 That is why revolutions have always also been cultural revolutions: you do not change the world without changing the way it is seen, felt, imagined. Art is not the cherry on the cake of struggle, it is the engine of political imagination.
 
+In Mexico, that idea has a face. After the revolution of 1910, the state commissioned Diego Rivera, José Clemente Orozco and David Alfaro Siqueiros, "los tres grandes", to paint public frescoes about land reform, labour and the struggle against imperialism, in the lineage of the engraver José Guadalupe Posada (1852-1913) and his skeletons mocking the powerful. That art was neither a luxury nor an investment: it was paid to tell the world to the workers who had just won the land. Where the market sees only decoration, a revolution saw a weapon.
+
 > **Go deeper: concrete utopia**
 >
 > Speaking of utopia does not mean dreaming in the air. Ernst Bloch distinguishes abstract utopia, the dream that does not say by what means, from concrete utopia, the one rooted in potentialities already present. Ruth Levitas draws a method from it: utopia as a tool for exploring the social, the "imaginary reconstitution of society". Concretely, instead of opposing realism to dreams, we ask of each proposal what it implies, what a day in that world would look like, and what paths lead there. That is exactly what our simulator does: quantify the utopia to make it debatable.
@@ -70,4 +72,4 @@ The CSGU module (lifetime salary) of our [federal simulator](/simulateur-federal
 
 ---
 
-**Sources**: Fisher, *Capitalist Realism* (2009) · Benjamin, *The Work of Art in the Age of Mechanical Reproduction* (1935) · Rancière, *The Politics of Aesthetics* (2000) · Debord, *The Society of the Spectacle* (1967) · Gramsci (cultural hegemony) · Jameson, *The Political Unconscious* (1981).
+**Sources**: Fisher, *Capitalist Realism* (2009) · Benjamin, *The Work of Art in the Age of Mechanical Reproduction* (1935) · Rancière, *The Politics of Aesthetics* (2000) · Debord, *The Society of the Spectacle* (1967) · Gramsci (cultural hegemony) · Jameson, *The Political Unconscious* (1981) · Mexican muralism (Rivera, Orozco, Siqueiros; Posada, 1852-1913).

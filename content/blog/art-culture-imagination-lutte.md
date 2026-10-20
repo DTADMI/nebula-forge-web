@@ -40,6 +40,8 @@ Mais l'art est aussi, depuis toujours, une arme de résistance. Les chansons qui
 
 C'est pourquoi les révolutions ont toujours été aussi des révolutions culturelles : on ne change pas le monde sans changer la façon dont on le voit, le sent, l'imagine. L'art n'est pas la cerise sur le gâteau de la lutte, c'est le moteur de l'imagination politique.
 
+Au Mexique, cette idée a un visage. Après la révolution de 1910, l'État a commandé à Diego Rivera, José Clemente Orozco et David Alfaro Siqueiros, « los tres grandes », des fresques publiques racontant la réforme agraire, le travail et la lutte contre l'impérialisme, dans la lignée du graveur José Guadalupe Posada (1852-1913) et de ses squelettes moqueurs des puissants. Cet art-là n'était ni un luxe ni un investissement : il était payé pour dire le monde aux travailleurs qui venaient de conquérir la terre. Là où le marché ne voit qu'un décor, une révolution voyait une arme.
+
 > **Approfondir : l'utopie concrète**
 >
 > Parler d'utopie ne signifie pas rêver en l'air. Ernst Bloch distingue l'utopie abstraite, le rêve qui ne dit pas par quels moyens, de l'utopie concrète, celle qui s'enracine dans les potentialités déjà présentes. Ruth Levitas en tire une méthode : l'utopie comme outil d'exploration du social, la « reconstitution imaginaire de la société ». Concrètement, au lieu d'opposer le réalisme aux rêves, on demande à chaque proposition ce qu'elle implique, à quoi ressemblerait une journée dans ce monde-là, et quels chemins y mènent. C'est exactement ce que fait notre simulateur : chiffrer l'utopie pour la rendre discutable.
@@ -88,4 +90,4 @@ Le module CSGU (salaire à vie) de notre [simulateur fédéral](/simulateur-fede
 
 ---
 
-**Sources** : Fisher, *Capitalist Realism* (2009) · Benjamin, *L'Œuvre d'art à l'ère de sa reproductibilité technique* (1935) · Rancière, *Le Partage du sensible* (2000) · Debord, *La Société du spectacle* (1967) · Gramsci (hégémonie culturelle) · Jameson, *L'Inconscient politique* (1981).
+**Sources** : Fisher, *Capitalist Realism* (2009) · Benjamin, *L'Œuvre d'art à l'ère de sa reproductibilité technique* (1935) · Rancière, *Le Partage du sensible* (2000) · Debord, *La Société du spectacle* (1967) · Gramsci (hégémonie culturelle) · Jameson, *L'Inconscient politique* (1981) · Muralisme mexicain (Rivera, Orozco, Siqueiros ; Posada, 1852-1913).

@@ -84,6 +84,8 @@ Four reasons, all political.
 
 **The word "expense" does the work.** A budget line that rises is an "expense". An invoice paid by emergency rooms, prison and shelters appears nowhere as a line: it is dispersed, therefore invisible.
 
+And this invoice has a precedent that should haunt our budgets. In India, under British colonisation, the priority given to extracting revenue rather than providing relief turned shortages into mass famines. The Bengal famines of 1769-1770, then of 1943, each killed millions of people even though grain was not lacking. The economist Amartya Sen showed, for 1943, that the famine was not a shortage of food but a collapse of entitlements: the poorest could no longer afford to buy, and the colonial administration kept exporting rice and rationing the cities at the expense of the countryside. The cost of inaction does not always have a budget line. Under the regime of colonial exploitation, it took the form of millions of deaths.
+
 ## 7. What a fair policy should do
 
 **Make the invoice visible.** Publish, every year, the cost of doing nothing, line by line: homelessness, mental health, domestic violence, poverty. What is measured stops being a non-choice.
@@ -126,3 +128,4 @@ These trade-offs are decided at budget time, therefore in politics. What each pa
 - Canada Without Poverty, "The Cost of Poverty" (British Columbia: $3-4 billion to act, $8.1-9.2 billion to do nothing): cwp-csp.ca.
 - Statistics Canada, official poverty rate of 9.9% in 2022 (about 3.8 million people): statcan.gc.ca.
 - Campaign 2000, 2025 report card on child and family poverty: campaign2000.ca.
+- Amartya Sen, *Poverty and Famines: An Essay on Entitlement and Deprivation*, 1981; the Bengal famines of 1769-1770 (East India Company, about 10 million dead) and 1943 (about 3 million, a collapse of entitlements).
