@@ -45,6 +45,8 @@ Bruxelles et Londres : le Community Land Trust Bruxelles a livré ses premiers l
 
 Porto Rico, Caño Martín Peña : dans les communautés riveraines de la lagune de San Juan, les habitants ont formé une fiducie foncière communautaire pour se protéger de la spéculation et de l'expulsion. C'est l'un des rares cas où la fiducie sert d'abord à défendre un quartier menacé, et non à produire des logements neufs. Le modèle n'est donc pas une invention du Nord global : il a été repris et adapté là où la terre est un enjeu de survie.
 
+Bolivie, autre voie : après des siècles de spoliation coloniale, depuis les encomiendas du XVIe siècle, la Constitution de 2009 reconnaît les territoires indígena originario campesinos, où la terre appartient à la communauté selon ses propres règles. Cette propriété collective, héritée de la réforme agraire de 1953 et consolidée par la loi INRA de 1996, fait de la terre un bien commun non marchand. Elle rejoint le CLT par le résultat, mais elle est née de la décolonisation, pas du droit anglo-saxon.
+
 Europe : le rapport d'état des lieux du European Community Land Trust Network, fin 2025, s'appuie sur plus de 500 CLT et plus de 31 500 logements.
 
 Canada : le Réseau canadien des fiducies foncières communautaires documente une expansion continue. Selon le recensement de 2023, 53 % des Canadiens vivent dans une région métropolitaine où opère un CLT, et 27 % des régions métropolitaines en comptent au moins un.
@@ -112,3 +114,4 @@ Ces choix sont des choix publics. Ce que chaque parti propose sur le logement, l
 - Adam Greenfield, *Lifehouse: Taking Care of Ourselves in a World on Fire*, Verso, 2024.
 - Société canadienne d'hypothèques et de logement, « Adapting the Community Land Trust Model for Quebec » : cmhc-schl.gc.ca.
 - Coop City (Bronx) et logement à participation limitée : aperçu comparatif du logement coopératif.
+- Bolivie, territoires indígena originario campesinos : Constitution de 2009, art. 394 ; réforme agraire de 1953 ; loi INRA 1715 de 1996 (Tierras Comunitarias de Origen).

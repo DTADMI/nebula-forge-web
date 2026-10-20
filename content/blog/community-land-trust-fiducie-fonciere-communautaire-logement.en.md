@@ -32,6 +32,8 @@ Brussels and London: the Community Land Trust Bruxelles has delivered its first 
 
 Puerto Rico, Caño Martín Peña: in the communities along the San Juan lagoon, residents formed a community land trust to protect themselves from speculation and eviction. It is one of the rare cases where the trust serves first to defend a threatened neighbourhood, not to produce new housing. The model is therefore not an invention of the global North: it has been taken up and adapted where land is a matter of survival.
 
+Bolivia, another path: after centuries of colonial dispossession, from the 16th-century *encomiendas* onward, the 2009 Constitution recognises *territorios indígena originario campesinos*, where land belongs to the community under its own rules. This collective property, inherited from the 1953 agrarian reform and consolidated by the 1996 INRA law, makes land a non-market common. It meets the CLT in its result, but it was born of decolonisation, not of Anglo-Saxon law.
+
 Europe: the European Community Land Trust Network's state-of-the-sector report, late 2025, draws on more than 500 CLTs and more than 31,500 homes.
 
 Canada: the Canadian Network of Community Land Trusts documents continuous expansion. According to the 2023 census, 53% of Canadians live in a metropolitan area where a CLT operates, and 27% of metropolitan areas have at least one.
@@ -93,6 +95,7 @@ These choices are public choices. What each party proposes on housing, land and 
 - European Community Land Trust Network, report *Community Land Trusts in Europe: State of the Sector* (2025): more than 500 CLTs, more than 31,500 homes.
 - Community Land Trust Bruxelles, 2025 annual report (Transvaal neighbourhood): cltb.be.
 - Fideicomiso de la Tierra del Caño Martín Peña (Puerto Rico), community land trust of San Juan: International Center for Community Land Trusts documentation.
+- Bolivia, *territorios indígena originario campesinos*: 2009 Constitution, art. 394; 1953 agrarian reform; INRA Law 1715 of 1996 (*Tierras Comunitarias de Origen*).
 - Canadian Network of Community Land Trusts, 2023 census: communityland.ca.
 - Territoires solidaires (Quebec) and Fiducie foncière communautaire de Verdun: territoiressolidaires.ca, verduncommun.ca.
 - Eric Rosenfield (Literate Machine), *The Technofeudal Roadmap to Socialism*, October 8, 2026 ("Dual Power" chapter): literatemachine.com.

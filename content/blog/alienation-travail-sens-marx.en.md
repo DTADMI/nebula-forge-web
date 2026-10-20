@@ -14,6 +14,8 @@ From species-being, again: the human is the animal that creates freely. Reducing
 
 And from others, finally: capitalist work sets humans in competition. Instead of cooperating to create together, we fight over the crumbs. Alienation is also loneliness.
 
+And this alienation has an extreme, colonial version. In the silver mines of Potosí, under the Spanish Empire, the *mita* bound Aymara and Quechua villages to send a share of their men to die at the bottom of the galleries, for the extraction of metal that shipped to Europe. The worker there was alienated twice over: from the product, which never came back to them, and from their very body, leased then consumed by an empire. Marx wrote in the 19th century about the English factory; the same logic, barer still, had already been grinding the Andes for three centuries.
+
 ## "Bullshit jobs"
 
 In 2018, the anthropologist David Graeber gave alienation a contemporary face: "bullshit jobs", jobs that even those who hold them consider useless. Armies of managers, coordinators, consultants, middle managers whose work produces nothing, neither good nor useful service.
@@ -75,4 +77,4 @@ The CSGU module (lifetime salary), reduced working time and self-management, in 
 
 ---
 
-**Sources**: Marx, *Economic and Philosophic Manuscripts of 1844* (the four alienations) · Graeber, *Bullshit Jobs* (2018, ~40% of jobs considered useless) · Fromm, *The Sane Society* (1955) · Gorz, *The Metamorphoses of Work* (1988) · Lafargue, *The Right to Be Lazy* (1880) · Braverman, *Labor and Monopoly Capital* (1974).
+**Sources**: Marx, *Economic and Philosophic Manuscripts of 1844* (the four alienations) · Graeber, *Bullshit Jobs* (2018, ~40% of jobs considered useless) · Fromm, *The Sane Society* (1955) · Gorz, *The Metamorphoses of Work* (1988) · Lafargue, *The Right to Be Lazy* (1880) · Braverman, *Labor and Monopoly Capital* (1974) · Potosí mita (16th-17th centuries): forced Indigenous labour in the silver mines of Upper Peru.

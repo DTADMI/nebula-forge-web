@@ -33,6 +33,8 @@ De l'être générique, encore : l'humain est l'animal qui crée librement. Le r
 
 Et des autres, enfin : le travail capitaliste met les humains en concurrence. Au lieu de coopérer pour créer ensemble, on se bat pour les miettes. L'aliénation, c'est aussi la solitude.
 
+Et cette aliénation a une version extrême, coloniale. Dans les mines d'argent de Potosí, sous l'Empire espagnol, la mita astreignait les villages aymaras et quechuas à envoyer une part de leurs hommes mourir au fond des galeries, pour l'extraction du métal qui partait vers l'Europe. Le travailleur y était aliéné deux fois : de son produit, qui ne lui revenait jamais, et de son corps même, loué puis consumé par un empire. Marx écrivait au XIXe siècle sur l'usine anglaise ; la même logique, plus nue, broyait déjà les Andes depuis trois siècles.
+
 ## Les « bullshit jobs »
 
 En 2018, l'anthropologue David Graeber a donné à l'aliénation un visage contemporain : les « bullshit jobs », ces emplois que même ceux qui les occupent jugent inutiles. Des armées de gestionnaires, de coordinateurs, de consultants, de cadres intermédiaires dont le travail ne produit rien, ni bien ni service utile.
@@ -94,4 +96,4 @@ Le module CSGU (salaire à vie), la réduction du temps de travail et l'autogest
 
 ---
 
-**Sources** : Marx, *Manuscrits de 1844* (les quatre aliénations) · Graeber, *Bullshit Jobs* (2018, ~40 % d'emplois jugés inutiles) · Fromm, *La Société saine* (1955) · Gorz, *Métamorphoses du travail* (1988) · Lafargue, *Le Droit à la paresse* (1880) · Braverman, *Travail et capitalisme monopoliste* (1974).
+**Sources** : Marx, *Manuscrits de 1844* (les quatre aliénations) · Graeber, *Bullshit Jobs* (2018, ~40 % d'emplois jugés inutiles) · Fromm, *La Société saine* (1955) · Gorz, *Métamorphoses du travail* (1988) · Lafargue, *Le Droit à la paresse* (1880) · Braverman, *Travail et capitalisme monopoliste* (1974) · Mita de Potosí (XVIe-XVIIe siècles) : travail forcé autochtone dans les mines d'argent du Haut-Pérou.
