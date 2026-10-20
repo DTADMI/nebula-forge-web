@@ -22,6 +22,8 @@ Its solution is therefore neither consume better, nor consume less out of guilt.
 
 Concretely: phase out fossil fuels in a planned way, close wells and plants on a democratically decided schedule, retraining workers rather than discarding them. Energy 100% public, an expanded Hydro-Québec, public wind and solar, free decarbonised transit. Massively renovate buildings, which account for 18% of emissions, creating public jobs. And decommodify nature: water, land, forest as commons, not assets (see [our note](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme)).
 
+And this idea already has a legal translation, outside Europe. In Bolivia, the 2009 Constitution and then Law 071 of December 2010 on the rights of Mother Earth recognise nature as having rights of its own, and not the status of a resource: Pachamama, the Mother Earth of the Andean peoples, becomes a subject of law. The text came from a mobilisation of Indigenous peoples, and it carries the memory of a long dispossession: the colonial silver mines, from the 16th century, were the continent's first great ecological destruction. The Bolivian law does not close the mines by itself, and the gap between text and practice is real, but it shifts the question: nature is not a stock to be exploited, it is a community of which we are part.
+
 ## Three beliefs to set down
 
 ### "The market will save us through innovation"
@@ -75,4 +77,4 @@ The "ecology" module of our [federal simulator](/simulateur-federal) models ecol
 
 ---
 
-**Sources**: IPCC, *6th report* (cut fast and hard) · *Carbon credits are failing* (Nature, 2025) · Saito, *Slow Down: The Degrowth Manifesto* (2023, ecosocialism) · Löwy, *Ecosocialism* (2011) · Malm, *The Progress of This Storm* (2017) · *100 companies = 70% of emissions* (Carbon Majors) · Klein, *This Changes Everything* (2014).
+**Sources**: IPCC, *6th report* (cut fast and hard) · *Carbon credits are failing* (Nature, 2025) · Saito, *Slow Down: The Degrowth Manifesto* (2023, ecosocialism) · Löwy, *Ecosocialism* (2011) · Malm, *The Progress of This Storm* (2017) · *100 companies = 70% of emissions* (Carbon Majors) · Klein, *This Changes Everything* (2014) · Rights of Mother Earth (Bolivia): 2009 Constitution and Law 071 of 21 December 2010; mobilisation of Indigenous peoples.

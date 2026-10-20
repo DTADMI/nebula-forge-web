@@ -41,6 +41,8 @@ Sa solution n'est donc ni consommer mieux, ni consommer moins par culpabilité. 
 
 Concrètement : sortir des fossiles de façon planifiée, fermer les puits et les centrales selon un calendrier décidé démocratiquement, en reconvertissant les travailleurs plutôt qu'en les jetant. Une énergie 100 % publique, Hydro-Québec élargi, éolien et solaire publics, transports décarbonés gratuits. Rénover massivement les bâtiments, qui pèsent 18 % des émissions, en créant des emplois publics. Et dé-marchandiser la nature : l'eau, la terre, la forêt comme communs, pas comme actifs (voir [notre note](/blog/enclosure-communs-vol-revente-legislation-neoliberalisme)).
 
+Et cette idée a déjà une traduction juridique, hors d'Europe. En Bolivie, la Constitution de 2009 puis la loi 071 de décembre 2010 sur les droits de la Terre mère reconnaissent à la nature des droits propres, et non le statut de ressource : la Pachamama, la Terre mère des peuples andins, y devient un sujet de droit. Le texte vient d'une mobilisation des peuples autochtones, et il porte la mémoire d'une longue spoliation : les mines d'argent coloniales, dès le XVIe siècle, ont été la première grande destruction écologique du continent. La loi bolivienne ne ferme pas les mines à elle seule, et l'écart entre le texte et les pratiques est réel, mais elle déplace la question : la nature n'est pas un stock à exploiter, c'est une communauté dont on fait partie.
+
 ## Trois croyances à déposer
 
 ### « Le marché va nous sauver par l'innovation »
@@ -94,4 +96,4 @@ Le module « écologie » de notre [simulateur fédéral](/simulateur-federal) m
 
 ---
 
-**Sources** : GIEC, *6e rapport* (couper vite et fort) · *Carbon credits are failing* (Nature, 2025) · Saito, *Moins ! La décroissance est une philosophie* (2023, écosocialisme) · Löwy, *Écosocialisme* (2011) · Malm, *L'Anthropocène contre l'histoire* (2017) · *100 entreprises = 70 % des émissions* (Carbon Majors) · Klein, *Tout peut changer* (2014).
+**Sources** : GIEC, *6e rapport* (couper vite et fort) · *Carbon credits are failing* (Nature, 2025) · Saito, *Moins ! La décroissance est une philosophie* (2023, écosocialisme) · Löwy, *Écosocialisme* (2011) · Malm, *L'Anthropocène contre l'histoire* (2017) · *100 entreprises = 70 % des émissions* (Carbon Majors) · Klein, *Tout peut changer* (2014) · Droits de la Terre mère (Bolivie) : Constitution de 2009 et loi 071 du 21 décembre 2010 ; mobilisation des peuples autochtones.

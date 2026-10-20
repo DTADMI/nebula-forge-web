@@ -65,6 +65,8 @@ La Bank of North Dakota, ensuite. La seule banque publique des États-Unis, cré
 >
 > - Bank of North Dakota, *About BND* et *2023 Annual Report*.
 
+Le Brésil, ensuite : la Caixa Econômica Federal, banque publique fédérale, est le principal financeur du programme Minha Casa Minha Vida, lancé en 2009 et alimenté par le fonds des travailleurs (FGTS). Des millions de logements ont été financés par ce canal, à taux réduits et avec des subventions qui diminuent à mesure que le revenu augmente. Le modèle a ses défauts, un biais vers la construction neuve en périphérie, des promoteurs privés qui captent une part de la subvention, mais il prouve qu'une banque d'État peut être le moteur du logement populaire à l'échelle d'un pays-continent.
+
 Singapour, la Finlande, le Danemark : même leçon partout. Quand l'État, ou la collectivité, finance et contrôle le logement, le logement cesse d'être une marchandise et devient un droit.
 
 ## Le Québec s'y met
@@ -118,4 +120,4 @@ Le module « nationalisation » et « logement » de notre [simulateur fédéral
 
 ---
 
-**Sources** : Caisse des Dépôts et Consignations, *Rapport du fonds d'épargne* (2025, Livret A, prêts jusqu'à 80 ans, 70 % du financement du logement social) · Housing Europe, *Optimal Use of Private Finance for Social Housing* (France) · *Wohnfonds Wien* (banque foncière de Vienne) · *Green Social Housing: Lessons from Vienna* (2025) · *Public Banking in California: Learning from the Bank of North Dakota* (Michigan) · La Presse, *Société d'habitation du Québec : des prêts publics pour le logement abordable* (2025) · FRAPRU, *Prendre les bons moyens pour s'attaquer à la crise du logement cher* (mémoire prébudgétaire 2026-2027) · *Le financement du logement social en France* (Variances).
+**Sources** : Caisse des Dépôts et Consignations, *Rapport du fonds d'épargne* (2025, Livret A, prêts jusqu'à 80 ans, 70 % du financement du logement social) · Housing Europe, *Optimal Use of Private Finance for Social Housing* (France) · *Wohnfonds Wien* (banque foncière de Vienne) · *Green Social Housing: Lessons from Vienna* (2025) · *Public Banking in California: Learning from the Bank of North Dakota* (Michigan) · La Presse, *Société d'habitation du Québec : des prêts publics pour le logement abordable* (2025) · FRAPRU, *Prendre les bons moyens pour s'attaquer à la crise du logement cher* (mémoire prébudgétaire 2026-2027) · *Le financement du logement social en France* (Variances) · Caixa Econômica Federal et Minha Casa Minha Vida (Brésil, 2009 ; financement adossé au FGTS).
