@@ -21,7 +21,7 @@ Notre fil rouge est comptable. La vengeance est un récit de **compte à solder*
 
 ## Ce n'est pas qu'une question de goût : c'est un marché
 
-Commençons par les faits, parce qu'ils sont plus parlants que n'importe quelle thèse sur le « public ».
+Les faits sont plus parlants que n'importe quelle thèse sur le « public ».
 
 L'industrie coréenne du webtoon a généré **2 286 milliards de wons** en 2024, soit environ **1,4 milliard de dollars états-uniens**, en hausse de 4,4 % sur un an, selon l'enquête du ministère de la Culture et de l'agence KOCCA. Pour donner l'échelle : ce secteur valait 379,9 milliards de wons en 2017, a franchi le seuil du billion en 2020 et dépasse les deux billions depuis 2023. Le Japon absorbe 49,5 % des exportations coréennes, l'Amérique du Nord 21 %, les régions sinophones 13 %.
 
@@ -117,7 +117,7 @@ Enfin, il y a un risque symétrique : à force de vouloir corriger les mauvaises
 
 ## Conclusion : le compte ne se solde pas
 
-Revenons à une heure du matin, au pouce qui descend.
+Il est une heure du matin, et le pouce descend.
 
 La scène ne change pas : vous pouvez continuer à lire des revanches, et vous avez le droit d'y prendre plaisir. Ce qui peut changer, c'est ce que vous voyez pendant que vous lisez. Vous pouvez voir la machine narrative qui vous promet une dette soldée, et savoir qu'une dette de vengeance ne se solde jamais : elle se transmet. Vous pouvez voir le monstre à peau humaine, et vous rappeler qu'il est humain - donc produit par des conditions sur lesquelles on peut agir. Vous pouvez préférer, parfois, une histoire qui complique, qui laisse la blessure ouverte, qui refuse la catharsis facile.
 
