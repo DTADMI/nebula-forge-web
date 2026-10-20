@@ -67,7 +67,7 @@ Voir le pire, ce serait être lucide. Or la lucidité voit le pire et le possibl
 
 ### « L'espoir est naïf »
 
-Espérer, ce serait être un enfant. Or l'espoir n'est pas la naïveté, c'est une décision fondée sur des preuves : les gens se sont toujours révoltés, les systèmes sont toujours tombés. Et ce n'est pas qu'une formule : en psychologie sociale, l'espoir est un moteur mesurable de l'action collective. Des études montrent que la croyance dans l'efficacité du groupe ne prédit la participation que lorsque l'espoir est élevé ; sans espoir, même la conviction de pouvoir gagner ne suffit pas. Une méta-analyse sur l'engagement climatique trouve une association positive entre espoir mesuré et engagement. Le cynisme, lui, parie que rien ne changera jamais, alors que tout a toujours changé.
+Espérer, ce serait être un enfant. Or l'espoir n'est pas la naïveté, c'est une décision fondée sur des preuves : les gens se sont toujours révoltés, les systèmes sont toujours tombés. Et ce n'est pas qu'une formule : en psychologie sociale, l'espoir est un moteur mesurable de l'action collective. Des études montrent que la croyance dans l'efficacité du groupe ne prédit la participation que lorsque l'espoir est élevé ; sans espoir, même la conviction de pouvoir gagner ne suffit pas. Une méta-analyse sur l'engagement climatique trouve une association positive entre espoir mesuré et engagement. Le cynisme, lui, parie que rien ne changera jamais, alors que tout a toujours changé. Saint-Domingue, en 1791, en est la preuve la plus dure : les esclaves de la colonie la plus lucrative du monde, au cœur d'une exploitation dont les profits traversaient l'Atlantique, se sont soulevés contre toutes les évidences de leur temps, qu'ils étaient trop divisés, qu'ils ne pouvaient pas vaincre les empires, qu'il valait mieux se soumettre. Treize ans plus tard, Haïti proclamait son indépendance : la première république née d'une révolte d'esclaves, et la première décolonisation réussie. Aucun cynisme de l'époque n'aurait parié un sou sur elle.
 
 ### « Être critique, c'est être négatif »
 
@@ -121,3 +121,4 @@ Notre [simulateur fédéral](/simulateur-federal) est, en lui-même, une répons
 - van Zomeren, Saguy & Schellhaas, *Believing in "making a difference"*, Group Processes & Intergroup Relations, 2013.
 - *Hopium or empowering hope? A meta-analysis of hope and climate engagement*, 2024.
 - Rebecca Solnit, *L'Espoir à l'état brut*, 2016 ; Paulo Freire, *Pédagogie de l'espoir*, 1992 ; Howard Zinn, *L'Impossible Neutralité*, 1994.
+- Révolution de Saint-Domingue (1791-1804) et indépendance d'Haïti : C. L. R. James, *Les Jacobins noirs*, 1938.

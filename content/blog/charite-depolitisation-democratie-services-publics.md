@@ -106,6 +106,8 @@ La philanthropie permet aux ultra-riches de se présenter comme des bienfaiteurs
 
 Comme l'écrit Anand Giridharadas dans *Winners Take All* : « Les élites mondiales ont compris qu'il est plus facile de réparer les dégâts du capitalisme avec de la philanthropie que de changer le capitalisme lui-même. »
 
+Et ce rôle a une histoire longue, coloniale. Au XIXe siècle, la philanthropie et les missions chrétiennes ont accompagné la colonisation : on donnait des écoles et des dispensaires dans les territoires conquis, tandis que la conquête spoliait les terres et imposait le travail forcé. La charité servait alors de vernis : elle rendait l'ordre colonial présentable, exactement comme la fondation d'aujourd'hui rend l'ordre inégalitaire présentable. Le geste secourt ; le récit, lui, légitime.
+
 ## Comment la charité détruit la démocratie : 6 techniques de dépolitisation
 
 ### 1. L'individualisation des problèmes systémiques
@@ -190,4 +192,4 @@ Et les droits ne se quémandent pas dans une banque alimentaire avec un logo de 
 
 ---
 
-**Sources** : Banques alimentaires Canada - Bilan-Faim (2024) · ARC - Charities Directorate · Carleton University PARG note 2024-41 · Institute for Policy Studies - True Cost of Billionaire Philanthropy · Giridharadas - Winners Take All (2018) · McGoey - No Such Thing as a Free Gift (2015) · Reich - Just Giving (2018) · Riches - Food Banks and the Welfare Crisis (2002) · SAGE - Corporate Domination of Food Banks (2022) · Palgrave Communications - Exclusion of the People (2017) · Fisher - Capitalist Realism (2009) · CBPP - Government Efficiency (2024) · Digital News Report Canada (2025)
+**Sources** : Banques alimentaires Canada - Bilan-Faim (2024) · ARC - Charities Directorate · Carleton University PARG note 2024-41 · Institute for Policy Studies - True Cost of Billionaire Philanthropy · Giridharadas - Winners Take All (2018) · McGoey - No Such Thing as a Free Gift (2015) · Reich - Just Giving (2018) · Riches - Food Banks and the Welfare Crisis (2002) · SAGE - Corporate Domination of Food Banks (2022) · Palgrave Communications - Exclusion of the People (2017) · Fisher - Capitalist Realism (2009) · CBPP - Government Efficiency (2024) · Digital News Report Canada (2025) · Charité coloniale et missions chrétiennes (XIXe siècle) : Andrew Porter, *Religion versus Empire? British Protestant Missionaries and Overseas Expansion, 1700-1914*, Manchester University Press, 2004.

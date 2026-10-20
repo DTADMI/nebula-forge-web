@@ -84,6 +84,8 @@ Philanthropy lets the ultra-rich present themselves as benefactors while keeping
 
 As Anand Giridharadas writes in *Winners Take All*: "The global elites have understood that it is easier to repair the damage of capitalism with philanthropy than to change capitalism itself."
 
+And this role has a long, colonial history. In the 19th century, philanthropy and Christian missions accompanied the expansion of empires: schools and dispensaries were given in the colonies, while conquest plundered the land and imposed forced labour. Charity then served as a varnish: it made the colonial order presentable, exactly as today's foundation makes the unequal order presentable. The gesture provides relief; the narrative legitimises.
+
 ## How charity destroys democracy: 6 depoliticization techniques
 
 ### 1. Individualizing systemic problems
@@ -168,4 +170,4 @@ And rights are not begged for in a food bank with a Loblaws logo on the door. Th
 
 ---
 
-**Sources**: Food Banks Canada - HungerCount (2024) · CRA - Charities Directorate · Carleton University PARG note 2024-41 · Institute for Policy Studies - True Cost of Billionaire Philanthropy · Giridharadas - Winners Take All (2018) · McGoey - No Such Thing as a Free Gift (2015) · Reich - Just Giving (2018) · Riches - Food Banks and the Welfare Crisis (2002) · SAGE - Corporate Domination of Food Banks (2022) · Palgrave Communications - Exclusion of the People (2017) · Fisher - Capitalist Realism (2009) · CBPP - Government Efficiency (2024) · Digital News Report Canada (2025)
+**Sources**: Food Banks Canada - HungerCount (2024) · CRA - Charities Directorate · Carleton University PARG note 2024-41 · Institute for Policy Studies - True Cost of Billionaire Philanthropy · Giridharadas - Winners Take All (2018) · McGoey - No Such Thing as a Free Gift (2015) · Reich - Just Giving (2018) · Riches - Food Banks and the Welfare Crisis (2002) · SAGE - Corporate Domination of Food Banks (2022) · Palgrave Communications - Exclusion of the People (2017) · Fisher - Capitalist Realism (2009) · CBPP - Government Efficiency (2024) · Digital News Report Canada (2025) · Colonial charity and Christian missions (19th century): Andrew Porter, *Religion versus Empire? British Protestant Missionaries and Overseas Expansion, 1700-1914*, Manchester University Press, 2004.

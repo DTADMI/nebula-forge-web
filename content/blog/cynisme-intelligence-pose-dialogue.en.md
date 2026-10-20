@@ -48,7 +48,7 @@ Seeing the worst would be being lucid. Yet lucidity sees the worst and the possi
 
 ### "Hope is naive"
 
-Hoping would be being a child. Yet hope is not naivety, it is a decision founded on evidence: people have always revolted, systems have always fallen. And it is not just a formula: in social psychology, hope is a measurable driver of collective action. Studies show that belief in group efficacy predicts participation only when hope is high; without hope, even the conviction of being able to win is not enough. A meta-analysis on climate engagement finds a positive association between measured hope and engagement. Cynicism, for its part, bets that nothing will ever change, when everything has always changed.
+Hoping would be being a child. Yet hope is not naivety, it is a decision founded on evidence: people have always revolted, systems have always fallen. And it is not just a formula: in social psychology, hope is a measurable driver of collective action. Studies show that belief in group efficacy predicts participation only when hope is high; without hope, even the conviction of being able to win is not enough. A meta-analysis on climate engagement finds a positive association between measured hope and engagement. Cynicism, for its part, bets that nothing will ever change, when everything has always changed. Saint-Domingue, in 1791, is the hardest proof of that: the slaves of the most lucrative colony in the world, at the heart of an exploitation whose profits crossed the Atlantic, rose up against every "obvious truth" of their time, that they were too divided, that they could not defeat empires, that it was better to submit. Thirteen years later, Haiti proclaimed its independence: the first republic born of a slave revolt, and the first successful decolonisation. No cynicism of the day would have bet a penny on it.
 
 ### "Being critical means being negative"
 
@@ -96,6 +96,7 @@ Our [federal simulator](/simulateur-federal) is, in itself, an answer to cynicis
 - Antonio Gramsci, *Prison Notebooks* ("pessimism of the intellect, optimism of the will").
 - Peter Sloterdijk, *Critique of Cynical Reason*, 1983.
 - Mark Fisher, *Capitalist Realism*, Zero Books, 2009.
+- Saint-Domingue revolution (1791-1804) and Haitian independence: C. L. R. James, *The Black Jacobins*, 1938.
 - Joseph N. Cappella & Kathleen Hall Jamieson, *Spiral of Cynicism: The Press and the Public Good*, Oxford University Press, 1997.
 - Claes H. de Vreese & Matthijs Elenbaas, *The Spiral of Cynicism Reconsidered*, European Journal of Communication, 2005.
 - *Yes we can? Group efficacy beliefs predict collective action, but only when hope is high*, Journal of Experimental Social Psychology, 2018.
