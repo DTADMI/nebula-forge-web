@@ -67,6 +67,8 @@ There is no lack of money. There is a capture. Costing the program is therefore 
 
 This is the lesson of this whole blog: poverty is not inevitable, it is theft. Take the city council scene again. When someone answers "we can't afford it" to a $50 million measure, they are not saying that money does not exist, they are saying it went elsewhere, and yields more where it is. So the question is never how much it costs. The question is: who profits from the silence?
 
+And this lesson has distant precedents, outside Europe. Imperial China financed a system of public granaries, studied by Pierre-Étienne Will and R. Bin Wong for the period 1650-1850: the state bought grain in good years, stored it, then resold or distributed it in bad ones, stabilising prices and feeding the cities. The funding came from organised state revenue, not charity, and it held for two centuries. Europe, at the same time, financed its wars mainly through debt and colonial trading companies; China budgeted grain. The comparison is not a model to copy: it was an empire, and the granary also served to hold the people. But it proves what the city council scene hides: where a state organises its revenue, it can fund subsistence. "We can't afford it" is a decision, not a fact.
+
 ## Explore in the simulator
 
 Our [federal simulator](/simulateur-federal) models precisely these levers: wealth tax, lifetime wage, nationalisations, transaction tax. Adjust them and watch the budget balance, and poverty recede.
@@ -89,3 +91,4 @@ Our [federal simulator](/simulateur-federal) models precisely these levers: weal
 - PBO, *Financial Transaction Tax - Cost Estimate*; James Tobin, transaction tax (1972).
 - Thomas Piketty, *Capital in the Twenty-First Century*, 2013; Saez & Zucman, *The Triumph of Injustice*, 2019.
 - Elizabeth Magie, *The Landlord's Game*, 1903 (ancestor of Monopoly, designed to denounce land monopolies).
+- Imperial public granaries in China (1650-1850): Pierre-Étienne Will and R. Bin Wong, *Nourish the People: The State Civilian Granary System in China, 1650-1850*, University of Michigan, 1991.

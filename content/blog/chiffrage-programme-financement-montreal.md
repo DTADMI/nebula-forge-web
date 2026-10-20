@@ -84,6 +84,8 @@ Il n'y a pas de manque d'argent. Il y a une capture. Le chiffrage du programme n
 
 C'est la leçon de tout ce blog : la pauvreté n'est pas une fatalité, c'est un vol. Reprenons la scène du conseil municipal. Quand on répond « on n'a pas les moyens » à une mesure de 50 millions, on ne dit pas que cet argent n'existe pas, on dit qu'il est allé ailleurs, et qu'il rapporte davantage là où il est. La question n'est donc jamais combien ça coûte. La question est : à qui profite le silence ?
 
+Et cette leçon a des précédents lointains, hors d'Europe. La Chine impériale finançait un système de greniers publics, étudié par Pierre-Étienne Will et R. Bin Wong pour la période 1650-1850 : l'État achetait le grain aux bonnes années, le stockait, puis le revendait ou le distribuait dans les mauvaises, stabilisant les prix et nourrissant les villes. Le financement venait d'un revenu d'État organisé, pas de la charité, et il a tenu deux siècles. L'Europe, au même moment, finançait surtout ses guerres par la dette et les compagnies de commerce coloniales ; la Chine, elle, budgétait le grain. La comparaison n'est pas un modèle à copier : c'était un empire, et le grenier servait aussi à tenir le peuple. Mais elle prouve ce que la scène du conseil municipal cache : là où un État organise sa recette, il peut financer la subsistance. Le « pas les moyens » est une décision, pas une donnée.
+
 ## Explorez dans le simulateur
 
 Notre [simulateur fédéral](/simulateur-federal) modélise précisément ces leviers : impôt sur la fortune, salaire à vie, nationalisations, taxe sur les transactions. Ajustez-les et voyez le budget s'équilibrer, et la pauvreté reculer.
@@ -106,3 +108,4 @@ Notre [simulateur fédéral](/simulateur-federal) modélise précisément ces le
 - DPB, *Financial Transaction Tax - Cost Estimate* ; James Tobin, taxe sur les transactions (1972).
 - Thomas Piketty, *Le Capital au XXIe siècle*, 2013 ; Saez & Zucman, *Le Triomphe de l'injustice*, 2019.
 - Elizabeth Magie, *The Landlord's Game*, 1903 (ancêtre du Monopoly, conçu pour dénoncer les monopoles fonciers).
+- Greniers publics impériaux en Chine (1650-1850) : Pierre-Étienne Will et R. Bin Wong, *Nourish the People: The State Civilian Granary System in China, 1650-1850*, University of Michigan, 1991.
