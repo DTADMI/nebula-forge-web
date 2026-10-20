@@ -93,6 +93,8 @@ Third places reinvented, next: neighbourhood libraries, shared gardens, street p
 
 And legal recognition, finally: campaigns so that friends can be "next of kin" at the hospital, inherit, or marry civilly without being a couple.
 
+And this resistance has a political form, between peoples. In 1955, in Bandung, leaders of Asian and African countries, many of them emerging from colonisation, gathered to turn their solidarity into a force against imperialism and the capital that exploited them in common; the conference fed the "non-alignment" movement and a political friendship between colonised peoples, against a Cold War that sought to regiment them. Friendship, at that scale, is not a private feeling: it is an alliance.
+
 ## Making the city a society of friends
 
 If friendship is the most collectivist and most democratic form of relationship, then a communist society can be defined as a society of friends, where bonds are chosen, reciprocal, equal, and free of all economic constraint. A materialist programme answers, mechanism by mechanism.
@@ -124,4 +126,4 @@ The CSGU module, lifetime wage, and the shortened working week, in our [federal 
 
 ---
 
-**Sources**: Holt-Lunstad et al., *Social Relationships and Mortality Risk: A Meta-analytic Review*, PLOS Medicine, 2010 (148 studies, 308,849 people, "15 cigarettes a day") · Survey Center on American Life, *The State of American Friendship*, 2021 (33% in 1990, 13% in 2021) · Office of the Surgeon General, *Our Epidemic of Loneliness and Isolation*, 2023 · Waldinger & Schulz, *The Good Life*, Harvard Study of Adult Development · Oldenburg, *The Great Good Place*, 1989 (third places) · Brake, *Minimizing Marriage*, 2012 (amatonormativity) · Graeber, *Debt: The First 5,000 Years*, 2011 (everyday communism) · Engels, *The Origin of the Family, Private Property and the State*, 1884 · Aristotle, *Nicomachean Ethics* (philia, political friendship).
+**Sources**: Holt-Lunstad et al., *Social Relationships and Mortality Risk: A Meta-analytic Review*, PLOS Medicine, 2010 (148 studies, 308,849 people, "15 cigarettes a day") · Survey Center on American Life, *The State of American Friendship*, 2021 (33% in 1990, 13% in 2021) · Office of the Surgeon General, *Our Epidemic of Loneliness and Isolation*, 2023 · Waldinger & Schulz, *The Good Life*, Harvard Study of Adult Development · Oldenburg, *The Great Good Place*, 1989 (third places) · Brake, *Minimizing Marriage*, 2012 (amatonormativity) · Graeber, *Debt: The First 5,000 Years*, 2011 (everyday communism) · Engels, *The Origin of the Family, Private Property and the State*, 1884 · Aristotle, *Nicomachean Ethics* (philia, political friendship) · Bandung Conference (1955) and Afro-Asian solidarity: Vijay Prashad, *The Darker Nations: A People's History of the Third World*, The New Press, 2007.

@@ -115,6 +115,8 @@ Les tiers-lieux réinventés, ensuite : bibliothèques de quartier, jardins part
 
 Et la reconnaissance légale, enfin : des campagnes pour que les amis puissent être proches à l'hôpital, hériter, ou se marier civilement sans être un couple.
 
+Et cette résistance a une forme politique, entre peuples. En 1955, à Bandung, des dirigeants de pays d'Asie et d'Afrique, dont beaucoup sortaient de la colonisation, se sont réunis pour faire de leur solidarité une force contre l'impérialisme et le capital qui les exploitait en commun ; la conférence a nourri le « non-alignement » et une amitié politique entre peuples colonisés, contre une guerre froide qui voulait les enrégimenter. L'amitié, à cette échelle, n'est pas un sentiment privé : c'est une alliance.
+
 ## Faire de la cité une société d'amis
 
 Si l'amitié est la forme la plus collectiviste et la plus démocratique des relations, alors une société communiste peut se définir ainsi : une société d'amis, où les liens sont choisis, réciproques, égaux, et libres de toute contrainte économique. Un programme matérialiste répond, mécanisme par mécanisme.
@@ -146,4 +148,4 @@ Le module CSGU, salaire à vie, et la semaine de travail réduite, dans notre [s
 
 ---
 
-**Sources** : Holt-Lunstad et al., *Social Relationships and Mortality Risk: A Meta-analytic Review*, PLOS Medicine, 2010 (148 études, 308 849 personnes, « 15 cigarettes par jour ») · Survey Center on American Life, *The State of American Friendship*, 2021 (33 % en 1990, 13 % en 2021) · Office of the Surgeon General, *Our Epidemic of Loneliness and Isolation*, 2023 · Waldinger & Schulz, *The Good Life*, Harvard Study of Adult Development · Oldenburg, *The Great Good Place*, 1989 (tiers-lieux) · Brake, *Minimizing Marriage*, 2012 (amatonormativité) · Graeber, *Debt: The First 5,000 Years*, 2011 (communisme ordinaire) · Engels, *L'Origine de la famille, de la propriété privée et de l'État*, 1884 · Aristote, *Éthique à Nicomaque* (philia, amitié politique).
+**Sources** : Holt-Lunstad et al., *Social Relationships and Mortality Risk: A Meta-analytic Review*, PLOS Medicine, 2010 (148 études, 308 849 personnes, « 15 cigarettes par jour ») · Survey Center on American Life, *The State of American Friendship*, 2021 (33 % en 1990, 13 % en 2021) · Office of the Surgeon General, *Our Epidemic of Loneliness and Isolation*, 2023 · Waldinger & Schulz, *The Good Life*, Harvard Study of Adult Development · Oldenburg, *The Great Good Place*, 1989 (tiers-lieux) · Brake, *Minimizing Marriage*, 2012 (amatonormativité) · Graeber, *Debt: The First 5,000 Years*, 2011 (communisme ordinaire) · Engels, *L'Origine de la famille, de la propriété privée et de l'État*, 1884 · Aristote, *Éthique à Nicomaque* (philia, amitié politique) · Conférence de Bandung (1955) et solidarité afro-asiatique : Vijay Prashad, *The Darker Nations: A People's History of the Third World*, The New Press, 2007.
