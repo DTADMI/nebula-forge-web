@@ -96,6 +96,8 @@ Five transferable lessons, well beyond books:
 
 **The law must protect access, otherwise it closes.** Without it, the common becomes a commodity or a private club again.
 
+And this lesson has a long history, outside Europe. Timbuktu, in Mali, was from the 14th to the 16th century a capital of knowledge, whose family libraries kept manuscripts on astronomy, medicine and law. The Moroccan invasion of 1591 sacked the city and scattered that knowledge: a plundering the libraries never fully recovered from. Six centuries later, in 2012 and 2013, when armed groups threatened those same manuscripts, families and librarians organised their clandestine exodus to Bamako, saving hundreds of thousands. The common did not need an owner: it needed a chain of hands to pass it on.
+
 ## 7. Proposals
 
 **Extend the model.** Open object collections in existing libraries, generalise repair workshops, lend municipal tools.

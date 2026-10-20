@@ -96,6 +96,8 @@ Cinq leçons, transposables bien au-delà des livres :
 
 **La loi doit protéger l'accès, sinon il se referme.** Sans elle, le commun redevient une marchandise ou un club privé.
 
+Et cette leçon a une histoire longue, hors d'Europe. Tombouctou, au Mali, fut du XIVe au XVIe siècle une capitale du savoir, dont les bibliothèques familiales conservaient des manuscrits d'astronomie, de médecine et de droit. L'invasion marocaine de 1591 a mis la ville à sac et dispersé ces savoirs : une spoliation dont les bibliothèques ne se sont jamais tout à fait remises. Six siècles plus tard, en 2012 et 2013, quand des groupes armés ont menacé ces mêmes manuscrits, des familles et des bibliothécaires ont organisé leur exode clandestin vers Bamako, en sauvant des centaines de milliers. Le commun n'avait pas besoin d'un propriétaire : il avait besoin d'une chaîne de mains pour se transmettre.
+
 ## 7. Propositions
 
 **Étendre le modèle.** Ouvrir des collections d'objets dans les bibliothèques existantes, généraliser les ateliers de réparation, prêter les outils municipaux.

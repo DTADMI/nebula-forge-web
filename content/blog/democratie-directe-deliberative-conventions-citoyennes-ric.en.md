@@ -36,7 +36,7 @@ The principle: citizens can recall an elected official before the end of their t
 
 ### 4. Participatory budgeting
 
-The principle: citizens directly decide the allocation of part of the public budget. Born in Porto Alegre, Brazil, in 1989, under the Workers' Party, it has since spread to more than 2,700 governments worldwide, including Paris, New York and Montreal. In Porto Alegre, it literally changed the city: drinking water, sanitation and schools reached the poor neighbourhoods first, because it was they who decided.
+The principle: citizens directly decide the allocation of part of the public budget. Born in Porto Alegre, Brazil, in 1989, under the Workers' Party, it has since spread to more than 2,700 governments worldwide, including Paris, New York and Montreal. In Porto Alegre, it literally changed the city: drinking water, sanitation and schools reached the poor neighbourhoods first, because it was they who decided. The practice then spread across the Global South, as far as Kerala, in India, where the 1996 People's Plan Campaign devolved part of the state budget to village assemblies. It is a discreet decolonial revenge: societies said to be incapable of governing themselves invented forms of decision-making that Northern cities now copy.
 
 ## Four beliefs to set down
 
@@ -108,4 +108,4 @@ The "democracy" module of our [federal simulator](/simulateur-federal) models pa
 
 ---
 
-**Sources**: Irish Citizens' Assembly, *Report and Recommendations*, 2016-2018 · Citizens' Convention on Climate, *Les propositions*, 2020 · Fishkin, *When the People Speak: Deliberative Democracy and Public Consultation*, 2009 · *Beyond the ballot box: coupling citizens' assemblies and parliaments in Ireland and France*, Parliamentary Affairs · Manin, *Principles of Representative Government*, 1995 (sortition, Athens) · Porto Alegre, *Orçamento Participativo* (1989+); World Bank, *Participatory Budgeting* · Swiss Federal Chancellery, *Popular initiative* · Ballotpedia, *California ballot proposition spending* · California Constitution, article II (recall).
+**Sources**: Irish Citizens' Assembly, *Report and Recommendations*, 2016-2018 · Citizens' Convention on Climate, *Les propositions*, 2020 · Fishkin, *When the People Speak: Deliberative Democracy and Public Consultation*, 2009 · *Beyond the ballot box: coupling citizens' assemblies and parliaments in Ireland and France*, Parliamentary Affairs · Manin, *Principles of Representative Government*, 1995 (sortition, Athens) · Porto Alegre, *Orçamento Participativo* (1989+); World Bank, *Participatory Budgeting* · Swiss Federal Chancellery, *Popular initiative* · Ballotpedia, *California ballot proposition spending* · California Constitution, article II (recall) · Kerala, *People's Plan Campaign*, 1996 (budget devolution to village assemblies).
