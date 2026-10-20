@@ -81,6 +81,8 @@ Le mécanisme est le même que celui de nos « catastrophes naturelles » social
 
 Comprendre que les dieux ont une histoire - qu'ils ont des ancêtres, des supports, des commanditaires - n'est pas détruire le sacré des autres. C'est la même opération que celle qui consiste à désarmer une [idéologie](/glossaire#ideology) : rendre à l'humain ce qui est humain. C'est **rendre à l'humain ce qui est humain**, ce qui est la condition de toute politique.
 
+Et cette opération peut se dire en termes matérialistes, sans rien perdre du sacré. Un culte d'ancêtre ou de relique n'est pas seulement une croyance : c'est un dispositif qui distribue l'agence, la propriété et l'autorité. Celui qui garde le crâne garde la parole ; la lignée qui détient la relique détient le droit de dire ce qu'est la communauté. Lire cela de façon matérialiste ne nie pas le sens que les gens y trouvent : cela montre qui, dans un groupe, tire un pouvoir de la manière dont les morts sont mis en scène.
+
 ## 7. Comment lire une divinité en cinq questions
 
 **Qui était l'ancêtre ?** Cherchez la personne derrière le dieu. Souvent, il y a un nom, un tombeau, une lignée.

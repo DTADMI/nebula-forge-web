@@ -81,6 +81,8 @@ The mechanism is the same as that of our social "natural disasters": what was ma
 
 Understanding that gods have a history - that they have ancestors, supports, sponsors - does not destroy anyone's sacred. It **returns to humans what is human**, which is the condition of any politics.
 
+And this operation can be stated in materialist terms, without losing anything of the sacred. An ancestor or relic cult is not only a belief: it is a device that distributes agency, property and authority. Whoever keeps the skull keeps the word; the lineage that holds the relic holds the right to say what the community is. Reading this in a materialist way does not deny the meaning people find in it: it shows who, within a group, draws power from the way the dead are staged.
+
 ## 7. How to read a deity in five questions
 
 **Who was the ancestor?** Look for the person behind the god. Often there is a name, a tomb, a lineage.
