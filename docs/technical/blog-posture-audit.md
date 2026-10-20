@@ -36,12 +36,14 @@ Il compte, par note publiée (la note de posture elle-même est exclue) :
 | Indicateur | Taux |
 | --- | --- |
 | Débusquage réfutatif | **10,3 %** (16/156) |
-| Vocabulaire matérialiste | **79,5 %** (124/156) |
-| Vocabulaire anti-impérialiste / décolonial | **57,7 %** (90/156) |
-| Exemple hors Occident | **44,9 %** (70/156) |
-| Exemple historique large | **47,4 %** (74/156) |
+| Vocabulaire matérialiste | **85,9 %** (134/156) |
+| Vocabulaire anti-impérialiste / décolonial | **67,9 %** (106/156) |
+| Exemple hors Occident | **53,2 %** (83/156) |
+| Exemple historique large | **53,8 %** (84/156) |
 
-Notes encore sans au moins un marqueur (matérialiste, anti-impérialiste, hors-Occident) : **113**.
+Notes encore sans au moins un marqueur (matérialiste, anti-impérialiste, hors-Occident) : **94**.
+
+**Correctif de mesure (2026-10-19).** Les mots-clés étaient bornés avec `\b`, qui en JavaScript est **ASCII** : une lettre accentuée y est un non-mot. Conséquence, plusieurs mots-clés ne pouvaient **jamais** matcher, ni en fin de mot (`propriété`, `salarié`, `souveraineté`), ni au début (`Éthiopie`, `Égypte`, `Algérie`). Les bornes sont désormais calculées sur les lettres et chiffres Unicode (`(?<![\p{L}\p{N}])…(?![\p{L}\p{N}])`, drapeau `u`). Le correctif fait monter le matérialiste de 84,0 % à 85,9 %, l'anti-impérialiste de 67,3 % à 67,9 % et le hors-Occident de 51,9 % à 53,2 % : c'étaient des notes déjà conformes que l'outil ne voyait pas.
 
 **Avertissement de lecture sur le débusquage.** Le taux passe de 60,8 % à 10,3 %, mais ce n'est pas une chute de la réfutation : c'est en partie un **effet du passage de voix** du 2026-10-18/19. La passe de style a ramené des blocs mécaniques « Ce qu'on nous dit / La réalité », répétés à l'identique sur chaque mythe, dans la prose (par exemple sur `mythes-logement-abordable-montreal`). L'argument reste, l'étiquette disparaît. C'est un arbitrage assumé entre le patron de débusquage et la règle de voix humaine ; l'outil compte une forme, pas une présence. Il faut donc relire, pas conclure.
 

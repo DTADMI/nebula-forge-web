@@ -23,14 +23,19 @@ const EXEMPT = new Set([
   "position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial",
 ]);
 
-const MATERIALIST = /\b(classe|classes|lutte des classes|capital|capitalis|exploitation|exploite|prolétari|proletari|bourgeois|plus-value|moyens de production|salari[ée]|travailleurs?|travailleuses|propri[ée]t[ée]|matérialis|materialis|survaleur|rentier|rente)\b/i;
+// Bornes compatibles Unicode. `\b` en JS est ASCII : une lettre accentuee est
+// traitee comme un non-mot, donc un mot-cle finissant par un accent
+// (« propriete », « salarie », « souverainete ») ne pouvait JAMAIS matcher.
+const wb = (inner) => new RegExp(`(?<![\\p{L}\\p{N}])(?:${inner})(?![\\p{L}\\p{N}])`, "iu");
 
-const ANTI_IMPERIALIST = /\b(impérialis|imperialis|colonialis|colonie|colonisation|décoloni|decoloni|néocoloni|neocoloni|extraction|extractivis|Sud global|global South|autochtone|autochtones|Premières Nations|First Nations|spoliation|dépossession|depossession|souveraineté|souverainete|dette|endettement|blocus|embargo|ingérence|ingerence|coup d.État|Mossadegh|Arbenz|Lumumba|Allende|Nkrumah)\b/i;
+const MATERIALIST = wb("classe|classes|lutte des classes|capital|capitalis|exploitation|exploite|prolétari|proletari|bourgeois|plus-value|moyens de production|salari[ée]|travailleurs?|travailleuses|propri[ée]t[ée]|matérialis|materialis|survaleur|rentier|rente");
+
+const ANTI_IMPERIALIST = wb("impérialis|imperialis|colonialis|colonie|colonisation|décoloni|decoloni|néocoloni|neocoloni|extraction|extractivis|Sud global|global South|autochtone|autochtones|Premières Nations|First Nations|spoliation|dépossession|depossession|souveraineté|souverainete|dette|endettement|blocus|embargo|ingérence|ingerence|coup d.État|Mossadegh|Arbenz|Lumumba|Allende|Nkrumah");
 
 const DEBUNK = /(Ce qu'on nous dit|Ce qu’on nous dit|La réalité\b|The reality\b|What we are told)/i;
 
 // Exemples hors Occident (ou peuples colonises), avec leurs variantes anglaises.
-const NON_WESTERN = /\b(Afrique|Africa|Asie|Asia|Amérique latine|Latin America|Haïti|Haiti|Brésil|Brazil|Chili|Chile|Cuba|Vietnam|Palestine|Congo|Algérie|Algeria|Bolivie|Bolivia|Mexique|Mexico|Iran|Nigeria|Kenya|Zimbabwe|Afrique du Sud|South Africa|Kerala|Rojava|zapatis|Zapatista|Mondragón|Mondragon|Burkina|Mali|Sénégal|Senegal|Cambodge|Cambodia|Laos|Indonésie|Indonesia|Philippines|Chine|China|Inde|India|Nepal|Népal|Jamaïque|Jamaica|Ghana|Éthiopie|Ethiopia|Égypte|Egypt|Irak|Iraq|Syrie|Syria|Liban|Lebanon|Tunisie|Tunisia|Maroc|Morocco|Māori|Maori|Inuit|Cris|Cree|Navajo|Mapuche|Aymara|Quechua|Sami|Saami)\b/;
+const NON_WESTERN = wb("Afrique|Africa|Asie|Asia|Amérique latine|Latin America|Haïti|Haiti|Brésil|Brazil|Chili|Chile|Cuba|Vietnam|Palestine|Congo|Algérie|Algeria|Bolivie|Bolivia|Mexique|Mexico|Iran|Nigeria|Kenya|Zimbabwe|Afrique du Sud|South Africa|Kerala|Rojava|zapatis|Zapatista|Mondragón|Mondragon|Burkina|Mali|Sénégal|Senegal|Cambodge|Cambodia|Laos|Indonésie|Indonesia|Philippines|Chine|China|Inde|India|Nepal|Népal|Jamaïque|Jamaica|Ghana|Éthiopie|Ethiopia|Égypte|Egypt|Irak|Iraq|Syrie|Syria|Liban|Lebanon|Tunisie|Tunisia|Maroc|Morocco|Māori|Maori|Inuit|Cris|Cree|Navajo|Mapuche|Aymara|Quechua|Sami|Saami");
 
 // Marqueurs historiques larges : siecles anciens et dates pre-1900.
 const HISTORICAL = /(XVI{1,3}e|XVII{1,3}e|XVIII{1,3}e|XIX{1,3}e|1[0-8][0-9]{2}|antiquit|Moyen Âge|Moyen Age|romain|Rome|Grèce antique|Athènes)\b|\b(1[0-7][0-9]{2}|18[0-9]{2})\b/;
