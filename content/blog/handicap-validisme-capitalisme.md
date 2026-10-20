@@ -41,6 +41,8 @@ Le validisme nous dit une vérité crue sur le capitalisme : **il ne reconnaît 
 
 C'est la même logique que dans [notre note sur le grand âge](/blog/grand-age-marchandisation-soin-aines-neoliberalisme) : le « fardeau » n'est pas la personne, c'est un système qui ne reconnaît que la productivité. Et c'est la même logique qui frappe les femmes (le soin gratuit), les personnes racisées (le travail sous-payé), les précaires : **le corps comme outil, et rien d'autre.**
 
+Et ce n'est pas une invention récente. Au XIXe siècle, les « zoos humains » et les expositions coloniales ont mis en scène, sous la colonisation, des corps colonisés et jugés hors norme, exhibés dans des foires payantes : Ota Benga, homme mbuti du Congo, a été montré en 1906 dans la maison des singes du zoo du Bronx. Ce que ces spectacles vendaient, c'était exactement l'idée que le corps non conforme n'est pas un semblable, mais une curiosité à regarder et un capital à exploiter. Le validisme a donc un passé raciste et marchand, et il n'a pas disparu : il change de vitrine.
+
 Les chiffres, au Canada, donnent à cette phrase un poids très concret. En 2022, 27 % de la population de 15 ans et plus - environ 8 millions de personnes - vivait avec au moins une incapacité. En 2023, le taux d'emploi des personnes ayant une incapacité était de **47,1 %**, contre **66,9 %** pour les personnes sans incapacité. Près de vingt points d'écart : ce n'est pas une différence de talent, c'est un système qui n'aménage rien.
 
 > **Approfondir : ce que disent les chiffres, et ce qu'ils coûtent**
@@ -122,3 +124,4 @@ Le module CSGU (salaire à vie) et les soins publics, dans notre simulateur, mod
 - *The Curb-Cut Effect*, Stanford Social Innovation Review, 2017.
 - London School of Hygiene and Tropical Medicine, *Costs of exclusion and gains of inclusion of people with disabilities*.
 - *Nothing about us without us* (mouvement des personnes handicapées).
+- Zoos humains et exhibitions coloniales : Pascal Blanchard, Nicolas Bancel, Gilles Boëtsch et Sandrine Lemaire, *Zoos humains : De la Vénus hottentote aux reality shows*, La Découverte, 2002 ; Ota Benga au zoo du Bronx, 1906.

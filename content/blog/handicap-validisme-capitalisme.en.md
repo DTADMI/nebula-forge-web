@@ -40,6 +40,8 @@ Ableism tells us a raw truth about capitalism: **it only recognizes value in wha
 
 It is the same logic as in [our note on old age](/blog/grand-age-marchandisation-soin-aines-neoliberalisme): the "burden" is not the person, it is a system that only recognizes productivity. And it is the same logic striking women (free care), racialized people (underpaid work), the precarious: **the body as tool, and nothing else.**
 
+And this is not a recent invention. In the 19th century, "human zoos" and colonial exhibitions staged, under colonisation, colonised and non-normative bodies, displayed in paying fairs: Ota Benga, an Mbuti man from the Congo, was shown in 1906 in the Bronx Zoo's Monkey House. What these spectacles sold was exactly the idea that the non-conforming body is not a fellow being, but a curiosity to be watched and a capital to be exploited. Ableism therefore has a racist, commercial past, and it has not disappeared: it changes shop window.
+
 The figures, in Canada, give that sentence very concrete weight. In 2022, 27% of the population aged 15 and over - about 8 million people - lived with at least one disability. In 2023, the employment rate of people with a disability was **47.1%**, against **66.9%** for people without one. Nearly twenty points of gap: that is not a difference in talent, it is a system that adapts nothing.
 
 > **Go deeper: what the numbers say, and what they cost**
@@ -121,3 +123,4 @@ The CSGU (lifetime wage) module and public care, in our simulator, model a socie
 - *The Curb-Cut Effect*, Stanford Social Innovation Review, 2017.
 - London School of Hygiene and Tropical Medicine, *Costs of exclusion and gains of inclusion of people with disabilities*.
 - *Nothing about us without us* (disability movement).
+- Human zoos and colonial exhibitions: Pascal Blanchard, Nicolas Bancel, Gilles Boëtsch and Sandrine Lemaire, *Zoos humains: De la Vénus hottentote aux reality shows*, La Découverte, 2002; Ota Benga at the Bronx Zoo, 1906.
