@@ -78,6 +78,8 @@ Beyond that case, three mechanisms recur.
 
 A fourth, more recent, deserves naming: the **hijacking of the word "investment"**. Tax cuts for the wealthiest are presented as an "investment", and cuts to social spending as "savings". Here the word is flipped: what has a social return becomes a charge, and what has none becomes an investment.
 
+And there is an extreme case, where the word "debt" served as a weapon. In 1825, France demanded that Haiti, newly independent, pay 150 million gold francs to recognise its sovereignty, under threat of war; reduced to 90 million in 1838, this ransom was paid through loans from French banks, and the debt burdened the country into the 20th century. The word "debt" there did not denote a free commitment: it denoted a plundering disguised as an obligation. Naming justly also means asking who wrote the bill.
+
 ## 5. What economics actually says
 
 The reversal does not hold up against the data.
@@ -148,3 +150,4 @@ These trade-offs are decided at budget time, therefore in politics. What each pa
 - Fiscal multipliers by spending function: comparative analysis across 33 OECD countries.
 - Distinction between operating expenses and capital expenditures (OpEx, CapEx) and accounting treatment: Investopedia, Corporate Finance Institute.
 - Distinction between tax, user fee and related levy: Lexology and Mondaq (a user fee must correspond to the cost of the service).
+- Haiti's independence ransom: ordinance of 1825 (150 million gold francs), reduced to 90 million in 1838; *The New York Times*, "Haiti's Ransom" (2022); Piketty, Bonhomme and Schorr, *Reparations for Haiti* (2022).

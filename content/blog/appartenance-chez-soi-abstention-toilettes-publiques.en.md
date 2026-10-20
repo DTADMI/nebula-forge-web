@@ -16,6 +16,8 @@ The comparison rests on facts. In Japan, the **Tokyo Toilet** project renovated 
 
 In Paris, more than **400 sanisettes** exist (435 by some counts), **free since 2006**, designed by Patrick Jouin, mostly open 6 a.m. to 10 p.m., with **150 of them around the clock**. That is better than the city's reputation suggests. But leave Paris, cross into Canada: free public toilets become scarce, and access increasingly depends on a purchase. In Montreal, community maps list dozens of points, but **free, permanent** access remains the exception, not the rule.
 
+And this border has an explicit past. In cities under British colonisation, the most elementary public amenities, benches, fountains, toilets, carried "Europeans only" signs: in India, in East Africa, and down to the apartheid regime in South Africa, where the Reservation of Separate Amenities Act of 1953 fixed what each race was allowed to use. Segregating amenities was not a detail of comfort: it was the most concrete way of telling the majority they were not at home. Public toilets were therefore never merely a matter of plumbing.
+
 > **Go deeper: why toilets are a serious indicator**
 >
 > An indicator does not need to be noble to be true. Public toilets measure three things rhetoric cannot fake: **default generosity** (free or paid?), **dignity** (clean and safe, or degraded?), and **availability** (everywhere, or only where there is money to spend?). A space that offers none of this does not say "I tolerate you": it says "**you are not quite from here**." The same sentence, in smaller type.
@@ -109,3 +111,4 @@ Part of the citizen population hears that sentence all its life, then abstains f
 9. THE TOKYO TOILET (tokyotoilet.jp) and Nippon Foundation: 17 public toilets renovated in Shibuya by 16 creators, funded by the Nippon Foundation.
 10. Paris je t'aime (Paris Convention and Visitors Bureau), "Public toilets in Paris": over 400 free sanisettes, free since 2006, designed by Patrick Jouin.
 11. Korean guides to public toilet culture (free and clean), including Citygram Seoul, 2025.
+12. Racial segregation of public amenities: *Reservation of Separate Amenities Act* (South Africa, 1953); Brenda S. A. Yeoh, *Contesting Space in Colonial Singapore: Power Relations and the Urban Built Environment*, Singapore University Press, 2003 (colonial public space and race).

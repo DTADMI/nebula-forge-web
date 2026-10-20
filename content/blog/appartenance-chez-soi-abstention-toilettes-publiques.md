@@ -37,6 +37,8 @@ La comparaison tient sur des faits. Au Japon, le projet **The Tokyo Toilet** a r
 
 À Paris, il existe plus de **400 sanisettes gratuites** (435 selon certaines sources), **gratuites depuis 2006**, conçues par Patrick Jouin, ouvertes surtout de 6 h à 22 h, et **150 d'entre elles 24 h sur 24**. C'est mieux que la réputation ne le dit. Mais sortez de Paris, passez la frontière canadienne : les toilettes publiques gratuites se raréfient, et l'accès dépend de plus en plus d'un achat. À Montréal, les cartes communautaires recensent des dizaines de points, mais l'accès **gratuit et permanent** reste l'exception, pas la règle.
 
+Et cette frontière a un passé explicite. Dans les villes sous colonisation britannique, les lieux publics les plus élémentaires, bancs, fontaines, toilettes, portaient des panneaux « Européens seulement » : en Inde, en Afrique de l'Est, et jusqu'au régime d'apartheid en Afrique du Sud, où la loi sur la réservation des commodités séparées fixait en 1953 ce que chaque race avait le droit d'utiliser. La ségrégation des commodités n'était pas un détail de confort : c'était la manière la plus concrète de dire à la majorité qu'elle n'était pas chez elle. Les toilettes publiques n'ont donc jamais été qu'un sujet de plomberie.
+
 > **Approfondir : pourquoi les toilettes sont un indicateur sérieux**
 >
 > Un indicateur n'a pas besoin d'être noble pour être vrai. Les toilettes publiques mesurent trois choses qu'un discours ne peut pas maquiller : **la générosité par défaut** (gratuit ou payant ?), **la dignité** (propre et sûre, ou dégradée ?), et **la disponibilité** (partout, ou seulement là où il y a de l'argent à dépenser ?). Un espace qui n'offre pas cela ne dit pas « je vous tolère » : il dit « **vous n'êtes pas tout à fait d'ici** ». C'est le même mot, en plus petit.
@@ -130,3 +132,4 @@ Une partie de la population citoyenne entend cette phrase toute sa vie, puis s'a
 9. THE TOKYO TOILET (tokyotoilet.jp) et Nippon Foundation, 17 toilettes publiques rénovées à Shibuya par 16 créateurs, financées par la Nippon Foundation.
 10. Paris je t'aime (Office du tourisme et des congrès de Paris), « Public toilets in Paris » : plus de 400 sanisettes gratuites, gratuites depuis 2006, conçues par Patrick Jouin.
 11. Guides coréens sur la culture des toilettes publiques (gratuites et propres), dont Citygram Seoul, 2025.
+12. Ségrégation raciale des commodités publiques : *Reservation of Separate Amenities Act* (Afrique du Sud, 1953) ; Brenda S. A. Yeoh, *Contesting Space in Colonial Singapore: Power Relations and the Urban Built Environment*, Singapore University Press, 2003 (espaces publics coloniaux et race).

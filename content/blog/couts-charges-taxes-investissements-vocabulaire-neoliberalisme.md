@@ -79,6 +79,8 @@ Au-delà de ce cas, trois mécanismes reviennent.
 
 Un quatrième, plus récent, mérite d'être nommé : le **détournement du mot « investissement »**. Les baisses d'impôt pour les plus riches sont présentées comme un « investissement » et la réduction des dépenses sociales comme une « économie ». Ici, le mot est retourné : ce qui a un retour social devient une charge, et ce qui n'en a pas devient un investissement.
 
+Et il y a un cas extrême, où le mot « dette » a servi d'arme. En 1825, la France a exigé d'Haïti, tout juste indépendante, 150 millions de francs-or pour reconnaître sa souveraineté, sous menace de guerre ; réduite à 90 millions en 1838, cette rançon a été payée par des emprunts auprès de banques françaises, et l'endettement a pesé sur le pays jusqu'au XXe siècle. Le mot « dette » n'y désignait pas un engagement libre : il désignait une spoliation déguisée en obligation. Nommer juste, c'est aussi se demander qui a écrit la facture.
+
 ## 5. Ce que la science économique dit vraiment
 
 Le renversement ne tient pas devant les données.
@@ -149,3 +151,4 @@ Ces arbitrages se décident au budget, donc en politique. Ce que chaque parti pr
 - Multiplicateurs budgétaires par fonction de dépense : analyse comparative sur 33 pays de l'OCDE.
 - Distinction dépenses d'exploitation et dépenses d'investissement (OpEx, CapEx) et traitement comptable : Investopedia, Corporate Finance Institute.
 - Distinction taxe, redevance et prélèvement assimilé : Lexology et Mondaq (une redevance d'usage doit correspondre au coût du service).
+- Rançon de l'indépendance haïtienne : ordonnance de 1825 (150 millions de francs-or), réduite à 90 millions en 1838 ; *The New York Times*, « Haiti's Ransom » (2022) ; Piketty, Bonhomme et Schorr, *Reparations for Haiti* (2022).
