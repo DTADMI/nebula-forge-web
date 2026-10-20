@@ -33,6 +33,8 @@ La science dit le contraire. La psychologue Janet Hyde a passé en revue 46 mét
 
 Pourquoi ce mythe est-il si tenace ? Parce qu'il est utile. Deux espèces qui se méfient l'une de l'autre ne se solidarisent pas. C'est la division la plus rentable qui soit.
 
+Et cette division n'a pas toujours existé, ni partout sous cette forme. La sociologue Oyèrónkẹ́ Oyěwùmí a montré, dans *The Invention of Women* (1997), que la société yoruba, au Nigeria, organisait les rôles et les statuts par l'aînesse, la lignée et la communauté, non par le sexe biologique ; c'est la colonisation britannique du XIXe siècle qui a imposé une binarité rigide, en fixant les gens dans des catégories de « men » et « women » à travers ses lois, ses recensements et ses écoles. Le mythe des deux espèces n'est donc pas un fonds humain universel : c'est, pour une bonne part, une exportation coloniale, et une thèse qui reste débattue. La division a voyagé avec l'empire, et elle a servi, là comme ici, à gouverner et à extraire.
+
 > **Approfondir : l'hypothèse des similitudes de genre**
 >
 > Hyde (2005) synthétise 46 méta-analyses et conclut que les différences de genre sont, le plus souvent, faibles ou nulles. Les exceptions existent, mais elles sont spécifiques : certaines aptitudes motrices, certains aspects de la sexualité, quelques traits de personnalité. La leçon méthodologique est plus importante que le slogan : mesurer une différence ne dit rien de son origine, biologique, sociale, ou les deux, ni de son amplitude en contexte. Et un écart statistique moyen entre deux groupes ne dit rien non plus de la distance entre individus : la variation à l'intérieur de chaque groupe dépasse presque toujours la variation entre les groupes. C'est mathématiquement incompatible avec l'idée de deux espèces.
@@ -140,3 +142,4 @@ Le module CSGU, salaire à vie, et le logement garanti, dans notre [simulateur f
 - Scott, *Stranger Danger: Explaining Women's Fear of Crime*, Western Criminology Review.
 - Justice Canada, *An Estimation of the Economic Impact of Spousal Violence in Canada*, 2009 (7,4 G$, 220 $ par personne).
 - Silvia Federici, *Caliban et la sorcière*, 2004 ; Christine Delphy, *L'ennemi principal*, 1970 ; Monique Wittig, *La pensée straight*, 1992.
+- Oyèrónkẹ́ Oyěwùmí, *The Invention of Women: Making an African Sense of Western Gender Discourses*, University of Minnesota Press, 1997 (binarité de genre imposée par la colonisation britannique au Nigeria ; thèse débattue).

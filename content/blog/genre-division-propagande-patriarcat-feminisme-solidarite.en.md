@@ -12,6 +12,8 @@ Science says the opposite. The psychologist Janet Hyde reviewed 46 meta-analyses
 
 Why is this myth so tenacious? Because it is useful. Two species that distrust each other do not stand in solidarity. It is the most profitable division there is.
 
+And this division has not always existed, nor everywhere in this form. The sociologist Oyèrónkẹ́ Oyěwùmí showed, in *The Invention of Women* (1997), that Yoruba society, in Nigeria, organised roles and status by seniority, lineage and community, not by biological sex; it was 19th-century British colonisation that imposed a rigid binary, fixing people into categories of "men" and "women" through its laws, censuses and schools. The myth of the two species is therefore not a universal human given: it is, in good part, a colonial export, and a thesis that remains debated. The division travelled with empire, and it served, there as here, to govern and to extract.
+
 > **Go deeper: the gender similarities hypothesis**
 >
 > Hyde (2005) synthesises 46 meta-analyses and concludes that gender differences are, most often, small or nil. Exceptions exist, but they are specific: certain motor skills, certain aspects of sexuality, a few personality traits. The methodological lesson is more important than the slogan: measuring a difference says nothing about its origin (biological, social, or both) nor its magnitude in context. And an average statistical gap between two groups says nothing either about the distance between individuals: variation within each group almost always exceeds variation between groups. This is mathematically incompatible with the idea of "two species".
@@ -119,3 +121,4 @@ The CSGU module (lifetime wage) and guaranteed housing, in our [federal simulato
 - Scott, *Stranger Danger: Explaining Women's Fear of Crime*, Western Criminology Review.
 - Justice Canada, *An Estimation of the Economic Impact of Spousal Violence in Canada*, 2009 ($7.4bn, $220 per person).
 - Silvia Federici, *Caliban and the Witch*, 2004; Christine Delphy, *The Main Enemy*, 1970; Monique Wittig, *The Straight Mind*, 1992.
+- Oyèrónkẹ́ Oyěwùmí, *The Invention of Women: Making an African Sense of Western Gender Discourses*, University of Minnesota Press, 1997 (gender binary imposed by British colonisation in Nigeria; debated thesis).
