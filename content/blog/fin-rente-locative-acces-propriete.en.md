@@ -8,6 +8,8 @@ In *Les Misérables*, the Thénardiers rent Fantine a room, food and the "care" 
 
 The figures say it. In Montreal, land values and rents exploded while wages stagnated: rents rose by about 70% in ten years. Meanwhile, thousands of dwellings stay empty (see [our note on housing myths](/blog/mythes-logement-abordable-montreal)). The housing crisis is not a lack of roofs: it is an overflow of rent.
 
+And this rent has a colonial history that illuminates our own. In Ireland, in the 19th century, a handful of often absent owners, heirs to the confiscations and to British colonisation, drew rent from peasants who cultivated land they did not own; the Great Famine of 1845-1852 showed what a rent that keeps being demanded when food is lacking produces. The word thus covers two things that get confused: the rent of a roof and the rent of seized land. Taxing the second is what makes the first bearable.
+
 ## Ownership for everyone
 
 Singapore first: 90% owners. The state owns 90% of the land and builds, through the Housing and Development Board, three-quarters of the stock. Dwellings are sold on 99-year leases, financed by Central Provident Fund savings. The ownership rate reaches about 90%, one of the highest among market economies. The lesson: when land is public, homeownership becomes accessible to all.
@@ -85,4 +87,4 @@ The "housing" module of our [federal simulator](/simulateur-federal) models each
 
 ---
 
-**Sources**: City of Vancouver, *Empty Homes Tax* (3% of assessed value, 58% drop in vacant homes 2017-2023) · Government of British Columbia, *Speculation and Vacancy Tax* (99% of residents exempt) · *Housing Policies in Singapore* (ADB Institute, ~90% ownership, HDB) · *Growth with Equity: Land Value Capture in Singapore* (Phang, 90% public land) · *Social housing in Vienna* (socialhousing.wien) and IBA Wien (~60% in subsidised housing, ~40% social) · *How Vienna implements 5 pillars of housing* (ACASH, lease-to-purchase) · HSB (Swedish cooperatives) · Mondragon (cooperative construction) · Karl Marx, *Capital* (rent) · Henry George, *Progress and Poverty* (1879).
+**Sources**: City of Vancouver, *Empty Homes Tax* (3% of assessed value, 58% drop in vacant homes 2017-2023) · Government of British Columbia, *Speculation and Vacancy Tax* (99% of residents exempt) · *Housing Policies in Singapore* (ADB Institute, ~90% ownership, HDB) · *Growth with Equity: Land Value Capture in Singapore* (Phang, 90% public land) · *Social housing in Vienna* (socialhousing.wien) and IBA Wien (~60% in subsidised housing, ~40% social) · *How Vienna implements 5 pillars of housing* (ACASH, lease-to-purchase) · HSB (Swedish cooperatives) · Mondragon (cooperative construction) · Karl Marx, *Capital* (rent) · Henry George, *Progress and Poverty* (1879) · Land rent and colonisation: absentee ownership and the Irish Great Famine (1845-1852); literature on the Irish land question.
