@@ -110,6 +110,8 @@ L'étude post-RGPD de Bielova et al. (2025) montre que **88,2 % des bannières c
 
 Le rapport de l'Université de Cambridge (MCTD, 2023) issu du Nobel Prize Summit conclut : **la régulation actuelle est insuffisante par conception - elle traite les symptômes, pas la cause structurelle.**
 
+Et cette impuissance n'est pas une fatalité géographique. En Inde, l'Autorité centrale de protection des consommateurs a notifié en novembre 2023 des lignes directrices interdisant treize motifs de *dark patterns* nommés : faux rabais, paniers truqués, abonnements piégés, publicités déguisées en contenu. Un régulateur du Sud global a légiféré avant la plupart des pays du Nord. Cela ne suffit pas à renverser le rapport de force, mais cela déplace la question : ce n'est pas la technique qui manque, c'est la volonté politique, et elle existe aussi ailleurs.
+
 ---
 
 ## Mythe 6 : « Les dark patterns sont un phénomène récent. Avant, le capitalisme était plus éthique. »
@@ -333,6 +335,7 @@ Changer le modèle économique. Tout le reste est du sparadrap sur une hémorrag
 18. FTC (2023). *Amazon Prime Cancellation - Consumer Complaint Report.*
 19. CMA UK (2023). *Online Choice Architecture - Drip Pricing Investigation.*
 20. Corporate Europe Observatory (2023). *Big Tech Lobbying in the EU.*
+21. Inde : Central Consumer Protection Authority (2023). *Guidelines for Prevention and Regulation of Dark Patterns* (notifiées le 30 novembre 2023 ; treize motifs interdits).
 
 ---
 

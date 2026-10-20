@@ -89,6 +89,8 @@ Bielova et al.'s post-GDPR study (2025) shows **88.2% of cookie banners still fa
 
 3. **Regulators lack resources.** France's CNIL has 300 employees to monitor all digital services operating in France. Meta has 86,000 employees. This isn't a fight - it's David without a sling.
 
+And this impotence is not a geographical inevitability. In India, the Central Consumer Protection Authority notified guidelines in November 2023 banning thirteen named dark patterns: fake discounts, bait-and-switch baskets, trapped subscriptions, advertising disguised as content. A Global South regulator legislated before most Northern countries. This is not enough to reverse the balance of power, but it shifts the question: it is not technique that is lacking, it is political will, and it exists elsewhere too.
+
 ---
 
 ## Myth 6: "Dark Patterns Are Recent. Before, Capitalism Was More Ethical."
@@ -310,6 +312,7 @@ Change the economic model. Everything else is a band-aid on a hemorrhage.
 17. CMA UK (2023). *Online Choice Architecture - Drip Pricing Investigation.*
 18. CardLinx (2024). *Free Trial Conversion and Retention Report.*
 19. Forum on Information & Democracy (2026). *Structural Reform of the Online Advertising Market.*
+20. India: Central Consumer Protection Authority (2023). *Guidelines for Prevention and Regulation of Dark Patterns* (notified 30 November 2023; thirteen banned patterns).
 
 ---
 
