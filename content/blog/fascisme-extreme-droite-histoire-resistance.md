@@ -67,6 +67,8 @@ Ce n'est pas de la science-fiction, c'est l'histoire, d'Italie en 1922, d'Allema
 
 On a vaincu le fascisme, ce serait du passé. Or le fascisme est une tendance permanente du capitalisme en crise, pas un événement daté. Il renaît chaque fois que la gauche monte et que le capital panique. Les années 1930 ne sont pas une parenthèse, c'est un mode d'emploi.
 
+Et cette résistance a aussi une histoire africaine, que l'Europe oublie. Le 1er mars 1896, à Adwa, l'armée éthiopienne de Menelik II a écrasé la force italienne venue coloniser le pays : la première défaite écrasante d'une puissance européenne par une armée africaine à l'ère coloniale, et l'Italie a dû reconnaître l'indépendance éthiopienne. Quarante ans plus tard, quand Mussolini envahit de nouveau l'Éthiopie en 1935 et l'occupe en 1936, les Arbegnoch, les « patriotes », ont mené une guérilla antifasciste jusqu'à la libération de 1941. Le fascisme n'est ni mort en 1945, ni une affaire seulement européenne : il a été combattu par des peuples colonisés, et souvent avant que l'Europe ne s'en aperçoive.
+
 ### « C'est la colère légitime du peuple contre les élites »
 
 Les électeurs d'extrême droite seraient des gens en colère, légitimement, contre un système qui les abandonne. Or la colère est réelle et légitime, mais le fascisme la trahit. Il prend la colère contre l'exploitation et la redirige contre le bouc émissaire. Le fascisme ne combat pas les élites, il les sert, en détournant la colère du peuple loin de ses vrais exploiteurs.
@@ -114,4 +116,4 @@ Notre [simulateur fédéral](/simulateur-federal) modélise la redistribution qu
 
 ---
 
-**Sources** : Eco, *Ur-Fascism* (1995, 14 traits du « fascisme éternel ») · Lénine, *L'Impérialisme* et les analyses du fascisme comme réaction du capital · Gramsci, *Cahiers de prison* (hégémonie) · Trotsky, *La Lutte contre le fascisme* · Guérin, *Fascisme et grand capital* (1936) · Paxton, *Le Fascisme en action* (2004) · Mason, *Clear Bright Future* (2019, l'extrême droite contemporaine) · Stanley, *Comment fonctionne le fascisme* (2018).
+**Sources** : Eco, *Ur-Fascism* (1995, 14 traits du « fascisme éternel ») · Lénine, *L'Impérialisme* et les analyses du fascisme comme réaction du capital · Gramsci, *Cahiers de prison* (hégémonie) · Trotsky, *La Lutte contre le fascisme* · Guérin, *Fascisme et grand capital* (1936) · Paxton, *Le Fascisme en action* (2004) · Mason, *Clear Bright Future* (2019, l'extrême droite contemporaine) · Stanley, *Comment fonctionne le fascisme* (2018) · Bataille d'Adwa (1896) et résistance éthiopienne à l'occupation italienne (Arbegnoch, 1936-1941).

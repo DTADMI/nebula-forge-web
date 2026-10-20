@@ -42,6 +42,8 @@ Mutual aid is real, necessary and admirable. But it has *always* appeared where 
 
 It is no coincidence. It is a law: mutual aid blooms on the ruins of public services.
 
+And this law has no border. In Haiti, the *sòl*, and in West Africa, the *tontine* or *susu*, run a common fund among neighbours, without a bank, without capital, without collateral: each contributes, each receives in turn, and trust stands in for a contract. Documented since the 19th century, these institutions survived slavery, colonisation and centuries of banking exclusion, because official institutions never wanted the poor. They do not prove that communities can do without the state: they prove that when the state and the bank refuse, one must invent one's own currency of survival.
+
 > **Go deeper: Black mutual aid, born where the state excluded**
 >
 > In the United States, African American mutual aid was first built in church basements (collections for families excluded from public relief), in benevolent societies that pooled money for funerals, housing and health when white institutions refused, and in freedom schools. Historians and journals like *Nonprofit Quarterly* document it: these networks were not a "supplement" to the state, they *replaced* a state that excluded. In other words, mutual aid is not proof that "the community can manage on its own": it is proof that, when the state abandons people, it is the most excluded who must organise their own survival.
@@ -122,4 +124,4 @@ Both can be true at once. That is exactly the problem.
 > - [NFW glossary: charity industrial complex](/glossaire#charity-industrial-complex), [food banks](/glossaire#food-banks) and [philanthrocapitalism](/glossaire#philanthrocapitalism).
 > - [Nebula Forge: charity against rights](/blog/charite-depolitisation-democratie-services-publics).
 
-**Sources**: CUNY Chronicle / Ground Floor (2026) · Nonprofit Quarterly (2026) · Urban Affairs Review, Los Angeles Mutual Aid (2026) · Beeck Center, Georgetown (COVID-19 Mutual Aid) · Truthout (2025) · Food Banks Canada, HungerCount (2024) · Moisson Montréal (2025) · CBPP - Government Efficiency vs Charity · *Winners Take All*, Anand Giridharadas (2018)
+**Sources**: CUNY Chronicle / Ground Floor (2026) · Nonprofit Quarterly (2026) · Urban Affairs Review, Los Angeles Mutual Aid (2026) · Beeck Center, Georgetown (COVID-19 Mutual Aid) · Truthout (2025) · Food Banks Canada, HungerCount (2024) · Moisson Montréal (2025) · CBPP - Government Efficiency vs Charity · *Winners Take All*, Anand Giridharadas (2018) · Sòl (Haiti), tontine (Francophone West Africa), susu / sou-sou: rotating savings and credit associations (ROSCAs); Shirley Ardener, *Money-Go-Rounds: The Importance of Rotating Savings and Credit Associations for Women*, Berg, 1995.

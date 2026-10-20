@@ -49,6 +49,8 @@ This is not science fiction, it is history, from Italy in 1922, from Germany in 
 
 We defeated fascism, it is in the past. Yet fascism is a permanent tendency of capitalism in crisis, not a dated event. It is reborn whenever the left rises and capital panics. The 1930s are not a parenthesis, they are a manual.
 
+And this resistance also has an African history, which Europe forgets. On 1 March 1896, at Adwa, the Ethiopian army of Menelik II crushed the Italian force sent to colonise the country: the first crushing defeat of a European power by an African army in the colonial era, and Italy had to recognise Ethiopian independence. Forty years later, when Mussolini invaded Ethiopia again in 1935 and occupied it in 1936, the Arbegnoch, the "patriots", waged an anti-fascist guerrilla war until the liberation of 1941. Fascism was neither dead in 1945 nor a purely European affair: it was fought by colonised peoples, and often before Europe noticed.
+
 ### "It is the legitimate anger of the people against elites"
 
 Far-right voters would be people legitimately angry at a system that abandons them. Yet the anger is real and legitimate, but fascism betrays it. It takes the anger at exploitation and redirects it at the scapegoat. Fascism does not fight elites, it serves them, by diverting the people's anger away from its real exploiters.
@@ -96,4 +98,4 @@ Our [federal simulator](/simulateur-federal) models the redistribution that depr
 
 ---
 
-**Sources**: Eco, *Ur-Fascism* (1995, 14 traits of "eternal fascism") · Lenin, *Imperialism* and analyses of fascism as capital's reaction · Gramsci, *Prison Notebooks* (hegemony) · Trotsky, *The Struggle Against Fascism* · Guérin, *Fascism and Big Business* (1936) · Paxton, *The Anatomy of Fascism* (2004) · Mason, *Clear Bright Future* (2019, the contemporary far right) · Stanley, *How Fascism Works* (2018).
+**Sources**: Eco, *Ur-Fascism* (1995, 14 traits of "eternal fascism") · Lenin, *Imperialism* and analyses of fascism as capital's reaction · Gramsci, *Prison Notebooks* (hegemony) · Trotsky, *The Struggle Against Fascism* · Guérin, *Fascism and Big Business* (1936) · Paxton, *The Anatomy of Fascism* (2004) · Mason, *Clear Bright Future* (2019, the contemporary far right) · Stanley, *How Fascism Works* (2018) · Battle of Adwa (1896) and Ethiopian resistance to the Italian occupation (Arbegnoch, 1936-1941).
