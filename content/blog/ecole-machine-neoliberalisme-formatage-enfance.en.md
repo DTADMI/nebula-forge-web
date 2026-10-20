@@ -99,7 +99,7 @@ Freinet and Montessori pedagogies, next: the child as actor of their own learnin
 
 Democratic schools (Summerhill, Sudbury), again: children collectively decide the rules and curricula, a form of school self-management.
 
-And Paulo Freire, finally, with the pedagogy of the oppressed: against the "banking model" (where the pupil is a container to be filled), an education that emancipates and raises consciousness.
+And Paulo Freire, finally, with the pedagogy of the oppressed: against the "banking model" (where the pupil is a container to be filled), an education that emancipates and raises consciousness. His line was extended by the decolonial experiments that sought to tear school away from its formatting function. In Tanzania, Julius Nyerere published *Education for Self-Reliance* in 1967, denouncing the school inherited from British colonisation, designed to instil colonial values and produce candidates for wage labour rather than autonomous citizens. In Cuba, the 1961 literacy campaign mobilised hundreds of thousands of volunteers and drove illiteracy from 23.6% to under 4% in a single year: proof that a school can serve a project of popular emancipation rather than an assembly line.
 
 ## Un-enclosing childhood from the market
 
@@ -128,4 +128,4 @@ The "education" module and the reduction of working time, in our [federal simula
 
 ---
 
-**Sources**: Cubberley (cited in Larry Cuban, *Schools as Factories*, NEPC) · Jackson, *Life in Classrooms* (1968, "hidden curriculum") · Postman, *The Disappearance of Childhood* (1982) · Illich, *Deschooling Society* (1971) · Freire, *Pedagogy of the Oppressed* (1968, "banking model") · Foucault, *Discipline and Punish* (1975, disciplinary institutions) · Bourdieu & Passeron, *The Inheritors* (1964) · *A Scoping Review on the Hidden Curriculum in Education* · *From neoliberal policy to neoliberal pedagogy* (J. of Pedagogy) · *Agrarian roots? Debunking the myth of summer vacation* (PBS) · Zimmerman, *How schools got long summer breaks* (LA Times) · Gatto, *Dumbing Us Down* (1992).
+**Sources**: Cubberley (cited in Larry Cuban, *Schools as Factories*, NEPC) · Jackson, *Life in Classrooms* (1968, "hidden curriculum") · Postman, *The Disappearance of Childhood* (1982) · Illich, *Deschooling Society* (1971) · Freire, *Pedagogy of the Oppressed* (1968, "banking model") · Foucault, *Discipline and Punish* (1975, disciplinary institutions) · Bourdieu & Passeron, *The Inheritors* (1964) · *A Scoping Review on the Hidden Curriculum in Education* · *From neoliberal policy to neoliberal pedagogy* (J. of Pedagogy) · *Agrarian roots? Debunking the myth of summer vacation* (PBS) · Zimmerman, *How schools got long summer breaks* (LA Times) · Gatto, *Dumbing Us Down* (1992) · Nyerere, *Education for Self-Reliance* (1967, critique of the colonial school) · Cuban national literacy campaign (1961; illiteracy from 23.6% to 3.9%).

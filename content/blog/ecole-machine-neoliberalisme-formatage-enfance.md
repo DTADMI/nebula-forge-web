@@ -119,7 +119,7 @@ Les pédagogies Freinet et Montessori, ensuite : l'enfant acteur de son apprenti
 
 Les écoles démocratiques, encore, Summerhill, Sudbury : les enfants décident collectivement des règles et des programmes, une autogestion scolaire.
 
-Et Paulo Freire, enfin, avec la pédagogie des opprimés : contre le modèle bancaire, où l'élève est un récipient qu'on remplit, une éducation qui émancipe et qui conscientise.
+Et Paulo Freire, enfin, avec la pédagogie des opprimés : contre le modèle bancaire, où l'élève est un récipient qu'on remplit, une éducation qui émancipe et qui conscientise. Sa ligne a été prolongée par les expériences décoloniales qui ont voulu arracher l'école à sa fonction de formatage. En Tanzanie, Julius Nyerere publie en 1967 *Éducation pour l'autonomie* (*Education for Self-Reliance*), où il dénonce l'école héritée de la colonisation britannique, conçue pour inculquer les valeurs coloniales et produire des candidats au salariat plutôt que des citoyens autonomes. À Cuba, la campagne d'alphabétisation de 1961 mobilise des centaines de milliers de volontaires et fait chuter l'illettrisme de 23,6 % à moins de 4 % en un an : la preuve qu'une école peut servir un projet d'émancipation populaire plutôt qu'une chaîne de montage.
 
 ## Désenclaver l'enfance du marché
 
@@ -148,4 +148,4 @@ Le module « éducation » et la réduction du temps de travail, dans notre [sim
 
 ---
 
-**Sources** : Cubberley (cité dans Larry Cuban, *Schools as Factories*, NEPC) · Jackson, *Life in Classrooms* (1968, « curriculum caché ») · Postman, *The Disappearance of Childhood* (1982) · Illich, *Deschooling Society* (1971) · Freire, *Pedagogy of the Oppressed* (1968, « modèle bancaire ») · Foucault, *Surveiller et punir* (1975, institutions disciplinaires) · Bourdieu & Passeron, *Les Héritiers* (1964) · *A Scoping Review on the Hidden Curriculum in Education* · *From neoliberal policy to neoliberal pedagogy* (J. of Pedagogy) · *Agrarian roots? Debunking the myth of summer vacation* (PBS) · Zimmerman, *How schools got long summer breaks* (LA Times) · Gatto, *Dumbing Us Down* (1992).
+**Sources** : Cubberley (cité dans Larry Cuban, *Schools as Factories*, NEPC) · Jackson, *Life in Classrooms* (1968, « curriculum caché ») · Postman, *The Disappearance of Childhood* (1982) · Illich, *Deschooling Society* (1971) · Freire, *Pedagogy of the Oppressed* (1968, « modèle bancaire ») · Foucault, *Surveiller et punir* (1975, institutions disciplinaires) · Bourdieu & Passeron, *Les Héritiers* (1964) · *A Scoping Review on the Hidden Curriculum in Education* · *From neoliberal policy to neoliberal pedagogy* (J. of Pedagogy) · *Agrarian roots? Debunking the myth of summer vacation* (PBS) · Zimmerman, *How schools got long summer breaks* (LA Times) · Gatto, *Dumbing Us Down* (1992) · Nyerere, *Education for Self-Reliance* (1967, critique de l'école coloniale) · Campagne nationale d'alphabétisation cubaine (1961 ; illettrisme de 23,6 % à 3,9 %).

@@ -71,9 +71,9 @@ La leçon est simple : l'obéissance à la loi ne devrait jamais être une sourc
 
 > **Approfondir : la vénalité des offices, ou la taxe privée sur l'obéissance**
 >
-> Ce n'est pas nouveau. Sous l'Ancien Régime, la vénalité des offices faisait de la justice et de l'administration des propriétés privées, achetées et revendues, d'où une taxe privée sur chaque démarche. La Révolution l'abolit en 1789 pour dé-marchandiser l'État. Réintroduire des intermédiaires privés obligatoires, notaires imposés, comptables, agréés, c'est réinventer la vénalité à petite échelle. La règle « ce que l'État impose, l'État le fournit » est donc un héritage républicain, pas une utopie.
+> Ce n'est pas une invention européenne. Partout où un État a voulu lever ce qu'il imposait sans en assumer le coût, il a vendu le droit de le faire. Sous l'Ancien Régime, la vénalité des offices faisait de la justice et de l'administration des propriétés privées, achetées et revendues, d'où une taxe privée sur chaque démarche, abolie en 1789. L'Empire ottoman pratiquait l'iltizam, l'affermage de l'impôt au plus offrant, le mültezim se remboursant sur les paysans jusqu'aux réformes du Tanzimat. En Inde, sous la colonisation britannique, le Permanent Settlement de 1793 a fait des collecteurs d'impôt, les zamindars, des propriétaires héréditaires prélevant la rente sur les cultivateurs, jusqu'aux abolitions de l'après-indépendance. Chaque fois, la même opération : l'État impose, un intermédiaire privé encaisse l'obéissance. Réintroduire des notaires imposés, des comptables, des « agréés », c'est réinventer cette vénalité à petite échelle. La règle « ce que l'État impose, l'État le fournit » est un héritage, pas une utopie.
 >
-> - Vénalité des offices (France, Ancien Régime ; abolition en 1789) ; Autorité de la concurrence, avis 25-A-09 (2025, professions réglementées).
+> - Vénalité des offices (France, Ancien Régime ; abolition en 1789) ; iltizam ottoman (affermage de l'impôt, abolition au Tanzimat, 1856) ; Permanent Settlement (Bengale, 1793) et abolitions des zamindari (Inde, années 1950) ; Autorité de la concurrence, avis 25-A-09 (2025, professions réglementées).
 
 ## Explorez dans le simulateur
 

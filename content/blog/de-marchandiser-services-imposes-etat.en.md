@@ -52,9 +52,9 @@ The lesson is simple: obeying the law should never be a source of profit. When t
 
 > **Go deeper: the venality of offices, or the private tax on obedience**
 >
-> This is nothing new. Under the Ancien Régime, the venality of offices turned justice and administration into private property, bought and resold, hence a private tax on every procedure. The Revolution abolished it in 1789 to decommodify the state. Reintroducing mandatory private intermediaries, imposed notaries, accountants, accredited agents, is reinventing venality on a small scale. The rule "what the state imposes, the state provides" is therefore a republican inheritance, not a utopia.
+> This is not a European invention. Wherever a state has wanted to levy what it imposed without bearing the cost, it has sold the right to do so. Under the Ancien Régime, the venality of offices turned justice and administration into private property, bought and resold, hence a private tax on every procedure, abolished in 1789. The Ottoman Empire practised *iltizam*, the farming of tax collection to the highest bidder, the *mültezim* recouping it from the peasants until the Tanzimat reforms. In colonial India, the Permanent Settlement of 1793 turned tax collectors, the zamindars, into hereditary proprietors drawing rent from cultivators, until the abolitions of the post-independence era. Each time, the same operation: the state imposes, a private intermediary pockets the obedience. Reintroducing mandatory notaries, accountants and "accredited agents" is reinventing that venality on a small scale. The rule "what the state imposes, the state provides" is an inheritance, not a utopia.
 >
-> - Venality of offices (France, Ancien Régime; abolished 1789); French Competition Authority, opinion 25-A-09 (2025, regulated professions).
+> - Venality of offices (France, Ancien Régime; abolished 1789); Ottoman *iltizam* (tax farming, abolished in the Tanzimat, 1856); Permanent Settlement (Bengal, 1793) and zamindari abolition (India, 1950s); French Competition Authority, opinion 25-A-09 (2025, regulated professions).
 
 ## Explore in the simulator
 

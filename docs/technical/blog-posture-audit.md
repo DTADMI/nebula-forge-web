@@ -31,6 +31,20 @@ Il compte, par note publiée (la note de posture elle-même est exclue) :
 | Exemple hors Occident | Afrique, Asie, Amérique latine, Caraïbes, peuples autochtones, cas nommés (Haïti, Brésil, Chili, Kerala, Rojava, Mondragón, zapatistes, etc.) |
 | Exemple historique large | XVIe à XIXe siècle, dates antérieures à 1900, Antiquité, Moyen Âge |
 
+## Résultat du 2026-10-19 (156 notes)
+
+| Indicateur | Taux |
+| --- | --- |
+| Débusquage réfutatif | **10,3 %** (16/156) |
+| Vocabulaire matérialiste | **79,5 %** (124/156) |
+| Vocabulaire anti-impérialiste / décolonial | **57,7 %** (90/156) |
+| Exemple hors Occident | **44,9 %** (70/156) |
+| Exemple historique large | **47,4 %** (74/156) |
+
+Notes encore sans au moins un marqueur (matérialiste, anti-impérialiste, hors-Occident) : **113**.
+
+**Avertissement de lecture sur le débusquage.** Le taux passe de 60,8 % à 10,3 %, mais ce n'est pas une chute de la réfutation : c'est en partie un **effet du passage de voix** du 2026-10-18/19. La passe de style a ramené des blocs mécaniques « Ce qu'on nous dit / La réalité », répétés à l'identique sur chaque mythe, dans la prose (par exemple sur `mythes-logement-abordable-montreal`). L'argument reste, l'étiquette disparaît. C'est un arbitrage assumé entre le patron de débusquage et la règle de voix humaine ; l'outil compte une forme, pas une présence. Il faut donc relire, pas conclure.
+
 ## Résultat du 2026-10-08 (120 notes)
 
 | Indicateur | Taux |
