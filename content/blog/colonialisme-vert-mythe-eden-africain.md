@@ -39,6 +39,8 @@ Ce mécanisme a un nom dans la littérature scientifique : le *green grabbing*, 
 
 Sous couvert de solutions gagnant-gagnant, la conservation pilotée par le marché déplace la question : la nature devient une marchandise à protéger, et les populations locales deviennent des obstacles à écarter.
 
+Ce que le *green grabbing* redistribue, ce n'est pas la nature : c'est la propriété. La terre passe des communautés à l'État, aux ONG et aux fonds de compensation, et cette nouvelle propriété s'échange, se loue et se valorise comme un capital. On ne protège pas la forêt : on change de propriétaire, en gardant les mêmes exclus.
+
 ## Les réfugiés de la conservation
 
 L'ampleur est massive. Le journaliste Mark Dowie parle de *conservation refugees*, réfugiés de la conservation : des millions de personnes déplacées partout où l'on a décrété que l'humain devait disparaître d'espaces sauvages. Le phénomène ne se limite pas à l'Afrique : il touche l'Asie, l'Amérique latine, et frappe d'abord les peuples autochtones.

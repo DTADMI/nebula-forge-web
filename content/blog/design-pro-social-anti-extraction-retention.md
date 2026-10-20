@@ -114,6 +114,8 @@ Niantic (Pokemon GO) a démontré que les joueurs participent à des actions civ
 
 > Tu ne peux pas construire pour la joie quand ton salaire dépend de la rétention. Le design pro-social n'est pas un choix éthique individuel - c'est un choix structurel qui n'est possible que dans une structure non-extractive.
 
+Et cette idée n'est pas neuve, ni occidentale. Prenons un système d'eau qui a fait vivre des villes entières sans pompe ni énergie fossile : les qanats de l'Iran, hérités de l'Antiquité, des tunnels souterrains qui captent les nappes des vallées et conduisent l'eau par gravité sur des kilomètres. Leur génie est exactement l'inverse de l'optimisation extractive : on garde l'eau sous terre, hors du soleil et du vent, pour que presque rien ne s'évapore, et la communauté gère l'ouvrage collectivement, avec un entretien régulier, pendant des siècles. Ce design-là ne cherchait pas à retenir l'attention : il cherchait à retenir l'eau, et à la rendre à celles et ceux qui en avaient besoin.
+
 ---
 
 > **Approfondir : les mécaniques de rétention, de Fogg à Eyal**
@@ -158,4 +160,4 @@ Le design pro-social n'est pas un nice-to-have éthique. C'est la seule réponse
 6. Deci & Ryan (2000). Self-Determination Theory. American Psychologist.
 7. Dunbar, R. (1992). Neocortex Size and Group Size. J. Human Evolution.
 8. QuestHunt Pro-Social Design Strategy + Final Report (2026).
-9. Platform Cooperativism Consortium. platform.coop
+9. Platform Cooperativism Consortium · Qanats d'Iran (UNESCO, *The Persian Qanat*, patrimoine mondial) : tunnels souterrains par gravité, gestion communautaire, réduction de l'évaporation. platform.coop

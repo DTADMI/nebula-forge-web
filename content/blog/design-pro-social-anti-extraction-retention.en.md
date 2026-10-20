@@ -77,6 +77,8 @@ Algorithmic personalization exists to maximize dwell time, not to help. YouTube 
 
 > You can't build for joy when your salary depends on retention. Pro-social design isn't an individual ethical choice - it's a structural choice only possible in a non-extractive structure.
 
+And this idea is neither new nor Western. Take a water system that kept whole cities alive without pumps or fossil energy: the qanats of Iran, inherited from antiquity, underground tunnels that tap the aquifers of the valleys and carry water by gravity for kilometres. Their genius is exactly the opposite of extractive optimisation: the water is kept underground, away from sun and wind, so that almost nothing evaporates, and the community manages the work collectively, with regular maintenance, for centuries. That design did not seek to hold attention: it sought to hold water, and to return it to those who needed it.
+
 ---
 
 > **Go deeper: retention mechanics, from Fogg to Eyal**
@@ -110,4 +112,4 @@ Pro-social design isn't an ethical nice-to-have. It's the only coherent structur
 
 > When your business model forces you to make your product more addictive, you don't have a design problem. You have a business model problem. And it won't be solved by a more ethical designer - it's solved by changing who owns the company.
 
-**Sources**: Cook et al. 2016, 2022; Kaufman & Flanagan 2015; Niantic 2019-2024; Scannell & Gifford 2010; Deci & Ryan 2000; Dunbar 1992; QuestHunt Pro-Social docs 2026; Platform Cooperativism Consortium.
+**Sources**: Cook et al. 2016, 2022; Kaufman & Flanagan 2015; Niantic 2019-2024; Scannell & Gifford 2010; Deci & Ryan 2000; Dunbar 1992; QuestHunt Pro-Social docs 2026; Platform Cooperativism Consortium · Qanats of Iran (UNESCO, *The Persian Qanat*, World Heritage): underground tunnels by gravity, community management, reduced evaporation.

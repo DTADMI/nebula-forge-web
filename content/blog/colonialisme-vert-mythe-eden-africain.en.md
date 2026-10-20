@@ -26,6 +26,8 @@ This mechanism has a name in the scientific literature: green grabbing. Research
 
 Under the guise of win-win solutions, market-driven conservation shifts the question: nature becomes a commodity to be protected, and local populations become obstacles to be removed.
 
+What green grabbing redistributes is not nature: it is property. Land passes from communities to the state, to NGOs and to offset funds, and this new property is traded, leased and valued as capital. One does not protect the forest: one changes the owner, keeping the same excluded.
+
 ## Conservation refugees
 
 The scale is massive. The journalist Mark Dowie speaks of conservation refugees: millions of people displaced wherever it was decreed that humans must disappear from wild spaces. The phenomenon is not limited to Africa: it affects Asia, Latin America, and hits Indigenous peoples first.

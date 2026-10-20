@@ -36,14 +36,16 @@ Il compte, par note publiée (la note de posture elle-même est exclue) :
 | Indicateur | Taux |
 | --- | --- |
 | Débusquage réfutatif | **10,3 %** (16/156) |
-| Vocabulaire matérialiste | **87,2 %** (136/156) |
-| Vocabulaire anti-impérialiste / décolonial | **70,5 %** (110/156) |
-| Exemple hors Occident | **56,4 %** (88/156) |
-| Exemple historique large | **57,1 %** (89/156) |
+| Vocabulaire matérialiste | **89,1 %** (139/156) |
+| Vocabulaire anti-impérialiste / décolonial | **71,8 %** (112/156) |
+| Exemple hors Occident | **60,9 %** (95/156) |
+| Exemple historique large | **60,9 %** (95/156) |
 
-Notes encore sans au moins un marqueur (matérialiste, anti-impérialiste, hors-Occident) : **88**.
+Notes encore sans au moins un marqueur (matérialiste, anti-impérialiste, hors-Occident) : **80**.
 
 **Correctif de mesure (2026-10-19).** Les mots-clés étaient bornés avec `\b`, qui en JavaScript est **ASCII** : une lettre accentuée y est un non-mot. Conséquence, plusieurs mots-clés ne pouvaient **jamais** matcher, ni en fin de mot (`propriété`, `salarié`, `souveraineté`), ni au début (`Éthiopie`, `Égypte`, `Algérie`). Les bornes sont désormais calculées sur les lettres et chiffres Unicode (`(?<![\p{L}\p{N}])…(?![\p{L}\p{N}])`, drapeau `u`). Le correctif fait monter le matérialiste de 84,0 % à 85,9 %, l'anti-impérialiste de 67,3 % à 67,9 % et le hors-Occident de 51,9 % à 53,2 % : c'étaient des notes déjà conformes que l'outil ne voyait pas. Il retire aussi des **faux positifs** : l'accent servait de borne en ASCII, donc « rente » était compté dans « cohérente » ou « différente ». La mesure s'ajuste donc dans les deux sens, vers le vrai.
+
+**Deuxième correctif (historique).** Le motif `HISTORICAL` n'avait pas le drapeau `i` : « L'Antiquité » en début de phrase ne matchait pas `antiquit`, et la même cécité frappait tout marqueur en capitale. Le drapeau est ajouté ; l'historique passe de 59,0 % à 60,9 %.
 
 **Avertissement de lecture sur le débusquage.** Le taux passe de 60,8 % à 10,3 %, mais ce n'est pas une chute de la réfutation : c'est en partie un **effet du passage de voix** du 2026-10-18/19. La passe de style a ramené des blocs mécaniques « Ce qu'on nous dit / La réalité », répétés à l'identique sur chaque mythe, dans la prose (par exemple sur `mythes-logement-abordable-montreal`). L'argument reste, l'étiquette disparaît. C'est un arbitrage assumé entre le patron de débusquage et la règle de voix humaine ; l'outil compte une forme, pas une présence. Il faut donc relire, pas conclure.
 
