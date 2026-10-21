@@ -136,7 +136,7 @@ And the next time someone presents a cursed artist as proof that genius is born 
 - Susan Sontag, *Illness as Metaphor* (1978) and *AIDS and Its Metaphors* (1989). ([Open Library](https://openlibrary.org/works/OL496481W))
 - Arnold Hauser, *The Social History of Art*, 1951.
 - Linda Nochlin, *Why Have There Been No Great Women Artists?*, 1971. ([Open Library](https://openlibrary.org/works/OL1716621W))
-- Naomi Wolf, *The Beauty Myth*, 1990.
+- Naomi Wolf, *The Beauty Myth*, 1990. ([Open Library](https://openlibrary.org/works/OL3348658W))
 - Pierre Bourdieu, *The Rules of Art*, 1992. ([Open Library](https://openlibrary.org/works/OL38053429W))
 - Raymond Williams, *Culture and Society*, 1958.
 - Janet Wolff, *The Social Production of Art*, 1981. ([Open Library](https://openlibrary.org/works/OL3105567W))

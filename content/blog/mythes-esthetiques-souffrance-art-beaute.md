@@ -137,7 +137,7 @@ Et la prochaine fois qu'on vous présente un·e artiste maudit·e comme preuve q
 - Susan Sontag, *La Maladie comme métaphore* (1978) et *Le Sida et ses métaphores* (1989).
 - Arnold Hauser, *Histoire sociale de l'art et de la littérature*, 1951.
 - Linda Nochlin, *Why Have There Been No Great Women Artists?*, 1971. ([Open Library](https://openlibrary.org/works/OL1716621W))
-- Naomi Wolf, *The Beauty Myth*, 1990.
+- Naomi Wolf, *The Beauty Myth*, 1990. ([Open Library](https://openlibrary.org/works/OL3348658W))
 - Pierre Bourdieu, *Les Règles de l'art*, 1992.
 - Raymond Williams, *Culture and Society*, 1958.
 - Janet Wolff, *The Social Production of Art*, 1981. ([Open Library](https://openlibrary.org/works/OL3105567W))
