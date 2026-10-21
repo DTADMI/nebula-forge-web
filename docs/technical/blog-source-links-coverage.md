@@ -13,52 +13,52 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 288 |
-| Coverage | 19.2 % |
+| Entries with a link | 335 |
+| Coverage | 22.3 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
 
 | Note | Unlinked | Total |
 | --- | --- | --- |
-| `therapie-injonction-individualisante-neoliberalisme` | 69 | 72 |
-| `medecine-brevets-vivant-colonialisme-imperialisme` | 47 | 47 |
-| `pourquoi-voter-contre-ses-interets` | 32 | 32 |
-| `hygiene-du-savoir-secrets-recherche-democratisation` | 31 | 31 |
-| `prix-communaute-vulnerabilite-inconvenient-dilemme-herisson` | 20 | 20 |
-| `black-capitalism-critique-capitalisme-racial-cooperatives` | 18 | 18 |
+| `therapie-injonction-individualisante-neoliberalisme` | 59 | 72 |
+| `medecine-brevets-vivant-colonialisme-imperialisme` | 43 | 47 |
+| `pourquoi-voter-contre-ses-interets` | 31 | 32 |
+| `hygiene-du-savoir-secrets-recherche-democratisation` | 28 | 31 |
+| `prix-communaute-vulnerabilite-inconvenient-dilemme-herisson` | 19 | 20 |
 | `syndicalisme-histoire-mythes-strategies-gauche` | 17 | 26 |
+| `black-capitalism-critique-capitalisme-racial-cooperatives` | 17 | 18 |
 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | 17 | 17 |
-| `angles-morts-liberalisme-colonial-imperialisme` | 17 | 17 |
 | `legende-colibri-critique-individualisme-action-collective` | 17 | 17 |
 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | 16 | 19 |
 | `cheque-education-marchandisation-communs-ecole` | 16 | 18 |
-| `identite-personnalite-continuite-memoire-thesee-ia` | 16 | 16 |
+| `angles-morts-liberalisme-colonial-imperialisme` | 16 | 17 |
 | `simulateur-v4-redistribution-quebec-canada` | 16 | 16 |
 | `proliferation-recits-vengeance-art-tissu-social` | 15 | 26 |
-| `citoyennete-vs-nationalite-residence` | 15 | 21 |
-| `art-transgressif-recuperation-extreme-droite` | 15 | 19 |
 | `pouvoirs-prives-ville-entreprise-cheque-repas` | 15 | 18 |
 | `elections-quebec-2026-climat-premieres-nations` | 15 | 15 |
 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | 15 | 15 |
 | `fin-rente-locative-acces-propriete` | 15 | 15 |
 | `monstres-decheance-nationalite-justice-punitive` | 15 | 15 |
-| `rassembler-eduquer-organiser-echecs-mouvements-gauche` | 15 | 15 |
 | `rent-to-own-location-vente-predation-credit-alternatives` | 15 | 15 |
 | `salaire-a-la-qualification-friot` | 15 | 15 |
+| `citoyennete-vs-nationalite-residence` | 14 | 21 |
+| `art-transgressif-recuperation-extreme-droite` | 14 | 19 |
+| `rassembler-eduquer-organiser-echecs-mouvements-gauche` | 14 | 15 |
 | `charite-depolitisation-democratie-services-publics` | 14 | 14 |
-| `ecole-machine-neoliberalisme-formatage-enfance` | 14 | 14 |
 | `encadrement-loyers-rendement-proprietaire-solutions-monde` | 14 | 14 |
-| `neoliberalisme-diviser-regner-astuces-systemiques-solutions` | 14 | 14 |
-| `non-monogamie-ethique-polyamour-anarchie-relationnelle` | 14 | 14 |
 | `enclosure-communs-vol-revente-legislation-neoliberalisme` | 13 | 20 |
+| `identite-personnalite-continuite-memoire-thesee-ia` | 13 | 16 |
+| `ecole-machine-neoliberalisme-formatage-enfance` | 13 | 14 |
+| `neoliberalisme-diviser-regner-astuces-systemiques-solutions` | 13 | 14 |
 | `avant-capitalisme-archeologie-du-possible-economie-morale` | 13 | 13 |
-| `business-bien-etre-developpement-personnel-gourous` | 13 | 13 |
 | `pq-au-pouvoir-consequences-probables-quebec` | 13 | 13 |
-| `ascendance-bookworm-critique-isekai-capitalisme` | 12 | 12 |
-| `fausses-solutions-verdissage-capitalisme-vert` | 12 | 12 |
+| `non-monogamie-ethique-polyamour-anarchie-relationnelle` | 12 | 14 |
+| `business-bien-etre-developpement-personnel-gourous` | 12 | 13 |
 | `mythe-nature-humaine-egoisme-cooperation-altruisme` | 12 | 12 |
 | `pensee-essentialisante-xenophobie-ia` | 12 | 12 |
-| `rehabiliter-ne-pas-savoir` | 12 | 12 |
-| `bien-banal-bonne-action-contenu-recit-humanite-mauvaise` | 11 | 11 |
+| `ascendance-bookworm-critique-isekai-capitalisme` | 11 | 12 |
+| `rehabiliter-ne-pas-savoir` | 11 | 12 |
+| `colonialisme-peuplement-terres-volees-land-back-decolonisation` | 11 | 11 |
+| `distillation-ia-hypocrisie-capitaliste-imperialiste` | 11 | 11 |
 

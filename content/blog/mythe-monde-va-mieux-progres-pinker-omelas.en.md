@@ -144,7 +144,7 @@ And if they have no answer at all, it's because they've never looked under the w
 > - [Nebula Forge: GDP, a bad indicator](/blog/pib-absurdite-indicateur-croissance-bien-etre), [imperialism and plunder](/blog/imperialisme-guerre-pillage-domination) and [degrowth and green growth](/blog/climat-ecosocialisme-transition).
 
 **Sources**:
-- Steven Pinker, *Enlightenment Now: The Case for Reason, Science, Humanism, and Progress*, Viking, 2018.
+Steven Pinker, *Enlightenment Now: The Case for Reason, Science, Humanism, and Progress*, Viking, 2018.
 - *Waiting for Steven Pinker's Enlightenment*, The Nation, March 2018 (detailed critique by David A. Bell).
 - *Steven Pinker's Misguided Optimism*, The New Republic, March 2018 (critique by Samuel Moyn).
 - *When Truth and Reason Are No Longer Enough*, The Atlantic, April 2018.
@@ -155,4 +155,4 @@ And if they have no answer at all, it's because they've never looked under the w
 - Immanuel Kant, *The Conflict of the Faculties* (section on progress), 1798.
 - E.P. Thompson, *The Making of the English Working Class*, 1963.
 - Jason Hickel, *The Divide: A Brief Guide to Global Inequality and its Solutions*, 2017.
-- Silvia Federici, *Caliban and the Witch: Women, the Body and Primitive Accumulation*, 2004.
+- Silvia Federici, *Caliban and the Witch: Women, the Body and Primitive Accumulation*, 2004. ([DOI 10.1093/occmed/kqz016](https://doi.org/10.1093/occmed/kqz016))
