@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 657 |
-| Coverage | 43.8 % |
+| Entries with a link | 669 |
+| Coverage | 44.6 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -23,11 +23,9 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | --- | --- | --- |
 | `therapie-injonction-individualisante-neoliberalisme` | 26 | 72 |
 | `medecine-brevets-vivant-colonialisme-imperialisme` | 16 | 47 |
-| `pourquoi-voter-contre-ses-interets` | 16 | 32 |
-| `cheque-education-marchandisation-communs-ecole` | 15 | 18 |
 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | 15 | 15 |
-| `monstres-decheance-nationalite-justice-punitive` | 14 | 15 |
 | `encadrement-loyers-rendement-proprietaire-solutions-monde` | 14 | 14 |
+| `pourquoi-voter-contre-ses-interets` | 13 | 32 |
 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | 13 | 19 |
 | `legende-colibri-critique-individualisme-action-collective` | 13 | 17 |
 | `rassembler-eduquer-organiser-echecs-mouvements-gauche` | 13 | 15 |
@@ -47,9 +45,11 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `bien-banal-bonne-action-contenu-recit-humanite-mauvaise` | 11 | 11 |
 | `distillation-ia-hypocrisie-capitaliste-imperialiste` | 11 | 11 |
 | `eco-regions-bassins-versants-divisions-territoriales` | 11 | 11 |
+| `cheque-education-marchandisation-communs-ecole` | 10 | 18 |
 | `angles-morts-liberalisme-colonial-imperialisme` | 10 | 17 |
 | `identite-personnalite-continuite-memoire-thesee-ia` | 10 | 16 |
 | `fin-rente-locative-acces-propriete` | 10 | 15 |
+| `monstres-decheance-nationalite-justice-punitive` | 10 | 15 |
 | `avant-capitalisme-archeologie-du-possible-economie-morale` | 10 | 13 |
 | `colonialisme-peuplement-terres-volees-land-back-decolonisation` | 10 | 11 |
 | `autonomie-alimentaire-souverainete-agriculture` | 10 | 10 |
