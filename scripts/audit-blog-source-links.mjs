@@ -15,6 +15,19 @@
  * high would block every content commit for pre-existing debt. The intended path
  * is to raise coverage first, then promote this to a gate in `pnpm check:blog`.
  *
+ * Format note (2026-10-19): a DOI counts as a link whether the entry writes
+ * `doi:` (colon) or `DOI 10.…` (space, as most of the corpus does). The first
+ * regex required the colon and silently ignored 28 entries that were already
+ * reachable; the check now accepts both. This mirrors the four measurement fixes
+ * documented in blog-posture-audit.md: the tool must see what is written.
+ *
+ * Scale: at the 2026-10-19 baseline, the report covers 1 501 entries across
+ * 158 notes, 219 with a link (14,6 %) and 1 282 without. Most of the gap is plain
+ * citations (books, journal articles, media pieces) that need a verified URL, not
+ * a mechanical transform: adding a link for an invented or guessed address is
+ * forbidden, so closing the gap is a note-by-note research job. Notes with the
+ * most unlinked entries are listed first in the generated report.
+ *
  * Usage:
  *   node scripts/audit-blog-source-links.mjs               # summary + worst notes
  *   node scripts/audit-blog-source-links.mjs --json        # machine-readable
@@ -38,7 +51,7 @@ function sourceFooter(text) {
 function hasLink(entry) {
   if (/\]\(\s*https?:\/\//iu.test(entry)) return true;
   if (/https?:\/\//iu.test(entry)) return true;
-  if (/\bdoi:\s*10\.\d{4,9}\//iu.test(entry)) return true;
+  if (/\bdoi\b\s*:?\s*10\.\d{4,9}\//iu.test(entry)) return true;
   return false;
 }
 
