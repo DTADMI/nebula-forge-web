@@ -61,6 +61,8 @@ The myth does not stop at art. It extends to the body itself -- particularly wom
 
 **Dieting and thinness culture.** The most widespread form of this aesthetic violence is undoubtedly the most banal: food restriction. Millions of people -- mostly women -- spend their lives fighting their own bodies, counting calories, depriving themselves, hating themselves for not matching a thinness norm that is in no way "natural" (beauty standards have varied massively across eras and cultures). Eating disorders -- anorexia, bulimia -- are the logical endpoint of this internalized war.
 
+**Skin whitening.** And this war on the body has a colour, inherited from colonisation. Under the British empire, racial classifications installed in India, and elsewhere in the South, an aesthetic hierarchy that placed light skin at the top of the scale: the lighter one was, the closer to power. Industry took over, and still sells "lightening" creams to entire markets, with names that promise social advancement. Suffering here is racialised: it is not only one's body that is asked to be corrected, it is one's place in the colonial order, internalised as a beauty ideal.
+
 ## 4. Who benefits from the myth?
 
 All these myths have one thing in common: they transform social violence into individual destiny.
@@ -141,4 +143,4 @@ And the next time someone presents a cursed artist as proof that genius is born 
 - Dorothy Ko, *Cinderella's Sisters: A Revisionist History of Footbinding*, 2005.
 - Valerie Steele, *The Corset: A Cultural History*, 2001.
 - Kathy Davis, *Dubious Equalities and Embodied Differences: Cultural Studies on Cosmetic Surgery*, 2003.
-- Michel Foucault, *Discipline and Punish* (1975) and *The History of Sexuality* (1976-1984) for the disciplinary construction of the body.
+- Michel Foucault, *Discipline and Punish* (1975) and *The History of Sexuality* (1976-1984) for the disciplinary construction of the body · Colourism and the colonial aesthetic hierarchy in India (British racial classifications, skin-lightening creams): *The Colonial Stain: British Rule and the Enduring Legacy of Colorism in India*, 2026.

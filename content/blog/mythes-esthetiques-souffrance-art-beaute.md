@@ -62,6 +62,8 @@ Le mythe ne s'arrête pas à l'art. Il s'étend au corps lui-même - en particul
 
 **Les régimes et la culture de la minceur.** La forme la plus répandue de cette violence esthétique est sans doute la plus banale : la restriction alimentaire. Des millions de personnes - majoritairement des femmes - passent leur vie à lutter contre leur propre corps, à compter des calories, à se priver, à se haïr de ne pas correspondre à une norme de minceur qui n'a rien de « naturel » (les canons de beauté ont varié massivement selon les époques et les cultures). Les troubles du comportement alimentaire - anorexie, boulimie - sont l'aboutissement logique de cette guerre intériorisée.
 
+**Le blanchiment de la peau.** Et cette guerre du corps a une couleur, héritée de la colonisation. Sous l'empire britannique, les classifications raciales ont installé en Inde, et ailleurs dans le Sud, une hiérarchie esthétique qui plaçait la peau claire en haut de l'échelle : plus on était clair, plus on se rapprochait du pouvoir. L'industrie a pris le relais, et vend encore des crèmes « éclaircissantes » à des marchés entiers, avec des noms qui promettent la promotion sociale. La souffrance est ici racialisée : ce n'est pas seulement son corps qu'on demande de corriger, c'est sa place dans l'ordre colonial, intériorisée en idéal de beauté.
+
 ## 4. À qui profite le mythe ?
 
 Tous ces mythes ont un point commun : ils transforment des violences sociales en destins individuels.
@@ -142,4 +144,4 @@ Et la prochaine fois qu'on vous présente un·e artiste maudit·e comme preuve q
 - Dorothy Ko, *Cinderella's Sisters: A Revisionist History of Footbinding*, 2005.
 - Valerie Steele, *The Corset: A Cultural History*, 2001.
 - Kathy Davis, *Dubious Equalities and Embodied Differences: Cultural Studies on Cosmetic Surgery*, 2003.
-- Michel Foucault, *Surveiller et punir* (1975) et *Histoire de la sexualité* (1976-1984) pour la construction disciplinaire du corps.
+- Michel Foucault, *Surveiller et punir* (1975) et *Histoire de la sexualité* (1976-1984) pour la construction disciplinaire du corps · Colorisme et hiérarchie esthétique coloniale en Inde (classifications raciales britanniques, crèmes éclaircissantes) : *The Colonial Stain: British Rule and the Enduring Legacy of Colorism in India*, 2026.
