@@ -15,6 +15,7 @@ This blog uses precise words, because naming is the first political act. This le
 - **Everyday communism**: the daily, uncounted mutual aid ("from each according to ability, to each according to need") we all already practise - holding doors, helping, sharing. Graeber. See [human nature](/blog/mythe-nature-humaine-egoisme-cooperation-altruisme).
 - **Capitalist realism**: the conviction that there is no alternative to capitalism - "easier to imagine the end of the world than the end of capitalism". Fisher. See [art and imagination](/blog/art-culture-imagination-lutte).
 - **Hegemony**: domination through consent (ideas, culture) rather than force alone. Gramsci. See [manufacturing consent](/blog/fabrication-consentement-propagande-medias).
+- **Swaraj**: autonomy, or "self-rule", a watchword of Indian independence taken up by Gandhi in *Hind Swaraj* (1909). Freedom there is not merely the occupier's departure: it is a society's capacity to govern itself, including its economy and its techniques.
 
 ## The concepts on intimacy
 
@@ -69,4 +70,4 @@ The simulator integrates a glossary of 80+ terms, with tooltips on every paramet
 
 ---
 
-**Sources**: this lexicon synthesizes the blog's notes; each concept points to its source note (links above). Main references: Marx, *Capital*; Harvey; Fisher, *Capitalist Realism*; Graeber, *Debt* and *The Dawn of Everything*; Illouz; Brake; Schippers; Federici; Gramsci.
+**Sources**: this lexicon synthesizes the blog's notes; each concept points to its source note (links above). Main references: Marx, *Capital*; Harvey; Fisher, *Capitalist Realism*; Graeber, *Debt* and *The Dawn of Everything*; Illouz; Brake; Schippers; Federici; Gramsci; Gandhi, *Hind Swaraj*, 1909 (swaraj, self-rule).

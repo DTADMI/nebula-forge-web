@@ -34,6 +34,7 @@ Ce blog emploie des mots précis, parce que nommer est le premier acte politique
 - **Communisme ordinaire** : l'entraide quotidienne et sans calcul (« de chacun selon ses moyens, à chacun selon ses besoins ») que nous pratiquons tous·tes déjà - tenir la porte, aider, partager. Graeber. Voir [la nature humaine](/blog/mythe-nature-humaine-egoisme-cooperation-altruisme).
 - **Réalisme capitaliste** : la conviction qu'il n'y a pas d'alternative au capitalisme - « plus facile d'imaginer la fin du monde que la fin du capitalisme ». Fisher. Voir [l'art et l'imagination](/blog/art-culture-imagination-lutte).
 - **Hégémonie** : la domination qui passe par le consentement (les idées, la culture) plutôt que par la force seule. Gramsci. Voir [la fabrique du consentement](/blog/fabrication-consentement-propagande-medias).
+- **Swaraj** : l'autonomie, ou le « gouvernement de soi », mot d'ordre de l'indépendance en Inde repris par Gandhi dans *Hind Swaraj* (1909). La liberté n'y est pas seulement le départ de l'occupant : c'est la capacité d'une société à se gouverner elle-même, y compris son économie et ses techniques.
 
 ## Les concepts sur l'intime
 
@@ -88,4 +89,4 @@ Le simulateur intègre un glossaire de 80+ termes, avec des infobulles sur chaqu
 
 ---
 
-**Sources** : ce lexique synthétise les notes du blog ; chaque concept renvoie à sa note source (liens ci-dessus). Références principales : Marx, *Le Capital* ; Harvey ; Fisher, *Capitalist Realism* ; Graeber, *Debt* et *The Dawn of Everything* ; Illouz ; Brake ; Schippers ; Federici ; Gramsci.
+**Sources** : ce lexique synthétise les notes du blog ; chaque concept renvoie à sa note source (liens ci-dessus). Références principales : Marx, *Le Capital* ; Harvey ; Fisher, *Capitalist Realism* ; Graeber, *Debt* et *The Dawn of Everything* ; Illouz ; Brake ; Schippers ; Federici ; Gramsci ; Gandhi, *Hind Swaraj*, 1909 (swaraj, gouvernement de soi).

@@ -34,6 +34,8 @@ Cette architecture a des conséquences matérielles. Un jeu sur disque de 1995 f
 
 Le problème n'est pas la fermeture, qui est parfois inévitable. Le problème est que **la fermeture ne laisse rien derrière** : ni version hors ligne, ni serveurs privés autorisés, ni moyen pour la communauté de continuer. On éteint la lumière et on jette la clé.
 
+Et il y a une matière plus lourde encore, qu'on ne voit pas dans le menu. Une console, un PC de jeu, un téléphone contiennent du tantale, extrait du coltan, dont les réserves se trouvent largement dans l'est de la République démocratique du Congo : des mines où le travail forcé, le travail des enfants et les groupes armés se mêlent, et qui alimentent les chaînes de Sony, Microsoft et Nvidia. À l'autre bout, les appareils morts finissent dans des décharges comme Agbogbloshie, au Ghana, où des travailleurs brûlent des câbles pour récupérer le cuivre. Le jeu vidéo a donc une base matérielle coloniale : la même logique d'extraction qui, au XIXe siècle, a vidé le Congo de son caoutchouc le vide aujourd'hui de son coltan et de son cobalt. Défendre la préservation des jeux sans regarder cette chaîne, c'est défendre le droit de jouer aux frais de ceux qui creusent.
+
 ## 2. Stop Killing Games : de la colère à l'initiative citoyenne
 
 Le mouvement est lancé par Ross Scott, créateur de contenu et défenseur de longue date de la préservation des jeux. Son argument central : un produit vendu comme un bien ne devrait pas pouvoir être rendu définitivement inutilisable par celui qui l'a vendu.
@@ -121,3 +123,4 @@ Le combat se déplace désormais vers le Digital Fairness Act et vers le législ
 - Ubisoft, arrêt des serveurs de *The Crew* (2024) ; couverture : Rock Paper Shotgun, Digital Trends, next.ink.
 - Ross Scott, campagne *Stop Killing Games* : stop-killing-games.com (archives et prises de position).
 - Bibliothèque nationale de France : rôle proposé de conservation des jeux abandonnés (presse spécialisée, 2026).
+- Coltan et cobalt de l'est de la République démocratique du Congo (tantale des condensateurs, travail forcé, groupes armés) et décharge électronique d'Agbogbloshie au Ghana : chaînes d'approvisionnement Sony, Microsoft, Nvidia (Global Forest Coalition ; Mining.com, 2025).

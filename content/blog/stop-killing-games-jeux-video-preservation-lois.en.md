@@ -33,6 +33,8 @@ That architecture has material consequences. A game on a 1995 disc still runs to
 
 The problem is not the shutdown itself, which is sometimes unavoidable. The problem is that **the shutdown leaves nothing behind**: no offline version, no permitted private servers, no way for the community to continue. You turn off the light and throw away the key.
 
+And there is a heavier material, invisible in the menu. A console, a gaming PC, a phone contain tantalum, extracted from coltan, whose reserves lie largely in the east of the Democratic Republic of the Congo: mines where forced labour, child labour and armed groups mix, and which feed the supply chains of Sony, Microsoft and Nvidia. At the other end, dead devices end up in dumps like Agbogbloshie, in Ghana, where workers burn cables to recover copper. Video gaming therefore has a colonial material base: the same logic of extraction that emptied Congo of its rubber in the 19th century now empties it of its coltan and cobalt. To defend game preservation without looking at that chain is to defend the right to play at the expense of those who dig.
+
 ## 2. Stop Killing Games: from anger to citizens' initiative
 
 The movement was launched by Ross Scott, a content creator and long-time advocate for game preservation. Its central argument: a product sold as a good should not be rendered permanently unusable by the very party that sold it.
@@ -119,4 +121,4 @@ The fight now moves to the Digital Fairness Act and to national legislatures. Th
 - Assemblee nationale, bill no. 3169 (17th legislature), introduced 15 September 2026: assemblee-nationale.fr.
 - Ubisoft, shutdown of *The Crew* servers (2024); coverage: Rock Paper Shotgun, Digital Trends, next.ink.
 - Ross Scott, *Stop Killing Games* campaign: stop-killing-games.com (archives and positions).
-- Bibliotheque nationale de France: proposed role in preserving abandoned games (specialist press, 2026).
+- Bibliotheque nationale de France: proposed role in preserving abandoned games (specialist press, 2026) · Coltan and cobalt from the eastern Democratic Republic of the Congo (tantalum for capacitors, forced labour, armed groups) and the Agbogbloshie e-waste dump in Ghana: Sony, Microsoft, Nvidia supply chains (Global Forest Coalition; Mining.com, 2025).
