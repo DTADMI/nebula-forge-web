@@ -28,9 +28,9 @@ const EXEMPT = new Set([
 // (« propriete », « salarie », « souverainete ») ne pouvait JAMAIS matcher.
 const wb = (inner) => new RegExp(`(?<![\\p{L}\\p{N}])(?:${inner})(?![\\p{L}\\p{N}])`, "iu");
 
-const MATERIALIST = wb("classe|classes|lutte des classes|capital|capitalis|exploitation|exploite|prolétari|proletari|bourgeois|plus-value|moyens de production|salari[ée]|travailleurs?|travailleuses|propri[ée]t[ée]|matérialis|materialis|survaleur|rentier|rente");
+const MATERIALIST = wb("classe|classes|lutte des classes|capital|capitalis|capitalisme|capitaliste|capitalistes|exploitation|exploite|prolétari|proletari|prolétariat|prolétaire|prolétaires|bourgeois|plus-value|moyens de production|salari[ée]s?|salariat|travailleurs?|travailleuses|propri[ée]t[ée]|matérialis|matérialisme|matérialiste|matérialistes|materialis|materialism|materialist|materialists|survaleur|rentier|rente");
 
-const ANTI_IMPERIALIST = wb("impérialis|imperialis|colonialis|colonie|colonisation|décoloni|decoloni|néocoloni|neocoloni|extraction|extractivis|Sud global|global South|autochtone|autochtones|Premières Nations|First Nations|spoliation|dépossession|depossession|souveraineté|souverainete|dette|endettement|blocus|embargo|ingérence|ingerence|coup d.État|Mossadegh|Arbenz|Lumumba|Allende|Nkrumah");
+const ANTI_IMPERIALIST = wb("impérialis|imperialis|impérialisme|impérialiste|impérialistes|colonialis|coloniale|coloniales|colonialisme|colonialiste|colonialistes|colonie|colonisation|décoloni|decoloni|décolonisation|décolonial|décoloniale|néocoloni|neocoloni|néocolonialisme|néocolonialiste|néocolonial|extraction|extractivis|extractivisme|extractiviste|Sud global|global South|autochtone|autochtones|Premières Nations|First Nations|spoliation|dépossession|depossession|souveraineté|souverainete|dette|endettement|blocus|embargo|ingérence|ingerence|coup d.État|Mossadegh|Arbenz|Lumumba|Allende|Nkrumah");
 
 const DEBUNK = /(Ce qu'on nous dit|Ce qu’on nous dit|La réalité\b|The reality\b|What we are told)/i;
 
