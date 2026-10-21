@@ -33,6 +33,8 @@ La fiducie foncière communautaire, d'abord. Une organisation sans but lucratif,
 
 Singapour et Hong Kong, ensuite. L'État y possède l'essentiel du sol et le loue par bail emphytéotique. La rente foncière ainsi captée a financé le développement, le logement public, le HDB à Singapour, les infrastructures. La leçon : la propriété publique du sol n'a pas freiné la prospérité, elle l'a fondée.
 
+La Chine, encore. Depuis la Constitution de 1982, le sol urbain appartient à l'État et le sol rural aux collectivités : nul ne possède la terre, on en détient seulement un droit d'usage, concédé pour un temps, soixante-dix ans pour le logement. Ce droit s'achète, se vend et se loue, et il a nourri des décennies de construction, mais le sol, lui, reste public, et l'État en capte la rente par la concession. Le système a ses dérives, bulles, endettement des collectivités, expropriations brutales ; il prouve néanmoins qu'une économie peut bâtir des villes entières sans propriété privée du sol.
+
 Vienne, enfin, avec le Wohnfonds : la banque foncière publique achète les terrains avant la spéculation, les contrôle, et les cède en bail, pour que la ville garde la main sur son sol (voir [notre note sur la banque du logement](/blog/banque-publique-logement-social-financement)).
 
 ## Ce que ça changerait pour le logement
@@ -102,4 +104,4 @@ Le module « nationalisation » et « logement » de notre [simulateur fédéral
 
 ---
 
-**Sources** : Henry George, *Progrès et pauvreté* (1879, la rente foncière) · *Community Land Trust* (progress.org) · *Economic Development and the Distribution of Land Rents in Singapore* (1996) · *Myths and Realities of Public Land Leasing* (Lincoln Institute of Land Policy) · *Land value capture in Hong Kong and Singapore* · *Wohnfonds Wien* (banque foncière) · *Green Social Housing: Lessons from Vienna* (2025).
+**Sources** : Henry George, *Progrès et pauvreté* (1879, la rente foncière) · *Community Land Trust* (progress.org) · *Economic Development and the Distribution of Land Rents in Singapore* (1996) · *Myths and Realities of Public Land Leasing* (Lincoln Institute of Land Policy) · *Land value capture in Hong Kong and Singapore* · *Wohnfonds Wien* (banque foncière) · *Green Social Housing: Lessons from Vienna* (2025) · Sol urbain public et droits d'usage en Chine (Constitution de 1982, art. 10 ; concessions de 70 ans pour le logement) : littérature sur le marché foncier chinois.

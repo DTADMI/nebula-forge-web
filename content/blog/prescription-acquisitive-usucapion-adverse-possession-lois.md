@@ -88,6 +88,8 @@ Le paradoxe est net : on garde une règle qui, à long terme, peut donner un bie
 - **Law Commission (Royaume-Uni)** : le 14e programme de réforme du droit, lancé le 4 septembre 2025, maintient la matière ouverte, ce qui signale que le débat n'est pas clos.
 - **France** : jurisprudence confirmée en 2025-2026, et durcissement parallèle par les lois anti-squat.
 
+Et ailleurs, le mouvement va dans l'autre sens. Au Brésil, la Constitution de 1988 reconnaît une *usucapião* spéciale urbaine : cinq ans seulement de possession continue, sans opposition, d'un terrain de moins de 250 m², pour peu qu'on y habite, suffisent à en devenir propriétaire, et le mécanisme existe aussi en version collective pour les quartiers informels. C'est l'inverse exact des abolitions canadiennes : là où le registre a rendu la possession inutile, l'absence de titre en a fait un instrument d'accès à la propriété.
+
 ## 7. Ce qu'une réforme juste devrait garder ou jeter
 
 Le choix n'est pas « garder ou supprimer ». C'est **séparer deux usages** que le même mot recouvre :
@@ -127,3 +129,4 @@ Ces règles ne sont pas tombées du ciel : elles sont écrites par des élu·e·
 - Law Commission, 14e programme de réforme du droit, lancé le 4 septembre 2025 : lawcom.gov.uk.
 - France, loi dite « anti-squat » (2023) et dispositif renforcé (2026) ; décision de la Cour de cassation sur l'usucapion (2025-2026) : presse juridique spécialisée.
 - Slaw, « Relic of the Registry System: The slow death of Adverse Possession » : aperçu canadien comparé.
+- Brésil, *usucapião* spéciale urbaine (Constitution de 1988, art. 183 ; cinq ans, 250 m², version collective) et *Estatuto da Cidade* (2001) : droit foncier brésilien.

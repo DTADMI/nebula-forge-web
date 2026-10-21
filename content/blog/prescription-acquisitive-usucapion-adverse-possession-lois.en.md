@@ -88,6 +88,8 @@ The paradox is clear: we keep a rule that, in the long run, may hand a property 
 - **Law Commission (UK)**: the 14th programme of law reform, launched on 4 September 2025, keeps the subject open, signalling the debate is not closed.
 - **France**: case law reaffirmed in 2025-2026, with parallel toughening through anti-squat laws.
 
+And elsewhere, the movement goes the other way. In Brazil, the 1988 Constitution recognises a special urban *usucapião*: only five years of continuous, unopposed possession of a plot of less than 250 m², provided one lives there, suffice to become the owner, and the mechanism also exists in a collective version for informal neighbourhoods. It is the exact opposite of the Canadian abolitions: where the register made possession useless, the absence of title made it an instrument of access to property.
+
 ## 7. What a fair reform should keep or discard
 
 The choice is not "keep or abolish". It is to **separate two uses** that the same word covers:
@@ -127,3 +129,4 @@ These rules did not fall from the sky: they are written by elected officials. Wh
 - Law Commission, 14th programme of law reform, launched 4 September 2025: lawcom.gov.uk.
 - France, so-called "anti-squat" law (2023) and reinforced scheme (2026); Court of Cassation decision on usucapion (2025-2026): specialist legal press.
 - Slaw, "Relic of the Registry System: The slow death of Adverse Possession": comparative Canadian overview.
+- Brazil, special urban *usucapião* (1988 Constitution, art. 183; five years, 250 m², collective version) and the *Estatuto da Cidade* (2001): Brazilian land law.

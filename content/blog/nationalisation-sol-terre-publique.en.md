@@ -14,6 +14,8 @@ The community land trust, first. A non-profit, or public, organisation owns the 
 
 Singapore and Hong Kong, next. The state owns most of the land and leases it by long-term lease. The land rent captured this way financed development, public housing (the HDB in Singapore), infrastructure. The lesson: public ownership of land did not slow prosperity, it founded it.
 
+China, again. Since the 1982 Constitution, urban land belongs to the state and rural land to collectives: no one owns the land, one holds only a right of use, granted for a time, seventy years for housing. That right is bought, sold and leased, and it has fed decades of construction, but the land itself remains public, and the state captures its rent through the concession. The system has its excesses, bubbles, local-government debt, brutal evictions; it nonetheless proves that an economy can build entire cities without private ownership of land.
+
 Vienna, finally, with the Wohnfonds: the public land bank buys plots before speculation, controls them, and grants them on lease, so the city keeps control of its land (see [our note on the housing bank](/blog/banque-publique-logement-social-financement)).
 
 ## What it would change for housing
@@ -83,4 +85,4 @@ The "nationalization" and "housing" modules of our [federal simulator](/simulate
 
 ---
 
-**Sources**: Henry George, *Progress and Poverty* (1879, land rent) · *Community Land Trust* (progress.org) · *Economic Development and the Distribution of Land Rents in Singapore* (1996) · *Myths and Realities of Public Land Leasing* (Lincoln Institute of Land Policy) · *Land value capture in Hong Kong and Singapore* · *Wohnfonds Wien* (land bank) · *Green Social Housing: Lessons from Vienna* (2025).
+**Sources**: Henry George, *Progress and Poverty* (1879, land rent) · *Community Land Trust* (progress.org) · *Economic Development and the Distribution of Land Rents in Singapore* (1996) · *Myths and Realities of Public Land Leasing* (Lincoln Institute of Land Policy) · *Land value capture in Hong Kong and Singapore* · *Wohnfonds Wien* (land bank) · *Green Social Housing: Lessons from Vienna* (2025) · Public urban land and use rights in China (1982 Constitution, art. 10; 70-year concessions for housing): literature on the Chinese land market.
