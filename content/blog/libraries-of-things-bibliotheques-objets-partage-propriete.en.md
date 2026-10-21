@@ -18,6 +18,8 @@ The first modern tool library in North America often cited is the Berkeley Tool 
 
 The movement spread to other objects and other models: toy libraries, kitchen libraries like the Toronto Kitchen Library, community workshops, tool cooperatives. Some run inside public libraries, others outside, carried by associations or neighbourhood collectives.
 
+And the idea is older than Berkeley, and was not born in the West alone. *Gotong royong* in Indonesia, the mutual aid through which whole villages pooled labour, tools and harvests, already structured material life well before the colonial conquest of the 17th century; the empires fought it, because a community that organises itself is harder to tax and discipline. The modern library of things rediscovers this principle in an urban, administrative form: it is not a new invention, it is an institution that private property had covered over.
+
 ## 3. The scale
 
 The movement is no longer marginal. According to the report *The State of Libraries of Things 2024* (Shareable), there are about 2,000 formally established libraries of things worldwide. Growth is driven by three engines: the cost of living, ecological awareness, and the simplicity of the model.
@@ -86,3 +88,4 @@ The rest is a matter of public choice. What each party proposes on taxation, ser
 - Elinor Ostrom, *Governing the Commons*, 1990 (community governance of resources).
 - Eric Rosenfield (Literate Machine), *The Technofeudal Roadmap to Socialism*, 2026 (dual power and the library economy).
 - Empire, *Library of Things*; P2P Foundation, "Library of Things Movement": overviews of the movement.
+- *Gotong royong* (Indonesia) and precolonial mutual-aid institutions: anthropology of shared tools and labour.

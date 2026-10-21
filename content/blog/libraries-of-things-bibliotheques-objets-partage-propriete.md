@@ -40,6 +40,8 @@ La première bibliothèque d'outils moderne d'Amérique du Nord souvent citée e
 
 Le mouvement s'est étendu à d'autres objets et à d'autres modèles : bibliothèques de jouets, bibliothèques de cuisine comme la Toronto Kitchen Library, ateliers associatifs, coopératives d'outils. Une part fonctionne dans les bibliothèques publiques, une autre en dehors, portée par des associations ou des collectifs de quartier.
 
+Et l'idée est plus ancienne que Berkeley, et elle n'est pas née qu'en Occident. Le *gotong royong* en Indonésie, l'entraide par laquelle des villages entiers mettaient en commun travail, outils et récoltes, structurait déjà la vie matérielle bien avant la conquête coloniale du XVIIe siècle ; les empires l'ont combattu, parce qu'une communauté qui s'organise seule est plus difficile à taxer et à discipliner. La bibliothèque d'objets moderne redécouvre ce principe sous une forme urbaine et administrative : ce n'est pas une invention neuve, c'est une institution que la propriété privée avait recouverte.
+
 ## 3. L'ampleur
 
 Le mouvement n'est plus marginal. Selon le rapport *The State of Libraries of Things 2024* (Shareable), il existe environ 2 000 bibliothèques d'objets formellement établies dans le monde. La croissance est portée par trois moteurs : le coût de la vie, la conscience écologique, et la simplicité du modèle.
@@ -108,3 +110,4 @@ Le reste est une question de choix public. Ce que chaque parti propose sur la fi
 - Elinor Ostrom, *Governing the Commons*, 1990 (gouvernance communautaire des ressources).
 - Eric Rosenfield (Literate Machine), *The Technofeudal Roadmap to Socialism*, 2026 (double pouvoir et économie-bibliothèque).
 - Empire, *Library of Things* ; P2P Foundation, « Library of Things Movement » : aperçus du mouvement.
+- *Gotong royong* (Indonésie) et institutions d'entraide précoloniales : anthropologie du partage des outils et du travail.
