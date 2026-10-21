@@ -27,6 +27,8 @@ Il ne s'agit pas de nier la souffrance individuelle, ni la biologie. Mais il fau
 
 Le précariat, la peur d'être renvoyé du jour au lendemain, la solitude, que nous avons documentée dans [notre note sur l'amitié](/blog/amitie-relation-democratique-neoliberalisme), la pauvreté, l'isolement, le sens absent, la question « à quoi bon produire, consommer, recommencer ? » : autant de causes de détresse que ni la pilule ni la thérapie individuelle ne soignent. Le psychiatre et militant Mark Fisher l'a dit crûment : la dépression est une maladie politique.
 
+Et la politique de la folie a une histoire coloniale. Dans l'Inde britannique, les asiles d'aliénés, ouverts dès la fin du XVIIIe siècle à Bombay, Calcutta et Madras, servaient autant à soigner qu'à enfermer : la « folie » (*lunacy*) était une catégorie légale, définie par le pouvoir, et l'Indian Lunatic Asylum Act de 1858 en a fait un instrument d'ordre public, où l'on internait aussi des indigènes jugés ingérables. Ce que l'époque coloniale appelle « maladie mentale » recouvre déjà un mélange de souffrance réelle et de contrôle social. Notre vocabulaire de la santé mentale hérite de cette ambiguïté.
+
 ## La perte de sens
 
 Le capitalisme a produit une chose inédite : une abondance matérielle accompagnée d'un vide de sens. On nous dit de trouver notre passion, de nous réaliser, de performer, mais le travail, la consommation, la compétition ne donnent pas de sens. Ils donnent de l'épuisement.
@@ -86,4 +88,4 @@ Le module CSGU (salaire à vie), la réduction du temps de travail et les soins 
 
 ---
 
-**Sources** : Fisher, *Capitalist Realism* (2009) et *La hantise de quitter sa peau* (dépression politique) · OMS, *La dépression, première cause de maladie* (prévisions) · Hari, *Chasing the Scream* / *Lost Connections* (2018, les causes sociales) · Ehrenberg, *La Fatigue d'être soi* (1998) · Canguilhem, *Le Normal et le pathologique* (1943) · Dejours, *Souffrance en France* (1998).
+**Sources** : Fisher, *Capitalist Realism* (2009) et *La hantise de quitter sa peau* (dépression politique) · OMS, *La dépression, première cause de maladie* (prévisions) · Hari, *Chasing the Scream* / *Lost Connections* (2018, les causes sociales) · Ehrenberg, *La Fatigue d'être soi* (1998) · Canguilhem, *Le Normal et le pathologique* (1943) · Dejours, *Souffrance en France* (1998) · Asiles d'aliénés de l'Inde britannique (Bombay 1745, Calcutta 1787, Madras 1794 ; Indian Lunatic Asylum Act 1858) : la *lunacy* comme catégorie légale d'enfermement (JSTOR).

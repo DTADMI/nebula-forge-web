@@ -8,6 +8,8 @@ This is not about denying individual suffering, nor biology. But we must say wha
 
 Precarity, the fear of being fired overnight, loneliness, which we documented in [our note on friendship](/blog/amitie-relation-democratique-neoliberalisme), poverty, isolation, absent meaning, the question "what is the point of producing, consuming, starting over?": so many causes of distress that neither the pill nor individual therapy treats. The psychiatrist and activist Mark Fisher said it bluntly: depression is a political illness.
 
+And the politics of madness has a colonial history. In British India, lunatic asylums, opened from the late 18th century in Bombay, Calcutta and Madras, served as much to treat as to confine: "lunacy" was a legal category defined by power, and the Indian Lunatic Asylum Act of 1858 made it an instrument of public order, in which natives deemed unmanageable were also interned. What the colonial era calls "mental illness" already covers a mixture of real suffering and social control. Our vocabulary of mental health inherits that ambiguity.
+
 ## The loss of meaning
 
 Capitalism has produced something unprecedented: material abundance accompanied by a void of meaning. We are told to find our passion, to fulfil ourselves, to perform, but work, consumption and competition give no meaning. They give exhaustion.
@@ -67,4 +69,4 @@ The CSGU module (lifetime salary), reduced working time and public care, in our 
 
 ---
 
-**Sources**: Fisher, *Capitalist Realism* (2009) and *Ghosts of My Life* (political depression) · WHO, *Depression, the leading cause of illness* (forecasts) · Hari, *Chasing the Scream* / *Lost Connections* (2018, the social causes) · Ehrenberg, *The Weariness of the Self* (1998) · Canguilhem, *The Normal and the Pathological* (1943) · Dejours, *Suffering in France* (1998).
+**Sources**: Fisher, *Capitalist Realism* (2009) and *Ghosts of My Life* (political depression) · WHO, *Depression, the leading cause of illness* (forecasts) · Hari, *Chasing the Scream* / *Lost Connections* (2018, the social causes) · Ehrenberg, *The Weariness of the Self* (1998) · Canguilhem, *The Normal and the Pathological* (1943) · Dejours, *Suffering in France* (1998) · British Indian lunatic asylums (Bombay 1745, Calcutta 1787, Madras 1794; Indian Lunatic Asylum Act 1858): *lunacy* as a legal category of confinement (JSTOR).

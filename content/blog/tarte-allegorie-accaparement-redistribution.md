@@ -105,6 +105,8 @@ L'allégorie a une limite importante : la personne qui a volé le comptoir distr
 
 La tarte n'est pas offerte. Elle est conquise.
 
+Et l'accaparement n'est pas une abstraction de salon : il a une histoire, et une géographie. La tarte dont nous parlons a été volée aussi à l'échelle des continents. De 1885 à 1908, l'État indépendant du Congo, propriété personnelle du roi Léopold II de Belgique, a fait du caoutchouc une extraction forcée : la *Force publique* imposait des quotas aux villages, brûlait ceux qui résistaient et mutilait pour rendre des comptes. Des millions de personnes sont mortes, et la richesse est partie en Europe. Voilà le comptoir au sens le plus littéral : on ne redistribue pas ce qu'on a pris ; on prétend en distribuer une miette, et on appelle cela de la générosité. La colonisation n'a pas seulement accaparé la tarte ; elle a décidé qui aurait le droit d'en manger.
+
 L'allégorie est juste sur la question morale. Mais sur la question politique, il manque un personnage : celui qui organise la file d'attente pour prendre le comptoir.
 
 ---
@@ -146,4 +148,4 @@ Personnellement, je pense que la réponse est dans ce que l'allégorie ne montre
 
 ---
 
-**Sources** : Karl Marx, *Critique du programme de Gotha* (1875) · Rosa Luxemburg, *Réforme ou révolution ?* (1899) · Thomas Piketty, *Le Capital au XXIe siècle* (Seuil, 2013).
+**Sources** : Karl Marx, *Critique du programme de Gotha* (1875) · Rosa Luxemburg, *Réforme ou révolution ?* (1899) · Thomas Piketty, *Le Capital au XXIe siècle* (Seuil, 2013) · État indépendant du Congo (1885-1908) : système du caoutchouc rouge, travaux forcés, mutilations et effondrement de la population (Wikipédia).

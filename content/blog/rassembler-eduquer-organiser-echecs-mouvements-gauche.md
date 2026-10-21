@@ -140,6 +140,7 @@ Ce que les mouvements qui ont duré ont fait, nous pouvons le refaire : former e
 > - [Les figures messianiques](/blog/mythe-leaders-figures-messianiques-mouvements-sociaux) - pourquoi le chef providentiel affaiblit le mouvement.
 > - [Classe ouvrière et précariat](/blog/classe-ouvriere-precariat-analyse) - qui organise-t-on, et autour de quoi.
 > - [L'art contre l'abdication](/blog/art-culture-imagination-lutte) - l'imaginaire comme charpente symbolique.
+> - [Syndicalisme : histoire, mythes, stratégies](/blog/syndicalisme-histoire-mythes-strategies-gauche) - la charpente, cas par cas.
 > - [Glossaire NFW : communs](/glossaire#commons) et [propriété publique](/glossaire#nationalization) - les mots de la charpente.
 
 ## Explorez dans le simulateur

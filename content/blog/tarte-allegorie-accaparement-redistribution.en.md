@@ -61,6 +61,8 @@ The redistributed pie was produced under capitalist conditions. Eating it means 
 ## What the Allegory Doesn't Show
 The allegory has one critical limitation: the person who seized the counter distributes VOLUNTARILY. In reality, capitalists never voluntarily redistribute. Welfare, public services, social security were wrested from them by social struggles, unions, strikes, revolutions. The pie isn't offered - it's conquered.
 
+And dispossession is no drawing-room abstraction: it has a history, and a geography. The pie we are talking about was also stolen on the scale of continents. From 1885 to 1908, the Congo Free State, the personal property of King Leopold II of Belgium, turned rubber into forced extraction: the *Force Publique* imposed quotas on villages, burned those that resisted and mutilated to account for ammunition. Millions of people died, and the wealth left for Europe. Here is the counter in its most literal sense: we do not redistribute what we have taken; we claim to hand out a crumb of it, and call that generosity. Colonisation did not merely seize the pie; it decided who would have the right to eat any.
+
 The allegory is right on the moral question. On the political question, it's missing a character: the one organizing the queue to take the counter together.
 
 ---
@@ -98,4 +100,4 @@ I believe the answer lies in what the allegory doesn't show: the moment the queu
 
 ---
 
-**Sources**: Karl Marx, *Critique of the Gotha Programme* (1875) · Rosa Luxemburg, *Reform or Revolution?* (1899) · Thomas Piketty, *Capital in the Twenty-First Century* (Harvard, 2014).
+**Sources**: Karl Marx, *Critique of the Gotha Programme* (1875) · Rosa Luxemburg, *Reform or Revolution?* (1899) · Thomas Piketty, *Capital in the Twenty-First Century* (Harvard, 2014) · Congo Free State (1885-1908): the red rubber system, forced labour, mutilations and population collapse (Wikipedia).

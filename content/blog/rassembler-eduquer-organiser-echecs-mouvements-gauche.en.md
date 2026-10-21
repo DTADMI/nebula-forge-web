@@ -140,6 +140,7 @@ What the movements that lasted did, we can do again: train by doing, organise be
 > - [Messianic figures](/blog/mythe-leaders-figures-messianiques-mouvements-sociaux) - why the providential leader weakens the movement.
 > - [Working class and precariat](/blog/classe-ouvriere-precariat-analyse) - whom do we organise, and around what.
 > - [Art against abdication](/blog/art-culture-imagination-lutte) - the imagination as a symbolic backbone.
+> - [Unionism: history, myths, strategies](/blog/syndicalisme-histoire-mythes-strategies-gauche) - the backbone, case by case.
 > - [NFW glossary: commons](/glossaire#commons) and [public ownership](/glossaire#nationalization) - the words of the backbone.
 
 ## Explore in the simulator

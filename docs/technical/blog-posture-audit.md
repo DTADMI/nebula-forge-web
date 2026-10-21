@@ -31,23 +31,25 @@ Il compte, par note publiée (la note de posture elle-même est exclue) :
 | Exemple hors Occident | Afrique, Asie, Amérique latine, Caraïbes, peuples autochtones, cas nommés (Haïti, Brésil, Chili, Kerala, Rojava, Mondragón, zapatistes, etc.) |
 | Exemple historique large | XVIe à XIXe siècle, dates antérieures à 1900, Antiquité, Moyen Âge |
 
-## Résultat du 2026-10-19 (156 notes)
+## Résultat du 2026-10-19 (157 notes)
 
 | Indicateur | Taux |
 | --- | --- |
-| Débusquage réfutatif | **10,3 %** (16/156) |
-| Vocabulaire matérialiste | **94,9 %** (148/156) |
-| Vocabulaire anti-impérialiste / décolonial | **81,4 %** (127/156) |
-| Exemple hors Occident | **66,7 %** (104/156) |
-| Exemple historique large | **63,5 %** (99/156) |
+| Débusquage réfutatif | **10,2 %** (16/157) |
+| Vocabulaire matérialiste | **95,5 %** (150/157) |
+| Vocabulaire anti-impérialiste / décolonial | **85,4 %** (134/157) |
+| Exemple hors Occident | **76,4 %** (120/157) |
+| Exemple historique large | **68,8 %** (108/157) |
 
-Notes encore sans au moins un marqueur (matérialiste, anti-impérialiste, hors-Occident) : **59**.
+Notes encore sans au moins un marqueur (matérialiste, anti-impérialiste, hors-Occident) : **40**.
 
 **Correctif de mesure (2026-10-19).** Les mots-clés étaient bornés avec `\b`, qui en JavaScript est **ASCII** : une lettre accentuée y est un non-mot. Conséquence, plusieurs mots-clés ne pouvaient **jamais** matcher, ni en fin de mot (`propriété`, `salarié`, `souveraineté`), ni au début (`Éthiopie`, `Égypte`, `Algérie`). Les bornes sont désormais calculées sur les lettres et chiffres Unicode (`(?<![\p{L}\p{N}])…(?![\p{L}\p{N}])`, drapeau `u`). Le correctif fait monter le matérialiste de 84,0 % à 85,9 %, l'anti-impérialiste de 67,3 % à 67,9 % et le hors-Occident de 51,9 % à 53,2 % : c'étaient des notes déjà conformes que l'outil ne voyait pas. Il retire aussi des **faux positifs** : l'accent servait de borne en ASCII, donc « rente » était compté dans « cohérente » ou « différente ». La mesure s'ajuste donc dans les deux sens, vers le vrai.
 
 **Deuxième correctif (historique).** Le motif `HISTORICAL` n'avait pas le drapeau `i` : « L'Antiquité » en début de phrase ne matchait pas `antiquit`, et la même cécité frappait tout marqueur en capitale. Le drapeau est ajouté ; l'historique passe de 59,0 % à 60,9 %.
 
 **Troisième correctif (radicaux tronqués).** Neuf alternatives étaient des **radicaux** terminés par une lettre, donc toujours suivis d'une autre lettre dans le mot réel : `impérialis`, `colonialis`, `décoloni`, `néocoloni`, `extractivis`, `matérialis`, `materialis`, `prolétari`, `capitalis`. La borne de fin exigeait une frontière de mot, jamais présente : « impérialisme », « colonialisme », « décolonisation », « matérialiste », « capitalisme » ne matchaient **jamais**. Les formes réelles sont désormais énumérées. Le matérialiste passe de 89,7 % à 94,9 %, l'anti-impérialiste de 76,3 % à 81,4 %, et la file tombe de 66 à 59 notes. Encore une fois, ce n'étaient pas de nouvelles conformités : l'outil ne voyait pas ce qui était écrit.
+
+**Quatrième correctif (démonymes fléchis).** Même famille, côté hors-Occident : les formes plurielles et féminines des démonymes ne matchaient pas (`maorie(s)`, `inuit(s)`, `mapuche(s)`, `aymara(s)`, `quechua(s)`, `zapatiste(s)`, `sud-africain(e)(s)`), alors que `zapatis` et `Maori` étaient eux-mêmes des radicaux tronqués. Dix notes du corpus contenaient une forme fléchie invisible. Le hors-Occident passe de 74,5 % à 75,2 %, et une note déjà conforme (`proliferation-recits-vengeance-art-tissu-social`, qui dit « maories » et « Ubuntu sud-africain ») sort de la file. Le défaut n'était pas dans les notes : il était dans la lecture.
 
 **Avertissement de lecture sur le débusquage.** Le taux passe de 60,8 % à 10,3 %, mais ce n'est pas une chute de la réfutation : c'est en partie un **effet du passage de voix** du 2026-10-18/19. La passe de style a ramené des blocs mécaniques « Ce qu'on nous dit / La réalité », répétés à l'identique sur chaque mythe, dans la prose (par exemple sur `mythes-logement-abordable-montreal`). L'argument reste, l'étiquette disparaît. C'est un arbitrage assumé entre le patron de débusquage et la règle de voix humaine ; l'outil compte une forme, pas une présence. Il faut donc relire, pas conclure.
 
