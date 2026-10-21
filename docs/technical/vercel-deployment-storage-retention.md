@@ -108,6 +108,15 @@ Recommandation : aligner `nebula-forge-web` sur le script partagé
 duplication plutôt que de dépendance partagée), ce qui supprime les deux défauts
 d'un coup.
 
+### Résolu le 2026-10-20
+
+Le constat a été appliqué : `nebula-forge-web/vercel.json` utilise désormais
+`node scripts/vercel-ignore-build.mjs`, copié depuis `quest-hunt-web`. Les trois
+cas ont été vérifiés par les codes de sortie : production poursuit le build (1),
+preview sur un commit purement documentaire l'ignore (0), preview sur un
+changement de contenu le poursuit (1). Voir
+`docs/technical/vercel-weekly-usage-2026-10-20.md`.
+
 ## Références
 
 - Vercel, *Static Configuration with vercel.json*, section `ignoreCommand`
