@@ -30,6 +30,8 @@ Le **néolibéralisme** est le nom de ce décret. À partir des années 1970-198
 
 Le vocabulaire fabrique ensuite la fatalité. « Contrainte budgétaire », « il faut bien faire des choix », « la caisse est vide », « compétitivité », « réalisme ». Chaque formule transforme une décision politique - qui paie, qui reçoit, qui attend - en une loi de la nature. Un budget n'est pas un bulletin météo : on peut décider qu'il n'y a pas d'argent pour les écoles **et** en trouver 40 milliards pour un avion de chasse. Ce n'est pas une intempérie, c'est un ordre de priorités. Vous pouvez choisir de le contester : le [glossaire NFW sur l'idéologie](/glossaire#ideology) et sur la [dépolitisation](/glossaire#depoliticization) explique exactement comment ce tour est joué.
 
+Et l'apartheid sud-africain a poussé la démonstration jusqu'au bout. La loi y a parqué la population noire dans des territoires exigus, les *bantoustans*, près de 13 % du sol pour la grande majorité des habitants, avec des passes pour sortir, pour travailler, pour circuler. Ce n'était pas une pénurie née du manque de terres : c'était une pénurie **organisée**, planifiée, pour produire une main-d'œuvre bon marché et docile. On n'a pas manqué de terres en Afrique du Sud ; on a décidé qui aurait le droit d'en avoir.
+
 ## Comment on manufacture le récit
 
 La fabrication du récit de pénurie suit des mécanismes repérables.
@@ -180,5 +182,6 @@ La leçon inverse est connue depuis 2016 sous une forme étonnamment encouragean
 7. Harvey, David (2005), *A Brief History of Neoliberalism*, Oxford University Press. ISBN 978-0199283262.
 8. Klein, Naomi (2007), *The Shock Doctrine: The Rise of Disaster Capitalism*, Knopf. ISBN 978-0312427993.
 9. Fisher, Mark (2009), *Capitalist Realism: Is There No Alternative?*, Zero Books. ISBN 978-1846943171.
+10. Bantoustans d'Afrique du Sud : concentration forcée de la population noire sur près de 13 % du sol, lois de passe et main-d'œuvre bon marché (South African History Online ; MDPI, 2025).
 
 <!-- Fin de la note. Les faits sur la conditionnalité et la traduction du modèle animal sont signalés comme débattus dans le corps, conformément à NF-BLOG-007. -->

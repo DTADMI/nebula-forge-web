@@ -71,6 +71,8 @@ Rapporté à la population mondiale, cela reste une **petite minorité** : envir
 
 Et il faut distinguer deux choses que les débats confondent constamment : la **migration volontaire** et le **déplacement forcé**. Beaucoup de migrations de l'histoire récente ne sont pas des choix : ce sont des fuites, des expulsions, des déplacements par la guerre, la famine, la colonisation ou le changement climatique. La distinction change tout : on ne parle pas de la même personne.
 
+Et ces chiffres cachent un rapport de classe. Une grande part de la migration contemporaine n'est pas un mouvement de population libre : c'est du **travail** qui se déplace là où le capital le demande, par des canaux truffés de dettes, de contrats et de permis fermés. Le travailleur migrant est souvent le plus exploitable : sans papiers, sans droit de se plaindre, il accepte ce que les autres refusent, et son salaire tire vers le bas celui de tous. Le pays d'origine, lui, vit des transferts d'argent envoyés par ceux qui sont partis - une rente qui remplace parfois l'impôt que les classes possédantes ne paient pas. Vu ainsi, la frontière n'est pas un mur contre les personnes : c'est une **vanne** qui règle le débit de main-d'œuvre. Ce n'est pas la migration qui fait la misère ; c'est la misère, organisée, qui fait la migration.
+
 ## 6. Le mythe de l'immobilité
 
 Pourquoi cette histoire est-elle si peu connue, alors qu'elle est établie ?
@@ -127,3 +129,4 @@ Ces choix se décident en politique. Ce que chaque parti propose sur l'immigrati
 - Expansion bantoue (Grassfields, Nigeria-Cameroun, environ 5 000 à 1 500 ans, environ 500 langues et 350 millions de locuteurs) : Oxford Research Encyclopedia of African History, Wikipedia.
 - Migrations internationales (281 millions de personnes hors de leur pays de naissance en 2020, contre 173 millions en 2000) : Nations unies, *International Migration 2020 Highlights* ; Organisation internationale pour les migrations, *World Migration Report 2024*.
 - Études sur le métissage et l'ADN ancien (part d'ADN néandertalien hors d'Afrique ; admixture comme règle) : littérature en génétique des populations.
+- Migration de travail, dette et transferts de fonds : Organisation internationale du travail, *Estimates of international migrant workers*, et littérature sur le travail migrant.

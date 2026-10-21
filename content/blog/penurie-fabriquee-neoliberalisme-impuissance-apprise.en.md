@@ -10,6 +10,8 @@ Physical scarcity exists, of course: a drought, a hospital bed, a vaccine stock.
 
 The vocabulary then manufactures inevitability. "Budget constraint", "we have to make choices", "the coffers are empty", "competitiveness", "realism". Each phrase turns a political decision - who pays, who receives, who waits - into a law of nature. A budget is not a weather report: a government can decide there is no money for schools **and** find 40 billion for a fighter jet. That is not a storm, it is a ranking of priorities. You can choose to contest it: the [NFW glossary on ideology](/glossaire#ideology) and on [depoliticization](/glossaire#depoliticization) explain exactly how the trick is performed.
 
+And South African apartheid pushed the demonstration to its conclusion. The law penned the black population into cramped territories, the *bantustans*, nearly 13% of the land for the vast majority of the inhabitants, with passes required to leave, to work, to move about. This was not a scarcity born of a lack of land: it was an **organised** scarcity, planned, to produce cheap and docile labour. South Africa did not lack land; it decided who would be allowed to have any.
+
 ## How the story is manufactured
 
 The manufacture follows recognisable mechanisms.
@@ -158,3 +160,4 @@ The opposite lesson has been known since 2016 in a surprisingly encouraging form
 7. Harvey, David (2005), *A Brief History of Neoliberalism*, Oxford University Press. ISBN 978-0199283262.
 8. Klein, Naomi (2007), *The Shock Doctrine: The Rise of Disaster Capitalism*, Knopf. ISBN 978-0312427993.
 9. Fisher, Mark (2009), *Capitalist Realism: Is There No Alternative?*, Zero Books. ISBN 978-1846943171.
+10. South African bantustans: forced concentration of the black population on nearly 13% of the land, pass laws and cheap labour (South African History Online; MDPI, 2025).

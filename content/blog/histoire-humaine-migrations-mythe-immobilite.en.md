@@ -71,6 +71,8 @@ Relative to world population, this remains a **small minority**: about 3.6% of h
 
 And two things that debates constantly confuse must be separated: **voluntary migration** and **forced displacement**. Many migrations of recent history are not choices: they are escapes, expulsions, displacements caused by war, famine, colonisation or climate change. The distinction changes everything: it is not the same person.
 
+And these figures hide a class relation. A large share of contemporary migration is not a movement of free population: it is **labour** moving where capital demands it, through channels riddled with debts, contracts and closed permits. The migrant worker is often the most exploitable: undocumented, without the right to complain, he accepts what others refuse, and his wage drags everyone's down. The country of origin, for its part, lives on money transfers sent by those who left - a rent that sometimes replaces the tax that the propertied classes do not pay. Seen this way, the border is not a wall against persons: it is a **valve** regulating the flow of labour. It is not migration that creates misery; it is organised misery that creates migration.
+
 ## 6. The myth of motionlessness
 
 Why is this history so little known, when it is established?
@@ -127,3 +129,4 @@ These choices are decided in politics. What each party proposes on immigration, 
 - Bantu expansion (Grassfields, Nigeria-Cameroon, about 5,000 to 1,500 years, about 500 languages and 350 million speakers): Oxford Research Encyclopedia of African History, Wikipedia.
 - International migration (281 million people outside their country of birth in 2020, against 173 million in 2000): United Nations, *International Migration 2020 Highlights*; International Organization for Migration, *World Migration Report 2024*.
 - Studies on admixture and ancient DNA (Neanderthal DNA share outside Africa; admixture as the rule): population genetics literature.
+- Labour migration, debt and remittances: International Labour Organization, *Estimates of international migrant workers*, and the literature on migrant labour.
