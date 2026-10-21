@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 650 |
-| Coverage | 43.3 % |
+| Entries with a link | 657 |
+| Coverage | 43.8 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -24,19 +24,19 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `therapie-injonction-individualisante-neoliberalisme` | 26 | 72 |
 | `medecine-brevets-vivant-colonialisme-imperialisme` | 16 | 47 |
 | `pourquoi-voter-contre-ses-interets` | 16 | 32 |
-| `black-capitalism-critique-capitalisme-racial-cooperatives` | 16 | 18 |
 | `cheque-education-marchandisation-communs-ecole` | 15 | 18 |
 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | 15 | 15 |
-| `rent-to-own-location-vente-predation-credit-alternatives` | 15 | 15 |
-| `legende-colibri-critique-individualisme-action-collective` | 14 | 17 |
 | `monstres-decheance-nationalite-justice-punitive` | 14 | 15 |
 | `encadrement-loyers-rendement-proprietaire-solutions-monde` | 14 | 14 |
 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | 13 | 19 |
+| `legende-colibri-critique-individualisme-action-collective` | 13 | 17 |
 | `rassembler-eduquer-organiser-echecs-mouvements-gauche` | 13 | 15 |
+| `rent-to-own-location-vente-predation-credit-alternatives` | 13 | 15 |
 | `salaire-a-la-qualification-friot` | 13 | 15 |
 | `charite-depolitisation-democratie-services-publics` | 13 | 14 |
 | `non-monogamie-ethique-polyamour-anarchie-relationnelle` | 13 | 14 |
 | `hygiene-du-savoir-secrets-recherche-democratisation` | 12 | 31 |
+| `black-capitalism-critique-capitalisme-racial-cooperatives` | 12 | 18 |
 | `pouvoirs-prives-ville-entreprise-cheque-repas` | 12 | 18 |
 | `simulateur-v4-redistribution-quebec-canada` | 12 | 16 |
 | `elections-quebec-2026-climat-premieres-nations` | 12 | 15 |
