@@ -13,18 +13,18 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 502 |
-| Coverage | 33.4 % |
+| Entries with a link | 515 |
+| Coverage | 34.3 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
 
 | Note | Unlinked | Total |
 | --- | --- | --- |
-| `therapie-injonction-individualisante-neoliberalisme` | 54 | 72 |
+| `therapie-injonction-individualisante-neoliberalisme` | 51 | 72 |
 | `medecine-brevets-vivant-colonialisme-imperialisme` | 35 | 47 |
-| `hygiene-du-savoir-secrets-recherche-democratisation` | 28 | 31 |
 | `pourquoi-voter-contre-ses-interets` | 19 | 32 |
+| `hygiene-du-savoir-secrets-recherche-democratisation` | 18 | 31 |
 | `syndicalisme-histoire-mythes-strategies-gauche` | 17 | 26 |
 | `black-capitalism-critique-capitalisme-racial-cooperatives` | 16 | 18 |
 | `simulateur-v4-redistribution-quebec-canada` | 16 | 16 |
