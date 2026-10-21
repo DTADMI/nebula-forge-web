@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 638 |
-| Coverage | 42.5 % |
+| Entries with a link | 647 |
+| Coverage | 43.1 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -25,7 +25,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `medecine-brevets-vivant-colonialisme-imperialisme` | 16 | 47 |
 | `pourquoi-voter-contre-ses-interets` | 16 | 32 |
 | `black-capitalism-critique-capitalisme-racial-cooperatives` | 16 | 18 |
-| `proliferation-recits-vengeance-art-tissu-social` | 15 | 26 |
 | `cheque-education-marchandisation-communs-ecole` | 15 | 18 |
 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | 15 | 15 |
 | `rent-to-own-location-vente-predation-credit-alternatives` | 15 | 15 |
@@ -48,7 +47,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `bien-banal-bonne-action-contenu-recit-humanite-mauvaise` | 11 | 11 |
 | `distillation-ia-hypocrisie-capitaliste-imperialiste` | 11 | 11 |
 | `eco-regions-bassins-versants-divisions-territoriales` | 11 | 11 |
-| `syndicalisme-histoire-mythes-strategies-gauche` | 10 | 26 |
 | `angles-morts-liberalisme-colonial-imperialisme` | 10 | 17 |
 | `identite-personnalite-continuite-memoire-thesee-ia` | 10 | 16 |
 | `fin-rente-locative-acces-propriete` | 10 | 15 |
@@ -57,8 +55,10 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `autonomie-alimentaire-souverainete-agriculture` | 10 | 10 |
 | `bataille-non-votants-gauche-campagne-terrain` | 10 | 10 |
 | `mur-mitoyen-solarpunk-partage-collectivisation` | 10 | 10 |
+| `syndicalisme-histoire-mythes-strategies-gauche` | 9 | 26 |
 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | 9 | 17 |
 | `business-bien-etre-developpement-personnel-gourous` | 9 | 13 |
 | `mythe-nature-humaine-egoisme-cooperation-altruisme` | 9 | 12 |
 | `pensee-essentialisante-xenophobie-ia` | 9 | 12 |
+| `entraide-defaillance-systemique-benevoles-etat` | 9 | 10 |
 
