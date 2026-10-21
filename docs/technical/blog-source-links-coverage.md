@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 489 |
-| Coverage | 32.6 % |
+| Entries with a link | 502 |
+| Coverage | 33.4 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -22,7 +22,7 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Note | Unlinked | Total |
 | --- | --- | --- |
 | `therapie-injonction-individualisante-neoliberalisme` | 54 | 72 |
-| `medecine-brevets-vivant-colonialisme-imperialisme` | 42 | 47 |
+| `medecine-brevets-vivant-colonialisme-imperialisme` | 35 | 47 |
 | `hygiene-du-savoir-secrets-recherche-democratisation` | 28 | 31 |
 | `pourquoi-voter-contre-ses-interets` | 19 | 32 |
 | `syndicalisme-histoire-mythes-strategies-gauche` | 17 | 26 |
@@ -58,7 +58,7 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `identite-personnalite-continuite-memoire-thesee-ia` | 10 | 16 |
 | `avant-capitalisme-archeologie-du-possible-economie-morale` | 10 | 13 |
 | `business-bien-etre-developpement-personnel-gourous` | 10 | 13 |
-| `fausses-solutions-verdissage-capitalisme-vert` | 10 | 12 |
 | `mythe-nature-humaine-egoisme-cooperation-altruisme` | 10 | 12 |
 | `pensee-essentialisante-xenophobie-ia` | 10 | 12 |
+| `colonialisme-peuplement-terres-volees-land-back-decolonisation` | 10 | 11 |
 
