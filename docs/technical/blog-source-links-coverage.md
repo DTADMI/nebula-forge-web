@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 229 |
-| Coverage | 15.3 % |
+| Entries with a link | 236 |
+| Coverage | 15.7 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -25,7 +25,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `medecine-brevets-vivant-colonialisme-imperialisme` | 47 | 47 |
 | `pourquoi-voter-contre-ses-interets` | 32 | 32 |
 | `hygiene-du-savoir-secrets-recherche-democratisation` | 31 | 31 |
-| `syndicalisme-histoire-mythes-strategies-gauche` | 24 | 26 |
 | `bouddha-camarade-courants-bouddhiques-mouvements-communistes` | 22 | 22 |
 | `citoyennete-vs-nationalite-residence` | 21 | 21 |
 | `proliferation-recits-vengeance-art-tissu-social` | 20 | 26 |
@@ -35,6 +34,7 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `black-capitalism-critique-capitalisme-racial-cooperatives` | 18 | 18 |
 | `cheque-education-marchandisation-communs-ecole` | 18 | 18 |
 | `pouvoirs-prives-ville-entreprise-cheque-repas` | 18 | 18 |
+| `syndicalisme-histoire-mythes-strategies-gauche` | 17 | 26 |
 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | 17 | 17 |
 | `angles-morts-liberalisme-colonial-imperialisme` | 17 | 17 |
 | `legende-colibri-critique-individualisme-action-collective` | 17 | 17 |
