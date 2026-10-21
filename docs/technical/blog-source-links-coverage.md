@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 283 |
-| Coverage | 18.9 % |
+| Entries with a link | 288 |
+| Coverage | 19.2 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -25,7 +25,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `medecine-brevets-vivant-colonialisme-imperialisme` | 47 | 47 |
 | `pourquoi-voter-contre-ses-interets` | 32 | 32 |
 | `hygiene-du-savoir-secrets-recherche-democratisation` | 31 | 31 |
-| `proliferation-recits-vengeance-art-tissu-social` | 20 | 26 |
 | `prix-communaute-vulnerabilite-inconvenient-dilemme-herisson` | 20 | 20 |
 | `black-capitalism-critique-capitalisme-racial-cooperatives` | 18 | 18 |
 | `syndicalisme-histoire-mythes-strategies-gauche` | 17 | 26 |
@@ -36,6 +35,7 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `cheque-education-marchandisation-communs-ecole` | 16 | 18 |
 | `identite-personnalite-continuite-memoire-thesee-ia` | 16 | 16 |
 | `simulateur-v4-redistribution-quebec-canada` | 16 | 16 |
+| `proliferation-recits-vengeance-art-tissu-social` | 15 | 26 |
 | `citoyennete-vs-nationalite-residence` | 15 | 21 |
 | `art-transgressif-recuperation-extreme-droite` | 15 | 19 |
 | `pouvoirs-prives-ville-entreprise-cheque-repas` | 15 | 18 |
