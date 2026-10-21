@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 536 |
-| Coverage | 35.7 % |
+| Entries with a link | 540 |
+| Coverage | 36.0 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -44,12 +44,12 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `salaire-a-la-qualification-friot` | 13 | 15 |
 | `charite-depolitisation-democratie-services-publics` | 13 | 14 |
 | `non-monogamie-ethique-polyamour-anarchie-relationnelle` | 13 | 14 |
-| `pq-au-pouvoir-consequences-probables-quebec` | 13 | 13 |
 | `enclosure-communs-vol-revente-legislation-neoliberalisme` | 12 | 20 |
 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | 12 | 17 |
 | `simulateur-v4-redistribution-quebec-canada` | 12 | 16 |
 | `elections-quebec-2026-climat-premieres-nations` | 12 | 15 |
 | `neoliberalisme-diviser-regner-astuces-systemiques-solutions` | 12 | 14 |
+| `pq-au-pouvoir-consequences-probables-quebec` | 12 | 13 |
 | `ascendance-bookworm-critique-isekai-capitalisme` | 12 | 12 |
 | `art-transgressif-recuperation-extreme-droite` | 11 | 19 |
 | `bien-banal-bonne-action-contenu-recit-humanite-mauvaise` | 11 | 11 |
