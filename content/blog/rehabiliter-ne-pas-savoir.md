@@ -86,6 +86,8 @@ Chercher le meilleur contre-argument, pas le plus faible : c'est le test du dout
 
 Et cultiver la curiosité comme un plaisir, pas comme un devoir : chaque pièce bien posée rend les suivantes plus faciles, et plus amusantes.
 
+Et cette humilité n'est pas une invention occidentale récente, contrairement à ce que laissait croire l'idée coloniale d'une raison proprement européenne. La tradition de l'*advaita vedanta*, en Inde, pratique le *neti neti*, « ni ceci, ni cela » : on avance en niant les identifications fausses plutôt qu'en affirmant une réponse définitive, et l'on accepte que le réel ne se laisse pas clore par une définition. Le doute méthodique a donc plusieurs maisons, et il remonte à l'Antiquité indienne. Dire « je ne sais pas encore » n'est pas une faiblesse à corriger : c'est une pratique ancienne, et une discipline.
+
 ## Explorez dans le simulateur
 
 On peut tester ce que change une société qui investit dans l'éducation, la recherche et les communs du savoir. Dans notre [simulateur fédéral](/simulateur-federal), activez ces leviers et regardez leur effet sur les indicateurs.
@@ -101,4 +103,4 @@ Les notions d'humilité intellectuelle, de schéma et de rappel actif sont défi
 
 ---
 
-**Sources** : Krumrei-Mancuso, Haggard, LaBouff et Rowatt, *Links between Intellectual Humility and Acquiring Knowledge*, 2019 · Leary et al., *Cognitive and Interpersonal Features of Intellectual Humility*, 2017 · Kruger et Dunning, *Unskilled and Unaware of It*, 1999, et la littérature critique sur l'effet · Tetlock, *Expert Political Judgment*, 2005 ; Tetlock et Gardner, *Superforecasting*, 2015 · Loewenstein, *The Psychology of Curiosity: A Review and Reinterpretation*, 1994 · Dweck, *Mindset*, 2006 · Galef, *The Scout Mindset*, 2021 · Bartlett, *Remembering*, 1932 · Roediger et Karpicke, *Test-Enhanced Learning*, 2006 · Bjork, *Desirable Difficulties*, 1994 · Van Bavel et Packer, *The Power of Us*, 2021.
+**Sources** : Krumrei-Mancuso, Haggard, LaBouff et Rowatt, *Links between Intellectual Humility and Acquiring Knowledge*, 2019 · Leary et al., *Cognitive and Interpersonal Features of Intellectual Humility*, 2017 · Kruger et Dunning, *Unskilled and Unaware of It*, 1999, et la littérature critique sur l'effet · Tetlock, *Expert Political Judgment*, 2005 ; Tetlock et Gardner, *Superforecasting*, 2015 · Loewenstein, *The Psychology of Curiosity: A Review and Reinterpretation*, 1994 · Dweck, *Mindset*, 2006 · Galef, *The Scout Mindset*, 2021 · Bartlett, *Remembering*, 1932 · Roediger et Karpicke, *Test-Enhanced Learning*, 2006 · Bjork, *Desirable Difficulties*, 1994 · Van Bavel et Packer, *The Power of Us*, 2021 · *Neti neti*, méthode de négation de l'*advaita vedanta* (Inde, Antiquité) : avancer en niant les identifications plutôt qu'en affirmant (Vedanta Loka ; The Broken Tusk).

@@ -62,6 +62,8 @@ Deeper than the worldbuilding, it is the moral structure of Harry Potter that po
 
 **The status quo is restored, not transformed.** The "19 years later" epilogue shows the same world: same houses, same ministry (Hermione works there), same social structure. Voldemort is defeated, but the system that produced him -- pure-blood aristocracy, house-elf slavery, Azkaban prison with its torturer-guards -- is intact. Harry became a cop (Auror). The revolution did not happen.
 
+And that status quo is not neutral: it reproduces an imperial order. House-elves are hereditary servants who love to serve, goblins are excluded from wands - that is, from the monopoly of violence -, giants and centaurs are confined to reservations. This is exactly the grammar of colonisation: peoples declared naturally inferior, kept in a role, and deprived of the means to govern themselves. Rowling's magical world did not abolish that order after Voldemort's fall, just as Britain did not give India back after 1945; it tidied it up, and called it peace.
+
 ## 4. HPMOR: rationality vs canon
 
 In 2010, Eliezer Yudkowsky, an AI researcher and founder of the site LessWrong, began publishing *Harry Potter and the Methods of Rationality* (HPMOR). The premise is simple: what if Aunt Petunia had married a university professor instead of Vernon Dursley, and Harry had been raised by a loving scientist, nourished on physics textbooks and cognitive psychology?
@@ -137,4 +139,4 @@ The next work -- the one that does not yet exist -- will have to. A fantasy that
 - Lev Grossman, *The Magicians* (2009), *The Magician King* (2011), *The Magician's Land* (2014), Viking/Penguin.
 - Harry Potter worldbuilding analyses: community discussions on r/HarryPotterBooks, r/Fantasy, and fan essays compiled on TV Tropes (*Headscratchers / Harry Potter*).
 - Peter Harp & Richard Mayer, *How Seductive Details Do Their Damage*, Journal of Educational Psychology, 1998.
-- Walter Benjamin, *The Storyteller* (1936), for the distinction between information and narration in the transmission of stories.
+- Walter Benjamin, *The Storyteller* (1936), for the distinction between information and narration in the transmission of stories · Colonial critique of the magical order: house-elf domestic slavery, antisemitic goblin stereotypes, the hierarchy of creatures as imperial grammar (NBC News, 2020; *Hey Alma*, 2022).

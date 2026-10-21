@@ -63,6 +63,8 @@ Plus profond que le worldbuilding, c'est la structure morale de Harry Potter qui
 
 **Le statu quo est restauré, pas transformé.** L'épilogue « 19 ans plus tard » montre le même monde : mêmes maisons, même ministère (Hermione y travaille), même structure sociale. Voldemort est vaincu, mais le système qui l'a produit - l'aristocratie sang-pur, l'esclavage des elfes, la prison d'Azkaban avec ses gardiens-tortionnaires - est intact. Harry est devenu policier (Auror). La révolution n'a pas eu lieu.
 
+Et ce statu quo n'est pas neutre : il reproduit un ordre impérial. Les elfes de maison sont des domestiques héréditaires qui aiment servir, les gobelins sont exclus de la baguette - autrement dit du monopole de la violence -, les géants et les centaures sont cantonnés à des réserves. C'est exactement la grammaire de la colonisation : des peuples déclarés naturellement inférieurs, maintenus dans un rôle, et privés des moyens de se gouverner. Le monde magique de Rowling n'a pas aboli cet ordre après la chute de Voldemort, comme la Grande-Bretagne n'a pas rendu l'Inde après 1945 ; il l'a rangé, et il l'a appelé la paix.
+
 ## 4. HPMOR : la rationalité contre le canon
 
 En 2010, Eliezer Yudkowsky, chercheur en intelligence artificielle et fondateur du site LessWrong, commence à publier *Harry Potter and the Methods of Rationality* (HPMOR). Le postulat est simple : et si Tante Pétunia avait épousé un professeur d'université au lieu de Vernon Dursley, et que Harry avait été élevé par un scientifique aimant, nourri de manuels de physique et de psychologie cognitive ?
@@ -134,4 +136,4 @@ La prochaine œuvre - celle qui n'existe pas encore - devra le faire. Une fantas
 - Lev Grossman, *The Magicians* (2009), *The Magician King* (2011), *The Magician's Land* (2014), Viking/Penguin.
 - Analyses du worldbuilding de Harry Potter : discussions communautaires sur r/HarryPotterBooks, r/Fantasy, et les essais de fans compilés sur TV Tropes (*Headscratchers / Harry Potter*).
 - Peter Harp & Richard Mayer, *How Seductive Details Do Their Damage*, Journal of Educational Psychology, 1998 (pour l'effet des détails séduisants - cité dans notre stratégie de communication).
-- Walter Benjamin, *Le conteur* (1936), pour la distinction entre information et narration dans la transmission des récits.
+- Walter Benjamin, *Le conteur* (1936), pour la distinction entre information et narration dans la transmission des récits · Critique coloniale de l'ordre magique : esclavage domestique des elfes, stéréotypes antisémites des gobelins, hiérarchie des créatures comme grammaire impériale (NBC News, 2020 ; *Hey Alma*, 2022).
