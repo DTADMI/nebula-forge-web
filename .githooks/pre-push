@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# --- NF-GIT-004 : push sur autorisation explicite (nf-distribute-push-guard.mjs) ---
+if [ -f "$(git rev-parse --show-toplevel)/scripts/nf-push-guard.sh" ]; then
+  bash "$(git rev-parse --show-toplevel)/scripts/nf-push-guard.sh" "$(git rev-parse --show-toplevel)/.git/nf-push-authorized" || exit 1
+fi
+# --- fin NF-GIT-004 ---
