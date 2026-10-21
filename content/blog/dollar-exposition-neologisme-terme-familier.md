@@ -41,6 +41,8 @@ Vous ne pouvez pas dépenser zéro : expliquer l'inconnu est inévitable. Le dan
 - **En littérature** : une œuvre qui lit comme une page Wikipédia. Le lecteur mémorise, mais il ne ressent plus rien.
 - **En jeu** : un mûr de tutoriels qui tue le fun. Le joueur apprend, mais il ne joue plus.
 
+Et le mot « dollar » porte lui-même cette histoire. Il vient du *thaler*, la pièce d'argent frappée en Bohême au XVIe siècle, dont le nom a voyagé avec la monnaie : le *Maria-Theresien-Taler*, frappé à partir de 1741, a servi de monnaie du commerce mondial pendant deux siècles, de l'Europe au Moyen-Orient, à la péninsule Arabique et à la Corne de l'Afrique. En Éthiopie, on l'appelait simplement « le dollar », et il y a circulé bien plus longtemps que dans son pays d'origine. Un mot familier n'est donc pas un mot sans histoire : c'est souvent un mot qui a assez voyagé pour qu'on oublie d'où il vient.
+
 ## La charge cognitive est réelle - et minuscule
 
 La recherche de Nelson Cowan sur la mémoire de travail estime que nous ne tenons confortablement qu'environ **quatre « morceaux » nouveaux** à la fois. Chaque nom, règle, relation ou terme inventé est un retrait de ce petit compte.
@@ -104,4 +106,4 @@ Dépensez-le sur l'idée qui rend votre œuvre unique - et empruntez le reste. C
 
 ---
 
-**Sources** : Darko Suvin, *Metamorphoses of Science Fiction* (1979) · Jakob Nielsen, heuristique « Recognition rather than Recall » (NN/g) · Nelson Cowan, recherche sur les limites de la mémoire de travail · Mata Haggis-Burridge, « The suspension of disbelief versus the budget of believability » · Mythcreants, « How to Teach World Terms Without Confusing Readers » · *Portal* (Valve), exemple du ressort aux mollets
+**Sources** : Darko Suvin, *Metamorphoses of Science Fiction* (1979) · Jakob Nielsen, heuristique « Recognition rather than Recall » (NN/g) · Nelson Cowan, recherche sur les limites de la mémoire de travail · Mata Haggis-Burridge, « The suspension of disbelief versus the budget of believability » · Mythcreants, « How to Teach World Terms Without Confusing Readers » · *Portal* (Valve), exemple du ressort aux mollets · Étymologie et circulation mondiale du *thaler* / dollar d'argent : *Maria-Theresien-Taler* frappé dès 1741, monnaie du commerce en Éthiopie et dans la Corne de l'Afrique (XVIIIe-XIXe siècles).

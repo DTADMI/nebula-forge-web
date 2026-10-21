@@ -24,6 +24,8 @@ You cannot spend zero: explaining the unknown is inevitable. The danger is **bur
 - **In literature**: a work that reads like a Wikipedia page. The reader memorizes, but no longer feels anything.
 - **In games**: a wall of tutorials that kills the fun. The player learns, but no longer plays.
 
+And the word "dollar" itself carries this history. It comes from the *thaler*, the silver coin minted in Bohemia in the 16th century, whose name travelled with the currency: the *Maria Theresa thaler*, minted from 1741, served as a world trade currency for two centuries, from Europe to the Middle East, the Arabian Peninsula and the Horn of Africa. In Ethiopia it was simply called "the dollar", and it circulated there far longer than in its country of origin. A familiar word is therefore not a word without history: it is often a word that has travelled enough for us to forget where it comes from.
+
 ## Cognitive load is real - and tiny
 
 Nelson Cowan's research on working memory estimates we can comfortably hold only about **four new "chunks"** at once. Every name, rule, relationship, or invented term is a withdrawal from that small account.
@@ -87,4 +89,4 @@ Spend it on the idea that makes your work unique - and borrow the rest. That is 
 > - [NFW glossary: media literacy](/glossaire#media-literacy), [commons](/glossaire#commons) and [ethical AI](/glossaire#ethical-ai).
 > - [Nebula Forge: distillation and AI](/blog/distillation-ia-hypocrisie-capitaliste-imperialiste), [pro-social design](/blog/design-pro-social-anti-extraction-retention) and [rehabilitating not-knowing](/blog/rehabiliter-ne-pas-savoir).
 
-**Sources**: Darko Suvin, *Metamorphoses of Science Fiction* (1979) · Jakob Nielsen, "Recognition rather than Recall" heuristic (NN/g) · Nelson Cowan, research on working memory limits · Mata Haggis-Burridge, "The suspension of disbelief versus the budget of believability" · Mythcreants, "How to Teach World Terms Without Confusing Readers" · *Portal* (Valve), the calf-spring example
+**Sources**: Darko Suvin, *Metamorphoses of Science Fiction* (1979) · Jakob Nielsen, "Recognition rather than Recall" heuristic (NN/g) · Nelson Cowan, research on working memory limits · Mata Haggis-Burridge, "The suspension of disbelief versus the budget of believability" · Mythcreants, "How to Teach World Terms Without Confusing Readers" · *Portal* (Valve), the calf-spring example · Etymology and world circulation of the *thaler* / silver dollar: *Maria Theresa thaler* minted from 1741, trade currency in Ethiopia and the Horn of Africa (18th-19th centuries).
