@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 236 |
-| Coverage | 15.7 % |
+| Entries with a link | 243 |
+| Coverage | 16.2 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -28,7 +28,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `bouddha-camarade-courants-bouddhiques-mouvements-communistes` | 22 | 22 |
 | `citoyennete-vs-nationalite-residence` | 21 | 21 |
 | `proliferation-recits-vengeance-art-tissu-social` | 20 | 26 |
-| `enclosure-communs-vol-revente-legislation-neoliberalisme` | 20 | 20 |
 | `prix-communaute-vulnerabilite-inconvenient-dilemme-herisson` | 20 | 20 |
 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | 19 | 19 |
 | `black-capitalism-critique-capitalisme-racial-cooperatives` | 18 | 18 |
@@ -54,6 +53,7 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `encadrement-loyers-rendement-proprietaire-solutions-monde` | 14 | 14 |
 | `neoliberalisme-diviser-regner-astuces-systemiques-solutions` | 14 | 14 |
 | `non-monogamie-ethique-polyamour-anarchie-relationnelle` | 14 | 14 |
+| `enclosure-communs-vol-revente-legislation-neoliberalisme` | 13 | 20 |
 | `avant-capitalisme-archeologie-du-possible-economie-morale` | 13 | 13 |
 | `business-bien-etre-developpement-personnel-gourous` | 13 | 13 |
 | `pq-au-pouvoir-consequences-probables-quebec` | 13 | 13 |
