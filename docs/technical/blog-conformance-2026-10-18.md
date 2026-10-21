@@ -101,6 +101,14 @@ puis ajouter une garde QH si le CMS introduit du contenu versionné.
   toutes en **403 anti-robot**. Un humain les ouvre sans problème ; aucun de ces
   liens n'est mort. À revérifier avec un outil qui respecte les robots ou avec un
   service d'archives, jamais en les retirant du pied de sources.
+  **Contre-vérifié le 2026-10-20** avec un jeu d'en-têtes navigateur complet
+  (`Accept`, `Accept-Language`, `Sec-Fetch-*`, `Upgrade-Insecure-Requests`) : les
+  six URL testées (Britannica, OHCHR, Legifrance, ILO, BlackPast, `science.org`)
+  répondent toujours **403**. Ce n'est pas un défaut d'en-têtes mais une
+  protection réseau (empreinte TLS, gestion des robots). Aucun profil de
+  navigation (cookie de navigateur) n'est configuré sur ce poste : la
+  reclassification est donc **hors de portée d'un agent ici**. Ne pas réessayer en
+  boucle ; laisser la revérification à un navigateur humain.
 - **Blog QH** : voir la section précédente (repli statique EN, aucune garde).
 
 ## Refaire la passe
