@@ -28,6 +28,8 @@ Elsewhere, other regimes of nudity survived longer. In Japan, mixed bathing (*ko
 
 In other words: the current rule is neither universal, nor ancient, nor natural. It is recent, local, and imposed.
 
+And this is not only a matter of European beaches. In the kingdom of Travancore, in southern India, clothing was a weapon of caste: until the middle of the 19th century, women of lower castes were not allowed to cover their upper bodies, and a tax, known as the "breast tax", was levied on those who did. From 1813 to 1859, Channar women led a revolt to win that right, until an 1859 order partially granted it. The body "to be covered" was therefore not a question of natural modesty: it was a marker of rank, and a violence of caste under British colonisation.
+
 ## The mechanisms: gender, market, platform
 
 Three forces sustain this reduction.
@@ -97,4 +99,4 @@ The [simulator](/simulator) shows how public policy distributes resources betwee
 
 Read also: [Kinks, consent and justice](/blog/kinks-consentement-justice-sexualites-libres), [Gender, division and propaganda](/blog/genre-division-propagande-patriarcat-feminisme-solidarite) and [Masculine performance](/blog/performance-masculine-virilite-violence-narratif-sexualite).
 
-**Sources**: Meta Oversight Board, recommendations on adult nudity and nipples, January 2023; Canadian Charter of Rights and Freedoms, section 15; Quebec Charter of Human Rights and Freedoms, CQLR c. C-12, section 10; Utah Code, law allowing breastfeeding in public, May 2018; Idaho Code, law in force 1 July 2018; *History of Nudity* and *History of Swimwear*, historical overviews; *Naturism in Germany* and *Freikörperkultur*, documentation of the FKK movement founded in the late 19th century; scholarship on Japanese mixed bathing (*konyoku*) and its restriction in the Meiji era; US press coverage of the 1935 arrest of 42 shirtless men in Atlantic City and the 1936 New York authorisation.
+**Sources**: Meta Oversight Board, recommendations on adult nudity and nipples, January 2023; Canadian Charter of Rights and Freedoms, section 15; Quebec Charter of Human Rights and Freedoms, CQLR c. C-12, section 10; Utah Code, law allowing breastfeeding in public, May 2018; Idaho Code, law in force 1 July 2018; *History of Nudity* and *History of Swimwear*, historical overviews; *Naturism in Germany* and *Freikörperkultur*, documentation of the FKK movement founded in the late 19th century; scholarship on Japanese mixed bathing (*konyoku*) and its restriction in the Meiji era; US press coverage of the 1935 arrest of 42 shirtless men in Atlantic City and the 1936 New York authorisation · Channar revolt in Travancore (India, 1813-1859): the right to cover the upper body, the "breast tax" and clothing as a caste marker (Wikipedia; CLPR, 2026).
