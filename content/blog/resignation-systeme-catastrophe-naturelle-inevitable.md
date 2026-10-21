@@ -140,7 +140,7 @@ Ces choix sont politiques, pas météorologiques. Ce que chaque parti propose se
 
 **Sources** :
 - Patrick Rothfuss, *The Name of the Wind*, 2007 (analogie de la tempête : cruel, pas méchant). ([Open Library](https://openlibrary.org/works/OL8479867W))
-- Roland Barthes, *Mythologies*, 1957 (le mythe transforme l'histoire en nature).
+- Roland Barthes, *Mythologies*, 1957 (le mythe transforme l'histoire en nature). ([Open Library](https://openlibrary.org/works/OL1375089W))
 - Martin Seligman et Steven Maier, travaux sur l'impuissance apprise, 1967.
 - Margaret Thatcher, formule « there is no alternative » (années 1980), largement documentée.
 - Protocole de Montréal, 1987 (protection de la couche d'ozone), Programme des Nations unies pour l'environnement.

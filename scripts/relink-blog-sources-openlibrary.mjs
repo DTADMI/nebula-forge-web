@@ -137,7 +137,11 @@ for (const file of files) {
     if (HAS_LINK.test(entry)) continue;
     if (JOURNALISH.test(entry)) continue;
     const title = bookTitle(entry);
-    if (!title || title.split(" ").length < 2) continue;
+    // Un titre d'un seul mot est un cas legitime (Leviathan, Remembering,
+    // Superintelligence, Fordlandia, Doppelganger) : on borne par la longueur
+    // du titre et non par le nombre de mots. Les gardes d'auteur et d'annee
+    // restent seules juge de la correspondance.
+    if (!title || title.replace(/[^\p{L}\p{N}]/gu, "").length < 6) continue;
     const author = authorSurname(entry);
     const year = entryYear(entry);
     const signed = Boolean(author && normalize(author).length >= 3);

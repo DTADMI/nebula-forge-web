@@ -151,6 +151,23 @@ for (const file of files) {
     }
     if ((text.match(/\*\*/gu) ?? []).length % 2 !== 0) failures.push(`${id}: ${label} content has an unmatched bold marker (broken emphasis)`);
   }
+  // Guard (incident 2026-10-21) : un resolveur automatique a pose un second lien
+  // Open Library sur une entree qui en portait deja un, produisant
+  // « … ([Open Library](a)) ([Open Library](b)) ». Une entree de sources ne
+  // repete jamais une URL, et ne porte jamais deux liens Open Library : deux
+  // liens pour une meme source sont le signe d'un resolveur passe deux fois.
+  for (const [label, text] of [["French", content], ["English", contentEn]]) {
+    const foot = sourceFooter(text);
+    if (!foot) continue;
+    for (const entry of foot.split(/\u00b7|\n(?=\s*(?:[-*]|\d+\.)\s)/u)) {
+      const urls = [...entry.matchAll(/https?:\/\/[^\s)]+/gu)].map((match) => match[0]);
+      const duplicate = urls.find((url, index) => urls.indexOf(url) !== index);
+      if (duplicate) failures.push(`${id}: ${label} source entry repeats a URL (${duplicate}) - duplicate link`);
+      if ((entry.match(/openlibrary\.org/gu) ?? []).length > 1) {
+        failures.push(`${id}: ${label} source entry carries more than one Open Library link - keep a single one`);
+      }
+    }
+  }
   if (/!\[[^\]]*\]\([^)]*\)/u.test(content) && /!\[\]\(/u.test(content)) failures.push(`${id}: every image needs non-empty alt text`);
   if (/^\s*\|/mu.test(content) && !hasTable(content)) failures.push(`${id}: table-like content has no valid Markdown header separator`);
 }

@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 625 |
-| Coverage | 41.6 % |
+| Entries with a link | 633 |
+| Coverage | 42.2 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -34,11 +34,11 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `encadrement-loyers-rendement-proprietaire-solutions-monde` | 14 | 14 |
 | `hygiene-du-savoir-secrets-recherche-democratisation` | 13 | 31 |
 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | 13 | 19 |
-| `pouvoirs-prives-ville-entreprise-cheque-repas` | 13 | 18 |
 | `rassembler-eduquer-organiser-echecs-mouvements-gauche` | 13 | 15 |
 | `salaire-a-la-qualification-friot` | 13 | 15 |
 | `charite-depolitisation-democratie-services-publics` | 13 | 14 |
 | `non-monogamie-ethique-polyamour-anarchie-relationnelle` | 13 | 14 |
+| `pouvoirs-prives-ville-entreprise-cheque-repas` | 12 | 18 |
 | `simulateur-v4-redistribution-quebec-canada` | 12 | 16 |
 | `elections-quebec-2026-climat-premieres-nations` | 12 | 15 |
 | `neoliberalisme-diviser-regner-astuces-systemiques-solutions` | 12 | 14 |
@@ -53,12 +53,12 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `identite-personnalite-continuite-memoire-thesee-ia` | 10 | 16 |
 | `fin-rente-locative-acces-propriete` | 10 | 15 |
 | `avant-capitalisme-archeologie-du-possible-economie-morale` | 10 | 13 |
-| `business-bien-etre-developpement-personnel-gourous` | 10 | 13 |
-| `mythe-nature-humaine-egoisme-cooperation-altruisme` | 10 | 12 |
-| `pensee-essentialisante-xenophobie-ia` | 10 | 12 |
 | `colonialisme-peuplement-terres-volees-land-back-decolonisation` | 10 | 11 |
 | `autonomie-alimentaire-souverainete-agriculture` | 10 | 10 |
 | `bataille-non-votants-gauche-campagne-terrain` | 10 | 10 |
 | `mur-mitoyen-solarpunk-partage-collectivisation` | 10 | 10 |
 | `enclosure-communs-vol-revente-legislation-neoliberalisme` | 9 | 20 |
+| `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | 9 | 17 |
+| `business-bien-etre-developpement-personnel-gourous` | 9 | 13 |
+| `mythe-nature-humaine-egoisme-cooperation-altruisme` | 9 | 12 |
 
