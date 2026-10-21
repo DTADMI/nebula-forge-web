@@ -55,6 +55,8 @@ This is not an opinion. It is history. The modern police were born in the 19th c
 
 In London, the Metropolitan Police was created in 1829. Its main mission: to protect warehouses, docks, and shops. Rich neighborhoods were patrolled; poor neighborhoods were ignored -- except when hunger produced riots. In Paris, the police prefecture was reorganized under Napoleon to surveil the dangerous classes -- workers, the unemployed, migrants. In the United States, the first police forces of the South were literally *slave patrols* -- militias tasked with hunting down escaped slaves.
 
+And the empire pushed the logic further. In British India, the *Criminal Tribes Act* of 1871 designated entire communities, often nomadic, as "criminals by birth": being born into one of them was enough to be registered, surveilled, forcibly displaced and confined to a residence. The colonial police there did not protect people: they administered populations deemed dangerous by their mere existence. The principle has not disappeared: today it is called racial profiling, registering, and it still targets the same people.
+
 The function has not changed. The police protect property. They ticket the homeless, not the developers who leave housing empty. They arrest shoplifters, not the bosses who steal wages. They fine pedestrians who cross outside the crosswalk, not the car manufacturers who killed public transit.
 
 And when they're not ticketing, they're recording.
@@ -121,4 +123,5 @@ Next time, I'll contest. And I hope you will too.
 - Michel Foucault, *Discipline and Punish*, 1975.
 - *Highway Safety Code*, Quebec, CQLR c C-24.2.
 - Privacy Act, RSC 1985, c P-21.
+- *Criminal Tribes Act* (British India, 1871): designation of entire communities as "hereditary criminals", surveillance and forced displacement.
 - Our piece: [The dictatorship of the automobile](/blog/dictature-automobile-routes-transports-lobbys).

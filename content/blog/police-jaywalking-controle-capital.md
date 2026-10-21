@@ -55,6 +55,8 @@ Ce n'est pas une opinion. C'est l'histoire. La police moderne est née au XIXe s
 
 À Londres, la Metropolitan Police a été créée en 1829. Sa mission principale : protéger les entrepôts, les docks, les commerces. Les quartiers riches étaient patrouillés ; les quartiers pauvres, ignorés - sauf quand la faim y produisait des émeutes. À Paris, la préfecture de police a été réorganisée sous Napoléon pour surveiller les classes dangereuses - les ouvriers, les sans-emploi, les migrant·e·s. Aux États-Unis, les premières forces de police du Sud étaient littéralement des *slave patrols* - des milices chargées de traquer les esclaves en fuite.
 
+Et l'empire a poussé la logique plus loin. En Inde britannique, le *Criminal Tribes Act* de 1871 a désigné des communautés entières, souvent nomades, comme « criminelles de naissance » : être né dans l'une d'elles suffisait à être fiché, surveillé, déplacé de force et astreint à résidence. La police coloniale n'y protégeait pas des personnes : elle administrait des populations jugées dangereuses par leur seule existence. Le principe n'a pas disparu : il s'appelle aujourd'hui contrôle au faciès, fichage, et il vise toujours les mêmes.
+
 La fonction n'a pas changé. La police protège la propriété. Elle verbalise les sans-abris, pas les promoteurs qui laissent des logements vides. Elle arrête les voleurs à l'étalage, pas les patrons qui volent les salaires. Elle donne des amendes aux piétons qui traversent hors des clous, pas aux constructeurs automobiles qui ont tué les transports en commun.
 
 Et quand elle ne verbalise pas, elle enregistre.
@@ -114,4 +116,5 @@ La prochaine fois, je contesterai. Et j'espère que vous aussi.
 - Michel Foucault, *Surveiller et punir*, 1975.
 - *Code de la sécurité routière*, Québec, RLRQ c C-24.2.
 - Loi sur la protection des renseignements personnels, LRC 1985, c P-21.
+- *Criminal Tribes Act* (Inde britannique, 1871) : désignation de communautés entières comme « criminelles héréditaires », surveillance et déplacement forcés.
 - Notre note : [La dictature de l'automobile](/blog/dictature-automobile-routes-transports-lobbys).
