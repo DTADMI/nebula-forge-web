@@ -34,6 +34,8 @@ No. In the Netherlands, children enjoy far greater freedom of movement, because 
 
 In cities of the global South, green spaces cool 70% less (*Nature Comms*, 2024). Poor neighbourhoods are systematically hotter and less green. Thermal justice overlaps with racial and economic justice (*Nature Climate Change*, 2026).
 
+And generous public space is not a recent invention. In Isfahan, in Iran, Shah Abbas I had the Naqsh-e Jahan Square built from 1598, an immense public space of nearly 90,000 square metres, bordered by the royal mosque, the palace, the covered bazaar and a private mosque: a place where power, commerce, prayer and strolling met, designed at the scale of the pedestrian and of water. Four centuries later, it is still a living place, not a set. A park, a square, a covered bazaar are not a luxury: they are infrastructures of common life, and history shows they could be designed before the automobile.
+
 ## Myth 6: Public transit is for the poor
 
 Four city dwellers in ten lack decent access to transit (UITP, 2026). Transport inequalities are a predictor of economic inequality.
@@ -91,4 +93,4 @@ The best cities are not the ones with the tallest skyscrapers. They are the ones
 
 ---
 
-**Sources**: Appleyard & Lintell 1972; Hillman PSI; Moreno 2016; McGill 2024; The Walrus 2024; Barcelona Public Health 2021-2025; Nature Comms 2024; Nature Climate Change 2026; Oldenburg 1989; UCL 2021; UITP 2026; J. Transport Geography 2024; Nature 2024; Sustainability 2024.
+**Sources**: Appleyard & Lintell 1972; Hillman PSI; Moreno 2016; McGill 2024; The Walrus 2024; Barcelona Public Health 2021-2025; Nature Comms 2024; Nature Climate Change 2026; Oldenburg 1989; UCL 2021; UITP 2026; J. Transport Geography 2024; Nature 2024; Sustainability 2024 · Naqsh-e Jahan Square in Isfahan (Iran, built from 1598, nearly 89,600 m²): public space, bazaar, mosques and palace at pedestrian scale (UNESCO; Wikipedia).

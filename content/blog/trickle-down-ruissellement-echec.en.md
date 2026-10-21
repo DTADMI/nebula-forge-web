@@ -49,6 +49,8 @@ They invest, therefore they hire, they say. In truth, jobs follow demand for goo
 
 History would have validated the recipe, they say. We are still looking for the example. Reagan left deficits, Bush a crisis, Kansas a failure, Truss a market crisis. The documented cases are failures.
 
+And there is an older, vaster and crueller case. European colonisation promised exactly this: that the empire would bring roads, schools, hospitals and prosperity, and that development would eventually trickle down to the colonised. In Algeria, the "civilising mission" was the name of that promise from 1830 onward. The record is documented: massive land expropriation, confinement of populations, the code de l'indigénat, and an Algerian population reduced by about a third between 1830 and 1857 by famine, disease and massacres. What trickled down were profits; what remained was misery. The trickle-down doctrine therefore did not merely fail somewhere: it served, for more than a century, to cover the appropriation of a people's wealth.
+
 ### "Too much tax kills tax"
 
 The Laffer curve would prove rates must be cut, they say. The curve exists in theory, but it never says where its peak lies. At the rates observed in rich countries, we were not on the wrong side: cutting taxes reduced revenue, not raised growth.
@@ -82,4 +84,4 @@ The notions of propensity to consume, tax avoidance and social return are define
 
 ---
 
-**Sources**: Dabla-Norris, Kochhar, Suphaphiphat, Ricka and Tsounta, *Causes and Consequences of Income Inequality: A Global Perspective*, IMF, 2015 · *Kansas experiment* (Kansas Senate Bill Substitute HB 2117, 2012; repeal 2017) · Tax Policy Center and Brookings, analyses of the Kansas experiment · Arthur Laffer / Laffer curve (1980s) · Kemp-Roth Tax Cut, 1981 · Alan Greenspan on "starve the beast", reported in Ron Suskind, *The Price of Loyalty*, 2004 · Bureau of Economic Analysis and Center on Budget and Policy Priorities · Centre for Economic Performance / Institute for Fiscal Studies on the 2022 UK mini-budget.
+**Sources**: Dabla-Norris, Kochhar, Suphaphiphat, Ricka and Tsounta, *Causes and Consequences of Income Inequality: A Global Perspective*, IMF, 2015 · *Kansas experiment* (Kansas Senate Bill Substitute HB 2117, 2012; repeal 2017) · Tax Policy Center and Brookings, analyses of the Kansas experiment · Arthur Laffer / Laffer curve (1980s) · Kemp-Roth Tax Cut, 1981 · Alan Greenspan on "starve the beast", reported in Ron Suskind, *The Price of Loyalty*, 2004 · Bureau of Economic Analysis and Center on Budget and Policy Priorities · Centre for Economic Performance / Institute for Fiscal Studies on the 2022 UK mini-budget · French "civilising mission" in Algeria (1830-1962): colonisation, land expropriation, the code de l'indigénat and demographic collapse (Genocide Watch; University of Algiers).

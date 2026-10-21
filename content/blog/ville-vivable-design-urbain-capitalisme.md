@@ -49,6 +49,8 @@ Non. Aux Pays-Bas, les enfants jouissent d'une liberté de mouvement bien supér
 
 Dans les villes du Sud global, les espaces verts refroidissent 70 % moins (*Nature Comms*, 2024). Les quartiers pauvres sont systématiquement plus chauds et moins verts. La justice thermique recoupe la justice raciale et économique (*Nature Climate Change*, 2026).
 
+Et l'espace public généreux n'est pas une invention récente. À Ispahan, en Iran, le Shah Abbas Ier a fait construire à partir de 1598 la place Naqsh-e Jahan, un immense espace public de près de 90 000 mètres carrés, bordé de la mosquée royale, du palais, du bazar couvert et d'une mosquée privée : un lieu où se rencontraient le pouvoir, le commerce, la prière et la promenade, pensé à l'échelle du piéton et de l'eau. Quatre siècles plus tard, elle est toujours un lieu de vie, pas un décor. Un parc, une place, un bazar couvert ne sont pas un luxe : ce sont des infrastructures de la vie commune, et l'histoire montre qu'on a su les concevoir avant l'automobile.
+
 ## Mythe 6 : Le transport en commun, pour les pauvres
 
 Quatre citadins sur dix n'ont pas d'accès convenable au transport (UITP, 2026). Les inégalités de transport sont un prédicteur d'inégalité économique.
@@ -106,4 +108,4 @@ Les meilleures villes ne sont pas celles aux plus hauts gratte-ciel. Ce sont cel
 
 ---
 
-**Sources** : Appleyard & Lintell 1972; Hillman PSI; Moreno 2016; McGill 2024; The Walrus 2024; Barcelona Public Health 2021-2025; Nature Comms 2024; Nature Climate Change 2026; Oldenburg 1989; UCL 2021; UITP 2026; J. Transport Geography 2024; Nature 2024; Sustainability 2024.
+**Sources** : Appleyard & Lintell 1972; Hillman PSI; Moreno 2016; McGill 2024; The Walrus 2024; Barcelona Public Health 2021-2025; Nature Comms 2024; Nature Climate Change 2026; Oldenburg 1989; UCL 2021; UITP 2026; J. Transport Geography 2024; Nature 2024; Sustainability 2024 · Place Naqsh-e Jahan d'Ispahan (Iran, construite à partir de 1598, près de 89 600 m²) : espace public, bazar, mosquées et palais à l'échelle piétonne (UNESCO ; Wikipédia).

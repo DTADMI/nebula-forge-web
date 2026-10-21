@@ -10,6 +10,8 @@ Zoning looks technical and boring. That is exactly why it is so effective. Behin
 
 In the United States, single-family zoning, which forbids anything but a detached house across vast swathes of the city, was born in part to exclude. The historian Richard Rothstein, in *The Color of Law* (2017), documents how zoning, racial covenants and redlining served to separate Black people from the rest of the population, a legacy that still structures US cities.
 
+And the weapon is not only North American. In British India, more than sixty cities were organised after 1858 on a two-town model: the "Civil Lines", white, spacious and leafy, reserved for Europeans, separated from the dense and under-served Indigenous "Black Town". Green belts, railway lines and esplanades served as sanitary cordons. The zoning of colonisation separated explicitly by race, and it lasted after independence. When people say zoning is "neutral and technical", one should remember where that technique comes from.
+
 The mechanism is simple: by imposing large minimum lots, minimum parking and a ban on multi-unit housing, prices are pushed up. The rich isolate themselves in enclaves, and the others are pushed to the periphery, dependent on the car, hence on oil, hence on the job that pays to get around.
 
 > **Go deeper: minimum parking, a hidden tax**
@@ -99,3 +101,4 @@ The "housing" module and territorial levers of our [federal simulator](/simulate
 - *The Impacts of Minimum Parking Requirements: A Research Synthesis*, UCLA, 2023.
 - Carlos Moreno, *The Fifteen-Minute City*, 2020.
 - Henri Lefebvre, *The Right to the City*, 1968; David Harvey, *Rebel Cities*, 2012.
+- Two-speed colonial cities in British India (white "Civil Lines", Indigenous "Black Town", more than sixty cities after 1858): sanitary cordons and racial segregation (Urban Studies Institute, 2026).

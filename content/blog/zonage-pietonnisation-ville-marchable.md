@@ -27,6 +27,8 @@ Le zonage paraît technique et ennuyeux. C'est exactement pour cela qu'il est si
 
 Aux États-Unis, le zonage unifamilial, qui interdit tout autre chose qu'une maison individuelle sur de vastes pans de ville, est né en partie pour exclure. L'historien Richard Rothstein, dans *The Color of Law* (2017), documente comment le zonage, les clauses raciales et le redlining ont servi à séparer les Noirs du reste de la population, un héritage qui structure encore les villes états-uniennes.
 
+Et l'arme n'est pas que nord-américaine. Dans l'Inde britannique, plus de soixante villes ont été organisées après 1858 selon un modèle à deux villes : les « Civil Lines », quartiers blancs, spacieux et arborés, réservés aux Européens, séparés du « Black Town » indigène, dense et laissé sans services. Des ceintures vertes, des voies ferrées et des esplanades servaient de cordons sanitaires. Le zonage de la colonisation séparait explicitement par la race, et il a duré après l'indépendance. Quand on dit que le zonage est « neutre et technique », il faut se souvenir d'où vient cette technique.
+
 Le mécanisme est simple : en imposant de grands terrains minimums, des parkings minimums et l'interdiction du multi-logement, on fait monter les prix. Les riches s'isolent dans des enclaves, et les autres sont repoussés en périphérie, dépendants de la voiture, donc du pétrole, donc du travail qui paie pour se déplacer.
 
 > **Approfondir : le parking minimum, un impôt caché**
@@ -116,3 +118,4 @@ Le module « logement » et les leviers territoriaux de notre [simulateur fédé
 - *The Impacts of Minimum Parking Requirements: A Research Synthesis*, UCLA, 2023.
 - Carlos Moreno, *La ville du quart d'heure*, 2020.
 - Henri Lefebvre, *Le droit à la ville*, 1968 ; David Harvey, *Rebel Cities*, 2012.
+- Villes coloniales à deux vitesses en Inde britannique (« Civil Lines » blanches, « Black Town » indigène, plus de soixante villes après 1858) : cordons sanitaires et ségrégation raciale (Urban Studies Institute, 2026).
