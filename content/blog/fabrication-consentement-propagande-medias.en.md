@@ -60,6 +60,8 @@ An independent press would guarantee a diversity of viewpoints, they say. Yet th
 
 We, supposedly, have press freedom; propaganda would be Putin or Kim Jong-un. In truth, the propaganda of democracies is subtler, and more effective, because it presents itself as free information. Chomsky says it: the system works all the better for believing itself free.
 
+And history confirms it: modern propaganda was not born in dictatorships, it was born in liberal democracies and empires. In 1917, the United States created the Committee on Public Information, known as the Creel Committee, the first large-scale state propaganda agency, tasked with manufacturing consent for entering the war. Before that, the Boer War (1899-1902), fought for control of South Africa's gold mines, had already been the first imperial war waged as much in the newspapers as on the ground: both sides spent fortunes to win British and European opinion. Mass propaganda therefore did not precede democracy; it accompanied it, and it served first to make colonisation acceptable and to cover imperial conquests.
+
 ### "People are too gullible, it is their fault"
 
 If people believe nonsense, it is because they do not think, they say. Yet it is not gullibility, it is saturation. We are bombarded, repeated at, framed, and we have neither the time, nor the energy, nor access to alternative information. Manipulation is not an individual fault, it is an industry.
@@ -99,4 +101,4 @@ The "media" module of our [federal simulator](/simulateur-federal) models public
 
 ---
 
-**Sources**: Herman & Chomsky, *Manufacturing Consent* (1988, the five-filter propaganda model) · Chomsky, *Media Control* · *Digital News Report Canada* (2025, Postmedia/Bell/Quebecor concentration) · Postman, *Amusing Ourselves to Death* (1985) · Lippmann, *Public Opinion* (1922, "manufacturing consent") · Entman, *Framing* (1993) · Finland, media education (resilience to disinformation).
+**Sources**: Herman & Chomsky, *Manufacturing Consent* (1988, the five-filter propaganda model) · Chomsky, *Media Control* · *Digital News Report Canada* (2025, Postmedia/Bell/Quebecor concentration) · Postman, *Amusing Ourselves to Death* (1985) · Lippmann, *Public Opinion* (1922, "manufacturing consent") · Entman, *Framing* (1993) · Finland, media education (resilience to disinformation) · Committee on Public Information (Creel Committee, United States, 1917-1919) and Boer War propaganda (1899-1902): the birth of modern state propaganda in imperial democracy.

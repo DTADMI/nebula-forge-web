@@ -34,6 +34,8 @@ En hiver, on conseille aux locataires de baisser le chauffage et de mettre un ch
 
 L'ironie, c'est que le logement mal isolé est souvent le plus cher à chauffer : on paie davantage pour avoir froid.
 
+Et cette insalubrité n'est pas une fatalité naturelle : elle a une histoire, et elle a servi des politiques de contrôle. En 1896, la peste frappe Bombay, en Inde britannique. La réponse coloniale n'est pas d'assainir les logements ouvriers, entassés dans des *chawls* surpeuplés : elle est de fouiller les maisons de force, de déplacer les populations pauvres vers des camps de quarantaine et de séparer les quartiers par la race. La maladie était réelle ; le remède a surtout déplacé et surveillé les pauvres, pendant que les causes - le logement entassé, la propriété, l'absence d'égouts - restaient intactes. C'est le même choix qu'aujourd'hui, à une autre échelle : on gère les corps plutôt que de changer les murs.
+
 ## Le bruit, ou le vivre-ensemble en jeu
 
 L'isolation, ce n'est pas que thermique. C'est aussi acoustique. Et un logement mal isolé du son, c'est un logement où l'on entend tout : les voisins qui marchent, les disputes, la télévision.
@@ -99,4 +101,4 @@ Le module « écologie » et « nationalisation » de notre [simulateur fédéra
 
 ---
 
-**Sources** : ONPE, *précarité énergétique* (millions de ménages) · *Passoires thermiques* (DPE F/G, France) · *Surmortalité hivernale et logement froid* (santé publique) · *Le bâtiment : ~40 % de l'énergie, ~1/3 des émissions* (GIEC/ADEME) · OMS, *logement et santé* (moisissures, maladies respiratoires) · *Bruit et conflits de voisinage* (études) · *Rénovation thermique* (18 % des émissions, climat).
+**Sources** : ONPE, *précarité énergétique* (millions de ménages) · *Passoires thermiques* (DPE F/G, France) · *Surmortalité hivernale et logement froid* (santé publique) · *Le bâtiment : ~40 % de l'énergie, ~1/3 des émissions* (GIEC/ADEME) · OMS, *logement et santé* (moisissures, maladies respiratoires) · *Bruit et conflits de voisinage* (études) · *Rénovation thermique* (18 % des émissions, climat) · Peste de Bombay (1896-1897) : *chawls* surpeuplés, inspections forcées, camps de quarantaine et ségrégation des quartiers pauvres en Inde britannique (National Army Museum ; Wikipédia).

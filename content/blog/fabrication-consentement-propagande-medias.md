@@ -79,6 +79,8 @@ La presse indépendante garantirait la diversité des points de vue, dit-on. Or 
 
 Nous, nous aurions la liberté de la presse ; la propagande, ce serait Poutine ou Kim Jong-un. En vérité, la propagande des démocraties est plus subtile, et plus efficace, parce qu'elle se présente comme de l'information libre. Chomsky le dit : le système fonctionne d'autant mieux qu'il se croit libre.
 
+Et l'histoire le confirme : la propagande moderne n'est pas née dans les dictatures, elle est née dans les démocraties libérales et les empires. En 1917, les États-Unis créent le Committee on Public Information, dit comité Creel, première agence d'État de propagande à grande échelle, chargée de fabriquer l'accord avec l'entrée en guerre. Avant cela, la guerre des Boers (1899-1902), menée pour le contrôle des mines d'or d'Afrique du Sud, avait déjà été la première guerre impériale livrée autant dans les journaux que sur le terrain : les deux camps y ont dépensé des fortunes pour gagner l'opinion britannique et européenne. La propagande de masse n'a donc pas précédé la démocratie ; elle l'a accompagnée, et elle a servi d'abord à rendre acceptable la colonisation et à couvrir les conquêtes impériales.
+
 ### « Les gens sont trop crédules, c'est leur faute »
 
 Si les gens croient des bêtises, c'est qu'ils ne réfléchissent pas, dit-on. Or ce n'est pas de la crédulité, c'est de la saturation. On bombarde, on répète, on cadre, et on n'a ni le temps, ni l'énergie, ni l'accès à l'information alternative. La manipulation n'est pas une faute individuelle, c'est une industrie.
@@ -118,4 +120,4 @@ Le module « médias » de notre [simulateur fédéral](/simulateur-federal) mod
 
 ---
 
-**Sources** : Herman & Chomsky, *Manufacturing Consent* (1988, le modèle de propagande à 5 filtres) · Chomsky, *Les médias et la démocratie* · *Digital News Report Canada* (2025, concentration Postmedia/Bell/Quebecor) · Postman, *Se distraire à en mourir* (1985) · Lippmann, *Public Opinion* (1922, la « fabrication du consentement ») · Entman, *Framing* (1993) · Finlande, éducation aux médias (résistance à la désinformation).
+**Sources** : Herman & Chomsky, *Manufacturing Consent* (1988, le modèle de propagande à 5 filtres) · Chomsky, *Les médias et la démocratie* · *Digital News Report Canada* (2025, concentration Postmedia/Bell/Quebecor) · Postman, *Se distraire à en mourir* (1985) · Lippmann, *Public Opinion* (1922, la « fabrication du consentement ») · Entman, *Framing* (1993) · Finlande, éducation aux médias (résistance à la désinformation) · Committee on Public Information (comité Creel, États-Unis, 1917-1919) et propagande de la guerre des Boers (1899-1902) : naissance de la propagande d'État moderne en démocratie impériale.

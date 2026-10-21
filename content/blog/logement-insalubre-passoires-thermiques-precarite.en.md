@@ -14,6 +14,8 @@ In winter, tenants are advised to turn down the heating and put on a sweater. No
 
 The irony is that a poorly insulated home is often the most expensive to heat: you pay more to be cold.
 
+And this insalubrity is not a natural fate: it has a history, and it has served policies of control. In 1896, plague struck Bombay, in British India. The colonial response was not to make workers' housing healthy, crowded as it was in overcrowded *chawls*: it was to search houses by force, move poor populations into quarantine camps and separate neighbourhoods by race. The disease was real; the remedy above all displaced and surveilled the poor, while the causes - crowded housing, property, the lack of sewers - remained intact. It is the same choice as today, on another scale: we manage bodies rather than change the walls.
+
 ## Noise, or living together at stake
 
 Insulation is not only thermal. It is also acoustic. And a home poorly insulated from sound is a home where you hear everything: neighbours walking, arguments, the television.
@@ -79,4 +81,4 @@ The "ecology" and "nationalization" modules of our [federal simulator](/simulate
 
 ---
 
-**Sources**: ONPE, *energy poverty* (millions of households) · *Thermal sieves* (DPE F/G, France) · *Winter excess mortality and cold housing* (public health) · *Buildings: ~40% of energy, ~1/3 of emissions* (IPCC/ADEME) · WHO, *housing and health* (mould, respiratory disease) · *Noise and neighbourhood conflicts* (studies) · *Thermal renovation* (18% of emissions, climate).
+**Sources**: ONPE, *energy poverty* (millions of households) · *Thermal sieves* (DPE F/G, France) · *Winter excess mortality and cold housing* (public health) · *Buildings: ~40% of energy, ~1/3 of emissions* (IPCC/ADEME) · WHO, *housing and health* (mould, respiratory disease) · *Noise and neighbourhood conflicts* (studies) · *Thermal renovation* (18% of emissions, climate) · Bombay plague (1896-1897): overcrowded *chawls*, forced inspections, quarantine camps and segregation of poor neighbourhoods in British India (National Army Museum; Wikipedia).
