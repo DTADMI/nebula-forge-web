@@ -31,6 +31,8 @@ En ligne, ce n'est pas le monde qui parle. C'est une petite fraction qui produit
 
 L'attention suit une loi de puissance : quelques comptes raflent la majorité des vues, des partages et des indignations. Conséquence immédiate : ce que l'on voit à l'écran n'est pas un échantillon de la population. C'est un échantillon de ceux qui parlent fort, et les plus bruyants ne sont pas les plus nombreux.
 
+Et cette mécanique a un précédent politique, sans algorithmes. Sous la colonisation, les colons d'Algérie représentaient environ un dixième de la population, mais possédaient la presse, les mairies et les sièges au parlement colonial dès les années 1880, et parlaient au nom de la colonie entière. Une minorité de colons façonnait la politique de la métropole, tandis que la majorité algérienne, privée de droits politiques, n'avait presque aucune voix. La règle du 1 % n'est donc pas née avec les réseaux sociaux : elle est la vieille règle de ceux qui possèdent les moyens de parler.
+
 ## Pourquoi les modérés se taisent
 
 Elisabeth Noelle-Neumann, en 1974, a décrit la spirale du silence : les gens évaluent en permanence quelle opinion gagne ; ceux qui croient la leur minoritaire se taisent par peur de l'isolement. En ligne, cette spirale s'accélère : un fil dominé par une position extrême fait croire que tout le monde pense ainsi, et pousse les modérés au silence.
@@ -122,4 +124,4 @@ Les notions, spirale du silence, loi de puissance, bots sociaux, sont définies 
 
 ---
 
-**Sources** : Noelle-Neumann, *The Spiral of Silence*, 1974 · Nielsen, *Participation Inequality: The 90-9-1 Rule*, 2006 · Ferrara, Varol, Davis, Menczer et Flammini, *The Rise of Social Bots*, 2016 · Tufekci, *YouTube, the Great Radicalizer*, 2018 · Millie et al., *Engagement-Based Ranking*, 2021 · Bender, Gebru et al., *On the Dangers of Stochastic Parrots*, 2021 · Ouyang et al., *Training Language Models to Follow Instructions*, 2022 · Pew Research Center, enquêtes sur la représentativité des utilisateurs de médias sociaux.
+**Sources** : Noelle-Neumann, *The Spiral of Silence*, 1974 · Nielsen, *Participation Inequality: The 90-9-1 Rule*, 2006 · Ferrara, Varol, Davis, Menczer et Flammini, *The Rise of Social Bots*, 2016 · Tufekci, *YouTube, the Great Radicalizer*, 2018 · Millie et al., *Engagement-Based Ranking*, 2021 · Bender, Gebru et al., *On the Dangers of Stochastic Parrots*, 2021 · Ouyang et al., *Training Language Models to Follow Instructions*, 2022 · Pew Research Center, enquêtes sur la représentativité des utilisateurs de médias sociaux · Minorité de colons européens en Algérie (environ un dixième de la population) dominant presse, municipalités et représentation parlementaire, des années 1880 à l'indépendance : colonisation et fabrication de l'opinion (Brower, *The Colonization of Names* ; histoire de l'Algérie coloniale).

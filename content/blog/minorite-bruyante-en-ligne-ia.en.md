@@ -10,6 +10,8 @@ Online, it is not the world that speaks. It is a small fraction that produces al
 
 Attention follows a power law: a few accounts take the majority of views, shares and outrage. Immediate consequence: what you see on screen is not a sample of the population. It is a sample of those who speak loudly, and the loudest are not the most numerous.
 
+And this mechanism has a political precedent, without algorithms. Under colonisation, the settlers of Algeria made up about a tenth of the population, but owned the press, the town halls and the seats in the colonial parliament from the 1880s onward, and spoke in the name of the entire colony. A minority of settlers shaped metropolitan policy, while the Algerian majority, deprived of political rights, had almost no voice. The 1% rule was therefore not born with social networks: it is the old rule of those who own the means of speaking.
+
 ## Why the moderate fall silent
 
 Elisabeth Noelle-Neumann, in 1974, described the spiral of silence: people constantly assess which opinion is winning; those who believe theirs is in the minority fall silent out of fear of isolation. Online, this spiral accelerates: a thread dominated by an extreme position makes it seem that everyone thinks that way, and pushes the moderate into silence.
@@ -101,4 +103,4 @@ The notions, spiral of silence, power law, social bots, are defined in our [glos
 
 ---
 
-**Sources**: Noelle-Neumann, *The Spiral of Silence*, 1974 · Nielsen, *Participation Inequality: The 90-9-1 Rule*, 2006 · Ferrara, Varol, Davis, Menczer and Flammini, *The Rise of Social Bots*, 2016 · Tufekci, *YouTube, the Great Radicalizer*, 2018 · Millie et al., *Engagement-Based Ranking*, 2021 · Bender, Gebru et al., *On the Dangers of Stochastic Parrots*, 2021 · Ouyang et al., *Training Language Models to Follow Instructions*, 2022 · Pew Research Center, surveys on the representativeness of social media users.
+**Sources**: Noelle-Neumann, *The Spiral of Silence*, 1974 · Nielsen, *Participation Inequality: The 90-9-1 Rule*, 2006 · Ferrara, Varol, Davis, Menczer and Flammini, *The Rise of Social Bots*, 2016 · Tufekci, *YouTube, the Great Radicalizer*, 2018 · Millie et al., *Engagement-Based Ranking*, 2021 · Bender, Gebru et al., *On the Dangers of Stochastic Parrots*, 2021 · Ouyang et al., *Training Language Models to Follow Instructions*, 2022 · Pew Research Center, surveys on the representativeness of social media users · European settler minority in Algeria (about a tenth of the population) dominating press, municipalities and parliamentary representation, from the 1880s to independence: colonisation and the manufacture of opinion (Brower, *The Colonization of Names*; history of colonial Algeria).
