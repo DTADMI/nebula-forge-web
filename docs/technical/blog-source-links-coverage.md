@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 274 |
-| Coverage | 18.3 % |
+| Entries with a link | 283 |
+| Coverage | 18.9 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -34,7 +34,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `legende-colibri-critique-individualisme-action-collective` | 17 | 17 |
 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | 16 | 19 |
 | `cheque-education-marchandisation-communs-ecole` | 16 | 18 |
-| `biais-fixation-statu-quo-couts-irrecuperables` | 16 | 16 |
 | `identite-personnalite-continuite-memoire-thesee-ia` | 16 | 16 |
 | `simulateur-v4-redistribution-quebec-canada` | 16 | 16 |
 | `citoyennete-vs-nationalite-residence` | 15 | 21 |
@@ -61,4 +60,5 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `mythe-nature-humaine-egoisme-cooperation-altruisme` | 12 | 12 |
 | `pensee-essentialisante-xenophobie-ia` | 12 | 12 |
 | `rehabiliter-ne-pas-savoir` | 12 | 12 |
+| `bien-banal-bonne-action-contenu-recit-humanite-mauvaise` | 11 | 11 |
 
