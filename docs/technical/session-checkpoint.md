@@ -60,8 +60,13 @@ sac de 1591, exode de 2012-2013).
   renvoie alors **tous** ces chemins, et `nf-commit` les stage : le commit
   n'embarque plus que des `mode change 100644 => 100755`, sans contenu. Détection :
   `git diff --summary | grep -c 'mode change'` avant de commiter. Prévention :
-  `git config core.fileMode false` dans le dépôt, et ne jamais construire la liste
-  de chemins par `awk '{print $2}'` sans filtrer les seuls `^ M`/`^??` de contenu.
+  `git config core.fileMode false` dans le dépôt. **Piège jumeau, même jour** :
+  construire la liste de chemins par `awk '$1=="M"'` rate les fichiers dont le
+  statut est `MM` (staged **et** modifié), notamment `lib/blog-posts.generated.ts`
+  après un `build:blog` rejoué : le commit part alors sans le fichier généré et la
+  garde de fraîcheur de la CI échoue. Toujours extraire les chemins par
+  `git status --porcelain | cut -c4-`, jamais par un test d'égalité sur le premier
+  champ.
 - **Garde de push désormais installée aussi dans nfw** : `.githooks/pre-push` et
   `scripts/nf-push-guard.sh`. Autoriser avec `bash ../scripts/nf-authorize-push.sh
   -m "<raison>"` exécuté **depuis nfw** (écrit le jeton de nfw, journalisé dans
