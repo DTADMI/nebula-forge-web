@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 243 |
-| Coverage | 16.2 % |
+| Entries with a link | 249 |
+| Coverage | 16.6 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -26,7 +26,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `pourquoi-voter-contre-ses-interets` | 32 | 32 |
 | `hygiene-du-savoir-secrets-recherche-democratisation` | 31 | 31 |
 | `bouddha-camarade-courants-bouddhiques-mouvements-communistes` | 22 | 22 |
-| `citoyennete-vs-nationalite-residence` | 21 | 21 |
 | `proliferation-recits-vengeance-art-tissu-social` | 20 | 26 |
 | `prix-communaute-vulnerabilite-inconvenient-dilemme-herisson` | 20 | 20 |
 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | 19 | 19 |
@@ -40,6 +39,7 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `biais-fixation-statu-quo-couts-irrecuperables` | 16 | 16 |
 | `identite-personnalite-continuite-memoire-thesee-ia` | 16 | 16 |
 | `simulateur-v4-redistribution-quebec-canada` | 16 | 16 |
+| `citoyennete-vs-nationalite-residence` | 15 | 21 |
 | `art-transgressif-recuperation-extreme-droite` | 15 | 19 |
 | `elections-quebec-2026-climat-premieres-nations` | 15 | 15 |
 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | 15 | 15 |
