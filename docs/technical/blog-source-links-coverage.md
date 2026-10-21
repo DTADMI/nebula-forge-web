@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 257 |
-| Coverage | 17.1 % |
+| Entries with a link | 274 |
+| Coverage | 18.3 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -25,7 +25,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `medecine-brevets-vivant-colonialisme-imperialisme` | 47 | 47 |
 | `pourquoi-voter-contre-ses-interets` | 32 | 32 |
 | `hygiene-du-savoir-secrets-recherche-democratisation` | 31 | 31 |
-| `bouddha-camarade-courants-bouddhiques-mouvements-communistes` | 22 | 22 |
 | `proliferation-recits-vengeance-art-tissu-social` | 20 | 26 |
 | `prix-communaute-vulnerabilite-inconvenient-dilemme-herisson` | 20 | 20 |
 | `black-capitalism-critique-capitalisme-racial-cooperatives` | 18 | 18 |
@@ -61,4 +60,5 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `fausses-solutions-verdissage-capitalisme-vert` | 12 | 12 |
 | `mythe-nature-humaine-egoisme-cooperation-altruisme` | 12 | 12 |
 | `pensee-essentialisante-xenophobie-ia` | 12 | 12 |
+| `rehabiliter-ne-pas-savoir` | 12 | 12 |
 
