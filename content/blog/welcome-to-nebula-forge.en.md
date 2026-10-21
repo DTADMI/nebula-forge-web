@@ -17,6 +17,8 @@ Our flagship product, QuestHunt, is already live: it transforms the way people e
 - GameHub: a game platform powered by WebGPU
 - AscentLegacy: worldbuilding exploring African civilisations
 
+And if we explore African civilisations with AscentLegacy, it is not for decoration. The material history of those societies - the salt and gold routes of Mali, the Swahili cities of the east coast, the great enclosures of Zimbabwe in the Middle Ages - shows complex formations, with their classes, exchanges and institutions, which the colonial account long reduced to "tribes". We start from what excavations and written sources establish, not from picture-book imagery. A studio that builds worlds is responsible for what it shows.
+
 > **Go deeper: "Never do evil", a design principle**
 >
 > The principle is not a display slogan: it translates into verifiable technical choices. No dark patterns, those interfaces that trap the user, no advertising tracking, no authentication required to read, no infinite scroll designed for addiction. The guardrails are in the code and in CI: accessibility tests, component audits, refusing unnecessary collection. A product that needs to manipulate to work is not a good product, it is a trap.
@@ -38,4 +40,4 @@ Follow our journey as we bring these projects to life.
 > - [NFW glossary: ethical AI](/glossaire#ethical-ai) and [digital commons](/glossaire#data-commons).
 > - [Nebula Forge: our editorial position](/blog/position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial) and [the redistribution simulator](/blog/simulateur-redistribution-quebec-canada-2026).
 
-**Sources**: public pages and project sheets of Nebula Forge Digital Studio in this repository (consulted 17 September 2026).
+**Sources**: public pages and project sheets of Nebula Forge Digital Studio in this repository (consulted 17 September 2026) · Material history of precolonial Africa (salt and gold routes of Mali, Swahili cities, Great Zimbabwe): archaeology and history, against the colonial account of "tribes".

@@ -24,6 +24,8 @@ Inspiré du simulateur *The Extraction: Capitalism Simulator* (postcapitalistrob
 
 Nous croyons que les décisions fiscales devraient être éclairées par des données, pas par des dogmes. Trop souvent, le débat oppose « baisses d'impôts = croissance » à « hausses d'impôts = justice sociale » sans qu'aucun des deux camps ne montre ses chiffres. Notre simulateur permet de visualiser la distribution actuelle par décile, d'ajuster les taux, revenu, fortune, corporatif, gains en capital, TVQ/TPS, d'activer un dividende citoyen, de modifier le salaire minimum et les redevances sur les ressources naturelles, et d'observer l'impact en temps réel sur le coefficient de Gini, la pauvreté, le pouvoir d'achat médian et le solde budgétaire.
 
+Et redistribuer n'est pas une invention moderne. L'Empire inca, entre 1438 et 1532, tenait son économie par un réseau de greniers d'État, les *qullqa*, alimentés par le *mit'a*, le travail tournant des Quechua, qui servaient à nourrir les populations, les armées et les travaux publics en cas de mauvaise récolte. La redistribution y était une institution, pas une charité. Les sociétés humaines ont donc organisé le partage bien avant l'impôt moderne, et sur d'autres continents : notre simulateur ne fait que chiffrer, avec les outils d'aujourd'hui, une question très ancienne.
+
 ## Quelques constats qui ressortent du modèle
 
 L'impôt sur la fortune est le levier le plus puissant, d'abord : un impôt de 1 % par an sur la fortune de plus de 2 M$, modèle scandinave, fait baisser le Gini d'environ 0,45 à environ 0,35 et finance des dépenses sociales significatives sans déficit. Ce n'est pas une opinion : la Norvège, le Danemark et la Suisse l'appliquent avec succès.
@@ -63,4 +65,4 @@ Ajustez les paramètres, comparez les scénarios, et faites-vous votre propre id
 
 ---
 
-**Sources** : Statistique Canada (Comptes du bilan national, T1 2026) · DPB/PBO (Estimation du sommet de la distribution, 2025) · Revenu Québec (Barèmes 2026) · Budget du Québec 2025-2026 · *The Extraction: Capitalism Simulator* (postcapitalistrobots.com) · Thomas Blanchet (Long Run Wealth Tax Simulator) · Gabriel Zucman & Emmanuel Saez (Tax Simulator, Berkeley)
+**Sources** : Statistique Canada (Comptes du bilan national, T1 2026) · DPB/PBO (Estimation du sommet de la distribution, 2025) · Revenu Québec (Barèmes 2026) · Budget du Québec 2025-2026 · *The Extraction: Capitalism Simulator* (postcapitalistrobots.com) · Thomas Blanchet (Long Run Wealth Tax Simulator) · Gabriel Zucman & Emmanuel Saez (Tax Simulator, Berkeley) · Économie redistributive de l'Empire inca (1438-1532) : greniers *qullqa* et travail tournant du *mit'a* des Quechua (Wikipédia ; économie inca).

@@ -8,6 +8,8 @@ Inspired by the *The Extraction: Capitalism Simulator* (postcapitalistrobots.com
 
 We believe tax decisions should be informed by data, not dogma. Too often, the debate pits "tax cuts = growth" against "tax hikes = social justice" without either camp showing its numbers. Our simulator lets you visualise the current distribution by decile, adjust rates, income, wealth, corporate, capital gains, QST/GST, activate a citizens' dividend, change the minimum wage and natural-resource royalties, and watch the impact in real time on the Gini coefficient, poverty, median purchasing power and the budget balance.
 
+And redistribution is not a modern invention. The Inca Empire, between 1438 and 1532, held its economy together through a network of state storehouses, the *qullqa*, supplied by the *mit'a*, the rotating labour of the Quechua, which served to feed populations, armies and public works in case of a bad harvest. Redistribution there was an institution, not a charity. Human societies therefore organised sharing long before the modern tax, and on other continents: our simulator merely puts numbers, with today's tools, on a very old question.
+
 ## Some findings that emerge from the model
 
 The wealth tax is the most powerful lever, first: a 1% annual tax on wealth above $2M, the Scandinavian model, brings the Gini down from about 0.45 to about 0.35 and funds significant social spending without a deficit. This is not an opinion: Norway, Denmark and Switzerland apply it successfully.
@@ -47,4 +49,4 @@ Adjust the parameters, compare the scenarios, and make up your own mind. The dat
 
 ---
 
-**Sources**: Statistics Canada (National Balance Sheet Accounts, Q1 2026) · PBO/DPB (Top of the distribution estimate, 2025) · Revenu Québec (2026 brackets) · Quebec Budget 2025-2026 · *The Extraction: Capitalism Simulator* (postcapitalistrobots.com) · Thomas Blanchet (Long Run Wealth Tax Simulator) · Gabriel Zucman & Emmanuel Saez (Tax Simulator, Berkeley)
+**Sources**: Statistics Canada (National Balance Sheet Accounts, Q1 2026) · PBO/DPB (Top of the distribution estimate, 2025) · Revenu Québec (2026 brackets) · Quebec Budget 2025-2026 · *The Extraction: Capitalism Simulator* (postcapitalistrobots.com) · Thomas Blanchet (Long Run Wealth Tax Simulator) · Gabriel Zucman & Emmanuel Saez (Tax Simulator, Berkeley) · Redistributive economy of the Inca Empire (1438-1532): *qullqa* storehouses and the rotating *mit'a* labour of the Quechua (Wikipedia; Inca economy).

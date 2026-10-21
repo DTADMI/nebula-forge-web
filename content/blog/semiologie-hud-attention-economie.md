@@ -83,6 +83,8 @@ Chez QuestHunt, nous avons appliqué ce principe en **7 rounds de réduction de 
 
 Les icônes ne sont pas « universelles » - elles sont **culturellement apprises.** Une loupe signifie « recherche » parce qu'on nous l'a enseigné, pas parce que c'est inné. Dans une culture sans loupes optiques, ce symbole ne veut rien dire.
 
+Et la couleur est aussi un langage appris, parfois inversé d'une culture à l'autre. En Chine, le rouge signifie la joie, la fête et la chance : c'est la couleur du mariage et des enveloppes qu'on offre. Le blanc, lui, est la couleur du deuil. Un concepteur qui habille une célébration de blanc, ou une alerte de rouge, exporte donc ses conventions sans le dire. Ce n'est pas une anecdote exotique : c'est la preuve que la sémiologie d'une interface n'est jamais neutre, elle est située, et elle voyage.
+
 La règle QH « Position > Icône » est fondée sur la psychologie cognitive : **le cerveau humain mémorise les emplacements spatiaux plus vite et plus durablement que les symboles visuels.** C'est pourquoi :
 
 - Sur votre téléphone, vous trouvez une app par sa position - pas par son icône
@@ -252,3 +254,7 @@ Dans un système socialiste, ils seraient dictés par **la minimisation de l'eff
 ---
 
 *Document évolutif.*
+
+> **Références**
+>
+> Sémiologie de la couleur : symbolique chinoise du rouge (joie, mariage) et du blanc (deuil). Voir aussi l'ensemble des notes d'interface du blog.

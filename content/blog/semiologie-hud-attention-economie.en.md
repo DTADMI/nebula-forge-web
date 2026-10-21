@@ -39,6 +39,8 @@ Nielsen Norman Group has documented for 20 years: showing all available informat
 
 Icons aren't universal - they're culturally learned. A magnifying glass means "search" because we were taught that, not because it's innate. The QH rule "Position > Icon" is grounded in cognitive psychology: the human brain memorizes spatial locations faster and more durably than visual symbols.
 
+And colour too is a learned language, sometimes reversed from one culture to another. In China, red means joy, celebration and luck: it is the colour of weddings and of the envelopes one gives. White, for its part, is the colour of mourning. A designer who dresses a celebration in white, or an alert in red, therefore exports their conventions without saying so. This is no exotic anecdote: it proves that the semiology of an interface is never neutral, it is situated, and it travels.
+
 > **Moving an indicator between two pages is stealing the user's attention so they can re-learn what they already knew.**
 
 ---
@@ -142,3 +144,7 @@ A pictogram in the right place, that doesn't move, that says exactly what it mus
 6. Fagerholt & Lorentzon (2009). Beyond the HUD.
 7. QuestHunt HUD Semiology + Visual Noise Reduction docs (2026).
 8. WCAG 2.2 Target Size Minimum.
+
+> **References**
+>
+> Semiology of colour: Chinese symbolism of red (joy, weddings) and white (mourning). See also the blog's other interface notes.

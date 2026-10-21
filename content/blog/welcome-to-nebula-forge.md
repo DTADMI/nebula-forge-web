@@ -32,6 +32,8 @@ Notre produit phare, QuestHunt, est déjà en ligne : il transforme la façon do
 - GameHub : plateforme de jeux propulsée par WebGPU
 - AscentLegacy : construction de mondes explorant les civilisations africaines
 
+Et si nous explorons les civilisations africaines avec AscentLegacy, ce n'est pas par décor. L'histoire matérielle de ces sociétés - les routes du sel et de l'or du Mali, les cités swahili de la côte est, les grands enclos du Zimbabwe au Moyen Âge - montre des formations complexes, avec leurs classes, leurs échanges et leurs institutions, que le récit colonial a longtemps réduites à des « tribus ». Nous partons de ce que les fouilles et les sources écrites établissent, pas de l'imagerie d'Épinal. Un studio qui bâtit des mondes a la responsabilité de ce qu'il donne à voir.
+
 > **Approfondir : « Ne jamais faire le mal », un principe de conception**
 >
 > Le principe n'est pas un slogan d'affichage : il se traduit par des choix techniques vérifiables. Pas de dark patterns, ces interfaces qui piègent l'utilisateur, pas de pistage publicitaire, pas d'authentification exigée pour lire, pas d'infinis défilements conçus pour l'addiction. Les garde-fous sont dans le code et dans la CI : tests d'accessibilité, audit des composants, refus de la collecte inutile. Un produit qui a besoin de manipuler pour fonctionner n'est pas un bon produit, c'est un piège.
@@ -53,4 +55,4 @@ Suivez notre parcours tandis que nous donnons vie à ces projets.
 > - [Glossaire NFW : IA éthique](/glossaire#ethical-ai) et [communs numériques](/glossaire#data-commons).
 > - [Nebula Forge : notre position éditoriale](/blog/position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial) et [le simulateur de redistribution](/blog/simulateur-redistribution-quebec-canada-2026).
 
-**Sources** : pages publiques et fiches de projet Nebula Forge Digital Studio dans ce dépôt (consultées le 17 septembre 2026).
+**Sources** : pages publiques et fiches de projet Nebula Forge Digital Studio dans ce dépôt (consultées le 17 septembre 2026) · Histoire matérielle de l'Afrique précoloniale (routes du sel et de l'or du Mali, cités swahili, Grand Zimbabwe) : archéologie et histoire, contre le récit colonial des « tribus ».
