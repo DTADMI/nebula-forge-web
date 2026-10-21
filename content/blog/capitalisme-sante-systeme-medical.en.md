@@ -348,4 +348,4 @@ Is public health a failure? No. It is a promise we stopped keeping. The question
 
 ---
 
-*Last updated: 4 September 2026. Living document - report relevant data, studies or examples.*
+*Last updated: 4 September 2026. Living document - report relevant data, studies or examples.* ([DOI 10.1016/j.socscimed.2020.113530](https://doi.org/10.1016/j.socscimed.2020.113530))

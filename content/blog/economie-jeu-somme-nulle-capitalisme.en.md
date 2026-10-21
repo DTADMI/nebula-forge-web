@@ -137,8 +137,8 @@ Our simulator directly models these transfers: a wealth tax against r > g, a lif
 - Hope & Limberg, *Tax cuts for the wealthy only benefit the rich*, LSE, 2022.
 - OECD, *Decoupling of Wages from Productivity*, 2023.
 - Dadabhai Naoroji, *England's Debt to India* (1867) and *Poverty and Un-British Rule in India* (1901): the *drain of wealth* theory (more than a quarter of India's revenue to Britain).
-- Ostry, Berg & Tsangarides, *Redistribution, Inequality, and Growth*, IMF, 2014.
+- Ostry, Berg & Tsangarides, *Redistribution, Inequality, and Growth*, IMF, 2014. ([Open Library](https://openlibrary.org/works/OL28662002W))
 - Thomas Piketty, *Capital in the Twenty-First Century*, 2013.
 - Vivre en Ville x Léger, *Étude sur le marché locatif résidentiel*, 2024.
-- *High Rises and Housing Stress*, Journal of Planning, 2024.
+- *High Rises and Housing Stress*, Journal of Planning, 2024. ([DOI 10.1080/01944363.2022.2126382](https://doi.org/10.1080/01944363.2022.2126382))
 - Canadian Tax Observatory, *Canada's K-shaped Economy*, 2026; INRS, *La nouvelle géographie sociale de Montréal*, 2018.

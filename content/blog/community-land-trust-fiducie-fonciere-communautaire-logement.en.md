@@ -99,6 +99,6 @@ These choices are public choices. What each party proposes on housing, land and 
 - Canadian Network of Community Land Trusts, 2023 census: communityland.ca.
 - Territoires solidaires (Quebec) and Fiducie foncière communautaire de Verdun: territoiressolidaires.ca, verduncommun.ca.
 - Eric Rosenfield (Literate Machine), *The Technofeudal Roadmap to Socialism*, October 8, 2026 ("Dual Power" chapter): literatemachine.com.
-- Adam Greenfield, *Lifehouse: Taking Care of Ourselves in a World on Fire*, Verso, 2024.
+- Adam Greenfield, *Lifehouse: Taking Care of Ourselves in a World on Fire*, Verso, 2024. ([Open Library](https://openlibrary.org/works/OL38924449W))
 - Canada Mortgage and Housing Corporation, "Adapting the Community Land Trust Model for Quebec": cmhc-schl.gc.ca.
 - Coop City (Bronx) and limited-equity housing: comparative overview of cooperative housing.

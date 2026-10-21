@@ -144,15 +144,15 @@ And if they have no answer at all, it's because they've never looked under the w
 > - [Nebula Forge: GDP, a bad indicator](/blog/pib-absurdite-indicateur-croissance-bien-etre), [imperialism and plunder](/blog/imperialisme-guerre-pillage-domination) and [degrowth and green growth](/blog/climat-ecosocialisme-transition).
 
 **Sources**:
-Steven Pinker, *Enlightenment Now: The Case for Reason, Science, Humanism, and Progress*, Viking, 2018.
+- Steven Pinker, *Enlightenment Now: The Case for Reason, Science, Humanism, and Progress*, Viking, 2018.
 - *Waiting for Steven Pinker's Enlightenment*, The Nation, March 2018 (detailed critique by David A. Bell).
 - *Steven Pinker's Misguided Optimism*, The New Republic, March 2018 (critique by Samuel Moyn).
 - *When Truth and Reason Are No Longer Enough*, The Atlantic, April 2018.
-- Ursula K. Le Guin, *The Ones Who Walk Away from Omelas*, 1973.
+- Ursula K. Le Guin, *The Ones Who Walk Away from Omelas*, 1973. ([Open Library](https://openlibrary.org/works/OL15056584W))
 - Karl Marx, *Capital*, Volume III (tendency of the rate of profit to fall), 1894.
 - Karl Löwith, *Meaning in History: The Theological Implications of the Philosophy of History*, 1949.
-- Peter Gay, *The Enlightenment: An Interpretation*, 1966-1969.
+- Peter Gay, *The Enlightenment: An Interpretation*, 1966-1969. ([Open Library](https://openlibrary.org/works/OL924644W))
 - Immanuel Kant, *The Conflict of the Faculties* (section on progress), 1798.
-- E.P. Thompson, *The Making of the English Working Class*, 1963.
+- E.P. Thompson, *The Making of the English Working Class*, 1963. ([Open Library](https://openlibrary.org/works/OL2761522W))
 - Jason Hickel, *The Divide: A Brief Guide to Global Inequality and its Solutions*, 2017.
-- Silvia Federici, *Caliban and the Witch: Women, the Body and Primitive Accumulation*, 2004. ([DOI 10.1093/occmed/kqz016](https://doi.org/10.1093/occmed/kqz016))
+- Silvia Federici, *Caliban and the Witch: Women, the Body and Primitive Accumulation*, 2004.

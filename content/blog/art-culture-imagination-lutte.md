@@ -90,4 +90,4 @@ Le module CSGU (salaire à vie) de notre [simulateur fédéral](/simulateur-fede
 
 ---
 
-**Sources** : Fisher, *Capitalist Realism* (2009) · Benjamin, *L'Œuvre d'art à l'ère de sa reproductibilité technique* (1935) · Rancière, *Le Partage du sensible* (2000) · Debord, *La Société du spectacle* (1967) · Gramsci (hégémonie culturelle) · Jameson, *L'Inconscient politique* (1981) · Muralisme mexicain (Rivera, Orozco, Siqueiros ; Posada, 1852-1913).
+**Sources** : Fisher, *Capitalist Realism* (2009) ([Open Library](https://openlibrary.org/works/OL15683250W)) · Benjamin, *L'Œuvre d'art à l'ère de sa reproductibilité technique* (1935) · Rancière, *Le Partage du sensible* (2000) ([Open Library](https://openlibrary.org/works/OL9233533W)) · Debord, *La Société du spectacle* (1967) ([Open Library](https://openlibrary.org/works/OL3160238W)) · Gramsci (hégémonie culturelle) · Jameson, *L'Inconscient politique* (1981) · Muralisme mexicain (Rivera, Orozco, Siqueiros ; Posada, 1852-1913).

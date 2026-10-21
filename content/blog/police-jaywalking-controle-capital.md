@@ -110,7 +110,7 @@ La prochaine fois, je contesterai. Et j'espère que vous aussi.
 **Sources** :
 - Peter Norton, *Fighting Traffic: The Dawn of the Motor Age in the American City*, MIT Press, 2008.
 - *United States v. National City Lines*, 1949 (condamnation pour conspiration des lobbys automobiles).
-- Alex Vitale, *The End of Policing*, Verso, 2017.
+- Alex Vitale, *The End of Policing*, Verso, 2017. ([Open Library](https://openlibrary.org/works/OL19735566W))
 - Kristian Williams, *Our Enemies in Blue: Police and Power in America*, 2004.
 - Sidney Harring, *Policing a Class Society: The Experience of American Cities, 1865-1915*, 1983.
 - Michel Foucault, *Surveiller et punir*, 1975.

@@ -78,4 +78,4 @@ The "immigration" module of our [federal simulator](/simulateur-federal) models 
 
 ---
 
-**Sources**: Anderson, *Imagined Communities* (1983, the nation as construction) · Arendt, *The Origins of Totalitarianism* (1951, statelessness) · Torpey, *The Invention of the Passport* (2000, the history of nationality) · *Naturalisation* (conditions, fees) · UNHCR, *Stateless people* (millions) · Sharma, *Home Rule* (2020) · Balibar, *We, the People of Europe?* (2001).
+**Sources**: Anderson, *Imagined Communities* (1983, the nation as construction) ([Open Library](https://openlibrary.org/works/OL1702855W)) · Arendt, *The Origins of Totalitarianism* (1951, statelessness) ([Open Library](https://openlibrary.org/works/OL10460640W)) · Torpey, *The Invention of the Passport* (2000, the history of nationality) ([Open Library](https://openlibrary.org/works/OL8325594W)) · *Naturalisation* (conditions, fees) · UNHCR, *Stateless people* (millions) · Sharma, *Home Rule* (2020) ([Open Library](https://openlibrary.org/works/OL20743482W)) · Balibar, *We, the People of Europe?* (2001). ([Open Library](https://openlibrary.org/works/OL2841256W))

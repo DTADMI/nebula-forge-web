@@ -100,7 +100,7 @@ The "transport" module of our [federal simulator](/simulateur-federal) models fr
 **Sources**:
 
 - Hans Monderman, shared space and naked streets (Oosterwolde, 1998; Drachten, early 2000s; died 2008).
-- Gilles Duranton & Matthew A. Turner, *The Fundamental Law of Road Congestion: Evidence from US Cities*, American Economic Review, 2011.
+- Gilles Duranton & Matthew A. Turner, *The Fundamental Law of Road Congestion: Evidence from US Cities*, American Economic Review, 2011. ([DOI 10.1257/aer.101.6.2616](https://doi.org/10.1257/aer.101.6.2616))
 - Peter Norton, *Fighting Traffic: The Dawn of the Motor Age in the American City*, MIT Press, 2008 (the invention of "jaywalking").
 - *United States v. National City Lines*, 1949 (streetcar dismantling by GM, Standard Oil and Firestone).
 - Transportstyrelsen, *Nollvisionen*; International Transport Forum, *Sweden: Road Safety Country Profile*, 2025 (213 deaths in 2024, -21% since 2014).

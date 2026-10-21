@@ -123,7 +123,7 @@ These choices are decided in politics. What each party proposes on immigration, 
 ---
 
 **Sources**:
-- Recent African origin of modern humans and dispersal out of Africa (about 60,000 to 70,000 years ago): encyclopedic syntheses and published work (including PNAS, "Why did modern human populations disperse from Africa ca. 60,000 years ago?").
+- Recent African origin of modern humans and dispersal out of Africa (about 60,000 to 70,000 years ago): encyclopedic syntheses and published work (including PNAS, "Why did modern human populations disperse from Africa ca. 60,000 years ago?"). ([DOI 10.1073/pnas.0510792103](https://doi.org/10.1073/pnas.0510792103))
 - Peopling of the Americas and the White Sands footprints (21,000 to 23,000 years, radiocarbon dating on seeds, 2021): National Park Service, Wikipedia, online journals.
 - Austronesian expansion (from Taiwan, about 3000 to 1500 BCE, towards Madagascar and Rapa Nui): comparative syntheses on Austronesian peoples and the peopling of Oceania.
 - Bantu expansion (Grassfields, Nigeria-Cameroon, about 5,000 to 1,500 years, about 500 languages and 350 million speakers): Oxford Research Encyclopedia of African History, Wikipedia.

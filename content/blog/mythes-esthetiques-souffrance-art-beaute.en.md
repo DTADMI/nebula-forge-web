@@ -133,14 +133,14 @@ And the next time someone presents a cursed artist as proof that genius is born 
 > - [Nebula Forge: art and imagination in struggle](/blog/art-culture-imagination-lutte), [transgressive art and its recuperation](/blog/art-transgressif-recuperation-extreme-droite) and [masculine performance](/blog/performance-masculine-virilite-violence-narratif-sexualite).
 
 **Sources**:
-- Susan Sontag, *Illness as Metaphor* (1978) and *AIDS and Its Metaphors* (1989).
+- Susan Sontag, *Illness as Metaphor* (1978) and *AIDS and Its Metaphors* (1989). ([Open Library](https://openlibrary.org/works/OL496481W))
 - Arnold Hauser, *The Social History of Art*, 1951.
-- Linda Nochlin, *Why Have There Been No Great Women Artists?*, 1971.
+- Linda Nochlin, *Why Have There Been No Great Women Artists?*, 1971. ([Open Library](https://openlibrary.org/works/OL1716621W))
 - Naomi Wolf, *The Beauty Myth*, 1990.
-- Pierre Bourdieu, *The Rules of Art*, 1992.
+- Pierre Bourdieu, *The Rules of Art*, 1992. ([Open Library](https://openlibrary.org/works/OL38053429W))
 - Raymond Williams, *Culture and Society*, 1958.
-- Janet Wolff, *The Social Production of Art*, 1981.
+- Janet Wolff, *The Social Production of Art*, 1981. ([Open Library](https://openlibrary.org/works/OL3105567W))
 - Dorothy Ko, *Cinderella's Sisters: A Revisionist History of Footbinding*, 2005.
-- Valerie Steele, *The Corset: A Cultural History*, 2001.
+- Valerie Steele, *The Corset: A Cultural History*, 2001. ([Open Library](https://openlibrary.org/works/OL13559680W))
 - Kathy Davis, *Dubious Equalities and Embodied Differences: Cultural Studies on Cosmetic Surgery*, 2003.
-- Michel Foucault, *Discipline and Punish* (1975) and *The History of Sexuality* (1976-1984) for the disciplinary construction of the body · Colourism and the colonial aesthetic hierarchy in India (British racial classifications, skin-lightening creams): *The Colonial Stain: British Rule and the Enduring Legacy of Colorism in India*, 2026.
+- Michel Foucault, *Discipline and Punish* (1975) and *The History of Sexuality* (1976-1984) for the disciplinary construction of the body ([Open Library](https://openlibrary.org/works/OL26841W)) · Colourism and the colonial aesthetic hierarchy in India (British racial classifications, skin-lightening creams): *The Colonial Stain: British Rule and the Enduring Legacy of Colorism in India*, 2026.

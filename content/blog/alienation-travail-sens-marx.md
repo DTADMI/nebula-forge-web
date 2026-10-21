@@ -96,4 +96,4 @@ Le module CSGU (salaire à vie), la réduction du temps de travail et l'autogest
 
 ---
 
-**Sources** : Marx, *Manuscrits de 1844* (les quatre aliénations) · Graeber, *Bullshit Jobs* (2018, ~40 % d'emplois jugés inutiles) · Fromm, *La Société saine* (1955) · Gorz, *Métamorphoses du travail* (1988) · Lafargue, *Le Droit à la paresse* (1880) · Braverman, *Travail et capitalisme monopoliste* (1974) · Mita de Potosí (XVIe-XVIIe siècles) : travail forcé autochtone dans les mines d'argent du Haut-Pérou.
+**Sources** : Marx, *Manuscrits de 1844* (les quatre aliénations) · Graeber, *Bullshit Jobs* (2018, ~40 % d'emplois jugés inutiles) ([Open Library](https://openlibrary.org/works/OL20153626W)) · Fromm, *La Société saine* (1955) · Gorz, *Métamorphoses du travail* (1988) ([Open Library](https://openlibrary.org/works/OL1390047W)) · Lafargue, *Le Droit à la paresse* (1880) · Braverman, *Travail et capitalisme monopoliste* (1974) ([Open Library](https://openlibrary.org/works/OL1986011W)) · Mita de Potosí (XVIe-XVIIe siècles) : travail forcé autochtone dans les mines d'argent du Haut-Pérou.

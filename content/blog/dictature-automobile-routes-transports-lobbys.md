@@ -121,7 +121,7 @@ Le module « transports » de notre [simulateur fédéral](/simulateur-federal) 
 **Sources** :
 
 - Hans Monderman, espace partagé et rues nues (Oosterwolde, 1998 ; Drachten, début des années 2000 ; mort en 2008).
-- Gilles Duranton & Matthew A. Turner, *The Fundamental Law of Road Congestion: Evidence from US Cities*, American Economic Review, 2011.
+- Gilles Duranton & Matthew A. Turner, *The Fundamental Law of Road Congestion: Evidence from US Cities*, American Economic Review, 2011. ([DOI 10.1257/aer.101.6.2616](https://doi.org/10.1257/aer.101.6.2616))
 - Peter Norton, *Fighting Traffic: The Dawn of the Motor Age in the American City*, MIT Press, 2008 (l'invention du « jaywalking »).
 - *United States v. National City Lines*, 1949 (démantèlement des tramways par GM, Standard Oil et Firestone).
 - Transportstyrelsen, *Nollvisionen* ; International Transport Forum, *Sweden: Road Safety Country Profile*, 2025 (213 morts en 2024, -21 % depuis 2014).

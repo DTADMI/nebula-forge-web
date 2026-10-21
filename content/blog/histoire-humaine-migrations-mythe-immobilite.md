@@ -123,7 +123,7 @@ Ces choix se décident en politique. Ce que chaque parti propose sur l'immigrati
 ---
 
 **Sources** :
-- Origine africaine récente de l'homme moderne et dispersion hors d'Afrique (environ 60 000 à 70 000 ans) : synthèses encyclopédiques et travaux publiés (dont PNAS, « Why did modern human populations disperse from Africa ca. 60,000 years ago? »).
+- Origine africaine récente de l'homme moderne et dispersion hors d'Afrique (environ 60 000 à 70 000 ans) : synthèses encyclopédiques et travaux publiés (dont PNAS, « Why did modern human populations disperse from Africa ca. 60,000 years ago? »). ([DOI 10.1073/pnas.0510792103](https://doi.org/10.1073/pnas.0510792103))
 - Peuplement des Amériques et empreintes de White Sands (21 000 à 23 000 ans, datation par radiocarbone sur graines, 2021) : National Park Service, Wikipedia, revues en ligne.
 - Expansion austronésienne (de Taïwan, environ 3000 à 1500 avant notre ère, vers Madagascar et Rapa Nui) : synthèses comparées sur les peuples austronésiens et le peuplement de l'Océanie.
 - Expansion bantoue (Grassfields, Nigeria-Cameroun, environ 5 000 à 1 500 ans, environ 500 langues et 350 millions de locuteurs) : Oxford Research Encyclopedia of African History, Wikipedia.

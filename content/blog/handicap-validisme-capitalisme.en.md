@@ -114,10 +114,10 @@ The CSGU (lifetime wage) module and public care, in our simulator, model a socie
 
 **Sources**:
 
-- Michael Oliver, *The Politics of Disablement*, Macmillan, 1990; *Understanding Disability: From Theory to Practice*, 1996.
-- Vic Finkelstein, *Attitudes and Disabled People*, World Rehabilitation Fund, 1980.
-- Rosemarie Garland-Thomson, *Extraordinary Bodies*, Columbia University Press, 1997.
-- Robert McRuer, *Crip Theory*, NYU Press, 2006.
+- Michael Oliver, *The Politics of Disablement*, Macmillan, 1990; *Understanding Disability: From Theory to Practice*, 1996. ([Open Library](https://openlibrary.org/works/OL1887440W))
+- Vic Finkelstein, *Attitudes and Disabled People*, World Rehabilitation Fund, 1980. ([Open Library](https://openlibrary.org/works/OL6366909W))
+- Rosemarie Garland-Thomson, *Extraordinary Bodies*, Columbia University Press, 1997. ([Open Library](https://openlibrary.org/works/OL3274380W))
+- Robert McRuer, *Crip Theory*, NYU Press, 2006. ([Open Library](https://openlibrary.org/works/OL3355419W))
 - Statistics Canada, *Labour market characteristics of persons with and without disabilities*, 2023 (47.1% vs 66.9%).
 - Statistics Canada, *Accessibility in Canada: Results from the 2022 Canadian Survey on Disability*, 2024 (27%, 8.0 million).
 - *The Curb-Cut Effect*, Stanford Social Innovation Review, 2017.

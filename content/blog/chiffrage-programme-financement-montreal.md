@@ -106,6 +106,6 @@ Notre [simulateur fédéral](/simulateur-federal) modélise précisément ces le
 - Agence du revenu du Canada, *Rapport sur l'écart fiscal fédéral*, années d'imposition 2014-2022 (écart brut 59,5 G$, net 34,7 G$).
 - DPB, *Preliminary Findings on International Taxation* (entreprises : 25 G$ ou plus en 2018).
 - DPB, *Financial Transaction Tax - Cost Estimate* ; James Tobin, taxe sur les transactions (1972).
-- Thomas Piketty, *Le Capital au XXIe siècle*, 2013 ; Saez & Zucman, *Le Triomphe de l'injustice*, 2019.
+- Thomas Piketty, *Le Capital au XXIe siècle*, 2013 ; Saez & Zucman, *Le Triomphe de l'injustice*, 2019. ([Open Library](https://openlibrary.org/works/OL16814568W))
 - Elizabeth Magie, *The Landlord's Game*, 1903 (ancêtre du Monopoly, conçu pour dénoncer les monopoles fonciers).
 - Greniers publics impériaux en Chine (1650-1850) : Pierre-Étienne Will et R. Bin Wong, *Nourish the People: The State Civilian Granary System in China, 1650-1850*, University of Michigan, 1991.

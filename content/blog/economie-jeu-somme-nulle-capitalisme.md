@@ -144,8 +144,8 @@ Notre [simulateur fédéral](/simulateur-federal) modélise directement ces tran
 - Hope & Limberg, *Tax cuts for the wealthy only benefit the rich*, LSE, 2022.
 - OCDE, *Decoupling of Wages from Productivity*, 2023.
 - Dadabhai Naoroji, *England's Debt to India* (1867) et *Poverty and Un-British Rule in India* (1901) : théorie du *drain of wealth* (plus du quart des revenus de l'Inde vers la Grande-Bretagne).
-- Ostry, Berg & Tsangarides, *Redistribution, Inequality, and Growth*, FMI, 2014.
-- Thomas Piketty, *Le Capital au XXIe siècle*, Seuil, 2013.
+- Ostry, Berg & Tsangarides, *Redistribution, Inequality, and Growth*, FMI, 2014. ([Open Library](https://openlibrary.org/works/OL28662002W))
+- Thomas Piketty, *Le Capital au XXIe siècle*, Seuil, 2013. ([Open Library](https://openlibrary.org/works/OL16814568W))
 - Vivre en Ville x Léger, *Étude sur le marché locatif résidentiel*, 2024.
-- *High Rises and Housing Stress*, Journal of Planning, 2024.
+- *High Rises and Housing Stress*, Journal of Planning, 2024. ([DOI 10.1080/01944363.2022.2126382](https://doi.org/10.1080/01944363.2022.2126382))
 - Canadian Tax Observatory, *Canada's K-shaped Economy*, 2026 ; INRS, *La nouvelle géographie sociale de Montréal*, 2018.

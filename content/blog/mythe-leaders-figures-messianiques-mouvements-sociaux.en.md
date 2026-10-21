@@ -120,15 +120,15 @@ The leader myth will not fall on its own. It is too useful to those who want to 
 > - [Nebula Forge: campaigning](/blog/faire-campagne-pas-exister-gauche-convaincre-agenda), [the battle of non-voters](/blog/bataille-non-votants-gauche-campagne-terrain) and [why we vote against our interests](/blog/pourquoi-voter-contre-ses-interets).
 
 **Sources**:
-- Thomas Carlyle, *On Heroes, Hero-Worship, and the Heroic in History*, 1840.
+- Thomas Carlyle, *On Heroes, Hero-Worship, and the Heroic in History*, 1840. ([Open Library](https://openlibrary.org/works/OL1064770W))
 - Leo Tolstoy, *War and Peace*, 1869 (notably the chapter on the Battle of Borodino).
-- E.P. Thompson, *The Making of the English Working Class*, 1963.
-- Howard Zinn, *A People's History of the United States*, 1980.
-- Fernand Braudel, *The Mediterranean and the Mediterranean World in the Age of Philip II*, 1949.
-- Zachary Steinert-Threlkeld, *Spontaneous Collective Action: Peripheral Mobilization During the Arab Spring*, American Political Science Review, 2017.
-- *Leaderless Movements? Rethinking Leaders, Spontaneity, and Organisation-Ness*, Political Science, vol. 75, 2023.
+- E.P. Thompson, *The Making of the English Working Class*, 1963. ([Open Library](https://openlibrary.org/works/OL2761522W))
+- Howard Zinn, *A People's History of the United States*, 1980. ([Open Library](https://openlibrary.org/works/OL50283W))
+- Fernand Braudel, *The Mediterranean and the Mediterranean World in the Age of Philip II*, 1949. ([Open Library](https://openlibrary.org/works/OL771558W))
+- Zachary Steinert-Threlkeld, *Spontaneous Collective Action: Peripheral Mobilization During the Arab Spring*, American Political Science Review, 2017. ([DOI 10.1017/s0003055416000769](https://doi.org/10.1017/s0003055416000769))
+- *Leaderless Movements? Rethinking Leaders, Spontaneity, and Organisation-Ness*, Political Science, vol. 75, 2023. ([DOI 10.1080/00323187.2023.2259396](https://doi.org/10.1080/00323187.2023.2259396))
 - *Autonomist leadership in leaderless movements: anarchists leading the way*, Ephemera, vol. 14, 2014.
-- Michael Adas, *Prophets of Rebellion*, 1979.
-- Peter Worsley, *The Trumpet Shall Sound*, 1957.
+- Michael Adas, *Prophets of Rebellion*, 1979. ([Open Library](https://openlibrary.org/works/OL1880097W))
+- Peter Worsley, *The Trumpet Shall Sound*, 1957. ([Open Library](https://openlibrary.org/works/OL5353519W))
 - Subcomandante Marcos, *Zapatista Communiqués*, 1994-2006.
 - Carolyn Ash, *Asháninka Messianism: The Production of a Black Hole in Western Amazonian Ethnography*, Current Anthropology, 2002.

@@ -132,8 +132,8 @@ La prochaine œuvre - celle qui n'existe pas encore - devra le faire. Une fantas
 
 **Sources** :
 - J.K. Rowling, *Harry Potter* (1997-2007), Bloomsbury/Scholastic.
-- Eliezer Yudkowsky, *Harry Potter and the Methods of Rationality* (2010-2015), fanfiction publiée sur fanfiction.net et hpmor.com.
-- Lev Grossman, *The Magicians* (2009), *The Magician King* (2011), *The Magician's Land* (2014), Viking/Penguin.
+- Eliezer Yudkowsky, *Harry Potter and the Methods of Rationality* (2010-2015), fanfiction publiée sur fanfiction.net et hpmor.com. ([Open Library](https://openlibrary.org/works/OL17351743W))
+- Lev Grossman, *The Magicians* (2009), *The Magician King* (2011), *The Magician's Land* (2014), Viking/Penguin. ([Open Library](https://openlibrary.org/works/OL2679341W))
 - Analyses du worldbuilding de Harry Potter : discussions communautaires sur r/HarryPotterBooks, r/Fantasy, et les essais de fans compilés sur TV Tropes (*Headscratchers / Harry Potter*).
 - Peter Harp & Richard Mayer, *How Seductive Details Do Their Damage*, Journal of Educational Psychology, 1998 (pour l'effet des détails séduisants - cité dans notre stratégie de communication).
 - Walter Benjamin, *Le conteur* (1936), pour la distinction entre information et narration dans la transmission des récits · Critique coloniale de l'ordre magique : esclavage domestique des elfes, stéréotypes antisémites des gobelins, hiérarchie des créatures comme grammaire impériale (NBC News, 2020 ; *Hey Alma*, 2022).

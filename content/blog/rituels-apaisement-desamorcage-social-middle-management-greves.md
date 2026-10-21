@@ -163,7 +163,7 @@ Ce rapport de force se mesure : impôts, services publics, logement, droit du tr
 
 **Sources** :
 - Erving Goffman, « On Cooling the Mark Out: Some Aspects of Adaptation to Failure », *Psychiatry*, vol. 15, n° 4, 1952, p. 451-463.
-- Burton R. Clark, « The Cooling-Out Function in Higher Education », *American Journal of Sociology*, 1960.
+- Burton R. Clark, « The Cooling-Out Function in Higher Education », *American Journal of Sociology*, 1960. ([DOI 10.1086/222787](https://doi.org/10.1086/222787))
 - Arlie Russell Hochschild, *The Managed Heart: Commercialization of Human Feeling*, University of California Press, 1983 (travail émotionnel, jeu de surface et jeu en profondeur).
 - Alfred D. Chandler Jr., *The Visible Hand: The Managerial Revolution in American Business*, Harvard University Press, 1977 (main visible du management, capitalisme managérial).
 - Enquête transnationale sur les conseils d'entreprise et les comités mixtes consultatifs (association positive avec la présence syndicale, pas de substitution observée) : *Economic and Industrial Democracy*, 2007.

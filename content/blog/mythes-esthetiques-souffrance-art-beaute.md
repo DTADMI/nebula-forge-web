@@ -136,12 +136,12 @@ Et la prochaine fois qu'on vous présente un·e artiste maudit·e comme preuve q
 **Sources** :
 - Susan Sontag, *La Maladie comme métaphore* (1978) et *Le Sida et ses métaphores* (1989).
 - Arnold Hauser, *Histoire sociale de l'art et de la littérature*, 1951.
-- Linda Nochlin, *Why Have There Been No Great Women Artists?*, 1971.
+- Linda Nochlin, *Why Have There Been No Great Women Artists?*, 1971. ([Open Library](https://openlibrary.org/works/OL1716621W))
 - Naomi Wolf, *The Beauty Myth*, 1990.
 - Pierre Bourdieu, *Les Règles de l'art*, 1992.
 - Raymond Williams, *Culture and Society*, 1958.
-- Janet Wolff, *The Social Production of Art*, 1981.
+- Janet Wolff, *The Social Production of Art*, 1981. ([Open Library](https://openlibrary.org/works/OL3105567W))
 - Dorothy Ko, *Cinderella's Sisters: A Revisionist History of Footbinding*, 2005.
-- Valerie Steele, *The Corset: A Cultural History*, 2001.
+- Valerie Steele, *The Corset: A Cultural History*, 2001. ([Open Library](https://openlibrary.org/works/OL13559680W))
 - Kathy Davis, *Dubious Equalities and Embodied Differences: Cultural Studies on Cosmetic Surgery*, 2003.
 - Michel Foucault, *Surveiller et punir* (1975) et *Histoire de la sexualité* (1976-1984) pour la construction disciplinaire du corps · Colorisme et hiérarchie esthétique coloniale en Inde (classifications raciales britanniques, crèmes éclaircissantes) : *The Colonial Stain: British Rule and the Enduring Legacy of Colorism in India*, 2026.

@@ -33,6 +33,10 @@ import path from "node:path";
 
 const CONTENT_DIR = path.resolve("content/blog");
 const SEPARATOR = "\u00b7";
+// Entries are separated by the middle dot, or by a newline that opens a list
+// item. Treating a bulleted footer as one entry used to strip its first marker
+// and append a single link at the very end, damaging the note.
+const ENTRY_SPLIT = /\u00b7|\n(?=\s*(?:[-*]|\d+\.)\s)/u;
 const API = "https://api.crossref.org/works";
 
 const args = process.argv.slice(2);
@@ -66,9 +70,24 @@ function candidateTitle(entry) {
   return italic ? italic[1].trim() : null;
 }
 
+const BOOK_PUBLISHERS = /\b(University Press|Press|Publishing|Books|ISBN|\béd\.|Viking|Penguin|Seuil|Gallimard|Flammarion|La Découverte|Routledge|Verso|Pluto|Payot|Zed|Polity|Dunod|Hachette|Grasset|Fayard|Minuit|Amsterdam)\b/iu;
+
+function withoutTitle(entry) {
+  return entry.replace(/\*[^*]*\*|[«"][^»"]*[»"]/u, "");
+}
+
+function publisherBlocked(entry) {
+  return BOOK_PUBLISHERS.test(withoutTitle(entry));
+}
+
 function looksLikeArticle(entry) {
-  if (/\b(University Press|Press,|Publishing|Books|ISBN|\bed\.)/iu.test(entry)) return false;
-  return /\b(Journal|Review|Bulletin|Quarterly|Studies|Letters|Lancet|Psycholog|Econom|Sociolog|Medicine|Health|Policy|Research|PNAS|Nature|Science)|\(\s*vol\.|\bn°|\bno\.\s*\d|\bp\.\s*\d/iu.test(entry);
+  // Judge the container, not the title: "Enlightenment Now: The Case for Reason,
+  // Science, Humanism, and Progress" is a book whose title happens to contain
+  // "Science", and matching it pulled in an occupational-medicine book review.
+  const rest = withoutTitle(entry);
+  if (BOOK_PUBLISHERS.test(rest)) return false;
+  if (/\bvol\.\s*\d|\bn°\s*\d|\bno\.\s*\d|\bp\.\s*\d+/iu.test(entry)) return true;
+  return /\b(Journal|Review|Bulletin|Quarterly|Lancet|PNAS|Annals|Proceedings|Studies)\b/iu.test(rest);
 }
 
 function entryYear(entry) {
@@ -136,12 +155,17 @@ for (const file of files) {
   const raw = fs.readFileSync(fullPath, "utf8");
   const parts = footer(raw);
   if (!parts) continue;
-  const entries = parts.body.replace(/^\s*[:;-]\s*/u, "").split(SEPARATOR);
+  const entries = parts.body.split(ENTRY_SPLIT);
+  let body = parts.body;
   let touched = false;
 
-  for (let index = 0; index < entries.length; index += 1) {
-    const entry = entries[index];
+  for (const entry of entries) {
     if (HAS_LINK.test(entry)) continue;
+    // Strict: only an entry that names a journal container (or volume/pages) is
+    // eligible. A fallback on Crossref's "journal-article" type was tried and
+    // rejected: book reviews are typed the same way and titled like the book, so
+    // it re-admitted JSTOR and Choice reviews. Losing some real articles cited
+    // without their journal is cheaper than linking a review.
     if (!looksLikeArticle(entry)) continue;
     const title = candidateTitle(entry);
     if (!title || title.split(" ").length < 3) continue;
@@ -154,7 +178,7 @@ for (const file of files) {
       if (DOI_BLACKLIST.some((pattern) => pattern.test(item.DOI))) continue;
       if (TITLE_BLACKLIST.test(hitTitle)) continue;
       if (overlap(title, hitTitle) < 0.85) continue;
-      if (containment(title, hitTitle) < 0.75) continue;
+      if (containment(title, hitTitle) < 0.72) continue;
       if (year) {
         if (!hitYear) continue;
         if (Math.abs(year - Number(hitYear)) > 1) continue;
@@ -167,16 +191,18 @@ for (const file of files) {
       continue;
     }
     const link = `([DOI ${chosen.doi}](https://doi.org/${chosen.doi}))`;
-    entries[index] = `${entry.replace(/\s+$/u, "")} ${link}`;
+    // Targeted replacement: never rebuild the footer, so separators, list
+    // markers and line breaks survive untouched.
+    const anchor = entry.replace(/\s+$/u, "");
+    if (!body.includes(anchor)) continue;
+    body = body.replace(anchor, `${anchor} ${link}`);
     touched = true;
     added += 1;
     report.push(`${file} | ${chosen.doi} | ${title.slice(0, 60)} -> ${chosen.hitTitle.slice(0, 60)} (${chosen.hitYear ?? "?"})`);
     await new Promise((resolve) => setTimeout(resolve, 250));
   }
 
-  if (WRITE && touched) {
-    fs.writeFileSync(fullPath, parts.head + entries.join(SEPARATOR));
-  }
+  if (WRITE && touched) fs.writeFileSync(fullPath, parts.head + body);
 }
 
 console.log(`liens ajoutes : ${added}`);

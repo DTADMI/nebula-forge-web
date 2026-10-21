@@ -81,4 +81,4 @@ Le module « immigration » de notre [simulateur fédéral](/simulateur-federal)
 
 ---
 
-**Sources** : Statistique Canada (2025, contribution fiscale nette positive) · *Immigration et criminalité : aucun lien* (criminologie) · *Immigration et emploi : impact positif ou neutre* (études) · Frontex / OIM (morts en Méditerranée) · Anderson, *No Borders* · Sharma, *Home Rule* (2020).
+**Sources** : Statistique Canada (2025, contribution fiscale nette positive) · *Immigration et criminalité : aucun lien* (criminologie) · *Immigration et emploi : impact positif ou neutre* (études) · Frontex / OIM (morts en Méditerranée) · Anderson, *No Borders* · Sharma, *Home Rule* (2020). ([Open Library](https://openlibrary.org/works/OL20743482W))

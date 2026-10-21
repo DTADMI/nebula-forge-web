@@ -111,7 +111,7 @@ Ces choix sont des choix publics. Ce que chaque parti propose sur le logement, l
 - Réseau canadien des fiducies foncières communautaires, recensement de 2023 : communityland.ca.
 - Territoires solidaires (Québec) et Fiducie foncière communautaire de Verdun : territoiressolidaires.ca, verduncommun.ca.
 - Eric Rosenfield (Literate Machine), *The Technofeudal Roadmap to Socialism*, 8 octobre 2026 (chapitre « Dual Power ») : literatemachine.com.
-- Adam Greenfield, *Lifehouse: Taking Care of Ourselves in a World on Fire*, Verso, 2024.
+- Adam Greenfield, *Lifehouse: Taking Care of Ourselves in a World on Fire*, Verso, 2024. ([Open Library](https://openlibrary.org/works/OL38924449W))
 - Société canadienne d'hypothèques et de logement, « Adapting the Community Land Trust Model for Quebec » : cmhc-schl.gc.ca.
 - Coop City (Bronx) et logement à participation limitée : aperçu comparatif du logement coopératif.
 - Bolivie, territoires indígena originario campesinos : Constitution de 2009, art. 394 ; réforme agraire de 1953 ; loi INRA 1715 de 1996 (Tierras Comunitarias de Origen).

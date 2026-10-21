@@ -161,7 +161,7 @@ Le module diversité linguistique de notre [simulateur fédéral](/simulateur-fe
 
 - Philippe Blanchet, *Discriminations : combattre la glottophobie*, Textuel, 2016 ; *La glottophobie* (The Conversation, 2023).
 - Sondage IFOP 2020 (un Français sur deux « avec un accent »).
-- Max Weinreich, *Der YIVO un di problemen fun undzer tsayt*, 1945 (formule reprise comme « une langue est un dialecte avec une armée et une marine »).
+- Max Weinreich, *Der YIVO un di problemen fun undzer tsayt*, 1945 (formule reprise comme « une langue est un dialecte avec une armée et une marine »). ([Open Library](https://openlibrary.org/works/OL37397287W))
 - Ordonnance de Villers-Cotterêts, août 1539 ; EHNE, *L'ordonnance de Villers-Cotterêts et la construction administrative française*.
 - Henri Grégoire, *Rapport sur la nécessité et les moyens d'anéantir les patois*, Convention nationale, 4 juin 1794 (Assemblée nationale).
 - Règlement du 7 juin 1880 et lois Jules Ferry ; Pierre Escudé, *L'imposition du français et la résistance des langues régionales*, LACES, Université de Bordeaux.

@@ -72,4 +72,4 @@ The CSGU module (lifetime salary) of our [federal simulator](/simulateur-federal
 
 ---
 
-**Sources**: Fisher, *Capitalist Realism* (2009) · Benjamin, *The Work of Art in the Age of Mechanical Reproduction* (1935) · Rancière, *The Politics of Aesthetics* (2000) · Debord, *The Society of the Spectacle* (1967) · Gramsci (cultural hegemony) · Jameson, *The Political Unconscious* (1981) · Mexican muralism (Rivera, Orozco, Siqueiros; Posada, 1852-1913).
+**Sources**: Fisher, *Capitalist Realism* (2009) ([Open Library](https://openlibrary.org/works/OL15683250W)) · Benjamin, *The Work of Art in the Age of Mechanical Reproduction* (1935) · Rancière, *The Politics of Aesthetics* (2000) ([Open Library](https://openlibrary.org/works/OL9233537W)) · Debord, *The Society of the Spectacle* (1967) ([Open Library](https://openlibrary.org/works/OL44711999W)) · Gramsci (cultural hegemony) · Jameson, *The Political Unconscious* (1981) ([Open Library](https://openlibrary.org/works/OL71504W)) · Mexican muralism (Rivera, Orozco, Siqueiros; Posada, 1852-1913).

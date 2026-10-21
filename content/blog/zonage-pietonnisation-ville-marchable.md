@@ -109,7 +109,7 @@ Le module « logement » et les leviers territoriaux de notre [simulateur fédé
 
 **Sources** :
 
-- Richard Rothstein, *The Color of Law*, Liveright, 2017 (zonage et ségrégation raciale).
+- Richard Rothstein, *The Color of Law*, Liveright, 2017 (zonage et ségrégation raciale). ([Open Library](https://openlibrary.org/works/OL19671595W))
 - Agència de Salut Pública de Barcelona, *Salut als Carrers - Health in the Streets, Results Report*, 2021.
 - *Environmental and health effects of the Barcelona superblocks*, BMC Public Health, 2025.
 - OMS, *Barcelona: Using urban design to improve urban health*.
@@ -117,5 +117,5 @@ Le module « logement » et les leviers territoriaux de notre [simulateur fédé
 - SCHL, *Impact of minimum parking requirements for multi-family residential buildings on housing affordability and sustainability*.
 - *The Impacts of Minimum Parking Requirements: A Research Synthesis*, UCLA, 2023.
 - Carlos Moreno, *La ville du quart d'heure*, 2020.
-- Henri Lefebvre, *Le droit à la ville*, 1968 ; David Harvey, *Rebel Cities*, 2012.
+- Henri Lefebvre, *Le droit à la ville*, 1968 ; David Harvey, *Rebel Cities*, 2012. ([Open Library](https://openlibrary.org/works/OL28951287W))
 - Villes coloniales à deux vitesses en Inde britannique (« Civil Lines » blanches, « Black Town » indigène, plus de soixante villes après 1858) : cordons sanitaires et ségrégation raciale (Urban Studies Institute, 2026).

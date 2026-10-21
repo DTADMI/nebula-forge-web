@@ -189,7 +189,7 @@ The point of view of the defeated does not erase the facts. It completes them. A
 
 **Sources**:
 - Capture of Persepolis by Alexander (330 BCE), after Gaugamela (331): World History Encyclopedia, The Collector; Diodorus Siculus, account of the sack of Persepolis (Livius).
-- Critical historiography: Annales school (Marc Bloch, Lucien Febvre, Fernand Braudel); history from below and social history (E. P. Thompson, Eric Hobsbawm, Christopher Hill); Subaltern Studies (Ranajit Guha, Gayatri Chakravorty Spivak); Dipesh Chakrabarty, *Provincializing Europe*, Princeton University Press, 2000.
+- Critical historiography: Annales school (Marc Bloch, Lucien Febvre, Fernand Braudel); history from below and social history (E. P. Thompson, Eric Hobsbawm, Christopher Hill); Subaltern Studies (Ranajit Guha, Gayatri Chakravorty Spivak); Dipesh Chakrabarty, *Provincializing Europe*, Princeton University Press, 2000. ([Open Library](https://openlibrary.org/works/OL551529W))
 - Taíno demographic estimates (range of 100,000 to more than a million before contact; census of about 60,000 survivors after fifteen years; collapse within about fifty years): Wikipedia (Taíno genocide), academic work, including David Henige's critique, *Numbers from Nowhere* (2022), on the fragility of these models.
 - Critique of Eurocentrism in world history and persistence of the Eurocentric bias in historical narratives: comparative postcolonial and decolonial literature.
 - Hegel, *Lectures on the Philosophy of History* (1837): Africa as "no historical part of the world"; critical reading: *Exiled from History: Africa in Hegel's Academic Practice*; *Philosophical Erasure as Colonial Technology*.

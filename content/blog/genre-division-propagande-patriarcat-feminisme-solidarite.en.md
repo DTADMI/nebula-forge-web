@@ -117,8 +117,8 @@ The CSGU module (lifetime wage) and guaranteed housing, in our [federal simulato
 
 - Janet Shibley Hyde, *The Gender Similarities Hypothesis*, American Psychologist, 2005 (46 meta-analyses).
 - Bureau of Justice Statistics, *Female Victims of Sexual Violence, 1994-2010* (78% known, 34% intimate partner).
-- WHO, *Global estimates of violence against women* (one woman in three).
+- WHO, *Global estimates of violence against women* (one woman in three). ([Open Library](https://openlibrary.org/works/OL21067105W))
 - Scott, *Stranger Danger: Explaining Women's Fear of Crime*, Western Criminology Review.
 - Justice Canada, *An Estimation of the Economic Impact of Spousal Violence in Canada*, 2009 ($7.4bn, $220 per person).
-- Silvia Federici, *Caliban and the Witch*, 2004; Christine Delphy, *The Main Enemy*, 1970; Monique Wittig, *The Straight Mind*, 1992.
+- Silvia Federici, *Caliban and the Witch*, 2004; Christine Delphy, *The Main Enemy*, 1970; Monique Wittig, *The Straight Mind*, 1992. ([Open Library](https://openlibrary.org/works/OL5450225W))
 - Oyèrónkẹ́ Oyěwùmí, *The Invention of Women: Making an African Sense of Western Gender Discourses*, University of Minnesota Press, 1997 (gender binary imposed by British colonisation in Nigeria; debated thesis).

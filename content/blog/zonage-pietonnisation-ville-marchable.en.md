@@ -92,7 +92,7 @@ The "housing" module and territorial levers of our [federal simulator](/simulate
 
 **Sources**:
 
-- Richard Rothstein, *The Color of Law*, Liveright, 2017 (zoning and racial segregation).
+- Richard Rothstein, *The Color of Law*, Liveright, 2017 (zoning and racial segregation). ([Open Library](https://openlibrary.org/works/OL19671595W))
 - Agència de Salut Pública de Barcelona, *Salut als Carrers - Health in the Streets, Results Report*, 2021.
 - *Environmental and health effects of the Barcelona superblocks*, BMC Public Health, 2025.
 - WHO, *Barcelona: Using urban design to improve urban health*.

@@ -148,4 +148,4 @@ Personnellement, je pense que la réponse est dans ce que l'allégorie ne montre
 
 ---
 
-**Sources** : Karl Marx, *Critique du programme de Gotha* (1875) · Rosa Luxemburg, *Réforme ou révolution ?* (1899) · Thomas Piketty, *Le Capital au XXIe siècle* (Seuil, 2013) · État indépendant du Congo (1885-1908) : système du caoutchouc rouge, travaux forcés, mutilations et effondrement de la population (Wikipédia).
+**Sources** : Karl Marx, *Critique du programme de Gotha* (1875) · Rosa Luxemburg, *Réforme ou révolution ?* (1899) ([Open Library](https://openlibrary.org/works/OL2364946W)) · Thomas Piketty, *Le Capital au XXIe siècle* (Seuil, 2013) ([Open Library](https://openlibrary.org/works/OL16814568W)) · État indépendant du Congo (1885-1908) : système du caoutchouc rouge, travaux forcés, mutilations et effondrement de la population (Wikipédia).

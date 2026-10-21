@@ -145,15 +145,15 @@ Et si elle n'a pas de réponse du tout, c'est qu'elle n'a jamais regardé sous l
 > - [Nebula Forge : le PIB, mauvais indicateur](/blog/pib-absurdite-indicateur-croissance-bien-etre), [l'impérialisme et le pillage](/blog/imperialisme-guerre-pillage-domination) et [la décroissance et la croissance verte](/blog/climat-ecosocialisme-transition).
 
 **Sources** :
-Steven Pinker, *Enlightenment Now: The Case for Reason, Science, Humanism, and Progress*, Viking, 2018.
+- Steven Pinker, *Enlightenment Now: The Case for Reason, Science, Humanism, and Progress*, Viking, 2018.
 - *Waiting for Steven Pinker's Enlightenment*, The Nation, mars 2018 (critique détaillée par David A. Bell).
 - *Steven Pinker's Misguided Optimism*, The New Republic, mars 2018 (critique par Samuel Moyn).
 - *When Truth and Reason Are No Longer Enough*, The Atlantic, avril 2018.
-- Ursula K. Le Guin, *The Ones Who Walk Away from Omelas*, 1973.
+- Ursula K. Le Guin, *The Ones Who Walk Away from Omelas*, 1973. ([Open Library](https://openlibrary.org/works/OL15056584W))
 - Karl Marx, *Le Capital*, Livre III (baisse tendancielle du taux de profit), 1894.
 - Karl Löwith, *Meaning in History: The Theological Implications of the Philosophy of History*, 1949.
-- Peter Gay, *The Enlightenment: An Interpretation*, 1966-1969.
+- Peter Gay, *The Enlightenment: An Interpretation*, 1966-1969. ([Open Library](https://openlibrary.org/works/OL924644W))
 - Immanuel Kant, *Le Conflit des facultés* (section sur le progrès), 1798.
-- E.P. Thompson, *The Making of the English Working Class*, 1963.
+- E.P. Thompson, *The Making of the English Working Class*, 1963. ([Open Library](https://openlibrary.org/works/OL2761522W))
 - Jason Hickel, *The Divide: A Brief Guide to Global Inequality and its Solutions*, 2017.
-- Silvia Federici, *Caliban and the Witch: Women, the Body and Primitive Accumulation*, 2004. ([DOI 10.1093/occmed/kqz016](https://doi.org/10.1093/occmed/kqz016))
+- Silvia Federici, *Caliban and the Witch: Women, the Body and Primitive Accumulation*, 2004.

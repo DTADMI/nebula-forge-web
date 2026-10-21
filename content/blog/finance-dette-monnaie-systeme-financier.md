@@ -114,8 +114,8 @@ Notre [simulateur fédéral](/simulateur-federal) modélise l'impôt sur la fort
 
 - Réserve fédérale de Dallas, *Bottom-line cost of the 2007-09 financial crisis estimated at $6 trillion to $14 trillion*, 2013.
 - Congressional Research Service, *Costs of Government Interventions in Response to the 2008 Financial Crisis*.
-- *Financial crisis, austerity, and health in Europe*, The Lancet, 2013 ; *The attack on universal health coverage in Europe* ; *Medium-term impact of the economic crisis, Greece*, Scientific Reports.
+- *Financial crisis, austerity, and health in Europe*, The Lancet, 2013 ; *The attack on universal health coverage in Europe* ; *Medium-term impact of the economic crisis, Greece*, Scientific Reports. ([DOI 10.1016/s0140-6736(13)61662-1](https://doi.org/10.1016/s0140-6736(13)61662-1))
 - Michael Hudson, *... and forgive them their debts*, 2018 ; David Graeber, *Debt: The First 5,000 Years*, 2011.
 - NBER, *Buybacks, Dividends, and Internal Corporate Investment* ; Williams & Kliman, LSE.
-- Thomas Piketty, *Le Capital au XXIe siècle*, 2013 ; Hyman Minsky, *Stabilizing an Unstable Economy*, 1986 ; Costas Lapavitsas, *Profiting Without Producing*, 2013 ; James Tobin, taxe sur les transactions, 1972.
+- Thomas Piketty, *Le Capital au XXIe siècle*, 2013 ; Hyman Minsky, *Stabilizing an Unstable Economy*, 1986 ; Costas Lapavitsas, *Profiting Without Producing*, 2013 ; James Tobin, taxe sur les transactions, 1972. ([Open Library](https://openlibrary.org/works/OL16814568W))
 - Franc CFA (créé le 26 décembre 1945 pour les colonies françaises d'Afrique ; quatorze États, parité et réserves liées au Trésor français puis à l'euro) : Fanny Pigeaud et Ndongo Samba Sylla, *L'arme invisible de la Françafrique*, La Découverte, 2018.

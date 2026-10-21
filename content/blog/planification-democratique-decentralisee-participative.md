@@ -101,7 +101,7 @@ Notre [simulateur fédéral](/simulateur-federal) modélise la planification éc
 
 **Sources** :
 
-- Pat Devine, *Democracy and Economic Planning*, Polity Press, 1988 (coordination négociée).
+- Pat Devine, *Democracy and Economic Planning*, Polity Press, 1988 (coordination négociée). ([Open Library](https://openlibrary.org/works/OL4632525W))
 - Michael Albert & Robin Hahnel, *The Political Economy of Participatory Economics*, Princeton University Press, 1991 (parecon).
 - Eden Medina, *Cybernetic Revolutionaries: Technology and Politics in Allende's Chile*, MIT Press, 2011.
 - *Building Local Democracy: Evaluating the Impact of Decentralization in Kerala*, World Development, 2007 ; Government of India, *Decentralized Planning Experience in Kerala*.

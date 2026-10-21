@@ -125,7 +125,7 @@ Une partie de la population citoyenne entend cette phrase toute sa vie, puis s'a
 2. CNERJ-RCEJR (2025), fiche de recherche sur la participation politique des personnes racisées et immigrées au Canada.
 3. Braconnier, C. (2016), « Voter "Misregistration" in France and Its Impact on Voter Turnout », *Revue française de sociologie*, 57(1).
 4. « Migrant, ethnic and racial minority electoral participation: a critical assessment », *French Politics*, 2021. doi:10.1057/s41253-021-00167-5.
-5. « The political consequences of alienation-based and indifference-based voter abstention: Applications to Presidential Elections », *Political Behavior*, 28(1), 2006, p. 65-86.
+5. « The political consequences of alienation-based and indifference-based voter abstention: Applications to Presidential Elections », *Political Behavior*, 28(1), 2006, p. 65-86. ([DOI 10.1007/s11109-005-9002-1](https://doi.org/10.1007/s11109-005-9002-1))
 6. « Immigrants' sense of belonging in Quebec: The role of perceived discrimination », *International Journal of Intercultural Relations*, 2025.
 7. Statistique Canada (2023), « Immigrants' sense of belonging to Canada by province of residence », *Rapports économiques et sociaux*.
 8. Gouvernement du Canada, « Sense of belonging: literature review » (IRCC).

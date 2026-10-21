@@ -135,9 +135,9 @@ Our redistribution simulator includes a "Crime & Precarity" module (expert mode)
 **Sources**:
 
 - Statistics Canada, *Operating expenditures for adult correctional services*, table 35-10-0013-01 (2023-2024).
-- Correctional Service Canada, *Corrections and Conditional Release Statistical Overview*.
+- Correctional Service Canada, *Corrections and Conditional Release Statistical Overview*. ([Open Library](https://openlibrary.org/works/OL13544410W))
 - Sherman, Strang et al., *Twelve experiments in restorative justice: the Jerry Lee program*, Journal of Experimental Criminology, 2015.
-- *Are Restorative Justice Conferences Effective in Reducing Repeat Offending? Findings from a Campbell Systematic Review*, Journal of Quantitative Criminology, 2014.
+- *Are Restorative Justice Conferences Effective in Reducing Repeat Offending? Findings from a Campbell Systematic Review*, Journal of Quantitative Criminology, 2014. ([DOI 10.1007/s10940-014-9222-9](https://doi.org/10.1007/s10940-014-9222-9))
 - Mental Health Commission of Canada, *At Home/Chez Soi*, final reports.
 - *Cost-effectiveness of Housing First Intervention With Intensive Case Management*, JAMA Network Open, 2019.
 - UNSW, *Was decriminalisation effective in Portugal?*, 2024; UNODC / Transform, *Drug decriminalisation in Portugal*; *20 years of Portuguese drug policy*, Harm Reduction Journal, 2021.

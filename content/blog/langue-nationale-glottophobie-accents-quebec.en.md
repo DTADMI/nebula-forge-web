@@ -163,7 +163,7 @@ The "linguistic diversity" module of our simulator models a reception policy (tr
 
 - Philippe Blanchet, *Discriminations : combattre la glottophobie*, Textuel, 2016; *La glottophobie* (The Conversation, 2023).
 - IFOP survey 2020 (one in two French people "with an accent").
-- Max Weinreich, *Der YIVO un di problemen fun undzer tsayt*, 1945 (phrase taken up as "a language is a dialect with an army and a navy").
+- Max Weinreich, *Der YIVO un di problemen fun undzer tsayt*, 1945 (phrase taken up as "a language is a dialect with an army and a navy"). ([Open Library](https://openlibrary.org/works/OL37397287W))
 - Ordinance of Villers-Cotterêts, August 1539; EHNE, *L'ordonnance de Villers-Cotterêts et la construction administrative française*.
 - Henri Grégoire, *Rapport sur la nécessité et les moyens d'anéantir les patois*, National Convention, 4 June 1794 (Assemblée nationale).
 - Regulation of 7 June 1880 and Jules Ferry laws; Pierre Escudé, *L'imposition du français et la résistance des langues régionales*, LACES, Université de Bordeaux.

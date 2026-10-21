@@ -138,7 +138,7 @@ These choices are political, not meteorological. What each party proposes can be
 ---
 
 **Sources**:
-- Patrick Rothfuss, *The Name of the Wind*, 2007 (storm analogy: cruel, not mean).
+- Patrick Rothfuss, *The Name of the Wind*, 2007 (storm analogy: cruel, not mean). ([Open Library](https://openlibrary.org/works/OL8479867W))
 - Roland Barthes, *Mythologies*, 1957 (myth turns history into nature).
 - Martin Seligman and Steven Maier, work on learned helplessness, 1967.
 - Margaret Thatcher, "there is no alternative" (1980s), widely documented.

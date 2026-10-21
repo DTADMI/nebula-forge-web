@@ -115,10 +115,10 @@ Le module CSGU (salaire à vie) et les soins publics, dans notre simulateur, mod
 
 **Sources** :
 
-- Michael Oliver, *The Politics of Disablement*, Macmillan, 1990 ; *Understanding Disability: From Theory to Practice*, 1996.
-- Vic Finkelstein, *Attitudes and Disabled People*, World Rehabilitation Fund, 1980.
-- Rosemarie Garland-Thomson, *Extraordinary Bodies*, Columbia University Press, 1997.
-- Robert McRuer, *Crip Theory*, NYU Press, 2006.
+- Michael Oliver, *The Politics of Disablement*, Macmillan, 1990 ; *Understanding Disability: From Theory to Practice*, 1996. ([Open Library](https://openlibrary.org/works/OL1887440W))
+- Vic Finkelstein, *Attitudes and Disabled People*, World Rehabilitation Fund, 1980. ([Open Library](https://openlibrary.org/works/OL6366909W))
+- Rosemarie Garland-Thomson, *Extraordinary Bodies*, Columbia University Press, 1997. ([Open Library](https://openlibrary.org/works/OL3274380W))
+- Robert McRuer, *Crip Theory*, NYU Press, 2006. ([Open Library](https://openlibrary.org/works/OL3355419W))
 - Statistique Canada, *Caractéristiques de l'activité sur le marché du travail des personnes ayant une incapacité et sans incapacité*, 2023 (47,1 % contre 66,9 %).
 - Statistique Canada, *Accessibility in Canada: Results from the 2022 Canadian Survey on Disability*, 2024 (27 %, 8,0 millions).
 - *The Curb-Cut Effect*, Stanford Social Innovation Review, 2017.
