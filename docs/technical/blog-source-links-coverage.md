@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 601 |
-| Coverage | 40.0 % |
+| Entries with a link | 608 |
+| Coverage | 40.5 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -30,12 +30,10 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | 15 | 15 |
 | `rent-to-own-location-vente-predation-credit-alternatives` | 15 | 15 |
 | `syndicalisme-histoire-mythes-strategies-gauche` | 14 | 26 |
-| `prix-communaute-vulnerabilite-inconvenient-dilemme-herisson` | 14 | 20 |
 | `legende-colibri-critique-individualisme-action-collective` | 14 | 17 |
 | `monstres-decheance-nationalite-justice-punitive` | 14 | 15 |
 | `encadrement-loyers-rendement-proprietaire-solutions-monde` | 14 | 14 |
 | `hygiene-du-savoir-secrets-recherche-democratisation` | 13 | 31 |
-| `citoyennete-vs-nationalite-residence` | 13 | 21 |
 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | 13 | 19 |
 | `pouvoirs-prives-ville-entreprise-cheque-repas` | 13 | 18 |
 | `rassembler-eduquer-organiser-echecs-mouvements-gauche` | 13 | 15 |
@@ -47,11 +45,12 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `neoliberalisme-diviser-regner-astuces-systemiques-solutions` | 12 | 14 |
 | `pq-au-pouvoir-consequences-probables-quebec` | 12 | 13 |
 | `ascendance-bookworm-critique-isekai-capitalisme` | 12 | 12 |
+| `prix-communaute-vulnerabilite-inconvenient-dilemme-herisson` | 11 | 20 |
 | `art-transgressif-recuperation-extreme-droite` | 11 | 19 |
 | `bien-banal-bonne-action-contenu-recit-humanite-mauvaise` | 11 | 11 |
 | `distillation-ia-hypocrisie-capitaliste-imperialiste` | 11 | 11 |
 | `eco-regions-bassins-versants-divisions-territoriales` | 11 | 11 |
-| `enclosure-communs-vol-revente-legislation-neoliberalisme` | 10 | 20 |
+| `citoyennete-vs-nationalite-residence` | 10 | 21 |
 | `angles-morts-liberalisme-colonial-imperialisme` | 10 | 17 |
 | `identite-personnalite-continuite-memoire-thesee-ia` | 10 | 16 |
 | `fin-rente-locative-acces-propriete` | 10 | 15 |
@@ -61,4 +60,5 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `pensee-essentialisante-xenophobie-ia` | 10 | 12 |
 | `colonialisme-peuplement-terres-volees-land-back-decolonisation` | 10 | 11 |
 | `autonomie-alimentaire-souverainete-agriculture` | 10 | 10 |
+| `bataille-non-votants-gauche-campagne-terrain` | 10 | 10 |
 
