@@ -85,6 +85,8 @@ Représentativité : le scrutin de pluralité crée une distorsion. Balarama Hol
 
 La participation faible, 38 %, comme en 2025, penche vers les propriétaires et les personnes âgées. Le vote suit la géographie du revenu : Westmount, autour de 360 000 $, et Outremont, autour de 274 000 $, d'un côté, Faubourg Saint-Laurent, environ 23 400 $, de l'autre, recensement 2021. Projet a balayé les arrondissements centraux et Ensemble l'ouest plus aisé. Prudence : erreur écologique, le quartier ne dit pas l'individu.
 
+Et cette pesanteur de la propriété n'est pas un détail local. Pendant longtemps, le droit de vote municipal a été réservé aux propriétaires : la ville était, institutionnellement, le gouvernement de la propriété, et l'extension du vote aux locataires a été une conquête ouvrière. La Commune de Paris, en 1871, a été l'expérience inverse et brève : une ville gouvernée par ses habitants, écrasée en soixante-douze jours. Dans les colonies, le même filtre servait la domination : dans l'Inde britannique, les municipalités créées à partir de 1882 n'accordaient la voix qu'à une minorité de propriétaires, presque toujours liée à l'administration coloniale. Quand on dit que « les propriétaires votent plus », il faut se rappeler que cela a été, pendant un siècle, une règle, et non un hasard.
+
 Profils : Valérie Plante (Projet) vient du milieu communautaire et de la politique municipale ; Denis Coderre (Ensemble) est un ancien ministre fédéral et maire, 2013-2017 ; Balarama Holness est avocat et ancien joueur de football.
 
 Des promesses aux actes : le dépouillement des votes du conseil reste à faire. Chantier.
@@ -128,4 +130,4 @@ Et un rappel politique : là où la gauche municipale a gouverné, ses gains, le
 > - [Glossaire NFW : budget participatif](/glossaire#participatory-budget), [logement social](/glossaire#social-housing) et [transport en commun](/glossaire#public-transit).
 > - [Nebula Forge : le programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal), [le chiffrage du programme](/blog/chiffrage-programme-financement-montreal) et [Montréal 2025, le scrutin](/blog/elections-municipales-montreal-2025-scrutin).
 
-**Sources** : Projet Montréal (Plateforme électorale 2021) · La Presse (250 engagements de Plante) · La Presse (Coderre, 50 000 logements) · Journal Métro (programme de Coderre) · Mouvement Montréal (annonce du bilinguisme) · CBC (engagements de Holness).
+**Sources** : Projet Montréal (Plateforme électorale 2021) · La Presse (250 engagements de Plante) · La Presse (Coderre, 50 000 logements) · Journal Métro (programme de Coderre) · Mouvement Montréal (annonce du bilinguisme) · CBC (engagements de Holness) · Franchise municipale fondée sur la propriété et exclusion coloniale dans les municipalités de l'Inde britannique (à partir de 1882) ; Commune de Paris (1871) comme gouvernement municipal écrasé (histoire de la gouvernance urbaine coloniale).

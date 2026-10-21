@@ -66,6 +66,8 @@ Representativeness: the plurality system creates distortion. Balarama Holness wo
 
 Low turnout, 38%, as in 2025, leans toward owners and older people. The vote follows the geography of income: Westmount, around $360,000, and Outremont, around $274,000, on one side, Faubourg Saint-Laurent, around $23,400, on the other, 2021 census. Projet swept the central boroughs and Ensemble the wealthier west. Caution: ecological fallacy, the neighbourhood does not tell you about the individual.
 
+And this weight of property is no local detail. For a long time, the municipal franchise was reserved for owners: the city was, institutionally, the government of property, and extending the vote to tenants was a working-class conquest. The Paris Commune, in 1871, was the inverse and brief experiment: a city governed by its inhabitants, crushed in seventy-two days. In the colonies, the same filter served domination: in British India, the municipalities created from 1882 granted a voice only to a minority of owners, almost always tied to the colonial administration. When people say that "owners vote more", one should remember that this was, for a century, a rule, not a coincidence.
+
 Profiles: Valérie Plante (Projet) comes from the community sector and municipal politics; Denis Coderre (Ensemble) is a former federal minister and mayor, 2013-2017; Balarama Holness is a lawyer and former football player.
 
 From promises to acts: the tally of council votes remains to be done. A work site.
@@ -109,4 +111,4 @@ And a political reminder: where municipal left parties have governed, their gain
 > - [NFW glossary: participatory budget](/glossaire#participatory-budget), [social housing](/glossaire#social-housing) and [public transit](/glossaire#public-transit).
 > - [Nebula Forge: the program for Montreal](/blog/programme-montreal-politique-socialisme-municipal), [costing the program](/blog/chiffrage-programme-financement-montreal) and [Montreal 2025, the vote](/blog/elections-municipales-montreal-2025-scrutin).
 
-**Sources**: Projet Montréal (2021 election platform) · La Presse (Plante's 250 commitments) · La Presse (Coderre, 50,000 housing units) · Journal Métro (Coderre platform) · Mouvement Montréal (bilingualism announcement) · CBC (Holness commitments).
+**Sources**: Projet Montréal (2021 election platform) · La Presse (Plante's 250 commitments) · La Presse (Coderre, 50,000 housing units) · Journal Métro (Coderre platform) · Mouvement Montréal (bilingualism announcement) · CBC (Holness commitments) · Property-based municipal franchise and colonial exclusion in the municipalities of British India (from 1882); Paris Commune (1871) as a crushed municipal government (history of colonial urban governance).
