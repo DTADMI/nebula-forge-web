@@ -50,6 +50,8 @@ Le mécanisme est simple : au lieu de demander « quelle punition pour l'accusé
 
 **Les cercles de sentence autochtones.** Les communautés des Premières Nations, métisses et inuites pratiquent des formes de justice communautaire depuis des millénaires, ancrées dans la réparation et la responsabilité collective. L'article 718.2(e) du Code criminel (1996) invite les tribunaux à tenir compte de cette réalité.
 
+**Les panchayats indiens.** En Inde, la résolution des conflits par le conseil de village, le *panchayat*, est attestée depuis l'Antiquité : des notables locaux y arbitrent les différends, visent la réparation et le maintien du lien plutôt que le châtiment. Le modèle a ses ombres, et il faut les nommer : les conseils de caste *jati panchayat* ont aussi imposé des sanctions d'une violence extrême, notamment contre les femmes et les intouchables, et la hiérarchie y pèse sur le jugement. C'est ce qui rend l'exemple instructif : une justice de proximité n'est pas bonne par nature ; elle est bonne quand elle est égale. La réparation n'a de sens que si elle ne reproduit pas l'ordre qui a produit le tort.
+
 **CAHOOTS (Eugene, Oregon, depuis 1989).** Des équipes mobiles composées d'une infirmière et d'un travailleur social répondent aux crises de santé mentale, d'itinérance et d'intoxication, sans arme ni pouvoir d'arrestation. Une part importante des appels d'urgence leur est détournée. Le programme est cité comme référence des « alternatives à la police » : moins cher qu'une intervention policière pour les mêmes appels non criminels.
 
 **Housing First.** L'approche offre un **logement permanent sans condition préalable** (ni sobriété, ni traitement). L'essai canadien **At Home/Chez Soi**, mené par la Commission de la santé mentale du Canada, a montré que le modèle fonctionne dans des villes de tailles et de compositions différentes. L'analyse coût-efficacité publiée dans *JAMA Network Open* conclut que, pour les personnes qui utilisaient beaucoup de services, le logement d'abord **mieux utilisé l'argent public**, en déplaçant l'usage de ressources coûteuses (hôpital, urgences) vers des services communautaires.
@@ -142,3 +144,4 @@ Notre simulateur de redistribution intègre un module « Crime & Précarité » 
 - White Bird Clinic, *CAHOOTS* (Eugene, Oregon).
 - Washington State Institute for Public Policy, analyses coût-bénéfice.
 - Commission de vérité et réconciliation du Canada, 2015.
+- *Panchayat* et systèmes de justice traditionnelle en Inde (conseils de village, de caste et de clan) : arbitrage, réparation et critique interne (The Law Institute, 2026).

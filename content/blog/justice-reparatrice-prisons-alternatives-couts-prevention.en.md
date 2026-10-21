@@ -50,6 +50,8 @@ The mechanism is simple: instead of asking "what punishment for the accused?", r
 
 **Indigenous sentencing circles.** First Nations, Metis and Inuit communities have practised forms of community justice for millennia, rooted in repair and collective responsibility. Section 718.2(e) of the Criminal Code (1996) invites courts to take this reality into account.
 
+**Indian panchayats.** In India, dispute resolution by the village council, the *panchayat*, is attested since antiquity: local notables arbitrate differences, aiming at repair and the maintenance of the bond rather than at punishment. The model has its shadows, and they must be named: *jati panchayat* caste councils have also imposed sanctions of extreme violence, notably against women and untouchables, and hierarchy weighs on the judgment. That is what makes the example instructive: a justice of proximity is not good by nature; it is good when it is equal. Repair makes sense only if it does not reproduce the order that produced the harm.
+
 **CAHOOTS (Eugene, Oregon, since 1989).** Mobile teams of a nurse and a social worker respond to mental health, homelessness and intoxication crises, without weapons or arrest powers. A significant share of emergency calls is diverted to them. The program is cited as a reference for "alternatives to police": cheaper than a police response for the same non-criminal calls.
 
 **Housing First.** The approach offers **permanent housing with no preconditions** (no sobriety, no treatment). The Canadian trial **At Home/Chez Soi**, run by the Mental Health Commission of Canada, showed the model works in cities of different sizes and compositions. The cost-effectiveness analysis published in *JAMA Network Open* concludes that, for people who used many services, Housing First **used public money better**, shifting use from costly resources (hospital, emergency rooms) to community services.
@@ -142,3 +144,4 @@ Our redistribution simulator includes a "Crime & Precarity" module (expert mode)
 - White Bird Clinic, *CAHOOTS* (Eugene, Oregon).
 - Washington State Institute for Public Policy, cost-benefit analyses.
 - Truth and Reconciliation Commission of Canada, 2015.
+- *Panchayat* and traditional justice systems in India (village, caste and clan councils): arbitration, repair and internal critique (The Law Institute, 2026).
