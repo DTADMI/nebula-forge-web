@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 669 |
-| Coverage | 44.6 % |
+| Entries with a link | 678 |
+| Coverage | 45.2 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -23,7 +23,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | --- | --- | --- |
 | `therapie-injonction-individualisante-neoliberalisme` | 26 | 72 |
 | `medecine-brevets-vivant-colonialisme-imperialisme` | 16 | 47 |
-| `faire-campagne-pas-exister-gauche-convaincre-agenda` | 15 | 15 |
 | `encadrement-loyers-rendement-proprietaire-solutions-monde` | 14 | 14 |
 | `pourquoi-voter-contre-ses-interets` | 13 | 32 |
 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | 13 | 19 |
@@ -41,7 +40,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `neoliberalisme-diviser-regner-astuces-systemiques-solutions` | 12 | 14 |
 | `pq-au-pouvoir-consequences-probables-quebec` | 12 | 13 |
 | `ascendance-bookworm-critique-isekai-capitalisme` | 12 | 12 |
-| `art-transgressif-recuperation-extreme-droite` | 11 | 19 |
 | `bien-banal-bonne-action-contenu-recit-humanite-mauvaise` | 11 | 11 |
 | `distillation-ia-hypocrisie-capitaliste-imperialiste` | 11 | 11 |
 | `eco-regions-bassins-versants-divisions-territoriales` | 11 | 11 |
@@ -57,8 +55,10 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `mur-mitoyen-solarpunk-partage-collectivisation` | 10 | 10 |
 | `syndicalisme-histoire-mythes-strategies-gauche` | 9 | 26 |
 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | 9 | 17 |
+| `faire-campagne-pas-exister-gauche-convaincre-agenda` | 9 | 15 |
 | `business-bien-etre-developpement-personnel-gourous` | 9 | 13 |
 | `mythe-nature-humaine-egoisme-cooperation-altruisme` | 9 | 12 |
 | `pensee-essentialisante-xenophobie-ia` | 9 | 12 |
 | `entraide-defaillance-systemique-benevoles-etat` | 9 | 10 |
+| `banque-publique-logement-social-financement` | 9 | 9 |
 
