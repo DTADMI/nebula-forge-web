@@ -13,15 +13,15 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 515 |
-| Coverage | 34.3 % |
+| Entries with a link | 521 |
+| Coverage | 34.7 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
 
 | Note | Unlinked | Total |
 | --- | --- | --- |
-| `therapie-injonction-individualisante-neoliberalisme` | 51 | 72 |
+| `therapie-injonction-individualisante-neoliberalisme` | 45 | 72 |
 | `medecine-brevets-vivant-colonialisme-imperialisme` | 35 | 47 |
 | `pourquoi-voter-contre-ses-interets` | 19 | 32 |
 | `hygiene-du-savoir-secrets-recherche-democratisation` | 18 | 31 |
