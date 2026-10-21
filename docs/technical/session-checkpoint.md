@@ -35,7 +35,10 @@ sac de 1591, exode de 2012-2013).
 
 ## Postes en attente
 
-- **Couverture des liens de sources** : ~855 alertes, note par note.
+- **Couverture des liens de sources** : 595/1 501 (39,6 %), 906 entrées sans lien.
+  Résolveurs automatiques saturés (Crossref, Europe PMC, Open Library, Wikipédia) :
+  le reste se fait à la main, par lots de 3 à 15 liens (Crossref par titre, pages
+  officielles par `fetch_content`, presse par `degoog`, ouvrages par Open Library).
 - **Liens sortants 403** (26 URL anti-robot) et **crosstabs de firmes** :
   revérification manuelle en navigateur.
 
@@ -52,3 +55,14 @@ sac de 1591, exode de 2012-2013).
   rendait morts les mots-clés à lettre accentuée en début ou en fin de mot
   (« propriété », « salarié », « souveraineté », « Éthiopie »). Ne pas
   réintroduire `\b` dans ces motifs.
+- **Changements de mode fantômes (2026-10-21)** : une session concurrente a passé
+  des centaines de fichiers en 100755. `git status --porcelain | awk '{print $2}'`
+  renvoie alors **tous** ces chemins, et `nf-commit` les stage : le commit
+  n'embarque plus que des `mode change 100644 => 100755`, sans contenu. Détection :
+  `git diff --summary | grep -c 'mode change'` avant de commiter. Prévention :
+  `git config core.fileMode false` dans le dépôt, et ne jamais construire la liste
+  de chemins par `awk '{print $2}'` sans filtrer les seuls `^ M`/`^??` de contenu.
+- **Garde de push désormais installée aussi dans nfw** : `.githooks/pre-push` et
+  `scripts/nf-push-guard.sh`. Autoriser avec `bash ../scripts/nf-authorize-push.sh
+  -m "<raison>"` exécuté **depuis nfw** (écrit le jeton de nfw, journalisé dans
+  `.git/nf-push-audit.log`). Une autorisation = un push.
