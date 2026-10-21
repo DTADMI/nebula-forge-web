@@ -139,11 +139,13 @@ for (const file of files) {
     const title = bookTitle(entry);
     if (!title || title.split(" ").length < 2) continue;
     const author = authorSurname(entry);
-    // Without a named author, an italic title can be an institution or an act
-    // (seen: "Bethlem Royal Hospital", "Government of India Act") that happens to
-    // match a book *about* it. Requiring a signature keeps those out.
-    if (!author || normalize(author).length < 3) continue;
     const year = entryYear(entry);
+    const signed = Boolean(author && normalize(author).length >= 3);
+    // Without a signature, an italic title can be an institution or an act whose
+    // name matches a book *about* it. Such an entry is accepted only on an exact
+    // title and a year within two years, which is how "Bethlem Royal Hospital"
+    // (founded 1247) and "Government of India Act 1935" stay out.
+    if (!signed && !year) continue;
     const docs = await lookup(title, author);
     let chosen = null;
     for (const doc of docs) {
@@ -151,10 +153,15 @@ for (const file of files) {
       if (overlap(title, hitTitle) < 0.85) continue;
       if (containment(title, hitTitle) < 0.6) continue;
       const authors = doc.author_name ?? [];
-      const surname = normalize(author);
-      if (!authors.some((name) => normalize(name).includes(surname))) continue;
+      if (signed) {
+        const surname = normalize(author);
+        if (!authors.some((name) => normalize(name).includes(surname))) continue;
+      } else {
+        if (normalize(hitTitle) !== normalize(title)) continue;
+      }
       const hitYear = doc.first_publish_year ?? null;
-      if (year && hitYear && Math.abs(year - Number(hitYear)) > 5) continue;
+      if (year && hitYear && Math.abs(year - Number(hitYear)) > (signed ? 5 : 2)) continue;
+      if (!signed && !hitYear) continue;
       chosen = { key: doc.key, hitTitle, hitYear };
       break;
     }

@@ -144,7 +144,7 @@ Ces arbitrages se décident au budget, donc en politique. Ce que chaque parti pr
 ---
 
 **Sources** :
-- « Cotisations sociales en France » et analyse du discours « charges sociales » contre « cotisations sociales » : Wikipédia, Wiktionnaire (le terme « cotisations » est celui de la loi et des administrations ; « charges » est privilégié par le patronat et les médias économiques pour insister sur le coût), et travaux cités dans la presse spécialisée.
+- « Cotisations sociales en France » et analyse du discours « charges sociales » contre « cotisations sociales » : Wikipédia, Wiktionnaire (le terme « cotisations » est celui de la loi et des administrations ; « charges » est privilégié par le patronat et les médias économiques pour insister sur le coût), et travaux cités dans la presse spécialisée. ([Wikipedia](https://fr.wikipedia.org/wiki/Cotisations_sociales_en_France))
 - Formation brute de capital fixe (FBCF) des administrations publiques, définition en comptabilité nationale : INSEE et FIPECO ; montants français 2023-2025 (119,8 puis 127,5 puis 132,2 milliards d'euros, projection 2025).
 - Dépenses publiques productives (capital physique, éducation et formation, santé liée au capital humain, ordre et droits) : littérature de la Banque mondiale (travaux de Barro et al.).
 - Rendement de la dépense publique en éducation sur le PIB par habitant : étude de la Banque interaméricaine de développement.

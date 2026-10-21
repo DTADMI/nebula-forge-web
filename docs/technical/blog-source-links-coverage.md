@@ -13,17 +13,17 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 462 |
-| Coverage | 30.8 % |
+| Entries with a link | 475 |
+| Coverage | 31.6 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
 
 | Note | Unlinked | Total |
 | --- | --- | --- |
-| `therapie-injonction-individualisante-neoliberalisme` | 61 | 72 |
+| `therapie-injonction-individualisante-neoliberalisme` | 60 | 72 |
 | `medecine-brevets-vivant-colonialisme-imperialisme` | 45 | 47 |
-| `hygiene-du-savoir-secrets-recherche-democratisation` | 30 | 31 |
+| `hygiene-du-savoir-secrets-recherche-democratisation` | 28 | 31 |
 | `pourquoi-voter-contre-ses-interets` | 19 | 32 |
 | `syndicalisme-histoire-mythes-strategies-gauche` | 17 | 26 |
 | `black-capitalism-critique-capitalisme-racial-cooperatives` | 16 | 18 |
@@ -35,7 +35,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `rent-to-own-location-vente-predation-credit-alternatives` | 15 | 15 |
 | `citoyennete-vs-nationalite-residence` | 14 | 21 |
 | `prix-communaute-vulnerabilite-inconvenient-dilemme-herisson` | 14 | 20 |
-| `pouvoirs-prives-ville-entreprise-cheque-repas` | 14 | 18 |
 | `angles-morts-liberalisme-colonial-imperialisme` | 14 | 17 |
 | `legende-colibri-critique-individualisme-action-collective` | 14 | 17 |
 | `fin-rente-locative-acces-propriete` | 14 | 15 |
@@ -43,6 +42,7 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `encadrement-loyers-rendement-proprietaire-solutions-monde` | 14 | 14 |
 | `non-monogamie-ethique-polyamour-anarchie-relationnelle` | 14 | 14 |
 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | 13 | 19 |
+| `pouvoirs-prives-ville-entreprise-cheque-repas` | 13 | 18 |
 | `rassembler-eduquer-organiser-echecs-mouvements-gauche` | 13 | 15 |
 | `salaire-a-la-qualification-friot` | 13 | 15 |
 | `charite-depolitisation-democratie-services-publics` | 13 | 14 |
@@ -53,11 +53,11 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `ascendance-bookworm-critique-isekai-capitalisme` | 12 | 12 |
 | `art-transgressif-recuperation-extreme-droite` | 11 | 19 |
 | `identite-personnalite-continuite-memoire-thesee-ia` | 11 | 16 |
-| `business-bien-etre-developpement-personnel-gourous` | 11 | 13 |
 | `bien-banal-bonne-action-contenu-recit-humanite-mauvaise` | 11 | 11 |
 | `distillation-ia-hypocrisie-capitaliste-imperialiste` | 11 | 11 |
 | `eco-regions-bassins-versants-divisions-territoriales` | 11 | 11 |
 | `avant-capitalisme-archeologie-du-possible-economie-morale` | 10 | 13 |
+| `business-bien-etre-developpement-personnel-gourous` | 10 | 13 |
 | `fausses-solutions-verdissage-capitalisme-vert` | 10 | 12 |
 | `mythe-nature-humaine-egoisme-cooperation-altruisme` | 10 | 12 |
 | `pensee-essentialisante-xenophobie-ia` | 10 | 12 |
