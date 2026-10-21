@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 584 |
-| Coverage | 38.9 % |
+| Entries with a link | 592 |
+| Coverage | 39.4 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -33,7 +33,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `citoyennete-vs-nationalite-residence` | 14 | 21 |
 | `prix-communaute-vulnerabilite-inconvenient-dilemme-herisson` | 14 | 20 |
 | `legende-colibri-critique-individualisme-action-collective` | 14 | 17 |
-| `fin-rente-locative-acces-propriete` | 14 | 15 |
 | `monstres-decheance-nationalite-justice-punitive` | 14 | 15 |
 | `encadrement-loyers-rendement-proprietaire-solutions-monde` | 14 | 14 |
 | `hygiene-du-savoir-secrets-recherche-democratisation` | 13 | 31 |
@@ -44,7 +43,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `charite-depolitisation-democratie-services-publics` | 13 | 14 |
 | `non-monogamie-ethique-polyamour-anarchie-relationnelle` | 13 | 14 |
 | `enclosure-communs-vol-revente-legislation-neoliberalisme` | 12 | 20 |
-| `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | 12 | 17 |
 | `simulateur-v4-redistribution-quebec-canada` | 12 | 16 |
 | `elections-quebec-2026-climat-premieres-nations` | 12 | 15 |
 | `neoliberalisme-diviser-regner-astuces-systemiques-solutions` | 12 | 14 |
@@ -56,9 +54,11 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `eco-regions-bassins-versants-divisions-territoriales` | 11 | 11 |
 | `angles-morts-liberalisme-colonial-imperialisme` | 10 | 17 |
 | `identite-personnalite-continuite-memoire-thesee-ia` | 10 | 16 |
+| `fin-rente-locative-acces-propriete` | 10 | 15 |
 | `avant-capitalisme-archeologie-du-possible-economie-morale` | 10 | 13 |
 | `business-bien-etre-developpement-personnel-gourous` | 10 | 13 |
 | `mythe-nature-humaine-egoisme-cooperation-altruisme` | 10 | 12 |
 | `pensee-essentialisante-xenophobie-ia` | 10 | 12 |
 | `colonialisme-peuplement-terres-volees-land-back-decolonisation` | 10 | 11 |
+| `autonomie-alimentaire-souverainete-agriculture` | 10 | 10 |
 
