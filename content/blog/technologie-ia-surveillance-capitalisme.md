@@ -29,6 +29,8 @@ Et ce n'est pas qu'une affaire de vie privée. C'est une affaire de pouvoir : ce
 
 Mais il faut préciser l'image du minerai, car elle dit mieux que la métaphore habituelle. On parle de nos données comme d'un « nouveau pétrole ». La comparaison est flatteuse pour nous, et fausse. Le pétrole est sous la terre, et nous sommes les mineurs. Ici, le gisement, c'est nous. Nous ne sommes pas ceux qui extraient : nous sommes ce qu'on extrait, et nous le portons sur nous sans le savoir.
 
+Et la surveillance comme technique de gouvernement n'est pas née avec le numérique. Dans la Chine impériale, le système *baojia*, mis en place sous les Song au XIe siècle et perfectionné par les Qing au XVIIe, organisait les foyers par groupes de dix (*jia*) et de cent (*bao*) : chaque groupe était collectivement responsable de la conduite de ses membres, de leur déclaration et de leur signalement, sous peine de sanctions partagées. On y trouve déjà les trois pièces de la surveillance de masse : l'enregistrement, la responsabilité collective et la dénonciation mutuelle. Les outils changent, l'architecture persiste : le *baojia* fait ce que fait un score social, avec du papier et des voisins.
+
 ## L'IA : remplacer et surveiller
 
 L'« intelligence artificielle » est le nouveau visage de cette machine, et elle fait deux choses.
@@ -90,4 +92,4 @@ Le module « souveraineté numérique » de notre [simulateur fédéral](/simula
 
 ---
 
-**Sources** : Zuboff, *L'Âge du capitalisme de surveillance* (2019) · Srnicek, *Capitalisme de plateforme* (2016) · Eubanks, *Automating Inequality* (2018) · Noble, *Algorithms of Oppression* (2018) · *85 % du cloud états-unien* (souveraineté numérique) · Pasquale, *The Black Box Society* (2015).
+**Sources** : Zuboff, *L'Âge du capitalisme de surveillance* (2019) · Srnicek, *Capitalisme de plateforme* (2016) · Eubanks, *Automating Inequality* (2018) · Noble, *Algorithms of Oppression* (2018) · *85 % du cloud états-unien* (souveraineté numérique) · Pasquale, *The Black Box Society* (2015) · *Baojia* impérial chinois (Song, XIe siècle ; perfectionné par les Qing au XVIIe) : foyers groupés par dix et cent, responsabilité collective et dénonciation mutuelle (Britannica ; Wikipédia).

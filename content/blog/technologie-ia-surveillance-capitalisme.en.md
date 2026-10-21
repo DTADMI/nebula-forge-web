@@ -12,6 +12,8 @@ And it is not merely a matter of privacy. It is a matter of power: whoever predi
 
 But the ore image must be sharpened, because it says more than the usual metaphor. We call our data a "new oil". The comparison is flattering to us, and false. Oil lies under the ground, and we are the miners. Here, the deposit is us. We are not those who extract: we are what is extracted, and we carry it on ourselves without knowing.
 
+And surveillance as a technique of government was not born with the digital age. In imperial China, the *baojia* system, established under the Song in the 11th century and perfected by the Qing in the 17th, organised households into groups of ten (*jia*) and a hundred (*bao*): each group was collectively responsible for the conduct of its members, their registration and their denunciation, on pain of shared sanctions. The three pieces of mass surveillance are already there: registration, collective responsibility and mutual informing. The tools change, the architecture persists: the *baojia* does what a social score does, with paper and neighbours.
+
 ## AI: replace and watch
 
 "Artificial intelligence" is the new face of this machine, and it does two things.
@@ -73,4 +75,4 @@ The "digital sovereignty" module of our [federal simulator](/simulateur-federal)
 
 ---
 
-**Sources**: Zuboff, *The Age of Surveillance Capitalism* (2019) · Srnicek, *Platform Capitalism* (2016) · Eubanks, *Automating Inequality* (2018) · Noble, *Algorithms of Oppression* (2018) · *85% US cloud* (digital sovereignty) · Pasquale, *The Black Box Society* (2015).
+**Sources**: Zuboff, *The Age of Surveillance Capitalism* (2019) · Srnicek, *Platform Capitalism* (2016) · Eubanks, *Automating Inequality* (2018) · Noble, *Algorithms of Oppression* (2018) · *85% US cloud* (digital sovereignty) · Pasquale, *The Black Box Society* (2015) · Imperial Chinese *baojia* (Song, 11th century; perfected by the Qing in the 17th): households grouped by ten and a hundred, collective responsibility and mutual informing (Britannica; Wikipedia).

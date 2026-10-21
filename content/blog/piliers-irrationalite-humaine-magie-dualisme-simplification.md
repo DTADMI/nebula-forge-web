@@ -35,6 +35,8 @@ En 2014, une étude publiée dans *SAGE Open* affirmait : **la croyance en la ma
 
 La croyance magique a simplement changé de vocabulaire. Moins de gris-gris, plus de « manifestation », de « loi de l'attraction » et de cristaux sur les réseaux sociaux : le même désir que des forces supérieures s'occupent de nos problèmes - et la même industrie pour le vendre.
 
+Et il faut démonter un usage plus sombre de la « magie ». À la fin du XIXe siècle et au début du XXe, l'ethnologue Lucien Lévy-Bruhl a opposé une « mentalité primitive » prélogique et mystique à la raison civilisée, et ce classement a servi l'empire : il rangeait les peuples d'Afrique et d'ailleurs du côté de l'enfance et de la superstition, donc du besoin d'être dirigés. Ce que la science a abandonné des décennies plus tard, la colonisation l'avait déjà exploité. Le mot « magie » n'est donc pas seulement un objet d'étude : c'est aussi un verdict, qui range celui qui y croit en dessous de celui qui le dit.
+
 Ce n'est pas un bug. C'est un **sous-produit de notre architecture cognitive**. La recherche en psychologie cognitive (Helsinki, 2021) montre que les croyances paranormales, superstitieuses, magiques et surnaturelles (PSMS) reposent sur quatre biais universels :
 
 1. **La détection d'agence** : voir une intention derrière un événement aléatoire. Un bruit dans la forêt ? Un prédateur, pas le vent. Survivre a favorisé l'hyper-détection - et aujourd'hui, on « détecte » des conspirations, des synchronicités, des signes.
@@ -206,4 +208,4 @@ La réponse n'est pas de devenir parfaitement rationnel - c'est impossible, et s
 6. Berent (2023). *How to Tell a Dualist?* Cognitive Science. doi:10.1111/cogs.13380
 7. Johnson et al. (2024). *Inside Ockham's Razor: A Mechanism Driving Preferences for Simpler Explanations*. Cognitive Psychology. doi:10.3758/s13421-024-01604-w
 8. Williams et al. (2025). *People Who Endorse Implausible Conspiracy Théories Prefer Complexity to Simplicity*. OSF Preprints.
-9. *Maximally Intuitive, Minimally Evidenced: Universal Cognitive Biases as the Basis for Supernatural Beliefs*. doi:10.31234/osf.io/aubem
+9. *Maximally Intuitive, Minimally Evidenced: Universal Cognitive Biases as the Basis for Supernatural Beliefs*. doi:10.31234/osf.io/aubem · Lucien Lévy-Bruhl, *Les Fonctions mentales dans les sociétés inférieures* (1910) : « mentalité primitive » prélogique et hiérarchie culturelle coloniale, thèse ensuite abandonnée par son auteur.
