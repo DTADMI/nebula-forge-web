@@ -51,6 +51,8 @@ What changes with industrial capitalism is **scale and function**. The number of
 
 That intermediary is the **middle manager**. Business historian Alfred Chandler described, in *The Visible Hand* (1977), how the "visible hand" of management replaced the "invisible hand" of the market between the 1850s and the 1920s: the modern large firm produces a **class of managers** whose function is to coordinate, transmit orders, and absorb friction.
 
+And the passage from the lord to the form has a colonial stage. On the plantations and in the mines of colonisation, in India as in South Africa, labour management invented its own appeasement rituals very early: it combined the "master and servant" law, which punished disobedience, with ration distributions, festivals, and "welfare officers" tasked with listening without ever yielding power. The aim was explicit in the reports: prevent strikes and keep workers in place. The feedback form, the "well-being" session, the anonymous survey have inherited these gestures, without the confession.
+
 ## 3. Middle management as an invention
 
 Here the intuition of this note meets history. Middle management is not a technical necessity: it is an organisational **invention**.
@@ -164,4 +166,4 @@ Anger that is cooled is anger that is disarmed. Anger that is heard, with a mand
 - Alfred D. Chandler Jr., *The Visible Hand: The Managerial Revolution in American Business*, Harvard University Press, 1977 (the visible hand of management, managerial capitalism).
 - Transnational survey of works councils and joint consultative committees (positive association with union presence, no observed substitution): *Economic and Industrial Democracy*, 2007.
 - Analysis of strike incidence and outcomes (union density and works councils associated with worker wins): study of the 2019 European Working Conditions Survey data, *Economic and Industrial Democracy*.
-- Critical work on the Hawthorne studies and participation (methodological critiques; caution about the "Hawthorne effect").
+- Critical work on the Hawthorne studies and participation (methodological critiques; caution about the "Hawthorne effect") · Appeasement rituals on colonial plantations and in mines ("master and servant" law, welfare officers, rations and festivals): history of colonial labour in India and South Africa.

@@ -51,6 +51,8 @@ Ce qui change avec le capitalisme industriel, c'est **l'échelle et la fonction*
 
 Cet intermédiaire, c'est le **cadre intermédiaire**. L'historien des affaires Alfred Chandler a décrit, dans *The Visible Hand* (1977), comment la « main visible » du management s'est substituée à la « main invisible » du marché entre les années 1850 et 1920 : la grande entreprise moderne produit une **classe de gestionnaires** dont la fonction est de coordonner, de transmettre les ordres, et d'absorber les frictions.
 
+Et le passage du seigneur au formulaire a une étape coloniale. Dans les plantations et les mines de la colonisation, en Inde comme en Afrique du Sud, la gestion de la main-d'œuvre a inventé très tôt ses propres rituels d'apaisement : on y combinait la loi du « maître et serviteur », qui punissait la désobéissance, et les distributions de ration, les fêtes, les « officiers de bien-être » chargés d'écouter sans jamais céder de pouvoir. Le but était explicite dans les rapports : prévenir la grève et fixer les travailleurs sur place. Le formulaire de rétroaction, la séance « bien-être », l'enquête anonyme ont hérité de ces gestes, sans l'aveu.
+
 ## 3. Le middle management comme invention
 
 C'est ici que l'intuition de la note rejoint l'histoire. Le middle management n'est pas une nécessité technique : c'est une **invention organisationnelle**.
@@ -166,4 +168,4 @@ Ce rapport de force se mesure : impôts, services publics, logement, droit du tr
 - Alfred D. Chandler Jr., *The Visible Hand: The Managerial Revolution in American Business*, Harvard University Press, 1977 (main visible du management, capitalisme managérial).
 - Enquête transnationale sur les conseils d'entreprise et les comités mixtes consultatifs (association positive avec la présence syndicale, pas de substitution observée) : *Economic and Industrial Democracy*, 2007.
 - Analyse de l'incidence et des résultats des grèves (densité syndicale et conseils d'entreprise associés aux victoires ouvrières) : étude sur les données de l'enquête européenne sur les conditions de travail de 2019, *Economic and Industrial Democracy*.
-- Travaux critiques sur les études de Hawthorne et la participation (critiques méthodologiques ; prudence sur l'« effet Hawthorne »).
+- Travaux critiques sur les études de Hawthorne et la participation (critiques méthodologiques ; prudence sur l'« effet Hawthorne ») · Rituels d'apaisement dans les plantations et mines coloniales (loi du « maître et serviteur », officiers de bien-être, rations et fêtes) : histoire du travail colonial en Inde et en Afrique du Sud.

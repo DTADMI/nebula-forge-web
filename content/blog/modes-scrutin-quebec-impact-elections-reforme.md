@@ -86,6 +86,8 @@ Et la Nouvelle-Zélande est le cas le plus documenté, enfin : pays au SMUT depu
 
 L'Irlande et Malte utilisent le vote unique transférable pour leurs élections nationales ; l'Australie l'utilise au Sénat. Ces systèmes ne sont donc pas théoriques.
 
+Et un autre modèle existe, hors d'Occident : les **sièges réservés**. En Inde, la Constitution de 1950 a réservé des circonscriptions aux castes « répertoriées » et aux tribus, pour garantir une représentation à des groupes que la hiérarchie sociale excluait de fait. Le système a un coût : il peut figer l'identité qu'il prétend protéger, et il ne suffit pas à abolir la domination de caste. Mais il déplace la question : au lieu d'espérer que la proportionnelle corrige tout, il reconnaît que certaines exclusions sont si anciennes qu'elles exigent une règle explicite. Et cette exclusion a elle-même une histoire coloniale : en classant les castes en catégories administratives au XIXe siècle, la colonisation a durci des hiérarchies qu'elle prétendait seulement décrire.
+
 ## 5. L'historique des demandes de changement au Québec
 
 La réforme est demandée depuis plus d'un siècle, et son histoire est jalonnée d'abandons.
@@ -177,3 +179,4 @@ Le mode de scrutin n'est pas un détail technique : c'est la règle qui décide 
 - Nouvelle-Zélande : référendum de 1993 (53,86 % pour le changement), MMP en vigueur en 1996, reconfirmé en 2011.
 - Thomas Hare (invention du vote unique transférable) ; loi belge du 29 décembre 1899 sur la représentation proportionnelle ; vote unique transférable en Irlande, à Malte et au Sénat australien.
 - Réseau du savoir électoral ACE : 64 États utilisent le scrutin majoritaire uninominal à un tour.
+- Sièges réservés aux castes et tribus répertoriées en Inde (Constitution de 1950) : représentation garantie et classification coloniale des castes au XIXe siècle.

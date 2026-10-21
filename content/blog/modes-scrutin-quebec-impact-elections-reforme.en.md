@@ -61,6 +61,8 @@ The invention is recent, again: the single transferable vote is attributed to Th
 
 And New Zealand is the best-documented case, finally: a FPTP country since 1853, it held a referendum in 1993, the yes to change won with 53.86%. The mixed-member proportional (MMP) system came into force at the 1996 elections, and a second referendum in 2011 reconfirmed it. It is the most complete demonstration that a FPTP country can change, by democratic means, without collapse.
 
+And another model exists, outside the West: **reserved seats**. In India, the 1950 Constitution reserved constituencies for "Scheduled" castes and tribes, to guarantee representation to groups that the social hierarchy effectively excluded. The system has a cost: it can freeze the identity it claims to protect, and it does not suffice to abolish caste domination. But it shifts the question: instead of hoping that proportional representation corrects everything, it recognises that some exclusions are so old that they require an explicit rule. And that exclusion itself has a colonial history: by classifying castes into administrative categories in the 19th century, colonisation hardened hierarchies it claimed merely to describe.
+
 Ireland and Malta use the single transferable vote for their national elections; Australia uses it in the Senate. These systems are therefore not theoretical.
 
 ## 5. The history of change demands in Quebec
@@ -154,3 +156,4 @@ The voting system is not a technical detail: it is the rule deciding whether a v
 - New Zealand: 1993 referendum (53.86% for change), MMP in force in 1996, reconfirmed in 2011.
 - Thomas Hare (invention of the single transferable vote); Belgian law of December 29, 1899 on proportional representation; single transferable vote in Ireland, Malta and the Australian Senate.
 - ACE Electoral Knowledge Network: 64 states use first-past-the-post.
+- Reserved seats for Scheduled castes and tribes in India (1950 Constitution): guaranteed representation and the colonial classification of castes in the 19th century.
