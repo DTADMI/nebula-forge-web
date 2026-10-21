@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 528 |
-| Coverage | 35.2 % |
+| Entries with a link | 536 |
+| Coverage | 35.7 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -24,12 +24,10 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `therapie-injonction-individualisante-neoliberalisme` | 45 | 72 |
 | `medecine-brevets-vivant-colonialisme-imperialisme` | 32 | 47 |
 | `pourquoi-voter-contre-ses-interets` | 19 | 32 |
-| `hygiene-du-savoir-secrets-recherche-democratisation` | 18 | 31 |
 | `syndicalisme-histoire-mythes-strategies-gauche` | 17 | 26 |
 | `black-capitalism-critique-capitalisme-racial-cooperatives` | 16 | 18 |
 | `proliferation-recits-vengeance-art-tissu-social` | 15 | 26 |
 | `cheque-education-marchandisation-communs-ecole` | 15 | 18 |
-| `elections-quebec-2026-climat-premieres-nations` | 15 | 15 |
 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | 15 | 15 |
 | `rent-to-own-location-vente-predation-credit-alternatives` | 15 | 15 |
 | `citoyennete-vs-nationalite-residence` | 14 | 21 |
@@ -39,6 +37,7 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `fin-rente-locative-acces-propriete` | 14 | 15 |
 | `monstres-decheance-nationalite-justice-punitive` | 14 | 15 |
 | `encadrement-loyers-rendement-proprietaire-solutions-monde` | 14 | 14 |
+| `hygiene-du-savoir-secrets-recherche-democratisation` | 13 | 31 |
 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | 13 | 19 |
 | `pouvoirs-prives-ville-entreprise-cheque-repas` | 13 | 18 |
 | `rassembler-eduquer-organiser-echecs-mouvements-gauche` | 13 | 15 |
@@ -49,6 +48,7 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `enclosure-communs-vol-revente-legislation-neoliberalisme` | 12 | 20 |
 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | 12 | 17 |
 | `simulateur-v4-redistribution-quebec-canada` | 12 | 16 |
+| `elections-quebec-2026-climat-premieres-nations` | 12 | 15 |
 | `neoliberalisme-diviser-regner-astuces-systemiques-solutions` | 12 | 14 |
 | `ascendance-bookworm-critique-isekai-capitalisme` | 12 | 12 |
 | `art-transgressif-recuperation-extreme-droite` | 11 | 19 |
