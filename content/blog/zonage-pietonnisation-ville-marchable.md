@@ -111,7 +111,7 @@ Le module « logement » et les leviers territoriaux de notre [simulateur fédé
 
 - Richard Rothstein, *The Color of Law*, Liveright, 2017 (zonage et ségrégation raciale). ([Open Library](https://openlibrary.org/works/OL19671595W))
 - Agència de Salut Pública de Barcelona, *Salut als Carrers - Health in the Streets, Results Report*, 2021.
-- *Environmental and health effects of the Barcelona superblocks*, BMC Public Health, 2025.
+- *Environmental and health effects of the Barcelona superblocks*, BMC Public Health, 2025. ([DOI 10.1186/s12889-025-21835-z](https://doi.org/10.1186/s12889-025-21835-z))
 - OMS, *Barcelona: Using urban design to improve urban health*.
 - ClimateXChange, *Pedestrianisation and walkability in Pontevedra*, 2023 ; Concello de Pontevedra, *Before and after*.
 - SCHL, *Impact of minimum parking requirements for multi-family residential buildings on housing affordability and sustainability*.

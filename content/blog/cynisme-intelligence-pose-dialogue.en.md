@@ -101,5 +101,5 @@ Our [federal simulator](/simulateur-federal) is, in itself, an answer to cynicis
 - Claes H. de Vreese & Matthijs Elenbaas, *The Spiral of Cynicism Reconsidered*, European Journal of Communication, 2005. ([DOI 10.1177/0267323105055259](https://doi.org/10.1177/0267323105055259))
 - *Yes we can? Group efficacy beliefs predict collective action, but only when hope is high*, Journal of Experimental Social Psychology, 2018. ([DOI 10.1016/j.jesp.2018.03.016](https://doi.org/10.1016/j.jesp.2018.03.016))
 - van Zomeren, Saguy & Schellhaas, *Believing in "making a difference"*, Group Processes & Intergroup Relations, 2013.
-- *Hopium or empowering hope? A meta-analysis of hope and climate engagement*, 2024.
+- *Hopium or empowering hope? A meta-analysis of hope and climate engagement*, 2024. ([DOI 10.3389/fpsyg.2023.1139427](https://doi.org/10.3389/fpsyg.2023.1139427))
 - Rebecca Solnit, *Hope in the Dark*, 2016; Paulo Freire, *Pedagogy of Hope*, 1992; Howard Zinn, *The Impossible Neutrality*, 1994.

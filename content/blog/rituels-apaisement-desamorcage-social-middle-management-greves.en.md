@@ -160,7 +160,7 @@ Anger that is cooled is anger that is disarmed. Anger that is heard, with a mand
 ---
 
 **Sources**:
-- Erving Goffman, "On Cooling the Mark Out: Some Aspects of Adaptation to Failure", *Psychiatry*, vol. 15, no. 4, 1952, pp. 451-463.
+- Erving Goffman, "On Cooling the Mark Out: Some Aspects of Adaptation to Failure", *Psychiatry*, vol. 15, no. 4, 1952, pp. 451-463. ([DOI 10.1080/00332747.1952.11022896](https://doi.org/10.1080/00332747.1952.11022896))
 - Burton R. Clark, "The Cooling-Out Function in Higher Education", *American Journal of Sociology*, 1960. ([DOI 10.1086/222787](https://doi.org/10.1086/222787))
 - Arlie Russell Hochschild, *The Managed Heart: Commercialization of Human Feeling*, University of California Press, 1983 (emotional labour, surface and deep acting).
 - Alfred D. Chandler Jr., *The Visible Hand: The Managerial Revolution in American Business*, Harvard University Press, 1977 (the visible hand of management, managerial capitalism).

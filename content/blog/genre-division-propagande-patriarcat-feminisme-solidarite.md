@@ -136,7 +136,7 @@ Le module CSGU, salaire à vie, et le logement garanti, dans notre [simulateur f
 
 **Sources** :
 
-- Janet Shibley Hyde, *The Gender Similarities Hypothesis*, American Psychologist, 2005 (46 méta-analyses).
+- Janet Shibley Hyde, *The Gender Similarities Hypothesis*, American Psychologist, 2005 (46 méta-analyses). ([DOI 10.1037/0003-066x.60.6.581](https://doi.org/10.1037/0003-066x.60.6.581))
 - Bureau of Justice Statistics, *Female Victims of Sexual Violence, 1994-2010* (78 % connu, 34 % partenaire intime).
 - OMS, *Estimations mondiales de la violence contre les femmes* (une femme sur trois).
 - Scott, *Stranger Danger: Explaining Women's Fear of Crime*, Western Criminology Review.

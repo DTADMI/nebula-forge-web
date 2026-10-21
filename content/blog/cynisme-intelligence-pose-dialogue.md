@@ -119,6 +119,6 @@ Notre [simulateur fédéral](/simulateur-federal) est, en lui-même, une répons
 - Claes H. de Vreese & Matthijs Elenbaas, *The Spiral of Cynicism Reconsidered*, European Journal of Communication, 2005. ([DOI 10.1177/0267323105055259](https://doi.org/10.1177/0267323105055259))
 - *Yes we can? Group efficacy beliefs predict collective action, but only when hope is high*, Journal of Experimental Social Psychology, 2018. ([DOI 10.1016/j.jesp.2018.03.016](https://doi.org/10.1016/j.jesp.2018.03.016))
 - van Zomeren, Saguy & Schellhaas, *Believing in "making a difference"*, Group Processes & Intergroup Relations, 2013.
-- *Hopium or empowering hope? A meta-analysis of hope and climate engagement*, 2024.
+- *Hopium or empowering hope? A meta-analysis of hope and climate engagement*, 2024. ([DOI 10.3389/fpsyg.2023.1139427](https://doi.org/10.3389/fpsyg.2023.1139427))
 - Rebecca Solnit, *L'Espoir à l'état brut*, 2016 ; Paulo Freire, *Pédagogie de l'espoir*, 1992 ; Howard Zinn, *L'Impossible Neutralité*, 1994.
 - Révolution de Saint-Domingue (1791-1804) et indépendance d'Haïti : C. L. R. James, *Les Jacobins noirs*, 1938.

@@ -241,7 +241,7 @@ Dans un système socialiste, ils seraient dictés par **la minimisation de l'eff
 **Sources** :
 
 1. Nature Human Behaviour (2024). *Protect Our Environment from Information Overload.* DOI: 10.1038/s41562-024-01833-8
-2. Frontiers in Psychology (2023). *Dealing with Information Overload: A Comprehensive Review.* PMC 10322198
+2. Frontiers in Psychology (2023). *Dealing with Information Overload: A Comprehensive Review.* PMC 10322198 ([DOI 10.3389/fpsyg.2023.1122200](https://doi.org/10.3389/fpsyg.2023.1122200))
 3. Big Data & Society (2024). *From Attention Economy to Cognitive Lock-ins.* DOI: 10.1177/20539517241275878
 4. Philosophy & Technology (2024). *Digital Distraction, Attention Regulation, and Inequality.* DOI: 10.1007/s13347-024-00698-z
 5. Nielsen, J. *Progressive Disclosure.* Nielsen Norman Group.

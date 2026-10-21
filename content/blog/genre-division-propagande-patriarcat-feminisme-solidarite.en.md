@@ -115,7 +115,7 @@ The CSGU module (lifetime wage) and guaranteed housing, in our [federal simulato
 
 **Sources**:
 
-- Janet Shibley Hyde, *The Gender Similarities Hypothesis*, American Psychologist, 2005 (46 meta-analyses).
+- Janet Shibley Hyde, *The Gender Similarities Hypothesis*, American Psychologist, 2005 (46 meta-analyses). ([DOI 10.1037/0003-066x.60.6.581](https://doi.org/10.1037/0003-066x.60.6.581))
 - Bureau of Justice Statistics, *Female Victims of Sexual Violence, 1994-2010* (78% known, 34% intimate partner).
 - WHO, *Global estimates of violence against women* (one woman in three). ([Open Library](https://openlibrary.org/works/OL21067105W))
 - Scott, *Stranger Danger: Explaining Women's Fear of Crime*, Western Criminology Review.

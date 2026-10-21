@@ -368,4 +368,4 @@ La santé publique est un échec ? Non. Elle est une promesse qu'on a cessé de 
 
 ---
 
-*Dernière mise à jour : 4 septembre 2026. Document vivant - signalez-nous des données, études ou exemples pertinents.*
+*Dernière mise à jour : 4 septembre 2026. Document vivant - signalez-nous des données, études ou exemples pertinents.* ([DOI 10.1016/j.socscimed.2020.113530](https://doi.org/10.1016/j.socscimed.2020.113530))

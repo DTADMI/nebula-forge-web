@@ -13,16 +13,16 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 475 |
-| Coverage | 31.6 % |
+| Entries with a link | 489 |
+| Coverage | 32.6 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
 
 | Note | Unlinked | Total |
 | --- | --- | --- |
-| `therapie-injonction-individualisante-neoliberalisme` | 60 | 72 |
-| `medecine-brevets-vivant-colonialisme-imperialisme` | 45 | 47 |
+| `therapie-injonction-individualisante-neoliberalisme` | 54 | 72 |
+| `medecine-brevets-vivant-colonialisme-imperialisme` | 42 | 47 |
 | `hygiene-du-savoir-secrets-recherche-democratisation` | 28 | 31 |
 | `pourquoi-voter-contre-ses-interets` | 19 | 32 |
 | `syndicalisme-histoire-mythes-strategies-gauche` | 17 | 26 |
@@ -40,22 +40,22 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `fin-rente-locative-acces-propriete` | 14 | 15 |
 | `monstres-decheance-nationalite-justice-punitive` | 14 | 15 |
 | `encadrement-loyers-rendement-proprietaire-solutions-monde` | 14 | 14 |
-| `non-monogamie-ethique-polyamour-anarchie-relationnelle` | 14 | 14 |
 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | 13 | 19 |
 | `pouvoirs-prives-ville-entreprise-cheque-repas` | 13 | 18 |
 | `rassembler-eduquer-organiser-echecs-mouvements-gauche` | 13 | 15 |
 | `salaire-a-la-qualification-friot` | 13 | 15 |
 | `charite-depolitisation-democratie-services-publics` | 13 | 14 |
+| `non-monogamie-ethique-polyamour-anarchie-relationnelle` | 13 | 14 |
 | `pq-au-pouvoir-consequences-probables-quebec` | 13 | 13 |
 | `enclosure-communs-vol-revente-legislation-neoliberalisme` | 12 | 20 |
 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | 12 | 17 |
 | `neoliberalisme-diviser-regner-astuces-systemiques-solutions` | 12 | 14 |
 | `ascendance-bookworm-critique-isekai-capitalisme` | 12 | 12 |
 | `art-transgressif-recuperation-extreme-droite` | 11 | 19 |
-| `identite-personnalite-continuite-memoire-thesee-ia` | 11 | 16 |
 | `bien-banal-bonne-action-contenu-recit-humanite-mauvaise` | 11 | 11 |
 | `distillation-ia-hypocrisie-capitaliste-imperialiste` | 11 | 11 |
 | `eco-regions-bassins-versants-divisions-territoriales` | 11 | 11 |
+| `identite-personnalite-continuite-memoire-thesee-ia` | 10 | 16 |
 | `avant-capitalisme-archeologie-du-possible-economie-morale` | 10 | 13 |
 | `business-bien-etre-developpement-personnel-gourous` | 10 | 13 |
 | `fausses-solutions-verdissage-capitalisme-vert` | 10 | 12 |
