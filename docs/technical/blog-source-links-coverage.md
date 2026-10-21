@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 577 |
-| Coverage | 38.4 % |
+| Entries with a link | 584 |
+| Coverage | 38.9 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -32,7 +32,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `rent-to-own-location-vente-predation-credit-alternatives` | 15 | 15 |
 | `citoyennete-vs-nationalite-residence` | 14 | 21 |
 | `prix-communaute-vulnerabilite-inconvenient-dilemme-herisson` | 14 | 20 |
-| `angles-morts-liberalisme-colonial-imperialisme` | 14 | 17 |
 | `legende-colibri-critique-individualisme-action-collective` | 14 | 17 |
 | `fin-rente-locative-acces-propriete` | 14 | 15 |
 | `monstres-decheance-nationalite-justice-punitive` | 14 | 15 |
@@ -55,6 +54,7 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `bien-banal-bonne-action-contenu-recit-humanite-mauvaise` | 11 | 11 |
 | `distillation-ia-hypocrisie-capitaliste-imperialiste` | 11 | 11 |
 | `eco-regions-bassins-versants-divisions-territoriales` | 11 | 11 |
+| `angles-morts-liberalisme-colonial-imperialisme` | 10 | 17 |
 | `identite-personnalite-continuite-memoire-thesee-ia` | 10 | 16 |
 | `avant-capitalisme-archeologie-du-possible-economie-morale` | 10 | 13 |
 | `business-bien-etre-developpement-personnel-gourous` | 10 | 13 |
