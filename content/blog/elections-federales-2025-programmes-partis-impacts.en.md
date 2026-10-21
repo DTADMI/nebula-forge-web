@@ -208,6 +208,8 @@ Move the sliders: at $45,000 renting, the NPD benefits you on dental and mental 
 
 A platform is not just an account balance. Alto's high-speed train is measured not only in time saved, but in connected communities. The Bloc's health transfers are measured not in dollars on your cheque, but in waiting lists. And a tax on the ultra-rich funds services everyone benefits from - even those who do not pay it.
 
+And the right to choose a state was won through struggles, not by nature. In colonial India, the Government of India Act of 1935 granted the vote only to a minority filtered by property and education. After independence, the country held, between October 1951 and February 1952, the first election under universal adult franchise: 489 seats, nearly 173 million registered voters, in a country where the majority could not vote fifteen years earlier. Voting is therefore not a formality: it is a conquest, and a recent conquest for most peoples.
+
 > Voting is choosing which state you want - not only which bill you pay.
 
 ---
@@ -217,4 +219,4 @@ A platform is not just an account balance. Alto's high-speed train is measured n
 > - [NFW glossary: participatory budget](/glossaire#participatory-budget), [universal services](/glossaire#universal-basic-services) and [food sovereignty](/glossaire#food-sovereignty).
 > - [Nebula Forge: the battle of non-voters](/blog/bataille-non-votants-gauche-campagne-terrain), [why people vote against their interests](/blog/pourquoi-voter-contre-ses-interets) and [the PQ in power](/blog/pq-au-pouvoir-consequences-probables-quebec).
 
-**Sources**: Radio-Canada (Voter's Guide, 2025 platforms) · Le Devoir (Liberal and New Democratic platforms) · Conservative Party (Plan for Change) · Les Affaires (Bloc financial framework) · Bloc Québécois (2025 platform).
+**Sources**: Radio-Canada (Voter's Guide, 2025 platforms) · Le Devoir (Liberal and New Democratic platforms) · Conservative Party (Plan for Change) · Les Affaires (Bloc financial framework) · Bloc Québécois (2025 platform) · 1951-52 Indian general election (first universal adult franchise, 489 seats, nearly 173 million registered voters), after the restricted franchise of the Government of India Act of 1935 (Wikipedia, 1951-52 Indian general election).

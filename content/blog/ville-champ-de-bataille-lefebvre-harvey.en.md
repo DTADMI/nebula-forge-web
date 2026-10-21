@@ -54,6 +54,8 @@ And the right to make the city, finally: participatory budgets, neighbourhood as
 
 Lefebvre's lesson is a programme: the city is not to be endured, it is to be made. Taking it back, against speculation, against gentrification, against stolen time, means taking back one of the most decisive sites of struggle.
 
+And that right was won in blood, including outside the West. In China, the Taiping rebellion took Nanjing in 1853 and installed its capital there, Tianjing, "the heavenly capital": a city torn from the Qing dynasty, which would become, for eleven years, the theatre of a siege, a famine and a massacre. The city is not a neutral backdrop where history unfolds: it is the stake, because that is where wealth, power and population concentrate. Lefebvre and Harvey say so from Europe; Nanjing shows it from China.
+
 ## Explore in the simulator
 
 The "urbanism" and "nationalisation" modules of our [federal simulator](/simulateur-federal) model the city outside the market. Switch them on and watch.
@@ -65,4 +67,4 @@ The "urbanism" and "nationalisation" modules of our [federal simulator](/simulat
 > - [NFW glossary: social housing](/glossaire#social-housing), [rent control](/glossaire#rent-control) and [urban sprawl](/glossaire#urban-sprawl).
 > - [Nebula Forge: rental rent](/blog/fin-rente-locative-acces-propriete), [nationalising land](/blog/nationalisation-sol-terre-publique) and [zoning and the walkable city](/blog/zonage-pietonnisation-ville-marchable).
 
-**Sources**: Lefebvre, *The Right to the City* (1968) and *The Production of Space* (1974) · Harvey, *The Geography of Domination* and *The Right to the City* (2008) · Smith, *The New Urban Frontier* (1996, gentrification) · Moreno, *The Fifteen-Minute City* (2020) · *Travel time* (mobility studies) · Oldenburg, *The Great Good Place* (1989).
+**Sources**: Lefebvre, *The Right to the City* (1968) and *The Production of Space* (1974) · Harvey, *The Geography of Domination* and *The Right to the City* (2008) · Smith, *The New Urban Frontier* (1996, gentrification) · Moreno, *The Fifteen-Minute City* (2020) · *Travel time* (mobility studies) · Oldenburg, *The Great Good Place* (1989) · Taiping capture of Nanjing (1853) and the heavenly capital of Tianjing (1851-1864): the city as stake, siege and massacre (Wikipedia).

@@ -38,10 +38,10 @@ Il compte, par note publiée (la note de posture elle-même est exclue) :
 | Débusquage réfutatif | **10,2 %** (16/157) |
 | Vocabulaire matérialiste | **97,5 %** (153/157) |
 | Vocabulaire anti-impérialiste / décolonial | **98,1 %** (154/157) |
-| Exemple hors Occident | **96,2 %** (151/157) |
-| Exemple historique large | **80,9 %** (127/157) |
+| Exemple hors Occident | **98,1 %** (154/157) |
+| Exemple historique large | **82,2 %** (129/157) |
 
-Notes encore sans au moins un marqueur (matérialiste, anti-impérialiste, hors-Occident) : **7**.
+Notes encore sans au moins un marqueur (matérialiste, anti-impérialiste, hors-Occident) : **4**.
 
 **Correctif de mesure (2026-10-19).** Les mots-clés étaient bornés avec `\b`, qui en JavaScript est **ASCII** : une lettre accentuée y est un non-mot. Conséquence, plusieurs mots-clés ne pouvaient **jamais** matcher, ni en fin de mot (`propriété`, `salarié`, `souveraineté`), ni au début (`Éthiopie`, `Égypte`, `Algérie`). Les bornes sont désormais calculées sur les lettres et chiffres Unicode (`(?<![\p{L}\p{N}])…(?![\p{L}\p{N}])`, drapeau `u`). Le correctif fait monter le matérialiste de 84,0 % à 85,9 %, l'anti-impérialiste de 67,3 % à 67,9 % et le hors-Occident de 51,9 % à 53,2 % : c'étaient des notes déjà conformes que l'outil ne voyait pas. Il retire aussi des **faux positifs** : l'accent servait de borne en ASCII, donc « rente » était compté dans « cohérente » ou « différente ». La mesure s'ajuste donc dans les deux sens, vers le vrai.
 

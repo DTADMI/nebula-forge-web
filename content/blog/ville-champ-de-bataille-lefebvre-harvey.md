@@ -74,6 +74,8 @@ Et le droit de faire la ville, enfin : budgets participatifs, assemblées de qua
 
 La leçon de Lefebvre est un programme : la ville n'est pas à subir, elle est à faire. La reprendre, contre la spéculation, contre la gentrification, contre le temps volé, c'est reprendre un des lieux les plus décisifs de la lutte.
 
+Et ce droit s'est conquis dans le sang, y compris hors d'Occident. En Chine, la révolte des Taiping a pris Nankin en 1853 et y a installé sa capitale, Tianjing, « la capitale céleste » : une ville arrachée à la dynastie Qing, qui allait devenir, onze ans durant, le théâtre d'un siège, d'une famine et d'un massacre. La ville n'est pas un décor neutre où se déroule l'histoire : elle est l'enjeu, parce que c'est là que se concentrent la richesse, le pouvoir et la population. Lefebvre et Harvey le disent depuis l'Europe ; Nankin le montre depuis la Chine.
+
 ## Explorez dans le simulateur
 
 Le module « urbanisme » et « nationalisation » de notre [simulateur fédéral](/simulateur-federal) modélise la ville hors du marché. Activez-les et observez.
@@ -85,4 +87,4 @@ Le module « urbanisme » et « nationalisation » de notre [simulateur fédéra
 > - [Glossaire NFW : logement social](/glossaire#social-housing), [contrôle des loyers](/glossaire#rent-control) et [étalement urbain](/glossaire#urban-sprawl).
 > - [Nebula Forge : la rente locative](/blog/fin-rente-locative-acces-propriete), [la nationalisation du sol](/blog/nationalisation-sol-terre-publique) et [le zonage et la ville marchable](/blog/zonage-pietonnisation-ville-marchable).
 
-**Sources** : Lefebvre, *Le droit à la ville* (1968) et *La production de l'espace* (1974) · Harvey, *Géographie de la domination* et *Le capitalisme contre le droit à la ville* (2008) · Smith, *The New Urban Frontier* (1996, la gentrification) · Moreno, *La ville du quart d'heure* (2020) · *Le temps de transport* (études sur la mobilité) · Oldenburg, *The Great Good Place* (1989).
+**Sources** : Lefebvre, *Le droit à la ville* (1968) et *La production de l'espace* (1974) · Harvey, *Géographie de la domination* et *Le capitalisme contre le droit à la ville* (2008) · Smith, *The New Urban Frontier* (1996, la gentrification) · Moreno, *La ville du quart d'heure* (2020) · *Le temps de transport* (études sur la mobilité) · Oldenburg, *The Great Good Place* (1989) · Prise de Nankin par les Taiping (1853) et capitale céleste de Tianjing (1851-1864) : la ville comme enjeu, siège et massacre (Wikipédia).

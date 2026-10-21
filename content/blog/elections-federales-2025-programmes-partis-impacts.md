@@ -217,6 +217,8 @@ Bougez les curseurs : à 45 000 $ en location, le NPD vous avantage sur le denta
 
 Un programme n'est pas qu'un solde de compte. Le train à grande vitesse d'Alto ne se mesure pas seulement en temps gagné, mais en communautés reliées. Les transferts en santé du Bloc ne se mesurent pas en dollars sur votre chèque, mais en listes d'attente. Et une taxe sur les ultrariches finance des services dont tout le monde profite, même ceux qui ne la paient pas.
 
+Et le droit de choisir un État s'est conquis par des luttes, pas par la nature. Dans l'Inde coloniale, le Government of India Act de 1935 n'accordait le vote qu'à une minorité filtrée par la propriété et l'instruction. Après l'indépendance, le pays a tenu, entre octobre 1951 et février 1952, la première élection à suffrage universel adulte : 489 sièges, près de 173 millions d'électeurs inscrits, dans un pays où la majorité ne votait pas quinze ans plus tôt. Le vote n'est donc pas une formalité : c'est une conquête, et une conquête récente pour la plupart des peuples.
+
 > Voter, c'est choisir quel État vous voulez, pas seulement quelle facture vous payez.
 
 > **Pour aller plus loin**
@@ -226,4 +228,4 @@ Un programme n'est pas qu'un solde de compte. Le train à grande vitesse d'Alto 
 
 ---
 
-**Sources** : Radio-Canada (Guide de l'électeur, plateformes 2025) · Le Devoir (plateformes libérale et néo-démocrate) · Parti conservateur (Plan pour le changement) · Les Affaires (cadre financier du Bloc) · Bloc Québécois (plateforme 2025).
+**Sources** : Radio-Canada (Guide de l'électeur, plateformes 2025) · Le Devoir (plateformes libérale et néo-démocrate) · Parti conservateur (Plan pour le changement) · Les Affaires (cadre financier du Bloc) · Bloc Québécois (plateforme 2025) · Élection générale indienne de 1951-1952 (premier suffrage universel adulte, 489 sièges, près de 173 millions d'électeurs inscrits), après le suffrage restreint du Government of India Act de 1935 (Wikipédia, 1951-52 Indian general election).
