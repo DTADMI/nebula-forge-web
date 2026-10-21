@@ -101,6 +101,8 @@ La terre n'est pas rare. Elle est accaparée. La spéculation immobilière, le *
 
 Les licences professionnelles, les quotas, les *numerus clausus* - ces mécanismes réglementaires limitent artificiellement l'offre de services (santé, droit, taxi) pour maintenir les prix élevés. C'est le cas du *numerus clausus* en médecine au Québec et en France, documenté dans notre billet sur la santé.
 
+Et ce n'est pas une invention moderne. Au XVIIe siècle, la Compagnie néerlandaise des Indes orientales a conquis les îles Banda, en Indonésie, pour contrôler la noix de muscade : elle a massacré ou déporté la population, remplacé les habitants par des esclaves et des colons, et fait arracher les muscadiers des îles qu'elle ne contrôlait pas, pour qu'aucune production ne lui échappe. La rareté n'était pas un fait de nature : elle était une politique, tenue par la violence, et elle a duré près de deux siècles. Le monopole n'est pas une découverte du marketing ; le marketing n'a fait que l'adoucir.
+
 ### La rareté synthétique comme stratégie marketing
 
 Une étude publiée dans le *Journal of Macromarketing* (2025) a identifié et documenté la **rareté synthétique** : des entreprises qui créent de fausses pénuries pour augmenter la demande. La rareté « authentique » (rupture de stock involontaire) est distinguée de la rareté « synthétique » (pénurie fabriquée délibérément). L'étude montre que les consommateurs ressentent de la trahison face à la rareté synthétique - mais que les entreprises continuent de l'utiliser parce qu'elle fonctionne.
@@ -261,3 +263,4 @@ Le capitalisme n'est pas la nature. C'est une parenthèse. Et la parenthèse peu
 13. Monthly Review (2023). *The Political Economy of Intellectual Property*.
 14. Simonson & Rosen (2014). *Synthetic Scarcity and Its Discontent*. Journal of Macromarketing (2025 online first). doi:10.1177/14413582261438249
 15. Levi, Singh & Gupta (2022). *Artificial Shortage in Agricultural Supply Chains*. Manufacturing & Service Opérations Management, 24(2), 746-765.
+16. Monopole de la muscade et conquête des îles Banda par la Compagnie néerlandaise des Indes orientales (1609-1621) : destruction des muscadiers, déportation de la population.

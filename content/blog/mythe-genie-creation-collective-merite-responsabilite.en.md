@@ -23,6 +23,8 @@ If genius were an isolated source, we would not observe what we do observe: **di
 
 In 1922, William Ogburn and Dorothy Thomas published a famous tally in *Political Science Quarterly*: **148 inventions and discoveries** attributed to two or more people independently, from mathematics to biology. Newton's and Leibniz's calculus. The telegraph. Oxygen, prepared by Priestley and Scheele before Lavoisier turned it into theory. The telephone, disputed between Bell, Gray and Meucci. Natural selection, formulated by Darwin and Wallace. The theory of evolution did not wait for a genius: it was **in the air**, in the most material sense - questions, instruments, correspondence networks.
 
+And the story does not begin in Europe. Around 1040, under the Song dynasty, the artisan Bi Sheng, in China, devised the first known movable type: fired clay pieces, one per character, set on an iron plate, described later by Shen Kuo. Five centuries before Gutenberg, and with Gutenberg as no lone genius: printing has many other inventors. The tale of the single genius also selects a geography: it keeps the one who can be named in Europe, and forgets the artisan of whom almost nothing is known, except that he made knowledge reproducible.
+
 This regularity has a name: the scientific **zeitgeist**, or multiple discovery. It does not deny talent. It moves the question: what is rare is not the exceptional mind, it is the **encounter** between a ripe problem and available collective means.
 
 > **Go deeper: what if some names had been "forgotten"?**
@@ -121,3 +123,4 @@ So, should we stop thanking, celebrating, admiring? No. We should **widen the ph
 14. Caruso & Dennett (2021), *Just Deserts: Debating Free Will*, Polity. ISBN 978-1509536556.
 15. Pereboom, Derk (2014), *Free Will, Agency, and Meaning in Life*, Oxford University Press; Caruso, Gregg (2021), *Rejecting Retributivism*.
 16. Zehr, Howard (1990), *Changing Lenses: A New Focus for Crime and Justice*, Herald Press. ISBN 978-0836135121.
+17. Bi Sheng, ceramic movable type (China, around 1040, Song dynasty; described by Shen Kuo in 1088): history of printing and multiple invention.

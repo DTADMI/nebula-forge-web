@@ -84,6 +84,8 @@ Land isn't scarce. It's hoarded. Real estate speculation, land banking (buying l
 
 Professional licensing, quotas, *numerus clausus* systems - these regulatory mechanisms artificially limit the supply of services (healthcare, law, taxis) to keep prices high. This is the case of the *numerus clausus* in medicine in Quebec and France, documented in our healthcare blog post.
 
+And this is not a modern invention. In the 17th century, the Dutch East India Company conquered the Banda Islands, in Indonesia, to control nutmeg: it massacred or deported the population, replaced the inhabitants with slaves and settlers, and had the nutmeg trees uprooted on the islands it did not control, so that no production would escape it. Scarcity was not a fact of nature: it was a policy, held by violence, and it lasted nearly two centuries. Monopoly is not a marketing discovery; marketing has only softened it.
+
 ### Synthetic Scarcity as a Marketing Strategy
 
 A study published in the *Journal of Macromarketing* (2025) identified and documented **synthetic scarcity**: companies that create false shortages to increase demand. "Authentic" scarcity (involuntary stockout) is distinguished from "synthetic" scarcity (deliberately manufactured shortage). The study shows that consumers feel betrayal toward synthetic scarcity - but companies continue using it because it works.
@@ -244,3 +246,4 @@ Capitalism isn't nature. It's a parenthesis. And the parenthesis can be closed.
 13. Monthly Review (2023). *The Political Economy of Intellectual Property*.
 14. Simonson & Rosen (2014/2025). *Synthetic Scarcity and Its Discontent*. Journal of Macromarketing. doi:10.1177/14413582261438249
 15. Levi, Singh & Gupta (2022). *Artificial Shortage in Agricultural Supply Chains*. Manufacturing & Service Operations Management, 24(2), 746-765.
+16. Nutmeg monopoly and the Dutch East India Company's conquest of the Banda Islands (1609-1621): uprooting of nutmeg trees, deportation of the population.

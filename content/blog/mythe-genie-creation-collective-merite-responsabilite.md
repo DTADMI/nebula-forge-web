@@ -44,6 +44,8 @@ Si le génie était une source isolée, on ne devrait pas observer ce que l'on o
 
 En 1922, William Ogburn et Dorothy Thomas ont publié dans *Political Science Quarterly* un relevé resté célèbre : **148 inventions et découvertes** attribuées à deux ou plusieurs personnes de façon indépendante, des mathématiques à la biologie. Le calcul infinitésimal de Newton et de Leibniz. Le télégraphe. L'oxygène, préparé par Priestley et Scheele avant que Lavoisier n'en fasse une théorie. Le téléphone, disputé entre Bell, Gray et Meucci. La sélection naturelle, formulée par Darwin et Wallace. La théorie de l'évolution n'a pas attendu un génie : elle était **dans l'air**, au sens le plus matériel - des questions, des instruments, des réseaux de correspondance.
 
+Et l'histoire ne commence pas en Europe. Vers 1040, sous la dynastie Song, l'artisan Bi Sheng, en Chine, met au point le premier caractère mobile connu : des pièces de terre cuite, une par caractère, posées sur une plaque de fer, décrites plus tard par Shen Kuo. Cinq siècles avant Gutenberg, et sans que Gutenberg soit un génie solitaire : l'imprimerie a bien d'autres inventeurs. Le récit du génie unique sélectionne aussi une géographie : il retient celui qu'on peut nommer en Europe, et oublie l'artisan dont on ne sait presque rien, sinon qu'il a rendu le savoir reproductible.
+
 Cette régularité a un nom : le **zeitgeist** scientifique, ou la découverte multiple. Elle ne nie pas le talent. Elle déplace la question : ce qui est rare, ce n'est pas l'esprit exceptionnel, c'est la **rencontre** entre un problème mûr et des moyens collectifs disponibles.
 
 > **Approfondir : et si l'on avait « oublié » certains noms ?**
@@ -142,3 +144,4 @@ Alors, faut-il cesser de remercier, de célébrer, d'admirer ? Non. Il faut **é
 14. Caruso & Dennett (2021), *Just Deserts: Debating Free Will*, Polity. ISBN 978-1509536556.
 15. Pereboom, Derk (2014), *Free Will, Agency, and Meaning in Life*, Oxford University Press ; Caruso, Gregg (2021), *Rejecting Retributivism*.
 16. Zehr, Howard (1990), *Changing Lenses: A New Focus for Crime and Justice*, Herald Press. ISBN 978-0836135121.
+17. Bi Sheng, caractère mobile en céramique (Chine, vers 1040, dynastie Song ; décrit par Shen Kuo en 1088) : histoire de l'imprimerie et des inventions multiples.
