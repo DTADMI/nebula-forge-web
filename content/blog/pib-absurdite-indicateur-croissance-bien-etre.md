@@ -86,6 +86,8 @@ Concrètement, cela veut dire suivre plusieurs indicateurs à la fois :
 
 Aucun chiffre unique ne résumera jamais une société. C'est précisément pour cela qu'il faut en regarder plusieurs.
 
+Et cette idée n'appartient pas qu'aux commissions. Les peuples andins parlaient déjà de *sumak kawsay*, le « bien vivre », avant la conquête espagnole du XVIe siècle : une vie bonne définie par l'équilibre avec la communauté et la nature, pas par l'accumulation. L'Équateur l'a inscrit dans sa Constitution en 2008, la Bolivie en 2009, sous le nom de *buen vivir* et de droits de la Terre mère. Là où le PIB additionne les flux marchands, le *sumak kawsay* demande d'abord si la vie est soutenable et si personne n'est laissé de côté. Une société qui a longtemps vécu sans la ligne qui monte peut nous dire ce que la ligne ne dit pas.
+
 > **Approfondir : le PIB n'est pas le pouvoir d'achat**
 >
 > Le PIB par habitant est une **moyenne**. Or la moyenne peut monter pendant que le salaire **médian** stagne : c'est le **découplage** entre productivité et paie observé depuis les années 1970 (la productivité a augmenté bien plus vite que la rémunération typique). La croissance peut donc coexister avec une **baisse du pouvoir d'achat** pour la majorité, remplacée par le crédit et l'endettement des ménages. Autrement dit, « l'économie va bien » et « les gens vivent mal » ne se contredisent pas - ils mesurent deux choses différentes.
@@ -117,4 +119,4 @@ Le PIB est un outil comptable devenu une religion. Il compte les ventes, pas la 
 
 ---
 
-**Sources** : Stiglitz, J. E., Sen, A., Fitoussi, J.-P., "Report by the Commission on the Measurement of Economic Performance and Social Progress", 2009 · Kuznets, S., "National Income, 1929-1932", 1934 · Kubiszewski, I. et al., "Beyond GDP: Measuring and achieving global genuine progress", *Ecological Economics*, 2013 · UNCTAD, "Beyond GDP", 2024 · "Beyond GDP: a review and conceptual framework", *The Lancet Planetary Health*, 2024 · IISD, "Making Care Count: Why the Care Economy Matters for Beyond GDP", 2025.
+**Sources** : Stiglitz, J. E., Sen, A., Fitoussi, J.-P., "Report by the Commission on the Measurement of Economic Performance and Social Progress", 2009 · Kuznets, S., "National Income, 1929-1932", 1934 · Kubiszewski, I. et al., "Beyond GDP: Measuring and achieving global genuine progress", *Ecological Economics*, 2013 · UNCTAD, "Beyond GDP", 2024 · "Beyond GDP: a review and conceptual framework", *The Lancet Planetary Health*, 2024 · IISD, "Making Care Count: Why the Care Economy Matters for Beyond GDP", 2025 · *Sumak kawsay* / *buen vivir* (Équateur, Constitution de 2008 ; Bolivie, 2009) : pensée andine et alternatives au PIB.

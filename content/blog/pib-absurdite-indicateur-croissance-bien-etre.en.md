@@ -70,6 +70,8 @@ In practice, that means tracking several indicators at once:
 
 No single number will ever sum up a society. That is exactly why we must look at several.
 
+And this idea does not belong to commissions alone. The Andean peoples already spoke of *sumak kawsay*, "good living", before the Spanish conquest of the 16th century: a good life defined by balance with the community and nature, not by accumulation. Ecuador wrote it into its Constitution in 2008, Bolivia in 2009, under the name *buen vivir* and the rights of Mother Earth. Where GDP adds up market flows, *sumak kawsay* first asks whether life is sustainable and whether anyone is left behind. A society that long lived without the rising line can tell us what the line does not say.
+
 > **Go deeper: GDP is not purchasing power**
 >
 > GDP per capita is an **average**. But the average can rise while the **median** wage stagnates: this is the **decoupling** between productivity and pay observed since the 1970s (productivity grew far faster than typical pay). Growth can therefore coexist with a **fall in purchasing power** for the majority, replaced by credit and household debt. In other words, "the economy is doing well" and "people live badly" do not contradict each other - they measure two different things.
@@ -101,4 +103,4 @@ GDP is an accounting tool turned into a religion. It counts sales, not life; it 
 
 ---
 
-**Sources**: Stiglitz, J. E., Sen, A., Fitoussi, J.-P., "Report by the Commission on the Measurement of Economic Performance and Social Progress", 2009 · Kuznets, S., "National Income, 1929-1932", 1934 · Kubiszewski, I. et al., "Beyond GDP: Measuring and achieving global genuine progress", *Ecological Economics*, 2013 · UNCTAD, "Beyond GDP", 2024 · "Beyond GDP: a review and conceptual framework", *The Lancet Planetary Health*, 2024 · IISD, "Making Care Count: Why the Care Economy Matters for Beyond GDP", 2025.
+**Sources**: Stiglitz, J. E., Sen, A., Fitoussi, J.-P., "Report by the Commission on the Measurement of Economic Performance and Social Progress", 2009 · Kuznets, S., "National Income, 1929-1932", 1934 · Kubiszewski, I. et al., "Beyond GDP: Measuring and achieving global genuine progress", *Ecological Economics*, 2013 · UNCTAD, "Beyond GDP", 2024 · "Beyond GDP: a review and conceptual framework", *The Lancet Planetary Health*, 2024 · IISD, "Making Care Count: Why the Care Economy Matters for Beyond GDP", 2025 · *Sumak kawsay* / *buen vivir* (Ecuador, 2008 Constitution; Bolivia, 2009): Andean thought and alternatives to GDP.

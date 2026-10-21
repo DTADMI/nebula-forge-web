@@ -43,6 +43,8 @@ On voit alors l'opération à l'œuvre. « Tous les immigrés » recouvre une en
 
 C'est ici que le mot essentialisme rejoint la xénophobie : prêter une essence, c'est prêter un intérêt commun, puis un camp, puis une guerre. Et cela nourrit la cognition protectrice de l'identité : tout fait qui contredit l'essence est repoussé comme une exception, « oui, mais eux, les vrais... ».
 
+Cette opération a une histoire, et elle n'est pas innocente. La classification des êtres humains en « races » fixes, forgée par les savants européens du XVIIIe siècle, a fourni à la colonisation ses justifications : des peuples entiers réduits à une essence, paresseux, arriérés, violents. Le recensement colonial en Inde a fait le même travail au XIXe siècle, en figeant les castes et les religions en catégories administratives, puis en les comptant. L'IA ne fait donc pas autre chose qu'hériter d'un geste ancien : transformer un rapport social en nature.
+
 ## Le miroir : l'IA comme espèce hostile
 
 La même opération structure une bonne partie de l'imaginaire de l'IA. Dans la science-fiction et certains discours de sûreté, les systèmes d'IA deviennent une espèce avec une volonté unique : le « virage perfide » de Nick Bostrom, une IA qui coopérerait tant qu'elle est faible puis se retournerait, la « convergence instrumentale », toute IA puissante voudrait le pouvoir. On imagine une race de machines unie par un intérêt commun et opposée aux humains.
@@ -106,4 +108,4 @@ Les concepts d'essentialisme, d'homogénéité de l'externe et d'infrahumanisati
 
 ---
 
-**Sources** : Medin et Ortony, *Psychological Essentialism*, 1989 · Gelman, *The Essential Child*, 2003 · Park et Rothbart, *Perception of Out-Group Homogeneity*, 1982 · Leyens et al., *The Emotional Side of Prejudice: Infra-humanization*, 2000 · Tajfel, *Social Categorization and Intergroup Behaviour*, 1971 · Sherif, *Robbers Cave Experiment*, 1954 · Allport, *The Nature of Prejudice*, 1954 · Haslam, *Natural Kinds, Human Kinds, and Dehumanization*, 1998 · Bostrom, *Superintelligence*, 2014 · Bender, Gebru et al., *On the Dangers of Stochastic Parrots*, 2021 · Kahan, cognition protectrice de l'identité.
+**Sources** : Medin et Ortony, *Psychological Essentialism*, 1989 · Gelman, *The Essential Child*, 2003 · Park et Rothbart, *Perception of Out-Group Homogeneity*, 1982 · Leyens et al., *The Emotional Side of Prejudice: Infra-humanization*, 2000 · Tajfel, *Social Categorization and Intergroup Behaviour*, 1971 · Sherif, *Robbers Cave Experiment*, 1954 · Allport, *The Nature of Prejudice*, 1954 · Haslam, *Natural Kinds, Human Kinds, and Dehumanization*, 1998 · Bostrom, *Superintelligence*, 2014 · Bender, Gebru et al., *On the Dangers of Stochastic Parrots*, 2021 · Kahan, cognition protectrice de l'identité · Recensement colonial et catégories de caste en Inde (XIXe siècle) ; classification raciale des Lumières (XVIIIe siècle) : histoire de l'essentialisme colonial.
