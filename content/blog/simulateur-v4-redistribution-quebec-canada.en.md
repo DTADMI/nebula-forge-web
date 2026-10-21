@@ -128,4 +128,4 @@ Adjust the parameters, explore the modules, compare the scenarios. The data is t
 
 ---
 
-**Sources**: Statistics Canada (2025-2026) · PBO/DPB · Revenu Quebec · CRA · Amnesty International (TFWP, 2025) · UN Special Rapporteur (2024) · CCPA · CFIB (2025) · LSE (2024) · Digital News Report Canada (2025) · Edelman Trust Barometer (2024) · Portugal drug policy (EMCDDA) · NZ Prostitution Reform Act (2003) · TRC/CVR (2015) · StatCan Indigenous Languages (2021) · GMICP Media Concentration (2022)
+**Sources**: Statistics Canada (2025-2026, [StatCan](https://www.statcan.gc.ca/en/start)) · PBO/DPB · Revenu Quebec ([Revenu Quebec](https://www.revenuquebec.ca/en/)) · CRA · Amnesty International (TFWP, 2025) · UN Special Rapporteur (2024) · CCPA ([CCPA](https://www.policyalternatives.ca/)) · CFIB (2025, [CFIB](https://www.cfib-fcei.ca/en)) · LSE (2024) · Digital News Report Canada (2025) · Edelman Trust Barometer (2024) · Portugal drug policy (EMCDDA) · NZ Prostitution Reform Act (2003) · TRC/CVR (2015) · StatCan Indigenous Languages (2021) · GMICP Media Concentration (2022)

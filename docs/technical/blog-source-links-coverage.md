@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 521 |
-| Coverage | 34.7 % |
+| Entries with a link | 528 |
+| Coverage | 35.2 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -22,12 +22,11 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Note | Unlinked | Total |
 | --- | --- | --- |
 | `therapie-injonction-individualisante-neoliberalisme` | 45 | 72 |
-| `medecine-brevets-vivant-colonialisme-imperialisme` | 35 | 47 |
+| `medecine-brevets-vivant-colonialisme-imperialisme` | 32 | 47 |
 | `pourquoi-voter-contre-ses-interets` | 19 | 32 |
 | `hygiene-du-savoir-secrets-recherche-democratisation` | 18 | 31 |
 | `syndicalisme-histoire-mythes-strategies-gauche` | 17 | 26 |
 | `black-capitalism-critique-capitalisme-racial-cooperatives` | 16 | 18 |
-| `simulateur-v4-redistribution-quebec-canada` | 16 | 16 |
 | `proliferation-recits-vengeance-art-tissu-social` | 15 | 26 |
 | `cheque-education-marchandisation-communs-ecole` | 15 | 18 |
 | `elections-quebec-2026-climat-premieres-nations` | 15 | 15 |
@@ -49,6 +48,7 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `pq-au-pouvoir-consequences-probables-quebec` | 13 | 13 |
 | `enclosure-communs-vol-revente-legislation-neoliberalisme` | 12 | 20 |
 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | 12 | 17 |
+| `simulateur-v4-redistribution-quebec-canada` | 12 | 16 |
 | `neoliberalisme-diviser-regner-astuces-systemiques-solutions` | 12 | 14 |
 | `ascendance-bookworm-critique-isekai-capitalisme` | 12 | 12 |
 | `art-transgressif-recuperation-extreme-droite` | 11 | 19 |
