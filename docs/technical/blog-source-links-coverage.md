@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 549 |
-| Coverage | 36.6 % |
+| Entries with a link | 555 |
+| Coverage | 37.0 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -22,7 +22,7 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Note | Unlinked | Total |
 | --- | --- | --- |
 | `therapie-injonction-individualisante-neoliberalisme` | 39 | 72 |
-| `medecine-brevets-vivant-colonialisme-imperialisme` | 32 | 47 |
+| `medecine-brevets-vivant-colonialisme-imperialisme` | 26 | 47 |
 | `syndicalisme-histoire-mythes-strategies-gauche` | 17 | 26 |
 | `pourquoi-voter-contre-ses-interets` | 16 | 32 |
 | `black-capitalism-critique-capitalisme-racial-cooperatives` | 16 | 18 |
