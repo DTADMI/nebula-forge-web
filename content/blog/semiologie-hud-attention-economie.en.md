@@ -144,7 +144,4 @@ A pictogram in the right place, that doesn't move, that says exactly what it mus
 6. Fagerholt & Lorentzon (2009). Beyond the HUD.
 7. QuestHunt HUD Semiology + Visual Noise Reduction docs (2026).
 8. WCAG 2.2 Target Size Minimum.
-
-> **References**
->
-> Semiology of colour: Chinese symbolism of red (joy, weddings) and white (mourning). See also the blog's other interface notes.
+9. Semiology of colour: Chinese symbolism of red (joy, weddings) and white (mourning).

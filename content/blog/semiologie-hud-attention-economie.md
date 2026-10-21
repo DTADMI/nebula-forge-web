@@ -250,11 +250,8 @@ Dans un système socialiste, ils seraient dictés par **la minimisation de l'eff
 8. QuestHunt. *HUD Semiology & Iconography* + *Visual Noise Reduction* docs (2026).
 9. QuestHunt. *IHM Evaluation Report* (2026).
 10. RadicalxChange. *The Plural Stack: Rebuilding Digital Foundations from Protocol Up.*
+11. Sémiologie de la couleur : symbolique chinoise du rouge (joie, mariage) et du blanc (deuil).
 
 ---
 
 *Document évolutif.*
-
-> **Références**
->
-> Sémiologie de la couleur : symbolique chinoise du rouge (joie, mariage) et du blanc (deuil). Voir aussi l'ensemble des notes d'interface du blog.
