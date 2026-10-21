@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 249 |
-| Coverage | 16.6 % |
+| Entries with a link | 257 |
+| Coverage | 17.1 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -28,19 +28,19 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `bouddha-camarade-courants-bouddhiques-mouvements-communistes` | 22 | 22 |
 | `proliferation-recits-vengeance-art-tissu-social` | 20 | 26 |
 | `prix-communaute-vulnerabilite-inconvenient-dilemme-herisson` | 20 | 20 |
-| `pauperisation-services-publics-delabrement-programme-neoliberalisme` | 19 | 19 |
 | `black-capitalism-critique-capitalisme-racial-cooperatives` | 18 | 18 |
-| `cheque-education-marchandisation-communs-ecole` | 18 | 18 |
-| `pouvoirs-prives-ville-entreprise-cheque-repas` | 18 | 18 |
 | `syndicalisme-histoire-mythes-strategies-gauche` | 17 | 26 |
 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | 17 | 17 |
 | `angles-morts-liberalisme-colonial-imperialisme` | 17 | 17 |
 | `legende-colibri-critique-individualisme-action-collective` | 17 | 17 |
+| `pauperisation-services-publics-delabrement-programme-neoliberalisme` | 16 | 19 |
+| `cheque-education-marchandisation-communs-ecole` | 16 | 18 |
 | `biais-fixation-statu-quo-couts-irrecuperables` | 16 | 16 |
 | `identite-personnalite-continuite-memoire-thesee-ia` | 16 | 16 |
 | `simulateur-v4-redistribution-quebec-canada` | 16 | 16 |
 | `citoyennete-vs-nationalite-residence` | 15 | 21 |
 | `art-transgressif-recuperation-extreme-droite` | 15 | 19 |
+| `pouvoirs-prives-ville-entreprise-cheque-repas` | 15 | 18 |
 | `elections-quebec-2026-climat-premieres-nations` | 15 | 15 |
 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | 15 | 15 |
 | `fin-rente-locative-acces-propriete` | 15 | 15 |
