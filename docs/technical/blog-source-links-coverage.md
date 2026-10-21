@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 619 |
-| Coverage | 41.2 % |
+| Entries with a link | 625 |
+| Coverage | 41.6 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -33,7 +33,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `monstres-decheance-nationalite-justice-punitive` | 14 | 15 |
 | `encadrement-loyers-rendement-proprietaire-solutions-monde` | 14 | 14 |
 | `hygiene-du-savoir-secrets-recherche-democratisation` | 13 | 31 |
-| `syndicalisme-histoire-mythes-strategies-gauche` | 13 | 26 |
 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | 13 | 19 |
 | `pouvoirs-prives-ville-entreprise-cheque-repas` | 13 | 18 |
 | `rassembler-eduquer-organiser-echecs-mouvements-gauche` | 13 | 15 |
@@ -49,7 +48,7 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `bien-banal-bonne-action-contenu-recit-humanite-mauvaise` | 11 | 11 |
 | `distillation-ia-hypocrisie-capitaliste-imperialiste` | 11 | 11 |
 | `eco-regions-bassins-versants-divisions-territoriales` | 11 | 11 |
-| `prix-communaute-vulnerabilite-inconvenient-dilemme-herisson` | 10 | 20 |
+| `syndicalisme-histoire-mythes-strategies-gauche` | 10 | 26 |
 | `angles-morts-liberalisme-colonial-imperialisme` | 10 | 17 |
 | `identite-personnalite-continuite-memoire-thesee-ia` | 10 | 16 |
 | `fin-rente-locative-acces-propriete` | 10 | 15 |
@@ -61,4 +60,5 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `autonomie-alimentaire-souverainete-agriculture` | 10 | 10 |
 | `bataille-non-votants-gauche-campagne-terrain` | 10 | 10 |
 | `mur-mitoyen-solarpunk-partage-collectivisation` | 10 | 10 |
+| `enclosure-communs-vol-revente-legislation-neoliberalisme` | 9 | 20 |
 
