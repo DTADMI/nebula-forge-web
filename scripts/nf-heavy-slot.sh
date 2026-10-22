@@ -350,8 +350,14 @@ self_test() {
   check "budget 32 seul exposé" "NF_MAX_WORKERS=12" "$(print_envelope 32 1 | head -1)"
 
   # Une commande qui verifie qu'elle est bien bornee : l'enveloppe doit etre visible.
+  # Un auto-test doit CONTROLER son environnement, pas le subir : lance ici depuis
+  # un hook lui-meme garde, le script heritait de NF_HEAVY_SLOT_HELD et
+  # NF_HEAVY_ENVELOPED, donc ses appels imbriques ne prenaient aucun creneau et le
+  # controle de serialisation echouait a tort (constate le 2026-10-21 en posant le
+  # garde sur le hook de la fondation).
   local out
-  out="$(NF_HEAVY_SLOT_DIR="$(mktemp -d)" NF_HEAVY_LOG=/dev/null NF_HEAVY_NO_SYSTEMD=1 \
+  out="$(env -u NF_HEAVY_SLOT_HELD -u NF_HEAVY_ENVELOPED \
+        NF_HEAVY_SLOT_DIR="$(mktemp -d)" NF_HEAVY_LOG=/dev/null NF_HEAVY_NO_SYSTEMD=1 \
         "$SELF" --run bash -c 'echo "$NF_MAX_WORKERS $VITEST_MAX_WORKERS ${NF_HEAVY_SLOT_HELD:-none}"' 2>/dev/null)"
   check "enveloppe visible dans le travail" "yes" "$( [ -n "$out" ] && echo yes || echo no )"
   check "variable vitest propagee" "yes" "$( echo "$out" | grep -qE '^[0-9]+ [0-9]+ [0-9]+$' && echo yes || echo no )"
@@ -366,9 +372,9 @@ self_test() {
   local t0 t1
   t0="$(date +%s)"
   NF_HEAVY_SLOT_DIR="$dir" NF_HEAVY_LOG=/dev/null NF_HEAVY_SLOTS=1 NF_HEAVY_NO_SYSTEMD=1 \
-    "$SELF" --run sleep 2 >/dev/null 2>&1 &
+    env -u NF_HEAVY_SLOT_HELD -u NF_HEAVY_ENVELOPED "$SELF" --run sleep 2 >/dev/null 2>&1 &
   NF_HEAVY_SLOT_DIR="$dir" NF_HEAVY_LOG=/dev/null NF_HEAVY_SLOTS=1 NF_HEAVY_NO_SYSTEMD=1 \
-    "$SELF" --run sleep 2 >/dev/null 2>&1 &
+    env -u NF_HEAVY_SLOT_HELD -u NF_HEAVY_ENVELOPED "$SELF" --run sleep 2 >/dev/null 2>&1 &
   wait
   t1="$(date +%s)"
   if [ $(( t1 - t0 )) -lt 3 ]; then
@@ -377,7 +383,8 @@ self_test() {
 
   # Refus explicite sans attente : jamais un blocage silencieux.
   local rc=0
-  NF_HEAVY_SLOT_DIR="$(mktemp -d)" NF_HEAVY_NO_SYSTEMD=1 "$SELF" --run --no-wait true >/dev/null 2>&1; rc=$?
+  env -u NF_HEAVY_SLOT_HELD -u NF_HEAVY_ENVELOPED NF_HEAVY_SLOT_DIR="$(mktemp -d)" NF_HEAVY_NO_SYSTEMD=1 \
+    "$SELF" --run --no-wait true >/dev/null 2>&1; rc=$?
   check "travail libre accepte" 0 "$rc"
 
   if [ "$fails" -ne 0 ]; then
