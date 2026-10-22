@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 698 |
-| Coverage | 46.5 % |
+| Entries with a link | 709 |
+| Coverage | 47.2 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -45,9 +45,7 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `fin-rente-locative-acces-propriete` | 10 | 15 |
 | `monstres-decheance-nationalite-justice-punitive` | 10 | 15 |
 | `avant-capitalisme-archeologie-du-possible-economie-morale` | 10 | 13 |
-| `colonialisme-peuplement-terres-volees-land-back-decolonisation` | 10 | 11 |
 | `distillation-ia-hypocrisie-capitaliste-imperialiste` | 10 | 11 |
-| `bataille-non-votants-gauche-campagne-terrain` | 10 | 10 |
 | `syndicalisme-histoire-mythes-strategies-gauche` | 9 | 26 |
 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | 9 | 17 |
 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | 9 | 15 |
@@ -61,4 +59,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `peage-administratif-services-incontournables-privatises` | 9 | 9 |
 | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | 9 | 9 |
 | `violence-feminicides-excision-enfants-hommes-fatalite` | 9 | 9 |
+| `art-transgressif-recuperation-extreme-droite` | 8 | 19 |
+| `mur-mitoyen-solarpunk-partage-collectivisation` | 8 | 10 |
 
