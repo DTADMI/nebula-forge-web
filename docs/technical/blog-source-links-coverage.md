@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 723 |
-| Coverage | 48.2 % |
+| Entries with a link | 729 |
+| Coverage | 48.6 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -28,8 +28,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `legende-colibri-critique-individualisme-action-collective` | 13 | 17 |
 | `rassembler-eduquer-organiser-echecs-mouvements-gauche` | 13 | 15 |
 | `rent-to-own-location-vente-predation-credit-alternatives` | 13 | 15 |
-| `charite-depolitisation-democratie-services-publics` | 13 | 14 |
-| `non-monogamie-ethique-polyamour-anarchie-relationnelle` | 13 | 14 |
 | `hygiene-du-savoir-secrets-recherche-democratisation` | 12 | 31 |
 | `black-capitalism-critique-capitalisme-racial-cooperatives` | 12 | 18 |
 | `pouvoirs-prives-ville-entreprise-cheque-repas` | 12 | 18 |
@@ -43,6 +41,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `fin-rente-locative-acces-propriete` | 10 | 15 |
 | `monstres-decheance-nationalite-justice-punitive` | 10 | 15 |
 | `salaire-a-la-qualification-friot` | 10 | 15 |
+| `charite-depolitisation-democratie-services-publics` | 10 | 14 |
+| `non-monogamie-ethique-polyamour-anarchie-relationnelle` | 10 | 14 |
 | `distillation-ia-hypocrisie-capitaliste-imperialiste` | 10 | 11 |
 | `syndicalisme-histoire-mythes-strategies-gauche` | 9 | 26 |
 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | 9 | 17 |
