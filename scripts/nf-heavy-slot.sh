@@ -133,7 +133,11 @@ mem_for() {
 }
 
 log_line() {
-  local event="$1" slot="$2" active="$3" shift 3
+  local event="$1" slot="$2" active="$3"
+  # `shift` dans une declaration `local` est une erreur : bash prend "shift" et "3"
+  # pour des NOMS de variables (local: 3: identifiant non valable) et le decalage
+  # n a jamais lieu, donc le journal repetait les arguments du creneau.
+  shift 3
   mkdir -p "$(dirname "$LOG_FILE")" 2>/dev/null || return 0
   printf '%s\t%s\tslot=%s\tactifs=%s\tprojet=%s\tpid=%s\t%s\n' \
     "$(date '+%Y-%m-%d %H:%M:%S')" "$event" "$slot" "$active" \
@@ -153,20 +157,36 @@ SLOT_FD=""
 SLOT_ID=""
 
 try_acquire_once() {
-  local n="$1" i fd
+  local n="$1" i fd opened=0
   for (( i = 1; i <= n; i++ )); do
-    exec {fd}>"$SLOT_DIR/slot-$i.lock" 2>/dev/null || continue
-    if flock -n "$fd" 2>/dev/null; then
-      SLOT_FD="$fd"; SLOT_ID="$i"; return 0
+    if exec {fd}>"$SLOT_DIR/slot-$i.lock" 2>/dev/null; then
+      opened=1
+      if flock -n "$fd" 2>/dev/null; then
+        SLOT_FD="$fd"; SLOT_ID="$i"; return 0
+      fi
+      eval "exec $fd>&-"
     fi
-    eval "exec $fd>&-"
   done
-  return 1
+  # 1 = tous occupes (normal, on attend du travail concurrent) ; 4 = aucun verrou
+  # ouvrable, donc un incident d E/S, pas une machine pleine. Confondre les deux
+  # faisait ECHOUER un travail lourd au lieu de le laisser passer sans creneau
+  # (course constatee le 2026-10-22 : deux processus ouvrant le meme repertoire de
+  # verrous au meme instant, l un echouait a l ouverture et sortait en erreur).
+  [ "$opened" -eq 1 ] && return 1
+  return 4
 }
 
 acquire() {
   local max_wait="$1" deadline now held
-  mkdir -p "$SLOT_DIR" || die "impossible de creer $SLOT_DIR"
+  # Le garde ne doit JAMAIS empecher le travail de tourner : si le repertoire de
+  # verrous est inutilisable, on continue SANS creneau et on le dit.
+  if ! mkdir -p "$SLOT_DIR" 2>/dev/null; then
+    echo "nf-heavy-slot: dossier de verrous inutilisable ($SLOT_DIR), execution sans creneau" >&2
+    SLOT_ID="sans-creneau"
+    SLOT_FD=""
+    export NF_HEAVY_SLOT_HELD="$SLOT_ID"
+    return 0
+  fi
   local n; n="$(slots_max)"
   case "$n" in ''|*[!0-9]*) n=1 ;; esac
   [ "$n" -lt 1 ] && n=1
@@ -181,7 +201,19 @@ acquire() {
 
   deadline=$(( $(date +%s) + max_wait ))
   while :; do
-    if try_acquire_once "$n"; then
+    local rc=0
+    try_acquire_once "$n" || rc=$?
+    if [ "$rc" -eq 0 ]; then
+      export NF_HEAVY_SLOT_HELD="$SLOT_ID"
+      return 0
+    fi
+    if [ "$rc" -eq 4 ]; then
+      # Le garde ne doit JAMAIS empecher le travail de tourner : un repertoire de
+      # verrous inutilisable est un incident d E/S, et la degradation est de
+      # continuer sans creneau, en le disant.
+      echo "nf-heavy-slot: verrous inutilisables dans $SLOT_DIR, execution sans creneau" >&2
+      SLOT_ID="sans-creneau"
+      SLOT_FD=""
       export NF_HEAVY_SLOT_HELD="$SLOT_ID"
       return 0
     fi
