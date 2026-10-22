@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 709 |
-| Coverage | 47.2 % |
+| Entries with a link | 718 |
+| Coverage | 47.8 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -41,10 +41,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `pq-au-pouvoir-consequences-probables-quebec` | 12 | 13 |
 | `cheque-education-marchandisation-communs-ecole` | 10 | 18 |
 | `angles-morts-liberalisme-colonial-imperialisme` | 10 | 17 |
-| `identite-personnalite-continuite-memoire-thesee-ia` | 10 | 16 |
 | `fin-rente-locative-acces-propriete` | 10 | 15 |
 | `monstres-decheance-nationalite-justice-punitive` | 10 | 15 |
-| `avant-capitalisme-archeologie-du-possible-economie-morale` | 10 | 13 |
 | `distillation-ia-hypocrisie-capitaliste-imperialiste` | 10 | 11 |
 | `syndicalisme-histoire-mythes-strategies-gauche` | 9 | 26 |
 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | 9 | 17 |
@@ -60,5 +58,7 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | 9 | 9 |
 | `violence-feminicides-excision-enfants-hommes-fatalite` | 9 | 9 |
 | `art-transgressif-recuperation-extreme-droite` | 8 | 19 |
+| `identite-personnalite-continuite-memoire-thesee-ia` | 8 | 16 |
 | `mur-mitoyen-solarpunk-partage-collectivisation` | 8 | 10 |
+| `adultisme-enfantisme-oppression-enfants-droits` | 8 | 9 |
 
