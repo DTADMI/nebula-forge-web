@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 683 |
-| Coverage | 45.5 % |
+| Entries with a link | 690 |
+| Coverage | 46.0 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -39,7 +39,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `elections-quebec-2026-climat-premieres-nations` | 12 | 15 |
 | `neoliberalisme-diviser-regner-astuces-systemiques-solutions` | 12 | 14 |
 | `pq-au-pouvoir-consequences-probables-quebec` | 12 | 13 |
-| `ascendance-bookworm-critique-isekai-capitalisme` | 12 | 12 |
 | `bien-banal-bonne-action-contenu-recit-humanite-mauvaise` | 11 | 11 |
 | `cheque-education-marchandisation-communs-ecole` | 10 | 18 |
 | `angles-morts-liberalisme-colonial-imperialisme` | 10 | 17 |
@@ -49,16 +48,17 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `avant-capitalisme-archeologie-du-possible-economie-morale` | 10 | 13 |
 | `colonialisme-peuplement-terres-volees-land-back-decolonisation` | 10 | 11 |
 | `distillation-ia-hypocrisie-capitaliste-imperialiste` | 10 | 11 |
-| `autonomie-alimentaire-souverainete-agriculture` | 10 | 10 |
 | `bataille-non-votants-gauche-campagne-terrain` | 10 | 10 |
 | `mur-mitoyen-solarpunk-partage-collectivisation` | 10 | 10 |
 | `syndicalisme-histoire-mythes-strategies-gauche` | 9 | 26 |
 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | 9 | 17 |
 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | 9 | 15 |
 | `business-bien-etre-developpement-personnel-gourous` | 9 | 13 |
+| `ascendance-bookworm-critique-isekai-capitalisme` | 9 | 12 |
 | `mythe-nature-humaine-egoisme-cooperation-altruisme` | 9 | 12 |
 | `pensee-essentialisante-xenophobie-ia` | 9 | 12 |
 | `entraide-defaillance-systemique-benevoles-etat` | 9 | 10 |
 | `banque-publique-logement-social-financement` | 9 | 9 |
 | `minorite-bruyante-en-ligne-ia` | 9 | 9 |
+| `peage-administratif-services-incontournables-privatises` | 9 | 9 |
 
