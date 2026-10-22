@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 737 |
-| Coverage | 49.1 % |
+| Entries with a link | 744 |
+| Coverage | 49.6 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -26,7 +26,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `pourquoi-voter-contre-ses-interets` | 13 | 32 |
 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | 13 | 19 |
 | `legende-colibri-critique-individualisme-action-collective` | 13 | 17 |
-| `rassembler-eduquer-organiser-echecs-mouvements-gauche` | 13 | 15 |
 | `rent-to-own-location-vente-predation-credit-alternatives` | 13 | 15 |
 | `hygiene-du-savoir-secrets-recherche-democratisation` | 12 | 31 |
 | `black-capitalism-critique-capitalisme-racial-cooperatives` | 12 | 18 |
@@ -61,4 +60,5 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `mur-mitoyen-solarpunk-partage-collectivisation` | 8 | 10 |
 | `adultisme-enfantisme-oppression-enfants-droits` | 8 | 9 |
 | `grand-age-marchandisation-soin-aines-neoliberalisme` | 8 | 9 |
+| `salaire-a-vie-securite-sociale` | 8 | 9 |
 
