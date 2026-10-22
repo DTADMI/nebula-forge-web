@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 718 |
-| Coverage | 47.8 % |
+| Entries with a link | 723 |
+| Coverage | 48.2 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -23,13 +23,11 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | --- | --- | --- |
 | `therapie-injonction-individualisante-neoliberalisme` | 26 | 72 |
 | `medecine-brevets-vivant-colonialisme-imperialisme` | 16 | 47 |
-| `encadrement-loyers-rendement-proprietaire-solutions-monde` | 14 | 14 |
 | `pourquoi-voter-contre-ses-interets` | 13 | 32 |
 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | 13 | 19 |
 | `legende-colibri-critique-individualisme-action-collective` | 13 | 17 |
 | `rassembler-eduquer-organiser-echecs-mouvements-gauche` | 13 | 15 |
 | `rent-to-own-location-vente-predation-credit-alternatives` | 13 | 15 |
-| `salaire-a-la-qualification-friot` | 13 | 15 |
 | `charite-depolitisation-democratie-services-publics` | 13 | 14 |
 | `non-monogamie-ethique-polyamour-anarchie-relationnelle` | 13 | 14 |
 | `hygiene-du-savoir-secrets-recherche-democratisation` | 12 | 31 |
@@ -37,12 +35,14 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `pouvoirs-prives-ville-entreprise-cheque-repas` | 12 | 18 |
 | `simulateur-v4-redistribution-quebec-canada` | 12 | 16 |
 | `elections-quebec-2026-climat-premieres-nations` | 12 | 15 |
+| `encadrement-loyers-rendement-proprietaire-solutions-monde` | 12 | 14 |
 | `neoliberalisme-diviser-regner-astuces-systemiques-solutions` | 12 | 14 |
 | `pq-au-pouvoir-consequences-probables-quebec` | 12 | 13 |
 | `cheque-education-marchandisation-communs-ecole` | 10 | 18 |
 | `angles-morts-liberalisme-colonial-imperialisme` | 10 | 17 |
 | `fin-rente-locative-acces-propriete` | 10 | 15 |
 | `monstres-decheance-nationalite-justice-punitive` | 10 | 15 |
+| `salaire-a-la-qualification-friot` | 10 | 15 |
 | `distillation-ia-hypocrisie-capitaliste-imperialiste` | 10 | 11 |
 | `syndicalisme-histoire-mythes-strategies-gauche` | 9 | 26 |
 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | 9 | 17 |
