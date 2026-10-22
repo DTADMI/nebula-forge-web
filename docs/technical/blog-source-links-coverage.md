@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1501 |
-| Entries with a link | 729 |
-| Coverage | 48.6 % |
+| Entries with a link | 737 |
+| Coverage | 49.1 % |
 | Notes analysed | 158 |
 
 ## Notes with the most unlinked entries
@@ -30,12 +30,11 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `rent-to-own-location-vente-predation-credit-alternatives` | 13 | 15 |
 | `hygiene-du-savoir-secrets-recherche-democratisation` | 12 | 31 |
 | `black-capitalism-critique-capitalisme-racial-cooperatives` | 12 | 18 |
-| `pouvoirs-prives-ville-entreprise-cheque-repas` | 12 | 18 |
 | `simulateur-v4-redistribution-quebec-canada` | 12 | 16 |
 | `elections-quebec-2026-climat-premieres-nations` | 12 | 15 |
 | `encadrement-loyers-rendement-proprietaire-solutions-monde` | 12 | 14 |
-| `neoliberalisme-diviser-regner-astuces-systemiques-solutions` | 12 | 14 |
 | `pq-au-pouvoir-consequences-probables-quebec` | 12 | 13 |
+| `pouvoirs-prives-ville-entreprise-cheque-repas` | 11 | 18 |
 | `cheque-education-marchandisation-communs-ecole` | 10 | 18 |
 | `angles-morts-liberalisme-colonial-imperialisme` | 10 | 17 |
 | `fin-rente-locative-acces-propriete` | 10 | 15 |
@@ -61,4 +60,5 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `identite-personnalite-continuite-memoire-thesee-ia` | 8 | 16 |
 | `mur-mitoyen-solarpunk-partage-collectivisation` | 8 | 10 |
 | `adultisme-enfantisme-oppression-enfants-droits` | 8 | 9 |
+| `grand-age-marchandisation-soin-aines-neoliberalisme` | 8 | 9 |
 
