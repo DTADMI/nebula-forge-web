@@ -1,4 +1,7 @@
 packages:
   - "."
+overrides:
+  # source-map-js <1.2.2 : avis haut (DoS). Meme majeure.
+  source-map-js: '^1.2.2'
 allowBuilds:
   sharp: true
