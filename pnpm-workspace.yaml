@@ -1,6 +1,7 @@
 packages:
   - "."
 overrides:
+  vite: '^8.3.3'
   next: '^16.4.1'
   # source-map-js <1.2.2 : avis haut (DoS). Meme majeure.
   source-map-js: '^1.2.2'
