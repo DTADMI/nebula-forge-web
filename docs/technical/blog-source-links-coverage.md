@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1524 |
-| Entries with a link | 782 |
-| Coverage | 51.3 % |
+| Entries with a link | 790 |
+| Coverage | 51.8 % |
 | Notes analysed | 160 |
 
 ## Notes with the most unlinked entries
@@ -22,7 +22,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Note | Unlinked | Total |
 | --- | --- | --- |
 | `therapie-injonction-individualisante-neoliberalisme` | 16 | 72 |
-| `medecine-brevets-vivant-colonialisme-imperialisme` | 13 | 47 |
 | `pourquoi-voter-contre-ses-interets` | 13 | 32 |
 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | 13 | 19 |
 | `legende-colibri-critique-individualisme-action-collective` | 13 | 17 |
@@ -33,7 +32,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `encadrement-loyers-rendement-proprietaire-solutions-monde` | 12 | 14 |
 | `pq-au-pouvoir-consequences-probables-quebec` | 12 | 13 |
 | `pouvoirs-prives-ville-entreprise-cheque-repas` | 11 | 18 |
-| `black-capitalism-critique-capitalisme-racial-cooperatives` | 10 | 18 |
 | `cheque-education-marchandisation-communs-ecole` | 10 | 18 |
 | `angles-morts-liberalisme-colonial-imperialisme` | 10 | 17 |
 | `fin-rente-locative-acces-propriete` | 10 | 15 |
@@ -56,9 +54,11 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | 9 | 9 |
 | `violence-feminicides-excision-enfants-hommes-fatalite` | 9 | 9 |
 | `art-transgressif-recuperation-extreme-droite` | 8 | 19 |
+| `black-capitalism-critique-capitalisme-racial-cooperatives` | 8 | 18 |
 | `identite-personnalite-continuite-memoire-thesee-ia` | 8 | 16 |
 | `mur-mitoyen-solarpunk-partage-collectivisation` | 8 | 10 |
 | `adultisme-enfantisme-oppression-enfants-droits` | 8 | 9 |
 | `grand-age-marchandisation-soin-aines-neoliberalisme` | 8 | 9 |
 | `salaire-a-vie-securite-sociale` | 8 | 9 |
+| `trickle-down-ruissellement-echec` | 8 | 9 |
 
