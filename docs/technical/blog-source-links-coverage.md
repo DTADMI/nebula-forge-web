@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1524 |
-| Entries with a link | 868 |
-| Coverage | 57.0 % |
+| Entries with a link | 872 |
+| Coverage | 57.2 % |
 | Notes analysed | 160 |
 
 ## Notes with the most unlinked entries
@@ -29,8 +29,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `rent-to-own-location-vente-predation-credit-alternatives` | 12 | 15 |
 | `encadrement-loyers-rendement-proprietaire-solutions-monde` | 12 | 14 |
 | `pq-au-pouvoir-consequences-probables-quebec` | 12 | 13 |
-| `therapie-injonction-individualisante-neoliberalisme` | 11 | 72 |
 | `pouvoirs-prives-ville-entreprise-cheque-repas` | 11 | 18 |
+| `therapie-injonction-individualisante-neoliberalisme` | 10 | 72 |
 | `cheque-education-marchandisation-communs-ecole` | 10 | 18 |
 | `angles-morts-liberalisme-colonial-imperialisme` | 10 | 17 |
 | `fin-rente-locative-acces-propriete` | 10 | 15 |
