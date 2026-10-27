@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1524 |
-| Entries with a link | 836 |
-| Coverage | 54.9 % |
+| Entries with a link | 838 |
+| Coverage | 55.0 % |
 | Notes analysed | 160 |
 
 ## Notes with the most unlinked entries
@@ -52,7 +52,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `identite-personnalite-continuite-memoire-thesee-ia` | 8 | 16 |
 | `ascendance-bookworm-critique-isekai-capitalisme` | 8 | 12 |
 | `mur-mitoyen-solarpunk-partage-collectivisation` | 8 | 10 |
-| `adultisme-enfantisme-oppression-enfants-droits` | 8 | 9 |
 | `grand-age-marchandisation-soin-aines-neoliberalisme` | 8 | 9 |
 | `minorite-bruyante-en-ligne-ia` | 8 | 9 |
 | `salaire-a-vie-securite-sociale` | 8 | 9 |
@@ -61,4 +60,5 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `imperialisme-guerre-pillage-domination` | 8 | 8 |
 | `logement-insalubre-passoires-thermiques-precarite` | 8 | 8 |
 | `nationalisation-sol-terre-publique` | 8 | 8 |
+| `simulateur-redistribution-quebec-canada-2026` | 8 | 8 |
 

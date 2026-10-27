@@ -160,4 +160,4 @@ Le design pro-social n'est pas un nice-to-have éthique. C'est la seule réponse
 6. Deci & Ryan (2000). Self-Determination Theory. American Psychologist.
 7. Dunbar, R. (1992). Neocortex Size and Group Size. J. Human Evolution.
 8. QuestHunt Pro-Social Design Strategy + Final Report (2026).
-9. Platform Cooperativism Consortium · Qanats d'Iran (UNESCO, *The Persian Qanat*, patrimoine mondial) : tunnels souterrains par gravité, gestion communautaire, réduction de l'évaporation. platform.coop
+9. Platform Cooperativism Consortium · Qanats d'Iran (UNESCO, *The Persian Qanat*, patrimoine mondial, [Wikipédia](https://fr.wikipedia.org/wiki/Qanat)) : tunnels souterrains par gravité, gestion communautaire, réduction de l'évaporation. platform.coop
