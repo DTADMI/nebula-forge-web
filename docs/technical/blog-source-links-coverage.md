@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1524 |
-| Entries with a link | 838 |
-| Coverage | 55.0 % |
+| Entries with a link | 847 |
+| Coverage | 55.6 % |
 | Notes analysed | 160 |
 
 ## Notes with the most unlinked entries
@@ -47,7 +47,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `banque-publique-logement-social-financement` | 9 | 9 |
 | `peage-administratif-services-incontournables-privatises` | 9 | 9 |
 | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | 9 | 9 |
-| `violence-feminicides-excision-enfants-hommes-fatalite` | 9 | 9 |
 | `art-transgressif-recuperation-extreme-droite` | 8 | 19 |
 | `identite-personnalite-continuite-memoire-thesee-ia` | 8 | 16 |
 | `ascendance-bookworm-critique-isekai-capitalisme` | 8 | 12 |
@@ -55,10 +54,11 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `grand-age-marchandisation-soin-aines-neoliberalisme` | 8 | 9 |
 | `minorite-bruyante-en-ligne-ia` | 8 | 9 |
 | `salaire-a-vie-securite-sociale` | 8 | 9 |
-| `trickle-down-ruissellement-echec` | 8 | 9 |
 | `elections-municipales-montreal-2025-programmes` | 8 | 8 |
 | `imperialisme-guerre-pillage-domination` | 8 | 8 |
 | `logement-insalubre-passoires-thermiques-precarite` | 8 | 8 |
 | `nationalisation-sol-terre-publique` | 8 | 8 |
 | `simulateur-redistribution-quebec-canada-2026` | 8 | 8 |
+| `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | 7 | 17 |
+| `ecole-machine-neoliberalisme-formatage-enfance` | 7 | 14 |
 
