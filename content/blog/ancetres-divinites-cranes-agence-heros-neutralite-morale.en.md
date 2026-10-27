@@ -114,7 +114,7 @@ And this operation can be stated in materialist terms, without losing anything o
 
 **Sources**:
 - Plastered skulls of the Levant (Jericho, 8000-6000 BCE, Pre-Pottery Neolithic B); Kathleen Kenyon's 1953 discovery: Ashmolean Museum, Smarthistory, The Archaeologist.
-- Alfred Gell, *Art and Agency: An Anthropological Theory*, Clarendon Press, 1998 (distribution of agency, the object as mediator of action).
+- Alfred Gell, *Art and Agency: An Anthropological Theory*, Clarendon Press, 1998 (distribution of agency, the object as mediator of action). ([Archive.org](https://archive.org/details/alfred-gell-art-and-agency-an-anthropological-theory))
 - Euhemerus of Messene (around 300 BCE), *Sacred History*: euhemerism; Britannica.
 - Apotheosis in the Greco-Roman world (Hercules, imperial apotheosis, legitimisation of the successor): encyclopedic and historical references.
 - Comparative ancestor veneration (sub-Saharan Africa, China, Shinto, Korea, Vietnam, Mesoamerica, Greece and Rome): comparative overviews.

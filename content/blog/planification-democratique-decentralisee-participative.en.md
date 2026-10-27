@@ -84,7 +84,7 @@ Our [federal simulator](/simulateur-federal) models ecological planning, nationa
 
 - Pat Devine, *Democracy and Economic Planning*, Polity Press, 1988 (negotiated coordination). ([Open Library](https://openlibrary.org/works/OL4632525W))
 - Michael Albert & Robin Hahnel, *The Political Economy of Participatory Economics*, Princeton University Press, 1991 (parecon).
-- Eden Medina, *Cybernetic Revolutionaries: Technology and Politics in Allende's Chile*, MIT Press, 2011.
+- Eden Medina, *Cybernetic Revolutionaries: Technology and Politics in Allende's Chile*, MIT Press, 2011. ([Archive.org](https://archive.org/details/cybernetic-revolutionaries))
 - *Building Local Democracy: Evaluating the Impact of Decentralization in Kerala*, World Development, 2007; Government of India, *Decentralized Planning Experience in Kerala*.
 - *Participatory Economic Democracy in Action: Participatory Budgeting in Porto Alegre, 1989-2004*.
 - F. A. Hayek, *The Use of Knowledge in Society*, American Economic Review, 1945.

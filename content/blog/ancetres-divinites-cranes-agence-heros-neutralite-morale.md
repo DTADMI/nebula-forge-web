@@ -113,7 +113,7 @@ Et cette opération peut se dire en termes matérialistes, sans rien perdre du s
 
 **Sources** :
 - Crânes plâtrés du Levant (Jéricho, 8000-6000 avant notre ère, Néolithique pré-céramique B) ; découverte de Kathleen Kenyon en 1953 : Ashmolean Museum, Smarthistory, The Archaeologist.
-- Alfred Gell, *Art and Agency: An Anthropological Theory*, Clarendon Press, 1998 (répartition de l'agence, l'objet comme médiateur d'action).
+- Alfred Gell, *Art and Agency: An Anthropological Theory*, Clarendon Press, 1998 (répartition de l'agence, l'objet comme médiateur d'action). ([Archive.org](https://archive.org/details/alfred-gell-art-and-agency-an-anthropological-theory))
 - Évhémère de Messène (vers 300 avant notre ère), *Histoire sacrée* : euhémérisme ; Britannica.
 - Apothéose dans le monde gréco-romain (Hercule, apothéose impériale, légitimation du successeur) : références encyclopédiques et historiques.
 - Culte des ancêtres comparé (Afrique subsaharienne, Chine, shintoïsme, Corée, Vietnam, Mésoamérique, Grèce et Rome) : aperçus comparatifs.

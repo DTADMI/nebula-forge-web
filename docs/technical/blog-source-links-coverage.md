@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1524 |
-| Entries with a link | 802 |
-| Coverage | 52.6 % |
+| Entries with a link | 827 |
+| Coverage | 54.3 % |
 | Notes analysed | 160 |
 
 ## Notes with the most unlinked entries
@@ -22,10 +22,10 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Note | Unlinked | Total |
 | --- | --- | --- |
 | `therapie-injonction-individualisante-neoliberalisme` | 15 | 72 |
-| `pourquoi-voter-contre-ses-interets` | 13 | 32 |
 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | 13 | 19 |
 | `legende-colibri-critique-individualisme-action-collective` | 13 | 17 |
 | `rent-to-own-location-vente-predation-credit-alternatives` | 13 | 15 |
+| `pourquoi-voter-contre-ses-interets` | 12 | 32 |
 | `hygiene-du-savoir-secrets-recherche-democratisation` | 12 | 31 |
 | `simulateur-v4-redistribution-quebec-canada` | 12 | 16 |
 | `elections-quebec-2026-climat-premieres-nations` | 12 | 15 |
@@ -38,27 +38,27 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `monstres-decheance-nationalite-justice-punitive` | 10 | 15 |
 | `salaire-a-la-qualification-friot` | 10 | 15 |
 | `charite-depolitisation-democratie-services-publics` | 10 | 14 |
-| `non-monogamie-ethique-polyamour-anarchie-relationnelle` | 10 | 14 |
 | `distillation-ia-hypocrisie-capitaliste-imperialiste` | 10 | 11 |
-| `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | 9 | 17 |
 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | 9 | 15 |
+| `non-monogamie-ethique-polyamour-anarchie-relationnelle` | 9 | 14 |
 | `business-bien-etre-developpement-personnel-gourous` | 9 | 13 |
-| `ascendance-bookworm-critique-isekai-capitalisme` | 9 | 12 |
-| `mythe-nature-humaine-egoisme-cooperation-altruisme` | 9 | 12 |
 | `pensee-essentialisante-xenophobie-ia` | 9 | 12 |
 | `entraide-defaillance-systemique-benevoles-etat` | 9 | 10 |
 | `banque-publique-logement-social-financement` | 9 | 9 |
-| `minorite-bruyante-en-ligne-ia` | 9 | 9 |
 | `peage-administratif-services-incontournables-privatises` | 9 | 9 |
 | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | 9 | 9 |
 | `violence-feminicides-excision-enfants-hommes-fatalite` | 9 | 9 |
 | `art-transgressif-recuperation-extreme-droite` | 8 | 19 |
+| `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | 8 | 17 |
 | `identite-personnalite-continuite-memoire-thesee-ia` | 8 | 16 |
+| `ascendance-bookworm-critique-isekai-capitalisme` | 8 | 12 |
 | `mur-mitoyen-solarpunk-partage-collectivisation` | 8 | 10 |
 | `adultisme-enfantisme-oppression-enfants-droits` | 8 | 9 |
 | `grand-age-marchandisation-soin-aines-neoliberalisme` | 8 | 9 |
+| `minorite-bruyante-en-ligne-ia` | 8 | 9 |
 | `salaire-a-vie-securite-sociale` | 8 | 9 |
 | `trickle-down-ruissellement-echec` | 8 | 9 |
 | `elections-municipales-montreal-2025-programmes` | 8 | 8 |
 | `imperialisme-guerre-pillage-domination` | 8 | 8 |
+| `logement-insalubre-passoires-thermiques-precarite` | 8 | 8 |
 

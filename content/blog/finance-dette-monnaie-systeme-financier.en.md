@@ -97,7 +97,7 @@ Our [federal simulator](/simulateur-federal) models the wealth tax, the transact
 - Dallas Federal Reserve, *Bottom-line cost of the 2007-09 financial crisis estimated at $6 trillion to $14 trillion*, 2013.
 - Congressional Research Service, *Costs of Government Interventions in Response to the 2008 Financial Crisis*.
 - *Financial crisis, austerity, and health in Europe*, The Lancet, 2013; *The attack on universal health coverage in Europe*; *Medium-term impact of the economic crisis, Greece*, Scientific Reports. ([DOI 10.1016/s0140-6736(13)61662-1](https://doi.org/10.1016/s0140-6736(13)61662-1))
-- Michael Hudson, *... and forgive them their debts*, 2018; David Graeber, *Debt: The First 5,000 Years*, 2011.
+- Michael Hudson, *... and forgive them their debts*, 2018; David Graeber, *Debt: The First 5,000 Years*, 2011. ([Archive.org](https://archive.org/details/volume-1-of-tyranny-of-debt-hudson-michael-.and-forgive-them-their-debts-lending))
 - NBER, *Buybacks, Dividends, and Internal Corporate Investment*; Williams & Kliman, LSE.
-- Thomas Piketty, *Capital in the Twenty-First Century*, 2013; Hyman Minsky, *Stabilizing an Unstable Economy*, 1986; Costas Lapavitsas, *Profiting Without Producing*, 2013; James Tobin, transaction tax, 1972.
+- Thomas Piketty, *Capital in the Twenty-First Century*, 2013; Hyman Minsky, *Stabilizing an Unstable Economy*, 1986; Costas Lapavitsas, *Profiting Without Producing*, 2013; James Tobin, transaction tax, 1972. ([Archive.org](https://archive.org/details/isbn_9780674430006))
 - CFA franc (created on 26 December 1945 for the French colonies of Africa; fourteen states, parity and reserves tied to the French Treasury then the euro): Fanny Pigeaud and Ndongo Samba Sylla, *L'arme invisible de la Françafrique*, La Découverte, 2018.

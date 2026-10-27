@@ -164,8 +164,8 @@ Ce rapport de force se mesure : impôts, services publics, logement, droit du tr
 **Sources** :
 - Erving Goffman, « On Cooling the Mark Out: Some Aspects of Adaptation to Failure », *Psychiatry*, vol. 15, n° 4, 1952, p. 451-463. ([DOI 10.1080/00332747.1952.11022896](https://doi.org/10.1080/00332747.1952.11022896))
 - Burton R. Clark, « The Cooling-Out Function in Higher Education », *American Journal of Sociology*, 1960. ([DOI 10.1086/222787](https://doi.org/10.1086/222787))
-- Arlie Russell Hochschild, *The Managed Heart: Commercialization of Human Feeling*, University of California Press, 1983 (travail émotionnel, jeu de surface et jeu en profondeur).
-- Alfred D. Chandler Jr., *The Visible Hand: The Managerial Revolution in American Business*, Harvard University Press, 1977 (main visible du management, capitalisme managérial).
+- Arlie Russell Hochschild, *The Managed Heart: Commercialization of Human Feeling*, University of California Press, 1983 (travail émotionnel, jeu de surface et jeu en profondeur). ([Archive.org](https://archive.org/details/managedheart00arli))
+- Alfred D. Chandler Jr., *The Visible Hand: The Managerial Revolution in American Business*, Harvard University Press, 1977 (main visible du management, capitalisme managérial). ([Archive.org](https://archive.org/details/visiblehandmanag0000chan))
 - Enquête transnationale sur les conseils d'entreprise et les comités mixtes consultatifs (association positive avec la présence syndicale, pas de substitution observée) : *Economic and Industrial Democracy*, 2007.
 - Analyse de l'incidence et des résultats des grèves (densité syndicale et conseils d'entreprise associés aux victoires ouvrières) : étude sur les données de l'enquête européenne sur les conditions de travail de 2019, *Economic and Industrial Democracy*.
 - Travaux critiques sur les études de Hawthorne et la participation (critiques méthodologiques ; prudence sur l'« effet Hawthorne ») · Rituels d'apaisement dans les plantations et mines coloniales (loi du « maître et serviteur », officiers de bien-être, rations et fêtes) : histoire du travail colonial en Inde et en Afrique du Sud.

@@ -94,7 +94,7 @@ Our [federal simulator](/simulateur-federal) is, in itself, an answer to cynicis
 **Sources**:
 
 - Antonio Gramsci, *Prison Notebooks* ("pessimism of the intellect, optimism of the will"). ([Open Library](https://openlibrary.org/works/OL16996889W))
-- Peter Sloterdijk, *Critique of Cynical Reason*, 1983.
+- Peter Sloterdijk, *Critique of Cynical Reason*, 1983. ([Archive.org](https://archive.org/details/critiqueofcynica00slot))
 - Mark Fisher, *Capitalist Realism*, Zero Books, 2009. ([Open Library](https://openlibrary.org/works/OL15683250W))
 - Saint-Domingue revolution (1791-1804) and Haitian independence: C. L. R. James, *The Black Jacobins*, 1938.
 - Joseph N. Cappella & Kathleen Hall Jamieson, *Spiral of Cynicism: The Press and the Public Good*, Oxford University Press, 1997.

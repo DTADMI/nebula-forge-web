@@ -198,4 +198,4 @@ Le point de vue des vaincus n'efface pas les faits. Il les complète. Et une his
 - Tradition orale : *griots* / *jeliw* comme mémoire institutionnelle (Britannica, travaux sur la tradition orale comme source historique).
 - Partage de Berlin : acte final, 15 novembre 1884 - 26 février 1885 (Britannica, World History Encyclopedia).
 - Traite et déportation ; pillage des bronzes du Bénin (1897) ; mission civilisatrice et écoles missionnaires (*Missions, Education and Conversion in Colonial Africa*).
-- Walter Rodney, *How Europe Underdeveloped Africa* (1972) ; Valentin Mudimbe, *The Invention of Africa* (1988).
+- Walter Rodney, *How Europe Underdeveloped Africa* (1972) ; Valentin Mudimbe, *The Invention of Africa* (1988). ([Archive.org](https://archive.org/details/BooksBagHowEuropeUnderdevelopedAfricaByWalterRodney))

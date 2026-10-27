@@ -198,4 +198,4 @@ The point of view of the defeated does not erase the facts. It completes them. A
 - Oral tradition: griots / *jeliw* as institutional memory (Britannica, work on oral tradition as a historical source).
 - Berlin Conference: final act, 15 November 1884 - 26 February 1885 (Britannica, World History Encyclopedia).
 - Slave trade and deportation; plunder of the Benin bronzes (1897); civilising mission and missionary schools (*Missions, Education and Conversion in Colonial Africa*).
-- Walter Rodney, *How Europe Underdeveloped Africa* (1972); Valentin Mudimbe, *The Invention of Africa* (1988).
+- Walter Rodney, *How Europe Underdeveloped Africa* (1972); Valentin Mudimbe, *The Invention of Africa* (1988). ([Archive.org](https://archive.org/details/BooksBagHowEuropeUnderdevelopedAfricaByWalterRodney))

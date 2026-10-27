@@ -118,7 +118,7 @@ Next time, I'll contest. And I hope you will too.
 - Peter Norton, *Fighting Traffic: The Dawn of the Motor Age in the American City*, MIT Press, 2008.
 - *United States v. National City Lines*, 1949 (conviction for conspiracy by car lobbies).
 - Alex Vitale, *The End of Policing*, Verso, 2017. ([Open Library](https://openlibrary.org/works/OL19735566W))
-- Kristian Williams, *Our Enemies in Blue: Police and Power in America*, 2004.
+- Kristian Williams, *Our Enemies in Blue: Police and Power in America*, 2004. ([Archive.org](https://archive.org/details/ppowerinamerica))
 - Sidney Harring, *Policing a Class Society: The Experience of American Cities, 1865-1915*, 1983.
 - Michel Foucault, *Discipline and Punish*, 1975. ([Open Library](https://openlibrary.org/works/OL26841W))
 - *Highway Safety Code*, Quebec, CQLR c C-24.2.

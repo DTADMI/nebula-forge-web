@@ -89,6 +89,6 @@ Our [federal simulator](/simulateur-federal) models precisely these levers: weal
 - Canada Revenue Agency, *Federal Tax Gap Report*, tax years 2014-2022 (gross gap $59.5bn, net $34.7bn).
 - PBO, *Preliminary Findings on International Taxation* (corporations: $25bn or more in 2018).
 - PBO, *Financial Transaction Tax - Cost Estimate*; James Tobin, transaction tax (1972).
-- Thomas Piketty, *Capital in the Twenty-First Century*, 2013; Saez & Zucman, *The Triumph of Injustice*, 2019.
+- Thomas Piketty, *Capital in the Twenty-First Century*, 2013; Saez & Zucman, *The Triumph of Injustice*, 2019. ([Archive.org](https://archive.org/details/isbn_9780674430006))
 - Elizabeth Magie, *The Landlord's Game*, 1903 (ancestor of Monopoly, designed to denounce land monopolies).
 - Imperial public granaries in China (1650-1850): Pierre-Étienne Will and R. Bin Wong, *Nourish the People: The State Civilian Granary System in China, 1650-1850*, University of Michigan, 1991.

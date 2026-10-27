@@ -121,7 +121,7 @@ The leader myth will not fall on its own. It is too useful to those who want to 
 
 **Sources**:
 - Thomas Carlyle, *On Heroes, Hero-Worship, and the Heroic in History*, 1840. ([Open Library](https://openlibrary.org/works/OL1064770W))
-- Leo Tolstoy, *War and Peace*, 1869 (notably the chapter on the Battle of Borodino).
+- Leo Tolstoy, *War and Peace*, 1869 (notably the chapter on the Battle of Borodino). ([Archive.org](https://archive.org/details/warpeacenovel0000coun))
 - E.P. Thompson, *The Making of the English Working Class*, 1963. ([Open Library](https://openlibrary.org/works/OL2761522W))
 - Howard Zinn, *A People's History of the United States*, 1980. ([Open Library](https://openlibrary.org/works/OL50283W))
 - Fernand Braudel, *The Mediterranean and the Mediterranean World in the Age of Philip II*, 1949. ([Open Library](https://openlibrary.org/works/OL771558W))

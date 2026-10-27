@@ -32,6 +32,7 @@ const CONTENT_DIR = path.resolve("content/blog");
 const SEPARATOR = "\u00b7";
 const ENTRY_SPLIT = /\u00b7|\n(?=\s*(?:[-*]|\d+\.)\s)/u;
 const API = "https://openlibrary.org/search.json";
+const ARCHIVE = "https://archive.org/advancedsearch.php";
 
 const args = process.argv.slice(2);
 const WRITE = args.includes("--write");
@@ -46,7 +47,7 @@ const HAS_LINK = /(\]\(\s*https?:\/\/|https?:\/\/|\bdoi\b\s*:?\s*10\.\d{4,9}\/)/
 const JOURNALISH = /\b(Journal|Review|Bulletin|Quarterly|Studies in|Letters|Lancet|PNAS|Annals)\b|\(?\bvol\.|\bn°|\bno\.\s*\d|\bp\.\s*\d/iu;
 
 function normalize(value) {
-  return value
+  return String(value ?? "")
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/gu, "")
     .toLowerCase()
@@ -102,7 +103,13 @@ async function lookup(title, author) {
         headers: { "User-Agent": "nebula-forge-web source-linker (mailto:web@nebulaforge.dev)" },
       });
       if (response.ok) {
-        docs = (await response.json()).docs ?? [];
+        docs = ((await response.json()).docs ?? []).map((doc) => ({
+          title: doc.title ?? "",
+          author_name: doc.author_name ?? [],
+          first_publish_year: doc.first_publish_year ?? null,
+          link: `https://openlibrary.org${doc.key}`,
+          label: "Open Library",
+        }));
         break;
       }
     } catch {
@@ -112,6 +119,67 @@ async function lookup(title, author) {
   }
   cache.set(key, docs);
   return docs;
+}
+
+/**
+ * Second catalogue de livres : Archive.org. Open Library n'a ni Black Marxism, ni
+ * Together, ni Empire of Normality, ni How Europe Underdeveloped Africa ;
+ * l'API de recherche d'Archive.org les fournit par titre, avec l'identifiant
+ * d'exemplaire. Memes gardes que pour Open Library (titre, auteur, annee) :
+ * c'est le garde qui juge, pas la source.
+ */
+async function lookupArchive(title, author) {
+  const key = `ia|${title}|${author ?? ""}`;
+  if (cache.has(key)) return cache.get(key);
+  const query = `title:(${title.replace(/["()]/gu, " ")})`;
+  const url = `${ARCHIVE}?q=${encodeURIComponent(query)}&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=year&rows=24&page=1&output=json`;
+  let docs = [];
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    try {
+      const response = await fetch(url, {
+        headers: { "User-Agent": "nebula-forge-web source-linker (mailto:web@nebulaforge.dev)" },
+      });
+      if (response.ok) {
+        const rows = (await response.json()).response?.docs ?? [];
+        docs = rows.map((row) => ({
+          title: row.title ?? "",
+          author_name: (Array.isArray(row.creator) ? row.creator : row.creator ? [row.creator] : []).filter(
+            (name) => typeof name === "string",
+          ),
+          first_publish_year: row.year ? Number(row.year) : null,
+          link: `https://archive.org/details/${row.identifier}`,
+          label: "Archive.org",
+        }));
+        break;
+      }
+    } catch {
+      // retry
+    }
+    await new Promise((resolve) => setTimeout(resolve, 1500));
+  }
+  cache.set(key, docs);
+  return docs;
+}
+
+/** Applique les gardes (titre, auteur, annee) a une liste de candidats. */
+function pick(docs, title, author, year, signed) {
+  for (const doc of docs) {
+    const hitTitle = doc.title ?? "";
+    if (overlap(title, hitTitle) < 0.85) continue;
+    if (containment(title, hitTitle) < 0.6) continue;
+    const authors = (doc.author_name ?? []).filter((name) => typeof name === "string");
+    if (signed) {
+      const surname = normalize(author);
+      if (!authors.some((name) => normalize(name).includes(surname))) continue;
+    } else if (normalize(hitTitle) !== normalize(title)) {
+      continue;
+    }
+    const hitYear = doc.first_publish_year ?? null;
+    if (year && hitYear && Math.abs(year - Number(hitYear)) > (signed ? 5 : 2)) continue;
+    if (!signed && !hitYear) continue;
+    return { link: doc.link, label: doc.label, hitTitle, hitYear };
+  }
+  return null;
 }
 
 const files = fs
@@ -150,36 +218,20 @@ for (const file of files) {
     // title and a year within two years, which is how "Bethlem Royal Hospital"
     // (founded 1247) and "Government of India Act 1935" stay out.
     if (!signed && !year) continue;
-    const docs = await lookup(title, author);
-    let chosen = null;
-    for (const doc of docs) {
-      const hitTitle = doc.title ?? "";
-      if (overlap(title, hitTitle) < 0.85) continue;
-      if (containment(title, hitTitle) < 0.6) continue;
-      const authors = doc.author_name ?? [];
-      if (signed) {
-        const surname = normalize(author);
-        if (!authors.some((name) => normalize(name).includes(surname))) continue;
-      } else {
-        if (normalize(hitTitle) !== normalize(title)) continue;
-      }
-      const hitYear = doc.first_publish_year ?? null;
-      if (year && hitYear && Math.abs(year - Number(hitYear)) > (signed ? 5 : 2)) continue;
-      if (!signed && !hitYear) continue;
-      chosen = { key: doc.key, hitTitle, hitYear };
-      break;
-    }
-    if (!chosen) {
+    const selected =
+      pick(await lookup(title, author), title, author, year, signed) ??
+      pick(await lookupArchive(title, author), title, author, year, signed);
+    if (!selected) {
       refused += 1;
       continue;
     }
-    const link = `([Open Library](https://openlibrary.org${chosen.key}))`;
+    const link = `([${selected.label}](${selected.link}))`;
     const anchor = entry.replace(/\s+$/u, "");
     if (!body.includes(anchor)) continue;
     body = body.replace(anchor, `${anchor} ${link}`);
     touched = true;
     added += 1;
-    report.push(`${file} | ${chosen.key} | ${title.slice(0, 55)} -> ${chosen.hitTitle.slice(0, 55)} (${chosen.hitYear ?? "?"})`);
+    report.push(`${file} | ${selected.label} | ${title.slice(0, 55)} -> ${selected.hitTitle.slice(0, 55)} (${selected.hitYear ?? "?"})`);
     await new Promise((resolve) => setTimeout(resolve, 200));
   }
 

@@ -100,4 +100,4 @@ I believe the answer lies in what the allegory doesn't show: the moment the queu
 
 ---
 
-**Sources**: Karl Marx, *Critique of the Gotha Programme* (1875) · Rosa Luxemburg, *Reform or Revolution?* (1899) · Thomas Piketty, *Capital in the Twenty-First Century* (Harvard, 2014) · Congo Free State (1885-1908): the red rubber system, forced labour, mutilations and population collapse (Wikipedia).
+**Sources**: Karl Marx, *Critique of the Gotha Programme* (1875) ([Archive.org](https://archive.org/details/karl-marx-critique-of-the-gotha-programme)) · Rosa Luxemburg, *Reform or Revolution?* (1899) · Thomas Piketty, *Capital in the Twenty-First Century* (Harvard, 2014) ([Archive.org](https://archive.org/details/isbn_9780674430006)) · Congo Free State (1885-1908): the red rubber system, forced labour, mutilations and population collapse (Wikipedia).

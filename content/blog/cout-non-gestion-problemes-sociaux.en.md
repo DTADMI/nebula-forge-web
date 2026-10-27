@@ -128,4 +128,4 @@ These trade-offs are decided at budget time, therefore in politics. What each pa
 - Canada Without Poverty, "The Cost of Poverty" (British Columbia: $3-4 billion to act, $8.1-9.2 billion to do nothing): cwp-csp.ca.
 - Statistics Canada, official poverty rate of 9.9% in 2022 (about 3.8 million people): statcan.gc.ca.
 - Campaign 2000, 2025 report card on child and family poverty: campaign2000.ca.
-- Amartya Sen, *Poverty and Famines: An Essay on Entitlement and Deprivation*, 1981; the Bengal famines of 1769-1770 (East India Company, about 10 million dead) and 1943 (about 3 million, a collapse of entitlements).
+- Amartya Sen, *Poverty and Famines: An Essay on Entitlement and Deprivation*, 1981; the Bengal famines of 1769-1770 (East India Company, about 10 million dead) and 1943 (about 3 million, a collapse of entitlements). ([Archive.org](https://archive.org/details/povertyfamineses0000sena))

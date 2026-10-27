@@ -155,5 +155,5 @@ Et si elle n'a pas de réponse du tout, c'est qu'elle n'a jamais regardé sous l
 - Peter Gay, *The Enlightenment: An Interpretation*, 1966-1969. ([Open Library](https://openlibrary.org/works/OL924644W))
 - Immanuel Kant, *Le Conflit des facultés* (section sur le progrès), 1798.
 - E.P. Thompson, *The Making of the English Working Class*, 1963. ([Open Library](https://openlibrary.org/works/OL2761522W))
-- Jason Hickel, *The Divide: A Brief Guide to Global Inequality and its Solutions*, 2017.
-- Silvia Federici, *Caliban and the Witch: Women, the Body and Primitive Accumulation*, 2004.
+- Jason Hickel, *The Divide: A Brief Guide to Global Inequality and its Solutions*, 2017. ([Archive.org](https://archive.org/details/dividebriefguide0000hick))
+- Silvia Federici, *Caliban and the Witch: Women, the Body and Primitive Accumulation*, 2004. ([Archive.org](https://archive.org/details/silvia-federici-caliban-and-the-witch))

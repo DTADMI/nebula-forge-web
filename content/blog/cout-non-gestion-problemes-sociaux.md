@@ -129,4 +129,4 @@ Ces arbitrages se décident au budget, donc en politique. Ce que chaque parti pr
 - Canada Without Poverty, « The Cost of Poverty » (Colombie-Britannique : 3 à 4 milliards pour agir, 8,1 à 9,2 milliards pour ne rien faire) : cwp-csp.ca.
 - Statistique Canada, taux de pauvreté officiel de 9,9 % en 2022 (environ 3,8 millions de personnes) : statcan.gc.ca.
 - Campagne 2000, rapport 2025 sur la pauvreté des enfants et des familles : campaign2000.ca.
-- Amartya Sen, *Poverty and Famines: An Essay on Entitlement and Deprivation*, 1981 ; famines du Bengale de 1769-1770 (compagnie des Indes orientales, environ 10 millions de morts) et de 1943 (environ 3 millions, faillite des droits d'accès).
+- Amartya Sen, *Poverty and Famines: An Essay on Entitlement and Deprivation*, 1981 ; famines du Bengale de 1769-1770 (compagnie des Indes orientales, environ 10 millions de morts) et de 1943 (environ 3 millions, faillite des droits d'accès). ([Archive.org](https://archive.org/details/povertyfamineses0000sena))
