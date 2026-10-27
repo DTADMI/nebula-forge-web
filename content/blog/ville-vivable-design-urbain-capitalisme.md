@@ -108,4 +108,4 @@ Les meilleures villes ne sont pas celles aux plus hauts gratte-ciel. Ce sont cel
 
 ---
 
-**Sources** : Appleyard & Lintell 1972; Hillman PSI; Moreno 2016; McGill 2024; The Walrus 2024; Barcelona Public Health 2021-2025; Nature Comms 2024; Nature Climate Change 2026; Oldenburg 1989; UCL 2021; UITP 2026; J. Transport Geography 2024; Nature 2024; Sustainability 2024 · Place Naqsh-e Jahan d'Ispahan (Iran, construite à partir de 1598, près de 89 600 m²) : espace public, bazar, mosquées et palais à l'échelle piétonne (UNESCO ; Wikipédia).
+**Sources** : Appleyard & Lintell 1972; Hillman PSI; Moreno 2016; McGill 2024; The Walrus 2024; Barcelona Public Health 2021-2025; Nature Comms 2024; Nature Climate Change 2026; Oldenburg 1989; UCL 2021; UITP 2026; J. Transport Geography 2024; Nature 2024; Sustainability 2024 · Place Naqsh-e Jahan d'Ispahan (Iran, construite à partir de 1598, près de 89 600 m²) : espace public, bazar, mosquées et palais à l'échelle piétonne (UNESCO ; [Wikipédia](https://fr.wikipedia.org/wiki/Place_Naghch-e_Djahan)).

@@ -93,4 +93,4 @@ The best cities are not the ones with the tallest skyscrapers. They are the ones
 
 ---
 
-**Sources**: Appleyard & Lintell 1972; Hillman PSI; Moreno 2016; McGill 2024; The Walrus 2024; Barcelona Public Health 2021-2025; Nature Comms 2024; Nature Climate Change 2026; Oldenburg 1989; UCL 2021; UITP 2026; J. Transport Geography 2024; Nature 2024; Sustainability 2024 · Naqsh-e Jahan Square in Isfahan (Iran, built from 1598, nearly 89,600 m²): public space, bazaar, mosques and palace at pedestrian scale (UNESCO; Wikipedia).
+**Sources**: Appleyard & Lintell 1972; Hillman PSI; Moreno 2016; McGill 2024; The Walrus 2024; Barcelona Public Health 2021-2025; Nature Comms 2024; Nature Climate Change 2026; Oldenburg 1989; UCL 2021; UITP 2026; J. Transport Geography 2024; Nature 2024; Sustainability 2024 · Naqsh-e Jahan Square in Isfahan (Iran, built from 1598, nearly 89,600 m²): public space, bazaar, mosques and palace at pedestrian scale (UNESCO; [Wikipedia](https://en.wikipedia.org/wiki/Naqsh-e_Jahan_Square)).

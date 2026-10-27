@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1524 |
-| Entries with a link | 847 |
-| Coverage | 55.6 % |
+| Entries with a link | 859 |
+| Coverage | 56.4 % |
 | Notes analysed | 160 |
 
 ## Notes with the most unlinked entries
@@ -25,7 +25,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `legende-colibri-critique-individualisme-action-collective` | 13 | 17 |
 | `pourquoi-voter-contre-ses-interets` | 12 | 32 |
 | `hygiene-du-savoir-secrets-recherche-democratisation` | 12 | 31 |
-| `simulateur-v4-redistribution-quebec-canada` | 12 | 16 |
 | `elections-quebec-2026-climat-premieres-nations` | 12 | 15 |
 | `rent-to-own-location-vente-predation-credit-alternatives` | 12 | 15 |
 | `encadrement-loyers-rendement-proprietaire-solutions-monde` | 12 | 14 |
@@ -36,9 +35,9 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `angles-morts-liberalisme-colonial-imperialisme` | 10 | 17 |
 | `fin-rente-locative-acces-propriete` | 10 | 15 |
 | `monstres-decheance-nationalite-justice-punitive` | 10 | 15 |
-| `salaire-a-la-qualification-friot` | 10 | 15 |
 | `charite-depolitisation-democratie-services-publics` | 10 | 14 |
 | `distillation-ia-hypocrisie-capitaliste-imperialiste` | 10 | 11 |
+| `simulateur-v4-redistribution-quebec-canada` | 9 | 16 |
 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | 9 | 15 |
 | `non-monogamie-ethique-polyamour-anarchie-relationnelle` | 9 | 14 |
 | `business-bien-etre-developpement-personnel-gourous` | 9 | 13 |
@@ -49,11 +48,11 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | 9 | 9 |
 | `art-transgressif-recuperation-extreme-droite` | 8 | 19 |
 | `identite-personnalite-continuite-memoire-thesee-ia` | 8 | 16 |
+| `salaire-a-la-qualification-friot` | 8 | 15 |
 | `ascendance-bookworm-critique-isekai-capitalisme` | 8 | 12 |
 | `mur-mitoyen-solarpunk-partage-collectivisation` | 8 | 10 |
 | `grand-age-marchandisation-soin-aines-neoliberalisme` | 8 | 9 |
 | `minorite-bruyante-en-ligne-ia` | 8 | 9 |
-| `salaire-a-vie-securite-sociale` | 8 | 9 |
 | `elections-municipales-montreal-2025-programmes` | 8 | 8 |
 | `imperialisme-guerre-pillage-domination` | 8 | 8 |
 | `logement-insalubre-passoires-thermiques-precarite` | 8 | 8 |
@@ -61,4 +60,5 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `simulateur-redistribution-quebec-canada-2026` | 8 | 8 |
 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | 7 | 17 |
 | `ecole-machine-neoliberalisme-formatage-enfance` | 7 | 14 |
+| `mythe-nature-humaine-egoisme-cooperation-altruisme` | 7 | 12 |
 
