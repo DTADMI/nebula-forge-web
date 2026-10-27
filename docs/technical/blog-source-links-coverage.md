@@ -13,15 +13,15 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1524 |
-| Entries with a link | 794 |
-| Coverage | 52.1 % |
+| Entries with a link | 802 |
+| Coverage | 52.6 % |
 | Notes analysed | 160 |
 
 ## Notes with the most unlinked entries
 
 | Note | Unlinked | Total |
 | --- | --- | --- |
-| `therapie-injonction-individualisante-neoliberalisme` | 16 | 72 |
+| `therapie-injonction-individualisante-neoliberalisme` | 15 | 72 |
 | `pourquoi-voter-contre-ses-interets` | 13 | 32 |
 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | 13 | 19 |
 | `legende-colibri-critique-individualisme-action-collective` | 13 | 17 |
@@ -53,7 +53,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | 9 | 9 |
 | `violence-feminicides-excision-enfants-hommes-fatalite` | 9 | 9 |
 | `art-transgressif-recuperation-extreme-droite` | 8 | 19 |
-| `black-capitalism-critique-capitalisme-racial-cooperatives` | 8 | 18 |
 | `identite-personnalite-continuite-memoire-thesee-ia` | 8 | 16 |
 | `mur-mitoyen-solarpunk-partage-collectivisation` | 8 | 10 |
 | `adultisme-enfantisme-oppression-enfants-droits` | 8 | 9 |
@@ -61,4 +60,5 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `salaire-a-vie-securite-sociale` | 8 | 9 |
 | `trickle-down-ruissellement-echec` | 8 | 9 |
 | `elections-municipales-montreal-2025-programmes` | 8 | 8 |
+| `imperialisme-guerre-pillage-domination` | 8 | 8 |
 
