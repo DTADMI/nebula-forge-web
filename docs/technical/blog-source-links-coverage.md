@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1524 |
-| Entries with a link | 859 |
-| Coverage | 56.4 % |
+| Entries with a link | 868 |
+| Coverage | 57.0 % |
 | Notes analysed | 160 |
 
 ## Notes with the most unlinked entries
@@ -37,7 +37,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `monstres-decheance-nationalite-justice-punitive` | 10 | 15 |
 | `charite-depolitisation-democratie-services-publics` | 10 | 14 |
 | `distillation-ia-hypocrisie-capitaliste-imperialiste` | 10 | 11 |
-| `simulateur-v4-redistribution-quebec-canada` | 9 | 16 |
 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | 9 | 15 |
 | `non-monogamie-ethique-polyamour-anarchie-relationnelle` | 9 | 14 |
 | `business-bien-etre-developpement-personnel-gourous` | 9 | 13 |
@@ -48,7 +47,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | 9 | 9 |
 | `art-transgressif-recuperation-extreme-droite` | 8 | 19 |
 | `identite-personnalite-continuite-memoire-thesee-ia` | 8 | 16 |
-| `salaire-a-la-qualification-friot` | 8 | 15 |
 | `ascendance-bookworm-critique-isekai-capitalisme` | 8 | 12 |
 | `mur-mitoyen-solarpunk-partage-collectivisation` | 8 | 10 |
 | `grand-age-marchandisation-soin-aines-neoliberalisme` | 8 | 9 |
@@ -57,8 +55,10 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `imperialisme-guerre-pillage-domination` | 8 | 8 |
 | `logement-insalubre-passoires-thermiques-precarite` | 8 | 8 |
 | `nationalisation-sol-terre-publique` | 8 | 8 |
-| `simulateur-redistribution-quebec-canada-2026` | 8 | 8 |
 | `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | 7 | 17 |
 | `ecole-machine-neoliberalisme-formatage-enfance` | 7 | 14 |
 | `mythe-nature-humaine-egoisme-cooperation-altruisme` | 7 | 12 |
+| `rehabiliter-ne-pas-savoir` | 7 | 12 |
+| `eco-regions-bassins-versants-divisions-territoriales` | 7 | 11 |
+| `bataille-non-votants-gauche-campagne-terrain` | 7 | 10 |
 
