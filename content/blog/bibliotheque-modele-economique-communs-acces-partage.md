@@ -135,7 +135,7 @@ Ce que chaque parti propose sur le financement des services publics se compare a
 - IFLA, *Library Return on Investment: Review of Evidence from the Last 10 Years* : ifla.org.
 - Toronto Public Library (2013, 5,63 $ par dollar investi), Milton (2014, 5,67 $), Halton Hills (2014, 3,96 $), Pickering (2014) : Canadian Public Library ROI Studies, Library Research Network.
 - Andrewism (Andrew Sage), « What If We Ran The Economy? How Library Economies Work » : The Anarchist Library.
-- Steven Weber, concept de bien anti-rival (non exclusif, non rival, valeur croissante avec le nombre d'usager·ère·s) ; « Anti-rival good » : références encyclopédiques en économie.
+- Steven Weber, concept de bien anti-rival (non exclusif, non rival, valeur croissante avec le nombre d'usager·ère·s) ; « Anti-rival good » : références encyclopédiques en économie ([Wikipédia](https://en.wikipedia.org/wiki/Anti-rival_good)).
 - Elinor Ostrom, *Governing the Commons*, 1990.
 - Manuscrits de Tombouctou (Mali, XIIIe-XVIIe siècles) et leur conservation : documentation de l'Institut Ahmed Baba et de l'UNESCO.
 - *Hachette Book Group c. Internet Archive* : décision de la cour d'appel fédérale du deuxième circuit des États-Unis, 4 septembre 2024 (prêt numérique contrôlé jugé contrefaisant) : EFF, Copyright Alliance, Internet Archive Blogs.

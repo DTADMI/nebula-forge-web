@@ -13,24 +13,24 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 1524 |
-| Entries with a link | 827 |
-| Coverage | 54.3 % |
+| Entries with a link | 836 |
+| Coverage | 54.9 % |
 | Notes analysed | 160 |
 
 ## Notes with the most unlinked entries
 
 | Note | Unlinked | Total |
 | --- | --- | --- |
-| `therapie-injonction-individualisante-neoliberalisme` | 15 | 72 |
 | `pauperisation-services-publics-delabrement-programme-neoliberalisme` | 13 | 19 |
 | `legende-colibri-critique-individualisme-action-collective` | 13 | 17 |
-| `rent-to-own-location-vente-predation-credit-alternatives` | 13 | 15 |
 | `pourquoi-voter-contre-ses-interets` | 12 | 32 |
 | `hygiene-du-savoir-secrets-recherche-democratisation` | 12 | 31 |
 | `simulateur-v4-redistribution-quebec-canada` | 12 | 16 |
 | `elections-quebec-2026-climat-premieres-nations` | 12 | 15 |
+| `rent-to-own-location-vente-predation-credit-alternatives` | 12 | 15 |
 | `encadrement-loyers-rendement-proprietaire-solutions-monde` | 12 | 14 |
 | `pq-au-pouvoir-consequences-probables-quebec` | 12 | 13 |
+| `therapie-injonction-individualisante-neoliberalisme` | 11 | 72 |
 | `pouvoirs-prives-ville-entreprise-cheque-repas` | 11 | 18 |
 | `cheque-education-marchandisation-communs-ecole` | 10 | 18 |
 | `angles-morts-liberalisme-colonial-imperialisme` | 10 | 17 |
@@ -49,7 +49,6 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | 9 | 9 |
 | `violence-feminicides-excision-enfants-hommes-fatalite` | 9 | 9 |
 | `art-transgressif-recuperation-extreme-droite` | 8 | 19 |
-| `amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques` | 8 | 17 |
 | `identite-personnalite-continuite-memoire-thesee-ia` | 8 | 16 |
 | `ascendance-bookworm-critique-isekai-capitalisme` | 8 | 12 |
 | `mur-mitoyen-solarpunk-partage-collectivisation` | 8 | 10 |
@@ -61,4 +60,5 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `elections-municipales-montreal-2025-programmes` | 8 | 8 |
 | `imperialisme-guerre-pillage-domination` | 8 | 8 |
 | `logement-insalubre-passoires-thermiques-precarite` | 8 | 8 |
+| `nationalisation-sol-terre-publique` | 8 | 8 |
 
