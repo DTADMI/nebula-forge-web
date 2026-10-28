@@ -6,8 +6,4 @@
 
 ## Project-specific cases
 
-- **French blog accents.** NFW blog notes in `content/blog/*.md` are French
-  prose. Missing accents, dropped apostrophes (`lEtat`), unreplaced
-  placeholders (`imp{oo}ts`) and em-dash mojibake (`â€"`) are checked by
-  `scripts/check-french-accents.mjs` (part of `pnpm check:blog`). See
-  `docs/technical/french-content-quality.md`.
+_(none yet)_
