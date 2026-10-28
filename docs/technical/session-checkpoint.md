@@ -82,6 +82,17 @@ registre, mesure) qui decide si elle existe. Recouvrement verifie par
 
 ## Pièges connus
 
+- **Trois verifications avant chaque build (2026-10-28).** Sur chaque brouillon
+  francais neuf : `grep -c "americain"` (garde NF-LANG-002), comptage des
+  tirets cadratins U+2014 (`python3 -c "print(open(p).read().count('—'))"`),
+  et presence des trois blocs exiges (Approfondir, Pour aller plus loin, lien de
+  simulateur). Ces trois controles prennent dix secondes et evitent chacun un
+  cycle build/check complet.
+- **Ne pas ecrire de lien d'une note vers elle-meme (2026-10-28).** Dans le bloc
+  d'approfondissement de `propriete-intellectuelle-enclos-savoir`, le texte a
+  renvoye vers `/blog/propriete-intellectuelle-enclos-savoir`, c'est-a-dire vers
+  la note en cours de redaction. Verifier que chaque lien interne porte sur une
+  AUTRE note.
 - **`américain` revient dans le brouillon (classe d'echec recurrente).** Deux notes
   de suite (2026-10-28) ont ete refusees par la garde NF-LANG-002 pour avoir ecrit
   « le mecanisme americain », « l'exemple fondateur est americain » : la garde
