@@ -82,6 +82,12 @@ registre, mesure) qui decide si elle existe. Recouvrement verifie par
 
 ## Pièges connus
 
+- **`américain` revient dans le brouillon (classe d'echec recurrente).** Deux notes
+  de suite (2026-10-28) ont ete refusees par la garde NF-LANG-002 pour avoir ecrit
+  « le mecanisme americain », « l'exemple fondateur est americain » : la garde
+  attrape la faute avant compilation, mais le tic est de redaction, pas de garde.
+  Prevention pratique : `grep -c "americain" <note>.md` **avant** le build, sur
+  chaque brouillon francais neuf.
 - **Un code 200 ne prouve pas qu'on a la bonne page (2026-10-28).** L'adresse
   `news.un.org/en/story/2025/04/1162006`, vivante et de bonne forme, s'est revelee
   etre un article sur l'Ukraine et non sur Haiti : le recit cherche etait le
