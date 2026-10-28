@@ -33,16 +33,87 @@ Permanent Settlement ; `ecole-machine-*` : Nyerere, alphabétisation cubaine),
 61 (`democratie-directe-*` : Porto Alegre/Kerala ; `bibliotheque-*` : Tombouctou,
 sac de 1591, exode de 2012-2013).
 
+**Chantier « mécanismes de domination » (2026-10-28), douze notes bilingues** :
+`territoire-enregistre-fabrication-titre-propriete` (ordre 159),
+`qualifier-genocide-mot-seuil-refus` (160),
+`territoire-devient-ressource-pillage-extractivisme` (161),
+`delocaliser-frontiere-asile-sous-traite-externalisation` (162),
+`dette-arme-souverainete-comptes-coloniaux` (163),
+`travail-force-contemporain-mise-en-regle` (164),
+`droit-du-travail-conquete-jamais-don` (165),
+`mesurer-chiffres-bataille-politique` (166),
+`capture-reglementaire-regle-sert-regules` (167),
+`vocabulaire-ennemi-propagande-guerre` (168),
+`meritocratie-reproduction-elites` (169),
+`test-comme-arme-alphabetisation-exclusion-civique` (170).
+Fil conducteur : c'est la capacite de **faire appliquer** une regle (juge, inspecteur,
+registre, mesure) qui decide si elle existe. Recouvrement verifie par
+`scripts/audit-blog-topic-overlap.mjs` : aucune paire significative entre ces notes.
+
+## Outils ajoutes au chantier (2026-10-28)
+
+- `scripts/relink-blog-sources-openlibrary.mjs` : second catalogue **Archive.org**
+  (mêmes gardes de titre, auteur, annee).
+- `scripts/patch-source-footer.mjs` : remplacement **dans le pied de sources
+  seulement**, avec assertion « exactement 1 occurrence ».
+- `scripts/list-unlinked-sources.mjs` : inventaire FR **et** EN des entrees sans lien.
+- `scripts/check-blog-content.mjs` : garde anti-double-lien (URL repetee, plus d'un
+  lien Open Library par entree).
+- `scripts/audit-blog-topic-overlap.mjs` : recouvrement textuel entre deux notes
+  (detection de doublon). Non branche dans `check:blog` : decision de depot.
+- `docs/technical/blog-source-links-human-review.md` : registre des 403.
+
 ## Postes en attente
 
-- **Couverture des liens de sources** : 595/1 501 (39,6 %), 906 entrées sans lien.
-  Résolveurs automatiques saturés (Crossref, Europe PMC, Open Library, Wikipédia) :
-  le reste se fait à la main, par lots de 3 à 15 liens (Crossref par titre, pages
-  officielles par `fetch_content`, presse par `degoog`, ouvrages par Open Library).
-- **Liens sortants 403** (26 URL anti-robot) et **crosstabs de firmes** :
-  revérification manuelle en navigateur.
+- **Couverture des liens de sources** : 1 031/1 680 (61,4 %), 649 entrées sans lien.
+  Les resolveurs automatiques sont **saturés** : une passe complete sur le corpus
+  rend 0 lien pour 214 refus (86 Crossref, 111 Europe PMC, 17 Wikipédia). Le reste
+  se fait a la main, par lots de 3 a 15 liens. Canaux utiles : Crossref par titre,
+  **Archive.org** (second catalogue d'ouvrages, ajoute le 2026-10-28 : Open Library
+  n'a ni Black Marxism, ni Together, ni Empire of Normality, ni How Europe
+  Underdeveloped Africa), pages officielles par `fetch_content`, presse par
+  `degoog` (rate-limite), Wikipedia FR/EN.
+- **Liens sortants 403** (16 URL identifiees, adresses canoniques trouvees mais non
+  ouvrables : NYT, hekint, UNCTAD, ScienceDirect, Europe PMC, JSTOR, EPI, AUSTLII,
+  Bloomsbury, Columbia, UNESCO) : registre dedie
+  `docs/technical/blog-source-links-human-review.md`, avec la procedure d'ajout en
+  trois commandes. **Revue humaine obligatoire** : l'agent ne peut pas confirmer
+  ces pages, et la constitution interdit d'ecrire un lien non ouvert.
 
 ## Pièges connus
+
+- **Un code 200 ne prouve pas qu'on a la bonne page (2026-10-28).** L'adresse
+  `news.un.org/en/story/2025/04/1162006`, vivante et de bonne forme, s'est revelee
+  etre un article sur l'Ukraine et non sur Haiti : le recit cherche etait le
+  `1162406`. Regle : **ouvrir et lire le titre** de la page avant d'ecrire le lien,
+  jamais se fier au code HTTP. Un `202` (digitallibrary.un.org) ou un `403`
+  signifient « non verifiable par l'agent », donc **pas de lien** : registre humain.
+- **Ne jamais supposer un nom de route (2026-10-28).** J'ai ecrit `/simulateur`
+  comme lien de simulateur : cette route n'existe pas, seules `/simulateur-federal`,
+  `/simulateur-municipal`, `/simulateur-electoral`, `/simulateur-redistribution-*`
+  existent. La garde des liens internes l'a bloque avant compilation. Verifier une
+  route **avant** de l'ecrire (`grep -rho "/simulateur[a-z0-9-]*" app lib`).
+- **Marqueurs de gras imbriques lors d'une correction de mot.** Remplacer
+  `La fallacy de McNamara** :` par `Le **sophisme de McNamara** :` laisse deux
+  `**` ouvrants (`**Le **sophisme`) : la garde de contenu signale « unmatched bold
+  marker ». Sur une correction d'un seul mot a l'interieur d'un gras, verifier la
+  ligne entiere apres edition.
+- **Libelles de blocs exiges, au mot pres.** La parite FR/EN cherche `**Go deeper`
+  (et non `**Going deeper`) et `**Further reading` face a `**Pour aller plus
+  loin`. L'audit strict exige en outre, pour une categorie politique : un bloc de
+  profondeur (`**Approfondir` / `**Go deeper`), un lien de glossaire
+  (`/glossaire#...`) et un lien de simulateur (`/simulateur...`). Ecrire ces trois
+  elements des la premiere version evite un cycle build/check.
+- **Archive.org : le champ `creator` peut contenir des objets**, pas seulement des
+  chaines. Le resolveur plantait (`normalize(undefined)`) jusqu'a ce que le
+  traitement soit rendu toleré (coercition dans `normalize`, filtrage des auteurs
+  non-chaines). **Defaut trouve en executant**, invisible a la relecture.
+- **L'indicateur de couverture ne compte que les entrees des notes FRANCAISES.**
+  Poser des liens uniquement cote EN ameliore la parite sans deplacer le chiffre :
+  viser le FR d'abord, l'EN dans le meme lot pour la parite.
+- **`docs/technical/encoding-reference.md` appartient a une session tierce** :
+  jamais dans une liste de chemins de commit (le fichier apparait en `M` sans que
+  ce soit notre travail).
 
 - **`lib/blog-posts.generated.ts`** embarque le corps des notes : le commiter
   avec chaque édition de contenu. La CI le détecte (garde de fraîcheur dans
