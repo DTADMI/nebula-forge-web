@@ -1,0 +1,66 @@
+# Liens de sources à confirmer par un humain (403 et pages non ouvrables)
+
+Ce fichier existe parce qu'un agent a une limite **mesurée** : certaines pages
+répondent `403` (interdiction aux robots), `202` (réponse non fiable) ou
+n'exposent aucune adresse stable. La constitution interdit d'écrire un lien
+qu'on n'a pas **ouvert** : un code `200` ne suffit pas, encore faut-il que la
+page soit celle qu'on cite.
+
+Ces entrées du blogue restent donc **sans lien**. Pour chacune, l'adresse
+canonique a été trouvée par recherche, mais son contenu n'a pas pu être
+confirmé. Un humain, dans un navigateur, peut trancher en quelques minutes :
+il ouvre le lien, vérifie que le titre, l'auteur et l'année correspondent à
+l'entrée citée, puis ajoute le lien.
+
+## Procédure d'ajout (une commande, aucune ambiguïté)
+
+1. Vérifier à l'écran : titre, auteur, année de la page **correspondent** à
+   l'entrée de sources.
+2. Poser le lien dans le pied de sources seulement :
+
+   ```bash
+   node scripts/patch-source-footer.mjs content/blog/<note>.md \
+     "<ancien texte de l'entree>" \
+     "<ancien texte de l'entree> ([Nom](https://adresse))"
+   ```
+
+   Le script échoue si la chaîne n'apparaît pas exactement une fois dans le
+   pied : aucun remplacement silencieux possible.
+3. Régénérer l'indicateur et le fichier généré :
+
+   ```bash
+   pnpm build:blog && pnpm check:blog
+   node scripts/audit-blog-source-links.mjs --write
+   ```
+
+4. Commiter le contenu **et** `lib/blog-posts.generated.ts` **et**
+   `docs/technical/blog-source-links-coverage.md` dans le même commit.
+
+## En attente de confirmation
+
+| Note | Entrée citée | Adresse candidate (non confirmée) | Obstacle |
+| --- | --- | --- | --- |
+| `tunnel-accumulation-force-exploitation-legale` | *Haiti's Lost Billions*, The New York Times, 2022 | https://www.nytimes.com/interactive/2022/05/20/world/americas/enslaved-haiti-debt-timeline.html | 403 |
+| `therapie-injonction-individualisante-neoliberalisme` | hekint, *Colonial psychiatry and the pathologizing of the African mind in Kenya* | https://hekint.org/2026/05/14/colonial-psychiatry-and-the-pathologizing-of-the-african-mind-in-kenya/ | 403 |
+| `tunnel-accumulation-force-exploitation-legale` | CNUCED, *The Concept of Odious Debt in Public International Law* | https://digitallibrary.un.org/record/606650 | 202 |
+| `tunnel-accumulation-force-exploitation-legale` | CNUCED, *The Concept of Odious Debt in Public International Law* | https://unctad.org/system/files/official-document/osgdp20074_en.pdf | 403 |
+| `therapie-injonction-individualisante-neoliberalisme` | *Global mental health and its social determinants* (ScienceDirect) | https://www.sciencedirect.com/science/article/pii/S000579672300150X | 403 |
+| `therapie-injonction-individualisante-neoliberalisme` | *Global mental health and its social determinants* (ScienceDirect) | https://europepmc.org/article/PMC/10896750 | 403 |
+| `therapie-injonction-individualisante-neoliberalisme` | *A Capitalism That Kills* (JSTOR) | https://www.jstor.org/stable/pdf/24517645.pdf | 403 |
+| `syndicalisme-histoire-mythes-strategies-gauche` | EPI, *The corporate and legal erosion of private-sector unions* | recherche sans resultat | introuvable |
+| `syndicalisme-histoire-mythes-strategies-gauche` | BBC News, scrutin syndical chez Volkswagen (Tennessee), 2024 | chercheurs alternatifs seulement (CBS, AP, NPR, NYT) | source differente |
+| `syndicalisme-histoire-mythes-strategies-gauche` | Archives nationales des Etats-Unis, *Prologue*, 1997 | https://www.archives.gov/publications/prologue/1997/spring/african-americans-labor.html | 404 |
+| `simulateur-v4-redistribution-quebec-canada` | StatCan Indigenous Languages (2021) | https://www.statcan.gc.ca/en/subjects-start/indigenous-peoples | 503 |
+| `simulateur-v4-redistribution-quebec-canada` | Edelman Trust Barometer (2024) | https://www.edelman.com/trust/2024/trust-barometer | 403 |
+| `citoyennete-vs-nationalite-residence` | Pillai et Williams, *The Utility of Citizenship Stripping Laws* | http://www.austlii.edu.au/au/journals/MelbULawRw/2017/12.html | 403 |
+| `bouddha-camarade-courants-bouddhiques-mouvements-communistes` | Madsen et Sullivan, *Economic Inequality and Morality* | https://www.bloomsbury.com/us/economic-inequality-and-morality-9781350073807/ | 403 |
+| `bouddha-camarade-courants-bouddhiques-mouvements-communistes` | B. R. Ambedkar, *Buddha or Karl Marx* (texte primaire) | https://www.columbia.edu/itc/mealac/pritchett/00ambedkar/ambedkar_buddha/index.html | 403 |
+| `design-pro-social-anti-extraction-retention` | Qanats d'Iran (UNESCO, *The Persian Qanat*) | https://whc.unesco.org/en/list/1506/ | 403 |
+
+## Ce qui n'a PAS besoin de ce fichier
+
+Le reste du corpus sans lien n'est pas bloqué : soit le document n'existe dans
+aucun catalogue interrogeable (articles anciens sans DOI indexé, série de
+presse québécoise de 2026), soit l'entrée ne désigne pas un document unique
+(« analyses de l'expérience du Kansas », « études sur la mobilité »). Y poser
+un lien serait une invention, pas une citation.
