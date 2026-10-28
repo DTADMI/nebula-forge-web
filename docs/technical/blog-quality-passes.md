@@ -139,6 +139,7 @@ pnpm audit:blog-standards                       # profondeur et structure
 pnpm audit:blog-sources                         # couverture des liens de sources
 pnpm audit:blog-links                           # vivacité des liens sortants
 node scripts/audit-blog-stance.mjs              # posture éditoriale
+node scripts/audit-blog-topic-overlap.mjs       # recouvrement entre notes (doublons)
 node scripts/nfw-blog-refonte-tracker.mjs       # carte du polissage narratif
 ```
 
@@ -149,6 +150,7 @@ node scripts/nfw-blog-refonte-tracker.mjs       # carte du polissage narratif
 - `docs/technical/blog-posture-audit.md` - audit de posture.
 - `docs/technical/blog-source-links-coverage.md` - couverture des liens de sources.
 - `docs/technical/blog-source-links-human-review.md` - liens bloques par un 403, a confirmer au navigateur.
+- `scripts/audit-blog-topic-overlap.mjs` - recouvrement textuel entre deux notes (detection de doublon).
 - `docs/technical/blog-outbound-links-audit.md` - vivacité des liens sortants.
 - `docs/technical/blog-verification-backlog.md` - registre de vérification.
 - `docs/technical/blog-refonte-tracker.md` - suivi du polissage narratif.
