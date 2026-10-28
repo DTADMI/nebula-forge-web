@@ -19,7 +19,7 @@ C'est ce qu'on appelle l'**externalisation** : le déplacement du contrôle migr
 
 Le droit d'asile repose sur une obligation précise : le **non-refoulement**, inscrit à l'article 33 de la Convention de Genève de 1951, interdit de renvoyer une personne vers un territoire où sa vie ou sa liberté seraient menacées ([Wikipédia, Convention](https://en.wikipedia.org/wiki/Convention_Relating_to_the_Status_of_Refugees) ; [non-refoulement](https://en.wikipedia.org/wiki/Non-refoulement)).
 
-Cette obligation a une particularité qui explique tout le débat : elle s'applique **au moment où l'on atteint le territoire ou la frontière**. Tant qu'on physique l'obligation au sol, on peut la contourner en agissant avant le sol. D'où l'invention de dispositifs qui déplacent le point de décision : filtrer en amont, intercepter en mer, juger loin.
+Cette obligation a une particularité qui explique tout le débat : elle s'applique **au moment où l'on atteint le territoire ou la frontière**. Tant que l'obligation est liée au sol, on peut la contourner en agissant avant le sol. D'où l'invention de dispositifs qui déplacent le point de décision : filtrer en amont, intercepter en mer, juger loin.
 
 Un outil juridique accompagne ce déplacement : la notion de **pays tiers sûr**, qui permet de renvoyer un demandeur vers un État censé offrir la protection - souvent un État sans lien avec lui ([Wikipédia](https://en.wikipedia.org/wiki/Safe_third_country)). La question devient alors : qui vérifie que le tiers est sûr, et selon quelles preuves ?
 
