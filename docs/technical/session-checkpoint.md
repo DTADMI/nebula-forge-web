@@ -33,22 +33,30 @@ Permanent Settlement ; `ecole-machine-*` : Nyerere, alphabétisation cubaine),
 61 (`democratie-directe-*` : Porto Alegre/Kerala ; `bibliotheque-*` : Tombouctou,
 sac de 1591, exode de 2012-2013).
 
-**Chantier « mécanismes de domination » (2026-10-28), douze notes bilingues** :
-`territoire-enregistre-fabrication-titre-propriete` (ordre 159),
-`qualifier-genocide-mot-seuil-refus` (160),
-`territoire-devient-ressource-pillage-extractivisme` (161),
-`delocaliser-frontiere-asile-sous-traite-externalisation` (162),
-`dette-arme-souverainete-comptes-coloniaux` (163),
-`travail-force-contemporain-mise-en-regle` (164),
-`droit-du-travail-conquete-jamais-don` (165),
-`mesurer-chiffres-bataille-politique` (166),
-`capture-reglementaire-regle-sert-regules` (167),
-`vocabulaire-ennemi-propagande-guerre` (168),
-`meritocratie-reproduction-elites` (169),
-`test-comme-arme-alphabetisation-exclusion-civique` (170).
+**Chantier « mécanismes de domination » (2026-10-28), vingt-sept notes bilingues,
+ordres 159 a 185** : ouverture par `territoire-enregistre-fabrication-titre-propriete`
+(159), cloture provisoire par `formulaire-comme-mur-langue-administrative` (185).
+Entre les deux, dans l'ordre : `qualifier-genocide-mot-seuil-refus`,
+`territoire-devient-ressource-pillage-extractivisme`,
+`delocaliser-frontiere-asile-sous-traite-externalisation`,
+`dette-arme-souverainete-comptes-coloniaux`,
+`travail-force-contemporain-mise-en-regle`, `droit-du-travail-conquete-jamais-don`,
+`mesurer-chiffres-bataille-politique`, `capture-reglementaire-regle-sert-regules`,
+`vocabulaire-ennemi-propagande-guerre`, `meritocratie-reproduction-elites`,
+`test-comme-arme-alphabetisation-exclusion-civique`,
+`impot-fabrique-etat-consentement`, `recensement-compter-les-gens-pouvoir`,
+`impot-du-sang-service-militaire-citoyennete`, `droit-asile-invention-politique-definition`,
+`dette-ecologique-budget-carbone-repartition`, `propriete-intellectuelle-enclos-savoir`,
+`protection-sociale-qui-merite-aide`, `heritage-institution-publique-repartition`,
+`aide-humanitaire-neutralite-economie-politique`,
+`terre-etrangers-propriete-fonciere-souverainete`,
+`zones-grises-juridiques-detention-competence`, `dette-publique-qui-detient-decide`,
+`travail-tache-version-algorithme-plateformes`.
 Fil conducteur : c'est la capacite de **faire appliquer** une regle (juge, inspecteur,
-registre, mesure) qui decide si elle existe. Recouvrement verifie par
-`scripts/audit-blog-topic-overlap.mjs` : aucune paire significative entre ces notes.
+registre, mesure, delai) qui decide si elle existe. Recouvrement verifie a chaque
+note par `scripts/audit-blog-topic-overlap.mjs` : une seule paire au-dessus du seuil
+dans tout le corpus (les deux programmes electoraux montrealais, 6,6 %), aucune
+entre ces vingt-sept notes.
 
 ## Outils ajoutes au chantier (2026-10-28)
 
@@ -64,8 +72,7 @@ registre, mesure) qui decide si elle existe. Recouvrement verifie par
 - `docs/technical/blog-source-links-human-review.md` : registre des 403.
 
 ## Postes en attente
-
-- **Couverture des liens de sources** : 1 031/1 680 (61,4 %), 649 entrées sans lien.
+- **Couverture des liens de sources** : 1 190/1 839 (64,7 %), 649 entrees sans lien.
   Les resolveurs automatiques sont **saturés** : une passe complete sur le corpus
   rend 0 lien pour 214 refus (86 Crossref, 111 Europe PMC, 17 Wikipédia). Le reste
   se fait a la main, par lots de 3 a 15 liens. Canaux utiles : Crossref par titre,
@@ -88,6 +95,10 @@ registre, mesure) qui decide si elle existe. Recouvrement verifie par
   et presence des trois blocs exiges (Approfondir, Pour aller plus loin, lien de
   simulateur). Ces trois controles prennent dix secondes et evitent chacun un
   cycle build/check complet.
+- **Ne pas repeter la meme URL sous deux libelles dans une entree (2026-10-28).**
+  La garde anti-double-lien de `check-blog-content.mjs` refuse une URL repetee :
+  ecrire « l'aide juridictionnelle (X) et l'aide juridique (X) » est bloque. Le
+  controle se fait aussi en amont, a la relecture du pied de sources.
 - **Ne pas ecrire de lien d'une note vers elle-meme (2026-10-28).** Dans le bloc
   d'approfondissement de `propriete-intellectuelle-enclos-savoir`, le texte a
   renvoye vers `/blog/propriete-intellectuelle-enclos-savoir`, c'est-a-dire vers
