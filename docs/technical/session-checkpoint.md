@@ -68,7 +68,11 @@ entre ces vingt-sept notes.
 - `scripts/check-blog-content.mjs` : garde anti-double-lien (URL repetee, plus d'un
   lien Open Library par entree).
 - `scripts/audit-blog-topic-overlap.mjs` : recouvrement textuel entre deux notes
-  (detection de doublon). Non branche dans `check:blog` : decision de depot.
+  (detection de doublon). **Branché dans `check:blog`** avec `--fail` au seuil 0,06 :
+  les paires relues sont declarees dans `scripts/topic-overlap-allowlist.json`
+  (raison obligatoire), et une entree devenue obsolete fait echouer la garde.
+  Preuve mecanique : seuil 0,06 -> code 0 (1 paire acceptee) ; seuil 0,20 -> code 1
+  (entree obsolete) ; seuil 0,02 -> code 1 (2 paires non declarees).
 - `docs/technical/blog-source-links-human-review.md` : registre des 403.
 
 ## Postes en attente

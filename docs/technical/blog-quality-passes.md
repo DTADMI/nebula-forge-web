@@ -134,12 +134,12 @@ qualité, et ne décernent pas de certificat. La lecture honnête :
 
 ```bash
 pnpm build:blog                                 # régénérer lib/blog-posts.generated.ts
-pnpm check:blog                                 # garde bloquante (7 contrôles)
+pnpm check:blog                                 # garde bloquante (11 contrôles, dont le recouvrement entre notes)
 pnpm audit:blog-standards                       # profondeur et structure
 pnpm audit:blog-sources                         # couverture des liens de sources
 pnpm audit:blog-links                           # vivacité des liens sortants
 node scripts/audit-blog-stance.mjs              # posture éditoriale
-node scripts/audit-blog-topic-overlap.mjs       # recouvrement entre notes (doublons)
+node scripts/audit-blog-topic-overlap.mjs       # recouvrement entre notes (branché dans check:blog avec --fail)
 node scripts/nfw-blog-refonte-tracker.mjs       # carte du polissage narratif
 ```
 
@@ -150,7 +150,7 @@ node scripts/nfw-blog-refonte-tracker.mjs       # carte du polissage narratif
 - `docs/technical/blog-posture-audit.md` - audit de posture.
 - `docs/technical/blog-source-links-coverage.md` - couverture des liens de sources.
 - `docs/technical/blog-source-links-human-review.md` - liens bloques par un 403, a confirmer au navigateur.
-- `scripts/audit-blog-topic-overlap.mjs` - recouvrement textuel entre deux notes (detection de doublon).
+- `scripts/audit-blog-topic-overlap.mjs` - recouvrement textuel entre deux notes (detection de doublon). **Branché dans `check:blog`** avec `--fail` au seuil 0,06 : les paires relues et acceptées sont déclarées dans `scripts/topic-overlap-allowlist.json` avec leur raison, et une entrée de cette liste qui ne correspond plus à aucune paire au-dessus du seuil fait **échouer** la garde (une exception qui dort est une exception qui ment).
 - `docs/technical/blog-outbound-links-audit.md` - vivacité des liens sortants.
 - `docs/technical/blog-verification-backlog.md` - registre de vérification.
 - `docs/technical/blog-refonte-tracker.md` - suivi du polissage narratif.

@@ -22,6 +22,16 @@
  *   node scripts/audit-blog-topic-overlap.mjs                 # rapport, seuil 0.06
  *   node scripts/audit-blog-topic-overlap.mjs --seuil 0.10    # seuil personnalise
  *   node scripts/audit-blog-topic-overlap.mjs --fail          # code 1 si depassement
+ *
+ * EXCEPTIONS EXPLICITES (NF-REPEAT-001)
+ * -------------------------------------
+ * Une garde qui echoue doit pouvoir exister sans etre contournee : les paires
+ * deja relues et acceptees sont declarees dans scripts/topic-overlap-allowlist.json,
+ * avec leur raison. Le script ne les traite plus comme des depassements, MAIS il
+ * ECHOUE si une entree de la liste ne correspond plus a aucune paire au-dessus du
+ * seuil : une exception qui dort est une exception qui ment. Brancher ce script
+ * dans `check:blog` (avec --fail) rend la regle mecanique au lieu de la confier a
+ * la memoire.
  */
 
 import fs from "node:fs";
@@ -97,13 +107,63 @@ for (let i = 0; i < notes.length; i += 1) {
 }
 paires.sort((x, y) => y.score - x.score);
 
+// --- Exceptions declarees, et detection des exceptions obsoletes ---
+const LISTE = path.join("scripts", "topic-overlap-allowlist.json");
+let acceptees = [];
+if (fs.existsSync(LISTE)) {
+  const brute = JSON.parse(fs.readFileSync(LISTE, "utf8"));
+  if (!Array.isArray(brute)) {
+    console.error(`${LISTE} : attendu un tableau d'objets { a, b, raison }.`);
+    process.exit(1);
+  }
+  acceptees = brute;
+}
+// Normalise une paire (l'ordre a < b est celui du balayage, on l'impose).
+const cle = (x, y) => [x, y].sort().join(" <-> ");
+const accepteesCles = new Set();
+const problemesListe = [];
+for (const e of acceptees) {
+  if (!e || typeof e.a !== "string" || typeof e.b !== "string" || !e.raison) {
+    problemesListe.push(`entree incomplete : ${JSON.stringify(e)} (a, b et raison sont requis)`);
+    continue;
+  }
+  const k = cle(e.a, e.b);
+  if (accepteesCles.has(k)) {
+    problemesListe.push(`entree en double : ${k}`);
+    continue;
+  }
+  accepteesCles.add(k);
+  const trouve = paires.find((p) => cle(p.a, p.b) === k);
+  if (!trouve) {
+    problemesListe.push(
+      `entree obsolete (aucune paire au-dessus du seuil ${SEUIL}) : ${k} - la retirer de ${LISTE}`,
+    );
+  }
+}
+const depassements = paires.filter((p) => !accepteesCles.has(cle(p.a, p.b)));
+const pairesAcceptees = paires.filter((p) => accepteesCles.has(cle(p.a, p.b)));
+
 console.log(`Recouvrement entre notes : ${notes.length} notes comparees, seuil ${SEUIL}.`);
 console.log(`Paires au-dessus du seuil : ${paires.length}`);
 for (const p of paires.slice(0, 30)) {
-  console.log(`  ${(p.score * 100).toFixed(1)} %  ${p.a}  <->  ${p.b}`);
+  const marque = accepteesCles.has(cle(p.a, p.b)) ? " [acceptee]" : "";
+  console.log(`  ${(p.score * 100).toFixed(1)} %  ${p.a}  <->  ${p.b}${marque}`);
 }
 if (paires.length === 0) {
   console.log("  Aucune : chaque note a une matiere textuelle distincte.");
+}
+if (pairesAcceptees.length > 0) {
+  console.log(
+    `\nPaires acceptees (relues, declarees dans ${LISTE}) : ${pairesAcceptees.length}`,
+  );
+  for (const p of pairesAcceptees) {
+    const e = acceptees.find((x) => cle(x.a, x.b) === cle(p.a, p.b));
+    console.log(`  ${(p.score * 100).toFixed(1)} %  ${p.a}  <->  ${p.b} : ${e.raison}`);
+  }
+}
+if (problemesListe.length > 0) {
+  console.error("\nProblemes dans la liste d'exceptions :");
+  for (const m of problemesListe) console.error(`  - ${m}`);
 }
 console.log(
   "\nRappel : un recouvrement eleve n'est pas une faute. Les notes d'un meme chantier" +
@@ -112,4 +172,12 @@ console.log(
     "\nou une source que la note A n'a pas ? Sinon, c'est une piece rapportee a coudre.",
 );
 
-if (FAIL && paires.length > 0) process.exit(1);
+if (problemesListe.length > 0) process.exit(1);
+if (FAIL && depassements.length > 0) {
+  console.error(
+    `\n${depassements.length} paire(s) au-dessus du seuil sans exception declaree.` +
+      "\nRelire la paire : soit les deux notes se cousent en une seule, soit leur" +
+      `\ndegre de recouvrement est justifie et s'ajoute a ${LISTE}.`,
+  );
+  process.exit(1);
+}
