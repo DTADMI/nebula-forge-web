@@ -87,7 +87,7 @@ Mises, taux de retour, rendement d'épargne, prêts au territoire : ce sont des 
 > **Pour aller plus loin**
 >
 > - [Glossaire NFW : économie solidaire](/glossaire#solidarity-economy), [budget participatif](/glossaire#participatory-budget), [impôt régressif](/glossaire#regressive-tax) et [indice de Gini](/glossaire#gini).
-> - [L'impôt fabrique l'État](/blog/impot-fabrique-etat-consentement), [qui mérite d'être aidé](/blog/protection-sociale-qui-merite-aide), [le crédit qui remplace le salaire](/blog/credit-remplace-salaire-dette-menages) et [les villes et la dette](/blog/villes-service-public-sans-droit-endettement).
+> - [L'impôt fabrique l'État](/blog/impot-fabrique-etat-consentement), [qui mérite d'être aidé](/blog/protection-sociale-qui-merite-aide), [les villes et la dette](/blog/villes-service-public-sans-droit-endettement) et [la tontine](/blog/tontine-deux-institutions-un-mot).
 
 ---
 

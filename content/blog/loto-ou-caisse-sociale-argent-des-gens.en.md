@@ -87,7 +87,7 @@ Stakes, payout rate, savings return, local lending: these are parameters, and th
 > **Further reading**
 >
 > - [NFW glossary: solidarity economy](/glossaire#solidarity-economy), [participatory budget](/glossaire#participatory-budget), [regressive tax](/glossaire#regressive-tax) and [Gini index](/glossaire#gini).
-> - [Taxation makes the state](/blog/impot-fabrique-etat-consentement), [who deserves help](/blog/protection-sociale-qui-merite-aide), [credit as a substitute for wages](/blog/credit-remplace-salaire-dette-menages) and [cities and debt](/blog/villes-service-public-sans-droit-endettement).
+> - [Taxation makes the state](/blog/impot-fabrique-etat-consentement), [who deserves help](/blog/protection-sociale-qui-merite-aide), [cities and debt](/blog/villes-service-public-sans-droit-endettement) and [the tontine](/blog/tontine-deux-institutions-un-mot).
 
 ---
 
