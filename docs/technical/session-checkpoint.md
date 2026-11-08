@@ -76,7 +76,20 @@ entre ces vingt-sept notes.
 - `docs/technical/blog-source-links-human-review.md` : registre des 403.
 
 ## Postes en attente
-- **Couverture des liens de sources** : 1 190/1 839 (64,7 %), 649 entrees sans lien.
+- **Serie « genre, chasse aux sorcieres et fabrication de monstres » : PORTAIL OUVERT,
+  article non ecrit.** L'artefact de recherche est
+  `docs/technical/research-genre-chasse-aux-sorcieres.md`. Verdict du portail : la these
+  centrale tient en trois affirmations (A roles sociaux et opportunite, B memes moteurs
+  dans les deux genres, C designation de coupables qui ne corrige pas la cause), et
+  elle doit etre **corrigee sur la quatrieme** (D : pas d'identite comportementale - les
+  meta-analyses montrent des ecarts moyens sur l'agression physique). Sources confirmees
+  par metadonnees Crossref et OpenLibrary : Eagly et Wood 1991 (10.1177/0146167291173011),
+  Berdahl 2007 (10.5465/AMR.2007.24351879), Archer 2004 (10.1037/1089-2680.8.4.291),
+  Goode et Ben-Yehuda 1994 (10.1146/annurev.so.20.080194.001053), Cohen 1972
+  (ISBN 9780415610162), Federici 2004 (ISBN 9781570270598). **Prochain geste obligatoire
+  avant le premier article : documenter un cas national date et source** (table de la
+  section 4 de l'artefact), et non partir des statistiques de seconde main.
+- **Couverture des liens de sources** : 1 335/1 984 (67,3 %), 649 entrees sans lien.
   Les resolveurs automatiques sont **saturés** : une passe complete sur le corpus
   rend 0 lien pour 214 refus (86 Crossref, 111 Europe PMC, 17 Wikipédia). Le reste
   se fait a la main, par lots de 3 a 15 liens. Canaux utiles : Crossref par titre,
