@@ -26,10 +26,16 @@ import {
   chooseNarrationEngine,
   shouldAutoLoadNeuralVoice,
   shouldOfferNeuralVoice,
+  voiceSelectorFor,
   type EnginePreference,
   type SystemVoiceFamily,
 } from '@/lib/audio/engine-ladder';
-import { NeuralVoice, neuralDownloadBytes, neuralVoiceSupported } from '@/lib/audio/neural-voice';
+import {
+  NeuralVoice,
+  NEURAL_VOICES,
+  neuralDownloadBytes,
+  neuralVoiceSupported,
+} from '@/lib/audio/neural-voice';
 import { NeuralSpeaker } from '@/lib/audio/neural-speaker';
 import { cn } from '@/lib/utils';
 
@@ -996,7 +1002,19 @@ export function BlogAudioPlayer({
             </select>
           ) : null}
 
-          {engineChoice === 'system' && languageVoices.length > 0 ? (
+          {voiceSelectorFor(engineChoice) === 'neural-model' ? (
+            // The selectable list follows the engine: a menu of system voices
+            // while the local model speaks would be a list that cannot be used.
+            <span
+              data-testid="audio-neural-voice"
+              title={NEURAL_VOICES[lang].credit}
+              className="max-w-44 truncate rounded-md border border-input bg-background px-2 py-1 text-xs text-muted-foreground"
+            >
+              {NEURAL_VOICES[lang].id}
+            </span>
+          ) : null}
+
+          {voiceSelectorFor(engineChoice) === 'system-voices' && languageVoices.length > 0 ? (
             <select
               value={selectedVoiceName}
               onChange={(event) => {

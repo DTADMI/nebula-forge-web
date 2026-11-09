@@ -90,3 +90,19 @@ export function shouldAutoLoadNeuralVoice(input: NeuralAutoLoadInput): boolean {
   if (!input.cached) return false;
   return input.preference === 'neural' || input.preference === 'auto';
 }
+
+/** What the voice control must offer, given the engine that actually speaks. */
+export type VoiceSelector = 'system-voices' | 'neural-model';
+
+/**
+ * The selectable voice list follows the ENGINE, never the platform.
+ *
+ * Defect this prevents (measured in VoxForge, 2026-11-09): the toolbar listed
+ * the browser's 13 362 espeak-ng variants while the local neural voice was
+ * speaking, so the reader saw a long list, and picking a name changed nothing.
+ * With the local voice active the honest control is the model that is running,
+ * not a menu of voices that cannot be used.
+ */
+export function voiceSelectorFor(engine: NarrationEngineChoice): VoiceSelector {
+  return engine === 'neural' ? 'neural-model' : 'system-voices';
+}

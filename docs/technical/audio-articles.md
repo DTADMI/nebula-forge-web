@@ -20,6 +20,8 @@ canonique** copié depuis `ascent-legacy`.
 | Lecteur accessible en tête de note                                 | ✅ `components/blog/blog-audio-player.tsx`          |
 | Synthèse vocale du navigateur (moteur par défaut)                  | ✅ aucune génération, aucun fichier, aucun stockage |
 | Voix neuronale locale (Piper en WebAssembly, NF-AUDIO-002)         | ✅ proposée quand la voix du système est mécanique |
+| Cache audio persistant des morceaux déjà entendus                  | ✅ API Cache, borné (entrées et quota) |
+| Liste de voix qui suit le moteur actif                             | ✅ modèle affiché en local, voix système sinon |
 | Lecture : vitesse, voix, volume, tonalité                          | ✅ + mémorisés                                      |
 | Surbrillance du mot lu                                             | ✅ API CSS Custom Highlight                         |
 | Reprendre au clic sur un mot / lire la sélection                   | ✅                                                  |
@@ -177,6 +179,20 @@ StoryForge) partagent le même fichier, et `scripts/check-narration-core-sync.mj
   par un profil de navigateur persistant : voix neuronale de retour en 1,2 s,
   sans clic, et le curseur avance toujours.
 
+### Ce qui a été repris de VoxForge, et ce qui a été écarté
+
+La comparaison des deux lecteurs (9 novembre 2026) a listé six manques. Trois
+sont maintenant faits, trois sont refusés ou différés, avec leur raison.
+
+| Recommandation | Décision | Pourquoi |
+| --- | --- | --- |
+| Cache audio persistant | **fait** | Réécouter un passage resynthétisait tout : 1,1 s de calcul pour 6,6 s d'audio. Les morceaux sont gardés dans l'API Cache, clé `modèle + vitesse + hash du texte` (le texte de l'article n'est pas stocké), bornés à 240 entrées et bloqués au-delà de 85 % du quota. Mesuré au 9 novembre avec un profil persistant : première lecture 2 requêtes de synthèse, deuxième lecture du même passage **0**. |
+| Liste de voix qui suit le moteur | **fait** | VoxForge avait mesuré le défaut : 13 362 variantes espeak-ng listées alors que la voix locale parlait, donc un menu inutilisable. Quand la voix locale est active, le lecteur affiche le modèle qui tourne (`NEURAL_VOICES[lang].id`) au lieu d'un sélecteur mort (`voiceSelectorFor`, testée). |
+| Deuxième timbre français | **différé** | Un modèle `medium` pèse 63 Mo : un deuxième timbre ajoute 63 Mo au déploiement, pour un choix que personne n'a encore demandé. La place est prévue (le cache et la clé portent l'identifiant du modèle), l'ajout sera un fichier de plus dans `fetch-audio-voices.mjs`. |
+| Signets nommés | **différé** | La position est déjà mémorisée par article, ce qui couvre le besoin réel. Une liste de signets sans compte resterait locale au navigateur, donc fragile au moindre nettoyage. |
+| Lecture continue en changeant d'onglet | **refusé** | Une page statique ne peut pas continuer à parler quand on la quitte. Cela demanderait une extension ou un mini-lecteur, c'est-à-dire un autre produit. |
+| Export audio (MP3, M4B) | **refusé** | C'est exactement le stockage que NF-AUDIO-001 a écarté (246 Mo pour 133 notes, coût récurrent). Un blogue n'a pas de bibliothèque à emporter. |
+
 ### Coût et licences, dits franchement
 
 Les fichiers de voix ne sont pas commités : `scripts/fetch-audio-voices.mjs` les
@@ -202,6 +218,8 @@ modèle, donc changer de vitesse relit la phrase en cours.
   un téléchargement en échec est annoncé au lieu de laisser un bouton mort.
 - `node scripts/fetch-audio-voices.mjs --check` : les fichiers attendus sont là
   et correspondent aux empreintes.
+- `tests/unit/synthesis-cache.test.ts` : clé de cache stable, séparée par modèle,
+  vitesse et texte, sans le texte de l'article dans la clé.
 - `node scripts/check-narration-core-sync.mjs` : le moteur partagé est identique
   dans les trois hôtes (autotest inclus).
 - Mesure manuelle ci-dessus, refaite avec les fichiers réellement servis.
@@ -591,6 +609,7 @@ ignore le taux), pas dans le lecteur.
 - `lib/audio/neural-voice.ts` (téléchargement, cache, worker, inférence)
 - `lib/audio/neural-speaker.ts` (backend de lecture pour le moteur partagé)
 - `lib/audio/piper-worker.js` (worker Piper + ONNX Runtime, servi depuis `public/`)
+- `lib/audio/synthesis-cache.ts` (cache audio persistant des morceaux déjà entendus)
 - `scripts/fetch-audio-voices.mjs` (fournit et vérifie `public/audio-voices/`)
 - `lib/audio/word-tracking.ts` (carte mot -> `Range`, clic et caret)
 - `components/blog/blog-audio-player.tsx` (lecteur, contrôles avancés)

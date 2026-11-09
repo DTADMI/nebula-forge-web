@@ -16,11 +16,15 @@
  *    there is an audible gap at every sentence boundary;
  *  - a failed chunk never stops the reading: it is skipped and the failure is
  *    reported to the host, which is free to show it.
+ *  - a chunk already synthesized once is served from the persistent cache
+ *    (`synthesis-cache.ts`), so coming back to a sentence, or re-reading a note,
+ *    costs nothing.
  */
 
 import type { NarrationRequest, NarrationSpeaker } from './narration-core';
 
 import type { NeuralVoice } from './neural-voice';
+import { chunkCacheKey, readSynthChunk, writeSynthChunk } from './synthesis-cache';
 
 /** ~8 chunk audio URLs is a few megabytes of WAV; older ones are revoked. */
 const MAX_CACHED_CHUNKS = 8;
@@ -85,6 +89,23 @@ export class NeuralSpeaker implements NarrationSpeaker {
     }
   }
 
+  /**
+   * One chunk's WAV, cheapest source first: the in-page object-URL cache, then
+   * the persistent cache (a sentence already heard), then the worker.
+   *
+   * Measured 2026-11-09: synthesis is ~1.1 s for 6.6 s of audio, so a repeated
+   * sentence is a full second of silence without this.
+   */
+  private async bufferFor(text: string, rate: number): Promise<ArrayBuffer> {
+    const cacheKey = chunkCacheKey({ model: this.voice.modelId, rate, text });
+    const stored = await readSynthChunk(cacheKey);
+    if (stored) return stored;
+    const wav = await this.voice.synthesize(text, rate);
+    // Not awaited: a cache write must never delay the audio the reader is waiting for.
+    void writeSynthChunk(cacheKey, wav);
+    return wav;
+  }
+
   /** Synthesize (or reuse) one chunk as an object URL. */
   private urlFor(text: string, rate: number): Promise<string> {
     const key = this.key(text, rate);
@@ -92,8 +113,7 @@ export class NeuralSpeaker implements NarrationSpeaker {
     if (cached) return Promise.resolve(cached);
     const inFlight = this.pending.get(key);
     if (inFlight) return inFlight;
-    const promise = this.voice
-      .synthesize(text, rate)
+    const promise = this.bufferFor(text, rate)
       .then((buffer) => {
         const url = URL.createObjectURL(new Blob([buffer], { type: 'audio/x-wav' }));
         this.remember(key, url);

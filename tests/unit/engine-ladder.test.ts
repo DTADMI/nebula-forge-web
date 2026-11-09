@@ -5,6 +5,7 @@ import {
   shouldAutoLoadNeuralVoice,
   shouldOfferNeuralVoice,
   systemVoiceIsMechanical,
+  voiceSelectorFor,
 } from "@/lib/audio/engine-ladder";
 
 describe("systemVoiceIsMechanical", () => {
@@ -100,5 +101,15 @@ describe("shouldAutoLoadNeuralVoice", () => {
 
   it("never overrides a reader who chose the system voice", () => {
     expect(shouldAutoLoadNeuralVoice({ cached: true, preference: "system" })).toBe(false);
+  });
+});
+
+describe("voiceSelectorFor", () => {
+  it("lists the system voices only when the system engine speaks", () => {
+    expect(voiceSelectorFor("system")).toBe("system-voices");
+  });
+
+  it("shows the running model, not a menu of unusable names, with the local voice", () => {
+    expect(voiceSelectorFor("neural")).toBe("neural-model");
   });
 });
