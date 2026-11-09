@@ -203,7 +203,10 @@ plutôt que de livrer une voix fausse. `public/audio-voices/` est ignoré par gi
   2017), **CC BY 4.0**, attribution affichée dans le lecteur.
 - `en_US-ljspeech-medium` : LJ Speech Dataset, **domaine public**.
 - Phonémiseur `@diffusionstudio/piper-wasm` (Piper + espeak-ng) : MIT.
-- `onnxruntime-web` 1.20.0 : MIT.
+- `onnxruntime-web` 1.20.0 (trois fichiers servis) : MIT. Il n'est pas une
+dépendance npm : le paquet tirait `protobufjs`, dont le script d'installation fait
+échouer `pnpm install --frozen-lockfile` sur Vercel. Les fichiers sont téléchargés
+et vérifiés par empreinte, comme les voix.
 
 Limites assumées : 93 Mo de téléchargement à la première utilisation par langue
 (proportionné : seuls les appareils à voix mécanique le proposent) ; pas de

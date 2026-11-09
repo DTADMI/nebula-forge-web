@@ -5,10 +5,19 @@
  * Trois familles de fichiers :
  *  - les modeles de voix Piper (.onnx + .onnx.json), telecharges depuis le depot
  *    public rhasspy/piper-voices et verifies par empreinte SHA-256 ;
- *  - le phonemiseur (Piper compile en WASM, `@diffusionstudio/piper-wasm`) ;
- *  - ONNX Runtime Web (le moteur d'inference), copies depuis `node_modules`.
+ *  - le phonemiseur (Piper compile en WASM, `@diffusionstudio/piper-wasm`,
+ *    copie depuis `node_modules`) ;
+ *  - ONNX Runtime Web (le moteur d'inference), trois fichiers publies
+ *    telecharges depuis jsDelivr et verifies par empreinte.
  *
- * Pourquoi un script et pas des fichiers commites : 126 Mo de binaires dans git
+ * Le paquet npm `onnxruntime-web` n'est PAS une dependance : il tirait
+ * `protobufjs`, dont le script d'installation fait echouer
+ * `pnpm install --frozen-lockfile` (ERR_PNPM_IGNORED_BUILDS), ce qui a casse la
+ * compilation Vercel le 9 novembre 2026. Seuls trois fichiers sont utiles, et ils
+ * sont servis depuis `public/` : les telecharger et les verifier coute moins cher
+ * que la dependance.
+ *
+ * Pourquoi un script et pas des fichiers commites : 150 Mo de binaires dans git
  * grossiraient le depot pour toujours, alors que ces fichiers sont des ARTEFACTS
  * de build (regenerables, verifiables). `public/audio-voices/` est donc ignore par
  * git, et ce script tourne avant `build` et avant `dev`.
@@ -32,13 +41,14 @@ import { fileURLToPath } from 'node:url';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'public', 'audio-voices');
 const HF = 'https://huggingface.co/rhasspy/piper-voices/resolve/main';
+const ORT = 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.0/dist';
 
 const args = new Set(process.argv.slice(2));
 const CHECK_ONLY = args.has('--check');
 const FORCE = args.has('--force');
 
-/** Modeles : licence et provenance verifiees dans le MODEL_CARD de chaque voix. */
-const VOICES = [
+/** Modeles et runtime : chaque fichier distant est verifie par empreinte. */
+const REMOTE = [
   {
     file: 'fr_FR-siwis-medium.onnx',
     bytes: 63221984,
@@ -67,6 +77,33 @@ const VOICES = [
     url: `${HF}/en/en_US/ljspeech/medium/en_US-ljspeech-medium.onnx.json`,
     license: 'domaine public (LJ Speech)',
   },
+
+  {
+    // ONNX Runtime Web n'est pas importe comme paquet : seuls ces trois fichiers
+    // publies sont servis, donc ils sont telecharges et verifies comme les voix.
+    // Le paquet npm tirait `protobufjs`, dont le script d'installation fait
+    // echouer `pnpm install --frozen-lockfile` (ERR_PNPM_IGNORED_BUILDS) : la
+    // compilation Vercel est tombee dessus le 9 novembre 2026.
+    file: 'ort.wasm.min.js',
+    bytes: 49026,
+    sha256: 'f095f43790d87198e41401e1170f5a1c1c9cf028610a9b179e3abe6f6be8dbef',
+    url: `${ORT}/ort.wasm.min.js`,
+    license: 'MIT (onnxruntime-web 1.20.0)',
+  },
+  {
+    file: 'ort-wasm-simd-threaded.wasm',
+    bytes: 11241642,
+    sha256: '704f51767fe3e11443aac6b5509c8654688e4cea3d988f96a069390b6eccbabc',
+    url: `${ORT}/ort-wasm-simd-threaded.wasm`,
+    license: 'MIT (onnxruntime-web 1.20.0)',
+  },
+  {
+    file: 'ort-wasm-simd-threaded.mjs',
+    bytes: 24618,
+    sha256: 'b58de73c7b47b86290578489c6b5b16ade5d237cd5f340f0776a219bb833bd04',
+    url: `${ORT}/ort-wasm-simd-threaded.mjs`,
+    license: 'MIT (onnxruntime-web 1.20.0)',
+  },
 ];
 
 /** Copie depuis node_modules : verifiee par taille, pas par empreinte (paquets). */
@@ -85,21 +122,6 @@ const PACKAGES = [
     file: 'piper_phonemize.data',
     from: '@diffusionstudio/piper-wasm/build/piper_phonemize.data',
     minBytes: 10_000_000,
-  },
-  {
-    file: 'ort.wasm.min.js',
-    from: 'onnxruntime-web/dist/ort.wasm.min.js',
-    minBytes: 10_000,
-  },
-  {
-    file: 'ort-wasm-simd-threaded.wasm',
-    from: 'onnxruntime-web/dist/ort-wasm-simd-threaded.wasm',
-    minBytes: 1_000_000,
-  },
-  {
-    file: 'ort-wasm-simd-threaded.mjs',
-    from: 'onnxruntime-web/dist/ort-wasm-simd-threaded.mjs',
-    minBytes: 1_000,
   },
   {
     // Le worker vit dans lib/ pour rester la source unique, et il est servi depuis
@@ -212,7 +234,7 @@ async function main() {
     lines.push(`${MESSAGES.copy} ${entry.file} (${human(sourceSize)})`);
   }
 
-  for (const entry of VOICES) {
+  for (const entry of REMOTE) {
     if (!FORCE && (await verifyModel(entry))) {
       lines.push(`${MESSAGES.skip} ${entry.file} (${human(entry.bytes)})`);
       continue;
@@ -239,7 +261,7 @@ async function main() {
       '',
       '| Fichier | Provenance | Licence |',
       '| --- | --- | --- |',
-      ...VOICES.map(
+      ...REMOTE.map(
         (entry) => `| \`${entry.file}\` | ${entry.url} | ${entry.license} |`,
       ),
       '| `piper_phonemize.*` | @diffusionstudio/piper-wasm (Piper + espeak-ng) | MIT |',
