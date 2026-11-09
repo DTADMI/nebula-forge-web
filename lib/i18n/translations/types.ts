@@ -1256,6 +1256,13 @@ export interface AudioTranslations {
   engineSystem: string;
   engineNeural: string;
   neuralNoPitch: string;
+  bookmarks: string;
+  addBookmark: string;
+  noBookmarks: string;
+  bookmarkJump: string;
+  removeBookmark: string;
+  bookmarkAdded: string;
+  bookmarkTooltip: string;
 }
 
 export interface Translations {

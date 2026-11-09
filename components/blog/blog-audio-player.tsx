@@ -3,6 +3,8 @@
 import * as React from 'react';
 import {
   ArrowDownToLine,
+  Bookmark,
+  BookmarkPlus,
   ChevronDown,
   ChevronUp,
   Headphones,
@@ -14,6 +16,7 @@ import {
   SkipBack,
   SkipForward,
   Sparkles,
+  Trash2,
   Type,
   Volume2,
 } from 'lucide-react';
@@ -37,6 +40,14 @@ import {
   neuralVoiceSupported,
 } from '@/lib/audio/neural-voice';
 import { NeuralSpeaker } from '@/lib/audio/neural-speaker';
+import {
+  addBookmark,
+  createBookmark,
+  readBookmarks,
+  removeBookmark,
+  writeBookmarks,
+  type AudioBookmark,
+} from '@/lib/audio/bookmarks';
 import { cn } from '@/lib/utils';
 
 export interface BlogAudioPlayerProps {
@@ -85,6 +96,13 @@ const LABEL_KEYS = {
   engineSystem: '',
   engineNeural: '',
   neuralNoPitch: '',
+  bookmarks: '',
+  addBookmark: '',
+  noBookmarks: '',
+  bookmarkJump: '',
+  removeBookmark: '',
+  bookmarkAdded: '',
+  bookmarkTooltip: '',
   restart: '',
   follow: '',
   shortcuts: '',
@@ -227,6 +245,7 @@ export function BlogAudioPlayer({
   const neuralVoiceRef = React.useRef<NeuralVoice | null>(null);
   const neuralSpeakerRef = React.useRef<NeuralSpeaker | null>(null);
   const engineChoiceRef = React.useRef<'system' | 'neural'>('system');
+  const bookmarksRef = React.useRef<AudioBookmark[]>([]);
   const followRef = React.useRef(true);
   const lineFocusRef = React.useRef(false);
   const sleepStopRef = React.useRef(false);
@@ -253,6 +272,8 @@ export function BlogAudioPlayer({
   const [neuralProgress, setNeuralProgress] = React.useState(0);
   const [neuralError, setNeuralError] = React.useState<string | null>(null);
   const [enginePreference, setEnginePreference] = React.useState<EnginePreference>('auto');
+  const [bookmarks, setBookmarks] = React.useState<AudioBookmark[]>([]);
+  const [bookmarkNotice, setBookmarkNotice] = React.useState(false);
   // Voices load asynchronously: `getVoices()` is empty on the first call, and
   // some browsers (Brave, LibreWolf, Mullvad) never expose any voice at all for
   // anti-fingerprinting reasons. We only warn after a grace period, so the
@@ -449,6 +470,51 @@ export function BlogAudioPlayer({
       neuralSpeakerRef.current = null;
     };
   }, [lang, startNeuralVoice]);
+
+  // Bookmarks are per note and local only (NF-UX-013). Read after mount, from a
+  // timer, so the server render and the first client render still agree.
+  const applyBookmarks = React.useCallback((next: AudioBookmark[]) => {
+    bookmarksRef.current = next;
+    setBookmarks(next);
+    const key = storageKeyRef.current ?? '';
+    if (key) writeBookmarks(key, next);
+  }, []);
+
+  React.useEffect(() => {
+    const key = storageKey ?? '';
+    if (!key) return;
+    const timer = window.setTimeout(() => {
+      bookmarksRef.current = readBookmarks(key);
+      setBookmarks(bookmarksRef.current);
+    }, 0);
+    return () => window.clearTimeout(timer);
+  }, [storageKey]);
+
+  const bookmarkHere = React.useCallback(() => {
+    const engine = engineRef.current;
+    const key = storageKeyRef.current ?? '';
+    if (!engine || !key) return;
+    const chunk = engine.chunks[engine.index];
+    const entry = createBookmark({
+      chunk: engine.index,
+      wordOffset: engine.wordOffset,
+      excerpt: chunk ? chunk.text : '',
+    });
+    applyBookmarks(addBookmark(bookmarksRef.current, entry));
+    setBookmarkNotice(true);
+    window.setTimeout(() => setBookmarkNotice(false), 2200);
+  }, [applyBookmarks]);
+
+  const jumpToBookmark = React.useCallback((bookmark: AudioBookmark) => {
+    engineRef.current?.play(bookmark.chunk, bookmark.wordOffset);
+  }, []);
+
+  const deleteBookmark = React.useCallback(
+    (id: string) => {
+      applyBookmarks(removeBookmark(bookmarksRef.current, id));
+    },
+    [applyBookmarks],
+  );
 
   // Which platform voice family this device offers, so the decision below is a
   // pure function (unit tested) instead of a condition buried in JSX.
@@ -1221,6 +1287,59 @@ export function BlogAudioPlayer({
                 {L.reset}
               </button>
             </div>
+          </div>
+
+          <div className="flex flex-col gap-2 sm:col-span-2 lg:col-span-4">
+            <span className="flex flex-wrap items-center gap-1.5 text-xs font-medium text-muted-foreground">
+              <Bookmark aria-hidden="true" className="h-3.5 w-3.5" />
+              {L.bookmarks}
+              {bookmarks.length > 0 ? ` (${bookmarks.length})` : ''}
+            </span>
+            <div className="flex flex-wrap items-center gap-2">
+              <button
+                type="button"
+                data-testid="audio-bookmark-add"
+                onClick={bookmarkHere}
+                title={L.bookmarkTooltip}
+                className={cn(fieldClass, 'inline-flex h-8 items-center gap-1.5 hover:bg-muted')}
+              >
+                <BookmarkPlus aria-hidden="true" className="h-3.5 w-3.5" />
+                {L.addBookmark}
+              </button>
+              {bookmarkNotice ? (
+                <span role="status" className="text-xs text-primary">
+                  {L.bookmarkAdded}
+                </span>
+              ) : null}
+            </div>
+            {bookmarks.length > 0 ? (
+              <ul data-testid="audio-bookmarks" className="flex flex-col gap-1">
+                {bookmarks.map((bookmark) => (
+                  <li key={bookmark.id} className="flex min-w-0 items-center gap-1">
+                    <button
+                      type="button"
+                      onClick={() => jumpToBookmark(bookmark)}
+                      title={L.bookmarkJump}
+                      className="min-w-0 flex-1 truncate rounded px-1 py-0.5 text-left text-xs text-foreground hover:bg-muted hover:text-primary"
+                    >
+                      <span className="font-mono tabular-nums text-muted-foreground">{bookmark.chunk + 1}</span>{' '}
+                      {bookmark.excerpt}
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => deleteBookmark(bookmark.id)}
+                      aria-label={L.removeBookmark}
+                      title={L.removeBookmark}
+                      className="shrink-0 rounded p-1 text-muted-foreground hover:bg-muted hover:text-destructive"
+                    >
+                      <Trash2 aria-hidden="true" className="h-3.5 w-3.5" />
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p className="text-xs text-muted-foreground">{L.noBookmarks}</p>
+            )}
           </div>
 
           <div className="sm:col-span-2 lg:col-span-3">

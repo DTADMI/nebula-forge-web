@@ -22,6 +22,7 @@ canonique** copié depuis `ascent-legacy`.
 | Voix neuronale locale (Piper en WebAssembly, NF-AUDIO-002)         | ✅ proposée quand la voix du système est mécanique |
 | Cache audio persistant des morceaux déjà entendus                  | ✅ API Cache, borné (entrées et quota) |
 | Liste de voix qui suit le moteur actif                             | ✅ modèle affiché en local, voix système sinon |
+| Signets locaux (marquer, reprendre, retirer)                       | ✅ par note, dans le navigateur seulement |
 | Lecture : vitesse, voix, volume, tonalité                          | ✅ + mémorisés                                      |
 | Surbrillance du mot lu                                             | ✅ API CSS Custom Highlight                         |
 | Reprendre au clic sur un mot / lire la sélection                   | ✅                                                  |
@@ -160,6 +161,21 @@ dupliquer la logique de lecture. Les trois hôtes (NFW, Ascent Legacy,
 StoryForge) partagent le même fichier, et `scripts/check-narration-core-sync.mjs`
 échoue si une copie diverge.
 
+### Signets : plusieurs repères par note (NF-UX-013)
+
+Le lecteur mémorisait une seule position par note, ce qui ne suffit pas quand on
+étudie un texte : on veut retrouver la définition, puis le contre-argument, puis le
+passage à citer. Le panneau d'options porte donc « Marquer cet endroit », une liste
+des signets de la note (numéro de phrase et début de la phrase), la reprise au clic
+et le retrait.
+
+Contraintes tenues : rien ne quitte l'appareil, la liste est bornée à 50 entrées par
+note, un signet reposé au même endroit le remplace au lieu de le dupliquer, et une
+donnée illisible en stockage est ignorée au lieu de casser le lecteur. Les
+opérations sont des fonctions pures (`lib/audio/bookmarks.ts`), testées
+unitairement ; l'e2e (Chromium, Firefox, WebKit) vérifie création, persistance après
+rechargement et retrait.
+
 ### Trois pannes silencieuses trouvées en chemin
 
 - **La CSP refusait le média.** Sans directive `media-src`, le navigateur
@@ -189,7 +205,7 @@ sont maintenant faits, trois sont refusés ou différés, avec leur raison.
 | Cache audio persistant | **fait** | Réécouter un passage resynthétisait tout : 1,1 s de calcul pour 6,6 s d'audio. Les morceaux sont gardés dans l'API Cache, clé `modèle + vitesse + hash du texte` (le texte de l'article n'est pas stocké), bornés à 240 entrées et bloqués au-delà de 85 % du quota. Mesuré au 9 novembre avec un profil persistant : première lecture 2 requêtes de synthèse, deuxième lecture du même passage **0**. |
 | Liste de voix qui suit le moteur | **fait** | VoxForge avait mesuré le défaut : 13 362 variantes espeak-ng listées alors que la voix locale parlait, donc un menu inutilisable. Quand la voix locale est active, le lecteur affiche le modèle qui tourne (`NEURAL_VOICES[lang].id`) au lieu d'un sélecteur mort (`voiceSelectorFor`, testée). |
 | Deuxième timbre français | **différé** | Un modèle `medium` pèse 63 Mo : un deuxième timbre ajoute 63 Mo au déploiement, pour un choix que personne n'a encore demandé. La place est prévue (le cache et la clé portent l'identifiant du modèle), l'ajout sera un fichier de plus dans `fetch-audio-voices.mjs`. |
-| Signets nommés | **différé** | La position est déjà mémorisée par article, ce qui couvre le besoin réel. Une liste de signets sans compte resterait locale au navigateur, donc fragile au moindre nettoyage. |
+| Signets locaux | **fait** | La position mémorisée ne suffit pas à qui étudie une note : il faut plusieurs repères. `lib/audio/bookmarks.ts` (opérations pures, testées), 50 signets par note, stockés dans le navigateur, avec reprise et retrait. Aucun compte, aucun envoi : vider les données du site les efface, et c'est dit dans l'interface. |
 | Lecture continue en changeant d'onglet | **refusé** | Une page statique ne peut pas continuer à parler quand on la quitte. Cela demanderait une extension ou un mini-lecteur, c'est-à-dire un autre produit. |
 | Export audio (MP3, M4B) | **refusé** | C'est exactement le stockage que NF-AUDIO-001 a écarté (246 Mo pour 133 notes, coût récurrent). Un blogue n'a pas de bibliothèque à emporter. |
 

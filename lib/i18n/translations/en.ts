@@ -1255,6 +1255,15 @@ const en: Translations = {
     engineSystem: "System voice",
     engineNeural: "Local neural voice",
     neuralNoPitch: "The neural voice has no pitch control.",
+    bookmarks: "Bookmarks",
+    addBookmark: "Mark this spot",
+    noBookmarks: "No bookmark on this note yet: mark the spot you want to come back to.",
+    bookmarkJump: "Resume reading here",
+    removeBookmark: "Remove this bookmark",
+    bookmarkAdded: "Bookmark added.",
+    bookmarkTooltip:
+      "Saves the current sentence so you can come back to it. Bookmarks stay in this browser, nothing is sent.",
+
     voice: "Reading voice",
     voiceAuto: "Automatic voice",
     restart: "Restart",

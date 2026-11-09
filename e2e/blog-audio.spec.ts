@@ -235,6 +235,40 @@ test.describe("Local neural voice (NF-AUDIO-002)", () => {
   });
 });
 
+test.describe("Bookmarks stay on the device (NF-UX-013)", () => {
+  test("a mark is created, survives a reload and can be removed", async ({ page }) => {
+    await page.goto("/blog/langue-nationale-glottophobie-accents-quebec", {
+      waitUntil: "domcontentloaded",
+    });
+    const player = page.getByTestId("blog-audio-player");
+    await player.waitFor({ state: "visible", timeout: 15000 });
+    await player.locator("summary").click();
+
+    const list = player.getByTestId("audio-bookmarks");
+    await expect(list).toHaveCount(0);
+    await player.getByTestId("audio-bookmark-add").click();
+    await expect(list.locator("li")).toHaveCount(1);
+
+    // Local only: the mark lives in this browser's storage, nothing is sent.
+    const keys = await page.evaluate(() =>
+      Object.keys(window.localStorage).filter((key) => key.startsWith("nf-audio-bookmarks")),
+    );
+    expect(keys.length).toBeGreaterThan(0);
+
+    await page.reload({ waitUntil: "domcontentloaded" });
+    const reloaded = page.getByTestId("blog-audio-player");
+    await reloaded.waitFor({ state: "visible", timeout: 15000 });
+    await reloaded.locator("summary").click();
+    await expect(reloaded.getByTestId("audio-bookmarks").locator("li")).toHaveCount(1);
+
+    await reloaded
+      .getByTestId("audio-bookmarks")
+      .getByRole("button", { name: /retirer|remove/i })
+      .click();
+    await expect(reloaded.getByTestId("audio-bookmarks")).toHaveCount(0);
+  });
+});
+
 test.describe("Blog narration player fits a 320px viewport", () => {
   test("no clipping and no horizontal overflow at 320px", async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 568 });
