@@ -24,7 +24,7 @@ import {
 import { useI18n } from '@/lib/i18n/provider';
 import { countSpeechWords, splitIntoSpeechChunksWithWordIndex } from '@/lib/audio/plain-text';
 import { NarrationEngine, type NarrationMode } from '@/lib/audio/narration-core';
-import { bestVoiceFamily, curateVoices, pickVoice } from '@/lib/audio/voice-catalog';
+import { bestVoiceFamily, curateVoices, pickVoice, voiceOptionsFor } from '@/lib/audio/voice-catalog';
 import {
   chooseNarrationEngine,
   shouldAutoLoadNeuralVoice,
@@ -313,6 +313,18 @@ export function BlogAudioPlayer({
     () => curateVoices(voices, lang),
     [voices, lang],
   );
+  // The selectable list follows the ENGINE, and the rule lives in one tested
+  // function (`voiceOptionsFor`, ported from VoxForge): browser voices are useless
+  // while the local model speaks, and a menu of 13 000 espeak variants is not a
+  // choice.
+  const localOptions = React.useMemo(
+    () => voiceOptionsFor('local', { models: neuralModels(lang).map((model) => ({ id: model.id, label: model.label })) }),
+    [lang],
+  );
+  const systemOptions = React.useMemo(
+    () => voiceOptionsFor('system', { browserVoices: voices, lang: lang === 'en' ? 'en' : 'fr' }),
+    [voices, lang],
+  );
   // The voice the engine will actually use. A saved name that is no longer
   // offered (curated out of the Linux espeak soup) must not leave the selector
   // on a value with no matching option, so the displayed value is derived
@@ -439,7 +451,17 @@ export function BlogAudioPlayer({
     void voice
       .load(({ loaded, total }) => setNeuralProgress(total ? Math.min(1, loaded / total) : 0))
       .then(() => {
-        const speaker = new NeuralSpeaker(voice, { onError: (message) => setNeuralError(message) });
+        const speaker = new NeuralSpeaker(voice, {
+          // Never a silent degradation: a synthesis that fails mid-article used to
+          // be skipped chunk after chunk, so the reader "read" the whole note with
+          // no sound and no message. Now the reading stops and the interface says
+          // what happened, with the retry that already exists.
+          onError: (message) => {
+            setNeuralError(message);
+            setNeuralStatus('error');
+            engineRef.current?.pause();
+          },
+        });
         neuralSpeakerRef.current?.dispose();
         neuralSpeakerRef.current = speaker;
         speaker.unlock();
@@ -865,6 +887,10 @@ export function BlogAudioPlayer({
         case 'L':
           setLineFocus((value) => !value);
           break;
+        case 'b':
+        case 'B':
+          bookmarkHere();
+          break;
         case 'Home':
           event.preventDefault();
           engine.restart();
@@ -1141,9 +1167,9 @@ export function BlogAudioPlayer({
                 data-testid="audio-neural-voice"
                 className={cn(fieldClass, 'h-9 max-w-44')}
               >
-                {neuralModels(lang).map((model) => (
-                  <option key={model.id} value={model.id}>
-                    {model.label}
+                {localOptions.map((option) => (
+                  <option key={option.value} value={option.value}>
+                    {option.label}
                   </option>
                 ))}
               </select>
@@ -1168,9 +1194,9 @@ export function BlogAudioPlayer({
               aria-label={L.voice}
               className={cn(fieldClass, 'h-9 max-w-36')}
             >
-              {languageVoices.map((voice) => (
-                <option key={voice.name} value={voice.name}>
-                  {voice.name}
+              {systemOptions.map((option) => (
+                <option key={option.value} value={option.value}>
+                  {option.label}
                 </option>
               ))}
             </select>

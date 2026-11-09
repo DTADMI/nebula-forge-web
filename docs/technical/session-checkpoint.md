@@ -109,7 +109,8 @@ entre ces vingt-sept notes.
 Etat de la voix neuronale locale (NF-AUDIO-002) et du lecteur, pour reprendre sans
 relire le fil.
 
-**Fait** : voix Piper en WebAssembly (93 Mo telecharges une fois, caches), echelle
+**Fait** : liste de voix issue d'une seule fonction testee (`voiceOptionsFor`), echec
+de synthese annonce au lieu d'etre saute en silence, voix Piper en WebAssembly (93 Mo telecharges une fois, caches), echelle
 systeme -> locale -> systeme, retour automatique de la voix apres redemarrage, cache
 audio persistant des morceaux entendus, liste de voix qui suit le moteur, deux
 timbres francais avec un telechargement par voix choisie, signets locaux par note,
@@ -117,12 +118,12 @@ date de publication lue en UTC (l'erreur d'hydratation React #418 venait de la).
 
 **Reste ouvert**
 
-1. **Porter la voix neuronale dans VoxForge** (extension et Pocket) : c'est la seule
-   facon d'y supprimer le serveur `localhost:5100` dont l'absence produit « Piper
-   offline ». Pieces a copier : `lib/audio/{neural-voice,neural-speaker,synthesis-cache}.ts`,
-   `lib/audio/piper-worker.js`, `scripts/fetch-audio-voices.mjs`. Le catalogue de
-   voix de VoxForge (`shared/tts/voice-catalog.ts`) est deja en avance sur celui de
-   NFW (`voiceOptionsFor`, `heardQuality`) : a synchroniser dans le meme geste.
+1. **Porter la voix neuronale dans VoxForge** : **Pocket est fait** (moteur local,
+   telechargement sur consentement, lecture hors ligne verifiee). Reste l'extension :
+   un service worker MV3 ne peut pas heberger le moteur (mesure), l'hote doit etre un
+   document hors ecran (Chromium seul) ou une page d'extension (portable). Le
+   catalogue de voix est desormais synchronise dans les deux sens (`voiceOptionsFor`,
+   `heardQuality` cote NFW).
 2. ~~Controle de la progression par phrase~~ : **refuse apres analyse**. Decouper plus
    fin pour le backend local changerait le nombre de morceaux, or l'index de morceau
    EST l'unite de stockage de la position memorisee et des signets : un decoupage qui

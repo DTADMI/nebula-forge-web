@@ -1275,7 +1275,7 @@ const en: Translations = {
     follow: "Follow reading (auto-scroll)",
     shortcuts: "Keyboard shortcuts",
     clickToRead: "Click a word in the text to resume reading from there; while playing, a click pauses.",
-    shortcutsHint: "Space: play/pause · ← →: sentence · ↑ ↓: speed · F: follow · Home: restart",
+    shortcutsHint: "Space: play/pause · ← →: sentence · ↑ ↓: speed · F: follow · L: focus · B: bookmark · Home: restart",
     options: "Options and reading comfort",
     sleep: "Sleep timer",
     sleepOff: "Off",

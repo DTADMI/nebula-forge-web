@@ -162,6 +162,17 @@ dupliquer la logique de lecture. Les trois hôtes (NFW, Ascent Legacy,
 StoryForge) partagent le même fichier, et `scripts/check-narration-core-sync.mjs`
 échoue si une copie diverge.
 
+### La liste de voix vient d'une seule fonction (portée depuis VoxForge)
+
+NFW construisait sa liste de voix à deux endroits (les voix du navigateur pour le
+moteur système, les modèles livrés pour le moteur local). VoxForge avait déjà
+mesuré le défaut que cela produit : un sélecteur listant 13 362 variantes espeak-ng
+alors qu'un modèle Piper parlait, où choisir un nom ne changeait rien. La règle est
+maintenant une fonction pure, `voiceOptionsFor(engine, sources)`, avec
+`heardQuality` : le lecteur ne peut plus offrir une voix que le moteur actif ne sait
+pas dire, et le libellé affiché porte la langue. Testée unitairement (liste locale,
+liste système classée et bornée, liste vide plutôt qu'inventée).
+
 ### Signets : plusieurs repères par note (NF-UX-013)
 
 Le lecteur mémorisait une seule position par note, ce qui ne suffit pas quand on
@@ -211,7 +222,7 @@ Mesures du 9 novembre (profil persistant, page française, réseau local) :
 Le coût est assumé et borné : il est côté déploiement, pas côté lecteur, et un
 lecteur qui ne change jamais de voix ne télécharge jamais la seconde.
 
-### Trois pannes silencieuses trouvées en chemin
+### Quatre pannes silencieuses trouvées en chemin
 
 - **La CSP refusait le média.** Sans directive `media-src`, le navigateur
   retombe sur `default-src 'self'` et **refuse les URL `blob:`** : la voix se
@@ -221,6 +232,12 @@ lecteur qui ne change jamais de voix ne télécharge jamais la seconde.
   remplaçait la barre de progression alors qu'une voix locale était chargée et
   jouait. Une voix locale est une vraie voix : l'avis est supprimé dès qu'elle
   est prête.
+- **Une synthèse qui échoue en cours de lecture était sautée en silence** (9
+  novembre 2026). Le repli « un morceau raté n'arrête pas la lecture » était juste
+  pour un plantage isolé, faux pour un moteur mort : le lecteur traversait toute la
+  note sans un son et sans un mot. Désormais l'erreur est montrée, la lecture
+  s'arrête, et le bouton de reprise déjà présent relance le chargement (garde :
+  `tests/unit/neural-speaker.test.ts`).
 - **La voix « revenait robotique » après un redémarrage** (signalé le
   9 novembre 2026, alors que la voix neuronale avait bien été entendue). La
   préférence était enregistrée, mais l'activation exigeait un clic à chaque

@@ -116,3 +116,67 @@ export function bestVoiceFamily(voices: readonly VoiceLike[], lang: 'fr' | 'en')
 export function onlyMechanicalVoices(voices: readonly VoiceLike[], lang: 'fr' | 'en'): boolean {
   return bestVoiceFamily(voices, lang) === 'espeak';
 }
+
+/** The quality a reader will actually hear, once the best voice is chosen. */
+export type VoiceQuality = 'neural' | 'mechanical' | 'unknown';
+
+export function heardQuality(voices: readonly VoiceLike[], lang: 'fr' | 'en'): VoiceQuality {
+  const family = bestVoiceFamily(voices, lang);
+  if (family === 'neural') return 'neural';
+  if (family === 'espeak') return 'mechanical';
+  return 'unknown';
+}
+
+/**
+ * One entry of a voice selector, whatever engine is chosen.
+ *
+ * WHY THIS IS SHARED (ported from VoxForge, 2026-11-09)
+ * The player used to build its list inline: the browser voices when the system
+ * engine spoke, the shipped model when the local one did. Two places to get wrong,
+ * and VoxForge had measured the failure: a selector listing 13 362 espeak-ng
+ * variants while a Piper model was speaking, where picking a name changed nothing.
+ * The list must follow the ENGINE, and both hosts should derive it the same way.
+ */
+export interface VoiceOption {
+  /** What is stored: a model id for the local engine, a voice name for the system. */
+  value: string;
+  /** What the reader sees. */
+  label: string;
+  /** Where it comes from, so the list cannot lie about itself. */
+  source: 'local' | 'browser';
+}
+
+export interface VoiceOptionSources {
+  /** Shipped local models, in the order they should appear. */
+  models?: readonly { id: string; label: string }[];
+  /** Browser voices, already shaped like `SpeechSynthesisVoice`. */
+  browserVoices?: readonly VoiceLike[];
+  /** Language used to rank and filter the browser voices. */
+  lang?: 'fr' | 'en';
+  /** Cap for the browser list; a `<select>` with hundreds of options is dead. */
+  limit?: number;
+}
+
+/**
+ * The options a selector must offer for the engine that actually speaks.
+ *
+ * `local` returns the shipped models and nothing else: browser voices are useless
+ * there. Any other value returns the ranked, capped browser voices. The function is
+ * pure, so this contract is unit tested instead of being rediscovered in JSX.
+ */
+export function voiceOptionsFor(engine: 'local' | 'system', sources: VoiceOptionSources = {}): VoiceOption[] {
+  if (engine === 'local') {
+    return (sources.models ?? []).map((model) => ({
+      value: model.id,
+      label: model.label,
+      source: 'local' as const,
+    }));
+  }
+  return curateVoices(sources.browserVoices ?? [], sources.lang ?? 'fr', sources.limit ?? 24).map(
+    (voice) => ({
+      value: voice.name,
+      label: `${voice.name} (${voice.lang})`,
+      source: 'browser' as const,
+    }),
+  );
+}

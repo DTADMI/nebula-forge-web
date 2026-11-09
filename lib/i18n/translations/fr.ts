@@ -1288,7 +1288,7 @@ const fr: Translations = {
     follow: "Suivre la lecture (défilement automatique)",
     shortcuts: "Raccourcis clavier",
     clickToRead: "Cliquez un mot du texte pour reprendre la lecture à partir de là ; pendant la lecture, un clic met en pause.",
-    shortcutsHint: "Espace : lecture/pause · ← → : phrase · ↑ ↓ : vitesse · F : suivi · Début : recommencer",
+    shortcutsHint: "Espace : lecture/pause · ← → : phrase · ↑ ↓ : vitesse · F : suivi · L : focus · B : signet · Début : recommencer",
     options: "Options et confort de lecture",
     sleep: "Minuteur de sommeil",
     sleepOff: "Désactivé",
