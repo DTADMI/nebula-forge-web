@@ -104,6 +104,38 @@ entre ces vingt-sept notes.
   trois commandes. **Revue humaine obligatoire** : l'agent ne peut pas confirmer
   ces pages, et la constitution interdit d'ecrire un lien non ouvert.
 
+## Reste à faire : lecture audio (2026-11-09)
+
+Etat de la voix neuronale locale (NF-AUDIO-002) et du lecteur, pour reprendre sans
+relire le fil.
+
+**Fait et deploye** (`www.nebulaforge.ca`, deploiement `4pgxar4j6`) : voix Piper en
+WebAssembly (93 Mo telecharges une fois, caches), echelle systeme -> locale ->
+systeme, retour automatique de la voix apres redemarrage, cache audio persistant des
+morceaux entendus, liste de voix qui suit le moteur, modele affiche avec sa licence,
+signets locaux par note, date de publication lue en UTC (l'erreur d'hydratation
+React #418 venait de la).
+
+**Reste ouvert**
+
+1. **Deuxieme timbre francais** (par exemple `fr_FR-tom-medium`) : differe, cout de
+   63 Mo par modele dans le deploiement. Condition de reprise : une demande reelle
+   d'un lecteur, ou un modele `low` nettement plus leger qui sonne aussi bien. Le
+   brancher = une entree dans `scripts/fetch-audio-voices.mjs`, une ligne dans
+   `NEURAL_VOICES`, et le selecteur suit (`voiceSelectorFor` deja en place).
+2. **Porter la voix neuronale dans VoxForge** (extension et Pocket) : c'est la seule
+   facon d'y supprimer le serveur `localhost:5100` dont l'absence produit « Piper
+   offline ». Pieces a copier : `lib/audio/{neural-voice,neural-speaker,synthesis-cache}.ts`,
+   `lib/audio/piper-worker.js`, `scripts/fetch-audio-voices.mjs`. Le catalogue de
+   voix de VoxForge (`shared/tts/voice-catalog.ts`) est deja en avance sur celui de
+   NFW (`voiceOptionsFor`, `heardQuality`) : a synchroniser dans le meme geste.
+3. **Controle de la progression par phrase** : un morceau dure 17 a 22 s avec la voix
+   neuronale, donc le curseur saute rarement. Piste : decouper plus fin pour le
+   backend local (`DEFAULT_MAX_CHUNK_LENGTH` plus bas quand la prelecture suffit).
+
+**Refuse, avec la raison ecrite** : lecture continue hors page (autre produit),
+export MP3/M4B (le stockage que NF-AUDIO-001 a ecarte).
+
 ## Pièges connus
 
 - **Trois verifications avant chaque build (2026-10-28).** Sur chaque brouillon
