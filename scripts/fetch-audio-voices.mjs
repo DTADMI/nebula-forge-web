@@ -79,6 +79,22 @@ const REMOTE = [
   },
 
   {
+    // Deuxieme timbre francais (NF-AUDIO-002) : autre voix, meme licence. Il n'est
+    // telecharge que si le lecteur le choisit dans le lecteur.
+    file: 'fr_FR-tom-medium.onnx',
+    bytes: 63511038,
+    sha256: 'bf65074ccdeeeeaa832e75edb1c0a513c01c9a972bdf085ff8a6e71ea234fd41',
+    url: `${HF}/fr/fr_FR/tom/medium/fr_FR-tom-medium.onnx`,
+    license: 'CC BY 4.0 (donnees SIWIS)',
+  },
+  {
+    file: 'fr_FR-tom-medium.onnx.json',
+    bytes: 4959,
+    sha256: '2f7f885ad5a0aad802e3cc24e4f57239febdcb142b4876de5d238094674361cc',
+    url: `${HF}/fr/fr_FR/tom/medium/fr_FR-tom-medium.onnx.json`,
+    license: 'CC BY 4.0 (donnees SIWIS)',
+  },
+  {
     // ONNX Runtime Web n'est pas importe comme paquet : seuls ces trois fichiers
     // publies sont servis, donc ils sont telecharges et verifies comme les voix.
     // Le paquet npm tirait `protobufjs`, dont le script d'installation fait

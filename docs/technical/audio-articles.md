@@ -23,6 +23,7 @@ canonique** copié depuis `ascent-legacy`.
 | Cache audio persistant des morceaux déjà entendus                  | ✅ API Cache, borné (entrées et quota) |
 | Liste de voix qui suit le moteur actif                             | ✅ modèle affiché en local, voix système sinon |
 | Signets locaux (marquer, reprendre, retirer)                       | ✅ par note, dans le navigateur seulement |
+| Deux timbres français, un téléchargement par voix choisie          | ✅ Siwis et Tom, choix mémorisé |
 | Lecture : vitesse, voix, volume, tonalité                          | ✅ + mémorisés                                      |
 | Surbrillance du mot lu                                             | ✅ API CSS Custom Highlight                         |
 | Reprendre au clic sur un mot / lire la sélection                   | ✅                                                  |
@@ -176,6 +177,28 @@ opérations sont des fonctions pures (`lib/audio/bookmarks.ts`), testées
 unitairement ; l'e2e (Chromium, Firefox, WebKit) vérifie création, persistance après
 rechargement et retrait.
 
+### Deux timbres, un seul téléchargement (9 novembre 2026)
+
+Une voix unique n'est pas un choix. Deux timbres français sont donc livrés :
+`fr_FR-siwis-medium` (par défaut) et `fr_FR-tom-medium`, tous deux sous CC BY 4.0
+(données SIWIS). Le sélecteur de voix suit le moteur : il liste les modèles
+disponibles, et **choisir un modèle le télécharge au moment du choix**, avec la
+progression déjà en place. Le phonémiseur et le moteur d'inférence ne sont
+téléchargés qu'une fois, quel que soit le nombre de voix.
+
+Mesures du 9 novembre (profil persistant, page française, réseau local) :
+
+| Mesure | Valeur |
+| --- | --- |
+| Première voix chargée (Siwis) | 1,38 s |
+| Bascule vers Tom | 1,34 s (téléchargement + session) |
+| Après redémarrage du navigateur | Tom rechargé seul en 1,26 s, sans clic |
+| Lecture après bascule | audio joué, curseur qui avance |
+| Taille des artefacts de build | 211 Mo (4 modèles + phonémiseur + runtime) |
+
+Le coût est assumé et borné : il est côté déploiement, pas côté lecteur, et un
+lecteur qui ne change jamais de voix ne télécharge jamais la seconde.
+
 ### Trois pannes silencieuses trouvées en chemin
 
 - **La CSP refusait le média.** Sans directive `media-src`, le navigateur
@@ -204,7 +227,7 @@ sont maintenant faits, trois sont refusés ou différés, avec leur raison.
 | --- | --- | --- |
 | Cache audio persistant | **fait** | Réécouter un passage resynthétisait tout : 1,1 s de calcul pour 6,6 s d'audio. Les morceaux sont gardés dans l'API Cache, clé `modèle + vitesse + hash du texte` (le texte de l'article n'est pas stocké), bornés à 240 entrées et bloqués au-delà de 85 % du quota. Mesuré au 9 novembre avec un profil persistant : première lecture 2 requêtes de synthèse, deuxième lecture du même passage **0**. |
 | Liste de voix qui suit le moteur | **fait** | VoxForge avait mesuré le défaut : 13 362 variantes espeak-ng listées alors que la voix locale parlait, donc un menu inutilisable. Quand la voix locale est active, le lecteur affiche le modèle qui tourne (`NEURAL_VOICES[lang].id`) au lieu d'un sélecteur mort (`voiceSelectorFor`, testée). |
-| Deuxième timbre français | **différé** | Un modèle `medium` pèse 63 Mo : un deuxième timbre ajoute 63 Mo au déploiement, pour un choix que personne n'a encore demandé. La place est prévue (le cache et la clé portent l'identifiant du modèle), l'ajout sera un fichier de plus dans `fetch-audio-voices.mjs`. |
+| Deuxième timbre français | **fait** | Un seul timbre n'est pas un choix. `fr_FR-tom-medium` rejoint `fr_FR-siwis-medium` : le sélecteur liste les deux, et **seule la voix choisie est téléchargée** (jamais les deux). Coût assumé côté déploiement : 63 Mo de plus dans `public/audio-voices/` (211 Mo au total), mesuré à la compilation. Le choix est mémorisé et revient au démarrage. |
 | Signets locaux | **fait** | La position mémorisée ne suffit pas à qui étudie une note : il faut plusieurs repères. `lib/audio/bookmarks.ts` (opérations pures, testées), 50 signets par note, stockés dans le navigateur, avec reprise et retrait. Aucun compte, aucun envoi : vider les données du site les efface, et c'est dit dans l'interface. |
 | Lecture continue en changeant d'onglet | **refusé** | Une page statique ne peut pas continuer à parler quand on la quitte. Cela demanderait une extension ou un mini-lecteur, c'est-à-dire un autre produit. |
 | Export audio (MP3, M4B) | **refusé** | C'est exactement le stockage que NF-AUDIO-001 a écarté (246 Mo pour 133 notes, coût récurrent). Un blogue n'a pas de bibliothèque à emporter. |

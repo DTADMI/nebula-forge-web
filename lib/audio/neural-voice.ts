@@ -22,28 +22,69 @@
  * Android and iOS never happens. The text never leaves the device.
  */
 
-/** Voices shipped with the site. Sizes are the measured on-disk sizes. */
-export const NEURAL_VOICES = {
-  fr: {
-    id: 'fr_FR-siwis-medium',
-    label: 'Français',
-    /** Bytes of the model file, shown before the download starts. */
-    modelBytes: 63_221_984,
-    phonemizerBytes: 19_300_000,
-    runtimeBytes: 11_300_000,
-    credit: 'Piper (rhasspy), voix fr_FR-siwis-medium, données SIWIS, CC BY 4.0',
-  },
-  en: {
-    id: 'en_US-ljspeech-medium',
-    label: 'English',
-    modelBytes: 63_531_379,
-    phonemizerBytes: 19_300_000,
-    runtimeBytes: 11_300_000,
-    credit: 'Piper (rhasspy), voice en_US-ljspeech-medium, LJ Speech dataset, public domain',
-  },
+/** The two languages the site narrates. */
+export type NeuralLang = 'fr' | 'en';
+
+/** One shipped voice. Sizes are the measured on-disk sizes of the model file. */
+export interface NeuralModel {
+  id: string;
+  /**
+   * Reader-facing label. Voice names are proper nouns, so they are not translated:
+   * only the quality wording would be, and it is deliberately kept plain.
+   */
+  label: string;
+  modelBytes: number;
+  credit: string;
+  /** The model used when the reader has no preference yet. */
+  default?: boolean;
+}
+
+/**
+ * Voices shipped with the site, per language. Two French timbres exist because a
+ * single voice is not a choice: a reader may want a lighter download or another
+ * voice. Only the chosen one is downloaded, and the engine picks the default.
+ */
+export const NEURAL_MODELS: Record<NeuralLang, readonly NeuralModel[]> = {
+  fr: [
+    {
+      id: 'fr_FR-siwis-medium',
+      label: 'Siwis',
+      modelBytes: 63_221_984,
+      credit: 'Piper (rhasspy), voix fr_FR-siwis-medium, données SIWIS, CC BY 4.0',
+      default: true,
+    },
+    {
+      id: 'fr_FR-tom-medium',
+      label: 'Tom',
+      modelBytes: 63_511_038,
+      credit: 'Piper (rhasspy), voix fr_FR-tom-medium, données SIWIS, CC BY 4.0',
+    },
+  ],
+  en: [
+    {
+      id: 'en_US-ljspeech-medium',
+      label: 'LJ Speech',
+      modelBytes: 63_531_379,
+      credit: 'Piper (rhasspy), voice en_US-ljspeech-medium, LJ Speech dataset, public domain',
+      default: true,
+    },
+  ],
 } as const;
 
-export type NeuralLang = keyof typeof NEURAL_VOICES;
+/** Phonemizer and inference runtime, shared by every model (downloaded once). */
+const SHARED_BYTES = 19_300_000 + 11_300_000;
+
+export function neuralModels(lang: NeuralLang): readonly NeuralModel[] {
+  return NEURAL_MODELS[lang];
+}
+
+/** The model for `lang`, or the default one when `modelId` is unknown. */
+export function neuralModel(lang: NeuralLang, modelId?: string | null): NeuralModel {
+  const models = NEURAL_MODELS[lang];
+  return models.find((model) => model.id === modelId) ?? models.find((model) => model.default) ?? models[0];
+}
+
+
 export type NeuralVoiceStatus = 'idle' | 'loading' | 'ready' | 'error';
 
 export interface NeuralVoiceProgress {
@@ -51,10 +92,9 @@ export interface NeuralVoiceProgress {
   total: number;
 }
 
-/** Everything the voice needs, in bytes: what the reader is asked to accept. */
-export function neuralDownloadBytes(lang: NeuralLang): number {
-  const voice = NEURAL_VOICES[lang];
-  return voice.modelBytes + voice.phonemizerBytes + voice.runtimeBytes;
+/** Everything the chosen voice needs, in bytes: what the reader is asked to accept. */
+export function neuralDownloadBytes(lang: NeuralLang, modelId?: string): number {
+  return neuralModel(lang, modelId).modelBytes + SHARED_BYTES;
 }
 
 const DEFAULT_BASE = '/audio-voices';
@@ -142,6 +182,7 @@ interface WorkerAnswer {
  */
 export class NeuralVoice {
   readonly lang: NeuralLang;
+  readonly model: NeuralModel;
   status: NeuralVoiceStatus = 'idle';
   error: string | null = null;
 
@@ -153,14 +194,18 @@ export class NeuralVoice {
   private readonly synths = new Map<number, PendingSynth>();
   private loadPromise: Promise<void> | null = null;
 
-  constructor(lang: NeuralLang, options: { base?: string; workerUrl?: string } = {}) {
+  constructor(
+    lang: NeuralLang,
+    options: { base?: string; workerUrl?: string; modelId?: string } = {},
+  ) {
     this.lang = lang;
+    this.model = neuralModel(lang, options.modelId);
     this.base = options.base ?? DEFAULT_BASE;
     this.workerUrl = options.workerUrl ?? `${this.base}/piper-worker.js`;
   }
 
   get modelId(): string {
-    return NEURAL_VOICES[this.lang].id;
+    return this.model.id;
   }
 
   get ready(): boolean {

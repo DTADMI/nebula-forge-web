@@ -35,8 +35,9 @@ import {
 } from '@/lib/audio/engine-ladder';
 import {
   NeuralVoice,
-  NEURAL_VOICES,
   neuralDownloadBytes,
+  neuralModel,
+  neuralModels,
   neuralVoiceSupported,
 } from '@/lib/audio/neural-voice';
 import { NeuralSpeaker } from '@/lib/audio/neural-speaker';
@@ -164,6 +165,8 @@ interface AudioPrefs {
   lineHeight?: number;
   letterSpacing?: number;
   theme?: ReadingTheme;
+  /** Chosen local voice for this language (a shipped Piper model id). */
+  neuralModel?: string;
 }
 
 const DEFAULTS = {
@@ -246,6 +249,7 @@ export function BlogAudioPlayer({
   const neuralSpeakerRef = React.useRef<NeuralSpeaker | null>(null);
   const engineChoiceRef = React.useRef<'system' | 'neural'>('system');
   const bookmarksRef = React.useRef<AudioBookmark[]>([]);
+  const neuralModelIdRef = React.useRef<string>(neuralModel(lang).id);
   const followRef = React.useRef(true);
   const lineFocusRef = React.useRef(false);
   const sleepStopRef = React.useRef(false);
@@ -273,6 +277,8 @@ export function BlogAudioPlayer({
   const [neuralError, setNeuralError] = React.useState<string | null>(null);
   const [enginePreference, setEnginePreference] = React.useState<EnginePreference>('auto');
   const [bookmarks, setBookmarks] = React.useState<AudioBookmark[]>([]);
+  /** Which shipped voice the reader wants; one download per model, on demand. */
+  const [neuralModelId, setNeuralModelId] = React.useState<string>(() => neuralModel(lang).id);
   const [bookmarkNotice, setBookmarkNotice] = React.useState(false);
   // Voices load asynchronously: `getVoices()` is empty on the first call, and
   // some browsers (Brave, LibreWolf, Mullvad) never expose any voice at all for
@@ -411,9 +417,16 @@ export function BlogAudioPlayer({
    * reader clicked (a download) or because the model is already on the device
    * (a reload). Playback still needs a gesture; loading does not.
    */
-  const startNeuralVoice = React.useCallback(() => {
+  const startNeuralVoice = React.useCallback((modelId?: string) => {
+    const wanted = neuralModel(langRef.current, modelId ?? neuralModelIdRef.current).id;
+    // Switching timbre means another model: a fresh worker, the same page cache.
+    if (neuralVoiceRef.current && neuralVoiceRef.current.modelId !== wanted) {
+      neuralVoiceRef.current.dispose();
+      neuralVoiceRef.current = new NeuralVoice(langRef.current, { modelId: wanted });
+    }
     const voice = neuralVoiceRef.current;
     if (!voice) return;
+    setNeuralModelId(wanted);
     setNeuralError(null);
     setNeuralProgress(0);
     setNeuralStatus('loading');
@@ -451,6 +464,15 @@ export function BlogAudioPlayer({
       const prefs = readPrefs();
       const preference = prefs.engine ?? 'auto';
       if (prefs.engine) setEnginePreference(prefs.engine);
+      if (prefs.neuralModel) {
+        const restored = neuralModel(langRef.current, prefs.neuralModel);
+        neuralModelIdRef.current = restored.id;
+        setNeuralModelId(restored.id);
+        if (neuralVoiceRef.current && neuralVoiceRef.current.modelId !== restored.id) {
+          neuralVoiceRef.current.dispose();
+          neuralVoiceRef.current = new NeuralVoice(langRef.current, { modelId: restored.id });
+        }
+      }
       // A voice already on the device comes back without a click. Without this,
       // the reader heard the neural voice once, restarted the browser, and got
       // the mechanical system voice again: reported as "the robotic voice is
@@ -537,11 +559,16 @@ export function BlogAudioPlayer({
   }, [engineChoice]);
 
   React.useEffect(() => {
+    neuralModelIdRef.current = neuralModelId;
+  }, [neuralModelId]);
+
+  React.useEffect(() => {
     if (speechSupported || neuralReady) {
       savePrefs({
         speed,
         voiceName,
         engine: enginePreference,
+        neuralModel: neuralModelId,
         follow,
         shortcuts,
         lineFocus,
@@ -553,7 +580,7 @@ export function BlogAudioPlayer({
         theme,
       });
     }
-  }, [speed, voiceName, enginePreference, follow, shortcuts, lineFocus, pitch, volume, fontSize, lineHeight, letterSpacing, theme, speechSupported, neuralReady]);
+  }, [speed, voiceName, enginePreference, neuralModelId, follow, shortcuts, lineFocus, pitch, volume, fontSize, lineHeight, letterSpacing, theme, speechSupported, neuralReady]);
 
   // The shared engine owns playback, highlighting, follow and position. It is
   // recreated when the article (storage key) or the tracked root changes, which
@@ -692,7 +719,7 @@ export function BlogAudioPlayer({
    * Download and switch to the local neural voice (NF-AUDIO-002). Nothing is
    * fetched before this click, and the model stays on the device.
    */
-  const activateNeural = startNeuralVoice;
+  const activateNeural = React.useCallback(() => startNeuralVoice(), [startNeuralVoice]);
 
   /** "Keep the system voice": the offer never comes back on its own. */
   const dismissNeural = React.useCallback(() => {
@@ -851,7 +878,7 @@ export function BlogAudioPlayer({
     neuralReady,
     preference: enginePreference,
   });
-  const neuralSizeMb = Math.round(neuralDownloadBytes(lang) / (1024 * 1024));
+  const neuralSizeMb = Math.round(neuralDownloadBytes(lang, neuralModelId) / (1024 * 1024));
 
   // When the local voice can be offered, the offer IS the explanation: showing
   // "no voice is visible" next to a download button would be redundant and
@@ -939,7 +966,7 @@ export function BlogAudioPlayer({
               {neuralError ? <p className="mt-0.5 opacity-80">{neuralError}</p> : null}
               <button
                 type="button"
-                onClick={activateNeural}
+                onClick={() => activateNeural()}
                 className="mt-1 rounded-md border border-border px-2 py-1 text-xs text-foreground hover:bg-muted"
               >
                 {L.neuralDownload}
@@ -964,7 +991,7 @@ export function BlogAudioPlayer({
                   <button
                     type="button"
                     data-testid="audio-neural-download"
-                    onClick={activateNeural}
+                    onClick={() => activateNeural()}
                     className="rounded-md bg-primary px-2 py-1 text-xs font-medium text-primary-foreground hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                   >
                     {L.neuralDownload}
@@ -1069,15 +1096,37 @@ export function BlogAudioPlayer({
           ) : null}
 
           {voiceSelectorFor(engineChoice) === 'neural-model' ? (
-            // The selectable list follows the engine: a menu of system voices
-            // while the local model speaks would be a list that cannot be used.
-            <span
-              data-testid="audio-neural-voice"
-              title={NEURAL_VOICES[lang].credit}
-              className="max-w-44 truncate rounded-md border border-input bg-background px-2 py-1 text-xs text-muted-foreground"
-            >
-              {NEURAL_VOICES[lang].id}
-            </span>
+            // The list follows the engine: system voices are useless here. With
+            // one model per language this is a read-only label; with two timbres
+            // it becomes the choice, and picking another one downloads it.
+            neuralModels(lang).length > 1 ? (
+              <select
+                value={neuralModelId}
+                onChange={(event) => {
+                  setNeuralModelId(event.target.value);
+                  setEnginePreference('neural');
+                  startNeuralVoice(event.target.value);
+                }}
+                aria-label={L.engineNeural}
+                title={neuralModel(lang, neuralModelId).credit}
+                data-testid="audio-neural-voice"
+                className={cn(fieldClass, 'h-9 max-w-44')}
+              >
+                {neuralModels(lang).map((model) => (
+                  <option key={model.id} value={model.id}>
+                    {model.label}
+                  </option>
+                ))}
+              </select>
+            ) : (
+              <span
+                data-testid="audio-neural-voice"
+                title={neuralModel(lang, neuralModelId).credit}
+                className="max-w-44 truncate rounded-md border border-input bg-background px-2 py-1 text-xs text-muted-foreground"
+              >
+                {neuralModel(lang, neuralModelId).label}
+              </span>
+            )
           ) : null}
 
           {voiceSelectorFor(engineChoice) === 'system-voices' && languageVoices.length > 0 ? (
