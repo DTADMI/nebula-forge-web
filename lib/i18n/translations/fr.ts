@@ -1276,6 +1276,11 @@ const fr: Translations = {
     bookmarkAdded: "Signet ajouté.",
     bookmarkTooltip:
       "Enregistre la phrase en cours pour y revenir plus tard. Les signets restent dans ce navigateur, rien n'est envoyé.",
+    audioCache: "Phrases audio gardées sur cet appareil",
+    audioCacheClear: "Vider",
+    audioCacheTooltip:
+      "Les phrases déjà écoutées avec la voix neuronale restent sur votre appareil pour éviter de les recalculer. « Vider » les efface.",
+
 
     voice: "Voix de lecture",
     voiceAuto: "Voix automatique",

@@ -41,6 +41,7 @@ import {
   neuralVoiceSupported,
 } from '@/lib/audio/neural-voice';
 import { NeuralSpeaker } from '@/lib/audio/neural-speaker';
+import { clearSynthCache, countSynthChunks } from '@/lib/audio/synthesis-cache';
 import {
   addBookmark,
   createBookmark,
@@ -104,6 +105,9 @@ const LABEL_KEYS = {
   removeBookmark: '',
   bookmarkAdded: '',
   bookmarkTooltip: '',
+  audioCache: '',
+  audioCacheClear: '',
+  audioCacheTooltip: '',
   restart: '',
   follow: '',
   shortcuts: '',
@@ -280,6 +284,8 @@ export function BlogAudioPlayer({
   /** Which shipped voice the reader wants; one download per model, on demand. */
   const [neuralModelId, setNeuralModelId] = React.useState<string>(() => neuralModel(lang).id);
   const [bookmarkNotice, setBookmarkNotice] = React.useState(false);
+  /** How many synthesized chunks we keep on the device (NF-AUDIO-002 privacy). */
+  const [cachedChunks, setCachedChunks] = React.useState(0);
   // Voices load asynchronously: `getVoices()` is empty on the first call, and
   // some browsers (Brave, LibreWolf, Mullvad) never expose any voice at all for
   // anti-fingerprinting reasons. We only warn after a grace period, so the
@@ -511,6 +517,29 @@ export function BlogAudioPlayer({
     }, 0);
     return () => window.clearTimeout(timer);
   }, [storageKey]);
+
+  React.useEffect(() => {
+    let cancelled = false;
+    const timer = window.setTimeout(() => {
+      if (neuralStatus !== 'ready') {
+        setCachedChunks(0);
+        return;
+      }
+      // A short delay: cache writes are fired without blocking playback, so an
+      // immediate count would report a stale (usually zero) figure.
+      void countSynthChunks().then((count) => {
+        if (!cancelled) setCachedChunks(count);
+      });
+    }, 1200);
+    return () => {
+      cancelled = true;
+      window.clearTimeout(timer);
+    };
+  }, [neuralStatus, chunkIndex, mode]);
+
+  const clearCachedAudio = React.useCallback(() => {
+    void clearSynthCache().then(() => setCachedChunks(0));
+  }, []);
 
   const bookmarkHere = React.useCallback(() => {
     const engine = engineRef.current;
@@ -1361,6 +1390,24 @@ export function BlogAudioPlayer({
                 </span>
               ) : null}
             </div>
+            {neuralReady ? (
+              <p
+                data-testid="audio-cache"
+                className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground"
+              >
+                <span>
+                  {L.audioCache}: {cachedChunks}
+                </span>
+                <button
+                  type="button"
+                  onClick={clearCachedAudio}
+                  title={L.audioCacheTooltip}
+                  className="rounded px-1 underline decoration-dotted hover:text-foreground"
+                >
+                  {L.audioCacheClear}
+                </button>
+              </p>
+            ) : null}
             {bookmarks.length > 0 ? (
               <ul data-testid="audio-bookmarks" className="flex flex-col gap-1">
                 {bookmarks.map((bookmark) => (

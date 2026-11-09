@@ -123,12 +123,14 @@ date de publication lue en UTC (l'erreur d'hydratation React #418 venait de la).
    `lib/audio/piper-worker.js`, `scripts/fetch-audio-voices.mjs`. Le catalogue de
    voix de VoxForge (`shared/tts/voice-catalog.ts`) est deja en avance sur celui de
    NFW (`voiceOptionsFor`, `heardQuality`) : a synchroniser dans le meme geste.
-2. **Controle de la progression par phrase** : un morceau dure 17 a 22 s avec la voix
-   neuronale, donc le curseur saute rarement. Piste : decouper plus fin pour le
-   backend local (`DEFAULT_MAX_CHUNK_LENGTH` plus bas quand la prelecture suffit).
+2. ~~Controle de la progression par phrase~~ : **refuse apres analyse**. Decouper plus
+   fin pour le backend local changerait le nombre de morceaux, or l'index de morceau
+   EST l'unite de stockage de la position memorisee et des signets : un decoupage qui
+   depend du moteur desynchroniserait les deux a chaque bascule.
 
 **Refuse, avec la raison ecrite** : lecture continue hors page (autre produit),
-export MP3/M4B (le stockage que NF-AUDIO-001 a ecarte).
+export MP3/M4B (le stockage que NF-AUDIO-001 a ecarte), decoupage dependant du moteur
+(il desynchroniserait la position memorisee et les signets).
 
 ## Pièges connus
 

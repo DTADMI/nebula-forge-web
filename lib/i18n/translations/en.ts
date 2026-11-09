@@ -1263,6 +1263,11 @@ const en: Translations = {
     bookmarkAdded: "Bookmark added.",
     bookmarkTooltip:
       "Saves the current sentence so you can come back to it. Bookmarks stay in this browser, nothing is sent.",
+    audioCache: "Sentences kept on this device",
+    audioCacheClear: "Clear",
+    audioCacheTooltip:
+      "Sentences already heard with the neural voice stay on your device so they are not recomputed. Clearing removes them.",
+
 
     voice: "Reading voice",
     voiceAuto: "Automatic voice",

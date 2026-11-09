@@ -1263,6 +1263,9 @@ export interface AudioTranslations {
   removeBookmark: string;
   bookmarkAdded: string;
   bookmarkTooltip: string;
+  audioCache: string;
+  audioCacheClear: string;
+  audioCacheTooltip: string;
 }
 
 export interface Translations {

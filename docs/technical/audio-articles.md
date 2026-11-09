@@ -177,6 +177,18 @@ opérations sont des fonctions pures (`lib/audio/bookmarks.ts`), testées
 unitairement ; l'e2e (Chromium, Firefox, WebKit) vérifie création, persistance après
 rechargement et retrait.
 
+### Ce que nous stockons est visible et effaçable
+
+Le cache audio est utile (une phrase déjà entendue ne se resynthetise pas) mais il
+écrit sur l'appareil du lecteur. Un stockage qu'on crée sans le montrer est un
+stockage qu'on subit : le panneau d'options affiche donc « Phrases audio gardées sur
+cet appareil : N » et un bouton « Vider » qui appelle `clearSynthCache()`.
+
+Mesure du 9 novembre : après 12 s de lecture avec la voix neuronale, la ligne
+affiche 2 et l'API Cache contient 2 entrées ; après « Vider », la ligne affiche 0 et
+le cache est vide. La ligne n'apparaît **pas** avant l'activation de la voix locale
+(aucun contrôle mort, rien n'est stocké tant que rien n'est synthétisé).
+
 ### Deux timbres, un seul téléchargement (9 novembre 2026)
 
 Une voix unique n'est pas un choix. Deux timbres français sont donc livrés :

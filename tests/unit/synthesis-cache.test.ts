@@ -2,6 +2,8 @@ import { describe, expect, it } from "vitest";
 
 import {
   chunkCacheKey,
+  clearSynthCache,
+  countSynthChunks,
   hashText,
   synthesisCacheAvailable,
 } from "@/lib/audio/synthesis-cache";
@@ -53,5 +55,14 @@ describe("synthesisCacheAvailable", () => {
   it("reports absence instead of throwing where the Cache API is missing", () => {
     // The unit environment has no Cache API; the call must be safe, not fatal.
     expect(typeof synthesisCacheAvailable()).toBe("boolean");
+  });
+});
+
+describe("cache inspection and clearing", () => {
+  it("report nothing, and clear without throwing, where the Cache API is absent", async () => {
+    // The unit environment has no Cache API: the controls must degrade to zero
+    // instead of crashing the player.
+    await expect(countSynthChunks()).resolves.toBe(0);
+    await expect(clearSynthCache()).resolves.toBeUndefined();
   });
 });

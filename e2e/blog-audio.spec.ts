@@ -203,6 +203,9 @@ test.describe("Local neural voice (NF-AUDIO-002)", () => {
     await expect(offer).toContainText(/appareil|device|navigateur|browser/i);
     // And the download is a real control, not decoration.
     await expect(player.getByTestId("audio-neural-download")).toBeEnabled();
+    // Nothing is stored on the device before the voice is activated, so the
+    // cache notice must be absent: no dead line about a cache that does not exist.
+    await expect(player.getByTestId("audio-cache")).toHaveCount(0);
   });
 
   test("a neural platform voice is kept: no download is proposed", async ({ page }) => {

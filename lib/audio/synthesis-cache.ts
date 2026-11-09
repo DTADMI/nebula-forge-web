@@ -117,6 +117,17 @@ export async function writeSynthChunk(key: string, wav: ArrayBuffer): Promise<bo
   }
 }
 
+/** How many chunks are stored, so the reader can see what we keep (and clear it). */
+export async function countSynthChunks(): Promise<number> {
+  if (!synthesisCacheAvailable()) return 0;
+  try {
+    const cache = await caches.open(SYNTH_CACHE_NAME);
+    return (await cache.keys()).length;
+  } catch {
+    return 0;
+  }
+}
+
 /** Remove every synthesized chunk (used by the privacy/debug path). */
 export async function clearSynthCache(): Promise<void> {
   if (!synthesisCacheAvailable()) return;
