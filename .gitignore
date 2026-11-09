@@ -55,3 +55,7 @@ next-env.d.ts
 
 # Generated blog narration - not committed. See docs/technical/audio-articles.md.
 public/audio/blog/
+
+# Local neural voice assets (NF-AUDIO-002) - build artifacts, fetched and verified
+# by scripts/fetch-audio-voices.mjs before `build` and `dev`. See docs/technical/audio-articles.md.
+public/audio-voices/

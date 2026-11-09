@@ -1,0 +1,266 @@
+/**
+ * Local neural voice (NF-AUDIO-002): Piper VITS in the browser.
+ *
+ * WHY THIS EXISTS
+ * The blog player used to read with `window.speechSynthesis` only. That is the
+ * right default, and on Windows, macOS, iOS and Android the platform voice is
+ * excellent. On Linux it is not: every browser is routed to speech-dispatcher,
+ * whose default module must stay `espeak-ng`, so the reader gets a mechanical
+ * voice. The alternative, making Piper the default module, freezes the browser
+ * (the generic module plays the audio itself and returns only at the end), which
+ * is why the host-level route was abandoned on 2026-10-19.
+ *
+ * The durable answer is therefore in the page, not on the machine: synthesize
+ * locally with Piper through WebAssembly. It works on every browser and every
+ * system that can run WebAssembly, needs no server, no key, no third-party
+ * service, stores no audio, and never goes stale with the text.
+ *
+ * COST, STATED HONESTLY
+ * The first use downloads the voice (~60 MB) plus the phonemizer (~19 MB) and the
+ * runtime (~11 MB); everything is cached by the browser afterwards, and the
+ * download only happens when the reader asks for it, which on Windows, macOS,
+ * Android and iOS never happens. The text never leaves the device.
+ */
+
+/** Voices shipped with the site. Sizes are the measured on-disk sizes. */
+export const NEURAL_VOICES = {
+  fr: {
+    id: 'fr_FR-siwis-medium',
+    label: 'Français',
+    /** Bytes of the model file, shown before the download starts. */
+    modelBytes: 63_221_984,
+    phonemizerBytes: 19_300_000,
+    runtimeBytes: 11_300_000,
+    credit: 'Piper (rhasspy), voix fr_FR-siwis-medium, données SIWIS, CC BY 4.0',
+  },
+  en: {
+    id: 'en_US-ljspeech-medium',
+    label: 'English',
+    modelBytes: 63_531_379,
+    phonemizerBytes: 19_300_000,
+    runtimeBytes: 11_300_000,
+    credit: 'Piper (rhasspy), voice en_US-ljspeech-medium, LJ Speech dataset, public domain',
+  },
+} as const;
+
+export type NeuralLang = keyof typeof NEURAL_VOICES;
+export type NeuralVoiceStatus = 'idle' | 'loading' | 'ready' | 'error';
+
+export interface NeuralVoiceProgress {
+  loaded: number;
+  total: number;
+}
+
+/** Everything the voice needs, in bytes: what the reader is asked to accept. */
+export function neuralDownloadBytes(lang: NeuralLang): number {
+  const voice = NEURAL_VOICES[lang];
+  return voice.modelBytes + voice.phonemizerBytes + voice.runtimeBytes;
+}
+
+const DEFAULT_BASE = '/audio-voices';
+const CACHE_NAME = 'nf-neural-voice-v1';
+
+/** True when this browser can run a local neural voice at all. */
+export function neuralVoiceSupported(): boolean {
+  if (typeof window === 'undefined') return false;
+  return typeof Worker !== 'undefined' && typeof WebAssembly !== 'undefined' && typeof fetch === 'function';
+}
+
+async function readCache(url: string): Promise<ArrayBuffer | null> {
+  if (typeof caches === 'undefined') return null;
+  try {
+    const cache = await caches.open(CACHE_NAME);
+    const hit = await cache.match(url);
+    return hit ? await hit.arrayBuffer() : null;
+  } catch {
+    return null;
+  }
+}
+
+async function writeCache(url: string, buffer: ArrayBuffer): Promise<void> {
+  if (typeof caches === 'undefined') return;
+  try {
+    const cache = await caches.open(CACHE_NAME);
+    await cache.put(url, new Response(buffer.slice(0)));
+  } catch {
+    // Private mode or a full quota: the voice still works for this visit, it is
+    // simply downloaded again next time. Never fail the feature for a cache write.
+  }
+}
+
+async function fetchWithProgress(
+  url: string,
+  onProgress?: (progress: NeuralVoiceProgress) => void,
+): Promise<ArrayBuffer> {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error(`${response.status} ${url}`);
+  const total = Number(response.headers.get('content-length') ?? 0);
+  if (!response.body) return response.arrayBuffer();
+  const reader = response.body.getReader();
+  const chunks: Uint8Array[] = [];
+  let loaded = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    if (value) {
+      chunks.push(value);
+      loaded += value.byteLength;
+      if (onProgress) onProgress({ loaded, total: total || loaded });
+    }
+  }
+  const merged = new Uint8Array(loaded);
+  let offset = 0;
+  for (const chunk of chunks) {
+    merged.set(chunk, offset);
+    offset += chunk.byteLength;
+  }
+  return merged.buffer;
+}
+
+interface PendingInit {
+  resolve: () => void;
+  reject: (error: Error) => void;
+}
+
+interface PendingSynth {
+  resolve: (buffer: ArrayBuffer) => void;
+  reject: (error: Error) => void;
+}
+
+interface WorkerAnswer {
+  id: number;
+  ok: boolean;
+  wav?: ArrayBuffer;
+  error?: string;
+  audioSeconds?: number;
+}
+
+/**
+ * One voice (one language), loaded once and reused for the whole page: the
+ * worker and the ONNX session are the expensive part (measured: ~0.9 s to build
+ * the session from a warm cache), so they are never rebuilt per sentence.
+ */
+export class NeuralVoice {
+  readonly lang: NeuralLang;
+  status: NeuralVoiceStatus = 'idle';
+  error: string | null = null;
+
+  private readonly base: string;
+  private readonly workerUrl: string;
+  private worker: Worker | null = null;
+  private nextId = 1;
+  private readonly inits = new Map<number, PendingInit>();
+  private readonly synths = new Map<number, PendingSynth>();
+  private loadPromise: Promise<void> | null = null;
+
+  constructor(lang: NeuralLang, options: { base?: string; workerUrl?: string } = {}) {
+    this.lang = lang;
+    this.base = options.base ?? DEFAULT_BASE;
+    this.workerUrl = options.workerUrl ?? `${this.base}/piper-worker.js`;
+  }
+
+  get modelId(): string {
+    return NEURAL_VOICES[this.lang].id;
+  }
+
+  get ready(): boolean {
+    return this.status === 'ready';
+  }
+
+  /** True when the model is already stored on this device (no download needed). */
+  async isCached(): Promise<boolean> {
+    const url = `${this.base}/${this.modelId}.onnx`;
+    return (await readCache(url)) !== null;
+  }
+
+  /** Download (or read from cache) and initialise. Idempotent. */
+  load(onProgress?: (progress: NeuralVoiceProgress) => void): Promise<void> {
+    if (this.loadPromise) return this.loadPromise;
+    this.status = 'loading';
+    this.error = null;
+    this.loadPromise = this.doLoad(onProgress).catch((error: unknown) => {
+      this.status = 'error';
+      this.error = error instanceof Error ? error.message : String(error);
+      this.loadPromise = null;
+      throw error instanceof Error ? error : new Error(this.error);
+    });
+    return this.loadPromise;
+  }
+
+  private async doLoad(onProgress?: (progress: NeuralVoiceProgress) => void): Promise<void> {
+    const modelUrl = `${this.base}/${this.modelId}.onnx`;
+    const configUrl = `${this.base}/${this.modelId}.onnx.json`;
+
+    const configText = await (await fetch(configUrl)).text();
+    const config = JSON.parse(configText) as Record<string, unknown>;
+
+    let model = await readCache(modelUrl);
+    if (!model) {
+      model = await fetchWithProgress(modelUrl, onProgress);
+      await writeCache(modelUrl, model);
+    } else if (onProgress) {
+      onProgress({ loaded: model.byteLength, total: model.byteLength });
+    }
+
+    const worker = new Worker(this.workerUrl);
+    worker.onmessage = (event: MessageEvent<WorkerAnswer>) => this.onMessage(event.data);
+    worker.onerror = (event: ErrorEvent) => this.fail(new Error(event.message || 'worker error'));
+    this.worker = worker;
+
+    await new Promise<void>((resolve, reject) => {
+      const id = this.nextId++;
+      this.inits.set(id, { resolve, reject });
+      worker.postMessage({ id, type: 'init', model, config }, [model]);
+    });
+    this.status = 'ready';
+  }
+
+  private onMessage(answer: WorkerAnswer): void {
+    if (!answer || typeof answer.id !== 'number') return;
+    const init = this.inits.get(answer.id);
+    if (init) {
+      this.inits.delete(answer.id);
+      if (answer.ok) init.resolve();
+      else init.reject(new Error(answer.error ?? 'initialisation failed'));
+      return;
+    }
+    const synth = this.synths.get(answer.id);
+    if (!synth) return;
+    this.synths.delete(answer.id);
+    if (answer.ok && answer.wav) synth.resolve(answer.wav);
+    else synth.reject(new Error(answer.error ?? 'synthesis failed'));
+  }
+
+  private fail(error: Error): void {
+    this.status = 'error';
+    this.error = error.message;
+    for (const pending of this.inits.values()) pending.reject(error);
+    for (const pending of this.synths.values()) pending.reject(error);
+    this.inits.clear();
+    this.synths.clear();
+  }
+
+  /** Synthesize one chunk. `rate` follows the reader's speed (1 = normal). */
+  synthesize(text: string, rate = 1): Promise<ArrayBuffer> {
+    const worker = this.worker;
+    if (!worker || this.status !== 'ready') {
+      return Promise.reject(new Error('neural voice not ready'));
+    }
+    const id = this.nextId++;
+    // Piper's `length_scale`: > 1 is slower. The player's rate is the inverse.
+    const lengthScale = rate > 0 ? 1 / rate : 1;
+    return new Promise<ArrayBuffer>((resolve, reject) => {
+      this.synths.set(id, { resolve, reject });
+      worker.postMessage({ id, type: 'synth', text, lengthScale });
+    });
+  }
+
+  dispose(): void {
+    this.worker?.terminate();
+    this.worker = null;
+    this.status = 'idle';
+    this.loadPromise = null;
+    this.inits.clear();
+    this.synths.clear();
+  }
+}

@@ -1239,7 +1239,22 @@ const en: Translations = {
     notSupported: "Audio playback is not supported by this browser.",
     unavailable: "Speech is not available on this device.",
     noVoices: "No voice is visible in this browser. Some browsers (Brave, LibreWolf, Mullvad) hide the voice list to prevent tracking, and Linux often installs only a mechanical voice (espeak-ng). Try Firefox or Chrome, or install a system voice.",
-    mechanicalVoice: "Mechanical voice (espeak-ng): Linux is not offering the browser a neural voice. Install one (\"scripts/install-piper-voices.sh\"), then close and reopen the browser, which only reads the voice list at startup.",
+    mechanicalVoice:
+      "This device gives the browser only a mechanical voice. That is the system voice, not the site's: on Windows, macOS or Android the same page reads with a natural voice.",
+    neuralOffer: "A neural voice, with nothing to install",
+    neuralOfferDetail:
+      "A one-time download of about {size} MB. The voice stays on your device and works offline afterwards.",
+    neuralDownload: "Download the neural voice",
+    neuralDownloading: "Downloading the neural voice",
+    neuralFailed: "The neural voice download failed. The system voice is still available.",
+    neuralDismiss: "Keep the system voice",
+    neuralPrivacy:
+      "Your text is never sent anywhere: the voice is built in your browser, from the article itself.",
+    neuralCredit: "Piper voice fr_FR-siwis-medium (CC BY 4.0), synthesized locally.",
+    engine: "Reading engine",
+    engineSystem: "System voice",
+    engineNeural: "Local neural voice",
+    neuralNoPitch: "The neural voice has no pitch control.",
     voice: "Reading voice",
     voiceAuto: "Automatic voice",
     restart: "Restart",

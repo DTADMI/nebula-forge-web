@@ -36,6 +36,11 @@ const nextConfig = {
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
       "font-src 'self' https://fonts.gstatic.com https://fonts.googleapis.com data: blob:",
       "img-src 'self' data: blob: https:",
+      // The local neural voice (NF-AUDIO-002) synthesizes a WAV in the browser and
+      // plays it from an object URL. Without an explicit `media-src`, the browser
+      // falls back to `default-src 'self'` and refuses every blob: URL: the reader
+      // then looks dead with a CSP error only visible in the console.
+      "media-src 'self' blob:",
       "connect-src 'self' blob: https://vitals.vercel-insights.com https://*.vercel-insights.com",
       "frame-src 'self' https://vercel.live",
       "worker-src 'self' blob:",
@@ -46,6 +51,14 @@ const nextConfig = {
     ].join("; ");
 
     return [
+      {
+        // Voice models are content-addressed by the fetch script (verified by
+        // SHA-256): they never change under the same name, so a year is safe.
+        // Without this, every visit re-downloads 63 MB where the Cache API is
+        // unavailable (measured in WebKit, 2026-11-09).
+        source: "/audio-voices/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
+      },
       {
         source: "/:path*",
         headers: [

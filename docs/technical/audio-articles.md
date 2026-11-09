@@ -1,6 +1,6 @@
 # Lecture audio des notes de blog
 
-**Propriétaire** : Nebula Forge / darke.000 · **Dernière mise à jour** : 2026-10-19
+**Propriétaire** : Nebula Forge / darke.000 · **Dernière mise à jour** : 2026-11-09
 
 ## Objectif
 
@@ -18,7 +18,8 @@ canonique** copié depuis `ascent-legacy`.
 | Élément                                                            | État                                                |
 | ------------------------------------------------------------------ | --------------------------------------------------- |
 | Lecteur accessible en tête de note                                 | ✅ `components/blog/blog-audio-player.tsx`          |
-| Synthèse vocale du navigateur (seul moteur)                        | ✅ aucune génération, aucun fichier, aucun stockage |
+| Synthèse vocale du navigateur (moteur par défaut)                  | ✅ aucune génération, aucun fichier, aucun stockage |
+| Voix neuronale locale (Piper en WebAssembly, NF-AUDIO-002)         | ✅ proposée quand la voix du système est mécanique |
 | Lecture : vitesse, voix, volume, tonalité                          | ✅ + mémorisés                                      |
 | Surbrillance du mot lu                                             | ✅ API CSS Custom Highlight                         |
 | Reprendre au clic sur un mot / lire la sélection                   | ✅                                                  |
@@ -86,6 +87,116 @@ ou ajouter un jeton décalerait tout ce qui suit.
 navigateur utilise la voix disponible. Quand une voix locale existe, elle est
 préférée ; sinon, une voix réseau du navigateur peut être employée. Aucun texte
 n'est envoyé à un service tiers géré par NFW.
+
+## Voix neuronale locale (NF-AUDIO-002, 2026-11-09)
+
+### Le défaut tel qu'il a été mesuré
+
+Le lecteur ne choisit pas sa voix : il demande au navigateur de parler, et le
+navigateur parle avec la voix que le système lui donne. Sur ce poste (Pop!_OS
+24.04), la chaîne est la suivante, mesurée le 2026-11-09 :
+
+```bash
+spd-say -O    # modules de sortie : espeak-ng, piper-generic
+spd-say -L    # 13 363 entrées, TOUTES des variantes espeak-ng
+```
+
+Aucune voix Piper n'apparaît dans `spd-say -L` (`siwis`, `ljspeech` : absentes).
+La conséquence est mécanique : un navigateur ne peut choisir qu'une voix du
+module **par défaut**, et ce module est `espeak-ng`, dont la voix est robotique
+par construction. Le défaut n'est donc pas dans la page : la même page, sur
+Windows ou Android, lit avec une voix naturelle.
+
+Pourquoi ne pas simplement mettre Piper par défaut ? Parce que le module
+générique de speech-dispatcher **joue l'audio lui-même et ne rend la main qu'à la
+fin**, alors que le pont vocal de Firefox est synchrone : le navigateur gèle
+complètement, ce qui a été mesuré trois fois le 2026-10-19. Cette voie est
+fermée, et l'est pour tous les systèmes : une recette d'hôte ne corrige que
+Linux.
+
+### La réponse : synthétiser dans la page
+
+Le lecteur embarque désormais un moteur neuronal **local** : Piper (VITS) via
+ONNX Runtime Web, dans un Web Worker, avec le phonémiseur Piper compilé en
+WebAssembly. Le texte ne quitte jamais l'appareil, rien n'est généré côté
+serveur, aucun fichier audio n'est stocké, et le résultat ne dépend plus du
+système d'exploitation ni du navigateur.
+
+Mesures du 2026-11-09 (modèle `fr_FR-siwis-medium`, 1 thread, sans isolation
+cross-origin), identiques sur Firefox 155, Chromium et WebKit :
+
+| Mesure | Valeur |
+| --- | --- |
+| Synthèse de 6,6 s d'audio | 1,1 s (RTF 0,17) |
+| Phrasé + inférence pour une phrase de 200 caractères | 1,1 à 1,6 s |
+| Construction de la session ONNX (modèle en cache) | 0,9 s |
+| Chaînage de deux phrases (prélecture active) | sans silence mesurable |
+| Poids téléchargé, une seule fois, par langue | 93 Mo |
+
+Le lecteur applique une échelle qui va du moins coûteux au dernier recours
+(`lib/audio/engine-ladder.ts`, testé unitairement) :
+
+1. **voix neuronale du système** (Windows, macOS, iOS, Android, Edge) : rien à
+   télécharger, on la garde ;
+2. **voix neuronale locale** : proposée seulement quand la voix du système est
+   mécanique (`espeak`) ou absente (Brave, LibreWolf, Mullvad masquent la liste) ;
+3. **voix du système telle quelle** : toujours utilisable, honnêtement étiquetée.
+
+Le téléchargement n'a jamais lieu tout seul : il faut cliquer. Le modèle est
+gardé par l'API Cache (`nf-neural-voice-v1`), donc la deuxième visite ne
+retélécharge rien et la lecture fonctionne hors ligne.
+
+### Ce que le seam du moteur a coûté
+
+`NarrationEngine` ne parle plus lui-même : il demande à un **backend** de dire un
+morceau et écoute trois rappels (`onStart`, `onBoundary`, `onDone`). Le backend
+par défaut est `SystemSpeaker` (Web Speech, comportement inchangé) ; le backend
+neuronal est `NeuralSpeaker`. La carte des mots, la surbrillance, le clic pour
+reprendre, le suivi du défilement, la position mémorisée et le minuteur de
+sommeil sont réutilisés tels quels, ce qui est la seule façon de ne pas
+dupliquer la logique de lecture. Les trois hôtes (NFW, Ascent Legacy,
+StoryForge) partagent le même fichier, et `scripts/check-narration-core-sync.mjs`
+échoue si une copie diverge.
+
+### Deux pannes silencieuses trouvées en chemin
+
+- **La CSP refusait le média.** Sans directive `media-src`, le navigateur
+  retombe sur `default-src 'self'` et **refuse les URL `blob:`** : la voix se
+  synthétisait correctement, l'audio ne jouait pas, et seule la console le
+  disait. `media-src 'self' blob:` est maintenant explicite.
+- **Le curseur de progression disparaissait.** L'avis « aucune voix visible »
+  remplaçait la barre de progression alors qu'une voix locale était chargée et
+  jouait. Une voix locale est une vraie voix : l'avis est supprimé dès qu'elle
+  est prête.
+
+### Coût et licences, dits franchement
+
+Les fichiers de voix ne sont pas commités : `scripts/fetch-audio-voices.mjs` les
+télécharge avant `build` et `dev`, vérifie leur **empreinte SHA-256** et échoue
+plutôt que de livrer une voix fausse. `public/audio-voices/` est ignoré par git.
+
+- `fr_FR-siwis-medium` : données SIWIS (Honnet, Lazaridis, Garner, Yamagishi,
+  2017), **CC BY 4.0**, attribution affichée dans le lecteur.
+- `en_US-ljspeech-medium` : LJ Speech Dataset, **domaine public**.
+- Phonémiseur `@diffusionstudio/piper-wasm` (Piper + espeak-ng) : MIT.
+- `onnxruntime-web` 1.20.0 : MIT.
+
+Limites assumées : 93 Mo de téléchargement à la première utilisation par langue
+(proportionné : seuls les appareils à voix mécanique le proposent) ; pas de
+contrôle de tonalité avec la voix neuronale (Piper n'en a pas, la commande est
+donc retirée au lieu d'être morte) ; la vitesse passe par `length_scale` du
+modèle, donc changer de vitesse relit la phrase en cours.
+
+### Vérification
+
+- `e2e/blog-audio.spec.ts` (Chromium, Firefox, WebKit) : l'offre apparaît avec
+  une voix mécanique, **n'apparaît pas** avec une voix neuronale du système, et
+  un téléchargement en échec est annoncé au lieu de laisser un bouton mort.
+- `node scripts/fetch-audio-voices.mjs --check` : les fichiers attendus sont là
+  et correspondent aux empreintes.
+- `node scripts/check-narration-core-sync.mjs` : le moteur partagé est identique
+  dans les trois hôtes (autotest inclus).
+- Mesure manuelle ci-dessus, refaite avec les fichiers réellement servis.
 
 ## Pourquoi la synthèse plutôt que des fichiers
 
@@ -468,6 +579,11 @@ ignore le taux), pas dans le lecteur.
 - `ascent-legacy/docs/technical/audio-articles.md` (implémentation de référence)
 - `lib/blog-reading.ts` (`markdownToPlainText` utilisé pour le texte de la note)
 - `lib/audio/voice-catalog.ts` (classement et sélection des voix)
+- `lib/audio/engine-ladder.ts` (quel moteur lit : système ou neuronal local)
+- `lib/audio/neural-voice.ts` (téléchargement, cache, worker, inférence)
+- `lib/audio/neural-speaker.ts` (backend de lecture pour le moteur partagé)
+- `lib/audio/piper-worker.js` (worker Piper + ONNX Runtime, servi depuis `public/`)
+- `scripts/fetch-audio-voices.mjs` (fournit et vérifie `public/audio-voices/`)
 - `lib/audio/word-tracking.ts` (carte mot -> `Range`, clic et caret)
 - `components/blog/blog-audio-player.tsx` (lecteur, contrôles avancés)
 

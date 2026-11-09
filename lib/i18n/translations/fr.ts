@@ -1251,7 +1251,23 @@ const fr: Translations = {
     notSupported: "La lecture audio n'est pas prise en charge par ce navigateur.",
     unavailable: "La synthèse vocale n'est pas disponible sur cet appareil.",
     noVoices: "Aucune voix n'est visible dans ce navigateur. Certains navigateurs (Brave, LibreWolf, Mullvad) masquent la liste des voix pour empêcher le traçage, et Linux n'installe souvent qu'une voix mécanique (espeak-ng). Essayez Firefox ou Chrome, ou installez une voix système.",
-    mechanicalVoice: "Voix mécanique (espeak-ng) : Linux n'offre pas de voix neuronale au navigateur. Installez-en une (« scripts/install-piper-voices.sh »), puis fermez et rouvrez le navigateur, qui ne relit la liste des voix qu'au démarrage.",
+    mechanicalVoice:
+      "Cet appareil ne fournit au navigateur qu'une voix mécanique. C'est la voix du système, pas celle du site : sur Windows, macOS ou Android, la même page lit avec une voix naturelle.",
+    neuralOffer: "Une voix neuronale, sans rien installer",
+    neuralOfferDetail:
+      "Téléchargement unique d'environ {size} Mo, une seule fois. La voix reste sur votre appareil et fonctionne hors ligne ensuite.",
+    neuralDownload: "Télécharger la voix neuronale",
+    neuralDownloading: "Téléchargement de la voix neuronale",
+    neuralFailed:
+      "Le téléchargement de la voix neuronale a échoué. La voix du système reste disponible.",
+    neuralDismiss: "Garder la voix du système",
+    neuralPrivacy:
+      "Le texte n'est jamais envoyé : la voix se fabrique dans votre navigateur, à partir du texte de l'article.",
+    neuralCredit: "Voix Piper fr_FR-siwis-medium (CC BY 4.0), synthèse locale.",
+    engine: "Moteur de lecture",
+    engineSystem: "Voix du système",
+    engineNeural: "Voix neuronale locale",
+    neuralNoPitch: "La voix neuronale ne règle pas la tonalité.",
     voice: "Voix de lecture",
     voiceAuto: "Voix automatique",
     restart: "Recommencer",

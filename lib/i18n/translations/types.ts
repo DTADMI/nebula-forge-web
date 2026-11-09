@@ -1244,6 +1244,18 @@ export interface AudioTranslations {
   unavailable: string;
   noVoices: string;
   mechanicalVoice: string;
+  neuralOffer: string;
+  neuralOfferDetail: string;
+  neuralDownload: string;
+  neuralDownloading: string;
+  neuralFailed: string;
+  neuralDismiss: string;
+  neuralPrivacy: string;
+  neuralCredit: string;
+  engine: string;
+  engineSystem: string;
+  engineNeural: string;
+  neuralNoPitch: string;
 }
 
 export interface Translations {

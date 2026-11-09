@@ -21,7 +21,15 @@ import {
 import { useI18n } from '@/lib/i18n/provider';
 import { countSpeechWords, splitIntoSpeechChunksWithWordIndex } from '@/lib/audio/plain-text';
 import { NarrationEngine, type NarrationMode } from '@/lib/audio/narration-core';
-import { curateVoices, onlyMechanicalVoices, pickVoice } from '@/lib/audio/voice-catalog';
+import { bestVoiceFamily, curateVoices, pickVoice } from '@/lib/audio/voice-catalog';
+import {
+  chooseNarrationEngine,
+  shouldOfferNeuralVoice,
+  type EnginePreference,
+  type SystemVoiceFamily,
+} from '@/lib/audio/engine-ladder';
+import { NeuralVoice, neuralDownloadBytes, neuralVoiceSupported } from '@/lib/audio/neural-voice';
+import { NeuralSpeaker } from '@/lib/audio/neural-speaker';
 import { cn } from '@/lib/utils';
 
 export interface BlogAudioPlayerProps {
@@ -58,6 +66,18 @@ const LABEL_KEYS = {
   unavailable: '',
   noVoices: '',
   mechanicalVoice: '',
+  neuralOffer: '',
+  neuralOfferDetail: '',
+  neuralDownload: '',
+  neuralDownloading: '',
+  neuralFailed: '',
+  neuralDismiss: '',
+  neuralPrivacy: '',
+  neuralCredit: '',
+  engine: '',
+  engineSystem: '',
+  engineNeural: '',
+  neuralNoPitch: '',
   restart: '',
   follow: '',
   shortcuts: '',
@@ -109,6 +129,7 @@ const PREFS_KEY = 'nf-article-audio-prefs';
 interface AudioPrefs {
   speed?: number;
   voiceName?: string;
+  engine?: EnginePreference;
   follow?: boolean;
   shortcuts?: boolean;
   lineFocus?: boolean;
@@ -196,7 +217,11 @@ export function BlogAudioPlayer({
   const rateRef = React.useRef(DEFAULTS.speed);
   const pitchRef = React.useRef(DEFAULTS.pitch);
   const volumeRef = React.useRef(DEFAULTS.volume);
-  const followRef = React.useRef(true);  const lineFocusRef = React.useRef(false);
+  const neuralVoiceRef = React.useRef<NeuralVoice | null>(null);
+  const neuralSpeakerRef = React.useRef<NeuralSpeaker | null>(null);
+  const engineChoiceRef = React.useRef<'system' | 'neural'>('system');
+  const followRef = React.useRef(true);
+  const lineFocusRef = React.useRef(false);
   const sleepStopRef = React.useRef(false);
   const keyHandlerRef = React.useRef<(event: KeyboardEvent) => void>(() => {});
 
@@ -208,6 +233,19 @@ export function BlogAudioPlayer({
   const [pitch, setPitch] = React.useState(DEFAULTS.pitch);
   const [volume, setVolume] = React.useState(DEFAULTS.volume);
   const [failed, setFailed] = React.useState(false);
+  // Local neural voice (NF-AUDIO-002): `unsupported` until the mount effect has
+  // looked at the browser, `idle` when the offer can be shown, `ready` once the
+  // model is loaded, `error` if the download failed.
+  const [neuralStatus, setNeuralStatus] = React.useState<
+    'unsupported' | 'idle' | 'loading' | 'ready' | 'error'
+  >('unsupported');
+  // Set once, at mount: whether this browser could run a local voice at all. It
+  // must NOT change when the voice becomes ready, otherwise the engine would be
+  // recreated on activation and the reading would restart on a second instance.
+  const [neuralCapable, setNeuralCapable] = React.useState(false);
+  const [neuralProgress, setNeuralProgress] = React.useState(0);
+  const [neuralError, setNeuralError] = React.useState<string | null>(null);
+  const [enginePreference, setEnginePreference] = React.useState<EnginePreference>('auto');
   // Voices load asynchronously: `getVoices()` is empty on the first call, and
   // some browsers (Brave, LibreWolf, Mullvad) never expose any voice at all for
   // anti-fingerprinting reasons. We only warn after a grace period, so the
@@ -336,11 +374,58 @@ export function BlogAudioPlayer({
     };
   }, [trackSelector]);
 
+  // Local neural voice (NF-AUDIO-002). Detection does NOT depend on
+  // `speechSynthesis`: on Brave, LibreWolf and Mullvad the platform exposes no
+  // voice at all, and the local voice is then the only way to listen. The model is
+  // never downloaded on its own; the reader has to ask for it.
   React.useEffect(() => {
-    if (speechSupported) {
+    if (!neuralVoiceSupported()) return;
+    const voice = new NeuralVoice(lang);
+    neuralVoiceRef.current = voice;
+    // The state is set from a timer, exactly like the speech-engine detection
+    // above: the server render and the first client render must agree, and React
+    // Compiler forbids a synchronous setState in an effect body.
+    const timer = window.setTimeout(() => {
+      setNeuralCapable(true);
+      setNeuralStatus((current) => (current === 'ready' ? current : 'idle'));
+      const prefs = readPrefs();
+      if (prefs.engine) setEnginePreference(prefs.engine);
+    }, 0);
+    return () => {
+      window.clearTimeout(timer);
+      voice.dispose();
+      neuralVoiceRef.current = null;
+      neuralSpeakerRef.current?.dispose();
+      neuralSpeakerRef.current = null;
+    };
+  }, [lang]);
+
+  // Which platform voice family this device offers, so the decision below is a
+  // pure function (unit tested) instead of a condition buried in JSX.
+  const systemFamily = React.useMemo<SystemVoiceFamily>(
+    () => (voices.length ? bestVoiceFamily(voices, lang) : 'none'),
+    [voices, lang],
+  );
+  const neuralReady = neuralStatus === 'ready';
+
+  // Derived, never stored: the active engine is a pure function of the platform
+  // voices, the loaded local voice and the reader's preference (engine-ladder.ts).
+  // The ref is what the engine reads on the next chunk; the value drives the UI.
+  const engineChoice = chooseNarrationEngine({
+    systemFamily,
+    neuralReady,
+    preference: enginePreference,
+  });
+  React.useEffect(() => {
+    engineChoiceRef.current = engineChoice;
+  }, [engineChoice]);
+
+  React.useEffect(() => {
+    if (speechSupported || neuralReady) {
       savePrefs({
         speed,
         voiceName,
+        engine: enginePreference,
         follow,
         shortcuts,
         lineFocus,
@@ -352,18 +437,23 @@ export function BlogAudioPlayer({
         theme,
       });
     }
-  }, [speed, voiceName, follow, shortcuts, lineFocus, pitch, volume, fontSize, lineHeight, letterSpacing, theme, speechSupported]);
+  }, [speed, voiceName, enginePreference, follow, shortcuts, lineFocus, pitch, volume, fontSize, lineHeight, letterSpacing, theme, speechSupported, neuralReady]);
 
   // The shared engine owns playback, highlighting, follow and position. It is
   // recreated when the article (storage key) or the tracked root changes, which
   // stops the previous narration and restores the new article's position.
+  const canNarrate = speechSupported || neuralCapable;
+
   React.useEffect(() => {
-    if (!speechSupported) return;
+    if (!canNarrate) return;
     const engine = new NarrationEngine({
       getRoot: () => (trackSelector ? document.querySelector(trackSelector) : null),
       getFallbackText: () => (fallbackTextRef.current ? String(fallbackTextRef.current) : ''),
       getLang: () => langRef.current,
       getVoice: () => voiceRef.current,
+      // The engine asks this getter on every chunk, so switching engine mid-read
+      // needs no teardown; `null` means "use the browser speech engine".
+      getSpeaker: () => (engineChoiceRef.current === 'neural' ? neuralSpeakerRef.current : null),
       getRate: () => rateRef.current,
       getPitch: () => pitchRef.current,
       getVolume: () => volumeRef.current,
@@ -385,7 +475,7 @@ export function BlogAudioPlayer({
       engine.destroy();
       engineRef.current = null;
     };
-  }, [speechSupported, trackSelector, storageKey]);
+  }, [canNarrate, trackSelector, storageKey]);
 
   // Apply reading comfort to the article body (external DOM, not React state).
   React.useEffect(() => {
@@ -449,6 +539,9 @@ export function BlogAudioPlayer({
 
   const toggle = React.useCallback(() => {
     setFailed(false);
+    // Inside the user gesture: this is where a strict browser (iOS/macOS Safari)
+    // grants the audio element the right to play later.
+    neuralSpeakerRef.current?.unlock();
     engineRef.current?.toggle();
   }, []);
 
@@ -478,6 +571,52 @@ export function BlogAudioPlayer({
     const engine = engineRef.current;
     if (engine && engine.mode !== 'idle') engine.play(engine.index, engine.wordOffset);
   }, []);
+
+  /**
+   * Download and switch to the local neural voice (NF-AUDIO-002). Nothing is
+   * fetched before this click, and the model stays on the device.
+   */
+  const activateNeural = React.useCallback(() => {
+    const voice = neuralVoiceRef.current;
+    if (!voice) return;
+    setNeuralError(null);
+    setNeuralProgress(0);
+    setNeuralStatus('loading');
+    voice
+      .load(({ loaded, total }) => setNeuralProgress(total ? Math.min(1, loaded / total) : 0))
+      .then(() => {
+        const speaker = new NeuralSpeaker(voice, { onError: (message) => setNeuralError(message) });
+        neuralSpeakerRef.current?.dispose();
+        neuralSpeakerRef.current = speaker;
+        speaker.unlock();
+        setNeuralStatus('ready');
+        // The ref is what the engine reads on the next chunk, so it must change
+        // before the restart below; the state only drives re-rendering.
+        engineChoiceRef.current = 'neural';
+        setEnginePreference('neural');
+        restartIfActive();
+      })
+      .catch((error: unknown) => {
+        setNeuralStatus('error');
+        setNeuralError(error instanceof Error ? error.message : String(error));
+      });
+  }, [restartIfActive]);
+
+  /** "Keep the system voice": the offer never comes back on its own. */
+  const dismissNeural = React.useCallback(() => {
+    setEnginePreference('system');
+    setNeuralStatus(neuralStatus === 'error' ? 'error' : 'idle');
+    restartIfActive();
+  }, [neuralStatus, restartIfActive]);
+
+  const chooseEngine = React.useCallback(
+    (preference: EnginePreference) => {
+      engineChoiceRef.current = preference === 'neural' && neuralReady ? 'neural' : 'system';
+      setEnginePreference(preference);
+      restartIfActive();
+    },
+    [neuralReady, restartIfActive],
+  );
 
   const previewVoice = React.useCallback(() => {
     const sample = lang === 'fr' ? 'Voici la voix sélectionnée pour la lecture.' : 'This is the selected reading voice.';
@@ -597,7 +736,7 @@ export function BlogAudioPlayer({
   }, [speechSupported, shortcuts]);
 
   const hasText = Boolean(text && text.trim()) || tracking;
-  if (!speechSupported || !hasText) return null;
+  if (!canNarrate || !hasText) return null;
 
   const iconButton =
     'inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-50';
@@ -608,12 +747,29 @@ export function BlogAudioPlayer({
   // Mullvad case: the Web Speech API exists but deliberately exposes no voice.
   // We only INFORM: disabling the controls would break real WebKit/Safari cases
   // where voices arrive late, and the engine already owns the failure state.
-  const noVoices = speechSupported && voicesChecked && voices.length === 0 && !failed;
+  // A loaded local voice is a real voice: the "no voices" notice must not
+  // replace the progress bar once the reader has one (measured 2026-11-09 in
+  // headless Chromium: the seek slider disappeared while the audio played).
+  // The local neural voice is offered exactly when it can change something for
+  // this reader: a mechanical or missing platform voice, a browser that can run
+  // it, and no previous "keep the system voice" (see engine-ladder.ts).
+  const offerNeural = shouldOfferNeuralVoice({
+    systemFamily,
+    neuralSupported: neuralStatus !== 'unsupported',
+    neuralReady,
+    preference: enginePreference,
+  });
+  const neuralSizeMb = Math.round(neuralDownloadBytes(lang) / (1024 * 1024));
+
+  // When the local voice can be offered, the offer IS the explanation: showing
+  // "no voice is visible" next to a download button would be redundant and
+  // contradictory.
+  const noVoices =
+    speechSupported && !neuralReady && !offerNeural && voicesChecked && voices.length === 0 && !failed;
   // Voices exist, but the best one is the mechanical espeak family. Inform
   // without blocking: the reader can still listen, and the message says how to
   // get a neural voice and why the browser must be reopened.
-  const mechanicalVoice =
-    speechSupported && voicesChecked && !noVoices && onlyMechanicalVoices(voices, lang);
+  const mechanicalVoice = speechSupported && voicesChecked && !noVoices && systemFamily === 'espeak';
 
   const fieldClass =
     'rounded-md border border-input bg-background px-2 text-sm text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring [&>option]:bg-background [&>option]:text-foreground';
@@ -625,6 +781,8 @@ export function BlogAudioPlayer({
       data-audio-tracking={tracking ? 'on' : 'off'}
       data-audio-highlight={canHighlight ? 'on' : 'off'}
       data-audio-saved={hasSavedPosition ? 'on' : 'off'}
+      data-audio-engine={engineChoice}
+      data-audio-neural={neuralStatus}
       className={cn('mb-6 rounded-xl border border-border bg-card p-4', className)}
     >
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-5">
@@ -683,8 +841,58 @@ export function BlogAudioPlayer({
             </span>
           </div>
 
-          {mechanicalVoice ? (
-            <p className="text-xs text-muted-foreground" role="alert">{L.mechanicalVoice}</p>
+          {neuralStatus === 'error' ? (
+            <div role="alert" data-testid="audio-neural-error" className="rounded-lg border border-destructive/40 bg-destructive/5 p-2 text-xs text-destructive">
+              <p>{L.neuralFailed}</p>
+              {neuralError ? <p className="mt-0.5 opacity-80">{neuralError}</p> : null}
+              <button
+                type="button"
+                onClick={activateNeural}
+                className="mt-1 rounded-md border border-border px-2 py-1 text-xs text-foreground hover:bg-muted"
+              >
+                {L.neuralDownload}
+              </button>
+            </div>
+          ) : offerNeural ? (
+            <div
+              data-testid="audio-neural-offer"
+              className="rounded-lg border border-primary/30 bg-primary/5 p-2 text-xs text-foreground"
+            >
+              <p className="font-medium">{L.neuralOffer}</p>
+              <p className="mt-0.5 text-muted-foreground">
+                {L.neuralOfferDetail.replace('{size}', String(neuralSizeMb))}
+              </p>
+              {neuralStatus === 'loading' ? (
+                <div className="mt-1.5" data-testid="audio-neural-progress">
+                  <progress className="h-1.5 w-full" value={neuralProgress} max={1} />
+                  <span className="font-mono tabular-nums">{Math.round(neuralProgress * 100)} %</span>
+                </div>
+              ) : (
+                <div className="mt-1.5 flex flex-wrap items-center gap-2">
+                  <button
+                    type="button"
+                    data-testid="audio-neural-download"
+                    onClick={activateNeural}
+                    className="rounded-md bg-primary px-2 py-1 text-xs font-medium text-primary-foreground hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  >
+                    {L.neuralDownload}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={dismissNeural}
+                    className="rounded-md border border-border px-2 py-1 text-xs text-muted-foreground hover:bg-muted"
+                  >
+                    {L.neuralDismiss}
+                  </button>
+                </div>
+              )}
+              <p className="mt-1 text-[11px] text-muted-foreground">{L.neuralPrivacy}</p>
+              <p className="text-[11px] text-muted-foreground">{L.neuralCredit}</p>
+            </div>
+          ) : mechanicalVoice ? (
+            <p className="text-xs text-muted-foreground" role="alert">
+              {L.mechanicalVoice}
+            </p>
           ) : null}
 
           {failed ? (
@@ -754,7 +962,21 @@ export function BlogAudioPlayer({
             <Keyboard aria-hidden="true" className="h-4 w-4" />
           </button>
 
-          {languageVoices.length > 0 ? (
+          {neuralReady ? (
+            <select
+              value={enginePreference === 'system' ? 'system' : 'neural'}
+              onChange={(event) => chooseEngine(event.target.value as EnginePreference)}
+              aria-label={L.engine}
+              title={L.engine}
+              data-testid="audio-engine"
+              className={cn(fieldClass, 'h-9 max-w-44')}
+            >
+              <option value="neural">{L.engineNeural}</option>
+              <option value="system">{L.engineSystem}</option>
+            </select>
+          ) : null}
+
+          {engineChoice === 'system' && languageVoices.length > 0 ? (
             <select
               value={selectedVoiceName}
               onChange={(event) => {
@@ -877,18 +1099,26 @@ export function BlogAudioPlayer({
               title={L.volumeTooltip}
               className={rangeClass}
             />
-            <span className="text-xs font-medium text-muted-foreground">{L.pitch}</span>
-            <input
-              type="range"
-              min={0.5}
-              max={1.5}
-              step={0.05}
-              value={pitch}
-              onChange={(event) => setPitch(Number(event.target.value))}
-              aria-label={L.pitch}
-              title={L.pitchTooltip}
-              className={rangeClass}
-            />
+            {/* Piper has no pitch control: showing a dead slider would be a lie,
+                so the row says why instead (no dead controls). */}
+            {engineChoice === 'system' ? (
+              <>
+                <span className="text-xs font-medium text-muted-foreground">{L.pitch}</span>
+                <input
+                  type="range"
+                  min={0.5}
+                  max={1.5}
+                  step={0.05}
+                  value={pitch}
+                  onChange={(event) => setPitch(Number(event.target.value))}
+                  aria-label={L.pitch}
+                  title={L.pitchTooltip}
+                  className={rangeClass}
+                />
+              </>
+            ) : (
+              <p className="text-xs text-muted-foreground">{L.neuralNoPitch}</p>
+            )}
           </div>
 
           <div className="flex flex-col gap-2 sm:col-span-2 lg:col-span-4">

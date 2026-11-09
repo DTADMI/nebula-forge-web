@@ -74,7 +74,12 @@ function routeExists(link) {
 const problems = [];
 const seen = new Set();
 
-const ASSET_PREFIXES = ["/images/", "/fonts/", "/icons/", "/_next/"];
+// Static assets, not routes. `/audio-voices/` holds the local neural voice
+// (NF-AUDIO-002): the files are BUILD ARTIFACTS, fetched and checksum-verified by
+// `scripts/fetch-audio-voices.mjs` before `build`/`dev`, and deliberately not
+// committed, so this guard cannot see them in `public/`. The script is its
+// guard, not this one.
+const ASSET_PREFIXES = ["/images/", "/fonts/", "/icons/", "/_next/", "/audio-voices", "/audio/blog"];
 
 function record(file, link) {
   if (!link.startsWith("/")) return; // external or relative-to-file

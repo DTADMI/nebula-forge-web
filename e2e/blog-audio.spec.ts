@@ -82,10 +82,20 @@ test.describe("Blog narration voice selector reflects the platform voices", () =
     const player = page.getByTestId("blog-audio-player");
     await expect(player).toBeVisible();
 
-    // The message explains the cause and names the fix (no dead control).
-    await expect(player.getByRole("alert")).toContainText(/aucune voix|no voice/i, {
-      timeout: 5000,
-    });
+    // Two informed states are correct, and never a dead control:
+    //  - a browser that can run the local neural voice offers it (NF-AUDIO-002);
+    //  - otherwise the player explains that no voice is visible.
+    const offer = player.getByTestId("audio-neural-offer");
+    const alert = player.getByRole("alert");
+    // Either informed state is correct; wait for whichever arrives first instead
+    // of guessing, so the test never races the mount effect.
+    await expect(offer.or(alert)).toBeVisible({ timeout: 8000 });
+    if (await offer.isVisible()) {
+      await expect(offer).toContainText(/neuronale|neural/i);
+      await expect(player.getByTestId("audio-neural-download")).toBeEnabled();
+    } else {
+      await expect(alert).toContainText(/aucune voix|no voice/i);
+    }
     expect(
       await player.locator('select[aria-label*="voix" i], select[aria-label*="voice" i]').count(),
     ).toBe(0);
@@ -129,8 +139,16 @@ test.describe("Blog narration voice selector reflects the platform voices", () =
     test.skip(!state.supported, "No speech engine in this browser");
     if (state.total === 0) {
       // The platform hides the list: the informed state is the correct result,
-      // and the deterministic test above already guards it.
-      await expect(player.getByRole("alert")).toContainText(/aucune voix|no voice/i);
+      // and the deterministic test above already guards it. On a browser that can
+      // run the local neural voice, that informed state is the offer.
+      const offer = player.getByTestId("audio-neural-offer");
+      const alert = player.getByRole("alert");
+      await expect(offer.or(alert)).toBeVisible({ timeout: 8000 });
+      if (await offer.isVisible()) {
+        await expect(offer).toContainText(/neuronale|neural/i);
+      } else {
+        await expect(alert).toContainText(/aucune voix|no voice/i);
+      }
       return;
     }
     test.skip(state.langVoices === 0, `No ${state.lang} voice exposed by this browser`);
@@ -138,6 +156,82 @@ test.describe("Blog narration voice selector reflects the platform voices", () =
     const selector = player.locator('select[aria-label*="voix" i], select[aria-label*="voice" i]');
     await expect(selector).toBeVisible();
     expect(await selector.locator("option").count()).toBeGreaterThanOrEqual(1);
+  });
+});
+
+test.describe("Local neural voice (NF-AUDIO-002)", () => {
+  // The local voice is a download, so it is offered only when it can change
+  // something: a mechanical or missing platform voice. The assertions below are
+  // deterministic because the platform voices are stubbed.
+  const stubVoices = `
+    (names) => {
+      const voices = names.map((name, index) => ({
+        name,
+        lang: index % 2 === 0 ? 'fr-FR' : 'en-US',
+        localService: true,
+        default: index === 0,
+      }));
+      const synth = {
+        speaking: false,
+        paused: false,
+        pending: false,
+        onvoiceschanged: null,
+        getVoices: () => voices,
+        addEventListener() {},
+        removeEventListener() {},
+        speak() {},
+        cancel() {},
+        pause() {},
+        resume() {},
+      };
+      Object.defineProperty(window, 'speechSynthesis', { value: synth, configurable: true });
+    }
+  `;
+
+  test("a mechanical platform voice offers the neural voice, with its size and its privacy", async ({
+    page,
+  }) => {
+    await page.addInitScript(`(${stubVoices})(['French (France)+Edward', 'English (America)+Adam'])`);
+    await page.goto("/blog/langue-nationale-glottophobie-accents-quebec", {
+      waitUntil: "domcontentloaded",
+    });
+    const player = page.getByTestId("blog-audio-player");
+    const offer = player.getByTestId("audio-neural-offer");
+    await expect(offer).toBeVisible({ timeout: 8000 });
+    // The reader is told what it costs and that nothing leaves the device.
+    await expect(offer).toContainText(/Mo|MB/);
+    await expect(offer).toContainText(/appareil|device|navigateur|browser/i);
+    // And the download is a real control, not decoration.
+    await expect(player.getByTestId("audio-neural-download")).toBeEnabled();
+  });
+
+  test("a neural platform voice is kept: no download is proposed", async ({ page }) => {
+    await page.addInitScript(
+      `(${stubVoices})(['Microsoft Julie Online (Natural)', 'Microsoft Sylvie Online (Natural)'])`,
+    );
+    await page.goto("/blog/langue-nationale-glottophobie-accents-quebec", {
+      waitUntil: "domcontentloaded",
+    });
+    const player = page.getByTestId("blog-audio-player");
+    await expect(player).toBeVisible();
+    await page.waitForTimeout(2000);
+    await expect(player.getByTestId("audio-neural-offer")).toHaveCount(0);
+    await expect(player).toHaveAttribute("data-audio-engine", "system");
+  });
+
+  test("a failed download is reported, and the system voice stays usable", async ({ page }) => {
+    await page.addInitScript(`(${stubVoices})(['French (France)+Edward'])`);
+    // Fail the model fetch: the player must say so instead of showing a button
+    // that silently does nothing.
+    await page.route("**/audio-voices/*.onnx", (route) => route.fulfill({ status: 503, body: "no" }));
+    await page.goto("/blog/langue-nationale-glottophobie-accents-quebec", {
+      waitUntil: "domcontentloaded",
+    });
+    const player = page.getByTestId("blog-audio-player");
+    await player.getByTestId("audio-neural-download").click({ timeout: 8000 });
+    await expect(player).toHaveAttribute("data-audio-neural", "error", { timeout: 30000 });
+    await expect(player.getByRole("alert")).toContainText(/échoué|failed/i);
+    await expect(page.getByTestId("audio-toggle")).toBeEnabled();
   });
 });
 

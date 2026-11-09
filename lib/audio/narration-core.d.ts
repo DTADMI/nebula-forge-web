@@ -35,11 +35,54 @@ export function wordIndexAtPoint(words: AudioWord[], x: number, y: number): numb
 
 export type NarrationMode = 'idle' | 'playing' | 'paused';
 
+/**
+ * One chunk handed to a speech backend. The backend answers through the
+ * callbacks: `onStart` when audio really begins, `onBoundary` with the number of
+ * words already spoken, and `onDone` exactly once when the audio is over.
+ */
+export interface NarrationRequest {
+  text: string;
+  lang: string;
+  rate: number;
+  pitch: number;
+  volume: number;
+  voice: SpeechSynthesisVoice | null;
+  onStart: () => void;
+  onBoundary: (wordsSpoken: number) => void;
+  onDone: () => void;
+}
+
+/**
+ * Speech backend. The default is the browser Web Speech API (`SystemSpeaker`).
+ * A host can supply another one (a local neural voice, for instance) to replace
+ * a mechanical platform voice without touching the reading logic.
+ */
+export interface NarrationSpeaker {
+  speak(request: NarrationRequest): void;
+  cancel(): void;
+  clearTimers?(): void;
+  pause?(): void;
+  resume?(): void;
+  /** Synthesize a chunk before it is needed (local backends only). */
+  prefetch?(text: string, rate: number): void;
+}
+
+export class SystemSpeaker implements NarrationSpeaker {
+  constructor(engine: NarrationEngine);
+  speak(request: NarrationRequest): void;
+  cancel(): void;
+  clearTimers(): void;
+  pause(): void;
+  resume(): void;
+}
+
 export interface NarrationEngineOptions {
   getRoot: () => Element | null;
   getFallbackText?: () => string;
   getLang?: () => string;
   getVoice?: () => SpeechSynthesisVoice | null;
+  /** Overrides the browser speech engine with a host-provided backend. */
+  getSpeaker?: () => NarrationSpeaker | null;
   getRate?: () => number;
   getPitch?: () => number;
   getVolume?: () => number;
