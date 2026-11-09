@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { Calendar, ChevronLeft, ChevronRight, Search, SlidersHorizontal, X } from "lucide-react";
 import { TAB_COLORS, categoryBadgeColor } from "@/lib/blog-category-colors";
+import { formatPostDate } from "@/lib/format-date";
 import { useTranslation } from "@/lib/i18n/provider";
 import {
   LENGTH_KEYS,
@@ -362,11 +363,7 @@ export function BlogListClient({ posts }: { posts: BlogListPost[] }) {
                   {post.category}
                 </span>
                 <time dateTime={post.date}>
-                  {new Date(post.date).toLocaleDateString(locale === "fr" ? "fr-CA" : "en-CA", {
-                    year: "numeric",
-                    month: "long",
-                    day: "numeric",
-                  })}
+                  {formatPostDate(post.date, locale)}
                 </time>
                 <span className="inline-flex items-center gap-1">
                   <Calendar className="h-3 w-3" aria-hidden />

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState, type ReactNode } from "react";
 import { ArrowLeft, BookOpen, Calendar, Clock3, Globe, Heart, List, Mail } from "lucide-react";
 import { useI18n } from "@/lib/i18n/provider";
+import { formatPostDate } from "@/lib/format-date";
 import { categoryBadgeColor } from "@/lib/blog-category-colors";
 import { BlogAudioPlayer } from "@/components/blog/blog-audio-player";
 import type { RelatedPost } from "@/lib/blog-related";
@@ -56,11 +57,10 @@ export function BlogArticle({ fr, en, category, dateIso, storageKey, related = [
   }, []);
   const view = locale === "en" && en ? en : fr;
   const hasEn = Boolean(en);
-  const displayDate = new Date(dateIso).toLocaleDateString(locale === "fr" ? "fr-CA" : "en-CA", {
-    year: "numeric",
-    month: "long",
-    day: "numeric",
-  });
+  // Fixed UTC zone, shared formatter: a date formatted with the machine's zone
+  // differed between the build machine and the browser (React error #418 on
+  // every note in production, 2026-11-09).
+  const displayDate = formatPostDate(dateIso, locale);
 
   return (
     <div className="container mx-auto max-w-6xl px-4 pt-20 pb-10 md:pt-24 md:pb-16">
