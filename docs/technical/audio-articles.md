@@ -158,7 +158,7 @@ dupliquer la logique de lecture. Les trois hôtes (NFW, Ascent Legacy,
 StoryForge) partagent le même fichier, et `scripts/check-narration-core-sync.mjs`
 échoue si une copie diverge.
 
-### Deux pannes silencieuses trouvées en chemin
+### Trois pannes silencieuses trouvées en chemin
 
 - **La CSP refusait le média.** Sans directive `media-src`, le navigateur
   retombe sur `default-src 'self'` et **refuse les URL `blob:`** : la voix se
@@ -168,6 +168,14 @@ StoryForge) partagent le même fichier, et `scripts/check-narration-core-sync.mj
   remplaçait la barre de progression alors qu'une voix locale était chargée et
   jouait. Une voix locale est une vraie voix : l'avis est supprimé dès qu'elle
   est prête.
+- **La voix « revenait robotique » après un redémarrage** (signalé le
+  9 novembre 2026, alors que la voix neuronale avait bien été entendue). La
+  préférence était enregistrée, mais l'activation exigeait un clic à chaque
+  visite : un rechargement retombait donc sur la voix du système, mécanique. Un
+  modèle déjà présent sur l'appareil n'est pas un téléchargement : il est
+  rechargé au démarrage sans rien demander (`shouldAutoLoadNeuralVoice`). Vérifié
+  par un profil de navigateur persistant : voix neuronale de retour en 1,2 s,
+  sans clic, et le curseur avance toujours.
 
 ### Coût et licences, dits franchement
 

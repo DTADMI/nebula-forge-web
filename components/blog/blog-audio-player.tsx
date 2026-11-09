@@ -24,6 +24,7 @@ import { NarrationEngine, type NarrationMode } from '@/lib/audio/narration-core'
 import { bestVoiceFamily, curateVoices, pickVoice } from '@/lib/audio/voice-catalog';
 import {
   chooseNarrationEngine,
+  shouldAutoLoadNeuralVoice,
   shouldOfferNeuralVoice,
   type EnginePreference,
   type SystemVoiceFamily,
@@ -378,6 +379,38 @@ export function BlogAudioPlayer({
   // `speechSynthesis`: on Brave, LibreWolf and Mullvad the platform exposes no
   // voice at all, and the local voice is then the only way to listen. The model is
   // never downloaded on its own; the reader has to ask for it.
+  /**
+   * Load the local voice and route narration through it, either because the
+   * reader clicked (a download) or because the model is already on the device
+   * (a reload). Playback still needs a gesture; loading does not.
+   */
+  const startNeuralVoice = React.useCallback(() => {
+    const voice = neuralVoiceRef.current;
+    if (!voice) return;
+    setNeuralError(null);
+    setNeuralProgress(0);
+    setNeuralStatus('loading');
+    void voice
+      .load(({ loaded, total }) => setNeuralProgress(total ? Math.min(1, loaded / total) : 0))
+      .then(() => {
+        const speaker = new NeuralSpeaker(voice, { onError: (message) => setNeuralError(message) });
+        neuralSpeakerRef.current?.dispose();
+        neuralSpeakerRef.current = speaker;
+        speaker.unlock();
+        setNeuralStatus('ready');
+        // The ref is what the engine reads on the next chunk, so it must change
+        // before the restart below; the state only drives re-rendering.
+        engineChoiceRef.current = 'neural';
+        setEnginePreference('neural');
+        const engine = engineRef.current;
+        if (engine && engine.mode !== 'idle') engine.play(engine.index, engine.wordOffset);
+      })
+      .catch((error: unknown) => {
+        setNeuralStatus('error');
+        setNeuralError(error instanceof Error ? error.message : String(error));
+      });
+  }, []);
+
   React.useEffect(() => {
     if (!neuralVoiceSupported()) return;
     const voice = new NeuralVoice(lang);
@@ -389,7 +422,18 @@ export function BlogAudioPlayer({
       setNeuralCapable(true);
       setNeuralStatus((current) => (current === 'ready' ? current : 'idle'));
       const prefs = readPrefs();
+      const preference = prefs.engine ?? 'auto';
       if (prefs.engine) setEnginePreference(prefs.engine);
+      // A voice already on the device comes back without a click. Without this,
+      // the reader heard the neural voice once, restarted the browser, and got
+      // the mechanical system voice again: reported as "the robotic voice is
+      // back" on 2026-11-09, which is exactly what this restores.
+      void voice
+        .isCached()
+        .then((cached) => {
+          if (shouldAutoLoadNeuralVoice({ cached, preference })) startNeuralVoice();
+        })
+        .catch(() => undefined);
     }, 0);
     return () => {
       window.clearTimeout(timer);
@@ -398,7 +442,7 @@ export function BlogAudioPlayer({
       neuralSpeakerRef.current?.dispose();
       neuralSpeakerRef.current = null;
     };
-  }, [lang]);
+  }, [lang, startNeuralVoice]);
 
   // Which platform voice family this device offers, so the decision below is a
   // pure function (unit tested) instead of a condition buried in JSX.
@@ -576,31 +620,7 @@ export function BlogAudioPlayer({
    * Download and switch to the local neural voice (NF-AUDIO-002). Nothing is
    * fetched before this click, and the model stays on the device.
    */
-  const activateNeural = React.useCallback(() => {
-    const voice = neuralVoiceRef.current;
-    if (!voice) return;
-    setNeuralError(null);
-    setNeuralProgress(0);
-    setNeuralStatus('loading');
-    voice
-      .load(({ loaded, total }) => setNeuralProgress(total ? Math.min(1, loaded / total) : 0))
-      .then(() => {
-        const speaker = new NeuralSpeaker(voice, { onError: (message) => setNeuralError(message) });
-        neuralSpeakerRef.current?.dispose();
-        neuralSpeakerRef.current = speaker;
-        speaker.unlock();
-        setNeuralStatus('ready');
-        // The ref is what the engine reads on the next chunk, so it must change
-        // before the restart below; the state only drives re-rendering.
-        engineChoiceRef.current = 'neural';
-        setEnginePreference('neural');
-        restartIfActive();
-      })
-      .catch((error: unknown) => {
-        setNeuralStatus('error');
-        setNeuralError(error instanceof Error ? error.message : String(error));
-      });
-  }, [restartIfActive]);
+  const activateNeural = startNeuralVoice;
 
   /** "Keep the system voice": the offer never comes back on its own. */
   const dismissNeural = React.useCallback(() => {

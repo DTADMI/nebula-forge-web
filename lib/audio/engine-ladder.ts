@@ -68,3 +68,25 @@ export function shouldOfferNeuralVoice(input: NeuralOfferInput): boolean {
   // A known-good platform voice: do not spend 90 MB of the reader's bandwidth.
   return systemVoiceIsMechanical(input.systemFamily);
 }
+
+export interface NeuralAutoLoadInput {
+  /** The model is already stored on this device (Cache API). */
+  cached: boolean;
+  preference: EnginePreference;
+}
+
+/**
+ * Whether to load the local voice again WITHOUT asking, at page load.
+ *
+ * The defect this prevents is measured and reported by the reader: the voice was
+ * downloaded, heard, and then "came back robotic" after restarting Firefox,
+ * because activation used to need a click every visit and the fallback is the
+ * system voice. A model already on the device is not a download: load it, and
+ * let the ladder decide whether it is actually used.
+ *
+ * A reader who explicitly chose the system voice is never overridden.
+ */
+export function shouldAutoLoadNeuralVoice(input: NeuralAutoLoadInput): boolean {
+  if (!input.cached) return false;
+  return input.preference === 'neural' || input.preference === 'auto';
+}

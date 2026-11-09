@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 
 import {
   chooseNarrationEngine,
+  shouldAutoLoadNeuralVoice,
   shouldOfferNeuralVoice,
   systemVoiceIsMechanical,
 } from "@/lib/audio/engine-ladder";
@@ -83,5 +84,21 @@ describe("shouldOfferNeuralVoice", () => {
 
   it("never offers it on a browser that cannot run it", () => {
     expect(shouldOfferNeuralVoice({ ...base, neuralSupported: false })).toBe(false);
+  });
+});
+
+describe("shouldAutoLoadNeuralVoice", () => {
+  it("loads a voice that is already on the device, without asking again", () => {
+    expect(shouldAutoLoadNeuralVoice({ cached: true, preference: "auto" })).toBe(true);
+    expect(shouldAutoLoadNeuralVoice({ cached: true, preference: "neural" })).toBe(true);
+  });
+
+  it("never loads (or downloads) a voice that is not there yet", () => {
+    expect(shouldAutoLoadNeuralVoice({ cached: false, preference: "neural" })).toBe(false);
+    expect(shouldAutoLoadNeuralVoice({ cached: false, preference: "auto" })).toBe(false);
+  });
+
+  it("never overrides a reader who chose the system voice", () => {
+    expect(shouldAutoLoadNeuralVoice({ cached: true, preference: "system" })).toBe(false);
   });
 });
