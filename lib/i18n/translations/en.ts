@@ -1255,6 +1255,7 @@ const en: Translations = {
     engineSystem: "System voice",
     engineNeural: "Local neural voice",
     neuralNoPitch: "The neural voice has no pitch control.",
+    neuralCancel: "Cancel",
     bookmarks: "Bookmarks",
     addBookmark: "Mark this spot",
     noBookmarks: "No bookmark on this note yet: mark the spot you want to come back to.",

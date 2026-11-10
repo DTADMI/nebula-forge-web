@@ -188,6 +188,22 @@ opérations sont des fonctions pures (`lib/audio/bookmarks.ts`), testées
 unitairement ; l'e2e (Chromium, Firefox, WebKit) vérifie création, persistance après
 rechargement et retrait.
 
+### Un téléchargement de 63 Mo peut être annulé
+
+Le premier usage télécharge une voix : 63 Mo. Sans issue, c'est un piège sur un
+forfait mobile, ou pour qui change d'avis. Le bouton « Annuler », visible pendant le
+téléchargement, appelle `NeuralVoice.abort()` : la requête et la boucle de lecture du
+flux s'arrêtent, le flux est libéré, **rien n'est écrit dans le cache** (aucun fichier
+à moitié téléchargé ne peut être pris pour un modèle valide), et l'offre revient sans
+message d'erreur, parce qu'une annulation n'est pas une panne.
+
+Mesure du 9 novembre (réponse du modèle retardée de 20 s pour avoir le temps
+d'annuler) : après « Annuler », `data-audio-neural` repasse à `idle`, l'offre et le
+bouton de téléchargement reviennent, aucun message d'erreur, cache vide, aucune
+erreur console. Gardes : `tests/unit/neural-voice-fetch.test.ts` (flux fusionné,
+annulation en cours de flux, échec HTTP réel, et `isAbort` qui distingue annulation et
+panne).
+
 ### Ce que nous stockons est visible et effaçable
 
 Le cache audio est utile (une phrase déjà entendue ne se resynthetise pas) mais il

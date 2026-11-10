@@ -109,7 +109,7 @@ entre ces vingt-sept notes.
 Etat de la voix neuronale locale (NF-AUDIO-002) et du lecteur, pour reprendre sans
 relire le fil.
 
-**Fait** : liste de voix issue d'une seule fonction testee (`voiceOptionsFor`), echec
+**Fait** : annulation d'un telechargement, liste de voix issue d'une seule fonction testee (`voiceOptionsFor`), echec
 de synthese annonce au lieu d'etre saute en silence, voix Piper en WebAssembly (93 Mo telecharges une fois, caches), echelle
 systeme -> locale -> systeme, retour automatique de la voix apres redemarrage, cache
 audio persistant des morceaux entendus, liste de voix qui suit le moteur, deux
@@ -118,13 +118,18 @@ date de publication lue en UTC (l'erreur d'hydratation React #418 venait de la).
 
 **Reste ouvert**
 
-1. **Porter la voix neuronale dans VoxForge** : **Pocket est fait** (moteur local,
+1. ~~Annulation d'un telechargement de voix~~ : **fait** (9 novembre 2026) — bouton
+   « Annuler » pendant le telechargement, `abort()` sur la requete et sur la boucle de
+   flux, cache laisse vide, offre de retour sans message d'erreur. Garde :
+   `tests/unit/neural-voice-fetch.test.ts` et une mesure en navigateur (reponse
+   retardee de 20 s).
+2. **Porter la voix neuronale dans VoxForge** : **Pocket est fait** (moteur local,
    telechargement sur consentement, lecture hors ligne verifiee). Reste l'extension :
    un service worker MV3 ne peut pas heberger le moteur (mesure), l'hote doit etre un
    document hors ecran (Chromium seul) ou une page d'extension (portable). Le
    catalogue de voix est desormais synchronise dans les deux sens (`voiceOptionsFor`,
    `heardQuality` cote NFW).
-2. ~~Controle de la progression par phrase~~ : **refuse apres analyse**. Decouper plus
+3. ~~Controle de la progression par phrase~~ : **refuse apres analyse**. Decouper plus
    fin pour le backend local changerait le nombre de morceaux, or l'index de morceau
    EST l'unite de stockage de la position memorisee et des signets : un decoupage qui
    depend du moteur desynchroniserait les deux a chaque bascule.

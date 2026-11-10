@@ -106,6 +106,15 @@ export function neuralVoiceSupported(): boolean {
   return typeof Worker !== 'undefined' && typeof WebAssembly !== 'undefined' && typeof fetch === 'function';
 }
 
+/** True for the "the reader cancelled" error, which must never be shown as a fault. */
+export function isAbort(error: unknown): boolean {
+  if (!error) return false;
+  if (typeof error === 'object' && 'name' in error && (error as { name?: string }).name === 'AbortError') {
+    return true;
+  }
+  return error instanceof Error && /abort/i.test(error.message);
+}
+
 async function readCache(url: string): Promise<ArrayBuffer | null> {
   if (typeof caches === 'undefined') return null;
   try {
@@ -128,25 +137,41 @@ async function writeCache(url: string, buffer: ArrayBuffer): Promise<void> {
   }
 }
 
-async function fetchWithProgress(
+/**
+ * Download with progress, and with a way OUT.
+ *
+ * A voice is 63 MB: on a phone plan, or when the reader changes their mind, an
+ * uncancellable download is a trap. The signal aborts the request and the chunk
+ * loop, and the error keeps its `AbortError` name so the caller can tell
+ * "cancelled" from "failed" (one deserves a message, the other does not).
+ */
+export async function fetchWithProgress(
   url: string,
   onProgress?: (progress: NeuralVoiceProgress) => void,
+  signal?: AbortSignal,
 ): Promise<ArrayBuffer> {
-  const response = await fetch(url);
+  const response = await fetch(url, signal ? { signal } : undefined);
   if (!response.ok) throw new Error(`${response.status} ${url}`);
   const total = Number(response.headers.get('content-length') ?? 0);
   if (!response.body) return response.arrayBuffer();
   const reader = response.body.getReader();
   const chunks: Uint8Array[] = [];
   let loaded = 0;
-  for (;;) {
-    const { done, value } = await reader.read();
-    if (done) break;
-    if (value) {
-      chunks.push(value);
-      loaded += value.byteLength;
-      if (onProgress) onProgress({ loaded, total: total || loaded });
+  try {
+    for (;;) {
+      if (signal?.aborted) throw new DOMException('aborted', 'AbortError');
+      const { done, value } = await reader.read();
+      if (done) break;
+      if (value) {
+        chunks.push(value);
+        loaded += value.byteLength;
+        if (onProgress) onProgress({ loaded, total: total || loaded });
+      }
     }
+  } catch (error) {
+    // Release the stream, so the connection is not kept open after a cancel.
+    void reader.cancel().catch(() => undefined);
+    throw error;
   }
   const merged = new Uint8Array(loaded);
   let offset = 0;
@@ -193,6 +218,7 @@ export class NeuralVoice {
   private readonly inits = new Map<number, PendingInit>();
   private readonly synths = new Map<number, PendingSynth>();
   private loadPromise: Promise<void> | null = null;
+  private controller: AbortController | null = null;
 
   constructor(
     lang: NeuralLang,
@@ -219,29 +245,48 @@ export class NeuralVoice {
   }
 
   /** Download (or read from cache) and initialise. Idempotent. */
-  load(onProgress?: (progress: NeuralVoiceProgress) => void): Promise<void> {
+  load(onProgress?: (progress: NeuralVoiceProgress) => void, signal?: AbortSignal): Promise<void> {
     if (this.loadPromise) return this.loadPromise;
     this.status = 'loading';
     this.error = null;
-    this.loadPromise = this.doLoad(onProgress).catch((error: unknown) => {
+    this.controller = signal ? null : new AbortController();
+    const effective = signal ?? this.controller?.signal;
+    this.loadPromise = this.doLoad(onProgress, effective).catch((error: unknown) => {
+      this.loadPromise = null;
+      // A cancel is not a failure: the reader asked for it, so the voice goes back
+      // to "not downloaded" without an error message.
+      if (isAbort(error)) {
+        this.status = 'idle';
+        this.error = null;
+        throw error instanceof Error ? error : new Error('aborted');
+      }
       this.status = 'error';
       this.error = error instanceof Error ? error.message : String(error);
-      this.loadPromise = null;
       throw error instanceof Error ? error : new Error(this.error);
     });
     return this.loadPromise;
   }
 
-  private async doLoad(onProgress?: (progress: NeuralVoiceProgress) => void): Promise<void> {
+  /** Cancel an in-flight download; the model is left untouched. */
+  abort(): void {
+    this.controller?.abort();
+    this.controller = null;
+  }
+
+  private async doLoad(
+    onProgress?: (progress: NeuralVoiceProgress) => void,
+    signal?: AbortSignal,
+  ): Promise<void> {
     const modelUrl = `${this.base}/${this.modelId}.onnx`;
     const configUrl = `${this.base}/${this.modelId}.onnx.json`;
 
-    const configText = await (await fetch(configUrl)).text();
+    const configResponse = await fetch(configUrl, signal ? { signal } : undefined);
+    const configText = await configResponse.text();
     const config = JSON.parse(configText) as Record<string, unknown>;
 
     let model = await readCache(modelUrl);
     if (!model) {
-      model = await fetchWithProgress(modelUrl, onProgress);
+      model = await fetchWithProgress(modelUrl, onProgress, signal);
       await writeCache(modelUrl, model);
     } else if (onProgress) {
       onProgress({ loaded: model.byteLength, total: model.byteLength });

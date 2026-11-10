@@ -1268,6 +1268,7 @@ const fr: Translations = {
     engineSystem: "Voix du système",
     engineNeural: "Voix neuronale locale",
     neuralNoPitch: "La voix neuronale ne règle pas la tonalité.",
+    neuralCancel: "Annuler",
     bookmarks: "Signets",
     addBookmark: "Marquer cet endroit",
     noBookmarks: "Aucun signet pour cette note : marquez l'endroit où vous voulez revenir.",

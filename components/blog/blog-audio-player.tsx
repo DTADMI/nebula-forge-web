@@ -35,6 +35,7 @@ import {
 } from '@/lib/audio/engine-ladder';
 import {
   NeuralVoice,
+  isAbort,
   neuralDownloadBytes,
   neuralModel,
   neuralModels,
@@ -98,6 +99,7 @@ const LABEL_KEYS = {
   engineSystem: '',
   engineNeural: '',
   neuralNoPitch: '',
+  neuralCancel: '',
   bookmarks: '',
   addBookmark: '',
   noBookmarks: '',
@@ -474,6 +476,12 @@ export function BlogAudioPlayer({
         if (engine && engine.mode !== 'idle') engine.play(engine.index, engine.wordOffset);
       })
       .catch((error: unknown) => {
+        // Cancelled by the reader: back to the offer, with no error message.
+        if (isAbort(error)) {
+          setNeuralStatus('idle');
+          setNeuralError(null);
+          return;
+        }
         setNeuralStatus('error');
         setNeuralError(error instanceof Error ? error.message : String(error));
       });
@@ -772,6 +780,14 @@ export function BlogAudioPlayer({
    */
   const activateNeural = React.useCallback(() => startNeuralVoice(), [startNeuralVoice]);
 
+  /** Stop a 63 MB download the reader no longer wants. */
+  const cancelNeuralDownload = React.useCallback(() => {
+    neuralVoiceRef.current?.abort();
+    setNeuralProgress(0);
+    setNeuralError(null);
+    setNeuralStatus('idle');
+  }, []);
+
   /** "Keep the system voice": the offer never comes back on its own. */
   const dismissNeural = React.useCallback(() => {
     setEnginePreference('system');
@@ -1037,9 +1053,22 @@ export function BlogAudioPlayer({
                 {L.neuralOfferDetail.replace('{size}', String(neuralSizeMb))}
               </p>
               {neuralStatus === 'loading' ? (
-                <div className="mt-1.5" data-testid="audio-neural-progress">
-                  <progress className="h-1.5 w-full" value={neuralProgress} max={1} />
+                <div className="mt-1.5 flex flex-wrap items-center gap-2" data-testid="audio-neural-progress">
+                  <progress
+                    className="h-1.5 min-w-24 flex-1"
+                    value={neuralProgress}
+                    max={1}
+                    aria-label={L.neuralDownloading}
+                  />
                   <span className="font-mono tabular-nums">{Math.round(neuralProgress * 100)} %</span>
+                  <button
+                    type="button"
+                    onClick={cancelNeuralDownload}
+                    data-testid="audio-neural-cancel"
+                    className="rounded-md border border-border px-2 py-1 text-xs text-muted-foreground hover:bg-muted"
+                  >
+                    {L.neuralCancel}
+                  </button>
                 </div>
               ) : (
                 <div className="mt-1.5 flex flex-wrap items-center gap-2">
