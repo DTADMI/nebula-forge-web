@@ -99,9 +99,9 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     name: "CaptionForge",
     slug: "captionforge",
     description:
-      "AI subtitle generator using local Whisper + Vosk - fully offline, privacy-respecting, local-only personal tool. Generate, translate, and burn subtitles into video.",
+      "AI subtitle generator running on your own machine with Whisper + Vosk - local-first, privacy-respecting personal tool. Generate, translate, and burn subtitles into video.",
     longDescription:
-      "CaptionForge is a privacy-first AI subtitle generator running fully offline on your machine. Uses OpenAI Whisper and Vosk for speech recognition, supports 100+ languages, subtitle translation, and hard-burning subtitles into video files. No cloud - your media never leaves your computer.",
+      "CaptionForge is a privacy-respecting AI subtitle generator that runs on your machine. It uses OpenAI Whisper and Vosk for speech recognition, supports 100+ languages, subtitle translation, and hard-burning subtitles into video files. Transcription happens locally and nothing is uploaded by default.",
     status: "active-development",
     category: "AI & Media",
     features: [

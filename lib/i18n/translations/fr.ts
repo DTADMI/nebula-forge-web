@@ -133,7 +133,7 @@ const fr: Translations = {
       pistudioDesc:
         "Expérience de codage agent sur terminal - assistant IA avec compétences, extensions et mémoire de session.",
       captionforgeDesc:
-        "Générateur de sous-titres IA avec Whisper + Vosk local - 100% hors ligne, respectueux de la vie privée.",
+        "Générateur de sous-titres IA qui tourne sur votre machine avec Whisper + Vosk - local d'abord, respectueux de la vie privée.",
     },
     values: {
       title: "Notre méthode",

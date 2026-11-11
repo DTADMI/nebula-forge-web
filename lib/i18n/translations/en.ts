@@ -133,7 +133,7 @@ const en: Translations = {
       pistudioDesc:
         "Agent coding desktop experience - terminal-based AI coding assistant with skills and extensions.",
       captionforgeDesc:
-        "AI subtitle generator using local Whisper + Vosk - fully offline, privacy-respecting.",
+        "AI subtitle generator running on your own machine with Whisper + Vosk - local-first, privacy-respecting.",
     },
     values: {
       title: "How We Build",
