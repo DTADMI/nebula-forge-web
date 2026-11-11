@@ -14,7 +14,6 @@ const nextConfig = {
     remotePatterns: [
       { protocol: "https", hostname: "**.nebulaforge.ca" },
       { protocol: "https", hostname: "questhunt.app" },
-      { protocol: "https", hostname: "images.unsplash.com" },
     ],
     unoptimized: process.env.NEXT_PUBLIC_UNOPTIMIZED_IMAGES === "1",
   },
