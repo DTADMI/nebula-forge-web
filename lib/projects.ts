@@ -55,7 +55,7 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
     description:
       "Agent coding desktop experience - terminal-based AI coding assistant with skills, hooks, and extensible SDK. Local-only, potentially open-source in the future.",
     longDescription:
-      "Pi Studio is a local-first agent desktop experience built around a terminal-based AI coding assistant. Features skills, hooks, extensions, MCP integration, session memory, and a plugin marketplace. Designed for developers who want AI-augmented workflows with full local control - no cloud, no telemetry. May be released as open-source in the future. Built with Rust (Tauri), TypeScript, and React.",
+      "Pi Studio is a local-first agent desktop experience built around a terminal-based AI coding assistant. Features skills, hooks, extensions, MCP integration, session memory, and a plugin marketplace. Designed for developers who want AI-augmented workflows with full local control - no telemetry, and nothing is sent unless you configure a model provider. May be released as open-source in the future. Built with Rust (Tauri), TypeScript, and React.",
     status: "active-development",
     category: "Developer Tools",
     features: [
@@ -109,7 +109,7 @@ export const UPCOMING_PROJECTS_DEFAULTS: Omit<UpcomingProject, "createdAt" | "up
       "100+ Languages",
       "Subtitle Translation",
       "Hard-Burn to Video",
-      "Fully Offline / Privacy",
+      "Local by Default",
       "SRT, VTT, ASS Export",
     ],
     technologies: ["Python", "Whisper", "Vosk", "ffmpeg", "Tauri"],
