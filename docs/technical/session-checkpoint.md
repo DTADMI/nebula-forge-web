@@ -76,6 +76,15 @@ entre ces vingt-sept notes.
 - `docs/technical/blog-source-links-human-review.md` : registre des 403.
 
 ## Postes en attente
+- **File de posture : 34 notes restantes (111 au depart).** Quatre notes traitees le 2026-11-12, chacune
+  avec une source savante verifiee : `test-comme-arme-alphabetisation-exclusion-civique` (Kousser,
+  Mamdani), `zones-grises-juridiques-detention-competence` (Anghie, Alexander, 13e amendement),
+  `travail-enfants-chaine-approvisionnement` (filatures de soie de Nagano, DOI 10.3390/socsci2010023 ;
+  Tsurumi 1990) et `travail-tache-version-algorithme-plateformes` (Gray et Suri, *Ghost Work*, 2019,
+  plus la filiation du travail a la tache, XVIIe-XVIIIe siecle).
+  **Correction d'outil** : `scripts/audit-blog-stance.mjs` ne reconnaissait ni le Japon ni la Coree
+  comme exemples hors-Occident, ce qui rendait le marqueur aveugle a l'Asie de l'Est ; ajoutes.
+
 - **Axe « recits universels » : deux notes, 2026-11-12.** (1)
   `point-de-vue-weird-harry-potter-oeuvres-populaires` (le sigle W.E.I.R.D., 96 % des
   echantillons pour 12 % de la population mondiale) et (2)
