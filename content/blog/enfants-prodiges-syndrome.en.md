@@ -17,7 +17,7 @@ What breaks that day is not an ability. It is an identity built on a comparison.
 
 ## What the word covers, and what it hides
 
-Start with basic honesty: **the "ex-prodigy syndrome" does not exist as a diagnosis**. It appears in no classification manual. What the scholarly literature does contain is three distinct things that get bundled together and are not equivalent.
+Basic honesty requires one thing said up front: **the "ex-prodigy syndrome" does not exist as a diagnosis**. It appears in no classification manual. What the scholarly literature does contain is three distinct things that get bundled together and are not equivalent.
 
 The first is a **measured ability**: a high IQ score, or performance well above average in a domain. The second is an **administrative status**: a child identified as "gifted" by a school board, with a plan, services, sometimes a special class. The third is an **identity**: what the child comes to believe about himself, and it is the only one of the three that hurts.
 
@@ -33,7 +33,7 @@ The effect has been generalised to 26 countries, then to 41; a 2018 meta-analysi
 
 The mechanism is simple, almost banal. Academic self-esteem is built on a local comparison, not an absolute measure. A child who answers everything correctly in an ordinary class builds himself a proof: "I am the one who understands." Moved into a class where everyone answers correctly, the same ability no longer produces the same proof, and the child has not changed ability. He has changed position.
 
-That is why the word "syndrome" misleads: there is nothing pathological about what happens to this child. What he experiences is **a loss of status**, and that loss is the price of a bigger pond. It is also why the best enrichment programmes, when they regroup strong students, sometimes produce teenagers convinced they have become mediocre: they have not, they have changed basin.
+The word "syndrome" therefore misleads: there is nothing pathological about what happens to this child. What he experiences is **a loss of status**, and that loss is the price of a bigger pond. It is also why the best enrichment programmes, when they regroup strong students, sometimes produce teenagers convinced they have become mediocre: they have not, they have changed basin.
 
 ## Quebec wrote the pond into a formula
 
@@ -101,7 +101,7 @@ A well-designed gifted programme in Montreal would therefore not be an entrance 
 
 ## In closing
 
-Back to the thirteen-year-old's kitchen, and the chemistry report card. What broke that day was not an ability; it was a sentence. And the sentence could be repaired, on one condition: that someone showed him worth is not measured in a basin.
+The thirteen-year-old's kitchen, then the chemistry report card. What broke that day was not an ability; it was a sentence. And the sentence could be repaired, on one condition: that someone showed him worth is not measured in a basin.
 
 The pond itself will not be repaired by willpower. It is repaired by rules: who gets identified, who gets funded, how we compare, and what we accept a mark is for. A gifted child does not need to be admired. He needs a world where being excellent is not the only way to exist, and where error is information rather than a fall from grace.
 

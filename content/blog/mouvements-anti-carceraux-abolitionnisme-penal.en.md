@@ -19,7 +19,7 @@ Two rich countries, two opposite directions, and one question that the anti-carc
 
 ## What "abolish" means, and what it does not
 
-Start by defusing the most common confusion. Prison abolition is not opening the gates. No one in serious anti-carceral movements proposes releasing every detained person tomorrow morning with nothing else changed: that would be a catastrophe for victims and for the released alike.
+One confusion comes before all the others, and it can be defused in a sentence. Prison abolition is not opening the gates. No one in serious anti-carceral movements proposes releasing every detained person tomorrow morning with nothing else changed: that would be a catastrophe for victims and for the released alike.
 
 What abolition names, in the tradition running from the critique of the penitentiary to the contemporary American movement, is more precise and more demanding: **prison is a historical institution**, which appeared at a given moment for given reasons, and which can disappear as the workhouse and the asylum did. Removing it does not mean leaving a void. It means building something else, and that is where everything is decided.
 
@@ -71,7 +71,7 @@ The mechanism is simple, and not only ideological. Cutting a budget without tran
 
 ## Reformist reform, non-reformist reform
 
-That is why the distinction structuring the movement matters so much, and it should be named properly. The concept of **non-reformist reform** comes from the theorist André Gorz in 1964: a reform that, instead of making the system more bearable, shifts the balance of forces and makes the next step possible. Its opposite, reformist reform, improves the operation without changing the logic.
+The distinction that structures the movement therefore deserves to be named properly. The concept of **non-reformist reform** comes from the theorist André Gorz in 1964: a reform that, instead of making the system more bearable, shifts the balance of forces and makes the next step possible. Its opposite, reformist reform, improves the operation without changing the logic.
 
 Applied to prison, the distinction gives a very clear sort.
 
@@ -100,7 +100,7 @@ This is where the proposal becomes demanding, and where the easy version must be
 
 ## In closing
 
-Back to the prison turned hotel in the north of the Netherlands, and to Rikers, whose voted closure is missing its deadlines. Between the two buildings there is no difference of morality. There is a difference of **construction**: one country built alternatives while demand fell, the other voted a closure without building what was needed alongside.
+The prison turned hotel in the north of the Netherlands, then Rikers, whose voted closure is missing its deadlines: Between the two buildings there is no difference of morality. There is a difference of **construction**: one country built alternatives while demand fell, the other voted a closure without building what was needed alongside.
 
 That is why abolition is not a shout but a building site. Prison is an institution that replaced the gallows, the galleys and the workhouse; it is no more eternal than they were, and it will not fall because we find it ugly. It will fall the day there exist, beside it, places, budgets and trades capable of doing the work it pretends to do.
 

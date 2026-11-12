@@ -45,7 +45,7 @@ D'un côté, la loi compte. Elle change le coût de l'accusation pour ceux qui l
 
 De l'autre côté, la loi ne traite pas la cause. Une loi qui punit l'accusation d'une sorcière ne rend pas la récolte, ne règle pas l'héritage, ne protège pas la veuve, n'ouvre pas de centre de santé, ne donne pas de retraite. Elle rend l'accusation plus coûteuse ; elle ne supprime pas le besoin de trouver un coupable.
 
-Voilà pourquoi le Ghana peut avoir des camps et un projet de loi, et pourquoi le Bihar peut avoir une loi depuis 1999 et des accusations encore aujourd'hui. Le dispositif légal répond à l'**erreur active** (punir quelqu'un), et laisse intacte l'**erreur passive** (ne rien faire de la cause). C'est la distinction qui structure tout le reste : on peut être très sévère avec les coupables désignés et parfaitement inactif sur ce qui produit les coupables.
+Le Ghana peut donc avoir des camps et un projet de loi, et pourquoi le Bihar peut avoir une loi depuis 1999 et des accusations encore aujourd'hui. Le dispositif légal répond à l'**erreur active** (punir quelqu'un), et laisse intacte l'**erreur passive** (ne rien faire de la cause). C'est la distinction qui structure tout le reste : on peut être très sévère avec les coupables désignés et parfaitement inactif sur ce qui produit les coupables.
 
 ## Le genre : des moteurs partagés, des formes différentes
 
@@ -93,7 +93,7 @@ Il y a une version institutionnelle, plus discrète, et c'est celle qui demande 
 
 ## En guise de conclusion
 
-Revenons à Akua Denteh, et ne la quittons pas trop vite. Sa mort n'est pas un accident survenu dans un pays lointain à une époque révolue. C'est l'aboutissement d'un raisonnement que nous tenons tous les jours : quelque chose ne va pas, donc quelqu'un doit payer.
+Akua Denteh mérite qu'on ne la quitte pas trop vite. Sa mort n'est pas un accident survenu dans un pays lointain à une époque révolue. C'est l'aboutissement d'un raisonnement que nous tenons tous les jours : quelque chose ne va pas, donc quelqu'un doit payer.
 
 La chasse aux sorcières n'est pas une croyance. C'est **une méthode de gouvernement des causes difficiles** : on choisit la personne dont la disparition ne coûte rien, on l'accuse, on réaffirme la norme, et on laisse le problème exactement là où il était. Elle a pris le visage du surnaturel quand le surnaturel était le langage disponible. Elle prend aujourd'hui le visage de la natalité, du mérite, de la fraude ou de la décence.
 

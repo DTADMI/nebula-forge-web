@@ -17,7 +17,7 @@ Ce qui casse ce jour-là n'est pas une capacité. C'est une identité posée sur
 
 ## Ce que le mot recouvre, et ce qu'il cache
 
-Commençons par l'honnêteté de base : **le « syndrome de l'ex-enfant prodige » n'existe pas comme diagnostic**. On ne le trouve dans aucun manuel de classification. Ce que l'on trouve, dans la littérature savante, ce sont trois choses distinctes qu'on emballe ensemble et qui ne se valent pas.
+L'honnêteté de base impose une précision d'emblée : **le « syndrome de l'ex-enfant prodige » n'existe pas comme diagnostic**. On ne le trouve dans aucun manuel de classification. Ce que l'on trouve, dans la littérature savante, ce sont trois choses distinctes qu'on emballe ensemble et qui ne se valent pas.
 
 La première est une **capacité mesurée** : un score de quotient intellectuel élevé, ou une performance nettement au-dessus de la moyenne dans un domaine. La deuxième est un **statut administratif** : un enfant identifié « doué » par une commission scolaire, avec un plan, des services, parfois une classe. La troisième est une **identité** : ce que l'enfant finit par croire qu'il est, et c'est la seule des trois qui fait mal.
 
@@ -33,7 +33,7 @@ L'effet a été généralisé à 26 pays, puis à 41 ; une méta-analyse de 2018
 
 Le mécanisme est simple, presque banal. L'estime scolaire se construit sur une comparaison locale, pas sur une mesure absolue. Un enfant qui répond juste à tout dans une classe ordinaire se construit une preuve : « je suis celui qui comprend. » Transporté dans une classe où tout le monde répond juste, la même capacité ne produit plus la même preuve, et l'enfant ne change pas de capacité. Il change de position.
 
-Voilà pourquoi le mot « syndrome » trompe : il n'y a rien de pathologique dans ce qui arrive à cet enfant. Ce qu'il vit, c'est **une perte de statut**, et cette perte est le prix d'un étang plus grand. C'est aussi pourquoi les meilleurs programmes d'enrichissement, quand ils regroupent les élèves forts, produisent parfois des adolescents convaincus d'être devenus médiocres : ils ne le sont pas, ils ont changé de bassin.
+Le mot « syndrome » trompe donc : il n'y a rien de pathologique dans ce qui arrive à cet enfant. Ce qu'il vit, c'est **une perte de statut**, et cette perte est le prix d'un étang plus grand. C'est aussi pourquoi les meilleurs programmes d'enrichissement, quand ils regroupent les élèves forts, produisent parfois des adolescents convaincus d'être devenus médiocres : ils ne le sont pas, ils ont changé de bassin.
 
 ## Le Québec a mis l'étang dans la formule
 
@@ -101,7 +101,7 @@ Un programme de douance bien pensé, à Montréal, ne serait donc pas un concour
 
 ## En guise de conclusion
 
-Revenons à la cuisine de treize ans, et au bulletin de chimie. Ce qui s'est cassé ce jour-là n'était pas une capacité ; c'était une phrase. Et la phrase pouvait se réparer, à une condition : que quelqu'un lui montre que la valeur ne se mesure pas dans un bassin.
+La cuisine de treize ans, puis le bulletin de chimie. Ce qui s'est cassé ce jour-là n'était pas une capacité ; c'était une phrase. Et la phrase pouvait se réparer, à une condition : que quelqu'un lui montre que la valeur ne se mesure pas dans un bassin.
 
 L'étang, lui, ne se répare pas par la volonté. Il se répare par des règles : qui on identifie, qui on finance, comment on compare, et à quoi on accepte que serve une note. Un enfant doué n'a pas besoin d'être admiré. Il a besoin d'un monde où être excellent n'est pas la seule façon d'exister, et où l'erreur est une information plutôt qu'une déchéance.
 

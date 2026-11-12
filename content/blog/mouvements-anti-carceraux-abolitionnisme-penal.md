@@ -19,7 +19,7 @@ Deux pays riches, deux directions opposées, et une même question, que le mouve
 
 ## Ce que veut dire « abolir », et ce que ce n'est pas
 
-Commençons par désarmer la confusion la plus fréquente. L'abolition de la prison n'est pas l'ouverture des portes. Personne, dans les mouvements anti-carcéraux sérieux, ne propose de libérer demain matin toutes les personnes détenues sans rien changer d'autre : ce serait une catastrophe pour les victimes comme pour les libérées.
+Une confusion revient avant toutes les autres, et elle se désarme en une phrase. L'abolition de la prison n'est pas l'ouverture des portes. Personne, dans les mouvements anti-carcéraux sérieux, ne propose de libérer demain matin toutes les personnes détenues sans rien changer d'autre : ce serait une catastrophe pour les victimes comme pour les libérées.
 
 Ce que l'abolition désigne, dans la tradition qui va de la critique du pénitencier au mouvement états-unien contemporain, est plus précis et plus exigeant : **la prison est une institution historique**, apparue à un moment donné pour des raisons données, et qui peut disparaître comme la maison de force ou l'asile l'ont fait. La supprimer ne veut pas dire laisser le vide. Cela veut dire construire autre chose, et c'est là que tout se joue.
 
@@ -71,7 +71,7 @@ Le mécanisme est simple, et il n'est pas seulement idéologique. Couper un budg
 
 ## Réforme réformiste, réforme non réformiste
 
-Voilà pourquoi la distinction qui structure le mouvement est si importante, et il faut la nommer proprement. Le concept de **réforme non réformiste** vient du théoricien André Gorz, en 1964 : une réforme qui, au lieu de rendre le système plus supportable, déplace le rapport de forces et rend la suite possible. Son contraire, la réforme réformiste, améliore le fonctionnement sans changer la logique.
+La distinction qui structure le mouvement mérite donc d'être nommée proprement. Le concept de **réforme non réformiste** vient du théoricien André Gorz, en 1964 : une réforme qui, au lieu de rendre le système plus supportable, déplace le rapport de forces et rend la suite possible. Son contraire, la réforme réformiste, améliore le fonctionnement sans changer la logique.
 
 Appliquée à la prison, la distinction donne un tri très clair.
 
@@ -100,7 +100,7 @@ C'est ici que la proposition devient exigeante, et qu'il faut refuser la facilit
 
 ## En guise de conclusion
 
-Revenons à la prison devenue hôtel, dans le nord des Pays-Bas, et à la prison de Rikers, dont la fermeture votée ne tient pas ses délais. Entre les deux bâtiments, il n'y a pas une différence de morale. Il y a une différence de **construction** : un pays a bâti des alternatives pendant que la demande baissait, l'autre a voté une fermeture sans avoir bâti ce qu'il fallait à côté.
+La prison devenue hôtel dans le nord des Pays-Bas, puis Rikers, dont la fermeture votée ne tient pas ses délais : Entre les deux bâtiments, il n'y a pas une différence de morale. Il y a une différence de **construction** : un pays a bâti des alternatives pendant que la demande baissait, l'autre a voté une fermeture sans avoir bâti ce qu'il fallait à côté.
 
 C'est pourquoi l'abolition n'est pas un cri, mais un chantier. La prison est une institution qui a remplacé la potence, la galère et la maison de force ; elle n'est pas plus éternelle qu'elles, et elle ne tombera pas parce qu'on l'aura trouvée laide. Elle tombera le jour où il existera, à côté, des lieux, des budgets et des métiers capables de faire le travail qu'elle fait semblant de faire.
 

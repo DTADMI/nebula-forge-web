@@ -57,6 +57,12 @@ l'entrée citée, puis ajoute le lien.
 | `bouddha-camarade-courants-bouddhiques-mouvements-communistes` | B. R. Ambedkar, *Buddha or Karl Marx* (texte primaire) | https://www.columbia.edu/itc/mealac/pritchett/00ambedkar/ambedkar_buddha/index.html | 403 |
 | `design-pro-social-anti-extraction-retention` | Qanats d'Iran (UNESCO, *The Persian Qanat*) | https://whc.unesco.org/en/list/1506/ | 403 |
 
+| `contrat-social-brutalisation-atteintes-fiscalite-communs` | Hunsley et Di Giulio, *Weighing the Evidence for Psychotherapy Equivalence* (note : « 2002 ») | Crossref ne rend qu'une version de 2007, *The Behavior Analyst Today*, DOI 10.1037/h0100614 | **ecart de date non tranche** - la note dit 2002 ; lier le DOI de 2007 sans changer la date serait faux, changer la date sans l'article serait devine |
+| `therapie-injonction-individualisante-neoliberalisme` | Hunsley et Di Giulio, *Weighing the Evidence for Psychotherapy Equivalence* (2002) | meme DOI de 2007 | meme motif : date a trancher sur l'article |
+| `medecine-brevets-vivant-colonialisme-imperialisme` | MSF, *Untangling the Web of Antiretroviral Price Reductions* | https://msfaccess.org/untangling-web-antiretroviral-price-reductions | 404 (les deux variantes d'URL testees) |
+| `regles-du-jeu-ordre-social-naturalise-mondes-possibles` | Lukacs, *History and Class Consciousness* (1923) | https://www.marxists.org/archive/lukacs/works/history/ | 200 sans titre ni texte de l'oeuvre : page d'index non confirmee |
+| `regles-du-jeu-ordre-social-naturalise-mondes-possibles` | Ramonet, « Un autre monde est possible », *Le Monde diplomatique*, mai 1998 | archive 1998 non retrouvee par URL | introuvable par URL directe |
+
 ## Ce qui n'a PAS besoin de ce fichier
 
 Le reste du corpus sans lien n'est pas bloqué : soit le document n'existe dans

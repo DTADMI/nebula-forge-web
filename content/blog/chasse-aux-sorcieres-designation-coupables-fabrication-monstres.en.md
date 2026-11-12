@@ -45,7 +45,7 @@ On one side, law counts. It changes what an accusation costs those who make it, 
 
 On the other side, law does not treat the cause. A law that punishes the accusation of a witch does not bring back the harvest, does not settle the inheritance, does not protect the widow, does not open a clinic, does not pay a pension. It makes accusation more expensive; it does not remove the need to find a culprit.
 
-That is why Ghana can have camps and a bill, and why Bihar can have a law since 1999 and accusations still today. The legal device answers the **active error** (punish someone) and leaves the **passive error** (do nothing about the cause) untouched. That is the distinction the rest of this rests on: you can be very severe with designated culprits and perfectly inactive about what produces them.
+Ghana can therefore have camps and a bill, and Bihar a law since 1999 with accusations still today. The legal device answers the **active error** (punish someone) and leaves the **passive error** (do nothing about the cause) untouched. That is the distinction the rest of this rests on: you can be very severe with designated culprits and perfectly inactive about what produces them.
 
 ## Gender: shared engines, different forms
 
@@ -93,7 +93,7 @@ There is an institutional version, quieter, and it is the one that deserves most
 
 ## In closing
 
-Back to Akua Denteh, and let us not leave her too quickly. Her death is not an accident that happened in a distant country in a bygone era. It is the endpoint of a reasoning we all hold every day: something is wrong, so someone must pay.
+Akua Denteh deserves not to be left too quickly. Her death is not an accident that happened in a distant country in a bygone era. It is the endpoint of a reasoning we all hold every day: something is wrong, so someone must pay.
 
 Witch hunting is not a belief. It is **a method for governing difficult causes**: choose the person whose disappearance costs nothing, accuse her, reaffirm the norm, and leave the problem exactly where it was. It wore the face of the supernatural when the supernatural was the available language. Today it wears the face of fertility, merit, fraud or decency.
 
