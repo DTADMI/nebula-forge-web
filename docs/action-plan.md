@@ -109,6 +109,12 @@ _(aucun sujet d'article en attente)_
 
 ## Done after this plan was written
 
+- ✅ Axe anticarcéral, volet social : `desaffiliation-manque-liens-insertion-isolement-punitif`
+  (2026-11-12), FR + EN. Le manque de liens comme variable mesurée (Hirschi 1969, Castel 1995,
+  Sampson et Laub 1993), la marque du casier (Pager 2003), l'isolement clinique (Haney 2003),
+  la récidive lue comme mesure de l'après-peine (BJS 2018), le logement d'abord (*At Home/Chez
+  Soi*, Montréal), et la boîte à outils québécoise.
+
 - ✅ Axe anticarcéral : `mouvements-anti-carceraux-abolitionnisme-penal` (2026-11-12), FR + EN.
   Histoire datée du mouvement (sociétés de réforme, Attica 1971, Critical Resistance 1997-1998),
   *Golden Gulag* comme analyse du débouché, deux baisses documentées (Pays-Bas, Finlande),

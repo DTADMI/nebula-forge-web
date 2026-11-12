@@ -76,7 +76,16 @@ entre ces vingt-sept notes.
 - `docs/technical/blog-source-links-human-review.md` : registre des 403.
 
 ## Postes en attente
-- **Axe anticarceral : couvert le 2026-11-12.** Note `mouvements-anti-carceraux-abolitionnisme-penal`
+- **Axe anticarceral : deux notes, 2026-11-12.** (1) `mouvements-anti-carceraux-abolitionnisme-penal`
+  (le mouvement : histoire, organisations, victoires et defaites). (2)
+  `desaffiliation-manque-liens-insertion-isolement-punitif` (le mecanisme social : manque de
+  liens, desaffiliation, marque du casier, isolement clinique, logement d'abord). Corpus : 210
+  notes. Recouvrement verifie, aucune paire nouvelle.
+  **Reste ouvert sur cet axe** : aucune donnee ouverte ne mesure l'effet des maisons de
+  transition quebecoises (les evaluations federales existent, pas les quebecoises consolidees) ;
+  la comparaison internationale de recidive reste non concluante par defaut de definitions
+  communes, et les deux notes le disent au lieu de citer un taux.
+ Note `mouvements-anti-carceraux-abolitionnisme-penal`
   (FR + EN, ordre 207, Justice & Societe), 209 notes au corpus. Angle distinct de
   `justice-reparatrice-prisons-alternatives-couts-prevention` : c'est le **mouvement**
   (histoire, organisations, strategies, victoires et defaites), pas la comparaison des couts.
