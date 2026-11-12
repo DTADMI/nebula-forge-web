@@ -124,8 +124,11 @@ entre ces vingt-sept notes.
   **Ce qui reste ouvert pour cette serie** : les series temporelles comparables sur les
   accusations (Inde, Ghana, PNG) n'existent pas dans les sources ouvertes, donc l'article
   cite des cas et des lois, pas des taux ; la litterature sur les effets de retour
-  (backlash) n'est pas collectee ; les cas Russie et Islande (part des hommes) ne sont
-  pas documentes.
+  (backlash) n'est pas collectee. **Russie et Islande : FAIT le 2026-11-12** - Islande
+  1625-1683, 21 brûlés, environ 90 % d'hommes sur environ 120 proces ; Russie (Moscovie),
+  environ 75 % d'hommes accuses et environ 10 % d'executions (CSSH 2003), ce qui etaye la
+  correction de D : la cible genre-e varie avec la configuration sociale, elle n'est pas
+  une constante de l'espece.
 - **Couverture des liens de sources : 1 401/2 048 (68,4 %) au 2026-11-12, et le reste est
   majoritairement NON LIABLE.** Cinq lots ont ete passes (pourquoi-voter-contre-ses-interets,
   contrat-social, regles-du-jeu, mouvements-anti-carceraux, desaffiliation, non-monogamie). Les
