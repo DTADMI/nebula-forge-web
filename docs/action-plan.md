@@ -85,16 +85,13 @@ dédiait une seconde source de vérité, et deux statuts qui se répondent finis
 (voir la décision du 2026-11-12). La règle : une ligne « écrit » nomme son slug, et le slug doit
 résoudre à `content/blog/<slug>.md`.
 
-- 🗂️ **`scene-empruntee-critique`** - l'emprunt critique : rejouer une oeuvre populaire (film,
-  série, anime, roman) pour la critiquer de l'intérieur, sans cours magistral. Demandé le
-  2026-11-11 ; la matière est rassemblée dans `../docs/creative/hpmor-sequel/32-the-borrowed-scene.md`
-  (l'anatomie de *The Tragedy of Light*, HPMOR ch. 24, six modes, dix oeuvres, la règle de droits).
-  À écrire dans une session NFW dédiée.
-- 🗂️ **`enfants-prodiges-syndrome`** - le syndrome de l'ex-enfant prodige : ce que devient un enfant
-  dont l'intelligence a été sa seule identité, et ce que l'enfance ne règle pas. Demandé le
-  2026-11-11 ; la matière est dans `../docs/creative/hpmor-sequel/07-emotional-arc.md` §12 (effet
-  grand poisson / petit étang, développement asynchrone, sources ouvertes). À écrire dans une
-  session NFW dédiée.
+- 🗂️ **Série « genre, chasse aux sorcières et fabrication de monstres »** - `docs/technical/research-genre-chasse-aux-sorcieres.md` (portail, et cas datés en section 4).
+  - Geste préalable exigé par le portail : **satisfait**. Deux cas nationaux datés et sourcés
+    sont établis en section 4 (Écosse 1563-1736, 3 837 accusés ; sud-ouest de l'Allemagne
+    1562-1684, environ 3 200 exécutions).
+  - Reste : l'article d'ouverture. Thèse à tenir sur A + B + C, en corrigeant D (pas
+    d'identité comportementale entre genres). Slug prévu :
+    `chasse-aux-sorcieres-designation-coupables-fabrication-monstres`.
 
 ## Decisions
 
@@ -117,6 +114,14 @@ résoudre à `content/blog/<slug>.md`.
   open plan item that does not reference an artifact (`docs/...`) or a link.
 
 ## Done after this plan was written
+
+- ✅ Les deux sujets éditoriaux mis en attente le 2026-11-11 sont écrits et vérifiés (2026-11-12),
+  chacun avec sa paire FR/EN et ses sources : `scene-empruntee-critique` (l'anatomie de la scène
+  empruntée, six modes, la lignée Hamlet-Stoppard-Rhys-Daoud, la règle de droits issue de
+  *Suntrust* 2001, l'ancrage québécois Tremblay et Perrault) et `enfants-prodiges-syndrome`
+  (effet grand poisson/petit étang, la cote R comme étang institutionnalisé, l'identification
+  comme dossier administratif, la classe d'erreurs que l'intelligence ne corrige pas).
+  Vérification : `pnpm build:blog && pnpm check:blog` (207 notes), `pnpm check:plan`.
 
 - ✅ Cinq éditoriaux demandés en 2026 et écrits, listés avec leur slug pour que ce plan ne les
   redemande pas : `harry-potter-critique-hpmor-magicians-reponses`,

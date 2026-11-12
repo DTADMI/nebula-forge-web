@@ -10,7 +10,7 @@ vérité.
 
 | File | Commande | État |
 | --- | --- | --- |
-| `blog-style-backlog.md` | `node scripts/audit-blog-voice.mjs --write` | **vide** (0 note sur 157) |
+| `blog-style-backlog.md` | `node scripts/audit-blog-voice.mjs --write` | **vide** (0 note sur 157 au 2026-10-19 ; le corpus compte 207 notes au 2026-11-12) |
 | `blog-verification-backlog.md` | `node scripts/check-blog-verification.mjs` | clos |
 | `blog-posture-audit.md` | `node scripts/audit-blog-stance.mjs` | 111 notes à relire (sur 156) |
 
@@ -86,9 +86,15 @@ entre ces vingt-sept notes.
   par metadonnees Crossref et OpenLibrary : Eagly et Wood 1991 (10.1177/0146167291173011),
   Berdahl 2007 (10.5465/AMR.2007.24351879), Archer 2004 (10.1037/1089-2680.8.4.291),
   Goode et Ben-Yehuda 1994 (10.1146/annurev.so.20.080194.001053), Cohen 1972
-  (ISBN 9780415610162), Federici 2004 (ISBN 9781570270598). **Prochain geste obligatoire
-  avant le premier article : documenter un cas national date et source** (table de la
-  section 4 de l'artefact), et non partir des statistiques de seconde main.
+  (ISBN 9780415610162), Federici 2004 (ISBN 9781570270598). **Geste obligatoire
+  prealable : FAIT le 2026-11-12.** Deux cas nationaux dates et sources sont consignes
+  en section 4 de l'artefact : Ecosse 1563-1736 (3 837 accuses, *Survey of Scottish
+  Witchcraft*, Goodare et autres, Edimbourg, 2003) et sud-ouest de l'Allemagne
+  1562-1684 (environ 500 proces, environ 3 200 executions, Midelfort, Stanford UP,
+  1972). Le total europeen unique reste **non fixable** : il s'ecrit en fourchette
+  discutee (40 000 a 60 000 executions selon les syntheses) ou ne s'ecrit pas.
+  L'article d'ouverture peut donc etre ecrit sans violer la regle : il tient sur
+  A + B + C et corrige D.
 - **Couverture des liens de sources** : 1 335/1 984 (67,3 %), 649 entrees sans lien.
   Les resolveurs automatiques sont **saturés** : une passe complete sur le corpus
   rend 0 lien pour 214 refus (86 Crossref, 111 Europe PMC, 17 Wikipédia). Le reste
