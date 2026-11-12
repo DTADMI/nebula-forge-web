@@ -82,9 +82,11 @@ entre ces vingt-sept notes.
   `monomythe-campbell-single-story-adichie-recits-universels` (Campbell contre Adichie : le
   monomythe est le recit unique du recit). Les deux notes se citent mutuellement, couture dans le
   corps et non en annexe. Corpus : 211 notes. Recouvrement verifie, aucune paire nouvelle.
-  **Reste ouvert sur cet axe** : la critique savante du monomythe n'a ete trouvee qu'en sources
-  de vulgarisation (Big Think) et par l'instrument ATU ; une revue folkloristique de premiere
-  main (Dundes, revue de l'Aarne-Thompson) reste a ouvrir.
+  **Limite levee le 2026-11-12** : la critique du monomythe est desormais citee en source
+  savante et non en vulgarisation (dossier de revue 2024, DOI 10.1080/25741136.2024.2333649,
+  formule « Hollywood McMyth » de C. P. Nield ; contraste Propp 1928 ; methode folkloristique de
+  Dundes 1976 ; comparaison Propp-Campbell, DOI 10.1111/jpcu.70010). La source de vulgarisation
+  (Big Think) a ete retiree du pied de sources.
 
 - **Axe anticarceral : deux notes, 2026-11-12.** (1) `mouvements-anti-carceraux-abolitionnisme-penal`
   (le mouvement : histoire, organisations, victoires et defaites). (2)
