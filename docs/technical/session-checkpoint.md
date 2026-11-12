@@ -114,7 +114,14 @@ entre ces vingt-sept notes.
   cite des cas et des lois, pas des taux ; la litterature sur les effets de retour
   (backlash) n'est pas collectee ; les cas Russie et Islande (part des hommes) ne sont
   pas documentes.
-- **Couverture des liens de sources** : 1 335/1 984 (67,3 %), 649 entrees sans lien.
+- **Couverture des liens de sources : 1 401/2 048 (68,4 %) au 2026-11-12, et le reste est
+  majoritairement NON LIABLE.** Cinq lots ont ete passes (pourquoi-voter-contre-ses-interets,
+  contrat-social, regles-du-jeu, mouvements-anti-carceraux, desaffiliation, non-monogamie). Les
+  entrees restantes sont de la presse, des documents institutionnels non catalogues et des pages
+  en 403 : a chaque essai, Crossref ne rend pas le titre exact et Open Library n'a pas l'ouvrage.
+  **Decision : le poste « couvrir tous les liens » est plafonne par la disponibilite des sources,
+  pas par le temps disponible.** La regle reste : pas de lien invente, refus consigne au registre
+  `docs/technical/blog-source-links-human-review.md`.
   Les resolveurs automatiques sont **saturés** : une passe complete sur le corpus
   rend 0 lien pour 214 refus (86 Crossref, 111 Europe PMC, 17 Wikipédia). Le reste
   se fait a la main, par lots de 3 a 15 liens. Canaux utiles : Crossref par titre,

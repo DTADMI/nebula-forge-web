@@ -109,6 +109,14 @@ _(aucun sujet d'article en attente)_
 
 ## Done after this plan was written
 
+- ✅ Volet « point de vue situé » : `point-de-vue-weird-harry-potter-oeuvres-populaires`
+  (2026-11-12), FR + EN, Culture & Médias. Le sigle W.E.I.R.D. (Henrich, Heine et Norenzayan
+  2010 : 96 % des échantillons pour 12 % de la population mondiale), ses critiques, puis la
+  lecture de Harry Potter (école et internat, baguette personnelle, sort comme compétence,
+  banque et monnaie non décimale, mérite scolaire, maison comme caste, loi de Gamp et chaîne
+  d'approvisionnement absente) et l'extrapolation à Star Wars, au Seigneur des Anneaux, à Dune
+  et aux jeux vidéo.
+
 - ✅ Axe anticarcéral, volet social : `desaffiliation-manque-liens-insertion-isolement-punitif`
   (2026-11-12), FR + EN. Le manque de liens comme variable mesurée (Hirschi 1969, Castel 1995,
   Sampson et Laub 1993), la marque du casier (Pager 2003), l'isolement clinique (Haney 2003),
