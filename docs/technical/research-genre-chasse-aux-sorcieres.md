@@ -176,6 +176,37 @@ Ce qui reste à documenter, axe par axe, avant chaque article de cas :
 **datée et sourcée**, refusera tout chiffre de seconde main, et nommera les effets de
 retour quand ils sont documentés.
 
+### 4.1 Cas non européens (recherche du 2026-11-12)
+
+Ces cas existent, ils sont datés, et ils changent l'article : la chasse n'est pas
+un vestige européen, elle est contemporaine, et une partie de ses institutions est
+officielle.
+
+| Cas | Repère daté | Ce que la source établit | Source |
+| --- | --- | --- | --- |
+| Inde, Bihar | Prevention of Witch (Daain) Practices Act, 1999 | une loi d'État vise explicitement l'identification et la torture des femmes accusées de sorcellerie | texte de la loi ([LegitQuest](https://www.legitquest.com/act/prevention-of-witch-practices-act-1999/24EA)) |
+| Inde, Assam | Assam Witch Hunting (Prohibition, Prevention and Protection) Act, 2015 ; assentiment présidentiel le 13 juin 2018, publication au journal officiel le 30 juin 2018 | l'État légifère spécifiquement contre la chasse aux sorcières, ce qui suppose un phénomène persistant | texte intégral ([Indian Kanoon](https://indiankanoon.org/doc/157153457/)) |
+| Ghana | camps de Gambaga et de Kukuo ; meurtre d'Akua Denteh, 90 ans, le 23 juillet 2020 ; projet de loi anti-accusations toujours non adopté | les victimes sont exilées dans des camps, et la loi qui devait les protéger ne passe pas | [Amnesty International](https://www.amnesty.org/en/latest/news/2026/07/ghana-witchcraft-akua/), [Amnesty Ghana](https://amnestyghana.org/wp-content/uploads/2025/09/Press-Statement_Amnesty-International-Ghana_Camps-Visit-190925-5.pdf), [Gambaga](https://en.wikipedia.org/wiki/Gambaga_Witch_camp) |
+| Papouasie-Nouvelle-Guinée | Sorcery Act de 1971, abrogé en juillet 2013, en même temps que l'extension de la peine de mort | l'État abroge une loi qui reconnaissait la sorcellerie, et durcit simultanément la peine de mort | [BBC](https://www.bbc.com/news/world-asia-22698668), [Amnesty](https://www.amnesty.org/en/latest/news/2013/05/papua-new-guinea-repeals-sorcery-act-while-moving-closer-executions/) |
+| Arabie saoudite | unité anti-sorcellerie de la police religieuse et ligne téléphonique dédiées ; Fawza Falih condamnée à mort en 2006, morte en 2010 ; une femme décapitée pour sorcellerie en décembre 2011 | la désignation est administrative, dotée d'un guichet et d'une procédure | [CNN](https://www.cnn.com/2011/12/13/world/meast/saudi-arabia-beheading), [Fawza Falih](https://en.wikipedia.org/wiki/Fawza_Falih) |
+| Corée du Sud | taux de fécondité de 0,75 en 2024 ; écart salarial de genre le plus large de l'OCDE ; mouvement 4B | la « cause » invoquée est démographique, et elle est portée par un coût réel supporté par les femmes | [OCDE, Economic Survey Korea 2024](https://www.oecd.org/en/publications/oecd-economic-surveys-korea-2024_c243e16a-en/full-report/responding-to-population-decline_7f6620e6.html), [ORF](https://www.orfonline.org/expert-speak/the-gendered-roots-of-south-korea-s-fertility-decline) |
+| Japon | recensement des salaires 2024 : les femmes gagnent 75,8 % du salaire des hommes ; plus de cinq fois plus de travail non rémunéré que les hommes | l'écart est structurel, pas une affaire de préférence individuelle | [FMI, Japan: Selected Issues, 2024](https://www.imf.org/-/media/files/publications/cr/2024/english/1jpnea2024011.pdf) |
+| Maroc, Tunisie | Moudawana révisée en 2004 ; nouvelle réforme annoncée par le discours du Trône en juillet 2023 | les écarts de droit familial persistent malgré les réformes, et l'application est inégale | [MIPA](https://mipa.institute/?p=10741&lang=en), [IGG](https://igg-geo.org/en/2024/02/15/elementor-18280/) |
+| Parallèle racisme | méta-analyse de 492 études et 87 418 participants (2019) ; bilan des programmes de diversité (2016) | les procédures qui changent les mesures implicites ne changent pas nécessairement les comportements ; les formations obligatoires échouent là où le recrutement, le mentorat et la responsabilité changent quelque chose | [Forscher et autres, 2019](https://psycnet.apa.org/record/2019-31306-001), [Dobbin et Kalev, 2016](https://hbr.org/2016/07/why-diversity-programs-fail) |
+
+**Ce que ces cas interdisent d'écrire.** Le mot « chasse aux sorcières » ne se plaque
+pas sur un conflit de genre contemporain comme s'il s'agissait de la même chose. Ce
+qui se répète est une **structure** : une cause systémique est localisée dans un
+groupe, et l'opération coûte peu à ceux qui la mènent. Les cas coréen et japonais
+servent à montrer cette structure **sans surnaturel** ; ils ne prouvent pas que les
+femmes coréennes sont persécutées comme les accusées de Gambaga, et l'article devra
+le dire explicitement.
+
+**Ce qui reste ouvert dans cette famille de cas.** Les données policières comparables
+sur les accusations (Inde, Ghana, PNG) ne sont pas homogènes, et aucune source ouverte
+pendant cette passe ne donne une série temporelle utilisable. L'article citera donc des
+cas et des lois, pas des taux.
+
 ## 5. Prochaines étapes
 
 1. **Geste préalable : satisfait le 2026-11-12.** Deux cas nationaux datés et sourcés
