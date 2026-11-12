@@ -109,6 +109,14 @@ _(aucun sujet d'article en attente)_
 
 ## Done after this plan was written
 
+- ✅ Axe anticarcéral : `mouvements-anti-carceraux-abolitionnisme-penal` (2026-11-12), FR + EN.
+  Histoire datée du mouvement (sociétés de réforme, Attica 1971, Critical Resistance 1997-1998),
+  *Golden Gulag* comme analyse du débouché, deux baisses documentées (Pays-Bas, Finlande),
+  deux défaites documentées (Rikers, « defund »), la distinction réforme réformiste / non
+  réformiste (Gorz 1964), la surreprésentation autochtone au Canada et au Québec (32 % du
+  fédéral pour 5 % de la population ; Viens 2019, 142 recommandations), et ce que l'abolition
+  doit construire.
+
 - ✅ Série « genre, chasse aux sorcières et fabrication de monstres », article d'ouverture :
   `chasse-aux-sorcieres-designation-coupables-fabrication-monstres` (2026-11-12), avec sa paire
   EN. Cas datés et sourcés : Ghana (Akua Denteh, 2020 ; camps de Gambaga et Kukuo ; projet de

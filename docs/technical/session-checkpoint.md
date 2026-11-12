@@ -76,6 +76,15 @@ entre ces vingt-sept notes.
 - `docs/technical/blog-source-links-human-review.md` : registre des 403.
 
 ## Postes en attente
+- **Axe anticarceral : couvert le 2026-11-12.** Note `mouvements-anti-carceraux-abolitionnisme-penal`
+  (FR + EN, ordre 207, Justice & Societe), 209 notes au corpus. Angle distinct de
+  `justice-reparatrice-prisons-alternatives-couts-prevention` : c'est le **mouvement**
+  (histoire, organisations, strategies, victoires et defaites), pas la comparaison des couts.
+  Recouvrement verifie par `audit-blog-topic-overlap.mjs --fail` : aucune paire nouvelle.
+  **Reste ouvert sur cet axe** : les donnees de population carcerale quebecoise (provincial)
+  ne sont pas consolidees dans une source ouverte unique ; l'evaluation chiffree des mesures
+  extrajudiciaires (Equijustice, comites de quartier) n'existe pas dans les sources ouvertes,
+  donc la note cite des dispositifs, pas des effets mesures.
 - **Serie « genre, chasse aux sorcieres et fabrication de monstres » : ECRITE le 2026-11-12.**
   Article d'ouverture `chasse-aux-sorcieres-designation-coupables-fabrication-monstres`
   (FR + EN, ordre 206), publie apres `build:blog` + `check:blog` (208 notes). Il tient la
