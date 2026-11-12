@@ -76,6 +76,16 @@ entre ces vingt-sept notes.
 - `docs/technical/blog-source-links-human-review.md` : registre des 403.
 
 ## Postes en attente
+- **Axe « recits universels » : deux notes, 2026-11-12.** (1)
+  `point-de-vue-weird-harry-potter-oeuvres-populaires` (le sigle W.E.I.R.D., 96 % des
+  echantillons pour 12 % de la population mondiale) et (2)
+  `monomythe-campbell-single-story-adichie-recits-universels` (Campbell contre Adichie : le
+  monomythe est le recit unique du recit). Les deux notes se citent mutuellement, couture dans le
+  corps et non en annexe. Corpus : 211 notes. Recouvrement verifie, aucune paire nouvelle.
+  **Reste ouvert sur cet axe** : la critique savante du monomythe n'a ete trouvee qu'en sources
+  de vulgarisation (Big Think) et par l'instrument ATU ; une revue folkloristique de premiere
+  main (Dundes, revue de l'Aarne-Thompson) reste a ouvrir.
+
 - **Axe anticarceral : deux notes, 2026-11-12.** (1) `mouvements-anti-carceraux-abolitionnisme-penal`
   (le mouvement : histoire, organisations, victoires et defaites). (2)
   `desaffiliation-manque-liens-insertion-isolement-punitif` (le mecanisme social : manque de

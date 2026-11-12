@@ -95,7 +95,7 @@ La première est d'essentialiser l'ailleurs. Parler d'un « récit non W.E.I.R.D
 
 La seconde erreur est de croire que la critique épargne les auteurs critiques. Un roman écrit contre le racisme peut reproduire une structure W.E.I.R.D. : un héros individuel, une institution défaillante, une morale accessible. On le voit dans beaucoup de fictions militantes, et ce n'est pas une faute : c'est le matériau narratif disponible.
 
-Le sigle ne sert donc qu'à une chose : **repérer ce qui est présenté comme allant de soi, et demander d'où ça vient**.
+Le sigle ne sert donc qu'à une chose : **repérer ce qui est présenté comme allant de soi, et demander d'où ça vient**. Le cas limite de ce geste est le monomythe de Joseph Campbell, qui prétend avoir trouvé la forme unique de tous les récits de l'humanité : c'est le point de vue situé promu au rang de nature humaine, et cela demande [une note à part](/blog/monomythe-campbell-single-story-adichie-recits-universels), avec le contrepoids qu'offre le « récit unique » de Chimamanda Ngozi Adichie.
 
 ## Et chez nous, au Québec
 
@@ -120,6 +120,7 @@ Les œuvres qui nous forment ne sont pas fausses parce qu'elles sont situées. E
 > - [Race : la non-existence biologique et la construction sociale](/blog/race-non-existence-biologique-construction-sociale) - ce que « sang-pur » et « lignée » veulent dire hors de la fiction.
 > - [Le mythe du génie solitaire](/blog/mythe-genie-creation-collective-merite-responsabilite) - l'individu comme seule unité de l'œuvre.
 > - [Le mythe de la nature humaine égoïste](/blog/mythe-nature-humaine-egoisme-cooperation-altruisme) - ce que la psychologie comparée dit vraiment de l'universel.
+> - [Le voyage du héros et le récit unique](/blog/monomythe-campbell-single-story-adichie-recits-universels) - les deux universalismes qui se contredisent.
 > - [Glossaire NFW : médiation culturelle](/glossaire#media-literacy) et [méritocratie](/glossaire#meritocracy) - les mots pour lire de près.
 
 **Sources** : Joseph Henrich, Steven J. Heine et Ara Norenzayan, « The weirdest people in the world? », *Behavioral and Brain Sciences* 33(2-3), 2010, 96 % des échantillons venant de pays réunissant 12 % de la population mondiale ([texte intégral](https://www2.psych.ubc.ca/~heine/docs/weirdpeople.pdf), [notice](https://pubmed.ncbi.nlm.nih.gov/20550733/)) · Richard E. Nisbett, Incheol Choi, Kaiping Peng et Ara Norenzayan, « Culture and Systems of Thought: Holistic Versus Analytic Cognition », *Psychological Review* 108(2), 2001 ([notice](https://pubmed.ncbi.nlm.nih.gov/11381831/)) · Joseph Henrich, *The WEIRDest People in the World: How the West Became Psychologically Peculiar and Particularly Prosperous*, Farrar, Straus and Giroux, 2020 · critique de la thèse causale du livre : « Some Remarks on Joseph Henrich's *The WEIRDest People in the World* », *The Philosophical Forum*, 2023 ([DOI 10.1111/phil.12301](https://onlinelibrary.wiley.com/doi/10.1111/phil.12301)) ; le point historique souvent opposé est que l'individualisme européen précède la réforme du mariage · sur la loi de Gamp et l'impossibilité de créer de la nourriture, encyclopédie Harry Potter (Lexicon) · Chinua Achebe, *Things Fall Apart*, Heinemann, 1958 · sur l'admission tardive de l'autrice au sujet des maisons, entrevues de 2020 (presse généraliste).

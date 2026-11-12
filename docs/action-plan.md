@@ -109,6 +109,14 @@ _(aucun sujet d'article en attente)_
 
 ## Done after this plan was written
 
+- ✅ Volet « récits universels » : `monomythe-campbell-single-story-adichie-recits-universels`
+  (2026-11-12), FR + EN, Culture & Médias. Le monomythe de Campbell (1949, dix-sept étapes,
+  lecture jungienne), sa contestation folkloristique (index ATU, échantillon choisi, méthode non
+  falsifiable), son passage en manuel de scénario (Vogler 1992) et en influence documentée sur
+  Lucas ; le « récit unique » d'Adichie (TEDGlobal 2009, le stéréotype incomplet plutôt que faux) ;
+  et la contradiction : le monomythe est le récit unique du récit. Renvoi cousu dans la note
+  W.E.I.R.D. (corps et bloc de lecture), FR et EN.
+
 - ✅ Volet « point de vue situé » : `point-de-vue-weird-harry-potter-oeuvres-populaires`
   (2026-11-12), FR + EN, Culture & Médias. Le sigle W.E.I.R.D. (Henrich, Heine et Norenzayan
   2010 : 96 % des échantillons pour 12 % de la population mondiale), ses critiques, puis la

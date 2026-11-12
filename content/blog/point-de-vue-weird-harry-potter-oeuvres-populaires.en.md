@@ -95,7 +95,7 @@ The first is to essentialise elsewhere. Talking about a "non-W.E.I.R.D. narrativ
 
 The second error is to believe the critique spares critical authors. A novel written against racism can reproduce a W.E.I.R.D. structure: an individual hero, a failing institution, an accessible morality. You see it in much activist fiction, and it is not a fault: it is the narrative material available.
 
-The acronym therefore serves one purpose only: **spotting what is presented as self-evident, and asking where it comes from**.
+The acronym therefore serves one purpose only: **spotting what is presented as self-evident, and asking where it comes from**. The limiting case of that gesture is Joseph Campbell's monomyth, which claims to have found the single shape of all human narratives: it is the situated point of view promoted to human nature, and it needs [a note of its own](/blog/monomythe-campbell-single-story-adichie-recits-universels), with the counterweight Chimamanda Ngozi Adichie offers in "the single story".
 
 ## And at home, in Quebec
 
@@ -120,6 +120,7 @@ The works that shape us are not false because they are situated. They become fal
 > - [Race: biological non-existence and social construction](/blog/race-non-existence-biologique-construction-sociale) - what "pure-blood" and "lineage" mean outside fiction.
 > - [The myth of the lone genius](/blog/mythe-genie-creation-collective-merite-responsabilite) - the individual as the only unit of the work.
 > - [The myth of selfish human nature](/blog/mythe-nature-humaine-egoisme-cooperation-altruisme) - what comparative psychology actually says about the universal.
+> - [The hero's journey and the single story](/blog/monomythe-campbell-single-story-adichie-recits-universels) - the two universalisms that contradict each other.
 > - [NFW glossary: media literacy](/glossaire#media-literacy) and [meritocracy](/glossaire#meritocracy) - the words for reading closely.
 
 **Sources**: Joseph Henrich, Steven J. Heine and Ara Norenzayan, "The weirdest people in the world?", *Behavioral and Brain Sciences* 33(2-3), 2010, 96 % of samples coming from countries holding 12 % of the world's population ([full text](https://www2.psych.ubc.ca/~heine/docs/weirdpeople.pdf), [record](https://pubmed.ncbi.nlm.nih.gov/20550733/)) · Richard E. Nisbett, Incheol Choi, Kaiping Peng and Ara Norenzayan, "Culture and Systems of Thought: Holistic Versus Analytic Cognition", *Psychological Review* 108(2), 2001 ([record](https://pubmed.ncbi.nlm.nih.gov/11381831/)) · Joseph Henrich, *The WEIRDest People in the World: How the West Became Psychologically Peculiar and Particularly Prosperous*, Farrar, Straus and Giroux, 2020 · critique of the book's causal thesis: "Some Remarks on Joseph Henrich's *The WEIRDest People in the World*", *The Philosophical Forum*, 2023 ([DOI 10.1111/phil.12301](https://onlinelibrary.wiley.com/doi/10.1111/phil.12301)); the historical point often raised is that European individualism predates the marriage reform · on Gamp's law and the impossibility of conjuring food, the Harry Potter Lexicon · Chinua Achebe, *Things Fall Apart*, Heinemann, 1958 · on the author's later admission about the houses, 2020 interviews in the general press.
