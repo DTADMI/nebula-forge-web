@@ -76,7 +76,7 @@ entre ces vingt-sept notes.
 - `docs/technical/blog-source-links-human-review.md` : registre des 403.
 
 ## Postes en attente
-- **File de posture : 26 notes restantes (111 au depart).** Onze notes traitees le 2026-11-12, chacune
+- **File de posture : 24 notes restantes (111 au depart).** Treize notes traitees le 2026-11-12, chacune
   avec une source savante verifiee : `test-comme-arme-alphabetisation-exclusion-civique` (Kousser,
   Mamdani), `zones-grises-juridiques-detention-competence` (Anghie, Alexander, 13e amendement),
   `travail-enfants-chaine-approvisionnement` (filatures de soie de Nagano, DOI 10.3390/socsci2010023 ;
@@ -99,6 +99,11 @@ entre ces vingt-sept notes.
 - **Onzieme note de posture** : `langue-confisquee-ecole-interdiction-langues` gagne le versant
   materiel (Ngugi wa Thiong'o, *Decolonising the Mind*, 1986 : amende pour la langue maternelle a
   l'ecole kenyane, anglais comme condition d'acces au salaire formel et a la fonction publique).
+  **Douzieme et treizieme notes** : `propriete-intellectuelle-enclos-savoir` (biopiraterie : brevet
+  europeen sur le neem delivre en 1995 et revoque en 2000, *Nature Biotechnology* 2005 ; l'exclusion
+  passe par la forme de la preuve, comme pour un titre foncier) et `impot-fabrique-etat-consentement`
+  (capitation coloniale exigible en monnaie : l'impot produit la main-d'oeuvre, la contestation est
+  traitee comme une rebellion, Duke UP 2012).
   **Correction d'outil** : `scripts/audit-blog-stance.mjs` ne reconnaissait ni le Japon ni la Coree
   comme exemples hors-Occident, ce qui rendait le marqueur aveugle a l'Asie de l'Est ; ajoutes.
   Ajout de l'Empire ottoman et de la Turquie pour la meme raison (mise sous tutelle financiere
