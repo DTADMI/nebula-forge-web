@@ -140,35 +140,56 @@ et doivent venir d'une source savante datée.
    morale peut avoir des effets mesurables (durcissement pénal, stigmatisation) sans
    traiter la cause : il faut écrire l'effet, pas seulement l'échec.
 
-## 4. Ce qui reste à chercher avant d'écrire un article de cas
+## 4. Cas nationaux datés et sourcés (geste du 2026-11-12)
 
-Chaque cas exige **sa** documentation, et le portail ne peut pas la remplacer.
+Le portail exigeait, **avant** tout article de cas, un cas national daté et sourcé.
+Deux cas sont établis ici, plus l'état exact de la question de la part des hommes.
+Les sources sont des instruments savants (base de données universitaire, monographie
+régionale, volumes collectifs), jamais des compilations de seconde main.
 
-| Axe à documenter | Ce qu'il faut trouver |
+| Cas | Période | Ce que la source établit | Source |
+| --- | --- | --- | --- |
+| Écosse | 1563-1736 | 3 837 personnes accusées de sorcellerie, dont 3 212 nommées et 625 non nommées ou en groupes ; le Witchcraft Act de 1563 n'est abrogé qu'en 1736 | *Survey of Scottish Witchcraft*, Julian Goodare, Lauren Martin, Joyce Miller et Louise Yeoman, Université d'Édimbourg, janvier 2003 (base de données et FAQ, `witches.hca.ed.ac.uk`) |
+| Sud-ouest de l'Allemagne | 1562-1684 | environ 500 procès connus, environ 3 200 exécutions ; la région est le coeur du paroxysme européen | H. C. Erik Midelfort, *Witch Hunting in Southwestern Germany, 1562-1684: The Social and Intellectual Foundations*, Stanford University Press, 1972 |
+| Europe, part des hommes | 1450-1750 | les victimes sont majoritairement des femmes (estimations autour de 75 à 80 %), mais la part exacte des hommes est **discutée** et varie par région ; la recherche n'a longtemps produit que des estimations | *Witchcraft and Gender in Early Modern Europe* (Oxford Academic) et *Male Witches on Trial: An Empirical Approach* (Springer, 2010) |
+
+Ce que ces cas permettent d'écrire, et ce qu'ils interdisent :
+
+- **permettent** : la chasse est datée, administrative, et elle vise des personnes
+  inscrites dans des registres ; elle a donc des chiffres, et un dispositif
+  contemporain de désignation peut lui être confronté sans métaphore ;
+- **interdisent** le total européen unique. Les synthèses divergent (l'ordre de
+  grandeur le plus souvent cité va de 40 000 à 60 000 exécutions), et aucune source
+  ouverte pendant cette passe ne permet de le fixer. Le chiffre s'écrit comme une
+  fourchette discutée, ou ne s'écrit pas.
+
+Ce qui reste à documenter, axe par axe, avant chaque article de cas :
+
+| Axe | Statut |
 | --- | --- |
-| Polarisation et backlash | Littérature évaluée par les pairs sur les effets de retour (backlash) après les mobilisations de genre, et sur l'aliénation des publics éducables |
-| Cas Corée du Sud | Conflit de genre documenté, mouvement 4B, politiques publiques, données de sondage |
-| Cas Japon | Écarts salariaux, mariage et natalité, discours publics, mesures officielles |
-| Cas France | Lois sur le harcèlement, débats sur la laïcité et le genre, non-recours |
-| Cas Suède | Politique féministe, effets mesurés, critiques documentées |
-| Cas Tunisie, Maroc, Iran, Arabie saoudite | Réformes du droit de la famille, tutelle, effets, sources arabophones si possible |
-| Cas Cameroun, Kenya, Afrique de l'Ouest | Tontines et économie du genre, violences, réponses communautaires |
-| Cas « monstres » à l'échelle internationale | Traite, féminicides, mesures comparées, qualité des données policières |
-| Parallèle racisme | Littérature savante sur les dispositifs antiracistes qui désignent des coupables (mesures d'audit, whistleblowing, politiques de diversité) et leurs résultats mesurés |
+| Écosse : part des hommes, professions, statut matrimonial | base accessible, à interroger axe par axe |
+| Allemagne du Sud-Ouest : chaîne causale (crises climatique, fiscale, confessionnelle) | Midelfort traité ; à compléter par une étude régionale récente |
+| Corée du Sud, Japon, France, Suède, Maghreb, Afrique de l'Ouest | hors de cette passe, non commencé |
+| Effets de retour (backlash) et aliénation des publics éducables | vocabulaire établi (section 2.3), données non collectées |
 
-**Règle d'écriture héritée du corpus.** Chaque article de cas devra citer une
-statistique **datée et sourcée**, refuser tout chiffre de seconde main, et nommer
-les effets de retour quand ils sont documentés.
+**Règle d'écriture héritée du corpus.** Chaque article de cas citera une statistique
+**datée et sourcée**, refusera tout chiffre de seconde main, et nommera les effets de
+retour quand ils sont documentés.
 
 ## 5. Prochaines étapes
 
-1. **Verdict du portail.** La thèse centrale (A + B + C) est soutenable **à condition**
+1. **Geste préalable : satisfait le 2026-11-12.** Deux cas nationaux datés et sourcés
+   sont établis en section 4 (Écosse 1563-1736 ; sud-ouest de l'Allemagne 1562-1684).
+   L'obstacle consigné dans `session-checkpoint.md` est donc levé, et le premier
+   article peut être ouvert sans violer la règle : il reste sur A + B + C et il
+   corrige D.
+2. **Verdict du portail.** La thèse centrale (A + B + C) est soutenable **à condition**
    de corriger D comme indiqué en section 1 et 3 : moteurs partagés, formes et
    opportunités variables, pas d'identité comportementale. Sans cette correction, la
    série serait attaquable en dix lignes.
-2. **Premier article.** Ouvrir par la phrase généralisante (« les hommes sont comme ci »)
+3. **Premier article.** Ouvrir par la phrase généralisante (« les hommes sont comme ci »)
    et par les deux erreurs : l'erreur **active** (désigner un coupable) et l'erreur
    **latente** (ne pas traiter la cause). Cas de départ à choisir parmi ceux dont la
    documentation est déjà solide, la Corée du Sud ou la France.
-3. **Vérifier avant chaque cas** : la table de la section 4 est une liste de courses,
-   pas une bibliographie.
+4. **Vérifier avant chaque cas** : la table de la section 4 reste une liste de
+   courses pour les cas non traités, pas une bibliographie.
