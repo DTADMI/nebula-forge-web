@@ -151,7 +151,8 @@ régionale, volumes collectifs), jamais des compilations de seconde main.
 | --- | --- | --- | --- |
 | Écosse | 1563-1736 | 3 837 personnes accusées de sorcellerie, dont 3 212 nommées et 625 non nommées ou en groupes ; le Witchcraft Act de 1563 n'est abrogé qu'en 1736 | *Survey of Scottish Witchcraft*, Julian Goodare, Lauren Martin, Joyce Miller et Louise Yeoman, Université d'Édimbourg, janvier 2003 (base de données et FAQ, `witches.hca.ed.ac.uk`) |
 | Sud-ouest de l'Allemagne | 1562-1684 | environ 500 procès connus, environ 3 200 exécutions ; la région est le coeur du paroxysme européen | H. C. Erik Midelfort, *Witch Hunting in Southwestern Germany, 1562-1684: The Social and Intellectual Foundations*, Stanford University Press, 1972 |
-| Islande | 1625-1683 | 21 personnes brûlées vives pour magie ; environ 90 % des accusés (et des condamnés) étaient des **hommes**, sur environ 120 procès connus | *The Witch-hunts in Iceland*, Galdrasýning á Ströndum ([page](https://galdrasyning.is/en/the-witch-hunts-in-iceland/)) ; [History Hit](https://www.historyhit.com/the-unique-horror-of-icelands-witch-hunts/) |
+| Islande | 1625-1719 | schéma de genre **distinct du reste de l'Europe** : la majorité des accusés sont des hommes ; analyse historiographique des registres judiciaires et des traditions vernaculaires | « Burning Questions: Icelandic Witch Trials, 1625-1719 », *Journal of American Folklore* 139(554), p. 447 ([article](https://scholarlypublishingcollective.org/uip/jaf/article/139/554/447/412880/Burning-Questions-Icelandic-Witch-Trials-1625-1719)) ; « Iceland: Sorcerers and Paganism », dans *Early Modern European Witchcraft*, Oxford University Press ([chapitre](https://academic.oup.com/book/47469/chapter/422428888)) |
+| Islande, chiffre | 1625-1683 | 21 personnes brûlées vives ; environ 90 % des accusés et des condamnés étaient des hommes, sur environ 120 procès connus | *The Witch-hunts in Iceland*, Galdrasýning á Ströndum, institution islandaise ([page](https://galdrasyning.is/en/the-witch-hunts-in-iceland/)) ; chiffre de 90 % : étude universitaire sur la sorcellerie masculine islandaise ([texte](https://www.academia.edu/85558174/A_Story_of_Sufferings_A_Re_Examination_of_Male_Witchcraft_in_Iceland)) |
 | Russie (Moscovie) | XVIIe siècle | environ 75 % des accusés étaient des hommes ; taux d'exécution d'environ 10 % ; les accusations visaient des personnes qui défiaient les hiérarchies sociales plutôt qu'un genre | « Male Witches and Gendered Categories in Seventeenth-Century Russia », *Comparative Studies in Society and History*, 2003 ([notice](https://www.cambridge.org/core/journals/comparative-studies-in-society-and-history/article/abs/male-witches-and-gendered-categories-in-seventeenthcentury-russia/F9FA9F79E0576D4F0AC5EA29E3EFF59A)) |
 | Europe, part des hommes | 1450-1750 | les victimes sont majoritairement des femmes (estimations autour de 75 à 80 %), mais la part exacte des hommes est **discutée** et varie par région ; la recherche n'a longtemps produit que des estimations | *Witchcraft and Gender in Early Modern Europe* (Oxford Academic) et *Male Witches on Trial: An Empirical Approach* (Springer, 2010) |
 
@@ -208,6 +209,27 @@ le dire explicitement.
 sur les accusations (Inde, Ghana, PNG) ne sont pas homogènes, et aucune source ouverte
 pendant cette passe ne donne une série temporelle utilisable. L'article citera donc des
 cas et des lois, pas des taux.
+
+### 4.2 Effets de retour (backlash) : la litterature existe, elle est datee
+
+L'axe « backlash » etait le dernier trou declare de cette serie. Il est comble, et la
+litterature est plus solide que celle sur les accusations elles-memes.
+
+| Source | Nature | Ce qu'elle etablit |
+| --- | --- | --- |
+| Jane Mansbridge et Shauna Shames, « Toward a Theory of Backlash: Dynamic Resistance and the Central Role of Power », *Politics & Gender* 4(4), 2008, p. 623-634 ([notice](https://www.cambridge.org/core/journals/politics-and-gender/article/abs/toward-a-theory-of-backlash-dynamic-resistance-and-the-central-role-of-power/D368EF191B6ACD06D4ABA028B50D7265)) | theorie, revue evaluee par les pairs | le backlash est une **resistance dynamique** a une redistribution du pouvoir : il se comprend par le pouvoir, pas par la psychologie des opposants. Traduction francaise dans *Recherches feministes*, 2012 ([PDF](https://www.erudit.org/fr/revues/rf/2012-v25-n1-rf0153/1011121ar.pdf)) |
+| « Resistance and backlash to gender equality: An evidence review » ([QUT](https://eprints.qut.edu.au/215489/), [Deakin](https://dro.deakin.edu.au/articles/report/Resistance_and_Backlash_to_Gender_Equality_An_evidence_review/20776645)) | revue de preuves | formes typiques : negation du probleme, desaveu de responsabilite, inaction, apaisement, recuperation, repression |
+| ONU Femmes, « Understanding backlash against gender equality: Evidence, trends and policy responses », 2025 ([page](https://knowledge.unwomen.org/en/digital-library/publications/2025/09/understanding-backlash-against-gender-equality-evidence-trends-and-policy-responses), [registre ONU](https://digitallibrary.un.org/record/4124806)) | rapport institutionnel, revue de litterature | definition operationnelle du « gender backlash » et inventaire des mecanismes d'obstruction des politiques |
+| « Backlash after Quotas: Moral Panic as a Soft Repression Tactic against Women Politicians » ([notice](https://www.researchgate.net/publication/378172356_Backlash_after_Quotas_Moral_Panic_as_a_Soft_Repression_Tactic_against_Women_Politicians)) | article de recherche | apres des quotas, la panique morale fonctionne comme une **repression douce** : elle delegitime sans interdire |
+
+**Ce que cela change pour la serie.** L'axe C (designation de coupables) et l'axe backlash
+se rejoignent : la panique morale est le mecanisme commun. Un article ulterieur peut donc
+traiter « designation » et « retour de baton » dans la meme architecture, sans changer de
+these : ce qui est attaque n'est pas une personne, c'est un rapport de forces.
+
+**Ce qui reste ouvert.** Aucune des sources ci-dessus ne mesure l'effet du backlash sur les
+comportements violents : elles documentent des strategies, des discours et des effets
+institutionnels. Ecrire une causalite directe vers la violence resterait hors du source.
 
 ## 5. Prochaines étapes
 

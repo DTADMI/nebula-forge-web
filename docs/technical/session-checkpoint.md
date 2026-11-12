@@ -124,7 +124,9 @@ entre ces vingt-sept notes.
   **Ce qui reste ouvert pour cette serie** : les series temporelles comparables sur les
   accusations (Inde, Ghana, PNG) n'existent pas dans les sources ouvertes, donc l'article
   cite des cas et des lois, pas des taux ; la litterature sur les effets de retour
-  (backlash) n'est pas collectee. **Russie et Islande : FAIT le 2026-11-12** - Islande
+  (backlash) est **documentee depuis le 2026-11-12** (section 4.2 du portail : Mansbridge et Shames
+  2008, revue de preuves QUT/Deakin, ONU Femmes 2025, backlash apres quotas), avec une limite
+  ecrite : aucune de ces sources ne mesure un effet sur les comportements violents. **Russie et Islande : FAIT le 2026-11-12** - Islande
   1625-1683, 21 brûlés, environ 90 % d'hommes sur environ 120 proces ; Russie (Moscovie),
   environ 75 % d'hommes accuses et environ 10 % d'executions (CSSH 2003), ce qui etaye la
   correction de D : la cible genre-e varie avec la configuration sociale, elle n'est pas
