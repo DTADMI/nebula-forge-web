@@ -76,25 +76,26 @@ entre ces vingt-sept notes.
 - `docs/technical/blog-source-links-human-review.md` : registre des 403.
 
 ## Postes en attente
-- **Serie « genre, chasse aux sorcieres et fabrication de monstres » : PORTAIL OUVERT,
-  article non ecrit.** L'artefact de recherche est
-  `docs/technical/research-genre-chasse-aux-sorcieres.md`. Verdict du portail : la these
-  centrale tient en trois affirmations (A roles sociaux et opportunite, B memes moteurs
-  dans les deux genres, C designation de coupables qui ne corrige pas la cause), et
-  elle doit etre **corrigee sur la quatrieme** (D : pas d'identite comportementale - les
-  meta-analyses montrent des ecarts moyens sur l'agression physique). Sources confirmees
-  par metadonnees Crossref et OpenLibrary : Eagly et Wood 1991 (10.1177/0146167291173011),
-  Berdahl 2007 (10.5465/AMR.2007.24351879), Archer 2004 (10.1037/1089-2680.8.4.291),
-  Goode et Ben-Yehuda 1994 (10.1146/annurev.so.20.080194.001053), Cohen 1972
-  (ISBN 9780415610162), Federici 2004 (ISBN 9781570270598). **Geste obligatoire
-  prealable : FAIT le 2026-11-12.** Deux cas nationaux dates et sources sont consignes
-  en section 4 de l'artefact : Ecosse 1563-1736 (3 837 accuses, *Survey of Scottish
-  Witchcraft*, Goodare et autres, Edimbourg, 2003) et sud-ouest de l'Allemagne
-  1562-1684 (environ 500 proces, environ 3 200 executions, Midelfort, Stanford UP,
-  1972). Le total europeen unique reste **non fixable** : il s'ecrit en fourchette
-  discutee (40 000 a 60 000 executions selon les syntheses) ou ne s'ecrit pas.
-  L'article d'ouverture peut donc etre ecrit sans violer la regle : il tient sur
-  A + B + C et corrige D.
+- **Serie « genre, chasse aux sorcieres et fabrication de monstres » : ECRITE le 2026-11-12.**
+  Article d'ouverture `chasse-aux-sorcieres-designation-coupables-fabrication-monstres`
+  (FR + EN, ordre 206), publie apres `build:blog` + `check:blog` (208 notes). Il tient la
+  these sur A + B + C et **corrige D** explicitement (formes et opportunites different,
+  pas d'identite comportementale : Archer 2004 sur l'agression physique directe).
+  Cas traites, tous dates et sources : Ghana (Akua Denteh 2020, camps de Gambaga et de
+  Kukuo, projet de loi non adopte, Amnesty), Inde (Bihar 1999, Assam 2015 avec
+  assentiment en 2018), Papouasie-Nouvelle-Guinnee (Sorcery Act de 1971 abroge en
+  juillet 2013, en meme temps que l'elargissement de la peine de mort), Arabie saoudite
+  (unite anti-sorcellerie, Fawza Falih), Corée du Sud (fecondite 0,75 en 2024, plus
+  grand ecart salarial de l'OCDE), Japon (75,8 % du salaire masculin, plus de cinq fois
+  le travail non remunere, FMI 2024), Maroc (Moudawana 2004, reforme annoncee en 2023),
+  et le parallele racisme mesure (Forscher 2019 : 492 etudes, 87 418 participants ;
+  Dobbin et Kalev 2016). Portail et table des cas :
+  `docs/technical/research-genre-chasse-aux-sorcieres.md` (sections 4 et 4.1).
+  **Ce qui reste ouvert pour cette serie** : les series temporelles comparables sur les
+  accusations (Inde, Ghana, PNG) n'existent pas dans les sources ouvertes, donc l'article
+  cite des cas et des lois, pas des taux ; la litterature sur les effets de retour
+  (backlash) n'est pas collectee ; les cas Russie et Islande (part des hommes) ne sont
+  pas documentes.
 - **Couverture des liens de sources** : 1 335/1 984 (67,3 %), 649 entrees sans lien.
   Les resolveurs automatiques sont **saturés** : une passe complete sur le corpus
   rend 0 lien pour 214 refus (86 Crossref, 111 Europe PMC, 17 Wikipédia). Le reste

@@ -85,13 +85,7 @@ dédiait une seconde source de vérité, et deux statuts qui se répondent finis
 (voir la décision du 2026-11-12). La règle : une ligne « écrit » nomme son slug, et le slug doit
 résoudre à `content/blog/<slug>.md`.
 
-- 🗂️ **Série « genre, chasse aux sorcières et fabrication de monstres »** - `docs/technical/research-genre-chasse-aux-sorcieres.md` (portail, et cas datés en section 4).
-  - Geste préalable exigé par le portail : **satisfait**. Deux cas nationaux datés et sourcés
-    sont établis en section 4 (Écosse 1563-1736, 3 837 accusés ; sud-ouest de l'Allemagne
-    1562-1684, environ 3 200 exécutions).
-  - Reste : l'article d'ouverture. Thèse à tenir sur A + B + C, en corrigeant D (pas
-    d'identité comportementale entre genres). Slug prévu :
-    `chasse-aux-sorcieres-designation-coupables-fabrication-monstres`.
+_(aucun sujet d'article en attente)_
 
 ## Decisions
 
@@ -114,6 +108,15 @@ résoudre à `content/blog/<slug>.md`.
   open plan item that does not reference an artifact (`docs/...`) or a link.
 
 ## Done after this plan was written
+
+- ✅ Série « genre, chasse aux sorcières et fabrication de monstres », article d'ouverture :
+  `chasse-aux-sorcieres-designation-coupables-fabrication-monstres` (2026-11-12), avec sa paire
+  EN. Cas datés et sourcés : Ghana (Akua Denteh, 2020 ; camps de Gambaga et Kukuo ; projet de
+  loi non adopté), Inde (Bihar 1999, Assam 2015), Papouasie-Nouvelle-Guinée (abrogation du
+  Sorcery Act en 2013), Arabie saoudite (unité anti-sorcellerie, Fawza Falih), plus les cas
+  contemporains sans surnaturel (Corée du Sud, Japon, Maroc) et le parallèle mesuré sur les
+  programmes de diversité (Forscher 2019, Dobbin et Kalev 2016). Portail et cas :
+  `docs/technical/research-genre-chasse-aux-sorcieres.md`.
 
 - ✅ Les deux sujets éditoriaux mis en attente le 2026-11-11 sont écrits et vérifiés (2026-11-12),
   chacun avec sa paire FR/EN et ses sources : `scene-empruntee-critique` (l'anatomie de la scène
