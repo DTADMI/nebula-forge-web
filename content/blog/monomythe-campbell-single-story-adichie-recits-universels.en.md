@@ -77,7 +77,13 @@ The result is predictable. The monomyth is taught as a **technique**: here are t
 
 This criticism does not only come from universities. A media critic like **Lindsay Ellis** practises it by another route: her series *Loose Canon* (2014-2016) shows that a character's "canon" does not exist, since every era reinvents it in its own way; and her production autopsies, such as the one on the Hobbit trilogy, remind us that what decides the shape of a film is budgets, deadlines and studios. Three things the monomyth does not see, and which explain better than it does why so many films look alike.
 
-On the side of feminist media criticism, a video essay by **Maggie Mae Fish** devoted to the hero's journey moves the question once more: she re-places the invention of the pattern in its ideological context, and argues that its claim to the universal is inseparable from a Western and masculine vision of narrative. The point matters because it shifts the critique from form to politics: the monomyth is not only situated, it was built by a milieu that took itself for humanity.
+On the side of feminist media criticism, a video essay by **Maggie Mae Fish** devoted to the hero's journey moves the question once more, along two paths worth following.
+
+The first is philological. She shows that the "objective reading" of myth, which Campbell invokes to guarantee his pattern, does not exist: Odysseus is a clever hero to the Greeks and a deceitful villain to the Romans, and Sophocles himself draws him as a commonsensical realist in *Ajax* and a scheming sophist in *Philoctetes*. If the same hero changes meaning with the city and the play, the unity of myth is not in the myth.
+
+The second is materialist, and it is the one that matters here. She points out that the book's "universal truths" carry the mark of a man raised in white early-twentieth-century America, and that its slogan - follow your bliss - assumes a mobility most people do not have. Quitting your job to live in a van is not advice you give someone with a child and a need for health insurance. She also recalls that Campbell held women to be incapable of being heroes, reduced to a prize at the end of the journey, and that he taught this at a women's college.
+
+The point is decisive, because it shifts the critique from form to politics: the monomyth is not only situated, it was built by a milieu that took itself for humanity, and its hero is a hero who can afford to leave.
 
 Adichie's lesson is harsher, and it lands on the structure itself: a form that can only tell of an individual who leaves and returns is already a choice about what a person is, and that choice excludes entire worlds. An honest workshop would teach both together, and ask the question at every stage: **this story, who does it leave outside?**
 
