@@ -76,7 +76,7 @@ entre ces vingt-sept notes.
 - `docs/technical/blog-source-links-human-review.md` : registre des 403.
 
 ## Postes en attente
-- **File de posture : 28 notes restantes (111 au depart).** Dix notes traitees le 2026-11-12, chacune
+- **File de posture : 26 notes restantes (111 au depart).** Onze notes traitees le 2026-11-12, chacune
   avec une source savante verifiee : `test-comme-arme-alphabetisation-exclusion-civique` (Kousser,
   Mamdani), `zones-grises-juridiques-detention-competence` (Anghie, Alexander, 13e amendement),
   `travail-enfants-chaine-approvisionnement` (filatures de soie de Nagano, DOI 10.3390/socsci2010023 ;
@@ -92,7 +92,13 @@ entre ces vingt-sept notes.
   **Marqueur hors-Occident elargi** (2026-11-12) : la liste fermee ne couvrait ni Maurice, ni Java, ni
   le Pakistan, ni l'Amerique andine et centrale, ni l'Asie du Sud-Est hors Vietnam/Cambodge/Laos. Un
   marqueur doit couvrir les cas qu'il pretend mesurer ; les notes documentees etaient comptees a tort
-  comme manquantes.
+  comme manquantes. Quatrieme elargissement le meme jour (Benin, Togo, Gabon, Libye, Yemen, Golfe,
+  Asie centrale, Caucase) : `pillage-objets-musees-enjeu-politique` documentait deja les bronzes du
+  Benin de 1897 et etait comptee « sans exemple hors Occident » parce que le mot Benin n'etait pas
+  dans la liste.
+- **Onzieme note de posture** : `langue-confisquee-ecole-interdiction-langues` gagne le versant
+  materiel (Ngugi wa Thiong'o, *Decolonising the Mind*, 1986 : amende pour la langue maternelle a
+  l'ecole kenyane, anglais comme condition d'acces au salaire formel et a la fonction publique).
   **Correction d'outil** : `scripts/audit-blog-stance.mjs` ne reconnaissait ni le Japon ni la Coree
   comme exemples hors-Occident, ce qui rendait le marqueur aveugle a l'Asie de l'Est ; ajoutes.
   Ajout de l'Empire ottoman et de la Turquie pour la meme raison (mise sous tutelle financiere
