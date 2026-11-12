@@ -80,7 +80,21 @@ _(aucun chantier en cours)_
 
 ## Planned
 
-_(aucune entrée planifiée)_
+Les sujets d'articles demandés en passant vivent ici, et nulle part ailleurs : un registre séparé
+dédiait une seconde source de vérité, et deux statuts qui se répondent finissent par se contredire
+(voir la décision du 2026-11-12). La règle : une ligne « écrit » nomme son slug, et le slug doit
+résoudre à `content/blog/<slug>.md`.
+
+- 🗂️ **`scene-empruntee-critique`** - l'emprunt critique : rejouer une oeuvre populaire (film,
+  série, anime, roman) pour la critiquer de l'intérieur, sans cours magistral. Demandé le
+  2026-11-11 ; la matière est rassemblée dans `../docs/creative/hpmor-sequel/32-the-borrowed-scene.md`
+  (l'anatomie de *The Tragedy of Light*, HPMOR ch. 24, six modes, dix oeuvres, la règle de droits).
+  À écrire dans une session NFW dédiée.
+- 🗂️ **`enfants-prodiges-syndrome`** - le syndrome de l'ex-enfant prodige : ce que devient un enfant
+  dont l'intelligence a été sa seule identité, et ce que l'enfance ne règle pas. Demandé le
+  2026-11-11 ; la matière est dans `../docs/creative/hpmor-sequel/07-emotional-arc.md` §12 (effet
+  grand poisson / petit étang, développement asynchrone, sources ouvertes). À écrire dans une
+  session NFW dédiée.
 
 ## Decisions
 
@@ -90,6 +104,11 @@ _(aucune entrée planifiée)_
   which was dropped with the admin surface. It never named the metrics, their source, or an
   acceptance criterion. Frozen impact figures are not sourceable from this static repo and would
   go stale (EC-001, EC-017). Reintroduce only with a specification and a data source.
+- **2026-11-12 - un registre éditorial séparé a été retiré.** `docs/editorial-backlog.md` avait été
+  créé le même jour comme file des sujets d'articles, alors que ce plan est le traqueur RAF du
+  projet : deux tables de sujets, c'est deux statuts à tenir, et le second finit par mentir. Les
+  deux sujets en attente sont donc dans **Planned**, les cinq écrits dans **Done after this plan
+  was written**, et la règle de vérification est écrite dans la section Planned.
 - **2026-10-02 - removing "Vercel V0 theme builder integration".** Introduced in the same
   placeholder action-plan (`fe5aa98`) and mentioned nowhere else in the repo: `git log -S`
   "Vercel V0" returns only that commit. It named no spec, no user problem and no artifact, so no
@@ -98,6 +117,13 @@ _(aucune entrée planifiée)_
   open plan item that does not reference an artifact (`docs/...`) or a link.
 
 ## Done after this plan was written
+
+- ✅ Cinq éditoriaux demandés en 2026 et écrits, listés avec leur slug pour que ce plan ne les
+  redemande pas : `harry-potter-critique-hpmor-magicians-reponses`,
+  `mythe-leaders-figures-messianiques-mouvements-sociaux`,
+  `mythe-raretescarcity-penurie-artificielle-capitalisme`, `mythes-esthetiques-souffrance-art-beaute`,
+  `police-jaywalking-controle-capital`. Chacun résout à `content/blog/<slug>.md`, et à son
+  `.en.md`.
 
 - ✅ Portfolio project detail pages (`app/projects/[slug]/page.tsx`) with `generateStaticParams`, `revalidate=3600`, EN/FR i18n (`projectDetail.*` keys), status/category/features/technologies display, and navigation from `/upcoming` cards
 - ✅ Newsletter Resend integration (`app/actions/subscribe-newsletter.ts`, `lib/email.ts` `subscribeNewsletter` - the form was no longer a mock)
