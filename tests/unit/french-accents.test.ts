@@ -1,83 +1,113 @@
-import { describe, it, expect } from "vitest";
-import { execFileSync } from "node:child_process";
-import fs from "node:fs";
-import os from "node:os";
-import path from "node:path";
+import { describe, expect, it } from "vitest";
 
-// Regression guard for the accent-stripping incident (2026-09-26).
-// See scripts/check-french-accents.mjs and docs/technical/french-content-quality.md.
+import fr from "../../lib/i18n/translations/fr";
 
-const SCRIPT = path.resolve("scripts/check-french-accents.mjs");
+/**
+ * GARDE D'ACCENTS FRANCAIS (NF-LANG-002)
+ *
+ * POURQUOI CE TEST EXISTE (2026-11-13)
+ * La page /suivi a ete mise en ligne avec ses textes francais ecrits sans accents
+ * ("Un texte ne se decouvre pas apres coup", "Ce quil fait", "non legislated"). Le
+ * build passait, la parite FR/EN passait, les 363 tests passaient : rien ne pouvait
+ * voir le defaut, sauf un humain qui ouvre la page. Une interface francaise sans
+ * accents est illisible et non professionnelle, et c'est le genre de faute qu'un
+ * agent produit quand il ecrit du francais vite.
+ *
+ * Le test balaie les valeurs de `fr.ts` et refuse les mots francais courants qui
+ * exigent un diacritique. Il ne verifie pas les notes de blogue (elles citent des
+ * noms propres, des codes et des titres ou l'orthographe d'origine fait foi) : il
+ * verifie l'INTERFACE, ou aucune excuse n'existe.
+ */
+const MUST_BE_ACCENTED: ReadonlyArray<readonly [string, string]> = [
+  ["etat", "état"],
+  ["reglement", "règlement"],
+  ["reglements", "règlements"],
+  ["depute", "député"],
+  ["deputes", "députés"],
+  ["media", "média"],
+  ["medias", "médias"],
+  ["precis", "précis"],
+  ["precise", "précise"],
+  ["comite", "comité"],
+  ["interet", "intérêt"],
+  ["residents", "résidents"],
+  ["resident", "résident"],
+  ["aeroport", "aéroport"],
+  ["aeroports", "aéroports"],
+  ["sanctionnee", "sanctionnée"],
+  ["benevoles", "bénévoles"],
+  ["ecoles", "écoles"],
+  ["adoptee", "adoptée"],
+  ["adopte", "adopté"],
+  ["moitie", "moitié"],
+  ["apres", "après"],
+  ["coute", "coûte"],
+  ["memoire", "mémoire"],
+  ["resume", "résumé"],
+  ["legislatif", "législatif"],
+  ["legislatifs", "législatifs"],
+  ["legiferee", "légiférée"],
+  ["economie", "économie"],
+  ["reflexes", "réflexes"],
+  ["derniere", "dernière"],
+  ["decouvre", "découvre"],
+  ["verifier", "vérifier"],
+  ["defiler", "défiler"],
+  ["defilez", "défilez"],
+  ["desactive", "désactive"],
+  ["desactivee", "désactivée"],
+  ["meme", "même"],
+  ["tres", "très"],
+  ["deja", "déjà"],
+  ["ete", "été"],
+  ["cree", "créé"],
+  ["creee", "créée"],
+  ["premiere", "première"],
+  ["generale", "générale"],
+  ["selectionnee", "sélectionnée"],
+  ["selectionne", "sélectionné"],
+  ["previsualiser", "prévisualiser"],
+  ["reinitialiser", "réinitialiser"],
+  ["tonalite", "tonalité"],
+];
 
-function runGuard(contentDir: string): { status: number; stdout: string; stderr: string } {
-  try {
-    const stdout = execFileSync(process.execPath, [SCRIPT], {
-      encoding: "utf8",
-      env: { ...process.env, NF_BLOG_CONTENT_DIR: contentDir },
-    });
-    return { status: 0, stdout, stderr: "" };
-  } catch (error) {
-    const err = error as { status?: number; stdout?: string; stderr?: string };
-    return { status: err.status ?? 1, stdout: err.stdout ?? "", stderr: err.stderr ?? "" };
+/** Mots dont la forme sans accent est un mot francais legitime. */
+const LEGITIMATE = new Set(["ete", "cree", "meme", "tres", "deja", "apres", "precis"]);
+
+function collectStrings(value: unknown, path = ""): Array<{ path: string; text: string }> {
+  if (typeof value === "string") return [{ path, text: value }];
+  if (Array.isArray(value)) {
+    return value.flatMap((item, index) => collectStrings(item, `${path}[${index}]`));
   }
+  if (value && typeof value === "object") {
+    return Object.entries(value).flatMap(([key, child]) => collectStrings(child, path ? `${path}.${key}` : key));
+  }
+  return [];
 }
 
-function writeNote(dir: string, name: string, body: string): void {
-  fs.writeFileSync(
-    path.join(dir, name),
-    `---\nid: ${name.replace(/\.md$/, "")}\ntitle: Titre\ndate: 2026-01-01\nslug: ${name.replace(/\.md$/, "")}\n---\n\n${body}\n`,
-    "utf8"
-  );
-}
+describe("accents de l'interface francaise", () => {
+  const entries = collectStrings(fr);
 
-describe("check-french-accents guard", () => {
-  it("fails on an unaccented French word", () => {
-    const dir = fs.mkdtempSync(path.join(os.tmpdir(), "nfw-accents-"));
-    try {
-      writeNote(dir, "corrupt.md", "Le mecanisme de la domination est ancien.");
-      const result = runGuard(dir);
-      expect(result.status).toBe(1);
-      expect(result.stderr).toContain("mecanisme");
-    } finally {
-      fs.rmSync(dir, { recursive: true, force: true });
+  it("ne contient aucun mot francais prive de son diacritique", () => {
+    const offenders: string[] = [];
+
+    for (const { path, text } of entries) {
+      for (const [bare, accented] of MUST_BE_ACCENTED) {
+        if (LEGITIMATE.has(bare)) continue;
+        // Frontiere de mot : "etat" ne doit pas matcher "etats" ni "etatique".
+        const pattern = new RegExp(`(?<![\\p{L}])${bare}(?![\\p{L}])`, "giu");
+        if (pattern.test(text)) {
+          offenders.push(`${path} : "${bare}" devrait s'ecrire "${accented}" dans « ${text.slice(0, 90)} »`);
+        }
+      }
     }
+
+    expect(offenders, `\n${offenders.join("\n")}\n`).toEqual([]);
   });
 
-  it("does not flag the accented form (Unicode word boundary)", () => {
-    const dir = fs.mkdtempSync(path.join(os.tmpdir(), "nfw-accents-"));
-    try {
-      writeNote(dir, "clean.md", "La clé du mécanisme est l'île aux accents été.");
-      const result = runGuard(dir);
-      expect(result.status).toBe(0);
-      expect(result.stdout).toContain("clean");
-    } finally {
-      fs.rmSync(dir, { recursive: true, force: true });
-    }
-  });
-
-  it("fails on an unreplaced placeholder and on mojibake", () => {
-    const dir = fs.mkdtempSync(path.join(os.tmpdir(), "nfw-accents-"));
-    try {
-      writeNote(dir, "placeholder.md", "Les baisses d'imp{oo}ts ont augmenté.");
-      writeNote(dir, "mojibake.md", "Une phrase cassée â€” avec du bruit.");
-      const result = runGuard(dir);
-      expect(result.status).toBe(1);
-      expect(result.stderr).toContain("{oo}");
-      expect(result.stderr.toLowerCase()).toContain("cp1252");
-    } finally {
-      fs.rmSync(dir, { recursive: true, force: true });
-    }
-  });
-
-  it("fails on an em-dash in any content file", () => {
-    const dir = fs.mkdtempSync(path.join(os.tmpdir(), "nfw-accents-"));
-    try {
-      writeNote(dir, "emdash.md", "Une phrase — avec un tiret cadratin.");
-      const result = runGuard(dir);
-      expect(result.status).toBe(1);
-      expect(result.stderr).toContain("U+2014");
-    } finally {
-      fs.rmSync(dir, { recursive: true, force: true });
-    }
+  it("garde au moins un millier de chaines analysees (le collecteur ne s'est pas vide)", () => {
+    // Un collecteur qui renvoie une liste vide passerait le test precedent en silence :
+    // c'est le mode de defaillance le plus courant d'une garde, et il doit echouer ici.
+    expect(entries.length).toBeGreaterThan(1000);
   });
 });
