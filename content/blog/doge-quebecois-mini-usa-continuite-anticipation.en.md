@@ -116,6 +116,7 @@ What remains to be done is not promising to read better next time. It is reading
 
 > **Further reading**
 >
+> - [Tracking bills in progress](/suivi) - open files, dated status and the official source.
 > - [What a Parti Québécois government would do](/blog/pq-au-pouvoir-consequences-probables-quebec) - the background note on the platform, written before the vote.
 > - [The brutalised social contract](/blog/contrat-social-brutalisation-atteintes-fiscalite-communs) - taxes, inheritance, commons and expropriation.
 > - [The status trap](/blog/piege-statut-migrant-permis-fermes-titres-sejour) - what closed permits do to people.

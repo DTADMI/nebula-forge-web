@@ -116,6 +116,7 @@ Ce qui reste à faire n'est pas de se promettre de mieux lire la prochaine fois.
 
 > **Pour aller plus loin**
 >
+> - [Suivi des textes en cours](/suivi) - les dossiers ouverts, leur etat date et la source officielle.
 > - [Ce que ferait un gouvernement péquiste](/blog/pq-au-pouvoir-consequences-probables-quebec) - la note de fond sur le programme, écrite avant le scrutin.
 > - [Le contrat social brutalisé](/blog/contrat-social-brutalisation-atteintes-fiscalite-communs) - impôts, héritage, communs et expropriation.
 > - [Le piège du statut](/blog/piege-statut-migrant-permis-fermes-titres-sejour) - ce que les permis fermés font aux personnes.

@@ -119,6 +119,7 @@ La seule chose qui garantit la tromperie, c'est de ne pas regarder. Et le seul m
 
 > **Pour aller plus loin**
 >
+> - [Suivi des textes en cours](/suivi) - les dossiers ouverts, leur etat date et la source officielle.
 > - [Pourquoi on vote contre ses intérêts](/blog/pourquoi-voter-contre-ses-interets) - ce que les enquêtes disent du vote et de la classe.
 > - [La bataille des non-votants](/blog/bataille-non-votants-gauche-campagne-terrain) - qui l'abstention sert vraiment.
 > - [Faire campagne, pas exister](/blog/faire-campagne-pas-exister-gauche-convaincre-agenda) - pourquoi un agenda ne fait pas une organisation.

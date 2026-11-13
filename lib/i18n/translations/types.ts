@@ -82,6 +82,7 @@ export interface NavTranslations {
   blog: string;
   sponsors: string;
   simulator: string;
+  suivi: string;
   upcoming: string;
   details: string;
   legal: string;
@@ -1269,6 +1270,44 @@ export interface AudioTranslations {
   audioCacheTooltip: string;
 }
 
+export interface SuiviTranslations {
+  title: string;
+  subtitle: string;
+  methodTitle: string;
+  method1: string;
+  method2: string;
+  method3: string;
+  headFile: string;
+  headEffect: string;
+  headStatus: string;
+  headSource: string;
+  updatedLabel: string;
+  file1Title: string;
+  file1Effect: string;
+  file1Status: string;
+  file1Source: string;
+  file2Title: string;
+  file2Effect: string;
+  file2Status: string;
+  file2Source: string;
+  file3Title: string;
+  file3Effect: string;
+  file3Status: string;
+  file3Source: string;
+  file4Title: string;
+  file4Effect: string;
+  file4Status: string;
+  file4Source: string;
+  file5Title: string;
+  file5Effect: string;
+  file5Status: string;
+  file5Source: string;
+  file6Title: string;
+  file6Effect: string;
+  file6Status: string;
+  file6Source: string;
+}
+
 export interface Translations {
   common: CommonTranslations;
   nav: NavTranslations;
@@ -1288,5 +1327,6 @@ export interface Translations {
   glossary: GlossaryUITranslations;
   legal: LegalTranslations;
   audio: AudioTranslations;
+  suivi: SuiviTranslations;
   [key: string]: unknown;
 }
