@@ -77,7 +77,39 @@ L'Assemblée des Premières Nations s'y oppose, et sa cheffe nationale l'a déno
 
 Le point humaniste n'est pas décoratif. Un emploi retiré par une habilitation sans motif, une rivière sans recours, une nation sans veto : dans les trois cas, la même chose est en cause, la **capacité de dire non**. C'est le seul bien politique qui ne se compense pas.
 
-## 6. Au Québec, précisément
+## 6. Critère antiraciste : une règle neutre, des effets situés
+
+Le texte ne prononce pas une seule fois le mot race, et il n'a pas besoin de le faire pour produire des effets raciaux. Trois dispositifs suffisent.
+
+**L'habilitation.** Les articles 54.1 à 54.4 de la Loi sur les transports au Canada permettent au ministre d'octroyer, de suspendre ou de révoquer une habilitation de sécurité « à toute fin prévue par décret ». Le décret n'est pas un texte réglementaire, la loi ne fixe aucun critère, aucun motif écrit n'est obligatoire, aucun recours n'est prévu ; la GRC, le SCRS, l'ASFC et Immigration peuvent prêter main-forte (54.2), et un accord de communication peut être signé avec un État étranger (54.3).
+
+Or cette habilitation est exigible dans les ports, les aéroports et le transport réglementé, où le travail est fragmenté, sous-traité, et où les effectifs sont largement composés de personnes immigrantes et racialisées. Une habilitation retirée sans motif écrit est une **interdiction d'exercer prononcée par un ministre**, sans procès et sans dossier.
+
+> **Preuve manquante, et ce n'est pas un détail.** Rien dans le texte n'oblige à produire des données désagrégées sur qui perd une habilitation, ni sur qui habite près des projets accélérés. Je ne peux donc pas chiffrer ce que je décris, et c'est précisément le problème : un régime dont on ne peut pas mesurer l'effet n'est pas un régime neutre, c'est un régime non observé.
+
+**L'accréditation sectorielle.** L'article 34(1.1) du Code canadien du travail permet au Conseil d'accréditer une unité regroupant plusieurs employeurs sur demande de deux employeurs, sur renvoi du ministre ou de sa propre initiative, dans le débardage et dans les secteurs désignés par règlement. Une unité peut ainsi être créée sans qu'aucun vote n'ait eu lieu, dans des secteurs où la rotation et la sous-traitance sont la norme. Une main-d'œuvre fragmentée se retrouve représentée par une structure qu'elle n'a pas choisie.
+
+**L'arrêté de menace.** L'article 102.1 range « la compétitivité de l'économie canadienne » parmi les menaces imminentes et graves, et l'article 102.4(2) permet au ministre de ne pas publier un arrêté qui, selon lui, contient des renseignements sensibles. Un occupant de bien fédéral, campement ou occupation, devient traitable par arrêté.
+
+Le droit antiraciste n'exige pas une intention. Il exige une mesure. Un tri sans dossier ne prouve pas qu'il discrimine : il prouve qu'on a décidé de ne pas savoir.
+
+## 7. Critère anticarcéral : punir sans passer par la prison
+
+Le projet de loi ne contient aucune disposition sur les prisons, les peines d'emprisonnement ou la libération conditionnelle. Il faut le dire, parce qu'inventer des dispositions pour faire tenir une grille est le pire service qu'on puisse rendre à cette grille. Ce que le texte ajoute relève d'un autre segment du même continuum : **l'exclusion et la sanction sans procès**.
+
+**L'exclusion professionnelle.** Une habilitation retirée, c'est un emploi perdu. La décision est prise par un ministre, sans motif écrit obligatoire, sans tribunal et sans délai de recours. Une peine d'interdiction professionnelle, en somme, prononcée à un guichet.
+
+**La couche pénale, et ce qu'elle est vraiment.** L'article 331 du projet réécrit l'article 100 du Code canadien du travail : un lock-out illégal encourt une amende maximale de 1 000 $ par jour pour l'employeur et de 10 000 $ pour la personne qui agit pour lui ; une grève illégale encourt 1 000 $ par jour pour le syndicat et 10 000 $ pour le dirigeant. La symétrie des montants est réelle, et il faut la reconnaître au lieu de fabriquer une asymétrie qui n'existe pas. L'asymétrie est ailleurs : une amende par jour frappe une trésorerie syndicale autrement qu'un bilan d'entreprise, et elle frappe l'action collective plutôt que le dommage.
+
+**La reprise sans juge.** L'article 107 permet au ministre d'ordonner la reprise des opérations, la prorogation de la convention et l'arbitrage. On ne passe plus par le Parlement, et on ne passe pas par un tribunal : on passe par un conseil administratif qui exécute une instruction.
+
+**L'ordre non publié.** Les arrêtés de la partie 3.1 de la Loi maritime ne sont pas des textes réglementaires (102.5), et le ministre peut refuser de les publier (102.4(2)). Une limite existe et il faut la nommer : l'article 102.2 interdit d'utiliser ces arrêtés pour mettre fin à une grève ou imposer un règlement. La limite est réelle ; elle est aussi étroite, puisque l'article 107 permet exactement cela par un autre chemin.
+
+> **Ce que la prison fait, et ce que le guichet fait.** Un procès produit un dossier, un motif, un appel. Un guichet produit une décision et rien d'autre. C'est pourquoi l'exclusion administrative est plus difficile à contester qu'une peine : une peine, au moins, a un juge.
+
+Une politique abolitionniste conséquente ne demande pas ici moins de police : elle demande **moins de sanction du conflit**, plus de droit de grève, et la suppression des exclusions administratives sans recours.
+
+## 8. Au Québec, précisément
 
 Un décret fédéral ne remplace pas le BAPE, et le BAPE ne peut pas autoriser ce qui relève du fédéral : poissons, eaux navigables, espèces en péril, matières dangereuses. Les deux niveaux ne se substituent pas l'un à l'autre, donc la protection provinciale ne bouche pas le trou fédéral.
 
@@ -97,7 +129,7 @@ Une chronique de La Presse a formulé le meilleur argument conservateur contre c
 >
 > - Bibliothèque du Parlement, *Résumé législatif du projet de loi C-39*, 45-1 ([PDF](https://lop.parl.ca/staticfiles/PublicWebsite/Home/ResearchPublications/LegislativeSummaries/PDF/45-1/45-1-C39-E.pdf)) ; Chambre des communes, renvoi au comité législatif après la deuxième lecture du 8 octobre 2026 ([communiqué](https://www.ourcommons.ca/DocumentViewer/en/45-1/CC39/news-release/14260258)) ; Sénat du Canada, LEGISinfo C-39 (45-1) ([fiche](https://www.parl.ca/legisinfo/en/bill/45-1/c-39)) ; ministère de la Justice, énoncé concernant la Charte pour le projet de loi C-39 ([page](https://www.justice.gc.ca/fra/sjc-csj/pl/charte-charter/c39_1.html)).
 
-## 7. Ce que le texte change, clause par clause
+## 9. Ce que le texte change, clause par clause
 
 Les comptages disent où regarder ; les clauses disent ce qui se passe. Quatre mécanismes suffisent à caractériser le texte, et ils sont dans la version déposée le 21 septembre 2026.
 
@@ -111,7 +143,7 @@ Les comptages disent où regarder ; les clauses disent ce qui se passe. Quatre m
 
 À quoi s'ajoute un déplacement d'architecture : la **Commission canadienne de sûreté nucléaire** devient autorité responsable de l'évaluation de certains projets. Le nucléaire civil entre ainsi dans le régime accéléré, avec son propre régulateur comme guichet.
 
-## 8. Notre lecture : sept critères sur un même texte
+## 10. Notre lecture : sept critères sur un même texte
 
 Notre point de vue n'est pas la neutralité procédurale. Nous appliquons **sept critères de plein droit** au même texte : matérialiste, décolonial, anti-impérialiste, antiraciste, anticarcéral, écologique, humaniste. L'écologie et l'humanisme ne sont pas des angles ajoutés à la fin : ce sont deux des sept, et ils se posent aussi à l'intérieur des cinq autres.
 
@@ -119,9 +151,9 @@ Notre point de vue n'est pas la neutralité procédurale. Nous appliquons **sept
 
 **Décolonial.** L'article 35 de la Loi constitutionnelle de 1982 est mentionné vingt-quatre fois, ce qui est beaucoup, et c'est précisément ce qu'il faut regarder. Une mention n'est pas un veto. La consultation est **coordonnée** par l'autorité responsable, l'échéancier est fixé par elle, et le pouvoir de désigner un ministre appartient au gouverneur en conseil. Le texte reconnaît des droits et organise leur calendrier - ce qui, dans l'histoire des peuples autochtones au Canada, a toujours été la manière de les rendre compatibles avec l'extraction.
 
-**Antiraciste.** La règle est neutre dans sa lettre, et c'est ce qui la rend efficace. Les mécanismes qui touchent le plus durement des personnes précises sont les habilitations de sécurité, exigibles dans les ports, les aéroports et le transport réglementé, secteurs où le travail est fragmenté, sous-traité et souvent occupé par des personnes racialisées et immigrantes. Une habilitation retirée sans motif écrit ni recours est une exclusion professionnelle discrétionnaire, et rien dans le texte n'oblige à produire les données qui permettraient de mesurer à qui elle s'applique. Ce silence n'est pas une preuve d'absence de discrimination : c'est une preuve d'absence de mesure. L'exposition environnementale suit la même géographie : ce sont les mêmes quartiers qui respirent mal et qui ont le moins de moyens de contester un décret.
+**Antiraciste.** Une règle neutre dans sa lettre peut produire des effets situés ; c'est même ainsi qu'elle est la plus efficace. Développé à la section 6, avec les habilitations de sécurité et l'accréditation sectorielle.
 
-**Anticarcéral.** Le texte ne touche pas aux prisons, et il faut le dire au lieu d'inventer des dispositions. Ce qu'il ajoute relève du continuum qui punit sans procès : une habilitation retirée sans motif ni recours, des amendes par jour pour une grève jugée illégale (art. 100 et 101 du Code canadien du travail, alors qu'un manquement équivalent de l'employeur encourt un montant fixe), des arrêtés de « menace imminente et grave » qui peuvent viser l'occupant d'un bien fédéral et que le ministre peut refuser de publier (art. 102.1 et 102.4), et un partage de renseignements avec la GRC, le SCRS et des États étrangers (art. 54.2 et 54.3). La prison n'est pas nécessaire pour trier et exclure : il suffit d'un guichet.
+**Anticarcéral.** Le texte ne touche pas aux prisons. Il ajoute quatre pièces au continuum qui punit sans procès, et la section 7 les traite une par une : l'exclusion professionnelle, la couche pénale du conflit de travail, la reprise ordonnée sans juge, l'arrêté non publié.
 
 **Anti-impérialiste.** L'objectif affiché est d'« éliminer les obstacles à l'acheminement des marchandises sur les marchés mondiaux ». Ce n'est pas une politique de transition énergétique, c'est une politique d'exportation : l'État fédéral se fait facilitateur, et il inscrit le pays dans une dépendance au pétrole et au gaz au moment où cette dépendance est le problème. La souveraineté décisionnelle se déplace vers les promoteurs, et la souveraineté autochtone est invitée à s'exprimer dans le délai qu'on lui donne.
 

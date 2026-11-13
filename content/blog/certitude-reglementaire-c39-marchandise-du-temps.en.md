@@ -77,7 +77,39 @@ The Assembly of First Nations opposes the bill, and its national chief denounced
 
 The humanist point is not decorative. A job withdrawn by a clearance with no reasons, a river with no remedy, a nation with no veto: in all three cases the same thing is at stake, the **capacity to say no**. It is the one political good that cannot be compensated.
 
-## 6. In Quebec, specifically
+## 6. Anti-racist criterion: a neutral rule, situated effects
+
+The text never says the word race, and it does not need to in order to produce racial effects. Three devices are enough.
+
+**The clearance.** Sections 54.1 to 54.4 of the Canada Transportation Act let the Minister grant, suspend or revoke a security clearance "for any purpose provided for by order". The order is not a statutory instrument, the Act sets no criteria, no written reasons are required, no appeal is provided; the RCMP, CSIS, CBSA and Immigration may assist (54.2), and an information-sharing agreement may be signed with a foreign state (54.3).
+
+Yet that clearance is required in ports, airports and regulated transport, where work is fragmented, subcontracted, and where the workforce is largely made up of immigrant and racialised people. A clearance revoked with no written reason is a **ban on practising, pronounced by a minister**, with no trial and no file.
+
+> **Missing evidence, and that is not a detail.** Nothing in the text requires disaggregated data on who loses a clearance, or on who lives near accelerated projects. So I cannot put numbers on what I am describing, and that is precisely the problem: a regime whose effects cannot be measured is not a neutral regime, it is an unobserved one.
+
+**Sectoral certification.** Section 34(1.1) of the Canada Labour Code lets the Board certify a unit covering several employers on the application of two employers, on ministerial referral, or on its own initiative, in longshoring and in sectors designated by regulation. A unit can thus be created without any vote having taken place, in sectors where turnover and subcontracting are the norm. A fragmented workforce ends up represented by a structure it did not choose.
+
+**The threat order.** Section 102.1 lists "the competitiveness of the Canadian economy" among imminent and serious threats, and section 102.4(2) lets the Minister refuse to publish an order that, in his view, contains sensitive information. An occupier of federal property, an encampment or an occupation, becomes reachable by order.
+
+Anti-racist law does not require intent. It requires measurement. A screening process with no file does not prove that it discriminates: it proves that someone decided not to know.
+
+## 7. Anti-carceral criterion: punishing without going through prison
+
+The bill contains no provision on prisons, custodial sentences or parole. That has to be said, because inventing provisions to make a grid fit is the worst service one can do to that grid. What the text adds belongs to another segment of the same continuum: **exclusion and sanction without trial**.
+
+**Professional exclusion.** A revoked clearance is a lost job. The decision is taken by a minister, with no mandatory written reasons, no court and no appeal period. A professional disqualification, in short, pronounced at a counter.
+
+**The criminal layer, and what it really is.** Section 331 of the bill rewrites section 100 of the Canada Labour Code: an unlawful lockout carries a maximum fine of $1,000 per day for the employer and $10,000 for the person acting for the employer; an unlawful strike carries $1,000 per day for the union and $10,000 for the officer. The symmetry of the amounts is real, and it must be acknowledged instead of inventing an asymmetry that does not exist. The asymmetry lies elsewhere: a per-day fine hits a union treasury differently from a corporate balance sheet, and it hits collective action rather than harm.
+
+**Resumption without a judge.** Section 107 lets the Minister order resumption of operations, extension of the agreement and arbitration. It no longer goes through Parliament, and it does not go through a court: it goes through an administrative board executing an instruction.
+
+**The unpublished order.** Orders under Part 3.1 of the Canada Marine Act are not statutory instruments (102.5), and the Minister may refuse to publish them (102.4(2)). A limit exists and must be named: section 102.2 forbids using such orders to end a strike or impose a settlement. The limit is real; it is also narrow, since section 107 does exactly that by another route.
+
+> **What prison does, and what a counter does.** A trial produces a file, reasons, an appeal. A counter produces a decision and nothing else. That is why administrative exclusion is harder to contest than a sentence: a sentence, at least, has a judge.
+
+A consistent abolitionist position here does not ask for less policing: it asks for **less sanction of conflict**, more right to strike, and the removal of administrative exclusions without appeal.
+
+## 8. In Quebec, specifically
 
 A federal order does not replace the BAPE, and the BAPE cannot authorize what falls under federal jurisdiction: fish, navigable waters, species at risk, dangerous goods. The two levels do not substitute for each other, so provincial protection does not plug the federal hole.
 
@@ -97,7 +129,7 @@ A La Presse column made the best conservative argument against this text, and it
 >
 > - Library of Parliament, *Legislative Summary of Bill C-39*, 45-1 ([PDF](https://lop.parl.ca/staticfiles/PublicWebsite/Home/ResearchPublications/LegislativeSummaries/PDF/45-1/45-1-C39-E.pdf)); House of Commons, referral to the legislative committee after second reading on 8 October 2026 ([release](https://www.ourcommons.ca/DocumentViewer/en/45-1/CC39/news-release/14260258)); Senate of Canada, LEGISinfo C-39 (45-1) ([record](https://www.parl.ca/legisinfo/en/bill/45-1/c-39)); Department of Justice, Charter statement for Bill C-39 ([page](https://www.justice.gc.ca/fra/sjc-csj/pl/charte-charter/c39_1.html)).
 
-## 7. What the text changes, clause by clause
+## 9. What the text changes, clause by clause
 
 Counts tell you where to look; clauses tell you what happens. Four mechanisms are enough to characterise the bill, and they are in the version tabled on 21 September 2026.
 
@@ -111,7 +143,7 @@ Counts tell you where to look; clauses tell you what happens. Four mechanisms ar
 
 Add an architectural shift: the **Canadian Nuclear Safety Commission** becomes the responsible authority for assessing certain projects. Civil nuclear power thus enters the accelerated regime, with its own regulator as the counter.
 
-## 8. Our reading: seven criteria on one text
+## 10. Our reading: seven criteria on one text
 
 Our standpoint is not procedural neutrality. We apply **seven criteria of equal standing** to the same text: materialist, decolonial, anti-imperialist, anti-racist, anti-carceral, ecological, humanist. Ecology and humanism are not angles bolted on at the end: they are two of the seven, and they are also put to work inside the other five.
 
@@ -119,9 +151,9 @@ Our standpoint is not procedural neutrality. We apply **seven criteria of equal 
 
 **Decolonial.** Section 35 of the Constitution Act, 1982 is mentioned twenty-four times, which is a lot, and that is precisely what must be examined. A mention is not a veto. Consultation is **coordinated** by the responsible authority, the timetable is set by it, and the power to designate a minister belongs to the Governor in Council. The text recognises rights and organises their calendar - which, in the history of Indigenous peoples in Canada, has always been the way of making them compatible with extraction.
 
-**Anti-racist.** The rule is neutral on its face, and that is what makes it effective. The mechanisms that hit specific people hardest are security clearances, required in ports, airports and regulated transport, sectors where work is fragmented, subcontracted and often done by racialised and immigrant workers. A clearance revoked with no written reason and no appeal is a discretionary professional exclusion, and nothing in the text requires producing the data that would show whom it falls on. That silence is not proof that discrimination is absent: it is proof that measurement is absent. Environmental exposure follows the same geography: the same neighbourhoods breathe badly and have the fewest means to challenge an order.
+**Anti-racist.** A rule that is neutral on its face can produce situated effects; that is precisely how it works best. Developed in section 6, with security clearances and sectoral certification.
 
-**Anti-carceral.** The text does not touch prisons, and that must be said instead of inventing provisions. What it adds belongs to the continuum that punishes without trial: a permit revoked with no reason or appeal, per-day fines for a strike found unlawful (ss. 100 and 101 of the Canada Labour Code, while an equivalent employer breach carries a flat amount), "imminent and serious threat" orders that can target the occupier of federal property and that the minister may refuse to publish (ss. 102.1 and 102.4), and information sharing with the RCMP, CSIS and foreign states (ss. 54.2 and 54.3). Prison is not needed to sort and exclude: a counter window will do.
+**Anti-carceral.** The text does not touch prisons. It adds four pieces to the continuum that punishes without trial, and section 7 takes them one at a time: professional exclusion, the criminal layer of the labour dispute, resumption ordered without a judge, the unpublished order.
 
 **Anti-imperialist.** The stated goal is to "eliminate obstacles to moving goods to global markets". That is not an energy transition policy, it is an export policy: the federal state becomes a facilitator, and locks the country into oil and gas dependence at the very moment that dependence is the problem. Decision-making sovereignty shifts toward proponents, and Indigenous sovereignty is invited to express itself within the deadline it is given.
 
