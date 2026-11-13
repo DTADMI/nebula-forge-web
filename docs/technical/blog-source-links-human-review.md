@@ -81,6 +81,9 @@ découvrir une piste.
 | Hunsley et Di Giulio (2002) | Crossref par titre | seul un texte de **2007** (*The Behavior Analyst Today*, DOI 10.1037/h0100614) : la date de la note doit être tranchée sur l'article, pas par l'agent |
 | MSF, *Untangling the Web* | `msfaccess.org` (deux variantes) | `404` sur les deux |
 
+| Solnit, « Big oil coined 'carbon footprints' » (*The Guardian*, 2021) | URL directe de la chronique | `200` mais la page servie est un **« Client Challenge »** anti-robot : 200 trompeur, contenu non lisible |
+| Alimenter les suivantes : toute URL de presse derrière Cloudflare | — | même signature : 200 + « Client Challenge » ou « Just a moment » |
+
 **Conclusion de la passe** : aucune entrée fermée. Sur ce registre, l'agent a atteint sa
 limite mesurée : il ne peut ni ouvrir une page protégée, ni décider qu'une page trouvée
 est la bonne quand son titre diffère. Deux entrées (`Global mental health...`, *A Capitalism
