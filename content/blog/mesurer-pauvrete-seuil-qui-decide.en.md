@@ -35,6 +35,8 @@ The strongest critique of the global threshold is not statistical but logical, a
 
 The geographic effect is well known: depending on the line retained, most people counted as poor shift between South Asia and sub-Saharan Africa. An indicator whose result depends on the convention rather than on the world is not a measurement: it is an instrument, and it serves whoever holds it.
 
+There is finally a substantive flaw, and it is not methodological. A threshold measures what is needed to **survive**, and therefore describes poverty as a lack of consumption. It says nothing about the relation that produces it: a wage that does not allow housing, a rent that captures the value produced, an exploitation that organises insufficiency. A threshold can be improved indefinitely without ever naming the relation that manufactures the poor.
+
 ## 3. The flaw specific to the relative threshold
 
 The relative threshold has the opposite weakness, and it must be named clearly to avoid a widespread misunderstanding: **it says nothing about the standard of living**. If all resources in a country fall by half, median income falls, the threshold falls, and relative poverty can stay **identical** - even though material conditions have collapsed.

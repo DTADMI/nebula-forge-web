@@ -35,6 +35,8 @@ La critique la plus solide du seuil mondial ne vient pas des statistiques, elle 
 
 L'effet géographique est connu : selon la ligne retenue, la majorité des personnes comptées comme pauvres se déplace entre l'Asie du Sud et l'Afrique subsaharienne. Un indicateur dont le résultat dépend de la convention et non du monde n'est pas une mesure : c'est un instrument, et il sert celui qui le tient.
 
+Il y a enfin un défaut de fond, qui n'est pas méthodologique. Un seuil mesure ce qu'il faut pour **survivre**, et il décrit donc la pauvreté comme un manque de consommation. Il ne dit rien du rapport qui la produit : un salaire qui ne permet pas de se loger, une rente qui capte la valeur produite, une exploitation qui organise l'insuffisance. On peut améliorer un seuil indéfiniment sans jamais nommer la relation qui fabrique les pauvres.
+
 ## 3. Le défaut propre au seuil relatif
 
 Le seuil relatif a la faiblesse inverse, et il faut la nommer clairement pour éviter un contresens répandu : **il ne dit rien du niveau de vie**. Si toutes les ressources d'un pays diminuent de moitié, le revenu médian baisse, le seuil baisse, et la pauvreté relative peut rester **identique** - alors même que les conditions matérielles se sont effondrées.
