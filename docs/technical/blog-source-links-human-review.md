@@ -85,6 +85,8 @@ découvrir une piste.
 | Alimenter les suivantes : toute URL de presse derrière Cloudflare | — | même signature : 200 + « Client Challenge » ou « Just a moment » |
 | IRIS, *Crise du logement* (2023) | `iris-recherche.qc.ca/publications/crise-du-logement` | `404` : l'adresse reconstruite n'existe pas, le bon chemin est à trouver sur le site |
 | TAL, critères de fixation de loyer | `tal.gouv.qc.ca/fr/criteres-de-fixation-de-loyer` | `404` : idem, le règlement est à retrouver par la navigation du site |
+| Encyclopédie canadienne, *Housing Co-operatives* | `thecanadianencyclopedia.ca/en/article/housing-co-operatives` | `403` (protection anti-robot), contenu non servi |
+| LégisQuébec, Règlement sur les critères de fixation de loyer | `legisquebec.gouv.qc.ca/fr/ShowDoc/cr/T-15.01,%20r.%202` | `403` |
 
 **Conclusion de la passe** : aucune entrée fermée. Sur ce registre, l'agent a atteint sa
 limite mesurée : il ne peut ni ouvrir une page protégée, ni décider qu'une page trouvée
