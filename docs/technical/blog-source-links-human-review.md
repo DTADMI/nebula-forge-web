@@ -63,6 +63,29 @@ l'entrée citée, puis ajoute le lien.
 | `regles-du-jeu-ordre-social-naturalise-mondes-possibles` | Lukacs, *History and Class Consciousness* (1923) | https://www.marxists.org/archive/lukacs/works/history/ | 200 sans titre ni texte de l'oeuvre : page d'index non confirmee |
 | `regles-du-jeu-ordre-social-naturalise-mondes-possibles` | Ramonet, « Un autre monde est possible », *Le Monde diplomatique*, mai 1998 | archive 1998 non retrouvee par URL | introuvable par URL directe |
 
+## Pistes testées par l'agent le 2026-11-12, et écartées
+
+Chaque ligne est une **voie ouverte** tentée pour contourner un 403. Toutes ont échoué, et
+la raison est consignée pour qu'aucune session ne refasse le même travail en croyant
+découvrir une piste.
+
+| Entrée | Voie testée | Résultat |
+| --- | --- | --- |
+| Ambedkar, *Buddha or Karl Marx* | `franpritchett.com/00ambedkar/ambedkar_buddha/index.html` | `200`, mais la page est *The Buddha and His Dhamma*, **une autre œuvre** : lier serait faux |
+| Ambedkar, *Buddha or Karl Marx* | `marxists.org/archive/ambedkar/index.htm` | `200`, page d'index de l'auteur ; l'essai **n'y figure pas** |
+| CNUCED, *The Concept of Odious Debt* | `unctad.org/publication/concept-odious-debt-public-international-law` | `404` (adresse reconstruite, inexistante) |
+| Pillai et Williams, *Citizenship Stripping Laws* | `classic.austlii.edu.au/.../2017/12.html` | `403` Cloudflare, comme la version moderne |
+| *Global mental health and its social determinants* | `pmc.ncbi.nlm.nih.gov/articles/PMC10896750/` | `203` (réponse non fiable, contenu non servi) |
+| *Global mental health and its social determinants* | Crossref, recherche par titre | aucun résultat correspondant au titre cité : l'entrée est probablement mal libellée et doit être **corrigée à la source** avant tout lien |
+| *A Capitalism That Kills* | Crossref, recherche par titre | aucun résultat correspondant : même conclusion, l'entrée doit être vérifiée avant d'être liée |
+| Hunsley et Di Giulio (2002) | Crossref par titre | seul un texte de **2007** (*The Behavior Analyst Today*, DOI 10.1037/h0100614) : la date de la note doit être tranchée sur l'article, pas par l'agent |
+| MSF, *Untangling the Web* | `msfaccess.org` (deux variantes) | `404` sur les deux |
+
+**Conclusion de la passe** : aucune entrée fermée. Sur ce registre, l'agent a atteint sa
+limite mesurée : il ne peut ni ouvrir une page protégée, ni décider qu'une page trouvée
+est la bonne quand son titre diffère. Deux entrées (`Global mental health...`, *A Capitalism
+That Kills*) demandent d'abord une **correction de libellé**, pas un lien.
+
 ## Ce qui n'a PAS besoin de ce fichier
 
 Le reste du corpus sans lien n'est pas bloqué : soit le document n'existe dans
