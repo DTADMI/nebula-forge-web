@@ -206,7 +206,7 @@ entre ces vingt-sept notes.
   environ 75 % d'hommes accuses et environ 10 % d'executions (CSSH 2003), ce qui etaye la
   correction de D : la cible genre-e varie avec la configuration sociale, elle n'est pas
   une constante de l'espece.
-- **Couverture des liens de sources : 1 401/2 048 (68,4 %) au 2026-11-12, et le reste est
+- **Couverture des liens de sources : 1 474/2 124 (69,4 %) au 2026-11-12, et le reste est
   majoritairement NON LIABLE.** Cinq lots ont ete passes (pourquoi-voter-contre-ses-interets,
   contrat-social, regles-du-jeu, mouvements-anti-carceraux, desaffiliation, non-monogamie). Les
   entrees restantes sont de la presse, des documents institutionnels non catalogues et des pages
