@@ -87,6 +87,7 @@ découvrir une piste.
 | TAL, critères de fixation de loyer | `tal.gouv.qc.ca/fr/criteres-de-fixation-de-loyer` | `404` : idem, le règlement est à retrouver par la navigation du site |
 | Encyclopédie canadienne, *Housing Co-operatives* | `thecanadianencyclopedia.ca/en/article/housing-co-operatives` | `403` (protection anti-robot), contenu non servi |
 | LégisQuébec, Règlement sur les critères de fixation de loyer | `legisquebec.gouv.qc.ca/fr/ShowDoc/cr/T-15.01,%20r.%202` | `403` |
+| BID, *The Consequences of Educational Voucher Reform in Chile* | `publications.iadb.org/.../The-Consequences-of-Educational-Voucher-Reform-in-Chile.pdf` | `403` Cloudflare |
 
 **Conclusion de la passe** : aucune entrée fermée. Sur ce registre, l'agent a atteint sa
 limite mesurée : il ne peut ni ouvrir une page protégée, ni décider qu'une page trouvée
