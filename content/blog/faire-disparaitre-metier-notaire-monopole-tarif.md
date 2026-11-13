@@ -5,6 +5,10 @@ title: "Faire disparaître le métier de notaire : ce qu'on casse, ce qu'on gard
 titleEn: "Abolishing the notary: what gets broken, and what gets kept"
 excerpt: "Les frais dits « de notaire » ne sont pas la paye du notaire : l'essentiel est un impôt. Le Québec ne fixe pas les honoraires, la France les fixe proportionnellement au prix. Et la fonction que le notaire remplit - authenticité, archives, impartialité - existe indépendamment de son monopole. Le bon projet n'est pas de supprimer le métier : c'est de séparer ce qu'il fait de ce qu'il s'arroge."
 excerptEn: "So-called notary fees are not the notary's pay: most of it is a tax. Quebec does not set fees, France sets them in proportion to the price. And the function the notary performs - authenticity, archives, impartiality - exists independently of the monopoly. The right project is not to abolish the profession: it is to separate what it does from what it claims."
+stance:
+  horsOccident: "Inde britannique"
+  historique: "XIXe siècle"
+  antiImperialiste: "dépossession"
 category: Économie politique
 date: 2026-11-12
 status: published

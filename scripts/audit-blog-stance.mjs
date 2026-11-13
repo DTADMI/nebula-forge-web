@@ -17,6 +17,8 @@
 import fs from "node:fs";
 import path from "node:path";
 
+import { analyseStance } from "./lib/blog-stance.mjs";
+
 const DIR = "content/blog";
 const EXEMPT = new Set([
   // La note de posture elle-meme, et les annonces produit.
@@ -53,13 +55,24 @@ for (const file of files) {
   const slug = file.replace(/\.md$/, "");
   if (EXEMPT.has(slug)) continue;
   const text = fs.readFileSync(path.join(DIR, file), "utf-8");
+  // Voie declarative d'abord (frontmatter `stance:` avec reference citee), puis
+  // repli lexical. Une declaration non appuyee est signalee.
+  const { cover, unsupported } = analyseStance(text, {
+    DEBUNK: undefined,
+    debunk: DEBUNK,
+    materialist: MATERIALIST,
+    antiImp: ANTI_IMPERIALIST,
+    nonWestern: NON_WESTERN,
+    historical: HISTORICAL,
+  });
   rows.push({
     slug,
-    debunk: DEBUNK.test(text),
-    materialist: MATERIALIST.test(text),
-    antiImp: ANTI_IMPERIALIST.test(text),
-    nonWestern: NON_WESTERN.test(text),
-    historical: HISTORICAL.test(text),
+    debunk: cover.debunk,
+    materialist: cover.materialiste,
+    antiImp: cover.antiImperialiste,
+    nonWestern: cover.horsOccident,
+    historical: cover.historique,
+    unsupported,
   });
 }
 
@@ -87,3 +100,14 @@ for (const g of gaps.slice(0, 40)) {
   console.log(`  - ${g.slug} : manque ${missing.join(", ")}`);
 }
 if (gaps.length > 40) console.log(`  ... et ${gaps.length - 40} autres`);
+
+const unsupportedRows = rows.filter((r) => r.unsupported && r.unsupported.length > 0);
+console.log("");
+console.log(`Declarations de posture non appuyees par le texte : ${unsupportedRows.length}`);
+for (const u of unsupportedRows.slice(0, 20)) {
+  console.log(`  - ${u.slug} : ${u.unsupported.join(", ")} (reference declaree absente du corps)`);
+}
+
+// Un plan `--strict` echoue sur une declaration non appuyee. Utilise en CI quand
+// une note declare sa posture : affirmer n'est pas montrer.
+if (process.argv.includes("--strict") && unsupportedRows.length > 0) process.exit(1);

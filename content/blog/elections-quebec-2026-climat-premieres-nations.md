@@ -12,6 +12,8 @@ excerptEn: "On October 5, 2026, Quebec votes. The campaign will talk about
   crisis and the rights of the 11 Indigenous nations. A comparison of the
   platforms, myths dismantled, and the questions no party should be able to
   dodge."
+stance:
+  horsOccident: "Inuit"
 category: Économie politique
 date: 2026-09-21
 status: published

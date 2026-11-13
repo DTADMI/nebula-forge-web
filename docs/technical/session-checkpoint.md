@@ -76,6 +76,21 @@ entre ces vingt-sept notes.
 - `docs/technical/blog-source-links-human-review.md` : registre des 403.
 
 ## Postes en attente
+- **Outil de posture fiabilise le 2026-11-12 (voie declarative).** L'audit ne lisait que du
+  vocabulaire : une note correctement documentee etait comptee « sans exemple hors Occident » parce
+  qu'un mot manquait dans une liste fermee (Japon, Coree, Empire ottoman, Maurice, Java, Benin : cinq
+  elargissements successifs, dont trois ont fait sortir des notes dont le contenu etait deja juste).
+  La regle est desormais double, et la seconde prime :
+  (1) **declaration dans le frontmatter**, `stance:` suivi de la dimension et de sa reference
+  (`horsOccident: "Bengale"`), qui ne compte que si la reference **apparait litteralement dans le
+  corps** ; une declaration non appuyee est signalee et la dimension retombe sur le lexique ;
+  (2) repli sur les marqueurs lexicaux, comme avant.
+  Module pur `scripts/lib/blog-stance.mjs` (teste : `tests/unit/blog-stance.test.ts`, 11 cas), audit
+  `--strict` qui echoue sur une declaration non appuyee. Preuve mecanique en conditions reelles : la
+  premiere declaration posee (`materialiste: "Compagnie des Indes"`) a ete refusee par la garde, le
+  texte disant « Compagnie anglaise des Indes orientales » ; corrigee, l'audit --strict repasse a zero.
+  Trois notes declarent desormais leur posture (registre de capture, notariat, elections quebecoises).
+
 - **File de posture : VIDE le 2026-11-12 (111 notes au depart).** Trente-neuf notes traitees, chacune
   avec une source savante verifiee : `test-comme-arme-alphabetisation-exclusion-civique` (Kousser,
   Mamdani), `zones-grises-juridiques-detention-competence` (Anghie, Alexander, 13e amendement),

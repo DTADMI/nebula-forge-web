@@ -5,6 +5,10 @@ title: "La capture réglementaire : quand la règle sert ceux qu'elle devait enc
 titleEn: "Regulatory capture: when the rule serves those it was meant to police"
 excerpt: "Une agence créée après un scandale finit souvent par travailler avec - et pour - l'industrie qu'elle surveille. Ce n'est pas un complot mais une pente, faite d'asymétrie d'information, de portes tournantes et de budgets. Comprendre les mécanismes permet de voir quelles barrières tiennent : séparation, transparence, contre-expertise, sanctions."
 excerptEn: "An agency created after a scandal often ends up working with - and for - the industry it oversees. That is not a conspiracy but a slope, made of information asymmetry, revolving doors and budgets. Understanding the mechanisms shows which barriers hold: separation, transparency, counter-expertise, sanctions."
+stance:
+  horsOccident: "Bengale"
+  historique: "XVIIIe siècle"
+  materialiste: "Compagnie anglaise des Indes orientales"
 category: Démocratie & Société
 date: 2026-10-28
 status: published
