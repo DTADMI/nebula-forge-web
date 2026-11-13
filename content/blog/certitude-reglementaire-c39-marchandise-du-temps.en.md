@@ -3,15 +3,15 @@ id: certitude-reglementaire-c39-marchandise-du-temps
 order: 211
 title: "C-39: regulatory certainty is a commodity, and the state organises its market"
 titleEn: "C-39: regulatory certainty is a commodity, and the state organises its market"
-excerpt: "Bill C-39 runs to 358 sections and more than 240 pages. It says 'the Minister may' 77 times and 'is deemed' 38 times, plus 6 plural variants. These are not drafting details: those two formulas tell you who decides, and from what point a decision no longer has an author. Behind the promise of faster approvals lies a transfer of risk, from the proponent to populations, Indigenous nations and ecosystems."
-excerptEn: "Bill C-39 runs to 358 sections and more than 240 pages. It says 'the Minister may' 77 times and 'is deemed' 38 times, plus 6 plural variants. These are not drafting details: those two formulas tell you who decides, and from what point a decision no longer has an author. Behind the promise of faster approvals lies a transfer of risk, from the proponent to populations, Indigenous nations and ecosystems."
+excerpt: "Bill C-39 runs to 361 sections and 246 pages. It says 'the Minister may' 68 times and the word 'deemed' 49 times. These are not drafting details: those two formulas tell you who decides, and from what point a decision no longer has an author. Behind the promise of faster approvals lies a transfer of risk, from the proponent to populations, Indigenous nations and ecosystems."
+excerptEn: "Bill C-39 runs to 361 sections and 246 pages. It says 'the Minister may' 68 times and the word 'deemed' 49 times. These are not drafting details: those two formulas tell you who decides, and from what point a decision no longer has an author. Behind the promise of faster approvals lies a transfer of risk, from the proponent to populations, Indigenous nations and ecosystems."
 category: Démocratie & Société
 date: 2026-11-12
 status: published
 slug: certitude-reglementaire-c39-marchandise-du-temps
 ---
 
-On 21 September 2026, the federal government tabled a text of **358 sections**. It says "the Minister may" 77 times and "is deemed" 38 times, plus 6 plural variants ([full text, first reading](https://www.parl.ca/Content/Bills/451/Government/C-39/C-39_1/C-39_1.PDF)). These are not drafting tics.
+On 21 September 2026, the federal government tabled a text of **361 sections**. It says "the Minister may" 68 times and the word "deemed" 49 times ([full text, first reading](https://www.parl.ca/Content/Bills/451/Government/C-39/C-39_1/C-39_1.PDF)). Those counts cover the body of the text, from the enacting formula, in the French column: they are reproducible. These are not drafting tics.
 
 "The Minister may" tells you who decides. "Is deemed" tells you from what moment the decision has no author left. Everything else in the bill, including the parts that genuinely protect workers, reads in the light of those two formulas.
 
@@ -49,7 +49,7 @@ Abstract mechanisms are easier to grasp inside a life. The scenes below are cons
 
 Three scenes, one same shift: the decision leaves the place where it is visible.
 
-## 4. The ecological angle: nature changes status
+## 4. Ecological criterion: nature changes status
 
 Three provisions are enough to flip environmental protection from an obligation into a negotiation.
 
@@ -63,7 +63,7 @@ This is not the first time. In 2012, a Conservative omnibus removed almost every
 
 This is precisely what Polanyi called a **fictitious commodity**: treating as exchangeable what was never produced to be exchanged, land and water ([Polanyi, 1944](https://en.wikipedia.org/wiki/The_Great_Transformation_(book))). And the loss does not travel with the money.
 
-## 5. The humanist angle: what is left of a decision with no author
+## 5. Humanist criterion: what is left of a decision with no author
 
 A legitimate decision has three properties: it is **reasoned**, it is **contestable**, it is **revisable**. The bill removes all three, not by a single clause but by accumulation.
 
@@ -107,17 +107,21 @@ Counts tell you where to look; clauses tell you what happens. Four mechanisms ar
 
 **Habitat becomes a tradable unit.** The Fisheries Act is amended to allow third parties to use **habitat credits**. Once harm can be offset by a credit bought elsewhere, the harm stops being a prohibition and becomes a transaction.
 
-**Labour moves to arbitration, and strike rights are suspended.** Part 3 frames bargaining in federally regulated sectors: special mediation, and suspension of the right to strike or lock out when the Board orders a binding method of settlement. Part 2 does the same in the maritime sector, referring disputes to the *Commercial Arbitration Act*, with factors to consider whose first is to "promote a commercial approach".
+**Labour moves to arbitration, and strike rights are suspended.** Part 3 frames bargaining in federally regulated sectors: special mediation, and suspension of the right to strike or lock out when the Board orders a binding method of settlement. Part 2 does the same in the maritime sector: the Canada Marine Act gains a section 95.4 sending any dispute remaining after negotiation to arbitration under the *Commercial Arbitration Act*. And the purpose of the Act is rewritten so that infrastructure is managed "in a commercial manner" (s. 182).
 
 Add an architectural shift: the **Canadian Nuclear Safety Commission** becomes the responsible authority for assessing certain projects. Civil nuclear power thus enters the accelerated regime, with its own regulator as the counter.
 
-## 8. Our reading: certainty as a social relation
+## 8. Our reading: seven criteria on one text
 
-Our standpoint is not procedural neutrality. It is materialist, decolonial, anti-imperialist, ecological and humanist, and the bill reads very well from there.
+Our standpoint is not procedural neutrality. We apply **seven criteria of equal standing** to the same text: materialist, decolonial, anti-imperialist, anti-racist, anti-carceral, ecological, humanist. Ecology and humanism are not angles bolted on at the end: they are two of the seven, and they are also put to work inside the other five.
 
 **Materialist.** "Regulatory certainty" is a product: it is sold to those with capital at risk, and it is paid for by those with no budget to defend themselves. Approval time has become a commodity, and the price is settled in health risk, in land, in water and in lives. The **economic feasibility** test, which appears in the pipeline regime on the same footing as environmental obligations, is the exact point where a right stops being a right and becomes an adjustable variable: no protection is removed, each becomes negotiable.
 
 **Decolonial.** Section 35 of the Constitution Act, 1982 is mentioned twenty-four times, which is a lot, and that is precisely what must be examined. A mention is not a veto. Consultation is **coordinated** by the responsible authority, the timetable is set by it, and the power to designate a minister belongs to the Governor in Council. The text recognises rights and organises their calendar - which, in the history of Indigenous peoples in Canada, has always been the way of making them compatible with extraction.
+
+**Anti-racist.** The rule is neutral on its face, and that is what makes it effective. The mechanisms that hit specific people hardest are security clearances, required in ports, airports and regulated transport, sectors where work is fragmented, subcontracted and often done by racialised and immigrant workers. A clearance revoked with no written reason and no appeal is a discretionary professional exclusion, and nothing in the text requires producing the data that would show whom it falls on. That silence is not proof that discrimination is absent: it is proof that measurement is absent. Environmental exposure follows the same geography: the same neighbourhoods breathe badly and have the fewest means to challenge an order.
+
+**Anti-carceral.** The text does not touch prisons, and that must be said instead of inventing provisions. What it adds belongs to the continuum that punishes without trial: a permit revoked with no reason or appeal, per-day fines for a strike found unlawful (ss. 100 and 101 of the Canada Labour Code, while an equivalent employer breach carries a flat amount), "imminent and serious threat" orders that can target the occupier of federal property and that the minister may refuse to publish (ss. 102.1 and 102.4), and information sharing with the RCMP, CSIS and foreign states (ss. 54.2 and 54.3). Prison is not needed to sort and exclude: a counter window will do.
 
 **Anti-imperialist.** The stated goal is to "eliminate obstacles to moving goods to global markets". That is not an energy transition policy, it is an export policy: the federal state becomes a facilitator, and locks the country into oil and gas dependence at the very moment that dependence is the problem. Decision-making sovereignty shifts toward proponents, and Indigenous sovereignty is invited to express itself within the deadline it is given.
 

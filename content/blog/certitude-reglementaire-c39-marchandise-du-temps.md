@@ -3,7 +3,7 @@ id: certitude-reglementaire-c39-marchandise-du-temps
 order: 211
 title: "C-39 : la certitude réglementaire est une marchandise, et l'État en organise le marché"
 titleEn: "C-39: regulatory certainty is a commodity, and the state organises its market"
-excerpt: "Le projet de loi C-39 compte 358 articles et plus de 240 pages. On y lit 77 fois « le ministre peut » et 38 fois « est réputé », auxquels s'ajoutent 6 variantes au pluriel. Ce ne sont pas des détails de rédaction : ces deux formules disent qui décide, et à partir de quel moment une décision n'a plus d'auteur. Derrière l'accélération des approbations se joue un transfert de risque, du promoteur vers les populations, les nations autochtones et les écosystèmes."
+excerpt: "Le projet de loi C-39 compte 361 articles et 246 pages. On y lit 68 fois « le ministre peut » et 49 fois le mot « réputé », toutes formes comprises. Ce ne sont pas des détails de rédaction : ces deux formules disent qui décide, et à partir de quel moment une décision n'a plus d'auteur. Derrière l'accélération des approbations se joue un transfert de risque, du promoteur vers les populations, les nations autochtones et les écosystèmes."
 excerptEn: "Bill C-39 runs to 361 sections and 246 pages. It says 'the Minister may' 70 times and 'is deemed' 49 times. These are not drafting details: those two formulas tell you who decides, and from what point a decision no longer has an author. Behind the promise of faster approvals lies a transfer of risk, from the proponent to populations, Indigenous nations and ecosystems."
 category: Démocratie & Société
 date: 2026-11-12
@@ -11,7 +11,7 @@ status: published
 slug: certitude-reglementaire-c39-marchandise-du-temps
 ---
 
-Le 21 septembre 2026, le gouvernement fédéral a déposé un texte de **358 articles**. On y lit 77 fois « le ministre peut » et 38 fois « est réputé », plus 6 variantes au pluriel ([texte intégral, première lecture](https://www.parl.ca/Content/Bills/451/Government/C-39/C-39_1/C-39_1.PDF)). Ce ne sont pas des tics de rédaction.
+Le 21 septembre 2026, le gouvernement fédéral a déposé un texte de **361 articles**. On y lit 68 fois « le ministre peut » et 49 fois le mot « réputé », toutes formes comprises ([texte intégral, première lecture](https://www.parl.ca/Content/Bills/451/Government/C-39/C-39_1/C-39_1.PDF)). Ces comptages portent sur le corps du texte, à partir de la formule d'édiction, et sur la colonne française : ils sont reproductibles. Ce ne sont pas des tics de rédaction.
 
 « Le ministre peut » indique qui décide. « Est réputé » indique à partir de quel moment la décision n'a plus d'auteur. Tout le reste du projet de loi, y compris ses parties qui protègent réellement des travailleurs, se lit à la lumière de ces deux formules.
 
@@ -49,7 +49,7 @@ Les mécanismes abstraits se comprennent mieux dans une vie. Les scènes qui sui
 
 Trois scènes, un même déplacement : la décision quitte le lieu où elle est visible.
 
-## 4. L'angle écologique : la nature change de statut
+## 4. Critère écologique : la nature change de statut
 
 Trois dispositions suffisent à faire basculer la protection de l'environnement d'une obligation vers une négociation.
 
@@ -63,7 +63,7 @@ Ce n'est pas la première fois. En 2012, un omnibus conservateur avait soustrait
 
 C'est ici que le texte réalise exactement ce que Polanyi appelait une **marchandise fictive** : on traite comme échangeable ce qui n'a pas été produit pour l'être, la terre et l'eau ([Polanyi, 1944](https://fr.wikipedia.org/wiki/La_Grande_Transformation)). Et la perte, elle, ne se déplace pas avec l'argent.
 
-## 5. L'angle humaniste : ce qui reste d'une décision sans auteur
+## 5. Critère humaniste : ce qui reste d'une décision sans auteur
 
 Une décision légitime a trois propriétés : elle est **motivée**, elle est **attaquable**, elle est **révisable**. Le projet de loi retire les trois, non par une clause unique, mais par une accumulation.
 
@@ -107,17 +107,21 @@ Les comptages disent où regarder ; les clauses disent ce qui se passe. Quatre m
 
 **L'habitat devient une unité échangeable.** La Loi sur les pêches est modifiée pour permettre l'utilisation, par des tiers, de **crédits d'habitat**. Dès qu'un dommage peut être compensé par un crédit acheté ailleurs, l'atteinte cesse d'être un interdit et devient une transaction.
 
-**Le travail passe à l'arbitrage, et la grève se suspend.** La partie 3 encadre la négociation dans les secteurs sous compétence fédérale : médiation spéciale, et suspension du droit de grève ou de lock-out lorsque le Conseil ordonne une méthode exécutoire de règlement. La partie 2 fait de même dans le maritime, en renvoyant les différends à la *Loi sur l'arbitrage commercial*, avec des facteurs à considérer dont le premier est de « promouvoir une approche commerciale ».
+**Le travail passe à l'arbitrage, et la grève se suspend.** La partie 3 encadre la négociation dans les secteurs sous compétence fédérale : médiation spéciale, et suspension du droit de grève ou de lock-out lorsque le Conseil ordonne une méthode exécutoire de règlement. La partie 2 fait de même dans le maritime : la Loi maritime reçoit un article 95.4 qui soumet à l'arbitrage, selon la *Loi sur l'arbitrage commercial*, tout différend qui subsiste après la négociation. Et l'objet de la Loi maritime est réécrit pour que l'infrastructure soit gérée « d'une façon commerciale » (art. 182).
 
 À quoi s'ajoute un déplacement d'architecture : la **Commission canadienne de sûreté nucléaire** devient autorité responsable de l'évaluation de certains projets. Le nucléaire civil entre ainsi dans le régime accéléré, avec son propre régulateur comme guichet.
 
-## 8. Notre lecture : la certitude comme rapport social
+## 8. Notre lecture : sept critères sur un même texte
 
-Notre point de vue n'est pas la neutralité procédurale. Il est matérialiste, décolonial, anti-impérialiste, écologique et humaniste, et le texte se lit très bien depuis là.
+Notre point de vue n'est pas la neutralité procédurale. Nous appliquons **sept critères de plein droit** au même texte : matérialiste, décolonial, anti-impérialiste, antiraciste, anticarcéral, écologique, humaniste. L'écologie et l'humanisme ne sont pas des angles ajoutés à la fin : ce sont deux des sept, et ils se posent aussi à l'intérieur des cinq autres.
 
 **Matérialiste.** La « certitude réglementaire » est un produit : elle se vend à ceux qui ont un capital à risque, et elle se paie par ceux qui n'ont pas de budget pour se défendre. Le temps de l'approbation est devenu une marchandise, et le prix est acquitté en risque sanitaire, en terres, en eaux et en santé. Le critère de **faisabilité économique**, qui apparaît dans le régime des pipelines au même rang que les obligations environnementales, est le point exact où un droit cesse d'être un droit et devient une variable d'ajustement : aucune protection n'est supprimée, chacune devient négociable.
 
 **Décolonial.** L'article 35 de la Loi constitutionnelle de 1982 est mentionné vingt-quatre fois, ce qui est beaucoup, et c'est précisément ce qu'il faut regarder. Une mention n'est pas un veto. La consultation est **coordonnée** par l'autorité responsable, l'échéancier est fixé par elle, et le pouvoir de désigner un ministre appartient au gouverneur en conseil. Le texte reconnaît des droits et organise leur calendrier - ce qui, dans l'histoire des peuples autochtones au Canada, a toujours été la manière de les rendre compatibles avec l'extraction.
+
+**Antiraciste.** La règle est neutre dans sa lettre, et c'est ce qui la rend efficace. Les mécanismes qui touchent le plus durement des personnes précises sont les habilitations de sécurité, exigibles dans les ports, les aéroports et le transport réglementé, secteurs où le travail est fragmenté, sous-traité et souvent occupé par des personnes racialisées et immigrantes. Une habilitation retirée sans motif écrit ni recours est une exclusion professionnelle discrétionnaire, et rien dans le texte n'oblige à produire les données qui permettraient de mesurer à qui elle s'applique. Ce silence n'est pas une preuve d'absence de discrimination : c'est une preuve d'absence de mesure. L'exposition environnementale suit la même géographie : ce sont les mêmes quartiers qui respirent mal et qui ont le moins de moyens de contester un décret.
+
+**Anticarcéral.** Le texte ne touche pas aux prisons, et il faut le dire au lieu d'inventer des dispositions. Ce qu'il ajoute relève du continuum qui punit sans procès : une habilitation retirée sans motif ni recours, des amendes par jour pour une grève jugée illégale (art. 100 et 101 du Code canadien du travail, alors qu'un manquement équivalent de l'employeur encourt un montant fixe), des arrêtés de « menace imminente et grave » qui peuvent viser l'occupant d'un bien fédéral et que le ministre peut refuser de publier (art. 102.1 et 102.4), et un partage de renseignements avec la GRC, le SCRS et des États étrangers (art. 54.2 et 54.3). La prison n'est pas nécessaire pour trier et exclure : il suffit d'un guichet.
 
 **Anti-impérialiste.** L'objectif affiché est d'« éliminer les obstacles à l'acheminement des marchandises sur les marchés mondiaux ». Ce n'est pas une politique de transition énergétique, c'est une politique d'exportation : l'État fédéral se fait facilitateur, et il inscrit le pays dans une dépendance au pétrole et au gaz au moment où cette dépendance est le problème. La souveraineté décisionnelle se déplace vers les promoteurs, et la souveraineté autochtone est invitée à s'exprimer dans le délai qu'on lui donne.
 
