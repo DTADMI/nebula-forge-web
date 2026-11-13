@@ -109,6 +109,15 @@ _(aucun sujet d'article en attente)_
 
 ## Done after this plan was written
 
+- ✅ `partielles-decembre-2026-centre-cout-gauche-scenarios` (2026-11-13), FR + EN, Démocratie &
+  Société. Les partielles du 7 décembre 2026 (Laurier–Sainte-Marie, Rosemont–La Petite-Patrie,
+  Saint-Hyacinthe–Bagot–Acton) : bilan Carney acte par acte (C-39 retour au travail, C-30 pesticides,
+  privatisation de quatre aéroports dont Montréal, budget « d'austérité et d'investissement »),
+  pourquoi le centre coûte, ce que la droite ferait de plus, ce que la gauche changerait, les deux
+  sophismes du vote utile, quatre scénarios chiffrés en facture, un bloc de débunkage, l'ancrage
+  québécois, et un approfondissement sur le mode de scrutin. Sources : SCFP Québec, Radio-Canada,
+  *Ottawa Citizen*, Canada.ca, Vote-Scope et 338Canada.
+
 - ✅ `faire-disparaitre-metier-notaire-monopole-tarif` (2026-11-12), FR + EN, Économie politique.
   Décomposition des « frais de notaire » (droits et taxes majoritaires, émoluments, débours), tarif
   proportionnel en France contre honoraires au travail au Québec, comparaison internationale
