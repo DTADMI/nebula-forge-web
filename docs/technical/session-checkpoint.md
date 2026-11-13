@@ -206,7 +206,7 @@ entre ces vingt-sept notes.
   environ 75 % d'hommes accuses et environ 10 % d'executions (CSSH 2003), ce qui etaye la
   correction de D : la cible genre-e varie avec la configuration sociale, elle n'est pas
   une constante de l'espece.
-- **Couverture des liens de sources : 1 510/2 118 (71,3 %)** au 2026-11-13, et le **denominateur a
+- **Couverture des liens de sources : 1 514/2 118 (71,5 %)** au 2026-11-13, et le **denominateur a
   ete corrige** : l'outil decoupait le pied de sources sur le point median nu, ce qui cassait
   l'ecriture inclusive (« residant·e·s » -> `residant`, `e`, `s`) et comptait ces fragments comme des
   entrees sans lien. Six fragments fantomes disparaissent (2 124 -> 2 118) : le taux reel etait plus
