@@ -39,6 +39,10 @@ These technical choices have direct social consequences, and perfectly legible o
 
 **On family strategies.** Where transmission is constrained, the family organises: marriage, career orientation, choice of residence. Succession law is thus one of the forces that most discreetly shapes private lives.
 
+Colonial history gives this file its most concrete dimension, and it is Indian: in nineteenth-century India, Hindu inheritance law was not a code: it was a body of local custom, varying by region and caste. The administration of the East India Company, then of the Empire, had it **codified** by scholars and judges, and that codification turned customs into a single written regime - with lasting effects on who inherits and who loses. **Colonisation** therefore did not merely take land: it rewrote the rule of its transmission, and froze it.
+
+The effect of those rules is measurable, which is what makes the subject material: when inheritance law grants women a right to land, their access to **capital** and their bargaining capacity change. The reform is therefore not a debate of principle: it is a question of property, credit and power within the household.
+
 ## 3. Inheritance taxation, and why it is so contested
 
 Since transmission is organised by law, it can be taxed. This is the purpose of inheritance tax ([Wikipedia, inheritance tax](https://en.wikipedia.org/wiki/Inheritance_tax); [US federal estate tax](https://en.wikipedia.org/wiki/Estate_tax_in_the_United_States)).
