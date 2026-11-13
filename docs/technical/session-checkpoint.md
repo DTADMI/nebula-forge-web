@@ -210,7 +210,10 @@ entre ces vingt-sept notes.
   quatre passes consecutives ont rendu 8, 4, 6 puis 3 liens. Les entrees restantes sont de la
   presse, des documents institutionnels non catalogues, des ouvrages hors catalogue (Uther,
   Dundes, Gorz, Fanon) et des titres a corriger avant d'etre lies. Continuer donne 2 a 3 liens
-  par passe ; le poste ne se fermera pas par accumulation., et le reste est
+  par passe ; le poste ne se fermera pas par accumulation.
+  **Methode qui rend le double (2026-11-12)** : chercher l'URL au lieu de la deviner. Trois adresses
+  reconstruites avaient donne deux 404 (IRIS, TAL) ; la recherche a rendu les chemins exacts, verifies
+  en 200 avec le bon titre. Appliquer cette methode avant tout nouvel essai d'adresse., et le reste est
   majoritairement NON LIABLE.** Cinq lots ont ete passes (pourquoi-voter-contre-ses-interets,
   contrat-social, regles-du-jeu, mouvements-anti-carceraux, desaffiliation, non-monogamie). Les
   entrees restantes sont de la presse, des documents institutionnels non catalogues et des pages
