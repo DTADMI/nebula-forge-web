@@ -76,7 +76,7 @@ entre ces vingt-sept notes.
 - `docs/technical/blog-source-links-human-review.md` : registre des 403.
 
 ## Postes en attente
-- **File de posture : 24 notes restantes (111 au depart).** Treize notes traitees le 2026-11-12, chacune
+- **File de posture : 22 notes restantes (111 au depart).** Quinze notes traitees le 2026-11-12, chacune
   avec une source savante verifiee : `test-comme-arme-alphabetisation-exclusion-civique` (Kousser,
   Mamdani), `zones-grises-juridiques-detention-competence` (Anghie, Alexander, 13e amendement),
   `travail-enfants-chaine-approvisionnement` (filatures de soie de Nagano, DOI 10.3390/socsci2010023 ;
@@ -104,6 +104,16 @@ entre ces vingt-sept notes.
   passe par la forme de la preuve, comme pour un titre foncier) et `impot-fabrique-etat-consentement`
   (capitation coloniale exigible en monnaie : l'impot produit la main-d'oeuvre, la contestation est
   traitee comme une rebellion, Duke UP 2012).
+  **Quatorzieme et quinzieme notes** : `ou-va-benefice-fiscalite-entreprises` (capitulations ottomanes :
+  le premier paradis fiscal est un traite, *Sociology of Islam* 2017) et
+  `mythe-immigration-accueil-charite-maison-frontieres` (Ouganda : dotation de terre et droit au
+  travail au lieu de l'hospitalite, *Land* 2022).
+  **Conflit d'arbre signale le 2026-11-12** : une autre session a depose
+  `content/blog/certitude-reglementaire-c39-marchandise-du-temps.{md,en.md}` et modifie
+  `.agents/skills/blog-writing-style/SKILL.md` dans le meme arbre. Le fichier genere
+  `lib/blog-posts.generated.ts` les reference : le commit de cette passe ne peut donc pas etre pousse
+  avant que cette session commite ses propres fichiers, sinon la garde de fraicheur de la CI echoue
+  sur `main`.
   **Correction d'outil** : `scripts/audit-blog-stance.mjs` ne reconnaissait ni le Japon ni la Coree
   comme exemples hors-Occident, ce qui rendait le marqueur aveugle a l'Asie de l'Est ; ajoutes.
   Ajout de l'Empire ottoman et de la Turquie pour la meme raison (mise sous tutelle financiere
