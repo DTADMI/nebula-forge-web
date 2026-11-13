@@ -90,6 +90,9 @@ découvrir une piste.
 | BID, *The Consequences of Educational Voucher Reform in Chile* | `publications.iadb.org/.../The-Consequences-of-Educational-Voucher-Reform-in-Chile.pdf` | `403` Cloudflare |
 | EPSU, *Right2Water* | `epsu.org/article/right2water-first-ever-european-citizens-initiative-make-it` | `403` Cloudflare |
 | *Time*, « OpenAI Used Kenyan Workers… » (2023) | `time.com/6247678/openai-chatgpt-kenya-workers/` | `406` (refus de servir à un client non navigateur) |
+| Parti Québécois, programmes et plans de campagne (8 entrées) | `pq.org/nouvelles/7-priorites-pour-les-100-premiers-jours/` | `403` : le site du parti refuse les clients automatisés |
+| Comparateur des programmes, Radio-Canada | recherche sans résultat d'adresse stable | introuvable par recherche |
+| Tableau des résultats 2026, FM93 | pas d'adresse canonique identifiée | introuvable |
 
 **Conclusion de la passe** : aucune entrée fermée. Sur ce registre, l'agent a atteint sa
 limite mesurée : il ne peut ni ouvrir une page protégée, ni décider qu'une page trouvée

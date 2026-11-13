@@ -13,8 +13,8 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | Measure | Value |
 | --- | --- |
 | Source entries | 2118 |
-| Entries with a link | 1510 |
-| Coverage | 71.3 % |
+| Entries with a link | 1517 |
+| Coverage | 71.6 % |
 | Notes analysed | 214 |
 
 ## Notes with the most unlinked entries
@@ -26,16 +26,15 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `elections-quebec-2026-climat-premieres-nations` | 12 | 15 |
 | `rent-to-own-location-vente-predation-credit-alternatives` | 12 | 15 |
 | `pq-au-pouvoir-consequences-probables-quebec` | 12 | 13 |
-| `hygiene-du-savoir-secrets-recherche-democratisation` | 10 | 31 |
 | `encadrement-loyers-rendement-proprietaire-solutions-monde` | 10 | 14 |
 | `distillation-ia-hypocrisie-capitaliste-imperialiste` | 10 | 11 |
 | `cheque-education-marchandisation-communs-ecole` | 9 | 18 |
 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | 9 | 15 |
-| `pensee-essentialisante-xenophobie-ia` | 9 | 12 |
 | `entraide-defaillance-systemique-benevoles-etat` | 9 | 10 |
 | `banque-publique-logement-social-financement` | 9 | 9 |
 | `peage-administratif-services-incontournables-privatises` | 9 | 9 |
 | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | 9 | 9 |
+| `hygiene-du-savoir-secrets-recherche-democratisation` | 8 | 31 |
 | `art-transgressif-recuperation-extreme-droite` | 8 | 19 |
 | `pouvoirs-prives-ville-entreprise-cheque-repas` | 8 | 18 |
 | `angles-morts-liberalisme-colonial-imperialisme` | 8 | 17 |
@@ -61,4 +60,5 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `privatisation-soin-petite-enfance-alimentation-grand-age` | 7 | 8 |
 | `elections-municipales-montreal-2021-programmes` | 7 | 7 |
 | `race-non-existence-biologique-construction-sociale` | 7 | 7 |
+| `pourquoi-voter-contre-ses-interets` | 6 | 32 |
 

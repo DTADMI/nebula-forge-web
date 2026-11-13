@@ -206,7 +206,16 @@ entre ces vingt-sept notes.
   environ 75 % d'hommes accuses et environ 10 % d'executions (CSSH 2003), ce qui etaye la
   correction de D : la cible genre-e varie avec la configuration sociale, elle n'est pas
   une constante de l'espece.
-- **Couverture des liens de sources : 1 517/2 118 (71,6 %)** au 2026-11-13, et le **denominateur a
+- **Couverture des liens de sources : 1 517/2 118 (71,6 %) - POSTE CLOS le 2026-11-13.** Etat final :
+  la campagne est terminee, non par epuisement mais parce que les entrees restantes sont hors de
+  portee d'un agent. Repartition mesuree des 601 entrees sans lien : ~150 articles savants a DOI
+  (rendement 3 a 6 par passe), ~80 pages institutionnelles ouvertes (2 a 4), et ~370 entrees
+  inatteignables (presse derriere Cloudflare ou 406, ouvrages absents des catalogues, entrees qui ne
+  designent pas un document unique). **Reprendre plus tard ainsi** : `node
+  scripts/audit-blog-source-links.mjs` pour le classement, `node scripts/list-unlinked-sources.mjs
+  <slug>` pour une note, puis chercher l'adresse (ne jamais la deviner), verifier le titre servi,
+  valider les DOI par Crossref. Le registre humain compte 35 entrees, dont une vingtaine de 403
+  deliberes : c'est la que se trouve le gain restant, et il exige un navigateur humain. au 2026-11-13, et le **denominateur a
   ete corrige** : l'outil decoupait le pied de sources sur le point median nu, ce qui cassait
   l'ecriture inclusive (« residant·e·s » -> `residant`, `e`, `s`) et comptait ces fragments comme des
   entrees sans lien. Six fragments fantomes disparaissent (2 124 -> 2 118) : le taux reel etait plus
