@@ -89,6 +89,7 @@ découvrir une piste.
 | LégisQuébec, Règlement sur les critères de fixation de loyer | `legisquebec.gouv.qc.ca/fr/ShowDoc/cr/T-15.01,%20r.%202` | `403` |
 | BID, *The Consequences of Educational Voucher Reform in Chile* | `publications.iadb.org/.../The-Consequences-of-Educational-Voucher-Reform-in-Chile.pdf` | `403` Cloudflare |
 | EPSU, *Right2Water* | `epsu.org/article/right2water-first-ever-european-citizens-initiative-make-it` | `403` Cloudflare |
+| *Time*, « OpenAI Used Kenyan Workers… » (2023) | `time.com/6247678/openai-chatgpt-kenya-workers/` | `406` (refus de servir à un client non navigateur) |
 
 **Conclusion de la passe** : aucune entrée fermée. Sur ce registre, l'agent a atteint sa
 limite mesurée : il ne peut ni ouvrir une page protégée, ni décider qu'une page trouvée
