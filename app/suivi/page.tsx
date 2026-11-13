@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
 import { getServerTranslations } from "@/lib/i18n/server";
+import { SUIVI_UPDATED } from "@/lib/suivi";
 
 export const metadata: Metadata = {
   title: "Suivi des textes en cours",
@@ -24,6 +25,8 @@ export const metadata: Metadata = {
  */
 
 const FILE_COUNT = 6;
+
+
 
 const SOURCE_URLS: Record<number, string> = {
   1: "https://www.assnat.qc.ca/fr/travaux-parlementaires/projets-loi/projet-loi-11-43-2.html",
@@ -87,7 +90,7 @@ export default async function SuiviPage() {
           <li>{t("suivi.method3")}</li>
         </ol>
         <p className="mt-6 text-xs text-muted-foreground">
-          {t("suivi.updatedLabel")} : 2026-11-13
+          {t("suivi.updatedLabel")} : {SUIVI_UPDATED}
         </p>
       </section>
     </div>

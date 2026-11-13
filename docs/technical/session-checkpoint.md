@@ -99,6 +99,22 @@ verification navigateur. Le serveur local (`install-piper-sidecar.sh`, `enabled/
 le document de decision. Dix passes ont redemande un arbitrage qui etait ecrit depuis le
 2026-11-09.
 
+## Page /suivi et sa garde d'expiration (2026-11-13)
+
+Le blogue a produit trois notes qui decrivent des textes qui changent des droits (C-39, lois 9, 11 et
+94, seuils d'immigration, privatisation des aeroports). Une note se lit une fois ; un texte se suit.
+La page **`/suivi`** (`app/suivi/page.tsx`) rassemble six dossiers, chacun avec son **etat date** et la
+**source officielle** ou le verifier, plus trois reflexes (dater, ouvrir la source, exiger). Elle est
+statique et mise a jour a la main : une fausse fraicheur serait pire que pas de page.
+
+**La garde est un test d'expiration** : `tests/unit/suivi-freshness.test.ts` lit
+`SUIVI_UPDATED` dans `lib/suivi.ts` et echoue au-dela de **90 jours**, ou si la date est dans le futur
+(la triche evidente). Ce n'est pas une verification de code mais une alerte : le remede est de
+reverifier les six dossiers, puis de mettre la date a jour - pas de changer la date seule.
+
+Pourquoi la date vit dans `lib/suivi.ts` et non dans la page : Next.js valide les exports d'une page et
+refuse un export inconnu. Le module separe rend la date testable sans casser le contrat de page.
+
 ## Postes en attente
 - **Outil de posture fiabilise le 2026-11-12 (voie declarative).** L'audit ne lisait que du
   vocabulaire : une note correctement documentee etait comptee « sans exemple hors Occident » parce
