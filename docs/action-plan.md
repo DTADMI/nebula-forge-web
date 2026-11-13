@@ -109,6 +109,12 @@ _(aucun sujet d'article en attente)_
 
 ## Done after this plan was written
 
+- ✅ `faire-disparaitre-metier-notaire-monopole-tarif` (2026-11-12), FR + EN, Économie politique.
+  Décomposition des « frais de notaire » (droits et taxes majoritaires, émoluments, débours), tarif
+  proportionnel en France contre honoraires au travail au Québec, comparaison internationale
+  (assurance titre, escrow, registre foncier, Notar), les quatre pertes d'une suppression, l'échec
+  des réformes 1959-2015, et la proposition : séparer la fonction publique du prix privé.
+
 - ✅ Volet « récits universels » : `monomythe-campbell-single-story-adichie-recits-universels`
   (2026-11-12), FR + EN, Culture & Médias. Le monomythe de Campbell (1949, dix-sept étapes,
   lecture jungienne), sa contestation folkloristique (index ATU, échantillon choisi, méthode non

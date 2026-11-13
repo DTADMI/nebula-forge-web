@@ -108,6 +108,10 @@ entre ces vingt-sept notes.
   le premier paradis fiscal est un traite, *Sociology of Islam* 2017) et
   `mythe-immigration-accueil-charite-maison-frontieres` (Ouganda : dotation de terre et droit au
   travail au lieu de l'hospitalite, *Land* 2022).
+  **Note C-39** : completee le 2026-11-12 sur autorisation explicite (bloc `Approfondir` / `Go deeper`
+  sur la fiction juridique, avec le resume legislatif de la Bibliotheque du Parlement, le renvoi en
+  comite du 8 octobre 2026, la fiche LEGISinfo et l'enonce concernant la Charte). Faits du texte
+  verifies independamment : projet de loi reel, depose le 21 septembre 2026, plus de 240 pages.
   **Conflit d'arbre signale le 2026-11-12** : une autre session a depose
   `content/blog/certitude-reglementaire-c39-marchandise-du-temps.{md,en.md}` et modifie
   `.agents/skills/blog-writing-style/SKILL.md` dans le meme arbre. Le fichier genere
