@@ -76,7 +76,7 @@ entre ces vingt-sept notes.
 - `docs/technical/blog-source-links-human-review.md` : registre des 403.
 
 ## Postes en attente
-- **File de posture : 22 notes restantes (111 au depart).** Quinze notes traitees le 2026-11-12, chacune
+- **File de posture : 21 notes restantes (111 au depart).** Dix-sept notes traitees le 2026-11-12, chacune
   avec une source savante verifiee : `test-comme-arme-alphabetisation-exclusion-civique` (Kousser,
   Mamdani), `zones-grises-juridiques-detention-competence` (Anghie, Alexander, 13e amendement),
   `travail-enfants-chaine-approvisionnement` (filatures de soie de Nagano, DOI 10.3390/socsci2010023 ;
@@ -108,6 +108,10 @@ entre ces vingt-sept notes.
   le premier paradis fiscal est un traite, *Sociology of Islam* 2017) et
   `mythe-immigration-accueil-charite-maison-frontieres` (Ouganda : dotation de terre et droit au
   travail au lieu de l'hospitalite, *Land* 2022).
+  **Seizieme et dix-septieme notes** : `eau-service-quon-ne-peut-pas-couper` (qanats iraniens : regle
+  d'acces et obligation d'entretien plutot que tarif, cooperation territoriale, *Water History* 2019) et
+  `mesurer-chiffres-bataille-politique` (recensements coloniaux des castes aux Indes, 1871-1921 : la
+  mesure fabrique une partie de ce qu'elle compte, *Histoire sociale* 2012).
   **Note C-39, analyse de fond (2026-11-12)** : le texte de premiere lecture a ete telecharge depuis
   parl.ca et **compte mecaniquement** (520 686 caracteres). Corrections apportees a partir de ce
   comptage : 358 articles (et non 361), « le ministre peut » 77 fois (et non 70), « est repere »
