@@ -109,6 +109,15 @@ _(aucun sujet d'article en attente)_
 
 ## Done after this plan was written
 
+- ✅ `doge-quebecois-mini-usa-continuite-anticipation` (2026-11-13), FR + EN, Démocratie & Société.
+  Le « DOGE québécois » comme débat réel et non comme insulte importée (Girard 2025, TVA 2026, QS
+  2025), la continuité des textes (loi 9 sanctionnée le 2 avril 2026, loi 94 y compris les parents
+  bénévoles, loi 11 permettant de modifier tout règlement sur recommandation d'un ministre
+  économique, seuils d'immigration 45 000 puis 35 000), les trois transferts que la comparaison avec
+  les États-Unis décrit correctement et ceux qu'elle exagère (pas d'« ICE québécoise » : une
+  infrastructure de sélection), ce que produit la sélection nationale, la méthode d'anticipation, un
+  bloc de débunkage, et les quatre leviers qui peuvent encore arrêter la direction.
+
 - ✅ `voter-sans-se-faire-avoir-promesses-regret-depolitisation` (2026-11-13), FR + EN, Démocratie &
   Société. Le regret post-électoral traité comme information, pas comme naïveté : les trois sens de
   « j'ai été trompé » (promesse non tenue, promesse tenue payée ailleurs, promesse qui n'en était pas
