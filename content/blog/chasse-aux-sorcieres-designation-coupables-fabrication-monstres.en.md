@@ -33,7 +33,7 @@ Passing to the state changes the scale, not the logic.
 
 Saudi Arabia institutionalised the thing: a dedicated unit inside the religious police, a hotline for reporting sorcery, procedures. In 2006 a woman, Fawza Falih, was sentenced to death for witchcraft; her death in custody was reported in 2010. In December 2011 another woman was beheaded for "witchcraft and sorcery". A private accusation had become public policy, with civil servants and forms.
 
-Papua New Guinea offers the opposite move, and it is instructive. The Sorcery Act of 1971 recognised sorcery as a legal reality; in July 2013 Parliament repealed it, because legal recognition had become a defence for murderers: "she had bewitched me". The same sitting widened the death penalty. The country removed an excuse and sharpened a punishment in one gesture, which says nothing about what produces the accusations.
+Papua New Guinea offers the opposite move, and it is instructive. The Sorcery Act of 1971, inherited from the Australian colonial period, recognised sorcery as a legal reality; in July 2013 Parliament repealed it, because legal recognition had become a defence for murderers: "she had bewitched me". The same sitting widened the death penalty. The country removed an excuse and sharpened a punishment in one gesture, which says nothing about what produces the accusations.
 
 India shows the third configuration, the law chasing the phenomenon. Bihar passed a law in 1999 aimed explicitly at the identification and torture of accused women. Assam passed a full witch-hunting law in 2015, which only received presidential assent in 2018. Nineteen years between the first law and the second, in a country where accusations keep killing.
 
