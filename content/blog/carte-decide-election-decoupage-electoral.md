@@ -43,6 +43,10 @@ Ces deux opérations ne modifient aucun vote : elles modifient le **rendement** 
 
 Le point institutionnel est là : dans la plupart des systèmes, la carte est adoptée par les élus en place, c'est-à-dire par ceux qu'elle servira à l'élection suivante. On le dit souvent sous forme de plaisanterie - ce ne sont pas les électeurs qui choisissent leurs représentants, mais l'inverse. La formule est drôle ; le problème, lui, est structurel.
 
+Le cas le plus violent de l'histoire n'est pas électoral, et il éclaire pourtant tout : la partition de l'Inde en 1947. Une commission présidée par un avocat britannique, disposant de cinq semaines et d'aucune cartographie fiable des villages, a tracé une ligne qui a déplacé des millions de personnes et tué des centaines de milliers. Ce n'est pas un découpage électoral, mais c'est la même opération : une carte décidée par quelques-uns, appliquée à des populations qui n'ont pas été consultées, et qui **redistribue** la propriété foncière, les récoltes et les droits. La **colonisation** britannique a fourni à la fois l'instrument (la commission, la carte) et la légitimité (le partage entre deux États successeurs).
+
+Retenons ce que cela dit de nos découpages : tracer une limite n'est jamais un acte technique, parce que la limite décide de qui est majoritaire chez lui.
+
 ## 4. Le remède qui peut devenir une technique
 
 Le cas le plus instructif est celui des **circonscriptions à majorité minoritaire**, créées dans le cadre de la protection des droits de vote aux États-Unis à partir de 1965 ([Wikipédia, loi sur les droits de vote](https://en.wikipedia.org/wiki/Voting_Rights_Act_of_1965)).

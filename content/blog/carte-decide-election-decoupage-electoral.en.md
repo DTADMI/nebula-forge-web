@@ -43,6 +43,10 @@ Neither operation changes a single vote: it changes the **yield** of votes. And 
 
 The institutional point lies there: in most systems the map is adopted by sitting elected officials, that is, by those it will serve in the next election. It is often said as a joke - it is not the voters who choose their representatives, but the reverse. The line is funny; the problem is structural.
 
+The most violent case in history is not electoral, and yet it illuminates everything: the 1947 partition of India. A commission chaired by a British lawyer, with five weeks and no reliable mapping of villages, drew a line that displaced millions of people and killed hundreds of thousands. It is not an electoral boundary, but it is the same operation: a map decided by a few, applied to populations that were not consulted, and which **redistributes** landed property, harvests and rights. British **colonisation** supplied both the instrument (the commission, the map) and the legitimacy (the division between two successor states).
+
+Keep what this says about our own boundaries: drawing a limit is never a technical act, because the limit decides who is a majority at home.
+
 ## 4. The remedy that can become a technique
 
 The most instructive case is that of **majority-minority districts**, created under the protection of voting rights in the United States from 1965 ([Wikipedia, Voting Rights Act](https://en.wikipedia.org/wiki/Voting_Rights_Act_of_1965)).

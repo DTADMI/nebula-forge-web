@@ -53,6 +53,10 @@ Hors de ces cadres, l'accès dépend de l'existence d'un **service d'interpréta
 
 Nous avons décrit la version de ce problème propre aux procédures d'asile dans [notre note sur le droit d'asile](/blog/droit-asile-invention-politique-definition) : sans langue partagée, il n'y a pas de récit, donc pas de preuve recevable. La règle générale se formule ainsi : **un service public sans langue accessible est un service public fermé**.
 
+L'histoire administrative de la colonisation éclaire ce mécanisme, et elle est documentée. Dans les empires, le **formulaire** n'était pas un obstacle accidentel : c'était un instrument de gouvernement. Ann Laura Stoler a montré, à partir des archives du XIXe siècle aux Indes néerlandaises, en Indonésie, comment les papiers d'administration ne se contentaient pas d'enregistrer des populations : ils les **catégorisaient**, et la catégorie décidait ensuite de l'accès à la terre, au travail et au droit. La langue du formulaire était le verrou du système : qui ne lisait pas la langue administrative ne remplissait pas la case, et qui ne remplissait pas la case n'existait pas pour l'administration.
+
+La leçon vaut pour nos guichets : un formulaire n'est jamais neutre, parce qu'il impose une **propriété** du monde (les catégories qu'il prévoit), un vocabulaire et un support. Simplifier un formulaire, ce n'est pas l'adoucir : c'est changer qui peut entrer dans le système.
+
 ## 5. Les remèdes, et leur logique
 
 Six dispositifs réduisent la barrière, et ils se cumulent.
