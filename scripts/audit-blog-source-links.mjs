@@ -37,6 +37,8 @@
 import fs from "node:fs";
 import path from "node:path";
 
+import { parseSourceEntries } from "./lib/source-entries.mjs";
+
 const CONTENT_DIR = path.resolve("content/blog");
 const REPORT_PATH = path.resolve("docs/technical/blog-source-links-coverage.md");
 const ENTRY_SEPARATOR = "\u00b7"; // the corpus uses the middle dot between sources
@@ -56,15 +58,10 @@ function hasLink(entry) {
 }
 
 function parseEntries(footer) {
-  // The footer text starts with the separator's leading punctuation (` :` or ` -`),
-  // which would otherwise become an unreadable first "entry" in the report.
-  return footer
-    .replace(/^\s*[:;-]\s*/u, "")
-    .split(ENTRY_SEPARATOR)
-    .map((entry) => entry.trim())
-    // Keep only fragments that actually carry text: the separator can leave a
-    // stray whitespace-only fragment, which would show up as an empty source.
-    .filter((entry) => /[\p{L}\p{N}]/u.test(entry));
+  // Delegue au module pur : un fragment d'un seul caractere (`e`, `s`) laisse par
+  // une abreviation ordinale n'est PAS une entree de source. Voir
+  // scripts/lib/source-entries.mjs et son test.
+  return parseSourceEntries(footer);
 }
 
 function firstWords(entry, count = 12) {

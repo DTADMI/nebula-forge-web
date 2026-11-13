@@ -12,38 +12,35 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 
 | Measure | Value |
 | --- | --- |
-| Source entries | 2124 |
-| Entries with a link | 1491 |
-| Coverage | 70.2 % |
+| Source entries | 2118 |
+| Entries with a link | 1510 |
+| Coverage | 71.3 % |
 | Notes analysed | 214 |
 
 ## Notes with the most unlinked entries
 
 | Note | Unlinked | Total |
 | --- | --- | --- |
-| `pauperisation-services-publics-delabrement-programme-neoliberalisme` | 13 | 19 |
-| `legende-colibri-critique-individualisme-action-collective` | 13 | 17 |
-| `hygiene-du-savoir-secrets-recherche-democratisation` | 12 | 31 |
+| `pauperisation-services-publics-delabrement-programme-neoliberalisme` | 12 | 19 |
+| `legende-colibri-critique-individualisme-action-collective` | 12 | 17 |
 | `elections-quebec-2026-climat-premieres-nations` | 12 | 15 |
 | `rent-to-own-location-vente-predation-credit-alternatives` | 12 | 15 |
-| `encadrement-loyers-rendement-proprietaire-solutions-monde` | 12 | 14 |
 | `pq-au-pouvoir-consequences-probables-quebec` | 12 | 13 |
-| `pouvoirs-prives-ville-entreprise-cheque-repas` | 11 | 18 |
-| `cheque-education-marchandisation-communs-ecole` | 10 | 18 |
-| `fin-rente-locative-acces-propriete` | 10 | 15 |
-| `monstres-decheance-nationalite-justice-punitive` | 10 | 15 |
-| `charite-depolitisation-democratie-services-publics` | 10 | 14 |
+| `hygiene-du-savoir-secrets-recherche-democratisation` | 10 | 31 |
+| `encadrement-loyers-rendement-proprietaire-solutions-monde` | 10 | 14 |
 | `distillation-ia-hypocrisie-capitaliste-imperialiste` | 10 | 11 |
+| `cheque-education-marchandisation-communs-ecole` | 9 | 18 |
 | `faire-campagne-pas-exister-gauche-convaincre-agenda` | 9 | 15 |
-| `business-bien-etre-developpement-personnel-gourous` | 9 | 13 |
 | `pensee-essentialisante-xenophobie-ia` | 9 | 12 |
 | `entraide-defaillance-systemique-benevoles-etat` | 9 | 10 |
 | `banque-publique-logement-social-financement` | 9 | 9 |
 | `peage-administratif-services-incontournables-privatises` | 9 | 9 |
 | `position-editoriale-marxisme-materialiste-anti-imperialiste-decolonial` | 9 | 9 |
 | `art-transgressif-recuperation-extreme-droite` | 8 | 19 |
+| `pouvoirs-prives-ville-entreprise-cheque-repas` | 8 | 18 |
 | `angles-morts-liberalisme-colonial-imperialisme` | 8 | 17 |
 | `identite-personnalite-continuite-memoire-thesee-ia` | 8 | 16 |
+| `monstres-decheance-nationalite-justice-punitive` | 8 | 15 |
 | `ascendance-bookworm-critique-isekai-capitalisme` | 8 | 12 |
 | `mur-mitoyen-solarpunk-partage-collectivisation` | 8 | 11 |
 | `grand-age-marchandisation-soin-aines-neoliberalisme` | 8 | 9 |
@@ -61,4 +58,7 @@ carry a link, so the remaining work is visible rather than discovered by a reade
 | `adultisme-enfantisme-oppression-enfants-droits` | 7 | 9 |
 | `annihilation-nuance-capitalisme-pensee-binaire` | 7 | 9 |
 | `armee-de-reserve-capital-chomage-precarite` | 7 | 8 |
+| `privatisation-soin-petite-enfance-alimentation-grand-age` | 7 | 8 |
+| `elections-municipales-montreal-2021-programmes` | 7 | 7 |
+| `race-non-existence-biologique-construction-sociale` | 7 | 7 |
 

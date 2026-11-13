@@ -23,6 +23,8 @@
  */
 
 import fs from "node:fs";
+
+import { parseSourceEntries } from "./lib/source-entries.mjs";
 import path from "node:path";
 
 const CONTENT_DIR = path.resolve("content/blog");
@@ -44,11 +46,9 @@ function entriesOf(file) {
   if (!fs.existsSync(file)) return [];
   const footer = sourceFooter(fs.readFileSync(file, "utf8"));
   if (!footer) return [];
-  return footer
-    .replace(/^\s*[:;-]\s*/u, "")
-    .split(ENTRY_SEPARATOR)
-    .map((entry) => entry.trim())
-    .filter((entry) => /[\p{L}\p{N}]/u.test(entry));
+  // Module pur partage avec l'audit : un fragment d'un seul caractere laisse par
+  // une abreviation ordinale (`1re`, `2e`) n'est pas une entree de source.
+  return parseSourceEntries(footer);
 }
 
 const args = process.argv.slice(2);

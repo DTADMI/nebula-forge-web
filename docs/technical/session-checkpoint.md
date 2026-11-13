@@ -206,28 +206,16 @@ entre ces vingt-sept notes.
   environ 75 % d'hommes accuses et environ 10 % d'executions (CSSH 2003), ce qui etaye la
   correction de D : la cible genre-e varie avec la configuration sociale, elle n'est pas
   une constante de l'espece.
-- **Couverture des liens de sources : 1 490/2 124 (70,1 %) au 2026-11-12 - **poste sature** :
-  quatre passes consecutives ont rendu 8, 4, 6 puis 3 liens. Les entrees restantes sont de la
-  presse, des documents institutionnels non catalogues, des ouvrages hors catalogue (Uther,
-  Dundes, Gorz, Fanon) et des titres a corriger avant d'etre lies. Continuer donne 2 a 3 liens
-  par passe ; le poste ne se fermera pas par accumulation.
-  **Methode qui rend le double (2026-11-12)** : chercher l'URL au lieu de la deviner. Trois adresses
-  reconstruites avaient donne deux 404 (IRIS, TAL) ; la recherche a rendu les chemins exacts, verifies
-  en 200 avec le bon titre. Appliquer cette methode avant tout nouvel essai d'adresse., et le reste est
-  majoritairement NON LIABLE.** Cinq lots ont ete passes (pourquoi-voter-contre-ses-interets,
-  contrat-social, regles-du-jeu, mouvements-anti-carceraux, desaffiliation, non-monogamie). Les
-  entrees restantes sont de la presse, des documents institutionnels non catalogues et des pages
-  en 403 : a chaque essai, Crossref ne rend pas le titre exact et Open Library n'a pas l'ouvrage.
-  **Decision : le poste « couvrir tous les liens » est plafonne par la disponibilite des sources,
-  pas par le temps disponible.** La regle reste : pas de lien invente, refus consigne au registre
-  `docs/technical/blog-source-links-human-review.md`.
-  Les resolveurs automatiques sont **saturés** : une passe complete sur le corpus
-  rend 0 lien pour 214 refus (86 Crossref, 111 Europe PMC, 17 Wikipédia). Le reste
-  se fait a la main, par lots de 3 a 15 liens. Canaux utiles : Crossref par titre,
-  **Archive.org** (second catalogue d'ouvrages, ajoute le 2026-10-28 : Open Library
-  n'a ni Black Marxism, ni Together, ni Empire of Normality, ni How Europe
-  Underdeveloped Africa), pages officielles par `fetch_content`, presse par
-  `degoog` (rate-limite), Wikipedia FR/EN.
+- **Couverture des liens de sources : 1 510/2 118 (71,3 %)** au 2026-11-13, et le **denominateur a
+  ete corrige** : l'outil decoupait le pied de sources sur le point median nu, ce qui cassait
+  l'ecriture inclusive (« residant·e·s » -> `residant`, `e`, `s`) et comptait ces fragments comme des
+  entrees sans lien. Six fragments fantomes disparaissent (2 124 -> 2 118) : le taux reel etait plus
+  haut que le chiffre annonce pendant toute la campagne. Module pur `scripts/lib/source-entries.mjs`
+  (separateur ` · ` avec espaces), branche sur l'audit ET sur `list-unlinked-sources.mjs`, teste
+  (6 cas, dont la regression de l'inclusif). **Poste sature par ailleurs** : quatre passes
+  consecutives ont rendu 8, 4, 6 puis 3 liens, puis 2 par passe ; les entrees restantes sont de la
+  presse protegee, des documents institutionnels non catalogues, des ouvrages hors catalogue (Uther,
+  Dundes, Gorz, Fanon) et des titres a corriger avant d'etre lies.
 - **Liens sortants 403** (16 URL identifiees, adresses canoniques trouvees mais non
   ouvrables : NYT, hekint, UNCTAD, ScienceDirect, Europe PMC, JSTOR, EPI, AUSTLII,
   Bloomsbury, Columbia, UNESCO) : registre dedie
