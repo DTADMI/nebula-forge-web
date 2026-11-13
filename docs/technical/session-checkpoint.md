@@ -112,6 +112,15 @@ statique et mise a jour a la main : une fausse fraicheur serait pire que pas de 
 (la triche evidente). Ce n'est pas une verification de code mais une alerte : le remede est de
 reverifier les six dossiers, puis de mettre la date a jour - pas de changer la date seule.
 
+**Defaut trouve en production, pas au build (2026-11-13)** : la premiere version de la page a ete
+publiee avec ses textes francais **sans accents** (« Un texte ne se decouvre pas apres coup », « Ce
+quil fait », « non legislated »). Le build passait, la parite FR/EN passait, les 364 tests passaient :
+seule une requete HTTP sur l'URL de production pouvait le voir. Corrige, et garde posee :
+`tests/unit/french-accents.test.ts` refuse 50 mots francais courants prives de leur diacritique dans
+`lib/i18n/translations/fr.ts`, avec une assertion qui echoue si le collecteur de chaines se vide (le
+mode de defaillance le plus courant d'une garde). Elle a immediatement trouve cinq autres chaines
+fautives deja en ligne dans le lecteur audio (infobulles du suivi, de la selection, de la relecture).
+
 Pourquoi la date vit dans `lib/suivi.ts` et non dans la page : Next.js valide les exports d'une page et
 refuse un export inconnu. Le module separe rend la date testable sans casser le contrat de page.
 
