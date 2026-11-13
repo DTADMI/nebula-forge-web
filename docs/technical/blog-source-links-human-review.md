@@ -83,6 +83,8 @@ découvrir une piste.
 
 | Solnit, « Big oil coined 'carbon footprints' » (*The Guardian*, 2021) | URL directe de la chronique | `200` mais la page servie est un **« Client Challenge »** anti-robot : 200 trompeur, contenu non lisible |
 | Alimenter les suivantes : toute URL de presse derrière Cloudflare | — | même signature : 200 + « Client Challenge » ou « Just a moment » |
+| IRIS, *Crise du logement* (2023) | `iris-recherche.qc.ca/publications/crise-du-logement` | `404` : l'adresse reconstruite n'existe pas, le bon chemin est à trouver sur le site |
+| TAL, critères de fixation de loyer | `tal.gouv.qc.ca/fr/criteres-de-fixation-de-loyer` | `404` : idem, le règlement est à retrouver par la navigation du site |
 
 **Conclusion de la passe** : aucune entrée fermée. Sur ce registre, l'agent a atteint sa
 limite mesurée : il ne peut ni ouvrir une page protégée, ni décider qu'une page trouvée
