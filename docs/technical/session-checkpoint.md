@@ -75,6 +75,30 @@ entre ces vingt-sept notes.
   (entree obsolete) ; seuil 0,02 -> code 1 (2 paires non declarees).
 - `docs/technical/blog-source-links-human-review.md` : registre des 403.
 
+## Poste audio : la decision est deja prise (verifie le 2026-11-13)
+
+Le checkpoint repete depuis le debut de la session que le portage de la voix neuronale dans
+VoxForge attend une decision d'architecture. **C'etait faux.** Le document
+`voxforge/docs/plan-voix-neuronale-sans-serveur.md` tranche deja, avec des mesures :
+
+- **telecharger le modele a la demande** (60,3 Mo par langue, dans l'OriginPrivateFileSystem,
+  avec consentement et empreinte SHA-256) et **embarquer le runtime** (~11,3 Mo : ONNX Runtime
+  SIMD 10,7 Mo, phonemiseur 0,6 Mo) ; embarquer les 149,4 Mo est refuse, mesure a l'appui ;
+- **hote du moteur** : page d'evenements en Firefox, **document hors ecran** en Chromium, un
+  service worker ne pouvant pas creer le `Worker` du modele (trois essais reels consignes) ;
+- **moteur deja ecrit et teste** pour la surface web (`shared/tts/neural/neural-voice.ts`,
+  cache de synthese, huit assets verifies par empreinte).
+
+Ce qui reste n'est donc pas une decision mais un **chantier de six etapes**, ecrit dans le
+document (assets, manifeste, adaptateur du fond, ordre des moteurs, exception de taille nommee,
+tests e2e) : c'est du travail VoxForge, pas NFW, et il demande des passes dans ce depot-la avec
+verification navigateur. Le serveur local (`install-piper-sidecar.sh`, `enabled/active`,
+`ok:true`) reste l'etat par defaut tant que ce chantier n'est pas fait.
+
+**Lecon pour ce checkpoint** : ne pas inscrire « en attente d'une decision » sans avoir rouvert
+le document de decision. Dix passes ont redemande un arbitrage qui etait ecrit depuis le
+2026-11-09.
+
 ## Postes en attente
 - **Outil de posture fiabilise le 2026-11-12 (voie declarative).** L'audit ne lisait que du
   vocabulaire : une note correctement documentee etait comptee « sans exemple hors Occident » parce
