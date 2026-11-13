@@ -3,7 +3,7 @@ id: certitude-reglementaire-c39-marchandise-du-temps
 order: 211
 title: "C-39 : la certitude réglementaire est une marchandise, et l'État en organise le marché"
 titleEn: "C-39: regulatory certainty is a commodity, and the state organises its market"
-excerpt: "Le projet de loi C-39 compte 361 articles et 246 pages. On y lit 70 fois « le ministre peut » et 49 fois « est réputé ». Ce ne sont pas des détails de rédaction : ces deux formules disent qui décide, et à partir de quel moment une décision n'a plus d'auteur. Derrière l'accélération des approbations se joue un transfert de risque, du promoteur vers les populations, les nations autochtones et les écosystèmes."
+excerpt: "Le projet de loi C-39 compte 358 articles et plus de 240 pages. On y lit 77 fois « le ministre peut » et 38 fois « est réputé », auxquels s'ajoutent 6 variantes au pluriel. Ce ne sont pas des détails de rédaction : ces deux formules disent qui décide, et à partir de quel moment une décision n'a plus d'auteur. Derrière l'accélération des approbations se joue un transfert de risque, du promoteur vers les populations, les nations autochtones et les écosystèmes."
 excerptEn: "Bill C-39 runs to 361 sections and 246 pages. It says 'the Minister may' 70 times and 'is deemed' 49 times. These are not drafting details: those two formulas tell you who decides, and from what point a decision no longer has an author. Behind the promise of faster approvals lies a transfer of risk, from the proponent to populations, Indigenous nations and ecosystems."
 category: Démocratie & Société
 date: 2026-11-12
@@ -11,7 +11,7 @@ status: published
 slug: certitude-reglementaire-c39-marchandise-du-temps
 ---
 
-Le 21 septembre 2026, le gouvernement fédéral a déposé un texte de **361 articles**. On y lit 70 fois « le ministre peut » et 49 fois « est réputé » ([texte intégral, première lecture](https://www.parl.ca/Content/Bills/451/Government/C-39/C-39_1/C-39_1.PDF)). Ce ne sont pas des tics de rédaction.
+Le 21 septembre 2026, le gouvernement fédéral a déposé un texte de **358 articles**. On y lit 77 fois « le ministre peut » et 38 fois « est réputé », plus 6 variantes au pluriel ([texte intégral, première lecture](https://www.parl.ca/Content/Bills/451/Government/C-39/C-39_1/C-39_1.PDF)). Ce ne sont pas des tics de rédaction.
 
 « Le ministre peut » indique qui décide. « Est réputé » indique à partir de quel moment la décision n'a plus d'auteur. Tout le reste du projet de loi, y compris ses parties qui protègent réellement des travailleurs, se lit à la lumière de ces deux formules.
 
@@ -96,6 +96,34 @@ Une chronique de La Presse a formulé le meilleur argument conservateur contre c
 > Sur les chiffres cités dans cette note - la fréquence de « le ministre peut » et de « est réputé », le nombre d'articles -, ils portent sur le texte de première lecture déposé le 21 septembre 2026 et ils sont reproductibles : il suffit de chercher les expressions dans le PDF de la Chambre. Un comptage n'est pas un argument, mais il indique où regarder.
 >
 > - Bibliothèque du Parlement, *Résumé législatif du projet de loi C-39*, 45-1 ([PDF](https://lop.parl.ca/staticfiles/PublicWebsite/Home/ResearchPublications/LegislativeSummaries/PDF/45-1/45-1-C39-E.pdf)) ; Chambre des communes, renvoi au comité législatif après la deuxième lecture du 8 octobre 2026 ([communiqué](https://www.ourcommons.ca/DocumentViewer/en/45-1/CC39/news-release/14260258)) ; Sénat du Canada, LEGISinfo C-39 (45-1) ([fiche](https://www.parl.ca/legisinfo/en/bill/45-1/c-39)) ; ministère de la Justice, énoncé concernant la Charte pour le projet de loi C-39 ([page](https://www.justice.gc.ca/fra/sjc-csj/pl/charte-charter/c39_1.html)).
+
+## 7. Ce que le texte change, clause par clause
+
+Les comptages disent où regarder ; les clauses disent ce qui se passe. Quatre mécanismes suffisent à caractériser le texte, et ils sont dans la version déposée le 21 septembre 2026.
+
+**Les espèces en péril sortent de la publication.** L'article 73 de la Loi sur les espèces en péril reçoit un paragraphe qui soustrait le permis à la *Loi sur les textes réglementaires*, et un article 73.1 oblige le ministre compétent à tenir compte du **caractère réalisable** des conditions dont il assortit un accord ou un permis. Autrement dit : la protection n'est pas abolie, elle devient conditionnée à sa commodité.
+
+**Les eaux navigables s'exemptent par arrêté.** Le ministre peut, par arrêté, exempter en tout ou en partie des fleuves, rivières et cours d'eau de l'application des articles 21 à 23 s'il est convaincu que l'intérêt public serait ainsi servi, et le gouverneur en conseil peut faire de même par décret. Un arrêté n'est pas un règlement : il ne suit pas le même chemin d'examen, et il ne laisse pas la même trace.
+
+**L'habitat devient une unité échangeable.** La Loi sur les pêches est modifiée pour permettre l'utilisation, par des tiers, de **crédits d'habitat**. Dès qu'un dommage peut être compensé par un crédit acheté ailleurs, l'atteinte cesse d'être un interdit et devient une transaction.
+
+**Le travail passe à l'arbitrage, et la grève se suspend.** La partie 3 encadre la négociation dans les secteurs sous compétence fédérale : médiation spéciale, et suspension du droit de grève ou de lock-out lorsque le Conseil ordonne une méthode exécutoire de règlement. La partie 2 fait de même dans le maritime, en renvoyant les différends à la *Loi sur l'arbitrage commercial*, avec des facteurs à considérer dont le premier est de « promouvoir une approche commerciale ».
+
+À quoi s'ajoute un déplacement d'architecture : la **Commission canadienne de sûreté nucléaire** devient autorité responsable de l'évaluation de certains projets. Le nucléaire civil entre ainsi dans le régime accéléré, avec son propre régulateur comme guichet.
+
+## 8. Notre lecture : la certitude comme rapport social
+
+Notre point de vue n'est pas la neutralité procédurale. Il est matérialiste, décolonial, anti-impérialiste, écologique et humaniste, et le texte se lit très bien depuis là.
+
+**Matérialiste.** La « certitude réglementaire » est un produit : elle se vend à ceux qui ont un capital à risque, et elle se paie par ceux qui n'ont pas de budget pour se défendre. Le temps de l'approbation est devenu une marchandise, et le prix est acquitté en risque sanitaire, en terres, en eaux et en santé. Le critère de **faisabilité économique**, qui apparaît dans le régime des pipelines au même rang que les obligations environnementales, est le point exact où un droit cesse d'être un droit et devient une variable d'ajustement : aucune protection n'est supprimée, chacune devient négociable.
+
+**Décolonial.** L'article 35 de la Loi constitutionnelle de 1982 est mentionné vingt-quatre fois, ce qui est beaucoup, et c'est précisément ce qu'il faut regarder. Une mention n'est pas un veto. La consultation est **coordonnée** par l'autorité responsable, l'échéancier est fixé par elle, et le pouvoir de désigner un ministre appartient au gouverneur en conseil. Le texte reconnaît des droits et organise leur calendrier - ce qui, dans l'histoire des peuples autochtones au Canada, a toujours été la manière de les rendre compatibles avec l'extraction.
+
+**Anti-impérialiste.** L'objectif affiché est d'« éliminer les obstacles à l'acheminement des marchandises sur les marchés mondiaux ». Ce n'est pas une politique de transition énergétique, c'est une politique d'exportation : l'État fédéral se fait facilitateur, et il inscrit le pays dans une dépendance au pétrole et au gaz au moment où cette dépendance est le problème. La souveraineté décisionnelle se déplace vers les promoteurs, et la souveraineté autochtone est invitée à s'exprimer dans le délai qu'on lui donne.
+
+**Écologique.** L'habitat transformé en crédit, l'espèce protégée par une condition « réalisable », l'exemption par arrêté : trois manières de faire disparaître la nature comme limite. Un écosystème n'a pas de budget, pas d'avocat et pas de lobby. C'est ce qui le rend disponible.
+
+**Humaniste.** Une décision sans auteur n'a pas de motifs, et une décision sans motifs ne se conteste pas. Or la contestation est exactement ce qui reste à ceux qui n'ont ni capital ni représentation : le recours, la demande de révision, le droit de savoir. Le texte ne supprime pas ce droit : il le déplace vers un endroit où il n'y a personne à qui le demander.
 
 ## Ce qu'il faut retenir
 

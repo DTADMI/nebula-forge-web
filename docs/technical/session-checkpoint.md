@@ -108,7 +108,16 @@ entre ces vingt-sept notes.
   le premier paradis fiscal est un traite, *Sociology of Islam* 2017) et
   `mythe-immigration-accueil-charite-maison-frontieres` (Ouganda : dotation de terre et droit au
   travail au lieu de l'hospitalite, *Land* 2022).
-  **Note C-39** : completee le 2026-11-12 sur autorisation explicite (bloc `Approfondir` / `Go deeper`
+  **Note C-39, analyse de fond (2026-11-12)** : le texte de premiere lecture a ete telecharge depuis
+  parl.ca et **compte mecaniquement** (520 686 caracteres). Corrections apportees a partir de ce
+  comptage : 358 articles (et non 361), « le ministre peut » 77 fois (et non 70), « est repere »
+  38 fois plus 6 variantes au pluriel (et non 49). Deux sections ajoutees : « Ce que le texte change,
+  clause par clause » (permis d'especes en peril soustraits a la Loi sur les textes reglementaires et
+  conditions « realisables » ; exemption des eaux navigables par arrete ministeriel ou decret ;
+  credits d'habitat dans la Loi sur les peches ; arbitrage et suspension du droit de greve ; CCSN
+  comme autorite responsable) et « Notre lecture : la certitude comme rapport social » (materielle,
+  decoloniale, anti-imperialiste, ecologique, humaniste).
+  **Note C-39 (bloc de profondeur)** : completee le 2026-11-12 sur autorisation explicite (bloc `Approfondir` / `Go deeper`
   sur la fiction juridique, avec le resume legislatif de la Bibliotheque du Parlement, le renvoi en
   comite du 8 octobre 2026, la fiche LEGISinfo et l'enonce concernant la Charte). Faits du texte
   verifies independamment : projet de loi reel, depose le 21 septembre 2026, plus de 240 pages.

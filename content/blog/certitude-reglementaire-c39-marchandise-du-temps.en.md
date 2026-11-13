@@ -3,15 +3,15 @@ id: certitude-reglementaire-c39-marchandise-du-temps
 order: 211
 title: "C-39: regulatory certainty is a commodity, and the state organises its market"
 titleEn: "C-39: regulatory certainty is a commodity, and the state organises its market"
-excerpt: "Bill C-39 runs to 361 sections and 246 pages. It says 'the Minister may' 70 times and 'is deemed' 49 times. These are not drafting details: those two formulas tell you who decides, and from what point a decision no longer has an author. Behind the promise of faster approvals lies a transfer of risk, from the proponent to populations, Indigenous nations and ecosystems."
-excerptEn: "Bill C-39 runs to 361 sections and 246 pages. It says 'the Minister may' 70 times and 'is deemed' 49 times. These are not drafting details: those two formulas tell you who decides, and from what point a decision no longer has an author. Behind the promise of faster approvals lies a transfer of risk, from the proponent to populations, Indigenous nations and ecosystems."
+excerpt: "Bill C-39 runs to 358 sections and more than 240 pages. It says 'the Minister may' 77 times and 'is deemed' 38 times, plus 6 plural variants. These are not drafting details: those two formulas tell you who decides, and from what point a decision no longer has an author. Behind the promise of faster approvals lies a transfer of risk, from the proponent to populations, Indigenous nations and ecosystems."
+excerptEn: "Bill C-39 runs to 358 sections and more than 240 pages. It says 'the Minister may' 77 times and 'is deemed' 38 times, plus 6 plural variants. These are not drafting details: those two formulas tell you who decides, and from what point a decision no longer has an author. Behind the promise of faster approvals lies a transfer of risk, from the proponent to populations, Indigenous nations and ecosystems."
 category: Démocratie & Société
 date: 2026-11-12
 status: published
 slug: certitude-reglementaire-c39-marchandise-du-temps
 ---
 
-On 21 September 2026, the federal government tabled a text of **361 sections**. It says "the Minister may" 70 times and "is deemed" 49 times ([full text, first reading](https://www.parl.ca/Content/Bills/451/Government/C-39/C-39_1/C-39_1.PDF)). These are not drafting tics.
+On 21 September 2026, the federal government tabled a text of **358 sections**. It says "the Minister may" 77 times and "is deemed" 38 times, plus 6 plural variants ([full text, first reading](https://www.parl.ca/Content/Bills/451/Government/C-39/C-39_1/C-39_1.PDF)). These are not drafting tics.
 
 "The Minister may" tells you who decides. "Is deemed" tells you from what moment the decision has no author left. Everything else in the bill, including the parts that genuinely protect workers, reads in the light of those two formulas.
 
@@ -96,6 +96,34 @@ A La Presse column made the best conservative argument against this text, and it
 > As for the figures cited in this note - the frequency of "the Minister may" and "is deemed", the number of sections - they apply to the first-reading text tabled on 21 September 2026 and they are reproducible: search the phrases in the House PDF. A count is not an argument, but it shows where to look.
 >
 > - Library of Parliament, *Legislative Summary of Bill C-39*, 45-1 ([PDF](https://lop.parl.ca/staticfiles/PublicWebsite/Home/ResearchPublications/LegislativeSummaries/PDF/45-1/45-1-C39-E.pdf)); House of Commons, referral to the legislative committee after second reading on 8 October 2026 ([release](https://www.ourcommons.ca/DocumentViewer/en/45-1/CC39/news-release/14260258)); Senate of Canada, LEGISinfo C-39 (45-1) ([record](https://www.parl.ca/legisinfo/en/bill/45-1/c-39)); Department of Justice, Charter statement for Bill C-39 ([page](https://www.justice.gc.ca/fra/sjc-csj/pl/charte-charter/c39_1.html)).
+
+## 7. What the text changes, clause by clause
+
+Counts tell you where to look; clauses tell you what happens. Four mechanisms are enough to characterise the bill, and they are in the version tabled on 21 September 2026.
+
+**Endangered species leave publication.** Section 73 of the Species at Risk Act gains a subsection removing the permit from the *Statutory Instruments Act*, and a new section 73.1 requires the competent minister to consider the **feasibility** of the conditions attached to an agreement or permit. In other words: protection is not abolished, it becomes conditional on its convenience.
+
+**Navigable waters are exempted by order.** The minister may, by order, exempt in whole or in part rivers and other waters from sections 21 to 23 if convinced that the public interest would be served, and the Governor in Council may do the same by decree. An order is not a regulation: it does not follow the same path of scrutiny, and it does not leave the same trace.
+
+**Habitat becomes a tradable unit.** The Fisheries Act is amended to allow third parties to use **habitat credits**. Once harm can be offset by a credit bought elsewhere, the harm stops being a prohibition and becomes a transaction.
+
+**Labour moves to arbitration, and strike rights are suspended.** Part 3 frames bargaining in federally regulated sectors: special mediation, and suspension of the right to strike or lock out when the Board orders a binding method of settlement. Part 2 does the same in the maritime sector, referring disputes to the *Commercial Arbitration Act*, with factors to consider whose first is to "promote a commercial approach".
+
+Add an architectural shift: the **Canadian Nuclear Safety Commission** becomes the responsible authority for assessing certain projects. Civil nuclear power thus enters the accelerated regime, with its own regulator as the counter.
+
+## 8. Our reading: certainty as a social relation
+
+Our standpoint is not procedural neutrality. It is materialist, decolonial, anti-imperialist, ecological and humanist, and the bill reads very well from there.
+
+**Materialist.** "Regulatory certainty" is a product: it is sold to those with capital at risk, and it is paid for by those with no budget to defend themselves. Approval time has become a commodity, and the price is settled in health risk, in land, in water and in lives. The **economic feasibility** test, which appears in the pipeline regime on the same footing as environmental obligations, is the exact point where a right stops being a right and becomes an adjustable variable: no protection is removed, each becomes negotiable.
+
+**Decolonial.** Section 35 of the Constitution Act, 1982 is mentioned twenty-four times, which is a lot, and that is precisely what must be examined. A mention is not a veto. Consultation is **coordinated** by the responsible authority, the timetable is set by it, and the power to designate a minister belongs to the Governor in Council. The text recognises rights and organises their calendar - which, in the history of Indigenous peoples in Canada, has always been the way of making them compatible with extraction.
+
+**Anti-imperialist.** The stated goal is to "eliminate obstacles to moving goods to global markets". That is not an energy transition policy, it is an export policy: the federal state becomes a facilitator, and locks the country into oil and gas dependence at the very moment that dependence is the problem. Decision-making sovereignty shifts toward proponents, and Indigenous sovereignty is invited to express itself within the deadline it is given.
+
+**Ecological.** Habitat turned into a credit, a species protected by a "feasible" condition, exemption by order: three ways of making nature disappear as a limit. An ecosystem has no budget, no lawyer and no lobby. That is what makes it available.
+
+**Humanist.** A decision without an author has no reasons, and a decision without reasons cannot be contested. Yet contestation is exactly what remains to those with neither capital nor representation: the remedy, the request for review, the right to know. The bill does not remove that right: it moves it to a place where there is no one to ask.
 
 ## What to remember
 
