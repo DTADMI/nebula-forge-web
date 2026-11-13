@@ -76,7 +76,7 @@ entre ces vingt-sept notes.
 - `docs/technical/blog-source-links-human-review.md` : registre des 403.
 
 ## Postes en attente
-- **File de posture : 16 notes restantes (111 au depart).** Vingt-deux notes traitees le 2026-11-12, chacune
+- **File de posture : 14 notes restantes (111 au depart).** Vingt-quatre notes traitees le 2026-11-12, chacune
   avec une source savante verifiee : `test-comme-arme-alphabetisation-exclusion-civique` (Kousser,
   Mamdani), `zones-grises-juridiques-detention-competence` (Anghie, Alexander, 13e amendement),
   `travail-enfants-chaine-approvisionnement` (filatures de soie de Nagano, DOI 10.3390/socsci2010023 ;

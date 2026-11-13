@@ -91,7 +91,7 @@ And **video games** repeat the structure in an almost pure form: a personal inve
 
 The lazy use of W.E.I.R.D. is to classify works into "Western" and "authentic", which produces two symmetrical errors.
 
-The first is to essentialise elsewhere. Talking about a "non-W.E.I.R.D. narrative" as a homogeneous block rebuilds the very category the acronym contested. The counter-examples one can cite, and which genuinely exist, are situated works: a Nigerian novel like Chinua Achebe's *Things Fall Apart* shows extended kinship, clan justice and a negotiated social order; contemporary Indigenous writing often works a cyclical temporality and a land that is not a backdrop. These are not examples of "authenticity": they are other historicities, as constructed as ours.
+The first is to essentialise elsewhere. Talking about a "non-W.E.I.R.D. narrative" as a homogeneous block rebuilds the very category the acronym contested. The counter-examples one can cite, and which genuinely exist, are situated works: a Nigerian novel like Chinua Achebe's *Things Fall Apart*, written in Nigeria in the late 1950s, shows extended kinship, clan justice and a negotiated social order; contemporary Indigenous writing often works a cyclical temporality and a land that is not a backdrop. These are not examples of "authenticity": they are other historicities, as constructed as ours.
 
 The second error is to believe the critique spares critical authors. A novel written against racism can reproduce a W.E.I.R.D. structure: an individual hero, a failing institution, an accessible morality. You see it in much activist fiction, and it is not a fault: it is the narrative material available.
 
