@@ -5,7 +5,7 @@ title: "Climat et nations autochtones : ce que les partis proposent vraiment"
 titleEn: "Climate and Indigenous nations: what the parties actually propose"
 excerpt: "Le 5 octobre 2026, le Québec vote. La campagne parlera de taxes et
   d'hôpitaux, mais deux dossiers décideront du siècle : la crise climatique et
-  les droits des 11 nations autochtones. Comparaison des programmes, mythes
+  les droits des 11 nations autochtones, dont les Inuit. Comparaison des programmes, mythes
   démontés, et les questions qu'aucun parti ne devrait pouvoir esquiver."
 excerptEn: "On October 5, 2026, Quebec votes. The campaign will talk about
   taxes and hospitals, but two files will decide the century: the climate
@@ -20,7 +20,7 @@ slug: elections-quebec-2026-climat-premieres-nations
 
 Le 5 octobre 2026, un bureau de vote ouvre quelque part au Québec. Dans un village, un aîné regarde l'urne sans s'en approcher : pour sa nation, voter ici serait reconnaître une autorité sur une terre jamais cédée. À quelques kilomètres, un autre électeur glisse son bulletin sans y penser, comme on règle une facture. Les deux décisions ne pèsent pas le même poids, et pourtant, ce jour-là, elles décideront du même siècle.
 
-Le 5 octobre 2026, le Québec vote. Les débats parleront de taxes, d'hôpitaux et de logements. Mais deux dossiers décideront du siècle, et ils occupent presque tout le silence de la campagne : la crise climatique et les droits des 11 nations autochtones.
+Le 5 octobre 2026, le Québec vote. Les débats parleront de taxes, d'hôpitaux et de logements. Mais deux dossiers décideront du siècle, et ils occupent presque tout le silence de la campagne : la crise climatique et les droits des 11 nations autochtones, dont les Inuit.
 
 Vous avez peut-être lu *Dune* : un empire extrait l'épice d'une planète, et les populations locales disparaissent du récit officiel. La comparaison n'est pas fortuite : la colonisation procède toujours ainsi.
 

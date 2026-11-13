@@ -9,7 +9,7 @@ excerpt: "Le 5 octobre 2026, le Québec vote. La campagne parlera de taxes et
   démontés, et les questions qu'aucun parti ne devrait pouvoir esquiver."
 excerptEn: "On October 5, 2026, Quebec votes. The campaign will talk about
   taxes and hospitals, but two files will decide the century: the climate
-  crisis and the rights of the 11 Indigenous nations. A comparison of the
+  crisis and the rights of the 11 Indigenous nations, including the Inuit. A comparison of the
   platforms, myths dismantled, and the questions no party should be able to
   dodge."
 category: Économie politique
@@ -20,7 +20,7 @@ slug: elections-quebec-2026-climat-premieres-nations
 
 On October 5, 2026, a polling station opens somewhere in Quebec. In a village, an Elder looks at the ballot box without approaching it: for his nation, voting here would mean recognising an authority over a land never ceded. A few kilometres away, another voter drops their ballot without thinking, the way one pays a bill. The two decisions do not weigh the same, and yet, that day, they will decide the same century.
 
-On October 5, 2026, Quebec votes. The debates will talk about taxes, hospitals and housing. But two files will decide the century, and they occupy almost all the silence of the campaign: the climate crisis and the rights of the 11 Indigenous nations.
+On October 5, 2026, Quebec votes. The debates will talk about taxes, hospitals and housing. But two files will decide the century, and they occupy almost all the silence of the campaign: the climate crisis and the rights of the 11 Indigenous nations, including the Inuit.
 
 You may have read *Dune*: an empire extracts spice from a planet, and the local populations disappear from the official narrative. The comparison is not accidental: colonisation always proceeds this way.
 

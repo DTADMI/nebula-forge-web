@@ -31,6 +31,10 @@ Three problems are documented. The basket is **arbitrary**: its composition foll
 
 Hence a known result: in expensive metropolitan areas, the absolute threshold massively underestimates the number of people in difficulty, not because the calculation is wrong, but because it does not measure the same needs.
 
+The strongest critique of the global threshold is not statistical but logical, and it is Indian. Sanjay Reddy and Thomas Pogge showed, in a text that became a reference, that the "dollar a day" line does not measure what it claims: it converts currencies at parity rates that do not reflect the price of necessary goods, it aggregates incompatible national baskets, and it makes the number of poor depend on the chosen line rather than on conditions of existence. Each revision of the global threshold changes the figure without a single person's circumstances changing.
+
+The geographic effect is well known: depending on the line retained, most people counted as poor shift between South Asia and sub-Saharan Africa. An indicator whose result depends on the convention rather than on the world is not a measurement: it is an instrument, and it serves whoever holds it.
+
 ## 3. The flaw specific to the relative threshold
 
 The relative threshold has the opposite weakness, and it must be named clearly to avoid a widespread misunderstanding: **it says nothing about the standard of living**. If all resources in a country fall by half, median income falls, the threshold falls, and relative poverty can stay **identical** - even though material conditions have collapsed.
@@ -84,4 +88,4 @@ Threshold, equivalence scale, indexation, housing cost: these are parameters, an
 
 ---
 
-**Sources**: poverty threshold, definitions and uses ([Wikipedia](https://en.wikipedia.org/wiki/Poverty_threshold)) · French page on the poverty line ([Wikipedia](https://fr.wikipedia.org/wiki/Seuil_de_pauvret%C3%A9)) · Multidimensional Poverty Index, dimensions and thresholds ([Wikipedia](https://en.wikipedia.org/wiki/Multidimensional_Poverty_Index)) · basic needs, definition and measurement ([Wikipedia](https://en.wikipedia.org/wiki/Basic_needs)) · deprivation indices, construction ([Wikipedia](https://en.wikipedia.org/wiki/Deprivation_index)) · poverty in Canada, official measures and income thresholds ([Wikipedia](https://en.wikipedia.org/wiki/Poverty_in_Canada)).
+**Sources**: poverty threshold, definitions and uses ([Wikipedia](https://en.wikipedia.org/wiki/Poverty_threshold)) · French page on the poverty line ([Wikipedia](https://fr.wikipedia.org/wiki/Seuil_de_pauvret%C3%A9)) · Multidimensional Poverty Index, dimensions and thresholds ([Wikipedia](https://en.wikipedia.org/wiki/Multidimensional_Poverty_Index)) · basic needs, definition and measurement ([Wikipedia](https://en.wikipedia.org/wiki/Basic_needs)) · deprivation indices, construction ([Wikipedia](https://en.wikipedia.org/wiki/Deprivation_index)) · poverty in Canada, official measures and income thresholds ([Wikipedia](https://en.wikipedia.org/wiki/Poverty_in_Canada)) · on the logical critique of the global threshold: Sanjay G. Reddy and Thomas Pogge, "How Not to Count the Poor", in *Debates on the Measurement of Global Poverty*, Oxford University Press, 2010 ([DOI 10.1093/acprof:oso/9780199558032.003.0003](https://doi.org/10.1093/acprof:oso/9780199558032.003.0003)).
