@@ -109,6 +109,14 @@ _(aucun sujet d'article en attente)_
 
 ## Done after this plan was written
 
+- ✅ `voter-sans-se-faire-avoir-promesses-regret-depolitisation` (2026-11-13), FR + EN, Démocratie &
+  Société. Le regret post-électoral traité comme information, pas comme naïveté : les trois sens de
+  « j'ai été trompé » (promesse non tenue, promesse tenue payée ailleurs, promesse qui n'en était pas
+  une), ce que la recherche dit des promesses (la plupart tenues, mais abandon sélectif des coûteuses,
+  Polimètre de l'Institut Savoie), le contrat sans juge, les faits québécois datés (5 octobre, 21
+  octobre, déficit 5,2 contre 6,3), la dépolitisation comme produit (participation 66,9 %, 18,5 % des
+  inscrits, confiance 16 %), une méthode en cinq gestes, un bloc de débunkage, et l'ancrage québécois.
+
 - ✅ `partielles-decembre-2026-centre-cout-gauche-scenarios` (2026-11-13), FR + EN, Démocratie &
   Société. Les partielles du 7 décembre 2026 (Laurier–Sainte-Marie, Rosemont–La Petite-Patrie,
   Saint-Hyacinthe–Bagot–Acton) : bilan Carney acte par acte (C-39 retour au travail, C-30 pesticides,
