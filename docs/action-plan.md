@@ -109,6 +109,14 @@ _(aucun sujet d'article en attente)_
 
 ## Done after this plan was written
 
+- **Les autotests des trois outils de sources sont executes par la suite de tests**
+  (2026-11-13). `match-source-dois.mjs`, `match-source-books.mjs` et
+  `check-source-links-live.mjs` decident si une adresse entre dans le corpus, ou si un lien
+  valide est declare mort. Leurs `--self-test` avaient ete lances a la main une fois et
+  jamais rejoues : un autotest que personne ne lance est une garde qui n'existe pas.
+  `tests/unit/source-tools-selftest.test.ts` les execute dans la suite unitaire, donc dans
+  le hook pre-commit et en CI, sans reseau.
+
 - ✅ `doge-quebecois-mini-usa-continuite-anticipation` (2026-11-13), FR + EN, Démocratie & Société.
   Le « DOGE québécois » comme débat réel et non comme insulte importée (Girard 2025, TVA 2026, QS
   2025), la continuité des textes (loi 9 sanctionnée le 2 avril 2026, loi 94 y compris les parents
