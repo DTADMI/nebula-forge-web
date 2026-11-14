@@ -16,6 +16,11 @@
  * CE QU'IL REFUSE, ET POURQUOI
  * - Une correspondance approximative : un DOI faux est pire qu'une entree sans lien,
  *   parce qu'il fait croire a une verification.
+ * - Un DOI dont le TYPE ne correspond pas a la citation : une entree qui cite un LIVRE
+ *   (titre en italique, sans guillemets) ne peut pas recevoir le DOI d'un article de
+ *   revue. Defaut trouve en verifiant a la main : « Zuboff, *L'Age du capitalisme de
+ *   surveillance* (2019) » avait recu le DOI d'un article de *Philosophie magazine*
+ *   portant le meme titre - le lecteur aurait cru que le DOI menait au livre.
  * - Un prefixe d'editeur inconnu : il peut designer un depot, une these ou un jeu de
  *   donnees, et le lecteur croirait a un article evalue par les pairs.
  * - Ecrire une adresse pour une entree dont le titre n'apparait pas dans le fichier :
@@ -30,6 +35,7 @@
  *    comme titre, donc un appariement impossible.
  *
  * usage:
+ *   node scripts/match-source-dois.mjs --self-test                 (verifie la decision, sans reseau)
  *   node scripts/match-source-dois.mjs --limit 40            (rapport seul)
  *   node scripts/match-source-dois.mjs --limit 40 --apply    (ecrit dans les notes)
  *   node scripts/match-source-dois.mjs --limit 40 --json /tmp/rapport.json
@@ -58,6 +64,21 @@ const LIMIT = Number(flag("--limit", 40));
 const MIN = Number(flag("--min", 0.95));
 const APPLY = args.includes("--apply");
 const JSON_OUT = args.includes("--json") ? flag("--json", null) : null;
+
+
+/**
+ * Decision d'acceptation, isolee pour etre testable sans reseau.
+ * C'est la seule partie du script qui peut faire entrer une adresse fausse dans le
+ * corpus : elle doit donc avoir son autotest, et pas seulement une relecture.
+ */
+export function decide({ score, yearOk, prefixOk, typeOk, hasMatch }, min = 0.95) {
+  if (!hasMatch) return { accepted: false, reason: "aucun resultat" };
+  if (score < min) return { accepted: false, reason: "titre different" };
+  if (!yearOk) return { accepted: false, reason: "annee incompatible" };
+  if (!prefixOk) return { accepted: false, reason: "prefixe inconnu" };
+  if (!typeOk) return { accepted: false, reason: "type incompatible" };
+  return { accepted: true, reason: "" };
+}
 
 const STOP = new Set(["the", "and", "of", "in", "on", "for", "a", "an", "to", "de", "la", "le", "les", "des", "du", "et", "en", "un", "une", "sur", "dans"]);
 
@@ -97,7 +118,7 @@ function prefixOf(doi) {
 }
 
 async function crossref(title, year) {
-  const url = `https://api.crossref.org/works?rows=3&select=DOI,title,author,issued,container-title&mailto=contact@nebulaforge.ca&query.bibliographic=${encodeURIComponent(title)}`;
+  const url = `https://api.crossref.org/works?rows=3&select=DOI,title,author,issued,container-title,type&mailto=contact@nebulaforge.ca&query.bibliographic=${encodeURIComponent(title)}`;
   await new Promise((resolve) => setTimeout(resolve, 220));
   let response = await fetch(url, { headers: { "User-Agent": "NebulaForge-source-check/1.0 (mailto:contact@nebulaforge.ca)" } });
   if (response.status === 429 || response.status >= 500) {
@@ -111,6 +132,7 @@ async function crossref(title, year) {
     title: item.title?.[0] ?? "",
     year: item.issued?.["date-parts"]?.[0]?.[0] ?? null,
     container: item["container-title"]?.[0] ?? "",
+    type: item.type ?? "",
   }));
 }
 
@@ -148,7 +170,10 @@ function applyToNotes(results) {
       const head = text.slice(0, marker + "**Sources**".length);
       const footer = text.slice(marker + "**Sources**".length);
       const target = parseSourceEntries(footer).find((candidate) => normalise(candidate).includes(normalise(result.title).slice(0, 40)));
-      if (!target || target.includes("doi.org")) continue;
+      // Un DOI deja ecrit en clair (« … , DOI 10.xxxx/yyy ») compte comme un lien :
+      // l'ignorer produisait un doublon, et parfois celui d'un AUTRE article ajoute a
+      // une entree qui citait deja le sien. Un doublon faux est pire qu'une absence.
+      if (!target || target.includes("doi.org") || /10\.\d{4,9}\/\S/u.test(target)) continue;
       const link = ` ([DOI ${result.match.doi}](https://doi.org/${result.match.doi}))`;
       const rebuilt = footer.replace(target, target + link);
       if (rebuilt === footer) continue;
@@ -160,7 +185,35 @@ function applyToNotes(results) {
   return { applied, touched };
 }
 
+
+function selfTest() {
+  const cases = [
+    ["titre identique, article, prefixe connu", { score: 1, yearOk: true, prefixOk: true, typeOk: true, hasMatch: true }, true],
+    ["livre cite, article retourne", { score: 1, yearOk: true, prefixOk: true, typeOk: false, hasMatch: true }, false],
+    ["annee decalee de 6 ans", { score: 1, yearOk: false, prefixOk: true, typeOk: true, hasMatch: true }, false],
+    ["prefixe de depot inconnu", { score: 1, yearOk: true, prefixOk: false, typeOk: true, hasMatch: true }, false],
+    ["titre trop different", { score: 0.8, yearOk: true, prefixOk: true, typeOk: true, hasMatch: true }, false],
+    ["aucun resultat Crossref", { score: 0, yearOk: true, prefixOk: true, typeOk: true, hasMatch: false }, false],
+  ];
+  let failures = 0;
+  for (const [name, input, expected] of cases) {
+    const { accepted } = decide(input);
+    const ok = accepted === expected;
+    if (!ok) failures += 1;
+    console.log(`${ok ? "ok  " : "FAIL"} ${name} : ${accepted ? "accepte" : "rejete"}`);
+  }
+  if (failures > 0) {
+    console.error(`autotest: ${failures} cas en echec`);
+    process.exit(1);
+  }
+  console.log("autotest: tous les cas passent");
+}
+
 async function main() {
+  if (args.includes("--self-test")) {
+    selfTest();
+    return;
+  }
   const candidates = candidateEntries();
   console.log(`entrees savantes sans lien : ${candidates.length}`);
 
@@ -174,8 +227,11 @@ async function main() {
     }
     const yearOk = candidate.year === null || best?.year == null || Math.abs(best.year - candidate.year) <= 1;
     const prefixOk = best ? KNOWN_PREFIXES.includes(prefixOf(best.doi)) : false;
-    const accepted = Boolean(best && best.score >= MIN && yearOk && prefixOk);
-    const reason = accepted ? "" : !best ? "aucun resultat" : best.score < MIN ? "titre different" : !yearOk ? "annee incompatible" : "prefixe inconnu";
+    // Une entree entre guillemets cite un article ; sans guillemets, un livre.
+    const entryIsArticle = /[«"“]/u.test(candidate.entry);
+    const matchIsArticle = best ? ["journal-article", "proceedings-article", "posted-content"].includes(best.type) : false;
+    const typeOk = best ? entryIsArticle === matchIsArticle : false;
+    const { accepted, reason } = decide({ score: best?.score ?? 0, yearOk, prefixOk, typeOk, hasMatch: Boolean(best) });
     results.push({ file: candidate.file, title: candidate.title, year: candidate.year, match: best, accepted, reason });
     console.log(`${accepted ? "OK  " : "--  "} ${(best?.score ?? 0).toFixed(2)} ${accepted ? best.doi : `(${reason})`} | ${candidate.title.slice(0, 58)}`);
   }

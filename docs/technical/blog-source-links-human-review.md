@@ -137,3 +137,45 @@ Deux pieges, consignes parce qu'ils se reproduiront :
 La methode reste **verifiante**, pas generative : aucune adresse n'est composee, aucune
 n'est proposee sur une ressemblance approximative. Les entrees qui ne passent pas
 restent sans lien, ce qui est l'etat honnete.
+
+## Candidats a relire : DOI proche, annee differente (2026-11-13)
+
+Le script `scripts/match-source-dois.mjs` refuse un DOI quand l'annee proposee par Crossref
+s'ecarte de plus d'un an de l'annee citee. Ce refus est correct dans la majorite des cas
+(un article de 2015 qui cite un livre de 2011 n'est PAS le livre), mais il masque des cas
+legitimes : reedition, chapitre d'ouvrage, traduction. Les 31 cas ci-dessous sont donc
+**a ouvrir a la main** ; aucun n'a ete lie automatiquement.
+
+| Note | Entree citee | Annee citee | DOI propose | Annee Crossref |
+| --- | --- | --- | --- | --- |
+| adultisme-enfantisme-oppression-enfants-droits | Childism: Confronting prejudice against children | 2011 | `10.1332/205316215x14291108802270` | 2015 |
+| aimer-les-mechants-cynisme-redemption | Les Bandits | 1969 | `10.3138/9781487599744-014` | 1955 |
+| amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques | Cold Intimacies: The Making of Emotional Capitalism | 2007 | `10.1016/j.emospa.2008.09.003` | 2009 |
+| amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques | Contradictions of Capital and Care | 2016 | `10.4324/9781003407027-23` | 2026 |
+| angles-morts-liberalisme-colonial-imperialisme | Point Four Program | 1949 | `10.4135/9781608717613.n702` | 2012 |
+| biais-fixation-statu-quo-couts-irrecuperables | Judgment under uncertainty: Heuristics and biases | 1974 | `10.1017/cbo9780511809477.002` | 1982 |
+| bien-banal-bonne-action-contenu-recit-humanite-mauvaise | MEAN WORLD SYNDROME | 1970 | `10.12987/9780300271324-013` | 2023 |
+| distillation-ia-hypocrisie-capitaliste-imperialiste | Do Artifacts Have Politics? | 1980 | `10.4324/9781315259697-21` | 2017 |
+| entraide-defaillance-systemique-benevoles-etat | Money‐Go‐Rounds: The Importance of Rotating Savings and Cr | 1995 | `10.1525/ae.1997.24.3.673` | 1997 |
+| faire-campagne-pas-exister-gauche-convaincre-agenda | Gandhi's Rise to Power: Indian Politics 1915-1922 | 1920 | `10.2307/1859188` | 1975 |
+| fausses-solutions-verdissage-capitalisme-vert | Marchandises fictives | 1944 | `10.4000/books.septentrion.6654` | 2013 |
+| imperialisme-guerre-pillage-domination | Les Damnés de la Terre | 1961 | `10.2307/40028250` | 1936 |
+| kinks-consentement-justice-sexualites-libres | The Prevalence of Paraphilic Interests and Behaviors in th | 2013 | `10.1080/00224499.2016.1139034` | 2016 |
+| lexique-concepts-mots-lutte | The dawn of everything | 1909 | `10.1111/1467-8322.12699` | 2022 |
+| mode-emploi-fiction-mal-lue-concentration-pouvoir-dystopie | Métavers | 1992 | `10.47854/4cav7c20` | 2026 |
+| monomythe-campbell-single-story-adichie-recits-universels | THE HERO PATTERN AND THE LIFE OF JESUS | 1976 | `10.1515/9780691234229-014` | 1991 |
+| monstres-decheance-nationalite-justice-punitive | Criminality and Economic Conditions | 1905 | `10.2307/3479669` | 1970 |
+| mythe-nature-humaine-egoisme-cooperation-altruisme | The Tragedy of the Commons | 1968 | `10.2307/jj.41379835.6` | 2013 |
+| paniques-morales-puritanisme-censure-sexualite | Do longitudinal studies support long-term relationships be | 1972 | `10.1098/rsos.200373` | 2020 |
+| pensee-essentialisante-xenophobie-ia | Robbers Cave Experiment | 1954 | `10.4135/9781412956253.n456` | 2007 |
+| performance-masculine-virilite-violence-narratif-sexualite | Man enough? Masculine discrepancy stress and intimate part | 2008 | `10.1016/j.paid.2014.04.021` | 2014 |
+| piliers-irrationalite-humaine-magie-dualisme-simplification | Maximally Intuitive, Minimally Evidenced: Universal cognit | 2014 | `10.31234/osf.io/aubem_v1` | 2022 |
+| pourquoi-voter-contre-ses-interets | Unions, Norms, and the Rise in U.S. Wage Inequality | 2011 | `10.4324/9780429499821-13` | 2018 |
+| pourquoi-voter-contre-ses-interets | Histoire et conscience de classe | 1923 | `10.1522/cla.lug.his` | 2004 |
+| pouvoirs-prives-ville-entreprise-cheque-repas | Admiral, the | 1904 | `10.1093/gmo/9781561592630.article.j741100` | 2003 |
+| programmes-gauche-comparaison-ce-quon-peut-reprendre | “Les jours heureux” | 1933 | `10.3917/hum.hs21.0102` | 2026 |
+| proliferation-recits-vengeance-art-tissu-social | The Culture Industry: Enlightenment as Mass Deception | 1944 | `10.1515/9780804788090-007` | 2020 |
+| proliferation-recits-vengeance-art-tissu-social | Make America Hate Again? The Politics of Vigilante Geriact | 1974 | `10.1080/01956051.2021.1957337` | 2021 |
+| rassembler-eduquer-organiser-echecs-mouvements-gauche | Educate, Agitate, Organize | 1942 | `10.1515/9780824858582-012` | 2017 |
+| rehabiliter-ne-pas-savoir | The Psychology of Curiosity: A Review and Reinterpretation | 1994 | `10.1093/oso/9780199257072.003.0006` | 2007 |
+| rehabiliter-ne-pas-savoir | Desirable difficulties | 1994 | `10.12968/sece.2018.14.7` | 2018 |
