@@ -124,6 +124,31 @@ fautives deja en ligne dans le lecteur audio (infobulles du suivi, de la selecti
 Pourquoi la date vit dans `lib/suivi.ts` et non dans la page : Next.js valide les exports d'une page et
 refuse un export inconnu. Le module separe rend la date testable sans casser le contrat de page.
 
+## Etat consolide de la session du 2026-11-13
+
+Cette passe a produit quatre notes, une page, six gardes et quatre outils de sources. L'etat
+complet, verifie a la fin de la session (pas au fil de l'eau) :
+
+| Poste | Etat verifie |
+| --- | --- |
+| Sujets d'articles | clos : quatre notes livrees (partielles du 7 decembre, regret post-electoral, « DOGE quebecois », W.E.I.R.D. dans Harry Potter) |
+| Page `/suivi` | en ligne, verifiee par requete sur l'URL de production, i18n FR/EN, maillage depuis les trois notes |
+| Gardes nouvelles | 5 : posture declarative verifiee, decoupage des entrees de sources, expiration de `/suivi` (90 j), accents FR de l'interface, accents partages entre 5 projets |
+| Accents dans les projets | NFW 21 chaines, quest-hunt-web 34, velvet-galaxy 2, pi-studio 2, gamehub 2 ; un test par projet |
+| Couverture des liens | **73,7 %** (1 581 / 2 144), contre 71,6 % en debut de session |
+| DOI ajoutes | 50 (40 par Crossref, 10 chapitres tranches a la main) |
+| Oeuvres ajoutees | 43 par Open Library (titre + oeuvre + auteur) |
+| Liens verifies en direct | DOI : 249 (131 ok, 116 proteges par les editeurs, **0 mort**) ; Wikipedia : 663 (**0 mort**) |
+| Outils de sources | 3, chacun avec `--self-test` **branche dans la suite unitaire** (`tests/unit/source-tools-selftest.test.ts`) |
+| Suite de tests | **368 tests**, 36 fichiers, verts ; `tsc` propre ; parite FR/EN 0 ecart ; posture 0 non appuyee |
+| Blocages | 35 liens en 403 editoriaux (navigateur humain) ; 266 liens Open Library non verifies (IP bloquee apres ~450 requetes) ; commits VoxForge non pousses (jamais demandes) |
+
+Les quatre outils de sources portent chacun un autotest sur leur fonction de decision, parce que
+c'est la seule partie capable de faire entrer une adresse fausse ou de faire declarer mort un lien
+valide. Trois defauts de ces outils ont ete trouves en les executant, pas en les relisant : un rate
+limit Crossref pris pour une absence de source (4 appariements au lieu de 42), un DOI de chapitre
+livre a une citation de livre (Zuboff), et un 403 pris pour un lien mort.
+
 ## Postes en attente
 - **Outil de posture fiabilise le 2026-11-12 (voie declarative).** L'audit ne lisait que du
   vocabulaire : une note correctement documentee etait comptee « sans exemple hors Occident » parce
