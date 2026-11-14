@@ -84,6 +84,7 @@ function collect() {
     for (const url of extractLinks(readFileSync(join(BLOG, file), "utf8"))) {
       if (ONLY === "doi" && !url.includes("doi.org")) continue;
       if (ONLY === "openlibrary" && !url.includes("openlibrary.org")) continue;
+      if (ONLY === "wikipedia" && !url.includes("wikipedia.org")) continue;
       urls.add(url.replace(/[.,;]+$/u, ""));
     }
   }
@@ -158,12 +159,32 @@ async function main() {
   console.log(`liens a verifier : ${urls.length} (filtre: ${ONLY})`);
 
   const results = [];
+  let consecutiveSilent = 0;
   for (const url of urls.slice(0, LIMIT)) {
     const code = await check(url);
     const state = classify(code);
+    // Une source injoignable n'est pas 266 liens morts. Open Library a bloque l'IP
+    // apres environ 450 requetes le 2026-11-13 ; le premier passage a rendu « muet »
+    // 266 fois, ce qui ressemble a un desastre et n'est qu'un blocage. On s'arrete et
+    // on le dit, au lieu de produire un rapport faux.
+    if (state === "muet") {
+      consecutiveSilent += 1;
+      if (consecutiveSilent >= 5) {
+        console.error(`\nSOURCE INJOIGNABLE : 5 echecs de connexion consecutifs sur ${new URL(url).host}.`);
+        console.error("Ce n'est pas un lien mort : verifier le reseau, ou attendre la fin d'un blocage par IP");
+        console.error("(Open Library bloque une IP apres un balayage massif - constate le 2026-11-13).");
+        process.exitCode = 2;
+        break;
+      }
+    } else {
+      consecutiveSilent = 0;
+    }
     results.push({ url, code, state });
     if (state !== "ok") console.log(`${state.padEnd(9)} ${String(code).padStart(3)} ${url}`);
-    await new Promise((resolve) => setTimeout(resolve, 150));
+    // Open Library limite le debit et repond 429 : sans pause plus longue, le 429 est
+    // classe « protege » et masque un eventuel lien mort. La pause est donc adaptee au
+    // domaine, pas constante.
+    await new Promise((resolve) => setTimeout(resolve, url.includes("openlibrary.org") ? 450 : 150));
   }
 
   const counts = results.reduce((acc, item) => ({ ...acc, [item.state]: (acc[item.state] ?? 0) + 1 }), {});

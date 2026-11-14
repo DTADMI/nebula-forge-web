@@ -214,3 +214,24 @@ Piege d'extraction, lui aussi corrige : les DOI Elsevier contiennent des parenth
 (`10.1016/0030-5073(76)90005-2`). Couper l'URL a la premiere parenthese fermante
 fabriquait de faux 404, et un faux 404 fait supprimer un lien valide. L'extracteur
 respecte desormais les parentheses equilibrees, et l'autotest le verifie.
+
+## Wikipédia verifie, Open Library bloque (2026-11-13)
+
+**Wikipédia : 663 liens verifies, 663 accessibles, aucun mort.** C'est le domaine le plus
+cite du corpus (557 liens anglais + 106 francais) et le plus stable.
+
+**Open Library : verification impossible ce jour.** Les 266 liens d'oeuvres n'ont pas pu
+etre testes : apres environ 450 requetes en une session (recherches + lectures d'oeuvres),
+le service **refuse la connexion depuis cette IP** (port 443, connexion refusee ; l'API
+repondait encore une heure plus tot). Ce n'est pas un lien mort, c'est un blocage.
+
+Deux consequences tirees, et appliquees :
+
+1. **Le script s'arrete et le dit.** Le premier passage a rendu « muet » 266 fois, ce qui
+   ressemble a un desastre et n'est qu'un blocage. Cinq echecs de connexion consecutifs
+   declenchent desormais un arret avec un message explicite et un code de sortie 2, au lieu
+   d'un rapport faux.
+2. **Une pause adaptee au domaine** (450 ms pour Open Library, 150 ms ailleurs) est deja en
+   place. Elle ne suffit pas pour un balayage de 266 oeuvres : la verification des liens
+   Open Library doit se faire **par petits lots espaces**, ou depuis une autre origine
+   reseau. A refaire, donc, sans conclure quoi que ce soit sur ces 266 liens.
