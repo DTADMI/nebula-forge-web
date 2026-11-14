@@ -187,3 +187,30 @@ Un compte rendu, une notice d'encyclopedie et un chapitre homonyme portent le me
 que l'oeuvre citee avec une autre annee ; seul un lecteur sait que « Books Abroad, 1936 »
 n'est pas Fanon. La regle qui en decoule est deja dans les outils : annees et type doivent
 concorder, et le doute se tranche a la main, jamais en baissant le seuil.
+
+## Verification en direct des liens (2026-11-13)
+
+`scripts/check-source-links-live.mjs` verifie que les liens du corpus **repondent
+encore**. Mesure du jour sur les **249 DOI** :
+
+| Etat | Nombre | Sens |
+| --- | --- | --- |
+| `ok` (200, 202, 3xx) | 131 | accessible |
+| `protocole` (`ok` ci-dessus) | - | - |
+| `protege` (401, 403, 429) | 116 | l'editeur bloque les robots (Elsevier, Wiley, Taylor & Francis, Cairn, Sage) |
+| `mort` / `muet` | 2, puis 0 apres verification | faux positifs : un 500 passager et un delai depasse |
+
+Aucun lien mort : les deux alertes etaient des incidents transitoires, verifies a la main
+(le premier repondait 200, le second 304). Deux enseignements en sont tires, et tous deux
+sont dans le script :
+
+1. **Un 403 n'est pas un lien mort.** Confondre les deux ferait supprimer des liens
+   valides, ou faire croire a une verification qui n'a pas eu lieu. Trois etats sont donc
+   distingues : `ok`, `protege`, `mort`.
+2. **Un 5xx ou un delai depasse n'est pas une disparition.** Le script reessaie une fois
+   avant de conclure ; sans ce reessai, il aurait fait retirer deux DOI valides.
+
+Piege d'extraction, lui aussi corrige : les DOI Elsevier contiennent des parentheses
+(`10.1016/0030-5073(76)90005-2`). Couper l'URL a la premiere parenthese fermante
+fabriquait de faux 404, et un faux 404 fait supprimer un lien valide. L'extracteur
+respecte desormais les parentheses equilibrees, et l'autotest le verifie.
