@@ -140,71 +140,50 @@ restent sans lien, ce qui est l'etat honnete.
 
 ## Candidats a relire : DOI proche, annee differente (2026-11-13)
 
-Le script `scripts/match-source-dois.mjs` refuse un DOI quand l'annee proposee par Crossref
-s'ecarte de plus d'un an de l'annee citee. Ce refus est correct dans la majorite des cas
-(un article de 2015 qui cite un livre de 2011 n'est PAS le livre), mais il masque des cas
-legitimes : reedition, chapitre d'ouvrage, traduction. Les 31 cas ci-dessous sont donc
-**a ouvrir a la main** ; aucun n'a ete lie automatiquement.
+Les 31 candidats ont ete **examines un par un** le 2026-11-13. Le tableau ci-dessous est
+conserve comme trace : il montre ce que la machine avait propose, et ce qu'une lecture a
+decide. Les liens acceptes portent la mention `chapitre` ou `edition en ligne`, parce que
+le DOI pointe vers une **reeedition du meme texte**, pas vers l'edition citee : le lecteur
+doit voir la difference.
 
-| Note | Entree citee | Annee citee | DOI propose | Annee Crossref |
-| --- | --- | --- | --- | --- |
-| adultisme-enfantisme-oppression-enfants-droits | Childism: Confronting prejudice against children | 2011 | `10.1332/205316215x14291108802270` | 2015 |
-| aimer-les-mechants-cynisme-redemption | Les Bandits | 1969 | `10.3138/9781487599744-014` | 1955 |
-| amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques | Cold Intimacies: The Making of Emotional Capitalism | 2007 | `10.1016/j.emospa.2008.09.003` | 2009 |
-| amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques | Contradictions of Capital and Care | 2016 | `10.4324/9781003407027-23` | 2026 |
-| angles-morts-liberalisme-colonial-imperialisme | Point Four Program | 1949 | `10.4135/9781608717613.n702` | 2012 |
-| biais-fixation-statu-quo-couts-irrecuperables | Judgment under uncertainty: Heuristics and biases | 1974 | `10.1017/cbo9780511809477.002` | 1982 |
-| bien-banal-bonne-action-contenu-recit-humanite-mauvaise | MEAN WORLD SYNDROME | 1970 | `10.12987/9780300271324-013` | 2023 |
-| distillation-ia-hypocrisie-capitaliste-imperialiste | Do Artifacts Have Politics? | 1980 | `10.4324/9781315259697-21` | 2017 |
-| entraide-defaillance-systemique-benevoles-etat | Money‐Go‐Rounds: The Importance of Rotating Savings and Cr | 1995 | `10.1525/ae.1997.24.3.673` | 1997 |
-| faire-campagne-pas-exister-gauche-convaincre-agenda | Gandhi's Rise to Power: Indian Politics 1915-1922 | 1920 | `10.2307/1859188` | 1975 |
-| fausses-solutions-verdissage-capitalisme-vert | Marchandises fictives | 1944 | `10.4000/books.septentrion.6654` | 2013 |
-| imperialisme-guerre-pillage-domination | Les Damnés de la Terre | 1961 | `10.2307/40028250` | 1936 |
-| kinks-consentement-justice-sexualites-libres | The Prevalence of Paraphilic Interests and Behaviors in th | 2013 | `10.1080/00224499.2016.1139034` | 2016 |
-| lexique-concepts-mots-lutte | The dawn of everything | 1909 | `10.1111/1467-8322.12699` | 2022 |
-| mode-emploi-fiction-mal-lue-concentration-pouvoir-dystopie | Métavers | 1992 | `10.47854/4cav7c20` | 2026 |
-| monomythe-campbell-single-story-adichie-recits-universels | THE HERO PATTERN AND THE LIFE OF JESUS | 1976 | `10.1515/9780691234229-014` | 1991 |
-| monstres-decheance-nationalite-justice-punitive | Criminality and Economic Conditions | 1905 | `10.2307/3479669` | 1970 |
-| mythe-nature-humaine-egoisme-cooperation-altruisme | The Tragedy of the Commons | 1968 | `10.2307/jj.41379835.6` | 2013 |
-| paniques-morales-puritanisme-censure-sexualite | Do longitudinal studies support long-term relationships be | 1972 | `10.1098/rsos.200373` | 2020 |
-| pensee-essentialisante-xenophobie-ia | Robbers Cave Experiment | 1954 | `10.4135/9781412956253.n456` | 2007 |
-| performance-masculine-virilite-violence-narratif-sexualite | Man enough? Masculine discrepancy stress and intimate part | 2008 | `10.1016/j.paid.2014.04.021` | 2014 |
-| piliers-irrationalite-humaine-magie-dualisme-simplification | Maximally Intuitive, Minimally Evidenced: Universal cognit | 2014 | `10.31234/osf.io/aubem_v1` | 2022 |
-| pourquoi-voter-contre-ses-interets | Unions, Norms, and the Rise in U.S. Wage Inequality | 2011 | `10.4324/9780429499821-13` | 2018 |
-| pourquoi-voter-contre-ses-interets | Histoire et conscience de classe | 1923 | `10.1522/cla.lug.his` | 2004 |
-| pouvoirs-prives-ville-entreprise-cheque-repas | Admiral, the | 1904 | `10.1093/gmo/9781561592630.article.j741100` | 2003 |
-| programmes-gauche-comparaison-ce-quon-peut-reprendre | “Les jours heureux” | 1933 | `10.3917/hum.hs21.0102` | 2026 |
-| proliferation-recits-vengeance-art-tissu-social | The Culture Industry: Enlightenment as Mass Deception | 1944 | `10.1515/9780804788090-007` | 2020 |
-| proliferation-recits-vengeance-art-tissu-social | Make America Hate Again? The Politics of Vigilante Geriact | 1974 | `10.1080/01956051.2021.1957337` | 2021 |
-| rassembler-eduquer-organiser-echecs-mouvements-gauche | Educate, Agitate, Organize | 1942 | `10.1515/9780824858582-012` | 2017 |
-| rehabiliter-ne-pas-savoir | The Psychology of Curiosity: A Review and Reinterpretation | 1994 | `10.1093/oso/9780199257072.003.0006` | 2007 |
-| rehabiliter-ne-pas-savoir | Desirable difficulties | 1994 | `10.12968/sece.2018.14.7` | 2018 |
+**10 acceptes**, 21 rejetes.
 
-## Appariement des livres par Open Library (2026-11-13)
+| Note | Entree citee | Annee citee | DOI | Annee Crossref | Decision |
+| --- | --- | --- | --- | --- | --- |
+| adultisme-enfantisme-oppression-enfants-droits | Childism: Confronting prejudice against children | 2011 | `10.1332/205316215x14291108802270` | 2015 | rejete - compte rendu du livre, pas le livre |
+| aimer-les-mechants-cynisme-redemption | Les Bandits | 1969 | `10.3138/9781487599744-014` | 1955 | rejete - autre texte portant le meme titre |
+| amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques | Cold Intimacies: The Making of Emotional Capitalism | 2007 | `10.1016/j.emospa.2008.09.003` | 2009 | rejete - compte rendu du livre, pas le livre |
+| amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques | Contradictions of Capital and Care | 2016 | `10.4324/9781003407027-23` | 2026 | accepte (chapitre) |
+| angles-morts-liberalisme-colonial-imperialisme | Point Four Program | 1949 | `10.4135/9781608717613.n702` | 2012 | rejete - notice d'encyclopedie, pas la source |
+| biais-fixation-statu-quo-couts-irrecuperables | Judgment under uncertainty: Heuristics and biases | 1974 | `10.1017/cbo9780511809477.002` | 1982 | accepte (chapitre) |
+| bien-banal-bonne-action-contenu-recit-humanite-mauvaise | MEAN WORLD SYNDROME | 1970 | `10.12987/9780300271324-013` | 2023 | rejete - texte sur le sujet, pas l'etude citee |
+| distillation-ia-hypocrisie-capitaliste-imperialiste | Do Artifacts Have Politics? | 1980 | `10.4324/9781315259697-21` | 2017 | accepte (chapitre) |
+| entraide-defaillance-systemique-benevoles-etat | Money‐Go‐Rounds: The Importance of Rotating Savings  | 1995 | `10.1525/ae.1997.24.3.673` | 1997 | rejete - article d'une autre annee, titre voisin |
+| faire-campagne-pas-exister-gauche-convaincre-agenda | Gandhi's Rise to Power: Indian Politics 1915-1922 | 1920 | `10.2307/1859188` | 1975 | rejete - compte rendu, pas l'ouvrage |
+| fausses-solutions-verdissage-capitalisme-vert | Marchandises fictives | 1944 | `10.4000/books.septentrion.6654` | 2013 | rejete - commentaire d'un autre auteur |
+| imperialisme-guerre-pillage-domination | Les Damnés de la Terre | 1961 | `10.2307/40028250` | 1936 | rejete - compte rendu de 1936, pas Fanon |
+| kinks-consentement-justice-sexualites-libres | The Prevalence of Paraphilic Interests and Behaviors | 2013 | `10.1080/00224499.2016.1139034` | 2016 | rejete - article posterieur, autre etude |
+| lexique-concepts-mots-lutte | The dawn of everything | 1909 | `10.1111/1467-8322.12699` | 2022 | rejete - compte rendu du livre, pas le livre |
+| mode-emploi-fiction-mal-lue-concentration-pouvoir-dystopie | Métavers | 1992 | `10.47854/4cav7c20` | 2026 | rejete - article posterieur sur le terme |
+| monomythe-campbell-single-story-adichie-recits-universels | THE HERO PATTERN AND THE LIFE OF JESUS | 1976 | `10.1515/9780691234229-014` | 1991 | accepte (chapitre) |
+| monstres-decheance-nationalite-justice-punitive | Criminality and Economic Conditions | 1905 | `10.2307/3479669` | 1970 | rejete - compte rendu, pas l'ouvrage |
+| mythe-nature-humaine-egoisme-cooperation-altruisme | The Tragedy of the Commons | 1968 | `10.2307/jj.41379835.6` | 2013 | accepte (chapitre) |
+| paniques-morales-puritanisme-censure-sexualite | Do longitudinal studies support long-term relationsh | 1972 | `10.1098/rsos.200373` | 2020 | rejete - article posterieur, autre etude |
+| pensee-essentialisante-xenophobie-ia | Robbers Cave Experiment | 1954 | `10.4135/9781412956253.n456` | 2007 | rejete - notice d'encyclopedie, pas l'etude |
+| performance-masculine-virilite-violence-narratif-sexualite | Man enough? Masculine discrepancy stress and intimat | 2008 | `10.1016/j.paid.2014.04.021` | 2014 | rejete - article posterieur, autre etude |
+| piliers-irrationalite-humaine-magie-dualisme-simplification | Maximally Intuitive, Minimally Evidenced: Universal  | 2014 | `10.31234/osf.io/aubem_v1` | 2022 | rejete - preprint posterieur, version non relue |
+| pourquoi-voter-contre-ses-interets | Unions, Norms, and the Rise in U.S. Wage Inequality | 2011 | `10.4324/9780429499821-13` | 2018 | accepte (chapitre) |
+| pourquoi-voter-contre-ses-interets | Histoire et conscience de classe | 1923 | `10.1522/cla.lug.his` | 2004 | accepte (edition en ligne) |
+| pouvoirs-prives-ville-entreprise-cheque-repas | Admiral, the | 1904 | `10.1093/gmo/9781561592630.article.j741100` | 2003 | rejete - notice musicale sans rapport |
+| programmes-gauche-comparaison-ce-quon-peut-reprendre | “Les jours heureux” | 1933 | `10.3917/hum.hs21.0102` | 2026 | rejete - article de presse posterieur |
+| proliferation-recits-vengeance-art-tissu-social | The Culture Industry: Enlightenment as Mass Deceptio | 1944 | `10.1515/9780804788090-007` | 2020 | accepte (chapitre) |
+| proliferation-recits-vengeance-art-tissu-social | Make America Hate Again? The Politics of Vigilante G | 1974 | `10.1080/01956051.2021.1957337` | 2021 | rejete - article posterieur, autre etude |
+| rassembler-eduquer-organiser-echecs-mouvements-gauche | Educate, Agitate, Organize | 1942 | `10.1515/9780824858582-012` | 2017 | rejete - chapitre homonyme d'un autre ouvrage |
+| rehabiliter-ne-pas-savoir | The Psychology of Curiosity: A Review and Reinterpre | 1994 | `10.1093/oso/9780199257072.003.0006` | 2007 | accepte (chapitre) |
+| rehabiliter-ne-pas-savoir | Desirable difficulties | 1994 | `10.12968/sece.2018.14.7` | 2018 | rejete - article posterieur, autre etude |
 
-La veine Crossref etant epuisee sur les articles, les entrees restantes sont
-massivement des **livres**. `scripts/match-source-books.mjs` interroge Open Library,
-mais **verifie deux fois** : la recherche par titre, puis la lecture de l'oeuvre
-elle-meme (`/works/OL...W.json`), dont le titre et la date servent de confirmation.
-
-Trois conditions, et pas une :
-
-1. le **titre** correspond, dans la recherche ET dans la lecture de l'oeuvre ;
-2. l'**auteur** cite figure parmi les auteurs retournes - c'est le discriminant le plus
-   sur quand deux ouvrages portent le meme titre ;
-3. l'entree n'est **pas un article, un rapport ou une page web**.
-
-La troisieme condition vient d'un defaut trouve en relisant le premier lot, qui n'avait
-que les deux premieres : une entree **sans guillemets** n'est pas forcement un livre.
-« Bartlett, *Starve the Beast* (Independent Review, 2007) » est un ARTICLE, et « Caisse
-des Depots, *Rapport du fonds d'epargne* (2025) » un RAPPORT ; les deux avaient recu un
-lien Open Library. Le premier lot a donc ete **annule** (`git checkout`), les regles
-resserrees, et le lot refait.
-
-Lot verifie : **43 oeuvres** dans 8 notes (FR et EN), couverture a **73,5 %**
-(1575/2144). Une oeuvre sans date n'est acceptee que si le titre compte au moins trois
-mots significatifs : sans date, un titre court peut designer plusieurs ouvrages.
-
-Piege technique : l'API de recherche d'Open Library **ignore le sous-titre**. Chercher
-« Childism: Confronting Prejudice Against Children » ne rend rien, « Childism » rend
-l'oeuvre. Les titres sont donc compares sur leur partie principale, des deux cotes.
+Les rejets ne sont pas des echecs du script : ils montrent ce qu'il **ne peut pas** voir.
+Un compte rendu, une notice d'encyclopedie et un chapitre homonyme portent le meme titre
+que l'oeuvre citee avec une autre annee ; seul un lecteur sait que « Books Abroad, 1936 »
+n'est pas Fanon. La regle qui en decoule est deja dans les outils : annees et type doivent
+concorder, et le doute se tranche a la main, jamais en baissant le seuil.
