@@ -144,4 +144,4 @@ Alors, faut-il cesser de remercier, de célébrer, d'admirer ? Non. Il faut **é
 14. Caruso & Dennett (2021), *Just Deserts: Debating Free Will*, Polity. ISBN 978-1509536556.
 15. Pereboom, Derk (2014), *Free Will, Agency, and Meaning in Life*, Oxford University Press ; Caruso, Gregg (2021), *Rejecting Retributivism*.
 16. Zehr, Howard (1990), *Changing Lenses: A New Focus for Crime and Justice*, Herald Press. ISBN 978-0836135121.
-17. Bi Sheng, caractère mobile en céramique (Chine, vers 1040, dynastie Song ; décrit par Shen Kuo en 1088) : histoire de l'imprimerie et des inventions multiples.
+17. Bi Sheng, caractère mobile en céramique (Chine, vers 1040, dynastie Song ; décrit par Shen Kuo en 1088) : histoire de l'imprimerie et des inventions multiples. ([DOI 10.2307/2142320](https://doi.org/10.2307/2142320))

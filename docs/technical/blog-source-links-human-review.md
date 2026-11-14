@@ -106,3 +106,34 @@ aucun catalogue interrogeable (articles anciens sans DOI indexé, série de
 presse québécoise de 2026), soit l'entrée ne désigne pas un document unique
 (« analyses de l'expérience du Kansas », « études sur la mobilité »). Y poser
 un lien serait une invention, pas une citation.
+
+## Appariement automatique par DOI (2026-11-13)
+
+Le poste « couverture des liens » etait mene a la main, environ deux entrees par passe.
+Une part importante des entrees restantes sont des **articles savants sans lien** : leur
+adresse n'a pas besoin d'etre devinee, elle se **verifie**. Crossref expose une recherche
+bibliographique ; le script `scripts/match-source-dois.mjs` interroge l'API, compare le
+titre retourne au titre cite et n'accepte un DOI que si trois conditions tiennent :
+
+1. **similarite >= 0,95** sur les mots du titre (Jaccard, sans accents ni mots vides) ;
+2. **annee compatible** (ecart maximal d'un an) ;
+3. **prefixe d'editeur academique connu** - un prefixe inconnu peut designer un depot,
+   une these ou un jeu de donnees, et le lecteur croirait a un article evalue par les pairs.
+
+Premier passage : **40 DOI appliques dans 37 notes**, couverture passee de 71,6 % a
+**73,0 %** (1566/2144), sans une seule adresse inventee. Deux appariements ont ete
+refuses pour prefixe inconnu (`10.64590`, `10.64137`) et le restent : ils sont a ouvrir a
+la main.
+
+Deux pieges, consignes parce qu'ils se reproduiront :
+
+- **Sans pause entre les requetes, Crossref repond 429** et le script lisait « aucun
+  resultat » : 4 appariements sur 301 au lieu de 42. Un rate limit ressemblait a une
+  absence de source. Le script fait desormais une pause de 220 ms et reessaie une fois.
+- **Le corpus met le titre de l'ARTICLE entre guillemets et la REVUE en italique.**
+  Prendre le premier italique ramenait « Journal of Experimental Social Psychology »
+  comme titre, donc un appariement impossible.
+
+La methode reste **verifiante**, pas generative : aucune adresse n'est composee, aucune
+n'est proposee sur une ressemblance approximative. Les entrees qui ne passent pas
+restent sans lien, ce qui est l'etat honnete.

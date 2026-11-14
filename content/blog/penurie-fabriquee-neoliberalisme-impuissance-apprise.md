@@ -184,4 +184,4 @@ La leçon inverse est connue depuis 2016 sous une forme étonnamment encouragean
 9. Fisher, Mark (2009), *Capitalist Realism: Is There No Alternative?*, Zero Books. ISBN 978-1846943171.
 10. Bantoustans d'Afrique du Sud : concentration forcée de la population noire sur près de 13 % du sol, lois de passe et main-d'œuvre bon marché (South African History Online ; MDPI, 2025).
 
-<!-- Fin de la note. Les faits sur la conditionnalité et la traduction du modèle animal sont signalés comme débattus dans le corps, conformément à NF-BLOG-007. -->
+<!-- Fin de la note. Les faits sur la conditionnalité et la traduction du modèle animal sont signalés comme débattus dans le corps, conformément à NF-BLOG-007. --> ([DOI 10.1126/science.1238041](https://doi.org/10.1126/science.1238041))

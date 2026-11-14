@@ -160,4 +160,4 @@ The opposite lesson has been known since 2016 in a surprisingly encouraging form
 7. Harvey, David (2005), *A Brief History of Neoliberalism*, Oxford University Press. ISBN 978-0199283262.
 8. Klein, Naomi (2007), *The Shock Doctrine: The Rise of Disaster Capitalism*, Knopf. ISBN 978-0312427993.
 9. Fisher, Mark (2009), *Capitalist Realism: Is There No Alternative?*, Zero Books. ISBN 978-1846943171.
-10. South African bantustans: forced concentration of the black population on nearly 13% of the land, pass laws and cheap labour (South African History Online; MDPI, 2025).
+10. South African bantustans: forced concentration of the black population on nearly 13% of the land, pass laws and cheap labour (South African History Online; MDPI, 2025). ([DOI 10.1126/science.1238041](https://doi.org/10.1126/science.1238041))

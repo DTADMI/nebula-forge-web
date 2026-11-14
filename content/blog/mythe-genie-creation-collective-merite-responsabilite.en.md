@@ -123,4 +123,4 @@ So, should we stop thanking, celebrating, admiring? No. We should **widen the ph
 14. Caruso & Dennett (2021), *Just Deserts: Debating Free Will*, Polity. ISBN 978-1509536556.
 15. Pereboom, Derk (2014), *Free Will, Agency, and Meaning in Life*, Oxford University Press; Caruso, Gregg (2021), *Rejecting Retributivism*.
 16. Zehr, Howard (1990), *Changing Lenses: A New Focus for Crime and Justice*, Herald Press. ISBN 978-0836135121.
-17. Bi Sheng, ceramic movable type (China, around 1040, Song dynasty; described by Shen Kuo in 1088): history of printing and multiple invention.
+17. Bi Sheng, ceramic movable type (China, around 1040, Song dynasty; described by Shen Kuo in 1088): history of printing and multiple invention. ([DOI 10.2307/2142320](https://doi.org/10.2307/2142320))
