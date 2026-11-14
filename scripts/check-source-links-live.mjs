@@ -4,19 +4,19 @@
  *
  * POURQUOI CE SCRIPT EXISTE (2026-11-13)
  * Le corpus porte 1 734 liens uniques. Une passe d'ecriture verifie qu'un lien existe
- * au moment ou on l'ajoute (Crossref, Open Library) ; rien ne verifie qu'il repond
- * encore six mois plus tard. Un DOI mort est pire qu'une entree sans lien, parce qu'il
+ * au moment ou on l'ajoute (Crossref, Open Library) ; rien ne verifie qu'il répond
+ * encore six mois plus tard. Un DOI mort est pire qu'une entrée sans lien, parce qu'il
  * a l'apparence d'une preuve et renvoie une erreur.
  *
- * TROIS ETATS, PAS DEUX - ET C'EST LE POINT
- * Un 403 n'est pas un lien mort : c'est un editeur qui refuse les robots (Taylor &
+ * TROIS ÉTATS, PAS DEUX - ET C'EST LE POINT
+ * Un 403 n'est pas un lien mort : c'est un éditeur qui refuse les robots (Taylor &
  * Francis, Cairn, JSTOR, Elsevier le font massivement). Confondre les deux ferait
  * supprimer des liens parfaitement valides, ou pire, faire croire a une verification
  * qui n'a pas eu lieu. Le script distingue donc :
  *   - ok        : 200, 202, 3xx ;
- *   - protege   : 401, 403, 429 - le lien existe, l'acces est filtre ;
- *   - mort      : 404, 410, 500+ repete - a verifier a la main, puis a retirer ;
- *   - muet      : pas de reponse (delai depasse).
+ *   - protégé   : 401, 403, 429 - le lien existe, l'acces est filtre ;
+ *   - mort      : 404, 410, 500+ répété - a vérifier a la main, puis a retirer ;
+ *   - muet      : pas de réponse (delai depasse).
  *
  * Mesure du 2026-11-13 sur les 85 DOI ajoutes dans la session : 32 en 200, 3 en 202,
  * 50 en 403, ZERO en 404. Les liens ajoutes resolvent tous.
@@ -42,16 +42,16 @@ const JSON_OUT = args.includes("--json") ? flag("--json", null) : null;
 /** Classe un code HTTP. Fonction pure : elle a son autotest, sans reseau. */
 export function classify(code) {
   if (code >= 200 && code < 400) return "ok";
-  if (code === 401 || code === 403 || code === 429) return "protege";
+  if (code === 401 || code === 403 || code === 429) return "protégé";
   if (code === 404 || code === 410 || code >= 500) return "mort";
   if (code === 0 || code === 408) return "muet";
-  return "a_verifier";
+  return "indetermine";
 }
 
 /**
  * Extrait les destinations de liens markdown en respectant les PARENTHESES
  * EQUILIBREES. Les DOI Elsevier en contiennent (« 10.1016/0030-5073(76)90005-2 ») :
- * couper a la premiere parenthese fermante fabriquait de faux 404 lors du premier
+ * couper a la première parenthèse fermante fabriquait de faux 404 lors du premier
  * essai de verification, et un faux 404 fait supprimer un lien valide.
  */
 export function extractLinks(text) {
@@ -61,7 +61,7 @@ export function extractLinks(text) {
     const start = text.indexOf("](http", cursor);
     if (start < 0) break;
     const index = start + 2;
-    let depth = 1; // la parenthese ouvrante de la destination est deja consommee
+    let depth = 1; // la parenthèse ouvrante de la destination est déjà consommee
     let end = index;
     while (end < text.length) {
       const char = text[end];
@@ -109,7 +109,7 @@ async function once(url) {
 }
 
 /**
- * Deux essais pour les etats transitoires.
+ * Deux essais pour les états transitoires.
  *
  * Mesure du 2026-11-13 : le premier passage a classe « mort » un DOI Frontiers qui
  * repondait 200 vingt minutes plus tard, et « muet » un DOI qui repondait 302. Un 5xx
@@ -126,7 +126,7 @@ async function check(url) {
 
 function selfTest() {
   const cases = [
-    [200, "ok"], [202, "ok"], [301, "ok"], [403, "protege"], [429, "protege"],
+    [200, "ok"], [202, "ok"], [301, "ok"], [403, "protégé"], [429, "protégé"],
     [404, "mort"], [410, "mort"], [503, "mort"], [0, "muet"],
   ];
   let failures = 0;
@@ -140,7 +140,7 @@ function selfTest() {
   const links = extractLinks("[DOI 10.1016/0030-5073(76)90005-2](https://doi.org/10.1016/0030-5073(76)90005-2) et [x](https://exemple.ca/a)");
   if (!links.includes("https://doi.org/10.1016/0030-5073(76)90005-2")) {
     failures += 1;
-    console.log("FAIL parenthese equilibree : le DOI Elsevier est tronque");
+    console.log("FAIL parenthèse equilibree : le DOI Elsevier est tronque");
   }
   if (failures > 0) {
     console.error(`autotest: ${failures} cas en echec`);
@@ -156,7 +156,7 @@ async function main() {
   }
 
   const urls = collect();
-  console.log(`liens a verifier : ${urls.length} (filtre: ${ONLY})`);
+  console.log(`liens a vérifier : ${urls.length} (filtre: ${ONLY})`);
 
   const results = [];
   let consecutiveSilent = 0;
@@ -164,15 +164,15 @@ async function main() {
     const code = await check(url);
     const state = classify(code);
     // Une source injoignable n'est pas 266 liens morts. Open Library a bloque l'IP
-    // apres environ 450 requetes le 2026-11-13 ; le premier passage a rendu « muet »
+    // après environ 450 requêtes le 2026-11-13 ; le premier passage a rendu « muet »
     // 266 fois, ce qui ressemble a un desastre et n'est qu'un blocage. On s'arrete et
     // on le dit, au lieu de produire un rapport faux.
     if (state === "muet") {
       consecutiveSilent += 1;
       if (consecutiveSilent >= 5) {
         console.error(`\nSOURCE INJOIGNABLE : 5 echecs de connexion consecutifs sur ${new URL(url).host}.`);
-        console.error("Ce n'est pas un lien mort : verifier le reseau, ou attendre la fin d'un blocage par IP");
-        console.error("(Open Library bloque une IP apres un balayage massif - constate le 2026-11-13).");
+        console.error("Ce n'est pas un lien mort : vérifier le reseau, ou attendre la fin d'un blocage par IP");
+        console.error("(Open Library bloque une IP après un balayage massif - constate le 2026-11-13).");
         process.exitCode = 2;
         break;
       }
@@ -181,8 +181,8 @@ async function main() {
     }
     results.push({ url, code, state });
     if (state !== "ok") console.log(`${state.padEnd(9)} ${String(code).padStart(3)} ${url}`);
-    // Open Library limite le debit et repond 429 : sans pause plus longue, le 429 est
-    // classe « protege » et masque un eventuel lien mort. La pause est donc adaptee au
+    // Open Library limite le debit et répond 429 : sans pause plus longue, le 429 est
+    // classe « protégé » et masque un eventuel lien mort. La pause est donc adaptee au
     // domaine, pas constante.
     await new Promise((resolve) => setTimeout(resolve, url.includes("openlibrary.org") ? 450 : 150));
   }

@@ -1,33 +1,33 @@
 #!/usr/bin/env node
 /**
- * Apparie les LIVRES cites sans lien avec Open Library, et verifie chaque oeuvre.
+ * Apparie les LIVRES cites sans lien avec Open Library, et verifie chaque œuvre.
  *
  * POURQUOI CE SCRIPT EXISTE (2026-11-13)
  * La veine Crossref est epuisee : elle resout les articles, pas les ouvrages. Or les
- * entrees qui restent dans les pieds de sources sont massivement des livres. Open
- * Library expose une recherche par titre et rend une cle d'oeuvre stable
- * (`/works/OL...W`) qui sert d'adresse publique. Meme regle que pour les DOI : on ne
+ * entrées qui restent dans les pieds de sources sont massivement des livres. Open
+ * Library expose une recherche par titre et rend une cle d'œuvre stable
+ * (`/works/OL...W`) qui sert d'adresse publique. Meme règle que pour les DOI : on ne
  * devine pas, on VERIFIE.
  *
  * TROIS CONDITIONS, ET PAS UNE
- * 1. le TITRE doit correspondre, dans la recherche ET dans la lecture de l'oeuvre ;
- * 2. l'AUTEUR cite doit figurer parmi les auteurs de l'oeuvre ;
- * 3. l'entree ne doit pas etre un article de revue, un rapport ou une page web.
+ * 1. le TITRE doit correspondre, dans la recherche ET dans la lecture de l'œuvre ;
+ * 2. l'AUTEUR cite doit figurer parmi les auteurs de l'œuvre ;
+ * 3. l'entrée ne doit pas etre un article de revue, un rapport ou une page web.
  *
  * La troisieme condition vient d'un defaut trouve en relisant le premier lot : une
- * entree sans guillemets n'est pas forcement un livre. « Bartlett, *Starve the Beast*
+ * entrée sans guillemets n'est pas forcement un livre. « Bartlett, *Starve the Beast*
  * (Independent Review, 2007) » est un ARTICLE, et « Caisse des Depots, *Rapport du
  * fonds d'epargne* (2025) » un RAPPORT ; les deux avaient recu un lien Open Library.
- * Un lien vers la mauvaise oeuvre est pire qu'une entree sans lien.
+ * Un lien vers la mauvaise œuvre est pire qu'une entrée sans lien.
  *
- * LA DOUBLE VERIFICATION, ET POURQUOI ELLE EST NECESSAIRE
+ * LA DOUBLE VERIFICATION, ET POURQUOI ELLE EST NÉCESSAIRE
  * La recherche d'Open Library rend des correspondances approximatives : « Les Bandits »
- * (Hobsbawm, 1969) ramene une oeuvre de 1848, « The End of Love » (2019) une de 2013.
- * Le script fait donc DEUX appels : la recherche, puis la lecture de l'oeuvre
+ * (Hobsbawm, 1969) ramene une œuvre de 1848, « The End of Love » (2019) une de 2013.
+ * Le script fait donc DEUX appels : la recherche, puis la lecture de l'œuvre
  * elle-meme (`/works/OL...W.json`), dont le titre et la date servent a confirmer. Un
  * lien n'est ecrit que si les deux concordent.
  *
- * Resultat de la premiere execution (2026-11-13) : 18 oeuvres acceptees sur 210 livres
+ * Resultat de la première execution (2026-11-13) : 18 œuvres acceptees sur 210 livres
  * cites sans lien. Le rendement est faible parce que le corpus cite des traductions
  * francaises et des ouvrages anciens, que la recherche anglo-saxonne connait mal.
  *
@@ -99,13 +99,13 @@ function entryYear(entry) {
  * donc son autotest, et pas seulement une relecture.
  */
 export function decide({ searchScore, workScore, yearOk, authorOk = true, titleWords = 3, min = 0.95 }) {
-  if (!authorOk) return { accepted: false, reason: "auteur absent de l'oeuvre" };
-  if (searchScore < min) return { accepted: false, reason: "titre de recherche different" };
-  if (workScore < min) return { accepted: false, reason: "titre de l'oeuvre different" };
-  if (!yearOk) return { accepted: false, reason: "annee incompatible" };
-  // Sans date sur l'oeuvre, seul le titre protege : un titre court (« Adultism »,
+  if (!authorOk) return { accepted: false, reason: "auteur absent de l'œuvre" };
+  if (searchScore < min) return { accepted: false, reason: "titre de recherche différent" };
+  if (workScore < min) return { accepted: false, reason: "titre de l'œuvre différent" };
+  if (!yearOk) return { accepted: false, reason: "année incompatible" };
+  // Sans date sur l'œuvre, seul le titre protégé : un titre court (« Adultism »,
   // « Les Bandits ») peut designer plusieurs ouvrages, un titre de trois mots
-  // significatifs ou plus est discriminant. Sans cette regle, une oeuvre sans date
+  // significatifs ou plus est discriminant. Sans cette règle, une œuvre sans date
   // etait acceptee sur une correspondance de titre seule.
   if (titleWords < 3) return { accepted: false, reason: "titre trop court sans date" };
   return { accepted: true, reason: "" };
@@ -119,7 +119,7 @@ async function openLibrarySearch(title) {
   return (data.docs ?? []).map((doc) => ({ key: doc.key, title: doc.title ?? "", authors: (doc.author_name ?? []).join(", "), year: doc.first_publish_year ?? null }));
 }
 
-/** Lecture de l'oeuvre elle-meme : c'est la verification, pas la recherche. */
+/** Lecture de l'œuvre elle-meme : c'est la verification, pas la recherche. */
 async function openLibraryWork(key) {
   const response = await fetch(`https://openlibrary.org${key}.json`, { headers: { "User-Agent": "NebulaForge-source-check/1.0 (contact@nebulaforge.ca)" } });
   if (!response.ok) return null;
@@ -162,7 +162,7 @@ function applyToNotes(results) {
       const head = text.slice(0, marker + "**Sources**".length);
       const footer = text.slice(marker + "**Sources**".length);
       const target = parseSourceEntries(footer).find((candidate) => normalise(candidate).includes(normalise(result.title).slice(0, 40)));
-      // Un DOI ou une adresse deja ecrite compte comme un lien : l'ignorer produisait
+      // Un DOI ou une adresse déjà ecrite compte comme un lien : l'ignorer produisait
       // un doublon, et parfois celui d'une autre reference.
       if (!target || /https?:\/\//u.test(target) || /10\.\d{4,9}\/\S/u.test(target)) continue;
       const link = ` ([Open Library](https://openlibrary.org${result.match.key}))`;
@@ -178,21 +178,21 @@ function applyToNotes(results) {
 
 function selfTest() {
   const cases = [
-    ["recherche et oeuvre concordantes", { searchScore: 1, workScore: 1, yearOk: true }, true],
-    ["oeuvre confirmee par la lecture", { searchScore: 0.96, workScore: 1, yearOk: true }, true],
-    ["recherche bonne mais oeuvre differente", { searchScore: 1, workScore: 0.4, yearOk: true }, false],
-    ["annee incompatible", { searchScore: 1, workScore: 1, yearOk: false }, false],
+    ["recherche et œuvre concordantes", { searchScore: 1, workScore: 1, yearOk: true }, true],
+    ["œuvre confirmee par la lecture", { searchScore: 0.96, workScore: 1, yearOk: true }, true],
+    ["recherche bonne mais œuvre différente", { searchScore: 1, workScore: 0.4, yearOk: true }, false],
+    ["année incompatible", { searchScore: 1, workScore: 1, yearOk: false }, false],
     ["recherche trop vague", { searchScore: 0.8, workScore: 1, yearOk: true }, false],
-    ["oeuvre sans date, titre court", { searchScore: 1, workScore: 1, yearOk: true, titleWords: 1 }, false],
-    ["oeuvre sans date, titre distinctif", { searchScore: 1, workScore: 1, yearOk: true, titleWords: 4 }, true],
-    ["auteur cite absent de l'oeuvre", { searchScore: 1, workScore: 1, yearOk: true, authorOk: false, titleWords: 4 }, false],
+    ["œuvre sans date, titre court", { searchScore: 1, workScore: 1, yearOk: true, titleWords: 1 }, false],
+    ["œuvre sans date, titre distinctif", { searchScore: 1, workScore: 1, yearOk: true, titleWords: 4 }, true],
+    ["auteur cite absent de l'œuvre", { searchScore: 1, workScore: 1, yearOk: true, authorOk: false, titleWords: 4 }, false],
   ];
   let failures = 0;
   for (const [name, input, expected] of cases) {
     const { accepted } = decide(input);
     const ok = accepted === expected;
     if (!ok) failures += 1;
-    console.log(`${ok ? "ok  " : "FAIL"} ${name} : ${accepted ? "accepte" : "rejete"}`);
+    console.log(`${ok ? "ok  " : "FAIL"} ${name} : ${accepted ? "accepté" : "rejeté"}`);
   }
   if (failures > 0) {
     console.error(`autotest: ${failures} cas en echec`);
@@ -244,13 +244,13 @@ async function main() {
   }
 
   const usable = results.filter((result) => result.accepted);
-  console.log(`\n${usable.length}/${results.length} oeuvres acceptees au seuil ${MIN}`);
+  console.log(`\n${usable.length}/${results.length} œuvres acceptees au seuil ${MIN}`);
 
   if (APPLY && usable.length > 0) {
     const { applied, touched } = applyToNotes(usable);
-    console.log(`${applied} entree(s) liee(s) dans ${touched.size} fichier(s)`);
+    console.log(`${applied} entrée(s) liee(s) dans ${touched.size} fichier(s)`);
     for (const [file, count] of touched) console.log(`  ${count}x ${file.split("/").pop()}`);
-    console.log("verifier ensuite : node scripts/build-blog-data.mjs && node scripts/check-blog-content.mjs");
+    console.log("vérifier ensuite : node scripts/build-blog-data.mjs && node scripts/check-blog-content.mjs");
   }
   if (JSON_OUT) writeFileSync(JSON_OUT, JSON.stringify(results, null, 2));
 }
