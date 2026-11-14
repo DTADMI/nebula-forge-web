@@ -179,3 +179,32 @@ legitimes : reedition, chapitre d'ouvrage, traduction. Les 31 cas ci-dessous son
 | rassembler-eduquer-organiser-echecs-mouvements-gauche | Educate, Agitate, Organize | 1942 | `10.1515/9780824858582-012` | 2017 |
 | rehabiliter-ne-pas-savoir | The Psychology of Curiosity: A Review and Reinterpretation | 1994 | `10.1093/oso/9780199257072.003.0006` | 2007 |
 | rehabiliter-ne-pas-savoir | Desirable difficulties | 1994 | `10.12968/sece.2018.14.7` | 2018 |
+
+## Appariement des livres par Open Library (2026-11-13)
+
+La veine Crossref etant epuisee sur les articles, les entrees restantes sont
+massivement des **livres**. `scripts/match-source-books.mjs` interroge Open Library,
+mais **verifie deux fois** : la recherche par titre, puis la lecture de l'oeuvre
+elle-meme (`/works/OL...W.json`), dont le titre et la date servent de confirmation.
+
+Trois conditions, et pas une :
+
+1. le **titre** correspond, dans la recherche ET dans la lecture de l'oeuvre ;
+2. l'**auteur** cite figure parmi les auteurs retournes - c'est le discriminant le plus
+   sur quand deux ouvrages portent le meme titre ;
+3. l'entree n'est **pas un article, un rapport ou une page web**.
+
+La troisieme condition vient d'un defaut trouve en relisant le premier lot, qui n'avait
+que les deux premieres : une entree **sans guillemets** n'est pas forcement un livre.
+« Bartlett, *Starve the Beast* (Independent Review, 2007) » est un ARTICLE, et « Caisse
+des Depots, *Rapport du fonds d'epargne* (2025) » un RAPPORT ; les deux avaient recu un
+lien Open Library. Le premier lot a donc ete **annule** (`git checkout`), les regles
+resserrees, et le lot refait.
+
+Lot verifie : **43 oeuvres** dans 8 notes (FR et EN), couverture a **73,5 %**
+(1575/2144). Une oeuvre sans date n'est acceptee que si le titre compte au moins trois
+mots significatifs : sans date, un titre court peut designer plusieurs ouvrages.
+
+Piege technique : l'API de recherche d'Open Library **ignore le sous-titre**. Chercher
+« Childism: Confronting Prejudice Against Children » ne rend rien, « Childism » rend
+l'oeuvre. Les titres sont donc compares sur leur partie principale, des deux cotes.
