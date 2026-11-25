@@ -67,7 +67,21 @@ Ce qu'elle ne peut pas faire, ensuite, et c'est la question qu'il faut poser san
 
 L'épreuve de 2008 est instructive pour la même raison. Les États ont sauvé les banques en quelques jours, ce qui prouve qu'ils en étaient capables, et ils n'ont pas changé la propriété, ce qui prouve que la capacité d'agir ne produit pas automatiquement la transformation. **Une régulation sans décision sur la propriété est un acquis réversible**, et c'est la limite que la promesse réaliste ne dit jamais.
 
-## 5. Ce que le réalisme coûte à la gauche
+## 5. La variante sociologique : « la lutte des classes, c'est terminé »
+
+Il existe une seconde version de l'argument, plus élégante que celle de la nature, et elle ne porte pas sur l'économie mais sur l'objet lui-même : **les classes n'existeraient plus**, et celui qui en parle employerait un vocabulaire d'un autre siècle.
+
+Le cas est daté. En novembre 2026, un essai vidéo de *L'Humanité* ouvre sur une scène ordinaire : une comédienne, invitée d'une émission de radio, parle de classe, et son interlocutrice lui répond que c'est « le vocabulaire des années 70 ». La scène vaut mieux qu'une anecdote, parce qu'elle est prononcée au moment où, selon les décomptes que cite l'essai, 800 000 puis 1,5 million de personnes manifestent, et où le gouvernement ne trouve à répondre que par la répression et par l'accusation d'un parti d'opposition.
+
+La comparaison proposée par l'essai est ce qui réfute l'argument. En 1968, le mouvement avait été plus massif encore, avec jusqu'à neuf millions de grévistes, et il avait obtenu des conquêtes : le SMIC augmenté de 35 %, des libertés syndicales renforcées, les accords de Grenelle. En 2026, selon les chiffres qu'il cite, un mouvement comparable a subi environ dix fois plus d'interpellations, 7 000 contre 700, sans obtenir de concession. **Si les classes avaient disparu, un million et demi de personnes ne seraient pas descendues dans la rue, et l'État n'aurait pas eu besoin de les arrêter en masse.**
+
+L'essai ajoute l'explication matérielle, et c'est sa partie la plus utile : 1968 se déroulait sur un marché du travail plein, avec une productivité en hausse, un camp socialiste rival et un parti communiste puissant, ce qui donnait aux salariés une position de négociation. **Ce n'est pas la combativité qui a changé, c'est le rapport de force**, et il s'est déplacé avec le chômage, la désindustrialisation et la financiarisation.
+
+Reste ce que la critique a de juste, et il faut l'accorder. **La classe de 1968 n'existe plus sous la même forme** : l'usine a quitté le centre, l'emploi s'est déplacé vers les services, la logistique et le soin, et une gauche qui parle encore des ouvriers au sens de 1970 parle d'un monde qui a changé sans elle. Le désaccord ne porte donc pas sur la disparition des classes, mais sur leur recomposition, et [notre note sur la classe ouvrière et le précariat](/blog/classe-ouvriere-precariat-analyse) documente ce déplacement.
+
+Les deux variantes se rejoignent ici, et c'est pourquoi elles tiennent dans le même texte : **l'une dit que l'objet a disparu, l'autre que le sujet ne peut pas changer.** Elles produisent la même conclusion pratique, et la même conséquence : il ne reste qu'à réguler ce qui existe.
+
+## 6. Ce que le réalisme coûte à la gauche
 
 Le coût n'est pas d'abord électoral. Il est dans ce qu'il enseigne.
 
@@ -77,7 +91,7 @@ Il coûte ensuite en crédibilité sur les autres terrains. Un camp qui explique
 
 Il coûte enfin ce qu'il fait perdre à la discussion elle-même : **la possibilité de se tromper en public**. Un débat où l'un des camps parle de la nature et l'autre de la faisabilité n'est plus un débat ; c'est un rapport de force où le premier a gagné d'avance, parce qu'il a défini le terrain.
 
-## 6. Ce que le réaliste a raison de craindre
+## 7. Ce que le réaliste a raison de craindre
 
 Une critique honnête doit nommer ce que son inquiétude protège, sans quoi elle devient une posture.
 
@@ -87,7 +101,7 @@ Il craint ensuite l'aventurisme : la rupture qui promet tout et qui détruit les
 
 Il craint enfin le coût pour les gens réels : celui qui perd son emploi dans une transition mal conduite. C'est l'objection la plus forte, et elle impose une règle : toute proposition de transformation doit dire ce qu'elle coûte, à qui, et comment elle protège ceux qui paient.
 
-## 7. La question qu'il faut poser, et ce qu'on peut faire
+## 8. La question qu'il faut poser, et ce qu'on peut faire
 
 La question n'est pas « êtes-vous pour ou contre le capitalisme ». Elle est : **qu'est-ce qui rendrait possible ce que vous dites impossible ?**
 
@@ -101,7 +115,7 @@ Cette question a trois vertus. Elle oblige à nommer les conditions matérielles
 
 **Tenir la discussion dans le camp, sans test de pureté.** Le désaccord avec un journaliste qui a enquêté sur la finance n'est pas une trahison à dénoncer, c'est un désaccord à instruire. **Une gauche qui traite chaque divergence comme une défection finit par ne plus parler qu'à elle-même**, et elle perd la capacité d'apprendre de ceux qui ont vu des choses qu'elle n'a pas vues.
 
-## 8. Ce que ce texte ne résout pas
+## 9. Ce que ce texte ne résout pas
 
 Trois limites, et la première est de méthode.
 
@@ -134,6 +148,7 @@ Le débat entre réguler et transformer se laisse poser en deux temps, et le [si
 
 ---
 
+- Variante sociologique, cas de novembre 2026 : essai vidéo du *Journal l'Humanité*, série *Gaslight*, « T'es pauvre ? Arrête ! : la lutte des classes c'est terminé ? » (21 min 37, mise en ligne le 25 novembre 2026), avec la scène de l'entretien radiophonique où le vocabulaire de classe est renvoyé aux années 1970, la comparaison 1968-2026 (neuf millions de grévistes en 1968 ; environ 700 interpellations en 1968 contre 7 000 en 2026 ; SMIC augmenté de 35 % en 1968) et l'explication par le rapport de force. Chiffres cités par l'essai et non revérifiés indépendamment ; sous-titres automatiques consultés, propos à vérifier à la vidéo avant reprise en citation longue.
 **Sources** :
 - Le cas : entretien de Denis Robert, cofondateur de Blast, dans *The Black Elephant Experience* (52 min 46, mis en ligne le 15 novembre 2026), passages à 32 min 34 (« n'importe quelle autre civilisation aurait fait la même chose, c'est la nature humaine… mais vous foutez de qui ? ») et à 43 min 04 (« la nature humaine fait que ça ne marche pas… le capitalisme peut marcher s'il est régulé et s'il est contrôlé ») ; extrait de cinq minutes publié par la chaîne *À gauche* le 18 novembre 2026 ; réaction critique de 49 minutes de la chaîne *PaduTeam* le 25 novembre 2026. Citations établies à partir des sous-titres automatiques de l'entretien, ponctuation rétablie : à vérifier sur la vidéo avant toute reprise en citation longue.
 - Arguments réactionnaires et argument de futilité : Albert O. Hirschman, *Deux siècles de rhétorique réactionnaire*, Fayard, 1991 (édition originale *The Rhetoric of Reaction*, Harvard University Press, 1991).

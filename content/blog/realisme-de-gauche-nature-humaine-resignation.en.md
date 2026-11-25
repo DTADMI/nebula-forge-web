@@ -59,7 +59,21 @@ What it cannot do, second, and this is the question that has to be asked plainly
 
 The test of 2008 is instructive for the same reason. States rescued the banks within days, which proves they were capable of it, and they did not change ownership, which proves that the capacity to act does not automatically produce transformation. **A regulation without a decision about ownership is a reversible gain**, and that is the limit the realist promise never states.
 
-## 5. What realism costs the left
+## 5. The sociological variant: "class struggle is over"
+
+There is a second version of the argument, more elegant than the one about nature, and it does not concern the economy but the object itself: **classes would no longer exist**, and whoever talks about them would be using the vocabulary of another century.
+
+The case is dated. In November 2026, a video essay by *L'Humanité* opens on an ordinary scene: an actress, a radio show guest, talks about class, and her interviewer replies that this is "1970s vocabulary". The scene is better than an anecdote, because it is uttered at the very moment when, according to the counts the essay cites, 800,000 and then 1.5 million people are demonstrating, and the government can find no answer but repression and the accusation of an opposition party.
+
+The comparison the essay offers is what refutes the argument. In 1968 the movement had been even larger, with up to nine million strikers, and it had won gains: the minimum wage raised by 35 percent, strengthened union rights, the Grenelle agreements. In 2026, according to the figures it cites, a comparable movement suffered about ten times more arrests, 7,000 against 700, without obtaining any concession. **If classes had disappeared, a million and a half people would not have taken to the streets, and the state would not have needed to arrest them en masse.**
+
+The essay adds the material explanation, and that is its most useful part: 1968 took place in a tight labour market, with rising productivity, a rival socialist camp and a powerful Communist Party, which gave wage earners bargaining power. **It is not militancy that changed, it is the balance of power**, and it shifted with unemployment, deindustrialisation and financialisation.
+
+What remains true in the criticism has to be granted. **The class of 1968 no longer exists in the same form**: the factory has left the centre, employment has moved to services, logistics and care, and a left that still speaks of "workers" in the 1970 sense is speaking of a world that changed without it. The disagreement is therefore not about the disappearance of classes, but about their recomposition, and [our note on the working class and the precariat](/blog/classe-ouvriere-precariat-analyse) documents that shift.
+
+The two variants meet here, which is why they belong in the same text: **one says the object has disappeared, the other that the subject cannot change.** They produce the same practical conclusion, and the same consequence: all that is left is to regulate what exists.
+
+## 6. What realism costs the left
 
 The cost is not primarily electoral. It lies in what it teaches.
 
@@ -69,7 +83,7 @@ It then costs credibility on other grounds. A camp that explains that another or
 
 Finally it costs what it makes the discussion itself lose: **the possibility of being publicly wrong**. A debate where one camp speaks of nature and the other of feasibility is no longer a debate; it is a balance of power in which the first has already won, because it defined the ground.
 
-## 6. What the realist is right to fear
+## 7. What the realist is right to fear
 
 An honest critique must name what his worry protects, or it becomes a pose.
 
@@ -79,7 +93,7 @@ He then fears adventurism: the rupture that promises everything and destroys exi
 
 He finally fears the cost for real people: the one who loses a job in a badly run transition. That is the strongest objection, and it imposes a rule: every proposal for transformation must say what it costs, to whom, and how it protects those who pay.
 
-## 7. The question to ask, and what can be done
+## 8. The question to ask, and what can be done
 
 The question is not "are you for or against capitalism". It is: **what would make possible what you say is impossible?**
 
@@ -93,7 +107,7 @@ From there, three concrete gestures.
 
 **Keep the discussion inside the camp, without purity tests.** Disagreement with a journalist who investigated finance is not a betrayal to denounce, it is a disagreement to work through. **A left that treats every divergence as a defection ends up talking only to itself**, and it loses the capacity to learn from those who have seen things it has not.
 
-## 8. What this text does not settle
+## 9. What this text does not settle
 
 Three limits, and the first is one of method.
 
@@ -126,6 +140,7 @@ The debate between regulating and transforming can be posed in two stages, and t
 
 ---
 
+- Sociological variant, November 2026 case: video essay by the *Journal l'Humanité*, *Gaslight* series, "T'es pauvre ? Arrête ! : la lutte des classes c'est terminé ?" (21 min 37, posted 25 November 2026), with the radio interview scene in which the vocabulary of class is dismissed as 1970s, the 1968-2026 comparison (nine million strikers in 1968; about 700 arrests in 1968 against 7,000 in 2026; minimum wage raised by 35 percent in 1968) and the explanation through the balance of power. Figures cited by the essay and not independently rechecked; auto-generated subtitles consulted, statements to be checked against the video before any long quotation.
 **Sources**:
 - The case: interview with Denis Robert, co-founder of Blast, on *The Black Elephant Experience* (52 min 46, posted 15 November 2026), passages at 32:34 ("any other civilisation would have done the same, it's human nature... who are you kidding?") and at 43:04 ("human nature means it doesn't work... capitalism can work if it is regulated and controlled"); five-minute excerpt published by the channel *À gauche* on 18 November 2026; forty-nine-minute critical reaction from the channel *PaduTeam* on 25 November 2026. Quotations established from the interview's auto-generated subtitles, punctuation restored: to be checked against the video before any long quotation is reused.
 - Reactionary arguments and the argument of futility: Albert O. Hirschman, *The Rhetoric of Reaction*, Harvard University Press, 1991.
