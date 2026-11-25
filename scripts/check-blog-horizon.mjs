@@ -129,6 +129,7 @@ const OPENING = [
 const CONSTRUCTIVE_BLOCK = [
   /ce qui (?:a (?:deja |déjà )?march(?:e|é)?|fonctionne|reussit|réussit)/iu,
   /ce qu'on peut faire/iu,
+  /ce qu'il (?:reste|faut) (?:a|à) faire/iu,
   /que faire/iu,
   /pistes? (?:concretes|concrètes|d'action)/iu,
   /solutions? (?:concretes|concrètes)/iu,
@@ -316,6 +317,7 @@ function selfTest() {
   run("formule attribuee a une voix adverse", { body: "On peut agir. La voix qui vous assure qu'il n'y a rien a faire." }, false);
   run("formule attribuee en anglais", { body: "We can act. The voice assuring you there is nothing to be done.", bodyEn: "We can act. The voice assuring you there is nothing to be done." }, false);
   run("declare required sans bloc", { horizon: "required", body: "On peut agir." }, true);
+  run("declare required avec ce qu'il reste a faire", { horizon: "required", body: "On peut agir.\n\n## Ce qu'il reste a faire\n\nTrois gestes concrets." }, false);
   run("plancher avec baseline", { body: "Le texte decrit le probleme et s'arrete la." }, false, { scope: true, baselined: true, usedBaseline: [] });
 
   console.log(`Self-test horizon: ${ok.length} passed, ${fail.length} failed.`);
