@@ -1,13 +1,14 @@
 ---
 id: mur-berlin-causes-consequences-chute
-title: "The Berlin Wall: what brought it down, what its fall produced, and what it did to our hope"
-titleEn: "The Berlin Wall: what brought it down, what its fall produced, and what it did to our hope"
+title: "The Berlin Wall: what built it, what brought it down, what its fall produced"
+titleEn: "The Berlin Wall: what built it, what brought it down, what its fall produced"
 excerpt: "\"As far as I know, this takes effect immediately, without delay.\" Those words, from a
   tired East German spokesman, opened the border within four hours. Yet the Wall did not fall
   because of a speech: it fell because a state could no longer shoot its own people in front of
-  the world's cameras. Here is the history, the material causes, the measurable consequences - and
-  what that night broke in the hope of those who want to change the social order, then how that
-  hope is rebuilt."
+  the world's cameras. This text follows the order of the documents, the material history, the
+  causes, the measured consequences, and then adds two clearly separated sections of
+  sociological analysis: what this history did to the hope of changing the social order, and how
+  that hope is rebuilt."
 category: Démocratie & Société
 date: 2026-11-25
 status: published
@@ -16,11 +17,23 @@ slug: mur-berlin-causes-consequences-chute
 
 At 18:57 on 9 November 1989, a man in a grey suit reads out, in front of the cameras, a text he did not draft. The press conference has been running for an hour, an Italian journalist has just asked an unexpected question, and Günter Schabowski answers, searching for the words: "As far as I know, this takes effect immediately, without delay." Four hours later, at Bornholmer Straße, a lieutenant-colonel of the border police opens the barrier on his own authority. Between 23:30 and 00:15, about 20,000 people cross over.
 
-Everyone knows the outcome. The mechanism is less often understood, and that is where the history becomes useful. The Wall did not fall because a US president had asked for it to be torn down, nor because a spokesman chose the wrong phrase: it fell because a state that did not hold its people by consent had lost its two means of holding them, the border and the threat of tanks. This text sets out that chain, then what the fall produced, with figures, including the uncomfortable ones, and finally what it broke in the hope of changing the social order, because that part of the story is ours and it is rarely told without either self-flattery or surrender.
+Everyone knows the outcome. The mechanism is less often understood, and that is where the history becomes useful. The Wall did not fall because a US president had asked for it to be torn down, nor because a spokesman chose the wrong phrase: it fell because a state that did not hold its people by consent had lost its two means of holding them, the border and the threat of tanks. This text follows the order of the documents: what they establish, the causes, the measured consequences. It then adds two sections of sociological analysis, separated from the narrative, on what this history did to the hope of changing the social order and on how that hope is rebuilt, because that part concerns us and is rarely told without either self-flattery or surrender.
 
-## 1. What we are told, and what the facts show
+## 1. What the documents establish, what reasoning adds
 
-The fall of the Wall is one of the few twentieth-century events whose account was written very fast, by the winners, and then repeated without being reopened. Four sentences keep coming back. They are not of equal value, but they share a function: turning a political outcome into a verdict of nature.
+A historical account of this kind mixes three things that have to be separated, or else a political position presents itself as a fact. This text separates them, and each layer can be contested on its own.
+
+**What is established**, first: the night of 12 to 13 August 1961, the 155 kilometres of border, the 3.60 metres of the last concrete elements, the 302 watchtowers, the 5,075 recorded escapes, the 140 deaths documented by the Wall Foundation, the 2.7 million departures between 1949 and 1961, the 20,000 people who crossed at Bornholmer Straße between 23:30 and 00:15, the 93.4 percent turnout in the election of 18 March 1990, the 35 percent industrial output of 1991. These come from border-troop archives, censuses and academic work, and they are cited in the footer.
+
+**What is debated**, second, and what it would be dishonest to present as settled: the exact number of deaths (earlier literature gave a range of 136 to 245, the Foundation retains 140 documented cases), the exact number of successful escapes, the division of responsibility between Bonn and East Berlin in 1990, the viability of an East German third way, and the share of today's wealth gap that comes from the decisions of 1990 rather than from forty years of a planned economy. Where a figure is a range, this text says so.
+
+**What is interpretation**, third, and what is avowed as such: that the Wall was the admission of a state without consent, that 1989 was a confiscated revolution rather than a liberation, and that the loss of property is the decisive variable in the wealth gap. Those three propositions are not deduced from the figures; they organise them. They are therefore debatable, and this is flagged where they appear.
+
+**What is position**, finally: this text is written by people who do not regard capitalism as unsurpassable, and who do not regard the Wall as a piece of their own camp's equipment. That position authorises no arrangement with the facts, and it does not need one: German documents are abundant, they have been worked through by publicly funded research institutes, and they say the essentials without being pushed.
+
+## 2. What we are told, and what the facts show
+
+The fall of the Wall is one of the few twentieth-century events whose account was written very fast, by the winners, and then repeated without being reopened. Four sentences keep coming back. They are not of equal value, but they share a function, and that function is an argument rather than a fact: turning a political outcome into a verdict of nature.
 
 | What we are told | What the facts show | Where to check |
 | --- | --- | --- |
@@ -31,13 +44,13 @@ The fall of the Wall is one of the few twentieth-century events whose account wa
 
 None of these sentences survives checking, and all of them survive repetition. **Their mechanism is the same: they turn a political decision into an observation.** An overvalued currency becomes "the East German economy was doomed"; a sale of assets becomes "the people here could not manage"; a police regime becomes "collective property leads to a wall".
 
-There is a reason for that confusion, and it is not only ideological: it suited both camps. **The East German apparatus identified the Wall with the socialist cause, so as to identify itself with the cause it claimed to embody. Anti-communism accepted the equation, because it spared it from having to argue.** Both were wrong in the same way, and that error still costs: it made any challenge to the economic order suspect, by equating criticism of the market with the defence of a watchtower.
+There is a reason for that confusion, and the explanation offered here is an interpretation: it suited both camps. **The East German apparatus identified the Wall with the socialist cause, so as to identify itself with the cause it claimed to embody. Anti-communism accepted the equation, because it spared it from having to argue.** Both were mistaken in the same way, and that error still costs: it made any challenge to the economic order suspect, by equating criticism of the market with the defence of a watchtower.
 
 Add a more recent slogan, "there is no alternative", stated by Margaret Thatcher in the 1980s and turned into common sense after 1989. That sentence is not an observed fact: it is a claim about what is possible. The preceding decades largely refuted it, since Western capitalism shared its wealth most widely at a time when the state owned coal, steel, the railways and part of the banks, and wages were negotiated collectively. Those institutions were not created by the market: they were won against it.
 
 You may have seen the Wall reduced to a metaphor, the metaphor of "the border" in general. The metaphor is useful as long as it does not erase the particular: a wall built to stop a population from leaving its own country is a rare political object, and that rarity explains what follows.
 
-## 2. Why a border gets walled: the closed exit
+## 3. Why a border gets walled: the closed exit
 
 Between 1949 and 1961, about **2.7 million** people left the GDR for West Germany. They did not leave at random: they were mostly young and skilled, doctors, engineers, lawyers, technicians, and, after the forced collectivisation of land, many farmers. In July 1961, 30,000 people crossed to the West; on 12 August, 3,190 in a single day. The next day, the border closed.
 
@@ -51,7 +64,7 @@ What followed is an engineering project. The border around West Berlin runs **15
 
 The result is double. **5,075 successful escapes** were recorded between 1961 and 1989, 574 of them by deserting soldiers. Alongside them, at least 140 dead. A device that costs that much to stop 5,000 people from leaving in twenty-eight years is not a defence system: it is deterrence aimed at the vast majority of those who stay.
 
-## 3. Two answers to the same labour shortage
+## 4. Two answers to the same labour shortage
 
 One detail illuminates the whole, and it is rarely told: both Germanies were short of labour at the same moment, and they answered with two exactly opposite solutions.
 
@@ -61,7 +74,7 @@ The GDR **locked in** its population to keep its labour. The FRG **imported** la
 
 The rest of the world supplies the comparison. The Korean demilitarised zone has held since 1953 because both sides have an interest in holding it. The wall between the United States and Mexico expanded while the US economy employed the labour it was supposed to stop. The Israeli separation barrier in the West Bank was found contrary to international law by the International Court of Justice in an advisory opinion of 9 July 2004, without that stopping its construction. The Irish border, invisible for twenty years after the Good Friday Agreement of 1998, became a physical border again with Brexit. **A border is cheap when everyone accepts it; it becomes a wall with watchtowers when one side wants to cross.**
 
-## 4. Autumn 1989: the exit reopens
+## 5. Autumn 1989: the exit reopens
 
 The Wall did not fall in November by a calendar accident. It fell because the exit had been reopened, methodically, over six months.
 
@@ -75,7 +88,7 @@ Then comes the night of 9 November, where every detail matters. The Politburo ha
 
 At Bornholmer Straße, Lieutenant-Colonel Harald Jäger understood, before his superiors did, what an growing crowd in front of a barrier means, with service weapons on the guards' backs. He ordered the gate opened and the checks stopped, around 23:30. The other crossing points followed by contagion. **The Wall was not overthrown by an assault: it was opened by an official who refused to have people shot, and by a crowd that made his refusal reasonable.**
 
-## 5. The night of 9 November decides nothing
+## 6. The night of 9 November decides nothing
 
 On 10 November, the border is open and the GDR still exists. The fall of the Wall is not reunification, and this is where the official account simplifies most.
 
@@ -87,7 +100,7 @@ On 18 March 1990, the first free election decides: turnout of 93.4 percent, Helm
 
 The rest is settled in a few months, on legal ground that nobody in the East had voted for. Two paths existed: Article 23 of the Basic Law, which allowed the GDR to simply accede, or Article 146, which required a new common constitution, and therefore debate and a referendum. The first was chosen. The East Berlin round table had drafted a constitution; it was never put to the voters.
 
-## 6. What the fall produced, in figures
+## 7. What the fall produced, in figures
 
 The monetary union of 1 July 1990 is the decision that fixed the rest. Wages, pensions and rents were converted **one to one**, savings according to an age scale, and everything else at two to one. The central bank proposed two to one for the whole currency, in order to protect eastern jobs. On 5 April 1990, about **100,000 people** demonstrated in East Berlin demanding the one-to-one rate. The government yielded to the street.
 
@@ -108,7 +121,7 @@ Figures as of 2025, excluding Berlin for population; source: Statistisches Bunde
 
 Reading that table means separating two things that are often confused. **Incomes converged, property did not.** The wage ratio moved from about 46 percent of the West German level in 1991 to 83 percent in 2025, and unemployment fell back from its 20.6 percent peak in 2005 to 8.6 percent. But wealth remains at half, and the gap widens in inheritance: about €2,100 per inhabitant inherited in the West against €500 in the East. An annual transfer can support an income; it does not create property.
 
-## 7. The Treuhand: who received what the state owned
+## 8. The Treuhand: who received what the state owned
 
 The body that settled that question is the Treuhandanstalt. On 1 July 1990, it took over **8,500 firms**, about 4 million employees and 45,000 production sites. It privatised, sold, split and liquidated, with an explicit mission: privatise fast, preferably in one block and to a western investor, to avoid a chain of bankruptcies.
 
@@ -122,7 +135,7 @@ The result can be checked. Up to the end of 1994, privatisation receipts reached
 >
 > Two convenient narratives therefore have to be refused. The first says everything was stolen by the West: that is false, part of the restitution benefited people in the East, and the alternative was not an intact socialism but an economy already collapsing. The second says everything was done properly: that is false too, because selling to a western buyer as the criterion of rescue, the imposed speed and the weakness of East German capacities produced a transfer of ownership whose measurable trace is the wealth gap of 2025.
 
-## 8. The wall in people's heads, and what should not have been destroyed
+## 9. What the surveys measure, and what they do not say
 
 What remains of the episode is a fact that statistics make visible and politics make noisy: East and West did not come together in property, in senior positions, or in trust in institutions. In 2026, East Germans made up 16.3 percent of senior staff in federal administrations. Satisfaction with how democracy works stood at 51 percent in the East against 62 percent in the West, while 98 percent of those questioned approved of the democratic idea.
 
@@ -130,9 +143,11 @@ Part of that discontent now turns into votes for the far right, stronger in the 
 
 The opposite must be said too, because the same honesty requires it. **Some eastern institutions were ahead, and dismantling them was a loss.** In 1991, 66 percent of women in the eastern Länder were in work, against 54 percent in the West; in 2024, the pay gap between women and men was 5 percent in the East against 17 percent in the West. Average pensions for eastern women exceed western ones, €1,496 against €1,035. Crèches, all-day schooling and mothers' right to work were not stage sets of the regime: they were gains the FRG took decades to catch up with, and sometimes never did.
 
-That is the nuance this text defends, and it is political. Refusing the Wall does not oblige anyone to refuse everything the GDR produced; defending the crèches does not oblige anyone to excuse the watchtowers. A movement that wants to be taken seriously must hold both ends: **a state that shoots its workers is not a workers' state, and a society that destroys the East's crèches inherits its inequalities.**
+Our position, and it is an avowed one, therefore fits in two sentences. Refusing the Wall does not oblige anyone to refuse everything the GDR produced; defending the crèches does not oblige anyone to excuse the watchtowers. A movement that wants to be taken seriously must hold both ends: **a state that shoots its workers is not a workers' state, and a society that destroys the East's crèches inherits its inequalities.**
 
-## 9. What the fall did to the hope of changing the world
+## 10. Sociological analysis: what the fall did to the hope of changing the world
+
+This section leaves the narrative for analysis. It starts from the facts established above and offers a sociological reading, therefore a contestable one, and it speaks in the plural because it concerns a camp we belong to.
 
 For a communist militant, autumn 1989 does not feel like a party. It feels like a room whose power has been cut: the furniture is there, the words are there, and nothing lights up any more.
 
@@ -152,7 +167,9 @@ Three currents then divide the left, and they must be named to understand where 
 
 Two positions remain legitimate on what to do with that inheritance. The first says: keep what protects, abandon the project, the horizon cost too much. The second says: the project is repairable, and it is the absence of a horizon that costs. We hold the second, and we see its price: it obliges us to criticise the experiments of the twentieth century as rigorously as we criticise capitalism, or else it is only nostalgia waiting. The first has a merit: it protects people here and now. It has a limit that this article has measured: a social transfer without a project of ownership is a gain that can be withdrawn.
 
-## 10. How hope is rebuilt, and the capacity to imagine
+## 11. Sociological analysis: how a hope is rebuilt
+
+The second analysis is more practical than descriptive: it concerns what makes a project verifiable, and it commits to a position.
 
 Hope is not a mood produced by a speech. It is a rational expectation: that action changes the outcome. An expectation of that kind is built like a proof, by verification, and it is lost the same way. Three ways of missing it are well known: nostalgia, which defends a state and loses the people; incantation, which announces the future without ever showing it; and moral denunciation, which names the enemy and stops there, satisfied, without a programme. **All three are disguised forms of despair, because none produces anything that can be checked.**
 
@@ -168,7 +185,7 @@ Four operations, by contrast, make hope verifiable.
 
 A further condition, often forgotten, has to be added: **a social project requires a horizon, because what is built over ten years is not decided in an emergency.** Capitalism has a structural advantage here, it lives on the next deadline, and that short-sightedness makes it fast. A society that wants to plan must accept the long time, say so, and make that time desirable rather than threatening. That is a work of narrative as much as of figures, and this is where culture matters: nobody imagines a future that has never been represented.
 
-## 11. What this text does not settle
+## 12. What this text does not settle
 
 Four limits, stated plainly.
 
@@ -176,7 +193,7 @@ First, the counterfactual. Nobody can demonstrate that an East German third way 
 
 Second, the West's share. The decisions of 1990, the exchange rate, Article 23, the Treuhand, were taken by a West German government facing an East German partner with no solid administration, in a climate where the eastern street itself demanded speed. Responsibility is shared, and its exact distribution is still debated.
 
-Third, our own position. This text argues that the collective project is repairable, and it cannot prove that democratic planning works at the scale of a country: existing experiences are local, or old, or incomplete. Caution requires saying so, and treating that question as a hypothesis to be tested rather than a certainty to be defended.
+Third, our own position. Sections 10 and 11 are not survey results: they are analyses supported by facts, and their political conclusions are to be argued like theses. This text argues that the collective project is repairable, and it cannot prove that democratic planning works at the scale of a country: existing experiences are local, or old, or incomplete. Caution requires saying so, and treating that question as a hypothesis to be tested rather than a certainty to be defended.
 
 Finally, the present. This text measures a gap, it does not predict its disappearance: nothing says eastern wealth will catch up with western wealth, since what is transmitted today is inheritance.
 
