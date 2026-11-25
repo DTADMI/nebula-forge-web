@@ -8,7 +8,8 @@ excerpt: "\"As far as I know, this takes effect immediately, without delay.\" Th
   the world's cameras. This text follows the order of the documents, the material history, the
   the causes, the measured consequences, what moved up to today, and then adds two clearly
   separated sections of sociological analysis: what this history did to the hope of changing the
-  social order, and how that hope is rebuilt."
+  social order, how that hope is rebuilt, and the experiments that have already worked elsewhere,
+  to design what comes next."
 category: Démocratie & Société
 date: 2026-11-25
 status: published
@@ -179,7 +180,7 @@ Three currents then divide the left, and they must be named to understand where 
 
 Two positions remain legitimate on what to do with that inheritance. The first says: keep what protects, abandon the project, the horizon cost too much. The second says: the project is repairable, and it is the absence of a horizon that costs. We hold the second, and we see its price: it obliges us to criticise the experiments of the twentieth century as rigorously as we criticise capitalism, or else it is only nostalgia waiting. The first has a merit: it protects people here and now. It has a limit that this article has measured: a social transfer without a project of ownership is a gain that can be withdrawn.
 
-What these three currents became measures the shift. The social-liberal current governed Germany from 1998 to 2005, with the Agenda 2010, then lost the confidence it asked for. The radical current produced the mobilisations of Seattle in 1999, of 2003 against the war in Iraq, of 2011 and of the climate movement: it gained in legitimacy what it lost in working-class roots. The orthodox current survived in a party and in a memory, with real influence on pensions and housing, and little on ownership. None of the three rebuilt the capacity to decide what the country owns.
+What these three currents became measures the shift. The social-liberal current governed Germany from 1998 to 2005, with the Agenda 2010, then lost the confidence it asked for. The radical current produced the mobilisations of Seattle in 1999, of 2003 against the war in Iraq, of 2011 and of the climate movement: it gained in legitimacy what it lost in working-class roots. The orthodox current survived in a party and in a memory, with real influence on pensions and housing, and little on ownership. None of the three rebuilt the capacity to decide what the country owns. That is not a definitive verdict of failure, it is the starting point of what follows: that capacity is rebuilt neither by taking up the programme of 1917 nor by replaying 1990, but through new forms, several of which already exist and work.
 
 ## 12. Sociological analysis: how a hope is rebuilt
 
@@ -203,7 +204,27 @@ A further condition, often forgotten, has to be added: **a social project requir
 
 **The past is not replayed, and it does not deserve to be idealised.** The East German model was not collapsing only because of the Wall: it rested on cheap Soviet oil, a protected Comecon market, administered prices that emptied the shelves, and a party apparatus that decided in place of the workers. None of those four conditions is reproducible today, and none deserves to be. What can be kept from the past is not its system: it is precise gains, the crèches, the right of mothers to work, vocational training, held-down rents, and two lessons: a promise without a price gets paid for, and a state that polices its workers ends up locking them in.
 
-## 13. What this text does not settle
+## 13. What has already worked, and what our tools add
+
+An analysis that concludes in disaster is useless, and it is also false: collective forms that work exist, they are documented, and they do not date from a vanished golden age. Here are five, chosen for their scale and for what they demonstrate.
+
+**Porto Alegre, participatory budgeting, since 1989.** The Brazilian city let residents decide part of municipal investment. Between 1988 and 1997, water and sewer connections rose from 75 to 98 percent of households, and the number of schools quadrupled from 1986. The device has spread since: more than 11,500 municipal processes were recorded in 2024.
+
+**Kerala, public services and land reform, since 1956.** With a per capita income far below the Indian average, this state reaches a life expectancy of 77 years against 71 for India, infant mortality of 7 per 1,000 against 28, and a literacy rate of 94.6 percent in 2011. The result comes from schools, primary care, food rationing, land reform and the minimum wage, not from an economic miracle.
+
+**FUCVAM, Uruguay, law of 1968.** Families build their own housing, with public credit, twenty-one hours of work per week per family, and collective ownership of land and buildings to prevent speculation. The model has spread across Latin America since 2000.
+
+**Mondragon, the Basque Country, since 1956.** 71,415 worker-members, €11.2 billion in revenue in 2025, and pay gaps decided in assembly, from 3 to 9 to 1 with an average of 5 to 1. The limit is real and has to be stated: Fagor's bankruptcy in 2013 put 5,600 jobs at risk, and a cooperative selling on the world market ends up relocating like the others.
+
+**The commons, and smallpox.** Elinor Ostrom documented, over decades, durable commons, neither private nor state-owned, with identifiable design rules. And the eradication of smallpox, certified in 1980, remains the proof that a global public good can be produced by states and an agency, where no market had an interest in producing it.
+
+These five cases do not prove that an alternative system is ready. They prove something else, and it is already decisive: **collective forms produce measurable results when four conditions are met** - stable funding, a decision taken by those who live the service, ownership that prevents capture, and a rule for exit. None of those conditions requires a wall.
+
+**What our tools add.** Thirty years ago, these experiments could not scale for three reasons: accounting, coordination and information were expensive; mass deliberation had no instrument; and cheap energy made the material question secondary. All three have moved. Neighbourhood participatory budgeting now fits in an online form and a room; a randomly selected assembly can work through a text with experts and a secretariat, as the Irish citizens' assembly did in 2016; a public policy can be tested, figures in hand, before being voted on; and renewable energy, whose cost has fallen by about 90 percent since 2010 according to IRENA, finally makes a material base thinkable that is not a fossil rent.
+
+None of this decides in our place, and that is just as well: these tools increase the capacity to decide, they do not replace the decision. **The future is not a waiting room where one sits hoping for the crisis that will make everything possible. It is an object of design, and it is designed with cases, figures, rules and work.**
+
+## 14. What this text does not settle
 
 Four limits, stated plainly.
 
@@ -211,9 +232,11 @@ First, the counterfactual. Nobody can demonstrate that an East German third way 
 
 Second, the West's share. The decisions of 1990, the exchange rate, Article 23, the Treuhand, were taken by a West German government facing an East German partner with no solid administration, in a climate where the eastern street itself demanded speed. Responsibility is shared, and its exact distribution is still debated.
 
-Third, our own position. Sections 11 and 12 are not survey results: they are analyses supported by facts, and their political conclusions are to be argued like theses. This text argues that the collective project is repairable, and it cannot prove that democratic planning works at the scale of a country: existing experiences are local, or old, or incomplete. Caution requires saying so, and treating that question as a hypothesis to be tested rather than a certainty to be defended.
+Third, our own position. Sections 11 and 12 are not survey results: they are analyses supported by facts, and their political conclusions are to be argued like theses. Section 13 cites only documented cases, but the choice of those cases and the four conditions retained are an interpretation. This text argues that the collective project is repairable, and it cannot prove that democratic planning works at the scale of a country: existing experiences are local, or old, or incomplete. Caution requires saying so, and treating that question as a hypothesis to be tested rather than a certainty to be defended.
 
 Finally, the present. This text measures a gap, it does not predict its disappearance: nothing says eastern wealth will catch up with western wealth, since what is transmitted today is inheritance.
+
+Naming those limits is not concluding in powerlessness: a named limit is a work site, a hidden limit is a defeat waiting.
 
 What remains solid fits in two sentences, and each answers the other. A state that needs a wall to hold its inhabitants has already lost their consent; a state that needs a wall to hold its neighbours has not finished paying for it. And on the night of 9 November 1989, it was not a wall that fell first: it was the certainty that one could shoot. The gate at Bornholmer Straße opened because a man refused to have people shot. **An idea does not open any other way: it needs someone who refuses, and a crowd outside that makes the refusal reasonable.**
 
@@ -247,6 +270,9 @@ Transfers against property: that is exactly the question our [federal simulator]
 - West German labour recruitment agreements (Italy 1955, Spain and Greece 1960, Turkey 1961, Morocco and South Korea 1963, Portugal 1964, Tunisia 1965, Yugoslavia 1968), the halt of 23 November 1973 and the ethnic segmentation of the labour market: German Wikipedia, *Gastarbeiter*, and Heike Knortz, *Diplomatische Tauschgeschäfte*, Böhlau, 2008.
 - Israeli separation barrier and the advisory opinion of the International Court of Justice of 9 July 2004; Korean demilitarised zone; Irish border after Brexit: public international law and press sources, cited here as comparative cases.
 - Legal right to a crèche place (1 August 2013), minimum wage (1 January 2015), end of the Solidarpakt II (2019), solidarity surcharge restricted to high incomes (2021), single pension point value since 1 July 2023, Agenda 2010, European Union enlargements of 2004 and 2007: German legislative texts and Bundeszentrale für politische Bildung documentation.
+- Documented experiments: Porto Alegre participatory budgeting (water and sewer connections from 75 to 98 percent of households between 1988 and 1997, number of schools quadrupled from 1986, more than 11,500 municipal processes recorded in 2024): English Wikipedia, *Participatory budgeting*, and the studies cited there; the Kerala model (life expectancy of 77 years against 71 for India, infant mortality of 7 against 28 per 1,000, literacy of 94.6 percent in 2011): English Wikipedia, *Kerala model*, and the sources cited there, including the critique of the "gender paradox" and of high female unemployment; FUCVAM and the Uruguayan housing law of 1968 (public credit, twenty-one hours of mutual aid per family per week, collective ownership): Spanish Wikipedia, *Federación Uruguaya de Cooperativas de Vivienda por Ayuda Mutua*; Mondragon (71,415 worker-members, €11.2 billion in revenue in 2025, pay ratios of 3 to 9 to 1, Fagor's bankruptcy in 2013 putting 5,600 jobs at risk): English Wikipedia, *Mondragon Corporation*, and the cooperative's 2024 annual report; Irish citizens' assembly of 2016: official Irish documentation.
+- Durable commons and design rules: Elinor Ostrom, *Governing the Commons*, Cambridge University Press, 1990. Smallpox eradication certified in 1980: World Health Organization.
+- Cost of solar photovoltaic energy down by about 90 percent since 2010: IRENA, *Renewable Power Generation Costs*.
 - Exit, voice and loyalty: Albert O. Hirschman, *Exit, Voice, and Loyalty*, Harvard University Press, 1970.
 - "There is no alternative": phrase attributed to Margaret Thatcher in the 1980s, turned into a commonplace after 1989; "end of history": Francis Fukuyama, *The End of History?*, The National Interest, summer 1989, and later critical discussion.
 - Public ownership and indicative planning in postwar Western Europe (nationalisation of coal, steel, railways and part of the banks, indicative plans): economic history of Western Europe, 1945-1975.

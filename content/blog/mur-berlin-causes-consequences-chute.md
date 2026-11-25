@@ -9,8 +9,8 @@ excerpt: "« Cela prend effet, d'après ce que je sais, immédiatement, sans dé
   sur ses propres habitants devant les caméras du monde. Ce texte suit l'ordre des documents,
   l'histoire matérielle, les causes, les conséquences mesurées, ce qui a bougé jusqu'à
   aujourd'hui, puis deux sections d'analyse sociologique, séparées du récit, sur ce que cette
-  histoire a fait à l'espoir de changer l'ordre social et sur la manière dont cet espoir se
-  reconstruit."
+  histoire a fait à l'espoir de changer l'ordre social, sur la manière dont cet espoir se
+  reconstruit, et sur les expériences qui ont déjà réussi ailleurs, pour concevoir la suite."
 excerptEn: "\"As far as I know, this takes effect immediately, without delay.\" Those words, from a
   tired East German spokesman, opened the border within four hours. Yet the Wall did not fall
   because of a speech: it fell because a state could no longer shoot its own people in front of
@@ -188,7 +188,7 @@ Trois courants se partagent alors la gauche, et il faut les nommer pour comprend
 
 Deux positions restent légitimes sur la question de savoir ce qu'il faut faire de cet héritage. La première dit : gardons ce qui protège, abandonnons le projet, l'horizon a coûté trop cher. La seconde dit : le projet est réparable, et c'est l'absence d'horizon qui coûte. Nous tenons la seconde, et nous en voyons le prix : elle oblige à critiquer les expériences du vingtième siècle avec la même rigueur qu'on met à critiquer le capitalisme, sans quoi elle n'est qu'une nostalgie en attente. La première a un mérite : elle protège les gens ici et maintenant. Elle a une limite que l'article a mesurée : un transfert social sans projet de propriété est un acquis qu'on peut retirer.
 
-Ce que ces trois courants sont devenus depuis mesure le déplacement. Le courant social-libéral a gouverné l'Allemagne de 1998 à 2005, avec l'Agenda 2010, puis a perdu la confiance qu'il réclamait. Le courant radical a produit les mobilisations de Seattle en 1999, de 2003 contre la guerre en Irak, de 2011 et du mouvement climatique : il a gagné en légitimité ce qu'il a perdu en implantation ouvrière. Le courant orthodoxe a survécu dans un parti et dans une mémoire, avec une influence réelle sur les retraites et le logement, et faible sur la propriété. Aucun des trois n'a reconstruit la capacité de décider de ce que possède le pays.
+Ce que ces trois courants sont devenus depuis mesure le déplacement. Le courant social-libéral a gouverné l'Allemagne de 1998 à 2005, avec l'Agenda 2010, puis a perdu la confiance qu'il réclamait. Le courant radical a produit les mobilisations de Seattle en 1999, de 2003 contre la guerre en Irak, de 2011 et du mouvement climatique : il a gagné en légitimité ce qu'il a perdu en implantation ouvrière. Le courant orthodoxe a survécu dans un parti et dans une mémoire, avec une influence réelle sur les retraites et le logement, et faible sur la propriété. Aucun des trois n'a reconstruit la capacité de décider de ce que possède le pays. Ce n'est pas un constat d'échec définitif, c'est le point de départ de ce qui suit : cette capacité ne se reconstruit ni en reprenant le programme de 1917 ni en rejouant 1990, mais par des formes neuves, dont plusieurs existent déjà et fonctionnent.
 
 ## 12. Analyse sociologique : comment un espoir se reconstruit
 
@@ -212,7 +212,27 @@ Quatre opérations, au contraire, rendent l'espoir vérifiable.
 
 **Le passé ne se rejoue pas, et il ne mérite pas d'être idéalisé.** Le modèle est-allemand ne s'effondrait pas seulement à cause du Mur : il reposait sur du pétrole soviétique bon marché, sur un marché du Comecon protégé, sur des prix administrés qui vidaient les rayons et sur un appareil de parti qui décidait à la place des travailleurs. Aucune de ces quatre conditions n'est reproductible aujourd'hui, et aucune ne mérite de l'être. Ce qui se garde du passé n'est pas son système : ce sont des acquis précis, les crèches, le droit au travail des mères, la formation professionnelle, le loyer tenu, et deux leçons : une promesse sans prix se paie, et un État qui surveille ses travailleurs finit par les enfermer.
 
-## 13. Ce que ce texte ne résout pas
+## 13. Ce qui a déjà marché, et ce que nos outils y ajoutent
+
+Une analyse qui conclut au désastre ne sert à rien, et elle est en plus fausse : les formes collectives qui fonctionnent existent, elles sont documentées, et elles ne datent pas d'un âge d'or disparu. En voici cinq, choisies pour leur échelle et pour ce qu'elles démontrent.
+
+**Porto Alegre, budget participatif, depuis 1989.** La ville brésilienne a laissé les habitants arbitrer une part de l'investissement municipal. Entre 1988 et 1997, le raccordement à l'eau et aux égouts est passé de 75 % à 98 % des ménages, et le nombre d'écoles a quadruplé depuis 1986. Le dispositif s'est depuis répandu : plus de 11 500 processus municipaux sont recensés en 2024.
+
+**Kerala, services publics et réformes agraires, depuis 1956.** Avec un revenu par habitant très inférieur à la moyenne indienne, cet État atteint une espérance de vie de 77 ans contre 71 pour l'Inde, une mortalité infantile de 7 pour 1 000 contre 28, et une alphabétisation de 94,6 % en 2011. Le résultat vient de l'école, des soins primaires, du rationnement alimentaire, des réformes agraires et du salaire minimum, pas d'un miracle économique.
+
+**FUCVAM, Uruguay, loi de 1968.** Des familles construisent elles-mêmes leurs logements, avec un crédit public, vingt et une heures de travail par semaine et par famille, et la propriété collective du sol et des bâtiments pour empêcher la spéculation. Le modèle a essaimé en Amérique latine depuis 2000.
+
+**Mondragon, Pays basque, depuis 1956.** 71 415 travailleurs associés, 11,2 milliards d'euros de revenus en 2025, et des écarts de salaire décidés en assemblée, de 3 à 9 pour 1 avec une moyenne de 5 pour 1. La limite est réelle et il faut la dire : la faillite de Fagor en 2013 a mis 5 600 emplois en danger, et une coopérative qui vend sur le marché mondial finit par délocaliser comme les autres.
+
+**Les communs, et la variole.** Elinor Ostrom a documenté pendant des décennies des communs durables, ni privés ni étatisés, avec des règles de conception identifiables. Et l'éradication de la variole, certifiée en 1980, reste la preuve qu'un bien public mondial peut être produit par des États et une agence, là où aucun marché n'avait intérêt à le faire.
+
+Ces cinq cas ne prouvent pas qu'un système alternatif est prêt. Ils prouvent autre chose, et c'est déjà décisif : **les formes collectives produisent des résultats mesurables quand quatre conditions sont réunies** - un financement stable, une décision prise par ceux qui vivent le service, une propriété qui empêche la captation, et une règle de sortie. Aucune de ces conditions n'exige un mur.
+
+**Ce que nos outils ajoutent.** Il y a trente ans, ces expériences ne pouvaient pas passer à l'échelle pour trois raisons : la comptabilité, la coordination et l'information coûtaient cher ; la délibération de masse n'avait pas d'instrument ; et l'énergie bon marché rendait la question matérielle secondaire. Les trois ont bougé. Un budget participatif de quartier tient aujourd'hui dans un formulaire en ligne et une salle ; une assemblée tirée au sort peut travailler un texte avec des experts et un secrétariat, comme l'a fait l'assemblée citoyenne irlandaise en 2016 ; une politique publique se teste chiffres en main avant d'être votée ; et l'énergie renouvelable, dont le coût a chuté d'environ 90 % depuis 2010 selon l'IRENA, rend enfin pensable une base matérielle qui ne soit pas une rente fossile.
+
+Rien de tout cela ne décide à notre place, et c'est tant mieux : ces outils augmentent la capacité de décider, ils ne remplacent pas la décision. **Le futur n'est pas une salle d'attente où l'on s'assoit en espérant la crise qui rendra tout possible. C'est un objet de conception, et il se conçoit avec des cas, des chiffres, des règles et du travail.**
+
+## 14. Ce que ce texte ne résout pas
 
 Quatre limites, énoncées franchement.
 
@@ -220,9 +240,11 @@ D'abord, la contrefacture. Personne ne peut démontrer qu'une troisième voie es
 
 Ensuite, la part de l'Ouest. Les décisions de 1990, taux de change, article 23, Treuhand, ont été prises par un gouvernement ouest-allemand face à un partenaire est-allemand sans administration solide, dans un climat où la rue de l'Est demandait elle-même la vitesse. La responsabilité est partagée, et sa répartition exacte reste débattue.
 
-Puis notre propre position. Les sections 11 et 12 ne sont pas des résultats d'enquête : ce sont des analyses appuyées sur des faits, et leurs conclusions politiques se discutent comme des thèses. Ce texte défend que le projet collectif est réparable, et il ne peut pas prouver qu'une planification démocratique fonctionne à l'échelle d'un pays : les expériences existantes sont locales, ou anciennes, ou incomplètes. La prudence exige de le dire, et de traiter cette question comme une hypothèse à tester plutôt que comme une certitude à défendre.
+Puis notre propre position. Les sections 11 et 12 ne sont pas des résultats d'enquête : ce sont des analyses appuyées sur des faits, et leurs conclusions politiques se discutent comme des thèses. La section 13 ne cite que des cas documentés, mais le choix de ces cas et les quatre conditions retenues sont une interprétation. Ce texte défend que le projet collectif est réparable, et il ne peut pas prouver qu'une planification démocratique fonctionne à l'échelle d'un pays : les expériences existantes sont locales, ou anciennes, ou incomplètes. La prudence exige de le dire, et de traiter cette question comme une hypothèse à tester plutôt que comme une certitude à défendre.
 
 Enfin, le présent. Ce texte mesure un écart, il ne prédit pas sa disparition : rien ne dit que le patrimoine de l'Est rattrapera celui de l'Ouest, puisque ce qui se transmet aujourd'hui, ce sont des héritages.
+
+Nommer ces limites n'est pas conclure à l'impuissance : une limite nommée est un chantier, une limite cachée est une défaite en attente.
 
 Ce qui reste solide tient en deux phrases, et l'une répond à l'autre. Un État qui a besoin d'un mur pour retenir ses habitants a déjà perdu leur consentement ; un État qui a besoin d'un mur pour retenir ses voisins n'a pas fini d'en payer le prix. Et la nuit du 9 novembre 1989, ce n'est pas un mur qui est tombé en premier : c'est la certitude qu'on pouvait tirer. La porte de la Bornholmer Straße s'est ouverte parce qu'un homme a refusé de tirer. **Une idée ne s'ouvre pas autrement : il faut quelqu'un qui refuse, et une foule dehors qui rende son refus raisonnable.**
 
@@ -256,6 +278,9 @@ Transferts contre propriété : c'est exactement la question que pose notre [sim
 - Accords de recrutement de main-d'œuvre de la RFA (Italie 1955, Espagne et Grèce 1960, Turquie 1961, Maroc et Corée du Sud 1963, Portugal 1964, Tunisie 1965, Yougoslavie 1968), arrêt du 23 novembre 1973 et segmentation ethnique du marché du travail : Wikipédia en allemand, *Gastarbeiter*, et Heike Knortz, *Diplomatische Tauschgeschäfte*, Böhlau, 2008.
 - Barrière de séparation israélienne et avis consultatif de la Cour internationale de Justice du 9 juillet 2004 ; zone démilitarisée coréenne ; frontière irlandaise après le Brexit : sources de droit international public et de presse, citées ici comme cas comparatifs.
 - Droit à une place en crèche (1er août 2013), salaire minimum (1er janvier 2015), fin du pacte de solidarité II (2019), contribution de solidarité réservée aux revenus élevés (2021), valeur unique du point de retraite depuis le 1er juillet 2023, Agenda 2010, élargissements de l'Union européenne de 2004 et 2007 : textes législatifs allemands et documentation de la Bundeszentrale für politische Bildung.
+- Expériences documentées : budget participatif de Porto Alegre (raccordement eau et égouts de 75 % à 98 % des ménages entre 1988 et 1997, quadruplement du nombre d'écoles depuis 1986, plus de 11 500 processus municipaux recensés en 2024) : Wikipédia en anglais, *Participatory budgeting*, et les études citées ; modèle du Kerala (espérance de vie de 77 ans contre 71 pour l'Inde, mortalité infantile de 7 contre 28 pour 1 000, alphabétisation de 94,6 % en 2011) : Wikipédia en anglais, *Kerala model*, et les sources citées, avec la critique du « paradoxe de genre » et du chômage féminin élevé ; FUCVAM et loi uruguayenne sur le logement de 1968 (crédit public, vingt et une heures d'aide mutuelle par famille et par semaine, propriété collective) : Wikipédia en espagnol, *Federación Uruguaya de Cooperativas de Vivienda por Ayuda Mutua* ; Mondragon (71 415 travailleurs associés, 11,2 milliards d'euros de revenus en 2025, écarts salariaux de 3 à 9 pour 1, faillite de Fagor en 2013 avec 5 600 emplois menacés) : Wikipédia en anglais, *Mondragon Corporation*, et rapport annuel 2024 de la coopérative ; assemblée citoyenne irlandaise de 2016 : documentation officielle de l'Irlande.
+- Communs durables et règles de conception : Elinor Ostrom, *Governing the Commons*, Cambridge University Press, 1990. Éradication de la variole certifiée en 1980 : Organisation mondiale de la santé.
+- Coût de l'énergie solaire photovoltaïque en baisse d'environ 90 % depuis 2010 : IRENA, *Renewable Power Generation Costs*.
 - Sortie, voix et loyauté : Albert O. Hirschman, *Exit, Voice, and Loyalty*, Harvard University Press, 1970.
 - « Il n'y a pas d'alternative » : formule attribuée à Margaret Thatcher dans les années 1980, devenue lieu commun après 1989 ; « fin de l'histoire » : Francis Fukuyama, *The End of History?*, The National Interest, été 1989, et discussion critique ultérieure.
 - Propriété publique et planification indicative dans l'après-guerre ouest-européen (nationalisations du charbon, de l'acier, des chemins de fer et d'une partie des banques, plans indicatifs) : histoire économique de l'Europe de l'Ouest, 1945-1975.
