@@ -21,6 +21,7 @@ excerptEn: "\"As far as I know, this takes effect immediately, without delay.\" 
 category: Démocratie & Société
 date: 2026-11-25
 status: published
+horizon: required
 slug: mur-berlin-causes-consequences-chute
 ---
 

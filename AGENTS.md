@@ -79,6 +79,19 @@ Every post picks **one dominant tone register** from the subject, not one univer
 - Where the subject allows, include a lived scene or a direct address to the reader; keep the tone honest rather than performative.
 - Logos (proof), ethos (trust) and pathos (desire to read and act) must be combined, not traded off.
 
+### Blog Horizon And Scope (NF-BLOG-007)
+
+An analysis must **never leave the reader without a hold on the future**, and that obligation is **conditional**: it applies to the articles where it is relevant, not to all of them. A note explains a mechanism, names who benefits, and leaves at least one door open: a stated possibility, a documented case that worked, a path. It never ends on a proven powerlessness.
+
+- **Default scope**: the policy categories (economy, democracy and society, political philosophy, justice, work, urbanism). Out of scope by default: culture and media, creation and method, announcements, health, general society. A review, a project note or a method note owes no programme, and forcing one there produces filler, which the charter forbids.
+- **Solemn commemorative notes are out of scope**: a text on mass violence or mourning is not a plan of action, and gluing a hopeful exit onto it would break the tone rule (NF-BLOG-004).
+- **Reinforced scope, declared by the author**: a note that carries `horizon: required` in its frontmatter commits itself and MUST contain a constructive block (what has worked, what can be done, paths, proposals).
+- **Named exemptions**: `scripts/horizon-exemptions.json` lists the motivated exceptions, one reason per note. A stale exemption is a failure, not a silence.
+- **Never**: "there is nothing to be done", "no solution exists", "hope is dead", "we are doomed" asserted as the text's own verdict. A quoted or attributed formula is not a verdict, and the guard knows the difference.
+- **The floor**: every in-scope note must open at least one door (a possibility, a documented case, a path). Notes written before the rule sit in `scripts/horizon-baseline.json`; that list is a rewrite debt, and the guard fails when an entry becomes compliant (it must then be removed), so the floor can only rise.
+- **Where the solutions come from**: the worldwide and historical record of what has already worked, incremented with what our tools now allow (deliberation at scale, simulation, cheaper renewable energy). Name the limits of each case, including the failures.
+- Enforced by `scripts/check-blog-horizon.mjs` (wired into `pnpm check:blog`, with `--self-test`). The rule and its evidence base are in section 5.1 of `docs/technical/blog-communication-strategies.md` and in the `blog-writing-style` skill.
+
 ### Blog Research Rigor (NF-BLOG-003)
 
 Every blog note MUST be grounded in **fresh, sourced research that goes beyond the examples named by the requester**. The requester's examples are a starting point, never the ceiling.

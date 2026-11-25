@@ -202,6 +202,27 @@ Chaque note de blog **doit incarner au moins un** de ces patrons. La plupart des
 | **La fausse neutralité** | Présenter « les deux côtés » à égalité quand un seul est étayé est une position politique déguisée - et une trahison intellectuelle. On est fidèle aux faits, puis on prend parti, à voix haute. | NF-CI-002 ; notre position éditoriale |
 | **La conclusion molle** | La fin est un des deux moments les plus retenus (récence). Terminer par une platitude gaspille cette fenêtre. | Murdock (1962) |
 | **Le clickbait rageur** | Provoquer la colère ou la peur pour le clic, sans tenir la promesse du titre, est un dark pattern. Interdit. | Section 1.1 de ce document |
+| **La clôture défaitiste** | Un texte qui démontre un mécanisme puis conclut qu'aucune prise n'existe rend le lecteur plus lucide sur le problème et moins capable d'agir sur lui : c'est exactement ce que la ligne rouge de la section 1.1 interdit. La clôture laisse une porte ouverte (une possibilité nommée, un cas documenté, une piste) - sauf quand la règle n'est pas pertinente (section 5.1). | Bandura (1997) ; Seligman & Maier (1967) ; Freire (1970) |
+
+### 5.1 La clôture défaitiste, et le périmètre de la règle (NF-BLOG-007)
+
+**Pourquoi.** Trois résultats classiques décrivent le mécanisme. Bandura (1997) montre que l'action dépend de la croyance en sa capacité d'agir : un texte qui démontre qu'il n'y a rien à faire attaque directement cette croyance. Seligman et Maier (1967) ont décrit l'impuissance apprise : un sujet placé dans une situation sans prise cesse d'essayer, même quand une prise apparaît ensuite. Freire (1970) en tire la pédagogie inverse, la conscientisation : nommer le monde n'a de sens que pour agir sur lui. Un article peut donc être factuellement irréprochable et nuire : la vérité du diagnostic ne rachète pas une conclusion qui ferme la porte.
+
+**Ce que la règle demande.** Ne jamais affirmer l'absence de prise (« il n'y a rien à faire », « aucune solution n'existe », « l'espoir est mort »), et ouvrir au moins une porte : une possibilité énoncée, un cas documenté qui a marché, une piste. Les solutions se cherchent dans le registre mondial et historique des expériences réelles, **incrémentées de ce que nos outils permettent aujourd'hui** (délibération à grande échelle, simulation, énergie renouvelable devenue bon marché), et chaque cas cité vient avec sa limite, échecs compris.
+
+**Ce que la règle ne demande pas.** Un plan d'action dans chaque texte. Imposer un débouché à une critique culturelle, à une annonce de projet, à une note de méthode ou à une commémoration produirait du remplissage, que ce document interdit par ailleurs. La règle est donc **conditionnelle**, et son périmètre est explicite.
+
+| Type d'article | Règle NF-BLOG-007 | Pourquoi |
+|---|---|---|
+| Politique : économie, démocratie et société, philosophie politique, justice, travail, urbanisme | Appliquée | Le lecteur peut agir sur ces objets ; la clôture défaitiste y est une faute. |
+| Culture et médias, création et méthode, annonces, santé, société | Non appliquée par défaut | Une critique, une nouvelle de projet ou une note de méthode n'ont pas de programme à porter. |
+| Commémoratif solennel (violence de masse, deuil) | Non appliquée | Une commémoration n'est pas un plan d'action ; coller une sortie optimiste dessus casse la règle du ton (section 7). |
+| Note qui déclare `horizon: required` | Appliquée et renforcée | L'auteur engage le texte : il doit porter un bloc constructif (« ce qui a déjà marché », « ce qu'on peut faire », pistes, propositions). |
+| Exemption nominative (`scripts/horizon-exemptions.json`) | Non appliquée | Cas motivé, un motif par note ; une exemption périmée fait échouer le garde. |
+
+**Les trois niveaux du garde.** `scripts/check-blog-horizon.mjs` échoue sur une formule de fermeture affirmée comme verdict (une formule citée, attribuée ou retournée dans la même ligne passe), échoue sur une note qui déclare `horizon: required` sans bloc constructif, et applique un plancher : toute note du périmètre doit ouvrir au moins une porte. Les notes écrites avant la règle figurent dans `scripts/horizon-baseline.json` ; c'est une dette de réécriture, et le garde échoue si une entrée devient conforme, de sorte que le plancher ne peut que monter.
+
+**Ce que le garde ne juge pas.** Il compte, l'humain tranche, comme pour le garde du champ lexical : une formule ambiguë (« il n'y a pas d'alternative », « il est trop tard ») est signalée sans bloquer, parce qu'elle peut être la thèse adverse que le texte réfute, un seuil factuel ou une échéance.
 
 ---
 
@@ -221,6 +242,7 @@ Quand un article est écrit ou révisé, vérifier :
 - [ ] La posture est **véridique et objective, explicitement engagée** - pas de fausse neutralité (section 1.2).
 - [ ] La version **FR et la version EN** existent et suivent les mêmes patrons (règle NF-BLOG-001).
 - [ ] **Article politique seulement** (partie du programme politique ou susceptible de l'enrichir) : l'article **relie** son sujet à au moins un module du simulateur **pertinent** (règle NF-BLOG-001). Les sujets de culture, de medias, de creation et les annonces en sont exempts - un simulateur de politique y serait du remplissage, ce que ce guide interdit.
+- [ ] La **clôture ne conclut pas à l'impuissance** : au moins une porte est ouverte (possibilité nommée, cas documenté, piste), ou la note est hors périmètre (culture, annonce, commémoration) - règle NF-BLOG-007, section 5.1.
 
 ---
 
