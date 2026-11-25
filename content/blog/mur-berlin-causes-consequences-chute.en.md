@@ -6,9 +6,9 @@ excerpt: "\"As far as I know, this takes effect immediately, without delay.\" Th
   tired East German spokesman, opened the border within four hours. Yet the Wall did not fall
   because of a speech: it fell because a state could no longer shoot its own people in front of
   the world's cameras. This text follows the order of the documents, the material history, the
-  causes, the measured consequences, and then adds two clearly separated sections of
-  sociological analysis: what this history did to the hope of changing the social order, and how
-  that hope is rebuilt."
+  the causes, the measured consequences, what moved up to today, and then adds two clearly
+  separated sections of sociological analysis: what this history did to the hope of changing the
+  social order, and how that hope is rebuilt."
 category: Démocratie & Société
 date: 2026-11-25
 status: published
@@ -145,7 +145,19 @@ The opposite must be said too, because the same honesty requires it. **Some east
 
 Our position, and it is an avowed one, therefore fits in two sentences. Refusing the Wall does not oblige anyone to refuse everything the GDR produced; defending the crèches does not oblige anyone to excuse the watchtowers. A movement that wants to be taken seriously must hold both ends: **a state that shoots its workers is not a workers' state, and a society that destroys the East's crèches inherits its inequalities.**
 
-## 10. Sociological analysis: what the fall did to the hope of changing the world
+## 10. From 1990 to today: what moved, what stayed
+
+The figures in section 7 give a state; they do not give a trajectory, and the trajectory is what separates an analysis written in 1996 from one written in 2026.
+
+**What moved.** Labour productivity in the eastern Länder rose from about half the national level in 1991 to about 90 percent in 2025, according to DIW. Wages climbed from 46 to 83 percent of the western level, and unemployment fell back from its 20.6 percent peak in 2005 to 8.6 percent. Two East German institutions eventually won the whole country: the legal right to a crèche place, guaranteed from 2013, and the minimum wage, introduced in 2015, which the West had long refused. Since 1 July 2023, the pension point is worth the same in East and West, and since 2025 the contribution ceilings are too; eastern women receive a higher average pension than western women.
+
+**What stayed.** Wealth, inheritance, age, settlement, place in leadership. The eastern Länder have 12.4 million inhabitants against 14.8 in 1990, with net migration of about -1.2 million since 1991, an average age of 47.6 against 44.5, 16.3 percent of senior federal staff, and 51 percent satisfaction with democracy against 62.
+
+**What changed in nature.** The mass transfers have ended: the solidarity pacts expired in 2019, and the solidarity surcharge was restricted to high incomes from 2021. The question is therefore no longer "when will we catch up" but "what here does not catch up". An income gap is closed by a transfer; a wealth gap is closed by an inheritance or by a decision about ownership, and neither comes within a decade.
+
+**What was added.** The 1990 framework is no longer ours. The euro and the 2004 and 2007 enlargements shifted tax competition and labour flows; the 2008 crisis brought the state back to the centre of the game; the pandemic, then the war in Ukraine in 2022, reinstalled industrial policies that had been declared buried, in energy, semiconductors and armaments. The landscape in which "there is no alternative" looked obvious has cracked, not through ideological conversion, but because material constraints forced governments to choose, subsidise and plan. **That is not proof that another society is possible: it is proof that the claim to non-decision was false.**
+
+## 11. Sociological analysis: what the fall did to the hope of changing the world
 
 This section leaves the narrative for analysis. It starts from the facts established above and offers a sociological reading, therefore a contestable one, and it speaks in the plural because it concerns a camp we belong to.
 
@@ -167,7 +179,9 @@ Three currents then divide the left, and they must be named to understand where 
 
 Two positions remain legitimate on what to do with that inheritance. The first says: keep what protects, abandon the project, the horizon cost too much. The second says: the project is repairable, and it is the absence of a horizon that costs. We hold the second, and we see its price: it obliges us to criticise the experiments of the twentieth century as rigorously as we criticise capitalism, or else it is only nostalgia waiting. The first has a merit: it protects people here and now. It has a limit that this article has measured: a social transfer without a project of ownership is a gain that can be withdrawn.
 
-## 11. Sociological analysis: how a hope is rebuilt
+What these three currents became measures the shift. The social-liberal current governed Germany from 1998 to 2005, with the Agenda 2010, then lost the confidence it asked for. The radical current produced the mobilisations of Seattle in 1999, of 2003 against the war in Iraq, of 2011 and of the climate movement: it gained in legitimacy what it lost in working-class roots. The orthodox current survived in a party and in a memory, with real influence on pensions and housing, and little on ownership. None of the three rebuilt the capacity to decide what the country owns.
+
+## 12. Sociological analysis: how a hope is rebuilt
 
 The second analysis is more practical than descriptive: it concerns what makes a project verifiable, and it commits to a position.
 
@@ -185,7 +199,11 @@ Four operations, by contrast, make hope verifiable.
 
 A further condition, often forgotten, has to be added: **a social project requires a horizon, because what is built over ten years is not decided in an emergency.** Capitalism has a structural advantage here, it lives on the next deadline, and that short-sightedness makes it fast. A society that wants to plan must accept the long time, say so, and make that time desirable rather than threatening. That is a work of narrative as much as of figures, and this is where culture matters: nobody imagines a future that has never been represented.
 
-## 12. What this text does not settle
+**The constraints are no longer those of 1990**, and that is why this analysis cannot be content with replaying the drama of thirty-five years ago. In 1990, the choice was between an overvalued currency and an economy that was fleeing; there was no binding climate limit, no global value chains to renegotiate, no ageing this advanced, and no public debt at the present level. Today the question is no longer "which camp", it is "which material base": energy, housing, water, health, ageing, dependence on distant chains, and the capacity to decide on an energy mix without bankrupting the country. A democratic planning for 2026 can be neither that of 1962 nor that of 1990: it must integrate the climate constraint, the European scale, the financialised ownership of housing and automation.
+
+**The past is not replayed, and it does not deserve to be idealised.** The East German model was not collapsing only because of the Wall: it rested on cheap Soviet oil, a protected Comecon market, administered prices that emptied the shelves, and a party apparatus that decided in place of the workers. None of those four conditions is reproducible today, and none deserves to be. What can be kept from the past is not its system: it is precise gains, the crèches, the right of mothers to work, vocational training, held-down rents, and two lessons: a promise without a price gets paid for, and a state that polices its workers ends up locking them in.
+
+## 13. What this text does not settle
 
 Four limits, stated plainly.
 
@@ -193,7 +211,7 @@ First, the counterfactual. Nobody can demonstrate that an East German third way 
 
 Second, the West's share. The decisions of 1990, the exchange rate, Article 23, the Treuhand, were taken by a West German government facing an East German partner with no solid administration, in a climate where the eastern street itself demanded speed. Responsibility is shared, and its exact distribution is still debated.
 
-Third, our own position. Sections 10 and 11 are not survey results: they are analyses supported by facts, and their political conclusions are to be argued like theses. This text argues that the collective project is repairable, and it cannot prove that democratic planning works at the scale of a country: existing experiences are local, or old, or incomplete. Caution requires saying so, and treating that question as a hypothesis to be tested rather than a certainty to be defended.
+Third, our own position. Sections 11 and 12 are not survey results: they are analyses supported by facts, and their political conclusions are to be argued like theses. This text argues that the collective project is repairable, and it cannot prove that democratic planning works at the scale of a country: existing experiences are local, or old, or incomplete. Caution requires saying so, and treating that question as a hypothesis to be tested rather than a certainty to be defended.
 
 Finally, the present. This text measures a gap, it does not predict its disappearance: nothing says eastern wealth will catch up with western wealth, since what is transmitted today is inheritance.
 
@@ -228,6 +246,7 @@ Transfers against property: that is exactly the question our [federal simulator]
 - Racist violence in Hoyerswerda (1991) and Rostock-Lichtenhagen (1992): documentation by the Bundeszentrale für politische Bildung and work on the *Baseballschlägerjahre*.
 - West German labour recruitment agreements (Italy 1955, Spain and Greece 1960, Turkey 1961, Morocco and South Korea 1963, Portugal 1964, Tunisia 1965, Yugoslavia 1968), the halt of 23 November 1973 and the ethnic segmentation of the labour market: German Wikipedia, *Gastarbeiter*, and Heike Knortz, *Diplomatische Tauschgeschäfte*, Böhlau, 2008.
 - Israeli separation barrier and the advisory opinion of the International Court of Justice of 9 July 2004; Korean demilitarised zone; Irish border after Brexit: public international law and press sources, cited here as comparative cases.
+- Legal right to a crèche place (1 August 2013), minimum wage (1 January 2015), end of the Solidarpakt II (2019), solidarity surcharge restricted to high incomes (2021), single pension point value since 1 July 2023, Agenda 2010, European Union enlargements of 2004 and 2007: German legislative texts and Bundeszentrale für politische Bildung documentation.
 - Exit, voice and loyalty: Albert O. Hirschman, *Exit, Voice, and Loyalty*, Harvard University Press, 1970.
 - "There is no alternative": phrase attributed to Margaret Thatcher in the 1980s, turned into a commonplace after 1989; "end of history": Francis Fukuyama, *The End of History?*, The National Interest, summer 1989, and later critical discussion.
 - Public ownership and indicative planning in postwar Western Europe (nationalisation of coal, steel, railways and part of the banks, indicative plans): economic history of Western Europe, 1945-1975.

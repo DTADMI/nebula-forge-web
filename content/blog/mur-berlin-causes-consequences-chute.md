@@ -7,9 +7,10 @@ excerpt: "« Cela prend effet, d'après ce que je sais, immédiatement, sans dé
   d'un porte-parole est-allemand fatigué ont ouvert la frontière en quatre heures. Pourtant, le
   Mur n'est pas tombé à cause d'un discours : il est tombé parce qu'un État ne pouvait plus tirer
   sur ses propres habitants devant les caméras du monde. Ce texte suit l'ordre des documents,
-  l'histoire matérielle, les causes, les conséquences mesurées, puis ajoute deux sections
-  d'analyse sociologique, séparées du récit, sur ce que cette histoire a fait à l'espoir de
-  changer l'ordre social et sur la manière dont cet espoir se reconstruit."
+  l'histoire matérielle, les causes, les conséquences mesurées, ce qui a bougé jusqu'à
+  aujourd'hui, puis deux sections d'analyse sociologique, séparées du récit, sur ce que cette
+  histoire a fait à l'espoir de changer l'ordre social et sur la manière dont cet espoir se
+  reconstruit."
 excerptEn: "\"As far as I know, this takes effect immediately, without delay.\" Those words, from a
   tired East German spokesman, opened the border within four hours. Yet the Wall did not fall
   because of a speech: it fell because a state could no longer shoot its own people in front of
@@ -153,7 +154,19 @@ Il faut dire aussi l'inverse, parce que la même honnêteté l'exige. **Certaine
 
 Notre position, et elle est assumée, tient donc en deux phrases. Refuser le Mur n'oblige pas à refuser tout ce que la RDA a produit ; défendre les crèches n'oblige pas à excuser les miradors. Un mouvement qui veut être pris au sérieux doit tenir les deux bouts : **l'État qui tire sur ses ouvriers n'est pas un État ouvrier, et la société qui détruit les crèches de l'Est en hérite les inégalités.**
 
-## 10. Analyse sociologique : ce que la chute a fait à l'espoir de changer le monde
+## 10. De 1990 à aujourd'hui : ce qui a bougé, ce qui est resté
+
+Les chiffres de la section 7 donnent un état ; ils ne donnent pas une trajectoire, et c'est la trajectoire qui sépare une analyse de 1996 d'une analyse de 2026.
+
+**Ce qui a bougé.** La productivité du travail des Länder de l'Est est passée d'environ la moitié du niveau national en 1991 à environ 90 % en 2025, selon le DIW. Le salaire est monté de 46 % à 83 % du niveau ouest, et le chômage est redescendu du pic de 20,6 % en 2005 à 8,6 %. Deux institutions est-allemandes ont fini par gagner tout le pays : le droit à une place en crèche, garanti à partir de 2013, et le salaire minimum, introduit en 2015, que l'Ouest avait longtemps refusé. Depuis le 1er juillet 2023, la valeur du point de retraite est la même à l'Est et à l'Ouest, et depuis 2025 les plafonds de cotisation aussi ; les femmes de l'Est touchent en moyenne une retraite plus élevée que celles de l'Ouest.
+
+**Ce qui est resté.** Le patrimoine, les héritages, l'âge, le peuplement, la place dans les directions. Les Länder de l'Est comptent 12,4 millions d'habitants contre 14,8 en 1990, avec un solde migratoire négatif d'environ 1,2 million depuis 1991, un âge moyen de 47,6 ans contre 44,5, 16,3 % des cadres supérieurs de l'administration fédérale et 51 % de satisfaction démocratique contre 62 %.
+
+**Ce qui a changé de nature.** Les transferts massifs se sont éteints : les pactes de solidarité ont pris fin en 2019, et la contribution de solidarité a été réservée aux revenus élevés à partir de 2021. La question posée n'est donc plus « quand rattraperons-nous », mais « qu'est-ce qui, ici, ne se rattrape pas ». Un écart de revenu se comble par un transfert ; un écart de patrimoine se comble par un héritage ou par une décision sur la propriété, et aucune des deux ne s'obtient en une décennie.
+
+**Ce qui s'est ajouté.** Le cadre de 1990 n'est plus le nôtre. L'euro et les élargissements de 2004 et 2007 ont déplacé la concurrence fiscale et les flux de main-d'œuvre ; la crise de 2008 a ramené l'État au centre du jeu ; la pandémie, puis la guerre en Ukraine en 2022, ont réinstallé des politiques industrielles qu'on disait enterrées, dans l'énergie, les semi-conducteurs et l'armement. Le paysage où « il n'y a pas d'alternative » semblait une évidence s'est fissuré, non par conversion idéologique, mais parce que des contraintes matérielles ont obligé les gouvernements à choisir, subventionner et planifier. **Ce n'est pas la preuve qu'une autre société est possible : c'est la preuve que la prétention à la non-décision était fausse.**
+
+## 11. Analyse sociologique : ce que la chute a fait à l'espoir de changer le monde
 
 Cette section quitte le récit pour l'analyse. Elle part des faits établis plus haut et propose une lecture sociologique, donc contestable, et elle parle au pluriel parce qu'elle concerne un camp dont nous faisons partie.
 
@@ -175,7 +188,9 @@ Trois courants se partagent alors la gauche, et il faut les nommer pour comprend
 
 Deux positions restent légitimes sur la question de savoir ce qu'il faut faire de cet héritage. La première dit : gardons ce qui protège, abandonnons le projet, l'horizon a coûté trop cher. La seconde dit : le projet est réparable, et c'est l'absence d'horizon qui coûte. Nous tenons la seconde, et nous en voyons le prix : elle oblige à critiquer les expériences du vingtième siècle avec la même rigueur qu'on met à critiquer le capitalisme, sans quoi elle n'est qu'une nostalgie en attente. La première a un mérite : elle protège les gens ici et maintenant. Elle a une limite que l'article a mesurée : un transfert social sans projet de propriété est un acquis qu'on peut retirer.
 
-## 11. Analyse sociologique : comment un espoir se reconstruit
+Ce que ces trois courants sont devenus depuis mesure le déplacement. Le courant social-libéral a gouverné l'Allemagne de 1998 à 2005, avec l'Agenda 2010, puis a perdu la confiance qu'il réclamait. Le courant radical a produit les mobilisations de Seattle en 1999, de 2003 contre la guerre en Irak, de 2011 et du mouvement climatique : il a gagné en légitimité ce qu'il a perdu en implantation ouvrière. Le courant orthodoxe a survécu dans un parti et dans une mémoire, avec une influence réelle sur les retraites et le logement, et faible sur la propriété. Aucun des trois n'a reconstruit la capacité de décider de ce que possède le pays.
+
+## 12. Analyse sociologique : comment un espoir se reconstruit
 
 La seconde analyse est plus pratique que descriptive : elle porte sur ce qui rend un projet vérifiable, et elle engage une position.
 
@@ -193,7 +208,11 @@ Quatre opérations, au contraire, rendent l'espoir vérifiable.
 
 À quoi s'ajoute une condition de durée, souvent oubliée : **un projet social exige un horizon, parce que ce qui se construit en dix ans ne se décide pas dans l'urgence.** Le capitalisme a un avantage structurel sur ce point, il vit dans l'échéance prochaine, et cette myopie le rend rapide. Une société qui veut planifier doit assumer le temps long, le dire, et rendre ce temps désirable plutôt que menaçant. C'est un travail de récit autant que de chiffres, et c'est là que la culture compte : on n'imagine pas un futur qu'on n'a jamais vu représenté.
 
-## 12. Ce que ce texte ne résout pas
+**Les contraintes ne sont plus celles de 1990**, et c'est pourquoi cette analyse ne peut pas se contenter de rejouer le drame d'il y a trente-cinq ans. En 1990, il fallait choisir entre une monnaie surévaluée et une économie qui fuyait ; il n'y avait ni limite climatique contraignante, ni chaînes de valeur mondiales à renégocier, ni vieillissement aussi avancé, ni dette publique du niveau actuel. Aujourd'hui, la question n'est plus « quel camp », elle est « quelle base matérielle » : l'énergie, le logement, l'eau, la santé, le vieillissement, la dépendance aux chaînes lointaines, et la capacité de décider d'un mix énergétique sans se ruiner. Une planification démocratique de 2026 ne peut être ni celle de 1962 ni celle de 1990 : elle doit intégrer la contrainte climatique, l'échelle européenne, la propriété financiarisée du logement et l'automatisation.
+
+**Le passé ne se rejoue pas, et il ne mérite pas d'être idéalisé.** Le modèle est-allemand ne s'effondrait pas seulement à cause du Mur : il reposait sur du pétrole soviétique bon marché, sur un marché du Comecon protégé, sur des prix administrés qui vidaient les rayons et sur un appareil de parti qui décidait à la place des travailleurs. Aucune de ces quatre conditions n'est reproductible aujourd'hui, et aucune ne mérite de l'être. Ce qui se garde du passé n'est pas son système : ce sont des acquis précis, les crèches, le droit au travail des mères, la formation professionnelle, le loyer tenu, et deux leçons : une promesse sans prix se paie, et un État qui surveille ses travailleurs finit par les enfermer.
+
+## 13. Ce que ce texte ne résout pas
 
 Quatre limites, énoncées franchement.
 
@@ -201,7 +220,7 @@ D'abord, la contrefacture. Personne ne peut démontrer qu'une troisième voie es
 
 Ensuite, la part de l'Ouest. Les décisions de 1990, taux de change, article 23, Treuhand, ont été prises par un gouvernement ouest-allemand face à un partenaire est-allemand sans administration solide, dans un climat où la rue de l'Est demandait elle-même la vitesse. La responsabilité est partagée, et sa répartition exacte reste débattue.
 
-Puis notre propre position. Les sections 10 et 11 ne sont pas des résultats d'enquête : ce sont des analyses appuyées sur des faits, et leurs conclusions politiques se discutent comme des thèses. Ce texte défend que le projet collectif est réparable, et il ne peut pas prouver qu'une planification démocratique fonctionne à l'échelle d'un pays : les expériences existantes sont locales, ou anciennes, ou incomplètes. La prudence exige de le dire, et de traiter cette question comme une hypothèse à tester plutôt que comme une certitude à défendre.
+Puis notre propre position. Les sections 11 et 12 ne sont pas des résultats d'enquête : ce sont des analyses appuyées sur des faits, et leurs conclusions politiques se discutent comme des thèses. Ce texte défend que le projet collectif est réparable, et il ne peut pas prouver qu'une planification démocratique fonctionne à l'échelle d'un pays : les expériences existantes sont locales, ou anciennes, ou incomplètes. La prudence exige de le dire, et de traiter cette question comme une hypothèse à tester plutôt que comme une certitude à défendre.
 
 Enfin, le présent. Ce texte mesure un écart, il ne prédit pas sa disparition : rien ne dit que le patrimoine de l'Est rattrapera celui de l'Ouest, puisque ce qui se transmet aujourd'hui, ce sont des héritages.
 
@@ -236,6 +255,7 @@ Transferts contre propriété : c'est exactement la question que pose notre [sim
 - Violences racistes de Hoyerswerda (1991) et de Rostock-Lichtenhagen (1992) : documentation de la Bundeszentrale für politische Bildung et travaux sur les *Baseballschlägerjahre*.
 - Accords de recrutement de main-d'œuvre de la RFA (Italie 1955, Espagne et Grèce 1960, Turquie 1961, Maroc et Corée du Sud 1963, Portugal 1964, Tunisie 1965, Yougoslavie 1968), arrêt du 23 novembre 1973 et segmentation ethnique du marché du travail : Wikipédia en allemand, *Gastarbeiter*, et Heike Knortz, *Diplomatische Tauschgeschäfte*, Böhlau, 2008.
 - Barrière de séparation israélienne et avis consultatif de la Cour internationale de Justice du 9 juillet 2004 ; zone démilitarisée coréenne ; frontière irlandaise après le Brexit : sources de droit international public et de presse, citées ici comme cas comparatifs.
+- Droit à une place en crèche (1er août 2013), salaire minimum (1er janvier 2015), fin du pacte de solidarité II (2019), contribution de solidarité réservée aux revenus élevés (2021), valeur unique du point de retraite depuis le 1er juillet 2023, Agenda 2010, élargissements de l'Union européenne de 2004 et 2007 : textes législatifs allemands et documentation de la Bundeszentrale für politische Bildung.
 - Sortie, voix et loyauté : Albert O. Hirschman, *Exit, Voice, and Loyalty*, Harvard University Press, 1970.
 - « Il n'y a pas d'alternative » : formule attribuée à Margaret Thatcher dans les années 1980, devenue lieu commun après 1989 ; « fin de l'histoire » : Francis Fukuyama, *The End of History?*, The National Interest, été 1989, et discussion critique ultérieure.
 - Propriété publique et planification indicative dans l'après-guerre ouest-européen (nationalisations du charbon, de l'acier, des chemins de fer et d'une partie des banques, plans indicatifs) : histoire économique de l'Europe de l'Ouest, 1945-1975.
