@@ -52,6 +52,26 @@ Every note MUST be grounded in **fresh, sourced research that goes beyond the re
 | 9 | **Cadrage "pourquoi ça vous concerne"** | NIH, Petty & Cacioppo (1986) | Répondre dès l'ouverture à "pourquoi moi je devrais lire ça" |
 | 10 | **Simplicité exigeante** (langage clair) | Sweller (1988), Harp & Mayer (1998) | Phrases courtes, zéro jargon sans définition, zéro digression, chunking |
 
+## The horizon rule: never close the door (NF-BLOG-007)
+
+A note must not leave the reader with a diagnosis and no hold on the future. It names a mechanism, says who benefits, **and leaves at least one door open**: a stated possibility, a documented case that worked, a path. The scientific reason is in section 5.1 of `docs/technical/blog-communication-strategies.md`: action depends on the belief in one's capacity to act (Bandura 1997), repeated exposure to a situation without purchase produces learned helplessness (Seligman & Maier 1967), and naming the world only matters in order to act on it (Freire 1970).
+
+**The rule is conditional, not universal.** Its perimeter:
+
+| Article type | Rule | Why |
+|---|---|---|
+| Policy: economy, democracy and society, political philosophy, justice, work, urbanism | Applied | The reader can act on these objects; a defeatist close is a fault. |
+| Culture and media, creation and method, announcements, health, general society | Not applied by default | A review, a project note or a method note owes no programme. |
+| Solemn commemorative (mass violence, mourning) | Not applied | A commemoration is not an action plan; a hopeful exit glued onto it breaks the tone rule. |
+| A note declaring `horizon: required` | Applied and reinforced | The author commits the text: it must carry a constructive block ("what has already worked", "what can be done", paths, proposals). |
+| Named exemption (`scripts/horizon-exemptions.json`) | Not applied | Motivated case, one reason per note; a stale exemption fails the guard. |
+
+**Never** assert, as your own verdict: "there is nothing to be done", "no solution exists", "hope is dead", "we are doomed". A quoted, attributed or immediately reversed formula is not a verdict, and the guard distinguishes them.
+
+**Where solutions come from**: the worldwide, centuries-long record of what has already worked, with its failures and costs, incremented by what our tools now allow (deliberation at scale, simulation, cheap renewable energy). A case is cited with its limit, never as a poster.
+
+Enforced by `scripts/check-blog-horizon.mjs` (in `pnpm check:blog`). It has three levels: a closing formula asserted as the verdict fails; a note declaring `horizon: required` without a constructive block fails; and every in-scope note must open at least one door. Notes written before the rule sit in `scripts/horizon-baseline.json`, a rewrite debt: the guard fails when an entry becomes compliant, so the floor can only rise.
+
 ## Anti-patterns (never do these)
 
 - **Détail séduisant hors sujet** : une anecdote/pro référence pop-culture amusante mais non pertinente **réduit** la mémorisation du message central (Harp & Mayer 1998). La référence doit éclairer, sinon on la coupe.
@@ -92,6 +112,8 @@ When writing or revising a blog post, verify ALL of:
 - [ ] For NFW: truthful and objective, explicitly positioned - no false-neutrality disclaimers.
 - [ ] Takes a clear position: names the preferred option and why, names why alternatives are worse, names the preferred option's own limits (no false balance).
 - [ ] Meets the narrative floor (NF-BLOG-005): a lived or documented scene, a voice ("vous"/"on"), one stated limit or self-objection, one sustained metaphor, a close that returns to the opening.
+- [ ] The close does not conclude in powerlessness (NF-BLOG-007): at least one door is open (a stated possibility, a documented case, a path), or the note is out of scope (culture, announcement, commemoration).
+- [ ] If the note declares `horizon: required`, it carries a constructive block with sourced cases, each with its limit.
 - [ ] Contextualizes every label ("socialist", "decommodification") - never a dangling term without its reasoning.
 - [ ] Uses ABT + curiosity gap + a concrete person + one strong analogy.
 - [ ] The dominant **tone register matches the subject** (matrix above), and the extremes are not mixed.
@@ -156,6 +178,24 @@ Our notes are already strong on **logos** (sourced figures, tables, simulator) a
 **Immersion by the second person and a lived scene.** Opening on a scene the reader has lived, in the present, addressed to "you" ("Vous avez déjà essayé de vous désabonner...") turns an abstraction into an experience; narrative perspective and direct address influence felt immersion (Sánchez Carrasco et al. 2024; pattern 4). Name the just emotion (anger at injustice, exhaustion at red tape, relief at a solution); translate every figure into a personal consequence (pattern 5); follow one concrete person; and avoid the gimmick - not every paragraph may start with "Vous".
 
 **Combining all three.** Logos gives the **proof**, ethos gives the **trust**, pathos gives the **desire to read and act**. A logo-heavy text stays a report; a pathos-heavy text without evidence becomes propaganda. See the pathos/logos/ethos table in section 7.6 of the strategy doc.
+
+## Dialogue and voices: a different genre (NF-LANG-010 is out of scope)
+
+The blog is **not** fiction: it explains, it does not stage scenes, and the constitution's rule on conversation
+(NF-LANG-010) **does not apply** to it - the author's call of 2026-11-12. A note may quote a voice when a voice is the
+evidence (interview, testimony, dialogue in a narrative opening), and it owes nothing to a speech-share target. The rule
+that survives here is NF-BLOG-005: tell it, do not only state it.
+
+## The sentence carries one relation: `et` is not a connector (NF-LANG-011)
+
+A note that reads as machine-made usually has the same disease as a machine-made chapter: **the sentence that appends instead
+of connecting**. Two propositions joined by a cause, a concession or a consequence are joined by `et`, which says nothing, and
+the relief is always the same: **cut the sentence, name the relation, and make the comment a sentence of its own**. `et`
+remains correct in a **true list** - the test is reordering: if the items can be swapped without changing the thought, it is
+an enumeration. The catalogue and the measures are in
+`docs/creative/hpmor-sequel/10-prose-discipline.md` (the connective rule) and the guard is
+`docs/creative/hpmor-sequel/scripts/audit-robotic.mjs`. This rule **applies to blog notes and articles**; the conversation
+rule (NF-LANG-010) does not, because it is a rule about scenes.
 
 ## Voice and narration: tell it, do not only state it (NF-BLOG-005)
 
