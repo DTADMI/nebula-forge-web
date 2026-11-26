@@ -192,9 +192,15 @@ Tito's Yugoslavia introduced workers' councils and self-management in 1950. For 
 
 The influence is intellectual more than organisational. Canadian unionists and researchers cited Yugoslav self-management in discussions of industrial democracy, without ever importing workers' councils. The lesson is double: self-management without political pluralism can become a shell, and an idea can circulate without an institution.
 
-### Chile and Nicaragua: the electoral road and solidarity
+### Chile: the electoral road and the coup
 
-Salvador Allende's Chile, between 1970 and 1973, showed that an elected left government could be overthrown. The Canadian left drew two opposite lessons: electoral caution, and the need to defend institutions. After the coup of 11 September 1973, solidarity committees and refugee resettlement turned part of the Canadian left into an exile network.
+Salvador Allende comes to power in 1970 with Popular Unity, and governs for three years. His programme is legalistic: nationalisation of copper, agrarian reform, price controls. He is overthrown on 11 September 1973 by a military coup, and dies in the presidential palace. Augusto Pinochet installs a dictatorship that lasts until 1990.
+
+For the Canadian left, Chile is both a case and a wound. The case is clear: an electoral road can be overturned by force, and social democracy has no answer when the army decides to stop obeying. The wound is lasting: after 1973, solidarity committees form, Chilean refugees are welcomed in Canada, and part of the left learns exile, commissions of inquiry and memory work. Chile also becomes an argument in two opposite directions: against electoral illusion for some, for the defence of institutions for others.
+
+Patricio Guzmán's film *The Battle of Chile*, shot before and during the coup, becomes the reference for that memory. A note is devoted to it on this site.
+
+### Nicaragua: the Sandinista revolution and the brigades
 
 Sandinista Nicaragua, in power from 1979 to 1990, supplied a repertoire of action. Tools for Peace, born in British Columbia after a 1981 visit by activists, sent supplies and brigades, and Canadian union delegations travelled there. That solidarity was one of the rare concrete bridges between the Canadian left and a revolution in progress.
 
@@ -226,7 +232,7 @@ In Canada, those cases fed solidarity and committees, and supplied arguments to 
 
 The decentralised planning campaign in Kerala, India, between 1996 and 2001, produced a scholarly literature and circulated in participatory democracy networks. Its Canadian influence is real but limited: it fed arguments about participatory budgeting and local deliberation, without creating an organisation of its own.
 
-Those influences do not weigh the same, and that is the point. American neoliberalism changed the rules; the CIA narrowed the space; Cuba supplied a proof; Mexico supplied workers and a reference; Brazil supplied methods; China supplied a party; Tanzania and Burkina Faso supplied references; Yugoslavia supplied an idea; Chile, Nicaragua, Venezuela and Central America supplied solidarities and fractures; Bolivia and Ecuador supplied a legal vocabulary; Argentina supplied a repertoire; Kerala supplied a procedure. **A history of the Canadian left that keeps only the European borrowings misses half of the mechanism.** And the other half also consists of what did not cross: no people's commune, no kolkhoz, no five-year plan was imported.
+Those influences do not weigh the same, and that is the point. American neoliberalism changed the rules; the CIA narrowed the space; Cuba supplied a proof; Mexico supplied workers and a reference; Brazil supplied methods; China supplied a party; Tanzania and Burkina Faso supplied references; Yugoslavia supplied an idea; Chile supplied a case and a wound; Nicaragua, Venezuela and Central America supplied solidarities and fractures; Bolivia and Ecuador supplied a legal vocabulary; Argentina supplied a repertoire; Kerala supplied a procedure. **A history of the Canadian left that keeps only the European borrowings misses half of the mechanism.** And the other half also consists of what did not cross: no people's commune, no kolkhoz, no five-year plan was imported.
 
 ## 13. 1976-2011: what the state took back
 

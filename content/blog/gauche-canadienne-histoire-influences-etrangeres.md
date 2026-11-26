@@ -192,11 +192,15 @@ La Yougoslavie de Tito a introduit en 1950 les conseils ouvriers et l'autogestio
 
 L'influence est intellectuelle plus qu'organisationnelle. Des syndicalistes et des chercheurs canadiens ont cité l'autogestion yougoslave dans les discussions sur la démocratie industrielle, sans jamais importer les conseils ouvriers. La leçon est double : l'autogestion sans pluralisme politique peut devenir une coquille, et une idée peut circuler sans institution.
 
-### Le Chili et le Nicaragua : la voie électorale et la solidarité
+### Le Chili : la voie électorale et le coup d'État
 
-Le Chili de Salvador Allende, entre 1970 et 1973, a montré qu'un gouvernement de gauche élu pouvait être renversé. La gauche canadienne en a tiré deux leçons opposées : la prudence électorale, et la nécessité de défendre les institutions. Après le coup d'État du 11 septembre 1973, des comités de solidarité et l'accueil de réfugiés ont transformé une partie de la gauche canadienne en réseau d'exil.
+Salvador Allende arrive au pouvoir en 1970 avec l'Unité populaire, et il gouverne trois ans. Son programme est légaliste : nationalisation du cuivre, réforme agraire, contrôle des prix. Il est renversé le 11 septembre 1973 par un coup d'État militaire, et il meurt dans le palais présidentiel. Augusto Pinochet installe une dictature qui dure jusqu'en 1990.
 
-Le Nicaragua sandiniste, au pouvoir de 1979 à 1990, a fourni un répertoire d'action. Tools for Peace, né en Colombie-Britannique après une visite de militants en 1981, a envoyé du matériel et des brigades, et des délégations syndicales canadiennes s'y sont rendues. Cette solidarité a été l'un des rares ponts concrets entre la gauche canadienne et une révolution en marche.
+Pour la gauche canadienne, le Chili est un cas et une blessure. Le cas est clair : une voie électorale peut être renversée par la force, et la social-démocratie n'a pas de réponse quand l'armée décide de ne plus obéir. La blessure est durable : après 1973, des comités de solidarité se forment, des réfugiés chiliens sont accueillis au Canada, et une partie de la gauche apprend l'exil, les commissions d'enquête et le travail de mémoire. Le Chili devient aussi un argument dans deux sens opposés : contre l'illusion électoraliste pour les uns, pour la défense des institutions pour les autres.
+
+Le film de Patricio Guzmán, *La Bataille du Chili*, tourné avant et pendant le coup, devient la référence de cette mémoire. Une note lui est consacrée sur ce site.
+
+### Le Nicaragua : la révolution sandiniste et les brigades Tools for Peace, né en Colombie-Britannique après une visite de militants en 1981, a envoyé du matériel et des brigades, et des délégations syndicales canadiennes s'y sont rendues. Cette solidarité a été l'un des rares ponts concrets entre la gauche canadienne et une révolution en marche.
 
 ### Le Venezuela : la révolution qui divise
 
@@ -226,7 +230,7 @@ Au Canada, ces cas ont alimenté la solidarité et les comités, et ils ont four
 
 La campagne de planification décentralisée du Kerala, en Inde, entre 1996 et 2001, a fait l'objet d'une littérature savante et a circulé dans les réseaux de démocratie participative. Son influence canadienne est réelle mais limitée : elle a nourri les arguments sur les budgets participatifs et la délibération locale, sans créer d'organisation propre.
 
-Ces influences n'ont pas le même poids, et c'est le point. Le néolibéralisme états-unien a changé les règles ; la CIA a rétréci l'espace ; Cuba a fourni une preuve ; le Mexique a fourni des travailleurs et une référence ; le Brésil a fourni des méthodes ; la Chine a fourni un parti ; la Tanzanie et le Burkina Faso ont fourni des références ; la Yougoslavie a fourni une idée ; le Chili, le Nicaragua, le Venezuela et l'Amérique centrale ont fourni des solidarités et des fractures ; la Bolivie et l'Équateur ont fourni un vocabulaire juridique ; l'Argentine a fourni un répertoire ; le Kerala a fourni une procédure. **Une histoire de la gauche canadienne qui ne retient que les emprunts européens laisse passer la moitié du mécanisme.** Et l'autre moitié est faite aussi de ce qui n'a pas passé : aucune commune populaire, aucun kolkhoze, aucun plan quinquennal n'a été importé.
+Ces influences n'ont pas le même poids, et c'est le point. Le néolibéralisme états-unien a changé les règles ; la CIA a rétréci l'espace ; Cuba a fourni une preuve ; le Mexique a fourni des travailleurs et une référence ; le Brésil a fourni des méthodes ; la Chine a fourni un parti ; la Tanzanie et le Burkina Faso ont fourni des références ; la Yougoslavie a fourni une idée ; le Chili a fourni un cas et une blessure ; le Nicaragua, le Venezuela et l'Amérique centrale ont fourni des solidarités et des fractures ; la Bolivie et l'Équateur ont fourni un vocabulaire juridique ; l'Argentine a fourni un répertoire ; le Kerala a fourni une procédure. **Une histoire de la gauche canadienne qui ne retient que les emprunts européens laisse passer la moitié du mécanisme.** Et l'autre moitié est faite aussi de ce qui n'a pas passé : aucune commune populaire, aucun kolkhoze, aucun plan quinquennal n'a été importé.
 
 ## 13. 1976-2011 : ce que l'État a repris
 

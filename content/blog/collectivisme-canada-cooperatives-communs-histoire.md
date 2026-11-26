@@ -180,6 +180,12 @@ La révolution sandiniste, au pouvoir de 1979 à 1990, a nationalisé et encoura
 
 L'influence sur le collectivisme canadien est celle d'un exemple et d'un réseau : des militants canadiens ont vu fonctionner des coopératives de production, et ils en ont ramené des arguments. Les statuts, là encore, n'ont pas été copiés.
 
+### Le Chili : les cordons industriels et le pouvoir populaire
+
+Au Chili, le pouvoir populaire a duré quelques mois et il a laissé une trace durable. En octobre 1972, une grève des camionneurs et des commerçants paralyse le pays, et les travailleurs occupent des usines pour continuer à produire. Les cordons industriels, coordinations d'usines d'un même quartier ou d'une même zone, se forment pour gérer la production, le ravitaillement et la défense. Les JAP, les juntas de abastecimiento y precios, organisent la distribution, et les comités de quartier prennent en charge l'alimentation.
+
+L'expérience est écrasée par le coup d'État du 11 septembre 1973. Elle laisse une leçon pour le collectivisme : l'autogestion sans contrôle de l'État, sans armée et sans institutions de défense est vulnérable, et la coordination des usines ne suffit pas à tenir un pays. Elle laisse aussi un répertoire : les cordons industriels sont cités dans les débats sur les conseils ouvriers, et ils montrent que la coordination peut naître d'une pénurie.
+
 ### Le Venezuela : les conseils communaux
 
 Le chavisme a inventé une forme de collectivisme local. Les conseils communaux, institutionnalisés par une loi de 2009, reçoivent des fonds publics et décident de petits travaux, de l'eau, de l'électricité et de l'organisation du quartier. Les coopératives ont été encouragées après la loi de 2001, et les « comunas » ont tenté de fédérer les conseils.

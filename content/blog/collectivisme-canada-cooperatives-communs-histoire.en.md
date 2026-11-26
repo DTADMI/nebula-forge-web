@@ -180,6 +180,12 @@ The Sandinista revolution, in power from 1979 to 1990, nationalised and encourag
 
 The influence on Canadian collectivism is that of an example and a network: Canadian activists saw production co-operatives at work, and brought arguments home. The statutes, again, were not copied.
 
+### Chile: industrial belts and popular power
+
+In Chile, popular power lasted a few months and left a lasting trace. In October 1972, a strike by truck owners and shopkeepers paralyses the country, and workers occupy factories to keep producing. The industrial belts, coordinations of factories in the same neighbourhood or zone, form to manage production, supplies and defence. The JAP, the juntas de abastecimiento y precios, organise distribution, and neighbourhood committees take charge of food.
+
+The experiment is crushed by the coup of 11 September 1973. It leaves a lesson for collectivism: self-management without control of the state, without an army and without defence institutions is vulnerable, and coordinating factories is not enough to hold a country. It also leaves a repertoire: industrial belts are cited in debates on workers' councils, and they show that coordination can be born from scarcity.
+
 ### Venezuela: communal councils
 
 Chavismo invented a form of local collectivism. Communal councils, institutionalised by a 2009 law, receive public funds and decide on small works, water, electricity and neighbourhood organisation. Co-operatives were encouraged after the 2001 law, and the "comunas" tried to federate the councils.
