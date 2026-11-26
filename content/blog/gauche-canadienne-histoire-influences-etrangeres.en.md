@@ -198,7 +198,7 @@ Salvador Allende comes to power in 1970 with Popular Unity, and governs for thre
 
 For the Canadian left, Chile is both a case and a wound. The case is clear: an electoral road can be overturned by force, and social democracy has no answer when the army decides to stop obeying. The wound is lasting: after 1973, solidarity committees form, Chilean refugees are welcomed in Canada, and part of the left learns exile, commissions of inquiry and memory work. Chile also becomes an argument in two opposite directions: against electoral illusion for some, for the defence of institutions for others.
 
-Patricio Guzmán's film *The Battle of Chile*, shot before and during the coup, becomes the reference for that memory. A note is devoted to it on this site.
+Patricio Guzmán's film *The Battle of Chile*, shot before and during the coup, becomes the reference for that memory. A [note is devoted to it](/blog/bataille-du-chili-guzman-documentaire).
 
 ### Nicaragua: the Sandinista revolution and the brigades
 

@@ -198,7 +198,7 @@ Salvador Allende arrive au pouvoir en 1970 avec l'Unité populaire, et il gouver
 
 Pour la gauche canadienne, le Chili est un cas et une blessure. Le cas est clair : une voie électorale peut être renversée par la force, et la social-démocratie n'a pas de réponse quand l'armée décide de ne plus obéir. La blessure est durable : après 1973, des comités de solidarité se forment, des réfugiés chiliens sont accueillis au Canada, et une partie de la gauche apprend l'exil, les commissions d'enquête et le travail de mémoire. Le Chili devient aussi un argument dans deux sens opposés : contre l'illusion électoraliste pour les uns, pour la défense des institutions pour les autres.
 
-Le film de Patricio Guzmán, *La Bataille du Chili*, tourné avant et pendant le coup, devient la référence de cette mémoire. Une note lui est consacrée sur ce site.
+Le film de Patricio Guzmán, *La Bataille du Chili*, tourné avant et pendant le coup, devient la référence de cette mémoire. Une [note lui est consacrée](/blog/bataille-du-chili-guzman-documentaire).
 
 ### Le Nicaragua : la révolution sandiniste et les brigades Tools for Peace, né en Colombie-Britannique après une visite de militants en 1981, a envoyé du matériel et des brigades, et des délégations syndicales canadiennes s'y sont rendues. Cette solidarité a été l'un des rares ponts concrets entre la gauche canadienne et une révolution en marche.
 
