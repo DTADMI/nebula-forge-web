@@ -252,6 +252,7 @@ Verification : `pnpm build:blog && pnpm check:blog` (garde-fou complet, 149 note
 | Moyen-Orient et Afrique du Nord | `gauches-moyen-orient-afrique-du-nord` | basse | absent de l'atlas, déclaré comme limite |
 | Caraïbes | `gauches-caraibes` | basse | traité en partie dans la note latino-américaine |
 | Europe | `gauches-europe-atlas` | basse | atlas séparé, trop vaste pour une note |
+| L'industrie du sondage : propriété, clients, conflits | `industrie-sondage-propriete-clients-conflits` | basse | approfondir la famille « organisation » du catalogue (Ipsos, Kantar, YouGov, Ifop, CRIC, marchés publics) |
 
 ### Sujets traqués ailleurs
 
@@ -340,3 +341,20 @@ Déjà écrit : la section « Afrique centrale » de la note régionale
 **Manquant** : une note par pays pour le Gabon, le Tchad, la RCA, la Guinée
 équatoriale, São Tomé-et-Principe et le Congo-Brazzaville. Ajoutée au RAF sous
 `gauches-afrique-centrale-pays`.
+
+### Organisation des sondages (2026-11-26)
+
+Le catalogue `catalogue-vices-sondages` a une nouvelle famille, « Les vices de
+l'organisation » (8 fiches) : propriété de l'institut, conflit conseil-mesure,
+commanditaire politique, média propriétaire, baromètre sponsorisé, porte
+tournante, marché public, transparence et ses limites. Le tableau passe à 37
+vices, et `probleme-sondages-elections` précise ce que la régulation ne couvre
+pas (propriété, clients, rémunération, sondages non publiés).
+
+Sources : loi française du 19 juillet 1977 et Commission des sondages, Loi
+électorale du Canada (art. 326-327), AAPOR Transparency Initiative, Ipsos
+(actionnaires), YouGov (actionnaires), Kantar (WPP à Bain Capital en 2019),
+ESOMAR/ICC.
+
+Une note plus longue sur l'industrie du sondage est ajoutée au RAF
+(`industrie-sondage-propriete-clients-conflits`, priorité basse).

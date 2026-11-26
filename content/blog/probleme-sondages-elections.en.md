@@ -214,6 +214,8 @@ Countries regulate polls in very different ways.
 
 **United States.** There is no federal regulation. The profession self-regulates through the American Association for Public Opinion Research, with a code of ethics and a transparency initiative.
 
+**What regulation does not cover.** The rules concern what is said about the poll (institute, method, sample, margin, sponsor), not what lies behind it: the institute's ownership, its clients, its conflicts of interest, its remuneration, or the polls it does not publish. An institute can comply with every obligation and work for the camp it measures. That is why the question "who commissions, who owns, who publishes" remains open even when the notice is complete; the [catalogue of vices](/blog/catalogue-vices-sondages) makes it a separate family.
+
 **Documented manipulation.** In 2000, during the South Carolina Republican primary, calls presented as polls asked voters whether they would be "more or less likely to vote for John McCain if they knew he had fathered an illegitimate Black child". The claim is false, and it targets the McCains' adopted daughter, born in Bangladesh. This is not a poll: it is a push poll, that is, political communication disguised as measurement.
 
 ## 15. How to assess a poll case by case

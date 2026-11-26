@@ -73,7 +73,27 @@ Il complète [Le problème des sondages](/blog/probleme-sondages-elections), qui
 
 **Le sondage commandé.** Un institut peut accepter une commande dont la question est déjà orientée, ou dont la publication est contrôlée par le client. La transparence sur le commanditaire est alors la seule défense. *Signal* : le commanditaire n'est pas nommé.
 
-## 5. Les vices médiatiques
+## 5. Les vices de l'organisation
+
+Un sondage n'est pas seulement une méthode : c'est un produit, fabriqué par une entreprise, payé par un client, publié par un média. Cette chaîne a ses propres vices, et ils sont les moins visibles.
+
+**La propriété de l'institut.** Qui possède l'institut ? Un groupe coté en bourse, comme Ipsos à Euronext Paris ou YouGov à Londres, un fonds d'investissement, comme Kantar passé de WPP à Bain Capital en 2019, une famille, ou un média. La propriété ne détermine pas les résultats, mais elle fixe les clients, les contraintes de rentabilité et les frontières de ce que l'institut peut publier. *Signal* : la structure de propriété n'est pas publiée.
+
+**Le conflit d'intérêts entre conseil et mesure.** Un institut qui conseille un parti, un gouvernement ou une entreprise, et qui publie ensuite des sondages sur ce même client, n'est pas dans la même position qu'un institut qui ne fait que mesurer. Le conseil est souvent plus rentable que le sondage, et il crée une relation de dépendance. *Signal* : la liste des clients n'est jamais publique.
+
+**Le commanditaire politique.** Les partis commandent des sondages internes, des *trackers* quotidiens, et choisissent ceux qu'ils publient. Le sondage n'est pas seulement une mesure : c'est un instrument de campagne, et sa publication est une décision politique. *Signal* : le commanditaire n'est pas nommé, ou le sondage est « offert » à un média ami.
+
+**Le média propriétaire ou partenaire.** Un média peut posséder un institut, ou avoir un partenariat exclusif avec lui. Le sondage devient alors un contenu d'audience, et le média a intérêt à ce qu'il fasse du bruit. *Signal* : le média ne dit pas s'il a payé le sondage, ni s'il est actionnaire de l'institut.
+
+**Le baromètre sponsorisé.** Une entreprise, une fondation ou un lobby paie un baromètre qui parle de son secteur. Le questionnaire est souvent conçu avec le sponsor, et la publication est un événement de communication. *Signal* : le sponsor est mentionné en bas de page, jamais dans le titre.
+
+**La porte tournante.** Des cadres d'instituts passent dans les cabinets ministériels, et des conseillers politiques créent leur propre institut. La frontière entre l'expertise et le conseil se brouille, et la crédibilité de la mesure en dépend. *Signal* : les biographies des dirigeants ne sont pas publiées, ou ne mentionnent pas leurs fonctions politiques.
+
+**Le marché public.** L'État, les collectivités et les partis achètent des sondages. Un institut qui vit d'un contrat public n'est pas libre de publier n'importe quoi sur son client. *Signal* : les contrats publics de sondage ne sont pas publiés, ou le sont sans montant.
+
+**La transparence et ses limites.** La France encadre les sondages par la loi du 19 juillet 1977 : une Commission des sondages examine les questionnaires, et la publication doit être accompagnée d'une notice qui mentionne l'organisme, la méthode, la taille de l'échantillon, la marge d'erreur et le commanditaire. La publication est interdite la veille et le jour du scrutin. Le Canada interdit de transmettre les résultats d'un sondage le jour du vote avant la fermeture des bureaux, et impose la divulgation du commanditaire et de la méthode. L'AAPOR a une initiative de transparence. Mais ces règles ne disent rien de la **propriété**, des **conflits d'intérêts**, de la **rémunération**, ni des **sondages non publiés**. *Signal* : la notice est incomplète, ou le commanditaire est une société-écran.
+
+## 6. Les vices médiatiques
 
 **Le journalisme de course.** Le titre porte sur les positions et les stratégies, pas sur les programmes. Les enjeux qui ne se prêtent pas au chiffre disparaissent. *Signal* : un article sur une « remontée » sans un mot sur les mesures.
 
@@ -83,7 +103,7 @@ Il complète [Le problème des sondages](/blog/probleme-sondages-elections), qui
 
 **La comparaison incomparable.** Deux sondages de deux instituts, avec deux modes et deux filtres, ne se comparent pas comme deux mesures d'un même thermomètre. *Signal* : la « variation » entre deux sondages est présentée sans vérifier qu'ils mesurent la même chose.
 
-## 6. Tableau récapitulatif
+## 7. Tableau récapitulatif
 
 | Vice | Ce qu'il change | Signal d'alerte |
 | --- | --- | --- |
@@ -112,12 +132,20 @@ Il complète [Le problème des sondages](/blog/probleme-sondages-elections), qui
 | Publication sélective | Le résultat publié | Pas d'archive publique |
 | Push poll | L'opinion elle-même | Allégation dans la question |
 | Sondage commandé | La question et la publication | Commanditaire non nommé |
+| Propriété de l'institut | Les clients et les contraintes | Structure de propriété non publiée |
+| Conflit conseil-mesure | L'indépendance du chiffre | Liste des clients non publique |
+| Commanditaire politique | La sélection des résultats | Commanditaire non nommé |
+| Média propriétaire | Le bruit autour du chiffre | Participation non déclarée |
+| Baromètre sponsorisé | Le cadrage du questionnaire | Sponsor en bas de page |
+| Porte tournante | La crédibilité de l'expertise | Biographies incomplètes |
+| Marché public | La liberté de publier | Contrats non publiés |
+| Transparence incomplète | La vérification | Notice partielle |
 | Journalisme de course | Le débat public | Titre sur la stratégie |
 | Titre hors marge | La perception du résultat | Marge absente du titre |
 | Agrégation trompeuse | Le chiffre agrégé | Méthode non décrite |
 | Comparaison incomparable | La variation | Deux instruments différents |
 
-## 7. Ce que ce catalogue ne résout pas
+## 8. Ce que ce catalogue ne résout pas
 
 Ce catalogue décrit des vices, il ne fournit pas un verdict. Un sondage peut cumuler plusieurs vices et rester utile s'il est lu pour ce qu'il est : une mesure datée, sur un échantillon décrit, avec une question publiée. Il ne dit pas non plus lequel de ces vices domine dans un sondage donné : c'est le travail de l'évaluation au cas par cas, avec le questionnaire, les données de terrain et le commanditaire.
 
@@ -132,4 +160,4 @@ Il laisse une question ouverte, et elle est plus intéressante que la réponse. 
 > - [Le glossaire : littératie médiatique](/glossaire#media-literacy) et [dépolitisation](/glossaire#depoliticization)
 > - [Le simulateur fédéral](/simulateur-federal), pour comparer ce qu'un chiffre déclare et ce qu'une mesure ferait
 
-**Sources** : Lippmann, *Public Opinion*, 1922 · Herbst, *Numbered Voices*, 1993 · Igo, *The Averaged American*, 2007 · Schuman et Presser, *Questions and Answers in Attitude Surveys*, 1981 · Tourangeau, Rips et Rasinski, *The Psychology of Survey Response*, 2000 · Krosnick, « Response strategies for coping with the cognitive demands of attitude measures », *Applied Cognitive Psychology*, 1991 · Krosnick et Presser, « Question and Questionnaire Design », dans *Handbook of Survey Research*, 2010 · Converse, « The Nature of Belief Systems in Mass Publics », 1964 · Zaller, *The Nature and Origins of Mass Opinion*, 1992 · Bishop, *The Illusion of Public Opinion*, 2005 · Groves et Lyberg, « Total Survey Error: Past, Present, and Future », *Public Opinion Quarterly*, 2010 · AAPOR, « Report of the Task Force on Nonprobability Sampling », 2013 · AAPOR, « Revisiting Likely Voter Model », 2021 · AAPOR, « Data Quality Metrics for Online Samples », 2023 · Callegaro et al., *Online Panel Research*, 2014 · Gideon, *Handbook of Survey Methodology for the Social Sciences*, 2012 · Porter et al., « The Use of Online Panel Data in Management Research », *Journal of Management*, 2019 · Konstan et al., cité dans NORC, « [Fraudulent respondents and bots in nonprobability surveys](https://www.norc.org/content/dam/norc-org/pdf2026/cpss-research-brief-fraud-lit-review.pdf) », 2026 · Kantar, « [Defending Data Integrity](https://www.kantar.com/campaigns/pf/the-state-of-online-research-panels) » · Morris, « [If the polls end up missing, this may have been our early warning sign](https://www.gelliottmorris.com/p/2026-10-06-survey-effort-nonresponse) », 2026 · Lohr, « Roosevelt Predicted to Win: Revisiting the 1936 Literary Digest Poll », 2017 ([PDF](https://gwern.net/doc/statistics/bias/2017-lohr.pdf)) · « [Bradley effect](https://en.wikipedia.org/wiki/Bradley_effect) », Wikipédia · ABC News, « [A History of Political Dirty Tricks in South Carolina](https://abcnews.com/Politics/history-political-dirty-tricks-south-carolina/story?id=36864946) », 2016 · Asher, *Polling and the Public*, 2016 · Lavrakas et Traugott, *Election Polls, the News Media, and Democracy*, 2000 · Atkeson et Alvarez, *The Oxford Handbook of Polling and Survey Methods*, 2018 · Noelle-Neumann, « The Spiral of Silence », *Journal of Communication*, 1974.
+**Sources** : Lippmann, *Public Opinion*, 1922 · Herbst, *Numbered Voices*, 1993 · Igo, *The Averaged American*, 2007 · Schuman et Presser, *Questions and Answers in Attitude Surveys*, 1981 · Tourangeau, Rips et Rasinski, *The Psychology of Survey Response*, 2000 · Krosnick, « Response strategies for coping with the cognitive demands of attitude measures », *Applied Cognitive Psychology*, 1991 · Krosnick et Presser, « Question and Questionnaire Design », dans *Handbook of Survey Research*, 2010 · Converse, « The Nature of Belief Systems in Mass Publics », 1964 · Zaller, *The Nature and Origins of Mass Opinion*, 1992 · Bishop, *The Illusion of Public Opinion*, 2005 · Groves et Lyberg, « Total Survey Error: Past, Present, and Future », *Public Opinion Quarterly*, 2010 · AAPOR, « Report of the Task Force on Nonprobability Sampling », 2013 · AAPOR, « Revisiting Likely Voter Model », 2021 · AAPOR, « Data Quality Metrics for Online Samples », 2023 · Callegaro et al., *Online Panel Research*, 2014 · Gideon, *Handbook of Survey Methodology for the Social Sciences*, 2012 · Porter et al., « The Use of Online Panel Data in Management Research », *Journal of Management*, 2019 · Konstan et al., cité dans NORC, « [Fraudulent respondents and bots in nonprobability surveys](https://www.norc.org/content/dam/norc-org/pdf2026/cpss-research-brief-fraud-lit-review.pdf) », 2026 · Kantar, « [Defending Data Integrity](https://www.kantar.com/campaigns/pf/the-state-of-online-research-panels) » · Morris, « [If the polls end up missing, this may have been our early warning sign](https://www.gelliottmorris.com/p/2026-10-06-survey-effort-nonresponse) », 2026 · Lohr, « Roosevelt Predicted to Win: Revisiting the 1936 Literary Digest Poll », 2017 ([PDF](https://gwern.net/doc/statistics/bias/2017-lohr.pdf)) · « [Bradley effect](https://en.wikipedia.org/wiki/Bradley_effect) », Wikipédia · ABC News, « [A History of Political Dirty Tricks in South Carolina](https://abcnews.com/Politics/history-political-dirty-tricks-south-carolina/story?id=36864946) », 2016 · Loi n° 77-808 du 19 juillet 1977 ([Legifrance](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000522846)) et [Commission des sondages](http://www.commission-des-sondages.fr/notices/) · Loi électorale du Canada, art. 326-327 ([texte](https://laws-lois.justice.gc.ca/eng/acts/e-2.01/page-25.html)) · AAPOR, « Transparency Initiative » · Ipsos, « [Analysts & Shareholders](https://www.ipsos.com/en/analysts-shareholders) » · YouGov, « [Shareholder information](https://corporate.yougov.com/investors/shareholdings/) » · Kantar, passé de WPP à Bain Capital en 2019 · ESOMAR/ICC, code international · Asher, *Polling and the Public*, 2016 · Lavrakas et Traugott, *Election Polls, the News Media, and Democracy*, 2000 · Atkeson et Alvarez, *The Oxford Handbook of Polling and Survey Methods*, 2018 · Noelle-Neumann, « The Spiral of Silence », *Journal of Communication*, 1974.

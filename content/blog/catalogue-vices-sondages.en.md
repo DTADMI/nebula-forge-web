@@ -73,7 +73,27 @@ It complements [The polling problem](/blog/probleme-sondages-elections), which d
 
 **The commissioned poll.** An institute can accept a commission whose question is already biased, or whose publication is controlled by the client. Transparency about the sponsor is then the only defence. *Signal*: the sponsor is not named.
 
-## 5. The media vices
+## 5. The vices of the organisation
+
+A poll is not only a method: it is a product, made by a company, paid by a client, published by a media outlet. That chain has its own vices, and they are the least visible.
+
+**Ownership of the institute.** Who owns the polling firm? A listed group, such as Ipsos on Euronext Paris or YouGov in London, an investment fund, such as Kantar which moved from WPP to Bain Capital in 2019, a family, or a media outlet. Ownership does not determine results, but it fixes clients, profitability constraints and the boundaries of what the institute can publish. *Signal*: the ownership structure is not published.
+
+**The conflict of interest between advice and measurement.** An institute that advises a party, a government or a company, and then publishes polls on that same client, is not in the same position as an institute that only measures. Advice is often more profitable than polling, and it creates a relationship of dependence. *Signal*: the client list is never public.
+
+**The political sponsor.** Parties commission internal polls, daily trackers, and choose which ones to publish. The poll is not only a measurement: it is a campaign instrument, and its publication is a political decision. *Signal*: the sponsor is not named, or the poll is "offered" to a friendly media outlet.
+
+**The owner or partner media outlet.** A media outlet can own an institute, or have an exclusive partnership with it. The poll then becomes audience content, and the outlet has an interest in it making noise. *Signal*: the outlet does not say whether it paid for the poll, or whether it is a shareholder of the institute.
+
+**The sponsored barometer.** A company, a foundation or a lobby pays for a barometer that talks about its sector. The questionnaire is often designed with the sponsor, and publication is a communication event. *Signal*: the sponsor is mentioned at the bottom of the page, never in the headline.
+
+**The revolving door.** Institute executives move into ministerial cabinets, and political advisers create their own institutes. The boundary between expertise and advice blurs, and the credibility of measurement depends on it. *Signal*: the leaders' biographies are not published, or omit their political roles.
+
+**The public contract.** The state, local authorities and parties buy polls. An institute that lives on a public contract is not free to publish just anything about its client. *Signal*: public polling contracts are not published, or are published without amounts.
+
+**Transparency and its limits.** France regulates polls through the law of 19 July 1977: a Polling Commission examines questionnaires, and publication must be accompanied by a notice mentioning the organisation, method, sample size, margin of error and sponsor. Publication is banned the day before and on polling day. Canada prohibits transmitting poll results on polling day before polling stations close, and requires disclosure of the sponsor and method. AAPOR has a transparency initiative. But these rules say nothing about **ownership**, **conflicts of interest**, **remuneration**, or **unpublished polls**. *Signal*: the notice is incomplete, or the sponsor is a shell company.
+
+## 6. The media vices
 
 **Horse-race journalism.** The headline is about positions and strategies, not programmes. Issues that do not lend themselves to a number disappear. *Signal*: an article on a "surge" without a word on the measures.
 
@@ -83,7 +103,7 @@ It complements [The polling problem](/blog/probleme-sondages-elections), which d
 
 **Incomparable comparison.** Two polls from two institutes, with two modes and two screens, cannot be compared like two readings of the same thermometer. *Signal*: the "variation" between two polls is presented without checking that they measure the same thing.
 
-## 6. Summary table
+## 7. Summary table
 
 | Vice | What it changes | Warning signal |
 | --- | --- | --- |
@@ -112,12 +132,20 @@ It complements [The polling problem](/blog/probleme-sondages-elections), which d
 | Selective publication | The published result | No public archive |
 | Push poll | Opinion itself | Allegation in the question |
 | Commissioned poll | The question and the publication | Sponsor not named |
+| Ownership of the institute | Clients and constraints | Ownership structure not published |
+| Advice-measurement conflict | The independence of the figure | Client list not public |
+| Political sponsor | The selection of results | Sponsor not named |
+| Owner media outlet | The noise around the figure | Undeclared involvement |
+| Sponsored barometer | The framing of the questionnaire | Sponsor at the bottom of the page |
+| Revolving door | The credibility of expertise | Incomplete biographies |
+| Public contract | Freedom to publish | Contracts not published |
+| Incomplete transparency | Verification | Partial notice |
 | Horse-race journalism | Public debate | Headline on strategy |
 | Headline outside the margin | Perception of the result | Margin absent from the headline |
 | Misleading aggregation | The aggregated figure | Method not described |
 | Incomparable comparison | The variation | Two different instruments |
 
-## 7. What this catalogue does not settle
+## 8. What this catalogue does not settle
 
 This catalogue describes vices, it does not provide a verdict. A poll can combine several vices and remain useful if it is read for what it is: a dated measurement, on a described sample, with a published question. It also does not say which of these vices dominates in a given poll: that is the work of case-by-case assessment, with the questionnaire, the fieldwork data and the sponsor.
 
@@ -132,4 +160,4 @@ It leaves a question open, and it is more interesting than the answer. Why are t
 > - [The glossary: media literacy](/glossaire#media-literacy) and [depoliticisation](/glossaire#depoliticization)
 > - [The federal simulator](/simulateur-federal), to compare what a figure declares and what a measure would do
 
-**Sources**: Lippmann, *Public Opinion*, 1922 · Herbst, *Numbered Voices*, 1993 · Igo, *The Averaged American*, 2007 · Schuman and Presser, *Questions and Answers in Attitude Surveys*, 1981 · Tourangeau, Rips and Rasinski, *The Psychology of Survey Response*, 2000 · Krosnick, "Response strategies for coping with the cognitive demands of attitude measures", *Applied Cognitive Psychology*, 1991 · Krosnick and Presser, "Question and Questionnaire Design", in *Handbook of Survey Research*, 2010 · Converse, "The Nature of Belief Systems in Mass Publics", 1964 · Zaller, *The Nature and Origins of Mass Opinion*, 1992 · Bishop, *The Illusion of Public Opinion*, 2005 · Groves and Lyberg, "Total Survey Error: Past, Present, and Future", *Public Opinion Quarterly*, 2010 · AAPOR, "Report of the Task Force on Nonprobability Sampling", 2013 · AAPOR, "Revisiting Likely Voter Model", 2021 · AAPOR, "Data Quality Metrics for Online Samples", 2023 · Callegaro et al., *Online Panel Research*, 2014 · Gideon, *Handbook of Survey Methodology for the Social Sciences*, 2012 · Porter et al., "The Use of Online Panel Data in Management Research", *Journal of Management*, 2019 · Konstan et al., cited in NORC, "[Fraudulent respondents and bots in nonprobability surveys](https://www.norc.org/content/dam/norc-org/pdf2026/cpss-research-brief-fraud-lit-review.pdf)", 2026 · Kantar, "[Defending Data Integrity](https://www.kantar.com/campaigns/pf/the-state-of-online-research-panels)" · Morris, "[If the polls end up missing, this may have been our early warning sign](https://www.gelliottmorris.com/p/2026-10-06-survey-effort-nonresponse)", 2026 · Lohr, "Roosevelt Predicted to Win: Revisiting the 1936 Literary Digest Poll", 2017 ([PDF](https://gwern.net/doc/statistics/bias/2017-lohr.pdf)) · "[Bradley effect](https://en.wikipedia.org/wiki/Bradley_effect)", Wikipedia · ABC News, "[A History of Political Dirty Tricks in South Carolina](https://abcnews.com/Politics/history-political-dirty-tricks-south-carolina/story?id=36864946)", 2016 · Asher, *Polling and the Public*, 2016 · Lavrakas and Traugott, *Election Polls, the News Media, and Democracy*, 2000 · Atkeson and Alvarez, *The Oxford Handbook of Polling and Survey Methods*, 2018 · Noelle-Neumann, "The Spiral of Silence", *Journal of Communication*, 1974.
+**Sources**: Lippmann, *Public Opinion*, 1922 · Herbst, *Numbered Voices*, 1993 · Igo, *The Averaged American*, 2007 · Schuman and Presser, *Questions and Answers in Attitude Surveys*, 1981 · Tourangeau, Rips and Rasinski, *The Psychology of Survey Response*, 2000 · Krosnick, "Response strategies for coping with the cognitive demands of attitude measures", *Applied Cognitive Psychology*, 1991 · Krosnick and Presser, "Question and Questionnaire Design", in *Handbook of Survey Research*, 2010 · Converse, "The Nature of Belief Systems in Mass Publics", 1964 · Zaller, *The Nature and Origins of Mass Opinion*, 1992 · Bishop, *The Illusion of Public Opinion*, 2005 · Groves and Lyberg, "Total Survey Error: Past, Present, and Future", *Public Opinion Quarterly*, 2010 · AAPOR, "Report of the Task Force on Nonprobability Sampling", 2013 · AAPOR, "Revisiting Likely Voter Model", 2021 · AAPOR, "Data Quality Metrics for Online Samples", 2023 · Callegaro et al., *Online Panel Research*, 2014 · Gideon, *Handbook of Survey Methodology for the Social Sciences*, 2012 · Porter et al., "The Use of Online Panel Data in Management Research", *Journal of Management*, 2019 · Konstan et al., cited in NORC, "[Fraudulent respondents and bots in nonprobability surveys](https://www.norc.org/content/dam/norc-org/pdf2026/cpss-research-brief-fraud-lit-review.pdf)", 2026 · Kantar, "[Defending Data Integrity](https://www.kantar.com/campaigns/pf/the-state-of-online-research-panels)" · Morris, "[If the polls end up missing, this may have been our early warning sign](https://www.gelliottmorris.com/p/2026-10-06-survey-effort-nonresponse)", 2026 · Lohr, "Roosevelt Predicted to Win: Revisiting the 1936 Literary Digest Poll", 2017 ([PDF](https://gwern.net/doc/statistics/bias/2017-lohr.pdf)) · "[Bradley effect](https://en.wikipedia.org/wiki/Bradley_effect)", Wikipedia · ABC News, "[A History of Political Dirty Tricks in South Carolina](https://abcnews.com/Politics/history-political-dirty-tricks-south-carolina/story?id=36864946)", 2016 · Law no. 77-808 of 19 July 1977 ([Legifrance](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000522846)) and [Polling Commission](http://www.commission-des-sondages.fr/notices/) · Canada Elections Act, ss. 326-327 ([text](https://laws-lois.justice.gc.ca/eng/acts/e-2.01/page-25.html)) · AAPOR, "Transparency Initiative" · Ipsos, "[Analysts & Shareholders](https://www.ipsos.com/en/analysts-shareholders)" · YouGov, "[Shareholder information](https://corporate.yougov.com/investors/shareholdings/)" · Kantar, from WPP to Bain Capital in 2019 · ESOMAR/ICC, international code · Asher, *Polling and the Public*, 2016 · Lavrakas and Traugott, *Election Polls, the News Media, and Democracy*, 2000 · Atkeson and Alvarez, *The Oxford Handbook of Polling and Survey Methods*, 2018 · Noelle-Neumann, "The Spiral of Silence", *Journal of Communication*, 1974.

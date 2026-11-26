@@ -214,6 +214,8 @@ Les pays encadrent les sondages de façons très différentes.
 
 **États-Unis.** Il n'y a pas de régulation fédérale. La profession s'autorégule par l'American Association for Public Opinion Research, avec un code de déontologie et une initiative de transparence.
 
+**Ce que la régulation ne couvre pas.** Les règles portent sur ce qui est dit du sondage (institut, méthode, échantillon, marge, commanditaire), pas sur ce qui est derrière : la propriété de l'institut, ses clients, ses conflits d'intérêts, sa rémunération, ni les sondages qu'il ne publie pas. Un institut peut respecter toutes les obligations et travailler pour le camp qu'il mesure. C'est pourquoi la question « qui commande, qui possède, qui publie » reste posée même quand la notice est complète ; le [catalogue des vices](/blog/catalogue-vices-sondages) en fait une famille à part.
+
 **Manipulation documentée.** En 2000, lors de la primaire républicaine de Caroline du Sud, des appels présentés comme des sondages demandent aux électeurs s'ils seraient « plus ou moins susceptibles de voter pour John McCain s'ils savaient qu'il avait eu un enfant illégitime avec une femme noire ». L'affirmation est fausse, et elle vise la fille adoptive des McCain, née au Bangladesh. Ce n'est pas un sondage : c'est un push poll, c'est-à-dire de la communication politique déguisée en mesure.
 
 ## 15. Comment évaluer un sondage au cas par cas
