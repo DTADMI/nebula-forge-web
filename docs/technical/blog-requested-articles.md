@@ -61,6 +61,7 @@ La passe de profondeur et de maillage sur l'ensemble du blog est **terminée** :
 | 20 | La vengeance comme moteur : shōnen, manhwa, et ce que le coût révèle | `vengeance-moteur-recits-shonen-manhwa` | **planifié** (issu de la même note ; Girard, Nietzsche, Vinland Saga, L'Attaque des Titans ; développer la réception et le marché) |
 | 21 | L'exception comme idéologie : power fantasy, mérite et plateformes | `exception-ideologie-power-fantasy-merite` | **planifié** (issu de la même note ; néolibéralisme, Naver/Kakao, Solo Leveling ; développer l'économie de la sérialité) |
 | 22 | Data, Spock, HAL : l'émotion dans Star Trek et la définition de la personne | `star-trek-emotion-data-spock-personne` | **planifié** (issu de la même note ; « The Measure of a Man », la puce d'émotion, Lal) |
+| 23 | La Bataille du Chili, de Patricio Guzmán : analyse détaillée | `bataille-du-chili-guzman-documentaire` | **écrit** 2026-11-26 (FR+EN, ordre 226 : trois parties, méthode, pouvoir populaire, critiques, fabrication, Jorge Müller, restauration 2K, grille ; sources vérifiées : Icarus Films, NYT 2023, Village Voice 2023, Senses of Cinema, Kael) |
 
 Note : le comparatif QS/PQ ne s'applique **qu'à la note sur la victoire du PQ**, pas à la série des comparatifs par niveau.
 
