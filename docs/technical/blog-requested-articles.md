@@ -73,6 +73,11 @@ La passe de profondeur et de maillage sur l'ensemble du blog est **terminée** :
 | 32 | Gauche camerounaise : UPC, guerre oubliée et njangi | `gauche-camerounaise-upc-independance` | **écrit** 2026-11-26 (FR+EN, ordre 232 ; sources : Joseph, Mbembe, Terretta) |
 | 33 | Gauche burkinabè : Sankara, révolution et groupements Naam | `gauche-burkinabe-sankara-revolution` | **écrit** 2026-11-26 (FR+EN, ordre 233 ; sources : Jaffré, Englebert, FNGN) |
 | 34 | Gauche ivoirienne : RDA, miracle et guerre | `gauche-ivoirienne-rda-gbagbo` | **écrit** 2026-11-26 (FR+EN, ordre 234 ; sources : Loucou, Banégas, Plateforme cacao) |
+| 35 | Gauches d'Asie du Sud (Inde, Pakistan, Bangladesh, Sri Lanka, Népal) | `gauches-asie-du-sud` | **écrit** 2026-11-26 (FR+EN, ordre 235 : Nehru, Kerala, Naxalbari, Bhutto, Mujib, LSSP, maoïstes népalais, caste, microcrédit ; sources : Guha, Frankel, Kearney) |
+| 36 | Gauches d'Asie du Sud-Est (Vietnam, Laos, Cambodge, Indonésie, Philippines, Birmanie, Thaïlande, Malaisie) | `gauches-asie-du-sud-est` | **écrit** 2026-11-26 (FR+EN, ordre 236 : PCV, Khmers rouges, PKI 1965, NPA, voie birmane, tableau comparatif ; sources : Kiernan, Roosa, Bello) |
+| 37 | Gauches d'Afrique de l'Ouest par pays (Sénégal, Ghana, Guinée, Mali, Nigeria) | `gauches-afrique-de-l-ouest-pays` | **planifié** (à différencier de la note régionale 227 : angle État-providence et syndicats) |
+| 38 | Gauches d'Afrique orientale et australe par pays (Tanzanie, Kenya, Zambie, Zimbabwe, Mozambique, Angola, Afrique du Sud) | `gauches-afrique-orientale-australe-pays` | **planifié** |
+| 39 | Gauches d'Asie de l'Est (Chine, Japon, Corées, Taïwan) | `gauches-asie-de-l-est` | **planifié** (lot 4) |
 | 35 | Gauches d'Afrique de l'Ouest (Sénégal, Ghana, Guinée, Mali, Nigeria) | `gauches-afrique-de-l-ouest` | **planifié** (lot pays suivant) |
 | 36 | Gauches d'Afrique orientale et australe (Tanzanie, Kenya, Zambie, Zimbabwe, Mozambique, Angola, Afrique du Sud) | `gauches-afrique-orientale-australe` | **planifié** |
 
