@@ -37,6 +37,9 @@ export interface RenderImageOptions {
   background: string;
   dark: boolean;
   rotation: { x: number; y: number };
+  nodeSize?: number;
+  edgeThickness?: number;
+  showEdgeLabels?: boolean;
 }
 
 export async function renderImageBlob(
@@ -59,6 +62,9 @@ export async function renderImageBlob(
     showLegend: options.showLegend,
     background: options.background,
     dark: options.dark,
+    nodeSize: options.nodeSize,
+    edgeThickness: options.edgeThickness,
+    showEdgeLabels: options.showEdgeLabels,
   });
 
   const blob = await new Promise<Blob | null>((resolve) => {

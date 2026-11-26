@@ -844,3 +844,37 @@
     transition: none;
   }
 }
+
+/* ---------------------------------------------------------------------------
+   Impression / PDF de la cartographie relationnelle
+   On n'imprime que ce qui explique le document : le titre, la carte, la barre
+   de statut et la legende dessinee. Les commandes, les onglets et les panneaux
+   sont des outils de travail, pas du contenu : les imprimer salirait la sortie
+   et ferait croire que la carte est un formulaire. `:has()` degrade proprement :
+   sans lui, l'impression reste possible, simplement avec la navigation du site.
+   --------------------------------------------------------------------------- */
+@media print {
+  body:has([data-cartographie-print]) header.fixed,
+  body:has([data-cartographie-print]) footer {
+    display: none !important;
+  }
+
+  [data-cartographie-print] aside,
+  [data-cartographie-print] [role="tablist"],
+  [data-cartographie-print] button {
+    display: none !important;
+  }
+
+  [data-cartographie-print] canvas {
+    width: 100% !important;
+    height: 420px !important;
+  }
+
+  [data-cartographie-print] .rounded-xl,
+  [data-cartographie-print] .rounded-xl * {
+    border-color: #94a3b8 !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+    box-shadow: none !important;
+  }
+}

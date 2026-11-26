@@ -28,8 +28,22 @@ export interface SceneOptions {
   dark: boolean;
   /** Deplacement du cadrage (glisser-deposer), en pixels ecran. */
   offset?: { x: number; y: number };
+  /** Personne selectionnee : anneau clair et etiquettes forcees. */
   highlightId?: string | null;
+  /** Voisinage mis en evidence (selection ou survol). */
+  highlightIds?: string[] | null;
+  /** Vrai pour estomper ce qui n'est pas dans `highlightIds`. */
+  dimOthers?: boolean;
+  /** Diametre de base des noeuds, en pixels avant projection. */
+  nodeSize?: number;
+  /** Epaisseur de base des traits. */
+  edgeThickness?: number;
+  /** Etiquettes des liens, independamment de celles des noeuds. */
+  showEdgeLabels?: boolean;
 }
+
+const DEFAULT_NODE_SIZE = 22;
+const DEFAULT_EDGE_THICKNESS = 2;
 
 const FONT_STACK_FALLBACK = DEFAULT_LABEL_STYLE.family;
 
@@ -144,8 +158,14 @@ function drawArrow(
   ctx.fill();
 }
 
-function nodeRadius(scale: number): number {
-  return Math.max(6, 11 * scale);
+/**
+ * Rayon d'un noeud. La projection reduit les distances, mais un noeud ne doit pas
+ * devenir un point invisible quand la carte est dezoomee : le rayon suit donc la
+ * profondeur sans suivre toute l'echelle (facteur 0,6 a 1 selon l'echelle). Un
+ * lecteur doit pouvoir viser un noeud a 35 % de zoom.
+ */
+function nodeRadiusFor(scale: number, nodeSize: number): number {
+  return Math.max(3.5, (nodeSize / 2) * (0.6 + 0.4 * scale));
 }
 
 function drawShape(
@@ -287,6 +307,23 @@ export function drawScene(
   }
 
   const byId = new Map(document.people.map((person) => [person.id, person]));
+  const nodeSize = options.nodeSize ?? DEFAULT_NODE_SIZE;
+  const edgeThickness = options.edgeThickness ?? DEFAULT_EDGE_THICKNESS;
+  const showEdgeLabels = options.showEdgeLabels ?? options.showLabels;
+  const selectedId = options.highlightId ?? null;
+  const highlight = options.highlightIds ? new Set(options.highlightIds) : null;
+  // Une etiquette illisible ne doit pas etre dessinee : sur un document dense et
+  // dezoome, les noms se chevauchent et la carte devient un bloc de texte gris.
+  // Le seuil depend donc AUSSI du nombre de noeuds : sept personnes doivent garder
+  // leurs noms meme ajustees a un ecran de telephone (zoom 0,3), alors que cent
+  // personnes doivent les perdre tant qu'on n'a pas zoome.
+  const labelsVisible = options.showLabels && (zoom >= 0.7 || document.people.length <= 30);
+  // Sous ce zoom, seuls les noms restent : un sous-titre et une etiquette de lien
+  // a 32 % se chevauchent et forment un pâté. Ce qui est secondaire s'efface en
+  // premier, ce qui est essentiel (le nom) reste.
+  const secondaryVisible = zoom >= 0.6;
+  const edgeLabelsVisible = showEdgeLabels && secondaryVisible;
+  const radiusOf = (scale: number) => nodeRadiusFor(scale, nodeSize);
 
   // Les liens se dessinent avant les noeuds : un lien qui traverse un cercle
   // donne l'impression que le noeud est devant, ce qui est le comportement voulu.
@@ -299,22 +336,20 @@ export function drawScene(
     if (!fromPerson || !toPerson) continue;
 
     const highlighted =
-      !options.highlightId ||
-      relation.from === options.highlightId ||
-      relation.to === options.highlightId;
-    ctx.globalAlpha = highlighted ? 1 : 0.28;
-    const lineWidth = Math.max(1.2, 2.2 * ((from.scale + to.scale) / 2)) * relation.weight;
+      !highlight || highlight.has(relation.from) || highlight.has(relation.to);
+    ctx.globalAlpha = highlighted ? 1 : 0.22;
+    const lineWidth = Math.max(1, edgeThickness * ((from.scale + to.scale) / 2)) * relation.weight;
 
     strokeStyledLine(ctx, from.x, from.y, to.x, to.y, relation.lineStyle, relation.color, lineWidth);
 
     if (relation.direction === "forward" || relation.direction === "both") {
-      drawArrow(ctx, from.x, from.y, to.x, to.y, relation.color, nodeRadius(to.scale) + 2);
+      drawArrow(ctx, from.x, from.y, to.x, to.y, relation.color, radiusOf(to.scale) + 2);
     }
     if (relation.direction === "both") {
-      drawArrow(ctx, to.x, to.y, from.x, from.y, relation.color, nodeRadius(from.scale) + 2);
+      drawArrow(ctx, to.x, to.y, from.x, from.y, relation.color, radiusOf(from.scale) + 2);
     }
 
-    if (relation.label && options.showLabels) {
+    if (relation.label && edgeLabelsVisible) {
       const labelX = (from.x + to.x) / 2;
       const labelY = (from.y + to.y) / 2 - 6;
       ctx.font = "11px " + FONT_STACK_FALLBACK;
@@ -339,45 +374,57 @@ export function drawScene(
   for (const person of ordered) {
     const point = projected.get(person.id);
     if (!point) continue;
-    const isDimmed = options.highlightId !== null && options.highlightId !== undefined && options.highlightId !== person.id
-      ? document.relations.some(
-          (relation) =>
-            (relation.from === options.highlightId && relation.to === person.id) ||
-            (relation.to === options.highlightId && relation.from === person.id)
-        ) === false
-      : false;
+    const isDimmed = Boolean(options.dimOthers && highlight && !highlight.has(person.id));
+    const isSelected = selectedId === person.id;
+    const radius = radiusOf(point.scale);
 
-    ctx.globalAlpha = isDimmed ? 0.35 : 1;
+    ctx.globalAlpha = isDimmed ? 0.3 : 1;
+    if (highlight?.has(person.id) || isSelected) {
+      ctx.beginPath();
+      ctx.arc(point.x, point.y, radius + 7, 0, Math.PI * 2);
+      ctx.fillStyle = person.color;
+      ctx.globalAlpha = isDimmed ? 0.12 : 0.16;
+      ctx.fill();
+      ctx.globalAlpha = isDimmed ? 0.3 : 1;
+    }
+
     drawShape(
       ctx,
       person,
       point.x,
       point.y,
-      nodeRadius(point.scale),
+      radius,
       person.color,
-      options.highlightId === person.id ? "#f8fafc" : dark ? "#0f172a" : "#ffffff",
-      options.highlightId === person.id ? 3 : 2
+      isSelected ? "#f8fafc" : dark ? "#0f172a" : "#ffffff",
+      isSelected ? 3 : 2
     );
 
-    if (options.showLabels) {
+    const labelBaseline = point.y + radius + 5;
+    if ((labelsVisible || isSelected) && labelBaseline > 0 && labelBaseline < height - 2) {
       ctx.font = fontOf(person);
       ctx.textAlign = "center";
       ctx.textBaseline = "top";
-      const baseline = point.y + nodeRadius(point.scale) + 5;
+      const baseline = point.y + radius + 5;
+      // Une etiquette collee au bord serait coupee : on la ramene dans la toile
+      // plutot que de laisser un nom tronque, qui se lirait comme un autre nom.
+      const nameHalf = ctx.measureText(person.name).width / 2;
+      const labelX = Math.min(Math.max(point.x, nameHalf + 4), width - nameHalf - 4);
       ctx.lineJoin = "round";
       ctx.strokeStyle = background;
       ctx.lineWidth = 3;
-      ctx.strokeText(person.name, point.x, baseline);
+      ctx.strokeText(person.name, labelX, baseline);
       ctx.fillStyle = labelColorOf(person, dark);
-      ctx.fillText(person.name, point.x, baseline);
+      ctx.fillText(person.name, labelX, baseline);
 
-      if (person.subtitle) {
+      if (person.subtitle && (secondaryVisible || isSelected)) {
         ctx.font = `${Math.max(9, person.labelStyle.size - 2)}px ${person.labelStyle.family}`;
         const subtitleY = baseline + person.labelStyle.size + 2;
-        ctx.strokeText(person.subtitle, point.x, subtitleY);
+        const subtitleHalf = ctx.measureText(person.subtitle).width / 2;
+        const subtitleX = Math.min(Math.max(point.x, subtitleHalf + 4), width - subtitleHalf - 4);
+        ctx.strokeText(person.subtitle, subtitleX, subtitleY);
         ctx.globalAlpha = 0.75;
-        ctx.fillText(person.subtitle, point.x, subtitleY);
-        ctx.globalAlpha = isDimmed ? 0.35 : 1;
+        ctx.fillText(person.subtitle, subtitleX, subtitleY);
+        ctx.globalAlpha = isDimmed ? 0.3 : 1;
       }
     }
     ctx.globalAlpha = 1;

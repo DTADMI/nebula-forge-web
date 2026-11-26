@@ -1,0 +1,97 @@
+import { test, expect } from "@playwright/test";
+
+/**
+ * La cartographie relationnelle doit etre joignable et fonctionner sans toile.
+ *
+ * POURQUOI CE TEST N'EXISTE PAS POUR LE CANVAS
+ * Un clic sur des coordonnees de canvas est un test qui casse au premier changement de
+ * simulation : il ne prouverait rien de durable. Ce qui est verifie ici, c'est le
+ * CONTRAT de la page : elle se charge, la recherche filtre vraiment, le tableau porte
+ * les memes donnees que la carte, l'export produit un fichier, et rien ne deborde a
+ * 320 px. Le dessin lui-meme est couvert par les tests unitaires (toile enregistreuse).
+ */
+
+// Le site est en francais par defaut, mais le fournisseur i18n suit d'abord la
+// langue du navigateur : un Chromium neuf demande l'anglais et l'interface sortirait
+// en anglais. On fixe donc la langue attendue au lieu de dependre de la machine qui
+// execute le test.
+test.beforeEach(async ({ context }) => {
+  await context.addInitScript(() => {
+    try {
+      window.localStorage.setItem("nebula-forge-locale", "fr");
+    } catch {
+      // stockage indisponible : le test qui suit dira ce qu'il voit
+    }
+  });
+});
+
+const SAMPLE_PEOPLE = 7;
+const SAMPLE_RELATIONS = 8;
+
+test("la page se charge et annonce ses compteurs", async ({ page }) => {
+  const response = await page.goto("/cartographie");
+
+  expect(response?.status()).toBe(200);
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Cartographie relationnelle");
+  await expect(page.getByRole("img", { name: /Exemple/i })).toBeVisible();
+  await expect(page.getByText(`${SAMPLE_PEOPLE}/${SAMPLE_PEOPLE}`)).toBeVisible();
+});
+
+test("le tableau montre les memes liens que la carte, et la recherche filtre", async ({ page }) => {
+  await page.goto("/cartographie");
+  await page.getByRole("button", { name: "Tableau" }).click();
+
+  const rows = page.locator("main tbody tr");
+  await expect(rows).toHaveCount(SAMPLE_RELATIONS);
+
+  const search = page.locator("#cartographie-search");
+  await search.fill("Elise");
+  await expect(page.getByText(`1/${SAMPLE_PEOPLE}`)).toBeVisible();
+  await expect(rows).toHaveCount(0);
+
+  await search.fill("zzz");
+  await expect(page.getByText(/Aucune personne ne correspond/)).toBeVisible();
+
+  await page.getByRole("button", { name: "Effacer la recherche" }).click();
+  await expect(rows).toHaveCount(SAMPLE_RELATIONS);
+});
+
+test("l'arbre affiche la racine et la vue revient au graphe", async ({ page }) => {
+  await page.goto("/cartographie");
+  await page.getByRole("button", { name: "Arbre" }).click();
+
+  await expect(page.getByText("Ada").first()).toBeVisible();
+  await expect(page.getByText(/La toile n'est pas utilisée dans cette vue/)).toBeVisible();
+
+  await page.getByRole("button", { name: "Graphe 2D" }).click();
+  await expect(page.getByRole("img", { name: /Exemple/i })).toBeVisible();
+});
+
+test("l'export de donnees produit un fichier", async ({ page }) => {
+  await page.goto("/cartographie");
+  await page.getByRole("tab", { name: "Fichier de données" }).click();
+
+  const downloadPromise = page.waitForEvent("download");
+  await page.getByRole("button", { name: "JSON" }).click();
+  const download = await downloadPromise;
+
+  expect(download.suggestedFilename()).toMatch(/\.json$/);
+});
+
+test("a 320 px, rien ne deborde et les panneaux restent joignables", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 720 });
+  await page.goto("/cartographie");
+
+  const overflow = await page.evaluate(
+    () => document.documentElement.scrollWidth - document.documentElement.clientWidth
+  );
+  expect(overflow).toBeLessThanOrEqual(1);
+
+  await page.getByRole("button", { name: "Panneaux" }).click();
+  await expect(page.getByRole("dialog", { name: "Panneaux de la carte" })).toBeVisible();
+  await page.getByRole("tab", { name: "Filtres" }).click();
+  await expect(page.getByRole("checkbox").first()).toBeVisible();
+
+  await page.getByRole("button", { name: "Fermer les panneaux" }).click();
+  await expect(page.getByRole("dialog", { name: "Panneaux de la carte" })).toBeHidden();
+});

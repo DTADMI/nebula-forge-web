@@ -1,0 +1,255 @@
+# Cartographie relationnelle : cahier des charges, architecture et limites
+
+> **Owner** : Nebula Forge Digital Studio
+> **Derniere mise a jour** : 2026-11-26
+> **Surface** : `nebula-forge-web`, route `/cartographie`
+> **Origine** : le visualiseur de reseau de Velvet Galaxy (`app/network/network-visualization.tsx`,
+> 2 347 lignes, plus cinq dialogues). Ce document reprend son **cahier des charges** et
+> explique, fonctionnalite par fonctionnalite, ce qui est repris, adapte ou ecarte.
+
+---
+
+## 1. Objectif
+
+Offrir a **n'importe qui**, sans compte et sans base de donnees, un visualiseur de
+relations qui :
+
+1. se nourrit d'un fichier (JSON, YAML, CSV) ou d'un formulaire ;
+2. laisse la personne nommer ses propres liens, couleurs, formes et styles de trait ;
+3. se lit en **tableau, arbre, graphe 2D et galaxie 3D** ;
+4. affiche une **legende** qui explique chaque trait et chaque forme ;
+5. s'exporte en image (PNG, JPEG), en document imprimable (PDF via l'impression) et en
+   fichier de donnees ;
+6. sert de **demonstration du studio** : ce que nous savons faire en interface, en
+   ergonomie, en mobile, en retour d'information, sans casser l'architecture du site.
+
+### Non-objectifs, enonces pour eviter la derive
+
+- Ce n'est **pas** un reseau social : pas de comptes, pas de profils publics, pas de
+  demandes d'amitie, pas de moderation, pas de subscription.
+- Ce n'est **pas** un outil d'analyse de reseau : pas de calcul de centralite, pas de
+  detection de communaute, pas de note d'influence.
+- Ce n'est **pas** un service : rien n'est stocke sur un serveur, rien n'est envoye.
+
+---
+
+## 2. Le cahier des charges herite de Velvet Galaxy
+
+Inventaire releve dans le code source de VG (fichier et dialogues cites). La colonne
+« statut » est celle du present document : **repris** (meme intention), **adapte**
+(meme intention, autre mecanique parce que le contexte change), **ecarte** (specificite
+du reseau social, sans objet ici).
+
+### 2.1 Modele de donnees
+
+| # | Fonctionnalite VG | Source | Statut | Commentaire |
+| --- | --- | --- | --- | --- |
+| 1 | Noeuds typés : vous, groupe, profil externe | `network-visualization.tsx` (`NetworkNode.type`) | adapte | Trois origines deviennent des **groupes** declares par la personne, plus une racine facultative |
+| 2 | Couleur de noeud personnalisable | `nodeColors`, `external_profiles.node_color` | repris | Couleur par personne, heritee du groupe |
+| 3 | Notes libres par personne | `node-edit-dialog` (champ `Notes`) | repris | Non dessinees, presentes dans les donnees exportees |
+| 4 | Sous-titre (role, dates) | `display_name` + `member_count` | adapte | Champ `subtitle` libre, sans semantique de reseau |
+| 5 | Types de liens predefinis (ami, partenaire, famille, collegue, connaissance) | `relationshipFilters`, legende | ecarte | Une taxonomie imposee contredit la regle « les mots sont ceux de la personne » |
+| 6 | Types de liens personnalises (libelle, description, couleurs, style de trait) | `custom_relationship_types`, `relationship-type-selector.tsx` | repris | Devient la **legende** : identifiant, libelle, couleur, style de trait, forme |
+| 7 | Plusieurs liens entre deux memes personnes | `relationships[nodeId]` (tableau) | repris | Aucune contrainte d'unicite par paire |
+| 8 | Liens temporaires non enregistres | `temporaryRelationships` | ecarte | Sans base de donnees, tout est « temporaire » : la notion disparait |
+| 9 | Demande d'approbation d'un type personnalise | `requested_label`, statut de demande | ecarte | Mecanique sociale (consentement entre comptes), sans objet |
+| 10 | Profils externes (personne hors plateforme) | `external_profiles`, `custom-relationship-dialog.tsx` | adapte | Tout le document est externe : la distinction disparait |
+| 11 | Notes par lien | `external_relationships.notes` | repris | Champ `notes` ajoute au lien (nouveau) |
+
+### 2.2 Rendu
+
+| # | Fonctionnalite VG | Source | Statut | Commentaire |
+| --- | --- | --- | --- | --- |
+| 12 | Projection 3D (rotation X puis Y, perspective) | `project3DTo2D` | repris | Reecrite en fonction pure et testee |
+| 13 | Zoom 0,5 a 3 | `handleWheel`, `handleZoomIn` | repris | 0,15 a 6 (les grands documents en ont besoin) |
+| 14 | Rotation automatique | `autoRotate` | repris, desactive par defaut | Off par defaut et refuse sous `prefers-reduced-motion` |
+| 15 | Champ d'etoiles en fond | `stars`, animation | ecarte | Decor sans fonction ; la sobriete est une valeur du site |
+| 16 | Halo et anneau de selection | `auraSize`, `isSelected` | repris | Le halo marque la selection, l'anneau marque le survol clavier |
+| 17 | Etiquettes affichees selon le zoom | `index === 0 \|\| zoom > 1.2 \|\| isSelected` | repris | Regle equivalente : etiquettes masquees quand le zoom est trop faible pour lire |
+| 18 | Cinq styles de trait (plein, tirete, pointille, double, ondule) | `lineStyle` | repris | Meme liste, meme intention |
+| 19 | Epaisseur de trait reglable (1 a 8) | `edgeThickness` | repris | Reglage global plus un poids par lien |
+| 20 | Taille de noeud reglable (8 a 32) | `nodeSize` | repris | Reglage global, 6 a 28 |
+| 21 | Espacement des noeuds reglable (150 a 600) | `nodeSpacing` | repris | Agit sur l'etendue de la simulation |
+| 22 | Nombre maximal de noeuds (10 a 200) | `maxNodes` | adapte | Devient un **plafond d'affichage** avec compteur explicite, pas une coupe silencieuse |
+| 23 | Etiquettes de liens activables | `showEdgeLabels` | repris | Bascule dediee |
+| 24 | Couleurs par categorie (vous, groupes, externes) | `nodeColors` | adapte | Couleurs par groupe, editees dans la legende |
+| 25 | Formes de noeud | absent (cercles seulement) | ajout | Quatre formes pour distinguer sans dependre de la couleur (accessibilite) |
+
+### 2.3 Interaction
+
+| # | Fonctionnalite VG | Source | Statut | Commentaire |
+| --- | --- | --- | --- | --- |
+| 26 | Glisser pour pivoter | `handleMouseMove` | repris | En vue galaxie ; en graphe 2D le glisser deplace |
+| 27 | Maj + glisser pour deplacer le cadrage | `cameraOffset` | repris | Bouton droit ou Maj |
+| 28 | Ctrl + glisser pour deplacer un noeud | `manualPositions` | repris | Mode « placer » explicite, pas un modificateur cache |
+| 29 | Molette pour zoomer | `handleWheel` | repris | Plus pincement a deux doigts sur mobile |
+| 30 | Clic sur un noeud : panneau de details | carte `selectedNode` | repris | Nom, sous-titre, groupe, notes, nombre de liens, liens listes |
+| 31 | Double-clic : centrer et mettre en evidence | `centerNodeInView`, `highlightConnections` | repris | Double-clic ou touche `c` |
+| 32 | Clic sur un lien : edition | `isEdgeEditOpen`, avertissement | adapte | Selection d'un lien, mise en evidence des deux extremites, edition dans l'onglet Modifier |
+| 33 | Masquer un noeud | `hiddenNodes` | repris | Avec compteur et bouton « tout reafficher » |
+| 34 | Recherche de noeuds | `searchQuery` | repris | Champ visible, compteur de resultats, message quand rien ne correspond |
+| 35 | Filtre par type de lien | `relationshipFilters` | repris | Cases a cocher alimentees par la legende |
+| 36 | Afficher les groupes / seulement les personnalises | `showGroups`, `showCustomOnly` | adapte | Devient « filtrer par groupe » et « filtrer par type de lien » |
+| 37 | Statistiques (connexions, visibles, caches, liens, zoom) | carte « Your Network » | repris | Meme information, en une seule barre de statut lisible |
+| 38 | Aide des gestes a l'ecran | carte « Your Network » | repris | Aide contextuelle depliable, raccourcis listes |
+| 39 | Mode navigation / mode deplacement manuel | `manualPositionMode` | repris | Bascule nommee, icone et infobulle |
+
+### 2.4 Donnees et sorties
+
+| # | Fonctionnalite VG | Source | Statut | Commentaire |
+| --- | --- | --- | --- | --- |
+| 40 | Export PNG | `handleExportImage` | repris | Plus JPEG, plus previsualisation de ce qui sera exporte |
+| 41 | Import JSON | absent (Supabase) | ajout | Plus YAML et CSV, avec messages d'erreur par ligne |
+| 42 | Lecture en tableau | absent | ajout | Accessibilite : les donnees restent lisibles sans canvas |
+| 43 | Lecture en arbre | absent | ajout | Hierarchie quand elle existe |
+| 44 | Legende a l'ecran et a la fin | carte « Map Legend » | repris | Legende dessinee **et** version HTML, avec les interactions |
+| 45 | Liens vers profils et groupes | `/profile/[id]`, `/groups/[id]` | ecarte | Ces surfaces n'existent pas dans NFW |
+| 46 | Avatars, nombre de membres | `Avatar`, `member_count` | ecarte | Aucune photo, aucun compteur social |
+| 47 | Acces reserve aux abonnes | `checkSubscriptionStatus` | ecarte | Une demonstration du studio se montre, elle ne se verrouille pas |
+| 48 | Persistance en base | Supabase, 8 tables | ecarte | Aucune base : le document vit dans l'onglet et dans le fichier exporte |
+
+**Total : 48 fonctionnalites inventoriees, 31 reprises, 7 adaptees, 10 ecartees.**
+
+---
+
+## 3. Ce que le visualiseur refuse de faire
+
+Ce sont des regles de conception, pas des intentions. Chacune se verifie dans le code.
+
+1. **Aucune note sur les personnes.** Pas de centralite, pas de « personne la plus
+   connectee », pas de classement. Un graphe social qui note des gens fabrique une
+   hierarchie que personne n'a demandee.
+2. **Aucun vocabulaire impose.** Pas de taxonomie ami, partenaire, famille : la personne
+   nomme ses liens. Une liste par defaut serait lue comme un modele a suivre.
+3. **Aucune deduction.** Ce qui est dessine est ce qui est declare. Pas de lien suggere,
+   pas de « vous connaissez peut-etre ».
+4. **Aucune sortie de donnees.** Le fichier est lu dans le navigateur, le document reste
+   en memoire de l'onglet, rien n'est envoye, rien n'est mesure. La page le dit a
+   l'endroit ou la personne depose son fichier, pas dans une politique.
+5. **Aucune capture d'attention.** La rotation automatique est eteinte par defaut et
+   refusee sous `prefers-reduced-motion` ; aucune animation ne demarre seule.
+6. **Aucune donnee personnelle dans l'exemple.** L'exemple livre est fictif, et
+   l'import rappelle que des noms de personnes reelles sont des donnees personnelles.
+
+---
+
+## 4. Architecture
+
+### 4.1 Couches, et pourquoi
+
+```
+app/cartographie/page.tsx          serveur : metadonnees seulement
+components/cartographie/
+  cartographie-client.tsx          orchestrateur : etat, onglets, import, export
+  map-view.tsx                     toile + interactions + recouvrements
+  map-panels.tsx                   recherche, reglages, filtres, details, legende, aide
+  table-tree-views.tsx             tableau et arbre
+  editor-panels.tsx                edition du document brut
+lib/cartographie/
+  schema.ts                        document, valeurs par defaut, incoherences
+  parse.ts                         JSON / YAML / CSV, import et export
+  layout.ts                        forces 2D et 3D, arbre, projection (pur)
+  view.ts                          filtres, statistiques, test de survol (pur)
+  render.ts                        dessin canvas (pur a la toile pres)
+  export.ts                        PNG / JPEG hors ecran, fichiers
+```
+
+Regle de dependance, dans un seul sens : `schema <- parse <- layout <- view <- render`, et
+les composants consomment la couche `lib` sans jamais y dessiner. Consequences concretes :
+
+- **aucun etat de document dans `render.ts`** : il recoit un document resolu et des
+  positions, donc il ne peut pas diverger de l'export ou du tableau ;
+- **aucune dependance ajoutee** : ni d3, ni three.js. La projection et la simulation
+  tiennent en 300 lignes testables, contre des centaines de kilooctets pour un site public
+  dont la page d'accueil pese deja ce qu'elle pese ;
+- **determinisme** : la simulation prend une graine fixe. Deux rendus d'un meme document
+  donnent la meme image, sinon l'export n'a pas de valeur et un test visuel ne veut rien dire ;
+- **respect de l'architecture NFW** : page serveur pour les metadonnees, tout l'interactif
+  dans un composant client unique, aucun route handler, aucune base, aucun secret.
+
+### 4.2 Pourquoi pas un paquet partage avec Velvet Galaxy
+
+VG lit huit tables et suppose une session : son visualiseur n'est pas un composant
+reutilisable, c'est une surface applicative. Extraire un paquet commun entre deux depots
+distincts serait une decision d'architecture separee (ADR), a prendre le jour ou les deux
+cotes voudront la meme mecanique. En attendant, ce qui voyage est le **cahier des
+charges** (ce document), pas le code.
+
+---
+
+## 5. Interface, ergonomie, mobile
+
+### 5.1 Regles tenues
+
+- **Une seule zone de defilement par cadre** : la toile ne defile pas (on la deplace et
+  on la zoome), la colonne de panneaux defile a l'interieur d'elle-meme, et la feuille
+  basse mobile aussi. La PAGE, elle, defile comme n'importe quelle page de contenu du
+  site : elle porte un titre, une explication et une carte, et sur un telephone la carte
+  commence apres une hauteur d'ecran de contexte. C'est assume plutot que pretendu :
+  l'alternative serait de supprimer le texte qui explique l'outil.
+- **Les controles restent visibles** : la barre d'outils et la barre de statut sont fixes,
+  la carte est au centre. On ne fait jamais defiler pour atteindre un bouton utile.
+- **Mobile d'abord** : a moins de 640 px, les panneaux deviennent une feuille basse a
+  onglets (Reglages, Filtres, Legende, Details) ouverte par un bouton unique ; les cibles
+  tactiles font au moins 36 px ; aucune information n'est reservee au survol.
+- **Aucune attente muette** : chaque action dit son etat. L'import annonce le nombre de
+  personnes lues, l'export annonce le fichier ecrit, un filtre qui ne correspond a rien le
+  dit au lieu d'afficher une toile vide.
+- **Deux chemins partout** : chaque action a un bouton **et** un raccourci, et les
+  raccourcis sont listes dans l'aide (`?`).
+- **Etats visibles** : tout controle montre son etat (`aria-pressed`, fond, coche) et son
+  infobulle ; un bouton inerte n'existe pas.
+- **Contraste et formes** : la distinction entre groupes ne repose pas sur la seule
+  couleur, d'ou les quatre formes de noeud et les cinq styles de trait.
+
+### 5.2 Raccourcis
+
+`+` / `-` zoom, `0` recadrer, `f` recherche, `v` changer de vue, `l` legende,
+`h` masquer la personne selectionnee, `c` centrer, `Echap` fermer un panneau, `?` aide.
+
+---
+
+## 6. Donnees et confidentialite
+
+| Question | Reponse tenue par le code |
+| --- | --- |
+| Ou va le fichier importe ? | nulle part : `File.text()` puis analyse en memoire |
+| Le document est-il conserve ? | non, sauf si la personne exporte ; fermer l'onglet le perd, et c'est dit |
+| Y a-t-il une mesure d'usage ? | non : aucune balise, aucun evenement, aucun identifiant |
+| Que dire des personnes reelles ? | un rappel dans la zone d'import : des noms de personnes sont des donnees personnelles |
+
+Le choix de **ne pas** persister est deliberé : un stockage local silencieux dans un
+navigateur partage laisserait des noms de personnes a la disposition de la session
+suivante.
+
+---
+
+## 7. Tests et verifications
+
+| Ce qui est verifie | Moyen |
+| --- | --- |
+| Resolution du document (defauts, doublons, liens orphelins) | `tests/unit/cartographie-schema.test.ts` |
+| Import et export des trois formats | `tests/unit/cartographie-parse.test.ts` |
+| Determinisme des mises en page et projection | `tests/unit/cartographie-layout.test.ts` |
+| Filtres, statistiques, test de survol, voisinage | `tests/unit/cartographie-view.test.ts` |
+| Le rendu ecrit bien etiquettes et legende, et sait se taire | `tests/unit/cartographie-layout.test.ts` (toile enregistreuse) |
+| Compilation, lint, tests, build de production | `tsc --noEmit`, `eslint`, `vitest run`, `next build` |
+| La page se charge, la recherche filtre, le tableau porte les memes liens, l'export produit un fichier, rien ne deborde a 320 px, les panneaux s'ouvrent et se ferment | `e2e/cartographie.spec.ts` (Playwright, 5 cas) |
+| Le rendu s'ajuste a la toile : un document de huit personnes ne sort pas a 35 % illisible sur un ecran de 1 280 px | normalisation de l'etendue dans `forceLayout` + zoom d'ajustement derive dans `map-view.tsx` |
+
+---
+
+## 8. Ce que ce document ne resout pas
+
+- **La disposition automatique parfaite** : une simulation de forces donne une image
+  lisible, pas une image juste. Le placement manuel existe pour cette raison.
+- **Les documents tres grands** : au-dela de quelques centaines de personnes, la toile
+  demande une grille spatiale et une indexation des liens ; ce n'est pas fait.
+- **L'edition des liens par glisser** entre deux noeuds : l'ajout passe par le formulaire.
+- **L'accessibilite complete de la toile** : la vue tableau est le chemin sans canvas, et
+  elle porte les memes donnees, mais une description textuelle automatique de la
+  disposition n'existe pas. Le placement des noeuds se fait au clavier par le mode
+  placement et la touche `C`, pas par une grille navigable.
+- **La collision d'etiquettes** : sous un zoom faible, seuls les noms restent dessines,
+  mais deux personnes tres proches peuvent encore superposer leurs noms. Un anti-collision
+  demanderait un calcul de placement d'etiquettes, qui n'est pas fait.

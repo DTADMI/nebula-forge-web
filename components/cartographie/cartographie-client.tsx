@@ -2,37 +2,74 @@
 
 import { useCallback, useMemo, useRef, useState } from "react";
 import { useTheme } from "next-themes";
-import { Download, FileText, Network, Printer, Table2, Trash2, Upload, Waypoints } from "lucide-react";
+import {
+  Download,
+  FileText,
+  Filter,
+  Info,
+  Layers,
+  Network,
+  PanelRightOpen,
+  Printer,
+  Table2,
+  Trash2,
+  Upload,
+  Waypoints,
+  X,
+} from "lucide-react";
 
-import { CanvasGraph } from "@/components/cartographie/canvas-graph";
+import {
+  DetailsCard,
+  FiltersPanel,
+  HelpList,
+  LegendList,
+  PanelSection,
+  SearchField,
+  SliderField,
+  StatsBar,
+  ToggleField,
+} from "@/components/cartographie/map-panels";
+import { DEFAULT_SETTINGS, MapView, type MapHandle, type MapSettings } from "@/components/cartographie/map-view";
 import { EditorPanels } from "@/components/cartographie/editor-panels";
 import { TableView, TreeView } from "@/components/cartographie/table-tree-views";
 import { useI18n } from "@/lib/i18n";
-import {
-  downloadBlob,
-  downloadText,
-  renderImageBlob,
-  safeFilename,
-  type RenderImageOptions,
-} from "@/lib/cartographie/export";
-import { forceLayout, treeLayout, type Positions } from "@/lib/cartographie/layout";
+import { downloadBlob, downloadText, renderImageBlob, safeFilename } from "@/lib/cartographie/export";
+import { forceLayout, treeLayout, type Positions, type Vec3 } from "@/lib/cartographie/layout";
 import { parseCartographie, serializeDocument, toDraft } from "@/lib/cartographie/parse";
-import { edgePairs } from "@/lib/cartographie/render";
 import {
   SAMPLE_DOCUMENT,
   emptyDocument,
   resolveDocument,
   type CartographieDocumentInput,
+  type ResolvedRelation,
 } from "@/lib/cartographie/schema";
+import {
+  EMPTY_FILTERS,
+  computeStats,
+  filterMap,
+  groupOptions,
+  kindOptions,
+  limitMap,
+  type MapFilters,
+} from "@/lib/cartographie/view";
 
 type ViewMode = "graph" | "galaxy" | "tree" | "table";
 type Tab = "views" | "import" | "edit" | "source";
+type SheetTab = "details" | "settings" | "filters" | "legend" | "help";
 
 const VIEWS: Array<{ id: ViewMode; icon: typeof Network; labelKey: string }> = [
   { id: "graph", icon: Network, labelKey: "cartographie.viewGraph" },
   { id: "galaxy", icon: Waypoints, labelKey: "cartographie.viewGalaxy" },
   { id: "tree", icon: FileText, labelKey: "cartographie.viewTree" },
   { id: "table", icon: Table2, labelKey: "cartographie.viewTable" },
+];
+
+const SHEET_TABS: Array<{ id: SheetTab; icon: typeof Network; labelKey: string }> = [
+  { id: "details", icon: Info, labelKey: "cartographie.detailsTitle" },
+  { id: "settings", icon: PanelRightOpen, labelKey: "cartographie.settingsTitle" },
+  { id: "filters", icon: Filter, labelKey: "cartographie.filtersTitle" },
+  { id: "legend", icon: Layers, labelKey: "cartographie.legendCardTitle" },
+  { id: "help", icon: Info, labelKey: "cartographie.helpTitle" },
 ];
 
 export function CartographieClient() {
@@ -44,38 +81,121 @@ export function CartographieClient() {
   const [draft, setDraft] = useState<CartographieDocumentInput>(SAMPLE_DOCUMENT);
   const [tab, setTab] = useState<Tab>("views");
   const [view, setView] = useState<ViewMode>("graph");
-  const [showLabels, setShowLabels] = useState(true);
-  const [showLegend, setShowLegend] = useState(true);
+  const [settings, setSettings] = useState<MapSettings>(DEFAULT_SETTINGS);
+  const [filters, setFilters] = useState<MapFilters>(EMPTY_FILTERS);
+  const [hiddenGroups, setHiddenGroups] = useState<string[]>([]);
+  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [selectedRelation, setSelectedRelation] = useState<ResolvedRelation | null>(null);
+  const [placement, setPlacement] = useState(false);
+  const [manualPositions, setManualPositions] = useState<Record<string, Vec3>>({});
+  const [zoomPercent, setZoomPercent] = useState(100);
   const [importText, setImportText] = useState("");
   const [importProblems, setImportProblems] = useState<string[]>([]);
   const [importedName, setImportedName] = useState<string | null>(null);
   const [exportNotice, setExportNotice] = useState<string | null>(null);
+  const [sheetOpen, setSheetOpen] = useState(false);
+  const [sheetTab, setSheetTab] = useState<SheetTab>("settings");
 
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
+  const mapRef = useRef<MapHandle | null>(null);
+  const searchInputRef = useRef<HTMLInputElement | null>(null);
 
   const resolved = useMemo(() => resolveDocument(draft), [draft]);
   const document = resolved.document;
 
-  const ids = useMemo(() => document.people.map((person) => person.id), [document.people]);
-  const edges = useMemo(() => edgePairs(document), [document]);
+  // Masquer un groupe se resout en personnes masquees : un seul filtre circule
+  // ensuite, donc la toile, le tableau et le compteur ne peuvent pas diverger.
+  const effectiveFilters = useMemo<MapFilters>(() => {
+    const groupMembers = new Set(
+      document.people.filter((person) => person.group && hiddenGroups.includes(person.group)).map((person) => person.id)
+    );
+    return {
+      ...filters,
+      hiddenPeople: [...new Set([...filters.hiddenPeople, ...groupMembers])],
+    };
+  }, [document.people, filters, hiddenGroups]);
+
+  const filtered = useMemo(() => filterMap(document, effectiveFilters), [document, effectiveFilters]);
+  const limited = useMemo(
+    () => limitMap(filtered, settings.displayLimit),
+    [filtered, settings.displayLimit]
+  );
+
+  const ids = useMemo(() => limited.people.map((person) => person.id), [limited.people]);
+  const edges = useMemo(
+    () => limited.relations.map((relation) => [relation.from, relation.to] as [string, string]),
+    [limited.relations]
+  );
+
+  const layoutPositions = useMemo<Positions>(() => {
+    if (view === "tree") return treeLayout(ids, edges, document.root);
+    return forceLayout(ids, edges, view === "galaxy" ? 3 : 2, {
+      seed: 7,
+      spread: Math.max(60, settings.spacing) * 2,
+    });
+  }, [document.root, edges, ids, settings.spacing, view]);
 
   const positions = useMemo<Positions>(() => {
-    if (view === "tree") return treeLayout(ids, edges, document.root);
-    if (view === "galaxy") return forceLayout(ids, edges, 3, { seed: 7 });
-    return forceLayout(ids, edges, 2, { seed: 7 });
-  }, [view, ids, edges, document.root]);
+    if (Object.keys(manualPositions).length === 0) return layoutPositions;
+    const merged: Positions = { ...layoutPositions };
+    for (const [id, position] of Object.entries(manualPositions)) {
+      if (merged[id]) merged[id] = position;
+    }
+    return merged;
+  }, [layoutPositions, manualPositions]);
 
-  const analyse = useCallback(
+  const stats = useMemo(
+    () => computeStats(document, filtered, zoomPercent / 100, limited.truncated),
+    [document, filtered, limited.truncated, zoomPercent]
+  );
+
+  const kinds = useMemo(() => kindOptions(document), [document]);
+  const groups = useMemo(() => groupOptions(document), [document]);
+
+  const selectedPerson = useMemo(
+    () => document.people.find((person) => person.id === selectedId) ?? null,
+    [document.people, selectedId]
+  );
+
+  const selectedLinks = useMemo(() => {
+    if (!selectedId) return [];
+    return document.relations
+      .filter((relation) => relation.from === selectedId || relation.to === selectedId)
+      .map((relation) => {
+        const otherId = relation.from === selectedId ? relation.to : relation.from;
+        const other = document.people.find((person) => person.id === otherId);
+        return {
+          label: relation.label,
+          kind: relation.kind,
+          color: relation.color,
+          otherName: other?.name ?? otherId,
+        };
+      });
+  }, [document.people, document.relations, selectedId]);
+
+  const analysis = useCallback(
     (text: string, filename?: string) => {
       const result = parseCartographie(text, filename);
       setImportProblems(result.problems);
       if (result.document.people.length > 0) {
         setDraft(toDraft(result.document));
         setImportedName(filename ?? null);
-        setTab("edit");
+        setFilters(EMPTY_FILTERS);
+        setHiddenGroups([]);
+        setManualPositions({});
+        setSelectedId(null);
+        setSelectedRelation(null);
+        setTab("views");
+        setExportNotice(
+          t("cartographie.importDone", {
+            people: result.document.people.length,
+            relations: result.document.relations.length,
+          })
+        );
       }
+      return result;
     },
-    []
+    [t]
   );
 
   const handleFile = useCallback(
@@ -83,9 +203,9 @@ export function CartographieClient() {
       if (!file) return;
       const text = await file.text();
       setImportText(text);
-      analyse(text, file.name);
+      analysis(text, file.name);
     },
-    [analyse]
+    [analysis]
   );
 
   const baseName = safeFilename(document.title || importedName || "", "cartographie");
@@ -94,17 +214,27 @@ export function CartographieClient() {
     async (mime: "image/png" | "image/jpeg") => {
       const exportPositions =
         view === "tree"
-          ? forceLayout(ids, edges, 2, { seed: 7 })
+          ? forceLayout(ids, edges, 2, { seed: 7, spread: Math.max(60, settings.spacing) * 2 })
           : positions;
-      const options: RenderImageOptions = {
-        positions: exportPositions,
-        showLabels,
-        showLegend,
-        background,
-        dark,
-        rotation: view === "galaxy" ? { x: 0.35, y: 0.6 } : { x: 0, y: 0 },
-      };
-      const blob = await renderImageBlob(document, options, mime);
+      const blob = await renderImageBlob(
+        {
+          ...document,
+          people: limited.people,
+          relations: limited.relations,
+        },
+        {
+          positions: exportPositions,
+          showLabels: settings.showLabels,
+          showLegend: settings.showLegend,
+          background,
+          dark,
+          rotation: view === "galaxy" ? { x: 0.34, y: 0.6 } : { x: 0, y: 0 },
+          nodeSize: settings.nodeSize,
+          edgeThickness: settings.edgeThickness,
+          showEdgeLabels: settings.showEdgeLabels,
+        },
+        mime
+      );
       if (!blob) {
         setExportNotice(t("cartographie.exportFailed"));
         return;
@@ -113,32 +243,82 @@ export function CartographieClient() {
       downloadBlob(`${baseName}.${extension}`, blob);
       setExportNotice(t("cartographie.exportDone", { file: `${baseName}.${extension}` }));
     },
-    [baseName, background, dark, document, edges, ids, positions, showLabels, showLegend, t, view]
+    [background, baseName, dark, document, edges, ids, limited, positions, settings, t, view]
   );
 
   const exportText = useCallback(
     (format: "json" | "yaml" | "csv") => {
-      const mime = format === "json" ? "application/json" : format === "yaml" ? "application/yaml" : "text/csv";
+      const mime =
+        format === "json" ? "application/json" : format === "yaml" ? "application/yaml" : "text/csv";
       downloadText(`${baseName}.${format}`, serializeDocument(document, format), mime);
       setExportNotice(t("cartographie.exportDone", { file: `${baseName}.${format}` }));
     },
     [baseName, document, t]
   );
 
+  const toggleKind = useCallback((id: string, visible: boolean) => {
+    setFilters((previous) => ({
+      ...previous,
+      hiddenKinds: visible
+        ? previous.hiddenKinds.filter((kind) => kind !== id)
+        : [...previous.hiddenKinds, id],
+    }));
+  }, []);
+
+  const toggleGroup = useCallback((id: string, visible: boolean) => {
+    setHiddenGroups((previous) =>
+      visible ? previous.filter((group) => group !== id) : [...previous, id]
+    );
+  }, []);
+
+  const hidePerson = useCallback((id: string) => {
+    setFilters((previous) => ({
+      ...previous,
+      hiddenPeople: [...new Set([...previous.hiddenPeople, id])],
+    }));
+    setSelectedId(null);
+  }, []);
+
+  const restoreFilters = useCallback(() => {
+    setFilters((previous) => ({ ...previous, hiddenPeople: [] }));
+    setHiddenGroups([]);
+  }, []);
+
+  const patchSettings = useCallback((patch: Partial<MapSettings>) => {
+    setSettings((previous) => ({ ...previous, ...patch }));
+  }, []);
+
+  const selectPerson = useCallback((id: string | null) => {
+    setSelectedId(id);
+    if (id) setSheetTab("details");
+  }, []);
+
   return (
-    <div className="flex flex-col gap-6">
+    <div className="flex flex-col gap-5" data-cartographie-print>
       <header className="max-w-3xl">
         <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">{t("cartographie.title")}</h1>
-        <p className="mt-3 text-base text-muted-foreground sm:text-lg">{t("cartographie.subtitle")}</p>
+        <p className="mt-3 hidden text-base text-muted-foreground sm:block sm:text-lg">
+          {t("cartographie.subtitle")}
+        </p>
+        <p className="mt-3 text-base text-muted-foreground sm:hidden">{t("cartographie.subtitleShort")}</p>
+        <p className="mt-2 text-[11px] leading-snug text-muted-foreground sm:text-xs" title={t("cartographie.privacyHint")}>
+          {t("cartographie.privacy")}
+        </p>
       </header>
 
-      <div className="flex flex-wrap items-center gap-2" role="tablist" aria-label={t("cartographie.tabsLabel")}>
-        {([
-          { id: "views" as Tab, label: t("cartographie.tabViews") },
-          { id: "import" as Tab, label: t("cartographie.tabImport") },
-          { id: "edit" as Tab, label: t("cartographie.tabEdit") },
-          { id: "source" as Tab, label: t("cartographie.tabSource") },
-        ]).map((entry) => (
+      <div
+        className="flex items-center gap-1.5 overflow-x-auto pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        role="tablist"
+        aria-label={t("cartographie.tabsLabel")}
+      >
+        {(
+          [
+            { id: "views" as Tab, label: t("cartographie.tabViews") },
+            { id: "import" as Tab, label: t("cartographie.tabImport") },
+            { id: "edit" as Tab, label: t("cartographie.tabEdit") },
+            { id: "source" as Tab, label: t("cartographie.tabSource") },
+          ] as const
+        ).map((entry) => (
           <button
             key={entry.id}
             role="tab"
@@ -146,7 +326,7 @@ export function CartographieClient() {
             aria-selected={tab === entry.id}
             onClick={() => setTab(entry.id)}
             title={entry.label}
-            className={`rounded-md border px-3 py-1.5 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 ${
+            className={`shrink-0 rounded-md border px-3 py-1.5 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 ${
               tab === entry.id
                 ? "border-primary bg-primary/10 font-medium text-foreground"
                 : "border-border bg-card text-muted-foreground hover:bg-accent hover:text-foreground"
@@ -158,26 +338,121 @@ export function CartographieClient() {
       </div>
 
       {tab === "views" ? (
-        <section className="flex flex-col gap-4">
-          <div className="flex flex-wrap items-center gap-1.5" role="group" aria-label={t("cartographie.viewsLabel")}>
-            {VIEWS.map((entry) => (
+        <div className="grid items-start gap-4 lg:grid-cols-[minmax(0,1fr)_19rem]">
+          <section className="flex min-w-0 flex-col gap-3" aria-label={t("cartographie.viewsLabel")}>
+            <div className="flex flex-wrap items-center gap-1.5">
+              {VIEWS.map((entry) => (
+                <button
+                  key={entry.id}
+                  type="button"
+                  aria-pressed={view === entry.id}
+                  onClick={() => setView(entry.id)}
+                  title={t(entry.labelKey)}
+                  className={`inline-flex items-center gap-1.5 rounded-md border px-2.5 py-1.5 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 ${
+                    view === entry.id
+                      ? "border-primary bg-primary/10 font-medium text-foreground"
+                      : "border-border bg-card text-muted-foreground hover:bg-accent hover:text-foreground"
+                  }`}
+                >
+                  <entry.icon className="h-4 w-4" aria-hidden="true" />
+                  {t(entry.labelKey)}
+                </button>
+              ))}
+            </div>
+
+            <div className="flex flex-wrap items-center gap-2">
+              <SearchField
+                value={filters.query}
+                resultCount={filtered.people.length}
+                onChange={(query) => setFilters((previous) => ({ ...previous, query }))}
+                inputRef={searchInputRef}
+              />
               <button
-                key={entry.id}
                 type="button"
-                aria-pressed={view === entry.id}
-                onClick={() => setView(entry.id)}
-                title={t(entry.labelKey)}
-                className={`inline-flex items-center gap-1.5 rounded-md border px-2.5 py-1.5 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 ${
-                  view === entry.id
-                    ? "border-primary bg-primary/10 font-medium text-foreground"
-                    : "border-border bg-card text-muted-foreground hover:bg-accent hover:text-foreground"
-                }`}
+                onClick={() => setSheetOpen((value) => !value)}
+                title={t("cartographie.panelsOpen")}
+                className="inline-flex items-center gap-1.5 rounded-md border border-border bg-card px-2.5 py-1.5 text-sm text-foreground transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 lg:hidden"
               >
-                <entry.icon className="h-4 w-4" aria-hidden="true" />
-                {t(entry.labelKey)}
+                <PanelRightOpen className="h-4 w-4" aria-hidden="true" />
+                <span className="hidden sm:inline">{t("cartographie.panelsOpen")}</span>
               </button>
-            ))}
-            <div className="ml-auto flex flex-wrap items-center gap-1.5">
+            </div>
+
+            <StatsBar stats={stats} />
+
+            <p role="status" aria-live="polite" className="sr-only">
+              {selectedPerson
+                ? t("cartographie.announceSelection", { name: selectedPerson.name })
+                : t("cartographie.announceFiltered", {
+                    visible: filtered.people.length,
+                    total: document.people.length,
+                  })}
+            </p>
+
+            {exportNotice ? (
+              <p role="status" className="rounded-md border border-border bg-muted/40 px-3 py-2 text-sm text-muted-foreground">
+                {exportNotice}
+              </p>
+            ) : null}
+
+            {filtered.people.length === 0 && filters.query ? (
+              <p className="rounded-md border border-amber-500/40 bg-amber-500/10 px-3 py-2 text-sm text-muted-foreground">
+                {t("cartographie.searchEmpty", { query: filters.query })}
+              </p>
+            ) : null}
+
+            {view === "graph" || view === "galaxy" ? (
+              <MapView
+                key={view}
+                ref={mapRef}
+                document={{ ...document, people: limited.people, relations: limited.relations }}
+                people={limited.people}
+                relations={limited.relations}
+                positions={positions}
+                mode={view}
+                settings={settings}
+                selectedId={selectedId}
+                selectedRelation={selectedRelation}
+                placement={placement}
+                canvasRef={canvasRef}
+                searchInputRef={searchInputRef}
+                background={background}
+                dark={dark}
+                onSelect={selectPerson}
+                onSelectRelation={(relation) => {
+                  setSelectedRelation(relation);
+                  setSelectedId(null);
+                  if (relation) setSheetTab("details");
+                }}
+                onPlace={(id, position) => setManualPositions((previous) => ({ ...previous, [id]: position }))}
+                onToggleLabels={() => patchSettings({ showLabels: !settings.showLabels })}
+                onToggleLegend={() => patchSettings({ showLegend: !settings.showLegend })}
+                onTogglePlacement={() => setPlacement((value) => !value)}
+                onToggleMode={() => setView(view === "galaxy" ? "graph" : "galaxy")}
+                onHideSelected={() => selectedId && hidePerson(selectedId)}
+                onZoomChange={(value) => setZoomPercent(Math.round(value * 100))}
+              />
+            ) : null}
+
+            {view === "table" ? (
+              <TableView document={{ ...document, people: limited.people, relations: limited.relations }} />
+            ) : null}
+            {view === "tree" ? (
+              <TreeView document={{ ...document, people: limited.people, relations: limited.relations }} />
+            ) : null}
+
+            {/* Le retour a la toile se fait par le selecteur de vues, juste au-dessus :
+                un second bouton ici serait le meme controle deux fois, et deux
+                controles identiques dans un ecran dense sont du bruit. */}
+            {view === "table" || view === "tree" ? (
+              <p className="text-xs text-muted-foreground">{t("cartographie.canvasMissing")}</p>
+            ) : null}
+
+            {/* Les sorties vivent sous la carte, pas au-dessus : elles portent sur ce
+                qu'on regarde, et les mettre en tete repoussait la carte hors de l'ecran
+                d'un telephone. */}
+            <div className="flex flex-wrap items-center gap-1.5">
+              <span className="text-xs text-muted-foreground">{t("cartographie.exportGroup")}</span>
               <button
                 type="button"
                 onClick={() => void exportImage("image/png")}
@@ -206,51 +481,273 @@ export function CartographieClient() {
                 PDF
               </button>
             </div>
-          </div>
 
-          {exportNotice ? (
-            <p role="status" className="rounded-md border border-border bg-muted/40 px-3 py-2 text-sm text-muted-foreground">
-              {exportNotice}
-            </p>
-          ) : null}
+            {manualPositions && Object.keys(manualPositions).length > 0 ? (
+              <button
+                type="button"
+                onClick={() => setManualPositions({})}
+                title={t("cartographie.placementResetHint")}
+                className="self-start rounded-md border border-border px-2.5 py-1.5 text-xs text-foreground transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
+              >
+                {t("cartographie.placementReset")}
+              </button>
+            ) : null}
+          </section>
 
-          {view === "graph" || view === "galaxy" ? (
-            <CanvasGraph
-              key={view}
-              document={document}
-              positions={positions}
-              mode={view}
-              showLabels={showLabels}
-              onToggleLabels={() => setShowLabels((value) => !value)}
-              showLegend={showLegend}
-              onToggleLegend={() => setShowLegend((value) => !value)}
-              canvasRef={canvasRef}
-              background={background}
-              dark={dark}
-            />
-          ) : null}
+          <aside className="hidden lg:sticky lg:top-20 lg:block">
+            <div className="max-h-[calc(100vh-6rem)] overflow-y-auto rounded-xl border border-border bg-card">
+              <PanelSection title={t("cartographie.detailsTitle")} hint={t("cartographie.detailsHint")}>
+                <DetailsCard
+                  person={selectedPerson}
+                  relation={selectedRelation}
+                  links={selectedLinks}
+                  onCenter={() => selectedId && mapRef.current?.center(selectedId)}
+                  onHide={() => selectedId && hidePerson(selectedId)}
+                  onEdit={() => setTab("edit")}
+                  onEditRelation={() => setTab("edit")}
+                  onClose={() => {
+                    setSelectedId(null);
+                    setSelectedRelation(null);
+                  }}
+                />
+              </PanelSection>
 
-          {view === "table" ? <TableView document={document} /> : null}
-          {view === "tree" ? <TreeView document={document} /> : null}
+              <PanelSection title={t("cartographie.settingsTitle")} hint={t("cartographie.settingsHint")}>
+                <SliderField
+                  id="cartographie-node-size"
+                  label={t("cartographie.settingsNodeSize")}
+                  value={settings.nodeSize}
+                  min={6}
+                  max={28}
+                  step={2}
+                  suffix=" px"
+                  hint={t("cartographie.settingsNodeSizeHint")}
+                  onChange={(value) => patchSettings({ nodeSize: value })}
+                />
+                <SliderField
+                  id="cartographie-edge-thickness"
+                  label={t("cartographie.settingsEdgeThickness")}
+                  value={settings.edgeThickness}
+                  min={1}
+                  max={8}
+                  step={1}
+                  hint={t("cartographie.settingsEdgeThicknessHint")}
+                  onChange={(value) => patchSettings({ edgeThickness: value })}
+                />
+                <SliderField
+                  id="cartographie-spacing"
+                  label={t("cartographie.settingsSpacing")}
+                  value={settings.spacing}
+                  min={80}
+                  max={320}
+                  step={10}
+                  suffix=" px"
+                  hint={t("cartographie.settingsSpacingHint")}
+                  onChange={(value) => patchSettings({ spacing: value })}
+                />
+                <SliderField
+                  id="cartographie-limit"
+                  label={t("cartographie.settingsLimit")}
+                  value={settings.displayLimit}
+                  min={10}
+                  max={500}
+                  step={10}
+                  hint={t("cartographie.settingsLimitHint")}
+                  onChange={(value) => patchSettings({ displayLimit: value })}
+                />
+                <div className="grid grid-cols-1 gap-1.5">
+                  <ToggleField
+                    label={t("cartographie.settingsAutoRotate")}
+                    checked={settings.autoRotate}
+                    hint={t("cartographie.settingsAutoRotateHint")}
+                    onChange={(checked) => patchSettings({ autoRotate: checked })}
+                  />
+                  <ToggleField
+                    label={t("cartographie.settingsLabels")}
+                    checked={settings.showLabels}
+                    hint={t("cartographie.settingsLabelsHint")}
+                    onChange={(checked) => patchSettings({ showLabels: checked })}
+                  />
+                  <ToggleField
+                    label={t("cartographie.settingsEdgeLabels")}
+                    checked={settings.showEdgeLabels}
+                    hint={t("cartographie.settingsEdgeLabelsHint")}
+                    onChange={(checked) => patchSettings({ showEdgeLabels: checked })}
+                  />
+                  <ToggleField
+                    label={t("cartographie.settingsLegend")}
+                    checked={settings.showLegend}
+                    hint={t("cartographie.settingsLegendHint")}
+                    onChange={(checked) => patchSettings({ showLegend: checked })}
+                  />
+                </div>
+              </PanelSection>
 
-          {document.legend.entries.length > 0 && view !== "graph" && view !== "galaxy" ? (
-            <section aria-labelledby="cartographie-page-legend" className="rounded-xl border border-border bg-card p-4">
-              <h2 id="cartographie-page-legend" className="text-sm font-semibold">
-                {t("cartographie.legendCardTitle")}
-              </h2>
-              <ul className="mt-2 flex flex-wrap gap-3 text-xs text-muted-foreground">
-                {document.legend.entries.map((entry) => (
-                  <li key={entry.id} className="inline-flex items-center gap-2">
-                    <span aria-hidden="true" className="inline-block h-1.5 w-6 rounded-full" style={{ backgroundColor: entry.color }} />
-                    {entry.label}
-                  </li>
+              <PanelSection title={t("cartographie.filtersTitle")} hint={t("cartographie.filtersHint")}>
+                <FiltersPanel
+                  document={document}
+                  kinds={kinds}
+                  hiddenKinds={filters.hiddenKinds}
+                  hiddenPeople={effectiveFilters.hiddenPeople}
+                  groupHidden={hiddenGroups}
+                  onToggleKind={toggleKind}
+                  onToggleGroup={toggleGroup}
+                  onRestoreAll={restoreFilters}
+                />
+                {groups.length > 0 ? null : <p className="text-xs text-muted-foreground">{t("cartographie.filtersNoGroups")}</p>}
+              </PanelSection>
+
+              <PanelSection title={t("cartographie.legendCardTitle")} hint={t("cartographie.legendHint")}>
+                <LegendList document={document} />
+              </PanelSection>
+
+              <PanelSection title={t("cartographie.helpTitle")} hint={t("cartographie.helpHint")} defaultOpen={false}>
+                <HelpList />
+              </PanelSection>
+            </div>
+          </aside>
+
+          {/* Feuille basse mobile : meme contenu, une section a la fois. */}
+          <div
+            className={`${
+              sheetOpen ? "fixed inset-x-0 bottom-0 z-40 max-h-[72vh]" : "hidden"
+            } overflow-y-auto rounded-t-2xl border border-border bg-card shadow-2xl lg:hidden`}
+            role="dialog"
+            aria-modal="false"
+            aria-label={t("cartographie.panelsTitle")}
+          >
+            <div className="sticky top-0 z-10 flex items-center gap-1 border-b border-border bg-card/95 px-2 py-1.5 backdrop-blur">
+              <button
+                type="button"
+                onClick={() => setSheetOpen(false)}
+                title={t("cartographie.panelsClose")}
+                aria-label={t("cartographie.panelsClose")}
+                className="inline-flex h-9 w-9 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-accent hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
+              >
+                <X className="h-4 w-4" aria-hidden="true" />
+              </button>
+              <div className="flex min-w-0 flex-1 items-center gap-1 overflow-x-auto" role="tablist" aria-label={t("cartographie.panelsTitle")}>
+                {SHEET_TABS.map((entry) => (
+                  <button
+                    key={entry.id}
+                    role="tab"
+                    type="button"
+                    aria-selected={sheetTab === entry.id}
+                    onClick={() => setSheetTab(entry.id)}
+                    title={t(entry.labelKey)}
+                    className={`inline-flex shrink-0 items-center gap-1 rounded-md px-2 py-1.5 text-xs transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 ${
+                      sheetTab === entry.id
+                        ? "bg-primary/10 font-medium text-foreground"
+                        : "text-muted-foreground hover:bg-accent hover:text-foreground"
+                    }`}
+                  >
+                    <entry.icon className="h-3.5 w-3.5" aria-hidden="true" />
+                    {t(entry.labelKey)}
+                  </button>
                 ))}
-              </ul>
-            </section>
-          ) : null}
+              </div>
+            </div>
 
-          <p className="text-xs text-muted-foreground">{t("cartographie.keyboardHint")}</p>
-        </section>
+            <div className="p-3">
+              {sheetTab === "details" ? (
+                <DetailsCard
+                  person={selectedPerson}
+                  relation={selectedRelation}
+                  links={selectedLinks}
+                  onCenter={() => selectedId && mapRef.current?.center(selectedId)}
+                  onHide={() => selectedId && hidePerson(selectedId)}
+                  onEdit={() => {
+                    setTab("edit");
+                    setSheetOpen(false);
+                  }}
+                  onEditRelation={() => {
+                    setTab("edit");
+                    setSheetOpen(false);
+                  }}
+                  onClose={() => {
+                    setSelectedId(null);
+                    setSelectedRelation(null);
+                  }}
+                />
+              ) : null}
+
+              {sheetTab === "settings" ? (
+                <div className="flex flex-col gap-3">
+                  <SliderField
+                    id="cartographie-node-size-m"
+                    label={t("cartographie.settingsNodeSize")}
+                    value={settings.nodeSize}
+                    min={6}
+                    max={28}
+                    step={2}
+                    suffix=" px"
+                    hint={t("cartographie.settingsNodeSizeHint")}
+                    onChange={(value) => patchSettings({ nodeSize: value })}
+                  />
+                  <SliderField
+                    id="cartographie-edge-thickness-m"
+                    label={t("cartographie.settingsEdgeThickness")}
+                    value={settings.edgeThickness}
+                    min={1}
+                    max={8}
+                    step={1}
+                    hint={t("cartographie.settingsEdgeThicknessHint")}
+                    onChange={(value) => patchSettings({ edgeThickness: value })}
+                  />
+                  <SliderField
+                    id="cartographie-spacing-m"
+                    label={t("cartographie.settingsSpacing")}
+                    value={settings.spacing}
+                    min={80}
+                    max={320}
+                    step={10}
+                    suffix=" px"
+                    hint={t("cartographie.settingsSpacingHint")}
+                    onChange={(value) => patchSettings({ spacing: value })}
+                  />
+                  <SliderField
+                    id="cartographie-limit-m"
+                    label={t("cartographie.settingsLimit")}
+                    value={settings.displayLimit}
+                    min={10}
+                    max={500}
+                    step={10}
+                    hint={t("cartographie.settingsLimitHint")}
+                    onChange={(value) => patchSettings({ displayLimit: value })}
+                  />
+                  <ToggleField
+                    label={t("cartographie.settingsAutoRotate")}
+                    checked={settings.autoRotate}
+                    hint={t("cartographie.settingsAutoRotateHint")}
+                    onChange={(checked) => patchSettings({ autoRotate: checked })}
+                  />
+                  <ToggleField
+                    label={t("cartographie.settingsEdgeLabels")}
+                    checked={settings.showEdgeLabels}
+                    hint={t("cartographie.settingsEdgeLabelsHint")}
+                    onChange={(checked) => patchSettings({ showEdgeLabels: checked })}
+                  />
+                </div>
+              ) : null}
+
+              {sheetTab === "filters" ? (
+                <FiltersPanel
+                  document={document}
+                  kinds={kinds}
+                  hiddenKinds={filters.hiddenKinds}
+                  hiddenPeople={effectiveFilters.hiddenPeople}
+                  groupHidden={hiddenGroups}
+                  onToggleKind={toggleKind}
+                  onToggleGroup={toggleGroup}
+                  onRestoreAll={restoreFilters}
+                />
+              ) : null}
+
+              {sheetTab === "legend" ? <LegendList document={document} /> : null}
+              {sheetTab === "help" ? <HelpList /> : null}
+            </div>
+          </div>
+        </div>
       ) : null}
 
       {tab === "import" ? (
@@ -258,6 +755,9 @@ export function CartographieClient() {
           <div className="rounded-xl border border-border bg-card p-4">
             <h2 className="text-base font-semibold">{t("cartographie.importTitle")}</h2>
             <p className="mt-1 text-sm text-muted-foreground">{t("cartographie.importHint")}</p>
+            <p className="mt-2 rounded-md border border-border bg-muted/40 px-2.5 py-1.5 text-xs text-muted-foreground">
+              {t("cartographie.importPrivacy")}
+            </p>
 
             <label
               className="mt-4 flex cursor-pointer flex-col items-center gap-2 rounded-lg border border-dashed border-border px-4 py-6 text-sm text-muted-foreground transition-colors hover:border-primary hover:text-foreground"
@@ -288,7 +788,7 @@ export function CartographieClient() {
             <div className="mt-3 flex flex-wrap gap-2">
               <button
                 type="button"
-                onClick={() => analyse(importText)}
+                onClick={() => analysis(importText)}
                 title={t("cartographie.importAnalyzeHint")}
                 className="inline-flex items-center gap-1.5 rounded-md border border-primary bg-primary/10 px-3 py-1.5 text-sm font-medium text-foreground transition-colors hover:bg-primary/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
               >
@@ -302,6 +802,9 @@ export function CartographieClient() {
                   setImportProblems([]);
                   setImportedName(null);
                   setImportText("");
+                  setFilters(EMPTY_FILTERS);
+                  setHiddenGroups([]);
+                  setManualPositions({});
                 }}
                 title={t("cartographie.sampleHint")}
                 className="rounded-md border border-border bg-card px-3 py-1.5 text-sm text-foreground transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
@@ -314,6 +817,11 @@ export function CartographieClient() {
                   setDraft(emptyDocument());
                   setImportProblems([]);
                   setImportedName(null);
+                  setFilters(EMPTY_FILTERS);
+                  setHiddenGroups([]);
+                  setManualPositions({});
+                  setSelectedId(null);
+                  setSelectedRelation(null);
                 }}
                 title={t("cartographie.clearHint")}
                 className="inline-flex items-center gap-1.5 rounded-md border border-border bg-card px-3 py-1.5 text-sm text-destructive transition-colors hover:bg-destructive/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-destructive/40"
@@ -346,7 +854,10 @@ export function CartographieClient() {
 
       {tab === "edit" ? (
         <section className="flex flex-col gap-4">
-          <EditorPanels draft={draft} onChange={setDraft} />
+          <EditorPanels draft={draft} onChange={(next) => {
+            setDraft(next);
+            setManualPositions({});
+          }} />
         </section>
       ) : null}
 

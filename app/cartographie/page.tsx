@@ -22,7 +22,7 @@ export const metadata: Metadata = {
  */
 export default function CartographiePage() {
   return (
-    <div className="container mx-auto max-w-6xl px-4 py-12 sm:py-16">
+    <div className="container mx-auto max-w-6xl px-4 pb-12 pt-24 sm:pt-28">
       <CartographieClient />
     </div>
   );

@@ -181,9 +181,31 @@ export function forceLayout(
     }
   }
 
+  // Normalisation : la simulation produit une etendue qui ne depend presque pas du
+  // reglage d'espacement (la repulsion domine et fait gonfler le nuage). Sans cette
+  // remise a l'echelle, un document de huit personnes se retrouvait dessine a 36 %
+  // sur un ecran de 1280 px, donc illisible. On ramene l'etendue a trois fois
+  // l'espacement demande : le reglage redevient ce qu'il annonce.
+  let minX = Infinity;
+  let maxX = -Infinity;
+  let minY = Infinity;
+  let maxY = -Infinity;
+  let minZ = Infinity;
+  let maxZ = -Infinity;
+  for (let index = 0; index < count; index += 1) {
+    minX = Math.min(minX, ax[index]);
+    maxX = Math.max(maxX, ax[index]);
+    minY = Math.min(minY, ay[index]);
+    maxY = Math.max(maxY, ay[index]);
+    minZ = Math.min(minZ, az[index]);
+    maxZ = Math.max(maxZ, az[index]);
+  }
+  const span = Math.max(maxX - minX, maxY - minY, maxZ - minZ) || 1;
+  const scale = (spread * 3) / span;
+
   const result: Positions = {};
   ids.forEach((id, position) => {
-    result[id] = { x: ax[position], y: ay[position], z: az[position] };
+    result[id] = { x: ax[position] * scale, y: ay[position] * scale, z: az[position] * scale };
   });
   return result;
 }

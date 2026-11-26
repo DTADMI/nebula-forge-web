@@ -16,6 +16,9 @@ Company website (brochure site) for Nebula Forge Digital Studio, a multi-project
 | `lib/simulator/engine.ts` | Economic redistribution simulator engine |
 | `components/simulator/` | Simulator interactive UI |
 | `tests/unit/lib/simulator-engine.test.ts` | Simulator unit tests (43 cases) |
+| `docs/technical/cartographie-relationnelle.md` | Cahier des charges, architecture et limites du visualiseur relationnel (`/cartographie`) |
+| `lib/cartographie/` | Noyau pur du visualiseur : schema, import JSON/YAML/CSV, mises en page, rendu canvas, filtres |
+| `e2e/cartographie.spec.ts` | 5 cas Playwright : chargement, recherche, tableau, export, 320 px |
 
 ### Architecture
 
