@@ -279,6 +279,7 @@ Un sondage dit ce que les gens déclarent ; un simulateur dit ce qu'une mesure f
 > **Pour aller plus loin**
 
 > - [Pollbuster](https://pollbuster.fr/), l'outil de contre-analyse des sondages de La Brèche.
+> - [Petit catalogue des vices de sondage](/blog/catalogue-vices-sondages), la liste de contrôle en six familles.
 >
 > - [Voter pour ses idées, pas pour le moins pire](/blog/voter-pour-ses-idees-pas-vote-utile).
 > - [Les modes de scrutin et la réforme](/blog/modes-scrutin-quebec-impact-elections-reforme).

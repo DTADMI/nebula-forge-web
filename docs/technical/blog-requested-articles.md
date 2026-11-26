@@ -234,6 +234,7 @@ Verification : `pnpm build:blog && pnpm check:blog` (garde-fou complet, 149 note
 | Voter pour ses idées, pas le vote utile | `voter-pour-ses-idees-pas-vote-utile` | 240 |
 | Programme détaillé multi-partis | `programme-detail-multi-partis` | 241 |
 | Problème des sondages | `probleme-sondages-elections` | 242 |
+| Catalogue des vices de sondage | `catalogue-vices-sondages` | 243 |
 
 ### Reste à écrire (planifié, non bloquant)
 
@@ -282,3 +283,17 @@ Sources ouvertes et citées : Porter et al. 2019, Konstan et al. (NORC),
 Kantar, AAPOR 2023 et 2021, Gideon 2012, Morris 2026, Metallic Metals Act,
 Bishop 1980, ABC News 2016. Aucune entrée en attente au registre de
 vérification.
+
+### Catalogue des vices (2026-11-26)
+
+La note `catalogue-vices-sondages` (ordre 243, FR+EN) rassemble **29 vices** en
+six familles (question, répondant, échantillon, marché, médias, interprétation),
+chacun avec un mécanisme, un exemple documenté et un signal d'alerte, plus un
+tableau récapitulatif. Sources : Schuman et Presser, Krosnick, Tourangeau,
+Bishop, Groves et Lyberg, AAPOR 2013/2021/2023, Callegaro et al., Gideon,
+Porter et al., Konstan et al., Kantar, Morris, Literary Digest 1936,
+Bradley/Wilder, Asher, Lavrakas et Traugott, Atkeson et Alvarez.
+
+Elle est liée depuis `probleme-sondages-elections` (section « Pour aller plus
+loin ») et depuis le glossaire. Vérifiée par `check:blog`,
+`audit-blog-standards --strict`, parité FR/EN, liens, horizon, vérification.

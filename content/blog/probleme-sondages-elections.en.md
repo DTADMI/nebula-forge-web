@@ -279,6 +279,7 @@ A poll says what people declare; a simulator says what a measure would do. The [
 > **Further reading**
 
 > - [Pollbuster](https://pollbuster.fr/), La Brèche's tool for counter-analysing polls.
+> - [A short catalogue of polling vices](/blog/catalogue-vices-sondages), the checklist in six families.
 >
 > - [Vote for your ideas, not for the lesser evil](/blog/voter-pour-ses-idees-pas-vote-utile).
 > - [Electoral systems and reform](/blog/modes-scrutin-quebec-impact-elections-reforme).
