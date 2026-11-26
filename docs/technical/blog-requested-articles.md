@@ -236,6 +236,7 @@ Verification : `pnpm build:blog && pnpm check:blog` (garde-fou complet, 149 note
 | Problème des sondages | `probleme-sondages-elections` | 242 |
 | Catalogue des vices de sondage | `catalogue-vices-sondages` | 243 |
 | Gauches d'Afrique de l'Ouest par pays | `gauches-afrique-de-l-ouest-pays` | 244 |
+| Gauches d'Afrique orientale et australe | `gauches-afrique-orientale-australe-pays` | 245 |
 
 ### Reste à écrire (planifié, non bloquant)
 
@@ -313,3 +314,18 @@ Britannica, Wikipédia, AP News (rupture Faye-Sonko, 2026), Freedom House.
 Reste planifié : Afrique orientale et australe par pays, vengeance et manhwa,
 l'exception comme idéologie, Asie centrale et Caucase, Moyen-Orient et Afrique
 du Nord, Caraïbes, Europe, Data/Spock/HAL.
+
+### Afrique orientale et australe (2026-11-26)
+
+La note `gauches-afrique-orientale-australe-pays` (ordre 245, FR+EN) couvre la
+Tanzanie, le Kenya, la Zambie, le Zimbabwe, le Mozambique, l'Angola et l'Afrique
+du Sud, avec un tableau de dix pays (Ouganda, Éthiopie, Madagascar en plus).
+Elle est liée depuis l'atlas, la note régionale africaine et la note ouest-africaine.
+
+Sources : Nyerere 1967 et 1968, Kaunda 1962, Machel 1979, Neto 1979, Mandela
+1994, Young 1994, Cooper 2002, Davidson 1992, Chabal 1992, Bratton et van de
+Walle 1997, Britannica, Wikipédia, O'Malley Archives, Review of African
+Political Economy.
+
+Reste planifié : vengeance et manhwa, l'exception comme idéologie, Asie centrale
+et Caucase, Moyen-Orient et Afrique du Nord, Caraïbes, Europe, Data/Spock/HAL.
