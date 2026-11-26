@@ -64,11 +64,11 @@ La passe de profondeur et de maillage sur l'ensemble du blog est **terminée** :
 | 23 | La Bataille du Chili, de Patricio Guzmán : analyse détaillée | `bataille-du-chili-guzman-documentaire` | **écrit** 2026-11-26 (FR+EN, ordre 226 : trois parties, méthode, pouvoir populaire, critiques, fabrication, Jorge Müller, restauration 2K, grille ; sources vérifiées : Icarus Films, NYT 2023, Village Voice 2023, Senses of Cinema, Kael) |
 | 24 | Gauches africaines : indépendance, socialisme et désillusion (Afrique occidentale, centrale, orientale, australe) | `gauches-africaines-independance-socialisme` | **écrit** 2026-11-26 (FR+EN, ordre 227 : trois socialismes africains, quatre sous-régions, femmes et terre, coopératives, causes de l'échec, ce qui reste ; sources : Nyerere/Arusha, Senghor, Nkrumah, COSATU, Sankara) |
 | 25 | Gauches océaniennes : travaillisme, coutume et dénucléarisation | `gauches-oceaniennes-travaillisme-coutume` | **écrit** 2026-11-26 (FR+EN, ordre 228 : travaillisme australien et néo-zélandais, socialisme mélanésien, Kanaky, Polynésie, Rarotonga, Micronésie, droits autochtones ; sources : Lini, Persée, Maclellan) |
-| 26 | Gauches latino-américaines : les cycles (révolution, populisme, marée rose, reflux) | `gauches-latinoamericaines-cycles` | **planifié** (lot 2 ; distinct des notes Chili et Venezuela déjà écrites) |
+| 26 | Gauches latino-américaines : les cycles (révolution, populisme, marée rose, reflux) | `gauches-latinoamericaines-cycles` | **écrit** 2026-11-26 (FR+EN, ordre 229 : trois traditions, quatre cycles, reflux, nouvelle vague, extractivisme, grille ; sources : Galeano, Cardoso/Faletto, O'Donnell, Levitsky/Roberts, Svampa) |
 | 27 | Gauches d'Asie du Sud (Inde, Pakistan, Bangladesh, Sri Lanka, Népal) | `gauches-asie-du-sud` | **planifié** (lot 3 ; Kerala déjà traité dans la note canadienne, à ne pas répéter) |
 | 28 | Gauches d'Asie du Sud-Est (Vietnam, Indonésie, Philippines, Birmanie, Cambodge, Thaïlande) | `gauches-asie-du-sud-est` | **planifié** (lot 3) |
 | 29 | Gauches d'Asie de l'Est (Chine, Japon, Corées, Taïwan) | `gauches-asie-de-l-est` | **planifié** (lot 4) |
-| 30 | Gauches de l'Arctique : peuples, coopératives et autonomie | `gauches-arctique-peuples-cooperatives` | **planifié** (lot 2 ; prolonge la section Arctic Co-ops de la note collectivisme) |
+| 30 | Gauches de l'Arctique : peuples, coopératives et autonomie | `gauches-arctique-peuples-cooperatives` | **écrit** 2026-11-26 (FR+EN, ordre 230 : ICC, Conseil arctique, Arctic Co-ops 1972, Nunavut 1999, Groenland 2009, Sámi, Russie, climat ; sources : ICC, site Arctic Co-ops, Cooperative Cultural Heritage) |
 
 Note : le comparatif QS/PQ ne s'applique **qu'à la note sur la victoire du PQ**, pas à la série des comparatifs par niveau.
 
