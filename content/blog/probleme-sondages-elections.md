@@ -37,6 +37,8 @@ La première source d'erreur est la question elle-même, et elle est massive.
 
 **Le « ne sait pas ».** Si on ne l'offre pas, les gens répondent quand même, et ils répondent au hasard. Si on l'offre, une partie des réponses disparaît. Le même échantillon peut donc produire deux « opinions » différentes selon que l'option existe ou non.
 
+**Mauvaise pratique.** Poser « approuvez-vous la réforme ? » sans dire de quelle réforme on parle, ou demander « êtes-vous satisfait de la situation du pays ? » juste après une question sur le chômage. Dans les deux cas, la réponse dépend de ce qui a été dit avant, et le sondage ne le signale pas.
+
 ## 3. Le contexte : mode, enquêteur, mise en scène
 
 Un sondage n'est pas posé dans le vide. Il est administré dans une situation, et cette situation compte.
@@ -48,6 +50,8 @@ Un sondage n'est pas posé dans le vide. Il est administré dans une situation, 
 **La mise en scène.** Le commanditaire, le média qui publie, le moment de la publication et le titre qui l'accompagne font partie du dispositif. Un sondage publié par un média militant, au milieu d'une crise, avec un titre orienté, n'est pas le même objet qu'un sondage publié par un institut indépendant, hors campagne.
 
 **Le moment.** Une intention mesurée avant un événement ne dit rien de l'intention après. Les sondages de la semaine dernière ne sont pas des sondages de la semaine prochaine.
+
+**Mauvaise pratique.** Publier un sondage réalisé avant un débat, une crise ou une démission, en le présentant comme l'état actuel de l'opinion. Le chiffre est daté, le titre ne l'est pas.
 
 ## 4. L'échantillon : qui répond, qui ne répond pas, comment on recrute
 
@@ -63,6 +67,8 @@ La deuxième source d'erreur est l'échantillon, et elle est structurelle.
 
 **Le filtre des « électeurs probables ».** Beaucoup de sondages ne comptent pas tous les répondants : ils appliquent un modèle de probabilité de vote, qui exclut les personnes jugées peu susceptibles de voter. Ce filtre change les résultats, et il est lui-même une construction.
 
+**Mauvaise pratique.** Un panel en ligne volontaire, présenté comme représentatif, sans mention du taux de réponse ni du filtre appliqué. Et un institut qui change de filtre entre deux vagues sans le dire : la variation mesurée peut venir du filtre, pas de l'opinion.
+
 ## 5. L'opinion existe-t-elle ? Non-attitudes et réponses construites
 
 Voici la critique la plus profonde, et elle vient de la science politique.
@@ -72,6 +78,8 @@ Philip Converse, dans « The Nature of Belief Systems in Mass Publics » (1964),
 John Zaller, dans *The Nature and Origins of Mass Opinion* (1992), a prolongé l'analyse : les gens répondent à partir des considérations qui leur sont accessibles au moment de la question, et ces considérations dépendent de ce qu'ils ont entendu récemment. Une réponse de sondage est donc, en partie, une **construction situationnelle**, pas l'expression d'une préférence préexistante.
 
 George Bishop, dans *The Illusion of Public Opinion* (2005), en a tiré une conséquence radicale : ce que les sondages appellent « l'opinion publique » est souvent un artefact de la méthode, et les médias traitent cet artefact comme une réalité.
+
+**Cas documenté.** En 1947, le journaliste Sam Gill fait interroger des passants sur le « Metallic Metals Act », une loi entièrement fictive. Environ **70 %** des répondants donnent un avis sur cette loi inexistante. En 1983, George Bishop et ses collègues reproduisent l'expérience avec la « Public Affairs Act of 1975 », également fictive, et obtiennent le même type de réponses : les gens se prononcent sur ce qu'ils ne connaissent pas, parce que la question leur demande de le faire.
 
 Il ne faut pas exagérer. Les gens ont des opinions sur ce qui les concerne, et les élections produisent des choix stables. Mais la stabilité est une **hypothèse à tester**, pas une prémisse. Un sondage qui ne teste pas la stabilité de ses réponses, par un panel ou par une répétition, ne peut pas prétendre avoir mesuré une intention.
 
@@ -89,6 +97,8 @@ Trois conséquences, et elles sont systématiquement ignorées.
 
 **Troisièmement, la marge ne couvre que l'échantillonnage.** Elle ne dit rien du mode, de la question, de la pondération, ni du moment. Un sondage peut être « dans la marge » et complètement faux.
 
+**Mauvaise pratique.** Titrer « X en tête » sur un écart de deux points, alors que l'écart est à l'intérieur de la marge. Et comparer deux sondages de deux instituts différents sans dire que leurs marges et leurs méthodes diffèrent.
+
 ## 7. Les effets politiques
 
 Un sondage n'est pas seulement un thermomètre. Il peut changer le comportement qu'il mesure.
@@ -101,6 +111,8 @@ Un sondage n'est pas seulement un thermomètre. Il peut changer le comportement 
 
 **Le vote utile** : les sondages sont l'instrument du vote stratégique. Sans chiffres, l'appel au « vote utile » n'a pas d'objet. Avec des chiffres, il devient une consigne, et parfois une prophétie auto-réalisatrice.
 
+**Mauvaise pratique.** Publier, la veille du vote, un sondage qui « montre » qu'un camp ne peut plus gagner. Le sondage ne mesure pas seulement une intention : il décourage ceux qui auraient voté pour ce camp, et il fabrique le résultat qu'il annonce.
+
 ## 8. Le journalisme de course
 
 Le problème n'est pas seulement le sondage : c'est l'usage qu'en font les médias.
@@ -108,6 +120,8 @@ Le problème n'est pas seulement le sondage : c'est l'usage qu'en font les médi
 La couverture électorale est largement une **course de chevaux** : qui monte, qui descend, qui devance, qui recule. Les programmes, les votes, les bilans sont traités comme des accessoires de la course. Les sondages fournissent un flux quotidien de chiffres, et ce flux est peu coûteux à produire.
 
 Le résultat est une déformation du débat : les enjeux qui ne se prêtent pas au chiffre disparaissent, et les positions impopulaires sont traitées comme des erreurs de communication.
+
+**Mauvaise pratique.** Consacrer un article à la « remontée » d'un candidat dans les sondages, et un paragraphe à son programme. Ou interviewer un candidat uniquement sur sa stratégie, jamais sur ses mesures.
 
 ## 9. Les erreurs célèbres
 
@@ -144,6 +158,8 @@ Les instituts savent que leurs résultats seront comparés à ceux des autres. U
 
 Chaque institut a aussi ses **effets de maison** : une méthode, un redressement, un questionnaire, qui produisent des écarts systématiques.
 
+**Mauvaise pratique.** Un institut qui, vague après vague, donne au même candidat deux à trois points de plus que tous les autres, sans que sa méthode soit publiée. Et un agrégateur qui traite tous les instituts comme également fiables, sans pondérer par la qualité.
+
 Les agrégateurs corrigent en partie ces effets, mais ils ajoutent le leur : la moyenne de sondages biaisés reste biaisée, et un modèle qui pondère mal produit une fausse précision.
 
 ## 11. La régulation
@@ -157,6 +173,8 @@ Les pays encadrent les sondages de façons très différentes.
 **Brésil.** Les sondages doivent être enregistrés auprès du Tribunal supérieur électoral, avec la méthode et l'échantillon.
 
 **États-Unis.** Il n'y a pas de régulation fédérale. La profession s'autorégule par l'American Association for Public Opinion Research, avec un code de déontologie et une initiative de transparence.
+
+**Manipulation documentée.** En 2000, lors de la primaire républicaine de Caroline du Sud, des appels présentés comme des sondages demandent aux électeurs s'ils seraient « plus ou moins susceptibles de voter pour John McCain s'ils savaient qu'il avait eu un enfant illégitime avec une femme noire ». L'affirmation est fausse, et elle vise la fille adoptive des McCain, née au Bangladesh. Ce n'est pas un sondage : c'est un push poll, c'est-à-dire de la communication politique déguisée en mesure.
 
 ## 12. Comment évaluer un sondage au cas par cas
 
@@ -228,4 +246,4 @@ Un sondage dit ce que les gens déclarent ; un simulateur dit ce qu'une mesure f
 > - [Notre programme en détail](/blog/programme-detail-multi-partis).
 > - Le [glossaire](/glossaire) pour les notions de marge d'erreur, d'échantillon et de biais.
 
-**Sources** : « [Opinion poll](https://en.wikipedia.org/wiki/Opinion_poll) », Wikipédia (consulté le 26 novembre 2026) · « [2015 United Kingdom general election](https://en.wikipedia.org/wiki/2015_United_Kingdom_general_election) », Wikipédia · Commission des sondages (France), [rapport 2002](https://www.commission-des-sondages.fr/hist/pdf/2002.pdf) · « [Les élections présidentielles de 2002 : les sondages se sont-ils trompés ?](https://www.jstor.org/stable/24311410) », Revue française de science politique · Pew Research Center, « [Confronting 2016 and 2020 Polling Limitations](https://www.pewresearch.org/methods/2021/04/08/confronting-2016-and-2020-polling-limitations/) », 2021 · « [Why did the Brazil election pollsters get Bolsonaro's vote so wrong?](https://www.theguardian.com/world/2022/oct/03/why-did-the-brazil-election-pollsters-get-bolsonaros-vote-so-wrong) », The Guardian, 2022 · Howard Schuman et Stanley Presser, Questions and Answers in Attitude Surveys, Academic Press, 1981 · Roger Tourangeau, Lance Rips et Kenneth Rasinski, The Psychology of Survey Response, Cambridge University Press, 2000 · Philip Converse, « The Nature of Belief Systems in Mass Publics », 1964 · John Zaller, The Nature and Origins of Mass Opinion, Cambridge University Press, 1992 · George Bishop, The Illusion of Public Opinion, Rowman & Littlefield, 2005 · Robert Groves et Lars Lyberg, « Total Survey Error: Past, Present, and Future », Public Opinion Quarterly, 2010 · Amos Tversky et Daniel Kahneman, « The Framing of Decisions and the Psychology of Choice », Science, 1981 · Paul Lazarsfeld, Bernard Berelson et Hazel Gaudet, The People's Choice, 1944 · Elisabeth Noelle-Neumann, « The Spiral of Silence », Journal of Communication, 1974 · Loi française du 19 juillet 1977 · Loi électorale du Canada · American Association for Public Opinion Research, code de déontologie.
+**Sources** : « [Opinion poll](https://en.wikipedia.org/wiki/Opinion_poll) », Wikipédia (consulté le 26 novembre 2026) · « [2015 United Kingdom general election](https://en.wikipedia.org/wiki/2015_United_Kingdom_general_election) », Wikipédia · Commission des sondages (France), [rapport 2002](https://www.commission-des-sondages.fr/hist/pdf/2002.pdf) · « [Les élections présidentielles de 2002 : les sondages se sont-ils trompés ?](https://www.jstor.org/stable/24311410) », Revue française de science politique · Pew Research Center, « [Confronting 2016 and 2020 Polling Limitations](https://www.pewresearch.org/methods/2021/04/08/confronting-2016-and-2020-polling-limitations/) », 2021 · « [Why did the Brazil election pollsters get Bolsonaro's vote so wrong?](https://www.theguardian.com/world/2022/oct/03/why-did-the-brazil-election-pollsters-get-bolsonaros-vote-so-wrong) », The Guardian, 2022 · Howard Schuman et Stanley Presser, Questions and Answers in Attitude Surveys, Academic Press, 1981 · Roger Tourangeau, Lance Rips et Kenneth Rasinski, The Psychology of Survey Response, Cambridge University Press, 2000 · Philip Converse, « The Nature of Belief Systems in Mass Publics », 1964 · John Zaller, The Nature and Origins of Mass Opinion, Cambridge University Press, 1992 · George Bishop, The Illusion of Public Opinion, Rowman & Littlefield, 2005 · Robert Groves et Lars Lyberg, « Total Survey Error: Past, Present, and Future », Public Opinion Quarterly, 2010 · Amos Tversky et Daniel Kahneman, « The Framing of Decisions and the Psychology of Choice », Science, 1981 · « [Metallic Metals Act](https://en.wikipedia.org/wiki/Metallic_Metals_Act) », Wikipédia (loi fictive, 1947, 70 % d'avis) · George Bishop et al., « Pseudo-Opinions on Public Affairs », Public Opinion Quarterly, 1980 ([JSTOR](https://www.jstor.org/stable/pdf/2748428.pdf)) · ABC News, « [A History of Political Dirty Tricks in South Carolina](https://abcnews.com/Politics/history-political-dirty-tricks-south-carolina/story?id=36864946) », 2016 (push poll de 2000) · Paul Lazarsfeld, Bernard Berelson et Hazel Gaudet, The People's Choice, 1944 · Elisabeth Noelle-Neumann, « The Spiral of Silence », Journal of Communication, 1974 · Loi française du 19 juillet 1977 · Loi électorale du Canada · American Association for Public Opinion Research, code de déontologie.

@@ -201,3 +201,64 @@ Verification : `pnpm build:blog && pnpm check:blog` (garde-fou complet, 149 note
 - **Votes municipaux (Montreal) : pointeur documente** (`docs/technical/political-data-montreal-proces-verbaux.md`) - les votes du conseil sont souvent a main levee, la source utile est le proces-verbal, accessible via le repertoire officiel.
 - **Federal : fait et branche** (`political-data-federal-votes-45.md`, `political-data-federal-votes-44-c64.md`).
 - **RAF blog : clos pour les lots anterieurs.** Le lot du 2026-10-16 (regles du jeu, contrat social) est ecrit et verifie ; aucun article demande en attente.
+
+## RAF consolidé au 2026-11-26
+
+**Passe d'ampleur : 24 notes FR+EN** (ordre 213 à 244), toutes vérifiées par
+`pnpm build:blog && pnpm check:blog`, `audit-blog-standards --strict`,
+`audit-blog-fr-en-parity --fail`, `audit-blog-topic-overlap --fail`,
+`tsc --noEmit` et `pnpm build`.
+
+### Écrit dans cette passe
+
+| Sujet | Slug | Ordre |
+| --- | --- | --- |
+| Partielles du 7 décembre : bilan du centre | `partielles-decembre-2026-centre-cout-gauche-scenarios` | 213 |
+| Le bon sens comme sens dominant | `bon-sens-sens-dominant-anti-progressisme` | 223 |
+| Raison et émotion dans les tropes de fiction | `raison-emotion-tropes-fiction` | 224 |
+| L'autisme à l'écran | `autisme-ecran-du-savant-au-personnage` | 225 |
+| La Bataille du Chili (Guzmán) | `bataille-du-chili-guzman-documentaire` | 226 |
+| Gauches africaines | `gauches-africaines-independance-socialisme` | 227 |
+| Gauches océaniennes | `gauches-oceaniennes-travaillisme-coutume` | 228 |
+| Gauches latino-américaines | `gauches-latinoamericaines-cycles` | 229 |
+| Gauches de l'Arctique | `gauches-arctique-peuples-cooperatives` | 230 |
+| Gauche congolaise | `gauche-congolaise-lumumba-mobutu` | 231 |
+| Gauche camerounaise | `gauche-camerounaise-upc-independance` | 232 |
+| Gauche burkinabè | `gauche-burkinabe-sankara-revolution` | 233 |
+| Gauche ivoirienne | `gauche-ivoirienne-rda-gbagbo` | 234 |
+| Gauches d'Asie du Sud | `gauches-asie-du-sud` | 235 |
+| Gauches d'Asie du Sud-Est | `gauches-asie-du-sud-est` | 236 |
+| Gauches d'Asie de l'Est | `gauches-asie-de-l-est` | 237 |
+| Atlas des gauches (hub) | `atlas-gauches-collectivismes-monde` | 238 |
+| Guide de vote des partielles | `guide-vote-partielles-federales-decembre-2026` | 239 |
+| Voter pour ses idées, pas le vote utile | `voter-pour-ses-idees-pas-vote-utile` | 240 |
+| Programme détaillé multi-partis | `programme-detail-multi-partis` | 241 |
+| Problème des sondages | `probleme-sondages-elections` | 242 |
+
+### Reste à écrire (planifié, non bloquant)
+
+| Sujet | Slug | Priorité | Note |
+| --- | --- | --- | --- |
+| La vengeance comme moteur : shōnen et manhwa | `vengeance-moteur-recits-shonen-manhwa` | moyenne | issu de `raison-emotion-tropes-fiction` ; Girard, Nietzsche, coût, réception |
+| L'exception comme idéologie : power fantasy, mérite, plateformes | `exception-ideologie-power-fantasy-merite` | moyenne | Néolibéralisme, Naver/Kakao, Solo Leveling |
+| Data, Spock, HAL : l'émotion dans Star Trek | `star-trek-emotion-data-spock-personne` | basse | « The Measure of a Man », puce, Lal |
+| Gauches d'Afrique de l'Ouest par pays (Sénégal, Ghana, Guinée, Mali, Nigeria) | `gauches-afrique-de-l-ouest-pays` | moyenne | à différencier de la note régionale 227 (angle État-providence et syndicats) |
+| Gauches d'Afrique orientale et australe par pays | `gauches-afrique-orientale-australe-pays` | moyenne | Tanzanie, Kenya, Zambie, Zimbabwe, Mozambique, Angola, Afrique du Sud |
+| Asie centrale et Caucase | `gauches-asie-centrale-caucase` | basse | héritage soviétique, indépendances |
+| Moyen-Orient et Afrique du Nord | `gauches-moyen-orient-afrique-du-nord` | basse | absent de l'atlas, déclaré comme limite |
+| Caraïbes | `gauches-caraibes` | basse | traité en partie dans la note latino-américaine |
+| Europe | `gauches-europe-atlas` | basse | atlas séparé, trop vaste pour une note |
+
+### Sujets traqués ailleurs
+
+- **Recherche** : `docs/technical/research-ledger.json` — **0 entrée en attente**
+  au 2026-11-26 ; toutes les requêtes bloquées (429, 403, 404) ont été reprises
+  et résolues avec une source.
+- **Vérification** : `docs/technical/blog-verification-backlog.md` — **0 entrée
+  en attente** ; passe de vérification à réactualiser avec les sources de cette
+  série (LFI 2027, Mamdani 2025, Sumar 2023, Pollbuster, Metallic Metals Act,
+  push poll 2000).
+- **Horizon** : `scripts/horizon-baseline.json` — les notes de cette passe sont
+  couvertes par une formule d'ouverture explicite, aucune exemption ajoutée.
+- **Make-up éditorial** : `docs/technical/blog-style-backlog.md` (généré), une
+  seule note signalée pour ouvertures mécaniques, hors de cette passe.

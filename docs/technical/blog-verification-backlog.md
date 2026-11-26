@@ -1,7 +1,7 @@
 # Registre de vérification du blog (données non encore confirmées)
 
 **Propriétaire :** Éditorial NFW
-**Dernière mise à jour :** 2026-10-19
+**Dernière mise à jour :** 2026-11-26
 
 Ce registre suit les affirmations publiées dont la **source primaire n'a pas encore été ouverte** par un agent (NF-RIGOR-002). Une entrée ici n'est pas une erreur : c'est une **tâche de complétion**. La règle qui l'accompagne est dans `docs/technical/blog-content-management.md` (section « Vérification des sources ») et dans `.agents/skills/blog-writing-style/SKILL.md`.
 
@@ -10,6 +10,13 @@ Règle de conduite :
 - Recherche externe indisponible (clé manquante, page 403/JS, fournisseur en panne) -> soit **`status: draft`**, soit **publication avec un encadré `> **Vérification à compléter : …**`** dans la note.
 - Dans les deux cas : **une ligne dans ce registre** (article, affirmation, source actuelle, comment vérifier, condition de clôture).
 - Le fait non vérifié n'est **jamais** présenté comme certain, et un chiffre non vérifié n'est **jamais** publié comme un fait (il est omis ou explicitement marqué).
+
+## Passe du 2026-11-26
+
+Les sources ajoutées par la série d'articles d'octobre-novembre (LFI 2027,
+Mamdani 2025, Sumar 2023, Pollbuster, Metallic Metals Act 1947, Bishop 1980,
+push poll de 2000 en Caroline du Sud) ont été **ouvertes** et citées dans les
+notes concernées. Aucune entrée en attente n'est ajoutée par cette passe.
 
 ## En attente
 
