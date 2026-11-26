@@ -126,6 +126,8 @@ Et un rappel politique : là où la gauche municipale a gouverné, ses gains, le
 > La mairie ne décide pas de votre salaire. Elle décide de la ville que vous traversez pour aller le gagner.
 
 > **Pour aller plus loin**
+
+> - [Notre programme en détail : ce qu'on reprend, ce qu'on rejette, ce qu'on ajoute](/blog/programme-detail-multi-partis).
 >
 > - [Glossaire NFW : budget participatif](/glossaire#participatory-budget), [logement social](/glossaire#social-housing) et [transport en commun](/glossaire#public-transit).
 > - [Nebula Forge : le programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal), [le chiffrage du programme](/blog/chiffrage-programme-financement-montreal) et [Montréal 2025, le scrutin](/blog/elections-municipales-montreal-2025-scrutin).

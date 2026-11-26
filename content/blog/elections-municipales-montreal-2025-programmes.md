@@ -120,6 +120,8 @@ Comme toujours au municipal, la plupart des impacts sont qualitatifs : la propre
 > La mairie ne décide pas de votre salaire. Elle décide si la rue où vous marchez est propre, si le bus arrive à l'heure, et si votre loyer reste payable.
 
 > **Pour aller plus loin**
+
+> - [Notre programme en détail : ce qu'on reprend, ce qu'on rejette, ce qu'on ajoute](/blog/programme-detail-multi-partis).
 >
 > - [Glossaire NFW : logement social](/glossaire#social-housing), [budget participatif](/glossaire#participatory-budget) et [planification démocratique](/glossaire#democratic-planning).
 > - [Nebula Forge : le programme pour Montréal](/blog/programme-montreal-politique-socialisme-municipal), [Montréal 2021, les programmes](/blog/elections-municipales-montreal-2021-programmes) et [la démocratie directe et délibérative](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).

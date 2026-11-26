@@ -168,6 +168,8 @@ Move the sliders. At $40,000 renting, look at what QS brings you on rent. At $15
 > Voting is not choosing the lowest bill. It is choosing the world we want to live in. And we want a world where housing, health and education are not commodities, but rights.
 
 > **Further reading**
+
+> - [Our programme in detail: what we take, what we reject, what we add](/blog/programme-detail-multi-partis).
 >
 > - [NFW glossary: democratic planning](/glossaire#democratic-planning), [participatory budget](/glossaire#participatory-budget) and [depoliticisation](/glossaire#depoliticization).
 > - [Nebula Forge: the PQ in power](/blog/pq-au-pouvoir-consequences-probables-quebec), [the battle of non-voters](/blog/bataille-non-votants-gauche-campagne-terrain) and [Quebec 2026, climate and First Nations](/blog/elections-quebec-2026-climat-premieres-nations).

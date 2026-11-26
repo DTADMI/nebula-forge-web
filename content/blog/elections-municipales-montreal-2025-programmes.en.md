@@ -99,6 +99,8 @@ As always at the municipal level, most impacts are qualitative: the cleanliness 
 > The mayor's office does not decide your salary. It decides whether the street you walk on is clean, whether the bus arrives on time, and whether your rent stays payable.
 
 > **Further reading**
+
+> - [Our programme in detail: what we take, what we reject, what we add](/blog/programme-detail-multi-partis).
 >
 > - [NFW glossary: social housing](/glossaire#social-housing), [participatory budget](/glossaire#participatory-budget) and [democratic planning](/glossaire#democratic-planning).
 > - [Nebula Forge: the program for Montreal](/blog/programme-montreal-politique-socialisme-municipal), [Montreal 2021, the platforms](/blog/elections-municipales-montreal-2021-programmes) and [direct and deliberative democracy](/blog/democratie-directe-deliberative-conventions-citoyennes-ric).

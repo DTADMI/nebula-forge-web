@@ -109,6 +109,8 @@ Voting left, here, is not a bet on revolution: it is the only vote that says no 
 > - On the Quebec voting system and its effects: [our note on voting systems](/blog/modes-scrutin-quebec-impact-elections-reforme).
 
 > **Further reading**
+
+> - [Our programme in detail: what we take, what we reject, what we add](/blog/programme-detail-multi-partis).
 >
 > - [Tracking bills in progress](/suivi) - open files, dated status and the official source.
 > - [Why people vote against their interests](/blog/pourquoi-voter-contre-ses-interets) - what the surveys say about votes and class.

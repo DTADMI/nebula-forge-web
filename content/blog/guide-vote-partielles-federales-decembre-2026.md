@@ -190,6 +190,8 @@ Les chiffres de ce guide ne remplacent pas une estimation. Le [simulateur fédé
 > C'est pourquoi la gauche est structurellement pénalisée : ses voix sont divisées entre plusieurs partis, et le vote utile la force à se concentrer sur un seul. La réforme du mode de scrutin n'est donc pas un détail technique : c'est une condition de la représentation de la gauche.
 >
 > **Pour aller plus loin**
+
+> - [Notre programme en détail : ce qu'on reprend, ce qu'on rejette, ce qu'on ajoute](/blog/programme-detail-multi-partis).
 >
 > - [Les partielles du 7 décembre : ce que le centre coûte](/blog/partielles-decembre-2026-centre-cout-gauche-scenarios).
 > - [Le comparatif fédéral de 2025](/blog/elections-federales-2025-programmes-partis-impacts).

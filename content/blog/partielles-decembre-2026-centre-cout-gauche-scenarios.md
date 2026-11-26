@@ -109,6 +109,8 @@ Voter à gauche, ici, ce n'est pas un pari sur la révolution : c'est le seul vo
 > - Sur le mode de scrutin québécois et ses effets : [notre note sur les modes de scrutin](/blog/modes-scrutin-quebec-impact-elections-reforme).
 
 > **Pour aller plus loin**
+
+> - [Notre programme en détail : ce qu'on reprend, ce qu'on rejette, ce qu'on ajoute](/blog/programme-detail-multi-partis).
 >
 > - [Suivi des textes en cours](/suivi) - les dossiers ouverts, leur etat date et la source officielle.
 > - [Pourquoi on vote contre ses intérêts](/blog/pourquoi-voter-contre-ses-interets) - ce que les enquêtes disent du vote et de la classe.

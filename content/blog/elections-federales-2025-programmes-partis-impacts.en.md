@@ -215,6 +215,8 @@ And the right to choose a state was won through struggles, not by nature. In col
 ---
 
 > **Further reading**
+
+> - [Our programme in detail: what we take, what we reject, what we add](/blog/programme-detail-multi-partis).
 >
 > - [NFW glossary: participatory budget](/glossaire#participatory-budget), [universal services](/glossaire#universal-basic-services) and [food sovereignty](/glossaire#food-sovereignty).
 > - [Nebula Forge: the battle of non-voters](/blog/bataille-non-votants-gauche-campagne-terrain), [why people vote against their interests](/blog/pourquoi-voter-contre-ses-interets) and [the PQ in power](/blog/pq-au-pouvoir-consequences-probables-quebec).

@@ -189,6 +189,8 @@ The figures in this guide do not replace an estimate. The [federal simulator](/s
 > That is why the left is structurally penalised: its votes are divided among several parties, and the strategic vote forces it to concentrate on one. Electoral reform is therefore not a technical detail: it is a condition for the representation of the left.
 >
 > **Further reading**
+
+> - [Our programme in detail: what we take, what we reject, what we add](/blog/programme-detail-multi-partis).
 >
 > - [The 7 December by-elections: what the centre costs](/blog/partielles-decembre-2026-centre-cout-gauche-scenarios).
 > - [The 2025 federal comparison](/blog/elections-federales-2025-programmes-partis-impacts).

@@ -179,6 +179,8 @@ Bougez les curseurs. À 40 000 $ en location, regardez ce que QS vous apporte su
 > Voter, ce n'est pas choisir la facture la plus basse. C'est choisir le monde dans lequel on veut vivre. Et nous, on veut un monde où le logement, la santé et l'éducation ne sont pas des marchandises, mais des droits.
 
 > **Pour aller plus loin**
+
+> - [Notre programme en détail : ce qu'on reprend, ce qu'on rejette, ce qu'on ajoute](/blog/programme-detail-multi-partis).
 >
 > - [Glossaire NFW : planification démocratique](/glossaire#democratic-planning), [budget participatif](/glossaire#participatory-budget) et [dépolitisation](/glossaire#depoliticization).
 > - [Nebula Forge : le PQ au pouvoir](/blog/pq-au-pouvoir-consequences-probables-quebec), [la bataille des non-votants](/blog/bataille-non-votants-gauche-campagne-terrain) et [le Québec 2026, climat et Premières Nations](/blog/elections-quebec-2026-climat-premieres-nations).

@@ -222,6 +222,8 @@ Et le droit de choisir un État s'est conquis par des luttes, pas par la nature.
 > Voter, c'est choisir quel État vous voulez, pas seulement quelle facture vous payez.
 
 > **Pour aller plus loin**
+
+> - [Notre programme en détail : ce qu'on reprend, ce qu'on rejette, ce qu'on ajoute](/blog/programme-detail-multi-partis).
 >
 > - [Glossaire NFW : budget participatif](/glossaire#participatory-budget), [services universels](/glossaire#universal-basic-services) et [souveraineté alimentaire](/glossaire#food-sovereignty).
 > - [Nebula Forge : la bataille des non-votants](/blog/bataille-non-votants-gauche-campagne-terrain), [pourquoi on vote contre ses intérêts](/blog/pourquoi-voter-contre-ses-interets) et [le PQ au pouvoir](/blog/pq-au-pouvoir-consequences-probables-quebec).

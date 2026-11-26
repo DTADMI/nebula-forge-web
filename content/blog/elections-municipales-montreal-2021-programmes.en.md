@@ -107,6 +107,8 @@ And a political reminder: where municipal left parties have governed, their gain
 > The mayor's office does not decide your salary. It decides the city you cross to go and earn it.
 
 > **Further reading**
+
+> - [Our programme in detail: what we take, what we reject, what we add](/blog/programme-detail-multi-partis).
 >
 > - [NFW glossary: participatory budget](/glossaire#participatory-budget), [social housing](/glossaire#social-housing) and [public transit](/glossaire#public-transit).
 > - [Nebula Forge: the program for Montreal](/blog/programme-montreal-politique-socialisme-municipal), [costing the program](/blog/chiffrage-programme-financement-montreal) and [Montreal 2025, the vote](/blog/elections-municipales-montreal-2025-scrutin).
