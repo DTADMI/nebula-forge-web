@@ -253,6 +253,7 @@ Verification : `pnpm build:blog && pnpm check:blog` (garde-fou complet, 149 note
 | Caraïbes | `gauches-caraibes` | basse | traité en partie dans la note latino-américaine |
 | Europe | `gauches-europe-atlas` | basse | atlas séparé, trop vaste pour une note |
 | Vengeance et manhwa (shōnen) | `vengeance-moteur-recits-shonen-manhwa` | moyenne | écrit (FR+EN, ordre 246) |
+| L'exception comme idéologie (power fantasy, mérite) | `exception-elu-power-fantasy-etat-exception` | moyenne | écrit (FR+EN, ordre 247) |
 | L'industrie du sondage : propriété, clients, conflits | `industrie-sondage-propriete-clients-conflits` | basse | approfondir la famille « organisation » du catalogue (Ipsos, Kantar, YouGov, Ifop, CRIC, marchés publics) |
 
 ### Sujets traqués ailleurs
@@ -388,3 +389,16 @@ seuil.
 Reste planifié : l'exception comme idéologie, Asie centrale et Caucase,
 Moyen-Orient et Afrique du Nord, Caraïbes, Europe, Data/Spock/HAL, l'industrie
 du sondage (approfondissement).
+
+### L'élu et l'exception (2026-11-26)
+
+`exception-elu-power-fantasy-etat-exception` (ordre 247, FR+EN) traite la
+figure de l'élu comme une théorie politique de l'exception : Schmitt (1922),
+Agamben (2003), Weber (charisme), et cinq œuvres (*Dune*, *Harry Potter*,
+*Matrix*, *Solo Leveling*, *Le Seigneur des anneaux*). Elle est liée à
+`meritocratie-reproduction-elites` et
+`mythe-genie-creation-collective-merite-responsabilite` sans recouvrement
+au-dessus du seuil.
+
+Reste planifié : Asie centrale et Caucase, Moyen-Orient et Afrique du Nord,
+Caraïbes, Europe, Data/Spock/HAL, l'industrie du sondage (approfondissement).
