@@ -69,6 +69,12 @@ La passe de profondeur et de maillage sur l'ensemble du blog est **terminée** :
 | 28 | Gauches d'Asie du Sud-Est (Vietnam, Indonésie, Philippines, Birmanie, Cambodge, Thaïlande) | `gauches-asie-du-sud-est` | **planifié** (lot 3) |
 | 29 | Gauches d'Asie de l'Est (Chine, Japon, Corées, Taïwan) | `gauches-asie-de-l-est` | **planifié** (lot 4) |
 | 30 | Gauches de l'Arctique : peuples, coopératives et autonomie | `gauches-arctique-peuples-cooperatives` | **écrit** 2026-11-26 (FR+EN, ordre 230 : ICC, Conseil arctique, Arctic Co-ops 1972, Nunavut 1999, Groenland 2009, Sámi, Russie, climat ; sources : ICC, site Arctic Co-ops, Cooperative Cultural Heritage) |
+| 31 | Gauche congolaise (RDC) : Lumumba, Mobutu et le collectivisme d'en bas | `gauche-congolaise-lumumba-mobutu` | **écrit** 2026-11-26 (FR+EN, ordre 231 ; sources : De Witte, Nzongola-Ntalaja, LUCHA) |
+| 32 | Gauche camerounaise : UPC, guerre oubliée et njangi | `gauche-camerounaise-upc-independance` | **écrit** 2026-11-26 (FR+EN, ordre 232 ; sources : Joseph, Mbembe, Terretta) |
+| 33 | Gauche burkinabè : Sankara, révolution et groupements Naam | `gauche-burkinabe-sankara-revolution` | **écrit** 2026-11-26 (FR+EN, ordre 233 ; sources : Jaffré, Englebert, FNGN) |
+| 34 | Gauche ivoirienne : RDA, miracle et guerre | `gauche-ivoirienne-rda-gbagbo` | **écrit** 2026-11-26 (FR+EN, ordre 234 ; sources : Loucou, Banégas, Plateforme cacao) |
+| 35 | Gauches d'Afrique de l'Ouest (Sénégal, Ghana, Guinée, Mali, Nigeria) | `gauches-afrique-de-l-ouest` | **planifié** (lot pays suivant) |
+| 36 | Gauches d'Afrique orientale et australe (Tanzanie, Kenya, Zambie, Zimbabwe, Mozambique, Angola, Afrique du Sud) | `gauches-afrique-orientale-australe` | **planifié** |
 
 Note : le comparatif QS/PQ ne s'applique **qu'à la note sur la victoire du PQ**, pas à la série des comparatifs par niveau.
 
