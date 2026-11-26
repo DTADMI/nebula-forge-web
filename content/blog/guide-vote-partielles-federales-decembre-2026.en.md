@@ -110,7 +110,7 @@ Other formations, including marginal parties, have no serious chance of winning.
 
 **Laurier–Sainte-Marie.** The ground is progressive, and the fight is between the LPC, the NDP and the Bloc, with a possible Green vote. An NDP vote sends a message on housing and services; a Liberal vote approves the record; a Bloc vote strengthens a Quebec opposition voice.
 
-**Rosemont–La Petite-Patrie.** The ground is working-class, and the fight is between the NDP and the Bloc, with an LPC that can take centre-left votes. The strategic vote is the central calculation here: voting for a party that cannot win is sometimes voting for the one you wanted to avoid.
+**Rosemont–La Petite-Patrie.** The ground is working-class, and the fight is between the NDP and the Bloc, with an LPC that can take centre-left votes. The strategic vote is often presented there as the central calculation. We refuse it, and we explain why in a dedicated note: voting for what you believe is what gives an idea weight, and a vote that does not win is not a wasted vote.
 
 **Saint-Hyacinthe–Bagot–Acton.** The ground is agricultural and industrial, and the fight is between the Bloc, the LPC and the CPC. Bill C-30 is a direct issue there, and the vote can sanction a government that authorised pesticides judged risky.
 
@@ -144,13 +144,13 @@ We recommend voting for the **NDP**. Not "the left" in general: the NDP, because
 
 **Why not the others.** The LPC is a centre party: its record is C-39, C-30, the airports and the cuts. The CPC is a right-wing party: its programme is the centre's, faster. The Greens carry the environment, but their social programme is less complete and their base is weak. The Bloc is social-democratic and sovereigntist: it can weigh, and it will not form the government. The PPC is on the right. None of these parties is "left" in the sense we mean, and their programmes should not be smoothed to make them acceptable.
 
-**And in each riding.** In Laurier–Sainte-Marie and Rosemont–La Petite-Patrie, the NDP is the most coherent vehicle, and it is what we recommend. In Saint-Hyacinthe–Bagot–Acton, the balance of power is different: the NDP is weaker there, and the choice is between the Bloc, the LPC and the CPC. Our recommendation there is conditional: vote for the most left-wing candidate able to beat the LPC and the CPC, which, depending on the local balance to be verified, may be the Bloc. We prefer to say so rather than pretend the NDP can win everywhere.
+**And in each riding.** In Laurier–Sainte-Marie and Rosemont–La Petite-Patrie, the NDP is the most coherent vehicle, and it is what we recommend. In Saint-Hyacinthe–Bagot–Acton, the NDP is weaker, and we say so. But we do not recommend voting for another party in the name of arithmetic: we recommend voting for the candidacy that carries your ideas most, even if it cannot win. A vote that does not win is not a wasted vote: it is a counted vote, and that is what makes an idea audible next time.
 
 ## 12. The limits of this recommendation
 
 We recommend the NDP, and that recommendation has limits that must be named.
 
-**The first is the strategic vote.** In Saint-Hyacinthe, the NDP may not be in a position to win, and voting for it can help the LPC or the CPC. We do not claim that the strategic vote is always right: we say it must be calculated, and that in this case it may point to the Bloc.
+**The first is the temptation of the strategic vote.** We will be told that in Saint-Hyacinthe, voting NDP can help the LPC or the CPC. It is possible, and we do not hide it. But the strategic vote has a cost that is never counted: it teaches institutions that they can do without reform, and it makes invisible the ideas that do not yet have a majority. We prefer a vote that says something to a vote that says nothing.
 
 **The second is relative powerlessness.** An NDP seat does not vote the budget. It shifts the debate, it costs politically, and it prepares alternation. These are real effects, and they are not worth a majority.
 
@@ -166,11 +166,11 @@ We recommend the NDP, and that recommendation has limits that must be named.
 
 **Two.** Check the record. For each party that has sat, look at its votes on those issues. The record weighs more than the promise.
 
-**Three.** Look at the local balance of power. Who can win in your riding? A vote that cannot win is not useless, but you must know what it does.
+**Three.** Ask what your vote sends. A vote for a minority idea is a counted signal, and signals count over time. If you choose to vote for a party that can win, know that you are also approving its record.
 
 **Four.** Ask the candidates. A precise question, a written answer, a public position: that is what remains after the campaign.
 
-**Our recommendation, in one sentence: vote NDP in Laurier–Sainte-Marie and Rosemont–La Petite-Patrie; in Saint-Hyacinthe–Bagot–Acton, vote for the most left-wing candidate able to beat the LPC and the CPC, and check the local balance of power before deciding.**
+**Our recommendation, in one sentence: vote for the ideas you carry, and if those are the NDP's, vote NDP in all three ridings, even where it is weak. A vote for your ideas is never a wasted vote: it is what makes them visible.**
 
 ## Explore the simulator
 

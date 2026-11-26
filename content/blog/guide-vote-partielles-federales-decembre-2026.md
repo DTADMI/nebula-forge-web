@@ -111,7 +111,7 @@ Les autres formations, y compris les partis marginaux, n'ont pas de chances sér
 
 **Laurier–Sainte-Marie.** Le terrain est progressiste, et la lutte se joue entre le PLC, le NPD et le Bloc, avec un vote vert possible. Un vote NPD envoie un message sur le logement et les services ; un vote libéral approuve le bilan ; un vote bloquiste renforce une voix québécoise d'opposition.
 
-**Rosemont–La Petite-Patrie.** Le terrain est populaire, et la lutte se joue entre le NPD et le Bloc, avec un PLC qui peut prendre des voix de centre gauche. Le vote utile est ici le calcul central : voter pour un parti qui ne peut pas gagner, c'est parfois voter pour celui qu'on voulait éviter.
+**Rosemont–La Petite-Patrie.** Le terrain est populaire, et la lutte se joue entre le NPD et le Bloc, avec un PLC qui peut prendre des voix de centre gauche. Le calcul du vote utile y est souvent présenté comme central. Nous le refusons, et nous expliquons pourquoi dans une note dédiée : voter pour ce qu'on croit est ce qui donne du poids à une idée, et un vote qui ne gagne pas n'est pas un vote perdu.
 
 **Saint-Hyacinthe–Bagot–Acton.** Le terrain est agricole et industriel, et la lutte se joue entre le Bloc, le PLC et le PCC. La loi C-30 y est un enjeu direct, et le vote peut sanctionner un gouvernement qui a autorisé des pesticides jugés risqués.
 
@@ -145,13 +145,13 @@ Nous recommandons de voter pour le **NPD**. Pas « la gauche » en général : l
 
 **Pourquoi pas les autres.** Le PLC est un parti de centre : son bilan est celui de C-39, de C-30, des aéroports et des coupes. Le PCC est un parti de droite : son programme est celui du centre en plus rapide. Les Verts portent l'environnement, mais leur programme social est moins complet et leur implantation est faible. Le Bloc est social-démocrate et souverainiste : il peut peser, et il ne formera pas le gouvernement. Le PPC est à droite. Aucun de ces partis n'est « de gauche » au sens où nous l'entendons, et il ne faut pas lisser leurs programmes pour les rendre acceptables.
 
-**Et dans chaque circonscription.** À Laurier–Sainte-Marie et à Rosemont–La Petite-Patrie, le NPD est le véhicule le plus cohérent, et c'est lui que nous recommandons. À Saint-Hyacinthe–Bagot–Acton, le rapport de force est différent : le NPD y est plus faible, et le choix se joue entre le Bloc, le PLC et le PCC. Notre recommandation y est conditionnelle : voter pour le candidat le plus à gauche capable de devancer le PLC et le PCC, ce qui, selon le rapport de force local à vérifier, peut être le Bloc. Nous préférons le dire plutôt que de prétendre que le NPD peut gagner partout.
+**Et dans chaque circonscription.** À Laurier–Sainte-Marie et à Rosemont–La Petite-Patrie, le NPD est le véhicule le plus cohérent, et c'est lui que nous recommandons. À Saint-Hyacinthe–Bagot–Acton, le NPD est plus faible, et nous le disons. Mais nous ne recommandons pas de voter pour un autre parti au nom de l'arithmétique : nous recommandons de voter pour la candidature qui porte le plus vos idées, même si elle ne peut pas gagner. Un vote qui ne gagne pas n'est pas un vote perdu : c'est un vote compté, et c'est ce qui rend une idée audible la fois suivante.
 
 ## 12. Les limites de cette recommandation
 
 Nous recommandons le NPD, et cette recommandation a des limites qu'il faut nommer.
 
-**La première est le vote utile.** À Saint-Hyacinthe, le NPD peut ne pas être en mesure de gagner, et voter pour lui peut aider le PLC ou le PCC. Nous ne prétendons pas que le vote utile soit toujours juste : nous disons qu'il faut le calculer, et que dans ce cas, il peut pointer vers le Bloc.
+**La première est la tentation du vote utile.** On nous dira qu'à Saint-Hyacinthe, voter NPD peut aider le PLC ou le PCC. C'est possible, et nous ne le cachons pas. Mais le vote utile a un coût qu'on ne compte jamais : il apprend aux institutions qu'elles peuvent se passer de réforme, et il rend invisibles les idées qui n'ont pas encore de majorité. Nous préférons un vote qui dit quelque chose à un vote qui ne dit rien.
 
 **La deuxième est l'impuissance relative.** Un siège du NPD ne vote pas le budget. Il déplace le débat, il coûte politiquement, et il prépare l'alternance. Ce sont des effets réels, et ils ne valent pas une majorité.
 
@@ -167,11 +167,11 @@ Nous recommandons le NPD, et cette recommandation a des limites qu'il faut nomme
 
 **Deux.** Vérifiez le bilan. Pour chaque parti qui a siégé, regardez ses votes sur ces enjeux. Le bilan pèse plus que la promesse.
 
-**Trois.** Regardez le rapport de force local. Qui peut gagner dans votre circonscription ? Un vote qui ne peut pas gagner n'est pas inutile, mais il faut savoir ce qu'il fait.
+**Trois.** Demandez-vous ce que votre vote envoie. Un vote pour une idée minoritaire est un signal compté, et les signaux comptent dans la durée. Si vous choisissez de voter pour un parti qui peut gagner, sachez que vous approuvez aussi son bilan.
 
 **Quatre.** Demandez aux candidat·e·s. Une question précise, une réponse écrite, une position publique : c'est ce qui reste après la campagne.
 
-**Notre recommandation, en une phrase : votez NPD à Laurier–Sainte-Marie et à Rosemont–La Petite-Patrie ; à Saint-Hyacinthe–Bagot–Acton, votez pour le candidat le plus à gauche capable de devancer le PLC et le PCC, et vérifiez le rapport de force local avant de décider.**
+**Notre recommandation, en une phrase : votez pour les idées que vous portez, et si ce sont celles du NPD, votez NPD dans les trois circonscriptions, même là où il est faible. Un vote pour ses idées n'est jamais un vote perdu : c'est ce qui les rend visibles.**
 
 ## Explorez dans le simulateur
 
