@@ -252,6 +252,7 @@ Verification : `pnpm build:blog && pnpm check:blog` (garde-fou complet, 149 note
 | Moyen-Orient et Afrique du Nord | `gauches-moyen-orient-afrique-du-nord` | basse | absent de l'atlas, déclaré comme limite |
 | Caraïbes | `gauches-caraibes` | basse | traité en partie dans la note latino-américaine |
 | Europe | `gauches-europe-atlas` | basse | atlas séparé, trop vaste pour une note |
+| Vengeance et manhwa (shōnen) | `vengeance-moteur-recits-shonen-manhwa` | moyenne | écrit (FR+EN, ordre 246) |
 | L'industrie du sondage : propriété, clients, conflits | `industrie-sondage-propriete-clients-conflits` | basse | approfondir la famille « organisation » du catalogue (Ipsos, Kantar, YouGov, Ifop, CRIC, marchés publics) |
 
 ### Sujets traqués ailleurs
@@ -373,3 +374,17 @@ et LVMH), rôle de Damien Philippot, chiffres Médiamétrie (21 % et 41,4 %),
 série « depuis 1995 » sur les sondages à un an, et les 84 % du sondage
 CNews/JDD/Europe 1 du 16 octobre 2026. Tant que ce n'est pas fait, les
 affirmations restent attribuées à l'enquête.
+
+### Vengeance et shōnen/manhwa (2026-11-26)
+
+`vengeance-moteur-recits-shonen-manhwa` (ordre 246, FR+EN) analyse cinq
+œuvres (*Naruto*, *Hunter x Hunter*, *Vinland Saga*, *L'Attaque des Titans*,
+*Solo Leveling*) sous l'angle du **coût** de la vengeance, avec Girard,
+Nietzsche, Nussbaum, Minow, Arendt et Levi. Elle est liée à
+`proliferation-recits-vengeance-art-tissu-social` (le marché) et à
+`raison-emotion-tropes-fiction` (la structure), sans recouvrement au-dessus du
+seuil.
+
+Reste planifié : l'exception comme idéologie, Asie centrale et Caucase,
+Moyen-Orient et Afrique du Nord, Caraïbes, Europe, Data/Spock/HAL, l'industrie
+du sondage (approfondissement).
