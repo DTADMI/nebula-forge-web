@@ -408,16 +408,32 @@ export function nodeRadiusFor(scale: number, nodeSize: number): number {
  * fonction sert donc au cadrage a l'ecran ET a l'image exportee : deux calculs
  * differents produiraient un PNG qui ne montre pas ce qu'on voit.
  */
-export function fitZoom(
+export interface FittedView {
+  zoom: number;
+  /** Decalage de cadrage qui amene le CENTRE du document au centre de la toile. */
+  offset: { x: number; y: number };
+}
+
+/**
+ * Cadrage complet : facteur de zoom ET decalage.
+ *
+ * POURQUOI LES DEUX ENSEMBLE
+ * Ajuster l'etendue sans recentrer laisse le document ou il se trouve dans le monde :
+ * un arbre, dont les niveaux descendent loin sous l'origine, sortait par le bas, et un
+ * export decalé coupait un cote. Les deux valeurs se calculent donc ensemble, sinon
+ * l'une corrige ce que l'autre casse.
+ */
+export function fitView(
   positions: Positions,
   width: number,
   height: number,
   margin = 0.82,
   min: number = ZOOM_MIN,
   max: number = ZOOM_MAX
-): number {
+): FittedView {
   const values = Object.values(positions);
-  if (values.length === 0) return 1;
+  if (values.length === 0) return { zoom: 1, offset: { x: 0, y: 0 } };
+
   let minX = Infinity;
   let maxX = -Infinity;
   let minY = Infinity;
@@ -428,10 +444,27 @@ export function fitZoom(
     minY = Math.min(minY, point.y);
     maxY = Math.max(maxY, point.y);
   }
+
   const spanX = Math.max(maxX - minX, 120);
   const spanY = Math.max(maxY - minY, 120);
   const fit = Math.min(width / spanX, height / spanY) * margin;
-  // On ne depasse pas 2 : au-dela, un document de trois personnes remplirait
-  // l'ecran et l'utilisateur devrait dezoomer pour se reperer.
-  return Math.min(Math.min(max, 2), Math.max(min, fit));
+  // On ne depasse pas 2 : au-dela, un document de trois personnes remplirait l'ecran
+  // et il faudrait dezoomer pour se reperer.
+  const zoom = Math.min(Math.min(max, 2), Math.max(min, fit));
+
+  const centerX = (minX + maxX) / 2;
+  const centerY = (minY + maxY) / 2;
+  return { zoom, offset: { x: -centerX * zoom, y: -centerY * zoom } };
+}
+
+/** Facteur seul, quand le cadrage est deja pose (compatibilite et tests). */
+export function fitZoom(
+  positions: Positions,
+  width: number,
+  height: number,
+  margin = 0.82,
+  min: number = ZOOM_MIN,
+  max: number = ZOOM_MAX
+): number {
+  return fitView(positions, width, height, margin, min, max).zoom;
 }

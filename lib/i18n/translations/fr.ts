@@ -1370,6 +1370,7 @@ const fr: Translations = {
   },
 
   cartographie: {
+    layoutPending: "Recalcul de la disposition...",
     filtersGroupFocus: "Voir seulement le groupe {label}",
     settingsAggregate: "Regrouper par groupe",
     settingsAggregateHint: "Un noeud par groupe, portant le nombre de personnes et de liens internes. Cliquer un noeud de groupe le déplie.",

@@ -1,4 +1,4 @@
-import { fitZoom, type Positions } from "./layout";
+import { fitView, type Positions } from "./layout";
 import { limit } from "./limits";
 import { drawScene } from "./render";
 import type { ResolvedDocument } from "./schema";
@@ -58,9 +58,12 @@ export async function renderImageBlob(
     width: EXPORT_WIDTH,
     height: EXPORT_HEIGHT,
     rotation: options.rotation,
-    // Sans ajustement, un export a zoom 1 coupait la moitie des noeuds d'un
-    // document etale : l'image ne montrait pas ce que l'ecran montrait.
-    zoom: fitZoom(options.positions, EXPORT_WIDTH, EXPORT_HEIGHT),
+    // Sans cadrage, un export a zoom 1 coupait la moitie des noeuds d'un document
+    // etale, et sans recentrage il coupait le cote oppose au centre du monde.
+    ...(() => {
+      const view = fitView(options.positions, EXPORT_WIDTH, EXPORT_HEIGHT);
+      return { zoom: view.zoom, offset: view.offset };
+    })(),
     showLabels: options.showLabels,
     showLegend: options.showLegend,
     background: options.background,

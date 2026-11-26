@@ -130,6 +130,34 @@ test("le regroupement et l'accordeon se pilotent sans canvas", async ({ page }) 
   await expect(page.getByText("7/7")).toBeVisible();
 });
 
+/**
+ * L'impression est une sortie annoncee (« PDF ») : elle doit donc etre verifiee comme
+ * telle. On emule le media d'impression et on lit les styles calcules : la navigation
+ * disparait, la carte reste, et aucune commande ne s'imprime.
+ */
+test("l'impression ne garde que la carte et son explication", async ({ page }) => {
+  await page.goto("/cartographie");
+  await expect(page.getByRole("img", { name: /Exemple/i })).toBeVisible();
+
+  await page.emulateMedia({ media: "print" });
+  const result = await page.evaluate(() => {
+    const navbar = document.querySelector("header.fixed");
+    const canvas = document.querySelector("main canvas");
+    const buttons = [...document.querySelectorAll("[data-cartographie-print] button")];
+    return {
+      navbar: navbar ? getComputedStyle(navbar).display : "absent",
+      canvas: canvas ? getComputedStyle(canvas).display : "absent",
+      visibleButtons: buttons.filter((button) => getComputedStyle(button).display !== "none").length,
+      printedButtons: buttons.length,
+    };
+  });
+
+  expect(result.printedButtons).toBeGreaterThan(0);
+  expect(result.navbar).toBe("none");
+  expect(result.canvas).not.toBe("none");
+  expect(result.visibleButtons).toBe(0);
+});
+
 test("a 320 px, rien ne deborde et les panneaux restent joignables", async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 720 });
   await page.goto("/cartographie");

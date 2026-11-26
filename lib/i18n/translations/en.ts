@@ -1357,6 +1357,7 @@ const en: Translations = {
   },
 
   cartographie: {
+    layoutPending: "Recomputing the layout...",
     filtersGroupFocus: "Show only the group {label}",
     settingsAggregate: "Group by group",
     settingsAggregateHint: "One node per group, carrying its number of people and internal links. Clicking a group node unfolds it.",

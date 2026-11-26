@@ -1310,6 +1310,7 @@ export interface SuiviTranslations {
 }
 
 export interface CartographieTranslations {
+  layoutPending: string;
   filtersGroupFocus: string;
   settingsAggregate: string;
   settingsAggregateHint: string;

@@ -1,6 +1,13 @@
 import { describe, expect, it } from "vitest";
 
-import { forceLayout, project, screenDeltaToWorld, treeLayout, unprojectDelta } from "../../lib/cartographie/layout";
+import {
+  fitView,
+  forceLayout,
+  project,
+  screenDeltaToWorld,
+  treeLayout,
+  unprojectDelta,
+} from "../../lib/cartographie/layout";
 import { drawScene } from "../../lib/cartographie/render";
 import { resolveDocument, type ResolvedPerson } from "../../lib/cartographie/schema";
 
@@ -135,6 +142,46 @@ describe("inverse de la projection (placement manuel)", () => {
     // Le noeud doit atterrir sous le curseur, pas « quelque part vers la ».
     expect(moved.x - from.x).toBeCloseTo(dx, 1);
     expect(moved.y - from.y).toBeCloseTo(dy, 1);
+  });
+});
+
+describe("cadrage complet (zoom et recentrage)", () => {
+  // Document volontairement decale de l'origine : c'est exactement le cas qu'un
+  // ajustement d'etendue sans recentrage laisse deborder d'un cote.
+  const positions = {
+    a: { x: 200, y: 100, z: 0 },
+    b: { x: 1400, y: 900, z: 0 },
+  };
+
+  it("amene le centre du document au centre de la toile", () => {
+    const view = fitView(positions, 2000, 1250);
+    // `project` place deja le monde au centre de la toile : il reste donc a verifier
+    // que le decalage annule exactement la position du centre du document.
+    const centerX = ((200 + 1400) / 2) * view.zoom + view.offset.x;
+    const centerY = ((100 + 900) / 2) * view.zoom + view.offset.y;
+
+    expect(centerX).toBeCloseTo(0, 5);
+    expect(centerY).toBeCloseTo(0, 5);
+  });
+
+  it("garde tous les noeuds dans l'image exportee, marge comprise", () => {
+    const view = fitView(positions, 2000, 1250);
+
+    for (const point of Object.values(positions)) {
+      const projected = project(point, { x: 0, y: 0 }, view.zoom, 2000, 1250);
+      const x = projected.x + view.offset.x;
+      const y = projected.y + view.offset.y;
+      expect(x).toBeGreaterThan(0);
+      expect(x).toBeLessThan(2000);
+      expect(y).toBeGreaterThan(0);
+      expect(y).toBeLessThan(1250);
+    }
+  });
+
+  it("ne depasse jamais un zoom de 2, meme pour deux personnes", () => {
+    const view = fitView({ a: { x: 0, y: 0, z: 0 }, b: { x: 10, y: 10, z: 0 } }, 2000, 1250);
+
+    expect(view.zoom).toBeLessThanOrEqual(2);
   });
 });
 

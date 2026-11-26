@@ -197,7 +197,9 @@ charges** (ce document), pas le code.
   tactiles font au moins 36 px ; aucune information n'est reservee au survol.
 - **Aucune attente muette** : chaque action dit son etat. L'import annonce le nombre de
   personnes lues, l'export annonce le fichier ecrit, un filtre qui ne correspond a rien le
-  dit au lieu d'afficher une toile vide.
+  dit au lieu d'afficher une toile vide, et un reglage qui n'a pas encore fini de
+  recalculer la disposition affiche « Recalcul de la disposition... » (la valeur est
+  differee, le curseur suit le doigt, l'indicateur dit que le reste suit).
 - **Deux chemins partout** : chaque action a un bouton **et** un raccourci, et les
   raccourcis sont listes dans l'aide (`?`). La selection d'une personne a meme trois
   chemins : clic sur la toile, double clic, et liste dans le panneau de details (le seul
@@ -242,6 +244,9 @@ suivante.
 | La page se charge, la recherche filtre, le tableau porte les memes liens, l'export produit un fichier, une personne se selectionne sans canvas, le masquage se voit au compteur, rien ne deborde a 320 px, les panneaux s'ouvrent et se ferment | `e2e/cartographie.spec.ts` (Playwright, 6 cas) |
 | La zone cliquable est exactement la tache dessinee | `tests/unit/cartographie-view.test.ts` (`nodeRadiusFor` partage) |
 | Un glissement de souris retombe sous le curseur, meme vue tournee | `tests/unit/cartographie-layout.test.ts` (`screenDeltaToWorld`) |
+| Les bornes des curseurs viennent du registre, et les valeurs par defaut tiennent dedans | `tests/unit/cartographie-settings.test.ts` |
+| Le cadrage recentre le document, donc l'export ne coupe aucun noeud | `tests/unit/cartographie-layout.test.ts` (`fitView`) |
+| L'impression cache la navigation et les commandes, et garde la carte | `e2e/cartographie.spec.ts` (media `print`, styles calcules) |
 | Le registre des limites correspond exactement a la documentation, et le budget d'iterations respecte la mesure | `tests/unit/cartographie-limits.test.ts` |
 | Le rendu s'ajuste a la toile : un document de huit personnes ne sort pas a 35 % illisible sur un ecran de 1 280 px | normalisation de l'etendue dans `forceLayout` + zoom d'ajustement derive dans `map-view.tsx` |
 

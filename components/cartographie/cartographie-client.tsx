@@ -57,6 +57,7 @@ import {
   type MapFilters,
 } from "@/lib/cartographie/view";
 import { PEOPLE_AGGREGATE } from "@/lib/cartographie/limits";
+import { SLIDER_BOUNDS } from "@/lib/cartographie/settings";
 
 type ViewMode = "graph" | "galaxy" | "tree" | "table";
 type Tab = "views" | "import" | "edit" | "source";
@@ -156,6 +157,7 @@ export function CartographieClient() {
   // curseur fait sauter la carte. La valeur differee laisse le curseur suivre le
   // doigt, et la disposition se met a jour des que le geste se calme.
   const deferredSpacing = useDeferredValue(settings.spacing);
+  const layoutPending = deferredSpacing !== settings.spacing;
 
   const layoutPositions = useMemo<Positions>(() => {
     if (view === "tree") return treeLayout(ids, edges, document.root);
@@ -253,10 +255,9 @@ export function CartographieClient() {
 
   const exportImage = useCallback(
     async (mime: "image/png" | "image/jpeg") => {
-      const exportPositions =
-        view === "tree"
-          ? forceLayout(ids, edges, 2, { seed: 7, spread: Math.max(60, settings.spacing) * 2 })
-          : positions;
+      // On exporte la disposition AFFICHEE, arbre compris : un export qui ne
+      // correspond pas a la vue contredit le libelle du bouton.
+      const exportPositions = positions;
       const blob = await renderImageBlob(mapDocument,
         {
           positions: exportPositions,
@@ -279,7 +280,7 @@ export function CartographieClient() {
       downloadBlob(`${baseName}.${extension}`, blob);
       setExportNotice(t("cartographie.exportDone", { file: `${baseName}.${extension}` }));
     },
-    [background, baseName, dark, edges, ids, mapDocument, positions, settings, t, view]
+    [background, baseName, dark, mapDocument, positions, settings, t, view]
   );
 
   const exportText = useCallback(
@@ -431,6 +432,14 @@ export function CartographieClient() {
             </div>
 
             <StatsBar stats={stats} />
+
+            {/* Le curseur bouge avant que la disposition ne soit recalculee : le dire
+                evite de lire un figement comme une panne. */}
+            {layoutPending ? (
+              <p role="status" className="text-[11px] text-muted-foreground">
+                {t("cartographie.layoutPending")}
+              </p>
+            ) : null}
 
             {/* Au-dela du seuil lisible, la strategie est PROPOSEE, pas imposee :
                 regrouper change ce qu'on voit, donc la decision revient au lecteur. */}
@@ -625,9 +634,9 @@ export function CartographieClient() {
                   id="cartographie-node-size"
                   label={t("cartographie.settingsNodeSize")}
                   value={settings.nodeSize}
-                  min={6}
-                  max={28}
-                  step={2}
+                  min={SLIDER_BOUNDS.nodeSize.min}
+                  max={SLIDER_BOUNDS.nodeSize.max}
+                  step={SLIDER_BOUNDS.nodeSize.step}
                   suffix=" px"
                   hint={t("cartographie.settingsNodeSizeHint")}
                   onChange={(value) => patchSettings({ nodeSize: value })}
@@ -636,9 +645,9 @@ export function CartographieClient() {
                   id="cartographie-edge-thickness"
                   label={t("cartographie.settingsEdgeThickness")}
                   value={settings.edgeThickness}
-                  min={1}
-                  max={8}
-                  step={1}
+                  min={SLIDER_BOUNDS.edgeThickness.min}
+                  max={SLIDER_BOUNDS.edgeThickness.max}
+                  step={SLIDER_BOUNDS.edgeThickness.step}
                   hint={t("cartographie.settingsEdgeThicknessHint")}
                   onChange={(value) => patchSettings({ edgeThickness: value })}
                 />
@@ -646,9 +655,9 @@ export function CartographieClient() {
                   id="cartographie-spacing"
                   label={t("cartographie.settingsSpacing")}
                   value={settings.spacing}
-                  min={80}
-                  max={320}
-                  step={10}
+                  min={SLIDER_BOUNDS.spacing.min}
+                  max={SLIDER_BOUNDS.spacing.max}
+                  step={SLIDER_BOUNDS.spacing.step}
                   suffix=" px"
                   hint={t("cartographie.settingsSpacingHint")}
                   onChange={(value) => patchSettings({ spacing: value })}
@@ -657,9 +666,9 @@ export function CartographieClient() {
                   id="cartographie-limit"
                   label={t("cartographie.settingsLimit")}
                   value={settings.displayLimit}
-                  min={10}
-                  max={500}
-                  step={10}
+                  min={SLIDER_BOUNDS.displayLimit.min}
+                  max={SLIDER_BOUNDS.displayLimit.max}
+                  step={SLIDER_BOUNDS.displayLimit.step}
                   hint={t("cartographie.settingsLimitHint")}
                   onChange={(value) => patchSettings({ displayLimit: value })}
                 />
@@ -794,9 +803,9 @@ export function CartographieClient() {
                     id="cartographie-node-size-m"
                     label={t("cartographie.settingsNodeSize")}
                     value={settings.nodeSize}
-                    min={6}
-                    max={28}
-                    step={2}
+                    min={SLIDER_BOUNDS.nodeSize.min}
+                    max={SLIDER_BOUNDS.nodeSize.max}
+                    step={SLIDER_BOUNDS.nodeSize.step}
                     suffix=" px"
                     hint={t("cartographie.settingsNodeSizeHint")}
                     onChange={(value) => patchSettings({ nodeSize: value })}
@@ -805,9 +814,9 @@ export function CartographieClient() {
                     id="cartographie-edge-thickness-m"
                     label={t("cartographie.settingsEdgeThickness")}
                     value={settings.edgeThickness}
-                    min={1}
-                    max={8}
-                    step={1}
+                    min={SLIDER_BOUNDS.edgeThickness.min}
+                    max={SLIDER_BOUNDS.edgeThickness.max}
+                    step={SLIDER_BOUNDS.edgeThickness.step}
                     hint={t("cartographie.settingsEdgeThicknessHint")}
                     onChange={(value) => patchSettings({ edgeThickness: value })}
                   />
@@ -815,9 +824,9 @@ export function CartographieClient() {
                     id="cartographie-spacing-m"
                     label={t("cartographie.settingsSpacing")}
                     value={settings.spacing}
-                    min={80}
-                    max={320}
-                    step={10}
+                    min={SLIDER_BOUNDS.spacing.min}
+                    max={SLIDER_BOUNDS.spacing.max}
+                    step={SLIDER_BOUNDS.spacing.step}
                     suffix=" px"
                     hint={t("cartographie.settingsSpacingHint")}
                     onChange={(value) => patchSettings({ spacing: value })}
@@ -826,9 +835,9 @@ export function CartographieClient() {
                     id="cartographie-limit-m"
                     label={t("cartographie.settingsLimit")}
                     value={settings.displayLimit}
-                    min={10}
-                    max={500}
-                    step={10}
+                    min={SLIDER_BOUNDS.displayLimit.min}
+                    max={SLIDER_BOUNDS.displayLimit.max}
+                    step={SLIDER_BOUNDS.displayLimit.step}
                     hint={t("cartographie.settingsLimitHint")}
                     onChange={(value) => patchSettings({ displayLimit: value })}
                   />

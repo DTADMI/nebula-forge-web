@@ -4,8 +4,9 @@ import { forwardRef, useCallback, useEffect, useImperativeHandle, useMemo, useRe
 import { Crosshair, Eye, EyeOff, HelpCircle, Move, RotateCcw, ZoomIn, ZoomOut } from "lucide-react";
 
 import { useI18n } from "@/lib/i18n";
-import { fitZoom, project, screenDeltaToWorld, type Positions, type Rotation } from "@/lib/cartographie/layout";
+import { fitView, project, screenDeltaToWorld, type Positions, type Rotation } from "@/lib/cartographie/layout";
 import { ZOOM_MAX, ZOOM_MIN } from "@/lib/cartographie/limits";
+import type { MapSettings } from "@/lib/cartographie/settings";
 import { drawScene } from "@/lib/cartographie/render";
 import type { ResolvedDocument, ResolvedPerson, ResolvedRelation } from "@/lib/cartographie/schema";
 import { hitTestPerson, hitTestRelation } from "@/lib/cartographie/view";
@@ -20,30 +21,8 @@ import { hitTestPerson, hitTestRelation } from "@/lib/cartographie/view";
  * se partage vraiment : la selection, les filtres, les reglages, le document.
  */
 
-export interface MapSettings {
-  nodeSize: number;
-  edgeThickness: number;
-  spacing: number;
-  displayLimit: number;
-  autoRotate: boolean;
-  showLabels: boolean;
-  showEdgeLabels: boolean;
-  showLegend: boolean;
-  /** Regroupement par groupe : un noeud par groupe, au-dela du seuil lisible. */
-  aggregate: boolean;
-}
-
-export const DEFAULT_SETTINGS: MapSettings = {
-  nodeSize: 22,
-  edgeThickness: 2,
-  spacing: 190,
-  displayLimit: 200,
-  autoRotate: false,
-  showLabels: true,
-  showEdgeLabels: true,
-  showLegend: true,
-  aggregate: false,
-};
+export type { MapSettings } from "@/lib/cartographie/settings";
+export { DEFAULT_SETTINGS } from "@/lib/cartographie/settings";
 
 export interface MapViewProps {
   document: ResolvedDocument;
@@ -126,7 +105,9 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
   const [rotation, setRotation] = useState<Rotation>(() =>
     mode === "galaxy" ? { x: 0.34, y: 0.6 } : { x: 0, y: 0 }
   );
-  const [camera, setCamera] = useState({ x: 0, y: 0 });
+  // Le cadrage est DERIVE du document tant que personne ne l'a deplace : le
+  // document arrive donc centre, et le premier glissement reprend la main.
+  const [cameraOverride, setCameraOverride] = useState<{ x: number; y: number } | null>(null);
   const [helpOpen, setHelpOpen] = useState(false);
   const [reducedMotion, setReducedMotion] = useState(false);
   const dragRef = useRef<DragState | null>(null);
@@ -173,9 +154,23 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
 
   // Le cadrage automatique est le meme calcul que celui de l'export : une seule
   // fonction, donc un PNG qui montre exactement ce que l'ecran montre.
-  const autoZoom = useMemo(() => fitZoom(positions, size.width, size.height), [positions, size.height, size.width]);
+  const autoView = useMemo(
+    () => fitView(positions, size.width, size.height),
+    [positions, size.height, size.width]
+  );
 
+  const autoZoom = autoView.zoom;
   const zoom = zoomOverride ?? autoZoom;
+  const camera = cameraOverride ?? autoView.offset;
+  const setCamera = useCallback(
+    (next: { x: number; y: number } | ((previous: { x: number; y: number }) => { x: number; y: number })) => {
+      setCameraOverride((previous) => {
+        const current = previous ?? autoView.offset;
+        return typeof next === "function" ? next(current) : next;
+      });
+    },
+    [autoView.offset]
+  );
   const setZoom = useCallback((updater: number | ((previous: number) => number)) => {
     setZoomOverride((previous) => {
       const current = previous ?? autoZoom;
@@ -243,7 +238,7 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
       const point = project(position, rotation, zoom, size.width, size.height);
       setCamera({ x: size.width / 2 - point.x, y: size.height / 2 - point.y });
     },
-    [positions, rotation, size, zoom]
+    [positions, rotation, setCamera, size, zoom]
   );
 
   useImperativeHandle(ref, () => ({ center: centerOn }), [centerOn]);
@@ -345,7 +340,7 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
         onPlace(drag.nodeId, { x: base.x + world.x, y: base.y + world.y, z: base.z + world.z });
       }
     },
-    [onPlace, positions, rotation, setZoom, size.height, size.width, zoom]
+    [onPlace, positions, rotation, setCamera, setZoom, size.height, size.width, zoom]
   );
 
   const handlePointerUp = useCallback(
@@ -415,7 +410,7 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
   const reset = useCallback(() => {
     // Revenir a la vue de depart rend aussi la main a l'ajustement automatique.
     setZoomOverride(null);
-    setCamera({ x: 0, y: 0 });
+    setCameraOverride(null);
     setRotation(mode === "galaxy" ? { x: 0.34, y: 0.6 } : { x: 0, y: 0 });
   }, [mode]);
 
