@@ -131,6 +131,8 @@ Et il y a une question que cette forme rend urgente, et à laquelle elle ne rép
 > Outils : `simulateur-federal` et le [simulateur de redistribution](/blog/simulateur-redistribution-quebec-canada-2026) pour chiffrer ce que coûterait une revendication ; notre note sur les [rituels d'apaisement](/blog/rituels-apaisement-desamorcage-social-middle-management-greves) pour distinguer un canal d'action d'un exutoire ; et le [glossaire](/glossaire#ideology) pour fixer le vocabulaire.
 
 > **Pour aller plus loin**
+
+> - [Notre programme en détail](/blog/programme-detail-multi-partis), où le Carnet A est discuté.
 >
 > - Notre analyse comparée des programmes de gauche : [ce qu'ils ont essayé, ce qu'on en reprend](/blog/programmes-gauche-comparaison-ce-quon-peut-reprendre).
 > - Notre programme de recommandations : [Montréal, Québec, Canada](/blog/programme-recommande-montreal-quebec-canada-interieur-exterieur).

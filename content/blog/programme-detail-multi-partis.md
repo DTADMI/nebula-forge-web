@@ -95,13 +95,23 @@ Le Bloc québécois porte la langue, les compétences et la sociale-démocratie.
 
 Les Verts portent l'environnement et la démocratie. Nous en reprenons la réforme du mode de scrutin et la transition, et nous refusons une écologie qui frappe les pauvres.
 
-## 8. Les expériences historiques
+## 8. La Brèche et le Carnet A
+
+La Brèche n'est pas un parti, et elle ne publie pas de programme général. Mais elle produit des programmes sectoriels chiffrés, et l'un d'eux, le Carnet A, porte sur le logement et la terre : crédit public à 0 %, notaires en service public, rénovation en tiers payant, tarif national des loyers, fin du bailleur professionnel, et nationalisation du sol en 2031.
+
+Ce que nous en reprenons : la sortie du sol et du crédit du marché, qui est notre axe principal sur le logement ; le chiffrage mesure par mesure, avec un simulateur pour le foyer, qui est notre méthode ; et un anti-impérialisme de pratique, pas de communiqué, illustré par le documentaire sur Cuba et ses 148 séances organisées.
+
+Ce que nous en discutons : la **nationalisation du sol en 2031**, qui transfère la propriété à l'État, alors que nous préférons une **fiducie foncière** qui la transfère à une entité locale, avec des habitants aux commandes ; le **crédit public à 0 %**, dont il faut dire le coût et les règles d'allocation, sinon il devient une subvention aux mieux placés ; et la **fin du bailleur professionnel**, qui exige une transition et une indemnisation, sauf à créer un contentieux massif.
+
+Ce que nous y ajoutons : un texte général, parce que le Carnet A ne dit rien de la fiscalité, de la santé, de l'école, de la défense ni de la politique étrangère ; et une articulation entre nationalisation et fiducie, qui consisterait à nationaliser le sol tout en déléguant la gestion aux fiducies locales. C'est la synthèse que ni La Brèche ni nous n'avons encore écrite.
+
+## 9. Les expériences historiques
 
 Nous avons comparé ailleurs six expériences documentées : le manifeste de Regina (1933), le programme du CNR (1944), le budget participatif de Porto Alegre (1989), la décentralisation du Kerala (1996), le programme écrit en assemblée de Barcelone (2015) et le logement social de Vienne.
 
 Ce que nous en retenons : les mesures qui tiennent sont celles qui ont une **administration** et une **coalition** derrière elles, pas celles qui sont les plus ambitieuses sur le papier. Et les reculs viennent souvent de la finance, pas du programme.
 
-## 9. Montréal
+## 10. Montréal
 
 Ce que nous recommandons à l'échelle municipale.
 
@@ -115,7 +125,7 @@ Ce que nous recommandons à l'échelle municipale.
 
 **Extérieur.** Achats conditionnés, jumelages réévalués, accès aux services indépendant du statut migratoire, désinvestissement.
 
-## 10. Québec
+## 11. Québec
 
 **Santé.** Capacité publique, recrutement et rétention, réduction de la dépendance au privé. Une assurance-médicaments complète, avec un financement progressif.
 
@@ -129,7 +139,7 @@ Ce que nous recommandons à l'échelle municipale.
 
 **Extérieur.** Missions commerciales avec clauses opposables, désinvestissement, accueil non ajustable, solidarité explicitée.
 
-## 11. Canada
+## 12. Canada
 
 **Fiscalité.** Progressivité rétablie, charge fiscale publiée par décile, et une taxe sur les bénéfices exceptionnels.
 
@@ -141,7 +151,7 @@ Ce que nous recommandons à l'échelle municipale.
 
 **Extérieur.** Plafond militaire, sortie de la logique OTAN, embargo sur les armes, sanctions non automatiques, refus des traités d'investissement, Palestine, loi contraignante sur les compagnies à l'étranger.
 
-## 12. Qui paie
+## 13. Qui paie
 
 Un programme sans financement est une affiche. Voici les sources, et elles sont les mêmes à tous les niveaux.
 
@@ -153,7 +163,7 @@ La croissance n'est pas une source non plus. Compter sur elle pour financer un p
 
 Enfin, la réallocation : dépenser moins en subventions aux entreprises et en infrastructures inutiles, et plus en services. C'est une source politique, pas comptable, et elle exige un rapport de force.
 
-## 13. Les désaccords, et les limites
+## 14. Les désaccords, et les limites
 
 Nous avons des désaccords internes, et il faut les nommer.
 
@@ -184,6 +194,8 @@ Un programme se vérifie par des chiffres. Le [simulateur fédéral](/simulateur
 > Nous préférons le dire plutôt que d'inventer un chiffre. Un programme qui reconnaît ses incertitudes est plus crédible qu'un programme qui prétend tout savoir.
 >
 > **Pour aller plus loin**
+
+> - [La Brèche et la PaduTeam](/blog/la-breche-paduteam-media-organisation-analyse-critique), dont le Carnet A inspire notre logement.
 >
 > - [Le programme court, par niveau](/blog/programme-recommande-montreal-quebec-canada-interieur-exterieur).
 > - [Le chiffrage du programme municipal](/blog/chiffrage-programme-financement-montreal).

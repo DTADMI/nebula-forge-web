@@ -131,6 +131,8 @@ And there is a question this form makes urgent, and to which it does not yet ans
 > Tools: `simulateur-federal` and the [redistribution simulator](/blog/simulateur-redistribution-quebec-canada-2026) to cost a demand; our note on [appeasement rituals](/blog/rituels-apaisement-desamorcage-social-middle-management-greves) to distinguish a channel for action from an outlet; and the [glossary](/glossaire#ideology) to fix the vocabulary.
 
 > **Further reading**
+
+> - [Our programme in detail](/blog/programme-detail-multi-partis), where the Carnet A is discussed.
 >
 > - Our comparative analysis of left programmes: [what they tried, what we take from it](/blog/programmes-gauche-comparaison-ce-quon-peut-reprendre).
 > - Our recommendations programme: [Montreal, Quebec, Canada](/blog/programme-recommande-montreal-quebec-canada-interieur-exterieur).

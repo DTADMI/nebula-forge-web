@@ -95,13 +95,23 @@ The Bloc Québécois carries language, jurisdictions and social democracy. We ta
 
 The Greens carry the environment and democracy. We take electoral reform and transition, and we refuse an ecology that hits the poor.
 
-## 8. Historical experiments
+## 8. La Brèche and the Carnet A
+
+La Brèche is not a party, and it does not publish a general programme. But it produces quantified sectoral programmes, and one of them, the Carnet A, deals with housing and land: 0% public credit, notaries as a public service, third-party payment renovation, a national rent scale, an end to professional landlords, and nationalisation of land in 2031.
+
+What we take from it: taking land and credit out of the market, which is our main axis on housing; costing measure by measure, with a simulator for the household, which is our method; and an anti-imperialism of practice, not of press release, illustrated by the documentary on Cuba and its 148 organised screenings.
+
+What we discuss: **nationalisation of land in 2031**, which transfers ownership to the state, whereas we prefer a **land trust** that transfers it to a local entity, with residents in charge; **0% public credit**, whose cost and allocation rules must be stated, otherwise it becomes a subsidy to the best placed; and **the end of professional landlords**, which requires a transition and compensation, unless it is to create mass litigation.
+
+What we add: a general text, because the Carnet A says nothing about taxation, health, schools, defence or foreign policy; and an articulation between nationalisation and trust, which would consist in nationalising land while delegating management to local trusts. That is the synthesis neither La Brèche nor we have yet written.
+
+## 9. Historical experiments
 
 We have compared elsewhere six documented experiments: the Regina Manifesto (1933), the CNR programme (1944), participatory budgeting in Porto Alegre (1989), decentralisation in Kerala (1996), Barcelona's assembly-written platform (2015) and Vienna's social housing.
 
 What we retain: measures that last are those with an **administration** and a **coalition** behind them, not those that are most ambitious on paper. And setbacks often come from finance, not from the programme.
 
-## 9. Montreal
+## 10. Montreal
 
 What we recommend at the municipal level.
 
@@ -115,7 +125,7 @@ What we recommend at the municipal level.
 
 **External.** Conditional procurement, renegotiated twinning, access to services independent of immigration status, divestment.
 
-## 10. Quebec
+## 11. Quebec
 
 **Health.** Public capacity, recruitment and retention, reduced dependence on the private sector. Full pharmacare, with progressive funding.
 
@@ -129,7 +139,7 @@ What we recommend at the municipal level.
 
 **External.** Trade missions with enforceable clauses, divestment, non-adjustable reception, explicit solidarity.
 
-## 11. Canada
+## 12. Canada
 
 **Taxation.** Restored progressivity, tax burden published by decile, and a tax on exceptional profits.
 
@@ -141,7 +151,7 @@ What we recommend at the municipal level.
 
 **External.** Military cap, exit from the NATO logic, arms embargo, non-automatic sanctions, refusal of investment treaties, Palestine, binding law on companies abroad.
 
-## 12. Who pays
+## 13. Who pays
 
 A programme without funding is a poster. Here are the sources, and they are the same at every level.
 
@@ -153,7 +163,7 @@ Growth is not a source either. Counting on it to fund a programme is the oldest 
 
 Finally, reallocation: spend less on corporate subsidies and useless infrastructure, and more on services. It is a political source, not an accounting one, and it requires a balance of power.
 
-## 13. Disagreements, and limits
+## 14. Disagreements, and limits
 
 We have internal disagreements, and they must be named.
 
@@ -184,6 +194,8 @@ A programme is verified by figures. The [federal simulator](/simulateur-federal)
 > We prefer to say so rather than invent a figure. A programme that acknowledges its uncertainties is more credible than one that claims to know everything.
 >
 > **Further reading**
+
+> - [La Brèche and PaduTeam](/blog/la-breche-paduteam-media-organisation-analyse-critique), whose Carnet A inspires our housing policy.
 >
 > - [The short programme, by level](/blog/programme-recommande-montreal-quebec-canada-interieur-exterieur).
 > - [The municipal programme costing](/blog/chiffrage-programme-financement-montreal).
