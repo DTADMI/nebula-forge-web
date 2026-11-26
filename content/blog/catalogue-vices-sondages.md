@@ -17,7 +17,7 @@ Il complète [Le problème des sondages](/blog/probleme-sondages-elections), qui
 
 ## 1. Les vices de la question
 
-**La formulation orientée.** Deux mots suffisent à changer une réponse. « Aide aux pauvres » et « assistance sociale » ne mobilisent pas les mêmes images, et le répondant réagit au mot avant de réagir à la politique. Schuman et Presser (1981) ont montré que des questions logiquement équivalentes produisent des distributions différentes selon le vocabulaire employé. *Signal* : la question contient un mot chargé (« gaspillage », « bureaucratie », « réforme ») sans définition.
+**La formulation orientée.** Deux mots suffisent à changer une réponse. « Aide aux pauvres » et « assistance sociale » ne mobilisent pas les mêmes images, et le répondant réagit au mot avant de réagir à la politique. Un sondage de l'Ifop publié en 2025 annonce que 80 % des habitants des Pays de la Loire approuvent la coupe des subventions à la culture ; la question portait en réalité sur les économies destinées à maintenir l'investissement dans les lycées, les transports et l'emploi. Schuman et Presser (1981) ont montré que des questions logiquement équivalentes produisent des distributions différentes selon le vocabulaire employé. *Signal* : la question contient un mot chargé (« gaspillage », « bureaucratie », « réforme ») sans définition.
 
 **La question à double détente.** « Êtes-vous favorable à une réduction des dépenses et à un maintien des services ? » demande deux choses en une. Le répondant qui veut l'une et pas l'autre ne peut pas répondre, et le codage attribue sa réponse à l'ensemble. *Signal* : la question contient un « et » qui joint deux propositions indépendantes.
 
@@ -45,7 +45,7 @@ Il complète [Le problème des sondages](/blog/probleme-sondages-elections), qui
 
 **Le répondant professionnel.** Certaines personnes s'inscrivent à plusieurs panels et répondent à tout pour être payées. Porter et ses collègues (2019) constatent que les panels sont largement utilisés, souvent sans mention, et que les travailleurs sont parfois payés sous le salaire minimum. *Signal* : un panel ancien, très sollicité, sans renouvellement.
 
-**La fraude et les faux profils.** Konstan et ses collègues ont trouvé en 2005 que 11 % des réponses d'une enquête sur les comportements sexuels étaient frauduleuses, et que les retirer changeait la significativité des résultats. Un individu peut s'inscrire sous plusieurs profils, et des fermes de clics ou des bots automatisent la production. *Signal* : l'institut ne vérifie pas l'identité et ne mesure pas la cohérence des profils.
+**La fraude et les faux profils.** Konstan et ses collègues ont trouvé en 2005 que 11 % des réponses d'une enquête sur les comportements sexuels étaient frauduleuses, et que les retirer changeait la significativité des résultats. Un individu peut s'inscrire sous plusieurs profils, et des fermes de clics ou des bots automatisent la production. Le journaliste Luc Bronner a répondu à plus de 200 sondages sous de fausses identités sans que les instituts le détectent, selon l'enquête de Bon Pote (2026). *Signal* : l'institut ne vérifie pas l'identité et ne mesure pas la cohérence des profils.
 
 ## 3. Les vices de l'échantillon
 
@@ -77,13 +77,13 @@ Il complète [Le problème des sondages](/blog/probleme-sondages-elections), qui
 
 Un sondage n'est pas seulement une méthode : c'est un produit, fabriqué par une entreprise, payé par un client, publié par un média. Cette chaîne a ses propres vices, et ils sont les moins visibles.
 
-**La propriété de l'institut.** Qui possède l'institut ? Un groupe coté en bourse, comme Ipsos à Euronext Paris ou YouGov à Londres, un fonds d'investissement, comme Kantar passé de WPP à Bain Capital en 2019, une famille, ou un média. La propriété ne détermine pas les résultats, mais elle fixe les clients, les contraintes de rentabilité et les frontières de ce que l'institut peut publier. *Signal* : la structure de propriété n'est pas publiée.
+**La propriété de l'institut.** Qui possède l'institut ? Un groupe coté en bourse, comme Ipsos à Euronext Paris ou YouGov à Londres, un fonds d'investissement, comme Kantar passé de WPP à Bain Capital en 2019, une famille, ou un média. La propriété ne détermine pas les résultats, mais elle fixe les clients, les contraintes de rentabilité et les frontières de ce que l'institut peut publier. En France, l'enquête de Bon Pote (2026) relève que CSA appartient au groupe Havas, filiale de Vivendi, donc à Vincent Bolloré depuis 2015, et qu'OpinionWay est détenu par Les Échos-Le Parisien, filiale de LVMH. Ces liens ne prouvent pas une orientation des chiffres ; ils disent qui décide des clients et des publications. *Signal* : la structure de propriété n'est pas publiée.
 
 **Le conflit d'intérêts entre conseil et mesure.** Un institut qui conseille un parti, un gouvernement ou une entreprise, et qui publie ensuite des sondages sur ce même client, n'est pas dans la même position qu'un institut qui ne fait que mesurer. Le conseil est souvent plus rentable que le sondage, et il crée une relation de dépendance. *Signal* : la liste des clients n'est jamais publique.
 
 **Le commanditaire politique.** Les partis commandent des sondages internes, des *trackers* quotidiens, et choisissent ceux qu'ils publient. Le sondage n'est pas seulement une mesure : c'est un instrument de campagne, et sa publication est une décision politique. *Signal* : le commanditaire n'est pas nommé, ou le sondage est « offert » à un média ami.
 
-**Le média propriétaire ou partenaire.** Un média peut posséder un institut, ou avoir un partenariat exclusif avec lui. Le sondage devient alors un contenu d'audience, et le média a intérêt à ce qu'il fasse du bruit. *Signal* : le média ne dit pas s'il a payé le sondage, ni s'il est actionnaire de l'institut.
+**Le média propriétaire ou partenaire.** Un média peut posséder un institut, ou avoir un partenariat exclusif avec lui. Le sondage devient alors un contenu d'audience, et le média a intérêt à ce qu'il fasse du bruit. Le *Journal du dimanche*, média de Vivendi, publie chaque année un classement des personnalités réalisé par CSA, du même groupe : sur 24 personnalités proposées, quatre sont de gauche, et le commentaire conclut à une droitisation de la France. La liste des réponses est une décision éditoriale, et elle cadre le résultat. *Signal* : le média ne dit pas s'il a payé le sondage, ni s'il est actionnaire de l'institut.
 
 **Le baromètre sponsorisé.** Une entreprise, une fondation ou un lobby paie un baromètre qui parle de son secteur. Le questionnaire est souvent conçu avec le sponsor, et la publication est un événement de communication. *Signal* : le sponsor est mentionné en bas de page, jamais dans le titre.
 
@@ -157,6 +157,7 @@ Il laisse une question ouverte, et elle est plus intéressante que la réponse. 
 >
 > - [Le problème des sondages](/blog/probleme-sondages-elections)
 > - [Pollbuster](https://pollbuster.fr/), l'outil de contre-analyse de La Brèche
+> - [La vérité derrière les sondages](https://www.youtube.com/watch?v=RXmOVYeoGz4), enquête de Bon Pote (2026) sur l'industrie française du sondage
 > - [Le glossaire : littératie médiatique](/glossaire#media-literacy) et [dépolitisation](/glossaire#depoliticization)
 > - [Le simulateur fédéral](/simulateur-federal), pour comparer ce qu'un chiffre déclare et ce qu'une mesure ferait
 

@@ -358,3 +358,18 @@ ESOMAR/ICC.
 
 Une note plus longue sur l'industrie du sondage est ajoutée au RAF
 (`industrie-sondage-propriete-clients-conflits`, priorité basse).
+
+### Enquête Bon Pote (2026-11-26)
+
+La vidéo « La vérité derrière les sondages » (Bon Pote, 2026, 14 min) a été
+visionnée et sa transcription lue. Elle est citée comme source journalistique
+dans `catalogue-vices-sondages` (propriété CSA/Havas/Vivendi et
+OpinionWay/LVMH, liste du JDD, cadrage Ifop Pays de la Loire, 200 sondages sous
+fausse identité de Luc Bronner) et dans `probleme-sondages-elections`.
+
+**À confirmer à la source primaire** avant toute reprise hors attribution :
+structure de propriété de CSA et d'OpinionWay (rapports annuels Havas/Vivendi
+et LVMH), rôle de Damien Philippot, chiffres Médiamétrie (21 % et 41,4 %),
+série « depuis 1995 » sur les sondages à un an, et les 84 % du sondage
+CNews/JDD/Europe 1 du 16 octobre 2026. Tant que ce n'est pas fait, les
+affirmations restent attribuées à l'enquête.

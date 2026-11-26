@@ -17,7 +17,7 @@ It complements [The polling problem](/blog/probleme-sondages-elections), which d
 
 ## 1. The vices of the question
 
-**Biased wording.** Two words are enough to change an answer. "Aid to the poor" and "welfare" do not mobilise the same images, and the respondent reacts to the word before reacting to the policy. Schuman and Presser (1981) showed that logically equivalent questions produce different distributions depending on the vocabulary used. *Signal*: the question contains a loaded word ("waste", "bureaucracy", "reform") without a definition.
+**Biased wording.** Two words are enough to change an answer. "Aid to the poor" and "welfare" do not mobilise the same images, and the respondent reacts to the word before reacting to the policy. An Ifop poll published in 2025 announced that 80% of the inhabitants of the Pays de la Loire approve cutting cultural subsidies; the question actually concerned savings intended to maintain investment in schools, transport and employment. Schuman and Presser (1981) showed that logically equivalent questions produce different distributions depending on the vocabulary used. *Signal*: the question contains a loaded word ("waste", "bureaucracy", "reform") without a definition.
 
 **The double-barrelled question.** "Do you favour a reduction in spending and the maintenance of services?" asks two things at once. A respondent who wants one and not the other cannot answer, and the coding attributes their answer to the whole. *Signal*: the question contains an "and" joining two independent propositions.
 
@@ -45,7 +45,7 @@ It complements [The polling problem](/blog/probleme-sondages-elections), which d
 
 **The professional respondent.** Some people sign up to several panels and answer everything to be paid. Porter and his colleagues (2019) find that panels are widely used, often without mention, and that workers are sometimes paid below the minimum wage. *Signal*: an old, heavily solicited panel, without renewal.
 
-**Fraud and fake profiles.** Konstan and his colleagues found in 2005 that 11% of responses in a sexual behaviour survey were fraudulent, and that removing them changed the significance of the results. One individual can sign up under several profiles, and click farms or bots automate production. *Signal*: the institute does not check identity and does not measure profile consistency.
+**Fraud and fake profiles.** Konstan and his colleagues found in 2005 that 11% of responses in a sexual behaviour survey were fraudulent, and that removing them changed the significance of the results. One individual can sign up under several profiles, and click farms or bots automate production. Journalist Luc Bronner answered more than 200 polls under false identities without the institutes detecting him, according to Bon Pote's investigation (2026). *Signal*: the institute does not check identity and does not measure profile consistency.
 
 ## 3. The vices of the sample
 
@@ -77,13 +77,13 @@ It complements [The polling problem](/blog/probleme-sondages-elections), which d
 
 A poll is not only a method: it is a product, made by a company, paid by a client, published by a media outlet. That chain has its own vices, and they are the least visible.
 
-**Ownership of the institute.** Who owns the polling firm? A listed group, such as Ipsos on Euronext Paris or YouGov in London, an investment fund, such as Kantar which moved from WPP to Bain Capital in 2019, a family, or a media outlet. Ownership does not determine results, but it fixes clients, profitability constraints and the boundaries of what the institute can publish. *Signal*: the ownership structure is not published.
+**Ownership of the institute.** Who owns the polling firm? A listed group, such as Ipsos on Euronext Paris or YouGov in London, an investment fund, such as Kantar which moved from WPP to Bain Capital in 2019, a family, or a media outlet. Ownership does not determine results, but it fixes clients, profitability constraints and the boundaries of what the institute can publish. In France, Bon Pote's investigation (2026) notes that CSA belongs to the Havas group, a Vivendi subsidiary, hence to Vincent Bolloré since 2015, and that OpinionWay is owned by Les Échos-Le Parisien, an LVMH subsidiary. These links do not prove that the figures are slanted; they say who decides clients and publications. *Signal*: the ownership structure is not published.
 
 **The conflict of interest between advice and measurement.** An institute that advises a party, a government or a company, and then publishes polls on that same client, is not in the same position as an institute that only measures. Advice is often more profitable than polling, and it creates a relationship of dependence. *Signal*: the client list is never public.
 
 **The political sponsor.** Parties commission internal polls, daily trackers, and choose which ones to publish. The poll is not only a measurement: it is a campaign instrument, and its publication is a political decision. *Signal*: the sponsor is not named, or the poll is "offered" to a friendly media outlet.
 
-**The owner or partner media outlet.** A media outlet can own an institute, or have an exclusive partnership with it. The poll then becomes audience content, and the outlet has an interest in it making noise. *Signal*: the outlet does not say whether it paid for the poll, or whether it is a shareholder of the institute.
+**The owner or partner media outlet.** A media outlet can own an institute, or have an exclusive partnership with it. The poll then becomes audience content, and the outlet has an interest in it making noise. The *Journal du dimanche*, a Vivendi outlet, publishes each year a ranking of personalities carried out by CSA, from the same group: of 24 personalities proposed, four are from the left, and the commentary concludes that France is turning right. The list of answers is an editorial decision, and it frames the result. *Signal*: the outlet does not say whether it paid for the poll, or whether it is a shareholder of the institute.
 
 **The sponsored barometer.** A company, a foundation or a lobby pays for a barometer that talks about its sector. The questionnaire is often designed with the sponsor, and publication is a communication event. *Signal*: the sponsor is mentioned at the bottom of the page, never in the headline.
 
@@ -157,6 +157,7 @@ It leaves a question open, and it is more interesting than the answer. Why are t
 >
 > - [The polling problem](/blog/probleme-sondages-elections)
 > - [Pollbuster](https://pollbuster.fr/), La Brèche's counter-analysis tool
+> - [La vérité derrière les sondages](https://www.youtube.com/watch?v=RXmOVYeoGz4), Bon Pote's investigation (2026) into the French polling industry
 > - [The glossary: media literacy](/glossaire#media-literacy) and [depoliticisation](/glossaire#depoliticization)
 > - [The federal simulator](/simulateur-federal), to compare what a figure declares and what a measure would do
 
