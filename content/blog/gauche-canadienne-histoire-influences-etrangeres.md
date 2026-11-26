@@ -134,7 +134,77 @@ La guerre du Vietnam fait entrer un autre flux. Entre trente mille et cent mille
 
 Haïti fournit un troisième courant. Les exilés fuyant le duvaliérisme s'installent à Montréal, et Sean Mills a montré, dans A Place in the Sun, comment cette présence a transformé la gauche québécoise et sa manière de penser le racisme.
 
-## 12. 1976-2011 : ce que l'État a repris
+## 12. Les influences qu'on voit moins : de Washington à Ouagadougou
+
+Les cinq influences qui précèdent sont les plus racontées. Il en existe d'autres, moins visibles, et elles n'ont pas le même statut : un réseau idéologique, un service de renseignement, un État modèle, un voisin agricole et un pays-continent ne s'importent pas de la même façon. Les traiter ensemble serait une faute ; les ignorer en serait une autre.
+
+### Le néolibéralisme états-unien : un réseau, pas une idée
+
+Le Canada n'a pas importé le néolibéralisme comme une doctrine ; il l'a importé comme un **réseau**. L'Institut Fraser, fondé en 1974, l'Institut économique de Montréal, créé en 2000, l'Institut Macdonald-Laurier et la Fédération canadienne des contribuables appartiennent tous à l'Atlas Network, la galaxie de think tanks construite autour du marché. Les idées circulent par les colloques, les bourses, les chaires et les mémoires déposés dans les consultations publiques.
+
+Le canal le plus direct est administratif. En 1998, l'Ontario de Mike Harris remplace l'aide sociale par **Ontario Works**, dont le nom reprend celui du Wisconsin Works états-unien, et dont la logique vient du workfare états-unien : travailler ou être formé en échange du chèque. La « révolution du bon sens » de 1995 s'inspire du contrat républicain de 1994, et l'accord de libre-échange de 1988 puis l'ALÉNA de 1994 ferment l'espace budgétaire dans lequel la gauche avait l'habitude de négocier.
+
+Sur la gauche, l'effet n'est pas une conversion. C'est un **déplacement du terrain** : elle passe de « socialiser » à « défendre », et le vocabulaire de la compétitivité devient la langue obligée du débat public. Le mouvement Pro-Canada de 1988 et le Conseil canadien, fondé en 1985, sont la réponse défensive à cette importation.
+
+### La CIA : surveiller, pas piloter
+
+Il faut être précis, parce que le sujet invite au roman. Le **Congrès pour la liberté de la culture**, fondé à Berlin en 1950, était financé par la CIA et a installé des comités nationaux dans de nombreux pays. Les sources que j'ai consultées ne documentent pas de comité canadien, et je ne peux donc pas affirmer que la gauche canadienne ait été noyautée par ce canal.
+
+Ce qui est documenté est plus modeste et plus utile. La guerre froide culturelle a fait circuler des revues et des congrès antifascistes et anticommunistes dans l'espace atlantique. L'anticommunisme syndical s'est transmis par les syndicats internationaux et par les programmes de l'agence d'aide états-unienne, qui finançait des activités syndicales à l'étranger. Et la surveillance des communistes canadiens relevait de la Gendarmerie royale, dans un climat où l'État canadien a lui-même interné et interdit.
+
+L'effet sur la gauche est donc un **rétrécissement de l'espace** : purges, clauses anticommunistes, méfiance entre alliés, autocensure. Ce n'est pas un pilotage idéologique, et le dire ainsi rend l'analyse plus solide, pas plus faible.
+
+### Cuba : le contre-modèle qui tient
+
+Cuba a exercé une influence que peu d'États peuvent revendiquer : elle a fourni la preuve qu'un autre modèle pouvait survivre à quatre-vingt-dix milles de la Floride. Le Canada a reconnu le gouvernement cubain en janvier 1959, n'a pas rompu ses relations, et n'a jamais appliqué le blocus états-unien. Avec le Mexique, il est l'un des deux seuls pays des Amériques dans ce cas.
+
+Pour la gauche canadienne, Cuba a été un répertoire : solidarité, brigades, internationalisme médical, refus de la ligne Washington. Pour le Québec, elle a été une référence anticoloniale, lue à côté de l'Algérie et du Vietnam. Ce que Cuba n'a pas fourni, c'est un modèle de collectivisme canadien : aucune caisse populaire n'est née d'une coopérative cubaine.
+
+### Le Mexique : deux canaux, un seul structurant
+
+Le premier canal est agricole et il est massif. Le **Programme des travailleurs agricoles saisonniers** commence en 1966 avec la Jamaïque et s'étend au Mexique en 1974. Des dizaines de milliers de Mexicains viennent chaque année dans les fermes canadiennes, avec un permis lié à un employeur. Leurs luttes, portées par des syndicats et des groupes de soutien, ont obligé le mouvement ouvrier canadien à penser les travailleurs migrants, la maladie, la dette et le racisme ordinaire.
+
+Le second canal est politique. Le soulèvement zapatiste du 1er janvier 1994, jour de l'entrée en vigueur de l'ALÉNA, a fourni à la gauche anticapitaliste et autochtone canadienne une référence et un vocabulaire. La mobilisation contre la Zone de libre-échange des Amériques, à Québec en avril 2001, a soudé des réseaux continentaux.
+
+### Le Brésil : trois imports qui ont laissé des traces
+
+Le **budget participatif** de Porto Alegre, lancé en 1989, a voyagé plus vite que le Parti des travailleurs. La Toronto Community Housing l'utilise depuis 2001 pour une partie de son budget d'investissement, et des arrondissements de Toronto ont lancé des pilotes en 2015. Des expériences comparables existent à Montréal.
+
+Le **Forum social mondial**, réuni à Porto Alegre en 2001, a donné à l'altermondialisme canadien son rendez-vous annuel et son vocabulaire. Enfin, le Parti des travailleurs de Lula, au pouvoir de 2003 à 2016, et le Mouvement des sans-terre, fondé en 1984, ont alimenté la référence à la souveraineté alimentaire, reprise par des organisations paysannes canadiennes.
+
+### La Chine : le maoïsme comme parti
+
+La rupture sino-soviétique des années 1960 a divisé la gauche canadienne comme elle a divisé le monde. Une partie des militants a choisi Pékin. Le Parti communiste du Canada (marxiste-léniniste) est fondé à Montréal le 31 mars 1970 par Hardial Bains, après six ans de travail dans les universités, les usines et les quartiers, avec un journal, Mass Line. Il s'enregistre en 1974 sous le nom de Parti marxiste-léniniste du Canada.
+
+Ce courant a recruté sur les campus, dans les hôpitaux et dans les quartiers, et il a formé des militants à la discipline, à l'analyse de classe et à l'anti-révisionnisme. Il a aussi produit des ruptures, parce qu'il était un parti et non un mouvement, et parce que son alignement sur Pékin l'exposait aux retournements de la politique chinoise.
+
+L'influence chinoise s'est arrêtée là. Les communes populaires, les plans quinquennaux et les kolkhozes n'ont jamais été proposés sérieusement pour le Canada. **Le Canada a importé des organisations, pas des institutions.**
+
+### La Tanzanie et le Burkina Faso : le socialisme africain
+
+La Tanzanie de Julius Nyerere a fourni un modèle de développement : la déclaration d'Arusha de 1967, les villages Ujamaa, l'idée d'une voie africaine vers le socialisme. Des conseillers techniques canadiens ont travaillé en Tanzanie entre 1961 et 1981, et CUSO, fondé en 1961, y a envoyé des volontaires. Will Langford a montré que ces coopérants ont discuté l'Ujamaa sur place et que leur expérience a nourri le milieu canadien du développement international. Ruth Compton Brouwer a raconté l'histoire de CUSO.
+
+Le Burkina Faso de Thomas Sankara, au pouvoir de 1983 à 1987, a fourni autre chose : une référence morale et panafricaniste. Sankara a nationalisé, réduit les dépenses de l'État, lancé des campagnes de vaccination et de plantation, et refusé de payer la dette. Son assassinat en 1987 en a fait une figure de la gauche anticoloniale, citée par des militants africains et de la diaspora canadienne. Je n'ai pas trouvé d'organisation canadienne durable qui en soit issue : l'influence est symbolique, et il faut le dire.
+
+### La Yougoslavie : l'autogestion sans parti
+
+La Yougoslavie de Tito a introduit en 1950 les conseils ouvriers et l'autogestion. Pendant quarante ans, ce modèle a fourni à la gauche mondiale une troisième voie entre planification soviétique et marché, et il a alimenté les débats canadiens sur la démocratie au travail et sur les coopératives de production.
+
+L'influence est intellectuelle plus qu'organisationnelle. Des syndicalistes et des chercheurs canadiens ont cité l'autogestion yougoslave dans les discussions sur la démocratie industrielle, sans jamais importer les conseils ouvriers. La leçon est double : l'autogestion sans pluralisme politique peut devenir une coquille, et une idée peut circuler sans institution.
+
+### Le Chili et le Nicaragua : la voie électorale et la solidarité
+
+Le Chili de Salvador Allende, entre 1970 et 1973, a montré qu'un gouvernement de gauche élu pouvait être renversé. La gauche canadienne en a tiré deux leçons opposées : la prudence électorale, et la nécessité de défendre les institutions. Après le coup d'État du 11 septembre 1973, des comités de solidarité et l'accueil de réfugiés ont transformé une partie de la gauche canadienne en réseau d'exil.
+
+Le Nicaragua sandiniste, au pouvoir de 1979 à 1990, a fourni un répertoire d'action. Tools for Peace, né en Colombie-Britannique après une visite de militants en 1981, a envoyé du matériel et des brigades, et des délégations syndicales canadiennes s'y sont rendues. Cette solidarité a été l'un des rares ponts concrets entre la gauche canadienne et une révolution en marche.
+
+### Le Kerala : la planification décentralisée
+
+La campagne de planification décentralisée du Kerala, en Inde, entre 1996 et 2001, a fait l'objet d'une littérature savante et a circulé dans les réseaux de démocratie participative. Son influence canadienne est réelle mais limitée : elle a nourri les arguments sur les budgets participatifs et la délibération locale, sans créer d'organisation propre.
+
+Ces influences n'ont pas le même poids, et c'est le point. Le néolibéralisme états-unien a changé les règles ; la CIA a rétréci l'espace ; Cuba a fourni une preuve ; le Mexique a fourni des travailleurs et une référence ; le Brésil a fourni des méthodes ; la Chine a fourni un parti ; la Tanzanie et le Burkina Faso ont fourni des références ; la Yougoslavie a fourni une idée ; le Chili et le Nicaragua ont fourni des solidarités ; le Kerala a fourni une procédure. **Une histoire de la gauche canadienne qui ne retient que les emprunts européens laisse passer la moitié du mécanisme.** Et l'autre moitié est faite aussi de ce qui n'a pas passé : aucune commune populaire, aucun kolkhoze, aucun plan quinquennal n'a été importé.
+
+## 13. 1976-2011 : ce que l'État a repris
 
 La crise des années 1970 casse le compromis d'après-guerre. Thatcher à Londres en 1979 et Reagan à Washington en 1980 donnent le ton, et le Canada suit avec ses propres instruments : libre-échange avec les États-Unis en 1988, ALÉNA en 1994, désindexation, compression budgétaire.
 
@@ -146,7 +216,7 @@ Il y a pourtant des combats internationaux qui comptent. Le mouvement anti-apart
 
 En 2011, le NPD de Jack Layton remporte cent trois sièges et devient l'opposition officielle, avec cinquante-neuf sièges sur soixante-quinze au Québec. La vague est brève, la mort de Layton laisse le parti désorienté, et 2015 ramène les libéraux. Le printemps étudiant de 2012 au Québec rappelle pourtant qu'une grève bien organisée peut tenir un gouvernement en échec. En 2022, le NPD signe avec les libéraux un accord de soutien sans participation, qu'il rompt en 2024.
 
-## 13. Ce que la gauche canadienne a exporté
+## 14. Ce que la gauche canadienne a exporté
 
 Les emprunts ne vont pas dans un seul sens. Le Canada a rendu trois choses.
 
@@ -158,7 +228,7 @@ Enfin, un rôle de **refuge**. Le Canada a accueilli des objecteurs de conscienc
 
 Sur le plan intellectuel, la gauche canadienne a produit une critique décoloniale qui circule. Glen Coulthard, dans Red Skin, White Masks, reformule la question de la reconnaissance à partir de la lutte autochtone, et son travail est lu bien au-delà du Canada.
 
-## 14. Cinq leçons, et leurs limites
+## 15. Cinq leçons, et leurs limites
 
 **Première leçon : les idées voyagent par les institutions, pas par les proclamations.** Le fabianisme a compté parce qu'il est devenu un programme, un parti et une loi. Le kominternisme a compté parce qu'il est devenu une organisation et une discipline. Une idée sans structure reste une conversation.
 
@@ -174,7 +244,7 @@ Rien, dans ces leçons, ne dit que la partie est jouée : **on peut gagner une i
 
 Ces leçons ont une limite. Elles sont tirées d'un corpus surtout anglophone et québécois, et elles laissent de côté les provinces atlantiques, le Nord et une grande partie de l'histoire autochtone. Elles décrivent une trajectoire, pas une loi de l'histoire.
 
-## 15. Ce que ce texte ne résout pas
+## 16. Ce que ce texte ne résout pas
 
 Ce texte ne tranche pas la question nationale québécoise, et il ne prétend pas que la gauche canadienne aurait dû faire un choix unique. Il ne mesure pas non plus l'influence relative des matrices britannique, états-unienne, soviétique et française : une telle mesure demanderait des archives, des correspondances et des comptages que je n'ai pas faits.
 
@@ -193,4 +263,4 @@ Une histoire d'emprunts se vérifie mal en discours, et mieux en chiffres. Le [s
 > - [Glossaire NFW : social-démocratie](/glossaire#social-democracy), [densité syndicale](/glossaire#union-density) et [peur rouge](/glossaire#red-scare).
 > - [Le syndicalisme, ce qu'on lui reproche et ce qu'il permet](/blog/syndicalisme-histoire-mythes-strategies-gauche), [les programmes de gauche comparés](/blog/programmes-gauche-comparaison-ce-quon-peut-reprendre) et [les angles morts du libéralisme](/blog/angles-morts-liberalisme-colonial-imperialisme).
 
-**Sources** : Gad Horowitz, « Conservatism, Liberalism, and Socialism in Canada: An Interpretation », Canadian Journal of Economics and Political Science, vol. 32, no 2, 1966 ([JSTOR](https://www.jstor.org/stable/139794)) · Michiel Horn, The League for Social Reconstruction, University of Toronto Press, 1980 ([JSTOR](https://www.jstor.org/stable/10.3138/j.ctt1vxmctq)) · Allen Mills, Fool for Christ: The Political Thought of J.S. Woodsworth, University of Toronto Press, 1991 · Seymour Martin Lipset, Agrarian Socialism, University of California Press, 1950 · Ian McKay, Reasoning Otherwise: Leftists and the People's Enlightenment in Canada, 1890-1920, Between the Lines, 2008 · James Naylor, The Fate of Labour Socialism, University of Toronto Press, 2016 · Judy Fudge et Eric Tucker, Labour Before the Law, Oxford University Press, 2001 · Ivan Avakumovic, The Communist Party in Canada: A History, McClelland and Stewart, 1975 · Victor Hoar, The Mackenzie-Papineau Battalion, Copp Clark, 1969 · Sean Mills, The Empire Within, McGill-Queen's University Press, 2010 · Sean Mills, A Place in the Sun, McGill-Queen's University Press, 2016 · Jacques Rouillard, Le syndicalisme québécois, Boréal, 2004 · Louis Fournier, FLQ : histoire d'un mouvement clandestin, Québec Amérique, 1982 · Linda Freeman, The Ambiguous Champion, University of Toronto Press, 1997 · Kari Levitt, Silent Surrender, Macmillan, 1970 · Glen Coulthard, Red Skin, White Masks, University of Minnesota Press, 2014 · S. Woolhandler, T. Campbell et D. Himmelstein, « Costs of Health Administration in the United States and Canada », New England Journal of Medicine, vol. 349, 2003, p. 768-775 · The Canadian Encyclopedia, « [Regina Manifesto](https://thecanadianencyclopedia.ca/en/article/regina-manifesto-1933) », « [Co-operative Commonwealth Federation](https://thecanadianencyclopedia.ca/en/article/co-operative-commonwealth-federation) », « [New Democratic Party](https://thecanadianencyclopedia.ca/en/article/new-democratic-party) », « [Common Front Strikes](https://thecanadianencyclopedia.ca/en/article/common-front-strikes) » et « [Asbestos Strike](https://thecanadianencyclopedia.ca/en/article/asbestos-strike) » · Ville de Winnipeg, « [1919 Winnipeg General Strike](https://winnipeginfocus.winnipeg.ca/strike) » · Musée canadien de l'histoire, « [Winnipeg General Strike](https://www.historymuseum.ca/blog/winnipeg-general-strike) ».
+**Sources** : Gad Horowitz, « Conservatism, Liberalism, and Socialism in Canada: An Interpretation », Canadian Journal of Economics and Political Science, vol. 32, no 2, 1966 ([JSTOR](https://www.jstor.org/stable/139794)) · Michiel Horn, The League for Social Reconstruction, University of Toronto Press, 1980 ([JSTOR](https://www.jstor.org/stable/10.3138/j.ctt1vxmctq)) · Allen Mills, Fool for Christ: The Political Thought of J.S. Woodsworth, University of Toronto Press, 1991 · Seymour Martin Lipset, Agrarian Socialism, University of California Press, 1950 · Ian McKay, Reasoning Otherwise: Leftists and the People's Enlightenment in Canada, 1890-1920, Between the Lines, 2008 · James Naylor, The Fate of Labour Socialism, University of Toronto Press, 2016 · Judy Fudge et Eric Tucker, Labour Before the Law, Oxford University Press, 2001 · Ivan Avakumovic, The Communist Party in Canada: A History, McClelland and Stewart, 1975 · Victor Hoar, The Mackenzie-Papineau Battalion, Copp Clark, 1969 · Sean Mills, The Empire Within, McGill-Queen's University Press, 2010 · Sean Mills, A Place in the Sun, McGill-Queen's University Press, 2016 · Jacques Rouillard, Le syndicalisme québécois, Boréal, 2004 · Louis Fournier, FLQ : histoire d'un mouvement clandestin, Québec Amérique, 1982 · Linda Freeman, The Ambiguous Champion, University of Toronto Press, 1997 · Kari Levitt, Silent Surrender, Macmillan, 1970 · Glen Coulthard, Red Skin, White Masks, University of Minnesota Press, 2014 · S. Woolhandler, T. Campbell et D. Himmelstein, « Costs of Health Administration in the United States and Canada », New England Journal of Medicine, vol. 349, 2003, p. 768-775 · The Canadian Encyclopedia, « [Regina Manifesto](https://thecanadianencyclopedia.ca/en/article/regina-manifesto-1933) », « [Co-operative Commonwealth Federation](https://thecanadianencyclopedia.ca/en/article/co-operative-commonwealth-federation) », « [New Democratic Party](https://thecanadianencyclopedia.ca/en/article/new-democratic-party) », « [Common Front Strikes](https://thecanadianencyclopedia.ca/en/article/common-front-strikes) » et « [Asbestos Strike](https://thecanadianencyclopedia.ca/en/article/asbestos-strike) » · Ville de Winnipeg, « [1919 Winnipeg General Strike](https://winnipeginfocus.winnipeg.ca/strike) » · Musée canadien de l'histoire, « [Winnipeg General Strike](https://www.historymuseum.ca/blog/winnipeg-general-strike) » · Will Langford, « A common situation? Canadian technical advisors and popular internationalism in Tanzania, 1961-1981 », Journal of Eastern African Studies, 2021 ([DOI](https://doi.org/10.1080/17531055.2021.1904704)) · Ruth Compton Brouwer, Canada's Global Villagers: CUSO in Development, 1961-86, UBC Press, 2013 · Lori Hanson et Jonah Walters, « A Poetic Tribute to the Spirit of Canada-Nicaragua Solidarity: Tools for Peace », 2023 ([lien](https://esj.usask.ca/article/view/70821)) · T.M. Thomas Isaac et Richard Franke, Local Democracy and Development, Rowman & Littlefield, 2002 · Parti marxiste-léniniste du Canada, « [À propos du PCC(m-l)](https://cpcml.ca/cpcmlarticle2501021149/) ».

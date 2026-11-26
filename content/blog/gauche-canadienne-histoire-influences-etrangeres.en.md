@@ -134,7 +134,77 @@ The Vietnam War brings another flow. Between thirty thousand and one hundred tho
 
 Haiti supplies a third current. Exiles fleeing Duvalierism settle in Montreal, and Sean Mills showed in A Place in the Sun how that presence transformed the Quebec left and its way of thinking about racism.
 
-## 12. 1976-2011: what the state took back
+## 12. The influences you see less: from Washington to Ouagadougou
+
+The five influences above are the most told. Others exist, less visible, and they do not share the same status: an ideological network, an intelligence service, a model state, an agricultural neighbour and a continent-sized country are not imported in the same way. Treating them together would be a mistake; ignoring them would be another.
+
+### American neoliberalism: a network, not an idea
+
+Canada did not import neoliberalism as a doctrine; it imported it as a **network**. The Fraser Institute, founded in 1974, the Montreal Economic Institute, created in 2000, the Macdonald-Laurier Institute and the Canadian Taxpayers Federation all belong to the Atlas Network, the galaxy of think tanks built around the market. Ideas travel through conferences, fellowships, chairs and submissions filed in public consultations.
+
+The most direct channel is administrative. In 1998, Mike Harris's Ontario replaces social assistance with **Ontario Works**, whose name borrows from Wisconsin Works, and whose logic comes from American workfare: work or be trained in exchange for the cheque. The 1995 "Common Sense Revolution" draws on the 1994 Republican contract, and the 1988 free trade agreement, then NAFTA in 1994, close the fiscal space in which the left used to bargain.
+
+On the left, the effect is not a conversion. It is a **shift of the ground**: it moves from "socialise" to "defend", and the vocabulary of competitiveness becomes the mandatory language of public debate. The Pro-Canada movement of 1988 and the Council of Canadians, founded in 1985, are the defensive answer to that import.
+
+### The CIA: surveilling, not steering
+
+Precision matters here, because the subject invites fiction. The **Congress for Cultural Freedom**, founded in Berlin in 1950, was funded by the CIA and set up national committees in many countries. The sources I consulted do not document a Canadian committee, so I cannot claim that the Canadian left was infiltrated through that channel.
+
+What is documented is more modest and more useful. The cultural Cold War circulated anti-fascist and anti-communist journals and conferences across the Atlantic space. Trade-union anti-communism travelled through international unions and through the programmes of the American aid agency, which funded union activity abroad. And surveillance of Canadian communists belonged to the Royal Canadian Mounted Police, in a climate where the Canadian state itself interned and banned.
+
+The effect on the left is therefore a **narrowing of space**: purges, anti-communist clauses, distrust between allies, self-censorship. It is not ideological steering, and saying so makes the analysis stronger, not weaker.
+
+### Cuba: the counter-model that holds
+
+Cuba exercised an influence few states can claim: it proved that another model could survive ninety miles from Florida. Canada recognised the Cuban government in January 1959, did not break relations, and never applied the American blockade. With Mexico, it is one of only two countries in the Americas in that position.
+
+For the Canadian left, Cuba was a repertoire: solidarity, brigades, medical internationalism, refusal of the Washington line. For Quebec, it was an anti-colonial reference, read alongside Algeria and Vietnam. What Cuba did not supply is a model of Canadian collectivism: no people's bank was born from a Cuban co-operative.
+
+### Mexico: two channels, one of them structuring
+
+The first channel is agricultural and massive. The **Seasonal Agricultural Worker Program** begins in 1966 with Jamaica and expands to Mexico in 1974. Tens of thousands of Mexicans come each year to Canadian farms on a permit tied to one employer. Their struggles, carried by unions and support groups, forced the Canadian labour movement to think about migrant workers, illness, debt and everyday racism.
+
+The second channel is political. The Zapatista uprising of 1 January 1994, the day NAFTA took effect, gave the Canadian anti-capitalist and Indigenous left a reference and a vocabulary. The mobilisation against the Free Trade Area of the Americas, in Quebec City in April 2001, welded continental networks together.
+
+### Brazil: three imports that left a mark
+
+The **participatory budget** of Porto Alegre, launched in 1989, travelled faster than the Workers' Party. Toronto Community Housing has used it since 2001 for part of its capital budget, and Toronto wards launched pilots in 2015. Comparable experiments exist in Montreal.
+
+The **World Social Forum**, held in Porto Alegre in 2001, gave Canadian alter-globalisation its annual meeting and its vocabulary. Finally, Lula's Workers' Party, in power from 2003 to 2016, and the Landless Workers' Movement, founded in 1984, fed the reference to food sovereignty, taken up by Canadian farmers' organisations.
+
+### China: Maoism as a party
+
+The Sino-Soviet split of the 1960s divided the Canadian left as it divided the world. Some militants chose Beijing. The Communist Party of Canada (Marxist-Leninist) is founded in Montreal on 31 March 1970 by Hardial Bains, after six years of work in universities, factories and neighbourhoods, with a newspaper, Mass Line. It registers in 1974 under the name Marxist-Leninist Party of Canada.
+
+That current recruited on campuses, in hospitals and in neighbourhoods, and trained militants in discipline, class analysis and anti-revisionism. It also produced ruptures, because it was a party rather than a movement, and because its alignment with Beijing exposed it to the reversals of Chinese policy.
+
+Chinese influence stopped there. People's communes, five-year plans and kolkhozes were never seriously proposed for Canada. **Canada imported organisations, not institutions.**
+
+### Tanzania and Burkina Faso: African socialism
+
+Julius Nyerere's Tanzania supplied a development model: the 1967 Arusha Declaration, Ujamaa villages, the idea of an African road to socialism. Canadian technical advisers worked in Tanzania between 1961 and 1981, and CUSO, founded in 1961, sent volunteers there. Will Langford showed that those co-operants discussed Ujamaa on the ground and that their experience fed the Canadian international development milieu. Ruth Compton Brouwer told the history of CUSO.
+
+Thomas Sankara's Burkina Faso, in power from 1983 to 1987, supplied something else: a moral and pan-African reference. Sankara nationalised, cut state spending, launched vaccination and tree-planting campaigns, and refused to pay the debt. His assassination in 1987 made him a figure of the anti-colonial left, quoted by African activists and the Canadian diaspora. I found no lasting Canadian organisation born from it: the influence is symbolic, and it should be said.
+
+### Yugoslavia: self-management without a party
+
+Tito's Yugoslavia introduced workers' councils and self-management in 1950. For forty years, that model offered the world left a third way between Soviet planning and the market, and it fed Canadian debates on democracy at work and on producers' co-operatives.
+
+The influence is intellectual more than organisational. Canadian unionists and researchers cited Yugoslav self-management in discussions of industrial democracy, without ever importing workers' councils. The lesson is double: self-management without political pluralism can become a shell, and an idea can circulate without an institution.
+
+### Chile and Nicaragua: the electoral road and solidarity
+
+Salvador Allende's Chile, between 1970 and 1973, showed that an elected left government could be overthrown. The Canadian left drew two opposite lessons: electoral caution, and the need to defend institutions. After the coup of 11 September 1973, solidarity committees and refugee resettlement turned part of the Canadian left into an exile network.
+
+Sandinista Nicaragua, in power from 1979 to 1990, supplied a repertoire of action. Tools for Peace, born in British Columbia after a 1981 visit by activists, sent supplies and brigades, and Canadian union delegations travelled there. That solidarity was one of the rare concrete bridges between the Canadian left and a revolution in progress.
+
+### Kerala: decentralised planning
+
+The decentralised planning campaign in Kerala, India, between 1996 and 2001, produced a scholarly literature and circulated in participatory democracy networks. Its Canadian influence is real but limited: it fed arguments about participatory budgeting and local deliberation, without creating an organisation of its own.
+
+Those influences do not weigh the same, and that is the point. American neoliberalism changed the rules; the CIA narrowed the space; Cuba supplied a proof; Mexico supplied workers and a reference; Brazil supplied methods; China supplied a party; Tanzania and Burkina Faso supplied references; Yugoslavia supplied an idea; Chile and Nicaragua supplied solidarities; Kerala supplied a procedure. **A history of the Canadian left that keeps only the European borrowings misses half of the mechanism.** And the other half also consists of what did not cross: no people's commune, no kolkhoz, no five-year plan was imported.
+
+## 13. 1976-2011: what the state took back
 
 The crisis of the 1970s breaks the post-war compromise. Thatcher in London in 1979 and Reagan in Washington in 1980 set the tone, and Canada follows with its own instruments: free trade with the United States in 1988, NAFTA in 1994, deindexation, budget cuts.
 
@@ -146,7 +216,7 @@ There are international fights that matter, however. The Canadian anti-apartheid
 
 In 2011, Jack Layton's NDP wins one hundred and three seats and becomes the official opposition, with fifty-nine seats out of seventy-five in Quebec. The wave is brief, Layton's death leaves the party adrift, and 2015 brings the Liberals back. The 2012 student spring in Quebec nevertheless reminds everyone that a well-organised strike can hold a government at bay. In 2022, the NDP signs a confidence-and-supply agreement with the Liberals, which it ends in 2024.
 
-## 13. What the Canadian left exported
+## 14. What the Canadian left exported
 
 Borrowings do not run in one direction only. Canada gave three things back.
 
@@ -158,7 +228,7 @@ Third, a role as a **refuge**. Canada has taken in American conscientious object
 
 Intellectually, the Canadian left has produced a decolonial critique that travels. Glen Coulthard, in Red Skin, White Masks, reframes the question of recognition from Indigenous struggle, and his work is read well beyond Canada.
 
-## 14. Five lessons, and their limits
+## 15. Five lessons, and their limits
 
 **First lesson: ideas travel through institutions, not proclamations.** Fabianism mattered because it became a programme, a party and a law. Cominternism mattered because it became an organisation and a discipline. An idea without a structure remains a conversation.
 
@@ -174,7 +244,7 @@ Nothing in these lessons says the game is over: **a movement can win an institut
 
 These lessons have a limit. They are drawn from a mostly English Canadian and Quebec corpus, and they leave aside the Atlantic provinces, the North and much of Indigenous history. They describe a trajectory, not a law of history.
 
-## 15. What this text does not settle
+## 16. What this text does not settle
 
 This text does not settle the Quebec national question, and it does not claim the Canadian left should have made a single choice. Nor does it measure the relative influence of the British, American, Soviet and French matrices: such a measure would require archives, correspondence and counts that I have not done.
 
@@ -193,4 +263,4 @@ A history of borrowings is badly tested in speeches, and better tested in number
 > - [NFW glossary: social democracy](/glossaire#social-democracy), [union density](/glossaire#union-density) and [red scare](/glossaire#red-scare).
 > - [Unionism, what it is blamed for and what it enables](/blog/syndicalisme-histoire-mythes-strategies-gauche), [comparing left programmes](/blog/programmes-gauche-comparaison-ce-quon-peut-reprendre) and [the blind spots of liberalism](/blog/angles-morts-liberalisme-colonial-imperialisme).
 
-**Sources**: Gad Horowitz, "Conservatism, Liberalism, and Socialism in Canada: An Interpretation", Canadian Journal of Economics and Political Science, vol. 32, no. 2, 1966 ([JSTOR](https://www.jstor.org/stable/139794)) · Michiel Horn, The League for Social Reconstruction, University of Toronto Press, 1980 ([JSTOR](https://www.jstor.org/stable/10.3138/j.ctt1vxmctq)) · Allen Mills, Fool for Christ: The Political Thought of J.S. Woodsworth, University of Toronto Press, 1991 · Seymour Martin Lipset, Agrarian Socialism, University of California Press, 1950 · Ian McKay, Reasoning Otherwise: Leftists and the People's Enlightenment in Canada, 1890-1920, Between the Lines, 2008 · James Naylor, The Fate of Labour Socialism, University of Toronto Press, 2016 · Judy Fudge and Eric Tucker, Labour Before the Law, Oxford University Press, 2001 · Ivan Avakumovic, The Communist Party in Canada: A History, McClelland and Stewart, 1975 · Victor Hoar, The Mackenzie-Papineau Battalion, Copp Clark, 1969 · Sean Mills, The Empire Within, McGill-Queen's University Press, 2010 · Sean Mills, A Place in the Sun, McGill-Queen's University Press, 2016 · Jacques Rouillard, Le syndicalisme québécois, Boréal, 2004 · Louis Fournier, FLQ : histoire d'un mouvement clandestin, Québec Amérique, 1982 · Linda Freeman, The Ambiguous Champion, University of Toronto Press, 1997 · Kari Levitt, Silent Surrender, Macmillan, 1970 · Glen Coulthard, Red Skin, White Masks, University of Minnesota Press, 2014 · S. Woolhandler, T. Campbell and D. Himmelstein, "Costs of Health Administration in the United States and Canada", New England Journal of Medicine, vol. 349, 2003, p. 768-775 · The Canadian Encyclopedia, "[Regina Manifesto](https://thecanadianencyclopedia.ca/en/article/regina-manifesto-1933)", "[Co-operative Commonwealth Federation](https://thecanadianencyclopedia.ca/en/article/co-operative-commonwealth-federation)", "[New Democratic Party](https://thecanadianencyclopedia.ca/en/article/new-democratic-party)", "[Common Front Strikes](https://thecanadianencyclopedia.ca/en/article/common-front-strikes)" and "[Asbestos Strike](https://thecanadianencyclopedia.ca/en/article/asbestos-strike)" · City of Winnipeg, "[1919 Winnipeg General Strike](https://winnipeginfocus.winnipeg.ca/strike)" · Canadian Museum of History, "[Winnipeg General Strike](https://www.historymuseum.ca/blog/winnipeg-general-strike)".
+**Sources**: Gad Horowitz, "Conservatism, Liberalism, and Socialism in Canada: An Interpretation", Canadian Journal of Economics and Political Science, vol. 32, no. 2, 1966 ([JSTOR](https://www.jstor.org/stable/139794)) · Michiel Horn, The League for Social Reconstruction, University of Toronto Press, 1980 ([JSTOR](https://www.jstor.org/stable/10.3138/j.ctt1vxmctq)) · Allen Mills, Fool for Christ: The Political Thought of J.S. Woodsworth, University of Toronto Press, 1991 · Seymour Martin Lipset, Agrarian Socialism, University of California Press, 1950 · Ian McKay, Reasoning Otherwise: Leftists and the People's Enlightenment in Canada, 1890-1920, Between the Lines, 2008 · James Naylor, The Fate of Labour Socialism, University of Toronto Press, 2016 · Judy Fudge and Eric Tucker, Labour Before the Law, Oxford University Press, 2001 · Ivan Avakumovic, The Communist Party in Canada: A History, McClelland and Stewart, 1975 · Victor Hoar, The Mackenzie-Papineau Battalion, Copp Clark, 1969 · Sean Mills, The Empire Within, McGill-Queen's University Press, 2010 · Sean Mills, A Place in the Sun, McGill-Queen's University Press, 2016 · Jacques Rouillard, Le syndicalisme québécois, Boréal, 2004 · Louis Fournier, FLQ : histoire d'un mouvement clandestin, Québec Amérique, 1982 · Linda Freeman, The Ambiguous Champion, University of Toronto Press, 1997 · Kari Levitt, Silent Surrender, Macmillan, 1970 · Glen Coulthard, Red Skin, White Masks, University of Minnesota Press, 2014 · S. Woolhandler, T. Campbell and D. Himmelstein, "Costs of Health Administration in the United States and Canada", New England Journal of Medicine, vol. 349, 2003, p. 768-775 · The Canadian Encyclopedia, "[Regina Manifesto](https://thecanadianencyclopedia.ca/en/article/regina-manifesto-1933)", "[Co-operative Commonwealth Federation](https://thecanadianencyclopedia.ca/en/article/co-operative-commonwealth-federation)", "[New Democratic Party](https://thecanadianencyclopedia.ca/en/article/new-democratic-party)", "[Common Front Strikes](https://thecanadianencyclopedia.ca/en/article/common-front-strikes)" and "[Asbestos Strike](https://thecanadianencyclopedia.ca/en/article/asbestos-strike)" · City of Winnipeg, "[1919 Winnipeg General Strike](https://winnipeginfocus.winnipeg.ca/strike)" · Canadian Museum of History, "[Winnipeg General Strike](https://www.historymuseum.ca/blog/winnipeg-general-strike)" · Will Langford, "A common situation? Canadian technical advisors and popular internationalism in Tanzania, 1961-1981", Journal of Eastern African Studies, 2021 ([DOI](https://doi.org/10.1080/17531055.2021.1904704)) · Ruth Compton Brouwer, Canada's Global Villagers: CUSO in Development, 1961-86, UBC Press, 2013 · Lori Hanson and Jonah Walters, "A Poetic Tribute to the Spirit of Canada-Nicaragua Solidarity: Tools for Peace", 2023 ([link](https://esj.usask.ca/article/view/70821)) · T.M. Thomas Isaac and Richard Franke, Local Democracy and Development, Rowman & Littlefield, 2002 · Marxist-Leninist Party of Canada, "[About the CPC(M-L)](https://cpcml.ca/cpcmlarticle2501021149/)".

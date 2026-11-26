@@ -128,7 +128,123 @@ For a left that wants to transform property, that legacy is a foothold. It avoid
 
 But the legacy is ambivalent. Desjardins is a conservative co-operative; the Hutterites are a patriarchal religious community; the pools became companies. **Collectivism is not a value in itself: it is a form, and its meaning depends on who decides inside.**
 
-## 12. What this text does not settle
+## 12. The foreign influences on Canadian collectivism
+
+Canadian collectivism did not only borrow from nineteenth-century Europe. It looked at, or was subjected to, other experiments, and they did not all mark it the same way.
+
+### American neoliberalism: the rule that undid collectives
+
+American workfare supplied the model for a counter-reform. In 1998, Ontario replaces social assistance with Ontario Works, whose name borrows from Wisconsin Works, and whose logic conditions the cheque on work or training. Community organisations had to convert to project funding and reporting, and the member logic gave way to the client logic.
+
+Free trade agreements hit agricultural collectives. The 1988 agreement and then NAFTA in 1994 subjected supply management and marketing co-operatives to new pressure. The wheat pools turned into listed companies. Crown corporations were subjected to performance requirements, and some were partly sold.
+
+### Cuba: a proof, not a model
+
+Canada recognised the Cuban government in January 1959, did not break relations and never applied the American blockade. With Mexico, it is one of only two countries in the Americas in that position. Cuba therefore gave the Canadian left a proof of endurance, and a repertoire of solidarity.
+
+For collectivism, the contribution is thin. Cuban co-operatives, notably the basic units of co-operative production created in 1993, were not imported, and no Canadian statute copies them. What circulated was medicine, education and the idea that a small country can hold.
+
+### Mexico: the workers, not the ejidos
+
+The Mexican Constitution of 1917 instituted the ejidos, a regime of collective peasant property. That model did not cross the border: Canada has no ejidal tradition, and Canadian agricultural co-operatives organised around private property.
+
+What crossed was workers. The Seasonal Agricultural Worker Program, launched in 1966 with Jamaica and extended to Mexico in 1974, brought tens of thousands of Mexicans to Canadian farms. Their struggles forced Canadian unions and support groups to invent forms of organisation for workers without citizenship, and that invention is a Mexican contribution to the Canadian collective movement.
+
+### Brazil: participation and food sovereignty
+
+The participatory budget of Porto Alegre, launched in 1989, was adopted by Toronto Community Housing in 2001, then by municipal pilots in 2015. Comparable experiments exist in Montreal. The World Social Forum, held in Porto Alegre in 2001, gave Canadian alter-globalisation a frame and a vocabulary.
+
+The Landless Workers' Movement, founded in 1984, and La Via Campesina, founded in 1993, fed the reference to food sovereignty, taken up by Canadian farmers' organisations. This is Brazil's most institutional contribution: a method of decision and a claim on property.
+
+### China: communes that did not cross
+
+Chinese people's communes, in place from 1958 to 1983, were cited by Canadian Maoist groups, and the Communist Party of Canada (Marxist-Leninist), founded in 1970, claimed them. No Canadian collective farm came from them, and no co-operative statute copies their organisation.
+
+The influence therefore remained rhetorical. It supplied a vocabulary and a discipline, not an institution. And it should be said plainly, because the Canadian left has sometimes confused admiration for a country with analysis of what it did.
+
+### Tanzania: Ujamaa and the co-operants
+
+Julius Nyerere's Tanzania made Ujamaa, from the 1967 Arusha Declaration, a project of collective villages and self-sufficiency. Canadian technical advisers worked there between 1961 and 1981, and CUSO, founded in 1961, sent volunteers. Will Langford showed that those co-operants discussed Ujamaa on the ground, and that their experience fed the Canadian international development milieu.
+
+The influence therefore bears on non-governmental organisations and on the way development is conceived, not on the statutes of Canadian co-operatives. It is an influence of method, not of legal form.
+
+### Yugoslavia: self-management as a reference
+
+Yugoslavia introduced workers' councils and self-management in 1950, a third way between Soviet planning and the market. Canadian researchers and unionists cited it in debates on industrial democracy and on producers' co-operatives.
+
+The influence remained theoretical: no workers' council was created in Canada on the Yugoslav model. It nevertheless left a useful idea, that collective property only means something if workers really decide.
+
+### Nicaragua: co-operatives and brigades
+
+The Sandinista revolution, in power from 1979 to 1990, nationalised and encouraged agricultural co-operatives. Tools for Peace, born in British Columbia after a 1981 visit by activists, sent supplies and brigades to Nicaragua, and Canadian union delegations travelled there.
+
+The influence on Canadian collectivism is that of an example and a network: Canadian activists saw production co-operatives at work, and brought arguments home. The statutes, again, were not copied.
+
+### Burkina Faso: Sankara and rural co-operatives
+
+Thomas Sankara governed Burkina Faso from 1983 to 1987, with revolutionary defence committees, rural co-operatives and vaccination and tree-planting campaigns. His assassination in 1987 made him a reference for the pan-African left.
+
+In Canada, the influence is symbolic. I found no Canadian co-operative organisation claiming his model, and no transfer of statutes. Sankara supplied a figure and a morality, not an institution.
+
+### Kerala: local planning
+
+The decentralised planning campaign in Kerala, between 1996 and 2001, was studied by T.M. Thomas Isaac and Richard Franke. It circulated in participatory democracy networks and fed Canadian arguments about participatory budgeting and local deliberation, without producing a Canadian institution of its own.
+
+Canadian collectivism therefore borrowed its institutions from Europe and its methods of participation from the Americas and India. It looked at China, Tanzania, Burkina Faso and Yugoslavia for political reasons, not to copy statutes. **You can import an idea; you cannot import an institution without the people who keep it alive.**
+
+## 13. Where Canadian collectivism stands, province by province
+
+A complete inventory would require data I have not verified. What follows describes the institutions that still weigh, and what they say about the country.
+
+### The country: three stacked regimes
+
+Canada combines three regimes of collective property. A **co-operative** regime (people's banks, mutual insurers, agricultural and housing co-operatives), a **public** regime (crown corporations such as the CBC, the National Film Board and Canada Post, plus universal programmes such as public health insurance and old age pensions), and a **community** regime (non-profit organisations, land trusts, early childhood centres). The federal government adds a legal framework with the Canada Cooperatives Act, passed in 1998.
+
+### Quebec
+
+Quebec is the province where collectivism is most institutionalised. Desjardins remains a network of people's banks whose members elect the directors. Hydro-Quebec belongs to the provincial state. Early childhood centres, created in 1997, are non-profit organisations with a single fee. The Chantier de l'économie sociale, founded in 1996, links co-operatives and community organisations. Housing co-operatives are a recognised part of social housing.
+
+### Ontario
+
+Ontario was the laboratory of dismantling. Hydro One, the heir of Ontario Hydro, was partly sold from 2015, and Ontario Works replaced social assistance in 1998. The co-operative movement survives in credit unions, housing co-operatives and the social economy, without Quebec's institutional recognition.
+
+### British Columbia
+
+The province nationalised electricity in 1961 with BC Hydro, and it hosts one of the country's largest credit unions, Vancity, founded in 1946. Housing and credit co-operatives are numerous there, and the alter-globalisation movement was active.
+
+### Alberta
+
+Alberta never had a large crown electricity utility, and it deregulated its market in the 1990s. Its collectivism is agricultural and religious: Hutterite colonies, still alive, and marketing co-operatives that became companies. This is the province where collectivism is most often described as an exception to be contained.
+
+### Saskatchewan
+
+Saskatchewan keeps two emblematic crown corporations, SaskTel and Saskatchewan Government Insurance, and an agricultural co-operative movement that shaped the province. The Saskatchewan Wheat Pool, turned into a listed company, is the example of a collective converted into a business.
+
+### Manitoba
+
+Manitoba Hydro is a crown corporation, and the co-operative movement is active in credit and housing. The north of the province takes part in the Arctic co-operative network.
+
+### The Maritimes
+
+The Antigonish Movement left a network of credit unions in Nova Scotia, and Acadian New Brunswick has its own financial co-operative, UNI. NB Power belongs to the province. Co-operative fishing remains an institution in coastal villages.
+
+### Newfoundland and Labrador
+
+The province is marked by the Churchill Falls contract, signed in 1969 for sixty-five years, which sells electricity to Hydro-Quebec at a price that has become derisory. Collectivism there takes the form of energy dependency and an interprovincial dispute.
+
+### The North
+
+Arctic co-operatives, gathered since 1972 in Arctic Co-operatives, belong to more than thirty community co-operatives run by Inuit, Métis and First Nations members. They manage stores, fuel and services in isolated communities. Territorial crown corporations and land claim agreements, such as the one that created Nunavut in 1999, complete the picture.
+
+### Interprovincial relations
+
+Trade between provinces is framed by the Canadian Free Trade Agreement, in force since 2017, which replaced the 1995 Agreement on Internal Trade. It contains exceptions, including agricultural supply management, alcohol and public procurement. In 2018, the Supreme Court confirmed in R. v. Comeau that section 121 of the Constitution does not impose absolute free trade: New Brunswick's alcohol monopoly remained valid because its purpose was public supervision rather than obstruction of trade.
+
+Energy is the real ground of interprovincial relations. Churchill Falls sets Newfoundland and Labrador against Hydro-Quebec, and east-west transmission projects return regularly. Equalisation, written into the Constitution in 1982, transfers resources from richer to poorer provinces, and health and education transfers hold the country together by means other than property.
+
+Co-operatives federate by sector: banking, housing, agriculture. But their statutes remain provincial, and national co-ordination is weak compared with sectoral co-ordination. **Canadian collectivism is an archipelago: each province has its institutions, and the country holds together through transfers and agreements, not through common property.**
+
+## 14. What this text does not settle
 
 This text does not cover the northern territories, contemporary Indigenous co-operatives or digital commons, each of which deserves its own work. Nor does it give recent figures on the weight of the co-operative sector, because I have not verified them at the source.
 
@@ -148,4 +264,4 @@ Collectivism is badly measured in intentions, and better measured in flows. The 
 > - [The tontine, two institutions and one word](/blog/tontine-deux-institutions-un-mot), [the library as an economic model](/blog/bibliotheque-modele-economique-communs-acces-partage) and [the community land trust](/blog/community-land-trust-fiducie-fonciere-communautaire-logement).
 > - [The Canadian left and its foreign influences](/blog/gauche-canadienne-histoire-influences-etrangeres) and [unionism, what it enables](/blog/syndicalisme-histoire-mythes-strategies-gauche).
 
-**Sources**: Ian MacPherson, Each for All: A History of the Co-operative Movement in English Canada, 1900-1945, Macmillan, 1979 · Ian MacPherson, Building and Protecting the Co-operative Movement: A Brief History of the Co-operative Union of Canada, 1909-1984, Co-operative Union of Canada, 1984 · Yves Roby, Alphonse Desjardins et les caisses populaires, 1854-1920, Fides, 1964 · Moses Coady, Masters of Their Own Destiny, Harper, 1939 · Garry Fairbairn, From Prairie Roots: The Remarkable Story of Saskatchewan Wheat Pool, Western Producer Prairie Books, 1994 · John A. Hostetler, Hutterite Society, Johns Hopkins University Press, 1974 · Koozma J. Tarasoff, Plakun Trava: The Doukhobors, Mir Publication Society, 1982 · Elinor Ostrom, Governing the Commons, Cambridge University Press, 1990 · Glen Coulthard, Red Skin, White Masks, University of Minnesota Press, 2014 · Brett Fairbairn, "The Meaning of Rochdale", Centre for the Study of Co-operatives, University of Saskatchewan, 1994 · The Canadian Encyclopedia, "[Caisse populaire](https://thecanadianencyclopedia.ca/en/article/caisse-populaire-a-popular-idea-feature)", "[Antigonish Movement](https://thecanadianencyclopedia.ca/en/article/antigonish-movement)", "[Saskatchewan Wheat Pool](https://thecanadianencyclopedia.ca/en/article/saskatchewan-wheat-pool)", "[Rochdale College](https://thecanadianencyclopedia.ca/en/article/toronto-feature-rochdale-college)" and "[Adam Beck and the Creation of Ontario Hydro](https://thecanadianencyclopedia.ca/en/article/adam-beck-and-the-creation-of-ontario-hydro-feature)" · Parks Canada, "[Co-operative Union of Canada](https://parks.canada.ca/culture/designation/evenement-event/co-operative-union)" · Provincial Archives of Alberta, "[Communal Property Control Board](https://searchprovincialarchives.alberta.ca/communal-property-control-board)" · CanLII, "[The Communal Property Act, RSA 1955, c 52](https://www.canlii.org/en/ab/laws/hstat/rsa-1955-c-52/latest/rsa-1955-c-52.html)".
+**Sources**: Ian MacPherson, Each for All: A History of the Co-operative Movement in English Canada, 1900-1945, Macmillan, 1979 · Ian MacPherson, Building and Protecting the Co-operative Movement: A Brief History of the Co-operative Union of Canada, 1909-1984, Co-operative Union of Canada, 1984 · Yves Roby, Alphonse Desjardins et les caisses populaires, 1854-1920, Fides, 1964 · Moses Coady, Masters of Their Own Destiny, Harper, 1939 · Garry Fairbairn, From Prairie Roots: The Remarkable Story of Saskatchewan Wheat Pool, Western Producer Prairie Books, 1994 · John A. Hostetler, Hutterite Society, Johns Hopkins University Press, 1974 · Koozma J. Tarasoff, Plakun Trava: The Doukhobors, Mir Publication Society, 1982 · Elinor Ostrom, Governing the Commons, Cambridge University Press, 1990 · Glen Coulthard, Red Skin, White Masks, University of Minnesota Press, 2014 · Brett Fairbairn, "The Meaning of Rochdale", Centre for the Study of Co-operatives, University of Saskatchewan, 1994 · Will Langford, "A common situation? Canadian technical advisors and popular internationalism in Tanzania, 1961-1981", Journal of Eastern African Studies, 2021 ([DOI](https://doi.org/10.1080/17531055.2021.1904704)) · Ruth Compton Brouwer, Canada's Global Villagers: CUSO in Development, 1961-86, UBC Press, 2013 · Lori Hanson and Jonah Walters, "A Poetic Tribute to the Spirit of Canada-Nicaragua Solidarity: Tools for Peace", 2023 ([link](https://esj.usask.ca/article/view/70821)) · T.M. Thomas Isaac and Richard Franke, Local Democracy and Development, Rowman & Littlefield, 2002 · Branko Horvat, The Political Economy of Socialism, M.E. Sharpe, 1982 · The Canadian Encyclopedia, "[Caisse populaire](https://thecanadianencyclopedia.ca/en/article/caisse-populaire-a-popular-idea-feature)", "[Antigonish Movement](https://thecanadianencyclopedia.ca/en/article/antigonish-movement)", "[Saskatchewan Wheat Pool](https://thecanadianencyclopedia.ca/en/article/saskatchewan-wheat-pool)", "[Rochdale College](https://thecanadianencyclopedia.ca/en/article/toronto-feature-rochdale-college)" and "[Adam Beck and the Creation of Ontario Hydro](https://thecanadianencyclopedia.ca/en/article/adam-beck-and-the-creation-of-ontario-hydro-feature)" · Parks Canada, "[Co-operative Union of Canada](https://parks.canada.ca/culture/designation/evenement-event/co-operative-union)" · Provincial Archives of Alberta, "[Communal Property Control Board](https://searchprovincialarchives.alberta.ca/communal-property-control-board)" · CanLII, "[The Communal Property Act, RSA 1955, c 52](https://www.canlii.org/en/ab/laws/hstat/rsa-1955-c-52/latest/rsa-1955-c-52.html)" · Consulate of Mexico in Toronto, "[Seasonal Agricultural Workers Program](https://consulmex.sre.gob.mx/toronto/index.php/en/swap)" · Arctic Co-operatives Limited, "[About Arctic Co-ops](https://arctic-coop.com/index.php/about-arctic-co-ops/)" · Canadian Free Trade Agreement, in force 1 July 2017 · R. v. Comeau, 2018 SCC 15 · Canada Cooperatives Act, S.C. 1998, c. 1.
