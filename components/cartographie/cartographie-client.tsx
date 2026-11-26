@@ -157,6 +157,14 @@ export function CartographieClient() {
     [document.people, selectedId]
   );
 
+  const selectedGroupLabel = useMemo(() => {
+    if (!selectedPerson?.group) return undefined;
+    return (
+      document.legend.entries.find((entry) => entry.id === selectedPerson.group)?.label ??
+      selectedPerson.group
+    );
+  }, [document.legend.entries, selectedPerson]);
+
   const selectedLinks = useMemo(() => {
     if (!selectedId) return [];
     return document.relations
@@ -510,6 +518,7 @@ export function CartographieClient() {
                   relation={selectedRelation}
                   people={limited.people}
                   onSelect={selectPerson}
+                  groupLabel={selectedGroupLabel}
                   links={selectedLinks}
                   onCenter={() => selectedId && mapRef.current?.center(selectedId)}
                   onHide={() => selectedId && hidePerson(selectedId)}
@@ -665,6 +674,7 @@ export function CartographieClient() {
                   relation={selectedRelation}
                   people={limited.people}
                   onSelect={selectPerson}
+                  groupLabel={selectedGroupLabel}
                   links={selectedLinks}
                   onCenter={() => selectedId && mapRef.current?.center(selectedId)}
                   onHide={() => selectedId && hidePerson(selectedId)}

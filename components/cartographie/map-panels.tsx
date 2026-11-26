@@ -337,6 +337,7 @@ export function DetailsCard({
   relation,
   people,
   onSelect,
+  groupLabel,
   links,
   onCenter,
   onHide,
@@ -349,6 +350,8 @@ export function DetailsCard({
   /** Personnes affichees : sert au choix au clavier, sans viser la toile. */
   people: ResolvedPerson[];
   onSelect: (id: string) => void;
+  /** Libelle lisible du groupe (celui de la legende), et non son identifiant. */
+  groupLabel?: string;
   links: Array<{ label?: string; kind?: string; color: string; otherName: string }>;
   onCenter: () => void;
   onHide: () => void;
@@ -439,7 +442,7 @@ export function DetailsCard({
 
       <p className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
         <span aria-hidden="true" className="inline-block h-2.5 w-2.5 rounded-full" style={{ backgroundColor: person.color }} />
-        {person.group ? `${person.group} · ` : ""}
+        {(groupLabel ?? person.group) ? `${groupLabel ?? person.group} · ` : ""}
         {t("cartographie.detailsLinks", { count: links.length })}
       </p>
 
