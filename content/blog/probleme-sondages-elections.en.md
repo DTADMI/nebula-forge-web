@@ -3,8 +3,8 @@ id: probleme-sondages-elections
 order: 242
 title: "The polling problem: what polls measure, what they manufacture"
 titleEn: "The polling problem: what polls measure, what they manufacture"
-excerpt: "±3% is a margin on a score, not on a gap. Response rates hover around 10%, pollsters copy each other, and media turn an estimate into a forecast. France 2002, US 2016, Brazil 2022, UK 2015: what the errors say about the craft, and how to read a poll without being fooled."
-excerptEn: "±3% is a margin on a score, not on a gap. Response rates hover around 10%, pollsters copy each other, and media turn an estimate into a forecast. France 2002, US 2016, Brazil 2022, UK 2015: what the errors say about the craft, and how to read a poll without being fooled."
+excerpt: "Saying a poll measures an intention is already a thesis. Wording, question order, mode, interviewer, sample, weighting: each step constructs the result. Each poll must therefore be assessed case by case, with the research documenting these effects."
+excerptEn: "Saying a poll measures an intention is already a thesis. Wording, question order, mode, interviewer, sample, weighting: each step constructs the result. Each poll must therefore be assessed case by case, with the research documenting these effects."
 category: Démocratie & Société
 date: 2026-11-26
 status: published
@@ -13,45 +13,83 @@ slug: probleme-sondages-elections
 
 Every campaign begins with a series of numbers that arrive before the ballots. "32% to 29%, within the margin of error." "The yes side would win narrowly." "The incumbent would be defeated." Then the results come in, and sometimes they do not resemble the numbers.
 
-Should we conclude that polls are useless, or dangerous? Neither, wholesale. A poll is a **measurement**, with instruments, limits and uses. The problem is not that it exists: it is that it is read as a prediction, and that what it cannot see is forgotten.
+Should we conclude that polls are useless, or dangerous? Neither, wholesale. But we must start with a correction, and it is more radical than it sounds: **saying a poll "measures an intention" is already a thesis, not a definition.** A poll produces an answer to a question, in a context, on a sample. That this answer corresponds to a stable intention is a hypothesis, and that hypothesis must be verified for each poll.
 
-This article describes the mechanisms of error, the political effects of polls, and the cases where they were wrong, in France, the United States, Brazil, the United Kingdom and Canada. It ends with a grid to read a poll without being fooled.
+That is the purpose of this article: to describe the steps through which a poll **constructs** its result, and to give the means to assess it case by case. With the research documenting these effects, and the cases where polls were wrong, in France, the United States, Brazil, the United Kingdom and Canada.
 
-## 1. What a poll measures, and what it does not
+## 1. The claim to verify: a poll does not measure, it constructs
 
-A poll measures an **intention** at a given moment, on a sample, with a method.
+A poll does not resemble a thermometer. A thermometer reads a quantity that exists independently of it. A poll manufactures an answer from several operations: it chooses a sample, it writes a question, it chooses a mode, it recruits interviewers or a platform, it weights the results.
 
-It does not measure three things. It does not measure the vote: between intention and ballot there is abstention, change of mind, and distortion of samples. It does not measure intensity: a lukewarm voter and a determined voter count the same in a percentage. It does not measure the future: an intention is not a prophecy.
+Each operation can produce an error, and these errors do not simply add up: they interact. This is what the literature calls **total survey error**, a framework distinguishing coverage, sampling, non-response, measurement and processing (Groves and Lyberg, 2010).
 
-The distinction seems elementary, and it is the first source of confusion. A headline announcing "candidate X will win" does not report a poll: it reports an **interpretation** of a poll, often produced by the media outlet itself.
+The consequence is methodological. One cannot say "this poll measures voting intention" before examining how it was made. One can say: "this poll, with this method, produces this estimate, with these limits." It is less sellable, and it is more honest.
 
-## 2. The margin of error, misunderstood
+## 2. Questions: wording, order, scales
+
+The first source of error is the question itself, and it is massive.
+
+**Wording.** The same idea, worded differently, produces different answers. Schuman and Presser documented these effects in *Questions and Answers in Attitude Surveys* (1981): question order, response order, the offering of a "don't know" option, and the gap between the categories proposed by the researcher and those respondents formulate spontaneously.
+
+**Order.** A question asked after another receives a different answer. Order effects are so regular that survey researchers test them through randomised experiments: half the sample gets order A, the other order B. If a poll does not say it ran that test, we do not know whether order played a role.
+
+**Scales.** A four-point, five-point or seven-point scale does not produce the same distributions. A closed question with two options says nothing about the intensity of agreement. An open question can reveal categories the researcher had not foreseen.
+
+**"Don't know".** If it is not offered, people answer anyway, and they answer at random. If it is offered, part of the answers disappears. The same sample can therefore produce two different "opinions" depending on whether the option exists.
+
+## 3. Context: mode, interviewer, staging
+
+A poll is not posed in a vacuum. It is administered in a situation, and that situation counts.
+
+**Mode.** A face-to-face interview, a phone call, an online questionnaire and an opt-in panel do not produce the same answers. Mode changes social desirability, answer length, the possibility of checking comprehension, and sample composition.
+
+**Interviewer.** The age, gender, appearance and perceived origin of the interviewer influence answers on sensitive topics. A respondent does not say the same thing to an interviewer who resembles them and one who does not.
+
+**Staging.** The sponsor, the media outlet that publishes, the timing of publication and the headline that accompanies it are part of the device. A poll published by an activist media outlet, in the middle of a crisis, with a slanted headline, is not the same object as a poll published by an independent institute, outside a campaign.
+
+**Timing.** An intention measured before an event says nothing about the intention after. Last week's polls are not next week's polls.
+
+## 4. The sample: who answers, who does not, how recruitment works
+
+The second source of error is the sample, and it is structural.
+
+**Recruitment.** A random sample and an online panel are not the same thing. Online panels recruit volunteers, who are not representative of the population; institutes weight them, but weighting only corrects what it measures.
+
+**Response rate.** In the United States, it fell to around **10%** in the early 2010s, and it continues to decline in several countries. For 1,000 respondents, tens of thousands of people must be called, and the 10% who answer are not a random sample: they are the people who answer calls from strangers.
+
+**Non-response.** People who refuse to answer differ systematically from those who accept, by age, income, distrust of institutions, or interest in politics. This is **non-response bias**.
+
+**Weighting.** Institutes adjust by age, sex, region, education, past vote. But weighting depends on demographic models, and a wrong model produces a systematic error that the margin of error does not see.
+
+**The "likely voter" screen.** Many polls do not count all respondents: they apply a model of voting probability, which excludes people judged unlikely to vote. That screen changes results, and it is itself a construction.
+
+## 5. Does opinion exist? Non-attitudes and constructed answers
+
+Here is the deepest critique, and it comes from political science.
+
+Philip Converse, in "The Nature of Belief Systems in Mass Publics" (1964), showed that a large part of the electorate has no stable opinions on political subjects: their answers vary with the question, the moment and the wording. He called these answers **non-attitudes**.
+
+John Zaller, in *The Nature and Origins of Mass Opinion* (1992), extended the analysis: people answer from the considerations accessible to them at the moment of the question, and these considerations depend on what they have recently heard. A survey answer is therefore partly a **situational construction**, not the expression of a pre-existing preference.
+
+George Bishop, in *The Illusion of Public Opinion* (2005), drew a radical consequence: what polls call "public opinion" is often an artefact of the method, and media treat that artefact as reality.
+
+This should not be exaggerated. People have opinions on what concerns them, and elections produce stable choices. But stability is a **hypothesis to test**, not a premise. A poll that does not test the stability of its answers, through a panel or a repetition, cannot claim to have measured an intention.
+
+## 6. The margin of error, misunderstood
 
 The margin of error is the most misused object in public debate.
 
-For a random sample of 1,000 people and a proportion near 50%, the margin of error is about **±3 points**, at a 95% confidence level. This means that if the same procedure were repeated many times, the true value would fall within the interval about 95 times out of 100.
+For a random sample of 1,000 people and a proportion near 50%, the margin is about **±3 points**, at a 95% confidence level. This means that if the same procedure were repeated many times, the true value would fall within the interval about 95 times out of 100.
 
 Three consequences, and they are systematically ignored.
 
-**First, the margin applies to each score, not to the gap.** If A is at 32% and B at 29%, the 3-point gap is inside the margin: one cannot say that A leads B. Yet commentary treats that gap as settled. To speak of a significant gap, one needs a margin on the difference, which is larger than the margin on each score.
+**First, the margin applies to each score, not to the gap.** If A is at 32% and B at 29%, the 3-point gap is inside the margin: one cannot say that A leads B. Yet commentary treats that gap as settled.
 
-**Second, reducing the margin is expensive.** To go from ±3% to ±1%, about 10,000 respondents are needed, ten times more. That is why political polls settle for 500 to 1,000 people, and why they are so fragile.
+**Second, reducing the margin is expensive.** To go from ±3% to ±1%, about 10,000 respondents are needed, ten times more. That is why political polls settle for 500 to 1,000 people.
 
-**Third, the margin of error only covers sampling.** It says nothing about non-response bias, weighting, the questionnaire, or timing. A poll can be "within the margin" and completely wrong.
+**Third, the margin only covers sampling.** It says nothing about mode, question, weighting, or timing. A poll can be "within the margin" and completely wrong.
 
-## 3. The sample problem
-
-Response rates have collapsed. In the United States, they fell to around **10%** in the early 2010s, and they continue to decline in several countries. This means that for 1,000 respondents, tens of thousands of people must be called, and that the 10% who answer are not a random sample of the population: they are the people who answer calls from strangers.
-
-Two biases follow.
-
-**Non-response bias**: people who refuse to answer differ systematically from those who accept, by age, income, distrust of institutions, or interest in politics.
-
-**Social desirability bias**: a person may hide their vote for a candidate judged stigmatised. This is the British "shy Tory", or the "Bradley effect" in the United States, named after the Black candidate whose polls overstated his chances against a white opponent. These effects are contested, and they are real in some cases.
-
-Pollsters correct through **weighting**: they adjust the sample by age, sex, region, education, past vote. But weighting depends on demographic models, and a wrong model produces a systematic error that the margin of error does not see.
-
-## 4. The political effects
+## 7. The political effects
 
 A poll is not only a thermometer. It can change the behaviour it measures.
 
@@ -59,33 +97,33 @@ A poll is not only a thermometer. It can change the behaviour it measures.
 
 **The spiral of silence**: Elisabeth Noelle-Neumann showed in 1974 that minority opinions fall silent when they believe themselves isolated. A poll giving a position 20% can silence it further.
 
-**Demobilisation**: a voter who reads that their side will lose may stay home. This is one of the mechanisms by which an announced lead becomes a real lead.
+**Demobilisation**: a voter who reads that their side will lose may stay home.
 
 **Strategic voting**: polls are the instrument of strategic voting. Without numbers, the call for a "strategic vote" has no object. With numbers, it becomes an instruction, and sometimes a self-fulfilling prophecy.
 
-## 5. Horse-race journalism
+## 8. Horse-race journalism
 
 The problem is not only the poll: it is the use the media make of it.
 
 Electoral coverage is largely a **horse race**: who rises, who falls, who leads, who trails. Programmes, votes and records are treated as accessories to the race. Polls provide a daily flow of numbers, and that flow is cheap to produce.
 
-The result is a distortion of debate: issues that do not lend themselves to a number disappear, and unpopular positions are treated as communication errors. A party proposing a difficult but just measure is described as "in trouble", and commentary focuses on its strategy, not its proposal.
+The result is a distortion of debate: issues that do not lend themselves to a number disappear, and unpopular positions are treated as communication errors.
 
-## 6. The famous errors
+## 9. The famous errors
 
 The cases are numerous, and each has a lesson.
 
-**France 2002.** Polls predicted a Jospin-Chirac run-off. On 21 April, Jean-Marie Le Pen qualified for the second round, and Lionel Jospin was eliminated. The polling commission and several analyses showed that polls had signalled Jospin's decline and Le Pen's rise, but had not anticipated the qualification. The lesson: a poll can describe a trend and miss a threshold.
+**France 2002.** Polls predicted a Jospin-Chirac run-off. On 21 April, Jean-Marie Le Pen qualified, and Lionel Jospin was eliminated. The polling commission and several analyses showed that polls had signalled Jospin's decline and Le Pen's rise, but had not anticipated the qualification. The lesson: a poll can describe a trend and miss a threshold.
 
 **United States 2016.** National polls gave Hillary Clinton the win, and she won the popular vote. But state polls underestimated Donald Trump in several key states, and the uncertainty of the models was poorly communicated. Pew Research published an analysis in 2021 concluding that some criticisms were premature, and others were grounded.
 
-**United States 2020.** Polls correctly gave the national winner and the Electoral College, but overstated Democrats in several states, and the announced gaps were wider than the real ones.
+**United States 2020.** Polls correctly gave the national winner and the Electoral College, but overstated Democrats in several states.
 
 **Brazil 2022.** Polls had Lula close to a first-round win, and Jair Bolsonaro clearly overperformed. The international press spoke of a "massive underestimation" of right-wing populism. The lesson: social desirability and non-response biases can be stronger than the models.
 
 **United Kingdom 2015.** Polls predicted a Parliament without a majority, and the Conservatives won a majority. The victory was attributed to the campaign on "the danger of a Labour government supported by the SNP", and to a late movement the polls did not capture.
 
-**Canada.** Canadian polls have had comparable errors, notably underestimating Conservatives in some elections and overestimating third parties. Canada also has a regulatory framework that bans publishing results during the vote, which limits another kind of effect.
+**Canada.** Canadian polls have had comparable errors, notably underestimating Conservatives in some elections and overestimating third parties.
 
 ### The errors in a table
 
@@ -98,64 +136,53 @@ The cases are numerous, and each has a lesson.
 | United Kingdom | 2015 | Parliament without a majority | Conservative majority | Late movement not captured |
 | Canada | several elections | Underestimation of Conservatives | Real gaps | Bias and third-party effect |
 
-
-## 7. Herding and house effects
+## 10. Herding, house effects and aggregators
 
 A less-known phenomenon: **herding**.
 
 Pollsters know their results will be compared with others'. A pollster that deviates from the average takes a reputational risk. It may therefore adjust its numbers to stay close to the consensus, which reduces the diversity of measurements and gives a false impression of certainty.
 
-Each pollster also has its **house effects**: a method, a weighting, a questionnaire, producing systematic differences. Comparing polls from different houses without knowing it is comparing different instruments.
+Each pollster also has its **house effects**: a method, a weighting, a questionnaire, producing systematic differences.
 
 Aggregators partly correct these effects, but they add their own: an average of biased polls remains biased, and a model that weights badly produces false precision.
 
-## 8. Commissioned polls and push polls
+## 11. Regulation
 
-Not all polls are measurements.
-
-A **commissioned poll** is funded by an interested actor: a party, an advocacy group, a media outlet. This does not make it false, but it must be known, and publication must mention the sponsor.
-
-A **push poll** is a manipulation technique disguised as a poll: voters are called to receive negative information about a candidate, under the cover of asking a question. It is not a poll, it is political communication, and several jurisdictions regulate it.
-
-## 9. Regulation
-
-Countries regulate polls in very different ways, and these differences are telling.
+Countries regulate polls in very different ways.
 
 **France.** The law of 19 July 1977 regulates the publication and dissemination of polls. A polling commission examines questionnaires and results, and the law requires mentioning the organisation, the method, the sample size, the margin of error and the sponsor. Publication is banned the day before and on election day.
 
-**Canada.** The Canada Elections Act regulates poll publication, bans the dissemination of results on voting day, and requires disclosure of method. Canada also has a professional association, the Canadian Research Insights Council, which produces guidelines.
+**Canada.** The Canada Elections Act regulates publication, bans the dissemination of results on voting day, and requires disclosure of method. The Canadian Research Insights Council produces guidelines.
 
-**Brazil.** Polls must be registered with the Superior Electoral Court, with method and sample, and publication is regulated. The errors of 2022 relaunched the debate on transparency.
+**Brazil.** Polls must be registered with the Superior Electoral Court, with method and sample.
 
-**United States.** There is no federal regulation of polls. The profession self-regulates through the American Association for Public Opinion Research, which has a code of ethics and a transparency initiative. The result is great freedom, and great variability in quality.
+**United States.** There is no federal regulation. The profession self-regulates through the American Association for Public Opinion Research, with a code of ethics and a transparency initiative.
 
-## 10. Aggregators and prediction
+## 12. How to assess a poll case by case
 
-Poll aggregators, such as polling averages and forecasting models, have become central. They have advantages: they reduce noise, they incorporate uncertainty, and they allow a trend to be followed.
-
-They also have limits.
-
-They aggregate polls that do not measure the same thing, with different methods, and they can give a false impression of precision. An average of biased polls remains biased. And a model announcing "85% chance of winning" can be wrong, because 15% is not nothing.
-
-The lesson is not to reject aggregators, but to read their **intervals**, not their headlines.
-
-## 11. How to read a poll
-
-Six questions are enough to evaluate a poll.
+The methodological conclusion is a grid, and it must be applied to each poll, not to "science" in general.
 
 **One. Who commissioned it and who conducted it?** A known pollster, a party, a media outlet? The sponsor is information.
 
-**Two. What is the method?** Telephone, online, panel, quota? The method determines the possible biases.
+**Two. What is the method?** Telephone, online, panel, face-to-face? The mode determines the possible biases.
 
-**Three. What is the sample size, and what is the margin?** 500 people, 1,000, 10,000? The margin is calculated, not believed.
+**Three. How was the sample recruited?** Random, quota, volunteer panel? The difference is decisive.
 
-**Four. What are the exact questions?** Order, wording and response options change results.
+**Four. What is the response rate?** If it is not given, that is already information.
 
-**Five. When was the poll conducted?** A poll from last week says nothing about next week.
+**Five. How were the results weighted?** On which variables, and with what model?
 
-**Six. What does the poll say, and what does the commentary say?** The distinction is often the most useful.
+**Six. What are the exact questions, and in what order?** Wording and order change answers.
 
-## 12. What this text does not settle
+**Seven. Is there an order or wording test?** A serious institute runs one, and says so.
+
+**Eight. What "voting probability" screen was applied?** The result depends on the screen.
+
+**Nine. When was the poll conducted?** A poll from last week says nothing about next week.
+
+**Ten. What does the poll say, and what does the commentary say?** The distinction is often the most useful.
+
+## 14. What this text does not settle
 
 I have not measured the quality of pollsters: that would require data on their methods, and not all of it is public.
 
@@ -163,25 +190,27 @@ Nor have I dealt with non-electoral polls, or deliberative polls, which have the
 
 Finally, I have no miracle solution. Transparency, journalist training and public education are leads, and they do not suffice to correct a problem that stems from the nature of the instrument.
 
-One question remains open. If a poll is a measurement and not a prediction, why do media keep presenting it as a prediction? Perhaps because prediction sells better than measurement, and because that choice is itself an effect of polls on debate.
+One question remains open. If a poll does not measure an intention but constructs an answer, why do media keep presenting it as a measurement? Perhaps because measurement sells better than construction, and because that choice is itself an effect of polls on debate.
 
 ## Explore the simulator
 
 A poll says what people declare; a simulator says what a measure would do. The [federal simulator](/simulateur-federal) allows testing what a policy would change in incomes, and the [municipal simulator](/simulateur-municipal) takes the question to the scale of Montreal. For the link between polls and electoral behaviour, the note on [voting for your ideas](/blog/voter-pour-ses-idees-pas-vote-utile) explains why numbers should not dictate the vote, and the note on [electoral systems](/blog/modes-scrutin-quebec-impact-elections-reforme) shows what the electoral rule changes in the calculation.
 
-> **Go deeper: margin of error and confidence interval**
+> **Go deeper: total survey error**
 >
-> The margin of error is the radius of a 95% confidence interval. It does not say that the true value is "within ±3%" with certainty: it says that the procedure produces an interval containing the true value in 95% of cases.
+> The total error framework (Groves and Lyberg, 2010) distinguishes five sources: coverage (the population surveyed does not match the target population), sampling (the chance of the sample), non-response (those who do not answer differ), measurement (question, mode, interviewer) and processing (weighting, coding, analysis).
 >
-> This distinction has a practical consequence: a poll announcing 32% with a 3-point margin does not say the true value is between 29 and 35. It says that if the procedure were repeated, 95% of the intervals would contain the true value. That is not the same thing, and public debate confuses the two.
+> Each source produces an error, and these errors do not add up: they interact. A poll can have a small sampling error and a large measurement error, and the margin of error will only see the first.
 >
-> **Go deeper: why errors repeat**
+> **Go deeper: framing changes the answer**
 >
-> The errors of 2015, 2016, 2020 and 2022 have different causes: late movement, non-response bias, social desirability bias, state models. But they share a common point: pollsters underestimated an electorate that does not answer polls, or does not state its vote.
+> Tversky and Kahneman showed in 1981 that the wording of a problem changes choices, even when the options are logically identical. Their most famous example concerns a health programme presented in terms of lives saved or lives lost: preferences reverse.
 >
-> As long as response rates remain low, that risk remains. Transparency does not remove it: it only makes it known.
+> Applied to polls, this means that a question on "immigration" does not measure the same thing as a question on "refugee reception", even if the subject is the same. Framing is part of the measurement.
 >
 > **Further reading**
+
+> - [Pollbuster](https://pollbuster.fr/), La Brèche's tool for counter-analysing polls.
 >
 > - [Vote for your ideas, not for the lesser evil](/blog/voter-pour-ses-idees-pas-vote-utile).
 > - [Electoral systems and reform](/blog/modes-scrutin-quebec-impact-elections-reforme).
@@ -189,4 +218,4 @@ A poll says what people declare; a simulator says what a measure would do. The [
 > - [Our programme in detail](/blog/programme-detail-multi-partis).
 > - The [glossary](/glossaire) for the notions of margin of error, sample and bias.
 
-**Sources**: "[Opinion poll](https://en.wikipedia.org/wiki/Opinion_poll)", Wikipedia (consulted 26 November 2026) · "[2015 United Kingdom general election](https://en.wikipedia.org/wiki/2015_United_Kingdom_general_election)", Wikipedia · Commission des sondages (France), [2002 report](https://www.commission-des-sondages.fr/hist/pdf/2002.pdf) · "[Les élections présidentielles de 2002 : les sondages se sont-ils trompés ?](https://www.jstor.org/stable/24311410)", Revue française de science politique · Pew Research Center, "[Confronting 2016 and 2020 Polling Limitations](https://www.pewresearch.org/methods/2021/04/08/confronting-2016-and-2020-polling-limitations/)", 2021 · "[Why did the Brazil election pollsters get Bolsonaro's vote so wrong?](https://www.theguardian.com/world/2022/oct/03/why-did-the-brazil-election-pollsters-get-bolsonaros-vote-so-wrong)", The Guardian, 2022 · Paul Lazarsfeld, Bernard Berelson and Hazel Gaudet, The People's Choice, 1944 · Elisabeth Noelle-Neumann, "The Spiral of Silence", Journal of Communication, 1974 · French law of 19 July 1977 on the publication and dissemination of opinion polls · Canada Elections Act · American Association for Public Opinion Research, code of ethics and transparency initiative.
+**Sources**: "[Opinion poll](https://en.wikipedia.org/wiki/Opinion_poll)", Wikipedia (consulted 26 November 2026) · "[2015 United Kingdom general election](https://en.wikipedia.org/wiki/2015_United_Kingdom_general_election)", Wikipedia · Commission des sondages (France), [2002 report](https://www.commission-des-sondages.fr/hist/pdf/2002.pdf) · "[Les élections présidentielles de 2002 : les sondages se sont-ils trompés ?](https://www.jstor.org/stable/24311410)", Revue française de science politique · Pew Research Center, "[Confronting 2016 and 2020 Polling Limitations](https://www.pewresearch.org/methods/2021/04/08/confronting-2016-and-2020-polling-limitations/)", 2021 · "[Why did the Brazil election pollsters get Bolsonaro's vote so wrong?](https://www.theguardian.com/world/2022/oct/03/why-did-the-brazil-election-pollsters-get-bolsonaros-vote-so-wrong)", The Guardian, 2022 · Howard Schuman and Stanley Presser, Questions and Answers in Attitude Surveys, Academic Press, 1981 · Roger Tourangeau, Lance Rips and Kenneth Rasinski, The Psychology of Survey Response, Cambridge University Press, 2000 · Philip Converse, "The Nature of Belief Systems in Mass Publics", 1964 · John Zaller, The Nature and Origins of Mass Opinion, Cambridge University Press, 1992 · George Bishop, The Illusion of Public Opinion, Rowman & Littlefield, 2005 · Robert Groves and Lars Lyberg, "Total Survey Error: Past, Present, and Future", Public Opinion Quarterly, 2010 · Amos Tversky and Daniel Kahneman, "The Framing of Decisions and the Psychology of Choice", Science, 1981 · Paul Lazarsfeld, Bernard Berelson and Hazel Gaudet, The People's Choice, 1944 · Elisabeth Noelle-Neumann, "The Spiral of Silence", Journal of Communication, 1974 · French law of 19 July 1977 · Canada Elections Act · American Association for Public Opinion Research, code of ethics.
