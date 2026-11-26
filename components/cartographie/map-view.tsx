@@ -4,7 +4,8 @@ import { forwardRef, useCallback, useEffect, useImperativeHandle, useMemo, useRe
 import { Crosshair, Eye, EyeOff, HelpCircle, Move, RotateCcw, ZoomIn, ZoomOut } from "lucide-react";
 
 import { useI18n } from "@/lib/i18n";
-import { project, screenDeltaToWorld, type Positions, type Rotation } from "@/lib/cartographie/layout";
+import { fitZoom, project, screenDeltaToWorld, type Positions, type Rotation } from "@/lib/cartographie/layout";
+import { ZOOM_MAX, ZOOM_MIN } from "@/lib/cartographie/limits";
 import { drawScene } from "@/lib/cartographie/render";
 import type { ResolvedDocument, ResolvedPerson, ResolvedRelation } from "@/lib/cartographie/schema";
 import { hitTestPerson, hitTestRelation } from "@/lib/cartographie/view";
@@ -28,6 +29,8 @@ export interface MapSettings {
   showLabels: boolean;
   showEdgeLabels: boolean;
   showLegend: boolean;
+  /** Regroupement par groupe : un noeud par groupe, au-dela du seuil lisible. */
+  aggregate: boolean;
 }
 
 export const DEFAULT_SETTINGS: MapSettings = {
@@ -39,6 +42,7 @@ export const DEFAULT_SETTINGS: MapSettings = {
   showLabels: true,
   showEdgeLabels: true,
   showLegend: true,
+  aggregate: false,
 };
 
 export interface MapViewProps {
@@ -69,8 +73,8 @@ export interface MapViewProps {
 }
 
 const ZOOM_STEP = 1.2;
-const MIN_ZOOM = 0.15;
-const MAX_ZOOM = 6;
+const MIN_ZOOM = ZOOM_MIN;
+const MAX_ZOOM = ZOOM_MAX;
 const DRAG_THRESHOLD = 5;
 
 interface DragState {
@@ -167,24 +171,9 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
     return () => window.cancelAnimationFrame(frame);
   }, [settings.autoRotate, reducedMotion, mode]);
 
-  const autoZoom = useMemo(() => {
-    const values = Object.values(positions);
-    if (values.length === 0) return 1;
-    let minX = Infinity;
-    let maxX = -Infinity;
-    let minY = Infinity;
-    let maxY = -Infinity;
-    for (const point of values) {
-      minX = Math.min(minX, point.x);
-      maxX = Math.max(maxX, point.x);
-      minY = Math.min(minY, point.y);
-      maxY = Math.max(maxY, point.y);
-    }
-    const spanX = Math.max(maxX - minX, 120);
-    const spanY = Math.max(maxY - minY, 120);
-    const fit = Math.min(size.width / spanX, size.height / spanY) * 0.82;
-    return Math.min(2, Math.max(MIN_ZOOM, fit));
-  }, [positions, size.height, size.width]);
+  // Le cadrage automatique est le meme calcul que celui de l'export : une seule
+  // fonction, donc un PNG qui montre exactement ce que l'ecran montre.
+  const autoZoom = useMemo(() => fitZoom(positions, size.width, size.height), [positions, size.height, size.width]);
 
   const zoom = zoomOverride ?? autoZoom;
   const setZoom = useCallback((updater: number | ((previous: number) => number)) => {

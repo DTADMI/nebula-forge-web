@@ -107,6 +107,29 @@ test("une personne se selectionne sans viser la toile, et le mode placement s'an
   await expect(page.getByText("6/7")).toBeVisible();
 });
 
+/**
+ * Les strategies au-dela d'une limite doivent exister SANS canvas, sinon elles ne sont
+ * joignables ni au clavier ni au lecteur d'ecran : le regroupement se bascule dans les
+ * reglages, et l'accordeon (isoler un groupe) dans les filtres.
+ */
+test("le regroupement et l'accordeon se pilotent sans canvas", async ({ page }) => {
+  await page.goto("/cartographie");
+
+  await page.getByRole("button", { name: "Regrouper par groupe" }).click();
+  await expect(page.getByText(/Regroupement actif : 2 noeuds/)).toBeVisible();
+
+  await page.getByRole("button", { name: "Revenir au detail" }).click();
+  await expect(page.getByText(/Regroupement actif/)).toBeHidden();
+
+  await page.getByRole("button", { name: "Voir seulement le groupe Personnes vivantes" }).click();
+  await expect(page.getByText("Groupe affiché seul : Personnes vivantes")).toBeVisible();
+  // L'exemple compte cinq personnes vivantes et deux disparues.
+  await expect(page.getByText("5/7")).toBeVisible();
+
+  await page.getByRole("button", { name: "Voir tous les groupes" }).click();
+  await expect(page.getByText("7/7")).toBeVisible();
+});
+
 test("a 320 px, rien ne deborde et les panneaux restent joignables", async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 720 });
   await page.goto("/cartographie");

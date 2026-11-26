@@ -1,6 +1,6 @@
 "use client";
 
-import { ChevronDown, RotateCcw, Search, X } from "lucide-react";
+import { ChevronDown, Crosshair, RotateCcw, Search, X } from "lucide-react";
 import { useState } from "react";
 
 import { useI18n } from "@/lib/i18n";
@@ -49,6 +49,26 @@ export function PanelSection({
       </button>
       {open ? <div className="flex flex-col gap-3 px-3 pb-3">{children}</div> : null}
     </section>
+  );
+}
+
+export function AggregateToggle({
+  checked,
+  onChange,
+  hint,
+}: {
+  checked: boolean;
+  onChange: (checked: boolean) => void;
+  hint: string;
+}) {
+  const { t } = useI18n();
+  return (
+    <ToggleField
+      label={t("cartographie.settingsAggregate")}
+      checked={checked}
+      hint={hint}
+      onChange={onChange}
+    />
   );
 }
 
@@ -250,6 +270,7 @@ export function FiltersPanel({
   hiddenPeople,
   onToggleKind,
   onToggleGroup,
+  onFocusGroup,
   onRestoreAll,
   groupHidden,
 }: {
@@ -259,6 +280,8 @@ export function FiltersPanel({
   hiddenPeople: string[];
   onToggleKind: (id: string, visible: boolean) => void;
   onToggleGroup: (id: string, visible: boolean) => void;
+  /** Accordeon au clavier : isoler un groupe sans viser un noeud du canvas. */
+  onFocusGroup: (id: string) => void;
   onRestoreAll: () => void;
   groupHidden: string[];
 }) {
@@ -293,16 +316,28 @@ export function FiltersPanel({
       {groups.length > 0 ? (
         <PanelSection title={t("cartographie.filtersGroups")} hint={t("cartographie.filtersGroupsHint")}>
           {groups.map((group) => (
-            <CheckboxRow
-              key={group.id}
-              id={`group-${group.id}`}
-              label={group.label}
-              hint={t("cartographie.filtersGroupHint", { label: group.label })}
-              checked={!groupHidden.includes(group.id)}
-              count={group.count}
-              color={group.color}
-              onChange={(visible) => onToggleGroup(group.id, visible)}
-            />
+            <div key={group.id} className="flex items-center gap-1">
+              <div className="min-w-0 flex-1">
+                <CheckboxRow
+                  id={`group-${group.id}`}
+                  label={group.label}
+                  hint={t("cartographie.filtersGroupHint", { label: group.label })}
+                  checked={!groupHidden.includes(group.id)}
+                  count={group.count}
+                  color={group.color}
+                  onChange={(visible) => onToggleGroup(group.id, visible)}
+                />
+              </div>
+              <button
+                type="button"
+                onClick={() => onFocusGroup(group.id)}
+                title={t("cartographie.filtersGroupFocus", { label: group.label })}
+                aria-label={t("cartographie.filtersGroupFocus", { label: group.label })}
+                className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded text-muted-foreground transition-colors hover:bg-accent hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
+              >
+                <Crosshair className="h-3.5 w-3.5" aria-hidden="true" />
+              </button>
+            </div>
           ))}
         </PanelSection>
       ) : null}

@@ -169,3 +169,30 @@ describe("aller-retour export puis import", () => {
     expect(again.document.relations[0].from).toBe("a");
   });
 });
+
+describe("plafonds d'import", () => {
+  const document = JSON.stringify({
+    people: [{ id: "a", name: "Ada" }],
+  });
+
+  it("refuse un fichier trop volumineux avant de l'analyser, en nommant la taille", () => {
+    const result = parseCartographie(document, "carte.json", { bytes: 9 * 1024 * 1024 });
+
+    expect(result.ok).toBe(false);
+    expect(result.problems.join(" ")).toContain("Mo");
+    expect(result.problems.join(" ")).toContain("au maximum");
+  });
+
+  it("accepte un fichier de taille normale", () => {
+    expect(parseCartographie(document, "carte.json", { bytes: 2_000 }).ok).toBe(true);
+  });
+
+  it("refuse un CSV qui depasse le plafond de lignes, avant de le convertir", () => {
+    const header = "from,to";
+    const rows = Array.from({ length: 2001 }, (_, index) => `p${index},p${index + 1}`);
+    const result = parseCartographie([header, ...rows].join("\n"), "carte.csv");
+
+    expect(result.ok).toBe(false);
+    expect(result.problems.join(" ")).toContain("2000 au maximum");
+  });
+});

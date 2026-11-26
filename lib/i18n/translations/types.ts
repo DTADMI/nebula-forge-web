@@ -1310,6 +1310,19 @@ export interface SuiviTranslations {
 }
 
 export interface CartographieTranslations {
+  filtersGroupFocus: string;
+  settingsAggregate: string;
+  settingsAggregateHint: string;
+  aggregateSuggested: string;
+  aggregateEnable: string;
+  aggregateActive: string;
+  aggregateDisable: string;
+  aggregateDisableHint: string;
+  groupFocus: string;
+  groupFocusClear: string;
+  groupFocusClearHint: string;
+  personLimit: string;
+  relationLimit: string;
   detailsPick: string;
   detailsPickHint: string;
   detailsPickPlaceholder: string;

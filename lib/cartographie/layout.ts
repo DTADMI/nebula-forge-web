@@ -13,6 +13,8 @@
  * test visuel ne veut plus rien dire.
  */
 
+import { ZOOM_MAX, ZOOM_MIN, layoutIterations } from "./limits";
+
 export interface Vec3 {
   x: number;
   y: number;
@@ -92,7 +94,9 @@ export function forceLayout(
   dimension: 2 | 3,
   options: LayoutOptions = {}
 ): Positions {
-  const { seed = 1, iterations = 320, spread = 420 } = options;
+  const { seed = 1, spread = 420 } = options;
+  // Le nombre d'iterations suit un budget, pas une valeur fixe : voir limits.ts.
+  const iterations = options.iterations ?? layoutIterations(ids.length);
   const random = createRng(seed);
   const positions = initialPositions(ids, dimension, spread, random);
   const count = ids.length;
@@ -393,4 +397,41 @@ export function screenDeltaToWorld(
  */
 export function nodeRadiusFor(scale: number, nodeSize: number): number {
   return Math.max(3.5, (nodeSize / 2) * (0.6 + 0.4 * scale));
+}
+
+/**
+ * Facteur de zoom qui fait tenir toutes les positions dans la toile.
+ *
+ * POURQUOI CE N'EST PAS UN DETAIL D'AFFICHAGE
+ * Un document de 8 personnes sortait a 36 % sur un ecran de 1280 px (la simulation
+ * gonfle son etendue) et un export a zoom 1 coupait la moitie des noeuds. La meme
+ * fonction sert donc au cadrage a l'ecran ET a l'image exportee : deux calculs
+ * differents produiraient un PNG qui ne montre pas ce qu'on voit.
+ */
+export function fitZoom(
+  positions: Positions,
+  width: number,
+  height: number,
+  margin = 0.82,
+  min: number = ZOOM_MIN,
+  max: number = ZOOM_MAX
+): number {
+  const values = Object.values(positions);
+  if (values.length === 0) return 1;
+  let minX = Infinity;
+  let maxX = -Infinity;
+  let minY = Infinity;
+  let maxY = -Infinity;
+  for (const point of values) {
+    minX = Math.min(minX, point.x);
+    maxX = Math.max(maxX, point.x);
+    minY = Math.min(minY, point.y);
+    maxY = Math.max(maxY, point.y);
+  }
+  const spanX = Math.max(maxX - minX, 120);
+  const spanY = Math.max(maxY - minY, 120);
+  const fit = Math.min(width / spanX, height / spanY) * margin;
+  // On ne depasse pas 2 : au-dela, un document de trois personnes remplirait
+  // l'ecran et l'utilisateur devrait dezoomer pour se reperer.
+  return Math.min(Math.min(max, 2), Math.max(min, fit));
 }

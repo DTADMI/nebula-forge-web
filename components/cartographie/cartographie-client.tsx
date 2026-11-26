@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useMemo, useRef, useState } from "react";
+import { useCallback, useDeferredValue, useMemo, useRef, useState } from "react";
 import { useTheme } from "next-themes";
 import {
   Download,
@@ -19,6 +19,7 @@ import {
 } from "lucide-react";
 
 import {
+  AggregateToggle,
   DetailsCard,
   FiltersPanel,
   HelpList,
@@ -45,13 +46,17 @@ import {
 } from "@/lib/cartographie/schema";
 import {
   EMPTY_FILTERS,
+  aggregateByGroup,
   computeStats,
   filterMap,
   groupOptions,
   kindOptions,
   limitMap,
+  mergeParallelRelations,
+  shouldSuggestAggregation,
   type MapFilters,
 } from "@/lib/cartographie/view";
+import { PEOPLE_AGGREGATE } from "@/lib/cartographie/limits";
 
 type ViewMode = "graph" | "galaxy" | "tree" | "table";
 type Tab = "views" | "import" | "edit" | "source";
@@ -121,19 +126,44 @@ export function CartographieClient() {
     [filtered, settings.displayLimit]
   );
 
-  const ids = useMemo(() => limited.people.map((person) => person.id), [limited.people]);
-  const edges = useMemo(
-    () => limited.relations.map((relation) => [relation.from, relation.to] as [string, string]),
-    [limited.relations]
+  const aggregatedActive = settings.aggregate && !filters.group;
+
+  const displayDocument = useMemo(() => {
+    const detailed = { ...document, people: limited.people, relations: limited.relations };
+    return aggregatedActive ? aggregateByGroup(detailed) : detailed;
+  }, [aggregatedActive, document, limited.people, limited.relations]);
+
+  const displayRelations = useMemo(
+    () =>
+      aggregatedActive
+        ? displayDocument.relations
+        : mergeParallelRelations(limited.relations),
+    [aggregatedActive, displayDocument.relations, limited.relations]
   );
+
+  const mapDocument = useMemo(
+    () => ({ ...displayDocument, relations: displayRelations }),
+    [displayDocument, displayRelations]
+  );
+
+  const ids = useMemo(() => displayDocument.people.map((person) => person.id), [displayDocument.people]);
+  const edges = useMemo(
+    () => displayRelations.map((relation) => [relation.from, relation.to] as [string, string]),
+    [displayRelations]
+  );
+
+  // La simulation coute 60 ms a 200 personnes : la relancer a chaque pixel de
+  // curseur fait sauter la carte. La valeur differee laisse le curseur suivre le
+  // doigt, et la disposition se met a jour des que le geste se calme.
+  const deferredSpacing = useDeferredValue(settings.spacing);
 
   const layoutPositions = useMemo<Positions>(() => {
     if (view === "tree") return treeLayout(ids, edges, document.root);
     return forceLayout(ids, edges, view === "galaxy" ? 3 : 2, {
       seed: 7,
-      spread: Math.max(60, settings.spacing) * 2,
+      spread: Math.max(60, deferredSpacing) * 2,
     });
-  }, [document.root, edges, ids, settings.spacing, view]);
+  }, [deferredSpacing, document.root, edges, ids, view]);
 
   const positions = useMemo<Positions>(() => {
     if (Object.keys(manualPositions).length === 0) return layoutPositions;
@@ -151,6 +181,9 @@ export function CartographieClient() {
 
   const kinds = useMemo(() => kindOptions(document), [document]);
   const groups = useMemo(() => groupOptions(document), [document]);
+  const focusGroupLabel = filters.group
+    ? (groups.find((group) => group.id === filters.group)?.label ?? filters.group)
+    : "";
 
   const selectedPerson = useMemo(
     () => document.people.find((person) => person.id === selectedId) ?? null,
@@ -182,8 +215,8 @@ export function CartographieClient() {
   }, [document.people, document.relations, selectedId]);
 
   const analysis = useCallback(
-    (text: string, filename?: string) => {
-      const result = parseCartographie(text, filename);
+    (text: string, filename?: string, bytes?: number) => {
+      const result = parseCartographie(text, filename, { bytes });
       setImportProblems(result.problems);
       if (result.document.people.length > 0) {
         setDraft(toDraft(result.document));
@@ -211,7 +244,7 @@ export function CartographieClient() {
       if (!file) return;
       const text = await file.text();
       setImportText(text);
-      analysis(text, file.name);
+      analysis(text, file.name, file.size);
     },
     [analysis]
   );
@@ -224,12 +257,7 @@ export function CartographieClient() {
         view === "tree"
           ? forceLayout(ids, edges, 2, { seed: 7, spread: Math.max(60, settings.spacing) * 2 })
           : positions;
-      const blob = await renderImageBlob(
-        {
-          ...document,
-          people: limited.people,
-          relations: limited.relations,
-        },
+      const blob = await renderImageBlob(mapDocument,
         {
           positions: exportPositions,
           showLabels: settings.showLabels,
@@ -251,7 +279,7 @@ export function CartographieClient() {
       downloadBlob(`${baseName}.${extension}`, blob);
       setExportNotice(t("cartographie.exportDone", { file: `${baseName}.${extension}` }));
     },
-    [background, baseName, dark, document, edges, ids, limited, positions, settings, t, view]
+    [background, baseName, dark, edges, ids, mapDocument, positions, settings, t, view]
   );
 
   const exportText = useCallback(
@@ -288,7 +316,7 @@ export function CartographieClient() {
   }, []);
 
   const restoreFilters = useCallback(() => {
-    setFilters((previous) => ({ ...previous, hiddenPeople: [] }));
+    setFilters((previous) => ({ ...previous, hiddenPeople: [], group: "" }));
     setHiddenGroups([]);
   }, []);
 
@@ -297,6 +325,14 @@ export function CartographieClient() {
   }, []);
 
   const selectPerson = useCallback((id: string | null) => {
+    // Un noeud de groupe n'est pas une personne : le cliquer DEPLIE le groupe
+    // (accordéon). C'est la sortie du regroupement, sans menu supplementaire.
+    if (id?.startsWith("group:")) {
+      setFilters((previous) => ({ ...previous, group: id.slice("group:".length) }));
+      setSelectedId(null);
+      setSelectedRelation(null);
+      return;
+    }
     setSelectedId(id);
     if (id) setSheetTab("details");
   }, []);
@@ -396,6 +432,59 @@ export function CartographieClient() {
 
             <StatsBar stats={stats} />
 
+            {/* Au-dela du seuil lisible, la strategie est PROPOSEE, pas imposee :
+                regrouper change ce qu'on voit, donc la decision revient au lecteur. */}
+            {!settings.aggregate && !filters.group && shouldSuggestAggregation(filtered.people.length) ? (
+              <div className="flex flex-wrap items-center gap-2 rounded-md border border-amber-500/40 bg-amber-500/10 px-3 py-2 text-sm text-muted-foreground">
+                <p className="min-w-0 flex-1">
+                  {t("cartographie.aggregateSuggested", {
+                    limit: PEOPLE_AGGREGATE,
+                    count: filtered.people.length,
+                  })}
+                </p>
+                <button
+                  type="button"
+                  onClick={() => patchSettings({ aggregate: true })}
+                  title={t("cartographie.settingsAggregateHint")}
+                  className="rounded-md border border-border bg-card px-2.5 py-1.5 text-xs font-medium text-foreground transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
+                >
+                  {t("cartographie.aggregateEnable")}
+                </button>
+              </div>
+            ) : null}
+
+            {aggregatedActive ? (
+              <div className="flex flex-wrap items-center gap-2 rounded-md border border-border bg-muted/40 px-3 py-2 text-sm text-muted-foreground">
+                <p className="min-w-0 flex-1">
+                  {t("cartographie.aggregateActive", { count: mapDocument.people.length })}
+                </p>
+                <button
+                  type="button"
+                  onClick={() => patchSettings({ aggregate: false })}
+                  title={t("cartographie.aggregateDisableHint")}
+                  className="rounded-md border border-border bg-card px-2.5 py-1.5 text-xs font-medium text-foreground transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
+                >
+                  {t("cartographie.aggregateDisable")}
+                </button>
+              </div>
+            ) : null}
+
+            {filters.group ? (
+              <div className="flex flex-wrap items-center gap-2 rounded-md border border-primary/40 bg-primary/10 px-3 py-2 text-sm">
+                <p className="min-w-0 flex-1">
+                  {t("cartographie.groupFocus", { label: focusGroupLabel })}
+                </p>
+                <button
+                  type="button"
+                  onClick={() => setFilters((previous) => ({ ...previous, group: "" }))}
+                  title={t("cartographie.groupFocusClearHint")}
+                  className="rounded-md border border-border bg-card px-2.5 py-1.5 text-xs font-medium text-foreground transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
+                >
+                  {t("cartographie.groupFocusClear")}
+                </button>
+              </div>
+            ) : null}
+
             <p role="status" aria-live="polite" className="sr-only">
               {selectedPerson
                 ? t("cartographie.announceSelection", { name: selectedPerson.name })
@@ -421,9 +510,9 @@ export function CartographieClient() {
               <MapView
                 key={view}
                 ref={mapRef}
-                document={{ ...document, people: limited.people, relations: limited.relations }}
-                people={limited.people}
-                relations={limited.relations}
+                document={mapDocument}
+                people={mapDocument.people}
+                relations={mapDocument.relations}
                 positions={positions}
                 mode={view}
                 settings={settings}
@@ -599,6 +688,11 @@ export function CartographieClient() {
                     hint={t("cartographie.settingsLegendHint")}
                     onChange={(checked) => patchSettings({ showLegend: checked })}
                   />
+                  <AggregateToggle
+                    checked={settings.aggregate}
+                    hint={t("cartographie.settingsAggregateHint")}
+                    onChange={(checked) => patchSettings({ aggregate: checked })}
+                  />
                 </div>
               </PanelSection>
 
@@ -611,6 +705,7 @@ export function CartographieClient() {
                   groupHidden={hiddenGroups}
                   onToggleKind={toggleKind}
                   onToggleGroup={toggleGroup}
+                  onFocusGroup={(id) => setFilters((previous) => ({ ...previous, group: id }))}
                   onRestoreAll={restoreFilters}
                 />
                 {groups.length > 0 ? null : <p className="text-xs text-muted-foreground">{t("cartographie.filtersNoGroups")}</p>}
@@ -749,6 +844,11 @@ export function CartographieClient() {
                     hint={t("cartographie.settingsEdgeLabelsHint")}
                     onChange={(checked) => patchSettings({ showEdgeLabels: checked })}
                   />
+                  <AggregateToggle
+                    checked={settings.aggregate}
+                    hint={t("cartographie.settingsAggregateHint")}
+                    onChange={(checked) => patchSettings({ aggregate: checked })}
+                  />
                 </div>
               ) : null}
 
@@ -761,6 +861,7 @@ export function CartographieClient() {
                   groupHidden={hiddenGroups}
                   onToggleKind={toggleKind}
                   onToggleGroup={toggleGroup}
+                  onFocusGroup={(id) => setFilters((previous) => ({ ...previous, group: id }))}
                   onRestoreAll={restoreFilters}
                 />
               ) : null}

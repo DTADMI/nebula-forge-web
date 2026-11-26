@@ -339,6 +339,24 @@ export function drawScene(
       drawArrow(ctx, to.x, to.y, from.x, from.y, relation.color, radiusOf(from.scale) + 2);
     }
 
+    // Compression : plusieurs liens entre les memes deux personnes sont dessines
+    // une fois, avec leur nombre. Sans cela, trois traits se superposent et deux
+    // restent invisibles - le lecteur croit a un seul lien.
+    if (relation.parallel && relation.parallel > 1) {
+      const badgeX = (from.x + to.x) / 2;
+      const badgeY = (from.y + to.y) / 2 + 10;
+      const text = `x${relation.parallel}`;
+      ctx.font = "bold 10px " + FONT_STACK_FALLBACK;
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      const metrics = ctx.measureText(text);
+      ctx.fillStyle = relation.color;
+      ctx.globalAlpha = highlighted ? 1 : 0.5;
+      ctx.fillText(text, badgeX, badgeY);
+      ctx.globalAlpha = highlighted ? 1 : 0.22;
+      void metrics;
+    }
+
     if (relation.label && edgeLabelsVisible) {
       const labelX = (from.x + to.x) / 2;
       const labelY = (from.y + to.y) / 2 - 6;

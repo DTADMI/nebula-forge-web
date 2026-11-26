@@ -4,6 +4,7 @@ import { useCallback, useMemo } from "react";
 import { Plus, Trash2 } from "lucide-react";
 
 import { useI18n } from "@/lib/i18n";
+import { PEOPLE_HARD, RELATIONS_HARD } from "@/lib/cartographie/limits";
 import {
   DIRECTIONS,
   LINE_STYLES,
@@ -93,14 +94,19 @@ export function EditorPanels({ draft, onChange }: EditorPanelsProps) {
           </h3>
           <button
             type="button"
+            disabled={people.length >= PEOPLE_HARD}
             onClick={() =>
               onChange({
                 ...draft,
                 people: [...people, { id: nextPersonId, name: t("cartographie.newPerson") }],
               })
             }
-            title={t("cartographie.addPersonHint")}
-            className="inline-flex items-center gap-1.5 rounded-md border border-border bg-card px-2.5 py-1.5 text-xs font-medium text-foreground transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
+            title={
+              people.length >= PEOPLE_HARD
+                ? t("cartographie.personLimit", { limit: PEOPLE_HARD })
+                : t("cartographie.addPersonHint")
+            }
+            className="inline-flex items-center gap-1.5 rounded-md border border-border bg-card px-2.5 py-1.5 text-xs font-medium text-foreground transition-colors hover:bg-accent disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
           >
             <Plus className="h-3.5 w-3.5" aria-hidden="true" />
             {t("cartographie.addPerson")}
@@ -204,7 +210,7 @@ export function EditorPanels({ draft, onChange }: EditorPanelsProps) {
           </h3>
           <button
             type="button"
-            disabled={people.length < 2}
+            disabled={people.length < 2 || relations.length >= RELATIONS_HARD}
             onClick={() =>
               onChange({
                 ...draft,
@@ -214,7 +220,13 @@ export function EditorPanels({ draft, onChange }: EditorPanelsProps) {
                 ],
               })
             }
-            title={people.length < 2 ? t("cartographie.needTwoPeople") : t("cartographie.addRelationHint")}
+            title={
+              people.length < 2
+                ? t("cartographie.needTwoPeople")
+                : relations.length >= RELATIONS_HARD
+                  ? t("cartographie.relationLimit", { limit: RELATIONS_HARD })
+                  : t("cartographie.addRelationHint")
+            }
             className="inline-flex items-center gap-1.5 rounded-md border border-border bg-card px-2.5 py-1.5 text-xs font-medium text-foreground transition-colors hover:bg-accent disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
           >
             <Plus className="h-3.5 w-3.5" aria-hidden="true" />

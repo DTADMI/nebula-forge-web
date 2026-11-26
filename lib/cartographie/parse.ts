@@ -1,5 +1,6 @@
 import { parse as parseYaml, stringify as stringifyYaml } from "yaml";
 
+import { IMPORT_BYTES, limit } from "./limits";
 import {
   resolveDocument,
   type CartographieDocumentInput,
@@ -136,6 +137,15 @@ function csvToDocument(text: string): { raw: Record<string, unknown> | null; pro
   const problems: string[] = [];
   const rows = readCsvRows(text);
   if (rows.length === 0) return { raw: null, problems: ["CSV vide"] };
+  const maxRows = limit("import.rows");
+  if (rows.length - 1 > maxRows) {
+    return {
+      raw: null,
+      problems: [
+        `CSV : ${rows.length - 1} lignes de liens, ${maxRows} au maximum. Regroupez les personnes par groupe, ou decoupez le fichier.`,
+      ],
+    };
+  }
 
   const header = rows[0].cells.map((cell) => normalizeHeader(cell));
   const fromIndex = header.indexOf("from");
@@ -197,9 +207,28 @@ function csvToDocument(text: string): { raw: Record<string, unknown> | null; pro
   };
 }
 
-export function parseCartographie(text: string, filename?: string): ParseResult {
+export interface ParseOptions {
+  /** Taille reelle du fichier en octets, quand elle est connue (import de fichier). */
+  bytes?: number;
+}
+
+export function parseCartographie(text: string, filename?: string, options: ParseOptions = {}): ParseResult {
   const format = detectFormat(text, filename);
   const trimmed = text.trim();
+  const bytes = options.bytes ?? text.length;
+
+  // Le plafond de taille est verifie AVANT l'analyse : lire 200 Mo pour decouvrir
+  // ensuite que le document est refuse laisse l'onglet fige.
+  if (bytes > IMPORT_BYTES) {
+    return {
+      ok: false,
+      format,
+      document: { title: "", people: [], relations: [], legend: { title: "", entries: [] } },
+      problems: [
+        `fichier : ${(bytes / 1024 / 1024).toFixed(1)} Mo, ${(IMPORT_BYTES / 1024 / 1024).toFixed(0)} Mo au maximum. Un document de 500 personnes pese environ 100 Ko : verifiez que ce fichier est bien une carte.`,
+      ],
+    };
+  }
 
   if (format === "inconnu" || !trimmed) {
     return {

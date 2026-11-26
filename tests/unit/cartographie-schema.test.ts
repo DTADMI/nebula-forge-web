@@ -110,6 +110,30 @@ describe("resolution du document de cartographie", () => {
     expect(document.legend.entries.length).toBeGreaterThan(0);
   });
 
+  it("refuse un document au-dela du plafond de personnes, en nommant le remede", () => {
+    const people = Array.from({ length: 501 }, (_, index) => ({ id: `p${index}`, name: `P${index}` }));
+    const { document, problems } = resolveDocument({ people });
+
+    expect(document.people).toHaveLength(0);
+    expect(problems.join(" ")).toContain("501");
+    expect(problems.join(" ")).toContain("500 au maximum");
+    expect(problems.join(" ")).toContain("regroupez");
+  });
+
+  it("refuse un document au-dela du plafond de liens", () => {
+    const relations = Array.from({ length: 2001 }, () => ({ from: "a", to: "b" }));
+    const { document, problems } = resolveDocument({
+      people: [
+        { id: "a", name: "Ada" },
+        { id: "b", name: "Bruno" },
+      ],
+      relations,
+    });
+
+    expect(document.relations).toHaveLength(0);
+    expect(problems.join(" ")).toContain("2000 au maximum");
+  });
+
   it("un document vide reste vide et sans racine", () => {
     const document = emptyDocument();
 

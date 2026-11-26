@@ -242,16 +242,140 @@ suivante.
 | La page se charge, la recherche filtre, le tableau porte les memes liens, l'export produit un fichier, une personne se selectionne sans canvas, le masquage se voit au compteur, rien ne deborde a 320 px, les panneaux s'ouvrent et se ferment | `e2e/cartographie.spec.ts` (Playwright, 6 cas) |
 | La zone cliquable est exactement la tache dessinee | `tests/unit/cartographie-view.test.ts` (`nodeRadiusFor` partage) |
 | Un glissement de souris retombe sous le curseur, meme vue tournee | `tests/unit/cartographie-layout.test.ts` (`screenDeltaToWorld`) |
+| Le registre des limites correspond exactement a la documentation, et le budget d'iterations respecte la mesure | `tests/unit/cartographie-limits.test.ts` |
 | Le rendu s'ajuste a la toile : un document de huit personnes ne sort pas a 35 % illisible sur un ecran de 1 280 px | normalisation de l'etendue dans `forceLayout` + zoom d'ajustement derive dans `map-view.tsx` |
 
 ---
 
-## 8. Ce que ce document ne resout pas
+## 8. Limites chiffrees et strategies au-dela
+
+Chaque limite a **une** valeur, dans `lib/cartographie/limits.ts`, et sa raison
+chiffree. Le tableau ci-dessous est verifie mecaniquement : `tests/unit/cartographie-limits.test.ts`
+echoue si une valeur du code ne correspond pas a la ligne correspondante ici, et si une
+strategie annoncee disparait du document.
+
+Mesures du 2026-11-26 (Node 26, cette station, liens = 3 par personne) :
+
+| Personnes | 25 | 50 | 100 | 200 | 500 | 800 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Mise en page 2D | 4 ms | 13 ms | 26 ms | 60 ms | 315 ms | 677 ms |
+| Mise en page 3D | 8 ms | 4 ms | 17 ms | 59 ms | 363 ms | 714 ms |
+| Analyse du fichier | 4 ms | <1 ms | 1 ms | 1 ms | 2 ms | 1 ms |
+
+**Lecture.** L'analyse n'est jamais le probleme : c'est la simulation de forces, en
+`n^2/2` paires par iteration. Les plafonds se deduisent donc du temps par recalcul, pas
+d'une impression. Une limite basse existe aussi : en dessous, le reglage n'a plus d'effet
+perceptible, et un curseur qui ne fait rien est un controle mort.
+
+| Identifiant | Valeur | Unite | Pourquoi cette valeur | Strategie au-dela |
+| --- | --- | --- | --- | --- |
+| `people.hard` | 500 | personnes | mesure : 315 ms par recalcul a 500 personnes | Strategie 3 et 5 : refus argumente, puis regroupement |
+| `people.soft` | 200 | personnes | mesure : 60 ms par recalcul, derniere valeur ou un reglage reste instantane a l'oeil | Strategie 1 : plafond d'affichage annonce |
+| `people.aggregate` | 60 | personnes | au-dela de 60 noeuds, les etiquettes se chevauchent sur une toile de 900 x 560 | Strategie 2 : regroupement propose, accordeon pour le detail |
+| `relations.hard` | 2000 | liens | quatre liens par personne au plafond dur | Strategie 3 : refus argumente |
+| `relations.soft` | 600 | liens | trois liens par personne a la limite douce | Strategie 4 : compression des liens paralleles |
+| `display.min` | 10 | noeuds | en dessous, le plafond cache le document au lieu de l'allegers | borne basse du curseur |
+| `display.default` | 200 | noeuds | 60 ms par recalcul, carte lisible sur un portable | valeur initiale du plafond |
+| `display.max` | 500 | noeuds | le plafond dur, pour la meme raison que `people.hard` | borne haute du curseur |
+| `layout.iterations` | 320 | iterations | au-dela, la simulation ne deplace plus rien de visible | borne haute du budget |
+| `layout.iterations.min` | 80 | iterations | en dessous, la disposition reste un cercle | borne basse du budget |
+| `layout.budget` | 20 | millions de paires | 500 personnes x 160 iterations = 20 M de paires, environ 160 ms | Strategie 5 : budget constant |
+| `zoom.min` | 0.15 | facteur | a 15 %, un noeud de 22 px mesure 3 px : on ne lit plus rien | borne basse du zoom |
+| `zoom.max` | 6 | facteur | au-dela, le trait est plus epais que la distance entre deux noeuds | borne haute du zoom |
+| `nodeSize.min` | 6 | px | 6 px de diametre reste une cible de 3,5 px de rayon, atteignable au doigt | borne basse du curseur |
+| `nodeSize.max` | 28 | px | au-dela, deux noeuds voisins se touchent et les noms se chevauchent | borne haute du curseur |
+| `edgeThickness.min` | 1 | px | sous 1 px, un trait n'est plus dessine de facon fiable apres projection | borne basse du curseur |
+| `edgeThickness.max` | 8 | px | au-dela, un lien ressemble a un faisceau et masque ce qu'il croise | borne haute du curseur |
+| `spacing.min` | 80 | px | en dessous, les noeuds se superposent : l'espacement n'a plus d'effet | borne basse du curseur |
+| `spacing.max` | 320 | px | au-dela, la carte se disperse et le cadrage automatique annule le reglage | borne haute du curseur |
+| `legend.max` | 120 | entrees | 20 px par entree : 120 entrees remplissent une toile de 560 px | borne haute de la legende |
+| `import.bytes` | 8388608 | octets | un document au plafond dur pese environ 100 Ko | Strategie 3 : refus avant analyse |
+| `import.rows` | 2000 | lignes CSV | une ligne CSV est un lien : la limite est celle des liens | Strategie 3 : refus avant analyse |
+| `name.max` | 200 | caracteres | au-dela, une etiquette plus longue que la toile ne peut pas etre dessinee sans troncature trompeuse | troncature au rendu |
+| `notes.max` | 4000 | caracteres | les notes ne sont pas dessinees : la limite protege le fichier exporte | borne de saisie |
+| `query.max` | 120 | caracteres | une recherche plus longue que n'importe quel nom ne peut rien trouver | borne de saisie |
+| `tree.depth` | 12 | niveaux | 12 niveaux depassent la hauteur d'un ecran, et la limite coupe une boucle | Strategie 2 : le tableau porte la liste complete |
+| `export.width` | 2000 | px | au-dela, le PNG depasse plusieurs megaoctets sans gagner a l'impression | dimension fixe |
+| `export.height` | 1250 | px | format 16:10, celui des captures et des diapositives du studio | dimension fixe |
+
+### Strategie 1. Plafond d'affichage annonce
+
+**Ce qu'elle fait.** Elle dessine au plus `display.max` personnes, les plus liees
+d'abord (ordre deterministe : degre, puis nom, puis identifiant) et annonce dans la barre
+de statut que des personnes ne sont pas dessinees.
+
+**Quand.** En permanence ; c'est la premiere barriere avant toute autre.
+
+**Ce qu'elle coute.** Un tri `O(n log n)` : 4,8 ms mesures a 500 personnes.
+
+**Ce qu'elle ne fait pas.** Elle ne cache pas la coupe : Velvet Galaxy coupait a `maxNodes`
+sans le dire, ce qui laissait croire que le document etait plus petit qu'il n'est.
+
+### Strategie 2. Regroupement par groupe, puis accordeon
+
+**Ce qu'elle fait.** Un noeud par groupe, portant le nombre de personnes et de liens
+internes. Cliquer un noeud de groupe **deplie** ce groupe (les personnes du groupe sont
+affichees seules, sans regroupement), et un bouton ramene a la vue regroupee.
+
+**Quand.** Propose au-dela de `people.aggregate`, jamais impose : regrouper change ce
+qu'on voit, donc la decision revient au lecteur.
+
+**Ce qu'elle coute.** Un parcours des personnes et des liens, lineaire.
+
+**Ce qu'elle ne fait pas.** Elle n'agrege pas par proximite (pas de k-means, pas de
+detection de communaute) : le regroupement suit les groupes **declares**, parce qu'un
+groupe invente par un algorithme serait une interpretation presentee comme un fait.
+
+### Strategie 3. Refus argumente des documents hors plafond
+
+**Ce qu'elle fait.** Un fichier de plus de 8 Mo, de plus de 500 personnes ou de plus de
+2000 liens est refuse **avant l'analyse**, avec un message qui nomme le remede :
+decouper, ou regrouper par groupe.
+
+**Quand.** A l'import et a l'ajout dans l'editeur (le bouton se desactive et dit pourquoi).
+
+**Ce qu'elle coute.** Rien : c'est une comparaison.
+
+**Ce qu'elle ne fait pas.** Elle ne tronque pas en silence. Un document partiel dessine
+sans avertissement serait un mensonge sur ce que contient le fichier.
+
+### Strategie 4. Compression des liens paralleles
+
+**Ce qu'elle fait.** Plusieurs liens entre les memes deux personnes sont dessines une
+seule fois, avec leur nombre (`x3`) ; la direction devient double quand les deux sens
+existent. Le tableau continue de lister chaque lien.
+
+**Quand.** Toujours, au-dela de `relations.soft` comme en dessous : trois traits
+superposes sont deja illisibles sur huit personnes.
+
+**Ce qu'elle coute.** Une passe `O(m)`.
+
+**Ce qu'elle ne fait pas.** Elle ne fusionne pas les types de lien differents dans la
+legende : leurs couleurs restent celles de la legende, seul le trait est partage.
+
+### Strategie 5. Budget d'iterations constant, et calcul differe
+
+**Ce qu'elle fait.** Le nombre d'iterations de la simulation est calcule a partir d'un
+budget de paires (`layout.budget`) : 320 iterations sur un petit document, 160 a 500
+personnes, jamais moins de 80. L'espacement est applique en valeur differee (`useDeferredValue`) :
+le curseur suit le doigt, la disposition se recalcule quand le geste se calme.
+
+**Quand.** En permanence, et a chaque geste sur les reglages.
+
+**Ce qu'elle coute.** Une disposition un peu moins detachee sur les gros documents, ce
+qui est visible dans la mesure : 500 personnes a 160 iterations restent lisibles.
+
+**Ce qu'elle ne fait pas.** Elle ne remplace pas une grille spatiale : au-dela de 500
+personnes, la simulation resterait `O(n^2)`. Voir la section 9.
+
+## 9. Ce que ce document ne resout pas
 
 - **La disposition automatique parfaite** : une simulation de forces donne une image
   lisible, pas une image juste. Le placement manuel existe pour cette raison.
-- **Les documents tres grands** : au-dela de quelques centaines de personnes, la toile
-  demande une grille spatiale et une indexation des liens ; ce n'est pas fait.
+- **Les documents tres grands** : au-dela de 500 personnes, la toile demanderait une
+  grille spatiale (Barnes-Hut) et une indexation des liens ; le plafond dur est donc un
+  refus, pas une performance. C'est un choix : une carte de 5000 personnes ne se lit pas,
+  elle se filtre.
 - **L'edition des liens par glisser** entre deux noeuds : l'ajout passe par le formulaire.
 - **L'accessibilite complete de la toile** : la vue tableau et la liste de selection
   donnent les memes donnees et les memes actions sans canvas, mais une description

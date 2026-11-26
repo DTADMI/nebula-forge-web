@@ -1,4 +1,5 @@
-import type { Positions } from "./layout";
+import { fitZoom, type Positions } from "./layout";
+import { limit } from "./limits";
 import { drawScene } from "./render";
 import type { ResolvedDocument } from "./schema";
 
@@ -11,8 +12,8 @@ import type { ResolvedDocument } from "./schema";
  * un mensonge silencieux, pas un detail d'ergonomie.
  */
 
-export const EXPORT_WIDTH = 2000;
-export const EXPORT_HEIGHT = 1250;
+export const EXPORT_WIDTH = limit("export.width");
+export const EXPORT_HEIGHT = limit("export.height");
 
 export function downloadBlob(filename: string, blob: Blob): void {
   const url = URL.createObjectURL(blob);
@@ -57,7 +58,9 @@ export async function renderImageBlob(
     width: EXPORT_WIDTH,
     height: EXPORT_HEIGHT,
     rotation: options.rotation,
-    zoom: 1,
+    // Sans ajustement, un export a zoom 1 coupait la moitie des noeuds d'un
+    // document etale : l'image ne montrait pas ce que l'ecran montrait.
+    zoom: fitZoom(options.positions, EXPORT_WIDTH, EXPORT_HEIGHT),
     showLabels: options.showLabels,
     showLegend: options.showLegend,
     background: options.background,

@@ -1,4 +1,5 @@
 import { nodeRadiusFor, project, type Positions, type Rotation } from "./layout";
+import { PEOPLE_AGGREGATE } from "./limits";
 import type { ResolvedDocument, ResolvedPerson, ResolvedRelation } from "./schema";
 
 /**
@@ -15,13 +16,15 @@ import type { ResolvedDocument, ResolvedPerson, ResolvedRelation } from "./schem
 export interface MapFilters {
   /** Recherche libre : nom, sous-titre, groupe, identifiant, notes. */
   query: string;
+  /** Groupe isole (accordéon) : vide = tous les groupes. */
+  group: string;
   /** Personnes masquees explicitement par la personne qui regarde. */
   hiddenPeople: string[];
   /** Types de lien decoches dans le panneau de filtres. */
   hiddenKinds: string[];
 }
 
-export const EMPTY_FILTERS: MapFilters = { query: "", hiddenPeople: [], hiddenKinds: [] };
+export const EMPTY_FILTERS: MapFilters = { query: "", group: "", hiddenPeople: [], hiddenKinds: [] };
 
 export interface FilteredMap {
   people: ResolvedPerson[];
@@ -54,7 +57,10 @@ export function filterMap(document: ResolvedDocument, filters: MapFilters): Filt
   const hiddenKinds = new Set(filters.hiddenKinds);
 
   const people = document.people.filter(
-    (person) => !hiddenPeople.has(person.id) && matchesQuery(person, query)
+    (person) =>
+      !hiddenPeople.has(person.id) &&
+      (!filters.group || person.group === filters.group) &&
+      matchesQuery(person, query)
   );
   const allowed = new Set(people.map((person) => person.id));
 
@@ -289,4 +295,108 @@ export function groupOptions(document: ResolvedDocument): Array<{ id: string; la
     });
   }
   return [...options.values()].sort((left, right) => left.label.localeCompare(right.label));
+}
+
+/**
+ * Compression des liens paralleles.
+ *
+ * Deux personnes reliees trois fois produisaient trois traits superposes : le
+ * lecteur en voyait un, et croyait donc a un seul lien. Ici un seul trait est
+ * dessine, porte le nombre, et la direction devient double quand les deux sens
+ * existent. Le TABLEAU continue de lister chaque lien : la compression est un
+ * choix de dessin, pas une perte de donnee.
+ */
+export function mergeParallelRelations(relations: ResolvedRelation[]): ResolvedRelation[] {
+  const merged = new Map<string, ResolvedRelation>();
+  for (const relation of relations) {
+    const key =
+      relation.from < relation.to ? `${relation.from}|${relation.to}` : `${relation.to}|${relation.from}`;
+    const existing = merged.get(key);
+    if (!existing) {
+      merged.set(key, { ...relation, parallel: 1 });
+      continue;
+    }
+    existing.parallel = (existing.parallel ?? 1) + 1;
+    if (relation.from !== existing.from) existing.direction = "both";
+    if (relation.label !== existing.label) existing.label = undefined;
+  }
+  return [...merged.values()];
+}
+
+/**
+ * Regroupement par groupe (compaction) : un noeud par groupe, avec le nombre de
+ * personnes et de liens internes.
+ *
+ * POURQUOI CETTE STRATEGIE PLUTOT QUE PLUS DE ZOOM
+ * Au-dela d'une soixantaine de noeuds, une toile ne se lit plus : les noms se
+ * chevauchent et la structure devient un nuage. Regrouper ne cache rien - le
+ * nombre de personnes et de liens internes est ecrit sur le noeud - et rend la
+ * structure lisible en un coup d'oeil. Le detail revient par l'accordéon (isoler
+ * un groupe), pas par un zoom supplementaire.
+ */
+export function aggregateByGroup(document: ResolvedDocument): ResolvedDocument {
+  const legendOf = (groupId: string) =>
+    document.legend.entries.find((entry) => entry.id === groupId && entry.scope === "group");
+
+  const counts = new Map<string, { people: number; internal: number }>();
+  const groupIdOf = new Map<string, string>();
+  for (const person of document.people) {
+    if (!person.group) continue;
+    const id = `group:${person.group}`;
+    groupIdOf.set(person.id, id);
+    const current = counts.get(id) ?? { people: 0, internal: 0 };
+    current.people += 1;
+    counts.set(id, current);
+  }
+  for (const relation of document.relations) {
+    const from = groupIdOf.get(relation.from);
+    const to = groupIdOf.get(relation.to);
+    if (from && from === to) {
+      const current = counts.get(from);
+      if (current) current.internal += 1;
+    }
+  }
+
+  const people: ResolvedPerson[] = [];
+  for (const [id, count] of counts) {
+    const groupId = id.slice("group:".length);
+    const entry = legendOf(groupId);
+    people.push({
+      id,
+      // Le nombre est dans le NOM, pas seulement dans le sous-titre : au zoom
+      // d'ajustement d'un document regroupe, les sous-titres sont masques et le
+      // noeud ne dirait plus combien de personnes il represente.
+      name: `${entry?.label ?? groupId} (${count.people})`,
+      subtitle: `${count.people} personnes, ${count.internal} liens internes`,
+      group: groupId,
+      color: entry?.color ?? "#64748b",
+      shape: entry?.shape ?? "circle",
+      labelStyle: { family: "system-ui, sans-serif", size: 14, weight: "bold", italic: false, color: "#111827" },
+    });
+  }
+  for (const person of document.people) {
+    if (!person.group) people.push(person);
+  }
+
+  const relations: ResolvedRelation[] = [];
+  for (const relation of document.relations) {
+    const from = groupIdOf.get(relation.from) ?? relation.from;
+    const to = groupIdOf.get(relation.to) ?? relation.to;
+    if (from === to) continue; // lien interne : compte sur le noeud, pas dessine
+    relations.push({ ...relation, from, to });
+  }
+
+  return {
+    title: document.title,
+    subtitle: document.subtitle,
+    root: document.root ? groupIdOf.get(document.root) : undefined,
+    people,
+    relations: mergeParallelRelations(relations),
+    legend: document.legend,
+  };
+}
+
+/** Vrai quand le document merite de proposer le regroupement. */
+export function shouldSuggestAggregation(peopleCount: number): boolean {
+  return peopleCount > PEOPLE_AGGREGATE;
 }

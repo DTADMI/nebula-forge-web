@@ -4,6 +4,7 @@ import { nodeRadiusFor, project } from "../../lib/cartographie/layout";
 import { resolveDocument } from "../../lib/cartographie/schema";
 import {
   EMPTY_FILTERS,
+  aggregateByGroup,
   computeStats,
   filterMap,
   groupOptions,
@@ -11,8 +12,10 @@ import {
   hitTestRelation,
   kindOptions,
   limitMap,
+  mergeParallelRelations,
   neighbourhood,
   normalize,
+  shouldSuggestAggregation,
 } from "../../lib/cartographie/view";
 
 /**
@@ -213,5 +216,109 @@ describe("test de survol", () => {
     expect(
       hitTestRelation({ ...base, point: { x: from.x, y: from.y } }, document.relations)
     ).toBeNull();
+  });
+});
+
+describe("compression des liens paralleles", () => {
+  const base = { color: "#000", lineStyle: "solid" as const, direction: "forward" as const, weight: 1 };
+
+  it("dessine un seul trait pour deux liens de meme sens, avec leur nombre", () => {
+    const merged = mergeParallelRelations([
+      { ...base, from: "a", to: "b", label: "mere de" },
+      { ...base, from: "a", to: "b", label: "mere de" },
+    ]);
+
+    expect(merged).toHaveLength(1);
+    expect(merged[0].parallel).toBe(2);
+    expect(merged[0].label).toBe("mere de");
+  });
+
+  it("rend la direction double quand les deux sens existent", () => {
+    const merged = mergeParallelRelations([
+      { ...base, from: "a", to: "b" },
+      { ...base, from: "b", to: "a" },
+    ]);
+
+    expect(merged).toHaveLength(1);
+    expect(merged[0].direction).toBe("both");
+  });
+
+  it("efface le libelle quand les liens ne disent pas la meme chose", () => {
+    const merged = mergeParallelRelations([
+      { ...base, from: "a", to: "b", label: "mere de" },
+      { ...base, from: "a", to: "b", label: "tutrice" },
+    ]);
+
+    // Deux libelles differents ne peuvent pas tenir sur un seul trait : on garde le
+    // nombre et on laisse le tableau dire le detail.
+    expect(merged[0].parallel).toBe(2);
+    expect(merged[0].label).toBeUndefined();
+  });
+
+  it("laisse intacts les liens qui ne partagent pas leurs extremites", () => {
+    const merged = mergeParallelRelations([
+      { ...base, from: "a", to: "b" },
+      { ...base, from: "a", to: "c" },
+    ]);
+
+    expect(merged).toHaveLength(2);
+  });
+});
+
+describe("regroupement par groupe", () => {
+  const aggregated = aggregateByGroup(document);
+
+  it("remplace les personnes groupees par un noeud par groupe", () => {
+    expect(aggregated.people.map((person) => person.id).sort()).toEqual([
+      "group:disparus",
+      "group:vivants",
+    ]);
+  });
+
+  it("ecrit sur le noeud le nombre de personnes et de liens internes", () => {
+    const vivants = aggregated.people.find((person) => person.id === "group:vivants");
+    const disparus = aggregated.people.find((person) => person.id === "group:disparus");
+
+    expect(vivants?.name).toBe("Vivants (2)");
+    expect(vivants?.subtitle).toBe("2 personnes, 1 liens internes");
+    expect(disparus?.subtitle).toBe("2 personnes, 1 liens internes");
+  });
+
+  it("ne dessine aucun lien interne, et compresse les liens entre groupes", () => {
+    expect(aggregated.relations).toHaveLength(1);
+    expect(aggregated.relations[0].from).not.toBe(aggregated.relations[0].to);
+    expect(aggregated.relations[0].parallel).toBe(2);
+  });
+
+  it("garde les personnes sans groupe telles quelles", () => {
+    const { document: withOrphan } = resolveDocument({
+      people: [
+        { id: "a", name: "Ada", group: "g1" },
+        { id: "b", name: "Bruno" },
+      ],
+      relations: [{ from: "a", to: "b" }],
+    });
+    const result = aggregateByGroup(withOrphan);
+
+    expect(result.people.map((person) => person.id).sort()).toEqual(["b", "group:g1"]);
+    expect(result.relations).toHaveLength(1);
+  });
+
+  it("propose le regroupement seulement au-dela du seuil", () => {
+    expect(shouldSuggestAggregation(20)).toBe(false);
+    expect(shouldSuggestAggregation(200)).toBe(true);
+  });
+});
+
+describe("filtre de groupe (accordeon)", () => {
+  it("isole les personnes d'un groupe", () => {
+    const filtered = filterMap(document, { ...EMPTY_FILTERS, group: "vivants" });
+
+    expect(filtered.people.map((person) => person.id).sort()).toEqual(["elise", "farid"]);
+    expect(filtered.relations).toHaveLength(1); // elise -> farid
+  });
+
+  it("sans groupe choisi, tout le monde reste visible", () => {
+    expect(filterMap(document, EMPTY_FILTERS).people).toHaveLength(4);
   });
 });

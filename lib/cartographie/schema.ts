@@ -1,5 +1,7 @@
 import { z } from "zod";
 
+import { PEOPLE_HARD, RELATIONS_HARD } from "./limits";
+
 /**
  * Modele de donnees du visualiseur relationnel.
  *
@@ -36,9 +38,6 @@ export const PALETTE = [
   "#a16207",
   "#4b5563",
 ] as const;
-
-export const MAX_PEOPLE = 500;
-export const MAX_RELATIONS = 2000;
 
 export const DEFAULT_LABEL_STYLE: ResolvedTextStyle = {
   family: "system-ui, sans-serif",
@@ -86,6 +85,8 @@ export interface ResolvedRelation {
   lineStyle: LineStyle;
   direction: Direction;
   weight: number;
+  /** Nombre de liens d'origine representes par ce trait (compression des liens paralleles). */
+  parallel?: number;
 }
 
 export interface ResolvedDocument {
@@ -160,8 +161,8 @@ export const documentSchema = z.object({
       entries: z.array(legendEntrySchema).max(120).default([]),
     })
     .optional(),
-  people: z.array(personSchema).min(1).max(MAX_PEOPLE),
-  relations: z.array(relationSchema).max(MAX_RELATIONS).default([]),
+  people: z.array(personSchema).min(1).max(PEOPLE_HARD),
+  relations: z.array(relationSchema).max(RELATIONS_HARD).default([]),
 });
 
 export type CartographieDocumentInput = z.input<typeof documentSchema>;
@@ -219,6 +220,30 @@ export const SAMPLE_DOCUMENT: CartographieDocumentInput = {
  */
 export function resolveDocument(raw: unknown): ResolveResult {
   const problems: string[] = [];
+
+  // Les plafonds sont verifies AVANT zod : « Too big: expected array to have <=500
+  // items » ne dit pas quoi faire, et un document refuse laissait une carte vide
+  // sans explication. Ici le refus est argumente et nomme le remede.
+  const candidate = raw as { people?: unknown; relations?: unknown } | null;
+  const peopleCount = Array.isArray(candidate?.people) ? candidate.people.length : 0;
+  const relationCount = Array.isArray(candidate?.relations) ? candidate.relations.length : 0;
+  if (peopleCount > PEOPLE_HARD) {
+    problems.push(
+      `personnes : ${peopleCount} trouvees, ${PEOPLE_HARD} au maximum. Decoupez le document, ou regroupez les personnes par groupe avant d'importer.`
+    );
+  }
+  if (relationCount > RELATIONS_HARD) {
+    problems.push(
+      `liens : ${relationCount} trouves, ${RELATIONS_HARD} au maximum. Retirez les liens redondants, ou regroupez les personnes par groupe.`
+    );
+  }
+  if (problems.length > 0) {
+    return {
+      document: { title: "", people: [], relations: [], legend: { title: "", entries: [] } },
+      problems,
+    };
+  }
+
   const parsed = documentSchema.safeParse(raw);
 
   if (!parsed.success) {
