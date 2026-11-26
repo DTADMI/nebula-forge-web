@@ -37,7 +37,7 @@ La première source d'erreur est la question elle-même, et elle est massive.
 
 **Le « ne sait pas ».** Si on ne l'offre pas, les gens répondent quand même, et ils répondent au hasard. Si on l'offre, une partie des réponses disparaît. Le même échantillon peut donc produire deux « opinions » différentes selon que l'option existe ou non.
 
-**Mauvaise pratique.** Poser « approuvez-vous la réforme ? » sans dire de quelle réforme on parle, ou demander « êtes-vous satisfait de la situation du pays ? » juste après une question sur le chômage. Dans les deux cas, la réponse dépend de ce qui a été dit avant, et le sondage ne le signale pas.
+**Mauvaise pratique.** Poser « approuvez-vous la réforme ? » sans dire de quelle réforme on parle, ou demander « êtes-vous satisfait de la situation du pays ? » juste après une question sur le chômage. Dans les deux cas, la réponse dépend de ce qui a été dit avant, et le sondage ne le signale pas. Un exemple classique d'effet d'ordre : demander « êtes-vous satisfait de la situation du pays ? » avant « êtes-vous satisfait du gouvernement ? » ne mesure pas la même chose que l'inverse, parce que la première question cadre la seconde.
 
 ## 3. Le contexte : mode, enquêteur, mise en scène
 
@@ -69,7 +69,47 @@ La deuxième source d'erreur est l'échantillon, et elle est structurelle.
 
 **Mauvaise pratique.** Un panel en ligne volontaire, présenté comme représentatif, sans mention du taux de réponse ni du filtre appliqué. Et un institut qui change de filtre entre deux vagues sans le dire : la variation mesurée peut venir du filtre, pas de l'opinion.
 
-## 5. L'opinion existe-t-elle ? Non-attitudes et réponses construites
+## 5. Le marché du sondage : répondants professionnels, fraude, multi-profils
+
+Un panel en ligne n'est pas seulement un échantillon : c'est un **marché**. Des personnes s'inscrivent pour être payées à la réponse, parfois quelques centimes, parfois quelques euros. Certaines en font une activité, et répondent à tout ce qui passe.
+
+Trois problèmes en découlent.
+
+**Le répondant professionnel.** Une étude de Porter et ses collègues (2019) sur l'usage des panels en ligne dans la recherche en gestion constate que 14,3 % des articles empiriques de leur corpus de 2017 utilisent des données de panel, que beaucoup ne le signalent pas clairement, et que les travailleurs sont souvent payés sous le salaire minimum. Le répondant professionnel connaît les questions, devine les attentes, et produit des réponses lisses, peu informatives.
+
+**La fraude et les faux profils.** Une revue de littérature de NORC rapporte que Konstan et ses collègues ont trouvé en 2005 que **11 %** des réponses d'une enquête sur les comportements sexuels étaient frauduleuses, et que retirer ces réponses changeait la significativité des résultats. Des travaux plus récents rapportent des taux plus élevés. Un même individu peut s'inscrire sous plusieurs profils (une femme de 35 ans, un homme de 60 ans, un étudiant) pour multiplier les récompenses, et des fermes de clics ou des bots automatisent la production de réponses.
+
+**L'ampleur du problème.** Un document de Kantar indique que les chercheurs écartent en moyenne **38 %** des données de panel pour des raisons de qualité, et qu'un client a retourné **70 %** des données d'un fournisseur. Ce ne sont pas des cas marginaux : c'est une partie du marché.
+
+**Mauvaise pratique.** Un institut qui accepte des réponses sans vérification d'identité, sans contrôle de cohérence, sans mesure du temps de réponse, et qui présente ensuite son panel comme « représentatif de la population ». La représentativité n'est pas une propriété du panel : c'est une propriété de la procédure, et elle se vérifie.
+
+## 6. Le mensonge du répondant
+
+Le répondant n'est pas un instrument de mesure passif. Il peut se tromper, et il peut mentir.
+
+**La sur-déclaration de participation.** Les enquêtes post-électorales surestiment systématiquement la participation : les personnes qui votent répondent plus volontiers, et celles qui ne votent pas préfèrent dire qu'elles votent. Une enquête qui annonce 80 % de participation là où le taux réel est de 60 % ne mesure pas seulement le vote : elle mesure aussi la désirabilité du vote.
+
+**La désirabilité sociale.** Les gens sur-déclarent ce qui est valorisé (lire, donner, voter) et sous-déclarent ce qui est stigmatisé (ne pas voter, consommer certains médias, avoir certaines opinions). Le « shy Tory » britannique et l'« effet Bradley » états-unien sont des variantes de ce mécanisme, contestées mais documentées dans certains cas.
+
+**Le vote caché.** Un électeur peut refuser de dire son vote à un enquêteur, ou donner une réponse qu'il juge socialement acceptable. Ce n'est pas de la mauvaise foi : c'est un comportement normal face à une question intime.
+
+**Mauvaise pratique.** Traiter une réponse déclarée comme un vote observé, et conclure d'une enquête post-électorale que « la participation est en hausse » alors que l'échantillon sur-représente les votants.
+
+## 7. Le biais de sélection et l'électorat
+
+La question n'est pas seulement « qui répond », c'est « à quel électorat ces répondants ressemblent ».
+
+**La couverture.** Les panels en ligne sous-représentent les femmes, les personnes âgées et les non-diplômés, et une analyse citée par Gideon (2012) conclut que la pondération statistique ne suffit pas à corriger ce biais. Le problème n'est pas la taille de l'échantillon : c'est sa **composition**.
+
+**La non-réponse.** En 1936, les sondages avaient trop de hauts revenus. En 2016, ils avaient trop peu de blancs non diplômés qui répondent au téléphone. G. Elliott Morris a rappelé en 2026 que c'est le même problème, sous des formes différentes : les non-répondants diffèrent des répondants.
+
+**Le filtre des « électeurs probables ».** Le choix du filtre peut déplacer un résultat de **plus de 5 points**, généralement en faveur des républicains aux États-Unis, parce que les jeunes et les électeurs occasionnels sont plus souvent exclus (AAPOR, 2021). Le même sondage, avec deux filtres différents, produit deux élections différentes.
+
+**L'adéquation des catégories.** Les instituts pondèrent selon l'âge, le sexe, la région, le diplôme, le vote antérieur. Mais ces catégories ne captent ni la classe, ni la race, ni les habitudes de vote, ni la confiance dans les institutions. Un panel où 60 % des répondants ont un diplôme universitaire, dans une population qui en compte 30 %, reste biaisé même après redressement.
+
+**Mauvaise pratique.** Présenter un panel en ligne comme « représentatif » sans publier sa composition, et comparer ses résultats à ceux d'un échantillon aléatoire sans dire que les deux instruments ne mesurent pas la même population.
+
+## 8. L'opinion existe-t-elle ? Non-attitudes et réponses construites
 
 Voici la critique la plus profonde, et elle vient de la science politique.
 
@@ -83,7 +123,7 @@ George Bishop, dans *The Illusion of Public Opinion* (2005), en a tiré une cons
 
 Il ne faut pas exagérer. Les gens ont des opinions sur ce qui les concerne, et les élections produisent des choix stables. Mais la stabilité est une **hypothèse à tester**, pas une prémisse. Un sondage qui ne teste pas la stabilité de ses réponses, par un panel ou par une répétition, ne peut pas prétendre avoir mesuré une intention.
 
-## 6. La marge d'erreur, mal comprise
+## 9. La marge d'erreur, mal comprise
 
 La marge d'erreur est l'objet le plus mal utilisé du débat public.
 
@@ -99,7 +139,7 @@ Trois conséquences, et elles sont systématiquement ignorées.
 
 **Mauvaise pratique.** Titrer « X en tête » sur un écart de deux points, alors que l'écart est à l'intérieur de la marge. Et comparer deux sondages de deux instituts différents sans dire que leurs marges et leurs méthodes diffèrent.
 
-## 7. Les effets politiques
+## 10. Les effets politiques
 
 Un sondage n'est pas seulement un thermomètre. Il peut changer le comportement qu'il mesure.
 
@@ -113,7 +153,7 @@ Un sondage n'est pas seulement un thermomètre. Il peut changer le comportement 
 
 **Mauvaise pratique.** Publier, la veille du vote, un sondage qui « montre » qu'un camp ne peut plus gagner. Le sondage ne mesure pas seulement une intention : il décourage ceux qui auraient voté pour ce camp, et il fabrique le résultat qu'il annonce.
 
-## 8. Le journalisme de course
+## 11. Le journalisme de course
 
 Le problème n'est pas seulement le sondage : c'est l'usage qu'en font les médias.
 
@@ -123,7 +163,7 @@ Le résultat est une déformation du débat : les enjeux qui ne se prêtent pas 
 
 **Mauvaise pratique.** Consacrer un article à la « remontée » d'un candidat dans les sondages, et un paragraphe à son programme. Ou interviewer un candidat uniquement sur sa stratégie, jamais sur ses mesures.
 
-## 9. Les erreurs célèbres
+## 12. Les erreurs célèbres
 
 Les cas sont nombreux, et ils ont chacun une leçon.
 
@@ -150,7 +190,7 @@ Les cas sont nombreux, et ils ont chacun une leçon.
 | Royaume-Uni | 2015 | Parlement sans majorité | Majorité conservatrice | Mouvement tardif non capté |
 | Canada | plusieurs scrutins | Sous-estimation des conservateurs | Écarts réels | Biais et effet des tiers partis |
 
-## 10. Herding, effets de maison et agrégateurs
+## 13. Herding, effets de maison et agrégateurs
 
 Un phénomène moins connu : le **herding**, ou comportement de troupeau.
 
@@ -162,7 +202,7 @@ Chaque institut a aussi ses **effets de maison** : une méthode, un redressement
 
 Les agrégateurs corrigent en partie ces effets, mais ils ajoutent le leur : la moyenne de sondages biaisés reste biaisée, et un modèle qui pondère mal produit une fausse précision.
 
-## 11. La régulation
+## 14. La régulation
 
 Les pays encadrent les sondages de façons très différentes.
 
@@ -176,7 +216,7 @@ Les pays encadrent les sondages de façons très différentes.
 
 **Manipulation documentée.** En 2000, lors de la primaire républicaine de Caroline du Sud, des appels présentés comme des sondages demandent aux électeurs s'ils seraient « plus ou moins susceptibles de voter pour John McCain s'ils savaient qu'il avait eu un enfant illégitime avec une femme noire ». L'affirmation est fausse, et elle vise la fille adoptive des McCain, née au Bangladesh. Ce n'est pas un sondage : c'est un push poll, c'est-à-dire de la communication politique déguisée en mesure.
 
-## 12. Comment évaluer un sondage au cas par cas
+## 15. Comment évaluer un sondage au cas par cas
 
 La conclusion méthodologique est une grille, et elle doit être appliquée à chaque sondage, pas à « la science » en général.
 
@@ -200,7 +240,7 @@ La conclusion méthodologique est une grille, et elle doit être appliquée à c
 
 **Dix. Que dit le sondage, et que dit le commentaire ?** La distinction est souvent la plus utile.
 
-## 13. Un contre-outil : Pollbuster
+## 16. Un contre-outil : Pollbuster
 
 La Brèche a mis en ligne **Pollbuster** (pollbuster.fr), un outil gratuit qui analyse les sondages de la présidentielle française de 2027. Le principe est simple, et il est cohérent avec la critique de cet article : comparer les intentions publiées à ce que l'on a observé lors des élections de 2002 à 2022, et à un modèle « Pollbuster », puis signaler des anomalies. Le site mentionne trois exemples : un vote inhabituel selon la catégorie sociale, un score jamais atteint dans le passé, et un total supérieur à 100 %.
 
@@ -210,7 +250,7 @@ Ses limites. C'est un outil **militant**, produit par une organisation qui a une
 
 Ce qu'il confirme, et c'est l'essentiel : la remise en question des prémisses n'est pas une position de principe. Elle peut devenir une méthode, avec des chiffres, des sources et des vérifications. C'est en cela que l'outil est utile, même à ceux qui n'en partagent pas les conclusions.
 
-## 14. Ce que ce texte ne résout pas
+## 17. Ce que ce texte ne résout pas
 
 Je n'ai pas mesuré la qualité des instituts : cela demanderait des données sur leurs méthodes, et elles ne sont pas toutes publiques.
 
@@ -246,4 +286,4 @@ Un sondage dit ce que les gens déclarent ; un simulateur dit ce qu'une mesure f
 > - [Notre programme en détail](/blog/programme-detail-multi-partis).
 > - Le [glossaire](/glossaire) pour les notions de marge d'erreur, d'échantillon et de biais.
 
-**Sources** : « [Opinion poll](https://en.wikipedia.org/wiki/Opinion_poll) », Wikipédia (consulté le 26 novembre 2026) · « [2015 United Kingdom general election](https://en.wikipedia.org/wiki/2015_United_Kingdom_general_election) », Wikipédia · Commission des sondages (France), [rapport 2002](https://www.commission-des-sondages.fr/hist/pdf/2002.pdf) · « [Les élections présidentielles de 2002 : les sondages se sont-ils trompés ?](https://www.jstor.org/stable/24311410) », Revue française de science politique · Pew Research Center, « [Confronting 2016 and 2020 Polling Limitations](https://www.pewresearch.org/methods/2021/04/08/confronting-2016-and-2020-polling-limitations/) », 2021 · « [Why did the Brazil election pollsters get Bolsonaro's vote so wrong?](https://www.theguardian.com/world/2022/oct/03/why-did-the-brazil-election-pollsters-get-bolsonaros-vote-so-wrong) », The Guardian, 2022 · Howard Schuman et Stanley Presser, Questions and Answers in Attitude Surveys, Academic Press, 1981 · Roger Tourangeau, Lance Rips et Kenneth Rasinski, The Psychology of Survey Response, Cambridge University Press, 2000 · Philip Converse, « The Nature of Belief Systems in Mass Publics », 1964 · John Zaller, The Nature and Origins of Mass Opinion, Cambridge University Press, 1992 · George Bishop, The Illusion of Public Opinion, Rowman & Littlefield, 2005 · Robert Groves et Lars Lyberg, « Total Survey Error: Past, Present, and Future », Public Opinion Quarterly, 2010 · Amos Tversky et Daniel Kahneman, « The Framing of Decisions and the Psychology of Choice », Science, 1981 · « [Metallic Metals Act](https://en.wikipedia.org/wiki/Metallic_Metals_Act) », Wikipédia (loi fictive, 1947, 70 % d'avis) · George Bishop et al., « Pseudo-Opinions on Public Affairs », Public Opinion Quarterly, 1980 ([JSTOR](https://www.jstor.org/stable/pdf/2748428.pdf)) · ABC News, « [A History of Political Dirty Tricks in South Carolina](https://abcnews.com/Politics/history-political-dirty-tricks-south-carolina/story?id=36864946) », 2016 (push poll de 2000) · Paul Lazarsfeld, Bernard Berelson et Hazel Gaudet, The People's Choice, 1944 · Elisabeth Noelle-Neumann, « The Spiral of Silence », Journal of Communication, 1974 · Loi française du 19 juillet 1977 · Loi électorale du Canada · American Association for Public Opinion Research, code de déontologie.
+**Sources** : « [Opinion poll](https://en.wikipedia.org/wiki/Opinion_poll) », Wikipédia (consulté le 26 novembre 2026) · « [2015 United Kingdom general election](https://en.wikipedia.org/wiki/2015_United_Kingdom_general_election) », Wikipédia · Commission des sondages (France), [rapport 2002](https://www.commission-des-sondages.fr/hist/pdf/2002.pdf) · « [Les élections présidentielles de 2002 : les sondages se sont-ils trompés ?](https://www.jstor.org/stable/24311410) », Revue française de science politique · Pew Research Center, « [Confronting 2016 and 2020 Polling Limitations](https://www.pewresearch.org/methods/2021/04/08/confronting-2016-and-2020-polling-limitations/) », 2021 · « [Why did the Brazil election pollsters get Bolsonaro's vote so wrong?](https://www.theguardian.com/world/2022/oct/03/why-did-the-brazil-election-pollsters-get-bolsonaros-vote-so-wrong) », The Guardian, 2022 · Howard Schuman et Stanley Presser, Questions and Answers in Attitude Surveys, Academic Press, 1981 · Roger Tourangeau, Lance Rips et Kenneth Rasinski, The Psychology of Survey Response, Cambridge University Press, 2000 · Philip Converse, « The Nature of Belief Systems in Mass Publics », 1964 · John Zaller, The Nature and Origins of Mass Opinion, Cambridge University Press, 1992 · George Bishop, The Illusion of Public Opinion, Rowman & Littlefield, 2005 · Robert Groves et Lars Lyberg, « Total Survey Error: Past, Present, and Future », Public Opinion Quarterly, 2010 · Amos Tversky et Daniel Kahneman, « The Framing of Decisions and the Psychology of Choice », Science, 1981 · Christopher Porter et al., « The Use of Online Panel Data in Management Research », Journal of Management, 2019 · Joseph Konstan et al., cité dans NORC, « [Fraudulent respondents and bots in nonprobability surveys](https://www.norc.org/content/dam/norc-org/pdf2026/cpss-research-brief-fraud-lit-review.pdf) », 2026 · Kantar, « [Defending Data Integrity](https://www.kantar.com/campaigns/pf/the-state-of-online-research-panels) » · AAPOR, « [Data Quality Metrics for Online Samples](https://aapor.org/wp-content/uploads/2023/02/Task-Force-Report-FINAL.pdf) », 2023 · AAPOR, « [Revisiting Likely Voter Model](https://aapor.org/wp-content/uploads/2023/03/Likely_Voter_2021-1-Masahiko-Aida.pdf) », 2021 · Lior Gideon, Handbook of Survey Methodology for the Social Sciences, Springer, 2012 · G. Elliott Morris, « [If the polls end up missing, this may have been our early warning sign](https://www.gelliottmorris.com/p/2026-10-06-survey-effort-nonresponse) », 2026 · « [Metallic Metals Act](https://en.wikipedia.org/wiki/Metallic_Metals_Act) », Wikipédia (loi fictive, 1947, 70 % d'avis) · George Bishop et al., « Pseudo-Opinions on Public Affairs », Public Opinion Quarterly, 1980 ([JSTOR](https://www.jstor.org/stable/pdf/2748428.pdf)) · ABC News, « [A History of Political Dirty Tricks in South Carolina](https://abcnews.com/Politics/history-political-dirty-tricks-south-carolina/story?id=36864946) », 2016 (push poll de 2000) · Paul Lazarsfeld, Bernard Berelson et Hazel Gaudet, The People's Choice, 1944 · Elisabeth Noelle-Neumann, « The Spiral of Silence », Journal of Communication, 1974 · Loi française du 19 juillet 1977 · Loi électorale du Canada · American Association for Public Opinion Research, code de déontologie.

@@ -37,7 +37,7 @@ The first source of error is the question itself, and it is massive.
 
 **"Don't know".** If it is not offered, people answer anyway, and they answer at random. If it is offered, part of the answers disappears. The same sample can therefore produce two different "opinions" depending on whether the option exists.
 
-**Bad practice.** Asking "do you approve of the reform?" without saying which reform, or asking "are you satisfied with the state of the country?" right after a question on unemployment. In both cases, the answer depends on what was said before, and the poll does not say so.
+**Bad practice.** Asking "do you approve of the reform?" without saying which reform, or asking "are you satisfied with the state of the country?" right after a question on unemployment. In both cases, the answer depends on what was said before, and the poll does not say so. A classic example of order effect: asking "are you satisfied with the state of the country?" before "are you satisfied with the government?" does not measure the same thing as the reverse, because the first question frames the second.
 
 ## 3. Context: mode, interviewer, staging
 
@@ -69,7 +69,47 @@ The second source of error is the sample, and it is structural.
 
 **Bad practice.** A voluntary online panel presented as representative, without mentioning the response rate or the screen applied. And an institute that changes its screen between two waves without saying so: the measured variation may come from the screen, not from opinion.
 
-## 5. Does opinion exist? Non-attitudes and constructed answers
+## 5. The polling market: professional respondents, fraud, multiple profiles
+
+An online panel is not only a sample: it is a **market**. People sign up to be paid per answer, sometimes a few cents, sometimes a few euros. Some make it an activity, and answer everything that comes.
+
+Three problems follow.
+
+**The professional respondent.** A study by Porter and his colleagues (2019) on the use of online panels in management research finds that 14.3% of the empirical articles in their 2017 corpus use panel data, that many do not clearly report it, and that workers are often paid below the minimum wage. The professional respondent knows the questions, guesses the expectations, and produces smooth, uninformative answers.
+
+**Fraud and fake profiles.** A NORC literature review reports that Konstan and his colleagues found in 2005 that **11%** of responses in a sexual behaviour survey were fraudulent, and that removing those responses changed the significance of the results. More recent work reports higher rates. The same individual can sign up under several profiles (a 35-year-old woman, a 60-year-old man, a student) to multiply rewards, and click farms or bots automate the production of answers.
+
+**The scale of the problem.** A Kantar document indicates that researchers discard on average **38%** of panel data for quality reasons, and that one client returned **70%** of the data from a provider. These are not marginal cases: they are part of the market.
+
+**Bad practice.** An institute that accepts answers without identity checks, without consistency controls, without measuring response time, and then presents its panel as "representative of the population". Representativeness is not a property of the panel: it is a property of the procedure, and it must be verified.
+
+## 6. The respondent's lie
+
+The respondent is not a passive measuring instrument. They can be mistaken, and they can lie.
+
+**Overreporting turnout.** Post-election surveys systematically overstate turnout: people who vote answer more readily, and those who do not vote prefer to say they do. A survey announcing 80% turnout where the real rate is 60% does not only measure the vote: it also measures the desirability of voting.
+
+**Social desirability.** People overreport what is valued (reading, giving, voting) and underreport what is stigmatised (not voting, consuming certain media, holding certain opinions). The British "shy Tory" and the American "Bradley effect" are variants of this mechanism, contested but documented in some cases.
+
+**The hidden vote.** A voter may refuse to tell an interviewer their vote, or give an answer they consider socially acceptable. This is not bad faith: it is normal behaviour in the face of an intimate question.
+
+**Bad practice.** Treating a declared answer as an observed vote, and concluding from a post-election survey that "turnout is rising" when the sample overrepresents voters.
+
+## 7. Selection bias and the electorate
+
+The question is not only "who answers", it is "which electorate these respondents resemble".
+
+**Coverage.** Online panels underrepresent women, older people and the non-educated, and an analysis cited by Gideon (2012) concludes that statistical weighting does not suffice to correct this bias. The problem is not the size of the sample: it is its **composition**.
+
+**Non-response.** In 1936, polls had too many high-income respondents. In 2016, they had too few non-college-educated whites answering the phone. G. Elliott Morris recalled in 2026 that it is the same problem, in different forms: non-respondents differ from respondents.
+
+**The "likely voter" screen.** The choice of screen can shift a result by **more than 5 points**, generally in favour of Republicans in the United States, because young and occasional voters are more often excluded (AAPOR, 2021). The same poll, with two different screens, produces two different elections.
+
+**The fit of categories.** Institutes weight by age, sex, region, education, past vote. But these categories capture neither class, nor race, nor voting habits, nor trust in institutions. A panel where 60% of respondents have a university degree, in a population where 30% do, remains biased even after adjustment.
+
+**Bad practice.** Presenting an online panel as "representative" without publishing its composition, and comparing its results with those of a random sample without saying that the two instruments do not measure the same population.
+
+## 8. Does opinion exist? Non-attitudes and constructed answers
 
 Here is the deepest critique, and it comes from political science.
 
@@ -83,7 +123,7 @@ George Bishop, in *The Illusion of Public Opinion* (2005), drew a radical conseq
 
 This should not be exaggerated. People have opinions on what concerns them, and elections produce stable choices. But stability is a **hypothesis to test**, not a premise. A poll that does not test the stability of its answers, through a panel or a repetition, cannot claim to have measured an intention.
 
-## 6. The margin of error, misunderstood
+## 9. The margin of error, misunderstood
 
 The margin of error is the most misused object in public debate.
 
@@ -99,7 +139,7 @@ Three consequences, and they are systematically ignored.
 
 **Bad practice.** Headlining "X leads" on a two-point gap, when the gap is inside the margin. And comparing two polls from two different institutes without saying that their margins and methods differ.
 
-## 7. The political effects
+## 10. The political effects
 
 A poll is not only a thermometer. It can change the behaviour it measures.
 
@@ -113,7 +153,7 @@ A poll is not only a thermometer. It can change the behaviour it measures.
 
 **Bad practice.** Publishing, the day before the vote, a poll that "shows" one camp can no longer win. The poll does not only measure an intention: it discourages those who would have voted for that camp, and it manufactures the result it announces.
 
-## 8. Horse-race journalism
+## 11. Horse-race journalism
 
 The problem is not only the poll: it is the use the media make of it.
 
@@ -123,7 +163,7 @@ The result is a distortion of debate: issues that do not lend themselves to a nu
 
 **Bad practice.** Devoting an article to a candidate's "surge" in the polls, and one paragraph to their programme. Or interviewing a candidate only on strategy, never on their measures.
 
-## 9. The famous errors
+## 12. The famous errors
 
 The cases are numerous, and each has a lesson.
 
@@ -150,7 +190,7 @@ The cases are numerous, and each has a lesson.
 | United Kingdom | 2015 | Parliament without a majority | Conservative majority | Late movement not captured |
 | Canada | several elections | Underestimation of Conservatives | Real gaps | Bias and third-party effect |
 
-## 10. Herding, house effects and aggregators
+## 13. Herding, house effects and aggregators
 
 A less-known phenomenon: **herding**.
 
@@ -162,7 +202,7 @@ Each pollster also has its **house effects**: a method, a weighting, a questionn
 
 Aggregators partly correct these effects, but they add their own: an average of biased polls remains biased, and a model that weights badly produces false precision.
 
-## 11. Regulation
+## 14. Regulation
 
 Countries regulate polls in very different ways.
 
@@ -176,7 +216,7 @@ Countries regulate polls in very different ways.
 
 **Documented manipulation.** In 2000, during the South Carolina Republican primary, calls presented as polls asked voters whether they would be "more or less likely to vote for John McCain if they knew he had fathered an illegitimate Black child". The claim is false, and it targets the McCains' adopted daughter, born in Bangladesh. This is not a poll: it is a push poll, that is, political communication disguised as measurement.
 
-## 12. How to assess a poll case by case
+## 15. How to assess a poll case by case
 
 The methodological conclusion is a grid, and it must be applied to each poll, not to "science" in general.
 
@@ -200,7 +240,7 @@ The methodological conclusion is a grid, and it must be applied to each poll, no
 
 **Ten. What does the poll say, and what does the commentary say?** The distinction is often the most useful.
 
-## 13. A counter-tool: Pollbuster
+## 16. A counter-tool: Pollbuster
 
 La Brèche has launched **Pollbuster** (pollbuster.fr), a free tool that analyses polls for the French 2027 presidential election. The principle is simple, and consistent with this article's critique: compare published intentions with what was observed in the 2002-2022 elections, and with a "Pollbuster" model, then flag anomalies. The site mentions three examples: a vote unusual for the social category, a score never reached in the past, and a total above 100%.
 
@@ -210,7 +250,7 @@ Its limits. It is an **activist** tool, produced by an organisation with a posit
 
 What it confirms, and this is the essential point: questioning the premises is not a matter of principle. It can become a method, with figures, sources and checks. That is what makes the tool useful, even to those who do not share its conclusions.
 
-## 14. What this text does not settle
+## 17. What this text does not settle
 
 I have not measured the quality of pollsters: that would require data on their methods, and not all of it is public.
 
@@ -246,4 +286,4 @@ A poll says what people declare; a simulator says what a measure would do. The [
 > - [Our programme in detail](/blog/programme-detail-multi-partis).
 > - The [glossary](/glossaire) for the notions of margin of error, sample and bias.
 
-**Sources**: "[Opinion poll](https://en.wikipedia.org/wiki/Opinion_poll)", Wikipedia (consulted 26 November 2026) · "[2015 United Kingdom general election](https://en.wikipedia.org/wiki/2015_United_Kingdom_general_election)", Wikipedia · Commission des sondages (France), [2002 report](https://www.commission-des-sondages.fr/hist/pdf/2002.pdf) · "[Les élections présidentielles de 2002 : les sondages se sont-ils trompés ?](https://www.jstor.org/stable/24311410)", Revue française de science politique · Pew Research Center, "[Confronting 2016 and 2020 Polling Limitations](https://www.pewresearch.org/methods/2021/04/08/confronting-2016-and-2020-polling-limitations/)", 2021 · "[Why did the Brazil election pollsters get Bolsonaro's vote so wrong?](https://www.theguardian.com/world/2022/oct/03/why-did-the-brazil-election-pollsters-get-bolsonaros-vote-so-wrong)", The Guardian, 2022 · Howard Schuman and Stanley Presser, Questions and Answers in Attitude Surveys, Academic Press, 1981 · Roger Tourangeau, Lance Rips and Kenneth Rasinski, The Psychology of Survey Response, Cambridge University Press, 2000 · Philip Converse, "The Nature of Belief Systems in Mass Publics", 1964 · John Zaller, The Nature and Origins of Mass Opinion, Cambridge University Press, 1992 · George Bishop, The Illusion of Public Opinion, Rowman & Littlefield, 2005 · Robert Groves and Lars Lyberg, "Total Survey Error: Past, Present, and Future", Public Opinion Quarterly, 2010 · Amos Tversky and Daniel Kahneman, "The Framing of Decisions and the Psychology of Choice", Science, 1981 · "[Metallic Metals Act](https://en.wikipedia.org/wiki/Metallic_Metals_Act)", Wikipedia (fictitious law, 1947, 70% had an opinion) · George Bishop et al., "Pseudo-Opinions on Public Affairs", Public Opinion Quarterly, 1980 ([JSTOR](https://www.jstor.org/stable/pdf/2748428.pdf)) · ABC News, "[A History of Political Dirty Tricks in South Carolina](https://abcnews.com/Politics/history-political-dirty-tricks-south-carolina/story?id=36864946)", 2016 (the 2000 push poll) · Paul Lazarsfeld, Bernard Berelson and Hazel Gaudet, The People's Choice, 1944 · Elisabeth Noelle-Neumann, "The Spiral of Silence", Journal of Communication, 1974 · French law of 19 July 1977 · Canada Elections Act · American Association for Public Opinion Research, code of ethics.
+**Sources**: "[Opinion poll](https://en.wikipedia.org/wiki/Opinion_poll)", Wikipedia (consulted 26 November 2026) · "[2015 United Kingdom general election](https://en.wikipedia.org/wiki/2015_United_Kingdom_general_election)", Wikipedia · Commission des sondages (France), [2002 report](https://www.commission-des-sondages.fr/hist/pdf/2002.pdf) · "[Les élections présidentielles de 2002 : les sondages se sont-ils trompés ?](https://www.jstor.org/stable/24311410)", Revue française de science politique · Pew Research Center, "[Confronting 2016 and 2020 Polling Limitations](https://www.pewresearch.org/methods/2021/04/08/confronting-2016-and-2020-polling-limitations/)", 2021 · "[Why did the Brazil election pollsters get Bolsonaro's vote so wrong?](https://www.theguardian.com/world/2022/oct/03/why-did-the-brazil-election-pollsters-get-bolsonaros-vote-so-wrong)", The Guardian, 2022 · Howard Schuman and Stanley Presser, Questions and Answers in Attitude Surveys, Academic Press, 1981 · Roger Tourangeau, Lance Rips and Kenneth Rasinski, The Psychology of Survey Response, Cambridge University Press, 2000 · Philip Converse, "The Nature of Belief Systems in Mass Publics", 1964 · John Zaller, The Nature and Origins of Mass Opinion, Cambridge University Press, 1992 · George Bishop, The Illusion of Public Opinion, Rowman & Littlefield, 2005 · Robert Groves and Lars Lyberg, "Total Survey Error: Past, Present, and Future", Public Opinion Quarterly, 2010 · Amos Tversky and Daniel Kahneman, "The Framing of Decisions and the Psychology of Choice", Science, 1981 · Christopher Porter et al., "The Use of Online Panel Data in Management Research", Journal of Management, 2019 · Joseph Konstan et al., cited in NORC, "[Fraudulent respondents and bots in nonprobability surveys](https://www.norc.org/content/dam/norc-org/pdf2026/cpss-research-brief-fraud-lit-review.pdf)", 2026 · Kantar, "[Defending Data Integrity](https://www.kantar.com/campaigns/pf/the-state-of-online-research-panels)" · AAPOR, "[Data Quality Metrics for Online Samples](https://aapor.org/wp-content/uploads/2023/02/Task-Force-Report-FINAL.pdf)", 2023 · AAPOR, "[Revisiting Likely Voter Model](https://aapor.org/wp-content/uploads/2023/03/Likely_Voter_2021-1-Masahiko-Aida.pdf)", 2021 · Lior Gideon, Handbook of Survey Methodology for the Social Sciences, Springer, 2012 · G. Elliott Morris, "[If the polls end up missing, this may have been our early warning sign](https://www.gelliottmorris.com/p/2026-10-06-survey-effort-nonresponse)", 2026 · "[Metallic Metals Act](https://en.wikipedia.org/wiki/Metallic_Metals_Act)", Wikipedia (fictitious law, 1947, 70% had an opinion) · George Bishop et al., "Pseudo-Opinions on Public Affairs", Public Opinion Quarterly, 1980 ([JSTOR](https://www.jstor.org/stable/pdf/2748428.pdf)) · ABC News, "[A History of Political Dirty Tricks in South Carolina](https://abcnews.com/Politics/history-political-dirty-tricks-south-carolina/story?id=36864946)", 2016 (the 2000 push poll) · Paul Lazarsfeld, Bernard Berelson and Hazel Gaudet, The People's Choice, 1944 · Elisabeth Noelle-Neumann, "The Spiral of Silence", Journal of Communication, 1974 · French law of 19 July 1977 · Canada Elections Act · American Association for Public Opinion Research, code of ethics.
