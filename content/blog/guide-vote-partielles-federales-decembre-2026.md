@@ -171,7 +171,9 @@ Nous recommandons le NPD, et cette recommandation a des limites qu'il faut nomme
 
 **Quatre.** Demandez aux candidat·e·s. Une question précise, une réponse écrite, une position publique : c'est ce qui reste après la campagne.
 
-**Notre recommandation, en une phrase : votez pour les idées que vous portez, et si ce sont celles du NPD, votez NPD dans les trois circonscriptions, même là où il est faible. Un vote pour ses idées n'est jamais un vote perdu : c'est ce qui les rend visibles.**
+**Votez NPD.** Les raisons sont résumées ici et détaillées à la section 11 : le programme fédéral le plus à gauche (assurance-médicaments, soins dentaires, logement social, garderies, droits des travailleurs, proportionnelle), un bilan cohérent (votes contre C-39 et contre l'assouplissement sur les pesticides), et le refus d'un vote utile qui récompense le défaut des institutions.
+
+Et par circonscription : **Laurier–Sainte-Marie** pour le logement, l'itinérance et le transport collectif ; **Rosemont–La Petite-Patrie** pour le logement, les garderies et les droits des travailleurs ; **Saint-Hyacinthe–Bagot–Acton** pour les pesticides et l'agriculture, même là où le NPD est faible, parce que c'est là que le vote pour ses idées dit le plus. Un vote pour ses idées n'est jamais un vote perdu : c'est ce qui les rend visibles.
 
 ## Explorez dans le simulateur
 

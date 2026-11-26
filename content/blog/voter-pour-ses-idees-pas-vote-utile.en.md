@@ -145,6 +145,25 @@ Finally, I do not claim that voting for one's ideas is always the right strategy
 
 One question remains open. If strategic voting is an institutional product, should we start by changing institutions, or by changing behaviours? Probably both, and that is why voting for one's ideas and electoral reform are the same fight.
 
+## What we recommend: vote NDP
+
+If this article convinced you, the conclusion is concrete: **vote NDP**. Not "vote for your ideas" in general, not "vote for the left" in the abstract: the NDP, in federal elections, and on 7 December in the three Quebec ridings.
+
+Here are the reasons, in summary, and they are developed in the body of this text and in the voting guide.
+
+- **Because it is the federal programme furthest to the left**: full pharmacare, dental care, social housing, childcare, workers' rights, electoral reform.
+- **Because its record points the same way as its programme**: it voted against the back-to-work measures and against the loosening on pesticides, and it delivered social measures during the 2022-2024 alliance.
+- **Because a vote for your ideas is an investment**: every counted vote makes a position visible, and minority ideas become majorities through that visibility, not through the arithmetic of the lesser evil.
+- **Because strategic voting rewards the failure of institutions**: a government that knows it will be re-elected has no reason to reform, and a vote that says "I criticise you but I vote for you" teaches it exactly that.
+
+And in each riding, the reason is the same, with a local issue that changes:
+
+- **Laurier–Sainte-Marie**: the NDP carries housing, homelessness and public transit there, in a downtown where those issues are most urgent.
+- **Rosemont–La Petite-Patrie**: the NDP carries housing, childcare and workers' rights there, in working-class neighbourhoods where the left is majoritarian but divided.
+- **Saint-Hyacinthe–Bagot–Acton**: the NDP is weaker there, and we say so. That is precisely where voting for your ideas matters most: in a farming riding, a vote for a programme that refuses the loosening on pesticides says something that the arithmetic of strategic voting erases.
+
+A vote for your ideas is never a wasted vote: it is what makes them visible. And if you want to check what these measures would do to incomes, the simulator is just below.
+
 ## Explore the simulator
 
 An informed vote needs figures, not only intentions. The [federal simulator](/simulateur-federal) allows testing what a measure would do to incomes, and the [municipal simulator](/simulateur-municipal) takes the question to the scale of Montreal. To apply these arguments to a real election, the [voting guide for the 7 December by-elections](/blog/guide-vote-partielles-federales-decembre-2026) gives the ridings, the parties and the criteria. And the note on [the by-elections and the cost of the centre](/blog/partielles-decembre-2026-centre-cout-gauche-scenarios) gives the detailed record.
