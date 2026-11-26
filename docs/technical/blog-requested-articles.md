@@ -235,6 +235,7 @@ Verification : `pnpm build:blog && pnpm check:blog` (garde-fou complet, 149 note
 | Programme détaillé multi-partis | `programme-detail-multi-partis` | 241 |
 | Problème des sondages | `probleme-sondages-elections` | 242 |
 | Catalogue des vices de sondage | `catalogue-vices-sondages` | 243 |
+| Gauches d'Afrique de l'Ouest par pays | `gauches-afrique-de-l-ouest-pays` | 244 |
 
 ### Reste à écrire (planifié, non bloquant)
 
@@ -297,3 +298,18 @@ Bradley/Wilder, Asher, Lavrakas et Traugott, Atkeson et Alvarez.
 Elle est liée depuis `probleme-sondages-elections` (section « Pour aller plus
 loin ») et depuis le glossaire. Vérifiée par `check:blog`,
 `audit-blog-standards --strict`, parité FR/EN, liens, horizon, vérification.
+
+### Afrique de l'Ouest (2026-11-26)
+
+La note `gauches-afrique-de-l-ouest-pays` (ordre 244, FR+EN) couvre le Sénégal,
+le Ghana, la Guinée, le Mali et le Nigeria, avec un tableau comparatif de neuf
+pays (les quatre autres : Bénin, Togo, Sierra Leone, Liberia). Elle est liée
+depuis l'atlas, la note régionale africaine et la note burkinabè.
+
+Sources : Nkrumah 1963, Senghor 1961, Awolowo 1947, Morgenthau 1964, Zolberg
+1966, Cooper 2002, Davidson 1992, Young 1994, Falola 2008, van de Walle 2001,
+Britannica, Wikipédia, AP News (rupture Faye-Sonko, 2026), Freedom House.
+
+Reste planifié : Afrique orientale et australe par pays, vengeance et manhwa,
+l'exception comme idéologie, Asie centrale et Caucase, Moyen-Orient et Afrique
+du Nord, Caraïbes, Europe, Data/Spock/HAL.
