@@ -3,7 +3,7 @@ id: guide-vote-partielles-federales-decembre-2026
 order: 239
 title: "Guide de vote : les partielles fédérales du 7 décembre 2026"
 titleEn: "Voting guide: the federal by-elections of 7 December 2026"
-excerpt: "Trois circonscriptions, six partis, cinq critères et une recommandation assumée. Ce que chaque parti a voté, qui il représente, ce qu'il peut réellement faire, et ce que nous changerions dans les programmes de gauche."
+excerpt: "Trois circonscriptions, six partis, cinq critères et une recommandation assumée. Ce que chaque parti a voté, qui il représente, ce qu'il peut réellement faire, et ce que nous changerions au programme du NPD."
 excerptEn: "Three ridings, six parties, five criteria and an avowed recommendation. What each party voted, whom it represents, what it can actually do, and what we would change in the left's programmes."
 category: Démocratie & Société
 date: 2026-11-26
@@ -17,7 +17,7 @@ Ce guide compare les partis et les circonscriptions. Il ne remplace pas la note 
 
 ## 1. Ce que ce guide fait, et ce qu'il ne fait pas
 
-Il fait trois choses. Il décrit les trois circonscriptions et leurs électorats. Il compare six partis sur cinq critères vérifiables. Il termine par une recommandation assumée, avec ses limites et ce que nous changerions dans les programmes de gauche.
+Il fait trois choses. Il décrit les trois circonscriptions et leurs électorats. Il compare six partis sur cinq critères vérifiables. Il termine par une recommandation assumée, avec ses limites et ce que nous changerions au programme du NPD.
 
 Il ne fait pas trois choses. Il ne donne pas de chiffres de sondage inventés. Il ne prédit pas qui va gagner. Il ne prétend pas que le vote soit le seul mode d'action politique.
 
@@ -133,31 +133,31 @@ Le guide ne nomme pas les candidat·e·s, parce que la liste officielle est publ
 
 **Leurs réponses aux questions.** Une question précise sur C-30, sur le logement ou sur le droit de grève vaut mieux qu'un slogan.
 
-## 11. Ce que nous changerions dans les programmes de gauche
+## 11. Notre recommandation : le NPD, et ce que nous y changerions
 
-Nous recommandons de voter à gauche, et nous le disons. Mais nous ne recommandons pas n'importe quelle gauche, et nous avons des désaccords avec les programmes existants.
+Nous recommandons de voter pour le **NPD**. Pas « la gauche » en général : le NPD, parce que c'est le parti dont le programme fédéral est le plus à gauche, et parce que c'est le seul qui porte l'ensemble suivant dans un même texte.
 
-**Sur le NPD.** Nous garderions les soins dentaires, l'assurance-médicaments et le logement social. Nous changerions la stratégie d'alliance : l'appui à un gouvernement minoritaire doit être conditionné à des mesures vérifiables, avec une clause de rupture publique. Nous ajouterions un engagement clair sur la proportionnelle, parce que le scrutin uninominal fabrique le vote utile qui affaiblit la gauche.
+**Pourquoi le NPD.** Il propose l'assurance-médicaments complète, les soins dentaires, le logement social, les garderies, les droits des travailleurs et la réforme du mode de scrutin. Il a voté contre les mesures du gouvernement sur le retour au travail et sur les pesticides, et il a fait adopter des mesures sociales pendant l'alliance de 2022-2024. Sur les cinq critères, c'est celui dont le bilan et le programme pointent dans la même direction.
 
-**Sur le Bloc.** Nous garderions la défense de la langue et des compétences. Nous demanderions un appui sans marchandage sur les dossiers sociaux, et une clarification sur la laïcité, qui divise la gauche québécoise.
+**Ce que nous y ajouterions.** Une clause de rupture publique dans toute entente avec un gouvernement minoritaire, avec des mesures vérifiables et une date. Un engagement chiffré sur le logement social, pas seulement un objectif. L'abrogation de C-39 et la réécriture de C-30, inscrites dans un texte de loi déposé la première semaine. Le maintien des aéroports dans le giron public. Et un financement explicite : une promesse sans source de revenu est une intention.
 
-**Sur les Verts.** Nous garderions l'environnement et la démocratie. Nous demanderions que la justice sociale ne soit pas un supplément, mais une condition : une transition écologique qui frappe les pauvres n'est pas une transition juste.
+**Ce que nous y corrigerions.** La tentation de promettre beaucoup sans dire comment payer. La stratégie d'alliance, qui a produit des gains réels et une perte de crédibilité. Et la timidité sur la proportionnelle, qui devrait être une condition et non une préférence.
 
-**Sur les libéraux et les conservateurs.** Nous ne chercherions pas à les amender : nous chercherions à les remplacer. Sur C-39, C-30 et les aéroports, la position de gauche est l'abrogation ou la réécriture, pas la nuance.
+**Pourquoi pas les autres.** Le PLC est un parti de centre : son bilan est celui de C-39, de C-30, des aéroports et des coupes. Le PCC est un parti de droite : son programme est celui du centre en plus rapide. Les Verts portent l'environnement, mais leur programme social est moins complet et leur implantation est faible. Le Bloc est social-démocrate et souverainiste : il peut peser, et il ne formera pas le gouvernement. Le PPC est à droite. Aucun de ces partis n'est « de gauche » au sens où nous l'entendons, et il ne faut pas lisser leurs programmes pour les rendre acceptables.
 
-Ce que nous ne changerions pas : les droits des travailleurs, la science indépendante, et la présomption que les services publics sont un bien commun et non une charge.
+**Et dans chaque circonscription.** À Laurier–Sainte-Marie et à Rosemont–La Petite-Patrie, le NPD est le véhicule le plus cohérent, et c'est lui que nous recommandons. À Saint-Hyacinthe–Bagot–Acton, le rapport de force est différent : le NPD y est plus faible, et le choix se joue entre le Bloc, le PLC et le PCC. Notre recommandation y est conditionnelle : voter pour le candidat le plus à gauche capable de devancer le PLC et le PCC, ce qui, selon le rapport de force local à vérifier, peut être le Bloc. Nous préférons le dire plutôt que de prétendre que le NPD peut gagner partout.
 
-## 12. Les limites de notre recommandation
+## 12. Les limites de cette recommandation
 
-Nous recommandons de voter pour la gauche, et cette recommandation a des limites qu'il faut nommer.
+Nous recommandons le NPD, et cette recommandation a des limites qu'il faut nommer.
 
-**La première est le vote utile.** Dans une circonscription où la gauche est divisée, voter pour le parti qu'on préfère peut aider le parti qu'on redoute. Nous ne prétendons pas que le vote utile soit toujours juste : nous disons qu'il faut le calculer, pas le subir.
+**La première est le vote utile.** À Saint-Hyacinthe, le NPD peut ne pas être en mesure de gagner, et voter pour lui peut aider le PLC ou le PCC. Nous ne prétendons pas que le vote utile soit toujours juste : nous disons qu'il faut le calculer, et que dans ce cas, il peut pointer vers le Bloc.
 
-**La deuxième est l'impuissance relative.** Un siège d'opposition ne vote pas le budget. Il déplace le débat, il coûte politiquement, et il prépare l'alternance. Ce sont des effets réels, et ils ne valent pas une majorité.
+**La deuxième est l'impuissance relative.** Un siège du NPD ne vote pas le budget. Il déplace le débat, il coûte politiquement, et il prépare l'alternance. Ce sont des effets réels, et ils ne valent pas une majorité.
 
-**La troisième est la division de la gauche.** Le NPD, le Bloc et les Verts ne sont pas un bloc, et leurs désaccords sont réels. Recommander « la gauche » ne dispense pas de choisir entre ses versions.
+**La troisième est la division de la gauche.** Le NPD, le Bloc et les Verts ne sont pas un bloc, et leurs désaccords sont réels. Recommander le NPD ne dispense pas de tenir compte du Bloc là où il est le seul rempart contre la droite.
 
-**La quatrième est notre propre position.** Ce site a des axes assumés : matérialiste, décolonial, antiraciste, anti-carcéral, féministe. Nos recommandations en portent la marque, et un lecteur qui ne partage pas ces axes doit le savoir.
+**La quatrième est notre propre position.** Ce site a des axes assumés : matérialiste, décolonial, antiraciste, anti-carcéral, féministe. Notre recommandation en porte la marque, et un lecteur qui ne partage pas ces axes doit le savoir.
 
 **La cinquième est l'incertitude.** Les promesses ne se réalisent pas toujours, et les circonstances changent. Un vote est un pari sur des gens, pas sur un programme.
 
@@ -170,6 +170,8 @@ Nous recommandons de voter pour la gauche, et cette recommandation a des limites
 **Trois.** Regardez le rapport de force local. Qui peut gagner dans votre circonscription ? Un vote qui ne peut pas gagner n'est pas inutile, mais il faut savoir ce qu'il fait.
 
 **Quatre.** Demandez aux candidat·e·s. Une question précise, une réponse écrite, une position publique : c'est ce qui reste après la campagne.
+
+**Notre recommandation, en une phrase : votez NPD à Laurier–Sainte-Marie et à Rosemont–La Petite-Patrie ; à Saint-Hyacinthe–Bagot–Acton, votez pour le candidat le plus à gauche capable de devancer le PLC et le PCC, et vérifiez le rapport de force local avant de décider.**
 
 ## Explorez dans le simulateur
 

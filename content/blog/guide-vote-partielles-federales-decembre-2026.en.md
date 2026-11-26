@@ -3,8 +3,8 @@ id: guide-vote-partielles-federales-decembre-2026
 order: 239
 title: "Voting guide: the federal by-elections of 7 December 2026"
 titleEn: "Voting guide: the federal by-elections of 7 December 2026"
-excerpt: "Three ridings, six parties, five criteria and an avowed recommendation. What each party voted, whom it represents, what it can actually do, and what we would change in the left's programmes."
-excerptEn: "Three ridings, six parties, five criteria and an avowed recommendation. What each party voted, whom it represents, what it can actually do, and what we would change in the left's programmes."
+excerpt: "Three ridings, six parties, five criteria and an avowed recommendation. What each party voted, whom it represents, what it can actually do, and what we would change in the NDP's programme."
+excerptEn: "Three ridings, six parties, five criteria and an avowed recommendation. What each party voted, whom it represents, what it can actually do, and what we would change in the NDP's programme."
 category: Démocratie & Société
 date: 2026-11-26
 status: published
@@ -132,31 +132,31 @@ The guide does not name candidates, because the official list is published by El
 
 **Their answers to questions.** A precise question on C-30, on housing or on the right to strike is worth more than a slogan.
 
-## 11. What we would change in the left's programmes
+## 11. Our recommendation: the NDP, and what we would change in it
 
-We recommend voting left, and we say so. But we do not recommend any left, and we have disagreements with existing programmes.
+We recommend voting for the **NDP**. Not "the left" in general: the NDP, because it is the party whose federal programme is furthest to the left, and because it is the only one carrying the following set in a single text.
 
-**On the NDP.** We would keep dental care, pharmacare and social housing. We would change the alliance strategy: support for a minority government must be conditional on verifiable measures, with a public break clause. We would add a clear commitment to proportional representation, because the first-past-the-post system manufactures the strategic vote that weakens the left.
+**Why the NDP.** It proposes full pharmacare, dental care, social housing, childcare, workers' rights and electoral reform. It voted against the government's measures on back-to-work and pesticides, and it delivered social measures during the 2022-2024 alliance. On the five criteria, it is the one whose record and programme point in the same direction.
 
-**On the Bloc.** We would keep the defence of language and jurisdictions. We would ask for support without bargaining on social files, and a clarification on secularism, which divides the Quebec left.
+**What we would add.** A public break clause in any agreement with a minority government, with verifiable measures and a date. A quantified commitment on social housing, not only a target. The repeal of C-39 and the rewrite of C-30, written into a bill tabled in the first week. Airports kept in public hands. And explicit funding: a promise without a revenue source is an intention.
 
-**On the Greens.** We would keep the environment and democracy. We would ask that social justice not be a supplement but a condition: an ecological transition that hits the poor is not a just transition.
+**What we would correct.** The temptation to promise much without saying how to pay. The alliance strategy, which produced real gains and a loss of credibility. And the timidity on proportional representation, which should be a condition rather than a preference.
 
-**On the Liberals and Conservatives.** We would not seek to amend them: we would seek to replace them. On C-39, C-30 and the airports, the left's position is repeal or rewrite, not nuance.
+**Why not the others.** The LPC is a centre party: its record is C-39, C-30, the airports and the cuts. The CPC is a right-wing party: its programme is the centre's, faster. The Greens carry the environment, but their social programme is less complete and their base is weak. The Bloc is social-democratic and sovereigntist: it can weigh, and it will not form the government. The PPC is on the right. None of these parties is "left" in the sense we mean, and their programmes should not be smoothed to make them acceptable.
 
-What we would not change: workers' rights, independent science, and the presumption that public services are a common good and not a burden.
+**And in each riding.** In Laurier–Sainte-Marie and Rosemont–La Petite-Patrie, the NDP is the most coherent vehicle, and it is what we recommend. In Saint-Hyacinthe–Bagot–Acton, the balance of power is different: the NDP is weaker there, and the choice is between the Bloc, the LPC and the CPC. Our recommendation there is conditional: vote for the most left-wing candidate able to beat the LPC and the CPC, which, depending on the local balance to be verified, may be the Bloc. We prefer to say so rather than pretend the NDP can win everywhere.
 
-## 12. The limits of our recommendation
+## 12. The limits of this recommendation
 
-We recommend voting for the left, and that recommendation has limits that must be named.
+We recommend the NDP, and that recommendation has limits that must be named.
 
-**The first is the strategic vote.** In a riding where the left is divided, voting for the party you prefer can help the party you fear. We do not claim that the strategic vote is always right: we say it must be calculated, not endured.
+**The first is the strategic vote.** In Saint-Hyacinthe, the NDP may not be in a position to win, and voting for it can help the LPC or the CPC. We do not claim that the strategic vote is always right: we say it must be calculated, and that in this case it may point to the Bloc.
 
-**The second is relative powerlessness.** An opposition seat does not vote the budget. It shifts the debate, it costs politically, and it prepares alternation. These are real effects, and they are not worth a majority.
+**The second is relative powerlessness.** An NDP seat does not vote the budget. It shifts the debate, it costs politically, and it prepares alternation. These are real effects, and they are not worth a majority.
 
-**The third is the division of the left.** The NDP, the Bloc and the Greens are not a bloc, and their disagreements are real. Recommending "the left" does not dispense with choosing between its versions.
+**The third is the division of the left.** The NDP, the Bloc and the Greens are not a bloc, and their disagreements are real. Recommending the NDP does not dispense with considering the Bloc where it is the only bulwark against the right.
 
-**The fourth is our own position.** This site has avowed axes: materialist, decolonial, anti-racist, anti-carceral, feminist. Our recommendations bear that mark, and a reader who does not share these axes should know it.
+**The fourth is our own position.** This site has avowed axes: materialist, decolonial, anti-racist, anti-carceral, feminist. Our recommendation bears that mark, and a reader who does not share these axes should know it.
 
 **The fifth is uncertainty.** Promises are not always kept, and circumstances change. A vote is a bet on people, not on a programme.
 
@@ -169,6 +169,8 @@ We recommend voting for the left, and that recommendation has limits that must b
 **Three.** Look at the local balance of power. Who can win in your riding? A vote that cannot win is not useless, but you must know what it does.
 
 **Four.** Ask the candidates. A precise question, a written answer, a public position: that is what remains after the campaign.
+
+**Our recommendation, in one sentence: vote NDP in Laurier–Sainte-Marie and Rosemont–La Petite-Patrie; in Saint-Hyacinthe–Bagot–Acton, vote for the most left-wing candidate able to beat the LPC and the CPC, and check the local balance of power before deciding.**
 
 ## Explore the simulator
 
