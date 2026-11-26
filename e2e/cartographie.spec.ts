@@ -78,6 +78,35 @@ test("l'export de donnees produit un fichier", async ({ page }) => {
   expect(download.suggestedFilename()).toMatch(/\.json$/);
 });
 
+/**
+ * Selection et placement, sans viser un pixel.
+ *
+ * POURQUOI PAS UN CLIC SUR LE CANVAS
+ * J'ai d'abord ecrit ce test en cherchant un noeud dans les pixels du canvas. Il a
+ * trouve un vrai defaut (la zone cliquable etait plus petite que la tache dessinee,
+ * corrige depuis), puis il est reste fragile : il dependait de la simulation de
+ * forces, donc de la position exacte d'un noeud. Ce qui est verifie ici est le
+ * CONTRAT : une personne se selectionne au clavier, son detail s'ouvre, et le mode
+ * placement s'annonce. La precision du glissement est prouvee par un test unitaire
+ * de `screenDeltaToWorld`, ou elle est mesurable.
+ */
+test("une personne se selectionne sans viser la toile, et le mode placement s'annonce", async ({ page }) => {
+  await page.goto("/cartographie");
+
+  await page.getByLabel("Choisir une personne").selectOption("elise");
+  await expect(page.getByRole("button", { name: "Centrer" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Masquer" })).toBeVisible();
+
+  await page.getByRole("button", { name: "Centrer" }).click();
+  await page.getByRole("button", { name: "Placer les noeuds" }).click();
+  await expect(page.getByText("Mode placement")).toBeVisible();
+  await expect(page.getByRole("button", { name: "Placer les noeuds" })).toHaveAttribute("aria-pressed", "true");
+
+  await page.getByRole("button", { name: "Masquer" }).click();
+  // Un masquage doit se voir dans le compteur, pas seulement disparaitre de la toile.
+  await expect(page.getByText("6/7")).toBeVisible();
+});
+
 test("a 320 px, rien ne deborde et les panneaux restent joignables", async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 720 });
   await page.goto("/cartographie");

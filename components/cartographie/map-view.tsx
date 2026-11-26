@@ -4,7 +4,7 @@ import { forwardRef, useCallback, useEffect, useImperativeHandle, useMemo, useRe
 import { Crosshair, Eye, EyeOff, HelpCircle, Move, RotateCcw, ZoomIn, ZoomOut } from "lucide-react";
 
 import { useI18n } from "@/lib/i18n";
-import { project, type Positions, type Rotation } from "@/lib/cartographie/layout";
+import { project, screenDeltaToWorld, type Positions, type Rotation } from "@/lib/cartographie/layout";
 import { drawScene } from "@/lib/cartographie/render";
 import type { ResolvedDocument, ResolvedPerson, ResolvedRelation } from "@/lib/cartographie/schema";
 import { hitTestPerson, hitTestRelation } from "@/lib/cartographie/view";
@@ -80,27 +80,6 @@ interface DragState {
   moved: number;
   nodeId?: string;
   start: { x: number; y: number };
-}
-
-/** Convertit un deplacement ecran en deplacement monde (inverse de la projection). */
-function screenDeltaToWorld(
-  dx: number,
-  dy: number,
-  rotation: Rotation,
-  zoom: number,
-  scale: number
-): { x: number; y: number; z: number } {
-  const normalizer = Math.max(zoom * scale, 0.05);
-  const sx = dx / normalizer;
-  const sy = dy / normalizer;
-  const cosX = Math.cos(rotation.x);
-  const sinX = Math.sin(rotation.x);
-  const cosY = Math.cos(rotation.y);
-  const sinY = Math.sin(rotation.y);
-  // Retour : (x2, y1) -> (x, y, z) en supposant la profondeur inchangee.
-  const x = sx * cosY;
-  const z1 = sx * sinY;
-  return { x, y: sy * cosX + z1 * sinX, z: -sy * sinX + z1 * cosX };
 }
 
 export interface MapHandle {
@@ -370,11 +349,14 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
       if (drag.kind === "node" && drag.nodeId) {
         const base = positions[drag.nodeId];
         if (!base) return;
-        const world = screenDeltaToWorld(dx, dy, rotation, zoom, 1);
+        // Le calcul part de la position monde du noeud et corrige son erreur de
+        // projection : sans cette correction, le noeud fuit le curseur des que la
+        // vue est tournee.
+        const world = screenDeltaToWorld(base, dx, dy, rotation, zoom, size.width, size.height);
         onPlace(drag.nodeId, { x: base.x + world.x, y: base.y + world.y, z: base.z + world.z });
       }
     },
-    [onPlace, positions, rotation, setZoom, zoom]
+    [onPlace, positions, rotation, setZoom, size.height, size.width, zoom]
   );
 
   const handlePointerUp = useCallback(
@@ -558,7 +540,11 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
           <HelpCircle className="h-4 w-4" aria-hidden="true" />
         </IconButton>
         <span className="ml-auto hidden items-center gap-1 text-[11px] text-muted-foreground sm:inline-flex">
-          {relationCount > 0 ? t("cartographie.hintLinks", { count: relationCount }) : t("cartographie.hintGraph")}
+          {relationCount > 0
+            ? t("cartographie.hintLinks", { count: relationCount })
+            : mode === "galaxy"
+              ? t("cartographie.hintGalaxy")
+              : t("cartographie.hintGraph")}
         </span>
       </div>
 

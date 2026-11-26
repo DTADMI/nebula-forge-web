@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
 
-import { forceLayout, project, treeLayout } from "../../lib/cartographie/layout";
+import { forceLayout, project, screenDeltaToWorld, treeLayout, unprojectDelta } from "../../lib/cartographie/layout";
 import { drawScene } from "../../lib/cartographie/render";
-import { resolveDocument } from "../../lib/cartographie/schema";
+import { resolveDocument, type ResolvedPerson } from "../../lib/cartographie/schema";
 
 /**
  * La mise en page doit etre DETERMINISTE : l'export PNG n'a de valeur que si deux
@@ -96,6 +96,45 @@ describe("projection 3D", () => {
     const far = project({ x: 0, y: 0, z: 600 }, { x: 0, y: 0 }, 1, 800, 600);
 
     expect(far.scale).toBeLessThan(near.scale);
+  });
+});
+
+describe("inverse de la projection (placement manuel)", () => {
+  it("retrouve le deplacement monde a rotation nulle", () => {
+    const rotation = { x: 0, y: 0 };
+    const zoom = 1.4;
+    const start = { x: -40, y: 25, z: 0 };
+    const moved = { x: start.x + 30, y: start.y - 18, z: 0 };
+    const from = project(start, rotation, zoom, 800, 600);
+    const to = project(moved, rotation, zoom, 800, 600);
+    // A profondeur constante, l'echelle est la meme aux deux points.
+    const delta = unprojectDelta(to.x - from.x, to.y - from.y, rotation, zoom, from.scale);
+
+    expect(delta.x).toBeCloseTo(30, 5);
+    expect(delta.y).toBeCloseTo(-18, 5);
+    expect(delta.z).toBeCloseTo(0, 5);
+  });
+
+  it("retrouve le deplacement monde meme quand la vue est tournee", () => {
+    const rotation = { x: 0.4, y: 0.7 };
+    const zoom = 1.1;
+    const start = { x: 60, y: -30, z: 20 };
+    const from = project(start, rotation, zoom, 800, 600);
+    const dx = 42;
+    const dy = -17;
+
+    const delta = screenDeltaToWorld(start, dx, dy, rotation, zoom, 800, 600);
+    const moved = project(
+      { x: start.x + delta.x, y: start.y + delta.y, z: start.z + delta.z },
+      rotation,
+      zoom,
+      800,
+      600
+    );
+
+    // Le noeud doit atterrir sous le curseur, pas « quelque part vers la ».
+    expect(moved.x - from.x).toBeCloseTo(dx, 1);
+    expect(moved.y - from.y).toBeCloseTo(dy, 1);
   });
 });
 
@@ -201,6 +240,43 @@ describe("rendu canvas", () => {
 
     expect(texts).not.toContain("Ada");
     expect(texts).not.toContain("Legende");
+  });
+
+  it("n'ecrit pas deux noms superposes, mais garde celui de la personne selectionnee", () => {
+    const stubbed: ResolvedPerson[] = [
+      { ...document.people[0], id: "a", name: "Ada" },
+      { ...document.people[1], id: "b", name: "Bruno" },
+    ];
+    const samePlace = { a: { x: 0, y: 0, z: 0 }, b: { x: 0, y: 0, z: 0 } };
+    const single = resolveDocument({ people: stubbed }).document;
+
+    const first = createRecordingContext();
+    drawScene(first.context, single, samePlace, {
+      width: 800,
+      height: 600,
+      rotation: { x: 0, y: 0 },
+      zoom: 1,
+      showLabels: true,
+      showLegend: false,
+      background: "#ffffff",
+      dark: false,
+    });
+    expect(first.texts).toContain("Ada");
+    expect(first.texts).not.toContain("Bruno");
+
+    const second = createRecordingContext();
+    drawScene(second.context, single, samePlace, {
+      width: 800,
+      height: 600,
+      rotation: { x: 0, y: 0 },
+      zoom: 1,
+      showLabels: true,
+      showLegend: false,
+      background: "#ffffff",
+      dark: false,
+      highlightId: "b",
+    });
+    expect(second.texts).toContain("Bruno");
   });
 
   it("trace au moins un trait pour le lien declare", () => {

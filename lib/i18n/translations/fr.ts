@@ -1370,6 +1370,9 @@ const fr: Translations = {
   },
 
   cartographie: {
+    detailsPick: "Choisir une personne",
+    detailsPickHint: "Chemin clavier et lecteur d'écran : choisissez une personne dans la liste au lieu de viser un noeud.",
+    detailsPickPlaceholder: "Choisir une personne…",
     exportGroup: "Exporter cette vue :",
     subtitleShort: "Vos personnes, vos liens, vos couleurs. Importez un fichier et lisez la carte.",
     searchLabel: "Rechercher une personne",

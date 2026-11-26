@@ -1,4 +1,4 @@
-import { project, type Positions, type Rotation } from "./layout";
+import { nodeRadiusFor, project, type Positions, type Rotation } from "./layout";
 import type { ResolvedDocument, ResolvedPerson, ResolvedRelation } from "./schema";
 
 /**
@@ -172,7 +172,8 @@ export function projectedPeople(input: HitTestInput): ProjectedPoint[] {
       id: person.id,
       x: projected.x + input.offset.x,
       y: projected.y + input.offset.y,
-      radius: Math.max(5, (input.nodeSize / 2) * projected.scale),
+      // Meme formule que le dessin : la zone cliquable est exactement la tache vue.
+      radius: nodeRadiusFor(projected.scale, input.nodeSize),
     });
   }
   return points;

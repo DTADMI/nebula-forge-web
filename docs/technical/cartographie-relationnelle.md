@@ -93,6 +93,7 @@ du reseau social, sans objet ici).
 | 37 | Statistiques (connexions, visibles, caches, liens, zoom) | carte « Your Network » | repris | Meme information, en une seule barre de statut lisible |
 | 38 | Aide des gestes a l'ecran | carte « Your Network » | repris | Aide contextuelle depliable, raccourcis listes |
 | 39 | Mode navigation / mode deplacement manuel | `manualPositionMode` | repris | Bascule nommee, icone et infobulle |
+| 49 | Selectionner une personne sans viser un pixel | absent | ajout | Liste des personnes dans le panneau de details : c'est le chemin clavier et lecteur d'ecran |
 
 ### 2.4 Donnees et sorties
 
@@ -108,7 +109,9 @@ du reseau social, sans objet ici).
 | 47 | Acces reserve aux abonnes | `checkSubscriptionStatus` | ecarte | Une demonstration du studio se montre, elle ne se verrouille pas |
 | 48 | Persistance en base | Supabase, 8 tables | ecarte | Aucune base : le document vit dans l'onglet et dans le fichier exporte |
 
-**Total : 48 fonctionnalites inventoriees, 31 reprises, 7 adaptees, 10 ecartees.**
+**Total : 49 fonctionnalites, dont 29 reprises telles quelles, 7 adaptees, 5 ajoutees et
+8 ecartees** (comptage refait ligne par ligne le 2026-11-26 ; la premiere redaction
+annoncait 10 ecartees, ce qui etait faux).
 
 ---
 
@@ -196,7 +199,9 @@ charges** (ce document), pas le code.
   personnes lues, l'export annonce le fichier ecrit, un filtre qui ne correspond a rien le
   dit au lieu d'afficher une toile vide.
 - **Deux chemins partout** : chaque action a un bouton **et** un raccourci, et les
-  raccourcis sont listes dans l'aide (`?`).
+  raccourcis sont listes dans l'aide (`?`). La selection d'une personne a meme trois
+  chemins : clic sur la toile, double clic, et liste dans le panneau de details (le seul
+  qui existe sans canvas, donc celui du clavier et du lecteur d'ecran).
 - **Etats visibles** : tout controle montre son etat (`aria-pressed`, fond, coche) et son
   infobulle ; un bouton inerte n'existe pas.
 - **Contraste et formes** : la distinction entre groupes ne repose pas sur la seule
@@ -234,7 +239,9 @@ suivante.
 | Filtres, statistiques, test de survol, voisinage | `tests/unit/cartographie-view.test.ts` |
 | Le rendu ecrit bien etiquettes et legende, et sait se taire | `tests/unit/cartographie-layout.test.ts` (toile enregistreuse) |
 | Compilation, lint, tests, build de production | `tsc --noEmit`, `eslint`, `vitest run`, `next build` |
-| La page se charge, la recherche filtre, le tableau porte les memes liens, l'export produit un fichier, rien ne deborde a 320 px, les panneaux s'ouvrent et se ferment | `e2e/cartographie.spec.ts` (Playwright, 5 cas) |
+| La page se charge, la recherche filtre, le tableau porte les memes liens, l'export produit un fichier, une personne se selectionne sans canvas, le masquage se voit au compteur, rien ne deborde a 320 px, les panneaux s'ouvrent et se ferment | `e2e/cartographie.spec.ts` (Playwright, 6 cas) |
+| La zone cliquable est exactement la tache dessinee | `tests/unit/cartographie-view.test.ts` (`nodeRadiusFor` partage) |
+| Un glissement de souris retombe sous le curseur, meme vue tournee | `tests/unit/cartographie-layout.test.ts` (`screenDeltaToWorld`) |
 | Le rendu s'ajuste a la toile : un document de huit personnes ne sort pas a 35 % illisible sur un ecran de 1 280 px | normalisation de l'etendue dans `forceLayout` + zoom d'ajustement derive dans `map-view.tsx` |
 
 ---
@@ -246,10 +253,11 @@ suivante.
 - **Les documents tres grands** : au-dela de quelques centaines de personnes, la toile
   demande une grille spatiale et une indexation des liens ; ce n'est pas fait.
 - **L'edition des liens par glisser** entre deux noeuds : l'ajout passe par le formulaire.
-- **L'accessibilite complete de la toile** : la vue tableau est le chemin sans canvas, et
-  elle porte les memes donnees, mais une description textuelle automatique de la
-  disposition n'existe pas. Le placement des noeuds se fait au clavier par le mode
-  placement et la touche `C`, pas par une grille navigable.
-- **La collision d'etiquettes** : sous un zoom faible, seuls les noms restent dessines,
-  mais deux personnes tres proches peuvent encore superposer leurs noms. Un anti-collision
-  demanderait un calcul de placement d'etiquettes, qui n'est pas fait.
+- **L'accessibilite complete de la toile** : la vue tableau et la liste de selection
+  donnent les memes donnees et les memes actions sans canvas, mais une description
+  textuelle automatique de la disposition n'existe pas, et deplacer un noeud demande un
+  pointeur.
+- **La collision d'etiquettes** : un nom qui chevaucherait une etiquette deja posee
+  n'est pas dessine (la personne selectionnee garde toujours le sien). Le remede est donc
+  l'effacement, pas un deplacement : une etiquette decalee peut pointer vers le mauvais
+  noeud.

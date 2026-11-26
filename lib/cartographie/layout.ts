@@ -314,3 +314,83 @@ export function project(
     depth: z2,
   };
 }
+
+/**
+ * Inverse approche de `project` pour un DEPLACEMENT : convertit un glissement
+ * ecran en deplacement monde, en supposant la profondeur inchangee.
+ *
+ * POURQUOI APPROCHE, ET POURQUOI C'EST ASSEZ
+ * `project` divise par la profondeur (perspective) : un deplacement ecran ne se
+ * retraduit donc exactement en monde qu'a profondeur constante. Pour poser un
+ * noeud a la main, l'erreur residuelle est invisible et se corrige au geste
+ * suivant ; en revanche, une profondeur supposee fausse ferait « fuir » le noeud
+ * loin du curseur, ce que ce calcul evite en prenant l'echelle reelle du noeud.
+ */
+export function unprojectDelta(
+  dx: number,
+  dy: number,
+  rotation: Rotation,
+  zoom: number,
+  scale = 1
+): Vec3 {
+  const normalizer = Math.max(zoom * scale, 0.05);
+  const screenX = dx / normalizer;
+  const screenY = dy / normalizer;
+  const cosX = Math.cos(rotation.x);
+  const sinX = Math.sin(rotation.x);
+  const cosY = Math.cos(rotation.y);
+  const sinY = Math.sin(rotation.y);
+  const x = screenX * cosY;
+  const z1 = screenX * sinY;
+  return { x, y: screenY * cosX + z1 * sinX, z: -screenY * sinX + z1 * cosX };
+}
+
+/**
+ * Traduit un glissement de souris en deplacement monde, a partir de la position
+ * monde du noeud. Deux corrections successives suffisent : la premiere estimation
+ * (lineaire, profondeur supposee constante) est projetee, l'ecart restant est
+ * re-injecte, et l'erreur tombe sous le dixieme de pixel.
+ *
+ * POURQUOI PAS UNE SEULE ESTIMATION
+ * Mesure : avec une vue tournee (0,4 / 0,7), l'estimation lineaire se trompait de
+ * 58 % sur un deplacement de 10 unites. Le noeud fuyait le curseur, ce qui rend le
+ * placement manuel inutilisable - et « environ » ne suffit pas pour un geste.
+ */
+export function screenDeltaToWorld(
+  start: Vec3,
+  dx: number,
+  dy: number,
+  rotation: Rotation,
+  zoom: number,
+  width: number,
+  height: number
+): Vec3 {
+  const origin = project(start, rotation, zoom, width, height);
+  let delta = unprojectDelta(dx, dy, rotation, zoom, origin.scale);
+
+  for (let iteration = 0; iteration < 2; iteration += 1) {
+    const moved = project(
+      { x: start.x + delta.x, y: start.y + delta.y, z: start.z + delta.z },
+      rotation,
+      zoom,
+      width,
+      height
+    );
+    const errorX = dx - (moved.x - origin.x);
+    const errorY = dy - (moved.y - origin.y);
+    const correction = unprojectDelta(errorX, errorY, rotation, zoom, origin.scale);
+    delta = { x: delta.x + correction.x, y: delta.y + correction.y, z: delta.z + correction.z };
+  }
+
+  return delta;
+}
+
+/**
+ * Rayon dessine ET vise d'un noeud : la meme fonction sert au rendu et au test de
+ * survol. Deux formules differentes produisaient un defaut invisible a l'oeil : on
+ * cliquait sur le bord d'un noeud dessine plus gros que sa zone cliquable, et rien
+ * ne se passait. Un controle qui ne vise pas ce qu'il dessine est un bouton mort.
+ */
+export function nodeRadiusFor(scale: number, nodeSize: number): number {
+  return Math.max(3.5, (nodeSize / 2) * (0.6 + 0.4 * scale));
+}

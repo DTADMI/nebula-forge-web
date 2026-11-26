@@ -5,7 +5,7 @@ import {
   type ResolvedPerson,
   type ResolvedRelation,
 } from "./schema";
-import { project, type Positions, type Rotation } from "./layout";
+import { nodeRadiusFor, project, type Positions, type Rotation } from "./layout";
 
 /**
  * Rendu canvas d'un document relationnel : noeuds, liens styles, etiquettes, legende.
@@ -156,16 +156,6 @@ function drawArrow(
   );
   ctx.closePath();
   ctx.fill();
-}
-
-/**
- * Rayon d'un noeud. La projection reduit les distances, mais un noeud ne doit pas
- * devenir un point invisible quand la carte est dezoomee : le rayon suit donc la
- * profondeur sans suivre toute l'echelle (facteur 0,6 a 1 selon l'echelle). Un
- * lecteur doit pouvoir viser un noeud a 35 % de zoom.
- */
-function nodeRadiusFor(scale: number, nodeSize: number): number {
-  return Math.max(3.5, (nodeSize / 2) * (0.6 + 0.4 * scale));
 }
 
 function drawShape(
@@ -367,6 +357,15 @@ export function drawScene(
     ctx.globalAlpha = 1;
   }
 
+  // Boites des etiquettes deja posees : sert a eviter deux noms superposes. Un nom
+  // illisible sous un autre nom ne decorera pas la carte, il la rendra fausse (on
+  // lit le mauvais nom sur le mauvais noeud).
+  const placedLabels: Array<{ x1: number; y1: number; x2: number; y2: number }> = [];
+  const overlapsPlaced = (box: { x1: number; y1: number; x2: number; y2: number }): boolean =>
+    placedLabels.some(
+      (other) => box.x1 < other.x2 && box.x2 > other.x1 && box.y1 < other.y2 && box.y2 > other.y1
+    );
+
   const ordered = [...document.people]
     .filter((person) => projected.has(person.id))
     .sort((left, right) => (projected.get(right.id)?.depth ?? 0) - (projected.get(left.id)?.depth ?? 0));
@@ -409,22 +408,36 @@ export function drawScene(
       // plutot que de laisser un nom tronque, qui se lirait comme un autre nom.
       const nameHalf = ctx.measureText(person.name).width / 2;
       const labelX = Math.min(Math.max(point.x, nameHalf + 4), width - nameHalf - 4);
-      ctx.lineJoin = "round";
-      ctx.strokeStyle = background;
-      ctx.lineWidth = 3;
-      ctx.strokeText(person.name, labelX, baseline);
-      ctx.fillStyle = labelColorOf(person, dark);
-      ctx.fillText(person.name, labelX, baseline);
+      const showSubtitle = Boolean(person.subtitle) && (secondaryVisible || isSelected);
+      const box = {
+        x1: labelX - nameHalf,
+        y1: baseline - 1,
+        x2: labelX + nameHalf,
+        y2: baseline + person.labelStyle.size + (showSubtitle ? person.labelStyle.size + 3 : 1),
+      };
 
-      if (person.subtitle && (secondaryVisible || isSelected)) {
-        ctx.font = `${Math.max(9, person.labelStyle.size - 2)}px ${person.labelStyle.family}`;
-        const subtitleY = baseline + person.labelStyle.size + 2;
-        const subtitleHalf = ctx.measureText(person.subtitle).width / 2;
-        const subtitleX = Math.min(Math.max(point.x, subtitleHalf + 4), width - subtitleHalf - 4);
-        ctx.strokeText(person.subtitle, subtitleX, subtitleY);
-        ctx.globalAlpha = 0.75;
-        ctx.fillText(person.subtitle, subtitleX, subtitleY);
-        ctx.globalAlpha = isDimmed ? 0.3 : 1;
+      // La personne selectionnee garde toujours son nom : c'est elle qu'on regarde.
+      if (!isSelected && overlapsPlaced(box)) {
+        // rien n'est dessine : un nom superpose serait un mauvais nom
+      } else {
+        placedLabels.push(box);
+        ctx.lineJoin = "round";
+        ctx.strokeStyle = background;
+        ctx.lineWidth = 3;
+        ctx.strokeText(person.name, labelX, baseline);
+        ctx.fillStyle = labelColorOf(person, dark);
+        ctx.fillText(person.name, labelX, baseline);
+
+        if (showSubtitle && person.subtitle) {
+          ctx.font = `${Math.max(9, person.labelStyle.size - 2)}px ${person.labelStyle.family}`;
+          const subtitleY = baseline + person.labelStyle.size + 2;
+          const subtitleHalf = ctx.measureText(person.subtitle).width / 2;
+          const subtitleX = Math.min(Math.max(point.x, subtitleHalf + 4), width - subtitleHalf - 4);
+          ctx.strokeText(person.subtitle, subtitleX, subtitleY);
+          ctx.globalAlpha = 0.75;
+          ctx.fillText(person.subtitle, subtitleX, subtitleY);
+          ctx.globalAlpha = isDimmed ? 0.3 : 1;
+        }
       }
     }
     ctx.globalAlpha = 1;

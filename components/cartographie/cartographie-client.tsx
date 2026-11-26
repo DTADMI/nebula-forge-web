@@ -321,9 +321,11 @@ export function CartographieClient() {
         ).map((entry) => (
           <button
             key={entry.id}
+            id={`cartographie-tab-${entry.id}`}
             role="tab"
             type="button"
             aria-selected={tab === entry.id}
+            aria-controls={`cartographie-panel-${entry.id}`}
             onClick={() => setTab(entry.id)}
             title={entry.label}
             className={`shrink-0 rounded-md border px-3 py-1.5 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 ${
@@ -337,6 +339,12 @@ export function CartographieClient() {
         ))}
       </div>
 
+      <div
+        role="tabpanel"
+        id={`cartographie-panel-${tab}`}
+        aria-labelledby={`cartographie-tab-${tab}`}
+        className="flex flex-col gap-4"
+      >
       {tab === "views" ? (
         <div className="grid items-start gap-4 lg:grid-cols-[minmax(0,1fr)_19rem]">
           <section className="flex min-w-0 flex-col gap-3" aria-label={t("cartographie.viewsLabel")}>
@@ -500,6 +508,8 @@ export function CartographieClient() {
                 <DetailsCard
                   person={selectedPerson}
                   relation={selectedRelation}
+                  people={limited.people}
+                  onSelect={selectPerson}
                   links={selectedLinks}
                   onCenter={() => selectedId && mapRef.current?.center(selectedId)}
                   onHide={() => selectedId && hidePerson(selectedId)}
@@ -653,6 +663,8 @@ export function CartographieClient() {
                 <DetailsCard
                   person={selectedPerson}
                   relation={selectedRelation}
+                  people={limited.people}
+                  onSelect={selectPerson}
                   links={selectedLinks}
                   onCenter={() => selectedId && mapRef.current?.center(selectedId)}
                   onHide={() => selectedId && hidePerson(selectedId)}
@@ -887,6 +899,7 @@ export function CartographieClient() {
           </div>
         </section>
       ) : null}
+      </div>
     </div>
   );
 }

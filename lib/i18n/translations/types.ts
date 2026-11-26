@@ -1310,6 +1310,9 @@ export interface SuiviTranslations {
 }
 
 export interface CartographieTranslations {
+  detailsPick: string;
+  detailsPickHint: string;
+  detailsPickPlaceholder: string;
   exportGroup: string;
   subtitleShort: string;
   searchLabel: string;

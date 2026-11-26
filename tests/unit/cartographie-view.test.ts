@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { project } from "../../lib/cartographie/layout";
+import { nodeRadiusFor, project } from "../../lib/cartographie/layout";
 import { resolveDocument } from "../../lib/cartographie/schema";
 import {
   EMPTY_FILTERS,
@@ -176,6 +176,14 @@ describe("test de survol", () => {
     const point = project(positions.ada, base.rotation, base.zoom, base.width, base.height);
 
     expect(hitTestPerson({ ...base, point: { x: point.x, y: point.y } })).toBe("ada");
+  });
+
+  it("vise exactement la tache dessinee, ni plus ni moins", () => {
+    const at = project(positions.ada, base.rotation, base.zoom, base.width, base.height);
+    const radius = nodeRadiusFor(at.scale, base.nodeSize);
+
+    expect(hitTestPerson({ ...base, point: { x: at.x, y: at.y - radius + 0.5 } })).toBe("ada");
+    expect(hitTestPerson({ ...base, point: { x: at.x, y: at.y - radius - 4 } })).toBeNull();
   });
 
   it("ne trouve rien loin des noeuds", () => {

@@ -335,6 +335,8 @@ export function FiltersPanel({
 export function DetailsCard({
   person,
   relation,
+  people,
+  onSelect,
   links,
   onCenter,
   onHide,
@@ -344,6 +346,9 @@ export function DetailsCard({
 }: {
   person: ResolvedPerson | null;
   relation: ResolvedRelation | null;
+  /** Personnes affichees : sert au choix au clavier, sans viser la toile. */
+  people: ResolvedPerson[];
+  onSelect: (id: string) => void;
   links: Array<{ label?: string; kind?: string; color: string; otherName: string }>;
   onCenter: () => void;
   onHide: () => void;
@@ -354,7 +359,31 @@ export function DetailsCard({
   const { t } = useI18n();
 
   if (!person && !relation) {
-    return <p className="text-xs text-muted-foreground">{t("cartographie.detailsEmpty")}</p>;
+    return (
+      <div className="flex flex-col gap-2">
+        <p className="text-xs text-muted-foreground">{t("cartographie.detailsEmpty")}</p>
+        {/* Chemin sans canvas : la selection doit exister au clavier et au lecteur
+            d'ecran, pas seulement sous un clic sur un pixel. */}
+        <label htmlFor="cartographie-person-picker" className="flex flex-col gap-1 text-xs" title={t("cartographie.detailsPickHint")}>
+          <span className="font-medium text-foreground">{t("cartographie.detailsPick")}</span>
+          <select
+            id="cartographie-person-picker"
+            value=""
+            onChange={(event) => {
+              if (event.target.value) onSelect(event.target.value);
+            }}
+            className="w-full rounded-md border border-border bg-background px-2 py-1.5 text-sm text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
+          >
+            <option value="">{t("cartographie.detailsPickPlaceholder")}</option>
+            {people.map((candidate) => (
+              <option key={candidate.id} value={candidate.id}>
+                {candidate.name}
+              </option>
+            ))}
+          </select>
+        </label>
+      </div>
+    );
   }
 
   if (relation && !person) {

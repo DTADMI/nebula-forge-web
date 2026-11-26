@@ -1357,6 +1357,9 @@ const en: Translations = {
   },
 
   cartographie: {
+    detailsPick: "Choose a person",
+    detailsPickHint: "Keyboard and screen-reader path: pick a person from the list instead of aiming at a node.",
+    detailsPickPlaceholder: "Select a person…",
     exportGroup: "Export this view:",
     subtitleShort: "Your people, your links, your colours. Import a file and read the map.",
     searchLabel: "Search for a person",
