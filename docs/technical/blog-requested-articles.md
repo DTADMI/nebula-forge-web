@@ -62,6 +62,13 @@ La passe de profondeur et de maillage sur l'ensemble du blog est **terminée** :
 | 21 | L'exception comme idéologie : power fantasy, mérite et plateformes | `exception-ideologie-power-fantasy-merite` | **planifié** (issu de la même note ; néolibéralisme, Naver/Kakao, Solo Leveling ; développer l'économie de la sérialité) |
 | 22 | Data, Spock, HAL : l'émotion dans Star Trek et la définition de la personne | `star-trek-emotion-data-spock-personne` | **planifié** (issu de la même note ; « The Measure of a Man », la puce d'émotion, Lal) |
 | 23 | La Bataille du Chili, de Patricio Guzmán : analyse détaillée | `bataille-du-chili-guzman-documentaire` | **écrit** 2026-11-26 (FR+EN, ordre 226 : trois parties, méthode, pouvoir populaire, critiques, fabrication, Jorge Müller, restauration 2K, grille ; sources vérifiées : Icarus Films, NYT 2023, Village Voice 2023, Senses of Cinema, Kael) |
+| 24 | Gauches africaines : indépendance, socialisme et désillusion (Afrique occidentale, centrale, orientale, australe) | `gauches-africaines-independance-socialisme` | **écrit** 2026-11-26 (FR+EN, ordre 227 : trois socialismes africains, quatre sous-régions, femmes et terre, coopératives, causes de l'échec, ce qui reste ; sources : Nyerere/Arusha, Senghor, Nkrumah, COSATU, Sankara) |
+| 25 | Gauches océaniennes : travaillisme, coutume et dénucléarisation | `gauches-oceaniennes-travaillisme-coutume` | **écrit** 2026-11-26 (FR+EN, ordre 228 : travaillisme australien et néo-zélandais, socialisme mélanésien, Kanaky, Polynésie, Rarotonga, Micronésie, droits autochtones ; sources : Lini, Persée, Maclellan) |
+| 26 | Gauches latino-américaines : les cycles (révolution, populisme, marée rose, reflux) | `gauches-latinoamericaines-cycles` | **planifié** (lot 2 ; distinct des notes Chili et Venezuela déjà écrites) |
+| 27 | Gauches d'Asie du Sud (Inde, Pakistan, Bangladesh, Sri Lanka, Népal) | `gauches-asie-du-sud` | **planifié** (lot 3 ; Kerala déjà traité dans la note canadienne, à ne pas répéter) |
+| 28 | Gauches d'Asie du Sud-Est (Vietnam, Indonésie, Philippines, Birmanie, Cambodge, Thaïlande) | `gauches-asie-du-sud-est` | **planifié** (lot 3) |
+| 29 | Gauches d'Asie de l'Est (Chine, Japon, Corées, Taïwan) | `gauches-asie-de-l-est` | **planifié** (lot 4) |
+| 30 | Gauches de l'Arctique : peuples, coopératives et autonomie | `gauches-arctique-peuples-cooperatives` | **planifié** (lot 2 ; prolonge la section Arctic Co-ops de la note collectivisme) |
 
 Note : le comparatif QS/PQ ne s'applique **qu'à la note sur la victoire du PQ**, pas à la série des comparatifs par niveau.
 
