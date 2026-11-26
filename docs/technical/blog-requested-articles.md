@@ -79,6 +79,7 @@ La passe de profondeur et de maillage sur l'ensemble du blog est **terminée** :
 | 38 | Gauches d'Afrique orientale et australe par pays (Tanzanie, Kenya, Zambie, Zimbabwe, Mozambique, Angola, Afrique du Sud) | `gauches-afrique-orientale-australe-pays` | **planifié** |
 | 39 | Gauches d'Asie de l'Est (Chine, Japon, Corées, Taïwan) | `gauches-asie-de-l-est` | **écrit** 2026-11-26 (FR+EN, ordre 237 : PCC, commune populaire, Deng, PCJ et syndicat d'entreprise, juche/minjung, KMT/DPP, tableau comparatif ; sources : Yang Jisheng, Dikötter, Vogel, Cumings) |
 | 40 | Note-hub : Atlas des gauches et des collectivismes, mode d'emploi | `atlas-gauches-collectivismes-monde` | **écrit** 2026-11-26 (FR+EN, ordre 238 : grille commune, trois formes de collectivisme, quatre familles, tableau des régions, mode de lecture, absences déclarées) |
+| 41 | Guide de vote : partielles fédérales du 7 décembre 2026, partis et circonscriptions | `guide-vote-partielles-federales-decembre-2026` | **écrit** 2026-11-26 (FR+EN, ordre 239 : trois circonscriptions et leurs électorats, six partis sur cinq critères, tableau, candidat·e·s et grille, CTA gauche avec limites et modifications ; sources : Élections Canada, votes du 45e Parlement, plateformes) |
 | 35 | Gauches d'Afrique de l'Ouest (Sénégal, Ghana, Guinée, Mali, Nigeria) | `gauches-afrique-de-l-ouest` | **planifié** (lot pays suivant) |
 | 36 | Gauches d'Afrique orientale et australe (Tanzanie, Kenya, Zambie, Zimbabwe, Mozambique, Angola, Afrique du Sud) | `gauches-afrique-orientale-australe` | **planifié** |
 
