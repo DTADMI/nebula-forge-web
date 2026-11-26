@@ -170,7 +170,7 @@ We recommend the NDP, and that recommendation has limits that must be named.
 
 **Four.** Ask the candidates. A precise question, a written answer, a public position: that is what remains after the campaign.
 
-**Vote NDP.** The reasons are summarised here and detailed in section 11: the federal programme furthest to the left (pharmacare, dental care, social housing, childcare, workers' rights, proportional representation), a consistent record (votes against C-39 and against the loosening on pesticides), and the refusal of a strategic vote that rewards the failure of institutions.
+**Vote for the left: federally, that means the NDP.** The reasons are summarised here and detailed in section 11: the federal programme furthest to the left (pharmacare, dental care, social housing, childcare, workers' rights, proportional representation), a consistent record (votes against C-39 and against the loosening on pesticides), and the refusal of a strategic vote that rewards the failure of institutions.
 
 And by riding: **Laurier–Sainte-Marie** for housing, homelessness and public transit; **Rosemont–La Petite-Patrie** for housing, childcare and workers' rights; **Saint-Hyacinthe–Bagot–Acton** for pesticides and farming, even where the NDP is weak, because that is where voting for your ideas says the most. A vote for your ideas is never a wasted vote: it is what makes them visible.
 

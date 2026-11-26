@@ -145,24 +145,7 @@ Enfin, je ne prétends pas que le vote pour ses idées soit toujours la bonne st
 
 Une question reste ouverte. Si le vote utile est un produit institutionnel, faut-il commencer par changer les institutions, ou par changer les comportements ? Les deux, probablement, et c'est pourquoi le vote pour ses idées et la réforme du mode de scrutin sont le même combat.
 
-## Ce que nous recommandons : voter NPD
-
-Si cet article vous a convaincu, la conclusion est concrète : **votez NPD**. Pas « votez pour vos idées » en général, pas « votez pour la gauche » dans l'abstrait : le NPD, aux élections fédérales, et le 7 décembre dans les trois circonscriptions québécoises.
-
-Voici les raisons, en résumé, et elles sont développées dans le corps de ce texte et dans le guide de vote.
-
-- **Parce que c'est le programme fédéral le plus à gauche** : assurance-médicaments complète, soins dentaires, logement social, garderies, droits des travailleurs, réforme du mode de scrutin.
-- **Parce que son bilan va dans le même sens que son programme** : il a voté contre les mesures de retour au travail et contre l'assouplissement sur les pesticides, et il a fait adopter des mesures sociales pendant l'alliance de 2022-2024.
-- **Parce qu'un vote pour ses idées est un investissement** : chaque voix comptée rend une position visible, et les idées minoritaires deviennent majoritaires par cette visibilité, pas par l'arithmétique du moins pire.
-- **Parce que le vote utile récompense le défaut des institutions** : un gouvernement qui sait qu'il sera réélu n'a aucune raison de se réformer, et un vote qui dit « je vous critique mais je vote pour vous » lui apprend exactement cela.
-
-Et dans chaque circonscription, la raison est la même, avec un enjeu local qui change :
-
-- **Laurier–Sainte-Marie** : le NPD y porte le logement, l'itinérance et le transport collectif, dans un centre-ville où ces enjeux sont les plus urgents.
-- **Rosemont–La Petite-Patrie** : le NPD y porte le logement, les garderies et les droits des travailleurs, dans des quartiers populaires où la gauche est majoritaire mais divisée.
-- **Saint-Hyacinthe–Bagot–Acton** : le NPD y est plus faible, et nous le disons. C'est justement là que le vote pour ses idées compte le plus : dans une circonscription agricole, un vote pour un programme qui refuse l'assouplissement sur les pesticides dit quelque chose que l'arithmétique du vote utile efface.
-
-Un vote pour ses idées n'est jamais un vote perdu : c'est ce qui les rend visibles. Et si vous voulez vérifier ce que ces mesures feraient aux revenus, le simulateur est juste en dessous.
+La conclusion pratique de cet article appartient au guide de vote : c'est là que les partis, les circonscriptions et les raisons de choisir le NPD sont détaillés. Ce texte a fait un travail plus étroit, et il le laisse ouvert : si le vote utile est un produit institutionnel, alors voter pour ses idées et réformer le mode de scrutin sont le même combat.
 
 ## Explorez dans le simulateur
 
