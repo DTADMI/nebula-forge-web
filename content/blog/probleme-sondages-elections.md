@@ -182,6 +182,16 @@ La conclusion méthodologique est une grille, et elle doit être appliquée à c
 
 **Dix. Que dit le sondage, et que dit le commentaire ?** La distinction est souvent la plus utile.
 
+## 13. Un contre-outil : Pollbuster
+
+La Brèche a mis en ligne **Pollbuster** (pollbuster.fr), un outil gratuit qui analyse les sondages de la présidentielle française de 2027. Le principe est simple, et il est cohérent avec la critique de cet article : comparer les intentions publiées à ce que l'on a observé lors des élections de 2002 à 2022, et à un modèle « Pollbuster », puis signaler des anomalies. Le site mentionne trois exemples : un vote inhabituel selon la catégorie sociale, un score jamais atteint dans le passé, et un total supérieur à 100 %.
+
+Ce que l'outil apporte. Il applique la critique **au cas par cas**, au lieu de la laisser à l'état de principe : chaque sondage est confronté à une série historique et à un modèle, et l'écart est rendu visible. Il donne aussi un **contre-modèle explicite**, donc discutable, ce qui vaut mieux qu'une méfiance vague. Et il rappelle que la critique des sondages peut devenir un instrument, pas seulement un essai.
+
+Ses limites. C'est un outil **militant**, produit par une organisation qui a une position, et il faut le savoir. Un modèle est lui aussi une **construction** : il dépend de catégories sociales, de comportements passés et de pondérations, et ses hypothèses doivent être examinées comme celles des instituts qu'il critique. Enfin, il ne remplace pas l'examen des questions, du mode et de l'échantillon : il compare des résultats, il ne dit pas comment ils ont été produits.
+
+Ce qu'il confirme, et c'est l'essentiel : la remise en question des prémisses n'est pas une position de principe. Elle peut devenir une méthode, avec des chiffres, des sources et des vérifications. C'est en cela que l'outil est utile, même à ceux qui n'en partagent pas les conclusions.
+
 ## 14. Ce que ce texte ne résout pas
 
 Je n'ai pas mesuré la qualité des instituts : cela demanderait des données sur leurs méthodes, et elles ne sont pas toutes publiques.

@@ -182,6 +182,16 @@ The methodological conclusion is a grid, and it must be applied to each poll, no
 
 **Ten. What does the poll say, and what does the commentary say?** The distinction is often the most useful.
 
+## 13. A counter-tool: Pollbuster
+
+La Brèche has launched **Pollbuster** (pollbuster.fr), a free tool that analyses polls for the French 2027 presidential election. The principle is simple, and consistent with this article's critique: compare published intentions with what was observed in the 2002-2022 elections, and with a "Pollbuster" model, then flag anomalies. The site mentions three examples: a vote unusual for the social category, a score never reached in the past, and a total above 100%.
+
+What the tool brings. It applies the critique **case by case**, instead of leaving it as a principle: each poll is confronted with a historical series and a model, and the gap is made visible. It also provides an **explicit counter-model**, therefore debatable, which is better than vague distrust. And it reminds us that poll criticism can become an instrument, not only an essay.
+
+Its limits. It is an **activist** tool, produced by an organisation with a position, and that must be known. A model is also a **construction**: it depends on social categories, past behaviours and weightings, and its assumptions must be examined like those of the institutes it criticises. Finally, it does not replace the examination of questions, mode and sample: it compares results, it does not say how they were produced.
+
+What it confirms, and this is the essential point: questioning the premises is not a matter of principle. It can become a method, with figures, sources and checks. That is what makes the tool useful, even to those who do not share its conclusions.
+
 ## 14. What this text does not settle
 
 I have not measured the quality of pollsters: that would require data on their methods, and not all of it is public.
