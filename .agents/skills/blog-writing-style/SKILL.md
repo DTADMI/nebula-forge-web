@@ -356,3 +356,19 @@ continue. **Paragraphes de 2 a 4 phrases, narratifs, qui s'enchainent.**
 
 Et la contrepartie non negociable : la voix ne dispense jamais de la **source**
 (NF-BLOG-003). Le relachement documentaire de l'ancien blog ne se copie pas.
+
+### La recherche ne s'abandonne pas (NF-SRC-001)
+
+Une note s'appuie sur des pages **ouvertes**, pas sur des resultats de recherche
+non lus. Un `429`, un `403` ou un resultat vide se **reprend** (autre
+fournisseur, autre formulation, page directe) avant d'etre traite comme une
+reponse. Si la reprise est impossible dans la passe, la requete s'inscrit dans
+`docs/technical/research-ledger.json` :
+
+```
+node scripts/nf-research-ledger.mjs --add --query "..." --reason "429 exa" --target content/blog/<slug>.md
+node scripts/nf-research-ledger.mjs --resolve <id> --resolution "ce qui a ete trouve" --source <url>
+```
+
+Un fait non verifie se tait ou se declare dans une entree de verification. Un
+angle editorial est permis ; un chiffre invente ne l'est pas.
