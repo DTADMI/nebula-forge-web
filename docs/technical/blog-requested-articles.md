@@ -247,6 +247,7 @@ Verification : `pnpm build:blog && pnpm check:blog` (garde-fou complet, 149 note
 | Data, Spock, HAL : l'émotion dans Star Trek | `star-trek-emotion-data-spock-personne` | basse | « The Measure of a Man », puce, Lal |
 | Gauches d'Afrique de l'Ouest par pays (Sénégal, Ghana, Guinée, Mali, Nigeria) | `gauches-afrique-de-l-ouest-pays` | moyenne | à différencier de la note régionale 227 (angle État-providence et syndicats) |
 | Gauches d'Afrique orientale et australe par pays | `gauches-afrique-orientale-australe-pays` | moyenne | Tanzanie, Kenya, Zambie, Zimbabwe, Mozambique, Angola, Afrique du Sud |
+| Gauches d'Afrique centrale par pays | `gauches-afrique-centrale-pays` | moyenne | Gabon, Tchad, RCA, Guinée équatoriale, São Tomé-et-Principe, Congo-Brazzaville (la RDC et le Cameroun ont déjà leurs notes) |
 | Asie centrale et Caucase | `gauches-asie-centrale-caucase` | basse | héritage soviétique, indépendances |
 | Moyen-Orient et Afrique du Nord | `gauches-moyen-orient-afrique-du-nord` | basse | absent de l'atlas, déclaré comme limite |
 | Caraïbes | `gauches-caraibes` | basse | traité en partie dans la note latino-américaine |
@@ -329,3 +330,13 @@ Political Economy.
 
 Reste planifié : vengeance et manhwa, l'exception comme idéologie, Asie centrale
 et Caucase, Moyen-Orient et Afrique du Nord, Caraïbes, Europe, Data/Spock/HAL.
+
+### État Afrique centrale (2026-11-26)
+
+Déjà écrit : la section « Afrique centrale » de la note régionale
+`gauches-africaines-independance-socialisme`, la note `gauche-congolaise-lumumba-mobutu`
+(RDC) et la note `gauche-camerounaise-upc-independance` (Cameroun).
+
+**Manquant** : une note par pays pour le Gabon, le Tchad, la RCA, la Guinée
+équatoriale, São Tomé-et-Principe et le Congo-Brazzaville. Ajoutée au RAF sous
+`gauches-afrique-centrale-pays`.
