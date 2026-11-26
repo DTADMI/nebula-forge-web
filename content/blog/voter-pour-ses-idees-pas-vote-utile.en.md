@@ -3,8 +3,8 @@ id: voter-pour-ses-idees-pas-vote-utile
 order: 240
 title: "Vote for your ideas, not for the lesser evil"
 titleEn: "Vote for your ideas, not for the lesser evil"
-excerpt: "Strategic voting presents itself as a calculation of reason. It is in fact a bet on polls, a self-fulfilling prophecy, and a mechanism that teaches institutions they can avoid reform. Here are the arguments, the objections, and a method."
-excerptEn: "Strategic voting presents itself as a calculation of reason. It is in fact a bet on polls, a self-fulfilling prophecy, and a mechanism that teaches institutions they can avoid reform. Here are the arguments, the objections, and a method."
+excerpt: "Strategic voting presents itself as a calculation of reason. It is in fact a bet on polls, a self-fulfilling prophecy, and a mechanism that teaches institutions they can avoid reform. Here are the arguments, the objections, and a method, without depending on any particular country or election."
+excerptEn: "Strategic voting presents itself as a calculation of reason. It is in fact a bet on polls, a self-fulfilling prophecy, and a mechanism that teaches institutions they can avoid reform. Here are the arguments, the objections, and a method, without depending on any particular country or election."
 category: Démocratie & Société
 date: 2026-11-26
 status: published
@@ -15,31 +15,35 @@ At the end of every campaign, you will be told that the time for ideas is over a
 
 These sentences sound obvious. They are in fact arguments, with premises, conditions and effects. And when examined, they hold up less well than they appear.
 
-This article defends a simple thesis: **vote for your ideas**, not for the lesser evil. It gives the arguments, takes the objections seriously, and acknowledges the cases where the choice is costly. It is possible to vote differently: voters have done it, minority parties have become majorities, and this text proposes concrete steps to do it without telling yourself stories.
+This article defends a simple thesis: **vote for your ideas**, not for the lesser evil. It is general: it is not about any particular country, and it does not recommend any party. It gives the arguments, takes the objections seriously, and acknowledges the cases where the choice is costly. It is possible to vote differently: voters have done it in several countries, minority parties have become majorities, and this text proposes concrete steps to do it without telling yourself stories.
 
-## 1. The word "useful" does the work for us
+## 1. Two ways of thinking about voting
 
-Strategic voting is a vote that does not choose the party one prefers, but the one judged able to beat the one one fears.
+There are two ways of understanding what a ballot does.
 
-The definition is clear, and it hides an operation: it shifts the question from "what do I want?" to "what can happen?". That shift is not neutral. It assumes that voting is a selection instrument, and that its only purpose is to produce the least bad outcome.
+The first is **instrumental**. The vote is a means to an outcome: I vote so that my candidate wins, and I choose the one most likely to beat the one I fear. This is the conception that dominates media discourse, and it has a logic: in a single-member district, a lost seat is a lost seat.
 
-But a vote does two things at once. It selects a candidate, and it expresses a position. Strategic voting does not suppress the second function: it replaces it with another expression, that of fear. One no longer expresses what one wants, one expresses what one avoids.
+The second is **expressive**. The vote is an act through which I say what I think, I recognise myself in a position, I send a signal to parties, media and other voters. This conception does not deny the outcome: it adds a dimension the first ignores.
+
+These two conceptions are not symmetrical. The first assumes that my vote is decisive, and that I know others' intentions. The second assumes nothing of the sort: it holds even when my vote decides nothing, which is the most frequent case.
 
 ## 2. What strategic voting assumes
 
-Three premises, and each is fragile.
+Strategic voting is a vote that does not choose the party one prefers, but the one judged able to beat the one one fears.
 
-**First premise: polls tell the truth.** Strategic voting rests on voting intentions, and voting intentions are imperfect measures: samples, margins of error, context effects, shy voters. A calculation based on a poll is a calculation based on an estimate.
+The definition is clear, and it hides an operation: it shifts the question from "what do I want?" to "what can happen?". That shift is not neutral. It assumes three things.
 
-**Second premise: others will make the same calculation.** Strategic voting only has an effect if many people do it. If they do not, the one who sacrificed their vote has lost it for nothing.
+**First, that polls tell the truth.** Strategic voting rests on voting intentions, and voting intentions are imperfect measures: samples, margins of error, context effects, shy voters. A calculation based on a poll is a calculation based on an estimate.
 
-**Third premise: the vote is decisive.** The probability that an individual vote decides an election is tiny. Brennan and Lomasky showed it: in most elections, a vote has practically no chance of being decisive. If voting were purely instrumental, nobody would vote. So voting is also, and above all, an act of expression.
+**Second, that others will make the same calculation.** Strategic voting only has an effect if many people do it. If they do not, the one who sacrificed their vote has lost it for nothing.
+
+**Third, that the vote is decisive.** The probability that an individual vote decides an election is tiny. Brennan and Lomasky showed it: in most elections, a vote has practically no chance of being decisive. If voting were purely instrumental, nobody would vote.
 
 ## 3. Voting is also an expressive act
 
-The economics of voting produced a useful distinction. **Instrumental** voting aims at an outcome: I vote so that my candidate wins. **Expressive** voting aims at an expression: I vote to say what I think, to recognise myself in a position, to send a signal.
+The economics of voting produced a useful distinction, and it holds for every system.
 
-Brennan and Lomasky, in *Democracy and Decision* (1993), argue that the expressive element dominates, because the probability of being decisive is too low to justify the cost of voting. Geoffrey Brennan and James Buchanan had formulated the idea in 1984, and Gordon Tullock had sketched it in 1971.
+Geoffrey Brennan and Loren Lomasky, in *Democracy and Decision* (1993), argue that the expressive element dominates, because the probability of being decisive is too low to justify the cost of voting. Geoffrey Brennan and James Buchanan had formulated the idea as early as 1984, and Gordon Tullock had sketched it in 1971. Voting then resembles less a purchase than a support: one expresses a position, as one cheers for a team.
 
 This theory has political implications. If voting is expressive, then strategic voting is a form of **self-censorship**: one renounces expressing what one thinks in the name of an outcome one cannot guarantee. And that censorship has a collective cost, because it deprives the debate of the positions it makes invisible.
 
@@ -59,7 +63,7 @@ Maurice Duverger formulated a "law" in 1951: first-past-the-post tends to produc
 
 The mechanism has two stages. A **mechanical** stage: the party that comes first takes the seat, and the others' votes are lost. A **psychological** stage: voters, anticipating this, stop voting for small parties.
 
-This law is not a fatality. More recent work, including Gary Cox's, has shown that the number of parties depends on conditions: information, number of ridings, degree of coordination. And a 2022 study on third-party voting in single-member districts shows that such voting remains a reality, despite strategic pressure.
+This law is not a fatality. More recent work, including Gary Cox's, has shown that the number of parties depends on conditions: information, number of districts, degree of coordination. And a 2022 study on third-party voting in single-member districts shows that such voting remains a reality, despite strategic pressure.
 
 In other words: two-partyism is not a law of nature, it is an **equilibrium**, and an equilibrium shifts when behaviours change.
 
@@ -75,9 +79,9 @@ This is not a moral argument, it is a mechanical one. The vote is one of the rar
 
 ## 7. Minority ideas become majorities
 
-A third argument, historical this time.
+A third argument, historical this time, and it does not depend on any country.
 
-The ideas that govern today were minority ideas yesterday. The British Labour Party is founded in 1900 with a handful of seats, and becomes the main party of the left in 1922. The German Greens enter the Bundestag in 1983 with a handful of MPs, and ecology becomes a mandatory dimension of every programme. Same-sex marriage was a marginal demand in the 1980s, and it is now legal in about thirty countries.
+The ideas that govern today were minority ideas yesterday. British Labour is founded in 1900 with a handful of seats, and becomes the main party of the left in 1922. The German Greens enter the Bundestag in 1983 with a handful of MPs, and ecology becomes a mandatory dimension of every programme. Same-sex marriage was a marginal demand in the 1980s, and it is now legal in about thirty countries.
 
 These transformations did not come from strategic voting. They came from votes that said something before it was majority, and from organisations that carried the idea between elections.
 
@@ -101,7 +105,7 @@ They must be taken seriously, because they are often good.
 
 It would be dishonest to claim the choice is always free.
 
-In a close duel between two opposed parties, voting for a third can indeed help the one you like least. The cost is real, and it must be faced.
+In a close duel between two opposed parties, voting for a third can indeed help the one you like least. The cost is real, and it must be faced. It is the case that single-member systems make most painful, and it does not disappear by decree.
 
 But there are three ways to reduce that cost, and they are institutional.
 
@@ -109,19 +113,23 @@ But there are three ways to reduce that cost, and they are institutional.
 
 **The second is coalition.** In a system where parties must ally to govern, voting for a small party is not throwing your vote away: it is weighing on the coalition.
 
-**The third is the threshold.** A low electoral threshold allows small parties in, and reduces strategic pressure.
+**The third is the threshold.** A low electoral threshold allows small parties in, and reduces strategic pressure. Germany long used a five-percent threshold, which produces the opposite effect: votes below it do not count, and voters know it.
 
-In other words: strategic voting is not an anthropological fatality, it is an **institutional product**. Changing institutions changes the calculation.
+## 10. What changes depending on the type of election
 
-## 10. What it changes in a by-election
+Voting for your ideas does not translate the same way in every election, and that is one more reason not to make it an abstract rule.
 
-A by-election is an interesting case, because the national result is already decided.
+**In a single-member general election**, strategic voting has its maximum cost, and that is where its supporters have their best arguments. France in 2002, where the second round was fought between a right-wing candidate and a far-right candidate, produced a "republican front" that is the most cited example of strategic voting. The United Kingdom in 2019 produced explicit "tactical voting" campaigns, with websites indicating which non-Conservative candidate was most likely to win.
 
-On 7 December 2026, three Quebec ridings vote, and the government already has its majority. One seat more or less brings nobody down. In that context, strategic voting loses its strongest justification: there is no government to bring down, there is a signal to send.
+**In a by-election**, the national result is already decided, and strategic voting loses its strongest justification: there is no government to bring down, there is a signal to send.
 
-Voting for your ideas in a by-election therefore does two things: choosing the best carrier of local issues, and refusing to reward a record. The two can coincide, and they do not always coincide.
+**In a municipal election**, systems are often proportional or mixed, and coalitions are the rule: voting for a small party is not throwing your vote away, it is weighing on the negotiation.
 
-We wrote a guide on those by-elections, and we recommend the NDP there, because it is the federal programme furthest to the left. That is not a strategic recommendation: it is a recommendation to vote for ideas, with what we would add and what we would correct.
+**In a referendum**, the strategic voting question does not arise in the same way: there is no candidate to elect, there is a position to take, and the minority camp can become majority if its argument holds.
+
+**In New Zealand**, the shift to a mixed-member system in the late 1990s reduced strategic pressure and brought new parties into Parliament. **In Ireland**, the single transferable vote allows several preferences to be expressed, and it reduces the anxiety of the wasted vote.
+
+The lesson is clear: strategic voting is not an anthropological fatality, it is an **institutional product**. Changing institutions changes the calculation.
 
 ## 11. A method in four questions
 
@@ -145,11 +153,9 @@ Finally, I do not claim that voting for one's ideas is always the right strategy
 
 One question remains open. If strategic voting is an institutional product, should we start by changing institutions, or by changing behaviours? Probably both, and that is why voting for one's ideas and electoral reform are the same fight.
 
-The practical conclusion of this article belongs to the voting guide: that is where the parties, the ridings and the reasons to choose the NDP are detailed. This text has done a narrower job, and it leaves it open: if strategic voting is an institutional product, then voting for your ideas and electoral reform are the same fight.
-
 ## Explore the simulator
 
-An informed vote needs figures, not only intentions. The [federal simulator](/simulateur-federal) allows testing what a measure would do to incomes, and the [municipal simulator](/simulateur-municipal) takes the question to the scale of Montreal. To apply these arguments to a real election, the [voting guide for the 7 December by-elections](/blog/guide-vote-partielles-federales-decembre-2026) gives the ridings, the parties and the criteria. And the note on [the by-elections and the cost of the centre](/blog/partielles-decembre-2026-centre-cout-gauche-scenarios) gives the detailed record.
+An informed vote needs figures, not only intentions. The [federal simulator](/simulateur-federal) allows testing what a measure would do to incomes, and the [municipal simulator](/simulateur-municipal) takes the question to the scale of Montreal. To see these arguments applied to a concrete case, the [voting guide for the by-elections](/blog/guide-vote-partielles-federales-decembre-2026) gives the parties, the ridings and the criteria; the note on [electoral systems](/blog/modes-scrutin-quebec-impact-elections-reforme) explains what the electoral rule changes in the calculation.
 
 > **Go deeper: what expressive theory changes**
 >
@@ -167,10 +173,10 @@ An informed vote needs figures, not only intentions. The [federal simulator](/si
 >
 > **Further reading**
 >
-> - [The voting guide for the 7 December by-elections](/blog/guide-vote-partielles-federales-decembre-2026).
-> - [The by-elections: what the centre costs](/blog/partielles-decembre-2026-centre-cout-gauche-scenarios).
+> - [The voting guide for the by-elections](/blog/guide-vote-partielles-federales-decembre-2026), for an application to a real election.
 > - [Electoral systems and reform](/blog/modes-scrutin-quebec-impact-elections-reforme).
 > - [The 2025 federal comparison](/blog/elections-federales-2025-programmes-partis-impacts).
+> - [Our programme in detail](/blog/programme-detail-multi-partis).
 > - The [glossary](/glossaire) for the notions of strategic vote, first-past-the-post and proportional representation.
 
-**Sources**: Geoffrey Brennan and Loren Lomasky, Democracy and Decision, Cambridge University Press, 1993 · Geoffrey Brennan and James Buchanan, "Voter Choice: Evaluating Political Alternatives", American Behavioral Scientist, 1984 · Gordon Tullock, "The Charity of the Uncharitable", Western Economic Journal, 1971 · Maurice Duverger, Les partis politiques, Armand Colin, 1951 · Gary Cox, Making Votes Count, Cambridge University Press, 1997 · "[Why do voters vote for third parties in single member districts?](https://journals.sagepub.com/doi/10.1177/13540688221100940)", Party Politics, 2022 · Paul Lazarsfeld, Bernard Berelson and Hazel Gaudet, The People's Choice, 1944 · Elisabeth Noelle-Neumann, "The Spiral of Silence", Journal of Communication, 1974 · Arend Lijphart, Patterns of Democracy, Yale University Press, 1999 · "[The Brennan-Lomasky Test of Expressive Voting](https://www.mdpi.com/2227-7099/6/3/51)", Economies, 2018 · Internal documents: `docs/technical/political-data-federal-votes-45.md`, note `partielles-decembre-2026-centre-cout-gauche-scenarios`.
+**Sources**: Geoffrey Brennan and Loren Lomasky, Democracy and Decision, Cambridge University Press, 1993 · Geoffrey Brennan and James Buchanan, "Voter Choice: Evaluating Political Alternatives", American Behavioral Scientist, 1984 · Gordon Tullock, "The Charity of the Uncharitable", Western Economic Journal, 1971 · Maurice Duverger, Les partis politiques, Armand Colin, 1951 · Gary Cox, Making Votes Count, Cambridge University Press, 1997 · "[Why do voters vote for third parties in single member districts?](https://journals.sagepub.com/doi/10.1177/13540688221100940)", Party Politics, 2022 · Paul Lazarsfeld, Bernard Berelson and Hazel Gaudet, The People's Choice, 1944 · Elisabeth Noelle-Neumann, "The Spiral of Silence", Journal of Communication, 1974 · Arend Lijphart, Patterns of Democracy, Yale University Press, 1999 · "[The Brennan-Lomasky Test of Expressive Voting](https://www.mdpi.com/2227-7099/6/3/51)", Economies, 2018 · "[Electoral system of New Zealand](https://en.wikipedia.org/wiki/Electoral_system_of_New_Zealand)" and "[Single transferable vote](https://en.wikipedia.org/wiki/Single_transferable_vote)", Wikipedia (consulted 26 November 2026).

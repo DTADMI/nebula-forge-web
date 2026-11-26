@@ -3,8 +3,8 @@ id: voter-pour-ses-idees-pas-vote-utile
 order: 240
 title: "Voter pour ses idées, pas pour le moins pire"
 titleEn: "Vote for your ideas, not for the lesser evil"
-excerpt: "Le vote utile se présente comme un calcul de raison. Il est en réalité un pari sur des sondages, une prophétie qui se réalise, et un mécanisme qui apprend aux institutions qu'elles peuvent ne pas se réformer. Voici les arguments, les objections, et une méthode."
-excerptEn: "Strategic voting presents itself as a calculation of reason. It is in fact a bet on polls, a self-fulfilling prophecy, and a mechanism that teaches institutions they can avoid reform. Here are the arguments, the objections, and a method."
+excerpt: "Le vote utile se présente comme un calcul de raison. Il est en réalité un pari sur des sondages, une prophétie qui se réalise, et un mécanisme qui apprend aux institutions qu'elles peuvent ne pas se réformer. Voici les arguments, les objections, et une méthode, sans dépendre d'un pays ni d'un scrutin particulier."
+excerptEn: "Strategic voting presents itself as a calculation of reason. It is in fact a bet on polls, a self-fulfilling prophecy, and a mechanism that teaches institutions they can avoid reform. Here are the arguments, the objections, and a method, without depending on any particular country or election."
 category: Démocratie & Société
 date: 2026-11-26
 status: published
@@ -15,31 +15,35 @@ On vous dira, à la fin de chaque campagne, que le temps des idées est passé e
 
 Ces phrases ont l'air d'évidence. Elles sont en réalité des arguments, avec des prémisses, des conditions et des effets. Et quand on les examine, elles tiennent moins bien qu'elles en ont l'air.
 
-Cet article défend une thèse simple : **il faut voter pour ses idées**, pas pour le moins pire. Il donne les arguments, il prend les objections au sérieux, et il reconnaît les cas où le choix coûte cher. Il est possible de voter autrement : des électeurs l'ont fait, des partis minoritaires sont devenus majoritaires, et ce texte propose des pistes concrètes pour le faire sans se raconter d'histoires.
+Cet article défend une thèse simple : **il faut voter pour ses idées**, pas pour le moins pire. Il est général : il ne porte sur aucun pays en particulier, et il ne recommande aucun parti. Il donne les arguments, il prend les objections au sérieux, et il reconnaît les cas où le choix coûte cher. Il est possible de voter autrement : des électeurs l'ont fait dans plusieurs pays, des partis minoritaires sont devenus majoritaires, et ce texte propose des pistes concrètes pour le faire sans se raconter d'histoires.
 
-## 1. Le mot « utile » fait le travail à notre place
+## 1. Deux façons de penser le vote
 
-Le vote utile est un vote qui ne choisit pas le parti qu'on préfère, mais celui qu'on juge capable de battre celui qu'on craint.
+Il y a deux façons de comprendre ce que fait un bulletin.
 
-La définition est claire, et elle cache une opération : elle déplace la question de « qu'est-ce que je veux ? » vers « qu'est-ce qui peut arriver ? ». Ce déplacement n'est pas neutre. Il suppose que le vote est un instrument de sélection, et que son seul but est de produire le résultat le moins mauvais.
+La première est **instrumentale**. Le vote est un moyen d'obtenir un résultat : je vote pour que mon candidat gagne, et je choisis celui qui a le plus de chances de battre celui que je crains. C'est la conception qui domine le discours médiatique, et elle a une logique : dans un scrutin uninominal, un siège perdu est un siège perdu.
 
-Or un vote fait deux choses à la fois. Il sélectionne un candidat, et il exprime une position. Le vote utile ne supprime pas la seconde fonction : il la remplace par une autre expression, celle de la peur. On n'exprime plus ce qu'on veut, on exprime ce qu'on évite.
+La seconde est **expressive**. Le vote est un acte par lequel je dis ce que je pense, je me reconnais dans une position, j'envoie un signal aux partis, aux médias et aux autres électeurs. Cette conception ne nie pas le résultat : elle ajoute une dimension que la première ignore.
+
+Ces deux conceptions ne sont pas symétriques. La première suppose que mon vote est décisif, et que je connais les intentions des autres. La seconde ne suppose rien de tel : elle tient même quand mon vote ne décide de rien, ce qui est le cas le plus fréquent.
 
 ## 2. Ce que le vote utile suppose
 
-Trois prémisses, et chacune est fragile.
+Le vote utile, ou vote stratégique, est un vote qui ne choisit pas le parti qu'on préfère, mais celui qu'on juge capable de battre celui qu'on craint.
 
-**Première prémisse : les sondages disent la vérité.** Le vote utile repose sur des intentions de vote, et les intentions de vote sont des mesures imparfaites : échantillons, marges d'erreur, effets de contexte, votes honteux. Un calcul fondé sur un sondage est un calcul fondé sur une estimation.
+La définition est claire, et elle cache une opération : elle déplace la question de « qu'est-ce que je veux ? » vers « qu'est-ce qui peut arriver ? ». Ce déplacement n'est pas neutre. Il suppose trois choses.
 
-**Deuxième prémisse : les autres vont faire le même calcul.** Le vote utile n'a d'effet que si beaucoup de gens le font. S'ils ne le font pas, celui qui s'est sacrifié a perdu sa voix sans rien gagner.
+**Premièrement, que les sondages disent la vérité.** Le vote utile repose sur des intentions de vote, et les intentions de vote sont des mesures imparfaites : échantillons, marges d'erreur, effets de contexte, votes honteux. Un calcul fondé sur un sondage est un calcul fondé sur une estimation.
 
-**Troisième prémisse : le vote est décisif.** La probabilité qu'un vote individuel décide d'une élection est infime. Brennan et Lomasky l'ont montré : dans la plupart des scrutins, un vote n'a pratiquement aucune chance d'être décisif. Si le vote était purement instrumental, personne ne voterait. Donc le vote est aussi, et surtout, un acte d'expression.
+**Deuxièmement, que les autres vont faire le même calcul.** Le vote utile n'a d'effet que si beaucoup de gens le font. S'ils ne le font pas, celui qui s'est sacrifié a perdu sa voix sans rien gagner.
+
+**Troisièmement, que le vote est décisif.** La probabilité qu'un vote individuel décide d'une élection est infime. Brennan et Lomasky l'ont montré : dans la plupart des scrutins, un vote n'a pratiquement aucune chance d'être décisif. Si le vote était purement instrumental, personne ne voterait.
 
 ## 3. Le vote est aussi un acte expressif
 
-L'économie du vote a produit une distinction utile. Le vote **instrumental** vise un résultat : je vote pour que mon candidat passe. Le vote **expressif** vise une expression : je vote pour dire ce que je pense, pour me reconnaître dans une position, pour envoyer un signal.
+L'économie du vote a produit une distinction utile, et elle vaut pour tous les systèmes.
 
-Brennan et Lomasky, dans *Democracy and Decision* (1993), soutiennent que l'élément expressif domine, parce que la probabilité d'être décisif est trop faible pour justifier le coût du vote. Geoffrey Brennan et James Buchanan avaient formulé l'idée dès 1984, et Gordon Tullock l'avait esquissée en 1971.
+Geoffrey Brennan et Loren Lomasky, dans *Democracy and Decision* (1993), soutiennent que l'élément expressif domine, parce que la probabilité d'être décisif est trop faible pour justifier le coût du vote. Geoffrey Brennan et James Buchanan avaient formulé l'idée dès 1984, et Gordon Tullock l'avait esquissée en 1971. Le vote ressemble alors moins à un achat qu'à un soutien : on exprime une position, comme on encourage une équipe.
 
 Cette théorie a des implications politiques. Si le vote est expressif, alors le vote utile est une forme d'**auto-censure** : on renonce à exprimer ce qu'on pense au nom d'un résultat qu'on ne peut pas garantir. Et cette censure a un coût collectif, parce qu'elle prive le débat des positions qu'elle rend invisibles.
 
@@ -75,7 +79,7 @@ Ce n'est pas un argument moral, c'est un argument mécanique. Le vote est l'un d
 
 ## 7. Les idées minoritaires deviennent majoritaires
 
-Un troisième argument, historique cette fois.
+Un troisième argument, historique cette fois, et il ne dépend d'aucun pays.
 
 Les idées qui gouvernent aujourd'hui ont été minoritaires hier. Le Labour britannique est fondé en 1900 avec quelques sièges, et il devient le principal parti de gauche en 1922. Les Verts allemands entrent au Bundestag en 1983 avec une poignée de députés, et l'écologie devient une dimension obligatoire de tous les programmes. Le mariage entre personnes de même sexe était une revendication marginale dans les années 1980, et il est devenu légal dans une trentaine de pays.
 
@@ -101,7 +105,7 @@ Il faut les prendre au sérieux, parce qu'ils sont souvent bons.
 
 Il serait malhonnête de prétendre que le choix est toujours gratuit.
 
-Dans un duel serré entre deux partis que tout oppose, voter pour un troisième peut effectivement aider celui qu'on préfère le moins. Le coût est réel, et il faut le regarder en face.
+Dans un duel serré entre deux partis que tout oppose, voter pour un troisième peut effectivement aider celui qu'on préfère le moins. Le coût est réel, et il faut le regarder en face. C'est le cas que les systèmes uninominaux rendent le plus douloureux, et il ne disparaît pas par décret.
 
 Mais il y a trois façons de réduire ce coût, et elles sont institutionnelles.
 
@@ -109,19 +113,23 @@ Mais il y a trois façons de réduire ce coût, et elles sont institutionnelles.
 
 **La deuxième est la coalition.** Dans un système où les partis doivent s'allier pour gouverner, voter pour un petit parti n'est pas jeter son vote : c'est peser sur la coalition.
 
-**La troisième est le seuil.** Un seuil électoral bas permet aux petits partis d'entrer, et il réduit la pression stratégique.
+**La troisième est le seuil.** Un seuil électoral bas permet aux petits partis d'entrer, et il réduit la pression stratégique. L'Allemagne a longtemps utilisé un seuil de cinq pour cent, qui produit l'effet inverse : les voix en dessous ne comptent pas, et les électeurs le savent.
 
-Autrement dit : le vote utile n'est pas une fatalité anthropologique, c'est un **produit institutionnel**. Changer les institutions change le calcul.
+## 10. Ce que ça change selon le type de scrutin
 
-## 10. Ce que ça change dans une partielle
+Le vote pour ses idées ne se traduit pas de la même façon dans tous les scrutins, et c'est une raison de plus pour ne pas en faire une règle abstraite.
 
-Une partielle est un cas intéressant, parce que le résultat national est déjà joué.
+**Dans une élection générale uninominale**, le vote utile a son coût maximal, et c'est là que les partisans du calcul ont leurs meilleurs arguments. La France de 2002, où un second tour s'est joué entre un candidat de droite et un candidat d'extrême droite, a produit un « front républicain » qui est l'exemple le plus cité du vote utile. Le Royaume-Uni de 2019 a produit des campagnes de « vote tactique » explicites, avec des sites qui indiquaient quel candidat non conservateur avait le plus de chances de gagner.
 
-Le 7 décembre 2026, trois circonscriptions québécoises votent, et le gouvernement a déjà sa majorité. Un siège de plus ou de moins ne renverse personne. Dans ce contexte, le vote utile perd sa justification la plus forte : il n'y a pas de gouvernement à faire tomber, il y a un signal à envoyer.
+**Dans une partielle**, le résultat national est déjà joué, et le vote utile perd sa justification la plus forte : il n'y a pas de gouvernement à faire tomber, il y a un signal à envoyer.
 
-Voter pour ses idées dans une partielle, c'est donc faire deux choses : choisir le meilleur porteur des enjeux locaux, et refuser de récompenser un bilan. Les deux peuvent coïncider, et elles ne coïncident pas toujours.
+**Dans une municipale**, les systèmes sont souvent proportionnels ou mixtes, et les coalitions sont la règle : voter pour un petit parti n'est pas jeter son vote, c'est peser sur la négociation.
 
-Nous avons écrit un guide sur ces partielles, et nous y recommandons le NPD, parce que c'est le programme fédéral le plus à gauche. Ce n'est pas une recommandation de vote utile : c'est une recommandation de vote pour des idées, avec ce que nous y ajouterions et ce que nous y corrigerions.
+**Dans un référendum**, la question du vote utile ne se pose pas de la même façon : il n'y a pas de candidat à faire élire, il y a une position à prendre, et le camp minoritaire peut devenir majoritaire si son argument tient.
+
+**En Nouvelle-Zélande**, le passage au scrutin mixte à finales des années 1990 a réduit la pression stratégique et fait entrer de nouveaux partis au Parlement. **En Irlande**, le scrutin à vote transférable permet d'exprimer plusieurs préférences, et il réduit l'angoisse du vote perdu.
+
+La leçon est claire : le vote utile n'est pas une fatalité anthropologique, c'est un **produit institutionnel**. Changer les institutions change le calcul.
 
 ## 11. Une méthode en quatre questions
 
@@ -145,11 +153,9 @@ Enfin, je ne prétends pas que le vote pour ses idées soit toujours la bonne st
 
 Une question reste ouverte. Si le vote utile est un produit institutionnel, faut-il commencer par changer les institutions, ou par changer les comportements ? Les deux, probablement, et c'est pourquoi le vote pour ses idées et la réforme du mode de scrutin sont le même combat.
 
-La conclusion pratique de cet article appartient au guide de vote : c'est là que les partis, les circonscriptions et les raisons de choisir le NPD sont détaillés. Ce texte a fait un travail plus étroit, et il le laisse ouvert : si le vote utile est un produit institutionnel, alors voter pour ses idées et réformer le mode de scrutin sont le même combat.
-
 ## Explorez dans le simulateur
 
-Un vote éclairé demande des chiffres, pas seulement des intentions. Le [simulateur fédéral](/simulateur-federal) permet de tester ce qu'une mesure ferait aux revenus, et le [simulateur municipal](/simulateur-municipal) reprend la question à l'échelle de Montréal. Pour appliquer ces arguments à un scrutin réel, le [guide de vote des partielles du 7 décembre](/blog/guide-vote-partielles-federales-decembre-2026) donne les circonscriptions, les partis et les critères. Et la note sur [les partielles et le coût du centre](/blog/partielles-decembre-2026-centre-cout-gauche-scenarios) donne le bilan détaillé.
+Un vote éclairé demande des chiffres, pas seulement des intentions. Le [simulateur fédéral](/simulateur-federal) permet de tester ce qu'une mesure ferait aux revenus, et le [simulateur municipal](/simulateur-municipal) reprend la question à l'échelle de Montréal. Pour voir ces arguments appliqués à un cas concret, le [guide de vote des partielles](/blog/guide-vote-partielles-federales-decembre-2026) donne les partis, les circonscriptions et les critères ; la note sur [les modes de scrutin](/blog/modes-scrutin-quebec-impact-elections-reforme) explique ce que la règle électorale change au calcul.
 
 > **Approfondir : ce que la théorie expressive change**
 >
@@ -167,10 +173,10 @@ Un vote éclairé demande des chiffres, pas seulement des intentions. Le [simula
 >
 > **Pour aller plus loin**
 >
-> - [Le guide de vote des partielles du 7 décembre](/blog/guide-vote-partielles-federales-decembre-2026).
-> - [Les partielles : ce que le centre coûte](/blog/partielles-decembre-2026-centre-cout-gauche-scenarios).
+> - [Le guide de vote des partielles](/blog/guide-vote-partielles-federales-decembre-2026), pour une application à un scrutin réel.
 > - [Les modes de scrutin et la réforme](/blog/modes-scrutin-quebec-impact-elections-reforme).
 > - [Le comparatif fédéral de 2025](/blog/elections-federales-2025-programmes-partis-impacts).
+> - [Notre programme en détail](/blog/programme-detail-multi-partis).
 > - Le [glossaire](/glossaire) pour les notions de vote utile, de scrutin uninominal et de représentation proportionnelle.
 
-**Sources** : Geoffrey Brennan et Loren Lomasky, Democracy and Decision, Cambridge University Press, 1993 · Geoffrey Brennan et James Buchanan, « Voter Choice: Evaluating Political Alternatives », American Behavioral Scientist, 1984 · Gordon Tullock, « The Charity of the Uncharitable », Western Economic Journal, 1971 · Maurice Duverger, Les partis politiques, Armand Colin, 1951 · Gary Cox, Making Votes Count, Cambridge University Press, 1997 · « [Why do voters vote for third parties in single member districts?](https://journals.sagepub.com/doi/10.1177/13540688221100940) », Party Politics, 2022 · Paul Lazarsfeld, Bernard Berelson et Hazel Gaudet, The People's Choice, 1944 · Elisabeth Noelle-Neumann, « The Spiral of Silence », Journal of Communication, 1974 · Arend Lijphart, Patterns of Democracy, Yale University Press, 1999 · « [The Brennan-Lomasky Test of Expressive Voting](https://www.mdpi.com/2227-7099/6/3/51) », Economies, 2018 · Documents internes : `docs/technical/political-data-federal-votes-45.md`, note `partielles-decembre-2026-centre-cout-gauche-scenarios`.
+**Sources** : Geoffrey Brennan et Loren Lomasky, Democracy and Decision, Cambridge University Press, 1993 · Geoffrey Brennan et James Buchanan, « Voter Choice: Evaluating Political Alternatives », American Behavioral Scientist, 1984 · Gordon Tullock, « The Charity of the Uncharitable », Western Economic Journal, 1971 · Maurice Duverger, Les partis politiques, Armand Colin, 1951 · Gary Cox, Making Votes Count, Cambridge University Press, 1997 · « [Why do voters vote for third parties in single member districts?](https://journals.sagepub.com/doi/10.1177/13540688221100940) », Party Politics, 2022 · Paul Lazarsfeld, Bernard Berelson et Hazel Gaudet, The People's Choice, 1944 · Elisabeth Noelle-Neumann, « The Spiral of Silence », Journal of Communication, 1974 · Arend Lijphart, Patterns of Democracy, Yale University Press, 1999 · « [The Brennan-Lomasky Test of Expressive Voting](https://www.mdpi.com/2227-7099/6/3/51) », Economies, 2018 · « [Electoral system of New Zealand](https://en.wikipedia.org/wiki/Electoral_system_of_New_Zealand) » et « [Single transferable vote](https://en.wikipedia.org/wiki/Single_transferable_vote) », Wikipédia (consultés le 26 novembre 2026).
