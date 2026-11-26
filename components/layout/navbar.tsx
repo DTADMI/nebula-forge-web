@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import { useState, useEffect, useRef, useMemo, useCallback } from "react";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { cn } from "@/lib/utils";
-import { Menu, X, Home, Rocket, Globe, BarChart3, Mail, ClipboardList } from "lucide-react";
+import { Menu, X, Home, Rocket, Globe, BarChart3, Mail, ClipboardList, Network } from "lucide-react";
 import { useFeatureFlags } from "@/lib/use-feature-flags";
 import { useTranslation } from "@/lib/i18n/provider";
 import { LanguageSwitcher } from "@/components/language-switcher";
@@ -55,6 +55,7 @@ export default function Navbar() {
       { href: "/upcoming", label: t("nav.products"), icon: Rocket },
       { href: "/blog", label: t("nav.blog"), icon: Globe },
       { href: "/suivi", label: t("nav.suivi"), icon: ClipboardList },
+      { href: "/cartographie", label: t("nav.cartographie"), icon: Network },
       { href: "/simulator", label: t("nav.simulator"), flag: "simulator_page", icon: BarChart3 },
       { href: "/contact", label: t("nav.contact"), icon: Mail },
     ],
@@ -70,6 +71,7 @@ export default function Navbar() {
     "/simulator": "hover:text-auburn",
     "/careers": "hover:text-royal-green",
     "/sponsors": "hover:text-purple",
+    "/cartographie": "hover:text-royal-blue",
     "/contact": "hover:text-royal-orange",
   };
 
@@ -103,13 +105,13 @@ export default function Navbar() {
           </div>
         </Link>
 
-        <nav className="hidden md:flex items-center gap-1 lg:gap-3">
+        <nav className="hidden md:flex min-w-0 items-center gap-0.5 lg:gap-3">
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
               className={cn(
-                "text-sm font-medium transition-colors rounded-md px-2 lg:px-3 py-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 focus-visible:ring-offset-2 flex items-center gap-1.5",
+                "text-sm font-medium transition-colors rounded-md px-1.5 lg:px-3 py-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 focus-visible:ring-offset-2 flex items-center gap-1.5 whitespace-nowrap",
                 pathname === link.href
                   ? "text-primary bg-primary/10"
                   : `text-muted-foreground ${LINK_COLORS[link.href] || "hover:text-foreground"} hover:bg-accent`
