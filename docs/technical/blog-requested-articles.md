@@ -262,3 +262,23 @@ Verification : `pnpm build:blog && pnpm check:blog` (garde-fou complet, 149 note
   couvertes par une formule d'ouverture explicite, aucune exemption ajoutée.
 - **Make-up éditorial** : `docs/technical/blog-style-backlog.md` (généré), une
   seule note signalée pour ouvertures mécaniques, hors de cette passe.
+
+### Approfondissement du 2026-11-26 (sondages)
+
+La note `probleme-sondages-elections` est passée de 13 à 17 sections. Trois
+problèmes ont été ajoutés, avec études et exemples :
+
+- **Le marché du sondage** : répondants professionnels (Porter et al., 2019),
+  fraude et faux profils (Konstan et al. : 11 % de réponses frauduleuses en
+  2005, NORC 2026), ampleur du problème (Kantar : 38 % de données écartées en
+  moyenne, un client a retourné 70 %).
+- **Le mensonge du répondant** : sur-déclaration de participation, désirabilité
+  sociale, shy Tory et effet Bradley, vote caché.
+- **Le biais de sélection et l'électorat** : couverture des panels (Gideon,
+  2012), non-réponse (1936 et 2016, Morris 2026), filtre des électeurs probables
+  (plus de 5 points, AAPOR 2021), adéquation des catégories de pondération.
+
+Sources ouvertes et citées : Porter et al. 2019, Konstan et al. (NORC),
+Kantar, AAPOR 2023 et 2021, Gideon 2012, Morris 2026, Metallic Metals Act,
+Bishop 1980, ABC News 2016. Aucune entrée en attente au registre de
+vérification.

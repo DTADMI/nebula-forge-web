@@ -18,6 +18,13 @@ Mamdani 2025, Sumar 2023, Pollbuster, Metallic Metals Act 1947, Bishop 1980,
 push poll de 2000 en Caroline du Sud) ont été **ouvertes** et citées dans les
 notes concernées. Aucune entrée en attente n'est ajoutée par cette passe.
 
+### Mise à jour du 2026-11-26 (sondages)
+
+Sources ouvertes et citées dans `probleme-sondages-elections` : Porter et al.
+(2019), Konstan et al. (via NORC 2026), Kantar, AAPOR 2023, AAPOR 2021,
+Gideon (2012), Morris (2026), Metallic Metals Act, Bishop (1980), ABC News
+(2016). Aucune entrée en attente.
+
 ## En attente
 
 **Aucune entrée en attente** au 2026-10-19.
