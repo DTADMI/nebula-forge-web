@@ -248,7 +248,7 @@ Verification : `pnpm build:blog && pnpm check:blog` (garde-fou complet, 149 note
 | Gauches d'Afrique de l'Ouest par pays (Sénégal, Ghana, Guinée, Mali, Nigeria) | `gauches-afrique-de-l-ouest-pays` | moyenne | à différencier de la note régionale 227 (angle État-providence et syndicats) |
 | Gauches d'Afrique orientale et australe par pays | `gauches-afrique-orientale-australe-pays` | moyenne | Tanzanie, Kenya, Zambie, Zimbabwe, Mozambique, Angola, Afrique du Sud |
 | Gauches d'Afrique centrale par pays | `gauches-afrique-centrale-pays` | moyenne | Gabon, Tchad, RCA, Guinée équatoriale, São Tomé-et-Principe, Congo-Brazzaville (la RDC et le Cameroun ont déjà leurs notes) |
-| Asie centrale et Caucase | `gauches-asie-centrale-caucase` | basse | héritage soviétique, indépendances |
+| Asie centrale et Caucase | `gauches-asie-centrale-caucase` | basse | écrit (FR+EN, ordre 248) |
 | Moyen-Orient et Afrique du Nord | `gauches-moyen-orient-afrique-du-nord` | basse | absent de l'atlas, déclaré comme limite |
 | Caraïbes | `gauches-caraibes` | basse | traité en partie dans la note latino-américaine |
 | Europe | `gauches-europe-atlas` | basse | atlas séparé, trop vaste pour une note |
@@ -402,3 +402,17 @@ au-dessus du seuil.
 
 Reste planifié : Asie centrale et Caucase, Moyen-Orient et Afrique du Nord,
 Caraïbes, Europe, Data/Spock/HAL, l'industrie du sondage (approfondissement).
+
+### Asie centrale et Caucase (2026-11-26)
+
+`gauches-asie-centrale-caucase` (ordre 248, FR+EN) couvre neuf pays :
+Kazakhstan, Ouzbékistan, Kirghizistan, Tadjikistan, Turkménistan, Azerbaïdjan,
+Géorgie, Arménie, Mongolie. Angle : le parti-État héritier du PC, la rente comme
+substitut de la gauche, la rue (Janaozen 2011, révolutions kirghizes, roses,
+de velours). Liens vers l'atlas et les notes Asie du Sud et Asie de l'Est.
+
+Sources : Olcott, Luong, Radnitz, Heathershaw, Cornell, Jones, Suny, Lefteast,
+Wikipédia, Britannica, Journal of Democracy.
+
+Reste planifié : Moyen-Orient et Afrique du Nord, Caraïbes, Europe,
+Data/Spock/HAL, l'industrie du sondage (approfondissement).
