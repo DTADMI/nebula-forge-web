@@ -10,6 +10,9 @@ import {
   epidemicCharts,
   forageCharts,
   gameCharts,
+  LV_PRESETS,
+  lvCharts,
+  runLv,
   run,
   runForage,
   runGame,
@@ -37,6 +40,7 @@ const specs = [
     })
   ),
   ...gameCharts(runGame({ ...GAME_PRESETS[0]!.config, generations: 5 })),
+  ...lvCharts(runLv({ ...LV_PRESETS[0]!.config, steps: 40 })),
   ...epidemicCharts(
     createEpidemic({
       seed: 1,
@@ -53,7 +57,7 @@ const specs = [
 describe("libelles de la demonstration", () => {
   it("la copie du moteur couvre les quatre modules", () => {
     const ids = new Set(specs.map((spec) => spec.id));
-    for (const id of ["phenotype", "population", "strategy-frequencies", "compartments"]) {
+    for (const id of ["phenotype", "population", "strategy-frequencies", "lv-time", "compartments"]) {
       expect(ids.has(id), `module absent : ${id}`).toBe(true);
     }
   });

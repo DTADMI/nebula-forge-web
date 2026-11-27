@@ -1,16 +1,17 @@
 /**
- * Libelles des graphiques de Souche, dans la vitrine.
+ * Libellés des graphiques de Souche, dans la vitrine.
  *
  * POURQUOI CE FICHIER EXISTE ICI, ET PAS DANS LE MOTEUR
- * Le moteur copie (`lib/souche/engine`) reste sans dependance d'interface : il porte des
- * libelles francais et des identifiants stables. La traduction vit donc a cote, dans la
- * vitrine, et un test (`tests/unit/souche-labels.test.ts`) echoue si un graphique produit
- * par le moteur n'a pas de libelle dans les deux langues.
+ * Le moteur copié (`lib/souche/engine`) reste sans dépendance d'interface : il porte des
+ * libellés français et des identifiants stables. La traduction vit à côté, ici, et un test
+ * (`tests/unit/souche-labels.test.ts`) échoue si un graphique produit par le moteur n'a pas
+ * de libellé dans les deux langues.
  *
- * FICHIER DERIVE : il correspond a la section `chart.*` et `axis.*` de
- * `souche/src/app/i18n.tsx`. La garde de derive (`scripts/check-souche-drift.mjs`) ne le
- * couvre pas, parce qu'il n'est pas une copie mais une extraction : c'est le test de
- * couverture qui fait foi.
+ * FICHIER DÉRIVÉ : il correspond aux clés `chart.*` et `axis.*` de
+ * `souche/src/app/i18n.tsx`. La garde de dérive (`scripts/check-souche-drift.mjs`) ne le
+ * couvre pas — ce n'est pas une copie mais une extraction — c'est le test de couverture qui
+ * fait foi. Les clés restent en ASCII (elles viennent des identifiants du moteur) ; seules
+ * les valeurs françaises portent leurs accents, comme partout sur ce site.
  */
 export interface SoucheTranslator {
   td: (key: string, params?: Record<string, string | number>) => string;
@@ -23,6 +24,7 @@ const FR: Record<string, string> = {
     "axis.creatures": "créatures",
     "axis.day": "jour",
     "axis.deme": "sous-population",
+    "axis.effectif": "effectif",
     "axis.frequency": "fréquence",
     "axis.generation": "génération",
     "axis.individuals": "individus",
@@ -31,13 +33,15 @@ const FR: Record<string, string> = {
     "axis.perception": "perception",
     "axis.phenotypeClasses": "phénotype (classes de {width})",
     "axis.phenotypeUnits": "unités de phénotype",
+    "axis.predators": "prédateurs",
+    "axis.prey": "proies",
     "axis.proportion": "proportion",
     "axis.speed": "vitesse",
     "axis.strategy": "stratégie",
     "axis.tag": "marqueur",
     "axis.traitValue": "valeur du trait",
     "axis.variance": "variance",
-    "chart.compartments.note": "R0 = {r0} : au-dessous de 1, l'épidémie s'éteint d'elle-même.",
+    "chart.compartments.note": "R0 = {r0} : au-dessous de 1, l'epidemie s'éteint d'elle-même.",
     "chart.compartments.series.0": "sains",
     "chart.compartments.series.1": "infectés",
     "chart.compartments.series.2": "guéris",
@@ -56,10 +60,17 @@ const FR: Record<string, string> = {
     "chart.heterozygosity.series.0": "attendue (2pq)",
     "chart.heterozygosity.series.1": "observée",
     "chart.heterozygosity.title": "Hétérozygotie attendue et observée",
-    "chart.new-infections.note": "Le pic des nouveaux cas précède le pic des infectés : ce sont deux courbes différentes.",
+    "chart.lv-phase.note": "Un cycle ferme se lit ici et nulle part ailleurs : dans le temps, il ressemble a deux courbes qui montent et descendent.",
+    "chart.lv-phase.series.0": "individus",
+    "chart.lv-phase.title": "Portrait de phase",
+    "chart.lv-time.note": "Le pic des prédateurs suit celui des proies avec un retard : c'est le mécanisme, pas un désaccord entre les courbes.",
+    "chart.lv-time.series.0": "proies",
+    "chart.lv-time.series.1": "prédateurs",
+    "chart.lv-time.title": "Proies et prédateurs",
+    "chart.new-infections.note": "Le pic des nouveaux cas précède le pic des infectés : ce sont deux courbes differentes.",
     "chart.new-infections.series.0": "nouveaux cas",
     "chart.new-infections.title": "Nouveaux cas par jour",
-    "chart.phenotype.note": "La moyenne bouge sous l'effet de la sélection, de la migration et de la dérive ; seule une exécution isolee dit laquelle.",
+    "chart.phenotype.note": "La moyenne bouge sous l'effet de la sélection, de la migration et de la dérive ; seule une execution isolee dit laquelle.",
     "chart.phenotype.series.0": "phénotype moyen",
     "chart.phenotype.title": "Phénotype moyen",
     "chart.population.note": "Capacité de charge : {food} nourritures par jour, donc environ {food} créatures qui en mangent une chacune.",
@@ -78,13 +89,13 @@ const FR: Record<string, string> = {
     "chart.strategy-earnings.title": "Gain moyen par stratégie",
     "chart.strategy-frequencies.note": "Une fréquence qui oscille sans se fixer est un avantage dépendant de la fréquence : rare est payant.",
     "chart.strategy-frequencies.title": "Fréquences des stratégies",
-    "chart.strategy-payoff.note": "Le gain moyen peut monter alors que la population perd : la matrice decide qui gagne, pas ce qui est bien.",
+    "chart.strategy-payoff.note": "Le gain moyen peut monter alors que la population perd : la matrice décide qui gagne, pas ce qui est bien.",
     "chart.strategy-payoff.series.0": "gain moyen",
     "chart.strategy-payoff.title": "Gain moyen par génération",
     "chart.strategy-tags.note": "Un marqueur partage declenche l'aide : c'est le greenbeard, et rien d'autre.",
     "chart.strategy-tags.series.0": "individus",
     "chart.strategy-tags.title": "Marqueurs et stratégies",
-    "chart.trait-space.note": "Un point par créature : deux groupes séparés sont une population en train de se scinder, pas une espèce.",
+    "chart.trait-space.note": "Un point par creature : deux groupes séparés sont une population en train de se scinder, pas une espèce.",
     "chart.trait-space.series.0": "créatures",
     "chart.trait-space.title": "Espace des traits (vitesse et perception)",
     "chart.traits.note": "Chaque trait a un coût : une moyenne qui monte n'est pas un progrès, c'est un compromis qui a changé.",
@@ -103,6 +114,7 @@ const EN: Record<string, string> = {
     "axis.creatures": "creatures",
     "axis.day": "day",
     "axis.deme": "sub-population",
+    "axis.effectif": "count",
     "axis.frequency": "frequency",
     "axis.generation": "generation",
     "axis.individuals": "individuals",
@@ -111,6 +123,8 @@ const EN: Record<string, string> = {
     "axis.perception": "perception",
     "axis.phenotypeClasses": "phenotype (bins of {width})",
     "axis.phenotypeUnits": "phenotype units",
+    "axis.predators": "predators",
+    "axis.prey": "prey",
     "axis.proportion": "proportion",
     "axis.speed": "speed",
     "axis.strategy": "strategy",
@@ -136,6 +150,13 @@ const EN: Record<string, string> = {
     "chart.heterozygosity.series.0": "expected (2pq)",
     "chart.heterozygosity.series.1": "observed",
     "chart.heterozygosity.title": "Expected and observed heterozygosity",
+    "chart.lv-phase.note": "A closed cycle reads here and nowhere else: over time it looks like two curves rising and falling.",
+    "chart.lv-phase.series.0": "individuals",
+    "chart.lv-phase.title": "Phase portrait",
+    "chart.lv-time.note": "The predator peak follows the prey peak with a delay: that is the mechanism, not a disagreement between curves.",
+    "chart.lv-time.series.0": "prey",
+    "chart.lv-time.series.1": "predators",
+    "chart.lv-time.title": "Prey and predators",
     "chart.new-infections.note": "The peak of new cases precedes the peak of infected: these are two different curves.",
     "chart.new-infections.series.0": "new cases",
     "chart.new-infections.title": "New cases per day",

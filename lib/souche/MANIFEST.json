@@ -8,11 +8,12 @@
     "engine/epidemic.ts": "422eb6723ea5aff8af49dcaa1b045e6d2249b62cf5248aff92bb6af8c40b638e",
     "engine/fitness-cache.ts": "7dc5a204d2a9a182380d8a5fb81deaaf25af5e44d2e78f9724f0185c14283333",
     "engine/fitness.ts": "27e70c17a8e06d1c9e600b41533eb24272b964bae8133823894a8e7afa6b7006",
-    "engine/forage.ts": "1942a2423b0b23c333077fad3ffc083b1a03fd33f4cc546d63a3da0a691c5458",
+    "engine/forage.ts": "f1fc0e6bb4d94cf0d80dce82e656a821dd041ef295a8d1f29c4deb79ed30ab1f",
     "engine/game.ts": "521634bcf6c74ccda128ca947f2366c299f43389a676c9b89a66561de28e2755",
     "engine/genome.ts": "7c23e0a79395bcfbd2ad6a0b632b1ef1c09c580ddc25620fb5977aa04bd33388",
-    "engine/index.ts": "fd9524bc19047a48e1ce24af7fc5e985e1f64a70705fcb9e2cfb14850bd4ef1c",
+    "engine/index.ts": "21e1abf816c904deecfee4d87dcf26d87cb064815b8f78897ab576a0870ed075",
     "engine/limits.ts": "f9b818f1fec00b811f13f4da8d5aa82ed28d474f7112e12f0025b0fd0c1d8474",
+    "engine/lv.ts": "bf3707fcb483448b33cfde29250a6d5af44ab6387c4135a1b9355a400ec749bb",
     "engine/observer.ts": "733b0673e8525827a0a413a9a1bd78d48eac334aaeacc87c52f1ec03f883e98b",
     "engine/presets.ts": "8996f0a3e07ff46da1db39b6415b0796353632de8e962ee570cd607f3590eaa4",
     "engine/rng.ts": "cab7666da380b7b3cadb66f13b5044041b5f18d76c34a96e063c528f35ff02e1",
@@ -21,6 +22,6 @@
     "engine/types.ts": "cc8e56549f311bb5dc9f68a80903fd0ae87a3c7be9a9b238d6ce51f89fdbcc66",
     "engine/validate.ts": "b6cb1b9de7379ef5353de92e4c7f7f84c778fa716322b2be1aada20a9ffb3898",
     "geometry.ts": "55fbf5446cca411c60b25c372a144c869303776b713ee867eb4ddb8cfd06adc1",
-    "localize.ts": "69f76c30b0c43e9a1c8e4033383c46f44ef7498300adc5e6d442c6234eddb224"
+    "localize.ts": "65f7ab8ff69fdef268d89851c8b7b0d029fe21effcc88997f442a6a1b2b27c04"
   }
 }

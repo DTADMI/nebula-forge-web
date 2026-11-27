@@ -25,11 +25,23 @@ const target = root + "lib/souche";
 const sourceRoot = root + "../souche/src";
 const sourceEngine = sourceRoot + "/engine";
 
-const COPIED = [
-  ...readdirSync(target + "/engine").filter((name) => name.endsWith(".ts")).map((name) => ["engine/" + name, sourceEngine + "/" + name]),
-  ["geometry.ts", sourceRoot + "/app/charts/geometry.ts"],
-  ["localize.ts", sourceRoot + "/app/charts/localize.ts"],
-];
+/**
+ * La liste vient de la SOURCE, pas de la copie.
+ *
+ * POURQUOI : la premiere version listait le contenu du dossier de destination. Un module
+ * neuf cote source n'y apparaissait donc jamais, la copie ne le recevait pas, et son import
+ * echouait a la compilation de la vitrine (mesure : `engine/lv.ts` ajoute, copie muette,
+ * `Cannot find module './lv'`). Une liste qui nie l'existence d'un fichier ne peut pas le
+ * garder.
+ */
+const sourceAvailableAtLoad = existsSync(sourceEngine);
+const COPIED = sourceAvailableAtLoad
+  ? [
+      ...readdirSync(sourceEngine).filter((name) => name.endsWith(".ts")).map((name) => ["engine/" + name, sourceEngine + "/" + name]),
+      ["geometry.ts", sourceRoot + "/app/charts/geometry.ts"],
+      ["localize.ts", sourceRoot + "/app/charts/localize.ts"],
+    ]
+  : [];
 
 const sha = (path) => createHash("sha256").update(readFileSync(path)).digest("hex");
 /**
