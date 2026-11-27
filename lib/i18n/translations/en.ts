@@ -90,6 +90,7 @@ const en: Translations = {
     simulator: "Simulator",
     suivi: "Tracking",
     cartographie: "Map",
+    souche: "Souche",
     upcoming: "Upcoming",
     details: "Details",
     legal: "Legal",
@@ -1356,6 +1357,37 @@ const en: Translations = {
     file6Source: "canada.ca",
   },
 
+  souche: {
+    title: "Souche: one mechanism at a time",
+    subtitle:
+      "Three evolutionary mechanisms, each isolated: selection and drift, food and carrying capacity, contagion. The charts read as an experiment, not as an animation.",
+    privacy: "Everything runs in your browser. No account, no upload, no tracking.",
+    tabsLabel: "Mechanisms",
+    tabs: {
+      selection: "Selection and drift",
+      food: "Food and energy",
+      epidemic: "Contagion",
+    },
+    controls: {
+      play: "Play",
+      pause: "Pause",
+      step: "Step",
+      reset: "Reset",
+    },
+    status: {
+      generation: "Generation {generation}",
+      population: "{count} individuals",
+      day: "Day {day}",
+      infected: "{count} infected",
+    },
+    notice:
+      "Engine demo. The complete version (configuration editor, CSV export, four modules, six scenarios) lives in its own repository; this page shows the method, without maintaining a second interface.",
+    limits: {
+      title: "Stated limits",
+      body:
+        "At most 8000 individuals and 16 loci. Beyond that the map cannot be read: the answer is to filter, not to enlarge. Traits are quantitative in the food module and labels in the games module: these models do not do population genetics, and they say so.",
+    },
+  },
   cartographie: {
     layoutPending: "Recomputing the layout...",
     filtersGroupFocus: "Show only the group {label}",

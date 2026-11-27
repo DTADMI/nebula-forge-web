@@ -91,6 +91,7 @@ const fr: Translations = {
     simulator: "Simulateur",
     suivi: "Suivi",
     cartographie: "Cartographie",
+    souche: "Souche",
     upcoming: "À venir",
     details: "Détails",
     legal: "Légal",
@@ -1369,6 +1370,37 @@ const fr: Translations = {
     file6Source: "canada.ca",
   },
 
+  souche: {
+    title: "Souche : un mécanisme à la fois",
+    subtitle:
+      "Trois mécanismes d'évolution, chacun isolé : sélection et dérive, nourriture et capacité de charge, contagion. Les graphiques se lisent comme une expérience, pas comme une animation.",
+    privacy: "Tout se calcule dans votre navigateur. Aucun compte, aucun envoi, aucune mesure.",
+    tabsLabel: "Mécanismes",
+    tabs: {
+      selection: "Sélection et dérive",
+      food: "Nourriture et énergie",
+      epidemic: "Contagion",
+    },
+    controls: {
+      play: "Lecture",
+      pause: "Pause",
+      step: "Pas à pas",
+      reset: "Réinitialiser",
+    },
+    status: {
+      generation: "Génération {generation}",
+      population: "{count} individus",
+      day: "Jour {day}",
+      infected: "{count} infectés",
+    },
+    notice:
+      "Démonstration du moteur. La version complète (éditeur de configuration, export CSV, quatre modules, six scénarios) vit dans son propre dépôt ; cette page montre la démarche, sans entretenir une seconde interface.",
+    limits: {
+      title: "Limites assumées",
+      body:
+        "8000 individus au plus et 16 locus. Au-delà, la carte ne se lit plus : la réponse est de filtrer, pas d'agrandir. Les traits sont quantitatifs dans le module de nourriture et étiquetés dans le module de jeux : ces modèles ne font pas de génétique des populations, et ils le disent.",
+    },
+  },
   cartographie: {
     layoutPending: "Recalcul de la disposition...",
     filtersGroupFocus: "Voir seulement le groupe {label}",

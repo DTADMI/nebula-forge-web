@@ -38,7 +38,8 @@
     "audit:blog-standards": "node scripts/audit-blog-standards.mjs",
     "audit:blog-voice": "node scripts/audit-blog-voice.mjs",
     "audit:blog-links": "node scripts/audit-blog-outbound-links.mjs",
-    "audit:blog-links:write": "node scripts/audit-blog-outbound-links.mjs --write"
+    "audit:blog-links:write": "node scripts/audit-blog-outbound-links.mjs --write",
+    "check:souche-drift": "node scripts/check-souche-drift.mjs && node scripts/check-souche-drift.mjs --selftest"
   },
   "prettier": {
     "semi": true,

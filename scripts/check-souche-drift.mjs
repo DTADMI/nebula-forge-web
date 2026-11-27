@@ -1,0 +1,124 @@
+#!/usr/bin/env node
+/**
+ * Garde de derive entre le moteur de Souche et sa copie dans la vitrine.
+ *
+ * POURQUOI UNE GARDE, ET PAS UNE BONNE INTENTION
+ * Une copie « qu'on pensera a mettre a jour » derive toujours : on corrige un bug dans le
+ * depot de Souche, la vitrine garde l'ancien, et la demonstration montre un resultat que le
+ * produit ne produit plus. Le manifeste porte l'empreinte de la SOURCE au moment de la
+ * copie, donc deux derives sont attrapees :
+ *   1. la copie a ete modifiee a la main (empreinte de la copie differente du manifeste) ;
+ *   2. la source a avance sans recopie (empreinte de la source differente du manifeste).
+ *
+ * Usage :
+ *   node scripts/check-souche-drift.mjs           # verifie
+ *   node scripts/check-souche-drift.mjs --update  # recopie et reecrit le manifeste
+ *   node scripts/check-souche-drift.mjs --selftest
+ */
+import { readFileSync, writeFileSync, existsSync, readdirSync, copyFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { createRequire } from "node:module";
+
+const require = createRequire(import.meta.url);
+const root = new URL("..", import.meta.url).pathname;
+const target = root + "lib/souche";
+const sourceRoot = root + "../souche/src";
+const sourceEngine = sourceRoot + "/engine";
+
+const COPIED = [
+  ...readdirSync(target + "/engine").filter((name) => name.endsWith(".ts")).map((name) => ["engine/" + name, sourceEngine + "/" + name]),
+  ["geometry.ts", sourceRoot + "/app/charts/geometry.ts"],
+  ["localize.ts", sourceRoot + "/app/charts/localize.ts"],
+];
+
+const sha = (path) => createHash("sha256").update(readFileSync(path)).digest("hex");
+/**
+ * La copie n'est pas un `cp` : les imports qui remontent vers `src/engine` deviennent des
+ * imports locaux, sinon la copie ne compile pas. La transformation est appliquee des deux
+ * cotes (copie et source) avant l'empreinte, donc elle ne peut pas creer de faux ecart.
+ */
+const adjustImports = (content) => content.replaceAll('"../../engine/', '"./engine/');
+const copyHash = (name) => sha(target + "/" + name);
+const sourceHash = (name, sourcePath) =>
+  createHash("sha256").update(adjustImports(readFileSync(sourcePath, "utf8"))).digest("hex");
+
+function manifestPath() {
+  return target + "/MANIFEST.json";
+}
+
+function update() {
+  for (const [name, sourcePath] of COPIED) {
+    if (!existsSync(sourcePath)) throw new Error(`source absente : ${sourcePath}`);
+    writeFileSync(target + "/" + name, adjustImports(readFileSync(sourcePath, "utf8")));
+  }
+  const manifest = {
+    generatedBy: "scripts/check-souche-drift.mjs --update",
+    source: "souche/src (moteur) et souche/src/app/charts (geometrie et traduction)",
+    files: Object.fromEntries(COPIED.map(([name, sourcePath]) => [name, sourceHash(name, sourcePath)])),
+  };
+  writeFileSync(manifestPath(), JSON.stringify(manifest, null, 2) + "\n");
+  console.log(`copie mise a jour : ${COPIED.length} fichiers`);
+}
+
+/** La garde, separable du disque pour etre testee. */
+export function drift(copyHashes, sourceHashes, manifestHashes, sourceAvailable = true) {
+  const problems = [];
+  for (const [name, expected] of Object.entries(manifestHashes)) {
+    if (copyHashes[name] !== expected) {
+      problems.push(`copie modifiee a la main : ${name}`);
+    }
+    if (sourceAvailable && sourceHashes[name] !== undefined && sourceHashes[name] !== expected) {
+      problems.push(`source plus recente que la copie : ${name}`);
+    }
+  }
+  for (const name of Object.keys(copyHashes)) {
+    if (!(name in manifestHashes)) problems.push(`fichier copie absent du manifeste : ${name}`);
+  }
+  return problems;
+}
+
+function selftest() {
+  const manifest = { "engine/rng.ts": "aaa" };
+  const cases = [
+    ["copie intacte", { "engine/rng.ts": "aaa" }, { "engine/rng.ts": "aaa" }, manifest, true, 0],
+    ["copie editee", { "engine/rng.ts": "bbb" }, { "engine/rng.ts": "aaa" }, manifest, true, 1],
+    ["source avancee", { "engine/rng.ts": "aaa" }, { "engine/rng.ts": "ccc" }, manifest, true, 1],
+    ["source absente du poste", { "engine/rng.ts": "aaa" }, {}, manifest, false, 0],
+    ["fichier en trop", { "engine/rng.ts": "aaa", "engine/x.ts": "ddd" }, {}, manifest, false, 1],
+  ];
+  let failures = 0;
+  for (const [name, copyHashes, sourceHashes, manifestHashes, sourceAvailable, expected] of cases) {
+    const found = drift(copyHashes, sourceHashes, manifestHashes, sourceAvailable).length;
+    const ok = found === expected;
+    if (!ok) failures += 1;
+    console.log(`${ok ? "OK  " : "ECHEC"} ${name} : ${found} defaut(s) (attendu ${expected})`);
+  }
+  console.log(failures === 0 ? "autotest : 5/5" : `autotest : ${failures} echec(s)`);
+  process.exit(failures === 0 ? 0 : 1);
+}
+
+const args = new Set(process.argv.slice(2));
+if (args.has("--selftest")) selftest();
+if (args.has("--update")) {
+  update();
+  process.exit(0);
+}
+
+if (!existsSync(manifestPath())) {
+  console.error("ECHEC : manifeste absent, lancer --update");
+  process.exit(1);
+}
+const manifest = JSON.parse(readFileSync(manifestPath(), "utf8"));
+const sourceAvailable = existsSync(sourceEngine);
+const copyHashes = Object.fromEntries(COPIED.map(([name]) => [name, copyHash(name)]));
+const sourceHashes = sourceAvailable
+  ? Object.fromEntries(COPIED.map(([name, sourcePath]) => [name, existsSync(sourcePath) ? sourceHash(name, sourcePath) : undefined]))
+  : {};
+
+const problems = drift(copyHashes, sourceHashes, manifest.files, sourceAvailable);
+if (problems.length > 0) {
+  for (const problem of problems) console.error(`ECHEC : ${problem}`);
+  console.error("corriger par : node scripts/check-souche-drift.mjs --update (et committer la copie)");
+  process.exit(1);
+}
+console.log(`OK : copie conforme au manifeste (${Object.keys(copyHashes).length} fichiers${sourceAvailable ? ", source comparee" : ", source absente"})`);

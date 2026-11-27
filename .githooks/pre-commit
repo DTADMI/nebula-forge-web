@@ -56,13 +56,18 @@ run_check() {
 # ── 1. Blog content ──────────────────────────
 run_check "blog-content" "pnpm check:blog"
 
-# ── 2. Action-plan hygiene (EC-017) ──────────
+# ── 2. Garde de derive de la copie du moteur de Souche ────
+# La vitrine montre un moteur copie : si la source avance sans recopie, la
+# demonstration ment. Le controle prend quelques millisecondes.
+run_check "souche-drift" "pnpm check:souche-drift"
+
+# ── 3. Action-plan hygiene (EC-017) ──────────
 run_check "action-plan" "pnpm check:plan"
 
-# ── 3. Lint ──────────────────────────────────
+# ── 4. Lint ──────────────────────────────────
 run_check "lint" "pnpm lint --cache"
 
-# ── 4. Typecheck ─────────────────────────────
+# ── 5. Typecheck ─────────────────────────────
 run_check "typecheck" "pnpm typecheck"
 
 # ── If --quick, stop here ────────────────────

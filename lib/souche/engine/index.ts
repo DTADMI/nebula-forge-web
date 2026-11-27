@@ -1,0 +1,80 @@
+/**
+ * API publique du moteur Souche.
+ *
+ * Tout ce qui est exporte ici est PUR ou explicitement etatique (une simulation est
+ * un etat qu'on fait avancer). Aucune dependance au DOM, a React ou au stockage :
+ * le meme moteur doit tourner dans un onglet, dans un test et en ligne de commande.
+ */
+export { createRng, type Rng } from "./rng";
+export { LIMITS, limit, type LimitId } from "./limits";
+export {
+  genotypeLength,
+  mutateInPlace,
+  phenotypeOf,
+  randomGenotype,
+  recombine,
+} from "./genome";
+export { mateWeight, optimumFor, viabilityWeight } from "./fitness";
+export { computeStats, expectedHeterozygosity, fixationCount, fst, observedHeterozygosity } from "./stats";
+export { createSimulation, run, stateDigest, stepGeneration, type StepOptions } from "./simulation";
+export { validateConfig, type ValidationResult } from "./validate";
+export { parseConfigJson, serializeConfig, type ConfigImport } from "./config-io";
+export { createDefaultFitnessCache, createFitnessCache, type FitnessCache } from "./fitness-cache";
+export { createObserver, digest, type Observer, type ObserverSummary } from "./observer";
+export {
+  CHART_COLORS,
+  chartsForHistory,
+  chartsForRun,
+  distributionChart,
+  scatterChart,
+  scatterOf,
+  type ChartKind,
+  type ChartPoint,
+  type ChartSeries,
+  type ChartSpec,
+} from "./charts";
+export { PRESETS, presetById, type Preset } from "./presets";
+export {
+  GAME_PRESETS,
+  createGame,
+  gameCharts,
+  runGame,
+  stepGame,
+  validateGameConfig,
+  type GameConfig,
+  type GameDay,
+  type GameState,
+  type Player,
+  type StrategySpec,
+} from "./game";
+export {
+  createForage,
+  forageCharts,
+  runForage,
+  stepForage,
+  validateForageConfig,
+  type ForageConfig,
+  type ForageDay,
+  type ForageState,
+  type Forager,
+} from "./forage";
+export {
+  HEALTH_INFECTED,
+  HEALTH_RECOVERED,
+  HEALTH_SUSCEPTIBLE,
+  createEpidemic,
+  epidemicCharts,
+  r0,
+  runEpidemic,
+  stepEpidemic,
+  type EpidemicConfig,
+  type EpidemicDay,
+  type EpidemicState,
+} from "./epidemic";
+export { CONCEPTS, conceptById, runConcepts, type Concept, type ConceptContext, type ConceptRunOptions } from "./concepts";
+export type {
+  GenerationStats,
+  Individual,
+  SimulationState,
+  SoucheConfig,
+} from "./types";

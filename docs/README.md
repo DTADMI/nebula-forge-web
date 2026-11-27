@@ -14,6 +14,7 @@ Company website (brochure site) for Nebula Forge Digital Studio, a multi-project
 | `lib/projects.ts` | Upcoming projects data |
 | `lib/data.ts` | Blog posts and static content |
 | `lib/simulator/engine.ts` | Economic redistribution simulator engine |
+| `docs/technical/souche-demo.md` | Démonstration du moteur de Souche (`/souche`), copie et garde de dérive |
 | `components/simulator/` | Simulator interactive UI |
 | `tests/unit/lib/simulator-engine.test.ts` | Simulator unit tests (43 cases) |
 | `docs/technical/cartographie-relationnelle.md` | Cahier des charges, architecture et limites du visualiseur relationnel (`/cartographie`) |

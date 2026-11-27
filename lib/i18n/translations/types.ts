@@ -84,6 +84,7 @@ export interface NavTranslations {
   simulator: string;
   suivi: string;
   cartographie: string;
+  souche: string;
   upcoming: string;
   details: string;
   legal: string;
@@ -1309,6 +1310,20 @@ export interface SuiviTranslations {
   file6Source: string;
 }
 
+
+/** Demonstration du moteur de Souche dans la vitrine. */
+export interface SoucheTranslations {
+  title: string;
+  subtitle: string;
+  privacy: string;
+  tabsLabel: string;
+  tabs: { selection: string; food: string; epidemic: string };
+  controls: { play: string; pause: string; step: string; reset: string };
+  status: { generation: string; population: string; day: string; infected: string };
+  notice: string;
+  limits: { title: string; body: string };
+}
+
 export interface CartographieTranslations {
   layoutPending: string;
   filtersGroupFocus: string;
@@ -1555,5 +1570,6 @@ export interface Translations {
   audio: AudioTranslations;
   suivi: SuiviTranslations;
   cartographie: CartographieTranslations;
+  souche: SoucheTranslations;
   [key: string]: unknown;
 }

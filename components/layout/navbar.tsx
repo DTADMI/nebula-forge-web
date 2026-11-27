@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import { useState, useEffect, useRef, useMemo, useCallback } from "react";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { cn } from "@/lib/utils";
-import { Menu, X, Home, Rocket, Globe, BarChart3, Mail, ClipboardList, Network } from "lucide-react";
+import { Menu, X, Home, Rocket, Globe, BarChart3, Mail, ClipboardList, Network, Dna } from "lucide-react";
 import { useFeatureFlags } from "@/lib/use-feature-flags";
 import { useTranslation } from "@/lib/i18n/provider";
 import { LanguageSwitcher } from "@/components/language-switcher";
@@ -56,6 +56,7 @@ export default function Navbar() {
       { href: "/blog", label: t("nav.blog"), icon: Globe },
       { href: "/suivi", label: t("nav.suivi"), icon: ClipboardList },
       { href: "/cartographie", label: t("nav.cartographie"), icon: Network },
+      { href: "/souche", label: t("nav.souche"), icon: Dna },
       { href: "/simulator", label: t("nav.simulator"), flag: "simulator_page", icon: BarChart3 },
       { href: "/contact", label: t("nav.contact"), icon: Mail },
     ],
@@ -72,6 +73,7 @@ export default function Navbar() {
     "/careers": "hover:text-royal-green",
     "/sponsors": "hover:text-purple",
     "/cartographie": "hover:text-royal-blue",
+    "/souche": "hover:text-royal-green",
     "/contact": "hover:text-royal-orange",
   };
 
@@ -105,25 +107,31 @@ export default function Navbar() {
           </div>
         </Link>
 
-        <nav className="hidden md:flex min-w-0 items-center gap-0.5 lg:gap-3">
+        {/*
+          Barre resserree et basculee a xl le 2026-11-27 : l'entree Souche a fait deborder
+          la barre. Mesure avant correction : a 1024 px le selecteur de langue recouvrait
+          « Contact » ; apres, la barre complete apparait a partir de 1280 px (87 px de
+          marge) et le menu deroulant prend le relais en dessous.
+        */}
+        <nav className="hidden xl:flex min-w-0 items-center gap-0.5 lg:gap-1">
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
               className={cn(
-                "text-sm font-medium transition-colors rounded-md px-1.5 lg:px-3 py-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 focus-visible:ring-offset-2 flex items-center gap-1.5 whitespace-nowrap",
+                "text-sm font-medium transition-colors rounded-md px-1.5 lg:px-2 py-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 focus-visible:ring-offset-2 flex items-center gap-1 lg:gap-1.5 whitespace-nowrap",
                 pathname === link.href
                   ? "text-primary bg-primary/10"
                   : `text-muted-foreground ${LINK_COLORS[link.href] || "hover:text-foreground"} hover:bg-accent`
               )}
             >
-              <link.icon className="h-4 w-4 hidden lg:inline-block" aria-hidden="true" />
+              <link.icon className="h-4 w-4 hidden xl:inline-block" aria-hidden="true" />
               <span>{link.label}</span>
             </Link>
           ))}
         </nav>
 
-        <div className="hidden md:flex items-center gap-1.5 lg:gap-3 shrink-0">
+        <div className="hidden xl:flex items-center gap-1 lg:gap-2 shrink-0">
           <LanguageSwitcher />
           <ThemeToggle />
           <Link
@@ -139,7 +147,7 @@ export default function Navbar() {
 
         <button
           ref={toggleButtonRef}
-          className="md:hidden p-2 text-muted-foreground hover:text-foreground rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 focus-visible:ring-offset-2 shrink-0"
+          className="xl:hidden p-2 text-muted-foreground hover:text-foreground rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue/40 focus-visible:ring-offset-2 shrink-0"
           data-testid="mobile-menu-toggle"
           onClick={handleToggle}
           aria-label={t("common.toggleNavigation")}
@@ -152,7 +160,7 @@ export default function Navbar() {
       <div
         ref={menuRef}
         className={cn(
-          "md:hidden overflow-hidden transition-all duration-300 bg-background border-b border-border",
+          "xl:hidden overflow-hidden transition-all duration-300 bg-background border-b border-border",
           mobileOpen ? "max-h-[85vh]" : "max-h-0"
         )}
       >
