@@ -50,7 +50,15 @@ const sha = (path) => createHash("sha256").update(readFileSync(path)).digest("he
  * cotes (copie et source) avant l'empreinte, donc elle ne peut pas creer de faux ecart.
  */
 const adjustImports = (content) => content.replaceAll('"../../engine/', '"./engine/');
-const copyHash = (name) => sha(target + "/" + name);
+/**
+ * Empreinte de la copie, ou null si le fichier n'existe pas encore.
+ *
+ * POURQUOI PAS UNE LECTURE DIRECTE
+ * Un module neuf cote source n'a pas de copie : la premiere version plantait en ENOENT au
+ * lieu de nommer le probleme (mesure : `engine/isolation.ts`). Une garde qui plante ne dit
+ * pas quoi faire ; une garde qui parle, si.
+ */
+const copyHash = (name) => (existsSync(target + "/" + name) ? sha(target + "/" + name) : null);
 const sourceHash = (name, sourcePath) =>
   createHash("sha256").update(adjustImports(readFileSync(sourcePath, "utf8"))).digest("hex");
 
@@ -76,7 +84,9 @@ function update() {
 export function drift(copyHashes, sourceHashes, manifestHashes, sourceAvailable = true) {
   const problems = [];
   for (const [name, expected] of Object.entries(manifestHashes)) {
-    if (copyHashes[name] !== expected) {
+    if (copyHashes[name] === null || copyHashes[name] === undefined) {
+      problems.push(`fichier absent de la copie : ${name}`);
+    } else if (copyHashes[name] !== expected) {
       problems.push(`copie modifiee a la main : ${name}`);
     }
     if (sourceAvailable && sourceHashes[name] !== undefined && sourceHashes[name] !== expected) {
@@ -97,6 +107,7 @@ function selftest() {
     ["source avancee", { "engine/rng.ts": "aaa" }, { "engine/rng.ts": "ccc" }, manifest, true, 1],
     ["source absente du poste", { "engine/rng.ts": "aaa" }, {}, manifest, false, 0],
     ["fichier en trop", { "engine/rng.ts": "aaa", "engine/x.ts": "ddd" }, {}, manifest, false, 1],
+    ["copie absente (module neuf)", { "engine/rng.ts": null }, { "engine/rng.ts": "aaa" }, manifest, true, 1],
   ];
   let failures = 0;
   for (const [name, copyHashes, sourceHashes, manifestHashes, sourceAvailable, expected] of cases) {
@@ -105,7 +116,7 @@ function selftest() {
     if (!ok) failures += 1;
     console.log(`${ok ? "OK  " : "ECHEC"} ${name} : ${found} defaut(s) (attendu ${expected})`);
   }
-  console.log(failures === 0 ? "autotest : 5/5" : `autotest : ${failures} echec(s)`);
+  console.log(failures === 0 ? "autotest : 6/6" : `autotest : ${failures} echec(s)`);
   process.exit(failures === 0 ? 0 : 1);
 }
 
