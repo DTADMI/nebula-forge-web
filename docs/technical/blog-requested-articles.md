@@ -514,3 +514,18 @@ loi 1977, Asher 2016, Bon Pote 2026.
 Le registre de recherche a été remis à zéro : l'entrée Kimura 1983 (ISBN
 978-0-521-23109-1) a été résolue. **Aucun article en attente, aucune recherche
 à reprendre.**
+
+### Conventions citoyennes et tirage au sort (2026-11-26)
+
+`conventions-citoyennes-tirage-au-sort` (ordre 256, FR+EN) traite le tirage au
+sort comme institution (Athènes, Florence), la délibération (Fishkin, Fung), le
+cas irlandais (2016-2018), les conventions françaises (climat 2019-2020, fin de
+vie 2022-2023), les apports et les critiques (représentativité, mandat, pouvoir,
+compétence).
+
+Sources : Manin 1995, Fishkin 2018, Fung 2003, Landemore 2020, rapports des
+conventions, Wikipédia.
+
+Le RAF éditorial reste clos. Les sujets suivants sont notés mais non planifiés :
+vote électronique et confiance, référendums et démocratie directe, mesure de
+l'opinion sur les réseaux sociaux.
