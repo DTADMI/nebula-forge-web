@@ -251,7 +251,7 @@ Verification : `pnpm build:blog && pnpm check:blog` (garde-fou complet, 149 note
 | Asie centrale et Caucase | `gauches-asie-centrale-caucase` | basse | écrit (FR+EN, ordre 248) |
 | Moyen-Orient et Afrique du Nord | `gauches-moyen-orient-afrique-du-nord` | basse | écrit (FR+EN, ordre 249) |
 | Caraïbes | `gauches-caraibes` | basse | écrit (FR+EN, ordre 250) |
-| Europe | `gauches-europe-atlas` | basse | atlas séparé, trop vaste pour une note |
+| Europe | `gauches-europe-familles-crise` | basse | écrit (FR+EN, ordre 251), panorama en quatre familles |
 | Vengeance et manhwa (shōnen) | `vengeance-moteur-recits-shonen-manhwa` | moyenne | écrit (FR+EN, ordre 246) |
 | L'exception comme idéologie (power fantasy, mérite) | `exception-elu-power-fantasy-etat-exception` | moyenne | écrit (FR+EN, ordre 247) |
 | L'industrie du sondage : propriété, clients, conflits | `industrie-sondage-propriete-clients-conflits` | basse | approfondir la famille « organisation » du catalogue (Ipsos, Kantar, YouGov, Ifop, CRIC, marchés publics) |
@@ -444,3 +444,18 @@ Internet Archive, Cambridge University Press.
 
 Reste planifié : Europe, Data/Spock/HAL, l'industrie du sondage
 (approfondissement).
+
+### Europe (2026-11-26)
+
+`gauches-europe-familles-crise` (ordre 251, FR+EN) traite les quatre familles
+(social-démocratie nordique, travaillisme britannique, gauche radicale,
+post-communisme est-européen, plus l'Europe du Sud) et la crise de 2008, avec un
+tableau de cinq familles. Sources : Esping-Andersen 1990, Berman 2006, Sassoon
+1996, Judt 2005, Mair 2013, March 2011, Pop-Eleches 2009, Wikipédia, Britannica.
+
+L'atlas régional est désormais complet : Afrique (Ouest, Centre partiel, Est et
+Australe), Asie (Sud, Sud-Est, Est, Centrale et Caucase), Océanie, Arctique,
+Amérique latine, Moyen-Orient, Caraïbes, Europe.
+
+Reste planifié : Data/Spock/HAL, l'industrie du sondage (approfondissement),
+Gauches d'Afrique centrale par pays.
