@@ -247,7 +247,7 @@ Verification : `pnpm build:blog && pnpm check:blog` (garde-fou complet, 149 note
 | Data, Spock, HAL : l'émotion dans Star Trek | `star-trek-emotion-data-spock-personne` | basse | écrit (FR+EN, ordre 252) |
 | Gauches d'Afrique de l'Ouest par pays (Sénégal, Ghana, Guinée, Mali, Nigeria) | `gauches-afrique-de-l-ouest-pays` | moyenne | à différencier de la note régionale 227 (angle État-providence et syndicats) |
 | Gauches d'Afrique orientale et australe par pays | `gauches-afrique-orientale-australe-pays` | moyenne | Tanzanie, Kenya, Zambie, Zimbabwe, Mozambique, Angola, Afrique du Sud |
-| Gauches d'Afrique centrale par pays | `gauches-afrique-centrale-pays` | moyenne | Gabon, Tchad, RCA, Guinée équatoriale, São Tomé-et-Principe, Congo-Brazzaville (la RDC et le Cameroun ont déjà leurs notes) |
+| Gauches d'Afrique centrale par pays | `gauches-afrique-centrale-pays` | moyenne | écrit (FR+EN, ordre 253) |
 | Asie centrale et Caucase | `gauches-asie-centrale-caucase` | basse | écrit (FR+EN, ordre 248) |
 | Moyen-Orient et Afrique du Nord | `gauches-moyen-orient-afrique-du-nord` | basse | écrit (FR+EN, ordre 249) |
 | Caraïbes | `gauches-caraibes` | basse | écrit (FR+EN, ordre 250) |
@@ -472,3 +472,16 @@ Descartes 1637, Kubrick et Clarke 1968, *TNG* « The Measure of a Man » (1989) 
 
 Reste planifié : l'industrie du sondage (approfondissement), Gauches d'Afrique
 centrale par pays.
+
+### Afrique centrale (2026-11-26)
+
+`gauches-afrique-centrale-pays` (ordre 253, FR+EN) couvre le Gabon, le Tchad,
+la RCA, la Guinée équatoriale, São Tomé-et-Principe et le Congo-Brazzaville,
+avec un tableau de six pays. La RDC (note 231) et le Cameroun (note 232) sont
+renvoyés à leurs notes.
+
+Sources : Bayart 1989, Chabal et Daloz 1999, Yates 1996, Decalo 1997, Smith
+2003, Faes et Smith 2000, Wikipédia, Universalis.
+
+Le RAF éditorial est clos, sauf l'approfondissement « industrie du sondage »
+(propriété, clients, conflits), qui reste en priorité basse.
