@@ -254,7 +254,7 @@ Verification : `pnpm build:blog && pnpm check:blog` (garde-fou complet, 149 note
 | Europe | `gauches-europe-familles-crise` | basse | écrit (FR+EN, ordre 251), panorama en quatre familles |
 | Vengeance et manhwa (shōnen) | `vengeance-moteur-recits-shonen-manhwa` | moyenne | écrit (FR+EN, ordre 246) |
 | L'exception comme idéologie (power fantasy, mérite) | `exception-elu-power-fantasy-etat-exception` | moyenne | écrit (FR+EN, ordre 247) |
-| L'industrie du sondage : propriété, clients, conflits | `industrie-sondage-propriete-clients-conflits` | basse | approfondir la famille « organisation » du catalogue (Ipsos, Kantar, YouGov, Ifop, CRIC, marchés publics) |
+| L'industrie du sondage : propriété, clients, conflits | `industrie-sondage-propriete-clients-conflits` | basse | écrit (FR+EN, ordre 254) |
 
 ### Sujets traqués ailleurs
 
@@ -485,3 +485,18 @@ Sources : Bayart 1989, Chabal et Daloz 1999, Yates 1996, Decalo 1997, Smith
 
 Le RAF éditorial est clos, sauf l'approfondissement « industrie du sondage »
 (propriété, clients, conflits), qui reste en priorité basse.
+
+### Industrie du sondage (2026-11-26)
+
+`industrie-sondage-propriete-clients-conflits` (ordre 254, FR+EN) traite la
+chaîne de production du sondage : propriété (CSA/Havas/Bolloré,
+OpinionWay/LVMH, Ifop, Ipsos, Kantar), clients (partis, État, entreprises,
+médias), conflit conseil-mesure, cas du *JDD*, transparence et angles morts
+(loi 1977, Commission des sondages, Loi électorale du Canada, AAPOR).
+
+Faits corrigés après vérification : Havas n'est plus une filiale de Vivendi
+depuis la scission de décembre 2024 (société cotée séparée, contrôlée par
+Bolloré) ; OpinionWay a été acquis en 2022 par Les Échos-Le Parisien (LVMH).
+Le catalogue `catalogue-vices-sondages` a été mis à jour en conséquence.
+
+**RAF éditorial clos.** Reste seulement le suivi des registres.
