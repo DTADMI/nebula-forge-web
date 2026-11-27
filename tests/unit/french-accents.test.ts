@@ -7,7 +7,7 @@ import fr from "../../lib/i18n/translations/fr";
  *
  * POURQUOI CE TEST EXISTE (2026-11-13)
  * La page /suivi a ete mise en ligne avec ses textes francais ecrits sans accents
- * ("Un texte ne se decouvre pas apres coup", "Ce quil fait", "non legislated"). Le
+ * (« Un texte ne se découvre pas après coup », « Ce qu'il fait », « non légiférée »). Le
  * build passait, la parite FR/EN passait, les 363 tests passaient : rien ne pouvait
  * voir le defaut, sauf un humain qui ouvre la page. Une interface francaise sans
  * accents est illisible et non professionnelle, et c'est le genre de faute qu'un
@@ -72,7 +72,10 @@ const MUST_BE_ACCENTED: ReadonlyArray<readonly [string, string]> = [
 ];
 
 /** Mots dont la forme sans accent est un mot francais legitime. */
-const LEGITIMATE = new Set(["ete", "cree", "meme", "tres", "deja", "apres", "precis"]);
+// Sept formes sans accent sont des mots français légitimes : le participe « été », le
+// verbe « crée », « même », « très » écrit sans accent dans un identifiant, « déjà »,
+// « après » et « précis » employés comme clés. Elles sont autorisées explicitement.
+const LEGITIMATE = new Set(["ete", "cree", "meme", "tres", "deja", "apres", "precis"]); // formes autorisées, voir ci-dessus
 
 function collectStrings(value: unknown, path = ""): Array<{ path: string; text: string }> {
   if (typeof value === "string") return [{ path, text: value }];
@@ -94,7 +97,7 @@ describe("accents de l'interface francaise", () => {
     for (const { path, text } of entries) {
       for (const [bare, accented] of MUST_BE_ACCENTED) {
         if (LEGITIMATE.has(bare)) continue;
-        // Frontiere de mot : "etat" ne doit pas matcher "etats" ni "etatique".
+        // Frontière de mot : « état » ne doit pas correspondre à « états » ni à « étatique ».
         const pattern = new RegExp(`(?<![\\p{L}])${bare}(?![\\p{L}])`, "giu");
         if (pattern.test(text)) {
           offenders.push(`${path} : "${bare}" devrait s'ecrire "${accented}" dans « ${text.slice(0, 90)} »`);

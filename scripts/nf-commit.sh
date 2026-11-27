@@ -106,6 +106,26 @@ acquire_lock() {
 
 acquire_lock
 
+# ── Locks d'index orphelins (NF-GIT-005) ────────────────────────────────────
+# `git commit -- <paths>` ecrit un index temporaire `.git/next-index-<pid>.lock`.
+# Un processus tue en cours de route laisse ce fichier derriere lui : il pese
+# 190 Ko, il n'est jamais nettoye, et il fait croire a un commit en cours.
+# Mesure du 2026-11-19 : deux locks orphelins (pids 1258365 et 713865, morts)
+# trainaient dans .git/ depuis plusieurs heures.
+sweep_orphan_index_locks() {
+  local f pid
+  for f in "$GIT_DIR"/next-index-*.lock; do
+    [[ -e "$f" ]] || continue
+    pid="$(basename "$f" .lock)"; pid="${pid#next-index-}"
+    [[ "$pid" =~ ^[0-9]+$ ]] || continue
+    if [[ ! -d "/proc/$pid" ]]; then
+      rm -f "$f"
+      echo "  [nf-commit] removed orphan index lock (pid $pid is gone): $(basename "$f")" >&2
+    fi
+  done
+}
+sweep_orphan_index_locks
+
 if [[ "$DRY_RUN" == true ]]; then
   echo "dry-run: git commit -m <message> -- ${PATHS[*]}"
   exit 0
@@ -121,12 +141,33 @@ fi
 # aborted. `git add -u` stages modifications and deletions of ALREADY TRACKED
 # files only, which is exactly what is needed here and never adds an ignored
 # untracked file.
+# ── Index PRIVE (NF-GIT-005) ────────────────────────────────────────────────
+# `git add` ecrit dans l'index PARTAGE (.git/index). Deux agents qui commitent en
+# parallele se marchaient donc sur les pieds : `fatal: repository has been
+# updated, but unable to write new index file`, et des locks orphelins.
+# On travaille desormais sur une COPIE privee de l'index, que personne d'autre ne
+# lit ni n'ecrit : la sequence add + commit devient invisible aux autres sessions.
+SHARED_INDEX_BAK=""
+if [[ -f "$GIT_DIR/index" ]]; then
+  SHARED_INDEX_BAK="$GIT_DIR/nf-commit-base-$$.index"
+  cp "$GIT_DIR/index" "$SHARED_INDEX_BAK"
+  export GIT_INDEX_FILE="$GIT_DIR/nf-commit-work-$$.index"
+  cp "$GIT_DIR/index" "$GIT_INDEX_FILE"
+fi
+cleanup_private_index() {
+  unset GIT_INDEX_FILE || true
+  [[ -n "$SHARED_INDEX_BAK" ]] && rm -f "$SHARED_INDEX_BAK"
+  rm -f "$GIT_DIR/nf-commit-work-$$.index" 2>/dev/null || true
+}
+trap 'release_lock; cleanup_private_index' EXIT
+
 if ! git add -A -- "${PATHS[@]}" 2>/dev/null; then
   echo "  [nf-commit] git add -A refused a path (tracked inside an ignored directory?)"
   echo "  [nf-commit] retrying with 'git add -u', which touches tracked files only"
   git add -u -- "${PATHS[@]}"
 fi
 git commit -m "$MESSAGE" -- "${PATHS[@]}"
+cleanup_private_index
 
 # `git commit -- <paths>` records the commit through a temporary index and does
 # not update the real one. Every other session therefore keeps seeing the paths

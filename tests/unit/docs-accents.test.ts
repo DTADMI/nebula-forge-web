@@ -9,8 +9,8 @@ import { describe, expect, it } from "vitest";
  * POURQUOI CE TEST EXISTE (2026-11-13)
  * La garde d'accents avait ete posee sur les INTERFACES des quatorze projets, mais pas
  * sur les textes que les agents ecrivent : rapports techniques, registres, checkpoints.
- * Resultat : 74 fautes dans trois documents ecrits pendant cette session (« Etat verifie »,
- * « apres verification », « premiere mesure »), alors que l'interface du meme depot etait
+ * Résultat : 74 fautes dans trois documents écrits pendant cette session (« État vérifié »,
+ * « après vérification », « première mesure »), alors que l'interface du même dépôt était
  * propre. Une regle imposee aux autres et pas a soi ne tient pas longtemps.
  *
  * Le test appelle l'artefact partage en ligne de commande, sur les documents techniques

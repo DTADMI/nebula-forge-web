@@ -3,8 +3,8 @@ import { describe, expect, it } from "vitest";
 import { SUIVI_UPDATED } from "../../lib/suivi";
 
 /**
- * La page /suivi affiche des etats dates (lois, seuils, projets de loi). Un etat date
- * qui vieillit sans que personne ne le voie est exactement le defaut que cette page
+ * La page /suivi affiche des états datés (lois, seuils, projets de loi). Un état daté
+ * qui vieillit sans que personne ne le voie est exactement le défaut que cette page
  * existe pour eviter : un lecteur y revient entre deux scrutins et y lit une
  * information perimee presentee comme actuelle.
  *
