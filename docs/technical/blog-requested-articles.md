@@ -244,7 +244,7 @@ Verification : `pnpm build:blog && pnpm check:blog` (garde-fou complet, 149 note
 | --- | --- | --- | --- |
 | La vengeance comme moteur : shōnen et manhwa | `vengeance-moteur-recits-shonen-manhwa` | moyenne | issu de `raison-emotion-tropes-fiction` ; Girard, Nietzsche, coût, réception |
 | L'exception comme idéologie : power fantasy, mérite, plateformes | `exception-ideologie-power-fantasy-merite` | moyenne | Néolibéralisme, Naver/Kakao, Solo Leveling |
-| Data, Spock, HAL : l'émotion dans Star Trek | `star-trek-emotion-data-spock-personne` | basse | « The Measure of a Man », puce, Lal |
+| Data, Spock, HAL : l'émotion dans Star Trek | `star-trek-emotion-data-spock-personne` | basse | écrit (FR+EN, ordre 252) |
 | Gauches d'Afrique de l'Ouest par pays (Sénégal, Ghana, Guinée, Mali, Nigeria) | `gauches-afrique-de-l-ouest-pays` | moyenne | à différencier de la note régionale 227 (angle État-providence et syndicats) |
 | Gauches d'Afrique orientale et australe par pays | `gauches-afrique-orientale-australe-pays` | moyenne | Tanzanie, Kenya, Zambie, Zimbabwe, Mozambique, Angola, Afrique du Sud |
 | Gauches d'Afrique centrale par pays | `gauches-afrique-centrale-pays` | moyenne | Gabon, Tchad, RCA, Guinée équatoriale, São Tomé-et-Principe, Congo-Brazzaville (la RDC et le Cameroun ont déjà leurs notes) |
@@ -459,3 +459,16 @@ Amérique latine, Moyen-Orient, Caraïbes, Europe.
 
 Reste planifié : Data/Spock/HAL, l'industrie du sondage (approfondissement),
 Gauches d'Afrique centrale par pays.
+
+### Data, Spock, HAL (2026-11-26)
+
+`star-trek-emotion-data-spock-personne` (ordre 252, FR+EN) traite la personne
+dans *Star Trek* et *2001* : Spock (émotion réprimée), Data (personne sans
+émotion), Lal (émotion et mort), HAL (peur sans personne). Thèse : la personne
+se reconnaît dans la **capacité de refuser**, pas dans la présence d'émotion.
+Sources : Turing 1950, Searle 1980, Damasio 1994, Nussbaum 2001, Arendt 1958,
+Descartes 1637, Kubrick et Clarke 1968, *TNG* « The Measure of a Man » (1989) et
+« The Offspring » (1990).
+
+Reste planifié : l'industrie du sondage (approfondissement), Gauches d'Afrique
+centrale par pays.
