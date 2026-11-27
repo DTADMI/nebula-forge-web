@@ -249,7 +249,7 @@ Verification : `pnpm build:blog && pnpm check:blog` (garde-fou complet, 149 note
 | Gauches d'Afrique orientale et australe par pays | `gauches-afrique-orientale-australe-pays` | moyenne | Tanzanie, Kenya, Zambie, Zimbabwe, Mozambique, Angola, Afrique du Sud |
 | Gauches d'Afrique centrale par pays | `gauches-afrique-centrale-pays` | moyenne | Gabon, Tchad, RCA, Guinée équatoriale, São Tomé-et-Principe, Congo-Brazzaville (la RDC et le Cameroun ont déjà leurs notes) |
 | Asie centrale et Caucase | `gauches-asie-centrale-caucase` | basse | écrit (FR+EN, ordre 248) |
-| Moyen-Orient et Afrique du Nord | `gauches-moyen-orient-afrique-du-nord` | basse | absent de l'atlas, déclaré comme limite |
+| Moyen-Orient et Afrique du Nord | `gauches-moyen-orient-afrique-du-nord` | basse | écrit (FR+EN, ordre 249) |
 | Caraïbes | `gauches-caraibes` | basse | traité en partie dans la note latino-américaine |
 | Europe | `gauches-europe-atlas` | basse | atlas séparé, trop vaste pour une note |
 | Vengeance et manhwa (shōnen) | `vengeance-moteur-recits-shonen-manhwa` | moyenne | écrit (FR+EN, ordre 246) |
@@ -416,3 +416,17 @@ Wikipédia, Britannica, Journal of Democracy.
 
 Reste planifié : Moyen-Orient et Afrique du Nord, Caraïbes, Europe,
 Data/Spock/HAL, l'industrie du sondage (approfondissement).
+
+### Moyen-Orient et Afrique du Nord (2026-11-26)
+
+`gauches-moyen-orient-afrique-du-nord` (ordre 249, FR+EN) couvre l'Égypte,
+l'Algérie, la Syrie et l'Irak (Baas), la Libye, la Tunisie, le Maroc, l'Iran et
+la Turquie, avec un tableau de neuf pays. Angle : nationalisme avant la classe,
+État comme instrument, rente comme piège, liberté comme angle mort.
+
+Sources : Batatu 1978, Hinnebusch 2001, Waterbury 1983, Roberts 2003,
+Vandewalle 2006, Perkins 2004, Abrahamian 1982, Ahmad 1993, Wikipédia,
+Algeria Confluences.
+
+Reste planifié : Caraïbes, Europe, Data/Spock/HAL, l'industrie du sondage
+(approfondissement).
