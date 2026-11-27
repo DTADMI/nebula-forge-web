@@ -19,6 +19,9 @@ export interface SoucheTranslator {
 }
 
 const FR: Record<string, string> = {
+    "chart.clines.note": "Des courbes qui divergent = un cline ; des courbes confondues = la migration mélange tout.",
+    "chart.clines.series": "sous-population {n}",
+    "chart.clines.title": "Phénotype moyen par sous-population",
     "axis.age": "âge",
     "axis.allele1": "fréquence de l'allèle 1",
     "axis.creatures": "créatures",
@@ -107,8 +110,10 @@ const FR: Record<string, string> = {
     "chart.variance.series.0": "variance",
     "chart.variance.title": "Variance phénotypique",
 };
-
 const EN: Record<string, string> = {
+    "chart.clines.note": "Diverging curves mean a cline; overlapping curves mean migration mixes everything.",
+    "chart.clines.series": "sub-population {n}",
+    "chart.clines.title": "Mean phenotype per sub-population",
     "axis.age": "age",
     "axis.allele1": "frequency of allele 1",
     "axis.creatures": "creatures",
