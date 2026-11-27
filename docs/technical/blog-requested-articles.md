@@ -250,7 +250,7 @@ Verification : `pnpm build:blog && pnpm check:blog` (garde-fou complet, 149 note
 | Gauches d'Afrique centrale par pays | `gauches-afrique-centrale-pays` | moyenne | Gabon, Tchad, RCA, Guinée équatoriale, São Tomé-et-Principe, Congo-Brazzaville (la RDC et le Cameroun ont déjà leurs notes) |
 | Asie centrale et Caucase | `gauches-asie-centrale-caucase` | basse | écrit (FR+EN, ordre 248) |
 | Moyen-Orient et Afrique du Nord | `gauches-moyen-orient-afrique-du-nord` | basse | écrit (FR+EN, ordre 249) |
-| Caraïbes | `gauches-caraibes` | basse | traité en partie dans la note latino-américaine |
+| Caraïbes | `gauches-caraibes` | basse | écrit (FR+EN, ordre 250) |
 | Europe | `gauches-europe-atlas` | basse | atlas séparé, trop vaste pour une note |
 | Vengeance et manhwa (shōnen) | `vengeance-moteur-recits-shonen-manhwa` | moyenne | écrit (FR+EN, ordre 246) |
 | L'exception comme idéologie (power fantasy, mérite) | `exception-elu-power-fantasy-etat-exception` | moyenne | écrit (FR+EN, ordre 247) |
@@ -429,4 +429,18 @@ Vandewalle 2006, Perkins 2004, Abrahamian 1982, Ahmad 1993, Wikipédia,
 Algeria Confluences.
 
 Reste planifié : Caraïbes, Europe, Data/Spock/HAL, l'industrie du sondage
+(approfondissement).
+
+### Caraïbes (2026-11-26)
+
+`gauches-caraibes` (ordre 250, FR+EN) couvre Cuba, Haïti, la Jamaïque, la
+Grenade, Trinité-et-Tobago, la Guyane, Porto Rico et la France d'outre-mer
+(Martinique, Guadeloupe, Césaire). Angle : souveraineté avant la classe,
+dépendance extérieure, taille, division ethnique.
+
+Sources : Gott 2004, Thomas 2010, Lundahl 2011, Huber et Stephens 1986,
+Heine 1990, Maingot 1994, Hintzen 1989, Césaire 1950, Wikipédia, Marxists
+Internet Archive, Cambridge University Press.
+
+Reste planifié : Europe, Data/Spock/HAL, l'industrie du sondage
 (approfondissement).
