@@ -500,3 +500,17 @@ Bolloré) ; OpinionWay a été acquis en 2022 par Les Échos-Le Parisien (LVMH).
 Le catalogue `catalogue-vices-sondages` a été mis à jour en conséquence.
 
 **RAF éditorial clos.** Reste seulement le suivi des registres.
+
+### Sondages synthétiques (2026-11-26)
+
+`sondages-synthetiques-ia-opinion` (ordre 255, FR+EN) traite le *silicon
+sampling* (Argyle et al. 2023) : promesse, conditionnement, fidélité
+algorithmique, limites (représentativité, causalité, stabilité), risques
+(sondage-maquette, circularité, disparition du répondant), vide normatif.
+
+Sources : Argyle et al. 2023 (Political Analysis, arXiv), AAPOR, ESOMAR/ICC,
+loi 1977, Asher 2016, Bon Pote 2026.
+
+Le registre de recherche a été remis à zéro : l'entrée Kimura 1983 (ISBN
+978-0-521-23109-1) a été résolue. **Aucun article en attente, aucune recherche
+à reprendre.**
