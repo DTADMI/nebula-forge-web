@@ -11,7 +11,7 @@
     "engine/fitness.ts": "c480af7267a3c7564328b9b10ab9ee7151342047f8dc8e1b4239e9b21613ea7b",
     "engine/forage.ts": "2d0a04b47b8cb256ba29e2be0707098034322b952d055eb2d23a1b833010c421",
     "engine/game.ts": "3bef2cdc0d3ac62f12bdbb4196899fdc19fd31d00cde2ceceaa3708be8b1704d",
-    "engine/genome.ts": "feea7654edf9d3cfb2ab6b822139c2517a265ba837e389b9d36094728e8f8e2f",
+    "engine/genome.ts": "54ae7eb9c091760b3987a3e5995a7026fab37e839e807ac6c8b3fb55e780d010",
     "engine/index.ts": "d1b031277fd328118a637639eef18ecd1869331499548f062566983be8c7bcf6",
     "engine/isolation.ts": "4721f94e5cd80ceb9f2b3306f85eb891a0bb5d413945ab1b223072f8fd09dcef",
     "engine/limits.ts": "f9b818f1fec00b811f13f4da8d5aa82ed28d474f7112e12f0025b0fd0c1d8474",
@@ -21,8 +21,8 @@
     "engine/rng.ts": "cab7666da380b7b3cadb66f13b5044041b5f18d76c34a96e063c528f35ff02e1",
     "engine/simulation.ts": "1ea2ed1de808581bfc01be432c5b9db9f94170c101b825a5894a105e23b06fb1",
     "engine/stats.ts": "671b6b01d8e3c791cadf528b3479a585495d6000726d8ced61bd3134bb17e18e",
-    "engine/types.ts": "55aedc15111890ff38a1c5fa980be10b2e6170b52cf6517ca9699ee4dc140bd2",
-    "engine/validate.ts": "a6d4377b395c776fa31d125044d9c99409b12d1e32bcff99edd7645e0b12e8d3",
+    "engine/types.ts": "9009ccf7ca040fe895ba8fe2c729a5f0572f27bdcac181e957302663bb0c578a",
+    "engine/validate.ts": "52d3b4372439ac5c1cbe6144943a5e834676f7f0e86958ec2d352a7692b631b8",
     "geometry.ts": "55fbf5446cca411c60b25c372a144c869303776b713ee867eb4ddb8cfd06adc1",
     "localize.ts": "357220009238237ccb049c5d61f48ac77adfa35703bd756f4ccc8e255b0887d7"
   }
