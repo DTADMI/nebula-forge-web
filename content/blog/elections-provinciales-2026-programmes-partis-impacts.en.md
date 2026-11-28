@@ -143,7 +143,7 @@ Verified examples:
 | [Bill 96](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-11 "Act respecting French, the official and common language of Quebec (2022)") (French language) | 24 May 2022 | 78 for, 29 against (file 42-2-333) |
 | Bill 15 (Santé Québec) | 9 December 2023 | passed (file 43-1-186) |
 
-Fact: the exhaustive table is compiled, with no gaps. The register covers recorded votes since the start of the 42nd legislature: 2,336 divisions (43-3: 63; 43-2: 170; 43-1: 502; 42-2: 351; 42-1: 1,250), each with its date, number and link to its file. Data and method: `docs/technical/political-data-quebec-votes.md` (associated JSON), produced by `scripts/political-data/collect-quebec-votes.mjs`.
+Fact: the exhaustive table is compiled, with no gaps. The register covers recorded votes since the start of the 42nd legislature: 2,336 divisions (43-3: 63; 43-2: 170; 43-1: 502; 42-2: 351; 42-1: 1,250), each with its date, number and link to its file. Data and method: the National Assembly register, compiled from the official vote pages.
 
 > **Go deeper: the seats/votes distortion in Quebec**
 >

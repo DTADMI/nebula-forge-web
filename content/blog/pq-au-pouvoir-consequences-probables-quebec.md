@@ -37,7 +37,7 @@ Vous avez peut-être déjà vu un gouvernement minoritaire à l'œuvre : chaque 
 >
 > Une bonne prédiction n'est pas une prophétie : c'est une hypothèse conditionnelle qu'on peut contredire. Nous avançons des mécanismes (si le PQ veut sa Passe mobilité, il devra négocier avec les villes et l'ARTM), pas des certitudes. Trois sources d'erreur nous guettent : (a) le biais de plateforme, croire qu'un parti fait ce qu'il a promis, alors que l'histoire regorge de promesses abandonnées au pouvoir ; (b) le biais d'institution, sous-estimer la résistance du fonctionnaire, des tribunaux, des syndicats ; (c) le biais budgétaire, une baisse d'impôt et une hausse de dépenses peuvent coexister dans un programme, pas dans un budget. Nous nous engageons à publier un suivi à 12 mois qui cochera ces prédictions, y compris celles qui auront échoué.
 >
-> - Voir `.agents/skills/price-and-market-claims/SKILL.md` et NF-RIGOR-002 (vérification des sources externes).
+> - Chaque prix et chaque disponibilité sont vérifiés à la source, pas repris d'un communiqué.
 
 ## Ce que le PQ a promis, et ce que ça implique vraiment
 

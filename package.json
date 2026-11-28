@@ -25,7 +25,7 @@
     "test:coverage": "vitest run --coverage",
     "test:e2e": "playwright test",
     "test:e2e:ui": "playwright test --ui",
-    "check:blog": "node scripts/check-blog-content.mjs && node scripts/check-blog-verification.mjs && node scripts/check-french-accents.mjs && node scripts/check-blog-links.mjs && node scripts/check-internal-links.mjs && node scripts/check-american-usage.mjs && node scripts/check-blog-dates.mjs && node scripts/audit-blog-fr-en-parity.mjs --fail && node scripts/audit-blog-standards.mjs --strict && node scripts/check-blog-horizon.mjs && node scripts/check-blog-em-dashes.mjs && node scripts/check-blog-offpage.mjs && node scripts/audit-blog-topic-overlap.mjs --fail && node scripts/check-blog-references.mjs && node scripts/audit-blog-and-chains.mjs",
+    "check:blog": "node scripts/check-blog-content.mjs && node scripts/check-blog-verification.mjs && node scripts/check-french-accents.mjs && node scripts/check-blog-links.mjs && node scripts/check-internal-links.mjs && node scripts/check-american-usage.mjs && node scripts/check-blog-dates.mjs && node scripts/audit-blog-fr-en-parity.mjs --fail && node scripts/audit-blog-standards.mjs --strict && node scripts/check-blog-horizon.mjs && node scripts/check-blog-em-dashes.mjs && node scripts/check-blog-offpage.mjs && node scripts/audit-blog-topic-overlap.mjs --fail && node scripts/check-blog-references.mjs && node scripts/audit-blog-and-chains.mjs && node scripts/check-blog-public-sources.mjs",
     "check:plan": "node scripts/check-action-plan.mjs",
     "audit:blog:pathos": "node scripts/audit-blog-pathos.mjs",
     "build:blog": "node scripts/build-blog-data.mjs",

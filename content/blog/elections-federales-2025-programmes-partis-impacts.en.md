@@ -122,7 +122,7 @@ The 2025 post-election breakdown gives the Liberal-Conservative gaps by group:
 
 Other highlights: 50% of blue-collar workers voted PCC (31% PLC, 7% NPD); men aged 18-34 voted PCC +12, those 35-49 PCC +20; by tenure, renters lean PLC and owners with a mortgage lean PCC (18-49); by religion, Muslims vote PLC (+28), and the Conservative lead among Jewish voters goes from +25 (2021) to +35 (2025); by union, the Liberal vote gains 11 points among public-sector union members from 2021 to 2025.
 
-What is still missing, and where to get it: income brackets and education do not appear in this breakdown. The source is the 2025 Canadian Election Study (n = 20,180 during the campaign, 14,075 after the vote), deposited on Borealis (DOI 10.5683/SP4/SSIISF); these crosstabs are obtained by downloading the microdata and crossing them (R or Stata). It is a few hours' work, documented in `docs/technical/political-data-sources.md`, not an impossibility.
+What is still missing, and where to get it: income brackets and education do not appear in this breakdown. The source is the 2025 Canadian Election Study (n = 20,180 during the campaign, 14,075 after the vote), deposited on Borealis (DOI 10.5683/SP4/SSIISF); these crosstabs are obtained by downloading the microdata and crossing them (R or Stata). It is a few hours' work, reproducible with the public microdata, not an impossibility.
 
 ### Income, education, age and gender (CES 2025 microdata)
 
@@ -157,7 +157,7 @@ Age and gender:
 
 What this says: income does not draw a strong gradient (the NPD is stronger at the bottom, the PCC at the top); education weighs heavily (university: PLC 53.7% against PCC 28.7%); women and those 65 and over lean clearly Liberal; the 35-54 bracket is the tightest.
 
-Quebec, in the same dataset. Filtered on Quebec (`cps25_province = 11`), the subsample draws a distinct electorate: among university graduates, the PLC dominates (45.1%) while the PCC falls to 16.3% and the Bloc holds at 28.9%; among those without a post-secondary diploma, the Bloc rises to 33.4% and the PCC to 25.5%. Those 65 and over vote PLC at 48.0% (PCC 14.0%, Bloc 35.6%); among 18-34, the PLC falls to 35.7% and the Bloc to 26.8%. In other words: in Quebec, education mainly separates the PCC from the rest of the chessboard, and the Bloc holds up better among the less educated. Detail and precautions in `docs/technical/political-data-ces-2025-crosstabs.md`.
+Quebec, in the same dataset. Filtered on Quebec (`cps25_province = 11`), the subsample draws a distinct electorate: among university graduates, the PLC dominates (45.1%) while the PCC falls to 16.3% and the Bloc holds at 28.9%; among those without a post-secondary diploma, the Bloc rises to 33.4% and the PCC to 25.5%. Those 65 and over vote PLC at 48.0% (PCC 14.0%, Bloc 35.6%); among 18-34, the PLC falls to 35.7% and the Bloc to 26.8%. In other words: in Quebec, education mainly separates the PCC from the rest of the chessboard, and the Bloc holds up better among the less educated. Detail and precautions: these crosstabs can be rebuilt from the public microdata of the Canadian Election Study.
 
 Honest precaution: the declared vote overstates the winner (here the PLC, ~46% against 43.76% in reality; the PCC ~35% against 41.31%), and this portrait differs from the real-count breakdown (which shows young men more Conservative). The two complement each other: the real count gives the result, the CES gives the structure of the electorates, with its non-response biases. Both series are kept, not merged.
 
@@ -169,7 +169,7 @@ From promises to acts: the results of the 45th legislature's divisions are now c
 
 ## Breakdown: votes and amendments
 
-Official sources: `ourcommons.ca/Members/en/votes` (each recorded division, with the name and direction of each MP's vote), LEGISinfo (bill stages and amendments) and the Hansard (debates), plus the openparliament.ca API for earlier legislatures. The generated tables: `docs/technical/political-data-federal-votes-45.md`, `-amendments-45.md`, `-votes-44.md` and `-votes-44-c64.md`.
+Official sources: `ourcommons.ca/Members/en/votes` (each recorded division, with the name and direction of each MP's vote), LEGISinfo (bill stages and amendments) and the Hansard (debates), plus the openparliament.ca API for earlier legislatures. The vote tables are compiled from these official sources.
 
 Verified examples:
 
@@ -180,7 +180,7 @@ Verified examples:
 | C-31 (dental care and housing) | 3rd reading, 27 October 2022 | 205: 172 for, 138 against |
 | C-30 (spring economic update) - 45th leg. | 3rd reading, 18 June 2026 | 173: 166 for, 159 against |
 
-Fact: the exhaustive table of the 174 divisions of the 45th legislature (date, subject, result, for/against/paired, bill) is generated from the official XML feed of the House of Commons, with the caucus-by-caucus count of each division (`scripts/political-data/parse-ourcommons-votes.mjs` and `division-by-party.mjs`; results: `docs/technical/political-data-federal-votes-45.md`). The 85 amendment divisions of the 45th legislature are also compiled (`docs/technical/political-data-federal-amendments-45.md`). Remaining: amendments of earlier legislatures. 44th legislature: the House XML feed does not cover it, but the openparliament.ca API provides the 928 votes of session 44-1 (EN/FR descriptions). The detail of C-64 (pharmacare) is thus verifiable: vote 753 (2nd reading, 177-148) and vote 794 (3rd reading, 165-145) - `docs/technical/political-data-federal-votes-44-c64.md`.
+Fact: the exhaustive table of the 174 divisions of the 45th legislature (date, subject, result, for/against/paired, bill) is generated from the official XML feed of the House of Commons, with the caucus-by-caucus count of each division (from the official XML feed; the caucus-by-caucus count is reproducible). The 85 amendment divisions of the 45th legislature are also compiled. Remaining: amendments of earlier legislatures. 44th legislature: the House XML feed does not cover it, but the openparliament.ca API provides the 928 votes of session 44-1 (EN/FR descriptions). The detail of C-64 (pharmacare) is thus verifiable: vote 753 (2nd reading, 177-148) and vote 794 (3rd reading, 165-145).
 
 ## 3. Our simulator: your turn
 

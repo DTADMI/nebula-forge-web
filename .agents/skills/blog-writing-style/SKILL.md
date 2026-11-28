@@ -125,6 +125,7 @@ When writing or revising a blog post, verify ALL of:
 - [ ] Grave subjects (violence, genocide, mourning) carry **no humor, no emoji, no light pop reference**.
 - [ ] Invites verification (simulator/sources) instead of demanding faith.
 - [ ] Sources are diverse: multiple outlets + primary sources (party platforms, PBO, institutes), never a single centrist media.
+- [ ] Every published source is verifiable by the reader: no internal path (`docs/...`, `scripts/...`, `.agents/...`, `AGENTS.md`) and no « note interne » in a Sources footer (NF-SRC-002). Publish the method note and link it, or cite the primary source. Guard: `nebula-forge-web/scripts/check-blog-public-sources.mjs`.
 - [ ] Comparisons (parties, programs, options) use a table or short list - never a wall of dense prose.
 - [ ] When revising an existing note, NO substantive information is dropped (preserve point-by-point comparisons, figures, and sources); improving clarity must not delete content.
 

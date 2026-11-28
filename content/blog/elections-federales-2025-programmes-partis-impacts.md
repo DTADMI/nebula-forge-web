@@ -131,7 +131,7 @@ Le dépouillement post-électoral 2025 donne les écarts libéraux-conservateurs
 
 Autres faits saillants : 50 % des cols bleus ont voté PCC, 31 % PLC, 7 % NPD ; les hommes de 18-34 ans ont voté PCC +12, ceux de 35-49 ans PCC +20 ; par statut d'occupation, les locataires penchent PLC et les propriétaires avec hypothèque penchent PCC, chez les 18-49 ans ; par religion, les musulmans votent PLC +28, et l'avance conservatrice chez les électeurs juifs passe de +25 en 2021 à +35 en 2025 ; par syndicat, le vote libéral gagne 11 points chez les syndiqués du public de 2021 à 2025.
 
-Ce qui manque encore, et où le prendre : les tranches de revenu et le diplôme ne figurent pas dans ce dépouillement. La source est l'Étude électorale canadienne 2025, n = 20 180 en campagne, 14 075 après le vote, déposée sur Borealis (DOI 10.5683/SP4/SSIISF) ; ces crosstabs s'obtiennent en téléchargeant les microdonnées et en les croisant, en R ou Stata. C'est un travail de quelques heures, documenté dans `docs/technical/political-data-sources.md`, pas une impossibilité.
+Ce qui manque encore, et où le prendre : les tranches de revenu et le diplôme ne figurent pas dans ce dépouillement. La source est l'Étude électorale canadienne 2025, n = 20 180 en campagne, 14 075 après le vote, déposée sur Borealis (DOI 10.5683/SP4/SSIISF) ; ces crosstabs s'obtiennent en téléchargeant les microdonnées et en les croisant, en R ou Stata. C'est un travail de quelques heures, reproductible avec les microdonnées publiques, pas une impossibilité.
 
 ### Revenu, diplôme, âge et genre (microdonnées CES 2025)
 
@@ -166,7 +166,7 @@ Diplôme :
 
 Ce que ça dit : le revenu ne dessine pas de gradient fort, le NPD est plus fort en bas de l'échelle, le PCC en haut ; le diplôme pèse lourd, à l'université, PLC 53,7 % contre PCC 28,7 % ; les femmes et les 65 ans et plus penchent nettement libéral ; la tranche 35-54 est la plus serrée.
 
-Le Québec, dans le même jeu de données. Filtré sur le Québec (`cps25_province = 11`), le sous-échantillon dessine un électorat distinct : chez les diplômés universitaires, le PLC domine à 45,1 %, alors que le PCC tombe à 16,3 % et le Bloc tient à 28,9 % ; chez les personnes sans diplôme postsecondaire, le Bloc monte à 33,4 % et le PCC à 25,5 %. Les 65 ans et plus votent PLC à 48,0 %, PCC 14,0 %, Bloc 35,6 % ; chez les 18-34, le PLC tombe à 35,7 % et le Bloc à 26,8 %. Autrement dit : au Québec, la scolarité sépare surtout le PCC du reste de l'échiquier, et le Bloc résiste mieux chez les moins diplômés. Détail et précautions dans `docs/technical/political-data-ces-2025-crosstabs.md`.
+Le Québec, dans le même jeu de données. Filtré sur le Québec (`cps25_province = 11`), le sous-échantillon dessine un électorat distinct : chez les diplômés universitaires, le PLC domine à 45,1 %, alors que le PCC tombe à 16,3 % et le Bloc tient à 28,9 % ; chez les personnes sans diplôme postsecondaire, le Bloc monte à 33,4 % et le PCC à 25,5 %. Les 65 ans et plus votent PLC à 48,0 %, PCC 14,0 %, Bloc 35,6 % ; chez les 18-34, le PLC tombe à 35,7 % et le Bloc à 26,8 %. Autrement dit : au Québec, la scolarité sépare surtout le PCC du reste de l'échiquier, et le Bloc résiste mieux chez les moins diplômés. Détail et précautions : ces croisements se refont avec les microdonnées publiques de l'Étude électorale canadienne.
 
 Précaution honnête : le vote déclaré surévalue le gagnant, ici le PLC, environ 46 % contre 43,76 % au réel, et le PCC environ 35 % contre 41,31 %, et ce portrait diffère du dépouillement par décompte réel, qui montre les jeunes hommes plus conservateurs. Les deux se complètent : le décompte réel donne le résultat, la CES donne la structure des électorats, avec ses biais de non-réponse. Les deux séries sont conservées, non fusionnées.
 
@@ -178,7 +178,7 @@ Des promesses aux actes : les résultats des divisions de la 45e législature so
 
 ## Dépouillement : votes et amendements
 
-Sources officielles : `ourcommons.ca/Members/en/votes`, chaque vote par appel nominal, avec le nom et le sens du vote de chaque député ; LEGISinfo, étapes du projet de loi et amendements ; le Hansard, débats ; et l'API openparliament.ca pour les législatures antérieures. Les tableaux générés : `docs/technical/political-data-federal-votes-45.md`, `-amendments-45.md`, `-votes-44.md` et `-votes-44-c64.md`.
+Sources officielles : `ourcommons.ca/Members/en/votes`, chaque vote par appel nominal, avec le nom et le sens du vote de chaque député ; LEGISinfo, étapes du projet de loi et amendements ; le Hansard, débats ; et l'API openparliament.ca pour les législatures antérieures. Les tableaux de votes sont compilés à partir de ces sources officielles.
 
 Exemples vérifiés :
 
@@ -189,7 +189,7 @@ Exemples vérifiés :
 | C-31 (soins dentaires et logement) | 3e lecture, 27 octobre 2022 | 205 : 172 pour, 138 contre |
 | C-30 (mise à jour économique du printemps) - 45e lég. | 3e lecture, 18 juin 2026 | 173 : 166 pour, 159 contre |
 
-Fait : le tableau exhaustif des 174 divisions de la 45e législature, date, sujet, résultat, pour/contre/appariés, projet de loi, est généré depuis le flux XML officiel de la Chambre des communes, avec le décompte par caucus de chaque division (`scripts/political-data/parse-ourcommons-votes.mjs` et `division-by-party.mjs` ; résultats : `docs/technical/political-data-federal-votes-45.md`). Les 85 divisions d'amendement de la 45e législature sont aussi compilées (`docs/technical/political-data-federal-amendments-45.md`). Reste : les amendements des législatures antérieures. 44e législature : le flux XML de la Chambre ne la couvre pas, mais l'API openparliament.ca fournit les 928 votes de la session 44-1, descriptions FR/EN. Le détail de C-64 (assurance-médicaments) est ainsi vérifiable : vote 753, 2e lecture, 177-148, et vote 794, 3e lecture, 165-145, dans `docs/technical/political-data-federal-votes-44-c64.md`.
+Fait : le tableau exhaustif des 174 divisions de la 45e législature, date, sujet, résultat, pour/contre/appariés, projet de loi, est généré depuis le flux XML officiel de la Chambre des communes, avec le décompte par caucus de chaque division (à partir du flux XML officiel ; le décompte par caucus est reproductible). Les 85 divisions d'amendement de la 45e législature sont aussi compilées. Reste : les amendements des législatures antérieures. 44e législature : le flux XML de la Chambre ne la couvre pas, mais l'API openparliament.ca fournit les 928 votes de la session 44-1, descriptions FR/EN. Le détail de C-64 (assurance-médicaments) est ainsi vérifiable : vote 753, 2e lecture, 177-148, et vote 794, 3e lecture, 165-145.
 
 ## 3. Notre simulateur : à vous de jouer
 

@@ -58,6 +58,29 @@ describe("remarkBlogGlossary", () => {
     expect(link?.data?.hProperties?.className).toContain("nf-glossary-link");
   });
 
+  it("links every allow-listed term of the same text node", () => {
+    const ast: Node = {
+      type: "root",
+      children: [
+        {
+          type: "paragraph",
+          children: [
+            { type: "text", value: "Des axes : matérialiste, décolonial, antiraciste, anti-carcéral, féministe." },
+          ],
+        },
+      ],
+    };
+    remarkBlogGlossary()(ast as never);
+    const urls = collect(ast).filter((n) => n.type === "link").map((n) => n.url);
+    expect(urls).toEqual([
+      "/glossaire#materialism",
+      "/glossaire#decolonial",
+      "/glossaire#antiracism",
+      "/glossaire#prison-abolition",
+      "/glossaire#feminism",
+    ]);
+  });
+
   it("leaves the Sources footer untouched", () => {
     const ast = tree();
     remarkBlogGlossary()(ast as never);

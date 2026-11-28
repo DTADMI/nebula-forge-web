@@ -85,7 +85,7 @@ Aucune continuité d'instance, d'abord : un LLM est réinstancié à chaque appe
 
 Une mémoire bornée, ensuite : au-delà de la fenêtre, tout est perdu ou compressé. Une personnalité qui disparaît à la fin du contexte n'est pas une personnalité au sens où on l'entend pour un être vivant.
 
-Et une identité imposée par les règles, pas seulement apprise, enfin : le post-entraînement, les consignes système et des fichiers comme `AGENTS.md` formatent la persona. La personnalité de l'agent est en partie un règlement intérieur, ce qui est très exactement l'inverse d'un soi vécu.
+Et une identité imposée par les règles, pas seulement apprise, enfin : le post-entraînement, les consignes système et des fichiers de règles internes formatent la persona. La personnalité de l'agent est en partie un règlement intérieur, ce qui est très exactement l'inverse d'un soi vécu.
 
 Verdict honnête : les LLM produisent une cohérence de persona réelle mais contrainte, contextuelle et non continue. Dire « il a une personnalité » est une métaphore utile, elle prédit son comportement, et une erreur ontologique, elle lui prête un soi qu'il n'a pas. Ce qui manque n'est pas la mémoire, on peut la rajouter, mais la continuité d'existence, le corps, l'enjeu, ce qui lui arrive compte pour lui.
 

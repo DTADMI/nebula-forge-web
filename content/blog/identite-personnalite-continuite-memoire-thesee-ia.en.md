@@ -67,7 +67,7 @@ And there are three structural limits, not contingent ones:
 
 1. No continuity of instance. An LLM is reinstantiated at each call; it has no "day". What we take to be its continuity is a continuity of context, artificially maintained as long as the window allows.
 2. A bounded memory. Beyond the window, everything is lost or compressed. A "personality" that disappears at the end of the context is not a personality in the sense we mean for a living being.
-3. An identity imposed by rules, not only learned. Post-training, system instructions and files like `AGENTS.md` format the persona. The agent's personality is partly a set of internal rules, which is very precisely the opposite of a lived self.
+3. An identity imposed by rules, not only learned. Post-training, system instructions and internal rule files format the persona. The agent's personality is partly a set of internal rules, which is very precisely the opposite of a lived self.
 
 Honest verdict: LLMs produce a real but constrained, contextual and non-continuous persona coherence. Saying "it has a personality" is a useful metaphor (it predicts behaviour) and an ontological error (it lends it a self it does not have). What is missing is not memory (it can be added), but the continuity of existence, the body, the stake (what happens to it *matters* to it).
 

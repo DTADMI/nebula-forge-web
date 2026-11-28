@@ -154,7 +154,7 @@ Exemples vérifiés :
 | Loi 96 (langue française) | 24 mai 2022 | 78 pour, 29 contre ([fiche 42-2-333](/fr/travaux-parlementaires/registre-des-votes/42-2-333/index.html)) |
 | Loi 15 (Santé Québec) | 9 décembre 2023 | adoptée ([fiche 43-1-186](/fr/travaux-parlementaires/registre-des-votes/43-1-186/index.html)) |
 
-Fait : le tableau exhaustif est compilé, sans trou. Le registre couvre les votes par appel nominal depuis le début de la 42e législature, 2 336 divisions (43-3 : 63 ; 43-2 : 170 ; 43-1 : 502 ; 42-2 : 351 ; 42-1 : 1 250), chacune avec sa date, son numéro et le lien vers sa fiche. Données et méthode : `docs/technical/political-data-quebec-votes.md`, JSON associé, produites par `scripts/political-data/collect-quebec-votes.mjs`.
+Fait : le tableau exhaustif est compilé, sans trou. Le registre couvre les votes par appel nominal depuis le début de la 42e législature, 2 336 divisions (43-3 : 63 ; 43-2 : 170 ; 43-1 : 502 ; 42-2 : 351 ; 42-1 : 1 250), chacune avec sa date, son numéro et le lien vers sa fiche. Données et méthode : registre de l'Assemblée nationale, compilé à partir des pages officielles des votes.
 
 > **Approfondir : la distorsion sièges/voix au Québec**
 >

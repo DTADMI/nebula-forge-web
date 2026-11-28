@@ -40,6 +40,19 @@ const ALIASES: Array<{ id: string; pattern: RegExp }> = [
   { id: "social-housing", pattern: /\blogement social\b/iu },
   { id: "gauche", pattern: /\bla gauche\b/iu },
   { id: "droite", pattern: /\bla droite\b/iu },
+  { id: "imperialism", pattern: /\banti-impérialistes?\b/iu },
+  { id: "imperialism", pattern: /\bimpérialistes?\b/iu },
+  { id: "intersectionality", pattern: /\bintersectionnalité\b/iu },
+  { id: "intersectionality", pattern: /\bintersectionnels?\b/iu },
+  { id: "prison-abolition", pattern: /\banti-carcéral(?:e|es|aux)?\b/iu },
+  { id: "materialism", pattern: /\bmatérialistes?\b/iu },
+  { id: "decolonial", pattern: /\bdécolonia(?:l|le|les|ux)\b/iu },
+  { id: "antiracism", pattern: /\bantiracistes?\b/iu },
+  { id: "feminism", pattern: /\bféministes?\b/iu },
+  { id: "collectivism", pattern: /\bcollectivistes?\b/iu },
+  { id: "marxism", pattern: /\bmarxistes?\b/iu },
+  { id: "conservatism", pattern: /\bconservatisme\b/iu },
+  { id: "neoliberalism", pattern: /\bnéolibéra(?:l|le|les|ux)\b/iu },
 ];
 
 function definitions(): Map<string, string> {
@@ -70,6 +83,33 @@ function linkNode(id: string, label: string, definition: string): MdastNode {
   };
 }
 
+function linkText(
+  value: string,
+  linked: Set<string>,
+  defs: Map<string, string>
+): MdastNode[] | null {
+  const out: MdastNode[] = [];
+  let rest = value;
+  while (rest) {
+    let best: { alias: { id: string; pattern: RegExp }; match: RegExpExecArray } | null = null;
+    for (const alias of ALIASES) {
+      if (linked.has(alias.id)) continue;
+      const match = alias.pattern.exec(rest);
+      if (match && (!best || match.index < best.match.index)) best = { alias, match };
+    }
+    if (!best) break;
+    const definition = defs.get(best.alias.id);
+    if (!definition) break;
+    if (best.match.index > 0) out.push({ type: "text", value: rest.slice(0, best.match.index) });
+    out.push(linkNode(best.alias.id, best.match[0], definition));
+    linked.add(best.alias.id);
+    rest = rest.slice(best.match.index + best.match[0].length);
+  }
+  if (out.length === 0) return null;
+  if (rest) out.push({ type: "text", value: rest });
+  return out;
+}
+
 function autoLink(options: {
   node: MdastNode;
   linked: Set<string>;
@@ -84,24 +124,11 @@ function autoLink(options: {
       continue;
     }
     if (child.type === "text" && child.value) {
-      for (const alias of ALIASES) {
-        if (linked.has(alias.id)) continue;
-        const match = alias.pattern.exec(child.value);
-        if (!match) continue;
-        const definition = defs.get(alias.id);
-        if (!definition) continue;
-        const before = child.value.slice(0, match.index);
-        const after = child.value.slice(match.index + match[0].length);
-        const replacement: MdastNode[] = [];
-        if (before) replacement.push({ type: "text", value: before });
-        replacement.push(linkNode(alias.id, match[0], definition));
-        if (after) replacement.push({ type: "text", value: after });
+      const replacement = linkText(child.value, linked, defs);
+      if (replacement) {
         node.children.splice(index, 1, ...replacement);
-        linked.add(alias.id);
-        changed = true;
-        // The inserted link is already at `index`; continue after it.
         index += replacement.length - 1;
-        break;
+        changed = true;
       }
       continue;
     }

@@ -35,7 +35,7 @@ You may have already seen a minority government at work: every budget becomes a 
 >
 > A good prediction is not a prophecy: it is a conditional hypothesis that can be contradicted. We put forward mechanisms ("if the PQ wants its mobility pass, it will have to negotiate with the cities and the ARTM"), not certainties. Three sources of error lie in wait: (a) the platform bias, believing a party does what it promised, when history abounds with promises abandoned in power; (b) the institution bias, underestimating the resistance of the civil service, the courts and the unions; (c) the budgetary bias, a tax cut and a spending increase can coexist in a platform, not in a budget. We commit to publishing a 12-month follow-up that will check these predictions, including the ones that failed.
 >
-> - See `.agents/skills/price-and-market-claims/SKILL.md` and NF-RIGOR-002 (checking external sources).
+> - Every price and availability is checked at the source, not taken from a press release.
 
 ## What the PQ promised, and what it really implies
 
