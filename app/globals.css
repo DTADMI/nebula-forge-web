@@ -257,7 +257,10 @@
     font-size: 1.0625rem;
     line-height: 1.7;
     text-align: left;
-    overflow-wrap: anywhere;
+    /* `anywhere` cassait les mots courts (« Par ti », « PL C ») des que la
+       colonne etait un peu etroite. `break-word` ne coupe qu'un mot plus long
+       que la ligne : le navigateur elargit la colonne plutot que le mot. */
+    overflow-wrap: break-word;
   }
 
   .blog-prose a {
@@ -455,7 +458,15 @@
     vertical-align: top;
     line-height: 1.45;
     border: 1px solid var(--border);
-    overflow-wrap: anywhere;
+    overflow-wrap: break-word;
+  }
+
+  /* Un libelle d'une seule piece (sigle de parti, code, mot court) ne se coupe
+     jamais : « Parti » ou « PLC » doivent tenir sur une ligne, pas devenir
+     « Par ti » ou « PL C ». Le tableau s'elargit ; sur mobile il est deja en
+     cartes empilees. */
+  .blog-prose .blog-table-nowrap {
+    white-space: nowrap;
   }
 
   .blog-prose thead th {
@@ -515,7 +526,7 @@
       content: attr(data-label);
       font-weight: 600;
       color: var(--muted-foreground);
-      overflow-wrap: anywhere;
+      overflow-wrap: break-word;
     }
   }
 
@@ -566,7 +577,7 @@
       content: attr(data-label);
       font-weight: 600;
       color: var(--muted-foreground);
-      overflow-wrap: anywhere;
+      overflow-wrap: break-word;
     }
   }
 

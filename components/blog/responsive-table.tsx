@@ -78,12 +78,22 @@ function renderBody(tbody: AnyElement | undefined, headers: string[]): ReactNode
     .map((row, rowIndex) => {
       const cells = Children.toArray(row.props.children)
         .filter(isElement)
-        .map((cell, cellIndex) =>
-          cloneElement(cell, {
+        .map((cell, cellIndex) => {
+          const value = textOf(cell.props.children).trim();
+          // A one-token label ("Parti", "PLC", "NPD") must never break inside
+          // the word: the cell gets `white-space: nowrap`, and the table widens
+          // instead. Measured 2026-11-28: "Parti" rendered as "Par ti" and
+          // "PLC" as "PL C" because the prose forced `overflow-wrap: anywhere`.
+          const isShortToken = /^\S{1,12}$/u.test(value);
+          const className = [cell.props.className, isShortToken ? "blog-table-nowrap" : ""]
+            .filter(Boolean)
+            .join(" ");
+          return cloneElement(cell, {
             role: "cell",
             "data-label": headers[cellIndex] ?? "",
-          } as ElementProps),
-        );
+            ...(className ? { className } : {}),
+          } as ElementProps);
+        });
       return cloneElement(row, { role: "row", key: rowIndex } as ElementProps, cells);
     });
   return cloneElement(tbody, {}, rows);

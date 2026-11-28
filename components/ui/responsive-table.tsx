@@ -18,7 +18,7 @@ import {
 // Labels are real DOM text (not CSS `::before`) so screen readers can read them
 // at every viewport; CSS hides them on wide screens where the header row shows.
 
-type CellProps = { children?: ReactNode };
+type CellProps = { children?: ReactNode; className?: string };
 
 function nodeText(node: ReactNode): string {
   if (typeof node === "string" || typeof node === "number") return String(node);
@@ -38,14 +38,23 @@ function labelsFromHead(head: ReactElement<CellProps>): string[] {
 function injectRow(
   row: ReactElement<CellProps>,
   labels: string[],
-  labelClassName: string
+  labelClassName: string,
+  shortTokenClassName: string
 ): ReactNode {
   const cells = Children.map(row.props.children, (cell, index) => {
     if (!isValidElement<CellProps>(cell) || cell.type !== "td") return cell;
     const label = labels[index] ?? "";
+    const value = nodeText(cell.props.children).trim();
+    // A one-token label ("Parti", "PLC", "NPD") must never break inside the
+    // word: the cell gets `white-space: nowrap`, and the table widens instead.
+    // Measured 2026-11-28: "Parti" rendered as "Par ti" and "PLC" as "PL C".
+    const isShortToken = shortTokenClassName !== "" && /^\S{1,12}$/u.test(value);
+    const className = [cell.props.className, isShortToken ? shortTokenClassName : ""]
+      .filter(Boolean)
+      .join(" ");
     return cloneElement(
       cell,
-      {},
+      className ? ({ className } as CellProps) : {},
       label ? <span className={labelClassName}>{label}</span> : null,
       cell.props.children
     );
@@ -56,7 +65,8 @@ function injectRow(
 function injectLabels(
   children: ReactNode,
   labels: string[],
-  labelClassName: string
+  labelClassName: string,
+  shortTokenClassName: string
 ): ReactNode {
   return Children.map(children, (child) => {
     if (!isValidElement<CellProps>(child)) return child;
@@ -64,12 +74,12 @@ function injectLabels(
     if (child.type === "tbody") {
       const rows = Children.map(child.props.children, (row) =>
         isValidElement<CellProps>(row) && row.type === "tr"
-          ? injectRow(row, labels, labelClassName)
+          ? injectRow(row, labels, labelClassName, shortTokenClassName)
           : row
       );
       return cloneElement(child, {}, rows);
     }
-    if (child.type === "tr") return injectRow(child, labels, labelClassName);
+    if (child.type === "tr") return injectRow(child, labels, labelClassName, shortTokenClassName);
     return child;
   });
 }
@@ -101,7 +111,8 @@ export function ResponsiveTable({
       isValidElement<CellProps>(child) && child.type === "thead"
   );
   const labels = head ? labelsFromHead(head) : [];
-  const body = injectLabels(children, labels, labelClassName);
+  const shortTokenClassName = isDark ? "" : "blog-table-nowrap";
+  const body = injectLabels(children, labels, labelClassName, shortTokenClassName);
 
   return (
     <div className={wrapper} data-responsive-table={isDark ? "" : undefined}>
