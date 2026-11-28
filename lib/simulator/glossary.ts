@@ -1237,6 +1237,34 @@ export const GLOSSARY: GlossaryTerm[] = [
     seeAlso: ["public-transit", "social-housing", "land-reform", "green-new-deal"],
     sources: ["Barcelone - superilles", "Vienne - Gemeindebau", "Microraïons soviétiques", "C40 - ville de 15 minutes"],
   },
+  {
+    id: "gauche",
+    term: "Gauche (politique)",
+    shortDef: "Famille politique née en 1789 du côté gauche de l'Assemblée : elle priorise l'égalité, les droits et la transformation des rapports de propriété.",
+    fullDef: "Le mot naît en août 1789, quand les opposants au veto royal s'assoient à gauche du président de l'Assemblée nationale. Il désigne ensuite les républicains, radicaux et socialistes, puis, au XXe siècle, la social-démocratie et le communisme. Aujourd'hui, la gauche se définit moins par une essence que par des positions vérifiables : redistribution, services publics, droits sociaux, antiracisme, anti-impérialisme. Norberto Bobbio (1996) la caractérise par la priorité de l'égalité ; cette définition est utile mais incomplète, car elle ne dit pas quelle égalité.",
+    category: "communism",
+    seeAlso: ["droite", "centre", "depoliticization"],
+    sources: ["Norberto Bobbio, Droite et gauche, Seuil, 1996", "Marcel Gauchet, « La droite et la gauche », 1992"],
+  },
+  {
+    id: "droite",
+    term: "Droite (politique)",
+    shortDef: "Famille politique née en 1789 du côté droit de l'Assemblée : elle priorise l'ordre, la propriété, la tradition et, selon les courants, le marché.",
+    fullDef: "Le mot naît en août 1789, quand les partisans du veto royal s'assoient à droite du président de l'Assemblée. Il désigne ensuite les légitimistes, orléanistes et libéraux, puis, au XXe siècle, le libéralisme économique, le conservatisme et le nationalisme. La droite n'est pas un bloc : elle est traversée par des conflits entre libéraux, conservateurs et nationalistes, et elle peut être réformiste ou autoritaire. Bobbio (1996) la caractérise par la priorité de la liberté, ce qui ne dit pas de quelle liberté il s'agit.",
+    category: "communism",
+    seeAlso: ["gauche", "centre", "media-concentration"],
+    sources: ["Norberto Bobbio, Droite et gauche, Seuil, 1996", "Seymour Martin Lipset et Stein Rokkan, Party Systems and Voter Alignments, 1967"],
+  },
+  {
+    id: "centre",
+    term: "Centre (politique)",
+    shortDef: "Position entre la gauche et la droite, souvent définie par le compromis, la modération ou le statu quo plutôt que par un contenu propre.",
+    fullDef: "Le centre n'est pas un ensemble stable de positions : il désigne souvent une position de pouvoir entre deux camps, ou une stratégie électorale qui se présente comme au-dessus des partis. Le centrisme peut être un compromis honnête ou une politique de statu quo. La question utile n'est pas « êtes-vous de centre ? », mais « de centre sur quoi ? » : fiscalité, services publics, droits des minorités. Le centre est un rapport, pas un contenu.",
+    category: "communism",
+    seeAlso: ["gauche", "droite", "depoliticization"],
+    sources: ["Norberto Bobbio, Droite et gauche, Seuil, 1996", "Cas Mudde, « The Populist Zeitgeist », 2004"],
+  },
+
 ];
 
 // Export as a Map for O(1) lookups by tooltip

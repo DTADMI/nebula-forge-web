@@ -38,6 +38,8 @@ const ALIASES: Array<{ id: string; pattern: RegExp }> = [
   { id: "universal-basic-services", pattern: /\bservices publics universels\b/iu },
   { id: "labor-exploitation", pattern: /\bexploitation du travail\b/iu },
   { id: "social-housing", pattern: /\blogement social\b/iu },
+  { id: "gauche", pattern: /\bla gauche\b/iu },
+  { id: "droite", pattern: /\bla droite\b/iu },
 ];
 
 function definitions(): Map<string, string> {

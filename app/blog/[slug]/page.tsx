@@ -6,6 +6,7 @@ import remarkGfm from "remark-gfm";
 import rehypeSanitize from "rehype-sanitize";
 import { remarkBlogBlocks } from "@/lib/blog-blocks-remark";
 import { remarkBlogGlossary } from "@/lib/blog-glossary-remark";
+import { remarkBlogInternalLinks } from "@/lib/blog-internal-links-remark";
 import { blogSanitizeSchema } from "@/lib/blog-sanitize-schema";
 import { getBlogPost, getBlogPosts, type BlogPost } from "@/lib/data";
 import { getAdjacentPosts, getRelatedPosts } from "@/lib/blog-related";
@@ -91,7 +92,7 @@ function buildView(
 
   const body = content ? (
     <Markdown
-      remarkPlugins={[remarkGfm, remarkBlogBlocks, remarkBlogGlossary]}
+      remarkPlugins={[remarkGfm, remarkBlogBlocks, remarkBlogGlossary, remarkBlogInternalLinks]}
       rehypePlugins={[[rehypeSanitize, blogSanitizeSchema]]}
       components={{
         h2: ({ children, node: _node, ...props }) => (

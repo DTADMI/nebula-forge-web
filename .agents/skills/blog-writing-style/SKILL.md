@@ -102,6 +102,8 @@ When writing or revising a blog post, verify ALL of:
 - [ ] Every statistic is contextualized/humanized (pattern 5).
 - [ ] Every technical term defined at first use (pattern 10).
 - [ ] Every factual claim has a source in a Sources section.
+- [ ] Every mention of another note carries its link (`/blog/...`): « une note dédiée » or « la note sur… » without a link is a dangling promise, not a reference (NF-LANG-014). The guard is `scripts/check-blog-references.mjs`.
+- [ ] Every clarifying reference carries a link **and**, where a short definition exists, a hover/focus tooltip (NF-LANG-015): glossary terms via `/glossaire#...` (the `remarkBlogGlossary` plugin adds the tooltip), laws via their official page with a `title` (LEGISinfo, LégisQuébec, Légifrance, EUR-Lex), institutions and party acronyms via their reference page.
 - [ ] Ends with a punch (quote, call, vision) - never a weak trail-off (pattern 8).
 - [ ] **Political post only** (part of, or enriching, the political program): connects the topic to at least one genuinely relevant simulator module (NFW). Culture, media, creation and announcement posts are exempt - a forced policy simulator there is filler.
 - [ ] FR and EN versions both exist and follow the same patterns (NF-BLOG-001).
