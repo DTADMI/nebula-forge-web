@@ -7,15 +7,20 @@ import { useI18n } from "@/lib/i18n";
 import { localizeCharts } from "@/lib/souche/localize";
 import { soucheTranslator } from "@/lib/souche/labels";
 import {
+  LV_PRESETS,
   PRESETS,
   createDefaultFitnessCache,
   createEpidemic,
+  createLv,
   createSimulation,
   epidemicCharts,
+  lvCharts,
+  runLv,
   chartsForRun,
   forageCharts,
   runForage,
   stepEpidemic,
+  stepLv,
   stepGeneration,
   type ChartSpec,
   type EpidemicState,
@@ -36,7 +41,7 @@ import {
  * produit complet, dans son depot. Ici, la vitrine montre et renvoie au produit (lien en
  * bas de panneau), pour ne pas entretenir deux interfaces concurrentes.
  */
-type Mechanism = "selection" | "food" | "epidemic";
+type Mechanism = "selection" | "food" | "ecology" | "epidemic";
 
 const FOOD_CONFIG: ForageConfig = {
   seed: 5,
@@ -61,7 +66,21 @@ const EPIDEMIC_CONFIG = {
   days: 365,
 };
 
-const PREWARM = { selection: 40, food: 30, epidemic: 30 } as const;
+/**
+ * Pas deja parcourus a l'ouverture. Pour l'ecologie, 600 pas (dt = 0,05, soit 30 unites de
+ * temps) : sans cela, la premiere image ne montre qu'une ligne droite et le cycle - le fait
+ * a observer - resterait invisible.
+ */
+const PREWARM = { selection: 40, food: 30, ecology: 600, epidemic: 30 } as const;
+
+/** Un clic sur « pas a pas » avance d'une unite de temps, pas d'un pas de calcul. */
+const ECOLOGY_STEPS_PER_ACTION = 20;
+
+/**
+ * Scenario ecologique : les parametres du module `lv`, choisis pour un cycle lisible.
+ * Mesure (voir souche : docs/technical/architecture.md 8.6) : avec ces taux, K = 3000 donne
+ * un cycle d'amplitude ~4x ; en dessous, les oscillations s'amortissent vers l'equilibre.
+ */
 
 export function SimulatorPanel() {
   const { t, locale: activeLocale } = useI18n();
@@ -78,6 +97,7 @@ export function SimulatorPanel() {
     return state;
   });
   const [food, setFood] = useState(() => runForage({ ...FOOD_CONFIG, days: PREWARM.food }));
+  const [ecology, setEcology] = useState(() => runLv({ ...LV_PRESETS[0]!.config, steps: PREWARM.ecology }));
   const [epidemic, setEpidemic] = useState<EpidemicState>(() => {
     let state = createEpidemic(EPIDEMIC_CONFIG);
     for (let day = 0; day < PREWARM.epidemic; day += 1) {
@@ -94,8 +114,14 @@ export function SimulatorPanel() {
         previous.individuals.length === 0 ? previous : stepGeneration(previous, { cache: cacheRef.current })
       );
     } else if (mechanism === "food") {
-      setFood((previous) => previous);
       setFood((previous) => runForage({ ...previous.config, days: previous.day + 1 }));
+    } else if (mechanism === "ecology") {
+      setEcology((previous) => {
+        if (previous.prey === 0 && previous.predators === 0) return previous;
+        let next = previous;
+        for (let index = 0; index < ECOLOGY_STEPS_PER_ACTION; index += 1) next = stepLv(next);
+        return next;
+      });
     } else {
       setEpidemic((previous) => {
         const last = previous.history[previous.history.length - 1];
@@ -125,6 +151,8 @@ export function SimulatorPanel() {
       setSelection(state);
     } else if (mechanism === "food") {
       setFood(runForage({ ...FOOD_CONFIG, days: PREWARM.food }));
+    } else if (mechanism === "ecology") {
+      setEcology(runLv({ ...LV_PRESETS[0]!.config, steps: PREWARM.ecology }));
     } else {
       let state = createEpidemic(EPIDEMIC_CONFIG);
       for (let day = 0; day < PREWARM.epidemic; day += 1) {
@@ -139,8 +167,9 @@ export function SimulatorPanel() {
   const rawCharts: ChartSpec[] = useMemo(() => {
     if (mechanism === "selection") return chartsForRun(selection);
     if (mechanism === "food") return forageCharts(food);
+    if (mechanism === "ecology") return lvCharts(ecology);
     return epidemicCharts(epidemic);
-  }, [mechanism, selection, food, epidemic]);
+  }, [mechanism, selection, food, ecology, epidemic]);
 
   const locale = activeLocale === "en" ? "en" : "fr";
   // Les notes des graphiques portent des valeurs du scenario (« capacite de charge : 120
@@ -168,18 +197,54 @@ export function SimulatorPanel() {
         ? t("souche.status.day", { day: String(food.day) }) +
           " · " +
           t("souche.status.population", { count: String(food.foragers.length) })
-        : t("souche.status.day", { day: String(epidemic.history[epidemic.history.length - 1]?.day ?? 0) }) +
-          " · " +
-          t("souche.status.infected", { count: String(epidemic.history[epidemic.history.length - 1]?.infected ?? 0) });
+        : mechanism === "ecology"
+          ? t("souche.status.step", { step: String(ecology.step) }) +
+            " · " +
+            t("souche.status.counts", { prey: String(Math.round(ecology.prey)), predators: String(Math.round(ecology.predators)) })
+          : t("souche.status.day", { day: String(epidemic.history[epidemic.history.length - 1]?.day ?? 0) }) +
+            " · " +
+            t("souche.status.infected", { count: String(epidemic.history[epidemic.history.length - 1]?.infected ?? 0) });
+
+  const scenario = PRESETS.findIndex((preset) => preset.config.seed === selection.config.seed);
 
   const tabs: Array<{ id: Mechanism; label: string }> = [
     { id: "selection", label: t("souche.tabs.selection") },
     { id: "food", label: t("souche.tabs.food") },
+    { id: "ecology", label: t("souche.tabs.ecology") },
     { id: "epidemic", label: t("souche.tabs.epidemic") },
   ];
 
   return (
     <div className="flex flex-col gap-4">
+      {mechanism === "selection" ? (
+        <label className="flex max-w-full flex-wrap items-center gap-2 text-sm">
+          <span className="text-muted-foreground">{t("souche.controls.scenario")}</span>
+          <select
+            className="max-w-[70vw] min-w-0 rounded-md border border-border bg-card px-2 py-1 text-sm text-foreground"
+            value={scenario >= 0 ? scenario : 0}
+            onChange={(event) => {
+              const chosen = PRESETS[Number(event.target.value)];
+              if (!chosen) return;
+              setRunning(false);
+              const cache = createDefaultFitnessCache();
+              let state = createSimulation(chosen.config);
+              for (let index = 0; index < PREWARM.selection; index += 1) state = stepGeneration(state, { cache });
+              setSelection(state);
+            }}
+            title={t("souche.controls.scenarioHint")}
+          >
+            {PRESETS.map((preset, index) => (
+              <option key={preset.id} value={index}>
+                {(() => {
+                  const translator = soucheTranslator(locale);
+                  return translator.has(`preset.${preset.id}.label`) ? translator.td(`preset.${preset.id}.label`) : preset.label;
+                })()}
+              </option>
+            ))}
+          </select>
+        </label>
+      ) : null}
+
       <div className="flex flex-wrap items-center gap-1" role="group" aria-label={t("souche.tabsLabel")}>
         {tabs.map((tab) => (
           <button

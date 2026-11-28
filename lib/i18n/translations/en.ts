@@ -1366,6 +1366,7 @@ const en: Translations = {
     tabs: {
       selection: "Selection and drift",
       food: "Food and energy",
+      ecology: "Ecology",
       epidemic: "Contagion",
     },
     controls: {
@@ -1373,12 +1374,16 @@ const en: Translations = {
       pause: "Pause",
       step: "Step",
       reset: "Reset",
+      scenario: "Scenario",
+      scenarioHint: "Each scenario isolates one mechanism: drift, selection, cline, moving optimum, barrier, linkage, speciation.",
     },
     status: {
       generation: "Generation {generation}",
       population: "{count} individuals",
       day: "Day {day}",
       infected: "{count} infected",
+      step: "Step {step}",
+      counts: "{prey} prey · {predators} predators",
     },
     notice:
       "Engine demo. The complete version (configuration editor, CSV export, four modules, six scenarios) lives in its own repository; this page shows the method, without maintaining a second interface.",

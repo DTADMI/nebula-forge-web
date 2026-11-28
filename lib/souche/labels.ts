@@ -19,6 +19,14 @@ export interface SoucheTranslator {
 }
 
 const FR: Record<string, string> = {
+    "preset.derive.label": "Dérive seule",
+    "preset.selection.label": "Sélection directionnelle",
+    "preset.clines.label": "Cline et migration",
+    "preset.disruption.label": "Sélection disruptive et homogamie",
+    "preset.mouvant.label": "Optimum mobile",
+    "preset.espace.label": "Barrière et isolement",
+    "preset.liaison.label": "Liaison génétique",
+    "preset.speciation.label": "Spéciation : incompatibilité génétique",
     "axis.distance": "distance (locus)",
     "axis.dosage": "corrélation de dosage",
     "chart.linkage.note": "Sous dérive seule, cette courbe est bruitée : le signal robuste est l'écart entre une carte serrée et la recombinaison libre, pas la monotonie d'une exécution. Mesure de dosage, pas r2 haplotypique.",
@@ -69,7 +77,7 @@ const FR: Record<string, string> = {
     "chart.heterozygosity.series.1": "observée",
     "chart.heterozygosity.title": "Hétérozygotie attendue et observée",
     "chart.lv-phase.note": "Un cycle ferme se lit ici et nulle part ailleurs : dans le temps, il ressemble a deux courbes qui montent et descendent.",
-    "chart.lv-phase.series.0": "individus",
+    "chart.lv-phase.series.0": "trajectoire",
     "chart.lv-phase.title": "Portrait de phase",
     "chart.lv-time.note": "Le pic des prédateurs suit celui des proies avec un retard : c'est le mécanisme, pas un désaccord entre les courbes.",
     "chart.lv-time.series.0": "proies",
@@ -116,6 +124,14 @@ const FR: Record<string, string> = {
     "chart.variance.title": "Variance phénotypique",
 };
 const EN: Record<string, string> = {
+    "preset.derive.label": "Drift alone",
+    "preset.selection.label": "Directional selection",
+    "preset.clines.label": "Cline and migration",
+    "preset.disruption.label": "Disruptive selection and assortative mating",
+    "preset.mouvant.label": "Moving optimum",
+    "preset.espace.label": "Barrier and isolation",
+    "preset.liaison.label": "Genetic linkage",
+    "preset.speciation.label": "Speciation: genetic incompatibility",
     "axis.distance": "distance (loci)",
     "axis.dosage": "dosage correlation",
     "chart.linkage.note": "Under drift alone this curve is noisy: the robust signal is the gap between a tight map and free recombination, not the monotonicity of one run. Dosage measure, not haplotypic r2.",
@@ -166,7 +182,7 @@ const EN: Record<string, string> = {
     "chart.heterozygosity.series.1": "observed",
     "chart.heterozygosity.title": "Expected and observed heterozygosity",
     "chart.lv-phase.note": "A closed cycle reads here and nowhere else: over time it looks like two curves rising and falling.",
-    "chart.lv-phase.series.0": "individuals",
+    "chart.lv-phase.series.0": "trajectory",
     "chart.lv-phase.title": "Phase portrait",
     "chart.lv-time.note": "The predator peak follows the prey peak with a delay: that is the mechanism, not a disagreement between curves.",
     "chart.lv-time.series.0": "prey",

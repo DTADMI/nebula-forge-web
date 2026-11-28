@@ -1379,6 +1379,7 @@ const fr: Translations = {
     tabs: {
       selection: "Sélection et dérive",
       food: "Nourriture et énergie",
+      ecology: "Écologie",
       epidemic: "Contagion",
     },
     controls: {
@@ -1386,12 +1387,16 @@ const fr: Translations = {
       pause: "Pause",
       step: "Pas à pas",
       reset: "Réinitialiser",
+      scenario: "Scénario",
+      scenarioHint: "Chaque scénario isole un mécanisme : dérive, sélection, cline, optimum mobile, barrière, liaison, spéciation.",
     },
     status: {
       generation: "Génération {generation}",
       population: "{count} individus",
       day: "Jour {day}",
       infected: "{count} infectés",
+      step: "Pas {step}",
+      counts: "{prey} proies · {predators} prédateurs",
     },
     notice:
       "Démonstration du moteur. La version complète (éditeur de configuration, export CSV, quatre modules, six scénarios) vit dans son propre dépôt ; cette page montre la démarche, sans entretenir une seconde interface.",

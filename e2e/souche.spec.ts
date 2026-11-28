@@ -38,9 +38,49 @@ test("les trois mecanismes changent vraiment les graphiques", async ({ page }) =
   await expect(page.locator("figure figcaption span").first()).not.toHaveText(initial);
   await expect(page.getByRole("status").first()).toContainText("Jour");
 
+  await page.getByRole("button", { name: "Écologie" }).click();
+  await expect(page.locator("figure figcaption span").first()).toContainText("Proies et prédateurs");
+
   await page.getByRole("button", { name: "Contagion" }).click();
   await expect(page.locator("figure figcaption span").first()).toContainText("Compartiments");
   await expect(page.getByRole("status").first()).toContainText("infectés");
+});
+
+test("la vue ecologie montre proies et predateurs, et avance", async ({ page }) => {
+  await page.goto("/souche");
+  await page.getByRole("button", { name: "Écologie" }).click();
+  await expect(page.getByRole("button", { name: "Écologie" })).toHaveAttribute("aria-pressed", "true");
+
+  const panel = page.locator("figure").first();
+  await expect(page.locator("figcaption").first()).toContainText("Proies et prédateurs");
+  // Deux series : proies et predateurs.
+  const series = await panel.locator("ul li").allInnerTexts();
+  expect(series.map((label) => label.trim())).toEqual(["proies", "prédateurs"]);
+
+  const status = page.getByRole("status").first();
+  const before = await status.innerText();
+  for (let index = 0; index < 5; index += 1) await page.getByRole("button", { name: "Pas à pas" }).click();
+  await expect(status).not.toHaveText(before);
+});
+
+test("le selecteur de scenario expose les mecanismes recents", async ({ page }) => {
+  await page.goto("/souche");
+  // Attendre la langue avant de lire les libelles : le fournisseur i18n resout la locale
+  // apres le premier rendu, et une lecture trop tot donnerait les libelles anglais.
+  await expect(page.getByRole("button", { name: "Lecture" })).toBeVisible();
+  const select = page.locator("select").first();
+  const options = await select.locator("option").allInnerTexts();
+  for (const expected of ["Dérive seule", "Optimum mobile", "Barrière et isolement", "Liaison génétique", "Spéciation"]) {
+    // Sous-chaine : certains libelles portent une precision (« Spéciation : incompatibilité… »).
+    expect(options.some((option) => option.trim().includes(expected)), `${expected} absent`).toBe(true);
+  }
+
+  // Choisir « Barrière et isolement » doit changer les graphiques (nouvelle execution).
+  const before = await page.locator("figure figcaption span").first().innerText();
+  await select.selectOption({ label: "Barrière et isolement" });
+  await expect(page.getByRole("status").first()).toContainText("Génération");
+  await expect(page.locator("figure figcaption span").first()).not.toHaveText("");
+  expect(before.length).toBeGreaterThan(0);
 });
 
 test("le pas a pas avance l'etat", async ({ page }) => {

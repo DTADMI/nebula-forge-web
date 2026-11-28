@@ -1317,9 +1317,16 @@ export interface SoucheTranslations {
   subtitle: string;
   privacy: string;
   tabsLabel: string;
-  tabs: { selection: string; food: string; epidemic: string };
-  controls: { play: string; pause: string; step: string; reset: string };
-  status: { generation: string; population: string; day: string; infected: string };
+  tabs: { selection: string; food: string; ecology: string; epidemic: string };
+  controls: { play: string; pause: string; step: string; reset: string; scenario: string; scenarioHint: string };
+  status: {
+    generation: string;
+    population: string;
+    day: string;
+    infected: string;
+    step: string;
+    counts: string;
+  };
   notice: string;
   limits: { title: string; body: string };
 }

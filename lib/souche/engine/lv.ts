@@ -86,9 +86,11 @@ export function validateLvConfig(config: LvConfig): string[] {
   check(config.predatorDeath > 0 && config.predatorDeath <= 5, "mortalite des predateurs : de 0 (exclu) a 5");
   check(config.noise >= 0 && config.noise <= 1, "bruit : de 0 a 1");
   check(config.dt > 0 && config.dt <= 1, "pas de temps : de 0 (exclu) a 1");
+  // 0 est une duree valide : c'est l'etat initial, sans pas. Une interface interactive
+  // (creer puis avancer a la main) en depend, exactement comme `generations: 0` ailleurs.
   check(
-    Number.isInteger(config.steps) && config.steps >= 1 && config.steps <= LIMITS["generations.max"].value,
-    `pas : entier de 1 a ${LIMITS["generations.max"].value}`
+    Number.isInteger(config.steps) && config.steps >= 0 && config.steps <= LIMITS["generations.max"].value,
+    `pas : entier de 0 a ${LIMITS["generations.max"].value} (0 = etat initial)`
   );
   return problems;
 }
@@ -185,7 +187,8 @@ export function lvCharts(state: LvState): ChartSpec[] {
       "predateurs",
       history.map((point) => ({ x: point.prey, y: point.predators })),
       CHART_COLORS.observed,
-      "Un cycle ferme se lit ici et nulle part ailleurs : dans le temps, il ressemble a deux courbes qui montent et descendent."
+      "Un cycle ferme se lit ici et nulle part ailleurs : dans le temps, il ressemble a deux courbes qui montent et descendent.",
+      "trajectoire"
     ),
   ];
 }

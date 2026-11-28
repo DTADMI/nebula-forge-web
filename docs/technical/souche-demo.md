@@ -2,10 +2,16 @@
 
 ## Ce que la page montre
 
-Trois mécanismes d'évolution, un à la fois : **sélection et dérive**, **nourriture et
-capacité de charge**, **contagion**. Chaque panneau a ses commandes (lecture, pas à pas,
-réinitialisation) et son état annoncé, et chaque graphique porte ses axes, sa légende et sa
-note.
+Quatre mécanismes d'évolution, un à la fois : **sélection et dérive** (avec sept scénarios
+sélectionnables : dérive, sélection directionnelle, cline, disruptive, optimum mobile,
+barrière et isolement, liaison génétique, spéciation), **nourriture et capacité de charge**,
+**écologie** (proies et prédateurs, portrait de phase) et **contagion**. Chaque panneau a ses
+commandes (lecture, pas à pas, réinitialisation) et son état annoncé, et chaque graphique
+porte ses axes, sa légende et sa note.
+
+Deux réglages qui ne sont pas cosmétiques : l'écologie démarre après 600 pas (30 unités de
+temps) et avance de 20 pas par clic — sinon la première image ne montre qu'une ligne droite
+et le cycle, qui est le fait à observer, resterait invisible.
 
 ## Ce que la page n'est pas
 
