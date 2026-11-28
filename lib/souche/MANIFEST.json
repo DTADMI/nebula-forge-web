@@ -6,7 +6,7 @@
     "engine/charts.ts": "7f594bc3aa3887473dcbc88a613f51ba163609fe9a43dea56536eeaafb304c0e",
     "engine/concepts.ts": "58107f5332261a5ea0420296a3ebde84b02723b59b3a538622933949b3b7ddab",
     "engine/config-io.ts": "07c25e2ab0eba9a520f810ad4a621852e85d77d1026f286bb8df872791b9186f",
-    "engine/epidemic.ts": "2ea4f04ae8e325621b402449b3563d8b35c689481b9787f22e69e40f8bdcbd44",
+    "engine/epidemic.ts": "406a7fced74e865c2a0eeb4124e114efcecdb56e8e81a62fb1c2b903e0f23e88",
     "engine/fitness-cache.ts": "7dc5a204d2a9a182380d8a5fb81deaaf25af5e44d2e78f9724f0185c14283333",
     "engine/fitness.ts": "c480af7267a3c7564328b9b10ab9ee7151342047f8dc8e1b4239e9b21613ea7b",
     "engine/forage.ts": "2d0a04b47b8cb256ba29e2be0707098034322b952d055eb2d23a1b833010c421",
