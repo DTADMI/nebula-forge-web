@@ -2,6 +2,7 @@
   "generatedBy": "scripts/check-souche-drift.mjs --update",
   "source": "souche/src (moteur) et souche/src/app/charts (geometrie et traduction)",
   "files": {
+    "engine/brain.ts": "3a7955ceaec68f942605d21dffee567ec1284ecbeae03d408a850dd15979fabb",
     "engine/charts.ts": "1f7473d7884e422d0e825b9813ca035b8682dd43980c005d3d802f6ee20589c5",
     "engine/concepts.ts": "58107f5332261a5ea0420296a3ebde84b02723b59b3a538622933949b3b7ddab",
     "engine/config-io.ts": "07c25e2ab0eba9a520f810ad4a621852e85d77d1026f286bb8df872791b9186f",
@@ -11,7 +12,7 @@
     "engine/forage.ts": "f1fc0e6bb4d94cf0d80dce82e656a821dd041ef295a8d1f29c4deb79ed30ab1f",
     "engine/game.ts": "3bef2cdc0d3ac62f12bdbb4196899fdc19fd31d00cde2ceceaa3708be8b1704d",
     "engine/genome.ts": "feea7654edf9d3cfb2ab6b822139c2517a265ba837e389b9d36094728e8f8e2f",
-    "engine/index.ts": "58045fad6e666621ffbbb1fddd24b424573f6bc42903afb035ef49b0aaa70620",
+    "engine/index.ts": "9357a418739f7f7f8ecf65bb0efc84be6eecc77c8ea538334787b591d50ebe9e",
     "engine/isolation.ts": "4721f94e5cd80ceb9f2b3306f85eb891a0bb5d413945ab1b223072f8fd09dcef",
     "engine/limits.ts": "f9b818f1fec00b811f13f4da8d5aa82ed28d474f7112e12f0025b0fd0c1d8474",
     "engine/lv.ts": "bf3707fcb483448b33cfde29250a6d5af44ab6387c4135a1b9355a400ec749bb",
