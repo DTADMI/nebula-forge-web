@@ -19,6 +19,10 @@ export interface SoucheTranslator {
 }
 
 const FR: Record<string, string> = {
+    "axis.effort": "effort",
+    "chart.brain-effort.note": "L'effort multiplie la recherche ET le coût : une moyenne qui monte n'est pas un progrès, c'est un arbitrage que la sélection a tranché.",
+    "chart.brain-effort.series.0": "effort moyen",
+    "chart.brain-effort.title": "Effort moyen décidé",
     "preset.derive.label": "Dérive seule",
     "preset.selection.label": "Sélection directionnelle",
     "preset.clines.label": "Cline et migration",
@@ -124,6 +128,10 @@ const FR: Record<string, string> = {
     "chart.variance.title": "Variance phénotypique",
 };
 const EN: Record<string, string> = {
+    "axis.effort": "effort",
+    "chart.brain-effort.note": "Effort multiplies both search and cost: a rising mean is not progress, it is a trade-off that selection settled.",
+    "chart.brain-effort.series.0": "mean effort",
+    "chart.brain-effort.title": "Mean decided effort",
     "preset.derive.label": "Drift alone",
     "preset.selection.label": "Directional selection",
     "preset.clines.label": "Cline and migration",
