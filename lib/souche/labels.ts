@@ -19,6 +19,11 @@ export interface SoucheTranslator {
 }
 
 const FR: Record<string, string> = {
+    "axis.distance": "distance (locus)",
+    "axis.dosage": "corrélation de dosage",
+    "chart.linkage.note": "Sous dérive seule, cette courbe est bruitée : le signal robuste est l'écart entre une carte serrée et la recombinaison libre, pas la monotonie d'une exécution. Mesure de dosage, pas r2 haplotypique.",
+    "chart.linkage.series.0": "corrélation de dosage",
+    "chart.linkage.title": "Décroissance du déséquilibre de liaison",
     "chart.clines.note": "Des courbes qui divergent = un cline ; des courbes confondues = la migration mélange tout.",
     "chart.clines.series": "sous-population {n}",
     "chart.clines.title": "Phénotype moyen par sous-population",
@@ -111,6 +116,11 @@ const FR: Record<string, string> = {
     "chart.variance.title": "Variance phénotypique",
 };
 const EN: Record<string, string> = {
+    "axis.distance": "distance (loci)",
+    "axis.dosage": "dosage correlation",
+    "chart.linkage.note": "Under drift alone this curve is noisy: the robust signal is the gap between a tight map and free recombination, not the monotonicity of one run. Dosage measure, not haplotypic r2.",
+    "chart.linkage.series.0": "dosage correlation",
+    "chart.linkage.title": "Linkage disequilibrium decay",
     "chart.clines.note": "Diverging curves mean a cline; overlapping curves mean migration mixes everything.",
     "chart.clines.series": "sub-population {n}",
     "chart.clines.title": "Mean phenotype per sub-population",
