@@ -1325,6 +1325,7 @@ const en: Translations = {
     privacy: "Everything runs in your browser. No account, no upload, no tracking.",
     tabsLabel: "Mechanisms",
     tabs: {
+      colony: "The Seedbed",
       selection: "Selection and drift",
       food: "Food and energy",
       ecology: "Ecology",
@@ -1348,6 +1349,25 @@ const en: Translations = {
     },
     notice:
       "Engine demo. The complete version (configuration editor, CSV export, four modules, six scenarios) lives in its own repository; this page shows the method, without maintaining a second interface.",
+    colony: {
+      preset: "Habitat",
+      presetHint: "Two habitats: rich grass, or scarcity. The same engine, another constraint.",
+      presetMeadow: "Rich grass",
+      presetScarcity: "Scarcity",
+      food: "Seeds per day",
+      foodHint: "Number of light seeds dropped per unit of time. More seeds, higher population.",
+      mutation: "Mutation",
+      mutationHint: "Standard deviation of traits at birth. Higher means offspring drift further from their parents.",
+      seeds: "{count} seeds",
+      generation: "Generation {generation}",
+      births: "{count} births",
+      deaths: "{count} deaths",
+      canvasLabel: "A colony of {population} semis and {seeds} seeds",
+      caption:
+        "Time {time} · population {population} · mean wing {wing} · eyes {eye} · body size {size}. Semis bud, eat, reproduce and die; hue is neutral, so its drift is visible without being selected.",
+      notice:
+        "Visual model: traits are quantitative, as in the food module, and this is not population genetics. The canvas is a labelled image; state is also written below it for screen readers, and the animation stops when the system asks to reduce motion.",
+    },
     limits: {
       title: "Stated limits",
       body:

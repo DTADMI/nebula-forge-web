@@ -1279,7 +1279,7 @@ export interface SoucheTranslations {
   subtitle: string;
   privacy: string;
   tabsLabel: string;
-  tabs: { selection: string; food: string; ecology: string; epidemic: string };
+  tabs: { colony: string; selection: string; food: string; ecology: string; epidemic: string };
   controls: { play: string; pause: string; step: string; reset: string; scenario: string; scenarioHint: string };
   status: {
     generation: string;
@@ -1290,6 +1290,23 @@ export interface SoucheTranslations {
     counts: string;
   };
   notice: string;
+  colony: {
+    preset: string;
+    presetHint: string;
+    presetMeadow: string;
+    presetScarcity: string;
+    food: string;
+    foodHint: string;
+    mutation: string;
+    mutationHint: string;
+    seeds: string;
+    generation: string;
+    births: string;
+    deaths: string;
+    canvasLabel: string;
+    caption: string;
+    notice: string;
+  };
   limits: { title: string; body: string };
 }
 

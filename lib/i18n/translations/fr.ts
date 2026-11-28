@@ -1338,6 +1338,7 @@ const fr: Translations = {
     privacy: "Tout se calcule dans votre navigateur. Aucun compte, aucun envoi, aucune mesure.",
     tabsLabel: "Mécanismes",
     tabs: {
+      colony: "Le Semis",
       selection: "Sélection et dérive",
       food: "Nourriture et énergie",
       ecology: "Écologie",
@@ -1361,6 +1362,25 @@ const fr: Translations = {
     },
     notice:
       "Démonstration du moteur. La version complète (éditeur de configuration, export CSV, quatre modules, six scénarios) vit dans son propre dépôt ; cette page montre la démarche, sans entretenir une seconde interface.",
+    colony: {
+      preset: "Milieu",
+      presetHint: "Deux milieux : herbe grasse, ou disette. Le même moteur, une autre contrainte.",
+      presetMeadow: "Herbe grasse",
+      presetScarcity: "Disette",
+      food: "Graines par jour",
+      foodHint: "Nombre de graines de lumière déposées par unité de temps. Plus il y en a, plus la population monte.",
+      mutation: "Mutation",
+      mutationHint: "Écart-type des traits à la naissance. Plus il est élevé, plus la descendance s'écarte des parents.",
+      seeds: "{count} graines",
+      generation: "Génération {generation}",
+      births: "{count} naissances",
+      deaths: "{count} morts",
+      canvasLabel: "Colonie de {population} semis et {seeds} graines",
+      caption:
+        "Temps {time} · population {population} · aile moyenne {wing} · yeux {eye} · envergure {size}. Les semis naissent par bourgeonnement, mangent, se reproduisent et meurent ; la teinte est neutre, donc sa dérive se voit sans être sélectionnée.",
+      notice:
+        "Modèle visuel : les traits sont quantitatifs, comme dans le module de nourriture, et ce n'est pas une génétique des populations. Le canvas est une image annotée ; l'état est aussi écrit sous l'image pour les lecteurs d'écran, et l'animation s'arrête si le système demande de réduire les mouvements.",
+    },
     limits: {
       title: "Limites assumées",
       body:

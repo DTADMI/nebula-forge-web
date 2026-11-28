@@ -92,6 +92,20 @@ test("le pas a pas avance l'etat", async ({ page }) => {
   await expect(status).not.toHaveText(before);
 });
 
+test("le semis anime une colonie, et le pas a pas avance", async ({ page }) => {
+  await page.goto("/souche");
+  await page.getByRole("button", { name: "Le Semis" }).click();
+
+  const canvas = page.locator("canvas").first();
+  await expect(canvas).toHaveAttribute("aria-label", /Colonie de \d+ semis/);
+
+  await page.getByRole("button", { name: "Pause" }).click();
+  const status = page.getByRole("status").first();
+  const before = await status.innerText();
+  await page.getByRole("button", { name: "Pas à pas" }).click();
+  await expect(status).not.toHaveText(before);
+});
+
 test("rien ne deborde a 320 px", async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 720 });
   await page.goto("/souche");

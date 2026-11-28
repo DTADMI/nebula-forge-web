@@ -2,7 +2,8 @@
 
 ## Ce que la page montre
 
-Quatre mécanismes d'évolution, un à la fois : **sélection et dérive** (avec sept scénarios
+Cinq mécanismes d'évolution, un à la fois : **Le Semis** (une colonie animée de graines ailées),
+**sélection et dérive** (avec sept scénarios
 sélectionnables : dérive, sélection directionnelle, cline, disruptive, optimum mobile,
 barrière et isolement, liaison génétique, spéciation), **nourriture et capacité de charge**,
 **écologie** (proies et prédateurs, portrait de phase) et **contagion**. Chaque panneau a ses
@@ -12,6 +13,26 @@ porte ses axes, sa légende et sa note.
 Deux réglages qui ne sont pas cosmétiques : l'écologie démarre après 600 pas (30 unités de
 temps) et avance de 20 pas par clic — sinon la première image ne montre qu'une ligne droite
 et le cycle, qui est le fait à observer, resterait invisible.
+
+## Le Semis : le run qui se regarde
+
+Le Semis est la seule surface animée de la page. Des graines ailées (des **semis**) naissent par
+bourgeonnement, voient les graines de lumière dans un rayon qui dépend de leurs yeux, se déplacent
+vers elles, mangent, se reproduisent et meurent. Quatre traits sont hérités avec une mutation
+gaussienne : l'envergure, l'aile (vitesse), les yeux (perception) et la teinte. La teinte est
+**neutre** : elle ne change pas la survie, donc sa dérive se voit sans être sélectionnée.
+
+Le rendu est un canvas 2D. La 3D a été écartée : elle ajouterait WebGL et une dépendance pour un
+gain que ce sujet ne demande pas, alors qu'un canvas 2D tient soixante images par seconde sur un
+téléphone. La profondeur est simulée par l'échelle, l'ombre et le flou. Les contrôles sont visibles en
+permanence (lecture, pas à pas, réinitialisation, milieu, graines, mutation), l'état est aussi écrit
+sous l'image pour les lecteurs d'écran, et la boucle s'arrête quand le système demande de réduire les
+mouvements.
+
+**Ce que ce modèle n'est pas** : une génétique des populations. Les traits sont quantitatifs, comme
+dans le module de nourriture, et `lib/souche/colony.ts` le déclare. C'est un modèle visuel qui suit les
+mêmes règles d'énergie, pas un second moteur scientifique. Il n'est pas copié du dépôt `souche`, donc
+la garde de dérive ne le couvre pas : ses tests vivent dans `tests/unit/colony.test.ts`.
 
 ## Ce que la page n'est pas
 
@@ -28,6 +49,7 @@ Le moteur est copié dans `lib/souche/` :
 - `geometry.ts` : les échelles et la projection, pures et testées ;
 - `localize.ts` : la traduction des libellés par identifiant stable ;
 - `labels.ts` : les libellés extraits du dépôt de Souche (FR et EN) ;
+- `colony.ts` : le modèle visuel du Semis, écrit ici et non copié ;
 - `MANIFEST.json` : l'empreinte de la **source** au moment de la copie.
 
 La garde `scripts/check-souche-drift.mjs` attrape **deux** dérives, pas une :
@@ -49,7 +71,7 @@ il échoue si un graphique produit par le moteur n'a pas de libellé dans les de
 
 ```bash
 pnpm typecheck
-pnpm test                    # dont tests/unit/souche-labels.test.ts
+pnpm test                    # dont tests/unit/souche-labels.test.ts et tests/unit/colony.test.ts
 pnpm check:souche-drift      # garde de dérive + autotest
 pnpm test:e2e e2e/souche.spec.ts
 ```
