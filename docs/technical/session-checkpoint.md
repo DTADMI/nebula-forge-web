@@ -99,30 +99,22 @@ verification navigateur. Le serveur local (`install-piper-sidecar.sh`, `enabled/
 le document de decision. Dix passes ont redemande un arbitrage qui etait ecrit depuis le
 2026-11-09.
 
-## Page /suivi et sa garde d'expiration (2026-11-13)
+## Page /suivi : retirée le 2026-11-28
 
-Le blogue a produit trois notes qui decrivent des textes qui changent des droits (C-39, lois 9, 11 et
-94, seuils d'immigration, privatisation des aéroports). Une note se lit une fois ; un texte se suit.
-La page **`/suivi`** (`app/suivi/page.tsx`) rassemble six dossiers, chacun avec son **état date** et la
-**source officielle** ou le vérifier, plus trois réflexes (dater, ouvrir la source, exiger). Elle est
-statique et mise a jour a la main : une fausse fraicheur serait pire que pas de page.
+La page **`/suivi`** rassemblait six dossiers législatifs et réglementaires avec leur état daté et leur
+source officielle. Elle a été **retirée de l'architecture publique** : ce n'était pas une page pour
+lectrices et lecteurs, et les états datés relèvent de la veille interne, pas d'une surface éditoriale.
 
-**La garde est un test d'expiration** : `tests/unit/suivi-freshness.test.ts` lit
-`SUIVI_UPDATED` dans `lib/suivi.ts` et echoue au-dela de **90 jours**, ou si la date est dans le futur
-(la triche evidente). Ce n'est pas une verification de code mais une alerte : le remede est de
-reverifier les six dossiers, puis de mettre la date a jour - pas de changer la date seule.
+Ce qui reste : le contenu des six dossiers est archivé dans
+`docs/technical/veille-legislative.md` (document de travail), avec sa date de vérification et ses
+sources. Les liens `/suivi` ont été retirés des trois notes qui les portaient, ainsi que l'entrée de
+navigation, les chaînes i18n, le module `lib/suivi.ts` et le test d'expiration.
 
-**Defaut trouve en production, pas au build (2026-11-13)** : la première version de la page a été
-publiée avec ses textes français **sans accents** (« Un texte ne se découvre pas après coup », « Ce
-quil fait », « non legislated »). Le build passait, la parite FR/EN passait, les 364 tests passaient :
-seule une requete HTTP sur l'URL de production pouvait le voir. Corrige, et garde posee :
-`tests/unit/french-accents.test.ts` refuse 50 mots français courants prives de leur diacritique dans
-`lib/i18n/translations/fr.ts`, avec une assertion qui echoue si le collecteur de chaines se vide (le
-mode de defaillance le plus courant d'une garde). Elle a immediatement trouve cinq autres chaines
-fautives déjà en ligne dans le lecteur audio (infobulles du suivi, de la sélection, de la relecture).
-
-Pourquoi la date vit dans `lib/suivi.ts` et non dans la page : Next.js valide les exports d'une page et
-refuse un export inconnu. Le module separe rend la date testable sans casser le contrat de page.
+**Leçon conservée** : la page avait été publiée avec ses textes français sans accents, et seule une
+requête HTTP sur l'URL de production l'avait montré. Le garde `tests/unit/french-accents.test.ts`
+reste en place : il vérifie l'INTERFACE, où aucune excuse n'existe. Un état daté qui vieillit sans que
+personne ne le voie reste un défaut ; le remède est désormais la veille interne datée, pas une page
+publique.
 
 ## État consolidé de la session du 2026-11-13
 
@@ -132,8 +124,8 @@ ci-dessous a été vérifié à la fin de la session, pas au fil de l'eau.
 | Poste | État vérifié |
 | --- | --- |
 | Sujets d'articles | clos : quatre notes livrées (partielles du 7 décembre, regret post-électoral, « DOGE québécois », W.E.I.R.D. dans Harry Potter) |
-| Page `/suivi` | en ligne, vérifiée par requête sur l'URL de production, bilingue FR/EN, maillée depuis les trois notes |
-| Gardes nouvelles | 5 : posture déclarative vérifiée, découpage des entrées de sources, expiration de `/suivi` (90 jours), accents du français dans l'interface, accents partagés entre quatorze projets |
+| Page `/suivi` | retiree le 2026-11-28 ; contenu archive dans `docs/technical/veille-legislative.md` |
+| Gardes nouvelles | 5 : posture déclarative vérifiée, découpage des entrées de sources, expiration de `/suivi` (retirée avec la page), accents du français dans l'interface, accents partagés entre quatorze projets |
 | Accents dans les projets | NFW 21 chaînes, quest-hunt-web 34, velvet-galaxy 2, pi-studio 2, gamehub 2, claim-compass 3, collectometal 7, fiscal-compass 1, quest-hunt-mobile 20 ; un test par projet |
 | Couverture des liens | **73,7 %** (1 581 sur 2 144), contre 71,6 % en début de session |
 | DOI ajoutés | 50 (40 par Crossref, 10 chapitres tranchés à la main) |

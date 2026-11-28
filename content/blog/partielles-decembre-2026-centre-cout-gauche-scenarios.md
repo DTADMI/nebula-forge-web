@@ -112,7 +112,6 @@ Voter à gauche, ici, ce n'est pas un pari sur la révolution : c'est le seul vo
 
 > - [Notre programme en détail : ce qu'on reprend, ce qu'on rejette, ce qu'on ajoute](/blog/programme-detail-multi-partis).
 >
-> - [Suivi des textes en cours](/suivi) - les dossiers ouverts, leur etat date et la source officielle.
 > - [Pourquoi on vote contre ses intérêts](/blog/pourquoi-voter-contre-ses-interets) - ce que les enquêtes disent du vote et de la classe.
 > - [Les programmes fédéraux de 2025, comparés](/blog/elections-federales-2025-programmes-partis-impacts) - la grille d'analyse réutilisable pour cette partielle.
 > - [Ce que ferait un gouvernement péquiste](/blog/pq-au-pouvoir-consequences-probables-quebec) - la même méthode, au provincial.

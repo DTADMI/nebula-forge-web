@@ -6,12 +6,12 @@ import fr from "../../lib/i18n/translations/fr";
  * GARDE D'ACCENTS FRANCAIS (NF-LANG-002)
  *
  * POURQUOI CE TEST EXISTE (2026-11-13)
- * La page /suivi a ete mise en ligne avec ses textes francais ecrits sans accents
- * (« Un texte ne se découvre pas après coup », « Ce qu'il fait », « non légiférée »). Le
- * build passait, la parite FR/EN passait, les 363 tests passaient : rien ne pouvait
- * voir le defaut, sauf un humain qui ouvre la page. Une interface francaise sans
- * accents est illisible et non professionnelle, et c'est le genre de faute qu'un
- * agent produit quand il ecrit du francais vite.
+ * Une page du site (depuis retiree) a ete mise en ligne avec ses textes francais
+ * ecrits sans accents (« Un texte ne se découvre pas après coup », « Ce qu'il
+ * fait », « non légiférée »). Le build passait, la parite FR/EN passait, les 363
+ * tests passaient : rien ne pouvait voir le defaut, sauf un humain qui ouvre la
+ * page. Une interface francaise sans accents est illisible et non professionnelle,
+ * et c'est le genre de faute qu'un agent produit quand il ecrit du francais vite.
  *
  * Le test balaie les valeurs de `fr.ts` et refuse les mots francais courants qui
  * exigent un diacritique. Il ne verifie pas les notes de blogue (elles citent des

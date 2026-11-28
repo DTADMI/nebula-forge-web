@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import { useState, useEffect, useRef, useMemo, useCallback } from "react";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { cn } from "@/lib/utils";
-import { Menu, X, Home, Rocket, Globe, BarChart3, Mail, ClipboardList, Network, Dna } from "lucide-react";
+import { Menu, X, Home, Rocket, Globe, BarChart3, Mail, Network, Dna } from "lucide-react";
 import { useFeatureFlags } from "@/lib/use-feature-flags";
 import { useTranslation } from "@/lib/i18n/provider";
 import { LanguageSwitcher } from "@/components/language-switcher";
@@ -54,7 +54,6 @@ export default function Navbar() {
       { href: "/", label: t("nav.home"), icon: Home },
       { href: "/upcoming", label: t("nav.products"), icon: Rocket },
       { href: "/blog", label: t("nav.blog"), icon: Globe },
-      { href: "/suivi", label: t("nav.suivi"), icon: ClipboardList },
       { href: "/cartographie", label: t("nav.cartographie"), icon: Network },
       { href: "/souche", label: t("nav.souche"), icon: Dna },
       { href: "/simulator", label: t("nav.simulator"), flag: "simulator_page", icon: BarChart3 },

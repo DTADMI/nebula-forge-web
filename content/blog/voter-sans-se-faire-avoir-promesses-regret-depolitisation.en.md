@@ -119,7 +119,6 @@ The only thing that guarantees being taken in is not looking. And the only momen
 
 > **Further reading**
 >
-> - [Tracking bills in progress](/suivi) - open files, dated status and the official source.
 > - [Why people vote against their interests](/blog/pourquoi-voter-contre-ses-interets) - what the surveys say about votes and class.
 > - [The battle of the non-voters](/blog/bataille-non-votants-gauche-campagne-terrain) - whom abstention really serves.
 > - [Campaigning versus existing](/blog/faire-campagne-pas-exister-gauche-convaincre-agenda) - why an agenda does not make an organisation.

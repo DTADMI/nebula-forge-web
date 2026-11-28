@@ -112,7 +112,6 @@ Voting left, here, is not a bet on revolution: it is the only vote that says no 
 
 > - [Our programme in detail: what we take, what we reject, what we add](/blog/programme-detail-multi-partis).
 >
-> - [Tracking bills in progress](/suivi) - open files, dated status and the official source.
 > - [Why people vote against their interests](/blog/pourquoi-voter-contre-ses-interets) - what the surveys say about votes and class.
 > - [The 2025 federal platforms, compared](/blog/elections-federales-2025-programmes-partis-impacts) - the reusable grid for this by-election.
 > - [What a Parti Québécois government would do](/blog/pq-au-pouvoir-consequences-probables-quebec) - the same method, provincially.
