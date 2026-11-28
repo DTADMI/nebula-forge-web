@@ -199,6 +199,11 @@ an enumeration. The catalogue and the measures are in
 `docs/creative/hpmor-sequel/scripts/audit-robotic.mjs`. This rule **applies to blog notes and articles**; the conversation
 rule (NF-LANG-010) does not, because it is a rule about scenes.
 
+The blog now measures it: `scripts/audit-blog-and-chains.mjs` counts the sentences with `et`/`and` + subject, keeps a
+per-note baseline (`docs/technical/blog-and-chains-baseline.json`, tolerance 0.5 point) and fails when a note rises above
+it. Measured 2026-11-28 before the pass: 26 % average and 50-60 % in the regional series; after the rewrite of the worst
+notes: 20.9 % average. The target is HPMOR's 6.5 %, not the current ceiling. `--list` prints the notes still to rewrite.
+
 ## Voice and narration: tell it, do not only state it (NF-BLOG-005)
 
 A note made of maxims and bullet lists is **a report, not a text**. Before the evidence, the reader needs a **scene, a voice, and an arc**. The author's previous blog (archived at `docs/reference/ancien-blog-darnaryelfantaisie/`) demonstrates seven working registers; the full analysis is in `ANALYSE-STYLES.md` and the operational rules are here.

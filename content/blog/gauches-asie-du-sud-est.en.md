@@ -11,19 +11,19 @@ status: published
 slug: gauches-asie-du-sud-est
 ---
 
-In 1954, the battle of Dien Bien Phu ends French domination in Indochina, and it is won by a peasant army led by a communist party. In 1965, in Indonesia, the army and militias kill between five hundred thousand and one million people, and destroy the largest non-governing communist party in the world. In 1975, the Khmer Rouge take Phnom Penh, and install a utopia that kills nearly a quarter of the population.
+In 1954, the battle of Dien Bien Phu ends French domination in Indochina; it is won by a peasant army led by a communist party. In 1965, in Indonesia, the army and militias kill between five hundred thousand and one million people, and destroy the largest non-governing communist party in the world. In 1975, the Khmer Rouge take Phnom Penh, and install a utopia that kills nearly a quarter of the population.
 
 Three events, three outcomes, and one question: why did the left succeed in Vietnam, fail in Cambodia, and get exterminated in Indonesia?
 
 ## 1. Vietnam: the party and the nation
 
-The Vietnamese Communist Party is founded in 1930 by Ho Chi Minh, and it combines Marxism-Leninism with anti-colonial nationalism.
+The Vietnamese Communist Party is founded in 1930 by Ho Chi Minh; it combines Marxism-Leninism with anti-colonial nationalism.
 
 In 1945, it proclaims independence, and wages war against France, then against the United States. The victory of 1975 makes Vietnam a unique case: a communist party won a war against a superpower, and reunified the country.
 
 The record is mixed. The country experienced agricultural collectivisation, shortages and an economic crisis in the 1980s. "Doi Moi", launched in 1986, opens the economy to the market while maintaining the party's political monopoly.
 
-Vietnam is therefore a case of "market socialism": the party keeps power, and the economy is largely capitalist.
+Vietnam is therefore a case of "market socialism": the party keeps power; the economy is largely capitalist.
 
 ## 2. Cambodia: the murderous utopia
 
@@ -31,7 +31,7 @@ The Khmer Rouge take power in 1975, after a civil war and massive US bombing.
 
 They evacuate cities, abolish money, dismantle schools and hospitals, and organise forced labour in the countryside. They target intellectuals, minorities and former officials. Between 1975 and 1979, about a quarter of the population dies, nearly two million people.
 
-The regime is overthrown by the Vietnamese intervention in 1979, and the country enters a long transition. The Paris accords of 1991 organise a war exit, and Cambodia becomes a constitutional monarchy.
+The regime is overthrown by the Vietnamese intervention in 1979; the country enters a long transition. The Paris accords of 1991 organise a war exit, and Cambodia becomes a constitutional monarchy.
 
 The Cambodian case is a warning: an ideology that claims to transform humans by coercion can produce a genocide.
 
@@ -39,7 +39,7 @@ The Cambodian case is a warning: an ideology that claims to transform humans by 
 
 Laos is often forgotten, and yet it is an interesting case.
 
-The Pathet Lao takes power in 1975, and the Lao People's Revolutionary Party establishes a one-party regime. The country is poor, landlocked, and relies on Vietnam and the USSR.
+The Pathet Lao takes power in 1975; the Lao People's Revolutionary Party establishes a one-party regime. The country is poor, landlocked, and relies on Vietnam and the USSR.
 
 The regime liberalised the economy in the 1980s, and maintained the political monopoly. Laos is today a case of discreet "market socialism", with Chinese and Thai investment.
 
@@ -49,9 +49,9 @@ The Indonesian Communist Party, founded in 1920, is the oldest in Southeast Asia
 
 In 1965, a coup attributed to the PKI is repressed by the army, and serves as a pretext for a massive purge. Between five hundred thousand and one million people are killed, and hundreds of thousands are imprisoned.
 
-Suharto takes power, and governs until 1998. The regime is a military anti-communist regime, supported by the United States, and it imposes an ideology of development and order.
+Suharto takes power, and governs until 1998. The regime is a military anti-communist regime, supported by the United States; it imposes an ideology of development and order.
 
-The 1965 massacre is one of the greatest political crimes of the twentieth century, and it long remained a taboo in Indonesia.
+The 1965 massacre is one of the greatest political crimes of the twentieth century; it long remained a taboo in Indonesia.
 
 ## 5. The Philippines: the New People's Army
 
@@ -67,7 +67,7 @@ The Philippines is also a case of an urban and union left, with neighbourhood mo
 
 Burma becomes independent in 1948, and is led by a nationalist coalition.
 
-In 1962, General Ne Win takes power, and launches the "Burmese Way to Socialism": nationalisation of the economy, one-party rule, isolation. The country grows poorer, and the regime represses all opposition.
+In 1962, General Ne Win takes power, and launches the "Burmese Way to Socialism": nationalisation of the economy, one-party rule, isolation. The country grows poorer; the regime represses all opposition.
 
 In 1988, a student uprising is crushed, and Aung San Suu Kyi becomes the symbol of resistance. The junta organises elections in 1990, which the National League for Democracy wins, but it refuses to hand over power.
 
@@ -75,11 +75,11 @@ The 2011 transition opens a decade of reforms, then the 2021 coup brings the mil
 
 ## 7. Thailand and Malaysia
 
-Thailand was not colonised, and it experienced a communist guerrilla, supported by China and Vietnam, which was defeated in the 1980s.
+Thailand was not colonised; it experienced a communist guerrilla, supported by China and Vietnam, which was defeated in the 1980s.
 
 The Thammasat University massacre, in 1976, is a moment of rupture: the repression of student demonstrators by militias and the army killed dozens, and durably marked the Thai left.
 
-Malaysia experienced a communist insurgency, the "Emergency", between 1948 and 1960, waged by the Malayan Communist Party, largely composed of Chinese. Repression was brutal, and the guerrilla was defeated by a combination of military and social measures.
+Malaysia experienced a communist insurgency, the "Emergency", between 1948 and 1960, waged by the Malayan Communist Party, largely composed of Chinese. Repression was brutal; the guerrilla was defeated by a combination of military and social measures.
 
 ## 8. Collectivism from below
 
@@ -89,9 +89,9 @@ In Indonesia, **gotong royong** is a principle of community mutual aid, invoked 
 
 **Arisan** is a tontine, a rotating savings association, very widespread in Indonesia and Malaysia.
 
-**Co-operatives** were encouraged by the state, notably the KUD, Indonesian village co-operatives, and they have known successes and misappropriations.
+**Co-operatives** were encouraged by the state, notably the KUD, Indonesian village co-operatives; they have known successes and misappropriations.
 
-In the Philippines, **basic Christian communities** were a place of organisation and politicisation, and the Church played a central role in the fall of Marcos.
+In the Philippines, **basic Christian communities** were a place of organisation and politicisation; the Church played a central role in the fall of Marcos.
 
 **NGOs** and civil society movements have become major actors, in a context of declining parties.
 
@@ -99,7 +99,7 @@ In the Philippines, **basic Christian communities** were a place of organisation
 
 The region is crossed by three dynamics.
 
-The first is **market authoritarianism**: Vietnam and Laos maintain single parties with liberalised economies, and they are stable.
+The first is **market authoritarianism**: Vietnam and Laos maintain single parties with liberalised economies; they are stable.
 
 The second is **repression**: Burma, Cambodia and the Philippines have experienced authoritarian backsliding, and unions and opponents are threatened.
 
@@ -133,13 +133,13 @@ Five. What survives after failure? A party, a church, an NGO, a memory?
 
 ## 11. What this text does not settle
 
-I have grouped eight countries into one note, and I have left aside Brunei, East Timor and Singapore.
+I have grouped eight countries into one note; I have left aside Brunei, East Timor and Singapore.
 
 I have not dealt with the 1965 and Cambodian massacres in detail, although they deserve specific notes.
 
 Finally, I have not measured the effects of economic policies on poverty: data exist, but they are difficult to compare.
 
-One question remains open. If Vietnam won the war and Cambodia sank, what distinguishes a revolution that holds from a utopia that kills? Perhaps the place left for doubt, and the capacity to negotiate with the real society.
+One question remains open. If Vietnam won the war and Cambodia sank, what distinguishes a revolution that holds from a utopia that kills? Perhaps the place left for doubt; the capacity to negotiate with the real society.
 
 > **Go deeper: the 1965 massacre**
 >
@@ -151,7 +151,7 @@ One question remains open. If Vietnam won the war and Cambodia sank, what distin
 >
 > "Doi Moi", launched in 1986, is an economic reform that opens Vietnam to the market, while maintaining the party's political monopoly.
 >
-> It is a textbook case of "market socialism": the state keeps political control, and liberalises the economy. The model has produced growth and inequalities, and it is studied across the region.
+> It is a textbook case of "market socialism": the state keeps political control, and liberalises the economy. The model has produced growth and inequalities; it is studied across the region.
 >
 > **Further reading**
 >

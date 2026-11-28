@@ -17,21 +17,21 @@ Four trajectories, four ways of doing politics in the name of the collective, an
 
 ## 1. Three revolutions and a division
 
-The region emerges from war in 1945 with three revolutions under way: the Chinese communist revolution, the Japanese democratisation imposed by the US occupation, and the division of Korea.
+The region emerges from war in 1945 with three revolutions under way: the Chinese communist revolution, the Japanese democratisation imposed by the US occupation; the division of Korea.
 
-Japan is occupied until 1952, and adopts a Constitution guaranteeing social rights, peace and popular sovereignty. Unions rebuild, and the left becomes an electoral force.
+Japan is occupied until 1952, and adopts a Constitution guaranteeing social rights, peace and popular sovereignty. Unions rebuild; the left becomes an electoral force.
 
 China tips over in 1949, after a twenty-year civil war. The Communist Party establishes a one-party regime, and launches a series of campaigns: land reform, collectivisation, planning.
 
-Korea is divided in 1945, and the 1950-1953 war consolidates the border. The North builds a communist regime, the South an authoritarian pro-US regime, and both claim the nation.
+Korea is divided in 1945; the 1950-1953 war consolidates the border. The North builds a communist regime, the South an authoritarian pro-US regime, and both claim the nation.
 
 ## 2. China: from party to state
 
 Mao's China is a case of a party-state transforming society through campaigns.
 
-Land reform redistributes land to peasants, then collectivisation groups them into co-operatives, then people's communes. Industry is nationalised, and the five-year plan sets targets.
+Land reform redistributes land to peasants, then collectivisation groups them into co-operatives, then people's communes. Industry is nationalised; the five-year plan sets targets.
 
-The system produces results: life expectancy rises, literacy progresses, and heavy industry develops. It also produces catastrophes: the Great Leap Forward (1958-1962) causes a famine that kills millions, and the Cultural Revolution (1966-1976) destroys lives and institutions.
+The system produces results: life expectancy rises, literacy progresses, and heavy industry develops. It also produces catastrophes: the Great Leap Forward (1958-1962) causes a famine that kills millions; the Cultural Revolution (1966-1976) destroys lives and institutions.
 
 ## 3. The people's commune, from dream to disaster
 
@@ -39,15 +39,15 @@ The people's commune is the most radical form of Chinese collectivism.
 
 Between April and October 1958, about 740,000 agricultural co-operatives are merged into more than 26,000 communes, combining agriculture, local industry, commerce, education and militia. Land, tools and resources are pooled, and meals are taken in collective canteens.
 
-The commune was meant to free women from domestic work, industrialise the countryside and prepare communism. It mostly organised the extraction of grain towards the cities, and it contributed to the famine.
+The commune was meant to free women from domestic work, industrialise the countryside and prepare communism. It mostly organised the extraction of grain towards the cities; it contributed to the famine.
 
-After the Great Leap, the size of communes is reduced, and the unit of accounting descends from the commune to the brigade, then to the production team in 1962. The "three freedoms" restore private plots, crafts and family livestock. Communes are dissolved between 1979 and 1983, and replaced by townships.
+After the Great Leap, the size of communes is reduced; the unit of accounting descends from the commune to the brigade, then to the production team in 1962. The "three freedoms" restore private plots, crafts and family livestock. Communes are dissolved between 1979 and 1983, and replaced by townships.
 
 ## 4. Deng and market socialism
 
 Deng Xiaoping takes the country's leadership in 1978, and launches a reform that transforms China.
 
-Agriculture is decollectivised, and the household responsibility system replaces communes. Special economic zones attract foreign investment, and the economy opens to the market.
+Agriculture is decollectivised; the household responsibility system replaces communes. Special economic zones attract foreign investment; the economy opens to the market.
 
 The Party keeps the political monopoly, and represses protests, notably at Tiananmen in 1989. The model is "market socialism": economic capitalism, political control.
 
@@ -61,7 +61,7 @@ The Japanese Communist Party is founded in 1922, and is the country's oldest act
 
 The Japan Socialist Party, founded in 1945, is the main opposition party during the Cold War. It governed briefly in 1947-1948, and participated in coalitions in the 1990s.
 
-The Japanese particularity is the **enterprise union**. Unions are organised by company rather than by trade, they negotiate job security and bonuses, and they are integrated into management. This model produced the post-war compromise, and it cracked with the precariousness of the 1990s and 2000s.
+The Japanese particularity is the **enterprise union**. Unions are organised by company rather than by trade, they negotiate job security and bonuses; they are integrated into management. This model produced the post-war compromise; it cracked with the precariousness of the 1990s and 2000s.
 
 ## 6. The two Koreas: juche and minjung
 
@@ -83,13 +83,13 @@ The Kuomintang retreats to Taiwan in 1949, and imposes martial law until 1987. L
 
 The **tangwai** movement, "outside the party", develops in the 1970s, and carries democratic demands. The Democratic Progressive Party (DPP) is founded in 1986, and becomes the main opposition party.
 
-Taiwan therefore has a social and ecological left, but it is crossed by the national question, and the memory of the White Terror weighs on its institutions.
+Taiwan therefore has a social and ecological left, but it is crossed by the national question; the memory of the White Terror weighs on its institutions.
 
 ## 8. Collectivism from below
 
 East Asia is a region where the collective has taken very different forms.
 
-In China, the **people's commune**, then the **danwei**, the work unit that provided housing, health and school, framed daily life. These are state collectivisms, and they were dismantled by reform.
+In China, the **people's commune**, then the **danwei**, the work unit that provided housing, health and school, framed daily life. These are state collectivisms; they were dismantled by reform.
 
 In Japan, **agricultural co-operatives**, the JA, manage credit, marketing and services in villages. They are powerful and conservative, and weigh on agricultural policy.
 
@@ -101,13 +101,13 @@ In Taiwan, **neighbourhood associations** and agricultural co-operatives were re
 
 The region is crossed by four dynamics.
 
-China is a one-party regime with a capitalist economy, and it represses independent unions, as shown by the situation of the Shenzhen lingerie workers in 2018.
+China is a one-party regime with a capitalist economy; it represses independent unions, as shown by the situation of the Shenzhen lingerie workers in 2018.
 
-Japan is a stable democracy, with a marginal but active Communist Party, and a union movement weakened by precariousness.
+Japan is a stable democracy, with a marginal but active Communist Party; a union movement weakened by precariousness.
 
-South Korea is a democracy, with a left divided between the Democratic Party and the radical left, and a combative union movement.
+South Korea is a democracy, with a left divided between the Democratic Party and the radical left; a combative union movement.
 
-Taiwan is a democracy, with the DPP in power since 2016, and a social left looking for its place between the two main parties.
+Taiwan is a democracy, with the DPP in power since 2016; a social left looking for its place between the two main parties.
 
 ### Five trajectories in a table
 
@@ -136,7 +136,7 @@ Five. What survives after failure? A party, a union, a co-operative, a memory?
 
 ## 11. What this text does not settle
 
-I have grouped four countries and one region into one note, and I have left aside Mongolia and Hong Kong.
+I have grouped four countries and one region into one note; I have left aside Mongolia and Hong Kong.
 
 I have not dealt with Maoism in detail, although it had global effects.
 
@@ -148,13 +148,13 @@ One question remains open. If China made the commune a state unit and Japan made
 >
 > The people's commune was born in 1958, and was dissolved between 1979 and 1983. It combined administration, production, services and militia, and framed the lives of hundreds of millions.
 >
-> It produced infrastructure and literacy, and it contributed to the Great Leap famine. It is a textbook case of state collectivism, with its successes and its violence.
+> It produced infrastructure and literacy; it contributed to the Great Leap famine. It is a textbook case of state collectivism, with its successes and its violence.
 >
 > **Go deeper: the Japanese enterprise union**
 >
 > The enterprise union groups the employees of a single firm, and negotiates job security, bonuses and working conditions. It is integrated into management, and accompanied the post-war compromise.
 >
-> It has been criticised for its lack of solidarity between companies and its weakness before precariousness. It remains a model, and a counter-model.
+> It has been criticised for its lack of solidarity between companies and its weakness before precariousness. It remains a model; a counter-model.
 >
 > **Further reading**
 >

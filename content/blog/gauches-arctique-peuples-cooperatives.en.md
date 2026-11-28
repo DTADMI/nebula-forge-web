@@ -19,23 +19,23 @@ This article treats the Arctic as a political region, not as a backdrop. It leav
 
 ## 1. A region without a state, and eight states
 
-The Arctic is not a continent, and it has no government. It is defined by the Arctic Circle, and it is shared between eight states: Canada, the United States (Alaska), Denmark (Greenland), Norway, Sweden, Finland, Russia and Iceland.
+The Arctic is not a continent; it has no government. It is defined by the Arctic Circle; it is shared between eight states: Canada, the United States (Alaska), Denmark (Greenland), Norway, Sweden, Finland, Russia and Iceland.
 
 This dispersion explains why the Arctic left does not resemble the others. There is no Arctic party, no Arctic union, and no Arctic election. There are peoples, territories, institutions of cooperation and conflicts of sovereignty.
 
-The region is also a laboratory of international law. The Arctic Council, created in 1996, brings together the eight states and six Indigenous organisations, and works by consensus. It has no binding power, and it was suspended after the Russian invasion of Ukraine in 2022, which shows its fragility.
+The region is also a laboratory of international law. The Arctic Council, created in 1996, brings together the eight states and six Indigenous organisations, and works by consensus. It has no binding power; it was suspended after the Russian invasion of Ukraine in 2022, which shows its fragility.
 
 ## 2. Who lives there
 
 The Indigenous peoples of the Arctic are not a homogeneous whole.
 
-The **Inuit** live in Canada (Nunavut, Nunavik, Nunatsiavut, Inuvialuit), in Greenland and in Alaska. They speak Inuit languages, and they have common institutions, including the Inuit Circumpolar Council.
+The **Inuit** live in Canada (Nunavut, Nunavik, Nunatsiavut, Inuvialuit), in Greenland and in Alaska. They speak Inuit languages; they have common institutions, including the Inuit Circumpolar Council.
 
 The **Sámi** live in Norway, Sweden, Finland and Russia. They have parliaments, languages and a practice of reindeer herding.
 
-The **peoples of Russia** include the Nenets, the Evenki, the Chukchi, the Sakha and others. They were collectivised, displaced and Russified, and they now live in autonomous republics and districts.
+The **peoples of Russia** include the Nenets, the Evenki, the Chukchi, the Sakha and others. They were collectivised, displaced and Russified; they now live in autonomous republics and districts.
 
-The **Athabaskans** and the **Gwich'in** live in Alaska and Canada, and they are linked by land claims and by the defence of caribou.
+The **Athabaskans** and the **Gwich'in** live in Alaska and Canada; they are linked by land claims and by the defence of caribou.
 
 These peoples do not share an ideology. They share an experience: colonisation, dispossession, and relegation to marginal territories.
 
@@ -43,7 +43,7 @@ These peoples do not share an ideology. They share an experience: colonisation, 
 
 The first political instrument is cooperation between peoples.
 
-In June 1977, Inuit representatives from Canada, Alaska and Greenland meet in Barrow, Alaska, and create the Inuit Circumpolar Council. The charter is adopted in 1980, and the organisation becomes an interlocutor of states.
+In June 1977, Inuit representatives from Canada, Alaska and Greenland meet in Barrow, Alaska, and create the Inuit Circumpolar Council. The charter is adopted in 1980; the organisation becomes an interlocutor of states.
 
 The Inuit Circumpolar Council is one of the six permanent participants of the Arctic Council, with the Sámi, the Indigenous peoples of Russia, the Athabaskans, the Gwich'in and the Aleut. That status gives them a voice, not a vote.
 
@@ -53,25 +53,25 @@ The movement has obtained concrete results: recognition of the Arctic as an inha
 
 The most original institutional form is the co-operative.
 
-In Nunavik, the Federation of Co-operatives of Northern Quebec is created in 1967. It brings together store, fishing, craft and service co-operatives, and it is owned by its members.
+In Nunavik, the Federation of Co-operatives of Northern Quebec is created in 1967. It brings together store, fishing, craft and service co-operatives; it is owned by its members.
 
 In western Arctic Canada, Arctic Co-operatives Limited is founded in 1972, and federates more than thirty Inuit, Métis and First Nations co-operatives. It buys wholesale, organises transport, trains managers and returns surpluses to members.
 
 These co-operatives are not socialist in the doctrinal sense. They are the practical answer to a problem: in isolated villages, the market offers neither competition nor service, and collective ownership is the only way to keep a store, a fishery or a lodge.
 
-Their record is real, and it has limits. They have created jobs and services, trained administrators, and given communities economic power. They depend on subsidies, they are fragile against large chains, and they sometimes reproduce local hierarchies.
+Their record is real; it has limits. They have created jobs and services, trained administrators, and given communities economic power. They depend on subsidies, they are fragile against large chains; they sometimes reproduce local hierarchies.
 
 ## 5. Nunavut
 
 Nunavut is the most accomplished case of devolution in the Canadian Arctic.
 
-The Nunavut Land Claims Agreement is signed in 1993, and the territory is created on 1 April 1999. It is separated from the Northwest Territories, and its population is mostly Inuit.
+The Nunavut Land Claims Agreement is signed in 1993; the territory is created on 1 April 1999. It is separated from the Northwest Territories; its population is mostly Inuit.
 
-Nunavut is a territory, not a province: it depends on the federal government for a large part of its budget, and it does not have the same powers. But it has a legislative assembly, a government and an official language, Inuktitut, with English and French.
+Nunavut is a territory, not a province: it depends on the federal government for a large part of its budget; it does not have the same powers. But it has a legislative assembly, a government and an official language, Inuktitut, with English and French.
 
 Devolution continues. The government of Nunavut negotiates the transfer of lands and resources, and asks for control of fisheries, mines and education.
 
-The record is mixed. The territory has given Inuit political representation, and it has created an administration. It faces a housing crisis, high unemployment, suicide rates among the highest in the world, and dependence on federal transfers.
+The record is mixed. The territory has given Inuit political representation; it has created an administration. It faces a housing crisis, high unemployment, suicide rates among the highest in the world, and dependence on federal transfers.
 
 ## 6. Greenland
 
@@ -79,39 +79,39 @@ Greenland is the case where autonomy goes furthest.
 
 The country is a Danish colony until 1953, then becomes part of the kingdom. In 1979, it obtains "home rule", and in 2009, it obtains enhanced self-government, with an official language, Greenlandic, and recognition of the Greenlandic people as a people.
 
-The 2008 referendum approved enhanced self-government with about three quarters of the vote. Greenland controls its mineral resources, and it can trigger an independence referendum.
+The 2008 referendum approved enhanced self-government with about three quarters of the vote. Greenland controls its mineral resources; it can trigger an independence referendum.
 
-The question of mines divides. Deposits of rare earths, uranium and iron attract investors, and promise revenues. They also threaten the environment, and they raise the question of sovereignty: who decides on exploitation, and for whom?
+The question of mines divides. Deposits of rare earths, uranium and iron attract investors, and promise revenues. They also threaten the environment; they raise the question of sovereignty: who decides on exploitation, and for whom?
 
 ## 7. Sámi
 
-The Sámi are the Indigenous people of northern Europe, and their history is one of late recognition.
+The Sámi are the Indigenous people of northern Europe; their history is one of late recognition.
 
-They have had parliaments since the late 1980s and early 1990s: in Norway in 1989, in Sweden in 1993, in Finland in 1996, and in Russia, the Sámi parliament of the Kola peninsula was created later. These parliaments are consultative, and they have no legislative power.
+They have had parliaments since the late 1980s and early 1990s: in Norway in 1989, in Sweden in 1993, in Finland in 1996, and in Russia, the Sámi parliament of the Kola peninsula was created later. These parliaments are consultative; they have no legislative power.
 
-The most important struggle is over land. In Norway, the Finnmark Act of 2005 recognises that the Sámi and other inhabitants have rights over the county's lands, and it creates a local land administration. It is a compromise, and it is contested by reindeer herders and by landowners.
+The most important struggle is over land. In Norway, the Finnmark Act of 2005 recognises that the Sámi and other inhabitants have rights over the county's lands; it creates a local land administration. It is a compromise; it is contested by reindeer herders and by landowners.
 
-The Sámi have also fought against dams, mines and wind farms, and they have won victories in court. Their cause has become a symbol for Indigenous peoples in Europe.
+The Sámi have also fought against dams, mines and wind farms; they have won victories in court. Their cause has become a symbol for Indigenous peoples in Europe.
 
 ## 8. Arctic Russia
 
-Russia is the state with the largest Arctic population, and its history is one of collectivisation.
+Russia is the state with the largest Arctic population; its history is one of collectivisation.
 
-In the 1930s, the peoples of the North were grouped into kolkhozes and sovkhozes, and they were moved to permanent villages. Hunting, fishing and reindeer herding were organised by the state, and languages and practices were Russified.
+In the 1930s, the peoples of the North were grouped into kolkhozes and sovkhozes; they were moved to permanent villages. Hunting, fishing and reindeer herding were organised by the state, and languages and practices were Russified.
 
-After 1991, privatisation and crisis destroyed part of these structures, and communities experienced mass unemployment and loss of services. The Russian state then took back control of the Arctic, with oil and gas projects, and it militarised the region.
+After 1991, privatisation and crisis destroyed part of these structures, and communities experienced mass unemployment and loss of services. The Russian state then took back control of the Arctic, with oil and gas projects; it militarised the region.
 
-The Indigenous peoples of Russia have few autonomous institutions, and they depend on districts and republics. Their situation is one of the hardest in the Arctic, and it is poorly documented.
+The Indigenous peoples of Russia have few autonomous institutions; they depend on districts and republics. Their situation is one of the hardest in the Arctic; it is poorly documented.
 
 ## 9. Hunting, climate and economy
 
 The Arctic economy rests on three resources: hunting and fishing, mines and oil, and public transfers.
 
-Hunting and fishing are central to Inuit and Sámi cultures. They provide food, income and social status, and they are threatened by the shrinking ice, species migration and quotas.
+Hunting and fishing are central to Inuit and Sámi cultures. They provide food, income and social status; they are threatened by the shrinking ice, species migration and quotas.
 
-The climate changes faster in the Arctic than elsewhere, and it transforms hunting routes, travel safety and resource availability. Communities ask to be involved in decisions, and they have obtained consultation mechanisms in several countries.
+The climate changes faster in the Arctic than elsewhere; it transforms hunting routes, travel safety and resource availability. Communities ask to be involved in decisions; they have obtained consultation mechanisms in several countries.
 
-Mines and oil promise revenues, and they create conflicts. Jobs are often taken by workers from the South, environmental impacts are lasting, and benefits are captured by outside companies.
+Mines and oil promise revenues; they create conflicts. Jobs are often taken by workers from the South, environmental impacts are lasting, and benefits are captured by outside companies.
 
 ## 10. The tensions
 
@@ -123,7 +123,7 @@ Four tensions structure Arctic politics.
 
 **Extraction**. States and companies want to exploit oil, gas and minerals, and Indigenous peoples demand a right of veto.
 
-**Governance**. The Arctic Council is consultative, and it has no decision-making power. Indigenous peoples ask for a place in negotiations, and they have obtained statuses, not seats.
+**Governance**. The Arctic Council is consultative; it has no decision-making power. Indigenous peoples ask for a place in negotiations; they have obtained statuses, not seats.
 
 ## 11. A reading grid
 
@@ -147,19 +147,19 @@ I have not measured the effects of co-operatives on income and employment: data 
 
 Finally, I have not dealt with suicide and mental health, which is the region's most serious issue, and which requires specialised literature.
 
-One question remains open. If the Arctic left goes through collective ownership and Indigenous sovereignty, how does it connect with the lefts of the South, which speak of class and the state? The answer is not written, and it may be in the co-operatives.
+One question remains open. If the Arctic left goes through collective ownership and Indigenous sovereignty, how does it connect with the lefts of the South, which speak of class and the state? The answer is not written; it may be in the co-operatives.
 
 > **Go deeper: the co-operative as a political institution**
 >
 > A co-operative is not only a business. It is a school of democracy: one person, one vote, an assembly, minutes. In the Arctic, it has allowed communities without a state to manage resources and train leaders.
 >
-> It also has limits: it remains inserted in a market, it depends on subsidies, and it can reproduce local inequalities. The lesson is not that the co-operative is the solution, it is that it is an instrument, and it must be judged by what it does.
+> It also has limits: it remains inserted in a market, it depends on subsidies; it can reproduce local inequalities. The lesson is not that the co-operative is the solution, it is that it is an instrument; it must be judged by what it does.
 >
 > **Go deeper: the Arctic and international law**
 >
 > The Arctic has no constituting treaty, and there is no "Arctic law". There is the United Nations Convention on the Law of the Sea, bilateral treaties, and Arctic Council declarations.
 >
-> Indigenous peoples have used that gap to have rights recognised, and they have obtained permanent participant status. It is an example of Indigenous diplomacy, and it shows that a people without a state can weigh on international institutions.
+> Indigenous peoples have used that gap to have rights recognised; they have obtained permanent participant status. It is an example of Indigenous diplomacy; it shows that a people without a state can weigh on international institutions.
 >
 > **Further reading**
 >

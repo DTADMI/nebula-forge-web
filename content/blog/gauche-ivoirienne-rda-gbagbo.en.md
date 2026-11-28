@@ -29,7 +29,7 @@ Ivory Coast becomes independent on 7 August 1960. Houphouët-Boigny governs with
 
 The country experiences strong growth in the 1960s and 1970s, based on cocoa, coffee, timber and labour migration from Burkina, Mali and Guinea. This is called the "Ivorian miracle".
 
-The miracle has a cost. Northern immigrants are essential to the economy, and are gradually treated as foreigners. Regional inequalities widen, and the fall in cocoa prices in the 1980s triggers a budget crisis.
+The miracle has a cost. Northern immigrants are essential to the economy, and are gradually treated as foreigners. Regional inequalities widen; the fall in cocoa prices in the 1980s triggers a budget crisis.
 
 ## 3. The single party
 
@@ -65,7 +65,7 @@ Gbagbo was acquitted in 2019, and returned to Ivory Coast in 2021. His return sh
 
 Alassane Ouattara has governed since 2011, with the Rally of Houphouëtists for Democracy and Peace. He has pursued a policy of reconstruction and growth, and was re-elected in 2015 and 2020.
 
-His record is contested. Growth is real, but inequalities persist, and the nationality question is not resolved.
+His record is contested. Growth is real, but inequalities persist; the nationality question is not resolved.
 
 ## 8. Collectivism from below
 
@@ -83,7 +83,7 @@ The Ivorian left is not reduced to the state, and Ivorian collectivism has a pea
 
 The RDA has become a founding myth, invoked by parties of the right and the left. Its legacy is ambiguous: it obtained equal rights, and built a party-state that confiscated democracy.
 
-What remains is an idea: independence is not enough, and the social question cannot be separated from the national question.
+What remains is an idea: independence is not enough; the social question cannot be separated from the national question.
 
 ## 10. A reading grid
 
@@ -111,7 +111,7 @@ One question remains open. If Ivorian collectivism was built by the state, what 
 
 > **Go deeper: Ivoirité**
 >
-> The notion of "Ivoirité" was introduced in the 1990s to distinguish "true" Ivorians from populations of foreign origin. It was used to exclude Alassane Ouattara from the 1995 and 2000 elections, and it fed the 2002 war.
+> The notion of "Ivoirité" was introduced in the 1990s to distinguish "true" Ivorians from populations of foreign origin. It was used to exclude Alassane Ouattara from the 1995 and 2000 elections; it fed the 2002 war.
 >
 > It is a textbook case of how a legal category can produce violence. Nationality is not only a status, it is a border.
 >
@@ -119,7 +119,7 @@ One question remains open. If Ivorian collectivism was built by the state, what 
 >
 > Ivory Coast and Ghana alone produce about half of the world's cocoa. Ivorian co-operatives buy from planters and sell to exporters, and are caught between price volatility and traceability requirements.
 >
-> The price paid to the planter is set by the state, and it is one of the country's most sensitive political issues.
+> The price paid to the planter is set by the state; it is one of the country's most sensitive political issues.
 >
 > **Further reading**
 >

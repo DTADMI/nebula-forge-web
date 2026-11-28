@@ -11,19 +11,19 @@ status: published
 slug: gauches-asie-du-sud
 ---
 
-In 1957, in the Indian state of Kerala, a communist government comes to power through the ballot box, the first in the world to do so. In 1967, peasants in Bengal rise at Naxalbari, and their revolt gives birth to a family of Maoist parties. In 1971, in Sri Lanka, a youth insurrection is crushed in a few weeks. In 1996, in Nepal, the Communist Party launches a people's war that will last ten years.
+In 1957, in the Indian state of Kerala, a communist government comes to power through the ballot box, the first in the world to do so. In 1967, peasants in Bengal rise at Naxalbari; their revolt gives birth to a family of Maoist parties. In 1971, in Sri Lanka, a youth insurrection is crushed in a few weeks. In 1996, in Nepal, the Communist Party launches a people's war that will last ten years.
 
 Four moments, four countries, and one question: how does a left build itself in societies where caste, land and religion structure social life?
 
 ## 1. Three parties, three paths
 
-South Asia produced three models of the left, and they often fought each other.
+South Asia produced three models of the left; they often fought each other.
 
 The **Congress**, founded in 1885, is not a socialist party, but it carries a programme of state-led development, redistribution and secularism. Nehru, its leader after independence, claims socialism and builds a planning state.
 
 The **Communist Party of India**, founded in 1925, is one of the oldest in Asia. It is close to Moscow, then splits in 1964 between a pro-Soviet and a pro-Chinese current, the CPI(M).
 
-The **Maoist parties**, born from the Naxalbari revolt in 1967, reject the electoral road and advocate people's war. They have been repressed, and they have endured in several regions.
+The **Maoist parties**, born from the Naxalbari revolt in 1967, reject the electoral road and advocate people's war. They have been repressed; they have endured in several regions.
 
 ## 2. Nehru's India
 
@@ -37,17 +37,17 @@ The model has limits. Growth is slow, bureaucracy is heavy, and caste and gender
 
 Kerala is the most studied case. In 1957, the Communist Party wins the elections, and launches agrarian reform, a literacy programme and health services. The government is dismissed in 1959 by the central government, but the left returns to power several times.
 
-Kerala is today the Indian state with the best social indicators, and it is often cited as a model of "human development" without industrial growth. The model has limits: it depends on transfers from the centre, and it has experienced fiscal crises.
+Kerala is today the Indian state with the best social indicators; it is often cited as a model of "human development" without industrial growth. The model has limits: it depends on transfers from the centre; it has experienced fiscal crises.
 
 West Bengal is the other case. The Left Front, dominated by the CPI(M), governs from 1977 to 2011, thirty-four years. It redistributes land, reforms local administration and maintains political stability. It is finally defeated in 2011, after a campaign against the expropriation of peasants for an industrial project.
 
 ## 4. Naxalbari and the armed left
 
-In May 1967, peasants in Naxalbari, in Bengal, occupy land and confront the police. The revolt is repressed, and it gives birth to the Communist Party of India (Marxist-Leninist) in 1969.
+In May 1967, peasants in Naxalbari, in Bengal, occupy land and confront the police. The revolt is repressed; it gives birth to the Communist Party of India (Marxist-Leninist) in 1969.
 
 The Naxalites establish themselves in several regions, notably in central India, and wage a guerrilla for decades. They control forest zones, levy taxes and dispense justice.
 
-The record is contested. The guerrilla denounced the exploitation of tribes and landless peasants, and committed violence against civilians. The state responded with massive repression, and the conflict killed thousands.
+The record is contested. The guerrilla denounced the exploitation of tribes and landless peasants, and committed violence against civilians. The state responded with massive repression; the conflict killed thousands.
 
 ## 5. Pakistan: Bhutto and the PPP
 
@@ -61,15 +61,15 @@ He is overthrown by a military coup in 1977, and executed in 1979. The PPP remai
 
 Bangladesh becomes independent in 1971, after a liberation war against Pakistan, and Sheikh Mujibur Rahman, leader of the Awami League, becomes the first president.
 
-He nationalises industries and banks, and tries to build a socialist state. He is assassinated in 1975, and the country falls into a succession of military regimes and civilian governments.
+He nationalises industries and banks, and tries to build a socialist state. He is assassinated in 1975; the country falls into a succession of military regimes and civilian governments.
 
 The Awami League returns to power in 1996, then in 2009, and governs until 2024. Its overthrow, after mass protests, opens a new political crisis.
 
-Bangladesh is also the country of microcredit: the Grameen Bank, founded by Muhammad Yunus, has been a global model of popular finance, and it has been criticised for its rates and its dependence on donors.
+Bangladesh is also the country of microcredit: the Grameen Bank, founded by Muhammad Yunus, has been a global model of popular finance; it has been criticised for its rates and its dependence on donors.
 
 ## 7. Sri Lanka: Trotskyists and insurrections
 
-Sri Lanka is a unique case. The Lanka Sama Samaja Party, founded in 1935, is Trotskyist, and it participated in coalition governments in 1964 and 1970, making it one of the rare Trotskyist parties in the world to have held ministerial responsibilities.
+Sri Lanka is a unique case. The Lanka Sama Samaja Party, founded in 1935, is Trotskyist; it participated in coalition governments in 1964 and 1970, making it one of the rare Trotskyist parties in the world to have held ministerial responsibilities.
 
 The Sri Lankan left carried social reforms, but it was caught in the conflict between the Sinhalese and Tamil communities. The JVP, a Marxist movement, launched two insurrections, in 1971 and 1987-1989, which were crushed in blood.
 
@@ -113,7 +113,7 @@ Five. What survives after failure? A party, a co-operative, a reform, a memory?
 
 ## 11. What this text does not settle
 
-I have grouped five countries into one note, and I have left aside Afghanistan, Bhutan and the Maldives.
+I have grouped five countries into one note; I have left aside Afghanistan, Bhutan and the Maldives.
 
 I have not dealt with the caste question in detail, although it is central to understanding the Indian left.
 
@@ -123,9 +123,9 @@ One question remains open. If the left has governed states in South Asia, why do
 
 > **Go deeper: caste and the left**
 >
-> Caste is a system of social hierarchy, and it structures access to land, education and power. The Indian left long treated caste as a feudal vestige, and has been criticised for not taking it seriously.
+> Caste is a system of social hierarchy; it structures access to land, education and power. The Indian left long treated caste as a feudal vestige, and has been criticised for not taking it seriously.
 >
-> Caste parties, notably the Bahujan Samaj Party, have built a politics of dignity and representation. The left has had to learn to articulate class and caste, and that learning is not finished.
+> Caste parties, notably the Bahujan Samaj Party, have built a politics of dignity and representation. The left has had to learn to articulate class and caste; that learning is not finished.
 >
 > **Go deeper: microcredit**
 >

@@ -17,13 +17,13 @@ This text takes five countries: Senegal, Ghana, Guinea, Mali and Nigeria. It des
 
 ## 1. Senegal: African socialism and its alternations
 
-Senegal is the country where the institutional left lasted longest without violent rupture. **Léopold Sédar Senghor**, poet, theorist of négritude and first president, governs from 1960 to 1980. His party, the Senegalese Progressive Union, becomes the Socialist Party in 1976. Senghor defends an "African socialism": a mixed economy, a planning state, cooperation with the former colonial power, and an enclosed participatory democracy.
+Senegal is the country where the institutional left lasted longest without violent rupture. **Léopold Sédar Senghor**, poet, theorist of négritude and first president, governs from 1960 to 1980. His party, the Senegalese Progressive Union, becomes the Socialist Party in 1976. Senghor defends an "African socialism": a mixed economy, a planning state, cooperation with the former colonial power; an enclosed participatory democracy.
 
-The record is double. Senegal did not experience a coup d'état, which is rare in the region, and it maintained a political space where the opposition could exist, even at the margin. But Senghorian socialism remained **a state socialism without transformation of social relations**: the groundnut farmers carried growth and debt, and the liberalisation of the 1980s undid part of the model.
+The record is double. Senegal did not experience a coup d'état, which is rare in the region; it maintained a political space where the opposition could exist, even at the margin. But Senghorian socialism remained **a state socialism without transformation of social relations**: the groundnut farmers carried growth and debt; the liberalisation of the 1980s undid part of the model.
 
-**Abdou Diouf** (1981-2000), Senghor's successor, pursues structural adjustment and loses the 2000 election to **Abdoulaye Wade**, whose peaceful alternation becomes an example for the region. Then **Macky Sall** (2012-2024) governs from the centre, and the 2024 election brings to power **Bassirou Diomaye Faye**, from the **Pastef** party, founded in 2014 by **Ousmane Sonko**.
+**Abdou Diouf** (1981-2000), Senghor's successor, pursues structural adjustment and loses the 2000 election to **Abdoulaye Wade**, whose peaceful alternation becomes an example for the region. Then **Macky Sall** (2012-2024) governs from the centre; the 2024 election brings to power **Bassirou Diomaye Faye**, from the **Pastef** party, founded in 2014 by **Ousmane Sonko**.
 
-The Pastef moment matters for the West African left, and it is more complicated than a victory. The programme claims monetary sovereignty, renegotiation of mining and gas contracts, and a break with urban elites. It mobilised an urban youth that the Socialist Party had ceased to represent. But the coalition fractured in power: Faye dismisses Sonko in May 2026, and creates his own party, the Republican Patriots, while Sonko keeps the leadership of Pastef. **The left of rupture reproduced, in two years, the division it denounced in its elders.**
+The Pastef moment matters for the West African left; it is more complicated than a victory. The programme claims monetary sovereignty, renegotiation of mining and gas contracts; a break with urban elites. It mobilised an urban youth that the Socialist Party had ceased to represent. But the coalition fractured in power: Faye dismisses Sonko in May 2026, and creates his own party, the Republican Patriots, while Sonko keeps the leadership of Pastef. **The left of rupture reproduced, in two years, the division it denounced in its elders.**
 
 ## 2. Ghana: Nkrumah, Rawlings and the social democracy of the NDC
 
@@ -39,7 +39,7 @@ Guinea is the clearest case of a left that merges with the state. **Sékou Tour�
 
 The gesture is a moment of world history. It is expensive: France withdraws its administration, its aid and its officials overnight, and Guinea must build a state with almost nothing. Sékou Touré responds with a one-party regime, a planned economy, and political repression that worsens over the years.
 
-The record is bitter. Guinea was a symbol of independence, and it produced a regime whose prisons and purges marked generations. **The "no" of 1958 remains an act of sovereignty; the party-state that followed is a warning.** After Sékou Touré's death in 1984, the country experiences a long succession of military regimes and incomplete transitions, until the 2021 coup.
+The record is bitter. Guinea was a symbol of independence; it produced a regime whose prisons and purges marked generations. **The "no" of 1958 remains an act of sovereignty; the party-state that followed is a warning.** After Sékou Touré's death in 1984, the country experiences a long succession of military regimes and incomplete transitions, until the 2021 coup.
 
 ## 4. Mali: Modibo Keïta and Sahelian socialism
 
@@ -51,27 +51,27 @@ Malian socialism is a socialism of cadres, carried by a young administration and
 
 ## 5. Nigeria: Awolowo, Azikiwe and the federal left
 
-Nigeria is the demographic giant of the region, and its left is crossed by the question of federalism and regional identities.
+Nigeria is the demographic giant of the region; its left is crossed by the question of federalism and regional identities.
 
-**Nnamdi Azikiwe**, founder of the National Council of Nigeria and the Cameroons in 1944, carries a pan-African nationalism and a development programme through education. **Obafemi Awolowo**, founder of the Action Group in 1951, is the closest to a social democracy: free primary education in the Western region, public health, agricultural cooperatives, and a doctrine of the mixed economy. The two men fought each other, and their parties shared the country with the Northern People's Congress, conservative and northern.
+**Nnamdi Azikiwe**, founder of the National Council of Nigeria and the Cameroons in 1944, carries a pan-African nationalism and a development programme through education. **Obafemi Awolowo**, founder of the Action Group in 1951, is the closest to a social democracy: free primary education in the Western region, public health, agricultural cooperatives; a doctrine of the mixed economy. The two men fought each other; their parties shared the country with the Northern People's Congress, conservative and northern.
 
-After independence in 1960, Nigeria experiences coups, the Biafra war (1967-1970), and a long military period interrupted by returns to elections. Civil society left survives in unions, professional associations and social movements. In 2023, Peter Obi's **Labour Party** obtains an unprecedented score among urban youth, without reaching power. **The Nigerian left has never governed the country in the name of the left**: it has influenced programmes, constitutions and mobilisations, but it remains a minority in a system dominated by two large parties.
+After independence in 1960, Nigeria experiences coups, the Biafra war (1967-1970); a long military period interrupted by returns to elections. Civil society left survives in unions, professional associations and social movements. In 2023, Peter Obi's **Labour Party** obtains an unprecedented score among urban youth, without reaching power. **The Nigerian left has never governed the country in the name of the left**: it has influenced programmes, constitutions and mobilisations, but it remains a minority in a system dominated by two large parties.
 
 ## 6. The others: Benin, Togo, Sierra Leone, Liberia
 
-**Benin** experienced one of the most explicit Marxist-Leninist experiments in the region. **Mathieu Kérékou** takes power in 1972, proclaims the People's Republic of Benin in 1975 and a one-party regime with a Marxist-Leninist orientation. In the late 1980s, the economy is in ruins. In February 1990, a national conference gathers Beninese society, Kérékou publicly acknowledges the failure of his regime, and the country begins a peaceful transition. **This is the case where the state left negotiated its own exit**, and it remains a reference for African transitions.
+**Benin** experienced one of the most explicit Marxist-Leninist experiments in the region. **Mathieu Kérékou** takes power in 1972, proclaims the People's Republic of Benin in 1975 and a one-party regime with a Marxist-Leninist orientation. In the late 1980s, the economy is in ruins. In February 1990, a national conference gathers Beninese society, Kérékou publicly acknowledges the failure of his regime; the country begins a peaceful transition. **This is the case where the state left negotiated its own exit**; it remains a reference for African transitions.
 
-**Togo** saw the assassination of **Sylvanus Olympio** in 1963, three years after independence, then the long dictatorship of Gnassingbé Eyadéma and the dynasty that succeeded him. The Togolese left was built in opposition and exile, and it still pays the price of a closed political space.
+**Togo** saw the assassination of **Sylvanus Olympio** in 1963, three years after independence, then the long dictatorship of Gnassingbé Eyadéma and the dynasty that succeeded him. The Togolese left was built in opposition and exile; it still pays the price of a closed political space.
 
 **Sierra Leone** experienced **Siaka Stevens**, the All People's Congress and a dominant-party regime, before the civil wars of the 1990s. **Liberia** saw Samuel Doe's coup in 1980, then civil wars and the presidency of Ellen Johnson Sirleaf (2006-2018), Nobel Peace Prize laureate, who rebuilt the state without transforming the rentier economy.
 
 ## 7. What these lefts have in common
 
-Three traits recur, and they explain both the successes and the failures.
+Three traits recur; they explain both the successes and the failures.
 
 **The party-state.** Almost everywhere, the left confused the party with the state, or the movement with the government. The Guinean one-party regime, the Beninese regime, the Ghanaian CPP, the Malian US-RDA: the same logic, the one that turns an instrument of liberation into an instrument of control.
 
-**Pan-Africanism as horizon and as impasse.** The Ghana-Guinea-Mali unions, the rhetoric of African unity, solidarity with liberation movements: this is the best of that tradition. But proclaimed unity did not produce common institutions able to last, and it sometimes served to cover national failures.
+**Pan-Africanism as horizon and as impasse.** The Ghana-Guinea-Mali unions, the rhetoric of African unity, solidarity with liberation movements: this is the best of that tradition. But proclaimed unity did not produce common institutions able to last; it sometimes served to cover national failures.
 
 **The rentier economy.** West African lefts governed economies based on groundnuts, cocoa, oil, uranium or iron. Nationalising a rent does not change the structure of the economy: it changes who collects the rent. That is why the question of productive transformation, and not only of ownership, remains the question posed to these lefts.
 
@@ -93,11 +93,11 @@ Three traits recur, and they explain both the successes and the failures.
 
 This text does not cover rural Senegal, peasant movements, unions and tax revolts, which have their own history. Nor does it deal with the left of Guinea-Bissau and Cape Verde, whose **Amílcar Cabral** remains a major reference, or with the jihadist movements and Sahel crises that have transformed Mali and Burkina Faso since 2012.
 
-It leaves a question open, and it is more interesting than the answer. Why are the West African lefts that lasted best those that transformed the economy least, and why did those that tried hardest to transform the economy slide fastest into the party-state? The answer is not in doctrine. It is in administrative capacity, in the rent, and in the possibility of losing an election.
+It leaves a question open; it is more interesting than the answer. Why are the West African lefts that lasted best those that transformed the economy least, and why did those that tried hardest to transform the economy slide fastest into the party-state? The answer is not in doctrine. It is in administrative capacity, in the rent, and in the possibility of losing an election.
 
 ## Explore in the simulator
 
-A left that wants to transform the economy must cost what it proposes. The [federal simulator](/simulateur-federal) allows you to test a tax, a spending or a redistribution, and the [municipal simulator](/simulateur-municipal) takes the question to the scale of a city. The note on [African lefts](/blog/gauches-africaines-independance-socialisme) gives the continental frame, and the one on [the atlas of lefts](/blog/atlas-gauches-collectivismes-monde) situates West Africa among the other regions.
+A left that wants to transform the economy must cost what it proposes. The [federal simulator](/simulateur-federal) allows you to test a tax, a spending or a redistribution; the [municipal simulator](/simulateur-municipal) takes the question to the scale of a city. The note on [African lefts](/blog/gauches-africaines-independance-socialisme) gives the continental frame; the one on [the atlas of lefts](/blog/atlas-gauches-collectivismes-monde) situates West Africa among the other regions.
 
 > **Go deeper**: the note [African lefts](/blog/gauches-africaines-independance-socialisme) for the continental frame, and [The Burkinabè left](/blog/gauche-burkinabe-sankara-revolution) for the neighbouring Sahel case.
 
