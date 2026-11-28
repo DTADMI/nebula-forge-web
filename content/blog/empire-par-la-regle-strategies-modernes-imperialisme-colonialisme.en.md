@@ -4,36 +4,36 @@ order: 258
 title: "L'empire par la règle : les stratégies modernes de l'impérialisme et du colonialisme"
 titleEn: "Empire by rule: the modern strategies of imperialism and colonialism"
 excerpt: "Le lawfare n'est pas une théorie du complot : c'est une grammaire de pratiques vérifiables, du tribunal militaire à la loi sur les agents étrangers. Six familles de stratégies, des études de cas sur quatre continents, et ce que la critique du droit comme arme risque de manquer."
-excerptEn: "Lawfare is not a conspiracy theory: it is a grammar of verifiable practices, from military courts to foreign-agent laws. Six families of strategies, case studies on four continents, and what the critique of law as a weapon risks missing."
+excerptEn: "Lawfare is not a conspiracy theory: it is a grammar of verifiable practices, from military courts to foreign-agent laws. Six families of strategies, case studies on four continents, as well as what the critique of law as a weapon risks missing."
 category: Démocratie & Société
 date: 2026-11-28
 status: published
 slug: empire-par-la-regle-strategies-modernes-imperialisme-colonialisme
 ---
 
-There is a way of talking about imperialism that convinces no one: the one that sees a conspiracy behind every law, a design behind every court, and ends up explaining nothing. There is another way, harder and more useful: take texts, institutions and dates seriously, and show how law organises domination - not merely covers it.
+There is a way of talking about imperialism that convinces no one: the one that sees a conspiracy behind every law, a design behind every court, and ends up explaining nothing. There is another way, harder and more useful: take texts, institutions, dates seriously, and show how law organises domination - not merely covers it.
 
-This text offers a grammar. It distinguishes six families of strategies, illustrates them with verifiable cases, and says what studies measure, what critics contest, and what a series will have to treat separately. It does not claim that everything is lawfare. It claims that lawfare exists, that it has a history; that it can be named without conspiracy.
+This text offers a grammar. It distinguishes six families of strategies, illustrates them with verifiable cases, then says what studies measure, what critics contest, and what a series will have to treat separately. It does not claim that everything is lawfare. It claims that lawfare exists, that it has a history, and that it can be named without conspiracy.
 
-## The word; the trap of the word
+## The word, then its trap
 
 The term **lawfare** entered strategic vocabulary with the work of Charles Dunlap, then Orde Kittrie, who defines it as the use of law as a weapon of war, by state or non-state actors, to achieve objectives comparable to those of armed conflict. Kittrie distinguishes **aggressive** lawfare - prosecutions, sanctions, SLAPPs, procedural manipulation - from **defensive** lawfare, the lawfare of victims who file complaints.
 
 The trap is to turn the word into an essence. Not every legal action is lawfare: a law can protect, a remedy can repair, a court can resist. Lawfare begins when law becomes a **means of power** - an instrument to exhaust, exclude, intimidate or govern - and not only a common rule. The distinction is not moral, it is analytical: it asks who writes the rule, who applies it, who contests it, and who pays its cost.
 
-The second trap is to reduce imperialism to a single country. The United States has built a considerable imperial legal apparatus - extraterritorial sanctions, export controls, investment agreements, anti-BDS laws - but China, Russia, Turkey, India, the Gulf and the European Union have their own instruments. Lawfare is not a Western speciality: it is a technology of power; it is copied.
+The second trap is to reduce imperialism to a single country. The United States has built a considerable imperial legal apparatus - extraterritorial sanctions, export controls, investment agreements, anti-BDS laws - but China, Russia, Turkey, India, the Gulf and the European Union have their own instruments. Lawfare is not a Western speciality: it is a technology of power, so it is copied.
 
 ## A long history: the law that makes empire
 
 Colonial law did not merely justify conquest after the fact; it **made** it. Unequal treaties, the Berlin Acts (1884-1885), League of Nations mandates, UN trusteeship regimes, vacant-land laws and native codes produced categories - the subject, the protected person, the foreigner, the native - that made domination legal.
 
-Antony Anghie showed, in *Imperialism, Sovereignty and the Making of International Law*, that international law was not born outside empire and then applied to it: it was formed in the colonial encounter, by distinguishing "civilised" peoples from others and inventing sovereignty as a graduated status. Sundhya Pahuja extended the argument: development, trade and growth became the conditions of access to sovereignty, which turned empire into a technical programme.
+Antony Anghie showed, in *Imperialism, Sovereignty and the Making of International Law*, that international law was not born outside empire and then applied to it: it was formed in the colonial encounter, by distinguishing "civilised" peoples from others and inventing sovereignty as a graduated status. Sundhya Pahuja extended the argument: development, trade, growth became the conditions of access to sovereignty, which turned empire into a technical programme.
 
 This history is not a backdrop. It explains why modern instruments so often resemble the old ones: trusteeship becomes "governance", the protectorate becomes "partnership", the native code becomes the "foreign agent law", the concession becomes the "investment contract".
 
 ## Six families of strategies
 
-Contemporary strategies fall into six families. They are not exclusive: one device can belong to several, and actors combine them.
+Contemporary strategies fall into six families. They are not exclusive: one device can belong to several, since actors combine them.
 
 ### First family: war through law
 
@@ -51,25 +51,25 @@ The second family turns protest into an offence. It has expanded worldwide since
 
 The instruments vary: **anti-terrorism laws** applied to protesters, **sedition laws**, **public order laws**, **critical infrastructure offences**, **ag-gag laws** that criminalise documenting industrial farming, **anti-protest laws** that ban blocking, undeclared assembly, protest equipment, even gluing a hand to a road.
 
-Human Rights Watch's report on the United Kingdom, *Silencing the Streets*, documents the combination of the Police, Crime, Sentencing and Courts Act 2022 and the Public Order Act 2023: sentences of several years for non-violent action, discretionary police powers; an elastic definition of "serious disruption". The same movement appears in France with the 2021 "global security" law, in Australia with state anti-protest laws, and in some thirty countries according to civil society reports.
+Human Rights Watch's report on the United Kingdom, *Silencing the Streets*, documents the combination of the Police, Crime, Sentencing and Courts Act 2022 and the Public Order Act 2023: sentences of several years for non-violent action, discretionary police powers, and an elastic definition of "serious disruption". The same movement appears in France with the 2021 "global security" law, in Australia with state anti-protest laws, and in many countries according to civil society reports.
 
 Criminalisation does not target only the act: it targets the **capacity to organise**. A fine deters an individual; a criminal offence deters a movement, because it makes the collective risk and the legal cost unbearable.
 
 ### Third family: strangling the organisation
 
-The third family is the most effective; the least spectacular: cutting the resources, links and legitimacy of organisations.
+The third family is the most effective, but the least spectacular: cutting the resources, links and legitimacy of organisations.
 
 Its emblematic instrument is the **foreign agent law**. The American model is the Foreign Agents Registration Act of 1938; the Russian model of 2012 was copied, adapted and hardened. The law requires organisations receiving foreign funding to register, declare themselves "foreign agents", mention that status in all their publications, and submit to audits. The effect is not only administrative: it is symbolic and practical. An NGO labelled "foreign agent" loses local donors, partners, volunteers, and sometimes its right to exist.
 
-Russia added **undesirable organisations** (2015), **foreign agents** extended to individuals and media, and laws on **fake news** and **internet sovereignty**. Georgia adopted a "foreign influence transparency" law in 2024 that copies the Russian model, despite months of protests. Kyrgyzstan adopted a "foreign representatives" law in 2024. Hungary used its 2017 NGO law and the 2018 "Stop Soros" law. India combines the Foreign Contribution (Regulation) Act, the Unlawful Activities (Prevention) Act and tax controls to strangle rights organisations. Egypt adopted an NGO law in 2019, after the 2017 one, and applies it with considerable discretion. Nicaragua adopted a foreign agent law in 2020 and an NGO law reform in 2022, used to close hundreds of organisations.
+Russia added **undesirable organisations** (2015), **foreign agents** extended to individuals and media, as well as laws on **fake news** and **internet sovereignty**. Georgia adopted a "foreign influence transparency" law in 2024 that copies the Russian model, despite months of protests. Kyrgyzstan adopted a "foreign representatives" law in 2024. Hungary used its 2017 NGO law and the 2018 "Stop Soros" law. India combines the Foreign Contribution (Regulation) Act, the Unlawful Activities (Prevention) Act as well as tax controls to strangle rights organisations. Egypt adopted an NGO law in 2019, after the 2017 one, then applies it with considerable discretion. Nicaragua adopted a foreign agent law in 2020, as well as an NGO law reform in 2022, used to close hundreds of organisations.
 
-The common point is not foreign funding: it is the **placing of civil society under surveillance**. The law does not say "you have no right to organise"; it says "you must declare yourself, and then we will decide". That is a technique of government, not merely a restriction.
+The common point is not foreign funding: it is the **placing of civil society under surveillance**. The law does not say "you have no right to organise"; it says "you must declare yourself; then we will decide". That is a technique of government, not merely a restriction.
 
 ### Fourth family: exhausting through procedure
 
 The fourth family does not criminalise: it **exhausts**. It uses time, money and procedure to make contestation impossible.
 
-The model is the **SLAPP** - strategic lawsuit against public participation. A company or an elected official sues a journalist, an association or a citizen for defamation; the proceedings last years. Even if the suit fails, it costs fees, time and reputation; it deters others. Anti-SLAPP laws exist - in Quebec, Ontario, British Columbia, several US states, and since 2024 in the European Union with Directive (EU) 2024/1069 - but they are recent, fragmented, and often weaker than the remedies they claim to counter.
+The model is the **SLAPP** - strategic lawsuit against public participation. A company or an elected official sues a journalist, an association or a citizen for defamation; the proceedings last for years. Even if the suit fails, it costs fees, time and reputation; it deters others. Anti-SLAPP laws exist - in Quebec, Ontario, British Columbia, several US states, and since 2024 in the European Union with Directive (EU) 2024/1069 - but they are recent, fragmented, and often weaker than the remedies they claim to counter.
 
 Procedure can also be used by the state: **state secrets**, **executive privilege**, **classification**, **delays in disclosure**, **slow mutual legal assistance**, **territorial jurisdiction** chosen to move a trial away, **costs** the losing party must advance. Procedural law becomes a weapon of time.
 
@@ -85,11 +85,11 @@ The fifth family is sometimes called "economic lawfare": sanctions, export contr
 
 ### Sixth family: administering land, water, life and data
 
-The sixth family is the most recent; the deepest: it moves domination from territory to **resources** and the **infrastructures of life**.
+The sixth family is the most recent, but also the deepest: it moves domination from territory to **resources** and the **infrastructures of life**.
 
 **Land grabbing** - large-scale land acquisitions - and **green grabbing** - appropriation of land in the name of conservation or carbon - turn commons into assets. James Fairhead, Melissa Leach and Ian Scoones showed that "conservation" and carbon markets can produce the same effects as classic land grabbing: dispossession, exclusion, conflict. "Fortress conservation", carbon credits, REDD+ mechanisms, "30x30" obligations and debt-for-nature swaps are legal devices that decide who has the right to use land, water and forest.
 
-**Data colonialism** extends the movement: Nick Couldry and Ulises Mejias describe data extraction as a new phase of coloniality, in which social relations are converted into raw material. Michael Kwet speaks of "digital colonialism": cloud infrastructures, cables, platforms and AI models reproduce the dependence of the South, and data rules - localisation, cross-border transfers, private censorship - become instruments of sovereignty for some and dependence for others.
+**Data colonialism** extends the movement: Nick Couldry and Ulises Mejias describe data extraction as a new phase of coloniality, in which social relations are converted into raw material. Michael Kwet speaks of "digital colonialism": cloud infrastructures, cables, platforms and AI models reproduce the dependence of the South, as well as data rules - localisation, cross-border transfers, private censorship - become instruments of sovereignty for some and dependence for others.
 
 ## Case studies: what the grammar lets us read
 
@@ -101,7 +101,7 @@ The Palestinian case is a laboratory of lawfare, not because it would be unique,
 
 Israeli law organises occupation through **military courts**, **administrative detention**, **demolition orders**, **planning** that limits Palestinian construction, **permits** and **land registries**. The 2016 NGO law requires organisations funded by foreign states to declare themselves and report; it has been used against human rights organisations. Anti-BDS laws criminalise boycott.
 
-International law has answered with its own instruments. The International Court of Justice issued, on 19 July 2024, an advisory opinion on the legal consequences of Israel's policies and practices in the occupied Palestinian territory; the International Criminal Court issued, on 21 November 2024, arrest warrants against Benjamin Netanyahu and Yoav Gallant. These decisions are not only legal events: they are political acts; their non-execution shows the limit of international law.
+International law has answered with its own instruments. The International Court of Justice issued, on 19 July 2024, an advisory opinion on the legal consequences of Israel's policies and practices in the occupied Palestinian territory, then the International Criminal Court issued, on 21 November 2024, arrest warrants against Benjamin Netanyahu and Yoav Gallant. These decisions are not only legal events: they are political acts, whose non-execution shows the limit of international law.
 
 ### India: law as a filter of civil society
 
@@ -109,11 +109,11 @@ India combines a robust electoral democracy with a powerful apparatus of adminis
 
 The **Unlawful Activities (Prevention) Act**, adopted in 1967 and hardened in 2019, allows an organisation to be designated "unlawful" without a full trial, and allows activists to be prosecuted for "association" with such an organisation. The **Foreign Contribution (Regulation) Act**, adopted in 2010 and amended in 2020, restricts foreign funding of NGOs and has been used against rights organisations, including Amnesty International and Greenpeace. **Sedition** (article 124A) was suspended by the Supreme Court in 2022, but the new criminal code of 2023 carries its spirit into an offence on acts "endangering the sovereignty, unity and integrity" of India.
 
-The result is a **filter**: the organisations that survive are those that accept limiting their funding, their agenda and their visibility. The law does not abolish civil society; it sorts it.
+The result is a **filter**: the organisations that survive are those that accept limiting their funding, their agenda, their visibility. The law does not abolish civil society; it sorts it.
 
 ### Egypt, the Philippines, Nicaragua: the age of foreign agent laws
 
-Egypt adopted a protest law in 2013, an anti-terrorism law in 2015; an NGO law in 2019. The three texts combine: unauthorised protest becomes an offence, association with a "terrorist" group becomes a crime; an NGO receiving foreign funding must submit to administrative control. The result is a narrow public space, where organisations choose between compliance and closure.
+Egypt adopted a protest law in 2013, an anti-terrorism law in 2015, then an NGO law in 2019. The three texts combine: unauthorised protest becomes an offence, association with a "terrorist" group becomes a crime, while an NGO receiving foreign funding must submit to administrative control. The result is a narrow public space, where organisations choose between compliance and closure.
 
 The Philippines adopted the Anti-Terrorism Act in 2020, which allows an organisation to be designated "terrorist" without prior judicial review, and which has been used in "red-tagging" - labelling activists as communists or terrorists. The country left the International Criminal Court in 2019, after an investigation into the anti-drug campaign opened.
 
@@ -129,39 +129,39 @@ The common point is a **technique of sovereignty**: the state does not say it fo
 
 ### Latin America: lawfare as regime change
 
-In Latin America, the word "lawfare" describes a sequence: an elected government is accused of corruption, judicial proceedings are opened, media amplify, the street mobilises; the government falls.
+In Latin America, the word "lawfare" describes a sequence: an elected government is accused of corruption, judicial proceedings are opened, media amplify, the street mobilises, until the government falls.
 
-Honduras (2009), Paraguay (2012), Brazil (2016) and Bolivia (2019) are the most cited cases. In Brazil, Operation Lava Jato led to the conviction of Lula da Silva, then to its annulment by the Supreme Court in 2021 for bias by the judge; *The Intercept*'s 2019 revelations showed exchanges between the judge and prosecutors. In Argentina, the prosecutions of Cristina Fernández de Kirchner are described by her defenders as lawfare; her opponents reply that justice is not a conspiracy.
+Honduras (2009), Paraguay (2012), Brazil (2016), Bolivia (2019) are the most cited cases. In Brazil, Operation Lava Jato led to the conviction of Lula da Silva, then to its annulment by the Supreme Court in 2021 for bias by the judge; *The Intercept*'s 2019 revelations showed exchanges between the judge and prosecutors. In Argentina, the prosecutions of Cristina Fernández de Kirchner are described by her defenders as lawfare; her opponents reply that justice is not a conspiracy.
 
-Caution is necessary: not all cases are alike; the word "lawfare" can become a way of delegitimising any legitimate prosecution. What remains analysable is the **repertoire**: selective use of criminal law, organised leaks, media, the electoral calendar; the role of foreign actors.
+Caution is necessary: not all cases are alike; the word "lawfare" can become a way of delegitimising any legitimate prosecution. What remains analysable is the **repertoire**: selective use of criminal law, organised leaks, media, the electoral calendar, as well as the role of foreign actors.
 
 ### Africa: states of emergency and NGO laws
 
-In Africa, strategies are often combined: NGO laws, anti-terrorism laws, states of emergency, and constitutional amendments.
+In Africa, strategies are often combined: NGO laws, anti-terrorism laws, states of emergency, as well as constitutional amendments.
 
 Ethiopia adopted a 2009 proclamation on societies and associations that reduced foreign funding of NGOs; Uganda adopted an NGO law in 2016; Tanzania tightened its law in 2019. Cameroon adopted an anti-terrorism law in 2014, used in the anglophone regions. The Sahel has multiplied states of emergency, which give authorities powers of detention and restriction without parliamentary control.
 
-**Constitutional coups** - amending the constitution to extend a mandate, or dissolving an independent institution - are another form of lawfare: law is used to lock in power. Regional organisations, the African Union and ECOWAS, have reacted unevenly, which shows that imperial lawfare is not the only one: there is also a **postcolonial** lawfare, exercised by Southern governments against their own populations.
+**Constitutional coups** - amending the constitution to extend a mandate, or dissolving an independent institution - are another form of lawfare: law is used to lock in power. Regional organisations, the African Union, ECOWAS, have reacted unevenly, which shows that imperial lawfare is not the only one: there is also a **postcolonial** lawfare, exercised by Southern governments against their own populations.
 
 ### Europe and North America: liberal democracy is not immune
 
-Liberal democracies are not immune. The United Kingdom adopted the Police, Crime, Sentencing and Courts Act 2022 and the Public Order Act 2023, which criminalised non-violent protest tactics. France adopted the 2021 "global security" law, several provisions of which were struck down by the Constitutional Council, and has used states of emergency repeatedly. Canada invoked the Emergencies Act in 2022, an exceptional measure that led to a commission of inquiry; it also adopted Bill C-51 in 2015 and Bill C-70 in 2024 on foreign interference. The United States combines the PATRIOT Act, the NDAA, the "material support" doctrine upheld by the Supreme Court in *Holder v. Humanitarian Law Project* (2010), anti-BDS laws in many states and FARA.
+Liberal democracies are not immune. The United Kingdom adopted the Police, Crime, Sentencing and Courts Act 2022 and the Public Order Act 2023, which criminalised non-violent protest tactics. France adopted the 2021 "global security" law, several provisions of which were struck down by the Constitutional Council, and has used states of emergency repeatedly. Canada invoked the Emergencies Act in 2022, an exceptional measure that led to a commission of inquiry; it also adopted Bill C-51 in 2015 and Bill C-70 in 2024 on foreign interference. The United States combines the PATRIOT Act, the NDAA, the "material support" doctrine upheld by the Supreme Court in *Holder v. Humanitarian Law Project* (2010), anti-BDS laws in many states, as well as FARA.
 
-The European Union adopted Directive (EU) 2024/1069 against SLAPPs in 2024, and conditions some funding on respect for the rule of law. These instruments are ambivalent: they can protect civil society; they can also be used to discipline governments deemed undesirable.
+The European Union adopted Directive (EU) 2024/1069 against SLAPPs in 2024, and conditions some funding on respect for the rule of law. These instruments are ambivalent: they can protect civil society, but they can also be used to discipline governments deemed undesirable.
 
 ## What studies measure
 
-Studies of lawfare are not limited to essays. They produce measurements; those measurements have limits.
+Studies of lawfare are not limited to essays. They produce measurements, but those measurements have limits.
 
-**V-Dem** reports document continuous autocratisation since 2006: the number of autocracies has increased; a growing share of the world's population lives in closed or electorally authoritarian regimes. The **CIVICUS Monitor** rates countries in five categories - open, narrowed, obstructed, repressed, closed - and shows that most of the world's population lives in obstructed, repressed or closed civic spaces. **Global Witness** documents killings of environmental defenders: about 200 per year in the latest years covered, with near-total impunity.
+**V-Dem** reports document continuous autocratisation since 2006: the number of autocracies has increased, while a growing share of the world's population lives in closed or electorally authoritarian regimes. The **CIVICUS Monitor** rates countries in five categories - open, narrowed, obstructed, repressed, closed - and shows that most of the world's population lives in obstructed, repressed or closed civic spaces. **Global Witness** documents killings of environmental defenders: about 200 per year in the latest years covered, with near-total impunity.
 
 The academic literature provides concepts more than figures. Kim Lane Scheppele speaks of "autocratic legalism": the seizure of power by legal means, by elected governments that use law to lock in their power. Nancy Bermeo distinguishes democratic backsliding by coup, by executive, and by "broken promises". Steven Levitsky and Lucan Way describe "competitive authoritarianism": elections that are not fair, but that remain a space of contestation.
 
-On lawfare itself, studies are more dispersed. Work on SLAPPs measures the chilling effects of lawsuits; work on ISDS measures "regulatory chill"; work on anti-protest laws measures increases in arrests and sentences. The common point is an **asymmetry**: states and companies have massive legal resources, and social movements have limited ones.
+On lawfare itself, studies are more dispersed. Work on SLAPPs measures the chilling effects of lawsuits; work on ISDS measures "regulatory chill"; work on anti-protest laws measures increases in arrests and sentences. The common point is an **asymmetry**: states as well as companies have massive legal resources, and social movements have limited ones.
 
 ## The critics of the critique
 
-The critique of lawfare has its own blind spots; they must be named.
+The critique of lawfare has its own blind spots, which must be named.
 
 The first is **functionalism**: seeing an intention behind every effect. A law can produce repression without having been designed for it; a court can issue an unjust decision without being instrumentalised. Analysis must distinguish **mechanisms** from **intentions**.
 
@@ -203,7 +203,7 @@ Each part will need its primary sources: legal texts, decisions, inquiry reports
 
 ## What this text does not resolve
 
-This text does not provide a global measure of lawfare: there is no single database; the categories are contested. It does not prove causation between a law and democratic backsliding: it describes mechanisms and correlations. It does not cover all regions equally: Africa, Southeast Asia and the Middle East are under-represented in the accessible literature. It does not settle the normative question: law can be a weapon and a remedy; the same rule can produce both.
+This text does not provide a global measure of lawfare: there is no single database; the categories are contested. It does not prove causation between a law and democratic backsliding: it describes mechanisms, correlations. It does not cover all regions equally: Africa, Southeast Asia, the Middle East are under-represented in the accessible literature. It does not settle the normative question: law can be a weapon as well as a remedy; the same rule can produce both.
 
 What it offers is more modest and more useful: a **grammar** for reading strategies; a **map** for knowing what must be treated separately. Lawfare is not a universal key. It is a nameable practice, and naming is already an act of resistance.
 
