@@ -313,9 +313,7 @@ Sources : Nkrumah 1963, Senghor 1961, Awolowo 1947, Morgenthau 1964, Zolberg
 1966, Cooper 2002, Davidson 1992, Young 1994, Falola 2008, van de Walle 2001,
 Britannica, Wikipédia, AP News (rupture Faye-Sonko, 2026), Freedom House.
 
-Reste planifié : Afrique orientale et australe par pays, vengeance et manhwa,
-l'exception comme idéologie, Asie centrale et Caucase, Moyen-Orient et Afrique
-du Nord, Caraïbes, Europe, Data/Spock/HAL.
+Section close : tous les sujets de cette passe sont écrits.
 
 ### Afrique orientale et australe (2026-11-26)
 
@@ -329,8 +327,7 @@ Sources : Nyerere 1967 et 1968, Kaunda 1962, Machel 1979, Neto 1979, Mandela
 Walle 1997, Britannica, Wikipédia, O'Malley Archives, Review of African
 Political Economy.
 
-Reste planifié : vengeance et manhwa, l'exception comme idéologie, Asie centrale
-et Caucase, Moyen-Orient et Afrique du Nord, Caraïbes, Europe, Data/Spock/HAL.
+Section close : tous les sujets de cette passe sont écrits.
 
 ### État Afrique centrale (2026-11-26)
 
@@ -384,9 +381,7 @@ Nietzsche, Nussbaum, Minow, Arendt et Levi. Elle est liée à
 `raison-emotion-tropes-fiction` (la structure), sans recouvrement au-dessus du
 seuil.
 
-Reste planifié : l'exception comme idéologie, Asie centrale et Caucase,
-Moyen-Orient et Afrique du Nord, Caraïbes, Europe, Data/Spock/HAL, l'industrie
-du sondage (approfondissement).
+Section close : tous les sujets de cette passe sont écrits.
 
 ### L'élu et l'exception (2026-11-26)
 
@@ -398,8 +393,7 @@ Agamben (2003), Weber (charisme), et cinq œuvres (*Dune*, *Harry Potter*,
 `mythe-genie-creation-collective-merite-responsabilite` sans recouvrement
 au-dessus du seuil.
 
-Reste planifié : Asie centrale et Caucase, Moyen-Orient et Afrique du Nord,
-Caraïbes, Europe, Data/Spock/HAL, l'industrie du sondage (approfondissement).
+Section close : tous les sujets de cette passe sont écrits.
 
 ### Asie centrale et Caucase (2026-11-26)
 
@@ -412,8 +406,7 @@ de velours). Liens vers l'atlas et les notes Asie du Sud et Asie de l'Est.
 Sources : Olcott, Luong, Radnitz, Heathershaw, Cornell, Jones, Suny, Lefteast,
 Wikipédia, Britannica, Journal of Democracy.
 
-Reste planifié : Moyen-Orient et Afrique du Nord, Caraïbes, Europe,
-Data/Spock/HAL, l'industrie du sondage (approfondissement).
+Section close : tous les sujets de cette passe sont écrits.
 
 ### Moyen-Orient et Afrique du Nord (2026-11-26)
 
@@ -426,8 +419,7 @@ Sources : Batatu 1978, Hinnebusch 2001, Waterbury 1983, Roberts 2003,
 Vandewalle 2006, Perkins 2004, Abrahamian 1982, Ahmad 1993, Wikipédia,
 Algeria Confluences.
 
-Reste planifié : Caraïbes, Europe, Data/Spock/HAL, l'industrie du sondage
-(approfondissement).
+Section close : tous les sujets de cette passe sont écrits.
 
 ### Caraïbes (2026-11-26)
 
@@ -440,8 +432,7 @@ Sources : Gott 2004, Thomas 2010, Lundahl 2011, Huber et Stephens 1986,
 Heine 1990, Maingot 1994, Hintzen 1989, Césaire 1950, Wikipédia, Marxists
 Internet Archive, Cambridge University Press.
 
-Reste planifié : Europe, Data/Spock/HAL, l'industrie du sondage
-(approfondissement).
+Section close : tous les sujets de cette passe sont écrits.
 
 ### Europe (2026-11-26)
 
@@ -455,8 +446,7 @@ L'atlas régional est désormais complet : Afrique (Ouest, Centre partiel, Est e
 Australe), Asie (Sud, Sud-Est, Est, Centrale et Caucase), Océanie, Arctique,
 Amérique latine, Moyen-Orient, Caraïbes, Europe.
 
-Reste planifié : Data/Spock/HAL, l'industrie du sondage (approfondissement),
-Gauches d'Afrique centrale par pays.
+Section close : tous les sujets de cette passe sont écrits.
 
 ### Data, Spock, HAL (2026-11-26)
 
@@ -468,8 +458,7 @@ Sources : Turing 1950, Searle 1980, Damasio 1994, Nussbaum 2001, Arendt 1958,
 Descartes 1637, Kubrick et Clarke 1968, *TNG* « The Measure of a Man » (1989) et
 « The Offspring » (1990).
 
-Reste planifié : l'industrie du sondage (approfondissement), Gauches d'Afrique
-centrale par pays.
+Section close : tous les sujets de cette passe sont écrits.
 
 ### Afrique centrale (2026-11-26)
 
@@ -511,6 +500,15 @@ loi 1977, Asher 2016, Bon Pote 2026.
 Le registre de recherche a été remis à zéro : l'entrée Kimura 1983 (ISBN
 978-0-521-23109-1) a été résolue. **Aucun article en attente, aucune recherche
 à reprendre.**
+
+
+### Sujets notés, planifiés (2026-11-28)
+
+| Sujet | Slug | Priorité | Angle |
+| --- | --- | --- | --- |
+| Vote électronique et confiance | `vote-electronique-confiance` | basse | machines à voter, audits, risque, expériences comparées |
+| Référendums et démocratie directe | `referendums-democratie-directe` | basse | initiative citoyenne, seuils, campagnes, effets |
+| Mesurer l'opinion sur les réseaux sociaux | `opinion-en-ligne-reseaux-sociaux` | basse | plateformes, biais, API fermées, sondages en ligne |
 
 ### Conventions citoyennes et tirage au sort (2026-11-26)
 

@@ -17,9 +17,9 @@ This text describes seven cases: Cuba, Haiti, Jamaica, Grenada, Trinidad and Tob
 
 ## 1. Cuba: the revolution and the model
 
-The Cuban revolution of 1959 is the best-known case, and the most misunderstood. **Fidel Castro** overthrows Batista, and the regime defines itself as socialist after the Bay of Pigs invasion in 1961. The Communist Party of Cuba is founded in 1965, and the country nationalises American firms, land and industry.
+The Cuban revolution of 1959 is the best-known case; the most misunderstood. **Fidel Castro** overthrows Batista; the regime defines itself as socialist after the Bay of Pigs invasion in 1961. The Communist Party of Cuba is founded in 1965; the country nationalises American firms, land and industry.
 
-Cuba obtains real results: literacy, health, life expectancy, reduced inequalities. It also obtains dependence on the USSR, a single party, repression of oppositions and a shortage economy. The fall of the USSR in 1991 plunges the country into the "special period", and the reforms of the 2010s slowly open the private economy.
+Cuba obtains real results: literacy, health, life expectancy, reduced inequalities. It also obtains dependence on the USSR, a single party, repression of oppositions and a shortage economy. The fall of the USSR in 1991 plunges the country into the "special period"; the reforms of the 2010s slowly open the private economy.
 
 **Cuba is the case where the left won sovereignty and lost freedom**, and where social gains survived the crisis thanks to a state that controls everything. It is a record, not a model.
 
@@ -37,7 +37,7 @@ Jamaica is the most interesting case of **democratic socialism** in the region. 
 
 The programme is social democratic: redistribution, employment, sovereignty over resources. But the oil crisis, capital flight, IMF opposition and political polarisation defeat him. Manley loses the 1980 election, and Jamaica enters a period of structural adjustment.
 
-**Jamaica shows that a democratic socialism can be elected and defeated**, and that external dependence weighs more than the programme.
+**Jamaica shows that a democratic socialism can be elected and defeated**; that external dependence weighs more than the programme.
 
 ## 4. Grenada: the revolution and the invasion
 
@@ -51,13 +51,13 @@ In October 1983, a faction of the party, led by Bernard Coard, overthrows Bishop
 
 Trinidad and Tobago is governed from 1956 to 1986 by **Eric Williams** and the People's National Movement. Williams is a historian and a nationalist, author of *Capitalism and Slavery* (1944), and his programme is reformist: education, industry, sovereignty over oil.
 
-The country benefits from oil and gas, and develops a middle class and an industry. But rent dependence, corruption and ethnic inequalities (African and Indian) structure politics. **Trinidad is the case of an oil nationalism that was never socialist**, and that produced a limited welfare state.
+The country benefits from oil and gas, and develops a middle class and an industry. But rent dependence, corruption and ethnic inequalities (African and Indian) structure politics. **Trinidad is the case of an oil nationalism that was never socialist**; that produced a limited welfare state.
 
 ## 6. Guyana: Jagan, Burnham and cooperative socialism
 
 Guyana is crossed by the conflict between **Cheddi Jagan**, a Marxist of Indian origin, and **Forbes Burnham**, leader of the People's National Congress, of African origin. After independence in 1966, Burnham governs and proclaims the "Cooperative Republic" in 1970, with a programme of cooperative socialism: nationalisations, cooperatives, control of the economy.
 
-The regime becomes authoritarian, and Guyana grows poorer. Jagan returns to power in 1992 and liberalises the economy. **Guyana shows that cooperative socialism can be an instrument of ethnic power**, and that the colonial division between Indians and Africans weighed more than ideology.
+The regime becomes authoritarian, and Guyana grows poorer. Jagan returns to power in 1992 and liberalises the economy. **Guyana shows that cooperative socialism can be an instrument of ethnic power**; that the colonial division between Indians and Africans weighed more than ideology.
 
 ## 7. Puerto Rico: status before class
 
@@ -65,13 +65,13 @@ Puerto Rico is a particular case: it is not an independent state, it is a territ
 
 The Puerto Rican left is crossed by the **status** question: independence, annexation or the status quo. The Puerto Rican Socialist Party, independence movements and left organisations were repressed, notably by American law and the FBI.
 
-**Puerto Rico shows that a territory can have social policy without sovereignty**, and that the national question absorbs the social question there.
+**Puerto Rico shows that a territory can have social policy without sovereignty**; that the national question absorbs the social question there.
 
 ## 8. French overseas departments: Césaire and independence
 
-Martinique and Guadeloupe have been French departments since 1946. **Aimé Césaire**, poet and politician, theorist of négritude, is mayor of Fort-de-France and deputy, and he defends departmentalisation before criticising it: assimilation brought social rights, but it also destroyed the local economy and left dependence.
+Martinique and Guadeloupe have been French departments since 1946. **Aimé Césaire**, poet and politician, theorist of négritude, is mayor of Fort-de-France and deputy; he defends departmentalisation before criticising it: assimilation brought social rights, but it also destroyed the local economy and left dependence.
 
-Independence and autonomy movements develop from the 1960s, with episodes of repression. **The Antillean left is therefore double: a left of management, integrated into the Republic, and a left of rupture, which demands sovereignty.**
+Independence and autonomy movements develop from the 1960s, with episodes of repression. **The Antillean left is therefore double: a left of management, integrated into the Republic; a left of rupture, which demands sovereignty.**
 
 ## 9. Comparative table
 
@@ -96,17 +96,17 @@ Four traits recur.
 
 **Size as constraint.** A small state has neither the domestic market, the labour force nor the institutions of a large one. Nationalisation is more fragile there, and diversification more difficult.
 
-**Ethnic and racial division.** Guyana, Trinidad, Haiti: the left was crossed by cleavages inherited from plantation and colonisation, and it sometimes reproduced those cleavages instead of overcoming them.
+**Ethnic and racial division.** Guyana, Trinidad, Haiti: the left was crossed by cleavages inherited from plantation and colonisation; it sometimes reproduced those cleavages instead of overcoming them.
 
 ## 11. What this text does not settle
 
 This text does not cover Barbados, Saint Lucia, Dominica, Antigua, Saint Vincent, Belize, the Bahamas, Curaçao and the other Dutch islands, each of which would require its own work. Nor does it deal with the Caribbean diaspora in Europe and the United States, which weighs on economies through remittances and ideas.
 
-It leaves a question open, and it is more interesting than the answer. Why is Cuba the only durable socialist regime in the hemisphere, while the other experiments were defeated or never took off? The answer is not in doctrine. It is in Soviet rent, in repression, and in the geography of a state that could hold because it controlled its territory and its economy.
+It leaves a question open; it is more interesting than the answer. Why is Cuba the only durable socialist regime in the hemisphere, while the other experiments were defeated or never took off? The answer is not in doctrine. It is in Soviet rent, in repression, and in the geography of a state that could hold because it controlled its territory and its economy.
 
 ## Explore in the simulator
 
-A left that wants to redistribute must cost what it proposes, even in a small state. The [federal simulator](/simulateur-federal) allows you to test a tax, a spending or a redistribution, and the [municipal simulator](/simulateur-municipal) takes the question to the scale of a city. [The atlas of lefts](/blog/atlas-gauches-collectivismes-monde) situates the region, and the note on [Latin American lefts](/blog/gauches-latinoamericaines-cycles) allows comparison.
+A left that wants to redistribute must cost what it proposes, even in a small state. The [federal simulator](/simulateur-federal) allows you to test a tax, a spending or a redistribution; the [municipal simulator](/simulateur-municipal) takes the question to the scale of a city. [The atlas of lefts](/blog/atlas-gauches-collectivismes-monde) situates the region; the note on [Latin American lefts](/blog/gauches-latinoamericaines-cycles) allows comparison.
 
 > **Go deeper**: the note [Latin American lefts](/blog/gauches-latinoamericaines-cycles) for the continent, and [The atlas of lefts](/blog/atlas-gauches-collectivismes-monde) for the general map.
 

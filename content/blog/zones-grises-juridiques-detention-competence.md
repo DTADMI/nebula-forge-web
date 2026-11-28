@@ -15,7 +15,7 @@ Un droit s'applique quelque part. Cette évidence géographique a une conséquen
 
 ## 1. Le mécanisme
 
-Trois déplacements suffisent, et ils sont documentés.
+Trois déplacements suffisent ; ils sont documentés.
 
 **Le lieu loué.** Une base militaire détenue en vertu d'un bail n'est pas exactement le territoire national : c'est ce raisonnement qui a servi, pendant des années, à soutenir que les tribunaux états-uniens n'avaient pas compétence pour les personnes détenues à Guantánamo, base louée à Cuba par un traité de 1903 ([Wikipédia](https://en.wikipedia.org/wiki/Guantanamo_Bay_detention_camp) ; [détention arbitraire](https://fr.wikipedia.org/wiki/D%C3%A9tention_arbitraire)).
 
@@ -29,15 +29,15 @@ Le même schéma se retrouve dans les centres de traitement offshore décrits da
 
 Le point le plus instructif n'est pas la pratique, c'est l'**argumentation**. Les avis juridiques rédigés en 2002 par des juristes de l'administration états-unienne ont entrepris de redéfinir les notions de torture et de traitement cruel pour exclure du champ certains procédés d'interrogatoire ([Wikipédia, *Torture Memos*](https://en.wikipedia.org/wiki/Torture_Memos)).
 
-La méthode est reconnaissable, et elle est générale. On ne dit pas « la torture est permise » ; on dit que ce que l'on fait n'est pas de la torture, parce qu'on interprète les mots du texte - seuil de douleur, intention, contrôle. C'est le même travail que celui décrit dans [notre note sur la qualification d'un génocide](/blog/qualifier-genocide-mot-seuil-refus) : la définition décide de l'application, et la définition est écrite par des juristes.
+La méthode est reconnaissable ; elle est générale. On ne dit pas « la torture est permise » ; on dit que ce que l'on fait n'est pas de la torture, parce qu'on interprète les mots du texte - seuil de douleur, intention, contrôle. C'est le même travail que celui décrit dans [notre note sur la qualification d'un génocide](/blog/qualifier-genocide-mot-seuil-refus) : la définition décide de l'application ; la définition est écrite par des juristes.
 
 La Convention contre la torture interdit d'ailleurs explicitement ces montages : elle prohibe le transfert d'une personne vers un lieu où elle risque la torture, ce qui vise à la fois le rendu et les sites secrets ([Wikipédia](https://en.wikipedia.org/wiki/United_Nations_Convention_Against_Torture)). Le contournement porte donc moins sur le fond que sur la compétence.
 
-Cette ingénierie n'est pas une invention récente, et c'est ce qui la rend inquiétante. Antony Anghie a montré que la discipline du droit international s'est construite, dès ses textes fondateurs, sur une distinction entre peuples souverains et peuples jugés incapables de souveraineté : c'est cette grammaire qui a rendu pensables la conquête, le protectorat et le mandat, en installant l'idée qu'un territoire pouvait être gouverné sans être souverain. La zone grise contemporaine hérite de ce vocabulaire : on n'y suspend pas le droit, on y administre des personnes et des lieux à qui l'on conteste la qualité de sujets de droit.
+Cette ingénierie n'est pas une invention récente ; c'est ce qui la rend inquiétante. Antony Anghie a montré que la discipline du droit international s'est construite, dès ses textes fondateurs, sur une distinction entre peuples souverains et peuples jugés incapables de souveraineté : c'est cette grammaire qui a rendu pensables la conquête, le protectorat et le mandat, en installant l'idée qu'un territoire pouvait être gouverné sans être souverain. La zone grise contemporaine hérite de ce vocabulaire : on n'y suspend pas le droit, on y administre des personnes et des lieux à qui l'on conteste la qualité de sujets de droit.
 
-## 3. La riposte du droit, et son calendrier
+## 3. La riposte du droit ; son calendrier
 
-Le droit n'a pas capitulé, mais il a mis du temps, et cette durée est un élément du mécanisme.
+Le droit n'a pas capitulé, mais il a mis du temps ; cette durée est un élément du mécanisme.
 
 **2004.** La Cour suprême états-unienne juge que les tribunaux fédéraux ont compétence pour examiner les recours des personnes détenues à Guantánamo ([Wikipédia, *Rasul v. Bush*](https://en.wikipedia.org/wiki/Rasul_v._Bush)).
 
@@ -45,15 +45,15 @@ Le droit n'a pas capitulé, mais il a mis du temps, et cette durée est un élé
 
 **2008.** La Cour suprême invalide ce retrait : le droit constitutionnel de contester sa détention s'applique y compris hors du territoire national ([Wikipédia, *Boumediene v. Bush*](https://en.wikipedia.org/wiki/Boumediene_v._Bush)).
 
-Il faut lire la séquence pour ce qu'elle est : **il a fallu huit ans** pour que la question de compétence soit tranchée, et des personnes ont été détenues pendant tout ce temps sans qu'aucune juridiction n'ait statué sur leur cas. Le coût du flou juridique n'est pas abstrait : il est mesuré en années.
+Il faut lire la séquence pour ce qu'elle est : **il a fallu huit ans** pour que la question de compétence soit tranchée ; des personnes ont été détenues pendant tout ce temps sans qu'aucune juridiction n'ait statué sur leur cas. Le coût du flou juridique n'est pas abstrait : il est mesuré en années.
 
 ## 4. L'incertitude comme peine
 
-C'est le point que la littérature juridique met en avant, et il est plus important que la question de la torture : une personne dont le sort dépend d'une compétence non tranchée **ne sait pas quand elle sortira, ni pourquoi elle est là, ni ce qu'on attend d'elle**. Une détention sans terme et sans chef d'accusation n'est pas seulement une privation de liberté : c'est une **peine appliquée avant tout jugement**, et une peine dont l'intensité tient à l'ignorance.
+C'est le point que la littérature juridique met en avant ; il est plus important que la question de la torture : une personne dont le sort dépend d'une compétence non tranchée **ne sait pas quand elle sortira, ni pourquoi elle est là, ni ce qu'on attend d'elle**. Une détention sans terme et sans chef d'accusation n'est pas seulement une privation de liberté : c'est une **peine appliquée avant tout jugement** ; une peine dont l'intensité tient à l'ignorance.
 
 Nous avons rencontré la même mécanique dans [notre note sur le droit d'asile](/blog/droit-asile-invention-politique-definition) : une zone grise juridique qui dure produit, en pratique, l'effet d'une sanction - et une sanction qui n'a pas besoin d'être écrite dans une loi.
 
-Il y a aussi une économie de la zone grise, et elle est rarement dite. Dans les systèmes pénitentiaires ordinaires, la détention est associée à du travail, souvent mal payé et parfois obligatoire : le treizième amendement de la constitution états-unienne l'autorise explicitement en tant que peine, en exceptant du texte « la servitude involontaire » le cas d'une personne dûment condamnée. Michelle Alexander a décrit comment ce dispositif a produit, après la déségrégation, une population contrôlée par le pénal plutôt que par la loi électorale. L'argument matérialiste n'est pas que la prison enrichisse quelqu'un : il est que la zone grise **déplace des personnes** d'un régime de droits vers un régime de gestion, et que ce déplacement a un coût, un bénéficiaire et une comptabilité.
+Il y a aussi une économie de la zone grise ; elle est rarement dite. Dans les systèmes pénitentiaires ordinaires, la détention est associée à du travail, souvent mal payé et parfois obligatoire : le treizième amendement de la constitution états-unienne l'autorise explicitement en tant que peine, en exceptant du texte « la servitude involontaire » le cas d'une personne dûment condamnée. Michelle Alexander a décrit comment ce dispositif a produit, après la déségrégation, une population contrôlée par le pénal plutôt que par la loi électorale. L'argument matérialiste n'est pas que la prison enrichisse quelqu'un : il est que la zone grise **déplace des personnes** d'un régime de droits vers un régime de gestion, et que ce déplacement a un coût, un bénéficiaire et une comptabilité.
 
 ## 5. Les garde-fous qui existent
 
@@ -68,20 +68,20 @@ Ces instruments ne sont pas automatiques : ils exigent un requérant, un avocat,
 
 ## 6. Ce qui se mesure
 
-- La **durée** de détention sans inculpation ni jugement, et la durée moyenne des recours.
-- Le **nombre de personnes** détenues hors du droit commun, et le nombre de celles **blanchies sans être libérées**.
+- La **durée** de détention sans inculpation ni jugement ; la durée moyenne des recours.
+- Le **nombre de personnes** détenues hors du droit commun ; le nombre de celles **blanchies sans être libérées**.
 - L'**existence et l'effectivité d'un recours** : accès à un avocat, à un juge, à une décision motivée.
 - Le **coût public par personne détenue**, souvent hors de proportion avec le droit commun pénitentiaire.
-- Le **nombre de transferts** vers des États tiers, et les garanties diplomatiques obtenues en échange.
+- Le **nombre de transferts** vers des États tiers ; les garanties diplomatiques obtenues en échange.
 - Le **degré de publication** : un dispositif non documenté ne peut pas être contesté, ce qui est précisément son intérêt.
 
 > **Approfondir : la compétence est le champ de bataille, pas la règle**
 >
-> Dans presque tous ces dossiers, la question débattue n'est pas « cette pratique est-elle cruelle ? », mais « **quel juge, s'il en est un, peut en connaître ?** ». C'est ce déplacement qui rend le débat frustrant pour le public, et efficace pour l'administration : on peut reconnaître un principe et organiser l'absence de juridiction. Deux conséquences en découlent, et elles valent bien au-delà du sujet. Premièrement, une garantie juridique n'existe que si elle est **accompagnée d'un tribunal accessible** : une interdiction sans juge compétent est une déclaration. Deuxièmement, le contrôle de la détention est le test le plus sensible d'un système juridique, parce qu'il s'exerce contre l'État lui-même, dans une situation où l'État détient à la fois le pouvoir et l'information. C'est exactement la raison pour laquelle les systèmes qui protègent limitent la **durée** de la garde et imposent une comparution rapide : le premier remède n'est pas la bienveillance, c'est un **délai**.
+> Dans presque tous ces dossiers, la question débattue n'est pas « cette pratique est-elle cruelle ? », mais « **quel juge, s'il en est un, peut en connaître ?** ». C'est ce déplacement qui rend le débat frustrant pour le public, et efficace pour l'administration : on peut reconnaître un principe et organiser l'absence de juridiction. Deux conséquences en découlent ; elles valent bien au-delà du sujet. Premièrement, une garantie juridique n'existe que si elle est **accompagnée d'un tribunal accessible** : une interdiction sans juge compétent est une déclaration. Deuxièmement, le contrôle de la détention est le test le plus sensible d'un système juridique, parce qu'il s'exerce contre l'État lui-même, dans une situation où l'État détient à la fois le pouvoir et l'information. C'est exactement la raison pour laquelle les systèmes qui protègent limitent la **durée** de la garde et imposent une comparution rapide : le premier remède n'est pas la bienveillance, c'est un **délai**.
 
 ## Explorez dans le simulateur
 
-Délais, recours, coût par personne détenue : ce sont des paramètres, et ils se modélisent. Notre [simulateur fédéral](/simulateur-federal) rend ces effets visibles, plutôt que de laisser le débat aux principes.
+Délais, recours, coût par personne détenue : ce sont des paramètres ; ils se modélisent. Notre [simulateur fédéral](/simulateur-federal) rend ces effets visibles, plutôt que de laisser le débat aux principes.
 
 > **Pour aller plus loin**
 >

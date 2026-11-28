@@ -17,7 +17,7 @@ Ce texte décrit sept cas : Égypte, Algérie, Syrie et Irak (le Baas), Libye, T
 
 ## 1. L'Égypte : Nasser et le socialisme arabe
 
-En juillet 1952, les **Officiers libres** renversent la monarchie égyptienne. **Gamal Abdel Nasser** prend la tête du régime, et il devient la figure du **socialisme arabe** : nationalisation du canal de Suez en juillet 1956, réforme agraire, industrialisation, parti unique (l'Union socialiste arabe, fondée en 1962).
+En juillet 1952, les **Officiers libres** renversent la monarchie égyptienne. **Gamal Abdel Nasser** prend la tête du régime ; il devient la figure du **socialisme arabe** : nationalisation du canal de Suez en juillet 1956, réforme agraire, industrialisation, parti unique (l'Union socialiste arabe, fondée en 1962).
 
 Le nassérisme est un projet de **dignité nationale** avant d'être un projet de classe. Il nationalise pour soustraire les ressources à l'ancienne puissance coloniale, il distribue des terres aux paysans, il construit des écoles et des usines. Il réprime aussi les communistes, les Frères musulmans et toute opposition organisée.
 
@@ -27,7 +27,7 @@ Après la défaite de 1967 et la mort de Nasser en 1970, **Anouar el-Sadate** ou
 
 ## 2. L'Algérie : le FLN, Boumediene et la rente
 
-Le **Front de libération nationale** mène la guerre d'indépendance, et l'Algérie devient indépendante en 1962. **Houari Boumediene** prend le pouvoir en 1965 et construit un « socialisme algérien » : nationalisation des mines et des banques, **nationalisation des hydrocarbures le 24 février 1971**, industrialisation lourde, réforme agraire.
+Le **Front de libération nationale** mène la guerre d'indépendance ; l'Algérie devient indépendante en 1962. **Houari Boumediene** prend le pouvoir en 1965 et construit un « socialisme algérien » : nationalisation des mines et des banques, **nationalisation des hydrocarbures le 24 février 1971**, industrialisation lourde, réforme agraire.
 
 La rente pétrolière finance l'école, la santé et l'industrie. Mais elle finance aussi un **parti-État** qui confisque la parole politique. Après la mort de Boumediene en 1978, le pays libéralise lentement, puis entre dans la guerre civile des années 1990 après l'arrêt du processus électoral de 1991.
 
@@ -45,9 +45,9 @@ Le Baas est un cas où le mot « socialisme » a survécu sans la gauche. Le par
 
 **Mouammar Kadhafi** renverse la monarchie en 1969 et construit un régime original, la **Jamahiriya** (« État des masses »), proclamée en 1977. Il nationalise le pétrole, distribue des logements et des services, et théorise une « troisième théorie universelle » qui se veut au-delà du capitalisme et du socialisme.
 
-Le régime est populiste, anti-impérialiste et répressif. Il finance des mouvements de libération et des groupes armés, et il réprime toute opposition, y compris les islamistes. La chute de Kadhafi en 2011 ouvre une guerre civile dont le pays ne s'est pas remis.
+Le régime est populiste, anti-impérialiste et répressif. Il finance des mouvements de libération et des groupes armés ; il réprime toute opposition, y compris les islamistes. La chute de Kadhafi en 2011 ouvre une guerre civile dont le pays ne s'est pas remis.
 
-**La Libye est le cas extrême du socialisme de rente** : l'État distribue le pétrole sans construire d'institutions, et il s'effondre avec son dictateur.
+**La Libye est le cas extrême du socialisme de rente** : l'État distribue le pétrole sans construire d'institutions ; il s'effondre avec son dictateur.
 
 ## 5. La Tunisie : Bourguiba, l'UGTT et la social-démocratie
 
@@ -55,7 +55,7 @@ La Tunisie est le cas le plus proche d'une **social-démocratie** arabe. **Habib
 
 La **UGTT**, fondée en 1946, est une centrale syndicale puissante, qui a participé à l'indépendance et qui a ensuite négocié avec l'État. Cette alliance entre un parti modernisateur et un syndicat fort a produit un modèle social, mais aussi un autoritarisme qui a duré.
 
-En 1987, **Zine el-Abidine Ben Ali** renverse Bourguiba, et la révolution de 2011 met fin à son régime. La Tunisie est depuis le seul pays de la région à avoir connu une transition démocratique, fragile mais réelle.
+En 1987, **Zine el-Abidine Ben Ali** renverse Bourguiba ; la révolution de 2011 met fin à son régime. La Tunisie est depuis le seul pays de la région à avoir connu une transition démocratique, fragile mais réelle.
 
 **La Tunisie montre qu'une gauche sociale peut exister sans parti de gauche fort**, portée par un syndicat et une administration modernisatrice.
 
@@ -65,13 +65,13 @@ Au Maroc, la gauche s'est construite dans l'opposition à la monarchie. L'**Unio
 
 **Mehdi Ben Barka**, figure de la gauche marocaine et tiers-mondiste, est enlevé à Paris en 1965 et disparaît. Cet assassinat marque durablement la gauche marocaine, qui reste une opposition légale mais encadrée.
 
-L'USFP a participé à des gouvernements d'alternance à partir de 1998, sans transformer la monarchie en démocratie parlementaire. **La gauche marocaine a échangé une partie de sa radicalité contre une place dans le système**, et elle a perdu une partie de sa base.
+L'USFP a participé à des gouvernements d'alternance à partir de 1998, sans transformer la monarchie en démocratie parlementaire. **La gauche marocaine a échangé une partie de sa radicalité contre une place dans le système** ; elle a perdu une partie de sa base.
 
 ## 7. L'Iran : Mossadegh, le Tudeh et 1979
 
 L'Iran a connu une expérience de gauche nationaliste avec **Mohammad Mossadegh**, qui nationalise le pétrole en 1951 et est renversé par un coup d'État organisé par la CIA et le MI6 en 1953. Le **parti Tudeh**, communiste, est ensuite réprimé.
 
-La révolution de 1979 renverse le chah, et elle est portée par une coalition d'islamistes, de gauche et de libéraux. Les islamistes prennent le pouvoir, et la gauche est éliminée : le Tudeh est interdit, les organisations de gauche sont réprimées, et beaucoup de leurs militants sont exécutés.
+La révolution de 1979 renverse le chah ; elle est portée par une coalition d'islamistes, de gauche et de libéraux. Les islamistes prennent le pouvoir ; la gauche est éliminée : le Tudeh est interdit, les organisations de gauche sont réprimées, et beaucoup de leurs militants sont exécutés.
 
 **L'Iran est le cas où une révolution a été confisquée par une faction**, et où la gauche a payé le prix de l'alliance avec les islamistes.
 
@@ -101,7 +101,7 @@ Le pays a connu des coups d'État militaires (1960, 1971, 1980), une crise écon
 
 Quatre traits reviennent.
 
-**Le nationalisme avant la classe.** La gauche arabe a d'abord été anticoloniale, et elle a subordonné la question sociale à la question nationale. Cela lui a donné sa légitimité, et cela l'a empêchée de penser les inégalités internes.
+**Le nationalisme avant la classe.** La gauche arabe a d'abord été anticoloniale ; elle a subordonné la question sociale à la question nationale. Cela lui a donné sa légitimité, et cela l'a empêchée de penser les inégalités internes.
 
 **L'État comme instrument.** Nationaliser, planifier, distribuer : la gauche a fait de l'État le principal agent du changement. Quand l'État a été confisqué par un dictateur ou une faction, la gauche a perdu son instrument et sa base.
 
@@ -113,11 +113,11 @@ Quatre traits reviennent.
 
 Ce texte ne couvre pas Israël, la Jordanie, le Liban, le Yémen, les Émirats et l'Arabie saoudite, qui demanderaient chacun un travail. Il ne traite pas non plus les mouvements kurdes, les Printemps arabes de 2011 dans leur détail, ni les gauches diasporiques.
 
-Il laisse une question ouverte, et elle est plus intéressante que la réponse. Pourquoi la gauche arabe, qui a nationalisé les ressources et distribué des services, n'a-t-elle pas produit de démocratie sociale durable ? La réponse n'est pas dans la culture. Elle est dans la rente, dans l'armée et dans l'absence de contre-pouvoirs organisés.
+Il laisse une question ouverte ; elle est plus intéressante que la réponse. Pourquoi la gauche arabe, qui a nationalisé les ressources et distribué des services, n'a-t-elle pas produit de démocratie sociale durable ? La réponse n'est pas dans la culture. Elle est dans la rente, dans l'armée et dans l'absence de contre-pouvoirs organisés.
 
 ## Explorez dans le simulateur
 
-Une gauche qui veut redistribuer doit chiffrer ce qu'elle propose, même dans une économie de rente. Le [simulateur fédéral](/simulateur-federal) permet de tester un impôt, une dépense ou une redistribution, et le [simulateur municipal](/simulateur-municipal) reprend la question à l'échelle d'une ville. L'[atlas des gauches](/blog/atlas-gauches-collectivismes-monde) situe la région, et la note sur [les gauches africaines](/blog/gauches-africaines-independance-socialisme) permet la comparaison.
+Une gauche qui veut redistribuer doit chiffrer ce qu'elle propose, même dans une économie de rente. Le [simulateur fédéral](/simulateur-federal) permet de tester un impôt, une dépense ou une redistribution ; le [simulateur municipal](/simulateur-municipal) reprend la question à l'échelle d'une ville. L'[atlas des gauches](/blog/atlas-gauches-collectivismes-monde) situe la région ; la note sur [les gauches africaines](/blog/gauches-africaines-independance-socialisme) permet la comparaison.
 
 > **Approfondir** : la note [L'atlas des gauches](/blog/atlas-gauches-collectivismes-monde) pour la carte générale, et [Les gauches africaines](/blog/gauches-africaines-independance-socialisme) pour le voisinage du Maghreb.
 

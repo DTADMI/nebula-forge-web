@@ -3,15 +3,15 @@ id: gauche-camerounaise-upc-independance
 order: 232
 title: "The Cameroonian left: the UPC, the forgotten war and the njangi"
 titleEn: "The Cameroonian left: the UPC, the forgotten war and the njangi"
-excerpt: "The Union of the Peoples of Cameroon is founded in 1948, banned in 1955, and its war kills tens of thousands. Its legacy is disputed, and Cameroonian collectivism goes through tontines as much as through parties."
-excerptEn: "The Union of the Peoples of Cameroon is founded in 1948, banned in 1955, and its war kills tens of thousands. Its legacy is disputed, and Cameroonian collectivism goes through tontines as much as through parties."
+excerpt: "The Union of the Peoples of Cameroon is founded in 1948, banned in 1955; its war kills tens of thousands. Its legacy is disputed, and Cameroonian collectivism goes through tontines as much as through parties."
+excerptEn: "The Union of the Peoples of Cameroon is founded in 1948, banned in 1955; its war kills tens of thousands. Its legacy is disputed, and Cameroonian collectivism goes through tontines as much as through parties."
 category: Société
 date: 2026-11-26
 status: published
 slug: gauche-camerounaise-upc-independance
 ---
 
-In April 1948, a group of Cameroonian activists founds the Union of the Peoples of Cameroon in Douala. The territory is under French trusteeship, and political life is tightly controlled. In 1955, the UPC is banned, and its leaders go underground. The war that follows kills tens of thousands, and it is almost forgotten today.
+In April 1948, a group of Cameroonian activists founds the Union of the Peoples of Cameroon in Douala. The territory is under French trusteeship, and political life is tightly controlled. In 1955, the UPC is banned; its leaders go underground. The war that follows kills tens of thousands; it is almost forgotten today.
 
 That is where the history of the Cameroonian left begins.
 
@@ -19,17 +19,17 @@ That is where the history of the Cameroonian left begins.
 
 The UPC is not a communist party in the strict sense. It is anti-colonial, pan-African, and demands immediate independence and the reunification of the two Cameroons, French and British.
 
-It relies on unions, urban ethnic associations and merchant networks. Its leader, Ruben Um Nyobé, is a former civil servant turned organiser, and he theorises an independence that would not be a simple transfer of power.
+It relies on unions, urban ethnic associations and merchant networks. Its leader, Ruben Um Nyobé, is a former civil servant turned organiser; he theorises an independence that would not be a simple transfer of power.
 
 In 1955, after a series of repressed demonstrations, the French administration bans the UPC and several linked organisations. Leaders move to armed struggle, and war begins in the south of the country, then spreads.
 
 ## 2. Um Nyobé and the forgotten war
 
-Um Nyobé is killed by the French army on 13 September 1958, in the Sanaga-Maritime region. His death is presented as a military victory, and it leaves the UPC without unified leadership.
+Um Nyobé is killed by the French army on 13 September 1958, in the Sanaga-Maritime region. His death is presented as a military victory; it leaves the UPC without unified leadership.
 
 The war continues after independence in 1960, and is waged by divided maquis. It kills tens of thousands, and is officially ended in the early 1970s. It has never received official recognition, and historians work on incomplete archives.
 
-This silence is political. To recognise the war is to recognise that Cameroonian independence was built against a national movement, and that the postcolonial state inherited a founding violence.
+This silence is political. To recognise the war is to recognise that Cameroonian independence was built against a national movement; that the postcolonial state inherited a founding violence.
 
 ## 3. Ahidjo and independence
 
@@ -45,7 +45,7 @@ Ahidjo's regime is a single-party regime, with an assembly, controlled unions an
 
 In 1982, Paul Biya succeeds Ahidjo, and faces a coup attempt in 1984. He maintains the single party until 1990, when social pressure and international conditionalities force an opening.
 
-The "bipartism" of 1990 is a controlled opening: the Cameroon People's Democratic Movement keeps power, and the opposition is authorised but fragmented. The 1992 elections are contested, and Biya remains in power.
+The "bipartism" of 1990 is a controlled opening: the Cameroon People's Democratic Movement keeps power; the opposition is authorised but fragmented. The 1992 elections are contested, and Biya remains in power.
 
 ## 5. The Anglophone crisis
 
@@ -77,9 +77,9 @@ The diaspora plays a growing role, with collectives that fund projects and press
 
 ## 8. What remains of the UPC
 
-The UPC has become a symbol, and its legacy is disputed. Some insist on its anti-colonialism, others on its divisions and its violence.
+The UPC has become a symbol; its legacy is disputed. Some insist on its anti-colonialism, others on its divisions and its violence.
 
-What remains is an idea: independence is not a transfer of sovereignty, it is a conquest, and it can be confiscated. And that may be the most useful lesson for a Cameroonian left that must think the social question and the national question together.
+What remains is an idea: independence is not a transfer of sovereignty, it is a conquest; it can be confiscated. And that may be the most useful lesson for a Cameroonian left that must think the social question and the national question together.
 
 ## 9. A reading grid
 
@@ -115,7 +115,7 @@ One question remains open. If Cameroonian collectivism goes through tontines and
 >
 > A tontine is a social contract as much as a financial one. It works because members know each other, because reputation is an asset, and because social sanction is real.
 >
-> It has limits: it is vulnerable to crises, it excludes those without regular income, and it can reproduce inequalities. But it shows that popular finance can exist without a bank, and that trust is an institution.
+> It has limits: it is vulnerable to crises, it excludes those without regular income; it can reproduce inequalities. But it shows that popular finance can exist without a bank; that trust is an institution.
 >
 > **Further reading**
 >

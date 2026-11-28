@@ -21,7 +21,7 @@ Gabon is the clearest case of an **oil rent turned into a dynasty**. **Omar Bong
 
 The Gabonese left has existed, in unions, student movements and the opposition, but it never reached power. The ruling Gabonese Democratic Party claimed "progress" and distributed the rent through public jobs and infrastructure.
 
-**Gabon shows that an oil rent can buy social peace and finance a dynastic regime**, and that the left, without a solid workers' base, remains an opposition of testimony.
+**Gabon shows that an oil rent can buy social peace and finance a dynastic regime**; that the left, without a solid workers' base, remains an opposition of testimony.
 
 ## 2. Chad: Tombalbaye, Habré, Déby
 
@@ -35,7 +35,7 @@ The Chadian left was a liberation left, then an opposition in exile. **Chad is t
 
 The Central African Republic is the most chaotic case. **Jean-Bedel Bokassa** takes power in 1966, proclaims himself emperor in 1976, and is overthrown in 1979. After a series of military regimes, **Ange-Félix Patassé** is elected in 1993, then overthrown by **François Bozizé** in 2003.
 
-Bozizé is overthrown in 2013 by the **Séléka**, a rebel coalition, and the country enters a civil war. **Faustin-Archange Touadéra** is elected in 2016, in a country where the state controls only part of the territory.
+Bozizé is overthrown in 2013 by the **Séléka**, a rebel coalition; the country enters a civil war. **Faustin-Archange Touadéra** is elected in 2016, in a country where the state controls only part of the territory.
 
 **The CAR is the case where the left never had a state**, and where the social question is absorbed by security and patronage networks.
 
@@ -61,7 +61,7 @@ Congo-Brazzaville is the case where the left explicitly claimed Marxism-Leninism
 
 **Marien Ngouabi** overthrows him in 1968, proclaims the People's Republic of the Congo in 1969, and founds the **Congolese Labour Party**, Marxist-Leninist. He is assassinated in 1977. After a brief transition, **Denis Sassou-Nguesso** takes power in 1979, and has ruled, with an interruption from 1992 to 1997, ever since.
 
-The civil war of 1997, and the conflicts of the 1990s, ravaged the country. **Congo-Brazzaville is the case where the left lasted by changing doctrine**, from Marxism-Leninism to the market economy, without changing leader.
+The civil war of 1997; the conflicts of the 1990s, ravaged the country. **Congo-Brazzaville is the case where the left lasted by changing doctrine**, from Marxism-Leninism to the market economy, without changing leader.
 
 ## 7. Comparative table
 
@@ -80,21 +80,21 @@ Four traits recur.
 
 **Rent before class.** Oil, diamonds, timber, aid: wealth comes from outside, and is distributed by a clan or an army. The left has no fiscal base to organise, hence no social base to build.
 
-**The party-state as form.** Almost everywhere, the left merged with the state, and the state with a man. The single party, the dominant party or the dynasty are the same forms, with different names.
+**The party-state as form.** Almost everywhere, the left merged with the state; the state with a man. The single party, the dominant party or the dynasty are the same forms, with different names.
 
 **The army as arbiter.** Coups are the normal mode of succession. The left never managed to submit the army to civilian power, except in São Tomé, where the army is weak.
 
-**State fragmentation.** The CAR and the DRC show that the state can fail to control its territory, and that the left, in that case, does not even have an institution to conquer.
+**State fragmentation.** The CAR and the DRC show that the state can fail to control its territory; that the left, in that case, does not even have an institution to conquer.
 
 ## 9. What this text does not settle
 
 This text does not cover the **DRC** or **Cameroon**, which have their notes, nor **Burundi** and **Rwanda**, which belong to another history, nor wars and armed movements in detail.
 
-It leaves a question open, and it is more interesting than the answer. Why is São Tomé and Príncipe the only country in the region to have turned a liberation socialism into an electoral democracy? The answer is not in doctrine. It is in size, in the weakness of rent, and in the absence of an army able to seize power.
+It leaves a question open; it is more interesting than the answer. Why is São Tomé and Príncipe the only country in the region to have turned a liberation socialism into an electoral democracy? The answer is not in doctrine. It is in size, in the weakness of rent, and in the absence of an army able to seize power.
 
 ## Explore in the simulator
 
-A left that wants to redistribute must cost what it proposes, even in a rentier economy. The [federal simulator](/simulateur-federal) allows you to test a tax, a spending or a redistribution, and the [municipal simulator](/simulateur-municipal) takes the question to the scale of a city. The note on [African lefts](/blog/gauches-africaines-independance-socialisme) gives the continental frame, and the one on [Congo](/blog/gauche-congolaise-lumumba-mobutu) and [Cameroon](/blog/gauche-camerounaise-upc-independance) complete the region.
+A left that wants to redistribute must cost what it proposes, even in a rentier economy. The [federal simulator](/simulateur-federal) allows you to test a tax, a spending or a redistribution; the [municipal simulator](/simulateur-municipal) takes the question to the scale of a city. The note on [African lefts](/blog/gauches-africaines-independance-socialisme) gives the continental frame; the one on [Congo](/blog/gauche-congolaise-lumumba-mobutu) and [Cameroon](/blog/gauche-camerounaise-upc-independance) complete the region.
 
 > **Go deeper**: the note [African lefts](/blog/gauches-africaines-independance-socialisme) for the continental frame, and [The Congolese left](/blog/gauche-congolaise-lumumba-mobutu) for the DRC.
 

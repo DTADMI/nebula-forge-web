@@ -11,47 +11,47 @@ status: published
 slug: gauche-congolaise-lumumba-mobutu
 ---
 
-Le 30 juin 1960, à Léopoldville, le roi des Belges prononce un discours qui célèbre l'œuvre coloniale. Patrice Lumumba lui répond sans ménagement : la colonisation n'a pas été une œuvre, elle a été une spoliation, et l'indépendance est une réparation. Le discours est retransmis, la salle se lève, et le Premier ministre vient de se faire des ennemis définitifs.
+Le 30 juin 1960, à Léopoldville, le roi des Belges prononce un discours qui célèbre l'œuvre coloniale. Patrice Lumumba lui répond sans ménagement : la colonisation n'a pas été une œuvre, elle a été une spoliation ; l'indépendance est une réparation. Le discours est retransmis, la salle se lève ; le Premier ministre vient de se faire des ennemis définitifs.
 
-Sept mois plus tard, il est mort, assassiné avec deux compagnons, et son corps n'a jamais été retrouvé. La gauche congolaise naît de ce discours et de ce meurtre, et elle n'a jamais cessé de négocier avec les deux.
+Sept mois plus tard, il est mort, assassiné avec deux compagnons ; son corps n'a jamais été retrouvé. La gauche congolaise naît de ce discours et de ce meurtre ; elle n'a jamais cessé de négocier avec les deux.
 
 ## 1. Le MNC et l'indépendance
 
-Le Mouvement national congolais est fondé en 1958, dans un pays où la colonisation belge a interdit toute vie politique aux Congolais. Il rassemble des évolués, des syndicalistes et des notables, et il demande l'indépendance immédiate, ce qui le distingue des partis qui négocient une émancipation graduelle.
+Le Mouvement national congolais est fondé en 1958, dans un pays où la colonisation belge a interdit toute vie politique aux Congolais. Il rassemble des évolués, des syndicalistes et des notables ; il demande l'indépendance immédiate, ce qui le distingue des partis qui négocient une émancipation graduelle.
 
-Lumumba est un orateur, un ancien employé des postes et un ancien prisonnier. Il n'est pas marxiste au sens doctrinal, mais il est anti-impérialiste, panafricain, et il croit à un État planificateur qui redistribue les richesses du pays.
+Lumumba est un orateur, un ancien employé des postes et un ancien prisonnier. Il n'est pas marxiste au sens doctrinal, mais il est anti-impérialiste, panafricain ; il croit à un État planificateur qui redistribue les richesses du pays.
 
-Aux élections de mai 1960, le MNC arrive en tête, et Lumumba forme un gouvernement de coalition. Le pays devient indépendant le 30 juin, et il est immédiatement confronté à trois crises : la mutinerie de l'armée, la sécession du Katanga, et l'intervention belge.
+Aux élections de mai 1960, le MNC arrive en tête, et Lumumba forme un gouvernement de coalition. Le pays devient indépendant le 30 juin ; il est immédiatement confronté à trois crises : la mutinerie de l'armée, la sécession du Katanga ; l'intervention belge.
 
 ## 2. Sécession et guerre froide
 
-Le Katanga, province minière, proclame son indépendance en juillet 1960 avec l'appui de la Belgique et des sociétés minières. Le Sud-Kasaï fait de même. Lumumba demande l'aide des Nations unies, et il obtient une force d'interposition qui ne rétablit pas l'ordre.
+Le Katanga, province minière, proclame son indépendance en juillet 1960 avec l'appui de la Belgique et des sociétés minières. Le Sud-Kasaï fait de même. Lumumba demande l'aide des Nations unies ; il obtient une force d'interposition qui ne rétablit pas l'ordre.
 
-Il se tourne alors vers l'Union soviétique, ce qui donne à Washington un argument pour le considérer comme un danger. En septembre 1960, il est renversé par un coup d'État militaire soutenu par les États-Unis et la Belgique, et il est arrêté. Il est transféré au Katanga et assassiné le 17 janvier 1961.
+Il se tourne alors vers l'Union soviétique, ce qui donne à Washington un argument pour le considérer comme un danger. En septembre 1960, il est renversé par un coup d'État militaire soutenu par les États-Unis et la Belgique ; il est arrêté. Il est transféré au Katanga et assassiné le 17 janvier 1961.
 
-Le meurtre est un turning point. Il révèle que la souveraineté d'un pays africain peut être annulée par une coalition d'intérêts extérieurs, et il fournit à la gauche du continent un martyr et un argument.
+Le meurtre est un turning point. Il révèle que la souveraineté d'un pays africain peut être annulée par une coalition d'intérêts extérieurs ; il fournit à la gauche du continent un martyr et un argument.
 
 ## 3. Mobutu, l'authenticité et le parti-État
 
-Joseph-Désiré Mobutu prend le pouvoir en 1965, avec l'appui des États-Unis, et il gouverne jusqu'en 1997. Il crée un parti unique, le Mouvement populaire de la révolution, et il impose une doctrine : l'« authenticité », qui consiste à rejeter les modèles étrangers et à valoriser les traditions congolaises.
+Joseph-Désiré Mobutu prend le pouvoir en 1965, avec l'appui des États-Unis ; il gouverne jusqu'en 1997. Il crée un parti unique, le Mouvement populaire de la révolution ; il impose une doctrine : l'« authenticité », qui consiste à rejeter les modèles étrangers et à valoriser les traditions congolaises.
 
-L'authenticité a un versant culturel, avec le changement des noms (Léopoldville devient Kinshasa, le pays devient le Zaïre), et un versant politique, avec la confiscation de la souveraineté par un homme et son clan. Mobutu nationalise les entreprises étrangères en 1973, puis il les rend aux propriétaires quand l'économie s'effondre.
+L'authenticité a un versant culturel, avec le changement des noms (Léopoldville devient Kinshasa, le pays devient le Zaïre) ; un versant politique, avec la confiscation de la souveraineté par un homme et son clan. Mobutu nationalise les entreprises étrangères en 1973, puis il les rend aux propriétaires quand l'économie s'effondre.
 
-Le régime est un cas d'école de la « politique du ventre » : le pouvoir se maintient par la distribution de ressources aux clientèles, et l'État se vide de sa capacité administrative. La dette augmente, les infrastructures se dégradent, et l'armée devient un acteur économique.
+Le régime est un cas d'école de la « politique du ventre » : le pouvoir se maintient par la distribution de ressources aux clientèles ; l'État se vide de sa capacité administrative. La dette augmente, les infrastructures se dégradent ; l'armée devient un acteur économique.
 
 ## 4. La transition confisquée
 
-En 1990, le discours de La Baule conditionne l'aide française à la démocratisation, et Mobutu autorise le multipartisme. Une Conférence nationale souveraine s'ouvre en 1991, et elle est présidée par Mgr Laurent Monsengwo. Elle tente de construire une transition démocratique, et elle est bloquée par le président, qui conserve l'essentiel du pouvoir.
+En 1990, le discours de La Baule conditionne l'aide française à la démocratisation, et Mobutu autorise le multipartisme. Une Conférence nationale souveraine s'ouvre en 1991 ; elle est présidée par Mgr Laurent Monsengwo. Elle tente de construire une transition démocratique ; elle est bloquée par le président, qui conserve l'essentiel du pouvoir.
 
-Étienne Tshisekedi, figure de l'opposition, devient le symbole de cette transition confisquée. Le pays est au bord de l'effondrement, et la chute du mur de Berlin prive Mobutu de ses appuis.
+Étienne Tshisekedi, figure de l'opposition, devient le symbole de cette transition confisquée. Le pays est au bord de l'effondrement ; la chute du mur de Berlin prive Mobutu de ses appuis.
 
 En 1996, une coalition régionale soutenue par le Rwanda et l'Ouganda lance une offensive, et Laurent-Désiré Kabila entre à Kinshasa en mai 1997. Mobutu meurt en exil quelques mois plus tard.
 
 ## 5. Les Kabila et la rente
 
-Laurent-Désiré Kabila gouverne jusqu'à son assassinat en 2001. Son fils Joseph lui succède, et il organise les élections de 2006, les premières depuis 1965. Il gouverne jusqu'en 2019, et il est remplacé par Félix Tshisekedi après une élection contestée.
+Laurent-Désiré Kabila gouverne jusqu'à son assassinat en 2001. Son fils Joseph lui succède ; il organise les élections de 2006, les premières depuis 1965. Il gouverne jusqu'en 2019 ; il est remplacé par Félix Tshisekedi après une élection contestée.
 
-La période est marquée par deux guerres (1996-1997 et 1998-2003), qui impliquent plusieurs pays africains et font des millions de morts, et par l'exploitation des minerais dans l'Est. Le pays est un cas d'école de la « malédiction des ressources » : le cobalt, le coltan et l'or financent des groupes armés, et l'État ne contrôle qu'une partie de son territoire.
+La période est marquée par deux guerres (1996-1997 et 1998-2003), qui impliquent plusieurs pays africains et font des millions de morts, et par l'exploitation des minerais dans l'Est. Le pays est un cas d'école de la « malédiction des ressources » : le cobalt, le coltan et l'or financent des groupes armés ; l'État ne contrôle qu'une partie de son territoire.
 
 Tshisekedi est réélu en 2023, dans un scrutin contesté par l'opposition. La question de la gouvernance minière, de la corruption et de la sécurité dans l'Est reste centrale.
 
@@ -59,13 +59,13 @@ Tshisekedi est réélu en 2023, dans un scrutin contesté par l'opposition. La q
 
 La gauche congolaise ne se réduit pas aux partis. Elle a une histoire collective qui passe par d'autres institutions.
 
-Les **tontines**, appelées likelemba, sont une institution financière populaire. Elles permettent d'épargner sans banque, de financer un mariage, un deuil ou un petit commerce, et elles reposent sur la confiance et la réputation.
+Les **tontines**, appelées likelemba, sont une institution financière populaire. Elles permettent d'épargner sans banque, de financer un mariage, un deuil ou un petit commerce ; elles reposent sur la confiance et la réputation.
 
-Les **coopératives agricoles** ont été encouragées par l'État, puis abandonnées, puis relancées par les ONG. Elles permettent de vendre le café, le cacao ou le riz en groupe, et elles sont fragiles parce qu'elles dépendent des subventions et des circuits de commercialisation.
+Les **coopératives agricoles** ont été encouragées par l'État, puis abandonnées, puis relancées par les ONG. Elles permettent de vendre le café, le cacao ou le riz en groupe ; elles sont fragiles parce qu'elles dépendent des subventions et des circuits de commercialisation.
 
-L'**Église catholique**, à travers la CENCO, est un acteur politique majeur. Elle a organisé la Conférence nationale, elle a négocié les accords de sortie de crise, et elle a appelé à manifester contre les modifications constitutionnelles. Elle n'est pas une gauche, mais elle a joué le rôle d'un contre-pouvoir.
+L'**Église catholique**, à travers la CENCO, est un acteur politique majeur. Elle a organisé la Conférence nationale, elle a négocié les accords de sortie de crise ; elle a appelé à manifester contre les modifications constitutionnelles. Elle n'est pas une gauche, mais elle a joué le rôle d'un contre-pouvoir.
 
-Les **syndicats** ont été affaiblis par le parti-État, et ils se sont reconstruits dans les années 1990. Ils restent faibles, mais ils existent dans les mines, les transports et l'administration.
+Les **syndicats** ont été affaiblis par le parti-État ; ils se sont reconstruits dans les années 1990. Ils restent faibles, mais ils existent dans les mines, les transports et l'administration.
 
 Le **salongo**, travail communautaire obligatoire du samedi sous Mobutu, est un exemple de collectivisme imposé. Il montre que la mobilisation collective peut être une forme de contrôle, et pas seulement une forme de solidarité.
 
@@ -73,13 +73,13 @@ Le **salongo**, travail communautaire obligatoire du samedi sous Mobutu, est un 
 
 Depuis 2012, une nouvelle génération s'organise hors des partis.
 
-La LUCHA, Lutte pour le changement, est lancée le 1er mai 2012 à Goma, dans un contexte de crise dans l'Est. Elle est non partisane, non violente, et elle demande la justice sociale, l'accès à l'eau et à l'électricité, et la fin de l'impunité. Elle a organisé des sit-in, des marches et des campagnes, et elle a payé un prix élevé : arrestations, procès, et parfois morts.
+La LUCHA, Lutte pour le changement, est lancée le 1er mai 2012 à Goma, dans un contexte de crise dans l'Est. Elle est non partisane, non violente ; elle demande la justice sociale, l'accès à l'eau et à l'électricité ; la fin de l'impunité. Elle a organisé des sit-in, des marches et des campagnes ; elle a payé un prix élevé : arrestations, procès, et parfois morts.
 
-Filimbi, un autre mouvement, est né en 2014, et il a appelé les jeunes à s'engager. Ces mouvements ne veulent pas devenir des partis, et ils posent la question de la transformation : comment une mobilisation devient-elle une institution ?
+Filimbi, un autre mouvement, est né en 2014 ; il a appelé les jeunes à s'engager. Ces mouvements ne veulent pas devenir des partis ; ils posent la question de la transformation : comment une mobilisation devient-elle une institution ?
 
 ## 8. Ce qui reste de Lumumba
 
-Lumumba est devenu un symbole mondial, et son discours de 1960 est cité dans les écoles et dans les meetings. Sa mémoire est disputée : certains insistent sur son panafricanisme, d'autres sur son nationalisme, d'autres sur ses erreurs tactiques.
+Lumumba est devenu un symbole mondial ; son discours de 1960 est cité dans les écoles et dans les meetings. Sa mémoire est disputée : certains insistent sur son panafricanisme, d'autres sur son nationalisme, d'autres sur ses erreurs tactiques.
 
 Ce qui reste, c'est une idée : la souveraineté d'un pays riche ne vaut rien si elle n'est pas défendue par des institutions et par un peuple organisé. Et c'est peut-être la leçon la plus utile pour la gauche congolaise d'aujourd'hui.
 
@@ -105,19 +105,19 @@ Je n'ai pas mesuré les effets des coopératives et des tontines : les données 
 
 Enfin, je n'ai pas traité la question de la diaspora congolaise, qui est un acteur politique et économique majeur.
 
-Une question reste ouverte. Si la gauche congolaise a échoué à construire un État, a-t-elle réussi à construire une société ? Les tontines, les Églises et les mouvements citoyens suggèrent que oui, en partie. Mais une société organisée ne remplace pas un État, et c'est peut-être le problème.
+Une question reste ouverte. Si la gauche congolaise a échoué à construire un État, a-t-elle réussi à construire une société ? Les tontines, les Églises et les mouvements citoyens suggèrent que oui, en partie. Mais une société organisée ne remplace pas un État ; c'est peut-être le problème.
 
 > **Approfondir : le lumumbisme**
 >
-> Le lumumbisme est une doctrine politique qui se réclame de Lumumba, et elle insiste sur trois points : l'indépendance nationale, la justice sociale et l'unité africaine. Elle a été revendiquée par des partis, des mouvements et des chefs d'État, souvent pour légitimer des pouvoirs très éloignés de Lumumba.
+> Le lumumbisme est une doctrine politique qui se réclame de Lumumba ; elle insiste sur trois points : l'indépendance nationale, la justice sociale et l'unité africaine. Elle a été revendiquée par des partis, des mouvements et des chefs d'État, souvent pour légitimer des pouvoirs très éloignés de Lumumba.
 >
-> C'est un cas d'école de la mémoire politique : un nom peut devenir un capital, et il faut regarder ce que ceux qui l'invoquent font, pas seulement ce qu'ils disent.
+> C'est un cas d'école de la mémoire politique : un nom peut devenir un capital ; il faut regarder ce que ceux qui l'invoquent font, pas seulement ce qu'ils disent.
 >
 > **Approfondir : l'économie de la tontine**
 >
 > Une tontine est un contrat social autant qu'un contrat financier. Elle fonctionne parce que les membres se connaissent, parce que la réputation est un actif, et parce que la sanction sociale est réelle.
 >
-> Elle a des limites : elle est vulnérable aux crises, elle exclut ceux qui n'ont pas de revenu régulier, et elle peut reproduire les inégalités. Mais elle montre qu'une finance populaire peut exister sans banque, et que la confiance est une institution.
+> Elle a des limites : elle est vulnérable aux crises, elle exclut ceux qui n'ont pas de revenu régulier ; elle peut reproduire les inégalités. Mais elle montre qu'une finance populaire peut exister sans banque, et que la confiance est une institution.
 >
 > **Pour aller plus loin**
 >

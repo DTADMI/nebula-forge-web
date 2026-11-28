@@ -12,7 +12,7 @@ horizon: required
 slug: gauche-canadienne-histoire-influences-etrangeres
 ---
 
-On 14 February 1949, five thousand miners in Asbestos, Quebec, stop work. The strike holds for almost five months against an American-owned company and a provincial government that sides with it. It divides the Church, it leads a young lawyer to write a book that becomes a reference, and it leaves Quebec with the idea that another social order is possible.
+On 14 February 1949, five thousand miners in Asbestos, Quebec, stop work. The strike holds for almost five months against an American-owned company and a provincial government that sides with it. It divides the Church, it leads a young lawyer to write a book that becomes a reference; it leaves Quebec with the idea that another social order is possible.
 
 Nothing in that strike came from nowhere. The unionism behind it was formed in the school of French social Catholicism. The strikers look toward the American unions that support them. The intellectuals who will tell the story read the French personalists before they read Fanon.
 
@@ -20,9 +20,9 @@ Nothing in that strike came from nowhere. The unionism behind it was formed in t
 
 ## 1. Three lefts, one state
 
-There is no single Canadian left. There are at least three, and a fourth that the first three ignored for a long time.
+There is no single Canadian left. There are at least three; a fourth that the first three ignored for a long time.
 
-The first is **union-based and social democratic**, English Canadian, heir to British labourism: it believes in elections, collective agreements and the welfare state. The second is **agrarian and co-operative**, rooted in the West, and it produced the Co-operative Commonwealth Federation, the CCF, in 1932. The third is **Catholic and then national**, in Quebec: it runs through confessional unions, strikes, the Quiet Revolution and independence. The fourth is **Indigenous**, and it recognises itself in none of the three, because all three built their programmes on lands they had not surrendered.
+The first is **union-based and social democratic**, English Canadian, heir to British labourism: it believes in elections, collective agreements and the welfare state. The second is **agrarian and co-operative**, rooted in the West; it produced the Co-operative Commonwealth Federation, the CCF, in 1932. The third is **Catholic and then national**, in Quebec: it runs through confessional unions, strikes, the Quiet Revolution and independence. The fourth is **Indigenous**; it recognises itself in none of the three, because all three built their programmes on lands they had not surrendered.
 
 That division is not a detail for historians. It explains a lasting anomaly: Canada has a strong provincial social democracy and a federal social democracy that has never governed. The CCF ran Saskatchewan from 1944 to 1964, the NDP governed Manitoba, British Columbia, Ontario from 1990 to 1995 and Alberta from 2015 to 2019, but Ottawa always escaped it.
 
@@ -32,11 +32,11 @@ The political scientist Gad Horowitz offered an explanation in 1966 that is stil
 
 **What we are told:** the Canadian left is a foreign body, an ideology of professors and American unionists dropped onto a country with no revolutionary tradition.
 
-**The reality:** the borrowings are real, massive, and they were transformed. Canadian unionism was long a branch office of American organisations, yet it invented tools its models did not have, including the Rand formula. The CCF copied the British Fabians, then wrote an agrarian programme the Fabian Society could never have produced.
+**The reality:** the borrowings are real, massive; they were transformed. Canadian unionism was long a branch office of American organisations, yet it invented tools its models did not have, including the Rand formula. The CCF copied the British Fabians, then wrote an agrarian programme the Fabian Society could never have produced.
 
 **What we are told:** Canada has no revolutionary tradition, so its left is reformist by nature.
 
-**The reality:** there were general strikes, insurrections, armed groups and emergency laws. Winnipeg in 1919, the Regina riot in 1935, the FLQ and October 1970, the Oka crisis in 1990. A country can be reformist in its institutions and brutal in its repression: the two go together, and the left learns both.
+**The reality:** there were general strikes, insurrections, armed groups and emergency laws. Winnipeg in 1919, the Regina riot in 1935, the FLQ and October 1970, the Oka crisis in 1990. A country can be reformist in its institutions and brutal in its repression: the two go together; the left learns both.
 
 ## 3. The British matrix: socialism through the ballot
 
@@ -62,23 +62,23 @@ Anti-communism is the other import. The purges that hit American unions after 19
 
 ## 5. 1919: Winnipeg, and what the defeat left behind
 
-From 15 May to 25 June 1919, more than thirty thousand workers in Winnipeg stop the city. Railway workers, building trades, telephone operators, police officers, veterans back from the war: the general strike is called by the Trades and Labour Council, and it holds for six weeks.
+From 15 May to 25 June 1919, more than thirty thousand workers in Winnipeg stop the city. Railway workers, building trades, telephone operators, police officers, veterans back from the war: the general strike is called by the Trades and Labour Council; it holds for six weeks.
 
-On 21 June, the North-West Mounted Police charge the crowd. Two men are killed, Mike Sokolowski and Steve Szczerbanowicz. The following Saturday carries a name in Canadian labour history: **Bloody Saturday**. The leaders are arrested, one after another, and the strike is called off.
+On 21 June, the North-West Mounted Police charge the crowd. Two men are killed, Mike Sokolowski and Steve Szczerbanowicz. The following Saturday carries a name in Canadian labour history: **Bloody Saturday**. The leaders are arrested, one after another; the strike is called off.
 
 Repression did not come only from employers. The federal government amended the Criminal Code in 1919 to create Section 98, a sedition provision that would serve for seventeen years. Authorities invoked the Bolshevik threat, interned immigrants deemed enemies and read the strike as a foreign plot.
 
-The defeat nevertheless passed something on. J.S. Woodsworth is elected in Winnipeg in 1921, strikers become organisers, and the idea of a **One Big Union**, born in Calgary in March 1919 on the IWW model, survives in militant memory. The Winnipeg strike was also read abroad: it entered the short list of general strikes that made a state doubt its own legitimacy.
+The defeat nevertheless passed something on. J.S. Woodsworth is elected in Winnipeg in 1921, strikers become organisers; the idea of a **One Big Union**, born in Calgary in March 1919 on the IWW model, survives in militant memory. The Winnipeg strike was also read abroad: it entered the short list of general strikes that made a state doubt its own legitimacy.
 
 ## 6. The Soviet matrix: the Comintern recruits in Guelph
 
 In May 1921, twenty-one Canadians and three delegates of the Communist International meet in a barn near Guelph, Ontario. The Communist Party of Canada is founded in illegality. A legal organisation, the Workers' Party of Canada, takes over in 1922.
 
-The party is a section of the **Comintern**, and that means something precise: its line is partly decided in Moscow, and it changes when Moscow changes. In 1935, the Popular Front authorises alliances with anti-fascist bourgeois parties. In 1939, the German-Soviet pact reverses it, and Canadian militants must explain the inexplicable.
+The party is a section of the **Comintern**; that means something precise: its line is partly decided in Moscow; it changes when Moscow changes. In 1935, the Popular Front authorises alliances with anti-fascist bourgeois parties. In 1939, the German-Soviet pact reverses it, and Canadian militants must explain the inexplicable.
 
-The Canadian state treated the party as an existential threat. Section 98 was used to arrest Tim Buck and seven other leaders in 1931. The convictions triggered a release campaign, and the prisoners came out in 1934. The section was repealed in 1936, then the party was declared illegal in 1940 and its leaders were interned. It reappeared as the Labour-Progressive Party in 1943, and Buck sat in Ottawa from 1943 to 1945.
+The Canadian state treated the party as an existential threat. Section 98 was used to arrest Tim Buck and seven other leaders in 1931. The convictions triggered a release campaign; the prisoners came out in 1934. The section was repealed in 1936, then the party was declared illegal in 1940 and its leaders were interned. It reappeared as the Labour-Progressive Party in 1943, and Buck sat in Ottawa from 1943 to 1945.
 
-What the party contributed deserves to be named: the organisation of Finnish, Ukrainian and Jewish immigrants, militant anti-racism, the defence of democratic freedoms, and a driving role in the industrial unionisation of the 1940s. What it cost must be named too: submission to a foreign line, reversals, isolation, and the lasting division of the Canadian left between communists and social democrats.
+What the party contributed deserves to be named: the organisation of Finnish, Ukrainian and Jewish immigrants, militant anti-racism, the defence of democratic freedoms; a driving role in the industrial unionisation of the 1940s. What it cost must be named too: submission to a foreign line, reversals, isolation; the lasting division of the Canadian left between communists and social democrats.
 
 ## 7. 1933: Regina, or agrarian socialism
 
@@ -94,11 +94,11 @@ The CCF governs Saskatchewan from 1944. Tommy Douglas becomes the first head of 
 
 The Spanish war is the first collective international engagement of the Canadian left. About sixteen hundred Canadians fight in the **Mackenzie-Papineau Battalion**, named after the rebels of 1837, and as many as seven hundred and fifty die there. Three quarters are members of the Communist Party or the Young Communist League.
 
-The Canadian government does not help them. It bans enlistment through a 1937 law, and volunteers must travel through France to reach Spain. The Canadian left therefore pays for its anti-fascism against its own state, and it pays dearly.
+The Canadian government does not help them. It bans enlistment through a 1937 law, and volunteers must travel through France to reach Spain. The Canadian left therefore pays for its anti-fascism against its own state; it pays dearly.
 
 Anti-fascism is not only a Spanish affair. In 1933, in Toronto, the **Christie Pits** battle pits young Jews against antisemitic groups displaying the swastika. The Canadian left learns in the street that fascism is not a distant phenomenon.
 
-Spain leaves prestige, cadres and a wound. The German-Soviet pact of 1939 turns anti-fascism into a puzzle, and the defeat of the Republic leaves a generation of militants convinced that international solidarity is paid first in lives.
+Spain leaves prestige, cadres and a wound. The German-Soviet pact of 1939 turns anti-fascism into a puzzle; the defeat of the Republic leaves a generation of militants convinced that international solidarity is paid first in lives.
 
 ## 9. 1944: the imported New Deal
 
@@ -106,45 +106,45 @@ The war changed what the Canadian state was willing to do. The Beveridge report,
 
 Order in Council P.C. 1003 of 1944 is directly inspired by the Wagner Act. Provincial governments took it up after the war. The Rand formula, in 1946, completed the structure.
 
-The left did not write those laws. It made them unavoidable. The CCF threatened the Liberals on their left, and the Liberals took the programme to keep power. **The Canadian left obtained institutions without taking government.** That is its most lasting victory and its most constant limit: it learned to extract measures, not to run a state.
+The left did not write those laws. It made them unavoidable. The CCF threatened the Liberals on their left; the Liberals took the programme to keep power. **The Canadian left obtained institutions without taking government.** That is its most lasting victory and its most constant limit: it learned to extract measures, not to run a state.
 
 ## 10. Quebec: the French and Catholic matrix
 
-Quebec followed another path, and it followed it in French. The Confederation of Catholic Workers of Canada, founded in 1921, drew on French Christian unionism and the social doctrine of the Church. It wanted neither the general strike nor the class struggle, and it bargained within a moral framework.
+Quebec followed another path; it followed it in French. The Confederation of Catholic Workers of Canada, founded in 1921, drew on French Christian unionism and the social doctrine of the Church. It wanted neither the general strike nor the class struggle; it bargained within a moral framework.
 
 The Asbestos strike of 1949 cracked that framework. Five thousand miners hold out for almost five months, the Church divides, and Pierre Elliott Trudeau publishes a collective book on the strike in 1956 that becomes a reference. The strike does not bring down Duplessis, but it gives Quebec a generation of intellectuals and unionists.
 
-French influences are explicit at that moment. The **personalism** of Emmanuel Mounier and the journal Esprit supplies a critique of individualism and technique. The French Christian confederation supplies a model of organisation. Algerian decolonisation supplies a vocabulary: Quebec thinks of itself as a colonised people, and that reading runs through the independence left.
+French influences are explicit at that moment. The **personalism** of Emmanuel Mounier and the journal Esprit supplies a critique of individualism and technique. The French Christian confederation supplies a model of organisation. Algerian decolonisation supplies a vocabulary: Quebec thinks of itself as a colonised people; that reading runs through the independence left.
 
 The Quiet Revolution, from 1960 on, nationalises electricity, creates a ministry of education and turns the Quebec state into an instrument of national advancement. The CSN, born from the Catholic confederation in 1960, leaves the Church and radicalises.
 
-In 1972, the **Common Front** brings together more than two hundred thousand public sector workers for a ten-day strike, from 11 to 22 April. The three leaders, Louis Laberge for the FTQ, Marcel Pepin for the CSN and Yvon Charbonneau for the CEQ, are jailed. Bill 19 frees them, and the movement comes out divided between bargaining and radicalisation.
+In 1972, the **Common Front** brings together more than two hundred thousand public sector workers for a ten-day strike, from 11 to 22 April. The three leaders, Louis Laberge for the FTQ, Marcel Pepin for the CSN and Yvon Charbonneau for the CEQ, are jailed. Bill 19 frees them; the movement comes out divided between bargaining and radicalisation.
 
-The Parti québécois, founded in 1968, takes power in 1976. It carries a social democratic wing, a nationalist wing and a more left-wing wing, and it will end up choosing management. The Quebec left remains plural: pro-independence, federalist, union-based, community-based, and often divided over what "national" means.
+The Parti québécois, founded in 1968, takes power in 1976. It carries a social democratic wing, a nationalist wing and a more left-wing wing; it will end up choosing management. The Quebec left remains plural: pro-independence, federalist, union-based, community-based, and often divided over what "national" means.
 
 ## 11. 1960-1975: the Third World enters through Montreal
 
 In the 1960s, the Canadian left changes grammar. The economic reading gives way to a colonial one. Independent Algeria, Cuba, Vietnam, dependency theory and the writers of decolonisation enter militant libraries.
 
-Sean Mills documented that shift in The Empire Within. In Montreal, intellectuals and activists read Fanon, Memmi and Freire, and they connect the Quebec condition to that of colonised peoples. The FLQ, founded in 1963, claims the national liberation movements, and October 1970 ends with the War Measures Act and nearly five hundred arrests.
+Sean Mills documented that shift in The Empire Within. In Montreal, intellectuals and activists read Fanon, Memmi and Freire; they connect the Quebec condition to that of colonised peoples. The FLQ, founded in 1963, claims the national liberation movements, and October 1970 ends with the War Measures Act and nearly five hundred arrests.
 
 The same movement crosses English Canada. In Vancouver, the **Native Alliance for Red Power**, founded in 1967, distributes the Black Panther Party newsletter and links Indigenous struggle to Third World Marxism, as Glen Coulthard has recalled. The student movement, through the Student Union for Peace Action, borrows its methods from the American SNCC.
 
-The Vietnam War brings another flow. Between thirty thousand and one hundred thousand American draft resisters and deserters come to Canada, and the Toronto Anti-Draft Programme, founded in 1968, welcomes them. They bring alternative papers, networks, organising skills and experience of the anti-war movement. Canada becomes a refuge, and that refuge changes its left.
+The Vietnam War brings another flow. Between thirty thousand and one hundred thousand American draft resisters and deserters come to Canada; the Toronto Anti-Draft Programme, founded in 1968, welcomes them. They bring alternative papers, networks, organising skills and experience of the anti-war movement. Canada becomes a refuge; that refuge changes its left.
 
 Haiti supplies a third current. Exiles fleeing Duvalierism settle in Montreal, and Sean Mills showed in A Place in the Sun how that presence transformed the Quebec left and its way of thinking about racism.
 
 ## 12. The influences you see less: from Washington to Ouagadougou
 
-The five influences above are the most told. Others exist, less visible, and they do not share the same status: an ideological network, an intelligence service, a model state, an agricultural neighbour and a continent-sized country are not imported in the same way. Treating them together would be a mistake; ignoring them would be another.
+The five influences above are the most told. Others exist, less visible; they do not share the same status: an ideological network, an intelligence service, a model state, an agricultural neighbour and a continent-sized country are not imported in the same way. Treating them together would be a mistake; ignoring them would be another.
 
 ### American neoliberalism: a network, not an idea
 
 Canada did not import neoliberalism as a doctrine; it imported it as a **network**. The Fraser Institute, founded in 1974, the Montreal Economic Institute, created in 2000, the Macdonald-Laurier Institute and the Canadian Taxpayers Federation all belong to the Atlas Network, the galaxy of think tanks built around the market. Ideas travel through conferences, fellowships, chairs and submissions filed in public consultations.
 
-The most direct channel is administrative. In 1998, Mike Harris's Ontario replaces social assistance with **Ontario Works**, whose name borrows from Wisconsin Works, and whose logic comes from American workfare: work or be trained in exchange for the cheque. The 1995 "Common Sense Revolution" draws on the 1994 Republican contract, and the 1988 free trade agreement, then NAFTA in 1994, close the fiscal space in which the left used to bargain.
+The most direct channel is administrative. In 1998, Mike Harris's Ontario replaces social assistance with **Ontario Works**, whose name borrows from Wisconsin Works, and whose logic comes from American workfare: work or be trained in exchange for the cheque. The 1995 "Common Sense Revolution" draws on the 1994 Republican contract; the 1988 free trade agreement, then NAFTA in 1994, close the fiscal space in which the left used to bargain.
 
-On the left, the effect is not a conversion. It is a **shift of the ground**: it moves from "socialise" to "defend", and the vocabulary of competitiveness becomes the mandatory language of public debate. The Pro-Canada movement of 1988 and the Council of Canadians, founded in 1985, are the defensive answer to that import.
+On the left, the effect is not a conversion. It is a **shift of the ground**: it moves from "socialise" to "defend"; the vocabulary of competitiveness becomes the mandatory language of public debate. The Pro-Canada movement of 1988 and the Council of Canadians, founded in 1985, are the defensive answer to that import.
 
 ### The CIA: surveilling, not steering
 
@@ -170,7 +170,7 @@ The second channel is political. The Zapatista uprising of 1 January 1994, the d
 
 The **participatory budget** of Porto Alegre, launched in 1989, travelled faster than the Workers' Party. Toronto Community Housing has used it since 2001 for part of its capital budget, and Toronto wards launched pilots in 2015. Comparable experiments exist in Montreal.
 
-The **World Social Forum**, held in Porto Alegre in 2001, gave Canadian alter-globalisation its annual meeting and its vocabulary. Finally, Lula's Workers' Party, in power from 2003 to 2016, and the Landless Workers' Movement, founded in 1984, fed the reference to food sovereignty, taken up by Canadian farmers' organisations.
+The **World Social Forum**, held in Porto Alegre in 2001, gave Canadian alter-globalisation its annual meeting and its vocabulary. Finally, Lula's Workers' Party, in power from 2003 to 2016; the Landless Workers' Movement, founded in 1984, fed the reference to food sovereignty, taken up by Canadian farmers' organisations.
 
 ### China: Maoism as a party
 
@@ -184,13 +184,13 @@ Chinese influence stopped there. People's communes, five-year plans and kolkhoze
 
 Julius Nyerere's Tanzania supplied a development model: the 1967 Arusha Declaration, Ujamaa villages, the idea of an African road to socialism. Canadian technical advisers worked in Tanzania between 1961 and 1981, and CUSO, founded in 1961, sent volunteers there. Will Langford showed that those co-operants discussed Ujamaa on the ground and that their experience fed the Canadian international development milieu. Ruth Compton Brouwer told the history of CUSO.
 
-Thomas Sankara's Burkina Faso, in power from 1983 to 1987, supplied something else: a moral and pan-African reference. Sankara nationalised, cut state spending, launched vaccination and tree-planting campaigns, and refused to pay the debt. His assassination in 1987 made him a figure of the anti-colonial left, quoted by African activists and the Canadian diaspora. I found no lasting Canadian organisation born from it: the influence is symbolic, and it should be said.
+Thomas Sankara's Burkina Faso, in power from 1983 to 1987, supplied something else: a moral and pan-African reference. Sankara nationalised, cut state spending, launched vaccination and tree-planting campaigns, and refused to pay the debt. His assassination in 1987 made him a figure of the anti-colonial left, quoted by African activists and the Canadian diaspora. I found no lasting Canadian organisation born from it: the influence is symbolic; it should be said.
 
 ### Yugoslavia: self-management without a party
 
-Tito's Yugoslavia introduced workers' councils and self-management in 1950. For forty years, that model offered the world left a third way between Soviet planning and the market, and it fed Canadian debates on democracy at work and on producers' co-operatives.
+Tito's Yugoslavia introduced workers' councils and self-management in 1950. For forty years, that model offered the world left a third way between Soviet planning and the market; it fed Canadian debates on democracy at work and on producers' co-operatives.
 
-The influence is intellectual more than organisational. Canadian unionists and researchers cited Yugoslav self-management in discussions of industrial democracy, without ever importing workers' councils. The lesson is double: self-management without political pluralism can become a shell, and an idea can circulate without an institution.
+The influence is intellectual more than organisational. Canadian unionists and researchers cited Yugoslav self-management in discussions of industrial democracy, without ever importing workers' councils. The lesson is double: self-management without political pluralism can become a shell; an idea can circulate without an institution.
 
 ### Chile: the electoral road and the coup
 
@@ -208,19 +208,19 @@ Sandinista Nicaragua, in power from 1979 to 1990, supplied a repertoire of actio
 
 Chavismo was a coherence test for the Canadian left. Hugo Chávez governs from 1999 to 2013, nationalises oil, launches the health and literacy "misiones", and encourages communal councils from 2009. Part of the Canadian left sees a real participatory democracy there; another part sees a personal power installed on a rentier economy.
 
-The division erupts in 2019. On 23 January, Canada recognises Juan Guaidó as interim president, then imposes sanctions on officials of the Maduro regime, including forty-three people in April. The Canadian state then aligns with Washington in a Latin American conflict, and the left must choose between solidarity and criticism of authoritarianism. **Venezuela did not supply a model; it supplied a case, and that case separated allies.**
+The division erupts in 2019. On 23 January, Canada recognises Juan Guaidó as interim president, then imposes sanctions on officials of the Maduro regime, including forty-three people in April. The Canadian state then aligns with Washington in a Latin American conflict; the left must choose between solidarity and criticism of authoritarianism. **Venezuela did not supply a model; it supplied a case; that case separated allies.**
 
 ### Bolivia and Ecuador: Buen Vivir and nature as a subject of law
 
 Evo Morales governs Bolivia from 2006 to 2019, nationalises hydrocarbons in 2006 and has a Constitution adopted in 2009 that defines the country as a plurinational state. Rafael Correa governs Ecuador from 2007 to 2017, and his 2008 Constitution recognises rights of nature, Pacha Mama, in articles 71 to 74.
 
-That contribution travelled as far as Canada. Rights of nature fed political ecology, and the Magpie River, in Minganie, received legal personhood in February 2021 through two resolutions, one from the Innu Council of Ekuanitshit and one from the Minganie regional municipality, with nine rights and guardians. **The Andean influence therefore entered Canadian law through municipal and Innu decisions, not through the federal Parliament.**
+That contribution travelled as far as Canada. Rights of nature fed political ecology; the Magpie River, in Minganie, received legal personhood in February 2021 through two resolutions, one from the Innu Council of Ekuanitshit and one from the Minganie regional municipality, with nine rights and guardians. **The Andean influence therefore entered Canadian law through municipal and Innu decisions, not through the federal Parliament.**
 
 ### Argentina and Uruguay: the recovered factory and the Broad Front
 
-The Argentine crisis of December 2001 produced a repertoire that travelled: recovered enterprises, taken over by their workers and self-managed, such as Zanon or Brukman. Hundreds of factories were involved, and the model fed Canadian debates on worker co-operatives and conversions.
+The Argentine crisis of December 2001 produced a repertoire that travelled: recovered enterprises, taken over by their workers and self-managed, such as Zanon or Brukman. Hundreds of factories were involved; the model fed Canadian debates on worker co-operatives and conversions.
 
-Uruguay's Frente Amplio, in power from 2005 to 2020, supplied a different reference: a reformist, legalistic left that governs for a long time without revolution. Its housing co-operatives funded by prior savings, gathered in FUCVAM, circulate in co-operative housing networks. I found no documented Canadian transfer, and that should be said.
+Uruguay's Frente Amplio, in power from 2005 to 2020, supplied a different reference: a reformist, legalistic left that governs for a long time without revolution. Its housing co-operatives funded by prior savings, gathered in FUCVAM, circulate in co-operative housing networks. I found no documented Canadian transfer; that should be said.
 
 ### Central America: the memory of coups
 
@@ -232,15 +232,15 @@ In Canada, those cases fed solidarity and committees, and supplied arguments to 
 
 The decentralised planning campaign in Kerala, India, between 1996 and 2001, produced a scholarly literature and circulated in participatory democracy networks. Its Canadian influence is real but limited: it fed arguments about participatory budgeting and local deliberation, without creating an organisation of its own.
 
-Those influences do not weigh the same, and that is the point. American neoliberalism changed the rules; the CIA narrowed the space; Cuba supplied a proof; Mexico supplied workers and a reference; Brazil supplied methods; China supplied a party; Tanzania and Burkina Faso supplied references; Yugoslavia supplied an idea; Chile supplied a case and a wound; Nicaragua, Venezuela and Central America supplied solidarities and fractures; Bolivia and Ecuador supplied a legal vocabulary; Argentina supplied a repertoire; Kerala supplied a procedure. **A history of the Canadian left that keeps only the European borrowings misses half of the mechanism.** And the other half also consists of what did not cross: no people's commune, no kolkhoz, no five-year plan was imported.
+Those influences do not weigh the same; that is the point. American neoliberalism changed the rules; the CIA narrowed the space; Cuba supplied a proof; Mexico supplied workers and a reference; Brazil supplied methods; China supplied a party; Tanzania and Burkina Faso supplied references; Yugoslavia supplied an idea; Chile supplied a case and a wound; Nicaragua, Venezuela and Central America supplied solidarities and fractures; Bolivia and Ecuador supplied a legal vocabulary; Argentina supplied a repertoire; Kerala supplied a procedure. **A history of the Canadian left that keeps only the European borrowings misses half of the mechanism.** And the other half also consists of what did not cross: no people's commune, no kolkhoz, no five-year plan was imported.
 
 ## 13. 1976-2011: what the state took back
 
 The crisis of the 1970s breaks the post-war compromise. Thatcher in London in 1979 and Reagan in Washington in 1980 set the tone, and Canada follows with its own instruments: free trade with the United States in 1988, NAFTA in 1994, deindexation, budget cuts.
 
-The left resists, and it loses. The Council of Canadians is founded in 1985, the Pro-Canada coalition forms against the free trade agreement in 1988, and the election gives victory to the treaty's supporters. In Quebec, the 1995 referendum is decided by fifty point six per cent, and the left comes out divided between the No and the Yes camps.
+The left resists; it loses. The Council of Canadians is founded in 1985, the Pro-Canada coalition forms against the free trade agreement in 1988; the election gives victory to the treaty's supporters. In Quebec, the 1995 referendum is decided by fifty point six per cent; the left comes out divided between the No and the Yes camps.
 
-Bob Rae's NDP governs Ontario from 1990 to 1995, then imposes a "social contract" in 1993 that cuts working days and breaks part of its union alliance. The 1995 defeat is severe, and it teaches a lesson the Canadian left knows poorly: governing in a time of budget crisis does not forgive improvisation.
+Bob Rae's NDP governs Ontario from 1990 to 1995, then imposes a "social contract" in 1993 that cuts working days and breaks part of its union alliance. The 1995 defeat is severe; it teaches a lesson the Canadian left knows poorly: governing in a time of budget crisis does not forgive improvisation.
 
 There are international fights that matter, however. The Canadian anti-apartheid movement weighs on the 1986 sanctions, which Linda Freeman analysed in The Ambiguous Champion. Solidarity with Chile after the 1973 coup and with Sandinista Nicaragua runs through committees, town twinnings and refugee resettlement. That left is international in its slogans and sometimes in its acts.
 
@@ -250,39 +250,39 @@ In 2011, Jack Layton's NDP wins one hundred and three seats and becomes the offi
 
 Borrowings do not run in one direction only. Canada gave three things back.
 
-First, **public health insurance**. Saskatchewan establishes the first universal medical insurance plan in North America in 1962, and the Canadian system becomes an argument in the American debate on universal coverage. Steffie Woolhandler, Terry Campbell and David Himmelstein measured in 2003 that administrative costs accounted for thirty-one per cent of health spending in the United States, against sixteen point seven per cent in Canada. A simpler system costs less to administer, and that is a political argument, not only an accounting one.
+First, **public health insurance**. Saskatchewan establishes the first universal medical insurance plan in North America in 1962; the Canadian system becomes an argument in the American debate on universal coverage. Steffie Woolhandler, Terry Campbell and David Himmelstein measured in 2003 that administrative costs accounted for thirty-one per cent of health spending in the United States, against sixteen point seven per cent in Canada. A simpler system costs less to administer; that is a political argument, not only an accounting one.
 
-Second, **the Rand formula**. It showed that a union can be funded by all covered employees without imposing membership, and it has served as a reference in debates on union security.
+Second, **the Rand formula**. It showed that a union can be funded by all covered employees without imposing membership; it has served as a reference in debates on union security.
 
 Third, a role as a **refuge**. Canada has taken in American conscientious objectors, Chilean and Haitian exiles, and has made that role part of its identity. The role has limits: the 1970 War Measures Act, the 2001 anti-terrorism laws and border externalisation since 2020 show that a country can be a refuge for some and a border for others.
 
 Intellectually, the Canadian left has produced a decolonial critique that travels. Glen Coulthard, in Red Skin, White Masks, reframes the question of recognition from Indigenous struggle, and his work is read well beyond Canada.
 
-## 15. Five lessons, and their limits
+## 15. Five lessons; their limits
 
 **First lesson: ideas travel through institutions, not proclamations.** Fabianism mattered because it became a programme, a party and a law. Cominternism mattered because it became an organisation and a discipline. An idea without a structure remains a conversation.
 
 **Second lesson: what lasts is written in a law.** Public health insurance and the Rand formula outlived their authors. The Regina Manifesto was forgotten by the party that adopted it. The Canadian left loses its texts and wins its institutions.
 
-**Third lesson: unity of the three lefts produced the only lasting victories.** The CCF from 1932 to 1944 united farmers, unions and intellectuals. The 1970s to the 1990s set the union left, the national left and the rights left against each other, and they left the field open to neoliberalism.
+**Third lesson: unity of the three lefts produced the only lasting victories.** The CCF from 1932 to 1944 united farmers, unions and intellectuals. The 1970s to the 1990s set the union left, the national left and the rights left against each other; they left the field open to neoliberalism.
 
-**Fourth lesson: respectability has a price.** To be accepted, the Canadian left had to break with the communists, accept the Cold War and discipline its unions. That price bought seats and laws, and it cost part of its base.
+**Fourth lesson: respectability has a price.** To be accepted, the Canadian left had to break with the communists, accept the Cold War and discipline its unions. That price bought seats and laws; it cost part of its base.
 
 **Fifth lesson: Canada is not only a refuge, it is also an imperial country.** It colonised peoples, supported military alliances and promoted extraction on its territory. A left that does not hold those two realities together ends up choosing the more comfortable one.
 
 Nothing in these lessons says the game is over: **a movement can win an institution without winning an election**, and Canadian history offers at least three examples, hospital insurance in 1947, medical insurance in 1962 and the Rand formula in 1946.
 
-These lessons have a limit. They are drawn from a mostly English Canadian and Quebec corpus, and they leave aside the Atlantic provinces, the North and much of Indigenous history. They describe a trajectory, not a law of history.
+These lessons have a limit. They are drawn from a mostly English Canadian and Quebec corpus; they leave aside the Atlantic provinces, the North and much of Indigenous history. They describe a trajectory, not a law of history.
 
 ## 16. What this text does not settle
 
-This text does not settle the Quebec national question, and it does not claim the Canadian left should have made a single choice. Nor does it measure the relative influence of the British, American, Soviet and French matrices: such a measure would require archives, correspondence and counts that I have not done.
+This text does not settle the Quebec national question; it does not claim the Canadian left should have made a single choice. Nor does it measure the relative influence of the British, American, Soviet and French matrices: such a measure would require archives, correspondence and counts that I have not done.
 
 It leaves a more important question open. If ideas always come from elsewhere, then the question is not whether the Canadian left is authentic. The question is what it does with what it receives, and to whom it gives back.
 
 > **Go deeper: the fragment thesis, and why it is contested**
 >
-> Louis Hartz proposed in 1955 that societies born from Europe are "fragments" that freeze part of European society at the moment of their founding. Canada would therefore have inherited a liberal fragment, and socialism there would be a late import. Gad Horowitz corrected the thesis in 1966: Canada did not receive a pure liberal fragment, but a mix of toryism and liberalism, which leaves room for social democracy. Ian McKay proposed another reading in "The Liberal Order Framework" (2000): what structures Canadian history is the construction of a liberal order, and the left is a contestation of that order, not a European fragment. The debate is not closed, and it is better to know that before asserting that Canada is "more socialist" or "more liberal" than its neighbour.
+> Louis Hartz proposed in 1955 that societies born from Europe are "fragments" that freeze part of European society at the moment of their founding. Canada would therefore have inherited a liberal fragment, and socialism there would be a late import. Gad Horowitz corrected the thesis in 1966: Canada did not receive a pure liberal fragment, but a mix of toryism and liberalism, which leaves room for social democracy. Ian McKay proposed another reading in "The Liberal Order Framework" (2000): what structures Canadian history is the construction of a liberal order; the left is a contestation of that order, not a European fragment. The debate is not closed; it is better to know that before asserting that Canada is "more socialist" or "more liberal" than its neighbour.
 
 ## Explore the simulator
 

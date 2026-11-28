@@ -17,7 +17,7 @@ La République démocratique du Congo et le Cameroun ont déjà leurs notes. Ce 
 
 ## 1. Le Gabon : la dynastie Bongo et la rente
 
-Le Gabon est le cas le plus net de **rente pétrolière transformée en dynastie**. **Omar Bongo** prend le pouvoir en 1967, et il gouverne jusqu'à sa mort en 2009. Son fils **Ali Bongo** lui succède, dans une élection contestée, et il est renversé par un coup d'État le **30 août 2023**, mené par **Brice Oligui Nguema**, son cousin.
+Le Gabon est le cas le plus net de **rente pétrolière transformée en dynastie**. **Omar Bongo** prend le pouvoir en 1967 ; il gouverne jusqu'à sa mort en 2009. Son fils **Ali Bongo** lui succède, dans une élection contestée ; il est renversé par un coup d'État le **30 août 2023**, mené par **Brice Oligui Nguema**, son cousin.
 
 La gauche gabonaise a existé, dans les syndicats, les mouvements étudiants et l'opposition, mais elle n'a jamais accédé au pouvoir. Le Parti démocratique gabonais, au pouvoir, se réclamait du « progrès » et distribuait la rente par des emplois publics et des infrastructures.
 
@@ -27,41 +27,41 @@ La gauche gabonaise a existé, dans les syndicats, les mouvements étudiants et 
 
 Le Tchad indépendant est dirigé par **François Tombalbaye** de 1960 à 1975, avec un régime de parti unique et une administration dominée par le sud. La révolte du nord, à partir de 1965, ouvre une longue guerre civile.
 
-**Hissène Habré** prend le pouvoir en 1982, avec l'appui de la France et des États-Unis, et gouverne par la terreur jusqu'en 1990. **Idriss Déby** le renverse en 1990, et il gouverne jusqu'à sa mort en 2021, en s'appuyant sur l'armée et sur la rente pétrolière.
+**Hissène Habré** prend le pouvoir en 1982, avec l'appui de la France et des États-Unis, et gouverne par la terreur jusqu'en 1990. **Idriss Déby** le renverse en 1990 ; il gouverne jusqu'à sa mort en 2021, en s'appuyant sur l'armée et sur la rente pétrolière.
 
 La gauche tchadienne a été une gauche de libération, puis une opposition en exil. **Le Tchad est le cas où la gauche a été absorbée par la guerre civile**, et où le pouvoir s'est construit sur l'armée et sur la rente.
 
 ## 3. La RCA : Bokassa, Patassé, Bozizé, Touadéra
 
-La République centrafricaine est le cas le plus chaotique. **Jean-Bedel Bokassa** prend le pouvoir en 1966, se proclame empereur en 1976, et il est renversé en 1979. Après une série de régimes militaires, **Ange-Félix Patassé** est élu en 1993, puis renversé par **François Bozizé** en 2003.
+La République centrafricaine est le cas le plus chaotique. **Jean-Bedel Bokassa** prend le pouvoir en 1966, se proclame empereur en 1976 ; il est renversé en 1979. Après une série de régimes militaires, **Ange-Félix Patassé** est élu en 1993, puis renversé par **François Bozizé** en 2003.
 
-Bozizé est renversé en 2013 par la **Séléka**, une coalition rebelle, et le pays entre dans une guerre civile. **Faustin-Archange Touadéra** est élu en 2016, dans un pays où l'État ne contrôle qu'une partie du territoire.
+Bozizé est renversé en 2013 par la **Séléka**, une coalition rebelle ; le pays entre dans une guerre civile. **Faustin-Archange Touadéra** est élu en 2016, dans un pays où l'État ne contrôle qu'une partie du territoire.
 
 **La RCA est le cas où la gauche n'a jamais eu d'État**, et où la question sociale est absorbée par la sécurité et par les réseaux de patronage.
 
 ## 4. La Guinée équatoriale : Macías et Obiang
 
-La Guinée équatoriale indépendante est dirigée par **Francisco Macías Nguema** de 1968 à 1979, avec un régime de terreur qui a fait des dizaines de milliers de victimes. **Teodoro Obiang** le renverse en 1979, et il gouverne depuis, avec une longévité record.
+La Guinée équatoriale indépendante est dirigée par **Francisco Macías Nguema** de 1968 à 1979, avec un régime de terreur qui a fait des dizaines de milliers de victimes. **Teodoro Obiang** le renverse en 1979 ; il gouverne depuis, avec une longévité record.
 
-Le pays est devenu un producteur de pétrole dans les années 1990, et il figure parmi les pays les plus riches d'Afrique en revenu par habitant, avec une population majoritairement pauvre. Il n'y a pas de gauche autonome : l'opposition est en exil ou réprimée.
+Le pays est devenu un producteur de pétrole dans les années 1990 ; il figure parmi les pays les plus riches d'Afrique en revenu par habitant, avec une population majoritairement pauvre. Il n'y a pas de gauche autonome : l'opposition est en exil ou réprimée.
 
 **La Guinée équatoriale est le cas extrême de la rente sans institutions**, où la gauche n'a même pas de place symbolique.
 
 ## 5. São Tomé-et-Principe : le MLSTP et la démocratie
 
-São Tomé-et-Principe est l'exception de la région. Le **Mouvement de libération de São Tomé-et-Principe**, fondé dans les années 1960, mène le pays à l'indépendance en 1975, et il instaure un régime socialiste à parti unique, avec une économie planifiée et des nationalisations.
+São Tomé-et-Principe est l'exception de la région. Le **Mouvement de libération de São Tomé-et-Principe**, fondé dans les années 1960, mène le pays à l'indépendance en 1975 ; il instaure un régime socialiste à parti unique, avec une économie planifiée et des nationalisations.
 
-Le pays s'ouvre au multipartisme en 1991, et il connaît depuis des alternances régulières. La gauche, autour du MLSTP et d'autres partis, gouverne et perd le pouvoir, dans un pays pauvre qui dépend de l'aide et de la rente pétrolière potentielle.
+Le pays s'ouvre au multipartisme en 1991 ; il connaît depuis des alternances régulières. La gauche, autour du MLSTP et d'autres partis, gouverne et perd le pouvoir, dans un pays pauvre qui dépend de l'aide et de la rente pétrolière potentielle.
 
 **São Tomé montre qu'un socialisme de libération peut devenir une démocratie électorale**, quand la taille du pays et la faiblesse des enjeux de rente le permettent.
 
 ## 6. Le Congo-Brazzaville : Massamba-Débat, Ngouabi, Sassou-Nguesso
 
-Le Congo-Brazzaville est le cas où la gauche s'est explicitement réclamée du marxisme-léninisme. **Alphonse Massamba-Débat** prend le pouvoir en 1963, après la chute de l'abbé Fulbert Youlou, et il engage une politique de gauche : nationalisations, planification, parti unique.
+Le Congo-Brazzaville est le cas où la gauche s'est explicitement réclamée du marxisme-léninisme. **Alphonse Massamba-Débat** prend le pouvoir en 1963, après la chute de l'abbé Fulbert Youlou ; il engage une politique de gauche : nationalisations, planification, parti unique.
 
-**Marien Ngouabi** le renverse en 1968, proclame la République populaire du Congo en 1969, et fonde le **Parti congolais du travail**, marxiste-léniniste. Il est assassiné en 1977. Après une brève transition, **Denis Sassou-Nguesso** prend le pouvoir en 1979, et il gouverne, avec une interruption de 1992 à 1997, jusqu'à aujourd'hui.
+**Marien Ngouabi** le renverse en 1968, proclame la République populaire du Congo en 1969, et fonde le **Parti congolais du travail**, marxiste-léniniste. Il est assassiné en 1977. Après une brève transition, **Denis Sassou-Nguesso** prend le pouvoir en 1979 ; il gouverne, avec une interruption de 1992 à 1997, jusqu'à aujourd'hui.
 
-La guerre civile de 1997, et les conflits des années 1990, ont ravagé le pays. **Le Congo-Brazzaville est le cas où la gauche a duré en changeant de doctrine**, du marxisme-léninisme à l'économie de marché, sans changer de dirigeant.
+La guerre civile de 1997 ; les conflits des années 1990, ont ravagé le pays. **Le Congo-Brazzaville est le cas où la gauche a duré en changeant de doctrine**, du marxisme-léninisme à l'économie de marché, sans changer de dirigeant.
 
 ## 7. Tableau comparatif
 
@@ -78,9 +78,9 @@ La guerre civile de 1997, et les conflits des années 1990, ont ravagé le pays.
 
 Quatre traits reviennent.
 
-**La rente avant la classe.** Pétrole, diamants, bois, aide : la richesse vient de l'extérieur, et elle est distribuée par un clan ou une armée. La gauche n'a pas de base fiscale à organiser, donc pas de base sociale à construire.
+**La rente avant la classe.** Pétrole, diamants, bois, aide : la richesse vient de l'extérieur ; elle est distribuée par un clan ou une armée. La gauche n'a pas de base fiscale à organiser, donc pas de base sociale à construire.
 
-**Le parti-État comme forme.** Presque partout, la gauche s'est confondue avec l'État, et l'État avec un homme. Le parti unique, le parti dominant ou la dynastie sont les mêmes formes, avec des noms différents.
+**Le parti-État comme forme.** Presque partout, la gauche s'est confondue avec l'État ; l'État avec un homme. Le parti unique, le parti dominant ou la dynastie sont les mêmes formes, avec des noms différents.
 
 **L'armée comme arbitre.** Les coups d'État sont le mode normal de succession. La gauche n'a jamais réussi à soumettre l'armée au pouvoir civil, sauf à São Tomé, où l'armée est faible.
 
@@ -90,11 +90,11 @@ Quatre traits reviennent.
 
 Ce texte ne couvre pas la **RDC** ni le **Cameroun**, qui ont leurs notes, ni le **Burundi** et le **Rwanda**, qui appartiennent à une autre histoire, ni les guerres et les mouvements armés dans leur détail.
 
-Il laisse une question ouverte, et elle est plus intéressante que la réponse. Pourquoi São Tomé-et-Principe est-il le seul pays de la région à avoir transformé un socialisme de libération en démocratie électorale ? La réponse n'est pas dans la doctrine. Elle est dans la taille, dans la faiblesse de la rente et dans l'absence d'une armée capable de confisquer le pouvoir.
+Il laisse une question ouverte ; elle est plus intéressante que la réponse. Pourquoi São Tomé-et-Principe est-il le seul pays de la région à avoir transformé un socialisme de libération en démocratie électorale ? La réponse n'est pas dans la doctrine. Elle est dans la taille, dans la faiblesse de la rente et dans l'absence d'une armée capable de confisquer le pouvoir.
 
 ## Explorez dans le simulateur
 
-Une gauche qui veut redistribuer doit chiffrer ce qu'elle propose, même dans une économie de rente. Le [simulateur fédéral](/simulateur-federal) permet de tester un impôt, une dépense ou une redistribution, et le [simulateur municipal](/simulateur-municipal) reprend la question à l'échelle d'une ville. La note sur [les gauches africaines](/blog/gauches-africaines-independance-socialisme) donne le cadre continental, et celle sur [le Congo](/blog/gauche-congolaise-lumumba-mobutu) et [le Cameroun](/blog/gauche-camerounaise-upc-independance) complètent la région.
+Une gauche qui veut redistribuer doit chiffrer ce qu'elle propose, même dans une économie de rente. Le [simulateur fédéral](/simulateur-federal) permet de tester un impôt, une dépense ou une redistribution ; le [simulateur municipal](/simulateur-municipal) reprend la question à l'échelle d'une ville. La note sur [les gauches africaines](/blog/gauches-africaines-independance-socialisme) donne le cadre continental, et celle sur [le Congo](/blog/gauche-congolaise-lumumba-mobutu) et [le Cameroun](/blog/gauche-camerounaise-upc-independance) complètent la région.
 
 > **Approfondir** : la note [Les gauches africaines](/blog/gauches-africaines-independance-socialisme) pour le cadre continental, et [La gauche congolaise](/blog/gauche-congolaise-lumumba-mobutu) pour la RDC.
 

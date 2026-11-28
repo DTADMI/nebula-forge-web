@@ -47,7 +47,7 @@ The Baath is a case where the word "socialism" survived without the left. The pa
 
 The regime is populist, anti-imperialist and repressive. It funds liberation movements and armed groups, and represses any opposition, including Islamists. Gaddafi's fall in 2011 opens a civil war from which the country has not recovered.
 
-**Libya is the extreme case of rentier socialism**: the state distributes oil without building institutions, and it collapses with its dictator.
+**Libya is the extreme case of rentier socialism**: the state distributes oil without building institutions; it collapses with its dictator.
 
 ## 5. Tunisia: Bourguiba, the UGTT and social democracy
 
@@ -55,7 +55,7 @@ Tunisia is the closest case to an Arab **social democracy**. **Habib Bourguiba**
 
 The **UGTT**, founded in 1946, is a powerful trade union centre, which took part in independence and then negotiated with the state. This alliance between a modernising party and a strong union produced a social model, but also an authoritarianism that lasted.
 
-In 1987, **Zine el-Abidine Ben Ali** overthrows Bourguiba, and the 2011 revolution ends his regime. Tunisia has since been the only country in the region to experience a democratic transition, fragile but real.
+In 1987, **Zine el-Abidine Ben Ali** overthrows Bourguiba; the 2011 revolution ends his regime. Tunisia has since been the only country in the region to experience a democratic transition, fragile but real.
 
 **Tunisia shows that a social left can exist without a strong left party**, carried by a union and a modernising administration.
 
@@ -71,7 +71,7 @@ The USFP took part in alternation governments from 1998, without turning the mon
 
 Iran experienced a nationalist left experiment with **Mohammad Mossadegh**, who nationalises oil in 1951 and is overthrown by a coup organised by the CIA and MI6 in 1953. The communist **Tudeh Party** is then repressed.
 
-The 1979 revolution overthrows the shah, and is carried by a coalition of Islamists, the left and liberals. The Islamists take power, and the left is eliminated: the Tudeh is banned, left organisations are repressed, and many of their militants are executed.
+The 1979 revolution overthrows the shah, and is carried by a coalition of Islamists, the left and liberals. The Islamists take power; the left is eliminated: the Tudeh is banned, left organisations are repressed, and many of their militants are executed.
 
 **Iran is the case where a revolution was confiscated by one faction**, and where the left paid the price of its alliance with the Islamists.
 
@@ -101,7 +101,7 @@ The country experienced military coups (1960, 1971, 1980), an economic crisis an
 
 Four traits recur.
 
-**Nationalism before class.** The Arab left was first anti-colonial, and it subordinated the social question to the national question. That gave it legitimacy, and it prevented it from thinking about internal inequalities.
+**Nationalism before class.** The Arab left was first anti-colonial; it subordinated the social question to the national question. That gave it legitimacy; it prevented it from thinking about internal inequalities.
 
 **The state as instrument.** Nationalise, plan, distribute: the left made the state the main agent of change. When the state was confiscated by a dictator or a faction, the left lost its instrument and its base.
 
@@ -113,11 +113,11 @@ Four traits recur.
 
 This text does not cover Israel, Jordan, Lebanon, Yemen, the Emirates and Saudi Arabia, each of which would require its own work. Nor does it deal with Kurdish movements, the 2011 Arab Springs in detail, or diasporic lefts.
 
-It leaves a question open, and it is more interesting than the answer. Why did the Arab left, which nationalised resources and distributed services, not produce a durable social democracy? The answer is not in culture. It is in rent, in the army, and in the absence of organised counter-powers.
+It leaves a question open; it is more interesting than the answer. Why did the Arab left, which nationalised resources and distributed services, not produce a durable social democracy? The answer is not in culture. It is in rent, in the army, and in the absence of organised counter-powers.
 
 ## Explore in the simulator
 
-A left that wants to redistribute must cost what it proposes, even in a rentier economy. The [federal simulator](/simulateur-federal) allows you to test a tax, a spending or a redistribution, and the [municipal simulator](/simulateur-municipal) takes the question to the scale of a city. [The atlas of lefts](/blog/atlas-gauches-collectivismes-monde) situates the region, and the note on [African lefts](/blog/gauches-africaines-independance-socialisme) allows comparison.
+A left that wants to redistribute must cost what it proposes, even in a rentier economy. The [federal simulator](/simulateur-federal) allows you to test a tax, a spending or a redistribution; the [municipal simulator](/simulateur-municipal) takes the question to the scale of a city. [The atlas of lefts](/blog/atlas-gauches-collectivismes-monde) situates the region; the note on [African lefts](/blog/gauches-africaines-independance-socialisme) allows comparison.
 
 > **Go deeper**: the note [The atlas of lefts](/blog/atlas-gauches-collectivismes-monde) for the general map, and [African lefts](/blog/gauches-africaines-independance-socialisme) for the Maghreb neighbourhood.
 

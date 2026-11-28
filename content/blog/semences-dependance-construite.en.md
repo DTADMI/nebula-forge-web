@@ -17,7 +17,7 @@ A seed is not an ordinary commodity, for a very simple reason: **it reproduces**
 
 The first means is agronomic. When two lines are crossed, the offspring is often a vigorous and productive **hybrid**, but the following generation no longer breeds true: replanting gives uneven plants and collapsing yields ([Wikipedia, hybrid seed](https://en.wikipedia.org/wiki/Hybrid_seed)).
 
-The consequence is direct, and it is not an accident: **the farmer must buy seed again every year**. The higher yield of the first generation is real, which makes the purchase rational; and the obligation to buy is not imposed, it is written into the genetics.
+The consequence is direct; it is not an accident: **the farmer must buy seed again every year**. The higher yield of the first generation is real, which makes the purchase rational; and the obligation to buy is not imposed, it is written into the genetics.
 
 This is an important point for what follows: dependency is not necessarily the product of an unjust rule. It can be the product of a real advance whose structure is commercial.
 
@@ -25,7 +25,7 @@ This is an important point for what follows: dependency is not necessarily the p
 
 After the Second World War, a set of high-yielding varieties was widely disseminated, together with irrigation, fertiliser and pesticides, often as a **technical package** ([Wikipedia, Green Revolution](https://en.wikipedia.org/wiki/Green_Revolution); [high-yielding variety](https://en.wikipedia.org/wiki/High-yielding_variety)).
 
-The production gains are documented, and must be taken seriously: in several countries, food production rose fast enough to outpace population. But the structural effects are equally documented, and they can be summarised in three lines.
+The production gains are documented, and must be taken seriously: in several countries, food production rose fast enough to outpace population. But the structural effects are equally documented; they can be summarised in three lines.
 
 **A transfer of costs.** The package requires fertiliser, irrigation and credit. A farmer who adopts it becomes more productive and more vulnerable, because each year those purchases must be financed before harvest.
 
@@ -37,15 +37,15 @@ The case of the **Punjab**, split between India and Pakistan, is the best docume
 
 ## 3. The legal interruption: plant variety rights
 
-The second means is legal. **Plant variety certificates** protect a new variety, and the international convention organising them distinguishes permitted and prohibited replanting ([Wikipedia, plant variety certificate](https://fr.wikipedia.org/wiki/Certificat_d%27obtention_v%C3%A9g%C3%A9tale); [international union for the protection of new varieties of plants](https://en.wikipedia.org/wiki/International_Union_for_the_Protection_of_New_Varieties_of_Plants)).
+The second means is legal. **Plant variety certificates** protect a new variety; the international convention organising them distinguishes permitted and prohibited replanting ([Wikipedia, plant variety certificate](https://fr.wikipedia.org/wiki/Certificat_d%27obtention_v%C3%A9g%C3%A9tale); [international union for the protection of new varieties of plants](https://en.wikipedia.org/wiki/International_Union_for_the_Protection_of_New_Varieties_of_Plants)).
 
-The history of this body of law is instructive, because it shows a shift. The earlier regime provided an **agricultural exemption**, allowing farmers to replant part of their harvest. That exemption was **narrowed** in the later revision of the convention, and its progressive removal in several countries turned replanting into a royalty to be paid. In other words, what had been a practice became a legal act, permitted or not.
+The history of this body of law is instructive, because it shows a shift. The earlier regime provided an **agricultural exemption**, allowing farmers to replant part of their harvest. That exemption was **narrowed** in the later revision of the convention; its progressive removal in several countries turned replanting into a royalty to be paid. In other words, what had been a practice became a legal act, permitted or not.
 
-Precision matters here: the law does not say "replanting a seed is forbidden". It says the variety is protected, that its reproduction is reserved to the title holder, and that the exemption is **optional** for states, hence can disappear without anyone voting an explicit prohibition.
+Precision matters here: the law does not say "replanting a seed is forbidden". It says the variety is protected, that its reproduction is reserved to the title holder; that the exemption is **optional** for states, hence can disappear without anyone voting an explicit prohibition.
 
 ## 4. The standard-setting interruption: the catalogue
 
-The third means is administrative, and the most effective because it is the least visible: to be **sold**, a variety must generally be listed in an official catalogue, according to criteria of distinctness, stability and uniformity ([Wikipedia, seed saving](https://en.wikipedia.org/wiki/Seed_saving)).
+The third means is administrative; the most effective because it is the least visible: to be **sold**, a variety must generally be listed in an official catalogue, according to criteria of distinctness, stability and uniformity ([Wikipedia, seed saving](https://en.wikipedia.org/wiki/Seed_saving)).
 
 Those criteria are designed for **industrial** trade: a variety must be uniform, hence identifiable in a laboratory, and stable, hence identical from one generation to the next. But farmer varieties are by definition **heterogeneous** and evolving: that is what makes them suited to local soils and climates, and what makes them non-compliant.
 
@@ -59,7 +59,7 @@ It was never commercialised, largely because of an international moratorium and 
 
 ## 6. Counter-institutions, and what holds
 
-Four families of responses exist, and they are complementary.
+Four families of responses exist; they are complementary.
 
 **Seed banks**, public or associational, which conserve diversity when it no longer has market value ([Wikipedia, seed bank](https://en.wikipedia.org/wiki/Seed_bank); [agricultural biodiversity](https://en.wikipedia.org/wiki/Agricultural_biodiversity)).
 
@@ -75,16 +75,16 @@ Four families of responses exist, and they are complementary.
 - The **number of varieties grown** in a region, and how it has changed over twenty years.
 - **Concentration of the seed market**, which explains part of the varietal choices available.
 - The **cost of inputs** relative to the value of the harvest, which measures the financial vulnerability of a farm.
-- The **existence of a replanting exemption** in national law, and the conditions of its application.
-- The **number of farmer varieties listed** in the catalogue, and the exemptions provided for them.
+- The **existence of a replanting exemption** in national law; the conditions of its application.
+- The **number of farmer varieties listed** in the catalogue; the exemptions provided for them.
 
 > **Go deeper: diversity is insurance, and insurance does not sell**
 >
-> Cultivated diversity has a decisive economic peculiarity: it **has no market value at the moment it is useful**. A variety nobody uses today is worth almost nothing; it will be worth something only on the day a fungus resistant to everything else appears. No buyer pays for that, so no private producer has an interest in conserving it, and the thinning of the gene pool stays **invisible in prices** - it appears only in a crisis. History provides documented examples: the Irish famine of 1845, born of dependence on a single potato variety, and the fragility of the cultivated banana, produced by cloning from a very narrow genetic base. The reasoning must be stated precisely, because it is often caricatured: diversity does not protect against every crisis, and modern varieties are not all fragile - some resist specific diseases better than older ones. The point lies elsewhere, and it is structural: diversity is a **collective insurance**, that is, a good whose return is deferred, diffuse and never attributable to whoever pays. It is exactly the problem described in [our note on ecological debt](/blog/dette-ecologique-budget-carbone-repartition): what protects everyone cannot be financed by a price paid by someone. Hence the practical consequence: conserving diversity depends on **public funding and collective practices**, not on the goodwill of markets. A policy that relies on the price signal will let erode the only resource that does not reconstitute itself once it is gone. See also [a territory becomes a resource](/blog/territoire-devient-ressource-pillage-extractivisme) and [intellectual property as an enclosure](/blog/propriete-intellectuelle-enclos-savoir).
+> Cultivated diversity has a decisive economic peculiarity: it **has no market value at the moment it is useful**. A variety nobody uses today is worth almost nothing; it will be worth something only on the day a fungus resistant to everything else appears. No buyer pays for that, so no private producer has an interest in conserving it; the thinning of the gene pool stays **invisible in prices** - it appears only in a crisis. History provides documented examples: the Irish famine of 1845, born of dependence on a single potato variety; the fragility of the cultivated banana, produced by cloning from a very narrow genetic base. The reasoning must be stated precisely, because it is often caricatured: diversity does not protect against every crisis, and modern varieties are not all fragile - some resist specific diseases better than older ones. The point lies elsewhere; it is structural: diversity is a **collective insurance**, that is, a good whose return is deferred, diffuse and never attributable to whoever pays. It is exactly the problem described in [our note on ecological debt](/blog/dette-ecologique-budget-carbone-repartition): what protects everyone cannot be financed by a price paid by someone. Hence the practical consequence: conserving diversity depends on **public funding and collective practices**, not on the goodwill of markets. A policy that relies on the price signal will let erode the only resource that does not reconstitute itself once it is gone. See also [a territory becomes a resource](/blog/territoire-devient-ressource-pillage-extractivisme) and [intellectual property as an enclosure](/blog/propriete-intellectuelle-enclos-savoir).
 
 ## Explore the simulator
 
-Share of purchased seed, input costs, diversity premiums: these are parameters, and they can be modelled. Our [federal simulator](/simulateur-federal) shows what each assumption changes in a farm's margin, instead of debating agricultural models in principle.
+Share of purchased seed, input costs, diversity premiums: these are parameters; they can be modelled. Our [federal simulator](/simulateur-federal) shows what each assumption changes in a farm's margin, instead of debating agricultural models in principle.
 
 > **Further reading**
 >

@@ -3,7 +3,7 @@ id: gauches-caraibes
 order: 250
 title: "Les gauches des Caraïbes : plantations, souveraineté et petits États"
 titleEn: "Caribbean lefts: plantations, sovereignty and small states"
-excerpt: "Cuba, Haïti, Jamaïque, Grenade, Trinité, Guyane, Porto Rico : dans des économies de plantation et de dépendance, la gauche a cherché la souveraineté avant la redistribution. Ce qu'elle a construit, ce qu'elle a perdu, et ce que les petits États changent à la question sociale."
+excerpt: "Cuba, Haïti, Jamaïque, Grenade, Trinité, Guyane, Porto Rico : dans des économies de plantation et de dépendance, la gauche a cherché la souveraineté avant la redistribution. Ce qu'elle a construit, ce qu'elle a perdu ; ce que les petits États changent à la question sociale."
 excerptEn: "Cuba, Haiti, Jamaica, Grenada, Trinidad, Guyana, Puerto Rico: in plantation economies of dependence, the left sought sovereignty before redistribution. What it built, what it lost, and what small states change about the social question."
 category: Démocratie & Société
 date: 2026-11-26
@@ -17,9 +17,9 @@ Ce texte décrit sept cas : Cuba, Haïti, la Jamaïque, la Grenade, Trinité-et-
 
 ## 1. Cuba : la révolution et le modèle
 
-La révolution cubaine de 1959 est le cas le plus connu, et le plus mal compris. **Fidel Castro** renverse Batista, et le régime se définit comme socialiste après l'invasion de la baie des Cochons en 1961. Le Parti communiste de Cuba est fondé en 1965, et le pays nationalise les entreprises états-uniennes, la terre et l'industrie.
+La révolution cubaine de 1959 est le cas le plus connu ; le plus mal compris. **Fidel Castro** renverse Batista ; le régime se définit comme socialiste après l'invasion de la baie des Cochons en 1961. Le Parti communiste de Cuba est fondé en 1965 ; le pays nationalise les entreprises états-uniennes, la terre et l'industrie.
 
-Cuba obtient des résultats réels : alphabétisation, santé, espérance de vie, réduction des inégalités. Il obtient aussi une dépendance à l'URSS, un parti unique, une répression des oppositions et une économie de pénurie. La chute de l'URSS en 1991 plonge le pays dans la « période spéciale », et les réformes des années 2010 ouvrent lentement l'économie privée.
+Cuba obtient des résultats réels : alphabétisation, santé, espérance de vie, réduction des inégalités. Il obtient aussi une dépendance à l'URSS, un parti unique, une répression des oppositions et une économie de pénurie. La chute de l'URSS en 1991 plonge le pays dans la « période spéciale » ; les réformes des années 2010 ouvrent lentement l'économie privée.
 
 **Cuba est le cas où la gauche a conquis la souveraineté et perdu la liberté**, et où les acquis sociaux ont survécu à la crise grâce à un État qui contrôle tout. C'est un bilan, pas un modèle.
 
@@ -35,7 +35,7 @@ Après la chute des Duvalier, **Jean-Bertrand Aristide** et le mouvement Lavalas
 
 La Jamaïque est le cas le plus intéressant de **socialisme démocratique** dans la région. **Michael Manley**, du Parti national du peuple, gouverne de 1972 à 1980, puis de 1989 à 1992. Il nationalise la bauxite, développe l'éducation et la santé, et se rapproche de Cuba.
 
-Le programme est social-démocrate : redistribution, emploi, souveraineté sur les ressources. Mais la crise pétrolière, la fuite des capitaux, l'opposition du FMI et la polarisation politique ont raison de lui. Manley perd l'élection de 1980, et la Jamaïque entre dans une période d'ajustement structurel.
+Le programme est social-démocrate : redistribution, emploi, souveraineté sur les ressources. Mais la crise pétrolière, la fuite des capitaux, l'opposition du FMI et la polarisation politique ont raison de lui. Manley perd l'élection de 1980 ; la Jamaïque entre dans une période d'ajustement structurel.
 
 **La Jamaïque montre qu'un socialisme démocratique peut être élu et défait**, et que la dépendance extérieure pèse plus lourd que le programme.
 
@@ -49,15 +49,15 @@ En octobre 1983, une faction du parti, menée par Bernard Coard, renverse Bishop
 
 ## 5. Trinité-et-Tobago : Eric Williams et le pétrole
 
-Trinité-et-Tobago est gouverné de 1956 à 1986 par **Eric Williams** et le People's National Movement. Williams est un historien et un nationaliste, auteur de *Capitalism and Slavery* (1944), et son programme est réformiste : éducation, industrie, souveraineté sur le pétrole.
+Trinité-et-Tobago est gouverné de 1956 à 1986 par **Eric Williams** et le People's National Movement. Williams est un historien et un nationaliste, auteur de *Capitalism and Slavery* (1944) ; son programme est réformiste : éducation, industrie, souveraineté sur le pétrole.
 
-Le pays profite du pétrole et du gaz, et il développe une classe moyenne et une industrie. Mais la dépendance à la rente, la corruption et les inégalités ethniques (Africains et Indiens) structurent la politique. **Trinité est le cas d'un nationalisme pétrolier qui n'a jamais été socialiste**, et qui a produit un État-providence limité.
+Le pays profite du pétrole et du gaz ; il développe une classe moyenne et une industrie. Mais la dépendance à la rente, la corruption et les inégalités ethniques (Africains et Indiens) structurent la politique. **Trinité est le cas d'un nationalisme pétrolier qui n'a jamais été socialiste**, et qui a produit un État-providence limité.
 
 ## 6. La Guyane : Jagan, Burnham et le socialisme coopératif
 
 La Guyane est traversée par le conflit entre **Cheddi Jagan**, marxiste d'origine indienne, et **Forbes Burnham**, leader du People's National Congress, d'origine africaine. Après l'indépendance de 1966, Burnham gouverne et proclame en 1970 la « République coopérative », avec un programme de socialisme coopératif : nationalisations, coopératives, contrôle de l'économie.
 
-Le régime devient autoritaire, et la Guyane s'appauvrit. Jagan revient au pouvoir en 1992 et libéralise l'économie. **La Guyane montre que le socialisme coopératif peut être un instrument de pouvoir ethnique**, et que la division coloniale entre Indiens et Africains a pesé plus lourd que l'idéologie.
+Le régime devient autoritaire ; la Guyane s'appauvrit. Jagan revient au pouvoir en 1992 et libéralise l'économie. **La Guyane montre que le socialisme coopératif peut être un instrument de pouvoir ethnique**, et que la division coloniale entre Indiens et Africains a pesé plus lourd que l'idéologie.
 
 ## 7. Porto Rico : le statut avant la classe
 
@@ -69,9 +69,9 @@ La gauche portoricaine est traversée par la question du **statut** : indépenda
 
 ## 8. La France d'outre-mer : Césaire et l'indépendantisme
 
-La Martinique et la Guadeloupe sont des départements français depuis 1946. **Aimé Césaire**, poète et homme politique, théoricien de la négritude, est maire de Fort-de-France et député, et il défend la départementalisation avant de la critiquer : l'assimilation a apporté des droits sociaux, mais elle a aussi détruit l'économie locale et laissé la dépendance.
+La Martinique et la Guadeloupe sont des départements français depuis 1946. **Aimé Césaire**, poète et homme politique, théoricien de la négritude, est maire de Fort-de-France et député ; il défend la départementalisation avant de la critiquer : l'assimilation a apporté des droits sociaux, mais elle a aussi détruit l'économie locale et laissé la dépendance.
 
-Les mouvements indépendantistes et autonomistes se développent à partir des années 1960, avec des épisodes de répression. **La gauche antillaise est donc double : une gauche de gestion, intégrée à la République, et une gauche de rupture, qui demande la souveraineté.**
+Les mouvements indépendantistes et autonomistes se développent à partir des années 1960, avec des épisodes de répression. **La gauche antillaise est donc double : une gauche de gestion, intégrée à la République ; une gauche de rupture, qui demande la souveraineté.**
 
 ## 9. Tableau comparatif
 
@@ -90,23 +90,23 @@ Les mouvements indépendantistes et autonomistes se développent à partir des a
 
 Quatre traits reviennent.
 
-**La souveraineté avant la classe.** Dans des économies de plantation, la question première est de savoir qui décide des ressources : le propriétaire colonial, la métropole, le FMI ou l'État national. La gauche a donc été d'abord anticoloniale, et la redistribution est venue après.
+**La souveraineté avant la classe.** Dans des économies de plantation, la question première est de savoir qui décide des ressources : le propriétaire colonial, la métropole, le FMI ou l'État national. La gauche a donc été d'abord anticoloniale ; la redistribution est venue après.
 
 **La dépendance extérieure.** Sucre, bananes, bauxite, pétrole, tourisme, transferts : les petits États ne contrôlent ni leurs prix ni leurs capitaux. Un programme social peut être élu et défait par une crise extérieure, comme en Jamaïque.
 
-**La taille comme contrainte.** Un petit État n'a pas le marché intérieur, la main-d'œuvre ni les institutions d'un grand. La nationalisation y est plus fragile, et la diversification plus difficile.
+**La taille comme contrainte.** Un petit État n'a pas le marché intérieur, la main-d'œuvre ni les institutions d'un grand. La nationalisation y est plus fragile ; la diversification plus difficile.
 
-**La division ethnique et raciale.** Guyane, Trinité, Haïti : la gauche a été traversée par des clivages hérités de la plantation et de la colonisation, et elle a parfois reproduit ces clivages au lieu de les dépasser.
+**La division ethnique et raciale.** Guyane, Trinité, Haïti : la gauche a été traversée par des clivages hérités de la plantation et de la colonisation ; elle a parfois reproduit ces clivages au lieu de les dépasser.
 
 ## 11. Ce que ce texte ne résout pas
 
 Ce texte ne couvre pas la Barbade, Sainte-Lucie, la Dominique, Antigua, Saint-Vincent, Belize, les Bahamas, Curaçao et les autres îles néerlandaises, qui demanderaient chacun un travail. Il ne traite pas non plus la diaspora caribéenne en Europe et aux États-Unis, qui pèse sur les économies par les transferts et les idées.
 
-Il laisse une question ouverte, et elle est plus intéressante que la réponse. Pourquoi Cuba est-il le seul régime socialiste durable de l'hémisphère, alors que les autres expériences ont été défaites ou n'ont jamais décollé ? La réponse n'est pas dans la doctrine. Elle est dans la rente soviétique, dans la répression et dans la géographie d'un État qui a pu tenir parce qu'il contrôlait son territoire et son économie.
+Il laisse une question ouverte ; elle est plus intéressante que la réponse. Pourquoi Cuba est-il le seul régime socialiste durable de l'hémisphère, alors que les autres expériences ont été défaites ou n'ont jamais décollé ? La réponse n'est pas dans la doctrine. Elle est dans la rente soviétique, dans la répression et dans la géographie d'un État qui a pu tenir parce qu'il contrôlait son territoire et son économie.
 
 ## Explorez dans le simulateur
 
-Une gauche qui veut redistribuer doit chiffrer ce qu'elle propose, même dans un petit État. Le [simulateur fédéral](/simulateur-federal) permet de tester un impôt, une dépense ou une redistribution, et le [simulateur municipal](/simulateur-municipal) reprend la question à l'échelle d'une ville. L'[atlas des gauches](/blog/atlas-gauches-collectivismes-monde) situe la région, et la note sur [les gauches latino-américaines](/blog/gauches-latinoamericaines-cycles) permet la comparaison.
+Une gauche qui veut redistribuer doit chiffrer ce qu'elle propose, même dans un petit État. Le [simulateur fédéral](/simulateur-federal) permet de tester un impôt, une dépense ou une redistribution ; le [simulateur municipal](/simulateur-municipal) reprend la question à l'échelle d'une ville. L'[atlas des gauches](/blog/atlas-gauches-collectivismes-monde) situe la région ; la note sur [les gauches latino-américaines](/blog/gauches-latinoamericaines-cycles) permet la comparaison.
 
 > **Approfondir** : la note [Les gauches latino-américaines](/blog/gauches-latinoamericaines-cycles) pour le continent, et [L'atlas des gauches](/blog/atlas-gauches-collectivismes-monde) pour la carte générale.
 
