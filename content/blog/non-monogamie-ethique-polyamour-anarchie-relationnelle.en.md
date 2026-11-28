@@ -50,7 +50,7 @@ In other words: the monogamous couple is, historically, an **economic unit**, no
 - **Building a chosen family**: mutual-aid networks that don't run through marriage.
 - **Refusing property over bodies and affects**: no one "belongs" to anyone, even in intimacy.
 
-This is exactly the extension of our previous note's critique: against the market that turns the partner into a consumable, ethical non-monogamy opposes a **gift economy** - bonds woven by reciprocity, not by calculation.
+This is exactly the extension of [our previous note's critique](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques): against the market that turns the partner into a consumable, ethical non-monogamy opposes a **gift economy** - bonds woven by reciprocity, not by calculation.
 
 ## The double edge: resistance or recuperation?
 
@@ -60,7 +60,7 @@ Ethical non-monogamy **can** be a radical act. But it can also be **recuperated*
 
 And above all: on the apps, non-monogamy can become **one more market** - no longer "the market of one partner", but "the market of several". Swiping profiles in parallel, "optimizing" one's "portfolio" of relationships, treating each partner as an interchangeable option: that is consumerism, simply multiplied.
 
-The line is thin, and it is political: non-monogamy is a **resistance** when it disentangles love from calculation and property. It is a **recuperation** when it merely extends market logic to more bodies. The criterion is the same as the previous note: **does it make people more lucid and freer, or less?**
+The line is thin, and it is political: non-monogamy is a **resistance** when it disentangles love from calculation and property. It is a **recuperation** when it merely extends market logic to more bodies. The criterion is the same as [the previous note](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques): **does it make people more lucid and freer, or less?**
 
 ## The limits, the pros, the cons - and the fact that it's not for everyone
 

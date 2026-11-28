@@ -11,7 +11,7 @@ status: published
 slug: atlas-gauches-collectivismes-monde
 ---
 
-Une note sur le Canada, une sur l'Afrique subsaharienne, une sur l'Océanie, une sur l'Amérique latine, trois sur l'Asie, une sur l'Arctique. Prise séparément, chacune raconte une histoire nationale ou régionale. Prises ensemble, elles font apparaître autre chose : les mêmes formes reviennent, et elles ne sont pas toutes des partis.
+Une [note sur le Canada](/blog/collectivisme-canada-cooperatives-communs-histoire), une sur l'[Afrique subsaharienne](/blog/gauches-africaines-independance-socialisme), une sur l'[Océanie](/blog/gauches-oceaniennes-travaillisme-coutume), une sur l'[Amérique latine](/blog/gauches-latinoamericaines-cycles), trois sur l'Asie ([Sud](/blog/gauches-asie-du-sud), [Sud-Est](/blog/gauches-asie-du-sud-est), [Est](/blog/gauches-asie-de-l-est)), une sur l'[Arctique](/blog/gauches-arctique-peuples-cooperatives). Prise séparément, chacune raconte une histoire nationale ou régionale. Prises ensemble, elles font apparaître autre chose : les mêmes formes reviennent, et elles ne sont pas toutes des partis.
 
 Cet atlas est un mode d'emploi. Il explique comment les notes ont été construites, ce qu'elles permettent de comparer, et ce qu'elles ne couvrent pas.
 
@@ -107,7 +107,7 @@ L'atlas couvre l'Afrique subsaharienne, l'Amérique latine, l'Asie du Sud, du Su
 - l'**Europe**, qui a ses propres notes et ses propres traditions, et qui mériterait un atlas séparé ;
 - le **Moyen-Orient et l'Afrique du Nord**, où les gauches ont été écrasées par les régimes militaires et les guerres ;
 - l'**Asie centrale et le Caucase**, dont les gauches ont été formées par l'URSS et par l'indépendance ;
-- les **Caraïbes**, traitées en partie dans la note latino-américaine, mais qui mériteraient une note ;
+- les **Caraïbes**, traitées en partie dans la [note latino-américaine](/blog/gauches-latinoamericaines-cycles), mais qui mériteraient une note ;
 - les **États-Unis**, qui ont leurs propres traditions et leurs propres mouvements, et qui sont traités ailleurs.
 
 Ces absences ne sont pas des jugements de valeur. Ce sont des limites de temps et de compétence, et elles sont déclarées.

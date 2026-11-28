@@ -20,7 +20,7 @@ status: published
 slug: mythe-leaders-figures-messianiques-mouvements-sociaux
 ---
 
-In 1965, six Tongan boys were shipwrecked. Fifteen months later, they were found alive -- and in good health. They survived by cooperating, without a chief, without hierarchy. We already told this story in our piece on the myth of selfish human nature.
+In 1965, six Tongan boys were shipwrecked. Fifteen months later, they were found alive -- and in good health. They survived by cooperating, without a chief, without hierarchy. We already told this story in [our piece on the myth of selfish human nature](/blog/mythe-nature-humaine-egoisme-cooperation-altruisme).
 
 But this story says something else too. It says that the figure of the leader -- the one who decides, who commands, who "leads" -- is not a natural necessity. It is a construction. And like any construction, it has a history.
 

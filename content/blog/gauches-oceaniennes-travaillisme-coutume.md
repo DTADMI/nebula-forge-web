@@ -15,7 +15,7 @@ En 1856, des charpentiers de Melbourne obtiennent la journée de huit heures, et
 
 Quatre dates, quatre échelles, et une même question : qu'est-ce qu'une gauche quand le pays est petit, la mer est immense, et la coutume est une institution politique ?
 
-Cet article traite l'Australie, la Nouvelle-Zélande, la Mélanésie, la Polynésie et la Micronésie. Il laisse de côté l'Antarctique, qui n'a pas de population permanente, et il renvoie à la note sur l'Arctique pour les peuples circumpolaires.
+Cet article traite l'Australie, la Nouvelle-Zélande, la Mélanésie, la Polynésie et la Micronésie. Il laisse de côté l'Antarctique, qui n'a pas de population permanente, et il renvoie à la [note sur l'Arctique](/blog/gauches-arctique-peuples-cooperatives) pour les peuples circumpolaires.
 
 ## 1. Le travaillisme australien : le syndicat avant le parti
 

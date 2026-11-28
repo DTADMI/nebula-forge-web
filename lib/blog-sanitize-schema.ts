@@ -17,5 +17,17 @@ export const blogSanitizeSchema: Schema = {
       ["className", "blog-deepdive-summary"],
     ],
     nav: [["className", "blog-more"], "ariaLabel"],
+    // Glossary links carry their definition as a tooltip (see
+    // `lib/blog-glossary-remark.ts`): the sanitizer must keep both, otherwise
+    // the link renders but the definition disappears.
+    a: [
+      // Drop the default restricted `className` rule (it only allows the
+      // footnote class); our glossary links need their own class.
+      ...(defaultSchema.attributes?.a ?? []).filter(
+        (attribute) => !(Array.isArray(attribute) && attribute[0] === "className")
+      ),
+      "className",
+      "data-tooltip",
+    ],
   },
 };

@@ -45,7 +45,7 @@ An environmental standard, a public health rule, a construction requirement: all
 
 Three consequences follow, and they are mechanical. First, the norm becomes **reversible without public debate**: what years of expertise built can be undone by an order. Next, the arbitration changes hands: it is no longer Parliament or health expertise that decides, but a ministry whose mission is competitiveness. Finally, the burden of proof shifts: to keep a standard, you will have to show it does not cost too much, rather than the reverse.
 
-This is exactly the mechanism our note on regulatory capture describes: when the regulated obtains the power to write the rule, the rule survives formally and changes function.
+This is exactly the mechanism [our note on regulatory capture](/blog/capture-reglementaire-regle-sert-regules) describes: when the regulated obtains the power to write the rule, the rule survives formally and changes function.
 
 ## What "mini-USA" describes correctly, and where the comparison stops
 
@@ -63,7 +63,7 @@ Three mechanisms, and they must be named separately because their effects differ
 
 **Thresholds.** Moving from 45,000 to 35,000 permanent residents a year, and halving temporary immigration, is not neutral: it reduces the workforce in entire sectors (health, restaurants, agriculture, technology), and it shifts pressure onto people already here, whose status becomes more precarious as the queue lengthens.
 
-**Closed permits.** A permit tied to an employer gives that employer bargaining power the worker cannot exercise: reporting conditions means risking your status. This is the mechanism described in our note on the status trap, and it produces super-exploitation without any law prescribing it.
+**Closed permits.** A permit tied to an employer gives that employer bargaining power the worker cannot exercise: reporting conditions means risking your status. This is the mechanism described in [our note on the status trap](/blog/piege-statut-migrant-permis-fermes-titres-sejour), and it produces super-exploitation without any law prescribing it.
 
 **Secularism.** Banning a religious symbol for daycare employees and volunteer parents has a measurable and known effect: it excludes people from the public service on the basis of a belonging, and it does so in the most feminised and lowest-paid jobs. That is not a side effect: it is the intended effect of the text, and owning it does not make it less discriminatory.
 
@@ -98,7 +98,7 @@ A majority government is not brought down by a petition. But none of the above i
 
 **Municipalities and institutions.** A city, a school board, a hospital can refuse to apply a degraded reception policy, or decide to offset it. These are not symbolic gestures: they are services.
 
-**Elections.** The 7 December 2026 by-elections in three Quebec ridings are the occasion to make the direction described here cost politically, and our note on those by-elections shows how to read each scenario.
+**Elections.** The 7 December 2026 by-elections in three Quebec ridings are the occasion to make the direction described here cost politically, and [our note on those by-elections](/blog/guide-vote-partielles-federales-decembre-2026) shows how to read each scenario.
 
 ## In closing
 

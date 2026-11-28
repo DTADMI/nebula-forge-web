@@ -5,6 +5,7 @@ import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import rehypeSanitize from "rehype-sanitize";
 import { remarkBlogBlocks } from "@/lib/blog-blocks-remark";
+import { remarkBlogGlossary } from "@/lib/blog-glossary-remark";
 import { blogSanitizeSchema } from "@/lib/blog-sanitize-schema";
 import { getBlogPost, getBlogPosts, type BlogPost } from "@/lib/data";
 import { getAdjacentPosts, getRelatedPosts } from "@/lib/blog-related";
@@ -90,7 +91,7 @@ function buildView(
 
   const body = content ? (
     <Markdown
-      remarkPlugins={[remarkGfm, remarkBlogBlocks]}
+      remarkPlugins={[remarkGfm, remarkBlogBlocks, remarkBlogGlossary]}
       rehypePlugins={[[rehypeSanitize, blogSanitizeSchema]]}
       components={{
         h2: ({ children, node: _node, ...props }) => (

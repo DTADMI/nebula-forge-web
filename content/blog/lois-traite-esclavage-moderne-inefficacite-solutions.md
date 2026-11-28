@@ -39,7 +39,7 @@ Et cette inertie a une généalogie. Le droit moderne de la traite est né dans 
 
 ## Le Canada : la loi qui ne punit rien
 
-La **loi S-211**, intitulée *Loi sur la lutte contre le travail forcé et le travail des enfants dans les chaînes d'approvisionnement*, a été adoptée en 2023. Son objectif déclaré est d'« accroître la transparence » : les entreprises doivent publier un rapport sur les risques dans leurs chaînes. C'est un progrès documentaire, et c'est presque tout.
+La **[loi S-211](https://www.parl.ca/legisinfo/fr/projet-de-loi/44-1/s-211 "Loi sur la lutte contre le travail forcé et le travail des enfants dans les chaînes d'approvisionnement, 2023")**, intitulée *Loi sur la lutte contre le travail forcé et le travail des enfants dans les chaînes d'approvisionnement*, a été adoptée en 2023. Son objectif déclaré est d'« accroître la transparence » : les entreprises doivent publier un rapport sur les risques dans leurs chaînes. C'est un progrès documentaire, et c'est presque tout.
 
 La loi **ne prévoit pas de sanction significative** en cas de manquement, et elle ne touche pas au mécanisme qui fabrique les victimes sur le sol canadien : le **permis de travail fermé**. Le pays a donc, d'un côté, un rapporteur de l'ONU qui qualifie son programme de travailleurs étrangers temporaires de « vivier pour les formes contemporaines d'esclavage », et de l'autre, une loi de transparence qui laisse ce programme en place. On documente le problème en s'interdisant de le résoudre.
 

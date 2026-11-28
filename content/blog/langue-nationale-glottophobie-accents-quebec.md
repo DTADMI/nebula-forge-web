@@ -103,7 +103,7 @@ D'abord, on s'acharne sur les immigrantes et immigrants, les plus faciles à bl�
 
 > **Approfondir : ce que dit la loi 96**
 >
-> La Charte de la langue française (loi 101, 1977) a fait du français la langue officielle du Québec. La loi 96 (2022), *Loi sur la langue officielle et commune du Québec, le français*, a renforcé les obligations : affichage, commerce, francisation des entreprises. Ces outils ne sont pas anodins, et la protection du français dans un continent anglophone est légitime. Le problème n'est pas le principe ; c'est le choix de la cible et des moyens. Une amende ne fait pas apprendre une langue. Un cours gratuit, oui.
+> La [Charte de la langue française](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-11 "Charte de la langue française, RLRQ c C-11 (loi 101, 1977)") (loi 101, 1977) a fait du français la langue officielle du Québec. La [loi 96](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-11 "Loi sur la langue officielle et commune du Québec, le français (2022), modifiant la Charte") (2022), *Loi sur la langue officielle et commune du Québec, le français*, a renforcé les obligations : affichage, commerce, francisation des entreprises. Ces outils ne sont pas anodins, et la protection du français dans un continent anglophone est légitime. Le problème n'est pas le principe ; c'est le choix de la cible et des moyens. Une amende ne fait pas apprendre une langue. Un cours gratuit, oui.
 >
 > - Ministère de la Langue française du Québec, *Immigration et apprentissage du français*.
 > - CanLII, *Loi sur la langue officielle et commune du Québec, le français*, LQ 2022, c 14.

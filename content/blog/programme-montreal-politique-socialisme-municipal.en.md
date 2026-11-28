@@ -4,7 +4,7 @@ You may have already voted for a municipal program without knowing what was real
 
 From the start, this blog has announced its project: not only to critique capitalism, but to "build the premises of a political program" - a program that organizations, and especially Montreal, could take up. This note is those premises: no longer separate diagnoses, but a program, assembled.
 
-Every measure below is concrete, fundable, and already detailed in a dedicated note (link to each note). The principle uniting them fits in two words: decommodify and democratize. Take life out of the market, and give power back to the people.
+Every measure below is concrete, fundable, and already detailed in this programme's notes, section by section. The principle uniting them fits in two words: decommodify and democratize. Take life out of the market, and give power back to the people.
 
 ## 🏠 1. Housing: a right, not an investment
 

@@ -26,7 +26,7 @@ And this inertia has a genealogy. Modern anti-trafficking law was born in the wa
 
 ## Canada: the law that punishes nothing
 
-**Bill S-211**, the *Fighting Against Forced Labour and Child Labour in Supply Chains Act*, was enacted in 2023. Its stated purpose is to "increase transparency": companies must publish a report on risks in their supply chains. It is documentation progress, and that is almost all.
+**[Bill S-211](https://www.parl.ca/legisinfo/en/bill/44-1/s-211 "Fighting Against Forced Labour and Child Labour in Supply Chains Act, 2023")**, the *Fighting Against Forced Labour and Child Labour in Supply Chains Act*, was enacted in 2023. Its stated purpose is to "increase transparency": companies must publish a report on risks in their supply chains. It is documentation progress, and that is almost all.
 
 The law **provides no significant penalty** for non-compliance, and it does not touch the mechanism that manufactures victims on Canadian soil: the **closed work permit**. So the country has, on one side, a UN rapporteur calling its Temporary Foreign Worker Program a "breeding ground for contemporary forms of slavery," and on the other, a transparency law that leaves that program in place. It documents the problem while forbidding itself from solving it.
 

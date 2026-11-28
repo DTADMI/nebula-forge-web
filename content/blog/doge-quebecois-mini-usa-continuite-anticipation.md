@@ -45,7 +45,7 @@ Une norme environnementale, une règle de santé publique, une exigence de const
 
 Trois conséquences en découlent, et elles sont mécaniques. D'abord, la norme devient **réversible sans débat public** : ce qui a été construit par des années d'expertise peut être défait par un arrêté. Ensuite, l'arbitrage change de titulaire : ce n'est plus le Parlement ni l'expertise sanitaire qui tranche, c'est un ministère dont la mission est la compétitivité. Enfin, la charge de la preuve se déplace : pour conserver une norme, il faudra démontrer qu'elle ne coûte pas trop cher, et non l'inverse.
 
-C'est exactement le mécanisme que décrit notre note sur la capture réglementaire : quand celui qui est réglé obtient le pouvoir d'écrire la règle, la règle survit formellement et change de fonction.
+C'est exactement le mécanisme que décrit [notre note sur la capture réglementaire](/blog/capture-reglementaire-regle-sert-regules) : quand celui qui est réglé obtient le pouvoir d'écrire la règle, la règle survit formellement et change de fonction.
 
 ## Ce que « mini-USA » décrit correctement, et où la comparaison s'arrête
 
@@ -63,7 +63,7 @@ Trois mécanismes, et il faut les nommer séparément parce qu'ils n'ont pas les
 
 **Les seuils.** Passer de 45 000 à 35 000 résidents permanents par année, et réduire de moitié l'immigration temporaire, n'est pas neutre : cela réduit la population active dans des secteurs entiers (santé, restauration, agriculture, technologie), et cela déplace la pression sur les personnes déjà présentes, dont le statut devient plus précaire à mesure que la file s'allonge.
 
-**Les permis fermés.** Un permis lié à un employeur donne à celui-ci un pouvoir de négociation que le travailleur ne peut pas exercer : dénoncer des conditions, c'est risquer son statut. C'est le mécanisme décrit dans notre note sur le piège du statut, et il produit de la surexploitation sans qu'aucune loi ne la prescrive.
+**Les permis fermés.** Un permis lié à un employeur donne à celui-ci un pouvoir de négociation que le travailleur ne peut pas exercer : dénoncer des conditions, c'est risquer son statut. C'est le mécanisme décrit dans [notre note sur le piège du statut](/blog/piege-statut-migrant-permis-fermes-titres-sejour), et il produit de la surexploitation sans qu'aucune loi ne la prescrive.
 
 **La laïcité.** Interdire un signe religieux à des employées de garderie et à des parents bénévoles a un effet mesurable et connu : il exclut du service public des personnes sur la base d'une appartenance, et il le fait dans les métiers les plus féminisés et les moins payés. Ce n'est pas un effet secondaire : c'est l'effet voulu du texte, et l'assumer ne le rend pas moins discriminatoire.
 
@@ -98,7 +98,7 @@ Un gouvernement majoritaire ne se renverse pas avec une pétition. Mais tout ce 
 
 **Les municipalités et les institutions.** Une ville, une commission scolaire, un hôpital peuvent refuser d'appliquer une politique d'accueil dégradée, ou décider de la compenser. Ce ne sont pas des gestes symboliques : ce sont des services.
 
-**Les élections.** Les partielles du 7 décembre 2026 dans trois circonscriptions québécoises sont l'occasion de faire payer politiquement la direction décrite ici, et notre note sur ces partielles montre comment lire chaque scénario.
+**Les élections.** Les partielles du 7 décembre 2026 dans trois circonscriptions québécoises sont l'occasion de faire payer politiquement la direction décrite ici, et [notre note sur ces partielles](/blog/guide-vote-partielles-federales-decembre-2026) montre comment lire chaque scénario.
 
 ## En guise de conclusion
 

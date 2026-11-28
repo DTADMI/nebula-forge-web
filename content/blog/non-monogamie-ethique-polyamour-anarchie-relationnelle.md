@@ -72,7 +72,7 @@ Autrement dit : le couple monogame est, historiquement, une **unité économique
 - **Bâtir une famille choisie** : des réseaux d'entraide qui ne passent pas par le mariage.
 - **Refuser la propriété sur les corps et les affects** : personne n'« appartient » à personne, même dans l'intimité.
 
-C'est exactement le prolongement de la critique de notre note précédente : contre le marché qui transforme le·a partenaire en consommable, la non-monogamie éthique oppose une **économie du don** - des liens tissés par la réciprocité, pas par le calcul.
+C'est exactement le prolongement de la critique de [notre note précédente](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques) : contre le marché qui transforme le·a partenaire en consommable, la non-monogamie éthique oppose une **économie du don** - des liens tissés par la réciprocité, pas par le calcul.
 
 ## Le double tranchant : résistance ou récupération ?
 
@@ -82,7 +82,7 @@ La non-monogamie éthique **peut** être un acte radical. Mais elle peut aussi �
 
 Et surtout : sur les applications, la non-monogamie peut devenir un **marché de plus** - non plus « le marché d'un·e partenaire », mais « le marché de plusieurs ». Swiper des profils en parallèle, « optimiser » son « portefeuille » de relations, traiter chaque partenaire comme une option interchangeable : c'est le consumérisme, simplement multiplié.
 
-La frontière est mince, et elle est politique : la non-monogamie est une **résistance** quand elle désenclave l'amour du calcul et de la propriété. Elle est une **récupération** quand elle ne fait qu'étendre la logique du marché à davantage de corps. Le critère, c'est le même que pour la note précédente : **est-ce que ça rend les gens plus lucides et plus libres, ou moins ?**
+La frontière est mince, et elle est politique : la non-monogamie est une **résistance** quand elle désenclave l'amour du calcul et de la propriété. Elle est une **récupération** quand elle ne fait qu'étendre la logique du marché à davantage de corps. Le critère, c'est le même que pour [la note précédente](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques) : **est-ce que ça rend les gens plus lucides et plus libres, ou moins ?**
 
 ## Les limites, les pour, les contre - et le fait que ce n'est pas pour tout le monde
 

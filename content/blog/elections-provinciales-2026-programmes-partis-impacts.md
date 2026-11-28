@@ -112,7 +112,7 @@ Sur la santé : promis, améliorer l'accès ; réforme, projet de loi 15, créat
 
 Sur le troisième lien : promis, réalisé ? Non, abandonné, puis renvoyé vers le transport collectif.
 
-Sur la langue et la laïcité : promis ; loi 21 en 2019 et loi 96 en 2022.
+Sur la langue et la laïcité : promis ; [loi 21](https://www.legisquebec.gouv.qc.ca/fr/document/lc/L-0.3 "Loi sur la laïcité de l'État (2019)") en 2019 et [loi 96](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-11 "Loi sur la langue officielle et commune du Québec, le français (2022)") en 2022.
 
 Sur l'immigration : promis, contrôler les seuils ; seuils relevés, puis plus de 500 000 résidents non permanents.
 

@@ -13,7 +13,7 @@ slug: guide-vote-partielles-federales-decembre-2026
 
 Le 7 décembre 2026, trois circonscriptions québécoises votent : Laurier–Sainte-Marie, Rosemont–La Petite-Patrie et Saint-Hyacinthe–Bagot–Acton. Le gouvernement dispose déjà de sa majorité, et un siège de plus ou de moins ne renversera personne. C'est précisément pour cela que le vote compte : dans une partielle, chaque bulletin dit à l'exécutif ce qu'il peut se permettre.
 
-Ce guide compare les partis et les circonscriptions. Il ne remplace pas la note sur le bilan du gouvernement, qui détaille les actes (loi C-39 sur le retour au travail, loi C-30 sur les pesticides, privatisation de quatre aéroports, budget d'austérité). Il ne prédit pas de résultat. Il ne nomme pas de candidat·e, parce que la liste officielle relève d'Élections Canada et qu'inventer un nom serait une faute.
+Ce guide compare les partis et les circonscriptions. Il ne remplace pas la [note sur le bilan du gouvernement](/blog/partielles-decembre-2026-centre-cout-gauche-scenarios), qui détaille les actes (l'[ordonnance du CIRB](https://www.cbc.ca/news/politics/cirb-decision-railway-dispute-1.7304194 "Conseil canadien des relations industrielles, ordonnance de retour au travail des cheminots, août 2024") qui a forcé le retour au travail des cheminots, la [loi C-30](https://www.parl.ca/legisinfo/fr/projet-de-loi/45-1/c-30 "Loi C-30 (45-1), mesures budgétaires et autorisation de pesticides") sur les pesticides, la privatisation de quatre aéroports, le budget d'austérité). Il ne prédit pas de résultat. Il ne nomme pas de candidat·e, parce que la liste officielle relève d'Élections Canada et qu'inventer un nom serait une faute.
 
 ## 1. Ce que ce guide fait, et ce qu'il ne fait pas
 
@@ -29,7 +29,7 @@ Les trois circonscriptions ne se ressemblent pas, et un programme qui parle à l
 
 **Rosemont–La Petite-Patrie** est un ensemble de quartiers populaires et de classes moyennes, avec des familles, des syndiqués et un tissu associatif dense. Le logement, les garderies, l'emploi et les transports y sont les enjeux dominants. C'est un terrain de bataille entre le NPD et le Bloc québécois, avec un PLC qui peut y prendre des voix de centre gauche.
 
-**Saint-Hyacinthe–Bagot–Acton** est semi-rural et agricole, avec de l'agroalimentaire et de l'industrie manufacturière. Les enjeux sont les pesticides, le revenu agricole, l'emploi et le transport. La loi C-30 y a une résonance directe, et c'est la circonscription où le vote agricole et le vote ouvrier peuvent se croiser.
+**Saint-Hyacinthe–Bagot–Acton** est semi-rural et agricole, avec de l'agroalimentaire et de l'industrie manufacturière. Les enjeux sont les pesticides, le revenu agricole, l'emploi et le transport. La [loi C-30](https://www.parl.ca/legisinfo/fr/projet-de-loi/45-1/c-30 "Loi C-30 (45-1), mesures budgétaires et autorisation de pesticides") y a une résonance directe, et c'est la circonscription où le vote agricole et le vote ouvrier peuvent se croiser.
 
 Ces profils sont des descriptions générales, pas des mesures. Ils disent ce qui compte, pas ce que les gens penseront.
 
@@ -111,7 +111,7 @@ Les autres formations, y compris les partis marginaux, n'ont pas de chances sér
 
 **Laurier–Sainte-Marie.** Le terrain est progressiste, et la lutte se joue entre le PLC, le NPD et le Bloc, avec un vote vert possible. Un vote NPD envoie un message sur le logement et les services ; un vote libéral approuve le bilan ; un vote bloquiste renforce une voix québécoise d'opposition.
 
-**Rosemont–La Petite-Patrie.** Le terrain est populaire, et la lutte se joue entre le NPD et le Bloc, avec un PLC qui peut prendre des voix de centre gauche. Le calcul du vote utile y est souvent présenté comme central. Nous le refusons, et nous expliquons pourquoi dans une note dédiée : voter pour ce qu'on croit est ce qui donne du poids à une idée, et un vote qui ne gagne pas n'est pas un vote perdu.
+**Rosemont–La Petite-Patrie.** Le terrain est populaire, et la lutte se joue entre le NPD et le Bloc, avec un PLC qui peut prendre des voix de centre gauche. Le calcul du vote utile y est souvent présenté comme central. Nous le refusons, et nous expliquons pourquoi dans [une note dédiée](/blog/voter-pour-ses-idees-pas-vote-utile) : voter pour ce qu'on croit est ce qui donne du poids à une idée, et un vote qui ne gagne pas n'est pas un vote perdu.
 
 **Saint-Hyacinthe–Bagot–Acton.** Le terrain est agricole et industriel, et la lutte se joue entre le Bloc, le PLC et le PCC. La loi C-30 y est un enjeu direct, et le vote peut sanctionner un gouvernement qui a autorisé des pesticides jugés risqués.
 

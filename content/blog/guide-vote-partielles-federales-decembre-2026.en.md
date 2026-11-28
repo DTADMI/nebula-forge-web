@@ -13,7 +13,7 @@ slug: guide-vote-partielles-federales-decembre-2026
 
 On 7 December 2026, three Quebec ridings vote: Laurier–Sainte-Marie, Rosemont–La Petite-Patrie and Saint-Hyacinthe–Bagot–Acton. The government already has its majority, and one seat more or less will not bring anyone down. That is precisely why the vote matters: in a by-election, each ballot tells the executive what it can get away with.
 
-This guide compares the parties and the ridings. It does not replace the note on the government's record, which details the acts (Bill C-39 on back-to-work orders, Bill C-30 on pesticides, the privatisation of four airports, an austerity budget). It does not predict results. It does not name candidates, because the official list belongs to Elections Canada and inventing a name would be a fault.
+This guide compares the parties and the ridings. It does not replace the [note on the government's record](/blog/partielles-decembre-2026-centre-cout-gauche-scenarios), which details the acts (the [CIRB order](https://www.cbc.ca/news/politics/cirb-decision-railway-dispute-1.7304194 "Canada Industrial Relations Board, order sending rail workers back to work, August 2024") forcing rail workers back to work, [Bill C-30](https://www.parl.ca/legisinfo/en/bill/45-1/c-30 "Bill C-30 (45-1), budget measures and pesticide authorisation") on pesticides, the privatisation of four airports, an austerity budget). It does not predict results. It does not name candidates, because the official list belongs to Elections Canada and inventing a name would be a fault.
 
 ## 1. What this guide does, and what it does not do
 
@@ -110,7 +110,7 @@ Other formations, including marginal parties, have no serious chance of winning.
 
 **Laurier–Sainte-Marie.** The ground is progressive, and the fight is between the LPC, the NDP and the Bloc, with a possible Green vote. An NDP vote sends a message on housing and services; a Liberal vote approves the record; a Bloc vote strengthens a Quebec opposition voice.
 
-**Rosemont–La Petite-Patrie.** The ground is working-class, and the fight is between the NDP and the Bloc, with an LPC that can take centre-left votes. The strategic vote is often presented there as the central calculation. We refuse it, and we explain why in a dedicated note: voting for what you believe is what gives an idea weight, and a vote that does not win is not a wasted vote.
+**Rosemont–La Petite-Patrie.** The ground is working-class, and the fight is between the NDP and the Bloc, with an LPC that can take centre-left votes. The strategic vote is often presented there as the central calculation. We refuse it, and we explain why in [a dedicated note](/blog/voter-pour-ses-idees-pas-vote-utile): voting for what you believe is what gives an idea weight, and a vote that does not win is not a wasted vote.
 
 **Saint-Hyacinthe–Bagot–Acton.** The ground is agricultural and industrial, and the fight is between the Bloc, the LPC and the CPC. Bill C-30 is a direct issue there, and the vote can sanction a government that authorised pesticides judged risky.
 

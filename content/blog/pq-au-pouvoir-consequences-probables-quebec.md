@@ -83,7 +83,7 @@ La Passe mobilité à 95 $ est la mesure la plus utile et la plus mesurable, jus
 
 ### Vivre ensemble : négatif
 
-Loi 101 aux cégeps, loi 21 bonifiée, fin du financement des écoles religieuses, enquête sur la langue de socialisation : c'est un programme identitaire assumé. Notre reproche : la laïcité y devient un instrument de discipline sociale plus qu'un principe d'égalité, et la langue un test de conformité. Recours judiciaires, tensions avec les communautés religieuses et racisées, baisse d'attractivité au moment où l'économie manque de main-d'œuvre. Lecture décoloniale : on impose un nous majoritaire par la loi ; l'émancipation ne se décrète pas, elle se construit par les conditions, école, logement, travail, que ce programme ne finance pas.
+Loi 101 aux cégeps, [loi 21](https://www.legisquebec.gouv.qc.ca/fr/document/lc/L-0.3 "Loi sur la laïcité de l'État, RLRQ c L-0.3 (2019)") bonifiée, fin du financement des écoles religieuses, enquête sur la langue de socialisation : c'est un programme identitaire assumé. Notre reproche : la laïcité y devient un instrument de discipline sociale plus qu'un principe d'égalité, et la langue un test de conformité. Recours judiciaires, tensions avec les communautés religieuses et racisées, baisse d'attractivité au moment où l'économie manque de main-d'œuvre. Lecture décoloniale : on impose un nous majoritaire par la loi ; l'émancipation ne se décrète pas, elle se construit par les conditions, école, logement, travail, que ce programme ne finance pas.
 
 ### Itinérance : positif, mais insuffisant et mal orienté
 

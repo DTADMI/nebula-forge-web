@@ -179,7 +179,7 @@ Sasuke, in *Naruto*, is pure revenge, and Eren, in *Attack on Titan*, is its cul
 
 Naruto is the exact counter-example: the hero does not win through coldness, he wins by converting his enemies through speech, and the story accepts that this is a naivety that works. Thorfinn, in *Vinland Saga*, is the most accomplished counter-example: Makoto Yukimura has said he wanted to write a story showing that violence leads nowhere, and his hero moves from a revenge-hungry warrior to a pacifist who refuses to kill.
 
-One Canadian reading should be added: the note on *Ascendance of a Bookworm* shows that an isekai can be read as a fable about merit, guilds and nobility, and that criticising the genre is not criticising its readers.
+One Canadian reading should be added: the [note on *Ascendance of a Bookworm*](/blog/ascendance-bookworm-critique-isekai-capitalisme) shows that an isekai can be read as a fable about merit, guilds and nobility, and that criticising the genre is not criticising its readers.
 
 ## 11. The individualism of the exception
 

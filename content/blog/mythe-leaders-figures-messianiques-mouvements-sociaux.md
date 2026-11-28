@@ -21,7 +21,7 @@ status: published
 slug: mythe-leaders-figures-messianiques-mouvements-sociaux
 ---
 
-En 1965, six garçons tongiens font naufrage. Quinze mois plus tard, ils sont retrouvés vivants - et en bonne santé. Ils ont survécu en coopérant, sans chef, sans hiérarchie. L'histoire, nous l'avons déjà racontée dans notre note sur le mythe de la nature humaine égoïste.
+En 1965, six garçons tongiens font naufrage. Quinze mois plus tard, ils sont retrouvés vivants - et en bonne santé. Ils ont survécu en coopérant, sans chef, sans hiérarchie. L'histoire, nous l'avons déjà racontée dans [notre note sur le mythe de la nature humaine égoïste](/blog/mythe-nature-humaine-egoisme-cooperation-altruisme).
 
 Mais cette histoire dit autre chose aussi. Elle dit que la figure du leader - celui qui décide, qui commande, qui « mène » - n'est pas une nécessité naturelle. C'est une construction. Et comme toute construction, elle a une histoire.
 

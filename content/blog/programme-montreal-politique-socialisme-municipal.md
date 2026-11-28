@@ -26,7 +26,7 @@ Vous avez peut-être déjà voté pour un programme municipal sans savoir ce qu'
 
 Depuis le début, ce blog annonce son projet : non pas seulement critiquer le capitalisme, mais « bâtir les prémisses d'un programme politique » - un programme que des organisations, et surtout Montréal, pourraient reprendre. Cette note est cette prémisses : non plus des diagnostics séparés, mais un programme, assemblé.
 
-Chaque mesure ci-dessous est concrète, finançable, et déjà détaillée dans une note dédiée (lien vers chaque note). Le principe qui les unit tient en deux mots : dé-marchandiser et démocratiser. Sortir la vie du marché, et remettre le pouvoir aux gens.
+Chaque mesure ci-dessous est concrète, finançable, et déjà détaillée dans les notes de ce programme, section par section. Le principe qui les unit tient en deux mots : dé-marchandiser et démocratiser. Sortir la vie du marché, et remettre le pouvoir aux gens.
 
 ## 🏠 1. Le logement : un droit, pas un placement
 

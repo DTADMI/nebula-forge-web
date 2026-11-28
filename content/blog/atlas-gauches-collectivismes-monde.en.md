@@ -11,7 +11,7 @@ status: published
 slug: atlas-gauches-collectivismes-monde
 ---
 
-One note on Canada, one on sub-Saharan Africa, one on Oceania, one on Latin America, three on Asia, one on the Arctic. Taken separately, each tells a national or regional story. Taken together, they reveal something else: the same forms recur, and they are not all parties.
+One [note on Canada](/blog/collectivisme-canada-cooperatives-communs-histoire), one on [sub-Saharan Africa](/blog/gauches-africaines-independance-socialisme), one on [Oceania](/blog/gauches-oceaniennes-travaillisme-coutume), one on [Latin America](/blog/gauches-latinoamericaines-cycles), three on Asia ([South](/blog/gauches-asie-du-sud), [Southeast](/blog/gauches-asie-du-sud-est), [East](/blog/gauches-asie-de-l-est)), one on the [Arctic](/blog/gauches-arctique-peuples-cooperatives). Taken separately, each tells a national or regional story. Taken together, they reveal something else: the same forms recur, and they are not all parties.
 
 This atlas is a user's guide. It explains how the notes were built, what they allow to be compared, and what they do not cover.
 

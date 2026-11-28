@@ -15,7 +15,7 @@ En 1967, des coopératives du Nunavik se fédèrent pour acheter leurs marchandi
 
 Quatre dates, et une même question : qu'est-ce qu'une gauche dans un territoire où la population est autochtone, où l'État est arrivé tard, et où la propriété collective est une institution ancienne ?
 
-Cet article traite l'Arctique comme une région politique, et non comme un décor. Il laisse de côté l'Antarctique, qui n'a pas de population permanente, et il renvoie à la note sur l'Océanie pour les peuples du Pacifique.
+Cet article traite l'Arctique comme une région politique, et non comme un décor. Il laisse de côté l'Antarctique, qui n'a pas de population permanente, et il renvoie à la [note sur l'Océanie](/blog/gauches-oceaniennes-travaillisme-coutume) pour les peuples du Pacifique.
 
 ## 1. Une région sans État, et huit États
 

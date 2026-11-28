@@ -45,7 +45,7 @@ In 1923, a group of car dealers in Cincinnati invented the term "jaywalking." "J
 
 The car industry ran a national campaign. Posters, radio spots, "safety weeks" in schools. Actors dressed as "jaywalkers" were arrested by fake police officers in front of department stores, to ridicule the behavior. Newspapers were flooded with pre-written letters from car lobbies, which citizens signed without reading. In a decade, the street became the property of cars, and the pedestrian an intruder.
 
-This story is told in detail in our piece on the dictatorship of the automobile. But it has a direct corollary, which is the subject of this one: **to enforce this redefinition of the street, a force was needed. That force is the police.**
+This story is told in detail in [our piece on the dictatorship of the automobile](/blog/dictature-automobile-routes-transports-lobbys). But it has a direct corollary, which is the subject of this one: **to enforce this redefinition of the street, a force was needed. That force is the police.**
 
 ## 2. The police: protecting order, not people
 

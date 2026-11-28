@@ -263,6 +263,50 @@
     overflow-wrap: break-word;
   }
 
+  /* Glossary link: the definition appears on hover and on keyboard focus.
+     The text stays a normal link (screen readers and open-in-new-tab keep
+     working); the tooltip is only an aid, never the only place to read it. */
+  .blog-prose .nf-glossary-link {
+    position: relative;
+    text-decoration-style: dotted;
+    cursor: help;
+  }
+
+  .blog-prose .nf-glossary-link[data-tooltip]::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    left: 0;
+    top: calc(100% + 0.35rem);
+    z-index: 40;
+    display: block;
+    width: max-content;
+    max-width: min(24rem, 85vw);
+    padding: 0.55rem 0.7rem;
+    border: 1px solid var(--border);
+    border-radius: calc(var(--radius) - 2px);
+    background: var(--popover, var(--card));
+    color: var(--popover-foreground, var(--foreground));
+    font-size: 0.8125rem;
+    line-height: 1.45;
+    font-weight: 400;
+    text-align: left;
+    white-space: normal;
+    overflow-wrap: break-word;
+    box-shadow: 0 8px 24px color-mix(in srgb, black 28%, transparent);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-2px);
+    transition: opacity 0.12s ease, transform 0.12s ease, visibility 0.12s;
+    pointer-events: none;
+  }
+
+  .blog-prose .nf-glossary-link[data-tooltip]:hover::after,
+  .blog-prose .nf-glossary-link[data-tooltip]:focus-visible::after {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
   .blog-prose a {
     color: var(--royal-blue);
     text-decoration: underline;

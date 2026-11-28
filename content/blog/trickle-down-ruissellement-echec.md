@@ -52,7 +52,7 @@ Le tableau se répète, partout : le ruissellement promet la croissance, il livr
 > **Approfondir : pourquoi l'argent du haut ne coule pas**
 >
 > Le mécanisme invoqué ignore trois faits. D'abord, la propension à consommer : un ménage modeste dépense presque tout revenu supplémentaire, alors qu'un riche en épargne une grande partie. Or la demande est l'oxygène de la croissance. Ensuite, l'épargne ne devient pas automatiquement de l'investissement productif : elle peut rester dans des actifs financiers, alimenter des rachats d'actions ou des placements spéculatifs, qui enrichissent les actionnaires sans créer d'emplois. Enfin, la fuite fiscale : une part des gains part dans les paradis fiscaux ou les montages d'évitement, échappant à tout retour. Bref, l'argent donné en haut peut être épargné, thésaurisé ou parqué, trois façons de ne pas ruisseler. Alan Greenspan, ancien président de la Réserve fédérale, a d'ailleurs reconnu que les baisses d'impôt servaient aussi à restreindre les dépenses futures - « affamer la bête » : un objectif politique, jamais un objectif de croissance.
-> - Dabla-Norris et al., FMI, 2015 ; Greenspan cité dans Ron Suskind, 2004 ; voir notre note sur le PIB.
+> - Dabla-Norris et al., FMI, 2015 ; Greenspan cité dans Ron Suskind, 2004 ; voir [notre note sur le PIB](/blog/pib-absurdite-indicateur-croissance-bien-etre).
 
 ## Quatre croyances à démonter
 

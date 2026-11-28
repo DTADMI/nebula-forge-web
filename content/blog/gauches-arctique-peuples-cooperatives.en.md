@@ -15,7 +15,7 @@ In 1967, co-operatives in Nunavik federate to buy their goods together and sell 
 
 Four dates, and one question: what is a left in a territory where the population is Indigenous, where the state arrived late, and where collective ownership is an old institution?
 
-This article treats the Arctic as a political region, not as a backdrop. It leaves aside Antarctica, which has no permanent population, and refers to the note on Oceania for Pacific peoples.
+This article treats the Arctic as a political region, not as a backdrop. It leaves aside Antarctica, which has no permanent population, and refers to the [note on Oceania](/blog/gauches-oceaniennes-travaillisme-coutume) for Pacific peoples.
 
 ## 1. A region without a state, and eight states
 

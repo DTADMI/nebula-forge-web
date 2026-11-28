@@ -15,7 +15,7 @@ In 1856, carpenters in Melbourne obtain the eight-hour day, and they march with 
 
 Four dates, four scales, and one question: what is a left when the country is small, the ocean is immense, and custom is a political institution?
 
-This article covers Australia, New Zealand, Melanesia, Polynesia and Micronesia. It leaves aside Antarctica, which has no permanent population, and refers to the note on the Arctic for circumpolar peoples.
+This article covers Australia, New Zealand, Melanesia, Polynesia and Micronesia. It leaves aside Antarctica, which has no permanent population, and refers to the [note on the Arctic](/blog/gauches-arctique-peuples-cooperatives) for circumpolar peoples.
 
 ## 1. Australian labourism: the union before the party
 

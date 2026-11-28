@@ -45,7 +45,7 @@ En 1923, un groupe de concessionnaires automobiles de Cincinnati invente le term
 
 L'industrie automobile a mené une campagne nationale. Des affiches, des spots radio, des « safety weeks » dans les écoles. Des comédiens déguisés en « jaywalkers » étaient arrêtés par de faux policiers devant les grands magasins, pour ridiculiser le comportement. Les journaux ont été inondés de lettres pré-écrites par les lobbys automobiles, que des citoyens signaient sans les lire. En une décennie, la rue est devenue la propriété des voitures, et le piéton un intrus.
 
-Cette histoire est racontée en détail dans notre note sur la dictature de l'automobile. Mais elle a un corollaire direct, qui est le sujet de celle-ci : **pour faire respecter cette redéfinition de la rue, il fallait une force. Cette force, c'est la police.**
+Cette histoire est racontée en détail dans [notre note sur la dictature de l'automobile](/blog/dictature-automobile-routes-transports-lobbys). Mais elle a un corollaire direct, qui est le sujet de celle-ci : **pour faire respecter cette redéfinition de la rue, il fallait une force. Cette force, c'est la police.**
 
 ## 2. La police : protéger l'ordre, pas les gens
 

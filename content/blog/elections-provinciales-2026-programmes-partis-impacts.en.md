@@ -105,7 +105,7 @@ You judge a team on its record. The CAQ governed two mandates:
 - Taxes: promised, "give Quebecers their money back" → done, but funded by deficits and degraded services.
 - Health: promised, improve access → reform (Bill 15), creation of Santé Québec, and waiting lists that grow longer.
 - Third link: promised, delivered? → abandoned, then redirected to public transit.
-- Language and secularism: promised → Bill 21 (2019) and Bill 96 (2022).
+- Language and secularism: promised → [Bill 21](https://www.legisquebec.gouv.qc.ca/fr/document/lc/L-0.3 "State secularism Act (2019)") (2019) and [Bill 96](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-11 "Act respecting French, the official and common language of Quebec (2022)") (2022).
 - Immigration: promised, control thresholds → thresholds raised, then more than 500,000 non-permanent residents.
 - Environment: promised, act → targets pushed back, fossil projects maintained.
 
@@ -139,8 +139,8 @@ Verified examples:
 
 | Bill | Date | Vote |
 | --- | --- | --- |
-| Bill 21 (state secularism) | 16 June 2019 | 73 for, 35 against (file 42-1-165) |
-| Bill 96 (French language) | 24 May 2022 | 78 for, 29 against (file 42-2-333) |
+| [Bill 21](https://www.legisquebec.gouv.qc.ca/fr/document/lc/L-0.3 "State secularism Act (2019)") (state secularism) | 16 June 2019 | 73 for, 35 against (file 42-1-165) |
+| [Bill 96](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-11 "Act respecting French, the official and common language of Quebec (2022)") (French language) | 24 May 2022 | 78 for, 29 against (file 42-2-333) |
 | Bill 15 (Santé Québec) | 9 December 2023 | passed (file 43-1-186) |
 
 Fact: the exhaustive table is compiled, with no gaps. The register covers recorded votes since the start of the 42nd legislature: 2,336 divisions (43-3: 63; 43-2: 170; 43-1: 502; 42-2: 351; 42-1: 1,250), each with its date, number and link to its file. Data and method: `docs/technical/political-data-quebec-votes.md` (associated JSON), produced by `scripts/political-data/collect-quebec-votes.mjs`.
