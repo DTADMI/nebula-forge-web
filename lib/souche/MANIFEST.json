@@ -6,13 +6,13 @@
     "engine/charts.ts": "7f594bc3aa3887473dcbc88a613f51ba163609fe9a43dea56536eeaafb304c0e",
     "engine/concepts.ts": "58107f5332261a5ea0420296a3ebde84b02723b59b3a538622933949b3b7ddab",
     "engine/config-io.ts": "07c25e2ab0eba9a520f810ad4a621852e85d77d1026f286bb8df872791b9186f",
-    "engine/epidemic.ts": "422eb6723ea5aff8af49dcaa1b045e6d2249b62cf5248aff92bb6af8c40b638e",
+    "engine/epidemic.ts": "2ea4f04ae8e325621b402449b3563d8b35c689481b9787f22e69e40f8bdcbd44",
     "engine/fitness-cache.ts": "7dc5a204d2a9a182380d8a5fb81deaaf25af5e44d2e78f9724f0185c14283333",
     "engine/fitness.ts": "c480af7267a3c7564328b9b10ab9ee7151342047f8dc8e1b4239e9b21613ea7b",
     "engine/forage.ts": "2d0a04b47b8cb256ba29e2be0707098034322b952d055eb2d23a1b833010c421",
     "engine/game.ts": "3bef2cdc0d3ac62f12bdbb4196899fdc19fd31d00cde2ceceaa3708be8b1704d",
     "engine/genome.ts": "feea7654edf9d3cfb2ab6b822139c2517a265ba837e389b9d36094728e8f8e2f",
-    "engine/index.ts": "28a22b703048c216deef4abc6dd20567c35831585de3e907a412420a8e1131dd",
+    "engine/index.ts": "d1b031277fd328118a637639eef18ecd1869331499548f062566983be8c7bcf6",
     "engine/isolation.ts": "4721f94e5cd80ceb9f2b3306f85eb891a0bb5d413945ab1b223072f8fd09dcef",
     "engine/limits.ts": "f9b818f1fec00b811f13f4da8d5aa82ed28d474f7112e12f0025b0fd0c1d8474",
     "engine/lv.ts": "21297e58274440e586839d9f7d70f91c66a8875643608bfaa80216fef982b8e6",
@@ -24,6 +24,6 @@
     "engine/types.ts": "55aedc15111890ff38a1c5fa980be10b2e6170b52cf6517ca9699ee4dc140bd2",
     "engine/validate.ts": "a6d4377b395c776fa31d125044d9c99409b12d1e32bcff99edd7645e0b12e8d3",
     "geometry.ts": "55fbf5446cca411c60b25c372a144c869303776b713ee867eb4ddb8cfd06adc1",
-    "localize.ts": "1b6299c00b683d63143724f554abc0dfcaef2c91d58c077922182431ddbd5461"
+    "localize.ts": "357220009238237ccb049c5d61f48ac77adfa35703bd756f4ccc8e255b0887d7"
   }
 }

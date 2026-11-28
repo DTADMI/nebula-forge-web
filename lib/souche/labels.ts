@@ -19,6 +19,10 @@ export interface SoucheTranslator {
 }
 
 const FR: Record<string, string> = {
+    "axis.virulence": "virulence",
+    "chart.virulence.note": "Une virulence qui monte puis se stabilise n'est pas un optimum atteint : quand les hôtes sains manquent, la sélection s'arrête et c'est l'épidémie qui borne la souche.",
+    "chart.virulence.series.0": "virulence moyenne",
+    "chart.virulence.title": "Virulence moyenne du pathogène",
     "axis.effort": "effort",
     "chart.brain-effort.note": "L'effort multiplie la recherche ET le coût : une moyenne qui monte n'est pas un progrès, c'est un arbitrage que la sélection a tranché.",
     "chart.brain-effort.series.0": "effort moyen",
@@ -128,6 +132,10 @@ const FR: Record<string, string> = {
     "chart.variance.title": "Variance phénotypique",
 };
 const EN: Record<string, string> = {
+    "axis.virulence": "virulence",
+    "chart.virulence.note": "A virulence that rises then plateaus is not an optimum reached: when susceptible hosts run out, selection stops and the epidemic itself bounds the strain.",
+    "chart.virulence.series.0": "mean virulence",
+    "chart.virulence.title": "Mean pathogen virulence",
     "axis.effort": "effort",
     "chart.brain-effort.note": "Effort multiplies both search and cost: a rising mean is not progress, it is a trade-off that selection settled.",
     "chart.brain-effort.series.0": "mean effort",
