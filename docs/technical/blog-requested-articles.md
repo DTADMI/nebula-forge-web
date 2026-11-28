@@ -242,11 +242,9 @@ Verification : `pnpm build:blog && pnpm check:blog` (garde-fou complet, 149 note
 
 | Sujet | Slug | Priorité | Note |
 | --- | --- | --- | --- |
-| La vengeance comme moteur : shōnen et manhwa | `vengeance-moteur-recits-shonen-manhwa` | moyenne | issu de `raison-emotion-tropes-fiction` ; Girard, Nietzsche, coût, réception |
-| L'exception comme idéologie : power fantasy, mérite, plateformes | `exception-ideologie-power-fantasy-merite` | moyenne | Néolibéralisme, Naver/Kakao, Solo Leveling |
 | Data, Spock, HAL : l'émotion dans Star Trek | `star-trek-emotion-data-spock-personne` | basse | écrit (FR+EN, ordre 252) |
-| Gauches d'Afrique de l'Ouest par pays (Sénégal, Ghana, Guinée, Mali, Nigeria) | `gauches-afrique-de-l-ouest-pays` | moyenne | à différencier de la note régionale 227 (angle État-providence et syndicats) |
-| Gauches d'Afrique orientale et australe par pays | `gauches-afrique-orientale-australe-pays` | moyenne | Tanzanie, Kenya, Zambie, Zimbabwe, Mozambique, Angola, Afrique du Sud |
+| Gauches d'Afrique de l'Ouest par pays (Sénégal, Ghana, Guinée, Mali, Nigeria) | `gauches-afrique-de-l-ouest-pays` | moyenne | écrit (FR+EN, ordre 244) |
+| Gauches d'Afrique orientale et australe par pays | `gauches-afrique-orientale-australe-pays` | moyenne | écrit (FR+EN, ordre 245) |
 | Gauches d'Afrique centrale par pays | `gauches-afrique-centrale-pays` | moyenne | écrit (FR+EN, ordre 253) |
 | Asie centrale et Caucase | `gauches-asie-centrale-caucase` | basse | écrit (FR+EN, ordre 248) |
 | Moyen-Orient et Afrique du Nord | `gauches-moyen-orient-afrique-du-nord` | basse | écrit (FR+EN, ordre 249) |
@@ -483,8 +481,7 @@ renvoyés à leurs notes.
 Sources : Bayart 1989, Chabal et Daloz 1999, Yates 1996, Decalo 1997, Smith
 2003, Faes et Smith 2000, Wikipédia, Universalis.
 
-Le RAF éditorial est clos, sauf l'approfondissement « industrie du sondage »
-(propriété, clients, conflits), qui reste en priorité basse.
+Le RAF éditorial est clos.
 
 ### Industrie du sondage (2026-11-26)
 

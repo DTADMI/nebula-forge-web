@@ -1,7 +1,7 @@
 # Registre de vérification du blog (données non encore confirmées)
 
 **Propriétaire :** Éditorial NFW
-**Dernière mise à jour :** 2026-11-26
+**Dernière mise à jour :** 2026-11-28
 
 Ce registre suit les affirmations publiées dont la **source primaire n'a pas encore été ouverte** par un agent (NF-RIGOR-002). Une entrée ici n'est pas une erreur : c'est une **tâche de complétion**. La règle qui l'accompagne est dans `docs/technical/blog-content-management.md` (section « Vérification des sources ») et dans `.agents/skills/blog-writing-style/SKILL.md`.
 
@@ -27,7 +27,7 @@ Gideon (2012), Morris (2026), Metallic Metals Act, Bishop (1980), ABC News
 
 ## En attente
 
-**Aucune entrée en attente** au 2026-10-19.
+**Aucune entrée en attente** au 2026-11-28.
 
 La passe du 2026-10-19 a ouvert les sources savantes des 13 exemples comparatifs
 des notes *regles-du-jeu-ordre-social-naturalise-mondes-possibles* et

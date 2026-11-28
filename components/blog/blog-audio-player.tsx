@@ -417,8 +417,6 @@ export function BlogAudioPlayer({
       if (typeof prefs.lineHeight === 'number') setLineHeight(prefs.lineHeight);
       if (typeof prefs.letterSpacing === 'number') setLetterSpacing(prefs.letterSpacing);
       if (prefs.theme) setTheme(prefs.theme);
-      if (trackSelector) setTracking(Boolean(document.querySelector(trackSelector)));
-      setCanHighlight(supportsHighlights());
     }, 0);
     const voicesTimer = window.setTimeout(() => setVoicesChecked(true), 1500);
     return () => {
@@ -426,6 +424,20 @@ export function BlogAudioPlayer({
       window.clearTimeout(voicesTimer);
       synth.removeEventListener?.('voiceschanged', update);
     };
+  }, [trackSelector]);
+
+  // Click-to-read and the "click a word" hint do not depend on the browser speech
+  // engine: a reader on Brave, LibreWolf or Mullvad hears the local neural voice,
+  // and `speechSynthesis` is absent there. Tying this to `speechSupported` is what
+  // disabled click-to-read for every neural-only reader.
+  React.useEffect(() => {
+    // Deferred like the speech-engine detection: the server render and the first
+    // client render must agree, and a synchronous setState in an effect cascades.
+    const timer = window.setTimeout(() => {
+      if (trackSelector) setTracking(Boolean(document.querySelector(trackSelector)));
+      setCanHighlight(supportsHighlights());
+    }, 0);
+    return () => window.clearTimeout(timer);
   }, [trackSelector]);
 
   // Local neural voice (NF-AUDIO-002). Detection does NOT depend on
@@ -832,7 +844,7 @@ export function BlogAudioPlayer({
   // - while paused or idle: narration resumes from the clicked word.
   // An active text selection is never hijacked, so "read selection" stays usable.
   React.useEffect(() => {
-    if (!speechSupported || !trackSelector) return;
+    if (!canNarrate || !trackSelector) return;
     const onClick = (event: MouseEvent) => {
       const target = event.target as Element | null;
       if (!target || !target.closest(trackSelector)) return;
@@ -855,7 +867,7 @@ export function BlogAudioPlayer({
     };
     document.addEventListener('click', onClick);
     return () => document.removeEventListener('click', onClick);
-  }, [speechSupported, trackSelector]);
+  }, [canNarrate, trackSelector]);
 
   // Keyboard shortcuts. Reassigned after every render so the window listener
   // never goes stale; the listener itself is added once per enable toggle.
@@ -919,11 +931,11 @@ export function BlogAudioPlayer({
   });
 
   React.useEffect(() => {
-    if (!speechSupported || !shortcuts) return;
+    if (!canNarrate || !shortcuts) return;
     const onKey = (event: KeyboardEvent) => keyHandlerRef.current(event);
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [speechSupported, shortcuts]);
+  }, [canNarrate, shortcuts]);
 
   const hasText = Boolean(text && text.trim()) || tracking;
   if (!canNarrate || !hasText) return null;
