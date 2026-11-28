@@ -1320,6 +1320,15 @@ export const GLOSSARY: GlossaryTerm[] = [
     sources: ["Vladimir Lénine, L'Impérialisme, stade suprême du capitalisme, 1917", "Edward Said, L'Orientalisme, 1978"],
   },
   {
+    id: "colonialism",
+    term: "Colonialisme",
+    shortDef: "Domination durable d'un territoire et de sa population par un État étranger, qui impose ses institutions, sa langue, son droit et ses catégories.",
+    fullDef: "Le colonialisme n'est pas seulement l'occupation militaire : il produit des frontières, des administrations, des hiérarchies raciales et des savoirs. On distingue le colonialisme d'exploitation, qui extrait le travail et les ressources, du colonialisme de peuplement, qui vise à remplacer les populations autochtones. Les indépendances n'y mettent pas fin : la colonialité survit dans la propriété, la langue, la dette et les frontières.",
+    category: "communism",
+    seeAlso: ["imperialism", "decolonial", "neocolonialism"],
+    sources: ["Aimé Césaire, Discours sur le colonialisme, 1950", "Frantz Fanon, Les Damnés de la terre, 1961", "Patrick Wolfe, « Settler colonialism and the elimination of the native », 2006"],
+  },
+  {
     id: "intersectionality",
     term: "Intersectionnalité",
     shortDef: "Idée que les dominations (race, classe, genre, handicap, sexualité) ne s'additionnent pas mais se croisent, produisant des situations spécifiques.",

@@ -510,6 +510,30 @@ Le registre de recherche a été remis à zéro : l'entrée Kimura 1983 (ISBN
 | Référendums et démocratie directe | `referendums-democratie-directe` | basse | initiative citoyenne, seuils, campagnes, effets |
 | Mesurer l'opinion sur les réseaux sociaux | `opinion-en-ligne-reseaux-sociaux` | basse | plateformes, biais, API fermées, sondages en ligne |
 
+### Impérialisme et colonialisme modernes (2026-11-28)
+
+`empire-par-la-regle-strategies-modernes-imperialisme-colonialisme` (ordre 258, FR+EN)
+est l'article-mère d'une série. Il propose une grammaire en six familles (guerre par le
+droit, criminalisation de la contestation, asphyxie des organisations, épuisement
+procédural, contrainte économique, administration de la terre et des données), des études
+de cas sur quatre continents, ce que les études mesurent, les critiques de la critique et
+le droit comme résistance.
+
+**La série, planifiée** :
+
+| Volet | Slug | Priorité | Angle |
+| --- | --- | --- | --- |
+| Criminaliser la rue | `criminaliser-la-rue-lois-anti-protestation` | haute | Royaume-Uni, France, Australie, Canada, Inde, Philippines |
+| Asphyxier les organisations | `asphyxier-organisations-lois-agents-etrangers` | haute | FARA, FCRA, Russie, Géorgie, Nicaragua, Égypte, Hongrie, Chine |
+| Épuiser par la procédure | `epuiser-procedure-slapp-secret-etat` | moyenne | SLAPP, secret d'État, délais, frais, directive UE 2024/1069 |
+| La contrainte économique | `contrainte-economique-sanctions-isds-dette` | moyenne | sanctions, extraterritorialité, ISDS, FMI, dette, TRIPS |
+| La terre, l'eau, le vivant | `terre-eau-vivant-accaparement-vert` | moyenne | land grabbing, green grabbing, conservation forteresse, 30x30 |
+| Les données et l'IA | `donnees-ia-colonialisme-numerique` | moyenne | data colonialism, cloud, plateformes, censure privée |
+| Le droit comme résistance | `droit-comme-resistance-mobilisation-juridique` | moyenne | McCann, TWAIL, cause lawyering, contre-lawfare |
+
+Chaque volet doit partir de ses sources primaires (textes de loi, décisions, rapports
+d'enquête) et non de l'article-mère.
+
 ### Conventions citoyennes et tirage au sort (2026-11-26)
 
 `conventions-citoyennes-tirage-au-sort` (ordre 256, FR+EN) traite le tirage au
