@@ -4,7 +4,7 @@ order: 207
 title: "Les mouvements anti-carcéraux : abolir la prison, ou seulement la rendre plus humaine ?"
 titleEn: "Anti-carceral movements: abolish prison, or only make it more humane?"
 excerpt: "Aux Pays-Bas, la population carcérale a baissé de plus de 40 % en vingt ans et des prisons vides sont devenues des hôtels. À New York, la fermeture de Rikers a été votée en 2019, et l'échéance de 2027 est déjà reconnue intenable. Entre les deux, il y a un mouvement vieux de deux siècles, une distinction décisive (réforme réformiste ou non), et une question que personne n'évite : qu'est-ce qu'on construit à la place ?"
-excerptEn: "In the Netherlands, the prison population fell by more than 40 % in twenty years and empty prisons became hotels. In New York, the closure of Rikers was voted in 2019, and the 2027 deadline is already acknowledged as unreachable. Between the two lies a two-century-old movement, one decisive distinction (reformist or non-reformist reform), and a question nobody escapes: what gets built in its place?"
+excerptEn: "In the Netherlands, the prison population fell by more than 40 % in twenty years and empty prisons became hotels. In New York, the closure of Rikers was voted in 2019; the 2027 deadline is already acknowledged as unreachable. Between the two lies a two-century-old movement, one decisive distinction (reformist or non-reformist reform); a question nobody escapes: what gets built in its place?"
 category: Justice & Society
 date: 2026-11-12
 status: published
@@ -19,23 +19,23 @@ Two rich countries, two opposite directions, and one question that the anti-carc
 
 ## What "abolish" means, and what it does not
 
-One confusion comes before all the others, and it can be defused in a sentence. Prison abolition is not opening the gates. No one in serious anti-carceral movements proposes releasing every detained person tomorrow morning with nothing else changed: that would be a catastrophe for victims and for the released alike.
+One confusion comes before all the others; it can be defused in a sentence. Prison abolition is not opening the gates. No one in serious anti-carceral movements proposes releasing every detained person tomorrow morning with nothing else changed: that would be a catastrophe for victims and for the released alike.
 
-What abolition names, in the tradition running from the critique of the penitentiary to the contemporary American movement, is more precise and more demanding: **prison is a historical institution**, which appeared at a given moment for given reasons, and which can disappear as the workhouse and the asylum did. Removing it does not mean leaving a void. It means building something else, and that is where everything is decided.
+What abolition names, in the tradition running from the critique of the penitentiary to the contemporary American movement, is more precise and more demanding: **prison is a historical institution**, which appeared at a given moment for given reasons, and which can disappear as the workhouse and the asylum did. Removing it does not mean leaving a void. It means building something else; that is where everything is decided.
 
-Three misunderstandings keep coming back, and they need to be named.
+Three misunderstandings keep coming back; they need to be named.
 
 The first confuses abolition with impunity. A system that handles a rape with a mediation meeting is a system that abandons the victim, and anti-carceral movements know it: that is why they talk about transformative justice, repair and real safety, not about forgiveness.
 
-The second confuses abolition with reform. Making a prison cleaner, brighter, better heated is a reform, and a good one. It is not abolition, and confusing the two is the central trap of this file.
+The second confuses abolition with reform. Making a prison cleaner, brighter, better heated is a reform; a good one. It is not abolition, and confusing the two is the central trap of this file.
 
-The third confuses abolition with utopia off the ground. Anti-carceral movements are not demanding the end of the penal world by decree. They are demanding **transfers**: what belongs to health, addiction, distress, housing and poverty comes out of the penal system, and the resources follow.
+The third confuses abolition with utopia off the ground. Anti-carceral movements are not demanding the end of the penal world by decree. They are demanding **transfers**: what belongs to health, addiction, distress, housing and poverty comes out of the penal system; the resources follow.
 
 ## A dated history: from reform to abolition
 
-The movement has a history, and it begins inside the system.
+The movement has a history; it begins inside the system.
 
-At the end of the eighteenth century, the Quakers of Philadelphia obtained the replacement of the death penalty by confinement, and the idea that prison can **reform** the individual took hold. The Pennsylvania penitentiary, then the Auburn model, became international references, and prison reform societies were founded across Europe. The reform movement is therefore the direct ancestor of what we now call abolition.
+At the end of the eighteenth century, the Quakers of Philadelphia obtained the replacement of the death penalty by confinement; the idea that prison can **reform** the individual took hold. The Pennsylvania penitentiary, then the Auburn model, became international references, and prison reform societies were founded across Europe. The reform movement is therefore the direct ancestor of what we now call abolition.
 
 The turn comes from the left, a century later. In 1971 the Attica prison uprising, in New York State, ended with 43 people dead and became the symbol of a system that reforms nothing. Critical theorists, Michel Foucault first among them, reread prison not as a failure but as **a success**: it does not miss its target, it produces delinquency, paperwork, obedience and careers.
 
@@ -43,7 +43,7 @@ The contemporary movement has a clear birth date. In 1997, activists who rejecte
 
 ## Golden Gulag: prison as the answer to a surplus
 
-The question everyone asks is "why so many prisons?". The most useful answer came from a geographer, Ruth Wilson Gilmore, in *Golden Gulag* (2007), and it is counter-intuitive.
+The question everyone asks is "why so many prisons?". The most useful answer came from a geographer, Ruth Wilson Gilmore, in *Golden Gulag* (2007); it is counter-intuitive.
 
 Gilmore studies California's carceral boom of the 1980s and 1990s and does not see a response to crime. She sees prison used as **an answer to surpluses**: financial capital looking for a use, farm labour made redundant, devalued land in rural valleys, and state capacity looking for a programme. Prison solved, for a time, a problem of outlets.
 
@@ -51,23 +51,23 @@ That analysis gives the movement its strategic thesis: if prison is an **outlet*
 
 ## What worked: two countries, two falls
 
-None of this stayed theoretical, and that is what makes the file credible.
+None of this stayed theoretical; that is what makes the file credible.
 
-**The Netherlands** closed more than twenty penal institutions in a decade, the prison population fell by more than 40 % in twenty years, and the country held about 27,000 detainees in 2024, its lowest level in thirty years. The explanations offered are multiple: falling violent crime, more frequent community service and suspended sentences, magistrates convinced that incarceration produces more damage than safety. The result is there, measurable, and it did not produce a collapse in safety.
+**The Netherlands** closed more than twenty penal institutions in a decade, the prison population fell by more than 40 % in twenty years; the country held about 27,000 detainees in 2024, its lowest level in thirty years. The explanations offered are multiple: falling violent crime, more frequent community service and suspended sentences, magistrates convinced that incarceration produces more damage than safety. The result is there, measurable; it did not produce a collapse in safety.
 
-**Finland** offers an even more instructive case, because it starts very high. In the early 1950s the Finnish imprisonment rate was four times that of the other Nordic countries, among the highest in Europe. What followed is studied by Tapio Lappi-Seppälä as "the fall of the Finnish prison population", and he describes it as one of the great victories of the country's criminal policy. Crime trends remained comparable to its neighbours: in other words, the fall in imprisonment was not paid for with a rise in violence.
+**Finland** offers an even more instructive case, because it starts very high. In the early 1950s the Finnish imprisonment rate was four times that of the other Nordic countries, among the highest in Europe. What followed is studied by Tapio Lappi-Seppälä as "the fall of the Finnish prison population"; he describes it as one of the great victories of the country's criminal policy. Crime trends remained comparable to its neighbours: in other words, the fall in imprisonment was not paid for with a rise in violence.
 
-These two cases do not prove that abolition is possible everywhere. They prove that **a country can divide its use of prison** without safety collapsing, and that the decision is political, not natural.
+These two cases do not prove that abolition is possible everywhere. They prove that **a country can divide its use of prison** without safety collapsing; that the decision is political, not natural.
 
 ## What did not work: Rikers and "defund"
 
-The movement also has defeats, and they teach more than its victories.
+The movement also has defeats; they teach more than its victories.
 
-**Rikers Island** is the textbook case. In 2019 the New York City Council voted to close the jails on the island and replace them with four smaller facilities, with a legal deadline. The pandemic moved the calendar, the deadline slipped to 2027, and the current administration now acknowledges it will not be met. This is not only a question of concrete: in the meantime the plan was contested by residents, the number of detainees rebounded, and the City discovered that a closure without a service network on the other side is a promise with no content.
+**Rikers Island** is the textbook case. In 2019 the New York City Council voted to close the jails on the island and replace them with four smaller facilities, with a legal deadline. The pandemic moved the calendar, the deadline slipped to 2027; the current administration now acknowledges it will not be met. This is not only a question of concrete: in the meantime the plan was contested by residents, the number of detainees rebounded; the City discovered that a closure without a service network on the other side is a promise with no content.
 
 **"Defund the police"** in 2020 is the other lesson. After the protests, several cities voted cuts, then restored them, and often increased them. The phenomenon has been documented in the United States, and Canada was no exception: in large Canadian cities, Montreal included, police spending kept rising after 2020, sometimes faster than before. A study of twenty of the largest Canadian municipalities confirms it, with data from 2010 to 2021.
 
-The mechanism is simple, and not only ideological. Cutting a budget without transferring the responsibility leaves a hole that someone must fill; 911 calls keep arriving, and the only organisation that answers at three in the morning is the one you wanted to shrink. Reducing staff without a replacement device produces a service shortage, and a service shortage produces a rollback.
+The mechanism is simple, and not only ideological. Cutting a budget without transferring the responsibility leaves a hole that someone must fill; 911 calls keep arriving; the only organisation that answers at three in the morning is the one you wanted to shrink. Reducing staff without a replacement device produces a service shortage; a service shortage produces a rollback.
 
 ## Reformist reform, non-reformist reform
 
@@ -86,29 +86,29 @@ Here the file changes nature, because the Canadian prison is not evenly distribu
 
 Indigenous people make up about 5 % of Canada's adult population and **32 % of people in federal custody**. At the provincial and territorial level the proportion is comparable: about 30 % of admissions in 2022-2023, for 4 % of the adult population counted in the census. This is not a crime gap that explains itself; it is the result of a history, of the over-policing of communities, of absent services, and of a system that treats distress as a fault.
 
-Quebec produced its own document on the question. The Commission of Inquiry into Relations between Indigenous Peoples and Certain Public Services, known as the Viens Commission, filed its report in 2019 with 142 recommendations, 135 of them addressed to the Quebec government. Follow-up is public, and it is slow: that is the usual fate of recommendations that touch rules rather than symbols.
+Quebec produced its own document on the question. The Commission of Inquiry into Relations between Indigenous Peoples and Certain Public Services, known as the Viens Commission, filed its report in 2019 with 142 recommendations, 135 of them addressed to the Quebec government. Follow-up is public; it is slow: that is the usual fate of recommendations that touch rules rather than symbols.
 
-On the non-carceral side, Quebec is not empty. The Regroupement des organismes de justice alternative du Québec, renamed Équijustice in 2018, brings together organisations practising mediation, extrajudicial measures and restorative justice; ASSOJAQ groups community organisations working on prevention and alternative practices; and in Montreal, neighbourhood justice committees and a First Peoples justice centre in Tiohtià:ke offer community frameworks. These are the bricks of an alternative. They are small, underfunded, and they exist.
+On the non-carceral side, Quebec is not empty. The Regroupement des organismes de justice alternative du Québec, renamed Équijustice in 2018, brings together organisations practising mediation, extrajudicial measures and restorative justice; ASSOJAQ groups community organisations working on prevention and alternative practices; and in Montreal, neighbourhood justice committees and a First Peoples justice centre in Tiohtià:ke offer community frameworks. These are the bricks of an alternative. They are small, underfunded; they exist.
 
 ## What abolition has to build
 
 The hardest part of the file is not the critique of prison. It is construction.
 
-A society without prison, or with far fewer prisons, must answer three questions that prison sweeps away. **What do you do with a dangerous person?** The serious answer exists: closed therapeutic facilities, sized, evaluated, with time limits and appeal routes, and they are expensive. **What do you do with a victim?** The serious answer is repair, support, a voice, and sometimes punishment; abandonment is not a policy. **Who decides?** And that is the most political question: in a carceral system a judge decides alone; in a community system it is neighbours, peers, organisations, and you then have to ask who holds power there.
+A society without prison, or with far fewer prisons, must answer three questions that prison sweeps away. **What do you do with a dangerous person?** The serious answer exists: closed therapeutic facilities, sized, evaluated, with time limits and appeal routes; they are expensive. **What do you do with a victim?** The serious answer is repair, support, a voice, and sometimes punishment; abandonment is not a policy. **Who decides?** And that is the most political question: in a carceral system a judge decides alone; in a community system it is neighbours, peers, organisations; you then have to ask who holds power there.
 
-This is where the proposal becomes demanding, and where the easy version must be refused. An abolition that builds no housing, no mental health service, no school and no income is not abolition: it is disinvestment, and it will hit first the people it claimed to defend. "Reinvest" is therefore not a rally slogan. It is the only criterion separating an abolitionist policy from an austerity policy dressed as emancipation.
+This is where the proposal becomes demanding, and where the easy version must be refused. An abolition that builds no housing, no mental health service, no school and no income is not abolition: it is disinvestment; it will hit first the people it claimed to defend. "Reinvest" is therefore not a rally slogan. It is the only criterion separating an abolitionist policy from an austerity policy dressed as emancipation.
 
 ## In closing
 
 The prison turned hotel in the north of the Netherlands, then Rikers, whose voted closure is missing its deadlines: Between the two buildings there is no difference of morality. There is a difference of **construction**: one country built alternatives while demand fell, the other voted a closure without building what was needed alongside.
 
-That is why abolition is not a shout but a building site. Prison is an institution that replaced the gallows, the galleys and the workhouse; it is no more eternal than they were, and it will not fall because we find it ugly. It will fall the day there exist, beside it, places, budgets and trades capable of doing the work it pretends to do.
+That is why abolition is not a shout but a building site. Prison is an institution that replaced the gallows, the galleys and the workhouse; it is no more eternal than they were; it will not fall because we find it ugly. It will fall the day there exist, beside it, places, budgets and trades capable of doing the work it pretends to do.
 
 That day will not come from a decree. It will come from a series of very concrete decisions: what gets decriminalised, what gets housed, what gets treated, what gets funded, and what we refuse to keep paying in order to punish.
 
 > **Go deeper: the question of dangerousness, and why it must be answered**
 >
-> The usual weak point of the abolitionist case is the dangerous person, and it is not settled by rhetoric. Three positions exist in the movement, and they are not equivalent. The first accepts closed therapeutic facilities, of limited duration, for cases where dangerousness is real and documented: it is the most widespread position among practitioners. The second shifts the question to concrete safety (housing, neighbourhood, night-time presence) and argues that individual dangerousness is overestimated by the system that lives off it. The third refuses any deprivation of liberty, and it is a minority, including inside abolitionist organisations. Writing that "abolition wants to free everyone" amounts to picking the third position in order to blame all the others for it.
+> The usual weak point of the abolitionist case is the dangerous person; it is not settled by rhetoric. Three positions exist in the movement; they are not equivalent. The first accepts closed therapeutic facilities, of limited duration, for cases where dangerousness is real and documented: it is the most widespread position among practitioners. The second shifts the question to concrete safety (housing, neighbourhood, night-time presence) and argues that individual dangerousness is overestimated by the system that lives off it. The third refuses any deprivation of liberty; it is a minority, including inside abolitionist organisations. Writing that "abolition wants to free everyone" amounts to picking the third position in order to blame all the others for it.
 >
 > - On the distinction between reformist and non-reformist reform: André Gorz, *Stratégie ouvrière et néocapitalisme*, Seuil, 1964, and *Le Socialisme difficile*, Seuil, 1967; taken up by Ruth Wilson Gilmore and Angela Davis in the abolitionist tradition.
 
