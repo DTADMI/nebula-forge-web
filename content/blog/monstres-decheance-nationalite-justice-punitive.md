@@ -33,7 +33,7 @@ Le mot monstre a une fonction : il disculpe la société. Si le mal vient d'un �
 
 Le deuxième réflexe est médical. Dès qu'un acte est incompréhensible, on cherche un diagnostic, dépression, psychose, folie. Ce réflexe a une histoire : au 19e siècle, la folie morale de James Cowles Prichard (1835) servait à pathologiser des conduites jugées immorales, sans délire ni hallucination ; elle a glissé vers l'idée de dégénérescence, puis vers la psychopathie. Autrement dit : on a longtemps appelé maladie ce qui était d'abord un jugement moral.
 
-Le problème n'est pas la psychiatrie : c'est son usage comme excuse d'exclusion. Les données vont dans un sens précis : la grande majorité des personnes vivant avec un trouble mental ne sont pas violentes, et elles sont bien plus souvent victimes qu'auteurs de violence. Faire de la maladie la cause systématique du mal rend service à une chose seulement : disculper la société une deuxième fois.
+Le problème n'est pas la psychiatrie : c'est son usage comme excuse d'exclusion. Les données vont dans un sens précis : la grande majorité des personnes vivant avec un trouble mental ne sont pas violentes, et elles sont bien plus souvent victimes qu'auteures de violence. Faire de la maladie la cause systématique du mal rend service à une chose seulement : disculper la société une deuxième fois.
 
 > **Approfondir : la « folie morale », une invention pour classer les indésirables**
 >
@@ -85,7 +85,7 @@ Refuser de comprendre n'est pas une protection, c'est un aveuglement. On ne pré
 
 ### « C'est la maladie mentale qui explique tout »
 
-La majorité des personnes vivant avec un trouble mental ne sont pas violentes, et elles sont plus souvent victimes qu'auteurs. Faire du diagnostic l'explication systématique stigmatise les malades et rate les causes sociales.
+La majorité des personnes vivant avec un trouble mental ne sont pas violentes, et elles sont plus souvent victimes qu'auteures. Faire du diagnostic l'explication systématique stigmatise les malades et rate les causes sociales.
 
 ### « La déchéance de nationalité protège la nation »
 

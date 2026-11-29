@@ -121,7 +121,7 @@ La prochaine œuvre - celle qui n'existe pas encore - devra le faire. Une fantas
 
 > **Approfondir : fanfiction, copyright et propriété des mondes**
 >
-> HPMOR existe dans une zone grise légale. Rowling a toujours toléré les fanfictions non commerciales, ce qui a permis à Yudkowsky de publier librement. Mais cette tolérance est révocable, et elle repose sur le bon vouloir d'un auteur dont les positions politiques (notamment sur les personnes trans) sont devenues notoirement hostiles. La question de fond est plus large : à qui appartient un monde imaginaire ? À son créateur ou à sa créatrice, ou à la communauté qui l'a fait vivre ? Le débat dépasse Harry Potter - il touche à la nature même de la culture à l'ère du copyright.
+> HPMOR existe dans une zone grise légale. Rowling a toujours toléré les fanfictions non commerciales, ce qui a permis à Yudkowsky de publier librement. Mais cette tolérance est révocable, et elle repose sur le bon vouloir d'une autrice dont les positions politiques (notamment sur les personnes trans) sont devenues notoirement hostiles. La question de fond est plus large : à qui appartient un monde imaginaire ? À son créateur ou à sa créatrice, ou à la communauté qui l'a fait vivre ? Le débat dépasse Harry Potter - il touche à la nature même de la culture à l'ère du copyright.
 
 ---
 
