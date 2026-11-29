@@ -13,7 +13,7 @@ slug: droit-asile-invention-politique-definition
 
 Pendant des siècles, l'asile n'était pas un droit : c'était un **lieu**. Un temple grec dont on ne pouvait pas arracher un suppliant, une église dont le seuil suspendait la poursuite, un territoire dont le souverain refusait l'extradition ([Wikipédia, droit d'asile](https://en.wikipedia.org/wiki/Right_of_asylum) ; [sanctuaire](https://en.wikipedia.org/wiki/Sanctuary)). Ce qui protégeait, c'était la **qualité du lieu**, pas celle de la personne.
 
-Le droit contemporain a inversé les termes : il protège une personne, où qu'elle se présente. Cette bascule a une histoire précise, et cette histoire est celle d'un **choix politique**.
+Le droit contemporain a inversé les termes : il protège une personne, où qu'elle se présente. Cette bascule a une histoire précise. Cette histoire est celle d'un **choix politique**.
 
 ## 1. La définition de 1951 et ce qu'elle dit du monde qui l'écrit
 
@@ -37,7 +37,7 @@ S'ajoute un effet mécanique : la **crédibilité** devient le pivot central de 
 
 L'asile n'a pas toujours été un droit de l'État-nation : il a d'abord été un droit de **lieu**. Au Moyen Âge et jusqu'au XVIe siècle, des villes, des abbayes et des sanctuaires offraient l'immunité à celui qui franchissait leur seuil, et cette protection ne devait rien à une citoyenneté : elle tenait à un espace. Le renversement moderne est complet : l'asile est devenu une compétence de l'État, exercée sur un territoire fermé, et donc soumise à la police des frontières.
 
-Le moment charnière est documenté. Après 1917, les réfugiés russes puis arméniens se retrouvent sans protection étatique ; la Société des Nations invente alors, en 1922, le **certificat Nansen**, un document de voyage pour les apatrides. La **colonisation** et les empires ont ainsi produit des populations sans État, et la réponse a été un papier. Le droit d'asile moderne naît donc d'un problème matériel - des millions de personnes à déplacer et à employer - et non d'une généreuse évolution des mœurs. Ce sont des populations à déplacer, à loger et à intégrer au **salariat** qui ont fait le droit, pas l'inverse.
+Le moment charnière est documenté. Après 1917, les réfugiés russes puis arméniens se retrouvent sans protection étatique ; la Société des Nations invente alors, en 1922, le **certificat Nansen**, un document de voyage pour les apatrides. La **colonisation** et les empires ont ainsi produit des populations sans État. La réponse a été un papier. Le droit d'asile moderne naît donc d'un problème matériel - des millions de personnes à déplacer et à employer - et non d'une généreuse évolution des mœurs. Ce sont des populations à déplacer, à loger et à intégrer au **salariat** qui ont fait le droit, pas l'inverse.
 
 ## 4. Les régionalismes corrigent la définition
 
@@ -47,7 +47,7 @@ Ces textes disent quelque chose d'important : là où les mouvements de populati
 
 ## 5. Ce que personne ne protège
 
-Trois catégories restent à la porte, et la raison est toujours la même : un critère de définition.
+Trois catégories restent à la porte. La raison est toujours la même : un critère de définition.
 
 **Les déplacés internes.** Une personne chassée de chez elle mais restée à l'intérieur des frontières n'a pas franchi la ligne, donc n'est pas « réfugiée ». Elle est protégée par des principes non contraignants et laissée, en pratique, à la responsabilité d'un État qui est souvent celui qui la persécute ([Wikipédia](https://en.wikipedia.org/wiki/Internally_displaced_person)).
 

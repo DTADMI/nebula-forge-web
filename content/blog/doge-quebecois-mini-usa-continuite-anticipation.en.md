@@ -11,7 +11,7 @@ status: published
 slug: doge-quebecois-mini-usa-continuite-anticipation
 ---
 
-One sentence keeps coming back in conversations these past weeks: "nobody told us that". It is understandable, and it is false. Not because voters should have known, but because **everything was written, dated and public**: the word "DOGE" was spoken in Quebec by a finance minister, four parties promised to shrink the state, one law gave the government the power to amend any regulation, another extended the ban on religious symbols to daycares, and a costed immigration plan was tabled before the vote.
+One sentence keeps coming back in conversations these past weeks: "nobody told us that". It is understandable. It is false. Not because voters should have known, but because **everything was written, dated and public**: the word "DOGE" was spoken in Quebec by a finance minister, four parties promised to shrink the state, one law gave the government the power to amend any regulation, another extended the ban on religious symbols to daycares, and a costed immigration plan was tabled before the vote.
 
 This text does not say "you should have voted differently". It does something else: it gathers the texts, shows the mechanism that links them, distinguishes what the comparison with the United States describes correctly from what it exaggerates, and names what can still be stopped.
 
@@ -21,7 +21,7 @@ Start with the word, because one could believe it is an imported insult.
 
 In **March 2025**, Finance Minister Eric Girard said he was open to "the equivalent of a DOGE" in Quebec, while insisting on a different approach. In **September 2026**, a television outlet headlined the state-efficiency promises: four of the five main parties promised to shrink the state - "towards a Quebec DOGE?". And Québec solidaire was already denouncing a "Quebec DOGE" in the style of Elon Musk back in 2025, about an announced clean-up in spending.
 
-In other words: the word is not an opponent's caricature. It circulates in the press, it was used by the outgoing government itself, and it describes a programme several parties share. The debate is therefore not "is there a project?" but "**which version** of it, with what guardrails, and to what effect?".
+In other words: the word is not an opponent's caricature. It circulates in the press, it was used by the outgoing government itself. It describes a programme several parties share. The debate is therefore not "is there a project?" but "**which version** of it, with what guardrails, and to what effect?".
 
 ## The machine was already there: four texts to know
 
@@ -35,7 +35,7 @@ This is where the "discovery" thesis turns around. The instruments do not date f
 
 **Immigration thresholds** were planned before the change of government: a target of 45,000 permanent residents per year from 2026 to 2029, with the freeze on the Temporary Foreign Worker Program in Montreal and Laval extended. The Parti Québécois proposes to go lower - about 35,000 permanent residents a year, and a halving of temporary immigration.
 
-These four texts are not a conspiracy. They are a **direction**, and that direction was readable before 5 October 2026.
+These four texts are not a conspiracy. They are a **direction**. That direction was readable before 5 October 2026.
 
 ## Bill 11: the heart of the device
 
@@ -51,9 +51,9 @@ This is exactly the mechanism [our note on regulatory capture](/blog/capture-reg
 
 Precision is needed, because the easy analogy loses the argument.
 
-**What the comparison describes well**: three transfers. A transfer **from public to private** (airports, regulatory lightening, a smaller public service). A transfer **from law to discretion** (back-to-work orders, regulations amended by order). And a transfer **from universal to national** (immigration thresholds, extended secularism, selection on entry). These three transfers are documented, and they are enough to characterise a direction.
+**What the comparison describes well**: three transfers. A transfer **from public to private** (airports, regulatory lightening, a smaller public service). A transfer **from law to discretion** (back-to-work orders, regulations amended by order). And a transfer **from universal to national** (immigration thresholds, extended secularism, selection on entry). These three transfers are documented. They are enough to characterise a direction.
 
-**What the comparison exaggerates**: there is no "Quebec ICE", and there cannot be one in the American sense. Immigration is federal; Quebec exercises selection, not border policing. What exists is an **infrastructure of selection**: thresholds, closed permits, acceptance certificates, language requirements, inspections. It is not a police force, and it is more than a welcoming policy: it is a mechanism that decides who has the right to be here, and for how long.
+**What the comparison exaggerates**: there is no "Quebec ICE", and there cannot be one in the American sense. Immigration is federal; Quebec exercises selection, not border policing. What exists is an **infrastructure of selection**: thresholds, closed permits, acceptance certificates, language requirements, inspections. It is not a police force. It is more than a welcoming policy: it is a mechanism that decides who has the right to be here, and for how long.
 
 The distinction is not vocabulary. It says where the levers are: border policing is hard to fight from a province; an infrastructure of selection is contested text by text, threshold by threshold, condition by condition.
 
@@ -65,7 +65,7 @@ Three mechanisms, and they must be named separately because their effects differ
 
 **Closed permits.** A permit tied to an employer gives that employer bargaining power the worker cannot exercise: reporting conditions means risking your status. This is the mechanism described in [our note on the status trap](/blog/piege-statut-migrant-permis-fermes-titres-sejour), and it produces super-exploitation without any law prescribing it.
 
-**Secularism.** Banning a religious symbol for daycare employees and volunteer parents has a measurable and known effect: it excludes people from the public service on the basis of a belonging, and it does so in the most feminised and lowest-paid jobs. That is not a side effect: it is the intended effect of the text, and owning it does not make it less discriminatory.
+**Secularism.** Banning a religious symbol for daycare employees and volunteer parents has a measurable and known effect: it excludes people from the public service on the basis of a belonging. It does so in the most feminised and lowest-paid jobs. That is not a side effect: it is the intended effect of the text, and owning it does not make it less discriminatory.
 
 ## Why it was foreseeable: the method, not the reproach
 
@@ -82,9 +82,9 @@ The lesson is not "you needed to be a fortune-teller". It is: **a tabled bill is
 
 **"It is sound management."** Reducing a deficit is a political decision, not a technical constraint: the 2026 budget says so itself, with its mix of austerity and investment. The question is not "should we balance?" but "**who pays**, and which services disappear".
 
-**"It is not Trump."** Nobody says otherwise, and the argument is a straw man: you do not need to import a model to produce the same effects. Three mechanisms suffice - concentrated regulatory power, selection on entry, extended secularism - and they are here, in Quebec laws.
+**"It is not Trump."** Nobody says otherwise. The argument is a straw man: you do not need to import a model to produce the same effects. Three mechanisms suffice - concentrated regulatory power, selection on entry, extended secularism - and they are here, in Quebec laws.
 
-**"Secularism is not discrimination."** State secularism is not; its extension to daycare employees and volunteer parents produces an exclusion based on belonging, and that is what is at issue. One may defend that exclusion, but it must be named.
+**"Secularism is not discrimination."** State secularism is not; its extension to daycare employees and volunteer parents produces an exclusion based on belonging. That is what is at issue. One may defend that exclusion, but it must be named.
 
 **"Immigration is not racism."** A threshold policy is not, in itself, racist: it can be a capacity policy. What changes the nature of a policy is what it does to people already here: when selection comes with closed permits and precarious statuses, it produces conditions for exploitation, and racialised people bear them first.
 
@@ -106,11 +106,11 @@ What voters are discovering today was not hidden: it was in dated texts, in cost
 
 The "mini-USA" is not an insult, it is a partial description: three transfers are real, and the comparison with border policing is not. That precision does not weaken the critique; it makes it usable, because it shows where the holds are.
 
-What remains to be done is not promising to read better next time. It is reading **now**: bills in committee, thresholds in consultation, regulations amended by order. A direction is fought while it is still a text, and a text can be read.
+What remains to be done is not promising to read better next time. It is reading **now**: bills in committee, thresholds in consultation, regulations amended by order. A direction is fought while it is still a text. A text can be read.
 
 > **Go deeper: why regulatory power is the real issue**
 >
-> A Parliament passes framework laws; most of daily life - building standards, air quality, food safety, working conditions - lives in regulations. Handing the amendment of any regulation to an economic ministry shifts the centre of gravity of power: the law remains, the content changes, and public debate sees nothing go by. That is why governments that want to "lighten" start with regulation: the political cost is low, the effect is immediate, and the trace is an order, not a speech.
+> A Parliament passes framework laws; most of daily life - building standards, air quality, food safety, working conditions - lives in regulations. Handing the amendment of any regulation to an economic ministry shifts the centre of gravity of power: the law remains, the content changes, and public debate sees nothing go by. That is why governments that want to "lighten" start with regulation: the political cost is low, the effect is immediate. The trace is an order, not a speech.
 >
 > - On this mechanism: [regulatory capture](/blog/capture-reglementaire-regle-sert-regules).
 

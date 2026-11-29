@@ -21,7 +21,7 @@ C'est le second usage qui rend la comptabilité explosive. L'exemple fondateur e
 
 Ce qui frappe n'est pas le chiffre, c'est la logique : on **compte** des personnes pour obtenir des sièges, sans leur donner le droit de vote. Le comptage devient alors un pur instrument de puissance : chaque personne détenue augmente la représentation de ceux qui la détiennent. Compter n'est pas reconnaître.
 
-Ce que la clause organise mérite d'être nommé pour ce qu'il est : une **dépossession mesurée**. Les États esclavagistes obtenaient des sièges proportionnels à une population qu'ils maintenaient hors de la citoyenneté, et la **souveraineté** de ces États se mesurait donc au nombre de personnes qu'ils refusaient de compter comme des personnes. Le comptage n'a pas seulement décrit une injustice : il l'a convertie en pouvoir institutionnel, et il a fallu une guerre civile et trois amendements pour défaire cette arithmétique.
+Ce que la clause organise mérite d'être nommé pour ce qu'il est : une **dépossession mesurée**. Les États esclavagistes obtenaient des sièges proportionnels à une population qu'ils maintenaient hors de la citoyenneté, et la **souveraineté** de ces États se mesurait donc au nombre de personnes qu'ils refusaient de compter comme des personnes. Le comptage n'a pas seulement décrit une injustice : il l'a convertie en pouvoir institutionnel. Il a fallu une guerre civile et trois amendements pour défaire cette arithmétique.
 
 ## 2. La catégorie, arme principale
 
@@ -29,7 +29,7 @@ Un recensement ne se contente pas de compter : il **classe**. Et c'est la classi
 
 **États-Unis.** Les catégories raciales du recensement ont changé à plusieurs reprises, reflétant chaque époque et ses obsessions : des catégories apparaissent, disparaissent, se subdivisent ([Wikipédia](https://en.wikipedia.org/wiki/Race_and_ethnicity_in_the_United_States_census)). Autrement dit, la nomenclature est un document d'histoire politique autant qu'un outil statistique.
 
-**Allemagne, 1935.** Les lois de Nuremberg définissent juridiquement qui est juif en remontant l'ascendance sur plusieurs générations : la catégorie administrative précède la persécution, et elle en est l'instrument ([Wikipédia](https://en.wikipedia.org/wiki/Nuremberg_Laws)).
+**Allemagne, 1935.** Les lois de Nuremberg définissent juridiquement qui est juif en remontant l'ascendance sur plusieurs générations : la catégorie administrative précède la persécution. Elle en est l'instrument ([Wikipédia](https://en.wikipedia.org/wiki/Nuremberg_Laws)).
 
 **Afrique du Sud, 1950.** La loi sur l'enregistrement de la population impose à chaque personne une classification raciale, enregistrée à l'état civil ([Wikipédia](https://en.wikipedia.org/wiki/Population_Registration_Act,_1950) ; [apartheid](https://fr.wikipedia.org/wiki/Apartheid)). Cette classification devient la clé de tout le reste : où l'on habite, quelle école, quel emploi, quel transport, quel salaire. Le recensement n'est plus un tableau : c'est le **système** lui-même.
 
@@ -57,7 +57,7 @@ Ce double réglage n'est pas un détail technique, c'est la condition pour que l
 
 > **Approfondir : l'invisibilité statistique comme forme d'exclusion**
 >
-> Il existe une manière de rendre une population inexistante qui ne nécessite aucune violence : ne pas la compter. Une catégorie absente du questionnaire n'apparaît dans aucune ligne budgétaire ; une population sous-comptée reçoit une part sous-évaluée des transferts ; un indicateur mal construit rend le problème invisible, et tout débat se poursuit alors sur des impressions, ce qui favorise celui qui a le plus de moyens de faire circuler la sienne. C'est le prolongement direct de [notre note sur la mesure](/blog/mesurer-chiffres-bataille-politique) : avant de discuter un chiffre, il faut demander qui est compté. Et c'est aussi une raison de distinguer deux choses souvent confondues : **compter** une population (statistique) et **enregistrer** des personnes (contrôle). Le premier est un service public, le second est un pouvoir de police ; un même fichier peut servir aux deux, et c'est précisément pour cela qu'il doit être encadré.
+> Il existe une manière de rendre une population inexistante qui ne nécessite aucune violence : ne pas la compter. Une catégorie absente du questionnaire n'apparaît dans aucune ligne budgétaire ; une population sous-comptée reçoit une part sous-évaluée des transferts ; un indicateur mal construit rend le problème invisible, et tout débat se poursuit alors sur des impressions, ce qui favorise celui qui a le plus de moyens de faire circuler la sienne. C'est le prolongement direct de [notre note sur la mesure](/blog/mesurer-chiffres-bataille-politique) : avant de discuter un chiffre, il faut demander qui est compté. Et c'est aussi une raison de distinguer deux choses souvent confondues : **compter** une population (statistique) et **enregistrer** des personnes (contrôle). Le premier est un service public, le second est un pouvoir de police ; un même fichier peut servir aux deux. C'est précisément pour cela qu'il doit être encadré.
 
 ## 5. Ce qui rend un comptage défendable
 

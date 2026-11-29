@@ -11,7 +11,7 @@ status: published
 slug: voter-sans-se-faire-avoir-promesses-regret-depolitisation
 ---
 
-Voices have been rising over the past few weeks saying: I voted and I regret it; I did not read enough; I was taken in. That sentence must be taken seriously, and the first thing to refuse is to treat it as naivety. Someone who voted on the strength of a platform and then measured the gap was not foolish: they did exactly what a representative democracy asks of them, and they discovered that what it asks gives them no means of checking.
+Voices have been rising over the past few weeks saying: I voted and I regret it; I did not read enough; I was taken in. That sentence must be taken seriously. The first thing to refuse is to treat it as naivety. Someone who voted on the strength of a platform and then measured the gap was not foolish: they did exactly what a representative democracy asks of them, and they discovered that what it asks gives them no means of checking.
 
 This text is not a consolation, nor a civics lesson. It is a tool: what regret says exactly, what it does not say, what in the system manufactures being taken in, and how to vote without being taken in next time.
 
@@ -33,23 +33,23 @@ It must be said, because the opposite thesis is comfortable and false. Research 
 
 That consoles no one, and it must be understood why. "Most promises are kept" does not say **which ones**: easy, symbolic and cheap promises are kept first, and structural promises, the ones that touch interests, are the ones that slide. An overall completion rate of 75 per cent can coexist with the abandonment of the only promise that mattered to you.
 
-In other words: generalised lying is rare, and **selective abandonment** is common. Those are not the same thing, and they require a different tool.
+In other words: generalised lying is rare, and **selective abandonment** is common. Those are not the same thing. They require a different tool.
 
 ## The problem is not lying, it is the contract
 
-Here is the heart of the file, and it is institutional.
+Here is the heart of the file. It is institutional.
 
-An electoral promise has **no binding force**. No court can be seized of an unfulfilled platform, no mechanism triggers a consequence, and the voter has no remedy between two elections. The only instrument available is to vote differently four years later, on the basis of a record they will have to reconstruct alone.
+An electoral promise has **no binding force**. No court can be seized of an unfulfilled platform, no mechanism triggers a consequence. The voter has no remedy between two elections. The only instrument available is to vote differently four years later, on the basis of a record they will have to reconstruct alone.
 
 Compare with any other contract in social life: a promise of sale, a lease, an employment contract bind, and their non-performance has a judge. An electoral promise is a public commitment **without a judge** - and it is this asymmetry, not the morality of politicians, that produces the feeling of having been taken in.
 
-Quebec does have the beginnings of an institutional answer, and it must be named: the Polimètre, the auditor general's reports, parliamentary committees, unions' and groups' recourse. These are counter-powers, not guarantees. A counter-power informs; it does not sanction.
+Quebec does have the beginnings of an institutional answer. It must be named: the Polimètre, the auditor general's reports, parliamentary committees, unions' and groups' recourse. These are counter-powers, not guarantees. A counter-power informs; it does not sanction.
 
 ## What happened in Quebec, in the facts
 
 Start with dated facts, without which the debate becomes a mood.
 
-On **5 October 2026**, the Parti Québécois won 60 seats, or 47.2 % of the seats in the National Assembly. On 21 October, Paul St-Pierre Plamondon became Quebec's 34th premier. The priorities announced the day after the vote put "urgent" problems first and the referendum later - an order that is not a lie, but a displacement, and it must be read as one.
+On **5 October 2026**, the Parti Québécois won 60 seats, or 47.2 % of the seats in the National Assembly. On 21 October, Paul St-Pierre Plamondon became Quebec's 34th premier. The priorities announced the day after the vote put "urgent" problems first and the referendum later - an order that is not a lie, but a displacement. It must be read as one.
 
 On finances, the sequence is more instructive. The pre-election report forecast a deficit of 5.2 billion for 2026-2027; the March budget announced 6.3. The new government spoke of "bad surprises" and an upcoming "serious clean-up" in infrastructure. In other words: the platform was written in a budget framework that was not the one of taking office, and that is where costly promises meet reality.
 
@@ -63,7 +63,7 @@ In the election of 5 October 2026, turnout was **66.9 %**. The winning party was
 
 And trust? A Léger poll for the Barreau du Québec indicates that **43 %** of respondents believe their trust in public institutions has declined in recent years, against 4 % who believe it has risen. For parties and politicians, trust falls to **16 %** - a level that places elected officials, on the credibility scale of professions, next to used-car salespeople.
 
-A voter with 16 % trust, no remedy between elections, and a real information cost - reading five platforms, checking figures, following a record - is not being lazy: they are doing a calculation. The problem is not that they lose interest; it is that this loss of interest is **rational**, and that it is precisely what a system without sanction produces.
+A voter with 16 % trust, no remedy between elections, and a real information cost - reading five platforms, checking figures, following a record - is not being lazy: they are doing a calculation. The problem is not that they lose interest; it is that this loss of interest is **rational**. That it is precisely what a system without sanction produces.
 
 ## What abstention produces, and whom it serves
 
@@ -71,7 +71,7 @@ Abstention is neither neutral nor evenly distributed. It is higher among the you
 
 The consequence is mechanical: a government elected by an older, more propertied electorate has no reason to prioritise what concerns the absent. Depoliticisation does not merely let things happen: it **orients** policy toward those who vote.
 
-That is why the argument "it changes nothing" is the most dangerous of all, and why it is false in both directions. It is false because voting changes the composition of majorities; it is false also because non-participation changes the nature of priorities. Abstaining is letting someone else decide, and that someone has more homogeneous interests than yours.
+That is why the argument "it changes nothing" is the most dangerous of all, and why it is false in both directions. It is false because voting changes the composition of majorities; it is false also because non-participation changes the nature of priorities. Abstaining is letting someone else decide. That someone has more homogeneous interests than yours.
 
 ## The method to stop being taken in
 
@@ -91,7 +91,7 @@ The fifth step is the only one that turns a voter into a counter-power. It does 
 
 **"It changes nothing, they are all the same."** Parties are not the same, and Parliament votes texts with dated effects. What changes nothing is not looking.
 
-**"Politics is too complicated."** A platform is read by sorting three columns, and a record is tracked with a public tool. The complexity is real, and it is not an innate skill: it is a learning, and it is short.
+**"Politics is too complicated."** A platform is read by sorting three columns. A record is tracked with a public tool. The complexity is real. It is not an innate skill: it is a learning. It is short.
 
 **"The vote is a personal choice."** It is personal in its gesture and collective in its effect. One ballot does not decide alone, but all the ballots together decide who decides.
 

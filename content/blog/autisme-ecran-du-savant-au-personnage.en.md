@@ -31,11 +31,11 @@ The age of correction begins around 2020, and it is not over. Series cast autist
 
 ## 2. The age of the savant: Rain Man
 
-*Rain Man* is not a film about autism. It is a film about two brothers, one of whom is autistic, and its screenwriter, Barry Morrow, was explicit: he was interested in the relationship, not the condition. The character is inspired by two men, Kim Peek, a savant with savant syndrome, and Bill Sackter, a friend of Morrow who lived with an intellectual disability.
+*Rain Man* is not a film about autism. It is a film about two brothers, one of whom is autistic. Its screenwriter, Barry Morrow, was explicit: he was interested in the relationship, not the condition. The character is inspired by two men, Kim Peek, a savant with savant syndrome, and Bill Sackter, a friend of Morrow who lived with an intellectual disability.
 
 The film has a real merit: it made autism known to a very wide audience, and it showed that an autistic adult could have an inner life, routines, a memory, and dignity. It also has a flaw that structures everything that follows: it installed the idea that autism comes with an extraordinary gift.
 
-Yet the combination is extremely rare. Savant syndrome, described and popularised by the psychiatrist Darold Treffert from the 1970s, concerns a minority of autistic people, and it is often associated with other conditions. *Rain Man* therefore produced a magnifying effect: the public remembered the gift, and forgot the daily difficulty.
+Yet the combination is extremely rare. Savant syndrome, described and popularised by the psychiatrist Darold Treffert from the 1970s, concerns a minority of autistic people. It is often associated with other conditions. *Rain Man* therefore produced a magnifying effect: the public remembered the gift, and forgot the daily difficulty.
 
 One detail of the film's history is worth noting. Hoffman prepared for the role by meeting autistic people, including Kim Peek, and he thanked three men in his Oscars speech. The character is therefore a composite construction, informed by real people, but written and played by non-autistic people. That is the model that will dominate for three decades.
 
@@ -43,7 +43,7 @@ One detail of the film's history is worth noting. Hoffman prepared for the role 
 
 In the 1990s and 2000s, the autistic character changes function. He is no longer the centre of the drama, he is the ingredient that makes a plot possible.
 
-*Mercury Rising* (1998) makes an autistic child the bearer of a secret code, and the film uses autism as a decoding capacity. *Mozart and the Whale* (2005) tells a love story between two autistic people, and it has the rare merit of giving them a romantic life. *Adam* (2009) makes an autistic man a clumsy romantic, and the film hesitates between romantic comedy and documentary.
+*Mercury Rising* (1998) makes an autistic child the bearer of a secret code. The film uses autism as a decoding capacity. *Mozart and the Whale* (2005) tells a love story between two autistic people. It has the rare merit of giving them a romantic life. *Adam* (2009) makes an autistic man a clumsy romantic, and the film hesitates between romantic comedy and documentary.
 
 These films share a structural flaw: the autistic character is a means for the plot, not a subject. Their interiority is told by a non-autistic character who learns to understand them. The viewer is invited to identify with the one who looks, never with the one who is looked at.
 
@@ -51,13 +51,13 @@ These films share a structural flaw: the autistic character is a means for the p
 
 The 2010s install autism in mainstream series, with a device that becomes a formula.
 
-*The Good Doctor* (2017) follows Shaun Murphy, an autistic and savant surgeon, played by Freddie Highmore, who is not autistic. The series is adapted from a 2013 Korean series, and it enjoyed worldwide success. It has also been criticised for turning disability into a collection of tics and social blunders, serving the emotions of non-autistic characters.
+*The Good Doctor* (2017) follows Shaun Murphy, an autistic and savant surgeon, played by Freddie Highmore, who is not autistic. The series is adapted from a 2013 Korean series. It enjoyed worldwide success. It has also been criticised for turning disability into a collection of tics and social blunders, serving the emotions of non-autistic characters.
 
 *Atypical* (2017-2021) follows Sam Gardner, an autistic teenager, played by Keir Gilchrist, and the series was praised for giving space to the family and for talking about sexuality. It has also been criticised for centring its seasons on the parents and the sister, to the point where the autistic character becomes a pretext.
 
-*The Accountant* (2016) makes Ben Affleck an autistic accountant expert in weapons, and the film is a pure example of the trope: the diagnosis serves to explain a skill, and violence is put down to a difference.
+*The Accountant* (2016) makes Ben Affleck an autistic accountant expert in weapons. The film is a pure example of the trope: the diagnosis serves to explain a skill, and violence is put down to a difference.
 
-*The Big Bang Theory* (2007-2019) occupies a separate place. Sheldon Cooper is never named autistic, and the creators always refused the word. A 2022 study in *Studies in Social Justice* shows that this refusal does not exempt the series from ableism, and that the character is mistreated by his friends without the series naming the violence.
+*The Big Bang Theory* (2007-2019) occupies a separate place. Sheldon Cooper is never named autistic. The creators always refused the word. A 2022 study in *Studies in Social Justice* shows that this refusal does not exempt the series from ableism. That the character is mistreated by his friends without the series naming the violence.
 
 ## 5. The age of correction: casting as the issue
 
@@ -67,15 +67,15 @@ From 2020, one argument becomes central: who plays the character?
 
 *Extraordinary Attorney Woo* (2022) is the most massive case. The Korean series follows Woo Young-woo, a brilliant autistic lawyer, played by Park Eun-bin, who is not autistic. It breaks audience records, with 17.5% for its final episode, and becomes one of the most watched non-English programmes on Netflix.
 
-*Heartbreak High* (2022) casts Chloe Hayden, an autistic actress, as Quinni, an autistic teenager. *Loop* (2020), a Pixar animated short, features a non-verbal autistic character, and it was praised for its restraint.
+*Heartbreak High* (2022) casts Chloe Hayden, an autistic actress, as Quinni, an autistic teenager. *Loop* (2020), a Pixar animated short, features a non-verbal autistic character. It was praised for its restraint.
 
-What these examples have in common should be noted: they are not documentaries, and they do not claim clinical accuracy. They make a different bet, that of giving the character an interiority and a desire that do not solely serve the plot of others.
+What these examples have in common should be noted: they are not documentaries. They do not claim clinical accuracy. They make a different bet, that of giving the character an interiority and a desire that do not solely serve the plot of others.
 
 ## 6. The typology in five roles
 
 Looking at the whole, five roles recur. They are not exclusive, and one character can combine several.
 
-The savant. They count, calculate, memorise. Their skill is spectacular and it saves the trouble of writing their daily life. Raymond, Shaun, Woo, the accountant: the savant is the dominant role, and it is also the furthest from statistical reality.
+The savant. They count, calculate, memorise. Their skill is spectacular and it saves the trouble of writing their daily life. Raymond, Shaun, Woo, the accountant: the savant is the dominant role. It is also the furthest from statistical reality.
 
 The eternal child. Presented as innocent, asexual, unable to decide for themselves. This role justifies the guardianship of others, and it turns the adult into a minor. *Mercury Rising* and *Music* are examples, and it is the role that worries autistic communities most, because it makes condescension natural.
 
@@ -97,13 +97,13 @@ These results do not say that a non-autistic actor cannot play an autistic chara
 
 ## 8. What the studies measure
 
-Research on autism representation on screen has three main contributions, and they must be distinguished.
+Research on autism representation on screen has three main contributions. They must be distinguished.
 
 The first is quantitative: autistic characters are mostly male, white, young, savant, and they are rarely played by autistic actors. This is the finding that grounds casting criticism.
 
 The second is qualitative: autistic people describe a gap between what they live and what they see, and they identify the savant as the most damaging motif. The 2026 study cited above synthesises this.
 
-The third is experimental, and it is more fragile. A 2019 study examined the link between viewers' AQ scores on *The Big Bang Theory*, their sense of closeness to Sheldon and their confidence in the character. I have not read the full results, and I therefore do not present them: I only note that the question of effect is asked, and that it is not settled.
+The third is experimental. It is more fragile. A 2019 study examined the link between viewers' AQ scores on *The Big Bang Theory*, their sense of closeness to Sheldon and their confidence in the character. I have not read the full results. I therefore do not present them: I only note that the question of effect is asked. That it is not settled.
 
 What research does not say is how many people changed their minds after a series. Attributing a rise in diagnoses to *Rain Man* is a plausible intuition, but it is not a causal measure, and that should be said.
 
@@ -129,7 +129,7 @@ Both must be held. A representation can be imperfect and useful, and criticising
 
 ## 11. What autistic people ask for
 
-The demands that recur in the literature and in public statements are simple, and they do not ask for perfection.
+The demands that recur in the literature and in public statements are simple. They do not ask for perfection.
 
 First, casting: hire autistic actors for autistic roles, or at least consult autistic people on writing and filming.
 
@@ -155,7 +155,7 @@ Five. Does the character have an affective and sexual life? The refusal of this 
 
 ## 13. What this text does not settle
 
-I have not measured the effect of series on public attitudes: that would require longitudinal studies, and the few existing experimental works do not allow a conclusion. I say so because the temptation is strong to turn an intuition into proof.
+I have not measured the effect of series on public attitudes: that would require longitudinal studies. The few existing experimental works do not allow a conclusion. I say so because the temptation is strong to turn an intuition into proof.
 
 My corpus is English-language and Korean, and it leaves aside European, Latin American and African productions that I do not know well enough to judge. Finally, I have not dealt with documentary, which has its own rules and its own successes.
 

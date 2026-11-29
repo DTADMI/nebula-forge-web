@@ -11,7 +11,7 @@ status: published
 slug: monomythe-campbell-single-story-adichie-recits-universels
 ---
 
-Une enfant nigériane écrit des histoires où il neige. Ses personnages ont les yeux bleus, ils jouent dans la neige, ils mangent des pommes, et ils parlent beaucoup du temps qu'il fait. Elle n'a jamais vu de neige. Ce qui s'est passé est simple : elle avait lu des livres anglais et états-uniens, et elle a écrit ce qu'elle connaissait des livres.
+Une enfant nigériane écrit des histoires où il neige. Ses personnages ont les yeux bleus, ils jouent dans la neige, ils mangent des pommes, et ils parlent beaucoup du temps qu'il fait. Elle n'a jamais vu de neige. Ce qui s'est passé est simple : elle avait lu des livres anglais et états-uniens. Elle a écrit ce qu'elle connaissait des livres.
 
 Chimamanda Ngozi Adichie raconte cette scène dans une conférence de 2009 devenue l'un des textes les plus cités sur le récit. Sa thèse tient en une phrase : lorsqu'une personne ou un peuple n'est raconté que par une seule histoire, ce n'est pas seulement qu'on se trompe sur lui - c'est qu'on lui retire la possibilité d'être plusieurs choses à la fois.
 
@@ -23,13 +23,13 @@ Soixante ans plus tôt, un professeur de littérature états-unien publiait un l
 
 Le schéma se déroule en trois mouvements : le **départ** (l'appel de l'aventure, le refus de l'appel, le franchissement du seuil), l'**initiation** (les épreuves, la rencontre avec la déesse, la femme tentatrice, l'apothéose, la récompense ultime), et le **retour** (le retour refusé, la fuite magique, le sauvetage de l'extérieur, le maître des deux mondes, la liberté de vivre). Dix-sept étapes, qui ont été résumées ensuite en un parcours plus simple.
 
-L'arrière-plan théorique est jungien : pour Campbell, les mythes sont des productions d'un **inconscient collectif** qui parle par archétypes, et le voyage du héros est en réalité le récit d'une **individuation**, c'est-à-dire la traversée par laquelle une personne devient elle-même. Le mythe n'est donc pas une histoire sur le monde : c'est une histoire sur la psyché, racontée dans le langage des images.
+L'arrière-plan théorique est jungien : pour Campbell, les mythes sont des productions d'un **inconscient collectif** qui parle par archétypes. Le voyage du héros est en réalité le récit d'une **individuation**, c'est-à-dire la traversée par laquelle une personne devient elle-même. Le mythe n'est donc pas une histoire sur le monde : c'est une histoire sur la psyché, racontée dans le langage des images.
 
 ## Le monomythe est-il universel ? Ce que les folkloristes répondent
 
-La fortune du livre est immense, et elle dépasse largement l'université. George Lucas a lu Campbell au moment d'écrire *Star Wars*, l'a rencontré à la fin des années 1970, et le documentaire qui en est tiré, diffusé en 1987, a fait de cette rencontre un mythe de fondation. Un scénariste de Hollywood, Christopher Vogler, a ensuite transformé le schéma de Campbell en manuel professionnel, *The Writer's Journey* (1992), aujourd'hui plus influent que le livre d'origine : c'est par ce manuel, et non par la mythologie comparée, que le monomythe est devenu une recette d'écriture.
+La fortune du livre est immense. Elle dépasse largement l'université. George Lucas a lu Campbell au moment d'écrire *Star Wars*, l'a rencontré à la fin des années 1970, et le documentaire qui en est tiré, diffusé en 1987, a fait de cette rencontre un mythe de fondation. Un scénariste de Hollywood, Christopher Vogler, a ensuite transformé le schéma de Campbell en manuel professionnel, *The Writer's Journey* (1992), aujourd'hui plus influent que le livre d'origine : c'est par ce manuel, et non par la mythologie comparée, que le monomythe est devenu une recette d'écriture.
 
-La contestation savante, elle, est ancienne et sévère. Elle porte sur trois points, et une revue lui a consacré un dossier en 2024 : le mot d'un de ses critiques, C. P. Nield, résume la thèse, celui de « Hollywood McMyth », une quête découpée et recollée qui, malgré ses prétentions à l'universalité, privilégie la culture européenne.
+La contestation savante, elle, est ancienne et sévère. Elle porte sur trois points. Une revue lui a consacré un dossier en 2024 : le mot d'un de ses critiques, C. P. Nield, résume la thèse, celui de « Hollywood McMyth », une quête découpée et recollée qui, malgré ses prétentions à l'universalité, privilégie la culture européenne.
 
 **L'échantillon.** Campbell choisit les mythes qui ressemblent à son schéma et laisse de côté les autres. Or la discipline qui catalogue les contes, la folkloristique, dispose d'un instrument exactement fait pour cela : l'index des types de contes, dit Aarne-Thompson, refondu par Hans-Jörg Uther en 2004 sous le nom d'ATU. Cet index recense des milliers de types narratifs, dont beaucoup n'ont ni appel, ni seuil, ni retour, ni individuation.
 
@@ -45,7 +45,7 @@ La contestation savante, elle, est ancienne et sévère. Elle porte sur trois po
 
 ## Ce que le monomythe transporte
 
-Le schéma n'est pas neutre dans ce qu'il raconte, et c'est le point décisif.
+Le schéma n'est pas neutre dans ce qu'il raconte. C'est le point décisif.
 
 Un héros, un seul, qui quitte son monde, traverse une épreuve et revient transformé : voilà une anthropologie de l'**individu**. Ce n'est pas un groupe qui se transforme, ni une institution qui se réforme, ni un rapport de forces qui se déplace. C'est une personne qui change et qui rapporte, de son voyage, une leçon ou un trésor. Les autres personnages existent pour l'épreuve, l'accompagner ou l'incarner : le mentor, l'allié, le gardien du seuil, l'ombre.
 
@@ -71,7 +71,7 @@ Ce n'est pas un argument pour jeter Campbell. Le livre reste une excellente intr
 
 ## Pourquoi l'école enseigne les deux ensemble, et ce que ça produit
 
-Le paradoxe est institutionnel, et il est facile à vérifier dans n'importe quel programme d'écriture : la même année, on apprend aux élèves le voyage du héros comme structure fondamentale, et on leur fait lire Adichie pour les mettre en garde contre le récit unique.
+Le paradoxe est institutionnel. Il est facile à vérifier dans n'importe quel programme d'écriture : la même année, on apprend aux élèves le voyage du héros comme structure fondamentale, et on leur fait lire Adichie pour les mettre en garde contre le récit unique.
 
 Le résultat est prévisible. Le monomythe est enseigné comme une **technique** : voici les étapes, place-les dans ton scénario. Le récit unique est enseigné comme une **éthique** : attention à ce que tu racontes sur les autres. Technique d'un côté, morale de l'autre, et l'élève conclut que la structure est neutre et que la vigilance porte sur les contenus.
 
@@ -93,13 +93,13 @@ Nous avons notre propre récit unique, et il est utile de le nommer plutôt que 
 
 Le nôtre est un récit de sortie : la Grande Noirceur, puis la Révolution tranquille, puis la modernité. Il est vrai dans ses grandes lignes, et il est incomplet de la même façon que tous les récits uniques : il laisse dans l'ombre les gens qui n'ont pas vécu cette émancipation comme une libération, les régions, les classes, et les peuples autochtones dont l'histoire n'est pas une sortie de l'obscurantisme mais une spoliation continue.
 
-Sur le plan de la forme, nos œuvres populaires ont longtemps raconté autre chose que le voyage du héros : la famille, le village, la paroisse, la lignée, la survivance collective. Ce n'est pas un défaut de fabrication par rapport à un standard états-unien. C'est un autre récit de ce qu'est une personne, et il a ses propres angles morts, notamment l'individu.
+Sur le plan de la forme, nos œuvres populaires ont longtemps raconté autre chose que le voyage du héros : la famille, le village, la paroisse, la lignée, la survivance collective. Ce n'est pas un défaut de fabrication par rapport à un standard états-unien. C'est un autre récit de ce qu'est une personne. Il a ses propres angles morts, notamment l'individu.
 
 ## En guise de conclusion
 
 La petite fille qui écrivait sur la neige est devenue une romancière qui raconte des choses multiples. Le professeur qui cherchait la forme unique est devenu une référence mondiale, cité par des scénaristes.
 
-Les deux ont raison sur un point, et ce point est le même : **les histoires nous forment**. Ils divergent sur la suite. Campbell en conclut qu'il existe une forme de l'humanité, et qu'il faut la retrouver. Adichie en conclut qu'il existe des formes plurielles, et qu'il faut en raconter plusieurs.
+Les deux ont raison sur un point. Ce point est le même : **les histoires nous forment**. Ils divergent sur la suite. Campbell en conclut qu'il existe une forme de l'humanité, et qu'il faut la retrouver. Adichie en conclut qu'il existe des formes plurielles, et qu'il faut en raconter plusieurs.
 
 La leçon pratique tient en deux gestes, et ils vont ensemble : connaître le schéma pour pouvoir s'en servir, et se méfier de ce qu'il exclut. Une histoire qui refuse le voyage du héros n'est pas un récit qui a échoué ; c'est un récit qui a choisi d'autres personnes, d'autres temps, d'autres liens. Et la seule chose qui soit vraiment universelle dans tout cela, c'est que quelqu'un, quelque part, a décidé quelle histoire serait répétée.
 

@@ -29,13 +29,13 @@ The moment that matters for the Kazakh left is **Zhanaozen**. In May 2011, oil w
 
 Uzbekistan is ruled by **Islam Karimov** from 1989 to 2016, then by Shavkat Mirziyoyev. The ruling party, heir of the Communist Party, keeps a largely directed economy: the state controls cotton, energy and foreign currency.
 
-This directed economy is not a left. It is a **regime of control** that uses state instruments to hold society, and that has repressed oppositions, including Islamist movements and the Andijan demonstrations in 2005. The Uzbek left, in the sense of an autonomous current, is almost non-existent: it was absorbed by the party-state or crushed.
+This directed economy is not a left. It is a **regime of control** that uses state instruments to hold society. That has repressed oppositions, including Islamist movements and the Andijan demonstrations in 2005. The Uzbek left, in the sense of an autonomous current, is almost non-existent: it was absorbed by the party-state or crushed.
 
 **Uzbekistan shows that a state-run economy is not a left**: public ownership can serve an authoritarian regime as well as an equality project.
 
 ## 3. Kyrgyzstan: two revolutions, a weak left
 
-Kyrgyzstan is the most unstable country in the region, and the most politically open. In March 2005, the **Tulip Revolution** overthrows President Askar Akayev after contested parliamentary elections. Kurmanbek Bakiyev succeeds him, then is overthrown in April 2010 by a second revolution.
+Kyrgyzstan is the most unstable country in the region. The most politically open. In March 2005, the **Tulip Revolution** overthrows President Askar Akayev after contested parliamentary elections. Kurmanbek Bakiyev succeeds him, then is overthrown in April 2010 by a second revolution.
 
 These revolutions are not left-wing revolutions. They are carried by opposition coalitions, non-governmental organisations and regional grievances, against corruption and the closing of political space. But they have one thing in common with the left: they raise the question of **who decides**, and they show that a post-Soviet regime can fall through the street.
 
@@ -53,7 +53,7 @@ Independent Tajikistan immediately sinks into a **civil war** (1992-1997) betwee
 
 Turkmenistan is ruled by **Saparmurat Niyazov** from 1990 to 2006, then by Gurbanguly Berdimuhamedov. The country lives on gas, and the regime built a personality cult that made Niyazov a "Turkmenbashi", father of the Turkmens.
 
-There is no autonomous Turkmen left: the ruling party, heir of the Communist Party, controls the economy and society, and the opposition is in exile. **Gas rent allows the regime to distribute services without sharing power**, and that is another way of making the left useless.
+There is no autonomous Turkmen left: the ruling party, heir of the Communist Party, controls the economy and society, and the opposition is in exile. **Gas rent allows the regime to distribute services without sharing power**. That is another way of making the left useless.
 
 ## 6. Azerbaijan: oil and dynasty
 
@@ -105,7 +105,7 @@ Three traits recur.
 
 This text does not cover **Mongolia** in detail, nor the Russian North Caucasus, nor Chinese Central Asia (Xinjiang), each of which would require its own work. Nor does it deal with Islamist movements, which are a major opposition in several countries of the region, and which do not define themselves as left-wing.
 
-It leaves a question open, and it is more interesting than the answer. Why did the Soviet legacy produce, in this region, rentier regimes rather than governing lefts? The answer is not in ideology. It is in economic structure: when the state owns a resource and society has no counter-power, public ownership becomes an instrument of control, not an instrument of equality.
+It leaves a question open. It is more interesting than the answer. Why did the Soviet legacy produce, in this region, rentier regimes rather than governing lefts? The answer is not in ideology. It is in economic structure: when the state owns a resource and society has no counter-power, public ownership becomes an instrument of control, not an instrument of equality.
 
 ## Explore in the simulator
 

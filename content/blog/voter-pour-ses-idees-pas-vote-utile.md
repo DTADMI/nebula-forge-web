@@ -61,19 +61,19 @@ Ce n'est pas une théorie abstraite. C'est le mécanisme par lequel un système 
 
 Maurice Duverger a formulé en 1951 une « loi » : le scrutin uninominal à un tour tend à produire un système à deux partis.
 
-Le mécanisme a deux étages. Un étage **mécanique** : le parti qui arrive premier prend le siège, et les voix des autres sont perdues. Un étage **psychologique** : les électeurs, anticipant cela, cessent de voter pour les petits partis.
+Le mécanisme a deux étages. Un étage **mécanique** : le parti qui arrive premier prend le siège. Les voix des autres sont perdues. Un étage **psychologique** : les électeurs, anticipant cela, cessent de voter pour les petits partis.
 
 Cette loi n'est pas une fatalité. Des travaux plus récents, dont ceux de Gary Cox, ont montré que le nombre de partis dépend des conditions : information, nombre de circonscriptions, degré de coordination. Et une étude de 2022 sur le vote pour les tiers dans les circonscriptions uninominales montre que ce vote reste une réalité, malgré la pression stratégique.
 
-Autrement dit : le bipartisme n'est pas une loi de la nature, c'est un **équilibre**, et un équilibre se déplace quand les comportements changent.
+Autrement dit : le bipartisme n'est pas une loi de la nature, c'est un **équilibre**. Un équilibre se déplace quand les comportements changent.
 
 ## 6. Il récompense le défaut des institutions
 
-C'est l'argument politique le plus important, et il est simple.
+C'est l'argument politique le plus important. Il est simple.
 
 Si un gouvernement sait qu'il sera réélu quoi qu'il fasse, il n'a aucune raison de se réformer. Le vote utile lui envoie exactement ce message : « je vous critique, mais je voterai pour vous quand même, parce que l'alternative est pire ».
 
-L'institution apprend alors deux choses. Elle apprend qu'elle peut ignorer sa base, et elle apprend que la critique n'a pas de prix. Le « moins pire » devient le **meilleur disponible**, et la réforme est reportée indéfiniment.
+L'institution apprend alors deux choses. Elle apprend qu'elle peut ignorer sa base, et elle apprend que la critique n'a pas de prix. Le « moins pire » devient le **meilleur disponible**. La réforme est reportée indéfiniment.
 
 Ce n'est pas un argument moral, c'est un argument mécanique. Le vote est l'un des rares signaux que les institutions reçoivent directement. Si ce signal dit toujours « continuez », les institutions continuent.
 
@@ -81,7 +81,7 @@ Ce n'est pas un argument moral, c'est un argument mécanique. Le vote est l'un d
 
 Un troisième argument, historique cette fois, et il ne dépend d'aucun pays.
 
-Les idées qui gouvernent aujourd'hui ont été minoritaires hier. Le Labour britannique est fondé en 1900 avec quelques sièges, et il devient le principal parti de gauche en 1922. Les Verts allemands entrent au Bundestag en 1983 avec une poignée de députés, et l'écologie devient une dimension obligatoire de tous les programmes. Le mariage entre personnes de même sexe était une revendication marginale dans les années 1980, et il est devenu légal dans une trentaine de pays.
+Les idées qui gouvernent aujourd'hui ont été minoritaires hier. Le Labour britannique est fondé en 1900 avec quelques sièges. Il devient le principal parti de gauche en 1922. Les Verts allemands entrent au Bundestag en 1983 avec une poignée de députés. L'écologie devient une dimension obligatoire de tous les programmes. Le mariage entre personnes de même sexe était une revendication marginale dans les années 1980. Il est devenu légal dans une trentaine de pays.
 
 Ces transformations ne sont pas venues d'un vote utile. Elles sont venues de votes qui ont dit quelque chose avant que ce soit majoritaire, et d'organisations qui ont porté l'idée entre les élections.
 
@@ -93,27 +93,27 @@ Il faut les prendre au sérieux, parce qu'ils sont souvent bons.
 
 **« Tu jettes ton vote. »** Un vote n'est jamais jeté : il est compté. Il entre dans les totaux, il pèse sur les financements publics, il apparaît dans les analyses, et il informe les partis sur ce qu'ils peuvent proposer. Ce qui est jeté, c'est le vote qui ne dit rien.
 
-**« Tu fais gagner le pire. »** C'est possible, et c'est le cas le plus difficile. Mais il faut comparer deux coûts : le coût de voir le pire gagner une fois, et le coût de ne jamais faire exister une alternative. Le vote utile a souvent été justifié par la peur, et il a souvent produit le résultat qu'il prétendait éviter, parce qu'il a démobilisé la base et brouillé les alternatives.
+**« Tu fais gagner le pire. »** C'est possible. C'est le cas le plus difficile. Mais il faut comparer deux coûts : le coût de voir le pire gagner une fois, et le coût de ne jamais faire exister une alternative. Le vote utile a souvent été justifié par la peur. Il a souvent produit le résultat qu'il prétendait éviter, parce qu'il a démobilisé la base et brouillé les alternatives.
 
 **« La politique est l'art du possible. »** Oui, et le possible est défini par ce qui est dicible. Une idée qui n'est jamais votée n'est jamais dite, et une idée qui n'est jamais dite n'entre pas dans le possible.
 
 **« Les petits partis sont irresponsables. »** Certains le sont, et il faut le dire. Mais la responsabilité se construit par la participation, pas par l'exclusion. Un parti qui n'a jamais à rendre compte de rien ne devient pas responsable ; il reste un témoin.
 
-**« Ton vote ne changera rien. »** C'est vrai pour un vote isolé, et c'est faux pour un ensemble. Les partis lisent les résultats, les médias les commentent, et les idées se déplacent quand les totaux bougent.
+**« Ton vote ne changera rien. »** C'est vrai pour un vote isolé. C'est faux pour un ensemble. Les partis lisent les résultats, les médias les commentent, et les idées se déplacent quand les totaux bougent.
 
 ## 9. Quand le vote pour ses idées coûte cher
 
 Il serait malhonnête de prétendre que le choix est toujours gratuit.
 
-Dans un duel serré entre deux partis que tout oppose, voter pour un troisième peut effectivement aider celui qu'on préfère le moins. Le coût est réel, et il faut le regarder en face. C'est le cas que les systèmes uninominaux rendent le plus douloureux, et il ne disparaît pas par décret.
+Dans un duel serré entre deux partis que tout oppose, voter pour un troisième peut effectivement aider celui qu'on préfère le moins. Le coût est réel. Il faut le regarder en face. C'est le cas que les systèmes uninominaux rendent le plus douloureux, et il ne disparaît pas par décret.
 
-Mais il y a trois façons de réduire ce coût, et elles sont institutionnelles.
+Mais il y a trois façons de réduire ce coût. Elles sont institutionnelles.
 
 **La première est la représentation proportionnelle.** Les systèmes proportionnels réduisent le vote utile, parce qu'un siège coûte à peu près le même nombre de voix partout. Arend Lijphart a montré, dans *Patterns of Democracy* (1999), que les systèmes proportionnels représentent mieux les minorités et les petits partis.
 
 **La deuxième est la coalition.** Dans un système où les partis doivent s'allier pour gouverner, voter pour un petit parti n'est pas jeter son vote : c'est peser sur la coalition.
 
-**La troisième est le seuil.** Un seuil électoral bas permet aux petits partis d'entrer, et il réduit la pression stratégique. L'Allemagne a longtemps utilisé un seuil de cinq pour cent, qui produit l'effet inverse : les voix en dessous ne comptent pas, et les électeurs le savent.
+**La troisième est le seuil.** Un seuil électoral bas permet aux petits partis d'entrer. Il réduit la pression stratégique. L'Allemagne a longtemps utilisé un seuil de cinq pour cent, qui produit l'effet inverse : les voix en dessous ne comptent pas. Les électeurs le savent.
 
 ## 10. Ce que ça change selon le type de scrutin
 
@@ -121,11 +121,11 @@ Le vote pour ses idées ne se traduit pas de la même façon dans tous les scrut
 
 **Dans une élection générale uninominale**, le vote utile a son coût maximal, et c'est là que les partisans du calcul ont leurs meilleurs arguments. La France de 2002, où un second tour s'est joué entre un candidat de droite et un candidat d'extrême droite, a produit un « front républicain » qui est l'exemple le plus cité du vote utile. Le Royaume-Uni de 2019 a produit des campagnes de « vote tactique » explicites, avec des sites qui indiquaient quel candidat non conservateur avait le plus de chances de gagner.
 
-**Dans une partielle**, le résultat national est déjà joué, et le vote utile perd sa justification la plus forte : il n'y a pas de gouvernement à faire tomber, il y a un signal à envoyer.
+**Dans une partielle**, le résultat national est déjà joué. Le vote utile perd sa justification la plus forte : il n'y a pas de gouvernement à faire tomber, il y a un signal à envoyer.
 
-**Dans une municipale**, les systèmes sont souvent proportionnels ou mixtes, et les coalitions sont la règle : voter pour un petit parti n'est pas jeter son vote, c'est peser sur la négociation.
+**Dans une municipale**, les systèmes sont souvent proportionnels ou mixtes. Les coalitions sont la règle : voter pour un petit parti n'est pas jeter son vote, c'est peser sur la négociation.
 
-**Dans un référendum**, la question du vote utile ne se pose pas de la même façon : il n'y a pas de candidat à faire élire, il y a une position à prendre, et le camp minoritaire peut devenir majoritaire si son argument tient.
+**Dans un référendum**, la question du vote utile ne se pose pas de la même façon : il n'y a pas de candidat à faire élire, il y a une position à prendre. Le camp minoritaire peut devenir majoritaire si son argument tient.
 
 **En Nouvelle-Zélande**, le passage au scrutin mixte à finales des années 1990 a réduit la pression stratégique et fait entrer de nouveaux partis au Parlement. **En Irlande**, le scrutin à vote transférable permet d'exprimer plusieurs préférences, et il réduit l'angoisse du vote perdu.
 
@@ -139,7 +139,7 @@ Pour voter pour ses idées sans se raconter d'histoires, quatre questions suffis
 
 **Deux. Quel parti les porte le plus ?** Comparez les programmes et les votes, pas les slogans.
 
-**Trois. Qu'est-ce que mon vote envoie ?** Un vote pour une idée minoritaire est un signal compté, et les signaux comptent dans la durée. Si vous votez pour un parti qui peut gagner, sachez que vous approuvez aussi son bilan.
+**Trois. Qu'est-ce que mon vote envoie ?** Un vote pour une idée minoritaire est un signal compté. Les signaux comptent dans la durée. Si vous votez pour un parti qui peut gagner, sachez que vous approuvez aussi son bilan.
 
 **Quatre. Que ferai-je entre les élections ?** Le vote n'est pas la seule action. Une idée qui n'a pas d'organisation ne devient pas majoritaire, même si elle est votée.
 
@@ -169,7 +169,7 @@ Un vote éclairé demande des chiffres, pas seulement des intentions. Le [simula
 >
 > Mais ce calcul repose sur des probabilités qu'on ne connaît pas, sur des sondages qui se trompent, et sur une coordination qu'on ne contrôle pas. Dans la pratique, le vote utile est souvent moins un calcul qu'une **convention** : on fait ce que tout le monde dit qu'il faut faire.
 >
-> Une convention peut être utile, et elle peut être fausse. La question n'est pas de savoir si elle est confortable, mais si elle produit les résultats qu'elle promet.
+> Une convention peut être utile. Elle peut être fausse. La question n'est pas de savoir si elle est confortable, mais si elle produit les résultats qu'elle promet.
 >
 > **Pour aller plus loin**
 >

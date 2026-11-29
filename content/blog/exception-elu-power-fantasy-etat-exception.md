@@ -13,13 +13,13 @@ slug: exception-elu-power-fantasy-etat-exception
 
 Il est possible de confondre deux promesses qui n'ont rien à voir. La première est celle du **mérite** : tout le monde peut réussir, à condition de travailler, et la réussite est la preuve du travail. La seconde est celle de l'**exception** : celui-ci est différent, il a un don, une mission, un destin, et c'est pourquoi les règles communes ne s'appliquent pas à lui.
 
-La première promesse est déjà contestée, et les mesures de mobilité disent ce qu'elles disent. La seconde est plus ancienne, plus discrète, et souvent plus efficace : elle ne demande à personne de travailler, elle demande seulement de **reconnaître l'élu**. C'est elle qui structure la power fantasy, et c'est elle qui fournit au pouvoir moderne une partie de son vocabulaire.
+La première promesse est déjà contestée. Les mesures de mobilité disent ce qu'elles disent. La seconde est plus ancienne, plus discrète, et souvent plus efficace : elle ne demande à personne de travailler, elle demande seulement de **reconnaître l'élu**. C'est elle qui structure la power fantasy, et c'est elle qui fournit au pouvoir moderne une partie de son vocabulaire.
 
 Ce texte décrit la figure de l'élu dans quelques œuvres, puis la met en regard de la théorie de l'exception. Il ne traite pas de la méritocratie, qui a sa note, ni du génie, qui a la sienne. Il traite de ce qui arrive quand un récit, ou un régime, décide qu'un individu **n'est pas soumis à la règle**.
 
 ## 1. L'élu, ce personnage qui n'a pas à mériter
 
-L'élu est un personnage qui reçoit avant de donner. Paul Atréides, dans *Dune*, hérite d'un nom, d'une maison et d'un peuple avant d'avoir rien fait pour le mériter. Harry Potter apprend qu'il est célèbre avant de savoir pourquoi. Neo, dans *Matrix*, est désigné comme celui qui est attendu, et il passe le film à essayer de devenir ce qu'on lui dit qu'il est. Sung Jinwoo, dans *Solo Leveling*, reçoit un système qui lui donne un pouvoir que personne d'autre ne peut obtenir.
+L'élu est un personnage qui reçoit avant de donner. Paul Atréides, dans *Dune*, hérite d'un nom, d'une maison et d'un peuple avant d'avoir rien fait pour le mériter. Harry Potter apprend qu'il est célèbre avant de savoir pourquoi. Neo, dans *Matrix*, est désigné comme celui qui est attendu. Il passe le film à essayer de devenir ce qu'on lui dit qu'il est. Sung Jinwoo, dans *Solo Leveling*, reçoit un système qui lui donne un pouvoir que personne d'autre ne peut obtenir.
 
 La structure est toujours la même : **le personnage est choisi**, et le récit organise le monde autour de ce choix. Les autres personnages deviennent des alliés, des obstacles ou des faire-valoir. Le monde devient un décor qui confirme la mission.
 
@@ -49,11 +49,11 @@ L'exception néolibérale ajoute une chose : elle transforme l'**échec** en pre
 
 ## 5. Ce que l'exception coûte
 
-L'exception a un coût, et il est de trois ordres.
+L'exception a un coût. Il est de trois ordres.
 
-**Le coût pour les autres.** Si le héros est élu, les autres sont des figurants. Leurs vies comptent moins, et le récit le dit sans le dire : les villageois que le héros sauve n'ont pas de nom, les ennemis qu'il tue n'ont pas de famille. La power fantasy produit une **hiérarchie de la dignité** où seul l'élu est pleinement une personne.
+**Le coût pour les autres.** Si le héros est élu, les autres sont des figurants. Leurs vies comptent moins. Le récit le dit sans le dire : les villageois que le héros sauve n'ont pas de nom, les ennemis qu'il tue n'ont pas de famille. La power fantasy produit une **hiérarchie de la dignité** où seul l'élu est pleinement une personne.
 
-**Le coût pour le héros.** L'élu est seul. Il ne peut pas être remplacé, il ne peut pas déléguer, il ne peut pas échouer. La mission le définit, et il n'a pas de vie en dehors d'elle. C'est le prix de l'élection : celui qui est choisi ne peut plus choisir.
+**Le coût pour le héros.** L'élu est seul. Il ne peut pas être remplacé, il ne peut pas déléguer, il ne peut pas échouer. La mission le définit. Il n'a pas de vie en dehors d'elle. C'est le prix de l'élection : celui qui est choisi ne peut plus choisir.
 
 **Le coût pour la règle.** Si l'exception est légitime, alors la règle est toujours suspendable. Un régime qui gouverne par l'exception finit par ne plus avoir de règle du tout, seulement des décisions. Et une société qui admire l'exception finit par mépriser les institutions qui la protègent.
 

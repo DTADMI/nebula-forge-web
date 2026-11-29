@@ -90,7 +90,7 @@ Le résultat est documenté : Cuba a nourri sa population sans engrais ni pestic
 
 > **Approfondir : Cuba, ce que la transition a vraiment fait**
 >
-> La « période spéciale » des années 1990 a été une crise brutale : perte des importations soviétiques, rationnement, pénurie, exode. La transition agroécologique n'a pas été une promenade : elle a été imposée par la nécessité, et elle a produit des résultats partiels mais réels, redistribution des terres, diversification, agriculture urbaine, et une production alimentaire sans intrants pétroliers. Les chercheurs insistent : c'est « l'un des mouvements d'agriculture urbaine les plus vivants au monde », mais aussi une réponse partielle à un problème immense. À retenir : l'autonomie est possible ; elle ne se fait pas sans coût ni sans choix politique.
+> La « période spéciale » des années 1990 a été une crise brutale : perte des importations soviétiques, rationnement, pénurie, exode. La transition agroécologique n'a pas été une promenade : elle a été imposée par la nécessité. Elle a produit des résultats partiels mais réels, redistribution des terres, diversification, agriculture urbaine, et une production alimentaire sans intrants pétroliers. Les chercheurs insistent : c'est « l'un des mouvements d'agriculture urbaine les plus vivants au monde », mais aussi une réponse partielle à un problème immense. À retenir : l'autonomie est possible ; elle ne se fait pas sans coût ni sans choix politique.
 >
 > - *Food Security, Food Sovereignty, and Urban Agriculture in Cuba*, Latin American Perspectives, 2024.
 > - *A Cuban Success Story: Urban Agriculture*, Review of Radical Political Economics.
@@ -123,7 +123,7 @@ Les partenariats interprovinciaux, encore : éliminer les barrières, mutualiser
 
 Et l'agriculture urbaine, enfin : nourrir les villes depuis les villes, et recréer le lien à la terre.
 
-La leçon est simple : manger ne devrait pas dépendre des bateaux, des chaînes logistiques et des actionnaires. Se nourrir est la première des libertés, et la reprendre, c'est la première des souverainetés.
+La leçon est simple : manger ne devrait pas dépendre des bateaux, des chaînes logistiques et des actionnaires. Se nourrir est la première des libertés. La reprendre, c'est la première des souverainetés.
 
 ## Explorez dans le simulateur
 
