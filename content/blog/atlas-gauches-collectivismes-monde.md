@@ -98,7 +98,7 @@ Si vous cherchez un fait, allez à la section qui porte le nom du pays ou de la 
 
 Si vous cherchez une analyse, lisez la section sur le collectivisme d'en bas et la grille finale. C'est là que se trouve l'argument.
 
-Si vous cherchez une comparaison, lisez les cinq questions, puis passez à la note d'une autre région. Les questions sont les mêmes. Les réponses varient.
+Si vous cherchez une comparaison, lisez les cinq questions, puis passez à la note d'une autre région : les questions sont les mêmes. Les réponses varient.
 
 ## 8. Ce que l'atlas ne couvre pas
 
