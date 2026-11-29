@@ -205,6 +205,26 @@ per-note baseline (`docs/technical/blog-and-chains-baseline.json`, tolerance 0.5
 it. Measured 2026-11-28 before the pass: 26 % average and 50-60 % in the regional series; after the rewrite of the worst
 notes: 20.9 % average. The target is HPMOR's 6.5 %, not the current ceiling. `--list` prints the notes still to rewrite.
 
+### The micro-conclusion: a sentence that comments instead of informing (NF-LANG-018)
+
+Cutting a sentence is not enough. The cut often leaves a short sentence that **repeats the previous subject and qualifies
+it**: `The opposition has a history. That history is not the one we think.` The second sentence adds no information; it
+comments the first. It is the most recognisable machine tic of the blog, and it is also the least natural French or
+English.
+
+Three remedies, in order of preference:
+
+1. **The adjective.** `The opposition has a surprising history.` The adjective carries the qualification inside the noun
+   phrase, and the sentence stays one.
+2. **The relative.** `The opposition has a history that is not what we think.` The relation is named by `that`/`which`,
+   not by a full stop.
+3. **The fusion with a real connector.** `Le coût est réel, et il faut le regarder en face.` The second clause must add a
+   consequence or a condition, not repeat the subject.
+
+A signal: a sentence of **fewer than eight words** that starts with a demonstrative (`Ce`, `Cette`, `Cela`, `C'`, `That`,
+`This`, `It`, `They`) and shares its main noun with the previous sentence. Read it as a defect, not as a rhythm. The list
+is in `scripts/audit-blog-tics.mjs --micro`.
+
 ## Voice and narration: tell it, do not only state it (NF-BLOG-005)
 
 A note made of maxims and bullet lists is **a report, not a text**. Before the evidence, the reader needs a **scene, a voice, and an arc**. The author's previous blog (archived at `docs/reference/ancien-blog-darnaryelfantaisie/`) demonstrates seven working registers; the full analysis is in `ANALYSE-STYLES.md` and the operational rules are here.
