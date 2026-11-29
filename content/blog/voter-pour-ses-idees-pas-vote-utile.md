@@ -3,7 +3,7 @@ id: voter-pour-ses-idees-pas-vote-utile
 order: 240
 title: "Voter pour ses idées, pas pour le moins pire"
 titleEn: "Vote for your ideas, not for the lesser evil"
-excerpt: "Le vote utile se présente comme un calcul de raison. Il est en réalité un pari sur des sondages, une prophétie qui se réalise, et un mécanisme qui apprend aux institutions qu'elles peuvent ne pas se réformer. Voici les arguments, les objections, et une méthode, sans dépendre d'un pays ni d'un scrutin particulier."
+excerpt: "Le vote utile se présente comme un calcul de raison. Il est en réalité un pari sur des sondages, une prophétie qui se réalise, ainsi qu'un mécanisme qui apprend aux institutions qu'elles peuvent ne pas se réformer. Voici les arguments, les objections, une méthode, sans dépendre d'un pays ni d'un scrutin particulier."
 excerptEn: "Strategic voting presents itself as a calculation of reason. It is in fact a bet on polls, a self-fulfilling prophecy, and a mechanism that teaches institutions they can avoid reform. Here are the arguments, the objections, and a method, without depending on any particular country or election."
 category: Démocratie & Société
 date: 2026-11-26
@@ -13,15 +13,15 @@ slug: voter-pour-ses-idees-pas-vote-utile
 
 On vous dira, à la fin de chaque campagne, que le temps des idées est passé et que l'heure est au calcul. « Voter pour ce parti, c'est voter pour celui que vous détestez. » « Un vote qui ne peut pas gagner est un vote perdu. » « Il faut choisir entre les deux qui peuvent gagner. »
 
-Ces phrases ont l'air d'évidence. Elles sont en réalité des arguments, avec des prémisses, des conditions et des effets. Et quand on les examine, elles tiennent moins bien qu'elles en ont l'air.
+Ces phrases ont l'air d'évidence. Elles sont en réalité des arguments, avec des prémisses, des conditions, des effets. Et quand on les examine, elles tiennent moins bien qu'elles en ont l'air.
 
-Cet article défend une thèse simple : **il faut voter pour ses idées**, pas pour le moins pire. Il est général : il ne porte sur aucun pays en particulier, et il ne recommande aucun parti. Il donne les arguments, il prend les objections au sérieux, et il reconnaît les cas où le choix coûte cher. Il est possible de voter autrement : des électeurs l'ont fait dans plusieurs pays, des partis minoritaires sont devenus majoritaires, et ce texte propose des pistes concrètes pour le faire sans se raconter d'histoires.
+Cet article défend une thèse simple : **il faut voter pour ses idées**, pas pour le moins pire. Il est général : il ne porte sur aucun pays en particulier, ni ne recommande aucun parti. Il donne les arguments, il prend les objections au sérieux, puis il reconnaît les cas où le choix coûte cher. Il est possible de voter autrement : des électeurs l'ont fait dans plusieurs pays, des partis minoritaires sont devenus majoritaires, puis ce texte propose des pistes concrètes pour le faire sans se raconter d'histoires.
 
 ## 1. Deux façons de penser le vote
 
 Il y a deux façons de comprendre ce que fait un bulletin.
 
-La première est **instrumentale**. Le vote est un moyen d'obtenir un résultat : je vote pour que mon candidat gagne, et je choisis celui qui a le plus de chances de battre celui que je crains. C'est la conception qui domine le discours médiatique, et elle a une logique : dans un scrutin uninominal, un siège perdu est un siège perdu.
+La première est **instrumentale**. Le vote est un moyen d'obtenir un résultat : je vote pour que mon candidat gagne, puis je choisis celui qui a le plus de chances de battre celui que je crains. C'est la conception qui domine le discours médiatique, mais elle a une logique : dans un scrutin uninominal, un siège perdu est un siège perdu.
 
 La seconde est **expressive**. Le vote est un acte par lequel je dis ce que je pense, je me reconnais dans une position, j'envoie un signal aux partis, aux médias et aux autres électeurs. Cette conception ne nie pas le résultat : elle ajoute une dimension que la première ignore.
 
@@ -31,9 +31,9 @@ Ces deux conceptions ne sont pas symétriques. La première suppose que mon vote
 
 Le vote utile, ou vote stratégique, est un vote qui ne choisit pas le parti qu'on préfère, mais celui qu'on juge capable de battre celui qu'on craint.
 
-La définition est claire, et elle cache une opération : elle déplace la question de « qu'est-ce que je veux ? » vers « qu'est-ce qui peut arriver ? ». Ce déplacement n'est pas neutre. Il suppose trois choses.
+La définition est claire, mais elle cache une opération : elle déplace la question de « qu'est-ce que je veux ? » vers « qu'est-ce qui peut arriver ? ». Ce déplacement n'est pas neutre. Il suppose trois choses.
 
-**Premièrement, que les sondages disent la vérité.** Le vote utile repose sur des intentions de vote, et les intentions de vote sont des mesures imparfaites : échantillons, marges d'erreur, effets de contexte, votes honteux. Un calcul fondé sur un sondage est un calcul fondé sur une estimation.
+**Premièrement, que les sondages disent la vérité.** Le vote utile repose sur des intentions de vote, or les intentions de vote sont des mesures imparfaites : échantillons, marges d'erreur, effets de contexte, votes honteux. Un calcul fondé sur un sondage est un calcul fondé sur une estimation.
 
 **Deuxièmement, que les autres vont faire le même calcul.** Le vote utile n'a d'effet que si beaucoup de gens le font. S'ils ne le font pas, celui qui s'est sacrifié a perdu sa voix sans rien gagner.
 
@@ -41,15 +41,15 @@ La définition est claire, et elle cache une opération : elle déplace la quest
 
 ## 3. Le vote est aussi un acte expressif
 
-L'économie du vote a produit une distinction utile, et elle vaut pour tous les systèmes.
+L'économie du vote a produit une distinction utile, qui vaut pour tous les systèmes.
 
 Geoffrey Brennan et Loren Lomasky, dans *Democracy and Decision* (1993), soutiennent que l'élément expressif domine, parce que la probabilité d'être décisif est trop faible pour justifier le coût du vote. Geoffrey Brennan et James Buchanan avaient formulé l'idée dès 1984, et Gordon Tullock l'avait esquissée en 1971. Le vote ressemble alors moins à un achat qu'à un soutien : on exprime une position, comme on encourage une équipe.
 
-Cette théorie a des implications politiques. Si le vote est expressif, alors le vote utile est une forme d'**auto-censure** : on renonce à exprimer ce qu'on pense au nom d'un résultat qu'on ne peut pas garantir. Et cette censure a un coût collectif, parce qu'elle prive le débat des positions qu'elle rend invisibles.
+Cette théorie a des implications politiques. Si le vote est expressif, alors le vote utile est une forme d'**auto-censure** : on renonce à exprimer ce qu'on pense au nom d'un résultat qu'on ne peut pas garantir. Cette censure a un coût collectif, parce qu'elle prive le débat des positions qu'elle rend invisibles.
 
 ## 4. Le vote utile est auto-réalisateur
 
-Il y a un second mécanisme, et il est plus grave.
+Il y a un second mécanisme, plus grave.
 
 Les sondages ne mesurent pas seulement l'opinion : ils la **façonnent**. L'effet de bandwagon, décrit par Lazarsfeld et ses collègues dans *The People's Choice* (1944), fait que les électeurs se rallient au camp donné gagnant. La spirale du silence, décrite par Elisabeth Noelle-Neumann (1974), fait que les opinions minoritaires se taisent quand elles se croient isolées.
 

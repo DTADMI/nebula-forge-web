@@ -13,23 +13,23 @@ slug: gauches-asie-centrale-caucase
 
 Il est possible de parler de gauche en Asie centrale et dans le Caucase à condition de préciser laquelle. Dans cette région, la gauche n'est pas d'abord un courant social-démocrate ou marxiste autonome : c'est l'**héritage d'un parti-État soviétique** qui a survécu à l'URSS en changeant de nom, et qui a souvent gardé le pouvoir. À côté de cet héritage, il y a des **mouvements ouvriers** (Janaozen), des **révolutions de couleur** (Kirghizistan, Géorgie, Arménie) et des **partis sociaux** marginaux.
 
-Ce texte décrit neuf pays : Kazakhstan, Ouzbékistan, Kirghizistan, Tadjikistan, Turkménistan, Azerbaïdjan, Géorgie, Arménie et Mongolie. Il ne prétend pas couvrir l'Asie centrale dans son ensemble : il cherche ce que l'héritage soviétique a fait à la gauche, et ce que la rente et la rue ont fait de cet héritage.
+Ce texte décrit neuf pays : Kazakhstan, Ouzbékistan, Kirghizistan, Tadjikistan, Turkménistan, Azerbaïdjan, Géorgie, Arménie et Mongolie. Il ne prétend pas couvrir l'Asie centrale dans son ensemble : il cherche ce que l'héritage soviétique a fait à la gauche, puis ce que la rente et la rue ont fait de cet héritage.
 
 ## 1. Le Kazakhstan : décollectivisation, rente et Janaozen
 
-Le Kazakhstan est le cas le plus net de **parti-État devenu régime de rente**. Le Parti communiste kazakh dirige la république soviétique, puis le pays après l'indépendance de 1991. **Noursoultan Nazarbaïev**, au pouvoir de 1989 à 2019, transforme le parti en appareil de pouvoir et l'économie en rente pétrolière, gazière et minière.
+Le Kazakhstan est le cas le plus net de **parti-État devenu régime de rente**. Le Parti communiste kazakh dirige la république soviétique, puis le pays après l'indépendance de 1991. **Noursoultan Nazarbaïev**, au pouvoir de 1989 à 2019, transforme le parti en appareil de pouvoir, ainsi que l'économie en rente pétrolière, gazière et minière.
 
-La décollectivisation agricole des années 1990 détruit une partie de l'élevage et de l'emploi rural. La croissance revient avec le pétrole, mais elle est concentrée dans l'ouest, et elle repose sur des travailleurs venus d'ailleurs, souvent sans protection syndicale.
+La décollectivisation agricole des années 1990 détruit une partie de l'élevage et de l'emploi rural. La croissance revient avec le pétrole, mais elle est concentrée dans l'ouest, car elle repose sur des travailleurs venus d'ailleurs, souvent sans protection syndicale.
 
-Le moment qui compte pour la gauche kazakhe est **Janaozen**. En mai 2011, les ouvriers pétroliers de l'ouest lancent une grève pour les salaires, les primes de danger et les conditions de travail. Les tribunaux déclarent la grève illégale, la compagnie nationale licencie près de mille salariés. Le 16 décembre 2011, les forces de sécurité tirent sur les manifestants : au moins **seize morts** et plus de soixante blessés. C'est l'un des mouvements ouvriers les plus importants de l'histoire post-soviétique, et l'un des plus durement réprimés.
+Le moment qui compte pour la gauche kazakhe est **Janaozen**. En mai 2011, les ouvriers pétroliers de l'ouest lancent une grève pour les salaires, les primes de danger, les conditions de travail. Les tribunaux déclarent la grève illégale, la compagnie nationale licencie près de mille salariés. Le 16 décembre 2011, les forces de sécurité tirent sur les manifestants : au moins **seize morts** et plus de soixante blessés. C'est l'un des mouvements ouvriers les plus importants de l'histoire post-soviétique, l'un des plus durement réprimés.
 
-**La gauche kazakhe existe donc, mais elle est ouvrière et locale, pas partisane.** Elle n'a pas de parti capable de porter ses revendications, et l'État qui l'a réprimée est l'héritier du parti communiste.
+**La gauche kazakhe existe donc, mais elle est ouvrière et locale, pas partisane.** Elle n'a pas de parti capable de porter ses revendications, tandis que l'État qui l'a réprimée est l'héritier du parti communiste.
 
 ## 2. L'Ouzbékistan : l'économie dirigée sans gauche
 
-L'Ouzbékistan est dirigé par **Islam Karimov** de 1989 à 2016, puis par Chavkat Mirzioïev. Le parti au pouvoir, héritier du Parti communiste, garde une économie largement dirigée : l'État contrôle le coton, l'énergie et les devises.
+L'Ouzbékistan est dirigé par **Islam Karimov** de 1989 à 2016, puis par Chavkat Mirzioïev. Le parti au pouvoir, héritier du Parti communiste, garde une économie largement dirigée : l'État contrôle le coton, l'énergie, les devises.
 
-Cette économie dirigée n'est pas une gauche. C'est un **régime de contrôle** qui utilise les instruments de l'État pour tenir la société, et qui a réprimé les oppositions, y compris les mouvements islamistes et les manifestations d'Andijan en 2005. La gauche ouzbèke, au sens d'un courant autonome, est presque inexistante : elle a été absorbée par le parti-État ou écrasée.
+Cette économie dirigée n'est pas une gauche. C'est un **régime de contrôle** qui utilise les instruments de l'État pour tenir la société, qui a réprimé les oppositions, y compris les mouvements islamistes et les manifestations d'Andijan en 2005. La gauche ouzbèke, au sens d'un courant autonome, est presque inexistante : elle a été absorbée par le parti-État ou écrasée.
 
 **L'Ouzbékistan montre qu'une économie étatisée n'est pas une gauche** : la propriété publique peut servir un régime autoritaire aussi bien qu'un projet d'égalité.
 
@@ -37,7 +37,7 @@ Cette économie dirigée n'est pas une gauche. C'est un **régime de contrôle**
 
 Le Kirghizistan est le pays le plus instable de la région, et le plus ouvert politiquement. En mars 2005, la **révolution des tulipes** renverse le président Askar Akaïev après des élections parlementaires contestées. Kurmanbek Bakiev lui succède, puis il est renversé en avril 2010 par une seconde révolution.
 
-Ces révolutions ne sont pas des révolutions de gauche. Elles sont portées par des coalitions d'opposition, des organisations non gouvernementales et des mécontentements régionaux, contre la corruption et la fermeture de l'espace politique. Mais elles ont un point commun avec la gauche : elles posent la question de **qui décide**, et elles montrent qu'un régime post-soviétique peut tomber par la rue.
+Ces révolutions ne sont pas des révolutions de gauche. Elles sont portées par des coalitions d'opposition, des organisations non gouvernementales, des mécontentements régionaux, contre la corruption et la fermeture de l'espace politique. Mais elles ont un point commun avec la gauche : elles posent la question de **qui décide**, puis elles montrent qu'un régime post-soviétique peut tomber par la rue.
 
 La gauche kirghize reste faible, fragmentée entre héritiers du parti communiste, sociaux-démocrates et mouvements de la société civile. **Le pays est une démocratie électorale instable, pas un régime de gauche.**
 

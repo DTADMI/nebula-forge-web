@@ -15,7 +15,7 @@ Une question traverse toute l'histoire de la protection sociale, et elle n'est p
 
 ## 1. L'assistance conditionnelle
 
-Pendant des siècles, l'aide aux pauvres existe - mais elle est **locale et conditionnelle**. Les pauvres lois anglaises confient la responsabilité à la paroisse, et la paroisse distingue ses pauvres de ceux des autres : sans attache locale, on est renvoyé ([Wikipédia](https://en.wikipedia.org/wiki/English_Poor_Laws)). L'aide est aussi une affaire de **mérit** : on sépare celui qui ne peut pas travailler de celui qu'on soupçonne de ne pas vouloir.
+Pendant des siècles, l'aide aux pauvres existe - mais elle est **locale et conditionnelle**. Les pauvres lois anglaises confient la responsabilité à la paroisse, car la paroisse distingue ses pauvres de ceux des autres : sans attache locale, on est renvoyé ([Wikipédia](https://en.wikipedia.org/wiki/English_Poor_Laws)). L'aide est aussi une affaire de **mérit** : on sépare celui qui ne peut pas travailler de celui qu'on soupçonne de ne pas vouloir.
 
 Deux instruments matérialisent ce soupçon. Le premier est la **maison de travail** dans laquelle on entre en échange de l'aide, ce qui rend l'assistance volontairement peu attrayante ([Wikipédia](https://en.wikipedia.org/wiki/Workhouse)). Le second est le secours à domicile, dont l'usage varie selon les époques et les régions ([Wikipédia](https://en.wikipedia.org/wiki/Outdoor_relief)).
 
@@ -27,7 +27,7 @@ Ce principe mérite d'être relu aujourd'hui, parce qu'il définit la protection
 
 ## 2. Le basculement : de l'assistance à l'assurance
 
-L'assurance sociale change la nature du droit : ce n'est plus la société qui secourt un indigent, c'est une caisse qui indemnise un cotisant. Le mécanisme est né en Allemagne dans les années 1880, avec une assurance maladie, une assurance contre les accidents et une assurance vieillesse ([Wikipédia, assurance sociale](https://en.wikipedia.org/wiki/Social_insurance)).
+L'assurance sociale change la nature du droit : ce n'est plus la société qui secourt un indigent, c'est une caisse qui indemnise un cotisant. Le mécanisme est né en Allemagne dans les années 1880, avec une assurance maladie, une assurance contre les accidents, une assurance vieillesse ([Wikipédia, assurance sociale](https://en.wikipedia.org/wiki/Social_insurance)).
 
 Il faut être précis sur les intentions, car elles éclairent le résultat. Ces réformes visent aussi à **détourner les ouvriers du socialisme** : accorder une protection par l'État, c'est retirer au mouvement ouvrier un de ses arguments. Le motif est conservateur, l'effet est immense : la protection devient un droit attaché au statut de travailleur.
 
@@ -35,13 +35,13 @@ Il faut être précis sur les intentions, car elles éclairent le résultat. Ces
 
 **1935 et 1945-1946.** Aux États-Unis, la loi de sécurité sociale organise les retraites et l'assurance chômage ([Wikipédia](https://en.wikipedia.org/wiki/Social_Security_Act)). En France, les ordonnances de 1945-1946 créent la [Sécurité sociale](https://fr.wikipedia.org/wiki/S%C3%A9curit%C3%A9_sociale_(France)), avec une ambition de couverture générale.
 
-Cette distinction a un prolongement international, et il est rarement nommé dans le débat national. Quand un État endetté négocie un prêt, la contrepartie prend souvent la forme de conditions : plafonds budgétaires, tarification des services, ciblage des dépenses. C'est, à l'échelle d'un pays, exactement la même bascule que celle décrite ici - de l'assurance à l'assistance conditionnelle - avec un créancier à la place du travailleur social, et des indicateurs à la place de l'enquête sociale. Les programmes d'ajustement structurel des années 1980 et 1990 ont été critiqués pour cette raison : ils imposaient une compression des dépenses publiques à des pays d'Afrique et d'Amérique latine qui n'avaient pas encore construit d'assurance, ce qui revient à conditionner l'aide avant d'avoir créé le droit. Cette conditionnalité prolonge, sous forme financière, une logique que la **colonisation** avait installée : la souveraineté budgétaire se perd au moment même où l'on prétend aider.
+Cette distinction a un prolongement international, souvent non nommé dans le débat national. Quand un État endetté négocie un prêt, la contrepartie prend souvent la forme de conditions : plafonds budgétaires, tarification des services, ciblage des dépenses. C'est, à l'échelle d'un pays, exactement la même bascule que celle décrite ici - de l'assurance à l'assistance conditionnelle - avec un créancier à la place du travailleur social, et des indicateurs à la place de l'enquête sociale. Les programmes d'ajustement structurel des années 1980 et 1990 ont été critiqués pour cette raison : ils imposaient une compression des dépenses publiques à des pays d'Afrique et d'Amérique latine qui n'avaient pas encore construit d'assurance, ce qui revient à conditionner l'aide avant d'avoir créé le droit. Cette conditionnalité prolonge, sous forme financière, une logique que la **colonisation** avait installée : la souveraineté budgétaire se perd au moment même où l'on prétend aider.
 
 ## 3. Les deux logiques, et ce qu'elles produisent
 
 Il existe donc deux familles de dispositifs, et leurs différences ne sont pas seulement techniques.
 
-**L'assurance** est **contributive** : elle ouvre des droits liés au travail et aux cotisations versées. Elle est bien acceptée parce qu'elle est perçue comme un dû, mais elle exclut ceux qui n'ont pas de parcours d'emploi stable - et elle est inégalitaire quand les carrières le sont.
+**L'assurance** est **contributive** : elle ouvre des droits liés au travail et aux cotisations versées. Elle est bien acceptée parce qu'elle est perçue comme un dû, mais elle exclut ceux qui n'ont pas de parcours d'emploi stable -, mais elle est inégalitaire quand les carrières le sont.
 
 **L'assistance** est **testée** : elle exige de prouver la faiblesse des ressources ([le test des ressources](https://en.wikipedia.org/wiki/Means_test)). Elle couvre là où l'assurance ne va pas, mais elle introduit trois effets documentés : la **stigmatisation** de celui qui la reçoit, la **complexité** des démarches, et le **contrôle** de la vie privée - composition du ménage, obligations alimentaires, vérifications.
 

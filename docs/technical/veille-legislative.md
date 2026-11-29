@@ -1,22 +1,29 @@
 # Veille législative et réglementaire (document interne)
 
 **Nature** : document de travail interne, non publié sur le site.
-**Dernière vérification** : 2026-11-13.
+**Dernière vérification** : 2026-11-29.
 **Origine** : contenu de l'ancienne page `/suivi`, retirée de l'architecture publique le
 2026-11-28 (elle n'était pas une page pour lectrices et lecteurs ; les états datés
 relèvent de la veille interne, pas d'une surface éditoriale).
 
-Chaque dossier porte un état daté et la source officielle où le vérifier. Un état sans
-date n'est pas un état ; la source est la page officielle, pas le résumé d'un média.
+Chaque dossier porte un état daté et la source où le vérifier. Un état sans date n'est pas
+un état ; la source est la page officielle, pas le résumé d'un média.
+
+**Passe du 2026-11-29** : les six pages ont été rouvertes avec un agent utilisateur
+(curl `-A`), et les six répondent 200. Deux corrections en découlent. La loi 94 est à
+l'étape « adoption du principe », pas encore sanctionnée. La page du budget 2026 ne
+mentionne pas les aéroports : la ligne aéroports s'appuie donc sur la presse (La Presse,
+2026-11-05) et sur les analyses juridiques (Dentons, McCarthy), qui décrivent des
+concessions de 40 à 50 ans et une propriété publique conservée.
 
 | Dossier | Ce qu'il fait | État | Source |
 | --- | --- | --- | --- |
 | loi 11 (2026, ch. 12) | modifier tout règlement sur recommandation du ministre de l'Économie | sanctionnée | https://www.assnat.qc.ca/fr/travaux-parlementaires/projets-loi/projet-loi-11-43-2.html |
 | loi 9 (2026, ch. 6) | étendre l'interdiction des signes religieux aux CPE et garderies subventionnées | sanctionnée le 2 avril 2026 | https://www.assnat.qc.ca/fr/travaux-parlementaires/projets-loi/projet-loi-9-43-2.html |
-| loi 94 (43-1) | interdire les signes religieux aux parents bénévoles dans les écoles | projet de loi, à suivre | https://www.assnat.qc.ca/fr/travaux-parlementaires/projets-loi/projet-loi-94-43-1.html |
+| loi 94 (43-1) | interdire les signes religieux aux parents bénévoles dans les écoles | adoption du principe ; projet, non sanctionné | https://www.assnat.qc.ca/fr/travaux-parlementaires/projets-loi/projet-loi-94-43-1.html |
 | Seuils d'immigration | 45 000 résidents permanents par an de 2026 à 2029 ; le PQ propose 35 000 et la moitié du temporaire | planification adoptée ; engagement à venir | https://www.quebec.ca/nouvelles/actualites/details/planification-pluriannuelle-et-plan-dimmigration-2026-quebec-baisse-ses-seuils-dimmigration-66857 |
 | C-39 (fédéral) | pouvoir de faire reprendre le travail au nom de l'intérêt national | adopté en 2e lecture le 8 octobre 2026, renvoyé en comité | https://www.parl.ca/legisinfo/fr/projet-de-loi/45-1/c-39 |
-| Privatisation des aéroports | confier l'exploitation de quatre grands aéroports, dont Montréal-Trudeau, à des investisseurs | proposition du gouvernement, non légiférée | https://www.canada.ca/fr/ministere-finances/nouvelles/2026/11/le-gouvernement-du-canada-publie-le-budget-de-2026--maitres-chez-nous.html |
+| Privatisation des aéroports | concessions de 40 à 50 ans pour l'exploitation de Toronto Pearson, Vancouver, Montréal-Trudeau et Calgary ; la propriété des terrains reste publique ; premier exploitant visé d'ici 2029 | annonce du 15 septembre 2026, non légiférée | https://www.lapresse.ca/affaires/2026-11-05/budget-federal/le-prive-atterrit-en-douceur-dans-les-aeroports.php |
 
 ## Trois réflexes
 
