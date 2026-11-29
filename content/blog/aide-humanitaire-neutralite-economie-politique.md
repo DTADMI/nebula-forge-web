@@ -3,7 +3,7 @@ id: aide-humanitaire-neutralite-economie-politique
 order: 180
 title: "L'aide humanitaire n'est pas neutre"
 titleEn: "Humanitarian aid is not neutral"
-excerpt: "Sauver des vies ne se fait pas hors du monde : l'aide est payée par des États, distribuée par des organisations, négociée avec des belligérants. L'aide liée oblige à acheter chez le donateur, l'accès se paie parfois en péages, et le camp prévu pour trois mois dure trente ans. Comprendre cette économie politique explique pourquoi la dépendance reprochée aux personnes aidées vient souvent du statut qui leur interdit de travailler."
+excerpt: "Sauver des vies ne se fait pas hors du monde : l'aide est payée par des États, distribuée par des organisations, négociée avec des belligérants. L'aide liée oblige à acheter chez le donateur, l'accès se paie parfois en péages ; le camp prévu pour trois mois dure trente ans. Comprendre cette économie politique explique pourquoi la dépendance reprochée aux personnes aidées vient souvent du statut qui leur interdit de travailler."
 excerptEn: "Saving lives does not happen outside the world: aid is paid by states, delivered by organisations, negotiated with belligerents. Tied aid requires buying from the donor, access is sometimes paid for in tolls, and the camp planned for three months lasts thirty years. Understanding this political economy explains why the dependency blamed on aid recipients often comes from the status that forbids them to work."
 category: Démocratie & Société
 date: 2026-10-28
@@ -21,39 +21,39 @@ L'essentiel du financement vient des budgets publics des pays riches ([Wikipédi
 
 L'effet est double. D'abord un **surcoût** : la personne aidée paie le prix du fournisseur imposé, souvent plus élevé que celui du marché local. Ensuite un **retour économique** : une part de l'aide revient à l'industrie du pays donateur, ce qui rend l'effort budgétaire plus acceptable politiquement - et brouille la frontière entre solidarité et subvention à l'exportation.
 
-Le débat sur l'efficacité de l'aide porte largement sur ce point, et il se mesure : la part liée, la part déliée, et la part qui atteint réellement les personnes ([Wikipédia, efficacité de l'aide](https://en.wikipedia.org/wiki/Aid_effectiveness)).
+Le débat sur l'efficacité de l'aide porte largement sur ce point, et il se mesure : la part liée, la part déliée, la part qui atteint réellement les personnes ([Wikipédia, efficacité de l'aide](https://en.wikipedia.org/wiki/Aid_effectiveness)).
 
 ## 2. Qui distribue, et le prix de l'accès
 
 Les acteurs opérationnels sont des organisations : agences des Nations Unies, comme le Programme alimentaire mondial ou l'Office de secours pour les réfugiés de Palestine, et organisations non gouvernementales, comme Médecins sans frontières ([Wikipédia, PAM](https://en.wikipedia.org/wiki/World_Food_Programme) ; [UNRWA](https://en.wikipedia.org/wiki/UNRWA) ; [MSF](https://fr.wikipedia.org/wiki/M%C3%A9decins_sans_fronti%C3%A8res)).
 
-Pour atteindre les personnes, il faut négocier avec ceux qui contrôlent la route, le port ou le quartier. Cette négociation a un coût, parfois financier, souvent en nature, et l'argent versé pour passer alimente l'économie d'un groupe armé. C'est le **dilemme humanitaire** classique : payer pour accéder, ou refuser et ne pas accéder.
+Pour atteindre les personnes, il faut négocier avec ceux qui contrôlent la route, le port ou le quartier. Cette négociation a un coût, parfois financier, souvent en nature. L'argent versé pour passer alimente l'économie d'un groupe armé. C'est le **dilemme humanitaire** classique : payer pour accéder, ou refuser et ne pas accéder.
 
-Ce n'est pas un détail marginal, et il explique une part des critiques adressées à l'aide : dans les zones de conflit, l'assistance peut financer, sans le vouloir, ce qu'elle prétend soulager. Les organisations répondent par des règles d'engagement, des audits, et parfois par le retrait - un choix qui a lui aussi un coût humain.
+Ce n'est pas un détail marginal. Il explique une part des critiques adressées à l'aide : dans les zones de conflit, l'assistance peut financer, sans le vouloir, ce qu'elle prétend soulager. Les organisations répondent par des règles d'engagement, des audits, et parfois par le retrait - un choix qui a lui aussi un coût humain.
 
 ## 3. Le camp, une institution durable
 
 Le refuge collectif est presque toujours conçu comme **temporaire** ; il devient presque toujours durable. Le camp de Dadaab, au Kenya, existe depuis le début des années 1990 ; celui de Zaatari, en Jordanie, depuis 2012 ([Wikipédia, Dadaab](https://en.wikipedia.org/wiki/Dadaab) ; [Zaatari](https://en.wikipedia.org/wiki/Zaatari_refugee_camp)). Ces lieux ont une économie, des commerces, des écoles, parfois une monnaie et une administration locale ([Wikipédia, camp de réfugiés](https://en.wikipedia.org/wiki/Refugee_camp) ; [page française](https://fr.wikipedia.org/wiki/Camp_de_r%C3%A9fugi%C3%A9s)).
 
-C'est là que se noue la contradiction la plus souvent mal attribuée. Dans la plupart des pays d'accueil, le statut de réfugié **interdit de travailler** et de circuler librement. La personne n'a donc qu'un revenu légal possible : l'assistance. Ce n'est pas l'aide qui produit la dépendance, c'est le **statut** qui supprime les alternatives - et l'aide est ensuite reprochée comme si elle en était la cause.
+C'est là que se noue la contradiction la plus souvent mal attribuée. Dans la plupart des pays d'accueil, le statut de réfugié **interdit de travailler** et de circuler librement. La personne n'a donc qu'un revenu légal possible : l'assistance. Ce n'est pas l'aide qui produit la dépendance, c'est le **statut** qui supprime les alternatives. L'aide est ensuite reprochée comme si elle en était la cause.
 
 On retrouve ici l'analyse de [notre note sur le travail forcé](/blog/travail-force-contemporain-mise-en-regle) : ce qui contraint une personne n'est presque jamais un manque de volonté, c'est un ensemble de règles.
 
 ## 4. La bonne aide : nature ou argent ?
 
-Une part importante du débat porte sur la **forme** de l'aide, et les données y sont plus claires que les opinions.
+Une part importante du débat porte sur la **forme** de l'aide. Les données y sont plus claires que les opinions.
 
-L'aide en nature (vivres, tentes, couvertures) a l'avantage d'être acheminable dans des contextes où les marchés sont détruits, et l'inconvénient de mettre en concurrence la production locale, de coûter cher en logistique et de servir parfois d'abord le fournisseur du pays donateur.
+L'aide en nature (vivres, tentes, couvertures) a l'avantage d'être acheminable dans des contextes où les marchés sont détruits. L'inconvénient est de mettre en concurrence la production locale, de coûter cher en logistique et de servir parfois d'abord le fournisseur du pays donateur.
 
 Les **transferts monétaires** laissent la personne acheter ce dont elle a besoin, soutiennent les commerces locaux, réduisent les coûts administratifs et restituent une part de choix ([Wikipédia, transferts monétaires](https://en.wikipedia.org/wiki/Cash_transfer)). Leur limite est réelle : ils supposent des marchés fonctionnels, des prix non manipulés et la possibilité d'utiliser l'argent sans être volé.
 
-Le choix n'est donc pas idéologique, il est **contextuel** - et il se mesure : part des transferts monétaires, coût de transaction par dollar distribué, effet sur les prix locaux.
+Le choix n'est donc pas idéologique, il est **contextuel**. Il se mesure : part des transferts monétaires, coût de transaction par dollar distribué, effet sur les prix locaux.
 
 ## 5. La conditionnalité politique
 
 L'aide a aussi été utilisée comme **levier de réforme** : prêts conditionnés à des privatisations ou à des coupes budgétaires, dans le mécanisme décrit par [notre note sur la dette](/blog/dette-arme-souverainete-comptes-coloniaux). Un autre volet conditionne l'aide à des critères de gouvernance ou de droits humains.
 
-L'argument est cohérent : ne pas financer ce qu'on dénonce. L'objection l'est aussi : les populations paient alors pour les décisions de leurs dirigeants, et la conditionnalité fournit un motif commode pour justifier une interruption de l'aide.
+L'argument est cohérent : ne pas financer ce qu'on dénonce. L'objection l'est aussi : les populations paient alors pour les décisions de leurs dirigeants. La conditionnalité fournit un motif commode pour justifier une interruption de l'aide.
 
 ## 6. Ce qui se mesure
 
@@ -72,11 +72,11 @@ L'argument est cohérent : ne pas financer ce qu'on dénonce. L'objection l'est 
 
 « **L'aide crée la dépendance.** » L'affirmation est presque toujours mal formulée. Ce qui crée la dépendance n'est pas le fait de recevoir, c'est l'interdiction légale de produire : un statut qui empêche de travailler fait de l'aide la seule ressource. La preuve en est observable : là où le droit de travailler a été accordé, les taux d'activité augmentent et la part de l'assistance dans les revenus recule.
 
-« **Il suffit d'aider.** » L'affirmation est généreuse et insuffisante. L'aide humaine traite les symptômes d'un conflit ou d'une politique : elle peut sauver des vies, et elle ne remplace ni une solution politique, ni des droits. C'est pourquoi l'aide est un **palliatif**, et le présenter comme une solution permet de se dispenser de la question suivante - qui est toujours : qui a provoqué le déplacement, et qui bloque le retour ?
+« **Il suffit d'aider.** » L'affirmation est généreuse et insuffisante. L'aide humaine traite les symptômes d'un conflit ou d'une politique : elle peut sauver des vies. Elle ne remplace ni une solution politique, ni des droits. C'est pourquoi l'aide est un **palliatif**. Le présenter comme une solution permet de se dispenser de la question suivante - qui est toujours : qui a provoqué le déplacement, et qui bloque le retour ?
 
 ## Explorez dans le simulateur
 
-Coût par personne aidée, part liée, transferts contre aide en nature : ce sont des paramètres, et ils se modélisent. Notre [simulateur fédéral](/simulateur-federal) montre ce que chaque choix change dans les résultats, au lieu de laisser le débat aux intuitions.
+Coût par personne aidée, part liée, transferts contre aide en nature : ce sont des paramètres. Ils se modélisent. Notre [simulateur fédéral](/simulateur-federal) montre ce que chaque choix change dans les résultats, au lieu de laisser le débat aux intuitions.
 
 > **Pour aller plus loin**
 >

@@ -11,15 +11,15 @@ status: published
 slug: atlas-gauches-collectivismes-monde
 ---
 
-Une [note sur le Canada](/blog/collectivisme-canada-cooperatives-communs-histoire), une sur l'[Afrique subsaharienne](/blog/gauches-africaines-independance-socialisme), une sur l'[Océanie](/blog/gauches-oceaniennes-travaillisme-coutume), une sur l'[Amérique latine](/blog/gauches-latinoamericaines-cycles), trois sur l'Asie ([Sud](/blog/gauches-asie-du-sud), [Sud-Est](/blog/gauches-asie-du-sud-est), [Est](/blog/gauches-asie-de-l-est)), une sur l'[Arctique](/blog/gauches-arctique-peuples-cooperatives). Prise séparément, chacune raconte une histoire nationale ou régionale. Prises ensemble, elles font apparaître autre chose : les mêmes formes reviennent, et elles ne sont pas toutes des partis.
+Une [note sur le Canada](/blog/collectivisme-canada-cooperatives-communs-histoire), une sur l'[Afrique subsaharienne](/blog/gauches-africaines-independance-socialisme), une sur l'[Océanie](/blog/gauches-oceaniennes-travaillisme-coutume), une sur l'[Amérique latine](/blog/gauches-latinoamericaines-cycles), trois sur l'Asie ([Sud](/blog/gauches-asie-du-sud), [Sud-Est](/blog/gauches-asie-du-sud-est), [Est](/blog/gauches-asie-de-l-est)), une sur l'[Arctique](/blog/gauches-arctique-peuples-cooperatives). Prise séparément, chacune raconte une histoire nationale ou régionale. Prises ensemble, elles font apparaître autre chose : les mêmes formes reviennent. Elles ne sont pas toutes des partis.
 
-Cet atlas est un mode d'emploi. Il explique comment les notes ont été construites, ce qu'elles permettent de comparer, et ce qu'elles ne couvrent pas.
+Cet atlas est un mode d'emploi. Il explique comment les notes ont été construites, ce qu'elles permettent de comparer, ce qu'elles ne couvrent pas.
 
 ## 1. Pourquoi un atlas, et pas une histoire mondiale
 
 Une histoire mondiale des gauches serait un récit unique, avec un début et une fin. Un atlas est autre chose : une collection de cartes, avec une légende commune.
 
-Le choix de l'atlas a une raison méthodologique. Les gauches ne se développent pas au même rythme, et elles ne répondent pas aux mêmes contraintes. Une histoire unique forcerait à choisir un fil, et ce fil serait européen. Une collection de cartes permet de garder les chronologies distinctes, et de comparer seulement ce qui est comparable.
+Le choix de l'atlas a une raison méthodologique. Les gauches ne se développent pas au même rythme. Elles ne répondent pas aux mêmes contraintes. Une histoire unique forcerait à choisir un fil. Ce fil serait européen. Une collection de cartes permet de garder les chronologies distinctes, et de comparer seulement ce qui est comparable.
 
 ## 2. La grille commune
 
@@ -37,19 +37,19 @@ Chaque note régionale ou pays se termine par cinq questions. Elles ne sont pas 
 
 ## 3. Trois formes de collectivisme
 
-La comparaison fait apparaître trois formes, et elles se combinent différemment selon les régions.
+La comparaison fait apparaître trois formes. Elles se combinent différemment selon les régions.
 
-Le **collectivisme d'État** : nationalisation, planification, communes, parti unique. Il a produit des infrastructures, de l'alphabétisation et de la santé, et il a produit des famines, des répressions et des bureaucraties. La Chine des communes, l'URSS, la Tanzanie de l'ujamaa et le Venezuela de la rente en sont des variantes.
+Le **collectivisme d'État** : nationalisation, planification, communes, parti unique. Il a produit des infrastructures, de l'alphabétisation et de la santé. Il a aussi produit des famines, des répressions et des bureaucraties. La Chine des communes, l'URSS, la Tanzanie de l'ujamaa et le Venezuela de la rente en sont des variantes.
 
-Le **collectivisme d'en bas** : coopératives, tontines, groupements paysans, associations de quartier, mutuelles. Il précède souvent la gauche, et il lui survit. Les Naam du Burkina, les njangi du Cameroun, les tontines congolaises, le gotong royong indonésien et les coopératives inuit en sont des exemples.
+Le **collectivisme d'en bas** : coopératives, tontines, groupements paysans, associations de quartier, mutuelles. Il précède souvent la gauche. Il lui survit. Les Naam du Burkina, les njangi du Cameroun, les tontines congolaises, le gotong royong indonésien et les coopératives inuit en sont des exemples.
 
-Le **collectivisme coutumier** : la terre communautaire, les chefferies, les assemblées de village, le kastom mélanésien. Il n'est pas socialiste au sens doctrinal, et il est parfois conservateur. Mais il est une institution de partage, et les gauches doivent négocier avec lui.
+Le **collectivisme coutumier** : la terre communautaire, les chefferies, les assemblées de village, le kastom mélanésien. Il n'est pas socialiste au sens doctrinal. Il est parfois conservateur. Mais il est une institution de partage. Les gauches doivent négocier avec lui.
 
 La leçon de l'atlas est que ces trois formes ne s'excluent pas. Un régime peut nationaliser l'industrie et s'appuyer sur les chefferies, ou créer des coopératives et les contrôler par le parti.
 
 ## 4. Quatre familles de gauche
 
-Les notes font aussi apparaître quatre familles politiques, et elles ne se confondent pas avec les formes de collectivisme.
+Les notes font aussi apparaître quatre familles politiques. Elles ne se confondent pas avec les formes de collectivisme.
 
 La **social-démocratie** : partis électoraux, syndicats, État-providence. Elle gouverne le Canada, l'Australie, la Nouvelle-Zélande, le Chili de Bachelet et le Brésil de Lula.
 
@@ -59,7 +59,7 @@ Le **mouvement** : guérilla, syndicat, mouvement citoyen, sans ambition de gouv
 
 La **coutume et l'autonomie** : peuples autochtones, territoires, coopératives, institutions de souveraineté. Les Inuit, les Sámi, les Kanaks, les Maoris.
 
-Un même pays peut passer d'une famille à l'autre, et c'est souvent ce qui rend son histoire intéressante. Le Burkina est passé du parti-État à l'insurrection, puis à un régime militaire qui invoque Sankara.
+Un même pays peut passer d'une famille à l'autre. C'est souvent ce qui rend son histoire intéressante. Le Burkina est passé du parti-État à l'insurrection, puis à un régime militaire qui invoque Sankara.
 
 ## 5. Ce que la comparaison fait apparaître
 
@@ -67,11 +67,11 @@ Quatre constats reviennent dans presque toutes les notes.
 
 Premier constat : **les échecs sont souvent externes**. Coups d'État, guerres, dette, ajustement structurel, intervention étrangère. Les causes internes existent, mais elles ne suffisent pas à expliquer les effondrements.
 
-Deuxième constat : **le collectif précède la gauche**. Les coopératives, les tontines et les chefferies existaient avant les partis, et elles ont souvent mieux survécu qu'eux.
+Deuxième constat : **le collectif précède la gauche**. Les coopératives, les tontines et les chefferies existaient avant les partis. Elles ont souvent mieux survécu qu'eux.
 
 Troisième constat : **l'État est ambivalent**. Il est l'instrument de la redistribution et celui de la répression. Les gauches qui l'ont conquis ont souvent découvert qu'il était plus facile à prendre qu'à transformer.
 
-Quatrième constat : **la question démocratique revient partout**. Les régimes qui l'ont reportée ont payé, et les mouvements qui l'ont portée ont parfois échoué à devenir des institutions.
+Quatrième constat : **la question démocratique revient partout**. Les régimes qui l'ont reportée ont payé. Les mouvements qui l'ont portée ont parfois échoué à devenir des institutions.
 
 ## 6. Le tableau des régions
 
@@ -92,13 +92,13 @@ Quatrième constat : **la question démocratique revient partout**. Les régimes
 
 ## 7. Comment lire une note
 
-Chaque note suit la même architecture, et elle peut se lire de trois façons.
+Chaque note suit la même architecture. Elle peut se lire de trois façons.
 
 Si vous cherchez un fait, allez à la section qui porte le nom du pays ou de la période. Les dates et les noms sont dans les premières phrases.
 
 Si vous cherchez une analyse, lisez la section sur le collectivisme d'en bas et la grille finale. C'est là que se trouve l'argument.
 
-Si vous cherchez une comparaison, lisez les cinq questions, puis passez à la note d'une autre région. Les questions sont les mêmes, et les réponses varient.
+Si vous cherchez une comparaison, lisez les cinq questions, puis passez à la note d'une autre région. Les questions sont les mêmes. Les réponses varient.
 
 ## 8. Ce que l'atlas ne couvre pas
 
@@ -110,13 +110,13 @@ L'atlas couvre l'Afrique subsaharienne, l'Amérique latine, l'Asie du Sud, du Su
 - les **Caraïbes**, traitées en partie dans la [note latino-américaine](/blog/gauches-latinoamericaines-cycles), mais qui mériteraient une note ;
 - les **États-Unis**, qui ont leurs propres traditions et leurs propres mouvements, et qui sont traités ailleurs.
 
-Ces absences ne sont pas des jugements de valeur. Ce sont des limites de temps et de compétence, et elles sont déclarées.
+Ces absences ne sont pas des jugements de valeur. Ce sont des limites de temps et de compétence. Elles sont déclarées.
 
 ## 9. Ce que l'atlas ne résout pas
 
-Un atlas ne produit pas de théorie générale. Il produit des régularités, et il laisse ouvertes les questions de causalité.
+Un atlas ne produit pas de théorie générale. Il produit des régularités. Il laisse ouvertes les questions de causalité.
 
-Il ne dit pas, par exemple, si le socialisme africain a échoué à cause de la guerre froide ou à cause de ses propres erreurs. Il montre que les deux ont joué, et il laisse le débat ouvert.
+Il ne dit pas, par exemple, si le socialisme africain a échoué à cause de la guerre froide ou à cause de ses propres erreurs. Il montre que les deux ont joué. Il laisse le débat ouvert.
 
 Il ne dit pas non plus quelle forme de collectivisme est la meilleure. Il montre que les formes se combinent, et que le jugement dépend de ce qu'on mesure : la dignité, la santé, l'égalité, la liberté, la survie.
 
@@ -138,7 +138,7 @@ Le parcours **des Amériques** : commencez par le Chili et Guzmán, puis l'Amér
 >
 > Ensuite, cela rend visibles les collectivismes qui ne passent pas par les partis. Les coopératives, les tontines et les chefferies ne sont pas des vestiges : ce sont des institutions politiques.
 >
-> Enfin, cela oblige à prendre au sérieux la question de la démocratie. Les régimes qui l'ont reportée ont échoué, et les mouvements qui l'ont portée ont parfois échoué à durer.
+> Enfin, cela oblige à prendre au sérieux la question de la démocratie. Les régimes qui l'ont reportée ont échoué. Les mouvements qui l'ont portée ont parfois échoué à durer.
 >
 > **Pour aller plus loin**
 >
