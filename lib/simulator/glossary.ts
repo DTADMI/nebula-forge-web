@@ -1311,6 +1311,15 @@ export const GLOSSARY: GlossaryTerm[] = [
     sources: ["Angela Y. Davis, Are Prisons Obsolete?, 2003", "Mariame Kaba, We Do This 'Til We Free Us, 2021"],
   },
   {
+    id: "public-opinion",
+    term: "Opinion publique",
+    shortDef: "Ensemble des préférences d'une population à un moment donné, mesuré par sondages, élections ou traces de comportement.",
+    fullDef: "L'opinion publique n'est pas une chose qu'on lit : c'est une construction. Un sondage mesure des réponses à des questions formulées, sur un échantillon, à une date. Les réseaux sociaux mesurent des comportements et des prises de parole, pas l'opinion de ceux qui se taisent. Les deux sont utiles, et aucun ne remplace l'autre. La qualité dépend de la représentativité, de la formulation, du contexte et de la transparence.",
+    category: "media",
+    seeAlso: ["direct-democracy", "social-democracy"],
+    sources: ["AAPOR, Transparency Initiative", "Pew Research Center, American Trends Panel", "danah boyd et Kate Crawford, « Critical Questions for Big Data », 2012"],
+  },
+  {
     id: "direct-democracy",
     term: "Démocratie directe",
     shortDef: "Dispositifs où les citoyens décident eux-mêmes d'une règle (référendum, initiative, recall), au lieu de la déléguer à des élus.",
