@@ -29,6 +29,8 @@ permanence (lecture, pas à pas, réinitialisation, milieu, graines, mutation), 
 sous l'image pour les lecteurs d'écran, et la boucle s'arrête quand le système demande de réduire les
 mouvements.
 
+**Le même visualiseur vit aussi dans le produit** : `souche/src/visual/colony.ts` et `souche/src/app/views/ColonyView.tsx` portent la vue « Le Semis » du dépôt `souche`, avec ses tests (`tests/colony.test.ts`) et ses vérifications navigateur (`e2e/colony.spec.ts`). Les deux copies suivent le même modèle visuel ; le noyau scientifique reste `lib/souche/engine`, couvert par la garde de dérive.
+
 **Ce que ce modèle n'est pas** : une génétique des populations. Les traits sont quantitatifs, comme
 dans le module de nourriture, et `lib/souche/colony.ts` le déclare. C'est un modèle visuel qui suit les
 mêmes règles d'énergie, pas un second moteur scientifique. Il n'est pas copié du dépôt `souche`, donc
