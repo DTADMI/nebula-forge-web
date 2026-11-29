@@ -1,7 +1,7 @@
 ---
 id: gauche-droite-centre-histoire-usages
 order: 257
-title: "Gauche, droite, centre : d'où viennent ces mots, ce qu'ils veulent dire, et ce que nous en faisons"
+title: "Gauche, droite, centre : d'où viennent ces mots, ce qu'ils veulent dire, ce que nous en faisons"
 titleEn: "Left, right, centre: where these words come from, what they mean, and what we do with them"
 excerpt: "La gauche et la droite ne sont pas des catégories naturelles : elles naissent d'un placement dans une salle, en 1789, et elles ont changé de sens à chaque siècle. Ce qu'elles recouvrent aujourd'hui, pourquoi le spectre linéaire ne suffit plus, et pourquoi nous nous disons de gauche."
 excerptEn: "Left and right are not natural categories: they were born from seating in a room in 1789, and they have changed meaning every century. What they cover today, why the linear spectrum no longer suffices, and why we call ourselves left."
@@ -31,9 +31,9 @@ Le mot « gauche » ne désigne donc pas encore la social-démocratie. Il désig
 
 Au XXe siècle, la gauche se structure autour de deux pôles : la **social-démocratie**, qui veut réguler le capitalisme et redistribuer par l'État, et le **communisme**, qui veut abolir la propriété privée des moyens de production. La droite se structure autour du **libéralisme économique**, du **conservatisme** et, dans certains pays, du **nationalisme**.
 
-La guerre froide simplifie la situation : gauche = URSS et partis communistes, droite = États-Unis et libéraux. Cette simplification a fait des dégâts. Elle a notamment assimilé la gauche à un régime autoritaire, et elle a laissé croire que la droite était la seule défense de la liberté.
+La guerre froide simplifie la situation : gauche = URSS et partis communistes, droite = États-Unis et libéraux. Cette simplification a fait des dégâts. Elle a notamment assimilé la gauche à un régime autoritaire. Elle a laissé croire que la droite était la seule défense de la liberté.
 
-**Norberto Bobbio** a proposé une définition célèbre : la gauche se définit par la **priorité de l'égalité**, la droite par la **priorité de la liberté**. La définition est utile, et elle est insuffisante : elle ne dit pas de quelle égalité on parle, ni de quelle liberté, ni comment les deux se combinent.
+**Norberto Bobbio** a proposé une définition célèbre : la gauche se définit par la **priorité de l'égalité**, la droite par la **priorité de la liberté**. La définition est utile. Elle est insuffisante : elle ne dit pas de quelle égalité on parle, ni de quelle liberté, ni comment les deux se combinent.
 
 ## 4. Ce que le spectre linéaire ne dit pas
 
@@ -43,13 +43,13 @@ Aujourd'hui, un même électeur peut être de gauche sur l'économie et conserva
 
 ## 5. Hors d'Europe, les mots voyagent mal
 
-Les mots « gauche » et « droite » sont nés en France, et ils ne se traduisent pas partout de la même manière.
+Les mots « gauche » et « droite » sont nés en France. Ils ne se traduisent pas partout de la même manière.
 
-En **Amérique latine**, *izquierda* et *derecha* recouvrent des réalités différentes : la gauche a été nationaliste, populiste, marxiste, chrétienne-sociale, et elle a parfois gouverné par des régimes autoritaires. La droite a été libérale, conservatrice, militaire, et elle a parfois défendu la démocratie contre des régimes de gauche.
+En **Amérique latine**, *izquierda* et *derecha* recouvrent des réalités différentes : la gauche a été nationaliste, populiste, marxiste, chrétienne-sociale ; elle a parfois gouverné par des régimes autoritaires. La droite a été libérale, conservatrice, militaire. Elle a parfois défendu la démocratie contre des régimes de gauche.
 
-Aux **États-Unis**, on parle de *liberals* et de *conservatives*, pas de gauche et de droite. Le *liberal* états-unien est souvent plus proche de la social-démocratie européenne que du libéralisme économique français, et le *conservative* états-unien combine libéralisme économique et conservatisme religieux.
+Aux **États-Unis**, on parle de *liberals* et de *conservatives*, pas de gauche et de droite. Le *liberal* états-unien est souvent plus proche de la social-démocratie européenne que du libéralisme économique français ; le *conservative* états-unien combine libéralisme économique et conservatisme religieux.
 
-En **Afrique**, la gauche a été d'abord anticoloniale, puis socialiste d'État, puis démocratique. En **Asie**, la gauche a été communiste, social-démocrate ou nationaliste selon les pays, et elle a souvent été traversée par la question nationale.
+En **Afrique**, la gauche a été d'abord anticoloniale, puis socialiste d'État, puis démocratique. En **Asie**, la gauche a été communiste, social-démocrate ou nationaliste selon les pays. Elle a souvent été traversée par la question nationale.
 
 **Les mots ne sont donc pas des étiquettes universelles** : ils décrivent des positions situées, dans une histoire et une langue.
 
@@ -57,7 +57,7 @@ En **Afrique**, la gauche a été d'abord anticoloniale, puis socialiste d'État
 
 Le « centre » est la catégorie la plus trompeuse. Il ne désigne pas un ensemble de positions stables : il désigne souvent une **position de pouvoir** entre deux camps, ou une **stratégie électorale** qui consiste à se présenter comme au-dessus des partis.
 
-Le centrisme peut être une politique de compromis, et il peut être une politique de statu quo. Quand un gouvernement se dit « ni de gauche ni de droite », il faut demander : ni de gauche ni de droite **sur quoi** ? Sur la fiscalité, sur les services publics, sur les droits des minorités ? Le centre n'est pas un contenu ; c'est un **rapport**.
+Le centrisme peut être une politique de compromis. Il peut être une politique de statu quo. Quand un gouvernement se dit « ni de gauche ni de droite », il faut demander : ni de gauche ni de droite **sur quoi** ? Sur la fiscalité, sur les services publics, sur les droits des minorités ? Le centre n'est pas un contenu ; c'est un **rapport**.
 
 ## 7. Ce que nous entendons par gauche
 
@@ -79,7 +79,7 @@ Nous nous disons de gauche parce que les faits, et non l'étiquette, nous y cond
 
 Nous la recommandons parce que la gauche, au sens où nous l'entendons, est la seule famille politique qui **nomme les rapports de pouvoir** et qui propose de les transformer. La droite peut être réformiste, honnête et compétente ; elle ne propose pas de changer la distribution du pouvoir et de la propriété. Le centre peut être utile ; il ne propose pas de direction.
 
-Cela ne veut pas dire que la gauche a toujours raison. Elle a soutenu des régimes autoritaires, elle a parfois sacrifié les libertés à l'égalité, et elle a souvent échoué à transformer l'économie. **Notre gauche est celle qui apprend de ces échecs**, pas celle qui les répète.
+Cela ne veut pas dire que la gauche a toujours raison. Elle a soutenu des régimes autoritaires, elle a parfois sacrifié les libertés à l'égalité. Elle a souvent échoué à transformer l'économie. **Notre gauche est celle qui apprend de ces échecs**, pas celle qui les répète.
 
 ## 9. Tableau
 
@@ -94,11 +94,11 @@ Cela ne veut pas dire que la gauche a toujours raison. Elle a soutenu des régim
 
 Ce texte ne dit pas ce que serait la « vraie » gauche, ni si la gauche et la droite vont disparaître. Il ne traite pas non plus les clivages de genre, de race et de génération, qui traversent les deux camps et qui mériteraient chacun un travail.
 
-Il laisse une question ouverte, et elle est plus intéressante que la réponse. Pourquoi les mots « gauche » et « droite » survivent-ils à toutes les transformations, alors qu'ils ne décrivent plus les mêmes clivages ? La réponse n'est pas dans la science politique. Elle est dans la politique : ces mots permettent de se situer et de s'opposer, et c'est précisément ce qu'on leur demande.
+Il laisse une question ouverte. Elle est plus intéressante que la réponse. Pourquoi les mots « gauche » et « droite » survivent-ils à toutes les transformations, alors qu'ils ne décrivent plus les mêmes clivages ? La réponse n'est pas dans la science politique. Elle est dans la politique : ces mots permettent de se situer et de s'opposer. C'est précisément ce qu'on leur demande.
 
 ## Explorez dans le simulateur
 
-Une gauche qui se dit matérialiste doit chiffrer ce qu'elle propose. Le [simulateur fédéral](/simulateur-federal) permet de tester un impôt, une dépense ou une redistribution, et le [simulateur municipal](/simulateur-municipal) reprend la question à l'échelle d'une ville. La note sur [les modes de scrutin](/blog/modes-scrutin-quebec-impact-elections-reforme) montre comment la règle électorale transforme les camps, et celle sur [le vote pour ses idées](/blog/voter-pour-ses-idees-pas-vote-utile) explique pourquoi nous refusons le vote utile.
+Une gauche qui se dit matérialiste doit chiffrer ce qu'elle propose. Le [simulateur fédéral](/simulateur-federal) permet de tester un impôt, une dépense ou une redistribution ; le [simulateur municipal](/simulateur-municipal) reprend la question à l'échelle d'une ville. La note sur [les modes de scrutin](/blog/modes-scrutin-quebec-impact-elections-reforme) montre comment la règle électorale transforme les camps, et celle sur [le vote pour ses idées](/blog/voter-pour-ses-idees-pas-vote-utile) explique pourquoi nous refusons le vote utile.
 
 > **Approfondir** : la note [Les modes de scrutin](/blog/modes-scrutin-quebec-impact-elections-reforme) pour la représentation, et [Le vote pour ses idées](/blog/voter-pour-ses-idees-pas-vote-utile) pour le choix électoral.
 
