@@ -529,7 +529,7 @@ le droit comme résistance.
 | La contrainte économique | `contrainte-economique-sanctions-isds-dette` | moyenne | écrit (FR+EN, ordre 262) |
 | La terre, l'eau, le vivant | `terre-eau-vivant-accaparement-vert` | moyenne | écrit (FR+EN, ordre 263) |
 | Les données et l'IA | `donnees-ia-colonialisme-numerique` | moyenne | écrit (FR+EN, ordre 264) |
-| Le droit comme résistance | `droit-comme-resistance-mobilisation-juridique` | moyenne | McCann, TWAIL, cause lawyering, contre-lawfare |
+| Le droit comme résistance | `droit-comme-resistance-mobilisation-juridique` | moyenne | écrit (FR+EN, ordre 265) |
 
 Chaque volet doit partir de ses sources primaires (textes de loi, décisions, rapports
 d'enquête) et non de l'article-mère.
