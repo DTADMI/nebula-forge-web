@@ -222,7 +222,7 @@ export function SimulatorPanel() {
   ];
 
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex h-full min-h-0 flex-col gap-3">
       {mechanism === "selection" ? (
         <label className="flex max-w-full flex-wrap items-center gap-2 text-sm">
           <span className="text-muted-foreground">{t("souche.controls.scenario")}</span>
@@ -312,10 +312,12 @@ export function SimulatorPanel() {
         </p>
       </div>
 
-      <div className="grid gap-5 lg:grid-cols-2">
-        {charts.map((chart) => (
-          <ChartCanvas key={chart.id} spec={chart} />
-        ))}
+      <div className="min-h-0 flex-1 overflow-y-auto">
+        <div className="grid gap-5 lg:grid-cols-2">
+          {charts.map((chart) => (
+            <ChartCanvas key={chart.id} spec={chart} />
+          ))}
+        </div>
       </div>
 
       <p className="text-xs leading-relaxed text-muted-foreground">{t("souche.notice")}</p>

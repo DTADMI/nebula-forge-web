@@ -3,7 +3,7 @@ id: dette-publique-qui-detient-decide
 order: 183
 title: "La dette publique : qui la détient décide de tout"
 titleEn: "Public debt: who holds it decides everything"
-excerpt: "Une dette n'est pas un montant, c'est une relation : des créanciers, des maturités, des devises, un taux. Le ratio dette/PIB est un indicateur, pas un seuil de nature, et les règles qui le proclament (3 %, 60 %, 90 %) sont des décisions politiques déguisées en contraintes. L'austérité en découle : elle a été présentée comme une fatalité, et son argument le plus cité reposait sur des erreurs de calcul documentées."
+excerpt: "Une dette n'est pas un montant, c'est une relation : des créanciers, des maturités, des devises, un taux. Le ratio dette/PIB est un indicateur, pas un seuil de nature, car les règles qui le proclament (3 %, 60 %, 90 %) sont des décisions politiques déguisées en contraintes. L'austérité en découle : elle a été présentée comme une fatalité, alors que son argument le plus cité reposait sur des erreurs de calcul documentées."
 excerptEn: "Debt is not an amount, it is a relationship: creditors, maturities, currencies, a rate. The debt-to-GDP ratio is an indicator, not a natural threshold, and the rules proclaiming it (3%, 60%, 90%) are political decisions disguised as constraints. Austerity follows: it was presented as a fatality, and its most cited argument rested on documented calculation errors."
 category: Démocratie & Société
 date: 2026-10-28
@@ -11,7 +11,7 @@ status: published
 slug: dette-publique-qui-detient-decide
 ---
 
-Une dette publique est presque toujours discutée comme un chiffre. C'est une erreur de cadre : une dette n'est pas un montant, c'est une **relation**. Elle a des créanciers identifiables, des échéances, des devises et un taux ; et ce sont ces quatre éléments, bien plus que le total, qui déterminent ce qu'un État peut faire.
+Une dette publique est presque toujours discutée comme un chiffre. C'est une erreur de cadre : une dette n'est pas un montant, c'est une **relation**. Elle a des créanciers identifiables, des échéances, des devises, un taux ; ce sont ces quatre éléments, bien plus que le total, qui déterminent ce qu'un État peut faire.
 
 ## 1. Une relation, pas un montant
 
@@ -23,7 +23,7 @@ Le même ratio de dette peut donc correspondre à deux situations opposées : de
 
 ## 2. Le ratio, un indicateur devenu talisman
 
-Le rapport dette/PIB est une convention utile : il compare un stock à un flux annuel pour donner un ordre de grandeur ([Wikipédia](https://en.wikipedia.org/wiki/Debt-to-GDP_ratio)). Il n'a rien d'un seuil naturel, et sa soutenabilité se calcule : elle dépend de l'écart entre le taux d'intérêt payé et la croissance de l'économie. Si la croissance dépasse le taux, une dette peut se stabiliser sans effort particulier ; si c'est l'inverse, elle monte même avec un budget équilibré.
+Le rapport dette/PIB est une convention utile : il compare un stock à un flux annuel pour donner un ordre de grandeur ([Wikipédia](https://en.wikipedia.org/wiki/Debt-to-GDP_ratio)). Il n'a rien d'un seuil naturel, car sa soutenabilité se calcule : elle dépend de l'écart entre le taux d'intérêt payé et la croissance de l'économie. Si la croissance dépasse le taux, une dette peut se stabiliser sans effort particulier ; si c'est l'inverse, elle monte même avec un budget équilibré.
 
 Ce calcul élémentaire explique pourquoi deux pays avec le même ratio n'ont pas la même contrainte, et pourquoi un chiffre unique ne peut pas servir de règle. Pourtant, des seuils sont devenus quasi sacrés, et souvent inscrits dans des traités ou des lois : les critères de 3 % de déficit et de 60 % de dette du pacte de stabilité européen ([Wikipédia](https://en.wikipedia.org/wiki/Stability_and_Growth_Pact)), les projets d'**amendement à l'équilibre budgétaire** aux États-Unis ([Wikipédia](https://en.wikipedia.org/wiki/Balanced_budget_amendment)).
 
@@ -33,7 +33,7 @@ Le point politique est là : inscrire un seuil dans une règle retire la décisi
 
 Une banque centrale peut acheter la dette publique, ce qui fait baisser les taux. C'est le principe de l'**assouplissement quantitatif**, massivement utilisé après 2008 ([Wikipédia](https://en.wikipedia.org/wiki/Quantitative_easing)).
 
-L'effet est double, et le second est souvent moins discuté que le premier. D'un côté, l'État emprunte moins cher, donc la contrainte budgétaire se desserre. De l'autre, les achats soutiennent le prix des actifs financiers, donc la valeur des patrimoines détenus par les plus aisés - un effet **distributif** vers le haut, qui a alimenté un débat durable sur l'indépendance et le mandat des banques centrales.
+L'effet est double, mais le second est souvent moins discuté que le premier. D'un côté, l'État emprunte moins cher, donc la contrainte budgétaire se desserre. De l'autre, les achats soutiennent le prix des actifs financiers, donc la valeur des patrimoines détenus par les plus aisés - un effet **distributif** vers le haut, qui a alimenté un débat durable sur l'indépendance et le mandat des banques centrales.
 
 ## 4. Le moment où ça casse
 

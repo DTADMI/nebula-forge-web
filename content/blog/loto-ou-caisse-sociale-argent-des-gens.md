@@ -3,7 +3,7 @@ id: loto-ou-caisse-sociale-argent-des-gens
 order: 202
 title: "Loto ou caisse sociale : où va l'argent des gens"
 titleEn: "Lottery or social fund: where people's money goes"
-excerpt: "Les deux prélèvent de petites sommes régulières sur beaucoup de monde. Une loterie en fait un prix, une commission et une recette publique ; une caisse sociale en fait un actif qui reste au ménage, un capital qui reste au territoire et un droit de décision collective. Le jeu n'est donc pas le problème : c'est ce qu'on fait de la mise. L'épargne à tirage au sort le prouve - la mise n'est pas perdue, seuls les intérêts servent de prix."
+excerpt: "Les deux prélèvent de petites sommes régulières sur beaucoup de monde. Une loterie en fait un prix, une commission, une recette publique ; une caisse sociale en fait un actif qui reste au ménage, un capital qui reste au territoire et un droit de décision collective. Le jeu n'est donc pas le problème : c'est ce qu'on fait de la mise. L'épargne à tirage au sort le prouve - la mise n'est pas perdue, seuls les intérêts servent de prix."
 excerptEn: "Both collect small regular sums from many people. A lottery turns them into a prize, a commission and public revenue; a social fund turns them into an asset that stays with the household, capital that stays in the territory, and a right of collective decision. So gambling is not the problem: what matters is what happens to the stake. Prize-linked savings prove it - the stake is not lost, only the interest serves as the prize."
 category: Économie politique
 date: 2026-10-28
@@ -13,7 +13,7 @@ slug: loto-ou-caisse-sociale-argent-des-gens
 
 Les deux font le même geste : elles prennent de petites sommes, régulièrement, sur beaucoup de personnes. La question n'est donc pas de savoir si c'est agréable, mais de savoir **ce qu'elles en font**. Une loterie transforme ces mises en prix, en commissions et en recettes publiques ([Wikipédia, loterie](https://en.wikipedia.org/wiki/Lottery)). Une caisse sociale, c'est-à-dire une caisse d'épargne coopérative, les **conserve**, les rémunère et les prête sur son territoire ([Wikipédia, banque coopérative](https://en.wikipedia.org/wiki/Cooperative_banking) ; [caisse d'épargne](https://fr.wikipedia.org/wiki/Caisse_d%27%C3%A9pargne)).
 
-Ce n'est pas une nuance : c'est une différence de nature, et elle porte sur trois choses à la fois - l'actif du ménage, le capital du territoire, et le pouvoir de décider.
+Ce n'est pas une nuance : c'est une différence de nature, car elle porte sur trois choses à la fois - l'actif du ménage, le capital du territoire, et le pouvoir de décider.
 
 ## 1. Comment fonctionne l'argent d'une loterie
 
@@ -21,11 +21,11 @@ Trois flux sortent de la mise. Les **prix**, d'abord : une part seulement des so
 
 Loto-Québec illustre bien le montage : l'État détient l'opérateur, encaisse les profits, et finance par ce canal des programmes ou le budget général ([Wikipédia, Loto-Québec](https://en.wikipedia.org/wiki/Loto-Qu%C3%A9bec)).
 
-Il faut mesurer ce que cela signifie politiquement, et c'est le point le plus important de cette note : une loterie est une **contribution volontaire** qui ne ressemble pas à un impôt. Personne ne vote contre, personne ne reçoit d'avis de cotisation, et la recette entre sans débat parlementaire visible sur son montant. C'est exactement ce qui la rend attirante pour un gouvernement, et exactement ce qui rend son coût invisible.
+Il faut mesurer ce que cela signifie politiquement, c'est le point le plus important de cette note : une loterie est une **contribution volontaire** qui ne ressemble pas à un impôt. Personne ne vote contre, personne ne reçoit d'avis de cotisation, la recette entre sans débat parlementaire visible sur son montant. C'est exactement ce qui la rend attirante pour un gouvernement, et exactement ce qui rend son coût invisible.
 
 ## 2. Pourquoi elle est régressive, sans que ce soit une question d'intelligence
 
-On présente souvent la loterie comme un impôt sur ceux qui « ne savent pas compter ». C'est une explication condescendante, et elle est fausse. Quatre mécanismes documentés suffisent à expliquer la régressivité ([Wikipédia, impôt régressif](https://en.wikipedia.org/wiki/Regressive_tax) ; [pratique problématique du jeu](https://en.wikipedia.org/wiki/Problem_gambling)).
+On présente souvent la loterie comme un impôt sur ceux qui « ne savent pas compter ». C'est une explication condescendante, mais elle est fausse. Quatre mécanismes documentés suffisent à expliquer la régressivité ([Wikipédia, impôt régressif](https://en.wikipedia.org/wiki/Regressive_tax) ; [pratique problématique du jeu](https://en.wikipedia.org/wiki/Problem_gambling)).
 
 **La part du revenu.** Une mise de quelques dollars pèse peu sur un revenu élevé et beaucoup sur un revenu modeste. À mises égales, le prélèvement est donc plus lourd en bas de l'échelle.
 

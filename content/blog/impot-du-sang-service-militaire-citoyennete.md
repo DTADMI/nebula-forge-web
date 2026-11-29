@@ -11,17 +11,17 @@ status: published
 slug: impot-du-sang-service-militaire-citoyennete
 ---
 
-Il existe un argument que les États entendent mal, et qui revient pourtant à chaque guerre : celui de ceux qui ont donné leur sang. Faire la guerre pour un pays est une raison d'y réclamer des droits - et c'est pourquoi l'histoire du service militaire est inséparable de l'histoire de la **citoyenneté**.
+Il existe un argument que les États entendent mal, et qui revient pourtant à chaque guerre : celui de ceux qui ont donné leur sang. Faire la guerre pour un pays est une raison d'y réclamer des droits - c'est pourquoi l'histoire du service militaire est inséparable de l'histoire de la **citoyenneté**.
 
 ## 1. Le service comme devoir du peuple
 
-Avant la conscription, la guerre est l'affaire de professionnels et de mercenaires. La **levée en masse** de 1793 change la nature du problème : la défense devient le devoir de tous, et le soldat devient un citoyen en arme ([Wikipédia](https://en.wikipedia.org/wiki/Lev%C3%A9e_en_masse)). Le service obligatoire lie alors trois choses : l'appartenance à la nation, l'obéissance à l'État, et l'accès aux droits.
+Avant la conscription, la guerre est l'affaire de professionnels et de mercenaires. La **levée en masse** de 1793 change la nature du problème : la défense devient le devoir de tous, tandis que le soldat devient un citoyen en arme ([Wikipédia](https://en.wikipedia.org/wiki/Lev%C3%A9e_en_masse)). Le service obligatoire lie alors trois choses : l'appartenance à la nation, l'obéissance à l'État, l'accès aux droits.
 
-Les systèmes qui se mettent en place au XIX<span>ᵉ</span> et au XX<span>ᵉ</span> siècle en héritent : [conscription](https://en.wikipedia.org/wiki/Conscription) universelle sur le papier, [service militaire](https://en.wikipedia.org/wiki/Military_service) comme étape de la vie, et souvent comme institution d'éducation nationale, d'alphabétisation et d'apprentissage du français ou de la langue officielle. L'école et la caserne ont fait le même travail d'unification.
+Les systèmes qui se mettent en place au XIX<span>ᵉ</span> et au XX<span>ᵉ</span> siècle en héritent : [conscription](https://en.wikipedia.org/wiki/Conscription) universelle sur le papier, [service militaire](https://en.wikipedia.org/wiki/Military_service) comme étape de la vie, et souvent comme institution d'éducation nationale, d'alphabétisation et d'apprentissage du français ou de la langue officielle. L'école, la caserne ont fait le même travail d'unification.
 
 ## 2. Un argument pour les droits
 
-La contrepartie est reconnaissable : les droits politiques des hommes se sont souvent élargis par le service. Réclamer le vote pour ceux qui portent les armes est une revendication ancienne, et l'expérience combattante a produit des effets concrets sur les droits sociaux - pensions, soins, réinsertion.
+La contrepartie est reconnaissable : les droits politiques des hommes se sont souvent élargis par le service. Réclamer le vote pour ceux qui portent les armes est une revendication ancienne, tandis que l'expérience combattante a produit des effets concrets sur les droits sociaux - pensions, soins, réinsertion.
 
 Cela signifie aussi que l'exclusion du service est une exclusion de citoyenneté. Les deux se vérifient ensemble dans les archives : là où une catégorie de la population est jugée impropre à servir, elle est aussi privée des droits de la citoyenneté pleine, ou l'inverse. Nous décrivions ce mécanisme dans [notre note sur le recensement](/blog/recensement-compter-les-gens-pouvoir) : la classification administrative décide des droits.
 
