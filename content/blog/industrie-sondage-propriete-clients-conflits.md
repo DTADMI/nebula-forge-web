@@ -3,7 +3,7 @@ id: industrie-sondage-propriete-clients-conflits
 order: 254
 title: "L'industrie du sondage : qui possède, qui achète, qui publie"
 titleEn: "The polling industry: who owns, who buys, who publishes"
-excerpt: "Un sondage n'est pas seulement une méthode : c'est un produit, fabriqué par une entreprise, payé par un client, publié par un média. En France, CSA appartient à Havas, OpinionWay à LVMH, et la loi encadre la notice sans encadrer la propriété. Ce que la transparence ne dit pas."
+excerpt: "Un sondage n'est pas seulement une méthode : c'est un produit, fabriqué par une entreprise, payé par un client, publié par un média. En France, CSA appartient à Havas, OpinionWay à LVMH ; la loi encadre la notice sans encadrer la propriété. Ce que la transparence ne dit pas."
 excerptEn: "A poll is not only a method: it is a product, made by a company, paid by a client, published by a media outlet. In France, CSA belongs to Havas, OpinionWay to LVMH, and the law regulates the notice without regulating ownership. What transparency does not say."
 category: Démocratie & Société
 date: 2026-11-26
@@ -17,7 +17,7 @@ Ce texte décrit l'industrie du sondage comme une **chaîne de production** : de
 
 ## 1. Ce que posséder un institut veut dire
 
-Un institut de sondage est une entreprise privée à but lucratif. Il vend des études à des clients : médias, partis, administrations, entreprises, fondations. Sa rentabilité dépend de la fidélité de ses clients, et sa réputation dépend de la qualité de ses mesures.
+Un institut de sondage est une entreprise privée à but lucratif. Il vend des études à des clients : médias, partis, administrations, entreprises, fondations. Sa rentabilité dépend de la fidélité de ses clients. Sa réputation dépend de la qualité de ses mesures.
 
 La propriété intervient à trois niveaux.
 
@@ -33,11 +33,11 @@ En France, le marché est concentré autour d'une dizaine d'instituts. Quatre ex
 
 **CSA et Havas.** CSA appartient à Havas, groupe de communication dont la famille Bolloré est l'actionnaire de contrôle. Havas était une filiale de Vivendi ; en décembre 2024, Vivendi s'est scindé en plusieurs entités, et Havas est devenue une société cotée séparée, toujours contrôlée par Bolloré. Cette structure signifie que CSA est adossé à un groupe qui possède aussi des médias et des agences de publicité.
 
-**OpinionWay et LVMH.** OpinionWay a été acquis en 2022 par le groupe Les Échos-Le Parisien, qui appartient à LVMH. L'institut est donc adossé à un groupe de presse et de luxe, et il travaille pour des clients variés, dont des médias du même groupe.
+**OpinionWay et LVMH.** OpinionWay a été acquis en 2022 par le groupe Les Échos-Le Parisien, qui appartient à LVMH. L'institut est donc adossé à un groupe de presse et de luxe. Il travaille pour des clients variés, dont des médias du même groupe.
 
-**Ifop.** L'Ifop est un institut historique, détenu par ses dirigeants et des investisseurs. Sa structure est moins médiatisée que celle de CSA ou d'OpinionWay, et elle illustre un cas fréquent : un institut indépendant de tout grand groupe, mais dépendant de ses contrats.
+**Ifop.** L'Ifop est un institut historique, détenu par ses dirigeants et des investisseurs. Sa structure est moins médiatisée que celle de CSA ou d'OpinionWay. Elle illustre un cas fréquent : un institut indépendant de tout grand groupe, mais dépendant de ses contrats.
 
-**Ipsos et Kantar.** Ipsos est coté à Euronext Paris, et Kantar appartient à un fonds d'investissement depuis sa sortie de WPP en 2019. Ces deux instituts sont des multinationales, avec des clients dans le monde entier, et leur taille les rend moins dépendants d'un client unique, mais plus dépendants de leurs marchés.
+**Ipsos et Kantar.** Ipsos est coté à Euronext Paris, et Kantar appartient à un fonds d'investissement depuis sa sortie de WPP en 2019. Ces deux instituts sont des multinationales, avec des clients dans le monde entier. Leur taille les rend moins dépendants d'un client unique, mais plus dépendants de leurs marchés.
 
 ## 3. Qui achète les sondages
 
@@ -57,13 +57,13 @@ Le conflit le plus important est celui qui existe entre **conseiller** et **mesu
 
 Le conseil est souvent plus rentable que le sondage : il crée une relation de long terme, il permet de facturer des prestations multiples, et il donne accès à des informations internes. Un institut qui vit de conseil a donc un intérêt à ne pas publier de chiffres défavorables à son client.
 
-Ce conflit n'est pas une faute. Il est structurel, et il devrait être déclaré. Or la notice légale française mentionne l'organisme, la méthode, l'échantillon, la marge et le commanditaire, mais **pas les autres clients de l'institut**.
+Ce conflit n'est pas une faute. Il est structurel. Il devrait être déclaré. Or la notice légale française mentionne l'organisme, la méthode, l'échantillon, la marge et le commanditaire, mais **pas les autres clients de l'institut**.
 
 ## 5. Le cas du *Journal du dimanche*
 
-En janvier 2026, le *Journal du dimanche* publie son classement annuel des personnalités préférées des Français, réalisé par CSA. Le classement place plusieurs figures de droite et d'extrême droite très haut, et le commentaire conclut que « la France penche fortement à droite ».
+En janvier 2026, le *Journal du dimanche* publie son classement annuel des personnalités préférées des Français, réalisé par CSA. Le classement place plusieurs figures de droite et d'extrême droite très haut. Le commentaire conclut que « la France penche fortement à droite ».
 
-Deux choses comptent. D'abord, la liste des personnalités proposées est décidée en amont par le journal et par l'institut : sur 24 noms, quatre sont de gauche. Ensuite, le journal et l'institut appartiennent au même groupe, Havas pour l'institut, Vivendi puis Havas pour le journal.
+Deux choses comptent. D'abord, la liste des personnalités proposées est décidée en amont par le journal et par l'institut : sur 24 noms, quatre sont de gauche. Ensuite, le journal et l'institut appartiennent au même groupe : Havas pour l'institut, Vivendi puis Havas pour le journal.
 
 Le résultat n'est pas nécessairement faux. Mais la **chaîne** est complète : un propriétaire, un média, un institut, une liste de réponses, un commentaire. Et rien dans la publication ne dit que cette chaîne existe.
 
@@ -71,9 +71,9 @@ Le résultat n'est pas nécessairement faux. Mais la **chaîne** est complète :
 
 La France a une loi, la loi du 19 juillet 1977, et une Commission des sondages. La loi impose une notice qui mentionne l'organisme, la méthode, la taille de l'échantillon, la marge d'erreur et le commanditaire. Elle interdit la publication la veille et le jour du scrutin.
 
-Le Canada a une autre règle : la Loi électorale interdit de transmettre les résultats d'un sondage le jour du vote avant la fermeture des bureaux, et impose la divulgation du commanditaire et de la méthode. L'AAPOR a une initiative de transparence, et l'ESOMAR un code international.
+Le Canada a une autre règle : la Loi électorale interdit de transmettre les résultats d'un sondage le jour du vote avant la fermeture des bureaux, et impose la divulgation du commanditaire et de la méthode. L'AAPOR a une initiative de transparence ; l'ESOMAR, un code international.
 
-Ces règles sont utiles, et elles ne couvrent pas :
+Ces règles sont utiles. Elles ne couvrent pas :
 
 - **la propriété** de l'institut et ses actionnaires ;
 - **les autres clients** de l'institut, et les conflits d'intérêts ;
@@ -95,13 +95,13 @@ La transparence porte sur le **produit**, pas sur la **chaîne**. C'est pourquoi
 
 ## 8. Ce que ce texte ne résout pas
 
-Ce texte ne prétend pas que la propriété détermine les résultats : un institut détenu par un groupe de droite peut produire des chiffres favorables à la gauche, et l'inverse est vrai. Il ne dit pas non plus que tous les instituts sont en conflit : beaucoup travaillent pour des clients divers et publient leurs méthodes.
+Ce texte ne prétend pas que la propriété détermine les résultats : un institut détenu par un groupe de droite peut produire des chiffres favorables à la gauche ; l'inverse est vrai. Il ne dit pas non plus que tous les instituts sont en conflit : beaucoup travaillent pour des clients divers et publient leurs méthodes.
 
-Il laisse une question ouverte, et elle est plus intéressante que la réponse. Pourquoi la transparence s'arrête-t-elle au produit, et pas à la chaîne ? La réponse n'est pas technique. Elle est politique : demander qui possède et qui paie, c'est demander qui a intérêt à ce que le chiffre existe, et cette question dérange plus que la marge d'erreur.
+Il laisse une question ouverte. Elle est plus intéressante que la réponse. Pourquoi la transparence s'arrête-t-elle au produit, et pas à la chaîne ? La réponse n'est pas technique. Elle est politique : demander qui possède et qui paie, c'est demander qui a intérêt à ce que le chiffre existe. Cette question dérange plus que la marge d'erreur.
 
 ## Explorez dans le simulateur
 
-Une industrie qui produit des chiffres sur l'opinion peut être évaluée comme toute industrie : par ses flux. Le [simulateur fédéral](/simulateur-federal) permet de tester ce qu'une politique changerait aux revenus, et le [simulateur municipal](/simulateur-municipal) reprend la question à l'échelle d'une ville. Le [catalogue des vices de sondage](/blog/catalogue-vices-sondages) donne la liste de contrôle, et [Le problème des sondages](/blog/probleme-sondages-elections) décrit le mécanisme général.
+Une industrie qui produit des chiffres sur l'opinion peut être évaluée comme toute industrie : par ses flux. Le [simulateur fédéral](/simulateur-federal) permet de tester ce qu'une politique changerait aux revenus ; le [simulateur municipal](/simulateur-municipal) reprend la question à l'échelle d'une ville. Le [catalogue des vices de sondage](/blog/catalogue-vices-sondages) donne la liste de contrôle, et [Le problème des sondages](/blog/probleme-sondages-elections) décrit le mécanisme général.
 
 > **Approfondir** : [Le problème des sondages](/blog/probleme-sondages-elections) pour la méthode, et [Le catalogue des vices](/blog/catalogue-vices-sondages) pour la liste de contrôle.
 

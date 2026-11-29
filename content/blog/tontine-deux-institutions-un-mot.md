@@ -3,7 +3,7 @@ id: tontine-deux-institutions-un-mot
 order: 203
 title: "La tontine : deux institutions sous un seul mot"
 titleEn: "The tontine: two institutions under one word"
-excerpt: "Un même mot désigne deux mécanismes opposés. La tontine de mortalité, née des emprunts d'État du 17e siècle, verse des intérêts aux survivants : ma part augmente quand vous mourez, et le capital n'est jamais remboursé. La tontine rotative, celle d'Afrique de l'Ouest et des Antilles, fait circuler une cagnotte à tour de rôle : personne ne meurt, personne ne paie d'intérêt, et la seule chose redistribuée est le temps. Dans les deux cas, aucune règle ne tient sans quelqu'un pour l'appliquer."
+excerpt: "Un même mot désigne deux mécanismes opposés. La tontine de mortalité, née des emprunts d'État du 17e siècle, verse des intérêts aux survivants : ma part augmente quand vous mourez. Le capital n'est jamais remboursé. La tontine rotative, celle d'Afrique de l'Ouest et des Antilles, fait circuler une cagnotte à tour de rôle : personne ne meurt, personne ne paie d'intérêt ; la seule chose redistribuée est le temps. Dans les deux cas, aucune règle ne tient sans quelqu'un pour l'appliquer."
 excerptEn: "One word covers two opposite mechanisms. The mortality tontine, born of 17th-century state loans, pays interest to survivors: my share grows when you die, and the capital is never repaid. The rotating tontine, the one of West Africa and the Caribbean, circulates a pot in turn: nobody dies, nobody pays interest, and the only thing redistributed is time. In both cases, no rule holds without someone to enforce it."
 category: Économie politique
 date: 2026-10-28
@@ -15,11 +15,11 @@ Un seul mot, deux montages que tout oppose, et un troisième qui n'a rien à voi
 
 ## 1. Trois choses, un mot
 
-**La tontine de mortalité**, la plus ancienne : des souscripteurs placent un capital, touchent des intérêts, et la part de chaque défunt est redistribuée entre les survivants. C'est une rente viagère **mutualisée**, où la mort des autres finance la survie des uns.
+**La tontine de mortalité**, la plus ancienne : des souscripteurs placent un capital, touchent des intérêts ; la part de chaque défunt est redistribuée entre les survivants. C'est une rente viagère **mutualisée**, où la mort des autres finance la survie des uns.
 
-**La tontine rotative**, la plus répandue aujourd'hui : un groupe cotise à intervalles fixes et chacun encaisse la cagnotte à son tour. Personne ne meurt, personne ne touche d'intérêt, et le montant reste strictement le même.
+**La tontine rotative**, la plus répandue aujourd'hui : un groupe cotise à intervalles fixes et chacun encaisse la cagnotte à son tour. Personne ne meurt, personne ne touche d'intérêt ; le montant reste strictement le même.
 
-**La clause d'accroissement** ou pacte tontinier, en droit immobilier : plusieurs personnes achètent un bien ensemble, et le dernier survivant en devient seul propriétaire.
+**La clause d'accroissement** ou pacte tontinier, en droit immobilier : plusieurs personnes achètent un bien ensemble. Le dernier survivant en devient seul propriétaire.
 
 Deux de ces montages reposent sur la mort ; le second n'en fait rien. Deux reposent sur un capital placé ; le second n'en a pas. Voilà pourquoi il faut les traiter séparément.
 
@@ -33,13 +33,13 @@ Comme les plus jeunes vivent plus longtemps, les tontines du 17e et du 18e sièc
 
 ## 3. L'erreur qui l'a tuée
 
-L'histoire des tontines d'État se lit comme une leçon d'arithmétique, et elle est documentée.
+L'histoire des tontines d'État se lit comme une leçon d'arithmétique. Elle est documentée.
 
 En France, le premier emprunt tontinier véritable est créé en 1689 pour financer la guerre, avec quatorze classes d'âge et des rentes allant d'environ 5 % à 12,5 % selon la classe. Le résultat est un **échec de souscription** : environ 5 900 personnes souscrivent, un peu plus de 12 000 parts sur les 65 000 prévues, soit à peu près 18 % du montant espéré. Détail intéressant : les souscripteurs venaient de toutes les couches de la société, y compris des domestiques.
 
 Dix emprunts tontiniers suivent jusqu'en 1759, puis la pratique est **interdite en 1770** pour une raison qui n'a rien de moral : elle coûtait trop cher. Le raisonnement est instructif. Dans un emprunt viager ordinaire, la charge de l'emprunteur s'allège progressivement, chaque décès éteignant une rente. Dans une tontine, la charge s'allège seulement quand **toute une classe** est éteinte, et il a fallu plus de quatre-vingt-onze ans pour éteindre la dernière classe de l'emprunt de 1689.
 
-Autrement dit, l'État a pris un engagement dont les organisateurs avaient sous-estimé la durée : la tontine est un instrument où l'emprunteur **parie contre la vie de ses créanciers**, et ce pari se perd souvent.
+Autrement dit, l'État a pris un engagement dont les organisateurs avaient sous-estimé la durée : la tontine est un instrument où l'emprunteur **parie contre la vie de ses créanciers**. Ce pari se perd souvent.
 
 ## 4. Le jeu des souscripteurs, et le mythe du dernier survivant
 
@@ -53,13 +53,13 @@ C'est le sens le plus vivant aujourd'hui, et probablement celui que connaît la 
 
 Le mot existe partout, sous des noms différents : *tandas* et *cundinas* en Amérique latine, *susus* en Afrique de l'Ouest et dans les Caraïbes, *pardner* aux Antilles, *stokvel* en Afrique du Sud, *chamas* en Afrique de l'Est, *njangi* au Cameroun, *hui* dans les communautés chinoises, *arisan* en Indonésie, *gam'eya* en Égypte, *gye* en Corée, *chit funds* et *committees* en Inde. L'économiste qui l'a étudié en a donné une formule restée célèbre : la banque du pauvre, où l'argent ne reste pas oisif mais change rapidement de mains.
 
-Le mécanisme mérite d'être compris précisément, parce qu'il est différent de celui de la caisse d'épargne. **Il n'y a pas d'intérêt** : le total versé est exactement le total reçu. Ce qui est redistribué, ce n'est pas un rendement, c'est le **temps**. Celui qui encaisse au premier tour reçoit d'avance l'argent que les autres n'ont pas encore versé : il obtient donc un **crédit sans intérêt** financé par le groupe, et c'est lui qui gagne le plus. Celui qui encaisse au dernier tour finance les autres pendant toute la durée : c'est lui qui perd le plus, même s'il récupère son dû.
+Le mécanisme mérite d'être compris précisément, parce qu'il est différent de celui de la caisse d'épargne. **Il n'y a pas d'intérêt** : le total versé est exactement le total reçu. Ce qui est redistribué, ce n'est pas un rendement, c'est le **temps**. Celui qui encaisse au premier tour reçoit d'avance l'argent que les autres n'ont pas encore versé : il obtient donc un **crédit sans intérêt** financé par le groupe. C'est lui qui gagne le plus. Celui qui encaisse au dernier tour finance les autres pendant toute la durée : c'est lui qui perd le plus, même s'il récupère son dû.
 
 De là trois limites, qu'il faut énoncer sans romantiser l'informel.
 
 **La régularité exigée.** Le dispositif suppose une capacité à verser à échéance fixe. Il exclut donc les revenus irréguliers, et souvent les plus modestes - ceux pour qui il a été inventé.
 
-**La garantie, qui est sociale et non juridique.** Ce qui tient le groupe, c'est la réputation et la crainte de l'exclusion. C'est une garantie réelle, et elle disparaît avec la mobilité : dans un quartier stable, elle fonctionne ; dans une population qui déménage, elle s'affaiblit.
+**La garantie, qui est sociale et non juridique.** Ce qui tient le groupe, c'est la réputation et la crainte de l'exclusion. C'est une garantie réelle. Elle disparaît avec la mobilité : dans un quartier stable, elle fonctionne ; dans une population qui déménage, elle s'affaiblit.
 
 **L'absence de registre.** Quand un participant cesse de cotiser après avoir encaissé son tour, ou quand celui qui conserve les fonds ne les rend pas, il n'existe ni écriture opposable, ni recours. Un défaut devient alors une perte sèche pour tout le monde, ce qui explique la prudence des groupes et leurs critères d'admission sévères.
 
@@ -89,11 +89,11 @@ Ce retour pose une question qu'il faut poser sans détour : mutualiser la longé
 
 > **Approfondir : la mort d'autrui comme ressource**
 >
-> Le mécanisme de la tontine de mortalité est d'une franchise totale, et c'est ce qui la rend utile à penser. Dans une assurance, la collectivité paie un **sinistre** : un bien est détruit, une personne meurt trop tôt, et le capital sert à réparer une perte. Dans une tontine, la collectivité paie parce qu'un membre a **cessé d'avoir besoin de l'argent**. Ce n'est pas une perte qui est couverte, c'est une absence qui est redistribuée. Il n'y a rien d'immoral dans ce mécanisme - c'est la même logique que toute rente viagère mutualisée, et elle est incontournable dès qu'on veut garantir un revenu tant qu'on vit -, mais il faut en tirer la conséquence : un dispositif qui récompense la survie fait de la longévité un **capital**, et il transfère un revenu en fonction d'un événement sur lequel personne n'a de prise. La version rotative fait exactement l'inverse, et c'est frappant. Elle ne redistribue ni la mort ni l'intérêt : elle redistribue le **temps**. Celui qui encaisse au premier tour obtient un crédit gratuit, et le groupe, collectivement, consent un prêt sans intérêt à son membre le plus pressé. Aucune des deux versions ne tient sans quelqu'un pour appliquer la règle, et c'est le point qui les rattache au fil conducteur de ce chantier. Pour la tontine d'État, ce quelqu'un est le Trésor, qui peut payer pendant quatre-vingt-onze ans ou faire faillite en 1770. Pour la tontine rotative, c'est le groupe, dont la sanction est l'exclusion. Pour la clause d'accroissement, c'est le notaire et le juge. Autrement dit, la même forme associative change complètement de nature selon **qui garantit** : un État, une réputation ou un acte authentique. Et dans les trois cas, la question de la sortie est la question décisive : peut-on partir sans tout perdre ? Un État peut interdire le produit, comme en 1770 ; un groupe peut exclure ; un coacquéreur peut rester enfermé dans un bien dont il ne peut pas sortir sans l'accord des autres. Une institution collective se juge donc moins à son principe qu'à ses conditions de sortie, exactement comme nous l'avons vu pour les zones franches dans [notre note sur les zones où la règle s'assouplit](/blog/zones-franches-regle-assouplie).
+> Le mécanisme de la tontine de mortalité est d'une franchise totale, et c'est ce qui la rend utile à penser. Dans une assurance, la collectivité paie un **sinistre** : un bien est détruit, une personne meurt trop tôt, et le capital sert à réparer une perte. Dans une tontine, la collectivité paie parce qu'un membre a **cessé d'avoir besoin de l'argent**. Ce n'est pas une perte qui est couverte, c'est une absence qui est redistribuée. Il n'y a rien d'immoral dans ce mécanisme - c'est la même logique que toute rente viagère mutualisée. Elle est incontournable dès qu'on veut garantir un revenu tant qu'on vit -, mais il faut en tirer la conséquence : un dispositif qui récompense la survie fait de la longévité un **capital**, et il transfère un revenu en fonction d'un événement sur lequel personne n'a de prise. La version rotative fait exactement l'inverse, et c'est frappant. Elle ne redistribue ni la mort ni l'intérêt : elle redistribue le **temps**. Celui qui encaisse au premier tour obtient un crédit gratuit, et le groupe, collectivement, consent un prêt sans intérêt à son membre le plus pressé. Aucune des deux versions ne tient sans quelqu'un pour appliquer la règle. C'est le point qui les rattache au fil conducteur de ce chantier. Pour la tontine d'État, ce quelqu'un est le Trésor, qui peut payer pendant quatre-vingt-onze ans ou faire faillite en 1770. Pour la tontine rotative, c'est le groupe, dont la sanction est l'exclusion. Pour la clause d'accroissement, c'est le notaire et le juge. Autrement dit, la même forme associative change complètement de nature selon **qui garantit** : un État, une réputation ou un acte authentique. Et dans les trois cas, la question de la sortie est la question décisive : peut-on partir sans tout perdre ? Un État peut interdire le produit, comme en 1770 ; un groupe peut exclure ; un coacquéreur peut rester enfermé dans un bien dont il ne peut pas sortir sans l'accord des autres. Une institution collective se juge donc moins à son principe qu'à ses conditions de sortie, exactement comme nous l'avons vu pour les zones franches dans [notre note sur les zones où la règle s'assouplit](/blog/zones-franches-regle-assouplie).
 
 ## Explorez dans le simulateur
 
-Taux de rente, table de mortalité, ordre de tirage, fréquence des cotisations : ce sont des paramètres, et ils se modélisent. Notre [simulateur fédéral](/simulateur-federal) montre ce que chaque hypothèse change dans le revenu réel des participants, plutôt que de discuter du principe.
+Taux de rente, table de mortalité, ordre de tirage, fréquence des cotisations : ce sont des paramètres. Ils se modélisent. Notre [simulateur fédéral](/simulateur-federal) montre ce que chaque hypothèse change dans le revenu réel des participants, plutôt que de discuter du principe.
 
 > **Pour aller plus loin**
 >
