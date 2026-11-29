@@ -39,7 +39,7 @@ That is exactly what the CSN-affiliated union dossier on the Carney government d
 
 ## What the right would do, and what it does not say
 
-It would be dishonest to treat the right and the centre as equivalent. They are not; the gap concerns speed and depth.
+It would be dishonest to treat the right and the centre as equivalent. They are not: the gap concerns speed and depth.
 
 On the same files, a Conservative majority would go further: wider back-to-work powers, deeper cuts in the public service, more privatisations, weaker environmental standards. That is not a prediction, it is a reading of what the party votes and proposes when texts exist.
 

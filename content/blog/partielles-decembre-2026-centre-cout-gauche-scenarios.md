@@ -1,9 +1,9 @@
 ---
 id: partielles-decembre-2026-centre-cout-gauche-scenarios
 order: 213
-title: "Les partielles du 7 décembre : ce que le centre coûte ; ce que la gauche changerait"
+title: "Les partielles du 7 décembre : ce que le centre coûte, puis ce que la gauche changerait"
 titleEn: "The December 7 by-elections: what the centre costs, and what the left would change"
-excerpt: "Trois sièges se jouent le 7 décembre 2026 au Québec ; le gouvernement libéral a déjà voté. Loi C-39 sur le retour au travail, C-30 sur les pesticides, privatisation de quatre aéroports dont Montréal, budget d'austérité : ce n'est pas un programme caché, c'est un bilan. Voici ce que chaque scénario coûterait, et pourquoi « ni gauche ni droite » est le choix le plus cher de tous."
+excerpt: "Trois sièges se jouent le 7 décembre 2026 au Québec, où le gouvernement libéral a déjà voté. Loi C-39 sur le retour au travail, C-30 sur les pesticides, privatisation de quatre aéroports dont Montréal, budget d'austérité : ce n'est pas un programme caché, c'est un bilan. Voici ce que chaque scénario coûterait, et pourquoi « ni gauche ni droite » est le choix le plus cher de tous."
 excerptEn: "Three seats are at stake on 7 December 2026 in Quebec, and the Liberal government has already voted. Bill C-39 on back-to-work orders, C-30 on pesticides, privatisation of four airports including Montreal, an austerity budget: this is not a hidden agenda, it is a record. Here is what each scenario would cost, and why 'neither left nor right' is the most expensive choice of all."
 category: Démocratie & Société
 date: 2026-11-13
@@ -11,9 +11,9 @@ status: published
 slug: partielles-decembre-2026-centre-cout-gauche-scenarios
 ---
 
-Le 7 décembre 2026, trois circonscriptions québécoises votent : Laurier–Sainte-Marie, Rosemont–La Petite-Patrie et Saint-Hyacinthe–Bagot–Acton. Trois partielles, dans un Parlement où le gouvernement dispose déjà de sa majorité ; l'on pourrait donc conclure que rien ne se joue.
+Le 7 décembre 2026, trois circonscriptions québécoises votent : Laurier–Sainte-Marie, Rosemont–La Petite-Patrie et Saint-Hyacinthe–Bagot–Acton. Trois partielles, dans un Parlement où le gouvernement dispose déjà de sa majorité : l'on pourrait donc conclure que rien ne se joue.
 
-Ce serait une erreur de calcul ; c'est le calcul que cet article veut défaire. Une partielle ne change pas un gouvernement ; elle dit ce qu'un gouvernement peut se permettre. Chaque siège accordé au centre est un signal envoyé à l'exécutif : ce qu'il a fait depuis un an ne coûte rien. Chaque siège refusé est un prix. Et le prix, ici, n'est pas symbolique : il porte sur le droit de grève, sur les pesticides dans l'assiette et sur la propriété des aéroports.
+Ce serait une erreur de calcul : c'est le calcul que cet article veut défaire. Une partielle ne change pas un gouvernement, mais elle dit ce qu'un gouvernement peut se permettre. Chaque siège accordé au centre est un signal envoyé à l'exécutif : ce qu'il a fait depuis un an ne coûte rien. Chaque siège refusé est un prix. Et le prix, ici, n'est pas symbolique : il porte sur le droit de grève, sur les pesticides dans l'assiette et sur la propriété des aéroports.
 
 ## Ce que le gouvernement a fait, acte par acte
 
@@ -21,7 +21,7 @@ Il faut partir du bilan, parce que c'est là que se trouve l'argument. Le gouver
 
 **Le droit de grève.** La loi C-39 donne au gouvernement le pouvoir de faire reprendre le travail dans certains conflits, au nom de « l'intérêt national ». Le raisonnement syndical est simple et il n'a pas été réfuté : pourquoi un employeur négocierait-il sérieusement s'il peut compter sur l'État pour mettre fin à la grève ? Ce n'est pas une atteinte abstraite au droit de grève, c'est la destruction du rapport de force qui donne son sens à la négociation.
 
-**Les pesticides.** La loi C-30 permet d'autoriser certains pesticides même lorsque leurs risques environnementaux sont jugés inacceptables. Le geste est discret ; il est structurel : ce n'est pas un pesticide qui est autorisé, c'est la **possibilité** d'ignorer une conclusion scientifique.
+**Les pesticides.** La loi C-30 permet d'autoriser certains pesticides même lorsque leurs risques environnementaux sont jugés inacceptables. Le geste est discret, mais il est structurel : ce n'est pas un pesticide qui est autorisé, c'est la **possibilité** d'ignorer une conclusion scientifique.
 
 **Les aéroports.** Le gouvernement propose de confier l'exploitation de quatre grands aéroports canadiens, dont Montréal-Trudeau, à des investisseurs privés. L'argument de vente est l'investissement ; l'argument de risque est que la recherche de profit passe avant le service, et que la facture arrive sur le billet.
 
@@ -31,13 +31,13 @@ Une remarque de méthode avant d'aller plus loin : ces quatre dossiers ne sont p
 
 ## « Ni gauche ni droite » : la position qui coûte le plus cher
 
-Le centre se présente comme le choix de la raison : ni l'aventure, ni la réaction, mais la gestion. C'est une position confortable à énoncer ; c'est la plus coûteuse à pratiquer, pour une raison qu'on peut démontrer.
+Le centre se présente comme le choix de la raison : ni l'aventure, ni la réaction, mais la gestion. C'est une position confortable à énoncer, mais c'est la plus coûteuse à pratiquer, pour une raison qu'on peut démontrer.
 
 Un gouvernement de centre gouverne avec deux électorats qu'il ne peut pas satisfaire en même temps. Pour garder les électeurs progressistes, il tient un discours de transition et de services publics. Pour garder les électeurs d'affaires et les marchés, il comprime, il privatise et il légifère contre les grèves. Le résultat n'est pas un compromis : c'est **une séquence**, où les mesures coûteuses passent après l'élection et où la rhétorique progressiste sert à amortir la réaction.
 
 C'est exactement ce que décrit le dossier du SCFP sur le gouvernement Carney : un bilan présenté comme « pas désastreux » et une conclusion claire, « il ne mérite pas d'être récompensé avec plus de sièges ». On peut trouver la formule partisane ; il faut surtout regarder la liste qui l'accompagne, parce qu'elle est factuelle.
 
-## Ce que la droite ferait ; ce qu'elle ne dit pas
+## Ce que la droite ferait, puis ce qu'elle ne dit pas
 
 Il serait malhonnête de traiter la droite et le centre comme équivalents. Ils ne le sont pas ; l'écart porte sur la vitesse et sur la profondeur.
 
@@ -45,7 +45,7 @@ Sur les mêmes dossiers, une majorité conservatrice irait plus loin : élargiss
 
 Il faut ajouter ce que la droite ne dit pas, et qui est le vrai sujet : **elle n'a pas de réponse au problème qui produit la colère qu'elle récolte**. Le coût du logement, la précarité du travail, la dépendance aux ressources : sur ces trois questions, son programme est celui du centre, en plus rapide. Un vote de protestation à droite ne punit pas le centre ; il lui montre qu'il peut aller plus vite.
 
-## Ce que la gauche propose ; ce que ça change
+## Ce que la gauche propose, puis ce que ça change
 
 La gauche radicale, au fédéral, ce n'est pas un parti : c'est un ensemble de positions portées par le NPD, le Bloc québécois sur des dossiers précis ; les Verts sur d'autres, avec des divergences réelles qu'il faut nommer plutôt que masquer.
 
@@ -55,7 +55,7 @@ Ce que cela change concrètement ; c'est la question du lecteur : un siège d'op
 
 Il y a une quatrième chose, moins dite : un siège d'opposition **empêche l'unanimité**. Un Parlement où tous les partis représentés approuvent une loi sur le retour au travail produit un consentement ; un Parlement où une voix dit non produit un débat ; un débat laisse des traces.
 
-## Le vote utile : le calcul qu'on nous vend ; le calcul réel
+## Le vote utile : le calcul qu'on nous vend, puis le calcul réel
 
 C'est ici que se joue la décision ; il faut démonter deux raisonnements.
 
@@ -65,7 +65,7 @@ C'est ici que se joue la décision ; il faut démonter deux raisonnements.
 
 Le calcul réel a trois termes ; il est simple : ce que je gagne si mon candidat passe, ce que je perds si le pire passe ; ce que j'envoie comme information. Le vote n'est pas seulement un instrument de sélection : c'est un **message daté** ; le 7 décembre, le message porte sur des actes.
 
-## Quatre scénarios ; leur facture
+## Quatre scénarios, puis leur facture
 
 | Scénario | Ce qui arrive | La facture |
 | --- | --- | --- |

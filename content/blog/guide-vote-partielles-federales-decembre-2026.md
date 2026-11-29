@@ -3,7 +3,7 @@ id: guide-vote-partielles-federales-decembre-2026
 order: 239
 title: "Guide de vote : les partielles fédérales du 7 décembre 2026"
 titleEn: "Voting guide: the federal by-elections of 7 December 2026"
-excerpt: "Trois circonscriptions, six partis, cinq critères et une recommandation assumée. Ce que chaque parti a voté, qui il représente, ce qu'il peut réellement faire ; ce que nous changerions au programme du NPD."
+excerpt: "Trois circonscriptions, six partis, cinq critères et une recommandation assumée. Ce que chaque parti a voté, qui il représente, ce qu'il peut réellement faire, ainsi que ce que nous changerions au programme du NPD."
 excerptEn: "Three ridings, six parties, five criteria and an avowed recommendation. What each party voted, whom it represents, what it can actually do, and what we would change in the left's programmes."
 category: Démocratie & Société
 date: 2026-11-26
@@ -15,7 +15,7 @@ Le 7 décembre 2026, trois circonscriptions québécoises votent : Laurier–Sai
 
 Ce guide compare les partis et les circonscriptions. Il ne remplace pas la [note sur le bilan du gouvernement](/blog/partielles-decembre-2026-centre-cout-gauche-scenarios), qui détaille les actes (l'[ordonnance du CIRB](https://www.cbc.ca/news/politics/cirb-decision-railway-dispute-1.7304194 "Conseil canadien des relations industrielles, ordonnance de retour au travail des cheminots, août 2024") qui a forcé le retour au travail des cheminots, la [loi C-30](https://www.parl.ca/legisinfo/fr/projet-de-loi/45-1/c-30 "Loi C-30 (45-1), mesures budgétaires et autorisation de pesticides") sur les pesticides, la privatisation de quatre aéroports, le budget d'austérité). Il ne prédit pas de résultat. Il ne nomme pas de candidat·e, parce que la liste officielle relève d'Élections Canada et qu'inventer un nom serait une faute.
 
-## 1. Ce que ce guide fait ; ce qu'il ne fait pas
+## 1. Ce que ce guide fait, ainsi que ce qu'il ne fait pas
 
 Il fait trois choses. Il décrit les trois circonscriptions et leurs électorats. Il compare six partis sur cinq critères vérifiables. Il termine par une recommandation assumée, avec ses limites et ce que nous changerions au programme du NPD.
 
@@ -23,23 +23,23 @@ Il ne fait pas trois choses. Il ne donne pas de chiffres de sondage inventés. I
 
 ## 2. Trois circonscriptions, trois électorats
 
-Les trois circonscriptions ne se ressemblent pas ; un programme qui parle à l'une ne parle pas forcément à l'autre.
+Les trois circonscriptions ne se ressemblent pas : un programme qui parle à l'une ne parle pas forcément à l'autre.
 
 **Laurier–Sainte-Marie** couvre le centre-ville de Montréal et des quartiers adjacents. Le profil est urbain, jeune, diplômé, avec une forte proportion de locataires et une population LGBTQ+ visible. Les enjeux qui y montent sont le logement, l'itinérance, le transport collectif et les services de proximité. C'est un terrain où la gauche sociale et la gauche culturelle se superposent, et où le vote vert peut être significatif.
 
 **Rosemont–La Petite-Patrie** est un ensemble de quartiers populaires et de classes moyennes, avec des familles, des syndiqués et un tissu associatif dense. Le logement, les garderies, l'emploi et les transports y sont les enjeux dominants. C'est un terrain de bataille entre le NPD et le Bloc québécois, avec un PLC qui peut y prendre des voix de centre gauche.
 
-**Saint-Hyacinthe–Bagot–Acton** est semi-rural et agricole, avec de l'agroalimentaire et de l'industrie manufacturière. Les enjeux sont les pesticides, le revenu agricole, l'emploi et le transport. La [loi C-30](https://www.parl.ca/legisinfo/fr/projet-de-loi/45-1/c-30 "Loi C-30 (45-1), mesures budgétaires et autorisation de pesticides") y a une résonance directe ; c'est la circonscription où le vote agricole et le vote ouvrier peuvent se croiser.
+**Saint-Hyacinthe–Bagot–Acton** est semi-rural et agricole, avec de l'agroalimentaire et de l'industrie manufacturière. Les enjeux sont les pesticides, le revenu agricole, l'emploi et le transport. La [loi C-30](https://www.parl.ca/legisinfo/fr/projet-de-loi/45-1/c-30 "Loi C-30 (45-1), mesures budgétaires et autorisation de pesticides") y a une résonance directe : c'est la circonscription où le vote agricole et le vote ouvrier peuvent se croiser.
 
 Ces profils sont des descriptions générales, pas des mesures. Ils disent ce qui compte, pas ce que les gens penseront.
 
 ## 3. Cinq critères pour lire un parti
 
-Un parti se juge sur cinq choses ; l'ordre compte.
+Un parti se juge sur cinq choses, mais l'ordre compte.
 
 **Ce qu'il a voté.** C'est le critère le plus fiable, parce qu'un vote est daté et public. Un parti qui dit défendre les travailleurs et qui vote une loi de retour au travail a un problème de crédibilité, pas de communication.
 
-**Ce qu'il propose.** Une plateforme est un engagement ; il faut la lire en cherchant les mesures chiffrées, les délais et les sources de financement.
+**Ce qu'il propose.** Une plateforme est un engagement, qu'il faut lire en cherchant les mesures chiffrées, les délais et les sources de financement.
 
 **Qui le finance.** Les dons, les prêts et les dépenses de campagne disent quels intérêts le parti fréquente.
 
@@ -49,7 +49,7 @@ Un parti se juge sur cinq choses ; l'ordre compte.
 
 ## 4. Le Parti libéral du Canada
 
-Le PLC est au pouvoir ; il a un bilan législatif.
+Le PLC est au pouvoir, avec un bilan législatif.
 
 La loi C-39 donne au gouvernement le pouvoir de forcer la reprise du travail dans certains conflits. La loi C-30 permet d'autoriser des pesticides dont les risques sont jugés inacceptables. Le gouvernement propose de confier l'exploitation de quatre grands aéroports, dont Montréal-Trudeau, à des investisseurs privés. Le budget de 2026 a été présenté comme « à la fois d'austérité et d'investissement » ; il a réduit les effectifs de la fonction publique.
 
@@ -107,7 +107,7 @@ Les autres formations, y compris les partis marginaux, n'ont pas de chances sér
 | PPC | Protestation | Immigration, liberté | Affaiblir le PCC localement |
 
 
-## 9. Les trois circonscriptions ; ce que chaque vote fait
+## 9. Les trois circonscriptions : ce que chaque vote fait
 
 **Laurier–Sainte-Marie.** Le terrain est progressiste ; la lutte se joue entre le PLC, le NPD et le Bloc, avec un vote vert possible. Un vote NPD envoie un message sur le logement et les services ; un vote libéral approuve le bilan ; un vote bloquiste renforce une voix québécoise d'opposition.
 
@@ -133,7 +133,7 @@ Le guide ne nomme pas les candidat·e·s, parce que la liste officielle est publ
 
 **Leurs réponses aux questions.** Une question précise sur C-30, sur le logement ou sur le droit de grève vaut mieux qu'un slogan.
 
-## 11. Notre recommandation : le NPD ; ce que nous y changerions
+## 11. Notre recommandation : le NPD, puis ce que nous y changerions
 
 Nous recommandons de voter pour le **NPD**. Pas « la gauche » en général : le NPD, parce que c'est le parti dont le programme fédéral est le plus à gauche, et parce que c'est le seul qui porte l'ensemble suivant dans un même texte.
 
