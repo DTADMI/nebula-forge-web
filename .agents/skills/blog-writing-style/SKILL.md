@@ -225,6 +225,12 @@ A signal: a sentence of **fewer than eight words** that starts with a demonstrat
 `This`, `It`, `They`) and shares its main noun with the previous sentence. Read it as a defect, not as a rhythm. The list
 is in `scripts/audit-blog-tics.mjs --micro`.
 
+**In fiction, the short line is a beat, not automatically a defect.** A line of dialogue, a character's maxim, a two-word
+refusal, a deliberate negative (`It is not a warrant.`) carry voice or information; the defect is **narration that repeats
+the subject to comment it** outside dialogue. The fiction guard (`scripts/check-fiction-micro.mjs`) counts the pairs and
+refuses a rise, but it is a **ratchet, not a quota**: the correction is editorial, with the scene in hand. The blog guard
+(`scripts/check-blog-micro.mjs`) is stricter because an explanatory note has no beat to justify the repetition.
+
 ## Voice and narration: tell it, do not only state it (NF-BLOG-005)
 
 A note made of maxims and bullet lists is **a report, not a text**. Before the evidence, the reader needs a **scene, a voice, and an arc**. The author's previous blog (archived at `docs/reference/ancien-blog-darnaryelfantaisie/`) demonstrates seven working registers; the full analysis is in `ANALYSE-STYLES.md` and the operational rules are here.

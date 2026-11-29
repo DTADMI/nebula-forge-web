@@ -121,6 +121,8 @@ export function microPairs(text) {
     const current = sentences[index];
     const previous = sentences[index - 1];
     if (current.split(/\s+/u).length > 8 || !DEMONSTRATIVE.test(current)) continue;
+    // Une replique ou une puce n'est pas une micro-conclusion de narration.
+    if (/[«»"]/u.test(current) || /^[-*]\s/u.test(current) || /[«»"]/u.test(previous)) continue;
     const before = contentWords(previous);
     const common = [...contentWords(current)].filter((word) => before.has(word));
     if (common.length > 0) pairs.push({ previous, current, common: common.slice(0, 4) });
