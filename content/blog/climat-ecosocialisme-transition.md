@@ -19,7 +19,7 @@ slug: climat-ecosocialisme-transition
 
 La crise climatique est la plus grande démonstration jamais faite de l'échec du marché. Le GIEC est clair : il faut couper les émissions vite et fort. Et pourtant, les émissions continuent d'augmenter, parce que le capital, lui, ne voit dans le climat qu'une chose : une nouvelle occasion de profit, les crédits carbone, les solutions vertes, que nous avons démontées dans [notre note sur les fausses solutions](/blog/fausses-solutions-verdissage-capitalisme-vert).
 
-Face à cela, deux fausses routes, et une vraie. Cette note trace la vraie.
+Face à cela, deux fausses routes et une vraie ; cette note trace la vraie.
 
 Vous avez vécu une canicule, puis vu une COP s'achever sur un communiqué. Vous savez déjà, au fond, que le problème n'est pas le climat : c'est qui décide.
 

@@ -63,7 +63,7 @@ C'est pourquoi les réformes les plus efficaces ne touchent pas d'abord au trac�
 
 ## 6. Le contrôle, et l'ordre des opérations
 
-Quatre dispositifs encadrent le découpage. L'ordre compte.
+Quatre dispositifs encadrent le découpage ; l'ordre compte.
 
 **Des critères publiés avant le tracé.** Égalité de population, compacité, continuité, respect des limites administratives existantes, stabilité dans le temps, et parfois protection des communautés. Publier les critères **d'abord** est essentiel : choisis après coup, ils justifient n'importe quelle carte.
 

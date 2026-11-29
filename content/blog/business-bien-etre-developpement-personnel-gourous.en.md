@@ -72,7 +72,7 @@ The feminist critique showed, for its part, that wellness is also a control of b
 
 The exit is not to despise those who buy. It is to take back from the market what it has eaten: meaning, connection, hope.
 
-Teach critical thinking first, from school onward: scientific scepticism, media reading, the distinction between proof and claim. That is the first defence.
+Teach critical thinking first, from school onward: scientific scepticism, media reading, the distinction between proof and claim: that is the first defence.
 
 Regulate the wellness business next: ban unproven health claims, frame self-help, prosecute fraud, as was begun against patent medicines.
 

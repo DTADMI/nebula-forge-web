@@ -89,7 +89,7 @@ Take the vocabulary of social assistance. Part of Quebec's public debate talks a
 
 The same operation runs on the terrain of gender. In online exchanges it has become routine to designate a whole group (feminists, masculinists, men, women) as the cause of a malaise that comes from hours, wages, housing and the division of domestic work. The group is real, the anger is real, and the target is false.
 
-There is an institutional version, quieter, and it is the one that deserves most attention. A report, a complaint, a committee: our organisations give themselves counters of designation. Those counters are necessary, and they are useful. But a counter that can only record a fault, without ever changing the rule that made it possible, produces exactly what an Indian law of 1999 produces: severity, and no cause treated.
+There is an institutional version, quieter, and it is the one that deserves most attention. A report, a complaint, a committee: our organisations give themselves counters of designation. Those counters are necessary and useful. But a counter that can only record a fault, without ever changing the rule that made it possible, produces exactly what an Indian law of 1999 produces: severity, and no cause treated.
 
 ## In closing
 

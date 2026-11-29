@@ -29,7 +29,7 @@ That industry has a name. **Poverty porn** is any media - written, photographed,
 
 The headline is very short, but it does an enormous amount of work. The word "shocked" does not describe a reaction: it installs a norm. It assumes that a generous act is rare, improbable, almost impossible. A surprise only makes sense if the backdrop of human history is bad.
 
-That backdrop is not bad. We are simply trained to read it like a police blotter rather than a census. A police blotter records only what went wrong; it does not log the millions of ordinary gestures that broke nothing. A census counts everyone, including the people who hold the door and hand back the money they found. We read the first and believe we have read the second.
+That backdrop is not bad; we are simply trained to read it like a police blotter rather than a census. A police blotter records only what went wrong; it does not log the millions of ordinary gestures that broke nothing. A census counts everyone, including the people who hold the door and hand back the money they found. We read the first and believe we have read the second.
 
 The researcher George Gerbner named this trap in the 1970s: the **mean world syndrome**. People who watch a lot of television end up believing the world is more dangerous and frightening than it is. Violence and scandal hold the screen because they capture attention; over time, our picture of reality takes the shape of the feed that builds it.
 

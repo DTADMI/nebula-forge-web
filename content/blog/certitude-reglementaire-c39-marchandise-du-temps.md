@@ -15,7 +15,7 @@ Le 21 septembre 2026, le gouvernement fédéral a déposé un texte de **361 art
 
 « Le ministre peut » indique qui décide. « Est réputé » indique à partir de quel moment la décision n'a plus d'auteur. Tout le reste du projet de loi, y compris ses parties qui protègent réellement des travailleurs, se lit à la lumière de ces deux formules.
 
-Le texte est présenté comme une simplification. Il faut prendre cette présentation au sérieux, puis la vérifier : ce qui se vend ici n'est pas du papier en moins, c'est du **temps garanti**. Le temps garanti se paie.
+Le texte est présenté comme une simplification. Il faut prendre cette présentation au sérieux, puis la vérifier : ce qui se vend ici n'est pas du papier en moins, c'est du **temps garanti** : le temps garanti se paie.
 
 ## 1. Ce qu'on nous dit, et ce que le texte fait
 

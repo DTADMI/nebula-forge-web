@@ -46,7 +46,7 @@ La bonne question n'est donc pas « est-ce que c'est du bon sens ? » mais « **
 
 L'idée que les idées dominantes sont les idées de la classe dominante est ancienne. Marx et Engels l'écrivent dans *L'Idéologie allemande* : la classe qui dispose des moyens de production matérielle dispose aussi des moyens de production intellectuelle, donc de ce qui passe pour évident.
 
-Gramsci en tire une conséquence plus fine. L'hégémonie n'est pas seulement la répression ni la propagande : c'est la **direction intellectuelle et morale**, obtenue quand une conception du monde devient le terrain commun où l'on discute, y compris entre adversaires. Le sens commun est ce terrain.
+Gramsci en tire une conséquence plus fine. L'hégémonie n'est pas seulement la répression ni la propagande : c'est la **direction intellectuelle et morale**, obtenue quand une conception du monde devient le terrain commun où l'on discute, y compris entre adversaires : le sens commun est ce terrain.
 
 Roland Barthes a décrit l'opération dans *Mythologies* : le mythe transforme l'histoire en nature. Il ne nie pas le fait, il le vide de son histoire. « Les gens sont comme ça » est un mythe au sens de Barthes : une phrase qui a l'air d'une description et qui est une décision.
 

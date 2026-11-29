@@ -54,7 +54,7 @@ Pierre Bourdieu adds the practical side. **Habitus** is the set of acquired disp
 
 ## 4. Why it holds: habitus, dissonance, system justification
 
-Common sense does not hold only because it is repeated. It holds because it **saves** something.
+Common sense does not hold only because it is repeated; it holds because it **saves** something.
 
 Cognitive psychology has documented the cost of change. Cognitive dissonance, described by Leon Festinger, makes a coherent belief preferable to an accurate one. Motivated reasoning, described by Ziva Kunda, makes people seek arguments that confirm the conclusion they want to reach, and evaluate more harshly those that contradict it.
 

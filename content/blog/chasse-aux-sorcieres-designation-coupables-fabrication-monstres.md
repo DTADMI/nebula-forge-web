@@ -89,7 +89,7 @@ Prenez le vocabulaire de l'aide sociale. Une partie du débat public québécois
 
 La même opération se fait sur le terrain du genre. Dans les échanges en ligne, il est devenu courant de désigner un groupe entier (les féministes, les masculinistes, les hommes, les femmes) comme la cause d'un malaise qui vient des horaires, des salaires, du logement et du partage du travail domestique. Le groupe est réel, la colère est réelle, et la cible est fausse.
 
-Il y a une version institutionnelle, plus discrète, et c'est celle qui demande le plus d'attention. Un signalement, une plainte, un comité : nos organisations se donnent des guichets de désignation. Ces guichets sont nécessaires, et ils sont utiles. Mais un guichet qui ne peut que constater une faute, sans jamais changer la règle qui l'a rendue possible, produit exactement ce que produit une loi indienne de 1999 : de la sévérité, et pas de cause traitée.
+Il y a une version institutionnelle, plus discrète, et c'est celle qui demande le plus d'attention. Un signalement, une plainte, un comité : nos organisations se donnent des guichets de désignation. Ces guichets sont nécessaires et utiles. Mais un guichet qui ne peut que constater une faute, sans jamais changer la règle qui l'a rendue possible, produit exactement ce que produit une loi indienne de 1999 : de la sévérité, et pas de cause traitée.
 
 ## En guise de conclusion
 

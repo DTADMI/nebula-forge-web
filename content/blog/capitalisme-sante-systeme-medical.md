@@ -81,7 +81,7 @@ Ce mythe est l'un des plus dangereux parce qu'il sonne presque raisonnable. Il e
 
 L'introduction d'un système privé parallèle ne réduit pas les délais d'attente dans le système public. Elle les allonge. Pourquoi ? Parce que le privé ne crée pas de nouveaux médecins par magie, il aspire les mêmes médecins, infirmières et anesthésistes du système public, qui était déjà en pénurie (CMA, 2024 ; PMC, 2006).
 
-Le privé n'ajoute pas des ressources au système. Il se branche en parasite sur le bassin de main-d'œuvre du public.
+Le privé n'ajoute pas de ressources au système : il se branche en parasite sur le bassin de main-d'œuvre du public.
 
 Résultat documenté au Québec : des médecins passent au privé, facturent 200 $ la visite, non couverte par la RAMQ, et pendant ce temps, leurs anciens patients du public attendent encore plus longtemps parce qu'il y a encore moins de médecins disponibles. En 2024, un nombre record de médecins québécois ont abandonné le public pour le privé (Montreal Gazette, 2024).
 
