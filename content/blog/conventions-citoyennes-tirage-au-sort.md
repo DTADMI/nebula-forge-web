@@ -11,13 +11,13 @@ status: published
 slug: conventions-citoyennes-tirage-au-sort
 ---
 
-Il est possible de lire l'histoire de la démocratie comme une longue dispute sur le mode de désignation. L'élection a gagné, au point qu'on confond souvent démocratie et élection. Mais l'élection n'est pas le seul mode de désignation : le **tirage au sort** a gouverné des cités, rempli des assemblées et tranché des conflits, et il revient aujourd'hui sous la forme des conventions citoyennes.
+Il est possible de lire l'histoire de la démocratie comme une longue dispute sur le mode de désignation. L'élection a gagné, au point qu'on confond souvent démocratie et élection. Mais l'élection n'est pas le seul mode de désignation : le **tirage au sort** a gouverné des cités, rempli des assemblées et tranché des conflits. Il revient aujourd'hui sous la forme des conventions citoyennes.
 
-Ce texte décrit ce que le tirage au sort a été, ce qu'il produit quand il est utilisé, et ce qu'il ne peut pas faire. Il s'appuie sur l'histoire d'Athènes et de Florence, sur l'expérience irlandaise, sur les conventions françaises, et sur les travaux de Bernard Manin, James Fishkin et Archon Fung.
+Ce texte décrit ce que le tirage au sort a été, ce qu'il produit quand il est utilisé, ce qu'il ne peut pas faire. Il s'appuie sur l'histoire d'Athènes et de Florence, sur l'expérience irlandaise, sur les conventions françaises, et sur les travaux de Bernard Manin, James Fishkin et Archon Fung.
 
 ## 1. Le hasard comme institution
 
-Le tirage au sort n'est pas une innovation récente. Dans l'Athènes classique, la plupart des magistrats étaient tirés au sort, et les citoyens siégeaient à tour de rôle dans les tribunaux et à la Boulè. Le tirage était une **institution** : il avait ses procédures, ses contrôles et ses justifications.
+Le tirage au sort n'est pas une innovation récente. Dans l'Athènes classique, la plupart des magistrats étaient tirés au sort. Les citoyens siégeaient à tour de rôle dans les tribunaux et à la Boulè. Le tirage était une **institution** : il avait ses procédures, ses contrôles et ses justifications.
 
 Florence a utilisé le tirage pour désigner ses magistrats entre la fin du Moyen Âge et la Renaissance. Venise combinait tirage et élection pour choisir son doge. Ces républiques ne croyaient pas que le hasard produisait la compétence : elles croyaient qu'il produisait la **rotation**, et que la rotation empêchait la formation d'une caste.
 
@@ -27,13 +27,13 @@ Les théoriciens modernes ont repris l'idée. Montesquieu et Rousseau la mention
 
 Une assemblée tirée au sort n'est pas une foule. Elle est **construite** : on définit une population, on tire un échantillon, on vérifie sa composition, on le forme, on l'accompagne.
 
-James Fishkin a développé le **sondage délibératif** : un échantillon représentatif est invité à débattre, avec des documents équilibrés et des experts contradictoires, avant de répondre à nouveau. Le résultat n'est pas seulement une opinion : c'est une opinion **après délibération**, et elle diffère souvent de l'opinion initiale.
+James Fishkin a développé le **sondage délibératif** : un échantillon représentatif est invité à débattre, avec des documents équilibrés et des experts contradictoires, avant de répondre à nouveau. Le résultat n'est pas seulement une opinion : c'est une opinion **après délibération**. Elle diffère souvent de l'opinion initiale.
 
 Archon Fung a décrit les **minipublics** : des groupes restreints, tirés au sort, qui délibèrent sur une question et produisent des recommandations. Leur force n'est pas la représentativité statistique : c'est la **qualité** de la délibération et la **légitimité** de ceux qui y ont participé.
 
 ## 3. L'Irlande : le cas qui a changé une Constitution
 
-L'Irlande a utilisé des assemblées citoyennes pour des questions constitutionnelles. En 2016, une **Citizens' Assembly** de 100 membres, dont 99 tirés au sort, est créée pour examiner plusieurs sujets, dont l'avortement. Elle recommande de libéraliser la loi, et le gouvernement organise un référendum en 2018, qui approuve la réforme.
+L'Irlande a utilisé des assemblées citoyennes pour des questions constitutionnelles. En 2016, une **Citizens' Assembly** de 100 membres, dont 99 tirés au sort, est créée pour examiner plusieurs sujets, dont l'avortement. Elle recommande de libéraliser la loi. Le gouvernement organise un référendum en 2018, qui approuve la réforme.
 
 Le processus n'a pas remplacé le Parlement ni le référendum : il a **préparé** la décision. L'assemblée a produit un rapport, le Parlement a légiféré, le peuple a tranché. Chaque étape avait sa légitimité, et aucune ne se confondait avec les autres.
 
@@ -41,11 +41,11 @@ Le processus n'a pas remplacé le Parlement ni le référendum : il a **prépar�
 
 ## 4. La France : le climat et la fin de vie
 
-En France, la **Convention citoyenne pour le climat** réunit 150 citoyens tirés au sort en 2019-2020. Elle produit 149 propositions, dont certaines sont reprises dans la loi, et d'autres non. Le gouvernement avait annoncé un référendum sur certaines mesures, et il ne l'a pas organisé.
+En France, la **Convention citoyenne pour le climat** réunit 150 citoyens tirés au sort en 2019-2020. Elle produit 149 propositions, dont certaines sont reprises dans la loi, d'autres non. Le gouvernement avait annoncé un référendum sur certaines mesures. Il ne l'a pas organisé.
 
-En 2022-2023, une **Convention citoyenne sur la fin de vie** réunit 184 citoyens, et elle se prononce pour une évolution de la loi. Le débat parlementaire suit, avec ses propres logiques.
+En 2022-2023, une **Convention citoyenne sur la fin de vie** réunit 184 citoyens. Elle se prononce pour une évolution de la loi. Le débat parlementaire suit, avec ses propres logiques.
 
-Les deux expériences ont un point commun : **elles produisent des propositions, pas des décisions**. Le pouvoir de décider reste au gouvernement et au Parlement, et la convention est traitée comme un input, pas comme un mandat.
+Les deux expériences ont un point commun : **elles produisent des propositions, pas des décisions**. Le pouvoir de décider reste au gouvernement et au Parlement. La convention est traitée comme un input, pas comme un mandat.
 
 ## 5. Ce que le tirage apporte
 
@@ -53,7 +53,7 @@ Trois apports reviennent dans la littérature.
 
 **La représentativité descriptive.** Un échantillon tiré au sort, correctement construit, ressemble à la population : âge, sexe, catégorie sociale, territoire. Il ne ressemble pas aux militants, ni aux habitués des réunions publiques.
 
-**La délibération.** Les participants ont le temps, l'information et les experts. Ils peuvent changer d'avis, et le résultat n'est pas une somme d'opinions préexistantes.
+**La délibération.** Les participants ont le temps, l'information et les experts. Ils peuvent changer d'avis. Le résultat n'est pas une somme d'opinions préexistantes.
 
 **La légitimité.** Une décision prise après délibération est plus facile à accepter, même par ceux qui n'y ont pas participé, parce qu'ils savent qu'elle a été examinée.
 
@@ -63,9 +63,9 @@ Quatre critiques sont sérieuses.
 
 **La représentativité n'est pas automatique.** Un tirage au sort sur une base incomplète (volontaires, listes téléphoniques, fichiers) reproduit les biais de la base. Et un petit échantillon reste un petit échantillon : 150 personnes ne représentent pas 67 millions.
 
-**Le mandat est absent.** Les citoyens tirés au sort ne sont pas élus, et ils ne rendent pas de comptes. Ils peuvent être **capturés** par les experts, par l'administration ou par le commanditaire.
+**Le mandat est absent.** Les citoyens tirés au sort ne sont pas élus. Ils ne rendent pas de comptes. Ils peuvent être **capturés** par les experts, par l'administration ou par le commanditaire.
 
-**Le pouvoir est ailleurs.** Une convention qui recommande sans décider laisse le pouvoir intact. Elle peut servir d'**alibi** : on consulte, on écoute, et on ne change rien.
+**Le pouvoir est ailleurs.** Une convention qui recommande sans décider laisse le pouvoir intact. Elle peut servir d'**alibi** : on consulte, on écoute ; on ne change rien.
 
 **La compétence n'est pas garantie.** Le tirage produit la diversité, pas la compétence. La délibération peut améliorer la décision, elle ne la garantit pas.
 
@@ -83,11 +83,11 @@ Quatre critiques sont sérieuses.
 
 Ce texte ne dit pas que le tirage au sort doit remplacer l'élection. Il ne dit pas non plus que les conventions citoyennes sont toujours utiles : elles peuvent être un exercice de communication, et certaines le sont.
 
-Il laisse une question ouverte, et elle est plus intéressante que la réponse. Pourquoi les gouvernements acceptent-ils de financer des conventions citoyennes, alors qu'ils refusent souvent de leur donner le pouvoir de décider ? La réponse n'est pas dans la théorie. Elle est dans la communication : une convention donne l'image de l'écoute, sans transférer la décision.
+Il laisse une question ouverte. Elle est plus intéressante que la réponse. Pourquoi les gouvernements acceptent-ils de financer des conventions citoyennes, alors qu'ils refusent souvent de leur donner le pouvoir de décider ? La réponse n'est pas dans la théorie. Elle est dans la communication : une convention donne l'image de l'écoute, sans transférer la décision.
 
 ## Explorez dans le simulateur
 
-Une convention qui recommande doit pouvoir chiffrer ce qu'elle propose. Le [simulateur fédéral](/simulateur-federal) permet de tester un impôt, une dépense ou une redistribution, et le [simulateur municipal](/simulateur-municipal) reprend la question à l'échelle d'une ville. La note sur [le problème des sondages](/blog/probleme-sondages-elections) décrit une autre manière de mesurer l'opinion, et celle sur [les modes de scrutin](/blog/modes-scrutin-quebec-impact-elections-reforme) décrit une autre manière de la représenter.
+Une convention qui recommande doit pouvoir chiffrer ce qu'elle propose. Le [simulateur fédéral](/simulateur-federal) permet de tester un impôt, une dépense ou une redistribution ; le [simulateur municipal](/simulateur-municipal) reprend la question à l'échelle d'une ville. La note sur [le problème des sondages](/blog/probleme-sondages-elections) décrit une autre manière de mesurer l'opinion, et celle sur [les modes de scrutin](/blog/modes-scrutin-quebec-impact-elections-reforme) décrit une autre manière de la représenter.
 
 > **Approfondir** : [Le problème des sondages](/blog/probleme-sondages-elections) pour la mesure de l'opinion, et [Les modes de scrutin](/blog/modes-scrutin-quebec-impact-elections-reforme) pour la représentation.
 
