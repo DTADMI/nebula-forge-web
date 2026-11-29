@@ -111,7 +111,7 @@ Ce texte ne mesure pas la répression à l'échelle mondiale : les données sont
 
 > **Approfondir : pourquoi l'infraction d'« infrastructure critique » est un tournant**
 >
-> Une route, un rail, un pipeline ne sont pas des personnes. En protégeant l'infrastructure plutôt que la personne, la loi déplace le conflit : elle ne dit plus « vous gênez des gens », elle dit « vous attaquez un service ». Ce déplacement rend la peine plus lourde et la critique plus difficile, parce que contester la loi revient à contester la protection d'un service. C'est une opération de **requalification** : le politique devient technique. Le technique devient pénal.
+> Une route, un rail, un pipeline ne sont pas des personnes. En protégeant l'infrastructure plutôt que la personne, la loi déplace le conflit : elle ne dit plus « vous gênez des gens », elle dit « vous attaquez un service ». Ce déplacement rend la peine plus lourde et la critique plus difficile, parce que contester la loi revient à contester la protection d'un service. C'est une opération de **requalification** : le politique devient technique, puis le technique devient pénal.
 >
 > - Sur ce mécanisme : [la capture réglementaire](/blog/capture-reglementaire-regle-sert-regules).
 

@@ -16,6 +16,7 @@
 //   node scripts/audit-blog-voice.mjs --self-test
 import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
+import { pathToFileURL } from "node:url";
 
 const ROOT = process.cwd();
 const DIR = path.join(ROOT, "content", "blog");
@@ -90,6 +91,46 @@ function summarize(items) {
   return byPattern;
 }
 
+const DEMONSTRATIVE = /^(?:Le|La|Les|Ce|Cette|Ces|Cet|Cela|C'|L'|That|This|These|Those|It|They|Such)\b/iu;
+const MINOR = new Set(
+  "le la les un une des de du au aux et ou mais donc car que qui quoi dont ou si ce cette ces cet son sa ses leur leurs il elle ils elles on nous vous je tu mon ma mes ton ta tes notre votre nos vos est sont etait etaient a ont avait avaient fait font peut peuvent doit doivent dans pour par sur avec sans sous entre vers chez tres plus moins aussi comme tout tous toute toutes autre autres meme memes bien peu beaucoup the a an of to in on at for with without from by and or but so that this these those it they he she we you i his her their its our your is are was were has have had does do can must not as than then there here".split(
+    " "
+  )
+);
+
+/** Les mots porteurs : au moins cinq lettres, hors mots grammaticaux. */
+function contentWords(text) {
+  return new Set(
+    (text.match(/[A-Za-zÀ-ÖØ-öø-ÿ]{5,}/gu) ?? []).map((word) => word.toLowerCase()).filter((word) => !MINOR.has(word))
+  );
+}
+
+/**
+ * Les micro-conclusions (NF-LANG-018) : une phrase de huit mots ou moins qui commence par un
+ * demonstratif et reprend un mot porteur de la phrase precedente. Le script ne corrige rien :
+ * il donne la paire a lire, parce que le remede depend du sens (adjectif, relative, fusion).
+ */
+export function microPairs(text) {
+  const clean = text.replace(/```[\s\S]*?```/gu, " ").replace(/^\s*\|.*\|\s*$/gmu, " ");
+  const sentences = clean
+    .split(/(?<=[.!?])\s+/u)
+    .map((sentence) => sentence.trim())
+    .filter(Boolean);
+  const pairs = [];
+  for (let index = 1; index < sentences.length; index += 1) {
+    const current = sentences[index];
+    const previous = sentences[index - 1];
+    if (current.split(/\s+/u).length > 8 || !DEMONSTRATIVE.test(current)) continue;
+    const before = contentWords(previous);
+    const common = [...contentWords(current)].filter((word) => before.has(word));
+    if (common.length > 0) pairs.push({ previous, current, common: common.slice(0, 4) });
+  }
+  return pairs;
+}
+
+const isMain = Boolean(process.argv[1]) && import.meta.url === pathToFileURL(process.argv[1]).href;
+
+if (isMain) {
 const args = process.argv.slice(2);
 const all = files().map((file) => ({ ...file, hits: scan(file.text) })).filter((file) => file.hits.length > 0);
 
@@ -103,6 +144,22 @@ if (args.includes("--self-test")) {
     process.exit(1);
   }
   console.log(`autotest : ${expected.length}/${expected.length} motifs trouvés`);
+  process.exit(0);
+}
+
+if (args.includes("--micro")) {
+  let total = 0;
+  for (const file of files()) {
+    const pairs = microPairs(file.text);
+    if (pairs.length === 0) continue;
+    total += pairs.length;
+    console.log(`\n${file.name}`);
+    for (const pair of pairs) {
+      console.log(`  A: ${pair.previous.slice(0, 140)}`);
+      console.log(`  B: ${pair.current.slice(0, 140)}  [${pair.common.join(", ")}]`);
+    }
+  }
+  console.log(`\n${total} micro-conclusion(s) a lire.`);
   process.exit(0);
 }
 
@@ -132,4 +189,5 @@ if (args.includes("--list")) {
     const ids = [...new Set(file.hits.map((hit) => hit.id))].join(", ");
     console.log(` ${String(file.hits.length).padStart(3)}  ${file.name}  (${ids})`);
   }
+}
 }

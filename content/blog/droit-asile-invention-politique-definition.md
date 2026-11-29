@@ -13,7 +13,7 @@ slug: droit-asile-invention-politique-definition
 
 Pendant des siècles, l'asile n'était pas un droit : c'était un **lieu**. Un temple grec dont on ne pouvait pas arracher un suppliant, une église dont le seuil suspendait la poursuite, un territoire dont le souverain refusait l'extradition ([Wikipédia, droit d'asile](https://en.wikipedia.org/wiki/Right_of_asylum) ; [sanctuaire](https://en.wikipedia.org/wiki/Sanctuary)). Ce qui protégeait, c'était la **qualité du lieu**, pas celle de la personne.
 
-Le droit contemporain a inversé les termes : il protège une personne, où qu'elle se présente. Cette bascule a une histoire précise. Cette histoire est celle d'un **choix politique**.
+Le droit contemporain a inversé les termes : il protège une personne, où qu'elle se présente. Cette bascule a une histoire précise, celle d'un **choix politique**.
 
 ## 1. La définition de 1951 et ce qu'elle dit du monde qui l'écrit
 

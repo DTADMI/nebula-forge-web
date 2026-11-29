@@ -35,7 +35,7 @@ This is where the "discovery" thesis turns around. The instruments do not date f
 
 **Immigration thresholds** were planned before the change of government: a target of 45,000 permanent residents per year from 2026 to 2029, with the freeze on the Temporary Foreign Worker Program in Montreal and Laval extended. The Parti Québécois proposes to go lower - about 35,000 permanent residents a year, and a halving of temporary immigration.
 
-These four texts are not a conspiracy. They are a **direction**. That direction was readable before 5 October 2026.
+These four texts are not a conspiracy. They form a **direction** that was readable before 5 October 2026.
 
 ## Bill 11: the heart of the device
 

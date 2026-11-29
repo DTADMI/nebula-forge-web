@@ -11,7 +11,7 @@ status: published
 slug: voter-sans-se-faire-avoir-promesses-regret-depolitisation
 ---
 
-Voices have been rising over the past few weeks saying: I voted and I regret it; I did not read enough; I was taken in. That sentence must be taken seriously. The first thing to refuse is to treat it as naivety. Someone who voted on the strength of a platform and then measured the gap was not foolish: they did exactly what a representative democracy asks of them, and they discovered that what it asks gives them no means of checking.
+Voices have been rising over the past few weeks saying: I voted and I regret it; I did not read enough; I was taken in. Those voices must be taken seriously. The first thing to refuse is to treat it as naivety. Someone who voted on the strength of a platform and then measured the gap was not foolish: they did exactly what a representative democracy asks of them, and they discovered that what it asks gives them no means of checking.
 
 This text is not a consolation, nor a civics lesson. It is a tool: what regret says exactly, what it does not say, what in the system manufactures being taken in, and how to vote without being taken in next time.
 

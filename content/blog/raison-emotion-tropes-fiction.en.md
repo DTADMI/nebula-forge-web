@@ -11,9 +11,7 @@ status: published
 slug: raison-emotion-tropes-fiction
 ---
 
-Dr House walks into the room, ignores the patient, stares at the whiteboard, and finds the disease in three lines. Sherlock tells Watson he has deduced his entire life from a trace of mud. Sheldon Cooper demands the exact spot on the couch and does not understand why Penny is crying. Three eras, three genres, one character: the one who thinks without feeling. And one promise: truth belongs to whoever has cut off their emotions.
-
-That promise is false. Not nuanced, not exaggerated: false, and verifiable in three independent fields. Moral philosophy has corrected it since Hume, neuroscience since the 1990s, and social psychology since the studies on motivated reasoning. Fiction, meanwhile, keeps repeating it, and adds damage: it often files autism on the side of the cold machine.
+Dr House walks into the room, ignores the patient, stares at the whiteboard, and finds the disease in three lines. Sherlock tells Watson he has deduced his entire life from a trace of mud. Sheldon Cooper demands the exact spot on the couch and does not understand why Penny is crying. Three eras, three genres, one character: the one who thinks without feeling. And one false promise: truth belongs to whoever has cut off their emotions. Not nuanced, not exaggerated: false, and verifiable in three independent fields. Moral philosophy has corrected it since Hume, neuroscience since the 1990s, and social psychology since the studies on motivated reasoning. Fiction, meanwhile, keeps repeating it, and adds damage: it often files autism on the side of the cold machine.
 
 This article does four things. It describes the trope and the misreadings it installs. It gives the state of knowledge that contradicts it, with references. It offers a reasoned catalogue of characters, by family, with what each tests and what each misses. It ends with a reading grid, and with what it does not settle.
 
@@ -49,7 +47,7 @@ The common gesture is therefore a sharing operation: thought on one side, affect
 
 ## 3. What philosophy corrected since Hume
 
-The opposition has a history. That history is not the one we think.
+The opposition has a history that is not what we think.
 
 Plato, in the *Phaedrus*, compares the soul to a chariot: a charioteer, reason, and two horses, desire and spirit. Reason must hold the reins, but it needs the horses to move forward. Aristotle goes further in the *Rhetoric*: the audience's emotion, pathos, is a legitimate component of proof, and in the *Nicomachean Ethics*, virtue is a middle way that includes the right emotion at the right moment. For Aristotle, the virtuous person is not the one who feels nothing: it is the one who feels as one should.
 
@@ -147,7 +145,7 @@ Third fact: the trope produces a measurable effect on perception. Studies on aut
 
 The damage is twofold. On one side, autistic people are invited to recognise themselves in characters who feel nothing. On the other, mistreatment becomes excusable: "he doesn't do it on purpose". The trope supplies a grammar of excuse.
 
-One less visible effect must be added, documented by the sociology of stigma. Erving Goffman, in *Stigma* (1963), showed that stigma is not an attribute of the person but a social relation: it is the gaze of others that turns a difference into a defect. The savant trope does exactly that: it turns a cognitive difference into an explanation of isolation. It makes isolation deserved.
+One less visible effect must be added, documented by the sociology of stigma. Erving Goffman, in *Stigma* (1963), showed that stigma is not an attribute of the person but a social relation: it is the gaze of others that turns a difference into a defect. The savant trope does exactly that: it turns a cognitive difference into an explanation of isolation that makes it deserved.
 
 Autistic voices said it before researchers. Jim Sinclair, in "Don't Mourn for Us" (1993), refused parents' mourning and asked that autism stop being treated as a tragedy. Temple Grandin, in *Thinking in Pictures* (1995), described thinking in images, different but not devoid of affect. These texts are not experimental proofs, but they are primary sources. They say what the series do not listen to.
 
@@ -197,7 +195,7 @@ The problem is not that the hero is powerful. The problem is that his power is t
 
 Revenge is the most economical narrative engine that exists. It supplies a clear goal, an identified enemy, measurable progress and a simple morality. It saves the trouble of explaining why the world is unjust: it names a culprit.
 
-René Girard, in *Violence and the Sacred* (1972), described the mechanism: revenge is violence that calls for violence, and societies invented institutions, including sacrifice and justice, to interrupt the cycle. Narrative revenge is therefore a form of regression: it restores the cycle justice was supposed to break. It does so in the name of justice.
+René Girard, in *Violence and the Sacred* (1972), described the mechanism: revenge is violence that calls for violence, and societies invented institutions, including sacrifice and justice, to interrupt the cycle. Narrative revenge is therefore a form of regression: it restores the cycle justice was supposed to break, in the name of justice.
 
 Friedrich Nietzsche, in the *Genealogy of Morality* (1887), had already identified the spring: ressentiment. Revenge is not only a response to a wrong, it is a revaluation of values that makes the weak the judge of the strong. Contemporary revenge stories inherit that spring, often without knowing it.
 
@@ -251,7 +249,7 @@ One question remains, which this text opens without answering. If reason needs e
 
 > **Go deeper: the opposition is dated, and gendered**
 >
-> Plato compares the soul to a chariot: a charioteer, reason, and two horses, desire and spirit. Descartes turns it into a dualism of substances. Kant files emotion on the side of inclination, and therefore of what does not ground morality. The opposition therefore has a history. That history has a political side.
+> Plato compares the soul to a chariot: a charioteer, reason, and two horses, desire and spirit. Descartes turns it into a dualism of substances. Kant files emotion on the side of inclination, and therefore of what does not ground morality. The opposition therefore has a history with a political side.
 >
 > Alison Jaggar showed it in 1989: reason was assigned to men and emotion to women. That assignment served to exclude. Emotions are devalued because they are associated with women, and women are devalued because they are associated with emotions. The same operation filed colonised peoples on the side of "primitive mentality". The trope of the cold machine is therefore not only a cognitive error: it is an inheritance that distributes credibility. It keeps doing so when it picks its geniuses.
 >
