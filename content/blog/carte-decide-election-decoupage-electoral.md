@@ -11,11 +11,11 @@ status: published
 slug: carte-decide-election-decoupage-electoral
 ---
 
-Avant qu'un bulletin soit déposé, une décision a déjà été prise : celle de savoir **quelles voix compteront ensemble**. C'est l'objet du découpage électoral, et il faut le dire d'emblée - ce n'est pas une technique neutre, c'est un pouvoir ([Wikipédia, découpage électoral](https://fr.wikipedia.org/wiki/D%C3%A9coupage_%C3%A9lectoral) ; [redistricting](https://en.wikipedia.org/wiki/Redistricting)).
+Avant qu'un bulletin soit déposé, une décision a déjà été prise : celle de savoir **quelles voix compteront ensemble**. C'est l'objet du découpage électoral. Il faut le dire d'emblée - ce n'est pas une technique neutre, c'est un pouvoir ([Wikipédia, découpage électoral](https://fr.wikipedia.org/wiki/D%C3%A9coupage_%C3%A9lectoral) ; [redistricting](https://en.wikipedia.org/wiki/Redistricting)).
 
 ## 1. Trois leviers, et non un seul
 
-On réduit souvent le sujet au tracé des limites. Le tracé est le plus visible des trois leviers, et le moins puissant.
+On réduit souvent le sujet au tracé des limites. Le tracé est le plus visible des trois leviers, le moins puissant.
 
 **Combien de sièges par territoire.** Attribuer un siège à une région peuplée et trois à une région vide modifie le résultat sans toucher à une frontière ([Wikipédia, répartition des sièges](https://en.wikipedia.org/wiki/Apportionment_(politics))).
 
@@ -25,7 +25,7 @@ On réduit souvent le sujet au tracé des limites. Le tracé est le plus visible
 
 ## 2. Les sièges inégaux, le levier le plus ancien
 
-Le cas britannique est documenté, et il est spectaculaire. Avant la réforme de 1832, certaines circonscriptions comptaient quelques dizaines d'électeurs tandis que des villes industrielles entières n'étaient pas représentées. Le bourg de Old Sarum, presque désert, élisait deux députés ([Wikipédia, bourgs pourris](https://en.wikipedia.org/wiki/Rotten_and_pocket_boroughs)).
+Le cas britannique est documenté. Il est spectaculaire. Avant la réforme de 1832, certaines circonscriptions comptaient quelques dizaines d'électeurs tandis que des villes industrielles entières n'étaient pas représentées. Le bourg de Old Sarum, presque désert, élisait deux députés ([Wikipédia, bourgs pourris](https://en.wikipedia.org/wiki/Rotten_and_pocket_boroughs)).
 
 Il faut mesurer ce que cela signifie : le vote d'un électeur protégé valait celui de plusieurs milliers d'autres. Aucune fraude n'était nécessaire ; la répartition suffisait.
 
@@ -33,7 +33,7 @@ Le même problème a persisté ailleurs, et a fini par être tranché par les tr
 
 ## 3. Le dessin des limites, et qui le décide
 
-Le mot *gerrymandering* vient de 1812 : le gouverneur du Massachusetts avait signé un découpage dont une circonscription avait la forme d'une salamandre ([Wikipédia](https://en.wikipedia.org/wiki/Gerrymandering)). Deux techniques suffisent, et elles sont simples.
+Le mot *gerrymandering* vient de 1812 : le gouverneur du Massachusetts avait signé un découpage dont une circonscription avait la forme d'une salamandre ([Wikipédia](https://en.wikipedia.org/wiki/Gerrymandering)). Deux techniques suffisent. Elles sont simples.
 
 **Empiler.** Regrouper les électeurs d'un même camp dans un petit nombre de circonscriptions, qu'il gagne largement. Chaque voix au-delà de la majorité nécessaire est perdue, puisque le siège n'est gagné qu'une fois.
 
@@ -43,7 +43,7 @@ Ces deux opérations ne modifient aucun vote : elles modifient le **rendement** 
 
 Le point institutionnel est là : dans la plupart des systèmes, la carte est adoptée par les élus en place, c'est-à-dire par ceux qu'elle servira à l'élection suivante. On le dit souvent sous forme de plaisanterie - ce ne sont pas les électeurs qui choisissent leurs représentants, mais l'inverse. La formule est drôle ; le problème, lui, est structurel.
 
-Le cas le plus violent de l'histoire n'est pas électoral, et il éclaire pourtant tout : la partition de l'Inde en 1947. Une commission présidée par un avocat britannique, disposant de cinq semaines et d'aucune cartographie fiable des villages, a tracé une ligne qui a déplacé des millions de personnes et tué des centaines de milliers. Ce n'est pas un découpage électoral, mais c'est la même opération : une carte décidée par quelques-uns, appliquée à des populations qui n'ont pas été consultées, et qui **redistribue** la propriété foncière, les récoltes et les droits. La **colonisation** britannique a fourni à la fois l'instrument (la commission, la carte) et la légitimité (le partage entre deux États successeurs).
+Le cas le plus violent de l'histoire n'est pas électoral. Il éclaire pourtant tout : la partition de l'Inde en 1947. Une commission présidée par un avocat britannique, disposant de cinq semaines et d'aucune cartographie fiable des villages, a tracé une ligne qui a déplacé des millions de personnes et tué des centaines de milliers. Ce n'est pas un découpage électoral, mais c'est la même opération : une carte décidée par quelques-uns, appliquée à des populations qui n'ont pas été consultées, et qui **redistribue** la propriété foncière, les récoltes et les droits. La **colonisation** britannique a fourni à la fois l'instrument (la commission, la carte) et la légitimité (le partage entre deux États successeurs).
 
 Retenons ce que cela dit de nos découpages : tracer une limite n'est jamais un acte technique, parce que la limite décide de qui est majoritaire chez lui.
 
@@ -53,7 +53,7 @@ Le cas le plus instructif est celui des **circonscriptions à majorité minorita
 
 L'intention est légitime : dans un système où le groupe majoritaire local peut toujours l'emporter, garantir à une minorité quelques sièges qu'elle peut effectivement gagner est un moyen réel d'accès à la représentation. Mais le même outil peut produire l'effet inverse s'il est utilisé comme technique d'empilement : toutes les voix de la minorité concentrées dans deux ou trois circonscriptions, et aucune influence ailleurs.
 
-La leçon est générale, et elle dépasse ce dossier : **une correction du découpage peut devenir une méthode de découpage**. C'est pourquoi l'analyse ne peut pas se contenter de vérifier l'intention ; elle doit vérifier l'effet mesuré sur la conversion des voix en sièges.
+La leçon est générale. Elle dépasse ce dossier : **une correction du découpage peut devenir une méthode de découpage**. C'est pourquoi l'analyse ne peut pas se contenter de vérifier l'intention ; elle doit vérifier l'effet mesuré sur la conversion des voix en sièges.
 
 ## 5. Le mode de scrutin, levier plus lourd
 
@@ -63,7 +63,7 @@ C'est pourquoi les réformes les plus efficaces ne touchent pas d'abord au trac�
 
 ## 6. Le contrôle, et l'ordre des opérations
 
-Quatre dispositifs encadrent le découpage, et l'ordre compte.
+Quatre dispositifs encadrent le découpage. L'ordre compte.
 
 **Des critères publiés avant le tracé.** Égalité de population, compacité, continuité, respect des limites administratives existantes, stabilité dans le temps, et parfois protection des communautés. Publier les critères **d'abord** est essentiel : choisis après coup, ils justifient n'importe quelle carte.
 
@@ -81,14 +81,14 @@ Quatre dispositifs encadrent le découpage, et l'ordre compte.
 
 - L'**écart de population** entre circonscriptions, qui révèle une inégalité de poids des voix.
 - La **part des voix et la part des sièges** par parti, et la **disproportionnalité** qui les sépare.
-- L'**asymétrie** : le même score produit-il le même nombre de sièges selon le camp, mesuré par exemple par l'écart d'efficacité ([Wikipédia](https://en.wikipedia.org/wiki/Efficiency_gap)) ? Attention : cet indicateur est contesté, et les tribunaux états-uniens ont refusé d'en faire une norme juridique, ce qui n'empêche pas son usage comme diagnostic.
+- L'**asymétrie** : le même score produit-il le même nombre de sièges selon le camp, mesuré par exemple par l'écart d'efficacité ([Wikipédia](https://en.wikipedia.org/wiki/Efficiency_gap)) ? Attention : cet indicateur est contesté. Les tribunaux états-uniens ont refusé d'en faire une norme juridique, ce qui n'empêche pas son usage comme diagnostic.
 - La **compacité** et le respect des limites administratives, avec la limite connue : aucun indice de forme ne prouve à lui seul l'intention.
 - Le **nombre de sièges non contestés**, qui mesure des circonscriptions où le résultat est connu d'avance.
 - Le **taux de bascule** entre deux élections, et la **stabilité du tracé** dans le temps.
 
 ## Explorez dans le simulateur
 
-Nombre de sièges, mode de scrutin, taille des circonscriptions : ce sont des paramètres, et ils se modélisent. Notre [simulateur électoral](/simulateur-electoral) montre ce que chaque règle change dans la conversion des voix en sièges, plutôt que de discuter du tracé à l'aveugle.
+Nombre de sièges, mode de scrutin, taille des circonscriptions : ce sont des paramètres. Ils se modélisent. Notre [simulateur électoral](/simulateur-electoral) montre ce que chaque règle change dans la conversion des voix en sièges, plutôt que de discuter du tracé à l'aveugle.
 
 > **Pour aller plus loin**
 >
