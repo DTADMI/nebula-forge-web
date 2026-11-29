@@ -1460,6 +1460,18 @@ export interface CartographieTranslations {
   sampleButton: string;
   sampleHint: string;
   clearButton: string;
+  sampleBanner: string;
+  sampleBannerClear: string;
+  sampleBannerImport: string;
+  kindsTitle: string;
+  kindsHint: string;
+  addKind: string;
+  newKind: string;
+  kindUsage: string;
+  kindMissing: string;
+  documentTitle: string;
+  documentSubtitle: string;
+  documentTitleHint: string;
   clearHint: string;
   problemsTitle: string;
   problemsNone: string;

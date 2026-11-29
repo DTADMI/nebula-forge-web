@@ -9,6 +9,7 @@ import {
   DIRECTIONS,
   LINE_STYLES,
   NODE_SHAPES,
+  PALETTE,
   type CartographieDocumentInput,
   type LegendEntryDraft,
   type PersonDraft,
@@ -54,6 +55,20 @@ export function EditorPanels({ draft, onChange }: EditorPanelsProps) {
   const people = draft.people;
   const relations = useMemo(() => draft.relations ?? [], [draft.relations]);
   const legendEntries = useMemo(() => draft.legend?.entries ?? [], [draft.legend]);
+  const kinds = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const relation of relations) {
+      const id = relation.kind?.trim();
+      if (id) counts.set(id, (counts.get(id) ?? 0) + 1);
+    }
+    return [...counts.entries()]
+      .map(([id, count]) => ({
+        id,
+        count,
+        entry: legendEntries.find((entry) => entry.id === id && entry.scope !== "group"),
+      }))
+      .sort((left, right) => left.id.localeCompare(right.id));
+  }, [relations, legendEntries]);
 
   const patchPerson = useCallback(
     (index: number, patch: Partial<PersonDraft>) => {
@@ -85,8 +100,133 @@ export function EditorPanels({ draft, onChange }: EditorPanelsProps) {
 
   const nextPersonId = `p${people.length + 1}`;
 
+  const patchKind = useCallback(
+    (id: string, patch: Partial<LegendEntryDraft>) => {
+      const index = legendEntries.findIndex((entry) => entry.id === id);
+      if (index >= 0) {
+        patchLegend(index, patch);
+        return;
+      }
+      onChange({
+        ...draft,
+        legend: {
+          title: draft.legend?.title,
+          entries: [
+            ...legendEntries,
+            { id, label: id, color: "#6b7280", lineStyle: "solid", shape: "circle", scope: "relation", ...patch },
+          ],
+        },
+      });
+    },
+    [draft, legendEntries, onChange, patchLegend]
+  );
+
+  const addKind = useCallback(() => {
+    const id = `type-${legendEntries.length + 1}`;
+    onChange({
+      ...draft,
+      legend: {
+        title: draft.legend?.title,
+        entries: [
+          ...legendEntries,
+          {
+            id,
+            label: t("cartographie.newKind"),
+            color: PALETTE[legendEntries.length % PALETTE.length] ?? "#6b7280",
+            lineStyle: "solid",
+            shape: "circle",
+            scope: "relation",
+          },
+        ],
+      },
+    });
+  }, [draft, legendEntries, onChange, t]);
+
   return (
     <div className="flex flex-col gap-8">
+      <section aria-labelledby="cartographie-document-editor">
+        <h3 id="cartographie-document-editor" className="text-base font-semibold">
+          {t("cartographie.documentTitle")}
+        </h3>
+        <div className="mt-2 grid gap-2 sm:grid-cols-2">
+          <Field label={t("cartographie.documentTitle")} hint={t("cartographie.documentTitleHint")}>
+            <input
+              className={inputClass}
+              value={draft.title ?? ""}
+              onChange={(event) => onChange({ ...draft, title: event.target.value })}
+            />
+          </Field>
+          <Field label={t("cartographie.documentSubtitle")} hint={t("cartographie.documentTitleHint")}>
+            <input
+              className={inputClass}
+              value={draft.subtitle ?? ""}
+              onChange={(event) => onChange({ ...draft, subtitle: event.target.value })}
+            />
+          </Field>
+        </div>
+      </section>
+
+      <section aria-labelledby="cartographie-kinds-editor">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h3 id="cartographie-kinds-editor" className="text-base font-semibold">
+            {t("cartographie.kindsTitle")} ({kinds.length})
+          </h3>
+          <button
+            type="button"
+            onClick={addKind}
+            title={t("cartographie.kindsHint")}
+            className="inline-flex items-center gap-1.5 rounded-md border border-border bg-card px-2.5 py-1.5 text-xs font-medium text-foreground transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
+          >
+            <Plus className="h-3.5 w-3.5" aria-hidden="true" />
+            {t("cartographie.addKind")}
+          </button>
+        </div>
+        <p className="mt-1 text-xs text-muted-foreground">{t("cartographie.kindsHint")}</p>
+        <ul className="mt-3 flex flex-col gap-2">
+          {kinds.map(({ id, count, entry }) => (
+            <li key={id} className="rounded-xl border border-border bg-card p-3">
+              <div className="flex flex-wrap items-center gap-2 text-sm">
+                <span className="font-mono text-xs text-muted-foreground">{id}</span>
+                <span className="text-xs text-muted-foreground">{t("cartographie.kindUsage", { count: String(count) })}</span>
+              </div>
+              <div className="mt-2 grid gap-2 sm:grid-cols-3">
+                <Field label={t("cartographie.fieldLabel")} hint={t("cartographie.hintLegendLabel")}>
+                  <input
+                    className={inputClass}
+                    value={entry?.label ?? id}
+                    onChange={(event) => patchKind(id, { label: event.target.value })}
+                  />
+                </Field>
+                <Field label={t("cartographie.fieldColor")} hint={t("cartographie.hintLegendColor")}>
+                  <input
+                    type="color"
+                    className="h-9 w-full rounded-md border border-border bg-background"
+                    value={entry?.color ?? "#6b7280"}
+                    onChange={(event) => patchKind(id, { color: event.target.value })}
+                  />
+                </Field>
+                <Field label={t("cartographie.fieldLineStyle")} hint={t("cartographie.hintLegendLineStyle")}>
+                  <select
+                    className={inputClass}
+                    value={entry?.lineStyle ?? "solid"}
+                    onChange={(event) =>
+                      patchKind(id, { lineStyle: event.target.value as LegendEntryDraft["lineStyle"] })
+                    }
+                  >
+                    {LINE_STYLES.map((style) => (
+                      <option key={style} value={style}>
+                        {t(`cartographie.line.${style}`)}
+                      </option>
+                    ))}
+                  </select>
+                </Field>
+              </div>
+              {entry ? null : <p className="mt-2 text-xs text-muted-foreground">{t("cartographie.kindMissing")}</p>}
+            </li>
+          ))}
+        </ul>
+      </section>
+
       <section aria-labelledby="cartographie-people-editor">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h3 id="cartographie-people-editor" className="text-base font-semibold">

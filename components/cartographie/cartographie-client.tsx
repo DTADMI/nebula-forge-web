@@ -85,6 +85,9 @@ export function CartographieClient() {
   const background = dark ? "#0b1220" : "#ffffff";
 
   const [draft, setDraft] = useState<CartographieDocumentInput>(SAMPLE_DOCUMENT);
+  // L'exemple est un point de depart, pas une donnee de l'application : tant que la
+  // reference n'a pas change, on le dit, et on offre la sortie.
+  const isSample = draft === SAMPLE_DOCUMENT;
   const [tab, setTab] = useState<Tab>("views");
   const [view, setView] = useState<ViewMode>("graph");
   const [settings, setSettings] = useState<MapSettings>(DEFAULT_SETTINGS);
@@ -325,6 +328,18 @@ export function CartographieClient() {
     setSettings((previous) => ({ ...previous, ...patch }));
   }, []);
 
+  const clearDocument = useCallback(() => {
+    setDraft(emptyDocument());
+    setImportProblems([]);
+    setImportedName(null);
+    setImportText("");
+    setFilters(EMPTY_FILTERS);
+    setHiddenGroups([]);
+    setManualPositions({});
+    setSelectedId(null);
+    setSelectedRelation(null);
+  }, []);
+
   const selectPerson = useCallback((id: string | null) => {
     // Un noeud de groupe n'est pas une personne : le cliquer DEPLIE le groupe
     // (accordéon). C'est la sortie du regroupement, sans menu supplementaire.
@@ -350,6 +365,31 @@ export function CartographieClient() {
           {t("cartographie.privacy")}
         </p>
       </header>
+
+      {isSample ? (
+        <div
+          role="status"
+          className="flex shrink-0 flex-wrap items-center gap-2 rounded-lg border border-primary/30 bg-primary/5 px-3 py-2 text-xs"
+        >
+          <span className="min-w-0 flex-1">{t("cartographie.sampleBanner")}</span>
+          <button
+            type="button"
+            onClick={clearDocument}
+            title={t("cartographie.sampleBannerClear")}
+            className="rounded-md border border-border bg-card px-2.5 py-1.5 font-medium text-foreground transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
+          >
+            {t("cartographie.sampleBannerClear")}
+          </button>
+          <button
+            type="button"
+            onClick={() => setTab("import")}
+            title={t("cartographie.sampleBannerImport")}
+            className="rounded-md border border-primary bg-primary/10 px-2.5 py-1.5 font-medium text-foreground transition-colors hover:bg-primary/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
+          >
+            {t("cartographie.sampleBannerImport")}
+          </button>
+        </div>
+      ) : null}
 
       <div
         className="flex items-center gap-1.5 overflow-x-auto pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
@@ -980,16 +1020,7 @@ export function CartographieClient() {
               </button>
               <button
                 type="button"
-                onClick={() => {
-                  setDraft(emptyDocument());
-                  setImportProblems([]);
-                  setImportedName(null);
-                  setFilters(EMPTY_FILTERS);
-                  setHiddenGroups([]);
-                  setManualPositions({});
-                  setSelectedId(null);
-                  setSelectedRelation(null);
-                }}
+                onClick={clearDocument}
                 title={t("cartographie.clearHint")}
                 className="inline-flex items-center gap-1.5 rounded-md border border-border bg-card px-3 py-1.5 text-sm text-destructive transition-colors hover:bg-destructive/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-destructive/40"
               >
