@@ -225,11 +225,12 @@ A signal: a sentence of **fewer than eight words** that starts with a demonstrat
 `This`, `It`, `They`) and shares its main noun with the previous sentence. Read it as a defect, not as a rhythm. The list
 is in `scripts/audit-blog-tics.mjs --micro`.
 
-**In fiction, the short line is a beat, not automatically a defect.** A line of dialogue, a character's maxim, a two-word
-refusal, a deliberate negative (`It is not a warrant.`) carry voice or information; the defect is **narration that repeats
-the subject to comment it** outside dialogue. The fiction guard (`scripts/check-fiction-micro.mjs`) counts the pairs and
-refuses a rise, but it is a **ratchet, not a quota**: the correction is editorial, with the scene in hand. The blog guard
-(`scripts/check-blog-micro.mjs`) is stricter because an explanatory note has no beat to justify the repetition.
+**In fiction, the quotation mark is not an exemption.** A line of dialogue may stack its `and` only if that cadence
+belongs to a **documented voice**: the character sheet states the lexicon, the rhythm, what the character notices, what
+they never say, how they react under pressure, and how they change. Without that sheet, a mouth that speaks in chains is
+not a character; it is a form. The sheets exist (`docs/creative/hpmor-sequel/14-voice-grid.md`,
+`docs/creative/22-voix-et-registres.md`). The detector measures **dialogue chains** separately from narration chains, and
+`scripts/check-fiction-micro.mjs` refuses a rise. A declared cadence is still a reading decision, not a blank cheque.
 
 ## Voice and narration: tell it, do not only state it (NF-BLOG-005)
 
