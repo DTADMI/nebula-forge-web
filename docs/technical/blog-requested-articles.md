@@ -506,7 +506,7 @@ Le registre de recherche a été remis à zéro : l'entrée Kimura 1983 (ISBN
 
 | Sujet | Slug | Priorité | Angle |
 | --- | --- | --- | --- |
-| Vote électronique et confiance | `vote-electronique-confiance` | basse | machines à voter, audits, risque, expériences comparées |
+| Vote électronique et confiance | `vote-electronique-confiance` | basse | écrit (FR+EN, ordre 266) |
 | Référendums et démocratie directe | `referendums-democratie-directe` | basse | initiative citoyenne, seuils, campagnes, effets |
 | Mesurer l'opinion sur les réseaux sociaux | `opinion-en-ligne-reseaux-sociaux` | basse | plateformes, biais, API fermées, sondages en ligne |
 
