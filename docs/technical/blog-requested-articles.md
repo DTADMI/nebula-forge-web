@@ -525,7 +525,7 @@ le droit comme résistance.
 | --- | --- | --- | --- |
 | Criminaliser la rue | `criminaliser-la-rue-lois-anti-protestation` | haute | écrit (FR+EN, ordre 259) |
 | Asphyxier les organisations | `asphyxier-organisations-lois-agents-etrangers` | haute | écrit (FR+EN, ordre 260) |
-| Épuiser par la procédure | `epuiser-procedure-slapp-secret-etat` | moyenne | SLAPP, secret d'État, délais, frais, directive UE 2024/1069 |
+| Épuiser par la procédure | `epuiser-procedure-slapp-secret-etat` | moyenne | écrit (FR+EN, ordre 261) |
 | La contrainte économique | `contrainte-economique-sanctions-isds-dette` | moyenne | sanctions, extraterritorialité, ISDS, FMI, dette, TRIPS |
 | La terre, l'eau, le vivant | `terre-eau-vivant-accaparement-vert` | moyenne | land grabbing, green grabbing, conservation forteresse, 30x30 |
 | Les données et l'IA | `donnees-ia-colonialisme-numerique` | moyenne | data colonialism, cloud, plateformes, censure privée |
