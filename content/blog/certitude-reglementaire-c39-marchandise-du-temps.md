@@ -97,7 +97,7 @@ Le droit antiraciste n'exige pas une intention. Il exige une mesure. Un tri sans
 
 Le projet de loi ne contient aucune disposition sur les prisons, les peines d'emprisonnement ou la libération conditionnelle. Il faut le dire, parce qu'inventer des dispositions pour faire tenir une grille est le pire service qu'on puisse rendre à cette grille. Ce que le texte ajoute relève d'un autre segment du même continuum : **l'exclusion et la sanction sans procès**.
 
-**L'exclusion professionnelle.** Une habilitation retirée, c'est un emploi perdu. La décision est prise par un ministre, sans motif écrit obligatoire, sans tribunal et sans délai de recours. Une peine d'interdiction professionnelle, en somme, prononcée à un guichet.
+**L'exclusion professionnelle.** Une habilitation retirée, c'est un emploi perdu. La décision est prise par un ministre, sans motif écrit obligatoire, sans tribunal et sans délai de recours. Une peine d'interdiction professionnelle, donc, prononcée à un guichet.
 
 **La couche pénale, et ce qu'elle est vraiment.** L'article 331 du projet réécrit l'article 100 du Code canadien du travail : un lock-out illégal encourt une amende maximale de 1 000 $ par jour pour l'employeur et de 10 000 $ pour la personne qui agit pour lui ; une grève illégale encourt 1 000 $ par jour pour le syndicat et 10 000 $ pour le dirigeant. La symétrie des montants est réelle, et il faut la reconnaître au lieu de fabriquer une asymétrie qui n'existe pas. L'asymétrie est ailleurs : une amende par jour frappe une trésorerie syndicale autrement qu'un bilan d'entreprise, et elle frappe l'action collective plutôt que le dommage.
 

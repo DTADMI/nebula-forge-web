@@ -91,7 +91,7 @@ HPMOR ajoute un second garde-fou : la parole donnée. Quirrell exige de Harry «
 
 La version extrême est l'Interdit de Merlin : Merlin se serait sacrifié pour que certains savoirs ne se transmettent plus que de bouche à oreille, jamais par écrit, afin d'empêcher la fin du monde. C'est le secret poussé à son terme.
 
-L'angle de cet article reste le même, et il se précise : cette gouvernance par le serment fonctionne dans un monde où les serments sont magiquement contraignants. Dans le nôtre, il n'existe pas de sortilège qui rende une promesse irrévocable. Un serment entre initiés n'y vaut que par les institutions qui le rendent vérifiable et sanctionnable ; sinon, il vaut ce que valent les promesses de ceux qui détiennent le pouvoir. Quirrell le dit lui-même : les premiers savants étaient des « Muggles » sans tradition de secret. Il n'y a donc rien à restaurer : il y a tout à construire, et démocratiquement.
+L'angle de cet article reste le même, et il se précise : cette gouvernance par le serment fonctionne quand les serments sont magiquement contraignants. Dans le nôtre, il n'existe pas de sortilège qui rende une promesse irrévocable. Un serment entre initiés n'y vaut que par les institutions qui le rendent vérifiable et sanctionnable ; sinon, il vaut ce que valent les promesses de ceux qui détiennent le pouvoir. Quirrell le dit lui-même : les premiers savants étaient des « Muggles » sans tradition de secret. Il n'y a donc rien à restaurer : il y a tout à construire, et démocratiquement.
 
 ## Le même débat, aujourd'hui : les IA
 

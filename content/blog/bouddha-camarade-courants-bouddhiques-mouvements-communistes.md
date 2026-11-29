@@ -117,7 +117,7 @@ Il faut être précis sur la nature de l'échange. Le bouddhisme apporte au soci
 
 Le penseur Sam Dresser résume la complémentarité ainsi : les deux traditions partagent la structure de base qui consiste à analyser les causes de la souffrance et à prescrire un traitement. Et il ajoute une comparaison philosophique plus fine : pour Marx, le soi est déterminé par la totalité des rapports sociaux et économiques, donc il n'y a pas de soi fixe. C'est une thèse que le bouddhisme, avec l'*anattā* (l'absence de soi substantiel), n'aurait pas à renier.
 
-## Là où ils divergent radicalement
+## Là où ils divergent
 
 Il serait malhonnête de s'arrêter aux ressemblances. Sur quatre points au moins, les deux traditions sont **irréconciliables**.
 

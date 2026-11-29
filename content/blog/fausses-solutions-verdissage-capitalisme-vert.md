@@ -48,7 +48,7 @@ Et ce schéma a une histoire coloniale, où il a fait ses premières armes. En 1
 
 Les méga-bassines sont des réservoirs géants, jusqu'à plusieurs centaines de milliers de mètres cubes, creusés pour capter l'eau des nappes en hiver et la restituer, l'été, à l'irrigation agricole. Leurs promoteurs les présentent comme une assurance-récolte face à la sécheresse, et comme un outil de transition.
 
-Mais regardons de plus près. L'eau ainsi stockée est pompée dans la nappe phréatique, un bien commun, au profit d'une minorité d'agriculteurs, souvent en agriculture intensive, maïs irrigué, cultures d'exportation. Les opposants ne s'y trompent pas : ils dénoncent un accaparement de l'eau. Car le bassin ne crée pas d'eau, il la prélève avant les autres usagers, et la réserve à quelques-uns.
+Mais le détail change la conclusion. L'eau ainsi stockée est pompée dans la nappe phréatique, un bien commun, au profit d'une minorité d'agriculteurs, souvent en agriculture intensive, maïs irrigué, cultures d'exportation. Les opposants ne s'y trompent pas : ils dénoncent un accaparement de l'eau. Car le bassin ne crée pas d'eau, il la prélève avant les autres usagers, et la réserve à quelques-uns.
 
 Le piège est exactement celui des fausses solutions : la méga-bassine ne réduit pas la consommation d'eau. Elle la sécurise pour l'agro-industrie, en la privatisant. Et pendant que quelques agriculteurs assurent leur récolte, les nappes baissent, les rivières s'assèchent, et les autres usagers, les communes, les écosystèmes, les générations futures, subissent la pénurie. C'est la tragédie des communs, mais inversée : on privatise le commun pour le protéger.
 

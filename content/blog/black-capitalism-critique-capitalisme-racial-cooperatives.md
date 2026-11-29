@@ -5,24 +5,22 @@ title: "Black capitalism : quand l'émancipation devient une franchise"
 titleEn: "Black capitalism: when emancipation becomes a franchise"
 excerpt: "Le terme a été popularisé par un président républicain. Il promettait d'acheter la
   libération par l'entrepreneuriat. Un demi-siècle plus tard, l'écart de patrimoine n'a pas bougé.
-  Voici pourquoi, et pourquoi l'histoire réelle des Noir·es états-uniens est moins capitaliste qu'on
-  ne le raconte."
+  Les raisons, puis l'histoire réelle des Noir·es états-uniens, moins capitaliste qu'on ne le raconte."
 excerptEn: "The term was popularised by a Republican president. It promised to buy liberation through
-  entrepreneurship. Half a century later, the wealth gap has not moved. Here is why, and why the real
-  history of Black Americans is less capitalist than the story goes."
+  entrepreneurship. Half a century later, the wealth gap has not moved. The reasons, and the real history of Black Americans, less capitalist than the story goes."
 category: Économie politique
 date: 2026-10-13
 status: published
 slug: black-capitalism-critique-capitalisme-racial-cooperatives
 ---
 
-Imaginez la scène. On vous explique que le racisme a confisqué la terre, l'école et le crédit de vos grands-parents, puis qu'on va réparer cela en vous vendant une boutique. Vous avez bien lu. C'est le programme « black capitalism », et l'absurdité est assumée.
+Imaginez la scène. On vous explique que le racisme a confisqué la terre, l'école et le crédit de vos grands-parents, puis qu'on va réparer cela en vous vendant une boutique. Vous avez bien lu. C'est le programme « black capitalism ». L'absurdité est assumée.
 
 Le mot surprend toujours : « Black capitalism » a été popularisé par un président républicain. En 1968, Richard Nixon en fait un thème de campagne, puis un programme. En 1969, il signe un décret créant le *Office of Minority Business Enterprise* (OMBE), une agence sans budget propre, chargée de solliciter des dons privés. Le titre d'un article du *Boston Review* résume l'affaire : « un chèque en bois pour l'Amérique noire ».
 
 C'est le Monopoly. On te vend la case, mais le plateau, les règles et la banque restent à ceux qui les ont dessinés. Et quand tu perds, ce n'est pas un accident : c'est la règle.
 
-L'idée était simple, et elle circule encore : puisque le racisme a privé les Noir·es de capital, donnons-leur des entreprises. L'émancipation passerait par le marché. Mais un demi-siècle plus tard, l'écart de patrimoine entre ménages blancs et noirs aux États-Unis reste massif. Et si ce n'était pas un échec accidentel, mais le produit logique du projet ?
+L'idée était simple. Elle circule encore : puisque le racisme a privé les Noir·es de capital, donnons-leur des entreprises. L'émancipation passerait par le marché. Mais un demi-siècle plus tard, l'écart de patrimoine entre ménages blancs et noirs aux États-Unis reste massif. Et si ce n'était pas un échec accidentel, mais le produit logique du projet ?
 
 ## Trois croyances qui tiennent le récit
 
@@ -32,7 +30,7 @@ Créer des entreprises suffirait à créer de la richesse et du pouvoir. En réa
 
 ### « C'est la tradition de Booker T. Washington »
 
-Ce serait une vieille stratégie noire d'auto-détermination. C'est exact, et c'est précisément le débat. En 1900, Washington fonde la *National Negro Business League* : promouvoir les entreprises noires et l'autosuffisance économique sans défier la ségrégation. C'est l'accommodation. W. E. B. Du Bois lui opposait une autre voie, le combat politique et l'éducation, plutôt que la respectabilité économique. Le débat n'a jamais cessé, et il tient en une question : la boutique ou le droit ?
+Ce serait une vieille stratégie noire d'auto-détermination. C'est exact. C'est précisément le débat. En 1900, Washington fonde la *National Negro Business League* : promouvoir les entreprises noires et l'autosuffisance économique sans défier la ségrégation. C'est l'accommodation. W. E. B. Du Bois lui opposait une autre voie, le combat politique et l'éducation, plutôt que la respectabilité économique. Le débat n'a jamais cessé. Il tient en une question : la boutique ou le droit ?
 
 ### « Le marché est neutre, seul le racisme individuel gêne »
 

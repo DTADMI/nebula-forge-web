@@ -73,11 +73,11 @@ En 2010, Eliezer Yudkowsky, chercheur en intelligence artificielle et fondateur 
 
 Le projet de HPMOR est double. D'abord, **montrer que le monde de Rowling est irrationnel** : chaque incohérence du canon devient un point de départ pour l'enquête de Harry. Pourquoi les sorciers n'utilisent-ils pas la magie pour résoudre la mort ? Pourquoi la société sorcière est-elle figée ? Comment fonctionne *vraiment* la magie ? Ensuite, **enseigner la rationalité** : HPMOR est un cours de méthode scientifique, de biais cognitifs, de théorie de la décision et de bayésianisme, déguisé en roman.
 
-**Ce que HPMOR réussit.** La reconstruction du worldbuilding est brillante. Yudkowsky imagine une magie qui a des règles, des principes sous-jacents, des limitations cohérentes. Le Choixpeau n'est pas un artefact folklorique mais un dispositif de lecture mentale. Les maisons ne sont pas des équipes de sport mais des philosophies pédagogiques. Voldemort n'est pas un mal abstrait mais un rationaliste nihiliste. Le système de magie devient un objet de science, et c'est fascinant.
+**Ce que HPMOR réussit.** La reconstruction du worldbuilding est brillante. Yudkowsky imagine une magie qui a des règles, des principes sous-jacents, des limitations cohérentes. Le Choixpeau n'est pas un artefact folklorique mais un dispositif de lecture mentale. Les maisons ne sont pas des équipes de sport mais des philosophies pédagogiques. Voldemort n'est pas un mal abstrait mais un rationaliste nihiliste. Le système de magie devient un objet de science, et c'est ce qui retient.
 
 **Ce que HPMOR rate.** Le personnage de Harry est insupportable. Il est arrogant, condescendant, et traite tous les autres personnages comme des idiots. Hermione, Ron, Dumbledore, McGonagall - tous sont réduits à des faire-valoir pour l'intellect surhumain de Harry. La prose est fonctionnelle au mieux, didactique au pire. Le livre est truffé de digressions pédagogiques qui cassent le rythme narratif. Et la fin - que je ne divulgue pas - est un *deus ex machina* qui trahit les principes mêmes que le livre prétend défendre.
 
-Plus profondément, HPMOR partage avec le capitalisme de la Silicon Valley une foi inébranlable dans la rationalité individuelle comme solution à tous les problèmes. La politique est absente. Les structures sociales ne sont jamais questionnées. Le problème, pour HPMOR, n'est pas que le pouvoir est concentré - c'est que ceux qui le détiennent ne sont pas assez intelligents. C'est une critique de l'irrationalité, pas une critique du pouvoir.
+HPMOR partage avec le capitalisme de la Silicon Valley une foi inébranlable dans la rationalité individuelle comme solution à tous les problèmes. La politique est absente. Les structures sociales ne sont jamais questionnées. Le problème, pour HPMOR, n'est pas que le pouvoir est concentré - c'est que ceux qui le détiennent ne sont pas assez intelligents. C'est une critique de l'irrationalité, pas une critique du pouvoir.
 
 ## 5. The Magicians : la dépression contre l'émerveillement
 
@@ -121,7 +121,7 @@ La prochaine œuvre - celle qui n'existe pas encore - devra le faire. Une fantas
 
 > **Approfondir : fanfiction, copyright et propriété des mondes**
 >
-> HPMOR existe dans une zone grise légale. Rowling a toujours toléré les fanfictions non commerciales, ce qui a permis à Yudkowsky de publier librement. Mais cette tolérance est révocable, et elle repose sur le bon vouloir d'une autrice dont les positions politiques (notamment sur les personnes trans) sont devenues notoirement hostiles. La question de fond est plus large : à qui appartient un monde imaginaire ? À son créateur ou à sa créatrice, ou à la communauté qui l'a fait vivre ? Le débat dépasse Harry Potter - il touche à la nature même de la culture à l'ère du copyright.
+> HPMOR existe dans une zone grise légale. Rowling a toujours toléré les fanfictions non commerciales, ce qui a permis à Yudkowsky de publier librement. Mais cette tolérance est révocable, et elle repose sur le bon vouloir d'une autrice dont les positions politiques (notamment sur les personnes trans) sont devenues notoirement hostiles. La question de fond est plus large : à qui appartient un monde imaginaire ? À son créateur ou à sa créatrice, ou à la communauté qui l'a fait vivre ? Le débat dépasse Harry Potter - il touche à la nature même de la culture, aujourd'hui régie par le copyright.
 
 ---
 

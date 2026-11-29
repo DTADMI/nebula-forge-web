@@ -8,12 +8,11 @@ titleEn: "Friendship, the most democratic of relationships: how neoliberalism
 excerpt: La solitude tue autant que 15 cigarettes par jour. En 1990, 33 % des
   états-unien·es avaient dix ami·es proches ; en 2021, 13 %. L'amitié - la
   relation la plus volontaire, la plus égalitaire, la plus démocratique - est
-  précisément celle que le néolibéralisme détruit. Voici pourquoi, et comment la
-  reprendre.
+  précisément celle que le néolibéralisme détruit. Ce qu'il détruit, et comment la reprendre.
 excerptEn: Loneliness kills as much as 15 cigarettes a day. In 1990, 33% of
   Americans had ten close friends; in 2021, 13%. Friendship - the most
   voluntary, most egalitarian, most democratic relationship - is precisely the
-  one neoliberalism destroys. Here is why, and how to take it back.
+  one neoliberalism destroys. The mechanism, and how to take it back.
 category: Démocratie & Société
 date: 2026-09-17
 status: published

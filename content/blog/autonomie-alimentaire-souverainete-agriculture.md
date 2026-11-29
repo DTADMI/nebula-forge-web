@@ -54,7 +54,7 @@ L'autonomie alimentaire, c'est la sortie de ces trois piliers.
 
 ## Comment créer, gérer et maintenir l'autonomie
 
-L'agroécologie, d'abord, est le socle : produire avec la nature, pas contre elle, rotations, polycultures, fertilité naturelle, sans pesticides ni engrais de synthèse. C'est ce que défend La Via Campesina comme pierre angulaire de la souveraineté alimentaire : une agriculture vivante, pas industrielle.
+L'agroécologie, d'abord, est le socle : produire avec la nature, pas contre elle, rotations, polycultures, fertilité naturelle, sans pesticides ni engrais de synthèse. C'est ce que défend La Via Campesina comme base de la souveraineté alimentaire : une agriculture vivante, pas industrielle.
 
 Les circuits courts, ensuite : relier directement producteurs et consommateurs, par les AMAP, les marchés publics, les épiceries coopératives. Le circuit court supprime l'intermédiaire, les trois chaînes, et repaie le travail paysan.
 

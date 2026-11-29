@@ -37,7 +37,7 @@ Trois leçons en découlent, et aucune n'est nostalgique. Un service d'eau tient
 
 Plusieurs villes ont ensuite **repris** la gestion directe de leur eau, Paris étant l'un des exemples les plus documentés ([Wikipédia, municipalisation](https://en.wikipedia.org/wiki/Municipalization)).
 
-Les motifs invoqués sont presque toujours les mêmes : tarif, transparence, sous-investissement, et refus d'une rente garantie. Il faut noter deux choses, sans complaisance. D'abord, le retour en gestion publique suppose de **reconstituer une capacité technique** - ingénieurs, laboratoires, comptabilité analytique - que la délégation avait fait disparaître : c'est un coût réel, souvent sous-estimé. Ensuite, la gestion publique ne garantit rien par elle-même : elle rend l'arbitrage **visible**, ce qui est beaucoup, mais elle peut aussi produire du sous-investissement sans sanction, puisque personne n'est évalué sur le réseau.
+Les motifs invoqués sont presque toujours les mêmes : tarif, transparence, sous-investissement, et refus d'une rente garantie. Deux choses comptent, sans complaisance. D'abord, le retour en gestion publique suppose de **reconstituer une capacité technique** - ingénieurs, laboratoires, comptabilité analytique - que la délégation avait fait disparaître : c'est un coût réel, souvent sous-estimé. Ensuite, la gestion publique ne garantit rien par elle-même : elle rend l'arbitrage **visible**, ce qui est beaucoup, mais elle peut aussi produire du sous-investissement sans sanction, puisque personne n'est évalué sur le réseau.
 
 Autrement dit, le choix n'est pas entre un bon et un mauvais modèle, mais entre deux façons de rendre des comptes : par contrat, ou devant le conseil municipal et les usagers.
 

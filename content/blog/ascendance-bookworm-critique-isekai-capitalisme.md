@@ -4,11 +4,9 @@ order: 146
 title: "Ascendance of a Bookworm : l'isekai qui apprend aux pauvres à mériter leur repas"
 titleEn: "Ascendance of a Bookworm: the isekai that teaches the poor to earn their meal"
 excerpt: "La série est charmante, et pour de bonnes raisons. Mais sous les livres et la fabrication du papier,
-  elle enseigne une leçon très précise : celui qui ne travaille pas ne mange pas. Voici pourquoi cette
-  leçon paraît évidente, d'où elle vient, et comment des sociétés entières ont fait autrement."
+  elle enseigne une leçon très précise : celui qui ne travaille pas ne mange pas. D'où vient cette leçon, pourquoi elle paraît évidente, et comment des sociétés entières ont fait autrement."
 excerptEn: "The series is charming, for good reasons. But under the books and papermaking, it teaches a
-  very precise lesson: whoever does not work does not eat. Here is why that lesson feels obvious, where
-  it comes from, and how whole societies did otherwise."
+  very precise lesson: whoever does not work does not eat. Where that lesson comes from, why it feels obvious, and how whole societies did otherwise."
 category: Culture & Médias
 date: 2026-10-13
 status: published

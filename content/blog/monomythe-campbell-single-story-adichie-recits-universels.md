@@ -59,7 +59,7 @@ Adichie ne parle pas de structure, elle parle de **pouvoir**. Sa conférence de 
 
 Sa formulation est d'une précision qui échappe souvent aux citations : **le problème d'un stéréotype n'est pas qu'il soit faux, mais qu'il soit incomplet**. Un stéréotype ne ment pas forcément ; il coupe. Et elle ajoute la règle qui fait le lien avec Campbell : montrez un peuple comme une seule chose, encore et encore, et c'est ce qu'il devient.
 
-Point crucial, et souvent oublié : Adichie ne dit pas que toutes les histoires se valent, ni qu'il n'y a pas de vérité. Elle dit que la puissance d'une histoire vient de sa **répétition**, et que celui qui a le pouvoir de raconter décide de ce qui sera répété. Le récit unique n'est pas une erreur de perception : c'est un **rapport de forces éditorial**.
+Point souvent oublié : Adichie ne dit pas que toutes les histoires se valent, ni qu'il n'y a pas de vérité. Elle dit que la puissance d'une histoire vient de sa **répétition**, et que celui qui a le pouvoir de raconter décide de ce qui sera répété. Le récit unique n'est pas une erreur de perception : c'est un **rapport de forces éditorial**.
 
 ## La contradiction
 

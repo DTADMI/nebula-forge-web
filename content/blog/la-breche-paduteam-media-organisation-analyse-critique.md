@@ -68,7 +68,7 @@ Et la personnalité devient l'infrastructure, enfin. Les chaînes reposent sur d
 
 Trois choses, sans réserve.
 
-Le marxisme est assumé, d'abord. Dans un paysage où la plupart des organisations de gauche parlent de justice sociale et évitent le mot, dire communiste marxiste est un choix coûteux, et il est fait.
+Le marxisme est assumé, d'abord. Dans un milieu où la plupart des organisations de gauche parlent de justice sociale et évitent le mot, dire communiste marxiste est un choix coûteux, et il est fait.
 
 L'anti-impérialisme est traité comme central, pas comme ornement, ensuite. Un documentaire sur Cuba et la solidarité anti-impérialiste, avec 148 séances organisées, ce n'est pas une déclaration de principe : c'est du travail. C'est exactement le volet que nous avons trouvé absent de tous les programmes de gauche que nous avons comparés, Regina 1933, CNR 1944, Porto Alegre, Kerala, Barcelone, Vienne. Sur ce point précis, leur pratique est en avance sur ces programmes.
 

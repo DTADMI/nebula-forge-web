@@ -86,7 +86,7 @@ Et il y a pire : la recherche sur Los Angeles (Urban Affairs Review) montre que 
 
 ## Ce que ça coûte : les bénévoles sont les sacrifiés du système
 
-Voici la boucle, en clair : l'État se retire, l'entraide comble le trou, la pression sociale retombe, l'État a une excuse pour rester retiré, l'entraide s'épuise, les bénévoles portent le coût moral et matériel, les personnes aidées restent misérables, parce que le système reste fondamentalement défaillant.
+Voici la boucle, en clair : l'État se retire, l'entraide comble le trou, la pression sociale retombe, l'État a une excuse pour rester retiré, l'entraide s'épuise, les bénévoles portent le coût moral et matériel, les personnes aidées restent misérables, parce que le système reste défaillant.
 
 Les bénévoles ne sont pas la solution. Ils sont l'amortisseur. Ils encaissent le choc pour que le système ne se brise pas, et leur sacrifice est présenté comme une vertu alors que c'est une défaillance.
 

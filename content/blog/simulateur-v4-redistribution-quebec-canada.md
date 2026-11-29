@@ -18,7 +18,7 @@ status: published
 slug: simulateur-v4-redistribution-quebec-canada
 ---
 
-Notre simulateur de redistribution économique passe en **version 4** - une refonte majeure qui transforme un outil fiscal en un véritable **laboratoire de politiques publiques interactif**.
+Notre simulateur de redistribution économique passe en **version 4** - une refonte majeure qui transforme un outil fiscal en un **laboratoire de politiques publiques interactif**.
 
 Vous avez déjà utilisé un budget en ligne et trouvé les chiffres plausibles sans pouvoir les vérifier. Ici, chaque curseur est explicite, et chaque résultat, discutable.
 

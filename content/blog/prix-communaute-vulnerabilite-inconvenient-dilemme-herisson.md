@@ -5,11 +5,9 @@ title: "Le prix de la communauté, c'est la vulnérabilité et l'inconvénient"
 titleEn: "The price of community is vulnerability and inconvenience"
 excerpt: "On vend la communauté comme un confort : des gens, du soutien, de la chaleur. Mais elle coûte
   exactement ce qu'elle vaut : se montrer, être présent, supporter les autres, perdre du temps, grandir
-  ensemble. Voici pourquoi ce prix est réel, pourquoi il est parfois juste, et dans quels cas il devient
-  une arnaque."
+  ensemble. Ce prix est réel, parfois juste ; dans quels cas il devient une arnaque."
 excerptEn: "Community is sold as comfort: people, support, warmth. But it costs exactly what it is worth:
-  being seen, being present, bearing with others, losing time, growing together. Here is why that price is
-  real, when it is fair, and when it becomes a bad deal."
+  being seen, being present, bearing with others, losing time, growing together. That price is real, sometimes fair; when it becomes a bad deal."
 category: Société
 date: 2026-10-14
 status: published

@@ -10,8 +10,7 @@ excerpt: "Le plus grand « parti » de chaque élection, ce sont les
   comment la gauche peut gagner en allant vers les gens."
 excerptEn: "The biggest 'party' of every election is the abstainers: the young,
   the poor, renters, racialized people. Yet a socialist won New York by knocking
-  on a million doors. Here is why we only court voters, why it is a dead end,
-  and how the left can win by going to the people."
+  on a million doors. Courting only voters is a dead end; the left can win by going to the people."
 category: Démocratie & Société
 date: 2026-09-17
 status: published

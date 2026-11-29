@@ -59,7 +59,7 @@ Adichie does not talk about structure, she talks about **power**. Her July 2009 
 
 Her formulation is more precise than the quotations usually suggest: **the problem with a stereotype is not that it is untrue, but that it is incomplete**. A stereotype does not necessarily lie; it cuts. And she adds the rule that links her to Campbell: show a people as one thing, over and over again, and that is what they become.
 
-A crucial point, often forgotten: Adichie does not say all stories are equal, nor that there is no truth. She says the power of a story comes from its **repetition**, and that whoever has the power to tell decides what gets repeated. The single story is not a perceptual error: it is an **editorial balance of forces**.
+A point often forgotten: Adichie does not say all stories are equal, nor that there is no truth. She says the power of a story comes from its **repetition**, and that whoever has the power to tell decides what gets repeated. The single story is not a perceptual error: it is an **editorial balance of forces**.
 
 ## The contradiction
 

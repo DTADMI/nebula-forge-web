@@ -210,7 +210,7 @@ La prochaine fois qu'on vous dira qu'une œuvre « appartient » désormais à l
 
 Aucune de ces pistes n'est une affaire purement individuelle. Elles dépendent de conditions matérielles : qui finance les artistes, qui possède les médias, qui contrôle la distribution.
 
-Dans notre simulateur, le module **Médias, journalisme et démocratie** montre ce que change un écosystème médiatique pluraliste face à la concentration. Le module **CSGU** montre ce que devient la création quand les artistes sont financés hors du marché - donc libres de refuser le « cool » rentable. Les modules **coopératives** (média, éducation, consommation) montrent, eux, la construction d'institutions culturelles collectives.
+Dans notre simulateur, le module **Médias, journalisme et démocratie** montre ce que change un milieu médiatique pluraliste face à la concentration. Le module **CSGU** montre ce que devient la création quand les artistes sont financés hors du marché - donc libres de refuser le « cool » rentable. Les modules **coopératives** (média, éducation, consommation) montrent, eux, la construction d'institutions culturelles collectives.
 
 👉 **[Accéder au simulateur](/simulator)**
 

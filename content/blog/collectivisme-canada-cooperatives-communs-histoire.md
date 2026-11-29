@@ -258,7 +258,7 @@ La province est marquée par le contrat de Churchill Falls, signé en 1969 pour 
 
 ### Le Nord
 
-Les coopératives arctiques, réunies depuis 1972 dans Arctic Co-operatives, appartiennent à plus de trente coopératives communautaires inuites, métisses et des Premières Nations. Elles gèrent des magasins, du carburant et des services dans des communautés isolées. Les sociétés d'État territoriales et les ententes sur les revendications, comme celle qui a créé le Nunavut en 1999, complètent ce paysage.
+Les coopératives arctiques, réunies depuis 1972 dans Arctic Co-operatives, appartiennent à plus de trente coopératives communautaires inuites, métisses et des Premières Nations. Elles gèrent des magasins, du carburant et des services dans des communautés isolées. Les sociétés d'État territoriales et les ententes sur les revendications, comme celle qui a créé le Nunavut en 1999, complètent ce tableau.
 
 ### Les relations interprovinciales
 

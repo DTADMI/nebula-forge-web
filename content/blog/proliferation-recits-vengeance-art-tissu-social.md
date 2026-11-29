@@ -127,7 +127,7 @@ La prochaine fois qu'un épisode vous offrira de solder un compte, posez-vous un
 
 Ces récits ne tombent pas du ciel. Ils dépendent de qui produit, de qui diffuse, et de ce que le système récompense. Un système qui gagne à optimiser l'indignation produira de l'indignation ; un système qui finance la création hors du clic peut produire autre chose.
 
-Dans notre simulateur, le module **Médias, journalisme et démocratie** montre ce que change un écosystème médiatique pluraliste face à la concentration. Le module **Dépolitisation** montre comment un récit qui personnalise les problèmes sociaux détourne de l'analyse structurelle. Le module **CSGU** montre ce que devient la création quand les artistes sont financés hors du marché, donc libres de refuser « la revanche rentable ». Les modules **coopératives** (éducation, média) montrent, eux, la construction d'institutions culturelles collectives.
+Dans notre simulateur, le module **Médias, journalisme et démocratie** montre ce que change un milieu médiatique pluraliste face à la concentration. Le module **Dépolitisation** montre comment un récit qui personnalise les problèmes sociaux détourne de l'analyse structurelle. Le module **CSGU** montre ce que devient la création quand les artistes sont financés hors du marché, donc libres de refuser « la revanche rentable ». Les modules **coopératives** (éducation, média) montrent, eux, la construction d'institutions culturelles collectives.
 
 👉 **[Accéder au simulateur](/simulator)**
 

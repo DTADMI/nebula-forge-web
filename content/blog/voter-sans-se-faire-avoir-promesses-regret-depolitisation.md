@@ -57,7 +57,7 @@ Que faut-il en conclure ? Pas que le gouvernement ment. Plutôt ceci : **les pro
 
 ## La dépolitisation n'est pas de la paresse, c'est un produit
 
-Le mot « apathie » est un jugement moral posé sur un comportement rationnel. Regardons les chiffres.
+Le mot « apathie » est un jugement moral posé sur un comportement rationnel. Les chiffres le disent.
 
 À l'élection du 5 octobre 2026, la participation a été de **66,9 %**. Le parti vainqueur a donc été porté au pouvoir par moins d'une personne sur cinq inscrite sur les listes (18,5 %). Ce n'est pas un détail arithmétique : c'est la mesure exacte du mandat.
 

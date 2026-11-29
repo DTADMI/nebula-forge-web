@@ -31,7 +31,7 @@ Vous avez déjà touché du bois, évité de passer sous une échelle, ou gardé
 
 ## Pilier 1 : La croyance en la magie
 
-En 2014, une étude publiée dans *SAGE Open* affirmait : **la croyance en la magie est une propriété fondamentale de l'esprit humain**. Même les individus qui se considèrent parfaitement rationnels manifestent des croyances magiques implicites. Nous désirons profondément que des forces transcendent le matériel.
+En 2014, une étude publiée dans *SAGE Open* affirmait : **la croyance en la magie est une propriété fondamentale de l'esprit humain**. Même les individus qui se considèrent parfaitement rationnels manifestent des croyances magiques implicites. Nous désirons que des forces transcendent le matériel.
 
 La croyance magique a simplement changé de vocabulaire. Moins de gris-gris, plus de « manifestation », de « loi de l'attraction » et de cristaux sur les réseaux sociaux : le même désir que des forces supérieures s'occupent de nos problèmes - et la même industrie pour le vendre.
 
@@ -91,11 +91,11 @@ Comment le capitalisme exploite ce pilier :
 
 Nous préférons les explications simples. Le rasoir d'Occam n'est pas qu'un principe philosophique - c'est un **mécanisme cognitif profond**, documenté expérimentalement (*Cognitive Psychology*, 2024). Nous valorisons l'efficacité cognitive : une explication qui résout le problème avec le minimum d'effort mental est perçue comme plus satisfaisante. C'est un mécanisme adaptatif - économiser l'énergie cognitive était crucial pour la survie.
 
-Mais voici le piège, et il est fascinant.
+Mais le piège est là.
 
 Une étude récente publiée sur OSF (2025) a découvert un résultat contre-intuitif majeur : **les personnes qui adhèrent aux théories du complot ne préfèrent PAS les explications simples. Elles préfèrent les explications COMPLEXES qui *overfittent* les données** - c'est-à-dire qui expliquent TROP, qui rendent compte de chaque détail, même ceux qui n'ont pas besoin d'explication.
 
-La différence cruciale : ce n'est pas la simplicité qu'elles cherchent. C'est la **CERTITUDE**. Une explication qui rend compte de TOUT - chaque événement, chaque anomalie, chaque coïncidence - élimine l'incertitude. Elle est fausse, mais confortable.
+La différence : ce n'est pas la simplicité qu'elles cherchent. C'est la **CERTITUDE**. Une explication qui rend compte de TOUT - chaque événement, chaque anomalie, chaque coïncidence - élimine l'incertitude. Elle est fausse, mais confortable.
 
 Le capitalisme exploite ce pilier de façon industrielle :
 - **Théories du complot comme produit** : clics, engagement, publicités. Un complot est un produit viral.

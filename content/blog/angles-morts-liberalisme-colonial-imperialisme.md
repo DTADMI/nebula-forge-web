@@ -9,13 +9,12 @@ excerpt: "Une partie de la bien-pensance condamne Poutine, Trump ou Pékin avec
   une énergie sans limite, et traverse le monde avec une sérénité intacte. Le
   colonialisme n'y est jamais une structure : c'est un accident du passé, une
   erreur de l'histoire, un musée à réparer. Or le libéralisme n'a pas seulement
-  toléré l'empire : il s'est construit avec lui. Voici pourquoi ce silence est
-  un choix, et ce qu'il protège."
+  toléré l'empire : il s'est construit avec lui. Ce silence est un choix. Il protège quelque chose."
 excerptEn: "Part of bien-pensance opinion denounces Putin, Trump or Beijing with
   limitless energy, and moves through the world with an intact serenity. In it,
   colonialism is never a structure: it is an accident of the past, a museum to
   repair. Yet liberalism did not merely tolerate empire: it was built with it.
-  Here is why that silence is a choice, and what it protects."
+  That silence is a choice, and it protects something."
 category: Économie politique
 date: 2026-09-29
 status: published

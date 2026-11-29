@@ -57,7 +57,7 @@ Les conflits autour de l'accès aux médicaments ont conduit à préciser, en 20
 
 ## 5. Les contre-institutions
 
-Face à cette clôture, un écosystème de pratiques inverses s'est développé, et il est instructif parce qu'il montre que **d'autres règles sont possibles**.
+Face à cette clôture, un ensemble de pratiques inverses s'est développé, et il est instructif parce qu'il montre que **d'autres règles sont possibles**.
 
 Les licences **libres** utilisent le droit d'auteur pour garantir des libertés plutôt que des restrictions, la clause dite de *copyleft* imposant que les versions dérivées restent sous la même licence ([Wikipédia](https://en.wikipedia.org/wiki/Copyleft)). Les licences **Creative Commons** ont rendu cette pratique utilisable par des millions d'auteurs ([Wikipédia](https://en.wikipedia.org/wiki/Creative_Commons)). Le mouvement de l'**accès ouvert** a transformé l'édition scientifique, en exigeant que les articles financés publiquement soient lisibles gratuitement ([Wikipédia](https://en.wikipedia.org/wiki/Open_access)).
 

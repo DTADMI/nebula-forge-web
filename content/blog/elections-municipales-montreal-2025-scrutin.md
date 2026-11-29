@@ -123,7 +123,7 @@ Notre simulateur vous permet de rejouer ce scrutin en partant de votre situation
 
 Chaque notion utilisée ici - contrôle des loyers, logement social, obligation de mixité, intervention policière - est définie, avec son histoire, ses mythes et des exemples, dans notre [glossaire](/glossaire). La liste complète et les liens vers les sources officielles sont dans [les programmes de 2025](/blog/elections-municipales-montreal-2025-programmes).
 
-Le basculement du 2 novembre n'est pas une parenthèse. C'est ce qui arrive à une gauche de gouvernement quand elle s'use au pouvoir, se divise sur sa gauche et laisse le terrain de la colère populaire à une droite municipale qui a compris, avant elle, que le logement et l'itinérance seraient les deux véritables portes d'entrée de cette élection. La leçon n'est pas « il faut se rassembler » : c'est qu'une politique municipale de gauche doit produire des résultats visibles **sur l'habitation**, là où la vie des gens devient ingérable. Le reste, les Montréalais finissent par ne plus y croire.
+Le basculement du 2 novembre n'est pas une parenthèse. C'est ce qui arrive à une gauche de gouvernement quand elle s'use au pouvoir, se divise sur sa gauche et laisse le terrain de la colère populaire à une droite municipale qui a compris, avant elle, que le logement et l'itinérance seraient les deux portes d'entrée de cette élection. La leçon n'est pas « il faut se rassembler » : c'est qu'une politique municipale de gauche doit produire des résultats visibles **sur l'habitation**, là où la vie des gens devient ingérable. Le reste, les Montréalais finissent par ne plus y croire.
 
 > **Pour aller plus loin**
 >

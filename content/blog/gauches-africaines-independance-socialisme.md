@@ -131,7 +131,7 @@ Je n'ai pas mesuré les effets des politiques : les données sur la pauvreté, l
 
 Enfin, mon corpus est largement anglophone et francophone ; il laisse de côté les travaux en portugais et en swahili qui documentent l'Angola, le Mozambique et la Tanzanie de l'intérieur.
 
-Une question reste ouverte. Si les socialismes africains ont échoué en grande partie à cause de la guerre froide et de la dette, que devient leur héritage dans un monde où la Chine finance les infrastructures et où les mouvements sociaux se passent de partis ? La réponse n'est pas écrite ; elle n'est pas seulement africaine.
+Une question reste ouverte. Si les socialismes africains ont échoué en grande partie à cause de la guerre froide et de la dette, que devient leur héritage quand la Chine finance les infrastructures et que les mouvements sociaux se passent de partis ? La réponse n'est pas écrite ; elle n'est pas seulement africaine.
 
 > **Approfondir : le panafricanisme, de Du Bois à Nkrumah**
 >

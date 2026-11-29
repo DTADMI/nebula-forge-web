@@ -46,7 +46,7 @@ C'est l'équivalent de crever les pneus d'une ambulance, puis de dire que le pro
 
 ## Le diagnostic : six chiffres qui font mal
 
-Avant de débunker les mythes, regardons l'ampleur du carnage :
+Avant de débunker les mythes, l'ampleur du carnage :
 
 | Indicateur | Donnée | Source |
 |---|---|---|
@@ -105,7 +105,7 @@ Et si vous pensez que c'est déjà le pire, attendez de voir Taïwan. L'île de 
 
 Les listes d'attente ne sont pas une loi de la nature. Ce sont le résultat direct de décisions budgétaires.
 
-Regardons le classement du Commonwealth Fund Mirror Mirror 2024 :
+Le classement du Commonwealth Fund Mirror Mirror 2024 :
 
 | Rang | Pays | Accès aux soins | Résultats |
 |---|---|---|---|

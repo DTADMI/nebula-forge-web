@@ -274,7 +274,7 @@ Un sondage dit ce que les gens déclarent ; un simulateur dit ce qu'une mesure f
 >
 > **Approfondir : le cadrage change la réponse**
 >
-> Tversky et Kahneman ont montré en 1981 que la formulation d'un problème change les choix, même quand les options sont logiquement identiques. Leur exemple le plus célèbre porte sur un programme de santé présenté en termes de vies sauvées ou de vies perdues : les préférences s'inversent.
+> Tversky et Kahneman ont montré en 1981 que la formulation d'un problème change les choix, même quand les options sont logiquement identiques. Leur exemple le plus célèbre porte sur un programme de santé présenté sous l'angle des vies sauvées ou des vies perdues : les préférences s'inversent.
 >
 > Appliqué aux sondages, cela signifie qu'une question sur « l'immigration » ne mesure pas la même chose qu'une question sur « l'accueil des réfugiés », même si le sujet est le même. Le cadrage fait partie de la mesure.
 >

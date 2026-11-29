@@ -46,7 +46,7 @@ Les autres professions, infirmières, pharmaciens, dentistes, sages-femmes, opto
 
 ## Voyage dans le temps : comment les grandes civilisations répartissaient les soins
 
-Avant de réformer, regardons comment les meilleurs systèmes de l'histoire ont résolu ce problème, car c'est un problème que chaque civilisation a dû résoudre, et que plusieurs ont mieux résolu que nous.
+Avant de réformer, un détour par les meilleurs systèmes de l'histoire, qui ont résolu ce problème : car c'est un problème que chaque civilisation a dû résoudre, et que plusieurs ont mieux résolu que nous.
 
 ### 1. L'Égypte ancienne (3000-500 av. J.-C.) : la spécialisation sans hiérarchie rigide
 
@@ -88,7 +88,7 @@ Résultat : environ 33 000 médecins de famille pour 11 millions d'habitants, 1 
 
 ## La répartition actuelle : un gaspillage de compétences
 
-Maintenant, regardons notre propre système avec des yeux neufs. Voici le tableau des professions, leur formation, ce qu'elles savent faire, et les limites légales qui les brident :
+Maintenant, le nôtre, avec des yeux neufs. Voici le tableau des professions, leur formation, ce qu'elles savent faire, et les limites légales qui les brident :
 
 | Profession | Formation | Pourrait faire | Plafonné par |
 |---|---|---|---|

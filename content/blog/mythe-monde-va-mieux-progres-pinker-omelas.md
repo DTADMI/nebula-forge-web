@@ -53,7 +53,7 @@ Comme l'écrit la revue *The Nation* dans une critique dévastatrice : « Presqu
 
 ## 3. Le « on fait plus avec moins » : une vérité tronquée
 
-L'argument du « on fait plus avec moins » mérite une attention particulière, parce qu'il est techniquement vrai - et profondément trompeur.
+L'argument du « on fait plus avec moins » mérite une attention particulière, parce qu'il est techniquement vrai - et trompeur.
 
 Oui, l'efficacité technique a augmenté. On produit plus de nourriture par hectare, plus d'énergie par unité de capital, plus de biens par heure de travail. C'est le progrès technique. Mais ce progrès technique n'a rien de naturel ni d'automatique : il est le produit d'investissements collectifs (recherche publique, éducation, infrastructures) que le capitalisme s'approprie sans les payer. Et surtout, il ne dit rien sur la *distribution* de ce surplus.
 
@@ -87,7 +87,7 @@ La seule position matérialiste est celle-ci : le futur n'est écrit nulle part.
 
 ## 6. Construire l'abondance, pas gérer la pénurie
 
-Il y a pourtant un point, et il est crucial, qu'il serait absurde de rater.
+Il y a pourtant un point qu'il serait absurde de rater.
 
 La gauche ne gagnera pas en demandant des sacrifices. « Serrez-vous la ceinture pour la planète », « acceptez de perdre des avantages pour plus de justice » : ce discours est électoralement suicidaire et politiquement absurde. Il prend le cadre de la droite - la pénurie, le manque, la concurrence pour des ressources limitées - et le retourne contre les gens ordinaires. Il demande aux dominé·e·s de payer pour la sortie d'un système qui les domine.
 

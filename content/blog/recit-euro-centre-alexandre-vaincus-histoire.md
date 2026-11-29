@@ -65,7 +65,7 @@ Après Persépolis et les Taïnos, il reste le cas où l'effacement n'a pas seul
 
 ### La phrase qui a fait le travail
 
-En 1837, dans ses *Leçons sur la philosophie de l'histoire*, Hegel écrit que l'Afrique ne constitue aucune partie historique du monde. Ce n'est pas une remarque isolée : la littérature universitaire y voit aujourd'hui l'un des actes d'effacement philosophique les plus lourds de conséquence de la tradition intellectuelle moderne, et, selon plusieurs travaux, une véritable technologie coloniale : d'abord on déclare un peuple hors de l'histoire, ensuite on justifie de le gouverner.
+En 1837, dans ses *Leçons sur la philosophie de l'histoire*, Hegel écrit que l'Afrique ne constitue aucune partie historique du monde. Ce n'est pas une remarque isolée : la littérature universitaire y voit aujourd'hui l'un des actes d'effacement philosophique les plus lourds de conséquence de la tradition intellectuelle moderne, et, selon plusieurs travaux, une technologie coloniale : d'abord on déclare un peuple hors de l'histoire, ensuite on justifie de le gouverner.
 
 Il faut mesurer la mécanique, car c'est celle de tout l'article : on ne dit pas que les sources manquent, on dit que le sujet n'existe pas. Puis on organise le monde en conséquence, et les sources manquent vraiment.
 

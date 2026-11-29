@@ -43,7 +43,7 @@ Cette confusion a un cousin direct, que nous avons déjà analysé ailleurs : l'
 
 > **Approfondir : pourquoi le sombre nous paraît profond**
 >
-> Il y a une raison cognitive simple. Un personnage sombre produit plus d'**explications** à chercher : pourquoi est-il comme ça ? Que cache-t-il ? La curiosité morale (Wylie et Gantman, 2023) est satisfaite par cette énigme, et cette satisfaction se confond facilement avec de la profondeur. À l'inverse, un personnage franchement bon offre peu d'énigme, et la philosophe Susan Wolf a montré dès 1982 que la bonté morale sans faille nous paraît presque **ennuyeuse**, voire suspecte. Le piège n'est donc pas d'aimer les personnages sombres : c'est de prendre le plaisir de l'énigme pour une preuve de vérité morale. On peut trouver un personnage fascinant et le trouver détestable. Les deux tiennent ensemble.
+> Il y a une raison cognitive simple. Un personnage sombre produit plus d'**explications** à chercher : pourquoi est-il comme ça ? Que cache-t-il ? La curiosité morale (Wylie et Gantman, 2023) est satisfaite par cette énigme, et cette satisfaction se confond facilement avec de la profondeur. À l'inverse, un personnage franchement bon offre peu d'énigme, et la philosophe Susan Wolf a montré dès 1982 que la bonté morale sans faille nous paraît presque **ennuyeuse**, voire suspecte. Le piège n'est donc pas d'aimer les personnages sombres : c'est de prendre le plaisir de l'énigme pour une preuve de vérité morale. On peut trouver un personnage intéressant et le trouver détestable. Les deux tiennent ensemble.
 >
 > - Susan Wolf, « Moral Saints », *The Journal of Philosophy*, vol. 79, n° 8, 1982, p. 419-439.
 > - Wylie et Gantman, *Scientific Reports*, vol. 13, 2023, DOI 10.1038/s41598-023-30312-9.
@@ -246,7 +246,7 @@ La prochaine fois qu'on vous dira qu'un abuseur fictif « est compliqué », dem
 
 Aucun de ces réflexes n'est purement individuel. Ils dépendent de qui produit les récits, de qui les diffuse, et de ce que le système récompense. Une industrie qui gagne à rendre aimable un personnage abusif produira des personnages abusifs aimables.
 
-Dans notre simulateur, le module **Dépolitisation** montre comment un récit qui personnalise les problèmes sociaux détourne de l'analyse structurelle. Le module **Médias, journalisme et démocratie** montre ce que change un écosystème médiatique pluraliste face à la concentration. Le module **CSGU** montre ce que devient la création quand les artistes sont financés hors du marché - donc libres de refuser le « méchant rentable ». Les modules **coopératives** (éducation, média) montrent, eux, la construction d'institutions culturelles collectives.
+Dans notre simulateur, le module **Dépolitisation** montre comment un récit qui personnalise les problèmes sociaux détourne de l'analyse structurelle. Le module **Médias, journalisme et démocratie** montre ce que change un milieu médiatique pluraliste face à la concentration. Le module **CSGU** montre ce que devient la création quand les artistes sont financés hors du marché - donc libres de refuser le « méchant rentable ». Les modules **coopératives** (éducation, média) montrent, eux, la construction d'institutions culturelles collectives.
 
 👉 **[Accéder au simulateur](/simulator)**
 

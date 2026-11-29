@@ -123,7 +123,7 @@ C'est la famille la plus dommageable, parce qu'elle prétend parler d'autisme sa
 
 Sheldon Cooper est le cas d'école. Les créateurs de *The Big Bang Theory* ont toujours évité le mot autisme. Une étude de 2022 publiée dans *Studies in Social Justice* montre que ce refus n'exempte pas la série du validisme : Sheldon est stéréotypé, et ses amis le maltraitent régulièrement, ce qui déclenche de la honte chez les spectateurs autistes et valide les préjugés chez les autres. La même étude compare Abed Nadir, dans *Community* : la série a assumé le personnage, fait des recherches, et l'entourage d'Abed le soutient. Deux sitcoms, deux traitements, deux effets.
 
-Il faut préciser un point, parce qu'il est souvent mal compris. Le problème n'est pas que Sheldon soit autiste codé : c'est qu'il soit codé autiste et traité comme un problème par ses amis, sans que la série nomme la violence. Le rire du public tient lieu de jugement, et ce jugement tombe sur le personnage, pas sur ceux qui le maltraitent.
+Un point est souvent mal compris. Le problème n'est pas que Sheldon soit autiste codé : c'est qu'il soit codé autiste et traité comme un problème par ses amis, sans que la série nomme la violence. Le rire du public tient lieu de jugement, et ce jugement tombe sur le personnage, pas sur ceux qui le maltraitent.
 
 Shaun Murphy, dans *The Good Doctor*, est chirurgien autiste, joué par un acteur non autiste, et la série a été critiquée pour avoir fait du handicap une collection de tics au service de l'émotion des personnages neurotypiques. La série a aussi été défendue par une partie du public autiste, qui y voit une représentation imparfaite mais réelle. Il faut tenir les deux : la critique du stéréotype et la reconnaissance d'une visibilité.
 

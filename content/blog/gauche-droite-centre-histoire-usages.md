@@ -31,7 +31,7 @@ Le mot « gauche » ne désigne donc pas encore la social-démocratie. Il désig
 
 Au XXe siècle, la gauche se structure autour de deux pôles : la **social-démocratie**, qui veut réguler le capitalisme et redistribuer par l'État, et le **communisme**, qui veut abolir la propriété privée des moyens de production. La droite se structure autour du **libéralisme économique**, du **conservatisme** et, dans certains pays, du **nationalisme**.
 
-La guerre froide simplifie le paysage : gauche = URSS et partis communistes, droite = États-Unis et libéraux. Cette simplification a fait des dégâts. Elle a notamment assimilé la gauche à un régime autoritaire, et elle a laissé croire que la droite était la seule défense de la liberté.
+La guerre froide simplifie la situation : gauche = URSS et partis communistes, droite = États-Unis et libéraux. Cette simplification a fait des dégâts. Elle a notamment assimilé la gauche à un régime autoritaire, et elle a laissé croire que la droite était la seule défense de la liberté.
 
 **Norberto Bobbio** a proposé une définition célèbre : la gauche se définit par la **priorité de l'égalité**, la droite par la **priorité de la liberté**. La définition est utile, et elle est insuffisante : elle ne dit pas de quelle égalité on parle, ni de quelle liberté, ni comment les deux se combinent.
 

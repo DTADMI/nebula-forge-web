@@ -78,7 +78,7 @@ But here's the trap, and it's fascinating.
 
 A recent study published on OSF (2025) discovered a major counterintuitive finding: **people who endorse conspiracy theories do NOT prefer simple explanations. They prefer COMPLEX explanations that *overfit* the data** - meaning they explain TOO MUCH, accounting for every detail, even those that don't need explanation.
 
-The crucial difference: it's not simplicity they're seeking. It's **CERTAINTY**. An explanation that accounts for EVERYTHING - every event, every anomaly, every coincidence - eliminates uncertainty. It's false, but comforting.
+The difference: it's not simplicity they're seeking. It's **CERTAINTY**. An explanation that accounts for EVERYTHING - every event, every anomaly, every coincidence - eliminates uncertainty. It's false, but comforting.
 
 Capitalism exploits this pillar industrially:
 - **Conspiracy theories as product**: clicks, engagement, ads. A conspiracy is a viral product.

@@ -53,7 +53,7 @@ Trois écarts, mesurables et vérifiables.
 
 La majorité absolue sans majorité de voix, d'abord : la CAQ a franchi le seuil des 63 sièges nécessaires pour gouverner seule avec 41 % des voix. Rien ne l'y obligeait, le seuil est arithmétique, pas politique.
 
-Trois sièges pour 14,61 %, ensuite : le PQ a obtenu environ 200 000 voix par siège. La CAQ, elle, en a obtenu environ 18 700 par siège. Autrement dit, un vote pour le PQ valait environ onze fois moins qu'un vote pour la CAQ en termes de représentation.
+Trois sièges pour 14,61 %, ensuite : le PQ a obtenu environ 200 000 voix par siège. La CAQ, elle, en a obtenu environ 18 700 par siège. Autrement dit, un vote pour le PQ valait environ onze fois moins, en représentation, qu'un vote pour la CAQ.
 
 Zéro siège pour 12,91 %, enfin : le Parti conservateur a récolté plus de 530 000 voix, soit davantage que le PLQ en pourcentage de sièges obtenus pour un score comparable, le PLQ a eu 21 sièges avec 14,37 %. Un demi-million d'électeurs n'a produit aucun député. Ce n'est pas un jugement sur ce parti, c'est un fait sur le système, qui vaudrait identiquement pour n'importe quel parti dans cette position.
 

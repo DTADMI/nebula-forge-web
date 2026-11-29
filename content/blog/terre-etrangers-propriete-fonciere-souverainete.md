@@ -3,7 +3,7 @@ id: terre-etrangers-propriete-fonciere-souverainete
 order: 181
 title: "À qui appartient le sol ? La terre et les étrangers"
 titleEn: "Whose soil is it? Land and foreigners"
-excerpt: "Acheter de la terre n'est pas un acte purement économique : c'est un acte de souveraineté. La plupart des pays encadrent donc la propriété par les étrangers - par l'interdiction, l'autorisation, la déclaration, la fiscalité ou la durée des baux. Les lois californiennes de 1913 visaient les fermiers japonais ; les acquisitions massives des années 2000 ont relancé le débat. Dans tous les cas, le véritable enjeu est le registre : qui possède quoi."
+excerpt: "Acheter de la terre n'est pas un acte purement économique : c'est un acte de souveraineté. La plupart des pays encadrent donc la propriété par les étrangers - par l'interdiction, l'autorisation, la déclaration, la fiscalité ou la durée des baux. Les lois californiennes de 1913 visaient les fermiers japonais ; les acquisitions massives des années 2000 ont relancé le débat. Dans tous les cas, l'enjeu est le registre : qui possède quoi."
 excerptEn: "Buying land is not a purely economic act: it is an act of sovereignty. Most countries therefore frame foreign ownership - through prohibition, authorisation, declaration, taxation or lease length. California's 1913 laws targeted Japanese farmers; the mass acquisitions of the 2000s revived the debate. In every case, the real stake is the register: who owns what."
 category: Démocratie & Société
 date: 2026-10-28

@@ -49,7 +49,7 @@ Sans ces trois conditions, ce n'est pas de la non-monogamie éthique. C'est de l
 
 ## Ce que ça n'est PAS : les abus qui se cachent derrière le mot
 
-C'est précisément le point, et il est crucial. Sur les sites de rencontre, le vocabulaire de la non-monogamie est **massivement détourné** par des profils qui n'en ont que l'étiquette :
+C'est précisément le point. Sur les sites de rencontre, le vocabulaire de la non-monogamie est **massivement détourné** par des profils qui n'en ont que l'étiquette :
 
 - **Le « poly-bombardement »** : imposer la non-monogamie à un·e partenaire qui n'en veut pas, en le·a culpabilisant (« si tu m'aimes vraiment, accepte »). C'est de la coercition, pas de l'éthique.
 - **La « chasse à la licorne »** : un couple hétéro qui cherche une femme bisexuelle pour « compléter » leur couple - en la traitant comme un objet jetable, pas comme une personne à part entière.

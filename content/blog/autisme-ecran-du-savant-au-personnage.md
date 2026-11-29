@@ -69,7 +69,7 @@ Les années 2010 installent l'autisme dans les séries grand public, avec un dis
 
 *Heartbreak High* (2022) caste Chloe Hayden, une actrice autiste, dans le rôle de Quinni, une adolescente autiste. *Loop* (2020), court métrage d'animation de Pixar, met en scène un personnage autiste non verbal, et il a été salué pour sa retenue.
 
-Il faut noter ce que ces exemples ont en commun : ils ne sont pas des documentaires, et ils ne prétendent pas à l'exactitude clinique. Ils font un pari différent, celui de donner au personnage une intériorité et un désir qui ne servent pas uniquement l'intrigue des autres.
+Ce que ces exemples ont en commun : ils ne sont pas des documentaires, et ils ne prétendent pas à l'exactitude clinique. Ils font un pari différent, celui de donner au personnage une intériorité et un désir qui ne servent pas uniquement l'intrigue des autres.
 
 ## 6. La typologie en cinq rôles
 

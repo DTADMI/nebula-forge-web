@@ -6,12 +6,10 @@ title: L'homme est un loup pour l'homme ? Démonter le mythe de la nature humain
 titleEn: Is man a wolf to man? Dismantling the myth of selfish human nature
 excerpt: "Six garçons naufragés ont survécu 15 mois en coopérant - l'inverse de
   Sa Majesté des mouches. Kropotkine, De Waal, Solnit, Graeber & Wengrow : la
-  science a démonté le mythe de l'humain égoïste. Voici pourquoi ce mythe est
-  une arme politique, et comment la désarmer."
+  science a démonté le mythe de l'humain égoïste. Ce mythe est une arme politique ; voici comment le désarmer."
 excerptEn: "Six shipwrecked boys survived 15 months by cooperating - the
   opposite of Lord of the Flies. Kropotkin, De Waal, Solnit, Graeber & Wengrow:
-  science has dismantled the myth of selfish human nature. Here is why this myth
-  is a political weapon, and how to disarm it."
+  science has dismantled the myth of selfish human nature. This myth is a political weapon; here is how to disarm it."
 category: Philosophie politique
 date: 2026-09-17
 status: published
@@ -42,7 +40,7 @@ Et les crises le confirment. La sociologue Rebecca Solnit a documenté ce qui se
 
 Ici, il faut être précis, et honnête. Il ne s'agit pas de remplacer un mythe par son contraire, l'humain est égoïste par l'humain est un ange. Ce serait aussi faux.
 
-L'anthropologue David Graeber et l'archéologue David Wengrow, dans *Au commencement était...* (2021), ont montré que la question elle-même est mal posée. Demander si l'humain est bon ou mauvais, disent-ils, a autant de sens que de demander s'il est fondamentalement gros ou mince. Les chasseurs-cueilleurs de la préhistoire n'étaient ni les brutes de Hobbes, ni les bons sauvages de Rousseau : ils étaient divers, changeant de forme d'organisation selon les saisons, les lieux et les choix politiques, parfois égalitaires, parfois hiérarchiques, parfois les deux, tour à tour.
+L'anthropologue David Graeber et l'archéologue David Wengrow, dans *Au commencement était...* (2021), ont montré que la question elle-même est mal posée. Demander si l'humain est bon ou mauvais, disent-ils, a autant de sens que de demander s'il est gros ou mince. Les chasseurs-cueilleurs de la préhistoire n'étaient ni les brutes de Hobbes, ni les bons sauvages de Rousseau : ils étaient divers, changeant de forme d'organisation selon les saisons, les lieux et les choix politiques, parfois égalitaires, parfois hiérarchiques, parfois les deux, tour à tour.
 
 La vraie leçon est donc plus profonde : il n'y a pas de nature humaine fixe. Il y a une plasticité, une capacité à coopérer ou à compéter, à partager ou à accaparer, selon les institutions qui nous entourent. L'humain est l'animal qui se construit lui-même par ses arrangements sociaux. C'est précisément ce qui fait de l'organisation politique une question décisive : ce n'est pas la nature qui décide si nous coopérons, c'est la société que nous bâtissons.
 

@@ -27,7 +27,7 @@ Without these three conditions, it is not ethical non-monogamy. It is infidelity
 
 ## What it is NOT: the abuses hiding behind the word
 
-This is precisely the point, and it is crucial. On dating sites, the vocabulary of non-monogamy is **massively hijacked** by profiles that have only the label:
+This is precisely the point. On dating sites, the vocabulary of non-monogamy is **massively hijacked** by profiles that have only the label:
 
 - **"Polybombing"**: imposing non-monogamy on a partner who doesn't want it, guilting them ("if you really loved me, you'd accept"). That is coercion, not ethics.
 - **"Unicorn hunting"**: a straight couple seeking a bisexual woman to "complete" their couple - treating her as a disposable object, not a whole person.

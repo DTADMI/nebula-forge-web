@@ -207,7 +207,7 @@ Si les gens comprenaient que :
 
 4. **Enseigner la coopération, pas juste la compétition**. Kropotkine, Margulis, De Waal - la biologie de la coopération devrait être enseignée à l'école au même titre que Darwin.
 
-5. **Créer une véritable assurance sociale**. Le mécanisme de Mullainathan-Shafir montre que la précarité détruit les capacités cognitives. La solution : éliminer la précarité - CSGU, salaire à vie, revenu inconditionnel.
+5. **Créer une assurance sociale**. Le mécanisme de Mullainathan-Shafir montre que la précarité détruit les capacités cognitives. La solution : éliminer la précarité - CSGU, salaire à vie, revenu inconditionnel.
 
 ---
 

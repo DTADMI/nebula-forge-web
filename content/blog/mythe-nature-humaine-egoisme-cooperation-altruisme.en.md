@@ -6,12 +6,10 @@ title: L'homme est un loup pour l'homme ? Démonter le mythe de la nature humain
 titleEn: Is man a wolf to man? Dismantling the myth of selfish human nature
 excerpt: "Six garçons naufragés ont survécu 15 mois en coopérant - l'inverse de
   Sa Majesté des mouches. Kropotkine, De Waal, Solnit, Graeber & Wengrow : la
-  science a démonté le mythe de l'humain égoïste. Voici pourquoi ce mythe est
-  une arme politique, et comment la désarmer."
+  science a démonté le mythe de l'humain égoïste. Ce mythe est une arme politique ; voici comment le désarmer."
 excerptEn: "Six shipwrecked boys survived 15 months by cooperating - the
   opposite of Lord of the Flies. Kropotkin, De Waal, Solnit, Graeber & Wengrow:
-  science has dismantled the myth of selfish human nature. Here is why this myth
-  is a political weapon, and how to disarm it."
+  science has dismantled the myth of selfish human nature. This myth is a political weapon; here is how to disarm it."
 category: Philosophie politique
 date: 2026-09-17
 status: published

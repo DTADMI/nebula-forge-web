@@ -27,7 +27,7 @@ Cette note prolonge nos textes sur [l'intime](/blog/amour-prix-marche-neoliberal
 
 ## Le mythe des deux espèces
 
-Partout, on nous raconte que les hommes et les femmes sont profondément différents, les hommes viennent de Mars, les femmes de Vénus. Deux natures, deux psychologies, deux espèces presque.
+Partout, on nous raconte que les hommes et les femmes sont différents, les hommes viennent de Mars, les femmes de Vénus. Deux natures, deux psychologies, deux espèces presque.
 
 La science dit le contraire. La psychologue Janet Hyde a passé en revue 46 méta-analyses en 2005 et en a tiré l'hypothèse des similitudes de genre : sur la plupart des traits psychologiques, les hommes et les femmes sont semblables. Les différences, quand elles existent, sont petites, contextuelles, et souvent fabriquées par l'éducation et les attentes sociales. Cela dit, l'honnêteté exige de noter que l'hypothèse est discutée : des chercheurs d'orientation évolutionniste soutiennent qu'elle sous-estime certaines différences, et d'autres critiquent sa formulation. Le point solide n'est donc pas « aucune différence n'existe » : c'est que les différences réelles sont loin de justifier les deux espèces qu'on nous vend, et que celles qu'on met en avant sont surtout des constructions.
 

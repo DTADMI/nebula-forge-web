@@ -7,13 +7,11 @@ titleEn: "Campaign, don't just exist: the left must persuade, or cede the field"
 excerpt: "Aux européennes de 2024, 51 % seulement des sympathisants de La
   France insoumise se sont déplacés, contre 73 % chez Reconquête. La gauche ne
   perd pas seulement parce que la droite convainc : elle perd parce qu'elle
-  confond exister et faire campagne. Voici pourquoi cette confusion profite au
-  statu quo, et ce que faire campagne veut dire."
+  confond exister et faire campagne. Cette confusion profite au statu quo ; faire campagne veut dire autre chose."
 excerptEn: "In the 2024 European elections, only 51% of La France insoumise
   sympathisers turned out, against 73% for Reconquête. The left is not only
   losing because the right persuades: it is losing because it confuses existing
-  with campaigning. Here is why that confusion serves the status quo, and what
-  campaigning actually means."
+  with campaigning. That confusion serves the status quo; campaigning means something else."
 category: Démocratie & Société
 date: 2026-09-28
 status: published

@@ -86,7 +86,7 @@ The only materialist position is this: the future is written nowhere. It will be
 
 ## 6. Build abundance, don't manage scarcity
 
-Yet there is one point, and it is crucial, that it would be absurd to miss.
+Yet there is one point that it would be absurd to miss.
 
 The left will not win by demanding sacrifices. "Tighten your belts for the planet," "accept losing privileges for more justice": this discourse is electorally suicidal and politically absurd. It takes the right's frame -- scarcity, lack, competition for limited resources -- and turns it against ordinary people. It asks the dominated to pay for the exit from a system that dominates them.
 
