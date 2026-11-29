@@ -528,7 +528,7 @@ le droit comme résistance.
 | Épuiser par la procédure | `epuiser-procedure-slapp-secret-etat` | moyenne | écrit (FR+EN, ordre 261) |
 | La contrainte économique | `contrainte-economique-sanctions-isds-dette` | moyenne | écrit (FR+EN, ordre 262) |
 | La terre, l'eau, le vivant | `terre-eau-vivant-accaparement-vert` | moyenne | écrit (FR+EN, ordre 263) |
-| Les données et l'IA | `donnees-ia-colonialisme-numerique` | moyenne | data colonialism, cloud, plateformes, censure privée |
+| Les données et l'IA | `donnees-ia-colonialisme-numerique` | moyenne | écrit (FR+EN, ordre 264) |
 | Le droit comme résistance | `droit-comme-resistance-mobilisation-juridique` | moyenne | McCann, TWAIL, cause lawyering, contre-lawfare |
 
 Chaque volet doit partir de ses sources primaires (textes de loi, décisions, rapports
