@@ -45,7 +45,7 @@ La gauche kirghize reste faible, fragmentée entre héritiers du parti communist
 
 Le Tadjikistan indépendant sombre immédiatement dans une **guerre civile** (1992-1997) entre le régime héritier du parti communiste et une opposition composée de démocrates, d'islamistes et de régionalistes. La guerre fait des dizaines de milliers de morts et déplace des centaines de milliers de personnes.
 
-**Emomali Rahmon** sort vainqueur du conflit et gouverne depuis 1992. Le parti au pouvoir, le Parti démocratique populaire, est l'héritier du parti communiste. L'économie dépend des transferts des travailleurs migrants et de l'aide extérieure, et l'espace politique est fermé.
+**Emomali Rahmon** sort vainqueur du conflit et gouverne depuis 1992. Le parti au pouvoir, le Parti démocratique populaire, est l'héritier du parti communiste. L'économie dépend des transferts des travailleurs migrants et de l'aide extérieure. L'espace politique est fermé.
 
 **Le Tadjikistan est le cas où la gauche a été détruite par la guerre**, et où le parti-État s'est reconstruit sur les ruines de l'opposition.
 
@@ -53,7 +53,7 @@ Le Tadjikistan indépendant sombre immédiatement dans une **guerre civile** (19
 
 Le Turkménistan est dirigé par **Saparmourat Niazov** de 1990 à 2006, puis par Gurbanguly Berdimoukhamedov. Le pays vit du gaz, et le régime a construit un culte de la personnalité qui a fait de Niazov un « Turkmenbachi », père des Turkmènes.
 
-Il n'y a pas de gauche turkmène autonome : le parti au pouvoir, héritier du Parti communiste, contrôle l'économie et la société, et l'opposition est en exil. **La rente gazière permet au régime de distribuer des services sans partager le pouvoir**, et c'est une autre manière de rendre la gauche inutile.
+Il n'y a pas de gauche turkmène autonome : le parti au pouvoir, héritier du Parti communiste, contrôle l'économie et la société, et l'opposition est en exil. **La rente gazière permet au régime de distribuer des services sans partager le pouvoir**. C'est une autre manière de rendre la gauche inutile.
 
 ## 6. L'Azerbaïdjan : le pétrole et la dynastie
 
@@ -95,7 +95,7 @@ Pachinian devient Premier ministre, puis président du Conseil. Son programme es
 
 Trois traits reviennent.
 
-**Le parti-État comme matrice.** Presque partout, le parti au pouvoir est l'héritier du Parti communiste, et il a gardé l'appareil, les cadres et les méthodes. La gauche autonome a été absorbée, réprimée ou marginalisée.
+**Le parti-État comme matrice.** Presque partout, le parti au pouvoir est l'héritier du Parti communiste. Il a gardé l'appareil, les cadres et les méthodes. La gauche autonome a été absorbée, réprimée ou marginalisée.
 
 **La rente comme substitut de la gauche.** Pétrole, gaz, coton, métaux : l'État distribue des services et des emplois sans partager le pouvoir. La rente permet d'acheter la paix sociale, et elle rend la redistribution fiscale moins nécessaire, donc la gauche moins utile.
 

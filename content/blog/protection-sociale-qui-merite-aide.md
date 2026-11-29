@@ -39,7 +39,7 @@ Cette distinction a un prolongement international, souvent non nommé dans le d�
 
 ## 3. Les deux logiques, et ce qu'elles produisent
 
-Il existe donc deux familles de dispositifs, et leurs différences ne sont pas seulement techniques.
+Il existe donc deux familles de dispositifs. Leurs différences ne sont pas seulement techniques.
 
 **L'assurance** est **contributive** : elle ouvre des droits liés au travail et aux cotisations versées. Elle est bien acceptée parce qu'elle est perçue comme un dû, mais elle exclut ceux qui n'ont pas de parcours d'emploi stable -, mais elle est inégalitaire quand les carrières le sont.
 
@@ -55,7 +55,7 @@ C'est ce qu'on observe dans les systèmes de [santé universelle](https://en.wik
 
 > **Approfondir : un droit que personne ne réclame n'existe pas**
 >
-> Un droit social suppose deux conditions, et la seconde est presque toujours négligée : il faut que la prestation soit **due**, et que la personne la **réclame**. Or le non-recours est un phénomène massif et documenté dans la plupart des pays : des personnes éligibles ne demandent pas, par manque d'information, par complexité de la démarche, par peur du contrôle, par honte, ou parce qu'elles ont déjà été refusées. La conséquence est double. Sur le plan individuel, le droit existe sur le papier et pas dans la vie. Sur le plan politique, le non-recours fausse la mesure : une prestation peu réclamée semble peu utile, ce qui prépare sa suppression - la boucle se referme exactement comme dans [notre note sur la mesure](/blog/mesurer-chiffres-bataille-politique), où un indicateur mal construit devient un argument contre la politique qu'il évalue. C'est pourquoi la liste des grandeurs à suivre pour un système de protection comprend un chiffre que l'on oublie presque toujours : le **taux de non-recours**, c'est-à-dire la part des personnes éligibles qui ne reçoivent rien. Un dispositif ne se juge pas à ce qu'il accorde, mais à ce qu'il **atteint**.
+> Un droit social suppose deux conditions. La seconde est presque toujours négligée : il faut que la prestation soit **due**, et que la personne la **réclame**. Or le non-recours est un phénomène massif et documenté dans la plupart des pays : des personnes éligibles ne demandent pas, par manque d'information, par complexité de la démarche, par peur du contrôle, par honte, ou parce qu'elles ont déjà été refusées. La conséquence est double. Sur le plan individuel, le droit existe sur le papier et pas dans la vie. Sur le plan politique, le non-recours fausse la mesure : une prestation peu réclamée semble peu utile, ce qui prépare sa suppression - la boucle se referme exactement comme dans [notre note sur la mesure](/blog/mesurer-chiffres-bataille-politique), où un indicateur mal construit devient un argument contre la politique qu'il évalue. C'est pourquoi la liste des grandeurs à suivre pour un système de protection comprend un chiffre que l'on oublie presque toujours : le **taux de non-recours**, c'est-à-dire la part des personnes éligibles qui ne reçoivent rien. Un dispositif ne se juge pas à ce qu'il accorde, mais à ce qu'il **atteint**.
 
 ## 5. Ce qui se mesure
 

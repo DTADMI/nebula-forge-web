@@ -57,7 +57,7 @@ La violence n'est pas une, et ses causes s'entrelacent.
 
 Le patriarcat, d'abord, est la racine : la femme comme propriété, la domination comme norme, la violence comme outil de contrôle.
 
-Le capitalisme, ensuite, l'aggrave : la pauvreté, la précarité et le stress sont des facteurs majeurs de violence, et les femmes pauvres, dépendantes économiquement, ne peuvent pas partir.
+Le capitalisme, ensuite, l'aggrave : la pauvreté, la précarité et le stress sont des facteurs majeurs de violence. Les femmes pauvres, dépendantes économiquement, ne peuvent pas partir.
 
 Le racisme, encore, l'embrase : les femmes noires, autochtones et racisées sont surreprésentées parmi les victimes, parce qu'elles cumulent la domination de genre et la domination raciale, et que leurs vies comptent moins.
 
@@ -73,7 +73,7 @@ Les hommes seraient violents par nature, c'est biologique, on n'y peut rien. Or 
 
 ### « L'excision est une exigence religieuse, on ne peut pas y toucher »
 
-C'est la religion, il faudrait respecter. Or aucune religion ne prescrit l'excision. C'est une pratique culturelle pré-islamique, que la religion n'a jamais exigée. La respecter, ce n'est pas respecter une religion, c'est respecter une norme sociale, et les normes sociales se transforment, comme l'ont montré les centaines de communautés qui ont abandonné l'excision en une génération.
+C'est la religion, il faudrait respecter. Or aucune religion ne prescrit l'excision. C'est une pratique culturelle pré-islamique, que la religion n'a jamais exigée. La respecter, ce n'est pas respecter une religion, c'est respecter une norme sociale. Les normes sociales se transforment, comme l'ont montré les centaines de communautés qui ont abandonné l'excision en une génération.
 
 ### « Les hommes sont les prédateurs, les femmes les victimes »
 
@@ -87,7 +87,7 @@ La violence aurait un sexe. Or la violence a des contextes, pas un sexe. Les fem
 
 > **Approfondir : l'excision, un enjeu universel mal situé**
 >
-> Les mutilations génitales féminines concernent plus de 230 millions de femmes et filles vivantes (OMS, 2024). Il faut le dire sans détour : ce sont des violences, pas une tradition à respecter. Mais le cadrage dominant les présente comme un problème africain, ce qui est doublement faux : la pratique existe aussi au Moyen-Orient et en Asie, et l'Occident a ses propres violences esthétiques, chirurgies génitales, normes. La méthode qui fonctionne est communautaire : abandon collectif, éducation, parole des femmes concernées, pas la leçon morale venue d'ailleurs. L'universel se construit, il ne s'impose pas.
+> Les mutilations génitales féminines concernent plus de 230 millions de femmes et filles vivantes (OMS, 2024). Il faut le dire sans détour : ce sont des violences, pas une tradition à respecter. Mais le cadrage dominant les présente comme un problème africain, ce qui est doublement faux : la pratique existe aussi au Moyen-Orient et en Asie. L'Occident a ses propres violences esthétiques, chirurgies génitales, normes. La méthode qui fonctionne est communautaire : abandon collectif, éducation, parole des femmes concernées, pas la leçon morale venue d'ailleurs. L'universel se construit, il ne s'impose pas.
 >
 > - Organisation mondiale de la santé, *Mutilations génitales féminines*, fiche 2024 ; UNICEF, programmes d'abandon communautaire.
 
@@ -107,13 +107,13 @@ Déconstruire la masculinité toxique, encore : des hommes qui apprennent l'émo
 
 Et le soutien communautaire, pas l'isolement, enfin : la violence prospère dans l'isolement et la honte. Les réseaux d'entraide, les maisons des femmes, les groupes de parole, c'est là que la guérison commence.
 
-La violence n'est pas une fatalité biologique. C'est un système, patriarcal, capitaliste, raciste, qui la produit, l'enseigne et la transmet. Et un système, on peut le défaire. Les 50 000 féminicides, les 230 millions d'excisions, les enfants battus, les hommes tués : ce n'est pas la nature. C'est un choix de société, et un autre choix est possible.
+La violence n'est pas une fatalité biologique. C'est un système, patriarcal, capitaliste, raciste, qui la produit, l'enseigne et la transmet. Et un système, on peut le défaire. Les 50 000 féminicides, les 230 millions d'excisions, les enfants battus, les hommes tués : ce n'est pas la nature. C'est un choix de société. Un autre choix est possible.
 
 ## Explorez dans le simulateur
 
 Le module CSGU, salaire à vie, le logement garanti et la justice réparatrice, dans notre [simulateur fédéral](/simulateur-federal), modélisent les conditions matérielles qui brisent la dépendance, et donc la violence. Activez-les et observez.
 
-> On ne supporte pas la violence. On la défait, ensemble, à la racine. Le danger est à la maison, et c'est précisément pour cela qu'il se combat par le logement, le revenu et le droit, pas par la fatalité.
+> On ne supporte pas la violence. On la défait, ensemble, à la racine. Le danger est à la maison. C'est précisément pour cela qu'il se combat par le logement, le revenu et le droit, pas par la fatalité.
 
 > **Pour aller plus loin**
 >

@@ -21,7 +21,7 @@ Le cas le plus documenté reste celui du bassin du Congo sous Léopold II. De 18
 
 L'exploitation repose sur un dispositif simple : des **concessions** attribuées à des compagnies, une obligation de livrer un quota de caoutchouc, et la contrainte exercée sur les villages pour l'obtenir. Les archives, les rapports consulaires et les photographies de l'époque décrivent des prises d'otages, des mutilations et une chute de la population dont l'ampleur reste débattue, les estimations allant d'un million à plus de dix millions selon les méthodes ([Wikipédia, atrocités dans l'État indépendant du Congo](https://en.wikipedia.org/wiki/Atrocities_in_the_Congo_Free_State) ; [État indépendant du Congo](https://en.wikipedia.org/wiki/Congo_Free_State)). La campagne internationale qui en résulte, portée par des missionnaires et des consuls, conduit à l'annexion par la Belgique en 1908.
 
-Retenons la structure : **la ressource a précédé le marché qui l'ordonnait, et le droit de prélever a été écrit avant l'extraction**. Le crime n'est pas un débordement de l'exploitation, il est *dans* le contrat.
+Retenons la structure : **la ressource a précédé le marché qui l'ordonnait. Le droit de prélever a été écrit avant l'extraction**. Le crime n'est pas un débordement de l'exploitation, il est *dans* le contrat.
 
 ## 2. Les instruments sont toujours les mêmes
 
@@ -57,7 +57,7 @@ Le résultat a une forme connue : l'appauvrissement financier force l'ouverture 
 
 ## 5. Le minerai aujourd'hui
 
-Le dispositif n'a pas disparu, il a changé de métal. Dans l'est de la République démocratique du Congo, la **colombite-tantalite** (coltan) alimente les condensateurs des téléphones et des ordinateurs portables ; le **cobalt** des batteries provient largement de mines où le travail des enfants a été documenté ([Wikipédia, coltan](https://en.wikipedia.org/wiki/Coltan)). Le processus de Kimberley, créé en 2003 pour certifier les diamants non issus de zones de conflit, a montré à la fois qu'un dispositif de traçabilité est possible et qu'il est **limité** : il concerne une seule filière, et la certification porte sur le lot, pas sur les conditions de travail ([Wikipédia, processus de Kimberley](https://en.wikipedia.org/wiki/Kimberley_Process_Certification_Scheme)).
+Le dispositif n'a pas disparu, il a changé de métal. Dans l'est de la République démocratique du Congo, la **colombite-tantalite** (coltan) alimente les condensateurs des téléphones et des ordinateurs portables ; le **cobalt** des batteries provient largement de mines où le travail des enfants a été documenté ([Wikipédia, coltan](https://en.wikipedia.org/wiki/Coltan)). Le processus de Kimberley, créé en 2003 pour certifier les diamants non issus de zones de conflit, a montré à la fois qu'un dispositif de traçabilité est possible et qu'il est **limité** : il concerne une seule filière. La certification porte sur le lot, pas sur les conditions de travail ([Wikipédia, processus de Kimberley](https://en.wikipedia.org/wiki/Kimberley_Process_Certification_Scheme)).
 
 > **Approfondir : pourquoi ce n'est pas une malédiction géologique**
 >

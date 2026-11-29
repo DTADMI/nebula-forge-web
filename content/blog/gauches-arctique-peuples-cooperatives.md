@@ -59,7 +59,7 @@ Dans l'Ouest de l'Arctique canadien, Arctic Co-operatives Limited est fondée en
 
 Ces coopératives ne sont pas socialistes au sens doctrinal. Elles sont la réponse pratique à un problème : dans des villages isolés, le marché n'offre ni concurrence ni service ; la propriété collective est la seule façon de tenir un magasin, une pêche ou une auberge.
 
-Leur bilan est réel, mais il a des limites. Elles ont créé des emplois et des services, elles ont formé des administrateurs, et elles ont donné aux communautés un pouvoir économique. Elles dépendent des subventions, elles sont fragiles devant la concurrence des grandes chaînes ; elles reproduisent parfois les hiérarchies locales.
+Leur bilan est réel, mais il a des limites. Elles ont créé des emplois et des services, elles ont formé des administrateurs. Elles ont donné aux communautés un pouvoir économique. Elles dépendent des subventions, elles sont fragiles devant la concurrence des grandes chaînes ; elles reproduisent parfois les hiérarchies locales.
 
 ## 5. Nunavut
 
@@ -111,7 +111,7 @@ La chasse et la pêche sont au cœur des cultures inuites et sámi. Elles fourni
 
 Le climat change plus vite dans l'Arctique qu'ailleurs ; il transforme les routes de chasse, la sécurité des déplacements et la disponibilité des ressources. Les communautés demandent à être associées aux décisions ; elles ont obtenu des mécanismes de consultation dans plusieurs pays.
 
-Les mines et le pétrole promettent des revenus, mais ils créent des conflits. Les emplois sont souvent occupés par des travailleurs venus du Sud, les impacts environnementaux sont durables, et les bénéfices sont captés par des entreprises extérieures.
+Les mines et le pétrole promettent des revenus, mais ils créent des conflits. Les emplois sont souvent occupés par des travailleurs venus du Sud, les impacts environnementaux sont durables. Les bénéfices sont captés par des entreprises extérieures.
 
 ## 10. Les tensions
 

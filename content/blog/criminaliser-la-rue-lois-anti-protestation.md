@@ -55,7 +55,7 @@ Le cas français montre une spécificité : la criminalisation passe moins par u
 
 ## Canada et Australie : injonctions, infrastructures, urgence
 
-Au Canada, la criminalisation de la contestation passe souvent par le **civil** : une entreprise obtient une injonction qui interdit un blocage, et la violation de l'injonction devient une infraction. Les conflits autour des pipelines, notamment Coastal GasLink et le territoire Wet'suwet'en, ont illustré cette technique. Le recours à la **Loi sur les mesures d'urgence** en 2022, pour déloger les blocages liés au convoi de la capitale, a été une mesure exceptionnelle, suivie d'une commission d'enquête (commission Rouleau) et de débats sur ses conditions d'utilisation.
+Au Canada, la criminalisation de la contestation passe souvent par le **civil** : une entreprise obtient une injonction qui interdit un blocage. La violation de l'injonction devient une infraction. Les conflits autour des pipelines, notamment Coastal GasLink et le territoire Wet'suwet'en, ont illustré cette technique. Le recours à la **Loi sur les mesures d'urgence** en 2022, pour déloger les blocages liés au convoi de la capitale, a été une mesure exceptionnelle, suivie d'une commission d'enquête (commission Rouleau) et de débats sur ses conditions d'utilisation.
 
 L'Australie a multiplié les lois étatiques anti-protestation, notamment contre les blocages de routes et les actions climatiques. Les définitions varient, mais la logique est la même : élever le coût de l'action, et donner à la police des pouvoirs d'interpellation et de perquisition.
 
@@ -63,7 +63,7 @@ L'Australie a multiplié les lois étatiques anti-protestation, notamment contre
 
 En Inde, l'**Unlawful Activities (Prevention) Act** (1967, durcie en 2019) permet de désigner une organisation « illégale » et de poursuivre des personnes pour association. La **sédition** (article 124A) a été suspendue par la Cour suprême en 2022, mais le nouveau code pénal de 2023 en reconduit l'esprit dans une infraction sur les actes mettant en danger la souveraineté et l'intégrité du pays. Le **Foreign Contribution (Regulation) Act** complète le dispositif en limitant le financement des organisations.
 
-Aux Philippines, l'**Anti-Terrorism Act de 2020** (RA 11479) permet de désigner une organisation comme terroriste sans contrôle judiciaire préalable, et il a été utilisé dans le cadre du **red-tagging** : l'étiquetage de militants comme communistes ou terroristes. Le pays a quitté la Cour pénale internationale en 2019, après l'ouverture d'une enquête sur la campagne antidrogue.
+Aux Philippines, l'**Anti-Terrorism Act de 2020** (RA 11479) permet de désigner une organisation comme terroriste sans contrôle judiciaire préalable. Il a été utilisé dans le cadre du **red-tagging** : l'étiquetage de militants comme communistes ou terroristes. Le pays a quitté la Cour pénale internationale en 2019, après l'ouverture d'une enquête sur la campagne antidrogue.
 
 Dans les deux cas, la loi ne dit pas « vous n'avez pas le droit de protester ». Elle dit « votre organisation est illégale », « votre financement est étranger », « votre action est terroriste ». Le résultat est le même : la contestation devient une affaire pénale.
 
@@ -103,7 +103,7 @@ Ces recours sont lents, coûteux et incertains. Ils créent néanmoins des **tra
 
 ## Des pistes qui existent
 
-Des cas documentés montrent qu'une loi anti-protestation n'est pas une fatalité. Au Royaume-Uni, des recours devant la High Court ont fait annuler des conditions de manifestation ; en France, le Conseil constitutionnel a censuré des dispositions de la loi sécurité globale ; au Canada, la commission Rouleau a recommandé d'encadrer le recours à la loi sur les mesures d'urgence. Ces victoires sont partielles, et elles ne renversent pas la tendance. Elles montrent néanmoins qu'un texte peut être contesté, et que la contestation produit des traces.
+Des cas documentés montrent qu'une loi anti-protestation n'est pas une fatalité. Au Royaume-Uni, des recours devant la High Court ont fait annuler des conditions de manifestation ; en France, le Conseil constitutionnel a censuré des dispositions de la loi sécurité globale ; au Canada, la commission Rouleau a recommandé d'encadrer le recours à la loi sur les mesures d'urgence. Ces victoires sont partielles. Elles ne renversent pas la tendance. Elles montrent néanmoins qu'un texte peut être contesté, et que la contestation produit des traces.
 
 ## Ce que ce texte ne résout pas
 
@@ -111,7 +111,7 @@ Ce texte ne mesure pas la répression à l'échelle mondiale : les données sont
 
 > **Approfondir : pourquoi l'infraction d'« infrastructure critique » est un tournant**
 >
-> Une route, un rail, un pipeline ne sont pas des personnes. En protégeant l'infrastructure plutôt que la personne, la loi déplace le conflit : elle ne dit plus « vous gênez des gens », elle dit « vous attaquez un service ». Ce déplacement rend la peine plus lourde et la critique plus difficile, parce que contester la loi revient à contester la protection d'un service. C'est une opération de **requalification** : le politique devient technique, et le technique devient pénal.
+> Une route, un rail, un pipeline ne sont pas des personnes. En protégeant l'infrastructure plutôt que la personne, la loi déplace le conflit : elle ne dit plus « vous gênez des gens », elle dit « vous attaquez un service ». Ce déplacement rend la peine plus lourde et la critique plus difficile, parce que contester la loi revient à contester la protection d'un service. C'est une opération de **requalification** : le politique devient technique. Le technique devient pénal.
 >
 > - Sur ce mécanisme : [la capture réglementaire](/blog/capture-reglementaire-regle-sert-regules).
 
@@ -127,6 +127,6 @@ Ce texte ne mesure pas la répression à l'échelle mondiale : les données sont
 
 La criminalisation de la rue se mesure aussi en **voix**. Une loi qui décourage un groupe de participer déplace le résultat électoral, même si le vote reste formellement libre. Le [simulateur électoral](/simulateur-electoral) permet de comparer ce qu'une même intention de vote produit quand une partie de l'électorat se retire, et de voir pourquoi la participation est une variable politique.
 
-Le coût de la répression se chiffre : policiers, tribunaux, places de prison, indemnisations. Le [simulateur fédéral](/simulateur-federal) montre ce qu'un budget de sécurité produit sur d'autres services, et ce qu'il coûte quand il est déplacé.
+Le coût de la répression se chiffre : policiers, tribunaux, places de prison, indemnisations. Le [simulateur fédéral](/simulateur-federal) montre ce qu'un budget de sécurité produit sur d'autres services. Ce qu'il coûte quand il est déplacé.
 
 **Sources** : Human Rights Watch, *Silencing the Streets: The Right to Protest Under Attack in the United Kingdom*, 2026, [rapport](https://www.hrw.org/report/2026/01/08/silencing-the-streets/the-right-to-protest-under-attack-in-the-united-kingdom) · Conseil constitutionnel, décision n° 2021-817 DC du 20 mai 2021, [texte](https://www.conseil-constitutionnel.fr/decision/2021/2021817DC.htm) · Netpol, *This is Repression*, 2025, [rapport](https://netpol.org/state-of-protest-2024/) · CIVICUS Monitor, [données par pays](https://monitor.civicus.org/) · Orde F. Kittrie, *Lawfare: Law as a Weapon of War*, Oxford University Press, 2016 · Kim Lane Scheppele, « Autocratic Legalism », *University of Chicago Law Review* 85(2), 2018 · Steven Levitsky et Lucan Way, *Competitive Authoritarianism*, Cambridge University Press, 2010 · Cour suprême des États-Unis, *Holder v. Humanitarian Law Project*, 561 U.S. 1 (2010) · Pacte international relatif aux droits civils et politiques, articles 19 et 21 · Loi indienne sur les activités illégales (UAPA), 1967 et 2019 · Loi philippine anti-terrorisme (RA 11479), 2020 · Loi canadienne sur les mesures d'urgence, 2022, et commission Rouleau, 2023.

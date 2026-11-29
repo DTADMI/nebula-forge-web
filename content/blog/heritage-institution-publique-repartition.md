@@ -31,7 +31,7 @@ Et elle n'est pas un détail : elle décide de la répartition du capital de la 
 
 Ces choix techniques ont des conséquences sociales directes, et parfaitement lisibles.
 
-**Sur la concentration du capital.** La primogéniture et le fidéicommis **concentrent** : un patrimoine passe entier à un seul, et l'inaliénabilité empêche sa dispersion. Le partage égalitaire **disperse** : chaque génération divise, et seuls ceux qui rachètent les parts reconstituent un ensemble.
+**Sur la concentration du capital.** La primogéniture et le fidéicommis **concentrent** : un patrimoine passe entier à un seul. L'inaliénabilité empêche sa dispersion. Le partage égalitaire **disperse** : chaque génération divise, et seuls ceux qui rachètent les parts reconstituent un ensemble.
 
 **Sur la mobilité sociale.** Un régime de transmission intégrale bloque l'entrée : la terre ne se vend pas, donc ne se redistribue pas. Un régime de partage l'ouvre, mais peut ruiner les exploitations et pousser les héritiers à vendre.
 
@@ -39,7 +39,7 @@ Ces choix techniques ont des conséquences sociales directes, et parfaitement li
 
 **Sur les stratégies familiales.** Là où la transmission est contrainte, la famille s'organise : mariage, orientation professionnelle, choix de résidence. La loi successorale est ainsi une des forces qui façonnent le plus discrètement les vies privées.
 
-L'histoire coloniale donne à ce dossier sa dimension la plus concrète, et elle est indienne : en Inde, au XIXe siècle, le droit successoral hindou n'était pas un code : c'était un ensemble d'usages locaux, variables selon les régions et les castes. L'administration de la Compagnie des Indes orientales, puis de l'Empire, l'a fait **codifier** par des lettrés et des juges, et cette codification a transformé des usages en un régime écrit unique - avec des effets durables sur qui hérite et qui perd. La **colonisation** n'a donc pas seulement pris des terres : elle a réécrit la règle de leur transmission, et elle l'a figée.
+L'histoire coloniale donne à ce dossier sa dimension la plus concrète. Elle est indienne : en Inde, au XIXe siècle, le droit successoral hindou n'était pas un code : c'était un ensemble d'usages locaux, variables selon les régions et les castes. L'administration de la Compagnie des Indes orientales, puis de l'Empire, l'a fait **codifier** par des lettrés et des juges. Cette codification a transformé des usages en un régime écrit unique - avec des effets durables sur qui hérite et qui perd. La **colonisation** n'a donc pas seulement pris des terres : elle a réécrit la règle de leur transmission. Elle l'a figée.
 
 L'effet de ces règles est mesurable, et c'est ce qui rend le sujet matériel : quand la loi successorale reconnaît aux femmes un droit sur la terre, leur accès au **capital** et leur capacité de négocier changent. La réforme n'est donc pas un débat de principe : c'est une question de propriété, de crédit et de pouvoir dans le ménage.
 

@@ -3,7 +3,7 @@ id: voter-sans-se-faire-avoir-promesses-regret-depolitisation
 order: 214
 title: "Voter sans se faire avoir : ce que le regret dit de nous, et ce qu'il ne dit pas"
 titleEn: "Voting without being taken in: what regret says about us, and what it does not"
-excerpt: "Des électeurs disent regretter leur vote, n'avoir pas assez lu, s'être fait avoir. Ce n'est pas de la naïveté : la promesse électorale n'engage à rien, l'électeur n'a aucun recours, et la confiance envers les partis est à 16 %. Mais la recherche dit aussi que la plupart des promesses sont tenues. Alors le problème n'est pas le mensonge : c'est un contrat sans sanction, et une méthode qui manque."
+excerpt: "Des électeurs disent regretter leur vote, n'avoir pas assez lu, s'être fait avoir. Ce n'est pas de la naïveté : la promesse électorale n'engage à rien, l'électeur n'a aucun recours. La confiance envers les partis est à 16 %. Mais la recherche dit aussi que la plupart des promesses sont tenues. Alors le problème n'est pas le mensonge : c'est un contrat sans sanction, et une méthode qui manque."
 excerptEn: "Voters say they regret their vote, that they did not read enough, that they were taken in. This is not naivety: an electoral promise binds no one, the voter has no remedy, and trust in parties stands at 16 %. But research also says most promises are kept. So the problem is not lying: it is a contract without a sanction, and a method that is missing."
 category: Democracy & Society
 date: 2026-11-13

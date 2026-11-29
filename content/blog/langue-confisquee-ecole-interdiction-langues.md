@@ -29,7 +29,7 @@ Une interdiction punit ; la honte **prévient**. Elle est moins visible qu'une a
 
 Le cas gallois en donne la forme la plus matérielle. Au XIX<span>ᵉ</span> siècle, des écoles utilisent le **Welsh Not** : un morceau de bois qu'on accroche au cou de l'élève surpris à parler gallois, et qui passe à l'élève suivant - celui qui le porte à la fin de la journée étant puni ([Wikipédia](https://en.wikipedia.org/wiki/Welsh_Not)). Le dispositif est pédagogique en apparence et social en profondeur : il transforme les enfants en surveillants de leur propre langue.
 
-En France, cette honte porte un nom dans plusieurs régions, et ce nom est une pièce d'histoire sociale : la langue régionale n'était plus seulement inutile, elle devenait une marque de **paysannerie**, donc une entrave à la promotion. Dans ce dispositif, personne n'a besoin d'être méchant : il suffit que parler sa langue coûte plus cher que l'oublier.
+En France, cette honte porte un nom dans plusieurs régions. Ce nom est une pièce d'histoire sociale : la langue régionale n'était plus seulement inutile, elle devenait une marque de **paysannerie**, donc une entrave à la promotion. Dans ce dispositif, personne n'a besoin d'être méchant : il suffit que parler sa langue coûte plus cher que l'oublier.
 
 ## 3. Le cas extrême : les pensionnats autochtones canadiens
 
@@ -69,7 +69,7 @@ La question politique n'est donc pas « faut-il une langue commune ? » - la ré
 
 C'est le sens du droit linguistique tel que le formule le glossaire NFW : la [souveraineté linguistique](/glossaire#linguistic-rights) n'est pas un patrimoine sentimental, c'est un ensemble de **droits exerçables**. Et comme toute politique, la revitalisation se mesure : nombre de locuteurs transmis à la génération suivante, part des élèves scolarisés dans la langue, présence dans les médias et les services publics.
 
-Le cas kenyan, raconté par l'écrivain Ngũgĩ wa Thiong'o, donne à cette question sa dimension matérielle. Dans *Decolonising the Mind* (1986), il décrit ce que l'école coloniale faisait exactement : une amende pour l'élève qui parlait gikuyu dans la cour, un système de surveillance entre enfants, et une récompense pour l'anglais bien prononcé. Le résultat n'était pas seulement linguistique. L'anglais était la condition d'accès au salaire formel, à la fonction publique, à l'université ; la langue maternelle devenait le marqueur de ceux qui resteraient au village. La confiscation linguistique n'est donc pas un ornement culturel de l'exploitation : c'est un **mécanisme de sélection de la main-d'oeuvre**, et il produit du **capital** scolaire au sens le plus littéral, celui qui se convertit en revenu.
+Le cas kenyan, raconté par l'écrivain Ngũgĩ wa Thiong'o, donne à cette question sa dimension matérielle. Dans *Decolonising the Mind* (1986), il décrit ce que l'école coloniale faisait exactement : une amende pour l'élève qui parlait gikuyu dans la cour, un système de surveillance entre enfants, et une récompense pour l'anglais bien prononcé. Le résultat n'était pas seulement linguistique. L'anglais était la condition d'accès au salaire formel, à la fonction publique, à l'université ; la langue maternelle devenait le marqueur de ceux qui resteraient au village. La confiscation linguistique n'est donc pas un ornement culturel de l'exploitation : c'est un **mécanisme de sélection de la main-d'oeuvre**. Il produit du **capital** scolaire au sens le plus littéral, celui qui se convertit en revenu.
 
 ## Explorez dans le simulateur
 

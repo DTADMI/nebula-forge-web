@@ -89,7 +89,7 @@ Les effets sont de quatre ordres.
 
 **La perte de souveraineté.** L'ISDS et la conditionnalité déplacent des décisions démocratiques vers des instances non élues. Le Parlement vote, mais le tribunal arbitral ou le prêteur décide.
 
-**La dépendance.** Les contrôles à l'exportation et la propriété intellectuelle créent des dépendances durables : un pays qui ne peut pas produire une technologie ou un médicament doit l'acheter, et il paie le prix.
+**La dépendance.** Les contrôles à l'exportation et la propriété intellectuelle créent des dépendances durables : un pays qui ne peut pas produire une technologie ou un médicament doit l'acheter. Il paie le prix.
 
 **La résistance.** Les sanctions peuvent renforcer un régime en permettant de désigner un ennemi extérieur. Les conditionnalités peuvent produire des coalitions sociales. La contrainte n'est pas toujours efficace ; elle est toujours coûteuse.
 
@@ -109,7 +109,7 @@ Les mouvements sociaux peuvent documenter les effets, organiser des campagnes de
 
 ## Des pistes qui existent
 
-Des cas documentés montrent qu'une contrainte peut être contestée. L'Union européenne a adopté un règlement de blocage contre les sanctions extraterritoriales ; l'Uruguay a gagné contre Philip Morris ; l'Afrique du Sud et l'Inde ont porté la demande de dérogation aux brevets des vaccins ; des pays ont renégocié leur dette et obtenu des annulations. Ces victoires sont partielles, et elles ne renversent pas l'architecture. Elles montrent néanmoins qu'un instrument de contrainte peut être déplacé, et que le droit reste un terrain de conflit.
+Des cas documentés montrent qu'une contrainte peut être contestée. L'Union européenne a adopté un règlement de blocage contre les sanctions extraterritoriales ; l'Uruguay a gagné contre Philip Morris ; l'Afrique du Sud et l'Inde ont porté la demande de dérogation aux brevets des vaccins ; des pays ont renégocié leur dette et obtenu des annulations. Ces victoires sont partielles. Elles ne renversent pas l'architecture. Elles montrent néanmoins qu'un instrument de contrainte peut être déplacé, et que le droit reste un terrain de conflit.
 
 ## Ce que ce texte ne résout pas
 

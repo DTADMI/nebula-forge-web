@@ -11,7 +11,7 @@ status: published
 slug: referendums-democratie-directe
 ---
 
-Le référendum a mauvaise réputation, et il la mérite parfois. Il a servi à approuver des constitutions, à rejeter des traités, à interdire des droits, à confisquer un pouvoir. Il a aussi permis à des citoyens de bloquer une loi injuste, et à des sociétés de trancher des questions que leurs élus n'osaient pas affronter.
+Le référendum a mauvaise réputation. Il la mérite parfois. Il a servi à approuver des constitutions, à rejeter des traités, à interdire des droits, à confisquer un pouvoir. Il a aussi permis à des citoyens de bloquer une loi injuste, et à des sociétés de trancher des questions que leurs élus n'osaient pas affronter.
 
 La différence ne tient pas au principe. Elle tient à la **question**, à la **campagne**, au **financement**, au **contrôle** et à la **délibération**. Ce texte décrit ces variables, et les usages qui les éclairent.
 
@@ -49,7 +49,7 @@ Les promesses sont réelles.
 
 **La légitimité.** Une décision prise par le peuple a une force qu'une décision d'élu n'a pas. Elle peut débloquer une question que les partis évitent.
 
-**La participation.** Le référendum peut mobiliser des citoyens qui ne votent pas aux élections, et il peut créer un espace de débat public.
+**La participation.** Le référendum peut mobiliser des citoyens qui ne votent pas aux élections. Il peut créer un espace de débat public.
 
 **La contrainte.** Il oblige les élus à rendre des comptes, et il peut corriger une loi impopulaire.
 
@@ -63,7 +63,7 @@ Les risques sont aussi réels.
 
 **La tyrannie de la majorité.** Un référendum peut restreindre les droits d'une minorité, même quand la Constitution les protège. La Californie a adopté en 2008 la proposition 8, qui a interdit le mariage entre personnes de même sexe, avant que les tribunaux ne l'invalident.
 
-**L'argent.** Une campagne référendaire coûte cher, et les groupes les plus riches peuvent saturer l'espace public. Elizabeth Gerber a montré, dans *The Populist Paradox*, que l'argent ne détermine pas toujours le résultat, mais qu'il façonne l'agenda et la formulation.
+**L'argent.** Une campagne référendaire coûte cher. Les groupes les plus riches peuvent saturer l'espace public. Elizabeth Gerber a montré, dans *The Populist Paradox*, que l'argent ne détermine pas toujours le résultat, mais qu'il façonne l'agenda et la formulation.
 
 **La désinformation.** Une question complexe peut être réduite à un slogan. Le Brexit de 2016 a illustré la puissance d'une campagne simple sur une question institutionnelle complexe.
 
@@ -73,9 +73,9 @@ Les risques sont aussi réels.
 
 ## La Suisse : la pratique la plus ancienne
 
-La Suisse est le laboratoire de la démocratie directe. Les citoyens votent plusieurs fois par an sur des lois, des initiatives et des traités. Le système est ancien, et il a produit une culture de débat et de compromis.
+La Suisse est le laboratoire de la démocratie directe. Les citoyens votent plusieurs fois par an sur des lois, des initiatives et des traités. Le système est ancien. Il a produit une culture de débat et de compromis.
 
-Mais la Suisse n'est pas un modèle transposable. Le pays est petit, fédéral, riche, et il a une tradition de participation locale. La participation aux votations fédérales est souvent inférieure à 50 %, et les campagnes sont financées par des comités et des partis.
+Mais la Suisse n'est pas un modèle transposable. Le pays est petit, fédéral, riche, et il a une tradition de participation locale. La participation aux votations fédérales est souvent inférieure à 50 %. Les campagnes sont financées par des comités et des partis.
 
 Le cas suisse montre qu'un référendum fréquent peut être **routinisé**, et que la qualité dépend de la culture civique et du contrôle des campagnes.
 
@@ -83,15 +83,15 @@ Le cas suisse montre qu'un référendum fréquent peut être **routinisé**, et 
 
 L'Irlande a inventé une séquence différente : **délibérer, puis voter**.
 
-En 2016, une **assemblée citoyenne** de 99 membres, tirés au sort et présidés par un juge, a examiné plusieurs questions, dont l'avortement. Elle a entendu des experts, des citoyens et des associations, et elle a formulé des recommandations. Un référendum a suivi en 2018, et il a approuvé la réforme avec 66,4 % des voix.
+En 2016, une **assemblée citoyenne** de 99 membres, tirés au sort et présidés par un juge, a examiné plusieurs questions, dont l'avortement. Elle a entendu des experts, des citoyens et des associations, et elle a formulé des recommandations. Un référendum a suivi en 2018. Il a approuvé la réforme avec 66,4 % des voix.
 
-La séquence n'est pas magique. Elle a demandé du temps, des ressources et un mandat clair. Elle a néanmoins produit une campagne plus informée, et elle a montré qu'un référendum peut être précédé d'une **délibération** qui ne soit pas seulement partisane.
+La séquence n'est pas magique. Elle a demandé du temps, des ressources et un mandat clair. Elle a néanmoins produit une campagne plus informée. Elle a montré qu'un référendum peut être précédé d'une **délibération** qui ne soit pas seulement partisane.
 
 ## La France : le référendum d'en haut
 
 La France a une tradition de référendum **d'en haut** : le président décide de consulter le peuple, souvent pour contourner le Parlement ou pour légitimer une réforme.
 
-Le général de Gaulle a utilisé le référendum en 1962 pour l'élection du président au suffrage universel, et en 1969 sur la régionalisation ; le « non » de 1969 l'a conduit à démissionner. En 1992, le traité de Maastricht a été approuvé de justesse (51 %). En 2005, le traité constitutionnel européen a été rejeté (55 %), et le résultat n'a pas été suivi d'une nouvelle consultation.
+Le général de Gaulle a utilisé le référendum en 1962 pour l'élection du président au suffrage universel, et en 1969 sur la régionalisation ; le « non » de 1969 l'a conduit à démissionner. En 1992, le traité de Maastricht a été approuvé de justesse (51 %). En 2005, le traité constitutionnel européen a été rejeté (55 %). Le résultat n'a pas été suivi d'une nouvelle consultation.
 
 Le cas français montre qu'un référendum peut être un **instrument de pouvoir**, et que la décision de consulter est elle-même politique : on ne consulte pas sur tout, et on ne consulte pas n'importe quand.
 
@@ -99,7 +99,7 @@ Le cas français montre qu'un référendum peut être un **instrument de pouvoir
 
 La Californie utilise l'**initiative citoyenne** depuis 1911. Les électeurs peuvent proposer des lois et des amendements constitutionnels, et ils votent sur des sujets variés : fiscalité, éducation, marijuana, droits des animaux, travail des plateformes.
 
-Le système a produit des décisions contradictoires. La proposition 13 (1978) a plafonné la taxe foncière, et elle a durablement réduit les recettes publiques. La proposition 8 (2008) a interdit le mariage entre personnes de même sexe. La proposition 22 (2020) a classé les travailleurs des plateformes comme indépendants, contre une loi de l'État.
+Le système a produit des décisions contradictoires. La proposition 13 (1978) a plafonné la taxe foncière. Elle a durablement réduit les recettes publiques. La proposition 8 (2008) a interdit le mariage entre personnes de même sexe. La proposition 22 (2020) a classé les travailleurs des plateformes comme indépendants, contre une loi de l'État.
 
 L'initiative californienne montre que la démocratie directe peut être **capturée** par des campagnes professionnelles, et que la question de la compétence et du financement est décisive.
 
@@ -107,7 +107,7 @@ L'initiative californienne montre que la démocratie directe peut être **captur
 
 Au Canada, le référendum a été utilisé pour des questions constitutionnelles. L'Accord de Charlottetown a été rejeté en 1992 (54 % de « non »). Au Québec, les référendums de 1980 (59,6 % de « non ») et de 1995 (50,6 % de « non ») ont porté sur la souveraineté.
 
-La **Loi sur la clarté** (2000) a encadré les conditions d'un référendum sur la sécession : elle exige une question claire et une majorité claire, et elle donne au Parlement le pouvoir d'apprécier le résultat. La loi est contestée par les souverainistes, et elle illustre une question difficile : qui décide de la **clarté** d'une question ?
+La **Loi sur la clarté** (2000) a encadré les conditions d'un référendum sur la sécession : elle exige une question claire et une majorité claire. Elle donne au Parlement le pouvoir d'apprécier le résultat. La loi est contestée par les souverainistes, et elle illustre une question difficile : qui décide de la **clarté** d'une question ?
 
 ## Ce que les études mesurent
 
@@ -121,7 +121,7 @@ La littérature sur la démocratie délibérative (Fishkin) montre qu'une délib
 
 Des cas documentés montrent qu'un référendum peut être mieux conçu.
 
-L'**assemblée citoyenne** irlandaise a précédé le vote, et elle a produit une campagne plus informée. Le **Citizens' Initiative Review** de l'Oregon (2010) fait examiner une initiative par un panel de citoyens qui publie une analyse pour le guide de vote. Les **audits de financement** et les **plafonds de dépenses** limitent l'avantage des campagnes riches. Les **questions claires** et les **notes d'impact** obligent à expliquer ce que le vote change. Les **clauses de rights review** permettent aux tribunaux de vérifier la conformité d'une initiative aux droits fondamentaux.
+L'**assemblée citoyenne** irlandaise a précédé le vote. Elle a produit une campagne plus informée. Le **Citizens' Initiative Review** de l'Oregon (2010) fait examiner une initiative par un panel de citoyens qui publie une analyse pour le guide de vote. Les **audits de financement** et les **plafonds de dépenses** limitent l'avantage des campagnes riches. Les **questions claires** et les **notes d'impact** obligent à expliquer ce que le vote change. Les **clauses de rights review** permettent aux tribunaux de vérifier la conformité d'une initiative aux droits fondamentaux.
 
 Ces pistes ne suppriment pas les risques. Elles les rendent **visibles**, et elles donnent aux électeurs les moyens de décider en connaissance de cause.
 
@@ -146,6 +146,6 @@ Ce texte ne dit pas si le référendum est bon ou mauvais : il dépend de l'usag
 
 Un référendum est une **règle de décision** : seuil, quorum, majorité, mode de scrutin. Le [simulateur électoral](/simulateur-electoral) permet de comparer ce qu'un même corps électoral produit sous des règles différentes, et de voir pourquoi la règle compte autant que le vote.
 
-La participation est aussi une variable : un référendum seul mobilise moins qu'un référendum couplé à une élection. Le [simulateur fédéral](/simulateur-federal) montre ce qu'un investissement dans l'information et l'accessibilité produit sur la participation, et ce qu'une coupe produit sur les mêmes indicateurs.
+La participation est aussi une variable : un référendum seul mobilise moins qu'un référendum couplé à une élection. Le [simulateur fédéral](/simulateur-federal) montre ce qu'un investissement dans l'information et l'accessibilité produit sur la participation. Ce qu'une coupe produit sur les mêmes indicateurs.
 
 **Sources** : Kris Kobach, *The Referendum: Direct Democracy in Switzerland*, Dartmouth, 1994 · Thomas Cronin, *Direct Democracy: The Politics of Initiative, Referendum, and Recall*, Harvard University Press, 1989 · Elizabeth Gerber, *The Populist Paradox: Interest Group Influence and the Promise of Direct Legislation*, Princeton University Press, 1999 · David Farrell et Jane Suiter, *Reimagining Democracy: Lessons in Deliberative Democracy from the Irish Front Line*, Cornell University Press, 2019 · Stephen Tierney, *Constitutional Referendums: The Theory and Practice of Republican Deliberation*, Oxford University Press, 2012 · James Fishkin, *Democracy and Deliberation*, Yale University Press, 1991 · Chancellerie fédérale suisse, [votations populaires](https://www.bk.admin.ch/) · Assemblée citoyenne irlandaise, [rapports](https://citizensassembly.ie/) · Constitution française, articles 11 et 89 · Loi sur la clarté, Canada, 2000 · Citizens' Initiative Review, Oregon, 2010.

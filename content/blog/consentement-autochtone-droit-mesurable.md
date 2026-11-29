@@ -3,7 +3,7 @@ id: consentement-autochtone-droit-mesurable
 order: 194
 title: "Le consentement autochtone : un droit qui se mesure"
 titleEn: "Indigenous consent: a right that can be measured"
-excerpt: "Consulter n'est pas consentir, et c'est toute la question : un droit de consultation laisse la décision à l'État, un droit de consentement la déplace. La déclaration de l'ONU reconnaît le consentement libre, préalable et éclairé, mais elle n'est pas contraignante ; la convention 169 de l'OIT l'est, et peu d'États l'ont ratifiée. D'où une question mesurable : qui décide que le consentement était requis, et qu'est-ce qui compte comme preuve qu'il a été donné ?"
+excerpt: "Consulter n'est pas consentir. C'est toute la question : un droit de consultation laisse la décision à l'État, un droit de consentement la déplace. La déclaration de l'ONU reconnaît le consentement libre, préalable et éclairé, mais elle n'est pas contraignante ; la convention 169 de l'OIT l'est, et peu d'États l'ont ratifiée. D'où une question mesurable : qui décide que le consentement était requis, et qu'est-ce qui compte comme preuve qu'il a été donné ?"
 excerptEn: "Consulting is not consenting, and that is the whole question: a right to be consulted leaves the decision with the state, a right to consent moves it. The UN declaration recognises free, prior and informed consent, but it is not binding; ILO convention 169 is binding, and few states have ratified it. Hence a measurable question: who decides that consent was required, and what counts as proof that it was given?"
 category: Démocratie & Société
 date: 2026-10-28
@@ -15,7 +15,7 @@ Un projet d'exploitation, de barrage, de route ou d'enfouissement se situe presq
 
 ## 1. La différence entre consulter et consentir
 
-Deux régimes existent, et leur écart est immense.
+Deux régimes existent. Leur écart est immense.
 
 **Le droit à la consultation.** L'État doit informer, écouter et parfois adapter son projet, mais il **décide**. L'obligation porte sur le processus, pas sur le résultat : on peut parfaitement consulter longuement et autoriser malgré une opposition claire.
 
@@ -27,7 +27,7 @@ La différence n'est pas sémantique : c'est le passage d'une procédure consult
 
 Trois textes structurent la discussion, et il faut les distinguer par leur **portée**, non par leur formulation.
 
-La **convention 169 de l'Organisation internationale du travail**, adoptée en 1989, oblige les États qui la ratifient à consulter les peuples autochtones et à obtenir leur accord sur certaines mesures ([Wikipédia](https://en.wikipedia.org/wiki/Indigenous_and_Tribal_Peoples_Convention,_1989)). Elle est **contraignante pour ses signataires**, et le fait qu'un nombre limité d'États l'ait ratifiée mesure à quel point l'obligation est exigeante.
+La **convention 169 de l'Organisation internationale du travail**, adoptée en 1989, oblige les États qui la ratifient à consulter les peuples autochtones et à obtenir leur accord sur certaines mesures ([Wikipédia](https://en.wikipedia.org/wiki/Indigenous_and_Tribal_Peoples_Convention,_1989)). Elle est **contraignante pour ses signataires**. Le fait qu'un nombre limité d'États l'ait ratifiée mesure à quel point l'obligation est exigeante.
 
 La **déclaration de l'ONU sur les droits des peuples autochtones**, adoptée en 2007, reconnaît plus largement le **consentement libre, préalable et éclairé** ([Wikipédia](https://en.wikipedia.org/wiki/Declaration_on_the_Rights_of_Indigenous_Peoples) ; [page française](https://fr.wikipedia.org/wiki/D%C3%A9claration_des_Nations_unies_sur_les_droits_des_peuples_autochtones)). Sa faiblesse est connue : ce n'est pas un traité, donc elle n'est pas directement obligatoire - sauf lorsque des États la reprennent dans leur droit interne, ce qui déplace la question du droit international vers le droit national.
 
@@ -37,7 +37,7 @@ Retenons la leçon de méthode : la reconnaissance d'un droit par un texte solen
 
 ## 3. Le point aveugle : qui décide, et avec qui on s'entend
 
-C'est ici que le sujet cesse d'être juridique pour devenir politique, et c'est le passage le plus important de cette note.
+C'est ici que le sujet cesse d'être juridique pour devenir politique. C'est le passage le plus important de cette note.
 
 Un droit de consentement suppose de répondre à trois questions, dont aucune n'est technique.
 
@@ -49,7 +49,7 @@ Un droit de consentement suppose de répondre à trois questions, dont aucune n'
 
 ## 4. Le coût d'obtenir un consentement
 
-Les ententes conclues sur le terrain prévoient presque toujours des contreparties : redevances, emplois, formation, participation au capital, infrastructures. Ce sont des gains réels, et il est faux de les présenter comme de la poudre aux yeux.
+Les ententes conclues sur le terrain prévoient presque toujours des contreparties : redevances, emplois, formation, participation au capital, infrastructures. Ce sont des gains réels. Il est faux de les présenter comme de la poudre aux yeux.
 
 Mais leur analyse demande de comparer trois choses, ce qui se fait rarement.
 
@@ -70,7 +70,7 @@ Mais leur analyse demande de comparer trois choses, ce qui se fait rarement.
 
 > **Approfondir : un droit procédural se juge à ses exceptions**
 >
-> Un droit de consultation et un droit de consentement se ressemblent dans les textes qui les énoncent, et ils divergent dans leurs effets. C'est pourquoi il faut toujours chercher **les exceptions**, car c'est là que se trouve la règle réelle : sauf en cas d'urgence, sauf pour les projets d'intérêt national, sauf si le retard porte préjudice, sauf si la mesure est temporaire. Une clause d'exception large transforme un consentement en consultation, et une consultation en information. Ce mécanisme rappelle une leçon déjà rencontrée dans [notre note sur les zones grises juridiques](/blog/zones-grises-juridiques-detention-competence) : le droit, pour un détenteur de pouvoir, n'est pas un obstacle mais un **espace d'aménagement**, et l'habileté consiste à conserver la décision tout en acceptant la procédure. Il y a une seconde raison de regarder les exceptions : elles disent **qui les invoque**. Un État qui déclare l'urgence pour un projet minier, mais pas pour un projet voisin, révèle sa hiérarchie réelle de priorités, et cette hiérarchie est vérifiable dans les dossiers. Il faut enfin mesurer ce que la reconnaissance implique pour les deux parties, sans complaisance. Pour l'État et les entreprises, un consentement effectif coûte du temps, de l'argent et une part de contrôle : c'est un transfert réel de pouvoir, et il est normal qu'il soit contesté. Pour les communautés, un droit de consentement implique aussi la responsabilité de la décision : refuser un projet a un coût, et le porter collectivement demande des institutions capables de trancher. C'est pourquoi les arrangements les plus solides ne sont pas ceux qui promettent le plus, mais ceux qui donnent à la communauté les moyens **durables** d'exercer un refus crédible : capacité juridique propre, financement de ses experts, information technique indépendante. Voir aussi [un territoire ne s'habite pas, il s'enregistre](/blog/territoire-enregistre-fabrication-titre-propriete) et [un territoire devient une ressource](/blog/territoire-devient-ressource-pillage-extractivisme).
+> Un droit de consultation et un droit de consentement se ressemblent dans les textes qui les énoncent, et ils divergent dans leurs effets. C'est pourquoi il faut toujours chercher **les exceptions**, car c'est là que se trouve la règle réelle : sauf en cas d'urgence, sauf pour les projets d'intérêt national, sauf si le retard porte préjudice, sauf si la mesure est temporaire. Une clause d'exception large transforme un consentement en consultation, et une consultation en information. Ce mécanisme rappelle une leçon déjà rencontrée dans [notre note sur les zones grises juridiques](/blog/zones-grises-juridiques-detention-competence) : le droit, pour un détenteur de pouvoir, n'est pas un obstacle mais un **espace d'aménagement**, et l'habileté consiste à conserver la décision tout en acceptant la procédure. Il y a une seconde raison de regarder les exceptions : elles disent **qui les invoque**. Un État qui déclare l'urgence pour un projet minier, mais pas pour un projet voisin, révèle sa hiérarchie réelle de priorités, et cette hiérarchie est vérifiable dans les dossiers. Il faut enfin mesurer ce que la reconnaissance implique pour les deux parties, sans complaisance. Pour l'État et les entreprises, un consentement effectif coûte du temps, de l'argent et une part de contrôle : c'est un transfert réel de pouvoir. Il est normal qu'il soit contesté. Pour les communautés, un droit de consentement implique aussi la responsabilité de la décision : refuser un projet a un coût, et le porter collectivement demande des institutions capables de trancher. C'est pourquoi les arrangements les plus solides ne sont pas ceux qui promettent le plus, mais ceux qui donnent à la communauté les moyens **durables** d'exercer un refus crédible : capacité juridique propre, financement de ses experts, information technique indépendante. Voir aussi [un territoire ne s'habite pas, il s'enregistre](/blog/territoire-enregistre-fabrication-titre-propriete) et [un territoire devient une ressource](/blog/territoire-devient-ressource-pillage-extractivisme).
 
 ## Explorez dans le simulateur
 

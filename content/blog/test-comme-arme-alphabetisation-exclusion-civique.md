@@ -3,7 +3,7 @@ id: test-comme-arme-alphabetisation-exclusion-civique
 order: 170
 title: "Le test comme arme : alphabétisation, examens et exclusion civique"
 titleEn: "The test as a weapon: literacy, exams and civic exclusion"
-excerpt: "Un test paraît l'instrument le plus neutre qui soit : il ne juge pas la personne, seulement sa réponse. C'est précisément ce qui en fait une arme efficace. Les tests d'alphabétisation qui ont privé des millions de personnes du droit de vote aux États-Unis, et l'instruction bantoue en Afrique du Sud, montrent comment un critère objectif peut servir une exclusion méthodique."
+excerpt: "Un test paraît l'instrument le plus neutre qui soit : il ne juge pas la personne, seulement sa réponse. C'est précisément ce qui en fait une arme efficace. Les tests d'alphabétisation qui ont privé des millions de personnes du droit de vote aux États-Unis. L'instruction bantoue en Afrique du Sud, montrent comment un critère objectif peut servir une exclusion méthodique."
 excerptEn: "A test looks like the most neutral instrument there is: it does not judge the person, only the answer. That is precisely what makes it an effective weapon. The literacy tests that stripped millions of people of the vote in the United States, and Bantu education in South Africa, show how an objective criterion can serve systematic exclusion."
 category: Démocratie & Société
 date: 2026-10-28
@@ -39,13 +39,13 @@ Le [Civil Rights Act de 1964](https://en.wikipedia.org/wiki/Civil_Rights_Act_of_
 
 La suite est une leçon de droit constitutionnel appliquée. En 2013, une décision de la Cour suprême états-unienne invalide la formule qui déterminait les territoires soumis au contrôle préalable ([Wikipédia, *Shelby County v. Holder*](https://en.wikipedia.org/wiki/Shelby_County_v._Holder)). Des fermetures de bureaux de vote et de nouvelles exigences d'identification ont suivi dans plusieurs États, ce qui a produit un débat non pas sur le principe d'une pièce d'identité, mais sur son **effet mesuré** selon les groupes.
 
-Le mécanisme est donc réversible, et c'est pourquoi il faut mesurer : le seul argument qui tienne, dans un sens ou dans l'autre, est celui de l'effet constaté sur l'accès réel.
+Le mécanisme est donc réversible. C'est pourquoi il faut mesurer : le seul argument qui tienne, dans un sens ou dans l'autre, est celui de l'effet constaté sur l'accès réel.
 
 ## 4. La variante scolaire : l'instruction comme instrument
 
 Le même outillage peut servir à façonner une population plutôt qu'à la filtrer. En Afrique du Sud, la loi sur l'**instruction bantoue** de 1953 place l'éducation des enfants noirs sous administration séparée, avec des moyens très inférieurs et un objectif explicite de préparation à une position subordonnée ([Wikipédia](https://en.wikipedia.org/wiki/Bantu_Education_Act,_1953)).
 
-Le système s'articule avec les [lois sur les laissez-passer](https://en.wikipedia.org/wiki/Pass_law), qui contrôlent les déplacements, et avec l'ensemble du dispositif d'[apartheid](https://en.wikipedia.org/wiki/Apartheid) : papiers, zones d'habitation, emplois autorisés. Là encore, le critère est **administratif** : il ne dit pas « tu es inférieur », il dit « tu relèves de cette catégorie », et la catégorie organise tout le reste.
+Le système s'articule avec les [lois sur les laissez-passer](https://en.wikipedia.org/wiki/Pass_law), qui contrôlent les déplacements, et avec l'ensemble du dispositif d'[apartheid](https://en.wikipedia.org/wiki/Apartheid) : papiers, zones d'habitation, emplois autorisés. Là encore, le critère est **administratif** : il ne dit pas « tu es inférieur », il dit « tu relèves de cette catégorie ». La catégorie organise tout le reste.
 
 Ce que la loi bantoue organise, Mahmood Mamdani l'a décrit pour l'ensemble de l'Afrique coloniale : deux régimes de droit sur un même territoire, le citoyen régi par le droit moderne et le sujet régi par le droit dit coutumier, l'un et l'autre administrés par la même puissance. Dans cette architecture, le test d'alphabétisation en langue impériale ne mesure pas la capacité de lire : il mesure la proximité avec l'institution qui distribue les droits. L'analphabétisme devient une catégorie juridique, et l'on en sort par l'école de la mission ou de l'empire.
 
@@ -55,7 +55,7 @@ On retrouve ici la logique décrite dans [notre note sur la méritocratie](/blog
 
 > **Approfondir : la règle uniforme et l'agent discrétionnaire**
 >
-> Deux systèmes produisent la même exclusion, et il vaut la peine de les distinguer. Dans le premier, la **règle** est discriminatoire : la loi nomme une catégorie, et l'exclusion est écrite noir sur blanc. Dans le second, la règle est neutre - « savoir lire », « présenter une pièce », « réussir l'examen » - mais son application dépend d'un **agent** qui décide du cas par cas. Le second est plus solide politiquement, parce qu'il est indéfendable d'attaquer un critère dont tout le monde reconnaît le bien-fondé. Il est aussi plus difficile à prouver, puisque aucune ligne du texte n'est fautive. C'est pourquoi la preuve, dans ces affaires, est **statistique** : elle compare la composition des personnes admises et refusées, groupe par groupe, avant et après un changement de procédure. La règle neutre n'est donc pas le problème ni la solution : c'est la **marge discrétionnaire** qu'il faut regarder, et elle se mesure.
+> Deux systèmes produisent la même exclusion, et il vaut la peine de les distinguer. Dans le premier, la **règle** est discriminatoire : la loi nomme une catégorie. L'exclusion est écrite noir sur blanc. Dans le second, la règle est neutre - « savoir lire », « présenter une pièce », « réussir l'examen » - mais son application dépend d'un **agent** qui décide du cas par cas. Le second est plus solide politiquement, parce qu'il est indéfendable d'attaquer un critère dont tout le monde reconnaît le bien-fondé. Il est aussi plus difficile à prouver, puisque aucune ligne du texte n'est fautive. C'est pourquoi la preuve, dans ces affaires, est **statistique** : elle compare la composition des personnes admises et refusées, groupe par groupe, avant et après un changement de procédure. La règle neutre n'est donc pas le problème ni la solution : c'est la **marge discrétionnaire** qu'il faut regarder. Elle se mesure.
 
 ## 5. Ce qui protège, et comment on le vérifie
 

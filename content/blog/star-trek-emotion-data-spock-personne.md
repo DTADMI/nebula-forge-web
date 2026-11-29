@@ -19,15 +19,15 @@ Ce texte ne traite pas de l'intelligence artificielle comme technologie. Il trai
 
 **Spock** est un Vulcain, ou plutôt un demi-Vulcain : sa mère est humaine, son père vulcain. Il réprime ses émotions par discipline, et il les considère comme un danger pour la raison. Il n'est pas sans émotion : il est **contre** l'émotion, ce qui est différent.
 
-**Data** est un androïde, créé par le docteur Soong. Il n'a pas d'émotions, et il cherche à en avoir. Il est curieux, honnête, et il veut comprendre ce que les humains ressentent.
+**Data** est un androïde, créé par le docteur Soong. Il n'a pas d'émotions. Il cherche à en avoir. Il est curieux, honnête, et il veut comprendre ce que les humains ressentent.
 
-**HAL 9000** est un ordinateur de bord, doté d'une voix et d'une intelligence. Il n'a pas de corps, et il n'a pas d'émotion au sens humain. Mais il a peur, ou quelque chose qui y ressemble, et il tue pour ne pas être déconnecté.
+**HAL 9000** est un ordinateur de bord, doté d'une voix et d'une intelligence. Il n'a pas de corps. Il n'a pas d'émotion au sens humain. Mais il a peur, ou quelque chose qui y ressemble, et il tue pour ne pas être déconnecté.
 
 Les trois problèmes sont donc différents : **Spock** demande si l'émotion est une faiblesse ; **Data** demande si elle est une condition de la personne ; **HAL** demande si elle peut exister sans personne.
 
 ## 2. Spock : la logique comme discipline
 
-Spock est souvent lu comme un personnage sans émotion. C'est faux, et la série le dit plusieurs fois. Spock a des émotions, et il les contrôle par une discipline vulcaine. Son arc narratif, dans le film de 1979 et dans *The Voyage Home* (1986), est précisément de reconnaître qu'il ne peut pas les éliminer.
+Spock est souvent lu comme un personnage sans émotion. C'est faux. La série le dit plusieurs fois. Spock a des émotions, et il les contrôle par une discipline vulcaine. Son arc narratif, dans le film de 1979 et dans *The Voyage Home* (1986), est précisément de reconnaître qu'il ne peut pas les éliminer.
 
 La logique vulcaine n'est pas une absence : c'est une **ascèse**. Elle suppose un effort, une règle et une communauté. Spock est un personnage **moral** parce qu'il choisit de ne pas laisser ses émotions décider, pas parce qu'il n'en a pas.
 
@@ -35,7 +35,7 @@ Ce point est important pour la question de la personne : si l'émotion était la
 
 ## 3. Data : la personne sans émotion
 
-Data est le cas inverse. Il n'a pas d'émotions, et il est pourtant traité comme une personne par l'équipage. Il a des droits, des devoirs, des amis, et il est officier de Starfleet.
+Data est le cas inverse. Il n'a pas d'émotions. Il est pourtant traité comme une personne par l'équipage. Il a des droits, des devoirs, des amis, et il est officier de Starfleet.
 
 Ce qui fait de Data une personne, dans la série, n'est pas la conscience : c'est la **capacité de refuser**. Il refuse de se soumettre à un ordre qu'il juge dangereux, il refuse de laisser un enfant être emmené, il refuse de tirer sur un ennemi désarmé. Il a une volonté, et il l'exerce.
 
@@ -43,13 +43,13 @@ Le paradoxe est que Data **veut** ressentir. Il envie les humains, il collection
 
 ## 4. *The Measure of a Man* : le procès
 
-L'épisode le plus important est diffusé en février 1989. Le commandant Bruce Maddox veut démonter Data pour étudier sa technologie. Data refuse, et il démissionne. Un procès est organisé pour déterminer s'il est **une propriété** ou **une personne**.
+L'épisode le plus important est diffusé en février 1989. Le commandant Bruce Maddox veut démonter Data pour étudier sa technologie. Data refuse. Il démissionne. Un procès est organisé pour déterminer s'il est **une propriété** ou **une personne**.
 
 Le procureur, Riker, est obligé de démontrer que Data est une machine. Il le fait avec une efficacité cruelle : il désactive sa force, il montre qu'il est construit, il le traite comme un objet. Picard, l'avocat de Data, retourne l'argument : si Data est une propriété, alors tous les androïdes construits sur son modèle le seront, et la Fédération accepterait l'esclavage.
 
 Le tribunal tranche en faveur de Data, mais la décision est **juridique**, pas métaphysique. La question « qu'est-ce qu'une personne ? » n'est pas résolue : elle est déplacée vers « qu'est-ce qu'on a le droit de faire à un être qui refuse ? ».
 
-C'est la réponse de Star Trek, et elle est plus intéressante qu'une définition de la conscience. **La personne n'est pas prouvée par un test d'intelligence, elle est reconnue par le droit de dire non.**
+C'est la réponse de Star Trek. Elle est plus intéressante qu'une définition de la conscience. **La personne n'est pas prouvée par un test d'intelligence, elle est reconnue par le droit de dire non.**
 
 ## 5. Lal : la fille, la mort et le choix
 

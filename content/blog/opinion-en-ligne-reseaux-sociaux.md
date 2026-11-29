@@ -19,7 +19,7 @@ Ce texte décrit ce que les plateformes mesurent, ce qu'elles ne mesurent pas, e
 
 Mesurer l'opinion publique a toujours été difficile. Un sondage mesure des réponses à des questions formulées, sur un échantillon, à une date. Il dépend de la formulation, de l'ordre des questions, du contexte et de la représentativité.
 
-Les réseaux sociaux ajoutent une couche : ils mesurent des **traces**, pas des réponses. Une trace est produite par un comportement, et un comportement n'est pas une opinion. Un like peut être une approbation, une ironie, un réflexe social, ou un clic accidentel.
+Les réseaux sociaux ajoutent une couche : ils mesurent des **traces**, pas des réponses. Une trace est produite par un comportement. Un comportement n'est pas une opinion. Un like peut être une approbation, une ironie, un réflexe social, ou un clic accidentel.
 
 ## Ce que les plateformes mesurent
 
@@ -59,7 +59,7 @@ Cette fermeture a un nom : l'**APIcalypse**. Elle a trois conséquences.
 
 ## Les sondages en ligne et les panels
 
-Les sondages en ligne ne sont pas la même chose que l'analyse des réseaux sociaux, et ils ont leurs propres problèmes.
+Les sondages en ligne ne sont pas la même chose que l'analyse des réseaux sociaux. Ils ont leurs propres problèmes.
 
 Un **panel** est un groupe de personnes recrutées pour répondre régulièrement à des enquêtes. Il peut être représentatif s'il est construit avec soin, pondéré et suivi. Il peut aussi être biaisé s'il recrute des volontaires, s'il perd les personnes les moins disponibles, et s'il rémunère la participation.
 
@@ -67,7 +67,7 @@ Les **échantillons non probabilistes** sont fréquents en ligne. Ils sont rapid
 
 ## L'analyse de sentiment
 
-L'**analyse de sentiment** classe un texte comme positif, négatif ou neutre. Elle est séduisante, et elle est fragile.
+L'**analyse de sentiment** classe un texte comme positif, négatif ou neutre. Elle est séduisante. Elle est fragile.
 
 Elle rate l'ironie, le sarcasme, l'humour et le contexte. Elle confond une critique argumentée avec une insulte. Elle dépend de la langue, du domaine et du modèle. Elle produit des scores qui semblent précis, mais qui ne sont pas nécessairement valides.
 
@@ -81,7 +81,7 @@ Les **bots** sont des comptes automatisés qui publient, partagent et commentent
 
 Les **comportements inauthentiques coordonnés** sont des campagnes organisées, parfois étatiques, qui utilisent des comptes, des pages et des publicités pour influencer l'opinion. Les plateformes publient des rapports sur ces campagnes, et les chercheurs documentent leurs méthodes.
 
-La manipulation ne se limite pas aux bots : des comptes réels peuvent relayer une campagne, et des médias peuvent amplifier un récit. La frontière entre opinion authentique et manipulation est parfois difficile à tracer.
+La manipulation ne se limite pas aux bots : des comptes réels peuvent relayer une campagne. Des médias peuvent amplifier un récit. La frontière entre opinion authentique et manipulation est parfois difficile à tracer.
 
 ## Ce que les études mesurent
 
@@ -124,6 +124,6 @@ Ce texte ne fournit pas une méthode unique : les questions, les populations et 
 
 Une mesure de l'opinion est une **règle d'échantillonnage** : qui est interrogé, comment, et avec quel poids. Le [simulateur électoral](/simulateur-electoral) permet de comparer ce qu'un même corps électoral produit quand une partie de la population est invisible, et de voir pourquoi la représentativité compte autant que le nombre.
 
-La participation est aussi une variable : les réseaux sociaux peuvent mobiliser ou démobiliser. Le [simulateur fédéral](/simulateur-federal) montre ce qu'un investissement dans l'information produit sur la participation, et ce qu'une coupe produit sur les mêmes indicateurs.
+La participation est aussi une variable : les réseaux sociaux peuvent mobiliser ou démobiliser. Le [simulateur fédéral](/simulateur-federal) montre ce qu'un investissement dans l'information produit sur la participation. Ce qu'une coupe produit sur les mêmes indicateurs.
 
 **Sources** : danah boyd et Kate Crawford, « Critical Questions for Big Data », *Information, Communication & Society* 15(5), 2012 · Andreas Jungherr, *Analyzing Political Communication with Digital Trace Data*, Springer, 2015 · Andranik Tumasjan, Timm Sprenger, Philipp Sandner et Isabell Welpe, « Predicting Elections with Twitter: What 140 Characters Reveal about Political Sentiment », 2010 · Nick Anstead et Ben O'Loughlin, « Social Media Analysis and Public Opinion: The 2010 UK General Election », *Journal of Computer-Mediated Communication*, 2015 · Elizabeth Dubois et Grant Blank, « The echo chamber is overstated », *Information, Communication & Society* 21(5), 2018 · Richard Fletcher et Rasmus Kleis Nielsen, « Are Filter Bubbles Real? », 2018 · Axel Bruns, *Are Filter Bubbles Real?*, Polity, 2019 · Axel Bruns, « After the APIcalypse: New Infrastructures for Social Media Research », 2019 · Emilio Ferrara, Onur Varol, Clayton Davis, Filippo Menczer et Alessandro Flammini, « The Rise of Social Bots », *Communications of the ACM* 59(7), 2016 · Philip Howard et Samuel Woolley, « Computational Propaganda », 2016 · AAPOR, *Transparency Initiative* · Pew Research Center, [American Trends Panel](https://www.pewresearch.org/our-methods/u-s-surveys/the-american-trends-panel/) · American National Election Studies · British Election Study.

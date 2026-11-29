@@ -63,7 +63,7 @@ Le bilan d'ensemble, à première vue : deux mesures vraiment utiles, itinéranc
 
 ## Ce qui va changer : le compte rendu d'une direction dangereuse
 
-Ce n'est pas donnons-leur une chance. C'est le compte rendu d'une direction qui vient d'être prise, et elle est mauvaise pour la majorité. Secteur par secteur, voici ce que chaque bloc de mesures change, le problème qu'il pose, et ce que nous reprochons, sous un regard matérialiste (qui gagne, qui paie) et décolonial (qui est désigné comme bouc émissaire).
+Ce n'est pas donnons-leur une chance. C'est le compte rendu d'une direction qui vient d'être prise. Elle est mauvaise pour la majorité. Secteur par secteur, voici ce que chaque bloc de mesures change, le problème qu'il pose, et ce que nous reprochons, sous un regard matérialiste (qui gagne, qui paie) et décolonial (qui est désigné comme bouc émissaire).
 
 ### Coût de la vie : négatif sur l'essence, marginal ailleurs
 
@@ -127,7 +127,7 @@ La lecture décoloniale est nette : plutôt que de s'attaquer aux propriétaires
 
 À surveiller, mesurable et vérifiable : la taxe sur l'usagé et la taxe sur l'essence dans le premier budget ; un budget d'urgence hivernal en itinérance ; un plan d'immigration aux seuils à la baisse et la chute des résidents non permanents ; la Passe mobilité, annonce contre mise en œuvre ; l'abolition de Santé Québec et les délais en santé ; un cadre référendaire sans scrutin avant 2029.
 
-Comment agir, et pourquoi : un bulletin ne suffit pas à changer un rapport de force, mais il peut ouvrir ou fermer des espaces, et la minorité parlementaire en est un. Nous proposons, dès maintenant.
+Comment agir, et pourquoi : un bulletin ne suffit pas à changer un rapport de force, mais il peut ouvrir ou fermer des espaces. La minorité parlementaire en est un. Nous proposons, dès maintenant.
 
 S'organiser là où l'on vit et travaille, d'abord : unions, associations de locataires, comités de quartier, organismes communautaires. C'est là que se construit le pouvoir qui pèse entre deux élections.
 
