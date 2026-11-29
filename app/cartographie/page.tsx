@@ -22,7 +22,7 @@ export const metadata: Metadata = {
  */
 export default function CartographiePage() {
   return (
-    <div className="container mx-auto max-w-6xl px-4 pb-12 pt-24 sm:pt-28">
+    <div data-app-surface className="mx-auto flex h-[calc(100dvh-5rem)] max-w-7xl flex-col overflow-hidden px-4 pb-3 pt-20 sm:px-6">
       <CartographieClient />
     </div>
   );

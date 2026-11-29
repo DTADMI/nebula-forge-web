@@ -91,7 +91,9 @@ test("l'export de donnees produit un fichier", async ({ page }) => {
  * de `screenDeltaToWorld`, ou elle est mesurable.
  */
 test("une personne se selectionne sans viser la toile, et le mode placement s'annonce", async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto("/cartographie");
+  await page.getByRole("tab", { name: "Détails" }).click();
 
   await page.getByLabel("Choisir une personne").selectOption("elise");
   await expect(page.getByRole("button", { name: "Centrer" })).toBeVisible();
@@ -113,6 +115,7 @@ test("une personne se selectionne sans viser la toile, et le mode placement s'an
  * reglages, et l'accordeon (isoler un groupe) dans les filtres.
  */
 test("le regroupement et l'accordeon se pilotent sans canvas", async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto("/cartographie");
 
   await page.getByRole("button", { name: "Regrouper par groupe" }).click();
@@ -121,6 +124,7 @@ test("le regroupement et l'accordeon se pilotent sans canvas", async ({ page }) 
   await page.getByRole("button", { name: "Revenir au detail" }).click();
   await expect(page.getByText(/Regroupement actif/)).toBeHidden();
 
+  await page.getByRole("tab", { name: "Filtres" }).click();
   await page.getByRole("button", { name: "Voir seulement le groupe Personnes vivantes" }).click();
   await expect(page.getByText("Groupe affiché seul : Personnes vivantes")).toBeVisible();
   // L'exemple compte cinq personnes vivantes et deux disparues.
@@ -156,6 +160,25 @@ test("l'impression ne garde que la carte et son explication", async ({ page }) =
   expect(result.navbar).toBe("none");
   expect(result.canvas).not.toBe("none");
   expect(result.visibleButtons).toBe(0);
+});
+
+test("a 1280 x 900, la surface ne defile pas et le panneau tient par onglets", async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto("/cartographie");
+  await expect(page.getByRole("tab", { name: "Réglages" })).toBeVisible();
+
+  const metrics = await page.evaluate(() => ({
+    scrollHeight: document.documentElement.scrollHeight,
+    innerHeight: window.innerHeight,
+  }));
+  expect(metrics.scrollHeight, `defilement de ${metrics.scrollHeight - metrics.innerHeight} px`).toBeLessThanOrEqual(
+    metrics.innerHeight + 1
+  );
+
+  await page.getByRole("tab", { name: "Filtres" }).click();
+  await expect(page.locator("#cartographie-sheet-heading")).toHaveText("Filtres");
+  await page.getByRole("tab", { name: "Réglages" }).click();
+  await expect(page.locator("#cartographie-sheet-heading")).toHaveText("Réglages");
 });
 
 test("a 320 px, rien ne deborde et les panneaux restent joignables", async ({ page }) => {

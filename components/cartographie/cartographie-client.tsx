@@ -339,14 +339,14 @@ export function CartographieClient() {
   }, []);
 
   return (
-    <div className="flex flex-col gap-5" data-cartographie-print>
-      <header className="max-w-3xl">
-        <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">{t("cartographie.title")}</h1>
-        <p className="mt-3 hidden text-base text-muted-foreground sm:block sm:text-lg">
+    <div className="flex h-full min-h-0 flex-col gap-3" data-cartographie-print>
+      <header className="shrink-0">
+        <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">{t("cartographie.title")}</h1>
+        <p className="mt-1 hidden max-w-4xl text-sm text-muted-foreground sm:block">
           {t("cartographie.subtitle")}
         </p>
-        <p className="mt-3 text-base text-muted-foreground sm:hidden">{t("cartographie.subtitleShort")}</p>
-        <p className="mt-2 text-[11px] leading-snug text-muted-foreground sm:text-xs" title={t("cartographie.privacyHint")}>
+        <p className="mt-1 text-sm text-muted-foreground sm:hidden">{t("cartographie.subtitleShort")}</p>
+        <p className="mt-1 hidden text-[11px] leading-snug text-muted-foreground xl:block" title={t("cartographie.privacyHint")}>
           {t("cartographie.privacy")}
         </p>
       </header>
@@ -388,11 +388,11 @@ export function CartographieClient() {
         role="tabpanel"
         id={`cartographie-panel-${tab}`}
         aria-labelledby={`cartographie-tab-${tab}`}
-        className="flex flex-col gap-4"
+        className={tab === "views" ? "flex min-h-0 flex-1 flex-col gap-3 overflow-hidden" : "flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto"}
       >
       {tab === "views" ? (
-        <div className="grid items-start gap-4 lg:grid-cols-[minmax(0,1fr)_19rem]">
-          <section className="flex min-w-0 flex-col gap-3" aria-label={t("cartographie.viewsLabel")}>
+        <div className="grid h-full min-h-0 items-stretch gap-4 lg:grid-cols-[minmax(0,1fr)_22rem]">
+          <section className="flex min-h-0 min-w-0 flex-1 flex-col gap-3" aria-label={t("cartographie.viewsLabel")}>
             <div className="flex flex-wrap items-center gap-1.5">
               {VIEWS.map((entry) => (
                 <button
@@ -608,125 +608,160 @@ export function CartographieClient() {
             ) : null}
           </section>
 
-          <aside className="hidden lg:sticky lg:top-20 lg:block">
-            <div className="max-h-[calc(100vh-6rem)] overflow-y-auto rounded-xl border border-border bg-card">
-              <PanelSection title={t("cartographie.detailsTitle")} hint={t("cartographie.detailsHint")}>
-                <DetailsCard
-                  person={selectedPerson}
-                  relation={selectedRelation}
-                  people={limited.people}
-                  onSelect={selectPerson}
-                  groupLabel={selectedGroupLabel}
-                  links={selectedLinks}
-                  onCenter={() => selectedId && mapRef.current?.center(selectedId)}
-                  onHide={() => selectedId && hidePerson(selectedId)}
-                  onEdit={() => setTab("edit")}
-                  onEditRelation={() => setTab("edit")}
-                  onClose={() => {
-                    setSelectedId(null);
-                    setSelectedRelation(null);
-                  }}
-                />
-              </PanelSection>
+          <aside className="hidden h-full min-h-0 lg:flex lg:flex-col lg:overflow-hidden">
+            <div className="flex min-h-0 flex-1 flex-col overflow-hidden rounded-xl border border-border bg-card">
+              <div
+                role="tablist"
+                aria-label={t("cartographie.panelsTitle")}
+                className="flex shrink-0 gap-0.5 overflow-x-auto border-b border-border p-1"
+              >
+                {SHEET_TABS.map((entry) => (
+                  <button
+                    key={entry.id}
+                    id={`cartographie-sheet-tab-${entry.id}`}
+                    role="tab"
+                    type="button"
+                    aria-selected={sheetTab === entry.id}
+                    aria-controls="cartographie-sheet-panel"
+                    aria-label={t(entry.labelKey)}
+                    onClick={() => setSheetTab(entry.id)}
+                    title={t(entry.labelKey)}
+                    className={`inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 ${
+                      sheetTab === entry.id
+                        ? "bg-primary/10 text-foreground"
+                        : "text-muted-foreground hover:bg-accent hover:text-foreground"
+                    }`}
+                  >
+                    <entry.icon className="h-4 w-4" aria-hidden="true" />
+                  </button>
+                ))}
+              </div>
 
-              <PanelSection title={t("cartographie.settingsTitle")} hint={t("cartographie.settingsHint")}>
-                <SliderField
-                  id="cartographie-node-size"
-                  label={t("cartographie.settingsNodeSize")}
-                  value={settings.nodeSize}
-                  min={SLIDER_BOUNDS.nodeSize.min}
-                  max={SLIDER_BOUNDS.nodeSize.max}
-                  step={SLIDER_BOUNDS.nodeSize.step}
-                  suffix=" px"
-                  hint={t("cartographie.settingsNodeSizeHint")}
-                  onChange={(value) => patchSettings({ nodeSize: value })}
-                />
-                <SliderField
-                  id="cartographie-edge-thickness"
-                  label={t("cartographie.settingsEdgeThickness")}
-                  value={settings.edgeThickness}
-                  min={SLIDER_BOUNDS.edgeThickness.min}
-                  max={SLIDER_BOUNDS.edgeThickness.max}
-                  step={SLIDER_BOUNDS.edgeThickness.step}
-                  hint={t("cartographie.settingsEdgeThicknessHint")}
-                  onChange={(value) => patchSettings({ edgeThickness: value })}
-                />
-                <SliderField
-                  id="cartographie-spacing"
-                  label={t("cartographie.settingsSpacing")}
-                  value={settings.spacing}
-                  min={SLIDER_BOUNDS.spacing.min}
-                  max={SLIDER_BOUNDS.spacing.max}
-                  step={SLIDER_BOUNDS.spacing.step}
-                  suffix=" px"
-                  hint={t("cartographie.settingsSpacingHint")}
-                  onChange={(value) => patchSettings({ spacing: value })}
-                />
-                <SliderField
-                  id="cartographie-limit"
-                  label={t("cartographie.settingsLimit")}
-                  value={settings.displayLimit}
-                  min={SLIDER_BOUNDS.displayLimit.min}
-                  max={SLIDER_BOUNDS.displayLimit.max}
-                  step={SLIDER_BOUNDS.displayLimit.step}
-                  hint={t("cartographie.settingsLimitHint")}
-                  onChange={(value) => patchSettings({ displayLimit: value })}
-                />
-                <div className="grid grid-cols-1 gap-1.5">
-                  <ToggleField
-                    label={t("cartographie.settingsAutoRotate")}
-                    checked={settings.autoRotate}
-                    hint={t("cartographie.settingsAutoRotateHint")}
-                    onChange={(checked) => patchSettings({ autoRotate: checked })}
+              <div className="min-h-0 flex-1 overflow-y-auto p-3">
+                <h2 className="mb-2 text-sm font-semibold" id="cartographie-sheet-heading">
+                  {t(SHEET_TABS.find((entry) => entry.id === sheetTab)?.labelKey ?? "cartographie.panelsTitle")}
+                </h2>
+                <div
+                  id="cartographie-sheet-panel"
+                  role="tabpanel"
+                  aria-labelledby={`cartographie-sheet-tab-${sheetTab}`}
+                  aria-describedby="cartographie-sheet-heading"
+                >
+                {sheetTab === "details" ? (
+                  <DetailsCard
+                    person={selectedPerson}
+                    relation={selectedRelation}
+                    people={limited.people}
+                    onSelect={selectPerson}
+                    groupLabel={selectedGroupLabel}
+                    links={selectedLinks}
+                    onCenter={() => selectedId && mapRef.current?.center(selectedId)}
+                    onHide={() => selectedId && hidePerson(selectedId)}
+                    onEdit={() => setTab("edit")}
+                    onEditRelation={() => setTab("edit")}
+                    onClose={() => {
+                      setSelectedId(null);
+                      setSelectedRelation(null);
+                    }}
                   />
-                  <ToggleField
-                    label={t("cartographie.settingsLabels")}
-                    checked={settings.showLabels}
-                    hint={t("cartographie.settingsLabelsHint")}
-                    onChange={(checked) => patchSettings({ showLabels: checked })}
+                ) : null}
+
+                {sheetTab === "settings" ? (
+                  <div className="flex flex-col gap-3">
+                    <SliderField
+                      id="cartographie-node-size"
+                      label={t("cartographie.settingsNodeSize")}
+                      value={settings.nodeSize}
+                      min={SLIDER_BOUNDS.nodeSize.min}
+                      max={SLIDER_BOUNDS.nodeSize.max}
+                      step={SLIDER_BOUNDS.nodeSize.step}
+                      suffix=" px"
+                      hint={t("cartographie.settingsNodeSizeHint")}
+                      onChange={(value) => patchSettings({ nodeSize: value })}
+                    />
+                    <SliderField
+                      id="cartographie-edge-thickness"
+                      label={t("cartographie.settingsEdgeThickness")}
+                      value={settings.edgeThickness}
+                      min={SLIDER_BOUNDS.edgeThickness.min}
+                      max={SLIDER_BOUNDS.edgeThickness.max}
+                      step={SLIDER_BOUNDS.edgeThickness.step}
+                      hint={t("cartographie.settingsEdgeThicknessHint")}
+                      onChange={(value) => patchSettings({ edgeThickness: value })}
+                    />
+                    <SliderField
+                      id="cartographie-spacing"
+                      label={t("cartographie.settingsSpacing")}
+                      value={settings.spacing}
+                      min={SLIDER_BOUNDS.spacing.min}
+                      max={SLIDER_BOUNDS.spacing.max}
+                      step={SLIDER_BOUNDS.spacing.step}
+                      suffix=" px"
+                      hint={t("cartographie.settingsSpacingHint")}
+                      onChange={(value) => patchSettings({ spacing: value })}
+                    />
+                    <SliderField
+                      id="cartographie-limit"
+                      label={t("cartographie.settingsLimit")}
+                      value={settings.displayLimit}
+                      min={SLIDER_BOUNDS.displayLimit.min}
+                      max={SLIDER_BOUNDS.displayLimit.max}
+                      step={SLIDER_BOUNDS.displayLimit.step}
+                      hint={t("cartographie.settingsLimitHint")}
+                      onChange={(value) => patchSettings({ displayLimit: value })}
+                    />
+                    <div className="grid grid-cols-1 gap-1.5">
+                      <ToggleField
+                        label={t("cartographie.settingsAutoRotate")}
+                        checked={settings.autoRotate}
+                        hint={t("cartographie.settingsAutoRotateHint")}
+                        onChange={(checked) => patchSettings({ autoRotate: checked })}
+                      />
+                      <ToggleField
+                        label={t("cartographie.settingsLabels")}
+                        checked={settings.showLabels}
+                        hint={t("cartographie.settingsLabelsHint")}
+                        onChange={(checked) => patchSettings({ showLabels: checked })}
+                      />
+                      <ToggleField
+                        label={t("cartographie.settingsEdgeLabels")}
+                        checked={settings.showEdgeLabels}
+                        hint={t("cartographie.settingsEdgeLabelsHint")}
+                        onChange={(checked) => patchSettings({ showEdgeLabels: checked })}
+                      />
+                      <ToggleField
+                        label={t("cartographie.settingsLegend")}
+                        checked={settings.showLegend}
+                        hint={t("cartographie.settingsLegendHint")}
+                        onChange={(checked) => patchSettings({ showLegend: checked })}
+                      />
+                      <AggregateToggle
+                        checked={settings.aggregate}
+                        hint={t("cartographie.settingsAggregateHint")}
+                        onChange={(checked) => patchSettings({ aggregate: checked })}
+                      />
+                    </div>
+                  </div>
+                ) : null}
+
+                {sheetTab === "filters" ? (
+                  <FiltersPanel
+                    document={document}
+                    kinds={kinds}
+                    hiddenKinds={filters.hiddenKinds}
+                    hiddenPeople={effectiveFilters.hiddenPeople}
+                    groupHidden={hiddenGroups}
+                    onToggleKind={toggleKind}
+                    onToggleGroup={toggleGroup}
+                    onFocusGroup={(id) => setFilters((previous) => ({ ...previous, group: id }))}
+                    onRestoreAll={restoreFilters}
                   />
-                  <ToggleField
-                    label={t("cartographie.settingsEdgeLabels")}
-                    checked={settings.showEdgeLabels}
-                    hint={t("cartographie.settingsEdgeLabelsHint")}
-                    onChange={(checked) => patchSettings({ showEdgeLabels: checked })}
-                  />
-                  <ToggleField
-                    label={t("cartographie.settingsLegend")}
-                    checked={settings.showLegend}
-                    hint={t("cartographie.settingsLegendHint")}
-                    onChange={(checked) => patchSettings({ showLegend: checked })}
-                  />
-                  <AggregateToggle
-                    checked={settings.aggregate}
-                    hint={t("cartographie.settingsAggregateHint")}
-                    onChange={(checked) => patchSettings({ aggregate: checked })}
-                  />
+                ) : null}
+
+                {sheetTab === "legend" ? <LegendList document={document} /> : null}
+                {sheetTab === "help" ? <HelpList /> : null}
                 </div>
-              </PanelSection>
-
-              <PanelSection title={t("cartographie.filtersTitle")} hint={t("cartographie.filtersHint")}>
-                <FiltersPanel
-                  document={document}
-                  kinds={kinds}
-                  hiddenKinds={filters.hiddenKinds}
-                  hiddenPeople={effectiveFilters.hiddenPeople}
-                  groupHidden={hiddenGroups}
-                  onToggleKind={toggleKind}
-                  onToggleGroup={toggleGroup}
-                  onFocusGroup={(id) => setFilters((previous) => ({ ...previous, group: id }))}
-                  onRestoreAll={restoreFilters}
-                />
-                {groups.length > 0 ? null : <p className="text-xs text-muted-foreground">{t("cartographie.filtersNoGroups")}</p>}
-              </PanelSection>
-
-              <PanelSection title={t("cartographie.legendCardTitle")} hint={t("cartographie.legendHint")}>
-                <LegendList document={document} />
-              </PanelSection>
-
-              <PanelSection title={t("cartographie.helpTitle")} hint={t("cartographie.helpHint")} defaultOpen={false}>
-                <HelpList />
-              </PanelSection>
+              </div>
             </div>
           </aside>
 

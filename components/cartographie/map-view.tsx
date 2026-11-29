@@ -497,7 +497,7 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
   const relationCount = relations.length;
 
   return (
-    <div className="flex min-w-0 flex-col gap-2">
+    <div className="flex min-h-0 min-w-0 flex-1 flex-col gap-2">
       <div className="flex flex-wrap items-center gap-1">
         <IconButton label={t("cartographie.zoomIn")} onClick={() => setZoom((value) => Math.min(MAX_ZOOM, value * ZOOM_STEP))}>
           <ZoomIn className="h-4 w-4" aria-hidden="true" />
@@ -534,8 +534,7 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
 
       <div
         ref={wrapperRef}
-        className="relative w-full overflow-hidden rounded-xl border border-border bg-card"
-        style={{ height: "clamp(300px, 55dvh, 600px)" }}
+        className="relative min-h-[260px] w-full flex-1 overflow-hidden rounded-xl border border-border bg-card"
       >
         <canvas
           ref={canvasRef}

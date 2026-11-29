@@ -933,3 +933,13 @@
     box-shadow: none !important;
   }
 }
+
+
+/* Une surface applicative occupe l'ecran : le footer de site est secondaire, et le
+   laisser dans le flux force un defilement de page que la regle NF-UX interdit. */
+body:has([data-app-surface]) footer {
+  display: none;
+}
+body:has([data-app-surface]) {
+  overflow: hidden;
+}
