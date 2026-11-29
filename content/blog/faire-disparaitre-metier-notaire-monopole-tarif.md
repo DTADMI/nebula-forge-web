@@ -23,9 +23,9 @@ Alors posons la question proprement. Que fait un notaire ? Que protège son mono
 
 Un notaire fait quatre choses, et il faut les distinguer, parce qu'elles n'ont pas le même statut.
 
-Il **rédige** un acte : un contrat de vente, une hypothèque, un testament, une donation. Il **vérifie** : l'identité, les titres, les charges, l'absence d'opposition. Il **authentifie** : il donne à l'acte une force probante particulière, celle d'un écrit dressé par un officier public, qui fait foi jusqu'à preuve contraire. Et il **conserve** : les minutes restent dans son étude, et cette archive est publique au sens où elle peut être produite et consultée.
+Il **rédige** un acte : un contrat de vente, une hypothèque, un testament, une donation. Il **vérifie** : l'identité, les titres, les charges, l'absence d'opposition. Il **authentifie** : il donne à l'acte une force probante particulière, celle d'un écrit dressé par un officier public, qui fait foi jusqu'à preuve contraire. Il **conserve** : les minutes restent dans son étude, et cette archive est publique au sens où elle peut être produite et consultée.
 
-Il y a enfin une qualité que les juristes mentionnent toujours : l'**impartialité**. Le notaire n'est pas l'avocat d'une partie ; il instrumente un acte qui engage deux personnes, et il doit éclairer les deux. C'est ce qui le distingue d'un rédacteur payé par un camp.
+Il y a enfin une qualité que les juristes mentionnent toujours : l'**impartialité**. Le notaire n'est pas l'avocat d'une partie ; il instrumente un acte qui engage deux personnes. Il doit éclairer les deux. C'est ce qui le distingue d'un rédacteur payé par un camp.
 
 Ces quatre fonctions existent dans tous les systèmes juridiques, sous des formes différentes. Ce qui varie, c'est **qui les exerce, sous quel monopole et à quel prix**.
 
@@ -33,17 +33,17 @@ Ces quatre fonctions existent dans tous les systèmes juridiques, sous des forme
 
 En France et au Québec, certains actes sont réservés au notaire. Le fondement est toujours le même : pour qu'un acte fasse foi de manière quasi incontestable, il faut un officier public, nommé, contrôlé, discipliné, et dont la signature engage l'État. On ne peut pas laisser n'importe qui produire un titre qui déplace la propriété.
 
-Le raisonnement est solide, et il faut le dire avant de le critiquer. Le problème n'est pas le monopole sur l'**authentification** ; c'est ce que le monopole entraîne quand il devient un **marché fermé**. Trois effets se cumulent : le nombre d'offices est limité, ce qui limite l'offre ; la valeur d'un office devient un actif qu'on achète et qu'on revend ; et la clientèle n'a pas le choix, parce qu'aucun autre professionnel ne peut instrumenter l'acte.
+Le raisonnement est solide. Il faut le dire avant de le critiquer. Le problème n'est pas le monopole sur l'**authentification** ; c'est ce que le monopole entraîne quand il devient un **marché fermé**. Trois effets se cumulent : le nombre d'offices est limité, ce qui limite l'offre ; la valeur d'un office devient un actif qu'on achète et qu'on revend ; la clientèle n'a pas le choix, parce qu'aucun autre professionnel ne peut instrumenter l'acte.
 
 Le rapport Rueff-Armand, en 1959, avait déjà identifié la « fermeture abusive » de l'accès à certaines professions comme un frein économique. La commission Attali a repris la critique en 2008, l'Inspection générale des finances en 2013, l'Autorité de la concurrence en 2015. En soixante ans, le diagnostic n'a pas changé, et la réforme a chaque fois été partielle : la loi de 2015 a ouvert la nomination d'offices et desserré la carte d'installation dans certaines zones, sans toucher à la réservation des actes.
 
 ## Le tarif : proportionnel en France, libre au Québec
 
-La question du prix est celle qui fâche, et c'est là que les deux systèmes divergent, ce qui interdit d'en parler comme d'une seule chose.
+La question du prix est celle qui fâche. C'est là que les deux systèmes divergent, ce qui interdit d'en parler comme d'une seule chose.
 
 En **France**, les émoluments sont réglementés et **proportionnels au prix** de la transaction, par tranches dégressives. Le tarif est public, ce qui est une qualité : un citoyen peut prévoir ce qu'il paiera. Mais il est aussi, par construction, un prix qui **n'est pas négociable** et qui **augmente avec la valeur du bien**, indépendamment du travail réel : un acte sur un logement à 500 000 euros demande à peu près le même travail qu'un acte sur un logement à 200 000 euros, et rapporte deux fois et demie plus.
 
-Au **Québec**, le dispositif est différent, et il est souvent décrit de travers : les honoraires ne sont pas fixés par la Chambre des notaires. Ils sont encadrés par le Code de déontologie, et doivent être établis selon le temps et les efforts consacrés au dossier, sa complexité et l'expertise du notaire. Autrement dit, le Québec a déjà le régime que certains proposent d'introduire en France : des honoraires liés au travail, sous supervision déontologique.
+Au **Québec**, le dispositif est différent. Il est souvent décrit de travers : les honoraires ne sont pas fixés par la Chambre des notaires. Ils sont encadrés par le Code de déontologie, et doivent être établis selon le temps et les efforts consacrés au dossier, sa complexité et l'expertise du notaire. Autrement dit, le Québec a déjà le régime que certains proposent d'introduire en France : des honoraires liés au travail, sous supervision déontologique.
 
 ## Le chiffre qu'on cite toujours, et qui ne dit pas ce qu'on croit
 
@@ -51,15 +51,15 @@ Les « frais de notaire », en France, se décomposent en trois blocs : les **dr
 
 Le premier bloc est le plus gros, et de loin : l'essentiel de ce qu'on appelle les frais de notaire est un impôt, le droit de mutation. Les taux appliqués tournent autour de 5,09 à 6,32 pour cent selon les départements depuis que la loi de finances a autorisé ceux-ci à relever leur taux. Le deuxième bloc, la rémunération du notaire, en est une fraction.
 
-Cette décomposition a une conséquence politique immédiate. Une réforme qui supprime le notaire ne fait pas baisser les « frais de notaire » : elle supprime la part la plus petite et laisse l'impôt intact. Et un débat qui confond les deux fait porter à une profession une accusation qui vise en réalité le financement des collectivités locales. Critiquez les droits de mutation si vous voulez : c'est un débat légitime. Mais ne dites pas que le notaire s'enrichit sur le dos de l'acheteur.
+Cette décomposition a une conséquence politique immédiate. Une réforme qui supprime le notaire ne fait pas baisser les « frais de notaire » : elle supprime la part la plus petite et laisse l'impôt intact. Un débat qui confond les deux fait porter à une profession une accusation qui vise en réalité le financement des collectivités locales. Critiquez les droits de mutation si vous voulez : c'est un débat légitime. Mais ne dites pas que le notaire s'enrichit sur le dos de l'acheteur.
 
 ## Ce que la comparaison internationale montre
 
 D'autres pays font sans notaire la même opération, ce qui prouve que le monopole n'est pas une nécessité logique.
 
-Dans plusieurs provinces canadiennes, les anglophones notamment, la transaction immobilière est préparée par un avocat et garantie par une **assurance titre** : on n'authentifie pas, on assure. Aux États-Unis, le même rôle est joué par des sociétés de titre et par l'**escrow**, qui garde les fonds jusqu'à la remise des clés. Au Royaume-Uni, un solicitor rédige et le registre foncier public tient le compte. En Allemagne, le Notar coexiste avec le registre foncier, et sa rémunération est réglementée comme en France.
+Dans plusieurs provinces canadiennes, les anglophones notamment, la transaction immobilière est préparée par un avocat et garantie par une **assurance titre** : on n'authentifie pas, on assure. Aux États-Unis, le même rôle est joué par des sociétés de titre et par l'**escrow**, qui garde les fonds jusqu'à la remise des clés. Au Royaume-Uni, un solicitor rédige et le registre foncier public tient le compte. En Allemagne, le Notar coexiste avec le registre foncier. Sa rémunération est réglementée comme en France.
 
-Chaque modèle a ses coûts, et il ne faut pas embellir l'alternative. L'assurance titre est un paiement **récurrent** ; elle couvre un risque qu'elle a intérêt à ne pas faire disparaître ; et elle ne remplace pas l'impartialité, puisqu'un assureur défend sa police. Le système de l'avocat rémunéré par une partie offre moins de protection à la partie faible, parce que celui qui paie choisit son camp.
+Chaque modèle a ses coûts. Il ne faut pas embellir l'alternative. L'assurance titre est un paiement **récurrent** ; elle couvre un risque qu'elle a intérêt à ne pas faire disparaître ; elle ne remplace pas l'impartialité, puisqu'un assureur défend sa police. Le système de l'avocat rémunéré par une partie offre moins de protection à la partie faible, parce que celui qui paie choisit son camp.
 
 Le résultat de la comparaison n'est donc pas « le notaire ne sert à rien ». Il est : **la fonction peut être assurée autrement, à un coût comparable ou supérieur, avec une protection moindre pour certaines parties.**
 
@@ -71,27 +71,27 @@ La première est l'**archivage public**. Les minutes de notaire forment une cha�
 
 La deuxième est l'**impartialité**. Un acte notarié engage deux parties, dont une est souvent moins informée. Un rédacteur payé par la partie la plus forte n'a aucune raison de l'éclairer.
 
-La troisième est l'**authenticité**. Sans officier public, la preuve de la propriété repose sur une assurance ou sur un registre, et le contentieux se déplace : au lieu de contester un acte qui fait foi, on attaque une compagnie.
+La troisième est l'**authenticité**. Sans officier public, la preuve de la propriété repose sur une assurance ou sur un registre. Le contentieux se déplace : au lieu de contester un acte qui fait foi, on attaque une compagnie.
 
 La quatrième est le **conseil** : la vérification des charges, des servitudes et des capacité des parties est ce qui évite les litiges dix ans plus tard, et c'est précisément la partie du travail qui ne se voit pas.
 
-Ce qu'il faut garder de la critique, en revanche, tient en deux points : le prix ne doit pas être proportionnel à la valeur du bien, et l'accès à la profession ne doit pas être un marché de rentes. Ce sont deux réformes précises, et elles n'exigent pas de supprimer le métier.
+Ce qu'il faut garder de la critique, en revanche, tient en deux points : le prix ne doit pas être proportionnel à la valeur du bien, et l'accès à la profession ne doit pas être un marché de rentes. Ce sont deux réformes précises. Elles n'exigent pas de supprimer le métier.
 
-## L'histoire des réformes, et pourquoi elles échouent
+## L'histoire des réformes, pourquoi elles échouent
 
-La France a essayé, plusieurs fois, et le résultat est instructif.
+La France a essayé, plusieurs fois. Le résultat est instructif.
 
 Le rapport Rueff-Armand (1959) dénonce les rentes de situation. La commission Attali (2008) propose une ouverture large des professions réglementées, et se heurte à une résistance qui fait la une du *Monde* en juillet 2008 : les professions concernées ne perdent rien. L'Inspection générale des finances chiffre à nouveau la rente en 2013. L'Autorité de la concurrence rend un avis en 2015. La loi de 2015 ouvre finalement la nomination d'offices, permet à des personnes morales de détenir des charges et libère partiellement l'installation dans les zones où l'offre est jugée suffisante.
 
-Bilan : le nombre d'offices a augmenté, la carte s'est un peu desserrée, et la structure du prix n'a pas changé. C'est le schéma classique d'une réforme qui touche **l'entrée** dans le marché sans toucher **la règle du prix**. Les rentes se déplacent au lieu de disparaître.
+Bilan : le nombre d'offices a augmenté, la carte s'est un peu desserrée ; la structure du prix n'a pas changé. C'est le schéma classique d'une réforme qui touche **l'entrée** dans le marché sans toucher **la règle du prix**. Les rentes se déplacent au lieu de disparaître.
 
-L'enregistrement a une histoire coloniale, et elle est décisive pour ce dossier. Au XIXe siècle, en Inde britannique comme ailleurs dans l'empire, là où l'autorité a imposé l'**écrit** comme seule preuve de propriété, la fonction d'authentification n'a pas seulement sécurisé les transactions : elle a **effacé des droits** qui ne passaient pas par un titre. Les travaux sur l'enregistrement des actes dans les colonies montrent le mécanisme exact : une terre occupée et cultivée selon la coutume devient « sans maître » faute d'acte, et l'officier qui enregistre devient, sans l'avoir voulu, l'instrument d'une dépossession. La fonction notariale est donc une infrastructure, et une infrastructure n'est jamais neutre : ce qu'elle ne sait pas enregistrer, elle le fait disparaître.
+L'enregistrement a une histoire coloniale. Elle est décisive pour ce dossier. Au XIXe siècle, en Inde britannique comme ailleurs dans l'empire, là où l'autorité a imposé l'**écrit** comme seule preuve de propriété, la fonction d'authentification n'a pas seulement sécurisé les transactions : elle a **effacé des droits** qui ne passaient pas par un titre. Les travaux sur l'enregistrement des actes dans les colonies montrent le mécanisme exact : une terre occupée et cultivée selon la coutume devient « sans maître » faute d'acte, et l'officier qui enregistre devient, sans l'avoir voulu, l'instrument d'une dépossession. La fonction notariale est donc une infrastructure. Une infrastructure n'est jamais neutre : ce qu'elle ne sait pas enregistrer, elle le fait disparaître.
 
-C'est une raison de la garder publique, et une raison de la réformer : un registre qui exige un titre écrit pour reconnaître un droit organise la spoliation de ceux qui n'ont que l'usage.
+C'est une raison de la garder publique, une raison de la réformer : un registre qui exige un titre écrit pour reconnaître un droit organise la spoliation de ceux qui n'ont que l'usage.
 
 ## Ce que nous proposons
 
-Notre position tient en trois points, et elle prend au sérieux ce que le notaire fait.
+Notre position tient en trois points. Elle prend au sérieux ce que le notaire fait.
 
 **Découpler le tarif de la valeur du bien.** Un acte doit se facturer au travail qu'il demande, pas au prix du logement. Le Québec fournit un modèle praticable : honoraires établis selon le temps, les efforts, la complexité, sous contrôle déontologique. Une grille opposable, publiée, avec un recours en cas d'abus, ferait l'affaire.
 
@@ -103,21 +103,21 @@ Ce que cela ne fait pas : supprimer le conseil, l'impartialité ou la vérificat
 
 ## Et chez nous, au Québec
 
-Le Québec a déjà une partie du bon dispositif, et il en a une faiblesse.
+Le Québec a déjà une partie du bon dispositif. Il en a une faiblesse.
 
-Le bon dispositif : les honoraires ne sont pas fixés par un tarif proportionnel, mais encadrés par la déontologie selon le travail accompli. La faiblesse : la réservation des actes et l'organisation de la profession, qui produisent les mêmes effets de rareté qu'ailleurs, et un accès à la propriété qui reste coûteux pour les premiers acheteurs.
+Le bon dispositif : les honoraires ne sont pas fixés par un tarif proportionnel, mais encadrés par la déontologie selon le travail accompli. La faiblesse : la réservation des actes et l'organisation de la profession, qui produisent les mêmes effets de rareté qu'ailleurs, un accès à la propriété qui reste coûteux pour les premiers acheteurs.
 
-Il y a aussi une réalité locale que les débats français ignorent : ici, une partie du droit immobilier se fait déjà sans notaire, par des avocats, et les transactions commerciales passent souvent par eux. Le monopole n'est donc pas total, ce qui devrait rendre la comparaison plus facile et la réforme plus simple, pas plus difficile.
+Il y a aussi une réalité locale que les débats français ignorent : ici, une partie du droit immobilier se fait déjà sans notaire, par des avocats ; les transactions commerciales passent souvent par eux. Le monopole n'est donc pas total, ce qui devrait rendre la comparaison plus facile et la réforme plus simple, pas plus difficile.
 
 ## En guise de conclusion
 
 Le notaire n'est pas un intermédiaire inutile, et le supprimer ne ferait pas baisser les « frais de notaire », puisque l'essentiel de ce qu'on appelle ainsi est un impôt. Mais son métier tel qu'il est organisé combine trois choses qui ne vont pas ensemble : une **fonction** nécessaire, un **monopole** coûteux pour les ménages, et un **prix** qui ne dépend pas du travail.
 
-La bonne réforme n'est donc pas une suppression, c'est une **séparation**. Gardez l'authenticité, l'archive et l'impartialité, et payez-les au travail réel. Le reste - le numerus clausus des offices, la valeur marchande d'une charge, l'émolument proportionnel - n'a aucune justification de principe, et soixante ans de rapports officiels l'ont dit dans les mêmes termes.
+La bonne réforme n'est donc pas une suppression, c'est une **séparation**. Gardez l'authenticité, l'archive et l'impartialité ; payez-les au travail réel. Le reste - le numerus clausus des offices, la valeur marchande d'une charge, l'émolument proportionnel - n'a aucune justification de principe, et soixante ans de rapports officiels l'ont dit dans les mêmes termes.
 
 > **Approfondir : ce que « authentique » veut dire, et pourquoi cela vaut un monopole**
 >
-> Un acte authentique n'est pas un acte « vrai » : c'est un acte dont la preuve est réputée établie, sauf procédure lourde de faux. Cette force vient d'une délégation de puissance publique, et c'est la raison pour laquelle elle est réservée. Deux conséquences en découlent, et elles éclairent tout le dossier. La première : ce qui est protégé n'est pas le notaire, c'est **l'écrit**, et donc la sécurité du créancier qui prête, de l'acheteur qui paie et du fisc qui perçoit. La deuxième : parce que la force vient de l'État, l'État peut la déléguer à d'autres qu'à une profession libérale - à des officiers publics territoriaux, par exemple, comme cela existe pour l'état civil.
+> Un acte authentique n'est pas un acte « vrai » : c'est un acte dont la preuve est réputée établie, sauf procédure lourde de faux. Cette force vient d'une délégation de puissance publique, et c'est la raison pour laquelle elle est réservée. Deux conséquences en découlent. Elles éclairent tout le dossier. La première : ce qui est protégé n'est pas le notaire, c'est **l'écrit**, et donc la sécurité du créancier qui prête, de l'acheteur qui paie et du fisc qui perçoit. La deuxième : parce que la force vient de l'État, l'État peut la déléguer à d'autres qu'à une profession libérale - à des officiers publics territoriaux, par exemple, comme cela existe pour l'état civil.
 >
 > - Sur la structure des frais : Notaires de France, « Droits de mutation, frais d'acquisition ou frais de notaire » ([page](https://www.notaires.fr/fr/droits-de-mutation-frais-d%E2%80%99acte-de-vente-ou-%C2%AB-frais-de-notaire-%C2%BB)) · Chambre des notaires du Québec, « Les honoraires du notaire » ([page](https://www.cnq.org/votre-notaire/questions-frequentes-sur-le-notaire/les-honoraires-du-notaire/)) · sur la critique des rentes : rapport Rueff-Armand (1959), commission Attali (2008), IGF (2013), Autorité de la concurrence, avis 15-A-02 (2015), synthèse du Trésor ([note](https://www.tresor.economie.gouv.fr/Articles/aad349f4-aab0-43c3-b446-aa01dd470499/files/db39ea93-d477-487e-b57a-a97c294392a5)).
 
