@@ -1311,6 +1311,15 @@ export const GLOSSARY: GlossaryTerm[] = [
     sources: ["Angela Y. Davis, Are Prisons Obsolete?, 2003", "Mariame Kaba, We Do This 'Til We Free Us, 2021"],
   },
   {
+    id: "direct-democracy",
+    term: "Démocratie directe",
+    shortDef: "Dispositifs où les citoyens décident eux-mêmes d'une règle (référendum, initiative, recall), au lieu de la déléguer à des élus.",
+    fullDef: "La démocratie directe n'est pas un régime : c'est un ensemble d'instruments. Le référendum peut être obligatoire ou facultatif, d'initiative citoyenne ou gouvernementale ; l'initiative permet de proposer une loi ; le recall permet de révoquer un élu. Ces instruments peuvent renforcer la légitimité et la participation, ou produire des décisions majoritaires qui écrasent les minorités, surtout quand l'argent et la désinformation dominent la campagne. Les garde-fous sont la clarté de la question, le financement public, l'information contradictoire, le contrôle juridictionnel et la délibération préalable.",
+    category: "communism",
+    seeAlso: ["social-democracy", "workplace-democracy", "imperialism"],
+    sources: ["Kris Kobach, The Referendum: Direct Democracy in Switzerland, 1994", "Thomas Cronin, Direct Democracy: The Politics of Initiative, Referendum, and Recall, 1989", "David Farrell et Jane Suiter, Reimagining Democracy, 2019"],
+  },
+  {
     id: "imperialism",
     term: "Impérialisme",
     shortDef: "Système de domination d'un État ou d'un bloc sur d'autres territoires et populations, par la force, la dette, le commerce ou les institutions.",
