@@ -435,3 +435,35 @@ export MP3/M4B (le stockage que NF-AUDIO-001 a ecarte), decoupage dependant du m
   `storageState`, et `.env.local` n'a pas de service role pour créer le compte.
 - **`souche`** : P3-04 (WebM) et P6-01 (CSP) sont faits. P6-04 (licence) et P6-05
   (Tauri) attendent une décision humaine.
+
+## État des fronts au 2026-11-30
+
+Le RAF éditorial reste **clos** (`blog-requested-articles.md` : aucun article en
+attente, registre de recherche à zéro). Ce qui a avancé aujourd'hui n'est pas du
+contenu mais deux interfaces du laboratoire et de la carte.
+
+- **Cartographie, vue galaxie** : l'export PNG/JPEG lit désormais le canvas WebGL
+  de la scène (`preserveDrawingBuffer`, `capture()` exposé par `Graph3D`) au lieu de
+  redessiner la disposition. Avant, l'image exportée ignorait rotations et
+  profondeur : le libellé du bouton contredisait le fichier. Garde :
+  `e2e/cartographie.spec.ts` (PNG en vue galaxie, téléchargement attendu).
+- **Laboratoire d'évolution** : trois mécanismes du moteur étaient inaccessibles
+  depuis l'interface, donc invérifiables à l'œil : dominance de l'hétérozygote,
+  carte de liaison avec taux de recombinaison, épistasis entre deux locus. Ils sont
+  exposés, chacun avec son infobulle, plus un nuage de points qui croise deux
+  variables de l'historique (titre composé par l'i18n, plus de « vs » en dur, et
+  nuage visible par défaut : sinon les listes X et Y n'auraient aucun effet visible).
+- **Vérification** : `tsc --noEmit`, `eslint`, 484 tests unitaires, 20 cas
+  Playwright (chromium) sur `souche` et `cartographie`, `check-souche-drift` (copie
+  conforme au manifeste), puis `pnpm build` par le hook de commit. Commits
+  `2c91c91` et `7f989ea`.
+
+### Ce qui reste ouvert après cette passe
+
+| Poste | Raison de l'état |
+| --- | --- |
+| Crosstabs des firmes (Leger, Pallas, CROP, Nanos) | **humaine** : pages rendues en JavaScript ou en 403, chiffres dans des PDF ; un chiffre ne se publie que lu dans le PDF source (`blog-raf-browser-tasks.md` §3) |
+| 35 liens en 403 éditoriaux | **humaine** : l'agent ne peut pas confirmer ces pages sans navigateur (`blog-source-links-human-review.md`) |
+| 266 liens Open Library non vérifiés | **bloquée** : adresse IP refusée par Archive.org après environ 450 requêtes |
+| Commits VoxForge non poussés | **attente** : un push n'a lieu que sur demande expresse (NF-GIT-004) |
+| P6-04 (licence) et P6-05 (Tauri) de `souche` | **décision** humaine |
