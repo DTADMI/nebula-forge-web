@@ -207,3 +207,15 @@ test("la galaxie 3D monte une scene WebGL et garde les etiquettes", async ({ pag
   await expect(page.getByText("Claire", { exact: true })).toBeVisible();
   await expect(page.getByText(/Glissez pour tourner/)).toBeVisible();
 });
+
+test("la galaxie 3D exporte une image PNG", async ({ page }) => {
+  await page.goto("/cartographie");
+  await page.getByRole("button", { name: "Galaxie 3D" }).click();
+  await page.waitForTimeout(1200);
+
+  const [download] = await Promise.all([
+    page.waitForEvent("download"),
+    page.getByRole("button", { name: "PNG" }).click(),
+  ]);
+  expect(download.suggestedFilename()).toMatch(/\.png$/);
+});

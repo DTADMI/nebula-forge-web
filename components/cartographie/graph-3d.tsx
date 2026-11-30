@@ -1,8 +1,10 @@
 "use client";
 
-import { Html, Line, OrbitControls } from "@react-three/drei";
+import { OrbitControls } from "@react-three/drei/core/OrbitControls";
+import { Line } from "@react-three/drei/core/Line";
+import { Html } from "@react-three/drei/web/Html";
 import { Canvas } from "@react-three/fiber";
-import { useMemo, useState } from "react";
+import { forwardRef, useImperativeHandle, useMemo, useRef, useState } from "react";
 import * as THREE from "three";
 
 import { Starfield } from "@/components/viz3d/starfield";
@@ -17,6 +19,11 @@ interface Graph3DProps {
   settings: MapSettings;
   selectedId: string | null;
   onSelect: (id: string | null) => void;
+}
+
+export interface Graph3DHandle {
+  /** Capture la scene WebGL en data URL, pour l'export PNG/JPEG. */
+  capture: (mime?: string) => string | null;
 }
 
 function geometryFor(shape: ResolvedPerson["shape"]) {
@@ -170,14 +177,30 @@ function Scene({
   );
 }
 
-export function Graph3D({ document, positions, settings, selectedId, onSelect }: Graph3DProps) {
+export const Graph3D = forwardRef<Graph3DHandle, Graph3DProps>(function Graph3D(
+  { document, positions, settings, selectedId, onSelect },
+  ref,
+) {
   const { t } = useI18n();
+  const canvasRef = useRef<HTMLCanvasElement | null>(null);
+
+  useImperativeHandle(
+    ref,
+    () => ({
+      capture: (mime = "image/png") => canvasRef.current?.toDataURL(mime) ?? null,
+    }),
+    [],
+  );
+
   return (
     <div className="relative h-full min-h-[260px] w-full overflow-hidden rounded-xl border border-border bg-[#05060f]">
       <Canvas
         camera={{position: [0, 0, 480], fov: 50, near: 1, far: 4000}}
         gl={{antialias: true, preserveDrawingBuffer: true}}
         dpr={[1, 1.5]}
+        onCreated={({gl}) => {
+          canvasRef.current = gl.domElement;
+        }}
         onPointerMissed={() => onSelect(null)}
       >
         <color attach="background" args={["#05060f"]} />
@@ -202,4 +225,4 @@ export function Graph3D({ document, positions, settings, selectedId, onSelect }:
       </p>
     </div>
   );
-}
+});

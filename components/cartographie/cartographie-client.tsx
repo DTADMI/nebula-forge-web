@@ -31,6 +31,7 @@ import {
   ToggleField,
 } from "@/components/cartographie/map-panels";
 import { DEFAULT_SETTINGS, MapView, type MapHandle, type MapSettings } from "@/components/cartographie/map-view";
+import type { Graph3DHandle } from "@/components/cartographie/graph-3d";
 import { EditorPanels } from "@/components/cartographie/editor-panels";
 import { TableView, TreeView } from "@/components/cartographie/table-tree-views";
 import { useI18n } from "@/lib/i18n";
@@ -60,6 +61,16 @@ import { PEOPLE_AGGREGATE } from "@/lib/cartographie/limits";
 import { SLIDER_BOUNDS } from "@/lib/cartographie/settings";
 
 type ViewMode = "graph" | "galaxy" | "tree" | "table";
+
+function dataUrlToBlob(dataUrl: string, mime: string): Blob {
+  const base64 = dataUrl.split(",")[1] ?? "";
+  const binary = atob(base64);
+  const bytes = new Uint8Array(binary.length);
+  for (let index = 0; index < binary.length; index += 1) {
+    bytes[index] = binary.charCodeAt(index);
+  }
+  return new Blob([bytes], {type: mime});
+}
 
 const Graph3D = dynamic(
   () => import("@/components/cartographie/graph-3d").then((mod) => mod.Graph3D),
@@ -119,6 +130,7 @@ export function CartographieClient() {
 
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const mapRef = useRef<MapHandle | null>(null);
+  const graphRef = useRef<Graph3DHandle | null>(null);
   const searchInputRef = useRef<HTMLInputElement | null>(null);
 
   const resolved = useMemo(() => resolveDocument(draft), [draft]);
@@ -270,6 +282,16 @@ export function CartographieClient() {
 
   const exportImage = useCallback(
     async (mime: "image/png" | "image/jpeg") => {
+      if (view === "galaxy" && graphRef.current) {
+        const dataUrl = graphRef.current.capture(mime);
+        if (dataUrl) {
+          const blob = dataUrlToBlob(dataUrl, mime);
+          const extension = mime === "image/png" ? "png" : "jpg";
+          downloadBlob(`${baseName}.${extension}`, blob);
+          setExportNotice(t("cartographie.exportDone", { file: `${baseName}.${extension}` }));
+          return;
+        }
+      }
       // On exporte la disposition AFFICHEE, arbre compris : un export qui ne
       // correspond pas a la vue contredit le libelle du bouton.
       const exportPositions = positions;
@@ -295,7 +317,7 @@ export function CartographieClient() {
       downloadBlob(`${baseName}.${extension}`, blob);
       setExportNotice(t("cartographie.exportDone", { file: `${baseName}.${extension}` }));
     },
-    [background, baseName, dark, mapDocument, positions, settings, t, view]
+    [background, baseName, dark, graphRef, mapDocument, positions, settings, t, view]
   );
 
   const exportText = useCallback(
@@ -602,6 +624,7 @@ export function CartographieClient() {
 
             {view === "galaxy" ? (
               <Graph3D
+                ref={graphRef}
                 document={mapDocument}
                 positions={positions}
                 settings={settings}
