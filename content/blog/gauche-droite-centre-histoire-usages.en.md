@@ -57,7 +57,7 @@ In **Africa**, the left was first anti-colonial, then state-socialist, then demo
 
 The "centre" is the most misleading category. It does not designate a stable set of positions: it often designates a **position of power** between two camps, or an **electoral strategy** that consists in presenting oneself as above parties.
 
-Centrism can be a politics of compromise, and it can be a politics of the status quo. When a government says it is "neither left nor right", one must ask: neither left nor right **on what**? On taxation, public services, minority rights? The centre is not a content; it is a **relationship**.
+Centrism can be a politics of compromise, and it can be a politics of the status quo. When a government says it is "neither left nor right", one must ask: neither left nor right **on what**? On taxation, public services, minority rights? The centre is not a content; it is a **relationship**. A dedicated text develops what the centre does when it governs: ["neither left nor right"](/blog/ni-gauche-ni-droite-centre-position-pouvoir).
 
 ### The useful nuances, and the drift
 

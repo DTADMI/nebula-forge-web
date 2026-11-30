@@ -547,4 +547,5 @@ conventions, Wikipédia.
 
 Le RAF éditorial reste clos. Les sujets suivants sont notés mais non planifiés :
 vote électronique et confiance, référendums et démocratie directe, mesure de
-l'opinion sur les réseaux sociaux.
+l'opinion sur les réseaux sociaux, « ni de gauche ni de droite » comme position de
+pouvoir (écrit : `ni-gauche-ni-droite-centre-position-pouvoir`, ordre 269).

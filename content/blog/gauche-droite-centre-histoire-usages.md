@@ -57,7 +57,7 @@ En **Afrique**, la gauche a été d'abord anticoloniale, puis socialiste d'État
 
 Le « centre » est la catégorie la plus trompeuse. Il ne désigne pas un ensemble de positions stables : il désigne souvent une **position de pouvoir** entre deux camps, ou une **stratégie électorale** qui consiste à se présenter comme au-dessus des partis.
 
-Le centrisme peut être une politique de compromis. Il peut être une politique de statu quo. Quand un gouvernement se dit « ni de gauche ni de droite », il faut demander : ni de gauche ni de droite **sur quoi** ? Sur la fiscalité, sur les services publics, sur les droits des minorités ? Le centre n'est pas un contenu ; c'est un **rapport**.
+Le centrisme peut être une politique de compromis. Il peut être une politique de statu quo. Quand un gouvernement se dit « ni de gauche ni de droite », il faut demander : ni de gauche ni de droite **sur quoi** ? Sur la fiscalité, sur les services publics, sur les droits des minorités ? Le centre n'est pas un contenu ; c'est un **rapport**. Un texte dédié développe ce que le centre fait quand il gouverne : [« ni de gauche ni de droite »](/blog/ni-gauche-ni-droite-centre-position-pouvoir).
 
 ### Les nuances utiles, et le glissement
 
