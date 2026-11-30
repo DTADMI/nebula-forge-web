@@ -121,7 +121,7 @@ Le troisième effet est l'auto-stigmatisation. Une personne qui grandit en voyan
 
 *Extraordinary Attorney Woo* est le cas le plus intéressant de la décennie, parce qu'il combine un succès massif et une critique interne forte.
 
-Le succès est réel. La série a battu des records d'audience en Corée, elle a été diffusée sur Netflix dans de nombreux pays. Elle a donné à une actrice non autiste un rôle principal qui a relancé sa carrière. Elle a aussi mis l'autisme au centre d'une conversation publique dans un pays où le stigma reste fort.
+Le succès est réel : la série a battu des records d'audience en Corée, elle a été diffusée sur Netflix dans de nombreux pays. Elle a donné à une actrice non autiste un rôle principal qui a relancé sa carrière. Elle a aussi mis l'autisme au centre d'une conversation publique dans un pays où le stigma reste fort.
 
 La critique est réelle aussi. Des voix autistes, en Corée et aux États-Unis, ont reproché à la série de faire de Woo une « magicienne » du droit, de l'infantiliser, et de construire son personnage autour de ce qu'elle apporte aux autres. La série a été défendue pour sa douceur et pour avoir montré une héroïne autiste compétente, ce qui reste rare.
 

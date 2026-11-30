@@ -37,7 +37,7 @@ Retenons la leçon de méthode : la reconnaissance d'un droit par un texte solen
 
 ## 3. Le point aveugle : qui décide, et avec qui on s'entend
 
-C'est ici que le sujet cesse d'être juridique pour devenir politique. C'est le passage le plus important de cette note.
+C'est ici que le sujet cesse d'être juridique pour devenir politique : c'est le passage le plus important de cette note.
 
 Un droit de consentement suppose de répondre à trois questions, dont aucune n'est technique.
 

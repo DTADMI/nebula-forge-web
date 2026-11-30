@@ -11,7 +11,7 @@ status: published
 slug: travail-tache-version-algorithme-plateformes
 ---
 
-Le travail à la tâche existe depuis longtemps : on paie à l'unité produite, et la personne fournit ses outils, son temps et son risque. Ce qui a changé avec les plateformes n'est donc pas la tâche, c'est la **combinaison** : la mise en relation se fait par logiciel, le contrôle est permanent. La classification juridique fait disparaître le salaire.
+Le travail à la tâche existe depuis longtemps : on paie à l'unité produite, et la personne fournit ses outils, son temps et son risque. Ce qui a changé avec les plateformes n'est donc pas la tâche, c'est la **combinaison** : la mise en relation se fait par logiciel, le contrôle est permanent. La classification juridique fait disparaître le salaire : le travail devient une prestation de service.
 
 ## 1. Le modèle économique : externaliser, sauf le contrôle
 
