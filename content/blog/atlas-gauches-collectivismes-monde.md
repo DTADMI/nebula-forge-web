@@ -17,9 +17,7 @@ Cet atlas est un mode d'emploi. Il explique comment les notes ont été construi
 
 ## 1. Pourquoi un atlas, et pas une histoire mondiale
 
-Une histoire mondiale des gauches serait un récit unique, avec un début et une fin. Un atlas est autre chose : une collection de cartes, avec une légende commune.
-
-Le choix de l'atlas a une raison méthodologique. Les gauches ne se développent pas au même rythme. Elles ne répondent pas aux mêmes contraintes. Une histoire unique forcerait à choisir un fil. Ce fil serait européen. Une collection de cartes permet de garder les chronologies distinctes, et de comparer seulement ce qui est comparable.
+Une histoire mondiale des gauches serait un récit unique, avec un début et une fin. Un atlas est autre chose : une collection de cartes, avec une légende commune ; ce choix a une raison méthodologique. Les gauches ne se développent pas au même rythme. Elles ne répondent pas aux mêmes contraintes. Une histoire unique forcerait à choisir un fil. Ce fil serait européen. Une collection de cartes permet de garder les chronologies distinctes, et de comparer seulement ce qui est comparable.
 
 ## 2. La grille commune
 

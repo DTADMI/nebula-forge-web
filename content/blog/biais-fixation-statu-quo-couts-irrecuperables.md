@@ -37,9 +37,7 @@ L'effet Einstellung ouvre la liste. Abraham Luchins l'a démontré en 1942 avec 
 
 La fixation fonctionnelle, ensuite. Karl Duncker a montré en 1945, avec la bougie, qu'on ne voit plus un objet que dans sa fonction habituelle : la boîte d'allumettes n'est « pas un support ». On ne trouve pas la solution parce qu'on ne reconsidère pas ce qu'on a sous les yeux.
 
-Puis la fixation de conception. David Jansson et Steven Smith ont montré en 1991 que des ingénieurs exposés à un mauvais exemple le reproduisent malgré les consignes : la première image d'une solution enferme le champ des suivantes. C'est le biais qui coince les organisations dans leurs propres précédents.
-
-Le biais de statu quo, encore. Samuelson et Zeckhauser ont montré en 1988 qu'à choix équivalents, les gens gardent l'option actuelle : tout changement est perçu comme porteur de plus de pertes que de gains. C'est le moteur principal de la résistance au changement.
+Puis la fixation de conception. David Jansson et Steven Smith ont montré en 1991 que des ingénieurs exposés à un mauvais exemple le reproduisent malgré les consignes : la première image d'une solution enferme le champ des suivantes. C'est le biais qui coince les organisations dans leurs propres précédents : le biais de statu quo. Samuelson et Zeckhauser ont montré en 1988 qu'à choix équivalents, les gens gardent l'option actuelle : tout changement est perçu comme porteur de plus de pertes que de gains. C'est le moteur principal de la résistance au changement.
 
 L'ancrage, ensuite. Tversky et Kahneman ont montré en 1974 que le jugement part de la première information reçue et s'y ajuste trop peu. Le premier chiffre, la première solution, le premier cadrage pèsent disproportionnellement sur toute la suite.
 
