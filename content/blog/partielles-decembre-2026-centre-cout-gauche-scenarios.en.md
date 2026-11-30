@@ -88,7 +88,7 @@ A word on what these scenarios are not: they are not forecasts. None of these ca
 
 ## And at home, in Quebec
 
-The three by-elections are Quebec ones, and so is the context: a provincial government negotiating its own trajectory, a Bloc carrying part of the social file federally; a left that must answer a question it is constantly asked: what is the point, when the majority is decided elsewhere?
+The three by-elections are Quebec ones, and so is the context: a provincial government negotiating its own trajectory, a centre sovereigntist Bloc weighing on transfers and language; a left that must answer a question it is constantly asked: what is the point, when the majority is decided elsewhere?
 
 The local answer is the same as elsewhere, with a particular taste here: Quebec built its institutions against a power that decided in its place; it knows what a seat that refuses is worth. That is not nostalgia, it is institutional memory: a voice that says no forces the one who says yes to argue.
 
