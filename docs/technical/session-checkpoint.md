@@ -415,3 +415,23 @@ export MP3/M4B (le stockage que NF-AUDIO-001 a ecarte), decoupage dependant du m
   `scripts/nf-push-guard.sh`. Autoriser avec `bash ../scripts/nf-authorize-push.sh
   -m "<raison>"` exécuté **depuis nfw** (écrit le jeton de nfw, journalisé dans
   `.git/nf-push-audit.log`). Une autorisation = un push.
+
+## État des fronts au 2026-11-29
+
+- **Élections** : les positionnements sont corrigés. Le Bloc québécois est un parti
+  **souverainiste de centre**, pas un parti de gauche ; le PQ est **centre
+  souverainiste** ; le PLC est **centre**. L'article
+  `ni-gauche-ni-droite-centre-position-pouvoir` (ordre 269, FR+EN) décrit le centre
+  comme position de pouvoir, avec la nuance du centre de défense et du centre de
+  gestion. Le guide des partielles ne mentionne plus le Bloc dans le paragraphe sur
+  la gauche.
+- **Style** : 192 micro-conclusions au blogue, 183 dans les textes littéraires.
+  Cliquets : `check-blog-micro.mjs`, `check-fiction-micro.mjs`. Les cas restants
+  sont surtout des effets de rythme ou des phrases informationnelles ; le rendement
+  d'une passe supplémentaire est faible.
+- **Velvet** : lint à **0** après exclusion de `.vercel` (les 166 erreurs étaient
+  des artefacts de build). `/auth/login` est à 900/900. `/explore` redirige vers
+  `/auth/login` sans session : la mesure exige un compte de test et un
+  `storageState`, et `.env.local` n'a pas de service role pour créer le compte.
+- **`souche`** : P3-04 (WebM) et P6-01 (CSP) sont faits. P6-04 (licence) et P6-05
+  (Tauri) attendent une décision humaine.
