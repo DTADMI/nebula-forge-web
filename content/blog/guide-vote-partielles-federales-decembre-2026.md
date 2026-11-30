@@ -27,7 +27,7 @@ Les trois circonscriptions ne se ressemblent pas : un programme qui parle à l'u
 
 **Laurier–Sainte-Marie** couvre le centre-ville de Montréal et des quartiers adjacents. Le profil est urbain, jeune, diplômé, avec une forte proportion de locataires et une population LGBTQ+ visible. Les enjeux qui y montent sont le logement, l'itinérance, le transport collectif et les services de proximité. C'est un terrain où la gauche sociale et la gauche culturelle se superposent, et où le vote vert peut être significatif.
 
-**Rosemont–La Petite-Patrie** est un ensemble de quartiers populaires et de classes moyennes, avec des familles, des syndiqués et un tissu associatif dense. Le logement, les garderies, l'emploi et les transports y sont les enjeux dominants. C'est un terrain de bataille entre le NPD et le Bloc québécois, avec un PLC qui peut y prendre des voix de centre gauche.
+**Rosemont–La Petite-Patrie** est un ensemble de quartiers populaires et de classes moyennes, avec des familles, des syndiqués et un tissu associatif dense. Le logement, les garderies, l'emploi et les transports y sont les enjeux dominants. C'est un terrain de bataille entre le NPD et le Bloc québécois, avec un PLC qui peut y prendre des voix de centre.
 
 **Saint-Hyacinthe–Bagot–Acton** est semi-rural et agricole, avec de l'agroalimentaire et de l'industrie manufacturière. Les enjeux sont les pesticides, le revenu agricole, l'emploi et le transport. La [loi C-30](https://www.parl.ca/legisinfo/fr/projet-de-loi/45-1/c-30 "Loi C-30 (45-1), mesures budgétaires et autorisation de pesticides") y a une résonance directe : c'est la circonscription où le vote agricole et le vote ouvrier peuvent se croiser.
 
@@ -81,7 +81,7 @@ Sa crédibilité est double. Il a un programme cohérent et des résultats légi
 
 ## 7. Le Bloc québécois
 
-Le Bloc est un parti souverainiste et social-démocrate. Il défend la nation québécoise, la langue, les compétences du Québec ; il appuie des mesures sociales quand elles vont dans son sens.
+Le Bloc est un parti souverainiste de centre. Il défend la nation québécoise, la langue et les compétences du Québec ; il appuie des mesures sociales quand elles vont dans son sens, sans porter un projet de transformation sociale. Il n'est pas un parti de gauche.
 
 Son électorat est fait de francophones, de régions, de progressistes souverainistes et d'une partie des syndiqués. Il est fort dans les circonscriptions où la question nationale compte ; il est en concurrence avec le NPD dans les quartiers populaires.
 
@@ -102,7 +102,7 @@ Les autres formations, y compris les partis marginaux, n'ont pas de chances sér
 | PLC | Centre, banlieues, professionnels | Gestion, stabilité | Approuver le bilan |
 | PCC | Banlieues, régions, propriétaires | Impôts, sécurité | Envoyer un signal de rejet |
 | NPD | Syndiqués, jeunes, locataires | Logement, santé, travail | Déplacer le débat, préparer l'alternance |
-| Bloc | Francophones, régions, souverainistes | Langue, compétences, social | Peser dans un Parlement minoritaire |
+| Bloc | Francophones, régions, souverainistes | Langue, compétences, transferts | Peser dans un Parlement minoritaire |
 | Verts | Urbains diplômés | Environnement, démocratie | Vote de message |
 | PPC | Protestation | Immigration, liberté | Affaiblir le PCC localement |
 
@@ -143,7 +143,7 @@ Nous recommandons de voter pour le **NPD**. Pas « la gauche » en général : l
 
 **Ce que nous y corrigerions.** La tentation de promettre beaucoup sans dire comment payer. La stratégie d'alliance, qui a produit des gains réels et une perte de crédibilité. Et la timidité sur la proportionnelle, qui devrait être une condition et non une préférence.
 
-**Pourquoi pas les autres.** Le PLC est un parti de centre : son bilan est celui de C-39, de C-30, des aéroports et des coupes. Le PCC est un parti de droite : son programme est celui du centre en plus rapide. Les Verts portent l'environnement, mais leur programme social est moins complet et leur implantation est faible. Le Bloc est social-démocrate et souverainiste : il peut peser ; il ne formera pas le gouvernement. Le PPC est à droite. Aucun de ces partis n'est « de gauche » au sens où nous l'entendons ; il ne faut pas lisser leurs programmes pour les rendre acceptables.
+**Pourquoi pas les autres.** Le PLC est un parti de centre : son bilan est celui de C-39, de C-30, des aéroports et des coupes. Le PCC est un parti de droite : son programme est celui du centre en plus rapide. Les Verts portent l'environnement, mais leur programme social est moins complet et leur implantation est faible. Le Bloc est un parti souverainiste de centre : il peut peser ; il ne formera pas le gouvernement. Le PPC est à droite. Aucun de ces partis n'est « de gauche » au sens où nous l'entendons ; il ne faut pas lisser leurs programmes pour les rendre acceptables.
 
 **Et dans chaque circonscription.** À Laurier–Sainte-Marie et à Rosemont–La Petite-Patrie, le NPD est le véhicule le plus cohérent ; c'est lui que nous recommandons. À Saint-Hyacinthe–Bagot–Acton, le NPD est plus faible ; nous le disons. Mais nous ne recommandons pas de voter pour un autre parti au nom de l'arithmétique : nous recommandons de voter pour la candidature qui porte le plus vos idées, même si elle ne peut pas gagner. Un vote qui ne gagne pas n'est pas un vote perdu : c'est un vote compté ; c'est ce qui rend une idée audible la fois suivante.
 

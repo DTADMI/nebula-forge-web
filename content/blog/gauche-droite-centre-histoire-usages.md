@@ -59,6 +59,29 @@ Le « centre » est la catégorie la plus trompeuse. Il ne désigne pas un ensem
 
 Le centrisme peut être une politique de compromis. Il peut être une politique de statu quo. Quand un gouvernement se dit « ni de gauche ni de droite », il faut demander : ni de gauche ni de droite **sur quoi** ? Sur la fiscalité, sur les services publics, sur les droits des minorités ? Le centre n'est pas un contenu ; c'est un **rapport**.
 
+### Les nuances utiles, et le glissement
+
+Une échelle honnête distingue au moins neuf positions : extrême gauche, gauche radicale, gauche, centre-gauche, centre, centre-droit, droite, droite radicale, extrême droite. L'**extrême centre** désigne les gouvernements qui se présentent comme techniques et mènent des politiques de marché en dépolitisant le choix.
+
+Le **glissement d'Overton** consiste à appeler « gauche » un parti de centre, et « extrême gauche » une gauche sociale-démocrate. Ce n'est pas une nuance : c'est un déplacement du curseur qui rend la gauche illisible et qui donne à des programmes de droite une apparence de modération.
+
+| Parti | Position | Ce qui le situe |
+| --- | --- | --- |
+| NPD | gauche | services publics, dentaire, pharmacare, redistribution |
+| Verts | gauche écologiste | environnement, justice sociale, implantation faible |
+| Bloc québécois | centre souverainiste | langue, compétences, transferts ; programme social ponctuel, pas de transformation sociale |
+| PLC | centre | marché tempéré, filets sociaux, gestion |
+| PCC | droite | coupes, pétrole, déréglementation |
+| PPC | droite radicale | immigration restrictive, populisme, réduction de l'État |
+| Québec solidaire | gauche | redistribution, dé-marchandisation, souveraineté |
+| PQ | centre souverainiste | État, redistribution modérée, priorité nationale |
+| CAQ | centre-droit gestionnaire | autonomisme, conservatisme modéré |
+| PCQ | droite radicale | austérité, populisme autoritaire |
+
+Le Bloc québécois se décrit comme social-démocrate dans ses statuts ; c'est son droit. Le programme fédéral le situe au centre : il défend la langue, les compétences et les transferts ; il appuie des mesures sociales sans porter de projet de transformation. La même distinction vaut pour le PQ, souvent classé « centre-gauche » par habitude. Le vérifier demande de lire les mesures, pas l'étiquette.
+
+Sources pour ce tableau : Britannica, notice « Bloc Québécois » (parti régionaliste) ; Wikipédia, notices des partis (étiquettes de statuts, à confronter aux programmes) ; La Presse, « Le PQ n'est pas de gauche » (12 octobre 2026), pour le débat québécois.
+
 ## 7. Ce que nous entendons par gauche
 
 Quand nous nous disons de gauche, nous ne parlons pas d'un tempérament, ni d'une identité, ni d'un camp. Nous parlons d'un ensemble de positions **vérifiables** :

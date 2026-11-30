@@ -19,7 +19,7 @@ Ce serait une erreur de calcul : c'est le calcul que cet article veut défaire. 
 
 Il faut partir du bilan, parce que c'est là que se trouve l'argument. Le gouvernement libéral de Mark Carney n'a pas seulement promis : il a légiféré ; les actes sont datés et publics.
 
-**Le droit de grève.** La loi C-39 donne au gouvernement le pouvoir de faire reprendre le travail dans certains conflits, au nom de « l'intérêt national ». Le raisonnement syndical est simple et il n'a pas été réfuté : pourquoi un employeur négocierait-il sérieusement s'il peut compter sur l'État pour mettre fin à la grève ? Ce n'est pas une atteinte abstraite au droit de grève, c'est la destruction du rapport de force qui donne son sens à la négociation.
+**Le droit de grève.** La loi C-39 donne au gouvernement le pouvoir de faire reprendre le travail dans certains conflits, au nom de « l'intérêt national ». Le raisonnement syndical est simple ; il n'a pas été réfuté : pourquoi un employeur négocierait-il sérieusement s'il peut compter sur l'État pour mettre fin à la grève ? Ce n'est pas une atteinte abstraite au droit de grève, c'est la destruction du rapport de force qui donne son sens à la négociation.
 
 **Les pesticides.** La loi C-30 permet d'autoriser certains pesticides même lorsque leurs risques environnementaux sont jugés inacceptables. Le geste est discret, mais il est structurel : ce n'est pas un pesticide qui est autorisé, c'est la **possibilité** d'ignorer une conclusion scientifique.
 
@@ -27,7 +27,7 @@ Il faut partir du bilan, parce que c'est là que se trouve l'argument. Le gouver
 
 **Le budget.** Le budget fédéral de 2026 a été présenté par le premier ministre lui-même comme un budget « à la fois d'austérité et d'investissement ». Dans la fonction publique, cela s'est traduit par une réduction d'effectifs dont la cible de dix pour cent a été largement atteinte, et par la question que tout le monde pose sans réponse : quels services disparaissent quand un poste disparaît.
 
-Une remarque de méthode avant d'aller plus loin : ces quatre dossiers ne sont pas des opinions. Ce sont des textes, des décisions et des chiffres budgétaires, et chacun est vérifiable à la source. Le désaccord porte sur ce qu'on en conclut, pas sur leur existence.
+Une remarque de méthode avant d'aller plus loin : ces quatre dossiers ne sont pas des opinions. Ce sont des textes, des décisions et des chiffres budgétaires ; chacun est vérifiable à la source. Le désaccord porte sur ce qu'on en conclut, pas sur leur existence.
 
 ## « Ni gauche ni droite » : la position qui coûte le plus cher
 
@@ -47,7 +47,7 @@ Il faut ajouter ce que la droite ne dit pas, et qui est le vrai sujet : **elle n
 
 ## Ce que la gauche propose, puis ce que ça change
 
-La gauche radicale, au fédéral, ce n'est pas un parti : c'est un ensemble de positions portées par le NPD, le Bloc québécois sur des dossiers précis ; les Verts sur d'autres, avec des divergences réelles qu'il faut nommer plutôt que masquer.
+La gauche radicale, au fédéral, ce n'est pas un parti : c'est un ensemble de positions portées par le NPD sur certains dossiers, par les Verts sur d'autres, et par des organisations sociales, avec des divergences réelles qu'il faut nommer plutôt que masquer. Le Bloc, lui, est un parti souverainiste de centre : il peut appuyer une mesure de gauche sans être de gauche.
 
 Ce qu'elles ont en commun, et qui est vérifiable dans les textes : l'abrogation ou la réécriture de C-39, le rétablissement d'un mécanisme scientifique indépendant pour les pesticides, l'abandon de la privatisation des aéroports ; un budget qui ne réduit pas les effectifs des services fédéraux.
 
@@ -88,7 +88,7 @@ Un mot sur ce que ces scénarios ne sont pas : ils ne sont pas des prévisions. 
 
 ## Et chez nous, au Québec
 
-Les trois partielles sont québécoises ; le contexte l'est aussi : un gouvernement provincial qui négocie sa propre trajectoire, un Bloc qui porte une partie des dossiers sociaux au fédéral ; une gauche de gauche qui doit répondre à une question qu'on lui pose sans arrêt : à quoi bon, puisque la majorité est faite ailleurs ?
+Les trois partielles sont québécoises ; le contexte l'est aussi : un gouvernement provincial qui négocie sa propre trajectoire, un Bloc souverainiste qui pèse sur les transferts et la langue ; une gauche de gauche qui doit répondre à une question qu'on lui pose sans arrêt : à quoi bon, puisque la majorité est faite ailleurs ?
 
 La réponse locale est la même qu'ailleurs ; elle a un goût particulier ici : le Québec a construit ses institutions contre un pouvoir qui décidait à sa place ; il sait ce que vaut un siège qui refuse. Ce n'est pas de la nostalgie, c'est de la mémoire institutionnelle : une voix qui dit non oblige celui qui dit oui à argumenter.
 

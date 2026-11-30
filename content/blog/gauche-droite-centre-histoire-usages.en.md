@@ -59,6 +59,29 @@ The "centre" is the most misleading category. It does not designate a stable set
 
 Centrism can be a politics of compromise, and it can be a politics of the status quo. When a government says it is "neither left nor right", one must ask: neither left nor right **on what**? On taxation, public services, minority rights? The centre is not a content; it is a **relationship**.
 
+### The useful nuances, and the drift
+
+An honest scale distinguishes at least nine positions: far left, radical left, left, centre-left, centre, centre-right, right, radical right, far right. The **extreme centre** designates governments that present themselves as technical and pursue market policies while depoliticising the choice.
+
+The **Overton shift** consists in calling a centre party "left", or a social-democratic left "far left". This is not a nuance: it is a movement of the cursor that makes the left unreadable and gives right-wing programmes an appearance of moderation.
+
+| Party | Position | What places it there |
+| --- | --- | --- |
+| NDP | left | public services, dental care, pharmacare, redistribution |
+| Greens | ecological left | environment, social justice, weak electoral base |
+| Bloc Québécois | centre sovereigntist | language, jurisdictions, transfers; occasional social measures, no project of social transformation |
+| LPC | centre | tempered market, social safety nets, management |
+| CPC | right | cuts, oil, deregulation |
+| PPC | radical right | restrictive immigration, populism, shrinking the state |
+| Québec solidaire | left | redistribution, decommodification, sovereignty |
+| PQ | centre sovereigntist | state, moderate redistribution, national priority |
+| CAQ | managerial centre-right | autonomism, moderate conservatism |
+| PCQ | radical right | austerity, authoritarian populism |
+
+The Bloc Québécois describes itself as social-democratic in its statutes, and that is its right. Its federal programme places it at the centre: it defends the language, jurisdictions and transfers; it supports social measures without carrying a project of transformation. The same distinction applies to the PQ, often labelled "centre-left" out of habit. Checking it means reading the measures, not the label.
+
+Sources for this table: Britannica, "Bloc Québécois" (regional party); Wikipedia, party entries (statute labels, to be confronted with programmes); La Presse, "Le PQ n'est pas de gauche" (12 October 2026), for the Quebec debate.
+
 ## 7. What we mean by left
 
 When we call ourselves left, we are not talking about a temperament, an identity or a camp. We are talking about a set of **verifiable** positions:

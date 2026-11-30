@@ -27,7 +27,7 @@ The three ridings do not resemble each other; a programme that speaks to one doe
 
 **Laurier–Sainte-Marie** covers downtown Montreal and adjacent neighbourhoods. The profile is urban, young, educated, with a high proportion of renters and a visible LGBTQ+ population. The issues rising there are housing, homelessness, public transit and local services. It is ground where social left and cultural left overlap, and where the Green vote can be significant.
 
-**Rosemont–La Petite-Patrie** is a set of working-class and middle-class neighbourhoods, with families, union members and a dense associational fabric. Housing, childcare, employment and transport are the dominant issues. It is ground contested between the NDP and the Bloc Québécois, with a Liberal Party that can take centre-left votes.
+**Rosemont–La Petite-Patrie** is a set of working-class and middle-class neighbourhoods, with families, union members and a dense associational fabric. Housing, childcare, employment and transport are the dominant issues. It is ground contested between the NDP and the Bloc Québécois, with a Liberal Party that can take centre votes.
 
 **Saint-Hyacinthe–Bagot–Acton** is semi-rural and agricultural, with food processing and manufacturing. The issues are pesticides, farm income, employment and transport. Bill C-30 has a direct resonance there; it is the riding where the farm vote and the labour vote can intersect.
 
@@ -81,7 +81,7 @@ Its credibility is twofold. It has a coherent programme and legislative results 
 
 ## 7. The Bloc Québécois
 
-The Bloc is a sovereigntist and social-democratic party. It defends the Quebec nation, the language, the province's jurisdictions, and supports social measures when they go its way.
+The Bloc is a centre sovereigntist party. It defends the Quebec nation, the language and the province's jurisdictions, and supports social measures when they go its way, without carrying a project of social transformation. It is not a left-wing party.
 
 Its electorate is made of francophones, regions, sovereigntist progressives and part of union members. It is strong in ridings where the national question counts; it competes with the NDP in working-class neighbourhoods.
 
@@ -102,7 +102,7 @@ Other formations, including marginal parties, have no serious chance of winning.
 | LPC | Centre, suburbs, professionals | Management, stability | Approve the record |
 | CPC | Suburbs, regions, homeowners | Taxes, security | Send a rejection signal |
 | NDP | Union members, youth, renters | Housing, health, work | Shift the debate, prepare alternation |
-| Bloc | Francophones, regions, sovereigntists | Language, jurisdictions, social | Weigh in a minority Parliament |
+| Bloc | Francophones, regions, sovereigntists | Language, jurisdictions, transfers | Weigh in a minority Parliament |
 | Greens | Educated urban voters | Environment, democracy | Message vote |
 | PPC | Protest | Immigration, freedom | Weaken the CPC locally |
 
@@ -110,7 +110,7 @@ Other formations, including marginal parties, have no serious chance of winning.
 
 **Laurier–Sainte-Marie.** The ground is progressive; the fight is between the LPC, the NDP and the Bloc, with a possible Green vote. An NDP vote sends a message on housing and services; a Liberal vote approves the record; a Bloc vote strengthens a Quebec opposition voice.
 
-**Rosemont–La Petite-Patrie.** The ground is working-class; the fight is between the NDP and the Bloc, with an LPC that can take centre-left votes. The strategic vote is often presented there as the central calculation. We refuse it; we explain why in [a dedicated note](/blog/voter-pour-ses-idees-pas-vote-utile): voting for what you believe is what gives an idea weight; a vote that does not win is not a wasted vote.
+**Rosemont–La Petite-Patrie.** The ground is working-class; the fight is between the NDP and the Bloc, with an LPC that can take centre votes. The strategic vote is often presented there as the central calculation. We refuse it; we explain why in [a dedicated note](/blog/voter-pour-ses-idees-pas-vote-utile): voting for what you believe is what gives an idea weight; a vote that does not win is not a wasted vote.
 
 **Saint-Hyacinthe–Bagot–Acton.** The ground is agricultural and industrial; the fight is between the Bloc, the LPC and the CPC. Bill C-30 is a direct issue there; the vote can sanction a government that authorised pesticides judged risky.
 
@@ -142,7 +142,7 @@ We recommend voting for the **NDP**. Not "the left" in general: the NDP, because
 
 **What we would correct.** The temptation to promise much without saying how to pay. The alliance strategy, which produced real gains and a loss of credibility. And the timidity on proportional representation, which should be a condition rather than a preference.
 
-**Why not the others.** The LPC is a centre party: its record is C-39, C-30, the airports and the cuts. The CPC is a right-wing party: its programme is the centre's, faster. The Greens carry the environment, but their social programme is less complete and their base is weak. The Bloc is social-democratic and sovereigntist: it can weigh; it will not form the government. The PPC is on the right. None of these parties is "left" in the sense we mean; their programmes should not be smoothed to make them acceptable.
+**Why not the others.** The LPC is a centre party: its record is C-39, C-30, the airports and the cuts. The CPC is a right-wing party: its programme is the centre's, faster. The Greens carry the environment, but their social programme is less complete and their base is weak. The Bloc is a centre sovereigntist party: it can weigh; it will not form the government. The PPC is on the right. None of these parties is "left" in the sense we mean; their programmes should not be smoothed to make them acceptable.
 
 **And in each riding.** In Laurier–Sainte-Marie and Rosemont–La Petite-Patrie, the NDP is the most coherent vehicle; it is what we recommend. In Saint-Hyacinthe–Bagot–Acton, the NDP is weaker; we say so. But we do not recommend voting for another party in the name of arithmetic: we recommend voting for the candidacy that carries your ideas most, even if it cannot win. A vote that does not win is not a wasted vote: it is a counted vote; that is what makes an idea audible next time.
 

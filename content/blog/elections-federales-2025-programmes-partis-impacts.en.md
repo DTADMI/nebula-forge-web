@@ -58,13 +58,13 @@ Three axes structure the federal chessboard: the economy (market vs redistributi
 
 | Party | Economy | Nation | Authority | References |
 | --- | --- | --- | --- | --- |
-| PLC | centre / centre-left (tempered market, social safety nets) | federalism | centre | [liberal.ca](https://liberal.ca), [Wikipedia](https://en.wikipedia.org/wiki/Liberal_Party_of_Canada) |
+| PLC | centre (tempered market, social safety nets) | federalism | centre | [liberal.ca](https://liberal.ca), [Wikipedia](https://en.wikipedia.org/wiki/Liberal_Party_of_Canada) |
 | PCC | right (cuts, oil, deregulation) | federalism, western wing | conservative-populist | [conservative.ca](https://www.conservative.ca), [Wikipedia](https://en.wikipedia.org/wiki/Conservative_Party_of_Canada) |
 | NPD | left (public services, dental, pharmacare) | federalism, open to Quebec | progressive | [ndp.ca](https://www.ndp.ca), [Wikipedia](https://en.wikipedia.org/wiki/New_Democratic_Party) |
-| Bloc | centre-left social-democrat | Quebec independence | progressive, conservative on identity | [blocquebecois.org](https://www.blocquebecois.org), [Wikipedia](https://en.wikipedia.org/wiki/Bloc_Qu%C3%A9b%C3%A9cois) |
+| Bloc | centre (sovereigntist), social programme on health and transfers | Quebec independence | progressive on social rights, conservative on identity | [blocquebecois.org](https://www.blocquebecois.org), [Wikipedia](https://en.wikipedia.org/wiki/Bloc_Qu%C3%A9b%C3%A9cois) |
 | Green | ecological left | federalism | progressive | [Wikipedia](https://en.wikipedia.org/wiki/Green_Party_of_Canada) |
 
-Proximities: the NPD and the Greens compete for the ecological left; the Bloc and the NPD are both social-democrats in Quebec, so competitors; the PLC and the NPD cooperated (2022-2024 agreement); the PLC and the PCC form the classic centre alternation. Cleavages run less through left/right than through nation, region and age.
+Proximities: the NPD and the Greens compete for the ecological left; the Bloc and the NPD contest the same ridings, but the NPD is left-wing and the Bloc is a centre sovereigntist party; the PLC and the NPD cooperated (2022-2024 agreement); the PLC and the PCC form the classic centre alternation. Cleavages run less through left/right than through nation, region and age.
 
 ### Results and representation (2025)
 

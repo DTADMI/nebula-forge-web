@@ -55,7 +55,7 @@ Un échiquier n'est pas une ligne. On y lit au moins trois axes : l'économie (m
 | --- | --- | --- | --- | --- |
 | CAQ | centre-droit gestionnaire | autonomisme nationaliste | conservatisme modéré | [coalitionavenirquebec.org](https://coalitionavenirquebec.org), [Wikipédia](https://fr.wikipedia.org/wiki/Coalition_avenir_Qu%C3%A9bec) |
 | PLQ | centre-droit libéral (marché, privé) | fédéralisme | libéral modéré | [plq.org](https://plq.org), [Wikipédia](https://fr.wikipedia.org/wiki/Parti_lib%C3%A9ral_du_Qu%C3%A9bec) |
-| PQ | centre-gauche (État, redistribution modérée) | souverainisme | conservateur sur l'identité | [pq.org](https://pq.org), [Wikipédia](https://fr.wikipedia.org/wiki/Parti_qu%C3%A9b%C3%A9cois) |
+| PQ | centre (État, redistribution modérée) | souverainisme | conservateur sur l'identité | [pq.org](https://pq.org), [Wikipédia](https://fr.wikipedia.org/wiki/Parti_qu%C3%A9b%C3%A9cois) |
 | QS | gauche (redistribution, dé-marchandisation) | souverainisme de gauche | progressiste (libertés) | [quebecsolidaire.net](https://quebecsolidaire.net), [Wikipédia](https://fr.wikipedia.org/wiki/Qu%C3%A9bec_solidaire) |
 | PCQ | droite (austérité, baisses) | autonomisme et populisme | autoritaire-populiste | [conservateur.quebec](https://conservateur.quebec), [Wikipédia](https://fr.wikipedia.org/wiki/Parti_conservateur_du_Qu%C3%A9bec) |
 

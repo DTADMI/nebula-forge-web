@@ -91,7 +91,7 @@ Le NPD fédéral porte l'assurance-médicaments, les soins dentaires, le logemen
 
 Québec solidaire porte la proportionnelle, le logement social, la tarification progressive, la transition et la laïcité. Nous en reprenons la proportionnelle, le logement et la transition ; nous assumons un désaccord sur la laïcité, qui divise la gauche québécoise.
 
-Le Bloc québécois porte la langue, les compétences et la sociale-démocratie. Nous en reprenons la défense des compétences et des transferts ; nous demandons un appui sans marchandage sur les dossiers sociaux.
+Le Bloc québécois porte la langue, les compétences et un programme social sur la santé et les transferts ; il n'est pas un parti de gauche. Nous en reprenons la défense des compétences et des transferts ; nous demandons un appui sans marchandage sur les dossiers sociaux.
 
 Les Verts portent l'environnement et la démocratie. Nous en reprenons la réforme du mode de scrutin et la transition ; nous refusons une écologie qui frappe les pauvres.
 

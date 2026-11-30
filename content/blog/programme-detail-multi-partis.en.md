@@ -11,7 +11,7 @@ status: published
 slug: programme-detail-multi-partis
 ---
 
-A programme is not a wish list. It is a set of measures that hold together, with funding, an order; an answer to the question "who pays?". And a left-wing programme today cannot be written in a room: it must take into account what has been tried elsewhere, what worked, what failed, and what parties already propose here.
+A programme is not a wish list. It is a set of measures that hold together, with funding, an order; an answer to the question "who pays?". A left-wing programme today cannot be written in a room: it must take into account what has been tried elsewhere, what worked, what failed, and what parties already propose here.
 
 This text is ours, in detail. It says what we take from existing programmes, what we reject, what we add, and why. It is long; it owns that: a programme that fits in three slogans is not a programme, it is a poster.
 
@@ -91,7 +91,7 @@ The federal NDP carries pharmacare, dental care, social housing, childcare, work
 
 Québec solidaire carries proportional representation, social housing, progressive pricing, transition and secularism. We take proportional representation, housing and transition; we own a disagreement on secularism, which divides the Quebec left.
 
-The Bloc Québécois carries language, jurisdictions and social democracy. We take the defence of jurisdictions and transfers; we ask for support without bargaining on social files.
+The Bloc Québécois carries language, jurisdictions and a social programme on health and transfers; it is not a left-wing party. We take the defence of jurisdictions and transfers; we ask for support without bargaining on social files.
 
 The Greens carry the environment and democracy. We take electoral reform and transition; we refuse an ecology that hits the poor.
 

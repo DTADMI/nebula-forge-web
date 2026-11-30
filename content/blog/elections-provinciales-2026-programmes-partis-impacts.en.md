@@ -51,7 +51,7 @@ A chessboard is not a line. At least three axes can be read there: the economy (
 | --- | --- | --- | --- | --- |
 | CAQ | managerial centre-right | nationalist autonomism | moderate conservatism | [coalitionavenirquebec.org](https://coalitionavenirquebec.org), [Wikipedia](https://en.wikipedia.org/wiki/Coalition_Avenir_Qu%C3%A9bec) |
 | PLQ | liberal centre-right (market, private) | federalism | moderate liberal | [plq.org](https://plq.org), [Wikipedia](https://en.wikipedia.org/wiki/Quebec_Liberal_Party) |
-| PQ | centre-left (state, moderate redistribution) | sovereigntism | conservative on identity | [pq.org](https://pq.org), [Wikipedia](https://en.wikipedia.org/wiki/Parti_Qu%C3%A9b%C3%A9cois) |
+| PQ | centre (state, moderate redistribution) | sovereigntism | conservative on identity | [pq.org](https://pq.org), [Wikipedia](https://en.wikipedia.org/wiki/Parti_Qu%C3%A9b%C3%A9cois) |
 | QS | left (redistribution, decommodification) | left sovereigntism | progressive (liberties) | [quebecsolidaire.net](https://quebecsolidaire.net), [Wikipedia](https://en.wikipedia.org/wiki/Qu%C3%A9bec_solidaire) |
 | PCQ | right (austerity, cuts) | autonomism and populism | authoritarian-populist | [conservateur.quebec](https://conservateur.quebec), [Wikipedia](https://en.wikipedia.org/wiki/Conservative_Party_of_Quebec) |
 

@@ -18,7 +18,7 @@ status: published
 slug: elections-federales-2025-programmes-partis-impacts
 ---
 
-Le 28 avril 2025, pendant que les tarifs de Trump menaçaient des milliers d'emplois, le Canada votait. Résultat : un gouvernement libéral minoritaire de Mark Carney. Mais au-delà du résultat, ce sont les programmes qui nous intéressent ici, et ce qu'ils auraient changé à votre vie quotidienne.
+Le 28 avril 2025, pendant que les tarifs de Trump menaçaient des milliers d'emplois, le Canada votait. Résultat : un gouvernement libéral minoritaire de Mark Carney. Mais au-delà du résultat, ce sont les programmes qui nous intéressent ici, ainsi que ce qu'ils auraient changé à votre vie quotidienne.
 
 Ce texte est une analyse engagée, qui assume un point de vue de gauche. Mais chaque chiffre est sourcé, et notre simulateur vous permet de tester chaque promesse sur votre propre situation.
 
@@ -64,13 +64,13 @@ Trois axes structurent l'échiquier fédéral : l'économie (marché contre redi
 
 | Parti | Économie | Nation | Autorité | Références |
 | --- | --- | --- | --- | --- |
-| PLC | centre / centre-gauche (marché tempéré, filets sociaux) | fédéralisme | centre | [liberal.ca](https://liberal.ca), [Wikipédia](https://fr.wikipedia.org/wiki/Parti_lib%C3%A9ral_du_Canada) |
+| PLC | centre (marché tempéré, filets sociaux) | fédéralisme | centre | [liberal.ca](https://liberal.ca), [Wikipédia](https://fr.wikipedia.org/wiki/Parti_lib%C3%A9ral_du_Canada) |
 | PCC | droite (coupes, pétrole, déréglementation) | fédéralisme, aile ouest | conservateur-populiste | [conservative.ca](https://www.conservative.ca), [Wikipédia](https://fr.wikipedia.org/wiki/Parti_conservateur_du_Canada) |
 | NPD | gauche (services publics, dentaire, pharmacare) | fédéralisme, ouverture au Québec | progressiste | [ndp.ca](https://www.ndp.ca), [Wikipédia](https://fr.wikipedia.org/wiki/Nouveau_Parti_d%C3%A9mocratique) |
-| Bloc | centre-gauche social-démocrate | indépendance du Québec | progressiste, conservateur sur l'identité | [blocquebecois.org](https://www.blocquebecois.org), [Wikipédia](https://fr.wikipedia.org/wiki/Bloc_qu%C3%A9b%C3%A9cois) |
+| Bloc | centre (souverainiste), programme social sur la santé et les transferts | indépendance du Québec | progressiste sur les droits sociaux, conservateur sur l'identité | [blocquebecois.org](https://www.blocquebecois.org), [Wikipédia](https://fr.wikipedia.org/wiki/Bloc_qu%C3%A9b%C3%A9cois) |
 | Vert | gauche écologiste | fédéralisme | progressiste | [Wikipédia](https://fr.wikipedia.org/wiki/Parti_vert_du_Canada) |
 
-Proximités : NPD et Vert se disputent la gauche écologiste ; Bloc et NPD sont tous deux social-démocrates au Québec, donc concurrents ; PLC et NPD ont coopéré, entente de 2022-2024 ; PLC et PCC forment l'alternance classique du centre. Les clivages passent moins par gauche et droite que par nation, région et âge.
+Proximités : le NPD et les Verts se disputent la gauche écologiste ; le Bloc et le NPD se disputent les mêmes circonscriptions, mais le NPD est de gauche, tandis que le Bloc est un parti souverainiste de centre ; PLC et NPD ont coopéré, entente de 2022-2024 ; PLC et PCC forment l'alternance classique du centre. Les clivages passent moins par gauche et droite que par nation, région et âge.
 
 ### Résultats et représentation (2025)
 
@@ -166,9 +166,9 @@ Diplôme :
 
 Ce que ça dit : le revenu ne dessine pas de gradient fort, le NPD est plus fort en bas de l'échelle, le PCC en haut ; le diplôme pèse lourd, à l'université, PLC 53,7 % contre PCC 28,7 % ; les femmes et les 65 ans et plus penchent nettement libéral ; la tranche 35-54 est la plus serrée.
 
-Le Québec, dans le même jeu de données. Filtré sur le Québec (`cps25_province = 11`), le sous-échantillon dessine un électorat distinct : chez les diplômés universitaires, le PLC domine à 45,1 %, alors que le PCC tombe à 16,3 % et le Bloc tient à 28,9 % ; chez les personnes sans diplôme postsecondaire, le Bloc monte à 33,4 % et le PCC à 25,5 %. Les 65 ans et plus votent PLC à 48,0 %, PCC 14,0 %, Bloc 35,6 % ; chez les 18-34, le PLC tombe à 35,7 % et le Bloc à 26,8 %. Autrement dit : au Québec, la scolarité sépare surtout le PCC du reste de l'échiquier, et le Bloc résiste mieux chez les moins diplômés. Détail et précautions : ces croisements se refont avec les microdonnées publiques de l'Étude électorale canadienne.
+Le Québec, dans le même jeu de données. Filtré sur le Québec (`cps25_province = 11`), le sous-échantillon dessine un électorat distinct : chez les diplômés universitaires, le PLC domine à 45,1 %, alors que le PCC tombe à 16,3 % et le Bloc tient à 28,9 % ; chez les personnes sans diplôme postsecondaire, le Bloc monte à 33,4 % et le PCC à 25,5 %. Les 65 ans et plus votent PLC à 48,0 %, PCC 14,0 %, Bloc 35,6 % ; chez les 18-34, le PLC tombe à 35,7 % le Bloc à 26,8 %. Autrement dit : au Québec, la scolarité sépare surtout le PCC du reste de l'échiquier, et le Bloc résiste mieux chez les moins diplômés. Détail et précautions : ces croisements se refont avec les microdonnées publiques de l'Étude électorale canadienne.
 
-Précaution honnête : le vote déclaré surévalue le gagnant, ici le PLC, environ 46 % contre 43,76 % au réel, et le PCC environ 35 % contre 41,31 %, et ce portrait diffère du dépouillement par décompte réel, qui montre les jeunes hommes plus conservateurs. Les deux se complètent : le décompte réel donne le résultat, la CES donne la structure des électorats, avec ses biais de non-réponse. Les deux séries sont conservées, non fusionnées.
+Précaution honnête : le vote déclaré surévalue le gagnant, ici le PLC, environ 46 % contre 43,76 % au réel, et le PCC environ 35 % contre 41,31 %, ce portrait diffère du dépouillement par décompte réel, qui montre les jeunes hommes plus conservateurs. Les deux se complètent : le décompte réel donne le résultat, la CES donne la structure des électorats, avec ses biais de non-réponse. Les deux séries sont conservées, non fusionnées.
 
 ### Qui les compose ?
 
