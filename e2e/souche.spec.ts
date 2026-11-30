@@ -83,6 +83,19 @@ test("le selecteur de scenario expose les mecanismes recents", async ({ page }) 
   expect(before.length).toBeGreaterThan(0);
 });
 
+test("le laboratoire exporte une image de la scene 3D", async ({ page }) => {
+  await page.goto("/souche");
+  await page.getByRole("button", { name: "Laboratoire" }).click();
+  await page.waitForTimeout(1200);
+
+  const [download] = await Promise.all([
+    page.waitForEvent("download"),
+    page.getByRole("button", { name: "Image PNG" }).click(),
+  ]);
+  expect(download.suggestedFilename()).toMatch(/\.png$/);
+  await expect(page.getByText("Image enregistrée.")).toBeVisible();
+});
+
 test("le pas a pas avance l'etat", async ({ page }) => {
   await page.goto("/souche");
   const status = page.getByRole("status").first();
@@ -133,11 +146,20 @@ test("le laboratoire expose ses parametres et fait avancer un run", async ({ pag
   await page.getByRole("button", { name: "Laboratoire" }).click();
 
   await expect(page.getByText("Paramètres", { exact: true })).toBeVisible();
-  await expect(page.locator("input[type=number]")).toHaveCount(11);
+  // Les champs des mécanismes avancés existent dans le DOM même quand le bloc est
+  // replié : le compte ne prouve donc rien sur la divulgation progressive. On
+  // vérifie la visibilité, puis chaque mécanisme ajoute SES champs.
+  await expect(page.locator("input[type=number]")).toHaveCount(13);
+  const dominance = page.locator("label").filter({ hasText: "Dominance" }).locator("input");
+  await expect(dominance).toBeHidden();
+  await page.getByText("Mécanismes avancés", { exact: true }).click();
+  await expect(dominance).toBeVisible();
   await page.getByLabel("Liaison génétique").check();
-  await expect(page.locator("input[type=number]")).toHaveCount(12);
+  await expect(page.locator("input[type=number]")).toHaveCount(14);
   await page.getByLabel("Épistasis").check();
-  await expect(page.locator("input[type=number]")).toHaveCount(15);
+  await expect(page.locator("input[type=number]")).toHaveCount(17);
+  await page.getByLabel("Espace en grille").check();
+  await expect(page.locator("input[type=number]")).toHaveCount(20);
   const status = page.getByRole("status").first();
   await expect(status).toContainText("Génération");
 

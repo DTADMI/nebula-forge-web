@@ -34,8 +34,9 @@ import { DEFAULT_SETTINGS, MapView, type MapHandle, type MapSettings } from "@/c
 import type { Graph3DHandle } from "@/components/cartographie/graph-3d";
 import { EditorPanels } from "@/components/cartographie/editor-panels";
 import { TableView, TreeView } from "@/components/cartographie/table-tree-views";
+import { dataUrlToBlob, downloadBlob } from "@/lib/download";
 import { useI18n } from "@/lib/i18n";
-import { downloadBlob, downloadText, renderImageBlob, safeFilename } from "@/lib/cartographie/export";
+import { downloadText, renderImageBlob, safeFilename } from "@/lib/cartographie/export";
 import { forceLayout, treeLayout, type Positions, type Vec3 } from "@/lib/cartographie/layout";
 import { parseCartographie, serializeDocument, toDraft } from "@/lib/cartographie/parse";
 import {
@@ -61,16 +62,6 @@ import { PEOPLE_AGGREGATE } from "@/lib/cartographie/limits";
 import { SLIDER_BOUNDS } from "@/lib/cartographie/settings";
 
 type ViewMode = "graph" | "galaxy" | "tree" | "table";
-
-function dataUrlToBlob(dataUrl: string, mime: string): Blob {
-  const base64 = dataUrl.split(",")[1] ?? "";
-  const binary = atob(base64);
-  const bytes = new Uint8Array(binary.length);
-  for (let index = 0; index < binary.length; index += 1) {
-    bytes[index] = binary.charCodeAt(index);
-  }
-  return new Blob([bytes], {type: mime});
-}
 
 const Graph3D = dynamic(
   () => import("@/components/cartographie/graph-3d").then((mod) => mod.Graph3D),

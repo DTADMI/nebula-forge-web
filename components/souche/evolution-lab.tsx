@@ -4,6 +4,7 @@ import dynamic from "next/dynamic";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 import { ChartCanvas } from "@/components/souche/chart-canvas";
+import { dataUrlToBlob, downloadBlob } from "@/lib/download";
 import { useI18n } from "@/lib/i18n";
 import { localizeCharts } from "@/lib/souche/localize";
 import { soucheTranslator } from "@/lib/souche/labels";
@@ -61,6 +62,52 @@ const HISTORY_VARIABLES = {
 
 type HistoryVariable = keyof typeof HISTORY_VARIABLES;
 
+/**
+ * Etat de l'interface pour les mecanismes avances, separe de `SoucheConfig`.
+ *
+ * L'interface garde un nombre la ou le moteur accepte `undefined` ou un tableau.
+ * `advancedFrom` lit un preset, parce que quatre presets declarent deja un de ces
+ * mecanismes (mouvant : derive ; espace : grille ; speciation : epistasis ;
+ * liaison : chromosomes) : sans cette lecture, un clic sur « Appliquer » les
+ * effacerait en silence, et le preset ne montrerait plus ce qu'il demontre.
+ */
+interface AdvancedUi {
+  dominance: number;
+  drift: number;
+  amplitude: number;
+  period: number;
+  space: boolean;
+  columns: number;
+  falloff: number;
+  barrierColumn: number;
+  linkage: boolean;
+  recombination: number;
+  epistasis: boolean;
+  epistasisA: number;
+  epistasisB: number;
+  epistasisPenalty: number;
+}
+
+function advancedFrom(config: SoucheConfig): AdvancedUi {
+  const rule = config.epistasis?.[0];
+  return {
+    dominance: typeof config.dominance === "number" ? config.dominance : 0,
+    drift: config.optimumDrift ?? 0,
+    amplitude: config.optimumAmplitude ?? 0,
+    period: config.optimumPeriod ?? 40,
+    space: config.space !== undefined,
+    columns: config.space?.columns ?? Math.min(2, Math.max(1, config.demes)),
+    falloff: config.space?.falloff ?? 12,
+    barrierColumn: config.space?.barrierColumn ?? 0,
+    linkage: config.linkage !== undefined,
+    recombination: config.linkage?.recombinationRate ?? 0.5,
+    epistasis: rule !== undefined,
+    epistasisA: rule?.a ?? 0,
+    epistasisB: rule?.b ?? 1,
+    epistasisPenalty: rule?.penalty ?? 0.2,
+  };
+}
+
 function prewarm(config: SoucheConfig, generations = 18): SimulationState {
   const cache = createDefaultFitnessCache();
   let state = createSimulation(config);
@@ -112,13 +159,11 @@ export function EvolutionLab() {
   const [state, setState] = useState<SimulationState>(() => prewarm(PRESETS[1]?.config ?? PRESETS[0]!.config));
   const [running, setRunning] = useState(false);
   const [selectedId, setSelectedId] = useState<number | null>(null);
-  const [dominance, setDominance] = useState(0);
-  const [linkageEnabled, setLinkageEnabled] = useState(false);
-  const [recombinationRate, setRecombinationRate] = useState(0.5);
-  const [epistasisEnabled, setEpistasisEnabled] = useState(false);
-  const [epistasisA, setEpistasisA] = useState(0);
-  const [epistasisB, setEpistasisB] = useState(1);
-  const [epistasisPenalty, setEpistasisPenalty] = useState(0.2);
+  const [advanced, setAdvanced] = useState<AdvancedUi>(() =>
+    advancedFrom(PRESETS[1]?.config ?? PRESETS[0]!.config),
+  );
+  const [exportNotice, setExportNotice] = useState<string | null>(null);
+  const stageWrapRef = useRef<HTMLDivElement | null>(null);
   const [scatterX, setScatterX] = useState<HistoryVariable>("meanPhenotype");
   const [scatterY, setScatterY] = useState<HistoryVariable>("variancePhenotype");
   const [visibleCharts, setVisibleCharts] = useState<string[]>([
@@ -143,37 +188,55 @@ export function EvolutionLab() {
     return () => window.clearInterval(timer);
   }, [running, advance]);
 
+  const patch = useCallback((changes: Partial<AdvancedUi>) => {
+    setAdvanced((current) => ({ ...current, ...changes }));
+  }, []);
+
   const buildConfig = useCallback(
-    (base: SoucheConfig): SoucheConfig => ({
-      ...base,
-      dominance: dominance === 0 ? undefined : dominance,
-      linkage: linkageEnabled
-        ? {
-            chromosomes: Array.from({ length: base.loci }, (_, index) =>
-              index < Math.ceil(base.loci / 2) ? 0 : 1,
-            ),
-            recombinationRate,
-          }
-        : undefined,
-      epistasis: epistasisEnabled
-        ? [
-            {
-              a: Math.min(epistasisA, base.loci - 1),
-              b: Math.min(epistasisB, base.loci - 1),
-              penalty: epistasisPenalty,
-            },
-          ]
-        : undefined,
-    }),
-    [
-      dominance,
-      linkageEnabled,
-      recombinationRate,
-      epistasisEnabled,
-      epistasisA,
-      epistasisB,
-      epistasisPenalty,
-    ],
+    (base: SoucheConfig): SoucheConfig => {
+      const columns = Math.min(
+        Math.max(1, Math.round(advanced.columns)),
+        Math.max(1, base.demes),
+      );
+      const barrier =
+        advanced.space && Math.round(advanced.barrierColumn) >= 1 && columns > 1
+          ? Math.min(Math.round(advanced.barrierColumn), columns - 1)
+          : undefined;
+      return {
+        ...base,
+        dominance: advanced.dominance === 0 ? undefined : advanced.dominance,
+        linkage: advanced.linkage
+          ? {
+              chromosomes: Array.from({ length: base.loci }, (_, index) =>
+                index < Math.ceil(base.loci / 2) ? 0 : 1,
+              ),
+              recombinationRate: advanced.recombination,
+            }
+          : undefined,
+        epistasis: advanced.epistasis
+          ? [
+              {
+                a: Math.min(advanced.epistasisA, base.loci - 1),
+                b: Math.min(advanced.epistasisB, base.loci - 1),
+                penalty: advanced.epistasisPenalty,
+              },
+            ]
+          : undefined,
+        optimumDrift: advanced.drift === 0 ? undefined : advanced.drift,
+        optimumAmplitude: advanced.amplitude === 0 ? undefined : advanced.amplitude,
+        optimumPeriod:
+          advanced.amplitude === 0 ? undefined : Math.max(2, Math.round(advanced.period)),
+        space:
+          advanced.space && base.demes > 1
+            ? {
+                columns,
+                falloff: Math.min(100, Math.max(0.1, advanced.falloff)),
+                ...(barrier === undefined ? {} : { barrierColumn: barrier }),
+              }
+            : undefined,
+      };
+    },
+    [advanced],
   );
 
   const restart = useCallback((next: SoucheConfig) => {
@@ -193,10 +256,8 @@ export function EvolutionLab() {
     const preset = PRESETS.find((entry) => entry.id === id);
     if (!preset) return;
     setPresetId(id);
-    setDominance(0);
-    setLinkageEnabled(false);
-    setEpistasisEnabled(false);
-    restart({ ...preset.config, dominance: undefined, linkage: undefined, epistasis: undefined });
+    setAdvanced(advancedFrom(preset.config));
+    restart({ ...preset.config });
   };
 
   const allCharts = useMemo(() => {
@@ -226,9 +287,21 @@ export function EvolutionLab() {
     setVisibleCharts((previous) =>
       previous.includes(id) ? previous.filter((entry) => entry !== id) : [...previous, id],
     );
+  const spaceColumns = Math.min(
+    Math.max(1, Math.round(advanced.columns)),
+    Math.max(1, config.demes),
+  );
   const selected = selectedId === null ? null : state.individuals.find((individual) => individual.id === selectedId);
   const selectedPhenotype = selected ? phenotypeOf(selected.genotype, state.config) : null;
   const finished = state.generation >= state.config.generations;
+
+  const exportStageImage = useCallback(() => {
+    const canvas = stageWrapRef.current?.querySelector("canvas");
+    const dataUrl = canvas?.toDataURL("image/png");
+    if (!dataUrl) return;
+    downloadBlob("souche-laboratoire.png", dataUrlToBlob(dataUrl, "image/png"));
+    setExportNotice(t("souche.lab.exportDone"));
+  }, [t]);
 
   return (
     <div className="flex min-h-0 flex-1 flex-col gap-3">
@@ -276,14 +349,29 @@ export function EvolutionLab() {
         >
           {t("souche.controls.reset")}
         </button>
+        <button
+          type="button"
+          onClick={exportStageImage}
+          title={t("souche.lab.hintExportImage")}
+          className="rounded-md border border-border px-3 py-1.5 text-sm"
+        >
+          {t("souche.lab.exportImage")}
+        </button>
         <p className="ml-auto text-xs text-muted-foreground" role="status" aria-live="polite">
           {t("souche.lab.generation")} {state.generation} / {state.config.generations} ·{" "}
           {t("souche.lab.population")} {state.individuals.length}
         </p>
+        {exportNotice ? (
+          <p role="status" aria-live="polite" className="text-xs text-muted-foreground">
+            {exportNotice}
+          </p>
+        ) : null}
       </div>
 
       <div className="grid gap-3 lg:grid-cols-[minmax(0,1fr)_320px]">
-        <EvolutionStage state={state} selectedId={selectedId} onSelect={setSelectedId} />
+        <div ref={stageWrapRef} className="min-h-0">
+          <EvolutionStage state={state} selectedId={selectedId} onSelect={setSelectedId} />
+        </div>
         <div className="rounded-xl border border-border bg-card p-3">
           <p className="mb-2 text-sm font-semibold">{t("souche.lab.parameters")}</p>
           <div className="grid grid-cols-2 gap-2">
@@ -364,76 +452,167 @@ export function EvolutionLab() {
               step={0.1}
               onChange={(value) => setConfig({ ...config, assortativeMating: value })}
             />
-            <NumberField
-              label={t("souche.lab.dominance")}
-              value={dominance}
-              min={-1}
-              max={1}
-              step={0.05}
-              hint={t("souche.lab.hintDominance")}
-              onChange={setDominance}
-            />
-            {linkageEnabled ? (
+          </div>
+          <details className="mt-3 rounded-md border border-border px-2 py-1.5">
+            <summary className="cursor-pointer text-xs font-medium text-foreground">
+              {t("souche.lab.advanced")}
+            </summary>
+            <div className="mt-2 grid grid-cols-2 gap-2">
               <NumberField
-                label={t("souche.lab.recombination")}
-                value={recombinationRate}
-                min={0}
-                max={0.5}
+                label={t("souche.lab.dominance")}
+                value={advanced.dominance}
+                min={-1}
+                max={1}
+                step={0.05}
+                hint={t("souche.lab.hintDominance")}
+                onChange={(value) => patch({ dominance: value })}
+              />
+              <NumberField
+                label={t("souche.lab.drift")}
+                value={advanced.drift}
+                min={-1}
+                max={1}
                 step={0.01}
-                hint={t("souche.lab.hintRecombination")}
-                onChange={setRecombinationRate}
+                hint={t("souche.lab.hintDrift")}
+                onChange={(value) => patch({ drift: value })}
               />
-            ) : null}
-            {epistasisEnabled ? (
-              <>
+              <NumberField
+                label={t("souche.lab.amplitude")}
+                value={advanced.amplitude}
+                min={0}
+                max={100}
+                step={1}
+                hint={t("souche.lab.hintAmplitude")}
+                onChange={(value) => patch({ amplitude: value })}
+              />
+              {advanced.amplitude > 0 ? (
                 <NumberField
-                  label={t("souche.lab.locusA")}
-                  value={epistasisA}
-                  min={0}
-                  max={Math.max(0, config.loci - 1)}
+                  label={t("souche.lab.period")}
+                  value={advanced.period}
+                  min={2}
+                  max={500}
                   step={1}
-                  hint={t("souche.lab.hintLocusA")}
-                  onChange={setEpistasisA}
+                  hint={t("souche.lab.hintPeriod")}
+                  onChange={(value) => patch({ period: value })}
                 />
+              ) : null}
+              {advanced.space ? (
+                <>
+                  <NumberField
+                    label={t("souche.lab.columns")}
+                    value={advanced.columns}
+                    min={1}
+                    max={Math.max(1, config.demes)}
+                    step={1}
+                    hint={t("souche.lab.hintColumns")}
+                    onChange={(value) => patch({ columns: value })}
+                  />
+                  <NumberField
+                    label={t("souche.lab.falloff")}
+                    value={advanced.falloff}
+                    min={0.1}
+                    max={100}
+                    step={0.1}
+                    hint={t("souche.lab.hintFalloff")}
+                    onChange={(value) => patch({ falloff: value })}
+                  />
+                </>
+              ) : null}
+              {advanced.space && spaceColumns > 1 ? (
                 <NumberField
-                  label={t("souche.lab.locusB")}
-                  value={epistasisB}
+                  label={t("souche.lab.barrier")}
+                  value={advanced.barrierColumn}
                   min={0}
-                  max={Math.max(0, config.loci - 1)}
+                  max={spaceColumns - 1}
                   step={1}
-                  hint={t("souche.lab.hintLocusB")}
-                  onChange={setEpistasisB}
+                  hint={t("souche.lab.hintBarrier")}
+                  onChange={(value) => patch({ barrierColumn: value })}
                 />
+              ) : null}
+              {advanced.linkage ? (
                 <NumberField
-                  label={t("souche.lab.penalty")}
-                  value={epistasisPenalty}
+                  label={t("souche.lab.recombination")}
+                  value={advanced.recombination}
                   min={0}
-                  max={0.9}
-                  step={0.05}
-                  hint={t("souche.lab.hintPenalty")}
-                  onChange={setEpistasisPenalty}
+                  max={0.5}
+                  step={0.01}
+                  hint={t("souche.lab.hintRecombination")}
+                  onChange={(value) => patch({ recombination: value })}
                 />
-              </>
-            ) : null}
-          </div>
-          <div className="mt-2 flex flex-wrap gap-3 text-xs">
-            <label className="flex items-center gap-1.5" title={t("souche.lab.hintLinkage")}>
-              <input
-                type="checkbox"
-                checked={linkageEnabled}
-                onChange={(event) => setLinkageEnabled(event.target.checked)}
-              />
-              {t("souche.lab.linkage")}
-            </label>
-            <label className="flex items-center gap-1.5" title={t("souche.lab.hintEpistasis")}>
-              <input
-                type="checkbox"
-                checked={epistasisEnabled}
-                onChange={(event) => setEpistasisEnabled(event.target.checked)}
-              />
-              {t("souche.lab.epistasis")}
-            </label>
-          </div>
+              ) : null}
+              {advanced.epistasis ? (
+                <>
+                  <NumberField
+                    label={t("souche.lab.locusA")}
+                    value={advanced.epistasisA}
+                    min={0}
+                    max={Math.max(0, config.loci - 1)}
+                    step={1}
+                    hint={t("souche.lab.hintLocusA")}
+                    onChange={(value) => patch({ epistasisA: value })}
+                  />
+                  <NumberField
+                    label={t("souche.lab.locusB")}
+                    value={advanced.epistasisB}
+                    min={0}
+                    max={Math.max(0, config.loci - 1)}
+                    step={1}
+                    hint={t("souche.lab.hintLocusB")}
+                    onChange={(value) => patch({ epistasisB: value })}
+                  />
+                  <NumberField
+                    label={t("souche.lab.penalty")}
+                    value={advanced.epistasisPenalty}
+                    min={0}
+                    max={0.9}
+                    step={0.05}
+                    hint={t("souche.lab.hintPenalty")}
+                    onChange={(value) => patch({ epistasisPenalty: value })}
+                  />
+                </>
+              ) : null}
+            </div>
+            <div className="mt-2 flex flex-wrap gap-3 text-xs">
+              <label className="flex items-center gap-1.5" title={t("souche.lab.hintSpace")}>
+                <input
+                  type="checkbox"
+                  checked={advanced.space}
+                  onChange={(event) => {
+                    const enabled = event.target.checked;
+                    // Une grille a besoin d'au moins deux sous-populations : sans ce
+                    // minimum, le moteur ignore `space` et le reglage serait un leurre.
+                    if (enabled && config.demes < 2) {
+                      const optimum = config.optimum[0] ?? 0;
+                      setConfig({ ...config, demes: 2, optimum: [optimum, config.optimum[1] ?? optimum] });
+                    }
+                    patch({
+                      space: enabled,
+                      columns: enabled
+                        ? Math.min(Math.max(2, advanced.columns), Math.max(2, config.demes))
+                        : advanced.columns,
+                    });
+                  }}
+                />
+                {t("souche.lab.space")}
+              </label>
+              <label className="flex items-center gap-1.5" title={t("souche.lab.hintLinkage")}>
+                <input
+                  type="checkbox"
+                  checked={advanced.linkage}
+                  onChange={(event) => patch({ linkage: event.target.checked })}
+                />
+                {t("souche.lab.linkage")}
+              </label>
+              <label className="flex items-center gap-1.5" title={t("souche.lab.hintEpistasis")}>
+                <input
+                  type="checkbox"
+                  checked={advanced.epistasis}
+                  onChange={(event) => patch({ epistasis: event.target.checked })}
+                />
+                {t("souche.lab.epistasis")}
+              </label>
+            </div>
+          </details>
           <button
             type="button"
             onClick={() => apply({ ...config })}

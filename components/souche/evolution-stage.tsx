@@ -1,6 +1,6 @@
 "use client";
 
-import { OrbitControls } from "@react-three/drei";
+import { OrbitControls } from "@react-three/drei/core/OrbitControls";
 import { Canvas } from "@react-three/fiber";
 import { useLayoutEffect, useMemo, useRef } from "react";
 import * as THREE from "three";
@@ -108,7 +108,7 @@ export function EvolutionStage({ state, selectedId, onSelect }: EvolutionStagePr
     <div className="relative h-[320px] w-full overflow-hidden rounded-xl border border-border bg-[#05060f] sm:h-[420px]">
       <Canvas
         camera={{position: [0, 0, 540], fov: 50, near: 1, far: 4000}}
-        gl={{antialias: true}}
+        gl={{ antialias: true, preserveDrawingBuffer: true }}
         dpr={[1, 1.5]}
         onPointerMissed={() => onSelect(null)}
       >

@@ -1,3 +1,4 @@
+import { downloadBlob } from "@/lib/download";
 import { fitView, type Positions } from "./layout";
 import { limit } from "./limits";
 import { drawScene } from "./render";
@@ -15,17 +16,7 @@ import type { ResolvedDocument } from "./schema";
 export const EXPORT_WIDTH = limit("export.width");
 export const EXPORT_HEIGHT = limit("export.height");
 
-export function downloadBlob(filename: string, blob: Blob): void {
-  const url = URL.createObjectURL(blob);
-  const link = document.createElement("a");
-  link.href = url;
-  link.download = filename;
-  link.rel = "noopener";
-  document.body.appendChild(link);
-  link.click();
-  link.remove();
-  URL.revokeObjectURL(url);
-}
+export { downloadBlob };
 
 export function downloadText(filename: string, text: string, mime: string): void {
   downloadBlob(filename, new Blob([text], { type: `${mime};charset=utf-8` }));
