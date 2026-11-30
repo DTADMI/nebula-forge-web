@@ -1349,6 +1349,10 @@ export interface SoucheTranslations {
     hintAmplitude: string;
     hintPeriod: string;
     hintExportImage: string;
+    optimumDeme: string;
+    dominancePerLocus: string;
+    dominanceLocus: string;
+    hintDominancePerLocus: string;
     charts: string;
     noCharts: string;
     hint3d: string;

@@ -150,7 +150,7 @@ test("le laboratoire expose ses parametres et fait avancer un run", async ({ pag
   // replié : le compte ne prouve donc rien sur la divulgation progressive. On
   // vérifie la visibilité, puis chaque mécanisme ajoute SES champs.
   await expect(page.locator("input[type=number]")).toHaveCount(13);
-  const dominance = page.locator("label").filter({ hasText: "Dominance" }).locator("input");
+  const dominance = page.locator('label:has(> span:text-is("Dominance")) input');
   await expect(dominance).toBeHidden();
   await page.getByText("Mécanismes avancés", { exact: true }).click();
   await expect(dominance).toBeVisible();
@@ -159,7 +159,11 @@ test("le laboratoire expose ses parametres et fait avancer un run", async ({ pag
   await page.getByLabel("Épistasis").check();
   await expect(page.locator("input[type=number]")).toHaveCount(17);
   await page.getByLabel("Espace en grille").check();
-  await expect(page.locator("input[type=number]")).toHaveCount(20);
+  // La grille exige deux sous-populations : demes passe de 1 a 2, donc un
+  // deuxieme champ d'optimum apparait en plus des colonnes, de la portee et de
+  // la colonne-barriere (13 + 4 = 21).
+  await expect(page.locator("input[type=number]")).toHaveCount(21);
+  await expect(page.locator('label:has(> span:text-is("Optimum 2")) input')).toBeVisible();
   const status = page.getByRole("status").first();
   await expect(status).toContainText("Génération");
 

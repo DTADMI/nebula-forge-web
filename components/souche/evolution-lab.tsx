@@ -73,6 +73,8 @@ type HistoryVariable = keyof typeof HISTORY_VARIABLES;
  */
 interface AdvancedUi {
   dominance: number;
+  dominancePerLocus: boolean;
+  dominanceLoci: number[];
   drift: number;
   amplitude: number;
   period: number;
@@ -92,6 +94,8 @@ function advancedFrom(config: SoucheConfig): AdvancedUi {
   const rule = config.epistasis?.[0];
   return {
     dominance: typeof config.dominance === "number" ? config.dominance : 0,
+    dominancePerLocus: Array.isArray(config.dominance),
+    dominanceLoci: Array.isArray(config.dominance) ? config.dominance : [],
     drift: config.optimumDrift ?? 0,
     amplitude: config.optimumAmplitude ?? 0,
     period: config.optimumPeriod ?? 40,
@@ -204,7 +208,13 @@ export function EvolutionLab() {
           : undefined;
       return {
         ...base,
-        dominance: advanced.dominance === 0 ? undefined : advanced.dominance,
+        dominance: advanced.dominancePerLocus
+          ? advanced.dominanceLoci.slice(0, base.loci).some((value) => value !== 0)
+            ? Array.from({ length: base.loci }, (_, locus) => advanced.dominanceLoci[locus] ?? 0)
+            : undefined
+          : advanced.dominance === 0
+            ? undefined
+            : advanced.dominance,
         linkage: advanced.linkage
           ? {
               chromosomes: Array.from({ length: base.loci }, (_, index) =>
@@ -430,12 +440,26 @@ export function EvolutionLab() {
               step={0.1}
               onChange={(value) => setConfig({ ...config, selectionWidth: value })}
             />
-            <NumberField
-              label={t("souche.lab.optimum")}
-              value={config.optimum[0] ?? 0}
-              step={0.5}
-              onChange={(value) => setConfig({ ...config, optimum: [value, ...config.optimum.slice(1)] })}
-            />
+            {Array.from({ length: Math.max(1, config.demes) }, (_, index) => (
+              <NumberField
+                key={`optimum-${index}`}
+                label={
+                  config.demes > 1
+                    ? t("souche.lab.optimumDeme", { n: index + 1 })
+                    : t("souche.lab.optimum")
+                }
+                value={config.optimum[index] ?? config.optimum[0] ?? 0}
+                step={0.5}
+                onChange={(value) => {
+                  const optimum = Array.from(
+                    { length: Math.max(1, config.demes) },
+                    (_, slot) => config.optimum[slot] ?? config.optimum[0] ?? 0,
+                  );
+                  optimum[index] = value;
+                  setConfig({ ...config, optimum });
+                }}
+              />
+            ))}
             <NumberField
               label={t("souche.lab.migration")}
               value={config.migrationRate}
@@ -467,6 +491,27 @@ export function EvolutionLab() {
                 hint={t("souche.lab.hintDominance")}
                 onChange={(value) => patch({ dominance: value })}
               />
+              {advanced.dominancePerLocus
+                ? Array.from({ length: Math.max(1, config.loci) }, (_, locus) => (
+                    <NumberField
+                      key={`dominance-${locus}`}
+                      label={t("souche.lab.dominanceLocus", { n: locus + 1 })}
+                      value={advanced.dominanceLoci[locus] ?? 0}
+                      min={-1}
+                      max={1}
+                      step={0.05}
+                      hint={t("souche.lab.hintDominance")}
+                      onChange={(value) => {
+                        const dominanceLoci = Array.from(
+                          { length: Math.max(1, config.loci) },
+                          (_, slot) => advanced.dominanceLoci[slot] ?? 0,
+                        );
+                        dominanceLoci[locus] = value;
+                        patch({ dominanceLoci });
+                      }}
+                    />
+                  ))
+                : null}
               <NumberField
                 label={t("souche.lab.drift")}
                 value={advanced.drift}
@@ -594,6 +639,17 @@ export function EvolutionLab() {
                   }}
                 />
                 {t("souche.lab.space")}
+              </label>
+              <label
+                className="flex items-center gap-1.5"
+                title={t("souche.lab.hintDominancePerLocus")}
+              >
+                <input
+                  type="checkbox"
+                  checked={advanced.dominancePerLocus}
+                  onChange={(event) => patch({ dominancePerLocus: event.target.checked })}
+                />
+                {t("souche.lab.dominancePerLocus")}
               </label>
               <label className="flex items-center gap-1.5" title={t("souche.lab.hintLinkage")}>
                 <input
