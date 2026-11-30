@@ -467,3 +467,29 @@ contenu mais deux interfaces du laboratoire et de la carte.
 | 266 liens Open Library non vérifiés | **bloquée** : adresse IP refusée par Archive.org après environ 450 requêtes |
 | Commits VoxForge non poussés | **attente** : un push n'a lieu que sur demande expresse (NF-GIT-004) |
 | P6-04 (licence) et P6-05 (Tauri) de `souche` | **décision** humaine |
+
+### Passe du soir : les étapes restantes du laboratoire et de la carte
+
+La liste « Prochaines étapes » de `docs/technical/visualisation-3d.md` avait cinq
+entrées. Quatre sont closes, une est close par une mesure :
+
+- **Mécanismes exposés** : le bloc replié « Mécanismes avancés » porte maintenant
+  dominance, dérive et oscillation de l'optimum (amplitude, période), espace en
+  grille (colonnes, portée, colonne-barrière), liaison et épistasis. Le piège
+  évité : `advancedFrom` lit le preset courant, sinon quatre presets (mouvant,
+  espace, spéciation, liaison) auraient perdu leur mécanisme au premier clic sur
+  « Appliquer ».
+- **Export de la scène 3D** : la carte exporte le canvas WebGL (fait le matin), et
+  le laboratoire a désormais son bouton « Image PNG », avec le message « Image
+  enregistrée » (NF-UX-FEEDBACK). `downloadBlob` et `dataUrlToBlob` vivent dans
+  `lib/download.ts`, partagés par les deux surfaces.
+- **Nuage de points** : les deux axes se choisissent dans deux listes.
+- **Chunk 3D** : imports ciblés de drei partout (les deux scènes) ; mesure après
+  build : **7,96 Mo brut, 2,69 Mo gzip**, contre 8,0 Mo et 2,82 Mo gzip.
+- **Web Worker** : **refusé par la mesure, pas par principe**. 0,65 ms par pas à
+  300 individus, 4,19 ms en régime de cline, 14,23 ms au pire cas autorisé par le
+  formulaire (12 x 600). Le seuil est écrit dans le document : un worker le jour
+  où un pas dépasse 16 ms.
+
+Vérification : `tsc`, `eslint`, 484 tests unitaires, 21 cas Playwright chromium
+(souche + cartographie), `next build`, puis le hook de commit.

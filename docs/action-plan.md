@@ -85,7 +85,15 @@ dédiait une seconde source de vérité, et deux statuts qui se répondent finis
 (voir la décision du 2026-11-12). La règle : une ligne « écrit » nomme son slug, et le slug doit
 résoudre à `content/blog/<slug>.md`.
 
-_(aucun sujet d'article en attente)_
+**Sujets d'articles : aucun en attente.** Le RAF éditorial est clos (dernier ordre : 269).
+
+Les autres postes ouverts du projet, avec leur raison :
+
+- **Crosstabs des firmes de sondage** (Leger, Pallas, CROP, Nanos) : **humaine**, pages en JavaScript ou en 403 et chiffres dans des PDF ; procédure et adresses dans `docs/technical/blog-raf-browser-tasks.md`.
+- **17 liens en 403 éditoriaux** : **humaine**, l'agent ne peut pas confirmer ces pages et la constitution interdit d'écrire un lien non ouvert ; registre dans `docs/technical/blog-source-links-human-review.md`.
+- **Liens Open Library non vérifiés** : **bloquée**, Archive.org a refusé l'adresse IP après environ 450 requêtes ; état de la couverture dans `docs/technical/blog-source-links-coverage.md`.
+- **Web Worker du laboratoire** : **attente d'une mesure**, le pire cas que le formulaire autorise coûte 14,23 ms par pas ; seuil et mesures dans `docs/technical/visualisation-3d.md`.
+- **Éditer un optimum par sous-population et une dominance par locus** : **assumée**, le formulaire n'expose qu'un optimum et une dominance globale ; c'est écrit dans `docs/technical/visualisation-3d.md`.
 
 ## Decisions
 

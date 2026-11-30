@@ -40,8 +40,10 @@ Les composants 3D sont charges avec `next/dynamic` et `ssr: false` :
 
 ## Consequences
 
-- Le chunk 3D mesure **8,0 Mo brut, 2,82 Mo gzip** au build du 2026-11-30. Il
-  est charge a la demande, pas au first load.
+- Le chunk 3D mesure **7,96 Mo brut, 2,69 Mo gzip** au build du 2026-11-30
+  (8,0 Mo et 2,82 Mo gzip avant le passage aux imports cibles de drei :
+  `@react-three/drei/core/OrbitControls`, `@react-three/drei/core/Line`,
+  `@react-three/drei/web/Html`). Il est charge a la demande, pas au first load.
 - La cartographie conserve le canvas 2D pour la vue graphe et l'export ; la
   galaxie utilise la scene WebGL.
 - Les tests Playwright lancent Chromium avec SwiftShader pour WebGL.
@@ -50,6 +52,6 @@ Les composants 3D sont charges avec `next/dynamic` et `ssr: false` :
 ## Optimisations possibles
 
 - Importer `OrbitControls`, `Html` et `Line` par sous-chemin pour reduire le
-  barrel de drei.
+  barrel de drei. **Fait** le 2026-11-30 : 2,69 Mo gzip contre 2,82 Mo.
 - Remplacer `Html` par des sprites si le nombre de labels devient grand.
 - Passer certains rendus a `InstancedMesh` pour les graphes denses.

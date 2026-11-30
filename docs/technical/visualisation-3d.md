@@ -28,9 +28,11 @@ projection et les tests ne changent pas.
 - Le fond etoile est deterministe : deux rendus du meme document donnent le
   meme ciel.
 
-Le graphe 2D, l'arbre et le tableau restent disponibles. L'export PNG/JPEG
-continue de passer par le rendu 2D : il produit la projection de la meme
-disposition, pas une capture de la scene WebGL.
+Le graphe 2D, l'arbre et le tableau restent disponibles. En vue **galaxie**,
+l'export PNG/JPEG lit le canvas WebGL de la scene (`preserveDrawingBuffer`,
+`capture()` exposee par `Graph3D`) : l'image correspond a ce qui est affiche,
+rotations et profondeur comprises. Dans les autres vues, l'export passe toujours
+par le rendu hors ecran 2D, qui produit la projection de la meme disposition.
 
 ## Laboratoire d'evolution
 
@@ -74,15 +76,39 @@ Les blobs sont des spheres instanciees. Leur position est decorative :
 Cette disposition ne simule pas une ecologie spatiale. Elle rend la population
 lisible et permet de voir un phenotype changer de couleur et de taille.
 
+### Mecanismes exposes (passe du 2026-11-30)
+
+Le bloc replie « Mecanismes avances » porte les reglages que le moteur acceptait
+deja sans qu'on puisse les atteindre : dominance de l'heterozygote, derive et
+oscillation de l'optimum (amplitude, periode), espace en grille (colonnes,
+portee, colonne-barriere), carte de liaison (taux de recombinaison) et epistasis
+entre deux locus. Chaque champ porte son infobulle.
+
+Deux pieges ont ete traites explicitement :
+
+- `advancedFrom` **lit le preset courant**. Quatre presets declarent un de ces
+  mecanismes (mouvant : derive ; espace : grille ; speciation : epistasis ;
+  liaison : chromosomes) ; sans cette lecture, un clic sur « Appliquer » les
+  aurait effaces en silence et le preset n'aurait plus montre ce qu'il demontre.
+- Une grille exige au moins deux sous-populations. Cocher « Espace en grille »
+  porte donc `demes` a 2 : sinon le moteur ignore `space` et le reglage serait un
+  leurre (le formulaire l'aurait affiche sans effet).
+
+Le nuage de points croise deux variables de l'historique choisies par deux
+listes, et la scene 3D s'exporte en PNG (bouton « Image PNG », capture du canvas,
+message « Image enregistree »).
+
 ## Limites connues
 
-- Le laboratoire n'expose pas encore `dominance`, `linkage`, `epistasis`,
-  `space`, `optimumDrift`, `optimumAmplitude` ni `optimumPeriod`.
-- La simulation tourne sur le fil principal. Pour plusieurs milliers
-  d'individus, il faudra un Web Worker.
-- L'export de la scene 3D n'est pas branche ; l'export existant reste 2D.
-- Le nuage de points est celui du moteur ; le choix des deux axes n'est pas
-  encore configurable.
+- La simulation tourne sur le fil principal. **Mesures du 2026-11-30** (cette
+  station) : 0,65 ms par generation a 300 individus (selection), 4,19 ms en
+  regime de cline, et 14,23 ms au pire cas que le formulaire autorise
+  (12 sous-populations de 600 individus, 7 200 personnes). Sous le budget de
+  16 ms, un Web Worker n'apporterait rien aujourd'hui ; le seuil est ecrit :
+  au-dela de 16 ms par pas, ou si le formulaire laisse depasser ce pire cas, il
+  faudra un worker.
+- Le laboratoire n'edite pas un optimum par sous-population (seul l'optimum de la
+  premiere est saisissable) ni un tableau de dominance par locus.
 
 ## Verification
 
@@ -90,15 +116,15 @@ lisible et permet de voir un phenotype changer de couleur et de taille.
 |---|---|
 | `node_modules/.bin/tsc --noEmit` | vert |
 | `pnpm build` | vert |
-| Playwright, `/cartographie` Galaxie 3D | canvas WebGL visible, etiquette « Claire » presente, orbite change le rendu |
-| Playwright, `/souche` Laboratoire | canvas visible, 10 champs, generation avance de 18 a 24 |
+| Playwright, `/cartographie` Galaxie 3D | canvas WebGL visible, etiquette « Claire » presente, orbite change le rendu, export PNG telecharge |
+| Playwright, `/souche` Laboratoire | canvas visible, 10 champs de base, 13 quand le bloc avance est replie (les champs existent dans le DOM mais sont caches), 14 avec la liaison, 17 avec l'epistasis, 20 avec la grille, export PNG de la scene, generation qui avance |
 | Mobile 320 px | `scrollWidth = 320` sur les deux surfaces |
-| Chunk 3D | 8,0 Mo brut, 2,82 Mo gzip, charge a la demande |
+| Chunk 3D | 7,96 Mo brut, 2,69 Mo gzip, charge a la demande (imports cibles de drei : 8,0 Mo et 2,82 Mo gzip avant) |
 
 ## Prochaines etapes
 
-1. Exposer dominance, linkage et epistasis dans le formulaire.
-2. Choisir les deux axes du nuage de points.
-3. Deplacer la simulation dans un Web Worker.
-4. Brancher l'export de la scene WebGL.
-5. Reduire le chunk par des imports cibles de drei.
+1. Web Worker : seulement quand une mesure depasse 16 ms par pas (voir Limites).
+2. Reduire le poids du chunk : remplacer `Html` par des sprites quand le nombre
+   d'etiquettes grandit, et passer les liens denses en `InstancedMesh`.
+3. Editer les optimums par sous-population (aujourd'hui un seul champ) et la
+   dominance par locus.
