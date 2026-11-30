@@ -196,7 +196,7 @@ The "I prefer the freedom to move whenever I want" argument deserves scrutiny:
 
 ### The real costs of ownership
 
-Let us be honest: owning is expensive *beyond* the mortgage. These costs are real. But ignoring them, like inflating them to justify renting, are two symmetrical errors.
+Let us be honest: owning is expensive *beyond* the mortgage. But ignoring them, like inflating them to justify renting, are two symmetrical errors.
 
 | Cost | Typical amount (Montreal) | Equivalent rental counterpart |
 |---|---|---|

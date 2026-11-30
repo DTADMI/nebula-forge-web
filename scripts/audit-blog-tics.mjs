@@ -110,7 +110,7 @@ function contentWords(text) {
  * demonstratif et reprend un mot porteur de la phrase precedente. Le script ne corrige rien :
  * il donne la paire a lire, parce que le remede depend du sens (adjectif, relative, fusion).
  */
-export function microPairs(text) {
+export function microPairs(text, {strict = false} = {}) {
   const clean = text.replace(/```[\s\S]*?```/gu, " ").replace(/^\s*\|.*\|\s*$/gmu, " ");
   const sentences = clean
     .split(/(?<=[.!?])\s+/u)
@@ -124,8 +124,14 @@ export function microPairs(text) {
     // Une replique ou une puce n'est pas une micro-conclusion de narration.
     if (/[«»"]/u.test(current) || /^[-*]\s/u.test(current) || /[«»"]/u.test(previous)) continue;
     const before = contentWords(previous);
-    const common = [...contentWords(current)].filter((word) => before.has(word));
-    if (common.length > 0) pairs.push({ previous, current, common: common.slice(0, 4) });
+    const currentWords = contentWords(current);
+    const common = [...currentWords].filter((word) => before.has(word));
+    if (common.length === 0) continue;
+    const fresh = [...currentWords].filter((word) => !before.has(word));
+    // Mode strict : une phrase qui apporte un mot porteur nouveau n'est pas une
+    // micro-conclusion, c'est une antithese, une definition ou un parallelisme.
+    if (strict && fresh.length > 0) continue;
+    pairs.push({ previous, current, common: common.slice(0, 4), fresh });
   }
   return pairs;
 }

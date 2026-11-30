@@ -27,17 +27,28 @@ if (process.argv.includes("--self-test")) {
     "Le coût est réel. Il faut le regarder en face. " +
     "Une phrase normale suit, avec une information.";
   const pairs = microPairs(sample);
+  const strictPairs = microPairs(
+    "Cette mesure est juste. Cette mesure est juste. Ce n'est pas la propriete qu'elles rejettent.",
+    {strict: true},
+  );
   if (pairs.length !== 1 || !pairs[0].current.includes("That history")) {
     console.error(`autotest : ${pairs.length} paire(s), attendu 1 (That history...)`);
     process.exit(1);
   }
-  console.log("autotest : 1/1");
+  if (strictPairs.length !== 1 || !strictPairs[0].current.includes("Cette mesure")) {
+    console.error(`autotest strict : ${strictPairs.length} paire(s), attendu 1 (Cette mesure...)`);
+    process.exit(1);
+  }
+  console.log("autotest : 2/2");
   process.exit(0);
 }
 
 const counts = {};
+const strictCounts = {};
 for (const name of readdirSync(DIR).filter((file) => file.endsWith(".md")).sort()) {
-  counts[name] = microPairs(readFileSync(path.join(DIR, name), "utf8")).length;
+  const text = readFileSync(path.join(DIR, name), "utf8");
+  counts[name] = microPairs(text).length;
+  strictCounts[name] = microPairs(text, {strict: true}).length;
 }
 
 if (process.argv.includes("--write")) {
@@ -60,4 +71,7 @@ if (problems.length > 0) {
   process.exit(1);
 }
 const total = Object.values(counts).reduce((sum, value) => sum + value, 0);
-console.log(`Micro-conclusions : baseline respectee (${total} au total, aucune hausse).`);
+const strictTotal = Object.values(strictCounts).reduce((sum, value) => sum + value, 0);
+console.log(
+  `Micro-conclusions : baseline respectee (${total} paires larges, ${strictTotal} reprises pures, aucune hausse).`,
+);

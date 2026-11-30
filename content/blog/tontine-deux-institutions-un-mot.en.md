@@ -59,7 +59,7 @@ Three limits follow. They must be stated without romanticising the informal.
 
 **The regularity required.** The arrangement assumes the capacity to pay on a fixed date. It therefore excludes irregular incomes, and often the most modest - those for whom it was invented.
 
-**A guarantee that is social, not legal.** What holds the group together is reputation and the fear of exclusion. That is a real guarantee. It fades with mobility: in a stable neighbourhood it works; in a population that moves, it weakens.
+**A guarantee that is social, not legal.** What holds the group together is reputation and the fear of exclusion. It fades with mobility: in a stable neighbourhood it works; in a population that moves, it weakens.
 
 **The absence of any record.** When a participant stops contributing after collecting their turn, or when whoever holds the funds fails to return them, there is no enforceable entry and no remedy. A default then becomes a total loss for everyone, which explains groups' caution and their strict admission criteria.
 
