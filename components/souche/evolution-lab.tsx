@@ -8,11 +8,13 @@ import { useI18n } from "@/lib/i18n";
 import { localizeCharts } from "@/lib/souche/localize";
 import { soucheTranslator } from "@/lib/souche/labels";
 import {
+  CHART_COLORS,
   PRESETS,
   chartsForRun,
   createDefaultFitnessCache,
   createSimulation,
   phenotypeOf,
+  scatterOf,
   stepGeneration,
   type SoucheConfig,
   type SimulationState,
@@ -30,6 +32,35 @@ const EvolutionStage = dynamic(
   },
 );
 
+const HISTORY_VARIABLES = {
+  meanPhenotype: {
+    key: "souche.lab.varMean",
+    get: (stats: SimulationState["history"][number]) => stats.meanPhenotype,
+  },
+  variancePhenotype: {
+    key: "souche.lab.varVariance",
+    get: (stats: SimulationState["history"][number]) => stats.variancePhenotype,
+  },
+  expectedHeterozygosity: {
+    key: "souche.lab.varExpected",
+    get: (stats: SimulationState["history"][number]) => stats.expectedHeterozygosity,
+  },
+  observedHeterozygosity: {
+    key: "souche.lab.varObserved",
+    get: (stats: SimulationState["history"][number]) => stats.observedHeterozygosity,
+  },
+  fst: {
+    key: "souche.lab.varFst",
+    get: (stats: SimulationState["history"][number]) => stats.fst,
+  },
+  fixations: {
+    key: "souche.lab.varFixations",
+    get: (stats: SimulationState["history"][number]) => stats.fixations,
+  },
+} as const;
+
+type HistoryVariable = keyof typeof HISTORY_VARIABLES;
+
 function prewarm(config: SoucheConfig, generations = 18): SimulationState {
   const cache = createDefaultFitnessCache();
   let state = createSimulation(config);
@@ -45,6 +76,7 @@ function NumberField({
   min,
   max,
   step,
+  hint,
   onChange,
 }: {
   label: string;
@@ -52,6 +84,7 @@ function NumberField({
   min?: number;
   max?: number;
   step?: number;
+  hint?: string;
   onChange: (value: number) => void;
 }) {
   return (
@@ -63,6 +96,7 @@ function NumberField({
         min={min}
         max={max}
         step={step}
+        title={hint}
         onChange={(event) => onChange(Number(event.target.value))}
         className="rounded-md border border-border bg-background px-2 py-1.5 text-sm text-foreground"
       />
@@ -78,11 +112,21 @@ export function EvolutionLab() {
   const [state, setState] = useState<SimulationState>(() => prewarm(PRESETS[1]?.config ?? PRESETS[0]!.config));
   const [running, setRunning] = useState(false);
   const [selectedId, setSelectedId] = useState<number | null>(null);
+  const [dominance, setDominance] = useState(0);
+  const [linkageEnabled, setLinkageEnabled] = useState(false);
+  const [recombinationRate, setRecombinationRate] = useState(0.5);
+  const [epistasisEnabled, setEpistasisEnabled] = useState(false);
+  const [epistasisA, setEpistasisA] = useState(0);
+  const [epistasisB, setEpistasisB] = useState(1);
+  const [epistasisPenalty, setEpistasisPenalty] = useState(0.2);
+  const [scatterX, setScatterX] = useState<HistoryVariable>("meanPhenotype");
+  const [scatterY, setScatterY] = useState<HistoryVariable>("variancePhenotype");
   const [visibleCharts, setVisibleCharts] = useState<string[]>([
     "phenotype",
     "variance",
     "heterozygosity",
     "frequencies",
+    "scatter",
   ]);
   const cacheRef = useRef(createDefaultFitnessCache());
 
@@ -99,28 +143,81 @@ export function EvolutionLab() {
     return () => window.clearInterval(timer);
   }, [running, advance]);
 
+  const buildConfig = useCallback(
+    (base: SoucheConfig): SoucheConfig => ({
+      ...base,
+      dominance: dominance === 0 ? undefined : dominance,
+      linkage: linkageEnabled
+        ? {
+            chromosomes: Array.from({ length: base.loci }, (_, index) =>
+              index < Math.ceil(base.loci / 2) ? 0 : 1,
+            ),
+            recombinationRate,
+          }
+        : undefined,
+      epistasis: epistasisEnabled
+        ? [
+            {
+              a: Math.min(epistasisA, base.loci - 1),
+              b: Math.min(epistasisB, base.loci - 1),
+              penalty: epistasisPenalty,
+            },
+          ]
+        : undefined,
+    }),
+    [
+      dominance,
+      linkageEnabled,
+      recombinationRate,
+      epistasisEnabled,
+      epistasisA,
+      epistasisB,
+      epistasisPenalty,
+    ],
+  );
+
+  const restart = useCallback((next: SoucheConfig) => {
+    setRunning(false);
+    setSelectedId(null);
+    cacheRef.current = createDefaultFitnessCache();
+    setConfig(next);
+    setState(prewarm(next));
+  }, []);
+
   const apply = useCallback(
-    (next: SoucheConfig) => {
-      setRunning(false);
-      setSelectedId(null);
-      cacheRef.current = createDefaultFitnessCache();
-      setConfig(next);
-      setState(prewarm(next));
-    },
-    [],
+    (next: SoucheConfig) => restart(buildConfig(next)),
+    [buildConfig, restart],
   );
 
   const choosePreset = (id: string) => {
     const preset = PRESETS.find((entry) => entry.id === id);
     if (!preset) return;
     setPresetId(id);
-    apply({ ...preset.config });
+    setDominance(0);
+    setLinkageEnabled(false);
+    setEpistasisEnabled(false);
+    restart({ ...preset.config, dominance: undefined, linkage: undefined, epistasis: undefined });
   };
 
-  const allCharts = useMemo(
-    () => localizeCharts(chartsForRun(state), soucheTranslator(locale)),
-    [state, locale],
-  );
+  const allCharts = useMemo(() => {
+    const base = chartsForRun(state).filter((chart) => chart.id !== "scatter");
+    const xVariable = HISTORY_VARIABLES[scatterX];
+    const yVariable = HISTORY_VARIABLES[scatterY];
+    const points = state.history.map((stats) => ({
+      x: xVariable.get(stats),
+      y: yVariable.get(stats),
+    }));
+    const scatter = scatterOf(
+      "scatter",
+      t("souche.lab.scatterTitle", { x: t(xVariable.key), y: t(yVariable.key) }),
+      t(xVariable.key),
+      t(yVariable.key),
+      points,
+      CHART_COLORS.phenotype,
+      t("souche.lab.scatterNote"),
+    );
+    return localizeCharts([...base, scatter], soucheTranslator(locale));
+  }, [state, locale, scatterX, scatterY, t]);
   const charts = useMemo(
     () => allCharts.filter((chart) => visibleCharts.includes(chart.id)),
     [allCharts, visibleCharts],
@@ -267,6 +364,75 @@ export function EvolutionLab() {
               step={0.1}
               onChange={(value) => setConfig({ ...config, assortativeMating: value })}
             />
+            <NumberField
+              label={t("souche.lab.dominance")}
+              value={dominance}
+              min={-1}
+              max={1}
+              step={0.05}
+              hint={t("souche.lab.hintDominance")}
+              onChange={setDominance}
+            />
+            {linkageEnabled ? (
+              <NumberField
+                label={t("souche.lab.recombination")}
+                value={recombinationRate}
+                min={0}
+                max={0.5}
+                step={0.01}
+                hint={t("souche.lab.hintRecombination")}
+                onChange={setRecombinationRate}
+              />
+            ) : null}
+            {epistasisEnabled ? (
+              <>
+                <NumberField
+                  label={t("souche.lab.locusA")}
+                  value={epistasisA}
+                  min={0}
+                  max={Math.max(0, config.loci - 1)}
+                  step={1}
+                  hint={t("souche.lab.hintLocusA")}
+                  onChange={setEpistasisA}
+                />
+                <NumberField
+                  label={t("souche.lab.locusB")}
+                  value={epistasisB}
+                  min={0}
+                  max={Math.max(0, config.loci - 1)}
+                  step={1}
+                  hint={t("souche.lab.hintLocusB")}
+                  onChange={setEpistasisB}
+                />
+                <NumberField
+                  label={t("souche.lab.penalty")}
+                  value={epistasisPenalty}
+                  min={0}
+                  max={0.9}
+                  step={0.05}
+                  hint={t("souche.lab.hintPenalty")}
+                  onChange={setEpistasisPenalty}
+                />
+              </>
+            ) : null}
+          </div>
+          <div className="mt-2 flex flex-wrap gap-3 text-xs">
+            <label className="flex items-center gap-1.5" title={t("souche.lab.hintLinkage")}>
+              <input
+                type="checkbox"
+                checked={linkageEnabled}
+                onChange={(event) => setLinkageEnabled(event.target.checked)}
+              />
+              {t("souche.lab.linkage")}
+            </label>
+            <label className="flex items-center gap-1.5" title={t("souche.lab.hintEpistasis")}>
+              <input
+                type="checkbox"
+                checked={epistasisEnabled}
+                onChange={(event) => setEpistasisEnabled(event.target.checked)}
+              />
+              {t("souche.lab.epistasis")}
+            </label>
           </div>
           <button
             type="button"
@@ -286,6 +452,38 @@ export function EvolutionLab() {
 
       <div className="min-h-0 flex-1 overflow-y-auto">
         <p className="mb-2 text-sm font-semibold">{t("souche.lab.charts")}</p>
+        <div className="mb-2 flex flex-wrap items-end gap-2 text-xs">
+          <label className="flex flex-col gap-1">
+            <span className="text-muted-foreground">X</span>
+            <select
+              value={scatterX}
+              title={t("souche.lab.hintScatter")}
+              onChange={(event) => setScatterX(event.target.value as HistoryVariable)}
+              className="rounded-md border border-border bg-background px-2 py-1.5 text-sm text-foreground"
+            >
+              {Object.entries(HISTORY_VARIABLES).map(([id, variable]) => (
+                <option key={id} value={id}>
+                  {t(variable.key)}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label className="flex flex-col gap-1">
+            <span className="text-muted-foreground">Y</span>
+            <select
+              value={scatterY}
+              title={t("souche.lab.hintScatter")}
+              onChange={(event) => setScatterY(event.target.value as HistoryVariable)}
+              className="rounded-md border border-border bg-background px-2 py-1.5 text-sm text-foreground"
+            >
+              {Object.entries(HISTORY_VARIABLES).map(([id, variable]) => (
+                <option key={id} value={id}>
+                  {t(variable.key)}
+                </option>
+              ))}
+            </select>
+          </label>
+        </div>
         <div className="mb-2 flex flex-wrap gap-1">
           {allCharts.map((chart) => {
             const active = visibleCharts.includes(chart.id);

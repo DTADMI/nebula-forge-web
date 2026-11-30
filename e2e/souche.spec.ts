@@ -133,7 +133,11 @@ test("le laboratoire expose ses parametres et fait avancer un run", async ({ pag
   await page.getByRole("button", { name: "Laboratoire" }).click();
 
   await expect(page.getByText("Paramètres", { exact: true })).toBeVisible();
-  await expect(page.locator("input[type=number]")).toHaveCount(10);
+  await expect(page.locator("input[type=number]")).toHaveCount(11);
+  await page.getByLabel("Liaison génétique").check();
+  await expect(page.locator("input[type=number]")).toHaveCount(12);
+  await page.getByLabel("Épistasis").check();
+  await expect(page.locator("input[type=number]")).toHaveCount(15);
   const status = page.getByRole("status").first();
   await expect(status).toContainText("Génération");
 
