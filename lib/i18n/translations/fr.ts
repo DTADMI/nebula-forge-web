@@ -1338,7 +1338,7 @@ const fr: Translations = {
     privacy: "Tout se calcule dans votre navigateur. Aucun compte, aucun envoi, aucune mesure.",
     tabsLabel: "Mécanismes",
     tabs: {
-      colony: "Le Semis",
+      colony: "Le Semis (animation)",
       selection: "Sélection et dérive",
       food: "Nourriture et énergie",
       ecology: "Écologie",
@@ -1523,8 +1523,10 @@ const fr: Translations = {
     zoomIn: "Zoom avant (molette)",
     zoomOut: "Zoom arrière (molette)",
     resetView: "Réinitialiser la vue",
+    orbitMode: "Tourner la galaxie",
+    panMode: "Déplacer la vue",
     hintGraph: "Glissez pour déplacer, molette pour zoomer",
-    hintGalaxy: "Glissez pour déplacer, Maj+glisser pour tourner, molette pour zoomer",
+    hintGalaxy: "Glissez pour tourner, Maj+glisser pour déplacer, molette pour zoomer",
     keyboardHint:
       "Tout se fait aussi sans souris : les boutons sont des onglets et des bascules, et chaque champ dit ce qu'il attend dans son infobulle.",
     importTitle: "Importer une cartographie",

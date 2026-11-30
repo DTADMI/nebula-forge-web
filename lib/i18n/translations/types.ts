@@ -1445,6 +1445,8 @@ export interface CartographieTranslations {
   zoomIn: string;
   zoomOut: string;
   resetView: string;
+  orbitMode: string;
+  panMode: string;
   hintGraph: string;
   hintGalaxy: string;
   keyboardHint: string;

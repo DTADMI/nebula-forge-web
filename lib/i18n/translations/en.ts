@@ -1325,7 +1325,7 @@ const en: Translations = {
     privacy: "Everything runs in your browser. No account, no upload, no tracking.",
     tabsLabel: "Mechanisms",
     tabs: {
-      colony: "The Seedbed",
+      colony: "The Seedbed (animation)",
       selection: "Selection and drift",
       food: "Food and energy",
       ecology: "Ecology",
@@ -1510,8 +1510,10 @@ const en: Translations = {
     zoomIn: "Zoom in (mouse wheel)",
     zoomOut: "Zoom out (mouse wheel)",
     resetView: "Reset view",
+    orbitMode: "Orbit the galaxy",
+    panMode: "Pan the view",
     hintGraph: "Drag to move, wheel to zoom",
-    hintGalaxy: "Drag to move, Shift+drag to rotate, wheel to zoom",
+    hintGalaxy: "Drag to orbit, Shift+drag to pan, wheel to zoom",
     keyboardHint:
       "Everything here works without a mouse: the buttons are tabs and toggles, and each field says what it expects in its tooltip.",
     importTitle: "Import a map",

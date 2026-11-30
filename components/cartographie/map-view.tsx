@@ -1,7 +1,7 @@
 "use client";
 
 import { forwardRef, useCallback, useEffect, useImperativeHandle, useMemo, useRef, useState } from "react";
-import { Crosshair, Eye, EyeOff, HelpCircle, Move, RotateCcw, ZoomIn, ZoomOut } from "lucide-react";
+import { Crosshair, Eye, EyeOff, HelpCircle, Move, Orbit, RotateCcw, ZoomIn, ZoomOut } from "lucide-react";
 
 import { useI18n } from "@/lib/i18n";
 import { fitView, project, screenDeltaToWorld, type Positions, type Rotation } from "@/lib/cartographie/layout";
@@ -109,6 +109,7 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
   // document arrive donc centre, et le premier glissement reprend la main.
   const [cameraOverride, setCameraOverride] = useState<{ x: number; y: number } | null>(null);
   const [helpOpen, setHelpOpen] = useState(false);
+  const [orbitMode, setOrbitMode] = useState(mode === "galaxy");
   const [reducedMotion, setReducedMotion] = useState(false);
   const dragRef = useRef<DragState | null>(null);
   const pointersRef = useRef(new Map<number, { x: number; y: number }>());
@@ -276,7 +277,7 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
 
       const kind: DragState["kind"] = nodeId
         ? "node"
-        : mode === "galaxy" && (event.shiftKey || event.button === 2)
+        : mode === "galaxy" && (orbitMode ? !event.shiftKey : event.shiftKey || event.button === 2)
           ? "rotate"
           : "pan";
 
@@ -508,6 +509,14 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
         <IconButton label={t("cartographie.resetView")} onClick={reset}>
           <RotateCcw className="h-4 w-4" aria-hidden="true" />
         </IconButton>
+        {mode === "galaxy" ? (
+          <TextButton
+            label={orbitMode ? t("cartographie.panMode") : t("cartographie.orbitMode")}
+            pressed={orbitMode}
+            onClick={() => setOrbitMode((value) => !value)}
+            icon={<Orbit className="h-4 w-4" aria-hidden="true" />}
+          />
+        ) : null}
         <TextButton
           label={t("cartographie.toggleLabels")}
           pressed={settings.showLabels}
