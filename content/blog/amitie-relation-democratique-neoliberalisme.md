@@ -23,7 +23,7 @@ La solitude tue autant que 15 cigarettes par jour, c'est la conclusion de la plu
 
 Pensez à la dernière fois que vous avez passé une soirée entière avec quelqu'un sans regarder votre téléphone. Difficile de s'en souvenir ? Vous n'êtes pas seul, et ce n'est pas un problème de volonté.
 
-Ce n'est pas un hasard. L'amitié, la plus volontaire, la plus égalitaire, la plus démocratique des relations humaines, est précisément celle que le néolibéralisme détruit. Cette note, qui complète nos textes sur [l'amour au prix du marché](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques) et [la non-monogamie éthique](/blog/non-monogamie-ethique-polyamour-anarchie-relationnelle), explique pourquoi, et comment la reprendre.
+Ce n'est pas un hasard : l'amitié, la plus volontaire, la plus égalitaire, la plus démocratique des relations humaines, est précisément celle que le néolibéralisme détruit. Cette note, qui complète nos textes sur [l'amour au prix du marché](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques) et [la non-monogamie éthique](/blog/non-monogamie-ethique-polyamour-anarchie-relationnelle), explique pourquoi, et comment la reprendre.
 
 ## Pourquoi l'amitié est la relation la plus démocratique
 
@@ -51,7 +51,7 @@ Le couple bénéficie de droits que l'amitié n'a jamais eus : héritage, fiscal
 
 L'ami n'a aucun statut légal. Si votre meilleur ami tombe gravement malade, vous n'avez, par défaut, aucun droit de le voir ni de décider pour lui. La famille, elle, si, même si vous ne lui parlez plus depuis vingt ans.
 
-Ce déclassement n'est pas innocent. Il sert une économie qui a besoin du couple comme unité de consommation, de logement et de soin. Dévaloriser l'amitié, c'est forcer tout le monde à se rabattre sur le couple, et à en dépendre.
+Ce déclassement n'est pas innocent : il sert une économie qui a besoin du couple comme unité de consommation, de logement et de soin. Dévaloriser l'amitié, c'est forcer tout le monde à se rabattre sur le couple, et à en dépendre.
 
 > **Approfondir : l'amatonormativité, un concept récent**
 >

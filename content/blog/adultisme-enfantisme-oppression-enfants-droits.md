@@ -42,7 +42,7 @@ L'enfantisme, childism, c'est le préjugé qui sous-tend ce pouvoir : la croyanc
 
 ## Une oppression structurelle, pas une anecdote
 
-L'adultisme n'est pas un détail. C'est une structure, qui traverse tout.
+L'adultisme n'est pas un détail : c'est une structure qui traverse tout.
 
 Le corps, d'abord : l'enfant ne décide pas de son corps. La violence éducative, la fessée, la gifle, l'humiliation, est légale et banalisée (voir [notre note sur les violences](/blog/violence-feminicides-excision-enfants-hommes-fatalite)). La circoncision et la mutilation sont imposées sans consentement.
 
@@ -65,7 +65,7 @@ Et comme toute oppression, elle est invisible pour les dominants : les adultes n
 
 L'enfance comme âge distinct, protégé, est une invention récente (Neil Postman l'a montré). Pendant des siècles, l'enfant était une propriété, une main-d'œuvre, une monnaie d'échange. L'exemple le plus cru est industriel et colonial : dans l'Inde sous colonisation britannique, au XIXe siècle, les filatures de jute et de coton embauchaient des enfants dès l'âge de sept ans pour jusqu'à neuf heures par jour, et la première loi qui encadra ce travail, l'Indian Factories Act de 1881, fixa simplement un plancher à sept ans et un plafond à neuf heures. Ce n'était pas une protection de l'enfance : c'était un réglage du travail enfantin, décidé par l'État colonial, les industriels anglo-écossais et le prix d'une main-d'œuvre bon marché. Ellen Key a rêvé, en 1900, d'un siècle de l'enfant, un siècle où l'enfant serait enfin reconnu. La Convention internationale des droits de l'enfant, en 1989, est le traité le plus ratifié au monde, et pourtant, les droits qu'elle proclame restent largement décoratifs : l'enfant a le droit d'être protégé, mais pas celui de décider.
 
-La protection sans participation, c'est le paternalisme : on protège l'enfant comme un objet, pas comme une personne. C'est l'adultisme, en habit de bienveillance.
+La protection sans participation, c'est le paternalisme : on protège l'enfant comme un objet, pas comme une personne, ce qui est l'adultisme en habit de bienveillance.
 
 > **Approfondir : le vote des enfants, comment ça marcherait**
 >

@@ -43,7 +43,7 @@ Cette confusion a un cousin direct, que nous avons déjà analysé ailleurs : l'
 
 > **Approfondir : pourquoi le sombre nous paraît profond**
 >
-> Il y a une raison cognitive simple. Un personnage sombre produit plus d'**explications** à chercher : pourquoi est-il comme ça ? Que cache-t-il ? La curiosité morale (Wylie et Gantman, 2023) est satisfaite par cette énigme, et cette satisfaction se confond facilement avec de la profondeur. À l'inverse, un personnage franchement bon offre peu d'énigme, et la philosophe Susan Wolf a montré dès 1982 que la bonté morale sans faille nous paraît presque **ennuyeuse**, voire suspecte. Le piège n'est donc pas d'aimer les personnages sombres : c'est de prendre le plaisir de l'énigme pour une preuve de vérité morale. On peut trouver un personnage intéressant et le trouver détestable. Les deux tiennent ensemble.
+> Il y a une raison cognitive simple. Un personnage sombre produit plus d'**explications** à chercher : pourquoi est-il comme ça ? Que cache-t-il ? La curiosité morale (Wylie et Gantman, 2023) est satisfaite par cette énigme, et cette satisfaction se confond facilement avec de la profondeur. À l'inverse, un personnage franchement bon offre peu d'énigme, et la philosophe Susan Wolf a montré dès 1982 que la bonté morale sans faille nous paraît presque **ennuyeuse**, voire suspecte. Le piège n'est donc pas d'aimer les personnages sombres : c'est de prendre le plaisir de l'énigme pour une preuve de vérité morale. On peut trouver un personnage intéressant et le trouver détestable : les deux tiennent ensemble.
 >
 > - Susan Wolf, « Moral Saints », *The Journal of Philosophy*, vol. 79, n° 8, 1982, p. 419-439.
 > - Wylie et Gantman, *Scientific Reports*, vol. 13, 2023, DOI 10.1038/s41598-023-30312-9.
@@ -112,7 +112,7 @@ Rogue et Végéta ne sont pas des exceptions. Ils appartiennent à une famille n
 | Catra | *She-Ra* | Tentatives de destruction, trahisons | Restitution, confiance regagnée lentement | Réparation exigeante et crédible |
 | Zuko | *Avatar* | Traque, trahisons | Il perd tout, s'excuse, répare, n'est pas cru tout de suite | Le modèle de la vraie réparation |
 
-Ce tableau dit l'essentiel. **Endeavor, Catra et Zuko** sont intéressants parce que leur récit refuse la facilité : l'expiation y est longue, coûteuse, et **le pardon n'est jamais garanti**. Endeavor, dans *My Hero Academia*, perd son statut de héros et sa famille ne lui pardonne pas ; la série le montre en train de **payer**, pas d'être absous. (Horikoshi, 2014-) Zuko, dans *Avatar*, commence par tout perdre, puis s'excuse et agit - et les héros continuent de se méfier de lui pendant des épisodes. C'est précisément ce qui rend la réparation crédible.
+Ce tableau dit l'essentiel : **Endeavor, Catra et Zuko** sont intéressants parce que leur récit refuse la facilité : l'expiation y est longue, coûteuse, et **le pardon n'est jamais garanti**. Endeavor, dans *My Hero Academia*, perd son statut de héros et sa famille ne lui pardonne pas ; la série le montre en train de **payer**, pas d'être absous. (Horikoshi, 2014-) Zuko, dans *Avatar*, commence par tout perdre, puis s'excuse et agit - et les héros continuent de se méfier de lui pendant des épisodes. C'est précisément ce qui rend la réparation crédible.
 
 À l'inverse, **Kylo Ren** concentre tous les défauts : un passé de meurtres de masse, un basculement déclenché par un geste affectif, et un pardon immédiat. Le récit veut l'émotion du rachat sans en payer le prix.
 

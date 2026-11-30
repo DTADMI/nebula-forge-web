@@ -19,7 +19,7 @@ Les faits, eux, sont plus compliqués. L'aide est **payée** par des États, **d
 
 L'essentiel du financement vient des budgets publics des pays riches ([Wikipédia, aide publique au développement](https://en.wikipedia.org/wiki/Official_development_assistance)). Or une partie de cette aide est **liée** : elle doit être dépensée en biens et services du pays donateur ([Wikipédia, aide liée](https://en.wikipedia.org/wiki/Tied_aid)).
 
-L'effet est double. D'abord un **surcoût** : la personne aidée paie le prix du fournisseur imposé, souvent plus élevé que celui du marché local. Ensuite un **retour économique** : une part de l'aide revient à l'industrie du pays donateur, ce qui rend l'effort budgétaire plus acceptable politiquement - et brouille la frontière entre solidarité et subvention à l'exportation.
+L'effet est double : d'abord un **surcoût** : la personne aidée paie le prix du fournisseur imposé, souvent plus élevé que celui du marché local. Ensuite un **retour économique** : une part de l'aide revient à l'industrie du pays donateur, ce qui rend l'effort budgétaire plus acceptable politiquement - et brouille la frontière entre solidarité et subvention à l'exportation.
 
 Le débat sur l'efficacité de l'aide porte largement sur ce point, et il se mesure : la part liée, la part déliée, la part qui atteint réellement les personnes ([Wikipédia, efficacité de l'aide](https://en.wikipedia.org/wiki/Aid_effectiveness)).
 
@@ -29,7 +29,7 @@ Les acteurs opérationnels sont des organisations : agences des Nations Unies, c
 
 Pour atteindre les personnes, il faut négocier avec ceux qui contrôlent la route, le port ou le quartier. Cette négociation a un coût, parfois financier, souvent en nature. L'argent versé pour passer alimente l'économie d'un groupe armé. C'est le **dilemme humanitaire** classique : payer pour accéder, ou refuser et ne pas accéder.
 
-Ce n'est pas un détail marginal. Il explique une part des critiques adressées à l'aide : dans les zones de conflit, l'assistance peut financer, sans le vouloir, ce qu'elle prétend soulager. Les organisations répondent par des règles d'engagement, des audits, et parfois par le retrait - un choix qui a lui aussi un coût humain.
+Ce n'est pas un détail marginal : il explique une part des critiques adressées à l'aide : dans les zones de conflit, l'assistance peut financer, sans le vouloir, ce qu'elle prétend soulager. Les organisations répondent par des règles d'engagement, des audits, et parfois par le retrait - un choix qui a lui aussi un coût humain.
 
 ## 3. Le camp, une institution durable
 
