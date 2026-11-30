@@ -1,5 +1,6 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import { useCallback, useDeferredValue, useMemo, useRef, useState } from "react";
 import { useTheme } from "next-themes";
 import {
@@ -24,7 +25,6 @@ import {
   FiltersPanel,
   HelpList,
   LegendList,
-  PanelSection,
   SearchField,
   SliderField,
   StatsBar,
@@ -60,6 +60,18 @@ import { PEOPLE_AGGREGATE } from "@/lib/cartographie/limits";
 import { SLIDER_BOUNDS } from "@/lib/cartographie/settings";
 
 type ViewMode = "graph" | "galaxy" | "tree" | "table";
+
+const Graph3D = dynamic(
+  () => import("@/components/cartographie/graph-3d").then((mod) => mod.Graph3D),
+  {
+    ssr: false,
+    loading: () => (
+      <div className="flex h-full min-h-[260px] items-center justify-center rounded-xl border border-border bg-card">
+        <div className="h-8 w-8 animate-spin rounded-full border-b-2 border-primary" />
+      </div>
+    ),
+  },
+);
 type Tab = "views" | "import" | "edit" | "source";
 type SheetTab = "details" | "settings" | "filters" | "legend" | "help";
 
@@ -555,7 +567,7 @@ export function CartographieClient() {
               </p>
             ) : null}
 
-            {view === "graph" || view === "galaxy" ? (
+            {view === "graph" ? (
               <MapView
                 key={view}
                 ref={mapRef}
@@ -563,7 +575,7 @@ export function CartographieClient() {
                 people={mapDocument.people}
                 relations={mapDocument.relations}
                 positions={positions}
-                mode={view}
+                mode="graph"
                 settings={settings}
                 selectedId={selectedId}
                 selectedRelation={selectedRelation}
@@ -582,9 +594,19 @@ export function CartographieClient() {
                 onToggleLabels={() => patchSettings({ showLabels: !settings.showLabels })}
                 onToggleLegend={() => patchSettings({ showLegend: !settings.showLegend })}
                 onTogglePlacement={() => setPlacement((value) => !value)}
-                onToggleMode={() => setView(view === "galaxy" ? "graph" : "galaxy")}
+                onToggleMode={() => setView("galaxy")}
                 onHideSelected={() => selectedId && hidePerson(selectedId)}
                 onZoomChange={(value) => setZoomPercent(Math.round(value * 100))}
+              />
+            ) : null}
+
+            {view === "galaxy" ? (
+              <Graph3D
+                document={mapDocument}
+                positions={positions}
+                settings={settings}
+                selectedId={selectedId}
+                onSelect={selectPerson}
               />
             ) : null}
 

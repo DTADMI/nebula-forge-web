@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 import { ChartCanvas } from "@/components/souche/chart-canvas";
 import { ColonyStage } from "@/components/souche/colony-stage";
+import { EvolutionLab } from "@/components/souche/evolution-lab";
 import { useI18n } from "@/lib/i18n";
 import { localizeCharts } from "@/lib/souche/localize";
 import { soucheTranslator } from "@/lib/souche/labels";
@@ -42,7 +43,7 @@ import {
  * produit complet, dans son depot. Ici, la vitrine montre et renvoie au produit (lien en
  * bas de panneau), pour ne pas entretenir deux interfaces concurrentes.
  */
-type Mechanism = "selection" | "food" | "ecology" | "epidemic" | "colony";
+type Mechanism = "selection" | "food" | "ecology" | "epidemic" | "colony" | "lab";
 
 const FOOD_CONFIG: ForageConfig = {
   seed: 5,
@@ -110,7 +111,7 @@ export function SimulatorPanel() {
   });
 
   const advance = useCallback(() => {
-    if (mechanism === "colony") return;
+    if (mechanism === "colony" || mechanism === "lab") return;
     if (mechanism === "selection") {
       setSelection((previous) =>
         previous.individuals.length === 0 ? previous : stepGeneration(previous, { cache: cacheRef.current })
@@ -145,7 +146,7 @@ export function SimulatorPanel() {
 
   const reset = useCallback(() => {
     setRunning(false);
-    if (mechanism === "colony") return;
+    if (mechanism === "colony" || mechanism === "lab") return;
     cacheRef.current = createDefaultFitnessCache();
     if (mechanism === "selection") {
       const cache = createDefaultFitnessCache();
@@ -168,7 +169,7 @@ export function SimulatorPanel() {
   }, [mechanism]);
 
   const rawCharts: ChartSpec[] = useMemo(() => {
-    if (mechanism === "colony") return [];
+    if (mechanism === "colony" || mechanism === "lab") return [];
     if (mechanism === "selection") return chartsForRun(selection);
     if (mechanism === "food") return forageCharts(food);
     if (mechanism === "ecology") return lvCharts(ecology);
@@ -193,7 +194,7 @@ export function SimulatorPanel() {
   );
 
   const status =
-    mechanism === "colony"
+    mechanism === "colony" || mechanism === "lab"
       ? ""
       : mechanism === "selection"
       ? t("souche.status.generation", { generation: String(selection.generation) }) +
@@ -215,6 +216,7 @@ export function SimulatorPanel() {
 
   const tabs: Array<{ id: Mechanism; label: string }> = [
     { id: "colony", label: t("souche.tabs.colony") },
+    { id: "lab", label: t("souche.tabs.lab") },
     { id: "selection", label: t("souche.tabs.selection") },
     { id: "food", label: t("souche.tabs.food") },
     { id: "ecology", label: t("souche.tabs.ecology") },
@@ -276,6 +278,8 @@ export function SimulatorPanel() {
 
       {mechanism === "colony" ? (
         <ColonyStage />
+      ) : mechanism === "lab" ? (
+        <EvolutionLab />
       ) : (
         <>
       <div className="flex flex-wrap items-center gap-2 rounded-lg border border-border bg-card px-2 py-2">

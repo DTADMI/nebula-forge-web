@@ -1279,7 +1279,7 @@ export interface SoucheTranslations {
   subtitle: string;
   privacy: string;
   tabsLabel: string;
-  tabs: { colony: string; selection: string; food: string; ecology: string; epidemic: string };
+  tabs: { colony: string; lab: string; selection: string; food: string; ecology: string; epidemic: string };
   controls: { play: string; pause: string; step: string; reset: string; scenario: string; scenarioHint: string };
   status: {
     generation: string;
@@ -1288,6 +1288,29 @@ export interface SoucheTranslations {
     infected: string;
     step: string;
     counts: string;
+  };
+  lab: {
+    preset: string;
+    generation: string;
+    population: string;
+    parameters: string;
+    seed: string;
+    demes: string;
+    individuals: string;
+    loci: string;
+    mutation: string;
+    effect: string;
+    selection: string;
+    optimum: string;
+    migration: string;
+    assortative: string;
+    apply: string;
+    selected: string;
+    deme: string;
+    phenotype: string;
+    charts: string;
+    noCharts: string;
+    hint3d: string;
   };
   notice: string;
   colony: {
@@ -1449,6 +1472,7 @@ export interface CartographieTranslations {
   panMode: string;
   hintGraph: string;
   hintGalaxy: string;
+  hint3d: string;
   keyboardHint: string;
   importTitle: string;
   importHint: string;

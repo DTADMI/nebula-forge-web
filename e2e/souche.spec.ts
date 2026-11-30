@@ -127,3 +127,17 @@ test("la version anglaise est bien anglaise", async ({ page, context }) => {
   await expect(page.getByRole("button", { name: "Play" })).toBeVisible();
   await expect(page.locator("figure figcaption span").first()).toContainText("Mean phenotype");
 });
+
+test("le laboratoire expose ses parametres et fait avancer un run", async ({ page }) => {
+  await page.goto("/souche");
+  await page.getByRole("button", { name: "Laboratoire" }).click();
+
+  await expect(page.getByText("Paramètres", { exact: true })).toBeVisible();
+  await expect(page.locator("input[type=number]")).toHaveCount(10);
+  const status = page.getByRole("status").first();
+  await expect(status).toContainText("Génération");
+
+  const before = await status.innerText();
+  await page.getByRole("button", { name: "Lecture" }).first().click();
+  await expect.poll(async () => status.innerText(), { timeout: 5000 }).not.toBe(before);
+});

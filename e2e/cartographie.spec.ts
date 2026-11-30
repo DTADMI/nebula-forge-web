@@ -198,3 +198,12 @@ test("a 320 px, rien ne deborde et les panneaux restent joignables", async ({ pa
   await page.getByRole("button", { name: "Fermer les panneaux" }).click();
   await expect(page.getByRole("dialog", { name: "Panneaux de la carte" })).toBeHidden();
 });
+
+test("la galaxie 3D monte une scene WebGL et garde les etiquettes", async ({ page }) => {
+  await page.goto("/cartographie");
+  await page.getByRole("button", { name: "Galaxie 3D" }).click();
+
+  await expect(page.locator("canvas").first()).toBeVisible();
+  await expect(page.getByText("Claire", { exact: true })).toBeVisible();
+  await expect(page.getByText(/Glissez pour tourner/)).toBeVisible();
+});

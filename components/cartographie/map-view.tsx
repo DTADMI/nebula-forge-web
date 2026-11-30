@@ -291,7 +291,7 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
       };
       event.currentTarget.setPointerCapture(event.pointerId);
     },
-    [hitInput, mode, placement, toCanvasPoint]
+    [hitInput, mode, orbitMode, placement, toCanvasPoint]
   );
 
   const handlePointerMove = useCallback(
