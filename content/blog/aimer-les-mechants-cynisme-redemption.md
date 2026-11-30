@@ -240,7 +240,7 @@ Ce que nous affirmons, en revanche, est simple. Un récit n'est pas responsable 
 
 > Un personnage n'est pas jugé sur son meilleur moment, mais sur ce qu'il fait de la connaissance de son mal.
 
-La prochaine fois qu'on vous dira qu'un abuseur fictif « est compliqué », demandez : compliqué pour qui ? Pour lui, ou pour ceux qu'il a fait souffrir ? La réponse dit presque tout.
+La prochaine fois qu'on vous dira qu'un abuseur fictif « est compliqué », demandez : compliqué pour qui ? Pour lui, ou pour ceux qu'il a fait souffrir ? La réponse dit presque tout : elle nomme qui paie.
 
 ## Explorez dans le simulateur
 

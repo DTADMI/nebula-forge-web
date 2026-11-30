@@ -2,7 +2,7 @@ Loneliness kills as much as 15 cigarettes a day, concludes the largest meta-anal
 
 Think of the last time you spent an entire evening with someone without looking at your phone. Hard to remember? You are not alone, and it is not a matter of willpower.
 
-It is not a coincidence. Friendship, the most voluntary, most egalitarian, most democratic of human relationships, is precisely the one neoliberalism destroys. This note, which complements our texts on [love at market price](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques) and [ethical non-monogamy](/blog/non-monogamie-ethique-polyamour-anarchie-relationnelle), explains why, and how to take it back.
+It is not a coincidence: friendship, the most voluntary, most egalitarian, most democratic of human relationships, is precisely the one neoliberalism destroys. This note, which complements our texts on [love at market price](/blog/amour-prix-marche-neoliberalisme-relations-intimes-echanges-economiques) and [ethical non-monogamy](/blog/non-monogamie-ethique-polyamour-anarchie-relationnelle), explains why, and how to take it back.
 
 ## Why friendship is the most democratic relationship
 
