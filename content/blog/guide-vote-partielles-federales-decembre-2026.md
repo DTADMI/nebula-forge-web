@@ -155,7 +155,7 @@ Nous recommandons le NPD ; cette recommandation a des limites qu'il faut nommer.
 
 **La deuxième est l'impuissance relative.** Un siège du NPD ne vote pas le budget. Il déplace le débat, il coûte politiquement ; il prépare l'alternance. Ce sont des effets réels ; ils ne valent pas une majorité.
 
-**La troisième est la dispersion du vote progressiste.** Le NPD, les Verts et le Bloc ne forment pas un bloc ; leurs désaccords sont réels, et ils ne portent pas le même projet : le NPD et les Verts sont de gauche, le Bloc est un parti souverainiste de centre. Recommander le NPD ne dispense pas de tenir compte du Bloc là où il est le seul rempart contre la droite.
+**La troisième est la dispersion du vote progressiste.** Le NPD et les Verts ne forment pas un bloc ; leurs désaccords sont réels. Recommander le NPD ne dispense pas de considérer les autres voix progressistes là où elles comptent.
 
 **La quatrième est notre propre position.** Ce site a des axes assumés : matérialiste, décolonial, antiraciste, anti-carcéral, féministe. Notre recommandation en porte la marque ; un lecteur qui ne partage pas ces axes doit le savoir.
 
