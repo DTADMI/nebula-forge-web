@@ -111,7 +111,7 @@ Les autres formations, y compris les partis marginaux, n'ont pas de chances sér
 
 **Laurier–Sainte-Marie.** Le terrain est progressiste ; la lutte se joue entre le PLC, le NPD et le Bloc, avec un vote vert possible. Un vote NPD envoie un message sur le logement et les services ; un vote libéral approuve le bilan ; un vote bloquiste renforce une voix québécoise d'opposition.
 
-**Rosemont–La Petite-Patrie.** Le terrain est populaire ; la lutte se joue entre le NPD et le Bloc, avec un PLC qui peut prendre des voix de centre gauche. Le calcul du vote utile y est souvent présenté comme central. Nous le refusons ; nous expliquons pourquoi dans [une note dédiée](/blog/voter-pour-ses-idees-pas-vote-utile) : voter pour ce qu'on croit est ce qui donne du poids à une idée ; un vote qui ne gagne pas n'est pas un vote perdu.
+**Rosemont–La Petite-Patrie.** Le terrain est populaire ; la lutte se joue entre le NPD et le Bloc, avec un PLC qui peut prendre des voix de centre. Le calcul du vote utile y est souvent présenté comme central. Nous le refusons ; nous expliquons pourquoi dans [une note dédiée](/blog/voter-pour-ses-idees-pas-vote-utile) : voter pour ce qu'on croit est ce qui donne du poids à une idée ; un vote qui ne gagne pas n'est pas un vote perdu.
 
 **Saint-Hyacinthe–Bagot–Acton.** Le terrain est agricole et industriel ; la lutte se joue entre le Bloc, le PLC et le PCC. La loi C-30 y est un enjeu direct ; le vote peut sanctionner un gouvernement qui a autorisé des pesticides jugés risqués.
 
@@ -155,7 +155,7 @@ Nous recommandons le NPD ; cette recommandation a des limites qu'il faut nommer.
 
 **La deuxième est l'impuissance relative.** Un siège du NPD ne vote pas le budget. Il déplace le débat, il coûte politiquement ; il prépare l'alternance. Ce sont des effets réels ; ils ne valent pas une majorité.
 
-**La troisième est la division de la gauche.** Le NPD, le Bloc et les Verts ne sont pas un bloc ; leurs désaccords sont réels. Recommander le NPD ne dispense pas de tenir compte du Bloc là où il est le seul rempart contre la droite.
+**La troisième est la dispersion du vote progressiste.** Le NPD, les Verts et le Bloc ne forment pas un bloc ; leurs désaccords sont réels, et ils ne portent pas le même projet : le NPD et les Verts sont de gauche, le Bloc est un parti souverainiste de centre. Recommander le NPD ne dispense pas de tenir compte du Bloc là où il est le seul rempart contre la droite.
 
 **La quatrième est notre propre position.** Ce site a des axes assumés : matérialiste, décolonial, antiraciste, anti-carcéral, féministe. Notre recommandation en porte la marque ; un lecteur qui ne partage pas ces axes doit le savoir.
 

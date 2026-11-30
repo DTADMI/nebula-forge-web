@@ -47,7 +47,7 @@ Add what the right does not say, which is the real subject: **it has no answer t
 
 ## What the left proposes, and what it would change
 
-The radical left, federally, is not a party: it is a set of positions carried by the NDP, by the Bloc québécois on specific files, and by the Greens on others, with real disagreements that should be named rather than hidden.
+The radical left, federally, is not a party: it is a set of positions carried by the NDP on specific files, by the Greens on others, and by social organisations, with real disagreements that should be named rather than hidden.
 
 What they share, and what is verifiable in the texts: repeal or rewrite C-39, restore an independent scientific mechanism for pesticides, abandon the airport privatisation; a budget that does not reduce federal staffing.
 

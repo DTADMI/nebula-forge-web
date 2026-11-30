@@ -154,7 +154,7 @@ We recommend the NDP; that recommendation has limits that must be named.
 
 **The second is relative powerlessness.** An NDP seat does not vote the budget. It shifts the debate, it costs politically; it prepares alternation. These are real effects; they are not worth a majority.
 
-**The third is the division of the left.** The NDP, the Bloc and the Greens are not a bloc; their disagreements are real. Recommending the NDP does not dispense with considering the Bloc where it is the only bulwark against the right.
+**The third is the scattering of the progressive vote.** The NDP, the Greens and the Bloc do not form a bloc; their disagreements are real, and they do not carry the same project: the NDP and the Greens are left-wing, the Bloc is a centre sovereigntist party. Recommending the NDP does not dispense with considering the Bloc where it is the only bulwark against the right.
 
 **The fourth is our own position.** This site has avowed axes: materialist, decolonial, anti-racist, anti-carceral, feminist. Our recommendation bears that mark; a reader who does not share these axes should know it.
 
