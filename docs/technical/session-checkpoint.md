@@ -523,3 +523,21 @@ Playwright sur `/souche`, `check-souche-drift` (24 fichiers, 6/6 en autotest),
   dans `docs/technical/mirrors.md`.
 - Créer un dépôt **ne se fait pas par SSH** : GitLab accepte un push-to-create,
   GitHub non. C'est ce qui a bloqué `souche` jusqu'à l'appel `POST /user/repos`.
+
+## Passe du 2026-11-30 (soir, suite) : les deux RAF techniques restants
+
+- **Velvet Galaxy** : le plafond du visualiseur dit maintenant ce qu'il cache.
+  Quatre comptages exacts sans lignes, ordre déterministe avant chaque `.limit()`,
+  et « Entrées affichées N / M » sous le curseur avec un message nommé quand la
+  limite coupe. Décision pure testée (`lib/network/display-cap.ts`, 4 cas).
+- **`souche`** : P6-06 est clos. La coquille Vite a son manifeste, ses icônes 192
+  et 512 (SVG source, donc net à toute taille), son service worker (réseau d'abord
+  pour les navigations, même origine seulement) et son enregistrement en
+  production uniquement. Garde : `tests/pwa-shell.test.ts` (4 cas).
+- Miroirs publics repoussés et vérifiés après chaque commit :
+  `node scripts/nf-mirror-status.mjs --check` code **0**, quatre adresses en
+  HTTP 200, aucune CI.
+
+Reste ouvert : le **Web Worker** du laboratoire (seuil écrit : au-delà de 16 ms par
+pas, mesuré à 14,23 ms au pire cas), les crosstabs des firmes et les liens en 403
+(humaine), les liens Open Library (bloquée par l'IP).
