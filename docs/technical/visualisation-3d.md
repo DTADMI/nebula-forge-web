@@ -125,6 +125,14 @@ message « Image enregistree »).
   faudra un worker.
 - Le stage 3D ne dessine pas plus de 2 000 blobs, mais **la limite ne refuse
   rien** : elle change l'affichage (voir ci-dessous).
+- **Budget de calcul** : `individus x sous-populations <= 4 000`
+  (`lib/souche/budget.ts`). Au-delà, le laboratoire ne refuse pas : il force
+  l'affichage agrégé (la liste de mode se verrouille et dit pourquoi) et ralentit
+  la cadence de 120 à 400 ms, en écrivant la raison et la sortie. Le pire cas du
+  formulaire (12 x 600 = 7 200) est donc **explorable** au lieu d'être interdit.
+  Le seuil est mesuré par `tests/unit/souche-step-time.test.ts` : 14,59 ms en
+  isolation, échec au-delà de 32 ms (deux fois le budget de 16 ms, marge de bruit
+  documentée).
 - Le laboratoire n'edite pas un optimum par sous-population (seul l'optimum de la
   premiere est saisissable) ni un tableau de dominance par locus.
 

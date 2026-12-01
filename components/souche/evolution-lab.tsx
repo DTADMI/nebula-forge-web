@@ -4,6 +4,9 @@ import dynamic from "next/dynamic";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 import { ChartCanvas } from "@/components/souche/chart-canvas";
+import { PAIR_BUDGET, budgetOf } from "@/lib/souche/budget";
+
+const PAIR_BUDGET_LITERAL = PAIR_BUDGET.toLocaleString("fr-CA");
 import { dataUrlToBlob, downloadBlob } from "@/lib/download";
 import { useI18n } from "@/lib/i18n";
 import { localizeCharts } from "@/lib/souche/localize";
@@ -186,6 +189,11 @@ export function EvolutionLab() {
     "scatter",
   ]);
   const cacheRef = useRef(createDefaultFitnessCache());
+  /** Budget de calcul : au-dela, on degrade l'affichage et la cadence, on ne refuse rien. */
+  const budget = useMemo(
+    () => budgetOf(config),
+    [config.demes, config.individualsPerDeme],
+  );
 
   const advance = useCallback(() => {
     setState((previous) => {
@@ -196,9 +204,11 @@ export function EvolutionLab() {
 
   useEffect(() => {
     if (!running) return;
-    const timer = window.setInterval(advance, 120);
+    // Cadence issue du budget : un pas coute en individus x sous-populations, donc
+    // au-dela du budget on ralentit la boucle au lieu de figer la page.
+    const timer = window.setInterval(advance, budget.cadenceMs);
     return () => window.clearInterval(timer);
-  }, [running, advance]);
+  }, [budget.cadenceMs, running, advance]);
 
   const patch = useCallback((changes: Partial<AdvancedUi>) => {
     setAdvanced((current) => ({ ...current, ...changes }));
@@ -322,11 +332,13 @@ export function EvolutionLab() {
   );
   const display = useMemo<StageDisplay>(
     () => ({
-      mode: displayMode,
+      // Le budget impose l'affichage agrege : un blob par sous-population. Ce n'est
+      // pas un refus, c'est la seule facon de dessiner 7 200 individus lisiblement.
+      mode: budget.forceAggregate ? "demes" : displayMode,
       cap: 500,
       deme: displayDeme !== null && displayDeme < config.demes ? displayDeme : null,
     }),
-    [config.demes, displayDeme, displayMode],
+    [budget.forceAggregate, config.demes, displayDeme, displayMode],
   );
   const stage = useMemo(() => stageBlobs(state, display), [display, state]);
   const displayNotice = useMemo(() => {
@@ -435,9 +447,14 @@ export function EvolutionLab() {
             <label className="flex items-center gap-1.5">
               <span className="text-muted-foreground">{t("souche.lab.display")}</span>
               <select
-                value={displayMode}
+                value={budget.forceAggregate ? "demes" : displayMode}
+                disabled={budget.forceAggregate}
                 aria-label={t("souche.lab.display")}
-                title={t("souche.lab.hintDisplay")}
+                title={
+                  budget.forceAggregate
+                    ? t("souche.lab.budgetLocked", { pairs: budget.pairs, budget: PAIR_BUDGET_LITERAL })
+                    : t("souche.lab.hintDisplay")
+                }
                 onChange={(event) => setDisplayMode(event.target.value as StageDisplayMode)}
                 className="rounded-md border border-border bg-background px-2 py-1 text-xs text-foreground"
               >
@@ -468,6 +485,11 @@ export function EvolutionLab() {
             <p role="status" className="text-muted-foreground">
               {displayNotice}
             </p>
+            {budget.overBudget ? (
+              <p className="w-full text-xs text-amber-500">
+                {t("souche.lab.budgetOver", { pairs: budget.pairs, budget: PAIR_BUDGET_LITERAL })}
+              </p>
+            ) : null}
           </div>
           <div ref={stageWrapRef} className="min-h-0">
             <EvolutionStage

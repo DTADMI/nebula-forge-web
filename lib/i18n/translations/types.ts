@@ -1362,6 +1362,8 @@ export interface SoucheTranslations {
     displaySampled: string;
     displayAggregated: string;
     aggregateHint: string;
+    budgetOver: string;
+    budgetLocked: string;
     hintDisplay: string;
     hintDisplayScope: string;
     stepTen: string;
