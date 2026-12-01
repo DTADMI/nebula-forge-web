@@ -313,8 +313,12 @@ de statut que des personnes ne sont pas dessinees.
 
 **Ce qu'elle coute.** Un tri `O(n log n)` : 4,8 ms mesures a 500 personnes.
 
-**Ce qu'elle ne fait pas.** Elle ne cache pas la coupe : Velvet Galaxy coupait a `maxNodes`
-sans le dire, ce qui laissait croire que le document etait plus petit qu'il n'est.
+**Ce qu'elle ne fait pas.** Elle ne cache pas la coupe. Nuance verifiee le
+2026-11-30 : Velvet Galaxy **annonce** son plafond (curseur « Maximum Nodes »,
+10 a 200, sous-titre « Limit the number of connections displayed ») ; ses defauts
+sont ailleurs, et ils sont ecrits dans `docs/technical/affichage-et-limites.md` :
+la limite s'applique aussi aux liens, aucun ordre ne precede le `.limit()`, et le
+total n'est pas connu, donc l'interface ne peut pas dire « 50 sur 800 ».
 
 ### Strategie 2. Regroupement par groupe, puis accordeon
 
