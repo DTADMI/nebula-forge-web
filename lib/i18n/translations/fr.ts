@@ -1454,6 +1454,8 @@ const fr: Translations = {
       displayAggregated: "{blobs} blobs, un par sous-population, pour {total} individus",
       aggregateHint: "Vue agrégée : un blob par sous-population. La sélection par individu demande l'affichage complet.",
       configAdjusted: "Réglage ramené dans ses bornes : {details}.",
+      stopTen: "Arrêter",
+      batchProgress: "Avance : {done} sur {total} générations",
       budgetOver: "Budget de calcul dépassé : {pairs} individus x sous-populations pour un budget de {budget}. L'affichage passe par sous-population et la cadence ralentit. Vous pouvez continuer, ou réduire les effectifs pour retrouver le détail.",
       budgetLocked: "Affichage agrégé imposé par le budget de calcul ({pairs} paires pour {budget}) : détail par individu indisponible à cette taille.",
       hintDisplay: "Choisir ce qu'on dessine quand la population dépasse ce que la scène peut montrer : tout, un échantillon, ou un blob par sous-population.",

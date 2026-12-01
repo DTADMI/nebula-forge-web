@@ -5,6 +5,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 import { ChartCanvas } from "@/components/souche/chart-canvas";
 import { PAIR_BUDGET, budgetOf } from "@/lib/souche/budget";
+import { planBatch } from "@/lib/souche/batch";
 import { sanitizeConfig } from "@/lib/souche/sanitize";
 
 const PAIR_BUDGET_LITERAL = PAIR_BUDGET.toLocaleString("fr-CA");
@@ -179,6 +180,9 @@ export function EvolutionLab() {
   const [exportNotice, setExportNotice] = useState<string | null>(null);
   /** Un reglage ramene dans ses bornes se dit : sinon la personne croit simuler ce qu'elle a tape. */
   const [configNotice, setConfigNotice] = useState<string | null>(null);
+  /** Avancee par lot en cours : progres annonce, et arret possible. */
+  const [batchProgress, setBatchProgress] = useState<{ done: number; total: number } | null>(null);
+  const batchRef = useRef<{ cancel: boolean } | null>(null);
   const stageWrapRef = useRef<HTMLDivElement | null>(null);
   const [displayMode, setDisplayMode] = useState<StageDisplayMode>("all");
   const [displayDeme, setDisplayDeme] = useState<number | null>(null);
@@ -270,19 +274,62 @@ export function EvolutionLab() {
     [advanced],
   );
 
-  const advanceBy = useCallback((count: number) => {
-    setState((previous) => {
-      let next = previous;
-      for (let index = 0; index < count; index += 1) {
-        if (next.generation >= next.config.generations) break;
-        next = stepGeneration(next, { cache: cacheRef.current });
-      }
-      return next;
-    });
+  /**
+   * Avancer de plusieurs generations SANS figer la page.
+   *
+   * Mesure du 2026-12-01 : au pire cas du formulaire (12 x 600), un pas coute
+   * 14,59 ms, donc dix pas dans une seule tache font environ 145 ms sans peinture
+   * ni reponse. Ici l'avancee est decoupee en taches bornees (`planBatch`), le
+   * progres est annonce, et l'arret est possible entre deux taches.
+   */
+  const advanceBy = useCallback(
+    (count: number) => {
+      if (batchRef.current) return;
+      setRunning(false);
+      const plan = planBatch(count, budget.pairs);
+      const total = Math.min(count, Math.max(0, state.config.generations - state.generation));
+      if (total === 0) return;
+      const control = { cancel: false };
+      batchRef.current = control;
+
+      // L'etat vit dans une variable locale pendant le lot : aucun effet de bord
+      // dans un updater React, donc un comptage honnete meme en mode strict.
+      let live = state;
+      let done = 0;
+      setBatchProgress({ done: 0, total });
+
+      const tick = () => {
+        if (control.cancel) {
+          batchRef.current = null;
+          setBatchProgress(null);
+          return;
+        }
+        for (let index = 0; index < plan.chunk && done < total; index += 1) {
+          if (live.generation >= live.config.generations) break;
+          live = stepGeneration(live, { cache: cacheRef.current });
+          done += 1;
+        }
+        setState(live);
+        setBatchProgress(done >= total ? null : { done, total });
+        if (done >= total) {
+          batchRef.current = null;
+          return;
+        }
+        window.setTimeout(tick, 0);
+      };
+      window.setTimeout(tick, 0);
+    },
+    [budget.pairs, state],
+  );
+
+  const cancelBatch = useCallback(() => {
+    if (batchRef.current) batchRef.current.cancel = true;
   }, []);
 
   const restart = useCallback(
     (next: SoucheConfig) => {
+      // Un lot en cours ecraserait la nouvelle configuration : on l'arrete.
+      if (batchRef.current) batchRef.current.cancel = true;
       // Aucune valeur tapee ne casse la page : elle est ramenee dans ses bornes, et
       // l'ajustement est annonce avec le libelle du champ.
       const { config: safe, adjustments } = sanitizeConfig(next);
@@ -433,16 +480,18 @@ export function EvolutionLab() {
         </button>
         <button
           type="button"
-          onClick={() => {
-            setRunning(false);
-            advanceBy(10);
-          }}
-          disabled={finished}
+          onClick={() => (batchProgress ? cancelBatch() : advanceBy(10))}
+          disabled={finished && !batchProgress}
           title={t("souche.lab.hintStepTen")}
           className="rounded-md border border-border px-3 py-1.5 text-sm disabled:opacity-40"
         >
-          {t("souche.lab.stepTen")}
+          {batchProgress ? t("souche.lab.stopTen") : t("souche.lab.stepTen")}
         </button>
+        {batchProgress ? (
+          <p role="status" aria-live="polite" className="text-xs text-muted-foreground">
+            {t("souche.lab.batchProgress", { done: batchProgress.done, total: batchProgress.total })}
+          </p>
+        ) : null}
         <button
           type="button"
           onClick={exportStageImage}
