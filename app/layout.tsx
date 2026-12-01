@@ -4,6 +4,7 @@ import { Suspense } from "react";
 import { ThemeProvider } from "@/components/theme-provider";
 import Navbar from "@/components/layout/navbar";
 import Footer from "@/components/layout/footer";
+import { ServiceWorkerRegistrar } from "@/components/layout/service-worker-registrar";
 import I18nServerProvider from "@/lib/i18n/server-provider";
 import { defaultLocale } from "@/lib/i18n/config";
 import { SkipLink } from "@/components/layout/skip-link";
@@ -125,6 +126,7 @@ export default function RootLayout({
   return (
     <html lang={defaultLocale} dir="ltr" className={inter.variable} suppressHydrationWarning>
       <body className="min-h-screen bg-background font-sans antialiased">
+        <ServiceWorkerRegistrar />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(STRUCTURED_DATA) }}
