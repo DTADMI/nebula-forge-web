@@ -164,6 +164,13 @@ test("le laboratoire expose ses parametres et fait avancer un run", async ({ pag
   // la colonne-barriere (13 + 4 = 21).
   await expect(page.locator("input[type=number]")).toHaveCount(21);
   await expect(page.locator('label:has(> span:text-is("Optimum 2")) input')).toBeVisible();
+  // Le dezoom vers un autre affichage : un blob par sous-population, et la
+  // notice dit ce qui est dessine (aucune coupe silencieuse).
+  await page.getByLabel("Affichage", { exact: true }).selectOption("demes");
+  await expect(page.getByText(/un par sous-population/)).toBeVisible();
+  await page.getByLabel("Sous-population", { exact: true }).selectOption("1");
+  await expect(page.getByText(/un par sous-population/)).toBeVisible();
+
   const status = page.getByRole("status").first();
   await expect(status).toContainText("Génération");
 

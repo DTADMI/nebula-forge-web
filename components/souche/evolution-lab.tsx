@@ -21,6 +21,12 @@ import {
   type SimulationState,
 } from "@/lib/souche/engine";
 
+import {
+  stageBlobs,
+  type StageDisplay,
+  type StageDisplayMode,
+} from "@/lib/souche/stage-display";
+
 const EvolutionStage = dynamic(
   () => import("@/components/souche/evolution-stage").then((mod) => mod.EvolutionStage),
   {
@@ -168,6 +174,8 @@ export function EvolutionLab() {
   );
   const [exportNotice, setExportNotice] = useState<string | null>(null);
   const stageWrapRef = useRef<HTMLDivElement | null>(null);
+  const [displayMode, setDisplayMode] = useState<StageDisplayMode>("all");
+  const [displayDeme, setDisplayDeme] = useState<number | null>(null);
   const [scatterX, setScatterX] = useState<HistoryVariable>("meanPhenotype");
   const [scatterY, setScatterY] = useState<HistoryVariable>("variancePhenotype");
   const [visibleCharts, setVisibleCharts] = useState<string[]>([
@@ -249,6 +257,17 @@ export function EvolutionLab() {
     [advanced],
   );
 
+  const advanceBy = useCallback((count: number) => {
+    setState((previous) => {
+      let next = previous;
+      for (let index = 0; index < count; index += 1) {
+        if (next.generation >= next.config.generations) break;
+        next = stepGeneration(next, { cache: cacheRef.current });
+      }
+      return next;
+    });
+  }, []);
+
   const restart = useCallback((next: SoucheConfig) => {
     setRunning(false);
     setSelectedId(null);
@@ -301,6 +320,26 @@ export function EvolutionLab() {
     Math.max(1, Math.round(advanced.columns)),
     Math.max(1, config.demes),
   );
+  const display = useMemo<StageDisplay>(
+    () => ({
+      mode: displayMode,
+      cap: 500,
+      deme: displayDeme !== null && displayDeme < config.demes ? displayDeme : null,
+    }),
+    [config.demes, displayDeme, displayMode],
+  );
+  const stage = useMemo(() => stageBlobs(state, display), [display, state]);
+  const displayNotice = useMemo(() => {
+    const { stats } = stage;
+    if (stats.aggregated) {
+      return t("souche.lab.displayAggregated", { blobs: stats.blobs, total: stats.total });
+    }
+    if (stats.sampled) {
+      return t("souche.lab.displaySampled", { shown: stats.shown, total: stats.total });
+    }
+    return t("souche.lab.displayNotice", { shown: stats.shown, total: stats.total });
+  }, [stage, t]);
+
   const selected = selectedId === null ? null : state.individuals.find((individual) => individual.id === selectedId);
   const selectedPhenotype = selected ? phenotypeOf(selected.genotype, state.config) : null;
   const finished = state.generation >= state.config.generations;
@@ -361,6 +400,18 @@ export function EvolutionLab() {
         </button>
         <button
           type="button"
+          onClick={() => {
+            setRunning(false);
+            advanceBy(10);
+          }}
+          disabled={finished}
+          title={t("souche.lab.hintStepTen")}
+          className="rounded-md border border-border px-3 py-1.5 text-sm disabled:opacity-40"
+        >
+          {t("souche.lab.stepTen")}
+        </button>
+        <button
+          type="button"
           onClick={exportStageImage}
           title={t("souche.lab.hintExportImage")}
           className="rounded-md border border-border px-3 py-1.5 text-sm"
@@ -379,8 +430,53 @@ export function EvolutionLab() {
       </div>
 
       <div className="grid gap-3 lg:grid-cols-[minmax(0,1fr)_320px]">
-        <div ref={stageWrapRef} className="min-h-0">
-          <EvolutionStage state={state} selectedId={selectedId} onSelect={setSelectedId} />
+        <div className="min-w-0">
+          <div className="mb-2 flex flex-wrap items-center gap-2 text-xs">
+            <label className="flex items-center gap-1.5">
+              <span className="text-muted-foreground">{t("souche.lab.display")}</span>
+              <select
+                value={displayMode}
+                aria-label={t("souche.lab.display")}
+                title={t("souche.lab.hintDisplay")}
+                onChange={(event) => setDisplayMode(event.target.value as StageDisplayMode)}
+                className="rounded-md border border-border bg-background px-2 py-1 text-xs text-foreground"
+              >
+                <option value="all">{t("souche.lab.displayAll")}</option>
+                <option value="sample">{t("souche.lab.displaySample")}</option>
+                <option value="demes">{t("souche.lab.displayDemes")}</option>
+              </select>
+            </label>
+            <label className="flex items-center gap-1.5">
+              <span className="text-muted-foreground">{t("souche.lab.displayScope")}</span>
+              <select
+                value={displayDeme === null ? "all" : String(displayDeme)}
+                aria-label={t("souche.lab.displayScope")}
+                title={t("souche.lab.hintDisplayScope")}
+                onChange={(event) =>
+                  setDisplayDeme(event.target.value === "all" ? null : Number(event.target.value))
+                }
+                className="rounded-md border border-border bg-background px-2 py-1 text-xs text-foreground"
+              >
+                <option value="all">{t("souche.lab.displayScopeAll")}</option>
+                {Array.from({ length: Math.max(1, config.demes) }, (_, index) => (
+                  <option key={`scope-${index}`} value={String(index)}>
+                    {t("souche.lab.displayScopeDeme", { n: index + 1 })}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <p role="status" className="text-muted-foreground">
+              {displayNotice}
+            </p>
+          </div>
+          <div ref={stageWrapRef} className="min-h-0">
+            <EvolutionStage
+              state={state}
+              display={display}
+              selectedId={selectedId}
+              onSelect={setSelectedId}
+            />
+          </div>
         </div>
         <div className="rounded-xl border border-border bg-card p-3">
           <p className="mb-2 text-sm font-semibold">{t("souche.lab.parameters")}</p>
