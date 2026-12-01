@@ -40,6 +40,14 @@ const COPIED = sourceAvailableAtLoad
       ...readdirSync(sourceEngine).filter((name) => name.endsWith(".ts")).map((name) => ["engine/" + name, sourceEngine + "/" + name]),
       ["geometry.ts", sourceRoot + "/app/charts/geometry.ts"],
       ["localize.ts", sourceRoot + "/app/charts/localize.ts"],
+      // La suite de conformite est copiee comme le moteur : c'est ce qui garantit que
+      // les deux cotes comparent leurs resultats a la MEME reference, au lieu de la
+      // tenir a jour chacun de son cote. Le runner importe "../engine", donc le meme
+      // fichier resout correctement dans lib/souche/conformance comme dans
+      // souche/src/conformance : aucune divergence n'est necessaire.
+      ["conformance/cases.json", sourceRoot + "/conformance/cases.json"],
+      ["conformance/golden.json", sourceRoot + "/conformance/golden.json"],
+      ["conformance/runner.ts", sourceRoot + "/conformance/runner.ts"],
     ]
   : [];
 
@@ -73,7 +81,7 @@ function update() {
   }
   const manifest = {
     generatedBy: "scripts/check-souche-drift.mjs --update",
-    source: "souche/src (moteur) et souche/src/app/charts (geometrie et traduction)",
+    source: "souche/src (moteur, conformite) et souche/src/app/charts (geometrie et traduction)",
     // La copie herite de la licence de la source, et cet identifiant est ecrit
     // par le generateur : libre a la main, il deriverait au premier --update.
     license: "AGPL-3.0-or-later",

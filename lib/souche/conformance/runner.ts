@@ -5,7 +5,7 @@ import {
   stepGeneration,
   type GenerationStats,
   type SoucheConfig,
-} from "@/lib/souche/engine";
+} from "../engine";
 
 /**
  * Suite de conformite du moteur : ce qui doit rester identique entre `souche` et sa

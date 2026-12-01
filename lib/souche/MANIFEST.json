@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/check-souche-drift.mjs --update",
-  "source": "souche/src (moteur) et souche/src/app/charts (geometrie et traduction)",
+  "source": "souche/src (moteur, conformite) et souche/src/app/charts (geometrie et traduction)",
   "license": "AGPL-3.0-or-later",
   "files": {
     "engine/brain.ts": "3a7955ceaec68f942605d21dffee567ec1284ecbeae03d408a850dd15979fabb",
@@ -26,6 +26,9 @@
     "engine/types.ts": "9009ccf7ca040fe895ba8fe2c729a5f0572f27bdcac181e957302663bb0c578a",
     "engine/validate.ts": "52d3b4372439ac5c1cbe6144943a5e834676f7f0e86958ec2d352a7692b631b8",
     "geometry.ts": "55fbf5446cca411c60b25c372a144c869303776b713ee867eb4ddb8cfd06adc1",
-    "localize.ts": "357220009238237ccb049c5d61f48ac77adfa35703bd756f4ccc8e255b0887d7"
+    "localize.ts": "357220009238237ccb049c5d61f48ac77adfa35703bd756f4ccc8e255b0887d7",
+    "conformance/cases.json": "c0a49a6b722144e269b089932da9d9f6226051a92ee1abafa757e8ae53b711ae",
+    "conformance/golden.json": "0b247b04298303c656b4c46048f7496d993ce49d59d3de2ade7bdfbead4e26bb",
+    "conformance/runner.ts": "3a09ba3af529aa316afbb35159ae3a9862f6ffaf7f5b2cd85d5d548cd47f9e55"
   }
 }

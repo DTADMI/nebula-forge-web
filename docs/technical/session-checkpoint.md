@@ -541,3 +541,23 @@ Playwright sur `/souche`, `check-souche-drift` (24 fichiers, 6/6 en autotest),
 Reste ouvert : le **Web Worker** du laboratoire (seuil écrit : au-delà de 16 ms par
 pas, mesuré à 14,23 ms au pire cas), les crosstabs des firmes et les liens en 403
 (humaine), les liens Open Library (bloquée par l'IP).
+
+## Passe du 2026-12-01 : la suite de conformite entre dans la garde de derive
+
+Le regime de parite est complet et **mecanique** :
+
+- la suite de conformite (11 cas, reference versionnee) est **copiee** comme le
+  moteur (`check-souche-drift.mjs`, liste `COPIED`), donc les deux cotes comparent
+  leurs resultats a la meme reference et une edition locale du corpus est refusee ;
+- le `runner.ts` importe `../engine`, qui resout correctement dans
+  `lib/souche/conformance` comme dans `souche/src/conformance` : **aucune
+  divergence n'est nécessaire**, la copie est identique octet pour octet ;
+- manifeste : **27 fichiers** (24 du moteur, plus `cases.json`, `golden.json`,
+  `runner.ts`) ; garde `OK`, autotest **10/10** ;
+- `scripts/nf-check-souche-parity.mjs` reste en place pour comparer les references
+  quand la source est absente du poste (autotest 4/4).
+
+Il ne reste donc que deux familles de RAF : ce qui attend un **franchissement de
+seuil mesure** (Web Worker ; WASM SIMD et WebGPU, conditionnes par la conformite)
+et ce qui attend une **personne** (crosstabs des firmes, 17 liens en 403, liens
+Open Library bloques par l'IP).
