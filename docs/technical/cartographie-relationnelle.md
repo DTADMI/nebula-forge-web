@@ -248,6 +248,10 @@ suivante.
 | Le cadrage recentre le document, donc l'export ne coupe aucun noeud | `tests/unit/cartographie-layout.test.ts` (`fitView`) |
 | L'impression cache la navigation et les commandes, et garde la carte | `e2e/cartographie.spec.ts` (media `print`, styles calcules) |
 | Le registre des limites correspond exactement a la documentation, et le budget d'iterations respecte la mesure | `tests/unit/cartographie-limits.test.ts` |
+| Aucune etiquette posee n'en chevauche une autre, et le taux pose ne descend pas sous le cliquet | `tests/unit/cartographie-labels-measure.test.ts` |
+| Le tri par distance est deterministe et departage par nom | `tests/unit/cartographie-distances.test.ts` |
+| Un lien se cree sans viser la toile, et il existe dans les donnees | `e2e/cartographie.spec.ts` |
+| La personne selectionnee se deplace au clavier, et le deplacement est annonce | `e2e/cartographie.spec.ts` |
 | Le rendu s'ajuste a la toile : un document de huit personnes ne sort pas a 35 % illisible sur un ecran de 1 280 px | normalisation de l'etendue dans `forceLayout` + zoom d'ajustement derive dans `map-view.tsx` |
 
 ---

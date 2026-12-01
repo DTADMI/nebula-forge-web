@@ -1,7 +1,9 @@
 # Cartographie : chantiers validés le 2026-11-30
 
-Trois décisions de direction, et ce qu'elles exigent. Ce document existe pour
-qu'une passe suivante n'ait pas à redemander les arbitrages.
+Trois décisions de direction, et ce qu'elles exigeaient. **Les trois sont
+livrées** (commits `089d8c1`, `42f83c8`, `cc1854c`) ; le document garde les
+critères, parce qu'un critère écrit est ce qui permet de dire « livré » sans se
+contenter d'une impression.
 
 ## 1. Relier deux personnes : les quatre chemins
 
@@ -43,9 +45,23 @@ première réponse.
 - **test** de non-chevauchement : deux étiquettes posées ne se recouvrent pas,
   et une étiquette décalée porte son trait.
 
-## Ordre de travail
+## État livré
 
-1. Chemins de lien (le défaut actuel : le bouton lie les deux premières
-   personnes, ce qui est faux tant que personne n'a choisi).
-2. Étiquettes (l'information perdue est la plus visible).
-3. Clavier et table par distance.
+| Chantier | Ce qui existe maintenant | Preuve |
+| --- | --- | --- |
+| Relier deux personnes | mode « relier » sur la toile (glisser **et** deux clics par le même chemin, annulation au vide et par Échap), liste « Relier à » dans le panneau de détails, sélecteurs de l'éditeur | `e2e/cartographie.spec.ts` : le lien est créé **et** visible dans les données |
+| Déplacement au clavier | flèches en mode placement (8 px, 40 avec Maj), annonce dans une région live | e2e : la position est annoncée |
+| Lecture par distance | section « Distances depuis X », triée, en paires nom/valeur donc sans défilement horizontal | `tests/unit/cartographie-distances.test.ts` (tri, départage, absence d'origine) et e2e |
+| Étiquettes | quatre ancrages, trait de rappel, survol qui montre un nom effacé, halo et curseur | `tests/unit/cartographie-labels-measure.test.ts` : non-chevauchement, cliquet, et la mesure ci-dessous |
+
+**Mesure du 2026-11-30, 200 personnes** : **19 étiquettes posées (9,5 %)**, 18
+décalées, 181 effacées. Le taux est bas parce que les étiquettes sont larges et la
+disposition dense ; il est désormais visible et gardé par un cliquet, alors qu'il
+était invisible. Le levier suivant n'est pas le placement mais la largeur du
+libellé, et la troncature reste refusée (un nom tronqué se lit comme un autre nom).
+
+### Ce qui reste ouvert ici
+
+Aucun des trois chantiers. Ce qui reste est ailleurs : le plafond du visualiseur
+de Velvet Galaxy (suivi dans son plan), le Web Worker du laboratoire (seuil de
+16 ms) et la PWA de la coquille Vite de `souche`.
