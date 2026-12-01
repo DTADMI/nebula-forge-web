@@ -1440,6 +1440,7 @@ const en: Translations = {
       displaySampled: "Deterministic sample: {shown} of {total} individuals",
       displayAggregated: "{blobs} blobs, one per sub-population, for {total} individuals",
       aggregateHint: "Aggregated view: one blob per sub-population. Selecting a single individual needs the full display.",
+      configAdjusted: "Setting brought back within its bounds: {details}.",
       budgetOver: "Compute budget exceeded: {pairs} individuals x sub-populations for a budget of {budget}. The display switches to per sub-population and the cadence slows down. You can continue, or reduce the population to get the detail back.",
       budgetLocked: "Aggregated display required by the compute budget ({pairs} pairs for {budget}): per-individual detail is not available at this size.",
       hintDisplay: "Choose what is drawn when the population exceeds what the scene can show: everything, a sample, or one blob per sub-population.",

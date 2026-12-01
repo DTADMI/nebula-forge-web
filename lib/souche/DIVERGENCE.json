@@ -1,0 +1,4 @@
+{
+  "$comment": "Divergences DECLAREES entre la copie lib/souche et la source ../souche. Une entree doit nommer le fichier, la date et la raison, et le fichier doit reellement diverger : une entree obsolete fait echouer le garde. Regime de parite : l'adaptation est permise, le silence ne l'est pas.",
+  "files": []
+}

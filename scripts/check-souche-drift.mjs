@@ -119,8 +119,50 @@ function selftest() {
     if (!ok) failures += 1;
     console.log(`${ok ? "OK  " : "ECHEC"} ${name} : ${found} defaut(s) (attendu ${expected})`);
   }
-  console.log(failures === 0 ? "autotest : 6/6" : `autotest : ${failures} echec(s)`);
+  // Regime de parite : une divergence declaree passe, une non declarea echoue, et une
+  // entree qui ne correspond a rien est obsolete (c'est elle qui ferait oublier la garde).
+  const parite = [
+    ["divergence declaree acceptee", reconcile(["engine/rng.ts : hash different"], [{ file: "engine/rng.ts", reason: "adaptation", date: "2026-11-30" }], {}, {}).problems.length, 0],
+    ["divergence non declaree refusee", reconcile(["engine/rng.ts : hash different"], [], {}, {}).problems.length, 1],
+    ["entree obsolete signalee", reconcile([], [{ file: "engine/rng.ts", reason: "adaptation", date: "2026-11-30" }], {}, {}).obsolete.length, 1],
+    ["entree sans raison refusee", reconcile(["engine/x.ts : hash different"], [{ file: "engine/x.ts", date: "2026-11-30" }], {}, {}).obsolete.length, 1],
+  ];
+  for (const [name, found, expected] of parite) {
+    const ok = found === expected;
+    if (!ok) failures += 1;
+    console.log(`${ok ? "OK  " : "ECHEC"} ${name} : ${found} (attendu ${expected})`);
+  }
+  const total = cases.length + parite.length;
+  console.log(failures === 0 ? `autotest : ${total}/${total}` : `autotest : ${failures} echec(s)`);
   process.exit(failures === 0 ? 0 : 1);
+}
+
+/**
+ * Regime de parite : une divergence DECLAREE n'est plus une erreur, et une entree
+ * qui ne correspond plus a aucune divergence est une erreur.
+ *
+ * Pure, donc testable sans toucher au disque. Chaque message de derive commence
+ * par le chemin du fichier, ce qui permet d'associer une divergence declaree a son
+ * message sans analyser de texte libre.
+ */
+export function reconcile(problems, declared, copyHashes, sourceHashes) {
+  const kept = [];
+  const cited = new Set();
+  for (const problem of problems) {
+    const entry = declared.find((candidate) => problem.startsWith(candidate.file));
+    if (entry) {
+      cited.add(entry.file);
+      continue;
+    }
+    kept.push(problem);
+  }
+  const obsolete = declared
+    .filter((entry) => !cited.has(entry.file))
+    .map((entry) => `divergence declaree mais absente : ${entry.file} (entree obsolete, la retirer)`);
+  const invalid = declared
+    .filter((entry) => !entry.reason || !entry.date)
+    .map((entry) => `divergence declaree sans raison ou sans date : ${entry.file}`);
+  return { problems: kept, obsolete: [...obsolete, ...invalid] };
 }
 
 const args = new Set(process.argv.slice(2));
@@ -141,7 +183,18 @@ const sourceHashes = sourceAvailable
   ? Object.fromEntries(COPIED.map(([name, sourcePath]) => [name, existsSync(sourcePath) ? sourceHash(name, sourcePath) : undefined]))
   : {};
 
-const problems = drift(copyHashes, sourceHashes, manifest.files, sourceAvailable);
+const rawProblems = drift(copyHashes, sourceHashes, manifest.files, sourceAvailable);
+const divergencePath = target + "/DIVERGENCE.json";
+const declared = existsSync(divergencePath) ? (JSON.parse(readFileSync(divergencePath, "utf8")).files ?? []) : [];
+const { problems, obsolete } = reconcile(rawProblems, declared, copyHashes, sourceHashes);
+
+if (obsolete.length > 0) {
+  for (const problem of obsolete) console.error(`ECHEC : ${problem}`);
+  process.exit(1);
+}
+if (declared.length > 0) {
+  console.log(`divergences declarees : ${declared.map((entry) => entry.file).join(", ")}`);
+}
 if (problems.length > 0) {
   for (const problem of problems) console.error(`ECHEC : ${problem}`);
   console.error("corriger par : node scripts/check-souche-drift.mjs --update (et committer la copie)");

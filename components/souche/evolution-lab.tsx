@@ -5,6 +5,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 import { ChartCanvas } from "@/components/souche/chart-canvas";
 import { PAIR_BUDGET, budgetOf } from "@/lib/souche/budget";
+import { sanitizeConfig } from "@/lib/souche/sanitize";
 
 const PAIR_BUDGET_LITERAL = PAIR_BUDGET.toLocaleString("fr-CA");
 import { dataUrlToBlob, downloadBlob } from "@/lib/download";
@@ -176,6 +177,8 @@ export function EvolutionLab() {
     advancedFrom(PRESETS[1]?.config ?? PRESETS[0]!.config),
   );
   const [exportNotice, setExportNotice] = useState<string | null>(null);
+  /** Un reglage ramene dans ses bornes se dit : sinon la personne croit simuler ce qu'elle a tape. */
+  const [configNotice, setConfigNotice] = useState<string | null>(null);
   const stageWrapRef = useRef<HTMLDivElement | null>(null);
   const [displayMode, setDisplayMode] = useState<StageDisplayMode>("all");
   const [displayDeme, setDisplayDeme] = useState<number | null>(null);
@@ -278,13 +281,31 @@ export function EvolutionLab() {
     });
   }, []);
 
-  const restart = useCallback((next: SoucheConfig) => {
-    setRunning(false);
-    setSelectedId(null);
-    cacheRef.current = createDefaultFitnessCache();
-    setConfig(next);
-    setState(prewarm(next));
-  }, []);
+  const restart = useCallback(
+    (next: SoucheConfig) => {
+      // Aucune valeur tapee ne casse la page : elle est ramenee dans ses bornes, et
+      // l'ajustement est annonce avec le libelle du champ.
+      const { config: safe, adjustments } = sanitizeConfig(next);
+      setRunning(false);
+      setSelectedId(null);
+      cacheRef.current = createDefaultFitnessCache();
+      setConfig(safe);
+      setState(prewarm(safe));
+      setConfigNotice(
+        adjustments.length === 0
+          ? null
+          : t("souche.lab.configAdjusted", {
+              details: adjustments
+                .map(
+                  (one) =>
+                    `${t(one.key)} : ${Number.isNaN(one.from) ? "?" : one.from} vers ${one.to}`,
+                )
+                .join(" ; "),
+            }),
+      );
+    },
+    [t],
+  );
 
   const apply = useCallback(
     (next: SoucheConfig) => restart(buildConfig(next)),
@@ -434,6 +455,11 @@ export function EvolutionLab() {
           {t("souche.lab.generation")} {state.generation} / {state.config.generations} ·{" "}
           {t("souche.lab.population")} {state.individuals.length}
         </p>
+        {configNotice ? (
+          <p role="status" aria-live="polite" className="text-xs text-amber-500">
+            {configNotice}
+          </p>
+        ) : null}
         {exportNotice ? (
           <p role="status" aria-live="polite" className="text-xs text-muted-foreground">
             {exportNotice}
