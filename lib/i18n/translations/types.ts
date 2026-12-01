@@ -1545,6 +1545,12 @@ export interface CartographieTranslations {
   viewTree: string;
   detailUnavailable: string;
   openTrend: string;
+  viewMatrix: string;
+  matrixHint: string;
+  matrixCaption: string;
+  matrixCorner: string;
+  matrixCell: string;
+  matrixEmpty: string;
   viewTrend: string;
   trendsTitle: string;
   trendsHint: string;

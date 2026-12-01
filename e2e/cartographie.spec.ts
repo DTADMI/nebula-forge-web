@@ -110,6 +110,22 @@ test("une personne se selectionne sans viser la toile, et le mode placement s'an
 });
 
 /**
+ * La matrice repond a « qui relie qui », que la toile ne montre pas : deux groupes
+ * peuvent avoir beaucoup de liens sans que ces liens aillent l'un vers l'autre.
+ * C'est une vraie table HTML, donc lisible sans canvas.
+ */
+test("la matrice donne un nombre par case, sans canvas", async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto("/cartographie");
+
+  await page.getByRole("button", { name: "Matrice" }).click();
+  await expect(page.getByRole("table")).toBeVisible();
+  // L'exemple livre a deux groupes declares : ils forment les lignes et les colonnes.
+  await expect(page.getByRole("columnheader").filter({ hasText: "Personnes" }).first()).toBeVisible();
+  await expect(page.getByRole("rowheader").first()).toBeVisible();
+});
+
+/**
  * Au-dela de 500 personnes, le detail n'est pas « ralenti » : il est illisible.
  * L'import ouvre donc le mode Tendances, et les vues de detail deviennent
  * indisponibles AVEC leur raison, tandis qu'un document de 600 personnes reste

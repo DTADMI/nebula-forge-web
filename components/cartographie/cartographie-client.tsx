@@ -3,7 +3,7 @@
 import dynamic from "next/dynamic";
 import { useCallback, useDeferredValue, useMemo, useRef, useState } from "react";
 import { useTheme } from "next-themes";
-import { Activity, Download, FileText, Filter, Info, Layers, Network, PanelRightOpen, Printer, Table2, Trash2, Upload, Waypoints, X } from "lucide-react";
+import { Activity, Download, FileText, Filter, Info, Layers, LayoutGrid, Network, PanelRightOpen, Printer, Table2, Trash2, Upload, Waypoints, X } from "lucide-react";
 
 import {
   AggregateToggle,
@@ -25,6 +25,7 @@ import { useI18n } from "@/lib/i18n";
 import { downloadText, renderImageBlob, safeFilename } from "@/lib/cartographie/export";
 import { buildTrends } from "@/lib/cartographie/trends";
 import { TrendsPanel } from "@/components/cartographie/trends-panel";
+import { MatrixView } from "@/components/cartographie/matrix-view";
 import { forceLayout, treeLayout, type Positions, type Vec3 } from "@/lib/cartographie/layout";
 import { parseCartographie, serializeDocument, toDraft } from "@/lib/cartographie/parse";
 import {
@@ -49,7 +50,7 @@ import {
 import { PEOPLE_AGGREGATE, PEOPLE_TREND, RELATIONS_HARD } from "@/lib/cartographie/limits";
 import { SLIDER_BOUNDS } from "@/lib/cartographie/settings";
 
-type ViewMode = "graph" | "galaxy" | "tree" | "table" | "trend";
+type ViewMode = "graph" | "galaxy" | "tree" | "table" | "trend" | "matrix";
 
 const Graph3D = dynamic(
   () => import("@/components/cartographie/graph-3d").then((mod) => mod.Graph3D),
@@ -75,6 +76,9 @@ const VIEWS: Array<{ id: ViewMode; icon: typeof Network; labelKey: string }> = [
   // liens dominent, est-ce que ca circule, qui est isole). Il est disponible a
   // TOUTE taille, et devient le mode par defaut quand le detail ne l'est plus.
   { id: "trend", icon: Activity, labelKey: "cartographie.viewTrend" },
+  // La matrice repond a « qui relie qui », la ou la toile montre des liens sans
+  // dire entre quels groupes ils vont. Unite d'affichage : la case.
+  { id: "matrix", icon: LayoutGrid, labelKey: "cartographie.viewMatrix" },
 ];
 
 const SHEET_TABS: Array<{ id: SheetTab; icon: typeof Network; labelKey: string }> = [
@@ -728,6 +732,9 @@ export function CartographieClient() {
               />
             ) : null}
 
+            {view === "matrix" ? (
+              <MatrixView document={{ ...document, people: limited.people, relations: limited.relations }} />
+            ) : null}
             {view === "table" ? (
               <TableView
                 document={{ ...document, people: limited.people, relations: limited.relations }}
@@ -752,7 +759,7 @@ export function CartographieClient() {
               </div>
             ) : null}
 
-            {view === "table" || view === "tree" ? (
+            {view === "table" || view === "tree" || view === "matrix" ? (
               <p className="text-xs text-muted-foreground">{t("cartographie.canvasMissing")}</p>
             ) : null}
 
