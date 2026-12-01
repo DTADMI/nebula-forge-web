@@ -58,7 +58,7 @@ import {
   shouldSuggestAggregation,
   type MapFilters,
 } from "@/lib/cartographie/view";
-import { PEOPLE_AGGREGATE } from "@/lib/cartographie/limits";
+import { PEOPLE_AGGREGATE, RELATIONS_HARD } from "@/lib/cartographie/limits";
 import { SLIDER_BOUNDS } from "@/lib/cartographie/settings";
 
 type ViewMode = "graph" | "galaxy" | "tree" | "table";
@@ -110,6 +110,8 @@ export function CartographieClient() {
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [selectedRelation, setSelectedRelation] = useState<ResolvedRelation | null>(null);
   const [placement, setPlacement] = useState(false);
+  const [linking, setLinking] = useState(false);
+  const [linkNotice, setLinkNotice] = useState<string | null>(null);
   const [manualPositions, setManualPositions] = useState<Record<string, Vec3>>({});
   const [zoomPercent, setZoomPercent] = useState(100);
   const [importText, setImportText] = useState("");
@@ -270,6 +272,42 @@ export function CartographieClient() {
   );
 
   const baseName = safeFilename(document.title || importedName || "", "cartographie");
+
+  /**
+   * Cree un lien entre deux personnes, avec les trois refus nommes : soi-meme, le
+   * plafond, et le cas ou le document n'a pas de personnes. Un lien cree prend le
+   * premier type de la legende : c'est une valeur par defaut VISIBLE, modifiable
+   * dans l'onglet Modifier, plutot qu'un type invisible invente.
+   */
+  const connect = useCallback(
+    (from: string, to: string) => {
+      const nameOf = (id: string) => resolved.document.people.find((one) => one.id === id)?.name ?? id;
+      if (from === to) {
+        setLinkNotice(t("cartographie.linkSelf"));
+        return;
+      }
+      const relations = draft.relations ?? [];
+      if (relations.length >= RELATIONS_HARD) {
+        setLinkNotice(t("cartographie.relationLimit", { limit: RELATIONS_HARD }));
+        return;
+      }
+      const entry = draft.legend?.entries?.[0];
+      setDraft({
+        ...draft,
+        relations: [...relations, { from, to, kind: entry?.id, direction: "forward" }],
+      });
+      setLinkNotice(t("cartographie.linkCreated", { from: nameOf(from), to: nameOf(to) }));
+    },
+    [draft, resolved.document.people, t]
+  );
+
+  const connectFromSelection = useCallback(
+    (to: string) => {
+      if (!selectedId) return;
+      connect(selectedId, to);
+    },
+    [connect, selectedId]
+  );
 
   const exportImage = useCallback(
     async (mime: "image/png" | "image/jpeg") => {
@@ -568,6 +606,12 @@ export function CartographieClient() {
                   })}
             </p>
 
+            {linkNotice ? (
+              <p role="status" className="rounded-md border border-border bg-muted/40 px-3 py-2 text-sm text-muted-foreground">
+                {linkNotice}
+              </p>
+            ) : null}
+
             {exportNotice ? (
               <p role="status" className="rounded-md border border-border bg-muted/40 px-3 py-2 text-sm text-muted-foreground">
                 {exportNotice}
@@ -607,6 +651,9 @@ export function CartographieClient() {
                 onToggleLabels={() => patchSettings({ showLabels: !settings.showLabels })}
                 onToggleLegend={() => patchSettings({ showLegend: !settings.showLegend })}
                 onTogglePlacement={() => setPlacement((value) => !value)}
+                linking={linking}
+                onToggleLinking={() => setLinking((value) => !value)}
+                onConnect={connect}
                 onToggleMode={() => setView("galaxy")}
                 onHideSelected={() => selectedId && hidePerson(selectedId)}
                 onZoomChange={(value) => setZoomPercent(Math.round(value * 100))}
@@ -733,7 +780,8 @@ export function CartographieClient() {
                     links={selectedLinks}
                     onCenter={() => selectedId && mapRef.current?.center(selectedId)}
                     onHide={() => selectedId && hidePerson(selectedId)}
-                    onEdit={() => setTab("edit")}
+                    onConnect={connectFromSelection}
+                onEdit={() => setTab("edit")}
                     onEditRelation={() => setTab("edit")}
                     onClose={() => {
                       setSelectedId(null);

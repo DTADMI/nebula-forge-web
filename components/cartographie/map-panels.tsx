@@ -376,6 +376,7 @@ export function DetailsCard({
   links,
   onCenter,
   onHide,
+  onConnect,
   onEdit,
   onEditRelation,
   onClose,
@@ -390,11 +391,14 @@ export function DetailsCard({
   links: Array<{ label?: string; kind?: string; color: string; otherName: string }>;
   onCenter: () => void;
   onHide: () => void;
+  onConnect?: (toId: string) => void;
   onEdit: () => void;
   onEditRelation: () => void;
   onClose: () => void;
 }) {
   const { t } = useI18n();
+  /** Cible du lien a creer : le chemin sans toile, accessible au clavier. */
+  const [connectTarget, setConnectTarget] = useState<string>("");
 
   if (!person && !relation) {
     return (
@@ -457,8 +461,45 @@ export function DetailsCard({
 
   if (!person) return null;
 
+  const otherPeople = people.filter((one) => one.id !== person.id);
+
   return (
     <div className="flex flex-col gap-2">
+      {onConnect && otherPeople.length > 0 ? (
+        <div className="flex flex-col gap-1.5 rounded-md border border-border bg-muted/30 p-2">
+          <label className="flex flex-col gap-1 text-xs">
+            <span className="text-muted-foreground">{t("cartographie.linkTo")}</span>
+            <select
+              value={connectTarget}
+              aria-label={t("cartographie.linkTo")}
+              title={t("cartographie.hintLinkTo")}
+              onChange={(event) => setConnectTarget(event.target.value)}
+              className="rounded-md border border-border bg-background px-2 py-1.5 text-sm text-foreground"
+            >
+              <option value="">{t("cartographie.linkChoose")}</option>
+              {otherPeople.map((one) => (
+                <option key={one.id} value={one.id}>
+                  {one.name || one.id}
+                </option>
+              ))}
+            </select>
+          </label>
+          <button
+            type="button"
+            disabled={!connectTarget}
+            onClick={() => {
+              if (!connectTarget) return;
+              onConnect(connectTarget);
+              setConnectTarget("");
+            }}
+            title={t("cartographie.linkActionHint")}
+            className="self-start rounded-md border border-royal-blue px-2.5 py-1.5 text-xs font-medium text-foreground transition-colors hover:bg-accent disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
+          >
+            {t("cartographie.linkAction")}
+          </button>
+        </div>
+      ) : null}
+
       <div className="flex items-start justify-between gap-2">
         <div className="min-w-0">
           <p className="truncate text-sm font-semibold">{person.name}</p>
@@ -603,6 +644,7 @@ export function HelpList() {
     ["C", t("cartographie.helpCenter")],
     ["H", t("cartographie.helpHide")],
     ["G", t("cartographie.helpPlacement")],
+    ["R", t("cartographie.helpLink")],
     ["?", t("cartographie.helpHelp")],
     ["Echap", t("cartographie.helpEscape")],
   ];

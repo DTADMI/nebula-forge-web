@@ -1483,6 +1483,16 @@ export interface CartographieTranslations {
   helpLegend: string;
   helpCenter: string;
   helpHide: string;
+  toggleLinking: string;
+  helpLink: string;
+  linkTo: string;
+  hintLinkTo: string;
+  linkChoose: string;
+  linkAction: string;
+  linkActionHint: string;
+  linkCreated: string;
+  linkSelf: string;
+  linkModeHint: string;
   helpPlacement: string;
   helpHelp: string;
   helpEscape: string;

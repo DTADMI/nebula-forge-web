@@ -1,7 +1,7 @@
 "use client";
 
 import { forwardRef, useCallback, useEffect, useImperativeHandle, useMemo, useRef, useState } from "react";
-import { Crosshair, Eye, EyeOff, HelpCircle, Move, Orbit, RotateCcw, ZoomIn, ZoomOut } from "lucide-react";
+import { Crosshair, Eye, EyeOff, HelpCircle, Link2, Move, Orbit, RotateCcw, ZoomIn, ZoomOut } from "lucide-react";
 
 import { useI18n } from "@/lib/i18n";
 import { fitView, project, screenDeltaToWorld, type Positions, type Rotation } from "@/lib/cartographie/layout";
@@ -34,6 +34,8 @@ export interface MapViewProps {
   selectedId: string | null;
   selectedRelation: ResolvedRelation | null;
   placement: boolean;
+  /** Mode « relier » : le geste sert a creer un lien, pas a deplacer. */
+  linking: boolean;
   canvasRef: React.RefObject<HTMLCanvasElement | null>;
   searchInputRef: React.RefObject<HTMLInputElement | null>;
   background: string;
@@ -44,6 +46,9 @@ export interface MapViewProps {
   onToggleLabels: () => void;
   onToggleLegend: () => void;
   onTogglePlacement: () => void;
+  onToggleLinking: () => void;
+  /** Cree un lien entre deux personnes. Le parent decide du type et du retour. */
+  onConnect: (from: string, to: string) => void;
   onToggleMode: () => void;
   /** Masque la personne selectionnee (raccourci H). */
   onHideSelected: () => void;
@@ -57,7 +62,7 @@ const MAX_ZOOM = ZOOM_MAX;
 const DRAG_THRESHOLD = 5;
 
 interface DragState {
-  kind: "pan" | "rotate" | "node";
+  kind: "pan" | "rotate" | "node" | "link";
   x: number;
   y: number;
   moved: number;
@@ -80,6 +85,7 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
   selectedId,
   selectedRelation,
   placement,
+  linking,
   canvasRef,
   searchInputRef,
   background,
@@ -90,6 +96,8 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
   onToggleLabels,
   onToggleLegend,
   onTogglePlacement,
+  onToggleLinking,
+  onConnect,
   onToggleMode,
   onHideSelected,
   onZoomChange,
@@ -112,6 +120,8 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
   const [orbitMode, setOrbitMode] = useState(mode === "galaxy");
   const [reducedMotion, setReducedMotion] = useState(false);
   const dragRef = useRef<DragState | null>(null);
+  /** Personne de depart du lien en cours, en mode « relier ». */
+  const [linkSource, setLinkSource] = useState<string | null>(null);
   const pointersRef = useRef(new Map<number, { x: number; y: number }>());
   const pinchRef = useRef<{ distance: number; zoom: number } | null>(null);
 
@@ -203,7 +213,7 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
       background,
       dark,
       offset: camera,
-      highlightId: selectedId,
+      highlightId: linkSource ?? selectedId,
       nodeSize: settings.nodeSize,
       edgeThickness: settings.edgeThickness,
       dimOthers: Boolean(selectedId),
@@ -214,6 +224,7 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
     dark,
     background,
     document,
+    linkSource,
     positions,
     rotation,
     selectedId,
@@ -273,10 +284,12 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
     (event: React.PointerEvent<HTMLCanvasElement>) => {
       pointersRef.current.set(event.pointerId, { x: event.clientX, y: event.clientY });
       const point = toCanvasPoint(event);
-      const nodeId = placement ? hitTestPerson(hitInput(point)) : null;
+      const nodeId = placement || linking ? hitTestPerson(hitInput(point)) : null;
 
       const kind: DragState["kind"] = nodeId
-        ? "node"
+        ? linking
+          ? "link"
+          : "node"
         : mode === "galaxy" && (orbitMode ? !event.shiftKey : event.shiftKey || event.button === 2)
           ? "rotate"
           : "pan";
@@ -291,7 +304,7 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
       };
       event.currentTarget.setPointerCapture(event.pointerId);
     },
-    [hitInput, mode, orbitMode, placement, toCanvasPoint]
+    [hitInput, linking, mode, orbitMode, placement, toCanvasPoint]
   );
 
   const handlePointerMove = useCallback(
@@ -356,6 +369,25 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
       }
       if (!drag) return;
 
+      if (linking) {
+        // Le meme chemin sert au glisser (source posee au pointerdown) et aux deux
+        // clics (la source est gardee d'un clic a l'autre). Chaque issue est nommee
+        // par le parent : rien ne se cree en silence, et un clic dans le vide annule.
+        const source = drag.nodeId ?? linkSource;
+        const target = hitTestPerson(hitInput(toCanvasPoint(event)));
+        if (source && target && target !== source) {
+          onConnect(source, target);
+          setLinkSource(null);
+        } else if (source && target === source) {
+          setLinkSource(source);
+        } else if (!source && target) {
+          setLinkSource(target);
+        } else {
+          setLinkSource(null);
+        }
+        return;
+      }
+
       if (drag.moved > DRAG_THRESHOLD) return; // c'etait un glissement, pas un clic
 
       const input = hitInput(drag.start);
@@ -374,7 +406,7 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
       onSelect(null);
       onSelectRelation(null);
     },
-    [hitInput, onSelect, onSelectRelation, relations]
+    [hitInput, linkSource, linking, onConnect, onSelect, onSelectRelation, relations, toCanvasPoint]
   );
 
   const handleDoubleClick = useCallback(
@@ -453,6 +485,12 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
         case "g":
         case "G":
           onTogglePlacement();
+          setLinkSource(null);
+          return;
+        case "r":
+        case "R":
+          onToggleLinking();
+          setLinkSource(null);
           return;
         case "c":
         case "C":
@@ -466,6 +504,7 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
           setHelpOpen((value) => !value);
           return;
         case "Escape":
+          setLinkSource(null);
           setHelpOpen(false);
           onSelect(null);
           onSelectRelation(null);
@@ -480,6 +519,7 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
     centerOn,
     onHideSelected,
     onSelect,
+    onToggleLinking,
     onSelectRelation,
     onToggleLegend,
     onToggleMode,
@@ -491,9 +531,10 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
   ]);
 
   const cursor = useMemo(() => {
+    if (linking) return "copy";
     if (placement) return "grab";
     return mode === "galaxy" ? "move" : "crosshair";
-  }, [mode, placement]);
+  }, [linking, mode, placement]);
 
   const relationCount = relations.length;
 
@@ -526,8 +567,20 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
         <TextButton
           label={t("cartographie.togglePlacement")}
           pressed={placement}
-          onClick={onTogglePlacement}
+          onClick={() => {
+            setLinkSource(null);
+            onTogglePlacement();
+          }}
           icon={<Move className="h-4 w-4" aria-hidden="true" />}
+        />
+        <TextButton
+          label={t("cartographie.toggleLinking")}
+          pressed={linking}
+          onClick={() => {
+            setLinkSource(null);
+            onToggleLinking();
+          }}
+          icon={<Link2 className="h-4 w-4" aria-hidden="true" />}
         />
         <IconButton label={t("cartographie.helpOpen")} onClick={() => setHelpOpen((value) => !value)}>
           <HelpCircle className="h-4 w-4" aria-hidden="true" />

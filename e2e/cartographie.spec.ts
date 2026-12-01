@@ -110,6 +110,28 @@ test("une personne se selectionne sans viser la toile, et le mode placement s'an
 });
 
 /**
+ * Relier deux personnes par le chemin sans toile : c'est celui du clavier et du
+ * lecteur d'ecran, et le seul que Playwright peut viser sans dependre du pixel ou
+ * tombe un noeud.
+ */
+test("relier deux personnes sans viser la toile, et l'annoncer", async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto("/cartographie");
+  await page.getByRole("tab", { name: "Détails" }).click();
+
+  await page.getByLabel("Choisir une personne").selectOption("elise");
+  await page.getByLabel("Relier à", { exact: true }).selectOption("claire");
+  await page.getByRole("button", { name: "Créer le lien" }).click();
+
+  await expect(page.getByText(/Lien créé/)).toBeVisible();
+
+  // Le lien doit exister dans les donnees, pas seulement dans un message.
+  await page.getByRole("tab", { name: "Modifier" }).click();
+  await expect(page.getByRole("heading", { name: /Relations \(\d+\)/ })).toContainText("Relations (");
+  await expect(page.getByText("elise → claire")).toBeVisible();
+});
+
+/**
  * Les strategies au-dela d'une limite doivent exister SANS canvas, sinon elles ne sont
  * joignables ni au clavier ni au lecteur d'ecran : le regroupement se bascule dans les
  * reglages, et l'accordeon (isoler un groupe) dans les filtres.
