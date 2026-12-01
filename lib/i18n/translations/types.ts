@@ -1493,6 +1493,11 @@ export interface CartographieTranslations {
   linkCreated: string;
   linkSelf: string;
   linkModeHint: string;
+  helpArrows: string;
+  movePosition: string;
+  distanceTitle: string;
+  distanceHint: string;
+  distanceValue: string;
   helpPlacement: string;
   helpHelp: string;
   helpEscape: string;

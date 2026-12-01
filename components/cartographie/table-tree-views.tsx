@@ -3,7 +3,9 @@
 import { useMemo } from "react";
 
 import { useI18n } from "@/lib/i18n";
+import type { Positions } from "@/lib/cartographie/layout";
 import type { ResolvedDocument } from "@/lib/cartographie/schema";
+import { personDistances } from "@/lib/cartographie/view";
 
 /**
  * Vues sans canvas : tableau et arbre.
@@ -14,19 +16,59 @@ import type { ResolvedDocument } from "@/lib/cartographie/schema";
  * version abregee : deux representations d'un meme fait qui divergent sont pires
  * qu'une seule.
  */
-export function TableView({ document }: { document: ResolvedDocument }) {
+export function TableView({
+  document,
+  positions,
+  selectedId,
+}: {
+  document: ResolvedDocument;
+  /** Positions courantes : sans elles, aucune distance n'existe. */
+  positions?: Positions;
+  selectedId?: string | null;
+}) {
   const { t } = useI18n();
+  const distances = useMemo(
+    () => (positions ? personDistances(document.people, positions, selectedId ?? null) : null),
+    [document.people, positions, selectedId]
+  );
+  const selectedName = selectedId
+    ? document.people.find((person) => person.id === selectedId)?.name ?? selectedId
+    : null;
   const names = useMemo(
     () => new Map(document.people.map((person) => [person.id, person])),
     [document.people]
   );
 
+  const distanceBlock =
+    distances && distances.length > 0 ? (
+      <section className="rounded-xl border border-border bg-card p-3">
+        <h3 className="text-sm font-semibold">{t("cartographie.distanceTitle", { name: selectedName ?? "" })}</h3>
+        <p className="mt-1 text-xs text-muted-foreground">{t("cartographie.distanceHint")}</p>
+        <dl className="mt-2 flex flex-col gap-1 text-sm">
+          {distances.map(({ person, distance }) => (
+            <div key={person.id} className="flex items-baseline justify-between gap-3 border-b border-border/60 py-1 last:border-b-0">
+              <dt className="min-w-0 truncate">{person.name}</dt>
+              <dd className="shrink-0 font-mono text-xs text-muted-foreground">
+                {t("cartographie.distanceValue", { value: Math.round(distance) })}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+    ) : null;
+
   if (document.relations.length === 0) {
-    return <p className="text-sm text-muted-foreground">{t("cartographie.noRelations")}</p>;
+    return (
+      <div className="flex flex-col gap-4">
+        {distanceBlock}
+        <p className="text-sm text-muted-foreground">{t("cartographie.noRelations")}</p>
+      </div>
+    );
   }
 
   return (
     <div className="flex flex-col gap-4">
+      {distanceBlock}
       <div className="hidden overflow-hidden rounded-xl border border-border sm:block">
         <table className="w-full border-collapse text-sm">
           <thead className="bg-muted/40 text-left">

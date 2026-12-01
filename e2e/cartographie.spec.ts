@@ -110,6 +110,26 @@ test("une personne se selectionne sans viser la toile, et le mode placement s'an
 });
 
 /**
+ * L'accessibilite de la toile, deuxieme chemin : deplacer au clavier et lire les
+ * distances sans canvas. Sans ces deux chemins, le seul geste possible demande une
+ * souris et une visee au pixel.
+ */
+test("la personne selectionnee se deplace au clavier et la table donne les distances", async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto("/cartographie");
+  await page.getByRole("tab", { name: "Détails" }).click();
+  await page.getByLabel("Choisir une personne").selectOption("elise");
+
+  await page.getByRole("button", { name: "Placer les noeuds" }).click();
+  await page.keyboard.press("ArrowRight");
+  await expect(page.getByText(/Position :/)).toBeVisible();
+
+  await page.getByRole("button", { name: "Tableau" }).click();
+  await expect(page.getByRole("heading", { name: /Distances depuis/ })).toBeVisible();
+  await expect(page.getByText(/px$/).first()).toBeVisible();
+});
+
+/**
  * Relier deux personnes par le chemin sans toile : c'est celui du clavier et du
  * lecteur d'ecran, et le seul que Playwright peut viser sans dependre du pixel ou
  * tombe un noeud.

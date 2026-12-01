@@ -254,6 +254,36 @@ export interface KindOption {
 }
 
 /** Types de lien reellement presents, avec leur nombre d'occurrences. */
+/**
+ * Personnes triees par distance a une origine, pour la lecture sans canvas.
+ *
+ * Le tri est deterministe : distance, puis nom, puis identifiant. Sans le
+ * second critere, deux personnes equidistantes changeraient d'ordre d'un rendu a
+ * l'autre, et une capture d'ecran ne prouverait rien.
+ */
+export function personDistances(
+  people: ResolvedPerson[],
+  positions: Positions,
+  originId: string | null
+): Array<{ person: ResolvedPerson; distance: number }> | null {
+  if (!originId) return null;
+  const origin = positions[originId];
+  if (!origin) return null;
+  return people
+    .filter((person) => person.id !== originId && positions[person.id])
+    .map((person) => {
+      const point = positions[person.id]!;
+      const distance = Math.hypot(point.x - origin.x, point.y - origin.y, point.z - origin.z);
+      return { person, distance };
+    })
+    .sort(
+      (left, right) =>
+        left.distance - right.distance ||
+        left.person.name.localeCompare(right.person.name) ||
+        left.person.id.localeCompare(right.person.id)
+    );
+}
+
 export function kindOptions(document: ResolvedDocument): KindOption[] {
   const options = new Map<string, KindOption>();
   for (const relation of document.relations) {

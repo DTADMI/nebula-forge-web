@@ -672,7 +672,11 @@ export function CartographieClient() {
             ) : null}
 
             {view === "table" ? (
-              <TableView document={{ ...document, people: limited.people, relations: limited.relations }} />
+              <TableView
+                document={{ ...document, people: limited.people, relations: limited.relations }}
+                positions={positions}
+                selectedId={selectedId}
+              />
             ) : null}
             {view === "tree" ? (
               <TreeView document={{ ...document, people: limited.people, relations: limited.relations }} />

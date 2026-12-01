@@ -122,6 +122,8 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
   const dragRef = useRef<DragState | null>(null);
   /** Personne de depart du lien en cours, en mode « relier ». */
   const [linkSource, setLinkSource] = useState<string | null>(null);
+  /** Dernier deplacement au clavier, annonce : un mouvement muet est un mouvement perdu. */
+  const [moveNotice, setMoveNotice] = useState<string | null>(null);
   const pointersRef = useRef(new Map<number, { x: number; y: number }>());
   const pinchRef = useRef<{ distance: number; zoom: number } | null>(null);
 
@@ -492,6 +494,31 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
           onToggleLinking();
           setLinkSource(null);
           return;
+        case "ArrowUp":
+        case "ArrowDown":
+        case "ArrowLeft":
+        case "ArrowRight": {
+          // Le deplacement au clavier n'existe qu'en mode placement : ailleurs, les
+          // fleches font defiler la page, et le leur voler serait une surprise.
+          if (!placement || !selectedId) return;
+          const origin = positions[selectedId];
+          if (!origin) return;
+          event.preventDefault();
+          const step = event.shiftKey ? 40 : 8;
+          const shift: Record<string, [number, number]> = {
+            ArrowUp: [0, -step],
+            ArrowDown: [0, step],
+            ArrowLeft: [-step, 0],
+            ArrowRight: [step, 0],
+          };
+          const [dx, dy] = shift[event.key] ?? [0, 0];
+          const next = { x: origin.x + dx, y: origin.y + dy, z: origin.z };
+          onPlace(selectedId, next);
+          setMoveNotice(
+            t("cartographie.movePosition", { x: Math.round(next.x), y: Math.round(next.y) })
+          );
+          return;
+        }
         case "c":
         case "C":
           if (selectedId) centerOn(selectedId);
@@ -518,8 +545,12 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
   }, [
     centerOn,
     onHideSelected,
+    onPlace,
     onSelect,
     onToggleLinking,
+    placement,
+    positions,
+    t,
     onSelectRelation,
     onToggleLegend,
     onToggleMode,
@@ -593,6 +624,10 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
               : t("cartographie.hintGraph")}
         </span>
       </div>
+
+      <p role="status" aria-live="polite" className="sr-only">
+        {moveNotice}
+      </p>
 
       <div
         ref={wrapperRef}
