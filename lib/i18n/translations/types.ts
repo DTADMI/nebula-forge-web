@@ -79,6 +79,7 @@ export interface NavTranslations {
   partners: string;
   contact: string;
   careers: string;
+  code: string;
   blog: string;
   sponsors: string;
   simulator: string;
@@ -1629,6 +1630,21 @@ export interface Translations {
   errors: ErrorTranslations;
   blog: BlogTranslations;
   careers: CareersTranslations;
+  code: {
+    title: string;
+    subtitle: string;
+    licenceTitle: string;
+    licence: string;
+    licenceWhy: string;
+    reposTitle: string;
+    repoWeb: string;
+    repoSouche: string;
+    obtainTitle: string;
+    obtain: string;
+    obtainCta: string;
+    reuseTitle: string;
+    reuse: string;
+  };
   newsletter: NewsletterTranslations;
   sponsors: SponsorsTranslations;
   support: SupportTranslations;

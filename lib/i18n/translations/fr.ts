@@ -91,6 +91,7 @@ const fr: Translations = {
     simulator: "Simulateur",
     cartographie: "Cartographie",
     souche: "Souche",
+    code: "Code source",
     upcoming: "À venir",
     details: "Détails",
     legal: "Légal",
@@ -1063,6 +1064,25 @@ const fr: Translations = {
     filterModules: "Filtrer les modules par objectif",
   },
 
+  code: {
+    title: "Code source",
+    subtitle: "Ce site est un logiciel libre. Voici où et comment en obtenir la source.",
+    licenceTitle: "La licence",
+    licence:
+      "Le code de ce site et du moteur Souche est distribué sous GNU Affero General Public License, version 3 ou ultérieure (AGPL-3.0-or-later).",
+    licenceWhy:
+      "La clause réseau de l'AGPL demande que la source soit offerte aux personnes qui se servent du logiciel par un réseau. C'est exactement ce que cette page fait.",
+    reposTitle: "Ce qui est couvert",
+    repoWeb: "nebula-forge-web : ce site, la cartographie relationnelle et le laboratoire.",
+    repoSouche: "souche : le moteur d'évolution, copié dans lib/souche et vérifié par une garde de dérive.",
+    obtainTitle: "Obtenir la source",
+    obtain:
+      "Écrivez-nous : nous envoyons une archive du code correspondant à la version déployée, sans condition autre que la licence.",
+    obtainCta: "Demander la source",
+    reuseTitle: "Réutiliser, modifier",
+    reuse:
+      "Vous pouvez étudier, modifier et redistribuer ce code aux conditions de l'AGPL. Si vous l'exposez sur un réseau, vos utilisatrices et utilisateurs doivent pouvoir en obtenir la source de la même façon.",
+  },
   careers: {
     title: "Carrières",
     subtitle:

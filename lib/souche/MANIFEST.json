@@ -1,6 +1,7 @@
 {
   "generatedBy": "scripts/check-souche-drift.mjs --update",
   "source": "souche/src (moteur) et souche/src/app/charts (geometrie et traduction)",
+  "license": "AGPL-3.0-or-later",
   "files": {
     "engine/brain.ts": "3a7955ceaec68f942605d21dffee567ec1284ecbeae03d408a850dd15979fabb",
     "engine/charts.ts": "be07bda9fa2d4915cd7e9f23fc660cbe94b2b0d097137de47301ae2ba71bd2b9",

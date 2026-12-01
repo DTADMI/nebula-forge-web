@@ -74,6 +74,9 @@ function update() {
   const manifest = {
     generatedBy: "scripts/check-souche-drift.mjs --update",
     source: "souche/src (moteur) et souche/src/app/charts (geometrie et traduction)",
+    // La copie herite de la licence de la source, et cet identifiant est ecrit
+    // par le generateur : libre a la main, il deriverait au premier --update.
+    license: "AGPL-3.0-or-later",
     files: Object.fromEntries(COPIED.map(([name, sourcePath]) => [name, sourceHash(name, sourcePath)])),
   };
   writeFileSync(manifestPath(), JSON.stringify(manifest, null, 2) + "\n");

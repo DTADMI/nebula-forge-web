@@ -90,6 +90,7 @@ const en: Translations = {
     simulator: "Simulator",
     cartographie: "Map",
     souche: "Souche",
+    code: "Source code",
     upcoming: "Upcoming",
     details: "Details",
     legal: "Legal",
@@ -1053,6 +1054,25 @@ const en: Translations = {
     filterModules: "Filter modules by objective",
   },
 
+  code: {
+    title: "Source code",
+    subtitle: "This site is free software. Here is where and how to get its source.",
+    licenceTitle: "The licence",
+    licence:
+      "This site and the Souche engine are distributed under the GNU Affero General Public License, version 3 or later (AGPL-3.0-or-later).",
+    licenceWhy:
+      "The AGPL network clause requires that the source be offered to the people who use the software over a network. That is exactly what this page does.",
+    reposTitle: "What is covered",
+    repoWeb: "nebula-forge-web: this site, the relational map and the laboratory.",
+    repoSouche: "souche: the evolution engine, copied into lib/souche and checked by a drift guard.",
+    obtainTitle: "Getting the source",
+    obtain:
+      "Write to us: we send an archive of the code matching the deployed version, under no condition other than the licence.",
+    obtainCta: "Request the source",
+    reuseTitle: "Reuse, modify",
+    reuse:
+      "You may study, modify and redistribute this code under the AGPL. If you serve it over a network, your users must be able to get its source the same way.",
+  },
   careers: {
     title: "Careers",
     subtitle: "We're not actively hiring at the moment, but we're always excited to connect with talented people.",

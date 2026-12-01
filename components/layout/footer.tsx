@@ -37,6 +37,7 @@ export default function Footer() {
         { label: t("nav.terms"), href: "/legal/terms" },
         { label: t("nav.privacy"), href: "/legal/privacy" },
         { label: t("nav.cookies"), href: "/legal/cookies" },
+        { label: t("nav.code"), href: "/code" },
       ],
     }),
     [t]
