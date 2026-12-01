@@ -493,3 +493,18 @@ entrées. Quatre sont closes, une est close par une mesure :
 
 Vérification : `tsc`, `eslint`, 484 tests unitaires, 21 cas Playwright chromium
 (souche + cartographie), `next build`, puis le hook de commit.
+
+## Décisions de direction du 2026-11-30 (soir)
+
+Quatre arbitrages ont été rendus, et trois sont déjà appliqués.
+
+| Décision | État |
+| --- | --- |
+| Licence **copyleft** | **fait** : AGPL-3.0-or-later dans `nebula-forge-web` et `souche`, page `/code` qui offre la source (section 13), `CHANGELOG`, garde `licence-copyleft.test.ts`. Reste : publier un miroir public et mettre l'adresse dans `/code` |
+| **PWA** plutôt que Tauri ou Electron | **fait** pour NFW : service worker (réseau d'abord pour les navigations, même origine seulement), icônes 192 et 512, portée, enregistrement refusé en développement. Reste : la coquille Vite de `souche` (P6-06) |
+| Les **limites** ne doivent pas empêcher les fonctionnalités | **fait** pour le laboratoire : dezoom agrégé par sous-population, zoom sur une sous-population, échantillon déterministe borné à 2 000 blobs, avancée de 10 générations, et une notice qui dit toujours ce qui est dessiné |
+| **Cartographie** : relier par les quatre chemins, accessibilité par les deux premiers, étiquettes (effacement en dernier recours, survol, trait de rappel, mesure) | **planifié**, critères écrits dans `docs/technical/chantiers-cartographie-2026-11-30.md` et suivis dans `docs/action-plan.md` |
+
+Vérification de la passe : `tsc`, `eslint`, **497 tests unitaires**, 10 cas
+Playwright sur `/souche`, `check-souche-drift` (24 fichiers, 6/6 en autotest),
+`check-action-plan`, puis `next build` par le hook de commit.

@@ -66,6 +66,22 @@ observee, frequences alleliques, distribution des phenotypes, nuage de points.
 Une rangee de boutons permet de choisir les variables affichees. Le choix est
 local a la session ; il n'est pas encore sauvegarde.
 
+### Grande population : changer d'affichage, pas refuser
+
+La limite ne doit pas empecher de simuler. Trois modes, choisis dans la barre
+au-dessus de la scene, et **toujours annonces** :
+
+| Mode | Ce qu'il dessine | Ce qu'il permet |
+| --- | --- | --- |
+| Tous | jusqu'a 2 000 blobs, un par individu | lire la forme de la population |
+| Echantillon | 500 blobs tires par pas deterministe, donc reproductibles | garder une image stable quand 7 200 individus ne tiennent pas a l'ecran |
+| Par sous-population | un blob par sous-population, taille selon l'effectif, teinte selon le phenotype moyen | voir un cline ou une divergence sans dessiner 7 200 spheres |
+
+Un selecteur de sous-population restreint la scene a une seule (le zoom sur une
+zone), et un bouton « Avancer de 10 » parcourt un long document sans attendre le
+pas a pas. La decision vit dans `lib/souche/stage-display.ts`, pure et testee
+(`tests/unit/souche-stage-display.test.ts`).
+
 ### Rendu des individus
 
 Les blobs sont des spheres instanciees. Leur position est decorative :
@@ -107,6 +123,8 @@ message « Image enregistree »).
   16 ms, un Web Worker n'apporterait rien aujourd'hui ; le seuil est ecrit :
   au-dela de 16 ms par pas, ou si le formulaire laisse depasser ce pire cas, il
   faudra un worker.
+- Le stage 3D ne dessine pas plus de 2 000 blobs, mais **la limite ne refuse
+  rien** : elle change l'affichage (voir ci-dessous).
 - Le laboratoire n'edite pas un optimum par sous-population (seul l'optimum de la
   premiere est saisissable) ni un tableau de dominance par locus.
 
