@@ -3,21 +3,7 @@
 import dynamic from "next/dynamic";
 import { useCallback, useDeferredValue, useMemo, useRef, useState } from "react";
 import { useTheme } from "next-themes";
-import {
-  Download,
-  FileText,
-  Filter,
-  Info,
-  Layers,
-  Network,
-  PanelRightOpen,
-  Printer,
-  Table2,
-  Trash2,
-  Upload,
-  Waypoints,
-  X,
-} from "lucide-react";
+import { Activity, Download, FileText, Filter, Info, Layers, Network, PanelRightOpen, Printer, Table2, Trash2, Upload, Waypoints, X } from "lucide-react";
 
 import {
   AggregateToggle,
@@ -37,6 +23,8 @@ import { TableView, TreeView } from "@/components/cartographie/table-tree-views"
 import { dataUrlToBlob, downloadBlob } from "@/lib/download";
 import { useI18n } from "@/lib/i18n";
 import { downloadText, renderImageBlob, safeFilename } from "@/lib/cartographie/export";
+import { buildTrends } from "@/lib/cartographie/trends";
+import { TrendsPanel } from "@/components/cartographie/trends-panel";
 import { forceLayout, treeLayout, type Positions, type Vec3 } from "@/lib/cartographie/layout";
 import { parseCartographie, serializeDocument, toDraft } from "@/lib/cartographie/parse";
 import {
@@ -61,7 +49,7 @@ import {
 import { PEOPLE_AGGREGATE, RELATIONS_HARD } from "@/lib/cartographie/limits";
 import { SLIDER_BOUNDS } from "@/lib/cartographie/settings";
 
-type ViewMode = "graph" | "galaxy" | "tree" | "table";
+type ViewMode = "graph" | "galaxy" | "tree" | "table" | "trend";
 
 const Graph3D = dynamic(
   () => import("@/components/cartographie/graph-3d").then((mod) => mod.Graph3D),
@@ -82,6 +70,11 @@ const VIEWS: Array<{ id: ViewMode; icon: typeof Network; labelKey: string }> = [
   { id: "galaxy", icon: Waypoints, labelKey: "cartographie.viewGalaxy" },
   { id: "tree", icon: FileText, labelKey: "cartographie.viewTree" },
   { id: "table", icon: Table2, labelKey: "cartographie.viewTable" },
+  // « Tendances » n'est pas un mode degrade : c'est le mode qui repond aux
+  // questions qu'on se pose devant un grand document (ou sont les gens, quels
+  // liens dominent, est-ce que ca circule, qui est isole). Il est disponible a
+  // TOUTE taille, et devient le mode par defaut quand le detail ne l'est plus.
+  { id: "trend", icon: Activity, labelKey: "cartographie.viewTrend" },
 ];
 
 const SHEET_TABS: Array<{ id: SheetTab; icon: typeof Network; labelKey: string }> = [
@@ -167,6 +160,12 @@ export function CartographieClient() {
     [displayDocument, displayRelations]
   );
 
+  const limitedDocument = useMemo(
+    () => ({ ...document, people: limited.people, relations: limited.relations }),
+    [document, limited.people, limited.relations],
+  );
+  const trends = useMemo(() => buildTrends(document), [document]);
+  const trendDocument = useMemo(() => aggregateByGroup(limitedDocument), [limitedDocument]);
   const ids = useMemo(() => displayDocument.people.map((person) => person.id), [displayDocument.people]);
   const edges = useMemo(
     () => displayRelations.map((relation) => [relation.from, relation.to] as [string, string]),
@@ -624,6 +623,38 @@ export function CartographieClient() {
               </p>
             ) : null}
 
+            {view === "trend" ? (
+              <MapView
+                key="trend"
+                ref={mapRef}
+                document={trendDocument}
+                people={trendDocument.people}
+                relations={trendDocument.relations}
+                positions={positions}
+                mode="graph"
+                settings={{ ...settings, showLabels: true, showEdgeLabels: false }}
+                selectedId={null}
+                selectedRelation={null}
+                placement={false}
+                canvasRef={canvasRef}
+                searchInputRef={searchInputRef}
+                background={background}
+                dark={dark}
+                onSelect={() => undefined}
+                onSelectRelation={() => undefined}
+                onPlace={() => undefined}
+                onToggleLabels={() => undefined}
+                onToggleLegend={() => patchSettings({ showLegend: !settings.showLegend })}
+                onTogglePlacement={() => undefined}
+                linking={false}
+                onToggleLinking={() => undefined}
+                onConnect={() => undefined}
+                onToggleMode={() => setView("galaxy")}
+                onHideSelected={() => undefined}
+                onZoomChange={(value) => setZoomPercent(Math.round(value * 100))}
+              />
+            ) : null}
+
             {view === "graph" ? (
               <MapView
                 key={view}
@@ -685,6 +716,16 @@ export function CartographieClient() {
             {/* Le retour a la toile se fait par le selecteur de vues, juste au-dessus :
                 un second bouton ici serait le meme controle deux fois, et deux
                 controles identiques dans un ecran dense sont du bruit. */}
+            {view === "trend" ? (
+              <div className="rounded-xl border border-border bg-card p-3">
+                <h2 className="text-sm font-semibold">{t("cartographie.trendsTitle")}</h2>
+                <p className="mt-0.5 text-xs text-muted-foreground">{t("cartographie.trendsHint")}</p>
+                <div className="mt-3">
+                  <TrendsPanel trends={trends} />
+                </div>
+              </div>
+            ) : null}
+
             {view === "table" || view === "tree" ? (
               <p className="text-xs text-muted-foreground">{t("cartographie.canvasMissing")}</p>
             ) : null}

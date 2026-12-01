@@ -110,6 +110,24 @@ test("une personne se selectionne sans viser la toile, et le mode placement s'an
 });
 
 /**
+ * Le mode « Tendances » n'est pas un mode degrade : il repond a d'autres questions
+ * (ou sont les gens, quels liens dominent, est-ce que ca circule entre groupes, qui
+ * reste a l'ecart) et il est disponible a TOUTE taille, y compris sur l'exemple de
+ * sept personnes.
+ */
+test("le mode Tendances repond aux questions de structure, sans canvas", async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto("/cartographie");
+
+  await page.getByRole("button", { name: "Tendances" }).click();
+  await expect(page.getByRole("heading", { name: "Tendances" })).toBeVisible();
+  await expect(page.getByText("Répartition par groupe")).toBeVisible();
+  await expect(page.getByText("Composition des liens")).toBeVisible();
+  await expect(page.getByText("Personnes sans aucun lien")).toBeVisible();
+  await expect(page.getByText("Liens qui traversent deux groupes")).toBeVisible();
+});
+
+/**
  * L'accessibilite de la toile, deuxieme chemin : deplacer au clavier et lire les
  * distances sans canvas. Sans ces deux chemins, le seul geste possible demande une
  * souris et une visee au pixel.
