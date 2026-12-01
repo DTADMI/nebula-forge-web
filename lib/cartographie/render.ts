@@ -28,6 +28,16 @@ export interface SceneOptions {
   dark: boolean;
   /** Deplacement du cadrage (glisser-deposer), en pixels ecran. */
   offset?: { x: number; y: number };
+  /** Personne survolee : son etiquette est forcee, meme si elle a ete effacee. */
+  hoverId?: string | null;
+  /** Compteurs remplis par le rendu : etiquettes posees, effacees, decalees. */
+  labelMetrics?: {
+    placed: number;
+    skipped: number;
+    offset: number;
+    /** Boites posees : permet de verifier mecaniquement l'absence de chevauchement. */
+    boxes?: Array<{ x1: number; y1: number; x2: number; y2: number }>;
+  };
   /** Personne selectionnee : anneau clair et etiquettes forcees. */
   highlightId?: string | null;
   /** Voisinage mis en evidence (selection ou survol). */
@@ -301,6 +311,7 @@ export function drawScene(
   const edgeThickness = options.edgeThickness ?? DEFAULT_EDGE_THICKNESS;
   const showEdgeLabels = options.showEdgeLabels ?? options.showLabels;
   const selectedId = options.highlightId ?? null;
+  const hoverId = options.hoverId ?? null;
   const highlight = options.highlightIds ? new Set(options.highlightIds) : null;
   // Une etiquette illisible ne doit pas etre dessinee : sur un document dense et
   // dezoome, les noms se chevauchent et la carte devient un bloc de texte gris.
@@ -396,6 +407,16 @@ export function drawScene(
     const radius = radiusOf(point.scale);
 
     ctx.globalAlpha = isDimmed ? 0.3 : 1;
+    if (person.id === hoverId && !isSelected) {
+      // Survol : un halo discret dit que l'element repond, sans concurrencer
+      // l'anneau de selection qui, lui, dit ce qui est choisi.
+      ctx.beginPath();
+      ctx.arc(point.x, point.y, radius + 4, 0, Math.PI * 2);
+      ctx.fillStyle = person.color;
+      ctx.globalAlpha = isDimmed ? 0.08 : 0.12;
+      ctx.fill();
+      ctx.globalAlpha = isDimmed ? 0.3 : 1;
+    }
     if (highlight?.has(person.id) || isSelected) {
       ctx.beginPath();
       ctx.arc(point.x, point.y, radius + 7, 0, Math.PI * 2);
@@ -416,48 +437,90 @@ export function drawScene(
       isSelected ? 3 : 2
     );
 
-    const labelBaseline = point.y + radius + 5;
-    if ((labelsVisible || isSelected) && labelBaseline > 0 && labelBaseline < height - 2) {
+    const wantLabel = labelsVisible || isSelected || person.id === hoverId;
+    if (wantLabel) {
       ctx.font = fontOf(person);
-      ctx.textAlign = "center";
       ctx.textBaseline = "top";
-      const baseline = point.y + radius + 5;
-      // Une etiquette collee au bord serait coupee : on la ramene dans la toile
-      // plutot que de laisser un nom tronque, qui se lirait comme un autre nom.
-      const nameHalf = ctx.measureText(person.name).width / 2;
-      const labelX = Math.min(Math.max(point.x, nameHalf + 4), width - nameHalf - 4);
+      const nameWidth = ctx.measureText(person.name).width;
       const showSubtitle = Boolean(person.subtitle) && (secondaryVisible || isSelected);
-      const box = {
-        x1: labelX - nameHalf,
-        y1: baseline - 1,
-        x2: labelX + nameHalf,
-        y2: baseline + person.labelStyle.size + (showSubtitle ? person.labelStyle.size + 3 : 1),
-      };
+      const boxHeight = person.labelStyle.size + (showSubtitle ? person.labelStyle.size + 3 : 1);
 
-      // La personne selectionnee garde toujours son nom : c'est elle qu'on regarde.
-      if (!isSelected && overlapsPlaced(box)) {
-        // rien n'est dessine : un nom superpose serait un mauvais nom
+      // Quatre ancrages, essayes dans cet ordre : dessous (le defaut), dessus, a
+      // droite, a gauche. Le premier qui tient dans la toile sans chevaucher une
+      // boite deja posee gagne. Si aucun ne convient, aucun nom n'est dessine : un
+      // nom pose sur un autre ferait lire le mauvais nom sur le mauvais noeud, ce
+      // qui est pire qu'un nom absent. L'effacement reste donc le dernier recours.
+      const candidates: Array<{ x: number; y: number; align: CanvasTextAlign; leader: boolean }> = [
+        { x: point.x, y: point.y + radius + 5, align: "center", leader: false },
+        { x: point.x, y: point.y - radius - 5 - boxHeight, align: "center", leader: true },
+        { x: point.x + radius + 6, y: point.y - boxHeight / 2, align: "left", leader: true },
+        { x: point.x - radius - 6, y: point.y - boxHeight / 2, align: "right", leader: true },
+      ];
+
+      let anchor: { x: number; y: number; align: CanvasTextAlign; leader: boolean } | null = null;
+      let anchorBox: { x1: number; y1: number; x2: number; y2: number } | null = null;
+      for (const candidate of candidates) {
+        const x1 =
+          candidate.align === "center"
+            ? candidate.x - nameWidth / 2
+            : candidate.align === "left"
+              ? candidate.x
+              : candidate.x - nameWidth;
+        const box = { x1, y1: candidate.y - 1, x2: x1 + nameWidth, y2: candidate.y + boxHeight };
+        const insideCanvas = box.x1 >= 2 && box.x2 <= width - 2 && box.y1 >= 0 && box.y2 <= height - 2;
+        if (!insideCanvas) continue;
+        // La personne selectionnee garde toujours son nom : c'est elle qu'on regarde.
+        if (!isSelected && overlapsPlaced(box)) continue;
+        anchor = candidate;
+        anchorBox = box;
+        break;
+      }
+
+      if (!anchor || !anchorBox) {
+        if (options.labelMetrics) options.labelMetrics.skipped += 1;
       } else {
-        placedLabels.push(box);
+        placedLabels.push(anchorBox);
+        if (options.labelMetrics) {
+          options.labelMetrics.placed += 1;
+          if (anchor.leader) options.labelMetrics.offset += 1;
+          options.labelMetrics.boxes?.push(anchorBox);
+        }
+
+        // Trait de rappel : une etiquette decalee qui ne designerait pas son noeud
+        // serait attribuee au voisin, donc lue comme un autre nom.
+        if (anchor.leader) {
+          ctx.beginPath();
+          ctx.strokeStyle = person.color;
+          ctx.globalAlpha = isDimmed ? 0.2 : 0.45;
+          ctx.lineWidth = 1;
+          ctx.moveTo(point.x, point.y);
+          ctx.lineTo(
+            anchor.align === "left" ? anchorBox.x1 : anchor.align === "right" ? anchorBox.x2 : point.x,
+            anchor.y + boxHeight / 2
+          );
+          ctx.stroke();
+          ctx.globalAlpha = isDimmed ? 0.3 : 1;
+        }
+
+        ctx.textAlign = anchor.align;
         ctx.lineJoin = "round";
         ctx.strokeStyle = background;
         ctx.lineWidth = 3;
-        ctx.strokeText(person.name, labelX, baseline);
+        ctx.strokeText(person.name, anchor.x, anchor.y);
         ctx.fillStyle = labelColorOf(person, dark);
-        ctx.fillText(person.name, labelX, baseline);
+        ctx.fillText(person.name, anchor.x, anchor.y);
 
         if (showSubtitle && person.subtitle) {
           ctx.font = `${Math.max(9, person.labelStyle.size - 2)}px ${person.labelStyle.family}`;
-          const subtitleY = baseline + person.labelStyle.size + 2;
-          const subtitleHalf = ctx.measureText(person.subtitle).width / 2;
-          const subtitleX = Math.min(Math.max(point.x, subtitleHalf + 4), width - subtitleHalf - 4);
-          ctx.strokeText(person.subtitle, subtitleX, subtitleY);
+          const subtitleY = anchor.y + person.labelStyle.size + 2;
+          ctx.strokeText(person.subtitle, anchor.x, subtitleY);
           ctx.globalAlpha = 0.75;
-          ctx.fillText(person.subtitle, subtitleX, subtitleY);
+          ctx.fillText(person.subtitle, anchor.x, subtitleY);
           ctx.globalAlpha = isDimmed ? 0.3 : 1;
         }
       }
     }
+
     ctx.globalAlpha = 1;
   }
 

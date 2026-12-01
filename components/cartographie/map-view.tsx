@@ -124,6 +124,8 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
   const [linkSource, setLinkSource] = useState<string | null>(null);
   /** Dernier deplacement au clavier, annonce : un mouvement muet est un mouvement perdu. */
   const [moveNotice, setMoveNotice] = useState<string | null>(null);
+  /** Personne sous le pointeur : son nom s'affiche meme s'il a ete efface. */
+  const [hoverId, setHoverId] = useState<string | null>(null);
   const pointersRef = useRef(new Map<number, { x: number; y: number }>());
   const pinchRef = useRef<{ distance: number; zoom: number } | null>(null);
 
@@ -216,6 +218,7 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
       dark,
       offset: camera,
       highlightId: linkSource ?? selectedId,
+      hoverId,
       nodeSize: settings.nodeSize,
       edgeThickness: settings.edgeThickness,
       dimOthers: Boolean(selectedId),
@@ -226,6 +229,7 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
     dark,
     background,
     document,
+    hoverId,
     linkSource,
     positions,
     rotation,
@@ -331,7 +335,12 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
       }
 
       const drag = dragRef.current;
-      if (!drag) return;
+      if (!drag) {
+        // Hors glissement : le survol se lit au pointeur, pas au clic. Sans cela,
+        // un nom efface pour cause de collision serait introuvable.
+        setHoverId(hitTestPerson(hitInput(toCanvasPoint(event))));
+        return;
+      }
       const dx = event.clientX - drag.x;
       const dy = event.clientY - drag.y;
       drag.x = event.clientX;
@@ -356,7 +365,7 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
         onPlace(drag.nodeId, { x: base.x + world.x, y: base.y + world.y, z: base.z + world.z });
       }
     },
-    [onPlace, positions, rotation, setCamera, setZoom, size.height, size.width, zoom]
+    [hitInput, onPlace, toCanvasPoint, positions, rotation, setCamera, setZoom, size.height, size.width, zoom]
   );
 
   const handlePointerUp = useCallback(
@@ -563,9 +572,10 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView({
 
   const cursor = useMemo(() => {
     if (linking) return "copy";
+    if (hoverId && !placement) return "pointer";
     if (placement) return "grab";
     return mode === "galaxy" ? "move" : "crosshair";
-  }, [linking, mode, placement]);
+  }, [hoverId, linking, mode, placement]);
 
   const relationCount = relations.length;
 

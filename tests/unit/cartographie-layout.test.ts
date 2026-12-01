@@ -229,7 +229,9 @@ function createRecordingContext() {
     measureText: (text: string) => ({ width: text.length * 6 }),
   };
 
-  return { context: context as unknown as CanvasRenderingContext2D, texts, calls };
+  const metrics = { placed: 0, skipped: 0, offset: 0 };
+
+  return { context: context as unknown as CanvasRenderingContext2D, texts, calls, metrics };
 }
 
 describe("rendu canvas", () => {
@@ -289,7 +291,7 @@ describe("rendu canvas", () => {
     expect(texts).not.toContain("Legende");
   });
 
-  it("n'ecrit pas deux noms superposes, mais garde celui de la personne selectionnee", () => {
+  it("decale un nom en collision au lieu de l'effacer, et garde celui de la selection", () => {
     const stubbed: ResolvedPerson[] = [
       { ...document.people[0], id: "a", name: "Ada" },
       { ...document.people[1], id: "b", name: "Bruno" },
@@ -307,9 +309,16 @@ describe("rendu canvas", () => {
       showLegend: false,
       background: "#ffffff",
       dark: false,
+      labelMetrics: first.metrics,
     });
+    // Deux personnes au meme endroit : le second nom est DECALE (avec un trait de
+    // rappel) au lieu d'etre efface. L'effacement reste le dernier recours, quand
+    // les quatre ancrages sont pris.
     expect(first.texts).toContain("Ada");
-    expect(first.texts).not.toContain("Bruno");
+    expect(first.texts).toContain("Bruno");
+    expect(first.metrics.placed).toBe(2);
+    expect(first.metrics.skipped).toBe(0);
+    expect(first.metrics.offset).toBeGreaterThanOrEqual(1);
 
     const second = createRecordingContext();
     drawScene(second.context, single, samePlace, {
@@ -324,6 +333,29 @@ describe("rendu canvas", () => {
       highlightId: "b",
     });
     expect(second.texts).toContain("Bruno");
+  });
+
+  it("efface un nom quand les quatre ancrages sont deja pris", () => {
+    // Six personnes au meme point : quatre ancrages disponibles, donc deux noms
+    // doivent rester absents. C'est la preuve que le dernier recours existe encore.
+    const crowd = resolveDocument({
+      people: Array.from({ length: 6 }, (_, index) => ({ id: `p${index}`, name: `Nom${index}` })),
+    }).document;
+    const samePlace = Object.fromEntries(crowd.people.map((person) => [person.id, { x: 0, y: 0, z: 0 }]));
+    const recording = createRecordingContext();
+    drawScene(recording.context, crowd, samePlace, {
+      width: 800,
+      height: 600,
+      rotation: { x: 0, y: 0 },
+      zoom: 1,
+      showLabels: true,
+      showLegend: false,
+      background: "#ffffff",
+      dark: false,
+      labelMetrics: recording.metrics,
+    });
+    expect(recording.metrics.placed + recording.metrics.skipped).toBe(6);
+    expect(recording.metrics.skipped).toBeGreaterThan(0);
   });
 
   it("trace au moins un trait pour le lien declare", () => {
