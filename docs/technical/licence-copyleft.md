@@ -48,19 +48,25 @@ Le **contenu éditorial** (articles du blogue, images, textes de fiction) et les
 studio. Une licence de code n'accorde pas de droit sur un article, et l'inverse
 est vrai aussi.
 
-## Ce qui reste à faire, et pourquoi je ne l'ai pas fait
+## L'offre de source est publique, et vérifiée
 
-Le dépôt vit sur **Forgejo** (`forgejo:nebula-forge/nebula-forge-web.git`), un
-hôte qui n'est pas public aujourd'hui. Or une offre de source **accessible** est
-ce que la section 13 demande : une adresse qui ne répond pas n'est pas une offre.
-Deux remèdes, dans cet ordre :
+La section 13 demande une source **accessible**. Les deux dépôts sont donc
+publiés sur deux hôtes, et les quatre adresses répondent sans authentification
+(vérifié le 2026-11-30, HTTP 200 pour chacune) :
 
-1. **Publier un miroir public** (Forgejo public, GitHub ou GitLab) et mettre
-   l'adresse dans `/code`. C'est une action de direction, pas de développement :
-   elle engage un compte et une visibilité.
-2. En attendant, l'offre par **courriel** sur `/code` est conforme (la section 13
-   accepte une offre d'accès équivalent), et elle a l'avantage de nommer une
-   personne responsable.
+| Dépôt | GitHub | GitLab |
+| --- | --- | --- |
+| `nebula-forge-web` | `github.com/DTADMI/nebula-forge-web` | `gitlab.com/tadmidarryl/nebula-forge-web` |
+| `souche` | `github.com/DTADMI/souche` | `gitlab.com/tadmidarryl/souche` |
+
+La page `/code` porte les liens ; `tests/unit/licence-copyleft.test.ts` échoue si
+les adresses disparaissent de la page. Le **courriel** reste en second recours :
+si un dépôt devenait inaccessible, une archive suffit à satisfaire l'obligation.
+
+Les miroirs ne lancent aucune CI (workflows `.disabled`, pas de `.gitlab-ci.yml`,
+projets GitLab neutralisés) : l'état est vérifiable par
+`node scripts/nf-mirror-status.mjs`, et la procédure par
+`docs/technical/mirrors.md`.
 
 ## Vérification
 

@@ -1077,7 +1077,7 @@ const fr: Translations = {
     repoSouche: "souche : le moteur d'évolution, copié dans lib/souche et vérifié par une garde de dérive.",
     obtainTitle: "Obtenir la source",
     obtain:
-      "Écrivez-nous : nous envoyons une archive du code correspondant à la version déployée, sans condition autre que la licence.",
+      "Le code est public sur GitHub et sur GitLab, aux deux adresses ci-dessus. Si un dépôt devenait inaccessible, écrivez-nous : nous envoyons une archive du code correspondant à la version déployée, sans condition autre que la licence.",
     obtainCta: "Demander la source",
     reuseTitle: "Réutiliser, modifier",
     reuse:

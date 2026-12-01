@@ -508,3 +508,18 @@ Quatre arbitrages ont été rendus, et trois sont déjà appliqués.
 Vérification de la passe : `tsc`, `eslint`, **497 tests unitaires**, 10 cas
 Playwright sur `/souche`, `check-souche-drift` (24 fichiers, 6/6 en autotest),
 `check-action-plan`, puis `next build` par le hook de commit.
+
+## Miroirs publics et offre de source (2026-11-30, nuit)
+
+- `nebula-forge-web` et `souche` sont publiés sur **GitHub et GitLab**, les quatre
+  adresses répondent **200 sans authentification**, et les deux dépôts sont à jour.
+- La page `/code` porte les liens, le courriel reste le second recours, et
+  `tests/unit/licence-copyleft.test.ts` garde les adresses.
+- **Correction d'une affirmation fausse de la même journée** : les jetons GitHub et
+  GitLab n'étaient pas morts. Trois 401 successifs venaient de la sonde (`.env` de
+  la racine sans jeton, noms de variables supposés, extraction au quoting cassé).
+  Le résolveur unique est désormais `scripts/nf-mirror-status.mjs`, avec autotest
+  4/4 et sortie sans jamais afficher un secret ; la cause et la leçon sont écrites
+  dans `docs/technical/mirrors.md`.
+- Créer un dépôt **ne se fait pas par SSH** : GitLab accepte un push-to-create,
+  GitHub non. C'est ce qui a bloqué `souche` jusqu'à l'appel `POST /user/repos`.

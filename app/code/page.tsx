@@ -19,6 +19,41 @@ export const metadata: Metadata = {
  * contrepartie visible de la licence, et elle doit rester vraie : si le depot
  * demenage ou devient prive, c'est ici qu'il faut changer l'adresse.
  */
+/**
+ * Deux miroirs publics du meme depot, verifies accessibles sans authentification
+ * le 2026-11-30. Les adresses sont ecrites ici, en un seul endroit, pour qu'une
+ * migration de miroir se corrige une fois et se voie dans le test.
+ */
+const MIRRORS = {
+  github: "https://github.com/DTADMI",
+  gitlab: "https://gitlab.com/tadmidarryl",
+} as const;
+
+function RepoLinks({ name }: { name: keyof typeof REPOS }) {
+  const { github, gitlab } = REPOS[name];
+  return (
+    <span className="inline-flex gap-2">
+      <a href={github} className="underline underline-offset-2 hover:text-foreground" rel="noopener">
+        GitHub
+      </a>
+      <a href={gitlab} className="underline underline-offset-2 hover:text-foreground" rel="noopener">
+        GitLab
+      </a>
+    </span>
+  );
+}
+
+const REPOS = {
+  "nebula-forge-web": {
+    github: `${MIRRORS.github}/nebula-forge-web`,
+    gitlab: `${MIRRORS.gitlab}/nebula-forge-web`,
+  },
+  souche: {
+    github: `${MIRRORS.github}/souche`,
+    gitlab: `${MIRRORS.gitlab}/souche`,
+  },
+} as const;
+
 export default async function CodeSourcePage() {
   const { t } = await getServerTranslations();
   const mailto = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Demande de source AGPL")}`;
@@ -43,8 +78,14 @@ export default async function CodeSourcePage() {
           {t("code.reposTitle")}
         </h2>
         <ul className="mt-2 flex list-disc flex-col gap-1 pl-5 text-sm text-muted-foreground">
-          <li>{t("code.repoWeb")}</li>
-          <li>{t("code.repoSouche")}</li>
+          <li>
+            {t("code.repoWeb")}{" "}
+            <RepoLinks name="nebula-forge-web" />
+          </li>
+          <li>
+            {t("code.repoSouche")}{" "}
+            <RepoLinks name="souche" />
+          </li>
         </ul>
       </section>
 

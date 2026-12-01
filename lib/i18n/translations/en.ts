@@ -1067,7 +1067,7 @@ const en: Translations = {
     repoSouche: "souche: the evolution engine, copied into lib/souche and checked by a drift guard.",
     obtainTitle: "Getting the source",
     obtain:
-      "Write to us: we send an archive of the code matching the deployed version, under no condition other than the licence.",
+      "The code is public on GitHub and GitLab, at the two addresses above. If a repository became unreachable, write to us: we send an archive of the code matching the deployed version, under no condition other than the licence.",
     obtainCta: "Request the source",
     reuseTitle: "Reuse, modify",
     reuse:

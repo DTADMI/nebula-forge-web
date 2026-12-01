@@ -36,6 +36,15 @@ describe("licence et offre de source", () => {
     expect(page).toContain("CONTACT_EMAIL");
   });
 
+  it("l'offre de source renvoie a des miroirs publics verifiables", () => {
+    const page = read("app/code/page.tsx");
+    expect(page).toContain("https://github.com/DTADMI");
+    expect(page).toContain("https://gitlab.com/tadmidarryl");
+    // Un seul endroit pour les adresses : les deux depots en derivent.
+    expect(page).toContain("MIRRORS.github");
+    expect(page).toContain("MIRRORS.gitlab");
+  });
+
   it("la copie du moteur herite de la licence de la source", () => {
     const manifest = JSON.parse(read("lib/souche/MANIFEST.json")) as { license?: string };
     expect(manifest.license).toBe("AGPL-3.0-or-later");
