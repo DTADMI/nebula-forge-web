@@ -110,14 +110,26 @@ describe("resolution du document de cartographie", () => {
     expect(document.legend.entries.length).toBeGreaterThan(0);
   });
 
-  it("refuse un document au-dela du plafond de personnes, en nommant le remede", () => {
-    const people = Array.from({ length: 501 }, (_, index) => ({ id: `p${index}`, name: `P${index}` }));
+  it("refuse un document au-dela du plafond dur, en nommant le chiffre et le remede", () => {
+    const people = Array.from({ length: 1201 }, (_, index) => ({ id: `p${index}`, name: `P${index}` }));
     const { document, problems } = resolveDocument({ people });
 
     expect(document.people).toHaveLength(0);
-    expect(problems.join(" ")).toContain("501");
-    expect(problems.join(" ")).toContain("500 au maximum");
+    expect(problems.join(" ")).toContain("1201");
+    expect(problems.join(" ")).toContain("1200 au maximum");
     expect(problems.join(" ")).toContain("regroupez");
+    // Le refus porte la mesure qui le justifie, pas un « trop gros » muet.
+    expect(problems.join(" ")).toContain("413 ms");
+  });
+
+  it("accepte 600 personnes : le detail n'est plus disponible, le document si", () => {
+    const people = Array.from({ length: 600 }, (_, index) => ({ id: `p${index}`, name: `P${index}` }));
+    const { document, problems } = resolveDocument({ people });
+
+    // C'est le coeur de la doctrine : au-dela du detail, on ne refuse pas le
+    // document, on change de mode (Tendances, decide par l'interface).
+    expect(problems).toHaveLength(0);
+    expect(document.people).toHaveLength(600);
   });
 
   it("refuse un document au-dela du plafond de liens", () => {

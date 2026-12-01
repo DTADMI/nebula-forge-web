@@ -1641,6 +1641,8 @@ const fr: Translations = {
     viewGraph: "Graphe 2D",
     viewGalaxy: "Galaxie 3D",
     viewTree: "Arbre",
+    detailUnavailable: "Vue indisponible au-delà de {limit} personnes : aucun nom ne se retrouve sur une toile de cette taille, donc le détail serait illisible plutôt que lent. Le mode Tendances répond aux questions de structure.",
+    openTrend: "{people} personnes, au-delà de {limit} : ouverture en mode Tendances, où le détail par personne n'est plus disponible.",
     viewTrend: "Tendances",
     trendsTitle: "Tendances",
     trendsHint: "Ce que ce document dit sans qu'on lise un seul nom : où sont les personnes, quels liens dominent, ce qui circule entre les groupes, et qui reste à l'écart.",

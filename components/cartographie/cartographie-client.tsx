@@ -46,7 +46,7 @@ import {
   shouldSuggestAggregation,
   type MapFilters,
 } from "@/lib/cartographie/view";
-import { PEOPLE_AGGREGATE, RELATIONS_HARD } from "@/lib/cartographie/limits";
+import { PEOPLE_AGGREGATE, PEOPLE_TREND, RELATIONS_HARD } from "@/lib/cartographie/limits";
 import { SLIDER_BOUNDS } from "@/lib/cartographie/settings";
 
 type ViewMode = "graph" | "galaxy" | "tree" | "table" | "trend";
@@ -105,6 +105,7 @@ export function CartographieClient() {
   const [placement, setPlacement] = useState(false);
   const [linking, setLinking] = useState(false);
   const [linkNotice, setLinkNotice] = useState<string | null>(null);
+
   const [manualPositions, setManualPositions] = useState<Record<string, Vec3>>({});
   const [zoomPercent, setZoomPercent] = useState(100);
   const [importText, setImportText] = useState("");
@@ -121,6 +122,9 @@ export function CartographieClient() {
 
   const resolved = useMemo(() => resolveDocument(draft), [draft]);
   const document = resolved.document;
+
+  /** Le detail par noeud n'est pas seulement lent au-dela de people.trend : il est illisible. */
+  const detailUnavailable = document.people.length > PEOPLE_TREND;
 
   // Masquer un groupe se resout en personnes masquees : un seul filtre circule
   // ensuite, donc la toile, le tableau et le compteur ne peuvent pas diverger.
@@ -248,6 +252,19 @@ export function CartographieClient() {
         setSelectedId(null);
         setSelectedRelation(null);
         setTab("views");
+        if (result.document.people.length > PEOPLE_TREND) {
+          // Au-dela de 500 personnes, un nom ne se retrouve plus : le mode
+          // Tendances n'est pas un repli, c'est le seul mode qui repond.
+          setView("trend");
+          setLinkNotice(
+            t("cartographie.openTrend", {
+              people: result.document.people.length,
+              limit: PEOPLE_TREND,
+            })
+          );
+        } else {
+          setLinkNotice(null);
+        }
         setExportNotice(
           t("cartographie.importDone", {
             people: result.document.people.length,
@@ -496,13 +513,21 @@ export function CartographieClient() {
         <div className="grid h-full min-h-0 items-stretch gap-4 lg:grid-cols-[minmax(0,1fr)_22rem]">
           <section className="flex min-h-0 min-w-0 flex-1 flex-col gap-3" aria-label={t("cartographie.viewsLabel")}>
             <div className="flex flex-wrap items-center gap-1.5">
-              {VIEWS.map((entry) => (
+              {VIEWS.map((entry) => {
+                const needsDetail = entry.id === "graph" || entry.id === "galaxy";
+                const disabled = needsDetail && detailUnavailable;
+                return (
                 <button
                   key={entry.id}
                   type="button"
                   aria-pressed={view === entry.id}
+                  disabled={disabled}
                   onClick={() => setView(entry.id)}
-                  title={t(entry.labelKey)}
+                  title={
+                    disabled
+                      ? t("cartographie.detailUnavailable", { limit: PEOPLE_TREND })
+                      : t(entry.labelKey)
+                  }
                   className={`inline-flex items-center gap-1.5 rounded-md border px-2.5 py-1.5 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 ${
                     view === entry.id
                       ? "border-primary bg-primary/10 font-medium text-foreground"
@@ -512,7 +537,8 @@ export function CartographieClient() {
                   <entry.icon className="h-4 w-4" aria-hidden="true" />
                   {t(entry.labelKey)}
                 </button>
-              ))}
+                );
+              })}
             </div>
 
             <div className="flex flex-wrap items-center gap-2">

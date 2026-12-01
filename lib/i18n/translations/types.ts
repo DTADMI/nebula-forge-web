@@ -1543,6 +1543,8 @@ export interface CartographieTranslations {
   viewGraph: string;
   viewGalaxy: string;
   viewTree: string;
+  detailUnavailable: string;
+  openTrend: string;
   viewTrend: string;
   trendsTitle: string;
   trendsHint: string;

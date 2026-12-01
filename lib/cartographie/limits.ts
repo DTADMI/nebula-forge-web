@@ -27,9 +27,14 @@ export interface Limit {
 
 export const LIMITS = {
   "people.hard": {
+    value: 1200,
+    unit: "personnes",
+    why: "mesure du 2026-12-01 (options par defaut, 3 liens par personne) : 413 ms par recalcul a 1 200 personnes, contre 1 244 ms a 2 000 ; au-dela de 1 200 un recalcul depasse la seconde et la carte ne repond plus",
+  },
+  "people.trend": {
     value: 500,
     unit: "personnes",
-    why: "mesure : 315 ms par recalcul a 500 personnes ; au-dela, la carte ne repond plus au geste, quelle que soit la strategie d'affichage",
+    why: "au-dela de 500 personnes, aucun nom ne se retrouve et aucune structure ne se percoit : le mode Tendances devient le mode par defaut et le detail par noeud n'est plus disponible, parce qu'il serait faux et non pas seulement lent",
   },
   "people.soft": {
     value: 200,
@@ -177,6 +182,7 @@ export function limit(id: LimitId): number {
 
 export const PEOPLE_HARD = limit("people.hard");
 export const PEOPLE_SOFT = limit("people.soft");
+export const PEOPLE_TREND = limit("people.trend");
 export const PEOPLE_AGGREGATE = limit("people.aggregate");
 export const RELATIONS_HARD = limit("relations.hard");
 export const RELATIONS_SOFT = limit("relations.soft");

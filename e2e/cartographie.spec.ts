@@ -110,6 +110,38 @@ test("une personne se selectionne sans viser la toile, et le mode placement s'an
 });
 
 /**
+ * Au-dela de 500 personnes, le detail n'est pas « ralenti » : il est illisible.
+ * L'import ouvre donc le mode Tendances, et les vues de detail deviennent
+ * indisponibles AVEC leur raison, tandis qu'un document de 600 personnes reste
+ * parfaitement consultable.
+ */
+test("au-dela de 500 personnes, l'import ouvre les Tendances et retire le detail", async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto("/cartographie");
+  await page.getByRole("tab", { name: "Importer" }).click();
+
+  const people = Array.from({ length: 600 }, (_, index) => ({
+    id: `p${index}`,
+    name: `Personne ${index}`,
+    group: index % 3 ? "g1" : "g2",
+  }));
+  const relations = Array.from({ length: 300 }, (_, index) => ({
+    from: `p${index}`,
+    to: `p${index + 1}`,
+  }));
+  await page.getByLabel("Ou collez le contenu").fill(
+    JSON.stringify({ title: "Grand", people, relations }),
+  );
+  await page.getByRole("button", { name: "Analyser" }).click();
+
+  await expect(page.getByText(/ouverture en mode Tendances/)).toBeVisible();
+  await expect(page.getByRole("button", { name: "Tendances" })).toHaveAttribute("aria-pressed", "true");
+  await expect(page.getByRole("button", { name: "Graphe" })).toBeDisabled();
+  await expect(page.getByRole("button", { name: "Galaxie 3D" })).toBeDisabled();
+  await expect(page.getByText("Répartition par groupe")).toBeVisible();
+});
+
+/**
  * Le mode « Tendances » n'est pas un mode degrade : il repond a d'autres questions
  * (ou sont les gens, quels liens dominent, est-ce que ca circule entre groupes, qui
  * reste a l'ecart) et il est disponible a TOUTE taille, y compris sur l'exemple de

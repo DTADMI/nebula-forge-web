@@ -1628,6 +1628,8 @@ const en: Translations = {
     viewGraph: "2D graph",
     viewGalaxy: "3D galaxy",
     viewTree: "Tree",
+    detailUnavailable: "View unavailable beyond {limit} people: no name can be found on a canvas that size, so the detail would be unreadable rather than slow. The Trends mode answers the structure questions.",
+    openTrend: "{people} people, beyond {limit}: opened in Trends mode, where per-person detail is no longer available.",
     viewTrend: "Trends",
     trendsTitle: "Trends",
     trendsHint: "What this document says without reading a single name: where people are, which links dominate, what crosses groups, and who stays out.",

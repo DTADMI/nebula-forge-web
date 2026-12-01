@@ -229,7 +229,7 @@ export function resolveDocument(raw: unknown): ResolveResult {
   const relationCount = Array.isArray(candidate?.relations) ? candidate.relations.length : 0;
   if (peopleCount > PEOPLE_HARD) {
     problems.push(
-      `personnes : ${peopleCount} trouvees, ${PEOPLE_HARD} au maximum. Decoupez le document, ou regroupez les personnes par groupe avant d'importer.`
+      `personnes : ${peopleCount} trouvees, ${PEOPLE_HARD} au maximum. Au-dela, un recalcul de disposition depasse la seconde (413 ms mesures a 1 200, 1 244 ms a 2 000). Decoupez le document, ou regroupez les personnes par groupe avant d'importer.`
     );
   }
   if (relationCount > RELATIONS_HARD) {

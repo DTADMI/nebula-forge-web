@@ -278,7 +278,8 @@ perceptible, et un curseur qui ne fait rien est un controle mort.
 
 | Identifiant | Valeur | Unite | Pourquoi cette valeur | Strategie au-dela |
 | --- | --- | --- | --- | --- |
-| `people.hard` | 500 | personnes | mesure : 315 ms par recalcul a 500 personnes | Strategie 3 et 5 : refus argumente, puis regroupement |
+| `people.hard` | 1200 | personnes | mesure du 2026-12-01 : 413 ms par recalcul a 1 200, 1 244 ms a 2 000, donc un recalcul depasse la seconde au-dela | Strategie 3 : refus argumente, avec le chiffre et le remede |
+| `people.trend` | 500 | personnes | au-dela de 500, aucun nom ne se retrouve et aucune structure ne se percoit : le detail serait faux, pas seulement lent | Strategie 6 (mode Tendances) : le detail devient indisponible, le mode de structure devient le defaut |
 | `people.soft` | 200 | personnes | mesure : 60 ms par recalcul, derniere valeur ou un reglage reste instantane a l'oeil | Strategie 1 : plafond d'affichage annonce |
 | `people.aggregate` | 60 | personnes | au-dela de 60 noeuds, les etiquettes se chevauchent sur une toile de 900 x 560 | Strategie 2 : regroupement propose, accordeon pour le detail |
 | `relations.hard` | 2000 | liens | quatre liens par personne au plafond dur | Strategie 3 : refus argumente |
@@ -365,6 +366,24 @@ superposes sont deja illisibles sur huit personnes.
 
 **Ce qu'elle ne fait pas.** Elle ne fusionne pas les types de lien differents dans la
 legende : leurs couleurs restent celles de la legende, seul le trait est partage.
+
+### Strategie 6. Mode d'objectif, pas mode degrade
+
+**Ce qu'elle fait.** Au-dela de `people.trend` (500 personnes), l'import ouvre le
+document en **mode Tendances** : repartition par groupe, composition des liens, part
+des liens croises, personne la plus liee, isolement. Les vues de detail (graphe,
+galaxie) deviennent **indisponibles** avec leur raison, parce qu'elles seraient
+fausses et non pas seulement lentes.
+
+**Quand.** Toujours : `people.trend` decide de la disponibilite du detail, jamais
+de l'acces au document. Un document de 600 personnes s'ouvre, il s'ouvre autrement.
+
+**Ce qu'elle coute.** Rien de mesurable : le mode Tendances dessine un noeud par
+groupe declare, donc son cout ne depend plus du nombre de personnes.
+
+**Ce qu'elle ne fait pas.** Elle n'invente pas de flux ni d'evolution : ces modes
+demandent une donnee (direction, etat anterieur) que les documents ne portent pas
+toujours, et ils sont suivis dans le plan, avec leur critere d'entree.
 
 ### Strategie 5. Budget d'iterations constant, et calcul differe
 
