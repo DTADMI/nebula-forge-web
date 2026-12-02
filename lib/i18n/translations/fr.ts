@@ -1443,6 +1443,8 @@ const fr: Translations = {
       hintExportImage: "Télécharge la scène 3D telle qu'elle est affichée, rotations comprises.",
       optimumDeme: "Optimum {n}",
       display: "Affichage",
+      displayDensity: "Densité",
+      individualModeGone: "Mode par individu retiré : {people} personnes, au-delà de ce qu'un blob par personne peut montrer. L'agrégation et la densité travaillent à cette échelle.",
       displayAll: "Tous",
       displaySample: "Échantillon",
       displayDemes: "Par sous-population",

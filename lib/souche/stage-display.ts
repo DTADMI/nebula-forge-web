@@ -12,7 +12,19 @@ import { phenotypeOf, type Individual, type SimulationState } from "@/lib/souche
  */
 export const STAGE_BLOB_CAP = 2000;
 
-export type StageDisplayMode = "all" | "sample" | "demes";
+/**
+ * Au-dela de ce nombre, dessiner un blob par individu ne montre plus des individus :
+ * ca montre une masse. Le mode « tous » est donc INDISPONIBLE, et pas seulement
+ * echantillonne : un mode qui ment sur ce qu'il dessine doit disparaitre, pas
+ * s'approximer. Les modes qui travaillent a cette echelle sont l'agregation (un blob
+ * par sous-population) et la densite (un point par individu, sans identite).
+ */
+export const INDIVIDUAL_MODE_MAX = STAGE_BLOB_CAP;
+
+/** Au-dela, meme la densite doit etre bornee : au-dela on ne dessine plus, on compte. */
+export const DENSITY_CAP = 8000;
+
+export type StageDisplayMode = "all" | "sample" | "demes" | "density";
 
 export interface StageDisplay {
   mode: StageDisplayMode;
@@ -95,6 +107,22 @@ function hueFor(phenotype: number): number {
  * Fonction pure et exportee : c'est elle qui decide ce qu'on voit, donc elle se
  * teste sans WebGL.
  */
+/**
+ * Modes disponibles pour une population donnee.
+ *
+ * La regle demandee : les limites changent de mode et DESACTIVENT les modes
+ * incompatibles. Le mode « tous » disparait donc au-dela de INDIVIDUAL_MODE_MAX,
+ * tandis que l'agregation et la densite restent, et l'echantillon reste aussi parce
+ * qu'il est compte et annonce.
+ */
+export function availableModes(people: number): StageDisplayMode[] {
+  const modes: StageDisplayMode[] = [];
+  if (people <= INDIVIDUAL_MODE_MAX) modes.push("all", "sample");
+  else modes.push("sample");
+  modes.push("demes", "density");
+  return modes;
+}
+
 export function stageBlobs(
   state: SimulationState,
   display: StageDisplay,
@@ -130,8 +158,36 @@ export function stageBlobs(
     };
   }
 
+  if (display.mode === "density") {
+    // Densite : un point par individu, taille fixe et teinte unique. Aucune identite,
+    // donc aucune selection : ce mode repond a « ou est la masse », pas a « qui ».
+    const densityStride = pool.length > DENSITY_CAP ? Math.ceil(pool.length / DENSITY_CAP) : 1;
+    const dots =
+      densityStride === 1 ? pool : pool.filter((_, index) => index % densityStride === 0);
+    const blobs: StageBlob[] = dots.map((individual) => ({
+      key: `dot-${individual.id}`,
+      id: null,
+      position: positionOf(individual, state),
+      size: 1.1,
+      hue: 0.56,
+    }));
+    return {
+      blobs,
+      stats: {
+        total: pool.length,
+        shown: dots.length,
+        blobs: blobs.length,
+        aggregated: false,
+        sampled: dots.length < pool.length,
+      },
+    };
+  }
+
   const cap = Math.max(1, Math.min(display.mode === "sample" ? display.cap : STAGE_BLOB_CAP, STAGE_BLOB_CAP));
-  const stride = display.mode === "all" && pool.length <= cap ? 1 : Math.ceil(pool.length / cap);
+  // « tous » ne s'echantillonne pas : au-dela du plafond il est indisponible (voir
+  // availableModes), donc ici une population trop grande est dessinee bornee et
+  // declaree, ce qui n'arrive que si l'appelant a ignore la regle.
+  const stride = pool.length <= cap ? 1 : Math.ceil(pool.length / cap);
   const chosen = stride === 1 ? pool : pool.filter((_, index) => index % stride === 0);
 
   const blobs: StageBlob[] = chosen.map((individual) => {

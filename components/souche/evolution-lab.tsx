@@ -27,6 +27,7 @@ import {
 } from "@/lib/souche/engine";
 
 import {
+  availableModes,
   stageBlobs,
   type StageDisplay,
   type StageDisplayMode,
@@ -398,15 +399,23 @@ export function EvolutionLab() {
     Math.max(1, Math.round(advanced.columns)),
     Math.max(1, config.demes),
   );
+  // Modes disponibles pour cette population : au-dela du plafond, le mode visuel par
+  // individu disparait au lieu d'etre echantillonne.
+  const modes = useMemo(() => availableModes(state.individuals.length), [state.individuals.length]);
+  const effectiveMode: StageDisplayMode = modes.includes(displayMode)
+    ? displayMode
+    : budget.forceAggregate
+      ? "demes"
+      : "density";
   const display = useMemo<StageDisplay>(
     () => ({
       // Le budget impose l'affichage agrege : un blob par sous-population. Ce n'est
       // pas un refus, c'est la seule facon de dessiner 7 200 individus lisiblement.
-      mode: budget.forceAggregate ? "demes" : displayMode,
+      mode: budget.forceAggregate ? "demes" : effectiveMode,
       cap: 500,
       deme: displayDeme !== null && displayDeme < config.demes ? displayDeme : null,
     }),
-    [budget.forceAggregate, config.demes, displayDeme, displayMode],
+    [budget.forceAggregate, config.demes, displayDeme, effectiveMode],
   );
   const stage = useMemo(() => stageBlobs(state, display), [display, state]);
   const displayNotice = useMemo(() => {
@@ -522,7 +531,7 @@ export function EvolutionLab() {
             <label className="flex items-center gap-1.5">
               <span className="text-muted-foreground">{t("souche.lab.display")}</span>
               <select
-                value={budget.forceAggregate ? "demes" : displayMode}
+                value={budget.forceAggregate ? "demes" : effectiveMode}
                 disabled={budget.forceAggregate}
                 aria-label={t("souche.lab.display")}
                 title={
@@ -533,9 +542,12 @@ export function EvolutionLab() {
                 onChange={(event) => setDisplayMode(event.target.value as StageDisplayMode)}
                 className="rounded-md border border-border bg-background px-2 py-1 text-xs text-foreground"
               >
-                <option value="all">{t("souche.lab.displayAll")}</option>
+                <option value="all" disabled={!modes.includes("all")}>
+                  {t("souche.lab.displayAll")}
+                </option>
                 <option value="sample">{t("souche.lab.displaySample")}</option>
                 <option value="demes">{t("souche.lab.displayDemes")}</option>
+                <option value="density">{t("souche.lab.displayDensity")}</option>
               </select>
             </label>
             <label className="flex items-center gap-1.5">
@@ -560,6 +572,11 @@ export function EvolutionLab() {
             <p role="status" className="text-muted-foreground">
               {displayNotice}
             </p>
+            {!modes.includes("all") ? (
+              <p className="w-full text-xs text-muted-foreground">
+                {t("souche.lab.individualModeGone", { people: state.individuals.length })}
+              </p>
+            ) : null}
             {budget.overBudget ? (
               <p className="w-full text-xs text-amber-500">
                 {t("souche.lab.budgetOver", { pairs: budget.pairs, budget: PAIR_BUDGET_LITERAL })}

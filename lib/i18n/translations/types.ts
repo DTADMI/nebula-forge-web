@@ -1352,6 +1352,8 @@ export interface SoucheTranslations {
     hintExportImage: string;
     optimumDeme: string;
     display: string;
+    displayDensity: string;
+    individualModeGone: string;
     displayAll: string;
     displaySample: string;
     displayDemes: string;

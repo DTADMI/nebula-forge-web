@@ -71,11 +71,16 @@ local a la session ; il n'est pas encore sauvegarde.
 La limite ne doit pas empecher de simuler. Trois modes, choisis dans la barre
 au-dessus de la scene, et **toujours annonces** :
 
-| Mode | Ce qu'il dessine | Ce qu'il permet |
-| --- | --- | --- |
-| Tous | jusqu'a 2 000 blobs, un par individu | lire la forme de la population |
-| Echantillon | 500 blobs tires par pas deterministe, donc reproductibles | garder une image stable quand 7 200 individus ne tiennent pas a l'ecran |
-| Par sous-population | un blob par sous-population, taille selon l'effectif, teinte selon le phenotype moyen | voir un cline ou une divergence sans dessiner 7 200 spheres |
+| Mode | Ce qu'il dessine | Ce qu'il permet | Disponibilite |
+| --- | --- | --- | --- |
+| Tous | un blob par individu | lire la forme de la population | **retire au-dela de 2 000 personnes** : un blob par personne y mentirait sur ce qu'il dessine |
+| Echantillon | 500 blobs tires par pas deterministe, donc reproductibles | garder une image stable quand tout ne tient pas | toute taille |
+| Par sous-population | un blob par sous-population, taille selon l'effectif, teinte selon le phenotype moyen | voir un cline ou une divergence sans dessiner 7 200 spheres | toute taille |
+| Densite | un point par individu, taille fixe, teinte unique, aucune identite | voir ou est la masse | toute taille (borne a 8 000 points, puis declare) |
+
+La regle tenue : une limite **retire** le mode incompatible au lieu de l'approxime, et
+les modes qui travaillent a cette echelle restent. Le selecteur montre l'option
+desactivee avec sa raison, et un basculement impose est annonce.
 
 Un selecteur de sous-population restreint la scene a une seule (le zoom sur une
 zone), et un bouton « Avancer de 10 » parcourt un long document sans attendre le

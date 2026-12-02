@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { PRESETS, createSimulation, type SimulationState } from "@/lib/souche/engine";
-import { STAGE_BLOB_CAP, stageBlobs, type StageDisplay } from "@/lib/souche/stage-display";
+import { STAGE_BLOB_CAP, availableModes, stageBlobs, type StageDisplay } from "@/lib/souche/stage-display";
 
 /**
  * Ce que la scene decide de montrer. Ces tests existent parce que c'est ici qu'un
@@ -67,5 +67,29 @@ describe("stageBlobs", () => {
     const ids = new Set(state.individuals.filter((one) => one.deme === 1).map((one) => one.id));
     expect(stats.total).toBe(ids.size);
     expect(blobs.every((blob) => blob.id !== null && ids.has(blob.id))).toBe(true);
+  });
+});
+
+describe("disponibilite des modes", () => {
+  it("sous le plafond, tous les modes sont disponibles", () => {
+    expect(availableModes(300)).toEqual(["all", "sample", "demes", "density"]);
+  });
+
+  it("au-dela du plafond, le mode visuel par individu est DESACTIVE", () => {
+    // Une limite ne degrade pas ce mode : elle le retire, parce qu'il mentirait sur ce
+    // qu'il dessine. Les modes qui travaillent a cette echelle restent.
+    const modes = availableModes(7_200);
+    expect(modes).not.toContain("all");
+    expect(modes).toContain("demes");
+    expect(modes).toContain("density");
+  });
+
+  it("la densite dessine un point par individu, sans identite", () => {
+    const state = makeState(60, 3);
+    const display: StageDisplay = { mode: "density", cap: 500, deme: null };
+    const { blobs, stats } = stageBlobs(state, display);
+    expect(blobs.length).toBe(stats.total);
+    expect(blobs.every((blob) => blob.id === null)).toBe(true);
+    expect(blobs.every((blob) => blob.size === blobs[0]!.size)).toBe(true);
   });
 });
