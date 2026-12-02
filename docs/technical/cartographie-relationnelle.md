@@ -279,6 +279,7 @@ perceptible, et un curseur qui ne fait rien est un controle mort.
 | Identifiant | Valeur | Unite | Pourquoi cette valeur | Strategie au-dela |
 | --- | --- | --- | --- | --- |
 | `people.hard` | 1200 | personnes | mesure du 2026-12-01 : 413 ms par recalcul a 1 200, 1 244 ms a 2 000, donc un recalcul depasse la seconde au-dela | Strategie 3 : refus argumente, avec le chiffre et le remede |
+| `groups.matrix` | 40 | groupes | **mesure du 2026-12-01** (`tests/unit/carto-modes-cost.test.ts`) : le cout de la matrice ne depend pas du nombre de personnes mais du carre des groupes declares (8 groupes = 64 cellules, 24 = 576, 40 = 1 600, 300 = 90 000). Au-dela, la vue agrege les groupes les plus petits sous « autres » | Strategie 6 : la matrice reste lisible, elle ne devient pas un mur de cellules |
 | `people.trend` | 500 | personnes | au-dela de 500, aucun nom ne se retrouve et aucune structure ne se percoit : le detail serait faux, pas seulement lent | Strategie 6 (mode Tendances) : le detail devient indisponible, le mode de structure devient le defaut |
 | `people.soft` | 200 | personnes | mesure : 60 ms par recalcul, derniere valeur ou un reglage reste instantane a l'oeil | Strategie 1 : plafond d'affichage annonce |
 | `people.aggregate` | 60 | personnes | au-dela de 60 noeuds, les etiquettes se chevauchent sur une toile de 900 x 560 | Strategie 2 : regroupement propose, accordeon pour le detail |

@@ -26,6 +26,19 @@ export interface Limit {
 }
 
 export const LIMITS = {
+  /**
+   * Groupes déclarés dans la matrice. Mesuré le 2026-12-01 : le coût du mode ne dépend
+   * pas du nombre de personnes mais du carré du nombre de groupes (8 groupes = 64
+   * cellules, 24 = 576, 40 = 1600). Sans borne, 300 groupes demanderaient 90 000
+   * cellules dans le DOM, donc la borne vit ici et pas dans une impression.
+   */
+  "groups.matrix": {
+    value: 40,
+    unit: "groupes",
+    why:
+      "Au-dela de 40 groupes, la matrice dépasse 1 600 cellules et cesse d'être lisible : la vue agrège les groupes les plus petits sous « autres ».",
+  },
+
   "people.hard": {
     value: 1200,
     unit: "personnes",
@@ -180,6 +193,7 @@ export function limit(id: LimitId): number {
   return LIMITS[id].value;
 }
 
+export const GROUPS_MATRIX = limit("groups.matrix");
 export const PEOPLE_HARD = limit("people.hard");
 export const PEOPLE_SOFT = limit("people.soft");
 export const PEOPLE_TREND = limit("people.trend");
