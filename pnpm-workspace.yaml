@@ -1,8 +1,8 @@
 packages:
   - "."
 overrides:
-  minimatch: '>=11.0.8'
-  cross-spawn: '>=7.1.0'
+  'minimatch': '^11.0.8'
+  'cross-spawn': '^7.1.0'
   # zod <4.6.6 : avis haut (epuisement memoire sur des collections contraintes
   # surdimensionnees, donc sur une entree non fiee). zod 3 n'a AUCUN correctif :
   # la correction est le passage a la majeure 4 (voir la migration des schemas).
