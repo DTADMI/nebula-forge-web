@@ -49,6 +49,8 @@ export const LAB_FEATURES: LabFeature[] = [
   { id: "battle-royale", label: "Populations en concurrence", question: "Quelle population gagne, et a quel cout ?", unit: "population", requires: ["identity"], cost: "eleve", flag: "lab.royale", order: 10 },
   { id: "biomes", label: "Biomes simples ou multiples", question: "L'adaptation locale suffit-elle a separer deux populations ?", unit: "zone", requires: ["biomes"], cost: "eleve", flag: "lab.biomes", order: 11 },
   { id: "species-focus", label: "Isoler une espece", question: "Quelle part du vivant est cette espece, et ou est-elle ?", unit: "espece", requires: ["species"], cost: "moyen", flag: "lab.species", order: 12 },
+  { id: "run-and-watch", label: "Tourner et intervenir", question: "Que se passe-t-il quand on explore en changeant les conditions ?", unit: "execution guidee", requires: [], cost: "nul", flag: "lab.runModes", order: 13 },
+  { id: "run-then-watch", label: "Lancer puis regarder", question: "Qu'arrive-t-il quand personne n'intervient ?", unit: "execution non guidee", requires: ["timeline"], cost: "moyen", flag: "lab.runModes", order: 14 },
 ];
 
 export interface FeatureAvailability {
