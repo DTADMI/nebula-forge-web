@@ -67,9 +67,14 @@ export function ambushAdvantage(input: {
   contactRatePerDay: number;
 }): { ambush: number; pursuit: number; better: "ambush" | "pursuit" } {
   const { preyDensity, body, attackGain, pursuitMetres, contactRatePerDay } = input;
-  // embuscade : les contacts arrivent seuls, la densite les porte
-  const ambush = preyDensity * contactRatePerDay * attackGain - metabolicRate(body) / 365;
-  // poursuite : il faut payer le deplacement, mais on choisit ses proies
-  const pursuit = Math.max(0, preyDensity - 0.2) * contactRatePerDay * attackGain * 1.4 - metabolicRate(body) / 365 - movementCost(body, pursuitMetres);
+  // Un gros corps ne gagne pas plus de rencontres, il peut prendre des proies plus GROSSES :
+  // le gain suit donc la masse, faiblement (exposant 0,25), alors que le cout suit la masse
+  // plus fortement (0,75). C'est ce desequilibre qui cree un optimum interieur, et cet optimum
+  // se deplace avec la densite de proies : a densite faible, le cout domine et le petit gagne ;
+  // a densite forte, le gain domine et le gros gagne. Verifie par test.
+  const sizeAdvantage = Math.pow(Math.max(0.01, body.massKg), 0.25);
+  const upkeep = metabolicRate(body) / 365;
+  const ambush = preyDensity * contactRatePerDay * attackGain * sizeAdvantage - upkeep - movementCost(body, pursuitMetres * 0.05);
+  const pursuit = Math.max(0, preyDensity - 0.2) * contactRatePerDay * attackGain * sizeAdvantage * 1.4 - upkeep - movementCost(body, pursuitMetres);
   return { ambush, pursuit, better: ambush >= pursuit ? "ambush" : "pursuit" };
 }
