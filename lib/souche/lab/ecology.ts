@@ -25,6 +25,14 @@ export interface EcoAgent {
   greed: number;
   memory: Memory;
   grudges: Map<number, number>;
+  /**
+   * Partenaires rencontres depuis la derniere naissance. Un individu qui ne rencontre personne
+   * ne se reproduit pas : c'est le COUT DE L'IMMOBILITE, et sans lui l'embuscade est toujours
+   * l'optimum (lecon d'une simulation publique ou le predateur est devenu une pierre).
+   */
+  met: Set<number>;
+  /** Mobile ou immobile : l'immobile paie moins, mais atteint moins de ressource. */
+  mobile: boolean;
 }
 
 export interface EcologyConfig {
@@ -77,6 +85,8 @@ export function createEcology(input: { config: EcologyConfig; seed: number; popu
       greed: ((id * 37) % 100) / 100,
       memory: new Map(),
       grudges: new Map(),
+      met: new Set<number>(),
+      mobile: id % 4 !== 0,
     });
   }
   return { agents, day: 0, counters: { births: 0, deaths: 0, shares: 0, steals: 0, steps: 0 }, seed: input.seed, config: input.config };
@@ -98,6 +108,8 @@ export function stepEcology(state: EcologyState): EcologyState {
     const a = living[Math.floor(rng() * living.length)]!;
     const b = living[Math.floor(rng() * living.length)]!;
     if (a.id === b.id) continue;
+    a.met.add(b.id);
+    b.met.add(a.id);
     const aGreedy = rng() < a.greed;
     const bGreedy = rng() < b.greed;
     if (aGreedy || bGreedy) {
@@ -123,8 +135,10 @@ export function stepEcology(state: EcologyState): EcologyState {
     // et `perHead` aussi. Diviser l'un par 365 et pas l'autre etait une erreur d'unite qui
     // rendait la famine impossible (mesure : la population ne bougeait pas avec 40 kcal/jour
     // pour quarante agents).
-    const income = perHead;
-    const upkeep = metabolicRate(agent.body);
+    // L'immobile atteint moins de ressource (il ne va pas la chercher) mais paie moins : c'est
+    // un compromis, pas un avantage gratuit.
+    const income = perHead * (agent.mobile ? 1 : 0.55);
+    const upkeep = metabolicRate(agent.body) * (agent.mobile ? 1 : 0.85);
     agent.kcal += income - upkeep;
     if (agent.kcal <= 0) {
       agent.alive = false;
@@ -136,6 +150,9 @@ export function stepEcology(state: EcologyState): EcologyState {
   // 4. Reproduction : il faut payer, donc la croissance depend de la ressource, pas d'une regle.
   for (const agent of living) {
     if (!agent.alive || agent.kcal < state.config.reproductionKcal) continue;
+    // Sans rencontre, pas de reproduction : un immobile qui rencontre par hasard peut encore
+    // se reproduire, mais un immobile qui ne rencontre personne ne laisse rien.
+    if (agent.met.size === 0) continue;
     agent.kcal -= state.config.reproductionKcal;
     const child: EcoAgent = {
       id: state.agents.length,
@@ -146,10 +163,16 @@ export function stepEcology(state: EcologyState): EcologyState {
       greed: Math.min(1, Math.max(0, agent.greed + (rng() - 0.5) * 0.1)),
       memory: new Map(),
       grudges: new Map(),
+      met: new Set<number>(),
+      mobile: agent.mobile,
     };
     state.agents.push(child);
     state.counters.births += 1;
   }
+
+  // Les rencontres sont oubliees apres usage : c'est le cout de l'immobilite qui compte, pas
+  // un stock de rencontres accumulees.
+  for (const agent of state.agents) agent.met.clear();
 
   return { ...state, day: state.day + 1, counters: { ...state.counters, steps: state.counters.steps + 1 } };
 }
