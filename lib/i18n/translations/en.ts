@@ -1353,6 +1353,10 @@ const en: Translations = {
       epidemic: "Contagion",
     },
     controls: {
+      holdHelp: "Pause: freeze the frame so two states can be compared without movement",
+      playHelp: "Resume the simulation",
+      speedLabel: "Simulation speed",
+      speedHelp: "Play at {rate}x: the step stays identical, only the frequency changes",
       play: "Play",
       pause: "Pause",
       step: "Step",

@@ -1281,7 +1281,7 @@ export interface SoucheTranslations {
   privacy: string;
   tabsLabel: string;
   tabs: { colony: string; lab: string; selection: string; food: string; ecology: string; epidemic: string };
-  controls: { play: string; pause: string; step: string; reset: string; scenario: string; scenarioHint: string };
+  controls: { play: string; pause: string; step: string; reset: string; scenario: string; scenarioHint: string; holdHelp: string; playHelp: string; speedLabel: string; speedHelp: string };
   status: {
     generation: string;
     population: string;

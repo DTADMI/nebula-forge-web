@@ -174,6 +174,12 @@ export function EvolutionLab() {
   const [config, setConfig] = useState<SoucheConfig>(() => ({ ...(PRESETS[1]?.config ?? PRESETS[0]!.config) }));
   const [state, setState] = useState<SimulationState>(() => prewarm(PRESETS[1]?.config ?? PRESETS[0]!.config));
   const [running, setRunning] = useState(false);
+  /**
+   * Vitesse de simulation : un multiplicateur de la cadence, pas un raccourci sur le pas.
+   * Le pas reste identique (donc la biologie est la meme) ; seule la frequence change.
+   * C'est la difference entre « voir plus vite » et « simuler autrement ».
+   */
+  const [speed, setSpeed] = useState(1);
   const [selectedId, setSelectedId] = useState<number | null>(null);
   const [advanced, setAdvanced] = useState<AdvancedUi>(() =>
     advancedFrom(PRESETS[1]?.config ?? PRESETS[0]!.config),
@@ -214,9 +220,12 @@ export function EvolutionLab() {
     if (!running) return;
     // Cadence issue du budget : un pas coute en individus x sous-populations, donc
     // au-dela du budget on ralentit la boucle au lieu de figer la page.
-    const timer = window.setInterval(advance, budget.cadenceMs);
+    // Plancher a 16 ms : au-dela de 4x la cadence du budget, on saturerait le fil
+    // principal et l'ecran mentirait sur sa propre fluidite.
+    const period = Math.max(16, Math.round(budget.cadenceMs / speed));
+    const timer = window.setInterval(advance, period);
     return () => window.clearInterval(timer);
-  }, [budget.cadenceMs, running, advance]);
+  }, [budget.cadenceMs, running, advance, speed]);
 
   const patch = useCallback((changes: Partial<AdvancedUi>) => {
     setAdvanced((current) => ({ ...current, ...changes }));
@@ -463,10 +472,29 @@ export function EvolutionLab() {
           onClick={() => setRunning((value) => !value)}
           disabled={finished}
           className="rounded-md border border-royal-blue px-3 py-1.5 text-sm font-medium text-foreground disabled:opacity-40"
-          title={running ? t("souche.controls.pause") : t("souche.controls.play")}
+          title={running ? t("souche.controls.holdHelp") : t("souche.controls.playHelp")}
         >
           {running ? t("souche.controls.pause") : t("souche.controls.play")}
         </button>
+        <div role="group" aria-label={t("souche.controls.speedLabel")} className="flex items-center gap-1">
+          {[0.5, 1, 2, 4].map((value) => (
+            <button
+              key={value}
+              type="button"
+              onClick={() => setSpeed(value)}
+              aria-pressed={speed === value}
+              title={t("souche.controls.speedHelp", { rate: value })}
+              className="rounded px-2 py-1 text-xs"
+              style={{
+                border: "1px solid var(--souche-border)",
+                background: speed === value ? "var(--souche-accent)" : "transparent",
+                color: speed === value ? "var(--souche-on-accent)" : "inherit",
+              }}
+            >
+              {value}x
+            </button>
+          ))}
+        </div>
         <button
           type="button"
           onClick={() => {

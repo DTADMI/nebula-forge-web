@@ -1366,6 +1366,10 @@ const fr: Translations = {
       epidemic: "Contagion",
     },
     controls: {
+      holdHelp: "Pause : figer l'image pour comparer deux etats sans que rien ne bouge",
+      playHelp: "Reprendre la simulation",
+      speedLabel: "Vitesse de simulation",
+      speedHelp: "Jouer a {rate}x : le pas reste identique, seule la frequence change",
       play: "Lecture",
       pause: "Pause",
       step: "Pas à pas",
