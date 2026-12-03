@@ -100,3 +100,68 @@ export function mustRecord(mode: RunMode): RecordingRequirements {
   const requirements: RecordingRequirements = { seed: true, config: true, interventions: mode === "run-and-watch", version: true };
   return requirements;
 }
+
+/**
+ * Edition d'individus : pauser, selectionner, modifier des traits, continuer.
+ *
+ * POURQUOI CETTE CAPACITE EXISTE, ET POURQUOI ELLE EST ENCADREE
+ * Modifier un individu est le geste qui permet de POSER une question : que se passe-t-il si
+ * ces trois-la cessent d'etre tolerants ? Ce n'est pas de la triche, c'est une experience
+ * controlee, et c'est le geste que fait un experimentateur depuis toujours.
+ *
+ * Ce qu'elle n'est pas : une observation. Une population editee n'est plus une population
+ * qui a evolue sans main. D'ou trois regles :
+ * 1. elle n'existe QUE dans le mode guide, et seulement en pause (on ne modifie pas ce qui
+ *    bouge : on ne saurait pas ce qu'on a modifie) ;
+ * 2. chaque edition est enregistree, avec l'ancienne valeur, la nouvelle, et le nombre
+ *    d'individus touches ; un lot de quarante editions est UNE entree qui dit « 40 » ;
+ * 3. ecrire un PHENOTYPE et ecrire un GENOTYPE ne sont pas la meme experience : le premier
+ *    ne se transmet pas, le second se transmet a toute la descendance. L'enregistrement les
+ *    distingue, sinon deux experiences tres differentes porteraient le meme nom.
+ */
+export type EditKind = "phenotype-write" | "genotype-write";
+
+export interface IndividualEdit {
+  kind: EditKind;
+  trait: string;
+  previous: number;
+  next: number;
+  /** Nombre d'individus touches par cette edition : 1, ou 40 pour un lot. */
+  targets: number;
+}
+
+export interface EditVerdict {
+  allowed: boolean;
+  reason: string;
+}
+
+export function individualEditVerdict(input: {
+  mode: RunMode;
+  phase: RunPhase;
+  selected: number;
+  edit?: IndividualEdit;
+}): EditVerdict {
+  if (input.mode === "run-then-watch") {
+    return DENY("mode non guide : une edition serait une intervention, et ce mode garantit qu'il n'y en a aucune. Ouvrir une execution guidee pour experimenter");
+  }
+  if (input.phase === "running") {
+    return DENY("mettre en pause avant d'editer : modifier ce qui bouge empeche de savoir ce qui a ete modifie");
+  }
+  if (input.phase !== "idle" && input.phase !== "finished") {
+    return DENY("editer demande une execution en pause, pas une lecture d'enregistrement");
+  }
+  if (!input.edit) {
+    return input.selected > 0
+      ? { allowed: true, reason: "selection prete : le mode guide accepte l'edition" }
+      : DENY("aucun individu selectionne");
+  }
+  if (input.selected === 0) return DENY("aucun individu selectionne");
+  if (!Number.isFinite(input.edit.next)) return DENY("valeur non numerique");
+  if (input.edit.targets > input.selected) {
+    return DENY(`${input.edit.targets} individus vises pour ${input.selected} selectionnes : le lot depasserait la selection`);
+  }
+  if (input.edit.kind === "genotype-write") {
+    return { allowed: true, reason: "ecriture de genotype : elle se transmet a toute la descendance, et l'enregistrement le dit" };
+  }
+  return { allowed: true, reason: "ecriture de phenotype : elle ne se transmet pas" };
+}
