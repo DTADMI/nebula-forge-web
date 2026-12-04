@@ -4,22 +4,10 @@ Site vitrine de Nebula Forge Digital Studio : présentation du portefeuille de p
 (QuestHunt, Velvet Galaxy, Ascent Legacy, StoryForge, Gamehub, et les outils), des
 articles, et de quelques démonstrations techniques jouables.
 
-## Ce que ce dépôt est, et ce qu'il n'est pas
-
-**C'est un site entièrement statique.** Aucune base de données, aucune route d'API, aucun
-espace d'administration, aucun CMS, aucun Supabase, aucun Upstash. Le contenu change par un
-commit suivi d'un déploiement Vercel.
-
-C'est une décision, pas un état provisoire : une vitrine n'a ni session, ni donnée
-personnelle, donc ni surface d'attaque, ni base à sauvegarder, ni facture d'infrastructure.
-`AGENTS.md` interdit de réintroduire ces briques, et le garde de plan (`pnpm check:plan`)
-refuse une entrée qui les décrirait comme présentes.
-
-**Il existe un outil d'écriture local** (`pnpm author`, sur `localhost` seulement, jamais
-déployé). Ce n'est pas un CMS : il écrit des fichiers dans le dépôt, et la publication reste
-un commit. Voir `docs/technical/blog-content-management.md`.
-
 ## Pile technique
+
+Site **entièrement statique** : aucune base de données, aucune route d'API, aucun espace
+d'administration. Le contenu change par un commit suivi d'un déploiement Vercel.
 
 | Élément | Réalité |
 | --- | --- |
@@ -81,14 +69,6 @@ Le hook de pre-commit exécute typecheck, tests, blog et plan : un commit ne pas
 portefeuille et des pages optionnelles : ils ne conditionnent aucun accès, puisque le site
 n'a ni compte ni abonnement. Un drapeau fermé retire une page de la navigation et de
 `sitemap.xml` ; il ne cache pas un contenu payant.
-
-## Ce qui n'existe pas ici, malgré ce qu'on pourrait croire
-
-Ce dépôt a déjà porté un README décrivant Supabase, Upstash, un espace d'administration à
-`/admin/login` et des migrations SQL : **c'était une erreur de recopie** depuis un autre
-projet du portefeuille. Aucun de ces éléments n'a jamais existé ici. Si vous cherchez une
-base de données, un espace d'administration ou un CMS, ils sont dans les projets produits
-(Velvet Galaxy, QuestHunt), pas dans la vitrine.
 
 ## Documentation
 
