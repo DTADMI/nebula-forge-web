@@ -35,18 +35,20 @@ describe("porte des briques du moteur", () => {
   });
 
   it("un drapeau ouvert sans brique branchee leve une erreur, avec la raison", () => {
-    expect(() => assertFeaturesWired(resolveEngineFeatures({ energy: true }))).toThrow(UnwiredFeatureError);
+    // `energy` est branchee depuis l'etape 2 de l'ADR ; `biomes` et `interactions` ne le sont pas.
+    expect(() => assertFeaturesWired(resolveEngineFeatures({ energy: true }))).not.toThrow();
+    expect(() => assertFeaturesWired(resolveEngineFeatures({ biomes: true }))).toThrow(UnwiredFeatureError);
     const state = base();
     expect(() => stepGeneration(state, { features: { biomes: true } })).toThrow(/sans brique branchee/);
   });
 
   it("l'erreur nomme les drapeaux fautifs, pour qu'on sache quoi brancher", () => {
     try {
-      assertFeaturesWired(resolveEngineFeatures({ energy: true, interactions: true }));
+      assertFeaturesWired(resolveEngineFeatures({ biomes: true, interactions: true }));
       throw new Error("aurait du lever");
     } catch (error) {
       expect(error).toBeInstanceOf(UnwiredFeatureError);
-      expect((error as UnwiredFeatureError).features.sort()).toEqual(["energy", "interactions"]);
+      expect((error as UnwiredFeatureError).features.sort()).toEqual(["biomes", "interactions"]);
       expect((error as Error).message).toMatch(/ADR-001/);
     }
   });
