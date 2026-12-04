@@ -35,20 +35,20 @@ describe("porte des briques du moteur", () => {
   });
 
   it("un drapeau ouvert sans brique branchee leve une erreur, avec la raison", () => {
-    // `energy` est branchee depuis l'etape 2 de l'ADR ; `biomes` et `interactions` ne le sont pas.
-    expect(() => assertFeaturesWired(resolveEngineFeatures({ energy: true }))).not.toThrow();
-    expect(() => assertFeaturesWired(resolveEngineFeatures({ biomes: true }))).toThrow(UnwiredFeatureError);
+    // `energy` (etape 2) et `biomes` (etape 3) sont branchees ; `interactions` ne l'est pas.
+    expect(() => assertFeaturesWired(resolveEngineFeatures({ energy: true, biomes: true }))).not.toThrow();
+    expect(() => assertFeaturesWired(resolveEngineFeatures({ interactions: true }))).toThrow(UnwiredFeatureError);
     const state = base();
-    expect(() => stepGeneration(state, { features: { biomes: true } })).toThrow(/sans brique branchee/);
+    expect(() => stepGeneration(state, { features: { interactions: true } })).toThrow(/sans brique branchee/);
   });
 
   it("l'erreur nomme les drapeaux fautifs, pour qu'on sache quoi brancher", () => {
     try {
-      assertFeaturesWired(resolveEngineFeatures({ biomes: true, interactions: true }));
+      assertFeaturesWired(resolveEngineFeatures({ interactions: true, biomes: true, energy: false }));
       throw new Error("aurait du lever");
     } catch (error) {
       expect(error).toBeInstanceOf(UnwiredFeatureError);
-      expect((error as UnwiredFeatureError).features.sort()).toEqual(["biomes", "interactions"]);
+      expect((error as UnwiredFeatureError).features).toEqual(["interactions"]);
       expect((error as Error).message).toMatch(/ADR-001/);
     }
   });
