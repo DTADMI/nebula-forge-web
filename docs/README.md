@@ -10,13 +10,13 @@ Company website (brochure site) for Nebula Forge Digital Studio, a multi-project
 |---|---|
 | `AGENTS.md` | Agent rules and operating model |
 | `README.md` | Project getting-started guide |
-| `lib/feature-flags.ts` | Feature flag system (22 flags) |
+| `lib/feature-flags.ts` | Drapeaux de fonctionnalite (23 flags, visibilite de pages seulement) |
 | `lib/projects.ts` | Upcoming projects data |
 | `lib/data.ts` | Blog posts and static content |
 | `lib/simulator/engine.ts` | Economic redistribution simulator engine |
 | `docs/technical/souche-demo.md` | Démonstration du moteur de Souche (`/souche`), copie et garde de dérive |
 | `components/simulator/` | Simulator interactive UI |
-| `tests/unit/lib/simulator-engine.test.ts` | Simulator unit tests (43 cases) |
+| `tests/unit/lib/simulator-engine.test.ts` | Tests du simulateur (43 cas) |
 | `docs/technical/cartographie-relationnelle.md` | Cahier des charges, architecture et limites du visualiseur relationnel (`/cartographie`) |
 | `lib/cartographie/` | Noyau pur du visualiseur : schema, import JSON/YAML/CSV, mises en page, rendu canvas, filtres |
 | `e2e/cartographie.spec.ts` | 5 cas Playwright : chargement, recherche, tableau, export, 320 px |
