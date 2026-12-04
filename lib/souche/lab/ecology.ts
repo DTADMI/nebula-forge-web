@@ -14,6 +14,7 @@
 import { metabolicRate, type Body } from "./body-and-senses";
 import { GENERALIST, availableAt, type Patch, type Specialisation } from "./biomes";
 import { remember, type Memory } from "./interaction-memory";
+import { ENERGY_COST } from "./energy";
 
 export interface EcoAgent {
   id: number;
@@ -102,30 +103,47 @@ export function stepEcology(state: EcologyState): EcologyState {
   const available = availableAt(GENERALIST, state.config.patch, state.day, state.config.seasonLengthDays, state.config.seasonAmplitude) * state.config.patchYield;
   const perHead = available / living.length;
 
-  // 2. Rencontres : deux vivants tires au hasard, partage ou vol selon la cupidite.
+  // 2. Rencontres : le geste depend de la cupidite ET du budget. Un agent qui n'a pas de quoi
+  //    aider ne peut pas aider : il subit ou il vole. C'est le lien mesure dans
+  //    `costed-trust.ts`, transporte dans l'ecologie pour que les couts y decident aussi.
   const pairs = Math.max(1, Math.floor(living.length / 2));
   for (let index = 0; index < pairs; index += 1) {
     const a = living[Math.floor(rng() * living.length)]!;
     const b = living[Math.floor(rng() * living.length)]!;
-    if (a.id === b.id) continue;
+    if (a.id === b.id || !a.alive || !b.alive) continue;
     a.met.add(b.id);
     b.met.add(a.id);
-    const aGreedy = rng() < a.greed;
-    const bGreedy = rng() < b.greed;
-    if (aGreedy || bGreedy) {
-      // vol : le voleur prend une part, la dupe perd ; la memoire enregistre
-      const thief = aGreedy ? a : b;
-      const victim = aGreedy ? b : a;
+
+    const wantsToSteal = (agent: EcoAgent) => rng() < agent.greed;
+    const aSteals = wantsToSteal(a) && canPay(a, ENERGY_COST.attack);
+    const bSteals = wantsToSteal(b) && canPay(b, ENERGY_COST.attack);
+    // Un agent sans les moyens d'attaquer tente quand meme un partage : la contrainte ne le
+    // rend pas meilleur, elle le rend inoffensif.
+    const aShares = !wantsToSteal(a) ? canPay(a, ENERGY_COST.help) : false;
+
+    if (aSteals || bSteals) {
+      const thief = aSteals ? a : b;
+      const victim = aSteals ? b : a;
       const loot = Math.min(victim.kcal * 0.2, perHead);
       thief.kcal += loot;
-      victim.kcal -= loot;
+      thief.kcal = Math.max(0, thief.kcal - ENERGY_COST.attack);
+      victim.kcal = Math.max(0, victim.kcal - loot);
       state.counters.steals += 1;
       remember(victim.memory, victim.id, thief.id, state.day, "bad");
       victim.grudges.set(thief.id, (victim.grudges.get(thief.id) ?? 0) + 1);
-    } else {
+      if (victim.kcal <= 0) {
+        victim.alive = false;
+        state.counters.deaths += 1;
+      }
+    } else if (aShares) {
+      a.kcal = Math.max(0, a.kcal - ENERGY_COST.help);
+      b.kcal += 20;
       state.counters.shares += 1;
       remember(a.memory, a.id, b.id, state.day, "good");
       remember(b.memory, b.id, a.id, state.day, "good");
+    } else {
+      // rien : ni moyens d'attaquer, ni moyens d'aider
+      state.counters.shares += 0;
     }
   }
 
@@ -175,6 +193,11 @@ export function stepEcology(state: EcologyState): EcologyState {
   for (const agent of state.agents) agent.met.clear();
 
   return { ...state, day: state.day + 1, counters: { ...state.counters, steps: state.counters.steps + 1 } };
+}
+
+/** Peut-il payer ce geste ? Le budget est lu, pas suppose. */
+function canPay(agent: EcoAgent, cost: number): boolean {
+  return agent.alive && agent.kcal >= cost;
 }
 
 export function aliveCount(state: EcologyState): number {

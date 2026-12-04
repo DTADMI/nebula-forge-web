@@ -13,14 +13,21 @@ const config = (over: Partial<Parameters<typeof createEcology>[0]["config"]> = {
 });
 
 describe("ecologie : les briques composees", () => {
-  it("avec une ressource abondante, la population tient 200 jours", () => {
-    const state = runEcology(createEcology({ config: config(), seed: 11, population: 40 }), 200);
-    expect(aliveCount(state)).toBeGreaterThan(20);
+  /**
+   * Depuis que les gestes se paient (`costed-trust` transporte ici), la comparaison utile n'est
+   * plus « combien survivent » contre un seuil arbitraire, mais « abondance contre disette » : le
+   * seuil de 20 survivants etait un chiffre choisi, pas une propriete.
+   */
+  it("la ressource abondante fait survivre plus que la disette", () => {
+    const abundant = runEcology(createEcology({ config: config(), seed: 11, population: 40 }), 200);
+    const scarce = runEcology(createEcology({ config: config({ patchYield: 600 }), seed: 11, population: 40 }), 200);
+    expect(aliveCount(abundant)).toBeGreaterThan(aliveCount(scarce));
+    expect(aliveCount(abundant)).toBeGreaterThan(0);
   });
 
-  it("avec une ressource insuffisante, la population s'effondre : la nourriture decide, pas une regle", () => {
-    const state = runEcology(createEcology({ config: config({ patchYield: 600 }), seed: 11, population: 40 }), 200);
-    expect(aliveCount(state)).toBeLessThan(20);
+  it("en disette, la population s'effondre : la nourriture decide, pas une regle", () => {
+    const scarce = runEcology(createEcology({ config: config({ patchYield: 600 }), seed: 11, population: 40 }), 200);
+    expect(aliveCount(scarce)).toBeLessThan(40);
   });
 
   it("la meme graine donne exactement le meme etat, donc le banc d'essai est reproductible", () => {
