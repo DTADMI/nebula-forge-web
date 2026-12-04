@@ -36,7 +36,7 @@ Aucune migration à lancer : il n'y a pas de base.
 - `components/` : interface partagée
 - `lib/` : logique pure, données statiques, noyaux testables (`lib/cartographie/`,
   `lib/souche/engine/`, `lib/souche/lab/`, `lib/simulator/`)
-- `content/blog/` : **542 notes** en Markdown, avec leur version anglaise appariée
+- `content/blog/` : **271 notes** en Markdown, chacune avec sa version anglaise (`*.en.md`), soit 542 fichiers. Aucune note sans traduction, aucune traduction orpheline : vérifié le 2026-12-01
 - `e2e/` : spécifications Playwright (blog, pages, cartographie, souche)
 - `docs/` : documentation technique et de méthode, index dans `docs/README.md`
 - `public/` : icônes, manifeste PWA, service worker
