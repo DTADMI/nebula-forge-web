@@ -34,21 +34,27 @@ describe("porte des briques du moteur", () => {
     expect(gated.generation).toBe(plain.generation);
   });
 
-  it("un drapeau ouvert sans brique branchee leve une erreur, avec la raison", () => {
-    // `energy` (etape 2) et `biomes` (etape 3) sont branchees ; `interactions` ne l'est pas.
-    expect(() => assertFeaturesWired(resolveEngineFeatures({ energy: true, biomes: true }))).not.toThrow();
-    expect(() => assertFeaturesWired(resolveEngineFeatures({ interactions: true }))).toThrow(UnwiredFeatureError);
+  it("les trois briques sont branchees : aucun drapeau ouvert ne leve plus d'erreur", () => {
+    expect(() => assertFeaturesWired(resolveEngineFeatures({ energy: true, biomes: true, interactions: true }))).not.toThrow();
     const state = base();
-    expect(() => stepGeneration(state, { features: { interactions: true } })).toThrow(/sans brique branchee/);
+    expect(() => stepGeneration(state, { features: { energy: true, biomes: true, interactions: true } })).not.toThrow();
+  });
+
+  it("la porte refuse toujours une brique non branchee : le mecanisme est verifie a vide", () => {
+    // On ne peut plus produire ce cas avec les trois drapeaux reels : le test l'injecte, sinon
+    // la garde disparaitrait avec son objet, et une quatrieme brique arriverait sans controle.
+    const fake = { ...resolveEngineFeatures({}), energy: false, biomes: false, interactions: false } as Record<string, boolean>;
+    (fake as Record<string, boolean>).future = true;
+    expect(() => assertFeaturesWired(fake as never)).toThrow(UnwiredFeatureError);
   });
 
   it("l'erreur nomme les drapeaux fautifs, pour qu'on sache quoi brancher", () => {
     try {
-      assertFeaturesWired(resolveEngineFeatures({ interactions: true, biomes: true, energy: false }));
+      assertFeaturesWired({ future: true, another: true } as never);
       throw new Error("aurait du lever");
     } catch (error) {
       expect(error).toBeInstanceOf(UnwiredFeatureError);
-      expect((error as UnwiredFeatureError).features).toEqual(["interactions"]);
+      expect((error as UnwiredFeatureError).features.sort()).toEqual(["another", "future"]);
       expect((error as Error).message).toMatch(/ADR-001/);
     }
   });
