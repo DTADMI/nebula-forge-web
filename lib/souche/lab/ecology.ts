@@ -15,6 +15,7 @@ import { metabolicRate, type Body } from "./body-and-senses";
 import { GENERALIST, availableAt, type Patch, type Specialisation } from "./biomes";
 import { remember, type Memory } from "./interaction-memory";
 import { ENERGY_COST } from "./energy";
+import { emitSignal, receiveSignal, type Signal } from "./signals";
 
 export interface EcoAgent {
   id: number;
@@ -53,6 +54,10 @@ export interface EcologyCounters {
   shares: number;
   steals: number;
   steps: number;
+  /** Signaux emis, mensonges emis, et mensonges demasques : la coordination se mesure. */
+  signals: number;
+  deceptions: number;
+  caught: number;
 }
 
 export interface EcologyState {
@@ -90,7 +95,13 @@ export function createEcology(input: { config: EcologyConfig; seed: number; popu
       mobile: id % 4 !== 0,
     });
   }
-  return { agents, day: 0, counters: { births: 0, deaths: 0, shares: 0, steals: 0, steps: 0 }, seed: input.seed, config: input.config };
+  return {
+    agents,
+    day: 0,
+    counters: { births: 0, deaths: 0, shares: 0, steals: 0, steps: 0, signals: 0, deceptions: 0, caught: 0 },
+    seed: input.seed,
+    config: input.config,
+  };
 }
 
 /** Un pas : ressource du jour, rencontres, metabolisme, morts et naissances. */
@@ -144,6 +155,28 @@ export function stepEcology(state: EcologyState): EcologyState {
     } else {
       // rien : ni moyens d'attaquer, ni moyens d'aider
       state.counters.shares += 0;
+    }
+  }
+
+  // 2bis. SIGNAL : un agent qui a de la ressource l'annonce, et paie pour le dire. Le message
+  //    coute, donc il n'est pas gratuit de mentir ; un voisin peut le demasquer.
+  const emitters = living.filter((agent) => agent.alive).slice(0, Math.min(3, living.length));
+  for (const emitter of emitters) {
+    const honest = emitter.kcal >= perHead * 2;
+    const emission = emitSignal({ id: state.counters.signals + 1, emitter: emitter.id, kind: "food-here", honest, kcal: emitter.kcal, day: state.day });
+    if (!emission.signal) continue;
+    emitter.kcal = emission.kcal;
+    state.counters.signals += 1;
+    if (!honest) state.counters.deceptions += 1;
+    const listener = living.find((agent) => agent.id !== emitter.id && agent.alive);
+    if (listener) {
+      const reception = receiveSignal({ signal: emission.signal as Signal, verified: true, rng });
+      if (reception.caught) {
+        state.counters.caught += 1;
+        emitter.kcal = Math.max(0, emitter.kcal - reception.penalty);
+      } else if (reception.follows && emission.signal.honest) {
+        listener.kcal += 10;
+      }
     }
   }
 
